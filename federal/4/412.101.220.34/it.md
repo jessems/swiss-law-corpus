@@ -4,31 +4,320 @@ sr: "412.101.220.34"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/842"
 title: "Ordinanza della SEFRI del 25 ottobre 2006 sulla formazione professionale di base Meccanica di macchine agricole/Meccanico di macchine agricole con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/842/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-842-20070101-it-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/842/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2006-842-20130101-it-xml.xml"
+format: "akn"
 ---
 
 412.101.220.34
-Ordinanza
-sulla formazione professionale di base
-Meccanica di macchine agricole/Meccanico di macchine
-agricole con attestato federale di capacità (AFC) 1
-del 25 ottobre 2006 (Stato 27 dicembre 2006)
 
-Entrata in vigore: 1° gennaio 2007
+Ordinanza della SEFRI**[^1]**<br>sulla formazione professionale di base<br>Meccanica di macchine agricole/Meccanico di macchine agricole con attestato federale di capacità (AFC)
 
-RU 2006 5683
-1
-Questa O non è pubblicata nella RU né nella RS. Può essere ottenuta presso l’Ufficio
-federale delle costruzioni e della logistica, Vendita di pubblicazioni federali, 3003 Berna,
-www.bundespublikationen.ch. Il testo è pubblicato su Internet all’indirizzo
-www.bbt.admin.ch.
+del 25 ottobre 2006 (Stato 1° gennaio 2013) (Stato 1° gennaio 2013)
 
-1
+| 43905 | Meccanica di macchine agricole AFC/ Meccanico di macchine agricole AFC |
+|---|---|
+|  | Landmaschinenmechanikerin EFZ/ Landmaschinenmechaniker EFZ |
+|  | Mécanicienne en machines agricoles CFC/ Mécanicien en machines agricoles CFC |
 
-412.101.220.34
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con il Segreteria di Stato dell’economia,
 
-2
+visto l’articolo 19 della legge federale del 13 dicembre 2002[^2] sulla formazione professionale (LFPr);<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione <br>professionale (OFPr);<br>visto l’articolo 50 dell’ordinanza 1 del 10 maggio 2000[^4] concernente la legge <br>sul lavoro (OLL 1),
 
-Istruzione speciale
+ordina:
+
+# Sezione 1: Oggetto e durata
+
+###### Art. 1 Denominazione e profilo professionale
+
+<sup>1</sup> La denominazione professionale è meccanica di macchine agricole AFC/meccanico di macchine agricole AFC.
+
+<sup>2</sup>
+
+Il profilo professionale del meccanico di macchine agricole AFC implica in particolare i seguenti comportamenti, capacità e conoscenze:
+
+- a. esecuzione di lavori di manutenzione, assistenza e riparazione su macchine e apparecchi di tecnica agricola e di rami affini;
+- b. delimitazione e risoluzione sistematica di problemi complessi e specifici delle macchine;
+- c. esecuzione di adeguamenti su macchine e apparecchi secondo le esigenze specifiche del cliente;
+- d. impegno a livello ecologico e capacità di stabilire relazioni corrette e adeguate con superiori, collaboratori e clienti. Talento nell’apprendimento, nello svolgimento di compiti organizzativi e pianificatori, nonché nell’applicazione di soluzioni economicamente adeguate. Flessibilità e autonomia appropriate.
+
+###### Art. 2 Durata e inizio
+
+<sup>1</sup> La formazione professionale di base dura quattro anni.
+
+<sup>2</sup> L’inizio della formazione professionale di base segue il calendario scolastico della relativa scuola professionale.
+
+# Sezione 2: Obiettivi ed esigenze
+
+###### Art. 3 Competenze
+
+<sup>1</sup> Gli obiettivi e le esigenze della formazione professionale di base sono espressi sotto forma di competenze operative secondo gli articoli da 4 a 6.
+
+<sup>2</sup> Essi valgono per tutti i luoghi di formazione.
+
+###### Art. 4 Competenza professionale
+
+La competenza professionale comprende conoscenze e capacità nei seguenti ambiti:
+
+- a. basi comuni;
+- b. lavori professionali comuni;
+- c. lavori professionali specifici del meccanico di macchine agricole.
+
+###### Art. 5 Competenza metodologica
+
+La competenza metodologica comprende conoscenze e capacità nei seguenti ambiti:
+
+- a. metodologia d’apprendimento;
+- b. metodologia di colloquio;
+- c. metodologia di lavoro.
+
+###### Art. 6 Competenza sociale e personale
+
+La competenza sociale e personale comprende conoscenze e capacità nei seguenti ambiti:
+
+- a. competenza personale;
+- b. competenza relazionale;
+- c. senso di responsabilità.
+
+# Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+
+###### Art. 7
+
+<sup>1</sup> All’inizio della formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+
+<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+
+<sup>3</sup> In deroga all’articolo 47 lettere a, b e d OLL 1, le persone in formazione possono essere coinvolte, a dipendenza del loro stato di formazione, per il servizio e la manutenzione di impianti, come macchine, motori d’avviamento, impianti di trasporto e la manipolazione di utensili che comportano un notevole pericolo d’infortunio.
+
+Le persone in formazione possono inoltre essere coinvolte per lavori comportanti un notevole pericolo d’incendio, di esplosione, d’infortunio, di malattia o d’intossicazione.
+
+Esse possono altresì occuparsi del servizio e della manutenzione di recipienti a pressione con contenuto nocivo, infiammabile o esplosivo.
+
+Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, adeguate al più elevato pericolo d’infortunio; esse devono riflettersi negli obiettivi di valutazione concernenti la sicurezza sul lavoro e la protezione della salute.
+
+# Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
+
+###### Art. 8 Parti svolte dai luoghi di formazione
+
+<sup>1</sup> La formazione professionale pratica si svolge in media su circa quattro giorni alla settimana per tutta la durata della formazione professionale di base.
+
+<sup>2</sup>
+
+L’insegnamento scolastico obbligatorio comprende 1575 lezioni. Le lezioni sono ripartite nel modo seguente:
+
+- a. per l’insegnamento professionale: 920 lezioni;
+- b. per gli insegnamenti di cultura generale: 480 lezioni;
+- c. per l’insegnamento dello sport:175 lezioni.
+
+<sup>3</sup> I corsi interaziendali hanno una durata minima di 36 e massima di 38 giornate di 8 ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
+
+###### Art. 9 Lingua d’insegnamento
+
+<sup>1</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
+
+<sup>2</sup> È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra lingua nazionale o in inglese.
+
+<sup>3</sup> I Cantoni possono autorizzare altre lingue d’insegnamento.
+
+# Sezione 5: Piano di formazione e cultura generale
+
+###### Art. 10 Piano di formazione
+
+<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione, redatto dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+
+<sup>2</sup>
+
+Esso specifica le competenze operative di cui agli articoli da 4 a 6 come segue:
+
+- a. spiega la loro rilevanza per la formazione professionale di base;
+- b. definisce il tipo di comportamento atteso in determinate situazioni operative sul posto di lavoro;
+- c. precisa le competenze operative mediante obiettivi di valutazione concreti;
+- d. rapporta coerentemente le competenze alle procedure di qualificazione, di cui precisa le modalità.
+
+<sup>3</sup>
+
+Il piano di formazione stabilisce inoltre:
+
+- a. la struttura curricolare della formazione professionale di base;
+- b. l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata della formazione di base;
+- c. i campi di qualificazione menzionati nel certificato delle note di cui all’articolo 21 capoverso 3 e rilevanti per le ripetizioni di cui all’articolo 19;
+- d. le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+
+<sup>4</sup> Al piano di formazione è allegato l’elenco della documentazione concernente la realizzazione della formazione professionale di base per meccanici di macchine agricole con indicazione di titolo, data e centro di distribuzione.
+
+###### Art. 11 Cultura generale
+
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+
+# Sezione 6: Requisiti per gli operatori della formazione nell’azienda di tirocinio
+
+###### Art. 12 Requisiti professionali minimi richiesti ai formatori
+
+I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+
+- a. diploma della formazione professionale superiore di livello terziario nell’ambito della tecnica degli apparecchi a motore, delle macchine agricole o edili;
+- b. attestato federale di capacità di meccanico di macchine agricole qualificato con almeno due anni di pratica professionale nel campo d’insegnamento;
+- c. attestato federale di capacità di professioni affini e almeno cinque anni di pratica professionale nel campo d’insegnamento.
+
+###### Art. 13 Numero massimo di persone in formazione
+
+<sup>1</sup>
+
+In un’azienda può svolgere il tirocinio una persona in formazione se:
+
+- a. è occupato al 100 per cento un formatore qualificato; oppure
+- b. sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+
+<sup>2</sup> Quando una persona arriva all’ultimo anno della formazione professionale di base, un’altra persona in formazione può iniziare il tirocinio.
+
+<sup>3</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in più.
+
+<sup>4</sup> È considerato specialista il titolare di un attestato di capacità nel campo della persona in formazione o chi dispone di una qualifica equivalente.
+
+<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione per le aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+
+# Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+
+###### Art. 14 Documentazione dell’apprendimento in azienda
+
+<sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
+
+<sup>2</sup> Il formatore controlla e firma tale documentazione almeno una volta al semestre e la discute con la persona in formazione.
+
+<sup>3</sup> Ogni semestre il formatore rileva in un rapporto scritto il livello raggiunto dalla persona in formazione.
+
+###### Art. 15 Documentazione delle prestazioni nella formazione scolastica e nella formazione di base organizzata dalla scuola
+
+Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
+
+# Sezione 8: Procedura di qualificazione
+
+###### Art. 16 Ammissione
+
+<sup>1</sup>
+
+È ammesso alla procedura di qualificazione chi ha assolto la formazione professionale di base:
+
+- a. secondo le disposizioni della presente ordinanza;
+- b. in un istituto di formazione autorizzato dal Cantone; oppure
+- c. al di fuori di un ciclo di formazione regolare e dimostra di soddisfare i requisiti per l’esame finale.
+
+<sup>2</sup> Dell’esperienza professionale richiesta per l’ammissione a una procedura di qualificazione di cui all’articolo 32 OFPr devono essere stati svolti almeno due anni nel ramo delle macchine agricole.
+
+###### Art. 17 Oggetto, durata e svolgimento
+
+<sup>1</sup> Nella procedura di qualificazione si deve dimostrare di aver acquisito le competenze di cui agli articoli da 4 a 6.
+
+<sup>2</sup>
+
+Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
+
+- a. esame parziale (nel quarto semestre)
+- L’esame dura da 10 a 12 ore.
+- b. lavoro pratico
+- L’esame dura da 10 a 12 ore. La persona in formazione deve dimostrare di sapere eseguire, in modo professionalmente corretto e adeguato alle necessità e alla situazione, le attività richieste nell’ambito di un lavoro prestabilito o in situazioni date.
+- c. conoscenze professionali
+- Le conoscenze professionali sono verificate tramite un esame della durata complessiva di quattro ore; l’esame orale ha una durata massima di un’ora. La nota scolastica relativa all’insegnamento professionale è data dalla media di tutte le note semestrali nelle materie basi/lavori professionali 1 e basi/lavori professionali 2. La nota scolastica rientra nel campo di qualificazione «conoscenze professionali».
+- d. cultura generale
+- Per l’esame finale nel campo di qualificazione «cultura generale» fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+
+###### Art. 18 Superamento
+
+<sup>1</sup>
+
+L’esame finale è superato se:
+
+- a. per il campo di qualificazione «esame parziale» viene attribuito il 4 o una nota superiore;
+- b. per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una nota superiore; e
+- c. la nota complessiva raggiunge o supera il 4.
+
+<sup>2</sup> La nota complessiva è data dalla media delle note ponderate dei singoli campi di qualificazione ed è arrotondata a un decimale.
+
+<sup>3</sup>
+
+Per il calcolo della nota complessiva valgono i campi di qualificazione con la seguente ponderazione:
+
+- a. esame parziale: conta una volta sola;
+- b. lavoro pratico: conta doppio;
+- c. conoscenze professionali: conta una volta sola;
+- d. cultura generale: conta una volta sola.
+
+###### Art. 19 Ripetizioni
+
+<sup>1</sup> La ripetizione delle procedure di qualificazione è disciplinata dall’articolo 33 OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto interamente.
+
+<sup>2</sup> Qualora si ripeta la procedura di qualificazione senza frequentare nuovamente la scuola professionale, resta valida la nota scolastica relativa all’insegnamento professionale conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, fa stato la nuova nota scolastica.
+
+###### Art. 20 Caso particolare
+
+Per le persone che hanno assolto la formazione diversamente da quanto disciplinato dalla presente ordinanza, si terrà in considerazione il campo di qualificazione «conoscenze professionali» senza la nota scolastica relativa all’insegnamento professionale.
+
+# Sezione 9: Attestazioni e titolo
+
+###### Art. 21 Attestato federale di capacità
+
+<sup>1</sup> Chi ha superato la procedura di qualificazione, riceve l’attestato federale di capacità (AFC).
+
+<sup>2</sup> L’attestato federale di capacità conferisce al titolare il diritto di avvalersi della designazione legalmente protetta di «meccanica di macchine agricole AFC/meccanico di macchine agricole AFC».
+
+<sup>3</sup> Nel certificato delle note figurano la nota complessiva e le note di ogni campo di qualificazione.
+
+# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità <br>per meccanici di macchine agricole AFC
+
+###### Art. 22
+
+<sup>1</sup>
+
+La Commissione svizzera per lo sviluppo professionale e la qualità per meccanici di macchine agricole AFC ha la seguente composizione:
+
+- a. da due a cinque rappresentanti dell’Unione svizzera del metallo (USM);
+- b. da uno a due rappresentanti dell’Associazione svizzera dell’industria delle macchine edili;
+- c. un rappresentante dell’Associazione svizzera dei docenti di materie professionali di macchine agricole, apparecchi a motore e macchine edili;
+- d. un rappresentante delle parti sociali;
+- e. un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
+
+<sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
+
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^7] sulle commissioni. Essa si autocostituisce.
+
+<sup>4</sup>
+
+La Commissione ha i seguenti compiti:
+
+- a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 10 agli sviluppi economici, tecnologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Le modifiche devono essere approvate dai rappresentanti della Confederazione e dei Cantoni di cui al capoverso 1 lettera e;
+- b. richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa, segnatamente le competenze di cui agli articoli da 4 a 6.
+
+# Sezione 11: Disposizioni finali
+
+###### Art. 23 Abrogazione del diritto previgente
+
+<sup>1</sup>
+
+Sono abrogati:
+
+- a. il regolamento del 22 aprile 1991[^8] concernente il tirocinio e l’esame finale di tirocinio per meccanici di macchine agricole;
+- b. il programma del 22 aprile 1991[^9] per l’insegnamento professionale dei meccanici di macchine agricole.
+
+<sup>2</sup> L’approvazione del regolamento dell’11 giugno 1991 concernente i corsi d’introduzione per meccanici di macchine agricole è revocata.
+
+###### Art. 24 Disposizioni transitorie
+
+<sup>1</sup> Le persone che hanno iniziato la formazione di meccanico di macchine agricole prima del 1° gennaio 2007 la portano a termine in base al diritto previgente.
+
+<sup>2</sup> Fino al 31 dicembre 2013, chi ripete l’esame finale di tirocinio per meccanico di macchine agricole viene valutato, su richiesta, in base al diritto previgente.
+
+###### Art. 25 Entrata in vigore
+
+<sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2007.
+
+<sup>2</sup> Le disposizioni concernenti l’esame parziale (art. 17 cpv. 2 lett. a) entrano in vigore il 1° gennaio 2009, quelle concernenti la procedura di qualificazione, le attestazioni e il titolo (art. 16, art. 17 cpv. 2 lett. b, c e d nonché art. da 18 a 21) entrano in vigore il 1° gennaio 2011.
+
+[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RS 822.111
+[^5]: SR 412.101.241
+[^6]: RS 412.101.241
+[^7]: RS 172.31
+[^8]: FF 1991 III 984
+[^9]: FF 1991 III 984
