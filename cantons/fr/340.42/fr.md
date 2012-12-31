@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.42"
 title: "Verordnung über das Amt für Bewährungshilfe"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/28816/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/28820/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6100"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Ordonnance
 du 6 octobre 2008
 
 concernant le Service de probation
-
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 93 à 95 et 376 du code pénal suisse (CP) ;
 Vu l’article 2 de la loi du 6 octobre 2006 d’application du code pénal
@@ -23,12 +22,17 @@ Sur la proposition de la Direction de la sécurité et de la justice,
 
 Arrête :
 Art. 1
+
 Objet
+
 La présente ordonnance précise les tâches confiées au Service de probation
 (ci-après : le Service) en application du droit fédéral et du droit cantonal.
 Art. 2
+
 Tâches générales
+
 1 Le Service exerce, en matière de probation, toutes les tâches prévues par
+
 le droit fédéral et le droit cantonal. En particulier :
 a) il garantit l’application de l’assistance de probation et des règles de
 conduite (cf. art. 44 et 94 CP) ordonnées par les autorités judiciaires et
@@ -54,18 +58,13 @@ Service de probation – O
 3 Il autorise et encadre les visiteurs des personnes détenues, conformément
 
 à la législation spéciale.
-Pour l’exécution de ses tâches, il collabore avec d’autres organes et
+4 Pour l’exécution de ses tâches, il collabore avec d’autres organes et
 spécialistes, essentiellement avec les autorités judiciaires, le Service de
 l’application des sanctions pénales et des prisons, les établissements
 d’exécution ainsi qu’avec les autorités de probation des autres cantons.
-4
-
 Art. 3
-
 Assistance continue
-
 1 L’assistance continue a pour but d’assurer une cohérence et une continuité
-
 à long terme dans le suivi psychosocial de la personne lors de toutes les
 phases de la procédure pénale. Elle consiste à fournir un accompagnement
 personnalisé et à dégager des axes de travail et des objectifs d’intervention,
@@ -79,15 +78,12 @@ sanctions pénales et des prisons et l’établissement d’exécution.
 détention avant jugement, de travail externe et de travail et de logement
 externes.
 4 Il participe à l’élaboration du plan d’exécution de la sanction.
+
 Art. 4
-
 Assistance matérielle
-
 1 L’assistance matérielle des personnes en détention ou sous assistance de
-
 probation est régie par la législation sur l’aide sociale (cf. art. 96 CP).
 2 Toutefois, au besoin, le Service fournit aux personnes en détention ou
-
 sous assistance de probation une aide matérielle ponctuelle, en espèces
 (aide financière immédiate) ou en nature (p. ex. mise à leur disposition d’un
 garde-meuble).
@@ -95,27 +91,24 @@ Art. 5
 
 Informations
 
-1 Le Service informe la justice de paix compétente lorsque la situation de la
+1…
 
-personne détenue ou libérée exige qu’une mesure de surveillance soit prise
-en application de l’article 371 du code civil suisse.
-2 Le Service collabore, dans son domaine d’activité, à l’information
+Le Service collabore, dans son domaine d’activité, à l’information
 générale du public, des instances spécialisées, des lieux de formation et
 d’autres organisations concernées.
 3 Il participe à la réflexion sur la politique pénitentiaire et contribue au
 développement de celle-ci.
 2
 
-Service de probation – O
+2
 
-Art. 6
+Service de probation – O
 
 340.42
 
+Art. 6
 Communication de données
-
 1 Lorsque les personnes détenues sont soumises à l’assistance de probation
-
 ou à des règles de conduite, les autorités judiciaires communiquent au
 Service une copie des jugements (dispositifs écrits, jugements rédigés
 entrés en force, ordonnances pénales entrées en force) ainsi que des
@@ -126,12 +119,8 @@ partie du dossier judiciaire.
 sans tarder le Service de probation de la libération prochaine des personnes
 détenues pour lesquelles un mandat de probation est prévu.
 Art. 7
-
 Accès aux établissements de détention
-
-1
-
-Les collaborateurs et collaboratrices du Service ont libre accès aux
+1 Les collaborateurs et collaboratrices du Service ont libre accès aux
 Etablissements de Bellechasse et aux prisons pour s’entretenir, en l’absence
 de tiers, avec les personnes condamnées.
 2 Ces entretiens ont lieu conformément aux dispositions applicables à
@@ -143,9 +132,7 @@ Conseil d’Etat et de la Chancellerie d’Etat (OADir) (RSF 122.0.12) est
 modifiée comme il suit :
 …
 Art. 9
-
 Abrogation
-
 Le règlement du 10 décembre 1973 concernant le Service de probation
 (RSF 340.42) est abrogé.
 Art. 10
