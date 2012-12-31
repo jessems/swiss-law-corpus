@@ -3,17 +3,19 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/112110/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/112122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "pdf"
 ---
+
+Kanton Zug
 
 412.111
 
 Verordnung
 zum Schulgesetz *
-Vom 7. Juli 1992 (Stand 1. August 2011)
+Vom 7. Juli 1992 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Schulgesetzes vom 27. September 19901),
@@ -34,17 +36,18 @@ Bezeichnungen und Begriffe
 1
 Soweit in diesem Erlass nur weibliche oder männliche Bezeichnungen gebraucht werden, gelten sie auch für das andere Geschlecht.
 2
-Unter dem Begriff Eltern sind die oder der Inhaber der elterlichen Gewalt
+Unter dem Begriff Eltern sind die oder der Inhaber der elterlichen Sorge
 oder auch Pflegeeltern zu verstehen, soweit die Vertretung der Eltern zur
-Erfüllung ihrer Aufgabe angezeigt ist und keine abweichenden Anordnungen der Inhaber der elterlichen Gewalt vorliegen (Art. 300 ZGB).
+Erfüllung ihrer Aufgabe angezeigt ist und keine abweichenden Anordnungen der Inhaber der elterlichen Sorge vorliegen (Art. 300 ZGB2)). *
 3
 Unter dem Begriff Schule sind die Vorschulstufe, die Primarstufe und die
 Sekundarstufe I zu verstehen, sofern nicht ausdrücklich eine Stufe oder eine
 Schulart ausgenommen ist.
-
 1)
+2)
 
 GS 412.11
+SR 210
 
 GS 24, 55
 
@@ -170,8 +173,7 @@ d) die Information der Eltern und die Zusammenarbeit mit ihnen;
 e) Kostenvoranschlag;
 f)
 die Bedeutung für den Kanton.
-§ 8bis *
-Schulaufsicht
+§ 8bis * Schulaufsicht
 1
 Die Schulaufsicht prüft die Einhaltung der gesetzlichen Bestimmungen sowie kantonaler Vorgaben an den gemeindlichen und privaten Schulen und
 beantragt der Direktion für Bildung und Kultur aufgrund der Ergebnisse allenfalls notwendige Massnahmen. Sie
@@ -333,8 +335,8 @@ auf Verlangen dem gesetzlichen Vertreter zuzustellen oder zu vernichten;
 c) er orientiert die Eltern über festgestellte Mängel oder Krankheiten, die
 eine ärztliche Behandlung, Überwachung oder weitere Abklärung als
 notwendig erscheinen lassen;
-d) in besonderen Fällen untersucht er auf Antrag des Schulpsychologischen Dienstes, eines Psychiaters, der Vormundschaftsbehörde, einer
-Fürsorgeinstitution oder einer Lehrperson einzelne Schüler auch ausserhalb der ordentlichen generellen Kontrolle;
+d) * in besonderen Fällen untersucht er auf Antrag des Schulpsychologischen Dienstes, eines Psychiaters, der Kindes- und Erwachsenenschutzbehörde (KESB), einer Fürsorgeinstitution oder einer Lehrperson einzelne Schüler auch ausserhalb der ordentlichen generellen
+Kontrolle;
 e) er führt Impfungen und ausserordentliche Untersuchungen nach Weisungen der Gesundheitsdirektion durch.
 2
 Der Schularzt erstattet nach Ende eines Schuljahres der gemeindlichen
@@ -409,7 +411,7 @@ b) * bei schulischen Fragestellungen auf der Sekundarstufe II durch den
 zuständigen Rektor oder Schulleiter auf Antrag der Lehrperson, den
 Ausbildungs- oder Berufsberater, den Geschäftsführer oder den Case
 Manager des Bildungsnetzes Zug jeweils nach Rücksprache mit den
-Erziehungsberechtigten bzw. dem mündigen Schüler oder Lernenden;
+Erziehungsberechtigten bzw. dem volljährigen Schüler oder Lernenden;
 c) * bei erzieherischen Fragestellungen durch die Erziehungsberechtigten.
 3
 …*
@@ -449,10 +451,7 @@ Das Didaktische Zentrum ist die kantonale Dokumentations- und Verleihstelle für
 Es steht allen Lehrpersonen der Schulen im Kanton Zug, den gemeindlichen und kantonalen Erziehungsbehörden, den zugerischen und den an der
 Pädagogischen Hochschule Zentralschweiz Zug Studierenden sowie im
 Rahmen des bestehenden Angebotes auch den Kursleitern der Erwachsenenbildungsinstitutionen im Kanton Zug zur Verfügung. *
-§ 22bis *
-
-…
-
+§ 22bis * …
 § 23 *
 Lehrberechtigung
 1
@@ -490,7 +489,7 @@ Die Gemeinden können bei Vorliegen entsprechender Gründe der Direktion für Bi
 2
 Diese entscheidet über einen allfälligen Entzug und gibt nach Rechtskraft
 ihres Entscheides im Sinne von Art. 12bis der Interkantonalen Vereinbarung
-über die Anerkennung von Ausbildungsabschlüssen 1) dem Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
+über die Anerkennung von Ausbildungsabschlüssen1) dem Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
 dazu folgende Personendaten bekannt:
 a) Name der Lehrperson
 b) Datum des Lehrdiploms
@@ -770,6 +769,7 @@ GS 21, 151
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+07.07.1992
 11.07.1995
 11.07.1995
 11.07.1995
@@ -805,9 +805,9 @@ Beschluss
 21.08.2007
 21.08.2007
 21.08.2007
-21.08.2007
 
 Inkrafttreten
+01.08.1992
 01.08.1995
 01.08.1995
 01.08.1995
@@ -843,9 +843,9 @@ Inkrafttreten
 01.08.2007
 01.08.2007
 01.08.2007
-01.08.2007
 
 Element
+Erlass
 § 6 Abs. 1, a)
 § 6 Abs. 4
 § 6 Abs. 5
@@ -881,9 +881,9 @@ Erlasstitel
 § 19 Abs. 2
 § 19 Abs. 3
 § 19 Abs. 4
-§ 20
 
 Änderung
+Erstfassung
 geändert
 aufgehoben
 aufgehoben
@@ -919,9 +919,9 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 
 GS Fundstelle
+GS 24, 55
 GS 25, 147
 GS 25, 147
 GS 25, 147
@@ -937,7 +937,6 @@ GS 28, 949
 GS 29, 199
 GS 29, 199
 GS 29, 199
-GS 29, 309
 GS 29, 309
 GS 29, 309
 GS 29, 309
@@ -968,6 +967,7 @@ Beschluss
 21.08.2007
 21.08.2007
 21.08.2007
+21.08.2007
 15.01.2008
 15.01.2008
 15.01.2008
@@ -1001,12 +1001,11 @@ Beschluss
 12.07.2011
 12.07.2011
 12.07.2011
-12.07.2011
-12.07.2011
 
 20
 
 Inkrafttreten
+01.08.2007
 01.08.2007
 01.08.2007
 01.08.2007
@@ -1045,10 +1044,9 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
-01.08.2011
-01.08.2011
 
 Element
+§ 20
 § 21 Abs. 2
 § 22 Abs. 2
 § 25
@@ -1087,10 +1085,9 @@ Titel 10.
 § 18 Abs. 2
 § 18 Abs. 2, a)
 § 18 Abs. 2, b)
-§ 18 Abs. 2, c)
-§ 18 Abs. 3
 
 Änderung
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -1129,10 +1126,9 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
-eingefügt
-aufgehoben
 
 GS Fundstelle
+GS 29, 309
 GS 29, 309
 GS 29, 309
 GS 29, 309
@@ -1171,15 +1167,53 @@ GS 31, 197
 GS 31, 197
 GS 31, 197
 GS 31, 197
+
+412.111
+Beschluss
+12.07.2011
+12.07.2011
+27.11.2012
+27.11.2012
+27.11.2012
+
+Inkrafttreten
+01.08.2011
+01.08.2011
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+§ 18 Abs. 2, c)
+§ 18 Abs. 3
+§ 2 Abs. 2
+§ 13 Abs. 1, d)
+§ 18 Abs. 2, b)
+
+Änderung
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+
+GS Fundstelle
 GS 31, 197
 GS 31, 197
+GS 31, 687
+GS 31, 687
+GS 31, 687
+
+21
 
 412.111
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
 Erlasstitel
 § 1 Abs. 2
+§ 2 Abs. 2
 § 3 Abs. 3
 § 4 Abs. 1
 § 4 Abs. 2
@@ -1207,17 +1241,19 @@ Titel 2bis.
 § 11bis
 § 11ter
 § 11ter Abs. 2
+§ 13 Abs. 1, d)
 § 13 Abs. 2
 § 14 Abs. 3
 § 15
 § 15 Abs. 2
-§ 16
-§ 17
-§ 18 Abs. 1, a)
+
+22
 
 Beschluss
+07.07.1992
 21.08.2007
 21.08.2007
+27.11.2012
 21.08.2007
 21.08.2007
 21.08.2007
@@ -1245,17 +1281,17 @@ Beschluss
 15.01.2008
 15.01.2008
 16.11.2010
+27.11.2012
 21.08.2007
 21.08.2007
 18.09.2001
 19.12.2006
-19.12.2006
-19.12.2006
-12.07.2011
 
 Inkrafttreten
+01.08.1992
 01.08.2007
 01.08.2007
+01.01.2013
 01.08.2007
 01.08.2007
 01.08.2007
@@ -1283,15 +1319,15 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2011
+01.01.2013
 01.08.2007
 01.08.2007
 22.09.2001
 23.12.2006
-23.12.2006
-23.12.2006
-01.08.2011
 
 Änderung
+Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -1323,15 +1359,15 @@ eingefügt
 aufgehoben
 geändert
 geändert
-totalrevidiert
 geändert
 totalrevidiert
-aufgehoben
 geändert
 
 GS Fundstelle
+GS 24, 55
 GS 29, 309
 GS 29, 309
+GS 31, 687
 GS 29, 309
 GS 29, 309
 GS 29, 309
@@ -1359,18 +1395,17 @@ GS 29, 623
 GS 29, 623
 GS 29, 623
 GS 30, 691
+GS 31, 687
 GS 29, 309
 GS 29, 309
 GS 27, 201
 GS 28, 949
-GS 28, 949
-GS 28, 949
-GS 31, 197
-
-21
 
 412.111
 Element
+§ 16
+§ 17
+§ 18 Abs. 1, a)
 § 18 Abs. 1, b)
 § 18 Abs. 1, c)
 § 18 Abs. 1, d)
@@ -1378,6 +1413,7 @@ Element
 § 18 Abs. 1, f)
 § 18 Abs. 2
 § 18 Abs. 2, a)
+§ 18 Abs. 2, b)
 § 18 Abs. 2, b)
 § 18 Abs. 2, c)
 § 18 Abs. 3
@@ -1406,15 +1442,10 @@ Element
 Titel 10.
 § 36 Abs. 1
 § 36 Abs. 2, a)
-§ 36 Abs. 2, h)
-§ 36 Abs. 2, h)
-§ 37 Abs. 1
-§ 37 Abs. 2, b)
-§ 38
-
-22
 
 Beschluss
+19.12.2006
+19.12.2006
 12.07.2011
 12.07.2011
 12.07.2011
@@ -1423,6 +1454,8 @@ Beschluss
 12.07.2011
 12.07.2011
 12.07.2011
+12.07.2011
+27.11.2012
 12.07.2011
 21.08.2007
 12.07.2011
@@ -1450,13 +1483,10 @@ Beschluss
 15.01.2008
 15.01.2008
 21.08.2007
-15.01.2008
-09.12.2008
-15.01.2008
-15.01.2008
-08.04.1997
 
 Inkrafttreten
+23.12.2006
+23.12.2006
 01.08.2011
 01.08.2011
 01.08.2011
@@ -1465,6 +1495,8 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
+01.08.2011
+01.01.2013
 01.08.2011
 01.08.2007
 01.08.2011
@@ -1492,13 +1524,11 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.08.2007
-01.01.2008
-01.12.2008
-01.01.2008
-01.01.2008
-01.01.1998
 
 Änderung
+totalrevidiert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1507,6 +1537,7 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -1534,13 +1565,10 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
 
 GS Fundstelle
+GS 28, 949
+GS 28, 949
 GS 31, 197
 GS 31, 197
 GS 31, 197
@@ -1549,6 +1577,8 @@ GS 31, 197
 GS 31, 197
 GS 31, 197
 GS 31, 197
+GS 31, 197
+GS 31, 687
 GS 31, 197
 GS 29, 309
 GS 31, 197
@@ -1576,12 +1606,43 @@ GS 29, 199
 GS 29, 623
 GS 29, 623
 GS 29, 309
+
+23
+
+412.111
+Element
+§ 36 Abs. 2, h)
+§ 36 Abs. 2, h)
+§ 37 Abs. 1
+§ 37 Abs. 2, b)
+§ 38
+
+24
+
+Beschluss
+15.01.2008
+09.12.2008
+15.01.2008
+15.01.2008
+08.04.1997
+
+Inkrafttreten
+01.01.2008
+01.12.2008
+01.01.2008
+01.01.2008
+01.01.1998
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+
+GS Fundstelle
 GS 29, 623
 GS 29, 1033
 GS 29, 623
 GS 29, 623
 GS 25, 563
-
-412.111
-
-23
