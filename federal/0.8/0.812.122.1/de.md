@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Übereinkommen vom 16. November 1989 gegen Doping (mit Anhang)"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 22. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 5. November 1992
 In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 1. Januar 2012)
+(Stand am 1. Januar 2013)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die anderen Vertragsstaaten
@@ -560,7 +560,7 @@ Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Anhang6
 
-Liste der verbotenen Wirkstoffe und Methoden 2010/Welt-AntiDoping-Code: jederzeit verbotene Wirkstoffe und Methoden (in
+Liste der verbotenen Wirkstoffe und Methoden 2013/Welt-AntiDoping-Code: Jederzeit verbotene Wirkstoffe und Methoden (in
 und ausserhalb von Wettkämpfen)
 
 6
@@ -568,8 +568,8 @@ und ausserhalb von Wettkämpfen)
 12
 
 Dieser Anhang wird in der AS nicht veröffentlicht und ist daher in der vorliegenden
-Sammlung nicht enthalten. Er ist beim Bundesamt für Sport BASPO, 2532 Magglingen
-erhältlich (siehe 2011 339, 2012 433).
+Sammlung nicht enthalten. Er ist beim Bundesamt für Sport BASPO, 2532 Magglingen,
+erhältlich (siehe 2013 841).
 
 0.812.122.1
 
