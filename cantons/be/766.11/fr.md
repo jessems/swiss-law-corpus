@@ -3,197 +3,240 @@ jurisdiction: "BE"
 number: "766.11"
 title: "Kantonale Rohrleitungsverordnung"
 lang: "fr"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/106175/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/106182/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20215"
 format: "pdf"
 ---
 
+1
+
 766.11
-14 octobre 1998
 
 Ordonnance
 cantonale sur les installations de transport par conduites (OCTC)
+du 24.10.2012 (état au 01.01.2013)
+
 Le Conseil-exécutif du canton de Berne,
-vu l'article 52, 3e alinéa de la loi fédérale du 4 octobre 1963 sur les installations de transport par conduites
-de combustibles ou carburants liquides ou gazeux (loi sur les installations de transport par conduites) [RS
-746.1] et l'article 72, 1er alinéa de l'ordonnance fédérale du 11 septembre 1968 sur les installations de
-transport par conduites [RS 746.11],
-sur proposition de la Direction des travaux publics, des transports et de l'énergie,
+vu l’article 42, alinéa 1 et l’article 52, alinéa 3 de la loi fédérale du 4 octobre
+1963 sur les installations de transport par conduites de combustibles ou
+carburants liquides ou gazeux (loi sur les installations de transport par
+conduites, LITC)1) et l’article 28 de l’ordonnance fédérale du 2 février 2000 sur
+les installations de transport par conduites (OITC) 2), ainsi que l’article 5, alinéa
+3 de l’ordonnance fédérale du 4 avril 2007 concernant les prescriptions de
+sécurité pour les installations de transport par conduites (OSITC) 3),
+sur proposition de la Direction des travaux publics, des transports et de
+l’énergie,
 arrête:
-I. Dispositions générales
-Article premier
-Champ d'application
-La présente ordonnance régit les tâches attribuées par la Confédération aux cantons en vertu de la
-législation sur les installations de transport par conduites, notamment le contrôle et la procédure
-d'autorisation concernant la construction et l'exploitation des installations de transport par conduites
-soumises à leur surveillance.
+
+1 Généralités
+Art. 1
+Objet
+1
+La présente ordonnance règle l’exécution de la législation fédérale sur les
+installations de transport par conduites dans la mesure où cette tâche est
+déléguée au canton.
 Art. 2
-Droit complémentaire
-La législation fédérale sur les installations de transport par conduites est applicable pour autant que la
-présente ordonnance n'en dispose pas autrement.
+Compétence
+1
+L’Office de la coordination environnementale et de l’énergie est compétente
+pour toutes les tâches et pouvoirs délégués au canton par la législation
+fédérale sur les installations de transport par conduites, à moins qu’un autre
+service ne soit désigné comme tel par la présente ordonnance.
+2
+
+Il prend position dans le cadre de la procédure fédérale d’approbation des
+plans.
+3
+
+Il peut faire appel à des tiers dûment qualifiés pour les examens techniques et
+tâches de surveillance.
+1)
+
+RS 746.1
+RS 746.11
+3)
+RS 746.12
+* Tableaux des modifications à la fin du document
+12-98
+2)
+
+766.11
+
+2
+
 Art. 3
-Règles techniques
-1 Les installations de transport par conduites seront réalisées conformément aux règles techniques
+Service d’alerte
+1
+La Police cantonale est le service cantonal d’alerte au sens de l’article 32,
+alinéa 2 LITC.
 
-reconnues.
-2 Sont en particulier considérées comme règles techniques au sens de la législation sur les installations
-
-de transport par conduites, les performances requises et les méthodes de calcul fixées dans les normes,
-directives et recommandations des services spécialisés et des associations professionnelles suisses.
-II. Compétences
+2 Autorisation de construire
 Art. 4
-Conseil-exécutif
-Le Conseil-exécutif est compétent pour les objections formulées contre les demandes de concession au
-sens des articles 2 ss de la loi sur les installations de transport par conduites [RS 746.1] (art. 6, 3e al. de
-cette dernière).
+Autorité compétente en matière d’autorisation
+1
+La compétence d’octroyer les autorisations de construire des installations de
+transport par conduites d’une pression de service de 1 bar au maximum est
+régie par la législation sur les constructions.
+2
+
+L’octroi des autorisations nécessaires à la construction de toutes les autres
+installations de transport par conduites relevant de la compétence du canton
+est du ressort de l’Office de la coordination environnementale et de l’énergie.
 Art. 5
-Office de la coordination environnementale et de l'énergie [Teneur du 26. 10. 2005]
-1 L'Office de la coordination environnementale et de l'énergie [Teneur du 26. 10. 2005]
+Procédure
+1
+La procédure d’autorisation de construire est régie par la législation sur les
+constructions et les dispositions ci-après.
+2
 
-–
+La demande est adressée directement à l’Office de la coordination
+environnementale et de l’énergie si elle relève de sa compétence. Celui-ci
+invitera la commune à prendre position.
+3
 
-exécute la mise à l'enquête publique des plans et la procédure d'opposition au sens de l'article 22
-de la loi sur les installations de transport par conduites [RS 746.1];
+L’autorité compétente en matière d’autorisation peut définir le contenu et la
+forme des documents de la demande.
+4
 
-–
+Les dispositions de l’OITC relatives au piquetage sont applicables en
+complément de l’article 16 du décret du 22 mars 1994 concernant la procédure
+d’octroi du permis de construire (DPC)1).
 
-est l'autorité à laquelle doivent être adressées les oppositions au sens de l'article 33, 1er alinéa
-de l'ordonnance fédérale sur les installations de transport par conduites [RS 746.11];
-
-–
-
-est l'autorité qui, au sens de l'article 42 de la loi sur les installations de transport par conduites,
-octroie les autorisations pour la construction et l'exploitation des installations placées sous
-surveillance cantonale;
-
-–
-
-est l'autorité qui, au sens de l'article 74 de l'ordonnance fédérale sur les installations de transport
-par conduites, est compétente pour l'approbation des constructions projetées par des tiers;
-
-–
-
-signale à l'autorité fédérale de surveillance les projets conformément à l'article 8 de l'ordonnance
-fédérale sur les installations de transport par conduites;
-
-–
-
-est l'autorité de surveillance des installations de transport par conduites qui, conformément aux
-articles 72 ss de l'ordonnance fédérale sur les installations de transport par conduites, sont
-placées sous surveillance cantonale ou qui ont été autorisées sous l'ancien droit.
-
-2 L'article 7 est réservé.
-
+3 Autorisation d’exploiter
 Art. 6
-Office de l'économie bernoise [Teneur du 26. 2. 2003]
-L'Office de l'économie bernoise [Teneur du 26. 2. 2003] est compétent pour la surveillance des installations
-de transport par conduites qui, en vertu de l'article 6, 1er alinéa de l'ordonnance fédérale sur les
-installations de transport par conduites [RS 746.11], ne sont pas soumises à la loi.
+Principe
+1
+Une autorisation générale d’exploiter peut être octroyée aux entreprises
+d’approvisionnement en énergie pour les gazoducs d’une pression de 1 bar au
+maximum.
+2
+
+Toutes les autres installations de transport par conduites nécessitent une
+autorisation d’exploiter liée à l’installation concernée.
+
+1)
+
+RSB 725.1
+
+3
+
+766.11
+
 Art. 7
-Délégation
-1 L'Office de la coordination environnementale et de l'énergie [Teneur du 26. 10. 2005] peut déléguer à des
+Procédure
+1
+L’Office de la coordination environnementale et de l’énergie peut définir le
+contenu et la forme des documents de la demande.
+2
 
-entreprises du gaz la compétence d'autoriser la construction et l'exploitation d'installations de transport par
-conduites d'une pression de service d'un bar au maximum ainsi que leur surveillance technique.
-2 En application de l'article 72, 2e et 3e alinéas de l'ordonnance fédérale sur les installations de transport
+Avant d’octroyer l’autorisation d’exploiter, il ordonne une épreuve de réception
+de l’installation ou une évaluation de la sécurité de l’entreprise
+d’approvisionnement en énergie.
+3
 
-par conduites [RS 746.11] , l'Office de la coordination environnementale et de l'énergie [Teneur du 26. 10.
-2005] peut déléguer le contrôle technique par voie de convention
-a
-
-à l'Inspection fédérale des pipelines pour les installations de transport par conduites dont la
-pression de service (pression de calcul) dépasse cinq bar,
-
-b
-
-à l'Inspection technique de l'industrie gazière suisse (ITIGS) de la Société suisse de l'industrie du
-gaz et des eaux (SSIGE) pour les installations de transport par conduites dont la pression de
-service (pression de calcul) ne dépasse pas cinq bar.
-
+Pour le reste, la procédure est régie par la loi du 23 mai 1989 sur la
+procédure et la juridiction administratives (LPJA)1).
 Art. 8
-Service cantonal d'alerte
-Le centre d'intervention de Berne de la police cantonale est le service d'alerte au sens de l'article 32, 2e
-alinéa de la loi sur les installations de transport par conduites [RS 746.1].
-III. Construction et exploitation des installations placées sous surveillance cantonale
+Conditions et charges
+1
+L’octroi de l’autorisation d’exploiter peut être assorti de conditions et charges
+et être limité dans le temps.
+2
+
+L’Office de la coordination environnementale et de l’énergie peut ordonner
+des inspections de l’exploitation et des contrôles de sécurité réguliers.
 Art. 9
-Généralités
-1 La construction et l'exploitation des installations placées sous surveillance cantonale (art. 42 de la loi sur
+Retrait de l’autorisation
+1
+Si une condition d’autorisation n’est plus remplie, l’Office de la coordination
+environnementale et de l’énergie peut retirer l’autorisation d’exploiter et
+ordonner la suspension de l’exploitation.
 
-les installations de transport par conduites [RS 746.1]) sont soumises à autorisation.
-2 Les demandes doivent être acceptées si elles sont conformes aux dispositions de la législation fédérale
-
-sur les installations de transport par conduites et aux autres prescriptions à examiner en procédure
-d'approbation.
-3 Les décisions rendues en matière de construction et d'exploitation d'installations de transport par
-
-conduites peuvent être contestées devant la Direction des travaux publics, des transports et de l'énergie.
-4 Au surplus, la procédure d'autorisation est régie par les dispositions de la loi de coordination [RSB
-
-724.1] et de la loi sur la procédure et la juridiction administratives [RSB 155.21].
-
+4 Dispositions transitoires et dispositions finales
 Art. 10
-Procédure d'autorisation de la construction
-1 Les demandes de construction d'installations de transport par conduites seront adressées à l'autorité
-
-compétente en la matière. Les articles 24 à 29 de l'ordonnance fédérale sur les installations de transport
-par conduites [RS 746.11], qui se rapportent au piquetage et aux documents de la requête, sont
-applicables par analogie. L'autorité compétente pour les autorisations peut fixer sous quelle forme il
-convient de présenter les documents de la demande.
-2 Les demandes de construction d'installations de transport par conduites seront publiées une fois dans
-
-les feuilles officielles cantonales et dans la feuille officielle d'avis. [Teneur du 25. 8. 2010]
-3 La publication officielle peut être remplacée par une communication personnelle de l'autorité compétente
-
-pour les autorisations si les personnes ayant qualité pour faire opposition sont peu nombreuses.
-4 Au surplus, les dispositions du décret concernant la procédure d'octroi du permis de construire [RSB
-
-725.1] sont applicables par analogie à la procédure d'autorisation.
-
-Art. 11
-Permis d'exploitation
-1 Les demandes d'exploitation d'installations de transport par conduites seront adressées à l'autorité
-
-compétente en la matière. L'article 45 de l'ordonnance fédérale sur les installations de transport par
-conduites [RS 746.11] est applicable par analogie.
-2 Les permis d'exploitation seront délivrés pour une durée de 50 ans au plus.
-3 L'Office de la coordination environnementale et de l'énergie [Teneur du 26. 10. 2005] ou le service qu'il
-
-désigne procède à un récolement avant la mise en service.
-Art. 12
-Demandes de prorogation
-Les demandes de prorogation des permis d'exploitation seront déposées au moins six mois avant qu'ils
-n'expirent.
-IV. Dispositions transitoire et finales
-Art. 13
 Disposition transitoire
-La présente ordonnance est applicable à toutes les procédures en suspens.
-Art. 14
-Abrogation de textes législatifs
-L'arrêté du Conseil-exécutif du 13 août 1965 concernant les installations de transport par conduites de
-combustibles ou carburants liquides ou gazeux, installations sous surveillance cantonale est abrogé.
-Art. 15
-Modification de textes législatifs
-L'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale [RSB 154.21] est
-modifiée comme suit:
-Art. 16
-Entrée en vigueur
-La présente ordonnance entre en vigueur cinq jours après sa publication dans le Recueil officiel des lois
-bernoises (ROB).
-Berne, 14 octobre 1998
-Au nom du Conseil-exécutif,
-le président: Annoni
-le chancelier: Nuspliger
-Appendice
-14.10.1998 O
-ROB 98–74; en vigueur dès le 28. 12. 1998
-Modifications
+1
+Dès l’entrée en vigueur de la présente ordonnance, les autorisations
+générales de construire octroyées aux entreprises d’approvisionnement en
+énergie ne sont plus valables pour la construction de nouvelles installations de
+transport par conduites ou la modification d’installations de transport par
+conduites existantes.
+2
 
-26.2.2003 O
-ROB 03–31 (II.); O sur l'organisation et les tâches de la Direction de l'économie publique (O d'organisation
-ECO, OO ECO); en vigueur dès le 1. 5. 2003
-26.10.2005 O
-ROB 05–129 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et
-de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
-25.8.2010 O
-ROB 10–68 (II.); O sur les communes (OCo); en vigueur dès le 1. 11. 2010
+Elles restent valables pour les installations de transport par conduites déjà
+réalisées ou en cours de réalisation au moment de l’entrée en vigueur de la
+présente ordonnance.
+Art. 11
+Abrogation d’un acte législatif
+1
+L’ordonnance cantonale du 14 octobre 1998 sur les installations de transport
+par conduites (OCTC) est abrogée (RSB 766.11).
+
+1)
+
+RSB 155.21
+
+766.11
+
+4
+
+Art. 12
+Entrée en vigueur
+1
+La présente ordonnance entre en vigueur le 1er janvier 2013.
+
+Berne, le 24 octobre 2012
+
+Au nom du Conseil-exécutif,
+le président: Rickenbacher
+le chancelier: Nuspliger
+
+5
+
+766.11
+
+Tableau des modifications par date de décision
+Décision
+24.10.2012
+
+Entrée en
+vigueur
+01.01.2013
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+
+première version
+
+12-98
+
+766.11
+
+6
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+
+24.10.2012
+
+Entrée en
+vigueur
+01.01.2013
+
+Modification
+
+Référence ROB
+
+première version
+
+12-98
