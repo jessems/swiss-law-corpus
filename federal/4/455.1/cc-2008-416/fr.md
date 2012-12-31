@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordonnance du 23 avril 2008 sur la protection des animaux (OPAn)"
 short: "OPAn"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20120601-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des animaux
 455.1
 
 (OPAn)
-du 23 avril 2008 (Etat le 1er juin 2012)
+du 23 avril 2008 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 32, al. 1, de la loi du 16 décembre 2005 sur la protection des animaux
@@ -1795,6 +1795,7 @@ humains et si possible avec d’autres chiens.
 2 Dans les box ou en chenil, les chiens doivent être détenus par paire ou en groupe,
 
 sauf s’ils sont incompatibles. S’il n’y a pas de congénère approprié, les chiens peuvent être détenus seuls pendant une courte durée.
+
 24
 
 Protection des animaux. O
@@ -1937,7 +1938,7 @@ Protection des animaux. O
 
 3 Sur demande, l’autorité cantonale peut autoriser les personnes justifiant des capa-
 
-cités requises à utiliser exceptionnellement de tels appareils à des fins thérapeutiques. Elle vérifie que la personne a les capacités requises. Après avoir entendu les cantons, le Département fédéral de l’économie (DFE) fixe le contenu et le
+cités requises à utiliser exceptionnellement de tels appareils à des fins thérapeutiques. Elle vérifie que la personne a les capacités requises. Après avoir entendu les cantons, le Département fédéral de l’intérieur (DFI)6 fixe le contenu et le
 mode de vérification des capacités dans une ordonnance correspondante.
 4 Celui qui utilise des appareils soumis à autorisation doit en documenter chaque
 
@@ -2001,16 +2002,23 @@ Vérification des faits et mesures
 
 s’assurer le concours d’experts à cette fin.
 2 L’OVF fixe les modalités de la vérification des faits.
-3 S’il apparaît, lors de la vérification des faits, que le chien présente un comporte-
 
-ment attirant l’attention, notamment un comportement d’agression supérieur à la
-norme, le service cantonal compétent ordonne les mesures nécessaires.
+6
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 27
 
 455.1
 
 Protection de la nature et du paysage
+
+3 S’il apparaît, lors de la vérification des faits, que le chien présente un comporte-
+
+ment attirant l’attention, notamment un comportement d’agression supérieur à la
+norme, le service cantonal compétent ordonne les mesures nécessaires.
 
 Section 11
 
@@ -2122,10 +2130,10 @@ Commission des équipements d’étable
 1 Le Conseil fédéral nomme une commission consultative. Celle-ci se compose de
 
 15 membres au maximum et comprend notamment des représentants de la Confédération et des cantons, des scientifiques et des spécialistes en matière de protection et
-de détention des animaux et de construction d’étables.6
+de détention des animaux et de construction d’étables.7
 2 Le Conseil fédéral désigne le président. Au surplus, la commission se constitue
 
-elle-même. Elle établit un règlement interne. L’OVF assure le secrétariat.7
+elle-même. Elle établit un règlement interne. L’OVF assure le secrétariat.8
 3 L’OVF peut faire appel à la commission pour toutes les questions en rapport avec
 
 les systèmes de stabulation et les équipements d’étable. La commission se prononce
@@ -2142,8 +2150,8 @@ qui assortissent l’autorisation.
 
 que des conditions et charges qui assortissent ces autorisations.
 
-6
 7
+8
 
 Nouvelle teneur selon le ch. I 6.4 de l’O du 9 nov. 2011 (Réexamen des commissions
 extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
@@ -2451,7 +2459,7 @@ connue, mode de mise à mort et nombre d’animaux).
 
 3 Le registre des animaux des piscicultures doit être tenu conformément à l’art. 276,
 
-al. 2 et 3, OFE8.
+al. 2 et 3, OFE9.
 
 Section 3
 
@@ -2484,11 +2492,11 @@ l’espèce, sont adaptés au nombre des animaux, conformes au but de
 l’exploitation, et aménagés de telle façon que les animaux ne puissent pas
 s’en échapper;
 
-b.9 si le nombre d’animaux par unité de surface dans les établissements visés à
+b.10 si le nombre d’animaux par unité de surface dans les établissements visés à
 l’art. 90, al. 2, let. b, est adapté à l’offre de nourriture et à l’utilisation du sol;
 
-8
 9
+10
 
 34
 
@@ -2566,7 +2574,7 @@ repeuplement ou qui fait de la pêche professionnelle doit avoir suivi une des f
 capture, marque, élève, détient, ou met à mort des poissons de
 consommation ou de repeuplement ou des décapodes marcheurs doit être titulaire
 d’une attestation de compétences conforme à l’art. 5a de l’ordonnance du
-24 novembre 1993 relative à la loi fédérale sur la pêche10 ou à l’art. 198 de la présente ordonnance. Une personne dépourvue d’attestation de compétences peut
+24 novembre 1993 relative à la loi fédérale sur la pêche11 ou à l’art. 198 de la présente ordonnance. Une personne dépourvue d’attestation de compétences peut
 capturer et mettre à mort des poissons si le canton dans lequel elle exerce ses activités n’exige pas de patente ou exige qu’une patente de durée inférieure à un mois
 pour pratiquer la pêche à la ligne dans les eaux publiques.
 Art. 98
@@ -2583,7 +2591,7 @@ besoins de l’espèce animale en question.
 l’eau des établissements de détention et des élevages professionnels doit remplir les
 exigences minimales prescrites dans ladite annexe.
 
-10
+11
 
 RS 923.01
 
@@ -2624,7 +2632,7 @@ gement. Les méthodes et les appareils de capture ne doivent pas causer de domma
 2 Les poissons destinés à la consommation doivent être mis à mort immédiatement.
 
 Les exceptions sont réglées aux art. 3 et 5b de l’ordonnance du 24 novembre 1993
-relative à la loi fédérale sur la pêche11.
+relative à la loi fédérale sur la pêche12.
 3 Quiconque exploite des installations où sont déversés des poissons ayant atteint la
 
 longueur de capture requise pour être pêchés à la ligne doit encadrer les pêcheurs et
@@ -2645,7 +2653,7 @@ Obligation d’annoncer
 1 Doit s’annoncer à l’autorité cantonale, quiconque:
 
 a.
-11
+12
 
 36
 
@@ -2704,7 +2712,7 @@ moyen d’animaux
 S’il est fait du commerce ou de la publicité au moyen d’animaux, la personne qui
 assume la garde des animaux doit être:
 
-12
+13
 
 a.
 
@@ -2714,7 +2722,7 @@ b.
 
 dans les commerces zoologiques: un gardien d’animaux ou un spécialiste du
 commerce de détail titulaire du certificat fédéral de capacité visé à l’art. 38
-de la loi du 13 décembre 2002 sur la formation professionnelle (LFPr)12 et
+de la loi du 13 décembre 2002 sur la formation professionnelle (LFPr)13 et
 ayant suivi la filière Commerce zoologique, complétée par une formation
 spécifique reconnue par l’OVF;
 
@@ -2726,8 +2734,8 @@ RS 412.10
 
 Protection de la nature et du paysage
 
-c.13 dans les entreprises qui font du commerce de bétail au sens de l’art. 20, al. 2,
-de la loi du 1er juillet 1966 sur les épizooties (LFE)14: titulaire d’une patente
+c.14 dans les entreprises qui font du commerce de bétail au sens de l’art. 20, al. 2,
+de la loi du 1er juillet 1966 sur les épizooties (LFE)15: titulaire d’une patente
 de commerce de bétail;
 d.
 
@@ -2751,7 +2759,7 @@ formulaire établi par l’OVF.
 
 2 La patente de commerçant de bétail tient lieu d’autorisation de faire du commerce
 
-de bétail au sens de l’art. 34, al. 1, OFE15. Aucune autorisation n’est exigée pour les
+de bétail au sens de l’art. 34, al. 1, OFE16. Aucune autorisation n’est exigée pour les
 formes de commerce visées à l’art. 34, al. 2, OFE.
 3 L’autorisation visée à l’art. 13 LPA est exigée pour la tenue de bourses d’animaux,
 
@@ -2789,9 +2797,9 @@ dignité d’une autre manière et que les conditions de transport sont respect�
 
 tions visées à l’art. 103.
 
-13
 14
 15
+16
 
 38
 
@@ -2989,10 +2997,10 @@ a.
 
 aux personnes qui ont une formation à la direction d’expériences;
 
-b.16 aux gardiens d’animaux et aux personnes qui peuvent prouver qu’elles ont
+b.17 aux gardiens d’animaux et aux personnes qui peuvent prouver qu’elles ont
 les connaissances et les capacités requises pour prendre soin correctement
 des animaux des animaleries qui ne produisent ni ne détiennent aucun animal génétiquement modifié au sens de l’art. 3, let. d, de l’ordonnance du
-9 mai 2012 sur l’utilisation confinée17, et aucun animal dont la garde ou les
+9 mai 2012 sur l’utilisation confinée18, et aucun animal dont la garde ou les
 soins sont particulièrement difficiles.
 2 L’autorité
 
@@ -3012,12 +3020,12 @@ assume la garde d’animaux doit être un gardien d’animaux.
 2 Le nombre de gardiens d’animaux doit permettre d’assurer une suppléance réglée,
 
 notamment pour la surveillance des animaux génétiquement modifiés au sens de
-l’art. 3, let. d, de l’ordonnance du 9 mai 2012 sur l’utilisation confinée18 et des
-mutants présentant un phénotype invalidant, ainsi que pour les travaux de documentation exigés.19
-16
+l’art. 3, let. d, de l’ordonnance du 9 mai 2012 sur l’utilisation confinée19 et des
+mutants présentant un phénotype invalidant, ainsi que pour les travaux de documentation exigés.20
 17
 18
 19
+20
 
 Nouvelle teneur selon le ch. 2 de l’annexe 5 à l’O sur l’utilisation confinée du 9 mai 2012,
 en vigueur depuis le 1er juin 2012 (RO 2012 2777).
@@ -3193,12 +3201,12 @@ Protection de la nature et du paysage
 Section 3
 Détention, élevage et commerce d’animaux génétiquement modifiés et
 de mutants présentant un phénotype invalidant
-Art. 12320
+Art. 12321
 
 Preuve de la modification génétique
 
 Les descendants de lignées ou de souches obtenues à partir d’animaux génétiquement modifiés au sens de l’art. 3, let. d, de l’ordonnance du 9 mai 2012 sur
-l’utilisation confinée21 sont réputés génétiquement modifiés tant que la preuve n’a
+l’utilisation confinée22 sont réputés génétiquement modifiés tant que la preuve n’a
 pas été apportée qu’ils ne sont pas porteurs de la modification génétique présente
 chez leur père ou leur mère.
 Art. 124
@@ -3240,8 +3248,8 @@ d’animaux élevés ou détenus doit se justifier par le nombre d’animaux req
 exécuter les expériences autorisées. Les animaux surnuméraires doivent être mis à
 mort s’il est porté atteinte à leur bien-être.
 
-20
 21
+22
 
 44
 
@@ -4022,7 +4030,7 @@ b.
 
 chaque année, avant fin avril, les annonces visées aux al. 1 et 2;
 
-c.22 au fur et à mesure, les autres décisions en rapport avec les expériences sur
+c.23 au fur et à mesure, les autres décisions en rapport avec les expériences sur
 des animaux et les animaleries.
 5 Après avoir pris l’avis des autorités cantonales, l’OVF peut définir les informations
 
@@ -4036,7 +4044,7 @@ L’OVF tient un registre des décisions relatives aux lignées et souches prés
 phénotype invalidant, qui comprend également les décisions fixant les conditions et
 les charges, à l’attention de l’autorité qui autorise les expériences sur animaux.
 
-22
+23
 
 54
 
@@ -4575,7 +4583,7 @@ Art. 171
 Annonce des infractions
 
 L’OVF transmet à l’Etat où l’entreprise concernée est enregistrée des informations
-détaillées sur les infractions constatées si cet Etat est partie à la Convention européenne du 6 novembre 2003 sur la protection des animaux en transport international23.
+détaillées sur les infractions constatées si cet Etat est partie à la Convention européenne du 6 novembre 2003 sur la protection des animaux en transport international24.
 Art. 172
 
 Plan de marche et carnet de route
@@ -4607,7 +4615,7 @@ gestation ni pendant une semaine au moins après la mise bas.
 2 Les très jeunes mammifères ne doivent pas être transportés avant la cicatrisation
 
 complète de l’ombilic.
-23
+24
 
 62
 
@@ -4625,7 +4633,7 @@ l’étranger.
 4 L’al. 1 n’est pas applicable aux échanges avec les exploitations d’estivage situées
 
 dans la zone limitrophe d’un pays étranger.
-Art. 17524
+Art. 17525
 
 Transit d’animaux
 
@@ -4636,7 +4644,7 @@ Art. 176
 Transport aérien
 
 En cas de transport aérien d’animaux, les règles techniques reconnues, notamment
-celles de la norme de l’IATA25, doivent être respectées.
+celles de la norme de l’IATA26, doivent être respectées.
 
 Chapitre 8
 Section 1
@@ -4666,14 +4674,14 @@ l’étourdissement et la saignée des animaux dans les abattoirs.
 
 3 Les personnes titulaires d’un certificat fédéral de capacité de boucher-charcutier,
 
-domaine à option «production de viande», conforme à l’art. 38 LFPr26 sont dispensées de la formation visée à l’al. 2.
+domaine à option «production de viande», conforme à l’art. 38 LFPr27 sont dispensées de la formation visée à l’al. 2.
 4 Les personnes qui ont une formation agricole au sens de l’art. 194 sont dispensées
 
 de la formation visée à l’al. 2, let. a.
 
-24
 25
 26
+27
 
 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
 (RO 2011 1071).
@@ -4975,7 +4983,7 @@ Protection de la nature et du paysage
 
 2 Les examens et les contrôles doivent être coordonnés avec les contrôles ante et
 post mortem prévus par l’ordonnance du 23 novembre 2005 concernant l’abattage
-d’animaux et le contrôle des viandes27.
+d’animaux et le contrôle des viandes28.
 3 La surveillance officielle de l’exécution de la législation sur la protection des
 
 animaux lors de l’abattage n’est pas soumise à émoluments.
@@ -5032,11 +5040,11 @@ b.
 
 au personnel des abattoirs qui est en contact avec des animaux vivants.
 
-3 Le DFE réglemente les objectifs, la forme, le contenu et l’ampleur de la formation
+3 Le DFI réglemente les objectifs, la forme, le contenu et l’ampleur de la formation
 
 continue.
 
-27
+28
 
 68
 
@@ -5142,7 +5150,7 @@ Professions de l’agriculture
 a.
 
 la formation d’agriculteur sanctionnée par une attestation fédérale de formation professionnelle visée à l’art. 37 ou par le certificat fédéral de capacité
-visé à l’art. 38 LFPr28;
+visé à l’art. 38 LFPr29;
 
 b.
 
@@ -5177,25 +5185,25 @@ Professions de gardien d’animaux
 Par gardiens d’animaux au sens de la présente ordonnance on entend les personnes
 titulaires:
 
-28
 29
 30
 31
+32
 
 70
 
 a.
 
-du certificat fédéral de capacité visé à l’art. 38 LFPr29;
+du certificat fédéral de capacité visé à l’art. 38 LFPr30;
 
 b.
 
 d’un certificat de capacité établi sur la base de l’ordonnance du 22 août 1986
-du DFE concernant l’obtention du certificat de capacité de gardien d’animaux30;
+du DFE concernant l’obtention du certificat de capacité de gardien d’animaux31;
 
 c.
 
-d’un certificat de capacité de l’OVF délivré avant 199831.
+d’un certificat de capacité de l’OVF délivré avant 199832.
 
 RS 412.10
 RS 412.10
@@ -5215,7 +5223,7 @@ Par formation dans une profession de la pêche on entend:
 a.
 
 la formation pour devenir pêcheur professionnel titulaire du brevet visé à
-l’art. 42 LFPr32;
+l’art. 42 LFPr33;
 
 b.
 
@@ -5237,7 +5245,7 @@ et permet d’acquérir les aptitudes pratiques nécessaires pour détenir les a
 conformément à leurs besoins, les utiliser et les élever de manière responsable et les
 traiter avec ménagement.
 2 La formation comprend une partie théorique et une partie pratique. La partie pratique doit comporter suffisamment d’exercices.
-3 Le DFE réglemente les objectifs, la forme, le contenu et l’ampleur de la partie
+3 Le DFI réglemente les objectifs, la forme, le contenu et l’ampleur de la partie
 
 théorique et de la partie pratique de la formation.
 Art. 198
@@ -5249,7 +5257,7 @@ Formation avec attestation de compétences
 permet d’acquérir les aptitudes pratiques nécessaires pour détenir les animaux
 conformément à leurs besoins et les traiter avec ménagement.
 2 Elle peut être suivie sous la forme d’un cours ou d’un stage.
-3 Le DFE réglemente les objectifs, la forme, le contenu et l’ampleur de la formation.
+3 Le DFI réglemente les objectifs, la forme, le contenu et l’ampleur de la formation.
 
 Section 3
 
@@ -5268,7 +5276,7 @@ aux art. 197 et 198.
 
 formations qualifiantes. Le cahier des charges et les critères de qualité doivent être
 fixés dans le mandat de prestations.
-32
+33
 
 RS 412.10
 
@@ -5326,7 +5334,7 @@ Examens
 1 La formation des transporteurs d’animaux et du personnel d’abattoirs est sanction-
 
 née par un examen.
-2 Le DFE établit le règlement des examens.
+2 Le DFI établit le règlement des examens.
 
 72
 
@@ -5344,7 +5352,7 @@ Formateurs de détenteurs d’animaux
 1 Quiconque dispense une des formations visées à l’art. 192, al. 1, let. b ou c, sur la
 
 manière de détenir les animaux et de les traiter, doit avoir lui-même suivi la formation visée à l’art. 197 et disposer d’au moins trois années d’expérience avec l’espèce
-animale concernée. La formation doit être sanctionnée par un examen. Le DFE
+animale concernée. La formation doit être sanctionnée par un examen. Le DFI
 établit le règlement des examens.
 2 L’OVF reconnaît les cours pour formateurs si les exigences prévues à l’art. 197
 
@@ -5386,7 +5394,7 @@ une organisation mandatée par le service cantonal spécialisé;
 
 c.
 
-une autre organisation qui peut justifier qu’elle dispose d’un corps enseignant qualifié pour cette formation et qu’une organisation accréditée conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation33 effectue un contrôle externe de la qualité.
+une autre organisation qui peut justifier qu’elle dispose d’un corps enseignant qualifié pour cette formation et qu’une organisation accréditée conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation34 effectue un contrôle externe de la qualité.
 
 Art. 206
 
@@ -5400,7 +5408,7 @@ stagiaire prévoit de s’occuper.
 
 garde des animaux.
 
-33
+34
 
 RS 946.512
 
@@ -5438,13 +5446,13 @@ Ordonnances de l’office et système d’information central
 2 Il peut obliger les autorités cantonales compétentes à enregistrer les autorisations et
 
 les résultats des contrôles officiels dans le système d’information central prévu à
-l’art. 54a de la loi du 1er juillet 1966 sur les épizooties (LFE)34.
+l’art. 54a de la loi du 1er juillet 1966 sur les épizooties (LFE)35.
 3 Il élabore les modèles de formulaires prévus dans la présente ordonnance.
 4 Le modèle de formulaire pour les demandes d’autorisation et les notifications doit
 
 contenir les rubriques suivantes:
 
-34
+35
 
 74
 
@@ -5497,7 +5505,7 @@ Organes d’exécution cantonaux
 
 canton institue un nombre suffisant de personnes formées pour assurer
 l’efficacité de l’exécution. La formation est régie par l’ordonnance du 24 janvier
-2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes qui travaillent dans le Service vétérinaire public35.
+2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes qui travaillent dans le Service vétérinaire public36.
 
 Art. 211
 
@@ -5523,23 +5531,23 @@ d’obtempérer à une injonction de l’autorité, peut se voir refuser ou reti
 
 l’exécution. Les exigences qu’elles doivent remplir sont fixées dans l’ordonnance du
 16 novembre 2011 concernant la formation de base, la formation qualifiante et la
-formation continue des personnes travaillant dans le secteur vétérinaire public36.37
+formation continue des personnes travaillant dans le secteur vétérinaire public37.38
 3 Les mesures prévues aux art. 23 et 24 LPA sont réservées.
 
-Art. 212a38
+Art. 212a39
 
 Saisie, dans le système d’information, des interdictions de détenir
 des animaux
 
 Les autorités cantonales compétentes veillent à ce que les interdictions de détenir
 des animaux selon l’art. 23 LPA soient saisies dans le système d’information central
-visé à l’art. 54a LFE39.
+visé à l’art. 54a LFE40.
 
-35
 36
 37
 38
 39
+40
 
 RS 916.402
 RS 916.402
@@ -5552,7 +5560,7 @@ RS 916.40
 75
 
 455.1
-Art. 212b40
+Art. 212b41
 
 Protection de la nature et du paysage
 
@@ -5565,7 +5573,7 @@ Section 3
 
 Contrôles
 
-Art. 21341
+Art. 21342
 
 Contrôles des unités d’élevage dans l’agriculture
 
@@ -5575,20 +5583,20 @@ des bovins, des lamas, des alpagas, des chevaux, des porcs, des chèvres, des mo
 2 La fréquence, la coordination des contrôles et l’enregistrement des données relati-
 
 ves aux contrôles sont régis par l’ordonnance du 26 octobre 2011 sur la coordination
-des contrôles42.
+des contrôles43.
 3 Chaque année, le service cantonal spécialisé établit un rapport selon le modèle de
 
 l’OVF où il présente ses activités de contrôle et les décisions qu’il a prises.
 4 Les autorités cantonales compétentes veillent à ce que les résultats des contrôles
 
 officiels effectués dans les troupeaux d’animaux de rente soient saisis dans le
-système d’information central prévu à l’art. 54a LFE43.
+système d’information central prévu à l’art. 54a LFE44.
 5 Les contrôles ne peuvent être confiés à des organisations privées que dans la
 
 mesure où elles ont été accréditées conformément à la norme européenne ISO/IEC
 17020 «Critères généraux pour le fonctionnement de différents types d’organismes
-procédant à l’inspection»44 et à l’ordonnance du 17 juin 1996 sur l’accréditation et la
-désignation45.
+procédant à l’inspection»45 et à l’ordonnance du 17 juin 1996 sur l’accréditation et la
+désignation46.
 Art. 214
 
 Etablissements tenus de disposer d’une autorisation de détention des
@@ -5599,12 +5607,12 @@ tenus de disposer d’une autorisation de détention d’animaux sauvages. Si de
 contrôles consécutifs n’ont donné lieu à aucune contestation, l’intervalle entre les
 contrôles peut être prolongé à quatre ans au maximum.
 
-40
 41
 42
 43
 44
 45
+46
 
 76
 
@@ -5753,7 +5761,7 @@ Dispositions transitoires et dérogatoires
 
 Art. 221
 
-Dispositions transitoires relatives à la modification du 27 juin 200146
+Dispositions transitoires relatives à la modification du 27 juin 200147
 
 Les établissements détenant des animaux sauvages qui existaient le 1er septembre
 2001, exception faite des enclos pour aras, cacatoès et grands iguanes, disposent
@@ -5770,7 +5778,7 @@ Dérogations
 agricole ou comme détenteur d’animaux au sens de l’art. 31, al. 4, ne sont pas tenues
 de rattraper la formation à la détention d’animaux prévue à l’art. 31, al. 1 et 4.
 
-46
+47
 
 78
 
@@ -5782,7 +5790,7 @@ Protection des animaux. O
 
 2 Les personnes qui peuvent établir qu’elles dirigeaient le 1er septembre 2008 un
 établissement de détention professionnel de chevaux ne sont pas tenues de présenter
-d’attestation de formation visée à l’art. 31, al. 5. 47
+d’attestation de formation visée à l’art. 31, al. 5. 48
 3 Les exigences de formation auxquelles doivent satisfaire les directeurs d’expé-
 
 riences sur animaux visés à l’art. 132, et les personnes qui effectuent des expériences
@@ -5830,7 +5838,7 @@ l’al. 2.
 art. 3, deuxième phrase, 5b et 5d de l’annexe 6, ch. II/4, entrent en vigueur le
 1er janvier 2009.
 
-47
+48
 
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
 (RO 2009 565).
@@ -5841,7 +5849,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1
 
 Protection de la nature et du paysage
 
-Annexe 148
+Annexe 149
 (art. 10)
 
 Exigences minimales pour la détention d’animaux domestiques
@@ -5863,7 +5871,7 @@ Catégorie d’animaux
 21 Largeur
 22 Longueur
 
-48
+49
 
 80
 
@@ -7711,7 +7719,7 @@ Le rapport entre la longueur et la largeur ne doit pas dépasser 2:1.
 Protection de la nature et du paysage
 
 455.1
-Annexe 249
+Annexe 250
 (art. 10)
 
 Exigences minimales concernant la détention d’animaux sauvages (avec ou sans autorisation)
@@ -7745,7 +7753,7 @@ E.
 Lorsque des espèces ont des besoins particuliers, p. ex. par rapport à l’humidité de l’air, à la température, à la qualité du sol ou à
 l’alimentation, il faut tenir compte de ces besoins même si le tableau ne donne aucune indication à ce propos.
 
-49
+50
 
 98
 
@@ -12250,12 +12258,12 @@ d)
 3) 5) 4) 7) 9) 12) 13) 26)
 
 Varans terricoles de grande taille provenant
-des régions arides50
+des régions arides51
 Varans de grande taille provenant des
 régions semi-arides,
 V. bengalensis, V. komodoensis, V. nebulosus
 Varans arboricoles de grande taille
-provenant des régions humides51
+provenant des régions humides52
 Varans semi-aquatiques,
 Varanus niloticus, V. ornatus, V. salvator
 Varans aquatiques, Varanus mertensi
@@ -12382,12 +12390,12 @@ d)
 2) 5)10) 12)
 5) 12)
 
-Boïdés de grande taille52
+Boïdés de grande taille53
 Anacondas, Eunectes spp.
 
-50
 51
 52
+53
 
 126
 
@@ -12645,7 +12653,7 @@ CL
 Vipères fouisseuses, Atractaspididae
 Vipères et crotalidés terricoles,
 Viperidae, Viperinae et Crotalinae
-Vipères et crotalidés des sables53
+Vipères et crotalidés des sables54
 Vipères et crotalidés arboricoles,
 Viperidae, Viperinae et Crotalinae
 Mocassin d’eau, Agkistrodon piscivorus
@@ -12708,7 +12716,7 @@ d)
 
 4) 11) 12) 13) 17) 23)
 
-Alligatores, gavials, caïmans, crocodiles54
+Alligatores, gavials, caïmans, crocodiles55
 
 d)
 
@@ -12744,8 +12752,8 @@ d)
 
 9) 11) 16) 17)
 
-53
 54
+55
 
 128
 
@@ -13898,7 +13906,7 @@ cm
 
 Protection de la nature et du paysage
 
-Annexe 455
+Annexe 456
 (art. 165, al. 1, let. f)
 
 Espace minimal requis pour le transport d’animaux de rente
@@ -13907,7 +13915,7 @@ Les dimensions indiquées correspondent au besoin d’espace moyen minimal par a
 Une augmentation appropriée des dimensions minimales peut s’imposer selon la durée du transport, l’état de santé des animaux et les conditions
 météorologiques.
 
-55
+56
 
 146
 
@@ -14193,14 +14201,14 @@ cm
 
 Protection de la nature et du paysage
 
-Annexe 556
+Annexe 557
 (art. 225)
 
 Dispositions transitoires
 Remarque préliminaire
 Les délais transitoires mentionnés dans la colonne C s’appliquent aux articles listés ci-après et ne concernent que le champ d’application mentionné dans la colonne D. Les conditions fixées dans la colonne E doivent être respectées durant le délai transitoire.
 
-56
+57
 
 150
 
@@ -15520,13 +15528,13 @@ Annexe 6
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du 27 mai 1981 sur la protection des animaux57 est abrogée.
+L’ordonnance du 27 mai 1981 sur la protection des animaux58 est abrogée.
 II
 Les ordonnances ci-après sont modifiées comme suit:
-...58
+…59
 
-57
 58
+59
 
 164
 
