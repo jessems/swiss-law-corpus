@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "177.11.2"
 title: "RÈGLEMENT pour les examens d'avocat"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/91769/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/91774/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18405"
 format: "pdf"
 ---
@@ -50,6 +50,12 @@ Art. 2a 2
 
 Les attestations de plaidoirie, au sens de l’article 26, alinéa 1, lettre c) de la loi vaudoise du 24 septembre 2002 sur la
 profession d’avocat Adoivent émaner d’une juridiction civile et d’une juridiction pénale au moins.
+Art. 2b
+1
+
+L'admission aux examens est subordonnée à la fréquentation du cours "Droit et éthique de la profession d'avocat"
+dispensé par l'Université de Lausanne ainsi qu'à la réussite de l'examen y relatif (art. 26, al. 2bis de la loi
+du 24 septembre 2002 sur la profession d'avocat A).
 Art. 3 1
 1
 
@@ -88,6 +94,10 @@ L'épreuve orale se déroule devant la commission.
 
 Pour le surplus, les modalités des épreuves sont arrêtées par la commission d'examens.
 
+177.11.2
+
+R. examens d'avocat
+
 Art. 5
 1
 
@@ -96,10 +106,6 @@ a. la consultation de droit privé;
 b. la rédaction d'une demande, d'une réponse ou d'une requête en procédure civile;
 c. la consultation ou la rédaction d'un acte de procédure en droit public (droit administratif ou constitutionnel);
 d. la consultation ou la rédaction d'un acte de procédure en droit pénal.
-
-177.11.2
-
-R. examens d'avocat
 
 Art. 6
 1
@@ -165,6 +171,12 @@ Art. 13
 1
 
 Le présent règlement entrera en vigueur le 1er janvier 2003.
+
+Art. 14
+Disposition transitoire du règlement du 25 octobre 2011, en vigueur au 1er janvier 2013
+1
+Art. 2 : Seuls les candidats inscrits au tableau des avocats-stagiaires après la date d'entrée en vigueur du présent règlement
+doivent remplir la condition posée à l'article 2b.
 
 Tableau des modifications ( REAv )
 
@@ -349,7 +361,7 @@ Art. 10
 
 Loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
 
-Arrêté du 19.10.1977 sur les commissions ( RSV 172.115.5)
+Arrêté du 19.10.1977 sur les commissions (RSV 172.115.5)
 
 lien vers article
 
