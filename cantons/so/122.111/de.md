@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.111"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/80745/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/80747/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16347"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz über die Organisation des
 Regierungsrates und der Verwaltung
 (Regierungs- und
 Verwaltungsorganisationsgesetz RVOG)
-Vom 7. Februar 1999 (Stand 1. August 2005)
+Vom 7. Februar 1999 (Stand 1. Januar 2013)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 44 Absatz 2, Artikel 85 Absatz 2 und Artikel 86 Buchstabe a der Kantonsverfassung1)
@@ -72,7 +72,7 @@ ist anwendbar.
 § 6
 Ausstand
 1
-Die Vorschriften des Gesetzes über das Staatspersonal1) über den Ausstand gelten auch für die Mitglieder des Regierungsrates.
+Die Vorschriften des Gesetzes über das Staatspersonal 1) über den Ausstand gelten auch für die Mitglieder des Regierungsrates.
 2
 Bei der Behandlung von Beschwerden tritt jenes Mitglied des Regierungsrates, gegen dessen Departement sich die Beschwerde richtet, in den Ausstand.
 3
@@ -128,7 +128,8 @@ c)
 unterstützt die Vorsitzenden von Kantonsrat und Regierungsrat in
 der gegenseitigen Koordination der Aufgaben;
 d)
-erfüllt Stabsaufgaben für den Kantonsrat nach Massgabe des Kantonsratsgesetzes1).
+erfüllt Stabsaufgaben für den Kantonsrat nach Massgabe des
+Kantonsratsgesetzes1).
 2
 Er oder sie nimmt an den Sitzungen des Regierungsrates mit beratender
 Stimme teil.
@@ -253,8 +254,8 @@ a)
 die Aufsicht über Wahlen und Abstimmungen;
 b)
 die polizeilichen Vollstreckungsmassnahmen;
-c)
-Leistungen im Sozial- und Vormundschaftsbereich;
+c)*
+Leistungen im Sozialbereich sowie im Kindes- und Erwachsenenschutz;
 d)
 Leistungen im Beratungs- und Vermittlungsbereich;
 e)
@@ -301,7 +302,8 @@ Anforderungsprofils. Er überwacht ihre Arbeit. Sie können vom Regierungsrat je
 erfüllen, insbesondere wenn sie Weisungen (Absatz 4) nicht beachten.
 3
 Die Vertreter oder Vertreterinnen wahren die Interessen des Kantons und
-setzen sich für die Einhaltung der gesetzlichen Vorschriften, für eine wirksame Aufgabenerfüllung sowie für eine sparsame und wirtschaftliche Betriebsführung ein. Einzelheiten regelt das Pflichtenheft.
+setzen sich für die Einhaltung der gesetzlichen Vorschriften, für eine wirksame Aufgabenerfüllung sowie für eine sparsame und wirtschaftliche
+Betriebsführung ein. Einzelheiten regelt das Pflichtenheft.
 3bis
 Die Vertreter oder Vertreterinnen sind verpflichtet, dem zuständigen
 Departement zeitgerecht die notwendigen Informationen zur Risikobeurteilung zu beschaffen.*
@@ -336,10 +338,10 @@ Aufhebung von Erlassen
 1
 Folgende Erlasse sind aufgehoben:
 a)
-Geschäftsreglement des Regierungsrates vom 10. September 19691);
+Geschäftsreglement des Regierungsrates vom 10. September 1969 1);
 b)
 Gesetz betreffend die Einführung des Bundesgesetzes vom 11. April
-1889 über Schuldbetreibung und Konkurs vom 6. September 18912);
+1889 über Schuldbetreibung und Konkurs vom 6. September 1891 2);
 c)
 Verordnung über die Bildung von fünf Departementen in der kantonalen Zentralverwaltung vom 27. Juni 19953).
 § 31
@@ -378,7 +380,7 @@ Publiziert im Amtsblatt vom 4. Juni 1999.
 8
 
 122.111
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 21.02.2001
 25.06.2003
@@ -389,6 +391,7 @@ Beschluss
 03.09.2003
 03.09.2003
 24.06.2004
+25.01.2012
 
 Inkrafttreten
 01.01.2003
@@ -400,6 +403,7 @@ Inkrafttreten
 01.01.2005
 01.01.2005
 01.08.2005
+01.01.2013
 
 Element
 §7
@@ -411,6 +415,7 @@ Element
 § 18
 § 27 Abs. 3bis
 § 1 Abs. 4
+§ 25 Abs. 1, c)
 
 Änderung
 aufgehoben
@@ -422,14 +427,15 @@ totalrevidiert
 aufgehoben
 eingefügt
 geändert
+geändert
 
 GS Fundstelle
--
+GS 2012, 8
 
 9
 
 122.111
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 1 Abs. 4
 §7
@@ -439,6 +445,7 @@ Element
 § 18
 § 19 Abs. 2
 § 21 Abs. 2
+§ 25 Abs. 1, c)
 § 27 Abs. 3bis
 
 10
@@ -452,6 +459,7 @@ Beschluss
 03.09.2003
 25.06.2003
 25.06.2003
+25.01.2012
 03.09.2003
 
 Inkrafttreten
@@ -463,6 +471,7 @@ Inkrafttreten
 01.01.2005
 01.01.2005
 01.01.2005
+01.01.2013
 01.01.2005
 
 Änderung
@@ -474,7 +483,9 @@ totalrevidiert
 aufgehoben
 geändert
 geändert
+geändert
 eingefügt
 
 GS Fundstelle
+GS 2012, 8
 -
