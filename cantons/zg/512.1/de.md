@@ -3,16 +3,18 @@ jurisdiction: "ZG"
 number: "512.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2011-12-10"
-source: "https://www.lexfind.ch/tolv/101805/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/101818/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19802"
 format: "pdf"
 ---
 
+Kanton Zug
+
 512.1
 
 Polizeigesetz
-Vom 30. November 2006 (Stand 10. Dezember 2011)
+Vom 30. November 2006 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1),
@@ -333,8 +335,9 @@ persönlichen Bedarfs mitzunehmen.
 Die Polizei nimmt der gewaltbereiten Person die Schlüssel zur Wohnung
 ab und händigt sie der gefährdeten Person aus.
 5
-Kommen vormundschaftliche Massnahmen in Betracht, meldet die Polizei
-die verfügte Massnahme umgehend der Vormundschaftsbehörde.
+Kommen Massnahmen des Kindes- oder Erwachsenenschutzes in Betracht
+oder sind Kinder betroffen, meldet die Polizei die verfügte Massnahme der
+Kindes- und Erwachsenenschutzbehörde. *
 
 8
 
@@ -713,7 +716,7 @@ GS 23, 239
 Inkrafttreten
 1
 Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
-Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten 2).
+Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten2).
 
 1)
 
@@ -729,6 +732,7 @@ Inkrafttreten am 1. Jan. 2008.
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+30.11.2006
 24.02.2011
 24.02.2011
 24.02.2011
@@ -744,8 +748,10 @@ Beschluss
 29.09.2011
 29.09.2011
 29.09.2011
+26.01.2012
 
 Inkrafttreten
+01.01.2008
 01.06.2011
 01.06.2011
 01.06.2011
@@ -761,8 +767,10 @@ Inkrafttreten
 10.12.2011
 10.12.2011
 10.12.2011
+01.01.2013
 
 Element
+Erlass
 § 1 Abs. 3
 § 1 Abs. 3, a)
 § 1 Abs. 3, b)
@@ -778,8 +786,10 @@ Element
 § 16 Abs. 2
 § 16 Abs. 3
 § 45 Abs. 2
+§ 18 Abs. 5
 
 Änderung
+Erstfassung
 geändert
 eingefügt
 eingefügt
@@ -794,9 +804,11 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 
 GS Fundstelle
+GS 29, 11
 GS 31, 131
 GS 31, 131
 GS 31, 131
@@ -812,6 +824,7 @@ GS 31, 329
 GS 31, 329
 GS 31, 329
 GS 31, 329
+GS 31, 441
 
 19
 
@@ -819,6 +832,7 @@ GS 31, 329
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
 § 1 Abs. 3
 § 1 Abs. 3, a)
 § 1 Abs. 3, b)
@@ -832,12 +846,14 @@ Element
 § 16 Abs. 1, f)
 § 16 Abs. 2
 § 16 Abs. 3
+§ 18 Abs. 5
 § 43 Abs. 4
 § 45 Abs. 2
 
 20
 
 Beschluss
+30.11.2006
 24.02.2011
 24.02.2011
 24.02.2011
@@ -851,10 +867,12 @@ Beschluss
 29.09.2011
 29.09.2011
 29.09.2011
+26.01.2012
 07.07.2011
 29.09.2011
 
 Inkrafttreten
+01.01.2008
 01.06.2011
 01.06.2011
 01.06.2011
@@ -868,10 +886,12 @@ Inkrafttreten
 10.12.2011
 10.12.2011
 10.12.2011
+01.01.2013
 07.09.2011
 10.12.2011
 
 Änderung
+Erstfassung
 geändert
 eingefügt
 eingefügt
@@ -885,10 +905,12 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 geändert
 
 GS Fundstelle
+GS 29, 11
 GS 31, 131
 GS 31, 131
 GS 31, 131
@@ -902,5 +924,6 @@ GS 31, 329
 GS 31, 329
 GS 31, 329
 GS 31, 329
+GS 31, 441
 GS 31, 249
 GS 31, 329
