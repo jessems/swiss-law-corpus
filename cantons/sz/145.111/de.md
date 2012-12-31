@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.111"
 title: "Vollzugsverordnung zur Personal- und Besoldungsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/83026/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/83028/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16814"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Vollzugsverordnung zur Personal- und Besoldungsverordnung
 (Vom 4. Dezember 2007)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 67 der Personal- und Besoldungsverordnung vom 26. Juni 1991,2
+gestützt auf § 67 der Personal- und Besoldungsverordnung vom 26. Juni 1991, 2
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -25,11 +25,11 @@ I. Allgemeine Bestimmungen
 
 Geltungsbereich
 
-1
 Diese Vollzugsverordnung gilt für alle Mitarbeiterinnen und Mitarbeiter des
 Kantons, soweit die Personal- und Besoldungsverordnung angewendet wird.
 2
 Vorbehalten bleiben besondere Verordnungen für einzelne Personalgruppen.
+1
 
 §2
 
@@ -40,7 +40,6 @@ Für Aufgaben, die ausserhalb der engeren Verwaltungs-, Anstalts- und Gerichtsor
 
 Stellenplan
 
-1
 In den Stellenplan werden die Stellen von Beamtinnen und Beamten sowie
 Angestellten aufgenommen, die von der Gesetzgebung vorgeschrieben, vom
 Regierungsrat bewilligt oder von den Gerichten angefordert werden. Ausgenommen sind:
@@ -54,17 +53,19 @@ b) die Einreihung der Stellen nach dem Einreihungsplan (Anhang);
 c) den bewilligten Beschäftigungsgrad jeder Stelle.
 3
 Im Stellenplan wird laufend nachgeführt, wer die Stellen mit welchem Beschäftigungsgrad besetzt.
+1
 
 II. Organisation
 §4
 
 Anstellungsbehörde
 
-1
 Anstellungsbehörde sind:
 a) der Regierungsrat bei Führungskräften I und II gemäss Einreihungsplan;
 
-SRSZ 1.2.2011
+1
+
+SRSZ 1.2.2013
 
 1
 
@@ -120,6 +121,7 @@ b) die Versetzung in den vorzeitigen Ruhestand (§ 21d PBV);
 c) die Erteilung eines Verweises (§ 30a PBV);
 d) die Bewilligung einer Nebenbeschäftigung (§ 39 PBV);
 e) die Beförderungen, die nicht dem Regierungsrat vorbehalten sind.
+
 1
 2
 
@@ -130,7 +132,6 @@ e) die Beförderungen, die nicht dem Regierungsrat vorbehalten sind.
 
 Finanzdepartement
 
-1
 Das Finanzdepartement bearbeitet die allgemeinen Personalfragen des Kantons.
 2
 Seine Aufgaben sind insbesondere:
@@ -138,13 +139,13 @@ a) die Entwicklung von personalpolitischen Grundsätzen;
 b) die Vorbereitung der Gesetzgebung im Personalbereich;
 c) die Vorbereitung von personalrechtlichen Erlassen und Weisungen des Regierungsrates;
 d) die Zusammenarbeit mit den Personalorganisationen der Verwaltung.
+1
 
 §8
 
 Personalamt
 a) Aufgaben
 
-1
 Das Personalamt betreut das Personalwesen des Kantons. Es unterstützt das
 Finanzdepartement in allgemeinen Personalfragen und erfüllt weitere Aufgaben,
 die nicht in die Zuständigkeit einer anderen Stelle fallen.
@@ -167,11 +168,13 @@ von Arbeitsverhältnissen sowie von Arbeitszeugnissen.
 Die Mitarbeiterinnen und Mitarbeiter sowie die Anstellungsbehörden erteilen
 dem Personalamt alle Auskünfte, die für seine Aufgabenerfüllung erforderlich
 sind.
+1
 
 §9
 
 b) Mitberichte
 
+1
 Das Personalamt wirkt auf einen rechtsgleichen Vollzug der Personalvorschriften hin.
 2
 Die Anstellungsbehörden holen vor folgenden personalrechtlichen Entscheiden
@@ -179,9 +182,8 @@ den Mitbericht des Personalamtes ein:
 a) Schaffung neuer Stellen;
 b) Begründung, Änderung und Beendigung von Arbeitsverhältnissen;
 c) Erst- und Neueinreihung in den Lohnklassen und Beförderung in den Lohnstufen und Bandbreitenbereichen;
-1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2013
 
 3
 
@@ -201,12 +203,12 @@ III. Arbeitszeit
 
 Normalarbeitszeit
 
-1
 Die wöchentliche Normalarbeitszeit von 42 Stunden im Jahresdurchschnitt
 wird erreicht durch eine tägliche Arbeitszeit von 8 Stunden 35 Minuten und den
 Bezug von fünf arbeitsfreien Tagen pro Jahr.
 2
 Der Bezug der fünf arbeitsfreien Tage pro Jahr ist mit dem oder der Vorgesetzten zu vereinbaren.
+1
 
 § 11
 
@@ -230,7 +232,6 @@ Der Regierungsrat regelt die Einzelheiten.
 
 Wahl der persönlichen Arbeitszeit
 
-1
 Die Mitarbeiterinnen und Mitarbeiter wählen ihre Arbeitszeit im Rahmen der
 allgemeinen täglichen Arbeitszeit.
 2
@@ -238,6 +239,7 @@ Die Wahlfreiheit wird durch folgende Bestimmungen eingeschränkt:
 a) die Arbeitszeit muss die gesamte Blockzeit umfassen;
 b) die Mittagspause beträgt mindestens 30 Minuten;
 c) betriebsnotwendige Regelungen bleiben vorbehalten.
+1
 
 § 14
 
@@ -282,7 +284,6 @@ den ihrem Beschäftigungsgrad entsprechenden Teil der jährlichen SollArbeitszei
 Überstunden
 a) Grundsätze
 
-1
 Als Überstunden zählt die Arbeitszeit, die auf schriftliche Anordnung der oder
 des Vorgesetzten über die persönliche Arbeitsverpflichtung hinaus geleistet wird.
 2
@@ -290,19 +291,20 @@ Die Überstunden sind durch Freizeit im gleichen Ausmass auszugleichen,
 sobald es aus betrieblichen Gründen möglich ist.
 3
 Ist eine Kompensation innerhalb eines Jahres aus betrieblichen Gründen ausgeschlossen, entscheidet die Departementsvorsteherin oder der Departementsvorsteher über einen späteren Ausgleich oder über die Vergütung. Bei den Gerichten entscheidet darüber die Gerichtspräsidentin oder der Gerichtspräsident.
+1
 
 § 18
 
 b) Ausnahmen
 
-Mitarbeiterinnen und Mitarbeiter, die in den Kaderlohnklassen oder in den Lohnklassen 23 bis 29 eingereiht sind, haben einen Kompensations- oder Vergütungsanspruch, soweit ihre Überstunden im Monatsdurchschnitt zehn Stunden
-übersteigen.
+Mitarbeiterinnen und Mitarbeiter, die in den Kaderlohnklassen oder in den
+Lohnklassen 23 bis 29 eingereiht sind, haben einen Kompensations- oder Vergütungsanspruch, soweit ihre Überstunden im Monatsdurchschnitt zehn Stunden übersteigen.
 § 19
 
 Arbeitszeitkontrolle
 
 Der Regierungsrat erteilt Weisung über die Arbeitszeitkontrolle.
-SRSZ 1.2.2011
+SRSZ 1.2.2013
 
 5
 
@@ -369,7 +371,8 @@ Regierungsrat den Anspruch kürzen.
 
 e) Unfallversicherung
 
-Die Mitarbeiterinnen und Mitarbeiter werden nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG)3 gegen Berufs- und Nichtberufsunfälle und gegen Berufskrankheiten versichert.
+Die Mitarbeiterinnen und Mitarbeiter werden nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG) 3 gegen Berufs- und Nichtberufsunfälle und gegen Berufskrankheiten versichert.
+
 1
 
 6
@@ -389,6 +392,7 @@ Lehrlinge und jugendliche Mitarbeitende
 Lehrlinge haben einen jährlichen Ferienanspruch von 25 Arbeitstagen.
 Jugendliche Mitarbeiterinnen und Mitarbeiter haben bis zum vollendeten 20.
 Altersjahr denselben Ferienanspruch.
+
 1
 2
 
@@ -429,24 +433,25 @@ Ferienanspruchs im nächsten Kalenderjahr.
 
 b) nicht bezogene Ferien
 
-1
 Ein Ferienanspruch bis zu fünf Arbeitstagen darf auf das folgende Kalenderjahr
 übertragen werden. Weiter gehende Übertragungen sind nur aus wichtigen Gründen und mit Bewilligung der Departementsvorsteherin oder des Departementsvorstehers zulässig. Bei den Gerichten entscheidet darüber die Gerichtspräsidentin oder der Gerichtspräsident.
 
-SRSZ 1.2.2011
+1
+
+SRSZ 1.2.2013
 
 7
 
 145.111
-2
 Endet das Arbeitsverhältnis, wird der Ferienanspruch für das Austrittsjahr
 vergütet, soweit die Ferien nicht bezogen werden können.
+
+2
 
 § 30
 
 Ferienentschädigung
 
-1
 Mitarbeiterinnen und Mitarbeitern mit unregelmässiger Teilzeitarbeit wird zur
 Abgeltung des auf die Ferien entfallenden Besoldungsanspruchs eine Ferienentschädigung vergütet.
 2
@@ -454,6 +459,7 @@ Die Ferienentschädigung wird zum Stundenlohn hinzugerechnet. Sie beträgt:
 a) 8,33 % bei einem Ferienanspruch von vier Wochen;
 b) 10,64 % bei einem Ferienanspruch von fünf Wochen;
 c) 13,04 % bei einem Ferienanspruch von sechs Wochen.
+1
 
 V. Urlaub
 § 31
@@ -503,7 +509,7 @@ bewilligen.
 8
 
 145.111
-§ 33
+§ 33 4
 
 Dienstabwesenheit
 a) Begriffe
@@ -516,7 +522,7 @@ d) Leiterkurse und Leitertätigkeit von «Jugend und Sport»;
 e) freiwillige Dienstleistungen, sofern dafür ein Anspruch auf Erwerbsersatz
 besteht;
 f) Kurse, Übungen und Rapporte ziviler Führungsstäbe;
-g) Schadenwehrdienst.
+g) Feuerwehrdienst.
 § 34
 
 b) Meldung
@@ -566,17 +572,18 @@ Die Mitarbeiterin hat nach der Niederkunft Anspruch auf einen Mutterschaftsurlau
 80 % der Besoldung.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2013
 
 9
 
 145.111
-2
 Dauert das Arbeitsverhältnis zum Zeitpunkt der Niederkunft schon mindestens
 zwei Jahre, hat die Mitarbeiterin Anspruch auf einen Mutterschaftsurlaub von 16
 Wochen, wobei mindestens 14 Wochen nach der Niederkunft bezogen werden
 müssen. Die Mitarbeiterin hat während des Mutterschaftsurlaubs Anspruch auf
 100% der Besoldung.
+
+2
 
 § 38
 
@@ -591,7 +598,6 @@ Für die Bewilligung ist die Anstellungsbehörde zuständig.
 
 Erwerbsersatz
 
-1
 Der Erwerbsersatz während eines besoldeten Urlaubs und für Dienstleistungen
 im Sinne von § 33 an arbeitsfreien Tagen fällt dem Kanton zu. Verdienen die
 Mitarbeiterinnen und Mitarbeiter beim Kanton nur einen Teil ihres Erwerbseinkommens, hat der Kanton einen anteilmässigen Anspruch auf den Erwerbsersatz.
@@ -599,6 +605,7 @@ Mitarbeiterinnen und Mitarbeiter beim Kanton nur einen Teil ihres Erwerbseinkomm
 Der Erwerbsersatz während eines unbesoldeten Urlaubs verbleibt den Mitarbeiterinnen und Mitarbeitern.
 3
 Die Mitarbeiterinnen und Mitarbeiter haben die Meldekarte für den Erwerbsersatz unverzüglich dem Personalamt einzureichen.
+1
 
 VI. Aus- und Weiterbildung
 § 40
@@ -630,9 +637,10 @@ werden. Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf Auslagenund Spes
 
 c) Externe Aus- oder Weiterbildung
 
-1
 Die Mitarbeiterinnen und Mitarbeiter können für Kurse oder Lehrgänge, die
 nicht durch den Kanton selber oder in Zusammenarbeit mit anderen Kantonen
+
+1
 
 10
 
@@ -694,7 +702,7 @@ Besteht die Nebenbeschäftigung in der Ausübung eines öffentlichen Amtes,
 kann die Mitarbeiterin oder der Mitarbeiter pro Kalenderjahr höchstens 15 Arbeitstage als besoldeten Urlaub beanspruchen.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2013
 
 11
 
@@ -741,28 +749,30 @@ Lohnstufen oder den Bandbreitenbereichen dar.
 
 c) Verfahren
 
-1
 Die Mitarbeiterbeurteilung findet einmal pro Jahr sowie in den gesetzlich vorgesehenen Fällen statt. Der Regierungsrat erteilt Weisung über den Ablauf der
 Mitarbeiterbeurteilung.
 2
 Wer mit der Beurteilung durch die Vorgesetzte oder den Vorgesetzten nicht
 einverstanden ist, kann bei der oder dem nächsthöheren Vorgesetzten eine
 Überprüfung verlangen. Als solche oder solcher gilt bei Departementsvorsteherinnen und Departementsvorstehern der Regierungsrat.
+1
 
 IX. Besoldung
 § 50
 
 Neueinreihung und Beförderung
 
-1
 Die Neueinreihung in eine andere Lohnklasse erfolgt auf den Zeitpunkt der
 Übernahme des veränderten Aufgaben-, Kompetenz- oder Verantwortungsbereichs.
+
+1
 
 12
 
 145.111
 Die Beförderung in den Lohnstufen und den Bandbreitenbereichen erfolgt auf
 den 1. Januar.
+
 2
 
 § 51
@@ -830,11 +840,11 @@ a) Unterhalt durch Pflege und Erziehung für mindestens ein Kind;
 b) Unterhaltsbeiträge an mindestens ein Kind.
 2
 Der Anspruch, der den Unterhalt eines Kindes voraussetzt, stimmt mit dem
-Gesetz über die Familienzulagen4 überein. Der Anspruch, der Unterhaltsbeiträge
+Gesetz über die Familienzulagen 5 überein. Der Anspruch, der Unterhaltsbeiträge
 voraussetzt, entsteht nur, wenn diese insgesamt mindestens Fr. 6000.-- pro
 Kalenderjahr betragen.
 
-SRSZ 1.2.2011
+SRSZ 1.2.2013
 
 13
 
@@ -850,7 +860,6 @@ b) Fr. 85.-- pro Monat bei einem tieferen Beschäftigungsgrad.
 
 c) Anspruchskonkurrenz
 
-1
 Bei mehrfachem Anspruch auf eine Familienzulage für das gleiche Kind steht
 der Anspruch der Mitarbeiterin oder dem Mitarbeiter mit dem höheren Beschäftigungsgrad zu.
 2
@@ -860,18 +869,19 @@ Familienzulage.
 2
 Im Übrigen richtet sich die Anspruchskonkurrenz nach dem Gesetz über die
 Familienzulagen.
+1
 
 § 57
 
 d) Meldepflicht
 
-1
 Die Mitarbeiterinnen und Mitarbeiter haben Tatsachen oder Ereignisse, die
 sich auf den Anspruch auf die Familienzulage auswirken, dem Personalamt zu
 melden.
 2
 Die Nachforderung und die Rückerstattung von Familienzulagen richten sich
 nach dem Gesetz über die Familienzulagen.
+1
 
 § 58
 
@@ -906,11 +916,11 @@ X. Vergütungen
 
 Allgemeines
 
-1
 Vergütungen werden grundsätzlich aufgrund der erbrachten und abgerechneten
 Leistungen ausgerichtet.
 2
 Der Regierungsrat kann einzelnen Personalgruppen oder einzelnen Mitarbeiterinnen oder Mitarbeitern pauschale Vergütungen zusprechen.
+1
 
 § 62
 
@@ -958,7 +968,7 @@ Die Vergütung für den Pikettdienst wird für die Personalgruppen mit unregelm�
 Verbesserungsvorschläge
 
 Trägt der Vorschlag eines Mitarbeiters oder einer Mitarbeiterin zu einer wesentlichen Verbesserung der Organisation oder des Arbeitsablaufs bei, kann der Regierungsrat ihm oder ihr eine angemessene Vergütung zusprechen.
-SRSZ 1.2.2011
+SRSZ 1.2.2013
 
 15
 
@@ -982,23 +992,23 @@ Der Regierungsrat kann einzelnen Personalgruppen oder einzelnen Mitarbeiterinnen
 Dienstreisen und -fahrten
 a) Öffentliche Verkehrsmittel
 
-1
 Für Dienstreisen werden in der Regel die Kosten der Reise mit den öffentlichen
 Verkehrsmitteln ersetzt.
 2
 Mitarbeiterinnen und Mitarbeiter, die während mindestens der halben Normalarbeitszeit tätig sind, haben Anspruch auf Kostenersatz für ein Halbtaxabonnement. Bei Bezug des Halbtaxabonnements sind die dementsprechend verbilligten Fahrkarten anrechenbar.
+1
 
 § 69
 
 b) Verwendung von Privatfahrzeugen
 
-1
 Ist die Benützung der öffentlichen Verkehrsmittel für eine Dienstfahrt im Einzelfall nicht möglich oder unwirtschaftlich, können die Mitarbeiterinnen und
 Mitarbeiter ein Privatfahrzeug verwenden.
 2
 Für die regelmässige Benützung eines Privatfahrzeuges für Dienstfahrten ist
 eine Bewilligung der Departementsvorsteherin oder des Departementsvorstehers
 erforderlich. Sie wird erteilt, wenn die Aufgabenerfüllung die regelmässige Benützung des Privatfahrzeuges bedingt.
+1
 
 § 70
 
@@ -1073,7 +1083,7 @@ Bei der Festsetzung der Höhe der Büroentschädigung sind die zeitliche Dauer
 und Häufigkeit der Benützung des privaten Arbeitsraumes und die Nachteile zu
 berücksichtigen, die durch den Publikumsverkehr in der eigenen Wohnung entstehen.
 
-SRSZ 1.2.2011
+SRSZ 1.2.2013
 
 17
 
@@ -1084,28 +1094,28 @@ XII. Übergangs- und Schlussbestimmungen
 Übergangsbestimmung zur Änderung vom 3. Dezember 1991
 
 Die bis zum 31. Dezember 1991 anrechenbaren Dienstjahre werden nach demjenigen Recht berechnet, welches bis zum Inkrafttreten der Vollzugsverordnung
-zur Personal- und Besoldungsverordnung vom 3. Dezember 19915 Geltung hatte. Seither gelten als Dienstjahre zwölf Monate öffentlich-rechtlichen Dienstes
-beim Kanton.
+zur Personal- und Besoldungsverordnung vom 3. Dezember 1991 6 Geltung
+hatte. Seither gelten als Dienstjahre zwölf Monate öffentlich-rechtlichen Dienstes beim Kanton.
 § 78
 
 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zur Personalund Besoldungsverordnung vom 3. Dezember 19916 aufgehoben.
+Mit Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zur Personalund Besoldungsverordnung vom 3. Dezember 1991 7 aufgehoben.
 § 79
 
 Änderung bisherigen Rechts
 
 a) Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und
-Berufsschulen vom 4. Juli 2000:7
+Berufsschulen vom 4. Juli 2000: 8
 
 §4
 Stellenplan
 In Bezug auf den Stellenplan gelten die Bestimmungen der Personal- und Besoldungsverordnung und der Vollzugsverordnung über die Personal- und Besoldungsverordnung.
 Abs. 2 wird aufgehoben.
-Anstellungsbehörde
 §5
+Anstellungsbehörde
 In den Berufsfachschulen richtet sich die Zuständigkeit zur Anstellung nach
-der Verordnung über Berufsbildung, Berufsberatung und Weiterbildung.8
+der Verordnung über Berufsbildung, Berufsberatung und Weiterbildung. 9
 2
 In den Mittelschulen stellt der Regierungsrat den Rektor an. Die übrigen Mitglieder der Schulleitung bestimmt der Regierungsrat auf Vorschlag des Rektors.
 Der Rektor stellt die Lehrpersonen und die übrigen Mitarbeitenden im Rahmen
@@ -1113,13 +1123,14 @@ der kantonalen Vorschriften an.
 1
 
 b) Reglement über die kantonalen Spezialdienste der Volksschule vom
-14. Juni 2006:9
+14. Juni 2006: 10
 
 § 10 Abs. 2
 2
 Anstellungsbehörde ist bis 30. Juni 2008 das Amt für Schuldienste, danach
 das Amt für Volksschulen und Sport.
-c) Verordnung über die Gebühren und Entschädigungen für die amtliche Fleischkontrolle vom 16. Dezember 1997:10
+c) Verordnung über die Gebühren und Entschädigungen für die amtliche
+Fleischkontrolle vom 16. Dezember 1997: 11
 
 §5
 Nebenamtliche Fleischkontrolleure werden mit 120 Franken je Arbeitsstunde
@@ -1132,7 +1143,7 @@ Kilometer.
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2008 in Kraft.11
+Diese Verordnung tritt am 1. Januar 2008 in Kraft. 12
 Sie wird zusammen mit dem Einreihungsplan im Anhang im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 1
 2
@@ -1140,7 +1151,7 @@ Sie wird zusammen mit dem Einreihungsplan im Anhang im Amtsblatt veröffentlicht
 Anhang:
 Einreihung der Funktionen zu den Lohnklassen und Funktionskategorien
 
-Kaderlohnsystem12
+Kaderlohnsystem 13
 Kader- Allgemeine Verwaltung
 lohnklasse
 
@@ -1260,13 +1271,13 @@ Führungskraft III
 
 Führungskraft III
 
-SRSZ 1.2.2011
+SRSZ 1.2.2013
 
 19
 
 145.111
 
-Allgemeines Lohnsystem13
+Allgemeines Lohnsystem 14
 Lohnklasse
 
 Allgemeine Verwaltung
@@ -1568,7 +1579,7 @@ Haus-/Anlagewart
 Gruppenleiter
 Polizei-Sachbearbeiter II
 
-SRSZ 1.2.2011
+SRSZ 1.2.2013
 
 21
 
@@ -1703,34 +1714,37 @@ Gehilfe
 Hauswirtschaftl. Gehilfe
 
 1
-
-GS 21-155 mit Änderungen vom 19. Februar 2008 (GS 22-1) und 26. Mai 2010 (GS 22-104).
+GS 21-155 mit Änderungen vom 19. Februar 2008 (GS 22-1), vom 26. Mai 2010 (GS 22-104)
+und vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69d).
+2
 SRSZ 145.110.
 3
 SR 832.20.
 4
-SRSZ 370.100.
+Bst. g in der Fassung vom 26. März 2013.
 5
-GS 19-624.
+SRSZ 370.100.
 6
-GS 18-175.
+GS 19-624.
 7
-SRSZ 145.112; GS 19-624.
+GS 18-175.
 8
-SRSZ 622.110.
+SRSZ 145.112; GS 19-624.
 9
-SRSZ 614.211; GS 21-76.
+SRSZ 622.110.
 10
-SRSZ 582.312; GS 19-270.
+SRSZ 614.211; GS 21-76.
 11
-Abl 2007 2387. Änderungen vom 19. Februar 2008 sind am 1. Januar 2008 und vom 26.
-Mai 2010 am 1. Januar 2011 (Abl 2010 1222) in Kraft getreten.
+SRSZ 582.312; GS 19-270.
 12
-Fassung vom 26. Mai 2010.
+Abl 2007 2387. Änderungen vom 19. Februar 2008 sind am 1. Januar 2008, vom 26. Mai
+2010 am 1. Januar 2011 (Abl 2010 1222) und vom 26. März 2013 am 1. Januar 2013 (Abl
+2013 812) in Kraft getreten.
 13
 Fassung vom 26. Mai 2010.
-2
+14
+Fassung vom 26. Mai 2010.
 
-SRSZ 1.2.2011
+SRSZ 1.2.2013
 
 23
