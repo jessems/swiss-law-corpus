@@ -1,27 +1,23 @@
 ---
 jurisdiction: "NE"
 number: "832.33"
-title: "Arrêté fixant la liste des établissements médico-sociaux (EMS) du canton de Neuchâtel admis à pratiquer à charge de l’assurance obligatoire des soins"
+title: "Arrêté fixant la liste des établissements médico-sociaux (EMS) du canton de Neuchâtel admis à pratiquer à charge de l'assurance obligatoire des soins"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/61309/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/61311/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11586"
 format: "pdf"
 ---
 
 832.33
-15
+19
 décembre
-2010
+2012
 
 Arrêté
 fixant la liste des établissements médico-sociaux (EMS)
 du canton de Neuchâtel admis à pratiquer à charge de
-l’assurance obligatoire des soins
-
-Etat au
-er
-1 janvier 2011
+l'assurance obligatoire des soins
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -30,6 +26,8 @@ vu la loi fédérale sur le nouveau régime de financement des soins, du 13 juin
 vu la loi de santé (LS), du 6 février 19953);
 vu le règlement sur l’autorisation d’exploitation et la surveillance des
 institutions (RASI), du 21 août 20024);
+vu la loi sur le financement des établissements médico-sociaux (LFinEMS), du
+28 septembre 2010
 sur la proposition de la conseillère d'Etat, cheffe du Département de la santé et
 des affaires sociales,
 arrête:
@@ -45,14 +43,10 @@ soins de longue durée à la charge de l’assurance obligatoire des soins.
 a) niveaux de
 dépendance
 
-Art. 2 1Les homes et homes médicalisés au sens des articles 94 et 95 de la
-loi de santé (LS), du 6 février 1995, sont autorisés à accueillir des résidents de
-tous niveaux de dépendance (degrés PLAISIR 1 à 12).
-2
+Art. 2 1Les établissements médico-sociaux (EMS) au sens des articles 94 et
+95 de la loi de santé (LS), du 6 février 1995, sont autorisés à accueillir des
+résidants de tous niveaux de dépendance (degrés PLAISIR 1 à 12).
 
-L’accueil de résidents dans les degrés 9 à 12 est soumis à autorisation du
-Département de la santé et des affaires sociales (ci-après: le département)
-dans les homes au sens de l'article 94 LS.
 b) accueil de jour
 
 Art. 3 Des prestations d’accueil de jour peuvent être dispensées par les EMS
@@ -67,41 +61,34 @@ Soins aigus et de
 transition
 
 Art. 5 1Les EMS peuvent prodiguer des soins aigus et de transition pour leurs
-résidents qui réintègrent l’établissement après un séjour hospitalier.
+résidants qui réintègrent l’établissement après un séjour hospitalier.
 2
 
 Les EMS disposant de lits d’accueil temporaire mentionnés dans l’annexe
 peuvent prodiguer des soins aigus et de transition pour les personnes vivant à
+domicile, mais dont l’état de santé nécessite que les soins aigus et de
+transition soient fournis dans un EMS.
 o
 
-FO 2010 N 50
-1)
+FO 2012 N 51
+1
 RS 832.10
-2)
-RS 832.10
-3)
+2
+RSN 832.30
+3
 RSN 800.1
-4)
+4
 RSN 800.100.01
 
 1
 
 832.33
-domicile, mais dont l’état de santé nécessite que les soins aigus et de
-transition soient fournis dans un EMS.
 Abrogation
 
-Art. 6
+Art. 6 Le présent arrêté abroge l'arrêté fixant la liste des établissements
+médico-sociaux (EMS) du canton de Neuchâtel admis à pratiquer à charge de
+l’assurance obligatoire des soins, du 15 décembre 2010.
 
-1
-
-Le présent arrêté abroge:
-
-a) l'arrêté fixant les conditions d'admission des homes pour personnes âgées
-sur la liste cantonale au sens de l'article 39 LAMal, du 22 octobre 1997;
-b) l'arrêté fixant la liste des établissements médico-sociaux du canton de
-Neuchâtel admis à pratiquer à la charge de l'assurance obligatoire des
-soins, du 21 juin 2006.
 Exécution
 
 Art. 7 Le département est chargé de l’exécution du présent arrêté.
@@ -109,16 +96,11 @@ Art. 7 Le département est chargé de l’exécution du présent arrêté.
 Entrée en vigueur
 
 Art. 8
+2
 
 1
 
-Le présent arrêté entre en vigueur le 1er janvier 2011.
-
-2
-
-Il peut être modifié en tout temps par arrêté du Conseil d'Etat.
-
-3
+Le présent arrêté entre en vigueur le 1er janvier 2013.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
@@ -126,46 +108,23 @@ neuchâteloise.
 2
 
 832.33
-
-Annexe à l'arrêté fixant la liste des établissements médico-sociaux (EMS) du canton de Neuchâtel admis à
-pratiquer à charge de l'assurance obligatoire des soins (valable dès le 1er janvier 2011)
-Nom du home
-
-Lieu
-
-Type de home
-
-Type d'accueil
-
-Nombre de lits
-de long séjour
-
-Nombre de lits
-d'accueil
-temporaire
-
-Nombre de lits
-total
+Annexe
 
 Arbres
 
-Chaux-deFonds
-
-home
-médicalisé
+Chaux-de-Fonds
 
 long séjour
 
-83
-
+Nombre de
+lits
+de long
+séjour
 83
 
 Arc-en-Ciel
 
 Vilars
-
-home
-médicalisé
 
 long séjour
 
@@ -177,9 +136,6 @@ Beaulieu
 
 Neuchâtel
 
-home
-médicalisé
-
 long séjour
 
 20
@@ -189,9 +145,6 @@ long séjour
 Bellerive
 
 Cortaillod
-
-home
-médicalisé
 
 long séjour
 
@@ -203,9 +156,6 @@ Bellevue
 
 Landeron
 
-home
-médicalisé
-
 long séjour
 
 38
@@ -215,9 +165,6 @@ long séjour
 Castel
 
 St-Blaise
-
-home
-médicalisé
 
 long séjour
 
@@ -229,9 +176,6 @@ Chantevent
 
 Fresens
 
-home
-médicalisé
-
 long séjour
 
 32
@@ -241,9 +185,6 @@ long séjour
 Charmettes
 
 Neuchâtel
-
-home
-médicalisé
 
 long séjour
 
@@ -255,9 +196,6 @@ Châtelard
 
 Brenets
 
-home
-médicalisé
-
 long séjour
 
 23
@@ -267,9 +205,6 @@ long séjour
 Clairval
 
 Val-de-Travers
-
-home
-médicalisé
 
 long séjour
 
@@ -281,29 +216,15 @@ Clos-Brochet
 
 Neuchâtel
 
-home
-médicalisé
-
 long séjour
 
 78
 
 78
 
-Nombre de
-places
-d'accueil de
-jour
-
-3
-
-832.33
 Colombe
 
 Colombier
-
-home
-médicalisé
 
 long séjour
 
@@ -315,41 +236,25 @@ Dubied
 
 Val-de-Travers
 
-home
-médicalisé
-
-long séjour
-
 40
 
 40
+
+Fondation La
+Résidence
 
 Locle
 
-home
-médicalisé
-
+long séjour
 long séjour,
 accueil
 temporaire
+long séjour
 
 168
-
-St-AubinSauges
-
-home
-médicalisé
-
-long séjour
-
 39
 
 39
-
-la CorcellesCormondrèche
-
-home
-médicalisé
 
 long séjour
 
@@ -357,72 +262,67 @@ long séjour
 
 63
 
-La
+long séjour
 
+67
+
+67
+
+31
+
+31
+
+Nom du home
+
+Fontanette
+
+Lieu
+
+Type d'accueil
+
+Nombre de lits
+d'accueil
+temporaire
+
+Nombre de
+lits
+total
+83
+
+2
+
+170
+
+Foyer de La Sagne
+
+St-Aubin-Sauges
+CorcellesCormondrèche
 Sagne
 
-home
-médicalisé
-
-long séjour
-
-67
-
-67
+Foyer du Parc
 
 Val-de-Travers
-
-home
-médicalisé
-
-long séjour
-
-31
-
-31
 
 Foyer Handicap
 
 Neuchâtel
 
-home
-médicalisé
-
-long séjour,
-accueil
-temporaire,
-accueil de jour
-
-28
-
-1
-
-29
-
 Foyer Handicap
 
-Chaux-deFonds
-
-home
-médicalisé
-
-long séjour,
-accueil
-temporaire
-
-29
-
-1
-
-30
+Chaux-de-Fonds
 
 Fritillaires
 
 Locle
 
-home
-médicalisé
-
+long séjour
+long séjour,
+accueil
+temporaire,
+accueil de jour
+long séjour,
+accueil
+temporaire
 long séjour
 
 25
@@ -433,89 +333,45 @@ Gentilhommière
 
 Locle
 
-home
-médicalisé
-
 long séjour
 
 24
 
 24
 
-Home
-Bayards
+Home des Bayards
 
 Val-de-Travers
 
-home
-médicalisé
-
 long séjour
 
 13
 
 13
 
-home
-médicalisé
+Home du Petit-Chézard
 
-long séjour
-
-20
+Chézard-St-Martin
 
 20
 
-Fondation
-Résidence
+20
 
-La
-
-Fontanette
-Foyer
-Côte
-
-de
-
-Foyer de
-Sagne
-
-Foyer du Parc
-
-des
-
-Home du Petit- Chézard-StChézard
-Martin
-
-2
-
-170
-
-4
-
-832.33
-Home
-médicalisé du
-Fontaines
-Val-de-Ruz
+Home médicalisé
+du Val-de-Ruz
 (Landeyeux)
 
-home
-médicalisé
-
-long séjour,
-accueil
-temporaire,
-accueil de jour
-
-65
+Fontaines
 
 Licorne
 
 Fenin
 
-home
-médicalisé
-
+long séjour
+long séjour,
+accueil
+temporaire,
+accueil de jour
 long séjour
 
 30
@@ -524,10 +380,7 @@ long séjour
 
 Lilas
 
-Chézard-StMartin
-
-home
-médicalisé
+Chézard-St-Martin
 
 long séjour
 
@@ -539,9 +392,6 @@ Lorraine
 
 Bevaix
 
-home
-médicalisé
-
 long séjour
 
 54
@@ -551,9 +401,6 @@ long séjour
 Marronniers
 
 Côte-aux-Fées
-
-home
-médicalisé
 
 long séjour
 
@@ -565,9 +412,6 @@ Martagon
 
 Ponts-de-Martel
 
-home
-médicalisé
-
 long séjour
 
 74
@@ -575,37 +419,27 @@ long séjour
 74
 
 Myosotis
+Centre neuchâtelois de
+psychiatrie
+Peupliers
 
 Neuchâtel
 
-home
-médicalisé
-
 long séjour
 
 24
 
 24
 
-Centre
-neuchâtelois de La Tène
-psychiatrie
-
-home
-médicalisé
+La Tène
 
 long séjour
 
 148
 
 148
-
-Peupliers
 
 Boudry
-
-home
-médicalisé
 
 long séjour
 
@@ -614,92 +448,92 @@ long séjour
 38
 
 Pommiers
+Résidence des TroisPortes
+Résidence En Segrin
 
 Bevaix
-
-home
-médicalisé
-
-long séjour
 
 10
 
 10
 
-Résidence des
-Neuchâtel
-Trois-Portes
-
-home
-médicalisé
-
-long
-séjour,
-accueil de jour
-
 12
 
 12
-
-Résidence
-Segrin
-
-home
-médicalisé
-
-long séjour
 
 39
 
 39
 
-En
-
-Cortaillod
-
-3
-
-68
-
-12
-
-8
-
-5
-
-832.33
+Résidence Le Littoral
 
 Bevaix
-
-home
-médicalisé
-
-long séjour,
-accueil
-temporaire,
-accueil de jour
-
-59
 
 Saint-Joseph
 
 Cressier
 
-home
-médicalisé
-
+long séjour
+long séjour,
+accueil de jour
+long séjour
+long séjour,
+accueil
+temporaire,
+accueil de jour
 long séjour
 
+Foyer de la Côte
+
+Neuchâtel
+Cortaillod
+
+28
+
+1
+
+29
+
+29
+
+1
+
+30
+
+65
+
+59
 66
+
+Nombre de
+places
+d'accueil de
+jour
+
+3
+
+1
+
+68
+
+60
+
+4
+
+12
+
+8
+
+12
 
 66
 
+3
+
+832.33
 Sombaille
 
-Chaux-deFonds
-
-home
-médicalisé
+Chaux-de-Fonds
 
 long séjour
 
@@ -711,9 +545,6 @@ Source
 
 Bôle
 
-home
-médicalisé
-
 long séjour
 
 50
@@ -724,35 +555,22 @@ Sugits
 
 Val-de-Travers
 
-home
-médicalisé
-
-long séjour
-
 68
 
 68
 
 Temps Présent
 
-Chaux-deFonds
-
-home
-médicalisé
-
-accueil
-temporaire,
-accueil de jour
-
-0
+Chaux-de-Fonds
 
 Val-Fleuri
 
 Val-de-Travers
 
-home
-médicalisé
-
+long séjour
+accueil
+temporaire,
+accueil de jour
 long séjour
 
 40
@@ -762,9 +580,6 @@ long séjour
 Vert-Bois
 
 Fontainemelon
-
-home
-médicalisé
 
 long séjour
 
@@ -776,8 +591,6 @@ Cèdres
 
 Colombier
 
-home
-
 long séjour
 
 19
@@ -787,8 +600,6 @@ long séjour
 Champey
 
 Dombresson
-
-home
 
 long séjour
 
@@ -800,8 +611,6 @@ Chomette
 
 Chaumont
 
-home
-
 long séjour
 
 10
@@ -811,8 +620,6 @@ long séjour
 Clos
 
 Neuchâtel
-
-home
 
 long séjour
 
@@ -824,8 +631,6 @@ Ermitage
 
 Neuchâtel
 
-home
-
 long séjour
 
 21
@@ -833,58 +638,27 @@ long séjour
 21
 
 Escale
-
-Chaux-deFonds
-
-home
-
-long séjour
-
-46
-
-46
-
-home
-
-long séjour
-
-30
-
-30
-
-Résidence
-Littoral
-
-Foyer
-l'Armée
+Foyer de l'Armée du
 Salut
+Foyer du Bonheur
 
-Le
+Chaux-de-Fonds
 
-de
-du Neuchâtel
+long séjour
 
-1
+44
 
-39
+44
 
-60
+Neuchâtel
 
-39
+long séjour
 
-12
+30
 
-12
-
-832.33
-Foyer
-Bonheur
-
-du
+30
 
 Côte-aux-Fées
-
-home
 
 long séjour
 
@@ -896,8 +670,6 @@ Jaluse
 
 Locle
 
-home
-
 long séjour
 
 9
@@ -907,8 +679,6 @@ long séjour
 Jonchères
 
 Bevaix
-
-home
 
 long séjour
 
@@ -920,8 +690,6 @@ Mon Foyer
 
 Dombresson
 
-home
-
 long séjour
 
 15
@@ -930,34 +698,35 @@ long séjour
 
 Perlaz
 
-St-AubinSauges
-
-home
+St-Aubin-Sauges
+Geneveyss/Coffrane
 
 long séjour
 
 28
 
 28
+
+long séjour
+
+16
+
+16
 
 Pivert
 
-Geneveyss/Coffrane
+0
 
-home
+2'326
 
-long séjour
-
-16
-
-16
-
-2'328
+39
 
 47
 
-2'375
+39
+
+2'373
+
+12
 
 48
-
-7
