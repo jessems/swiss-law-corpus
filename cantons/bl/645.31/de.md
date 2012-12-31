@@ -3,106 +3,85 @@ jurisdiction: "BL"
 number: "645.31"
 title: "Verordnung über den Schulsozialdienst auf der Sekundarstufe I und II"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/7153/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/7159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1983"
 format: "pdf"
 ---
 
-Erlasstitel
-
-Verordnung
-über den Schulsozialdienst auf der Sekundarstufe I und
-II
-
-SGS-Nr.
-
 645.31
-
-GS-Nr.
-
-35.0051
-
-Erlass-Datum
-
-16. März 2004
-
-In Kraft seit
-
-1. April 2004
-
-Inkrafttreten der
-letzten Änderung
-
-1. Januar 2012
-
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 
 1
-
-645.31
 
 Verordnung
 über den Schulsozialdienst auf der Sekundarstufe I und II
-Vom 16. März 2004
-
-GS 35.0051
+Vom 16. März 2004 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
-A.
 
-Allgem eine Bestimmungen
-
-§1
+1 Allgemeine Bestimmungen
+§ 1
 Aufgaben
+1
 Dem Schulsozialdienst obliegen insbesondere folgende Aufgaben:
-a. Er ist ein niederschwelliges Beratungsangebot, in erster Linie für Kinder und
-Jugendliche;
-b. er begleitet Kinder und Jugendliche kollektiv und individuell in ihrer persönlichen, sozialen und schulischen Entwicklung;
-c. er unterstützt Kinder und Jugendliche in der Bewältigung ihres Lebens und
-fördert ihre Kompetenzen zur Lösung von persönlichen und sozialen Problemen;
-d. er vermittelt die Kinder und Jugendlichen bei Bedarf an weitere Stellen;
-e. er unterstützt die Lehrerinnen und Lehrer in sozialpädagogischen und disziplinarischen Fragen;
-f. er unterstützt die Erziehungsberechtigten und die Behörden in schulischen,
-pädagogischen und disziplinarischen Fragen;
-g. er leistet einen Beitrag zur Förderung des Klimas in den Klassen und in der
-Schule;
-h. er handelt nach den Grundsätzen der Chancengleichheit und der geschlechterdifferenzierten Pädagogik.
-§2
+a.
+Er ist ein niederschwelliges Beratungsangebot, in erster Linie für Kinder
+und Jugendliche;
+b.
+er begleitet Kinder und Jugendliche kollektiv und individuell in ihrer persönlichen, sozialen und schulischen Entwicklung;
+c.
+er unterstützt Kinder und Jugendliche in der Bewältigung ihres Lebens
+und fördert ihre Kompetenzen zur Lösung von persönlichen und sozialen
+Problemen;
+d.
+er vermittelt die Kinder und Jugendlichen bei Bedarf an weitere Stellen;
+e.
+er unterstützt die Lehrerinnen und Lehrer in sozialpädagogischen und disziplinarischen Fragen;
+f.
+er unterstützt die Erziehungsberechtigten und die Behörden in schulischen, pädagogischen und disziplinarischen Fragen;
+g.
+er leistet einen Beitrag zur Förderung des Klimas in den Klassen und in
+der Schule;
+h.
+er handelt nach den Grundsätzen der Chancengleichheit und der geschlechterdifferenzierten Pädagogik.
+§ 2
 Beanspruchung und Erreichbarkeit
+1
 Der Schulsozialdienst kann von Kindern und Jugendlichen auch ohne Voranmeldung in Anspruch genommen werden.
 2
-Der Schulrat, die Schulleitung und die Lehrerinnen und Lehrer können unmündige Schülerinnen und Schüler zu einem Erstgespräch zuweisen.
+Der Schulrat, die Schulleitung und die Lehrerinnen und Lehrer können minderjährige Schülerinnen und Schüler zu einem Erstgespräch zuweisen. *
 3
 Eine weiterführende Beratung bedarf der Zustimmung der Schülerin oder des
 Schülers.
+§ 3
 
-1
+Schulsozialarbeiterinnen und Schulsozialarbeiter
 
-88 - 1.1.2012
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0051
 
 2
 
 645.31
 
-§3
-Schulsozialarbeiterinnen und Schulsozialarbeiter
 1
+
 Die Schulsozialarbeiterinnen und Schulsozialarbeiter arbeiten in den Schulen.
-2
 Sie kennen die örtlichen schulinternen und gemeindebezogenen Verhältnisse,
 die Institutionen sowie die zuständigen Personen. Sie arbeiten bei Bedarf mit
 ihnen zusammen.
 3
 Schulsozialarbeiterinnen und Schulsozialarbeiter vereinbaren gemeinsam mit
-den sie aufsuchenden Schülerinnen und Schülern die Regeln der Vertraulichkeit,
-insbesondere gegenüber den Erziehungsberechtigten.
+den sie aufsuchenden Schülerinnen und Schülern die Regeln der Vertraulichkeit, insbesondere gegenüber den Erziehungsberechtigten.
 4
 In besonderen Fällen können sie sich bezüglich der Aufhebung der Schweigepflicht durch das Amt für Kind, Jugend und Behindertenangebote beraten
-lassen.1
+lassen. *
 5
 Sie sind zur Supervision verpflichtet.
-§4
+2
+
+§ 4
 Raumbedarf und Infrastruktur
 1
 Die Schulen stellen dem Schulsozialdienst die notwendigen Räumlichkeiten
@@ -111,22 +90,20 @@ samt Infrastruktur zur Verfügung.
 Die Diskretion, die Niederschwelligkeit und die Erreichbarkeit müssen sicher
 gestellt sein.
 
-B.
-
-Anstellung und Pensen
-
-§5
+2 Anstellung und Pensen
+§ 5
 Anstellung
 1
-Die Schulsozialarbeiterinnen und Schulsozialarbeiter werden durch den Schulrat der betreffenden Schule angestellt.
+Die Schulsozialarbeiterinnen und Schulsozialarbeiter werden durch den
+Schulrat der betreffenden Schule angestellt.
 2
-Die Anstellung erfolgt in Zusammenarbeit mit der Schulleitung und dem Amt für
-Kind, Jugend und Behindertenangebote (kurz: Amt).2
+Die Anstellung erfolgt in Zusammenarbeit mit der Schulleitung und dem Amt
+für Kind, Jugend und Behindertenangebote (kurz: Amt). *
 3
 Die Schulsozialarbeiterinnen und Schulsozialarbeiter sind dem Schulrat in
 personeller Hinsicht unterstellt.
 4
-In fachlicher Hinsicht sind sie dem Amt unterstellt.3
+In fachlicher Hinsicht sind sie dem Amt unterstellt. *
 5
 Die Personaladministration erfolgt durch den Personaldienst der Bildungs-,
 Kultur- und Sportdirektion.
@@ -135,105 +112,354 @@ In speziellen Fällen kann der Regierungsrat mit den Gemeinden Leistungsvereinba
 7
 Anstellungsvoraussetzung für die Schulsozialarbeiterinnen und Schulsozialarbeiter ist eine Grundausbildung in Sozialarbeit, Sozialpädagogik oder soziokultureller Animation, in Verbindung mit einer Nachdiplomausbildung in Schulsozialarbeit.
 
-1
-2
-3
+* Änderungstabellen am Schluss des Erlasses
 
-Fassung vom 18. Oktober 2011 (GS 37.647), in Kraft seit 1. Januar 2012.
-Fassung vom 18. Oktober 2011 (GS 37.647), in Kraft seit 1. Januar 2012.
-Fassung vom 18. Oktober 2011 (GS 37.647), in Kraft seit 1. Januar 2012.
+GS 35.0051
 
 3
 
 645.31
 
-§6
+§ 6
 Organisation und Zuteilung der Pensen
-Für die Zuteilung der Pensen an die Schulen der Sekundarstufe I, ausgenommen das W erkjahr, gilt kumulativ für die maximale Berechnung folgender Schlüssel:
-a. pro Schulstandort 10 Stellenprozente
-b. pro 120 Schülerinnen und Schüler 10 Stellenprozente
-
 1
-
+Für die Zuteilung der Pensen an die Schulen der Sekundarstufe I, ausgenommen das Werkjahr, gilt kumulativ für die maximale Berechnung folgender
+Schlüssel:
+a.
+pro Schulstandort 10 Stellenprozente
+b.
+pro 120 Schülerinnen und Schüler 10 Stellenprozente
 2
 Für die Zuteilung der Pensen an die Schulen der Sekundarstufe II und das
-W erkjahr gelten maximal folgende Pauschalansätze:
-a. Gymnasien 20 Stellenprozente
-b. Berufsfachschulen 30 Stellenprozente
-c. W erkjahr 90 Stellenprozente
+Werkjahr gelten maximal folgende Pauschalansätze:
+a.
+Gymnasien 20 Stellenprozente
+b.
+Berufsfachschulen 30 Stellenprozente
+c.
+Werkjahr 90 Stellenprozente
 3
-
-Arbeitsort der Schulsozialarbeiterinnen und Schulsozialarbeiter ist die mit dem
-Amt vertraglich vereinbarte Schulen.1
+Arbeitsort der Schulsozialarbeiterinnen und Schulsozialarbeiter ist die mit
+dem Amt vertraglich vereinbarte Schulen. *
 4
 Die Schulleitung hat gegenüber den Schulsozialarbeiterinnen und Schulsozialarbeitern organisatorisch-administrative Aufgaben und entsprechende Entscheidungsbefugnisse.
 5
-In speziellen Fällen kann das Amt das Überschreiten der erwähnten Zuteilungsmaxima gestatten.2
+In speziellen Fällen kann das Amt das Überschreiten der erwähnten Zuteilungsmaxima gestatten. *
 
-C.
+3 Amt für Kind, Jugend und Behindertenangebote und Fachkommission
+Schulsozialdienst *
+§ 7*
 
-Amt für Kind, Jugend und Behindertenangebote und
-Fachkom mission Schulsozialdienst 3
-
-§ 74
 Aufgaben des Amts für Kind, Jugend und Behindertenangebote
+1
 Das Amt hat insbesondere folgende Aufgaben:
-a. Es ist auf allen Schulstufen bezüglich der Schulsozialarbeiterinnen und
+a.
+Es ist auf allen Schulstufen bezüglich der Schulsozialarbeiterinnen und
 Schulsozialarbeiter zuständig;
-b. es arbeitet mit den Schulräten bei der Anstellung der Schulsozialarbeiterinnen
-und Schulsozialarbeiter zusammen;
-c. es erlässt Rahmenrichtlinien für die Schulsozialarbeiterinnen und Schulsozialarbeiter;
-d. es wählt auf Vorschlag der Schulsozialarbeiterinnen und Schulsozialarbeiter
-die Fachkommission Schulsozialdienst.
-§ 7a 5
+b.
+es arbeitet mit den Schulräten bei der Anstellung der Schulsozialarbeiterinnen und Schulsozialarbeiter zusammen;
+c.
+es erlässt Rahmenrichtlinien für die Schulsozialarbeiterinnen und Schulsozialarbeiter;
+d.
+es wählt auf Vorschlag der Schulsozialarbeiterinnen und Schulsozialarbeiter die Fachkommission Schulsozialdienst.
+§ 7a *
 Fachkommission Schulsozialdienste
+1
 Die Fachkommission Schulsozialdienst (kurz: Kommission) vertritt die Schulsozialarbeiterinnen und Schulsozialarbeiter und unterstützt das Amt in seinen
 Aufgaben.
 
-1
+* Änderungstabellen am Schluss des Erlasses
 
-1
-2
-3
-4
-5
-
-Fassung vom 18. Oktober 2011 (GS 37.647), in Kraft seit 1. Januar 2012.
-Fassung vom 18. Oktober 2011 (GS 37.647), in Kraft seit 1. Januar 2012.
-Fassung vom 18. Oktober 2011 (GS 37.647), in Kraft seit 1. Januar 2012.
-Fassung vom 18. Oktober 2011 (GS 37.647), in Kraft seit 1. Januar 2012.
-Ergänzung vom 18. Oktober 2011 (GS 37.647), in Kraft seit 1. Januar 2012.
-
-88 - 1.1.2012
-
-4
+GS 35.0051
 
 645.31
 
+4
 2
 
 Die Kommission besteht aus maximal 5 Mitgliedern. Das Amt gehört ihr von
 Amtes wegen an.
 3
 Die Kommission hat insbesondere folgende Aufgaben:
-a. sie unterstützt die Schulsozialarbeiterinnen und Schulsozialarbeiter in
+a.
+sie unterstützt die Schulsozialarbeiterinnen und Schulsozialarbeiter in
 Konzept- und Fachfragen;
-b. sie trägt zur Qualitätsentwicklung der Schulsozialarbeit bei;
-c. sie unterstützt die Organisation der Supervision der Schulsozialarbeiterinnen
-und Schulsozialarbeiter;
-d. sie fördert die Zusammenarbeit, den Informationstransfer und den Austausch
-unter den Schulsozialarbeiterinnen und Schulsozialarbeitern und mit den
-Sozialarbeiterinnen und Sozialarbeitern der Gemeinden.
+b.
+sie trägt zur Qualitätsentwicklung der Schulsozialarbeit bei;
+c.
+sie unterstützt die Organisation der Supervision der Schulsozialarbeiterinnen und Schulsozialarbeiter;
+d.
+sie fördert die Zusammenarbeit, den Informationstransfer und den Austausch unter den Schulsozialarbeiterinnen und Schulsozialarbeitern und
+mit den Sozialarbeiterinnen und Sozialarbeitern der Gemeinden.
 
-D.
+4 Schlussbestimmungen
+§ 8*
 
-Schlussbestimmungen
+…
 
-§ 81
-§9
+§ 9
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. April 2004 in Kraft.
 
-1
+* Änderungstabellen am Schluss des Erlasses
 
-Aufgehoben am 18. Oktober 2011 (GS 37.647), mit Wirkung ab 1. Januar 2012.
+GS 35.0051
+
+645.31
+
+5
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+16.03.2004
+
+01.04.2004
+
+Erlass
+
+Erstfassung
+
+GS 35.0051
+
+18.10.2011
+
+01.01.2012
+
+§ 3 Abs. 4
+
+geändert
+
+GS 37.647
+
+18.10.2011
+
+01.01.2012
+
+§ 5 Abs. 2
+
+geändert
+
+GS 37.647
+
+18.10.2011
+
+01.01.2012
+
+§ 5 Abs. 4
+
+geändert
+
+GS 37.647
+
+18.10.2011
+
+01.01.2012
+
+§ 6 Abs. 3
+
+geändert
+
+GS 37.647
+
+18.10.2011
+
+01.01.2012
+
+§ 6 Abs. 5
+
+geändert
+
+GS 37.647
+
+18.10.2011
+
+01.01.2012
+
+Titel 3
+
+geändert
+
+GS 37.647
+
+18.10.2011
+
+01.01.2012
+
+§7
+
+totalrevidiert
+
+GS 37.647
+
+18.10.2011
+
+01.01.2012
+
+§ 7a
+
+eingefügt
+
+GS 37.647
+
+18.10.2011
+
+01.01.2012
+
+§8
+
+aufgehoben
+
+GS 37.647
+
+04.12.2012
+
+01.01.2013
+
+§ 2 Abs. 2
+
+geändert
+
+wg. GS 37.1145
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0051
+
+645.31
+
+6
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+16.03.2004
+
+01.04.2004
+
+Erstfassung
+
+GS 35.0051
+
+§ 2 Abs. 2
+
+04.12.2012
+
+01.01.2013
+
+geändert
+
+wg. GS 37.1145
+
+§ 3 Abs. 4
+
+18.10.2011
+
+01.01.2012
+
+geändert
+
+GS 37.647
+
+§ 5 Abs. 2
+
+18.10.2011
+
+01.01.2012
+
+geändert
+
+GS 37.647
+
+§ 5 Abs. 4
+
+18.10.2011
+
+01.01.2012
+
+geändert
+
+GS 37.647
+
+§ 6 Abs. 3
+
+18.10.2011
+
+01.01.2012
+
+geändert
+
+GS 37.647
+
+§ 6 Abs. 5
+
+18.10.2011
+
+01.01.2012
+
+geändert
+
+GS 37.647
+
+Titel 3
+
+18.10.2011
+
+01.01.2012
+
+geändert
+
+GS 37.647
+
+§7
+
+18.10.2011
+
+01.01.2012
+
+totalrevidiert
+
+GS 37.647
+
+§ 7a
+
+18.10.2011
+
+01.01.2012
+
+eingefügt
+
+GS 37.647
+
+§8
+
+18.10.2011
+
+01.01.2012
+
+aufgehoben
+
+GS 37.647
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0051
