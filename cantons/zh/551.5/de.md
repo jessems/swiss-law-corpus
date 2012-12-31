@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.5"
 title: "Verordnung über die kantonalen Polizeigefängnisse"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/120121/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/120126/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21749"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ der Direktion der Justiz und des Innern9 sowie der Sicherheitsdirektion11 zusamm
 § 3. 1 Der Gefängnisdienst hat die ihm von den zuständigen Stellen Verwahrung der
 zugewiesenen Personen aufzunehmen. Männer und Frauen, Jugend- Gefangenen
 liche und Erwachsene sind stets getrennt unterzubringen.
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 1
 
@@ -111,8 +111,7 @@ a. Polizeilicher Verhaftsrapport oder Transportbefehl einer zuständigen Polizei
 b. Verhaftsbefehl der gemäss eidgenössischem oder zürcherischem
 Recht zur Ausstellung ermächtigten Behörden oder Beamten,
 c. Anordnung der für den Straf- oder strafrechtlichen Massnahmenvollzug zuständigen Behörden oder Beamten,
-d. Anordnung der für die administrative Festnahme zuständigen
-Behörden oder der gesetzlich ermächtigten Personen.
+d. Anordnung der für die administrative Festnahme zuständigen Behörden oder der gesetzlich ermächtigten Personen.
 § 13. 1 Der Gefangene hat bei seinem Eintritt alle Gegenstände Kontrolle der
 Gefangenen
 vorzulegen, welche er auf sich trägt.
@@ -127,7 +126,7 @@ den Verhaftsgrund Auskunft gibt.
 5 Die Belegung der einzelnen Zellen ist laufend in einem Verzeichnis festzuhalten.
 6 Die Personalien sind auf ihre Richtigkeit zu überprüfen.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 3
 
@@ -219,7 +218,7 @@ Gefängnisdienst in besonderen Zellen untergebracht.
 Gründen einer besonderen Überwachung bedürfen, sind nach Möglichkeit in einer Zelle mit Fernsehüberwachung unterzubringen. Der
 Betroffene ist über diese Überwachung zu informieren.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 5
 
@@ -312,7 +311,7 @@ kantonale Polizeikommandant auf Verlangen des Gefangenen einen
 anderen Arzt. Der Gefangene hat sich den ärztlichen Anordnungen zu
 unterziehen.
 2 Zahnärztliche Behandlungen erfolgen nur, soweit sie unaufschiebbar sind.
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 7
 
@@ -380,7 +379,8 @@ Person und ihre Beziehungen zum Gefangenen auszuweisen. Tiere
 sind nicht zugelassen.
 3 Aus betrieblichen Gründen können die Besuche eingeschränkt
 werden, soweit es sich nicht um Besprechungen mit dem Verteidiger,
-Seelsorger, Vormund oder Vertretern von Behörden und bei Ausländern dem konsularischen Vertreter seines Heimatstaates handelt.
+Seelsorger, Vormund bzw. Beistand14 oder Vertretern von Behörden
+und bei Ausländern dem konsularischen Vertreter seines Heimatstaates handelt.
 § 39.13 Besuche sind in der Regel nur von Montag bis Samstag von Abwicklung
 08.00–10.45 Uhr und 11.45–16.30 Uhr zulässig. Besucher dürfen dem des Besuchs
 Gefangenen nichts direkt übergeben oder von ihm direkt entgegennehmen. Die Besuche werden nach Massgabe von Art. 84 StGB3 und
@@ -399,7 +399,7 @@ Sendung ein Sicherheitsrisiko darstellen.6
 Gefangenen zuständige Stelle werden unkontrolliert an die zuständige
 Aufsichtsinstanz weitergeleitet.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 9
 
@@ -484,7 +484,7 @@ Gefangene alle drei Tage, erstmals am fünften Tag, Gelegenheit zum
 Einzelspaziergang.
 3 Bei Arreststrafen von mehr als fünf Tagen Dauer wird der Gefangene spätestens am fünften Tag vom Arzt, wenn er vorher in psychiatrischer Behandlung stand, vom Psychiater besucht.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 11
 
@@ -551,6 +551,8 @@ seit 1. Mai 2006.
 Kraft seit 1. Juli 2010.
 13 Fassung gemäss RRB vom 3. November 2010 (OS 65, 801; ABl 2010, 2429). In
 Kraft seit 1. Januar 2011.
-1. 1. 11 - 71
+14 Fassung gemäss RRB vom 7. November 2012 (OS 67, 612; ABl 2012-11-16).
+In Kraft seit 1. Januar 2013.
+1. 1. 13 - 79
 
 13
