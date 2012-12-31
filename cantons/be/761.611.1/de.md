@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.611.1"
 title: "Verordnung über die Besteuerung der Strassenfahrzeuge und den Bezug von Forderungen durch das Strassenverkehrs- und Schifffahrtsamt"
 lang: "de"
-version: "2011-12-01"
-source: "https://www.lexfind.ch/tolv/106413/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/106420/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20235"
 format: "pdf"
 ---
@@ -17,10 +17,9 @@ Verordnung
 Forderungen durch das Strassenverkehrs- und Schifffahrtsamt
 (BSFV) [Titel Fassung vom 21. 9. 2011]
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 17, 19 und 21 des Gesetzes vom 12. März 1998 über die Besteuerung der
-Strassenfahrzeuge (BSFG) [BSG 761.611] sowie Artikel 77 und 80 des Gesetzes vom 26. März 2002 über
-die Steuerung von Finanzen und Leistungen (FLG) [BSG 620.0], [Ingress Fassung vom 21. 9. 2011]
-auf Antrag der Polizei- und Militärdirektion,
+gestützt auf Artikel 12d, 17, 19 und 21 des Gesetzes vom 12. März 1998 über die Besteuerung der
+Strassenfahrzeuge (BSFG) [BSG 761.611] sowie Artikel 77 des Gesetzes vom 26. März 2002 über die
+Steuerung von Finanzen und Leistungen (FLG) [BSG 620.0], [Ingress Fassung vom 31. 10. 2012]
 beschliesst:
 I. Geltungsbereich
 Art. 1 [Fassung vom 21. 9. 2011]
@@ -34,10 +33,19 @@ Rechnungsstellung gelten für alle Forderungen aus dem Aufgabenbereich des Stras
 Schifffahrtsamtes.
 II. Definitionen
 Art. 2
+Leicht-, Klein- und dreirädrige Motorfahrzeuge [Fassung vom 31. 10. 2012]
 Leicht-, Klein- und dreirädrige Motorfahrzeuge, die im Sinne der Verordnung über die technischen
 Anforderungen an Strassenfahrzeuge (VTS) nicht als Kleinmotorräder oder Motorwagen gelten, sind im
 Sinne des Gesetzes über die Besteuerung der Strassenfahrzeuge leichte Motorwagen und werden nach
 den dafür geltenden Grundsätzen besteuert.
+Art. 2a [Eingefügt am 31. 10. 2012]
+Fahrzeuge mit elektrischem Batterieantrieb
+1 Als Fahrzeuge mit elektrischem Batterieantrieb gelten ausschliesslich Fahrzeuge mit Treibstoff «E»
+
+gemäss Typengenehmigung.
+2 Fahrzeuge mit elektrischem Batterieantrieb mit verlängerter Reichweite, Treibstoff «R» gemäss
+
+Typengenehmigung, unterliegen der Besteuerung aufgrund der jeweiligen Energieeffizienzkategorie.
 III. Zuständigkeit und Verfahren
 Art. 3
 Bezugsbehörde
@@ -51,6 +59,7 @@ Die Bezugsbehörde kann mit Fahrzeughalterinnen und Fahrzeughaltern hinsichtlich
 denen sich der Standort der Fahrzeuge aufgrund ihres interkantonalen oder internationalen Einsatzes nur
 mit sehr grossem Verwaltungsaufwand erheben lässt, Abkommen über pauschale Verkehrsabgaben für
 diese Fahrzeuge treffen.
+
 Art. 4
 Veranlagung
 1 Steuern werden nach Beginn der Steuerperiode für die ganze Periode bzw. nach der Inverkehrsetzung
@@ -60,14 +69,17 @@ Veranlagung.
 2 Auf Gesuch der steuerpflichtigen Person können die eidgenössischen und kantonalen
 
 Strassenverkehrssteuern halbjährlich veranlagt werden. Für die halbjährliche Veranlagung der kantonalen
-
 Strassenverkehrssteuer wird eine Gebühr erhoben.
-Art. 4a [Eingefügt am 28. 2. 2007]
+Art. 4a [Fassung vom 31. 10. 2012]
 Besondere Bezugsmassnahmen
-Die Bezugsbehörde kann die Erbringung von Dienstleistungen im Zusammenhang mit der Zulassung von
-Fahrzeugen zum Strassenverkehr verweigern, soweit offene Forderungen für Verkehrssteuern oder gebühren gegenüber derselben Fahrzeughalterin oder demselben Fahrzeughalter bestehen. Sie kann die
-Erbringung der Dienstleistungen von der vorgängigen Bezahlung fälliger Forderungen abhängig machen
-[Fassung vom 21. 9. 2011] .
+1 Die Bezugsbehörde kann die Erbringung von Dienstleistungen im Zusammenhang mit der Zulassung
+
+von Fahrzeugen zum Strassenverkehr verweigern, soweit offene Forderungen für Verkehrssteuern oder gebühren gegenüber derselben Fahrzeughalterin oder demselben Fahrzeughalter bestehen. Sie kann die
+Erbringung der Dienstleistungen von der vorgängigen Bezahlung fälliger Forderungen abhängig machen.
+2 Das Finanzinformationssystem (FIS) liefert die für die Abklärung der Bonität zwingend erforderliche
+
+Statusinformation an die Strassenverkehrs- und Schifffahrtsanwendung (SUSA) und aktualisiert diese
+regelmässig.
 Art. 5 [Fassung vom 28. 2. 2007]
 Revision der Veranlagung
 1 Werden die Kontrollschilder vor Ablauf der Steuerperiode hinterlegt, so werden die bezahlten Steuern
@@ -78,22 +90,9 @@ Forderungen verrechnet. Die Hinterlegung der Kontrollschilder ist Voraussetzung 
 
 des Fahrzeugausweises.
 Art. 6
-Verjährung
-1 Eine Steuer verjährt fünf Jahre nach Ablauf der Veranlagungsperiode.
-2 Für die Unterbrechung der Verjährung sind die Vorschriften des Schweizerischen Obligationenrechts
-
-sinngemäss anwendbar. Die Verjährung wird ausserdem durch jede Einforderungshandlung unterbrochen.
-3 Die Verjährung steht still, wenn die zahlungspflichtige Person keinen Wohnsitz in der Schweiz hat oder
-
-aus anderen Gründen in der Schweiz rechtlich nicht belangt werden kann.
+... [Aufgehoben am 31. 10. 2012]
 Art. 7
-Rückerstattung
-1 Ein Anspruch auf eine Steuerrückerstattung besteht, wenn die Steuerpflicht im Verlauf der
-
-Steuerperiode wegfällt.
-2 Der Anspruch auf Rückforderung ist mit dem Ablauf von fünf Jahren nach Eintritt des
-
-Rückforderungsgrundes verwirkt.
+... [Aufgehoben am 31. 10. 2012]
 Art. 8 [Fassung vom 21. 9. 2011]
 Zahlungsfristen
 1 Die Bezugsbehörde legt Zahlungsfristen oder -termine fest.
@@ -206,12 +205,8 @@ Fahrzeuge des Bundes
 Führer und Führerinnen (VFBF [SR 514.31]) bezeichnet die Bundesfahrzeuge. [Fassung vom 28. 2. 2007]
 2 Die Strassenfahrzeuge des Bundes werden für ihre ausserdienstliche Verwendung besteuert.
 3 Für Instruktorenwagen des Bundes ist die Normalsteuer zu bezahlen.
-4 Die Schweizerische Post als Anstalt des Bundes entrichtet für ihre Fahrzeuge, die mit kantonalen
+4 ... [Aufgehoben am 31. 10. 2012]
 
-Fahrzeugausweisen und Kontrollschildern zugelassen werden, die Steuern im Verhältnis zu den
-erbrachten Wettbewerbsdiensten. Das Strassenverkehrs- und Schifffahrtsamt schliesst für den
-vereinfachten Bezug der Steuern ein entsprechendes Abkommen ab. Die zu entrichtende Steuer ist
-periodisch zu überprüfen. [Fassung vom 28. 2. 2007]
 Art. 15 [Fassung vom 28. 4. 2010]
 Invalidität
 1 Die Voraussetzungen für eine Ausnahme von der Steuerpflicht nach Artikel 3 Absatz 2 Buchstabe d des
@@ -271,11 +266,11 @@ Linienverkehr
 
 des Gesetzes über die Besteuerung der Strassenfahrzeuge [BSG 761.611] von der Steuerpflicht
 ausgenommen, soweit sie das Fahrzeug im Linienverkehr verwenden. Vorbehalten bleibt Artikel 14 Absatz
-
 4 dieser Verordnung.
 2 Die Fahrzeuge, welche neben dem Linienverkehr auch für andere Fahrten verwendet werden,
 
 unterliegen einer anteilsmässigen Besteuerung der ausserhalb des Linienverkehrs zurückgelegten
+
 Kilometer.
 3 Beträgt das Verhältnis von gefahrenen Kilometern ausserhalb des Linienverkehrs zu den Fahrten im
 
@@ -332,6 +327,7 @@ einzuverlangen.
 
 V. Flottenrabatt
 Art. 23
+
 1 Fahrzeughalterinnen und Fahrzeughalter, die während einer Steuerperiode zwischen 50 000 und 100
 
 000 Franken an kantonalen Strassenverkehrssteuern entrichten, erhalten einen Rabatt von zehn Prozent.
@@ -340,6 +336,42 @@ Art. 23
 darüber hinausgehenden Betrag ein Rabatt von 20 Prozent gewährt.
 3 Der Rabatt wird jeweils nach Beginn [Fassung vom 21. 9. 2011] der neuen Steuerperiode zurückerstattet.
 
+Va. Besteuerung nach Energieeffizienz und Umweltbelastung [Eingefügt am 31. 10. 2012]
+Art. 23a [Eingefügt am 31. 10. 2012]
+Effizienzkategorien
+1 Als Grundlage für die Besteuerung der Personenwagen nach Energieeffizienz und Umweltbelastung
+
+dienen die Effizienzkategorien A bis G der eidgenössischen Energieverordnung vom 7. Dezember 1998
+(EnV) [SR 730.01].
+2 Für die Berechnung der Steuer ist die am Tag der ersten Inverkehrsetzung für das jeweilige Fahrzeug
+
+geltende Effizienzkategorie massgebend. Nachträgliche Anpassungen der Effizienzkategorien durch den
+Bund haben keinen Einfluss auf die Besteuerung von bereits in Verkehr stehenden Fahrzeugen.
+Art. 23b [Eingefügt am 31. 10. 2012]
+Einteilung in zwei Fahrzeugarten
+Wird ein Fahrzeug mit zwei Fahrzeugarten betrieben, so erfolgt die Bemessung aufgrund der
+Effizienzkategorie des Personenwagens.
+Art. 23c [Eingefügt am 31. 10. 2012]
+Änderung der Fahrzeugart
+Wird ein bereits in Verkehr stehendes Fahrzeug neu in die Fahrzeugart «Personenwagen» eingeteilt oder
+erfolgt die Einteilung eines Personenwagens in eine andere Fahrzeugart, wird die Steuer neu veranlagt.
+Art. 23d [Eingefügt am 31. 10. 2012]
+Vergünstigungen
+Erfolgt während der Dauer der Vergünstigung ein Halterwechsel oder tritt die Steuerpflicht im Kanton Bern
+aufgrund eines Kantonswechsels neu ein, so wird die Vergünstigung maximal ab dem Datum der
+Immatrikulation bis zum Ablauf der gesetzlich vorgesehenen Vergünstigung pro rata temporis gewährt.
+Art. 23e [Eingefügt am 31. 10. 2012]
+Aufhebung und Rückforderung von Vergünstigungen
+1 Erhält die Bezugsbehörde Kenntnis davon, dass eine Vergünstigung zu Unrecht gewährt wurde, indem
+
+durch Veränderungen am Fahrzeug das typenspezifische Verbrauchs- oder Emissionsverhalten erheblich
+negativ beeinflusst wurde, wird die Vergünstigung widerrufen und gewährte Ermässigungen werden von
+den Begünstigten nachgefordert.
+2 Die Nachforderung umfasst die Summe aller gewährten Vergünstigungen, unbesehen des Zeitpunkts
+
+der Vornahme der technischen Änderung, sofern die Fahrzeughalterin oder der Fahrzeughalter nicht
+verlässlich nachweisen kann, zu welchem genauen Zeitpunkt die Abänderungen nachträglich
+vorgenommen worden sind.
 VI. Schlussbestimmungen
 Art. 24
 Aufhebung eines Erlasses
@@ -350,6 +382,7 @@ Art. 25
 Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung [BSG 154.21], Anhang
 VB «Gebührentarif des Strassenverkehrs- und Schifffahrtsamtes (SVSA)», wird wie folgt geändert:
 Art. 26
+
 Inkrafttreten
 Diese Verordnung tritt auf den 1. Januar 1999 in Kraft.
 Bern, 28. Oktober 1998
@@ -376,3 +409,13 @@ Artikeln 15 und 15a nicht mehr entsprechen, bleiben bis zum Ablauf der in der Ve
 Geltungsdauer bestehen.
 21.9.2011 V
 BAG 11–110, in Kraft am 1. 12. 2011
+31.10.2012 V
+BAG 12–102, in Kraft am 1. 1. 2013
+Übergangsbestimmungen
+1. Die Effizienzkategorien gemäss Artikel 23a finden ausschliesslich Anwendung bei der
+Besteuerung von Personenwagen, die ab dem 1. Januar 2013 neu erstmals in Verkehr gesetzt
+werden. Massgebend ist das Datum der ersten Inverkehrsetzung gemäss Fahrzeugausweis.
+2. Für Personenwagen, deren erste Inverkehrsetzung zwischen dem 1. Juni 2011 und dem 31.
+Dezember 2012 liegt und welche die am 1. Januar 2012 geltenden Voraussetzungen der
+Effizienzkategorien A und B erfüllen, wird für die Steuerperioden 2013, 2014 und 2015 eine
+Vergünstigung ausgerichtet.
