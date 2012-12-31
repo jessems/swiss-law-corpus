@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/127263/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/127272/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -73,7 +73,7 @@ l
 
 der Sozialversicherung (ohne Unfall- und Arbeitslosenversicherung),
 
-m ... [Aufgehoben am 22. 10. 2008]
+m der Aufsicht über die Kindes- und Erwachsenenschutzbehörden, [Fassung vom 24. 10. 2012]
 n
 
 des Advokatur- und Notariatswesens,
@@ -139,7 +139,9 @@ c
 
 das Handelsregisteramt.
 
-4 Der Direktion administrativ angegliedert sind die Regierungsstatthalterämter. [Fassung vom 14. 10. 2009]
+4 Der Direktion administrativ angegliedert sind die Regierungsstatthalterämter sowie die Kindes- und Erwachsenenschutzbehörde
+
+2012]
 5 ... [Aufgehoben am 14. 10. 2009]
 
 Art. 4
@@ -432,7 +434,9 @@ b
 
 c
 
-ist Bewilligungs- und Aufsichtsbehörde für das Pflegekinder- und Heimpflegebetriebswesen gemäss Artikel 316 ZGB;
+ist Bewilligungs- und Aufsichtsbehörde im Pflegekinderwesen für [Fassung vom 24. 10. 2012]
+1. Kinder, die im Ausland gelebt haben, sowie
+2. Institutionen zur Betreuung von Kindern und Jugendlichen, soweit keine andere Direktion zuständig ist,
 
 d
 
@@ -450,7 +454,7 @@ ist für die Führung und den Betrieb der Kantonalen Beobachtungsstation Bollige
 
 g
 
-berät und unterstützt die vormundschaftlichen Behörden und Gerichte in seinem Zuständigkeitsbereich;
+erfüllt die Aufgaben auf dem Gebiet der Aufsicht über die Kindes- und Erwachsenenschutzbehörden, [Fassung vom 24. 10. 20
 
 h
 
@@ -472,13 +476,11 @@ bereitet die Gesetzgebung in seinem Aufgabenbereich vor;
 m besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel;
 n
 
-erteilt die Zustimmung zur Einsetzung besonderer Vormundschaftskommissionen und genehmigt die Schaffung von Vormund
-sowie die bezüglichen Reglemente (Art. 27 Abs. 1–3 EG ZGB [BSG 211.1]); [Eingefügt am 29. 10. 1997]
+… [Aufgehoben am 24. 10. 2012]
 
 o
 
-genehmigt die Gemeindereglemente im Sinne von Artikel 7 Absatz 2 des Gesetzes vom 22. November 1989 über die fürsorg
-Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge [BSG 213.316]; [Eingefügt am 29. 10. 1997]
+… [Aufgehoben am 24. 10. 2012]
 
 p
 
@@ -536,9 +538,9 @@ Art. 15 [Fassung vom 22. 10 .2008]
 Art. 16
 Amt für Sozialversicherungen (ASV) [Fassung vom 26. 10. 2011]
 Das Amt für Sozialversicherungen (ASV) [Fassung vom 26. 10. 2011]
+
 a – ... [Aufgehoben am 26. 10. 2011]
 c
-
 d
 
 vollzieht das Versicherungsobligatorium in der Krankenversicherung nach Artikel 6 des Bundesgesetzes vom 18. März 1994
@@ -669,3 +671,5 @@ BAG 10–108, in Kraft am 1. 1. 2011
 BAG 11–129, in Kraft am 1. 1. 2012
 16.11.2011 V
 über die Kommission zum Schutz und zur Förderung von Kindern und Jugendlichen, BAG 12–2 (Art. 12), in Kraft am 1. 3. 2012
+24.10.2012 V
+über den Kindes- und Erwachsenenschutz , BAG 12–97 (Art. 15), in Kraft am 1. 1. 2013
