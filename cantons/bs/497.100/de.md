@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "497.100"
 title: "Gesetz über den Denkmalschutz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/497.100/versions/2487/show_as_json"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/497.100/versions/2493/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3187"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über den Denkmalschutz
 
-Vom 20. März 1980 (Stand 1. Januar 2009)
+Vom 20. März 1980 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -27,45 +27,49 @@ erlässt folgendes Gesetz:
 
 # I. Organisation
 
-###### § 2 Denkmalrat
+###### § 2 \* Denkmalrat
 
 <sup>1</sup> Für Fragen der Denkmalpflege wird dem zuständigen Departement der Denkmalrat beigegeben.
 
-<sup>2</sup> Der Denkmalrat besteht aus elf Mitgliedern. Der Regierungsrat wählt auf Antrag des zuständigen Departements den Präsidenten und die Mitglieder des Denkmalrates. Dabei sind die Gemeinden sowie die fachlich und kulturell interessierten Kreise angemessen zu berücksichtigen.
+<sup>2</sup> Der Denkmalrat besteht aus sieben Mitgliedern. Bei Denkmälern, die auf Gemeindegebiet liegen, wird er um eine Vertretung der betroffenen Gemeinde erweitert.
 
-<sup>3</sup> Der Denkmalrat kann einzelne Geschäfte einem aus seiner Mitte bestellten Ausschuss übertragen.
+<sup>3</sup> Der Regierungsrat wählt auf Antrag des zuständigen Departements die Präsidentin oder den Präsidenten und die Mitglieder des Denkmalrates. Die Gemeindevertretung wählt der Regierungsrat auf Antrag der betroffenen Gemeinde. Bei der Wahl sind die fachlich und kulturell interessierten Kreise angemessen zu berücksichtigen.
 
-<sup>4</sup> Der Vorsteher des zuständigen Amtes wohnt den Sitzungen des Denkmalrates mit beratender Stimme bei.
+<sup>4</sup> Der Regierungsrat bestimmt, wer den Sitzungen des Denkmalrates mit beratender Stimme beiwohnen kann.
 
 ###### § 2a \* Kommission für Bodenfunde
 
 <sup>1</sup> Für Fragen die kantonale Archäologie betreffend wird dem zuständigen Departement die Kommission für Bodenfunde beigegeben.
 
-<sup>2</sup> Die Kommission für Bodenfunde besteht aus sieben Mitgliedern. Der Regierungsrat wählt auf Antrag des zuständigen Departements den Präsidenten und die Mitglieder der Kommission.
+<sup>2</sup> Die Kommission für Bodenfunde besteht aus sieben Mitgliedern. Der Regierungsrat wählt auf Antrag des zuständigen Departements die Präsidentin oder den Präsidenten und die Mitglieder der Kommission.
 
-<sup>3</sup> Der Vorsteher des zuständigen Amtes wohnt den Sitzungen mit beratender Stimme bei.
+<sup>3</sup> Der Regierungsrat bestimmt, wer den Sitzungen der Kommission für Bodenfunde mit beratender Stimme beiwohnen kann.
 
-###### § 3 Aufgaben des Denkmalrates
+###### § 3 \* Aufgaben des Denkmalrates
 
 <sup>1</sup> Dem Denkmalrat obliegen insbesondere folgende Aufgaben:
 
-- 1. Aufsicht über das für die Denkmalpflege zuständige Amt;
-- 2. Antragstellung an das zuständige Departement für Eintragung und Streichung von Denkmälern im Verzeichnis;
-- 3. Mitwirkung bei der Stellungnahme zu wichtigen Baugesuchen und Änderungen, welche Denkmäler betreffen;
-- 4. Antragstellung zu Beitragsgesuchen.
+- 1. fachliche Aufsicht über das für die Denkmalpflege zuständige Amt;
+- 2. ntragstellung an das zuständige Departement auf Eintragung von Denkmälern, bzw. auf Abänderung oder Aufhebung einer Eintragung im Verzeichnis durch Verfügung des Regierungsrates;
+- 3. Stellungnahme an das zuständige Departement bei Aufhebungen von Eintragungen im Denkmalverzeichnis;
+- 4. Mitwirkung bei wichtigen Vertragsverhandlungen und bei der Stellungnahme zu wichtigen Baugesuchen und Änderungen, welche Denkmäler betreffen.
 
 ###### § 3a \* Aufgaben der Kommission für Bodenfunde
 
 <sup>1</sup> Der Kommission für Bodenfunde obliegen insbesondere folgende Aufgaben:
 
-- 1. Aufsicht über das für die kantonale Archäologie zuständige Amt;
-- 2. Antragstellung an das zuständige Departement über die Eintragung und Streichung von archäologischen und naturgeschichtlichen Denkmälern im Denkmalverzeichnis.
+- 1. fachliche Aufsicht über das für die kantonale Archäologie zuständige Amt;
+- 2. Antragstellung an das zuständige Departement auf Eintragung von archäologischen und naturgeschichtlichen Denkmälern, bzw. auf Abänderung oder Aufhebung einer Eintragung im Verzeichnis durch Verfügung des Regierungsrates;
+- 3. Stellungnahme an das zuständige Departement bei Aufhebungen von Eintragungen im Denkmalverzeichnis;
+- 4. Mitwirkung bei wichtigen Vertragsverhandlungen und bei der Stellungnahme zu wichtigen Baugesuchen und Änderungen, welche Denkmäler betreffen.
 
 ###### § 4 Zuständige Ämter
 
 <sup>1</sup> Die fachtechnische Betreuung der Denkmäler sowie die Aufsicht über die Einhaltung der im Rahmen dieses Gesetzes angeordneten Schutzbestimmungen sind Aufgabe der für die Denkmalpflege und für die archäologische Bodenforschung zuständigen Ämter.
 
-<sup>2</sup> Die Organisation und weitere Aufgaben und Befugnisse werden vom Regierungsrat auf dem Verordnungswege festgelegt.
+<sup>1<sup>bis</sup></sup> Durch sachdienliche Öffentlichkeitsarbeit fördern sie die Wertschätzung des Denkmalschutzes in der Bevölkerung und schaffen Verständnis bei den betroffenen Eigentümerschaften für Schutzwürdigkeit und Erhalt der Denkmäler sowie für den nachhaltigen Umgang mit archäologischen und naturgeschichtlichen Fundstellen.
+
+<sup>2</sup> Die Organisation und weitere Aufgaben und Befugnisse werden vom Regierungsrat auf dem Verordnungswege festgelegt. \*
 
 # II. Denkmäler
 
@@ -121,6 +125,8 @@ erlässt folgendes Gesetz:
 
 <sup>3</sup> Die Beiträge richten sich nach den subventionswürdigen Kosten. Sie betragen unter Vorbehalt begründeter Ausnahmen höchstens 50%.
 
+<sup>3<sup>bis</sup></sup> Die Ausrichtung von Beiträgen kann mit Bedingungen und Auflagen zur Wahrung von Ziel und Zweck dieses Gesetzes verbunden werden. \*
+
 <sup>4</sup> Die Kommission erlässt Richtlinien, insbesondere für die Voraussetzungen der Zusprechung und die Modalitäten der Ausrichtung.
 
 ###### § 12 Richtlinien der Finanzierung
@@ -143,21 +149,44 @@ erlässt folgendes Gesetz:
 
 ## 2. Eintragung in das Denkmalverzeichnis
 
-###### § 14 Verzeichnis
+###### § 14 \* Verzeichnis
 
-<sup>1</sup> Es wird ein Denkmalverzeichnis angelegt. Für die in diesem Verzeichnis eingetragenen Denkmäler gelten zusätzlich die Bestimmungen dieses Abschnittes (§§ 14–23).
+<sup>1</sup> Für besonders erhaltenswürdige Denkmäler wird ein Denkmalverzeichnis angelegt. Für die in diesem Verzeichnis eingetragenen Denkmäler gelten zusätzlich die Bestimmungen dieses Abschnittes (§§ 14–23).
 
-<sup>2</sup> Das Denkmalverzeichnis ist zu veröffentlichen.
+<sup>2</sup> Die Eintragung ins Verzeichnis erfolgt durch öffentlich-rechtlichen Vertrag, durch Verfügung oder mittels Bebauungsplan.
 
-###### § 15 Eintragung
+<sup>3</sup> Das Denkmalverzeichnis ist zu veröffentlichen.
 
-<sup>1</sup> Über die Eintragung in das Denkmalverzeichnis beschliesst auf Antrag des zuständigen Departementes der Regierungsrat. Der Beschluss hat den Umfang des Schutzes festzulegen.
+###### § 15 \* Eintragung durch öffentlich-rechtlichen Vertrag
 
-###### § 16 Rechtliches Gehör
+<sup>1</sup> Die Eintragung eines Denkmals ins Verzeichnis erfolgt in der Regel durch öffentlich-rechtlichen Vertrag zwischen der Eigentümerschaft und dem zuständigen Amt.
 
-<sup>1</sup> Der Eigentümer ist vor dem Beschluss über die Eintragung anzuhören. Er erhält Gelegenheit zur schriftlichen Stellungnahme. Diese ist dem Antrag an den Regierungsrat beizulegen.
+<sup>2</sup> Im Vertrag wird insbesondere der Umfang des Schutzes festgelegt.
 
-<sup>2</sup> Der Beschluss des Regierungsrates ist dem Eigentümer begründet und schriftlich mitzuteilen.
+<sup>3</sup> Der Vertrag ist vom Regierungsrat zu genehmigen.
+
+<sup>4</sup> Der Beschluss des Regierungsrats ist im Kantonsblatt zu veröffentlichen. Die Publikation hat eine Rechtsmittelbelehrung zu enthalten.
+
+###### § 16 \* Eintragung durch Verfügung
+
+<sup>1</sup> Der Regierungsrat beschliesst auf Antrag des zuständigen Departements die Eintragung eines Denkmals in das Denkmalverzeichnis, wenn
+
+- a) überwiegende Gründe des öffentlichen Interesses dies verlangen, und
+- b) ein gleichwertiger Schutz des Denkmals nicht auf andere Weise, insbesondere durch öffentlich-rechtlichen Vertrag mit der Eigentümerschaft, sichergestellt werden kann.
+
+<sup>2</sup> In der Verfügung wird insbesondere der Umfang des Schutzes festgelegt.
+
+<sup>3</sup> Die Eigentümerin oder der Eigentümer ist vor dem Beschluss über die Eintragung anzuhören.
+
+<sup>4</sup> Der Beschluss des Regierungsrats ist im Kantonsblatt zu veröffentlichen und der Eigentümerschaft begründet und schriftlich mitzuteilen. Die Publikation und die Mitteilung haben eine Rechtsmittelbelehrung zu enthalten.
+
+###### § 16a \* Eintragung durch Bebauungsplan
+
+<sup>1</sup> Die Eintragung eines Denkmals ins Denkmalverzeichnis kann im Rahmen eines Bebauungsplanes beschlossen werden.
+
+<sup>2</sup> Im Bebauungsplan wird insbesondere der Umfang des Schutzes festgelegt.
+
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Bau- und Planungsgesetzes.
 
 ###### § 17 Wirkung der Eintragung
 
@@ -189,19 +218,19 @@ erlässt folgendes Gesetz:
 
 <sup>3</sup> Das Grundbuchamt teilt Handänderungen an Grundstücken, für die eine solche Anmerkung eingetragen ist, dem zuständigen Amt mit.
 
-###### § 21 Antrag auf Streichung
+###### § 21 \* …
 
-<sup>1</sup> Der Eigentümer eines eingetragenen Denkmals kann dessen Streichung im Denkmalverzeichnis beim zuständigen Amt beantragen, sofern er die Gründe, die zur Eintragung des Denkmals in das Verzeichnis führten, nicht mehr als gegeben erachtet.
+###### § 22 \* Aufhebung oder Abänderung der Eintragung
 
-###### § 22 Streichung
+<sup>1</sup> Eine Eintragung im Denkmalverzeichnis kann aufgehoben oder abgeändert werden, wenn die Gründe, die zur Eintragung des Denkmals in das Verzeichnis führten, nicht mehr gegeben oder wesentlich verändert sind, oder wenn überwiegende Gründe des öffentlichen Interesses dies verlangen.
 
-<sup>1</sup> Der Regierungsrat kann ein Denkmal aus dem Verzeichnis streichen, wenn die Gründe, die zu der Eintragung führten, nicht mehr gegeben sind oder überwiegende Gründe des öffentlichen Interesses dies verlangen.
+<sup>2</sup> Das Verfahren richtet sich analog nach dem Eintragungsverfahren.
 
-<sup>2</sup> Vor der Streichung ist die Stellungnahme des Denkmalrates einzuholen.
+<sup>3</sup> Die Aufhebung oder Abänderung kann vom zuständigen Amt eingeleitet oder von der Eigentümerschaft eines eingetragenen Denkmals beim zuständigen Amt beantragt werden.
 
-<sup>3</sup> Der Streichungsbeschluss ist zu veröffentlichen.
+<sup>4</sup> Vor der Aufhebung einer Eintragung ist die Stellungnahme des Denkmalrates bzw. der Kommission für Bodenfunde einzuholen.
 
-<sup>4</sup> Erfolgt der Streichungsbeschluss aufgrund eines Bauvorhabens, so darf die Streichung erst unmittelbar vor Baubeginn vorgenommen werden.
+<sup>5</sup> Erfolgt die Aufhebung aufgrund eines Bauvorhabens, so darf sie erst unmittelbar vor Baubeginn vorgenommen werden.
 
 ###### § 23 Materielle Enteignung
 
@@ -213,9 +242,23 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Das zuständige Departement kann zum Schutze eines gefährdeten Denkmals die notwendigen vorsorglichen Verfügungen treffen.
 
-<sup>2</sup> Die Massnahme fällt dahin, wenn das zuständige Departement dem Regierungsrat nicht innert einem Jahr die Eintragung in das Denkmalverzeichnis beantragt.
+<sup>2</sup> Die vorsorgliche Massnahme fällt dahin, wenn eine einvernehmliche Lösung nicht gelingt und das zuständige Departement dem Regierungsrat nicht innert einem Jahr nach Scheitern der Vertragsverhandlungen die Eintragung in das Denkmalverzeichnis beantragt. \*
 
 <sup>3</sup> Innerhalb weiterer drei Monate hat der Regierungsrat über die Eintragung Beschluss zu fassen.
+
+###### § 24a \* Inventar
+
+<sup>1</sup> Das für die Denkmalpflege zuständige Amt erstellt zu Informationszwecken ein Inventar der Denkmäler, welche die Voraussetzungen gemäss § 5 Abs. 2 Ziff. 1–6 erfüllen, jedoch nicht im Denkmalverzeichnis eingetragen sind.
+
+<sup>2</sup> Die betroffenen Eigentümerschaften sind über die Aufnahme ins Inventar und jede Änderung zu informieren.
+
+<sup>3</sup> Auf Gesuch der Eigentümerschaft wird unverzüglich ein Verfahren auf Eintragung ins Denkmalverzeichnis eingeleitet.
+
+###### § 24b \* Plan der Archäologiezonen
+
+<sup>1</sup> Das für die archäologische Bodenforschung zuständige Amt erstellt einen Plan der Archäologiezonen, aus welchem die Gebiete ersichtlich sind, in welchen mit hoher Wahrscheinlichkeit Funde und Fundkomplexe im Sinne von § 5 Abs. 2 Ziff. 7 zu erwarten sind.
+
+<sup>2</sup> Beabsichtigte Bodeneingriffe in Archäologiezonen werden vom zuständigen Amt hinsichtlich allfälliger Massnahmen geprüft.
 
 ###### § 25 Enteignung
 
@@ -247,13 +290,13 @@ erlässt folgendes Gesetz:
 
 # VI. Rechte und Pflichten der Gemeinden
 
-###### § 30 Rechte der Gemeinden
+###### § 30 \* Rechte der Gemeinden
 
-<sup>1</sup> In den Gemeinden ist der Gemeinderat mitwirkende Behörde, soweit es sich um auf ihrem Gebiet liegende Denkmäler handelt.
+<sup>1</sup> In den Gemeinden ist der Gemeinderat mitwirkende Behörde.
 
-<sup>2</sup> Anträge auf Eintragung oder Streichung im Denkmalverzeichnis und auf Erlass einer vorsorglichen Verfügung für Denkmäler, die auf Gemeindegebiet liegen, behandelt der Gemeinderat in erster Instanz. Er leitet diese Anträge mit seiner Stellungnahme den zuständigen kantonalen Behörden weiter.
+<sup>2</sup> Eintragungen im Denkmalverzeichnis, bzw. Aufhebungen oder Abänderungen einer Eintragung und Erlasse vorsorglicher Verfügungen, welche Denkmäler auf Gemeindegebiet betreffen, sind ihm zur Stellungnahme vorzulegen.
 
-<sup>3</sup> Er kann bei den zuständigen kantonalen Behörden für Denkmäler, die auf Gemeindegebiet liegen, die Eintragung und Streichung im Denkmalverzeichnis beantragen und den Erlass vorsorglicher Verfügungen zum Schutz eines gefährdeten Denkmals verlangen.
+<sup>3</sup> Er kann bei den zuständigen kantonalen Behörden für Denkmäler, die auf Gemeindegebiet liegen, die Eintragung im Denkmalverzeichnis, die Aufhebung oder Abänderung einer Eintragung und den Erlass einer vorsorglichen Verfügung beantragen.
 
 <sup>4</sup> Liegt Gefahr im Verzug, so kann eine vorsorgliche Verfügung ohne Mitwirkung des Gemeinderates erlassen werden.
 
@@ -298,25 +341,53 @@ KB 22.03.1980
 |---|---|---|---|---|
 | 20.03.1980 | 20.03.1980 | Erlass | Erstfassung | KB 22.03.1980 |
 | 17.11.1999 | 01.01.2001 | § 26 | totalrevidiert | - |
-| 07.06.2000 | 01.07.2001 | § 27 Abs. 2 | eingefügt | - |
+| 07.06.2000 | 01.07.2001 | § 27 Abs. 2 | geändert | - |
 | 20.01.2005 | 06.03.2005 | § 13 Abs. 3 | geändert | - |
-| 10.12.2008 | 01.01.2009 | § 2a | eingefügt | - |
-| 10.12.2008 | 01.01.2009 | § 3a | eingefügt | - |
+| 14.11.2012 | 01.01.2013 | § 2 | totalrevidiert | - |
+| 14.11.2012 | 01.01.2013 | § 2a | totalrevidiert | - |
+| 14.11.2012 | 01.01.2013 | § 3 | totalrevidiert | - |
+| 14.11.2012 | 01.01.2013 | § 3a | totalrevidiert | - |
+| 14.11.2012 | 01.01.2013 | § 4 Abs. 2 | eingefügt | - |
+| 14.11.2012 | 01.01.2013 | § 11 Abs. 3<sup>bis</sup> | eingefügt | - |
+| 14.11.2012 | 01.01.2013 | § 14 | totalrevidiert | - |
+| 14.11.2012 | 01.01.2013 | § 15 | totalrevidiert | - |
+| 14.11.2012 | 01.01.2013 | § 16 | totalrevidiert | - |
+| 14.11.2012 | 01.01.2013 | § 16a | eingefügt | - |
+| 14.11.2012 | 01.01.2013 | § 21 | aufgehoben | - |
+| 14.11.2012 | 01.01.2013 | § 22 | totalrevidiert | - |
+| 14.11.2012 | 01.01.2013 | § 24 Abs. 2 | geändert | - |
+| 14.11.2012 | 01.01.2013 | § 24a | eingefügt | - |
+| 14.11.2012 | 01.01.2013 | § 24b | eingefügt | - |
+| 14.11.2012 | 01.01.2013 | § 30 | totalrevidiert | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.03.1980 | 20.03.1980 | Erstfassung | KB 22.03.1980 |
-| § 2a | 10.12.2008 | 01.01.2009 | eingefügt | - |
-| § 3a | 10.12.2008 | 01.01.2009 | eingefügt | - |
+| § 2 | 14.11.2012 | 01.01.2013 | totalrevidiert | - |
+| § 2a | 14.11.2012 | 01.01.2013 | totalrevidiert | - |
+| § 3 | 14.11.2012 | 01.01.2013 | totalrevidiert | - |
+| § 3a | 14.11.2012 | 01.01.2013 | totalrevidiert | - |
+| § 4 Abs. 2 | 14.11.2012 | 01.01.2013 | eingefügt | - |
+| § 11 Abs. 3<sup>bis</sup> | 14.11.2012 | 01.01.2013 | eingefügt | - |
 | § 13 Abs. 3 | 20.01.2005 | 06.03.2005 | geändert | - |
+| § 14 | 14.11.2012 | 01.01.2013 | totalrevidiert | - |
+| § 15 | 14.11.2012 | 01.01.2013 | totalrevidiert | - |
+| § 16 | 14.11.2012 | 01.01.2013 | totalrevidiert | - |
+| § 16a | 14.11.2012 | 01.01.2013 | eingefügt | - |
+| § 21 | 14.11.2012 | 01.01.2013 | aufgehoben | - |
+| § 22 | 14.11.2012 | 01.01.2013 | totalrevidiert | - |
+| § 24 Abs. 2 | 14.11.2012 | 01.01.2013 | geändert | - |
+| § 24a | 14.11.2012 | 01.01.2013 | eingefügt | - |
+| § 24b | 14.11.2012 | 01.01.2013 | eingefügt | - |
 | § 26 | 17.11.1999 | 01.01.2001 | totalrevidiert | - |
-| § 27 Abs. 2 | 07.06.2000 | 01.07.2001 | eingefügt | - |
+| § 27 Abs. 2 | 07.06.2000 | 01.07.2001 | geändert | - |
+| § 30 | 14.11.2012 | 01.01.2013 | totalrevidiert | - |
 
 [^1]: § 18 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
 [^2]: § 18 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
 [^3]: § 19 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
 [^4]: § 19 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^5]: § 33 Ziff. 1 wird hier nicht abgedruckt.
+[^5]: § 33 Ziff. 1: Die Änderungen werden hier nicht abgedruckt.
 [^6]: § 20 vom Bundesrat genehmigt am 3. 7. 1980.
