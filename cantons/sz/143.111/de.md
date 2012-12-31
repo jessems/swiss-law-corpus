@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "143.111"
 title: "Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/85661/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/85664/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17414"
 format: "pdf-layout"
 ---
@@ -32,12 +32,12 @@ Der Staatskanzlei sind folgende Aufgaben zugeteilt:
 - e) Beschaffung von Drucksachen und Verbrauchsmaterial,
 - f) Wahlen und Abstimmungen.
 
-###### § 2 2. Departement des Innern
+###### § 2[^3] 2. Departement des Innern
 
 Dem Departement des Innern sind folgende Aufgaben zugeteilt:
 
 - a) Personenstand, Bürgerrecht,
-- b) Vormundschaft und Adoption,
+- b) Kindes- und Erwachsenenschutz sowie Adoption,
 - c) Sozialhilfe,
 - d) Einrichtungen für Behinderte und Heime,
 - e) Opferhilfe,
@@ -85,7 +85,7 @@ Dem Bildungsdepartement sind folgende Aufgaben zugeteilt:
 - l) Archive und Bibliotheken,
 - m) Bundesbriefmuseum.
 
-###### § 5 5. Sicherheitsdepartement
+###### § 5[^4] 5. Sicherheitsdepartement
 
 Dem Sicherheitsdepartement sind folgende Aufgaben zugeteilt:
 
@@ -99,7 +99,7 @@ Dem Sicherheitsdepartement sind folgende Aufgaben zugeteilt:
 - h) Bewährungshilfe,
 - i) Gefängniswesen,
 - j) Bevölkerungs- und Zivilschutz,
-- k) Schadenwehr, Störfallschutz, Katastrophenhilfe,
+- k) Feuerschutz, Störfallvorsorge, Katastrophenhilfe,
 - l) kantonale Militär- und Wehrpflichtersatzverwaltung.
 
 ###### § 6 6. Finanzdepartement
@@ -160,20 +160,22 @@ Dem Umweltdepartement sind folgende Aufgaben zugeteilt:
 - - Information und Kommunikation,
 - - Drucksachen- und Materialverwaltung.
 
-###### § 10 2. Departement des Innern
+###### § 10[^5] 2. Departement des Innern
 
 Das Departement des Innern ist wie folgt gegliedert:
 
 - a) Stabstelle:
   - - Departementssekretariat.
-- b) Amt:
-  - - Amt für Gesundheit und Soziales.
+- b) Ämter:
+  - - Amt für Gesundheit und Soziales,
+  - - Amt für Kindes- und Erwachsenenschutz Innerschwyz (KESI),
+  - - Amt für Kindes- und Erwachsenenschutz Ausserschwyz (KESA).
 - c) Anstalten:
   - - Ausgleichskasse,
   - - IV-Stelle,
   - - Laboratorium der Urkantone (Konkordatsanstalt).
 
-###### § 11[^3] 3. Volkswirtschaftsdepartement
+###### § 11[^6] 3. Volkswirtschaftsdepartement
 
 Das Volkswirtschaftsdepartement ist wie folgt gegliedert:
 
@@ -208,7 +210,7 @@ Das Bildungsdepartement ist wie folgt gegliedert:
   - - Amt für Berufs- und Studienberatung,
   - - Amt für Kultur.
 
-###### § 13[^4] 5. Sicherheitsdepartement
+###### § 13[^7] 5. Sicherheitsdepartement
 
 Das Sicherheitsdepartement ist wie folgt gegliedert:
 
@@ -248,7 +250,7 @@ Das Baudepartement ist wie folgt gegliedert:
   - - Hochbauamt,
   - - Tiefbauamt,
   - - Verkehrsamt,
-    - - Amt für öffentlichen Verkehr.
+  - - Amt für öffentlichen Verkehr.
 
 ###### § 16 8. Umweltdepartement
 
@@ -267,17 +269,20 @@ Das Umweltdepartement ist wie folgt gegliedert:
 
 ###### § 17 1. Aufhebung bisherigen Rechts
 
-Die Verordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei vom 16. Juni 1992[^5] wird aufgehoben.
+Die Verordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei vom 16. Juni 1992[^8] wird aufgehoben.
 
 ###### § 18 2. Veröffentlichung, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Juli 2008 in Kraft.[^6]
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2008 in Kraft.[^9]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-144 mit Änderungen vom 18. Juni 2008 (VVzPBG, GS 22-19a) und vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131h).
+[^1]: GS 21-144 mit Änderungen vom 18. Juni 2008 (VVzPBG, GS 22-19a), vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131h), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63b) und vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69b).
 [^2]: SRSZ 143.110.
-[^3]: Bst. b in der Fassung vom 18. Juni 2008.
-[^4]: Bst. b in der Fassung vom 7. Dezember 2010.
-[^5]: GS 18-237.
-[^6]: Abl 2007 1712; Änderungen vom 18. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1323) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
+[^3]: Bst. b in der Fassung vom 18. Dezember 2012.
+[^4]: Bst. k in der Fassung vom 26. März 2013.
+[^5]: Bst. b in der Fassung vom 18. Dezember 2012.
+[^6]: Bst. b in der Fassung vom 18. Juni 2008.
+[^7]: Bst. b in der Fassung vom 7. Dezember 2010.
+[^8]: GS 18-237.
+[^9]: Abl 2007 1712; Änderungen vom 18. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1323), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714), vom 18. Dezember 2012 am 1. Januar 2013 (Abl. 2012 2958) und vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812) in Kraft getreten.
