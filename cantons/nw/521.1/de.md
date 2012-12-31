@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.1"
 title: "Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/181068/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/181072/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32121"
 format: "pdf"
 ---
@@ -89,6 +89,7 @@ Art. 3a
 Steuerrabatt 26
 
 1 Für natürliche Personen können auf der Basis der beschlossenen Steuerfüsse Rabatte mit der Wirkung für das
+
 folgende Jahr gewährt werden. 28
 2 Für diesen Beschluss ist die Gemeindeversammlung beziehungsweise der Landrat abschliessend zuständig.
 
@@ -162,8 +163,8 @@ im Kanton gelegene Grundstücke vermitteln oder damit handeln;
 
 5.
 
-Eigentümerin oder Eigentümer beziehungsweise Nutzniesserin
-oder Nutzniesser von im Kanton verwaltetem Vermögen sind;
+Eigentümerin oder Eigentümer beziehungsweise Nutzniesserin oder Nutzniesser von im Kanton verwaltetem
+Vermögen sind;
 
 6.
 
@@ -220,7 +221,7 @@ Doppelbesteuerung Aufwandüberschüsse und Verluste von ausserkantonalen Grundst
 eine Nachsteuer erhoben, soweit in den sieben nachfolgenden Steuerperioden im Belegenheitskanton steuerbare
 Erträge und Gewinne anfallen.
 2 Ein schweizerisches Unternehmen kann Verluste aus ausländischen Betriebsstätten, vorbehältlich von solchen aus
-Grundstücken, mit inlän-dischen Gewinnen verrechnen, soweit diese Verluste im Betriebsstätte-staat nicht bereits
+Grundstücken, mit inländischen Gewinnen verrechnen, soweit diese Verluste im Betriebsstättestaat nicht bereits
 berücksichtigt wurden. Verzeichnen diese Betriebsstätten in den folgenden sieben Geschäftsjahren Gewinne, wird im
 Umfang der im Betriebsstättestaat verrechenbaren Vorjahresverluste eine Nachsteuer erhoben. In allen übrigen Fällen
 werden Auslandsverluste nur satzbestimmend berücksichtigt.
@@ -524,7 +525,7 @@ Bewegliches Vermögen
 1.
 
 Zinsen aus Guthaben, einschliesslich ausbezahlten Erträgen aus rückkaufsfähigen Kapitalversicherungen mit
-Einmalprämie im Erle-bensfall oder bei Rückkauf, ausser wenn diese Kapitalversicherungen der Vorsorge dienen.
+Einmalprämie im Erlebensfall oder bei Rückkauf, ausser wenn diese Kapitalversicherungen der Vorsorge dienen.
 Als der Vorsorge dienend gilt die Auszahlung der Versicherungsleistung ab dem vollendeten 60. Altersjahr der
 versicherten Person aufgrund eines mindestens fünfjährigen Vertragsverhältnisses, das vor Vollendung des 66.
 Altersjahres begründet wurde. In diesem Fall ist die Leistung steuerfrei;
@@ -909,7 +910,7 @@ Von den Einkünften werden abgezogen:
 2.
 
 die privaten Schuldzinsen im Umfang der nach den Art. 23, 23a und 24 steuerbaren Vermögenserträge und
-weiterer Fr. 50‘000.–; davon ausgenommen sind die Baukreditzinsen sowie die Zinsen für Darlehen, die eine
+weiterer Fr. 50'000.–; davon ausgenommen sind die Baukreditzinsen sowie die Zinsen für Darlehen, die eine
 Kapitalgesellschaft einer an ihrem Kapital massgeblich beteiligten oder ihr nahestehenden natürlichen Person zu
 Bedingungen gewährt, die erheblich von den im Geschäftsverkehr unter Dritten üblichen Bedingungen abweichen;
 
@@ -959,7 +960,7 @@ Art. 36
 2. Zweitverdienerabzug 35
 
 Bei gemeinsam steuerpflichtigen Ehegatten werden vom Erwerbseinkommen, das ein Ehegatte unabhängig vom Beruf,
-Geschäft oder Gewerbe des andern Ehegatten erzielt, Fr. 1 100.– abgezogen; ein gleicher Abzug wird bei erheblicher
+Geschäft oder Gewerbe des andern Ehegatten erzielt, Fr. 1'100.– abgezogen; ein gleicher Abzug wird bei erheblicher
 Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des andern Ehegatten gewährt. Der Abzug darf das
 betreffende Einkommen nach Abzug der Gewinnungskosten nicht übersteigen.
 Art. 37
@@ -1028,7 +1029,7 @@ Sozialabzüge
 1.
 
 als Kinderabzug:
-Fr. 5 400.– für jedes minderjährige Kind unter elterlicher Sorge oder Obhut der steuerpflichtigen Person sowie für
+Fr. 5'400.– für jedes minderjährige Kind unter elterlicher Sorge oder Obhut der steuerpflichtigen Person sowie für
 jedes volljährige Kind in Ausbildung, wenn die steuerpflichtige Person für dessen Unterhalt zur Hauptsache
 aufkommt und keinen Abzug gemäss Art. 35 Abs. 1 Ziff. 3 beansprucht;
 
@@ -1041,34 +1042,34 @@ aufkommt und keinen Abzug gemäss Art. 35 Abs. 1 Ziff. 3 beansprucht;
 als Ausbildungsabzug zusätzlich zum Abzug gemäss Ziff. 1:
 a)
 
-Fr. 1 600.–, wenn das Kind gemäss Ziff. 1 ausserhalb des Kantons in schulischer Ausbildung steht, oder
+Fr. 1'600.–, wenn das Kind gemäss Ziff. 1 ausserhalb des Kantons in schulischer Ausbildung steht, oder
 
 b)
 
-Fr. 5 400.– für das erste Kind gemäss Ziff. 1, das in schulischer Ausbildung steht und sich hiefür ständig am
+Fr. 5'400.– für das erste Kind gemäss Ziff. 1, das in schulischer Ausbildung steht und sich hiefür ständig am
 auswärtigen Ausbildungsort aufhalten muss;
 
 c)
 
-Fr. 7 600.– für jedes weitere Kind gemäss Ziff. 1, das in schulischer Ausbildung steht und sich hiefür ständig
+Fr. 7'600.– für jedes weitere Kind gemäss Ziff. 1, das in schulischer Ausbildung steht und sich hiefür ständig
 am auswärtigen Ausbildungsort aufhalten muss;
 
 als Kinderbetreuungsabzug:
 a)
 
-Fr. 3 000.– für jedes am Ende der Steuerperiode weniger als 15 Jahre alte Kind, für das ein Abzug gemäss
+Fr. 3'000.– für jedes am Ende der Steuerperiode weniger als 15 Jahre alte Kind, für das ein Abzug gemäss
 Ziff. 1 geltend gemacht werden kann, für die eigene Betreuung;
 
 b)
 
-zusätzlich höchstens Fr. 7 900.– für jedes am Ende der Steuerperiode weniger als 15 Jahre alte Kind, für das
+zusätzlich höchstens Fr. 7'900.– für jedes am Ende der Steuerperiode weniger als 15 Jahre alte Kind, für das
 ein Abzug gemäss Ziff. 1 geltend gemacht werden kann, soweit Kosten für die Betreuung durch Drittpersonen
 nachgewiesen werden und beide gemeinsam steuerpflichtigen Eltern einer Erwerbstätigkeit nachgehen oder
 einer der beiden dauernd invalid ist, oder die verwitwete, gerichtlich oder tatsächlich getrennt lebende,
 geschiedene oder ledige steuerpflichtige Person einer Erwerbstätigkeit nachgeht oder dauernd invalid ist;
 
 als Betreuungsabzug:
-Fr. 5 400.– für steuerpflichtige Personen, welche im gemeinsamen Haushalt pflegebedürftige Personen betreuen, die
+Fr. 5'400.– für steuerpflichtige Personen, welche im gemeinsamen Haushalt pflegebedürftige Personen betreuen, die
 eine Hilflosenentschädigung der AHV oder IV beziehen, sofern die steuerpflichtige Person nicht nach den
 ortsüblichen Ansätzen für Hauspflegepersonal entschädigt wird. Der Abzug kann nicht geltend gemacht werden für
 Kinder, für die ein Abzug nach Ziff. 1 oder Art. 35 Abs. 1 Ziff. 3 gewährt wird;
@@ -1076,7 +1077,7 @@ Kinder, für die ein Abzug nach Ziff. 1 oder Art. 35 Abs. 1 Ziff. 3 gewährt wir
 5.
 
 als Altersabzug:
-Fr. 3 800.– für jede alleinstehende steuerpflichtige Person, die über 65 Jahre alt ist; dieser Abzug vermindert sich
+Fr. 3'800.– für jede alleinstehende steuerpflichtige Person, die über 65 Jahre alt ist; dieser Abzug vermindert sich
 jedoch im Umfang von fünf Prozent des Reineinkommens. 35
 
 2 Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgesetzt. Die
@@ -1100,7 +1101,7 @@ Prozent für die ersten
 
 Fr.
 
-10 900.–
+10'900.–
 
 0,50
 
@@ -1108,7 +1109,7 @@ Prozent für die nächsten
 
 Fr.
 
-2 200.–
+2'200.–
 
 1,00
 
@@ -1116,7 +1117,7 @@ Prozent für die nächsten
 
 Fr.
 
-1 100.–
+1'100.–
 
 1,20
 
@@ -1124,7 +1125,7 @@ Prozent für die nächsten
 
 Fr.
 
-1 100.–
+1'100.–
 
 1,40
 
@@ -1132,7 +1133,7 @@ Prozent für die nächsten
 
 Fr.
 
-1 100.–
+1'100.–
 
 1,60
 
@@ -1140,7 +1141,7 @@ Prozent für die nächsten
 
 Fr.
 
-1 100.–
+1'100.–
 
 1,80
 
@@ -1148,7 +1149,7 @@ Prozent für die nächsten
 
 Fr.
 
-1 100.–
+1'100.–
 
 2,00
 
@@ -1156,7 +1157,7 @@ Prozent für die nächsten
 
 Fr.
 
-1 100.–
+1'100.–
 
 2,20
 
@@ -1164,7 +1165,7 @@ Prozent für die nächsten
 
 Fr.
 
-1 100.–
+1'100.–
 
 2,40
 
@@ -1172,7 +1173,7 @@ Prozent für die nächsten
 
 Fr.
 
-1 100.–
+1'100.–
 
 2,60
 
@@ -1180,7 +1181,7 @@ Prozent für die nächsten
 
 Fr.
 
-1 100.–
+1'100.–
 
 2,80
 
@@ -1188,7 +1189,7 @@ Prozent für die nächsten
 
 Fr.
 
-7 600.–
+7'600.–
 
 2,90
 
@@ -1196,7 +1197,7 @@ Prozent für die nächsten
 
 Fr.
 
-16 300.–
+16'300.–
 
 3,00
 
@@ -1204,7 +1205,7 @@ Prozent für die nächsten
 
 Fr.
 
-29 300.–
+29'300.–
 
 3,10
 
@@ -1212,7 +1213,7 @@ Prozent für die nächsten
 
 Fr.
 
-32 600.–
+32'600.–
 
 3,20
 
@@ -1220,7 +1221,7 @@ Prozent für die nächsten
 
 Fr.
 
-30 800.–
+30'800.–
 
 3,30
 
@@ -1228,7 +1229,7 @@ Prozent für die nächsten
 
 Fr.
 
-16 200.–
+16'200.–
 
 2,75
 
@@ -1236,7 +1237,7 @@ Prozent für Einkommen ab
 
 Fr.
 
-155 800.– 35
+155'800.– 35
 
 2 Für die Ermittlung des Steuersatzes von gemeinsam steuerpflichtigen Ehegatten wird das steuerbare Einkommen
 durch den Divisor 1,85 geteilt. Der gleiche Steuersatz gilt auch für verwitwete, getrennt lebende, geschiedene und ledige
@@ -1420,15 +1421,15 @@ Sozialabzüge
 
 1.
 
-Fr. 70 000.– für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben;
+Fr. 70'000.– für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben;
 
 2.
 
-Fr. 35 000.– für alle übrigen Steuerpflichtigen;
+Fr. 35'000.– für alle übrigen Steuerpflichtigen;
 
 3.
 
-Fr. 15 000.– für jedes nicht selbstständig besteuerte Kind, das unter der elterlichen Sorge oder Obhut der
+Fr. 15'000.– für jedes nicht selbstständig besteuerte Kind, das unter der elterlichen Sorge oder Obhut der
 steuerpflichtigen Person steht.
 2 Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgelegt.
 
@@ -1544,11 +1545,11 @@ zu einem anderen Kanton während der Steuerperiode, gilt Abs. 3 sinngemäss.
 
 Art. 64
 
-Mündigkeit; Begründung und Auflösung der Ehe
+Volljährigkeit; Begründung und Auflösung der Ehe
 
-1 Natürliche Personen werden erstmals für die Steuerperiode, in der sie mündig werden, selbstständig veranlagt.
-Vorbehalten bleibt eine selbstständige Veranlagung, soweit sie ein Erwerbseinkommen erzielen oder nicht unter
-elterlicher Sorge stehen.
+1 Natürliche Personen werden erstmals für die Steuerperiode, in der sie volljährig werden, selbständig veranlagt.
+Vorbehalten bleibt eine selbständige Veranlagung, soweit sie ein Erwerbseinkommen erzielen oder nicht unter elterlicher
+Sorge stehen. 40
 2 Bei Heirat werden die Ehegatten für die ganze laufende Steuerperiode gemeinsam besteuert. 25
 3 Bei Scheidung, rechtlicher oder tatsächlicher Trennung wird jeder Ehegatte für die ganze Steuerperiode getrennt
 besteuert.
@@ -1587,8 +1588,8 @@ Rechts;
 3.
 
 die Vereine, die Stiftungen und die übrigen juristischen Personen.
-2 Den übrigen juristischen Personen gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz
 
+2 Den übrigen juristischen Personen gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz
 gemäss Art. 58 KAG 33 . Die Investmentgesellschaften mit festem Kapital gemäss Art. 110 KAG 33 werden wie
 Kapitalgesellschaften besteuert. 32
 3 Ausländische juristische Personen sowie nach Art. 13 steuerpflichtige, ausländische Handelsgesellschaften und
@@ -1691,7 +1692,7 @@ Art. 72
 
 Steuernachfolge
 
-Für die durch Fusion, Vereinigung, Umwandlung oder Übernahme auf-gelöste juristische Person treten die
+Für die durch Fusion, Vereinigung, Umwandlung oder Übernahme aufgelöste juristische Person treten die
 Rechtsnachfolgerinnen und Rechtsnachfolger in deren Rechte und Pflichten nach diesem Gesetz ein.
 4.
 
@@ -2216,7 +2217,7 @@ Vereine, Stiftungen und übrige juristische Personen
 
 1 Vereine, Stiftungen und übrige juristische Personen entrichten eine feste Gewinnsteuer von 1 Prozent des
 Reingewinns. 35
-2 Gewinne unter Fr. 10 000.– werden nicht besteuert.
+2 Gewinne unter Fr. 10'000.– werden nicht besteuert.
 3 Im massgebenden Reingewinn enthaltene Kapitalgewinne aus Veräusserung, Verwertung oder buchmässiger
 Aufwertung von Grundstücken, unterliegen der Grundstückgewinnsteuer gemäss Art. 141–152, soweit der Erlös den
 Erwerbspreis und die wertvermehrenden Aufwendungen übersteigt.
@@ -2317,7 +2318,7 @@ Art. 100
 Verwaltungsgesellschaften 35
 
 Verwaltungsgesellschaften entrichten eine feste Kapitalsteuer von 0,1 Promille des steuerbaren Eigenkapitals,
-mindestens aber Fr. 500.–, höchstens jedoch Fr. 10‘000.–.
+mindestens aber Fr. 500.–, höchstens jedoch Fr. 10'000.–.
 Art. 101
 
 Vereine, Stiftungen und übrige juristische Personen
@@ -2326,7 +2327,7 @@ Vereine, Stiftungen und übrige juristische Personen
 
 steuerbaren Eigenkapitals. 35
 2 … 35
-3 Eigenkapital der Vereine, Stiftungen und übrigen juristischen Personen unter Fr. 100 000.– wird nicht besteuert.
+3 Eigenkapital der Vereine, Stiftungen und übrigen juristischen Personen unter Fr. 100'000.– wird nicht besteuert.
 
 4.
 
@@ -3505,7 +3506,7 @@ Steuerberechnung 26
 15 Prozent in allen übrigen Fällen.
 
 2 Von den steuerbaren Vermögensübergängen werden bei der Steuerberechnung pro Empfängerin oder Empfänger
-Fr. 20 000.– je Steuerperiode abgezogen.
+Fr. 20'000.– je Steuerperiode abgezogen.
 3 Der Regierungsrat kann in der Vollzugsverordnung bestimmen, unter welchen Voraussetzungen und wie bei
 Zuwendungen an und aus Stiftungen das Verhältnis zwischen Destinatärin oder Destinatär und Stifterin oder Stifter
 berücksichtigt wird.
@@ -3940,7 +3941,10 @@ Bezugsverjährung
 3 Die Verjährung tritt in jedem Fall zehn Jahre nach Ablauf des Jahres ein, in dem die Steuern rechtskräftig festgesetzt
 worden sind.
 
-C. Veranlagung der Einkommens- und Vermögensbeziehungsweise Gewinn- und Kapitalsteuern
+C.
+
+Veranlagung der Einkommens- und Vermögens- beziehungsweise Gewinn- und Kapitalsteuern
+
 1.
 
 Verfahrenspflichten
@@ -4080,8 +4084,8 @@ Stiftungen reichen zusätzlich eine Bescheinigung über die ihren Begünstigten 
 2.
 
 Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge über die den Vorsorgenehmerinnen
-und Vorsorgenehmern oder Begünstigten erbrachten Leistungen;
 
+und Vorsorgenehmern oder Begünstigten erbrachten Leistungen;
 3.
 
 einfache Gesellschaften und Personengesellschaften über alle Verhältnisse, die für die Veranlagung der
@@ -4250,8 +4254,8 @@ Art. 213
 Besondere Mitwirkungspflichten
 
 1 Die Urkundspersonen haben bei der Vorbereitung und Durchführung der Veranlagung der Handänderungssteuer und
-der Grundstückgewinn-steuer mitzuwirken. Insbesondere sind sie verpflichtet, jede Handände-rung und Veräusserung
-der zuständigen Veranlagungsbehörde schriftlich zu melden.
+der Grundstückgewinnsteuer mitzuwirken. Insbesondere sind sie verpflichtet, jede Handänderung und Veräusserung der
+zuständigen Veranlagungsbehörde schriftlich zu melden.
 2 Die steuerpflichtige Person hat alle für die Veranlagung und die Berechnung der Steuer erforderlichen Angaben zu
 machen.
 
@@ -4572,8 +4576,10 @@ Art. 234
 
 1 Inventaraufnahme und Siegelung erfolgen durch die Inventarbehörde des Ortes, an dem die verstorbene Person
 ihren letzten steuerrechtlichen Wohnsitz oder Aufenthalt gehabt oder steuerbare Werte besessen hat.
-2 Ordnet die Vormundschaftsbehörde oder das Gericht eine Inventaraufnahme an, ist eine Ausfertigung der
-Inventarbehörde zuzustellen. Diese kann das Inventar übernehmen und, soweit notwendig, ergänzen.
+2 Ordnet die Kindes- und Erwachsenenschutzbehörde oder das Gericht eine Inventaraufnahme an, ist eine
+Ausfertigung der Inventarbehörde zuzustellen. Diese kann das Inventar übernehmen und, soweit notwendig, ergänzen.
+
+40
 3 Für die Ermittlung des Nachlassvermögens hat die Inventarbehörde die gleichen Befugnisse wie die
 Veranlagungsinstanzen.
 
@@ -4608,7 +4614,6 @@ Art. 236
 Definitive Steuerrechnung
 
 1 Nach der Vornahme der Veranlagung wird die definitive Steuerrechnung zugestellt.
-
 2 Die definitive Steuerrechnung kann gleichzeitig mit der Eröffnung der Veranlagung zugestellt werden.
 3 Die Erbschaftssteuer wird für jede Erbin und jeden Erben sowie für jede Vermächtnisnehmerin und jeden
 Vermächtnisnehmer einzeln berechnet, jedoch gesamthaft für alle Steuerpflichtigen in Rechnung gestellt.
@@ -4656,7 +4661,7 @@ Art. 239
 Zwangsvollstreckung
 
 1 Rechtskräftige Verfügungen und Entscheide der Steuerbehörden sowie der Rechtsmittelbehörden über
-Steuerveranlagungen, proviso-rische Steuerrechnungen, Bussen und Kosten sind vollstreckbaren ge-richtlichen Urteilen
+Steuerveranlagungen, provisorische Steuerrechnungen, Bussen und Kosten sind vollstreckbaren gerichtlichen Urteilen
 im Sinne von Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs 16 gleichgestellt.
 2 Eine Eingabe von Steuerforderungen in öffentliche Inventare und auf Rechnungsrufe ist nicht erforderlich.
 
@@ -4682,9 +4687,9 @@ Voraussetzungen
 1 Steuerpflichtigen, für die infolge einer Notlage die Bezahlung der Steuer, eines Zinses oder einer Busse wegen
 Übertretung eine grosse Härte bedeuten würde, können die geschuldeten Beträge ganz oder teilweise erlassen werden.
 2 Eine Notlage liegt vor, wenn der ganze geschuldete Betrag in einem Missverhältnis zur finanziellen Leistungsfähigkeit
-der steuerpflichtigen Person steht. Bei natürlichen Personen ist ein Missverhältnis insbeson-dere dann gegeben, wenn
-die Steuerschuld trotz Einschränkung der Lebenshaltungskosten auf das betreibungsrechtliche Existenzminimum in
+der steuerpflichtigen Person steht. Bei natürlichen Personen ist ein Missverhältnis insbesondere dann gegeben, wenn
 
+die Steuerschuld trotz Einschränkung der Lebenshaltungskosten auf das betreibungsrechtliche Existenzminimum in
 absehbarer Zeit nicht vollumfänglich beglichen werden kann.
 3 Ein Erlass ist ausgeschlossen wenn:
 
@@ -4720,8 +4725,8 @@ Erlassgesuch gleichzeitig mit der Steuererklärung einreichen. 26
 Erfüllt die gesuchstellende Person ihre Verfahrenspflichten trotz Aufforderung nicht, wird auf das Gesuch nicht
 eingetreten. 26
 4 Gegen die Abweisung eines Erlassgesuches sind die gleichen Rechtsmittel gegeben wie gegen eine
-Veranlagungsverfügung. 32
 
+Veranlagungsverfügung. 32
 3.
 
 Rückforderung bezahlter Steuern
@@ -4767,6 +4772,7 @@ Arrest
 1 Die Sicherstellungsverfügung gilt als Arrestbefehl nach Art. 274 des Bundesgesetzes über Schuldbetreibung und
 
 Konkurs 16 .
+
 2 Die Einsprache gegen den Arrestbefehl nach Art. 278 des Bundesgesetzes über Schuldbetreibung und Konkurs 16
 
 ist nicht zulässig.
@@ -4784,7 +4790,7 @@ Verletzung von Verfahrenspflichten
 
 Wer eine Pflicht, die ihm nach den Bestimmungen dieses Gesetzes oder nach einer aufgrund dieses Gesetzes
 getroffenen Anordnung obliegt, trotz Mahnung vorsätzlich oder fahrlässig nicht nachkommt, wird mit Busse bis zu Fr.
-1000.–, in schweren Fällen oder im Wiederholungsfall bis zu Fr. 10 000.– bestraft.
+1000.–, in schweren Fällen oder im Wiederholungsfall bis zu Fr. 10'000.– bestraft.
 Art. 248
 
 Steuerhinterziehung
@@ -4841,10 +4847,10 @@ Art. 250
 1 Wer vorsätzlich zu einer Steuerhinterziehung anstiftet oder Hilfe leistet, wer vorsätzlich als Vertretung der
 steuerpflichtigen Person eine Steuerhinterziehung bewirkt oder an einer solchen mitwirkt, wird ohne Rücksicht auf die
 Strafbarkeit der steuerpflichtigen Person mit Busse bestraft.
-2 Die Busse beträgt bis zu Fr. 10 000.–, in schweren Fällen oder im Wiederholungsfall bis zu Fr. 50 000.–.
+2 Die Busse beträgt bis zu Fr. 10'000.–, in schweren Fällen oder im Wiederholungsfall bis zu Fr. 50'000.–.
 3 Zeigt sich eine Person gemäss Abs. 1 erstmals selbst an und sind die Voraussetzungen gemäss Art. 248 Abs. 3 Ziff.
-1 und 2 erfüllt, so wird von einer Strafverfolgung abgesehen und die Solidarhaftung entfällt. 35
 
+1 und 2 erfüllt, so wird von einer Strafverfolgung abgesehen und die Solidarhaftung entfällt. 35
 Art. 251
 
 4. Verheimlichung oder Beiseiteschaffung von Nachlasswerten im Inventarverfahren
@@ -4852,11 +4858,11 @@ Art. 251
 1 Wer Nachlasswerte, zu deren Bekanntgabe sie beziehungsweise er im Inventarverfahren verpflichtet ist, verheimlicht
 oder beiseite schafft in der Absicht, sie der Inventaraufnahme zu entziehen sowie wer zu einer solchen Handlung
 anstiftet oder dazu Hilfe leistet, wird mit Busse bestraft. 35
-2 Die Busse beträgt bis zu Fr. 10 000.–, in schweren Fällen oder im Wiederholungsfall bis zu Fr. 50 000.–.
+2 Die Busse beträgt bis zu Fr. 10'000.–, in schweren Fällen oder im Wiederholungsfall bis zu Fr. 50'000.–.
 3 Der Versuch einer Verheimlichung oder Beiseiteschaffen von Nachlasswerten ist strafbar.
 4 Zeigt sich eine Person gemäss Abs. 1 erstmals selbst an, so wird von einer Strafverfolgung wegen Verheimlichung
-oder Beiseiteschaffung von Nachlasswerten im Inventarverfahren und wegen allfälliger anderer in diesem
 
+oder Beiseiteschaffung von Nachlasswerten im Inventarverfahren und wegen allfälliger anderer in diesem
 Zusammenhang begangener Straftaten abgesehen (straflose Selbstanzeige), wenn:
 1.
 
@@ -5381,3 +5387,7 @@ AS 2008 4453
 39
 
 Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
+
+40
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
