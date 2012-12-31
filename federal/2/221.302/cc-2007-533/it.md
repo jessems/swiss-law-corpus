@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/533"
 title: "Legge federale del 16 dicembre 2005 sull'abilitazione e la sorveglianza dei revisori (Legge sui revisori, LSR)"
 short: "LSR"
 lang: "it"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/533/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-533-20070901-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/533/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-533-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’abilitazione e la sorveglianza dei revisori
 221.302
 
 (Legge sui revisori, LSR)
-del 16 dicembre 2005 (Stato 1° settembre 2007)
+del 16 dicembre 2005 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1, 122 capoverso 1 e 123 capoverso 1
@@ -53,7 +53,7 @@ imprese di revisione: imprese individuali, società di persone o persone giuridi
 
 c.
 
-società con azioni quotate in borsa: società secondo l’articolo 727 capoverso 1 numero 1 del Codice delle obbligazioni, (CO)3.
+società con azioni quotate in borsa: società secondo l’articolo 727 capoverso 1 numero 1 del Codice delle obbligazioni (CO)3.
 
 RU 2007 3971
 1
@@ -61,7 +61,7 @@ RS 101
 2
 FF 2004 3545
 3
-RS 220; FF 2005 6473
+RS 220
 
 1
 
@@ -189,51 +189,7 @@ quotate in borsa necessitano di un’abilitazione speciale e sottostanno alla so
 
 parimenti abilitate a esercitare la funzione di impresa di revisione sotto sorveglianza
 statale.
-Art. 8
-
-Casi speciali nel contesto internazionale
-
-1 Necessitano di un’abilitazione a esercitare la funzione di impresa di revisione sotto
-
-sorveglianza statale anche le imprese di revisione che forniscono servizi di revisione
-ai sensi dell’articolo 2 lettera a o servizi secondo il diritto estero ad essi paragonabili
-per:
-a.
-
-società secondo il diritto estero i cui titoli di partecipazione sono quotati in
-una borsa svizzera;
-3
-
-221.302
-
-Disposizioni di complemento e d’applicazione del CO
-
-b.
-
-società secondo il diritto estero che in Svizzera sono debitrici di un prestito
-in obbligazioni;
-
-c.
-
-società secondo il diritto svizzero o estero che contribuiscono almeno per il
-20 per cento degli attivi o della cifra d’affari al conto di gruppo di una
-società secondo la lettera a o b;
-
-d.
-
-società secondo il diritto estero che contribuiscono almeno per il 20 per cento degli attivi o della cifra d’affari al conto di gruppo di una società svizzera
-con azioni quotate in borsa ai sensi dell’articolo 727 capoverso 1 numero 1
-lettera a o b CO4.
-
-2 L’obbligo
-
-d’abilitazione viene a cadere se l’impresa di revisione sottostà a
-un’autorità estera di sorveglianza dei revisori riconosciuta dal Consiglio federale.
-
-3 L’obbligo d’abilitazione secondo il capoverso 1 lettera b viene inoltre a cadere se il
-prestito in obbligazioni è garantito da una società che dispone di un’impresa di
-revisione che adempie il capoverso 1 o 2.
-
+Art. 84
 Art. 9
 
 Condizioni
@@ -241,6 +197,16 @@ Condizioni
 1 Sono abilitate a fornire servizi di revisione per società con azioni quotate in borsa
 
 le imprese di revisione che:
+4
+
+Non ancora in vigore.
+
+3
+
+221.302
+
+Disposizioni di complemento e d’applicazione del CO
+
 a.
 
 adempiono le condizioni per l’abilitazione a esercitare la funzione di perito
@@ -277,18 +243,6 @@ Indipendenza
 1 Oltre ad adempiere le disposizioni legali generali concernenti l’indipendenza del-
 
 l’ufficio di revisione (art. 728 CO5), nel fornire servizi di revisione per società con
-4
-5
-
-4
-
-RS 220; FF 2005 6473
-RS 220; FF 2005 6473
-
-Legge sui revisori
-
-221.302
-
 azioni quotate in borsa le imprese di revisione sotto sorveglianza statale devono
 rispettare i seguenti principi:
 a.
@@ -322,6 +276,16 @@ Assicurazione della qualità
 1 Le imprese di revisione sotto sorveglianza statale adottano tutte le misure necessa-
 
 rie per assicurare la qualità dei loro servizi di revisione.
+5
+
+4
+
+RS 220
+
+Legge sui revisori
+
+221.302
+
 2 Le imprese di revisione sotto sorveglianza statale assicurano un’organizzazione
 
 adeguata ed emanano in particolare istruzioni scritte circa:
@@ -367,13 +331,6 @@ Obbligo d’informazione e permesso di accedere ai locali
 cui fanno capo per i servizi di revisione e le società verificate devono fornire
 all’autorità di sorveglianza tutte le informazioni e i documenti di cui essa ha bisogno
 per adempiere i suoi compiti.
-
-5
-
-221.302
-
-Disposizioni di complemento e d’applicazione del CO
-
 2 Le imprese di revisione sotto sorveglianza statale devono permettere all’autorità di
 
 sorveglianza di accedere ai loro locali in qualsiasi momento.
@@ -401,6 +358,12 @@ la sostituzione di una persona che dirige un servizio di revisione, indicandone 
 c.
 
 lo scioglimento anticipato di un mandato di revisione o la rinuncia a prorogarlo, indicandone i motivi.
+
+5
+
+221.302
+
+Disposizioni di complemento e d’applicazione del CO
 
 Sezione 5: Abilitazione e sorveglianza
 Art. 15
@@ -438,8 +401,6 @@ statale a un controllo approfondito almeno ogni tre anni. Essa procede a un cont
 anche quando sospetta che vi siano infrazioni agli obblighi legali.
 2 L’autorità di sorveglianza controlla:
 
-6
-
 a.
 
 la correttezza delle indicazioni fornite nei documenti d’abilitazione;
@@ -449,8 +410,6 @@ b.
 l’adempimento degli obblighi legali e l’osservanza dei principi professionali,
 delle regole deontologiche e, se del caso, del regolamento di quotazione;
 
-Legge sui revisori
-
 c.
 
 la qualità dei servizi di revisione forniti, procedendo per sondaggio;
@@ -458,8 +417,6 @@ la qualità dei servizi di revisione forniti, procedendo per sondaggio;
 d.
 
 il rispetto e l’attuazione delle istruzioni da essa impartite.
-
-221.302
 
 3 L’autorità di sorveglianza redige, a destinazione dell’organo superiore di direzione
 
@@ -482,6 +439,13 @@ essere ristabilite, la revoca gli è dapprima comminata.
 
 terminato a un’impresa di revisione sotto sorveglianza statale che non adempie più
 le condizioni per l’abilitazione o viola le disposizioni legali ripetutamente o in modo
+
+6
+
+Legge sui revisori
+
+221.302
+
 grave. La revoca deve essere dapprima comminata, tranne in caso di gravi infrazioni
 alla legge.
 3 L’autorità di sorveglianza informa le società interessate e la borsa in merito alla
@@ -515,12 +479,6 @@ Ricorso a terzi
 2 I terzi incaricati devono essere indipendenti dall’impresa di revisione sotto sorve-
 
 glianza statale e da società per le quali essa fornisce servizi di revisione.
-7
-
-221.302
-
-Disposizioni di complemento e d’applicazione del CO
-
 3 I terzi incaricati sono tenuti a salvaguardare il segreto sulle constatazioni fatte nel
 
 quadro della loro attività.
@@ -539,6 +497,12 @@ nell’anno contabile e tiene conto dell’importanza economica delle imprese di
 
 menti, il calcolo della tassa di sorveglianza e la sua ripartizione tra le imprese di
 revisione sotto sorveglianza.
+
+7
+
+221.302
+
+Disposizioni di complemento e d’applicazione del CO
 
 Sezione 6: Assistenza amministrativa e giudiziaria
 Art. 22
@@ -577,17 +541,18 @@ documenti di cui hanno bisogno per applicare la presente legge.
 
 di sorveglianza esclusivamente nell’ambito del procedimento penale per il quale è
 stata prestata l’assistenza giudiziaria. Essa non può inoltrarli a terzi.
-8
-
-Legge sui revisori
-
-221.302
-
 3 Se nell’adempimento dei suoi obblighi di servizio viene a conoscenza di reati,
 l’autorità di sorveglianza ne informa le autorità penali competenti.
 4 Le autorità penali notificano all’autorità di sorveglianza tutti i procedimenti in
 
 relazione a un servizio di revisione fornito da un’impresa di revisione sotto sorveglianza statale; esse le trasmettono le sentenze e i decreti d’abbandono. Sono notificati in particolare i procedimenti relativi alle seguenti disposizioni:
+
+6
+7
+8
+
+8
+
 a.
 
 articoli 146, 152, 153, 161, 166, 251, 253–255 e 321 del Codice penale6;
@@ -600,7 +565,15 @@ c.
 
 articolo 43 della legge del 24 marzo 19958 sulle borse.
 
+RS 311.0
+RS 952.0
+RS 954.1
+
+Legge sui revisori
+
 Art. 25
+
+221.302
 
 Tribunali civili
 
@@ -639,22 +612,6 @@ sono destinati a essere inoltrati ad autorità penali o ad autorità e organi ab
 infliggere sanzioni di diritto amministrativo e il genere del reato escluderebbe
 l’assistenza giudiziaria in materia penale. Essa decide d’intesa con l’Ufficio federale
 di giustizia.
-6
-7
-8
-9
-
-RS 311.0
-RS 952.0
-RS 954.1
-RS 220; FF 2005 6473
-
-9
-
-221.302
-
-Disposizioni di complemento e d’applicazione del CO
-
 4 Il Consiglio federale è autorizzato, entro i limiti del capoverso 2, a disciplinare in
 
 accordi internazionali la cooperazione con autorità estere preposte alla sorveglianza
@@ -672,6 +629,16 @@ l’autorizzazione preventiva dell’autorità estera preposta alla sorveglianza
 
 autorità estere preposte alla sorveglianza dei revisori se lo Stato richiedente accorda
 la reciprocità. L’articolo 26 capoversi 2 e 3 si applica per analogia.
+9
+
+RS 220
+
+9
+
+221.302
+
+Disposizioni di complemento e d’applicazione del CO
+
 3 In virtù di un’autorizzazione contenuta in un trattato internazionale o con l’auto-
 
 rizzazione preventiva dell’autorità di sorveglianza, le autorità estere preposte alla
@@ -705,9 +672,6 @@ Art. 29
 Organi
 
 L’autorità di sorveglianza si compone degli organi seguenti:
-
-10
-
 a.
 
 consiglio d’amministrazione;
@@ -720,11 +684,7 @@ c.
 
 ufficio di revisione.
 
-Legge sui revisori
-
 Art. 30
-
-221.302
 
 Consiglio d’amministrazione
 
@@ -742,9 +702,15 @@ indipendenti dal ramo professionale della revisione.
 Esso ha i compiti seguenti:
 a.
 
+10
+
 disciplina l’organizzazione ed emana prescrizioni concernenti ulteriori questioni il cui disciplinamento incombe all’autorità di sorveglianza;
 
+Legge sui revisori
+
 b.
+
+221.302
 
 nomina il direttore, rimanendo salva l’approvazione da parte del Consiglio
 federale;
@@ -790,19 +756,6 @@ Personale
 
 1 L’autorità di sorveglianza assume il suo personale secondo il diritto privato.
 2 Il Consiglio federale emana disposizioni finalizzate a evitare conflitti d’interesse.
-
-10
-11
-
-RS 172.220.1
-RS 614.0
-
-11
-
-221.302
-
-Disposizioni di complemento e d’applicazione del CO
-
 3 Allo stipendio del direttore, dei quadri dirigenti e del personale retribuito in modo
 
 analogo, nonché alle altre condizioni contrattuali convenute con essi, si applica per
@@ -814,7 +767,21 @@ Segreto d’ufficio
 
 Gli organi dell’autorità di sorveglianza e il loro personale sottostanno al segreto
 d’ufficio.
+
+10
+11
+12
+
+RS 172.220.1
+RS 614.0
+RS 172.220.1
+
+11
+
+221.302
 Art. 35
+
+Disposizioni di complemento e d’applicazione del CO
 
 Contabilità
 
@@ -837,6 +804,24 @@ investe le eccedenze presso la Confederazione, ai tassi di mercato.
 2 Per assicurarne l’insediamento e la solvibilità, la Confederazione concede all’auto-
 
 rità di sorveglianza mutui ai tassi di mercato.
+Art. 36a14
+
+Responsabilità
+
+1 Fatto salvo il capoverso 2, la responsabilità dell’autorità di sorveglianza, dei suoi
+
+organi, del suo personale e dei terzi cui essa fa capo è disciplinata dalle legge del
+14 marzo 195815 sulla responsabilità.
+2 L’autorità di sorveglianza è responsabile soltanto se:
+
+a.
+
+ha violato importanti doveri d’ufficio; e
+
+b.
+
+i danni non sono riconducibili a violazioni di obblighi da parte di un revisore, di un perito revisore o di un’impresa di revisione.
+
 Art. 37
 
 Esenzione fiscale
@@ -854,13 +839,16 @@ glio federale determina a quale organo essa è aggregata amministrativamente.
 
 blea federale in merito alla sua attività.
 
-12
 13
+14
+15
 
 12
 
-RS 172.220.1
-RS 220; FF 2005 6473
+RS 220
+Introdotto dal n. 3 dell’all. alla LF del 23 dic. 2011 (Diritto contabile), in vigore dal
+1° gen. 2013 (RU 2012 6679; FF 2008 1321).
+RS 170.32
 
 Legge sui revisori
 
@@ -876,7 +864,7 @@ Contravvenzioni
 a.
 
 i principi relativi all’indipendenza secondo l’articolo 11 della presente legge
-e l’articolo 728 CO14;
+e l’articolo 728 CO16;
 
 b.
 
@@ -898,15 +886,16 @@ comminatoria della pena prevista nel presente articolo.
 
 2 Se l’autore ha agito per negligenza, la pena è della multa sino a 50 000 franchi.
 3 L’autorità di sorveglianza persegue e giudica tali infrazioni secondo le disposizioni
-della legge federale del 22 marzo 197415 sul diritto penale amministrativo.
+della legge federale del 22 marzo 197417 sul diritto penale amministrativo.
 4 Il perseguimento delle contravvenzioni si prescrive in sette anni.
 
 Art. 40
 
 Delitti
 
-1 È punito con la detenzione o con la multa sino a 1 000 000 di franchi chiunque:
+1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
 
+que:18
 a.
 
 fornisce un servizio di revisione senza esservi abilitato o nonostante il
@@ -921,7 +910,7 @@ permette di accedere ai suoi locali (art. 13);
 c.
 
 come impresa di revisione sotto sorveglianza statale viola gli obblighi di
-documentazione e di conservazione (art. 730c CO16);
+documentazione e di conservazione (art. 730c CO19);
 
 d.
 
@@ -932,13 +921,16 @@ notizia in virtù di tale qualità; rimangono salve le disposizioni federali e c
 2 Se l’autore ha agito per negligenza, la pena è della multa sino a 100 000 franchi.
 3 Il perseguimento penale e il giudizio incombono ai Cantoni.
 
-14
-15
 16
+17
+18
+19
 
-RS 220; FF 2005 6473
+RS 220
 RS 313.0
-RS 220; FF 2005 6473
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+RS 220
 
 13
 
@@ -981,7 +973,7 @@ sorveglianza statale.
 4 L’esperienza professionale acquisita fino a due anni dall’entrata in vigore della
 
 presente legge sotto la sorveglianza di persone che adempiono le condizioni definite
-nell’ordinanza del 15 giugno 199217 sui requisiti professionali dei revisori particolarmente qualificati è considerata esperienza professionale ai sensi dell’articolo 4.
+nell’ordinanza del 15 giugno 199220 sui requisiti professionali dei revisori particolarmente qualificati è considerata esperienza professionale ai sensi dell’articolo 4.
 5 L’esperienza professionale acquisita fino a due anni dall’entrata in vigore della
 
 presente legge sotto la sorveglianza di persone che adempiono le condizioni in
@@ -993,7 +985,7 @@ professionale non conforme alle condizioni legali, se è provato che i servizi d
 revisione sono forniti in maniera ineccepibile sulla scorta di un’esperienza pratica
 pluriennale.
 
-17
+20
 
 14
 
@@ -1007,7 +999,7 @@ Art. 44
 
 Disposizione transitoria concernente la protezione giuridica
 
-Fino all’entrata in vigore della legge del 17 giugno 200518 sul Tribunale amministrativo federale, la protezione giuridica è disciplinata come segue, a complemento delle
+Fino all’entrata in vigore della legge del 17 giugno 200521 sul Tribunale amministrativo federale, la protezione giuridica è disciplinata come segue, a complemento delle
 disposizioni generali della procedura federale: la Commissione di ricorso DFE giudica i ricorsi contro le decisioni dell’autorità di sorveglianza.
 Art. 45
 
@@ -1016,13 +1008,13 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore:19 1° settembre 2007
+Data dell'entrata in vigore:22 1° settembre 2007
 Gli art. 28, 29, 30 cpv. 1, 2, 3 lett. a–c ed e nonché 4, 31, 32, 33 cpv. 1 e 3, 34, 35 cpv. 1 e 2,
 36, 37 e 38 cpv. 1 sono entrati in vigore il 1° novembre 2006.
-L’entrata in vigore dell’art. 8 sarà fissata ulteriormente.
+L’entrata in vigore dell’art. 8 sarà fissata in un secondo tempo.
 
-18
-19
+21
+22
 
 RS 173.32
 O del 22 ago. 2007 (RU 2007 3969).
@@ -1038,21 +1030,10 @@ Allegato
 
 Modifica del diritto vigente
 Le leggi federali qui appresso sono modificate come segue:
+...23
 
-1. Legge del 28 giugno 196720 sul Controllo delle finanze
-Sostituzione di un’espressione
-...
-Art. 8 cpv. 2
-...
-
-2. Legge del 24 marzo 199521 sulle borse
-Art. 8 cpv. 3bis
-...
-
-20
-21
+23
 
 16
 
-RS 614.0. Le modifiche qui appresso sono state inserite nella L menzionata.
-RS 954.1. La modifica qui appresso è stata inserita nella L menzionata.
+Le mod. possono essere consultate alla RU 2007 3971.
