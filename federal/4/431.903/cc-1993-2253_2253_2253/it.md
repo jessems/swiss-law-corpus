@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordinanza del 30 giugno 1993 sul Registro delle imprese e degli stabilimenti (ORIS)"
 short: "ORIS"
 lang: "it"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20120501-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Registro delle imprese e degli stabilimenti
 431.903
 
 (ORIS)1
-del 30 giugno 1993 (Stato 1° maggio 2012)
+del 30 giugno 1993 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 10 capoverso 3 della legge del 9 ottobre 19922
@@ -387,7 +387,7 @@ Nuova espr. giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 201
 (RU 2010 3945). Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1 ° set. 2009
 (RU 2009 4145).
-Abrogato dal n. I dell’O del 29 giu. 1994 (RU 1994 1585).
+Abrogato dal n. I dell’O del 29 giu. 1994, con effetto dal 1° ago. 1994 (RU 1994 1585).
 Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012
 (RU 2012 1779).
 
@@ -640,7 +640,7 @@ Nuovo testo giusta il n. I dell’O del 25 giu. 2003, in vigore dal 1° ago. 200
 (RU 2003 1989).
 Nuovo testo giusta il n. I dell’O del 25 giu. 2003, in vigore dal 1° ago. 2003
 (RU 2003 1989).
-Introdotta dal n. I dell’O del 29 giu. 1994 (RU 1994 1585).
+Introdotta dal n. I dell’O del 29 giu. 1994, in vigore dal 1° ago. 1994 (RU 1994 1585).
 Introdotta dal n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
 Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012
 (RU 2012 1779).
@@ -719,7 +719,7 @@ Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012
 (RU 2012 1779).
 Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012
 (RU 2012 1779).
-Introdotta dal n. I dell’O del 27 giu. 1995 (RU 1995 3502).
+Introdotta dal n. I dell’O del 27 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3502).
 Introdotta dal n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
 Introdotta dal n. I dell’O del 27 giu. 1995 (RU 1995 3502). Nuovo testo giusta il n. I
 dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
@@ -742,21 +742,14 @@ t.85 la Commissione federale di coordinamento per la sicurezza sul lavoro;
 u.86 gli Uffici AI cantonali;
 v.87 l’Ufficio federale della sanità pubblica (UFSP);
 w.88 le Casse di disoccupazione riconosciute (CD);
-x.89 l’Ufficio federale della formazione professionale e della tecnologia (UFFT);
-y.90 i RCCC;
-z.91 l’Ufficio federale dell’aviazione civile (UFAC);
-zbis.92 l’Ufficio federale delle comunicazioni (UFCOM);
-zter.93 l’ARE.
+x.89 la Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)90
+y.91 i RCCC;
+z.92 l’Ufficio federale dell’aviazione civile (UFAC);
+zbis.93 l’Ufficio federale delle comunicazioni (UFCOM);
+zter.94 l’ARE.
 3 Le modalità d’accesso e il diritto di elaborare i dati sono disciplinati dettagliata-
 
 mente nell’allegato.
-Art. 1294
-
-Pubblicazione dei dati
-
-I dati del RIS che consentono di trarre conclusioni sulla situazione di determinate
-imprese o stabilimenti non possono essere pubblicati, ad eccezione del codice
-dell’attività economica.
 
 82
 83
@@ -767,6 +760,7 @@ dell’attività economica.
 88
 89
 90
+
 91
 92
 93
@@ -789,6 +783,9 @@ Introdotta dal n. I dell’O del 2 lug. 2008 (RU 2008 3511). Nuovo testo giusta 
 del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
 Introdotta dal n. I dell’O del 19 ago. 2009 (RU 2009 4145). Nuovo testo giusta il n. I
 dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo
 Introdotta dal n. I dell’O del 19 ago. 2009 (RU 2009 4145). Nuovo testo giusta il n. I
 dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
 Introdotta dal n. I dell’O del 19 ago. 2009 (RU 2009 4145). Nuovo testo giusta il n. I
@@ -797,14 +794,19 @@ Introdotta dal n. I dell’O del 19 ago. 2009 (RU 2009 4145). Nuovo testo giusta
 dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
 Introdotta dal n. I dell’O del 18 ago. 2010 (RU 2010 3945). Nuovo testo giusta il n. I
 dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1735).
 
 Registro delle imprese e degli stabilimenti
 
-Art. 13
+Art. 1295
 
 431.903
+
+Pubblicazione dei dati
+
+I dati del RIS che consentono di trarre conclusioni sulla situazione di determinate
+imprese o stabilimenti non possono essere pubblicati, ad eccezione del codice
+dell’attività economica.
+Art. 13
 
 Emolumenti
 
@@ -815,7 +817,7 @@ mento.
 
 servizi statistici dei Cantoni e dei Comuni, nonché agli altri servizi che svolgono
 compiti della Confederazione è gratuita.
-3 Il calcolo degli emolumenti è effettuato conformemente all’ordinanza del 30 giugno 199395 sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+3 Il calcolo degli emolumenti è effettuato conformemente all’ordinanza del 30 giugno 199396 sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 
 Sezione 4: Protezione e sicurezza dei dati, disposizioni penali
 Art. 14
@@ -825,16 +827,16 @@ Diritti delle persone interessate
 1 I diritti delle persone interessate, in particolare il diritto di informazione, di rettifi-
 
 cazione e di cancellazione, sono disciplinati dalle disposizioni della legge federale
-del 19 giugno 199296 sulla protezione dei dati.
+del 19 giugno 199297 sulla protezione dei dati.
 2 I dati inesatti devono essere rettificati.
 
-Art. 1597
+Art. 1598
 
 Sicurezza dei dati
 
 La sicurezza dei dati è garantita dalle disposizioni dell’ordinanza del 14 giugno
-199398 relativa alla legge sulla protezione dei dati e da quelle dell’ordinanza del
-26 settembre 200399 sull’informatica nell’Amministrazione federale.
+199399 relativa alla legge sulla protezione dei dati e da quelle dell’ordinanza del
+26 settembre 2003100 sull’informatica nell’Amministrazione federale.
 Art. 16
 
 Disposizioni penali
@@ -844,19 +846,20 @@ penale sono disciplinati nella legge.
 
 95
 
+Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1735).
 96
-97
-98
-99
-
 [RU 1993 2243, 1995 153 all. 1 n. 3, 2000 667 1555 art. 18. RU 2003 2197 art. 23].
 Ora: O del 25 giu. 2003 sugli emolumenti e le indennità per le prestazioni di servizi
 statistici delle unità amministrative della Confederazione (RS 431.09).
+97
 RS 235.1
+98
 Nuovo testo giusta il n. II 4 dell’all. all’O del 26 set. 2003 sull’informatica
-nell’amministrazione federale (RU 2003 3687).
+nell’amministrazione federale, in vigore dal 1° ott. 2003 (RU 2003 3687).
+99
 RS 235.11
-RS 172.010.58
+100 RS 172.010.58
 
 11
 
@@ -869,7 +872,7 @@ Art. 17
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 12 dicembre 1988100 sulla tenuta di un registro delle imprese e degli
+L’ordinanza del 12 dicembre 1988101 sulla tenuta di un registro delle imprese e degli
 stabilimenti è abrogata.
 Art. 18
 
@@ -877,7 +880,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 1993.
 
-100
+101
 
 12
 
@@ -887,7 +890,7 @@ La presente ordinanza entra in vigore il 1° agosto 1993.
 
 Registro delle imprese e degli stabilimenti
 
-Allegato101
+Allegato102
 (art. 5, 9 e 10)
 
 Contenuto e accesso al RIS
@@ -925,6 +928,8 @@ SCPA
 Servizi cantonali della protezione dell’ambiente
 SECO
 Segreteria di Stato dell’economia
+SEFRI
+Segreteria di Stato per la formazione, la ricerca e l’innovazione
 UCA
 Uffici cantonali dell’agricoltura
 UCEL
@@ -950,10 +955,8 @@ UFCOM
 Ufficio federale delle comunicazioni
 UFE
 Ufficio federale dell’energia
-UFFT
-Ufficio federale della formazione professionale e della tecnologia
 
-101
+102
 
 Nuovo testo giusta il n. II dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012
 (RU 2012 1779).
@@ -1081,10 +1084,6 @@ Forma giuridica
 
 X
 
-Codici «stato d’attività»
-
-X
-
 15
 
 X
@@ -1105,11 +1104,6 @@ X
 1,2,3,4,5,6,7,
 8,9,10
 4,10,12
-
-AFC, AFD, AI, CD, CFSL, IVI,
-RCCC, RFA, UCEL, UFAC,
-UFCOM, UFE, UFFT, UFM,
-URCEL
 
 UFAS,
 INSAI UCS
@@ -1244,30 +1238,23 @@ A,D
 
 A
 
-A,C,D
-
-A,C,D
-
-A
-
-A,C,D
-
-1,2,3,4,5,6,7, B
-8,9,10,11,12
-1,2,3,4,5,6,7, B
-8,9,10,11,12
-
 A,C,D A,C,D
 
 D (solo
 UFAS)
 A,C,D D
 
-A,C,D A,C,D
+A,C,D
 
 A,C,D
 
-D
+A
+
+A,C,D
+
+A,C,D A,C,D
+
+A,C,D
 
 A,C,D
 
@@ -1279,20 +1266,15 @@ A,C,D
 
 1,2,3,4,5,6,7, B
 8,9,10,11,12
+1,2,3,4,5,6,7, B
+8,9,10,11,12
 
-A,C,D A,C,D
-
-A,C,D
+AFC, AFD, AI, CD, CFSL, IVI,
+RCCC, RFA, UCEL, UFAC,
+UFCOM, UFE, SEFRI, UFM,
+URCEL
 
 D
-
-A,C,D
-
-A,C,D
-
-A
-
-A,C,D
 
 431.903
 
@@ -1312,11 +1294,15 @@ ARE,
 SECO,
 UFAM
 
-Indicazione delle fonti
+Codici «stato d’attività»
 
 X
 
 B
+
+Indicazione delle fonti
+
+X
 
 Data di iscrizione nel RIS
 
@@ -1341,8 +1327,6 @@ dati sulla superficie boschiva
 e sulle forniture di legname
 Numero di telefono
 
-Indirizzo elettronico
-
 16
 
 UFAS,
@@ -1359,6 +1343,22 @@ UFAE,
 UFAG,
 UFAL,
 UFSP, UFV
+
+A,C,D A,C,D
+
+A,C,D
+
+D
+
+A,C,D
+
+A,C,D
+
+A
+
+A,C,D
+
+B
 
 A,C,D A,C,D
 
@@ -1446,38 +1446,11 @@ F
 1,2,3,4,5,6,7, B
 8,9,10,11
 
-A,C,D A,C,D
-
-A,C,D
-
-A,D A,C,D
-
-A,C,D
-
-A
-
-A,C,D
-
-F
-
-1,2,3,4,5,6,7, B
-8,9,10,11
-
-A,C,D A,C,D
-
-A,C,D
-
-A,D A,C,D
-
-A,C,D
-
-A
-
-A,C,D
-
 X
 X
 
+1,2,3,4,5,6,7,
+8,9,10,11,12
 1,2,3,4,5,6,7,
 8,9,10,11,12
 1,2,3,4,5,6,7,
@@ -1491,8 +1464,20 @@ B
 
 AFC, AFD, AI, CD, CFSL, IVI,
 RCCC, RFA, UCEL, UFAC,
-UFCOM, UFE, UFFT, UFM,
+UFCOM, UFE, SEFRI, UFM,
 URCEL
+
+A,C,D A,C,D
+
+A,C,D
+
+A,C,D
+
+A,D A,C,D
+
+A,C,D
+
+A
 
 A,C,D
 
@@ -1506,6 +1491,10 @@ Conte- Scambio
 nuto con altri
 RIS
 sistemi
+
+Indirizzo elettronico
+
+F
 
 Coordinate degli edifici
 
@@ -1540,12 +1529,6 @@ Indicazione «unità esportatrice»
 
 F
 
-Nome e indirizzo dello stabilimento e
-del gestore o detentore di animali
-nonché nome, professione e anno di
-
-X
-
 17
 
 F
@@ -1555,6 +1538,8 @@ F
 Utente
 UST
 
+1,2,3,4,5,6,7, B
+8,9,10,11
 1,2,3,4,5,6,7, B
 8,9,10,11,12
 B
@@ -1574,9 +1559,6 @@ B
 8,9,10
 1,2,3,4,5,6,7, B
 8,9,10
-1,2,9,11
-
-B
 
 ARE,
 SECO,
@@ -1584,36 +1566,14 @@ UFAM
 
 AFC, AFD, AI, CD, CFSL, IVI,
 RCCC, RFA, UCEL, UFAC,
-UFCOM, UFE, UFFT, UFM,
+UFCOM, UFE, SEFRI, UFM,
 URCEL
-
-A,C,D A,C,D
 
 UFAS,
 INSAI UCS
 CCC, CCP
 
-A,C,D
-
-A,C,D
-
-A,C,D
-
-A,C,D
-
-A,C,D A,C,D
-
-A,C,D
-A,C,D
-A,C,D
-
-A,C,D
-
 BNS
-
-D
-
-A,C,D
 
 UFU
 
@@ -1624,9 +1584,44 @@ UFAG,
 UFAL,
 UFSP, UFV
 
+A,C,D A,C,D
+
+A,C,D
+
+A,D A,C,D
+
+A,C,D
+
 A
 
 A,C,D
+
+A,C,D A,C,D
+
+A,C,D
+
+A,C,D
+
+A
+
+A,C,D
+
+A,C,D
+
+A,C,D
+
+A,C,D A,C,D
+
+A,C,D
+A,C,D
+A,C,D
+
+A,C,D
+
+D
+
+A,C,D
+
 A,C,D
 
 A,C,D
@@ -1671,8 +1666,6 @@ A,C,D
 A,C,D
 
 D
-
-A,C,D
 
 A,C,D
 
@@ -1686,6 +1679,9 @@ Statistica
 
 Tipo di accesso e contenuto
 
+Nome e indirizzo dello stabilimento e
+del gestore o detentore di animali
+nonché nome, professione e anno di
 nascita della persona responsabile
 Dati per la tenuta del registro
 
@@ -1696,9 +1692,16 @@ nuto con altri
 RIS
 sistemi
 
+Utente
+
+X
+
+B
+
 –
 
-Utente
+1,2,9,11
+
 UST
 
 ARE,
@@ -1707,14 +1710,12 @@ UFAM
 
 AFC, AFD, AI, CD, CFSL, IVI,
 RCCC, RFA, UCEL, UFAC,
-UFCOM, UFE, UFFT, UFM,
+UFCOM, UFE, SEFRI, UFM,
 URCEL
 
 UFAS,
 INSAI UCS
 CCC, CCP
-
-A,C,D
 
 BNS
 
@@ -1726,3 +1727,7 @@ UFAE,
 UFAG,
 UFAL,
 UFSP, UFV
+
+A,C,D
+
+A,C,D
