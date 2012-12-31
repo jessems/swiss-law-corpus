@@ -5,321 +5,165 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/566"
 title: "Ordinanza del 17 agosto 2011 sugli organi di sicurezza delle imprese di trasporto pubblico (OOSI)"
 short: "OOSI"
 lang: "it"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/566/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-566-20111001-it-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/566/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2011-566-20130101-it-xml-6.xml"
+format: "akn"
 ---
 
-Ordinanza
-sugli organi di sicurezza delle imprese
-di trasporto pubblico
-
 745.21
+
+Ordinanza <br>sugli organi di sicurezza delle imprese di trasporto pubblico
 
 (OOSI)
-del 17 agosto 2011 (Stato 1° ottobre 2011)
+
+del 17 agosto 2011 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
-visti gli articoli 2 capoverso 7 e 7 capoverso 6 della legge federale del 18 giugno
-20101 sugli organi di sicurezza delle imprese di trasporto pubblico (LFSI),
+
+visti gli articoli 2 capoverso 7 e 7 capoverso 6 della legge federale del 18 giugno 2010[^1] sugli organi di sicurezza delle imprese di trasporto pubblico (LFSI),
+
 ordina:
-Art. 1
 
-Oggetto
+###### Art. 1 Oggetto
 
-La presente ordinanza disciplina le condizioni per l’impiego degli organi di sicurezza delle imprese di trasporto pubblico, la formazione e il perfezionamento di tali
-organi, il loro equipaggiamento e armamento, la collaborazione con le autorità di
-polizia come pure la vigilanza esercitata dall’Ufficio federale dei trasporti (UFT).
-Art. 2
+La presente ordinanza disciplina le condizioni per l’impiego degli organi di sicurezza delle imprese di trasporto pubblico, la formazione e il perfezionamento di tali organi, il loro equipaggiamento e armamento, la collaborazione con le autorità di polizia come pure la vigilanza esercitata dall’Ufficio federale dei trasporti (UFT).
 
-Definizioni
+###### Art. 2 Definizioni
 
 Nella presente ordinanza s’intende per:
-a.
 
-impresa di sicurezza: un’organizzazione privata secondo l’articolo 5 capoverso 3 LFSI;
+- a. *impresa di sicurezza:*un’organizzazione privata secondo l’articolo 5 capoverso 3 LFSI;
+- b. *personale di sicurezza:*il personale del servizio di sicurezza o della polizia dei trasporti incaricato di svolgere compiti di protezione.
 
-b.
+###### Art. 3 Diritto applicabile
 
-personale di sicurezza: il personale del servizio di sicurezza o della polizia
-dei trasporti incaricato di svolgere compiti di protezione.
+Per quanto concerne l’uso della forza fisica, di mezzi ausiliari e di armi, sono applicabili la legge del 20 marzo 2008[^2] sulla coercizione e l’ordinanza del 12 novembre 2008[^3] sulla coercizione.
 
-Art. 3
+###### Art. 4 Mezzi ausiliari e armi consentiti
 
-Diritto applicabile
+<sup>1</sup>
 
-Per quanto concerne l’uso della forza fisica, di mezzi ausiliari e di armi, sono applicabili la legge del 20 marzo 20082 sulla coercizione e l’ordinanza del 12 novembre
-20083 sulla coercizione.
-Art. 4
+Il personale di sicurezza è autorizzato a impiegare i mezzi ausiliari e le armi seguenti:
 
-Mezzi ausiliari e armi consentiti
+- a. mezzi d’immobilizzazione;
+- b. preparati naturali o sintetici a base di pepe;
+- c. cani di servizio;
+- d. manganelli e bastoni di difesa.
 
-1 Il personale di sicurezza è autorizzato a impiegare i mezzi ausiliari e le armi
+<sup>2</sup> La polizia dei trasporti può inoltre impiegare armi da fuoco.
 
-seguenti:
-a.
+###### Art. 5 Deposito di garanzia
 
-mezzi d’immobilizzazione;
+<sup>1</sup> Qualora la persona che si comporta in modo contrario alle prescrizioni non sia in grado di attestare in modo attendibile la propria identità e il proprio luogo di residenza o non abbia un domicilio fisso in Svizzera, il personale di sicurezza può esigere un deposito a titolo di garanzia.
 
-b.
+<sup>2</sup> L’ammontare del deposito di garanzia è stabilito in base all’importo presumibile della multa, delle spese procedurali e dell’indennizzo di danni e oneri.
 
-preparati naturali o sintetici a base di pepe;
+<sup>3</sup> Il deposito può essere fornito in contanti, mediante pagamento con carta di credito o di addebito, consegna di un oggetto di valore o garanzia rilasciata da un istituto bancario o assicurativo con sede in Svizzera.
 
-RU 2011 3967
-1
-RS 745.2
-2
-RS 364
-3
-RS 364.3
+<sup>4</sup> Il personale di sicurezza conferma con una ricevuta la consegna del deposito di garanzia.
 
-1
+<sup>5</sup> Se viene presentata denuncia penale contro una persona che ha fornito un deposito di garanzia, tale deposito è consegnato all’autorità inquirente assieme alla denuncia penale. Un’eventuale eccedenza è rimborsata.
 
-745.21
+###### Art. 6 Costi della polizia dei trasporti
 
-Trasporto di viaggiatori
+<sup>1</sup> La polizia dei trasporti pubblica i prezzi delle proprie prestazioni in un apposito catalogo.
 
-c.
+<sup>2</sup> Le imprese di trasporto tengono una contabilità separata per quanto concerne la polizia dei trasporti.
 
-cani di servizio;
+<sup>3</sup> Offrono le prestazioni della propria polizia dei trasporti ad altre imprese di trasporto a condizioni comparabili.
 
-d.
+###### Art. 7 Trasferimento di compiti del servizio di sicurezza a un’impresa di sicurezza
 
-manganelli e bastoni di difesa.
+<sup>1</sup> L’UFT rilascia l’autorizzazione a trasferire compiti del servizio di sicurezza a un’impresa di sicurezza qualora l’impresa di trasporto dimostri che l’impresa di sicurezza soddisfa le condizioni di cui all’articolo 5 capoverso 1 dell’ordinanza del 31 ottobre 2007[^4] sull’impiego di società di sicurezza e dispone di un’autorizzazione cantonale che la abilita a operare come tale, se il diritto cantonale ne prevede il rilascio.
 
-2 La polizia dei trasporti può inoltre impiegare armi da fuoco.
+<sup>2</sup> L’impresa di trasporto stipula con l’impresa di sicurezza una convenzione scritta sul trasferimento dei compiti di protezione. La convenzione deve essere approvata dall’UFT.
 
-Art. 5
+<sup>3</sup>
 
-Deposito di garanzia
+La convenzione impegna l’impresa di sicurezza a:
 
-1 Qualora la persona che si comporta in modo contrario alle prescrizioni non sia in
+- a. fornire informazioni sullo stato dei compiti ad essa delegati, su richiesta dell’impresa di trasporto o dell’UFT;
+- b. comunicare l’identità del personale del servizio di sicurezza all’impresa di trasporto e all’UFT;
+- c. sostituire immediatamente il personale del servizio di sicurezza che non dispone delle conoscenze necessarie o che compromette l’adempimento dei compiti;
+- d. notificare immediatamente all’impresa di trasporto e agli organi di polizia interessati circostanze che potrebbero compromettere l’adempimento dei compiti;
+- e. comunicare immediatamente all’impresa di trasporto i casi in cui i requisiti concernenti l’impresa di sicurezza e la formazione non sono più soddisfatti;
+- f. garantire la formazione del personale del servizio di sicurezza conformemente all’articolo 8 capoverso 1.
 
-grado di attestare in modo attendibile la propria identità e il proprio luogo di residenza o non abbia un domicilio fisso in Svizzera, il personale di sicurezza può
-esigere un deposito a titolo di garanzia.
-2 L’ammontare del deposito di garanzia è stabilito in base all’importo presumibile
+<sup>4</sup> L’impresa di trasporto controlla se l’impresa di sicurezza adempie regolarmente gli obblighi di cui al capoverso 3 e i compiti ad essa delegati.
 
-della multa, delle spese procedurali e dell’indennizzo di danni e oneri.
-3 Il deposito può essere fornito in contanti, mediante pagamento con carta di credito
+###### Art. 8 Formazione
 
-o di addebito, consegna di un oggetto di valore o garanzia rilasciata da un istituto
-bancario o assicurativo con sede in Svizzera.
-4 Il personale di sicurezza conferma con una ricevuta la consegna del deposito di
+<sup>1</sup> L’impresa di trasporto o l’impresa di sicurezza assicura che il personale di sicurezza adempia i requisiti di cui all’articolo 6 dell’ordinanza del 31 ottobre 2007[^5] sull’impiego di società di sicurezza.
 
-garanzia.
-5 Se viene presentata denuncia penale contro una persona che ha fornito un deposito
+<sup>2</sup> Il personale della polizia dei trasporti incaricato di svolgere compiti di protezione deve essere in possesso di un attestato professionale di agente di polizia secondo le indicazioni della Segreteria di Stato per la formazione, la ricerca e l’innovazione[^6].
 
-di garanzia, tale deposito è consegnato all’autorità inquirente assieme alla denuncia
-penale. Un’eventuale eccedenza è rimborsata.
-Art. 6
+<sup>3</sup> L’impresa di trasporto o l’impresa di sicurezza assicura che il personale di sicurezza possa frequentare corsi di perfezionamento specifici.
 
-Costi della polizia dei trasporti
+###### Art. 9 Identificabilità
 
-1 La polizia dei trasporti pubblica i prezzi delle proprie prestazioni in un apposito
+<sup>1</sup> L’impresa di trasporto provvede affinché il personale della polizia dei trasporti incaricato di svolgere compiti di protezione sia identificabile nello svolgimento delle sue funzioni e non possa essere confuso con il personale delle autorità di polizia.
 
-catalogo.
-2 Le imprese di trasporto tengono una contabilità separata per quanto concerne la
+<sup>2</sup> L’impresa di trasporto o l’impresa di sicurezza provvede affinché il personale del servizio di sicurezza incaricato di svolgere compiti di protezione sia identificabile nello svolgimento delle sue funzioni e non possa essere confuso con il personale della polizia dei trasporti o delle autorità di polizia.
 
-polizia dei trasporti.
-3 Offrono le prestazioni della propria polizia dei trasporti ad altre imprese di traspor-
+###### Art. 10 Convenzione con le autorità di polizia
 
-to a condizioni comparabili.
-Art. 7
+L’impresa di trasporto o l’impresa di sicurezza disciplina la collaborazione con le autorità di polizia cantonali o comunali in una convenzione scritta. Una copia della convenzione va inoltrata all’UFT.
 
-Trasferimento di compiti del servizio di sicurezza
-a un’impresa di sicurezza
+###### Art. 11 Informazioni e notifiche all’UFT
 
-1 L’UFT rilascia l’autorizzazione a trasferire compiti del servizio di sicurezza a
+<sup>1</sup>
 
-un’impresa di sicurezza qualora l’impresa di trasporto dimostri che l’impresa di
-sicurezza soddisfa le condizioni di cui all’articolo 5 capoverso 1 dell’ordinanza del
-31 ottobre 20074 sull’impiego di società di sicurezza e dispone di un’autorizzazione
-cantonale che la abilita a operare come tale, se il diritto cantonale ne prevede il
-rilascio.
-2 L’impresa di trasporto stipula con l’impresa di sicurezza una convenzione scritta
+L’impresa di trasporto o l’impresa di sicurezza inoltra all’UFT:
 
-sul trasferimento dei compiti di protezione. La convenzione deve essere approvata
-dall’UFT.
-4
+- a. le istruzioni di servizio destinate al personale di sicurezza;
+- b. ulteriori documenti e informazioni richiesti dall’UFT per poter esercitare la vigilanza.
 
-2
+<sup>2</sup> L’impresa di trasporto o l’impresa di sicurezza presenta all’UFT, entro la fine di marzo di ogni anno, un rapporto sull’attività di sicurezza dell’anno precedente. L’allegato della presente ordinanza contiene le direttive inerenti ai rapporti sull’attività di sicurezza.
 
-RS 124
+<sup>3</sup> L’impresa di trasporto o l’impresa di sicurezza notifica senza indugio all’UFT le circostanze che compromettono seriamente l’adempimento dei compiti di sicurezza.
 
-Organi di sicurezza delle imprese di trasporto pubblico. O
+###### Art. 12 Disposizione transitoria
 
-745.21
+<sup>1</sup> L’UFT può autorizzare deroghe all’adempimento dei requisiti in materia di formazione (art. 8) per il personale che ha svolto compiti di polizia ferroviaria secondo il diritto anteriore.
 
-3 La convenzione impegna l’impresa di sicurezza a:
+<sup>2</sup>
 
-a.
+Entro il 30 giugno 2012 le imprese di trasporto sono tenute a:
 
-fornire informazioni sullo stato dei compiti ad essa delegati, su richiesta
-dell’impresa di trasporto o dell’UFT;
+- a. trasferire a una polizia dei trasporti ai sensi della presente ordinanza i compiti di polizia ferroviaria svolti secondo il diritto anteriore da organizzazioni private;
+- b. trasferire al personale di sicurezza ai sensi della presente ordinanza i compiti di polizia ferroviaria svolti secondo il diritto anteriore dal personale delle imprese ferroviarie;
+- c. adeguare alle disposizioni della presente ordinanza le convenzioni stipulate con imprese di sicurezza secondo il diritto anteriore.
 
-b.
-
-comunicare l’identità del personale del servizio di sicurezza all’impresa di
-trasporto e all’UFT;
-
-c.
-
-sostituire immediatamente il personale del servizio di sicurezza che non
-dispone delle conoscenze necessarie o che compromette l’adempimento dei
-compiti;
-
-d.
-
-notificare immediatamente all’impresa di trasporto e agli organi di polizia
-interessati circostanze che potrebbero compromettere l’adempimento dei
-compiti;
-
-e.
-
-comunicare immediatamente all’impresa di trasporto i casi in cui i requisiti
-concernenti l’impresa di sicurezza e la formazione non sono più soddisfatti;
-
-f.
-
-garantire la formazione del personale del servizio di sicurezza conformemente all’articolo 8 capoverso 1.
-
-4 L’impresa di trasporto controlla se l’impresa di sicurezza adempie regolarmente gli
-
-obblighi di cui al capoverso 3 e i compiti ad essa delegati.
-Art. 8
-
-Formazione
-
-1 L’impresa di trasporto o l’impresa di sicurezza assicura che il personale di sicu-
-
-rezza adempia i requisiti di cui all’articolo 6 dell’ordinanza del 31 ottobre 20075
-sull’impiego di società di sicurezza.
-2 Il personale della polizia dei trasporti incaricato di svolgere compiti di protezione
-
-deve essere in possesso di un attestato professionale di agente di polizia secondo le
-indicazioni dell’Ufficio federale della formazione professionale e della tecnologia.
-3 L’impresa di trasporto o l’impresa di sicurezza assicura che il personale di sicu-
-
-rezza possa frequentare corsi di perfezionamento specifici.
-Art. 9
-
-Identificabilità
-
-1 L’impresa di trasporto provvede affinché il personale della polizia dei trasporti
-
-incaricato di svolgere compiti di protezione sia identificabile nello svolgimento delle
-sue funzioni e non possa essere confuso con il personale delle autorità di polizia.
-2 L’impresa di trasporto o l’impresa di sicurezza provvede affinché il personale del
-
-servizio di sicurezza incaricato di svolgere compiti di protezione sia identificabile
-nello svolgimento delle sue funzioni e non possa essere confuso con il personale
-della polizia dei trasporti o delle autorità di polizia.
-
-5
-
-RS 124
-
-3
-
-745.21
-Art. 10
-
-Trasporto di viaggiatori
-
-Convenzione con le autorità di polizia
-
-L’impresa di trasporto o l’impresa di sicurezza disciplina la collaborazione con le
-autorità di polizia cantonali o comunali in una convenzione scritta. Una copia della
-convenzione va inoltrata all’UFT.
-Art. 11
-
-Informazioni e notifiche all’UFT
-
-1 L’impresa di trasporto o l’impresa di sicurezza inoltra all’UFT:
-
-a.
-
-le istruzioni di servizio destinate al personale di sicurezza;
-
-b.
-
-ulteriori documenti e informazioni richiesti dall’UFT per poter esercitare la
-vigilanza.
-
-2 L’impresa di trasporto o l’impresa di sicurezza presenta all’UFT, entro la fine di
-
-marzo di ogni anno, un rapporto sull’attività di sicurezza dell’anno precedente.
-L’allegato della presente ordinanza contiene le direttive inerenti ai rapporti
-sull’attività di sicurezza.
-3 L’impresa di trasporto o l’impresa di sicurezza notifica senza indugio all’UFT le
-
-circostanze che compromettono seriamente l’adempimento dei compiti di sicurezza.
-Art. 12
-
-Disposizione transitoria
-
-1 L’UFT può autorizzare deroghe all’adempimento dei requisiti in materia di forma-
-
-zione (art. 8) per il personale che ha svolto compiti di polizia ferroviaria secondo il
-diritto anteriore.
-2 Entro il 30 giugno 2012 le imprese di trasporto sono tenute a:
-
-a.
-
-trasferire a una polizia dei trasporti ai sensi della presente ordinanza i compiti di polizia ferroviaria svolti secondo il diritto anteriore da organizzazioni
-private;
-
-b.
-
-trasferire al personale di sicurezza ai sensi della presente ordinanza i compiti
-di polizia ferroviaria svolti secondo il diritto anteriore dal personale delle
-imprese ferroviarie;
-
-c.
-
-adeguare alle disposizioni della presente ordinanza le convenzioni stipulate
-con imprese di sicurezza secondo il diritto anteriore.
-
-Art. 13
-
-Entrata in vigore
+###### Art. 13 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2011.
 
-4
-
-Organi di sicurezza delle imprese di trasporto pubblico. O
-
-745.21
 Allegato
+
 (art. 11 cpv. 2)
 
-Rapporti sull’attività di sicurezza
+# Rapporti sull’attività di sicurezza
+
 I rapporti sull’attività di sicurezza devono contenere i dati seguenti:
-1.
 
-Rapporto:
-a. Temi principali e compiti particolarmente impegnativi affrontati nell’anno considerato;
-b. Collaborazione con le imprese di trasporto, le autorità di polizia e altri
-organi di sicurezza;
-c. Valutazione globale.
+- 1.
+  Rapporto:
+  - a. Temi principali e compiti particolarmente impegnativi affrontati nell’anno considerato;
+  - b. Collaborazione con le imprese di trasporto, le autorità di polizia e altri organi di sicurezza;
+  - c. Valutazione globale.
+- 2.
+  Statistica:
+  - a. Numero delle persone impiegate presso gli organi di sicurezza;
+  - b. Livello di formazione delle persone impiegate;
+  - c. Fluttuazione del personale;
+  - d. Numero e tipo di interventi / casi;
+  - e. Numero e genere delle denunce penali;
+  - f. Numero e genere degli interventi in cui si è fatto uso di mezzi ausiliari e di armi;
+  - g. Numero delle consegne alle autorità di polizia.
 
-2.
-
-Statistica:
-a. Numero delle persone impiegate presso gli organi di sicurezza;
-b. Livello di formazione delle persone impiegate;
-c. Fluttuazione del personale;
-d. Numero e tipo di interventi / casi;
-e. Numero e genere delle denunce penali;
-f. Numero e genere degli interventi in cui si è fatto uso di mezzi ausiliari e
-di armi;
-g. Numero delle consegne alle autorità di polizia.
-
-5
-
-745.21
-
-6
-
-Trasporto di viaggiatori
+[^1]: RS 745.2
+[^2]: RS 364
+[^3]: RS 364.3
+[^4]: RS 124
+[^5]: RS 124
+[^6]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
