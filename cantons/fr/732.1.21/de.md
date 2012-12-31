@@ -1,21 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "732.1.21"
-title: "Verordnung über den Ansatz der Prämien und der Zuschlagsprämien der Gebäudeversicherung für 2012"
+title: "Verordnung über den Ansatz der Prämien und der Zuschlagsprämien der Gebäudeversicherung für 2013"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/22609/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/22612/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5157"
 format: "pdf"
 ---
 
 732.1.21
 Verordnung
-vom 22. November 2011
+vom 20. November 2012
 
 über den Ansatz der Prämien und der Zuschlagsprämien
-der Gebäudeversicherung für 2012
-
+der Gebäudeversicherung für 2013
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 45 ff. des Gesetzes vom 6. Mai 1965 über die
 Versicherung der Gebäude gegen Brand und andere Schäden;
@@ -32,50 +31,61 @@ Spezialrisiken variiert.
 Laut Artikel 46 werden die Gebäude gemäss den unterschiedlichen
 Brandgefahren, denen sie je nach Eigenschaften der verwendeten
 Materialien ausgesetzt sind, in drei Versicherungsklassen eingeteilt.
-Der Artikel 47 bestimmt, dass die Eigentümer von Gebäuden mit
-Spezialrisiken eine Zuschlagsprämie sowie einen Beitrag entrichten
-müssen. Das Verzeichnis dieser Risiken und die entsprechenden
-Zuschlagsprämien wurden 1971 mit Beschluss des Staatsrates festgelegt.
-Für 2012 ist keine Erhöhung der Prämienansätze vorgesehen.
-Die Prämienansätze und die Beiträge für 2012 bleiben gegenüber 2011
+Artikel 47 bestimmt, dass die Eigentümer von Gebäuden mit Spezialrisiken
+eine Zuschlagsprämie sowie einen Beitrag entrichten müssen. Das
+Verzeichnis dieser Risiken und die entsprechenden Zuschlagsprämien
+wurden 1971 mit Beschluss des Staatsrates festgelegt.
+Für 2013 ist keine Erhöhung der Prämienansätze vorgesehen. Die
+Prämienansätze und die Beiträge für 2013 bleiben gegenüber 2012
 unverändert:
-a) für die Gebäude der Klasse 1 (unbrennbar)
-b) für die Gebäude der Klasse 2 (gemischt)
-c) für die Gebäude der Klasse 3 (brennbar)
-
-2011
-
 2012
 
-0,42 ‰
-0,52 ‰
-0,62 ‰
+2013
+
+a) für die Gebäude der Klasse 1 (unbrennbar)
 
 0,42 ‰
+
+0,42 ‰
+
+b) für die Gebäude der Klasse 2 (gemischt)
+
 0,52 ‰
+
+0,52 ‰
+
+c) für die Gebäude der Klasse 3 (brennbar)
+
 0,62 ‰
+
+0,62 ‰
+
 1
 
 732.1.21
 Der Verwaltungsrat der KGV beantragt zudem, die Ansätze der
 Zuschlagsprämien, die im Staatsratsbeschluss vom 19. Oktober 1971
-festgelegt sind, für 2012 beizubehalten und die Prämie und den Beitrag auf
+festgelegt sind, für 2013 beizubehalten und die Prämie und den Beitrag auf
 mindestens 10 Franken festzusetzen, mit denen die Prämie, der Beitrag für
 die Verhütung, die Verwaltungskosten der Police und der Eidgenössische
 Stempel gedeckt werden.
-Auf den Antrag der Sicherheits- und Justizdirektion,
+Auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
 Art. 1
 Die Prämienansätze der Versicherung der Gebäude gegen Brand und andere
-Schäden und der Beitrag für die Verhütung werden für das Jahr 2012 wie
+Schäden und der Beitrag für die Verhütung werden für das Jahr 2013 wie
 folgt festgesetzt:
 a) für die Gebäude der Klasse 1 (unbrennbar)
-b) für die Gebäude der Klasse 2 (gemischt)
-c) für die Gebäude der Klasse 3 (brennbar)
 
 0,42 ‰
+
+b) für die Gebäude der Klasse 2 (gemischt)
+
 0,52 ‰
+
+c) für die Gebäude der Klasse 3 (brennbar)
+
 0,62 ‰
 
 Art. 2
@@ -88,8 +98,8 @@ sie decken ebenfalls die Verwaltungskosten der Police und den
 Eidgenössischen Stempel.
 Art. 4
 Die Prämien und Zuschlagsprämien sowie die Beiträge werden vom 1.
-Januar bis zum 31. März 2012 erhoben.
+Januar bis zum 31. März 2013 erhoben.
 Art. 5
-Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
 2
