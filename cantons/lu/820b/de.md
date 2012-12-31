@@ -3,104 +3,121 @@ jurisdiction: "LU"
 number: "820b"
 title: "Reglement über die Rechte und Pflichten der Patientinnen und Patienten des Luzerner Kantonsspitals"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/58886/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/184845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11142"
 format: "pdf"
 ---
 
 Nr. 820b
 Reglement
-über die Rechte und Pflichten der Patientinnen
-und Patienten des Luzerner Kantonsspitals (Patientenreglement LUKS)
-vom 20. November 2007* (Stand 1. März 2011)
+über die Rechte und Pflichten der Patientinnen und
+Patienten des Luzerner Kantonsspitals
+(Patientenreglement LUKS)
+vom 20. November 2007 (Stand 1. Januar 2013)
 
 Der Spitalrat des Luzerner Kantonsspitals,
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 20061,
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006 1,
 beschliesst:
 
-I. Allgemeines
-§1
+1 Allgemeines
+§ 1
+
 Geltungsbereich
-Das Reglement regelt die Rechte und Pflichten der Patientinnen und Patienten des
-Luzerner Kantonsspitals.
-§2
+Das Reglement regelt die Rechte und Pflichten der Patientinnen und Patienten des Luzerner Kantonsspitals.
+1
+
+§ 2
 
 Patient oder Patientin
 Patient oder Patientin ist, wer ambulant oder stationär im Luzerner Kantonsspital in die
 Spitalbetriebe in Luzern, Sursee, Wolhusen oder Montana oder in ein Ambulatorium
 ausserhalb dieser Spitalbetriebe zur Untersuchung, Behandlung und Pflege aufgenommen wird.
+1
 
-§3
+§ 3
 
 Nahe Angehörige
 Nahe Angehörige sind Personen, die vom urteilsfähigen Patienten oder von der urteilsfähigen Patientin bezeichnet wurden.
+1
 
 1
 
-* G 2007 594
-1
+*
+
 SRL Nr. 800a
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 2007 594
 
 2
 
 Nr. 820b
 
 2
-Hat der Patient oder die Patientin keine Personen bezeichnet oder ist er oder sie urteilsunfähig, gelten als nahe Angehörige in der Reihenfolge:
-a. der Ehegatte oder die Ehegattin sowie der eingetragene Partner oder die eingetragene Partnerin, wenn sie im gleichen Haushalt leben,
-b. die mit dem Patienten oder der Patientin in fester Partnerschaft lebende Person,
-c. die urteilsfähigen, wenigstens 18 Jahre alten Nachkommen,
-d. der Vater und die Mutter,
-e. die Geschwister.
+
+Hat der Patient oder die Patientin keine Personen bezeichnet, gelten als nahe Angehörige in der Reihenfolge: *
+a.
+der Ehegatte oder die Ehegattin sowie der eingetragene Partner oder die eingetragene Partnerin, wenn sie im gleichen Haushalt leben,
+b.
+die mit dem Patienten oder der Patientin in fester Partnerschaft lebende Person,
+c.
+die urteilsfähigen, wenigstens 18 Jahre alten Nachkommen,
+d.
+der Vater und die Mutter,
+e.
+die Geschwister.
 3
-
 Ist ein fehlender Bezug des Patienten oder der Patientin zu den aufgeführten Personengruppen eindeutig bekannt, ist dies im Sinne des Patienten oder der Patientin zu berücksichtigen.
+4
 
-§4
+Bei urteilsunfähigen Patientinnen und Patienten richtet sich die Vertretungsberechtigung nach Artikel 378 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907
+(ZGB)2. *
+
+§ 4
 
 Zuständige ärztliche Person
 Als zuständige ärztliche Person im Sinne dieses Reglements gelten die Chef- und
 Co-Chefärztinnen und -ärzte sowie die Leitenden Ärztinnen und Ärzte in ihren Aufgabenbereichen. Bei ihrer Abwesenheit sind die jeweiligen Stellvertreterinnen und Stellvertreter zuständig.
+1
 
-§5
+§ 5
 
 Anwendbares Recht und Gerichtsstand
-Auf das Rechtsverhältnis zwischen Patient oder Patientin und dem Luzerner Kantonsspital sind das Spitalgesetz, dieses Reglement, das Tarifreglement und die Hausordnungen anwendbar. Kann diesen Erlassen keine Vorschrift entnommen werden, sind die
-Bestimmungen des Schweizerischen Zivilgesetzbuches 2 und des Obligationenrechts 3 als
+Auf das Rechtsverhältnis zwischen Patient oder Patientin und dem Luzerner Kantonsspital sind das Spitalgesetz, dieses Reglement, das Tarifreglement und die Hausordnungen anwendbar. Kann diesen Erlassen keine Vorschrift entnommen werden, sind die Bestimmungen des Schweizerischen Zivilgesetzbuches und des Obligationenrechts 3 als
 kantonales öffentliches Recht anwendbar.
 1
 
+Vorbehalten bleiben insbesondere die Bestimmungen der Strafprozessordnung 4, des
+Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 5, des Gesetzes über die
+Betreuung Erwachsener6 und des Bundesgesetzes über die Bekämpfung übertragbarer
+Krankheiten des Menschen (Epidemiengesetz)7.
 2
 
-Vorbehalten bleiben insbesondere die Bestimmungen der Strafprozessordnung4, des
-Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 5, des Gesetzes über die
-Betreuung Erwachsener 6 und des Bundesgesetzes über die Bekämpfung übertragbarer
-Krankheiten des Menschen (Epidemiengesetz) 7.
 3
 
 Der Gerichtsstand ist Luzern, sofern nicht zwingendes Recht einen anderen Gerichtsstand bestimmt.
 
 2
-
-SR 210
-SR 220
-SRL Nr. 305
-5
-SRL Nr. 200. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-6
-SRL Nr. 209. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-7
-SR 818.101. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 3
 4
+5
+6
+7
+
+SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SR 220
+SRL Nr. 305
+SRL Nr. 200. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 209. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SR 818.101. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 820b
 
 3
 
-II. Aufnahme
-§6
+2 Aufnahme
+§ 6
 
 Aufnahmeprioritäten
 Notfallpatientinnen und -patienten werden ungeachtet des Wohnsitzes im Luzerner
@@ -111,12 +128,16 @@ oder die behandelnde Ärztin aufgrund einer ersten Beurteilung.
 2
 
 Aufnahmeberechtigt sind in der Reihenfolge der Nennung:
-a. Patientinnen und Patienten mit Wohnsitz im Kanton Luzern sowie Patientinnen und
-Patienten mit Wohnsitz in einem anderen Kanton, mit dem ein entsprechender Vertrag abgeschlossen wurde,
-b. andere Personen, die einen entsprechenden Vertrag (Zusatzversicherung) abgeschlossen haben,
-c. andere Personen im Rahmen der betrieblichen Möglichkeiten.
+a.
+Patientinnen und Patienten mit Wohnsitz im Kanton Luzern sowie Patientinnen
+und Patienten mit Wohnsitz in einem anderen Kanton, mit dem ein entsprechender
+Vertrag abgeschlossen wurde,
+b.
+andere Personen, die einen entsprechenden Vertrag (Zusatzversicherung) abgeschlossen haben,
+c.
+andere Personen im Rahmen der betrieblichen Möglichkeiten.
 
-§7
+§ 7
 
 Zuständigkeit
 Über die Aufnahme eines Patienten oder einer Patientin entscheidet die zuständige
@@ -127,43 +148,45 @@ Zuständigkeit
 
 Vorbehalten bleiben Vorschriften über die Zuständigkeit zur behördlichen Einweisung.
 
-§8
+§ 8
 
 Materielle Aufnahmekriterien
 Die zuständige ärztliche Person entscheidet nach pflichtgemässem Ermessen über die
 Aufnahme. Sie berücksichtigt dabei
-a. die medizinische Dringlichkeit,
-b. die betrieblichen Möglichkeiten,
-c. die Wünsche des Patienten oder der Patientin, des einweisenden Arztes oder der
+a.
+die medizinische Dringlichkeit,
+b.
+die betrieblichen Möglichkeiten,
+c.
+die Wünsche des Patienten oder der Patientin, des einweisenden Arztes oder der
 einweisenden Ärztin beziehungsweise der einweisenden Behörde.
+2
+Der Patient oder die Patientin hat im Rahmen der betrieblichen Möglichkeiten Anspruch auf Unterbringung in der Privatabteilung.
 1
 
-2
-
-Der Patient oder die Patientin hat im Rahmen der betrieblichen Möglichkeiten
-Anspruch auf Unterbringung in der Privatabteilung.
 3
 
 Patientinnen und Patienten, die einen Klassenwechsel wünschen, haben dies schriftlich
 zu bestätigen.
 
-§9
+§ 9
 
 Formelle Aufnahmekriterien
 Die Aufnahme erfolgt in der Regel aufgrund:
-a. eines Zeugnisses eines einweisenden Arztes oder einer einweisenden Ärztin oder
-b. der Veranlassung einer Behörde, wie etwa
-– im Rahmen eines fürsorgerischen Freiheitsentzuges,
-– auf Anordnung von Strafverfolgungs- oder Strafvollzugsbehörden,
-
+a.
+eines Zeugnisses eines einweisenden Arztes oder einer einweisenden Ärztin oder
+b.
+der Veranlassung einer Behörde, wie etwa
+a. * im Rahmen einer fürsorgerischen Unterbringung,
+b.
+auf Anordnung von Strafverfolgungs- oder Strafvollzugsbehörden,
+c.
+in Anwendung der Vorschriften über die Bekämpfung übertragbarer Krankheiten.
 1
 
 4
 
 Nr. 820b
-–
-
-in Anwendung der Vorschriften über die Bekämpfung übertragbarer Krankheiten.
 
 2
 
@@ -172,8 +195,7 @@ Notfallpatientinnen und -patienten sind ohne ärztliches Zeugnis oder behördlic
 § 10
 
 Aufgebot und Orientierung
-Der Patient oder die Patientin wird in der Regel schriftlich aufgeboten und erhält
-Unterlagen mit den Informationen, die für den Eintritt und den Aufenthalt wichtig sind.
+Der Patient oder die Patientin wird in der Regel schriftlich aufgeboten und erhält Unterlagen mit den Informationen, die für den Eintritt und den Aufenthalt wichtig sind.
 1
 
 2
@@ -185,7 +207,7 @@ Die Direktion legt Form und Inhalt dieser Patientenorientierung fest.
 Fremdsprachigen Patientinnen oder Patienten wird die Patientenorientierung wenn
 möglich in einer Übersetzung zur Verfügung gestellt.
 
-III. Entlassung
+3 Entlassung
 § 11
 
 Ordentliche Entlassung
@@ -199,8 +221,7 @@ Bei ihrem Entscheid berücksichtigt sie allfällige Empfehlungen des Behandlungs
 des Sozialdienstes und der nachbehandelnden Ärztinnen und Ärzte.
 3
 
-Der Patient oder die Patientin, wenn nötig auch die gesetzliche Vertretung oder die
-nahen Angehörigen, sind vorgängig anzuhören.
+Der Patient oder die Patientin, wenn nötig auch die gesetzliche Vertretung oder die nahen Angehörigen, sind vorgängig anzuhören.
 4
 
 Die Nachbehandlung ist angemessen zu berücksichtigen.
@@ -215,25 +236,25 @@ Einweisungsbehörde.
 Vorzeitige Entlassung
 Patientinnen oder Patienten werden auf Wunsch vorzeitig auch gegen den Willen des
 Arztes oder der Ärztin entlassen, wenn
-a. der Patient oder die Patientin beim Entscheid urteilsfähig ist oder
-b. bei Urteilsunfähigkeit die gesetzliche Vertretung oder beim Fehlen dieser die Vormundschaftsbehörde eingewilligt hat.
-1
-
+a.
+der Patient oder die Patientin beim Entscheid urteilsfähig ist oder
+b. * bei Urteilsunfähigkeit die gesetzliche Vertretung eingewilligt hat.
 2
-
 Formelle Voraussetzungen für die vorzeitige Entlassung sind
-a. die Aufklärung des Patienten oder der Patientin oder, wo nicht möglich, der gesetzlichen Vertretung oder der nahen Angehörigen über die möglichen Risiken und Folgen eines vorzeitigen Austrittes und
-b. die schriftliche Bestätigung, dass der Austritt auf eigene Verantwortung erfolgt.
+a.
+die Aufklärung des Patienten oder der Patientin oder, wo nicht möglich, der gesetzlichen Vertretung oder der nahen Angehörigen über die möglichen Risiken
+und Folgen eines vorzeitigen Austrittes und
+b.
+die schriftliche Bestätigung, dass der Austritt auf eigene Verantwortung erfolgt.
+3
+Wird die Unterschrift verweigert oder kann sie nicht eingeholt werden, protokolliert die
+zuständige ärztliche Person, dass die Aufklärung erfolgt ist, der Patient oder die Patientin, die gesetzliche Vertretung oder die nahen Angehörigen aber auf dem Austritt beharren.
+1
 
 Nr. 820b
 
 5
 
-3
-Wird die Unterschrift verweigert oder kann sie nicht eingeholt werden, protokolliert
-die zuständige ärztliche Person, dass die Aufklärung erfolgt ist, der Patient oder die
-Patientin, die gesetzliche Vertretung oder die nahen Angehörigen aber auf dem Austritt
-beharren.
 4
 
 Vorbehalten bleiben die Vorschriften anderer Erlasse, insbesondere diejenigen des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch, des Gesetzes über die Betreuung Erwachsener sowie diejenigen des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz).
@@ -242,15 +263,18 @@ Vorbehalten bleiben die Vorschriften anderer Erlasse, insbesondere diejenigen de
 
 Disziplinarische Entlassung
 Freiwillig eingetretene Patientinnen und Patienten können von der zuständigen ärztlichen Person gegen ihren Willen entlassen oder auf eine andere Abteilung verlegt werden, wenn sie
-a. die ärztlichen oder pflegerischen Anordnungen wiederholt oder grob missachten,
-b. den Betrieb vorsätzlich in schwerwiegender Weise stören oder
-c. wiederholt oder grob gegen dieses Reglement verstossen.
+a.
+die ärztlichen oder pflegerischen Anordnungen wiederholt oder grob missachten,
+b.
+den Betrieb vorsätzlich in schwerwiegender Weise stören oder
+c.
+wiederholt oder grob gegen dieses Reglement verstossen.
+2
+Eine disziplinarische Entlassung oder Verlegung ist nur dann zulässig, wenn sie medizinisch vertretbar ist.
 1
 
-2
-
-Eine disziplinarische Entlassung oder Verlegung ist nur dann zulässig, wenn sie medizinisch vertretbar ist.
 3
+
 Der Patient oder die Patientin kann die disziplinarische Entlassung innert 24 Stunden
 bei der Direktion anfechten.
 4
@@ -258,8 +282,8 @@ bei der Direktion anfechten.
 Für die vorzeitige Entlassung behördlich eingewiesener Patientinnen und Patienten ist
 die Einweisungsbehörde zuständig.
 
-IV. Allgemeine Rechte und Pflichten bei
-der Untersuchung, Behandlung und Pflege
+4 Allgemeine Rechte und Pflichten bei der
+Untersuchung, Behandlung und Pflege
 § 14
 
 Grundsätze
@@ -268,20 +292,21 @@ Pflege nach den anerkannten Grundsätzen des jeweiligen Fachgebietes, der Mensch
 1
 
 2
+
 Die Patientinnen und Patienten und das Spitalpersonal respektieren sich gegenseitig in
 ihrer Persönlichkeit und Menschenwürde. Sie nehmen aufeinander und auf den Spitalbetrieb Rücksicht.
 
 § 15
 
 Mitwirkungspflicht
-Der Patient oder die Patientin hat in zumutbarer Weise zum guten Verlauf der Untersuchung und der Behandlung beizutragen. Sie oder er hat sich an die vereinbarten Mass1
+Der Patient oder die Patientin hat in zumutbarer Weise zum guten Verlauf der Untersuchung und der Behandlung beizutragen. Sie oder er hat sich an die vereinbarten Massnahmen und Anweisungen des Personals zu halten sowie die im Luzerner Kantonsspital
+geltenden allgemeinen Vorschriften zu beachten.
+1
 
 6
 
 Nr. 820b
 
-nahmen und Anweisungen des Personals zu halten sowie die im Luzerner Kantonsspital
-geltenden allgemeinen Vorschriften zu beachten.
 2
 
 Sie oder er hat dem behandelnden Spitalpersonal im Rahmen ihrer oder seiner Möglichkeiten selbständig zutreffende Informationen namentlich über Person, Gesundheitszustand und familiäre Verhältnisse anzugeben, die für die Untersuchung, Behandlung
@@ -290,24 +315,33 @@ und Pflege von Bedeutung sind.
 § 16
 
 Privatsphäre und persönliche Freiheit
-Sämtliche Mitarbeiterinnen und Mitarbeiter des Luzerner Kantonsspitals sind verpflichtet, die Privatsphäre der Patientinnen und Patienten zu respektieren und ihnen so viel
-Freiheit zu belassen, wie es der Spitalbetrieb und die Sicherheit für Spital, Patientinnen
-und Patienten sowie Mitpatientinnen und -patienten erlauben.
+Sämtliche Mitarbeiterinnen und Mitarbeiter des Luzerner Kantonsspitals sind verpflichtet, die Privatsphäre der Patientinnen und Patienten zu respektieren und ihnen so
+viel Freiheit zu belassen, wie es der Spitalbetrieb und die Sicherheit für Spital, Patientinnen und Patienten sowie Mitpatientinnen und -patienten erlauben.
+1
 
-§ 17
+§ 17 *
+
 Körperlicher Zwang
-Körperlicher Zwang ist nur in Notfällen und gemäss den Vorschriften über den fürsorgerischen Freiheitsentzug zulässig. Die Anwendung von körperlichem Zwang ist zu protokollieren. Die Aufzeichnungen sollen über Grund, Dauer und Massnahmen Aufschluss
-geben.
+Körperlicher Zwang ist nur in Notfällen und gemäss den Vorschriften über die Einschränkung der Bewegungsfreiheit zulässig. Die Anwendung von körperlichem Zwang
+ist zu protokollieren. Die Aufzeichnungen sollen über Zweck, Art und Dauer der Massnahmen Aufschluss geben (Art. 383 ff. ZGB).
+1
+
 § 18
+
 Patientenwünsche
 Patientenwünschen ist im Rahmen der medizinischen, pflegerischen und betrieblichen
 Möglichkeiten Rechnung zu tragen, ebenso berechtigten Wünschen der nahen Angehörigen.
+1
+
 § 19
+
 Vertrauliche Gespräche
 Der Patient oder die Patientin erhält auf seinen oder ihren Wunsch hin und im Rahmen
 der betrieblichen Möglichkeiten angemessen das Recht, vertrauliche Gespräche mit dem
 behandelnden Personal oder Dritten zu führen, welche von unbeteiligten Dritten nicht
 mitgehört werden können.
+1
+
 § 20
 
 Seelsorge
@@ -326,9 +360,12 @@ Nr. 820b
 7
 
 § 21
+
 Sozialdienst
 Gerät der Patient oder die Patientin infolge des Spitalaufenthaltes in familiäre, berufliche, finanzielle oder andere Probleme, kann sie oder er die Hilfe des Sozialdienstes des
 Luzerner Kantonsspitals in Anspruch nehmen.
+1
+
 § 22
 
 Besuche
@@ -354,49 +391,58 @@ Patientin oder des Patienten mit Angehörigen oder Dritten unter ärztliche Kont
 2
 
 Der Patient oder die Patientin ist von der zuständigen ärztlichen Person vorgängig über
-die Massnahme zu informieren. Er oder sie hat das Recht, die Massnahme innert 24
-Stunden durch die Direktion überprüfen zu lassen.
+die Massnahme zu informieren. Er oder sie hat das Recht, die Massnahme innert
+24 Stunden durch die Direktion überprüfen zu lassen.
 
 § 24
+
 Behördlich eingewiesene Patientinnen und Patienten
 Vorbehalten bleiben besondere Vorschriften über behördlich eingewiesene Patientinnen
 und Patienten.
+1
 
-V. Aufklärung
+5 Aufklärung
 § 25
 
 Inhalt der Aufklärung
 Die zuständige ärztliche Person klärt den Patienten oder die Patientin unaufgefordert,
 rechtzeitig, wahrheitsgetreu und bei Bedarf auf über
-a. die Diagnose,
-b. die Behandlungsmöglichkeiten mit den damit verbundenen Vorteilen, Nachteilen
+a.
+die Diagnose,
+b.
+die Behandlungsmöglichkeiten mit den damit verbundenen Vorteilen, Nachteilen
 und Risiken,
-c. den vorgeschlagenen Behandlungsplan (Untersuchungen, Eingriffe und Behandlungen) und die damit verbundenen Vorteile, Nachteile und Risiken,
+c.
+den vorgeschlagenen Behandlungsplan (Untersuchungen, Eingriffe und Behandlungen) und die damit verbundenen Vorteile, Nachteile und Risiken,
+d.
+die Folgen, wenn der Patient oder die Patientin Massnahmen gemäss den Unterabsätzen b und c ablehnt,
 1
 
 8
 
 Nr. 820b
 
-d. die Folgen, wenn der Patient oder die Patientin Massnahmen gemäss den Unterabsätzen b und c ablehnt,
-e. das Vorgehen bei der Feststellung neuer Befunde oder Komplikationen während
+e.
+
+das Vorgehen bei der Feststellung neuer Befunde oder Komplikationen während
 eines Eingriffes,
-f. die fortlaufenden Ergebnisse aus den durchgeführten Massnahmen,
-g. die Kostenfolge, wenn die Behandlung nicht Teil der Grundversicherung ist.
+f.
+die fortlaufenden Ergebnisse aus den durchgeführten Massnahmen,
+g.
+die Kostenfolge, wenn die Behandlung nicht Teil der Grundversicherung ist.
 2
 Das Pflegefachpersonal informiert den Patienten oder die Patientin in geeigneter Form
 über die Pflege.
 3
 
-Bei urteilsfähigen, aber unmündigen oder entmündigten Patientinnen und Patienten erfolgt die Aufklärung auch gegenüber der gesetzlichen Vertretung. Die Aufklärung
-unterbleibt, wenn der urteilsfähige Patient oder die urteilsfähige Patientin dies vorgängig
-untersagt hat.
+Bei urteilsfähigen, aber minderjährigen oder unter umfassender Beistandschaft stehenden Patientinnen und Patienten erfolgt die Aufklärung auch gegenüber der gesetzlichen
+Vertretung. Die Aufklärung unterbleibt, wenn der urteilsfähige Patient oder die urteilsfähige Patientin dies vorgängig untersagt hat. *
 
 § 26
 
 Form und Umfang der Aufklärung
-Der Patienten oder die Patientin ist in geeigneter und verständlicher Form sowie mit
-der gebotenen Sorgfalt aufzuklären.
+Der Patient oder die Patientin ist in geeigneter und verständlicher Form sowie mit der
+gebotenen Sorgfalt aufzuklären.
 1
 
 2
@@ -404,12 +450,15 @@ der gebotenen Sorgfalt aufzuklären.
 Klären Arzt oder Ärztin mündlich auf, haben sie darüber entsprechende Einträge in der
 Krankengeschichte zu machen.
 3
+
 Der Umfang der Aufklärung richtet sich nach dem Willen des Patienten oder der Patientin und nach den Umständen des Einzelfalls.
 4
 
 Berücksichtigt werden muss namentlich
-a. die Dringlichkeit der Massnahmen,
-b. die Schwere des Eingriffes und das damit verbundene Risiko.
+a.
+die Dringlichkeit der Massnahmen,
+b.
+die Schwere des Eingriffes und das damit verbundene Risiko.
 
 § 27
 
@@ -432,31 +481,28 @@ Nr. 820b
 
 9
 
-§ 27a8
+§ 27a *
 
 Systematische Datenweitergabe an den Krankenversicherer bei der
 Rechnungstellung
 1
-Aufgrund der gesetzlichen Vorgaben übermittelt das Luzerner Kantonsspital dem
-Krankenversicherer alle für die fakturierte Behandlungsperiode kodierten Diagnosen
-und Prozeduren. Die Daten werden nur für die Rechnungskontrolle verwendet. Falls der
-Patient oder die Patientin die Weitergabe seiner beziehungsweise ihrer Daten nur an den
+Aufgrund der gesetzlichen Vorgaben übermittelt das Luzerner Kantonsspital dem Krankenversicherer alle für die fakturierte Behandlungsperiode kodierten Diagnosen und
+Prozeduren. Die Daten werden nur für die Rechnungskontrolle verwendet. Falls der Patient oder die Patientin die Weitergabe seiner beziehungsweise ihrer Daten nur an den
 Vertrauensarzt wünscht, kann er beziehungsweise sie dies auf einem entsprechenden
 Formular vermerken.
 2
+
 Bei Patientinnen und Patienten, die urteilsunfähig oder nicht in der Lage sind sich zur
 Datenübermittlung zu äussern, erfolgt die Übermittlung der medizinischen Daten automatisch an den Vertrauensarzt.
 
-VI. Einwilligung zu Untersuchung, Behandlung
-und Pflege
+6 Einwilligung zu Untersuchung, Behandlung und
+Pflege
 § 28
 
 Einwilligung des Patienten oder der Patientin
-
-1
-
 Untersuchungen, Behandlung und Pflege dürfen nur mit ausdrücklicher oder stillschweigender Einwilligung des aufgeklärten Patienten oder der aufgeklärten Patientin
 durchgeführt werden.
+1
 
 2
 
@@ -465,48 +511,40 @@ Pflege von Patientinnen oder Patienten gestützt auf eine entsprechende gesetzli
 Grundlage.
 
 § 29
+
 Bildaufnahmen
-Bildaufnahmen, die nicht ausschliesslich Teil der Behandlungsdokumentation sind,
-bedürfen der ausdrücklichen Einwilligung der abgebildeten Personen.
+Bildaufnahmen, die nicht ausschliesslich Teil der Behandlungsdokumentation sind, bedürfen der ausdrücklichen Einwilligung der abgebildeten Personen.
+1
+
 § 30
 
 Nicht urteilsfähige Patientinnen und Patienten mit gesetzlicher Vertretung
+1
 Ist der Patient oder die Patientin nicht urteilsfähig, ist zu Untersuchung, Behandlung
 und Pflege die Zustimmung der gesetzlichen Vertretung erforderlich.
-1
-
 2
 
 Auf die Zustimmung kann verzichtet werden, wenn in Notfallsituationen ein Entscheid
 der zustimmungsberechtigten Person nicht rechtzeitig eingeholt werden kann.
 3
 
-Verweigert die gesetzliche Vertretung die Zustimmung, ist diejenige der Vormundschaftsbehörde notwendig. In dringenden Fällen entscheidet die zuständige ärztliche
-
-8
-
-Eingefügt durch Änderung vom 27. Januar 2011, in Kraft seit dem 1. März 2011 (G 2011 54).
+Verweigert die gesetzliche Vertretung die Zustimmung, entscheidet in dringenden Fällen die zuständige ärztliche Person, ob die Verweigerung der Zustimmung missbräuchlich ist und nicht beachtet werden muss. *
 
 10
 
 Nr. 820b
 
-Person, ob die Verweigerung der Zustimmung missbräuchlich ist und nicht beachtet
-werden muss.
-
 § 31
 
 Nicht urteilsfähige Patientinnen und Patienten ohne gesetzliche Vertretung
-Hat der nicht urteilsfähige Patient oder die nicht urteilsfähige Patientin keine gesetzliche Vertretung, entscheidet die zuständige ärztliche Person nach pflichtgemässem
-Ermessen über die nötigen medizinischen und pflegerischen Massnahmen.
-
 1
-
+Hat der nicht urteilsfähige Patient oder die nicht urteilsfähige Patientin keine gesetzliche Vertretung und liegt keine Patientenverfügung vor, entscheidet die zuständige ärztliche Person nach pflichtgemässem Ermessen über die nötigen medizinischen und pflegerischen Massnahmen. *
 2
 
 Sie berücksichtigt dabei den mutmasslichen Willen und die Interessen des Patienten
 oder der Patientin.
 3
+
 Grössere oder mit erheblichen Risiken verbundene Eingriffe dürfen nur vorgenommen
 werden, wenn eine schwere, nicht anders abwendbare Gefahr für Leben und Gesundheit
 des Patienten oder der Patientin vorliegt. In diesem Fall sind wenn möglich die nahen
@@ -517,34 +555,36 @@ In Notfällen wird die Einwilligung vermutet.
 
 § 32
 
-Urteilsfähige unmündige oder entmündigte Patientinnen und Patienten
-Urteilsfähige unmündige oder entmündigte Patientinnen und Patienten entscheiden
-selbst über die Durchführung von Untersuchung, Behandlung und Pflege.
+Urteilsfähige minderjährige oder unter umfassender Beistandschaft stehende Patientinnen und Patienten *
 1
-
+Urteilsfähige minderjährige oder unter umfassender Beistandschaft stehende Patientinnen und Patienten entscheiden selbst über die Durchführung von Untersuchung, Behandlung und Pflege. *
 2
 
-Sie haben vor grösseren oder mit erheblichen Risiken verbundenen Eingriffen dem Spital die notwendigen Sicherheiten besonders in Bezug auf die selbst zu tragenden Kosten
-zu erbringen. Das Spital kann mit der gesetzlichen Vertretung Rücksprache nehmen.
-
+Sie haben vor grösseren oder mit erheblichen Risiken verbundenen Eingriffen dem
+Spital die notwendigen Sicherheiten besonders in Bezug auf die selbst zu tragenden
+Kosten zu erbringen. Das Spital kann mit der gesetzlichen Vertretung Rücksprache nehmen.
 3
+
 Die Rücksprache unterbleibt, wenn dies der urteilsfähige Patient oder die urteilsfähige
 Patientin vorgängig verbietet.
 
 § 33
 
 Ausdehnung von Eingriffen
-Eine Ausdehnung von Eingriffen über das dem Patienten oder der Patientin bekannt
-gegebene Mass hinaus ist nur zulässig, wenn
-a. eine ernsthafte Gefährdung oder ein medizinisch nicht wieder gutzumachender
+Eine Ausdehnung von Eingriffen über das dem Patienten oder der Patientin bekannt gegebene Mass hinaus ist nur zulässig, wenn
+a.
+eine ernsthafte Gefährdung oder ein medizinisch nicht wieder gutzumachender
 Nachteil vermieden werden kann und
-b. die Ausdehnung dringlich ist und
-c. nach dem mutmasslichen Willen des Patienten oder der Patientin oder mit der Einwilligung der gesetzlichen Vertretung gehandelt wird.
+b.
+die Ausdehnung dringlich ist und
+c.
+nach dem mutmasslichen Willen des Patienten oder der Patientin oder mit der
+Einwilligung der gesetzlichen Vertretung gehandelt wird.
+2
+Die Dringlichkeit oder Notwendigkeit der Ausdehnung des Eingriffes und das Mass der
+Ausdehnung sind im Operationsbericht festzuhalten.
 1
 
-2
-Die Dringlichkeit oder Notwendigkeit der Ausdehnung des Eingriffes und das Mass
-der Ausdehnung sind im Operationsbericht festzuhalten.
 3
 
 Der Patient oder die Patientin ist von der zuständigen ärztlichen Person nach dem Eingriff über die Ausdehnung des Eingriffes und deren Gründe, beispielsweise die Risiken
@@ -557,8 +597,8 @@ Nr. 820b
 § 34
 
 Ablehnung von Behandlungen
-Der Patient oder die Patientin, die gesetzliche Vertretung können jederzeit die Vornahme einzelner medizinischer oder pflegerischer Vorkehren ablehnen oder die
-Zustimmung zum Behandlungsplan gänzlich widerrufen.
+Der Patient oder die Patientin, die gesetzliche Vertretung können jederzeit die Vornahme einzelner medizinischer oder pflegerischer Vorkehren ablehnen oder die Zustimmung
+zum Behandlungsplan gänzlich widerrufen.
 1
 
 2
@@ -568,75 +608,79 @@ der entscheidenden Person schriftlich bestätigen zu lassen. Kann die Unterschri
 eingeholt werden, ist dies in der Behandlungsdokumentation schriftlich festzuhalten.
 3
 
-Ärztinnen und Ärzte sowie Pflegefachpersonen sind nicht verpflichtet, verlangte
-Behandlungen durchzuführen, wenn sie dies aus medizinischer, therapeutischer oder
-pflegerischer Sicht oder aus ethischen Gründen nicht verantworten können oder wenn
-diese den Behandlungsgrundsätzen des Luzerner Kantonsspitals widersprechen.
+Ärztinnen und Ärzte sowie Pflegefachpersonen sind nicht verpflichtet, verlangte Behandlungen durchzuführen, wenn sie dies aus medizinischer, therapeutischer oder pflegerischer Sicht oder aus ethischen Gründen nicht verantworten können oder wenn diese
+den Behandlungsgrundsätzen des Luzerner Kantonsspitals widersprechen.
 
 § 35
 
 Patientenverfügung
-Jede vom urteilsfähigen Patienten oder der urteilsfähigen Patientin im Voraus mündlich oder schriftlich verfasste Verfügung betreffend Behandlung und Betreuung ist verbindlich, wenn
-a. sie eine medizinisch indizierte Behandlung oder die Verweigerung einer Behandlung
-betrifft und
-b. auf die konkrete Situation zutrifft und
-c. keine Anhaltspunkte dafür vorliegen, dass sie dem derzeitigen Willen des Patienten
-oder der Patientin nicht mehr entsprechen.
+Jede vom urteilsfähigen Patienten oder der urteilsfähigen Patientin schriftlich verfasste
+Patientenverfügung ist verbindlich, wenn *
+a.
+sie eine medizinisch indizierte Behandlung oder die Verweigerung einer Behandlung betrifft und
+b.
+auf die konkrete Situation zutrifft und
+c.
+keine Anhaltspunkte dafür vorliegen, dass sie dem derzeitigen Willen des Patienten oder der Patientin nicht mehr entsprechen.
+2
+Ist eine Klärung mit dem Patienten oder der Patientin nicht möglich, ist die vertretungsberechtigte Person beizuziehen. *
 1
 
-2
-
-Ist eine Klärung mit dem Patienten oder der Patientin nicht möglich, ist die zuständige
-ärztliche Person berechtigt, die nahen Angehörigen anzuhören.
 3
 
 Die Gründe, weshalb eine Patientenverfügung für unbeachtlich erkannt wurde, sind in
 der Behandlungsdokumentation festzuhalten.
 4
 
-Im Übrigen sind die entsprechenden Richtlinien der Schweizerischen Akademie der
-Medizinischen Wissenschaften zu beachten.
+Im Übrigen gelten die Bestimmungen des Schweizerischen Zivilgesetzbuches zur Patientenverfügung (Art. 370 ff. ZGB) und zur Vertretung bei medizinischen Massnahmen
+(Art. 377 ff. ZGB). *
 
-§ 36
-Benachrichtigung der Vormundschaftsbehörde
-Die zuständige ärztliche Person kann die Vormundschaftsbehörde anrufen, wenn die
-Interessen des Patienten oder der Patientin vormundschaftliche Massnahmen nahelegen.
-Vorbehalten bleibt § 39 dieses Reglements.
+§ 36 *
+
+Benachrichtigung der Kindes- und Erwachsenenschutzbehörde
+Die zuständige ärztliche Person kann die Kindes- und Erwachsenenschutzbehörde benachrichtigen, wenn die Interessen des Patienten oder der Patientin entsprechende Massnahmen nahelegen. Vorbehalten bleibt § 39 dieses Reglements.
+1
 
 12
 
 Nr. 820b
 
-VII. Behandlungsdokumentation und Information
+7 Behandlungsdokumentation und Information
 § 37
 
 Dokumentationspflicht
 Die zuständige ärztliche Person legt für jeden Patienten oder jede Patientin und eine
 Behandlungsdokumentation an und führt diese regelmässig nach.
-
 1
 
 2
+
 Zur Behandlungsdokumentation gehören sämtliche Aufzeichnungen und Berichte aus
 Untersuchung, Behandlung und Pflege, insbesondere
-a. die eigenen anamnestischen Angaben,
-b. der klinische Status,
-c. die objektivierbaren Untersuchungs- und Testergebnisse, wie Röntgen-, Labor-,
+a.
+die eigenen anamnestischen Angaben,
+b.
+der klinische Status,
+c.
+die objektivierbaren Untersuchungs- und Testergebnisse, wie Röntgen-, Labor-,
 EKG- und EEG-Befunde,
-d. die Diagnose,
-e. die medizinischen und therapeutischen Massnahmen,
-f. die Pflege,
-g. die Aufklärung,
+d.
+die Diagnose,
+e.
+die medizinischen und therapeutischen Massnahmen,
+f.
+die Pflege,
+g.
+die Aufklärung,
 3
-
 Nicht Teil der Behandlungsdokumentation sind
-a. persönliche Notizen des behandelnden Arztes oder der behandelnden Ärztin sowie
+a.
+persönliche Notizen des behandelnden Arztes oder der behandelnden Ärztin sowie
 des Pflegefachpersonals,
-b. Angaben von Dritten oder über Dritte.
+b.
+Angaben von Dritten oder über Dritte.
 4
-
 Aus der Behandlungsdokumentation soll hervorgehen, wer Urheber der Daten ist.
-
 5
 
 Der Patient oder die Patientin kann Berichtigungen von offensichtlich falschen Angaben in der eigenen Patientendokumentation oder persönliche Vermerke zu Wertungen in
@@ -654,28 +698,32 @@ Dem Patienten oder der Patientin wird auf Gesuch hin Einsicht in die Behandlungs
 Wird eine Vollmacht geltend gemacht, muss diese immer schriftlich vorliegen und sich
 inhaltlich klar auf die Herausgabe bestimmter Behandlungsunterlagen beziehen.
 3
-Die Einsicht in die Behandlungsunterlagen und das Erstellen von Kopien ist in der
-Regel kostenfrei. Eine kostendeckende Entschädigung ist zu bezahlen, wenn damit ein
-unverhältnismässiger Aufwand verbunden ist.
 
-Nr. 820b
-
-13
+Die Einsicht in die Behandlungsunterlagen und das Erstellen von Kopien ist in der Regel kostenfrei. Eine kostendeckende Entschädigung ist zu bezahlen, wenn damit ein unverhältnismässiger Aufwand verbunden ist.
 
 § 39
 
 Auskunft und Einsicht Dritter
 Dritten dürfen Auskünfte über den Patienten oder die Patientin nur dann erteilt werden,
 wenn
-a. der Patient oder die Patientin ausdrücklich eingewilligt hat, oder
-b. eine gesetzliche Grundlage dazu verpflichtet oder ermächtigt, oder
-c. eine Befreiung vom Arztgeheimnis vorliegt.
+a.
+der Patient oder die Patientin ausdrücklich eingewilligt hat, oder
+b.
+eine gesetzliche Grundlage dazu verpflichtet oder ermächtigt, oder
+c.
+eine Befreiung vom Arztgeheimnis vorliegt.
 1
+
+Nr. 820b
+
+13
 
 2
 
-Ist der Patient oder die Patientin unmündig oder entmündigt, steht das Recht auf Einsicht und Auskunft auch der gesetzlichen Vertretung zu, soweit der urteilsfähige Patient
-oder die urteilsfähige Patientin dies nicht vorgängig untersagt hat.
+Ist der Patient oder die Patientin minderjährig oder unter umfassender Beistandschaft,
+steht das Recht auf Einsicht und Auskunft auch der gesetzlichen Vertretung zu, soweit
+der urteilsfähige Patient oder die urteilsfähige Patientin dies nicht vorgängig untersagt
+hat. *
 3
 
 Ist der Patient oder die Patientin urteilsunfähig, hat die gesetzliche Vertretung ein Auskunftsrecht über den Gesundheitszustand des Patienten oder der Patientin.
@@ -684,17 +732,17 @@ Ist der Patient oder die Patientin urteilsunfähig, hat die gesetzliche Vertretu
 Das Einverständnis zur Einsichtnahme in die Behandlungsunterlagen und Auskunftserteilung gegenüber den nahen Angehörigen bei urteilsunfähigen Patientinnen und Patienten kann vermutet werden, solange keine klaren Hinweise dagegen sprechen.
 
 § 40
+
 Einschränkung des Einsichtsrechts
-Das Einsichtsrecht des Patienten oder der Patientin kann aufgrund eines schutzwürdigen
-Interesses Dritter oder des behandelnden Personals eingeschränkt werden.
+Das Einsichtsrecht des Patienten oder der Patientin kann aufgrund eines schutzwürdigen Interesses Dritter oder des behandelnden Personals eingeschränkt werden.
+1
+
 § 41
 
 Nachbehandlung
 Einweisende Ärztinnen und Ärzte sowie andere weiterbehandelnde Fachpersonen werden rechtzeitig und in geeigneter Weise im erforderlichen Mass über die Diagnose, den
 Gesundheitszustand und die weiteren erforderlichen Massnahmen orientiert, sofern aus
-den Umständen nicht auf den Geheimhaltungswillen des Patienten oder der Patientin
-geschlossen werden muss.
-
+den Umständen nicht auf den Geheimhaltungswillen des Patienten oder der Patientin geschlossen werden muss.
 1
 
 2
@@ -705,41 +753,41 @@ Die zuständige ärztliche Person ist verantwortlich, dass der Patient oder die 
 § 42
 
 Aufbewahrung
-
+Die Behandlungsdokumentation muss durch angemessene Massnahmen gegen unbefugte Einsicht, unbefugtes Bearbeiten und vor Verlust geschützt werden.
 1
 
-Die Behandlungsdokumentation muss durch angemessene Massnahmen gegen unbefugte Einsicht, unbefugtes Bearbeiten und vor Verlust geschützt werden.
 2
 
 Sie ist nach Abschluss der letzten Behandlung während mindestens zehn Jahren aufzubewahren.
-
 3
 
-Vorbehalten bleiben längere Fristen namentlich aufgrund von Strafrechtsbestimmungen oder des Jugendschutzes.
+Vorbehalten bleiben längere Fristen namentlich aufgrund von Strafrechtsbestimmungen
+oder des Jugendschutzes.
 4
+
 Behandlungsunterlagen von besonderem medizinischem oder historischem Interesse
 sowie Unterlagen, die über Behandlungen erstellt wurden, deren Risiken sich nach dem
 gewöhnlichen Lauf der Dinge erst später auswirken, können länger aufbewahrt werden.
-
-14
-
-Nr. 820b
-
 5
+
 Während der gesamten Aufbewahrungsdauer bleibt das Einsichtsrecht des Patienten
 oder der Patientin in die Behandlungsdokumentation gewahrt.
 6
 
 Die Aufbewahrungsvorschriften gelten auch im Falle einer Betriebsaufgabe.
 
+14
+
+Nr. 820b
+
 § 43
 
 Bearbeitung und Verwendung
-Patientendaten, die Rückschlüsse auf die betroffenen Personen zulassen, dürfen nur bearbeitet oder verwendet werden, soweit dies für die Erfüllung der übertragenen Aufgaben erforderlich oder gesetzlich vorgeschrieben ist oder wenn die ausdrückliche
-Zustimmung der urteilsfähigen Patientinnen und Patienten vorliegt.
+Patientendaten, die Rückschlüsse auf die betroffenen Personen zulassen, dürfen nur bearbeitet oder verwendet werden, soweit dies für die Erfüllung der übertragenen Aufgaben erforderlich oder gesetzlich vorgeschrieben ist oder wenn die ausdrückliche Zustimmung der urteilsfähigen Patientinnen und Patienten vorliegt.
 1
 
 2
+
 Bei urteilsunfähigen Patientinnen und Patienten hat die Zustimmung durch die gesetzliche Vertretung zu erfolgen.
 3
 
@@ -762,29 +810,31 @@ die Patientinnen und Patienten über ihr Widerspruchsrecht informiert werden.
 Die Bearbeitung und die Weitergabe von Daten sind zu dokumentieren.
 
 § 44
-Beschwerderecht
-Über Streitigkeiten betreffend Einsichtsrecht, Berichtigung oder Ergänzung der Behandlungsdokumentation entscheidet die Direktion, sofern nicht per Gesetz eine andere Stelle
-zuständig ist.
 
-VIII. Unterricht
+Beschwerderecht
+Über Streitigkeiten betreffend Einsichtsrecht, Berichtigung oder Ergänzung der Behandlungsdokumentation entscheidet die Direktion, sofern nicht per Gesetz eine andere
+Stelle zuständig ist.
+1
+
+8 Unterricht
 § 45
 
 Unterricht
-Als Unterricht gelten Lehrveranstaltungen, in denen Befunde an Patientinnen oder
-Patienten öffentlich gezeigt werden.
-
+Als Unterricht gelten Lehrveranstaltungen, in denen Befunde an Patientinnen oder Patienten öffentlich gezeigt werden.
 1
 
-Nr. 820b
-
-15
-
 2
+
 Nicht als Unterricht gelten Lehrveranstaltungen und Visitationen durch Fachpersonal,
 soweit sie vorwiegend im Behandlungsinteresse des Patienten oder der Patientin liegen.
 3
 
 Das Heranziehen von Patientinnen und Patienten zum Unterricht ist auf das wissenschaftlich notwendige Mass zu beschränken.
+
+Nr. 820b
+
+15
+
 4
 
 Patientinnen und Patienten, die sich für Unterrichtszwecke zur Verfügung stellen, darf
@@ -810,47 +860,54 @@ Die Aufklärung ist zu dokumentieren.
 § 47
 
 Einwilligung der Patientinnen und Patienten
-
-1
-
 Urteilsfähige Patientinnen und Patienten dürfen mit ihrer ausdrücklichen Einwilligung
 in den Unterricht einbezogen werden.
+1
+
 2
 
 Bei nicht urteilsfähigen Patientinnen und Patienten ist die ausdrückliche Einwilligung
 der gesetzlichen Vertretung erforderlich.
 3
+
 Die Einwilligung kann jederzeit ohne Begründung und ohne Nachteile für die Patientinnen und Patienten widerrufen werden.
 
-IX. Forschung
+9 Forschung
 § 48
 
 Forschung
 Als Forschung gelten unter anderem
-a. Behandlungen ohne entsprechende Indikation und solche mit erkennbarer Gefährdung der Gesundheit,
-b. Behandlungen mit neuartigen, wissenschaftlich noch nicht abgesicherten Methoden
-und Mitteln, um eine Heilung oder Besserung des Gesundheitszustandes zu erreichen,
-c. Behandlungen mit neuartigen, wissenschaftlich noch nicht abgesicherten Methoden
-und Mitteln zu ausschliesslich oder vorwiegend wissenschaftlichen Zwecken,
+a.
+Behandlungen ohne entsprechende Indikation und solche mit erkennbarer Gefährdung der Gesundheit,
+b.
+Behandlungen mit neuartigen, wissenschaftlich noch nicht abgesicherten Methoden und Mitteln, um eine Heilung oder Besserung des Gesundheitszustandes zu
+erreichen,
+c.
+Behandlungen mit neuartigen, wissenschaftlich noch nicht abgesicherten Methoden und Mitteln zu ausschliesslich oder vorwiegend wissenschaftlichen Zwecken,
+d.
+Tests am Menschen zur Prüfung der Verträglichkeit einer Substanz,
+e.
+weiter gehende Tests zur Prüfung insbesondere der Wirksamkeit, der Nebenwirkungen und der optimalen Dosierung von Substanzen.
+2
+Forschungsuntersuchungen am Menschen bedürfen einer Bewilligung durch die kantonale Ethik-Kommission für klinische Versuche.
 1
+
+3
+
+Das Heranziehen von Patientinnen und Patienten zu Forschungszwecken ist auf das
+wissenschaftlich notwendige Mass zu beschränken.
 
 16
 
 Nr. 820b
 
-d. Tests am Menschen zur Prüfung der Verträglichkeit einer Substanz,
-e. weiter gehende Tests zur Prüfung insbesondere der Wirksamkeit, der Nebenwirkungen und der optimalen Dosierung von Substanzen.
-2
-Forschungsuntersuchungen am Menschen bedürfen einer Bewilligung durch die kantonale Ethik-Kommission für klinische Versuche.
-3
-
-Das Heranziehen von Patientinnen und Patienten zu Forschungszwecken ist auf das
-wissenschaftlich notwendige Mass zu beschränken.
 4
+
 Patientinnen und Patienten, die sich für Forschungszwecke zur Verfügung stellen, darf
 kein Entgelt ausgerichtet werden. Erlaubt sind Entschädigungen für entstandene Kosten
 und Erwerbsausfall.
 5
+
 Über das Heranziehen von Patientinnen und Patienten in einem Forschungsprojekt ist
 ein schriftliches Protokoll zu führen.
 6
@@ -877,11 +934,11 @@ Die Aufklärung erfolgt mündlich und schriftlich.
 § 50
 
 Einwilligung der Patientinnen und Patienten
-Urteilsfähige Patientinnen und Patienten dürfen nur mit ihrer schriftlichen Einwilligung
-zu Forschungsprojekten beigezogen werden.
+Urteilsfähige Patientinnen und Patienten dürfen nur mit ihrer schriftlichen Einwilligung zu Forschungsprojekten beigezogen werden.
 1
 
 2
+
 Bei nicht urteilsfähigen Patientinnen und Patienten ist die schriftliche Einwilligung der
 gesetzlichen Vertretung erforderlich.
 3
@@ -891,37 +948,41 @@ Die Einwilligung kann jederzeit ohne Begründung und ohne Nachteile für die Pat
 § 51
 
 Vorbehalt
-Vorbehalten bleiben besondere Bestimmungen gemäss dem Bundesgesetz über Arzneimittel und Medizinprodukte 9 (Heilmittelgesetz) und dem Bundesgesetz über die Forschung an embryonalen Stammzellen10 (Stammzellenforschungsgesetz).
+Vorbehalten bleiben besondere Bestimmungen gemäss dem Bundesgesetz über Arzneimittel und Medizinprodukte8 (Heilmittelgesetz) und dem Bundesgesetz über die Forschung an embryonalen Stammzellen9 (Stammzellenforschungsgesetz).
+1
+
+8
 9
 
 SR 812.21
 SR 810.31
 
-10
-
 Nr. 820b
 
 17
 
-X. Sterben und Sterbebegleitung
+10 Sterben und Sterbebegleitung
 § 52
+
 Grundsätze
 Unheilbar kranke und sterbende Patientinnen und Patienten haben Anspruch auf eine
 angepasste Betreuung sowie auf Linderung ihrer Leiden und Schmerzen nach den
 Grundsätzen der Palliativmedizin und -pflege. Dabei sind die Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften zu beachten.
+1
+
 § 53
 
 Todesfeststellung
 Für die Todesfeststellung sind die entsprechenden Richtlinien der Schweizerischen
 Akademie der Medizinischen Wissenschaften zu beachten.
+1
 
-XI. Obduktion und Organentnahme
+11 Obduktion und Organentnahme
 § 54
 
 Einwilligung zur Obduktion
 Eine Obduktion darf ausgeführt werden, wenn die verstorbene Person vor ihrem Tod in
 urteilsfähigem Zustand darin eingewilligt hat.
-
 1
 
 2
@@ -931,24 +992,26 @@ ihnen eine einwilligende oder ablehnende Erklärung der verstorbenen Person beka
 ist.
 3
 
-Ist keine Erklärung bekannt, kann die Obduktion vorgenommen werden, wenn die
-nahen Angehörigen in die Obduktion einwilligen.
+Ist keine Erklärung bekannt, kann die Obduktion vorgenommen werden, wenn die nahen Angehörigen in die Obduktion einwilligen.
 4
 
 Vorbehalten bleiben besondere Anordnungen des Gesundheits- und Sozialdepartementes oder der Strafuntersuchungsbehörden.
 
 § 55
+1
 
 Einsicht in den Obduktionsbefund
-
 Das Einsichtsrecht in den Obduktionsbefund richtet sich nach § 39 dieses Reglements.
 
 § 56
-Organentnahme
-Für die Entnahme von Organen sind das eidgenössische Transplantationsgesetz11 und
-die sich darauf stützenden Erlasse massgebend.
 
-11
+Organentnahme
+
+Für die Entnahme von Organen sind das eidgenössische Transplantationsgesetz 10 und
+die sich darauf stützenden Erlasse massgebend.
+1
+
+10
 
 SR 810.21
 
@@ -956,7 +1019,7 @@ SR 810.21
 
 Nr. 820b
 
-XII. Beschwerdeverfahren
+12 Beschwerdeverfahren
 § 57
 
 Beschwerdeverfahren
@@ -973,18 +1036,215 @@ Entscheid der Direktion mit Verwaltungsbeschwerde beim Spitalrat angefochten wer
 Entscheide des Spitalrates über Verwaltungsbeschwerden können mit Verwaltungsgerichtsbeschwerde angefochten werden.
 4
 
-Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege 12.
+Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege 11.
 
-XIII. Schlussbestimmungen
+13 Schlussbestimmungen
 § 58
+1
+
+11
+
 Inkrafttreten
 Das Reglement tritt am 1. Januar 2008 in Kraft. Es ist zu veröffentlichen.
 
-Luzern, 20. November 2007
-Im Namen des Spitalrates des Luzerner Kantonsspitals
-Der Präsident: Hans Amrein
-Der Sekretär: Jürg Aebi
-
-12
-
 SRL Nr. 40
+
+Nr. 820b
+
+19
+
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+§ 3 Abs. 2
+§ 3 Abs. 4
+§ 9 Abs. 1, b., a.
+§ 12 Abs. 1, b.
+§ 17
+§ 25 Abs. 3
+§ 27a
+§ 30 Abs. 3
+§ 31 Abs. 1
+§ 32
+§ 32 Abs. 1
+§ 35 Abs. 1
+§ 35 Abs. 2
+§ 35 Abs. 4
+§ 36
+§ 39 Abs. 2
+
+Beschlussdatum
+20.11.2007
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+27.01.2011
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+
+Inkrafttreten
+01.01.2008
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.03.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Fundstelle G
+G 2007 594
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2011 54
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+
+20
+
+Nr. 820b
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+20.11.2007
+27.01.2011
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+20.09.2012
+
+Inkrafttreten
+01.01.2008
+01.03.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+Erlass
+§ 27a
+§ 3 Abs. 2
+§ 3 Abs. 4
+§ 9 Abs. 1, b., a.
+§ 12 Abs. 1, b.
+§ 17
+§ 25 Abs. 3
+§ 30 Abs. 3
+§ 31 Abs. 1
+§ 32
+§ 32 Abs. 1
+§ 35 Abs. 1
+§ 35 Abs. 2
+§ 35 Abs. 4
+§ 36
+§ 39 Abs. 2
+
+Änderung
+Erstfassung
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Fundstelle G
+G 2007 594
+G 2011 54
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
+G 2012 267
