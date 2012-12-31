@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Reglement vom 20. November 2006 für das Bundesgericht (BGerR)"
 short: "BGerR"
 lang: "de"
-version: "2012-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20120703/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20120703-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Bundesgericht
 173.110.131
 
 (BGerR)
-vom 20. November 2006 (Stand am 3. Juli 2012)
+vom 20. November 2006 (Stand am 1. Januar 2013)
 
 Das Bundesgericht,
 gestützt auf die Artikel 13 und 15 Absatz 1 Buchstabe a des Bundesgerichtsgesetzes
@@ -54,16 +54,6 @@ Vizepräsident oder Vizepräsidentin
 Der Vizepräsident oder die Vizepräsidentin vertritt und unterstützt den Präsidenten
 oder die Präsidentin.
 
-AS 2006 5635
-1
-SR 173.110
-
-1
-
-173.110.131
-
-Eidgenössische richterliche Behörden
-
 2. Abschnitt: Gesamtgericht
 Art. 3
 
@@ -74,6 +64,16 @@ Aufgaben
 2 Es schlägt der Bundesversammlung als Präsidenten oder Präsidentin einen ordent-
 
 lichen Richter beziehungsweise eine ordentliche Richterin aus einer Abteilung am
+AS 2006 5635
+1
+SR 173.110
+
+1
+
+173.110.131
+
+Eidgenössische richterliche Behörden
+
 Sitz des Bundesgerichts in Lausanne und als Vizepräsidenten oder Vizepräsidentin in
 der Regel einen ordentlichen Richter beziehungsweise eine ordentliche Richterin aus
 einer Abteilung am Standort Luzern vor.
@@ -118,16 +118,6 @@ gleicher Weise wählt es alsdann das dritte Mitglied der Verwaltungskommission.
 
 Wahlzettel nicht gezählt. Im Übrigen gilt Artikel 131 des Parlamentsgesetzes vom
 13. Dezember 20022 sinngemäss.
-2
-
-2
-
-SR 171.10
-
-Reglement für das Bundesgericht
-
-173.110.131
-
 4 Bei mehr als zwei Kandidaten scheidet nach jedem Wahlgang der Kandidat oder die
 
 Kandidatin mit der geringsten Stimmenzahl aus.
@@ -137,6 +127,14 @@ Einberufung
 (Art. 15 BGG)
 
 1 Die Einberufung des Gesamtgerichts können verlangen:
+
+2
+
+2
+
+SR 171.10
+
+Reglement für das Bundesgericht
 
 a.
 
@@ -149,6 +147,8 @@ eine Abteilung;
 c.
 
 mindestens fünf Mitglieder des Gesamtgerichts.
+
+173.110.131
 
 2 Das Gesamtgericht wird vom Präsidenten oder von der Präsidentin des Bundes-
 
@@ -192,13 +192,7 @@ Reglements).
 3 Die ordentlichen Richter und Richterinnen melden als koordinationsbedürftig er-
 
 kannte Rechtsfragen der Präsidentenkonferenz.
-
-3
-
-173.110.131
 Art. 10
-
-Eidgenössische richterliche Behörden
 
 Zusammenarbeit mit anderen Organen
 (Art. 16 Abs. 2 und 17 Abs. 4 BGG)
@@ -207,6 +201,12 @@ Zusammenarbeit mit anderen Organen
 
 Präsidentenkonferenz unterbreitet der Verwaltungskommission und dem
 Generalsekretariat die gemeinsamen Bedürfnisse der Abteilungen.
+
+3
+
+173.110.131
+
+Eidgenössische richterliche Behörden
 
 2 Der Präsident oder die Präsidentin des Bundesgerichts wirkt an den Sitzungen und
 Beschlüssen der Präsidentenkonferenz mit beratender Stimme mit.3
@@ -255,6 +255,13 @@ ausserhalb der ordentlichen zweijährigen Organisationsperiode;
 
 c.5 die Umteilung von Sachgebieten oder von Gruppen von Geschäften zur
 Ausgleichung der Geschäftslast zwischen den Abteilungen.
+2 Bevor die Verwaltungskommission Entscheide gemäss Absatz 1 trifft, hört sie die
+
+Präsidentenkonferenz an. Vor einem Entscheid gemäss Absatz 1 Buchstabe a und b
+hört sie zusätzlich die betroffene Person an.
+3 Die Verwaltungskommission bereitet den Geschäftsbericht zuhanden des Gesamt-
+
+gerichts vor.
 
 3
 4
@@ -272,14 +279,6 @@ Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 
 Reglement für das Bundesgericht
 
 173.110.131
-
-2 Bevor die Verwaltungskommission Entscheide gemäss Absatz 1 trifft, hört sie die
-
-Präsidentenkonferenz an. Vor einem Entscheid gemäss Absatz 1 Buchstabe a und b
-hört sie zusätzlich die betroffene Person an.
-3 Die Verwaltungskommission bereitet den Geschäftsbericht zuhanden des Gesamt-
-
-gerichts vor.
 
 5. Abschnitt: Stab der Leitungsorgane
 Art. 13
@@ -325,12 +324,6 @@ Protokolle
 Die Protokolle der Sitzungen des Gesamtgerichts, der Verwaltungskommission und
 der Präsidentenkonferenz stehen den ordentlichen Richtern und Richterinnen jederzeit zur Einsicht offen.
 
-5
-
-173.110.131
-
-Eidgenössische richterliche Behörden
-
 2. Kapitel: Nebenamtliche Richter und Richterinnen
 Art. 16
 
@@ -341,6 +334,12 @@ Zuteilung und Einsatz
 
 richtet sich nach ihren besonderen Kenntnissen, ihrer Amtssprache sowie nach der
 Arbeitsbelastung und den Bedürfnissen der Abteilungen.
+5
+
+173.110.131
+
+Eidgenössische richterliche Behörden
+
 2 Bei der Zuteilung sind die Vertretung der Geschlechter und die Verfügbarkeit der
 
 nebenamtlichen Richter und Richterinnen angemessen zu berücksichtigen.
@@ -383,19 +382,8 @@ Bewilligungspflicht
 
 a.
 
-6
-
-6
-
 Mitwirkung in Schiedsgerichten, Rechtsprechungsorganen und Expertenkommissionen sowie Mandate für Mediationen und Gutachten, soweit ein
 öffentliches Interesse besteht;
-Botschaft des BR vom 8. Dez. 2006 zur V der BVers betreffend die Taggelder der nebenamtlichen Bundesrichter und Bundesrichterinnen sowie die Vergütung für amtliche
-Reisen der ordentlichen und nebenamtlichen Bundesrichter und Bundesrichterinnen
-(BBl 2007 187)
-
-Reglement für das Bundesgericht
-
-173.110.131
 
 b.
 
@@ -410,7 +398,20 @@ wirtschaftlichen Organisationen.
 2 Keine Bewilligung benötigt, wer Bücher oder Aufsätze verfassen, Vorträge halten
 
 oder an Kongressen und Fachtagungen teilnehmen will.
+
+6
+
+6
+
+Botschaft des BR vom 8. Dez. 2006 zur V der BVers betreffend die Taggelder der nebenamtlichen Bundesrichter und Bundesrichterinnen sowie die Vergütung für amtliche
+Reisen der ordentlichen und nebenamtlichen Bundesrichter und Bundesrichterinnen
+(BBl 2007 187)
+
+Reglement für das Bundesgericht
+
 Art. 20
+
+173.110.131
 
 Bewilligungsverfahren
 (Art. 17 Abs. 4 Bst. h BGG)
@@ -661,8 +662,7 @@ Freiheitsentzug (Art. 29–31 BV).
 
 3 Die Erste öffentlich-rechtliche Abteilung behandelt Beschwerden in Strafsachen
 
-gegen strafprozessuale Zwischenentscheide sowie gegen Nichteröffnungen und
-Einstellungen.13
+gegen strafprozessuale Zwischenentscheide.13
 4 Sie
 
 behandelt auf Klage Kompetenzkonflikte zwischen Bundesbehörden und
@@ -693,42 +693,65 @@ b.
 
 Steuern und Abgaben;
 
-Aufgehoben durch Ziff. I der V des BGer vom 24. Nov. 2008, mit Wirkung seit 1. Jan. 2009
-(AS 2008 6415).
-SR 101
-Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6387).
-
-Reglement für das Bundesgericht
-
 c.
-
-173.110.131
 
 öffentliches Wirtschaftsrecht und sonstiges Verwaltungsrecht, soweit es nicht
 einer anderen Abteilung zugewiesen ist, namentlich:
-1. Staatshaftung (ohne medizinische Tätigkeit und ohne Ansprüche nach
+
+Aufgehoben durch Ziff. I der V des BGer vom 24. Nov. 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 6415).
+SR 101
+Fassung gemäss Ziff. I der V des BGer vom 8. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6977).
+
+Reglement für das Bundesgericht
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+
+173.110.131
+
+Staatshaftung (ohne medizinische Tätigkeit und ohne Ansprüche nach
 strafprozessualen Normen über Entschädigungen),
-2. Bildungsrecht,
-3. Erwerb von Grundstücken durch Personen im Ausland,
-4. Filmwesen,
-5. Tierschutz,
-6. Subventionen,
-7. Konzessionen und Monopole,
-8. öffentliches Beschaffungswesen,
-9. Energie (Lieferung von Wasser und Elektrizität),
-10. Verkehrsbetriebsbewilligungen,
-11. Transport: Strassen, Eisenbahn, Luftverkehr, Schifffahrt (alle ausgenommen Planung, Enteignung oder Bau von Anlagen)
-12. Post,
-13. Radio und Fernsehen,
-14. Gesundheit und Lebensmittelpolizei,
-15. öffentliches Arbeitsrecht,
-16. Landwirtschaft,
-17. Jagd und Fischerei,
-18. Lotterie und Glücksspiele,
-19. Aufsicht über Banken, Versicherungen, Börsen, Kartelle und Preisüberwachung,
-20. Aussenhandel,
-21. freie Berufe.
+Bildungsrecht,
+Erwerb von Grundstücken durch Personen im Ausland,
+Filmwesen,
+Tierschutz,
+Subventionen,
+Konzessionen und Monopole,
+öffentliches Beschaffungswesen,
+Energie (Lieferung von Wasser und Elektrizität),
+Verkehrsbetriebsbewilligungen,
+Transport: Strassen, Eisenbahn, Luftverkehr, Schifffahrt (alle ausgenommen Planung, Enteignung oder Bau von Anlagen)
+Post,
+Radio und Fernsehen,
+Gesundheit und Lebensmittelpolizei,
+öffentliches Arbeitsrecht,
+Landwirtschaft,
+Jagd und Fischerei,
+Lotterie und Glücksspiele,
+Aufsicht über Banken, Versicherungen, Börsen, Kartelle und Preisüberwachung,
+Aussenhandel,
+freie Berufe.
 
 2 Sofern
 
@@ -849,7 +872,7 @@ a.
 Zivilgesetzbuch:
 1. Personenrecht,
 2. Familienrecht,
-
+3. Erbrecht,
 SR 170.32
 Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 6387).
@@ -859,13 +882,11 @@ Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2
 
 Reglement für das Bundesgericht
 
-3.
 4.
 b.
 
 173.110.131
 
-Erbrecht,
 Sachenrecht;
 
 bäuerliches Bodenrecht;
@@ -904,7 +925,7 @@ b.
 
 Strafprozessrecht (ohne die Beschwerden gegen strafprozessuale Zwischenentscheide);
 
-c.22 Endentscheide mit Ausnahme der Nichteröffnungen und Einstellungen.
+c.22 strafprozessuale Beschwerden gegen Endentscheide (einschliesslich Nichtanhandnahmeverfügungen und Verfahrenseinstellungen).
 Art. 34
 
 Erste sozialrechtliche Abteilung
@@ -916,7 +937,10 @@ a.
 
 Invalidenversicherung;
 
-b.23 Unfallversicherung;
+b.23
+
+Unfallversicherung;
+
 c.24 Arbeitslosenversicherung;
 19
 20
@@ -930,8 +954,8 @@ Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2
 (AS 2010 6387).
 Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 6387).
-Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6387).
+Fassung gemäss Ziff. I der V des BGer vom 8. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6977).
 Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6415).
 Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009

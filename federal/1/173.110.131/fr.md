@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Règlement du 20 novembre 2006 du Tribunal fédéral (RTF)"
 short: "RTF"
 lang: "fr"
-version: "2012-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20120703/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20120703-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ du Tribunal fédéral
 173.110.131
 
 (RTF)
-du 20 novembre 2006 (Etat le 3 juillet 2012)
+du 20 novembre 2006 (Etat le 1er janvier 2013)
 
 Le Tribunal fédéral,
 vu les art. 13 et 15, al. 1, let. a de la loi du 17 juin 2005 sur le Tribunal fédéral
@@ -205,7 +205,7 @@ Conférence des présidents avec voix consultative.4
 
 4
 
-Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6415).
 
 3
@@ -248,7 +248,7 @@ Tâches
 1 La Commission administrative remplit les tâches énumérées aux art. 15, al. 1, let. d
 
 et f, et 17, al. 4, LTF. Elle est compétente pour prendre des mesures temporaires
-destinées à décharger les cours, en particulier pour: 5
+destinées à décharger les cours, en particulier pour:5
 a.
 
 désigner un juge appelé à siéger dans une autre cour pour un engagement
@@ -288,9 +288,9 @@ des présidents ainsi que de la Commission administrative.
 
 4
 
-Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6415).
-Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6415).
 
 Règlement du Tribunal fédéral
@@ -481,7 +481,7 @@ au besoin à la Commission administrative. Celle-ci prend les dispositions appro
 
 9
 
-Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6415).
 
 7
@@ -531,11 +531,11 @@ deux cours de droit social.
 2 Les deux cours de droit public, les deux cours de droit civil et la cour de droit
 
 pénal siègent à Lausanne. Les deux cours de droit social siègent à Lucerne.
-3 Les cours comportent cinq à six juges ordinaires. 10
+3 Les cours comportent cinq à six juges ordinaires.10
 4 Deux juges de langue française sont attribués aux cours comportant six juges. Un
 
-ou deux juges de langue française sont attribués aux cours comportant cinq juges. 11
-5 Aucune cour ne peut compter plus d’un juge de langue italienne. 12
+ou deux juges de langue française sont attribués aux cours comportant cinq juges.11
+5 Aucune cour ne peut compter plus d’un juge de langue italienne.12
 
 Art. 27
 
@@ -559,11 +559,11 @@ Commission administrative qui invite les cours concernées à se déterminer.
 
 8
 
-Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6415).
-Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6415).
-Introduit par le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009
+Introduit par le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6415).
 
 Règlement du Tribunal fédéral
@@ -618,10 +618,7 @@ f.
 
 droit de cité;
 
-g.
-
-... 13.
-
+g.13 …
 2 Pour autant que le litige ne puisse pas être rattaché à un autre domaine du droit, la
 
 première Cour de droit public traite les recours en matière de droit public et les
@@ -650,7 +647,7 @@ d’opinion et d’information, liberté des médias (art. 13, 14, 16 et 17 Cst.
 e.
 
 liberté de l’art, liberté de réunion, liberté d’association (art. 21 à 23 Cst.);
-Abrogée par le ch. I de l'O du TF du 24 nov. 2008, avec effet au 1er janv. 2009
+Abrogée par le ch. I de l’O du TF du 24 nov. 2008, avec effet au 1er janv. 2009
 (RO 2008 6415).
 RS 101
 
@@ -671,7 +668,7 @@ procédure judiciaire, privation de liberté (art. 29 à 31 Cst.).
 
 3 La première Cour de droit public traite les recours en matière pénale contre les
 
-décisions incidentes et contre les ordonnances de non-entrée en matière ou de classement relevant de la procédure pénale. 15
+décisions incidentes relevant de la procédure pénale.15
 4 Elle traite, par voie d’action, les conflits de compétence entre autorités fédérales et
 autorités cantonales (art. 120, al. 1, let. a, LTF) ainsi que les contestations de droit
 public entre Confédération et cantons ou entre cantons (art. 120, al. 1, let. b, LTF).
@@ -719,14 +716,14 @@ la planification, l’expropriation ou la construction d’installations),
 15. droit public du travail,
 16. agriculture,
 17. chasse et pêche,
-Nouvelle teneur selon le ch. I de l'O du TF du 9 déc. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6387).
+18. loteries et jeux de hasard,
+Nouvelle teneur selon le ch. I de l’O du TF du 8 oct. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6977).
 
 Règlement du Tribunal fédéral
 
 173.110.131
 
-18. loteries et jeux de hasard,
 19. surveillance des banques, des assurances, des bourses, des cartels et des
 prix,
 20. commerce extérieur,
@@ -803,33 +800,33 @@ f.
 
 propriété intellectuelle;
 
-g. 18 arbitrage international;
+g.18 arbitrage international;
+h.
 
 16
 17
 18
 
+tenue des registres et décisions sur la reconnaissance et l’exécution de décisions ainsi que sur l’entraide en matière civile selon l’art. 72, al. 2, let. b,
+ch.1 et 2, LTF dans les domaines prévus aux let. a à g ci-dessus.
+
 RS 101
 RS 170.32
-Nouvelle teneur selon le ch. I de l'O du TF du 9 déc. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du TF du 9 déc. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 6387).
 
 11
 
 173.110.131
-h.
 
 Autorités judiciaires fédérales
-
-tenue des registres et décisions sur la reconnaissance et l’exécution de décisions ainsi que sur l’entraide en matière civile selon l’art. 72, al. 2, let. b,
-ch.1 et 2, LTF dans les domaines prévus aux let. a à g ci-dessus.
 
 2 La première Cour de droit civil traite, par voie d’action, les contestations de droit
 
 civil entre Confédération et cantons ou entre cantons (art. 120, al. 1, let. b, LTF)
 ainsi que dans ses domaines de compétence les recours en matière de droit public
 contre des actes normatifs cantonaux (art. 82, let. b, LTF) et les recours contre les
-sentences arbitrales selon l’art. 389 du code de procédure civile (CPC)19. 20
+sentences arbitrales selon l’art. 389 du code de procédure civile (CPC)19.20
 Art. 32
 
 Deuxième Cour de droit civil
@@ -871,8 +868,8 @@ Cour de droit pénal
 (art. 22 LTF)
 
 La Cour de droit pénal traite les recours en matière pénale ainsi que les recours en
-matière de droit public et les recours constitutionnels subsidiaires en matière pénaledans les domaines suivants: 23
-a.
+matière de droit public et les recours constitutionnels subsidiaires en matière pénaledans les domaines suivants:23
+
 19
 20
 21
@@ -881,27 +878,29 @@ a.
 
 12
 
-droit pénal matériel (y compris l’exécution des peines et des mesures);
-RS 272
-Nouvelle teneur selon le ch. I de l'O du TF du 9 déc. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6387).
-RS 272
-Nouvelle teneur selon le ch. I de l'O du TF du 9 déc. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6387).
-Nouvelle teneur selon le ch. I de l'O du TF du 9 déc. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6387).
+a.
 
-Règlement du Tribunal fédéral
+droit pénal matériel (y compris l’exécution des peines et des mesures);
 
 b.
-
-173.110.131
 
 procédure pénale (sauf les recours contre les décisions incidentes relevant de
 la procédure pénale);
 
-c. 24 les décisions finales à l’exception des ordonnances de non-entrée en matière
-ou de classement de la procédure.
+RS 272
+Nouvelle teneur selon le ch. I de l’O du TF du 9 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6387).
+RS 272
+Nouvelle teneur selon le ch. I de l’O du TF du 9 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6387).
+Nouvelle teneur selon le ch. I de l’O du TF du 9 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6387).
+
+Règlement du Tribunal fédéral
+
+173.110.131
+
+c.24 les décisions finales en matière pénale (y compris les ordonnances de nonentrée en matière ou de classement de la procédure).
 Art. 34
 
 Première Cour de droit social
@@ -954,33 +953,33 @@ d.
 
 assurance-maladie;
 
-Nouvelle teneur selon le ch. I de l'O du TF du 9 déc. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6387).
-Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
+e.
+
+prévoyance professionnelle (art. 73 et 74 de la LF du 25 juin 1982 sur la
+prévoyance professionnelle, vieillesse, survivants et invalidité33);
+Nouvelle teneur selon le ch. I de l’O du TF du 8 oct. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6977).
+Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6415).
-Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6415).
-Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6415).
-Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6415).
-Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6415).
 RS 101
-Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6415).
-Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6415).
 
 13
 
 173.110.131
-e.
 
 Autorités judiciaires fédérales
-
-prévoyance professionnelle (art. 73 et 74 de la LF du 25 juin 1982 sur la
-prévoyance professionnelle, vieillesse, survivants et invalidité33);
 
 f.34 prestations complémentaires.
 
@@ -1003,7 +1002,7 @@ concernées se mettent d’accord.
 3 En cas de divergences de vues entre les cours, le président du Tribunal fédéral
 
 tranche.
-4 ... 35.
+4 ...35.
 
 Art. 37
 
@@ -1035,6 +1034,9 @@ Position et tâches
 (art. 24 LTF)
 
 1 Chaque juge ordinaire a droit à ce qu’un greffier lui soit attribué à titre personnel.
+2 Les greffiers prêtent serment devant la cour de remplir fidèlement leurs devoirs. Le
+
+serment peut être remplacé par une promesse solennelle.
 33
 34
 35
@@ -1042,18 +1044,15 @@ Position et tâches
 14
 
 RS 831.40
-Introduite par le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
+Introduite par le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6415).
-Abrogé par le ch. I de l'O du TF du 24 nov. 2008, avec effet au 1er janv. 2009
+Abrogé par le ch. I de l’O du TF du 24 nov. 2008, avec effet au 1er janv. 2009
 (RO 2008 6415).
 
 Règlement du Tribunal fédéral
 
 173.110.131
 
-2 Les greffiers prêtent serment devant la cour de remplir fidèlement leurs devoirs. Le
-
-serment peut être remplacé par une promesse solennelle.
 3 Ils accomplissent les tâches suivantes:
 
 a.
@@ -1131,17 +1130,15 @@ Composition des cours appelées à statuer
 2 Il tient compte, en plus des dispositions légales impératives, notamment des critè-
 
 res et circonstances suivants:
+a.
 
+équilibre de la charge de travail des juges; à cet égard, le surcroît de travail
+résultant d’autres fonctions est pris en considération (par exemple la présidence du Tribunal fédéral);
 15
 
 173.110.131
 
 Autorités judiciaires fédérales
-
-a.
-
-équilibre de la charge de travail des juges; à cet égard, le surcroît de travail
-résultant d’autres fonctions est pris en considération (par exemple la présidence du Tribunal fédéral);
 
 b.
 
@@ -1200,27 +1197,27 @@ Préparation des séances
 (art. 58 LTF)
 
 1 Les présidents des cours convoquent les séances en fixant l’ordre du jour.
+2 En règle générale, l’ordre du jour est envoyé au moins six jours ouvrables avant la
+
+séance.
 
 36
 37
 
 16
 
-Abrogé par le ch. I de l'O du TF du 24 nov. 2008, avec effet au 1er janv. 2009
+Abrogé par le ch. I de l’O du TF du 24 nov. 2008, avec effet au 1er janv. 2009
 (RO 2008 6415).
-Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6415).
 
 Règlement du Tribunal fédéral
 
 173.110.131
 
-2 En règle générale, l’ordre du jour est envoyé au moins six jours ouvrables avant la
-
-séance.
 3 Les dossiers doivent être mis à disposition des juges au plus tard au moment de
-
 l’envoi de l’ordre du jour.
+
 Art. 44
 
 Placement et délibération
