@@ -4,19 +4,18 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Ordonnance du 7 août 1990 instituant des mesures économiques envers la République d'Irak"
 lang: "fr"
-version: "2012-05-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20120514/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20120514-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
 instituant des mesures économiques envers
 la République d’Irak1
-du 7 août 1990 (Etat le 14
 
 946.206
 
-mai 2012)
+du 7 août 1990 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -102,22 +101,22 @@ agissant au nom ou selon les instructions de personnes visées par la let. b.11
 
 2 Les personnes physiques, entreprises et corporations visées par l’al. 1 sont men-
 
-tionnées à l’annexe. Le Département fédéral de l’économie établit l’annexe d’après
-les données de l’Organisation des Nations Unies.12
+tionnées à l’annexe. Le Département fédéral de l’économie, de la formation et de la
+recherche12 établit l’annexe d’après les données de l’Organisation des Nations
+Unies.13
 3 Le Secrétariat d’Etat à l’économie (SECO) peut, après avoir consulté les offices
 
 compétents du Département fédéral des affaires étrangères et du Département fédéral des finances, autoriser des versements prélevés sur des comptes bloqués, des
 transferts de biens en capital gelés et le déblocage de ressources économiques gelées
-afin de protéger des intérêts suisses ou de prévenir des cas de rigueur.13
-Art. 2a14
+afin de protéger des intérêts suisses ou de prévenir des cas de rigueur.14
+Art. 2a15
 
-Déclarations obligatoires15
+Déclarations obligatoires16
 
 1 Les personnes ou les institutions qui détiennent ou gèrent des avoirs dont il faut
 
 admettre qu’ils tombent sous le coup du gel des avoirs défini à l’art. 2, al. 1, doivent
-les déclarer sans délai au SECO.16
-1bis Les personnes ou les institutions qui ont connaissance de ressources économiques dont il faut admettre qu’elles tombent sous le coup du gel des ressources économiques défini à l’art. 2, al. 1, doivent les déclarer sans délai au SECO.17
+les déclarer sans délai au SECO.17
 
 9
 10
@@ -127,6 +126,7 @@ les déclarer sans délai au SECO.16
 14
 15
 16
+17
 
 2
 
@@ -136,6 +136,8 @@ Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 
 (RO 2004 2581).
 Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004
 (RO 2004 2581).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Nouvelle teneur selon le ch. I de l’O du 12 mai 2004, en vigueur depuis le 13 mai 2004
 (RO 2004 2455).
 Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004
@@ -151,12 +153,13 @@ Mesures économiques l’Irak
 
 946.206
 
+1bis Les personnes ou les institutions qui ont connaissance de ressources économiques dont il faut admettre qu’elles tombent sous le coup du gel des ressources économiques défini à l’art. 2, al. 1, doivent les déclarer sans délai au SECO.18
 2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des
-avoirs et des ressources économiques gelés.18
+avoirs et des ressources économiques gelés.19
 3 Les personnes ou les institutions en possession de biens culturels au sens de
-l’art. 1a doivent les déclarer sans délai à l’Office fédéral de la culture.19
+l’art. 1a doivent les déclarer sans délai à l’Office fédéral de la culture.20
 
-Art. 2b20
+Art. 2b21
 
 Définitions
 
@@ -175,16 +178,16 @@ b.
 
 gel des avoirs: le fait d’empêcher toute action permettant la gestion ou l’utilisation des avoirs, à l’exception des actions administratives normales effectuées par des instituts financiers;
 
-c.21 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
-d.22 gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière
+c.22 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
+d.23 gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière
 que ce soit, y compris par leur vente, leur location ou leur hypothèque.
 
-17
 18
 19
 20
 21
 22
+23
 
 Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004
 (RO 2004 2581).
@@ -202,7 +205,7 @@ Introduite par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 200
 3
 
 946.206
-Art. 2c23
+Art. 2c24
 
 Commerce extérieur
 
@@ -211,7 +214,7 @@ Mise en œuvre du gel des ressources économiques
 Sur instruction du SECO, les autorités compétentes prennent les mesures nécessaires
 pour le gel des ressources économiques, p. ex. la mention d’un blocage du registre
 foncier ou la saisie ou la mise sous scellé des biens de luxe.
-Art. 324
+Art. 325
 
 Prétentions en garantie
 
@@ -221,8 +224,8 @@ l’exécution a été rendue directement ou indirectement impossible en raison 
 a. le gouvernement irakien;
 b. les personnes physiques ou morales en Irak;
 c. les personnes physiques ou morales agissant directement ou indirectement selon les instructions ou au profit de personnes visées par les let. a et b.
-Art. 425
-Art. 4a26
+Art. 426
+Art. 4a27
 
 Immunité
 
@@ -240,19 +243,19 @@ c.
 
 Le produit de la vente de pétrole et de produits pétroliers au sens de la let. a.
 
-Art. 4b27
-Art. 4c28
+Art. 4b28
+Art. 4c29
 
 Contrôles
 
 1 Le SECO procède aux contrôles.
 2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
-23
 24
 25
 26
 27
 28
+29
 
 4
 
@@ -274,16 +277,16 @@ Mesures économiques l’Irak
 
 3 Le contrôle des mesures en matière de biens culturels incombe à l’Office fédéral de
 
-la culture.29
-Art. 530
+la culture.30
+Art. 531
 
 Dispositions pénales
 
 1 Quiconque aura violé les dispositions des art. 1, 1a, 2 ou 3 sera puni conformément
 
-à l’art. 9 de la loi sur les embargos.31
+à l’art. 9 de la loi sur les embargos.32
 1bis Quiconque aura violé les dispositions de l’art. 2a sera puni conformément à
-l’art. 10 de la loi sur les embargos.32
+l’art. 10 de la loi sur les embargos.33
 2 Le SECO est chargé de la poursuite et du jugement des infractions
 
 au sens des
@@ -291,8 +294,8 @@ art. 9 et 10 de la loi sur les embargos; il peut ordonner des saisies ou des con
 
 3 Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
-Art. 5a33
-Art. 634
+Art. 5a34
+Art. 635
 Art. 7
 
 Dispositions transitoires et entrée en vigueur
@@ -302,12 +305,12 @@ Dispositions transitoires et entrée en vigueur
 trée en vigueur, n’étaient pas encore menées à terme par une exécution bilatérale.
 2 La présente ordonnance entre en vigueur le 7 août 1990, à 11 heures.
 
-29
 30
 31
 32
 33
 34
+35
 
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003
 (RO 2003 1887).
@@ -327,7 +330,7 @@ Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 25 juin 2003 (RO 200
 
 Commerce extérieur
 
-Annexe35
+Annexe36
 (art. 2, al. 2)
 
 Personnes physiques, entreprises et corporations visées
@@ -393,15 +396,15 @@ Special Security Organization, and Republican Guard
 
 (3)
 NAME:
-35
+36
 
 6
 
 Uday Saddam Hussein Al-Tikriti
 
 Introduite par le ch. II de l’O du 28 mai 2003 (RO 2003 1887). Nouvelle teneur selon le
-ch. I de l’O du DFE du 15 juin 2006 (RO 2006 2545). Mise à jour par le ch. I de l’O du
-DFE du 27 avril 2012 (RO 2012 2423).
+ch. I de l’O du DEFR du 15 juin 2006 (RO 2006 2545). Mise à jour par le ch. I de l’O du
+DEFR du 27 avril 2012 (RO 2012 2423).
 
 Mesures économiques l’Irak
 
