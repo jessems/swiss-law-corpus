@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "rm"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/50230/rm"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/50232/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ na vegn betg pli tratg en consideraziun per l'ulteriura repartiziun.
 1) PCG 2005/2006, 818
 2) DG 110.100
 
-1-8-2012
+1-1-2013
 
 1
 
@@ -105,7 +105,7 @@ las presidentas e dals presidents las decidan u sche almain 20 commembras u comm
 
 2
 
-1-8-2012
+1-1-2013
 
 Lescha davart il cussegl grond
 
@@ -158,7 +158,7 @@ prenda la presidenta u il president dal cussegl grond encunter posteriuramain il
 4) abolì tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 13; PCG
 
 2011/2012, 1121; mess en vigur per il 1. d'avust 2012
-1-8-2012
+1-1-2013
 
 3
 
@@ -213,7 +213,7 @@ Sche la presidenta u il president dal cussegl grond e sche la vicepresidenta u i
 cussegl grond u dal commember preschent ch'è stà sco ultim il president
 dal cussegl grond.
 
-1-8-2012
+1-1-2013
 
 Lescha davart il cussegl grond
 
@@ -273,7 +273,7 @@ ravugl dal cussegl. Elegibels en cumissiuns da surveglianza èn tut las
 commembras e tut ils commembers dal cussegl grond che n'èn betg
 parents u quinads cun ina commembra u cun in commember da la regenza
 en il senn da l'urden da recusaziun.
-1-8-2012
+1-1-2013
 
 5
 
@@ -339,7 +339,7 @@ La chanzlia chantunala è il post da stab general dal cussegl grond.
 
 6
 
-1-8-2012
+1-1-2013
 
 Lescha davart il cussegl grond
 
@@ -394,7 +394,7 @@ grond e la regenza.
 
 las finanzas dal chantun Grischun, DG 710.100; entrà en vigur il 1. da schaner
 2008
-1-8-2012
+1-1-2013
 
 7
 
@@ -458,7 +458,7 @@ CUL 2006, FUC 4571; entrà en vigur il 1. da schaner 2008
 
 8
 
-1-8-2012
+1-1-2013
 
 Lescha davart il cussegl grond
 
@@ -510,7 +510,7 @@ la gestiun e l'administraziun giudiziala, sche quai è d'impurtanza per da surve
 infurmaziuns
 ademplir sias incumbensas, ed ultra dals dretgs generals da survegnir infurmaziuns ch'èn previs per las cumissiuns spezialas – cunzunt:
 a) pretender rapports en scrit;
-1-8-2012
+1-1-2013
 
 9
 
@@ -573,7 +573,7 @@ po ella far in rapport spezial.
 
 10
 
-1-8-2012
+1-1-2013
 
 Lescha davart il cussegl grond
 
@@ -623,7 +623,7 @@ sch'ellas sezzas u els sezs, lur conjugal, lur partenaria registrada u lur parte
 communitad da vita, u ina da lur parentas u quinadas respectivamain in da
 lur parents u quinads fin al segund grad han in interess privat direct d'in
 conclus dal cussegl grond. Tar relaschs e tar conclus generalmain impegnativs n'exista nagina obligaziun da recusaziun.
-1-8-2012
+1-1-2013
 
 11
 
@@ -689,7 +689,7 @@ Cumissiuns, fracziuns u almain 20 commembras u commembers dal cussegl grond pon 
 
 12
 
-1-8-2012
+1-1-2013
 
 Lescha davart il cussegl grond
 
@@ -744,7 +744,7 @@ sin basa da las actas.
 tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3309; entrà en vigur il 1. da schaner 2007
 
-1-8-2012
+1-1-2013
 
 13
 
@@ -807,7 +807,7 @@ tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 
 14
 
-1-8-2012
+1-1-2013
 
 Lescha davart il cussegl grond
 
@@ -856,38 +856,40 @@ Il program da la regenza ed il plan da finanzas fixeschan ils puncts 2. program
 da la regenza
 centrals sco er il rom finanzial per la perioda da planisaziun.
 e plan da finanzas
-2
-Avant mintga perioda da planisaziun per il plan da finanzas propona la
-regenza al cussegl grond la classificaziun da las gruppas da products en il
-preventiv global.
-3
-Questa classificaziun resta impegnativa per la perioda da planisaziun.
-4
-Midadas pon vegnir concludidas mo da la maioritad da las commembras
-e dals commembers dal cussegl grond.
+2 2)
+Per mintga perioda da planisaziun concluda il cussegl grond la structura da las gruppas da products. Sin proposta da la regenza po el concluder
+midadas entaifer la perioda da planisaziun.
 
 1) versiun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995;
 
 PCG 2006/2007, 459; mess en vigur cun CR dals 16 d'avrigl 2007 per il 1. da
 matg 2007
-1-8-2012
+2) versiun tenor l'art. 50 da la lescha da finanzas dal chantun Grischun, DG
+710.100; entrà en vigur il 1. da schaner 2013
+1-1-2013
 
 15
 
 170.100
+
+Lescha davart il cussegl grond
+
+3
+4
 
 3. PIFI
 
 4. effect
 
 5. conclus ed
-incumbensas 3 )
+incumbensas 5 )
 
-Lescha davart il cussegl grond
+... 1)
+... 2)
 
-Art. 62a 1)
+Art. 62a 3)
 Sa basond sin il program da la regenza e sin il plan da finanzas vegn elavurà il plan d'incumbensas e da finanzas integrà (PIFI). En il senn d'ina vista cumplessiva collia el las incumbensas e las finanzas e vegn repassà annualmain sco planisaziun successiva.
-Art. 63 2)
+Art. 63 4)
 1
 Il cussegl grond definescha periodicamain l'effect per mintga gruppa da
 products ch'è fixada en il preventiv global.
@@ -904,8 +906,6 @@ per las coordinar areguard il cuntegn e po dar incumbensas a la regenza.
 2.
 Geners
 
-Posiziun
-
 RAPPORTS SPEZIALS
 
 Art. 65
@@ -916,35 +916,43 @@ b) rapports tar singuls secturs spezials.
 2
 La regenza suttametta tals rapports spezials al cussegl grond per prender
 enconuschientscha.
-3
-Rapports spezials ston vegnir approvads dal cussegl grond, sch'ina lescha u in'ordinaziun prevesa quai. Il cussegl grond als po er approvar parzialmain u refusar l'approvaziun.
-Art. 66
-En in'atgna decleraziun po il cussegl grond prender posiziun davart rapports da la regenza tenor l'artitgel 65 en ina valitaziun generala ed areguard singulas parts.
-1
 
-1) integraziun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006,
+1) abolì tenor l'art. 50 da la lescha da finanzas dal chantun Grischun, DG 710.100;
+
+entrà en vigur il 1. da schaner 2013
+2) abolì tenor l'art. 50 da la lescha da finanzas dal chantun Grischun, DG 710.100;
+
+entrà en vigur il 1. da schaner 2013
+3) integraziun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006,
 
 995; PCG 2006/2007, 459; mess en vigur cun CR dals 16 d'avrigl 2007 per il
 1. da matg 2007
-2) versiun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995;
+4) versiun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur 2006, 995;
 PCG 2006/2007, 459; mess en vigur cun CR dals 16 d'avrigl 2007 per il 1. da
 matg 2007
-3) nova numeraziun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur
+5) nova numeraziun tenor CCG dals 17 d'october 2006; M dals 12 da zercladur
 2006, 995; PCG 2006/2007, 459; mess en vigur cun CR dals 16 d'avrigl 2007
 per il 1. da matg 2007
 
 16
 
-1-8-2012
+1-1-2013
 
 Lescha davart il cussegl grond
 
 170.100
 
+Rapports spezials ston vegnir approvads dal cussegl grond, sch'ina lescha u in'ordinaziun prevesa quai. Il cussegl grond als po er approvar parzialmain u refusar l'approvaziun.
+
+3
+
+Art. 66
+En in'atgna decleraziun po il cussegl grond prender posiziun davart rap- Posiziun
+ports da la regenza tenor l'artitgel 65 en ina valitaziun generala ed areguard singulas parts.
+2
 Il cussegl grond prenda enconuschientscha da tals rapports, e quai cun
 consentir, cun refusar, en furma d'ina decleraziun u senza prender posiziun.
-
-2
+1
 
 3.
 
@@ -978,21 +986,17 @@ maximala tenor il dretg nov. La perioda d'uffizi scadida tenor il dretg ver- tra
 tent da las commembras e dals commembers da las cumissiuns permanen- da las cumissiuns
 permanentas
 tas vegn quintada cumplainamain per la nova perioda d'uffizi.
-Art. 71
-1
-Sco ultima sessiun da la perioda d'uffizi 2003 – 2006 cumenza la sessiun 2. sessiun da
-da zercladur 2006 il glindesdi suenter la segunda dumengia dal mais da zercladur 2006
-zercladur.
-2
-L'avertura da la sessiun da zercladur 2006 è chaussa da la presidenta elegida u dal president elegì dal cussegl grond.
 
 1) DG 170.140
 
-1-8-2012
+1-1-2013
 
 17
 
 170.100
+
+2. sessiun da
+zercladur 2006
 
 Aboliziun
 e midada dal
@@ -1000,14 +1004,22 @@ dretg vertent 1 )
 
 Lescha davart il cussegl grond
 
-Art. 72
+Art. 71
 1
+Sco ultima sessiun da la perioda d'uffizi 2003 – 2006 cumenza la sessiun
+da zercladur 2006 il glindesdi suenter la segunda dumengia dal mais da
+zercladur.
+2
+L'avertura da la sessiun da zercladur 2006 è chaussa da la presidenta elegida u dal president elegì dal cussegl grond.
+Art. 72
 Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart la
 represchentanza dals circuls en il cussegl grond dal chantun Grischun dals
 4 da zercladur 1972 2).
 2 3)
 La lescha davart ils dretgs politics en il chantun Grischun (LDPC; DG
 150.100) dals 17 da zercladur 2005 vegn midada sco suonda:
+1
+
 Art. 16 lit. a
 Las elecziuns da renovaziun han lieu ils suandants termins:
 a) las elecziuns da la regenza e las elecziuns cirquitalas (elecziuns
@@ -1038,4 +1050,4 @@ PCG 2011/2012, 1121; mess en vigur per il 1. d'avust 2012
 
 18
 
-1-8-2012
+1-1-2013
