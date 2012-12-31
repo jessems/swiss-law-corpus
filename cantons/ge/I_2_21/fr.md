@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 21"
 title: "Loi sur la restauration, le débit de boissons et l’hébergement"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/173307/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/173308/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31228"
 format: "pdf"
 ---
@@ -283,8 +283,7 @@ Art. 49 Interdiction de servir des boissons alcooliques
 1 Il est interdit de servir des boissons alcooliques :
 a) aux jeunes, conformément aux dispositions de protection prévues par la législation fédérale en matière d'alcool; (17)
 b) aux personnes en état d’ébriété;
-c) aux personnes qui, souffrant d'addiction à l'alcool, suivent un traitement ambulatoire en application de l'article 63 du code pénal suisse, du 21 décembre 1937; (17)
-d) aux personnes mises sous tutelle pour cause d’ivrognerie en application de l’article 370 du code civil suisse, du 10 décembre 1907.
+c) aux personnes qui, souffrant d'addiction à l'alcool, suivent un traitement ambulatoire en application de l'article 63 du code pénal suisse, du 21 décembre 1937. (17)
 2 L’exploitant ainsi que toute personne participant à l’exploitation ou à l’animation de l’établissement ne doivent pas inciter le personnel à faire usage de boissons alcooliques.
 3 Le département prend les mesures adéquates pour assurer la publicité à donner aux interdictions prévues à l'alinéa 1, lettres c et d, ainsi qu'à leur levée. (17)
 Art. 49A(2)
@@ -389,8 +388,8 @@ survient une perturbation grave et flagrante de l’ordre public. Il fait rappor
 2 Le département peut procéder à la fermeture, avec apposition de scellés, pour une durée maximale de 4 mois, de tout établissement dont l’exploitation perturbe ou menace gravement
 l’ordre public, notamment la sécurité, la moralité et la tranquillité publiques, ou, en dépit d’un avertissement, en cas de violation répétée des prescriptions.
 3 Si l’établissement est mal famé ou favorise la débauche, la durée de la fermeture peut être portée à 12 mois.
-
 4 La réouverture de l’établissement peut toutefois être autorisée par le département avant l’expiration de la durée pour laquelle la fermeture a été prononcée, si toutes les mesures ont
+
 été prises pour assainir l’établissement et en garantir une exploitation régulière.
 5 La fermeture d’un établissement n’exclut pas l’application des sanctions administratives prévues aux articles 70 à 74.
 
@@ -609,6 +608,7 @@ n.t. : 3/1c, 4/1, 4/2, 5/1 phr. 1, 5/1a, 5/1c, 5/2, 7/2b, chap. III du titre I, 
 78/3;
 a. : 59/3, 62/3
 18. n. : 3/3
+19. a. : 49/1d
 
 01.01.1997
 
@@ -642,5 +642,7 @@ a. : 59/3, 62/3
 01.01.2012
 
 10.06.2011
+11.10.2012
 
 30.08.2011
+01.01.2013
