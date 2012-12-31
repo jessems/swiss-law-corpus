@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.13"
 title: "Asylfürsorgeverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/851.13-075.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/851.13-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22372"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -100,7 +100,7 @@ Der Kanton sorgt für die Kranken- und Unfallversicherung der ganz oder teilweis
 
 ###### § 13 Unbegleitete minderjährige Asylsuchende
 
-<sup>1</sup> Das Amt für Jugend und Berufsberatung erfüllt die Aufgaben nach Art. 7 Abs. 2 der Asylverordnung 1[^8]. Entscheide in der Kompetenz der Vormundschaftsbehörde sind vorbehalten.
+<sup>1</sup> Das Amt für Jugend und Berufsberatung erfüllt die Aufgaben nach Art. 7 Abs. 2 der Asylverordnung 1[^8]. Entscheide in der Kompetenz der Kindes- und Erwachsenenschutzbehörde[^9] sind vorbehalten.
 
 <sup>2</sup> Zur Finanzierung der Aufgaben gemäss Abs. 1 erhebt das Amt für Jugend und Berufsberatung von den Gemeinden einen nach der Bevölkerungszahl abgestuften Beitrag.
 
@@ -183,3 +183,4 @@ Das Kantonale Sozialamt und die Gemeinden können die Leistungen an die vorläuf
 [^6]: Fassung gemäss RRB vom 25. Oktober 2006 (OS 61, 371; ABl 2006, 1493). In Kraft seit 1. Januar 2007.
 [^7]: SR 142.312.
 [^8]: SR 142.311.
+[^9]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 620; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
