@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "312.1"
 title: "Gesetz über die Volksschule"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/66462/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/66466/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12908"
 format: "pdf"
 ---
 
-312.1 Gesetz über die Volksschule (Volksschulgesetz, VSG 14 )
+312.1 Gesetz über die Volksschule (Volksschulgesetz, VSG) 14
 vom 17. April 2002 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 und in Ausführung von Art. 14, 15, 18, 20, 24 und 72 der Kantonsverfassung,
@@ -42,8 +42,8 @@ Schulgemeinde;
 
 Eltern:
 
-Personen, denen die elterliche Sorge beziehungsweise die
-Erziehungsberechtigung zusteht.
+Personen, denen die elterliche Sorge
+beziehungsweise die Erziehungsberechtigung zusteht.
 
 2 Schulbehörde ist im Sinne dieses Gesetzes für die Gemeindeschulen der Schulrat und für die kantonalen Schulen
 die für das Bildungswesen zuständige Direktion.
@@ -883,8 +883,7 @@ Art. 55
 Ausschluss
 
 1 Verhält sich eine Schülerin oder ein Schüler in einer Weise, dass das eigene Wohl oder dasjenige von anderen
-Personen gefährdet oder der Schulbetrieb schwerwiegend beeinträchtigt wird, beantragt der Schulrat bei der
-Vormundschaftsbehörde die Anordnung von Kindesschutzmassnahmen.
+Personen gefährdet oder der Schulbetrieb schwerwiegend beeinträchtigt wird, beantragt der Schulrat bei der Kindesund Erwachsenenschutzbehörde die Anordnung von Kindesschutzmassnahmen. 15
 2 In dringenden Fällen kann der Schulrat unter Mitteilung an die für die Kindesschutzmassnahmen zuständigen
 Behörden einen sofortigen Schulausschluss beschliessen und vorsorgliche Massnahmen, insbesondere eine
 Heimeinweisung, beantragen.
@@ -964,15 +963,15 @@ Anforderungen, Genehmigungsverfahren, Benützung und Unterhalt 10
 
 Art. 62
 
-... 10
+… 10
 
 Art. 63
 
-... 10
+… 10
 
 Art. 64
 
-... 10
+… 10
 
 III.
 
@@ -1006,8 +1005,8 @@ Lehrperson und der Schulleitung unter Einbezug der Ergebnisse der Abklärungen g
 festgestellt. Kann keine Einigung erzielt werden, wird das Erfordernis der Förderung in einer Sonderschule durch den
 Schulrat festgestellt.
 2 Kann keine Einigung über die Unterbringung in einem Heim erzielt werden, stellt der Schulrat Antrag auf Anordnung
-der nötigen vormundschaftlichen Massnahmen.
 
+der nötigen Kindesschutzmassnahmen. 15
 Art. 68
 
 3. Beschluss
@@ -1379,3 +1378,7 @@ Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575, in Kraft
 14
 
 Fassung gemäss Landratsbeschluss vom 15. Dezember 2010, A 2010, 2221; A 2011, 324, in Kraft seit 1. März 2011
+
+15
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
