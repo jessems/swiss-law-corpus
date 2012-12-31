@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.11"
 title: "Steuergesetz"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/110092/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/110128/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20589"
 format: "pdf"
 ---
@@ -352,55 +352,70 @@ steuerrechtlichen Wohnsitz in der Schweiz hat.
 4 Für die Steuern ausländischer Handelsgesellschaften und anderer ausländischer
 
 Personengesamtheiten ohne juristische Persönlichkeit haften die Teilhaberinnen und Teilhaber solidarisch.
-Art. 16
+Art. 16 [Fassung vom 23. 9. 2012; noch nicht in Kraft, siehe Anhang BAG 12–84 Übergangsbestimmungen und
+Inkrafttreten]
+
 Besteuerung nach dem Aufwand
-1 Natürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit in der
+1 Natürliche Personen haben das Recht, anstelle der Einkommens- und Vermögenssteuern eine Steuer
 
-Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und hier keine Erwerbstätigkeit ausüben,
-haben das Recht, bis zum Ende der laufenden Steuerperiode an Stelle der Einkommens- und
-Vermögenssteuer eine Pauschalsteuer nach dem Aufwand zu entrichten.
-2 Sind diese Personen nicht Schweizer Bürger, so steht ihnen das Recht auf Entrichtung der Steuer nach
-
-dem Aufwand auch weiterhin zu.
-3 Die Steuer wird nach dem Aufwand der steuerpflichtigen Person und deren Familie bemessen und nach
-
-den ordentlichen Tarifen der Einkommens- und Vermögenssteuer berechnet. Sie muss aber mindestens
-gleich hoch angesetzt werden wie die nach den ordentlichen Tarifen berechnete Steuer vom gesamten
-Bruttovermögen und vom Bruttoertrag
+nach dem Aufwand zu entrichten, wenn sie
 a
 
-des in der Schweiz gelegenen unbeweglichen Vermögens und dessen Ertrags,
+nicht das Schweizer Bürgerrecht haben,
 
 b
 
-der in der Schweiz gelegenen Fahrnis und deren Ertrags,
+in der Schweiz erstmals oder nach mindestens zehnjähriger Landesabwesenheit
+steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und
 
 c
 
-des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss der
-grundpfändlich gesicherten Forderungen, und dessen Ertrags,
+in der Schweiz keine Erwerbstätigkeit ausüben.
+
+2 Die Einkommenssteuer wird nach den jährlichen, in der Bemessungsperiode im In- und Ausland
+
+entstandenen Lebenshaltungskosten der steuerpflichtigen Person und der von ihr unterhaltenen, in der
+Schweiz lebenden Personen, mindestens aber nach dem höchsten der folgenden Beträge bemessen:
+a
+
+400 000 Franken,
+
+b
+
+für Steuerpflichtige mit eigenem Haushalt: dem Siebenfachen des jährlichen Mietzinses oder des
+Mietwerts nach Artikel 25 Absatz 1 Buchstabe b,
+
+c
+
+für die übrigen Steuerpflichtigen: dem Dreifachen des jährlichen Pensionspreises für Unterkunft
+und Verpflegung am Ort des Aufenthalts nach Absatz 1 Buchstabe b,
 
 d
 
-der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechten und deren
-Ertrags,
+die Summe der Bruttoerträge
+1. der Einkünfte aus dem in der Schweiz gelegenen unbeweglichen Vermögen,
+2. der Einkünfte aus der in der Schweiz gelegenen Fahrnis,
+3. der Einkünfte aus dem in der Schweiz angelegten beweglichen Kapitalvermögen,
+einschliesslich der grundpfändlich gesicherten Forderungen,
+4. der Einkünfte aus den in der Schweiz verwerteten Urheberrechten, Patenten und
+ähnlichen Rechten,
+5. der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen,
+6. der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der Schweiz
+abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzlich oder
+teilweise Entlastung von ausländischen Steuern beansprucht.
 
-e
+3 Sieht das Bundesgesetz über die direkte Bundessteuer für die Minimalansätze nach Absatz 2 tiefere
 
-der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen,
+Werte vor, finden diese Anwendung.
+4 Die Einkommenssteuer wird nach dem ordentlichen Steuertarif (Art. 42 Abs. 1 und 2) berechnet.
+5 Der Vermögenssteuer unterliegen die im Kanton Bern gelegenen Grundstücke
+6 Sie wird nach dem ordentlichen Steuertarif (Art. 65) berechnet.
+7 Der Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften.
 
-f
-
-der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der Schweiz
-abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise
-Entlastung von ausländischen Steuern beansprucht.
-
-4 Der Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften.
-
-Er kann eine von Absatz 3 abweichende Steuerbemessung und Steuerberechnung vorsehen, wenn dies
-erforderlich ist, um den in den Absätzen 1 und 2 erwähnten steuerpflichtigen Personen die Entlastung von
-den Steuern eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur
-Vermeidung der Doppelbesteuerung abgeschlossen hat.
+Er kann eine von Absatz 2 abweichende Steuerbemessung und Steuerberechnung vorsehen, wenn dies
+erforderlich ist, um den in Absatz 1 erwähnten steuerpflichtigen Personen die Entlastung von den Steuern
+eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der
+Doppelbesteuerung abgeschlossen hat.
 Art. 17
 Steuerbefreiung
 1 Die von der Steuerpflicht ausgenommenen begünstigten Personen nach Artikel 2 Absatz 2 des
@@ -442,6 +457,7 @@ Bedingungen nicht eingehalten werden.
 
 2. Einkommenssteuer
 2.1 Gegenstand der Steuer
+
 Art. 19
 Grundsatz
 1 Der Einkommenssteuer unterliegen alle wiederkehrenden und einmaligen Einkünfte mit Ausnahme von
@@ -471,7 +487,6 @@ Gratifikationen, Trinkgelder, Tantiemen, Lidlöhne und andere geldwerte Vorteile
 2 Nebenbezüge werden nur mitberechnet, soweit sie nicht verwendet werden müssen, um persönliche
 
 Mehrauslagen zu decken, die mit den dienstlichen Verrichtungen unmittelbar zusammenhängen
-
 (Unkostenersatz).
 Art. 21
 Einkünfte aus selbstständiger Erwerbstätigkeit
@@ -515,6 +530,7 @@ Aufschubtatbestände
 1 Die Verpachtung eines Geschäftsbetriebs gilt nur auf Antrag der steuerpflichtigen Person als
 
 Überführung in das Privatvermögen.
+
 2 Wird bei einer Erbteilung der Geschäftsbetrieb nicht von allen Erben fortgeführt, so wird die Besteuerung
 
 der stillen Reserven auf Gesuch der den Betrieb übernehmenden Erben hin bis zur späteren Realisierung
@@ -545,7 +561,6 @@ Zusammenschlüssen.
 
 Verfahren nach Artikel 206 bis 208 nachträglich besteuert, soweit während den der Umstrukturierung
 nachfolgenden fünf Jahren Beteiligungs- oder Mitgliedschaftsrechte zu einem über dem übertragenen
-
 steuerlichen Eigenkapital liegenden Preis veräussert werden; die juristische Person kann in diesem Fall
 entsprechende, als Gewinn versteuerte stille Reserven geltend machen. Ausgenommen sind
 Veräusserungen an Miterben im Rahmen einer Erbteilung.
@@ -677,6 +692,7 @@ vom 23. 3. 2010]
 
 Teilveräusserung gleichkommen, so sind sie nur so weit steuerbar, als sie den Erwerbspreisanteil
 übersteigen. [Entspricht dem bisherigen Absatz 3]
+
 Art. 26
 Einkünfte aus Vorsorge
 1 Steuerbar sind alle Einkünfte aus der Alters-, Hinterlassenen- und Invalidenversicherung, aus
@@ -695,7 +711,6 @@ Personen ausgerichtet werden.
 dem Umfang steuerfrei, in dem Beiträge im Sinne von Artikel 38 Absatz 1 Buchstaben d und e steuerlich
 nie haben abgezogen werden können.
 Art. 27
-
 Einkünfte aus Versicherung
 Leibrenten sowie Einkünfte aus Verpfründung sind zu 40 Prozent steuerbar.
 Art. 28 [Fassung vom 24. 2. 2008]
@@ -865,6 +880,7 @@ die Beiträge an Berufsverbände.
 
 Art. 33
 Abschreibungen
+
 1 Geschäftsmässig begründete Abschreibungen von Aktiven sind zulässig, soweit sie buchmässig oder,
 
 wenn eine kaufmännische Buchhaltung fehlt, in besonderen Abschreibungstabellen ausgewiesen sind. Bei
@@ -947,6 +963,7 @@ Investitionen, die dem Energiesparen und dem Umweltschutz dienen, den Unterhalts
 Art. 37
 Verwaltung des beweglichen Privatvermögens
 Bei beweglichem Privatvermögen können die Kosten der Verwaltung durch Dritte und die weder
+
 rückforderbaren noch anrechenbaren ausländischen Quellensteuern abgezogen werden.
 Art. 38
 Allgemeine Abzüge
@@ -1034,6 +1051,7 @@ die politischen Rechte (BPR [SR 161.1]) eingetragen sind,
 2. im Grossen Rat des Kantons Bern vertreten sind oder
 3. bei den letzten Wahlen des Grossen Rates mindestens drei Prozent der Stimmen
 erreicht haben.
+
 2 Bei rechtlich und tatsächlich ungetrennter Ehe können vom Erwerbseinkommen beider Ehegatten zwei
 
 Prozent, jedoch höchstens 9300 Franken [Fassung vom 23. 3. 2010] , abgezogen werden,
@@ -1051,7 +1069,6 @@ Ehegatten mitarbeitet.
 Art. 38a [Eingefügt am 24. 2. 2008]
 Weitere allgemeine Abzüge
 Von den Einkünften werden ausserdem abgezogen
-
 a
 
 die freiwilligen Leistungen von Geld und anderen Vermögenswerten an juristische Personen mit
@@ -1094,7 +1111,7 @@ Einkommens-, Grundstückgewinn- oder Vermögenssteuern von Bund, Kantonen und Ge
 und gleichartige ausländische Steuern.
 
 2.3 Sozialabzüge
-Art. 40
+Art. 40 [Fassung vom 24. 2. 2008; für das Steuerjahr 2008, siehe Anhang BAG 08–28 Übergangsbestimmungen]
 Ordentliche Abzüge
 1 Selbstständig veranlagte, natürliche Personen können von ihrem Reineinkommen 5200 Franken
 
@@ -1105,15 +1122,15 @@ Ehegatten 5200 Franken [Fassung vom 23. 3. 2010] abgezogen werden.
 haben oder getrennt veranlagt werden, können weitere 2400 Franken [Fassung vom 23. 3. 2010] abziehen,
 sofern sie allein, mit eigenen Kindern oder unterstützungsbedürftigen Personen einen selbstständigen
 Haushalt führen.
+
 3 Für Kinder können abgezogen werden
 
 a
 
-7000 Franken für jedes minderjährige oder in der beruflichen oder schulischen Ausbildung
-stehende Kind, für dessen Unterhalt die steuerpflichtige [Durch die Redaktionskommission am 7.
-Mai 2010 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.] Person sorgt; werden die
-Eltern getrennt besteuert, so wird der Kinderabzug hälftig aufgeteilt, wenn das Kind unter
-gemeinsamer elterlicher Sorge steht und keine Unterhaltsbeiträge nach Artikel 38 Absatz 1
+8000 Franken [Fassung vom 23. 9. 2012] für jedes minderjährige oder in der beruflichen oder
+schulischen Ausbildung stehende Kind, für dessen Unterhalt die steuerpflichtige Person sorgt;
+werden die Eltern getrennt besteuert, so wird der Kinderabzug hälftig aufgeteilt, wenn das Kind
+unter gemeinsamer elterlicher Sorge steht und keine Unterhaltsbeiträge nach Artikel 38 Absatz 1
 Buchstabe c für das Kind geltend gemacht werden, [Fassung vom 23. 3. 2010]
 
 b
@@ -1138,7 +1155,6 @@ mindestens in der Höhe des Abzugs an deren Unterhalt beiträgt. Der gleiche Abz
 Leistungen an Nachkommen und die Eltern, die dauernd pflegebedürftig oder die auf Kosten der
 steuerpflichtigen Person in einer Anstalt oder an einem Pflegeplatz versorgt sind, sowie für die
 Mehrkosten, die für behinderte Nachkommen entstehen.
-
 6 Selbstständig veranlagte natürliche Personen können 1000 Franken abziehen, sofern ihr anrechenbares
 
 Einkommen 15000 Franken nicht übersteigt. Für jedes Kind, für das der Abzug nach Absatz 3 zulässig ist,
@@ -1318,6 +1334,7 @@ und Kapitalleistungen aus einem Dienstverhältnis, so wird die Einkommenssteuer 
 der übrigen Einkünfte und der zulässigen Abzüge zu dem Steuersatz berechnet, der sich ergäbe, wenn an
 Stelle der einmaligen Leistung eine entsprechende jährliche Leistung ausgerichtet würde.
 Art. 43a [Eingefügt am 23. 3. 2010]
+
 Liquidationsgewinne
 1 Wird die selbstständige Erwerbstätigkeit nach dem vollendeten 55. Altersjahr oder wegen Unfähigkeit
 
@@ -1458,7 +1475,6 @@ werden nicht berücksichtigt.
 3 Ein sich aus den übrigen Einkommensbestandteilen ergebender Verlust wird an den steuerbaren
 
 Lotteriegewinn des gleichen Steuerjahres angerechnet.
-
 3. Vermögenssteuer
 3.1 Gegenstand der Steuer
 Art. 46
@@ -1500,6 +1516,7 @@ Ermittlung des Ertragswertes angemessen berücksichtigt werden. [Fassung vom 23.
 3 Bei der Bewertung bestrittener oder gefährdeter Rechte oder Forderungen ist dem Grad der
 
 Verlustwahrscheinlichkeit angemessen Rechnung zu tragen.
+
 Art. 50
 Lebensversicherungen
 Lebensversicherungen unterliegen mit ihrem Steuerwert [Fassung vom 24. 2. 2008] der Vermögenssteuer.
@@ -1519,7 +1536,6 @@ Marktwert.
 Art. 52
 Unbewegliches Vermögen
 a Grundsatz
-
 1 Zum unbeweglichen Vermögen gehören
 
 a
@@ -1587,6 +1603,7 @@ Art. 54
 c Verkehrswert,
 Realwert,
 Ertragswert
+
 1 Der Verkehrswert entspricht dem unter normalen Verhältnissen erzielbaren Kaufpreis ohne Rücksicht
 
 auf ungewöhnliche oder persönliche Verhältnisse. Er wird in der Regel unter Würdigung der
@@ -1609,7 +1626,6 @@ deren Verkehrswert im Wesentlichen durch diese Nutzung bestimmt wird.
 
 Art. 56
 e Bewertungsgrundsätze
-
 1 Die Bewertung erfolgt
 
 a
@@ -1690,7 +1706,6 @@ i Land ausserhalb der Bauzone
 dessen Verkehrswert sich nicht nach der landwirtschaftlichen Nutzung richtet, ist nach dem Landwert der
 jeweiligen Nutzung zu bewerten.
 Art. 61
-
 k Baurecht
 Als amtlicher Wert des mit einem Baurecht belasteten Grundstücks gilt
 a
@@ -1818,12 +1833,15 @@ Steuerperiode getrennt veranlagt.
 
 Beendigung der Steuerpflicht beider Ehegatten und als Beginn der Steuerpflicht des überlebenden
 Ehegatten.
-Art. 69
-Unmündige Kinder
-1 Steuerpflichtige werden erstmals für die Steuerperiode, in der sie mündig werden, separat veranlagt.
-2 Unmündige werden separat veranlagt, soweit sie Erwerbseinkünfte erzielen oder nicht unter elterlicher
 
-Sorge stehen.
+Art. 69
+Minderjährige [Fassung vom 1. 2. 2012]
+1 Steuerpflichtige werden erstmals für die Steuerperiode, in der sie volljährig [Fassung vom 1. 2. 2012]
+
+werden, separat veranlagt.
+2 Minderjährige [Fassung vom 1. 2. 2012] werden separat veranlagt, soweit sie Erwerbseinkünfte erzielen
+
+oder nicht unter elterlicher Sorge stehen.
 4.2 Einkommenssteuer
 Art. 70
 Bemessungsperiode
@@ -1837,7 +1855,6 @@ der selbstständigen Erwerbstätigkeit und am Ende der Steuerpflicht einen Gesch
 Kein Geschäftsabschluss ist zu erstellen, wenn die Erwerbstätigkeit erst im letzten Quartal der
 Steuerperiode aufgenommen wird.
 Art. 71
-
 Unterjährige Steuerpflicht
 1 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, so wird die Steuer auf den in
 
@@ -1881,6 +1898,7 @@ bundesrechtlichen Doppelbesteuerungsregeln.
 5. Ausführungsbestimmungen
 Art. 74
 Der Regierungsrat kann Ausführungsbestimmungen erlassen über
+
 a
 
 die Erhebung der Steuer nach dem Aufwand (Art. 16),
@@ -1928,7 +1946,6 @@ die zeitliche Bemessung, einschliesslich des Übergangsrechts (Art. 67 ff.).
 
 III. Gewinn- und Kapitalsteuern der juristischen Personen
 1. Steuerliche Zugehörigkeit
-
 1.1 Allgemeines
 Art. 75
 Begriff der juristischen Personen
@@ -2008,7 +2025,6 @@ Geschäftsbetriebe, Betriebsstätten und Grundstücke ausserhalb des Kantons Ber
 2 Eine Betriebsstätte ausserhalb der Schweiz liegt auch vor, wenn mindestens 80 Prozent der Erträge aus
 
 ausländischer Quelle stammen und gleichzeitig mindestens 80 Prozent des eigenen oder durch Dritte
-
 geleisteten Beitrags zur Leistungserstellung im Ausland erbracht wird.
 3 Bei wirtschaftlicher Zugehörigkeit beschränkt sich die Steuerpflicht auf die Teile des Gewinns und des
 
@@ -2048,6 +2064,7 @@ Erwerb von im Kanton Bern steuerbaren Werten.
 2 Die Steuerpflicht endet mit dem Abschluss der Liquidation, mit der Verlegung des Sitzes oder der
 
 tatsächlichen Verwaltung aus dem Kanton Bern, mit der Aufhebung der Betriebsstätte oder mit dem
+
 Wegfall der im Kanton Bern steuerbaren Werte.
 3 Bei Wechsel des Sitzes oder der tatsächlichen Verwaltung innerhalb der Schweiz richten sich Beginn
 
@@ -2142,9 +2159,10 @@ ist und keine geschäftsleitenden Tätigkeiten ausgeübt werden,
 h
 
 die bernischen Burgergemeinden und die burgerlichen Korporationen für den Gewinn und das
-Reinvermögen, soweit diese durch Gesetz oder Gemeindereglement der Vormundschafts- oder
-Armenpflege gewidmet sind oder der Unterstützung von Kanton oder Gemeinden bei der
-Erfüllung öffentlicher Aufgaben unmittelbar dienen,
+Reinvermögen, soweit diese durch Gesetz oder Gemeindereglement dem Kindes- und
+Erwachsenenschutz oder der Sozialhilfe [Fassung vom 1. 2. 2012] gewidmet sind oder der
+Unterstützung von Kanton oder Gemeinden bei der Erfüllung öffentlicher Aufgaben unmittelbar
+dienen,
 
 i
 
@@ -2167,7 +2185,6 @@ Steuerjahr keinen Reingewinn erzielt oder im Steuerjahr und den zwei vorangegang
 keine Dividenden oder ähnliche Gewinnanteile ausgerichtet haben,
 
 m die politischen Parteien, die im Kanton Bern oder in bernischen Gemeinden tätig sind.
-
 n
 
 die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern deren Anleger ausschliesslich
@@ -2325,7 +2342,6 @@ tatsächlichen Verhältnisse durch Stimmenmehrheit oder auf andere Weise unter e
 Kapitalgesellschaft oder Genossenschaft zusammengefasst sind, können direkt oder indirekt gehaltene
 Beteiligungen von mindestens 20 Prozent am Grund- oder Stammkapital einer anderen Kapitalgesellschaft
 oder Genossenschaft, Betriebe oder Teilbetriebe sowie Gegenstände des betrieblichen Anlagevermögens
-
 zu den bisher für die Gewinnsteuer massgeblichen Werten übertragen werden. Vorbehalten bleiben
 a
 
@@ -2371,6 +2387,7 @@ Beteiligung während mindestens eines Jahres im Besitz der Kapitalgesellschaft o
 3 Findet die Ersatzbeschaffung nicht im gleichen Geschäftsjahr statt, so kann im Umfang der stillen
 
 Reserven eine Rückstellung gebildet werden. Diese Rückstellung ist innert angemessener Frist zur
+
 Abschreibung auf dem Ersatzobjekt zu verwenden oder zu Gunsten der Erfolgsrechnung aufzulösen. [Die
 Absätze 3 und 4 entsprechen den bisherigen Absätzen 2 und 3]
 4 Als betriebsnotwendig gilt nur Anlagevermögen, das dem Betrieb unmittelbar dient; ausgeschlossen sind
@@ -2462,6 +2479,7 @@ Umweltschutzmassnahmen im Rahmen des geltenden Umweltschutzrechtes.
 
 zugerechnet, soweit sie geschäftsmässig nicht mehr begründet sind.
 Art. 93
+
 Verluste
 1 Vom Reingewinn der Steuerperiode können Verluste aus sieben der Steuerperiode vorangegangenen
 
@@ -2489,7 +2507,6 @@ zum steuerbaren Gewinn gerechnet.
 
 Aufwendungen in vollem Umfang abgezogen werden, andere Aufwendungen nur insoweit, als sie die
 Mitgliederbeiträge übersteigen.
-
 3 Die Vereine können aus ausserordentlichen Einkünften Rücklagen für bevorstehende Ausgaben für
 
 nichtwirtschaftliche Zwecke bilden.
@@ -2534,6 +2551,7 @@ Verwaltungsaufwands. Der Nachweis des effektiven Verwaltungsaufwands bleibt vorb
 Finanzierungsaufwand gelten Schuldzinsen sowie weiterer Aufwand, der wirtschaftlich den Schuldzinsen
 gleichzustellen ist. Zum Ertrag aus Beteiligungen gehören auch die Kapitalgewinne auf diesen
 Beteiligungen und die Erlöse aus dazugehörigen Bezugsrechten. [Fassung vom 24. 2. 2008]
+
 2 Keine Beteiligungserträge sind Erträge, die bei der leistenden Kapitalgesellschaft oder Genossenschaft
 
 geschäftsmässig begründeten Aufwand darstellen.
@@ -2641,7 +2659,6 @@ Reingewinns.
 
 Art. 101 [Fassung vom 24. 2. 2008]
 Kollektive Kapitalanlagen
-
 Die Gewinnsteuer der kollektiven Kapitalanlagen mit direktem Grundbesitz wird nach dem Tarif für
 Kapitalgesellschaften und Genossenschaften berechnet.
 3. Kapitalsteuer
@@ -2674,6 +2691,7 @@ auf dem Reinvermögen erhoben.
 Geschäftsvermögen der natürlichen Personen bemessen.
 Art. 105
 Vereine, Stiftungen und übrige juristische Personen
+
 1 Als steuerbares Eigenkapital der Vereine, Stiftungen und übrigen juristischen Personen gilt das
 
 Reinvermögen, wie es nach den Bestimmungen für das Geschäftsvermögen der natürlichen Personen
@@ -2738,6 +2756,7 @@ Gewinnverwendung.
 Dauer des Geschäftsjahres.
 Art. 110
 Einheitsansatz
+
 Anwendbar sind die am Ende der Steuerperiode geltenden Einheitsansätze und Steueranlagen.
 5. Ausführungsbestimmungen
 Art. 111
@@ -2766,7 +2785,6 @@ Quellenbesteuerte Personen
 Niederlassungsbewilligung, die im Kanton Bern jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben,
 werden für ihr Einkommen aus unselbstständiger Erwerbstätigkeit sowie für Ersatzeinkünfte dem
 Steuerabzug an der Quelle unterstellt.
-
 2 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, werden im ordentlichen Verfahren
 
 veranlagt, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung
@@ -2857,7 +2875,6 @@ vom Regierungsrat festgelegten Betrag übersteigen.
 3 In besonderen Fällen kann die kantonale Steuerverwaltung die nachträgliche ordentliche Veranlagung
 
 einleiten.
-
 4 Das steuerbare Einkommen bemisst sich nach den Einkünften des betreffenden Steuerjahres.
 5 Die an der Quelle abgezogenen Steuern werden ohne Vergütung eines Zinses angerechnet. Zu wenig
 
@@ -2892,6 +2909,7 @@ geltend machen.
 bezogene Steuern werden zinslos nachgefordert, zu viel bezogene Steuern zinslos zurückerstattet.
 Art. 117
 Künstler, Sportler und Referenten
+
 1 Im Ausland wohnhafte Künstlerinnen und Künstler (wie Bühnen-, Film-, Rundfunk- oder
 
 Fernsehkünstlerinnen und -künstler), Musikerinnen, Musiker, Artistinnen, Artisten, Sportlerinnen, Sportler,
@@ -2920,7 +2938,6 @@ Vergütungen steuerpflichtig.
 3 Die Steuer beträgt 18 Prozent der Bruttoeinkünfte.
 
 Art. 119
-
 Hypothekargläubiger
 1 Im Ausland wohnhafte Gläubigerinnen, Gläubiger, Nutzniesserinnen oder Nutzniesser von Forderungen,
 
@@ -2954,6 +2971,7 @@ Bord eines Schiffes, eines Luftfahrzeuges oder bei einem Transport auf der Stras
 Vergütungen von Arbeitgebern mit Sitz oder Betriebsstätte im Kanton Bern erhalten, werden für diese
 Leistungen nach den Artikeln 112 bis 114 besteuert.
 Art. 123
+
 Begriffsbestimmung
 Als im Ausland wohnhafte Steuerpflichtige im Sinne der Artikel 117 bis 122 gelten
 a
@@ -3075,7 +3093,6 @@ beschränkte Einräumung persönlicher Rechte auf Ausbeutung oder Benutzung.
 2 Als Rechte auf Ausbeutung gelten insbesondere das Recht auf Abbau von Steinen, Kies, Sand, Lehm,
 
 Torf, Kohle und andern Mineralien sowie das Recht auf Bezug oder Benutzung von Wasser oder
-
 Wasserkraft.
 Art. 130
 Veräusserung
@@ -3154,7 +3171,6 @@ Enteignungsverfahren oder bei drohender Enteignung.
 sinngemäss Anwendung.
 Art. 133
 b Übriges Geschäftsvermögen und Umstrukturierungen
-
 1 Die Besteuerung des Grundstückgewinns wird aufgeschoben bei
 
 a
@@ -3229,7 +3245,6 @@ steuerbaren Grundstückgewinn.
 
 Veräusserungstatbestand darstellt, werden bei der Veräusserung des damit belasteten Grundstücks in der
 Gewinnberechnung nicht berücksichtigt.
-
 Art. 138
 Erlös
 1 Als Erlös gilt der gesamte Wert aller vermögenswerten Leistungen, zu denen sich die erwerbende
@@ -3267,6 +3282,7 @@ angerechnete Erlös als Erwerbspreis.
 Art. 140
 b Bei Veräusserung nach Steueraufschub
 Als Erwerbspreis bei der Weiterveräusserung gelten
+
 a
 
 nach erfolgtem Steueraufschub gemäss Artikel 131 der amtliche Wert zum Zeitpunkt der
@@ -3304,7 +3320,6 @@ Aufwendungen
 1 Als Aufwendungen gelten die von der steuerpflichtigen Person selbst getragenen Ausgaben, die mit
 
 dem Erwerb oder der Veräusserung untrennbar verbunden sind oder die zur Verbesserung oder
-
 Wertvermehrung des veräusserten Vermögensbestandteils beigetragen haben. [Fassung vom 24. 2. 2008]
 2 Aufwendungen sind insbesondere
 
@@ -3365,6 +3380,7 @@ Verlustanrechnung
 
 gleichen, im vorangegangenen oder im nachfolgenden Kalenderjahr bei der Veräusserung von
 Grundstücken oder Wasserkräften und aus der Einräumung von Rechten an solchen erleidet oder erlitten
+
 hat, sofern für die betreffenden Geschäfte die subjektive Steuerpflicht im Kanton Bern gegeben war.
 Verluste unter 5200 Franken [Durch die Redaktionskommission am 26. November 2010 in Anwendung von
 Artikel 25 des Publikationsgesetzes berichtigt.] werden nicht angerechnet.
@@ -3394,7 +3410,6 @@ letzten besteuerten Veräusserung oder entgeltlichen Handänderung ohne Gewinn a
 aufgeschobenen Rohgewinn aus der früheren Veräusserung berechnet sich der Abzug gemäss Absatz 2,
 bei dem auf die Ersatzliegenschaft entfallenden Teilgewinn vom Zeitpunkt ihres Erwerbes an.
 Art. 145
-
 Abrundung und Zusammenrechnung
 1 Für die Steuerberechnung werden Restbeträge des steuerbaren Grundstückgewinns unter 100 Franken
 
@@ -3447,13 +3462,16 @@ Zuschlag
 1 Beträgt die Besitzesdauer nach Artikel 144 weniger als fünf Jahre, so erhöht sich die Steuer bei einer
 
 Besitzesdauer [Absatz 1 Fassung vom 24. 2. 2008]
+
 von weniger als 1 Jahr um
+
+70 Prozent
+
 von 1 bis weniger als 2 Jahren um
 von 2 bis weniger als 3 Jahren um
 von 3 bis weniger als 4 Jahren um
 von 4 bis weniger als 5 Jahren um
 
-70 Prozent
 50 Prozent
 35 Prozent
 20 Prozent
@@ -3486,7 +3504,6 @@ nicht bereits als Aufwendungen im Sinne von Artikel 142 berücksichtigt worden s
 angerechnet.
 VI. Verfahren
 1. Behörden
-
 Art. 149
 Aufgaben der kantonalen Steuerverwaltung
 1 Die kantonale Steuerverwaltung vollzieht dieses Gesetz. Sie sorgt für die richtige und einheitliche
@@ -3517,6 +3534,7 @@ Rechtsmittelverfahrens nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrec
 [BSG 155.21]).
 Art. 152
 Ausstand
+
 1 Wer beim Vollzug dieses Gesetzes in einer Sache zu entscheiden oder an einer Verfügung oder
 
 Entscheidung in massgeblicher Stellung mitzuwirken hat, ist verpflichtet, in den Ausstand zu treten, wenn
@@ -3598,6 +3616,7 @@ Ehegatten
 1 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, üben die nach diesem Gesetz den
 
 steuerpflichtigen Personen zukommenden Verfahrensrechte und Verfahrenspflichten gemeinsam aus.
+
 2 Sie unterschreiben die Steuererklärung gemeinsam. Ist die Steuererklärung nur von einem der beiden
 
 Ehegatten unterzeichnet, so wird dem nichtunterzeichnenden Ehegatten eine Frist eingeräumt. Nach
@@ -3629,7 +3648,6 @@ Sachverhaltes abgeschlossen ist und soweit nicht öffentliche oder private Inter
 ihrem Nachteil nur abgestellt werden, wenn ihr die Behörde von dem für die Sache wesentlichen Inhalt
 mündlich oder schriftlich Kenntnis und ausserdem Gelegenheit gegeben hat, sich dazu zu äussern und
 Gegenbeweismittel zu bezeichnen.
-
 4 Auf Wunsch der steuerpflichtigen Person bestätigt die Behörde die Verweigerung der Akteneinsicht
 
 durch eine Verfügung.
@@ -3746,6 +3764,7 @@ Bezugsverjährung
 
 rechtskräftig festgesetzt worden sind.
 4. Veranlagungsverfahren
+
 4.1 Allgemeines
 Art. 164
 Steuerregister
@@ -3773,7 +3792,6 @@ steuerpflichtig, so ist jene Gemeinde zuständig, in der die Voraussetzungen der
 Ist dies in mehreren Gemeinden der Fall, so ist jene Gemeinde zuständig, in der sich der grösste Anteil der
 steuerbaren Werte befindet.
 4 Massgebend sind die Verhältnisse am Ende der Steuerperiode oder der Steuerpflicht.
-
 5 In Zweifelsfällen bestimmt die kantonale Steuerverwaltung die zuständige Gemeinde. [Fassung vom 10.
 
 4. 2008]
@@ -3923,7 +3941,6 @@ Erfahrungszahlen, Vermögensentwicklung und Lebensaufwand der steuerpflichtigen 
 berücksichtigen.
 Art. 175
 Veranlagungsverfügung
-
 1 Die Veranlagungsverfügung enthält
 
 a
@@ -3964,6 +3981,7 @@ Personalien, Grundstückbeschreibungen, Veräusserungsdaten und die früheren Er
 allenfalls einzureichende Kurzdeklaration. [Fassung vom 24. 2. 2008]
 Art. 177
 Steuererklärung
+
 1 Die kantonale Steuerverwaltung stellt der steuerpflichtigen Person die Steuererklärung zu, wenn sie
 
 Kenntnis von einem mutmasslichen Grundstückgewinn erhält.
@@ -4110,7 +4128,6 @@ Rechtsbeständigkeit
 
 Rechtswirkung, eine ausserordentliche Neubewertung bereits für das Steuerjahr, in dem der
 Neubewertungsgrund eingetreten ist.
-
 2 Haben im Hinblick auf den gleichen Stichtag mehrere Bewertungen stattgefunden, so wird der amtliche
 
 Wert aufgrund von Bestand und Zustand am Stichtag und anhand der am Stichtag gültigen
@@ -4188,7 +4205,6 @@ die steuerpflichtige Person, die den Vermögenswert zu versteuern hat, und die G
 4.5 Verfahren bei der Erhebung der Quellensteuer
 Art. 185
 Schuldnerinnen und Schuldner der steuerbaren Leistung
-
 1 Wer dem Steuerabzug an der Quelle unterliegende Leistungen erbringt, ist Schuldnerin oder Schuldner
 
 der steuerbaren Leistung.
@@ -4234,6 +4250,7 @@ der kantonalen Steuerverwaltung unaufgefordert zu melden.
 Bezugsprovision der rechtzeitig abgerechneten und abgelieferten Beträge. Der Regierungsrat bestimmt
 die Höhe der Bezugsprovision. [Fassung vom 24. 2. 2008]
 Art. 186a [Eingefügt am 24. 2. 2008]
+
 Pflichten im vereinfachten Abrechnungsverfahren
 1 Im vereinfachten Abrechnungsverfahren gemäss Artikel 115a ist die Arbeitgeberin oder der Arbeitgeber
 
@@ -4269,7 +4286,6 @@ Steuerpflicht verlangen.
 
 zum Steuerabzug verpflichtet.
 Art. 188
-
 Nachforderung und Rückerstattung
 1 Haben Schuldnerinnen oder Schuldner der steuerbaren Leistung den Steuerabzug nicht oder
 
@@ -4329,7 +4345,6 @@ Veranlagung auch zu deren Nachteil ändern.
 Art. 194
 Kosten des Einspracheverfahrens
 1 Das Einspracheverfahren ist grundsätzlich kostenlos.
-
 2 Gebühren werden erhoben
 
 a
@@ -4393,7 +4408,6 @@ Veranlagung auch zu deren Nachteil abändern.
 
 Art. 200
 Kosten des Rekursverfahrens
-
 1 Die Kosten des Verfahrens vor der kantonalen Steuerrekurskommission werden der unterliegenden
 
 Partei auferlegt. Wird die Beschwerde teilweise gutgeheissen, so werden sie anteilmässig aufgeteilt.
@@ -4460,7 +4474,6 @@ ergriffen werden.
 frühere Entscheid ergangen ist.
 7.2 Berichtigung
 Art. 205
-
 1 Rechnungsfehler und Schreibversehen in rechtskräftigen Verfügungen und Entscheiden können innert
 
 fünf Jahren nach Eröffnung auf Antrag oder von Amtes wegen von der Behörde, der sie unterlaufen sind,
@@ -4492,6 +4505,7 @@ Einleitung des Nachsteuerverfahrens.
 3 Das Recht, die Nachsteuer festzusetzen, erlischt 15 Jahre nach Ablauf der Steuerperiode, auf die sie
 
 sich bezieht.
+
 Art. 208
 Nachsteuerverfahren
 1 Die Einleitung eines Nachsteuerverfahrens wird der steuerpflichtigen Person schriftlich mitgeteilt. Wenn
@@ -4612,7 +4626,6 @@ Verfügung gestanden haben.
 
 häuslicher Gemeinschaft gelebt oder deren Vermögensgegenstände verwahrt oder verwaltet haben,
 müssen auch Einsicht in ihre Räume und Behältnisse gewähren.
-
 3 Erhalten die Erben sowie die Personen, welche die gesetzliche Vertretung von Erben, die
 
 Erbschaftsverwaltung oder die Willensvollstreckung innehaben, nach Aufnahme des Inventars Kenntnis
@@ -4621,8 +4634,8 @@ zehn Tagen der Behörde, die die Inventaraufnahme angeordnet hat, oder der Inven
 Inventarnotar bekannt geben.
 4 Der Inventaraufnahme müssen mindestens eine handlungsfähige Erbin, ein handlungsfähiger Erbe, die
 
-gesetzliche Vertreterin oder der gesetzliche Vertreter unmündiger oder entmündigter Erbinnen oder Erben
-beiwohnen.
+gesetzliche Vertreterin oder der gesetzliche Vertreter minderjähriger oder unter umfassender
+Beistandschaft stehender [Fassung vom 1. 2. 2012] Erbinnen oder Erben beiwohnen.
 5 Die Inventarnotarin oder der Inventarnotar macht Dritte und Erben auf die eidgenössischen und
 
 kantonalen gesetzlichen Vorschriften und auf die Straffolgen im Falle derer Verletzung aufmerksam.
@@ -4646,15 +4659,17 @@ steuerrechtlichen Wohnsitz oder Aufenthalt der verstorbenen Person.
 2 Für die Anordnung der Siegelung ist die Gemeinde zuständig, in der die Erblasserin oder der Erblasser
 
 den letzten steuerrechtlichen Wohnsitz oder Aufenthalt gehabt oder steuerbare Werte besessen hat.
+
 3 Für die Anordnung der Inventaraufnahme durch eine im Notariatsregister des Kantons Bern
 
 eingetragene Notarin oder einen im Notariatsregister des Kantons Bern eingetragenen Notar ist die
 Regierungsstatthalterin oder der Regierungsstatthalter des Ortes zuständig, an dem die Erblasserin oder
 der Erblasser den letzten steuerrechtlichen Wohnsitz oder Aufenthalt gehabt hat. [Fassung vom 22. 11.
 2005]
-4 Ordnet die Vormundschaftsbehörde oder ein Gericht eine Inventaraufnahme an, so ist dem zuständigen
+4 Ordnet die Kindes- und Erwachsenenschutzbehörde [Fassung vom 1. 2. 2012] oder ein Gericht eine
 
-Regierungsstatthalteramt eine Ausfertigung des Inventars zuzustellen.
+Inventaraufnahme an, so ist dem zuständigen Regierungsstatthalteramt eine Ausfertigung des Inventars
+zuzustellen.
 5 Die Regierungsstatthalterin oder der Regierungsstatthalter ist zuständig, Bussen wegen Verletzung von
 
 Verfahrenspflichten im Inventarverfahren zu verhängen.
@@ -4777,7 +4792,6 @@ Anstiftung, Gehilfenschaft, Mitwirkung
 steuerpflichtigen Person eine Steuerhinterziehung bewirkt oder daran mitwirkt, wird ohne Rücksicht auf die
 Strafbarkeit der steuerpflichtigen Person mit Busse bestraft und haftet überdies solidarisch für die
 hinterzogene Steuer.
-
 2 Die Busse beträgt bis zu 10 000 Franken, in schweren Fällen oder bei Rückfall bis zu 50 000 Franken.
 3 Zeigt sich eine Person nach Absatz 1 erstmals selbst an und sind die Voraussetzungen nach Artikel 217
 
@@ -4820,6 +4834,7 @@ die Person die Behörden bei der Berichtigung des Inventars vorbehaltlos unterst
 Art. 221
 Erben, Ehegatten
 1 Stirbt die steuerpflichtige Person, so entfällt die Busse.
+
 2 Die steuerpflichtige Person, die in rechtlich und tatsächlich ungetrennter Ehe lebt, wird nur für die
 
 Hinterziehung ihrer eigenen Steuerfaktoren gebüsst.
@@ -4899,6 +4914,7 @@ Steuerbetrug
 
 inhaltlich unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und
 andere Bescheinigungen Dritter zur Täuschung braucht, wird mit Freiheitsstrafe bis zu drei Jahren oder mit
+
 Geldstrafe bestraft. [Fassung vom 14. 12. 2004]
 2 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 3 Liegt eine Selbstanzeige nach Artikel 217 Absatz 3 oder Artikel 222a Absatz 1 vor, so wird von einer
@@ -5054,6 +5070,7 @@ Fälligkeit der periodischen Steuern
 2 Der Regierungsrat setzt die Fälligkeitstermine fest. Er kann für juristische Personen, deren
 
 Geschäftsjahr nicht dem Kalenderjahr entspricht, eine abweichende Regelung treffen.
+
 3 Nach Eingang der Steuererklärung wird der steuerpflichtigen Person eine Steuerrechnung zugestellt.
 
 Die Steuerrechnung gilt je nach Stand des Veranlagungsverfahrens als provisorische Rechnung oder als
@@ -5146,6 +5163,7 @@ Quellenbesteuerte Personen
 
 Niederlassungsbewilligung, die im Kanton Bern jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben,
 unterliegen nicht dem Ratenbezug.
+
 2 Unterliegen sie bei einer Schuldnerin oder einem Schuldner der steuerbaren Leistung im Kanton Bern
 
 dem Steuerbezug an der Quelle, so tritt der Steuerabzug an die Stelle der im ordentlichen Verfahren vom
@@ -5174,7 +5192,6 @@ Verzugs- und Vergütungszins
 1 Für nicht oder verspätet bezahlte Beträge wird vom 31. Tag ab Fälligkeit ein Verzugszins geschuldet.
 
 Die Verzugszinspflicht wird durch das Ergreifen eines Rechtsmittels oder die Gewährung von
-
 Zahlungserleichterungen nicht berührt. [Fassung vom 23. 3. 2010]
 2 Ein in Rechnung gestellter und bezahlter, aber gemäss rechtskräftiger Veranlagung nicht geschuldeter
 
@@ -5248,7 +5265,6 @@ Leistung von Sicherheiten geknüpft werden. [Fassung vom 24. 2. 2008]
 6 Das Erlassverfahren ist kostenfrei. Kosten können ganz oder teilweise auferlegt werden, wenn ein
 
 Gesuch offensichtlich unbegründet ist.
-
 7 Gegen Erlassentscheide kann Rekurs an die Steuerrekurskommission erhoben werden. [Eingefügt am
 
 24. 2. 2008]
@@ -5381,6 +5397,7 @@ machen. [Absätze 4 und 5 entsprechen den bisherigen Absätzen 3 und 4]
 
 Zwangsverwertung. [Absätze 4 und 5 entsprechen den bisherigen Absätzen 3 und 4]
 Art. 242
+
 Sicherstellung
 1 Hat die steuerpflichtige Person keinen Wohnsitz in der Schweiz oder erscheint die Bezahlung der von ihr
 
@@ -5409,7 +5426,6 @@ Arrest
 und Konkurs ist nicht zulässig.
 5. Rückerstattung
 Art. 244
-
 Anspruch und Verrechnung [Fassung vom 24. 2. 2008]
 1 Die steuerpflichtige Person kann einen Steuerbetrag zurückfordern, wenn sie irrtümlicherweise eine
 
@@ -5492,7 +5508,6 @@ Gemeindesteuern erheben.
 massgebend.
 Art. 248
 Gemeindereglemente
-
 1 Die Gemeinden regeln die Behördenorganisation und die Zuständigkeiten im Organisationsreglement.
 2 Reglemente über fakultative Gemeindesteuern regeln insbesondere
 
@@ -5548,6 +5563,7 @@ Quelle erhoben werden, richtet sich auch die Erhebung der Gemeindesteuern nach d
 die Kantonssteuern.
 Art. 250
 Steuerberechnung
+
 1 Die Tarife, die Steuerfaktoren sowie allfällige Steuererleichterungen für die Kantonssteuern gelten auch
 
 für die Gemeindesteuern.
@@ -5566,9 +5582,10 @@ c
 
 der Kapitalsteuer für Holding- und Domizilgesellschaften.
 
-3 Die Gemeinde setzt die Steueranlage zusammen mit dem Beschluss über den Voranschlag jährlich fest.
+3 Die Gemeinde setzt die Steueranlage zusammen mit dem Beschluss über das Budget [Fassung vom 28.
 
-Die Steueranlage ist für alle betroffenen Steuern gleich.
+3. 2012] jährlich fest. Die Steueranlage ist für alle betroffenen Steuern gleich.
+
 Art. 251
 Berechtigte Gemeinde
 1 Soweit sich aus den folgenden Bestimmungen nicht etwas anderes ergibt, stehen die Einkommens- und
@@ -5584,7 +5601,6 @@ Steuerteilungen unter bernischen Gemeinden
 Die Gemeindesteuern werden im Veranlagungsverfahren auf die Gemeinden aufgeteilt, wenn nach
 Massgabe der folgenden Artikel ein Grund für eine Steuerteilung vorliegt.
 Art. 253
-
 a Grundbesitz
 1 Besitzt eine steuerpflichtige Person unbewegliches Privatvermögen in einer anderen als der nach Artikel
 
@@ -5625,6 +5641,7 @@ Gewinne aus der Veräusserung von Grundstücken, Wasserkräften oder Teilen davo
 Einkommens- oder Gewinnsteuer unterliegen.
 
 Art. 255
+
 c Selbstständiger Wohnsitz
 1 Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe und haben sie am Ende der
 
@@ -5656,7 +5673,6 @@ zusätzlichen Steuer der Gemeinde unterworfen werden.
 2 Der amtliche Wert von Grundstücken und Wasserkräften darf nicht als Bemessungsgrundlage für
 
 andere Gemeindeabgaben als die Liegenschaftssteuer und Schwellentellen verwendet werden.
-
 Art. 258
 Liegenschaftssteuer
 a Gegenstand
@@ -5694,6 +5710,7 @@ abgeschlossen hat. [Eingefügt am 5. 6. 2005]
 
 anwendbar.
 Art. 260
+
 c Steuerberechnung
 1 Steuerperiode ist das Kalenderjahr.
 2 Die Liegenschaftssteuer wird auf dem amtlichen Wert am Ende des Steuerjahres ohne Abzug der
@@ -5701,9 +5718,9 @@ c Steuerberechnung
 Schulden berechnet.
 Art. 261
 d Steuersatz
-1 Der Satz der Liegenschaftssteuer wird zusammen mit dem Beschluss über den Voranschlag jährlich
+1 Der Satz der Liegenschaftssteuer wird zusammen mit dem Beschluss über das Budget [Fassung vom 28.
 
-festgesetzt.
+3. 2012] jährlich festgesetzt.
 2 Der Steuersatz beträgt höchstens 1,5 Promille des amtlichen Wertes.
 3 ... [Aufgehoben am 24. 2. 2008]
 
@@ -5761,6 +5778,7 @@ Art. 265
 ... [Aufgehoben am 22. 2. 2002]
 4. Verfahren
 Art. 266
+
 Rechtspflege
 1 Die fakultativen Gemeindesteuern werden von der Gemeinde veranlagt.
 2 Gegen die Veranlagungsverfügung kann Einsprache erhoben werden. Sofern die Erhebung einer
@@ -5825,6 +5843,7 @@ Vereinigte Staaten von Amerika.
 XI. Übergangsbestimmungen
 1. Steuern der natürlichen Personen
 Art. 272
+
 Übergang zur jährlichen Veranlagung
 1 Der Wechsel der zeitlichen Bemessung erfolgt auf den Beginn des Kalenderjahres 2001.
 2 Die Einkommenssteuer der natürlichen Personen für die Steuerperiode 2001 wird nach neuem Recht
@@ -5854,7 +5873,6 @@ können abgezogen werden.
 
 Art. 274
 Ausserordentliche Aufwendungen der Jahre 1999 und 2000
-
 1 Vom für die Steuerperiode 1999/2000 zugrunde gelegten steuerbaren Einkommen werden, wenn am 1.
 
 Januar des Jahres 2001 eine Steuerpflicht im Kanton Bern besteht, die im Durchschnitt der Jahre 1999
@@ -5896,6 +5914,7 @@ Verlustvortrag geschäftlicher Betriebe
 sowie mit Grundstückgewinnen auf zum Geschäftsvermögen gehörenden Grundstücken der Jahre 1999
 und 2000 verrechnet werden. Vor- und Rückträge von Verlusten innerhalb der Jahre 1999 und 2000 sind
 möglich.
+
 2 Verlustüberschüsse der Geschäftsjahre 1999 und 2000 werden mit dem übrigen ordentlichen
 
 Einkommen der Jahre 1999 und 2000 verrechnet. Ausserordentliche Aufwendungen der Jahre 1999 und
@@ -5927,7 +5946,6 @@ betreffend die Hauptrevision der amtlichen Werte der Grundstücke und Wasserkrä
 über die amtliche Bewertung der Grundstücke und Wasserkräfte, BSG 661.543] begründet oder verlängert
 worden sind, sind nicht zu berücksichtigen, selbst wenn sie für eine längere Dauer im Grundbuch
 eingetragen sind.
-
 Art. 278
 Tarif für regelmässig fliessende Einkünfte
 Die Steuersätze nach Artikel 42 Absätze 1 und 2 werden für das Jahr 2001 um je 0,08 Prozenteinheiten
@@ -5989,7 +6007,6 @@ eine ausländische Konzerngesellschaft, so wird die Differenz zwischen dem Gewin
 Verkehrswert der Beteiligung zum steuerbaren Reingewinn gerechnet. In diesem Fall gehören die
 betreffenden Beteiligungen weiterhin zum Bestand der vor dem 1. Januar 2000 gehaltenen Beteiligungen.
 Gleichzeitig ist die Kapitalgesellschaft oder Genossenschaft berechtigt, in der Höhe dieser Differenz eine
-
 unbesteuerte Reserve zu bilden. Diese Reserve ist steuerlich wirksam aufzulösen, wenn die übertragene
 Beteiligung an einen konzernfremden Dritten veräussert wird, wenn die Gesellschaft, deren
 Beteiligungsrechte übertragen worden sind, ihre Aktiven und Passiven in wesentlichem Umfang veräussert
@@ -6021,6 +6038,7 @@ Erwerbspreises an die einzelne wiederkehrende Leistung als Einkommen, Ertrag ode
 2 Soweit der Erwerbspreis für Grundstücke, die vor dem 1. Januar 1975 erworben worden sind, in Form
 
 wiederkehrender Leistungen erbracht wird, gilt der Kapitalwert dieser Leistungen zum Zeitpunkt des
+
 Erwerbs als anrechenbarer Erwerbspreis. Erreichen die tatsächlich erbrachten Leistungen den Kapitalwert
 nicht oder übersteigen sie diesen, findet Artikel 28 Absatz 2 Anwendung.
 Art. 286
@@ -6053,7 +6071,6 @@ Altrechtliche Fälle
 1 Für Steuerfälle, bei denen der Steueranspruch vor Inkrafttreten dieses Gesetzes entstanden ist, gelten
 
 die Bestimmungen des bisherigen Rechts.
-
 2 Die Bestimmungen über das Steuerstrafrecht finden mit Inkrafttreten dieses Gesetzes Anwendung, auch
 
 wenn die Widerhandlung vor diesem Zeitpunkt beendet wurde.
@@ -6081,6 +6098,7 @@ Spitalversorgungsgesetz vom 5. 6. 2005, BSG 812.11; BAG 05-141]:
 3. Gesetz vom 28. Mai 1911 betreffend die Einführung des schweizerischen Zivilgesetzbuches (EG
 ZGB) [BSG 211.1]:
 4. Kirchensteuergesetz vom 16. März 1994 (KStG) [BSG 415.0]:
+
 5. Gesetz vom 5. März 1961 über Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer (KZG)
 [Aufgehoben durch G vom 11. 6. 2008 über die Familienzulagen, BSG 832.71] :
 Art. 291
@@ -6119,7 +6137,6 @@ Art. 293
 Obligatorische Volksabstimmung
 Dieses Gesetz unterliegt der obligatorischen Volksabstimmung.
 Bern, 21. Mai 2000
-
 Im Namen des Grossen Rates
 Der Präsident: Neuenschwander
 Der Staatsschreiber: Nuspliger
@@ -6145,6 +6162,7 @@ Spitalversorgungsgesetz, BAG 05–106 (Art. 109), in Kraft am 1. 1. 2006
 BAG 06–39, in Kraft am 1. 1. 2007
 22.11.2005 G
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
+
 25.1.2006 G
 BAG 06–74, in Kraft am 1. 7. 2006
 28.11.2006 G
@@ -6169,10 +6187,126 @@ die Nachsteuern nach bisherigem Recht anwendbar.
 [Vergleiche Fussnote zu Artikel 40]
 
 12.9.2011 G
-
 BAG 11–99, in Kraft am 1. 1. 2012
 16.6.2011 G
 betreffend die Einführung des Schweizerischen Zivilgesetzbuches, BAG 11–116 (II.), in Kraft am 1. 1.
 2012
 11.5.2012 G
 BAG 12–43, in Kraft am 1. 7. 2012
+1.2.2012 G
+über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
+28.3.2012 G
+Gemeindegesetz, BAG 12 –67 (II.), in Kraft am 1. 1. 2013
+23.9.2012 G
+BAG 12–84, in Kraft am 1. 1. 2013
+Übergangsbestimmungen
+Für natürliche Personen, die nicht das Schweizer Bürgerrecht haben und zum Zeitpunkt des Inkrafttretens
+von Artikel 16 nach dem Aufwand besteuert werden, gilt Artikel 16 in den nächsten fünf Jahren in der
+folgenden Fassung:* [Durch die Redaktionskommission am 11. Mai 2012 in Anwendung von Artikel 25 des
+Publikationsgesetzes berichtigt.]
+
+Art. 16
+1. Natürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit in der
+Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und hier keine Erwerbstätigkeit
+ausüben, haben das Recht, bis zum Ende der laufenden Steuerperiode an Stelle der
+Einkommens- und Vermögenssteuer eine Pauschalsteuer nach dem Aufwand zu entrichten.
+2. Sind diese Personen nicht Schweizer Bürger, so steht ihnen das Recht auf Entrichtung der
+Steuer nach dem Aufwand auch weiterhin zu.
+
+3. Die Steuer wird nach dem Aufwand der steuerpflichtigen Person und deren Familie bemessen
+und nach den ordentlichen Tarifen der Einkommens- und Vermögenssteuer berechnet. Sie muss
+aber mindestens gleich hoch angesetzt werden wie die nach den ordentlichen Tarifen berechnete
+Steuer vom gesamten Bruttovermögen und vom Bruttoertrag
+a
+
+des in der Schweiz gelegenen unbeweglichen Vermögens und dessen Ertrags,
+
+b
+
+der in der Schweiz gelegenen Fahrnis und deren Ertrags,
+
+c
+
+des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss der
+grundpfändlich gesicherten Forderungen, und dessen Ertrags,
+
+d
+
+der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechten und
+deren Ertrags,
+
+e
+
+der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen,
+
+f
+
+der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der Schweiz
+abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder
+teilweise Entlastung von ausländischen Steuern beansprucht.
+
+4. Der Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen
+Vorschriften. Er kann eine von Absatz 3 abweichende Steuerbemessung und Steuerberechnung
+vorsehen, wenn dies erforderlich ist, um den in den Absätzen 1 und 2 erwähnten
+steuerpflichtigen Personen die Entlastung von den Steuern eines ausländischen Staates zu
+ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung
+abgeschlossen hat.
+Inkrafttreten
+
+1. Die Änderung von Artikel 16 tritt zusammen mit dem Bundesgesetz über die Besteuerung nach
+dem Aufwand in Kraft.* [Durch die Redaktionskommission am 11. Mai 2012 in Anwendung von Artikel
+25 des Publikationsgesetzes berichtigt.]
+
+[Bis zu diesem Zeitpunkt gilt Art. 16 StG in der folgenden Fassung:
+Art. 16
+1. Natürliche Personen, die erstmals oder nach mindestens zehnjähriger
+Landesabwesenheit in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen
+und hier keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der laufenden
+Steuerperiode an Stelle der Einkommens- und Vermögenssteuer eine Pauschalsteuer
+nach dem Aufwand zu entrichten.
+2. Sind diese Personen nicht Schweizer Bürger, so steht ihnen das Recht auf Entrichtung
+der Steuer nach dem Aufwand auch weiterhin zu.
+3. Die Steuer wird nach dem Aufwand der steuerpflichtigen Person und deren Familie
+bemessen und nach den ordentlichen Tarifen der Einkommens- und Vermögenssteuer
+berechnet. Sie muss aber mindestens gleich hoch angesetzt werden wie die nach den
+ordentlichen Tarifen berechnete Steuer vom gesamten Bruttovermögen und vom
+Bruttoertrag
+a
+
+des in der Schweiz gelegenen unbeweglichen Vermögens und dessen Ertrags,
+
+b
+
+der in der Schweiz gelegenen Fahrnis und deren Ertrags,
+
+c
+
+des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss
+der grundpfändlich gesicherten Forderungen, und dessen Ertrags,
+
+d
+
+der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechten
+und deren Ertrags,
+
+e
+
+der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen
+fliessen,
+
+f
+
+der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der
+Schweiz abgeschlossenen Abkommens zur Vermeidung der
+Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen
+Steuern beansprucht.
+
+4. Der Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand
+erforderlichen Vorschriften. Er kann eine von Absatz 3 abweichende Steuerbemessung
+und Steuerberechnung vorsehen, wenn dies erforderlich ist, um den in den Absätzen 1
+und 2 erwähnten steuerpflichtigen Personen die Entlastung von den Steuern eines
+ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur
+Vermeidung der Doppelbesteuerung abgeschlossen hat.]
+
+2. Die übrigen Änderungen treten am 1. Januar 2013 in Kraft.* [Durch die Redaktionskommission am
+11. Mai 2012 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.]
