@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.11"
 title: "Geschäftsordnung des Verwaltungsgerichtes"
 lang: "de"
-version: "2012-06-28"
-source: "https://bgs.zg.ch/api/de/texts_of_law/162.11/versions/979/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/162.11/versions/1812/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19962"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäftsordnung des Verwaltungsgerichtes
 
-Vom 14. Januar 1977 (Stand 28. Juni 2012)
+Vom 14. Januar 1977 (Stand 1. Januar 2013)
 
 Das Verwaltungsgericht des Kantons Zug,
 
@@ -61,7 +61,7 @@ beschliesst:
 
 - 1. die verwaltungsrechtliche Kammer;
 - 2. die abgaberechtliche Kammer;
-- 3. die sozialverischerungsrechtliche Kammer;
+- 3. die sozialversicherungsrechtliche Kammer;
 - 4. \* die fürsorgerechtliche Kammer.
 
 <sup>2</sup> Die Kammern bestehen aus je fünf Mitgliedern. Sie urteilen in Fünfer- oder Dreierbesetzung gemäss § 20. Bei Verhinderung eines Mitgliedes der Dreierkammer werden in erster Linie die weiteren Mitglieder der Kammer beigezogen. Dabei sind die §§ 10 und 12 sinngemäss anwendbar. \*
@@ -95,7 +95,11 @@ beschliesst:
 
 ###### § 7<sup>bis</sup> \* Fürsorgerechtliche Kammer
 
-<sup>1</sup> Die fürsorgerechtliche Kammer beurteilt Beschwerden wegen fürsorgerischer Freiheitsentziehung und Zwangsmassnahmen im Gesundheitswesen. \*
+<sup>1</sup> Die fürsorgerechtliche Kammer beurteilt: \*
+
+- 1. \* Beschwerden gegen fürsorgerische Unterbringungen;
+- 2. \* Beschwerden gegen Entscheide der Kindes- und Erwachsenenschutzbehörde;
+- 3. \* Beschwerden gegen die Anordnung von Zwangsmassnahmen gemäss Gesundheitsgesetz.
 
 ###### § 8 Beurteilung
 
@@ -327,6 +331,10 @@ GS 21, 3
 | 31.01.2012 | 28.06.2012 | § 3 Abs. 1, 11. | eingefügt | GS 31, 575 |
 | 31.01.2012 | 28.06.2012 | § 3 Abs. 3 | eingefügt | GS 31, 575 |
 | 31.01.2012 | 28.06.2012 | § 5 Abs. 1, 4. | eingefügt | GS 31, 575 |
+| 31.01.2012 | 01.01.2013 | § 7<sup>bis</sup> Abs. 1 | geändert | GS 31, 575 |
+| 31.01.2012 | 01.01.2013 | § 7<sup>bis</sup> Abs. 1, 1. | eingefügt | GS 31, 575 |
+| 31.01.2012 | 01.01.2013 | § 7<sup>bis</sup> Abs. 1, 2. | eingefügt | GS 31, 575 |
+| 31.01.2012 | 01.01.2013 | § 7<sup>bis</sup> Abs. 1, 3. | eingefügt | GS 31, 575 |
 | 31.01.2012 | 28.06.2012 | § 13 | Titel geändert | GS 31, 575 |
 | 31.01.2012 | 28.06.2012 | § 13 Abs. 1 | geändert | GS 31, 575 |
 | 31.01.2012 | 28.06.2012 | § 13 Abs. 2 | geändert | GS 31, 575 |
@@ -364,6 +372,10 @@ GS 21, 3
 | § 7 Abs. 1, 3. | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
 | § 7<sup>bis</sup> | 07.11.1991 | 26.03.1992 | eingefügt | GS 24, 21 |
 | § 7<sup>bis</sup> Abs. 1 | 23.10.2007 | 01.01.2008 | geändert | GS 29, 681 |
+| § 7<sup>bis</sup> Abs. 1 | 31.01.2012 | 01.01.2013 | geändert | GS 31, 575 |
+| § 7<sup>bis</sup> Abs. 1, 1. | 31.01.2012 | 01.01.2013 | eingefügt | GS 31, 575 |
+| § 7<sup>bis</sup> Abs. 1, 2. | 31.01.2012 | 01.01.2013 | eingefügt | GS 31, 575 |
+| § 7<sup>bis</sup> Abs. 1, 3. | 31.01.2012 | 01.01.2013 | eingefügt | GS 31, 575 |
 | § 9 Abs. 1, 7. | 07.11.1991 | 26.03.1992 | geändert | GS 24, 21 |
 | § 9 Abs. 2 | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
 | § 10 Abs. 1 | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
