@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11.9.1"
 title: "RÈGLEMENT sur la détermination de la valeur locative"
 lang: "fr"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/96600/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/96609/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19035"
 format: "pdf"
 ---
 
-Adopté le 11.12.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2013 (en vigueur)
+Adopté le 11.12.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2014 (en vigueur)
 
 RÈGLEMENT
 sur la détermination de la valeur locative
@@ -73,7 +73,7 @@ tableaux annexés au présent règlement.
 
 L'absence manifeste de confort du logement ou un environnement exceptionnellement défavorable sont des éléments qui,
 s'ils sont réalisés, ont chacun pour effet une réduction de 10 % de la valeur locative.
-Art. 4 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+Art. 4 1, 2, 3, 4, 6, 7, 8, 9, 10, 12
 1
 
 Le taux d'adaptation de la valeur locative fondée sur les données du recensement fédéral de 1990 est fixé à 23% (indice
@@ -81,12 +81,20 @@ Le taux d'adaptation de la valeur locative fondée sur les données du recenseme
 2
 
 Le taux d'adaptation de la valeur locative fondée sur les données du recensement fédéral de 2000 est fixé à :
+
+642.11.9.1
 –
 –
 –
 –
 –
 –
+–
+–
+–
+–
+
+R. détermination de la valeur locative
 
 5 % (indice 105) pour la période fiscale 2004 ;
 6 % (indice 106) pour la période fiscale 2005 ;
@@ -94,17 +102,10 @@ Le taux d'adaptation de la valeur locative fondée sur les données du recenseme
 9 % (indice 109) pour la période fiscale 2007 ;
 11 % (indice 111) pour la période fiscale 2008 ;
 14 % (indice 114) pour la période fiscale 2009 ;
-
-642.11.9.1
-–
-–
-–
-
-R. détermination de la valeur locative
-
 15 % (indice 115) pour la période fiscale 2010 ;
 16 % (indice 116) pour la période fiscale 2011 ;
-17% (indice 117) pour la période fiscale 2012.
+17 % (indice 117) pour la période fiscale 2012 ;
+17 % (indice 117) pour la période fiscale 2013.
 
 3
 
@@ -928,12 +929,12 @@ Yvorne
 0.83
 0.85
 
+en vigueur
+Etat au 01.01.2014
+
 Tableau des modifications ( RVLoc )
 
 642.11.9.1
-
-en vigueur
-Etat au 01.01.2013
 
 Règlement sur la détermination de la valeur locative (RVLoc)
 
@@ -981,18 +982,22 @@ ev le 01.01.2004
 bloc le 28.01.2004
 Art.
 Annexe
-Annexe
-2
-3
-4
 
 Alinéa(s)
 1-3
+
+Annexe
+
 1a,2a,3a
 
 En vigueur le
 
+2
+3
+
 1
+
+4
 
 642.11.9.1-03
 
@@ -1000,18 +1005,26 @@ modif. en
 
 Etat
 Modification
+
+historique
+
 Introduction
+
+historique
+
 Modification
+
+historique
+
 Modification
+
+historique
+
 Modification
+
+historique
 
 (RA/FAO 08.03.2005)
-
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.01.2005
 
@@ -1021,19 +1034,23 @@ bloc le 23.02.2005
 Cette modiﬁcation a fait l'objet d'une requête à la Cour constitutionnelle enregistrée le 31 mars 2005 (FAO 05.04.2005), rejetée
 le 28 juin 2005 (FAO 05.07.2005).
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-3
-Introduction
-historique
 4
+
+Alinéa(s)
+3
 
 642.11.9.1-04
 
+En vigueur le
+
 modif. en
 
+Etat
+Introduction
+
 (RA/FAO 14.02.2006)
+
+historique
 
 ev le 01.01.2006
 
@@ -1059,7 +1076,7 @@ Introduction
 
 historique
 
-ev le 01.01.2008
+ev le 31.12.2007
 
 (RA/FAO 30.11.2007)
 
@@ -1067,26 +1084,33 @@ bloc le 21.11.2007
 Actes liés
 Art.
 4
-4
 
 Alinéa(s)
 2
-3-4
-
-642.11.9.1-06
 
 En vigueur le
-
-modif. en
+01.01.2008
 
 Etat
 Modification
+
+historique
+
+4
+
+3-4
+
+01.01.2008
+
 Abrogation
+
+historique
+
+modif. en
 
 (RA/FAO 19.09.2008)
 
-historique
-historique
+642.11.9.1-06
 
 ev le 01.01.2008
 
@@ -1094,24 +1118,26 @@ ev le 01.01.2008
 
 bloc le 10.09.2008
 Actes liés
+Les modiﬁcations 5 et 6 entrent en vigueur au 1er janvier 2007. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
+sont mentionnées.
 Art.
 4
 
 Alinéa(s)
 2
 
-642.11.9.1-07
-
 En vigueur le
-
-modif. en
 
 Etat
 Modification
 
-(RA/FAO 06.03.2009)
-
 historique
+
+642.11.9.1-07
+
+modif. en
+
+(RA/FAO 06.03.2009)
 
 ev le 01.01.2009
 
@@ -1120,22 +1146,19 @@ ev le 01.01.2009
 bloc le 25.02.2009
 Actes liés
 Art.
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-
 4
 
+Alinéa(s)
 2
 
 642.11.9.1-08
 
-Modification
+En vigueur le
 
 modif. en
+
+Etat
+Modification
 
 (RA/FAO 25/29.12.2009)
 
@@ -1252,6 +1275,31 @@ Art.
 Alinéa(s)
 2
 
+642.11.9.1-13
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 13.12.2013)
+
+historique
+
+ev le 01.01.2014
+
+(RA/FAO 13.12.2013)
+
+bloc le 04.12.2013
+Actes liés
+Art.
+4
+
+Alinéa(s)
+2
+
 En vigueur le
 
 Etat
@@ -1266,6 +1314,7 @@ lien vers acte en vigueur
 
 Règlement sur la détermination de la valeur locative (RVLoc)
 du 11.12.2000
+
 Préambule
 Comm. A :
 
@@ -1277,15 +1326,15 @@ Comm. A :
 
 Art. 2
 
-Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
-Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
 lien vers article
 
 Comm. A :
 
-Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
 en vigueur
 
