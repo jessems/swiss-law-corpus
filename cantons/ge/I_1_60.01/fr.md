@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d’application de la loi sur le tourisme"
 lang: "fr"
-version: "2012-11-12"
-source: "https://www.lexfind.ch/tolv/177636/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/177637/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
@@ -34,24 +34,26 @@ Autorité de perception
 Art. 2 (11)
 
 Titre II Organismes en charge du tourisme
-Chapitre I Fondation pour le tourisme
-Art. 3 Organes de la fondation
-1 La fondation est composée d’un conseil de fondation, d’un bureau et d’un organe de contrôle.
-2 Les compétences de ces différents organes sont définies dans les statuts de la fondation.
-Art. 4 Rapport de gestion
-En application de l’article 3, alinéa 4, de la loi, le conseil de fondation adresse au Conseil d’Etat un rapport de gestion détaillé de l’année écoulée au plus tard le 31 octobre.
+Chapitre I(16) Fondation Genève Tourisme & Congrès
+Art. 3 (16) Organes de la Fondation Genève Tourisme & Congrès
+1 Les organes de la Fondation Genève Tourisme & Congrès (ci-après : la fondation) sont le conseil de fondation, la direction générale et l’organe de révision.
+2 Les compétences de ces différents organes sont définies dans les statuts et le règlement d'organisation de la fondation.
+Art. 3A (16) Composition du conseil de fondation
+1 Les membres du conseil de fondation sont nommés par le Conseil d’Etat.
+2 Les membres représentant la Ville de Genève, l’Association des communes genevoises, les milieux du tourisme et les milieux économiques sont nommés sur proposition de l’entité
+représentée.
+3 Les membres représentant les milieux du tourisme doivent disposer de compétences dans le domaine du tourisme.
+4 La notion de « milieux du tourisme » vise les représentants des milieux économiques concernés par la promotion touristique. Eu égard à leur contribution au financement du tourisme,
+il s'agit des milieux de l'hôtellerie, de la restauration, du voyage, du commerce et des autres secteurs de l'économie genevoise concernés par la promotion touristique.
+Art. 4 (16) Rapport de gestion
+En application de l'article 3, alinéa 4, de la loi, le conseil de fondation adresse au Conseil d'Etat un rapport de gestion détaillé de l'année écoulée au plus tard le 31 octobre. Le Conseil
+d'Etat transfère ce rapport au Grand Conseil pour information.
 Art. 5 Affectation des subventions
 Les subventions de l’Etat, de la Ville et des autres communes intéressées sont affectées à la promotion du tourisme.
-Art. 5A (11)
-La Fondation pour le tourisme est autorisée à constituer une réserve, d'un montant maximum de 300 000 F, destinée à soutenir financièrement des congrès, événements, manifestations
-à caractère international contribuant au rayonnement de Genève.
+Art. 5A (16)
 
-Chapitre II Genève tourisme & Congrès(15)
-Art. 6 (11) Genève Tourisme & Congrès (15)
-1 Genève Tourisme & Congrès (15) communique à la Fondation au plus tard le 30 juin ses comptes et son rapport d'activité, et au plus tard le 31 octobre son budget dûment motivé
-pour l'année suivante.
-2 Le conseil de fondation arrête sur la base de ces documents le montant des fonds nécessaires au fonctionnement de l'association, et lui transfère ce montant conformément aux
-principes retenus à l'article 33 de la loi.
+Chapitre II(16)
+Art. 6 (16)
 
 Titre III Taxe de séjour
 Art. 7 Définitions
@@ -101,6 +103,7 @@ f) camping et auberge de jeunesse
 2 Le montant de la taxe de séjour forfaitaire au sens de l'article 13 de la loi est de 60 F par personne.
 
 Titre IV Taxe de promotion du tourisme(11)
+
 Chapitre I Dispositions générales
 Art. 11 Assujettissement
 Avantage direct
@@ -399,7 +402,6 @@ Art. 27(11) Coefficients de pondération
 Taille de l’entreprise ou de la succursale
 
 Le montant de la taxe de base est multiplié par les coefficients suivants, en fonction de l'effectif du personnel de l'entreprise ou de la succursale concernée :
-
 a) de 1 à 5 personnes :
 
 0,5
@@ -506,10 +508,10 @@ le cadre des contrôles prévus par l’article 30 de la loi.
 Art. 35 Sommation
 La sommation prévue à l’article 29, alinéa 1, de la loi est adressée au débiteur qui n’a pas retourné les formules ou fourni les renseignements et pièces justificatives nécessaires dans
 les délais impartis, par pli recommandé et à ses frais.
+
 Art. 36 Taxation d’office
 1 Si le débiteur n'a pas donné suite à la sommation dans le délai fixé ou s'il a refusé de fournir des indications ou justificatifs demandés, l'autorité de perception procède à la taxation
 d’office sur la base de tous les indices concluants dont il a connaissance.(11)
-
 2 Dans ce cas, la taxation est définitive pour une année et n’est susceptible d’aucun recours, à moins que le débiteur ne prouve qu’il a été empêché de remettre les formules de
 décompte ou de déclaration, ou de répondre, par force majeure.
 3 Si le débiteur ne remet pas les formules, pour une année, la taxation établie sur la base des formules de l’année précédente est majorée, au maximum, de 10% sans recours.
@@ -520,11 +522,14 @@ Art. 36A(11)
 Titre VI Dispositions finales et transitoires
 Art. 37 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 1994.
-Art. 38(1) Dispositions transitoires
-1 (7)
-Taxe hôtelière
+Art. 38(16) Dispositions transitoires
+Modifications du 6 juin 1994
 
-2 Les nouveaux taux prévus à l’article 14 du présent règlement s’appliquent aux factures émises depuis l’entrée en vigueur de la modification.
+1 Les nouveaux taux prévus à l’article 14 du présent règlement s’appliquent aux factures émises depuis l’entrée en vigueur de la modification.
+Modifications du 24 juillet 2013
+
+2 Le premier mandat des membres de la commission consultative du tourisme commence le 1 er janvier 2013 et dure jusqu’au 31 mai de l’année suivant le renouvellement du Grand
+Conseil et du Conseil d’Etat.
 ANNEXES
 Plan secteur A aéroport
 Plan secteur A centre-ville
@@ -577,6 +582,10 @@ a. : 2, chap. II du titre IV, chap. III du titre IV, 13, 14, 15, 16, 17, 18, 19,
 27.07.2011
 15. n.t. : rectification selon 7C/1, B 2 05 (chap. II du titre II, 6 (note), 6/1)
 12.11.2012
+16. n. : 3A;
+24.07.2013
+n.t. : chap. I du titre II, 3, 4, 38;
+a. : 5A, 6, chap. II du titre II
 
 18.06.1994
 
@@ -597,3 +606,4 @@ Modifications :
 31.08.2010
 01.01.2012
 12.11.2012
+01.01.2013
