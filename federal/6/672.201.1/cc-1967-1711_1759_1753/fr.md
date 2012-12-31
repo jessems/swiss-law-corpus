@@ -4,8 +4,8 @@ sr: "672.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753"
 title: "Ordonnance 1 du DFF du 6 décembre 1967 relative à l'imputation forfaitaire d'impôt"
 lang: "fr"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1711_1759_1753-20121201-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1711_1759_1753-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,9 +14,9 @@ relative à l’imputation forfaitaire d’impôt1
 
 672.201.1
 
-du 6 décembre 1967 (Etat le 1er décembre 2012)
+du 6 décembre 1967 (Etat le 1er janvier 2013)
 
-Le Département fédéral des finances2,
+Le Département fédéral des finances (DFF)2,
 vu les art. 9, 10, 11 et 24 de l’ordonnance du 22 août 1967 relative à l’imputation
 forfaitaire d’impôt3 (dénommée ci-après «ordonnance du Conseil fédéral»),4
 arrête:
@@ -39,23 +39,26 @@ part aux intérêts passifs, aux frais et autres déductions, est notablement su
 inférieure.
 4 Lorsque les déductions désignées à l’art. 11, al. 3, de l’ordonnance du Conseil
 
-fédéral sont prises en considération pour le calcul du montant maximum, les amortissements et pertes en capital peuvent être compensés avec les plus-values et gains
-en capital correspondants.
+fédéral sont prises en considération pour le calcul du montant maximum, les amor-
 
 RO 1967 1759
 1
-Nouvelle teneur selon le ch. I de l’O du DFF du 14 déc. 1981 (RO 1981 1999).
+Nouvelle teneur selon le ch. I de l’O du DFF du 14 déc. 1981, en vigueur depuis le
+1er janv. 1982 (RO 1981 1999).
 2
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 3
 RS 672.201
 4
-Nouvelle teneur selon le ch. I de l’O du DFF du 14 déc. 1981 (RO 1981 1999).
+Nouvelle teneur selon le ch. I de l’O du DFF du 14 déc. 1981, en vigueur depuis le
+1er janv. 1982 (RO 1981 1999).
 5
-Abrogés par le ch. I de l’O du DFF du 23 mars 2001 (RO 2001 1065).
+Abrogés par le ch. I de l’O du DFF du 23 mars 2001, avec effet au 1er janv. 2001
+(RO 2001 1065).
 6
-Nouvelle teneur selon le ch. I de l’O du DFF du 14 déc. 1981 (RO 1981 1999). Elle
-s’applique aux revenus échus après le 31 déc. 1980 (ch. III de ladite mod.).
+Nouvelle teneur selon le ch. I de l’O du DFF du 14 déc. 1981, en vigueur depuis le
+1er janv. 1982 (RO 1981 1999). Elle s’applique aux revenus échus après le 31 déc. 1980
+(ch. III de ladite mod.).
 7
 Nouvelle teneur selon le ch. I de l’O du DFF du 23 mars 2001, en vigueur depuis le
 1er janv. 2001 (RO 2001 1065). Elle s’applique aux revenus échus après le 31 déc. 2000
@@ -71,21 +74,28 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 23 mars 2001, en vigueur depui
 
 Double imposition
 
-Art. 5
-L’Administration fédérale des contributions pourra procéder, s’il y a lieu, à la mise à
-jour de la liste des Etats contractants qui figure au ch. II de l’annexe à la présente
-ordonnance.
+tissements et pertes en capital peuvent être compensés avec les plus-values et gains
+en capital correspondants.
+Art. 59
+Le Secrétariat d’Etat aux questions financières internationales peut procéder, s’il y a
+lieu, à la mise à jour de la liste des Etats contractants qui figure au ch. II de l’annexe
+à la présente ordonnance.
 Art. 6
 La présente ordonnance entre en vigueur le 1er janvier 1968.
 
+9
+
 2
+
+Nouvelle teneur selon le ch. I de l’O du DFF du 30 oct. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 5983).
 
 Imputation forfaitaire d'impôt – O 1
 
 672.201.1
 Annexe
 
-I.9 Tarif d’imputation pour les cantons avec imposition
+I.10 Tarif d’imputation pour les cantons avec imposition
 bisannuelle praenumerando
 pour les personnes physiques et les sociétés en nom collectif et en commandite
 Revenu déterminant pour
@@ -154,7 +164,7 @@ de 166 000 à 182 999
 
 Seulement à la charge des cantons.
 
-9
+10
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 10 mars 1988 (RO 1988 604).
 Le nouveau tarif s’applique aux revenus échus après le 31 déc. 1986 (ch. II al. 1 de ladite
@@ -195,15 +205,15 @@ de 287 000 à 331 999
 
 Imputation forfaitaire d'impôt – O 1
 
-II.10 Liste des Etats contractants
-(Etat le 1er avril 2011; valable pour les revenus échus au cours de l’année 2010)11
+II.11 Liste des Etats contractants
+(Etat le 1er avril 2011; valable pour les revenus échus au cours de l’année 2010)12
 L’imputation forfaitaire d’impôt doit actuellement être appliquée sur la base des
 conventions contre les doubles impositions mentionnées dans la liste ci-dessous; elle
-est accordée pour les revenus et impôts indiqués pour chaque Etat contractant.12
+est accordée pour les revenus et impôts indiqués pour chaque Etat contractant.13
 Etats contractants
 date de la convention
 
-Revenus [1]13
+Revenus [1]14
 
 Afrique du Sud
 8.5.07
@@ -233,21 +243,11 @@ Dividendes
 – de filiales (dès 25 %)
 – autres
 Intérêts
-
-10 [40]
-15 [40]
-12 [3] [40]
-
 Dividendes
 – de filiales (dès 25 %)
 – autres
 Intérêts
 Redevances de licences
-
-5
-10
-10 [3]
-5
 
 Algérie
 3.6.06
@@ -257,15 +257,14 @@ Allemagne
 
 Argentine
 23.4.97
-
 Arménie
 12.6.06
 
-10
 11
 12
-
 13
+
+14
 
 Impôts non
 récupérables des Etats
@@ -285,6 +284,13 @@ contractants
 0
 26,375 [16]
 15
+10 [40]
+15 [40]
+12 [3] [40]
+5
+10
+10 [3]
+5
 
 Nouvelle teneur selon le ch. I de l’O de l’AFC du 26 juil. 2012, en vigueur depuis le
 1er déc. 2012 (RO 2012 5813).
@@ -308,7 +314,7 @@ Double imposition
 Etats contractants
 date de la convention
 
-Revenus [1]13
+Revenus [1]14
 
 Australie
 28.2.80
@@ -438,7 +444,7 @@ Imputation forfaitaire d'impôt – O 1
 Etats contractants
 date de la convention
 
-Revenus [1]13
+Revenus [1]14
 
 Corée (Sud)
 12.2.80
@@ -570,7 +576,7 @@ Double imposition
 Etats contractants
 date de la convention
 
-Revenus [1]13
+Revenus [1]14
 
 Hongrie
 9.4.81
@@ -619,6 +625,11 @@ Dividendes
 Intérêts
 Redevances de licences
 Paiements pour services
+Dividendes
+– de filiales (dès 25 %)
+– autres
+Intérêts
+Redevances de licences
 
 Inde
 2.11.94
@@ -643,12 +654,6 @@ Japon
 19.1.71
 
 8
-
-Dividendes
-– de filiales (dès 25 %)
-– autres
-Intérêts
-Redevances de licences
 
 Impôts non
 récupérables des Etats
@@ -691,7 +696,6 @@ contractants
 10 [18]
 10 [18] [27]
 10 [18]
-
 10 [10]
 15 [10]
 10 [3]
@@ -704,7 +708,7 @@ Imputation forfaitaire d'impôt – O 1
 Etats contractants
 date de la convention
 
-Revenus [1]13
+Revenus [1]14
 
 Kazakhstan
 21.10.99
@@ -839,7 +843,7 @@ Double imposition
 Etats contractants
 date de la convention
 
-Revenus [1]13
+Revenus [1]14
 
 Monténégro
 13.4.05
@@ -921,6 +925,17 @@ Dividendes
 – payés à des personnes physiques (dès 10 %) 10
 – autres
 15
+Intérêts
+10 [3]
+Redevances de licences
+5
+Dividendes
+– de filiales (dès 25 %)
+5
+– autres
+15
+Redevances de licences
+5 [31]
 
 Norvège
 7.9.87
@@ -944,22 +959,17 @@ Portugal
 
 Qatar
 24.9.09
-
 République slovaque
 14.2.97
+République tchèque
+4.12.95
 
 10
-
-Intérêts
-Redevances de licences
 
 Impôts non
 récupérables des Etats
 contractants
 % [2]
-
-10 [3]
-5
 
 672.201.1
 
@@ -968,15 +978,18 @@ Imputation forfaitaire d'impôt – O 1
 Etats contractants
 date de la convention
 
-Revenus [1]13
+Revenus [1]14
 
-République tchèque
-4.12.95
+Impôts non
+récupérables des Etats
+contractants
+% [2]
 
-Dividendes
-– de filiales (dès 25 %)
-– autres
-Redevances de licences
+Roumanie
+25.10.93
+Russie
+15.11.95
+
 Dividendes
 Intérêts
 Dividendes
@@ -1012,10 +1025,8 @@ Dividendes
 – autres
 Intérêts
 
-Roumanie
-25.10.93
-Russie
-15.11.95
+10
+10 [3]
 
 Serbie
 13.4.05
@@ -1038,6 +1049,8 @@ Trinité-et-Tobago
 
 Tunisie
 10.2.94
+Ukraine
+30.10.00
 
 Dividendes
 – de filiales (dès 10 %)
@@ -1047,17 +1060,11 @@ Redevances de licences
 Rémunérations de gestion
 Intérêts
 Redevances de licences
+Dividendes
+– de filiales (dès 20 %)
+– autres dividendes payés à des personnes
+morales
 
-Impôts non
-récupérables des Etats
-contractants
-% [2]
-
-5
-15
-5 [31]
-10
-10 [3]
 5
 15
 10 [3] [34]
@@ -1092,25 +1099,30 @@ contractants
 5
 10 [18]
 10 [18]
+5
+15
 
 11
 
 672.201.1
 
-Double imposition
-
 Etats contractants
 date de la convention
 
-Revenus [1]13
+Venezuela
+20.12.96
+Vietnam
+6.5.96
 
-Ukraine
-30.10.00
+Double imposition
 
-Dividendes
-– de filiales (dès 20 %)
-– autres dividendes payés à des personnes
-morales
+Revenus [1]14
+
+Impôts non
+récupérables des Etats
+contractants
+% [2]
+
 – autres dividendes payés à des personnes
 physiques
 Intérêts
@@ -1126,18 +1138,6 @@ Dividendes
 Intérêts
 Redevances de licences
 
-Venezuela
-20.12.96
-Vietnam
-6.5.96
-
-Impôts non
-récupérables des Etats
-contractants
-% [2]
-
-5
-15
 5
 10 [3]
 5
@@ -1179,6 +1179,8 @@ conseil.
 [10] 7 % pour les dividendes de sociétés japonaises cotées en Bourse qui sont versés entre le
 1er janvier 2004 et le 31 décembre 2011 à des personnes morales ou à des personnes
 physiques détenant une participation inférieure à 5 %.
+[11] Imputation forfaitaire de 10 % sur 95 % du montant brut des intérêts.
+[12] 5 % sur les intérêts en relation avec des ventes à crédit entre des entreprises non associées.
 
 12
 
@@ -1186,8 +1188,6 @@ Imputation forfaitaire d'impôt – O 1
 
 672.201.1
 
-[11] Imputation forfaitaire de 10 % sur 95 % du montant brut des intérêts.
-[12] 5 % sur les intérêts en relation avec des ventes à crédit entre des entreprises non associées.
 [13] Pour les intérêts et les redevances de licences exonérés de l’impôt coréen en application
 de la «Foreign Capital Inducement Law» ou de l’art. 69, al. 2, de la «Tax Exemption and
 Reduction Control Law», la Suisse accorde l’imputation forfaitaire d’impôt; on déclarera
@@ -1232,6 +1232,9 @@ imputation forfaitaire.
 intérêts dès le 1er juin 2007 et bénéficiant d’un taux 0 selon la convention.
 [33] Depuis le 1er janvier 2002, le Mexique ne prélève plus d’impôt à la source sur les dividendes.
 [34] 5 % pour les prêts bancaires.
+[35] Aucune imputation forfaitaire n’est accordée pour les revenus de sources américaines qui
+sont soumis, selon les art. 10, al. 2, 11, al. 6, ou 22 de la convention, à l’impôt américain
+à la source au taux de 30 %.
 
 13
 
@@ -1239,9 +1242,6 @@ intérêts dès le 1er juin 2007 et bénéficiant d’un taux 0 selon la convent
 
 Double imposition
 
-[35] Aucune imputation forfaitaire n’est accordée pour les revenus de sources américaines qui
-sont soumis, selon les art. 10, al. 2, 11, al. 6, ou 22 de la convention, à l’impôt américain
-à la source au taux de 30 %.
 [36] 10 % pour les intérêts sur les prêts accordés par un institut financier ou une compagnie
 d’assurances.
 [37] 5 % pour les redevances de licences d’œuvres littéraires, artistiques ou scientifiques.
@@ -1279,19 +1279,24 @@ additionnel chilien.
 [50] 5 % pour les intérêts de prêts bancaires ou de compagnies d’assurance, d’obligations
 traitées en bourse, de ventes à crédit de machines et d’équipements.
 
-14
-
-Imputation forfaitaire d'impôt – O 1
-
-672.201.1
-
-III.14 Art. 9 de l’ordonnance du Conseil fédéral, dans sa teneur
+III.15 Art. 9 de l’ordonnance du Conseil fédéral, dans sa teneur
 du 6 décembre 1967
 Art. 9
 1 Sous réserve de l’art. 10, le montant maximum est calculé sur la base du taux de
 
 l’impôt qui correspond à la charge que représentent pour le bénéficiaire des revenus
 les impôts suisses sur le revenu dus pour l’année d’échéance.
+15
+
+14
+
+Introduit par le ch. II de l’O du DFF du 23 mars 2001, en vigueur depuis le 1er janv. 2001
+(RO 2001 1065).
+
+Imputation forfaitaire d'impôt – O 1
+
+672.201.1
+
 2 Le taux de l’impôt déterminant en vertu de l’al. 1 est fixé à la manière suivante:
 
 a.
@@ -1314,11 +1319,6 @@ tant maximum doit être réduit proportionnellement à ce laps de temps.
 4 Le montant maximum calculé de façon simplifiée ne peut excéder la somme des
 
 impôts suisses sur le revenu dus pour l’année d’échéance.
-
-14
-
-Introduit par le ch. II de l’O du DFF du 23 mars 2001, en vigueur depuis le 1er janv. 2001
-(RO 2001 1065).
 
 15
 
