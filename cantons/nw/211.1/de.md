@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/67328/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/67331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13123"
 format: "pdf"
 ---
 
-211.1 Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches
-(Einführungsgesetz zum Zivilgesetzbuch, EG ZGB) 41
+211.1 Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz
+zum Zivilgesetzbuch, EG ZGB) 41
 vom 24. April 1988 1
 Die Landsgemeinde,
 gestützt auf Art. 52 der Kantonsverfassung, in Ausführung von Art. 52 des Schlusstitels des Schweizerischen
@@ -52,11 +52,9 @@ Das Kantonsgericht ist als Einzelgericht zuständig für:
 die Anordnung der erforderlichen Massnahmen zur Behebung von Mängeln in der Organisation des Vereins (Art.
 69c ZGB);
 
-2.
+2. 44
 
-die Verweigerung der Zustimmung der gesetzlichen Vertretung zur Eheschliessung oder Eintragung einer
-Partnerschaft (Art. 94 Abs. 2 ZGB, Art. 3 Abs. 2 des Bundesgesetzes über die eingetragene Partnerschaft
-gleichgeschlechtlicher Paare, PartG 37 ) einer entmündigten Person;
+…;
 
 3.
 
@@ -75,8 +73,7 @@ die Bestellung einer Vertreterin oder eines Vertreters für die Erbengemeinschaf
 
 die öffentliche Versteigerung oder Versteigerung unter Erbinnen und Erben (Art. 612 Abs. 3 ZGB);
 
-6a. 43
-die Anordnung der erforderlichen Massnahmen bei unauffindbaren Eigentümerinnen und Eigentümern oder
+6a. 43 die Anordnung der erforderlichen Massnahmen bei unauffindbaren Eigentümerinnen und Eigentümern oder
 Dienstbarkeitsberechtigten sowie bei Fehlen derer vorgeschriebenen Organe (Art. 666a, 666b und 781a ZGB 2 )
 7.
 
@@ -105,8 +102,8 @@ die Abtretung von Forderungen, die in Nutzniessung stehen (Art. 775 ZGB).
 13. 43 die Anordnung der erforderlichen Massnahmen bei unauffindbaren Grundpfandgläubigerinnen und –gläubigern
 (Art. 823 ZGB 2 );
 14. 43 die Entgegennahme von Zahlungen der Grundpfandschuldnerin oder des Grundpfandschuldners im Sinne von
+Art. 851 Abs. 2 ZGB 2
 
-Art. 851 Abs. 2 ZGB 2 .
 Art. 4
 
 … 41
@@ -213,7 +210,7 @@ Abteilung für öffentliche Inventarisationen 28
 
 1.
 
-Errichtung des öffentlichen Inventars (Art. 398 Abs. 3 ZGB);
+Aufnahme des öffentlichen Inventars (Art. 405 Abs. 3 ZGB 2 ) 44 ;
 
 2.
 
@@ -430,9 +427,9 @@ Amtssprache 32
 Die Register werden in deutscher Sprache geführt.
 Art. 18c
 
-Findelkind 32
+Findelkind 44
 
-Wer ein Kind unbekannter Abstammung findet, hat unverzüglich die Vormundschaftsbehörde am Fundort zu
+Wer ein Kind unbekannter Abstammung findet, hat unverzüglich die Kindes- und Erwachsenenschzutzbehörde zu
 benachrichtigen.
 Art. 18d
 
@@ -584,7 +581,7 @@ Soweit die kantonale Gesetzgebung sowie die Satzungen und Statuten keine Vorschr
 Bestimmungen über die Genossenschaft des Schweizerischen Obligationenrechts 7 sinngemäss Anwendung.
 D.
 
-Vormundschaft
+Kindes- und Erwachsenenschutzbehörde 44
 
 1.
 
@@ -592,426 +589,357 @@ Organisation
 
 Art. 29
 
-Vormundschaftsbehörde
+Kindes- und Erwachsenenschutzbehörde
+1. Aufgaben, Zusammensetzung
 
-Vormundschaftsbehörde ist der Gemeinderat.
-Art. 30
-
-Aufgaben
-
-Der Gemeinderat hat als Vormundschaftsbehörde folgende Obliegenheiten:
-1. 28
-
-Entziehung der elterlichen Sorge gemäss Art. 312 ZGB;
+1 Die kantonale Kindes- und Erwachsenenschutzbehörde ist die unabhängige Fachbehörde im Sinne von Art. 440 ZGB
 
 2.
-
-Bevormundung unmündiger Personen (Art. 368 ZGB);
-
-3.
-
-Entmündigung (Art. 369–372 ZGB);
-
-4.
-
-Anordnung der Beistandschaft (Art. 392–394 ZGB);
-
-5.
-
-Anordnung der Beiratschaft (Art. 395 ZGB);
-
-6. 28
-
-Bestellung der Vormundin oder des Vormundes (Art. 379–386 ZGB);
-
-7. 28
-
-Bestellung einer Beiständin oder eines Beistandes oder einer Beirätin oder eines Beirates (Art. 397 ZGB);
-
-8.
-
-Zustimmung zu Rechtsgeschäften und Willenserklärungen (Art. 421 ZGB);
-
-9. 28
-
-Prüfung der periodischen Berichte und Rechnungen der Vormundin oder des Vormundes (Art. 413 ZGB);
-
-10. 28
-
-Entscheid über Beschwerden gegen die Vormundin oder den Vormund (Art. 420 ZGB);
-
-11.
-
-Aufhebung der von ihm angeordneten vormundschaftlichen Massnahmen (Art. 433 ZGB);
-
-12.
-
-Erfüllung der weitern ihm durch die Gesetzgebung zugewiesenen Aufgaben.
-
-Art. 31
-
-Aufsicht 25
-
-1 Die zuständige Direktion übt die Aufsicht über das Vormundschaftswesen aus.
-2 Sie hat als vormundschaftliche Aufsichtsbehörde folgende Obliegenheiten:
+2 Der Regierungsrat wählt:
 
 1.
 
-Zustimmung zu Rechtsgeschäften und Willenserklärungen (Art. 422 ZGB);
+das Präsidium, das Vizepräsidium und ein weiteres Mitglied;
 
-2. 28
+2.
 
-Entziehung der elterlichen Sorge gemäss Art. 311 ZGB;
+auf Antrag der Kindes- und Erwachsenenschutzbehörde zwei Ersatzmitglieder.
+3 Die Kindes- und Erwachsenenschutzbehörde sowie ihr Personal unterstehen der kantonalen Personalgesetzgebung
+
+45 .
+
+Art. 30
+
+2. Präsidium
+
+1 In die Zuständigkeit des Präsidiums fallen folgende Geschäfte des Kindesschutzes:
+
+1.
+
+Antragstellung auf Neuregelung der elterlichen Sorge beim Scheidungs- oder Trennungsgericht (Art. 134 Abs. 1
+ZGB 2 );
+
+2.
+
+Genehmigung von Unterhaltsverträgen bei Einigkeit der Eltern (Art. 134 Abs. 3 und Art. 287 ZGB);
 
 3.
 
-Entscheid über Beschwerden gegen den Gemeinderat (Art. 420 Abs. 2 ZGB);
+Genehmigung der Neuregelung der elterlichen Sorge bei Einigkeit der Eltern (Art. 134 Abs. 3 ZGB);
 
 4.
 
-Erfüllung der weiteren ihr durch die Gesetzgebung zugewiesenen Aufgaben.
+Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 146 Abs. 2 Ziff.
+2 ZGB);
 
-Art. 32
+5.
+
+Zustimmung zur Adoption des bevormundeten Kindes (Art. 265 Abs. 3 ZGB);
+
+6.
+
+Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (Art. 265a Abs. 2 ZGB);
+
+7.
+
+Zuteilung der elterlichen Sorge an den Vater (Art. 298 Abs. 2 ZGB);
+
+8.
+
+Übertragung der elterlichen Sorge an den anderen Elternteil (Art. 298 Abs. 3 ZGB);
+
+9.
+
+Übertragung der gemeinsamen elterlichen Sorge (Art. 298a Abs. 1 ZGB);
+
+10.
+
+Ernennung des Beistandes zur Vaterschaftsabklärung (Art. 309 Abs. 1 ZGB);
+
+11.
+
+Entgegennahme des Kindesvermögensinventars nach dem Tod eines Elternteils (Art. 318 Abs. 2 ZGB);
+
+12.
+
+Anordnung der Inventaraufnahme sowie der periodischen Rechnungsstellung und Berichterstattung über das
+Kindesvermögen (Art. 318 Abs. 3 und Art. 322 Abs. 2 ZGB);
+
+13.
+
+Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2 ZGB);
+
+14.
+
+Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art.
+544 Abs. 1bis ZGB).
+
+2 In die Zuständigkeit des Präsidiums fallen folgende Geschäfte des Erwachsenenschutzes:
+
+1.
+
+Überprüfung, Auslegung und Ergänzung des Vorsorgeauftrages sowie Einweisung der beauftragten Person in ihre
+Pflichten (Art. 363 und 364 ZGB);
+
 2.
 
-… 25
+Zustimmung zu Rechtshandlungen des Ehegatten im Rahmen der ausserordentlichen Vermögensverwaltung (Art.
+374 Abs. 3 ZGB);
 
-Verfahren
+3.
+
+Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (Art. 381 ZGB);
+
+4.
+
+Aufnahme eines Inventars (Art. 405 Abs. 2 ZGB);
+
+5.
+
+Anordnung der Aufnahme eines öffentlichen Inventars (Art. 405 Abs. 3 ZGB);
+
+6.
+
+Rechnungsprüfung (Art. 415 Abs. 1 und Art. 425 Abs. 2 ZGB);
+
+7.
+
+Entbindung von der Pflicht zur Abgabe des Schlussberichts und der Schlussrechnung gemäss Art. 425 Abs. 1 Satz
+2 ZGB;
+
+8.
+
+Einleitung der Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (Art. 442 und Art.
+444 ZGB);
+
+9.
+
+Anordnung vorsorglicher Massnahmen bei besonderer Dringlichkeit (Art. 445 Abs. 2 ZGB);
+
+10.
+
+Gewährung des Akteneinsichtsrechts und entsprechende Einschränkung (Art. 449b ZGB);
+
+11.
+
+Mitteilung an das Zivilstandsamt bezüglich umfassender Beistandschaft und Vorsorgeauftrag (Art. 449c ZGB);
+
+12.
+
+Mitteilung der eingeschränkten oder entzogenen Handlungsfähigkeit an die Schuldner (Art. 452 Abs. 2 ZGB);
+
+13.
+
+Antrag auf Anordnung eines Erbschaftsinventars (Art. 553 Abs. 1 Ziff. 3 ZGB).
+
+3 Der Regierungsrat kann dem Präsidium in der Vollzugsverordnung weitere Geschäfte des Kindes- und
+Erwachsenenschutzes zuweisen.
+
+Art. 31
+
+Amtsbeistandschaft
+
+Der Kanton führt zum Zwecke der Übernahme von Kindes- und Erwachsenenschutzmassnahmen eine
+Amtsbeistandschaft.
+Art. 32
+
+Aufsicht
+1. über die Kindes- und Erwachsenenschutzbehörde
+
+1 Die Kindes- und Erwachsenenschutzbehörde steht unter der Aufsicht der Direktion und erstattet dieser jährlich
+Bericht über ihre Tätigkeit.
+2 Die Direktion kann:
+
+1.
+
+bei der Kindes- und Erwachsenenschutzbehörde Inspektionen durchführen;
+
+2.
+
+Weisungen erteilen;
+
+3.
+
+alle weiteren aufsichtsrechtlichen Massnahmen treffen.
 
 Art. 33
 
-Allgemein 35
+2. über Wohn- und Pflegeeinrichtungen
 
-1 Die Vormundschaftsbehörde stellt den Sachverhalt von Amtes wegen fest; sie befragt jene Personen, Behörden und
-Fachstellen, die über die Verhältnisse Auskunft geben können.
-2 Die betroffene Person ist vor der Anordnung einer vormundschaftlichen Massnahme über deren Gründe in einem
-persönlichen Gespräch zu unterrichten. Es ist ihr Gelegenheit zu geben, sich mündlich zu Protokoll zu äussern.
-Vorbehalten bleibt Art. 374 Abs. 2 ZGB.
+Soweit nicht durch bundesrechtliche Vorschriften bereits gewährleistet, richtet sich die Aufsicht über Wohn- und
+Pflegeeinrichtungen nach den Vorschriften der Sozialhilfegesetzgebung 9 .
+2.
+
+Verfahren
 
 Art. 34
 
-Vorsorgliche Massnahmen
+Verfahrensrecht
 
-1 Die Vormundschaftsbehörde trifft vor der Beschlussfassung vorsorgliche Massnahmen, wenn dies nötig erscheint.
-2 Sie kann insbesondere für die Dauer des Verfahrens die Handlungsfähigkeit ganz oder teilweise entziehen.
-
+Das Verfahren richtet sich nach der kantonalen Verwaltungsrechtspflegeverordnung 10 , soweit nicht Bundesrecht gilt.
 Art. 35
 
-Begutachtung
+Amtshilfe, Informationspflicht
 
-Die Bevormundung einer Person wegen Geisteskrankheit oder Geistesschwäche darf nur aufgrund des Gutachtens von
-zwei Sachverständigen erfolgen.
+1 Die kantonalen und die kommunalen Verwaltungsbehörden sowie die Gerichte leisten der Kindes- und
+Erwachsenenschutzbehörde Amtshilfe gemäss Art. 448 Abs. 4 ZGB 2 .
+2 Die Kindes- und Erwachsenenschutzbehörde informiert die Gemeinde am Wohnsitz der betroffenen Person über die
+Anordnung und Aufhebung von Kindes- und Erwachsenenschutzmassnahmen.
+
 Art. 36
 
-Pflicht zum persönlichen Erscheinen
+Verantwortlichkeit
 
-Erscheint eine vormundschaftliche Massnahme gemäss Art. 368–370, 372, 392 oder 395 ZGB als nötig, ist die
-betroffene Person verpflichtet, einer Vorladung Folge zu leisten.
+1 Die Verantwortlichkeit im Rahmen der behördlichen Massnahmen des Kindes- und Erwachsenenschutzrechtes
+richtet sich nach Art. 454 ZGB 2 .
+2 Der Rückgriff des Kantons auf die Person, die den Schaden verursacht hat, richtet sich nach den Vorschriften des
+kantonalen Haftungsgesetzes 46 .
+
 Art. 37
 
-Polizeiliche Vorführung
+Beschwerde
 
-Der Gemeindepräsident sowie im Beschwerdeverfahren die zuständige Behörde können die polizeiliche Vorführung
-anordnen, wenn ein Vorgeladener trotz Androhung dieser Massnahme ohne genügende Entschuldigung ausbleibt.
+Beim Verwaltungsgericht kann Beschwerde erhoben werden gegen:
+1.
+
+Unterbringungen, Zurückbehaltungen, Abweisungen von Gesuchen sowie Behandlungen und Massnahmen
+gemäss Art. 439 ZGB 2 ;
+
+2.
+
+Verfügungen der Kindes- und Erwachsenenschutzbehörde;
+
+3.
+
+Verfügungen des Präsidiums der Kindes- und Erwachsenenschutzbehörde.
+
+3.
+
+Ambulante Massnahme, fürsorgerische Unterbringung
+
 Art. 38
 
-Rechtsmittel 25
+Ambulante Massnahme
 
-1 Gegen die Beschlüsse der Vormundschaftsbehörde kann binnen 10 Tagen nach erfolgter Zustellung bei der
-zuständigen Direktion Beschwerde erhoben werden. 28
-2 Gegen Anordnungen und Entscheide der zuständigen Direktion kann binnen 20 Tagen nach erfolgter Zustellung
-beim Verwaltungsgericht Beschwerde erhoben werden; die bundesrechtlichen Rechtsmittel gemäss dem Bundesgesetz
-über die Organisation der Bundesrechtspflege 8 bleiben vorbehalten.
-3 Beschwerden gegen vorläufige Fürsorgemassnahmen gemäss Art. 386 ZGB haben keine aufschiebende Wirkung.
+1 Die Kindes- und Erwachsenenschutzbehörde kann bei Personen mit einer psychischen Störung eine ambulante
+Massnahme anordnen. Sie kann diese Personen insbesondere verpflichten:
 
-35
+1.
+
+Medikamente nach medizinischer Empfehlung einzunehmen;
+
+2.
+
+regelmässig vor einer bestimmten Person oder Instanz zu erscheinen;
+
+3.
+
+sich einer Therapie zu unterziehen.
+
+2 Die Dauer einer Massnahme ist auf längstens drei Jahre beschränkt und kann um jeweils höchstens zwei Jahre
+verlängert werden.
+3 Sie ist im Sinne von Art. 431 ZGB 2 periodisch zu überprüfen.
 
 Art. 39
 
-Ergänzende Bestimmungen 25
+Fürsorgerische Unterbringung
 
-Im übrigen gelten für die Untersuchung und das Verfahren sinngemäss die Bestimmungen des Sozialhilfegesetzes 9
-über die Geheimhaltungspflicht sowie die Bestimmungen der Verwaltungsrechtspflegeverordnung 10 .
-3.
-
-Das vormundschaftliche Amt
+1 Die Kindes- und Erwachsenenschutzbehörde ist für die Anordnung der fürsorgerischen Unterbringung und die
+Entlassung zuständig.
+2 Für die Dauer von höchstens sechs Wochen können gestützt auf Art. 429 Abs. 1 ZGB 2 auch die zur selbständigen
+Berufsausübung im Kanton zugelassenen Ärztinnen und Ärzte sowie die Chefärztinnen und Chefärzte, die leitenden
+Ärztinnen und Ärzte und die Oberärztinnen und Oberärzte des Kantonsspitals eine Unterbringung anordnen.
+3 Der Entscheid ist unverzüglich der Kindes- und Erwachsenenschutzbehörde zuzustellen.
 
 Art. 40
 
-Bestellung
+Nachbetreuung
 
-Die Bestellung eines vormundschaftlichen Amtes (Vormund, Beistand, Beirat) erfolgt gemäss Art. 380 und 381 ZGB.
+1 Die Kindes- und Erwachsenenschutzbehörde kann im Nachgang zu einer stationären, fürsorgerischen Unterbringung
+bei Personen mit einer psychischen Störung eine geeignete Nachbetreuung anordnen. Sie holt vorgängig einen Bericht
+der behandelnden Ärztin beziehungsweise des behandelnden Arztes ein.
 
-Art. 41
-
-Ablehnung
-
-Neben den gemäss Art. 383 ZGB bezeichneten Personen können auch die Mitglieder des Regierungsrates und des
-Verwaltungsgerichtes sowie die Landschreiber und der Verwaltungsgerichtsschreiber die Übernahme eines
-vormundschaftlichen Amtes ablehnen.
-Art. 42
-
-Amtsvormund 27
-
-1 Mit der Führung des vormundschaftlichen Amtes kann die Vormundschaftsbehörde Mitarbeiterinnen und Mitarbeiter
-der zuständigen Direktion beauftragen.
-2 Die Kosten der Amtsvormundschaft trägt der Kanton.
-
-Art. 43
-
-Vormundschaftsinventar 28
-
-1 Bei Übernahme der Vormundschaft ist über das zu verwaltende Vermögen durch die Vormundin oder den Vormund
-und eine Vertreterin oder einen Vertreter des Gemeinderates ein Inventar aufzunehmen.
-2 Die Aufnahme eines öffentlichen Inventars gemäss Art. 398 Abs. 3 ZGB obliegt der Abteilung für öffentliche
-Inventarisationen.
-
-Art. 44
-
-Entschädigung
-
-1 Die Inhaber eines vormundschaftlichen Amtes haben Anspruch auf eine Entschädigung, die aus dem Vermögen des
-Bevormundeten entrichtet und vom Gemeinderat für jede Rechnungsperiode festgesetzt wird.
-2 Ist kein Vermögen vorhanden, ist die Entschädigung durch die politische Gemeinde zu entrichten; die politische
-Gemeinde kann diese Kosten bei den gemäss Art. 328 ZGB unterstützungspflichtigen Verwandten geltend machen.
-3 Ist die Führung eines vormundschaftlichen Amtes einem Amtsvormund übertragen worden, fällt die Entschädigung
-gemäss Abs. 1 in die Staatskasse. 27
-
-Art. 45
-
-Haftung
-
-Für Schaden, der vom Inhaber eines vormundschaftlichen Amtes oder von einer vormundschaftlichen Behörde
-verschuldet worden ist, und von ihnen nicht gedeckt wird, haftet vorerst die politische Gemeinde und erst nach dieser der
-Kanton.
-Art. 46
-
-Rechtsmittel
-
-1 Gegen Handlungen und Unterlassungen des Inhabers des vormundschaftlichen Amtes kann gemäss Art. 420 Abs. 1
-ZGB beim Gemeinderat Beschwerde erhoben werden.
-2 Gegen Anordnungen und Entscheide des Gemeinderates kann gemäss Art. 420 Abs. 2 ZGB binnen zehn Tagen
-nach erfolgter Zustellung bei der zuständigen Direktion Beschwerde erhoben werden; die bundesrechtlichen
-Rechtsmittel gemäss dem Bundesgesetz über die Organisation der Bundesrechtspflege bleiben vorbehalten. 25
+2 Sie kann diese Personen insbesondere verpflichten, sich nach dem Austritt aus der Einrichtung unter ärztlicher
+Aufsicht weiterhin medizinisch ambulant behandeln zu lassen.
+3 Die Dauer der Massnahme und die periodische Überprüfung richten sich nach Art. 38 Abs. 2 und 3.
 
 4.
 
-Fürsorgerische Freiheitsentziehung
+Kosten, Entschädigung
 
-Art. 47
+Art. 41
 
-Zuständigkeit 35
+Behördliche Massnahmen
+1. im Erwachsenenschutzverfahren
 
-1 Die Vormundschaftsbehörde ist zuständig für die Anordnung der Unterbringung oder der Zurückbehaltung von
-mündigen, unmündigen und entmündigten Personen in einer geeigneten Anstalt gemäss Art. 397a und 310 in
-Verbindung mit Art. 314a und 405a ZGB.
-2 Liegt Gefahr im Verzug, können ausserdem die im Kanton praktizierenden Ärztinnen und Ärzte oder die Vormundin
-beziehungsweise der Vormund die Unterbringung oder Zurückbehaltung anordnen. Die Vormundschaftsbehörde ist
-unverzüglich zu benachrichtigen.
-3 Bei psychisch kranken Personen können ausserdem die im Kanton praktizierenden Ärztinnen und Ärzte die
-Unterbringung oder Zurückbehaltung anordnen. Die Vormundschaftsbehörde ist unverzüglich zu benachrichtigen.
+Im Rahmen des Erwachsenenschutzverfahrens trägt die betroffene Person die Kosten des Einschreitens der Kindesund Erwachsenenschutzbehörde und der angeordneten Massnahmen wie insbesondere für die:
+1.
 
-Art. 48
+Anordnung und Aufhebung von Erwachsenenschutzmassnahmen;
 
-Antragsrecht
+2.
 
-Die im Kanton praktizierenden Ärzte und die in den kommunalen, kantonalen oder privaten Sozialdiensten tätigen
-Personen sowie der betroffenen Person nahestehende Personen sind berechtigt, der zuständigen
-Vormundschaftsbehörde eine fürsorgerische Freiheitsentziehung zu beantragen.
-Art. 49
+Einsetzung von Beiständinnen oder Beiständen inklusive Entschädigung für die Mandatsführung;
 
-Untersuchung
+3.
 
-1 Die betroffene Person ist vor der Anordnung einer fürsorgerischen Freiheitsentziehung über deren Gründe in einem
-persönlichen Gespräch zu unterrichten. Es ist ihr Gelegenheit zu geben, sich mündlich zu Protokoll zu äussern oder
-binnen 20 Tagen eine Vernehmlassung einzureichen. 35
-2 … 35
-3 Im Übrigen gelten für das Verfahren sinngemäss die Art. 68–70 des Sozialhilfegesetzes 9 . 28
+Bericht- und Rechnungsabnahme;
 
-Art. 50
+4.
 
-Begutachtung
-
-1 Die fürsorgerische Freiheitsentziehung darf nur aufgrund des Gutachtens eines Sachverständigen erfolgen.
-2 Zum Zwecke der Begutachtung kann die Vormundschaftsbehörde aufgrund eines ärztlichen Zeugnisses die
-Unterbringung in einer Anstalt anordnen; die Zurückbehaltung darf nur so lange erfolgen, als es für die Untersuchung
-notwendig ist.
-3 Liegt Gefahr im Verzuge, kann die Anstaltsbehandlung aufgrund eines ärztlichen Zeugnisses vorsorglich angeordnet
-werden; die Begutachtung sowie der ordentliche Einweisungsentscheid sind unverzüglich nachzuholen.
-
-Art. 50a
-
-Entlassung 35
-1. Grundsatz, Zuständigkeit
-
-1 Personen sind aus der Anstalt zu entlassen, sobald ihr Zustand es erlaubt.
-2 Die Vormundschaftsbehörde ordnet im Rahmen von Art. 397b Abs. 3 ZGB auf Antrag der Anstaltsleitung die
-Entlassung an.
-3 Sie kann diese Befugnis der Anstaltsleitung übertragen, wenn die Anstalt unter ärztlicher Leitung steht. Diese
-Befugnis kann jederzeit widerrufen werden. Die Vormundschaftsbehörde ist unverzüglich über die Entlassung zu
-benachrichtigen.
-
-Art. 50b
-
-2. regelmässige Überprüfung 35
-
-Die Voraussetzungen für die Entlassung sind wenigstens einmal jährlich förmlich, bei Unmündigen mindestens alle
-sechs Monate zu prüfen.
-Art. 50c
-
-3. auf Gesuch hin 35
-
-1 Die betroffene oder eine ihr nahe stehende Person kann jederzeit bei der Vormundschaftsbehörde oder der
-Anstaltsleitung ein Entlassungsgesuch stellen.
-2 Über das Entlassungsgesuch ist unverzüglich zu entscheiden.
-
-Art. 50d
-
-4. im Besonderen 35
-
-1 Eine nach Art. 47 Abs. 2 und 3 untergebrachte oder zurückbehaltene Person ist zu entlassen, sobald ihr Zustand es
-erlaubt, spätestens aber nach sechs Wochen, sofern nicht die Vormundschaftsbehörde binnen dieser Frist im
-ordentlichen Verfahren nach Art. 47 Abs. 1 die fürsorgerische Freiheitsentziehung angeordnet hat.
-2 Die Anstalt hat die Vormundschaftsbehörde rechtzeitig zu benachrichtigen, wenn die Unterbringung länger als sechs
-Wochen dauern soll.
-
-Art. 51
-
-Zustellung des Entscheides 35
-
-1 Der Entscheid über die Unterbringung oder Zurückbehaltung in einer Anstalt und über das Entlassungsgesuch ist der
-betroffenen Person mit schriftlicher Begründung und Rechtsmittelbelehrung zuzustellen.
-2 Wo die Umstände es erfordern, ist der Entscheid zusätzlich an eine der betroffenen Person nahe stehende Person
-zuzustellen.
-
-Art. 52
-
-Massnahmen vor und nach der Unterbringung
-1. allgemein
-
-Für die Massnahmen vor der Unterbringung in einer Anstalt und nach der Entlassung gelten die Bestimmungen des
-Sozialhilfegesetzes über die persönlichen und ambulanten Hilfen.
-Art. 53
-
-2. bedingte Einweisung und Entlassung, Rückversetzung
-
-1 Die Vormundschaftsbehörde kann den Vollzug der Einweisung für ein bis zwei Jahre aufschieben, wenn das
-
-Verhalten der betroffenen Person erwarten lässt, sie werde weiteres Fehlverhalten, das eine Einweisung nötig machen
-würde, unterlassen; sie vollzieht die Einweisung, wenn sich der bedingt Eingewiesene nicht bewährt und eine
-Freiheitsentziehung unumgänglich wird.
-2 Der Eingewiesene kann auf Gesuch oder von Amtes wegen nach Anhörung der Anstaltsleitung und des zuständigen
-Bewährungshelfers unter Ansetzung einer Probezeit von sechs Monaten bis zu zwei Jahren unter Auferlegung
-geeigneter Massnahmen gemäss Art. 52 auf Bewährung entlassen werden; bewährt sich der probeweise Entlassene
-nicht, ordnet die Vormundschaftsbehörde unter den Voraussetzungen und gemäss dem Verfahren der fürsorgerischen
-Freiheitsentziehung die Rückversetzung an, sofern nicht von anderen Anordnungen ein Erfolg erwartet werden kann.
-
-Art. 54
-
-Gerichtliche Beurteilung 35
-1. Zuständigkeit, Wirkung
-
-1 Der Entscheid über die Unterbringung oder Zurückbehaltung in einer Anstalt, das Entlassungsgesuch sowie die
-bedingte Einweisung und Entlassung kann von der betroffenen oder einer ihr nahe stehenden Person binnen 10 Tagen
-nach erfolgter Zustellung mit Beschwerde beim Kantonsgericht angefochten werden.
-2 Der Entscheid des Kantonsgerichtes kann binnen 10 Tagen nach erfolgter Zustellung mit Beschwerde beim
-Obergericht angefochten werden. 41
-3 Die Beschwerden haben keine aufschiebende Wirkung, soweit nicht die Stelle, welche die Einweisung angeordnet
-hat, oder die Prozessleitung diese gemäss Art. 397e Ziff. 4 ZGB anordnet.
-
-Art. 55
-
-2. Verfahren 41
-
-Das Verfahren richtet sich unter Vorbehalt der Bestimmungen des ZGB nach den Vorschriften dieses Gesetzes, des
-Gerichtsgesetzes 3 und der Schweizerischen Zivilprozessordnung 42 .
-Art. 56
-
-3. Rechtsbeistand
-
-1 Der betroffenen Person ist ein Rechtsbeistand gemäss Art. 397f Abs. 2 ZGB zu bestellen, wenn dies nötig ist.
-2 Die Bestimmungen der Schweizerischen Zivilprozessordnung 42 über die unentgeltliche Rechtspflege finden
-
-Anwendung. 41
-Art. 57
-
-Kosten 35
-
-1 Die betroffene Person trägt die Kosten des Einschreitens der Vormundschaftsbehörde und der
 Anstaltsunterbringung.
-2 Vermag die betroffene Person die Kosten nicht zu tragen, werden diese von der politischen Gemeinde übernommen.
-Die Verwandtenunterstützung gemäss Art. 328 ZGB bleibt vorbehalten.
-3 Das gerichtliche Verfahren ist kostenlos. Bei leichtsinniger oder mutwilliger Anfechtung können die Gerichtskosten
-der beschwerdeführenden Person auferlegt werden.
-4 Im gerichtlichen Verfahren richtet sich die Verlegung der Parteikosten nach den tatsächlichen Verhältnissen im
+
+Art. 42
+
+2. im Kindesschutzverfahren
+
+1 Im Rahmen des Kindesschutzverfahrens tragen die Eltern in der Regel die Kosten für:
+
+1.
+
+das Einschreiten der Kindes- und Erwachsenenschutzbehörde, sofern dieses zur Anordnung einer Massnahme
+führt;
+
+2.
+
+die Anordnung einer Massnahme;
+
+3.
+
+die angeordnete Massnahme.
+
+2 Sind die Eltern dazu nicht in der Lage, trägt das Kind die Kosten nach Ermessen der Kindes- und
+Erwachsenenschutzbehörde, soweit es sich in wirtschaftlich guten Verhältnissen befindet.
+
+Art. 43
+
+3. Kostentragung bei Mittellosigkeit
+
+1 Verfügen die kostenpflichtigen Personen nicht über hinreichende finanzielle Mittel, trägt der Kanton die Kosten.
+2 Er kann sie auf dem zivilrechtlichen Weg bei den nach Art. 328 ZGB 2 unterstützungspflichtigen Verwandten geltend
+
+machen.
+Art. 44
+
+Gerichtliches Verfahren
+
+1 Das gerichtliche Verfahren bezüglich fürsorgerischer Unterbringung ist kostenlos.
+2 Bei leichtfertiger oder trölerischer Anfechtung können der beschwerdeführenden Person amtliche Kosten auferlegt
+werden.
+3 Im gerichtlichen Verfahren richtet sich die Verlegung der Parteikosten nach den tatsächlichen Verhältnissen im
 Zeitpunkt des angefochtenen Entscheides.
 
+Art. 45
+
+Entschädigung von Beiständinnen und Beiständen
+
+1 Der Anspruch der Beiständinnen und Beistände auf Entschädigung aus dem Vermögen der betroffenen Person
+richtet sich nach Art. 404 Abs. 1 ZGB 2 .
+2 Der Regierungsrat erlässt in einer Vollziehungsverordnung die Ausführungsbestimmungen gemäss Art. 404 Abs. 3
+ZGB.
+
+Art. 46 –64 … 44
 E.
-
-Kindesrecht
-
-Art. 58
-
-Anzeigepflicht
-
-Jedermann ist verpflichtet, Fälle von Misshandlungen oder Verwahrlosung von unmündigen Kindern ungesäumt dem
-Gemeinderat am Wohnsitz des Kindes mitzuteilen.
-Art. 59
-
-Vorsorgliche Massnahmen
-
-1 Die Vormundschaftsbehörde trifft vor der Beschlussfassung vorsorgliche Massnahmen, wenn dies nötig erscheint.
-2 Sie kann die sofortige Aufhebung der elterlichen Obhut anordnen und das Kind in einer geeigneten Familie
-unterbringen.
-
-Art. 60
-
-Kostendeckung
-
-1 Die infolge des Einschreitens der Vormundschaftsbehörden und der angeordneten Massnahmen entstehenden
-Kosten haben die Eltern und, wenn diese dazu nicht in der Lage sind, nach Ermessen der Vormundschaftsbehörden das
-Kind zu tragen.
-
-2 Verfügen die Eltern und das Kind über kein Vermögen, sind die Kosten durch die politische Gemeinde zu tragen; die
-politische Gemeinde kann diese Kosten auf dem zivilrechtlichen Weg bei den gemäss Art. 328 ZGB
-unterstützungspflichtigen Verwandten geltend machen.
-
-Art. 61
-
-Verfahren 35
-
-1 Die Vormundschaftsbehörde stellt den Sachverhalt von Amtes wegen fest; sie befragt jene Personen, Behörden und
-Fachstellen, die über die Verhältnisse Auskunft geben können.
-2 Die Eltern sind über das Ergebnis der Untersuchung in einem persönlichen Gespräch zu unterrichten. Es ist ihnen
-Gelegenheit zu geben, sich mündlich zu Protokoll zu äussern oder binnen 20 Tagen eine Vernehmlassung einzureichen.
-
-Art. 62
-
-Ergänzende Bestimmungen 25
-
-Im übrigen gelten für die Untersuchung und das Verfahren sinngemäss die Bestimmungen des Sozialhilfegesetzes 9
-über die Geheimhaltungspflicht sowie die Bestimmungen der Verwaltungsrechtspflegeverordnung 10 .
-Art. 63
-
-Entscheid
-
-1 Die Vormundschaftsbehörde entscheidet über die Anordnung geeigneter Massnahmen zum Schutze des Kindes
-
-sowie über die Entziehung der elterlichen Sorge, wenn ein Grund gemäss Art. 312 ZGB vorliegt 28 .
-2 Liegt ein Grund gemäss Art. 311 ZGB vor, übermittelt die Vormundschaftsbehörde die Akten der
-vormundschaftlichen Aufsichtsbehörde.
-
-Art. 64
-
-Rechtsmittel 25
-
-1 Gegen Anordnungen und Entscheide des Gemeinderates kann gemäss Art. 314 ZGB in Verbindung mit Art. 420 Abs.
-2 ZGB binnen zehn Tagen nach erfolgter Zustellung bei der zuständigen Direktion Beschwerde erhoben werden.
-2 Gegen Anordnungen und Entscheide der zuständigen Direktion kann binnen 20 Tagen nach erfolgter Zustellung
-beim Regierungsrat Beschwerde erhoben werden; die bundesrechtlichen Rechtsmittel gemäss dem Bundesgesetz über
-die Organisation der Bundesrechtspflege bleiben vorbehalten.
-
-F.
 
 Erbrecht
 
@@ -1026,6 +954,7 @@ Teilungsbehörde 28
 1 Die im Schweizerischen Zivilgesetzbuch vorgeschriebene amtliche Mitwirkung bei der Sicherung und Teilung einer
 Erbschaft obliegt der kommunalen Teilungsbehörde; vorbehalten bleibt die Zuständigkeit der Justiz- und
 Sicherheitsdirektion und der Abteilung für öffentliche Inventarisationen.
+
 2 Die kommunale Teilungsbehörde besteht aus einem Mitglied des Gemeinderates und der Gemeindeschreiberin oder
 dem Gemeindeschreiber; die Aufgaben der kommunalen Teilungsbehörde können durch Beschluss der
 Gemeindeversammlung einer Amtsstelle übertragen werden.
@@ -1059,7 +988,6 @@ Nottestament
 1 Jede mündliche letztwillige Verfügung im Sinne von Art. 506 ZGB ist durch einen der Zeugen sofort beim
 Kantonsgerichtspräsidenten abzugeben.
 2 Der Kantonsgerichtspräsident hat die von den Zeugen verfasste Urkunde dem kantonalen Amtsnotariat zur
-
 Aufbewahrung zu übergeben.
 3 Benachrichtigen die beiden Zeugen den Kantonsgerichtspräsidenten mündlich über ein Nottestament, hat er das
 darüber aufgenommene Protokoll dem kantonalen Amtsnotariat zur Aufbewahrung zu übergeben.
@@ -1108,7 +1036,6 @@ Art. 74
 Rechnungsruf
 
 1 Bewilligt die Justiz- und Sicherheitsdirektion gestützt auf Art. 580 ZGB die Errichtung eines öffentlichen Inventars,
-
 ordnet die Abteilung für öffentliche Inventarisationen einen Rechnungsruf durch öffentliche Auskündung an. 28
 2 Der Rechnungsruf ist im Amtsblatt und nötigenfalls in weiteren Publikationsorganen zu veröffentlichen.
 
@@ -1117,6 +1044,7 @@ Art. 75
 Kosten
 
 1 Die Kosten der Durchführung des öffentlichen Inventars gehen zulasten der Erbschaft.
+
 2 Ist kein oder zu wenig Vermögen vorhanden, sind die Kosten von den Gesuchstellern solidarisch zu tragen.
 
 6.
@@ -1165,14 +1093,12 @@ Art. 81
 Schatzung von Grundstücken 24
 
 1 Können sich die Erbinnen und Erben über den Anrechnungswert eines Grundstückes nicht verständigen, wird er
+
 durch das kantonale Steueramt bestimmt. 40
 2 Das Verfahren richtet sich nach den Bestimmungen der Steuerverordnung 12 beziehungsweise des Bundesgesetzes
 
 über das bäuerliche Bodenrecht 13 . 35
-7.
-
-Rechtsschutz
-
+7.Rechtsschutz
 Art. 82
 
 Rechtsmittel
@@ -1185,7 +1111,7 @@ erhoben werden. 28
 3 Entscheide des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung beim Verwaltungsgericht
 angefochten werden.
 
-G.
+F.
 
 Sachenrecht
 
@@ -1253,7 +1179,6 @@ Verfahren 22
 1 Bewerber um eine Verleihung haben beim zuständigen Departement zuhanden des Regierungsrates ein
 Verleihungsgesuch einzureichen.
 2 Form und Inhalt des Gesuches und der Verleihungsurkunde ordnet der Landrat in einer Verordnung.
-
 3 Bauten und feste Einrichtungen gemäss Art. 83c bedürfen zusätzlich einer Bewilligung nach dem Baugesetz 14 .
 
 Art. 83e
@@ -1309,6 +1234,7 @@ Ablagerungen
 
 1 Freistehende Ablagerungen von Baumaterialien, Holz und anderen Gegenständen, die nicht mehr als 2,00 m Höhe
 erreichen, müssen mindestens 0,60 m von der Grenze entfernt sein.
+
 2 Ablagerungen, die diese Höhe übersteigen, sind um die Hälfte ihrer Mehrhöhe, höchstens aber um 3 m, von der
 Grenze zurückzusetzen.
 
@@ -1427,7 +1353,6 @@ Hecken
 
 1 Bei einer bereits bestehenden Hecke darf ein neuer Baum oder Strauch als Ersatz eines entfernten Baumes oder
 Strauches an die Grenze gepflanzt werden.
-
 2 Der Nachbar ist berechtigt, überragende Äste bis auf eine Höhe von 3 m zu schneiden, sofern dadurch der
 betreffende Baum oder Strauch nicht im Bestand gefährdet wird.
 
@@ -1614,10 +1539,7 @@ eine Dauer von zwei Jahren seit ihrer Fälligkeit;
 für die Handänderungssteuern und die Grundstückgewinnsteuern auf eine Dauer von zwei Jahren seit ihrer
 Fälligkeit;
 
-2a. 29
-
-für geschuldete Grundbuchgebühren und –auslagen für eine Dauer von zwei Jahren seit ihrer Fälligkeit;
-
+2a. 29 für geschuldete Grundbuchgebühren und –auslagen für eine Dauer von zwei Jahren seit ihrer Fälligkeit;
 3.
 
 für die der Kantonalen Sachversicherung geschuldeten Prämien auf eine Dauer von zwei Jahren seit ihrer Fälligkeit;
@@ -1690,7 +1612,7 @@ Pfandleihgewerbe
 
 Der Regierungsrat ist zuständig, einer öffentlichen Anstalt oder einer gemeinnützigen Gesellschaft die Bewilligung zu
 erteilen, das Pfandleihgewerbe zu betreiben.
-H.
+G.
 
 Heimatschutz
 
@@ -1700,10 +1622,10 @@ Heimatschutzverordnung
 
 … 20
 Art. 124
-… 21
 
 Reklameverordnung
 
+… 21
 IV.
 
 ÜBERGANGSBESTIMMUNGEN
@@ -1758,6 +1680,7 @@ Zivilstandsämter der Gemeinden ihre bisherige zivilstandsamtliche Tätigkeiten 
 3 Bis am 31. Dezember 2003 werden alle zivilstandsamtlichen Eintragungen unter den bisherigen Zivilstandskreisen
 erfasst.
 4 Die Aufsichtsbehörde erlässt in Zusammenarbeit mit den betroffenen Gemeinderäten die erforderlichen Weisungen
+
 im Zusammenhang mit der Überführung der Zivilstandsämter der Gemeinden in das kantonale Zivilstandsamt,
 insbesondere den zeitlichen Ablaufplan.
 5 Die Aufsichtsbehörde kann den bisherigen Zivilstandsbeamtinnen und Zivilstandsbeamten bewilligen, bis zum 31.
@@ -1788,7 +1711,6 @@ Art. 131
 Änderung des Bürgerrechtsgesetzes
 
 Art. 4 des Gesetzes vom 27. April 1969 über Erwerb und Verlust des Kantons- und Gemeindebürgerrechts
-
 (Bürgerrechtsgesetz) 19 wird aufgehoben.
 Art. 132
 
@@ -1988,5 +1910,16 @@ SR 272
 
 43
 
-Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; A 2012, 558, in Kraft seit 1. Januar 2012;
-vom Bund genehmigt am 25. Mai 2012
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; in Kraft seit 1. Januar 2012
+
+44
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
+
+45
+
+NG 165.1
+
+46
+
+NG 161.2
