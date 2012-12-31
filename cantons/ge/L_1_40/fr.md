@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/173514/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/173515/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31245"
 format: "pdf"
 ---
@@ -273,8 +273,8 @@ tableau de contribution de plus-value dans les mairies des communes respectives 
 de recours.
 Art. 21
 1 L’Etat est au bénéfice d’une hypothèque légale grevant jusqu’à entier paiement les immeubles astreints à contribution en vertu des articles 19 et 20.
-2 L’inscription de cette hypothèque légale au registre foncier est requise par le département. Cette hypothèque est en premier rang conformément à l’article 160 de la loi d’application
-du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.(36)
+2 L'inscription de cette hypothèque légale au registre foncier est requise par le département. Cette hypothèque est en premier rang conformément à l'article 147 de la loi d'application
+du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.(41)
 Art. 22
 Il y a compensation à due concurrence entre l’indemnité d’expropriation et la contribution de plus-value due par le propriétaire exproprié.
 Art. 23(16)
@@ -447,8 +447,10 @@ Entrée en vigueur
 15.05.2012
 
 03.09.2012
+11.10.2012
 
 03.09.2012
+01.01.2013
 
 Modifications :
 1. n. : 1bis, 4/2 phr. 2; n.t. : chap. V, 33
@@ -498,3 +500,4 @@ n.t. : 3/3, 3/11-12
 39. n.t. : rectification selon 7C/1, B 2 05
 (3/6, 9)
 40. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+41. n.t. : 21/2
