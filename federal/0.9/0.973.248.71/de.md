@@ -4,389 +4,170 @@ sr: "0.973.248.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/288"
 title: "Rahmenabkommen vom 20. Dezember 2007 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Lettland betreffend die Durchführung des schweizerisch-lettischen Zusammenarbeitsprogramms zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten Europäischen Union (mit Anhängen)"
 lang: "de"
-version: "2008-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/288/20080422/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-288-20080422-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/288/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2008-288-20130101-de-xml-9.xml"
+format: "akn"
 ---
 
-Übersetzung1
-
 0.973.248.71
 
-Rahmenabkommen
-zwischen dem Schweizerischen Bundesrat und
-der Regierung der Republik Lettland betreffend die Durchführung
-des schweizerisch-lettischen Zusammenarbeitsprogramms
-zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten
-innerhalb der erweiterten Europäischen Union
-Abgeschlossen am 20. Dezember 2007
-In Kraft getreten durch Notenaustausch am 22. April 2008
+<sup></sup>AS **2008** 2031
 
-(Stand am 22. April 2008)
+Übersetzung
 
-Der Schweizerische Bundesrat
-(nachfolgend als «Schweiz» bezeichnet)
-und
-die Regierung der Republik Lettland
-(nachfolgend als «Lettland» bezeichnet)
+Rahmenabkommen<br>zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Lettland betreffend die Durchführung des schweizerisch‑lettischen Zusammenarbeitsprogramms zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten Europäischen Union
+
+Abgeschlossen am 20. Dezember 2007<br>In Kraft getreten durch Notenaustausch am 22. April 2008
+
+(Stand am 1. Januar 2013)
+
+Der Schweizerische Bundesrat <br>(nachfolgend als «Schweiz» bezeichnet)<br>und<br>die Regierung der Republik Lettland <br>(nachfolgend als «Lettland» bezeichnet)
+
 die nachfolgend kollektiv als «die Parteien» bezeichnet werden,
+
 im Bewusstsein, dass die Erweiterung der Europäischen Union (EU) für die Stabilität und den Wohlstand in Europa von grosser Bedeutung ist;
+
 in Anbetracht der Solidarität der Schweiz mit den Anstrengungen der EU zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der EU;
-auf der Grundlage der erfolgreichen Zusammenarbeit zwischen den beiden Ländern
-während des Transitionsprozesses von Lettland, der dem EU-Beitritt vorausging;
+
+auf der Grundlage der erfolgreichen Zusammenarbeit zwischen den beiden Ländern während des Transitionsprozesses von Lettland, der dem EU-Beitritt vorausging;
+
 mit Blick auf die freundschaftlichen Beziehungen zwischen den beiden Ländern;
-bestrebt, diese Beziehungen und die fruchtbare Zusammenarbeit zwischen den
-beiden Ländern zu stärken;
-mit der Absicht, die weitere soziale und wirtschaftliche Entwicklung in Lettland zu
-fördern;
-angesichts der Tatsache, dass der Schweizerische Bundesrat in einer Vereinbarung
-mit der Europäischen Gemeinschaft mit Datum vom 27. Februar 20062 die Absicht
-äusserte, dass die Schweiz einen Beitrag in Höhe von bis zu 1 000 000 000 Franken
-(eine Milliarde Franken) zur Verringerung der wirtschaftlichen und sozialen
-Ungleichheiten innerhalb der erweiterten EU leisten will (nachfolgend bezeichnet
-als «Vereinbarung»);
+
+bestrebt, diese Beziehungen und die fruchtbare Zusammenarbeit zwischen den beiden Ländern zu stärken;
+
+mit der Absicht, die weitere soziale und wirtschaftliche Entwicklung in Lettland zu fördern;
+
+angesichts der Tatsache, dass der Schweizerische Bundesrat in einer Vereinbarung mit der Europäischen Gemeinschaft mit Datum vom 27. Februar 2006[^1] die Absicht äusserte, dass die Schweiz einen Beitrag in Höhe von bis zu 1 000 000 000 Franken (eine Milliarde Franken) zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten EU leisten will (nachfolgend bezeichnet als «Vereinbarung»);
+
 sind wie folgt übereingekommen:
 
-AS 2008 2031
-1
-Übersetzung des englischen Originaltextes.
-2
-In der AS nicht publiziert.
+###### Art. 1 Begriffsbestimmungen
 
-1
+Für die Zwecke dieses Abkommens bezeichnet, falls der Kontext nichts anderes nahe legt, der Ausdruck:
 
-0.973.248.71
+- – «Beitrag» den von der Schweiz in diesem Abkommen gewährten, nicht rückzahlbaren finanziellen Beitrag;
+- – «Projekt» ein spezifisches Projekt oder Programm oder andere damit verbundene Aktivitäten im Rahmen dieses Abkommens. Ein Programm besteht aus einzelnen Projektkomponenten mit einem gemeinsamen Thema oder gemeinsamen Zielen;
+- – «Verpflichtung» die Zuweisung einer bestimmten Teilsumme des Beitrags an ein Projekt, dem die Parteien zugestimmt haben;
+- – «Projektabkommen» eine Vereinbarung zwischen den Parteien und gegebenenfalls weiteren Vertragsparteien zur Durchführung eines von den Parteien genehmigten Projekts;
+- – «Nationale Koordinationsstelle» (NKS) die lettische Einheit, die für die Koordination des schweizerisch-lettischen Zusammenarbeitsprogramms verantwortlich ist;
+- – «Zwischengeschaltete Stelle» jede öffentliche Einheit, die unter Aufsicht der NKS handelt oder im Auftrag der NKS Aufgaben im Zusammenhang mit der Durchführung von Projekten durch Projektträger übernimmt;
+- – «Projektträger» jede öffentliche Behörde, jedes öffentliche oder private Unternehmen sowie jede Organisation, die von den Parteien anerkannt und befugt ist, ein bestimmtes, im Rahmen des vorliegenden Abkommens finanziertes Projekt durchzuführen;
+- – «Durchführungsabkommen» eine Vereinbarung zwischen der NKS und/oder der zwischengeschalteten Stelle und dem Projektträger zur Durchführung des Projekts;
+- – «Globalzuschuss» ein spezifisches Projekt in Form eines Fonds für klar festgelegte Zwecke, der Organisationen oder Institutionen Unterstützung bietet und zu einer kostenwirksamen Verwaltung vor allem bei Programmen mit vielen kleinen Projekten beiträgt;
+- – «Projektvorbereitungsfazilität» die Fazilität zur finanziellen Unterstützung bei der Vorbereitung des definitiven Projektvorschlags;
+- – «Fonds für technische Hilfe» ein spezifisches Projekt in Form eines Fonds zur Finanzierung von Aufgaben, die von den lettischen Behörden zusätzlich und ausschliesslich zur Durchführung des Beitrags wahrgenommen werden;
+- – «Stipendienfonds» ein spezifisches Projekt in Form eines Fonds zur Finanzierung von Stipendien für lettische Studierende und Forschende an Hochschulen und Forschungseinrichtungen in der Schweiz.
 
-Art. 1
+###### Art. 2 Ziele
 
-Finanzhilfe an einzelne Länder
+<sup>1.</sup> Die Parteien fördern die Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten EU durch gemeinsam genehmigte Projekte, die in Einklang mit der Vereinbarung und dem Konzeptrahmen für das schweizerisch-lettische Zusammenarbeitsprogramm gemäss Anhang 1[^2] dieses Abkommens stehen.
 
-Begriffsbestimmungen
+<sup>2.</sup> Das Ziel dieses Abkommens besteht darin, einen Rahmen mit Regeln und Verfahren für die Planung und Durchführung der Zusammenarbeit zwischen den Parteien zu schaffen.
 
-Für die Zwecke dieses Abkommens bezeichnet, falls der Kontext nichts anderes
-nahe legt, der Ausdruck:
+###### Art. 3 Höhe des Beitrags
 
-2
+<sup>1.</sup> Die Schweiz gewährt Lettland einen nicht rückzahlbaren Beitrag für Anstrengungen zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten EU in Höhe von bis zu 59,880 Millionen Franken (neunundfünfzig Millionen achthundertachtzigtausend Schweizer Franken), der für einen Verpflichtungszeitraum von fünf Jahren und einen Auszahlungszeitraum von zehn Jahren ab der Genehmigung des Beitrags durch das Schweizerische Parlament vom 14. Juni 2007 bereitgestellt wird.
 
-–
+<sup>2.</sup> Die Schweiz akzeptiert definitive Projektvorschläge gemäss Anhang 2[^3], Kapitel 2 für die Verpflichtung von Mitteln bis zwei Monate vor Ablauf des Verpflichtungszeitraums.
 
-«Beitrag» den von der Schweiz in diesem Abkommen gewährten, nicht
-rückzahlbaren finanziellen Beitrag;
+<sup>3.</sup> Mittel, die nicht während des Verpflichtungszeitraums zugewiesen werden, sind für das schweizerisch-lettische Zusammenarbeitsprogramm nicht mehr verfügbar.
 
-–
+###### Art. 4 Anwendungsbereich
 
-«Projekt» ein spezifisches Projekt oder Programm oder andere damit verbundene Aktivitäten im Rahmen dieses Abkommens. Ein Programm besteht
-aus einzelnen Projektkomponenten mit einem gemeinsamen Thema oder
-gemeinsamen Zielen;
+Die Bestimmungen dieses Abkommens gelten für nationale und länderübergreifende Projekte, die von der Schweiz finanziert oder von der Schweiz gemeinsam mit multilateralen Einrichtungen und anderen Gebern finanziert, von den Parteien genehmigt und von einem Projektträger durchgeführt werden.
 
-–
+###### Art. 5 Verwendung des Beitrags
 
-«Verpflichtung» die Zuweisung einer bestimmten Teilsumme des Beitrags
-an ein Projekt, dem die Parteien zugestimmt haben;
+<sup>1.</sup>
 
-–
+Der Beitrag wird zur Finanzierung von Projekten verwendet und kann in folgender Form zugesprochen werden:
 
-«Projektabkommen» eine Vereinbarung zwischen den Parteien und gegebenenfalls weiteren Vertragsparteien zur Durchführung eines von den Parteien
-genehmigten Projekts;
+- a) Finanzielle und technische Hilfe für spezifische Projekte;
+- b) Programme;
+- c) Globalzuschüsse;
+- d) Projektvorbereitungsfazilität;
+- e) Fonds für technische Hilfe;
+- f) Stipendien.
 
-–
+<sup>2.</sup> Der Beitrag ist in Übereinstimmung mit den Zielen, Grundsätzen, Strategien und thematischen Schwerpunkten einzusetzen, die im Konzeptrahmen in Anhang 1 festgelegt sind.
 
-«Nationale Koordinationsstelle» (NKS) die lettische Einheit, die für die
-Koordination des schweizerisch-lettischen Zusammenarbeitsprogramms verantwortlich ist;
+<sup>3.</sup> 5 % des Beitrags werden von der Schweiz für ihren Verwaltungsaufwand im Zusammenhang mit diesem Abkommen verwendet. Darunter fallen unter anderem die Kosten für Personal und Berater sowie für die Verwaltungsinfrastruktur, Dienstreisen, Monitoring und Evaluationen.
 
-–
+<sup>4.</sup> Der in Form von Zuschüssen geleistete Beitrag beläuft sich auf höchstens 60 % der zuschussfähigen Gesamtkosten des Projekts; dies gilt nicht für Projekte, die im Übrigen von öffentlichen Stellen auf nationaler, regionaler oder lokaler Ebene aus Haushaltsmitteln mitfinanziert werden; in diesem Fall kann der Beitrag bis zu 85 % der zuschussfähigen Gesamtkosten betragen. Projekte zur Stärkung von Institutionen und Projekte für technische Hilfe sowie Projekte, die von Vereinigungen und Stiftungen durchgeführt werden, können zu 100 % aus dem Beitrag finanziert werden.
 
-«Zwischengeschaltete Stelle» jede öffentliche Einheit, die unter Aufsicht der
-NKS handelt oder im Auftrag der NKS Aufgaben im Zusammenhang mit
-der Durchführung von Projekten durch Projektträger übernimmt;
+<sup>5.</sup> Für folgende Kosten werden keine Zuschüsse entrichtet: Ausgaben vor der Unterzeichnung des entsprechenden Projektabkommens durch alle Parteien, Schuldzinsen, Erwerb von Grundstücken und Immobilien, Personalkosten der lettischen Regierung und rückerstattungsfähige Mehrwertsteuer gemäss Artikel 7 dieses Abkommens.
 
-–
+###### Art. 6 Koordination und Verfahren
 
-«Projektträger» jede öffentliche Behörde, jedes öffentliche oder private
-Unternehmen sowie jede Organisation, die von den Parteien anerkannt und
-befugt ist, ein bestimmtes, im Rahmen des vorliegenden Abkommens finanziertes Projekt durchzuführen;
+<sup>1.</sup> Um sicherzustellen, dass die Projekte die grösstmögliche Wirkung entfalten und um Doppelspurigkeiten und Überschneidungen mit Projekten zu vermeiden, die aus Struktur- und/oder Kohäsionsmitteln und anderen Unterstützungsmitteln finanziert werden, sorgen die Parteien für eine wirksame Koordination und den Austausch aller erforderlichen Informationen.
 
-–
+<sup>2.</sup> Der gesamte Schriftverkehr zwischen den Parteien, einschliesslich Berichte und Projektunterlagen, ist in Englisch zu verfassen.
 
-«Durchführungsabkommen» eine Vereinbarung zwischen der NKS und/oder
-der zwischengeschalteten Stelle und dem Projektträger zur Durchführung
-des Projekts;
+<sup>3.</sup> Als allgemeiner Grundsatz ist jedes Projekt durch ein Projektabkommen zu regeln, in dem die Bedingungen für die Gewährung von Zuschüssen sowie die Rolle und Verantwortlichkeiten der Vertragsparteien festgelegt werden.
 
-–
+<sup>4.</sup> Lettland ist verantwortlich für die Unterbreitung von Vorschlägen für Projekte, die mit dem Beitrag unterstützt werden sollen. Die Schweiz kann Lettland Vorschläge zur Finanzierung von Projekten vorlegen, einschliesslich Projekte von multilateralen, nationalen oder transnationalen Institutionen. Die Regeln und Verfahren für die Auswahl und Durchführung von Projekten sind in Anhang 2 festgelegt, diejenigen für Globalzuschüsse, die Projektvorbereitungsfazilitäten, den Fonds für technische Hilfe und den Stipendienfonds in Anhang 3[^4].
 
-«Globalzuschuss» ein spezifisches Projekt in Form eines Fonds für klar festgelegte Zwecke, der Organisationen oder Institutionen Unterstützung bietet
-und zu einer kostenwirksamen Verwaltung vor allem bei Programmen mit
-vielen kleinen Projekten beiträgt;
+<sup>5.</sup> Alle Projekte müssen von Lettland unterstützt und von der Schweiz genehmigt werden. Die Parteien messen dem Monitoring, der Evaluierung und der Rechnungsprüfung der Projekte und des schweizerisch-lettischen Zusammenarbeitsprogramms als Ganzes in Einklang mit Anhang 2 eine hohe Bedeutung zu. Die Schweiz oder Drittparteien, die in ihrem Auftrag ein Mandat ausführen, können bei sämtlichen Aktivitäten und Verfahren im Zusammenhang mit der Durchführung von Projekten, die mit dem Beitrag finanziert werden, Besuche durchführen, Monitoring-Aufgaben wahrnehmen und Überprüfungen, Audits sowie Evaluationen vornehmen, wenn die Schweiz dies für erforderlich hält. Lettland liefert alle erforderlichen oder relevanten Informationen und trifft oder fordert alle Massnahmen zur erfolgreichen Durchführung solcher Mandate.
 
-–
+<sup>6.</sup> Nach dem Inkrafttreten dieses Abkommens eröffnet Lettland ein separates Bankkonto bei der Bank of Latvia, auf das die Mittel im Rahmen des Beitrags der Schweiz überwiesen werden. Die Kosten für den Verwaltungsaufwand der Schweiz gemäss Artikel 5 Absatz 3 dieses Abkommens werden nicht über dieses Konto abgegolten. Der kumulierte Nettozinsertrag ist einmal jährlich der Schweiz zu melden.
 
-«Projektvorbereitungsfazilität» die Fazilität zur finanziellen Unterstützung
-bei der Vorbereitung des definitiven Projektvorschlags;
+<sup>7.</sup> Das Zahlungsverfahren ist in Anhang 2 Kapitel 4 dieses Abkommens festgelegt.
 
-–
+###### Art. 7 Mehrwertsteuer und andere Steuern und Abgaben
 
-«Fonds für technische Hilfe» ein spezifisches Projekt in Form eines Fonds
-zur Finanzierung von Aufgaben, die von den lettischen Behörden zusätzlich
-und ausschliesslich zur Durchführung des Beitrags wahrgenommen werden;
+<sup>1.</sup> Die Mehrwertsteuer (MWST) gilt nur als vergütungsfähige Ausgabe, wenn sie tatsächlich und definitiv vom Projektträger übernommen wird. Jede auf irgendeine Art rückerstattungsfähige Mehrwertsteuer gilt nicht als vergütungsfähig, selbst wenn sie vom Projektträger oder von den Endbegünstigten nicht eingefordert wird.
 
-–
+<sup>2.</sup> Andere Gebühren, Steuern oder Abgaben, namentlich direkte Steuern und Sozialversicherungsbeiträge auf Löhnen und Gehältern, gelten nur als vergütungsfähig, wenn sie tatsächlich und definitiv vom Projektträger übernommen werden.
 
-«Stipendienfonds» ein spezifisches Projekt in Form eines Fonds zur Finanzierung von Stipendien für lettische Studierende und Forschende an Hochschulen und Forschungseinrichtungen in der Schweiz.
+###### Art. 8 Jährliche Treffen und Berichte
 
-Zusammenarbeitsprogramm zur Verringerung der wirtschaftlichen und
-sozialen Ungleichheiten innerhalb der erweiterten Europäischen Union Rahmenabkommen mit Lettland
+<sup>1.</sup> Zur Sicherstellung einer wirksamen Durchführung des schweizerisch-lettischen Zusammenarbeitsprogramms vereinbaren die Parteien jährliche Treffen. Das erste Treffen ist spätestens ein Jahr nach Beginn der Anwendung dieses Abkommens abzuhalten.
 
-Art. 2
+<sup>2.</sup> Lettland organisiert die Treffen in Zusammenarbeit mit der Schweiz. Die NKS legt einen Monat vor dem Treffen einen Jahresbericht vor. Der Bericht behandelt mindestens die in Anhang 2 aufgelisteten Aspekte.
 
-0.973.248.71
+<sup>3.</sup> Nach der letzten Auszahlung im Rahmen dieses Abkommens legt Lettland der Schweiz einen Schlussbericht mit einer Auswertung zur Zielerreichung dieses Abkommens und einer abschliessenden Finanzaufstellung zur Verwendung des Beitrags vor, die auf den Rechnungsprüfungen der Projekte basiert.
 
-Ziele
+###### Art. 9 Zuständige Behörden
 
-1. Die Parteien fördern die Verringerung der wirtschaftlichen und sozialen
-Ungleichheiten innerhalb der erweiterten EU durch gemeinsam genehmigte Projekte, die in Einklang mit der Vereinbarung und dem Konzeptrahmen für das
-schweizerisch-lettische Zusammenarbeitsprogramm gemäss Anhang 13 dieses
-Abkommens stehen.
-2. Das Ziel dieses Abkommens besteht darin, einen Rahmen mit Regeln und Verfahren für die Planung und Durchführung der Zusammenarbeit zwischen den Parteien zu schaffen.
-Art. 3
+<sup>1.</sup> Lettland hat das Finanzministerium ermächtigt, in seinem Namen als NKS für das schweizerisch-lettische Zusammenarbeitsprogramm zu handeln. Die NKS trägt die Gesamtverantwortung für die Verwendung des Beitrags in Lettland, einschliesslich der Verantwortung für Finanzkontrolle und Rechnungsprüfung.
 
-Höhe des Beitrags
+<sup>2.</sup>
 
-1. Die Schweiz gewährt Lettland einen nicht rückzahlbaren Beitrag für Anstrengungen zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der
-erweiterten EU in Höhe von bis zu 59,880 Millionen Franken (neunundfünfzig
-Millionen achthundertachtzigtausend Schweizer Franken), der für einen Verpflichtungszeitraum von fünf Jahren und einen Auszahlungszeitraum von zehn Jahren ab
-der Genehmigung des Beitrags durch das Schweizerische Parlament vom 14. Juni
-2007 bereitgestellt wird.
-2. Die Schweiz akzeptiert definitive Projektvorschläge gemäss Anhang 24, Kapitel 2
-für die Verpflichtung von Mitteln bis zwei Monate vor Ablauf des Verpflichtungszeitraums.
-3. Mittel, die nicht während des Verpflichtungszeitraums zugewiesen werden, sind
-für das schweizerisch-lettische Zusammenarbeitsprogramm nicht mehr verfügbar.
-Art. 4
+Die Schweiz ermächtigt:
 
-Anwendungsbereich
-
-Die Bestimmungen dieses Abkommens gelten für nationale und länderübergreifende
-Projekte, die von der Schweiz finanziert oder von der Schweiz gemeinsam
-mit multilateralen Einrichtungen und anderen Gebern finanziert, von den Parteien
-genehmigt und von einem Projektträger durchgeführt werden.
-Art. 5
-
-Verwendung des Beitrags
-
-1. Der Beitrag wird zur Finanzierung von Projekten verwendet und kann in folgender Form zugesprochen werden:
-
-3
-4
-
-a)
-
-Finanzielle und technische Hilfe für spezifische Projekte;
-
-b)
-
-Programme;
-
-c)
-
-Globalzuschüsse;
-
-d)
-
-Projektvorbereitungsfazilität;
-
-In der AS nicht publiziert.
-In der AS nicht publiziert.
-
-3
-
-0.973.248.71
-
-Finanzhilfe an einzelne Länder
-
-e)
-
-Fonds für technische Hilfe;
-
-f)
-
-Stipendien.
-
-2. Der Beitrag ist in Übereinstimmung mit den Zielen, Grundsätzen, Strategien und
-thematischen Schwerpunkten einzusetzen, die im Konzeptrahmen in Anhang 1
-festgelegt sind.
-3. 5% des Beitrags werden von der Schweiz für ihren Verwaltungsaufwand im
-Zusammenhang mit diesem Abkommen verwendet. Darunter fallen unter anderem
-die Kosten für Personal und Berater sowie für die Verwaltungsinfrastruktur, Dienstreisen, Monitoring und Evaluationen.
-4. Der in Form von Zuschüssen geleistete Beitrag beläuft sich auf höchstens 60 %
-der zuschussfähigen Gesamtkosten des Projekts; dies gilt nicht für Projekte, die im
-Übrigen von öffentlichen Stellen auf nationaler, regionaler oder lokaler Ebene aus
-Haushaltsmitteln mitfinanziert werden; in diesem Fall kann der Beitrag bis zu 85 %
-der zuschussfähigen Gesamtkosten betragen. Projekte zur Stärkung von Institutionen
-und Projekte für technische Hilfe sowie Projekte, die von Vereinigungen und Stiftungen durchgeführt werden, können zu 100 % aus dem Beitrag finanziert werden.
-5. Für folgende Kosten werden keine Zuschüsse entrichtet: Ausgaben vor der
-Unterzeichnung des entsprechenden Projektabkommens durch alle Parteien, Schuldzinsen, Erwerb von Grundstücken und Immobilien, Personalkosten der lettischen
-Regierung und rückerstattungsfähige Mehrwertsteuer gemäss Artikel 7 dieses
-Abkommens.
-Art. 6
-
-Koordination und Verfahren
-
-1. Um sicherzustellen, dass die Projekte die grösstmögliche Wirkung entfalten und
-um Doppelspurigkeiten und Überschneidungen mit Projekten zu vermeiden, die aus
-Struktur- und/oder Kohäsionsmitteln und anderen Unterstützungsmitteln finanziert
-werden, sorgen die Parteien für eine wirksame Koordination und den Austausch
-aller erforderlichen Informationen.
-2. Der gesamte Schriftverkehr zwischen den Parteien, einschliesslich Berichte und
-Projektunterlagen, ist in Englisch zu verfassen.
-3. Als allgemeiner Grundsatz ist jedes Projekt durch ein Projektabkommen zu
-regeln, in dem die Bedingungen für die Gewährung von Zuschüssen sowie die Rolle
-und Verantwortlichkeiten der Vertragsparteien festgelegt werden.
-4. Lettland ist verantwortlich für die Unterbreitung von Vorschlägen für Projekte,
-die mit dem Beitrag unterstützt werden sollen. Die Schweiz kann Lettland Vorschläge zur Finanzierung von Projekten vorlegen, einschliesslich Projekte von
-multilateralen, nationalen oder transnationalen Institutionen. Die Regeln und Verfahren für die Auswahl und Durchführung von Projekten sind in Anhang 2 festgelegt, diejenigen für Globalzuschüsse, die Projektvorbereitungsfazilitäten, den
-Fonds für technische Hilfe und den Stipendienfonds in Anhang 35.
-
-5
-
-4
-
-In der AS nicht publiziert.
-
-Zusammenarbeitsprogramm zur Verringerung der wirtschaftlichen und
-sozialen Ungleichheiten innerhalb der erweiterten Europäischen Union Rahmenabkommen mit Lettland
-
-0.973.248.71
-
-5. Alle Projekte müssen von Lettland unterstützt und von der Schweiz genehmigt
-werden. Die Parteien messen dem Monitoring, der Evaluierung und der Rechnungsprüfung der Projekte und des schweizerisch-lettischen Zusammenarbeitsprogramms
-als Ganzes in Einklang mit Anhang 2 eine hohe Bedeutung zu. Die Schweiz oder
-Drittparteien, die in ihrem Auftrag ein Mandat ausführen, können bei sämtlichen
-Aktivitäten und Verfahren im Zusammenhang mit der Durchführung von Projekten,
-die mit dem Beitrag finanziert werden, Besuche durchführen, Monitoring-Aufgaben
-wahrnehmen und Überprüfungen, Audits sowie Evaluationen vornehmen, wenn die
-Schweiz dies für erforderlich hält. Lettland liefert alle erforderlichen oder relevanten
-Informationen und trifft oder fordert alle Massnahmen zur erfolgreichen Durchführung solcher Mandate.
-6. Nach dem Inkrafttreten dieses Abkommens eröffnet Lettland ein separates Bankkonto bei der Bank of Latvia, auf das die Mittel im Rahmen des Beitrags der
-Schweiz überwiesen werden. Die Kosten für den Verwaltungsaufwand der Schweiz
-gemäss Artikel 5 Absatz 3 dieses Abkommens werden nicht über dieses Konto
-abgegolten. Der kumulierte Nettozinsertrag ist einmal jährlich der Schweiz zu melden.
-7. Das Zahlungsverfahren ist in Anhang 2 Kapitel 4 dieses Abkommens festgelegt.
-Art. 7
-
-Mehrwertsteuer und andere Steuern und Abgaben
-
-1. Die Mehrwertsteuer (MWST) gilt nur als vergütungsfähige Ausgabe, wenn sie
-tatsächlich und definitiv vom Projektträger übernommen wird. Jede auf irgendeine
-Art rückerstattungsfähige Mehrwertsteuer gilt nicht als vergütungsfähig, selbst wenn
-sie vom Projektträger oder von den Endbegünstigten nicht eingefordert wird.
-2. Andere Gebühren, Steuern oder Abgaben, namentlich direkte Steuern und Sozialversicherungsbeiträge auf Löhnen und Gehältern, gelten nur als vergütungsfähig,
-wenn sie tatsächlich und definitiv vom Projektträger übernommen werden.
-Art. 8
-
-Jährliche Treffen und Berichte
-
-1. Zur Sicherstellung einer wirksamen Durchführung des schweizerisch-lettischen
-Zusammenarbeitsprogramms vereinbaren die Parteien jährliche Treffen. Das erste
-Treffen ist spätestens ein Jahr nach Beginn der Anwendung dieses Abkommens
-abzuhalten.
-2. Lettland organisiert die Treffen in Zusammenarbeit mit der Schweiz. Die NKS
-legt einen Monat vor dem Treffen einen Jahresbericht vor. Der Bericht behandelt
-mindestens die in Anhang 2 aufgelisteten Aspekte.
-3. Nach der letzten Auszahlung im Rahmen dieses Abkommens legt Lettland der
-Schweiz einen Schlussbericht mit einer Auswertung zur Zielerreichung dieses
-Abkommens und einer abschliessenden Finanzaufstellung zur Verwendung des
-Beitrags vor, die auf den Rechnungsprüfungen der Projekte basiert.
-
-5
-
-0.973.248.71
-Art. 9
-
-Finanzhilfe an einzelne Länder
-
-Zuständige Behörden
-
-1. Lettland hat das Finanzministerium ermächtigt, in seinem Namen als NKS für
-das schweizerisch-lettische Zusammenarbeitsprogramm zu handeln. Die NKS trägt
-die Gesamtverantwortung für die Verwendung des Beitrags in Lettland, einschliesslich der Verantwortung für Finanzkontrolle und Rechnungsprüfung.
-2. Die Schweiz ermächtigt:
-–
-
-das Eidgenössische Departement für auswärtige Angelegenheiten, vertreten
-durch die Direktion für Entwicklung und Zusammenarbeit (DEZA),
-
-–
-
-das Eidgenössische Volkswirtschaftsdepartement, vertreten durch das
-Staatssekretariat für Wirtschaft (SECO),
-
-und
+- – das Eidgenössische Departement für auswärtige Angelegenheiten, vertreten durch die Direktion für Entwicklung und Zusammenarbeit (DEZA),
+- und
+- – das Eidgenössische Volkswirtschaftsdepartement[^5], vertreten durch das Staatssekretariat für Wirtschaft (SECO),
 
 im Rahmen der Durchführung des schweizerisch-lettischen Zusammenarbeitsprogramms in ihrem Namen zu handeln.
-Entsprechend den Zuständigkeitsbereichen werden die Projekte einer dieser beiden
-Stellen zugewiesen.
-3. Die Schweizer Botschaft in Riga fungiert als Anlaufstelle für die NKS für offizielle Informationen zum Beitrag. Die laufende Kommunikation zwischen den
-zuständigen Behörden kann direkt erfolgen.
-Art. 10
 
-Gemeinsames Anliegen
+Entsprechend den Zuständigkeitsbereichen werden die Projekte einer dieser beiden Stellen zugewiesen.
 
-Zwischen den Vertragspartnern besteht Konsens betreffend der Bekämpfung von
-Korruption, da diese einer guten Regierungsführung im Wege steht, den zweckdienlichen Einsatz der für die Entwicklung notwendigen Ressourcen behindert und
-zudem den freien, auf Qualität und Preis basierenden Wettbewerb hemmt. Sie äussern deshalb ihre Absicht, die Korruption gemeinsam zu bekämpfen und erklären
-namentlich, dass alle Angebote, Geschenke, Zahlungen, Vergütungen und Vorteile
-jeglicher Art, die jemandem direkt oder indirekt angeboten werden, um im Rahmen
-des vorliegenden Abkommens oder während seiner Umsetzung einen Vertrag zugeteilt zu erhalten, als widerrechtliche Handlung oder Korruptionspraxis ausgelegt
-werden. Jedes Verhalten dieser Art ist hinreichender Grund zur Auflösung des
-vorliegenden Abkommens, des entsprechenden Projektabkommens, der Beschaffung
-und der erfolgreichen Auftragsvergabe oder zum Ergreifen anderer im anwendbaren
-Recht vorgesehenen Korrekturmassnahmen.
-Art. 11
+<sup>3.</sup> Die Schweizer Botschaft in Riga fungiert als Anlaufstelle für die NKS für offizielle Informationen zum Beitrag. Die laufende Kommunikation zwischen den zuständigen Behörden kann direkt erfolgen.
 
-Schlussbestimmungen
+###### Art. 10 Gemeinsames Anliegen
 
-1. Die Anhänge 1, 2 und 3 sind Bestandteil dieses Abkommens.
-2. Streitigkeiten im Zusammenhang mit der Anwendung dieses Abkommens sind
-auf diplomatischem Weg zu lösen.
-3. Jede Änderung an diesem Abkommen bedarf der schriftlichen Form und des
-beiderseitigen Einverständnisses der Parteien in Einklang mit ihren entsprechenden
-6
+Zwischen den Vertragspartnern besteht Konsens betreffend der Bekämpfung von Korruption, da diese einer guten Regierungsführung im Wege steht, den zweckdienlichen Einsatz der für die Entwicklung notwendigen Ressourcen behindert und zudem den freien, auf Qualität und Preis basierenden Wettbewerb hemmt. Sie äussern deshalb ihre Absicht, die Korruption gemeinsam zu bekämpfen und erklären namentlich, dass alle Angebote, Geschenke, Zahlungen, Vergütungen und Vorteile jeglicher Art, die jemandem direkt oder indirekt angeboten werden, um im Rahmen des vorliegenden Abkommens oder während seiner Umsetzung einen Vertrag zugeteilt zu erhalten, als widerrechtliche Handlung oder Korruptionspraxis ausgelegt werden. Jedes Verhalten dieser Art ist hinreichender Grund zur Auflösung des vorliegenden Abkommens, des entsprechenden Projektabkommens, der Beschaffung und der erfolgreichen Auftragsvergabe oder zum Ergreifen anderer im anwendbaren Recht vorgesehenen Korrekturmassnahmen.
 
-Zusammenarbeitsprogramm zur Verringerung der wirtschaftlichen und
-sozialen Ungleichheiten innerhalb der erweiterten Europäischen Union Rahmenabkommen mit Lettland
+###### Art. 11 Schlussbestimmungen
 
-0.973.248.71
+<sup>1.</sup> Die Anhänge 1, 2 und 3 sind Bestandteil dieses Abkommens.
 
-Verfahren. Jede Änderung an den Anhängen 1, 2 und 3 dieses Abkommens bedarf
-der schriftlichen Form und setzt das beiderseitige Einverständnis der in Artikel 9
-aufgeführten zuständigen Behörden voraus.
-4. Dieses Abkommen kann jederzeit von einer der beiden Parteien mit einer sechs
-Monate vor der Auflösung verfassten schriftlichen Mitteilung beendet werden. In
-diesem Fall gelten die Bestimmungen des Abkommens weiterhin für die Projektabkommen, die vor der Beendigung dieses Abkommens abgeschlossen wurden. Die
-Parteien entscheiden in gegenseitigem Einvernehmen über weitere Folgen der Beendigung.
-5. Dieses Abkommen tritt am Tag der Mitteilung in Kraft, die bestätigt, dass die
-jeweiligen Genehmigungsverfahren der beiden Parteien erfolgreich durchlaufen
-wurden. Das Abkommen gilt für einen Verpflichtungszeitraum von fünf Jahren und
-einen Auszahlungszeitraum von zehn Jahren. Es bleibt in Kraft, bis der Schlussbericht Lettlands mit einer Auswertung zur Zielerreichung dieses Abkommens in
-Übereinstimmung mit Artikel 8 Absatz 3 eingereicht wird. Der Verpflichtungszeitraum beginnt gemäss Artikel 3 Absatz 1. Falls der Verpflichtungszeitraum vor
-dem Inkrafttreten dieses Abkommens beginnt, wenden die Parteien dieses Abkommen ab dem Datum der Unterzeichnung vorläufig an.
-Unterzeichnet in Bern am 20. Dezember 2007, in zwei Ausfertigungen in englischer
-Sprache.
+<sup>2.</sup> Streitigkeiten im Zusammenhang mit der Anwendung dieses Abkommens sind auf diplomatischem Weg zu lösen.
 
-Für den
-Schweizerischen Bundesrat:
+<sup>3.</sup> Jede Änderung an diesem Abkommen bedarf der schriftlichen Form und des beiderseitigen Einverständnisses der Parteien in Einklang mit ihren entsprechenden Verfahren. Jede Änderung an den Anhängen 1, 2 und 3 dieses Abkommens bedarf der schriftlichen Form und setzt das beiderseitige Einverständnis der in Artikel 9 aufgeführten zuständigen Behörden voraus.
 
-Für die
-Regierung der Republik Lettland:
+<sup>4.</sup> Dieses Abkommen kann jederzeit von einer der beiden Parteien mit einer sechs Monate vor der Auflösung verfassten schriftlichen Mitteilung beendet werden. In diesem Fall gelten die Bestimmungen des Abkommens weiterhin für die Projektabkommen, die vor der Beendigung dieses Abkommens abgeschlossen wurden. Die Parteien entscheiden in gegenseitigem Einvernehmen über weitere Folgen der Beendigung.
 
-Micheline Calmy-Rey
-Doris Leuthard
+<sup>5.</sup> Dieses Abkommen tritt am Tag der Mitteilung in Kraft, die bestätigt, dass die jeweiligen Genehmigungsverfahren der beiden Parteien erfolgreich durchlaufen wurden. Das Abkommen gilt für einen Verpflichtungszeitraum von fünf Jahren und einen Auszahlungszeitraum von zehn Jahren. Es bleibt in Kraft, bis der Schlussbericht Lettlands mit einer Auswertung zur Zielerreichung dieses Abkommens in Übereinstimmung mit Artikel 8 Absatz 3 eingereicht wird. Der Verpflichtungszeitraum beginnt gemäss Artikel 3 Absatz 1. Falls der Verpflichtungszeitraum vor dem Inkrafttreten dieses Abkommens beginnt, wenden die Parteien dieses Abkommen ab dem Datum der Unterzeichnung vorläufig an.
 
-Oskars Spurdziņš
+Unterzeichnet in Bern am 20. Dezember 2007, in zwei Ausfertigungen in englischer Sprache.
 
-7
+| Für den <br>Schweizerischen Bundesrat: Micheline Calmy-Rey<br>Doris Leuthard | Für die <br>Regierung der Republik Lettland: <br>Oskars Spurdziņš |
+|---|---|
 
-0.973.248.71
-
-8
-
-Finanzhilfe an einzelne Länder
+[^1]: In der AS nicht publiziert.
+[^2]: In der AS nicht publiziert.
+[^3]: In der AS nicht publiziert.
+[^4]: In der AS nicht publiziert.
+[^5]: Heute: das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (siehe AS 2012 3631).
