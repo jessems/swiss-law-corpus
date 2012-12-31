@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Ordinanza del 18 aprile 2007 concernente l'importazione di animali da compagnia (OIAC)"
 short: "OIAC"
 lang: "it"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20120601-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente l’importazione di animali da compagnia
 (OIAC)
-del 18 aprile 2007 (Stato 1° giugno 2012)
+del 18 aprile 2007 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 25 capoverso 1 della legge del 1° luglio 19661 sulle epizoozie,
@@ -68,13 +68,13 @@ RU 2007 2769
 1
 RS 916.40
 2
-Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
 3
-Nuova espr. giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuova espr. giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865). Di detta mod. é tenuto conto in tutto il presente testo.
 4
-Nuova espr. giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuova espr. giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865). Di detta mod. é tenuto conto in tutto il presente testo.
 
 1
@@ -143,9 +143,9 @@ RS 453
 Nuovo testo giusta il n. II 3 dell’all. 6 dell’O del 23 apr. 2008 sulla protezione degli
 animali, in vigore dal 1° set. 2008 (RU 2008 2985).
 RS 916.443.10
-Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
-Abrogato dal n. I dell'O del 9 mag. 2012, con effetto dal 1° giu. 2012 (RU 2012 2865).
+Abrogato dal n. I dell’O del 9 mag. 2012, con effetto dal 1° giu. 2012 (RU 2012 2865).
 
 Importazione di animali da compagnia
 
@@ -213,11 +213,11 @@ compagnia rilasciati da Stati e territori non comunitari l’emblema dell’UE e
 17
 18
 
-Nuovo testo giusta il n. I dell'O del 27 ago. 2008, in vigore dal 1° ott. 2008
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4191).
-Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
-Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
 Il testo di tali norme può essere ottenuto presso l’Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 Il testo di tali norme può essere ottenuto presso l’Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
@@ -292,11 +292,11 @@ a.
 vaccino inattivato di almeno un’unità antigenica per dose (norma OMS);
 oppure
 
-Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
-Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
-Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
 
 Importazione di animali da compagnia
@@ -372,11 +372,11 @@ compagnia.
 25
 26
 
-Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
 RS 812.21
-Introdotto dal n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2865).
-Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Introdotto dal n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2865).
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
 RS 916.401
 
@@ -448,11 +448,11 @@ a.29 la vaccinazione antirabbica è stata effettuata con un vaccino di cui all�
 
 6
 
-Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
-Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
-Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
 
 Importazione di animali da compagnia
@@ -514,7 +514,7 @@ Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 200
 (RU 2008 4191).
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4191).
-Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
 
 7
@@ -575,11 +575,11 @@ dogane lo comunica all’autorità competente del Cantone in cui è avvenuto il 
 
 8
 
-Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
-Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
-Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
 
 Importazione di animali da compagnia
@@ -611,9 +611,9 @@ La presente ordinanza entra in vigore il 1° luglio 2007.
 38
 39
 
-Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
-Nuovo testo giusta il n. I dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
 
 9
@@ -626,7 +626,7 @@ Allegato 140
 (art. 1 cpv. 2)
 
 Lista degli Stati e dei territori
-Si applica l’allegato II del regolamento (CE) n. 998/200341 che nella versione vigente prevede la seguente suddivisione:
+Si applica lʼallegato II del regolamento (CE) n. 998/200341 che nella versione vigente prevede la seguente suddivisione:
 a. Tutti gli Stati membri dell’UE, inclusi:
 Azzorre e Madeira
 Baleari, Isole Canarie, Ceuta e Melilla
@@ -637,7 +637,6 @@ Guyana Francese, Guadalupa, Martinica e Riunione
 b. Altri Stati europei che utilizzano il passaporto per animali da compagnia:
 Andorra
 Città del Vaticano
-Croazia
 Islanda
 Monaco
 Norvegia
@@ -656,23 +655,24 @@ Bermuda
 Bielorussia
 Bosnia e Erzegovina
 Canada
+Cile
 40
 41
 
 10
 
-Nuovo testo giusta il n. II cpv. 1 dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
-(RU 2012 2865).
+Nuovo testo giusta il n. II cpv. 1 dell’O del 9 mag. 2012 (RU 2012 2865). Aggiornato dal
+n. I cpv. 1 dell’O dell’UFV del 26 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2141).
 Regolamento (CE) n. 998/2003 del Parlamento europeo e del Consiglio, del 26 maggio
 2003, relativo alle condizioni di polizia sanitaria applicabili ai movimenti a carattere non
-commerciale di animali da compagnia e che modifica la direttiva 92/65/CEE del Consiglio, GU L 146 del 13.6.2003, pag. 1; modificato da ultimo dal regolamento (UE)
-n. 52/2012, GU L 18 del 21.1.2012, pag. 1.
+commerciale di animali da compagnia e che modifica la direttiva 92/65/CEE del
+Consiglio, GU L 146 del 13.6.2003, pag. 1; modificato in ultimo dal regolamento (UE)
+n. 517/2013, GU L 158 del 10.6.2013, pag. 1.
 
 Importazione di animali da compagnia
 
 916.443.14
 
-Cile
 Emirati Arabi Uniti
 Figi
 Giamaica
@@ -762,7 +762,7 @@ pesci d’acquario,
 
 12
 
-Nuovo testo giusta il n. II cpv. 1 dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Nuovo testo giusta il n. II cpv. 1 dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
 Regolamento (CE) n. 998/2003 del Parlamento europeo e del Consiglio, del 26 maggio
 2003, relativo alle condizioni di polizia sanitaria applicabili ai movimenti a carattere non
@@ -804,7 +804,7 @@ Si applicano i requisiti fissati nell’allegato II della decisione di esecuzion
 
 2.2
 
-Uccelli da compagnia (art. 17)
+Animali da compagnia (art. 17)
 
 Si applicano i requisiti fissati negli allegati II e III della decisione 2007/25/CE49.
 
@@ -824,8 +824,8 @@ Si applicano i requisiti fissati negli articoli 110 e negli allegati I e II d
 
 50
 
-Introdotto dal n. II cpv. 2 dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
-(RU 2012 2865).
+Introdotto dal n. II cpv. 2 dell’O del 9 mag. 2012 (RU 2012 2865). Aggiornato dal n. I
+cpv. 2 dell’O dell’UFV del 26 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2141).
 Decisione 2003/803/CE della Commissione, del 26 novembre 2003, che stabilisce un
 modello di passaporto per i movimenti intracomunitari di cani, gatti e furetti, versione
 della GU L 312 del 27.11.2003, pag. 1.
@@ -837,8 +837,8 @@ furetti verso l’Unione e i modelli di certificati per le importazioni e i movi
 Decisione 2007/25/CE della Commissione, del 22 dicembre 2006, relativa a talune misure
 di protezione contro l’influenza aviaria ad alta patogenicità e ai movimenti di volatili al
 seguito dei rispettivi proprietari all’interno della Comunità, versione della GU L 8 del
-13.1.2007, pag. 29; modificata da ultimo dalla decisione 2010/734/UE, GU L 316 del
-2.12.2010, pag. 10.
+13.1.2007, pag. 29; modificata in ultimo dal regolamento (UE) n. 519/2013, GU L 158
+del 10.6.2013, pag. 74.
 Regolamento delegato (UE) n. 1152/2011 della Commissione, del 14 luglio 2011, che
 completa il regolamento (CE) n. 998/2003 del Parlamento europeo e del Consiglio per
 quanto riguarda le misure sanitarie preventive necessarie alla lotta contro l’infezione dei
@@ -863,7 +863,7 @@ mondiale per la salute animale (OIE).
 
 14
 
-Introdotto dal n. II cpv. 2 dell'O del 9 mag. 2012, in vigore dal 1° giu. 2012
+Introdotto dal n. II cpv. 2 dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
 Manuel des tests de diagnostic et des vaccins pour les animaux terrestres, versione 2011;
 www.oie.int/fr/normes-internationales/manuel-terrestre/acces-en-ligne/

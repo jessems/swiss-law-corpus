@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Verordnung vom 18. April 2007 über die Einfuhr von Heimtieren (EHtV)"
 short: "EHtV"
 lang: "de"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20120601-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.443.14
 
 (EHtV)
-vom 18. April 2007 (Stand am 1. Juni 2012)
+vom 18. April 2007 (Stand am 1. Juli 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 25 Absatz 1 des Tierseuchengesetzes vom 1. Juli 19661,
@@ -211,8 +211,8 @@ Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4191).
 Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2865).
 Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2865).
-Der Text dieser Norm kann bezogen werden bei der Schweizerischen NormenVereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch
-Der Text dieser Norm kann bezogen werden bei der Schweizerischen NormenVereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+Die aufgeführten Normen können eingesehen oder bezogen werden bei der SNV Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Die aufgeführten Normen können eingesehen oder bezogen werden bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 3
 
@@ -614,7 +614,6 @@ Grönland
 b. Weitere europäische Staaten, die den Heimtierpass verwenden:
 Andorra
 Island
-Kroatien
 Monaco
 Norwegen
 San Marino
@@ -634,24 +633,26 @@ Bosnien und Herzegowina
 Britische Jungferninseln
 Chile
 Falklandinseln
+Fidschi
 40
+
 41
 
 10
 
-Fassung gemäss Ziff. II Abs. 1 der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
-(AS 2012 2865).
-Verordnung (EG) Nr. 998/2003 des Europäischen Parlaments und des Rates vom 26. Mai
-2003 über die Veterinärbedingungen für die Verbringung von Heimtieren zu anderen als
-Handelszwecken und zur Änderung der Richtlinie 92/65/EWG des Rates, ABl. L 146
-vom 13.6.2003, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 52/2012, ABl. L 18
-vom 21.1.2012, S. 1.
+Fassung gemäss Ziff. II Abs. 1 der V vom 9. Mai 2012 (AS 2012 2865). Bereinigt gemäss
+Ziff. I Abs. 1 der V des BVET vom 26. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013
+2141).
+Verordnung (EG) Nr. 998/2003 des Europäischen Parlaments und des Rates vom
+26. Mai 2003 über die Veterinärbedingungen für die Verbringung von Heimtieren zu
+anderen als Handelszwecken und zur Änderung der Richtlinie 92/65/EWG des Rates,
+ABl. L 146 vom 13.6.2003, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 517/2013,
+ABl. L 158 vom 10.6.2013, S. 1.
 
 Einfuhr von Heimtieren
 
 916.443.14
 
-Fidschi
 Französisch-Polynesien
 Hongkong
 Jamaika
@@ -785,25 +786,27 @@ Heimtiervögel (Art. 17)
 Es gelten die in den Anhängen II und III der Entscheidung 2007/25/EG49 festgelegten Anforderungen.
 
 46
+
 47
 
 48
 
 49
 
-Eingefügt durch Ziff. II Abs. 2 der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
-(AS 2012 2865).
+Eingefügt durch Ziff. II Abs. 2 der V vom 9. Mai 2012 (AS 2012 2865). Bereinigt
+gemäss Ziff. I Abs. 2 der V des BVET vom 26. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 2141).
 Entscheidung 2003/803/EG der Kommission vom 26. Nov. 2003 zur Festlegung eines
 Musterausweises für die Verbringung von Hunden, Katzen und Frettchen zwischen Mitgliedstaaten, Fassung gemäss ABl. L 312 vom 27.11.2003, S. 1.
 Durchführungsbeschluss 2011/874/EU der Kommission vom 15. Dez. 2011 zur Festlegung der Liste der Drittländer und Gebiete, aus denen die Einfuhr von Hunden, Katzen
 und Frettchen und die Verbringung von mehr als fünf Hunden, Katzen oder Frettchen zu
 anderen als Handelszwecken in die Union zulässig sind, sowie zur Festlegung der Bescheinigungsmuster für die Einfuhr dieser Tiere und für deren Verbringung zu anderen als
 Handelszwecken in die Union, Fassung gemäss ABl. L 343 vom 23.12.2011, S. 65.
-Entscheidung 2007/25/EG der Kommission vom 22. Dez. 2006 hinsichtlich
-bestimmter Massnahmen zum Schutz gegen die hoch pathogene Aviäre Influenza und zur
-Regelung der Verbringung von Heimvögeln, die von ihren Besitzern aus Drittländern
-mitgeführt werden, ABl. L 8 vom 13.1.2007, S. 29; zuletzt geändert durch Beschluss
-2010/734/EU, ABl. L 316 vom 2.12.2010, S. 10.
+Entscheidung 2007/25/EG der Kommission vom 22. Dez. 2006 hinsichtlich bestimmter
+Massnahmen zum Schutz gegen die hoch pathogene Aviäre Influenza und zur Regelung
+der Verbringung von Heimvögeln, die von ihren Besitzern aus Drittländern mitgeführt
+werden, ABl. L 8 vom 13.1.2007, S. 29; zuletzt geändert durch Verordnung (EU)
+Nr. 519/2013, ABl. L 158 vom 10.6.2013, S. 74.
 
 13
 
