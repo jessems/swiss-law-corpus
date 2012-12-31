@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05"
 title: "Loi sur le notariat"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/178108/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/178109/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31674"
 format: "pdf"
 ---
@@ -191,10 +191,10 @@ Art. 38 Nomination
 Art. 39(10) Inscription
 Lorsque le département décide de procéder à la nomination d'un ou de plusieurs notaires, il est ouvert, pendant 15 jours au moins, une inscription auprès du département; cette
 inscription est annoncée par la voie de la Feuille d'avis officielle.
-Art. 40 Conditions
+Art. 40(15) Conditions
 Pour pouvoir être nommé aux fonctions de notaire, il faut être citoyen suisse, âgé de plus de 25 ans, avoir l’exercice des droits civils, justifier d’un stage de 4 ans et 3 mois dans une
 étude de notaire, dont 3 ans au moins à Genève, et avoir subi avec succès l’examen prévu à l’article 41. Pendant la susdite période, le stagiaire doit avoir passé 2 mois au registre
-foncier, 2 mois au registre du commerce et 2 mois à la Justice de paix et au Tribunal tutélaire. (2)
+foncier, 2 mois au registre du commerce et 2 mois au Tribunal de protection de l’adulte et de l’enfant.
 Art. 41 Examen
 Les candidats aux fonctions de notaire sont soumis à un examen comportant une partie orale et une partie écrite et dont le programme ainsi que les modalités sont fixés par le
 règlement d’application.
@@ -340,11 +340,13 @@ Entrée en vigueur
 28.11.2010
 27.05.2011
 03.09.2012
+11.10.2012
 
 31.08.2010
 01.01.2011
 27.09.2011
 03.09.2012
+01.01.2013
 
 Modifications :
 1. n.t. : dénomination du département (49/1)
@@ -362,3 +364,4 @@ n.t. : 4/1 phr. 2, 29, 39, 42, 44, 47/1, 48, 49/1, 51, 52/1, 57, 58
 12. n.t. : 36/3
 13. n. : 36/4, 36/5; n.t. : 36/3
 14. n.t. : rectification selon 7C/1, B 2 05 (4/1)
+15. n.t. : 40
