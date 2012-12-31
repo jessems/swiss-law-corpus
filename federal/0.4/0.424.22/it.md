@@ -4,8 +4,8 @@ sr: "0.424.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/32"
 title: "Accordo del 13 novembre 2008 tra il Consiglio federale svizzero e l'Istituto Max von Laue  Paul Langevin sulla partecipazione scientifica della Svizzera (con allegato)"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/32/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-32-20090101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/32/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-32-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,10 +20,10 @@ scientifica della Svizzera
 Concluso il 13 novembre 2008
 Entrato in vigore il 1° gennaio 2009
 
-(Stato 1° gennaio 2009)
+(Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
-rappresentato dalla Segretaria di Stato per l’educazione e la ricerca, Berna, Svizzera,
+rappresentato dalla Segretaria di Stato per l’educazione e la ricerca2, Berna, Svizzera,
 (di seguito denominato «Partner svizzero»),
 e
 l’Istituto Max von Laue – Paul Langevin, ILL, Grenoble, Francia,
@@ -33,7 +33,7 @@ amministrativo, Amin Saidoun,
 riconoscendo il valido contributo degli scienziati svizzeri attivi nel campo della
 diffusione neutronica alla vita scientifica dell’ILL e in vista di estendere ulteriormente le loro opportunità di lavorare al reattore a elevato flusso di Grenoble;
 considerando la collaborazione fruttuosa e i contributi apportati dalla Svizzera dal
-1988 e il successo dell’applicazione dell’Accordo del 13 maggio 20042 sulla partecipazione scientifica valido fino al 31 dicembre 2008;
+1988 e il successo dell’applicazione dell’Accordo del 13 maggio 20043 sulla partecipazione scientifica valido fino al 31 dicembre 2008;
 desiderosi di prolungare la partecipazione per un ulteriore periodo di cinque anni,
 hanno concluso, riconoscendosi a vicenda la piena facoltà di farlo, un Accordo
 retto dalle disposizioni seguenti:
@@ -51,16 +51,13 @@ Gli utenti della Svizzera hanno lo stesso diritto d’accesso al tempo di radiaz
 scienziati della Svizzera possono pertanto sottoporre proposte di esperimenti
 a titolo personale o in collaborazione con scienziati di altri Paesi.
 
-1.3
-
-Il tempo di radiazione è assegnato dal Direttore dell’ILL in base alla qualità
-scientifica emersa da una revisione paritaria (peer review). Entro i limiti del
-suo contributo il Partner svizzero ha diritto a una parte del tempo di radia-
-
 RU 2009 197
 1
 Traduzione dal testo originale inglese.
 2
+Ora: Segreteria di Stato per la formazione, la ricerca e l’innovazione
+(vedi RU 2012 3631).
+3
 Non pubblicato nella RU.
 
 1
@@ -69,9 +66,14 @@ Non pubblicato nella RU.
 
 Scienza e ricerca
 
-zione disponibile per scopi scientifici proporzionale alla quota media del suo
+1.3
+
+Il tempo di radiazione è assegnato dal Direttore dell’ILL in base alla qualità
+scientifica emersa da una revisione paritaria (peer review). Entro i limiti del
+suo contributo il Partner svizzero ha diritto a una parte del tempo di radiazione disponibile per scopi scientifici proporzionale alla quota media del suo
 contributo variabile al budget delle spese dell’ILL calcolata sull’arco della
 durata del presente Accordo ai prezzi del 2008 (v. Allegato).
+
 1.4
 
 Le proposte sono valutate da sottocomitati composti da scienziati qualificati
@@ -115,9 +117,6 @@ modo prudente i mezzi di cui non ha immediatamente bisogno per poter far
 fronte ai suoi obblighi finanziari.
 Al termine di ogni trimestre, gli interessi percepiti nel relativo trimestre sono
 ripartiti tra gli Associati e i Membri scientifici in modo proporzionale ai sussidi/contributi versati entro il termine previsto. La quota degli interessi
-destinata al Partner svizzero è stabilita annualmente in conformità al suo
-sistema di pagamento. Se non versa il contributo entro il termine previsto, il
-Partner svizzero non ha diritto ad alcun interesse per il relativo anno.
 
 2
 
@@ -126,6 +125,9 @@ l’Istituto Max von Laue – Paul Langevin
 
 0.424.22
 
+destinata al Partner svizzero è stabilita annualmente in conformità al suo
+sistema di pagamento. Se non versa il contributo entro il termine previsto, il
+Partner svizzero non ha diritto ad alcun interesse per il relativo anno.
 L’ILL è autorizzato a addebitare un interesse di mora, applicando il tasso
 legale per i prestiti vigente in Francia, per la parte del contributo non versata
 entro tre mesi dopo la data prevista nell’Allegato.
@@ -165,8 +167,8 @@ consulenza sullo sviluppo degli strumenti.
 3.4
 
 Tutti i membri scientifici dell’ILL nominano congiuntamente:
-− un osservatore nel sottocomitato per le questioni amministrative; e
-− un osservatore alle sessioni aperte delle riunioni degli Associati.
+ un osservatore nel sottocomitato per le questioni amministrative; e
+ un osservatore alle sessioni aperte delle riunioni degli Associati.
 
 Quarto
 
@@ -174,23 +176,25 @@ Spese degli scienziati ospiti
 Gli scienziati della Svizzera, le cui proposte sono state accolte, sono rimborsati per le spese di viaggio, vitto e alloggio sopportate per effettuare i loro
 esperimenti a Grenoble conformemente alle disposizioni in vigore all’ILL.
 
-Quinto
-5.1
-
-Eleggibilità per posti dell’ILL
-Gli scienziati della Svizzera sono presi in considerazione per le nomine nel
-settore scientifico dell’ILL, nel quale rientrano i posti di postdottorato e di
-dottorato. L’apertura dei bandi di concorso per posti a termine è comunicata
 3
 
 0.424.22
+Quinto
 
 Scienza e ricerca
 
+Eleggibilità per posti dell’ILL
+
+5.1
+
+Gli scienziati della Svizzera sono presi in considerazione per le nomine nel
+settore scientifico dell’ILL, nel quale rientrano i posti di postdottorato e di
+dottorato. L’apertura dei bandi di concorso per posti a termine è comunicata
 al Partner svizzero per consentire ai candidati svizzeri di presentare la loro
 candidatura. L’ILL intraprende inoltre attività specifiche in cooperazione
 con gli istituti di ricerca e le scuole universitarie svizzere per incoraggiare
 gli scienziati svizzeri a lavorare all’ILL.
+
 5.2
 
 L’ILL accoglie studenti che effettuano un progetto di dottorato sulla diffusione neutronica e concede durante la durata di validità del presente Accordo
@@ -199,7 +203,8 @@ un aiuto finanziario per un posto di dottorato all’ILL.
 5.3
 
 Il programma dottorale dell’ILL consente inoltre agli studenti svizzeri di
-candidarsi a un posto di dottorato all’ILL per realizzare un progetto nel campo della diffusione neutronica. Gli scienziati delle scuole universitarie e
+candidarsi a un posto di dottorato all’ILL per realizzare un progetto nel
+campo della diffusione neutronica. Gli scienziati delle scuole universitarie e
 degli istituti di ricerca svizzeri sono autorizzati a presentare proposte di
 ricerca per ottenere borse di dottorato dell’ILL. Le proposte di ricerca sono
 valutate e selezionate in base alla qualità scientifica nel quadro di una procedura di revisione paritaria.
@@ -237,9 +242,9 @@ Lo scambio di personale e d’informazioni tra le scuole universitarie e/o le
 istituzioni di ricerca e l’ILL sottostà alle stesse condizioni di quello tra l’ILL
 e i quattro Associati dell’ILL. Pertanto questo scambio d’informazioni è
 esteso, ma non in modo limitativo, ai seguenti campi:
-− bandi di concorsi di posti scientifici permanenti e di durata limitata e di
+ bandi di concorsi di posti scientifici permanenti e di durata limitata e di
 posti per ingegneri e tecnici; e
-− bandi di concorso di posti per scienziati ospite a lungo o breve termine.
+ bandi di concorso di posti per scienziati ospite a lungo o breve termine.
 
 4
 
