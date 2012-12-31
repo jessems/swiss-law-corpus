@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Erwerbsersatzverordnung vom 24. November 2004 (EOV)"
 short: "EOV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Erwerbsersatzgesetz
 834.11
 
 (EOV)
-vom 24. November 2004 (Stand am 1. Januar 2012)
+vom 24. November 2004 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -574,7 +574,7 @@ Verordnung
 Art. 26
 
 Anrechnung ausländischer Versicherungszeiten
-(Art 16b Abs. 1 Bst. a EOG)
+(Art. 16b Abs. 1 Bst. a EOG)
 
 Zur Bestimmung der Mindestversicherungsdauer gemäss Artikel 16b Absatz 1
 Buchstabe a EOG werden auch Zeiten berücksichtigt, während der die anspruchsberechtigte Mutter obligatorisch in einem Staat versichert war:
@@ -612,7 +612,7 @@ auf 6 Monate, wenn die Geburt vor dem 7. Schwangerschaftsmonat erfolgt.
 Art. 28
 
 Anrechnung ausländischer Beschäftigungszeiten
-(Art 16b Abs. 1 Bst. b EOG)
+(Art. 16b Abs. 1 Bst. b EOG)
 
 Zur Bestimmung der Mindesterwerbsdauer gemäss Artikel 16b Absatz 1 Buchstabe b EOG werden auch Zeiten berücksichtigt, während der die anspruchsberechtigte Mutter in einem Staat erwerbstätig war:
 
@@ -626,9 +626,10 @@ Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung
 Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dez. 1996, ABl Nr. L 28
 vom 30. Jan. 1997, S. 1); zuletzt geändert durch Verordnung (EG) Nr. 307/1999 des Rates
 vom 8. Febr. 1999, ABl Nr. L 38 vom 12. Febr. 1999, S. 1.
-SR 0.831.109.268.1/.11 Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG) Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung (EG)
-des Rates Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherungen, 3003 Bern bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der
-EG publizierte Fassung.
+Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG) Nr.
+1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung (EG) des Rates Nr.
+307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherungen, 3003
+Bern bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der EG publizierte Fassung.
 
 9
 
@@ -701,9 +702,10 @@ Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung
 Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dez. 1996, ABl Nr. L 28
 vom 30. Jan. 1997, S. 1); zuletzt geändert durch Verordnung (EG) Nr. 307/1999 des Rates
 vom 8. Febr. 1999, ABl Nr. L 38 vom 12. Febr. 1999, S. 1.
-SR 0.831.109.268.1/.11 Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG) Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung (EG)
-des Rates Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherungen, 3003 Bern, bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der
-EG publizierte Fassung.
+Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG) Nr.
+1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung (EG) des Rates Nr.
+307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherungen, 3003
+Bern, bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der EG publizierte Fassung.
 SR 837.0
 
 834.11
@@ -809,38 +811,42 @@ Beitragssatz
 
 1 Der Beitrag vom Erwerbseinkommen beträgt 0,5 Prozent. Im Bereich der sinken-
 
-den Skala nach den Artikeln 16 und 21 AHVV werden die Beiträge wie folgt berechnet:
+den Skala nach den Artikeln 16 und 21 AHVV18 werden die Beiträge wie folgt
+berechnet:
 Jährliches Erwerbseinkommen in Franken
 von mindestens
 
 aber weniger als
 
-9 300
-16 900
-21 200
-23 500
-25 800
-28 100
-30 400
-32 700
-35 000
-37 300
-39 600
+9 400
+17 200
+21 700
+24 000
+26 300
+28 600
+30 900
+33 200
+35 500
+37 800
+40 100
+42 400
 
-16 900
-21 200
-23 500
-25 800
-28 100
-30 400
-32 700
-35 000
-37 300
-39 600
-41 900
+17 200
+21 700
+24 000
+26 300
+28 600
+30 900
+33 200
+35 500
+37 800
+40 100
+42 400
+44 700
 
 16
 17
+18
 
 12
 
@@ -858,10 +864,12 @@ des Erwerbseinkommens
 0,340
 0,353
 0,365
+0,378
 
 SR 831.10
 Fassung gemäss Ziff. I der V vom 24. Sept. 2010, in Kraft vom 1. Jan. 2011 bis zum
 31. Dez. 2015 (AS 2010 4589).
+SR 831.101
 
 834.11
 
@@ -872,33 +880,30 @@ von mindestens
 
 aber weniger als
 
-41 900
-44 200
-46 500
-48 800
-51 100
-53 400
+44 700
+47 000
+49 300
+51 600
+53 900
 
-44 200
-46 500
-48 800
-51 100
-53 400
-55 700
+47 000
+49 300
+51 600
+53 900
+56 200
 
 Beitragsansatz in Prozenten
 des Erwerbseinkommens
 
-0,378
 0,397
 0,417
 0,436
 0,455
-0,474
+0,474.19
 
 2 Nichterwerbstätige entrichten einen Beitrag von 23–1150 Franken im Jahr. Die
 
-Artikel 28–30 AHVV gelten sinngemäss.18
+Artikel 28–30 AHVV gelten sinngemäss.20
 Art. 37
 
 Beitragsabrechnung für Arbeitnehmerinnen und Arbeitnehmer
@@ -915,7 +920,7 @@ den Erwerbsersatz und die Arbeitslosenversicherung oder schreibt ihm diese Beitr
 3 Sie vergütet dem Arbeitgeber zusammen mit der Entschädigung den darauf entfal-
 
 lenden Arbeitgeberbeitrag für landwirtschaftliche Arbeitnehmer nach Artikel 18
-Absatz 1 FLG19 oder schreibt ihm diesen Beitrag gut. Sie belastet den entsprechenden Betrag dem Konto der Beitragseinnahmen gemäss FLG.
+Absatz 1 FLG21 oder schreibt ihm diesen Beitrag gut. Sie belastet den entsprechenden Betrag dem Konto der Beitragseinnahmen gemäss FLG.
 4 Von den Entschädigungen, welche die Ausgleichskasse Arbeitnehmerinnen und
 
 Arbeitnehmern direkt oder einem nicht beitragspflichtigen Arbeitgeber auszahlt,
@@ -925,13 +930,16 @@ Entschädigung im individuellen Konto der versicherten Person als Erwerbseinkomm
 5 Von der Zulage für Betreuungskosten werden keine Arbeitnehmerbeiträge abge-
 
 zogen.
-6 Artikel 34d AHVV20 über den geringfügigen Lohn ist nicht anwendbar.21
+6 Artikel 34d AHVV22 über den geringfügigen Lohn ist nicht anwendbar.23
 
-18
 19
 20
 21
+22
+23
 
+Fassung gemäss Ziff. I der V vom 21. Sept. 2012, in Kraft vom 1. Jan. 2013 bis zum
+31. Dez. 2015 (AS 2012 6349).
 Fassung gemäss Anhang Ziff. 3 der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 4759).
 SR 836.1
@@ -955,7 +963,7 @@ und Nichterwerbstätige
 Invalidenversicherung und den Erwerbsersatz zum gleichen Ansatz wie für Arbeitnehmerinnen und Arbeitnehmer ab. Sie trägt die beitragspflichtige Entschädigung
 im individuellen Konto der versicherten Person als Erwerbseinkommen ein.
 2 Von der Zulage für Betreuungskosten werden keine Beiträge abgezogen.
-3 Artikel 19 AHVV22 über die geringfügigen Entgelte aus Nebenerwerb ist nicht anwendbar.
+3 Artikel 19 AHVV24 über die geringfügigen Entgelte aus Nebenerwerb ist nicht anwendbar.
 
 Art. 39
 
@@ -968,7 +976,7 @@ Art. 40
 Uneinbringliche Rückerstattungen
 (Art. 20 EOG)
 
-Für uneinbringliche Rückerstattungen ist Artikel 79bis AHVV23 anwendbar.
+Für uneinbringliche Rückerstattungen ist Artikel 79bis AHVV25 anwendbar.
 Art. 41
 
 Deckung der Verwaltungskosten
@@ -986,11 +994,11 @@ Anwendbare Bestimmungen
 
 Soweit im EOG und in dieser Verordnung nichts Abweichendes bestimmt wird,
 gelten die Vorschriften des Vierten Abschnittes sowie die Artikel 34–43, 200–203,
-205–211, 212bis und 213 AHVV24 sinngemäss.
+205–211, 212bis und 213 AHVV26 sinngemäss.
 
-22
-23
 24
+25
+26
 
 14
 
@@ -1010,9 +1018,9 @@ Vollzug
 1 Das Eidgenössische Departement des Innern ist mit dem Vollzug beauftragt.
 2 Es kann Ausführungsbestimmungen für die Durchführungsstellen, sowie, im Ein-
 
-vernehmen mit dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport und dem Eidgenössischen Volkswirtschaftsdepartement,
-Weisungen an die Rechnungsführer der Armee und des Zivilschutzes, die Organisatoren der Kaderbildung von Jugend und Sport (J+S) und die Vollzugsstellen des
-Zivildienstes erlassen.
+vernehmen mit dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport und dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung27, Weisungen an die Rechnungsführer der Armee und des
+Zivilschutzes, die Organisatoren der Kaderbildung von Jugend und Sport (J+S) und
+die Vollzugsstellen des Zivildienstes erlassen.
 Art. 44
 
 Aufhebung bisherigen Rechts
@@ -1020,18 +1028,18 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 24. Dezember 195925 zur Erwerbsersatzordnung (EOV)
+Verordnung vom 24. Dezember 195928 zur Erwerbsersatzordnung (EOV)
 
 2.
 
-Verordnung vom 31. Juli 197226 über die Erwerbsausfallentschädigung an
+Verordnung vom 31. Juli 197229 über die Erwerbsausfallentschädigung an
 Teilnehmer der Leiterkurse von «Jugend und Sport»
 
 Art. 45
 
 Änderung bisherigen Rechts
 
-…27
+…30
 Art. 46
 
 Übergangsbestimmung
@@ -1045,11 +1053,15 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2005 in Kraft.
 
-25
-
-26
 27
 
+28
+
+29
+30
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 [AS 1959 2143, 1964 337, 1969 315, 1973 2153, 1976 63, 1981 1020 Art. 5,
 1983 919 Art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 Anhang 3 Ziff. 9,
 1999 1854, 2002 723 Anhang 2 Ziff. 8 3350 3942, 2003 5215 Ziff. II, 2004 4377]

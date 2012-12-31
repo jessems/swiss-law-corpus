@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordonnance du 24 novembre 2004 sur les allocations pour perte de gain (OAPG)"
 short: "OAPG"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations pour perte de gain
 834.11
 
 (RAPG)
-du 24 novembre 2004 (Etat le 1er janvier 2012)
+du 24 novembre 2004 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -339,7 +339,7 @@ de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agr
 b.
 
 elles accomplissent une période de service ininterrompue de douze jours au
-minimum, et
+minimum; et
 
 c.
 
@@ -545,7 +545,7 @@ Le droit à l’allocation naît:
 
 a.
 
-lorsque la mère accouche d’un enfant viable, ou
+lorsque la mère accouche d’un enfant viable; ou
 
 b.
 
@@ -568,7 +568,7 @@ du nouveau-né
 
 a.
 
-si la mère en fait la demande selon l’art. 16c, al. 2, LAPG, et
+si la mère en fait la demande selon l’art. 16c, al. 2, LAPG; et
 
 b.
 
@@ -615,14 +615,14 @@ b.
 dans les pays membres de l’Association européenne de libre échange.
 
 RS 0.142.112.681
-Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du
-Règlement (CEE) 1408/71 (JO L 74 du 27 mars 1972) (également codifié par
-le Règlement (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO L 28 du 30 janv. 1997);
-modifié en dernier lieu par le Règlement (CE) no 307/1999 du Conseil, du 8 fév. 1999
+R (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du
+R (CEE) 1408/71 (JO L 74 du 27 mars 1972) (également codifié par
+le R (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO L 28 du 30 janv. 1997);
+modifié en dernier lieu par le R (CE) no 307/1999 du Conseil, du 8 fév. 1999
 (JO L 38 du 12 fév. 1999).
-RS 0.831.109.268.1/.11 Une version consolidée provisoire des Règlements (CEE)
-nos 1408/71 et 574/72, y compris les modifications introduites par le Règlement (CE)
-no 307/1999 du Conseil, peut être obtenue à l’Office fédéral des assurances sociales,
+Une version consolidée provisoire des R (CEE)
+nos 1408/71 et 574/72, y compris les mod. introduites par le R (CE) no 307/1999 du
+Conseil, peut être obtenue à l’Office fédéral des assurances sociales,
 3003 Berne. Seule fait foi la version publiée dans le Journal Officel des CE.
 
 9
@@ -660,7 +660,7 @@ a.
 dans un des Etats parties à l’accord du 21 juin 1999 entre la Confédération
 suisse d’une part, et la Communauté européenne et ses Etats membres,
 d’autre part, sur la libre circulation des personnes11, son annexe II et les
-règlements nos 1408/71 et 574/7212 dans leur version modifiée13,
+règlements nos 1408/71 et 574/7212 dans leur version modifiée13;
 
 b.
 
@@ -674,36 +674,40 @@ Mères au chômage
 La mère qui est au chômage au moment de l’accouchement ou qui, en raison d’une
 période de chômage, ne remplit pas la condition de la durée d’activité lucrative
 minimale prévue par l’art. 16b, al. 1, let. b, LAPG a droit à l’allocation:
-a.
 
 11
 12
 
 13
 
+14
+
 10
 
+a.
+
 si elle a perçu des indemnités de l’assurance-chômage jusqu’à l’accouchement; ou
-
-RS 0.142.112.681
-Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du
-Règlement (CEE) 1408/71 (JO L 74 du 27 mars 1972 également codifié par
-le Règlement (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO L 28 du 30 janv. 1997; modifié en dernier lieu par le Règlement (CE) no 307/1999 du Conseil, du 8 fév. 1999
-(JO L 38 du 12 fév. 1999).
-RS 0.831.109.268.1/.11 Une version consolidée provisoire des Règlements (CEE)
-nos 1408/71 et 574/72, y compris les modifications introduites par le Règlement (CE)
-no 307/1999 du Conseil, peut être obtenue à l’Office fédéral des assurances sociales,
-3003 Berne. Seule fait foi la version publiée dans le Journal officiel des CE.
-
-834.11
-
-Règlement
 
 b.
 
 si elle remplissait la condition de la période de cotisation nécessaire prévue
 par la loi fédérale du 25 juin 1982 sur l’assurance-chômage14 pour percevoir
 des indemnités au moment de l’accouchement.
+
+RS 0.142.112.681
+R (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du R (CEE)
+1408/71 (JO L 74 du 27 mars 1972 également codifié parle R (CE) no 118/97 du Conseil,
+du 2 déc. 1996 (JO L 28 du 30 janv. 1997; modifié en dernier lieu par le R (CE) no
+307/1999 du Conseil, du 8 fév. 1999 (JO L 38 du 12 fév. 1999).
+Une version consolidée provisoire des R (CEE) nos 1408/71 et 574/72, y compris les mod.
+introduites par le R (CE) no 307/1999 du Conseil, peut être obtenue à l’Office fédéral des
+assurances sociales, 3003 Berne. Seule fait foi la version publiée dans le Journal officiel
+des CE.
+RS 837.0
+
+834.11
+
+Règlement
 
 Art. 30
 
@@ -770,17 +774,7 @@ Allocation de la mère exerçant une activité indépendante
 
 L’art 7, al. 1, s’applique au calcul de l’allocation revenant à une mère qui exerce une
 activité indépendante.
-
-14
-
-RS 837.0
-
-11
-
-834.11
 Art. 33
-
-Allocations pour perte de gain
 
 Allocation de la mère exerçant à la fois une activité salariée
 et indépendante
@@ -788,6 +782,12 @@ et indépendante
 
 L’allocation revenant à la mère qui exerce simultanément une activité salariée et
 indépendante est calculée sur les gains journaliers moyens des deux activités, déterminés selon les art. 7, al. 1, et 30.
+
+11
+
+834.11
+
+Allocations pour perte de gain
 
 Section 5
 
@@ -826,16 +826,6 @@ terme échu. La compensation au sens de l’art. 19, al. 2, LPGA ou de l’art. 
 LAVS15 est réservée.
 3 Pour le versement de l’allocation, l’art. 21, al. 3 et 4, s’applique par analogie.
 
-15
-
-12
-
-RS 831.10
-
-834.11
-
-Règlement
-
 Chapitre 3
 
 Dispositions communes
@@ -847,53 +837,79 @@ Taux des cotisations
 
 1 La cotisation sur le revenu d’une activité lucrative s’élève à 0,5 %. Dans les limites
 
-du barème dégressif mentionné aux art. 16 et 21 RAVS, les cotisations sont calculées comme suit:
+du barème dégressif mentionné aux art. 16 et 21 RAVS17, les cotisations sont calculées comme suit:
 Revenu annuel provenant d’une activité lucrative
 d’au moins fr.
 
 mais inférieur à fr.
 
-9 300
-16 900
-21 200
-23 500
-25 800
-28 100
-30 400
-32 700
-35 000
-37 300
-39 600
-41 900
-44 200
-46 500
-48 800
-51 100
-53 400
+9 400
+17 200
 
-16 900
-21 200
-23 500
-25 800
-28 100
-30 400
-32 700
-35 000
-37 300
-39 600
-41 900
-44 200
-46 500
-48 800
-51 100
-53 400
-55 700
+17 200
+21 700
+
+15
+16
+17
+
+12
 
 Taux de la cotisation
 en pour-cent du revenu
 
 0,269
 0,276
+
+RS 831.10
+Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur du 1er janv. 2011 au
+31 déc. 2015 (RO 2010 4589).
+RS 831.101
+
+834.11
+
+Règlement
+
+Revenu annuel provenant d’une activité lucrative
+d’au moins fr.
+
+mais inférieur à fr.
+
+21 700
+24 000
+26 300
+28 600
+30 900
+33 200
+35 500
+37 800
+40 100
+42 400
+44 700
+47 000
+49 300
+51 600
+53 900
+
+24 000
+26 300
+28 600
+30 900
+33 200
+35 500
+37 800
+40 100
+42 400
+44 700
+47 000
+49 300
+51 600
+53 900
+56 200
+
+Taux de la cotisation
+en pour-cent du revenu
+
 0,282
 0,288
 0,295
@@ -910,9 +926,11 @@ en pour-cent du revenu
 0,455
 0,474
 
+.18
+
 2 Les personnes sans activité lucrative acquittent une cotisation de 23 à 1150 francs
 
-par an. Les art. 28 à 30 RAVS s’appliquent par analogie.17
+par an. Les art. 28 à 30 RAVS s’appliquent par analogie.19
 Art. 37
 
 Décompte des cotisations pour les personnes salariées
@@ -925,26 +943,12 @@ l’employeur doit l’inclure dans le décompte destiné à la caisse de compen
 compétente, comme s’il s’agissait d’un élément du salaire déterminant au sens de
 l’AVS.
 
-16
-17
-
-Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur du 1er janv. 2011 au
-31 déc. 2015 (RO 2010 4589).
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 19 oct. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 4759).
-
-13
-
-834.11
-
-Allocations pour perte de gain
-
 2 La caisse de compensation lui bonifie, en même temps que l’allocation, les cotisa-
 
 tions patronales afférentes à celle-ci dues à l’AVS, à l’assurance-invalidité, au
 régime des allocations pour perte de gain (APG) et à l’assurance-chômage ou porte
 ces cotisations à son crédit.
-3 Elle bonifie en outre à l’employeur, en même temps que l’allocation, la contribution patronale afférente à celle-ci, due selon l’art. 18, al. 1, LFA18, pour les salariés
+3 Elle bonifie en outre à l’employeur, en même temps que l’allocation, la contribution patronale afférente à celle-ci, due selon l’art. 18, al. 1, LFA20, pour les salariés
 agricoles ou porte cette contribution au crédit de celui-ci. Elle inscrit le montant
 correspondant au débit du compte des contributions perçues au titre de la LFA.
 4 Elle déduit des allocations directement versées par elle à une personne salariée ou à
@@ -952,10 +956,26 @@ correspondant au débit du compte des contributions perçues au titre de la LFA.
 un employeur non tenu de payer des cotisations les cotisations dues à l’AVS, à
 l’assurance-invalidité, au régime des APG et à l’assurance-chômage. Elle inscrit au
 compte individuel de la personne assurée le montant de l’allocation soumis à cotisation comme revenu de l’activité lucrative.
+18
+19
+20
+
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur du 1er janv. 2013
+au 31 déc. 2015 (RO 2012 6349).
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 19 oct. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 4759).
+RS 836.1
+
+13
+
+834.11
+
+Allocations pour perte de gain
+
 5 L’allocation pour frais de garde est exempte des déductions dues par les personnes
 
 salariées.
-6 L’art. 34d RAVS19 sur le salaire de minime importance n’est pas applicable.20
+6 L’art. 34d RAVS21 sur le salaire de minime importance n’est pas applicable.22
 
 Art. 38
 
@@ -970,7 +990,7 @@ l’assurance-invalidité et au régime des APG au même taux que pour une perso
 salariée. Elle inscrit au compte individuel de la personne assurée le montant de
 l’allocation soumis à cotisation comme revenu de l’activité lucrative.
 2 Aucune cotisation n’est déduite de l’allocation pour frais de garde.
-3 L’art. 19 RAVS21 relatif aux revenus de minime importance provenant d’une acti-
+3 L’art. 19 RAVS23 relatif aux revenus de minime importance provenant d’une acti-
 
 vité exercée à titre accessoire n’est pas applicable.
 Art. 39
@@ -985,26 +1005,7 @@ Art. 40
 Créances en restitution irrécouvrables
 (art. 20 LAPG)
 
-L’art. 79bis RAVS22 s’applique aux créances en restitution irrécouvrables.
-18
-19
-20
-21
-22
-
-14
-
-RS 836.1
-RS 831.101
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5191).
-RS 831.101
-RS 831.101
-
-834.11
-
-Règlement
-
+L’art. 79bis RAVS24 s’applique aux créances en restitution irrécouvrables.
 Art. 41
 
 Couverture des frais d’administration
@@ -1018,11 +1019,29 @@ est le même que celui prévu par l’assurance-vieillesse et survivants.
 
 le fonds de compensation du régime des allocations pour perte de gain pour couvrir
 les frais d’administration des caisses de compensation.
+
+21
+22
+23
+24
+
+14
+
+RS 831.101
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5191).
+RS 831.101
+RS 831.101
+
+834.11
+
+Règlement
+
 Art. 42
 
 Dispositions applicables
 
-Le chap. IV et les art. 34 à 43, 200 à 203, 205 à 211, 212bis et 213 RAVS23
+Le chap. IV et les art. 34 à 43, 200 à 203, 205 à 211, 212bis et 213 RAVS25
 s’appliquent par analogie, sous réserve des dispositions contraires de la LAPG et du
 présent règlement.
 
@@ -1039,46 +1058,31 @@ Exécution
 ment.
 2 Il peut édicter des dispositions d’exécution à l’intention des organes d’exécution et,
 
-en accord avec le Département fédéral de la défense, de la protection de la population et des sports et le Département fédéral de l’économie, des directives à l’intention des comptables de l’armée et de la protection civile, des organisateurs de formation des cadres de Jeunesse et Sport (J+S) et des organes chargés de l’exécution
-du service civil.
+en accord avec le Département fédéral de la défense, de la protection de la population et des sports et le Département fédéral de l’économie, de la formation et de la
+recherche26, des directives à l’intention des comptables de l’armée et de la protection
+civile, des organisateurs de formation des cadres de Jeunesse et Sport (J+S) et des
+organes chargés de l’exécution du service civil.
 Art. 44
 
 Abrogation du droit en vigueur
 
 Sont abrogés:
-
-23
-24
-
-25
-
 a.
 
 le règlement du 24 décembre 1959 sur les allocations pour perte de gain
-(RAPG)24;
+(RAPG)27;
 
 b.
 
 l’ordonnance du 31 juillet 1972 concernant les allocations pour perte de gain
 en faveur des personnes participant aux cours de chefs de «Jeunesse et
-Sport»25.
+Sport»28.
 
-RS 831.101
-[RO 1959 2209, 1964 329, 1969 323 , 1973 2056 2153, 1976 63, 1981 1020
-art. 5, 1983 919 art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 appendice 3 ch. 9,
-1999 1854, 2002 723 appendice 2 ch. 8 3350, 3942, 2003 5215 ch. II, 2004 4377]
-[RO 1972 1774]
-
-15
-
-834.11
 Art. 45
-
-Allocations pour perte de gain
 
 Modification du droit en vigueur
 
-…26
+…29
 Art. 46
 
 Dispositions transitoires
@@ -1087,14 +1091,32 @@ L’allocation de base quotidienne des personnes qui font le service civil et qu
 le 31 décembre 2003, ont effectué au minimum 103 jours de service au sens de
 l’art. 1a, al. 1 à 3, LAPG, est calculée conformément à l’art. 10 LAPG pour les jours
 de service restants.
+
+25
+26
+27
+
+28
+29
+
+RS 831.101
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[RO 1959 2209, 1964 329, 1969 323 , 1973 2056 2153, 1976 63, 1981 1020
+art. 5, 1983 919 art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 appendice 3 ch. 9,
+1999 1854, 2002 723 appendice 2 ch. 8 3350, 3942, 2003 5215 ch. II, 2004 4377]
+[RO 1972 1774]
+Les mod. peuvent être consultées au RO 2005 1251.
+
+15
+
+834.11
 Art. 47
+
+Allocations pour perte de gain
 
 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er juillet 2005.
 
-26
-
 16
-
-Les mod. peuvent être consultées au RO 2005 1251.
