@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "314.11"
 title: "Vollzugsverordnung zum Gesetz über die kantonale Mittelschule"
 lang: "de"
-version: "2012-11-15"
-source: "https://www.lexfind.ch/tolv/66171/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/66173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12838"
 format: "pdf"
 ---
 
 314.11 Vollzugsverordnung zum Gesetz über die kantonale Mittelschule (Mittelschulverordnung,
-MSV 16 )
+MSV) 16
 vom 12. Juni 2007 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 21 Abs. 2 und Art. 22 Abs. 2 des
@@ -216,7 +216,8 @@ Nicht vorhersehbare Absenzen
 1 Als nicht vorhersehbare Absenzen gelten insbesondere Absenzen wegen Krankheit oder Unfall.
 2 Nicht vorhersehbare Absenzen sind dem Sekretariat umgehend zu melden.
 3 Nach einer nicht vorhersehbaren Absenz ist der Klassenlehrperson binnen zehn Tagen eine begründete
-Entschuldigung vorzulegen. Bei unmündigen Schülerinnen und Schülern muss diese von den Eltern unterzeichnet sein.
+Entschuldigung vorzulegen. Bei minderjährigen Schülerinnen und Schülern muss diese von den Eltern unterzeichnet
+sein. 19
 
 § 20
 
@@ -252,14 +253,15 @@ betroffenen Lehrpersonen.
 Dispensation vom Besuch einzelner Fächer
 
 1 Die Schulleitung kann in besonderen Fällen Schülerinnen und Schüler vom Besuch eines oder mehrerer Fächer
-beziehungsweise einzelner Lektionen dispensieren. Ein entsprechendes Gesuch erfolgt bei unmündigen Schülerinnen
-und Schülern durch die Eltern.
+beziehungsweise einzelner Lektionen dispensieren. Ein entsprechendes Gesuch erfolgt bei minderjährigen Schülerinnen
+und Schülern durch die Eltern. 19
 2 Werden gesundheitliche Gründe geltend gemacht, ist ein ärztliches Zeugnis vorzulegen.
 3 Bei Sportdispensen hat die Schülerin oder der Schüler grundsätzlich in der Sportstunde anwesend zu sein; die
 Sportlehrperson entscheidet über die Teilnahme.
-4 Schülerinnen und Schüler, die Französisch, Englisch, Italienisch oder Spanisch als Muttersprache haben, können bis
 
+4 Schülerinnen und Schüler, die Französisch, Englisch, Italienisch oder Spanisch als Muttersprache haben, können bis
 zur 4. Klasse im entsprechenden Fach dispensiert werden. Alle Prüfungen müssen absolviert werden.
+
 § 22
 
 Nacharbeit
@@ -1077,10 +1079,9 @@ Strafantrag
 
 Der Mittelschulrat ist zuständig, bei Verstössen gemäss Art. 29 des Mittelschulgesetzes 2 beim Verhöramt einen
 Strafantrag einzureichen.
-§ 89
+Übergangsbestimmung zur Änderung vom 8. Mai 2012 17
 
-Übergangsbestimmung zur Änderung
-vom 8. Mai 2012 17
+§ 89
 
 1 Schülerinnen und Schüler werden nach denjenigen Promotions- und Repetitionsregeln beurteilt, die bei ihrem
 Schuleintritt galten.
@@ -1183,3 +1184,7 @@ Fassung gemäss Regierungsratsbeschluss vom 8. Mai 2012, A 2012, 850; in Kraft s
 18
 
 Fassung gemäss Regierungsratsbeschluss vom 6. November 2012, A 2012, 1717; in Kraft seit 15. November 2012
+
+19
+
+Fassung gemäss Regierungsratsbeschluss vom 4. Dezember 2012, A 2012, 1851; in Kraft seit 1. Januar 2013
