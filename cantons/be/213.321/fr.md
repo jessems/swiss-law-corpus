@@ -1,134 +1,100 @@
 ---
 jurisdiction: "BE"
 number: "213.321"
-title: "Verordnung über die Vormundschaftspflege in der Burgergemeinde Bern und ihren burgerlichen Korporationen"
+title: "Verordnung über die Organisation der Oberwaisenkammer"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/121555/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/253435/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21969"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-213.321
-16 mars 2005
+Ordonnance sur l'organisation de la Chambre des orphelins \* (OOCO)
 
-Ordonnance
-sur la tutelle dans la commune bourgeoise de Berne et dans ses
-corporations bourgeoises
+du 16.03.2005 (état au 01.01.2013)
+
 Le Conseil-exécutif du canton de Berne,
-vu les articles 28 et 30, alinéa 2 de la loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS)
-[RSB 211.1] ,
-sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
+
+vu l’article 52, alinéa 2 de la loi du 11 juin 2001 sur l’aide sociale (LASoc)[^1],
+
+sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques, \*
+
 arrête:
 
-Art. 1
-Autorités tutélaires bourgeoises
-1 La commune bourgeoise de Berne et ses corporations bourgeoises désignent dans leurs règlements
+###### Art. 1 \*…
 
-d’organisation les autorités tutélaires qui sont compétentes pour leurs bourgeois et leurs bourgeoises
-domiciliés dans le canton de Berne
-2 Celles-ci ont les mêmes droits et les mêmes devoirs que les autorités tutélaires ordinaires.
+###### Art. 2 \* Chambre des orphelins 1. Tâches
 
-Art. 2
-Chambre des orphelins
-1. Tâches
-1 La Chambre des orphelins est l’autorité de surveillance en matière de tutelle de première instance, qui
+<sup>1</sup> La Chambre des orphelins statue en lieu et place du préfet ou de la préfète sur les recours formés contre des décisions émanant des autorités sociales de la commune bourgeoise de Berne ou de ses abbayes et sociétés.
 
-intervient à la place du préfet ou de la préfète pour la commune bourgeoise de Berne et ses corporations
-bourgeoises.
-2 Elle assume toutes les tâches, sous réserve de celles qui sont décrites à l’article 6, qui sont attribuées à
+###### Art. 3 2. Nomination et organisation
 
-l’autorité de surveillance de première instance par les législations fédérale et cantonale.
-Art. 3
-2. Nomination et organisation
-1 Le Conseil-exécutif nomme sur la base d’une proposition non contraignante du Petit Conseil de
+<sup>1</sup> Le Conseil-exécutif nomme sur la base d’une proposition non contraignante du Petit Conseil de bourgeoisie, parmi les électeurs et les électrices de la commune bourgeoise de Berne, le président ou la présidente, deux membres ainsi que deux membres suppléants pour une durée de quatre ans. \*
 
-bourgeoisie, parmi les électeurs et les électrices de la commune bourgeoise de Berne, le président ou la
-présidente, quatre membres ainsi que deux membres suppléants pour une durée de quatre ans.
-2 Le Conseil-exécutif nomme sur la base d’une proposition non contraignante de la Chambre des
+<sup>2</sup> Le Conseil-exécutif nomme sur la base d’une proposition non contraignante de la Chambre des orphelins, parmi les électeurs et les électrices de la commune bourgeoise de Berne, le ou la secrétaire pour une durée de quatre ans.
 
-orphelins, parmi les électeurs et les électrices de la commune bourgeoise de Berne, le ou la secrétaire
-pour une durée de quatre ans.
-3 La Chambre des orphelins nomme parmi ses membres le vice-président ou la vice-présidente.
+<sup>3</sup> La Chambre des orphelins nomme parmi ses membres le vice-président ou la vice-présidente.
 
-Art. 4
-3. Décision
-1 La Chambre des orphelins peut délibérer et statuer valablement lorsque trois de ses membres au moins
+###### Art. 4 3. Décision
 
-sont présents.
-2 Le président ou la présidente décide de la participation de membres suppléants.
-3 Le président ou la présidente décide des mesures provisionnelles et de l’effet suspensif de recours.
+<sup>1</sup> La Chambre des orphelins peut délibérer et statuer valablement lorsque trois de ses membres au moins sont présents.
 
-Art. 5
-4. Indemnisations
-La commune bourgeoise de Berne fixe l’indemnisation des membres et du ou de la secrétaire.
-Art. 6
+<sup>2</sup> Le président ou la présidente décide de la participation de membres suppléants.
 
-Préfet ou préfète
-Le préfet ou la préfète conserve, en matière de tutelle exercée par les autorités bourgeoises, les
-attributions suivantes conférées à l'autorité de surveillance de première instance:
-a
+<sup>3</sup> Le président ou la présidente décide des mesures provisionnelles et de l’effet suspensif de recours.
 
-il ou elle reçoit et examine la demande d'interdiction et procède à l'audition de la personne à
-interdire (art. 31 et 32 LiCCS [RSB 211.1]);
+###### Art. 5 4. Indemnisations
 
-b
+<sup>1</sup> La commune bourgeoise de Berne fixe l’indemnisation des membres et du ou de la secrétaire.
 
-il ou elle prononce l'interdiction en cas de consentement de la personne à interdire et dans le cas
-où l'intéressé demande lui-même son interdiction (art. 32 et 33 LiCCS);
+###### Art. 6 \*…
 
-c
+###### Art. 7 Conseil-exécutif et Cour suprême \*
 
-il ou elle transmet l'affaire au tribunal régional [Teneur du 27. 10. 2010] en cas d'opposition à la
-demande d'interdiction (art. 34 LiCCS);
+<sup>1</sup> La Chambre des orphelins est soumise à la surveillance du Conseil-exécutif.
 
-d
+<sup>2</sup> La Cour suprême statue lorsque des conflits de compétence surviennent entre la préfecture et la Chambre des orphelins. \*
 
-il ou elle pourvoit à l'exécution du jugement d'interdiction et à sa publication et donne son accord
-à la renonciation à la publication (art. 38 LiCCS et art. 375 du Code civil suisse [CCS] [RS 210]);
+###### Art. 8 Abrogation d’un acte législatif
 
-e
+<sup>1</sup> L’ordonnance du 10 novembre 1911 réglant le service bourgeois de la tutelle dans la ville de Berne (RSB 213.311) est abrogée.
 
-il ou elle prononce la privation partielle de la capacité civile (art. 40 LiCCS et art. 395 CCS);
+###### Art. 9 Entrée en vigueur
 
-f
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> juin 2005.
 
-il ou elle prononce la mainlevée de l'interdiction (art. 40 LiCCS et art. 433 CCS);
+Berne, le 16 mars 2005 Au nom du Conseil-exécutif, la présidente: Egger-Jenzer le chancelier: Nuspliger
 
-g
-
-il ou elle prononce la mainlevée de la curatelle du conseil légal (art. 40 LiCCS et art. 439, al. 3
-CCS);
-
-h
-
-il ou elle ordonne l'arrestation du tuteur négligent et le séquestre de ses biens (art. 47 LiCCS).
-
-Art. 7
-Conseil-exécutif et Cour suprême [Teneur du 29. 10. 2008]
-1 La Chambre des orphelins est soumise à la surveillance du Conseil-exécutif.
-2 La Cour suprême statue lorsque des conflits de compétence surviennent entre la préfecture et la
-
-Chambre des orphelins. [Teneur du 29. 10. 2008]
-Art. 8
-Abrogation d’un acte législatif
-L’ordonnance du 10 novembre 1911 réglant le service bourgeois de la tutelle dans la ville de Berne (RSB
-213.311) est abrogée.
-Art. 9
-Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er juin 2005.
-Berne, le 16 mars 2005
-Au nom du Conseil-exécutif,
-la présidente: Egger-Jenzer
-le chancelier: Nuspliger
 Approuvée par le Département fédéral de justice et police le 26 avril 2005.
-Appendice
-16.3.2005 O
-ROB 05–24; en vigueur dès le 1. 6. 2005
-Modifications
-29.10.2008 O
-ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
-administratives; en vigueur dès le 1. 1. 2009
-27.10.2010 O
-ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des
-tribunaux; en vigueur dès le 1. 1. 2011
+
+Tableau des modifications par date de décision
+
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 16.03.2005 | 01.06.2005 | Texte législatif | première version | 05-24 |
+| 29.10.2008 | 01.01.2009 | Art. 7 | titre modifié | 08-122 |
+| 29.10.2008 | 01.01.2009 | Art. 7 al. 2 | modifié | 08-122 |
+| 27.10.2010 | 01.01.2011 | Art. 6 | modifié | 10-108 |
+| 24.10.2012 | 01.01.2013 | Titre de l'acte législatif | modifié | 12-97 |
+| 24.10.2012 | 01.01.2013 | Préambule | modifié | 12-97 |
+| 24.10.2012 | 01.01.2013 | Art. 1 | abrogé | 12-97 |
+| 24.10.2012 | 01.01.2013 | Art. 2 | modifié | 12-97 |
+| 24.10.2012 | 01.01.2013 | Art. 3 al. 1 | modifié | 12-97 |
+| 24.10.2012 | 01.01.2013 | Art. 6 | abrogé | 12-97 |
+
+Tableau des modifications par disposition
+
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 16.03.2005 | 01.06.2005 | première version | 05-24 |
+| Titre de l'acte législatif | 24.10.2012 | 01.01.2013 | modifié | 12-97 |
+| Préambule | 24.10.2012 | 01.01.2013 | modifié | 12-97 |
+| Art. 1 | 24.10.2012 | 01.01.2013 | abrogé | 12-97 |
+| Art. 2 | 24.10.2012 | 01.01.2013 | modifié | 12-97 |
+| Art. 3 al. 1 | 24.10.2012 | 01.01.2013 | modifié | 12-97 |
+| Art. 6 | 27.10.2010 | 01.01.2011 | modifié | 10-108 |
+| Art. 6 | 24.10.2012 | 01.01.2013 | abrogé | 12-97 |
+| Art. 7 | 29.10.2008 | 01.01.2009 | titre modifié | 08-122 |
+| Art. 7 al. 2 | 29.10.2008 | 01.01.2009 | modifié | 08-122 |
+
+[^1]: RSB 860.1
