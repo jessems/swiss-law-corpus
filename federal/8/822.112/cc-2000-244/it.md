@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Ordinanza 2 del 10 maggio 2000 concernente la legge sul lavoro (OLL 2) (Disposizioni speciali per determinate categorie di aziende e di lavoratori)"
 short: "OLL 2"
 lang: "it"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20121201-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ concernente la legge sul lavoro
 (OLL 2)
 (Disposizioni speciali per determinate categorie di aziende
 e di lavoratori)
-del 10 maggio 2000 (Stato 1° dicembre 2012)
+del 10 maggio 2000 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 27 della legge del 13 marzo 19641 sul lavoro (legge),
@@ -492,9 +492,10 @@ Aziende nelle stazioni e negli aeroporti
 della legge e alle persone in esse occupate per il servizio alla clientela si applicano
 l’articolo 4 capoverso 2 per tutta la domenica, nonché gli articoli 8 capoverso 1, 12
 capoverso 2 e 14 capoverso 1.
-2 Il Dipartimento federale dell’economia (DFE) stabilisce le stazioni e gli aeroporti
-secondo il capoverso 1. A tal riguardo si applica quanto segue:
+2 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)20
 
+stabilisce le stazioni e gli aeroporti secondo il capoverso 1. A tal riguardo si applica
+quanto segue:
 a.
 
 le stazioni devono realizzare con il traffico viaggiatori una cifra d’affari
@@ -504,7 +505,7 @@ b.
 
 gli aeroporti devono avere un traffico di linea.
 
-3 Prima di stabilire le stazioni e gli aeroporti, il DFE consulta:
+3 Prima di stabilire le stazioni e gli aeroporti, il DEFR consulta:
 
 a.
 
@@ -528,7 +529,6 @@ Panetterie, pasticcerie e confetterie
 
 produzione di articoli di panetteria, pasticceria e confetteria si applicano l’articolo 4
 per tutta la notte durante due giorni alla settimana, per gli altri giorni a partire dalle
-01.00 e per tutta la domenica, nonché gli articoli 10 capoversi 4 e 5, 11, 12 capoverso 2 e 13.20
 18
 19
 20
@@ -538,20 +538,24 @@ per tutta la notte durante due giorni alla settimana, per gli altri giorni a par
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
 (RU 2004 3045).
 Introdotto dal n. I dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 963).
-Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
-(RU 2004 3045).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 Ordinanza 2 concernente la legge sul lavoro
 
 822.112
 
-2 Ai negozi delle panetterie, pasticcerie e confetterie e al personale di vendita in essi
+01.00 e per tutta la domenica, nonché gli articoli 10 capoversi 4 e 5, 11, 12 capoverso 2 e 13.21
+2 Ai negozi delle panetterie, pasticcerie e confetterie e al personale di vendita
 
+in essi
 occupato si applicano l’articolo 4 capoverso 2 per tutta la domenica, nonché gli articoli 12 capoverso 2 e 13.
+
 3 Sono considerate panetterie, pasticcerie e confetterie le aziende che producono
 
 articoli di panetteria, pasticceria e confetteria nonché i relativi negozi, purché vendano prevalentemente gli articoli di propria produzione.
-Art. 27a21
+Art. 27a22
 
 Aziende di trasformazione della carne
 
@@ -591,14 +595,13 @@ e agenzie fotografiche
 
 fotografiche e ai lavoratori in esse occupati si applicano l’articolo 4 per tutta la notte
 e tutta la domenica, nonché gli articoli 8 capoverso 1, 11, 12 capoverso 1 e 13,
-sempreché il lavoro notturno e domenicale siano necessari per garantire l’attualità.22
-2 Ai lavoratori occupati nell’ambito della redazione sportiva, è applicabile l’artico-
-
-lo 12 capoverso 2 invece dell’articolo 12 capoverso 1.
-
+sempreché il lavoro notturno e domenicale siano necessari per garantire l’attualità.23
 21
 22
+23
 
+Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
 Introdotto dal n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004 (RU 2004 3045).
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
 (RU 2004 3045).
@@ -609,6 +612,9 @@ Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 200
 
 Tutela dei lavoratori
 
+2 Ai lavoratori occupati nell’ambito della redazione sportiva, è applicabile l’artico-
+
+lo 12 capoverso 2 invece dell’articolo 12 capoverso 1.
 3 Sono considerate redazioni di giornali e riviste nonché agenzie d’informazioni e
 
 agenzie fotografiche le aziende che ricevono, trattano, trasmettono o diffondono
@@ -620,10 +626,10 @@ Aziende di radiodiffusione e di televisione
 1 Alle aziende di radiodiffusione e di televisione e alle persone in esse occupate per
 
 preparare, produrre, registrare e diffondere le trasmissioni si applicano l’articolo 4
-per tutta la notte e tutta la domenica, nonché gli articoli 5, 6, 7 capoverso 1, 8 capoverso 1, 9, 10 capoverso 3, 11, 12 capoverso 1 e 13.23
+per tutta la notte e tutta la domenica, nonché gli articoli 5, 6, 7 capoverso 1, 8 capoverso 1, 9, 10 capoverso 3, 11, 12 capoverso 1 e 13.24
 2 Gli articoli 6, 7 capoverso 1 e 8 capoverso 1 sono applicabili soltanto ai lavoratori
 
-occupati in produzioni di lunga durata senza interruzione.24
+occupati in produzioni di lunga durata senza interruzione.25
 3 Ai lavoratori impiegati per la preparazione, la produzione, la registrazione e la
 
 diffusione di manifestazioni sportive è applicabile l’articolo 12 capoverso 2 invece
@@ -660,8 +666,8 @@ servizi esclusivamente telefonici, forniscono servizi commerciali come il telema
 
 informazioni, ricevono e trasmettono chiamate e ordini mediante una centrale.
 
-23
 24
+25
 
 10
 
@@ -684,7 +690,7 @@ nelle loro società fondate in comune si applica l’articolo 4 per tutta la not
 giorni festivi legali che cadono in un giorno lavorativo, sempreché il lavoro notturno
 e festivo siano necessari per garantire senza interruzione il funzionamento dei sistemi del traffico dei pagamenti, del commercio di valori mobiliari e degli svolgimenti
 delle transazioni internazionali.
-Art. 3525
+Art. 3526
 
 Teatri permanenti
 
@@ -724,7 +730,7 @@ Alle sale da cinema che proiettano pellicole cinematografiche a titolo professio
 ai lavoratori in esse occupati si applicano l’articolo 4, per la notte fino alle 02.00 e
 per tutta la domenica, nonché l’articolo 12 capoverso 2.
 
-25
+26
 
 Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6549).
@@ -740,7 +746,7 @@ Circhi
 
 1 Ai circhi e ai lavoratori in essi occupati si applicano l’articolo 4 per tutta la notte e
 
-tutta la domenica, nonché gli articoli 8 capoverso 1, 9, 10 capoverso 3, 12 capoverso 2, 13 e 14 capoverso 1.26
+tutta la domenica, nonché gli articoli 8 capoverso 1, 9, 10 capoverso 3, 12 capoverso 2, 13 e 14 capoverso 1.27
 2 Gli articoli 4 capoverso 1 e 10 capoverso 3 sono applicabili soltanto qualora il
 
 lavoro notturno sia necessario per montare e smontare le tende, per curare gli animali e per effettuare gli spostamenti.
@@ -765,7 +771,7 @@ Impianti sportivi e per il tempo libero
 1 Ai lavoratori occupati nella manutenzione di impianti sportivi e per il tempo libero
 
 e nel servizio, nell’assistenza e nell’istruzione della clientela si applicano l’articolo 4
-per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 10 capoverso 3, 12 capoverso 2 e 14 capoverso 1.27
+per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 10 capoverso 3, 12 capoverso 2 e 14 capoverso 1.28
 2 Gli articoli 4 capoverso 1 e 10 capoverso 3 sono applicabili soltanto qualora il
 
 lavoro notturno sia necessario per la manutenzione degli impianti.
@@ -775,16 +781,16 @@ Impianti di risalita
 
 1 Agli impianti di risalita e ai lavoratori in essi occupati per l’esercizio e la manuten-
 
-zione si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 12 capoverso 2, 13 e 14 capoverso 1.28
+zione si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 12 capoverso 2, 13 e 14 capoverso 1.29
 2 L’articolo 4 capoverso 1 è applicabile soltanto qualora il lavoro notturno sia neces-
 
 sario per la manutenzione degli impianti.
 3 Sono considerate impianti di risalita le aziende che non sono titolari di una conces-
 
 sione federale e che gestiscono impianti per il trasporto di persone.
-26
 27
 28
+29
 
 12
 
@@ -797,7 +803,7 @@ Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 200
 
 Ordinanza 2 concernente la legge sul lavoro
 
-Art. 4229
+Art. 4230
 
 822.112
 
@@ -818,7 +824,7 @@ la notte e tutta la domenica, nonché gli articoli 12 capoverso 1 e 13.
 
 taggio, per il servizio agli stand e alle casse nonché per la manutenzione si applicano
 l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 7 capoverso 1,
-12 capoverso 1 e 13.30
+12 capoverso 1 e 13.31
 3 L’articolo 4 capoverso 1 è applicabile soltanto qualora il lavoro notturno sia neces-
 
 sario per il montaggio e lo smontaggio delle installazioni e degli stand nonché per la
@@ -840,15 +846,15 @@ e la manutenzione tecnica si applicano l’articolo 4 capoverso 2 per tutta la d
 2 Sono considerati musei e aziende d’esposizione le aziende che organizzano esposi-
 
 zioni culturali.
-Art. 4531
+Art. 4532
 
 Personale di sorveglianza e di guardia
 
 Ai lavoratori incaricati di compiti di sorveglianza e di guardia si applicano l’articolo 4 per tutta la notte, tutta la domenica e per il lavoro continuo, nonché gli articoli 6, 8 capoverso 1, 9, 10 capoversi 4 e 5, 12 capoverso 2 e 13.
 
-29
 30
 31
+32
 
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
 (RU 2004 3045).
@@ -882,7 +888,7 @@ bazioni nei servizi di volo.
 3 Per personale a terra della navigazione aerea si intendono i lavoratori che forni-
 
 scono prestazioni volte a garantire il buon funzionamento dei servizi di volo.
-Art. 4832
+Art. 4833
 
 Aziende di costruzione e di manutenzione di impianti ferroviari
 
@@ -905,7 +911,7 @@ rifiuti domestici
 Alle aziende di depurazione delle acque di scarico e di smaltimento dei rifiuti domestici e ai lavoratori in esse occupati per l’esercizio e la manutenzione degli impianti
 si applica l’articolo 4 per tutta la notte, tutta la domenica e per il lavoro continuo.
 
-32
+33
 
 14
 
@@ -944,9 +950,9 @@ Aziende per la trasformazione di prodotti agricoli
 1 Alle aziende per la trasformazione di prodotti agricoli e ai lavoratori in esse occu-
 
 pati si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 5, 8 capoverso 1, 9, 10 capoverso 1, 11, 12 capoverso 1, 13 e 14 capoverso 2,
-purché una trasformazione immediata sia necessaria per evitare un notevole deterioramento della qualità dei prodotti.33
+purché una trasformazione immediata sia necessaria per evitare un notevole deterioramento della qualità dei prodotti.34
 2 Gli articoli 5, 8 capoverso 1, 9, 10 capoverso 1 e 11 sono applicabili soltanto
-durante i periodi della raccolta per evitare un deperimento dei prodotti.34
+durante i periodi della raccolta per evitare un deperimento dei prodotti.35
 3 Sono considerate aziende per la trasformazione di prodotti agricoli le aziende che
 
 preparano, immagazzinano, trasformano, tengono in conto deposito o distribuiscono
@@ -957,18 +963,18 @@ Art. 53
 
 Diritto previgente: abrogazione
 
-L’ordinanza 2 del 14 gennaio 196635 per l’esecuzione della legge sul lavoro nell’industria, nell’artigianato e nel commercio (Disposizioni speciali per determinate
+L’ordinanza 2 del 14 gennaio 196636 per l’esecuzione della legge sul lavoro nell’industria, nell’artigianato e nel commercio (Disposizioni speciali per determinate
 categorie di aziende o di lavoratori) è abrogata.
-Art. 5436
+Art. 5437
 Art. 55
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2000.
-33
 34
 35
 36
+37
 
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
 (RU 2004 3045).
