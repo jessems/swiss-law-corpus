@@ -4,8 +4,8 @@ sr: "531.215.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/208"
 title: "Verordnung vom 25. April 2001 über die Pflichtlagerhaltung von Getreide, Spezialgetreide sowie von Energie- und Proteinträgern zu Futterzwecken (Getreidepflichtlagerverordnung)"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Proteinträgern zu Futterzwecken
 531.215.17
 
 (Getreidepflichtlagerverordnung)
-vom 25. April 2001 (Stand am 1. Januar 2012)
+vom 25. April 2001 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 52, 53, 55 und 57 des Landesversorgungsgesetzes
@@ -55,7 +55,7 @@ AS 2001 1451
 1
 SR 531
 2
-Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (AS 2003 2167).
+Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung, in Kraft seit 1. Aug. 2003 (AS 2003 2167).
 3
 Fassung gemäss Anhang 4 Ziff. 12 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (AS 2007 1469).
@@ -106,27 +106,29 @@ nicht jedoch die Zollausschlussgebiete.
 
 zonen produziert wurde, ist den inländischen Waren gleichgestellt, sofern es im
 Inland in Verkehr gebracht wird.5
-
-4
-5
-
-2
-
-Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (AS 2003 2167).
-Fassung gemäss Anhang 4 Ziff. 12 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (AS 2007 1469).
-
-Getreidepflichtlagerverordnung
-
 Art. 66
-
-531.215.17
 
 Meldepflichten
 
 1 Der Müller, der Waren nach Artikel 5 Absatz 1 zum ersten Mal in Verkehr bringt,
 
 muss der réservesuisse unverzüglich und unaufgefordert davon Kenntnis geben.
+
+4
+5
+6
+
+2
+
+Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung in Kraft seit 1. Aug. 2003 (AS 2003 2167).
+Fassung gemäss Anhang 4 Ziff. 12 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung in Kraft seit 1. Aug. 2003 (AS 2003 2167).
+
+Getreidepflichtlagerverordnung
+
+531.215.17
+
 2 Müller, die zur Pflichtlagerhaltung verpflichtet sind, haben der réservesuisse nach
 
 den Weisungen des BWL periodisch über Art und Menge der in Verkehr gebrachten
@@ -166,11 +168,8 @@ Art. 9
 
 Ausmass und Qualität der Pflichtlager
 
-Das Eidgenössische Volkswirtschaftsdepartement (EVD) bestimmt nach Anhören
-der beteiligten Wirtschaftskreise:
-
-6
-
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)7
+bestimmt nach Anhören der beteiligten Wirtschaftskreise:
 a.
 
 diejenigen Waren im Anhang 1, die an Pflichtlager gelegt werden müssen;
@@ -179,19 +178,22 @@ b.
 
 das Ausmass und die Qualität der Pflichtlager sowie die Bemessungsgrundlagen, nach denen der Umfang der Pflichtlager der einzelnen Halter festgelegt wird.
 
-Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (AS 2003 2167).
-
-3
-
-531.215.17
 Art. 10
-
-Wirtschaftliche Verteidigung
 
 Periodische Meldungen
 
 Der Pflichtlagerhalter muss periodisch nach den Weisungen des BWL seine gesamten Lagerbestände (Pflichtlager und freiwillig angelegte Vorräte) an den im Anhang 1 aufgeführten Waren melden.
+7
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+
+3
+
+531.215.17
 Art. 11
+
+Wirtschaftliche Verteidigung
 
 Kontrollen
 
@@ -201,7 +203,7 @@ unterlagen von Firmen und Betrieben nehmen und deren Geschäftsräumlichkeiten,
 Plätze, Lagerräume, Silos und Transportmittel überprüfen und kontrollieren.
 2 Es kann die Überprüfung der Voraussetzungen der Lagerpflicht sowie die damit
 
-verbundenen Befugnisse der réservesuisse oder Dritten übertragen.7
+verbundenen Befugnisse der réservesuisse oder Dritten übertragen.8
 
 5. Abschnitt: Schlussbestimmungen
 Art. 12
@@ -209,16 +211,16 @@ Art. 12
 Vollzug
 
 1 Das BWL und die Eidgenössische Zollverwaltung vollziehen diese Verordnung.
-2 Das EVD kann nach Anhören der beteiligten Wirtschaftskreise die Anhänge 1 und
+2 Das WBF kann nach Anhören der beteiligten Wirtschaftskreise die Anhänge 1 und
 
 2 ändern.
 Art. 13
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 6. Juli 19838 über die Pflichtlagerhaltung von Futtermitteln,
+Die Verordnung vom 6. Juli 19839 über die Pflichtlagerhaltung von Futtermitteln,
 Mahlhafer, Mahlgerste und Essmais wird aufgehoben.
-Art. 149
+Art. 1410
 
 Übergangsbestimmungen
 
@@ -230,25 +232,25 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2001 in Kraft.
 
-7
 8
 9
+10
 
 4
 
-Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (AS 2003 2167).
+Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung, in Kraft seit 1. Aug. 2003 (AS 2003 2167).
 [AS 1983 994, 1987 2333, 1995 1805, 1996 3284, 1997 2496, 1999 314 Art. 2 1707]
-Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (AS 2003 2167).
+Fassung gemäss Anhang Ziff. 7 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung, in Kraft seit 1. Aug. 2003 (AS 2003 2167).
 
 Getreidepflichtlagerverordnung
 
 531.215.17
-Anhang 110
+Anhang 111
 (Art. 1)
 
 Warenliste
 1. Getreide
-Zolltarif-Nr.11
+Zolltarif-Nr.12
 
 Warenbezeichnung
 
@@ -256,9 +258,9 @@ Warenbezeichnung
 
 Weizen und Mengkorn:
 – Hartweizen, zur menschlichen Ernährung, innerhalb des Zollkontingents
-(K-Nr.26)12 eingeführt
+(K-Nr.26)13 eingeführt
 – andere, zur menschlichen Ernährung, innerhalb des Zollkontingents
-(K-Nr.27)13 eingeführt
+(K-Nr.27)14 eingeführt
 Roggen, zur menschlichen Ernährung, innerhalb des Zollkontingents
 (K-Nr.27)12 eingeführt
 Körnersorghum, zur menschlichen Ernährung, innerhalb des Zollkontingents
@@ -290,21 +292,21 @@ Zollkontingents (K-Nr.27) eingeführt
 
 2. …
 
-10
-
 11
+
 12
 13
+14
 
-Bereinigt gemäss Anhang Ziff. 4 der V vom 3. Juli 2001 (AS 2001 2091), Ziff. I
-der V des EVD vom 21. Jan. 2004 (AS 2004 639), vom 5. Juli 2004 (AS 2004 3865),
-Anhang Ziff. 3 der V vom 22. Dez. 2004 (Abk. vom 26. Okt. 2004 zwischen der Schweiz
-und der EG über landwirtschaftliche Verarbeitungserzeugnisse) (AS 2005 503),
-Anhang Ziff. 7 der V vom 1. März 2006 (Wegfall der Denaturierung von Brotgetreide)
-(AS 2006 867), Anhang 4 Ziff. II 2 der V vom 28. Juni 2006 (AS 2006 2995), Anhang 3
-Ziff. 4 der V vom 22. Juni 2011 über die Änderung des Zolltarifs (AS 2011 3331) und
-Ziff. I Abs. 2 der V vom 26. Okt. 2011 (Getreide zu Futterzwecken), in Kraft seit
-1. Jan. 2012 (AS 2011 5249).
+Bereinigt gemäss Anhang Ziff. 4 der V vom 3. Juli 2001 (AS 2001 2091), Ziff. I der V
+des WBF vom 21. Jan. 2004 (AS 2004 639), vom 5. Juli 2004 (AS 2004 3865), Anhang
+Ziff. 3 der V vom 22. Dez. 2004 (Abk. vom 26. Okt. 2004 zwischen der Schweiz und der
+EG über landwirtschaftliche Verarbeitungserzeugnisse) (AS 2005 503), Anhang Ziff. 7
+der V vom 1. März 2006 (Wegfall der Denaturierung von Brotgetreide) (AS 2006 867),
+Anhang 4 Ziff. II 2 der V vom 28. Juni 2006 (AS 2006 2995), Anhang 3 Ziff. 4 der V
+vom 22. Juni 2011 über die Änderung des Zolltarifs (AS 2011 3331) und Ziff. I Abs. 2
+der V vom 26. Okt. 2011 (Getreide zu Futterzwecken), in Kraft seit 1. Jan. 2012 (AS
+2011 5249).
 SR 632.10 Anhang
 K-Nr. 26 Kontingent für Hartweizen max. 110 000 t/Jahr.
 K-Nr. 27 Kontingent für Weichweizen max. 70’000 t/Jahr.
@@ -373,6 +375,7 @@ Pferdebohnen oder Ackerbohnen (Vicia faba var. equina, Vicia faba var.
 minor):
 – – ganz, unbearbeitet, zu Futterzwecken
 – – andere, zu Futterzwecken
+– Straucherbsen (Cajanus cajan):
 
 9110
 
@@ -451,7 +454,6 @@ Zolltarif-Nr.
 
 Warenbezeichnung
 
-– Straucherbsen (Cajanus cajan):
 – – ganz, unbearbeitet, zu Futterzwecken
 – – andere, zu Futterzwecken
 – andere:
@@ -505,6 +507,7 @@ Weizen und Mengkorn:
 – Hartweizen, zu Futterzwecken
 – – anderes Getreide des Kapitels 10 enthaltend
 – – anderer
+– Weichweizen (einschliesslich Dinkel) und Mengkorn, zu Futterwecken
 
 7
 
@@ -559,7 +562,6 @@ Wirtschaftliche Verteidigung
 
 Warenbezeichnung
 
-– Weichweizen (einschliesslich Dinkel) und Mengkorn, zu Futterwecken
 – – anderes Getreide des Kapitels 10 enthaltend
 – – andere
 Roggen:
@@ -612,6 +614,7 @@ Buchweizen, Hirse und Kanariensaat; anderes Getreide:
 – Quinoa (Chenopodium quinoa), zu Futterzwecken
 – – anderes Getreide des Kapitels 10 enthaltend
 – – andere
+– Triticale, zu Futterzwecken
 
 Getreidepflichtlagerverordnung
 
@@ -656,12 +659,13 @@ Zolltarif-Nr.
 2993
 3011
 3012
+3021
+3039
 
 531.215.17
 
 Warenbezeichnung
 
-– Triticale, zu Futterzwecken
 – – anderes Getreide des Kapitels 10 enthaltend
 – – anderer
 – anderes Getreide, zu Futterzwecken
@@ -715,6 +719,8 @@ ganz, gequetscht, in Flocken oder gemahlen:
 – – – Maiskeime:
 – – – – für Extraktionswerke
 – – – – für Presswerke
+– – – Weizenkeime
+– – – andere
 
 9
 
@@ -722,8 +728,6 @@ ganz, gequetscht, in Flocken oder gemahlen:
 
 Zolltarif-Nr.
 
-3021
-3039
 3070
 3081
 3093
@@ -761,6 +765,7 @@ Zolltarif-Nr.
 
 1202.
 4110
+4121
 
 10
 
@@ -768,8 +773,6 @@ Wirtschaftliche Verteidigung
 
 Warenbezeichnung
 
-– – – Weizenkeime
-– – – andere
 – – zur Herstellung von Ölen oder Fetten zu Futterzwecken
 – – von Weizen (einschliesslich Dinkel), Roggen, Mengkorn oder
 Triticale, zu Futterzwecken
@@ -821,12 +824,14 @@ Erdnüsse, weder geröstet noch auf andere Weise hitzebehandelt, auch geschält
 oder geschrotet:
 – in der Schale:
 – – zu Futterzwecken, andere als solche zur Ölgewinnung
+– – zur Ölgewinnung:
+– – – zu Futterzwecken
+– – – zur Herstellung von Speiseöl:
 
 Getreidepflichtlagerverordnung
 
 Zolltarif-Nr.
 
-4121
 4123
 4124
 4126
@@ -865,14 +870,13 @@ Zolltarif-Nr.
 1040
 1051
 1053
+1054
+1056
 
 531.215.17
 
 Warenbezeichnung
 
-– – zur Ölgewinnung:
-– – – zu Futterzwecken
-– – – zur Herstellung von Speiseöl:
 – – – – durch Extraktion
 – – – – durch Pressen
 – – – andere:
@@ -926,6 +930,9 @@ Rübsen- oder Rapssamen, auch geschrotet:
 – – – – zu Futterzwecken
 – – – – zur Herstellung von Speiseöl:
 – – – – – durch Extraktion
+– – – – – durch Pressen
+– – – – andere:
+– – – – – durch Extraktion
 
 11
 
@@ -933,8 +940,6 @@ Rübsen- oder Rapssamen, auch geschrotet:
 
 Zolltarif-Nr.
 
-1054
-1056
 1057
 9010
 9021
@@ -966,6 +971,8 @@ Zolltarif-Nr.
 1021
 1023
 1024
+1026
+1027
 
 12
 
@@ -973,9 +980,6 @@ Wirtschaftliche Verteidigung
 
 Warenbezeichnung
 
-– – – – – durch Pressen
-– – – – andere:
-– – – – – durch Extraktion
 – – – – – durch Pressen
 – andere:
 – – Rübsensamen:
@@ -1027,13 +1031,15 @@ Andere Ölsaaten und ölhaltige Früchte, auch geschrotet:
 – – – zur Herstellung von Speiseöl:
 – – – – durch Extraktion
 – – – – durch Pressen
+– – – andere:
+– – – – durch Extraktion
+– – – – durch Pressen
+– Baumwollsamen:
 
 Getreidepflichtlagerverordnung
 
 Zolltarif-Nr.
 
-1026
-1027
 2910
 2921
 2923
@@ -1065,15 +1071,14 @@ Zolltarif-Nr.
 6026
 6027
 7010
+7021
+7023
+7024
 
 531.215.17
 
 Warenbezeichnung
 
-– – – andere:
-– – – – durch Extraktion
-– – – – durch Pressen
-– Baumwollsamen:
 – – zu Futterzwecken, andere als solche zur Ölgewinnung
 – – zur Ölgewinnung:
 – – – zu Futterzwecken
@@ -1125,6 +1130,12 @@ Warenbezeichnung
 – – – – durch Pressen
 – Melonensamen:
 – – zu Futterzwecken, andere als solche zur Ölgewinnung
+– – zur Ölgewinnung:
+– – – zu Futterzwecken
+– – – zur Herstellung von Speiseöl:
+– – – – durch Extraktion
+– – – – durch Pressen
+– – – andere:
 
 13
 
@@ -1132,9 +1143,6 @@ Warenbezeichnung
 
 Zolltarif-Nr.
 
-7021
-7023
-7024
 7026
 7027
 9111
@@ -1165,6 +1173,12 @@ Zolltarif-Nr.
 2911
 9911
 9991
+1212.
+
+2910
+9110
+9291
+9310
 
 14
 
@@ -1172,12 +1186,6 @@ Wirtschaftliche Verteidigung
 
 Warenbezeichnung
 
-– – zur Ölgewinnung:
-– – – zu Futterzwecken
-– – – zur Herstellung von Speiseöl:
-– – – – durch Extraktion
-– – – – durch Pressen
-– – – andere:
 – – – – durch Extraktion
 – – – – durch Pressen
 – andere:
@@ -1223,17 +1231,6 @@ Samen, Früchte und Sporen, zur Aussaat:
 – andere:
 – – Tamarindenkerne, zu Futterzwecken
 – – andere, zu Futterzwecken
-
-Getreidepflichtlagerverordnung
-
-531.215.17
-
-Zolltarif-Nr.
-
-Warenbezeichnung
-
-1212.
-
 Johannisbrot, Algen, Zuckerrüben und Zuckerrohr, frisch, gekühlt, gefroren
 oder getrocknet, auch in Pulverform; Fruchtkerne und Fruchtsteine und andere
 pflanzliche Waren (einschliesslich Zichorienwurzeln der Varietät Cichorium
@@ -1245,6 +1242,19 @@ dienenden Art, anderweit weder genannt noch inbegriffen:
 – – Johannisbrot (carob) (ausgenommen ganze Kerne), auch in Pulverform
 (einschliesslich Kernmehl), zu Futterzwecken
 – – Zuckerrohr, zu Futterzwecken
+
+Getreidepflichtlagerverordnung
+
+531.215.17
+
+Zolltarif-Nr.
+
+Warenbezeichnung
+
+9410
+9920
+1213. 0099
+
 – – Zichorienwurzeln, zu Futterzwecken
 – – andere, zu Futterzwecken
 Stroh und Spreu von Getreide, gehäckselt, gemahlen, gepresst oder agglomeriert in Form von Pellets, andere, zu Futterzwecken
@@ -1285,14 +1295,18 @@ zu Futterzwecken
 Wollfett und daraus stammende Fettstoffe, einschliesslich Lanolin:
 – Wollfett, roh, zu Futterzwecken
 – andere, zu Futterzwecken
+Andere tierische Fette und Öle und ihre Fraktionen, auch raffiniert, aber nicht
+chemisch modifiziert, zu Futterzwecken:
+– weder ausgeschmolzen noch anders ausgezogen
+– andere:
+– – roh
+– – andere
+Sojaöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert:
+– rohes Öl, auch entschleimt, zu Futterzwecken
+– andere:
+– – Fraktionen mit einem Schmelzpunkt, der über demjenigen des Sojaöls
+liegt, zu Futterzwecken
 
-2910
-9110
-9291
-9310
-9410
-9920
-1213. 0099
 1214.
 1010
 9019
@@ -1320,29 +1334,63 @@ Wollfett und daraus stammende Fettstoffe, einschliesslich Lanolin:
 0011
 0091
 
+1506.
+0011
+0012
+0019
+1507.
+
+1010
+9011
+
 15
 
 531.215.17
 
-Wirtschaftliche Verteidigung
-
 Zolltarif-Nr.
+
+9091
+1508.
+1010
+9011
+9091
+1509.
+
+1010
+9010
+1510. 0010
+
+1511.
+
+1010
+9011
+9091
+
+1512.
+1110
+1911
+1991
+2110
+2910
+1513.
+1110
+1911
+1991
+2110
+2911
+2991
+1514.
+1110
+1910
+9110
+9910
+
+16
+
+Wirtschaftliche Verteidigung
 
 Warenbezeichnung
 
-1506.
-
-Andere tierische Fette und Öle und ihre Fraktionen, auch raffiniert, aber nicht
-chemisch modifiziert, zu Futterzwecken:
-– weder ausgeschmolzen noch anders ausgezogen
-– andere:
-– – roh
-– – andere
-Sojaöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert:
-– rohes Öl, auch entschleimt, zu Futterzwecken
-– andere:
-– – Fraktionen mit einem Schmelzpunkt, der über demjenigen des Sojaöls
-liegt, zu Futterzwecken
 – – andere, zu Futterzwecken
 Erdnussöl und seine Fraktionen, auch raffiniert, aber nicht chemisch
 modifiziert:
@@ -1383,86 +1431,6 @@ Kopraöl) liegt, zu Futterzwecken
 – – – andere, zu Futterzwecken
 – Palmkernöl oder Babassuöl und ihre Fraktionen:
 – – rohe Öle, zu Futterzwecken
-
-0011
-0012
-0019
-1507.
-
-1010
-9011
-9091
-
-1508.
-1010
-9011
-9091
-1509.
-
-1010
-9010
-1510. 0010
-
-1511.
-
-1010
-9011
-9091
-
-1512.
-1110
-1911
-1991
-2110
-2910
-1513.
-1110
-1911
-1991
-2110
-
-16
-
-Getreidepflichtlagerverordnung
-
-Zolltarif-Nr.
-
-2911
-2991
-1514.
-1110
-1910
-9110
-9910
-1515.
-1110
-1910
-2110
-2910
-3010
-5011
-5020
-9011
-9021
-9031
-9091
-1516.
-1010
-2010
-1517.
-
-1010
-9010
-1518.
-
-0011
-0081
-0093
-
-531.215.17
-
-Warenbezeichnung
-
 – – andere:
 – – – Fraktionen mit einem Schmelzpunkt, der über demjenigen des Palmkern- oder Babassuöls liegt, zu Futterzwecken
 – – – andere, zu Futterzwecken
@@ -1474,6 +1442,17 @@ chemisch modifiziert:
 – anderes Rüb- oder Rapsöl sowie Senföl und ihre Fraktionen
 – – rohe Öle, zu Futterzwecken
 – – andere, zu Futterzwecken
+
+Getreidepflichtlagerverordnung
+
+531.215.17
+
+Zolltarif-Nr.
+
+Warenbezeichnung
+
+1515.
+
 Andere pflanzliche Fette und andere feste pflanzliche Öle (einschliesslich
 Jojoba-Öl) und ihre Fraktionen, auch raffiniert, aber nicht chemisch modifiziert:
 – Leinöl und seine Fraktionen:
@@ -1510,19 +1489,6 @@ oder Öle dieses Kapitels, anderweit weder genannt noch inbegriffen:
 – nicht geniessbare Mischungen pflanzlicher Öle, zu Futterzwecken
 – Sojaöl, epoxidiert, zu Futterzwecken
 – andere, zu Futterzwecken
-
-17
-
-531.215.17
-
-Wirtschaftliche Verteidigung
-
-Zolltarif-Nr.
-
-Warenbezeichnung
-
-1702.
-
 Andere Zucker, einschliesslich chemisch reine Lactose, Maltose, Glucose und
 Fructose(Lävulose), fest; Zuckersirupe ohne Zusatz von Aroma- oder Farbstoffen; Kunsthonig, auch mit natürlichem Honig vermischt; Zucker und
 Melassen, karamelisiert:
@@ -1538,6 +1504,53 @@ Trockensubstanz bezogen, von mehr als 50 Gewichtsprozent, ausgenommen
 Invertzucker:
 – – Fructosesirup, zu Futterzwecken
 – andere, fest, Invertzucker, zu Futterzwecken
+
+1110
+1910
+2110
+2910
+3010
+5011
+5020
+9011
+9021
+9031
+9091
+1516.
+1010
+2010
+1517.
+
+1010
+9010
+1518.
+
+0011
+0081
+0093
+1702.
+
+3021
+3033
+
+4011
+6022
+9011
+
+17
+
+531.215.17
+
+Wirtschaftliche Verteidigung
+
+Zolltarif-Nr.
+
+Warenbezeichnung
+
+1703. 9091
+1802. 0010
+1905. 9021
+
 Melasse, zu Futterzwecken
 Kakaoschalen, Kakaohäutchen und andere Kakaoabfälle, zu Futterzwecken
 Back- oder Konditoreiwaren, auch Kakao enthaltend; Hostien, leere Oblatenkapseln der für Arzneiwaren verwendeten Art, Siegeloblaten, getrocknete Teigblätter aus Mehl oder Stärke und ähnliche Waren; Brot und andere gewöhnliche
@@ -1567,16 +1580,20 @@ von Pellets:
 – – von Reis
 – – andere
 – von Hülsenfrüchten, zu Futterzwecken
-
-3021
-3033
-
-4011
-6022
-9011
-1703. 9091
-1802. 0010
-1905. 9021
+Rückstände von der Stärkegewinnung und ähnliche Rückstände, ausgelaugte
+Rübenschnitzel, Bagasse und andere Abfälle von der Zuckergewinnung, Treber
+und Abfälle aus Brauereien oder Brennereien, auch agglomeriert in Form von
+Pellets:
+– Rückstände von der Stärkegewinnung und ähnliche Rückstände, zu Futterzwecken:
+– – Kartoffelprotein
+– andere:
+– – mit einem auf die Trockensubstanz berechneten Proteingehalt von nicht
+mehr als 30 Gewichtsprozent
+– – andere
+– ausgelaugte Rübenschnitzel, Bagasse und andere Abfälle von der Zuckergewinnung, zu Futterzwecken
+– Treber und Abfälle aus Brauereien oder Brennereien, zu Futterzwecken
+Ölkuchen und andere feste Rückstände aus der Gewinnung von Sojaöl, auch
+zerkleinert oder agglomeriert in Form von Pellets, zu Futterzwecken
 
 2102.
 1091
@@ -1594,6 +1611,14 @@ von Pellets:
 4030
 4091
 5010
+2303.
+
+1011
+1012
+1018
+2010
+3010
+2304. 0010
 
 18
 
@@ -1605,22 +1630,8 @@ Zolltarif-Nr.
 
 Warenbezeichnung
 
-2303.
+2305. 0010
 
-Rückstände von der Stärkegewinnung und ähnliche Rückstände, ausgelaugte
-Rübenschnitzel, Bagasse und andere Abfälle von der Zuckergewinnung, Treber
-und Abfälle aus Brauereien oder Brennereien, auch agglomeriert in Form von
-Pellets:
-– Rückstände von der Stärkegewinnung und ähnliche Rückstände, zu Futterzwecken:
-– – Kartoffelprotein
-– andere:
-– – mit einem auf die Trockensubstanz berechneten Proteingehalt von nicht
-mehr als 30 Gewichtsprozent
-– – andere
-– ausgelaugte Rübenschnitzel, Bagasse und andere Abfälle von der Zuckergewinnung, zu Futterzwecken
-– Treber und Abfälle aus Brauereien oder Brennereien, zu Futterzwecken
-Ölkuchen und andere feste Rückstände aus der Gewinnung von Sojaöl, auch
-zerkleinert oder agglomeriert in Form von Pellets, zu Futterzwecken
 Ölkuchen und andere feste Rückstände aus der Gewinnung von Erdnussöl, auch
 zerkleinert oder agglomeriert in Form von Pellets, zu Futterzwecken
 Ölkuchen und andere feste Rückstände aus der Gewinnung pflanzlicher Fette
@@ -1656,14 +1667,21 @@ Hausgeflügel
 – – – kein Milch- oder Molkepulver enthaltend:
 – – – – Zubereitungen aus Mineralstoffen, auch mit Zusatz von Spurenelementen, Vitaminen oder medizinischen Wirkstoffen
 – – – – andere
+Dextrine und andere modifizierte Stärken (z. B. vorgelatinierte oder veresterte
+Stärken); Leime auf der Grundlage von Stärken, Dextrinen oder anderen
+modifizierten Stärken:
+– Dextrine und andere modifizierte Stärken, zu Futterzwecken
+– Leime, zu Futterzwecken
+Appretur- oder Ausrüstungsmittel und andere Erzeugnisse und Zubereitungen
+(z. B. zubereitete Schlichtemittel und zubereitete Beizmittel), der in der Textilindustrie, der Papierindustrie, Lederindustrie oder in ähnlichen Industrien
+verwendeten Art, auf der Grundlage von Stärke oder Stärkederivaten, anderweit
+weder genannt noch inbegriffen, zu Futterzwecken
+Technische einbasische Fettsäuren; saure Öle aus der Raffination:
+– technische einbasische Fettsäuren; saure Öle aus der Raffination:
+– – Stearinsäure, zu Futterzwecken
+– – Ölsäure, zu Futterzwecken
+– – andere (ausgenommen Tallölfettsäuren), zu Futterzwecken
 
-1011
-1012
-1018
-2010
-3010
-2304. 0010
-2305. 0010
 2306.
 1010
 2010
@@ -1688,34 +1706,7 @@ Hausgeflügel
 9081
 9082
 9089
-
-19
-
-531.215.17
-
-Wirtschaftliche Verteidigung
-
-Zolltarif-Nr.
-
-Warenbezeichnung
-
 3505.
-
-Dextrine und andere modifizierte Stärken (z. B. vorgelatinierte oder veresterte
-Stärken); Leime auf der Grundlage von Stärken, Dextrinen oder anderen
-modifizierten Stärken:
-– Dextrine und andere modifizierte Stärken, zu Futterzwecken
-– Leime, zu Futterzwecken
-Appretur- oder Ausrüstungsmittel und andere Erzeugnisse und Zubereitungen
-(z. B. zubereitete Schlichtemittel und zubereitete Beizmittel), der in der Textilindustrie, der Papierindustrie, Lederindustrie oder in ähnlichen Industrien
-verwendeten Art, auf der Grundlage von Stärke oder Stärkederivaten, anderweit
-weder genannt noch inbegriffen, zu Futterzwecken
-Technische einbasische Fettsäuren; saure Öle aus der Raffination:
-– technische einbasische Fettsäuren; saure Öle aus der Raffination:
-– – Stearinsäure, zu Futterzwecken
-– – Ölsäure, zu Futterzwecken
-– – andere (ausgenommen Tallölfettsäuren), zu Futterzwecken
-
 1010
 2010
 3809. 1010
@@ -1725,12 +1716,13 @@ Technische einbasische Fettsäuren; saure Öle aus der Raffination:
 1210
 1910
 
-20
-
-Getreidepflichtlagerverordnung
+19
 
 531.215.17
-Anhang 214
+
+Wirtschaftliche Verteidigung
+
+Anhang 215
 (Art. 7)
 
 Mengenliste zur Befreiung von der Lagerpflicht
@@ -1751,15 +1743,9 @@ bringt.
 Wer pro Kalenderjahr als Importeur weniger als 2000 t Energie- und Proteinträger
 nach Anhang 1 Ziffer 3 einführt, ist von der Pflicht zum Abschluss eines obligatorischen Pflichtlagervertrags befreit.
 
-14
+15
 
-Bereinigt gemäss Ziff. I der V des EVD vom 21. Jan. 2004, in Kraft seit 1. Juli 2004
+20
+
+Bereinigt gemäss Ziff. I der V des WBF vom 21. Jan. 2004, in Kraft seit 1. Juli 2004
 (AS 2004 639).
-
-21
-
-531.215.17
-
-22
-
-Wirtschaftliche Verteidigung

@@ -4,8 +4,8 @@ sr: "531.215.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/208"
 title: "Ordinanza del 25 aprile 2001 concernente la costituzione di scorte obbligatorie di cereali, cereali speciali e alimenti ricchi di energia e di proteine per l'alimentazione di animali (Ordinanza concernente la costituzione di scorte obbligatorie di cereali)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la costituzione di scorte
 obbligatorie di cereali, cereali speciali e alimenti ricchi
 di energia e di proteine per l’alimentazione di animali
 (Ordinanza concernente la costituzione di scorte obbligatorie di cereali)
-del 25 aprile 2001 (Stato 1° gennaio 2012)
+del 25 aprile 2001 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 52, 53, 55 e 57 della legge dell’8 ottobre 19821
@@ -53,7 +53,8 @@ RU 2001 1451
 RS 531
 2
 Nuovo testo giusta il n. 7 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
-materia di approvvigionamento economico del Paese (RU 2003 2167).
+materia di approvvigionamento economico del Paese, in vigore dal 1° ago. 2003
+(RU 2003 2167).
 3
 Nuovo testo giusta il n. 12 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RU 2007 1469).
@@ -105,30 +106,30 @@ enclavi doganali estere, ma senza le enclavi doganali svizzere.
 
 doganale sono considerati merci svizzere per quanto siano messi in circolazione in
 Svizzera.5
+
+4
+
+5
+
+2
+
+Nuovo testo giusta il n. 7 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
+materia di approvvigionamento economico del Paese , in vigore dal 1° ago. 2003
+(RU 2003 2167).
+Nuovo testo giusta il n. 12 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+
+Ordinanza concernente la costituzione di scorte obbligatorie di cereali
+
 Art. 66
+
+531.215.17
 
 Annunci obbligatori
 
 1 Il mugnaio che mette per la prima volta in circolazione cereali secondo l’articolo 5
 
 capoverso 1 deve informarne immediatamente e spontaneamente réservesuisse.
-4
-5
-6
-
-2
-
-Nuovo testo giusta il n. 7 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
-materia di approvvigionamento economico del Paese (RU 2003 2167).
-Nuovo testo giusta il n. 12 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-Nuovo testo giusta il n. 7 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
-materia di approvvigionamento economico del Paese (RU 2003 2167).
-
-Scorte obbligatorie di cereali
-
-531.215.17
-
 2I
 
 mugnai tenuti a costituire scorte obbligatorie devono, secondo le istruzioni
@@ -170,7 +171,13 @@ Art. 9
 
 Volume e qualità delle scorte obbligatorie
 
-Il Dipartimento federale dell’economia (DFE), dopo aver sentito le cerchie economiche interessate, determina:
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)7,
+dopo aver sentito le cerchie economiche interessate, determina:
+
+6
+
+7
+
 a.
 
 le merci dell’allegato 1 per le quali non è richiesta la costituzione di scorte
@@ -180,20 +187,26 @@ b.
 
 il volume e la qualità delle scorte obbligatorie nonché i criteri per determinare il volume delle scorte obbligatorie dei singoli depositari.
 
+Nuovo testo giusta il n. 7 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
+materia di approvvigionamento economico del Paese, in vigore dal 1° ago. 2003
+(RU 2003 2167).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+
+3
+
+531.215.17
 Art. 10
+
+Difesa economica
 
 Annunci periodici
 
 Il depositario della scorta obbligatoria deve indicare periodicamente il quantitativo
 complessiva delle sue scorte (sia volontarie sia obbligatorie) di merci menzionate
 nell’articolo 1, conformemente alle istruzioni dell’UFAE.
-
-3
-
-531.215.17
 Art. 11
-
-Difesa economica
 
 Controlli
 
@@ -204,7 +217,7 @@ esaminare e controllare i loro locali commerciali, spazi, depositi, silos e mezz
 trasporto.
 2 L’UFAE può incaricare réservesuisse o terzi di esaminare le condizioni relative
 
-all’obbligo di costituire scorte e delegare loro le pertinenti competenze.7
+all’obbligo di costituire scorte e delegare loro le pertinenti competenze.8
 
 Sezione 5: Disposizioni finali
 Art. 12
@@ -214,16 +227,16 @@ Esecuzione
 1 L’UFAE e l’Amministrazione federale delle dogane sono incaricati dell’esecu-
 
 zione della presente ordinanza.
-2 Il DFE può modificare gli allegati 1 e 2 dopo aver sentito le cerchie economiche
+2 Il DEFR può modificare gli allegati 1 e 2 dopo aver sentito le cerchie economiche
 
 interessate.
 Art. 13
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 6 luglio 19838 concernente la costituzione di scorte obbligatorie di
+L’ordinanza del 6 luglio 19839 concernente la costituzione di scorte obbligatorie di
 foraggi, avena, orzo e granoturco commestibile è abrogata.
-Art. 149
+Art. 1410
 
 Disposizioni transitorie
 
@@ -236,28 +249,31 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2001.
 
-7
 8
+
 9
+10
 
 4
 
 Nuovo testo giusta il n. 7 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
-materia di approvvigionamento economico del Paese (RU 2003 2167).
+materia di approvvigionamento economico del Paese, in vigore dal 1° ago. 2003
+(RU 2003 2167).
 [RU 1983 994, 1987 2333, 1995 1805, 1996 3284, 1997 2496, 1999 314 art. 2 1707]
 Nuovo testo giusta il n. 7 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
-materia di approvvigionamento economico del Paese (RU 2003 2167).
+materia di approvvigionamento economico del Paese, in vigore dal 1° ago. 2003
+(RU 2003 2167).
 
-Scorte obbligatorie di cereali
+Ordinanza concernente la costituzione di scorte obbligatorie di cereali
 
 531.215.17
-Allegato 110
+Allegato 111
 (art. 1)
 
 Lista delle merci
 1. Cereali
 Voce di
-tariffa11
+tariffa12
 
 Designazione della merce
 
@@ -265,9 +281,9 @@ Designazione della merce
 
 Frumento (grano) e frumento segalato:
 – frumento (grano) duro, per l’alimentazione umana, importato nei limiti del
-contingente doganale (n. cont. 26)12
+contingente doganale (n. cont. 26)13
 – altri, per l’alimentazione umana, importati nei limiti del contingente doganale
-(n. cont. 27)13
+(n. cont. 27)14
 Segala, per l’alimentazione umana, importata nei limiti del contingente
 doganale (n. cont. 27)12
 Sorgo a grani, per l’alimentazione umana, importato nei limiti del contingente
@@ -296,14 +312,14 @@ doganale (n. cont. 27)
 6031
 9023
 
-10
-
 11
+
 12
 13
+14
 
 Aggiornato dal n. 4 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), dal n. I dell’O del
-DFE del 21 gen. 2004 (RU 2004 639), del 5 lug. 2004 (RU 2004 3865), dal n. 3 dell’all.
+DEFR del 21 gen. 2004 (RU 2004 639), del 5 lug. 2004 (RU 2004 3865), dal n. 3 dell’all.
 all’O del 22 dic. 2004 concernente la modifica della tariffa doganale allegata alla L sulla
 tariffa delle dogane e altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la
 Svizzera e la CE concernenti i prodotti agricoli trasformati (RU 2005 503), dal n. 7
@@ -314,7 +330,7 @@ cereali panificabili (RU 2006 867), dal n. II 2 dell’all. 4 all’O del 28 giu
 doganale, in vigore dal 1° gen. 2012 (RU 2011 3331) e dal n. I cpv. 2 dell’O del
 26 ott. 2011 (cereali per l’alimentazione di animali), in vigore dal 1° gen. 2012
 (RU 2011 5249).
-RS 632.10 all.
+RS 632.10, allegato
 N. cont. 26 Contingente per frumento (grano) duro max. 110 000 t/anno
 N. cont. 27 Contingente per frumento (grano) tenero max. 70 000 t/anno
 
@@ -413,7 +429,7 @@ Vicia faba var. minor):
 
 6
 
-Scorte obbligatorie di cereali
+Ordinanza concernente la costituzione di scorte obbligatorie di cereali
 
 Voce di tariffa
 
@@ -624,7 +640,7 @@ Grano saraceno, miglio e scagliola; altri cereali:
 – triticale, per l’alimentazione di animali
 – – contenente altri cereali del capitolo 10
 
-Scorte obbligatorie di cereali
+Ordinanza concernente la costituzione di scorte obbligatorie di cereali
 
 Voce di tariffa
 
@@ -835,7 +851,7 @@ Fave di soia, anche frantumate:
 Arachidi, non tostate né altrimenti cotte, anche sgusciate o frantumate:
 – con guscio:
 
-Scorte obbligatorie di cereali
+Ordinanza concernente la costituzione di scorte obbligatorie di cereali
 
 Voce di tariffa
 
@@ -1040,7 +1056,7 @@ Altri semi e frutti oleosi, anche frantumati:
 – – per l’alimentazione di animali, escluse quelle per la fabbricazione dell’olio
 – – per la fabbricazione dell’olio:
 
-Scorte obbligatorie di cereali
+Ordinanza concernente la costituzione di scorte obbligatorie di cereali
 
 Voce di tariffa
 
@@ -1244,7 +1260,7 @@ Semi, frutti e spore da sementa:
 – – semi di tamarindo, per l’alimentazione di animali
 – – altri , per l’alimentazione di animali
 
-Scorte obbligatorie di cereali
+Ordinanza concernente la costituzione di scorte obbligatorie di cereali
 
 531.215.17
 
@@ -1446,7 +1462,7 @@ di cocco (olio di copra), per l’alimentazione di animali
 
 16
 
-Scorte obbligatorie di cereali
+Ordinanza concernente la costituzione di scorte obbligatorie di cereali
 
 Voce di tariffa
 
@@ -1641,7 +1657,7 @@ bagasse di canne da zucchero e altri cascami della fabbricazione dello zucchero,
 avanzi della fabbricazione della birra o della distillazione degli alcoli, anche
 agglomerati in forma di pellets:
 
-Scorte obbligatorie di cereali
+Ordinanza concernente la costituzione di scorte obbligatorie di cereali
 
 Voce di tariffa
 
@@ -1769,10 +1785,10 @@ Acidi grassi monocarbossilici industriali; oli acidi di raffinazione:
 
 20
 
-Scorte obbligatorie di cereali
+Ordinanza concernente la costituzione di scorte obbligatorie di cereali
 
 531.215.17
-Allegato 214
+Allegato 215
 (art. 7)
 
 Lista dei quantitativi per l’esenzione dall’obbligo
@@ -1796,9 +1812,9 @@ l’articolo 5 capoverso 1.
 obbligatorie chi, come importatore e per anno civile, importa meno di 2000 t di
 alimenti ricchi di energia e di proteine secondo l’allegato 1 numero 3.
 
-14
+15
 
-Aggiornato giusta il n. I dell’O del DFE del 21 gen. 2004, in vigore dal 1° lug. 2004
+Aggiornato giusta il n. I dell’O del DEFR del 21 gen. 2004, in vigore dal 1° lug. 2004
 (RU 2004 639).
 
 21
