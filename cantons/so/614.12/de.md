@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.12"
 title: "Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/80516/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/80517/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16290"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 614.12
 Vollzugsverordnung zum Gesetz über die
 Staats- und Gemeindesteuern1)
-Vom 28. Januar 1986 (Stand 1. Januar 2012)
+Vom 28. Januar 1986 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 118 Absatz 2 und 264 Absatz 2 des Gesetzes über die
@@ -37,14 +37,15 @@ und Rückstellungen, Gewinnausschüttungen, Lohn- und Arbeitsbedingungen knüpfe
 § 2
 Persönliche Zugehörigkeit § 8
 1
-Bevormundete Personen haben ihren steuerrechtlichen Wohnsitz am Sitz
-der zuständigen Vormundschaftsbehörde.
+Bevormundete Kinder und Volljährige unter umfassender Beistandschaft
+haben ihren steuerrechtlichen Wohnsitz in jener Einwohnergemeinde der
+zuständigen Kindes- und Erwachsenenschutzbehörde, in der sie sich
+gewöhnlich aufhalten oder, bei Aufenthalt ausserhalb ihres Zuständigkeitsbereiches, zu der die engsten Beziehungen bestehen.*
 2
 …*
 3
 Dem Aufenthalt in einer Anstalt zu Heilzwecken gleichgestellt ist der
 Aufenthalt in einer Versorgungs- oder einer Strafanstalt.
-
 1)
 2)
 3)
@@ -110,7 +111,7 @@ Gewinne aus dem Handel mit Grundstücken der Grundstückgewinnsteuer.
 SR 210.
 
 614.12
-Eine Buchhaltung ist ordnungsgemäss geführt, wenn die Geschäftsvorfälle darin fortlaufend, lückenlos, übersichtlich und klar verzeichnet und belegt sind. Im übrigen richtet sich die Art und Weise der Führung, der Aufbewahrung und der Edition nach den Bestimmungen des Obligationenrechts2) (Artikel 957 und 963 Absatz 2).*
+Eine Buchhaltung ist ordnungsgemäss geführt, wenn die Geschäftsvorfälle darin fortlaufend, lückenlos, übersichtlich und klar verzeichnet und belegt sind. Im übrigen richtet sich die Art und Weise der Führung, der Auf bewahrung und der Edition nach den Bestimmungen des Obligationenrechts2) (Artikel 957 und 963 Absatz 2).*
 2
 
 § 9*
@@ -228,7 +229,7 @@ Verrechnung ist möglich bis zum Ende der Steuerperiode, in der die selbständig
 § 18* Ersatzbeschaffung § 36
 1
 Rückstellungen für Ersatzbeschaffungen sind in der Regel innert zwei
-Jahren zur Abschreibung auf dem Ersatzobjekt zu verwenden oder aufzulösen. In begründeten Fällen kann die Frist höchstens auf fünf Jahre erstreckt werden.
+Jahren zur Abschreibung auf dem Ersatzobjekt zu verwenden oder aufzulösen. In begründeten Fällen kann die Frist höchstens auf fünf Jahre er streckt werden.
 2
 Das Ersatzobjekt kann höchstens bis zum steuerlichen Buchwert des ersetzten Anlageobjektes abgeschrieben werden. Weiter gehende stille Reserven werden besteuert.*
 § 19*
@@ -242,7 +243,7 @@ Buchstaben k und m des Gesetzes gelten der gemeinsam besteuerte Ehegatte, minder
 sowie Pflegekinder, die unentgeltlich zu dauernder Pflege und Erziehung
 aufgenommen werden.*
 2
-Den freiwilligen Leistungen an Bund, Kantone, Gemeinden und ihre Anstalten im Sinne von § 41 Absatz 1 Buchstabe l und § 92 Absatz 1 Buchstabe d des Gesetzes gleichgestellt sind Leistungen an gemeinsame Einrichtungen oder Zusammenschlüsse dieser Gemeinwesen (Zweckverbände
+Den freiwilligen Leistungen an Bund, Kantone, Gemeinden und ihre Anstalten im Sinne von § 41 Absatz 1 Buchstabe l und § 92 Absatz 1 Buchsta be d des Gesetzes gleichgestellt sind Leistungen an gemeinsame Einrichtungen oder Zusammenschlüsse dieser Gemeinwesen (Zweckverbände
 usw.) sowie an Stiftungen, welche die Gemeinwesen errichtet haben (§ 90
 Absatz 1 Buchstaben a – c des Gesetzes).*
 3
@@ -307,7 +308,7 @@ Für jede selbständig steuerpflichtige Person, die zum Bezug einer Rente
 der eidgenössischen Alters- und Hinterlassenen- oder Invalidenversicherung berechtigt ist, und deren Reineinkommen den in Absatz 1 genannten
 Betrag übersteigt, wird ein Sozialabzug gewährt. Der Abzug beträgt bei
 einem Reineinkommen von 32’001 beziehungsweise 24’001 Franken 4999
-Franken; er vermindert sich um je 1 Franken pro Franken, um den das Rein einkommen 32’001 beziehungsweise 24’001 Franken übersteigt.
+Franken; er vermindert sich um je 1 Franken pro Franken, um den das Reineinkommen 32’001 beziehungsweise 24’001 Franken übersteigt.
 § 26
 Steuersätze der Einkommenssteuer § 44
 1
@@ -489,7 +490,7 @@ Sammelaktionen, Ertragsüberschüsse aus einmaligen oder nicht regelmässig durc
 3
 Vereine mit ideeller Zwecksetzung können steuerfreie Rücklagen bilden
 für die Durchführung und den Besuch von Grossanlässen, für grössere Anschaffungen wie Vereinslokale, Uniformen, Instrumente oder Sportgeräte.
-Führen sie einen Geschäftsbetrieb, ist dafür § 35 Absatz 3 des Gesetzes anwendbar.
+Führen sie einen Geschäftsbetrieb, ist dafür § 35 Absatz 3 des Gesetzes an wendbar.
 4
 Die Rücklagen sind offen auszuweisen und zu begründen. Sie sind in der
 Regel innert zwei Jahren zweckgebunden zu verwenden oder erfolgswirksam aufzulösen. In begründeten Fällen kann die Frist höchstens auf fünf
@@ -511,7 +512,7 @@ Zu den Beteiligungserträgen gehören auch verdeckte Gewinnausschüttungen inklu
 nicht begründete Zuwendungen an die Inhaber von Beteiligungen, sofern
 sie bei der leistenden Gesellschaft als Gewinn besteuert wurden.*
 3
-Zur Berechnung der anteiligen Schuldzinsen werden alle unter § 98 Absatz 1 des Gesetzes fallenden Beteiligungen berücksichtigt.
+Zur Berechnung der anteiligen Schuldzinsen werden alle unter § 98 Ab satz 1 des Gesetzes fallenden Beteiligungen berücksichtigt.
 4
 Den Schuldzinsen nach § 98 Absatz 2 des Gesetzes wirtschaftlich gleichgestellt sind Kreditkommissionen und andere Finanzierungskosten, die aufgrund eines Schuldverhältnisses anfallen. Für die Berechnung der anteiligen Schuldzinsen ist auf das Verhältnis zwischen dem für die Gewinnsteuer
 massgeblichen Wert der Beteiligungen einerseits und dem für die Gewinnsteuer massgeblichen Wert der gesamten Aktiven anderseits abzustellen;
@@ -564,7 +565,7 @@ beschreiben sowie einen Antrag enthalten.
 2
 Als Verwaltungstätigkeit gilt die Verwaltung des eigenen Vermögens inklusive die Verwaltung, Verwertung und Vermittlung von Immaterialgüterrechten, ebenso Hilfstätigkeiten wie Fakturierung, Inkasso, Informationsvermittlung und Finanzierung.
 3
-Als Einkünfte aus der Schweiz gelten Einkünfte von in der Schweiz ansässigen Schuldnern, Kapitalerträge und Kapitalgewinne, soweit sie nicht
+Als Einkünfte aus der Schweiz gelten Einkünfte von in der Schweiz ansäs sigen Schuldnern, Kapitalerträge und Kapitalgewinne, soweit sie nicht
 steuerbefreit sind, sowie Erträge aus schweizerischem Grundeigentum.
 4
 Als Einkünfte aus dem Ausland gelten Einkünfte von im Ausland ansässigen Schuldnern. Nach Abzug des darauf entfallenden Aufwandes wird ein
@@ -695,7 +696,7 @@ beruflichen Vorsorge; andere Beiträge sind durch die Vorsorgeeinrichtung zu bes
 § 55
 
 Bescheinigungen von Vorsorgeeinrichtungen
-§ 145 Abs. 1Buchst. c *
+§ 145 Abs. 1Buchst. c*
 1
 Zu bescheinigen sind Einlagen, Prämien und Beiträge sowie Leistungen
 aufgrund von Vorsorgeverhältnissen bei Einrichtungen der beruflichen
@@ -721,7 +722,7 @@ Die Kosten von Untersuchungsmassnahmen im Einspracheverfahren werden von der Ein
 § 58
 Kosten und Gebühren im Rekursverfahren § 163
 1
-Die Kosten und Gebühren werden nach dem Gebührentarif2) berechnet.
+Die Kosten und Gebühren werden nach dem Gebührentarif 2) berechnet.
 2
 Dem Staat sind keine Entscheidgebühren aufzuerlegen.
 3
@@ -844,7 +845,7 @@ von Todes wegen oder die gesetzliche Erbfolge massgebend.
 § 68
 Steuerpflicht § 246 Abs. 3 und 4
 1
-Die Einwohnergemeinden halten die Veranlagungen der direkten Staatssteuer den Bürger- und Kirchgemeinden zur Verfügung, soweit es für deren Steuererhebung nötig ist.
+Die Einwohnergemeinden halten die Veranlagungen der direkten Staatssteuer den Bürger- und Kirchgemeinden zur Verfügung, soweit es für de ren Steuererhebung nötig ist.
 § 69
 Besteuerung der Bürgergemeinden § 247
 1
@@ -914,7 +915,7 @@ nachstehende Regierungsratsbeschlüsse (RRB):
 RRB vom 10. Februar 1922, Feststellung der Gebührenfreiheit2);
 2.
 RRB vom 9. Februar 1920, Überprüfung der Feststellungen der
-Bezirksschätzungskommission 3);
+Bezirksschätzungskommission3);
 3.
 RRB vom 26. Februar 1954, Gebührenerhebung bei vorgängiger Überbauung durch den Erwerber des Grundstücks4);
 
@@ -944,8 +945,7 @@ Teilungsverträgen3);
 RRB vom 15. Februar 1927, Feststellung des Deckungsbetrages
 bei Zwangsverwertung von Liegenschaften4).
 8.
-RRB vom 19. Dezember 1919, Anwendung der reduzierten
-Erbschaftssteuer bei Vermächtnissen zu Gunsten kantonaler
+RRB vom 19. Dezember 1919, Anwendung der reduzierten Erbschaftssteuer bei Vermächtnissen zu Gunsten kantonaler
 oder allgemein schweizerischer kirchlicher, wohltätiger oder
 gemeinnütziger Institutionen5);
 9.
@@ -959,13 +959,13 @@ im Kanton gelegenen Liegenschaften sowie der Beweglichkeiten und Forderungen8);
 12.
 RRB vom 22. Juni 1897, Unterschlagung von Erbschaftssteuern9);
 13.
-RRB vom 8. Februar 1946, Befreiung der Begräbnis- und Pflegekosten von der Promillegebühr und Erbschaftssteuer10) ;
+RRB vom 8. Februar 1946, Befreiung der Begräbnis- und Pflegekosten von der Promillegebühr und Erbschaftssteuer 10) ;
 14.
 RRB vom 27. Dezember 1916, Befreiung des überlebenden
 Ehegatten von der Erbschaftssteuerpflicht, auch bei Wahl des
 Eigentums11).
 15.
-RRB vom 19. März 1963, Gebühren- und Erbschaftssteuerberechnung beim Übergang von Grundstücken nach landwirtschaftlichem Bodenrecht und bäuerlichem Erbrecht 12)
+RRB vom 19. März 1963, Gebühren- und Erbschaftssteuerberechnung beim Übergang von Grundstücken nach landwirtschaftlichem Bodenrecht und bäuerlichem Erbrecht12)
 2
 Ferner wird die Vollzugsverordnung vom 26. Mai 1936 zum Gesetz über
 die Erhebung einer Billettsteuer13) aufgehoben.
@@ -1490,12 +1490,15 @@ Element
 
 28.09.2010
 22.08.2011
+03.09.2012
 
 01.01.2011
 01.01.2012
+01.01.2013
 
 § 71 Abs. 1bis
 § 52 Abs. 3
+§ 2 Abs. 1
 
 22
 
@@ -1508,14 +1511,17 @@ Sachüberschrift
 geändert
 eingefügt
 geändert
+geändert
 
 GS Fundstelle
 GS 2011, 39
+GS 2012, 55
 
 614.12
 * Änderungstabelle - Nach Artikel
 Element
 §1
+§ 2 Abs. 1
 § 2 Abs. 2
 § 3 Abs. 1
 § 3bis
@@ -1524,6 +1530,7 @@ Element
 
 Beschluss
 22.08.2000
+03.09.2012
 10.01.1995
 23.09.1997
 29.10.2007
@@ -1532,6 +1539,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2001
+01.01.2013
 01.01.1995
 01.01.1998
 01.01.2008
@@ -1640,7 +1648,6 @@ Inkrafttreten
 § 32 Abs. 2bis
 § 32 Abs. 3
 § 32 Abs. 4
-§ 32 Abs. 6
 
 10.01.1995
 10.01.1995
@@ -1654,7 +1661,6 @@ Inkrafttreten
 28.09.2010
 23.09.2003
 23.11.1999
-10.07.1990
 
 01.01.1995
 01.01.1995
@@ -1668,10 +1674,10 @@ Inkrafttreten
 01.01.2011
 01.01.2004
 01.01.2000
-01.01.1991
 
 Änderung
 totalrevidiert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -1720,21 +1726,24 @@ aufgehoben
 eingefügt
 aufgehoben
 geändert
-aufgehoben
 
 GS Fundstelle
+GS 2012, 55
 -
 
 23
 
 614.12
 Element
+§ 32 Abs. 6
 § 34
 
 Beschluss
+10.07.1990
 28.09.2010
 
 Inkrafttreten
+01.01.1991
 01.01.2011
 
 § 34 Abs. 1
@@ -1893,6 +1902,7 @@ Inkrafttreten
 24
 
 Änderung
+aufgehoben
 Sachüberschrift
 geändert
 geändert
