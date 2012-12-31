@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/170599/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/170600/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30961"
 format: "pdf"
 ---
@@ -153,9 +153,9 @@ Art. 20 Rétablissement des lieux
 1 Lorsque le propriétaire d’un immeuble classé lui a porté atteinte sans autorisation, il est tenu de le rétablir dans son état antérieur. L’autorité compétente lui fixe un délai convenable à
 cet effet.
 2 S’il ne s’exécute pas, l’autorité compétente effectue les travaux aux frais du propriétaire.
-Art. 21(34) Garantie
-Les frais engagés par l’Etat, en application des articles 19, alinéa 3, et 20, alinéa 2, sont garantis par une hypothèque légale, conformément aux articles 836 du code civil et 160 de la loi
-d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
+Art. 21(36) Garantie
+Les frais engagés par l'Etat, en application des articles 19, alinéa 3, et 20, alinéa 2, sont garantis par une hypothèque légale, conformément aux articles 836 du code civil et 147 de la loi
+d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.
 Art. 22 Participation financière de l’Etat
 1 L'Etat peut participer financièrement aux frais de conservation, d'entretien et de restauration des immeubles classés, inscrits à l'inventaire ou dont le maintien est imposé par un plan
 de site au sens des articles 35 et suivants de la présente loi ou en vertu d'autres prescriptions légales. (30)
@@ -671,6 +671,7 @@ Entrée en vigueur
 26.09.2010
 28.11.2010
 01.01.2011
+11.10.2012
 
 27.01.2007
 01.01.2008
@@ -680,6 +681,7 @@ Entrée en vigueur
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2013
 
 Modifications et commentaires :
 a. ad 62/4b : FAO du 16.07.1976
@@ -730,3 +732,4 @@ a. : 39A
 33. a. : 62/1
 34. n.t. : 21
 35. n.t. : rectification selon 7C/1, B 2 05 (7/4, 12/4, 62/2, 62/3, 62/5)
+36. n.t. : 21
