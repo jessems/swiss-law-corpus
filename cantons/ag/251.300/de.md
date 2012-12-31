@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "251.300"
 title: "Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.300/versions/967/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.300/versions/1511/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1525"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung
 
 (EG JStPO)
 
-Vom 16.03.2010 (Stand 01.01.2011)
+Vom 16.03.2010 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -79,7 +79,7 @@ beschliesst:
 
 ###### § 7 Zwangsmassnahmengericht
 
-<sup>1</sup> Das Zwangsmassnahmengericht setzt sich aus den Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten zusammen. Sie entscheiden als Einzelrichterin und Einzelrichter im ganzen Kanton.
+<sup>1</sup> … \*
 
 <sup>2</sup> Das Zwangsmassnahmengericht ist zuständig für die Verlängerung der Löschungsfrist gemäss Art. 13 Abs. 1 lit. b des ViCLAS-Konkordats.
 
@@ -87,15 +87,15 @@ beschliesst:
 
 <sup>1</sup> Das Jugendgericht entscheidet als erstinstanzliches Gericht.
 
-<sup>2</sup> Es setzt sich aus der Präsidentin oder dem Präsidenten des Bezirksgerichts als Vorsitzende oder Vorsitzender sowie zwei geeigneten Personen als Richterinnen oder Richter zusammen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Das Bezirksgericht wählt die Richterinnen und Richter sowie zwei Ersatzrichterinnen oder Ersatzrichter für eine ordentliche Amtsperiode.
+<sup>3</sup> … \*
 
 ###### § 9 Obergericht
 
 <sup>1</sup> Das Obergericht ist Beschwerdeinstanz und Berufungsgericht in Jugendstrafsachen.
 
-<sup>2</sup> Es bildet dafür eine Beschwerdekammer und eine Berufungskammer.
+<sup>2</sup> … \*
 
 ## 2.3. Aufsichtsbehörde
 
@@ -203,12 +203,20 @@ Inkrafttreten: 1. Januar 2011[^4]
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 16.03.2010 | 01.01.2011 | Erlass | Erstfassung | 2010/5-04 |
+| 06.12.2011 | 01.01.2013 | § 7 Abs. 1 | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 8 Abs. 2 | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 8 Abs. 3 | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 9 Abs. 2 | aufgehoben | 2012/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.03.2010 | 01.01.2011 | Erstfassung | 2010/5-04 |
+| § 7 Abs. 1 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 8 Abs. 2 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 8 Abs. 3 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 9 Abs. 2 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 
 [^1]: SAR 251.200
 [^2]: SR 312.1
