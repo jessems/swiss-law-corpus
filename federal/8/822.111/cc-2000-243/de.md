@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 1)"
 short: "ArGV 1"
 lang: "de"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20110801-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Arbeitsgesetz
 822.111
 
 (ArGV 1)
-vom 10. Mai 2000 (Stand am 1. August 2011)
+vom 10. Mai 2000 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 40 des Arbeitsgesetzes vom 13. März 1964 (Gesetz, ArG)1,
@@ -229,9 +229,9 @@ d.
 
 das Personal der ausländischen öffentlichen Verwaltungen und der ausländischen Betriebe des konzessionierten Eisenbahn-, Schifffahrts- und Luftverkehrs, unter Vorbehalt abweichender zwischenstaatlicher Vereinbarungen.
 
-2 Das Staatssekretariat für Wirtschaft (Bundesamt) stellt im Einvernehmen mit der
-
+2 Das Staatssekretariat für Wirtschaft (SECO)8 stellt im Einvernehmen mit der
 Direktion für Völkerrecht des Eidgenössischen Departementes für auswärtige Angelegenheiten fest, welche Organisationen die Voraussetzungen nach Absatz 1 Buchstaben b und c erfüllen.
+
 Art. 9
 
 Höhere leitende Tätigkeit
@@ -251,15 +251,21 @@ wissenschaftlichen Tätigkeit gehören Forschung und Lehre. Eine wissenschaftlic
 Bezug auf die Zielsetzung der Arbeit, deren Ausführung und Einteilung eine grosse
 Freiheit zukommt.
 
-2 Die Forschung umfasst neben der Grundlagenforschung auch die angewandte For-
+8
 
-schung, nicht aber deren Umsetzung in die Praxis wie die Entwicklung und die Produktion.
 4
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
 
 Verordnung 1 zum Arbeitsgesetz
 
 822.111
 
+2 Die Forschung umfasst neben der Grundlagenforschung auch die angewandte For-
+
+schung, nicht aber deren Umsetzung in die Praxis wie die Entwicklung und die Produktion.
 3 Auf das technische und das administrative Personal in der Forschung sind die
 
 Arbeits- und Ruhezeitbestimmungen des Gesetzes und seiner Verordnungen
@@ -277,7 +283,7 @@ Art. 12
 Assistenzärzte, Erzieher und Fürsorger
 (Art. 3 Bst. e ArG)
 
-1 …8
+1 …9
 2 Erzieher und Erzieherinnen sind Personen mit einer anerkannten pädagogischen
 
 Fachausbildung oder einer gleichwertigen Aus- und Weiterbildung.
@@ -304,12 +310,8 @@ normalerweise seine Arbeit verrichtet, und fällt dadurch die Wegzeit länger al
 3 Durch die Rückreise von einem auswärtigen Arbeitsort im Sinn von Absatz 2 darf
 
 der Zeitraum der täglichen Arbeitszeit oder die wöchentliche Höchstarbeitszeit überschritten werden; dabei beginnt die tägliche Ruhezeit von 11 Stunden erst nach dem
-Eintreffen des Arbeitnehmers oder der Arbeitnehmerin an seinem bzw. ihrem
-Wohnort zu laufen.
-4 Muss sich ein Arbeitnehmer oder eine Arbeitnehmerin auf Anordnung des Arbeit-
 
-gebers oder auf Grund seiner bzw. ihrer beruflichen Tätigkeit von Gesetzes wegen
-8
+9
 
 Aufgehoben durch Ziff. I der V vom 7. April 2004, mit Wirkung seit 1. Jan. 2005
 (AS 2004 2411).
@@ -320,6 +322,11 @@ Aufgehoben durch Ziff. I der V vom 7. April 2004, mit Wirkung seit 1. Jan. 2005
 
 Arbeitnehmerschutz
 
+Eintreffen des Arbeitnehmers oder der Arbeitnehmerin an seinem bzw. ihrem
+Wohnort zu laufen.
+4 Muss sich ein Arbeitnehmer oder eine Arbeitnehmerin auf Anordnung des Arbeit-
+
+gebers oder auf Grund seiner bzw. ihrer beruflichen Tätigkeit von Gesetzes wegen
 weiter- oder fortbilden, dann stellt die dafür aufgewendete Ausbildungszeit Arbeitszeit dar.
 Art. 14
 
@@ -366,7 +373,14 @@ gestellte Zeit Arbeitszeit dar.
 gestellte Zeit soweit an die Arbeitszeit anzurechnen, als der Arbeitnehmer oder die
 Arbeitnehmerin tatsächlich zur Arbeit herangezogen wird. Die Wegzeit zu und von
 der Arbeit ist in diesem Fall an die Arbeitszeit anzurechnen.
+
+6
+
+Verordnung 1 zum Arbeitsgesetz
+
 Art. 16
+
+822.111
 
 Verteilung der Arbeitszeit
 (Art. 9–15a, 18–21, 25 Abs. 2, 31 ArG)
@@ -376,13 +390,6 @@ Verteilung der Arbeitszeit
 bei mehrschichtigen Systemen in der Sonntag-/Montagnacht und endet mit dem
 Sonntag. Vorbehalten bleiben die Bestimmungen über den ununterbrochenen
 Betrieb.
-
-6
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
-
 2 Für
 
 den einzelnen Arbeitnehmer oder die einzelne Arbeitnehmerin darf die
@@ -424,7 +431,13 @@ Bemessung der Pausen die durchschnittliche tägliche Arbeitszeit massgebend.
 Betrieb oder ausserhalb des Betriebes, an dem sich der Arbeitnehmer oder die
 Arbeitnehmerin zur Ausführung der ihm bzw. ihr zugewiesenen Arbeit aufzuhalten
 hat.
+
+7
+
+822.111
 Art. 19
+
+Arbeitnehmerschutz
 
 Tägliche Ruhezeit
 (Art. 15a, 20 und 6 Abs. 2 ArG)
@@ -435,13 +448,6 @@ kann die zusammenhängende Ruhezeit von 35 Stunden nach Artikel 21 Absatz 2
 einmal auf 24 Stunden verkürzt werden.
 2 Wird die tägliche Ruhezeit nach Artikel 15a Absatz 2 des Gesetzes verkürzt, so
 darf der Arbeitnehmer beim darauf folgenden Arbeitseinsatz nicht zu Überzeiteinsätzen nach Artikel 25 herangezogen werden.
-
-7
-
-822.111
-
-Arbeitnehmerschutz
-
 3 Durch Piketteinsätze nach Artikel 14 darf die tägliche Ruhezeit unterbrochen werden, sie muss jedoch im Anschluss an den Piketteinsatz im restlichen Umfang nachgewährt werden. Kann durch die Piketteinsätze eine minimale Ruhezeit von vier
 aufeinander folgenden Stunden nicht erreicht werden, so muss im Anschluss an den
 letzten Einsatz die tägliche Ruhezeit von 11 Stunden nachgewährt werden.
@@ -491,6 +497,13 @@ Feiertagsarbeit
 
 1 Wöchentlicher Ruhetag ist grundsätzlich der Sonntag.
 2 Der wöchentliche Ruhetag und die tägliche Ruhezeit müssen zusammen mindestens 35 aufeinanderfolgende Stunden ergeben.
+
+8
+
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
+
 3 Muss am Sonntag gearbeitet werden, darf der Arbeitnehmer oder die Arbeitnehme-
 
 rin nicht mehr als an sechs aufeinanderfolgenden Tagen beschäftigt werden. Vorbehalten bleiben die Bestimmungen über den ununterbrochenen Betrieb.
@@ -501,12 +514,6 @@ die in ihre Ferienzeit fallen, nicht an die gesetzlich vorgeschriebenen freien S
 
 mit der täglichen Ruhezeit 35 aufeinanderfolgende Stunden auf; er hat in jedem Fall
 den Zeitraum von 6 Uhr bis 20 Uhr zu umfassen.
-8
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
-
 6 Der Ersatzruhetag darf nicht auf einen Tag fallen, an dem der Arbeitnehmer oder
 
 die Arbeitnehmerin üblicherweise seinen bzw. ihren Ruhetag oder freien Tag
@@ -550,7 +557,13 @@ Absatz 1 oder 2 ohne Bewilligung anordnen, wenn nicht nach einem bewilligungspfl
 4 Ist ein Arbeitsverhältnis befristet, so ist die durchschnittliche wöchentliche Höchst-
 
 arbeitszeit nach Absatz 1 oder 2 während der Dauer des Arbeitsverhältnisses einzuhalten, sofern dieses weniger lang als die in den Absätzen 1 und 2 genannten Ausgleichszeiträume dauert.
+
+9
+
+822.111
 Art. 23
+
+Arbeitnehmerschutz
 
 Verkürzung der wöchentlichen Höchstarbeitszeit
 (Art. 9 und 11 i.V.m. Art. 20 und 20a ArG)
@@ -562,13 +575,7 @@ Feiertage auf einen Werktag fallen, an dem der Arbeitnehmer oder die Arbeitnehme
 
 stellten gesetzlichen Feiertag arbeiten, ist die anteilsmässige Verkürzung der
 wöchentlichen Höchstarbeitszeit in der Woche anzurechnen, in welcher der Ersatzruhetag für den Feiertag gewährt wird.
-
-9
-
-822.111
 Art. 24
-
-Arbeitnehmerschutz
 
 Ausgleich ausfallender Arbeitszeit
 (Art. 11 i.V.m. 15, 15a, 18, 20 und 20a ArG)
@@ -611,8 +618,11 @@ Sonderfälle
 
 der zulässigen täglichen Arbeitsdauer geleistet werden, wenn es sich um vorübergehende Arbeiten in Notfällen handelt, die unabhängig vom Willen der Betroffenen
 eintreten und deren Folgen nicht auf andere zumutbare Weise beseitigt werden können, besonders wenn:
-
 10
+
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
 
 a.
 
@@ -631,10 +641,6 @@ die Aufrechterhaltung des Betriebes unabdingbar sind, wegen schwerwiegender Stö
 d.
 
 Betriebsstörungen infolge unmittelbarer Einwirkung höherer Gewalt vermieden oder behoben werden müssen;
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
 
 e.
 
@@ -683,6 +689,12 @@ Bedürfnissen von Kunden die Erbringung von zeitlich begrenzten Arbeitseinsätze
 2 Ein dringendes Bedürfnis für Nachtarbeit im Sinn von Artikel 17 Absatz 4 des
 
 Gesetzes liegt vor, wenn Betriebe mit einem zweischichtigen Arbeitszeitsystem:
+11
+
+822.111
+
+Arbeitnehmerschutz
+
 a.
 
 aus Gründen der täglichen Auslastung regelmässig auf eine Betriebszeit von
@@ -697,12 +709,7 @@ c.
 dadurch die Leistung von weiterer Nachtarbeit zwischen 24 Uhr und 5 Uhr
 vermieden werden kann.
 
-11
-
-822.111
 Art. 28
-
-Arbeitnehmerschutz
 
 Unentbehrlichkeit von Nacht- und Sonntagsarbeit
 (Art. 17, 19 und 24 ArG)
@@ -757,6 +764,12 @@ bei denen das Bedürfnis dauernd oder in der Nacht oder am Sonntag besonders her
 
 verfahren vermutet.
 
+12
+
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
+
 6. Abschnitt: Besondere Formen der Nachtarbeit
 Art. 29
 
@@ -768,14 +781,8 @@ Verlängerte Dauer der Nachtarbeit
 10 Stunden im Zeitraum von 12 Stunden zulässig, sofern:
 a.
 
-12
-
 für den Arbeitnehmer oder die Arbeitnehmerin keine erhöhten Risiken
 bezüglich chemischer, biologischer und physikalischer Einwirkungen bestehen;
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
 
 b.
 
@@ -818,11 +825,26 @@ Nachtarbeit ohne Wechsel mit Tagesarbeit
 
 1 Nachtarbeit von mehr als sechs Wochen bis höchstens zwölf Wochen ohne Wech-
 
-sel mit Tagesarbeit nach Artikel 25 Absatz 3 des Gesetzes ist zulässig, sofern:9
-a.10 sie aus betrieblichen Gründen unentbehrlich ist oder die Mehrheit der betroffenen Arbeitnehmer und Arbeitnehmerinnen schriftlich um einen Verzicht
+sel mit Tagesarbeit nach Artikel 25 Absatz 3 des Gesetzes ist zulässig, sofern:10
+a.11 sie aus betrieblichen Gründen unentbehrlich ist oder die Mehrheit der betroffenen Arbeitnehmer und Arbeitnehmerinnen schriftlich um einen Verzicht
 auf den Wechsel zwischen Tages- und Nachtarbeit ersucht, weil ihnen der
 Wechsel insbesondere aus persönlichen oder familiären Gründen nicht
 zumutbar ist;
+
+10
+11
+
+Fassung gemäss Ziff. I der v vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3111).
+Fassung gemäss Ziff. I der v vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3111).
+
+13
+
+822.111
+
+Arbeitnehmerschutz
+
 b.
 
 der Arbeitnehmer oder die Arbeitnehmerin schriftlich sein bzw. ihr Einverständnis erklärt hat; und
@@ -838,35 +860,22 @@ von mehr als zwölf Wochen ohne Wechsel mit Tagesarbeit nach
 Artikel 25 Absatz 3 des Gesetzes ist zulässig, sofern:
 a.
 
-9
-10
-
 sie aus betrieblichen Gründen unentbehrlich ist oder die Mehrheit der betroffenen Arbeitnehmer und Arbeitnehmerinnen schriftlich um einen Verzicht
 auf den Wechsel zwischen Tages- und Nachtarbeit ersucht, weil ihnen der
-
-Fassung gemäss Ziff. I der v vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3111).
-Fassung gemäss Ziff. I der v vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3111).
-
-13
-
-822.111
-
-Arbeitnehmerschutz
-
 Wechsel insbesondere aus persönlichen oder familiären Gründen nicht
 zumutbar ist;
+
 b.
 
 der Arbeitnehmer oder die Arbeitnehmerin schriftlich sein bzw. ihr Einverständnis erklärt hat; und
 
 c.
 
-die Voraussetzungen nach Artikel 29 Absatz 1 Buchstaben a–d erfüllt sind.11
+die Voraussetzungen nach Artikel 29 Absatz 1 Buchstaben a–d erfüllt sind.12
 
-2bis Betriebliche Unentbehrlichkeit nach den Absätzen 1 Buchstabe a und 2 Buchstabe a liegt vor, wenn:
+2bis Betriebliche Unentbehrlichkeit nach den Absätzen 1 Buchstabe a und 2 Buch-
 
+stabe a liegt vor, wenn:
 a.
 
 es sich um Nachtarbeit handelt, für die es keine entsprechende Arbeit im
@@ -875,7 +884,7 @@ Tages- und Abendzeitraum gibt; oder
 b.
 
 auf dem üblichen Arbeitsmarkt nicht genügend qualifiziertes Personal für
-Wechselschichten rekrutiert werden kann.12
+Wechselschichten rekrutiert werden kann.13
 
 3 Arbeitnehmer und Arbeitnehmerinnen in Nachtarbeit nach Absatz 2 dürfen:
 
@@ -889,7 +898,9 @@ b.
 
 an ihren freien Tagen keine Überzeitarbeit nach Artikel 25 leisten.
 
-4 Auf Arbeitnehmer und Arbeitnehmerinnen, die höchstens für eine Randstunde
+4 Auf
+
+Arbeitnehmer und Arbeitnehmerinnen, die höchstens für eine Randstunde
 zwischen 5 Uhr und 6 Uhr oder 23 Uhr und 24 Uhr dauernd Nachtarbeit leisten, sind
 die Voraussetzungen und die Bedingungen nach den Absätzen 1–3 nicht anwendbar.
 
@@ -902,17 +913,8 @@ Lohn- und Zeitzuschlag bei Nachtarbeit
 1 Dauernde oder regelmässig wiederkehrende Nachtarbeit leistet ein Arbeitnehmer,
 
 der in 25 und mehr Nächten pro Kalenderjahr zum Einsatz gelangt.
-2 Der Zeitzuschlag ist ab dem ersten Nachteinsatz zu gewähren. Er berechnet sich
-
-auf Grund der tatsächlich geleisteten Arbeitszeit.
-3 Stellt sich erst im Verlaufe eines Kalenderjahres heraus, dass ein Arbeitnehmer
-
-wider Erwarten Nachtarbeit in mehr als 25 Nächten pro Kalenderjahr zu leisten hat,
-so muss der Lohnzuschlag von 25 Prozent für die ersten 25 Nächte nicht in den
-Zeitzuschlag umgewandelt werden.
-
-11
 12
+13
 
 14
 
@@ -923,9 +925,17 @@ Eingefügt durch Ziff. I der v vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 
 Verordnung 1 zum Arbeitsgesetz
 
-Art. 32
-
 822.111
+
+2 Der Zeitzuschlag ist ab dem ersten Nachteinsatz zu gewähren. Er berechnet sich
+
+auf Grund der tatsächlich geleisteten Arbeitszeit.
+3 Stellt sich erst im Verlaufe eines Kalenderjahres heraus, dass ein Arbeitnehmer
+
+wider Erwarten Nachtarbeit in mehr als 25 Nächten pro Kalenderjahr zu leisten hat,
+so muss der Lohnzuschlag von 25 Prozent für die ersten 25 Nächte nicht in den
+Zeitzuschlag umgewandelt werden.
+Art. 32
 
 Ausnahmen vom Zeitzuschlag
 (Art. 17b Abs. 3 und 4, Art. 26 ArG)
@@ -978,7 +988,6 @@ die Vorschriften der Bundesgesetzgebung über die Alters- und Hinterlassenenvers
 
 Ausrichtung von Lohnzuschlägen anwendbar, so ist der für den Arbeitnehmer oder
 die Arbeitnehmerin günstigste Zuschlag auszurichten.
-
 15
 
 822.111
@@ -1009,7 +1018,7 @@ a.
 
 die einzelne Schichtdauer darf 10 Stunden, Pausen inbegriffen, nicht überschreiten;
 
-b.13 der Schichtwechsel hat von der Früh- zur Spät- und von dieser zur Nachtschicht (Vorwärtsrotation) zu erfolgen; eine Rückwärtsrotation ist ausnahmsweise zulässig, wenn die Mehrheit der betroffenen Arbeitnehmer oder
+b.14 der Schichtwechsel hat von der Früh- zur Spät- und von dieser zur Nachtschicht (Vorwärtsrotation) zu erfolgen; eine Rückwärtsrotation ist ausnahmsweise zulässig, wenn die Mehrheit der betroffenen Arbeitnehmer oder
 Arbeitnehmerinnen schriftlich darum ersucht;
 c.
 
@@ -1023,7 +1032,7 @@ Verzicht auf den Schichtwechsel bei Tages- und Abendarbeit
 
 Auf den Schichtwechsel kann verzichtet werden, sofern:
 
-13
+14
 
 16
 
@@ -1307,9 +1316,10 @@ vorübergehende Arbeitszeitbewilligungen, die kantonsübergreifende Tatbestände
 
 Gesetz oder in einer Verordnung vorgesehenen Voraussetzungen abhängig gemacht werden. Sie darf auch keine anderen Auflagen enthalten, als im Gesetz oder in einer Verordnung vorgesehen sind.
 
-5 Das Bundesamt stellt seine Bewilligungen den Standortkantonen der Betriebe zu;
+5 Das SECO stellt seine Bewilligungen den Standortkantonen der Betriebe zu; gleich
 
-gleich verfahren die Kantone bei Bewilligungen, die kantonsübergreifende Tatbestände regeln.
+verfahren die Kantone bei Bewilligungen, die kantonsübergreifende Tatbestände
+regeln.
 
 3. Kapitel: Massnahmen bei Nachtarbeit
 1. Abschnitt: Medizinische Untersuchung und Beratung
@@ -1322,8 +1332,8 @@ Begriff der medizinischen Untersuchung und Beratung
 
 zustandes des betroffenen Arbeitnehmers oder der Arbeitnehmerin. Der Umfang
 richtet sich nach der Art der auszuübenden Tätigkeit und den Gefährdungen am
-Arbeitsplatz. Das Bundesamt gibt für die medizinische Untersuchung und Beratung
-einen Leitfaden heraus.
+Arbeitsplatz. Das SECO gibt für die medizinische Untersuchung und Beratung einen
+Leitfaden heraus.
 2 Die medizinische Untersuchung nach den Artikeln 29, 30 und 45 ist von einem
 
 Arzt oder einer Ärztin vorzunehmen, der oder die sich mit dem Arbeitsprozess, den
@@ -1444,8 +1454,11 @@ d.
 
 Arbeitnehmer und Arbeitnehmerinnen mit Erziehungs- oder Betreuungspflichten nach Artikel 36 des Gesetzes zu unterstützen, damit sie diese Aufgaben selber oder durch Dritte wahrnehmen können.
 
-4. Kapitel:14 …
-Art. 47-59
+4. Kapitel:
+
+…
+
+Art. 47-5915
 
 5. Kapitel: Sonderschutz von Frauen
 1. Abschnitt: Beschäftigung bei Mutterschaft
@@ -1461,7 +1474,7 @@ liche Dauer der täglichen Arbeit hinaus beschäftigt werden, jedoch keinesfalls
 2 Für das Stillen im ersten Lebensjahr ist die Stillzeit wie folgt an die Arbeitszeit
 
 anzurechnen:
-14
+15
 
 22
 
@@ -1560,12 +1573,11 @@ h.
 Arbeiten in Arbeitszeitsystemen, die erfahrungsgemäss zu einer starken
 Belastung führen.
 
-4 Das Eidgenössische Volkswirtschaftsdepartement legt in einer Verordnung fest,
+4 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)16
 
-wie die in Absatz 3 aufgeführten gefährlichen und beschwerlichen Arbeiten zu
-beurteilen sind. Überdies definiert es Stoffe, Mikroorganismen und Arbeiten, die auf
-Grund der Erfahrung und dem Stand der Wissenschaft mit einem besonderen hohen
-Gefahrenpotenzial für Mutter und Kind verbunden sind und die bei jeder Beschäftigung von schwangeren Frauen und stillenden Müttern verboten sind.
+legt in einer Verordnung fest, wie die in Absatz 3 aufgeführten gefährlichen und
+beschwerlichen Arbeiten zu beurteilen sind. Überdies definiert es Stoffe, Mikroorganismen und Arbeiten, die auf Grund der Erfahrung und dem Stand der Wissenschaft mit einem besonderen hohen Gefahrenpotenzial für Mutter und Kind verbunden sind und die bei jeder Beschäftigung von schwangeren Frauen und stillenden
+Müttern verboten sind.
 Art. 63
 
 Risikobeurteilung und Unterrichtung
@@ -1574,7 +1586,7 @@ Risikobeurteilung und Unterrichtung
 1 Ein Betrieb mit gefährlichen und beschwerlichen Arbeiten für Mutter und Kind
 
 nach Artikel 62 hat die Risikobeurteilung durch eine fachlich kompetente Person
-nach den Grundsätzen der Artikel 11a ff. der Verordnung vom 19. Dezember 198315
+nach den Grundsätzen der Artikel 11a ff. der Verordnung vom 19. Dezember 198317
 über die Verhütung von Unfällen und Berufskrankheiten und den spezifischen Vorschriften über den Beizug von fachlich kompetenten Personen bei Mutterschaft vorzunehmen.
 2 Die Risikobeurteilung erfolgt erstmals vor Beginn der Beschäftigung von Frauen
 
@@ -1589,7 +1601,7 @@ die Vorschriften nach Artikel 62 Absatz 4;
 
 b.
 
-die Vorschriften der Verordnung 3 vom 18. August 199316 zum Arbeitsgesetz; und
+die Vorschriften der Verordnung 3 vom 18. August 199318 zum Arbeitsgesetz; und
 
 c.
 
@@ -1600,11 +1612,15 @@ und Berufskrankheiten.
 
 lichen Arbeiten über die mit der Schwangerschaft und der Mutterschaft in Zusammenhang stehenden Gefahren und Massnahmen rechtzeitig, umfassend und angemessen informiert sowie angeleitet werden.
 
-15
 16
+
+17
+18
 
 24
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 SR 832.30
 SR 822.113
 
@@ -1685,7 +1701,7 @@ Vereinbarte oder erlassene Betriebsordnung
 
 1 Als frei gewählt gilt die Arbeitnehmervertretung, wenn die Wahl nach den Grund-
 
-sätzen der Artikel 5–7 des Mitwirkungsgesetzes vom 17. Dezember 199317 erfolgt
+sätzen der Artikel 5–7 des Mitwirkungsgesetzes vom 17. Dezember 199319 erfolgt
 ist.
 2 Wird die Betriebsordnung vom Arbeitgeber erlassen, so ist der Entwurf
 
@@ -1700,7 +1716,7 @@ Bekanntmachung der Betriebsordnung
 1 Die Betriebsordnung ist im Betrieb gut sichtbar anzuschlagen oder den Arbeitneh-
 
 mern oder Arbeitnehmerinnen auszuhändigen.
-2 Die Betriebsordnung ist der kantonalen Behörde zuzustellen.18
+2 Die Betriebsordnung ist der kantonalen Behörde zuzustellen.20
 
 2. Abschnitt:
 Weitere Pflichten gegenüber Arbeitnehmern und Arbeitnehmerinnen
@@ -1718,8 +1734,8 @@ zwei Wochen vor einem geplanten Einsatz mit neuen Arbeitszeiten.
 sind die Vorschriften des Gesetzes und dieser Verordnung über den Jugendschutz,
 die Mutterschaft und die zu gewährenden Ausgleichsruhezeiten für geleistete Nachtarbeit.
 
-17
-18
+19
+20
 
 26
 
@@ -1858,13 +1874,13 @@ für nicht in der Schweiz geborene Ausländer und Ausländerinnen von der zustä
 1. Abschnitt: Bund
 Art. 75
 
-Bundesamt
+SECO
 (Art. 42 Abs. 3 ArG)
 
-1 Das Bundesamt ist die Fachstelle des Bundes für den Arbeitnehmerschutz. Es hat
+1 Das SECO ist die Fachstelle des Bundes für den Arbeitnehmerschutz. Es hat na-
 
-namentlich folgende Aufgaben:19
-19
+mentlich folgende Aufgaben:21
+21
 
 28
 
@@ -1921,32 +1937,31 @@ j.
 
 Es führt das Plangenehmigungsverfahren nach den Artikeln 7 und 8 des
 Gesetzes im koordinierten Bundesverfahren nach Artikel 62a–62c des
-Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199720
+Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199722
 durch.
 
-2 Soweit es die Aufgaben nach Absatz 1 erfordern, hat das Bundesamt Zutritt zu
+2 Soweit es die Aufgaben nach Absatz 1 erfordern, hat das SECO Zutritt zu allen
 
-allen Betrieben.
-3 Das Bundesamt kann auf Gesuch hin gegen Ersatz der Kosten ganz oder teilweise
+Betrieben.
+3 Das SECO kann auf Gesuch hin gegen Ersatz der Kosten ganz oder teilweise
 
 Aufgaben eines Kantons übernehmen, wenn dieser mangels personeller, fachlicher
 oder sachlicher Mittel seine Aufgaben nicht erfüllen kann.
-4 Für Gesuche, Bewilligungen und Genehmigungen kann das Bundesamt einheit-
+4 Für Gesuche, Bewilligungen und Genehmigungen kann das SECO einheitliche
 
-liche Formulare vorschreiben.
-Art. 7621
+Formulare vorschreiben.
+Art. 7623
 Art. 77
 
-Verfügungen des Bundesamtes und Ersatzmassnahmen
+Verfügungen des SECO und Ersatzmassnahmen
 (Art. 42, 50, 51 und 53 ArG)
 
-1 Das
+1 Das SECO kann in seinem Aufgabenbereich gegenüber dem Arbeitgeber Verfü-
 
-Bundesamt kann in seinem Aufgabenbereich gegenüber dem Arbeitgeber
-Verfügungen erlassen und ihn auffordern, die notwendigen Massnahmen zur Her-
+gungen erlassen und ihn auffordern, die notwendigen Massnahmen zur Her-
 
-20
-21
+22
+23
 
 SR 172.010
 Aufgehoben durch Ziff. I der V vom 6. Juli 2011, mit Wirkung seit 1. Aug. 2011
@@ -1967,9 +1982,8 @@ eine Frist anzusetzen, innert der er den gesetzmässigen Zustand herbeizuführen
 darüber Bericht zu erstatten hat.
 3 Kommt der Arbeitgeber nicht innert der gesetzten Frist den Verfügungen und
 
-angeordneten Massnahmen nach, so ergreift das Bundesamt die zur Durchsetzung
-notwendigen Massnahmen unter Kosten- und Straffolge für den Arbeitgeber.
-4 ...22
+angeordneten Massnahmen nach, so ergreift das SECO die zur Durchsetzung notwendigen Massnahmen unter Kosten- und Straffolge für den Arbeitgeber.
+4 ...24
 
 Art. 78
 
@@ -1977,8 +1991,8 @@ Massnahmen der Oberaufsicht
 (Art. 42 ArG)
 
 Unterlässt die kantonale Vollzugsbehörde eine notwendige Amtshandlung oder
-widersprechen Verfügungen ganz oder teilweise dem Gesetz, so erteilt das Bundesamt die nötigen Weisungen. Ist Gefahr im Verzug oder liegen erhebliche Rechtsgüterverletzungen vor, trifft das Bundesamt von sich aus die nötigen Massnahmen
-zur Herbeiführung des gesetzmässigen Zustandes.
+widersprechen Verfügungen ganz oder teilweise dem Gesetz, so erteilt das SECO
+die nötigen Weisungen. Ist Gefahr im Verzug oder liegen erhebliche Rechtsgüterverletzungen vor, trifft das SECO von sich aus die nötigen Massnahmen zur Herbeiführung des gesetzmässigen Zustandes.
 
 2. Abschnitt: Kantone
 Art. 79
@@ -2004,7 +2018,7 @@ Arbeitgeber, Arbeitnehmer, deren Organisationen sowie weitere Fachorganisationen
 
 2 Die Kantone sorgen dafür, dass:
 
-22
+24
 
 30
 
@@ -2035,17 +2049,16 @@ das Anstellungsverhältnis der Aufsichtspersonen diesen die nötige Stetigkeit
 bei ihrer Beschäftigung erlaubt und die Wahrung ihrer Unabhängigkeit
 gewährleistet.
 
-3 Das Bundesamt erlässt Richtlinien hinsichtlich des Aus- und Weiterbildungsstan-
+3 Das SECO erlässt Richtlinien hinsichtlich des Aus- und Weiterbildungsstandards
 
-dards und der Anzahl der zu beschäftigenden Aufsichtspersonen pro Kanton in
-Abhängigkeit der Anzahl Betriebe und der zu erfüllenden gesetzlichen Aufgaben
-sowie ihrer Komplexität.
+und der Anzahl der zu beschäftigenden Aufsichtspersonen pro Kanton in Abhängigkeit der Anzahl Betriebe und der zu erfüllenden gesetzlichen Aufgaben sowie ihrer
+Komplexität.
 Art. 80
 
 Mitteilungen und Berichterstattung
 (Art. 41 ArG)
 
-1 Die Kantone haben dem Bundesamt mitzuteilen:
+1 Die Kantone haben dem SECO mitzuteilen:
 
 a.
 
@@ -2066,18 +2079,16 @@ d.
 
 Entscheide über Verwaltungsmassnahmen, Strafurteile und Einstellungsbeschlüsse in vollständiger und begründeter Ausfertigung.
 
-2 Die Kantone liefern dem Bundesamt jährlich die für die Berichterstattung an das
+2 Die Kantone liefern dem SECO jährlich die für die Berichterstattung an das inter-
 
-internationale Arbeitsamt sowie die zur Wahrnehmung der Oberaufsicht nötigen
-Angaben.
-3 Die vom Bundesamt verlangten Angaben sind diesem innert drei Monaten nach
-
-Ablauf des Berichtsjahres einzureichen.
+nationale Arbeitsamt sowie die zur Wahrnehmung der Oberaufsicht nötigen Angaben.
+3 Die vom SECO verlangten Angaben sind diesem innert drei Monaten nach Ablauf
+des Berichtsjahres einzureichen.
 4 Die
 
-kantonale Behörde hat dem Bundesamt eine Ausfertigung der erteilten
+kantonale Behörde hat dem SECO eine Ausfertigung der erteilten
 Arbeitszeitbewilligungen zuzustellen und ihm Kenntnis zu geben von ihren Verfügungen und Massnahmen, die sie nach den Artikeln 51 Absätze 2 und 3 sowie 52
-und 53 des Gesetzes getroffen hat.23
+und 53 des Gesetzes getroffen hat.25
 
 3. Abschnitt: Eidgenössische Arbeitskommission
 Art. 81
@@ -2086,7 +2097,7 @@ Art. 81
 
 mission sind vertreten:
 a.
-23
+25
 
 die Kantone mit zwei Mitgliedern;
 Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
@@ -2108,7 +2119,7 @@ die Arbeitgeberverbände und die Arbeitnehmerverbände mit je sieben Mitgliedern
 
 d.
 
-die Frauenorganisationen mit einem Mitglied.24
+die Frauenorganisationen mit einem Mitglied.26
 
 2 Den Vorsitz führt der Direktor oder die Direktorin für Arbeit im Staatssekretariat
 
@@ -2119,9 +2130,9 @@ den Amtsperiode gewählt.
 4 Die Kommission kann für die Behandlung bestimmter Fragen Ausschüsse bestel-
 
 len und Sachverständige beiziehen.
-5 Das Geschäftsreglement der Kommission wird in ihrem Einvernehmen vom Eid-
+5 Das Geschäftsreglement der Kommission wird in ihrem Einvernehmen vom WBF
 
-genössischen Volkswirtschaftsdepartement erlassen.
+erlassen.
 
 8. Kapitel: Datenschutz und Datenverwaltung
 1. Abschnitt: Schweigepflicht, Datenbekanntgabe und Auskunftsrecht
@@ -2155,7 +2166,7 @@ zichtet werden, wenn die Gefahr besteht, dass Rechtsansprüche oder wichtige Int
 allein zu statistischen Zwecken des Bundesamtes für Statistik, sofern sich dieses für
 die nachgefragten Informationen auf eine gesetzliche Grundlage mit klar umschrie-
 
-24
+26
 
 32
 
@@ -2186,14 +2197,14 @@ schützenswerte Personendaten bekannt gegeben werden, wenn ein öffentliches ode
 ein erhebliches privates Interesse geltend gemacht werden kann.
 
 2. Abschnitt: Informations- und Dokumentationssysteme
-Art. 8525
+Art. 8527
 
 Informations- und Dokumentationssystem des Bundes
 (Art. 44b ArG, Art. 96 UVG))
 
-1 Das Bundesamt führt im Rahmen seiner Aufsichts- und Vollzugstätigkeiten ein
+1 Das SECO führt im Rahmen seiner Aufsichts- und Vollzugstätigkeiten ein automa-
 
-automatisiertes Informations- und Dokumentationssystem für:
+tisiertes Informations- und Dokumentationssystem für:
 a.
 
 die Arbeitszeitbewilligungen;
@@ -2239,7 +2250,7 @@ das Datum der Aufnahme in das System sowie das Datum der Löschung.
 
 3 Das System kann außerdem enthalten:
 
-25
+27
 
 Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
 
@@ -2266,7 +2277,7 @@ d.
 
 Verfügungen, Risikobeurteilungen, Gutachten, Anzeigen und Strafurteile.
 
-Art. 8626
+Art. 8628
 
 Informations- und Dokumentationssysteme der Kantone
 (Art. 44b ArG)
@@ -2289,7 +2300,7 @@ c.
 
 Pläne, Planbeschreibungen, Plangenehmigungen und Betriebsbewilligungen.
 
-Art. 8727
+Art. 8729
 
 Datenaustausch und -sicherheit
 Art. 44 Abs. 2, 44a und 44b ArG)
@@ -2297,8 +2308,7 @@ Art. 44 Abs. 2, 44a und 44b ArG)
 1 Die Behörden des Bundes und der Kantone, die für den Vollzug des Gesetzes oder
 
 des UVG zuständig sind, tauschen ihre Daten gegenseitig aus, soweit es für die
-Erfüllung ihrer Aufgaben nötig ist. Die kantonale Behörde teilt dem Bundesamt
-insbesondere die Daten nach Artikel 86 Absatz 2 Buchstaben a und b umgehend mit.
+Erfüllung ihrer Aufgaben nötig ist. Die kantonale Behörde teilt dem SECO insbesondere die Daten nach Artikel 86 Absatz 2 Buchstaben a und b umgehend mit.
 2 Die Behörden des Bundes und der Kantone können ihre automatisierten Informa-
 
 tions- und Dokumentationssysteme verknüpfen.
@@ -2307,15 +2317,16 @@ tions- und Dokumentationssysteme verknüpfen.
 gewähren einander, wo eine solche Verknüpfung besteht, den Zugriff im
 Abrufverfahren auf alle nicht besonders schützenswerten Personendaten.
 
-4 Das Bundesamt und die Kantone ergreifen die erforderlichen Massnahmen, damit
+4 Das
 
+SECO und die Kantone ergreifen die erforderlichen Massnahmen, damit
 unbefugte Dritte nicht auf die Daten zugreifen können.
 Art. 88
 
 Eingabe, Mutation und Archivierung von Daten
 (Art. 44b ArG)
 
-1 Die Daten werden für den Bund vom Bundesamt zentral verwaltet; für den Kanton
+1 Die Daten werden für den Bund vom SECO zentral verwaltet; für den Kanton
 
 erfolgt die Verwaltung durch die zuständige Behörde.
 2 Daten, die Personen betreffen, sind fünf Jahre nach Ablauf ihrer Gültigkeit zu ver-
@@ -2323,8 +2334,8 @@ erfolgt die Verwaltung durch die zuständige Behörde.
 nichten, sofern sie nicht dem Bundesarchiv übergeben werden müssen. Für anonymisierte Daten, die zu Zwecken der Planung, Forschung oder Statistik erarbeitet
 worden sind, gilt diese Frist nicht.
 
-26
-27
+28
+29
 
 34
 
@@ -2354,7 +2365,7 @@ richtet sich nach dem Bundesgesetz vom 19. Juni 1992 über den Datenschutz.
 9. Kapitel: Schlussbestimmungen
 1. Abschnitt: Aufhebung bisherigen Rechts
 Art. 91
-Die Verordnung 1 vom 14. Januar 196628 zum Arbeitsgesetz wird aufgehoben.
+Die Verordnung 1 vom 14. Januar 196630 zum Arbeitsgesetz wird aufgehoben.
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 92
@@ -2363,20 +2374,20 @@ Unter altem Recht erlassene Arbeitszeitbewilligungen
 
 Arbeitszeitbewilligungen, die gestützt auf das bisherige Gesetz erlassen worden
 sind, bleiben bis zu ihrem Ablauf in Kraft, jedoch längstens bis am 31. März 2003.
-Art. 9329
+Art. 9331
 
 3. Abschnitt: Inkrafttreten
 Art. 94
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. August 2000 in Kraft.
 2 Die Bestimmungen des 8. Kapitels über den Datenschutz und die Datenverwaltung
 
-(Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 200030 über
+(Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 200032 über
 die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von
 Personendaten in Kraft.
 
-28
-29
 30
+31
+32
 
 [AS 1966 86, 1969 77 Ziff. II Bst. E Ziff. 1 368, 1972 868, 1974 1817, 1977 2367,
 1978 1707, 1979 643, 1989 2483, 2000 187 Art. 22 Abs. 1 Ziff. 8]

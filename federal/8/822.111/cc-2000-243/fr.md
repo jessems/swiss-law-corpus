@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordonnance 1 du 10 mai 2000 relative à la loi sur le travail (OLT 1)"
 short: "OLT 1"
 lang: "fr"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20110801-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi sur le travail
 822.111
 
 (OLT 1)
-du 10 mai 2000 (Etat le 1er août 2011)
+du 10 mai 2000 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 40 de la loi du 13 mars 1964 sur le travail (loi, LTr)1,
@@ -232,9 +232,10 @@ d.
 
 le personnel de l’administration publique d’un Etat étranger et des entreprises étrangères concessionnaires de transports ferroviaires, maritimes et aériens, sous réserve des dérogations résultant d’accords internationaux.
 
-2 Le Secrétariat d’Etat à l’économie (office fédéral) dresse, en accord avec la Direction du droit international public du Département fédéral des affaires étrangères, la
-liste des organisations qui remplissent les conditions fixées à l’al. 1, let. b et c.
+2 Le Secrétariat d’Etat à l’économie (SECO)8 dresse, en accord avec la Direction du
 
+droit international public du Département fédéral des affaires étrangères, la liste des
+organisations qui remplissent les conditions fixées à l’al. 1, let. b et c.
 Art. 9
 
 Fonction dirigeante élevée
@@ -253,19 +254,26 @@ Activité scientifique
 
 cer une activité scientifique quiconque jouit d’une grande liberté dans les domaines
 de la définition des objectifs, de l’exécution et de la répartition de cette activité.
+
+8
+
+4
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette mod. dans tout le texte.
+
+O 1 relative à la loi sur le travail
+
+822.111
+
 2 Le terme de recherche s’applique, outre à la recherche fondamentale, à la recher-
 
 che appliquée, mais n’englobe pas leur application pratique, à savoir le développement et la production.
 3 Le personnel technique et le personnel administratif engagés dans la recherche sont
 
 soumis aux dispositions de la loi et de ses ordonnances concernant la durée du travail et du repos.
-4
-
-O 1 relative à la loi sur le travail
-
 Art. 11
-
-822.111
 
 Activité artistique indépendante
 (art. 3, let. d, LTr)
@@ -278,7 +286,7 @@ Art. 12
 Médecins-assistants, éducateurs et assistants sociaux
 (art. 3, let. e, LTr)
 
-1 …8
+1 …9
 2 Sont réputées éducateurs les personnes ayant achevé une formation pédagogique
 
 spécialisée reconnue ou une formation de base suivie d’une formation complémentaire équivalente.
@@ -307,20 +315,20 @@ ainsi occasionné par rapport au trajet ordinaire est réputé temps de travail.
 les limites du travail quotidien ou la durée maximale du travail hebdomadaire; dans
 ce cas, le repos quotidien de 11 heures ne commence qu’à l’arrivée du travailleur à
 son domicile.
-4 Le temps qu’un travailleur consacre à une formation complémentaire ou continue,
-
-soit sur ordre de l’employeur, soit, en vertu de la loi, parce que son activité professionnelle l’exige, est réputé temps de travail.
-
-8
+9
 
 Abrogé par le ch. I de l’O du 7 avril 2004, avec effet au 1er janv. 2005 (RO 2004 2411).
 
 5
 
 822.111
-Art. 14
 
 Protection des travailleurs
+
+4 Le temps qu’un travailleur consacre à une formation complémentaire ou continue,
+
+soit sur ordre de l’employeur, soit, en vertu de la loi, parce que son activité professionnelle l’exige, est réputé temps de travail.
+Art. 14
 
 Service de piquet
 a. Principe
@@ -374,10 +382,6 @@ Répartition de la durée du travail
 dimanche au lundi pour les systèmes d’organisation du travail en plusieurs équipes,
 et se termine le dimanche. Sont réservées les dispositions concernant le travail
 continu.
-2 La semaine de travail n’excède pas, pour le travailleur, cinq jours et demi de tra-
-
-vail. Elle peut être étendue à six jours, pour autant que le cumul des demi-journées
-de congé hebdomadaire s’effectue, pour quatre semaines au plus, avec le consentement du travailleur.
 
 6
 
@@ -385,6 +389,10 @@ O 1 relative à la loi sur le travail
 
 822.111
 
+2 La semaine de travail n’excède pas, pour le travailleur, cinq jours et demi de tra-
+
+vail. Elle peut être étendue à six jours, pour autant que le cumul des demi-journées
+de congé hebdomadaire s’effectue, pour quatre semaines au plus, avec le consentement du travailleur.
 3 La durée hebdomadaire du travail peut être répartie uniformément ou différemment
 sur les jours de la semaine et entre les travailleurs ou groupes de travailleurs.
 
@@ -435,15 +443,16 @@ de la période de travail suivante.
 3 Le repos quotidien peut être interrompu par des interventions effectuées dans le
 
 cadre du service de piquet selon l’art. 14, pour autant que lui succède immédiatement la fraction de repos restante. Si la durée du repos s’en trouve réduite à moins
-de 4 heures consécutives, un repos quotidien de 11 heures consécutives succède
-immédiatement à la dernière intervention.
 
 7
 
 822.111
-Art. 20
 
 Protection des travailleurs
+
+de 4 heures consécutives, un repos quotidien de 11 heures consécutives succède
+immédiatement à la dernière intervention.
+Art. 20
 
 Demi-journée de congé hebdomadaire
 (art. 21 LTr)
@@ -834,8 +843,8 @@ Travail de nuit sans alternance avec un travail de jour
 1 Le travail de nuit pendant une période de plus de six semaines mais ne dépassant
 
 pas douze semaines sans alternance avec un travail de jour au sens de l’art. 25, al. 3,
-de la loi est admis pour autant:9
-a.10 qu’il soit indispensable pour des raisons d’exploitation ou que la majorité
+de la loi est admis pour autant:10
+a.11 qu’il soit indispensable pour des raisons d’exploitation ou que la majorité
 des travailleurs concernés demandent par écrit que l’on renonce à l’alternance entre travail de jour et travail de nuit parce que l’alternance n’est pour
 eux pas acceptable, en particulier pour des raisons personnelles ou familiales;
 b.
@@ -862,16 +871,16 @@ que le travailleur y ait consenti par écrit, et
 
 c.
 
-que les conditions fixées à l’art. 29, al. 1, let. a à d, soient remplies. 11
+que les conditions fixées à l’art. 29, al. 1, let. a à d, soient remplies. 12
 
 2bis Il y a indispensabilité pour des raisons d’exploitation au sens des al. 1, let. a, et
 
 2, let. a:
 a.
 
-9
 10
 11
+12
 
 lorsqu’il s’agit d’un travail de nuit pour lequel il n’existe pas de travail de
 jour et du soir correspondant; ou
@@ -890,7 +899,7 @@ b.
 
 Protection des travailleurs
 
-lorsqu’il n’est pas possible de recruter sur le marché du travail habituel suffisamment de personnel qualifié pour constituer des équipes travaillant en alternance. 12
+lorsqu’il n’est pas possible de recruter sur le marché du travail habituel suffisamment de personnel qualifié pour constituer des équipes travaillant en alternance. 13
 
 3 Les travailleurs occupés de nuit selon l’al. 2:
 
@@ -941,7 +950,7 @@ supplémentaire
 pas dû lorsque la durée maximale du travail hebdomadaire fixée par le système
 d’organisation du temps de travail propre à l’entreprise n’excède pas, pour un emploi à temps complet:
 
-12
+13
 
 14
 
@@ -1030,12 +1039,12 @@ Protection des travailleurs
 
 4 Les systèmes d’exploitation comportant trois équipes ou plus à la totalité desquel-
 
-les le travailleur participe successivement sont soumis aux exigences suivantes:13
+les le travailleur participe successivement sont soumis aux exigences suivantes:14
 a.
 
 la durée d’un poste n’excède pas 10 heures, pauses incluses;
 
-b. 14 la rotation des équipes s’effectue du matin vers le soir, et du soir vers la nuit
+b. 15 la rotation des équipes s’effectue du matin vers le soir, et du soir vers la nuit
 (rotation vers l’avant); la rotation en sens inverse est admise à titre exceptionnel si la majorité des travailleurs concernés en font la demande par écrit;
 c.
 
@@ -1088,8 +1097,8 @@ tomber un dimanche et inclure au moins la période comprise entre 6 h et 16 h.
 2 Pour autant que le dimanche couvre la période comprise entre le samedi à 23 h et
 le dimanche à 23 h, le nombre de dimanches de repos peut être abaissé:
 
-13
 14
+15
 
 16
 
@@ -1328,9 +1337,9 @@ lequel l’entreprise a son siège.
 
 par la loi ou par une ordonnance. Le permis ne peut imposer aucune charge qui ne
 soit prescrite par la loi ou par une ordonnance.
-5 L’office fédéral communique les permis relevant de sa compétence aux cantons
+5 Le SECO communique les permis relevant de sa compétence aux cantons dans
 
-dans lesquels les entreprises ont leur siège; les cantons font de même pour les permis
+lesquels les entreprises ont leur siège; les cantons font de même pour les permis
 portant sur des éléments de fait empiétant sur d’autres cantons.
 
 19
@@ -1353,8 +1362,8 @@ Définition de l’examen médical et des conseils
 1 L’examen médical comporte un contrôle de base de l’état de santé du travailleur.
 
 Son envergure est déterminée par la nature de l’activité à exercer et par les risques
-que présente le poste de travail. L’office fédéral publie un descriptif de l’examen
-médical et des conseils.
+que présente le poste de travail. Le SECO publie un descriptif de l’examen médical
+et des conseils.
 2 L’examen médical prévu aux art. 29, 30 et 45 est confié à un médecin ayant acquis
 
 les connaissances nécessaires sur les procédés de travail, les conditions de travail
@@ -1467,10 +1476,13 @@ d’assumer eux-mêmes ces charges ou de les confier à des tiers.
 
 822.111
 
+Chapitre 4
+
 Protection des travailleurs
 
-Chapitre 415 …
-Art. 47 à 59
+…
+
+Art. 47 à 5916
 
 Chapitre 5
 Section 1
@@ -1530,11 +1542,11 @@ Activités dangereuses ou pénibles en cas de grossesse et de maternité
 1 L’employeur n’est autorisé à affecter des femmes enceintes, des accouchées ou des
 
 mères qui allaitent à des travaux dangereux ou pénibles que lorsque l’inexistence de
-15
+16
 
 22
 
-Abrogé par l’art. 22 de l’O du 28 sept. 2007 sur la protection des jeunes travailleurs,
+Abrogés par l’art. 22 de l’O du 28 sept. 2007 sur la protection des jeunes travailleurs,
 avec effet au 1er janv. 2008 (RO 2007 4959).
 
 O 1 relative à la loi sur le travail
@@ -1589,11 +1601,13 @@ h.
 des travaux reposant sur un système d’organisation du temps de travail dont
 l’expérience a révélé les fortes contraintes.
 
-4 Le Département fédéral de l’économie définit par voie d’ordonnance les critères
+4 Le Département fédéral de l’économie, de la formation et de la recherche17 définit
+par voie d’ordonnance les critères d’évaluation des activités dangereuses ou pénibles
+au sens de l’al. 3. Il détermine en outre les substances, micro-organismes et activités
+qui, à la lumière de l’expérience et de l’état des connaissances scientifiques, présentent un potentiel de risque particulièrement élevé pour la santé de la mère et de
+l’enfant, et pour lesquels tout contact au cours de la grossesse et de l’allaitement doit
+être interdit.
 
-d’évaluation des activités dangereuses ou pénibles au sens de l’al. 3. Il détermine en
-outre les substances, micro-organismes et activités qui, à la lumière de l’expérience
-et de l’état des connaissances scientifiques, présentent un potentiel de risque particulièrement élevé pour la santé de la mère et de l’enfant, et pour lesquels tout contact au cours de la grossesse et de l’allaitement doit être interdit.
 Art. 63
 
 Analyse de risques; information
@@ -1603,14 +1617,15 @@ Analyse de risques; information
 
 pour l’enfant au sens de l’art. 62 est, en cas de maternité d’une travailleuse, tenue de
 confier l’analyse de risques qui s’impose à un spécialiste au sens des art. 11a ss de
-l’ordonnance du 19 décembre 1983 sur la prévention des accidents16 et des prescriptions spécifiques sur l’obligation de faire appel à des spécialistes.
-2 L’analyse de risques précède l’entrée en service de femmes dans une entreprise ou
+l’ordonnance du 19 décembre 1983 sur la prévention des accidents18 et des prescriptions spécifiques sur l’obligation de faire appel à des spécialistes.
 
-partie d’entreprise au sens de l’art. 62, et est répétée lors de toute modification
-importante des conditions de travail.
+17
 
-16
+18
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 RS 832.30
 
 23
@@ -1619,6 +1634,10 @@ RS 832.30
 
 Protection des travailleurs
 
+2 L’analyse de risques précède l’entrée en service de femmes dans une entreprise ou
+
+partie d’entreprise au sens de l’art. 62, et est répétée lors de toute modification
+importante des conditions de travail.
 3 Le résultat de l’analyse de risques, de même que les mesures de protection préconi-
 
 sées par le spécialiste de la sécurité au travail, sont consignés par écrit. L’analyse de
@@ -1630,7 +1649,7 @@ des prescriptions énoncées à l’art. 62, al. 4;
 b.
 
 des prescriptions de l’ordonnance 3 du 18 août 1993 relative à la loi sur le
-travail17;
+travail19;
 
 c.
 
@@ -1678,7 +1697,7 @@ En cas d’impossibilité d’un transfert au sens de l’art. 64, al. 2, toute 
 l’intéressée dans l’entreprise ou la partie de l’entreprise comportant le risque en
 question est interdite.
 
-17
+19
 
 24
 
@@ -1722,7 +1741,7 @@ Règlement établi par convention ou par l’employeur
 
 1 La délégation des travailleurs est réputée librement élue lorsque son élection a lieu
 
-conformément aux art. 5 à 7 de la loi du 17 décembre 1993 sur la participation18.
+conformément aux art. 5 à 7 de la loi du 17 décembre 1993 sur la participation20.
 2 Lorsque l’employeur établit lui-même le règlement d’entreprise, il en affiche le
 
 projet dans l’entreprise, à un endroit bien en vue, ou le distribue aux travailleurs. Il
@@ -1736,7 +1755,7 @@ Communication du règlement
 1 L’employeur affiche le règlement d’entreprise à un endroit bien en vue ou le distri-
 
 bue aux travailleurs.
-2 Le règlement d’entreprise est remis à l’autorité cantonale.19
+2 Le règlement d’entreprise est remis à l’autorité cantonale.21
 
 Section 2
 
@@ -1751,8 +1770,10 @@ la protection
 1 Les travailleurs sont entendus lors de la planification et de la modification des
 
 horaires de travail en vigueur dans l’entreprise, tels qu’horaires usuels, services de
-18
-19
+piquet, plans d’interventions et horaires bénéficiant d’un permis. Les dates
+d’introduction des horaires de travail en vigueur sont communiquées aux travailleurs
+20
+21
 
 RS 822.14
 Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
@@ -1764,8 +1785,6 @@ Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1
 
 Protection des travailleurs
 
-piquet, plans d’interventions et horaires bénéficiant d’un permis. Les dates
-d’introduction des horaires de travail en vigueur sont communiquées aux travailleurs
 suffisamment tôt, en règle générale deux semaines au plus tard avant une intervention prévue sur la base de nouveaux horaires.
 2 Sont réputées dispositions spéciales de protection selon l’art. 47, al. 1, let. b, de la
 
@@ -1910,12 +1929,12 @@ Confédération
 
 Art. 75
 
-Office fédéral
+SECO
 (art. 42, al. 3, LTr)
 
-1 L’office fédéral représente le service de la Confédération auquel ressortit la pro-
+1 Le SECO représente le service de la Confédération auquel ressortit la protection
 
-tection des travailleurs. Il est notamment chargé:20
+des travailleurs. Il est notamment chargé:22
 a.
 
 de contrôler et de coordonner l’application de la loi par les cantons et de
@@ -1965,19 +1984,18 @@ j.
 d’appliquer la procédure d’approbation des plans selon les art. 7 et 8 de la loi
 dans le cadre de la procédure fédérale coordonnée fixée à l’art. 62a à 62c de
 la loi du 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration21.
+l’administration23.
 
-2 Les entreprises donnent à l’office fédéral accès à leurs locaux, pour autant que
+2 Les entreprises donnent au SECO accès à leurs locaux, pour autant que l’exigent
 
-l’exigent les tâches fixées à l’al. 1.
-3 L’office fédéral peut, sur demande et contre remboursement des frais, assumer
+les tâches fixées à l’al. 1.
+3 Le SECO peut, sur demande et contre remboursement des frais, assumer intégra-
 
-intégralement ou partiellement certaines tâches incombant à un canton qui se trouve,
-faute de personnel, de formation ou d’infrastructure, dans l’impossibilité d’y faire
-face.
+lement ou partiellement certaines tâches incombant à un canton qui se trouve, faute
+de personnel, de formation ou d’infrastructure, dans l’impossibilité d’y faire face.
 
-20
-21
+22
+23
 
 28
 
@@ -1989,30 +2007,29 @@ O 1 relative à la loi sur le travail
 
 822.111
 
-4 L’office fédéral peut prescrire l’emploi de formulaires uniformes pour les deman-
+4 Le SECO peut prescrire l’emploi de formulaires uniformes pour les demandes,
 
-des, permis et approbations.
-Art. 7622
+permis et approbations.
+Art. 7624
 Art. 77
 
-Décisions de l’office fédéral et mesures compensatoires
+Décisions du SECO et mesures compensatoires
 (art. 42, 50, 51 et 53 LTr)
 
-1 L’office
+1 Le SECO peut, dans le cadre de ses tâches, prononcer des décisions à l’encontre de
 
-fédéral peut, dans le cadre de ses tâches, prononcer des décisions à
-l’encontre de l’employeur et lui enjoindre de prendre les mesures nécessaires au
-rétablissement de l’ordre légal. S’il y a péril en la demeure, il peut prendre des décisions à titre de mesures provisionnelles.
-
+l’employeur et lui enjoindre de prendre les mesures nécessaires au rétablissement de
+l’ordre légal. S’il y a péril en la demeure, il peut prendre des décisions à titre de
+mesures provisionnelles.
 2 Les décisions prévues à l’al. 1 sont notifiées par écrit; les mesures provisoires sont
 
 confirmées ultérieurement et motivées. Un délai est imparti à l’employeur pour
 appliquer la loi et donner confirmation des mesures prises.
 3 Si l’employeur n’a pas appliqué les décisions ou les mesures prescrites à l’expira-
 
-tion du délai imparti, l’office fédéral ordonne l’exécution aux frais de l’employeur et
-sous réserve de sanctions pénales.
-4 …23
+tion du délai imparti, le SECO ordonne l’exécution aux frais de l’employeur et sous
+réserve de sanctions pénales.
+4 …25
 
 Art. 78
 
@@ -2020,8 +2037,9 @@ Mesures concernant la haute surveillance
 (art. 42 LTr)
 
 Si l’autorité d’exécution cantonale s’abstient d’intervenir ou prend des dispositions
-en partie ou en totalité contraires à la loi, l’office fédéral donne les directives nécessaires. S’il y a péril en la demeure ou atteinte grave à des biens juridiques, l’office
-fédéral prend les mesures nécessaires au respect de la loi.
+en partie ou en totalité contraires à la loi, le SECO donne les directives nécessaires.
+S’il y a péril en la demeure ou atteinte grave à des biens juridiques, le SECO prend
+les mesures nécessaires au respect de la loi.
 
 Section 2
 
@@ -2036,8 +2054,8 @@ Attributions
 
 Confédération, elle incombe aux autorités cantonales, qui sont notamment chargées:
 
-22
-23
+24
+25
 
 a
 
@@ -2086,8 +2104,8 @@ d.
 les conditions d’engagement de ces personnes confèrent à leur activité la
 stabilité requise et garantissent leur indépendance.
 
-3 L’office fédéral édicte des directives fixant d’une part le niveau de la formation de
-base et de la formation complémentaire, et, d’autre part, les effectifs que chacun des
+3 Le SECO édicte des directives fixant d’une part le niveau de la formation de base
+et de la formation complémentaire, et, d’autre part, les effectifs que chacun des
 cantons est tenu d’affecter aux tâches de surveillance, en fonction du nombre
 d’entreprises, du volume et de la complexité des tâches.
 
@@ -2096,7 +2114,7 @@ Art. 80
 Communication et présentation de rapports
 (art. 41 LTr)
 
-1 Les cantons communiquent à l’office fédéral:
+1 Les cantons communiquent au SECO:
 
 a.
 
@@ -2115,19 +2133,21 @@ d.
 
 les décisions concernant les mesures d’ordre administratif, les décisions pénales et les ordonnances de non-lieu en version intégrale et motivée.
 
-2 Les cantons communiquent annuellement à l’office fédéral les données que re-
+2 Les
 
-quiert l’établissement du rapport à l’intention de l’Organisation internationale du
-travail et celles qui sont nécessaires à l’exercice de la haute surveillance.
-3 Les données que requiert l’office fédéral sont communiquées dans les trois mois
+cantons communiquent annuellement au SECO les données que requiert
+l’établissement du rapport à l’intention de l’Organisation internationale du travail et
+celles qui sont nécessaires à l’exercice de la haute surveillance.
 
-qui suivent l’année de référence.
-4 L’autorité cantonale envoie à l’office fédéral un exemplaire des permis concernant
+3 Les données que requiert le SECO sont communiquées dans les trois mois qui
 
-la durée du travail qu’elle a délivrés et l’informe des décisions et mesures prises en
-vertu des art. 51, al. 2 et 3, 52 et 53 de la loi.24
+suivent l’année de référence.
+4 L’autorité cantonale envoie au SECO un exemplaire des permis concernant la
 
-24
+durée du travail qu’elle a délivrés et l’informe des décisions et mesures prises en
+vertu des art. 51, al. 2 et 3, 52 et 53 de la loi.26
+
+26
 
 30
 
@@ -2160,7 +2180,7 @@ sept représentent les associations patronales, et sept les associations de trav
 
 d.
 
-un représente les organisations féminines.25
+un représente les organisations féminines.27
 
 2 Le directeur en charge de la Direction du travail du Secrétariat d’Etat à l’économie
 
@@ -2171,9 +2191,9 @@ cable aux autorités fédérales.
 4 La commission peut instituer des sous-commissions et faire appel au concours
 
 d’experts pour l’étude de questions déterminées.
-5 Le Département fédéral de l’économie édicte un règlement intérieur d’entente avec
+5 Le Département fédéral de l’économie, de la formation et de la recherche édicte un
 
-la commission.
+règlement intérieur d’entente avec la commission.
 
 Chapitre 8 Protection et gestion des données
 Section 1
@@ -2192,7 +2212,7 @@ de la Commission fédérale du travail ainsi qu’aux experts consultés et aux 
 
 écrit de leur obligation de garder le secret à l’égard de tiers.
 
-25
+27
 
 Nouvelle teneur selon le ch. I de l’O du 6 juillet 2011, en vigueur depuis 1er août 2011
 (RO 2002 1347).
@@ -2245,16 +2265,16 @@ Section 2
 
 Systèmes d’information et de documentation
 
-Art. 8526
+Art. 8528
 
 Système d’information et de documentation de la Confédération
 (art. 44b LTr, art. 96 LAA)
 
-1 L’office fédéral exploite, dans le cadre de son activité de surveillance et d’exécu-
+1 Le SECO exploite, dans le cadre de son activité de surveillance et d’exécution, un
 
-tion, un système d’information et de documentation automatisé pour:
+système d’information et de documentation automatisé pour:
 
-26
+28
 
 32
 
@@ -2328,7 +2348,7 @@ d.
 des décisions, des analyses de risques, des expertises, des dénonciations et
 des sanctions pénales.
 
-Art. 8627
+Art. 8629
 
 Systèmes d’information et de documentation des cantons
 (art. 44b LTr)
@@ -2340,7 +2360,7 @@ d’exécution, un système d’information et de documentation sur les entrepri
 industrielles.
 2 Le système contient pour chaque entreprise industrielle:
 
-27
+29
 
 a.
 
@@ -2361,7 +2381,7 @@ Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er 
 33
 
 822.111
-Art. 8728
+Art. 8730
 
 Protection des travailleurs
 
@@ -2373,8 +2393,8 @@ Echange de données et sécurité des données
 autorités de la Confédération et des cantons qui sont compétentes pour
 l’exécution de la loi ou de la LAA s’accordent mutuellement accès à leurs données,
 pour autant que l’accomplissement de leurs tâches l’exige. L’autorité cantonale
-communique sans délai à l’office fédéral en particulier les données visées à l’art. 86,
-al. 2, let. a et b.
+communique sans délai au SECO en particulier les données visées à l’art. 86, al. 2,
+let. a et b.
 
 2 Les autorités de la Confédération et des cantons peuvent connecter leurs systèmes
 
@@ -2382,17 +2402,17 @@ d’information et de documentation automatisés.
 3 Là où une telle connexion existe, elles s’octroient mutuellement la possibilité de
 
 consulter toutes les données non sensibles.
-4 L’office fédéral et les cantons prennent les mesures qui s’imposent pour empêcher
+4 Le SECO et les cantons prennent les mesures qui s’imposent pour empêcher les
 
-les tiers non autorisés d’accéder aux données.
+tiers non autorisés d’accéder aux données.
 Art. 88
 
 Saisie, modification et archivage de données
 (art. 44b LTr)
 
-1 Les données personnelles sont gérées de façon centralisée par l’office fédéral pour
+1 Les données personnelles sont gérées de façon centralisée par le SECO pour la
 
-la Confédération, par l’autorité compétente en la matière pour le canton.
+Confédération, par l’autorité compétente en la matière pour le canton.
 2 Les données personnelles sont, pour autant qu’elles ne doivent pas être transmises
 
 aux Archives fédérales, détruites cinq ans après l’expiration de leur validité. Ce délai
@@ -2412,7 +2432,7 @@ Disposition pénale
 La poursuite pénale pour violation de la protection des données ou infraction à
 l’obligation de renseigner est régie par la loi fédérale du 19 juin 1992 sur la protection des données.
 
-28
+30
 
 34
 
@@ -2430,7 +2450,7 @@ Dispositions finales
 Abrogation du droit en vigueur
 
 Art. 91
-L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail29 est abrogée.
+L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail31 est abrogée.
 
 Section 2
 
@@ -2443,7 +2463,7 @@ droit
 
 Les permis concernant la durée de travail délivrés sur la base de l’ancienne loi conserveront leur validité jusqu’à leur expiration, sans excéder toutefois la date du
 31 mars 2003.
-Art. 9330
+Art. 9332
 
 Section 3
 
@@ -2455,11 +2475,11 @@ Art. 94
 
 des données (art. 83 à 91) entrent en vigueur simultanément avec la loi fédérale du
 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement
-de données personnelles31.
+de données personnelles33.
 
-29
-30
 31
+32
+33
 
 [RO 1966 85 1587 ch. II, 1969 81 ch. II let. E ch. 1 376, 1972 880, 1974 1817,
 1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 al. 1 ch. 8]
