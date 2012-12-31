@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "634.2"
 title: "Verordnung über die Rückerstattung der Verrechnungssteuer"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/129143/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/129145/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22999"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ keitsjahr folgenden Kalenderjahres aufgrund persönlicher Zugehörigkeit der Ste
 mit den Staats- und Gemeindesteuern der an diesem Tag beginnenden
 Steuerperiode verrechnet.
 
-1. 10. 10 - 70
+1. 1. 13 - 79
 
 1
 
@@ -66,14 +66,12 @@ auch auf seinen Rückerstattungsanspruch verlangen.
 Eintritt der
 Mündigkeit
 
-§ 7. Der Rückerstattungsanspruch für das dem Eintritt der Mündigkeit vorangegangene Fälligkeitsjahr ist vom Inhaber der elterlichen
-Gewalt geltend zu machen.
+§ 7. Der Rückerstattungsanspruch für das dem Eintritt der Volljährigkeit6 vorangegangene Fälligkeitsjahr ist vom Inhaber der elterlichen Gewalt geltend zu machen.
 
 Antrag
 
 § 8. 1 Der Antrag auf Rückerstattung ist mit amtlichem Formular
-beim Steueramt der Einschätzungsgemeinde gemäss § 108 Abs. 1
-Steuergesetz vom 8. Juni 19972 für die mit dem Fälligkeitsjahr übereinstimmende Steuerperiode einzureichen.
+beim Steueramt der Einschätzungsgemeinde gemäss § 108 Abs. 1 Steuergesetz vom 8. Juni 19972 für die mit dem Fälligkeitsjahr übereinstimmende Steuerperiode einzureichen.
 2 Für den Antrag auf Rückerstattung gilt die gleiche Einreichungsfrist wie für die Steuererklärung für die mit dem Fälligkeitsjahr übereinstimmende Steuerperiode.
 
 Zeitpunkt der
@@ -105,8 +103,8 @@ Verordnung über die Rückerstattung der Verrechnungssteuer
 
 634.2
 
-§ 11. 1 Übersteigt der Rückerstattungsanspruch die verrechenba- Rückerstattung
-ren Staats- und Gemeindesteuern, erstattet das Gemeindesteueramt in bar
+§ 11. 1 Übersteigt der Rückerstattungsanspruch die verrechen- Rückerstattung
+baren Staats- und Gemeindesteuern, erstattet das Gemeindesteueramt in bar
 den Mehrbetrag in bar zurück.
 2 Die Rückerstattung in bar erfolgt in der Regel erst nach Zustellung der Schlussrechnung für die Staats- und Gemeindesteuern. Vorbehalten bleiben die Fälle, in denen von vornherein angenommen werden kann, dass der Rückerstattungsanspruch auch die definitiven
 Staats- und Gemeindesteuern übersteigen wird.
@@ -115,8 +113,8 @@ noch offenen provisorischen oder definitiven Staats- und Gemeindesteuern verrech
 4 §§ 179 und 180 Steuergesetz vom 8. Juni 19972 sind sinngemäss
 anwendbar.
 § 12. 1 Der Rückerstattungsanspruch wird in der Regel im Ein- Entscheid über
-schätzungsverfahren für die mit dem Fälligkeitsjahr übereinstimmen- den Rückerstattungsanspruch
-de Steuerperiode festgesetzt.
+schätzungsverfahren für die mit dem Fälligkeitsjahr übereinstimmende den Rückerstattungsanspruch
+Steuerperiode festgesetzt.
 2 Der Entscheid wird eröffnet
 a. mit dem Einschätzungsentscheid für die mit dem Fälligkeitsjahr
 übereinstimmende Steuerperiode,
@@ -135,7 +133,7 @@ innert 30 Tagen nach der Eröffnung des Entscheids beim kantonalen und Beschwerd
 Steueramt einzureichen. Über die Einsprache entscheidet das kantonale Steueramt.
 2 Eine Beschwerde gegen den Einspracheentscheid ist innert 30 Tagen nach der Eröffnung des Entscheids bei der kantonalen Rekurskommission einzureichen.
 
-1. 10. 10 - 70
+1. 1. 13 - 79
 
 3
 
@@ -169,8 +167,7 @@ Rückerstattung durch den Kanton und kürzt sie vorsorglich den Anspruch des Kan
 Monaten seit der vorläufigen Kürzung mit besonderem Entscheid die
 zu Unrecht zurückerstattete Verrechnungssteuer vom seinerzeitigen
 Antragsteller zurück.
-2 Das dem Kanton zustehende Recht zur Klage beim Bundesgericht
-gegen eine vorsorgliche Kürzung der Eidgenössischen Steuerverwaltung wird durch das kantonale Steueramt ausgeübt.5
+2 Das dem Kanton zustehende Recht zur Klage beim Bundesgericht gegen eine vorsorgliche Kürzung der Eidgenössischen Steuerverwaltung wird durch das kantonale Steueramt ausgeübt.5
 
 V. Schlussbestimmungen
 Übergangsbestimmung
@@ -205,8 +202,10 @@ LS 631.1.
 4 Vom Bund genehmigt am 9. April 1998.
 5 Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 472; ABl 2010, 1481). In Kraft
 seit 1. August 2010.
+6 Fassung gemäss RRB vom 7. November 2012 (OS 67, 614; ABl 2012-11-16).
+In Kraft seit 1. Januar 2013.
 2
 
-1. 10. 10 - 70
+1. 1. 13 - 79
 
 5
