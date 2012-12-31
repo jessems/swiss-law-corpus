@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "162.7"
 title: "Loi sur la magistrature de l'ordre judiciaire et la surveillance des autorités judiciaires"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63280/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/63283/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12061"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des autorités judiciaires (LMSA)
 
 Etat au
 er
-1 janvier 2011
+1 janvier 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 46, 59, 83 et 84 de la Constitution de la République et Canton
@@ -49,9 +49,9 @@ TITRE II
 Membres de la magistrature de l'ordre judiciaire
 CHAPITRE PREMIER
 Élection, assermentation, période de fonction
-Eligibilité
+Éligibilité
 
-Election
+Élection
 
 Domicile des élus
 
@@ -938,10 +938,11 @@ de l'ordre judiciaire.
 Suspension
 provisoire
 
-Art. 68 Le Conseil peut prononcer la suspension provisoire, avec ou sans
+Art. 682) Le Conseil peut prononcer la suspension provisoire, avec ou sans
 privation de traitement, d'un membre de la magistrature judiciaire qui se trouve
 dans une situation manifestement incompatible avec la fonction dont il est
-revêtu, notamment en raison d'une procédure d'interdiction.
+revêtu, notamment en raison d'une procédure d'institution d'une curatelle de
+portée générale.
 
 Faillite ou acte de
 défaut de biens
@@ -988,27 +989,33 @@ circonstances.
 
 En cas d’urgence, sa présidente ou son président ou, à défaut, un autre
 membre du Conseil, est compétent pour le faire.
-1
-
-Le Conseil instruit l’affaire et rend une décision.
-
 Instruction et
 décision
 
 Art. 72
 
-Voies de droit
-
-Art. 73 1Les décisions du Conseil peuvent faire l'objet d'un recours en
-dernière instance cantonale auprès du Tribunal de recours, composé pour
-
-12
+Le Conseil instruit l’affaire et rend une décision.
 
 2
 
 Il peut déléguer l’instruction du dossier à un ou plusieurs de ses membres.
 
+2)
+
+12
+
+1
+
+er
+
+Teneur selon L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier
+2013
+
 162.7
+Voies de droit
+
+Art. 73 1Les décisions du Conseil peuvent faire l'objet d'un recours en
+dernière instance cantonale auprès du Tribunal de recours, composé pour
 l'occasion des trois membres de la magistrature de l'ordre judiciaire les plus
 anciens en fonction.
 2
@@ -1021,7 +1028,7 @@ Les décisions du Tribunal de recours sont immédiatement exécutoires.
 
 Procédure
 
-Art. 74 Pour le surplus, la procédure est réglée par la LPJA2).
+Art. 74 Pour le surplus, la procédure est réglée par la LPJA3).
 
 CHAPITRE 5
 Publicité et rapports
@@ -1062,14 +1069,14 @@ TITRE VI
 Disposition finale
 Abrogation du droit Art. 79 La loi instituant un Conseil de la magistrature (LCM), du 30 janvier
 en vigueur
-20073), est abrogée.
+20074), est abrogée.
 
-Entrée en vigueur: 1er janvier 20114).
+Entrée en vigueur: 1er janvier 20115).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
-2)
 3)
 4)
+5)
 
 RSN 152.130
 FO 2007 N° 18
