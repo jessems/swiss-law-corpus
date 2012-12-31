@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2012-11-14"
-source: "https://www.lexfind.ch/tolv/177270/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/177271/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -291,49 +291,49 @@ verser à d’autres communes, où ils réalisent un revenu ou ont de la fortune
 total des impôts personnes physiques qu’elle a encaissé au cours du dernier exercice connu, et pour autant que le taux de ses centimes additionnels ait été supérieur au taux moyen
 pondéré des centimes de toutes les communes.
 2 Le taux de la part privilégiée est augmenté de 10% si cet excédent a été supérieur à 25% dudit total.
-Art. 11C(226) Taux de la part privilégiée
-La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2012 :
+Art. 11C(231) Taux de la part privilégiée
+La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2013 :
 1. Aire-la-Ville
 
 80% 24. Gy
 
-79%
+78%
 
 2. Anières
 
-20% 25. Hermance
+26% 25. Hermance
 
-53%
+48%
 
 3. Avully
 
 80% 26. Jussy
 
-62%
+57%
 
 4. Avusy
 
 80% 27. Laconnex
 
-74%
+71%
 
 5. Bardonnex
 
-72% 28. Lancy
+75% 28. Lancy
 
-59%
+58%
 
 6. Bellevue
 
-59% 29. Meinier
+54% 29. Meinier
 
-57%
+61%
 
 7. Bernex
 
 80% 30. Meyrin
 
-35%
+31%
 
 8. Carouge
 
@@ -343,43 +343,43 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 9. Cartigny
 
-53% 32. Perly-Certoux
+62% 32. Perly-Certoux
 
-58%
+57%
 
 10. Céligny
 
-20% 33. Plan-les-Ouates
+27% 33. Plan-les-Ouates
 
-27%
+26%
 
 11. Chancy
 
 80% 34. Pregny-Chambésy 20%
 
-12. Chêne-Bougeries 26% 35. Presinge
+12. Chêne-Bougeries 27% 35. Presinge
 
-37%
+46%
 
 13. Chêne-Bourg
 
-72% 36. Puplinge
+70% 36. Puplinge
 
-74%
+78%
 
 14. Choulex
 
-56% 37. Russin
+55% 37. Russin
 
-78%
+73%
 
 15. Collex-Bossy
 
 80% 38. Satigny
 
-26%
+27%
 
-16. Collonge-Bellerive 20% 39. Soral
+16. Collonge-Bellerive 25% 39. Soral
 
 80%
 
@@ -387,23 +387,23 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 20% 40. Thônex
 
-60%
+55%
 
 18. Confignon
 
-77% 41. Troinex
+78% 41. Troinex
 
-30%
+50%
 
 19. Corsier
 
-28% 42. Vandœuvres
+29% 42. Vandœuvres
 
 20%
 
 20. Dardagny
 
-72% 43. Vernier
+76% 43. Vernier
 
 80%
 
@@ -417,12 +417,12 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 20% 45. Veyrier
 
-39%
+38%
 
 23. Grand-Saconnex 48%
 
-Art. 12(226) Péréquation centimes additionnels 2012
-Le nombre de centimes additionnels à percevoir en 2012 au profit du fonds de péréquation financière intercommunale est de 44,5. Une part, égale à 20% de l'impôt cantonal sur le
+Art. 12(231) Péréquation centimes additionnels 2013
+Le nombre de centimes additionnels à percevoir en 2013 au profit du fonds de péréquation financière intercommunale est de 44,0. Une part, égale à 20% de l'impôt cantonal sur le
 bénéfice et le capital des personnes morales, leur sert de base d'application.
 
 Chapitre II(26) Taxe professionnelle communale
@@ -595,18 +595,18 @@ c) ambulances
 50. Couvreurs
 51. Cuirs et peaux (fabrication d’articles et vente en gros)
 52. Cycles et motos
-53. Dactylographie, multicopies, traductions et bureaux d’adresses
+53. Travaux de secrétariat, traductions et bureaux d'adresses
 
 0,3(207)
 0,4(221)
 0,4(221)
 0,6(227)
-1,2(221)
+1,2(232)
 
 54. (108)
-55. Denrées coloniales, produits exotiques et matières premières (commerce de gros)
+55. Produits exotiques et matières premières (commerces de gros)
 
-0,2(176)
+0,2(232)
 
 56. (124)
 57. (114)
@@ -698,20 +698,20 @@ b) fabrication et gros
 
 0,6(221)
 0,6(225)
-1,0(225)
+1,2(232)
 
 88. (114)
-89. Instituts d’éducation physique, fitness
+89. Instituts d'éducation physique, fitness
 90. Jeux automatiques, salons de jeux
 91. Jouets, articles de bazars
 
-2,7(225)
-0,7(225)
+1,4(232)
+0,4(232)
 1,0(225)
 
 92. (213)
 93. Location de matériels divers
-94. Matériels de bureau et informatique (vente, location et entretien)
+94. Matériel de bureau et informatique (vente, location et entretien)
 95. Magasins d’assortiments et grands magasins
 96. Marbriers, tailleurs de pierre
 97.
@@ -728,26 +728,26 @@ Prestations de services en matière informatique (conseil, analyse et programmat
 105. Nettoyage, imprégnation de sols et désinfection
 
 1,8(225)
-0,5(225)
+0,3(232)
 0,7(225)
 0,6(225)
 1,2(225)
-0,8(225)
+0,9(232)
 2,0(225)
 5,8(225)
 0,7(225)
-0,8(225)
+0,7(232)
 0,8(205)
 1,0(225)
-0,7(225)
+0,9(232)
 
 106. (108)
 107. Casinos
+108. Antiquaires, galeries de tableaux et d’objets d’art
 
 6,0(225)
+0,9(232)
 
-108. Antiquaires, galeries de tableaux et d’objets d’art
-0,5(216)
 109. (213)
 110. Vente d’animaux et produits y relatifs
 111. Opticiens, acousticiens
@@ -769,10 +769,9 @@ Prestations de services en matière informatique (conseil, analyse et programmat
 0,3(225)
 
 118. (108)
-119. Peintres en lettres et étalagistes
+119. (232)
 120. Pensions et campings
 
-1,0(225)
 0,4(225)
 
 121. (114)
@@ -783,7 +782,7 @@ Prestations de services en matière informatique (conseil, analyse et programmat
 125. Pierres précieuses, pierres artificielles et industrielles (en gros)
 126. (225)
 
-0,5(225)
+0,7(232)
 
 (225)
 
@@ -816,11 +815,11 @@ b) autres
 135. Psychologues et professions assimilées
 136. Publicité
 a) agences de publicité, communication et conception
-b) entreprises de publicité et d’affichage s/chiffre d’affaires
+b) entreprises de publicité et d’affichage s/chiffres d’affaires
 
 5,0(225)
-1,5(225)
-1,2(205)
+0,7(232)
+1,0(232)
 
 c) (225)
 137. (114)
@@ -828,7 +827,7 @@ c) (225)
 139. Ramoneurs
 140. Régies et agences immobilières (s/commissions de régie et honoraires)
 
-0,5(225)
+0,4(232)
 4,1(225)
 1,1(225)
 
@@ -844,10 +843,10 @@ et autres services
 
 1,6(216)
 0,2(225)
-1,5(225)
+1,7(232)
 0,5(225)
-0,6(225)
-2,6(225)
+0,8(232)
+3,0(232)
 
 149. (155)
 150.
@@ -892,10 +891,10 @@ b) s/commissions et honoraires
 164. Travaux du bois (menuiserie, charpenterie, ébénisterie)
 165. Treillageurs, stores et clôtures
 
-0,2(225)
-0,9(225)
+0,8(232)
+1,0(232)
 0,6(225)
-0,7(225)
+0,4(232)
 
 166. (108)
 167. (114)
@@ -978,6 +977,7 @@ Art. 29A(228) Calcul de l’impôt et remboursement du trop perçu
 2 Le remboursement de l'impôt perçu en trop en cas de fin de détention ou de départ du détenteur hors du canton est effectué sur demande et présentation des justificatifs requis.
 
 Chapitre IIA(95) Impôt sur les cycles et véhicules assimilés
+
 Art. 29B(211)
 Les communes autorisées à délivrer les signes distinctifs avec permis pour cyclomoteurs reçoivent à titre de rétrocession une somme de 3 F prélevée sur l’impôt perçu à l’occasion de
 la délivrance du signe distinctif.
@@ -1634,6 +1634,11 @@ a. : 12A/1 (n° : 123, 126, 136c)
 
 229. n.t. : rectification selon 7C/1, B 2 05 (30, 32/1, 32/3, 32/7, 40)
 230. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 32/7c
+231. n.t. : 11C, 12
+232. n.t. : 12A/1 (n° : 53, 55, 87, 89, 90, 94, 98, 102, 105, 108, 122, 136a, 136b, 138, 145, 147, 148, 162, 163, 165);
+a. : 12A/1 (n° : 119)
 
 03.09.2012 03.09.2012
 07.11.2012 14.11.2012
+28.11.2012 01.01.2013
+19.12.2012 01.01.2013
