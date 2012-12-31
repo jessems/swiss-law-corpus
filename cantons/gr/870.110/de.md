@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/40959/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/40961/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -42,20 +42,15 @@ c) bewilligt Ausnahmefahrzeuge und Ausnahmetransporte sowie Ausnahmefahrten auf 
 1) BR 110.100
 2) SR 741.01
 
-1.01.2011
+01.01.2013
 
 1
 
 870.110
 
-RVVzEGzSVG
+RVzEGzSVG
 
 d)
-
-Kantonspolizei
-1. Verkehrsregelung
-
-2. Ausnahmebewilligungen
 
 ... 1)
 
@@ -78,6 +73,14 @@ c) Anordnung von besonderen Markierungen mit Vorschriftscharakter,
 namentlich Sicherheitslinien, Fussgängerstreifen, Parkfelder, Barrieren und Abschrankungen auf allen Inner- und Ausserortsstrecken im
 Sinne von Artikel 101 Absatz 2 SSV;
 d) Zustimmung zu Lichtsignalanlagen inner- oder ausserorts.
+
+Kantonspolizei
+1. Verkehrsregelung
+
+1
+
+2. Ausnahmebewilligungen
+
 1
 
 Art. 5
@@ -88,7 +91,6 @@ b) von der Höchstbreite auf bestimmten Strassenabschnitten und vom
 Anhängerverbot;
 c) von der Höchstbreite für Gesellschaftswagen im Linienverkehr;
 d) für das Befahren gesperrter Strecken mit gefährlichen Gütern.
-1
 
 1) Aufgehoben gemäss Anhang Ziffer 11 RVzEGzStPO, KA 2010, S. 4817; am 1.
 
@@ -98,13 +100,14 @@ Januar 2011 in Kraft getreten
 
 2
 
-1.01.2011
+01.01.2013
 
-RVVzEGzSVG
+RVzEGzSVG
 
 870.110
 
 Art. 6
+1
 Die Kantonspolizei vollzieht die Verordnungen über die Arbeits- und 3. Arbeits- und
 der
 Ruhezeit der berufsmässigen Motorfahrzeugführer und Motorfahrzeug- Ruhezeit
@@ -114,8 +117,6 @@ führerinnen (Chauffeurverordnung, ARV 1 ) und der berufsmässigen Motorfahrzeug
 wagen (ARV 2 2)).
 2
 Das Strassenverkehrsamt gibt die Arbeitsbücher und die weiteren Formulare ab und stellt der Kantonspolizei die notwendigen Daten zur Verfügung.
-1
-
 Art. 7
 Die Kantonspolizei vollzieht die Verordnung über die Beförderung gefähr- 4. Beförderung
 gefährlicher
@@ -152,13 +153,13 @@ einer Ereignisbewältigung vom Kanton oder den Gemeinden zur Hilfeleistung einge
 2) SR 822.222
 3) SR 741.621
 
-1.01.2011
+01.01.2013
 
 3
 
 870.110
 
-RVVzEGzSVG
+RVzEGzSVG
 
 III.
 Zahlungsmodus
@@ -213,20 +214,21 @@ Werden die Kontrollschilder durch Postzustellung hinterlegt, ist der Poststempel
 durch das Strassenverkehrsamt vorangehende Tag.
 1
 
-1.01.2011
+01.01.2013
 
-RVVzEGzSVG
+RVzEGzSVG
 
 870.110
 
 Art. 15
+1
 Ermässigung von
 Die Verkehrssteuer wird ermässigt:
 Amtes wegen
 a) 1)um 60 Prozent für leichte Motorfahrzeuge mit einem maximalen
-CO2-Ausstoss von 140 g/km;
+CO2-Ausstoss von 130 g/km;
 b) 2)um 80 Prozent für leichte Motorfahrzeuge mit einem maximalen
-CO2-Ausstoss von 120 g/km.
+CO2-Ausstoss von 110 g/km;
 c) um 80 Prozent für schwere Motorfahrzeuge der jeweils strengsten auf
 dem Schweizer Markt erhältlichen EURO-Klasse.
 2
@@ -239,8 +241,6 @@ Die Regierung reduziert die Grenzwerte für den CO2-Ausstoss alle zwei
 Jahre, erstmals per 1. Januar 2011.
 5
 Der Anspruch auf Verkehrssteuerermässigung beginnt und endet sinngemäss nach den Regeln von Artikel 13.
-1
-
 Art. 16
 1
 Das Strassenverkehrsamt kann auf Gesuch hin die Verkehrssteuer er- Ermässigung auf
@@ -261,16 +261,16 @@ Kontrollschilder sind auf Dritte übertragbar.
 
 Kontrollschilderübertragung
 
-1) Fassung gemäss RB vom 10. August 2010; am 1. Januar 2011 in Kraft getreten
-2) Fassung gemäss RB vom 10. August 2010; am 1. Januar 2011 in Kraft getreten
+1) Fassung gemäss RB vom 26. Juni 2012; am 1. Januar 2013 in Kraft getreten
+2) Fassung gemäss RB vom 26. Juni 2012; am 1. Januar 2013 in Kraft getreten
 
-1.01.2011
+01.01.2013
 
 5
 
 870.110
 
-RVVzEGzSVG
+RVzEGzSVG
 
 V.
 Ausgabestellen
@@ -331,16 +331,16 @@ Januar 2011 in Kraft getreten
 
 6
 
-1.01.2011
+01.01.2013
 
-RVVzEGzSVG
+RVzEGzSVG
 
 870.110
 
-4
 Sind die Voraussetzungen für eine Ordnungsbusse nicht erfüllt, hat die
 Gemeinde die Widerhandlung der Staatsanwaltschaft über die Kantonspolizei anzuzeigen. Die Erhebung von Sicherheitsleistungen richtet sich
 nach dem Bundesrecht.
+4
 
 VII.
 
@@ -352,6 +352,6 @@ gierungsrätliche Vollziehungsverordnung vom 24. Oktober 1977 1).
 
 1) AGS 1977, 209 und Änderungen gemäss Register Amtliche Gesetzessammlung
 
-1.01.2011
+01.01.2013
 
 7

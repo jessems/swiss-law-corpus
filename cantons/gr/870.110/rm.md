@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/40959/rm"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/40961/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -44,19 +44,19 @@ auter – quai che croda tenor la legislaziun federala en la cumpetenza
 dal chantun u d'ina autoritad;
 b) è cumpetent per imponer e per incassar las taglias da traffic e la taxa
 sin il traffic da camiuns pesants;
-c) dat la permissiun per vehichels, per transports e per viadis
-excepziunals sin trajects da vias cun restricziuns da pais signalisadas;
-d) ... 3)
+c) dat la permissiun per vehichels, per transports e per viadis excepziunals sin trajects da vias cun restricziuns da pais signalisadas;
+
 1) DG 110.100
 2) CS 741.01
-3) abolì tenor la cifra 11 da l'agiunta tar la ORtLItCPP, FUC 2010, 4817; entrà en
 
-vigur il 1. da schaner 2011
-1-1-2011
+1-1-2013
 
 1
 
 870.110
+
+ORtLItLTV
+d)
 
 Polizia
 chantunala
@@ -66,19 +66,12 @@ traffic
 2. permissiuns
 excepziunalas
 
-3. temp da lavur e
-da paus da las
-manischunzas e
-dals manischunzs
-professiunals da
-vehichels a motor
-
-ORtLItLTV
+è l'autoritad penala dal chantun en il senn da l'artitgel 17 da la lescha
+introductiva tar la lescha federala davart il traffic sin via (LItLTV) 1).
 
 Art. 4
-1
 La polizia chantunala è l'autoritad chantunala per:
-a) la regulaziun dal traffic en il senn da l'artitgel 6 alinea 1 LItLTV 1)
+a) la regulaziun dal traffic en il senn da l'artitgel 6 alinea 1 LItLTV 2)
 sco er la signalisaziun da las vias chantunalas en il senn da l'artitgel 7
 alinea 3 LItLTV, uschenavant ch'i n'è betg cumpetenta in'autra
 autoritad;
@@ -92,15 +85,16 @@ en il senn da l'artitgel 9 LItLTV.
 Ella è ultra da quai cumpetenta per:
 a) la permissiun d'occurrenzas da ciclissem d'impurtanza regiunala;
 b) la surveglianza da la signalisaziun sin via – en il senn da l'artitgel 105
-da l'ordinaziun davart la signalisaziun da las vias (OSV) 2) – sco er la
+da l'ordinaziun davart la signalisaziun da las vias (OSV) 3) – sco er la
 surveglianza da las marcaziuns;
 c) l'ordinaziun da marcaziuns spezialas cun caracter da prescripziun, en
 spezial lingias da segirezza, sdrivlas melnas, plazzas da parcar,
 barrieras e barricadas sin tut ils trajects da via entaifer ed ordaifer il
 vitg en il senn da l'artitgel 101 alinea 2 OSV;
 d) il consentiment per amplas da traffic entaifer ed ordaifer il vitg.
-Art. 5
 1
+
+Art. 5
 Uschenavant ch'i n'è betg reglà explicitamain insatge auter, conceda la
 polizia chantunala las permissiuns excepziunalas ch'èn previsas tenor il
 dretg federal e chantunal. Ella è en spezial cumpetenta per excepziuns:
@@ -109,47 +103,50 @@ b) da la ladezza maximala sin tscherts trajects da vias sco er dal
 scumond per chars annexs;
 c) da la ladezza maximala dad autocars en il traffic da lingia;
 d) per pudair charrar cun rauba privlusa sin trajects serrads.
-Art. 6
-La polizia chantunala exequescha las ordinaziuns davart il temp da lavur
-e da paus da las manischunzas e dals manischunzs professiunals da
-vehichels a motor (ordinaziun davart ils chauffeurs, OLR 1 3)) sco er da
-las manischunzas e dals manischunzs professiunals da vehichels levs per
-transportar persunas e da vehichels grevs da persunas (OLR 2 4)).
-
 1
 
 1) DG 870.100
-2) CS 741.21
-3) CS 822.221
-4) CS 822.222
+2) DG 870.100
+3) CS 741.21
 
 2
 
-1-1-2011
+1-1-2013
 
 ORtLItLTV
 
 870.110
 
+Art. 6
+1
+La polizia chantunala exequescha las ordinaziuns davart il temp da lavur 3. temp da lavur e
+paus da las
+e da paus da las manischunzas e dals manischunzs professiunals da da
+manischunzas e
+1)
+vehichels a motor (ordinaziun davart ils chauffeurs, OLR 1 ) sco er da dals manischunzs
+da
+las manischunzas e dals manischunzs professiunals da vehichels levs per professiunals
+vehichels a motor
+transportar persunas e da vehichels grevs da persunas (OLR 2 2)).
+2
 L'uffizi per il traffic sin via consegna ils cudeschs da lavur ed ils ulteriurs
 formulars e metta a disposiziun las datas necessarias a la polizia chantunala.
-2
-
 Art. 7
 La polizia chantunala exequescha l'ordinaziun davart il transport da rauba 4. transport da
 rauba privlusa sin
-privlusa sin via (SDR) 1).
+privlusa sin via (SDR) 3).
 via
 Art. 8
 La polizia chantunala ed ils organs da polizia ch'èn autorisads per quai èn 5. mesiras
 cumpetents da retrair immediatamain ils documents da l'auto ed ils
 permiss da manischar en il senn da la legislaziun federala.
 Art. 9
-Il departament da finanzas e vischnancas fa in'assicuranza da Departament da
+Il departament da finanzas e vischnancas fa in'assicuranza da respon- Departament da
 e
-responsabladad collectiva per ils vehichels cun attests d'in di sco er per finanzas
+sabladad collectiva per ils vehichels cun attests d'in di sco er per velos e finanzas
 vischnancas
-velos e per velos a motor.
+per velos a motor.
 
 II.
 
@@ -168,14 +165,25 @@ Il medem vala per vehichels a motor da tut gener che vegnan duvrads dal
 chantun u da las vischnancas per acziuns d'agid en il rom da la gestiun
 d'eveniments.
 
-III.
+1) CS 822.221
+2) CS 822.222
+3) CS 741.621
 
-Taglias da traffic
+1-1-2013
+
+3
+
+870.110
+
+ORtLItLTV
+
+III.
+Modus da
+pajament
 
 Art. 11
 1
-La taglia da traffic vegn incassada anticipadamain. Ella scada cun la Modus da
-pajament
+La taglia da traffic vegn incassada anticipadamain. Ella scada cun la
 facturaziun e sto vegnir pajada entaifer 30 dis.
 2
 Las possessuras ed ils possessurs da vehichels èn obligads da pajar la
@@ -184,20 +192,9 @@ dals documents dal vehichel u fin a la publicaziun da la liberaziun da
 taglia en il RIPOL.
 3
 Pajaments e bunificaziuns vegnan scuntrads cun ils quints averts.
-1) CS 741.621
-
-1-1-2011
-
-3
-
-870.110
-
-ORtLItLTV
+4
 I na vegnan ni pajads tschains da bunificaziun ni mess a quint tschains
 da retard.
-
-4
-
 Art. 12
 La taglia da traffic per numers d'immatriculaziun transferibels sa drizza
 tenor il vehichel che quinta dapli. Per mintga ulteriur vehichel vegnan
@@ -221,6 +218,8 @@ traffic
 Restituziun
 
 4
+
+Taglias da traffic
 
 Art. 13
 Per la calculaziun da la taglia da traffic è decisiv l'onn chalendar.
@@ -247,24 +246,25 @@ Il dretg da restituziun vegn calculà – applitgond l'artitgel 13 alinea 3
 confurm al senn – a partir dal di suenter il di dal deposit dals numers
 d'immatriculaziun u suenter il di da l'annullaziun dals documents dal
 vehichel.
-3
-Sch'ils numers d'immatriculaziun vegnan deponids per posta, è il bul
-postal decisiv. Sche quel è illegibel, vala il di avant il di che l'uffizi per il
-traffic sin via ha survegnì ils numers d'immatriculaziun.
 
-1-1-2011
+1-1-2013
 
 ORtLItLTV
 
 870.110
+
+Sch'ils numers d'immatriculaziun vegnan deponids per posta, è il bul
+postal decisiv. Sche quel è illegibel, vala il di avant il di che l'uffizi per il
+traffic sin via ha survegnì ils numers d'immatriculaziun.
+3
 
 Art. 15
 1
 Reducziun
 La taglia da traffic vegn reducida:
 d'uffizi
-a) 1)per 60 pertschient per vehichels a motor levs cun ina svapur maximala da CO2 da 140 g/km;
-b) 2)per 80 pertschient per vehichels a motor levs cun ina svapur maximala da CO2 da 120 g/km;
+a) 1)per 60 pertschient per vehichels a motor levs cun ina svapur maximala da CO2 da 130 g/km;
+b) 2)per 80 pertschient per vehichels a motor levs cun ina svapur maximala da CO2 da 110 g/km;
 c) per 80 pertschient per vehichels a motor grevs da la classa EURO la
 pli severa ch'è mintgamai da survegnir sin il martgà svizzer.
 2
@@ -306,10 +306,10 @@ Transferiment
 dals numers
 d'immatriculaziun
 
-1) versiun tenor CR dals 10 d'avust 2010; entrà en vigur il 1. da schaner 2011
-2) versiun tenor CR dals 10 d'avust 2010; entrà en vigur il 1. da schaner 2011
+1) versiun tenor CR dals 26 da zercladur 2012; entrà en vigur il 1. da schaner 2013
+2) versiun tenor CR dals 26 da zercladur 2012; entrà en vigur il 1. da schaner 2013
 
-1-1-2011
+1-1-2013
 
 5
 
@@ -323,13 +323,10 @@ per vignettas e
 per numers
 d'immatriculaziun
 
-Velos e velos a motor
-
 Art. 18
 1
-Il post d'emissiun per vignettas da velo da l'assicuranza da
-responsabladad collectiva chantunala è l'uffizi per il traffic sin via. El po
-delegar questa incumbensa a terzas persunas.
+Il post d'emissiun per vignettas da velo da l'assicuranza da responsabladad collectiva chantunala è l'uffizi per il traffic sin via. El po delegar
+questa incumbensa a terzas persunas.
 2
 Ils posts d'emissiun per numers d'immatriculaziun da velos a motor èn
 las vischnancas. L'uffizi per il traffic sin via las metta a disposiziun ils
@@ -345,61 +342,45 @@ Constataziun dal
 fatg e denunzia
 penala
 
-Procedura da
-multas
-disciplinaras
+Attribuziun
+dals cas
+
+Velos e velos a motor
 
 Disposiziuns da procedura e d'organisaziun
 
 Art. 19
 1
-La constataziun dal fatg en cas da cuntravenziuns cunter las
-prescripziuns federalas e chantunalas davart il traffic sin via è chaussa da
-la polizia chantunala e da las vischnancas ch'èn autorisadas da far quai.
+La constataziun dal fatg en cas da cuntravenziuns cunter las prescripziuns federalas e chantunalas davart il traffic sin via è chaussa da la
+polizia chantunala e da las vischnancas ch'èn autorisadas da far quai.
 2
 Ellas communitgeschan quella a la procura publica cun resalva da las
 disposiziuns spezialas da l'artitgel 19 LItLTV 1).
-3 2)
-Denunzias pervia da surpassaments da las regulaziuns da traffic
-localas ston vegnir inoltradas a la vischnanca, uschenavant che quella è
-cumpetenta per la persecuziun e per il giudicament tenor la legislaziun
-introductiva chantunala tar il cudesch da procedura penala svizzer 3).
-Art. 20 4)
-1
-Multas disciplinaras dastgan vegnir incassadas da la vischnanca
-autorisada mo, sch'ils fatgs èn giuridicamain e realmain clers e sche la
-persuna fallibla è d'accord che la multa vegnia incassada directamain.
-2
-Per incassar multas al lieu surdat la polizia chantunala a las vischnancas
-autorisadas quittanzas per multas disciplinaras e formulars cun termin da
-ponderaziun tenor las prescripziuns dal dretg federal.
 3
-Cun l'autorisaziun fixescha il departament en spezial la regulaziun
-areguard l'incassament ed areguard l'andament administrativ.
+Denunzias pervia da surpassaments da las regulaziuns da traffic localas
+che ston vegnir chastiadas da la vischnanca, èn d'inoltrar a quella.
+Art. 20
+La procura publica fixescha ils cas levs da surpassaments en il senn da
+l'artitgel 17 alinea 2 LItLTV 2) ed als surdat a l'uffizi per il traffic sin via
+per l'ulteriur tractament.
+2
+La polizia chantunala e las vischnancas autorisadas attribueschan ils
+fatgs penals da traffic levs ch'èn designads da la procura publica ed er
+quels tenor la glista da multas da l'ordinaziun davart las multas disciplinaras directamain a l'uffizi per il traffic sin via.
+1
+
 1) DG 870.100
-2) versiun tenor la cifra 11 da l'agiunta tar la ORtLItCPP, FUC 2010, 4817; entrà
-
-en vigur il 1. da schaner 2011
-3) DG 350.100
-4) versiun tenor la cifra 11 da l'agiunta tar la ORtLItCPP, FUC 2010, 4817; entrà
-
-en vigur il 1. da schaner 2011
+2) DG 870.100
 
 6
 
-1-1-2011
+1-1-2013
 
 ORtLItLTV
 
-870.110
-
-Sche las premissas per ina multa disciplinara n'èn betg ademplidas, sto la
-vischnanca denunziar la cuntravenziun a la procura publica, e quai sur la
-polizia chantunala. L'incassament da prestaziuns da garanzia sa drizza
-tenor il dretg federal.
-4
-
 VII.
+
+870.110
 
 Disposiziuns finalas
 
@@ -409,6 +390,6 @@ l'ordinaziun executiva da la regenza dals 24 d'october 1977 1).
 
 1) CUL 1977, 209 e midadas tenor il register da la collecziun uffiziala da leschas
 
-1-1-2011
+1-1-2013
 
 7
