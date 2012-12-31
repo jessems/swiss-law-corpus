@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 03"
 title: "Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/174422/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/174424/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31330"
 format: "pdf"
 ---
@@ -110,15 +110,14 @@ pas applicable à l’étalagiste qui occupe plusieurs numéros contigus sur un 
 Section 5 Produits agricoles et manifestations artistiques, scientifiques, de bienfaisance
 Art. 12
 1 N’est pas soumis à l’obligation d’une patente le commerce des produits agricoles amenés sur le marché.
-2 Peuvent également être spécialement autorisés sans patente, les ventes temporaires, l’exercice de professions artistiques ambulantes et les expositions temporaires ou ambulantes
-lorsqu’elles sont faites dans un but purement artistique, scientifique ou de bienfaisance. Restent réservées les dispositions concernant les taxes sur les spectacles, les concerts et les
-exhibitions (droit des pauvres).
+2 Peuvent également être spécialement autorisés sans patente les ventes temporaires, l’exercice de professions artistiques ambulantes et les expositions temporaires ou ambulantes
+lorsqu’elles sont faites dans un but purement artistique, scientifique ou de bienfaisance.(15)
 
 Section 6 Patente spéciale pour fête
 Art. 13(4)
 1 Par arrêté spécial, le département peut, en cas de fête, accorder des patentes temporaires de colportage, d’étalage et de déballage à prix réduit et fixer les conditions de celles-ci.
 2 Cette taxe est proportionnée à l’importance du commerce à imposer; elle ne peut en aucun cas être inférieure à 5 F (sous réserve d’une réduction de 50% pour les personnes
-domiciliées dans le canton depuis trois ans au moins).
+domiciliées dans le canton depuis 3 ans au moins).
 
 Section 7 Refus et retrait de la patente
 Art. 14
@@ -129,7 +128,7 @@ b) à ceux qui, n’étant pas genevois, ne sont pas porteurs d’une attestatio
 temporaire.(8)
 L’obligation préalable de prendre un permis ne peut cependant être imposée pour la délivrance des patentes exigées pour l’exercice des professions prévues à l’article 6, alinéa
 1, 2 e phrase, et alinéa 2, lettre a, de cet article;
-c) à ceux qui ont encouru, dans les cinq ans qui précèdent leur demande, une condamnation pour crime, délit, contravention de mendicité ou de vagabondage;
+c) à ceux qui ont encouru, dans les 5 ans qui précèdent leur demande, une condamnation pour crime, délit, contravention de mendicité ou de vagabondage;
 d) à ceux qui, majeurs, ne jouissent pas de leur capacité civile;
 e) lorsque l’exercice de la profession ou du métier, pour lequel la patente est demandée, est contraire à l’ordre public, aux bonnes moeurs, à l’hygiène, à la santé ou à la sécurité
 publique. Sont, dans tous les cas, interdites les professions de somnambule, tireur de cartes, diseur de bonne aventure et autres analogues, le colportage des titres, valeurs à
@@ -487,11 +486,13 @@ Entrée en vigueur
 30.05.2006
 17.11.2006
 18.05.2010
+27.11.2011
 
 01.01.2000
 30.05.2006
 27.01.2007
 18.05.2010
+01.01.2013
 
 Modifications :
 1. n.t. : 22/2, 23
@@ -510,3 +511,4 @@ Création du RSG
 12. n.t. : rectification selon 7C/1, B 2 05 (4)
 13. n.t. : 3/1, 22/2 phr. 2, 38/1
 14. n.t. : rectification selon 7C/1, B 2 05 (4)
+15. a. : 12/2 phr. 2
