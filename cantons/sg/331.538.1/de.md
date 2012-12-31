@@ -1,177 +1,133 @@
 ---
 jurisdiction: "SG"
 number: "331.538.1"
-title: "Regierungsbeschluss über die Prämienverbilligung 2012 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat"
+title: "Regierungsbeschluss über die Prämienverbilligung 2013 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/79817/de"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.538.1/versions/729/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16110"
-format: "pdf"
+format: "lexwork"
 ---
 
 331.538.1
 
-Regierungsbeschluss
-über die Prämienverbilligung 2012 für in der Schweiz obligatorisch
-versicherte Personen in einem EU-Mitgliedstaat
-vom 6. Dezember 2011 1
+Regierungsbeschluss<br>über die Prämienverbilligung 2013 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat
+
+vom 04.12.2012 (Stand 01.01.2013)
+
 Die Regierung des Kantons St.Gallen
+
 erlässt
-gestützt auf Art. 19 der Verordnung zum Einführungsgesetz zur
-Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 19952
-als Beschluss:
 
-I. Referenzprämien
-Prämienregionen
-a) Grundsatz
-Art. 1.
-1
-Für Prämienverbilligung werden regionale Referenzprämien nach Massgabe
-der vom Bundesamt für Gesundheit festgelegten Prämienregionen
-angewendet.
-b) Zugehörigkeit
-Art. 2.
-1 Die Zugehörigkeit zur Prämienregion richtet sich nach dem Arbeitsort im
-Zeitpunkt der Antragstellung. Eine Änderung in der Zugehörigkeit zur
-Prämienregion wird im Folgejahr berücksichtigt.
-Höhe
-Art. 3.
-1 Die regionalen Referenzprämien betragen:
-Region 1 Region 2 Region 3
-Fr.
-Fr.
-Fr.
+gestützt auf Art. 19 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^1]
 
-a) für eine erwachsene Perseon
-b) für eine erwachsene Person bis zum vollendeten
-25. Altersjahr, wenn deren Versicherer eine Ermässigung
-nach Art. 61 Abs. 3 des Bundesgesetzes über die
-Krankenversicherung vom 18. März 19943gewährt
+als Beschluss:[^2]
 
-3534.3294.-
+# (1.) I. Referenzprämien
 
-3258.3005.-
+###### Art. 1 Prämienregionen a) Grundsatz
 
-3153.2873.-
+<sup>1</sup> Für die Prämienverbilligung werden regionale Referenzprämien nach Massgabe der vom Bundesamt für Gesundheit festgelegten Prämienregionen angewendet.
 
-c) für ein Kind
+###### Art. 2 b) Zugehörigkeit
 
-836.-
+<sup>1</sup> Die Zugehörigkeit zur Prämienregion richtet sich nach dem Arbeitsort im Zeitpunkt der Antragstellung. Eine Änderung in der Zugehörigkeit zur Prämienregion wird im Folgejahr berücksichtigt.
 
-761.-
+###### Art. 3 Höhe
 
-744.-
+<sup>1</sup> Die regionalen Referenzprämien betragen:
 
-II. Belastungsgrenzen
-Massgebendes Einkommen
-Art. 4.
-1
-Das massgebende Einkommen wird nach Art. 12 bis 14 der Verordnung
-zum Einführungsgesetz zur Bundesgesetzgebung über die
-Krankenversicherung vom 12. Dezember 19954 bestimmt.
-Höhe
-Art. 5.
-1 Die Belastungsgrenzen in Prozent betragen:
-massgebendes Einkommen
-(in Franken)
-(in
-Prozent)
+- a) für eine erwachsene Person
+  -  Region 1: Fr. 3619.–
+  -  Region 2: Fr. 3358.–
+  -  Region 3: Fr. 3224.–
+- b) für eine erwachsene Person bis zum vollendeten 25. Altersjahr
+  -  Region 1: Fr. 3402.–
+  -  Region 2: Fr. 3101.–
+  -  Region 3: Fr. 2987.–
+- c) für ein Kind
+  -  Region 1: Fr. 831.–
+  -  Region 2: Fr. 770.–
+  -  Region 3: Fr. 748.–
 
-a) für erwerbstätige Personen
+# (2.) II. Belastungsgrenzen
 
-b) für erwerbstätige Personen und
-mitversicherte Ehepartnerinnen oder partner
-c) für erwerbstätige Personen und
-mitversicherte Kinder
-d) für erwerbstätige Personen und
-mitversicherte Ehepartnerinnen oder partner mit Kindern
+###### Art. 4 Massgebendes Einkommen
 
-bis 7 500.7 501.- bis 12 500.ab 12 501.bis 10 000.10 001.- bis 15 000.ab 15 001.bis 10 000.10 001.- bis 15 000.ab 15 001.bis 15 000.15 001.- bis 20 000.ab 20 001.-
+<sup>1</sup> Das massgebende Einkommen wird nach Art. 12 bis 14 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 19953 bestimmt.
 
-10,1
-12,1
-13,1
-10,1
-12,1
-13,1
-10,1
-12,1
-14,1
-10,1
-12,1
-14,1
+###### Art. 5 Höhe
 
-III. Obergrenze des Einkommens
-Betrag
-Art. 6.
-1 Die massgebende Obergrenze des Bruttoeinkommens zur Verbilligung der
-Referenzprämien nach Art. 65 Abs. 1bis des Bundesgesetzes über die
-Krankenversicherung vom 18. März 19945 beträgt:
-Fr.
+<sup>1</sup> Die Belastungsgrenzen in Prozent betragen:
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
+- a) für erwerbstätige Personen
+  -  massgebendes Einkommen bis Fr. 7 500.–: 11,3 Prozent
+  -  massgebendes Einkommen zwischen Fr. 7 501.– bis 12 500.–: 13,3 Prozent
+  -  massgebendes Einkommen ab 12 501.–: 11,3 Prozenz
+- b) für erwerbstätige Personen und mitversicherte Ehepartnerinnen oder -partner
+  -  massgebendes Einkommen bis Fr. 10 000.–: 11,3 Prozent
+  -  massgebendes Einkommen zwischen Fr. 10 001.– bis 15 000.–: 13,3 Prozent
+  -  massgebendes Einkommen ab Fr. 15 001: 14,3 Prozent
+- c) für erwerbstätige Personen und mitversicherte Kinder
+  -  massgebendes Einkommen bis Fr. 10 000: 11,3 Prozent
+  -  massgebendes Einkommen zwischen Fr. 10 001.– bis 15 000.–: 13,3 Prozent
+  -  massgebendes Einkommen ab Fr. 15 001.–: 15,3 Prozent
+- d) ür erwerbstätige Personen und mitversicherte Ehepartnerinnen oder -partner mit Kindern
+  -  massgebendes Einkommen bis Fr. 15 000.–: 11,3 Prozent
+  -  massgebendes Einkommen zwischen Fr. 15 001.– bis 20 000.–: 13,3 Prozent
+  -  massgebendes Einkommen ab Fr. 20 001.–: 15,3 Prozent
 
-für Alleinstehende ohne Kinder
-für Alleinstehende mit einem Kind
-für Alleinstehende mit zwei Kindern
-für alleinstehende mit drei Kindern
-für alleinstehende mit vier Kindern
-für Alleinstehende mit fünf und mehr Kindern
-für Verheiratete ohne Kinder
-für Verheiratete mit einem Kind
-für Verheiratete mit zwei Kindern
-für Verheiratete mit drei Kindern
-für Verheiratete mit vier Kindern
-für Verheiratete mit fünf und mehr Kindern
+# (3.) III. Obergrenze des Einkommens
 
-33 400.60 000.63 400.66 700.70 000.73 400.46 700.93 400.96 700.100 000.103 400.106 700.-
+###### Art. 6 Betrag
 
-2 Art. 12 Abs. 3 und 4 der Verordnung zum Einführungsgesetz zur
+<sup>1</sup> Die massgebende Obergrenze des Bruttoeinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 19944 beträgt:
 
-Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 19956
-werden sachgemäss angewendet.
+- a) für Alleinstehende ohne Kinder: Fr. 33 400.–
+- b) für Alleinstehende mit einem Kind: Fr. 60 000.–
+- c) für Alleinstehende mit zwei Kindern: Fr. 63 400.–
+- d) für Alleinstehende mit drei Kindern: Fr. 66 700.–
+- e) für Alleinstehende mit vier Kindern: Fr. 70 000.–
+- f) für Alleinstehende mit fünf und mehr Kindern: Fr. 73 400.–
+- g) für Verheiratete ohne Kinder: Fr. 46 700.–
+- h) für Verheiratete mit einem Kind: Fr. 93 400.–
+- i) für Verheiratete mit zwei Kindern: Fr. 96 700.–
+- j) für Verheiratete mit drei Kindern: Fr. 100 000.–
+- k) für Verheiratete mit vier Kindern: Fr. 103 400.–
+- l) für Verheiratete mit fünf und mehr Kindern: Fr. 106 700.–
 
-Kaufkraftindex
-Art. 7.
-1
-Für die Umrechnung des anrechenbaren Einkommens in die Kaufkraft im
-Wohnsitzstaat der anspruchsberechtigten Person werden die
-Umrechnungsfaktoren nach Art. 1 der Verordnung des Eidgenössischen
-Departementes des Innern über die Preisniveauindizes und die
-Minimalprämien 2012 für den Anspruch auf Prämienverbilligung in der
-Europäischen Gemeinschaft, in Island und in Norwegen7 angewendet.
-Aufhebung bisherigen Rechts
-Art. 8.
-1 Der Regierungsbeschluss über die Prämienverbilligung 2011 für in der
-Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat vom
-7. Dezember 20108 wird aufgehoben.
+<sup>2</sup> Art. 12 Abs. 3 und 4 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^3] werden sachgemäss angewendet.
 
-IV. Schlussbestimmungen
-Vollzugsbeginn
-Art. 9.
-1 Dieser Erlass wird ab 1. Januar 2012 angewendet.
-Die Präsidentin der Regierung:
-Karin Keller-Sutter
-Der Staatssekretär:
-Canisius Braun
+###### Art. 7 Kaufkraftindex
 
-1 Im Amtsblatt veröffentlicht am 19. Dezember 2011, ABl 2011, 3542 ff.; in
-Vollzug ab 1. Januar2012.
-2 sGS 331.111.
-3 SR 832.10.
-4 sGS 331.111.
-5 SR 832.10.
-6 sGS 331.111.
-7 SR 832.112.51.
-8 nGS 46-12 (sGS 331.538.1).
+<sup>1</sup> Für die Umrechnung des anrechenbaren Einkommens in die Kaufkraft im Wohnsitzstaat der anspruchsberechtigten Person werden die Umrechnungsfaktoren nach Art. 1 der Verordnung des Eidgenössischen Departementes des Innern über die Preisniveauindizes und die Durchschnittsprämien 2013 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen[^4] angewendet.
+
+# (4.) IV. Schlussbestimmungen
+
+###### Art. 8 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Der Regierungsbeschluss über die Prämienverbilligung 2012 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat vom 6. Dezember 2011[^5] wird aufgehoben.
+
+###### Art. 9 Vollzugsbeginn
+
+<sup>1</sup> Dieser Erlass wird ab 1. Januar 2013 angewendet.
+
+nGS 48–32
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 48–32 | 04.12.2012 | 01.01.2013 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 04.12.2012 | 01.01.2013 | Erlass | Grunderlass | 48–32 |
+
+[^1]: sGS 311.111.
+[^2]: Im Amtsblatt veröffentlicht am 17. Dezember 2012, ABl 2012, 3812 ff.; in Vollzug ab 1. Januar 2013.
+[^3]: sGS 331.111.
+[^4]: SR 832.112.51.
+[^5]: nGS 47–11
