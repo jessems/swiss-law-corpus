@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "835.11"
 title: "Reglement über die familienergänzenden Tagesbetreuungseinrichtungen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/20829/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/20835/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4766"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Règlement
 du 27 septembre 2011
 
 sur les structures d’accueil extrafamilial de jour (RStE)
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 9 juin 2011 sur les structures d’accueil extrafamilial de jour
 (LStE) ;
@@ -34,6 +33,7 @@ des employeurs (art. 10 al. 3 LStE) ;
 c) désigne les membres de la commission consultative réunissant les
 personnes représentant les employeurs et l’Etat (art. 10 al. 4 LStE).
 2 La Direction de la santé et des affaires sociales (ci-après : la Direction) :
+
 a) émet, après consultation des milieux concernés, des directives et des
 recommandations pour déterminer les conditions d’octroi d’autorisation
 et de prise en charge ;
@@ -70,23 +70,16 @@ h) statue sur les demandes de participation à la formation de base et au
 perfectionnement du personnel éducatif (art. 14 et 15 LStE) ;
 i) conseille les communes et les structures d’accueil.
 Art. 2
-
 Accueil extrascolaire (art. 4 LStE)
-
 Les structures d’accueil préscolaire peuvent offrir un accueil extrascolaire à
 des enfants fréquentant l’école enfantine.
 Art. 3
-
 Coordination (art. 5 LStE)
-
 Les communes consultent leurs autorités scolaires en vue de favoriser la
 coordination des offres d’accueil extrascolaire avec les horaires scolaires.
 Art. 4
-
 Evaluation des besoins (art. 6 LStE)
-
 1 Les communes ou associations de communes évaluent le nombre et le
-
 type de places d’accueil nécessaires à la couverture des besoins, selon une
 démarche vérifiable.
 2 L’évaluation se fonde sur des critères objectifs comme des données
@@ -98,7 +91,6 @@ but premier la socialisation des enfants.
 4 Pour le domaine extrascolaire, elle comprend les besoins de prise en
 charge permettant la conciliation de la vie familiale et de la vie
 professionnelle.
-
 2
 
 Structures d'accueil extrafamilial de jour – R
@@ -136,21 +128,18 @@ commune participe au financement d’un barème social fondé sur le revenu
 imposable.
 4 L’Etat peut mettre des conventions types à la disposition des communes.
 5 Les communes transmettent une copie des conventions au Service.
+
 Art. 6
 Couverture du besoin (art. 6 LStE)
 Les communes tiennent à jour une liste des structures d’accueil
 extrafamilial communales ou conventionnées mentionnant l’éventail des
 prestations offertes.
 Art. 7
-
 Soutien financier de l’Etat (art. 9 LStE)
-
 1 En vue d’une décision, les structures remettent à l’Etat un décompte des
-
 heures de garde effectives dans les formes et les délais prescrits.
 2 Le soutien pour les structures au sens de l’article 9 al. 4 LStE est versé en
 fonction du coût effectif de chaque structure, mais au maximum au tarif
-
 3
 
 Structures d'accueil extrafamilial de jour – R
@@ -163,51 +152,70 @@ n’excède pas le soutien des communes.
 de la subvention présumée. Le solde est versé après remise, par les structures
 d’accueil, des états financiers et du décompte annuel des heures effectives.
 Art. 8
-Soutien financier des employeurs (art. 10 LStE)
-1 Sont employeurs, au sens de la LStE, les personnes physiques et morales
-assujetties à la loi fribourgeoise sur les allocations familiales.
+
+Soutien financier des employeurs et des personnes exerçant une
+activité lucrative indépendante (art. 10 LStE)
+1 Sont employeurs ou personnes exerçant une activité lucrative
+indépendante, au sens de la LStE, les personnes assujetties en tant que tels
+à la loi fribourgeoise sur les allocations familiales.
 2 Le soutien financier est encaissé par les caisses d’allocations familiales
 actives dans le canton de Fribourg, qui le reversent à l’Etat.
-3 Les employeurs doivent fournir tous les renseignements nécessaires à
-l’assujettissement, à la fixation et à la perception de la contribution.
-L’employeur qui, malgré sommation, n’a pas fourni les renseignements
-nécessaires à sa taxation est taxé d’office.
-4 Les employeurs versent leur soutien par acompte, le décompte final étant
-établi après la fin de l’exercice annuel. Le Service répartit le montant entre
-les structures d’accueil et leur verse la participation.
-5 Le Conseil d’Etat peut déléguer l’encaissement de la participation des
-employeurs à un organisme faîtier des caisses d’allocations familiales et
-régler les modalités dans l’acte de délégation.
+3 Les employeurs et les personnes exerçant une activité lucrative
+indépendante doivent fournir tous les renseignements nécessaires à
+l’assujettissement, à la fixation et à la perception de la contribution. A
+défaut, après sommation, la contribution est fixée d’office.
+4 Le soutien est versé par acomptes, et le décompte final est établi après la
+fin de l’exercice annuel. Le Service répartit le montant entre les structures
+d’accueil et leur verse la participation.
+5 Le Conseil d’Etat peut déléguer l’encaissement du soutien financier à un
+organisme faîtier des caisses d’allocations familiales et en régler les
+modalités dans l’acte de délégation.
 6 La commission consultative réunissant les personnes représentant les
 employeurs et l’Etat compte cinq à sept membres, dont trois représentent
 les employeurs. Elle est rattachée administrativement au Service et régie
 par les règles générales prévalant en la matière. Les personnes représentant
 les employeurs sont proposées par des organisations faîtières des
 employeurs.
-Art. 9
+Art. 8a
 
-Soutien financier des communes (art. 11 LStE)
-
-Les communes adaptent leur soutien financier afin de permettre aux
-structures d’accueil d’introduire des barèmes dégressifs.
-Art. 10
-
-Conditions (art. 12 LStE)
-
-1
-
-La couverture d’un besoin avéré est présumée lorsque la structure
-d’accueil présente un taux d’occupation supérieur à 85 %.
-2 Si le taux d’occupation de 85 % n’est pas atteint, le soutien financier de
-l’Etat et des employeurs peut être accordé pendant deux ans au maximum.
+Fonds des employeurs et des personnes exerçant une activité
+lucrative indépendante (art. 10 LStE)
+1 Un fonds est institué, ayant pour but la distribution, à un taux fixe, du
+soutien financier des employeurs et des personnes exerçant une activité
+lucrative indépendante aux structures d’accueil extrafamilial de jour.
+2 Une différence positive entre la contribution des employeurs et des
+personnes exerçant une activité lucrative indépendante versée à l’Etat et le
+montant distribué aux structures pour une même année est utilisée pour
+alimenter le fonds.
 
 4
 
 Structures d'accueil extrafamilial de jour – R
 
-Art. 11
-
 835.11
+
+Une différence négative entre la contribution des employeurs et des
+personnes exerçant une activité lucrative indépendante versée à l’Etat et le
+montant distribué aux structures pour une même année est couverte par le
+fonds.
+3
+
+4 Le fonds ne peut pas être en découvert.
+5 Le fonds est géré par le Service de l’enfance et de la jeunesse. Il est
+intégré au bilan de l’Etat.
+6 L’Inspection des finances contrôle les comptes du fonds.
+
+Art. 9
+Soutien financier des communes (art. 11 LStE)
+Les communes adaptent leur soutien financier afin de permettre aux
+structures d’accueil d’introduire des barèmes dégressifs.
+Art. 10
+Conditions (art. 12 LStE)
+1 La couverture d’un besoin avéré est présumée lorsque la structure
+d’accueil présente un taux d’occupation supérieur à 85 %.
+2 Si le taux d’occupation de 85 % n’est pas atteint, le soutien financier de
+l’Etat et des employeurs peut être accordé pendant deux ans au maximum.
+Art. 11
 
 Soutien à l’encadrement particulier (art. 13 LStE)
 
@@ -229,6 +237,13 @@ Dans les limites du budget, l’Etat peut participer à raison de 50 % aux frais
 des cours de formation de base et de perfectionnement du personnel
 éducatif qui répondent à un besoin et qui garantissent des prestations de
 qualité.
+
+5
+
+Structures d'accueil extrafamilial de jour – R
+
+835.11
+
 Art. 13
 
 Dispositions transitoires
@@ -254,12 +269,6 @@ qui proposent durablement un accueil sur cinq jours de la semaine et
 quarante-cinq semaines par année.
 2 La Direction fixe les modalités et émet des directives d’application.
 
-5
-
-Structures d'accueil extrafamilial de jour – R
-
-835.11
-
 Art. 16
 
 d) Fonds d’incitation à la création de places d’accueil
@@ -273,6 +282,7 @@ trois unités d’accueil par jour sur cinq jours de la semaine et quarante-cinq
 semaines par année. Le soutien est réduit au prorata de l’offre effective
 pour les structures qui proposent moins d’unités d’accueil.
 3 La Direction fixe les modalités et émet des directives d’application.
+
 Art. 17
 
 Abrogation
@@ -286,31 +296,32 @@ a) Enfance et jeunesse
 Le règlement du 17 mars 2009 sur l’enfance et la jeunesse (REJ) (RSF
 835.51) est modifié comme il suit :
 ...
-Art. 19
-
-b) Attributions des Directions
-
-L’ordonnance du 12 mars 2002 fixant les attributions des Directions du
-Conseil d’Etat et de la Chancellerie d’Etat (OADir) (RSF 122.0.12) est
-modifiée comme il suit :
-...
-Art. 20
-c) Subventions
-Le règlement du 22 août 2000 sur les subventions (RSub) (RSF 616.11) est
-modifié comme il suit :
-...
-Art. 21
-d) Promotion de la santé et prévention
-Le règlement du 14 juin 2004 concernant la promotion de la santé et la
-prévention (RSF 821.0.11) est modifié comme il suit :
-...
-
 6
 
 Structures d'accueil extrafamilial de jour – R
 
 835.11
 
+Art. 19
+b) Attributions des Directions
+L’ordonnance du 12 mars 2002 fixant les attributions des Directions du
+Conseil d’Etat et de la Chancellerie d’Etat (OADir) (RSF 122.0.12) est
+modifiée comme il suit :
+...
+Art. 20
+
+c) Subventions
+
+Le règlement du 22 août 2000 sur les subventions (RSub) (RSF 616.11) est
+modifié comme il suit :
+...
+Art. 21
+
+d) Promotion de la santé et prévention
+
+Le règlement du 14 juin 2004 concernant la promotion de la santé et la
+prévention (RSF 821.0.11) est modifié comme il suit :
+...
 Art. 22
 
 e) Lutte contre les maladies transmissibles et autres mesures de
@@ -326,10 +337,9 @@ des actes législatifs (LPAL), les organes chargés des publications officielles
 procèdent à la modification suivante de la loi du 16 novembre 1999 sur la
 santé (LSan) (RSF 821.0.1) :
 ...
+
 Art. 24
-
 Entrée en vigueur
-
 Le présent règlement entre en vigueur le 1er octobre 2011, à l’exception des
 articles 7, 8, 9, 10 et 15 qui entrent en vigueur le 1er janvier 2012.
 
