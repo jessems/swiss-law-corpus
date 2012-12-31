@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "132.21"
 title: "Loi concernant la circonscription de la République et Canton du Jura en trois districts"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/45252/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/45255/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8435"
 format: "pdf"
 ---
@@ -22,19 +22,21 @@ arrête :
 
 Article premier Pour le service administratif de district, le territoire de la
 République et Canton du Jura est divisé en trois districts, à savoir2) :
-1. Le district de Delémont, ayant pour chef-lieu Delémont et comprenant
-les communes suivantes :
-1. Commune mixte
+1.3)
+
+Le district de Delémont, ayant pour chef-lieu Delémont et
+comprenant les communes suivantes :
+1. Commune municipale
 2. Commune municipale
 3. Commune municipale
 4. Commune municipale
-5. Commune municipale
-6. Commune mixte
+5. Commune mixte
+6. Commune municipale
 7. Commune mixte
-8. Commune municipale
-9. Commune mixte
+8. Commune mixte
+9. Commune municipale
 10. Commune mixte
-11. Commune municipale
+11. Commune mixte
 12. Commune mixte
 13. Commune mixte
 14. Commune mixte
@@ -43,54 +45,50 @@ les communes suivantes :
 17. Commune mixte
 18. Commune mixte
 19. Commune mixte
-20. Commune mixte
+20. Commune municipale
 21. Commune mixte
 22. Commune mixte
-23. Commune mixte
-24. Commune municipale
-25. Commune municipale
-26. Commune mixte
-27. Commune mixte
-28. Commune mixte
 
-de Bassecourt
+2.2)
+
 de Boécourt
 de Bourrignon
 de Châtillon
 de Corban
 de Courchapoix
-de Courfaivre
 de Courrendlin
 de Courroux
 de Courtételle
 de Delémont
 de Develier
 d'Ederswiler
-de Glovelier
+de Haute-Sorne
 de Mervelier
 de Mettembert
-de Montsevelier
 de Movelier
 de Pleigne
 de Rebeuvelier
 de Rossemaison
 de Saulcy
-de Soulce
 de Soyhières
-d'Undervelier
+de Val Terbi
 de Vellerat
-de Vermes
-de Vicques
 
-1
-
-132.21
-2.2) Le district des Franches-Montagnes, ayant pour
+Le district des Franches-Montagnes, ayant pour chef-lieu
 Saignelégier et comprenant les communes suivantes :
 1. Commune municipale
 2. Commune municipale
 3. Commune municipale
 4. Commune mixte
+
+du Bémont
+des Bois
+des Breuleux
+de la Chaux-des-Breuleux
+1
+
+132.21
+
 5. Commune municipale
 6. Commune mixte
 7. Commune municipale
@@ -100,13 +98,8 @@ Saignelégier et comprenant les communes suivantes :
 11. Commune mixte
 12. Commune municipale
 13. Commune municipale
+3.2)3)
 
-chef-lieu
-
-du Bémont
-des Bois
-des Breuleux
-de la Chaux-des-Breuleux
 des Enfers
 des Genevez
 de Lajoux
@@ -117,7 +110,7 @@ de Saignelégier
 de Saint-Brais
 de Soubey
 
-3.2) Le district de Porrentruy, ayant pour chef-lieu Porrentruy et
+Le district de Porrentruy, ayant pour chef-lieu Porrentruy et
 comprenant les communes suivantes :
 1. Commune mixte
 2. Commune mixte
@@ -138,10 +131,9 @@ comprenant les communes suivantes :
 17. Commune mixte
 18. Commune mixte
 19. Commune mixte
-20. Commune mixte
-21. Commune municipale
+20. Commune municipale
+21. Commune mixte
 22. Commune mixte
-23. Commune mixte
 
 d'Alle
 de La Baroche
@@ -149,7 +141,6 @@ de Basse Allaine
 de Beurnevésin
 de Boncourt
 de Bonfol
-de Bressaucourt
 de Bure
 du Clos du Doubs
 de Coeuve
@@ -171,11 +162,12 @@ Art. 2 Le territoire des diverses communes est déterminé par leurs
 plans cadastraux.
 Art. 3 Le décret du 6 décembre 1978 concernant la circonscription de la
 République et Canton du Jura en trois districts est abrogé.
+Art. 4 La présente loi est soumise au référendum facultatif.
+
 2
 
 132.21
 
-Art. 4 La présente loi est soumise au référendum facultatif.
 Art. 5 La présente loi entre en vigueur le 1er juillet 1996.
 Delémont, le 11 septembre 1996
 
@@ -188,8 +180,16 @@ Montavon
 1)
 2)
 
+3)
+
 RSJU 101
 Nouvelle teneur selon le ch. l de la loi du 17 septembre 2008, en vigueur depuis le
 1er janvier 2009
+Nouvelle teneur selon le ch. l de la loi du 5 septembre 2012, en vigueur depuis le 1 er
+janvier 2013
 
 3
+
+132.21
+
+4
