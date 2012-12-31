@@ -4,22 +4,20 @@ sr: "941.210.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/639"
 title: "Ordinanza del DFGP del 24 settembre 2010 concernente gli strumenti di misurazione del livello sonoro"
 lang: "it"
-version: "2012-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/639/20120315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-639-20120315-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/639/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-639-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 941.210.1
 Ordinanza del DFGP
 concernente gli strumenti di misurazione del livello sonoro
-del 24 settembre 2010 (Stato 15 marzo 2012)
+del 24 settembre 2010 (Stato 1° gennaio 2013)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
-visto l’articolo 9 capoverso 2 della legge federale del 9 giugno 19771
-sulla metrologia;
 visti gli articoli 5 capoverso 2, 8 capoverso 2, 16 capoverso 2, 24 capoverso 3 e 33
-dell’ordinanza del 15 febbraio 20062 sugli strumenti di misurazione (Ordinanza sugli
-strumenti di misurazione),
+dell’ordinanza del 15 febbraio 20061 sugli strumenti di misurazione (ordinanza sugli
+strumenti di misurazione),2
 ordina:
 Art. 1
 
@@ -68,9 +66,10 @@ calibratori.
 
 RU 2010 4501
 1
-RS 941.20
-2
 RS 941.210
+2
+Nuovo testo giusta il n. I 2 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
 3
 RS 741.41
 4
@@ -83,7 +82,7 @@ RS 814.49
 941.210.1
 Art. 4
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Requisiti essenziali
 
@@ -93,7 +92,8 @@ Art. 5
 
 Procedura per l’immissione in commercio
 
-Gli strumenti di misurazione del livello sonoro necessitano di un’ammissione ordinaria e di una verificazione iniziale eseguita dal METAS conformemente all’allegato 5 dell’ordinanza sugli strumenti di misurazione.
+Gli strumenti di misurazione del livello sonoro necessitano di un’ammissione ordinaria e di una verificazione iniziale eseguita dall’Istituto federale di metrologia
+(METAS) conformemente all’allegato 5 dell’ordinanza sugli strumenti di misurazione.
 Art. 6
 
 Procedura per il mantenimento della stabilità di misurazione
@@ -192,14 +192,14 @@ Aggiornato dal n. I dell'O del DFGP del 10 feb. 2012, in vigore dal 15 mar. 2012
 (RU 2012 929).
 Queste norme tecniche possono essere ordinate a pagamento presso Electrosuisse,
 Luppmenstrasse 1, 8320 Fehraltdorf o all’indirizzo Internet www.electrosuisse.ch.
-Esse possono essere consultate gratuitamente presso l’Ufficio federale di metrologia
+Esse possono essere consultate gratuitamente presso l’Istituto federale di metrologia
 (METAS), 3003 Berna.
 
 3
 
 941.210.1
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 3. I fonometri devono appartenere alle seguenti classi di precisione conformemente
 alle norme della IEC menzionate al numero 2:
