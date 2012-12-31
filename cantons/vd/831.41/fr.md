@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.41"
 title: "LOI sur les Retraites Populaires"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ad58e2c3-a650-4634-84a2-2caa90229a9e/html"
+version: "2013-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4f6e588b-209e-4819-ad4b-9fba58536489/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23231"
 format: "portal-html"
 ---
@@ -116,9 +116,11 @@ décrète
 
 ###### Art. 13 Conseil d'administration[^8]
 
-<sup>1</sup> Les RP sont administrées par un conseil d'administration composé d'un président et de six membres nommés par le Conseil d'Etat pour quatre ans et rééligibles.
+<sup>1</sup> Les RP sont administrées par un conseil d'administration composé d'un président et de six membres, nommés par le Conseil d'Etat dans l'année civile suivant la nouvelle législature pour une durée de cinq ans.
 
-<sup>2</sup> Leur mandat ne peut être prolongé au-delà de l'année où ils atteignent leur 70e anniversaire ; sa durée est limitée à seize ans. Les années passées au conseil d'administration par un Conseiller d'Etat en exercice ne sont pas prises en compte.
+<sup>2</sup> Ils sont rééligibles. Leur mandat à une durée maximale de 15 ans, sans limite d'âge. Les années passées au conseil d'administration par un Conseiller d'Etat en exercice ne sont pas prises en compte.
+
+<sup>2bis</sup> En cas de remplacement du président ou d'un membre du conseil d'administration avant l'échéance ordinaire du mandat en cours (en cas de décès ou de démission notamment), son remplaçant est nommé pour la durée restante
 
 <sup>3</sup> Le conseil d'administration s'organise lui-même notamment en désignant son vice-président et son secrétaire. Ce dernier peut être pris en dehors des membres du conseil.
 
