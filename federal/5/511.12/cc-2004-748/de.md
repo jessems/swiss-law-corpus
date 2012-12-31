@@ -5,24 +5,25 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Verordnung vom 24. November 2004 über die medizinische Beurteilung der Militärdiensttauglichkeit und der Militärdienstfähigkeit (VMBM)"
 short: "VMBM"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20110101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung
 über die medizinische Beurteilung
-der Diensttauglichkeit und der Dienstfähigkeit
+der Militärdiensttauglichkeit
+und der Militärdienstfähigkeit
 
 511.12
 
-(VMBDD)
-vom 24. November 2004 (Stand am 1. Januar 2011)
+(VMBM)1
+vom 24. November 2004 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absatz 3 und 150 Absatz 1 des Militärgesetzes vom
-3. Februar 19951 (MG)2
-und Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20023
+3. Februar 19952 (MG)3
+und Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20024
 über den Bevölkerungsschutz und den Zivilschutz,
 verordnet:
 
@@ -31,37 +32,39 @@ Art. 1
 
 Gegenstand
 
-Diese Verordnung regelt das Verfahren für die medizinische Beurteilung der Diensttauglichkeit und der Dienstfähigkeit.
-Art. 2
+Diese Verordnung regelt das Verfahren für die medizinische Beurteilung der Militärdiensttauglichkeit5 und der Militärdienstfähigkeit6.
+Art. 27
 
-Begriffe
+Militärdiensttauglichkeit und Militärdienstfähigkeit
 
-1 Diensttauglich ist aus medizinischer Sicht, wer körperlich, geistig und psychisch
+1 Wer aus medizinischer Sicht körperlich, intellektuell und psychisch den Anforde-
 
-den Anforderungen des Militär- beziehungsweise Schutzdienstes genügt und bei der
-Erfüllung dieser Anforderungen weder die eigene Gesundheit noch diejenige Dritter
-gefährdet.
-2 Dienstfähig ist aus medizinischer Sicht, wer in der Lage ist, den bevorstehenden
-Dienst zu leisten.
+rungen des Militärdienstes genügt und bei der Erfüllung dieser Anforderungen
+weder die eigene Gesundheit noch diejenige Dritter gefährdet, gilt als militärdiensttauglich.
+2 Wer militärdiensttauglich und aus medizinischer Sicht in der Lage ist, einen bevor-
 
-2. Abschnitt: Behörden und Zuständigkeit
-Art. 3
-
-Oberfeldarzt
-
-Der Oberfeldarzt:
-a.
-
-führt die Aufsicht über:
+stehenden Militärdienst zu leisten, gilt als militärdienstfähig.
 
 AS 2004 4955
 1
-SR 510.10
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
 2
+SR 510.10
+3
 Fassung gemäss Ziff. I 7 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5971).
-3
+4
 SR 520.1
+5
+Ausdruck gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+6
+Ausdruck gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+7
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
 
 1
 
@@ -69,32 +72,15 @@ SR 520.1
 
 Wehrpflicht
 
-1.
-2.
-
-die medizinische Beurteilung der Diensttauglichkeit und der Dienstfähigkeit für den Militärdienst,
-die medizinische Beurteilung der Diensttauglichkeit für den Schutzdienst;
-
-b.
-
-sorgt für den Schutz und die Sicherheit der sanitätsdienstlichen Daten;
-
-c.
-
-ist Beschwerdeinstanz für medizinische Entscheide des Fliegerärztlichen Instituts (FAI);
-
-d.
-
-ist zuständig für die Beurteilung der gesundheitlichen Eignung der höheren
-Stabsoffiziere sowie weiterer Personen, soweit eine solche Beurteilung vorgeschrieben oder vorgesehen ist.
-
+2. Abschnitt: Behörden und Zuständigkeit
+Art. 38
 Art. 4
 
-Medizinische Beurteilung der Diensttauglichkeit
+Medizinische Beurteilung der Militärdiensttauglichkeit
 
-1 Für die medizinische Beurteilung der Diensttauglichkeit bildet der Oberfeldarzt
+1 Für die medizinische Beurteilung der Militärdiensttauglichkeit bildet der Oberfeld-
 
-medizinische Untersuchungskommissionen (UC).
+arzt medizinische Untersuchungskommissionen (UC).
 2 Sie setzen sich zusammen aus einem oder einer Vorsitzenden und mindestens
 
 einem Beisitzer oder einer Beisitzerin, die als eidgenössisch diplomierte Ärzte oder
@@ -104,9 +90,9 @@ einem Beisitzer oder einer Beisitzerin, die als eidgenössisch diplomierte Ärzt
 wiesen.
 Art. 5
 
-Medizinische Beurteilung der Dienstfähigkeit
+Medizinische Beurteilung der Militärdienstfähigkeit
 
-1 Für die medizinische Beurteilung der Dienstfähigkeit sind zuständig:
+1 Für die medizinische Beurteilung der Militärdienstfähigkeit sind zuständig:
 
 a.
 
@@ -126,36 +112,38 @@ für die Angehörigen der Luftwaffe in besonderen Funktionen: das FAI.
 Entscheid der medizinischen UC gebunden.
 
 3. Abschnitt: Verfahren der medizinischen Untersuchungskommission
-Art. 64
+Art. 69
 
-Gesuch um medizinische Beurteilung
+Zeitpunkt
 
-1 Die Personen und Stellen nach Artikel 20 Absatz 1 MG können bei der Sanität der
+Stellungspflichtige werden anlässlich der Rekrutierung auf ihre Militärdiensttauglichkeit medizinisch beurteilt.
+Art. 6a10
 
-LBA ein schriftliches und begründetes Gesuch um medizinische Beurteilung durch
-eine medizinische UC einreichen. Das Gesuch ist mit den notwendigen Beweismitteln zu versehen.
-4
+Beurteilung nach der Rekrutierung
+
+1 Wer nach der Rekrutierung medizinisch zu beurteilen ist, wird zu einem medizini-
+
+schen Untersuchungs- und Beurteilungstag (MUB) aufgeboten.
+
+8
+9
+10
 
 2
 
-Fassung gemäss Ziff. I 7 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5971).
+Aufgehoben durch Ziff. I der V vom 14. Nov. 2012, mit Wirkung seit 1. Jan. 2013
+(AS 2012 6493).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
 
-Medizinische Beurteilung der Diensttauglichkeit und der Dienstfähigkeit
+Medizinische Beurteilung der Militärdiensttauglichkeit und der Militärdienstfähigkeit 511.12
 
-511.12
+2 Der Militärärztliche Dienst der Sanität in der Logistikbasis der Armee (Mil Az D)
 
-2 Die zuständigen Ärzte und Ärztinnen der Sanität der LBA bezeichnen die für die
-
-Beurteilung zuständige medizinische UC.
-Art. 7
-
-Aufgebot
-
-1 Wer von einer medizinischen UC zu beurteilen ist, wird zu einem medizinischen
-
-Untersuchungs- und Beurteilungstag (MUB) aufgeboten.
-2 Mit dem Aufgebot ist die zu beurteilende Person bis zur medizinischen Beurteilung
+bezeichnet die zuständige UC.
+3 Mit dem Aufgebot ist die zu beurteilende Person bis zur medizinischen Beurteilung
 
 dispensiert:
 a.
@@ -170,10 +158,17 @@ c.
 
 von der Erfüllung der ausserdienstlichen Schiesspflicht.
 
-3 Reichen die bei den Akten liegenden ärztlichen Zeugnisse oder die weiteren Be-
+4 Reichen die ärztlichen Zeugnisse und weitere Berichte für die Beurteilung aus, so
 
-richte für die Beurteilung aus, kann im Einverständnis mit der betroffenen Person
-auf ein Aufgebot verzichtet und von der zuständigen Behörde im Abwesenheitsverfahren entschieden werden.
+kann die zuständige UC im Einverständnis mit der betroffenen Person im Abwesenheitsverfahren entscheiden.
+Art. 711
+
+Gesuch
+
+Die Personen und Stellen nach Artikel 20 Absatz 1 MG können beim Mil Az D ein
+Gesuch um medizinische Beurteilung durch eine medizinische UC einreichen. Das
+Gesuch ist zu begründen, mit den notwendigen Beweismitteln zu versehen und
+schriftlich einzureichen.
 Art. 8
 
 Zusatzabklärungen
@@ -184,67 +179,93 @@ Art. 9
 
 Entscheid
 
-1 Die Entscheide der medizinischen UC über die Diensttauglichkeit richten sich nach
+1 Die Entscheide der medizinischen UC über die Militärdiensttauglichkeit richten
 
-den Vorgaben von Anhang 1; bei Stimmengleichheit entscheidet der oder die Vorsitzende.
+sich nach den Vorgaben von Anhang 1; bei Stimmengleichheit entscheidet der oder
+die Vorsitzende.
 2 Ist ein Mitglied der medizinischen UC mit dem Entscheid nicht einverstanden, so
 
 kann es verlangen, dass seine Einwände in den Akten festgehalten werden.
 3 Der Entscheid wird der beurteilten Person mündlich erläutert und schriftlich eröff-
 
-net sowie der Person, die den Antrag gestellt hat, mitgeteilt.
+net sowie allenfalls der Person oder Stelle, die das Gesuch gestellt hat, mitgeteilt.12
 
-4. Abschnitt: Persönlichkeitsschutz5
-Art. 10
+11
+12
 
-Wahrung der Privatsphäre
-
-1 Bei der medizinischen Beurteilung der Diensttauglichkeit und der Dienstfähigkeit
-
-ist die Privatsphäre der zu beurteilenden Person zu wahren.
-2 Dritte dürfen nur mit dem Einverständnis der zu beurteilenden Person anwesend
-
-sein.
-5
-
-Fassung gemäss Anhang 36 Ziff. 4 der V vom 16. Dez. 2009 über die militärischen
-Informationssysteme, in Kraft seit 1. Jan. 2010 (AS 2009 6667).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
 
 3
 
 511.12
-Art. 11
 
 Wehrpflicht
 
+4. Abschnitt: Persönlichkeitsschutz13
+Art. 10
+
+Wahrung der Privatsphäre
+
+1 Bei der medizinischen Beurteilung der Militärdiensttauglichkeit und der Militär-
+
+dienstfähigkeit ist die Privatsphäre der zu beurteilenden Person zu wahren.
+2 Dritte dürfen nur mit dem Einverständnis der zu beurteilenden Person anwesend
+
+sein.
+Art. 11
+
 Dienst-, Amts- und Berufsgeheimnis
 
-Alle Wahrnehmungen anlässlich der medizinischen Beurteilung der Diensttauglichkeit und Dienstfähigkeit unterstehen dem Dienst-, Amts- beziehungsweise Berufsgeheimnis.
-Art. 126
+Alle Wahrnehmungen anlässlich der medizinischen Beurteilung der Militärdiensttauglichkeit und Militärdienstfähigkeit unterstehen dem Dienst-, Amts- beziehungsweise Berufsgeheimnis.
+Art. 1214
 
 Bearbeitung von Daten
 
 Die Sanität der LBA bearbeitet die Personendaten nach den Artikeln 6 und 7 der
-Verordnung vom 16. Dezember 20097 über die militärischen Informationssysteme.
-Art. 138
+Verordnung vom 16. Dezember 200915 über die militärischen Informationssysteme.
+Art. 1316
 
 5. Abschnitt: Rechtsmittel
-Art. 14
+Art. 1417
 
-Grundsatz, Beschwerde- und Revisionsbefugnis
+Beschwerde
 
-1 Soweit Artikel 39 des Militärgesetzes und die Bestimmungen dieser Verordnung
+1 Gegen den Entscheid einer erstinstanzlichen UC kann innerhalb von 30 Tagen
 
-nichts anderes vorsehen, sind im Beschwerdeverfahren die Bestimmungen des
-Bundesgesetzes vom 20. Dezember 19689 über das Verwaltungsverfahren anwendbar.
-2 Zum Einlegen eines Rechtsmittels sind grundsätzlich alle nach Artikel 6 beteiligten
-Personen und Dienststellen berechtigt.
+nach dessen Eröffnung beim Mil Az D Beschwerde eingereicht werden.
+2 Soweit Artikel 39 MG und die Artikel 14 und 15 dieser Verordnung nichts anderes
 
+vorsehen, sind im Beschwerdeverfahren die Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 196818 anwendbar.
 Art. 15
 
 Kosten
 
 Das Beschwerdeverfahren ist kostenlos.
+
+13
+14
+15
+16
+17
+18
+
+4
+
+Fassung gemäss Anhang 36 Ziff. 4 der V vom 16. Dez. 2009 über die militärischen
+Informationssysteme, in Kraft seit 1. Jan. 2010 (AS 2009 6667).
+Fassung gemäss Ziff. I 7 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+SR 510.911
+Aufgehoben durch Anhang 36 Ziff. 4 der V vom 16. Dez. 2009 über die militärischen
+Informationssysteme, mit Wirkung seit 1. Jan. 2010 (AS 2009 6667).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+SR 172.021
+
+Medizinische Beurteilung der Militärdiensttauglichkeit und der Militärdienstfähigkeit 511.12
 
 6. Abschnitt: Schlussbestimmungen
 Art. 16
@@ -257,33 +278,14 @@ vollzieht diese Verordnung.
 2 Der Oberfeldarzt ist im Rahmen seiner Zuständigkeit zum Erlass von Weisungen
 
 ermächtigt.
-
-6
-7
-8
-9
-
-4
-
-Fassung gemäss Ziff. I 7 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5971).
-SR 510.911
-Aufgehoben durch Anhang 36 Ziff. 4 der V vom 16. Dez. 2009 über die militärischen
-Informationssysteme, mit Wirkung seit 1. Jan. 2010 (AS 2009 6667).
-SR 172.021
-
-Medizinische Beurteilung der Diensttauglichkeit und der Dienstfähigkeit
-
 Art. 17
-
-511.12
 
 Aufhebung und Änderung bisherigen Rechtes
 
-1 Die Verordnung vom 9. September 199810 über die medizinische Beurteilung der
+1 Die Verordnung vom 9. September 199819 über die medizinische Beurteilung der
 
 Diensttauglichkeit und Dienstfähigkeit wird aufgehoben.
-2 Die Verordnung vom 10. April 200211 über die Rekrutierung wird gemäss An-
+2 Die Verordnung vom 10. April 200220 über die Rekrutierung wird gemäss An-
 
 hang 3 geändert.
 Art. 18
@@ -292,8 +294,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
-10
-11
+19
+20
 
 [AS 1998 2656, 2002 723 Anhang 2 Ziff. 3]
 SR 511.11
@@ -304,169 +306,148 @@ SR 511.11
 
 Wehrpflicht
 
-Anhang 1
+Anhang 121
 (Art. 9 Abs. 1)
 
-Entscheide der Untersuchungskommissionen
-und ihre Bedeutung aus medizinischer Sicht
-Die Entscheide der medizinischen UC betreffend der Militärdiensttauglichkeit lauten
-wie folgt und haben folgende Auswirkungen:
-A. Stellungspflichtige
+Entscheide der UC betreffend Militärdiensttauglichkeit
+Die Entscheide der UC betreffend die Militärdiensttauglichkeit lauten wie folgt und
+haben folgende Bedeutung:
+A. Stellungspflichtige und Angehörige der Armee
 1.
 
-«Tauglich»:
-Die beurteilte Person kann ohne Vorbehalte in einer Funktion gemäss Anforderungsprofil ausgebildet und eingesetzt werden.
+«Militärdiensttauglich»:
+Die beurteilte Person kann ohne Vorbehalt in einer Funktion der Armee gemäss Anforderungsprofil ausgebildet und eingesetzt werden.
 
 2.
 
-«Tauglich, schiessuntauglich»:
-Die beurteilte Person fasst keine persönliche Waffe. Der Zusatz «Gehör»
-bewirkt, dass sie nicht im Bereich von Lärmquellen (Schiessen, Sprengungen, Baumaschinen und dergleichen) eingesetzt werden darf.
+«Militärdiensttauglich, schiessuntauglich»:
+Die beurteilte Person kann in einer Funktion der Armee gemäss Anforderungsprofil ausgebildet und eingesetzt werden. Sie erhält jedoch keine persönliche Waffe. Der Vermerk «Gehör» bedeutet, dass sie nicht im Bereich
+von Quellen starken Lärms, verursacht insbesondere durch Schiessen,
+Sprengungen oder Baumaschinen, eingesetzt werden darf.
 
 3.
 
-«Zurückgestellt auf die Nachrekrutierung»:
-Die Abklärung oder Heilung des krankhaften Zustandes dauert voraussichtlich bis zur Nachrekrutierung.
+«Militärdiensttauglich, für militärische Fahrerfunktion untauglich»:
+Die beurteilte Person ist militärdiensttauglich, darf aber aus medizinischen
+Gründen nicht in einer militärischen Fahrerfunktion eingesetzt werden.
 
 4.
 
-«Zurückgestellt auf ein Jahr»:
-Die Abklärung oder Heilung des krankhaften Zustandes dauert voraussichtlich bis zur Aushebung des folgenden Jahres.
+«Militärdienstuntauglich»:
+Die beurteilte Person genügt den Anforderungen des Militärdienstes nicht.
 
-5.
-
-«Zurückgestellt auf zwei Jahre»:
-Die Abklärung oder Heilung des krankhaften Zustandes dauert voraussichtlich bis zur Aushebung des übernächsten Jahres.
-
-6.
-
-«Untauglich»:
-Die beurteilte Person leistet keinen Militärdienst.
-
-Gesamthaft dürfen die Zurückstellungen vier Jahre nicht überschreiten.
-B. Nichtausexerzierte
+B. Stellungspflichtige
 1.
 
-«Tauglich»:
-Die beurteilte Person kann ohne Vorbehalte in einer Funktion gemäss Anforderungsprofil ausgebildet und eingesetzt werden.
+«Zurückgestellt bis zur Nachrekrutierung»:
+Die beurteilte Person genügt den Anforderungen des Militärdienstes zum
+Zeitpunkt der Beurteilung nicht. Eine erneute Beurteilung wird bei der
+Nachrekrutierung vorgenommen.
+
+2.
+
+«Zurückgestellt auf ein Jahr»:
+Die beurteilte Person genügt den Anforderungen des Militärdienstes zum
+Zeitpunkt der Beurteilung nicht. Eine erneute Beurteilung wird bei der Rekrutierung des folgenden Jahres vorgenommen.
+
+21
 
 6
 
-Medizinische Beurteilung der Diensttauglichkeit und der Dienstfähigkeit
+Fassung gemäss Ziff. II der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
 
-2.
-
-511.12
-
-«Tauglich, schiessuntauglich»:
-Mit einer persönlichen Waffe Ausgerüstete haben diese zurückzuerstatten
-und sind nicht mehr schiesspflichtig. Der Zusatz «Gehör» bewirkt, dass die
-beurteilte Person nicht im Bereich von Lärmquellen (Schiessen, Sprengungen, Baumaschinen und dergleichen) eingesetzt werden darf.
+Medizinische Beurteilung der Militärdiensttauglichkeit und der Militärdienstfähigkeit 511.12
 
 3.
 
-«Tauglich, für Beförderungsdienst untauglich»:
-Die beurteilte Person darf aus medizinischen Gründen nicht für Beförderungsdienste aufgeboten werden.
+«Zurückgestellt auf zwei Jahre»:
+Die beurteilte Person genügt den Anforderungen des Militärdienstes zum
+Zeitpunkt der Beurteilung nicht. Eine erneute Beurteilung wird bei der Rekrutierung des übernächsten Jahres vorgenommen.
 
 4.
 
-«Tauglich nur für Ausbildung und Support»:
-Die betroffenen Person darf nur im Gefäss Ausbildung und Support eingeteilt werden. Die Marsch-, Trag- und/oder Hebefähigkeit kann leicht oder
-erheblich eingeschränkt sein und die Person kann entsprechend nur in differenzierten Funktionen ausgebildet und eingesetzt werden.
+«Zurückgestellt bis … zur Beurteilung durch Spezial UC»:
+Die beurteilte Person müsste grundsätzlich aus medizinischen Gründen militär- und schutzdienstuntauglich erklärt werden. Falls sie ersatzpflichtig ist
+und ihren Dienstwillen ausdrücklich schriftlich bekundet, kann sie vor Ablauf der Frist zur medizinischen Beurteilung durch eine vom Mil Az D bestimmte Spezial UC aufgeboten werden.
 
-5.
+Gesamthaft dürfen die Zurückstellungen vier Jahre nicht überschreiten.
+C. Angehörige der Armee
+1.
+
+«Militärdiensttauglich, für Beförderungsdienst untauglich»:
+Die beurteilte Person ist militärdiensttauglich, darf aber aus medizinischen
+Gründen nicht für Beförderungsdienste aufgeboten werden.
+
+2.
+
+«Militärdiensttauglich nur für Ausbildung und Support»:
+Die beurteilte Person ist militärdiensttauglich, darf aber nur in eine Formation Ausbildung und Support eingeteilt werden. Ihre Marsch-, Trag- oder
+Hebefähigkeit ist leicht oder erheblich eingeschränkt. Die beurteilte Person
+wird nur in bestimmten Funktionen ausgebildet und eingesetzt.
+
+3.
 
 «Dispensiert bis …»:
 Eine Dispensation ist für die Dauer von höchstens zwei Jahren zulässig.
 Während der Dispensation ist die beurteilte Person vom Militärdienst und
 den ausserdienstlichen Pflichten befreit, mit Ausnahme der Meldepflicht und
 der Pflicht zu Aufbewahrung und Unterhalt der persönlichen Ausrüstung.
-Nach Ablauf der Frist ist sie wieder tauglich.
+Nach Ablauf der Frist ist sie wieder militärdiensttauglich.
 
-6.
+4.
 
 «Dispensiert bis … mit Neubeurteilung»:
 Wie «dispensiert»: Die beurteilte Person wird vor Ablauf der Frist nochmals
-vor die medizinische UC aufgeboten.
-
-7.
-
-«Untauglich»:
-Die beurteilte Person leistet keinen Militärdienst mehr beziehungsweise
-scheidet aus der Armee aus.
-
-Die Ziffern 2, 3 und 4 können untereinander kombiniert werden.
-C. Ausexerzierte
-1.
-
-«Tauglich»:
-Die beurteilte Person kann ohne Vorbehalte in einer Funktion gemäss Anforderungsprofil ausgebildet und eingesetzt werden.
-
-2.
-
-«Tauglich, schiessuntauglich»:
-Mit einer persönlichen Waffe Ausgerüstete haben diese zurückzuerstatten
-und sind nicht mehr schiesspflichtig. Der Zusatz «Gehör» bewirkt, dass die
-beurteilte Person nicht im Bereich von Lärmquellen (Schiessen, Sprengungen, Baumaschinen und dergleichen) eingesetzt werden darf.
-
-7
-
-511.12
-3.
-
-Wehrpflicht
-
-«Tauglich, für Beförderungsdienst untauglich»:
-Die beurteilte Person darf aus medizinischen Gründen nicht für Beförderungsdienste aufgeboten werden.
-
-4.
-
-«Tauglich nur für Ausbildung und Support»:
-Die betroffene Person darf nur im Gefäss Ausbildung und Support eingeteilt
-werden. Die Marsch-, Trag- und/oder Hebefähigkeit kann leicht oder erheblich eingeschränkt sein und die Person kann entsprechend nur in differenzierten Funktionen ausgebildet und eingesetzt werden.
+aufgeboten und von der UC beurteilt.
 
 5.
 
-«Dispensiert bis …»:
-Eine Dispensation ist für die Dauer von höchstens zwei Jahren zulässig.
-Während der Dispensation ist die beurteilte Person vom Militärdienst und
-den ausserdienstlichen Pflichten befreit, mit Ausnahme der Meldepflicht und
-der Pflicht zu Aufbewahrung und Unterhalt der persönlichen Ausrüstung.
-Nach Ablauf der Frist ist sie wieder tauglich.
+«Dispensiert bis … mit Beurteilung durch Spezial UC»
+Wie «dispensiert»: Die beurteilte Person müsste grundsätzlich aus medizinischen Gründen militär- und schutzdienstuntauglich erklärt werden. Falls sie
+ersatzpflichtig ist und ihren Dienstwillen ausdrücklich schriftlich bekundet,
+kann sie vor Ablauf der Frist zur medizinischen Beurteilung durch eine vom
+Mil Az D bestimmte Spezial UC aufgeboten werden.
 
-6.
+Buchstabe A Ziffern 2 und 3 sowie Buchstabe C Ziffern 1 und 2 können kombiniert
+werden.
+7
 
-«Dispensiert bis … mit Neubeurteilung»:
-Wie «dispensiert». Die beurteilte Person wird vor Ablauf der Frist nochmals
-vor die medizinische UC aufgeboten.
+511.12
 
-7.
+Wehrpflicht
 
-«Untauglich»:
-Die beurteilte Person leistet keinen Militärdienst mehr beziehungsweise
-scheidet aus der Armee aus.
+D. Angehörige der Armee in Spezialistenfunktionen22
+Zusätzlich zu den Buchstaben A und C:
+1.
 
-Die Ziffern 2, 3 und 4 können untereinander kombiniert werden.
-D. Spezialisten12
-Alle Entscheide wie unter Buchstabe C. Zusätzlicher Entscheid:
-8.
+«Militärdiensttauglich, mit Einschränkungen»:
+Die beurteilte Person ist militärdiensttauglich. Ihre Marsch-, Trag- und Hebefähigkeit ist leicht oder erheblich eingeschränkt. Die beurteilte Person
+wird nur in differenzierten Funktionen ausgebildet und eingesetzt.
 
-«Tauglich, mit Einschränkungen»:
-Die Marsch-, Trag- und/oder Hebefähigkeit ist leicht oder erheblich eingeschränkt. Die beurteilte Person darf nur in differenzierten Funktionen ausgebildet und eingesetzt werden.
+E. Entscheid der Spezial UC
+1.
 
-12
+«Militärdiensttauglich nur für besondere Funktionen, mit Auflagen»:
+Die beurteilte Person müsste grundsätzlich aus medizinischen Gründen militär- und schutzdienstuntauglich erklärt werden oder hat den Entscheid «Zurückgestellt bis … zur Beurteilung durch Spezial UC» gemäss Buchstabe B
+Ziffer 4 respektive «Dispensiert bis … mit Beurteilung durch Spezial UC»
+gemäss Buchstabe C Ziffer 5. Falls sie ersatzpflichtig ist und ihren Dienstwillen ausdrücklich schriftlich bekundet hat, kann sie von einer speziell gebildeten UC als Betriebssoldat in eine Formation Ausbildung und Support
+«Betr Det» eingeteilt werden. Die Anforderungen des Dienstes müssen auf
+die zivile Tätigkeit sowie die körperlichen und geistigen Fähigkeiten der betroffenen Person abgestimmt werden. Der vorsitzende Arzt oder die vorsitzende Ärztin der UC kann verbindliche Auflagen für die Dienstausübung
+machen.
+
+22
 
 8
 
-Bezeichnung gemäss Art. 4 der V vom 19. Nov. 2003 über die Militärdienstpflicht
-(AS 2003 4609).
+Bezeichnung nach Art. 4 der Verordnung vom 19. Nov. 2003 über die Militärdienstpflicht
+(SR 512.21).
 
-Medizinische Beurteilung der Diensttauglichkeit und der Dienstfähigkeit
+Medizinische Beurteilung der Militärdiensttauglichkeit und der Militärdienstfähigkeit 511.12
 
-511.12
-Anhang 213
+Anhang 223
 
-13
+23
 
 Aufgehoben durch Anhang 36 Ziff. 4 der V vom 16. Dez. 2009 über die militärischen
 Informationssysteme, mit Wirkung seit 1. Jan. 2010 (AS 2009 6667).
@@ -481,9 +462,9 @@ Anhang 3
 (Art. 17 Abs. 2)
 
 Änderung bisherigen Rechts
-…14
+…24
 
-14
+24
 
 10
 

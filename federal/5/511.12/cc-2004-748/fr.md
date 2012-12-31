@@ -5,25 +5,26 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Ordonnance du 24 novembre 2004 concernant l'appréciation médicale de l'aptitude au service militaire et de l'aptitude à faire du service militaire (OAMAS)"
 short: "OAMAS"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20110101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
 concernant l’appréciation médicale de l’aptitude
-au service et de l’aptitude à faire service
+au service militaire et de l’aptitude à faire du
+service militaire
 
 511.12
 
-(OAMAS)
-du 24 novembre 2004 (Etat le 1er janvier 2011)
+(OAMAS)1
+du 24 novembre 2004 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 3, et 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et
-l’administration militaire (LAAM)1,2
+l’administration militaire (LAAM)2,3
 vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection
-de la population et sur la protection civile3,
+de la population et sur la protection civile4,
 arrête:
 
 Section 1
@@ -35,41 +36,39 @@ Art. 1
 Objet
 
 La présente ordonnance règle la procédure applicable à l’appréciation médicale de
-l’aptitude au service et de l’aptitude à faire service.
-Art. 2
+l’aptitude au service militaire5 et de l’aptitude à faire du service militaire6.
+Art. 27
 
-Définitions
+Aptitude au service militaire et aptitude à faire du service militaire
 
-1 Est apte au service la personne qui, du point de vue médical, satisfait physique-
+1 Est apte au service militaire la personne qui, du point de vue médical, satisfait
 
-ment, intellectuellement et psychiquement aux exigences du service militaire, respectivement du service de la protection civile et qui, dans l’accomplissement de ces
-services, ne nuit pas à sa santé ni à celle d’autrui.
-2 Est apte à faire service la personne qui est en mesure d’effectuer momentanément
+physiquement, intellectuellement et psychiquement aux exigences du service militaire et qui, dans l’accomplissement de ce service, ne nuit pas à sa santé ou à celle
+d’autrui.
+2 Est apte à faire du service militaire la personne apte au service militaire qui, du
 
-du service du point de vue médical.
-
-Section 2
-
-Autorités et compétence
-
-Art. 3
-
-Médecin en chef de l’armée
-
-Le médecin en chef de l’armée:
-a.
-
-est chargé de la surveillance de l’appréciation médicale:
-1. de l’aptitude au service et de l’aptitude à faire service dans l’armée,
+point de vue médical, est en mesure d’effectuer le service militaire à venir.
 
 RO 2004 4955
 1
-RS 510.10
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6493).
 2
-Nouvelle teneur selon le ch. I 7 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5971).
+RS 510.10
 3
+Nouvelle teneur selon le ch. I 7 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5971).
+4
 RS 520.1
+5
+Nouvelle expression selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6493). Il a été tenu compte de cette mod. dans tout le texte.
+6
+Nouvelle expression selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6493). Il a été tenu compte de cette mod. dans tout le texte.
+7
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6493).
 
 1
 
@@ -77,30 +76,18 @@ RS 520.1
 
 Obligations militaires
 
-2.
+Section 2
 
-de l’aptitude au service de la protection civile;
+Autorités et compétence
 
-b.
-
-veille à la protection et à la sécurité des données sanitaires;
-
-c.
-
-est l’instance de recours pour les décisions médicales prises par l’Institut de
-médecine aéronautique (IMA);
-
-d.
-
-est responsable de l’appréciation de l’aptitude médicale des officiers généraux et d’autres personnes pour autant que cela soit prescrit ou prévu.
-
+Art. 38
 Art. 4
 
 Commissions de visite sanitaire
 
 1 Le médecin en chef de l’armée forme les commissions de visite sanitaire (CVS)
 
-qui procèdent à l’appréciation médicale de l’aptitude au service.
+qui procèdent à l’appréciation médicale de l’aptitude au service militaire.
 2 Chaque CVS comprend un président et au moins un membre adjoint titulaires d’un
 
 diplôme fédéral de médecine et incorporés comme médecins militaires ou engagés
@@ -117,11 +104,7 @@ a.
 
 durant le service: les médecins responsables de l’assistance à la troupe;
 
-b.
-
-en dehors du service: les médecins du Service sanitaire de la Base logistique
-de l’armée (BLA) employés à cet effet;
-
+b.9 en dehors du service: les médecins des Affaires sanitaires de la Base logistique de l’armée (BLA) employés à cet effet;
 c.
 
 pour les membres des Forces aériennes ayant des fonctions particulières:
@@ -135,57 +118,67 @@ Section 3
 
 Procédure de la commission de visite sanitaire
 
-Art. 64
+Art. 610
 
-Demande d’appréciation médicale
+Moment
 
-1 Les personnes et les services habilités selon l’art. 20, al. 1, LAAM peuvent adres-
+L’aptitude au service militaire des conscrits est soumise à l’appréciation médicale
+lors du recrutement.
+Art. 6a11
 
-ser aux Affaires sanitaires de la BLA une demande d’appréciation médicale par une
-CVS, formulée par écrit et motivée. Cette demande sera munie des moyens de
-preuve nécessaires.
-2 Les médecins compétents des Affaires sanitaires de la BLA désignent la CVS
+Appréciation après le recrutement
 
-chargée de procéder à l’appréciation médicale.
+1 La personne soumise à l’appréciation médicale après le recrutement est convoquée
 
-4
+à une journée d’examen médical et d’appréciation médicale (EAM).
+2 Le Service médico-militaire (S méd mil) des Affaires sanitaires de la BLA désigne
+
+la CVS compétente.
+8
+9
+10
+11
 
 2
 
-Nouvelle teneur selon le ch. I 7 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5971).
+Abrogé par le ch. I de l’O du 14 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6493).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6493).
+Nouvelle teneur selon le ch. I 7 de l’O du 3 déc. 2010 (RO 2010 5971). Abrogé par le
+ch. I de l’O du 14 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6493).
+Introduit par le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6493).
 
-Appréciation médicale de l'aptitude au service et à faire service
-
-Art. 7
+Appréciation médicale de l’aptitude au service militaire et à faire du service militaire
 
 511.12
 
-Convocation
+3 Jusqu’à l’appréciation médicale, la personne convoquée est dispensée:
 
-1 La personne qui doit être examinée par une CVS est convoquée à une journée
-
-d’examen médical et d’appréciation médicale (EAM).
-2 La personne qui doit être examinée est, jusqu’au moment de l’appréciation médi-
-
-cale, dispensée:
 a.
 
-d’entrer au service pour un service d’instruction;
+d’entrer au service d’instruction;
 
 b.
 
-d’entrer au service pour un service d’appui ou un service actif;
+d’entrer au service d’appui ou au service actif de l’armée;
 
 c.
 
-d’accomplir le tir obligatoire hors du service.
+d’accomplir du tir obligatoire hors du service.
 
-3 Les autorités compétentes peuvent, d’entente avec la personne concernée, renoncer
+4 Si les certificats médicaux et autres rapports suffisent pour l’appréciation, la CVS
 
-à une convocation ou prendre une décision selon la procédure par défaut pour autant
-que les certificats médicaux ou les autres pièces jointes au dossier suffisent à
-l’appréciation médicale.
+compétente peut prendre une décision en l’absence de la personne concernée,
+d’entente avec cette dernière.
+Art. 712
+
+Demande
+
+Les personnes et les services visés à l’art. 20, al. 1, LAAM, peuvent déposer une
+demande d’appréciation médicale par une CVS auprès du S méd mil. La demande
+doit être motivée, accompagnée des moyens de preuve nécessaire et déposée par
+écrit.
 Art. 8
 
 Investigations complémentaires
@@ -197,71 +190,79 @@ Art. 9
 
 Décision
 
-1 La CVS prend une décision concernant l’aptitude au service conformément aux
+1 La CVS prend une décision concernant l’aptitude au service militaire conformé-
 
-prescriptions de l’annexe 1; en cas d’égalité des voix, la décision finale revient au
-président.
+ment aux prescriptions de l’annexe 1; en cas d’égalité des voix, la décision finale
+revient au président.
 2 Si l’un des membres de la CVS n’est pas d’accord avec la décision qui a été prise,
 
 il peut demander l’inscription de ses objections au dossier.
-3 La décision de la CVS est exposée oralement et notifiée par écrit à la personne
+3 La décision est exposée oralement et notifiée par écrit à la personne examinée, et
 
-examinée et communiquée au requérant.
+éventuellement communiquée à la personne ou au service qui a déposé la demande.13
 
 Section 4
 
-Protection de la personnalité5
+Protection de la personnalité14
 
 Art. 10
 
 Protection de la sphère privée
 
-1 Lors de l’appréciation médicale de l’aptitude au service et de l’aptitude à faire ser-
+1 Lors de l’appréciation médicale de l’aptitude au service militaire et de l’aptitude à
 
-vice, la sphère privée de la personne qui doit être examinée doit être protégée.
-2 La présence de tiers n’est autorisée qu’avec l’accord de la personne qui doit être
+faire service, la sphère privée de la personne qui doit être examinée doit être protégée.
+12
+13
+14
 
-examinée.
-
-5
-
-Nouvelle teneur selon le ch. 4 de l'annexe 36 à l'O du 16 déc. 2009 sur les systèmes
-d'information de l'armée, en vigueur depuis le 1er janv. 2010 (RO 2009 6667).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6493).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6493).
+Nouvelle teneur selon le ch. 4 de l’annexe 36 à l’O du 16 déc. 2009 sur les systèmes
+d’information de l’armée, en vigueur depuis le 1er janv. 2010 (RO 2009 6667).
 
 3
 
 511.12
-Art. 11
 
 Obligations militaires
+
+2 La présence de tiers n’est autorisée qu’avec l’accord de la personne qui doit être
+
+examinée.
+Art. 11
 
 Secret de service, secret de fonction et secret professionnel
 
 Toutes les constatations faites durant l’appréciation médicale de l’aptitude au service
-et de l’aptitude à faire service sont soumises au secret de service, au secret de fonction et au secret professionnel.
-Art. 126
+militaire et de l’aptitude à faire du service militaire sont soumises au secret de service, au secret de fonction et au secret professionnel.
+Art. 1215
 
 Traitement des données
 
 Les Affaires sanitaires de la BLA traitent les données personnelles selon les art. 6
 et 7 de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de
-l’armée7.
-Art. 138
+l’armée16.
+Art. 1317
 
 Section 5
 
 Voies de droit
 
-Art. 14
+Art. 1418
 
-Principe, droit de recours et droit de révision
+Recours
 
-1 La loi fédérale du 20 décembre 1968 sur la procédure administrative9 est applica-
+1 Un recours peut être déposé auprès du S méd mil contre la décision en première
 
-ble à la procédure de recours pour autant que l’art. 39 LAAM et les dispositions de
-la présente ordonnance n’en disposent autrement.
-2 Les voies de droit sont ouvertes aux personnes et aux services concernés selon
-l’art. 6.
+instance de la CVS dans un délai de 30 jours après la notification de la décision en
+question.
+2 Dans la mesure où l’art. 39 LAAM et les art. 14 et 15 de la présente ordonnance
+
+n’en disposent pas autrement, les dispositions de la loi fédérale du 20 décembre
+1968 sur la procédure administrative19 s’appliquent à la procédure de recours.
 Art. 15
 
 Frais
@@ -279,38 +280,40 @@ Exécution
 1 Le Département fédéral de la défense, de la protection de la population et des
 
 sports exécute la présente ordonnance.
-2 Le médecin en chef de l’armée est autorisé, dans le cadre de ses compétences, à
-
-édicter des directives.
-
-6
-7
-8
-9
+15
+16
+17
+18
+19
 
 4
 
-Nouvelle teneur selon le ch. I 7 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I 7 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5971).
 RS 510.911
-Abrogé par le ch. 4 de l'annexe 36 à l'O du 16 déc. 2009 sur les systèmes d'information de
-l'armée, avec effet au 1er janv. 2010 (RO 2009 6667).
+Abrogé par le ch. 4 de l’annexe 36 à l’O du 16 déc. 2009 sur les systèmes d’information
+de l’armée, avec effet au 1er janv. 2010 (RO 2009 6667).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6493).
 RS 172.021
 
-Appréciation médicale de l'aptitude au service et à faire service
-
-Art. 17
+Appréciation médicale de l’aptitude au service militaire et à faire du service militaire
 
 511.12
+
+2 Le médecin en chef de l’armée est autorisé, dans le cadre de ses compétences, à
+
+édicter des directives.
+Art. 17
 
 Abrogation et modification du droit en vigueur
 
 1 L’ordonnance
 
 du 9 septembre 1998 concernant l’appréciation médicale de
-l’aptitude au service et de l’aptitude à faire service10 est abrogée.
+l’aptitude au service et de l’aptitude à faire service20 est abrogée.
 
-2 L’ordonnance du 10 avril 2002 sur le recrutement11 est modifiée conformément à
+2 L’ordonnance du 10 avril 2002 sur le recrutement21 est modifiée conformément à
 
 l’annexe 3.
 Art. 18
@@ -319,8 +322,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2005.
 
-10
-11
+20
+21
 
 [RO 1998 2656, 2002 723 appendice 2 ch. 3]
 RS 511.11
@@ -331,178 +334,171 @@ RS 511.11
 
 Obligations militaires
 
-Annexe 1
+Annexe 122
 (art. 9, al. 1)
 
-Effets sur le plan médical des décisions des commissions de visite
-sanitaire
-Les décisions des CVS concernant l’aptitude au service militaire ont les effets suivants:
-A. Conscrits
+Décisions des CVS concernant l’aptitude au service militaire
+Les décisions des CVS concernant l’aptitude au service militaire ont la teneur et les
+effets suivants:
+A. Conscrits et militaires
 1.
 
-«Apte»:
+«Apte au service militaire»:
 La personne examinée peut être instruite et engagée sans réserve dans une
 fonction conforme au profil d’exigences.
 
 2.
 
-«Apte, inapte au tir»:
-La personne examinée ne touche pas d’arme personnelle. La mention supplémentaire «ouïe» signifie qu’elle ne doit pas être engagée dans un domaine
-générant des nuisances sonores (tirs, emploi d’explosifs, machines de chantier et autres bruits similaires).
+«Apte au service militaire, inapte au tir»:
+La personne examinée peut être instruite et engagée dans une fonction
+conforme au profil d’exigences, mais elle ne touche pas d’arme personnelle.
+La mention «ouïe» signifie qu’elle ne doit pas être engagée dans un domaine
+générant de fortes nuisances sonores (tir, emploi d’explosifs ou de machines
+de chantier).
 
 3.
 
-«Ajourné au recrutement complémentaire»:
-Le dépistage ou la guérison de l’état maladif durera probablement jusqu’au
-recrutement complémentaire.
+«Apte au service militaire, inapte à la fonction militaire de chauffeur»:
+La personne examinée est apte au service militaire, mais elle ne peut pas être
+engagée dans une fonction militaire de chauffeur pour des raisons médicales.
 
 4.
 
-«Ajourné à une année»:
-Le dépistage ou la guérison de l’état maladif durera probablement jusqu’au
-recrutement de l’année suivante.
+«Inapte au service militaire»:
+La personne examinée ne répond pas aux exigences du service militaire.
 
-5.
-
-«Ajourné à deux ans»:
-Le dépistage ou la guérison de l’état maladif durera probablement jusqu’au
-recrutement qui aura lieu dans deux ans.
-
-6.
-
-«Inapte»:
-La personne examinée n’effectue pas de service militaire.
-
-Globalement, les ajournements ne doivent pas dépasser quatre ans.
-B. Militaires non instruits
+B. Conscrits
 1.
 
-«Apte»:
-La personne examinée peut être instruite et engagée sans réserve dans une
-fonction conforme au profil d’exigences.
+«Ajourné au recrutement complémentaire»:
+La personne examinée ne répond pas aux exigences du service militaire au
+moment de l’appréciation. Une nouvelle appréciation sera effectuée lors du
+recrutement complémentaire.
+
+2.
+
+«Ajourné à une année»:
+La personne examinée ne répond pas aux exigences du service militaire au
+moment de l’appréciation. Une nouvelle appréciation sera effectuée lors du
+recrutement de l’année suivante.
+
+22
 
 6
 
-Appréciation médicale de l'aptitude au service et à faire service
+Nouvelle teneur selon le ch. II de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6493).
 
-2.
-
-511.12
-
-«Apte, inapte au tir»:
-Les militaires équipés d’une arme personnelle doivent la restituer et ne sont
-plus astreints au tir. La mention supplémentaire «ouïe» signifie que la personne examinée ne peut pas être engagée dans un domaine générant des nuisances sonores (tirs, emploi d’explosifs, machines de chantier et autres).
+Appréciation médicale de l’aptitude au service militaire et à faire du service militaire
 
 3.
 
-«Apte, inapte au service d’avancement»:
-La personne examinée ne peut pas être convoquée à un service d’avancement pour des raisons médicales.
+511.12
+
+«Ajourné à deux ans»:
+La personne examinée ne répond pas aux exigences du service militaire au
+moment de l’appréciation. Une nouvelle appréciation sera effectuée lors du
+recrutement qui aura lieu dans deux ans.
 
 4.
 
-«Apte, seulement pour l’instruction et le support»:
-La personne examinée ne doit être incorporée que dans le contingent de
-l’instruction et du support. L’aptitude à la marche, à porter et à soulever des
-charges est légèrement, voire fortement diminuée. Par conséquent, la personne ne peut être instruite et engagée que dans des fonctions particulières.
+«Ajourné jusqu’à … pour appréciation par une CVS spéciale»:
+En principe, la personne examinée devrait être déclarée inapte au service
+militaire et au service dans la protection civile pour des raisons médicales. Si
+elle n’est pas libérée de l’obligation de payer la taxe d’exemption et qu’elle
+exprime par écrit sa volonté d’effectuer du service, elle peut être convoquée
+avant l’expiration du délai à une appréciation médicale par une CVS spéciale
+désignée par le S méd mil.
 
-5.
-
-«Dispensé jusqu’au …»:
-Une dispense est valable pour une durée de deux ans au plus. Durant la dispense, la personne examinée est libérée du service militaire et des obligations hors du service, à l’exception de l’obligation de s’annoncer et de
-l’obligation de garder et d’entretenir son équipement personnel. Une fois la
-dispense échue, elle est de nouveau apte.
-
-6.
-
-«Dispensé jusqu’au … avec nouvelle appréciation»:
-Comme «dispensé». La personne examinée sera convoquée devant la CVS
-avant l’expiration de la dispense.
-
-7.
-
-«Inapte»:
-La personne examinée n’effectue plus de service militaire; elle quitte
-l’armée.
-
-Les ch. 2, 3 et 4 peuvent être combinés.
-C. Militaires instruits
+Globalement, les ajournements ne doivent pas dépasser quatre ans.
+C. Militaires
 1.
 
-«Apte»:
-La personne examinée peut être instruite et engagée sans réserve dans une
-fonction conforme au profil d’exigences.
+«Apte au service militaire, inapte au service d’avancement»:
+La personne examinée est apte au service militaire, mais elle ne peut pas être
+convoquée à un service d’avancement pour des raisons médicales.
 
 2.
 
-«Apte, inapte au tir»:
-Les militaires équipés d’une arme personnelle doivent la restituer et ne sont
-ainsi plus astreints au tir. La mention supplémentaire «ouïe» signifie que la
-personne examinée ne peut pas être engagée dans un domaine générant des
-nuisances sonores (tirs, emploi d’explosifs, machines de chantier et autres).
+«Apte au service militaire, seulement pour l’instruction et le support»:
+La personne examinée est apte au service militaire, mais elle ne doit être
+incorporée que dans une formation de l’instruction et du support. L’aptitude
+à la marche, à porter et à soulever des charges est légèrement ou fortement
+diminuée. La personne n’est instruite et engagée que dans certaines fonctions.
+
+3.
+
+«Dispensé jusqu’au …»:
+Une dispense est autorisée pour une durée de deux ans au plus. Durant la
+dispense, la personne examinée est libérée du service militaire et des obligations hors du service, à l’exception de l’obligation de s’annoncer et de
+l’obligation de garder et d’entretenir son équipement personnel. Une fois la
+dispense échue, elle est de nouveau apte.
+
+4.
+
+«Dispensé jusqu’au … avec nouvelle appréciation»:
+Comme «dispensé»: la personne examinée sera convoquée devant la CVS et
+examinée avant l’expiration de la dispense.
+
+5.
+
+«Dispensé jusqu’au … avec appréciation par une CVS spéciale»:
+Comme «dispensé»: en principe, la personne examinée devrait être déclarée
+inapte au service militaire et au service dans la protection civile pour des raisons médicales. Si elle n’est pas libérée de l’obligation de payer la taxe
+d’exemption et qu’elle exprime par écrit sa volonté d’effectuer du service,
 
 7
 
 511.12
-3.
 
 Obligations militaires
 
-«Apte, inapte au service d’avancement»:
-La personne examinée ne peut pas être convoquée à un service
-d’avancement pour des raisons médicales.
+elle peut être convoquée avant l’expiration du délai à une appréciation médicale par une CVS spéciale désignée par le S méd mil.
+Les let. A, ch. 2 et 3, et C, ch. 1 et 2, peuvent être combinées.
 
-4.
+D. Militaires avec fonctions de spécialistes23
+En sus des lettres A et C:
+1.
 
-«Apte, seulement pour l’instruction et le support»:
-La personne examinée ne doit être incorporée que dans le contingent de
-l’instruction et du support. L’aptitude à la marche, à porter et à soulever des
-charges est légèrement, voire fortement diminuée. Par conséquent, la personne ne peut être instruite et engagée que dans des fonctions particulières.
+«Apte au service militaire, avec restrictions»:
+La personne examinée est apte au service militaire. L’aptitude à la marche, à
+porter et à soulever des charges est légèrement ou fortement diminuée. La
+personne n’est instruite et engagée que dans des fonctions particulières.
 
-5.
+E. Décision de la CVS spéciale
+1.
 
-«Dispensé jusqu’au …»:
-Une dispense est valable pour une durée de deux ans au plus. Durant la dispense, la personne examinée est libérée du service militaire et des obligations hors du service, à l’exception de l’obligation de s’annoncer et de
-l’obligation de garder et d’entretenir son équipement personnel. Une fois la
-dispense échue, elle est de nouveau apte.
+«Apte au service militaire uniquement dans des fonctions particulières, sous
+réserve»:
+En principe, la personne examinée devrait être déclarée inapte au service
+militaire et au service de protection civile pour des raisons médicales ou a
+reçu la décision «Ajourné jusqu’à … l’appréciation par une CVS spéciale»
+selon la let. B, ch. 4, ou «Dispensé jusqu’au … avec appréciation par une
+CVS spéciale» selon la let. C, ch. 5. Si elle n’est pas libérée de l’obligation
+de payer la taxe d’exemption et qu’elle a exprimé par écrit sa volonté
+d’effectuer du service, elle peut être incorporée comme soldat d’exploitation
+dans une formation de l’instruction et du support «dét exploit» par une CVS
+constituée spécialement à cet effet. Les exigences du service doivent correspondre à l’activité civile ainsi qu’aux aptitudes physiques et intellectuelles
+de la personne concernée. Le médecin qui préside la CVS peut émettre des
+réserves contraignantes pour l’accomplissement du service.
 
-6.
-
-«Dispensé jusqu’au … avec nouvelle appréciation»:
-Comme «dispensé». La personne examinée sera convoquée devant la CVS
-avant l’expiration de la dispense.
-
-7.
-
-«Inapte»:
-La personne examinée n’effectue plus de service militaire; elle quitte
-l’armée.
-
-Les ch. 2, 3 et 4 peuvent être combinés.
-D. Spécialistes12
-Mêmes décisions que pour la lettre C. Décision supplémentaire:
-8.
-
-«Apte, avec restrictions»:
-L’aptitude à la marche, à porter et à soulever des charges est légèrement,
-voire fortement diminuée. Par conséquent, la personne ne peut être instruite
-et engagée que dans des fonctions particulières.
-
-12
+23
 
 8
 
-Désignation selon l’art. 4 de l’O du 19 nov. 2003 concernant les obligations militaires
-(RO 2003 4609).
+Fonctions au sens de l’art. 4 de l’O du 19 nov. 2003 concernant les obligations militaires,
+en vigueur depuis le 1er janv. 2004 (RS 512.21).
 
-Appréciation médicale de l'aptitude au service et à faire service
+Appréciation médicale de l’aptitude au service militaire et à faire du service militaire
 
 511.12
-Annexe 213
 
-13
+Annexe 224
 
-Abrogée par le ch. 4 de l'annexe 36 à l'O du 16 déc. 2009 sur les systèmes d'information
-de l'armée, avec effet au 1er janv. 2010 (RO 2009 6667).
+24
+
+Abrogée par le ch. 4 de l’annexe 36 à l’O du 16 déc. 2009 sur les systèmes d’information
+de l’armée, avec effet au 1er janv. 2010 (RO 2009 6667).
 
 9
 
@@ -514,9 +510,9 @@ Annexe 3
 (art. 17, al. 2)
 
 Modifications du droit en vigueur
-...14
+...25
 
-14
+25
 
 10
 
