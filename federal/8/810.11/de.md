@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/554"
 title: "Bundesgesetz vom 18. Dezember 1998 über die medizinisch unterstützte Fortpflanzung (Fortpflanzungsmedizingesetz, FMedG)"
 short: "FMedG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-554-20070101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-554-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 810.11
 
 (Fortpflanzungsmedizingesetz, FMedG)
-vom 18. Dezember 1998 (Stand am 13. Juni 2006)
+vom 18. Dezember 1998 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24novies Absätze 1 und 2, 64 und 64bis
@@ -129,21 +129,19 @@ a.
 
 zu denen ein Kindesverhältnis im Sinne der Artikel 252–263 des Zivilgesetzbuchs3 (ZGB) begründet werden kann; und
 
-b.
-
-die auf Grund ihres Alters und ihrer persönlichen Verhältnisse voraussichtlich bis zur Mündigkeit des Kindes für dessen Pflege und Erziehung sorgen
-können.
-
+b.4 die auf Grund ihres Alters und ihrer persönlichen Verhältnisse voraussichtlich bis zur Volljährigkeit des Kindes für dessen Pflege und Erziehung
+sorgen können.
 3 Gespendete Samenzellen dürfen nur bei Ehepaaren verwendet werden.
 4 Keimzellen oder imprägnierte Eizellen dürfen nach dem Tod der Person, von der
 
 sie stammen, nicht mehr verwendet werden.
-
 3
+4
 
 2
 
 SR 210
+Fassung gemäss Anhang Ziff. 20 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 Fortpflanzungsmedizingesetz
 
@@ -371,7 +369,7 @@ ligungserteilung erfüllt bleiben und allfällige Auflagen eingehalten werden.
 3 Stellt sie schwere Verstösse gegen dieses Gesetz fest, so entzieht sie die Bewilli-
 
 gung.
-Art. 134
+Art. 135
 Art. 14
 
 Ausführungsbestimmungen
@@ -379,10 +377,10 @@ Ausführungsbestimmungen
 Der Bundesrat erlässt die Ausführungsbestimmungen über Erteilung und Entzug der
 Bewilligung sowie über Berichterstattung und Aufsicht.
 
-4
+5
 
 Aufgehoben durch Anhang Ziff. 87 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 5
 
@@ -502,12 +500,12 @@ werden.
 Kindern verwendet werden.
 3 Bei der Anwendung eines Fortpflanzungsverfahrens darf zwischen den Personen,
 
-von denen die Keimzellen stammen, kein Ehehindernis nach Artikel 95 des ZGB5
+von denen die Keimzellen stammen, kein Ehehindernis nach Artikel 95 des ZGB6
 bestehen.
 4 Bei der Auswahl gespendeter Samenzellen dürfen nur die Blutgruppe und die
 
 Ähnlichkeit der äusseren Erscheinung des Spenders mit dem Mann, zu dem ein Kindesverhältnis begründet werden soll, berücksichtigt werden.
-5
+6
 
 SR 210
 
@@ -524,7 +522,7 @@ Kindesverhältnis
 1 Das Kind, das nach den Bestimmungen dieses Gesetzes durch eine Samenspende
 
 gezeugt worden ist, kann das Kindesverhältnis zum Ehemann der Mutter nicht
-anfechten. Für die Anfechtungsklage des Ehemannes ist das ZGB6 anwendbar.
+anfechten. Für die Anfechtungsklage des Ehemannes ist das ZGB7 anwendbar.
 2 Ist ein Kind durch eine Samenspende gezeugt worden, so ist die Vaterschaftsklage
 gegen den Samenspender (Art. 261 ff. ZGB) ausgeschlossen; die Klage ist jedoch
 zulässig, wenn die Samenspende wissentlich bei einer Person erfolgt, die keine
@@ -587,7 +585,7 @@ Aufbewahrung der Daten
 
 Das Amt bewahrt die Daten während 80 Jahren auf.
 
-6
+7
 
 8
 
@@ -616,7 +614,7 @@ diese erteilt.
 4 Der Bundesrat kann die Behandlung von Auskunftsgesuchen einer eidgenössischen
 
 Fachkommission übertragen.
-5 ...7
+5 …8
 
 3. Kapitel: Nationale Ethikkommission
 Art. 28
@@ -648,10 +646,10 @@ die Öffentlichkeit über wichtige Erkenntnisse zu informieren und die Diskussio
 
 Humanmedizin. Er erlässt die Ausführungsbestimmungen.
 
-7
+8
 
 Aufgehoben durch Anhang Ziff. 87 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 9
 
@@ -659,7 +657,7 @@ mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 Medizin und Menschenwürde
 
-4. Kapitel: Strafbestimmungen8
+4. Kapitel: Strafbestimmungen9
 Art. 29
 
 Missbräuchliche Gewinnung von Embryonen
@@ -712,13 +710,13 @@ Unzulässige Auswahl von Keimzellen
 Wer bei einem Fortpflanzungsverfahren die Keimzellen nach dem Geschlecht oder
 auf Grund einer genetischen Untersuchung auswählt, ohne dass damit die Übertragung einer schweren, unheilbaren Krankheit auf die Nachkommen verhindert werden soll, wird mit Gefängnis oder mit Busse bestraft.
 
-8
+9
 
 10
 
 Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
 
 Fortpflanzungsmedizingesetz
 
@@ -794,15 +792,15 @@ g.
 
 entgegen Artikel 17 Absatz 1 Embryonen entwickelt;
 
-h.
-
-als Spender Samenzellen mehreren Inhaberinnen oder Inhabern einer Bewilligung nach Artikel 8 Absatz 1 zur Verfügung stellt;
-
 11
 
 810.11
 
 Medizin und Menschenwürde
+
+h.
+
+als Spender Samenzellen mehreren Inhaberinnen oder Inhabern einer Bewilligung nach Artikel 8 Absatz 1 zur Verfügung stellt;
 
 i.
 
@@ -823,9 +821,7 @@ Kantonen.
 5. Kapitel: Schlussbestimmungen
 1. Abschnitt: Änderung bisherigen Rechts
 Art. 39
-Das ZGB9 wird wie folgt geändert:
-Art. 256 Abs. 3
-...
+…10
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 40
@@ -857,11 +853,11 @@ Aufbewahrung von Embryonen
 
 halb von drei Monaten der Bewilligungsbehörde melden. Artikel 11 ist anwendbar.
 
-9
+10
 
 12
 
-SR 210. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+Die Änderung kann unter AS 2000 3055 konsultiert werden.
 
 Fortpflanzungsmedizingesetz
 
@@ -874,7 +870,7 @@ Embryonen dürfen zum Zweck der Fortpflanzung höchstens bis zum
 Zweck verwendet oder läuft diese Frist ab, so dürfen sie nach Aufklärung und mit
 schriftlicher Einwilligung des betroffenen Paares zu Forschungszwecken bis zum
 31. Dezember 2008 aufbewahrt und, wenn die entsprechende Gesetzgebung in Kraft
-tritt, nach deren Bestimmungen verwendet werden. Das betroffene Paar kann verlangen, dass es vor der Verwendung eines Embryos zu Forschungszwecken nochmals um seine Einwilligung angefragt wird.10
+tritt, nach deren Bestimmungen verwendet werden. Das betroffene Paar kann verlangen, dass es vor der Verwendung eines Embryos zu Forschungszwecken nochmals um seine Einwilligung angefragt wird.11
 
 Art. 43
 
@@ -887,14 +883,14 @@ Art. 44
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200111
+Datum des Inkrafttretens: 1. Januar 200112
 
-10
 11
+12
 
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft bis zum 31. Dez. 2008
 (AS 2003 3681; BBl 2003 1163).
-BRB vom 4. Dez. 2000 (AS 2000 3067)
+BRB vom 4. Dez. 2000
 
 13
 
