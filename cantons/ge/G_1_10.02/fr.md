@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 1 10.02"
 title: "Règlement d’application des prescriptions fédérales sur le tir hors du service"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/173369/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/173370/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31233"
 format: "pdf"
 ---
@@ -173,7 +173,7 @@ Art. 18 Commission paritaire de gestion des fonds (1)
 2 Appartiennent à cette commission :
 a) en qualité de représentants du canton :
 1° le conseiller d'Etat chargé du département (qui la préside),
-2° le directeur du service des affaires militaires,
+2° le directeur général de l'office cantonal de la protection de la population et des affaires militaires, (14)
 3° le président de la commission cantonale de tir,
 4° un représentant de l’office des bâtiments(7) du département de l’urbanisme (13),
 5° le président de l'Association sportive genevoise de tir; (6)
@@ -252,12 +252,14 @@ Entrée en vigueur
 16.03.2011
 25.05.2011
 03.09.2012
+19.12.2012
 
 18.05.2010
 01.01.2011
 24.03.2011
 15.10.2011
 03.09.2012
+01.01.2013
 
 Modifications :
 1. n.t. : 1/1, 2/1, 4, 7/1, 7/2b, 7/2g, 8/2-3, 10, 11/1, 12/3, 14/3, 16/1, 17/2, 18 (note), 18/2a 1°-2°, 18/7, 19/2, 20, 22/2
@@ -276,3 +278,4 @@ a. : 1/3
 11. n.t. : 17/2a
 12. a. : 16/3e (d. : 16/3f >> 16/3e)
 13. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2/1, 16/3a, 18/2a 4°, 19/1, 22/2)
+14. n.t. : 18/2a 2°
