@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/848"
 title: "Ordinanza del 4 dicembre 2009 sul Servizio delle attività informative della Confederazione (O-SIC)"
 short: "O-SIC"
 lang: "it"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/848/20121101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-848-20121101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/848/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-848-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sul Servizio delle attività informative della Confederazione
 (O-SIC)
-del 4 dicembre 2009 (Stato 1° novembre 2012)
+del 4 dicembre 2009 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 2, 5a capoverso 1, 11 capoversi 1 e 6, 13a capoverso 3,
@@ -65,7 +65,7 @@ RS 120
 2
 RS 121
 3
-Nuovo testo giusta il n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012
+Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 16 lug. 2012
 (RU 2012 3767).
 
 121.1
@@ -135,7 +135,7 @@ chiede immediatamente al Consiglio federale la revoca del divieto.
 2
 
 RS 510.411
-Introdotta dal n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
+Introdotta dal n. I dell’O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
 
 Servizio delle attività informative della Confederazione
 
@@ -208,9 +208,9 @@ d.
 i fatti e le constatazioni di cui all’allegato 1.
 
 RS 311.0
-Nuovo testo giusta il n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012
+Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 16 lug. 2012
 (RU 2012 3767).
-Nuovo testo giusta il n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012
+Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 16 lug. 2012
 (RU 2012 3767).
 
 3
@@ -305,7 +305,7 @@ e.
 nell’ambito dell’utilizzazione di sistemi di condotta dell’esercito in materia
 di attività informative.
 
-Introdotto dal n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
+Introdotto dal n. I dell’O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
 RS 510.10
 
 Servizio delle attività informative della Confederazione
@@ -558,7 +558,7 @@ proiettili a espansione controllata;
 c.
 
 munizioni d’allenamento.
-Introdotta dal n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
+Introdotta dal n. I dell’O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
 
 7
 
@@ -988,9 +988,9 @@ di dati.
 17
 18
 
-Nuovo testo giusta il n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012
+Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 16 lug. 2012
 (RU 2012 3767).
-Introdotto dal n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
+Introdotto dal n. I dell’O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
 
 13
 
@@ -1066,7 +1066,7 @@ c.
 
 per quanto concerne l’esplorazione radio, tutte le informazioni sull’infrastruttura, i mezzi tecnici impiegati e i metodi operativi sono tenute segrete,
 
-Introdotta dal n. I dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
+Introdotta dal n. I dell’O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
 
 Servizio delle attività informative della Confederazione
 
@@ -1207,7 +1207,7 @@ sulla base di un elenco dei mandati assegnati dalla Confederazione:
 3. se l’organo esecutivo cantonale osserva le esigenze in materia di legislazione sulla protezione dei dati (sicurezza dei dati, protezione della
 personalità).
 
-Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010
+Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010
 (RU 2010 3865).
 
 Servizio delle attività informative della Confederazione
@@ -1251,7 +1251,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2010.
 
 21
 
-Introdotto dal n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3865).
+Introdotto dal n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3865).
 
 17
 
@@ -1328,7 +1328,7 @@ richieste del visto che devono essere sottoposte per parere al SIC conformemente
 
 18
 
-Aggiornato dal n. II 1 dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
+Aggiornato dal n. II 1 dell’O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
 RS 142.204
 
 Servizio delle attività informative della Confederazione
@@ -1355,9 +1355,8 @@ messi in circolazione,
 
 3.2
 
-Segreteria di Stato per la formazione e la ricerca: annunci in merito a accordi
-di cooperazione della Svizzera con Stati terzi nei settori della formazione
-nonché della ricerca e dello sviluppo.
+Segreteria di Stato per la formazione, la ricerca e l’innovazione25: annunci in
+merito a accordi di cooperazione della Svizzera con Stati terzi nei settori della formazione nonché della ricerca e dello sviluppo.
 
 4.
 
@@ -1375,12 +1374,12 @@ Ufficio federale della migrazione:
 4.2.1
 
 domande di naturalizzazione per parere conformemente all’articolo 14
-lettera d della legge del 29 settembre 195225 sulla cittadinanza,
+lettera d della legge del 29 settembre 195226 sulla cittadinanza,
 
 4.2.2
 
 richieste da sottoporre per parere al SIC conformemente all’articolo 32
-capoverso 1 dell’ordinanza del 22 ottobre 200826 concernente l’entrata e il
+capoverso 1 dell’ordinanza del 22 ottobre 200827 concernente l’entrata e il
 rilascio del visto,
 
 4.2.3
@@ -1394,7 +1393,7 @@ rapporti concernenti Paesi e situazioni nonché valutazioni della situazione,
 4.2.5
 
 domande d’asilo per parere secondo gli articoli 53 e 73 della legge del
-26 giugno 199827 sull’asilo, limitatamente ai Paesi d’origine indicati dal
+26 giugno 199828 sull’asilo, limitatamente ai Paesi d’origine indicati dal
 SIC;
 
 4.3
@@ -1421,16 +1420,17 @@ terrorismo e della protezione dello Stato, in particolare relative a nuove proce
 constatazioni di SCOCI correlate alla sicurezza interna e alle infrastrutture
 critiche della Svizzera,
 
-4.4.4
-
-fatti presso SCOCI relativi a casi avviati tramite il SIC,
-
 24
 25
+
 26
 27
+28
 
 RS 814.50
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
 RS 141.0
 RS 142.204
 RS 142.31
@@ -1440,6 +1440,10 @@ RS 142.31
 121.1
 
 Sicurezza della Confederazione
+
+4.4.4
+
+fatti presso SCOCI relativi a casi avviati tramite il SIC,
 
 4.4.5
 
@@ -1505,18 +1509,18 @@ messi in circolazione,
 5.1.5
 
 informazioni acquisite nell’ambito dell’esecuzione dell’ordinanza del
-20 gennaio 199928 sui controlli di sicurezza relativi alle persone e che
+20 gennaio 199929 sui controlli di sicurezza relativi alle persone e che
 possono essere rilevanti per la sicurezza interna ed esterna della Svizzera,
 
 5.1.6
 
 pregiudizi per la sicurezza di sistemi di EED e banche di dati della Confederazione causati da influenze per le quali non è possibile escludere una relazione con il terrorismo, lo spionaggio o l’estremismo violento;
 
-28
+29
 
 20
 
-[RU 1999 655. RU 2002 377 art. 28]. Vedi ora l'O del 4 mar. 2011 (RS 120.4).
+[RU 1999 655. RU 2002 377 art. 28]. Vedi ora l’O del 4 mar. 2011 (RS 120.4).
 
 Servizio delle attività informative della Confederazione
 
@@ -1602,19 +1606,19 @@ Ufficio federale dell’informatica e della telecomunicazione: pregiudizi per la
 sicurezza di sistemi di EED e banche di dati della Confederazione causati da
 influenze per le quali non è possibile escludere una relazione con il terrorismo, lo spionaggio o l’estremismo violento.
 
-7.
-
-Dipartimento federale dell’economia
-
-7.1
-
-Segreteria di Stato dell’economia (SECO)
-
 21
 
 121.1
 
 Sicurezza della Confederazione
+
+7.
+
+Dipartimento federale dell’economia, della formazione e della ricerca30
+
+7.1
+
+Segreteria di Stato dell’economia (SECO)
 
 7.1.1
 
@@ -1644,7 +1648,7 @@ aspetti rilevanti per la sicurezza nell’ambito del mercato del lavoro;
 
 7.2
 
-Ufficio federale della formazione professionale e della tecnologia: dati
+Segretaria di Stato per la formazione, la ricerca e l’innovazione31: dati
 personali dei titolari del permesso d’impiego di sostanze esplosive.
 
 8.
@@ -1674,7 +1678,7 @@ informazioni e rapporti sulla situazione di minaccia,
 
 8.2.2
 
-violazioni della legge del 22 marzo 199129 sulla radioprotezione nell’ambito
+violazioni della legge del 22 marzo 199132 sulla radioprotezione nell’ambito
 degli impianti nucleari,
 
 8.2.3
@@ -1684,8 +1688,30 @@ misure adottate nell’ambito della sicurezza nucleare,
 8.3
 
 Ufficio federale dell’ambiente: incidenti secondo l’ordinanza del 27 febbraio
-199130 sulla protezione contro gli incidenti rilevanti con un potenziale di
+199133 sulla protezione contro gli incidenti rilevanti con un potenziale di
 messa in pericolo a livello nazionale.
+
+30
+
+31
+
+32
+33
+
+22
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+RS 814.50
+RS 814.012
+
+Servizio delle attività informative della Confederazione
+
+121.1
 
 8a
 
@@ -1696,26 +1722,12 @@ Ministero pubblico della Confederazione:
 comunicazione di decisioni penali e di decreti d’abbandono concernenti
 cause penali il cui perseguimento e giudizio soggiacciono alla giurisdizione
 federale o che devono essergli comunicati in applicazione dell’ordinanza del
-1° dicembre 199931 sulla comunicazione in quanto sono inerenti ai compiti
+1° dicembre 199934 sulla comunicazione in quanto sono inerenti ai compiti
 previsti dalla LMSI o dalla LSIC,
 
 8a .2
 
 importazione ed esportazione nonché transito illegali di merci che soggiacciono alla legislazione sul materiale bellico, sull’energia nucleare e sul controllo dei beni a duplice impiego.
-
-29
-30
-31
-
-22
-
-RS 814.50
-RS 814.012
-[RU 2000 2 2103 all. n. II 1, 2001 3294 n. II 2]. Vedi ora l'O del 10 nov. 2004 (RS 312.3).
-
-Servizio delle attività informative della Confederazione
-
-121.1
 
 9.
 
@@ -1751,28 +1763,32 @@ messa al sicuro di materiale che può servire a scopi propagandistici e il cui
 contenuto incita concretamente e seriamente a utilizzare la violenza contro
 persone o beni.
 
+34
+
+[RU 2000 2 2103 all. n. II 1, 2001 3294 n. II 2]. Vedi ora l’O del 10 nov. 2004
+(RS 312.3).
+
 23
 
 121.1
 
 Sicurezza della Confederazione
 
-Allegato 232
+Allegato 235
 (art. 16 cpv. 2 e 17 cpv. 5)
 
 Mezzi, metodi e misure di protezione per i collaboratori del SIC
 
-32
+35
 
 24
 
 Il presente all., e le sue mod., non sono pubblicati nella RU.
 
-121.1
-
 Servizio delle attività informative della Confederazione
 
-Allegato 333
+121.1
+Allegato 336
 (art. 22 cpv. 1)
 
 Elenco delle autorità e degli uffici ai quali possono essere
@@ -1800,58 +1816,54 @@ autorità cantonali che svolgono compiti LMSI;
 
 autorità di perseguimento penale svizzere, allo scopo di prevenire e di perseguire atti punibili;
 
-5bis
-
-Cancelleria federale;
-
-5bis.1
-
-servizio specializzato per i controlli di sicurezza relativi alle persone: per
-l’esecuzione di controlli di sicurezza relativi alle persone;
-
 6.
 
-Dipartimento federale degli affari esteri
+Cancelleria federale: Servizio specializzato nei controlli di sicurezza relativi
+alle persone: per l’esecuzione di controlli di sicurezza relativi alle persone;
 
-6.1
+7.
+
+Dipartimento federale degli affari esteri:
+
+7.1
 
 per valutare le istanze di accreditamento o i diritti di presenza in Svizzera di
 cittadini di Stati esteri o di membri di organizzazioni internazionali,
 
-6.2
+7.2
 
 per la tutela degli obblighi di protezione risultanti dal diritto internazionale
 pubblico,
 
-6.3
+7.3
 
 nel quadro dei suoi diritti di partecipazione nel settore del diritto riguardante
 l’economia esterna,
 
-6.4
+7.4
 
 in relazione a indagini di polizia giudiziaria o di procedure d’autorizzazione
 nonché per l’attuazione di siffatte procedure,
 
-6.5
+7.5
 
 per l’accertamento e la valutazione di avvenimenti rilevanti per la sicurezza
 delle rappresentanze svizzere all’estero,
 
-6.6
+7.6
 
 per la valutazione della situazione di minaccia e degli interessi svizzeri in
 materia di politica di sicurezza,
 
-6.7
+7.7
 
 per l’accertamento del contesto di programmi di sviluppo e di promozione
 nonché di iniziative in materia di politica estera;
 
-33
+36
 
-Aggiornato dal n. 1 dell’all. 3 all’O del 4 mar. 2011 sui controlli di sicurezza relativi alle
-persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
+Nuovo testo giusta il n. 1 dell’all. all’O del 7 nov. 2012 sulla protezione extraprocessuale
+dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
 
 25
 
@@ -1859,99 +1871,101 @@ persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
 
 Sicurezza della Confederazione
 
-7.
+8.
 
 Dipartimento federale dell’interno, Ufficio federale della sanità pubblica: in
 relazione all’esecuzione della legislazione sulla radioprotezione, sui veleni,
 sulle epidemie e sugli stupefacenti;
 
-8.
+9.
 
 Dipartimento federale di giustizia e polizia:
 
-8.1
+9.1
 
 Ufficio federale di giustizia: per la trattazione di domande nell’ambito
 dell’assistenza giudiziaria internazionale in materia penale;
 
-8.2
+9.2
 
 Ufficio federale della migrazione:
 
-8.2.1
+9.2.1
 
 per trattare domande di naturalizzazione,
 
-8.2.2
+9.2.2
 
 per applicare provvedimenti nei confronti degli stranieri, in particolare per il
 loro respingimento,
 
-8.2.3
+9.2.3
 
 per valutare le domande d’asilo,
 
-8.2.4
+9.2.4
 
 per valutare la situazione nei luoghi di migrazione;
 
-8.3
+9.3
 
 fedpol:
 
-8.3.1
+9.3.1
 
 per preparare o attuare indagini di polizia giudiziaria,
 
-8.3.2
+9.3.2
 
 per il disbrigo di compiti in conformità della legge federale del 7 ottobre
-199434 sugli Uffici centrali di polizia giudiziaria della Confederazione,
+199437 sugli Uffici centrali di polizia giudiziaria della Confederazione,
 
-8.3.3
+9.3.3
 
-nel quadro di un affare penale internazionale (INTERPOL),
+nel quadro di un affare penale internazionale (Interpol),
 
-8.3.4
+9.3.4
 
 per trattare richieste di assistenza giudiziaria in materia di polizia,
 
-8.3.5
+9.3.5
 
 per iscrizioni nel RIPOL,
 
-8.3.6
+9.3.6
 
 per la sicurezza dei magistrati e dei rappresentanti della Confederazione la
 cui sicurezza potrebbe essere minacciata,
 
-8.3.7
+9.3.7
 
 per la tutela degli obblighi di protezione risultanti dal diritto internazionale
 pubblico,
 
-8.3.8
+9.3.8
 
 per la protezione delle rappresentanze svizzere all’estero,
 
-8.3.9
+9.3.9
 
 per l’attuazione di misure di protezione di oggetti, informazioni e valori in
 Svizzera e all’estero,
 
-8.3.10 Ufficio centrale Armi e Ufficio centrale Esplosivi e pirotecnica, per adempiere i loro compiti legali,
-8.3.11 per pronunciare misure di respingimento ed espulsioni,
-8.3.12 per sequestrare materiale di propaganda;
-9.
+9.3.10 Ufficio centrale Armi e Ufficio centrale Esplosivi e pirotecnica, per adempiere i loro compiti legali,
+9.3.11 per pronunciare misure di respingimento ed espulsioni,
+9.3.12 per sequestrare materiale di propaganda;
+9.3.13 per la sicurezza delle persone ammesse a un programma di protezione dei
+testimoni e delle persone ad esse vicine;
+10.
 
 Dipartimento federale della difesa, della protezione della popolazione e dello
-sport
+sport:
 
-9.1
+10.1
 
 Stati maggiori dell’esercito:
 
-34
+37
 
 26
 
@@ -1961,90 +1975,60 @@ Servizio delle attività informative della Confederazione
 
 121.1
 
-9.1.1
-
-in relazione con la valutazione della situazione di minaccia e di informazioni
+10.1.1 in relazione con la valutazione della situazione di minaccia e di informazioni
 concernenti l’estero rilevanti sotto il profilo della politica di sicurezza nonché in relazione con le zone d’impiego dell’esercito all’estero,
-
-9.1.2
-
-in relazione con servizi d’appoggio in Svizzera e all’estero,
-
-9.1.3
-
-per valutare agenti patogeni e sostanze chimiche messi in circolazione,
-
-9.1.4
-
-per valutare la sicurezza di sistemi di EED e banche di dati della Confederazione nel caso di influenze per le quali non è possibile escludere una relazione
+10.1.2 in relazione con servizi d’appoggio in Svizzera e all’estero,
+10.1.3 per valutare agenti patogeni e sostanze chimiche messi in circolazione,
+10.1.4 per valutare la sicurezza di sistemi di EED e banche di dati della Confederazione nel caso di influenze per le quali non è possibile escludere una relazione
 con il terrorismo, lo spionaggio o l’estremismo violento;
-
-9.2
+10.2
 
 Segreteria generale: per valutare la situazione di minaccia e gli interessi
 svizzeri in materia di politica di sicurezza;
 
-9.3
+10.3
 
-Organi della Sicurezza militare
+Organi della Sicurezza militare:
 
-9.3.1
-
-per valutare la situazione dal profilo della sicurezza militare,
-
-9.3.2
-
-per proteggere informazioni e opere militari,
-
-9.3.3
-
-per adempiere compiti di polizia giudiziaria e di sicurezza nell’ambito
+10.3.1 per valutare la situazione sotto il profilo della sicurezza militare,
+10.3.2 per proteggere informazioni e opere militari,
+10.3.3 per adempiere compiti di polizia giudiziaria e di sicurezza nell’ambito
 dell’esercito,
-
-9.3.4
-
-quando i militari della Sicurezza militare sono chiamati in servizio attivo,
+10.3.4 quando i militari della Sicurezza militare sono chiamati in servizio attivo,
 inoltre per garantire la sicurezza preventiva dell’esercito da atti di spionaggio, sabotaggio e altri atti illeciti, per ottenere informazioni nonché per garantire la protezione dei membri del Consiglio federale, del cancelliere della
 Confederazione e di altre persone;
-
-9.4
+10.4
 
 Ufficio federale della protezione della popolazione:
 
-9.4.1
-
-la Centrale nazionale d’allarme in vista di ottenere, analizzare e diffondere le
-informazioni secondo l’ordinanza del 17 ottobre 200735 sulla Centrale
+10.4.1 Centrale nazionale d’allarme: in vista di ottenere, analizzare e diffondere le
+informazioni secondo l’ordinanza del 17 ottobre 200738 sulla Centrale
 nazionale d’allarme,
-
-9.4.2
-
-il Laboratorio di Spiez in relazione con informazioni riguardanti la sicurezza
+10.4.2 Laboratorio di Spiez: in relazione a informazioni riguardanti la sicurezza
 NBC;
-
-9.5
+10.5
 
 servizio specializzato per i controlli di sicurezza relativi alle persone: per
 l’esecuzione di controlli di sicurezza relativi alle persone;
 
-10.
+11.
 
 Dipartimento federale delle finanze:
 
-10.1
+11.1
 
 Amministrazione federale delle finanze:
 
-10.1.1 nel quadro della valutazione di questioni finanziarie e economiche nonché
+11.1.1 nel quadro della valutazione di questioni finanziarie ed economiche nonché
 della criminalità finanziaria,
-10.1.2 per la preparazione o l’attuazione di un’indagine di polizia giudiziaria;
-10.2
+11.1.2 per la preparazione o l’attuazione di un’indagine di polizia giudiziaria;
+11.2
 
-Organi delle guardie di confine e delle dogane
+Organi delle guardie di confine e delle dogane:
 
-10.2.1 per accertare il soggiorno delle persone,
-10.2.2 per operare controlli di polizia di frontiera e controlli doganali nonché eseguire procedure penali amministrative;
-35
+11.2.1 per accertare il soggiorno delle persone,
+11.2.2 per operare controlli di polizia di frontiera e controlli doganali nonché eseguire procedure penali amministrative;
+38
 
 RS 520.18
 
@@ -2054,72 +2038,72 @@ RS 520.18
 
 Sicurezza della Confederazione
 
-10.3
+11.3
 
 Ufficio federale dell’informatica e della telecomunicazione: per valutare la
 sicurezza di sistemi di EED e banche di dati della Confederazione nel caso di
 influenze per le quali non è possibile escludere una relazione con il terrorismo,
 lo spionaggio o l’estremismo violento;
 
-11.
+12.
 
 Dipartimento federale dell’economia:
 
-11.1
+12.1
 
 Segreteria di Stato dell’economia (SECO):
 
-11.1.1 per l’esecuzione della legge del 13 dicembre 199636 sul materiale bellico e
-della legge del 13 dicembre 199637 sul controllo dei beni a duplice impiego,
-11.1.2 per adottare misure nel settore del diritto riguardante l’economia esterna,
-11.1.3 per preparare o attuare un’indagine di polizia giudiziaria,
-11.1.4 per valutare la situazione economica e in materia di politica economica nelle
+12.1.1 per l’esecuzione della legge del 13 dicembre 199639 sul materiale bellico e
+della legge del 13 dicembre 199640 sul controllo dei beni a duplice impiego,
+12.1.2 per adottare misure nel settore del diritto riguardante l’economia esterna,
+12.1.3 per preparare o attuare un’indagine di polizia giudiziaria,
+12.1.4 per valutare la situazione economica e in materia di politica economica nelle
 aree di interesse per la Svizzera;
-11.2
+12.2
 
 Ufficio federale della formazione professionale e della tecnologia: per la
 concessione dei permessi d’impiego di sostanze esplosive;
 
-11.3
+12.3
 
 Ufficio federale dell’agricoltura e Ufficio federale di veterinaria: in relazione
 all’esecuzione della legislazione sulla radioprotezione e sulla protezione
 dell’ambiente;
 
-12.
+13.
 
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
 comunicazioni:
 
-12.1
+13.1
 
 Ufficio federale dell’aviazione civile, Ufficio federale delle comunicazioni e
 le Ferrovie federali svizzere: per l’esecuzione delle misure di polizia di sicurezza;
 
-12.2
+13.2
 
 Ufficio federale dell’energia:
 
-12.2.1 per l’applicazione della legislazione sull’energia nucleare e sulla radioprotezione,
-12.2.2 per l’esercizio dei suoi diritti di partecipazione nel settore del diritto riguardante l’economia esterna;
-12.3
+13.2.1 per l’applicazione della legislazione sull’energia nucleare e sulla radioprotezione,
+13.2.2 per l’esercizio dei suoi diritti di partecipazione nel settore del diritto riguardante l’economia esterna;
+13.3
 
 Ispettorato federale della sicurezza nucleare: per l’esecuzione dei compiti di
-cui all’articolo 2 capoverso 1 della legge federale del 22 giugno 200738
+cui all’articolo 2 capoverso 1 della legge federale del 22 giugno 200741
 sull’Ispettorato federale della sicurezza nucleare;
 
-12.4
+13.4
 
 Ufficio federale dell’ambiente: in relazione all’esecuzione della legislazione
 sulla radioprotezione e sulla protezione dell’ambiente;
 
-12.5
+13.5
 
 Uffici interessati: per garantire la loro sicurezza.
 
-36
-37
-38
+39
+40
+41
 
 28
 
@@ -2138,19 +2122,19 @@ I
 Le seguenti ordinanze sono abrogate:
 a.
 
-ordinanza del 27 giugno 200139 sulle misure per la salvaguardia della sicurezza interna;
+ordinanza del 27 giugno 200142 sulle misure per la salvaguardia della sicurezza interna;
 
 b.
 
-ordinanza del 26 settembre 200340 sui servizi d’informazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport.
+ordinanza del 26 settembre 200343 sui servizi d’informazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport.
 
 II
 Le ordinanze qui appresso sono modificate come segue:
-...41
+...44
 
-39
-40
-41
+42
+43
+44
 
 [RU 2001 1829, 2003 3971 art. 20, 2004 4813 all. n. 1, 2005 5601, 2006 919 3711, 2008
 4943 n. I 1 5441 art. 56 5747 all. n. I 6305 all. n. 2, 2009 5093]
@@ -2163,11 +2147,11 @@ Le mod. possono essere consultate alla RU 2009 6937.
 
 Sicurezza della Confederazione
 
-Allegato 542
+Allegato 545
 (art. 4 cpv. 3)
 Le seguenti organizzazioni di diritto pubblico e privato sono tenute a fornire informazioni al SIC nel quadro dell’obbligo d’informazione speciale delle autorità:
 
-42
+45
 
 30
 
@@ -2199,4 +2183,4 @@ La Posta Svizzera (Posta)
 
 Ufficio svizzero di riscossione dei canoni radiotelevisivi (Billag)
 
-Aggiornato dal n. II 2 dell'O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
+Aggiornato dal n. II 2 dell’O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3767).
