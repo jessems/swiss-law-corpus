@@ -4,8 +4,8 @@ sr: "414.205.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/147"
 title: "Directives de la Conférence universitaire suisse du 7 décembre 2006 pour l'assurance qualité dans les hautes écoles universitaires suisses (Directives pour l'assurance qualité)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/147/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-147-20070101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/147/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-147-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ universitaires suisses
 414.205.2
 
 (Directives pour l’assurance qualité)
-du 7 décembre 2006 (Etat le 1er janvier 2007)
+du 7 décembre 2006 (Etat le 1er janvier 2013)
 
 Préambule
 La Conférence universitaire suisse (CUS),
@@ -35,8 +35,8 @@ Bergen), qui requiert des institutions d’enseignement supérieur l’instituti
 des conditions cadre et des mécanismes nécessaires à l’amélioration de la qualité et
 leur mise en relation avec l’assurance qualité externe,
 conformément aux European standards and guidelines for internal quality assurance
-within higher education institutions de l’European Association for Quality Assurance in Higher Education (standards de l’ENQA pour l’assurance qualité interne
-des hautes écoles), adoptés à Bergen par les ministres européens chargés de
+within higher education institutions de l’European Association for Quality Assurance in Higher Education (standards de l’ENQA pour l’assurance qualité interne des
+hautes écoles), adoptés à Bergen par les ministres européens chargés de
 l’enseignement supérieur,
 dans le but d’assurer des prestations de haute qualité en matière d’enseignement et
 de recherche et d’améliorer la transparence envers les étudiants et le public,
@@ -150,12 +150,11 @@ Art. 4
 Examen périodique fondé sur l’art. 6 des Directives relatives à la
 procédure de reconnaissance du droit aux subventions selon la LAU
 
-L’OAQ examine périodiquement, sur mandat du Secrétariat d’Etat à l’éducation et à
-la recherche (SER) et dans le cadre de procédures institutionnelles, si les hautes
-écoles universitaires satisfont aux standards requis. Ces procédures comprennent
-également l’examen de quelques exemples de mise en œuvre au niveau des filières
-d’études, de manière à garantir que les objectifs des présentes directives soient
-atteints.
+L’OAQ examine périodiquement, sur mandat du Secrétariat d’Etat à la formation, à
+la recherche et à l’innovation (SEFRI)3 et dans le cadre de procédures institutionnelles, si les hautes écoles universitaires satisfont aux standards requis. Ces procédures
+comprennent également l’examen de quelques exemples de mise en œuvre au niveau
+des filières d’études, de manière à garantir que les objectifs des présentes directives
+soient atteints.
 Art. 5
 
 Recommandations de l’OAQ pour la mise en œuvre et l’application
@@ -170,15 +169,21 @@ Art. 6
 Publication des rapports d’évaluation de la qualité
 
 L’OAQ fait parvenir son rapport final et le rapport du groupe d’experts aux différents participants à la procédure d’évaluation de la qualité, notamment à la haute
-école universitaire, au canton de tutelle, au SER et à la CUS. L’OAQ publie ses
-rapports finaux d’entente avec la CUS.
+3
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 3
 
 414.205.2
-Art. 7
 
 Haute école
+
+école universitaire, au canton de tutelle, au SEFRI et à la CUS. L’OAQ publie ses
+rapports finaux d’entente avec la CUS.
+Art. 7
 
 Entrée en vigueur
 
