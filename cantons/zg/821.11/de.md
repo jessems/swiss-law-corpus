@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.11"
 title: "Verordnung über das Gesundheitswesen im Kanton Zug"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/102737/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/102738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19877"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über das Gesundheitswesen im Kanton Zug
 (Gesundheitsverordnung, GesV)
-Vom 30. Juni 2009 (Stand 1. Mai 2011)
+Vom 30. Juni 2009 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf das Bundesgesetz über die universitären Medizinalberufe vom
@@ -758,7 +758,7 @@ Soweit der Beizug einer Fachärztin oder eines Facharztes für Psychiatrie
 und Psychotherapie notwendig ist, wird diese Funktion durch die Ambulanten Psychiatrischen Dienste sichergestellt. Das Aufgabengebiet umfasst namentlich psychiatrisch-psychotherapeutische Abklärungen und Behandlungen sowie psychiatrische Begutachtungen. Diese Leistungen werden nach
 den gültigen Medizinaltarifen in Rechnung gestellt.
 3
-Das Gesundheitsamt kann im Rahmen einer Suchtberatung bei den zuständigen Behörden fürsorgerische oder vormundschaftliche Massnahmen beantragen.
+Das Gesundheitsamt kann im Rahmen einer Suchtberatung bei den zuständigen Behörden fürsorgerische oder Massnahmen des Kindes- und Erwachsenenschutzrechts beantragen. *
 4
 Die Suchtberaterinnen und -berater des Gesundheitsamtes unterliegen bei
 der Durchführung von Suchtberatungen der Dokumentationspflicht von
@@ -1096,6 +1096,7 @@ Beschluss
 12.04.2011
 12.04.2011
 12.04.2011
+27.11.2012
 
 Inkrafttreten
 01.05.2011
@@ -1103,6 +1104,7 @@ Inkrafttreten
 01.05.2011
 01.05.2011
 01.05.2011
+01.01.2013
 
 Element
 § 5 Abs. 5
@@ -1110,6 +1112,7 @@ Element
 § 5 Abs. 7
 § 42 Abs. 1, b)
 § 42 Abs. 1, c)
+§ 49 Abs. 3
 
 Änderung
 eingefügt
@@ -1117,6 +1120,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 
 GS Fundstelle
 GS 31, 111
@@ -1124,6 +1128,7 @@ GS 31, 111
 GS 31, 111
 GS 31, 111
 GS 31, 111
+GS 31, 687
 
 27
 
@@ -1136,6 +1141,7 @@ Element
 § 5 Abs. 7
 § 42 Abs. 1, b)
 § 42 Abs. 1, c)
+§ 49 Abs. 3
 
 28
 
@@ -1145,6 +1151,7 @@ Beschluss
 12.04.2011
 12.04.2011
 12.04.2011
+27.11.2012
 
 Inkrafttreten
 01.05.2011
@@ -1152,6 +1159,7 @@ Inkrafttreten
 01.05.2011
 01.05.2011
 01.05.2011
+01.01.2013
 
 Änderung
 eingefügt
@@ -1159,6 +1167,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 
 GS Fundstelle
 GS 31, 111
@@ -1166,3 +1175,4 @@ GS 31, 111
 GS 31, 111
 GS 31, 111
 GS 31, 111
+GS 31, 687
