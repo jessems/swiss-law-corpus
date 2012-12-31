@@ -4,8 +4,8 @@ sr: "901.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2825_2825_2825"
 title: "Bundesgesetz vom 25. Juni 1976 über die Gewährung von Bürgschaften und Zinskostenbeiträgen im Berggebiet und im weiteren ländlichen Raum"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2825_2825_2825/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2825_2825_2825-20080101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2825_2825_2825/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2825_2825_2825-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ weiteren ländlichen Raum1
 
 901.2
 
-vom 25. Juni 1976 (Stand am 1. Januar 2008)
+vom 25. Juni 1976 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 22quater und 31bis der Bundesverfassung2,
@@ -40,28 +40,28 @@ Art. 27
 Örtlicher Anwendungsbereich
 
 Das Gesetz gilt für das Gebiet, das der Bundesrat gestützt auf Artikel 10 des Bundesgesetzes vom 6. Oktober 20068 über Regionalpolitik festlegt.
-AS 1976 2829
+AS 1976 2825
 1
 Fassung gemäss Ziff. II des BG vom 6. Okt. 2006 über die Regionalpolitik, in Kraft seit
-1. Jan. 2008 (SR 901.0).
+1. Jan. 2008 (AS 2007 681; BBl 2006 231).
 2
 [BS 1 3; AS 1969 1249, 1980 380, 1996 2502]. Den genannten Bestimmungen
-entsprechen heute die Art. 41, 75, 94-96, 98 und 101-103 der BV vom 18. April 1999
+entsprechen heute die Art. 41, 75, 94–96, 98 und 101–103 der BV vom 18. April 1999
 (SR 101).
 3
 BBl 1975 II 1326
 4
 Fassung gemäss Ziff. II des BG vom 6. Okt. 2006 über die Regionalpolitik, in Kraft seit
-1. Jan. 2008 (SR 901.0).
+1. Jan. 2008 (AS 2007 681; BBl 2006 231).
 5
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
 6
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 15. April 1985
-(AS 1985 390 392; BBl 1983 III 481).
+(AS 1985 390; BBl 1983 III 481).
 7
 Fassung gemäss Ziff. II des BG vom 6. Okt. 2006 über die Regionalpolitik, in Kraft seit
-1. Jan. 2008 (SR 901.0).
+1. Jan. 2008 (AS 2007 681; BBl 2006 231).
 8
 SR 901.0
 
@@ -122,17 +122,17 @@ der wirtschaftlichen Entwicklung anpassen.
 2
 
 Fassung gemäss Ziff. II des BG vom 6. Okt. 2006 über die Regionalpolitik, in Kraft seit
-1. Jan. 2008 (SR 901.0).
+1. Jan. 2008 (AS 2007 681; BBl 2006 231).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 15. April 1985
-(AS 1985 390 392; BBl 1983 III 481).
+(AS 1985 390; BBl 1983 III 481).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 15. April 1985
-(AS 1985 390 392; BBl 1983 III 481).
+(AS 1985 390; BBl 1983 III 481).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 15. April 1985
-(AS 1985 390 392; BBl 1983 III 481).
+(AS 1985 390; BBl 1983 III 481).
 Ursprünglich Art. 6 Abs. 2.
 Ursprünglich Art. 7.
 
-Bürgschaftsgewährung und Zinskostenbeiträge in Berggebieten – BG
+Bürgschaftsgewährung und Zinskostenbeiträge in Berggebieten. BG
 
 Art. 715
 
@@ -183,16 +183,16 @@ Gesuchen um Zinskostenbeiträge prüft das SECO zudem, ob die Voraussetzungen in
 19
 
 Eingefügt durch Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 15. April 1985
-(AS 1985 390 392; BBl 1983 III 481).
+(AS 1985 390; BBl 1983 III 481).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 15. April 1985
-(AS 1985 390 392; BBl 1983 III 481).
+(AS 1985 390; BBl 1983 III 481).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 15. April 1985
-(AS 1985 390 392; BBl 1983 III 481).
+(AS 1985 390; BBl 1983 III 481).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
 Aufgehoben durch Ziff. II des BG vom 6. Okt. 2006 über die Regionalpolitik, mit
-Wirkung seit 1. Jan. 2008 (SR 901.0).
+Wirkung seit 1. Jan. 2008 (AS 2007 681; BBl 2006 231).
 
 3
 
@@ -212,8 +212,8 @@ gewerbliche Bürgschaftswesen der Schweiz endgültig. Sie schliesst mit den Gesu
 SECO verfügten Zinskostenbeiträge auf Rechnung des Bundes aus und wacht darüber, dass die Beiträge zweckentsprechend verwendet werden.
 4 …22
 
-4. Kapitel:23 ...
-Art. 11
+4. Kapitel: ...
+Art. 1123
 
 5. Kapitel: Schlussbestimmungen
 Art. 12
@@ -223,9 +223,9 @@ Vollzug
 1 Der Bundesrat erlässt die Ausführungsbestimmungen; er ordnet insbesondere die
 
 weiteren Voraussetzungen der Beitragsgewährung.
-2 Der Vollzug obliegt, unter Aufsicht des Eidgenössischen Volkswirtschaftsdeparte-
+2 Der Vollzug obliegt, unter Aufsicht des Eidgenössischen Departements für Wirt-
 
-ments, dem SECO.
+schaft, Bildung und Forschung24, dem SECO.
 Art. 13
 
 Referendum und Inkrafttreten
@@ -233,22 +233,25 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 197724
+Datum des Inkrafttretens: 1. Januar 197725
 
 20
 21
 22
 23
 24
+25
 
 4
 
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 15. April 1985
-(AS 1985 390 392; BBl 1983 III 481).
+(AS 1985 390; BBl 1983 III 481).
 Fassung gemäss Ziff. II des BG vom 6. Okt. 2006 über die Regionalpolitik, in Kraft seit
-1. Jan. 2008 (SR 901.0).
+1. Jan. 2008 (AS 2007 681; BBl 2006 231).
 Aufgehoben durch Ziff. II des BG vom 6. Okt. 2006 über die Regionalpolitik, mit
-Wirkung seit 1. Jan. 2008 (SR 901.0).
+Wirkung seit 1. Jan. 2008 (AS 2007 681; BBl 2006 231).
 Aufgehoben durch Anhang Ziff. 123 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-BRB vom 22. Dez. 1976 (AS 1976 2828).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Ausdruck gemäss Ziff. I 27 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655).
+BRB vom 22. Dez. 1976

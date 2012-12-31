@@ -4,8 +4,8 @@ sr: "901.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2825_2825_2825"
 title: "Loi fédérale du 25 juin 1976 sur l'octroi de cautionnements et de contributions au service de l'intérêt dans les régions de montagne et le milieu rural en général"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2825_2825_2825/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2825_2825_2825-20080101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2825_2825_2825/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2825_2825_2825-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et le milieu rural en général1
 
 901.2
 
-du 25 juin 1976 (Etat le 1er janvier 2008)
+du 25 juin 1976 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 22quater et 31bis de la constitution2,
@@ -47,25 +47,22 @@ A raison du lieu
 
 La présente loi s’applique aux zones définies par le Conseil fédéral en vertu de
 l’art. 10 de la loi fédérale du 6 octobre 2006 sur la politique régionale7.
+
 RO 1976 2825
 1
-Nouvelle teneur selon le ch. II de l’annexe à la LF du 6 oct. 2006 sur la politique régio
-nale, en vigueur depuis le 1er janv. 2008 (RS 901.0).
+Nouvelle teneur selon le ch. II de l’annexe à la LF du 6 oct. 2006 sur la politique régionale, en vigueur depuis le 1er janv. 2008 (RO 2007 681; FF 2006 223).
 2
-[RS 1 3; RO 1969 1265, 1980 380, 1996 2502]. Aux dispositions mentionnées
-correspondent actuellement les art. 41, 75, 94 à 96, 98, 101 à 103 de la Constitution du
-18 avril 1999 (RS 101).
+[RS 1 3; RO 1969 1265, 1980 380, 1996 2502]. Aux disp. mentionnées correspondent
+actuellement les art. 41, 75, 94 à 96, 98, 101 à 103 de la Cst. du 18 avr. 1999 (RS 101).
 3
 FF 1975 II 1337
 4
-Nouvelle teneur selon le ch. II de l’annexe à la LF du 6 oct. 2006 sur la politique régio
-nale, en vigueur depuis le 1er janv. 2008 (RS 901.0).
+Nouvelle teneur selon le ch. II de l’annexe à la LF du 6 oct. 2006 sur la politique régionale, en vigueur depuis le 1er janv. 2008 (RO 2007 681; FF 2006 223).
 5
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 15 avril 1985
-(RO 1985 390 392; FF 1983 III 497).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 15 avr. 1985
+(RO 1985 390; FF 1983 III 497).
 6
-Nouvelle teneur selon le ch. II de l’annexe à la LF du 6 oct. 2006 sur la politique régio
-nale, en vigueur depuis le 1er janv. 2008 (RS 901.0).
+Nouvelle teneur selon le ch. II de l’annexe à la LF du 6 oct. 2006 sur la politique régionale, en vigueur depuis le 1er janv. 2008 (RO 2007 681; FF 2006 223).
 7
 RS 901.0
 
@@ -74,7 +71,7 @@ RS 901.0
 901.2
 Art. 38
 
-Développement économique
+Politique régionale
 
 A raison de la matière
 
@@ -129,18 +126,17 @@ montants et le taux fixés aux al. 1 et 2.
 
 2
 
-Nouvelle teneur selon le ch. II de l’annexe à la LF du 6 oct. 2006 sur la politique régio
-nale, en vigueur depuis le 1er janv. 2008 (RS 901.0).
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 15 avril 1985
-(RO 1985 390 392; FF 1983 III 497).
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 15 avril 1985
-(RO 1985 390 392; FF 1983 III 497).
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 15 avril 1985
-(RO 1985 390 392; FF 1983 III 497).
+Nouvelle teneur selon le ch. II de l’annexe à la LF du 6 oct. 2006 sur la politique régionale, en vigueur depuis le 1er janv. 2008 (RO 2007 681; FF 2006 223).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 15 avr. 1985
+(RO 1985 390; FF 1983 III 497).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 15 avr. 1985
+(RO 1985 390; FF 1983 III 497).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 15 avr. 1985
+(RO 1985 390; FF 1983 III 497).
 Anciennement art. 6 al. 2.
 Anciennement art. 7
 
-Cautionnements et contributions dans les régions de montagne – LF
+Cautionnements et contributions dans les régions de montagne. LF
 
 Art. 714
 
@@ -190,27 +186,25 @@ sont remplies.
 15
 16
 17
-
 18
 
-Introduit par le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 15 avril 1985
-(RO 1985 390 392; FF 1983 III 497).
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 15 avril 1985
-(RO 1985 390 392; FF 1983 III 497).
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 15 avril 1985
-(RO 1985 390 392; FF 1983 III 497).
-Nouvelle dénomination en application de l'art. 16 al. 3 de l'O du 17 nov. 2004 sur les
-publications (RS 170.512.1). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Abrogé par le ch. II de l’annexe à la LF du 6 oct. 2006 sur la politique régionale,
-avec effet au 1er janv. 2008 (RS 901.0).
+Introduit par le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 15 avr. 1985
+(RO 1985 390; FF 1983 III 497).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 15 avr. 1985
+(RO 1985 390; FF 1983 III 497).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 15 avr. 1985
+(RO 1985 390; FF 1983 III 497).
+Nouvelle dénomination en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les
+publications (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+Abrogé par le ch. II de l’annexe à la LF du 6 oct. 2006 sur la politique régionale, avec
+effet au 1er janv. 2008 (RO 2007 681; FF 2006 223).
 
 3
 
 901.2
 Art. 1019
 
-Développement économique
+Politique régionale
 
 Décisions
 
@@ -224,8 +218,11 @@ les contributions au service de l’intérêt dont le versement a fait l’objet
 du SECO, et veille à ce qu’elles soient utilisées conformément au but visé.
 4 ...21
 
-Chapitre 422 ...
-Art. 11
+Chapitre 4
+
+...
+
+Art. 1122
 
 Chapitre 5
 
@@ -240,7 +237,7 @@ Exécution
 autres conditions dont dépend l’octroi de subventions.
 2 L’exécution incombe au SECO sous la surveillance du Département fédéral de
 
-l’économie23.
+l’économie, de la formation et de la recherche23.
 Art. 13
 
 Référendum et entrée en vigueur
@@ -259,14 +256,12 @@ Date de l’entrée en vigueur: 1er janvier 197724
 
 4
 
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 15 avril 1985
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 15 avr. 1985
 (RO 1985 390 392; FF 1983 III 497).
-Nouvelle teneur selon le ch. II de l’annexe à la LF du 6 oct. 2006 sur la politique régio
-nale, en vigueur depuis le 1er janv. 2008 (RS 901.0).
+Nouvelle teneur selon le ch. II de l’annexe à la LF du 6 oct. 2006 sur la politique régionale, en vigueur depuis le 1er janv. 2008 (RO 2007 681; FF 2006 223).
 Abrogé par le ch. II de l’annexe à la LF du 6 oct. 2006 sur la politique régionale, avec
-effet au 1er janv. 2008 (RS 901.0).
-Abrogée par le ch. 123 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
-ACF du 22 déc. 1976 (RO 1976 2828)
+effet au 1er janv. 2008 (RO 2007 681; FF 2006 223).
+Abrogé par le ch. 123 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle expression selon le ch. I 27 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
+ACF du 22 déc. 1976
