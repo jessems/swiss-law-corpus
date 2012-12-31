@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/119671/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/119674/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ gesetzes5 unterstellten Heime sind von den Referenten jährlich mindestens einma
 2 Die Sicherheitsdirektion11 meldet dem Bezirksrat die Heime, die
 seiner Aufsicht unterstehen.
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 1
 
@@ -132,7 +132,7 @@ ist.
 aufgrund ihrer Ausbildung oder der bisherigen Tätigkeit dafür geeig- Anforderungen
 net sein.
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 3
 
@@ -156,7 +156,7 @@ eine Härte entstünde.
 4 Führt eine hilfesuchende Person den Haushalt für nicht mit wirtschaftlicher Hilfe unterstützte Personen, wird ihr eine angemessene
 Entschädigung für die Haushaltsführung als Einkommen angerechnet.
 Bei der Bemessung der Entschädigung ist die finanzielle Leistungsfähigkeit der nicht unterstützten Personen zu berücksichtigen. Bei
-nicht unterstützten unmündigen Kindern wird nur deren Erwerbseinkommen berücksichtigt.13
+nicht unterstützten minderjährigen20 Kindern wird nur deren Erwerbseinkommen berücksichtigt.13
 
 Soziales
 Existenzminimum
@@ -221,7 +221,7 @@ Weisungen
 Auflagen und Weisungen verbunden werden:
 a. Beratung und Betreuung durch eine geeignete Person oder Stelle
 im Sinne der persönlichen Hilfe,
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 5
 
@@ -285,9 +285,9 @@ Verordnung zum Sozialhilfegesetz (SHV)
 2 Der Hilfesuchende muss seine Angaben schriftlich bestätigen. Er
 wird auf die Folgen falscher Auskunft hingewiesen.
 
-§ 29. 1 Besteht gegenüber dem Hilfesuchenden oder seinen Fami- Zusammenlienangehörigen eine vormundschaftliche Massnahme, setzt sich die arbeit mit
-Fürsorgebehörde mit dem zuständigen vormundschaftlichen Organ in andern Stellen
-Verbindung.
+§ 29. 1 Besteht gegenüber dem Hilfesuchenden oder seinen Fami- Zusammenlienangehörigen eine Massnahme des Kindes- und Erwachsenenschutz- arbeit mit
+rechts, setzt sich die Fürsorgebehörde mit der zuständigen Kindes- und andern Stellen
+Erwachsenenschutzbehörde in Verbindung.20
 2 Leisten dem Hilfesuchenden bereits andere soziale Institutionen
 Hilfe, ist mit diesen nach Möglichkeit zusammenzuarbeiten.
 § 30. 1 Die Fürsorgebehörde plant unter Mitwirkung des Hilfe- Planmässige
@@ -313,7 +313,7 @@ zuständige Behörde geltend gemacht.
 die Wohngemeinde innert 30 Tagen seit der Beschlussfassung über die
 Hilfeleistung an. In begründeten Fällen und soweit dies die Bestimmungen über den interkantonalen Kostenersatz zulassen, läuft die
 Frist längstens ein Jahr. Für später gemeldete Unterstützungsfälle besteht kein Anspruch auf Kostenersatz.9
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 7
 
@@ -406,7 +406,7 @@ c. die Verordnung über Unterstützung armer Kranker und Wöchnerinnen vom 10. N
 d. die Verordnung zur Einführung des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 29. November
 1978.
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 9
 
@@ -478,6 +478,8 @@ seit 1. August 2011.
 Kraft seit 1. Januar 2012.
 19 Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886).
 In Kraft seit 1. Januar 2012.
-1. 1. 12 - 75
+20 Fassung gemäss RRB vom 7. November 2012 (OS 67, 619; ABl 2012-11-16).
+In Kraft seit 1. Januar 2013.
+1. 1. 13 - 79
 
 11
