@@ -4,8 +4,8 @@ sr: "901.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/886"
 title: "Verordnung vom 28. November 2007 über die Gewährung von Steuererleichterungen im Rahmen der Regionalpolitik"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/886/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-886-20080101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/886/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-886-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ im Rahmen der Regionalpolitik
 
 901.022
 
-vom 28. November 2007 (Stand am 1. Januar 2008)
+vom 28. November 2007 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 12 Absatz 3 des Bundesgesetzes vom 6. Oktober 20061
@@ -61,23 +61,28 @@ Art. 3
 
 Festlegung der Anwendungsgebiete
 
-1 Das Eidgenössische Volkswirtschaftsdepartement (EVD) legt die Anwendungs-
+1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)2
 
-gebiete gemäss den Kriterien nach Artikel 2 nach Anhörung der Kantone fest.
-2 Gebiete, deren Volkseinkommen deutlich über dem Landesmittel liegt oder die
-
-aufgrund ihrer hohen Zentralität ein besonderes Entwicklungspotenzial aufweisen,
-können vom EVD nicht als Anwendungsgebiete festgelegt werden.
+legt die Anwendungsgebiete gemäss den Kriterien nach Artikel 2 nach Anhörung
+der Kantone fest.
 AS 2007 6865
 1
 SR 901.0
+2
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 1
 
 901.022
-Art. 4
 
 Regionalpolitik
+
+2 Gebiete, deren Volkseinkommen deutlich über dem Landesmittel liegt oder die
+
+aufgrund ihrer hohen Zentralität ein besonderes Entwicklungspotenzial aufweisen,
+können vom WBF nicht als Anwendungsgebiete festgelegt werden.
+Art. 4
 
 Voraussetzungen für die Gewährung der Steuererleichterungen
 des Bundes
@@ -141,7 +146,6 @@ Umfang der Steuererleichterung
 1 Die Steuererleichterung kann bezüglich der gewährten Bedingungen, wie Höhe
 
 und Dauer, nicht weiter als diejenige des Kantons gehen.
-
 2
 
 Gewährung von Steuererleichterungen im Rahmen der Regionalpolitik
@@ -180,7 +184,7 @@ Wirtschaft (SECO) weiter.
 a.
 
 dem SECO die Übereinstimmung seines Entscheides mit Artikel 23 Absatz
-3 des Bundesgesetzes vom 14. Dezember 19902 über die Harmonisierung
+3 des Bundesgesetzes vom 14. Dezember 19903 über die Harmonisierung
 der direkten Steuern der Kantone und Gemeinden bestätigen;
 
 b.
@@ -194,9 +198,9 @@ dafür sorgen, dass der nach Artikel 4 verlangte Geschäftsplan eine Schätzung 
 
 Art. 9
 
-Entscheid des EVD
+Entscheid des WBF
 
-Das EVD kann dem Gesuch ganz oder teilweise zustimmen. Es kann zur Sicherung
+Das WBF kann dem Gesuch ganz oder teilweise zustimmen. Es kann zur Sicherung
 des Vorhabens die Steuererleichterungen mit Bedingungen und Auflagen verbinden.
 Art. 10
 
@@ -206,8 +210,10 @@ Art. 10
 
 Artikeln 4, 8 und 9. Der Kanton hat zu überprüfen, dass die Voraussetzungen für die
 Gewährung von Steuererleichterungen nach Artikel 4 eingehalten werden, namentlich dass eine Steuererleichterung nicht missbräuchlich beansprucht worden ist.
+2 Der Kanton erstattet dem SECO jährlich Bericht über die Höhe der steuerbaren
 
-2
+Reingewinne, für die die direkte Bundessteuer nicht erhoben wurde.
+3
 
 SR 642.14
 
@@ -217,9 +223,6 @@ SR 642.14
 
 Regionalpolitik
 
-2 Der Kanton erstattet dem SECO jährlich Bericht über die Höhe der steuerbaren
-
-Reingewinne, für die die direkte Bundessteuer nicht erhoben wurde.
 3 Der Kanton liefert dem SECO die Daten zur Anzahl geschaffener Arbeitsplätze, zu
 
 den getätigten Investitionen sowie alle anderen Daten, die für die Evaluation der
@@ -228,7 +231,7 @@ Art. 11
 
 Berichterstattung an den Bundesrat
 
-Das EVD erstattet dem Bundesrat alle vier Jahre Bericht über die Festlegung der
+Das WBF erstattet dem Bundesrat alle vier Jahre Bericht über die Festlegung der
 Anwendungsgebiete.
 Art. 12
 
@@ -243,7 +246,7 @@ Art. 13
 1 Bis drei Jahre nach Inkrafttreten dieser Verordnung können auch in den Gebieten
 
 Steuererleichterungen gewährt werden, die nach bisherigem Recht festgelegt waren.
-2 Das EVD führt die Liste der Gebiete nach bisherigem Recht weiter und passt die
+2 Das WBF führt die Liste der Gebiete nach bisherigem Recht weiter und passt die
 
 Gebiete im Kanton Waadt an.
 3 Maximal können in diesen Gebieten Steuererleichterung von 50 Prozent gewährt
@@ -252,14 +255,14 @@ werden.
 4 Soweit
 
 Steuererleichterungen an Unternehmen nach bisherigem Recht verfügt
-wurden, kann das EVD die Verfügung namentlich bezüglich des Ortes des Unternehmens noch bis zum 31. Dezember 2008 abändern. Bei Steuererleichterungen, die
+wurden, kann das WBF die Verfügung namentlich bezüglich des Ortes des Unternehmens noch bis zum 31. Dezember 2008 abändern. Bei Steuererleichterungen, die
 vor Ablauf der Frist nach Absatz 1 verfügt werden, können solche Änderungen noch
 bis zum 31. Dezember 2011 vorgenommen werden.
 Art. 14
 
 Übergangsbestimmungen für Bürgschaften
 
-1 Aufgrund des Bundesgesetzes vom 6. Oktober 19953 zugunsten wirtschaftlicher
+1 Aufgrund des Bundesgesetzes vom 6. Oktober 19954 zugunsten wirtschaftlicher
 
 Erneuerungsgebiete gewährte Bürgschaften, die vor Inkrafttreten dieser Verordnung
 beschlossen wurden, profitieren bis zu ihrem Auslaufen von den Übergangsmassnahmen nach Artikel 12.
@@ -270,7 +273,7 @@ wurden, können um maximal acht Jahre verlängert werden.
 
 grundsätzlich zu einem analogen Widerruf des Bürgschaftsentscheides des Bundes.
 
-3
+4
 
 4
 
@@ -285,14 +288,14 @@ Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 10. Juni 19964 über die Hilfe zugunsten wirtschaftlicher Erneuerungsgebiete wird aufgehoben.
+Die Verordnung vom 10. Juni 19965 über die Hilfe zugunsten wirtschaftlicher Erneuerungsgebiete wird aufgehoben.
 Art. 16
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-4
+5
 
 [AS 1996 1922, 2000 187 Art. 22 Abs. 1 Ziff. 29, 2001 3033, 2004 5113, 2006 4305]
 
