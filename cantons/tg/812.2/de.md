@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "812.2"
 title: "Verordnung des Regierungsrates betreffend Heilmittel"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/812.2/versions/342/show_as_json"
+version: "2013-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/812.2/versions/601/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17587"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates betreffend Heilmittel
 
 (Heilmittelverordnung)
 
-vom 11.12.2001 (Stand 01.01.2002)
+vom 11.12.2001 (Stand 01.01.2013)
 
 # 1. Allgemeine Bestimmungen
 
@@ -85,27 +85,29 @@ vom 11.12.2001 (Stand 01.01.2002)
 
 ###### § 11 Betriebsvoraussetzungen für Apotheken
 
-<sup>1</sup> Die Apotheke muss eine Offizin, ein Laboratorium, Vorratsräume sowie einen feuersicheren Raum aufweisen.
+<sup>1</sup> Apotheken müssen für den Betrieb einer Offizin über geeignete Räumlichkeiten und Einrichtungen verfügen. \*
 
-<sup>2</sup> Zur Qualitätssicherung der Chemikalien und Eigenherstellungen müssen Identität und Qualität geprüft werden. Bei Vorliegen von chargenspezifischen Zertifikaten genügt der Identitätsnachweis.
+<sup>2</sup> Apotheken, die im Besitz einer Bewilligung zur Herstellung von Arzneimitteln sind, müssen ein geeignetes Laboratorium führen. \*
 
-<sup>3</sup> Herstellung und Qualitätskontrolle müssen protokolliert werden; die Protokolle sind mindestens ein Jahr über das Verfalldatum hinaus aufzubewahren.
+<sup>3</sup> Zur Qualitätssicherung der Chemikalien und Eigenherstellungen müssen Identität und Qualität geprüft werden. Bei Vorliegen von chargenspezifischen Zertifikaten genügt der Identitätsnachweis. \*
 
-<sup>4</sup> Arzneimittel der Listen A bis C dürfen nicht im direkten Zugriffsbereich des Publikums aufbewahrt werden.
+<sup>4</sup> Herstellung und Qualitätskontrolle müssen protokolliert werden; die Protokolle sind mindestens ein Jahr über das Verfalldatum hinaus aufzubewahren. \*
 
-<sup>5</sup> Der Apotheker oder die Apothekerin hat während der Öffnungszeiten anwesend zu sein; bei Abwesenheit ist Stellvertretung durch einen Apotheker oder eine Apothekerin oder einen Apotheker-Assistenten oder eine Apotheker-Assistentin sicherzustellen.
+<sup>5</sup> Arzneimittel der Listen A bis C dürfen nicht im direkten Zugriffsbereich des Publikums aufbewahrt werden. \*
+
+<sup>6</sup> Der Apotheker oder die Apothekerin hat während der Öffnungszeiten anwesend zu sein; bei Abwesenheit ist die Stellvertretung durch einen Apotheker oder eine Apothekerin oder einen Apotheker-Assistenten oder eine Apotheker-Assistentin sicherzustellen. \*
 
 ###### § 12 Betriebsvoraussetzungen für ärztliche Privatapotheken
 
 <sup>1</sup> Die Dispensation hat durch den Arzt oder die Ärztin, den Zahnarzt oder die Zahnärztin selbst oder unter deren direkter Aufsicht zu erfolgen.
 
-<sup>2</sup> Die Arzneimittel sind in Originalpackungen mit der beiliegenden Arzneimittelinformation zu dispensieren. Die Abgabe von Einzeldosen ist erlaubt, sofern die Behandlung nicht länger als 24 Stunden dauert.
+<sup>2</sup> Die Privatapotheke muss in einem separaten, begehbaren und verschliessbaren Raum untergebracht sein. Darin haben sich der Medikamentenkühlschrank und das zusätzlich verschliessbare Betäubungsmittelfach zu befinden. \*
 
-<sup>3</sup> Es dürfen nur die eigenen Patienten und Patientinnen mit Arzneimitteln versorgt werden.
+<sup>3</sup> Die Arzneimittel sind in Originalpackungen mit der beiliegenden Arzneimittelinformation zu dispensieren. Die Abgabe von Einzeldosen ist erlaubt, sofern die Behandlung nicht länger als 24 Stunden dauert. \*
 
-<sup>4</sup> Herstellung, Ab- und Umfüllung von Arzneimitteln sind nicht gestattet.
+<sup>4</sup> Aus der Privatapotheke dürfen nur die eigenen Patienten und Patientinnen mit Arzneimitteln versorgt werden. \*
 
-<sup>5</sup> Die Arzneimittel dürfen den Patienten und Patientinnen nicht zugänglich sein und müssen verschliessbar aufbewahrt werden.
+<sup>5</sup> Die Herstellung sowie die Ab- und Umfüllung von Arzneimitteln sind nicht gestattet. \*
 
 ###### § 13 Betriebsvoraussetzungen für tierärztliche Privatpraxen
 
@@ -129,7 +131,7 @@ vom 11.12.2001 (Stand 01.01.2002)
 
 ###### § 15 Betriebsvoraussetzungen für Drogerien
 
-<sup>1</sup> Die Drogerie muss einen Verkaufsraum, Vorratsräume sowie einen feuersicheren Raum aufweisen.
+<sup>1</sup> Die Drogerie muss über einen Verkaufsraum verfügen. \*
 
 <sup>2</sup> Pharmazeutische Eigenherstellung und Verkauf von offenen Chemikalien setzen ein entsprechendes Laboratorium voraus.
 
@@ -171,6 +173,17 @@ keine Angabe
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 11.12.2001 | 01.01.2002 | Erstfassung | keine Angabe |
+| § 11 Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
+| § 11 Abs. 2 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
+| § 11 Abs. 3 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
+| § 11 Abs. 4 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
+| § 11 Abs. 5 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
+| § 11 Abs. 6 | 04.12.2012 | 01.01.2013 | eingefügt | 49/2012 |
+| § 12 Abs. 2 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
+| § 12 Abs. 3 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
+| § 12 Abs. 4 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
+| § 12 Abs. 5 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
+| § 15 Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
 
 [^1]: 811.121
 [^2]: SR 812.21
