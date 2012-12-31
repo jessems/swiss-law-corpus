@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/103560/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/103566/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -25,14 +25,14 @@ arrête:
 1. Prestation complémentaire annuelle
 Art. 1
 Définition du foyer
-1 Sont considérées comme des foyers les institutions qui disposent d’une autorisation cantonale
+1 Sont considérées comme des foyers les institutions qui disposent d'une autorisation cantonale
 
-d’exploiter en vertu de l’ordonnance du 18 septembre 1996 sur les foyers et les ménages privés prenant
+d'exploiter en vertu de l'ordonnance du 18 septembre 1996 sur les foyers et les ménages privés prenant
 en charge des personnes tributaires de soins (ordonnance sur les foyers, OFoy) [RSB 862.51] ou de
-l’ordonnance du 4 juillet 1979 réglant le placement d’enfants [RSB 213.223].
-2 Si l’octroi de l’autorisation d’exploiter a été délégué à une autorité communale, l’autorisation d’exploiter
+l'ordonnance du 4 juillet 1979 réglant le placement d'enfants [RSB 213.223].
+2 Si l'octroi de l'autorisation d'exploiter a été délégué à une autorité communale, l'autorisation d'exploiter
 
-ainsi octroyée par l’autorité communale est assimilée à une autorisation d’exploiter cantonale.
+ainsi octroyée par l'autorité communale est assimilée à une autorisation d'exploiter cantonale.
 Art. 2 [Teneur du 11. 8. 2010]
 Frais de séjour imputables maximaux pour les foyers ou les hôpitaux
 1. Catégorie de foyers et d'hôpitaux [Teneur du 11. 8. 2010]
@@ -66,9 +66,9 @@ convention au sujet de leur remboursement ainsi que [Teneur du 26. 10. 2011]
 
 c
 
-les foyers situés à l'extérieur du canton de Berne qui sont soumis à la Convention intercantonale
-du 20 septembre 2002 relative aux institutions sociales (CIIS) [RSB 862.71]. [Teneur du 26. 10.
-2011]
+les foyers situés à l'extérieur du canton de Berne, qui sont considérés dans le canton
+d'implantation comme des homes au sens de l'article 25a de l'ordonnance fédérale du 15 janvier
+1971 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (OPCAVS/AI) et qui ne sont pas visés à la lettre a. [Teneur du 17. 10. 2012]
 
 Art. 3 [Teneur du 26. 10. 2011]
 2. Foyers et hôpitaux figurant sur la liste des hôpitaux et établissements médico-sociaux du canton de
@@ -76,31 +76,33 @@ Berne [Teneur du 26. 10. 2011]
 1 Pour les personnes séjournant en permanence ou pour une longue durée dans un foyer ou dans un
 
 hôpital figurant sur la liste des hôpitaux et établissements médico-sociaux du canton de Berne (art. 2, lit.
-a), les montants journaliers maximaux reconnus au titre de dépenses sont les suivants:
+a), les montants journaliers maximaux reconnus au titre de dépenses sont les suivants: [Teneur du 17. 10.
+2012]
+
 CHF
 a
 
 Degré de soins 0
 
-160.95
+161.50
 
 b
 
 Degré de soins 1
 
-162.05
+162.80
 
 c
 
 Degré de soins 2
 
-173.70
+174.65
 
 d
 
 Degré de soins 3 à 12
 
-182.55
+183.10
 
 2 Les soins requis sont attribués au moyen du système d'évaluation BESA (Bewohnerinnen-Einstufungs-
 
@@ -145,9 +147,9 @@ sens de l'article 2, lettre b se voient accorder un montant maximal journalier d
 2 Les informations nécessaires au calcul des prestations complémentaires doivent être transcrites sur
 
 l'attestation de tarif reconnue par la Caisse de compensation du canton de Berne (CCB). Elles doivent être
+
 confirmées par la direction du foyer ou de l'hôpital.
 Art. 5 [Teneur du 11. 8. 2010]
-
 5. Foyers au sens de l'article 2, lettre c [Teneur du 26. 10. 2011]
 Les personnes séjournant en permanence ou pour une longue durée dans un foyer ou un hôpital au sens
 de l'article 2, lettre c se voient accorder un montant maximal journalier de 135 francs.
@@ -206,7 +208,6 @@ si les mesures indiquées du point de vue médical ne pouvaient être appliquée
 Art. 12
 Période déterminante pour le remboursement
 Les frais de maladie et d’invalidité sont remboursés pour l’année civile au cours de laquelle la facturation
-
 a été établie.
 Art. 13
 Examen du caractère économique et de l’opportunité des prestations
@@ -243,21 +244,66 @@ membres de la famille.
 remboursés au tarif horaire de 25 francs et jusqu’à concurrence de 9600 francs par an, si lesdits membres
 de la famille ne sont pas pris en compte dans le calcul de la prestation complémentaire.
 Art. 16
-2. Aide et tâches d’assistance à domicile
-1 Les frais, dûment établis, pour l’aide et les tâches d’assistance à domicile rendues nécessaires en
+2. Aide et tâches d'assistance à domicile
+1 Sont considérés comme aide et tâches d'assistance à domicile [Teneur du 17. 10. 2012]
 
-raison de l’âge, de l’invalidité, d’un accident ou de la maladie sont remboursés.
-2 Si le tarif d’un établissement public ou reconnu d’utilité publique est échelonné selon les conditions de
+a
 
-revenu et de fortune, seul le tarif le plus bas est pris en compte.
-3 Les frais d’aide ainsi que les frais découlant de tâches d’assistance dispensées par des institutions
+les visites régulières permettant de retarder ou d'éviter l'admission dans un foyer ou un hôpital de
+personnes souffrant de déficits cognitifs ou de maladies psychiques, vivant seules et ayant
+occasionnellement besoin d'un contrôle ou d'une surveillance minime;
+
+b
+
+l'accompagnement lors de promenades hors du domicile visant à préserver la mobilité, à
+maintenir un contact avec le monde extérieur et à prévenir l'immobilité, l'isolement social et la
+souffrance psychique;
+
+c
+
+l'aide apportée lors d'enchaînement de mouvements, en dehors de toute séquence
+thérapeutique, visant à maintenir ou à rétablir les capacités ou l'autonomie de la personne;
+
+d
+
+la présence d'une personne permettant de décharger ponctuellement les membres de la famille
+s'occupant d'une personne mourante, en complément aux prestations de soins palliatifs ou d'un
+adulte souffrant de déficits cognitifs qui nécessitent une surveillance permanente et
+
+e
+
+l'installation, la location et la maintenance d'un système d'appel d'urgence pour les personnes qui
+courent des risques de chutes, afin d'éviter leur admission dans un foyer ou un hôpital.
+
+2 Ont droit aux prestations prévues à l'alinéa 1 les personnes qui [Teneur du 17. 10. 2012]
+
+a
+
+bénéficient d'une allocation pour impotent et
+
+b
+
+présentent un certificat médical détaillé indiquant dans quelle mesure elles remplissent les
+conditions énumérées à l'alinéa 1.
+
+3 Ont également droit à la prestation prévue à l'alinéa 1, lettre d les personnes qui ne bénéficient pas
+
+d'une allocation pour impotent, lorsqu'elles souffrent d'une maladie progressive, à un stade très avancé et
+qui, au moment où la maladie ne réagit plus à un traitement curatif, n'ont plus qu'une espérance de vie
+limitée. Il convient de prouver la nécessité de recourir à cette prestation au moyen d'un certificat médical
+détaillé qui précise dans quelle mesure les conditions prévues à l'alinéa 1, lettre d sont remplies. [Teneur
+du 17. 10. 2012]
+4 Si le tarif d'un établissement public ou reconnu d'utilité publique est échelonné selon les conditions de
+
+revenu et de fortune, seul le tarif le plus bas est pris en compte. [Anciens alinéas 2 à 4]
+5 Les frais d'aide ainsi que les frais découlant de tâches d'assistance dispensées par des institutions
 
 privées sont remboursés dans la mesure où ils correspondent aux frais encourus dans un établissement
-public ou reconnu d’utilité publique.
-4 Les frais d’aide ainsi que les frais découlant des tâches d’assistance dispensées par des membres de la
+public ou reconnu d'utilité publique. [Anciens alinéas 2 à 4]
+6 Les frais d'aide ainsi que les frais découlant des tâches d'assistance dispensées par des membres de la
 
-famille sont remboursés au tarif horaire de 25 francs et jusqu’à concurrence de la perte de gain au plus si
-lesdits membres de la famille
+famille sont remboursés au tarif horaire de 25 francs et jusqu'à concurrence de la perte de gain au plus si
+lesdits membres de la famille [Anciens alinéas 2 à 4]
 a
 
 ne sont pas pris en compte dans le calcul de la prestation complémentaire;
@@ -269,14 +315,13 @@ prolongée et
 
 c
 
-n’ont pas encore atteint l’âge ordinaire donnant droit à la rente de l’AVS.
+n'ont pas encore atteint l'âge ordinaire donnant droit à la rente de l'AVS.
 
 Art. 17
 3. Aide et tâches d’assistance au ménage
 1 Les frais, dûment établis, inhérents à l’aide nécessaire ainsi qu’aux tâches d’assistance apportées dans
 
 la tenue du ménage sont remboursés.
-
 2 L’article 16, alinéa 2, régit le remboursement de frais découlant de prestations dispensées par des
 
 services publics ou reconnus d’utilité publique et l’article 16, alinéa 3 régit le remboursement de frais
@@ -312,6 +357,7 @@ Aide, soins et tâches d’assistance à des invalides séjournant dans des stru
 1 Les frais d’aide, de soins et de tâches d’assistance afférents à des invalides séjournant dans un foyer de
 
 jour, un atelier d’occupation ou une structure de jour analogue sont remboursés
+
 a
 
 si la personne invalide y séjourne plus de cinq heures par jour et
@@ -354,7 +400,6 @@ Art. 21
 Régime alimentaire
 Les frais supplémentaires, dûment établis, occasionnés par un régime alimentaire médicalement
 nécessaire et prescrit par un médecin, sont considérés comme frais de maladie pour autant que la
-
 personne assurée ne vive pas dans un foyer ou dans un hôpital. Un montant annuel forfaitaire de 2100
 francs est remboursé.
 Art. 22
@@ -455,6 +500,7 @@ Compétence et requête
 1 La Caisse de compensation du canton de Berne (CCB) est compétente pour fixer et verser les
 
 prestations complémentaires.
+
 2 Toute personne requérante doit faire valoir son droit aux prestations complémentaires par écrit auprès
 
 de l’agence AVS de son lieu de domicile.
@@ -491,7 +537,6 @@ Le remboursement de réductions de primes versées sur la base de l’ordonnance
 2000 sur l’assurance-maladie (OCAMal) [RSB 842.111.1] peut être compensé par des prestations
 complémentaires échues.
 3.a Remboursement des subventions d'investissement [Introduit le 11. 8. 2010]
-
 Art. 33a [Introduit le 11. 8. 2010]
 Remboursement volontaire
 1 Les foyers et les hôpitaux qui figurent sur la liste des hôpitaux et des établissements médico-sociaux
@@ -531,6 +576,7 @@ le taux hypothécaire de référence du mois de mars de l'année précédente, a
 2012, le supplément s'élève à 0,25 pour cent puis s'accroît pour chacune des années suivantes de 0,25
 pour cent. A partir de 2017, le supplément n'augmente plus.
 Art. 33b [Introduit le 11. 8. 2010]
+
 Caducité de l'obligation de rembourser sous condition
 L'obligation de rembourser imposée lors de l'octroi d'une subvention d'investissement pour les cas où le
 foyer ou l'hôpital ferait l'objet d'une aliénation totale ou partielle, changerait d'affectation ou verrait son
@@ -573,12 +619,16 @@ e
 
 tous les repas et le nettoyage de l'appartement sont compris dans la taxe.
 
-2 Le montant de 115 francs est reconnu au maximum comme dépense imputable. [Teneur du 8. 12. 2010]
+2 Dans le cas de personnes qui ont vécu avant le 1er janvier 2013 dans un appartement protégé rattaché
+
+à un foyer conformément à l'alinéa 1, ont bénéficié de prestations complémentaires annuelles et
+continuent à vivre dans un tel appartement, celui-ci reste considéré, à partir du 1er janvier 2013 également,
+comme rattaché à un foyer reconnu. [Teneur du 17. 10. 2012]
+3 Le montant de 115 francs est reconnu au maximum comme dépense imputable. [Ancien alinéa 2]
 
 Art. 35
 Modification d’actes législatifs
 Les actes législatifs suivants sont modifiés:
-
 1. Ordonnance du 10 septembre 1980 sur l’aide au recouvrement et les avances de contributions
 d’entretien pour enfants: [RSB 213.221]
 2. Ordonnance du 18 décembre 2002 concernant le système d’information sur les données
@@ -707,10 +757,6 @@ a
 
 Cannes longues d'aveugles
 
-Retouches orthopédiques
-coûteuses aux chaussures de
-confection.
-
 b
 
 Chiens-guides pour aveugles
@@ -735,6 +781,23 @@ avec son entourage
 a
 
 Machines à écrire automatiques
+
+Retouches orthopédiques
+coûteuses aux chaussures de
+confection.
+
+S'il est établi que la personne
+assurée saura s'occuper d'un
+chien-guide et que, grâce à celuici, elle sera capable de se
+déplacer seule hors de son
+domicile.
+
+Lorsque la personne assurée est
+incapable de parler et d'écrire
+par suite de paralysie et ne peut
+établir des contacts avec son
+entourage qu'à l'aide de cet
+appareil.
 
 b
 
@@ -812,20 +875,6 @@ Potences
 
 Légende:
 *: Les frais d'achat sont remboursés.
-
-S'il est établi que la personne
-assurée saura s'occuper d'un
-chien-guide et que, grâce à celuici, elle sera capable de se
-déplacer seule hors de son
-domicile.
-
-Lorsque la personne assurée est
-incapable de parler et d'écrire
-par suite de paralysie et ne peut
-établir des contacts avec son
-entourage qu'à l'aide de cet
-appareil.
-
 Appendice
 16.9.2009 Oi
 ROB 09–108; en vigueur dès le 1. 1. 2010
@@ -838,3 +887,20 @@ ROB 10–63; en vigueur dès le 1. 1. 2011
 ROB 11–3; en vigueur dès le 1. 1. 2011
 26.10.2011 Oi
 ROB 11–127; en vigueur dès le 1. 1. 2012
+17.10.2012 Oi
+ROB 12–87; en vigueur dès le 1. 1. 2013 [Approuvée par le Département fédéral de l'intérieur le 12 novembre
+2012 (ROB 12–107)]
+
+Dispositions transitoires
+
+a
+
+Le remboursement de l'aide et des tâches d'assistance à domicile qui ont fait l'objet d'une
+facturation jusqu'au 31 décembre 2012 est régi par l'ancien article 16 Oi LPC.
+
+b
+
+Les personnes qui se sont vu établir pour l'année 2012 une facture pour l'aide et les tâches
+d'assistance dont elles ont bénéficié à domicile ne doivent pas remplir les conditions prévues à
+l'article 16, alinéa 2, lettre a Oi LPC pour avoir droit au remboursement de ces prestations si elles
+sont facturées entre le 1er janvier 2013 et le 31 décembre 2014.
