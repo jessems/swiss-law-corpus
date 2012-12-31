@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "290.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/290.100/versions/1417/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/290.100/versions/1513/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/593"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen un
 
 (EG BGFA)
 
-Vom 02.11.2004 (Stand 01.01.2012)
+Vom 02.11.2004 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -68,11 +68,13 @@ beschliesst:
 
 ###### § 6 Organisation
 
-<sup>1</sup> Das Obergericht wählt als Aufsichtsbehörde über die Anwältinnen und Anwälte auf vier Jahre eine Anwaltskommission und bestimmt eine vorsitzende sowie eine sie stellvertretende Person. Die Amtsperiode beginnt 24 Monate nach derjenigen des Grossen Rats und des Regierungsrats. \*
+<sup>1</sup> Aufsichtsbehörde über die Anwältinnen und Anwälte ist die Anwaltskommission. Sie untersteht der Aufsicht der Justizleitung und der Disziplinargewalt des Justizgerichts. Das Disziplinarrecht richtet sich sinngemäss nach dem Gerichtsorganisationsgesetz (GOG) vom 6. Dezember 2011[^2]. \*
+
+<sup>1<sup>bis</sup></sup> Die Justizleitung wählt die Mitglieder der Anwaltskommission auf vier Jahre und bestimmt eine vorsitzende sowie eine stellvertretende Person. Die Amtsperiode beginnt 24 Monate nach derjenigen des Grossen Rats und des Regierungsrats. \*
 
 <sup>2</sup> Die Anwaltskommission setzt sich zusammen aus zwei Oberrichterinnen oder Oberrichtern, zwei in einem kantonalen Anwaltsregister eingetragenen Anwältinnen oder Anwälten und einer weiteren Person mit Fähigkeitsausweis als Anwältin oder Anwalt sowie einer gleichen Zahl von Ersatzmitgliedern mit entsprechender beruflicher Tätigkeit beziehungsweise Fähigkeitsausweis.
 
-<sup>3</sup> Für die Wahl der Mitglieder und Ersatzmitglieder aus dem Anwaltsstand holt das Obergericht die Vorschläge des aargauischen Anwaltsverbands ein.
+<sup>3</sup> Für die Wahl der Mitglieder und Ersatzmitglieder holt die Justizleitung die Vorschläge des aargauischen Anwaltsverbands sowie des Obergerichts für die jeweiligen Vertretungen ein. \*
 
 <sup>4</sup> In der Regel, vor allem bei wichtigen Entscheiden wie Disziplinarmassnahmen, urteilt die Anwaltskommission in voller Besetzung. In dringenden Fällen ist die Anwaltskommission beschlussfähig, wenn neben dem Präsidium oder dem Vizepräsidium mindestens zwei Mitglieder anwesend sind.
 
@@ -173,21 +175,21 @@ beschliesst:
 
 ###### § 20 Aufhebung und Änderungen bisherigen Rechts
 
-<sup>1</sup> Das Anwaltsgesetz (Gesetz über die Ausübung des Anwaltsberufes) (AnwG) vom 18. Dezember 1984[^2] ist aufgehoben.
+<sup>1</sup> Das Anwaltsgesetz (Gesetz über die Ausübung des Anwaltsberufes) (AnwG) vom 18. Dezember 1984[^3] ist aufgehoben.
 
-<sup>2</sup> Das Zivilrechtspflegegesetz (Zivilprozessordnung, ZPO) vom 18. Dezember 1984[^3] wird wie folgt geändert:
+<sup>2</sup> Das Zivilrechtspflegegesetz (Zivilprozessordnung, ZPO) vom 18. Dezember 1984[^4] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>3</sup> Das Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^4] wird wie folgt geändert:
+<sup>3</sup> Das Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^5] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.* \*
 
-<sup>4</sup> Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968[^5] wird wie folgt geändert:
+<sup>4</sup> Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968[^6] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>5</sup> Das Einführungsgesetz zum Ausländerrecht (EGAR) vom 14. Januar 1997[^6] wird wie folgt geändert:
+<sup>5</sup> Das Einführungsgesetz zum Ausländerrecht (EGAR) vom 14. Januar 1997[^7] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -215,7 +217,7 @@ i.V. Meier
 
 *Ablauf der Referendumsfrist: 25. April 2005*
 
-*Inkrafttreten: 1. Juli 2005*[^7]
+*Inkrafttreten: 1. Juli 2005*[^8]
 
 2005 S. 168
 
@@ -231,6 +233,9 @@ i.V. Meier
 | 03.05.2011 | 01.01.2012 | § 21 | Titel geändert | 2011/6-05 |
 | 03.05.2011 | 01.01.2012 | § 21 Abs. 1 | geändert | 2011/6-05 |
 | 03.05.2011 | 01.01.2012 | § 21 Abs. 2 | geändert | 2011/6-05 |
+| 06.12.2011 | 01.01.2013 | § 6 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 6 Abs. 1<sup>bis</sup> | eingefügt | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 6 Abs. 3 | geändert | 2012/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -239,6 +244,9 @@ i.V. Meier
 | Erlass | 02.11.2004 | 01.07.2005 | Erstfassung | 2005 S. 168 |
 | § 5a | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
 | § 6 Abs. 1 | 03.05.2011 | 01.01.2012 | geändert | 2011/6-05 |
+| § 6 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 6 Abs. 1<sup>bis</sup> | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
+| § 6 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 9 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 362 |
 | § 20 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 21 | 03.05.2011 | 01.01.2012 | Titel geändert | 2011/6-05 |
@@ -246,9 +254,10 @@ i.V. Meier
 | § 21 Abs. 2 | 03.05.2011 | 01.01.2012 | geändert | 2011/6-05 |
 
 [^1]: SR 935.61
-[^2]: AGS Bd. 12 S. 419; 1997 S. 355
-[^3]: AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378; 2003 S. 170 (SAR 221.100)
-[^4]: AGS Bd. 4 S. 642; Bd. 9 S. 489; Bd. 10 S. 722; Bd. 12 S. 290, 398; 1996 S. 98; 1997 S. 361; 2002 S. 355, 388 (SAR 251.100)
-[^5]: AGS Bd. 7 S. 199; Bd. 9 S. 543; Bd. 10 S. 498; Bd. 11 S. 190, 216, 574; Bd. 12 S. 396; Bd. 14 S. 366, 509; 1996 S. 171, 348; 1997 S. 356; 1999 S. 120; 2000 S. 242; 2002 S. 274
-[^6]: AGS 1997 S. 150
-[^7]: RRB vom 18. Mai 2005 (AGS 2005 S. 176)
+[^2]: SAR 155.200
+[^3]: AGS Bd. 12 S. 419; 1997 S. 355
+[^4]: AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378; 2003 S. 170 (SAR 221.100)
+[^5]: AGS Bd. 4 S. 642; Bd. 9 S. 489; Bd. 10 S. 722; Bd. 12 S. 290, 398; 1996 S. 98; 1997 S. 361; 2002 S. 355, 388 (SAR 251.100)
+[^6]: AGS Bd. 7 S. 199; Bd. 9 S. 543; Bd. 10 S. 498; Bd. 11 S. 190, 216, 574; Bd. 12 S. 396; Bd. 14 S. 366, 509; 1996 S. 171, 348; 1997 S. 356; 1999 S. 120; 2000 S. 242; 2002 S. 274
+[^7]: AGS 1997 S. 150
+[^8]: RRB vom 18. Mai 2005 (AGS 2005 S. 176)
