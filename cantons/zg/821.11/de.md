@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.11"
 title: "Verordnung über das Gesundheitswesen im Kanton Zug"
 lang: "de"
-version: "2011-05-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/821.11/versions/343/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/821.11/versions/1106/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Gesundheitswesen im Kanton Zug
 
 (Gesundheitsverordnung, GesV)
 
-Vom 30. Juni 2009 (Stand 1. Mai 2011)
+Vom 30. Juni 2009 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -427,7 +427,7 @@ beschliesst:
 
 <sup>2</sup> Soweit der Beizug einer Fachärztin oder eines Facharztes für Psychiatrie und Psychotherapie notwendig ist, wird diese Funktion durch die Ambulanten Psychiatrischen Dienste sichergestellt. Das Aufgabengebiet umfasst namentlich psychiatrisch-psychotherapeutische Abklärungen und Behandlungen sowie psychiatrische Begutachtungen. Diese Leistungen werden nach den gültigen Medizinaltarifen in Rechnung gestellt.
 
-<sup>3</sup> Das Gesundheitsamt kann im Rahmen einer Suchtberatung bei den zuständigen Behörden fürsorgerische oder vormundschaftliche Massnahmen beantragen.
+<sup>3</sup> Das Gesundheitsamt kann im Rahmen einer Suchtberatung bei den zuständigen Behörden fürsorgerische oder Massnahmen des Kindes- und Erwachsenenschutzrechts beantragen. \*
 
 <sup>4</sup> Die Suchtberaterinnen und -berater des Gesundheitsamtes unterliegen bei der Durchführung von Suchtberatungen der Dokumentationspflicht von § 36 GesG[^38].
 
@@ -607,6 +607,7 @@ GS 30, 163
 | 12.04.2011 | 01.05.2011 | § 5 Abs. 7 | eingefügt | GS 31, 111 |
 | 12.04.2011 | 01.05.2011 | § 42 Abs. 1, b) | geändert | GS 31, 111 |
 | 12.04.2011 | 01.05.2011 | § 42 Abs. 1, c) | eingefügt | GS 31, 111 |
+| 27.11.2012 | 01.01.2013 | § 49 Abs. 3 | geändert | GS 31, 687 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -618,6 +619,7 @@ GS 30, 163
 | § 5 Abs. 7 | 12.04.2011 | 01.05.2011 | eingefügt | GS 31, 111 |
 | § 42 Abs. 1, b) | 12.04.2011 | 01.05.2011 | geändert | GS 31, 111 |
 | § 42 Abs. 1, c) | 12.04.2011 | 01.05.2011 | eingefügt | GS 31, 111 |
+| § 49 Abs. 3 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 
 [^1]: SR 811.11
 [^2]: SR 812.21
