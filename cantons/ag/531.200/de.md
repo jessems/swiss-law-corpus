@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.200"
 title: "Gesetz über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.200/versions/1419/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.200/versions/1599/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1260"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gewährleistung der öffentlichen Sicherheit
 
 (Polizeigesetz, PolG)
 
-Vom 06.12.2005 (Stand 01.01.2011)
+Vom 06.12.2005 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -159,7 +159,7 @@ beschliesst:
 
 ###### § 17 Aufnahme in die Polizeischule
 
-<sup>1</sup> In die Polizeischule kann aufgenommen werden, wer mündig ist, das Schweizer Bürgerrecht besitzt, charakterlich, geistig und körperlich geeignet ist sowie die deutsche Sprache in Wort und Schrift beherrscht.
+<sup>1</sup> In die Polizeischule kann aufgenommen werden, wer volljährig ist, das Schweizer Bürgerrecht besitzt, charakterlich, geistig und körperlich geeignet ist sowie die deutsche Sprache in Wort und Schrift beherrscht. \*
 
 <sup>2</sup> Über die Zulassung zur Polizeischule entscheidet die Polizeikommandantin oder der Polizeikommandant.
 
@@ -465,7 +465,7 @@ beschliesst:
 
 ###### § 48<sup>bis</sup> \* Rechtsschutz; Besonderes
 
-<sup>1</sup> Gegen Massnahmen gemäss den Art. 4–9 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen kann die betroffene Person Beschwerde bei der Präsidentin oder beim Präsidenten des Rekursgerichts im Ausländerrecht als einziger und letzter kantonaler Instanz erheben.
+<sup>1</sup> Gegen Massnahmen gemäss den Art. 4–9 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen kann die betroffene Person Beschwerde bei der zuständigen Kammerpräsidentin oder dem zuständigen Kammerpräsidenten des Verwaltungsgerichts als einziger und letzter kantonaler Instanz erheben. \*
 
 ## 2.3. Bearbeitung von Personendaten
 
@@ -655,6 +655,8 @@ Schmid
 | 16.03.2010 | 01.01.2011 | § 35 | Titel geändert | 2010/5-03 |
 | 16.03.2010 | 01.01.2011 | § 35 Abs. 2 | geändert | 2010/5-03 |
 | 16.03.2010 | 01.01.2011 | § 35 Abs. 5 | geändert | 2010/5-03 |
+| 06.12.2011 | 01.01.2013 | § 17 Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 48<sup>bis</sup> Abs. 1 | geändert | 2012/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -663,6 +665,7 @@ Schmid
 | Erlass | 06.12.2005 | 01.01.2007 | Erstfassung | 2006 S. 77 |
 | § 2 Abs. 4 | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-03 |
 | § 3 Abs. 1, lit. k) | 30.06.2009 | 01.01.2010 | geändert | 2009 S. 314 |
+| § 17 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 24 Abs. 2 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 367 |
 | § 35 | 16.03.2010 | 01.01.2011 | Titel geändert | 2010/5-03 |
 | § 35 Abs. 2 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
@@ -670,6 +673,7 @@ Schmid
 | § 48 | 30.06.2009 | 01.01.2010 | Titel geändert | 2009 S. 314 |
 | § 48 Abs. 2 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 367 |
 | § 48<sup>bis</sup> | 30.06.2009 | 01.01.2010 | eingefügt | 2009 S. 314 |
+| § 48<sup>bis</sup> Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 51 Abs. 2<sup>bis</sup> | 08.01.2008 | 01.07.2009 | eingefügt | 2009 S. 100 |
 | § 56 Abs. 1 | 24.03.2009 | 01.03.2010 | aufgehoben | 2010 S. 18 |
 | § 56 Abs. 2 | 24.03.2009 | 01.03.2010 | geändert | 2010 S. 18 |
