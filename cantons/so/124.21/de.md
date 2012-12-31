@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "124.21"
 title: "Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/79162/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/79163/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15932"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verantwortlichkeit der Behörden,
 Beamten und öffentlichen Angestellten
 und Arbeiter
 (Verantwortlichkeitsgesetz)
-Vom 26. Juni 1966 (Stand 1. Januar 2011)
+Vom 26. Juni 1966 (Stand 1. Januar 2013)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 7 der Kantonsverfassung
@@ -37,7 +37,7 @@ alle übrigen Arbeitskräfte, auch wenn sie nur nebenamtlich, provisorisch oder 
 2
 Soweit dieses Gesetz nicht besondere Vorschriften enthält, gelten die Bestimmungen über die Beamten auch für alle übrigen in Absatz 1 genannten öffentlichen Funktionäre.
 3
-Die Bestimmungen für den Staat gelten auch für die in Absatz 1 genannten Gemeinwesen, Körperschaften und Anstalten sowie für das kantonale
+Die Bestimmungen für den Staat gelten auch für die in Absatz 1 genann ten Gemeinwesen, Körperschaften und Anstalten sowie für das kantonale
 Spital.*
 
 2. Haftung des Staates, der Gemeinden, der
@@ -118,20 +118,21 @@ Billigkeit erfordert. Besondere gesetzliche Vorschriften bleiben vorbehalten.
 Schadenersatzbegehren Verfahren
 1
 Das Schadenersatzbegehren ist bei Verantwortlichkeit des Staates beim
-zuständigen Departement, bei Gemeinden beim Ammannamt zuhanden
-des Gemeinderates und bei Körperschaften und Anstalten beim geschäftsleitenden Organ einzureichen.
+zuständigen Departement, bei Verantwortlichkeit der Gemeinden beim
+Gemeindepräsidium und bei Verantwortlichkeit von Körperschaften und
+Anstalten beim geschäftsleitenden Organ schriftlich und begründet einzureichen.*
 2
-Wird zum Anspruch innert 3 Monaten seit seiner Geltendmachung nicht
-oder ablehnend Stellung genommen, so kann beim Verwaltungsgericht als
-einziger Instanz nach § 501) Absatz 1 Ziffer 1 des Gesetzes über die Gerichtsorganisation vom 5. März 1961 innert 6 Monaten Klage eingereicht
-werden.
+Wird zum Schadenersatzbegehren innert 3 Monaten seit seiner Einreichung nicht oder ablehnend Stellung genommen, so kann beim Verwaltungsgericht Klage eingereicht werden. Wird beim Verwaltungsgericht
+vorher Klage eingereicht, so überweist es die Angelegenheit dem zuständigen Departement, Gemeindepräsidium oder geschäftsleitenden Organ.*
 3
-Die Haftung des Staates nach den §§ 2 ff. erlischt, wenn der Geschädigte
-sein Begehren auf Schadenersatz oder Genugtuung nicht innert eines Jahres seit Kenntnis des Schadens einreicht, auf alle Fälle nach 10 Jahren seit
-dem Tage der schädigenden Handlung.
+Durch die Einreichung des Schadenersatzbegehrens wird die Verjährung
+unterbrochen.*
 4
 Bei Schadenersatzbegehren aus zivilrechtlichen Streitigkeiten bleiben die
-zivilrechtlichen Bestimmungen und die Schweizerische Zivilprozessordnung2) vorbehalten.*
+zivilrechtlichen Bestimmungen und die Schweizerische Zivilprozessordnung1) vorbehalten.*
+5
+Vorbehalten bleiben abweichende Bestimmungen zum Verfahren nach
+der Spezialgesetzgebung.*
 § 12
 Versicherung gegen Folgen der Haftung
 1
@@ -149,33 +150,33 @@ Haftung gegenüber dem Staat
 1
 Die Beamten sind für den Schaden verantwortlich, den sie dem Staat
 durch vorsätzliche oder grobfahrlässige Verletzung der Dienstpflicht zufügen.
-2
-Obligationenrechtlich angestellte oder beauftragte Personen haften nach
-Privatrecht.
-1)
-2)
 
-Aufgehoben. Es gilt § 48 Buchstabe a GO vom 13. März 1977; BGS 125.12..
+1)
+
 SR 272.
 
 3
 
 124.21
+Obligationenrechtlich angestellte oder beauftragte Personen haften nach
+Privatrecht.
+2
+
 § 14
 Rückgriff bei Haftung gegenüber Dritten
 1
-Dem Staate, der nach diesem Gesetz oder nach anderen Vorschriften Ersatz geleistet hat, steht der Rückgriff auf die Beamten zu, die den Schaden
-vorsätzlich oder grobfahrlässig verursacht haben.
+Dem Staate, der nach diesem Gesetz oder nach anderen Vorschriften
+Ersatz geleistet hat, steht der Rückgriff auf die Beamten zu, die den Schaden vorsätzlich oder grobfahrlässig verursacht haben.
 2
 Der Staat hat den Beamten, die von einer Rückgriffsklage bedroht sind,
 von einem Schadenersatzbegehren unverzüglich Kenntnis zu geben und
-im Sinne der Schweizerischen Zivilprozessordnung1) den Streit zu verkünden.*
+im Sinne der Schweizerischen Zivilprozessordnung 1) den Streit zu verkünden.*
 3
 Bei obligationenrechtlich angestellten oder beauftragten Personen richtet sich der Rückgriff nach Privatrecht.
 § 15
 
 OR als ergänzendes Recht
-Verantwortlichkeit mehrerer
+Verantwortlichkeit mehrerer und Verjährung*
 1
 Auf die Ansprüche des Staates nach den §§ 13 und 14 sind im übrigen die
 Bestimmungen des Schweizerischen Obligationenrechtes über die Entstehung von Obligationen durch unerlaubte Handlungen anwendbar.
@@ -183,20 +184,18 @@ Bestimmungen des Schweizerischen Obligationenrechtes über die Entstehung von Ob
 Haben mehrere Beamte einen Schaden gemeinsam verschuldet, so haben
 sie in Abweichung von Artikel 50 des Schweizerischen Obligationenrechtes
 je nach der Grösse des Verschuldens anteilmässig dafür aufzukommen.
+3
+Die Verjährung der Rückgriffsforderung beginnt mit der Anerkennung
+oder der rechtskräftigen Feststellung der Schadenersatzpflicht.*
 § 16
 Geltendmachung und Verfahren
 1
-Über streitige Ansprüche des Staates gegenüber Beamten urteilt das Verwaltungsgericht als einzige Instanz im Sinne von § 502) Absatz 1 Ziffer 1 des
+Über streitige Ansprüche des Staates gegenüber Beamten urteilt das Verwaltungsgericht als einzige Instanz im Sinne von § 50 2) Absatz 1 Ziffer 1 des
 Gesetzes über die Gerichtsorganisation. Vorbehalten bleibt § 11 Absatz 4.
-§ 17
-Verwirkung und Verjährung
-1
-Schadenersatzklagen gegen Beamte sind innerhalb eines Jahres anzubringen, nachdem das klageberechtigte Organ von der Schädigung Kenntnis
-erhalten hat, spätestens aber 10 Jahre nach der schädigenden Handlung.
-Wird der Anspruch nicht in den angegebenen Fristen geltend gemacht, so
-tritt Verwirkung beziehungsweise Verjährung ein.
-2
-Rückgriffsklagen sind innerhalb eines Jahres, nachdem Bestand und Umfang der Schadenersatzpflicht des Staates anerkannt oder gerichtlich festgestellt sind, einzureichen.
+§ 17*
+
+…
+
 § 18
 Instanzen
 1
@@ -420,12 +419,6 @@ Wurde eine Dienstpflichtverletzung vor Inkrafttreten dieses Gesetzes verübt, da
 4
 Anstände über die Anwendung alten oder neuen Rechtes entscheidet das
 Verwaltungsgericht in Fünferbesetzung.
-§ 33
-Inkrafttreten
-1
-Das Gesetz tritt nach Annahme durch das Volk mit der Publikation des
-Abstimmungsergebnisses im Amtsblatt in Kraft.
-Inkrafttreten am 1. Juli 1966.
 
 1)
 2)
@@ -440,94 +433,187 @@ GS 78,21 (BGS 131.1).
 GS 78, 50.
 
 124.21
-Änderungstabelle - Nach Beschluss
-Beschluss
-13.03.1977
-05.04.1981
-27.09.1982
-01.12.1985
-16.02.1992
-16.02.1992
-27.09.1992
-27.09.1992
-08.11.2000
-12.05.2004
-24.06.2004
-24.06.2004
-24.06.2004
-29.10.2008
-10.03.2010
-10.03.2010
-10.03.2010
-
+§ 32bis* Übergangsbestimmung zur Gesetzesänderung vom 29. August
+2012
+1
+Auf alle Schadenersatzbegehren, welche bei Inkrafttreten des geänderten § 11 beim zuständigen Departement, der zuständigen Gemeindebehörde oder dem zuständigen geschäftsleitenden Organ hängig sind, ist das
+neue Recht anwendbar. Für Staatshaftungsverfahren, bei welchen die Klagefrist nach dem bisherigen § 11 Absatz 2 noch läuft, gilt das bisherige
+Recht. Ist die Verwirkung nach dem bisherigen Recht bereits eingetreten,
+so ist sie weiterhin beachtlich.
+2
+Vorbehalten bleibt das Übergangsrecht für den Bereich der medizinischen Staatshaftung gemäss Spezialgesetzgebung.
+3
+Auf Schadenersatz- und Rückgriffsklagen gegen Beamte, die nach Inkrafttreten des geänderten § 15 anhängig gemacht werden, ist das neue
+Recht anwendbar.
+§ 33
 Inkrafttreten
-01.05.1977
-01.01.1982
-01.08.1993
-01.01.1986
-01.07.1992
-01.07.1992
-01.08.1993
-01.08.1993
-01.08.2001
-01.01.2006
-01.08.2005
-01.08.2005
-01.08.2005
-01.01.2009
-01.01.2011
-01.01.2011
-01.01.2011
-
-Element
-§ 31 Abs. 2
-§ 24
-§ 24 Abs. 1, a)
-§ 18 Abs. 2
-§ 24 Abs. 1, c)
-§ 26 Abs. 2
-§ 25 Abs. 1, e)
-§ 25 Abs. 5
-§ 22 Abs. 1
-§ 1 Abs. 3
-§ 24 Abs. 1, abis
-§ 24 Abs. 1, b)
-§ 24 Abs. 1, d)
-§ 24 Abs. 1, a)
-§ 11 Abs. 4
-§ 14 Abs. 2
-§ 28 Abs. 2
-
-Änderung
-aufgehoben
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
--
+1
+Das Gesetz tritt nach Annahme durch das Volk mit der Publikation des
+Abstimmungsergebnisses im Amtsblatt in Kraft.
+Inkrafttreten am 1. Juli 1966.
 
 9
 
 124.21
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Beschluss
+Beschluss
+13.03.1977
+05.04.1981
+27.09.1982
+01.12.1985
+16.02.1992
+16.02.1992
+27.09.1992
+27.09.1992
+08.11.2000
+12.05.2004
+24.06.2004
+24.06.2004
+24.06.2004
+29.10.2008
+10.03.2010
+10.03.2010
+10.03.2010
+29.08.2012
+29.08.2012
+29.08.2012
+29.08.2012
+29.08.2012
+
+Inkrafttreten
+01.05.1977
+01.01.1982
+01.08.1993
+01.01.1986
+01.07.1992
+01.07.1992
+01.08.1993
+01.08.1993
+01.08.2001
+01.01.2006
+01.08.2005
+01.08.2005
+01.08.2005
+01.01.2009
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
 Element
+§ 31 Abs. 2
+§ 24
+§ 24 Abs. 1, a)
+§ 18 Abs. 2
+§ 24 Abs. 1, c)
+§ 26 Abs. 2
+§ 25 Abs. 1, e)
+§ 25 Abs. 5
+§ 22 Abs. 1
 § 1 Abs. 3
+§ 24 Abs. 1, abis
+§ 24 Abs. 1, b)
+§ 24 Abs. 1, d)
+§ 24 Abs. 1, a)
 § 11 Abs. 4
 § 14 Abs. 2
+§ 28 Abs. 2
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 11 Abs. 3
+§ 11 Abs. 5
+§ 15
+
+29.08.2012
+29.08.2012
+29.08.2012
+
+01.01.2013
+01.01.2013
+01.01.2013
+
+§ 15 Abs. 3
+§ 17
+§ 32bis
+
+10
+
+Änderung
+aufgehoben
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Sachüberschrift
+geändert
+eingefügt
+aufgehoben
+eingefügt
+
+GS Fundstelle
+GS 2012, 52
+GS 2012, 52
+GS 2012, 52
+GS 2012, 52
+GS 2012, 52
+GS 2012, 52
+GS 2012, 52
+GS 2012, 52
+
+124.21
+* Änderungstabelle - Nach Artikel
+Element
+§ 1 Abs. 3
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 11 Abs. 3
+§ 11 Abs. 4
+§ 11 Abs. 5
+§ 14 Abs. 2
+§ 15
+
+Beschluss
+12.05.2004
+29.08.2012
+29.08.2012
+29.08.2012
+10.03.2010
+29.08.2012
+10.03.2010
+29.08.2012
+
+Inkrafttreten
+01.01.2006
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2011
+01.01.2013
+01.01.2011
+01.01.2013
+
+§ 15 Abs. 3
+§ 17
 § 18 Abs. 2
 § 22 Abs. 1
 § 24
@@ -542,13 +628,10 @@ Element
 § 26 Abs. 2
 § 28 Abs. 2
 § 31 Abs. 2
+§ 32bis
 
-10
-
-Beschluss
-12.05.2004
-10.03.2010
-10.03.2010
+29.08.2012
+29.08.2012
 01.12.1985
 08.11.2000
 05.04.1981
@@ -563,11 +646,10 @@ Beschluss
 16.02.1992
 10.03.2010
 13.03.1977
+29.08.2012
 
-Inkrafttreten
-01.01.2006
-01.01.2011
-01.01.2011
+01.01.2013
+01.01.2013
 01.01.1986
 01.08.2001
 01.01.1982
@@ -582,11 +664,20 @@ Inkrafttreten
 01.07.1992
 01.01.2011
 01.05.1977
+01.01.2013
 
 Änderung
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+Sachüberschrift
+geändert
+eingefügt
+aufgehoben
 geändert
 geändert
 totalrevidiert
@@ -601,6 +692,16 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
 
 GS Fundstelle
--
+GS 2012, 52
+GS 2012, 52
+GS 2012, 52
+GS 2012, 52
+GS 2012, 52
+GS 2012, 52
+GS 2012, 52
+GS 2012, 52
+
+11
