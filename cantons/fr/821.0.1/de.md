@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/21881/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/21886/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "pdf"
 ---
@@ -33,6 +33,7 @@ Personengruppen oder an der Bevölkerung, der die Förderung, die
 Verbesserung, den Schutz, die Beurteilung, die Überwachung, die
 Erhaltung oder Wiederherstellung der Gesundheit zum Ziel hat.
 3 Das Gesetz regelt namentlich:
+
 a) die zuständigen Behörden und die kantonale Gesundheitsplanung;
 b) die Massnahmen der Gesundheitsförderung und Prävention;
 c) die
@@ -59,12 +60,8 @@ Gesundheitsgesetz
 durch Katastrophen, Notlagen, Grossunfälle oder andere grössere
 Schadenfälle hervorgerufen werden.
 Art. 2
-
 Ziele
-
-1
-
-Die Gesundheit als Zustand physischen, psychischen und sozialen
+1 Die Gesundheit als Zustand physischen, psychischen und sozialen
 Wohlbefindens ist nicht nur im Zusammenhang mit Krankheit und
 Behinderung zu bewerten. Sie ist ein elementares Gut, das des Schutzes
 bedarf.
@@ -75,12 +72,8 @@ der Personen.
 3 Es fördert das Verantwortungsbewusstsein des Individuums, der Familie
 und der Allgemeinheit in gesundheitlichen Belangen.
 Art. 3
-
 Verpflichtung des Staates und der Gemeinden
-
-1
-
-Der Staat und die Gemeinden tragen in der Bestimmung und
+1 Der Staat und die Gemeinden tragen in der Bestimmung und
 Durchführung ihrer Aufgaben der Gesundheit Rechnung und unterstützen
 die Schaffung von Lebensbedingungen, die der Gesundheit zuträglich sind.
 2 Im Rahmen ihrer Zuständigkeiten sorgen der Staat und die Gemeinden für
@@ -98,9 +91,7 @@ Die Ziele dieses Gesetzes müssen mit geeigneten Mitteln erreicht werden,
 die sich durch ihre Qualität auszeichnen und sowohl für die Einzelpersonen
 als auch für die Allgemeinheit finanziell tragbar sind.
 Art. 5
-
 Vorbehalt
-
 Vorbehalten bleiben alle die Gesundheit betreffenden Bestimmungen der
 Spezialgesetzgebung.
 
@@ -115,10 +106,15 @@ Zuständige Behörden und Gesundheitsplanung
 1. ABSCHNITT
 Zuständige Behörden
 Art. 6
+
 Staatsrat
-1 Der Staatsrat bestimmt die kantonale Gesundheitspolitik; er hat die
+
+Der Staatsrat bestimmt die kantonale Gesundheitspolitik; er hat die
 Oberaufsicht über das Gesundheitswesen.
+1
+
 2 In dieser Funktion übt er die folgenden Befugnisse aus:
+
 a) Er beschliesst die kantonale Gesundheitsplanung.
 b) Er koordiniert die kantonale Gesundheitspolitik.
 c) Er ernennt die Mitglieder der Kommissionen nach diesem Gesetz.
@@ -134,7 +130,9 @@ Funktion sorgt sie für den Vollzug der internationalen Vereinbarungen, des
 Bundesrechts, der interkantonalen Vereinbarungen und der kantonalen
 Gesetzgebung auf dem Gebiet der Gesundheit.
 2 Sie übt die Aufsicht über das Gesundheitswesen aus.
-3 Sie übt zudem alle Aufgaben und Kompetenzen aus, die ihr aufgrund
+3 Sie übt zudem alle Aufgaben und Kompetenzen aus,
+
+die ihr aufgrund
 dieses Gesetzes zufallen, sowie all jene, für die kein anderes staatliches
 Organ nach der eidgenössischen und kantonalen Gesundheitsgesetzgebung
 zuständig ist.
@@ -172,6 +170,7 @@ insbesondere alle Planungs- und Verwaltungsaufgaben auf dem Gebiet der
 Gesundheit wahr, für die keine andere Dienststelle der Direktion zuständig
 ist.
 2 Es berät die Direktion innerhalb dieses Aufgabengebiets.
+
 Art. 10
 
 Kantonsärztin / Kantonsarzt
@@ -196,6 +195,7 @@ auch die Kontrolle der Betäubungsmittel aus und nimmt alle Aufgaben
 wahr, die ihr oder ihm aufgrund der eidgenössischen und kantonalen
 Gesetzgebung zufallen.
 2 Sie oder er berät die Direktion innerhalb dieses Aufgabengebiets.
+
 Art. 12
 
 Kantonschemikerin / Kantonschemiker
@@ -214,14 +214,11 @@ gesundheitspolizeilichen Massnahmen dienen.
 
 Gesundheitsgesetz
 
-Art. 13
-
 821.0.1
 
+Art. 13
 Kantonstierärztin / Kantonstierarzt
-
 1
-
 Die Kantonstierärztin oder der Kantonstierarzt trifft die
 gesundheitspolizeilichen Massnahmen nach der eidgenössischen und
 kantonalen Gesetzgebung auf dem Gebiet der Verhütung und Bekämpfung
@@ -229,11 +226,10 @@ von Tierseuchen und Krankheitserregern. Sie oder er kontrolliert die
 tiermedizinischen Heilmittel, soweit nicht die Kantonsapothekerin oder der
 Kantonsapotheker zuständig ist.
 2 Sie oder er berät die Direktion innerhalb dieses Aufgabengebiets.
+
 Art. 14
 
 Gesundheitsrat
-
-1
 
 Für die Beratung des Staatsrats und der Direktion in allgemeinen
 Gesundheitsfragen wird ein Gesundheitsrat eingesetzt. Dieser kann
@@ -241,12 +237,15 @@ namentlich zu Fragen der Gesundheitspolitik und der Ethik Stellung
 nehmen.
 2 Seine Kompetenzen, seine Zusammensetzung und Organisation werden
 im Einzelnen vom Staatsrat festgesetzt.
+1
+
 Art. 15
 
 Planungskommission
 
 1 Es wird eine Kommission für Gesundheitsplanung eingesetzt.
-2 Ihre Aufgabe besteht darin, bei der Ausarbeitung der kantonalen
+
+Ihre Aufgabe besteht darin, bei der Ausarbeitung der kantonalen
 Gesundheitsplanung mitzuwirken, nämlich bei der Planung des Spital- und
 präklinischen Bereichs, der Pflege im Bereich der psychischen Gesundheit,
 der Hilfe und Pflege zu Hause sowie der Pflegeheime. Sie sorgt dafür, dass
@@ -265,6 +264,7 @@ subventionierten Institutionen betreffen.
 3 Sie berät den Staatsrat und die Direktion in allen mit der
 Gesundheitsplanung verbundenen Fragen. Sie evaluiert in der Regel alle 4
 Jahre die Gesundheitsplanung und unterbreitet dem Staatsrat über die
+2
 
 5
 
@@ -283,6 +283,7 @@ der Vorsteher des Amtes für Gesundheit und die Kantonsärztin oder der
 Kantonsarzt nehmen mit beratender Stimme an den Sitzungen der
 Kommission teil.
 5 Der Staatsrat regelt die Organisation der Kommission im Einzelnen.
+
 Art. 16
 
 Kommission für Gesundheitsförderung und Prävention
@@ -290,19 +291,17 @@ Kommission für Gesundheitsförderung und Prävention
 1 Als beratendes Organ des Staatsrates wird ferner eine Kommission für
 
 Gesundheitsförderung und Prävention eingesetzt.
-2 Ihre Aufgabe besteht darin, die Erarbeitung des kantonalen Plans für
+Ihre Aufgabe besteht darin, die Erarbeitung des kantonalen Plans für
 Gesundheitsförderung und Prävention und des daraus abgeleiteten
 Aktionsplans zu steuern. Sie äussert sich zudem zu den Projekten für
 Gesundheitsförderung und Prävention und zur Umsetzung des kantonalen
 Plans für Gesundheitsförderung und Prävention.
 3 Ihre Kompetenzen, ihre Zusammensetzung und Organisation werden im
 Einzelnen vom Staatsrat festgesetzt.
+2
+
 Art. 17
-
 Aufsichtskommission
-
-1
-
 Es wird eine Kommission für die Aufsicht über die Berufe des
 Gesundheitswesens und die Wahrung der Patientenrechte eingesetzt (die
 Aufsichtskommission).
@@ -313,6 +312,8 @@ Ausführungsbestimmungen über die Pflichten der Personen und
 Institutionen, die der Aufsicht unterstellt sind;
 b) sorgt sie für die Einhaltung der Bestimmungen des Gesetzes und seiner
 Ausführungsbestimmungen über die Patientenrechte;
+1
+
 c) kontrolliert sie die Anwendung von Zwangsmassnahmen;
 d) berät sie die Direktion und ihre Dienststellen innerhalb ihres
 Zuständigkeitsbereichs.
@@ -324,15 +325,19 @@ Gesundheitsgesetz
 
 821.0.1
 
-4
-
 Sie besteht aus ständigen und nichtständigen Mitgliedern, die die
 betroffenen Kreise vertreten. Ihr Sekretariat wird von einer Juristin oder
 einem Juristen geführt. Ihre Zusammensetzung und ihre Organisation
 werden vom Staatsrat festgesetzt.
-Art. 17a Sanitätsdienstliches Führungsorgan
+
+4
+
+Art. 17a
+
+Sanitätsdienstliches Führungsorgan
+
 1 Es wird ein Sanitätsdienstliches Führungsorgan (SFO) eingesetzt.
-2
+
 Seine Aufgabe besteht darin, Massnahmen zur Prävention
 ausserordentlicher Lagen im Gesundheitsbereich zu ergreifen sowie die
 Vorbereitung auf solche Lagen und bei einem Ereignis den Einsatz zu
@@ -350,9 +355,14 @@ sanitätsdienstlichen Führungsorganen anderer Kantone und des Bundes
 zusammen.
 5 Seine Zuständigkeiten, seine Zusammensetzung und seine Organisation
 werden vom Staatsrat im Einzelnen festgesetzt.
+2
+
 Art. 18
+
 Oberamtmann oder Oberamtfrau
+
 1 Die Oberamtfrau oder der Oberamtmann koordiniert die Aufgaben, die
+
 den Gemeinden aufgrund dieses Gesetzes zufallen, soweit mehrere
 Gemeinden des Bezirks betroffen sind.
 2 Teilen sich Gemeinden mehrerer Bezirke in eine Aufgabe, so beraten die
@@ -360,9 +370,7 @@ betroffenen Oberamtfrauen und Oberamtmänner miteinander und
 beauftragen jemanden unter ihnen, die Aufgaben der Gemeinden zu
 koordinieren.
 Art. 19
-
 Gemeinde
-
 Die Gemeinde bildet die örtliche Gesundheitsbehörde. Ihr obliegt die
 Anordnung und Ausführung der Massnahmen im Zusammenhang mit der
 allgemeinen Hygiene und der Friedhofsordnung. Sie nimmt zudem alle
@@ -378,10 +386,13 @@ Gesundheitsgesetz
 2. ABSCHNITT
 Kantonale Gesundheitsplanung
 Art. 20
+
 Grundsatz
+
 1 Auf Antrag des Staatsrats setzt der Grosse Rat die vorrangigen Ziele der
+
 kantonalen Gesundheitsplanung fest.
-2 Die kantonale Gesundheitsplanung geht von einer Beurteilung des
+Die kantonale Gesundheitsplanung geht von einer Beurteilung des
 Gesundheitszustandes der Bevölkerung aus. Sie bezweckt die Ermittlung
 des Pflegebedarfs in Berücksichtigung der demographischen Entwicklung
 und die Bestimmung der Mittel, mit denen dieser Bedarf am rationellsten
@@ -393,6 +404,8 @@ Pflegeheime. In diese verschiedenen Bereiche bezieht sie ausserdem die
 Planung der Gesundheitsförderung und Prävention ein.
 3 Die Erstellung und Ausführung der kantonalen Gesundheitsplanung
 werden in besonderen Bestimmungen geregelt.
+2
+
 Art. 20a Einschränkungen bei Ausrüstungen
 1 Auf Antrag der Kommission für Gesundheitsplanung kann der Staatsrat
 im stationären und ambulanten öffentlichen oder privaten Sektor die
@@ -403,8 +416,8 @@ technischen
 oder
 anderen
 spitzenmedizinischen Ausrüstungen der Bewilligungspflicht unterstellen.
-2 Die Kriterien
-und das Verzeichnis der Ausrüstungen, deren
+2
+Die Kriterien und das Verzeichnis der Ausrüstungen, deren
 Inbetriebnahme bewilligungspflichtig ist, werden vom Staatsrat festgesetzt.
 Art. 21
 Statistik und andere Indikatoren
@@ -435,8 +448,6 @@ Art. 23
 
 Finanzierung
 
-1
-
 Der Staat kann grundsätzlich nur Tätigkeiten finanzieren, die den
 vorrangigen Zielen der kantonalen Gesundheitsplanung entsprechen. Dabei
 berücksichtigt er die besonderen Bestimmungen über die Finanzierung der
@@ -445,6 +456,8 @@ Gemeinden.
 2 Die Voraussetzungen für die Finanzierung der Tätigkeiten auf dem Gebiet
 der Gesundheit werden in besonderen Bestimmungen geregelt; die Artikel
 28 und 98 bleiben vorbehalten.
+1
+
 3. KAPITEL
 Gesundheitsförderung und Prävention
 1. ABSCHNITT
@@ -504,8 +517,11 @@ sind.
 spezifischen Projekten. Diese können von öffentlichen oder privaten
 Organen ausgeführt werden.
 Art. 27
+
 Kantonaler Plan für Gesundheitsförderung und Prävention
+
 1 Der kantonale Plan für Gesundheitsförderung und Prävention bestimmt
+
 die Bedürfnisse je nach betroffenem Gebiet und die geeigneten
 Massnahmen zu ihrer Befriedigung.
 2 Die Direktion sorgt für die Umsetzung des kantonalen Plans für
@@ -517,8 +533,6 @@ Art. 28
 
 Finanzierung
 
-1
-
 Der Staatsrat sieht im Jahresvoranschlag die nötigen Mittel für die
 Ausarbeitung, Subventionierung, Evaluation und Kontrolle des kantonalen
 Plans und der Projekte für Gesundheitsförderung und Prävention vor.
@@ -528,6 +542,7 @@ entsprechen. Auch kann er Institutionen des Gesundheitswesens auf diesem
 Gebiet subventionieren.
 3 Der Staatsrat setzt die Kriterien und Modalitäten der Subventionierung
 dieser Projekte und Institutionen fest.
+1
 
 10
 
@@ -538,19 +553,18 @@ Gesundheitsgesetz
 2. ABSCHNITT
 Hauptgebiete und Aufgaben des Staates
 Art. 29
+
 Begleitung von Eltern und Kind
+
 1 Der Staat fördert die Massnahmen zur Begleitung von Eltern und Kind,
+
 damit jedes Kind unter den bestmöglichen gesundheitlichen
 Voraussetzungen geboren wird und sich entwickeln kann.
 2 Er unterstützt insbesondere die an werdende Eltern und an Familien
 gerichtete Hilfe und Beratung.
 Art. 30
-
 Gesundheitsförderung bei Kindern und Jugendlichen
-
-1
-
-Der Staat bestimmt die Organisation der Gesundheitsförderung und
+1 Der Staat bestimmt die Organisation der Gesundheitsförderung und
 Prävention in den familienergänzenden Betreuungseinrichtungen, in den
 Kindergärten, den Primarschulen, den Schulen der Orientierungsstufe und
 der Sekundarstufe II sowie in den Berufsschulen. Dabei arbeitet er mit den
@@ -569,8 +583,11 @@ Schulgesundheitspflege verantwortlichen Gesundheitsfachpersonen und
 Institutionen des Gesundheitswesens fest sowie die Aufgaben und
 Kompetenzen der Gemeinden auf diesem Gebiet.
 Art. 31
+
 Übertragbare Krankheiten
+
 1 Der Staat trifft die nötigen Massnahmen, um übertragbaren Krankheiten,
+
 einschliesslich Tierseuchen, vorzubeugen und ihre Ausbreitung zu
 verhindern. Er vollzieht die entsprechenden bundesrechtlichen
 Bestimmungen.
@@ -578,12 +595,8 @@ Bestimmungen.
 fördert ihre Verhütung unter anderem durch Impfkampagnen. Er kann
 solche Impfungen für obligatorisch erklären.
 Art. 32
-
 Weit verbreitete schwere Krankheiten
-
-1
-
-Der Staat fördert die nötigen Vorbeugungsmassnahmen gegen die
+1 Der Staat fördert die nötigen Vorbeugungsmassnahmen gegen die
 Ausbreitung von Krankheiten, die unter dem Aspekt der Erkrankungs- und
 Sterberate erhebliche soziale und wirtschaftliche Folgen haben, sowie die
 11
@@ -597,6 +610,7 @@ auf die Gesundheit und Selbständigkeit der betroffenen Personen. Er
 fördert namentlich die Lebensgewohnheiten und Lebensbedingungen, mit
 denen solche Krankheiten verhütet oder begrenzt werden können.
 2 Er unterstützt insbesondere die Information über solche Krankheiten.
+
 Art. 33
 Psychische Gesundheit
 Der Staat unterstützt die Projekte zur Förderung der psychischen
@@ -618,22 +632,21 @@ Betreuung abhängiger Personen.
 des Gesundheitswesens, die diese Projekte im Rahmen der kantonalen
 Gesundheitsförderungs- und Präventionspolitik durchführen.
 Art. 35
-
 b) Werbung
-
 1 Die Werbung für alkoholische Getränke, Tabakerzeugnisse, Medikamente
-
 und andere gesundheitsschädliche Substanzen ist in Bildungs- und
 Gesundheitseinrichtungen und in deren unmittelbarer Umgebung untersagt.
 2 Die Gemeindereglemente können die gleiche Massnahme vorsehen.
+
 Art. 35a
 
 Schutz vor dem Passivrauchen
 
-1
-
 Das Rauchen ist verboten in geschlossenen Räumen, die öffentlich
 zugänglich sind, insbesondere in:
+
+1
+
 a) Gebäuden der öffentlichen Verwaltung;
 b) Spitälern und anderen Pflegeeinrichtungen;
 c) Kinderhorten, Altersheimen und vergleichbaren Einrichtungen;
@@ -647,8 +660,8 @@ Gesundheitsgesetz
 
 821.0.1
 
-h) Gaststätten im Sinne des Gesetzes über die öffentlichen Gaststätten und
-den Tanz, unabhängig von der Patentkategorie;
+h) Gaststätten im Sinne des Gesetzes über die öffentlichen Gaststätten,
+unabhängig von der Patentkategorie;
 i) Gebäuden und Fahrzeugen des öffentlichen Verkehrs;
 j) Verkaufsgeschäften und Einkaufszentren.
 2 Die Direktion des Betriebes kann in besonderen Räumen, in denen keine
@@ -673,9 +686,7 @@ Der Staat umschreibt und unterstützt die Massnahmen der
 Sexualinformation und Familienplanung. Er vollzieht die entsprechenden
 bundesrechtlichen Bestimmungen.
 Art. 38
-
 Gesundheitsförderung bei Betagten
-
 Der
 Staat
 unterstützt
@@ -699,7 +710,9 @@ Rechte und Pflichten der Patientinnen und Patienten
 1. ABSCHNITT
 Allgemeine Bestimmungen
 Art. 39
+
 Geltungsbereich
+
 Dieses Kapitel bestimmt die Rechte und Pflichten der Personen, denen
 durch
 Gesundheitsfachpersonen
@@ -767,6 +780,7 @@ und die Nähe ihrer Angehörigen zuteil werden.
 2 Den Angehörigen und betroffenen Gesundheitsfachpersonen soll die
 notwendige Hilfe und Beratung zukommen.
 3 Der Staat sorgt für die Förderung der Palliativpflege im Kanton.
+
 Art. 43
 
 Rechtsschutz
@@ -774,6 +788,7 @@ a) Allgemeines
 Jede Person, die einen Verstoss gegen die in diesem Gesetz anerkannten
 Patientenrechte geltend machen kann, hat die Möglichkeit, sich nach den
 Artikeln 127a ff. an die Aufsichtskommission zu wenden.
+
 Art. 43a
 
 b) Interne Beschwerden im FPN
@@ -781,9 +796,9 @@ b) Interne Beschwerden im FPN
 1 Ausser den schriftlichen Informationen über ihre Rechte und Pflichten
 
 sowie über die Bedingungen ihrer Betreuung müssen alle Patientinnen und
-Patienten des FPN oder gegebenenfalls ihre therapeutische oder gesetzliche
-Vertretung Informationen über das Verfahren erhalten, nach welchem das
-FPN Beschwerden behandelt.
+Patienten des FPN oder gegebenenfalls ihre therapeutische Vertretung oder
+ihr gesetzlicher Vertreter Informationen über das Verfahren erhalten, nach
+welchem das FPN Beschwerden behandelt.
 2 Das FPN muss ein internes Reglement für die Festsetzung dieses
 Verfahrens und die Bezeichnung der verantwortlichen Personen erlassen.
 3 Das interne Beschwerdeverfahren muss den Patientinnen und Patienten
@@ -819,6 +834,7 @@ einschränken.
 3 Die freie Wahl der Gesundheitsfachperson kann in öffentlichen oder
 subventionierten Institutionen sowie in Notfällen oder aus anderen
 zwingenden Gründen eingeschränkt werden.
+
 Art. 46
 b) der Institution des Gesundheitswesens
 Soweit ihr Gesundheitszustand es rechtfertigt, kann jede Person
@@ -827,11 +843,8 @@ Wahl aufgenommen zu werden, sofern die erforderliche Pflege in den
 Aufgabenbereich dieser Institution fällt und letztere über das entsprechende
 Personal und die geeigneten Mittel verfügt.
 Art. 47
-
 Recht auf Information
-
 1 Alle Patientinnen und Patienten haben Anspruch darauf, in klarer und
-
 geeigneter Weise über ihren Gesundheitszustand, die Art, den Zweck, die
 Modalitäten, die Risiken und die voraussichtlichen Kosten der in Frage
 kommenden diagnostischen, prophylaktischen oder therapeutischen
@@ -842,7 +855,6 @@ machen können. Sie können eine schriftliche Zusammenfassung dieser
 Information verlangen.
 2 Auch müssen alle Patientinnen und Patienten bei ihrem Eintritt in eine
 Institution des Gesundheitswesens eine schriftliche Information über ihre
-
 16
 
 Gesundheitsgesetz
@@ -861,7 +873,7 @@ Freie und aufgeklärte Einwilligung
 a) Urteilsfähige Personen
 1 Keine Pflege kann ohne die freie und aufgeklärte Einwilligung der
 urteilsfähigen Patientin oder des urteilsfähigen Patienten erteilt werden, ob
-sie oder er mündig ist oder nicht.
+sie oder er volljährig ist oder nicht.
 2 Ist mit der Pflege kein Eingriff in den Körper der Person verbunden, so
 kann die Einwilligung stillschweigend erfolgen.
 3 Eine urteilsfähige Person kann jederzeit ihre Pflege ablehnen oder auf
@@ -879,70 +891,25 @@ Gebiet bleiben vorbehalten.
 Art. 49
 
 b) Patientenverfügungen
-aa) Grundsätze
-1 Jede Person kann im Voraus Bestimmungen verfassen im Hinblick auf die
-Pflege, die sie zu erhalten wünscht oder ablehnt, falls sie nicht mehr in der
-Lage wäre, ihren Willen auszudrücken.
-2 Auch kann jede Person im Voraus bestimmen, wer unter diesen
-Umständen an ihrer Stelle über die zu erteilende Pflege zu entscheiden hat.
-Die zu diesem Zweck bezeichnete Person muss die Informationen nach
-Artikel 47 erhalten.
-3 Solche Patientenverfügungen können von ihrer Verfasserin oder ihrem
-Verfasser jederzeit ohne besondere Formvoraussetzung geändert oder
-aufgehoben werden.
+
+Die Bestimmungen des Bundesrechts zu den Patientenverfügungen gelten
+für alle Gesundheitsfachpersonen im Sinne dieses Gesetzes.
+Art. 50–51
+…
+Art. 52
+Pflege bei fürsorgerischer Unterbringung
+1 Die Pflege bei fürsorgerischer Unterbringung richtet sich nach dem
+Bundesrecht.
+2 Die Gesundheitsfachpersonen respektieren den Willen der urteilsfähigen
+Patientin oder des urteilsfähigen Patienten, für die oder den eine
+fürsorgerische Unterbringung angeordnet wurde.
 
 17
 
 Gesundheitsgesetz
 
-Art. 50
-
 821.0.1
 
-bb) Wirkungen
-
-1 Die Gesundheitsfachperson muss sich an die Patientenverfügungen halten,
-
-wenn sich die Patientin oder der Patient in einer darin vorgesehenen
-Situation befindet.
-2 Ist die Gesundheitsfachperson zur Annahme berechtigt, dass die
-Patientenverfügungen dem jetzigen Willen der Patientin oder des Patienten
-nicht mehr entsprechen oder dass ein Interessenkonflikt zwischen der
-Patientin bzw. dem Patienten und der als Stellvertreterin bezeichneten
-Person besteht, so muss sie sich an die Vormundschaftsbehörde wenden.
-Art. 51
-c) Urteilsunfähige Personen
-die Patientin oder der Patient nicht urteilsfähig, so muss sich die
-Gesundheitsfachperson erkundigen, ob die betreffende Person im Voraus
-Bestimmungen verfasst hat. Liegen keine vor, muss die
-Gesundheitsfachperson die Einwilligung der gesetzlichen Vertreterin oder
-des gesetzlichen Vertreters oder notfalls die Meinung der Angehörigen
-einholen, nachdem sie die Informationen nach Artikel 47 erhalten haben.
-2 Gefährdet der Entscheid der gesetzlichen Vertreterin oder des gesetzlichen
-Vertreters die Gesundheit der Patientin bzw. des Patienten, so kann die
-Gesundheitsfachperson nach dem Gesetz über die Organisation des
-Vormundschaftswesens an die Vormundschaftsbehörde gelangen.
-3 Im Notfall oder bis zur Bezeichnung einer gesetzlichen Vertreterin oder
-eines gesetzlichen Vertreters muss die Gesundheitsfachperson nach den
-objektiven Interessen der Patientin oder des Patienten handeln und dabei
-ihren oder seinen mutmasslichen Willen berücksichtigen.
-1 Ist
-
-Art. 52
-
-Pflege bei fürsorgerischer Freiheitsentziehung
-
-1
-
-Im
-Fall
-fürsorgerischer
-Freiheitsentziehung
-achten
-die
-Gesundheitsfachpersonen den Willen der urteilsfähigen Patientinnen und
-Patienten.
-2 Für urteilsunfähige Personen gelten die Bestimmungen nach Artikel 51.
 Art. 53
 
 Zwangsmassnahmen
@@ -952,13 +919,6 @@ Patienten untersagt.
 2 Ausnahmsweise kann die Leitung einer Institution des Gesundheitswesens
 auf Vorschlag der in der Institution tätigen Gesundheitsfachpersonen
 befristete Zwangsmassnahmen anordnen, die für die Betreuung einer
-
-18
-
-Gesundheitsgesetz
-
-821.0.1
-
 Person unumgänglich sind, jedoch erst, nachdem die Massnahmen mit
 dieser Person und ihren Angehörigen besprochen wurden und sofern:
 a) andere, die persönliche Freiheit weniger beeinträchtigende
@@ -967,7 +927,10 @@ b) das Verhalten der Person:
 1. ihre eigene Sicherheit oder Gesundheit oder diejenige anderer
 Personen in der Institution erheblich gefährdet oder
 2. die Organisation und Erteilung der Pflege erheblich stört.
-3…
+3 Die Bestimmungen des Schweizerischen Zivilgesetzbuches zum Kindes-
+
+und Erwachsenenschutz sind vorbehalten.
+
 Art. 54
 b) Modalitäten und Patientenschutz
 1 Die Patientin oder der Patient wird für die ganze Dauer der
@@ -976,18 +939,31 @@ täglich neu beurteilt. Ein Protokoll, das zumindest den Zweck, die Dauer
 und die Art jeder angewendeten Massnahme sowie den Namen der
 verantwortlichen Person und das Ergebnis jeder Neubeurteilung enthält,
 wird in das Patientendossier aufgenommen.
-2…
-3…
+2 Die Direktion ist verpflichtet, ein Register zu führen, in dem
+chronologisch alle durchgesetzten Zwangsmassnahmen aufgeführt werden.
+3 Die Personen oder Behörden, die die Aufsicht über die Einrichtung
+ausüben, sind ebenfalls befugt, von den Protokollen Kenntnis zu erhalten
+und in das Register Einblick zu nehmen.
+Art. 54a c) Intervention der Erwachsenenschutzbehörde
+1 Artikel 385 ZGB gilt sinngemäss für Begehren auf Beurteilung von
+Zwangsmassnahmen im Sinne von Artikel 53.
+2 Die Erwachsenenschutzbehörde informiert die Aufsichtskommission über
+den Ausgang des Begehrens und die gemachten Feststellungen.
+
+18
+
+Gesundheitsgesetz
+
+821.0.1
+
 Art. 55
-
 Verbindung mit der Aussenwelt
-
 1 Die Patientinnen und Patienten müssen in Kontakt mit ihrer gewohnten
-
 Umgebung bleiben können. Einschränkungen sind nur im Interesse der
 Mitpatientinnen und -patienten zulässig und wenn es im Hinblick auf die
 Pflege und den geordneten Institutionsbetrieb erforderlich ist.
 2 Den Eltern stationär betreuter Kinder ist besonders entgegenzukommen.
+
 3. ABSCHNITT
 Behandlung der Gesundheitsdaten und Patientendossier
 Art. 56
@@ -995,21 +971,11 @@ Grundsatz
 Die Behandlung der Gesundheitsdaten wird von der Gesetzgebung über den
 Datenschutz sowie durch die Bestimmungen dieses Gesetzes geregelt.
 Art. 57
-
 Patientendossier
-Gesundheitsfachperson muss über jede Person, deren Pflege sie
+1 Jede Gesundheitsfachperson muss über jede Person, deren Pflege sie
 selbständig übernimmt, ein eigenes Dossier führen. In dem
 ordnungsgemäss datierten Dossier sind die Anamnese der Patientin oder
 des Patienten, das Ergebnis der Untersuchung und der Analysen, die
-
-1 Jede
-
-19
-
-Gesundheitsgesetz
-
-821.0.1
-
 Beurteilung der Situation der Patientin oder des Patienten, die
 vorgeschlagenen und die effektiv erteilten Pflegemassnahmen zu
 vermerken.
@@ -1036,6 +1002,13 @@ die Gesundheit der betreffenden Person oder ihrer Familie von Interesse
 sind, mindestens jedoch 10 Jahre. Sofern kein überwiegendes
 gesundheitliches Interesse der Person oder ihrer Familie dagegen spricht,
 wird das Dossier nach spätestens 20 Jahren vernichtet. Die Person kann
+
+19
+
+Gesundheitsgesetz
+
+821.0.1
+
 jedoch einer längeren Aufbewahrung ihres Dossiers zu Forschungszwecken
 zustimmen.
 2 Gesundheitsfachpersonen, die ihre Tätigkeit vorübergehend oder
@@ -1046,11 +1019,7 @@ weitergeleitet.
 3 Stirbt die Gesundheitsfachperson, so gelangen die von ihr geführten
 Dossiers unter die Verantwortung der Aufsichtskommission.
 Art. 60
-
 Einsichtnahme in das Dossier
-
-1 Die
-
 Patientinnen und Patienten haben das Recht, das sie betreffende
 Dossier einzusehen und Erklärungen dazu zu verlangen. Sie können sich
 die Unterlagen im Original oder in Kopie unentgeltlich aushändigen oder
@@ -1059,20 +1028,13 @@ sie an eine Gesundheitsfachperson ihrer Wahl weiterleiten lassen.
 Dieser Anspruch erstreckt sich weder auf die von der
 Gesundheitsfachperson zum persönlichen Gebrauch verfassten Notizen
 noch auf Daten, die Dritte betreffen und dem Berufsgeheimnis unterstehen.
-
-20
-
-Gesundheitsgesetz
-
-821.0.1
-
-3
-
-Muss die Gesundheitsfachperson befürchten, dass die Einsichtnahme
+3 Muss die Gesundheitsfachperson befürchten, dass die Einsichtnahme
 schwerwiegende Folgen für die Patientin oder den Patienten haben könnte,
 so kann sie verlangen, dass die Einsichtnahme nur in ihrer Gegenwart oder
 in Gegenwart einer anderen, von der Patientin oder dem Patienten
 bezeichneten Gesundheitsfachperson erfolgt.
+1 Die
+
 4. ABSCHNITT
 Besondere medizinische Massnahmen
 Art. 61
@@ -1091,7 +1053,13 @@ a) Grundsätze
 gesamtschweizerisch anerkannten Regeln der Guten Praxis der klinischen
 Versuche durchgeführt werden, die den Schutz der Versuchspersonen
 gewährleisten und die Qualität der Ergebnisse sichern sollen.
-2 Biomedizinische Forschung am Menschen muss insbesondere die
+20
+
+Gesundheitsgesetz
+
+821.0.1
+
+Biomedizinische Forschung am Menschen muss insbesondere die
 folgenden Voraussetzungen erfüllen:
 a) Die verantwortliche Prüferin oder der verantwortliche Prüfer hat ein
 eidgenössisches Arzt- oder Zahnarztdiplom oder ein gleichwertiges
@@ -1099,6 +1067,8 @@ Diplom und ist zur Ausübung der Medizin oder Zahnmedizin
 berechtigt.
 b) Die voraussehbaren Risiken für die Versuchspersonen stehen nicht im
 Missverhältnis zum möglichen Nutzen der Forschung.
+2
+
 c) Der Datenschutz für die Versuchspersonen ist gewährleistet.
 d) Das Forschungsvorhaben wurde von der zuständigen Ethikkommission
 oder den zuständigen Ethikkommissionen gebilligt.
@@ -1109,47 +1079,49 @@ Forschung, alle damit verbundenen Belastungen, Massnahmen und
 Analysen, das allfällige Vorhandensein anderer als der im
 Forschungsprojekt vorgesehenen Behandlungen, die voraussehbaren
 Risiken und Unannehmlichkeiten und den möglichen Nutzen. Die
+Information erstreckt sich auch auf den Anspruch der Versuchspersonen
+auf Entschädigung, sollten sie in Folge der Versuche einen Schaden
+erleiden, und auf das Recht, ihre Einwilligung jederzeit widerrufen zu
+können, ohne dass sich dies nachteilig auf ihre weitere Pflege auswirkt.
+3 Jedes
+
+biomedizinische Forschungsvorhaben, das nicht zwingend einer
+gesamtschweizerischen Behörde gemeldet werden muss, muss der
+zuständigen kantonalen Behörde nach einem vom Staatsrat festgesetzten
+Verfahren gemeldet werden.
+Art. 67
+
+b) Minderjährige, unter umfassender Beistandschaft stehende
+oder urteilsunfähige Personen
+1 Biomedizinische Forschung an minderjährigen, unter umfassender
+Beistandschaft stehenden oder urteilsunfähigen Personen ist nur zulässig,
+wenn die folgenden Voraussetzungen erfüllt sind:
+a) Die erwarteten Forschungsergebnisse sind für die Gesundheit der
+betroffenen Personen von unmittelbarem Nutzen.
+b) An volljährigen, nicht unter umfassender Beistandschaft stehenden und
+urteilsfähigen Versuchspersonen kann die Forschung nicht mit
+vergleichbarer Wirksamkeit durchgeführt werden.
+c) Die Voraussetzungen nach Artikel 66 Abs. 2 Bst. a–d sind erfüllt.
+
 21
 
 Gesundheitsgesetz
 
 821.0.1
 
-Information erstreckt sich auch auf den Anspruch der Versuchspersonen
-auf Entschädigung, sollten sie in Folge der Versuche einen Schaden
-erleiden, und auf das Recht, ihre Einwilligung jederzeit widerrufen zu
-können, ohne dass sich dies nachteilig auf ihre weitere Pflege auswirkt.
-3 Jedes biomedizinische Forschungsvorhaben, das nicht zwingend einer
-gesamtschweizerischen Behörde gemeldet werden muss, muss der
-zuständigen kantonalen Behörde nach einem vom Staatsrat festgesetzten
-Verfahren gemeldet werden.
-Art. 67
-b) Minderjährige, entmündigte oder urteilsunfähige Personen
-Biomedizinische Forschung an minderjährigen, entmündigten oder
-urteilsunfähigen Personen ist nur zulässig, wenn die folgenden
-Voraussetzungen erfüllt sind:
-a) Die erwarteten Forschungsergebnisse sind für die Gesundheit der
-betroffenen Personen von unmittelbarem Nutzen.
-b) An mündigen und urteilsfähigen Versuchspersonen kann die Forschung
-nicht mit vergleichbarer Wirksamkeit durchgeführt werden.
-c) Die Voraussetzungen nach Artikel 66 Abs. 2 Bst. a–d sind erfüllt.
 d) Die gesetzlichen Vertreter der Versuchspersonen haben ihre freie und
 aufgeklärte Einwilligung nach Artikel 66 Abs. 2 Bst. e erteilt.
-e) Unmündige oder entmündigte, jedoch urteilsfähige Versuchspersonen
-haben ihre freie und aufgeklärte Einwilligung nach Artikel 66 Abs. 2
-Bst. e erteilt. Bei urteilsunfähigen Personen gilt die Voraussetzung, dass
-sie keine Ablehnung ihrer Beteiligung am Versuch geäussert haben.
+e) Minderjährige oder unter umfassender Beistandschaft stehende, jedoch
+urteilsfähige Versuchspersonen haben ihre freie und aufgeklärte
+Einwilligung nach Artikel 66 Abs. 2 Bst. e erteilt. Bei urteilsunfähigen
+Personen gilt die Voraussetzung, dass sie keine Ablehnung ihrer
+Beteiligung am Versuch geäussert haben.
 2 In Ausnahmefällen darf biomedizinische Forschung, deren erwartete
 Ergebnisse nicht von unmittelbarem Nutzen für die Gesundheit der
-Versuchspersonen
-sind,
-an
-unmündigen,
-entmündigten
-oder
-urteilsunfähigen Personen durchgeführt werden, wenn ausser den
-Voraussetzungen nach Abs. 1 Bst. b–e die folgenden Voraussetzungen
-erfüllt sind:
+Versuchspersonen sind, an minderjährigen, unter umfassender
+Beistandschaft stehenden oder urteilsunfähigen Personen durchgeführt
+werden, wenn ausser den Voraussetzungen nach Abs. 1 Bst. b–e die
+folgenden Voraussetzungen erfüllt sind:
 a) Das Forschungsvorhaben lässt wichtige Erkenntnisse über den Zustand,
 die Krankheit oder das Leiden der Versuchspersonen erwarten, um
 längerfristig einen unmittelbaren Nutzen für sie oder für andere
@@ -1157,45 +1129,37 @@ Personen derselben Altersklasse oder für Personen, die an der gleichen
 Krankheit leiden oder dieselben Merkmale aufweisen, zu erlangen.
 b) Das Forschungsvorhaben birgt für die Versuchspersonen ein nur
 geringfügiges Risiko und belastet sie kaum.
-1
-
-22
-
-Gesundheitsgesetz
-
 Art. 68
-
-821.0.1
-
 c) Forschung in medizinischen Notsituationen
-
 Forschung in medizinischen Notsituationen ist ausnahmsweise zulässig,
 wenn die folgenden Voraussetzungen erfüllt sind:
 a) Die verantwortliche Prüferin oder der verantwortliche Prüfer hat ein
 von der Ethikkommission für Forschung gebilligtes Verfahren
 vorgesehen, um wenn immer möglich die Zustimmung der gesetzlichen
-Vertreterin oder des gesetzlichen Vertreters von unmündigen oder
-entmündigten Versuchspersonen einzuholen oder um den Willen der
-Versuchspersonen,
-namentlich
-unter
-Einbezug
-allfälliger
-Patientenverfügungen und der Ansicht der Angehörigen, abzuklären.
+Vertreterin oder des gesetzlichen Vertreters von minderjährigen oder
+unter umfassender Beistandschaft stehenden Versuchspersonen
+einzuholen oder um den Willen der Versuchspersonen, namentlich
+unter Einbezug allfälliger Patientenverfügungen und der Ansicht der
+Angehörigen, abzuklären.
 b) Es sind keine Anzeichen vorhanden, die erkennen lassen, dass sich die
 Versuchsperson der Beteiligung an der Forschung widersetzen würde.
 c) Das Forschungsvorhaben lässt wichtige Erkenntnisse über den Zustand,
 die Krankheit oder das Leiden der Versuchspersonen erwarten, um
 inskünftig für sie oder für andere Personen in vergleichbaren
 Notsituationen einen unmittelbaren Nutzen zu erlangen.
+
+22
+
+Gesundheitsgesetz
+
+821.0.1
+
 d) Eine Ärztin oder ein Arzt, die oder der nicht an der Forschung beteiligt
 ist, wahrt die Interessen jeder Versuchsperson, indem sie oder er die
 ärztliche Begleitung sicherstellt.
 Art. 69
 
 d) Ethikkommission für die Forschung
-
-1
 
 Die Ethikkommission für die Forschung unterzieht die
 Forschungsvorhaben der ethischen Beurteilung und überprüft ihre
@@ -1209,36 +1173,27 @@ Forschung. Er setzt die Anforderungen fest, die sie erfüllen müssen, und
 bestimmt insbesondere ihre Zuständigkeit, ihre Zusammensetzung, das
 Verfahren für die Bezeichnung ihrer Mitglieder, ihre Arbeitsweise, ihre
 Finanzierung und das Aufsichtsverfahren, dem sie unterworfen sind.
+1
+
 Art. 70
 
 e) Ausbildung der Gesundheitsfachpersonen
-
-1
 
 Der Beizug von Patientinnen und Patienten in der Ausbildung von
 Gesundheitsfachpersonen bedarf der Einwilligung der betroffenen
 Patientinnen und Patienten oder der Person, die sie gesetzlich vertritt. Der
 Wille der betroffenen Patientinnen oder Patienten ist stets zu befolgen.
-
-23
-
-Gesundheitsgesetz
-
-821.0.1
-
-2
-
-Die Patientinnen und Patienten haben das Recht, ihre Teilnahme an
+2 Die Patientinnen und Patienten haben das Recht, ihre Teilnahme an
 Tätigkeiten in der Ausbildung von Gesundheitsfachpersonen abzulehnen.
 Sie können auch jederzeit ihre Einwilligung zur Teilnahme widerrufen,
 ohne nachteilige Folgen für die von ihnen benötigte Pflege befürchten zu
 müssen.
 3 Die Ausbildung der Gesundheitsfachpersonen muss in Wahrung der
 Würde und Intimsphäre der Patientinnen und Patienten erfolgen.
+1
+
 Art. 71
-
 Straffreier Schwangerschaftsabbruch
-
 Der Staatsrat bestimmt die Modalitäten für die Anwendung der
 Bestimmungen des Schweizerischen Strafgesetzbuches über den
 Schwangerschaftsabbruch.
@@ -1251,13 +1206,21 @@ Medizinisch unterstützte Fortpflanzung
 Bundesgesetzes vom 18. Dezember 1998 über die medizinisch unterstützte
 Fortpflanzung.
 
+23
+
+Gesundheitsgesetz
+
 Art. 71b
+
+821.0.1
 
 Genetische Untersuchungen beim Menschen
 
 Für die genetischen Untersuchungen beim Menschen gilt das Bundesrecht.
 Art. 72
+
 Sterilisation
+
 Für die Sterilisation gilt das Bundesrecht.
 Art. 73
 
@@ -1266,9 +1229,7 @@ Feststellung des Todes und Bestattung
 1 Die Erlaubnis zur Leichenbestattung kann nur aufgrund eines von einer
 
 Ärztin oder einem Arzt ausgefertigten Totenscheins erteilt werden.
-
 2 Bei Todesfällen mit unbekannter Ursache, infolge von Gewalt oder auf
-
 öffentlichem Gelände oder bei Todesfällen infolge einer übertragbaren
 Krankheit, die eine erhebliche Gefährdung der öffentlichen Gesundheit
 darstellt, stellt die Ärztin oder der Arzt nur den Tod fest und benachrichtigt
@@ -1281,12 +1242,6 @@ Körper der Wissenschaft zu Lehr- und Forschungszwecken vermachen
 kann.
 4 Die Bestattungskosten für eine bedürftige Person im Sinne der
 Sozialhilfegesetzgebung sind von der Wohngemeinde oder, wenn diese
-24
-
-Gesundheitsgesetz
-
-821.0.1
-
 nicht ermittelt werden kann, von der Gemeinde zu übernehmen, in der die
 Person gestorben ist.
 Art. 74
@@ -1303,6 +1258,13 @@ sofern die verstorbene Person sich nicht dagegen verwahrt hat.
 Kantonsarzt auch gegen den Willen der verstorbenen Person oder ihrer
 Angehörigen eine Obduktion anordnen.
 4 Vorbehalten bleiben die Verfügungen der Gerichtsbehörden.
+
+24
+
+Gesundheitsgesetz
+
+821.0.1
+
 5. KAPITEL
 Berufe des Gesundheitswesens
 1. ABSCHNITT
@@ -1328,19 +1290,9 @@ besonderen Voraussetzungen für ihre Ausübung fest. Diese Liste umfasst
 auch die universitären Medizinalberufe im Sinne des Bundesrechts, die zu
 den Berufen des Gesundheitswesens im Sinne dieses Gesetzes zählen.
 
-25
-
-Gesundheitsgesetz
-
 Art. 76
-
-821.0.1
-
 Komplementärmedizin
-
-1
-
-Gesundheitsfachpersonen können Methoden der Komplementärmedizin
+1 Gesundheitsfachpersonen können Methoden der Komplementärmedizin
 anwenden, die den Bedürfnissen ihrer Patientinnen und Patienten
 entsprechen und in denen sie die nötige Ausbildung und Erfahrung haben.
 2 Personen, die keinen Beruf des Gesundheitswesens ausüben, dürfen
@@ -1360,11 +1312,19 @@ Bestimmungen
 über
 die
 Disziplinarmassnahmen und das Verfahren.
-4 Der
-Staatsrat kann für die Anwendung von Methoden der
+
+25
+
+Gesundheitsgesetz
+
+821.0.1
+
+Der Staatsrat kann für die Anwendung von Methoden der
 Komplementärmedizin Voraussetzungen festlegen oder sie untersagen,
 wenn dies im überwiegenden Interesse der öffentlichen Gesundheit nötig
 ist.
+4
+
 Art. 77
 Pflegeleistungen für Tiere
 1 Die Bestimmungen des Gesetzes über die Berufsrechte und -pflichten
@@ -1385,18 +1345,14 @@ Art. 78
 Fachspezifische Titel
 
 …
-
-26
-
-Gesundheitsgesetz
-
-821.0.1
-
 2. ABSCHNITT
 Berufsausübungsbewilligung
 Art. 79
+
 Grundsätze
+
 1 Einer Bewilligung durch die Direktion bedürfen
+
 a) die selbständige Ausübung eines Berufes des Gesundheitswesens;
 b) die unselbständige fachverantwortliche Ausübung eines Berufes des
 Gesundheitswesens.
@@ -1414,6 +1370,12 @@ die
 eine
 Berufsausübungsbewilligung nach Absatz 1 im gleichen Berufszweig hat,
 ist nicht bewilligungspflichtig. Personen, die unter Aufsicht praktizieren,
+26
+
+Gesundheitsgesetz
+
+821.0.1
+
 müssen über eine der ausgeübten Tätigkeit entsprechende Ausbildung
 verfügen. Sie unterstehen ausserdem den übrigen Bestimmungen des
 Gesetzes, insbesondere denjenigen über die Berufsrechte und -pflichten
@@ -1435,17 +1397,12 @@ Art. 80
 
 Bewilligungsvoraussetzungen
 
-1 Die Berufsausübungsbewilligung wird Gesundheitsfachpersonen erteilt,
-
+Die Berufsausübungsbewilligung wird Gesundheitsfachpersonen erteilt,
 die:
 a) die je nach Beruf verlangten Ausbildungsnachweise oder eine von der
 Direktion als gleichwertig anerkannte Ausbildung haben;
 
-27
-
-Gesundheitsgesetz
-
-821.0.1
+1
 
 b) eine ausreichende Berufserfahrung haben;
 c) vertrauenswürdig sind sowie physisch und psychisch Gewähr für eine
@@ -1468,12 +1425,16 @@ informieren, der eine Änderung ihres Eintrags bewirken kann, namentlich
 den Wechsel des Namens oder der Berufsadresse, die Unterbrechung, die
 Wiederaufnahme oder die endgültige Einstellung einer bewilligten oder
 gemeldeten Tätigkeit.
+
+27
+
+Gesundheitsgesetz
+
+821.0.1
+
 Art. 81
-
 Abklärungen
-
 1 Von den Gesuchstellerinnen und -stellern können alle Auskünfte oder
-
 Nachweise verlangt werden, die für die Erteilung der Bewilligung
 sachdienlich sind. Es können auch Auskünfte bei anderen Behörden oder
 Organen sowie bei den Arbeitgebern der Person eingeholt werden.
@@ -1489,13 +1450,6 @@ weiterhin auszuüben.
 2 Die Direktion kann für die Durchführung der Untersuchung
 Vertrauensärztinnen oder -ärzte bezeichnen; die Kosten der
 Untersuchungen gehen zu Lasten der betroffenen Gesundheitsfachperson.
-
-28
-
-Gesundheitsgesetz
-
-821.0.1
-
 3. ABSCHNITT
 Rechte und Pflichten
 Art. 83
@@ -1503,11 +1457,8 @@ Wahrung der Menschenwürde
 Die Gesundheitsfachperson muss dafür sorgen, dass die Würde und die
 Persönlichkeitsrechte der Patientinnen und Patienten gewahrt bleiben.
 Art. 84
-
 Freie Wahl
-
 1 Der Gesundheitsfachperson steht es frei, in den Grenzen der anwendbaren
-
 Standesregeln eine Patientin oder einen Patienten anzunehmen oder nicht.
 Sie ist jedoch zur Pflege verpflichtet, wenn die Gesundheit der Patientin
 oder des Patienten ernstlich und unmittelbar gefährdet ist.
@@ -1520,12 +1471,16 @@ Bei ihrer beruflichen Zusammenarbeit mit Angehörigen anderer
 Gesundheitsberufe oder Dritten wahren Gesundheitsfachpersonen
 ausschliesslich die Interessen der Patientinnen und Patienten und handeln
 unabhängig von finanziellen Vorteilen.
+
+28
+
+Gesundheitsgesetz
+
+821.0.1
+
 Art. 86
-
 Zuständigkeit und Verantwortung
-
 1 Personen, die einen Beruf des Gesundheitswesens ausüben, dürfen nur die
-
 Pflegeleistungen erteilen, für die sie ausgebildet sind und in denen sie die
 nötige Erfahrung haben. Sie müssen jeden unnötigen oder ungeeigneten
 Pflegeakt unterlassen, auch wenn sie von der Patientin oder dem Patienten
@@ -1536,26 +1491,14 @@ eines Patienten erfordert, die Kompetenzen der Gesundheitsfachperson, so
 muss diese eine andere Gesundheitsfachperson beiziehen, die zur Erteilung
 der Pflege befugt ist, oder die Patientin bzw. den Patienten an eine
 zuständige Gesundheitsfachperson überweisen.
-Art. 86a
-
-Berufshaftpflichtversicherung
-
+Art. 86a Berufshaftpflichtversicherung
 Jede Person, die einen Beruf des Gesundheitswesens ausübt, muss über eine
 Berufshaftpflichtversicherung nach Massgabe der Art und des Umfangs der
 Risiken, die mit ihrer Tätigkeit verbunden sind, verfügen oder andere,
 gleichwertige Sicherheiten erbringen.
-
-29
-
-Gesundheitsgesetz
-
 Art. 87
 
-821.0.1
-
 Weiterbildung
-
-1
 
 Jede Person, die einen Beruf des Gesundheitswesens ausübt, ist
 verpflichtet, ihre beruflichen Kenntnisse, Fähigkeiten und Fertigkeiten
@@ -1564,12 +1507,10 @@ durch Weiterbildung zu vertiefen, zu erweitern und zu verbessern.
 welche Weiterbildung absolviert werden muss, und entsprechende
 Kontrollen vornehmen. Sie kann diese Aufgaben an Schulen, Institutionen
 des Gesundheitswesens oder Berufsverbände delegieren.
-Art. 88
-
-Weigerung aus Gewissensgründen
-
 1
 
+Art. 88
+Weigerung aus Gewissensgründen
 Keine Gesundheitsfachperson kann gezwungen werden, direkt oder
 indirekt Pflegeleistungen zu erteilen, die mit ihren ethischen oder religiösen
 Überzeugungen unvereinbar sind. Es ist ihr jedoch untersagt, den
@@ -1587,6 +1528,14 @@ anderen
 Gesundheitsfachpersonen erlangen kann.
 3 Bei ernster und unmittelbarer Gefährdung der Gesundheit der Patientin
 oder des Patienten muss die Gesundheitsfachperson alle nötigen
+1
+
+29
+
+Gesundheitsgesetz
+
+821.0.1
+
 Massnahmen zur Abwendung der Gefahr ergreifen, auch wenn sie ihren
 ethischen oder religiösen Überzeugungen zuwiderlaufen.
 Art. 89
@@ -1604,26 +1553,19 @@ Gesundheitsfachpersonen.
 erfordern und die Patientin oder der Patient einwilligt, können
 Gesundheitsfachleute Informationen über diese Personen untereinander
 weitergeben.
-
-30
-
-Gesundheitsgesetz
-
 Art. 90
-
-821.0.1
-
 b) Entbindung vom Berufsgeheimnis
-
 1 Eine dem Berufsgeheimnis unterstellte Person kann von der Patientin oder
-
 dem Patienten selbst oder, wenn es gerechtfertigt ist, durch Verfügung der
 Direktion nach Stellungnahme der Kantonsärztin oder des Kantonsarztes
 von ihrer Schweigepflicht entbunden werden.
 2…
 
-Art. 90a c) Meldepflicht und -berechtigung
-1 Stellen Gesundheitsfachpersonen in Ausübung ihres Berufes einen
+Art. 90a
+
+c) Meldepflicht und -berechtigung
+
+Stellen Gesundheitsfachpersonen in Ausübung ihres Berufes einen
 aussergewöhnlichen Todesfall fest, so müssen sie dies den
 Strafverfolgungsbehörden unverzüglich melden.
 2
@@ -1634,16 +1576,30 @@ oder die öffentliche Gesundheit schliessen lässt.
 3 Vorbehalten sind ausserdem weitere bundes- und kantonsrechtliche
 Bestimmungen über die Pflicht oder das Recht, eine Behörde zu
 informieren oder als Zeuge vor Gericht auszusagen.
+1
+
 Art. 91
+
 Werbung und Verwendung der Berufsbezeichnung
+
 1 Wer einen Beruf des Gesundheitswesens ausübt, macht nur Werbung, die
+
 objektiv ist und einem öffentlichen Bedürfnis entspricht; die Werbung darf
 zudem weder irreführend noch aufdringlich sein.
-2 Wer einen Beruf des Gesundheitswesens ausübt, darf nur dann eine
+
+30
+
+Gesundheitsgesetz
+
+821.0.1
+
+Wer einen Beruf des Gesundheitswesens ausübt, darf nur dann eine
 Berufsbezeichnung verwenden, einen akademischen Titel führen oder sich
 auf eine besondere Ausbildung berufen, wenn sie oder er den
 entsprechenden Ausbildungsnachweis besitzt oder wenn ihre oder seine
 Ausbildung von der Direktion anerkannt ist.
+2
+
 Art. 92
 
 Ort der Berufsausübung
@@ -1656,19 +1612,10 @@ Offizin, einer Institution des Gesundheitswesens, einem eigens und
 ausschliesslich zu diesem Zweck eingerichteten Raum oder am Krankenbett
 ausgeübt werden. Besondere Behandlungssituationen und Notfälle bleiben
 vorbehalten.
-
-31
-
-Gesundheitsgesetz
-
-821.0.1
-
 3 Die von Gesundheitsfachpersonen benützten Räume, Einrichtungen und
-
 Apparate müssen den Bedürfnissen der Berufsausübung und den
 Anforderungen an Hygiene, Qualität und Sicherheit entsprechen. Sie
 müssen regelmässig unterhalten und wenn nötig rezertifiziert werden.
-
 Art. 93
 b) Gemeinschaftspraxen
 Unter einer Gemeinschaftspraxis ist die selbständige, aber
@@ -1681,11 +1628,8 @@ haben.
 1
 
 Art. 94
-
 Stellvertretungen
-
 1 Die Direktion kann Gesundheitsfachpersonen die Bewilligung erteilen,
-
 sich vorübergehend namentlich aus Weiterbildungsgründen, wegen Ferien,
 Militärdienst, Mutterschafts- und Krankheitsurlaub vertreten zu lassen. Die
 Stellvertreterin oder der Stellvertreter muss die Bewilligung zur Ausübung
@@ -1694,6 +1638,13 @@ des gleichen Berufes haben.
 ist, kann die Direktion ausnahmsweise die Vertretung durch eine Person
 ohne Berufsausübungsbewilligung bewilligen, sofern diese über
 angemessene berufliche Kompetenzen verfügt.
+
+31
+
+Gesundheitsgesetz
+
+821.0.1
+
 Art. 95
 Notfalldienst
 1 Die Personen, die einen universitären Medizinalberuf ausüben, stellen den
@@ -1711,13 +1662,6 @@ Mitglieder als auch Personen, die ihnen nicht angehören, zur Mitwirkung
 verpflichten.
 3 Wenn die Modalitäten eines von den Fachpersonen oder ihrem
 Berufsverband organisierten Notfalldienstes dem Versorgungsbedarf der
-
-32
-
-Gesundheitsgesetz
-
-821.0.1
-
 Bevölkerung nicht entsprechen, kann die Direktion den Dienst organisieren
 und die betroffenen Gesundheitsfachpersonen zur Mitwirkung verpflichten.
 Art. 96
@@ -1734,8 +1678,6 @@ Art. 98
 
 Schulen und Ausbildungsprogramme
 
-1
-
 Der Staat kann im Gesundheitssektor Schulen führen oder
 subventionieren, die den vorrangigen Zielen der kantonalen
 Gesundheitsplanung dienen. Desgleichen kann er Ausbildungs- oder
@@ -1748,12 +1690,24 @@ hervorgeht.
 3 Der Staatsrat legt die Kriterien und Modalitäten fest, nach denen die
 Schulen und Ausbildungs- und Weiterbildungsprogramme subventioniert
 werden.
+1
+
+32
+
+Gesundheitsgesetz
+
+821.0.1
+
 6. KAPITEL
 Institutionen des Gesundheitswesens
 1. ABSCHNITT
 Allgemeine Bestimmungen
 Art. 99
+
 Definition und Geltungsbereich
+
+1 Als
+
 Institution des Gesundheitswesens gilt jede Einrichtung, zu deren
 Auftrag es gehört, Pflege zu erteilen oder sich mit der Betreuung
 regelmässig pflegebedürftiger Personen zu befassen.
@@ -1761,14 +1715,6 @@ regelmässig pflegebedürftiger Personen zu befassen.
 (die Institutionen) in folgende Hauptkategorien unterteilt werden:
 a) Spitäler;
 b) Einrichtungen für betagte Personen;
-1 Als
-
-33
-
-Gesundheitsgesetz
-
-821.0.1
-
 c) Dienste für spitalexterne Krankenpflege;
 d) medizinische Laboratorien und medizinisch-technische Institute;
 e) Ambulanzdienste;
@@ -1780,6 +1726,7 @@ j) spezialisierte Sozialdienste, die Leistungen stationärer Art anbieten;
 k) Heilbäder;
 l) Geburtshäuser.
 3…
+
 Art. 100
 
 Betriebsbewilligung
@@ -1790,6 +1737,13 @@ sichergestellt werden kann, bedürfen die Errichtung, die Erweiterung, der
 Umbau und der Betrieb jeder Institution einer Bewilligung.
 2 Die Betriebsbewilligung wird von der Direktion erteilt, wenn die
 Institution entsprechend ihrem Auftrag:
+
+33
+
+Gesundheitsgesetz
+
+821.0.1
+
 a) von einer oder mehreren verantwortlichen Personen geleitet wird, die
 über die erforderliche Ausbildung oder die erforderlichen Titel
 verfügen;
@@ -1806,12 +1760,6 @@ Gesundheitsplanung benötigt werden;
 f) ein zweckmässiges System für die Qualitätssicherung eingesetzt hat.
 3 Die Betriebsbewilligung nennt den Auftrag der Institution. Sie kann eine
 Höchstzahl von Personen festsetzen, die die Institution betreuen kann.
-34
-
-Gesundheitsgesetz
-
-821.0.1
-
 4…
 
 Art. 100a b) Besondere Fälle
@@ -1833,12 +1781,18 @@ Art. 101
 
 Geltungsdauer
 
-1
-
 Die Bewilligung zum Betrieb einer Institution gilt befristet. Ihre
 Erneuerung erfolgt in einem vereinfachten Verfahren.
 2 Der Staatsrat setzt die Geltungsdauer der Bewilligung für jede
 Institutionskategorie fest.
+1
+
+34
+
+Gesundheitsgesetz
+
+821.0.1
+
 Art. 102 Informationspflicht
 1 Über Erweiterungs- und Umbauvorhaben muss die Institution die
 Direktion informieren.
@@ -1851,26 +1805,12 @@ Aufsicht
 Die Direktion kann die nötigen Kontrollen durchführen oder durchführen
 lassen, um sich zu vergewissern, dass die Bedingungen für die Erteilung
 der Betriebsbewilligung eingehalten werden.
-Art. 104
-
-Qualitätskontrolle
-
+Art. 104 Qualitätskontrolle
 Die Direktion kann die Institutionen Qualitätskontrollen unterziehen. Sie
 hört vorgängig die betroffenen Berufsverbände an und kann diese mit der
 Durchführung der Qualitätskontrollen beauftragen.
-
-35
-
-Gesundheitsgesetz
-
-Art. 105
-
-821.0.1
-
-Verpflichtungen
-
+Art. 105 Verpflichtungen
 1 Die Institutionen sind verpflichtet, allen von ihnen betreuten Personen
-
 fortlaufend und individuell angepasst die Pflege zu erteilen, die in ihren
 Aufgabenbereich fällt. Sie können nur dann von sich aus die Betreuung
 einer Person abgeben, wenn die weitere Pflege gewährleistet ist.
@@ -1883,16 +1823,28 @@ Ausbildung und Fortbildung der Gesundheitsfachpersonen beitragen.
 4…
 5 Sie teilen der Direktion regelmässig die nach deren Weisungen erstellten
 Statistiken mit.
+
 Art. 106
 
 Werbung
 
 Die Bestimmungen nach Artikel 91 über die Werbung gelten auch für die
 Institutionen.
+
+35
+
+Gesundheitsgesetz
+
+821.0.1
+
 2. ABSCHNITT
 Öffentliche Institutionen des Gesundheitswesens
-Art. 107 Pflichten des Staates und der Gemeinden
+Art. 107
+
+Pflichten des Staates und der Gemeinden
+
 1 Die Verpflichtungen des Staates und der Gemeinden in der Organisation
+
 und im Betrieb der Institutionen, die zur Deckung des Pflegebedarfs der
 Bevölkerung nötig sind, werden in besonderen Bestimmungen festgelegt.
 2
@@ -1902,22 +1854,12 @@ Sanitätsnotrufzentrale sicher.
 Ambulanzdienste sicher, indem sie bei Bedarf private Organisationen
 beiziehen. Zu diesem Zweck können sie sich in einem Verband gemäss
 dem Gesetz über die Gemeinden organisieren.
-Art. 108
-
-Haftpflicht
-
+Art. 108 Haftpflicht
 1 Die Haftpflicht der öffentlichen Institutionen sowie der Mitglieder ihrer
-
 Organe und ihres Personals wird durch das Gesetz über die Haftung der
 Gemeinwesen und ihrer Amtsträger geregelt.
 2 Die Haftpflicht der zur Behandlung von Privatpatientinnen und -patienten
 berechtigten Ärztinnen und Ärzte öffentlicher Spitäler wird durch das
-36
-
-Gesundheitsgesetz
-
-821.0.1
-
 Bundesrecht geregelt, soweit es die von ihnen verursachten Schädigungen
 von Personen dieser Patientenkategorie betrifft. Diese Privathaftpflicht
 muss durch eine Versicherung gedeckt werden.
@@ -1926,18 +1868,20 @@ Heilmittel
 Art. 109 Geltungsbereich
 Dieses Kapitel regelt die Anwendung der Bundesgesetzgebung über die
 Heilmittel (Arzneimittel und Medizinprodukte).
-Art. 110
-
-Bewilligung zum Betrieb einer Apotheke oder Drogerie
-
-1
-
-Die Einrichtung, der Umbau und die Führung einer öffentlichen
+Art. 110 Bewilligung zum Betrieb einer Apotheke oder Drogerie
+1 Die Einrichtung, der Umbau und die Führung einer öffentlichen
 Apotheke, einer Spital- oder Institutionsapotheke, einer ärztlichen
 Privatapotheke sowie einer Drogerie bedürfen einer Betriebsbewilligung
 der Direktion. Diese Bewilligung gilt als Detailhandelsbewilligung im
 Sinne der Bundesgesetzgebung.
 2 Die Betriebsbewilligung wird erteilt, wenn die Apotheke oder Drogerie:
+
+36
+
+821.0.1
+
+Gesundheitsgesetz
+
 a) von einer oder mehreren verantwortlichen Personen geleitet wird, die
 die
 erforderlichen
@@ -1965,12 +1909,6 @@ Bewilligung zur Herstellung und zum Inverkehrbringen
 1 Die Herstellung von Arzneimitteln nach Formula magistralis sowie ihre
 
 Abgabe bedürfen keiner besonderen Bewilligung. Diese Tätigkeiten sind in
-37
-
-Gesundheitsgesetz
-
-821.0.1
-
 der Bewilligung zum Betrieb einer öffentlichen Apotheke, einer Spitaloder einer Institutionsapotheke enthalten.
 2 Die Herstellung von Arzneimitteln durch eine öffentliche Apotheke, eine
 Spitalapotheke oder eine Drogerie nach Formula officinalis sowie das
@@ -1992,12 +1930,24 @@ Abgabe von Arzneimitteln
 1 Arzneimittel dürfen nur in Apotheken und Drogerien abgegeben werden;
 
 dabei
+
 sind
+
 die
+
 von
+
 der
+
 Bundesgesetzgebung
+
 festgesetzten
+37
+
+Gesundheitsgesetz
+
+821.0.1
+
 Verkaufskategorien einzuhalten. Der Staatsrat kann besondere
 Abgabebedingungen vorschreiben, namentlich Einschränkungen in
 Verkaufszonen mit Selbstbedienung.
@@ -2018,13 +1968,6 @@ Bedarf der Bevölkerung zu befriedigen;
 b) einer Institution des Gesundheitswesens oder einer anderen Einrichtung
 die Bewilligung erteilen, unter der Verantwortung einer Apothekerin
 oder eines Apothekers eine Privatapotheke zu führen, soweit die
-
-38
-
-Gesundheitsgesetz
-
-821.0.1
-
 Institution oder Einrichtung zur Erfüllung ihres Auftrags darauf
 angewiesen ist;
 c) den Beraterinnen und Beratern des Dienstes für Familienplanung die
@@ -2038,15 +1981,13 @@ erteilen,
 bestimmte
 nicht
 verschreibungspflichtige Arzneimittel abzugeben.
-5 Im Bereich der Tierarzneimittelabgabe kann die Direktion die
+Im Bereich der Tierarzneimittelabgabe kann die Direktion die
 Zuständigkeit für die Erteilung der Bewilligungen an die Kantonstierärztin
 oder den Kantonstierarzt übertragen.
-Art. 113
 
-Verschreibung und Anwendung von Arzneimitteln
+5
 
-1
-
+Art. 113 Verschreibung und Anwendung von Arzneimitteln
 Nur Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte,
 Chiropraktorinnen und Chiropraktoren sowie Tierärztinnen und Tierärzte
 mit Berufsausübungsbewilligung dürfen im Rahmen ihrer Kompetenzen
@@ -2054,7 +1995,16 @@ verschreibungspflichtige Arzneimittel verschreiben und anwenden. Die
 Absätze 2 und 4 bleiben vorbehalten.
 2 Die Rezepte werden von den Apothekerinnen und Apothekern in einer
 öffentlichen Apotheke ausgeführt.
+1
+
+38
+
+Gesundheitsgesetz
+
+821.0.1
+
 3 Der Staatsrat setzt die Anforderungen fest, die an die Ausstellung, die
+
 Ausführung und die Validierung von Rezepten durch die Apothekerinnen
 und Apotheker zu stellen sind.
 4 Verschreibungspflichtige Arzneimittel dürfen von Pflegefachpersonen,
@@ -2072,36 +2022,17 @@ sie von diesen Fachpersonen angewendet werden dürfen.
 Verwendung von nicht verschreibungspflichtigen Arzneimitteln durch
 Personen, die nicht zur Abgabe oder Anwendung von Arzneimitteln
 berechtigt sind.
-Art. 114
-
-Versandhandel
-
+Art. 114 Versandhandel
 Der Versandhandel mit Arzneimitteln bedarf der Bewilligung der
 Direktion.
-
-39
-
-Gesundheitsgesetz
-
-Art. 115
-
-821.0.1
-
-Buchführung über Einfuhren in kleinen Mengen
-
+Art. 115 Buchführung über Einfuhren in kleinen Mengen
 Der Staatsrat setzt die Angaben fest, die im Register der Einfuhren nicht
 zugelassener, verwendungsfertiger Arzneimittel in kleinen Mengen
 aufgeführt werden müssen.
-Art. 116
-
-Lagerung von Blut und Blutprodukten
-
+Art. 116 Lagerung von Blut und Blutprodukten
 Die Lagerung von Blut und Blutprodukten bedarf der Bewilligung der
 Direktion.
-Art. 117
-
-Marktüberwachung und Inspektionen
-
+Art. 117 Marktüberwachung und Inspektionen
 Im Rahmen der kantonalen Zuständigkeit stellt die Direktion die
 Überwachung des Heilmittelmarkts und die Inspektionen der Stätten für die
 Heilmittelherstellung, -abgabe oder -anwendung sicher.
@@ -2118,6 +2049,12 @@ die
 von
 der
 Bundesgesetzgebung
+39
+
+Gesundheitsgesetz
+
+821.0.1
+
 vorgeschriebenen Aufgaben in der Bekämpfung von übertragbaren
 Krankheiten des Menschen und von Tierseuchen. Sie haben namentlich die
 folgenden Befugnisse:
@@ -2134,25 +2071,14 @@ Einweisung in eine Institution des Gesundheitswesens;
 c) Sie sorgen für die Anwendung der Bestimmungen über die Meldung
 von übertragbaren Krankheiten des Menschen beziehungsweise von
 Tierseuchen.
-
-40
-
-Gesundheitsgesetz
-
-821.0.1
-
 2
-
 Der Staatsrat bestimmt die Einzelheiten des Vollzugs der
 Bundesgesetzgebung über die Bekämpfung von übertragbaren Krankheiten
 des Menschen und von Tierseuchen; namentlich setzt er die Kompetenzen
 der Kantonsärztin oder des Kantonsarztes, der Kantonstierärztin oder des
 Kantonstierarztes, der Direktion, der Gesundheitsfachpersonen und der
 Institutionen des Gesundheitswesens fest.
-Art. 119
-
-b) Meldepflicht
-
+Art. 119 b) Meldepflicht
 Die Gesundheitsfachpersonen, die zur Meldung von übertragbaren
 Krankheiten des Menschen und von Tierseuchen verpflichtet sind, müssen
 der Kantonsärztin oder dem Kantonsarzt beziehungsweise der
@@ -2176,6 +2102,12 @@ Kantonsarztes,
 der
 Direktion,
 der
+40
+
+Gesundheitsgesetz
+
+821.0.1
+
 Gesundheitsfachpersonen und der Institutionen des Gesundheitswesens
 fest.
 Art. 121
@@ -2192,19 +2124,9 @@ unterstellen, wenn es im überwiegenden Interesse der öffentlichen
 Gesundheit nötig ist. Er kann namentlich Vorschriften hinsichtlich der
 Hygiene, der verwendeten Mittel und des Schutzes der Jugendlichen
 erlassen.
-Art. 122
-
-Allgemeine Hygiene
-
+Art. 122 Allgemeine Hygiene
 1 Die Gemeinde wacht über die Erhaltung der Hygiene auf den Plätzen, in
-
 den Strassen, Schwimmbädern, Strandbädern und auf den Friedhöfen auf
-41
-
-Gesundheitsgesetz
-
-821.0.1
-
 ihrem Gemeindegebiet. Sie führt regelmässige Kontrollen durch und
 ergreift die nötigen Massnahmen. Die Kosten gehen zu Lasten der
 Eigentümerinnen und Eigentümer. Vorbehalten bleiben die Bestimmungen
@@ -2225,6 +2147,13 @@ der Bewilligung durch die Direktion.
 3 Der Staatsrat setzt die Orte für die Leichenbestattung sowie die Auflagen
 für die Errichtung, die Vergrösserung oder die Umgestaltung von
 Friedhöfen fest.
+
+41
+
+Gesundheitsgesetz
+
+821.0.1
+
 KAPITEL 8a
 Massnahmen bei ausserordentlichen Lagen im Gesundheitsbereich
 Art. 123a Mitwirkung der Gesundheitsdienste
@@ -2242,13 +2171,6 @@ Vorbereitung, die vom SFO beschlossen werden, mitzuwirken.
 2 Auch jede Gesundheitsfachperson kann verpflichtet werden, an
 Präventions- und Vorbereitungsmassnahmen, die vom SFO beschlossen
 werden, mitzuwirken.
-
-42
-
-Gesundheitsgesetz
-
-821.0.1
-
 Art. 123c c) Einsatz
 1 Das SFO kann die Institutionen des Gesundheitswesens verpflichten, am
 Einsatz bei ausserordentlichen Lagen im Gesundheitsbereich mitzuwirken.
@@ -2257,20 +2179,31 @@ die Institutionen des Gesundheitswesens entscheiden.
 2 Das SFO kann jede Gesundheitsfachperson verpflichten, an ihrem
 Arbeitsort oder an einem anderen ihr zugewiesenen Ort am Einsatz
 mitzuwirken.
-
 Art. 123d Zwangsmassnahmen
 Das SFO beantragt dem Staatsrat die geeigneten Zwangsmassnahmen, die
 bei ausserordentlichen Lagen im Gesundheitsbereich ergriffen werden
 müssen.
+
+42
+
+Gesundheitsgesetz
+
+821.0.1
+
 9. KAPITEL
 Administrative und Disziplinarmassnahmen, Verfahren und
 strafrechtliche Sanktionen.
-Art. 124 Administrative Massnahmen
+Art. 124
+
+Administrative Massnahmen
+
 1 Die Direktion kann alle zur Beseitigung eines rechtswidrigen Zustands
+
 geeigneten Massnahmen ergreifen. Insbesondere kann sie:
 a) gesundheitsschädliche Tätigkeiten Bedingungen unterwerfen, ihre
 vorläufige Einstellung anordnen oder sie verbieten;
 b) den Personen-, Tier- und Güterverkehr einschränken oder verbieten;
+
 c) die Schliessung von Räumlichkeiten anordnen;
 d) die Beschlagnahmung, Einziehung oder Vernichtung von Gütern
 anordnen, die zur Begehung rechtswidriger Handlungen dienen oder
@@ -2289,15 +2222,7 @@ erfüllt ist oder wenn nachträglich Tatsachen offenbar werden, die eine
 Einschränkung, Auflage oder Verweigerung gerechtfertigt hätten.
 2 Sie ergreift ausserdem alle Massnahmen nach diesem Gesetz, die nicht
 unter die Befugnisse einer anderen Behörde fallen.
-
-43
-
-Gesundheitsgesetz
-
-821.0.1
-
 3 Sie kann die administrativen Massnahmen im Amtsblatt und in weiteren
-
 Zeitungen veröffentlichen. Die Kosten der Massnahmen sowie der
 Veröffentlichung werden den Verursachern auferlegt.
 4 Die Massnahmen zur Durchsetzung von Artikel 35a in Gaststätten werden
@@ -2313,6 +2238,13 @@ Ausführungsbestimmungen kann die zuständige Behörde die folgenden
 Disziplinarmassnahmen verhängen:
 a) eine Verwarnung;
 b) einen Verweis;
+
+43
+
+Gesundheitsgesetz
+
+821.0.1
+
 c) eine
 Busse
 bis
@@ -2349,16 +2281,7 @@ Betrieb verantwortlich sind.
 6 Die zuständige Behörde kann die Disziplinarmassnahmen im Amtsblatt
 und in anderen Zeitungen veröffentlichen; die Kosten der Veröffentlichung
 werden der disziplinarisch verfolgten Person oder Institution auferlegt.
-44
-
-Gesundheitsgesetz
-
-Art. 126
-
-821.0.1
-
-b) Definitives Verbot der Berufsausübung
-
+Art. 126 b) Definitives Verbot der Berufsausübung
 Das definitive Verbot der Ausübung eines Berufs des Gesundheitswesens
 wird namentlich verhängt:
 a) bei schwerwiegendem oder trotz Verwarnung wiederholtem Verstoss
@@ -2379,6 +2302,12 @@ c) Definitives Verbot des Betriebs einer Institution
 des Gesundheitswesens
 1 Das Verbot des Betriebs einer Institution des Gesundheitswesens wird
 namentlich verhängt, wenn:
+44
+
+Gesundheitsgesetz
+
+821.0.1
+
 a) die verantwortlichen Personen in schwerwiegender Weise oder
 wiederholt ihre Aufgaben nach diesem Gesetz oder dessen
 Ausführungsbestimmungen nicht wahrnehmen;
@@ -2402,13 +2331,6 @@ die Personen, die eine Methode der Komplementärmedizin ausüben.
 2 Werden Bestimmungen dieses Gesetzes oder seiner Ausführungerlasse
 über die Pflichten der der Aufsicht unterstellten Personen und Institutionen
 oder die Patientenrechte verletzt, so unterbreitet die Direktion den Fall der
-
-45
-
-Gesundheitsgesetz
-
-821.0.1
-
 Aufsichtskommission zur Stellungnahme oder in Anwendung von Artikel
 127g zum Entscheid.
 3 Die Aufsichtskommission kann auch von Amtes wegen, auf die Klage
@@ -2421,10 +2343,17 @@ Bst. d. Sie sind auch nicht zuständig für Entscheide über die Haftpflicht der
 der Aufsicht unterstellten Personen und Institutionen.
 Art. 127b b) Verjährung
 1 Die disziplinarische Verfolgung verjährt zwei Jahre ab dem Zeitpunkt, an
-
 dem die Direktion oder die Aufsichtskommission vom beanstandeten
 Vorfall Kenntnis erhalten haben.
+
+45
+
+Gesundheitsgesetz
+
+821.0.1
+
 2 Die Frist wird durch jede Untersuchungs- oder Verfahrenshandlung im
+
 Zusammenhang mit dem beanstandeten Vorfall unterbrochen, die von der
 Direktion, der Aufsichtskommission, einer Strafverfolgungsbehörde oder
 einem Gericht vorgenommen wird.
@@ -2439,12 +2368,27 @@ der öffentlichen Gesundheit auch Sachverhalte berücksichtigen, die verjährt
 sind.
 Art. 127c c) Parteifähigkeit
 1 Patientinnen und Patienten, die eines ihrer Rechte nach diesem Gesetz
-
 einklagen, und die beklagte Fachperson oder Institution sind parteifähig.
 2 In Verfahren, in denen es nicht um Verletzung eines anerkannten
 Patientenrechts geht, ist nur die betroffene Fachperson und/oder Institution
 parteifähig. Die Anzeigerin oder der Anzeiger wird jedoch informiert, ob
 ihrer Anzeige Folge geleistet worden ist.
+Art. 127d d) Mediation
+1 Die Aufsichtskommission kann den Parteien vorschlagen, ihren Konflikt
+
+der Mediatorin oder dem Mediator zu unterbreiten. Wenn eine der Parteien
+dies ablehnt, nimmt sich die Aufsichtskommission der Angelegenheit an.
+2 Die Aufsichtskommission setzt die Bedingungen und das Verfahren der
+Mediation fest.
+Art. 127e e) Untersuchung
+Die Untersuchung vor der Aufsichtskommission wird von einer
+Delegation durchgeführt, deren Zusammensetzung je nach den Umständen
+des Falles von der Präsidentin oder vom Präsidenten bestimmt wird.
+2 Nach Abschluss der Untersuchung wird der Fall der Aufsichtskommission
+unterbreitet. Für die Beratung müssen mindestens fünf Mitglieder
+anwesend sein. Die Aufsichtskommission entscheidet aufgrund der Akten;
+sie kann ergänzende Untersuchungshandlungen verlangen.
+1
 
 46
 
@@ -2452,25 +2396,8 @@ Gesundheitsgesetz
 
 821.0.1
 
-Art. 127d d) Mediation
-1 Die Aufsichtskommission kann den Parteien vorschlagen, ihren Konflikt
-der Mediatorin oder dem Mediator zu unterbreiten. Wenn eine der Parteien
-dies ablehnt, nimmt sich die Aufsichtskommission der Angelegenheit an.
-2 Die Aufsichtskommission setzt die Bedingungen und das Verfahren der
-Mediation fest.
-
-Art. 127e e) Untersuchung
-1 Die Untersuchung vor der Aufsichtskommission wird von einer
-Delegation durchgeführt, deren Zusammensetzung je nach den Umständen
-des Falles von der Präsidentin oder vom Präsidenten bestimmt wird.
-2 Nach Abschluss der Untersuchung wird der Fall der Aufsichtskommission
-unterbreitet. Für die Beratung müssen mindestens fünf Mitglieder
-anwesend sein. Die Aufsichtskommission entscheidet aufgrund der Akten;
-sie kann ergänzende Untersuchungshandlungen verlangen.
 Art. 127f f) Stellungnahme
-1
-
-Die Aufsichtskommission verabschiedet mit der Stimmenmehrheit der
+1 Die Aufsichtskommission verabschiedet mit der Stimmenmehrheit der
 anwesenden Mitglieder eine Stellungnahme zuhanden der Direktion. Bei
 Stimmengleichheit entscheidet die Präsidentin oder der Präsident.
 2 Die Stellungnahme enthält einen begründeten Antrag auf Einstellung des
@@ -2480,45 +2407,16 @@ Statt Stellung zu nehmen, kann die Aufsichtskommission selber die
 Massnahmen nach Artikel 125 Abs. 1 Bst. a–c und Abs. 2, 2. Satz,
 anordnen.
 Art. 127h h) Kontrolle von Zwangsmassnahmen
-1 Um das Verbot oder die Aufhebung einer Zwangsmassnahme nach
-Artikel 53 zu verlangen, können sich folgende Personen und Instanzen an
-die Aufsichtskommission wenden:
-a) die betroffene Person oder ihre gesetzliche Vertretung,
-b) die Person, die sie zu ihrer Vertretung bezeichnet hat,
-c) ihre Angehörigen,
-d) ein vom Staatsrat anerkanntes unabhängiges Organ für die Begleitung
-von Patientinnen und Patienten in einer Institution oder
-e) eine Gesundheitsfachperson oder ein Mitglied des Pflegeteams, unter
-Vorbehalt des Berufs- und des Amtsgeheimnisses.
-
-47
-
-Gesundheitsgesetz
-
-821.0.1
-
-2
-
-Gesuche um Verbot oder Aufhebung einer Zwangsmassnahme haben
-keine aufschiebende Wirkung. Nach Eingang des Gesuchs prüft die
-Aufsichtskommission in jedem Fall, ob ihm die aufschiebende Wirkung zu
-erteilen ist.
-3
-Der Entscheid über das Verbot oder die Aufhebung einer
-Zwangsmassnahme muss innert fünf Tagen nach Einreichen des Gesuchs
-gefällt werden. Er kann von einer Delegation aus drei Mitgliedern gefällt
-werden, der grundsätzlich eine Juristin oder ein Jurist, eine
-Gesundheitsfachperson und eine Vertreterin oder ein Vertreter der
-Patientenvereinigungen angehören.
+…
 Art. 127i i) Geltendes Recht und Rechtsmittel
-1
-
 Unter Vorbehalt der besonderen Bestimmungen dieses Gesetzes und
 seiner Ausführungsbestimmungen gilt das Gesetz über die
 Verwaltungsrechtspflege.
 2 Die Entscheide, die von der Direktion oder der Aufsichtskommission
 gemäss diesem Gesetz oder seinen Ausführungsbestimmungen getroffen
 wurden, können mit Beschwerde beim Kantonsgericht angefochten werden.
+1
+
 Art. 128
 
 Strafrechtliche Sanktionen
@@ -2538,17 +2436,17 @@ f) wer vorsätzlich gegen seine Berufspflichten nach Artikel 83, 84, 85, 86,
 87, 89, 92 und 95 verstösst;
 g) wer vorsätzlich gegen die Einschränkungen der Werbung nach den
 Artikeln 35, 76, 91 und 106 verstösst;
-h) wer unberechtigterweise und vorsätzlich ein Patientendossier verändert,
-es ganz oder teilweise vernichtet oder wer unberechtigterweise und
-vorsätzlich gegen das Recht einer Person auf Einsichtnahme in ihr
-Patientendossier verstösst;
 
-48
+47
 
 Gesundheitsgesetz
 
 821.0.1
 
+h) wer unberechtigterweise und vorsätzlich ein Patientendossier verändert,
+es ganz oder teilweise vernichtet oder wer unberechtigterweise und
+vorsätzlich gegen das Recht einer Person auf Einsichtnahme in ihr
+Patientendossier verstösst;
 i) wer unberechtigterweise das Berufsgeheimnis nach diesem Gesetz
 verletzt;
 j) wer unberechtigterweise eine Institution des Gesundheitswesens
@@ -2560,11 +2458,13 @@ l) …
 m) wer in gesundheitsgefährdender Weise eine Methode der
 Komplementärmedizin oder eine Tätigkeit nach Artikel 121 ausübt.
 1bis Mit einer Busse bis zu 1000 Franken wird bestraft:
+
 a) wer gegen das Rauchverbot nach Artikel 35a verstösst;
 b) wer Raucherräume bereitstellt, die die Voraussetzungen nach Artikel
 35a Abs. 3 nicht erfüllen.
 2 Der Versuch ist strafbar.
 3 Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
+
 KAPITEL 9a
 Datenbearbeitung und Gebühren
 Art. 129 Bearbeitung von Personendaten
@@ -2572,28 +2472,35 @@ Die Organe, die mit der Durchführung dieses Gesetzes betraut sind,
 dürfen Personendaten bearbeiten oder bearbeiten lassen, die sie für die
 Erfüllung ihrer Aufgaben benötigen; dies gilt auch für schützenswerte
 Personendaten und Persönlichkeitsprofile.
+1
+
 2 Sie können diese Daten namentlich folgenden Stellen bekanntgeben:
+
 a) anderen kantonalen, interkantonalen, eidgenössischen, ausländischen
 oder internationalen Behörden und Organen, wenn die Daten zur
 Erfüllung ihrer Aufgaben nötig sind;
 b) privaten Organen, wenn die Daten zur Erfüllung einer gesetzlich
 übertragenen Aufgabe nötig sind.
-3 Die Direktion kann den Behörden und Organen nach Absatz 2 die Daten
-des Registers der Gesundheitsfachpersonen über ein Abrufverfahren,
-namentlich einen On-line-Zugriff, zugänglich machen.
-1
 
-49
+48
 
 Gesundheitsgesetz
 
 821.0.1
 
+3 Die Direktion kann den Behörden und Organen nach Absatz 2 die Daten
+
+des Registers der Gesundheitsfachpersonen über ein Abrufverfahren,
+namentlich einen On-line-Zugriff, zugänglich machen.
 Art. 129a Gebühren
-1 Die Direktion und die weiteren mit dem Vollzug dieses Gesetzes
+
+Die Direktion und die weiteren mit dem Vollzug dieses Gesetzes
 betrauten Organe können Gebühren erheben für Bewilligungen, für
 Kontrollen und administrative oder Untersuchungsschritte, für ergriffene
 Massnahmen und alle anderen Entscheide oder Dienstleistungen.
+
+1
+
 2 Der Staatsrat setzt den Gebührentarif fest.
 
 10. KAPITEL
@@ -2628,15 +2535,15 @@ Direktion zu beantragen.
 den Anforderungen nach Artikel 47 Abs. 2 über die Information der
 Patientinnen und Patienten und nach Artikel 57 und 58 über die Führung
 der Patientendossiers zu entsprechen.
-Art. 132
-...
 
-50
+49
 
 Gesundheitsgesetz
 
 821.0.1
 
+Art. 132
+...
 Art. 133
 
 Änderung bisherigen Rechts
@@ -2644,42 +2551,28 @@ a) Datenschutz
 Das Gesetz vom 25. November 1994 über den Datenschutz (SGF 17.1)
 wird wie folgt geändert:
 ...
-Art. 134
-
-b) Bekämpfung des Alkoholmissbrauchs
-
+Art. 134 b) Bekämpfung des Alkoholmissbrauchs
 Das Gesetz vom 7. Mai 1965 über den Kampf
 Alkoholmissbrauch (SGF 821.44.1) wird wie folgt geändert:
-...
-Art. 135
 
 gegen
 
 den
 
-c) Spitäler
-
+...
+Art. 135 c) Spitäler
 Das Spitalgesetz vom 23. Februar 1984 (SGF 822.0.1) wird wie folgt
 geändert:
 ...
-Art. 136
-
-d) Spitalexterne Krankenpflege und Familienhilfe
-
+Art. 136 d) Spitalexterne Krankenpflege und Familienhilfe
 Das Gesetz vom 27. September 1990 über die spitalexterne Krankenpflege
 und die Familienhilfe (SGF 823.1) wird wie folgt geändert:
 ...
-Art. 137
-
-Sonderheime für Behinderte oder Schwererziehbare
-
+Art. 137 Sonderheime für Behinderte oder Schwererziehbare
 Das Gesetz vom 20. Mai 1986 für Hilfe an Sonderheime für Behinderte und
 Schwererziehbare (SGF 834.1.2) wird wie folgt geändert:
 ...
-Art. 138
-
-Fürsorgerische Freiheitsentziehung
-
+Art. 138 Fürsorgerische Freiheitsentziehung
 Das Gesetz vom 26. November 1998 über die fürsorgerische
 Freiheitsentziehung (SGF 212.5.5) wird wie folgt geändert :
 ...
@@ -2688,18 +2581,15 @@ Art. 139
 Aufhebung bisherigen Rechts
 
 Das Sanitätsgesetz vom 6. Mai 1943 (SGF 821.0.1) wird aufgehoben.
-Art. 140
-
-Vollzug und Inkrafttreten
-
+Art. 140 Vollzug und Inkrafttreten
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
 bestimmt den Zeitpunkt des Inkrafttretens. 1)
-1) Datum des Inkrafttretens: 1. Januar 2001 (StRB 20.3.2000).
-
-51
+50
 
 Gesundheitsgesetz
 
 821.0.1
 
-52
+1) Datum des Inkrafttretens: 1. Januar 2001 (StRB 20.3.2000).
+
+51
