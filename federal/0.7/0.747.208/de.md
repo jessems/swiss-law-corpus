@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Europäisches Übereinkommen vom 26. Mai 2000 über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN) (mit V)"
 short: "ADN"
 lang: "de"
-version: "2011-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20110308/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20110308-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 1. Oktober 20101
 Schweizerische Beitrittsurkunde hinterlegt am 8. Februar 2011
 In Kraft getreten für die Schweiz am 8. März 2011
 
-(Stand am 8. März 2011)
+(Stand am 1. Januar 2013)
 
 Die Vertragsparteien,
 in dem Wunsche, gemeinsam einheitliche Prinzipien und Regeln aufzustellen mit
@@ -77,7 +77,8 @@ Art. 2
 Verordnung in der Anlage des Übereinkommens
 
 (1) Die Verordnung in der Anlage dieses Übereinkommens ist fester Bestandteil
-dieses Übereinkommens. Jeder Hinweis auf dieses Übereinkommen bedeutet gleichzeitig einen Hinweis auf die in der Anlage beigefügte Verordnung.
+dieses Übereinkommens.2 Jeder Hinweis auf dieses Übereinkommen bedeutet
+gleichzeitig einen Hinweis auf die in der Anlage beigefügte Verordnung.
 (2) Die beigefügte Verordnung umfasst:
 a.
 
@@ -105,6 +106,8 @@ Für die Anwendung dieses Übereinkommens bedeutet:
 
 2
 
+2
+
 a.
 
 «Schiff» ein Binnenschiff oder ein Seeschiff;
@@ -125,15 +128,20 @@ d.
 der Seeschifffahrtsstrassen auf dem Gebiet einer Vertragspartei, die nach
 dem innerstaatlichen Recht für die Befahrung mit Schiffen zugelassen sind;
 
-e.
-
-«Seeschifffahrtsstrassen» die Binnenwasserstrassen, die mit dem Meer verbunden sind, im Wesentlichen dem Verkehr mit Seeschiffen dienen und
-durch das innerstaatliche Recht als solche bestimmt sind;
+Die ADN-Verordnung wird in der AS nicht veröffentlicht. Sie wurde am 2. Okt. 2012 auf
+den 1. Jan. 2013 in Kraft gesetzt (AS 2012 7483). Sie kann beim Bundesamt für Verkehr,
+Mühlestrasse 6, 3063 Ittigen, gratis eingesehen oder im Internet unter
+www.bav.admin.ch/grundlagen abgerufen werden.
 
 Europäisches Übereinkommen über die internationale Beförderung
 von gefährlichen Gütern auf Binnenwasserstrassen (ADN)
 
 0.747.208
+
+e.
+
+«Seeschifffahrtsstrassen» die Binnenwasserstrassen, die mit dem Meer verbunden sind, im Wesentlichen dem Verkehr mit Seeschiffen dienen und
+durch das innerstaatliche Recht als solche bestimmt sind;
 
 f.
 
@@ -178,19 +186,19 @@ Rechte der Staaten
 Jede Vertragspartei behält das Recht, den Eingang von gefährlichen Gütern in ihr
 Hoheitsgebiet aus Gründen, die nicht die Sicherheit während der Fahrt betreffen, zu
 regeln oder zu verbieten.
+
+3
+
+0.747.208
 Art. 7
+
+Schifffahrt
 
 Sonderregelungen, Ausnahmegenehmigungen
 
 (1) Die Vertragsparteien behalten das Recht, für eine in der beigefügten Verordnung
 festgelegte befristete Dauer und sofern sich daraus keine Beeinträchtigung der
 Sicherheit ergibt, durch zweiseitige oder mehrseitige Sonderabkommen zu vereinbaren:
-3
-
-0.747.208
-
-Schifffahrt
-
 a.
 
 dass die gefährlichen Güter, deren internationale Beförderung nach diesem
@@ -235,19 +243,18 @@ dem Rhein (ADNR), der Verordnung über die Beförderung gefährlicher Güter auf
 der Donau (ADN-D) oder innerstaatlicher Verordnungen, welche die europäischen
 Vorschriften für die Beförderung von gefährlichen Gütern auf Binnenwasserstrassen
 in der Fassung der Anlage der Resolution Nr. 223 des Binnenverkehrsausschusses
-der Wirtschaftskommission für Europa oder in ihrer geänderten Fassung übernehmen, erteilt wurden, behalten ihre Gültigkeit gemäss der bis zum Zeitpunkt dieser
-Anwendung gültigen Rechtslage, insbesondere in Bezug auf ihre Anerkennung
-durch andere Vertragsparteien, bis zu ihrem Ablaufdatum. Darüber hinaus bleiben
-diese Zeugnisse für ein Jahr ab dem Zeitpunkt der Anwendung der beigefügten
-Verordnung gültig, wenn sie in dieser Zeit ablaufen. Die Gültigkeitsdauer darf
-
-4
+der Wirtschaftskommission für Europa oder in ihrer geänderten Fassung überneh4
 
 Europäisches Übereinkommen über die internationale Beförderung
 von gefährlichen Gütern auf Binnenwasserstrassen (ADN)
 
 0.747.208
 
+men, erteilt wurden, behalten ihre Gültigkeit gemäss der bis zum Zeitpunkt dieser
+Anwendung gültigen Rechtslage, insbesondere in Bezug auf ihre Anerkennung
+durch andere Vertragsparteien, bis zu ihrem Ablaufdatum. Darüber hinaus bleiben
+diese Zeugnisse für ein Jahr ab dem Zeitpunkt der Anwendung der beigefügten
+Verordnung gültig, wenn sie in dieser Zeit ablaufen. Die Gültigkeitsdauer darf
 jedoch in keinem Fall fünf Jahre nach dem Zeitpunkt der Anwendung der beigefügten Verordnung überschreiten.
 (2) Schiffe, die im Zeitpunkt der Anwendung der beigefügten Verordnung gemäss
 Artikel 11 Absatz 1 im Hoheitsgebiet einer Vertragspartei zur Beförderung von
@@ -277,13 +284,18 @@ Vertragsparteien
 (1) Die Mitgliedstaaten der Wirtschaftskommission für Europa, auf deren Gebiet
 sich Binnenwasserstrassen ohne Küstenstrecken befinden, die Bestandteil des Binnenschifffahrtsnetzes von internationaler Bedeutung sind, wie es im Europäischen
 Übereinkommen über die Hauptbinnenwasserstrassen von internationaler Bedeutung
-(AGN)2 definiert wird, können Vertragsparteien dieses Übereinkommens werden:
-
-2
-
+(AGN)3 definiert wird, können Vertragsparteien dieses Übereinkommens werden:
 a.
+3
 
 durch dessen endgültige Unterzeichnung;
+SR 0.747.207
+
+5
+
+0.747.208
+
+Schifffahrt
 
 b.
 
@@ -293,13 +305,6 @@ Genehmigung unterzeichnet haben;
 c.
 
 durch Hinterlegung einer Beitrittsurkunde.
-SR 0.747.207
-
-5
-
-0.747.208
-
-Schifffahrt
 
 (2) Das Übereinkommen liegt bis zum 31. Mai 2001 im Büro des Exekutivsekretärs
 der Wirtschaftskommission für Europa in Genf zur Unterzeichnung auf. Danach ist
@@ -340,10 +345,6 @@ während eines Zeitraums von zwölf Monaten in Folge auf unter fünf, wird diese
 Übereinkommen nach Ablauf dieses zwölfmonatigen Zeitraums unwirksam.
 (2) Für den Fall, dass ein weltweites Übereinkommen zur Regelung der multimodalen Gefahrgutbeförderung geschlossen werden sollte, werden alle Bestimmungen
 dieses Übereinkommens mit Ausnahme derjenigen, die ausschliesslich die Binnenschifffahrt, den Bau und die Ausrüstung der Schiffe, die Massengutbeförderungen
-oder Beförderungen mit Tankschiffen betreffen, die mit einer der Bestimmungen
-dieses weltweiten Übereinkommens im Widerspruch stehen, in den Beziehungen
-zwischen den Parteien dieses Übereinkommens, die Parteien des weltweiten Übereinkommens geworden sind, am Tag des Inkrafttretens dieses weltweiten Überein-
-
 6
 
 Europäisches Übereinkommen über die internationale Beförderung
@@ -351,7 +352,9 @@ von gefährlichen Gütern auf Binnenwasserstrassen (ADN)
 
 0.747.208
 
-kommens automatisch aufgehoben und ipso facto durch die entsprechenden Bestimmungen des weltweiten Übereinkommens ersetzt.
+oder Beförderungen mit Tankschiffen betreffen, die mit einer der Bestimmungen
+dieses weltweiten Übereinkommens im Widerspruch stehen, in den Beziehungen
+zwischen den Parteien dieses Übereinkommens, die Parteien des weltweiten Übereinkommens geworden sind, am Tag des Inkrafttretens dieses weltweiten Übereinkommens automatisch aufgehoben und ipso facto durch die entsprechenden Bestimmungen des weltweiten Übereinkommens ersetzt.
 Art. 14
 
 Erklärungen
@@ -386,13 +389,14 @@ Annahme-, Genehmigungs- oder Beitrittsurkunde abzugeben.
 (4) Jeder Staat, der eine Erklärung nach Absatz 3a oder 3b abgegeben hat, kann zu
 jedem späteren Zeitpunkt durch schriftliche Notifikation an den Generalsekretär der
 Vereinten Nationen erklären, dass dieses Übereinkommen ganz oder teilweise auf
-den in der nach Absatz 3a oder 3b abgegebenen Erklärung genannten Binnenwasserstrassen gilt. Das Übereinkommen wird für die in der Notifikation genannten Binnenwasserstrassen einen Monat nach Eingang dieser Notifikation beim Generalsekretär wirksam.
 7
 
 0.747.208
-Art. 15
 
 Schifffahrt
+
+den in der nach Absatz 3a oder 3b abgegebenen Erklärung genannten Binnenwasserstrassen gilt. Das Übereinkommen wird für die in der Notifikation genannten Binnenwasserstrassen einen Monat nach Eingang dieser Notifikation beim Generalsekretär wirksam.
+Art. 15
 
 Streitigkeiten
 
@@ -426,17 +430,14 @@ Art. 17
 Verwaltungsausschuss
 
 (1) Es wird ein Verwaltungsausschuss eingesetzt, der die Umsetzung dieses Übereinkommens prüft, alle dazu vorgeschlagenen Änderungen untersucht und Massnahmen für eine einheitliche Auslegung und Anwendung des genannten Übereinkommens erörtert.
-(2) Die Vertragsparteien sind Mitglieder des Verwaltungsausschusses. Der Verwaltungsausschuss kann beschliessen, dass die in Artikel 10 Absatz 1 genannten Staaten, die keine Vertragsparteien sind, andere Mitgliedstaaten der Wirtschaftskommission für Europa oder der Vereinten Nationen oder Vertreter internationaler
-zwischenstaatlicher oder nichtstaatlicher Organisationen bei der Behandlung sie
-interessierender Fragen als Beobachter an seinen Sitzungen teilnehmen können.
-
-8
+(2) Die Vertragsparteien sind Mitglieder des Verwaltungsausschusses. Der Verwaltungsausschuss kann beschliessen, dass die in Artikel 10 Absatz 1 genannten Staaten, die keine Vertragsparteien sind, andere Mitgliedstaaten der Wirtschaftskommis8
 
 Europäisches Übereinkommen über die internationale Beförderung
 von gefährlichen Gütern auf Binnenwasserstrassen (ADN)
 
 0.747.208
 
+sion für Europa oder der Vereinten Nationen oder Vertreter internationaler zwischenstaatlicher oder nichtstaatlicher Organisationen bei der Behandlung sie interessierender Fragen als Beobachter an seinen Sitzungen teilnehmen können.
 (3) Der Generalsekretär der Vereinten Nationen und der Generalsekretär der Zentralkommission für die Rheinschifffahrt leisten Sekretariatsdienste für den Verwaltungsausschuss.
 (4) Der Verwaltungsausschuss führt auf der ersten Sitzung in einem Jahr die Wahl
 seines (seiner) Vorsitzenden und seines (seiner) Stellvertretenden Vorsitzenden
@@ -610,7 +611,7 @@ veranlassen.
 Europäisches Übereinkommen über die internationale Beförderung
 von gefährlichen Gütern auf Binnenwasserstrassen (ADN)
 
-Geltungsbereich am 14. Februar 20113
+Geltungsbereich am 14. Februar 20114
 Vertragsstaaten
 
 Ratifikation
@@ -706,10 +707,10 @@ jener der Schweiz. Die französischen und englischen Texte können auf der Inter
 der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
-3
+4
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
-Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -718,7 +719,7 @@ Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 Schifffahrt
 
 Erklärungen
-Schweiz4
+Schweiz5
 Art. 14 Abs. 3 Bst. a
 Die Schweiz erklärt, dass dieses Übereinkommen nicht gilt:
 a.
@@ -734,11 +735,11 @@ Die Schweiz erklärt, dass die Anwendung dieses Übereinkommens auf dem Rhein
 unterhalb der Mittleren Rheinbrücke in Basel der Übereinstimmung mit den Verfahren nach den Statuten der Zentralkommission für die Rheinschifffahrt unterliegt.
 Infolgedessen sind die Bestimmungen des Übereinkommens und seiner Anlagen
 sowie deren Änderungen gemäss der Revidierten Rheinschifffahrtsakte vom
-17. Oktober 18685 zwischen Baden, Bayern, Frankreich, Hessen, den Niederlanden
+17. Oktober 18686 zwischen Baden, Bayern, Frankreich, Hessen, den Niederlanden
 und Preussen umzusetzen.
 
-4
 5
+6
 
 14
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Accord européen du 26 mai 2000 relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN) (avec R)"
 short: "ADN"
 lang: "fr"
-version: "2011-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20110308/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20110308-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 1er octobre 20101
 Instrument d’adhésion déposé par la Suisse le 8 février 2011
 Entré en vigueur pour la Suisse le 8 mars 2011
 
-(Etat le 8 mars 2011)
+(Etat le 1er janvier 2013)
 
 Les Parties Contractantes,
 désireuses d’établir d’un commun accord des principes et des règles uniformes aux
@@ -80,7 +80,7 @@ Art. 2
 
 Règlement annexé à l’Accord
 
-(1) Le Règlement annexé au présent Accord fait partie intégrante dudit accord.
+(1) Le Règlement annexé au présent Accord2 fait partie intégrante dudit accord.
 Toute référence au présent Accord implique en même temps une référence au
 Règlement annexé.
 (2) Le Règlement annexé comprend:
@@ -110,6 +110,8 @@ Aux fins du présent Accord, on entend:
 
 2
 
+2
+
 a)
 
 par «bateau», un bateau de navigation intérieure ou un navire de mer;
@@ -131,15 +133,21 @@ par «voies de navigation intérieures», l’ensemble des voies navigables int�
 Partie contractante qui sont ouvertes à la navigation des bateaux en vertu du
 droit national;
 
-e)
-
-par «voies de navigation maritime», les voies de navigation intérieures
-reliées à la mer, servant essentiellement au trafic des navires de mer et désignées comme telles en vertu du droit national;
+Ce R n’est pas publié au RO. Il peut être consulté gratuitement à l’Office fédéral des
+transports, Mühlestrasse 6, 3063 Ittigen, ou téléchargé sur le site
+www.bav.admin.ch/grundlagen.
+R modifié par la D du 2 oct. 2012 du Secrétaire général de l’ONU en application de
+l’art. 20 de l’ADN, en vigueur depuis le 1er janv. 2013 (RO 2012 7483).
 
 Accord européen relatif au transport international des marchandises
 dangereuses par voies de navigation intérieures (ADN)
 
 0.747.208
+
+e)
+
+par «voies de navigation maritime», les voies de navigation intérieures
+reliées à la mer, servant essentiellement au trafic des navires de mer et désignées comme telles en vertu du droit national;
 
 f)
 
@@ -188,19 +196,18 @@ Droit des Etats
 
 Chaque Partie contractante conserve le droit de réglementer ou d’interdire l’entrée
 sur son territoire de marchandises dangereuses pour des raisons autres que la sécurité au cours du transport.
+
+3
+
+0.747.208
 Art. 7
+
+Navigation intérieure
 
 Règles spéciales, dérogations
 
 (1) Les Parties contractantes conservent le droit de convenir, pour une période
 limitée fixée au Règlement annexé, par accords particuliers bilatéraux ou multilatéraux, et sous réserve que la sécurité ne soit pas compromise,
-
-3
-
-0.747.208
-
-Navigation intérieure
-
 a)
 
 que les marchandises dangereuses dont le présent Accord interdit le transport international pourront, sous certaines conditions, faire l’objet de transports internationaux sur leurs voies de navigation intérieures; ou
@@ -241,10 +248,6 @@ qu’annexées à la Résolution No 223 du Comité des transports intérieurs de
 d’application du Règlement annexé prévue au par. 1 de l’art. 11, demeurent valables
 jusqu’à leur expiration, dans les mêmes conditions, notamment en ce qui concerne
 leur reconnaissance par d’autres Etats, que celles qui prévalaient jusqu’à cette date
-d’application. En outre, ces certificats demeureront valables durant une période de
-un an à partir de la date d’application du Règlement annexé s’ils arrivent à expiration durant cette période. Toutefois, la durée de validité ne pourra en aucun cas
-dépasser cinq ans au-delà de la date d’application du Règlement annexé.
-
 4
 
 Accord européen relatif au transport international des marchandises
@@ -252,6 +255,9 @@ dangereuses par voies de navigation intérieures (ADN)
 
 0.747.208
 
+d’application. En outre, ces certificats demeureront valables durant une période de
+un an à partir de la date d’application du Règlement annexé s’ils arrivent à expiration durant cette période. Toutefois, la durée de validité ne pourra en aucun cas
+dépasser cinq ans au-delà de la date d’application du Règlement annexé.
 (2) Les bateaux qui, à la date d’application du Règlement annexé prévue au par. 1
 de l’art. 11, sont agréés pour le transport de marchandises dangereuses sur le territoire d’une Partie contractante et qui satisfont aux prescriptions du Règlement
 annexé, compte tenu, le cas échéant, de ses dispositions transitoires générales, peuvent obtenir un certificat d’agrément ADN suivant la procédure prévue par le
@@ -285,7 +291,10 @@ Parties contractantes
 desquels se trouvent des voies navigables, autres que celles formant un parcours
 côtier, qui font partie du réseau de voies navigables d’importance internationale tel
 que défini dans l’Accord européen sur les grandes voies navigables d’importance
-internationale (AGN)2 peuvent devenir Parties contractantes au présent Accord:
+internationale (AGN)3 peuvent devenir Parties contractantes au présent Accord:
+
+3
+
 a)
 
 en le signant définitivement;
@@ -295,22 +304,19 @@ b)
 en déposant un instrument de ratification, d’acceptation ou d’approbation
 après l’avoir signé sous réserve de ratification, d’acceptation ou d’approbation;
 
-c)
-
-en déposant un instrument d’adhésion.
-
-(2) L’Accord sera ouvert à la signature jusqu’au 31 mai 2001 au Bureau du Secrétaire exécutif de la Commission économique pour l’Europe à Genève. Après cette
-date, il sera ouvert à l’adhésion.
-2
-
 RS 0.747.207
 
 5
 
 0.747.208
+c)
 
 Navigation intérieure
 
+en déposant un instrument d’adhésion.
+
+(2) L’Accord sera ouvert à la signature jusqu’au 31 mai 2001 au Bureau du Secrétaire exécutif de la Commission économique pour l’Europe à Genève. Après cette
+date, il sera ouvert à l’adhésion.
 (3) Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion
 seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 Art. 11
@@ -347,18 +353,17 @@ Extinction
 (2) Dans le cas où un accord mondial portant réglementation du transport multimodal des marchandises dangereuses viendrait à être conclu, toute disposition du présent Accord, à l’exception de celles relevant exclusivement de la navigation intérieure, de la construction et de l’équipement des bateaux, du transport en vrac ou en
 bateaux-citernes, qui serait en contradiction avec l’une quelconque des dispositions
 de cet accord mondial serait, dans les rapports entre les Parties au présent Accord
-devenues Parties à l’accord mondial, et à dater du jour de l’entrée en vigueur de
-celui-ci, automatiquement abolie et remplacée ipso facto par la disposition y relative
-de l’accord mondial.
-
 6
 
 Accord européen relatif au transport international des marchandises
 dangereuses par voies de navigation intérieures (ADN)
 
-Art. 14
-
 0.747.208
+
+devenues Parties à l’accord mondial, et à dater du jour de l’entrée en vigueur de
+celui-ci, automatiquement abolie et remplacée ipso facto par la disposition y relative
+de l’accord mondial.
+Art. 14
 
 Déclarations
 
@@ -393,7 +398,6 @@ Secrétaire général de l’Organisation des Nations Unies que le présent Acco
 applicable à tout ou partie des voies de navigation intérieures visées par la déclaration faite selon les par. 3a ou 3b. L’Accord sera applicable aux voies de navigation
 intérieures mentionnées dans la notification un mois après la réception de cette
 notification par le Secrétaire général.
-
 7
 
 0.747.208
@@ -595,17 +599,16 @@ et tous les Etats visés au par. 1 de l’art. 10, sera convoquée par le Secré
 de la Commission économique pour l’Europe si, dans un délai de six mois à compter
 de la date à laquelle le Secrétaire général de l’Organisation des Nations Unies aura
 communiqué la notification, un quart au moins des Parties contractantes lui signifient leur assentiment à la demande.
-
+(2) Indépendamment de la procédure visée aux art. 19 et 20, une conférence de
+révision à laquelle seront invités toutes les Parties contractantes et tous les Etats
+visés au par. 1 de l’art. 10 sera convoquée également par le Secrétaire exécutif de la
+Commission économique pour l’Europe dès notification écrite d’une requête à cet
 11
 
 0.747.208
 
 Navigation intérieure
 
-(2) Indépendamment de la procédure visée aux art. 19 et 20, une conférence de
-révision à laquelle seront invités toutes les Parties contractantes et tous les Etats
-visés au par. 1 de l’art. 10 sera convoquée également par le Secrétaire exécutif de la
-Commission économique pour l’Europe dès notification écrite d’une requête à cet
 effet du Comité d’administration. Le Comité d’administration décidera s’il y a lieu
 de formuler une telle requête à la majorité de ses membres présents et votants dans
 le Comité.
@@ -633,6 +636,13 @@ Le Secrétaire général de la Commission centrale pour la navigation du Rhin es
 invité à établir une traduction du Règlement annexé en langue allemande.
 (Suivent les signatures)
 
+12
+
+Accord européen relatif au transport international des marchandises
+dangereuses par voies de navigation intérieures (ADN)
+
+0.747.208
+
 Champ d’application le 14 février 2011
 Etats parties
 
@@ -644,43 +654,6 @@ Autriche*
 Bulgarie
 Croatie
 France*
-
-31 janvier
-9 novembre
-7 mars
-4 mars
-3 avril
-
-12
-
-Entrée en vigueur
-
-2008
-2004 A
-2006
-2009
-2008
-
-29 février
-29 février
-29 février
-4 avril
-3 mai
-
-2008
-2008
-2008
-2009
-2008
-
-Accord européen relatif au transport international des marchandises
-dangereuses par voies de navigation intérieures (ADN)
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
 Hongrie
 Luxembourg*
 Moldova
@@ -693,6 +666,11 @@ Slovaquie
 Suisse*
 Ukraine*
 
+31 janvier
+9 novembre
+7 mars
+4 mars
+3 avril
 4 mai
 24 mai
 19 février
@@ -707,10 +685,13 @@ Ukraine*
 
 *
 
-0.747.208
-
 Entrée en vigueur
 
+2008
+2004 A
+2006
+2009
+2008
 2004 A
 2007
 2008
@@ -723,6 +704,11 @@ Entrée en vigueur
 2011 A
 2010 A
 
+29 février
+29 février
+29 février
+4 avril
+3 mai
 29 février
 29 février
 19 mars
@@ -738,6 +724,11 @@ Entrée en vigueur
 2008
 2008
 2008
+2009
+2008
+2008
+2008
+2008
 2008
 2010
 2009
@@ -749,7 +740,7 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la
-Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site
+Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site
 Internet des Nations Unies : http://treaties.un.org/ ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 
@@ -760,7 +751,7 @@ international public (DDIP), Section des traités internationaux, 3003 Berne.
 Navigation intérieure
 
 Déclarations
-Suisse3
+Suisse4
 Art. 14, par. 3, let. a
 La Suisse déclare que ledit accord n’est pas applicable:
 a.
@@ -777,10 +768,10 @@ La Suisse déclare que l’application dudit accord sur le Rhin en aval du pont
 prévues par le statut de la Commission Centrale pour la Navigation du Rhin. Par
 conséquent, les dispositions de l’Accord et de ses annexes ainsi que les modifications ad hoc doivent être mises en oeuvre conformément à la Convention révisée
 pour la navigation du Rhin, signée à Mannheim le 17 octobre 1868, entre le GrandDuché de Bade, la Bavière, la France, le Grand-Duché de Hesse, les Pays-Bas et la
-Prusse4.
+Prusse5.
 
-3
 4
+5
 
 14
 
