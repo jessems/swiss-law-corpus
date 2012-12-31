@@ -3,790 +3,551 @@ jurisdiction: "GL"
 number: "V A/11/1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/36124/de"
+version: "2013-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/11/1/versions/2531/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7223"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Glarus
-1995
 
 V A/11/1
 
 Polizeigesetz des Kantons Glarus
+
+Vom 06.05.2007 (Stand 01.01.2013)
+
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
-I. Allgemeine Bestimmungen
-Art. 1
-Geltungsbereich
-1 Dieses Gesetz bestimmt die Aufgaben und regelt die Rechte und Pflichten
-
-der Kantonspolizei.
-2 Die polizeiliche Tätigkeit im Rahmen der Strafverfolgung richtet sich nach
-den Vorschriften der Strafprozessordnung.
-Art. 2
-Aufgaben
-1 Die Kantonspolizei erfüllt insbesondere folgende Aufgaben:
-
-a. Sie sorgt mit präventiven Massnahmen für die Gewährleistung der öffentlichen Sicherheit und Ordnung.
-b. Sie trifft Massnahmen zur Verhinderung von Straftaten.
-c. Sie trifft Massnahmen zur Erhöhung der Verkehrssicherheit und Verhinderung von Unfällen im Strassenverkehr und auf öffentlichen Gewässern.
-d. Sie trifft Massnahmen, um unmittelbar drohende Gefahren für die öffentliche Sicherheit und Ordnung sowie für Mensch, Tier, Gegenstände und
-Umwelt abzuwehren und eingetretene Störungen zu beseitigen.
-e. Sie hilft Menschen, die unmittelbar an Leib und Leben bedroht oder
-anderweitig in Not sind.
-f. Sie erfüllt die Aufgaben der Strafverfolgung, die ihr durch die Strafprozessordnung zugewiesen sind.
-g. Sie trifft bereits vor der Aufnahme der Tätigkeit im Rahmen der Strafverfolgung oder zur Gefahrenabwehr die notwendigen Abklärungen.
-h. Sie stellt die Einsatzleitung sicher, wenn ein Unfall oder Notfallereignis
-den Einsatz von Polizei, Feuerwehr und weiteren Organisationen erfordert.
-i. Sie erfüllt weitere ihr durch die Gesetzgebung übertragene Aufgaben.
-2 Der Schutz privater Rechte obliegt der Kantonspolizei nur dann, wenn
-deren Bestand glaubhaft gemacht wird, wenn gerichtlicher Schutz nicht
-rechtzeitig zu erlangen ist und wenn ohne polizeiliche Hilfe die Ausübung
-des Rechts vereitelt oder wesentlich erschwert werden könnte.
-3 Die Erfüllung von Aufgaben im Bereich des präventiven Bundesstaatsschutzes richtet sich nach Bundesrecht. Der Regierungsrat regelt die organisatorischen Einzelheiten in der Verordnung.
-
-1. 7. 2010 – 35
-
-1
-
-V A/11/1
-
-Polizeigesetz
-
-Art. 3
-Vollzugshilfe
-1 Die Kantonspolizei leistet anderen Behörden und Verwaltungsstellen auf
-
-Ersuchen hin Vollzugshilfe, soweit die polizeiliche Mithilfe gesetzlich vorgesehen oder zur Durchsetzung der Rechtsordnung erforderlich ist.
-2 Gesuche sind schriftlich zu stellen. In dringenden Fällen kann das Gesuch
-mündlich gestellt werden. Es ist jedoch unverzüglich schriftlich zu bestätigen.
-3
-Die Rechtmässigkeit der Massnahmen, für die Vollzugshilfe geleistet werden soll, richtet sich nach dem Recht der ersuchenden Behörde, die Durchführung der Massnahme nach dem für die Kantonspolizei geltenden Recht.
-Art. 4
-Information der Öffentlichkeit
-Die Kantonspolizei informiert die Öffentlichkeit über Ereignisse, die von
-öffentlichem Interesse sind, soweit keine übergeordneten Interessen bzw.
-besonderen Bestimmungen entgegenstehen.
-Art. 5
-Zusammenarbeit
-1
-Die Kantonspolizei arbeitet mit den Polizei- und Sicherheitsbehörden der
-Kantone, des Bundes und des Auslands unmittelbar zusammen.
-2
-Die Genehmigung von mit dem Bund, den Kantonen oder dem Ausland
-ausgehandelten Konkordaten und Verträgen über die polizeiliche Zusammenarbeit und den grenzüberschreitenden Polizeieinsatz erfolgt nach Massgabe der Kantonsverfassung.
-3 Der Regierungsrat kann in besonderen Lagen andere Kantone, den Bund
-oder das Ausland um Unterstützung ersuchen oder den Einsatz der Kantonspolizei in anderen Kantonen, dem Bund oder dem Ausland anordnen.
-4
-Bei hoher zeitlicher und sachlicher Dringlichkeit kann das Polizeikommando die notwendigen Anordnungen treffen; davon ausgenommen ist die
-Anordnung eines Einsatzes in das Ausland. Es hat das zuständige Departement hiervon sofort in Kenntnis zu setzen.
-
-II. Grundsätze polizeilichen Handelns
-Art. 6
-Gesetzmässigkeit
-Die Kantonspolizei ist bei der Erfüllung ihrer Aufgaben an die Rechtsordnung gebunden.
-2
-
-Polizeigesetz
-
-V A/11/1
-
-Art. 7
-Verhältnismässigkeit
-1
-
-Polizeiliches Handeln muss zur Erfüllung der polizeilichen Aufgaben
-geeignet und notwendig sein.
-2 Von mehreren geeigneten Massnahmen oder Zwangsmitteln hat die Kantonspolizei diejenigen zu treffen, welche die betroffene Person und die
-Allgemeinheit voraussichtlich am wenigsten beeinträchtigt.
-3
-Eine Massnahme oder der polizeiliche Zwang darf nicht zu einem Nachteil
-führen, der zum verfolgten Zweck in einem vorher erkennbaren Missverhältnis steht.
-4 Eine Massnahme ist aufzuheben oder der polizeiliche Zwang ist zu
-beenden, wenn der Zweck erreicht ist oder sich zeigt, dass dieser nicht
-mehr erreicht werden kann.
-Art. 8
-Polizeiliche Generalklausel
-Die Kantonspolizei trifft im Einzelfall auch ohne besondere gesetzliche
-Grundlage unaufschiebbare Massnahmen, um unmittelbar drohende erhebliche Gefahren oder eingetretene erhebliche Störungen für die öffentliche
-Sicherheit und Ordnung sowie für Mensch, Tier, Gegenstände und Umwelt
-abzuwehren oder zu beseitigen.
-Art. 9
-Adressaten polizeilichen Handelns
-1
-Polizeiliches Handeln richtet sich gegen diejenige Person, die unmittelbar
-die öffentliche Sicherheit und Ordnung stört oder gefährdet oder die für das
-störende oder gefährdende Verhalten einer dritten Person verantwortlich ist.
-2 Geht eine Störung oder Gefährdung der öffentlichen Sicherheit und Ordnung unmittelbar von einem Tier oder einem Gegenstand aus, richtet sich
-das polizeiliche Handeln gegen das Tier oder den Gegenstand sowie gegen
-die Person, die die tatsächliche oder rechtliche Herrschaft über das Tier
-oder den Gegenstand ausübt.
-3
-Das polizeiliche Handeln darf sich gegen eine andere Person richten, wenn
-a. eine erhebliche Störung oder eine unmittelbar drohende erhebliche
-Gefahr abzuwehren ist,
-b. Massnahmen gegen den Störenden nicht rechtzeitig möglich oder
-erfolgsversprechend sind und
-c. es der betroffenen Person zumutbar ist.
-
-1. 7. 2007– 32
-
-3
-
-V A/11/1
-
-Polizeigesetz
-
-Art. 10
-Ausweispflicht
-Polizeiangehörige haben sich, soweit es die Umstände zulassen, bei jeder
-Amtshandlung auszuweisen, uniformierte Polizeiangehörige nur auf Verlangen.
-Art. 11
-Dokumentation
-Die Kantonspolizei dokumentiert ihr Handeln angemessen.
-
-III. Polizeiliche Massnahmen
-Art. 12
-Personenkontrolle, Identitätsfeststellung
-1 Die Kantonspolizei darf zur Erfüllung ihrer Aufgaben eine Person anhalten,
-
-deren Identität feststellen und abklären, ob nach ihr, nach Fahrzeugen oder
-anderen Gegenständen, die sie bei sich hat, gefahndet wird.
-2
-Die angehaltene Person ist verpflichtet, Angaben zur Person zu machen,
-mitgeführte Ausweis- und Bewilligungspapiere vorzuzeigen und zu diesem
-Zweck Behältnisse und Fahrzeuge zu öffnen.
-3
-Die Kantonspolizei darf die Person zu einer Polizeidienststelle bringen,
-wenn die Abklärungen gemäss Absatz 1 vor Ort nicht eindeutig oder nur mit
-Schwierigkeiten vorgenommen werden können oder wenn zweifelhaft ist, ob
-die Angaben richtig oder die Ausweis- und Bewilligungspapiere echt sind.
-Art. 13
-Erkennungsdienstliche Massnahmen
-1 Die
-
-Kantonspolizei darf erkennungsdienstliche Massnahmen an einer
-Person vornehmen, wenn
-a. deren Identität sich auf andere Weise nicht oder nur mit erheblichen
-Schwierigkeiten feststellen lässt;
-b. sie zu einer unbedingten Freiheitsstrafe verurteilt oder gegen sie eine
-freiheitsentziehende sichernde Massnahme verhängt wurde;
-c. sie der Begehung eines Vergehens oder Verbrechens verdächtigt und
-deshalb festgenommen oder verhaftet wurde;
-d. sie sich in Auslieferungshaft befindet oder gegen sie administrative
-Entfernungs- und Fernhaltemassnahmen verhängt wurden;
-e. berechtigter Grund zur Annahme besteht, dass solche Massnahmen zur
-Aufklärung von Verbrechen und Vergehen notwendig sind;
-f. deren erkennungsdienstliche Behandlung zu Vergleichszwecken erforderlich ist.
-4
-
-Polizeigesetz
-
-V A/11/1
-
-2 Erkennungsdienstliche Massnahmen umfassen insbesondere die Abnahme
-
-von Finger- und Handflächenabdrücken, die Feststellung äusserer körperlicher Merkmale, Messungen, fotografische Aufnahmen, Handschriften- und
-Stimmproben sowie DNA-Proben nach den Vorschriften des Bundes.
-Art. 14
-Befragung, Vorladung, Vorführung
-1 Die Kantonspolizei darf Personen im Rahmen der polizeilichen Aufgabenerfüllung befragen. Sie hat die Personen über den Grund dieser Massnahme
-in Kenntnis zu setzen und sie über ihre Rechte zu belehren.
-2 Sie darf eine Person unter Hinweis auf den Gegenstand für Identitätsfeststellungen, erkennungsdienstliche Massnahmen und Befragungen
-schriftlich oder mündlich vorladen.
-3 Leistet eine Person einer polizeilichen Vorladung ohne hinreichenden
-Grund nicht Folge oder ist ernsthaft zu befürchten, sie werde nicht
-erscheinen, darf die Kantonspolizei sie vorführen. Auf die Möglichkeit der
-Vorführung ist, sofern keine besonderen Umstände vorliegen, vorgängig
-hinzuweisen.
-Art. 15
-Wegweisung, Fernhaltung
-1
-Die Kantonspolizei darf eine Person vorübergehend von einem Ort wegweisen oder vorübergehend fernhalten, wenn
-a. sie oder eine Ansammlung von Personen, der sie angehört, die öffentliche
-Sicherheit und Ordnung gefährdet;
-b. sie oder eine Ansammlung von Personen, der sie angehört, Dritte erheblich belästigt, gefährdet oder unberechtigterweise an der bestimmungsgemässen Nutzung des öffentlich zugänglichen Raumes hindert;
-c. sie oder eine Ansammlung von Personen, der sie angehört, Einsatzkräfte
-wie Polizei, Feuerwehr oder Rettungsdienste bei der Aufgabenerfüllung
-behindert oder gefährdet;
-d. sie selber ernsthaft und unmittelbar gefährdet ist.
-Art. 16*
-Wegweisung und Zutrittsverbot bei häuslicher Gewalt
-1 Die Kantonspolizei darf eine Person, zum Schutz von anderen Personen
-gegen Gewalt, Drohungen oder Nachstellungen vorläufig aus deren
-Wohnung und deren unmittelbaren Umgebung wegweisen oder ihr den
-Zutritt verbieten.
-2 Nachdem der weggewiesenen Person die Gelegenheit gegeben wurde, die
-notwendigen Gegenstände des persönlichen Bedarfs mitzunehmen, nimmt
-die Polizei ihr nötigenfalls die Haus- bzw. Wohnungsschlüssel oder dergleichen ab. Die weggewiesene Person hat der Polizei eine Zustelladresse
-anzugeben.
-1. 7. 2010 – 35
-
-5
-
-V A/11/1
-
-Polizeigesetz
-
-3 Die
-
-Polizei informiert die weggewiesene Person über den räumlichen
-Bereich, auf welchen sich Wegweisung und Zutrittsverbot beziehen und
-über die Folgen der Missachtung der Wegweisung und des Zutrittsverbotes
-gemäss Artikel 292 Strafgesetzbuch. Des Weiteren hat die Polizei die
-gefährdete Person über den unmittelbaren Fortgang des Verfahrens und
-über geeignete Beratungsstellen aufzuklären.
-4 . . . . . .**
-Art. 16 a
-Verfahren in Fällen häuslicher Gewalt
-1
-
-Jede weggewiesene Person ist innert fünf Tagen nach der polizeilichen
-Wegweisung vom Zwangsmassnahmengericht einzuvernehmen, welches
-bis zum Ablauf dieser Frist über Aufhebung, Abänderung oder Verlängerung
-der Wegweisungsmassnahmen zu entscheiden hat. Die Wegweisung kann
-höchstens um zehn Tage verlängert werden.
-2
-Das Zwangsmassnahmengericht erlässt unter Hinweis auf die Straffolgen
-nach Artikel 292 StGB einen schriftlich begründeten Entscheid und informiert die weggewiesene Person über geeignete Beratungs- und Therapieangebote. Erscheint diese nicht zur Einvernahme, ist aufgrund der Aktenlage zu entscheiden. Fallen Vormundschaftsmassnahmen in Betracht, bringt
-das Zwangsmassnahmengericht die Wegweisung der zuständigen Vormundschaftsbehörde unverzüglich zur Kenntnis.
-3
-Das Zwangsmassnahmengericht informiert die gefährdete Person und die
-Kantonspolizei umgehend über den Inhalt und die Dauer der Wegweisungsverfügung, über die Folgen von deren Missachtung durch die weggewiesene Person, über geeignete Beratungsstellen und über die rechtlichen
-Möglichkeiten, insbesondere über die Möglichkeit der Anrufung des Zivilrichters.
-4 Einer allfälligen Beschwerde gegen die Entscheidung des Zwangsmassnahmengerichts betreffend die Wegweisungsmassnahmen kommt keine
-aufschiebende Wirkung zu.
-Art. 16 b
-Verlängerung der Wegweisung und des Zutrittsverbotes bei häuslicher
-Gewalt
-1
-
-Ersucht die gefährdete Person vor Ablauf der vom Zwangsmassnahmengericht angesetzten Wegweisungsdauer, längstens jedoch innert fünf Tagen
-nach Zustellung der Wegweisungsverfügung des Zwangsmassnahmengerichts, auf dem zivilrechtlichen Weg um Anordnung von Schutzmassnahmen nach den Artikeln 28 ff., 137 oder 175 ff. ZGB, verlängern sich die Wegweisung und das Zutrittsverbot bis zum zivilrichterlichen Entscheid, längstens jedoch um zehn Tage.
-** Aufgehoben LG 2. Mai 2010 per 1. Januar 2011
-
-6
-
-Polizeigesetz
-
-V A/11/1
-
-2 Der Zivilrichter teilt den Betroffenen, dem Zwangsmassnahmengericht und
-
-der Kantonspolizei unverzüglich den Eingang des Gesuches und die Verlängerung der Wegweisung mit.
-Art. 16 c
-Anwendbares Verfahrensrecht
-Für das Verfahren bei der Wegweisung kommen im Übrigen die Bestimmungen der StPO sinngemäss zur Anwendung.
-Art. 17
-Polizeigewahrsam
-1 Die Kantonspolizei darf eine Person vorübergehend in polizeilichen
-Gewahrsam nehmen, wenn
-a. dies zum Schutz dieser oder einer anderen Person gegen eine Gefahr für
-die physische, psychische oder sexuelle Unversehrtheit sowie für die
-Verhinderung oder Beseitigung einer erheblichen Gefährdung der öffentlichen Sicherheit und Ordnung erforderlich ist;
-b. dies zur Verhinderung der unmittelbar bevorstehenden Begehung oder
-Fortsetzung einer erheblichen Straftat erforderlich ist;
-c. sie sich dem Vollzug einer Freiheitsstrafe oder einer freiheitsentziehenden
-Massnahme durch Flucht entzogen hat oder entziehen will;
-d. dies zur Sicherstellung des Vollzugs einer durch die zuständige Behörde
-angeordneten Wegweisung, Fernhaltung, Vor-, Zu- oder Rückführung
-erforderlich ist.
-2
-Die in Gewahrsam genommene Person ist von der Kantonspolizei über
-den Grund dieser Massnahme in Kenntnis zu setzen und über ihre Rechte
-zu belehren.
-3 Die Person darf nicht länger als unbedingt notwendig in polizeilichem
-Gewahrsam gehalten werden, höchstens jedoch 24 Stunden.
-
-Art. 18
-Ausschreibung
-1 Die Kantonspolizei darf eine Person, deren Aufenthaltsort unbekannt ist,
-
-ausschreiben, wenn
-a. die Voraussetzungen für eine Vor- oder Zuführung oder den polizeilichen
-Gewahrsam gegeben sind;
-b. sie sich dem Vollzug einer Freiheitsstrafe oder einer freiheitsentziehenden
-Massnahme entzieht;
-c. sie vermisst wird;
-d. begründeter Verdacht besteht, sie werde ein schweres Verbrechen
-begehen oder bereite ein solches vor;
-e. ihr amtliche Dokumente polizeilich zugestellt werden müssen.
-2 Die Art der Ausschreibung richtet sich nach den konkreten Bedürfnissen.
-1. 7. 2010 – 35
-
-7
-
-V A/11/1
-
-Polizeigesetz
-
-Art. 19
-Zuführung unmündiger, entmündigter, eingewiesener Personen
-Die Kantonspolizei darf unmündige, entmündigte oder in eine Anstalt eingewiesene Personen, die sich der elterlichen oder der behördlichen Aufsicht
-entzogen haben, den Erziehungsberechtigten, der zuständigen Behörde
-oder Anstalt zuführen.
-Art. 20
-Durchsuchen von Personen
-1
-
-Die Durchsuchung von Personen umfasst das Suchen nach Gegenständen
-oder Spuren in oder an der Kleidung von Personen, an der Körperoberfläche
-oder in den ohne Hilfsmittel einsehbaren Körperöffnungen.
-2
-Die Kantonspolizei darf eine Person durchsuchen, wenn
-a. dies zum Schutz von Angehörigen der Kantonspolizei oder Dritter oder
-von Gegenständen von namhaftem Wert erforderlich ist;
-b. Gründe für einen polizeilichen Gewahrsam dieser Person gegeben sind;
-c. der Verdacht besteht, dass sie sicherzustellende Gegenstände bei sich
-hat;
-d. es zur Feststellung ihrer Identität erforderlich ist;
-e. sie sich in einem die freie Willensbetätigung ausschliessenden Zustand
-oder in hilfloser Lage befindet und die Durchsuchung zu ihrem Schutz
-erforderlich ist.
-3
-Die Durchsuchung ist von einer Person gleichen Geschlechts vorzunehmen, es sei denn, die Massnahme ertrage keinen Aufschub.
-4
-Für weitergehende körperliche Untersuchungen beauftragt die Kantonspolizei medizinisches Fachpersonal.
-Art. 21
-Durchsuchen von Gegenständen
-1 Die Kantonspolizei darf Fahrzeuge, Behältnisse und andere Gegenstände
-öffnen und durchsuchen wenn,
-a. sie sich bei einer Person befinden, die gemäss Artikel 20 durchsucht
-werden darf;
-b. dies zum Schutz von Angehörigen der Kantonspolizei oder Dritter erforderlich ist;
-c. der Verdacht besteht, dass sich eine Person darin befindet, die in Gewahrsam genommen werden darf oder hilflos ist;
-d. der Verdacht besteht, dass sich in ihnen Tiere oder Gegenstände befinden, die sicherzustellen sind;
-e. dies zur Ermittlung der Berechtigung an Tieren, Fahrzeugen oder anderen
-Gegenständen erforderlich ist.
-2 Die Massnahme wird wenn möglich in Gegenwart einer Person durchgeführt, die die Sachherrschaft ausübt.
-
-8
-
-Polizeigesetz
-
-V A/11/1
-
-3 Erfolgt
-
-die Massnahme in Abwesenheit einer solchen Person, wird ein
-Protokoll erstellt.
-Art. 22
-Betreten von nicht öffentlichen Grundstücken
-Wenn es zur Erfüllung der polizeilichen Aufgaben notwendig ist, darf die
-Kantonspolizei nicht öffentlich zugängliche Grundstücke betreten.
-Art. 23
-Betreten und Durchsuchen von nicht öffentlichen Räumlichkeiten
-1
-Die Kantonspolizei darf nicht öffentlich zugängliche Räumlichkeiten ohne
-Einwilligung von berechtigten Personen nur betreten und durchsuchen,
-wenn
-a. dies zur Abwehr einer gegenwärtigen erheblichen Gefahr für Leib und
-Leben oder die Freiheit einer Person notwendig ist;
-b. der Verdacht besteht, dass sich dort eine Person befindet, die in Gewahrsam zu nehmen ist;
-c. dies zum Schutz von Tieren oder Gegenständen von namhaftem Wert
-notwendig ist.
-2
-Die Massnahme wird wenn möglich in Gegenwart der Person durchgeführt, die die Sachherrschaft ausübt. Es wird ein Protokoll erstellt.
-
-Art. 24
-Sicherstellen von Tieren, Gegenständen
-1 Die Kantonspolizei darf Tiere und Gegenstände sicherstellen,
-a. um eine Gefahr für die öffentliche Sicherheit und Ordnung abzuwehren;
-b. um die Person, die das Eigentum oder den rechtmässigen Besitz daran
-hat, vor Verlust oder Beschädigung zu schützen.
-2 Sobald die Voraussetzungen für die Sicherstellung weggefallen sind, hat
-die Kantonspolizei das Tier oder den Gegenstand zurückzugeben. Die
-Rückgabe darf von der Zahlung der Kosten abhängig gemacht werden.
-3 Erheben mehrere Personen Anspruch darauf oder ist die Berechtigung
-einer Person aus anderen Gründen zweifelhaft, so setzt ihnen die Kantonspolizei Frist zur gerichtlichen Klage an. Nach unbenutztem Ablauf dieser
-Frist gibt sie das Tier oder den Gegenstand der Person zurück, bei welcher
-die Sicherstellung erfolgte.
-4 Kann ein Tier weder zurückgegeben noch anderweitig platziert werden,
-entscheidet die Kantonspolizei über das weitere Vorgehen unter Beizug des
-Kantonstierarztes.
-5 Werden die sichergestellten Gegenstände trotz Aufforderung mit Fristansetzung nicht abgeholt, erhebt darauf niemand Anspruch, sind die Gegenstände schneller Wertverminderung ausgesetzt oder ist ihre Aufbewahrung
-
-1. 7. 2010 – 35
-
-9
-
-V A/11/1
-
-Polizeigesetz
-
-mit erheblichen Kosten oder Schwierigkeiten verbunden, dürfen sie verwertet oder, wenn eine Verwertung nicht möglich ist, vernichtet werden.
-Art. 25
-Überwachung
-Die Kantonspolizei darf zur Erfüllung ihrer Aufgaben allgemein zugängliche
-Orte mit technischen Geräten offen oder verdeckt überwachen und soweit
-notwendig Bild- und Tonaufnahmen machen.
-Art. 26
-Polizeiliche Berichte
-1
-
-Auf Gesuch der zuständigen Behörden oder Verwaltungsstellen erstellt die
-Kantonspolizei Berichte zur Person, wenn
-a. das Gesetz dies ausdrücklich vorsieht;
-b. die ersuchende Stelle zur Erfüllung ihrer gesetzlichen Aufgaben auf die
-Informationen angewiesen ist und sie diese weder von der betroffenen
-Person noch durch andere eigene Erhebungen erhalten kann.
-2 Das Gesuch hat den Zweck des Informationsberichtes, die gesetzliche
-Grundlage und die Art der verlangten Information zu enthalten.
-3
-Die Kantonspolizei tätigt Erhebungen bei Behörden, bei Verwaltungsstellen
-und bei der betroffenen Person. Dritte werden nur ausnahmsweise und mit
-ausdrücklichem Auftrag der ersuchenden Stelle befragt.
-4
-Die Berichte müssen sachlich sein. Sie enthalten Wahrnehmungen, Feststellungen und Tatsachen, hingegen keine Wertungen und Meinungsäusserungen.
-
-IV. Polizeilicher Zwang
-Art. 27
-Grundsatz
-1 Die
-
-Kantonspolizei darf zur Erfüllung ihrer Aufgaben im Rahmen der
-Verhältnismässigkeit unmittelbaren Zwang gegen Personen, Tiere und
-Gegenstände anwenden und geeignete Hilfsmittel einsetzen.
-2
-Soweit es die Umstände zulassen, ist die Anwendung unmittelbaren
-Zwangs vorher deutlich anzudrohen.
-Art. 28
-Fesselung
-1
-
-Die Kantonspolizei darf eine Person fesseln, wenn sie Widerstand gegen
-polizeiliche Anordnungen leistet oder die Gefahr droht, dass sie
-a. andere Personen angreift, Tiere verletzt, Gegenstände beschädigt oder
-solche einer Sicherstellung entzieht;
-10
-
-Polizeigesetz
-
-V A/11/1
-
-b. flieht, andere Personen befreit oder selbst befreit wird;
-c. sich tötet oder verletzt.
-2
-Bei Transporten dürfen Personen aus Sicherheitsgründen gefesselt
-werden.
-Art. 29
-Einsatz von Waffen
-1 Wenn andere verfügbare Mittel nicht ausreichen, darf die Kantonspolizei
-zur Erfüllung ihrer Aufgaben in einer den Umständen angemessenen Weise
-von der Schusswaffe oder einer anderen Waffe Gebrauch machen, wenn
-a. Angehörige der Kantonspolizei oder andere Personen in gefährlicher
-Weise angegriffen oder mit einem gefährlichen Angriff unmittelbar bedroht
-werden;
-b. dienstliche Aufgaben nicht anders als durch Waffengebrauch erfüllt werden können, insbesondere
-1. wenn Personen, die ein schweres Verbrechen oder ein schweres Vergehen begangen haben oder eines solchen dringend verdächtigt sind,
-sich der Festnahme oder einer bereits vollzogenen Verhaftung durch
-Flucht zu entziehen versuchen;
-2. wenn sie aufgrund erhaltener Informationen oder aufgrund eigener
-Feststellungen annehmen darf oder muss, dass Personen für andere
-eine unmittelbar drohende Gefahr für Leib und Leben darstellen und
-sich diese der Festnahme oder einer bereits vollzogenen Verhaftung
-durch Flucht zu entziehen versuchen;
-3. zur Befreiung von Geiseln;
-4. zur Verhinderung eines unmittelbar drohenden schweren Verbrechens
-oder schweren Vergehens an Einrichtungen, die der Allgemeinheit
-dienen oder die für die Allgemeinheit wegen ihrer Verletzlichkeit eine
-besondere Gefahr darstellen.
-2
-Dem Schusswaffengebrauch muss eine deutliche Warnung vorausgehen,
-sofern der Zweck und die Umstände es zulassen. Ein Warnschuss darf
-nur abgegeben werden, sofern die Umstände die Wirkung des Warnrufes
-vereiteln.
-3 Der durch den Gebrauch der Waffe verletzten Person ist die nötige Hilfe zu
-leisten.
-4 Über den Gebrauch der Waffe ist dem Polizeikommando unverzüglich
-Meldung zu erstatten.
-
-1. 7. 2010 – 35
-
-11
-
-V A/11/1
-
-Polizeigesetz
-
-V. Polizeiliche Daten
-Art. 30
-Grundsatz
-1
-Soweit dieses Gesetz und seine Ausführungsbestimmungen nichts
-anderes regeln, gelten die Bestimmungen des Datenschutzgesetzes1).
-2
-Die Kantonspolizei darf zur Erfüllung ihrer Aufgaben und zur Führung ihrer
-Geschäftskontrolle Daten bearbeiten und dazu geeignete Datenbearbeitungssysteme betreiben.
-3
-Vorbehältlich besonderer Bestimmungen dürfen Personendaten nur solange
-aufbewahrt werden, als dies erforderlich ist.
-
-Art. 31
-Datenweitergabe
-1
-Die Kantonspolizei darf Personendaten an Dritte weiterleiten, wenn dies
-gesetzlich vorgesehen oder erforderlich ist für
-a. die Erfüllung der jeweiligen öffentlichen Aufgabe;
-b. den Schutz der Empfängerinnen oder Empfänger.
-2 Der Zugriff auf polizeiliche Daten im Abrufverfahren (Online-Verbindung) ist
-den Polizeien der Kantone und des Bundes vorbehalten, soweit dies zur
-Erfüllung der polizeilichen Aufgaben erforderlich ist.
-3
-Behörden und Verwaltungsstellen geben der Kantonspolizei die für die
-Erfüllung ihrer Aufgaben erforderlichen Personendaten bekannt.
-
-Art. 32
-Auskunft, Berichtigung
-1
-
-Die betroffene Person hat das Recht auf Auskunft über die Bearbeitung
-ihrer persönlichen Daten.
-2 Die Auskunft darf nur verweigert werden, wenn dies aufgrund eines überwiegenden öffentlichen oder privaten Interesses erforderlich ist und eine
-eingeschränkte Bekanntgabe nicht möglich oder nicht zumutbar ist.
-3
-Die betroffene Person hat das Recht zu verlangen, dass unrichtige Daten
-über die eigene Person berichtigt oder ergänzt werden.
-Art. 32 a
-ViCLAS-Konkordat
-1
-
-Die Kantonspolizei vollzieht die Interkantonale Vereinbarung vom 2. April
-2009 über die computergestützte Zusammenarbeit der Kantone bei der
-Aufklärung von Gewaltdelikten (ViCLAS-Konkordat).
-
-1)
-
-GS I F/1
-
-12
-
-Polizeigesetz
-
-V A/11/1
-
-2 Über die Löschungsfristen in Fällen erheblicher Wiederholungsgefahr im
-
-Sinne von Artikel 13 Absatz 1 Buchstabe b ViCLAS-Konkordat entscheidet
-das Zwangsmassnahmengericht.
-Art. 33*
-Einzelheiten
-1 Der Regierungsrat regelt in der Verordnung1) die Einzelheiten der polizei-
-
-lichen Datenbearbeitung, insbesondere bezüglich Art, Umfang, Zugriffsberechtigung, Aufbewahrungsdauer und Weitergabe der registrierten Daten
-sowie deren Löschung.
-2
-Er bestimmt die Behörden, die gemäss Artikel 13 Absatz 3 ViCLAS-Konkordat für die Meldung der löschungspflichtigen Daten bzw. des Fristenstillstands während des Vollzugs einer Freiheitsstrafe oder einer Massnahme
-zuständig sind.
-
-VI. Organisation
-Art. 34
-Grundsatz
-Der Regierungsrat legt die Organisation der Kantonspolizei in der Verordnung fest.
-Art. 35
-Personalrecht
-1 Soweit dieses Gesetz und seine Ausführungsbestimmungen keine beson-
-
-deren Bestimmungen enthalten, gilt für Angehörige der Kantonspolizei das
-kantonale Personalrecht, wobei das Schweizer Bürgerrecht für die Aufnahme
-in das Korps Voraussetzung bildet.
-2 Für Angehörige der Kantonspolizei besteht eine Wohnsitz- und Versetzungspflicht. Der Regierungsrat regelt die Einzelheiten, namentlich die Zuständigkeiten und Ausnahmen in der Verordnung.
-3 Bei Pflichtverletzungen können gegen Angehörige der Kantonspolizei
-Disziplinarmassnahmen angeordnet werden. Als Disziplinarmassnahmen
-fallen die in Artikel 50 Absatz 1 Personalgesetz 2) aufgeführten Sanktionen in
-Betracht. Der Regierungsrat regelt die Einzelheiten, namentlich die Zuständigkeiten und das Verfahren.
-
-1) GS V A/11/2
-2)
-
-GS II A/6/1
-
-1. 7. 2010 – 35
-
-13
-
-V A/11/1
-
-Polizeigesetz
-
-VII. Ortsgemeinden
-Art. 36
-Grundsatz
-Der Kantonspolizei obliegt die Erfüllung der Gesamtheit ihrer Aufgaben auf
-dem ganzen Kantonsgebiet.
-Art. 37
-Kontrolle und Überwachung des ruhenden Verkehrs
-Den Ortsgemeinden kann gemäss Artikel 4 Einführungsgesetz zum Bundesgesetz über den Strassenverkehr 1) durch das zuständige Departement die
-Bewilligung zur Kontrolle und Überwachung des ruhenden Verkehrs auf
-ihrem Gemeindegebiet erteilt werden.
-
-VIII. Kosten-, Schadenersatz
-Art. 38
-Kostenersatz
-1 Wer
-
-polizeiliche Massnahmen verursacht, kann zum Ersatz der Kosten
-verpflichtet werden.
-2 Der Regierungsrat setzt die Gebühren für die Amtshandlungen und Dienstleistungen der Kantonspolizei fest.2) Er regelt die Voraussetzungen für den
-teilweisen oder ganzen Kostenerlass, insbesondere bei Veranstaltungen, die
-ideellen, kulturellen, touristischen oder sportlichen Zwecken dienen.
-3 Die Veranstalterin oder der Veranstalter von Anlässen ist verpflichtet, einen
-angemessenen Ordnungs- und Sicherheitsdienst zu stellen.
-Art. 39
-Schadenersatz
-1 Der Kanton haftet nach den Grundsätzen des Gesetzes über die Haftung
-der Gemeinwesen und ihrer Amtsträger 3) für Schäden, die von der Kantonspolizei in Ausübung ihres Amtes verursacht werden.
-2
-Personen, die der Kantonspolizei bei der Erfüllung ihrer Aufgaben Hilfe
-leisten, haben Anspruch auf Ersatz des Schadens, den sie in Ausübung
-dieser Tätigkeit erleiden, sofern sie diesen Schaden nicht vorsätzlich oder
-grobfahrlässig verursachen.
-3
-Der Kanton nimmt im Umfang seiner Schadenersatzleistung Rückgriff auf
-Dritte, die für den Schaden haften.
-
-1)
-
-GS VII D/11/1
-
-2) GS V A /11/3
-3)
-
-GS II F/2
-
-14
-
-Polizeigesetz
-
-V A/11/1
-
-IX. Private Ordnungs-, Sicherheits-, Detekteidienste
-Art. 40
-Pflichten
-1 Private
-
-Ordnungs-, Sicherheits- und Detekteidienste oder in diesem
-Bereich gewerbsmässig tätige Privatpersonen haben
-a. der Kantonspolizei Auskunft über getroffene und geplante Massnahmen
-zu erteilen und alle besonderen Vorkommnisse zu melden, sofern dies für
-die polizeiliche Aufgabenerfüllung relevant ist;
-b. über ihre Wahrnehmungen aus dem Bereich der Tätigkeit der Polizei
-Stillschweigen zu bewahren;
-c. alles zu unterlassen, was zu ihrer Verwechslung mit Polizeiorganen führen
-oder die Erfüllung der Aufgabe der Kantonspolizei beeinträchtigen
-könnte.
-2 Wer die Verhaltenspflichten gemäss Absatz 1 verletzt, wird mit Busse
-bestraft.
-Art. 41
-Bewilligung
-Der Regierungsrat kann die Tätigkeiten von privaten Ordnungs-, Sicherheits- und Detekteidiensten oder in diesem Bereich gewerbsmässig tätigen
-Privatpersonen einer Bewilligungspflicht unterstellen und für diese spezielle
-Regelungen erlassen.
-Art. 42
-Verbot
-1 Das zuständige Departement kann die Tätigkeiten von privaten Ordnungs-,
-Sicherheits- und Detekteidiensten oder in diesem Bereich gewerbsmässig
-tätigen Privatpersonen verbieten bzw. eine erteilte Bewilligung entziehen,
-wenn
-a. sie wiederholt gegen die Verhaltenspflichten gemäss Artikel 40 verstossen;
-b. sie wegen eines Verbrechens oder Vergehens verurteilt worden sind;
-c. die öffentliche Sicherheit und Ordnung dies erfordert;
-d. sie Auflagen und Bedingungen der Bewilligung wiederholt verletzt haben.
-2 Vor dem Entzug der Bewilligung ergeht in der Regel eine Verwarnung.
-3
-Gerichts- und Verwaltungsbehörden melden dem zuständigen Departement den Eintritt von Verbotsgründen.
-
-Art. 43
-Verhältnis zur Kantonspolizei
-1 Die privaten Ordnungs-, Sicherheits- und Detekteidienste oder die in
-diesem Bereich gewerbsmässig tätigen Privatpersonen unterliegen der
-Aufsicht der Kantonspolizei.
-
-1. 7. 2010 – 35
-
-15
-
-V A/11/1
-
-Polizeigesetz
-
-2 Sie
-
-verfügen über keine hoheitlichen Befugnisse und sind bei gemeinsamen Einsätzen im Rahmen des Zumutbaren zur Zusammenarbeit mit der
-Kantonspolizei verpflichtet.
-
-X. Rechtsschutz
-Art. 44 *
-1 Wer
-
-ein schutzwürdiges Interesse hat, kann gegen die Anordnung und
-Durchführung polizeilicher Massnahmen und von polizeilichem Zwang,
-welche Rechte und Pflichten begründen oder aufheben, eine Verfügung
-verlangen, wonach
-a. die Widerrechtlichkeit der Handlungen festzustellen,
-b. die widerrechtlichen Handlungen zu unterlassen bzw. einzustellen oder
-c. die Folgen widerrechtlicher Handlungen zu beseitigen seien.
-2 Gegen Verfügungen der Polizei über Rayonverbote, Meldeauflagen und den
-Polizeigewahrsam gemäss Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen kann binnen zehn Tagen seit deren Mitteilung schriftlich beim Verwaltungsgericht Beschwerde erhoben werden.
-3 Beschwerden gegen Verfügungen gemäss Absatz 2 kommt aufschiebende
-Wirkung zu, wenn dadurch der Zweck der Massnahme nicht gefährdet wird
-und wenn das Verwaltungsgericht diese in einem Zwischenentscheid ausdrücklich gewährt. Im Übrigen richten sich das Verfahren und der Rechtsschutz nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege1).
-
-XI. Schlussbestimmungen
-Art. 45
-Vollzugsbestimmungen
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
-Verordnungen.
-Art. 46
-Änderung bisherigen Rechts
-Es werden folgende Erlasse geändert:
-a. Strafprozessordnung des Kantons Glarus vom 2. Mai 1965:
-Art. 14 Abs. 2
-2 Soweit dieses Gesetz keine eigenen Vorschriften enthält, finden die
-Bestimmungen gemäss den Titeln II.– IV. des Polizeigesetzes sinngemäss
-auf die Tätigkeit der Kantonspolizei in der Strafrechtspflege Anwendung.
-Art. 57a
-Aufgehoben.
-1) GS III G/1
-
-16
-
-Polizeigesetz
-
-V A/11/1
-
-b. Verordnung vom 14. Oktober 1964 über die Organisation des Polizeikorps:
-Aufgehoben.
-Art. 47
-Inkrafttreten
-Der Regierungsrat bestimmt das Inkrafttreten.
-Datum des Inkrafttretens: 1. Mai 2008 1)
-Änderungen des Gesetzes:
-LG 4. Mai 2008
-(SBE 10. Bd. Heft 7 S. 516)
-Art. 44 Abs. 1 in Kraft ab 1. Januar 2009 (Rechtsweggarantie);
-Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7
-S. 521 Ziff. III
-LG 3. Mai 2009
-(SBE 11. Bd. Heft 2 S. 143)
-Art. 44 Abs. 2 und 3 (n) in Kraft ab 1. Januar 2010
-LG 2. Mai 2010
-(SBE 11. Bd. Heft 6 S. 404)
-Art. 16 Abs. 4 (+), 16 a (n), 16 b (n), 16 c (n) in Kraft ab 1. Januar 2011
-(EG StPO)
-LG 1. Mai 2011
-(SBE 12. Bd.
-)
-Art. 32 a (n), 33 Text bisher zu Abs. 1, Abs. 2 (n), RR bestimmt
-Inkrafttreten (ViCLAS-Konkordat) 2)
-
-1) B des RR vom 29. April 2008
-2)
-
-In Kraft ab 1. Juli 2011 (B RR vom 7. Juli 2011)
-
-1. 7. 2007– 32
-
-17
+# 1. Allgemeine Bestimmungen
+
+###### Art. 1 Geltungsbereich
+
+<sup>1</sup> Dieses Gesetz bestimmt die Aufgaben und regelt die Rechte und Pflichten der Kantonspolizei.
+
+<sup>2</sup> Die polizeiliche Tätigkeit im Rahmen der Strafverfolgung richtet sich nach den Vorschriften der Strafprozessordnung.
+
+###### Art. 2 Aufgaben
+
+<sup>1</sup> Die Kantonspolizei erfüllt insbesondere folgende Aufgaben:
+
+- a. Sie sorgt mit präventiven Massnahmen für die Gewährleistung der öffentlichen Sicherheit und Ordnung.
+- b. Sie trifft Massnahmen zur Verhinderung von Straftaten.
+- c. Sie trifft Massnahmen zur Erhöhung der Verkehrssicherheit und Verhinderung von Unfällen im Strassenverkehr und auf öffentlichen Gewässern.
+- d. Sie trifft Massnahmen, um unmittelbar drohende Gefahren für die öffentliche Sicherheit und Ordnung sowie für Mensch, Tier, Gegenstände und Umwelt abzuwehren und eingetretene Störungen zu beseitigen.
+- e. Sie hilft Menschen, die unmittelbar an Leib und Leben bedroht oder anderweitig in Not sind.
+- f. Sie erfüllt die Aufgaben der Strafverfolgung, die ihr durch die Strafprozessordnung zugewiesen sind.
+- g. Sie trifft bereits vor der Aufnahme der Tätigkeit im Rahmen der Strafverfolgung oder zur Gefahrenabwehr die notwendigen Abklärungen.
+- h. Sie stellt die Einsatzleitung sicher, wenn ein Unfall oder Notfallereignis den Einsatz von Polizei, Feuerwehr und weiteren Organisationen erfordert.
+- i. Sie erfüllt weitere ihr durch die Gesetzgebung übertragene Aufgaben.
+
+<sup>2</sup> Der Schutz privater Rechte obliegt der Kantonspolizei nur dann, wenn deren Bestand glaubhaft gemacht wird, wenn gerichtlicher Schutz nicht rechtzeitig zu erlangen ist und wenn ohne polizeiliche Hilfe die Ausübung des Rechts vereitelt oder wesentlich erschwert werden könnte.
+
+<sup>3</sup> Die Erfüllung von Aufgaben im Bereich des präventiven Bundesstaatsschutzes richtet sich nach Bundesrecht. Der Regierungsrat regelt die organisatorischen Einzelheiten in der Verordnung.
+
+###### Art. 3 Vollzugshilfe
+
+<sup>1</sup> Die Kantonspolizei leistet anderen Behörden und Verwaltungsstellen auf Ersuchen hin Vollzugshilfe, soweit die polizeiliche Mithilfe gesetzlich vorgesehen oder zur Durchsetzung der Rechtsordnung erforderlich ist.
+
+<sup>2</sup> Gesuche sind schriftlich zu stellen. In dringenden Fällen kann das Gesuch mündlich gestellt werden. Es ist jedoch unverzüglich schriftlich zu bestätigen.
+
+<sup>3</sup> Die Rechtmässigkeit der Massnahmen, für die Vollzugshilfe geleistet werden soll, richtet sich nach dem Recht der ersuchenden Behörde, die Durchführung der Massnahme nach dem für die Kantonspolizei geltenden Recht.
+
+###### Art. 4 Information der Öffentlichkeit
+
+<sup>1</sup> Die Kantonspolizei informiert die Öffentlichkeit über Ereignisse, die von öffentlichem Interesse sind, soweit keine übergeordneten Interessen bzw. besonderen Bestimmungen entgegenstehen.
+
+###### Art. 5 Zusammenarbeit
+
+<sup>1</sup> Die Kantonspolizei arbeitet mit den Polizei- und Sicherheitsbehörden der Kantone, des Bundes und des Auslands unmittelbar zusammen.
+
+<sup>2</sup> Die Genehmigung von mit dem Bund, den Kantonen oder dem Ausland ausgehandelten Konkordaten und Verträgen über die polizeiliche Zusammenarbeit und den grenzüberschreitenden Polizeieinsatz erfolgt nach Massgabe der Kantonsverfassung.
+
+<sup>3</sup> Der Regierungsrat kann in besonderen Lagen andere Kantone, den Bund oder das Ausland um Unterstützung ersuchen oder den Einsatz der Kantonspolizei in anderen Kantonen, dem Bund oder dem Ausland anordnen.
+
+<sup>4</sup> Bei hoher zeitlicher und sachlicher Dringlichkeit kann das Polizeikommando die notwendigen Anordnungen treffen; davon ausgenommen ist die Anordnung eines Einsatzes in das Ausland. Es hat das zuständige Departement hiervon sofort in Kenntnis zu setzen.
+
+# 2. Grundsätze polizeilichen Handelns
+
+###### Art. 6 Gesetzmässigkeit
+
+<sup>1</sup> Die Kantonspolizei ist bei der Erfüllung ihrer Aufgaben an die Rechtsordnung gebunden.
+
+###### Art. 7 Verhältnismässigkeit
+
+<sup>1</sup> Polizeiliches Handeln muss zur Erfüllung der polizeilichen Aufgaben geeignet und notwendig sein.
+
+<sup>2</sup> Von mehreren geeigneten Massnahmen oder Zwangsmitteln hat die Kantonspolizei diejenigen zu treffen, welche die betroffene Person und die Allgemeinheit voraussichtlich am wenigsten beeinträchtigt.
+
+<sup>3</sup> Eine Massnahme oder der polizeiliche Zwang darf nicht zu einem Nachteil führen, der zum verfolgten Zweck in einem vorher erkennbaren Missverhältnis steht.
+
+<sup>4</sup> Eine Massnahme ist aufzuheben oder der polizeiliche Zwang ist zu beenden, wenn der Zweck erreicht ist oder sich zeigt, dass dieser nicht mehr erreicht werden kann.
+
+###### Art. 8 Polizeiliche Generalklausel
+
+<sup>1</sup> Die Kantonspolizei trifft im Einzelfall auch ohne besondere gesetzliche Grundlage unaufschiebbare Massnahmen, um unmittelbar drohende erhebliche Gefahren oder eingetretene erhebliche Störungen für die öffentliche Sicherheit und Ordnung sowie für Mensch, Tier, Gegenstände und Umwelt abzuwehren oder zu beseitigen.
+
+###### Art. 9 Adressaten polizeilichen Handelns
+
+<sup>1</sup> Polizeiliches Handeln richtet sich gegen diejenige Person, die unmittelbar die öffentliche Sicherheit und Ordnung stört oder gefährdet oder die für das störende oder gefährdende Verhalten einer dritten Person verantwortlich ist.
+
+<sup>2</sup> Geht eine Störung oder Gefährdung der öffentlichen Sicherheit und Ordnung unmittelbar von einem Tier oder einem Gegenstand aus, richtet sich das polizeiliche Handeln gegen das Tier oder den Gegenstand sowie gegen die Person, die die tatsächliche oder rechtliche Herrschaft über das Tier oder den Gegenstand ausübt.
+
+<sup>3</sup> Das polizeiliche Handeln darf sich gegen eine andere Person richten, wenn
+
+- a. eine erhebliche Störung oder eine unmittelbar drohende erhebliche Gefahr abzuwehren ist,
+- b. Massnahmen gegen den Störenden nicht rechtzeitig möglich oder erfolgsversprechend sind und
+- c. es der betroffenen Person zumutbar ist.
+
+###### Art. 10 Ausweispflicht
+
+<sup>1</sup> Polizeiangehörige haben sich, soweit es die Umstände zulassen, bei jeder Amtshandlung auszuweisen, uniformierte Polizeiangehörige nur auf Verlangen.
+
+###### Art. 11 Dokumentation
+
+<sup>1</sup> Die Kantonspolizei dokumentiert ihr Handeln angemessen.
+
+# 3. Polizeiliche Massnahmen
+
+###### Art. 12 Personenkontrolle, Identitätsfeststellung
+
+<sup>1</sup> Die Kantonspolizei darf zur Erfüllung ihrer Aufgaben eine Person anhalten, deren Identität feststellen und abklären, ob nach ihr, nach Fahrzeugen oder anderen Gegenständen, die sie bei sich hat, gefahndet wird.
+
+<sup>2</sup> Die angehaltene Person ist verpflichtet, Angaben zur Person zu machen, mitgeführte Ausweis- und Bewilligungspapiere vorzuzeigen und zu diesem Zweck Behältnisse und Fahrzeuge zu öffnen.
+
+<sup>3</sup> Die Kantonspolizei darf die Person zu einer Polizeidienststelle bringen, wenn die Abklärungen gemäss Absatz 1 vor Ort nicht eindeutig oder nur mit Schwierigkeiten vorgenommen werden können oder wenn zweifelhaft ist, ob die Angaben richtig oder die Ausweis- und Bewilligungspapiere echt sind.
+
+###### Art. 13 Erkennungsdienstliche Massnahmen
+
+<sup>1</sup> Die Kantonspolizei darf erkennungsdienstliche Massnahmen an einer Person vornehmen, wenn
+
+- a. deren Identität sich auf andere Weise nicht oder nur mit erheblichen Schwierigkeiten feststellen lässt;
+- b. sie zu einer unbedingten Freiheitsstrafe verurteilt oder gegen sie eine freiheitsentziehende sichernde Massnahme verhängt wurde;
+- c. sie der Begehung eines Vergehens oder Verbrechens verdächtigt und deshalb festgenommen oder verhaftet wurde;
+- d. sie sich in Auslieferungshaft befindet oder gegen sie administrative Entfernungs- und Fernhaltemassnahmen verhängt wurden;
+- e. berechtigter Grund zur Annahme besteht, dass solche Massnahmen zur Aufklärung von Verbrechen und Vergehen notwendig sind;
+- f. deren erkennungsdienstliche Behandlung zu Vergleichszwecken erforderlich ist.
+
+<sup>2</sup> Erkennungsdienstliche Massnahmen umfassen insbesondere die Abnahme von Finger- und Handflächenabdrücken, die Feststellung äusserer körperlicher Merkmale, Messungen, fotografische Aufnahmen, Handschriften- und Stimmproben sowie DNA-Proben nach den Vorschriften des Bundes.
+
+###### Art. 14 Befragung, Vorladung, Vorführung
+
+<sup>1</sup> Die Kantonspolizei darf Personen im Rahmen der polizeilichen Aufgabenerfüllung befragen. Sie hat die Personen über den Grund dieser Massnahme in Kenntnis zu setzen und sie über ihre Rechte zu belehren.
+
+<sup>2</sup> Sie darf eine Person unter Hinweis auf den Gegenstand für Identitätsfeststellungen, erkennungsdienstliche Massnahmen und Befragungen schriftlich oder mündlich vorladen.
+
+<sup>3</sup> Leistet eine Person einer polizeilichen Vorladung ohne hinreichenden Grund nicht Folge oder ist ernsthaft zu befürchten, sie werde nicht er scheinen, darf die Kantonspolizei sie vorführen. Auf die Möglichkeit der Vorführung ist, sofern keine besonderen Umstände vorliegen, vorgängig hinzuweisen.
+
+###### Art. 15 Wegweisung, Fernhaltung
+
+<sup>1</sup> Die Kantonspolizei darf eine Person vorübergehend von einem Ort wegweisen oder vorübergehend fernhalten, wenn
+
+- a. sie oder eine Ansammlung von Personen, der sie angehört, die öffentliche Sicherheit und Ordnung gefährdet;
+- b. sie oder eine Ansammlung von Personen, der sie angehört, Dritte erheblich belästigt, gefährdet oder unberechtigterweise an der bestimmungsgemässen Nutzung des öffentlich zugänglichen Raumes hindert;
+- c. sie oder eine Ansammlung von Personen, der sie angehört, Einsatzkräfte wie Polizei, Feuerwehr oder Rettungsdienste bei der Aufgabenerfüllung behindert oder gefährdet;
+- d. sie selber ernsthaft und unmittelbar gefährdet ist.
+
+###### Art. 16 Wegweisung und Zutrittsverbot bei häuslicher Gewalt
+
+<sup>1</sup> Die Kantonspolizei darf eine Person, zum Schutz von anderen Personen gegen Gewalt, Drohungen oder Nachstellungen vorläufig aus deren Wohnung und deren unmittelbaren Umgebung wegweisen oder ihr den Zutritt verbieten.
+
+<sup>2</sup> Nachdem der weggewiesenen Person die Gelegenheit gegeben wurde, die notwendigen Gegenstände des persönlichen Bedarfs mitzunehmen, nimmt die Polizei ihr nötigenfalls die Haus- bzw. Wohnungsschlüssel oder dergleichen ab. Die weggewiesene Person hat der Polizei eine Zustelladresse anzugeben.
+
+<sup>3</sup> Die Polizei informiert die weggewiesene Person über den räumlichen Bereich, auf welchen sich Wegweisung und Zutrittsverbot beziehen und über die Folgen der Missachtung der Wegweisung und des Zutrittsverbotes gemäss Artikel 292 Strafgesetzbuch. Des Weiteren hat die Polizei die gefährdete Person über den unmittelbaren Fortgang des Verfahrens und über geeignete Beratungsstellen aufzuklären.
+
+<sup>4</sup> … \*
+
+###### Art. 16a \* Verfahren in Fällen häuslicher Gewalt
+
+<sup>1</sup> Jede weggewiesene Person ist innert fünf Tagen nach der polizeilichen Wegweisung vom Zwangsmassnahmengericht einzuvernehmen, welches bis zum Ablauf dieser Frist über Aufhebung, Abänderung oder Verlängerung der Wegweisungsmassnahmen zu entscheiden hat. Die Wegweisung kann höchstens um zehn Tage verlängert werden.
+
+<sup>2</sup> Das Zwangsmassnahmengericht erlässt unter Hinweis auf die Straffolgen nach Artikel 292 StGB einen schriftlich begründeten Entscheid und informiert die weggewiesene Person über geeignete Beratungs- und Therapieangebote. Erscheint diese nicht zur Einvernahme, ist aufgrund der Aktenlage zu entscheiden. Fallen Kindes- oder Erwachsenenschutzmassnahmen in Betracht, bringt das Zwangsmassnahmengericht die Wegweisung der zuständigen KESB unverzüglich zur Kenntnis. \*
+
+<sup>3</sup> Das Zwangsmassnahmengericht informiert die gefährdete Person und die Kantonspolizei umgehend über den Inhalt und die Dauer der Wegweisungsverfügung, über die Folgen von deren Missachtung durch die weggewiesene Person, über geeignete Beratungsstellen und über die rechtlichen Möglichkeiten, insbesondere über die Möglichkeit der Anrufung des Zivilrichters.
+
+<sup>4</sup> Einer allfälligen Beschwerde gegen die Entscheidung des Zwangsmassnahmengerichts betreffend die Wegweisungsmassnahmen kommt keine aufschiebende Wirkung zu.
+
+###### Art. 16b \* Verlängerung der Wegweisung und des Zutrittsverbotes bei häuslicher Gewalt
+
+<sup>1</sup> Ersucht die gefährdete Person vor Ablauf der vom Zwangsmassnahmengericht angesetzten Wegweisungsdauer, längstens jedoch innert fünf Tagen nach Zustellung der Wegweisungsverfügung des Zwangsmassnahmengerichts, auf dem zivilrechtlichen Weg um Anordnung von Schutzmassnahmen nach den Artikeln 28 ff., 137 oder 175 ff. ZGB, verlängern sich die Wegweisung und das Zutrittsverbot bis zum zivilrichterlichen Entscheid, längstens jedoch um zehn Tage.
+
+<sup>2</sup> Der Zivilrichter teilt den Betroffenen, dem Zwangsmassnahmengericht und der Kantonspolizei unverzüglich den Eingang des Gesuches und die Verlängerung der Wegweisung mit.
+
+###### Art. 16c \* Anwendbares Verfahrensrecht
+
+<sup>1</sup> Für das Verfahren bei der Wegweisung kommen im Übrigen die Bestimmungen der StPO sinngemäss zur Anwendung.
+
+###### Art. 17 Polizeigewahrsam
+
+<sup>1</sup> Die Kantonspolizei darf eine Person vorübergehend in polizeilichen Gewahrsam nehmen, wenn
+
+- a. dies zum Schutz dieser oder einer anderen Person gegen eine Gefahr für die physische, psychische oder sexuelle Unversehrtheit sowie für die Verhinderung oder Beseitigung einer erheblichen Gefährdung der öffentlichen Sicherheit und Ordnung erforderlich ist;
+- b. dies zur Verhinderung der unmittelbar bevorstehenden Begehung oder Fortsetzung einer erheblichen Straftat erforderlich ist;
+- c. sie sich dem Vollzug einer Freiheitsstrafe oder einer freiheitsentziehenden Massnahme durch Flucht entzogen hat oder entziehen will;
+- d. dies zur Sicherstellung des Vollzugs einer durch die zuständige Behörde angeordneten Wegweisung, Fernhaltung, Vor-, Zu- oder Rückführung erforderlich ist.
+
+<sup>2</sup> Die in Gewahrsam genommene Person ist von der Kantonspolizei über den Grund dieser Massnahme in Kenntnis zu setzen und über ihre Rechte zu belehren.
+
+<sup>3</sup> Die Person darf nicht länger als unbedingt notwendig in polizeilichem Gewahrsam gehalten werden, höchstens jedoch 24 Stunden.
+
+###### Art. 18 Ausschreibung
+
+<sup>1</sup> Die Kantonspolizei darf eine Person, deren Aufenthaltsort unbekannt ist, ausschreiben, wenn
+
+- a. die Voraussetzungen für eine Vor- oder Zuführung oder den polizeilichen Gewahrsam gegeben sind;
+- b. sie sich dem Vollzug einer Freiheitsstrafe oder einer freiheitsentziehenden Massnahme entzieht;
+- c. sie vermisst wird;
+- d. begründeter Verdacht besteht, sie werde ein schweres Verbrechen begehen oder bereite ein solches vor;
+- e. ihr amtliche Dokumente polizeilich zugestellt werden müssen.
+
+<sup>2</sup> Die Art der Ausschreibung richtet sich nach den konkreten Bedürfnissen.
+
+###### Art. 19 Zuführung minderjähriger, unter umfassender Beistandschaft Stehende, eingewiesener Personen \*
+
+<sup>1</sup> Die Kantonspolizei darf minderjährige, unter umfassender Beistandschaft Stehende oder in eine Anstalt eingewiesene Personen, die sich der elterlichen oder der behördlichen Aufsicht entzogen haben, den Erziehungsberechtigten, der zuständigen Behörde oder Anstalt zuführen. \*
+
+###### Art. 20 Durchsuchen von Personen
+
+<sup>1</sup> Die Durchsuchung von Personen umfasst das Suchen nach Gegenständen oder Spuren in oder an der Kleidung von Personen, an der Körperoberfläche oder in den ohne Hilfsmittel einsehbaren Körperöffnungen.
+
+<sup>2</sup> Die Kantonspolizei darf eine Person durchsuchen, wenn
+
+- a. dies zum Schutz von Angehörigen der Kantonspolizei oder Dritter oder von Gegenständen von namhaftem Wert erforderlich ist;
+- b. Gründe für einen polizeilichen Gewahrsam dieser Person gegeben sind;
+- c. der Verdacht besteht, dass sie sicherzustellende Gegenstände bei sich hat;
+- d. es zur Feststellung ihrer Identität erforderlich ist;
+- e. sie sich in einem die freie Willensbetätigung ausschliessenden Zustand oder in hilfloser Lage befindet und die Durchsuchung zu ihrem Schutz erforderlich ist.
+
+<sup>3</sup> Die Durchsuchung ist von einer Person gleichen Geschlechts vorzunehmen, es sei denn, die Massnahme ertrage keinen Aufschub.
+
+<sup>4</sup> Für weitergehende körperliche Untersuchungen beauftragt die Kantonspolizei medizinisches Fachpersonal.
+
+###### Art. 21 Durchsuchen von Gegenständen
+
+<sup>1</sup> Die Kantonspolizei darf Fahrzeuge, Behältnisse und andere Gegenstände öffnen und durchsuchen wenn,
+
+- a. sie sich bei einer Person befinden, die gemäss Artikel 20 durchsucht werden darf;
+- b. dies zum Schutz von Angehörigen der Kantonspolizei oder Dritter erforderlich ist;
+- c. der Verdacht besteht, dass sich eine Person darin befindet, die in Gewahrsam genommen werden darf oder hilflos ist;
+- d. der Verdacht besteht, dass sich in ihnen Tiere oder Gegenstände befinden, die sicherzustellen sind;
+- e. dies zur Ermittlung der Berechtigung an Tieren, Fahrzeugen oder anderen Gegenständen erforderlich ist.
+
+<sup>2</sup> Die Massnahme wird wenn möglich in Gegenwart einer Person durch geführt, die die Sachherrschaft ausübt.
+
+<sup>3</sup> Erfolgt die Massnahme in Abwesenheit einer solchen Person, wird ein Protokoll erstellt.
+
+###### Art. 22 Betreten von nicht öffentlichen Grundstücken
+
+<sup>1</sup> Wenn es zur Erfüllung der polizeilichen Aufgaben notwendig ist, darf die Kantonspolizei nicht öffentlich zugängliche Grundstücke betreten.
+
+###### Art. 23 Betreten und Durchsuchen von nicht öffentlichen Räumlichkeiten
+
+<sup>1</sup> Die Kantonspolizei darf nicht öffentlich zugängliche Räumlichkeiten ohne Einwilligung von berechtigten Personen nur betreten und durchsuchen, wenn
+
+- a. dies zur Abwehr einer gegenwärtigen erheblichen Gefahr für Leib und Leben oder die Freiheit einer Person notwendig ist;
+- b. der Verdacht besteht, dass sich dort eine Person befindet, die in Gewahrsam zu nehmen ist;
+- c. dies zum Schutz von Tieren oder Gegenständen von namhaftem Wert notwendig ist.
+
+<sup>2</sup> Die Massnahme wird wenn möglich in Gegenwart der Person durch geführt, die die Sachherrschaft ausübt. Es wird ein Protokoll erstellt.
+
+###### Art. 24 Sicherstellen von Tieren, Gegenständen
+
+<sup>1</sup> Die Kantonspolizei darf Tiere und Gegenstände sicherstellen,
+
+- a. um eine Gefahr für die öffentliche Sicherheit und Ordnung abzuwehren;
+- b. um die Person, die das Eigentum oder den rechtmässigen Besitz daran hat, vor Verlust oder Beschädigung zu schützen.
+
+<sup>2</sup> Sobald die Voraussetzungen für die Sicherstellung weggefallen sind, hat die Kantonspolizei das Tier oder den Gegenstand zurückzugeben. Die Rückgabe darf von der Zahlung der Kosten abhängig gemacht werden.
+
+<sup>3</sup> Erheben mehrere Personen Anspruch darauf oder ist die Berechtigung einer Person aus anderen Gründen zweifelhaft, so setzt ihnen die Kantonspolizei Frist zur gerichtlichen Klage an. Nach unbenutztem Ablauf dieser Frist gibt sie das Tier oder den Gegenstand der Person zurück, bei welcher die Sicherstellung erfolgte.
+
+<sup>4</sup> Kann ein Tier weder zurückgegeben noch anderweitig platziert werden, entscheidet die Kantonspolizei über das weitere Vorgehen unter Beizug des Kantonstierarztes.
+
+<sup>5</sup> Werden die sichergestellten Gegenstände trotz Aufforderung mit Fristansetzung nicht abgeholt, erhebt darauf niemand Anspruch, sind die Gegenstände schneller Wertverminderung ausgesetzt oder ist ihre Aufbewahrung mit erheblichen Kosten oder Schwierigkeiten verbunden, dürfen sie verwertet oder, wenn eine Verwertung nicht möglich ist, vernichtet werden.
+
+###### Art. 25 Überwachung
+
+<sup>1</sup> Die Kantonspolizei darf zur Erfüllung ihrer Aufgaben allgemein zugängliche Orte mit technischen Geräten offen oder verdeckt überwachen und soweit notwendig Bild- und Tonaufnahmen machen.
+
+###### Art. 26 Polizeiliche Berichte
+
+<sup>1</sup> Auf Gesuch der zuständigen Behörden oder Verwaltungsstellen erstellt die Kantonspolizei Berichte zur Person, wenn
+
+- a. das Gesetz dies ausdrücklich vorsieht;
+- b. die ersuchende Stelle zur Erfüllung ihrer gesetzlichen Aufgaben auf die Informationen angewiesen ist und sie diese weder von der betroffenen Person noch durch andere eigene Erhebungen erhalten kann.
+
+<sup>2</sup> Das Gesuch hat den Zweck des Informationsberichtes, die gesetzliche Grundlage und die Art der verlangten Information zu enthalten.
+
+<sup>3</sup> Die Kantonspolizei tätigt Erhebungen bei Behörden, bei Verwaltungsstellen und bei der betroffenen Person. Dritte werden nur ausnahmsweise und mit ausdrücklichem Auftrag der ersuchenden Stelle befragt.
+
+<sup>4</sup> Die Berichte müssen sachlich sein. Sie enthalten Wahrnehmungen, Feststellungen und Tatsachen, hingegen keine Wertungen und Meinungsäusserungen.
+
+###### Art. 26a \* Observation
+
+<sup>1</sup> Die Observation dient der Erkennung der Vorbereitung und der Verhinderung von Verbrechen und Vergehen durch die Kantonspolizei mittels verdeckter Beobachtung von Personen und Sachen an allgemein zugänglichen Orten sowie der Erstellung von Bild- oder Tonaufzeichnungen in diesem Zusammenhang.
+
+<sup>2</sup> Die Kantonspolizei darf eine Observation durchführen, wenn:
+
+- a. hinreichende Anzeichen dafür bestehen, dass es zu strafbaren Handlungen kommen könnte, und
+- b. die Ermittlungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.
+
+<sup>3</sup> Hat eine Observation zehn Tage gedauert, so bedarf ihre Fortsetzung der schriftlichen Genehmigung durch den Polizeikommandanten.
+
+###### Art. 26b \* Verdeckte Fahndung
+
+<sup>1</sup> Die verdeckte Fahndung dient im Rahmen kurzer Einsätze der Erkennung der Vorbereitung und der Verhinderung von Verbrechen und Vergehen durch Angehörige der Kantonspolizei, deren wahre Identität und Funktion nicht erkennbar sind. Eine durch Urkunden abgesicherte falsche Identität wird dabei nicht verwendet.
+
+<sup>2</sup> Die Kantonspolizei darf eine verdeckte Fahndung durchführen, wenn:
+
+- a. hinreichende Anzeichen dafür bestehen, dass es zu strafbaren Handlungen kommen könnte, und
+- b. die Ermittlungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.
+
+<sup>3</sup> Die Bestimmungen gemäss den Artikeln 287 (Anforderung an eingesetzte Personen), 291–294 (Aufgaben der verdeckten Fahnder und Führungspersonen) sowie 297 Absatz 1 Buchstaben a und c und Absatz 3 StPO (Beendigung des Einsatzes) sind sinngemäss anwendbar.
+
+<sup>4</sup> Hat eine verdeckte Fahndung zehn Tage gedauert, so bedarf ihre Fortsetzung der schriftlichen Genehmigung durch den Polizeikommandanten.
+
+###### Art. 26c \* Verdeckte Ermittlung
+
+<sup>1</sup> Die verdeckten Ermittlung dient der Erkennung der Vorbereitung und der Verhinderung von Verbrechen und Vergehen durch Angehörige der Kantonspolizei oder vorübergehend dort angestellte Personen, deren wahre Identität und Funktion nicht erkennbar sind, unter Verwendung einer auf Dauer angelegten, durch Urkunden abgesicherten falschen Identität.
+
+<sup>2</sup> Der Polizeikommandant darf eine verdeckte Ermittlung anordnen, wenn:
+
+- a. hinreichende Anzeichen dafür bestehen, dass es zu einer in Artikel 286 Absatz 2 StPO genannten Straftat kommen könnte;
+- b. die Schwere der Straftat die verdeckte Ermittlung rechtfertigt, und
+- c. andere Massnahmen erfolglos geblieben sind oder die Ermittlungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.
+
+<sup>3</sup> Die Bestimmungen gemäss den Artikeln 287 (Anforderung an eingesetzte Personen), 291–294 (Aufgaben der verdeckten Ermittler und Führungspersonen) sowie 297 Absatz 1 Buchstaben a und c und Absatz 3 StPO (Beendigung des Einsatzes) sind sinngemäss anwendbar.
+
+<sup>4</sup> Der Einsatz eines verdeckten Ermittlers bedarf der Genehmigung durch das Zwangsmassnahmengericht. Die Kantonspolizei stellt den Antrag innert 24 Stunden seit der Anordnung der verdeckten Ermittlung.
+
+# 4. Polizeilicher Zwang
+
+###### Art. 27 Grundsatz
+
+<sup>1</sup> Die Kantonspolizei darf zur Erfüllung ihrer Aufgaben im Rahmen der Verhältnismässigkeit unmittelbaren Zwang gegen Personen, Tiere und Gegenstände anwenden und geeignete Hilfsmittel einsetzen.
+
+<sup>2</sup> Soweit es die Umstände zulassen, ist die Anwendung unmittelbaren Zwangs vorher deutlich anzudrohen.
+
+###### Art. 28 Fesselung
+
+<sup>1</sup> Die Kantonspolizei darf eine Person fesseln, wenn sie Widerstand gegen polizeiliche Anordnungen leistet oder die Gefahr droht, dass sie
+
+- a. andere Personen angreift, Tiere verletzt, Gegenstände beschädigt oder solche einer Sicherstellung entzieht;
+- b. flieht, andere Personen befreit oder selbst befreit wird;
+- c. sich tötet oder verletzt.
+
+<sup>2</sup> Bei Transporten dürfen Personen aus Sicherheitsgründen gefesselt werden.
+
+###### Art. 29 Einsatz von Waffen
+
+<sup>1</sup> Wenn andere verfügbare Mittel nicht ausreichen, darf die Kantonspolizei zur Erfüllung ihrer Aufgaben in einer den Umständen angemessenen Weise von der Schusswaffe oder einer anderen Waffe Gebrauch machen, wenn
+
+- a. Angehörige der Kantonspolizei oder andere Personen in gefährlicher Weise angegriffen oder mit einem gefährlichen Angriff unmittelbar bedroht werden;
+- b. dienstliche Aufgaben nicht anders als durch Waffengebrauch erfüllt werden können, insbesondere
+  -  wenn Personen, die ein schweres Verbrechen oder ein schweres Vergehen begangen haben oder eines solchen dringend verdächtigt sind, sich der Festnahme oder einer bereits vollzogenen Verhaftung durch Flucht zu entziehen versuchen;
+  -  wenn sie aufgrund erhaltener Informationen oder aufgrund eigener Feststellungen annehmen darf oder muss, dass Personen für andere eine unmittelbar drohende Gefahr für Leib und Leben darstellen und sich diese der Festnahme oder einer bereits vollzogenen Verhaftung durch Flucht zu entziehen versuchen;
+  -  zur Befreiung von Geiseln;
+  -  zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder schweren Vergehens an Einrichtungen, die der Allgemeinheit dienen oder die für die Allgemeinheit wegen ihrer Verletzlichkeit eine besondere Gefahr darstellen.
+
+<sup>2</sup> Dem Schusswaffengebrauch muss eine deutliche Warnung vorausgehen, sofern der Zweck und die Umstände es zulassen. Ein Warnschuss darf nur abgegeben werden, sofern die Umstände die Wirkung des Warnrufes vereiteln.
+
+<sup>3</sup> Der durch den Gebrauch der Waffe verletzten Person ist die nötige Hilfe zu leisten.
+
+<sup>4</sup> Über den Gebrauch der Waffe ist dem Polizeikommando unverzüglich Meldung zu erstatten.
+
+# 5. Polizeiliche Daten
+
+###### Art. 30 Grundsatz
+
+<sup>1</sup> Soweit dieses Gesetz und seine Ausführungsbestimmungen nichts anderes regeln, gelten die Bestimmungen des Datenschutzgesetzes[^1].
+
+<sup>2</sup> Die Kantonspolizei darf zur Erfüllung ihrer Aufgaben und zur Führung ihrer Geschäftskontrolle Daten bearbeiten und dazu geeignete Datenbearbeitungssysteme betreiben.
+
+<sup>3</sup> Vorbehältlich besonderer Bestimmungen dürfen Personendaten nur solange aufbewahrt werden, als dies erforderlich ist.
+
+###### Art. 31 Datenweitergabe
+
+<sup>1</sup> Die Kantonspolizei darf Personendaten an Dritte weiterleiten, wenn dies gesetzlich vorgesehen oder erforderlich ist für
+
+- a. die Erfüllung der jeweiligen öffentlichen Aufgabe;
+- b. den Schutz der Empfängerinnen oder Empfänger.
+
+<sup>2</sup> Der Zugriff auf polizeiliche Daten im Abrufverfahren (Online-Verbindung) ist den Polizeien der Kantone und des Bundes vorbehalten, soweit dies zur Erfüllung der polizeilichen Aufgaben erforderlich ist.
+
+<sup>3</sup> Behörden und Verwaltungsstellen geben der Kantonspolizei die für die Erfüllung ihrer Aufgaben erforderlichen Personendaten bekannt.
+
+###### Art. 32 Auskunft, Berichtigung
+
+<sup>1</sup> Die betroffene Person hat das Recht auf Auskunft über die Bearbeitung ihrer persönlichen Daten.
+
+<sup>2</sup> Die Auskunft darf nur verweigert werden, wenn dies aufgrund eines überwiegenden öffentlichen oder privaten Interesses erforderlich ist und eine eingeschränkte Bekanntgabe nicht möglich oder nicht zumutbar ist.
+
+<sup>3</sup> Die betroffene Person hat das Recht zu verlangen, dass unrichtige Daten über die eigene Person berichtigt oder ergänzt werden.
+
+###### Art. 32a \* ViCLAS-Konkordat
+
+<sup>1</sup> Die Kantonspolizei vollzieht die Interkantonale Vereinbarung vom 2. April 2009 über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat).
+
+<sup>2</sup> Über die Löschungsfristen in Fällen erheblicher Wiederholungsgefahr im Sinne von Artikel 13 Absatz 1 Buchstabe b ViCLAS-Konkordat entscheidet das Zwangsmassnahmengericht.
+
+###### Art. 33 Einzelheiten
+
+<sup>1</sup> Der Regierungsrat regelt in der Verordnung[^2] die Einzelheiten der polizeilichen Datenbearbeitung, insbesondere bezüglich Art, Umfang, Zugriffsberechtigung, Aufbewahrungsdauer und Weitergabe der registrierten Daten sowie deren Löschung.
+
+<sup>2</sup> Er bestimmt die Behörden, die gemäss Artikel 13 Absatz 3 ViCLAS-Konkordat für die Meldung der löschungspflichtigen Daten bzw. des Fristenstillstands während des Vollzugs einer Freiheitsstrafe oder einer Massnahme zuständig sind. \*
+
+# 6. Organisation
+
+###### Art. 34 Grundsatz
+
+<sup>1</sup> Der Regierungsrat legt die Organisation der Kantonspolizei in der Verordnung fest.
+
+###### Art. 35 Personalrecht
+
+<sup>1</sup> Soweit dieses Gesetz und seine Ausführungsbestimmungen keine besonderen Bestimmungen enthalten, gilt für Angehörige der Kantonspolizei das kantonale Personalrecht, wobei das Schweizer Bürgerrecht für die Aufnahme in das Korps Voraussetzung bildet.
+
+<sup>2</sup> Für Angehörige der Kantonspolizei besteht eine Wohnsitz- und Versetzungspflicht. Der Regierungsrat regelt die Einzelheiten, namentlich die Zuständigkeiten und Ausnahmen in der Verordnung.
+
+<sup>3</sup> Bei Pflichtverletzungen können gegen Angehörige der Kantonspolizei Disziplinarmassnahmen angeordnet werden. Als Disziplinarmassnahmen fallen die in Artikel 50 Absatz 1 Personalgesetz[^3] aufgeführten Sanktionen in Betracht. Der Regierungsrat regelt die Einzelheiten, namentlich die Zuständigkeiten und das Verfahren.
+
+# 7. Ortsgemeinden
+
+###### Art. 36 Grundsatz
+
+<sup>1</sup> Der Kantonspolizei obliegt die Erfüllung der Gesamtheit ihrer Aufgaben auf dem ganzen Kantonsgebiet.
+
+###### Art. 37 Kontrolle und Überwachung des ruhenden Verkehrs
+
+<sup>1</sup> Den Ortsgemeinden kann gemäss Artikel 4 Einführungsgesetz zum Bundesgesetz über den Strassenverkehr[^4] durch das zuständige Departement die Bewilligung zur Kontrolle und Überwachung des ruhenden Verkehrs auf ihrem Gemeindegebiet erteilt werden.
+
+# 8. Kosten-, Schadenersatz
+
+###### Art. 38 Kostenersatz
+
+<sup>1</sup> Wer polizeiliche Massnahmen verursacht, kann zum Ersatz der Kosten verpflichtet werden.
+
+<sup>2</sup> Der Regierungsrat setzt die Gebühren für die Amtshandlungen und Dienstleistungen der Kantonspolizei fest. Er regelt die Voraussetzungen für den teilweisen oder ganzen Kostenerlass, insbesondere bei Veranstaltungen, die ideellen, kulturellen, touristischen oder sportlichen Zwecken dienen.
+
+<sup>3</sup> Die Veranstalterin oder der Veranstalter von Anlässen ist verpflichtet, einen angemessenen Ordnungs- und Sicherheitsdienst zu stellen.
+
+###### Art. 39 Schadenersatz
+
+<sup>1</sup> Der Kanton haftet nach den Grundsätzen des Gesetzes über die Haftung der Gemeinwesen und ihrer Amtsträger[^5] für Schäden, die von der Kantonspolizei in Ausübung ihres Amtes verursacht werden.
+
+<sup>2</sup> Personen, die der Kantonspolizei bei der Erfüllung ihrer Aufgaben Hilfe leisten, haben Anspruch auf Ersatz des Schadens, den sie in Ausübung dieser Tätigkeit erleiden, sofern sie diesen Schaden nicht vorsätzlich oder grobfahrlässig verursachen.
+
+<sup>3</sup> Der Kanton nimmt im Umfang seiner Schadenersatzleistung Rückgriff auf Dritte, die für den Schaden haften.
+
+# 9. Private Ordnungs-, Sicherheits-, Detekteidienste
+
+###### Art. 40 Pflichten
+
+<sup>1</sup> Private Ordnungs-, Sicherheits- und Detekteidienste oder in diesem Bereich gewerbsmässig tätige Privatpersonen haben
+
+- a. der Kantonspolizei Auskunft über getroffene und geplante Massnahmen zu erteilen und alle besonderen Vorkommnisse zu melden, sofern dies für die polizeiliche Aufgabenerfüllung relevant ist;
+- b. über ihre Wahrnehmungen aus dem Bereich der Tätigkeit der Polizei Stillschweigen zu bewahren;
+- c. alles zu unterlassen, was zu ihrer Verwechslung mit Polizeiorganen führen oder die Erfüllung der Aufgabe der Kantonspolizei beeinträchtigen könnte.
+
+<sup>2</sup> Wer die Verhaltenspflichten gemäss Absatz 1 verletzt, wird mit Busse bestraft.
+
+###### Art. 41 Bewilligung
+
+<sup>1</sup> Der Regierungsrat kann die Tätigkeiten von privaten Ordnungs-, Sicherheits- und Detekteidiensten oder in diesem Bereich gewerbsmässig tätigen Privatpersonen einer Bewilligungspflicht unterstellen und für diese spezielle Regelungen erlassen.
+
+###### Art. 42 Verbot
+
+<sup>1</sup> Das zuständige Departement kann die Tätigkeiten von privaten Ordnungs-, Sicherheits- und Detekteidiensten oder in diesem Bereich gewerbsmässig tätigen Privatpersonen verbieten bzw. eine erteilte Bewilligung entziehen, wenn
+
+- a. sie wiederholt gegen die Verhaltenspflichten gemäss Artikel 40 verstossen;
+- b. sie wegen eines Verbrechens oder Vergehens verurteilt worden sind;
+- c. die öffentliche Sicherheit und Ordnung dies erfordert;
+- d. sie Auflagen und Bedingungen der Bewilligung wiederholt verletzt haben.
+
+<sup>2</sup> Vor dem Entzug der Bewilligung ergeht in der Regel eine Verwarnung.
+
+<sup>3</sup> Gerichts- und Verwaltungsbehörden melden dem zuständigen Departement den Eintritt von Verbotsgründen.
+
+###### Art. 43 Verhältnis zur Kantonspolizei
+
+<sup>1</sup> Die privaten Ordnungs-, Sicherheits- und Detekteidienste oder die in diesem Bereich gewerbsmässig tätigen Privatpersonen unterliegen der Aufsicht der Kantonspolizei.
+
+<sup>2</sup> Sie verfügen über keine hoheitlichen Befugnisse und sind bei gemeinsamen Einsätzen im Rahmen des Zumutbaren zur Zusammenarbeit mit der Kantonspolizei verpflichtet.
+
+# 10. Rechtsschutz
+
+###### Art. 44
+
+<sup>1</sup> Wer ein schutzwürdiges Interesse hat, kann gegen die Anordnung und Durchführung polizeilicher Massnahmen und von polizeilichem Zwang, welche Rechte und Pflichten begründen oder aufheben, eine Verfügung verlangen, wonach \*
+
+- a. die Widerrechtlichkeit der Handlungen festzustellen,
+- b. die widerrechtlichen Handlungen zu unterlassen bzw. einzustellen oder
+- c. die Folgen widerrechtlicher Handlungen zu beseitigen seien.
+
+<sup>2</sup> Gegen Verfügungen der Polizei über Rayonverbote, Meldeauflagen und den Polizeigewahrsam gemäss Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen kann binnen zehn Tagen seit deren Mitteilung schriftlich beim Verwaltungsgericht Beschwerde erhoben werden. \*
+
+<sup>3</sup> Beschwerden gegen Verfügungen gemäss Absatz 2 kommt aufschiebende Wirkung zu, wenn dadurch der Zweck der Massnahme nicht gefährdet wird und wenn das Verwaltungsgericht diese in einem Zwischenentscheid ausdrücklich gewährt. Im Übrigen richten sich das Verfahren und der Rechtsschutz nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^6]. \*
+
+# 11. Schlussbestimmungen
+
+###### Art. 45 Vollzugsbestimmungen
+
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen Verordnungen.
+
+###### Art. 46 Änderung bisherigen Rechts[^7]
+
+###### Art. 47 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.
+
+Datum des Inkrafttretens: 1. Mai 2008[^8]
+
+SBE X/5 279
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 06.05.2007 | 01.05.2008 | Erlass | Erstfassung | SBE X/5 279 |
+| 04.05.2008 | 01.01.2009 | Art. 44 Abs. 1 | geändert | SBE X/7 516 |
+| 03.05.2009 | 01.01.2010 | Art. 44 Abs. 2 | geändert | SBE XI/2 143 |
+| 03.05.2009 | 01.01.2010 | Art. 44 Abs. 3 | eingefügt | SBE XI/2 143 |
+| 02.05.2010 | 01.01.2011 | Art. 16 Abs. 4 | aufgehoben | SBE XI/6 404 |
+| 02.05.2010 | 01.01.2011 | Art. 16a | eingefügt | SBE XI/6 404 |
+| 02.05.2010 | 01.01.2011 | Art. 16b | eingefügt | SBE XI/6 404 |
+| 02.05.2010 | 01.01.2011 | Art. 16c | eingefügt | SBE XI/6 404 |
+| 01.05.2011 | 01.07.2011 | Art. 32a | eingefügt | SBE XII/2 96 |
+| 01.05.2011 | 01.07.2011 | Art. 33 Abs. 2 | eingefügt | SBE XII/2 96 |
+| 06.05.2012 | 01.07.2012 | Art. 26a | eingefügt | SBE XII/4 252 |
+| 06.05.2012 | 01.07.2012 | Art. 26b | eingefügt | SBE XII/4 252 |
+| 06.05.2012 | 01.07.2012 | Art. 26c | eingefügt | SBE XII/4 252 |
+| 06.05.2012 | 01.01.2013 | Art. 16a Abs. 2 | geändert | SBE XII/4 282 |
+| 06.05.2012 | 01.01.2013 | Art. 19 | Sachüberschrift geänd. | SBE XII/4 282 |
+| 06.05.2012 | 01.01.2013 | Art. 19 Abs. 1 | geändert | SBE XII/4 282 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.05.2007 | 01.05.2008 | Erstfassung | SBE X/5 279 |
+| Art. 16 Abs. 4 | 02.05.2010 | 01.01.2011 | aufgehoben | SBE XI/6 404 |
+| Art. 16a | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 404 |
+| Art. 16a Abs. 2 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
+| Art. 16b | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 404 |
+| Art. 16c | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 404 |
+| Art. 19 | 06.05.2012 | 01.01.2013 | Sachüberschrift geänd. | SBE XII/4 282 |
+| Art. 19 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
+| Art. 26a | 06.05.2012 | 01.07.2012 | eingefügt | SBE XII/4 252 |
+| Art. 26b | 06.05.2012 | 01.07.2012 | eingefügt | SBE XII/4 252 |
+| Art. 26c | 06.05.2012 | 01.07.2012 | eingefügt | SBE XII/4 252 |
+| Art. 32a | 01.05.2011 | 01.07.2011 | eingefügt | SBE XII/2 96 |
+| Art. 33 Abs. 2 | 01.05.2011 | 01.07.2011 | eingefügt | SBE XII/2 96 |
+| Art. 44 Abs. 1 | 04.05.2008 | 01.01.2009 | geändert | SBE X/7 516 |
+| Art. 44 Abs. 2 | 03.05.2009 | 01.01.2010 | geändert | SBE XI/2 143 |
+| Art. 44 Abs. 3 | 03.05.2009 | 01.01.2010 | eingefügt | SBE XI/2 143 |
+
+[^1]: GS I F/1
+[^2]: GS V A/11/2
+[^3]: GS II A/6/1
+[^4]: GS VII D/11/1
+[^5]: GS II F/2
+[^6]: GS III G/1
+[^7]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+[^8]: B des RR vom 29. April 2008
