@@ -4,8 +4,8 @@ sr: "520.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/765"
 title: "Verordnung vom 20. Oktober 2010 über die Organisation von Einsätzen bei ABC- und Naturereignissen (ABCN-Einsatzverordnung)"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/765/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-765-20110101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/765/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-765-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Naturereignissen
 520.17
 
 (ABCN-Einsatzverordnung)
-vom 20. Oktober 2010 (Stand am 1. Januar 2011)
+vom 20. Oktober 2010 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 75 Absatz 1 des Bevölkerungs- und Zivilschutzgesetzes
@@ -494,22 +494,31 @@ die Einsatzelemente des VBS.
 4. Abschnitt:
 Besondere Bestimmungen für biologische Schadenereignisse
 Art. 13
+
 Einsatz
+
 Im Ereignisfall kann der BST ABCN auf Antrag des Eidgenössischen Departements
-des Innern, des Eidgenössischen Volkswirtschaftsdepartements oder des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation die Koordination übernehmen.
+des Innern, des Departement für Wirtschaft, Bildung und Forschung7 oder des
+Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation
+die Koordination übernehmen.
+
+7
+
+6
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+
+ABCN-Einsatzverordnung
+
 Art. 14
+
+520.17
 
 Aufgaben
 
 Die folgenden Bundesämter betreiben eine nationale Anlauf- und Informationsstelle
 sowie eine nationale Hotline für die Bevölkerung:
-
-6
-
-ABCN-Einsatzverordnung
-
-520.17
-
 a.
 
 das BAG bei einem Ereignis mit humanpathogenen Organismen;
@@ -582,16 +591,14 @@ Stellen und Mittel zur Verfügung:
 a.
 
 das BABS bei einem Ereignis mit chemischen Kampfstoffen (Referenzlabor);
-
-b.
-
-die Einsatzelemente des VBS.
-
 7
 
 520.17
+b.
 
 Bevölkerungs- und Zivilschutz
+
+die Einsatzelemente des VBS.
 
 6. Abschnitt: Besondere Bestimmungen für Naturereignisse
 Art. 19
@@ -774,14 +781,14 @@ Anhang 2
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung vom 17. Oktober 20077 über die Einsatzorganisation bei erhöhter
+Die Verordnung vom 17. Oktober 20078 über die Einsatzorganisation bei erhöhter
 Radioaktivität wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…8
+…9
 
-7
 8
+9
 
 [AS 2007 4943, 2008 5747 Anhang Ziff. 11]
 Die Änderungen können unter AS 2010 5395 konsultiert werden.
