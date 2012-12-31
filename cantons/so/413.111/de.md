@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "413.111"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/80354/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/80355/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16242"
 format: "pdf"
 ---
 
 413.111
 Volksschulgesetz
-Vom 14. September 1969 (Stand 1. August 2012)
+Vom 14. September 1969 (Stand 1. Januar 2013)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 47 der Kantonsverfassung vom 23. Oktober 1887
@@ -359,11 +359,9 @@ e)*
 
 Versetzung in eine andere Klasse oder in ein anderes Schulhaus. Nötigenfalls wird die Versetzung an eine Schule einer anderen Gemeinde bei der zuständigen Behörde veranlasst;
 Verweis oder Androhung des Ausschlusses von der Schule gemäss litera e) bei wiederholten oder schweren Verstössen;
-Teilweiser oder vollständiger Ausschluss vom Unterricht während
-höchstens zwölf Wochen pro Schuljahr, mit zwingender Benachrichtigung der Vormundschaftsbehörde für Schüler, welche durch ihr
-Verhalten den ordentlichen Schulbetrieb erheblich beeinträchtigen
-oder das eigene Wohl oder dasjenige von anderen Personen schwerwiegend gefährden. Ein Schulausschluss beinhaltet gleichzeitig das
-Verbot, sich ohne Genehmigung des Schulleiters auf dem Schulareal
+teilweiser oder vollständiger Ausschluss vom Unterricht während
+höchstens zwölf Wochen pro Schuljahr, mit zwingender Benachrichtigung der Kindesschutzbehörde für Schüler, welche durch ihr Verhalten den ordentlichen Schulbetrieb erheblich beeinträchtigen
+oder das eigene Wohl oder dasjenige von anderen Personen schwerwiegend gefährden. Bei einem Schulausschluss ist es gleichzeitig verboten, sich ohne Genehmigung des Schulleiters auf dem Schulareal
 aufzuhalten.
 
 § 24quater* c) Verfahren
@@ -385,7 +383,8 @@ Beschäftigung, mit dem Ziel der Wiedereingliederung und ordentlichen
 Beendigung der obligatorischen Schulzeit. Die Lehrperson plant rechtzeitig
 die Wiedereingliederung.
 2
-Bei einem Ausschluss von der Schule (§ 24 ter Abs. 3 lit. e) trifft die Vormundschaftsbehörde die nötigen Abklärungen und ordnet die erforderlichen schulexternen Massnahmen an.
+Bei einem Ausschluss von der Schule (§ 24ter Abs. 3 Bst. e) trifft die Kindesschutzbehörde die nötigen Abklärungen und ordnet die erforderlichen
+schulexternen Massnahmen an.*
 3
 Die Kostentragung für die Betreuung und Beschäftigung der von der
 Schule ausgeschlossenen Schüler richtet sich nach den Bestimmungen des
@@ -2676,6 +2675,7 @@ Titel 6.2.3.
 24.01.2012
 24.01.2012
 24.01.2012
+25.01.2012
 
 01.08.2012
 01.08.2012
@@ -2683,13 +2683,11 @@ Titel 6.2.3.
 01.08.2012
 01.08.2012
 01.08.2012
+01.01.2013
 
-§ 80 Abs. 1
-§ 80 Abs. 3
-§ 80 Abs. 4
-§ 80 Abs. 5
-Titel 7.4.
-§ 100
+25.01.2012
+
+01.01.2013
 
 Änderung
 aufgehoben
@@ -2732,10 +2730,22 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
+geändert
 
 GS 2012, 5
 GS 2012, 5
 
+§ 80 Abs. 1
+§ 80 Abs. 3
+§ 80 Abs. 4
+§ 80 Abs. 5
+Titel 7.4.
+§ 100
+§ 24ter Abs. 3,
+e)
+§ 24quinquies Abs. geändert
+2
+
 GS 2012, 5
 GS 2012, 5
 GS 2012, 5
@@ -2757,6 +2767,8 @@ GS 2012, 5
 GS 2012, 5
 GS 2012, 5
 GS 2012, 5
+GS 2012, 8
+GS 2012, 8
 
 31
 
@@ -3014,6 +3026,52 @@ Inkrafttreten
 01.08.2011
 01.08.2012
 
+GS Fundstelle
+GS 105, 49
+GS 2012, 5
+GS 2012, 5
+GS 101, 227
+GS 102, 124
+GS 105, 49
+
+01.08.2012
+01.08.2012
+01.08.2006
+01.08.2006
+01.01.2005
+01.01.2008
+01.01.2008
+01.01.2005
+01.01.2008
+01.01.2008
+01.01.2008
+
+Änderung
+aufgehoben
+totalrevidiert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+totalrevidiert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
 § 21 Abs. 1
 § 21 Abs. 2
 § 22
@@ -3041,8 +3099,12 @@ Inkrafttreten
 § 24ter Abs. 3
 § 24ter Abs. 3,
 e)
+§ 24ter Abs. 3,
+e)
 § 24quater
 § 24quinquies
+§ 24quinquies Abs.
+2
 § 24sexies
 § 25 Abs. 1
 § 25 Abs. 4
@@ -3077,21 +3139,28 @@ Titel 3.1.2.
 16.05.2007
 16.05.2007
 16.05.2007
+25.01.2012
 
-01.08.2012
-01.08.2012
-01.08.2006
-01.08.2006
-01.01.2005
-01.01.2008
-01.01.2008
-01.01.2005
-01.01.2008
-01.01.2008
-01.01.2008
+01.01.2013
+
+geändert
+
+GS 2012, 8
 
 16.05.2007
 31.08.2004
+25.01.2012
+
+01.01.2008
+01.01.2005
+01.01.2013
+
+totalrevidiert
+eingefügt
+geändert
+
+GS 2012, 8
+
 31.08.2004
 24.04.2005
 26.11.2006
@@ -3115,8 +3184,6 @@ Titel 3.1.2.
 26.11.2006
 26.11.2006
 
-01.01.2008
-01.01.2005
 01.01.2005
 01.08.2006
 01.01.2008
@@ -3140,57 +3207,6 @@ Titel 3.1.2.
 01.08.2011
 01.08.2011
 
-§ 30 Abs. 1
-§ 30 Abs. 1, a)
-§ 30 Abs. 1, b)
-§ 30 Abs. 1, c)
-
-26.11.2006
-26.11.2006
-26.11.2006
-26.11.2006
-
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-
-Änderung
-aufgehoben
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-aufgehoben
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-eingefügt
-totalrevidiert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 105, 49
-GS 2012, 5
-GS 2012, 5
-GS 101, 227
-GS 102, 124
-GS 105, 49
-
-totalrevidiert
-eingefügt
 eingefügt
 geändert
 geändert
@@ -3214,10 +3230,6 @@ geändert
 geändert
 Sachüberschrift
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 
 GS 101, 227
 GS 105, 49
@@ -3242,15 +3254,14 @@ GS 2012, 5
 GS 2012, 5
 -
 
-GS 101, 227
-GS 101, 227
-GS 101, 227
-GS 101, 227
-
 33
 
 413.111
 Element
+§ 30 Abs. 1
+§ 30 Abs. 1, a)
+§ 30 Abs. 1, b)
+§ 30 Abs. 1, c)
 § 30 Abs. 1, d)
 § 30 Abs. 1, d)
 § 30 Abs. 2
@@ -3263,6 +3274,10 @@ Element
 
 Beschluss
 26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
 16.05.2007
 26.11.2006
 26.11.2006
@@ -3273,6 +3288,10 @@ Beschluss
 24.01.2012
 
 Inkrafttreten
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
 01.08.2011
 01.08.2011
 01.08.2011
@@ -3322,10 +3341,6 @@ Titel 3.2.2.
 § 37octies
 § 37novies
 § 38
-§ 39
-§ 40
-§ 41
-§ 42
 
 26.11.2006
 24.01.2012
@@ -3366,10 +3381,6 @@ Titel 3.2.2.
 16.05.2007
 16.05.2007
 24.04.2005
-07.12.1986
-29.10.2008
-29.10.2008
-29.10.2008
 
 01.08.2011
 01.08.2012
@@ -3410,14 +3421,14 @@ Titel 3.2.2.
 01.01.2008
 01.01.2008
 01.08.2006
-16.04.1988
-01.01.2009
-01.01.2009
-01.01.2009
 
 34
 
 Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 aufgehoben
 eingefügt
@@ -3467,12 +3478,12 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
-aufgehoben
-totalrevidiert
-totalrevidiert
-totalrevidiert
 
 GS Fundstelle
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
 GS 101, 227
 GS 102, 124
 GS 101, 227
@@ -3509,6 +3520,10 @@ GS 2012, 5
 
 413.111
 Element
+§ 39
+§ 40
+§ 41
+§ 42
 § 43
 § 44
 § 44bis
@@ -3519,6 +3534,10 @@ Element
 § 48
 
 Beschluss
+07.12.1986
+29.10.2008
+29.10.2008
+29.10.2008
 29.10.2008
 26.11.2006
 26.11.2006
@@ -3529,6 +3548,10 @@ Beschluss
 24.01.2012
 
 Inkrafttreten
+16.04.1988
+01.01.2009
+01.01.2009
+01.01.2009
 01.01.2009
 01.04.2009
 01.04.2009
@@ -3657,23 +3680,18 @@ Titel 5.3.
 
 § 66 Abs. 1
 § 66 Abs. 1, a)
-§ 66 Abs. 1, b)
-§ 66 Abs. 2
-§ 67
 
 24.01.2012
 24.01.2012
-24.01.2012
-24.01.2012
-24.04.2005
 
 01.08.2012
 01.08.2012
-01.08.2012
-01.08.2012
-01.08.2006
 
 Änderung
+aufgehoben
+totalrevidiert
+totalrevidiert
+totalrevidiert
 totalrevidiert
 totalrevidiert
 eingefügt
@@ -3724,9 +3742,6 @@ Sachüberschrift
 geändert
 geändert
 geändert
-geändert
-geändert
-totalrevidiert
 
 GS Fundstelle
 GS 101, 227
@@ -3741,20 +3756,26 @@ GS 2012, 5
 GS 2012, 5
 GS 2012, 5
 GS 2012, 5
-GS 2012, 5
-GS 2012, 5
--
 
 35
 
 413.111
 Element
+§ 66 Abs. 1, b)
+§ 66 Abs. 2
+§ 67
 § 67
 
 Beschluss
 24.01.2012
+24.01.2012
+24.04.2005
+24.01.2012
 
 Inkrafttreten
+01.08.2012
+01.08.2012
+01.08.2006
 01.08.2012
 
 § 67 Abs. 1
@@ -3841,9 +3862,6 @@ Titel 6.2.1.
 § 79ter
 § 79ter Abs. 2,
 a)
-§ 79ter Abs. 4,
-c)
-Titel 6.2.3.
 
 24.01.2012
 24.01.2012
@@ -3875,11 +3893,6 @@ Titel 6.2.3.
 24.04.2005
 24.01.2012
 
-36
-
-GS Fundstelle
-GS 2012, 5
-
 01.08.2012
 01.08.2012
 01.08.2012
@@ -3910,7 +3923,12 @@ GS 2012, 5
 01.08.2006
 01.08.2012
 
+36
+
 Änderung
+geändert
+geändert
+totalrevidiert
 Sachüberschrift
 geändert
 geändert
@@ -3961,22 +3979,10 @@ eingefügt
 eingefügt
 geändert
 
-24.01.2012
-
-01.08.2012
-
-geändert
-
+GS Fundstelle
 GS 2012, 5
-
-24.04.2005
-
-01.08.2006
-
-geändert
-
--
-
+GS 2012, 5
+GS 2012, 5
 GS 2012, 5
 GS 2012, 5
 GS 2012, 5
@@ -3999,19 +4005,37 @@ GS 2012, 5
 
 413.111
 Element
+§ 79ter Abs. 4,
+c)
+Titel 6.2.3.
 Titel 6.2.3.
 § 80
 § 80
 
 Beschluss
 24.01.2012
-24.04.2005
-24.01.2012
 
 Inkrafttreten
 01.08.2012
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2012, 5
+
+24.04.2005
+24.01.2012
+24.04.2005
+24.01.2012
+
 01.08.2006
 01.08.2012
+01.08.2006
+01.08.2012
+
+GS 2012, 5
+GS 2012, 5
 
 § 80 Abs. 1
 § 80 Abs. 3
@@ -4103,7 +4127,7 @@ Titel 7.4.
 01.08.2012
 01.08.2012
 
-Änderung
+geändert
 geändert
 totalrevidiert
 Sachüberschrift
@@ -4138,9 +4162,6 @@ eingefügt
 eingefügt
 eingefügt
 
-GS Fundstelle
-GS 2012, 5
-GS 2012, 5
 GS 2012, 5
 GS 2012, 5
 GS 2012, 5
