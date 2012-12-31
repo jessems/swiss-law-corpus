@@ -4,33 +4,336 @@ sr: "412.101.220.98"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/40"
 title: "Ordinanza della SEFRI del 5 dicembre 2008 sulla formazione professionale di base Scultrice su legno/Scultore su legno con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/40/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-40-20090201-it-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/40/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2009-40-20130101-it-xml.xml"
+format: "akn"
 ---
 
-Ordinanza
-sulla formazione professionale di base
-Scultrice su legno/Scultore su legno
-con attestato federale di capacità (AFC)1
-
 412.101.220.98
 
-del 5 dicembre 2008 (Stato 1° febbraio 2009)
+Ordinanza della SEFRI**[^1]** <br>sulla formazione professionale di base <br>Scultrice su legno/Scultore su legno <br>con attestato federale di capacità (AFC)
 
-Entrata in vigore: 1° febbraio 2009
+del 5 dicembre 2008 (Stato 1° gennaio 2013) (Stato 1° gennaio 2013)
 
-RU 2009 237
-1
-Questa O non è pubblicata nella RU né nella RS. Può essere ottenuta presso l’Ufficio
-federale delle costruzioni e della logistica, Vendita di pubblicazioni federali, 3003 Berna,
-www.bundespublikationen.ch. Il testo è pubblicato su internet all’indirizzo:
-http://www.bbt.admin.ch/themen/grundbildung/00470/index.html?lang=it
+| 90003 | Scultrice su legno AFC/Scultore su legno AFC Holzbildhauerin EFZ/Holzbildhauer EFZ Sculptrice sur bois CFC/Sculpteur sur bois CFC |
+|---|---|
 
-1
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con il Segreteria di Stato dell’economia,
 
-412.101.220.98
+visto l’articolo 19 della legge federale del 13 dicembre 2002[^2] sulla formazione professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione <br>professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^4] sulla <br>protezione dei giovani lavoratori (OLL 5),
 
-2
+ordina:
 
-Istruzione professionale
+# Sezione 1: Oggetto e durata
+
+###### Art. 1 Denominazione e profilo professionale
+
+<sup>1</sup> La denominazione professionale è scultrice su legno AFC/scultore su legno AFC.
+
+<sup>2</sup>
+
+Gli scultori su legno AFC svolgono, in particolare, le seguenti attività e si contraddistinguono per i seguenti comportamenti:
+
+- a. sono in grado di progettare ed eseguire i più svariati lavori di scultura in modo autonomo, dalla progettazione alla realizzazione;
+- b. hanno una notevole abilità manuale e capacità tecniche, artistiche e creative;
+- c. lavorano prevalentemente il legno ma anche altri materiali con l’impiego di diversi attrezzi e macchinari;
+- d. hanno doti organizzative e di pianificazione, sono esatti, flessibili e autocritici;
+- e. espletano autonomamente le incombenze amministrative legate alla loro attività professionale;
+- f. hanno un fisico forte e resistente; dimostrano un atteggiamento orientato alla clientela;
+- g. dimostrano senso di responsabilità lavorando nel rispetto dell’ambiente.
+
+###### Art. 2 Durata e inizio
+
+<sup>1</sup> La formazione professionale di base dura quattro anni.
+
+<sup>2</sup> L’inizio della formazione professionale di base segue il calendario scolastico della relativa scuola professionale.
+
+# Sezione 2: Obiettivi ed esigenze
+
+###### Art. 3 Competenze
+
+<sup>1</sup> Gli obiettivi e le esigenze della formazione professionale di base sono espressi sotto forma di competenze operative secondo gli articoli da 4 a 6.
+
+<sup>2</sup> Essi valgono per tutti i luoghi di formazione.
+
+###### Art. 4 Competenza professionale
+
+La competenza professionale comprende conoscenze e capacità nei seguenti ambiti:
+
+- a. ordini;
+- b. amministrazione;
+- c. produzione.
+
+###### Art. 5 Competenza metodologica
+
+La competenza metodologica comprende conoscenze e capacità nei seguenti ambiti:
+
+- a. tecniche di lavoro e risoluzione di problemi;
+- b. strategie creative e sviluppo;
+- c. modo di pensare e operare orientato ai processi e conforme ai criteri economici;
+- d. strategie d’informazione e di comunicazione;
+- e. comportamento ecologico;
+- f. capacità di rappresentazione spaziale.
+
+###### Art. 6 Competenza sociale e personale
+
+La competenza sociale e personale comprende conoscenze e capacità nei seguenti ambiti:
+
+- a. autonomia e senso di responsabilità;
+- b. comunicazione e forme comportamentali;
+- c. capacità di lavorare sotto pressione e resistenza;
+- d. flessibilità;
+- e. interesse per l’arte e la cultura.
+
+# Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+
+###### Art. 7
+
+<sup>1</sup> All’inizio della formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+
+<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+
+<sup>3</sup>
+
+In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità al loro stato di formazione per le attività qui di seguito designate conformemente all’articolo 1 lettera g dell’ordinanza del DEFR[^5] del 4 dicembre 2007[^6] sui lavori pericolosi per i giovani:
+
+- – lavori che si effettuano con macchine, equipaggiamenti o attrezzi che presentano rischi di incidenti, che presumibilmente i giovani, per mancanza di sicurezza o per scarsa esperienza o formazione, non possono individuare o prevenire.
+
+<sup>4</sup> Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, adeguate al più elevato pericolo d’infortunio; esse devono riflettersi negli obiettivi di valutazione concernenti la sicurezza sul lavoro e la protezione della salute riportati nel piano di formazione.
+
+# Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
+
+###### Art. 8 Parti svolte dai luoghi di formazione
+
+<sup>1</sup> La formazione professionale pratica si svolge in media su 3,5 giorni alla settimana per tutta la durata della formazione professionale di base.
+
+<sup>2</sup> L’insegnamento scolastico obbligatorio comprende 1800 lezioni. Di queste 160 lezioni sono dedicate all’insegnamento dello sport.
+
+<sup>3</sup> I corsi interaziendali hanno una durata complessiva minima di 23 e massima di 27 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
+
+###### Art. 9 Lingua d’insegnamento
+
+<sup>1</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
+
+<sup>2</sup> È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra lingua nazionale o in inglese.
+
+<sup>3</sup> I Cantoni possono autorizzare altre lingue d’insegnamento.
+
+# Sezione 5: Piano di formazione e cultura generale
+
+###### Art. 10 Piano di formazione
+
+<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione, redatto dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+
+<sup>2</sup>
+
+Il piano di formazione specifica le competenze operative di cui agli articoli 4–6 come segue:
+
+- a. spiega la loro rilevanza per la formazione professionale di base;
+- b. definisce il tipo di comportamento atteso in determinate situazioni di lavoro;
+- c. precisa le competenze operative mediante obiettivi di valutazione concreti;
+- d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+
+<sup>3</sup>
+
+Il piano di formazione stabilisce inoltre:
+
+- a. la struttura curricolare della formazione professionale di base;
+- b. l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata della formazione di base;
+- c. i campi di qualificazione e la nota dei luoghi di formazione menzionati nel certificato delle note secondo l’articolo 22 capoverso 3 e rilevanti per le ripetizioni secondo l’articolo 20;
+- d. le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+
+<sup>4</sup> Al piano di formazione è allegato l’elenco della documentazione concernente l’attuazione della formazione professionale di base di scultore su legno AFC con indicazione di titolo, data e centro di distribuzione.
+
+###### Art. 11 Cultura generale
+
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+
+# Sezione 6: Requisiti per gli operatori della formazione di base organizzata <br>dall’azienda
+
+###### Art. 12 Requisiti professionali minimi richiesti ai formatori
+
+I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+
+- a. attestato federale di capacità di scultore su legno e almeno tre anni di pratica professionale nel campo d’insegnamento;
+- b. attestato di capacità di scultore su legno qualificato e almeno tre anni di pratica professionale nel campo d’insegnamento;
+- c. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività dello scultore su legno AFC e almeno cinque anni di pratica professionale nel campo d’insegnamento;
+- d. diploma di formazione professionale superiore in ambito pertinente.
+
+###### Art. 13 Numero massimo di persone in formazione
+
+<sup>1</sup>
+
+In un’azienda può svolgere il tirocinio una persona in formazione se:
+
+- a. è occupato al 100 per cento un formatore qualificato; oppure
+- b. sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+
+<sup>2</sup> Quando una persona arriva all’ultimo anno della formazione professionale di base, un’altra persona in formazione può iniziare il tirocinio.
+
+<sup>3</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
+
+<sup>4</sup> È considerato specialista il titolare di un attestato federale di capacità nel campo della persona in formazione o chi dispone di una qualifica equivalente.
+
+<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+
+# Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+
+###### Art. 14 Formazione in azienda
+
+<sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
+
+<sup>2</sup> Il formatore controlla e firma tale documentazione ogni trimestre. La discute con la persona in formazione almeno una volta al semestre.
+
+<sup>3</sup> Il formatore rileva in un rapporto lo stato di formazione della persona e lo discute con quest’ultima almeno una volta al semestre.
+
+###### Art. 15 Formazione scolastica e formazione di base organizzata dalla scuola
+
+Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
+
+###### Art. 16 Formazione nei corsi interaziendali
+
+<sup>1</sup> Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione dopo ogni corso frequentato mediante controlli delle competenze.
+
+<sup>2</sup> I controlli delle competenze dei corsi interaziendali valutati vengono espressi in note e confluiscono nel calcolo della nota dei luoghi di formazione di cui all’articolo 19 capoverso 3.
+
+# Sezione 8: Procedura di qualificazione
+
+###### Art. 17 Ammissione
+
+<sup>1</sup>
+
+È ammesso alla procedura di qualificazione chi ha assolto la formazione professionale di base:
+
+- a. secondo le disposizioni della presente ordinanza;
+- b. in un istituto di formazione autorizzato dal Cantone; o
+- c. al di fuori di un ciclo di formazione regolamentato, se dimostra di soddisfare i requisiti per l’esame finale.
+
+<sup>2</sup> Dell’esperienza professionale richiesta per l’ammissione a una procedura di qualificazione di cui all’articolo 32 OFPr devono essere stati svolti almeno tre anni nel campo dello scultore su legno AFC.
+
+###### Art. 18 Oggetto, durata e svolgimento
+
+<sup>1</sup> Nella procedura di qualificazione si deve dimostrare di aver acquisito le competenze di cui agli articoli 4–6.
+
+<sup>2</sup>
+
+Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
+
+- a. «lavoro pratico», della durata di 20–24 ore. La persona in formazione deve dimostrare di poter eseguire in modo professionalmente corretto e adeguato alle necessità e alla situazione le attività richieste nell’ambito di un lavoro prestabilito o in situazioni date. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e del materiale relativo ai corsi interaziendali;
+- b. «conoscenze professionali», della durata di quattro ore. L’esame è orale e scritto. L’esame orale consiste in un colloquio professionale e dura al massimo un’ora. Il colloquio professionale si basa sulla documentazione dell’apprendimento, di cui i presenti sono in possesso;
+- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+
+###### Art. 19 Superamento, calcolo e ponderazione delle note
+
+<sup>1</sup>
+
+L’esame finale è superato se:
+
+- a. per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una nota superiore; e
+- b. la nota complessiva raggiunge o supera il 4.
+
+<sup>2</sup> La nota complessiva è data dalla media, arrotondata a un decimale, delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata dei luoghi di formazione.
+
+<sup>3</sup>
+
+La nota dei luoghi di formazione è data dalla media, arrotondata a un decimale, delle note relative:
+
+- a. all’insegnamento professionale;
+- b. ai corsi interaziendali.
+
+<sup>4</sup> La nota dell’insegnamento professionale è data dalla media, arrotondata alla mezza nota o alla nota intera, di tutte le note semestrali relative all’insegnamento professionale.
+
+<sup>5</sup> La nota dei corsi interaziendali è data dalla media, arrotondata al punto o al mezzo punto, delle note conseguite nei controlli delle competenze.
+
+<sup>6</sup>
+
+Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente ponderazione:
+
+- a. lavoro pratico: conta doppio;
+- b. conoscenze professionali: conta una volta sola;
+- c. cultura generale: conta una volta sola;
+- d. nota dei luoghi di formazione: conta una volta sola.
+
+###### Art. 20 Ripetizioni
+
+<sup>1</sup> La ripetizione della procedura di qualificazione è disciplinata dall’articolo 33 OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto interamente.
+
+<sup>2</sup> Qualora si ripeta la procedura di qualificazione senza frequentare nuovamente l’insegnamento professionale e i corsi interaziendali, per il calcolo della nota dei luoghi di formazione rimangono valide le note conseguite in precedenza. Se si ripetono almeno due semestri di insegnamento professionale e gli ultimi due corsi interaziendali, fanno stato solo le nuove note.
+
+###### Art. 21 Caso particolare
+
+Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione regolamentato ai sensi della presente ordinanza, invece della nota dei luoghi di formazione si terrà in considerazione quella del campo di qualificazione «conoscenze professionali».
+
+# Sezione 9: Attestazioni e titolo
+
+###### Art. 22
+
+<sup>1</sup> Chi ha superato la procedura di qualificazione, consegue l’attestato federale di capacità (AFC).
+
+<sup>2</sup> L’attestato federale di capacità conferisce al titolare il diritto di avvalersi della designazione legalmente protetta di «scultrice su legno AFC»/«scultore su legno AFC».
+
+<sup>3</sup>
+
+Nel certificato delle note figurano:
+
+- a. la nota complessiva;
+- b. le note di ogni campo di qualificazione dell’esame finale e la nota dei luoghi di formazione.
+
+# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità <br>per scultori su legno AFC
+
+###### Art. 23
+
+<sup>1</sup>
+
+La Commissione svizzera per lo sviluppo professionale e la qualità per scultori su legno AFC ha la seguente composizione:
+
+- a. da due a quattro rappresentanti delle associazioni *Verband Schweizer Ho**l**z**bildhauer (VSHB)* e *Brienzer Holzbildhauer*;
+- b. da uno a due rappresentanti della comunità d’interessi *Interessengemei**n**schaft Kunsthandwerk Holz (IGKH)*;
+- c. da uno a due rappresentanti dei docenti di materie professionali;
+- d. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
+
+<sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
+
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^9] sulle commissioni. Essa si autocostituisce.
+
+<sup>4</sup>
+
+La Commissione ha i seguenti compiti:
+
+- a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 10 agli sviluppi economici, tecnologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Gli adeguamenti devono ottenere il consenso dei rappresentanti della Confederazione e dei Cantoni;
+- b. richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa, segnatamente le competenze di cui agli articoli 4–6.
+
+# Sezione 11: Disposizioni finali
+
+###### Art. 24 Diritto previgente: abrogazione
+
+<sup>1</sup>
+
+Sono abrogati:
+
+- a. il regolamento del 1° luglio 1993[^10] concernente il tirocinio e l’esame finale di tirocinio per scultori su legno;
+- b. il programma del 1° luglio 1993[^11] per l’insegnamento professionale degli scultori su legno.
+
+###### Art. 25 Disposizioni transitorie
+
+<sup>1</sup> Le persone che hanno iniziato la formazione di scultore su legno prima del 1<sup>o</sup> gennaio 2009 la portano a termine in base al diritto anteriore.
+
+<sup>2</sup> Chi ripete l’esame finale di tirocinio per scultore su legno entro il 31 dicembre 2014 viene valutato, su richiesta, in base al diritto anteriore.
+
+###### Art. 26 Entrata in vigore
+
+<sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2009.
+
+<sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (art. 16–22) entrano in vigore il 1° gennaio 2013.
+
+[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RS 822.115
+[^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
+[^6]: RS 822.115.2
+[^7]: RS 412.101.241
+[^8]: RS 412.101.241
+[^9]: RS 172.31
+[^10]: FF 1993 III 189
+[^11]: FF 1993 III 189
