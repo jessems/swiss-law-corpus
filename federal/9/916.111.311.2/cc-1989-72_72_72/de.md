@@ -1,0 +1,66 @@
+---
+jurisdiction: "CH"
+sr: "916.111.311.2"
+eli: "https://fedlex.data.admin.ch/eli/cc/1989/72_72_72"
+title: "Verordnung vom 21. Dezember 1988 über die Anwendung des Übereinkommens betreffend Nahrungsmittelhilfe des Internationalen Weizenabkommens von 1986"
+lang: "de"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/72_72_72/20130101/de/xml/fedlex-data-admin-ch-eli-cc-1989-72_72_72-20130101-de-xml-1.xml"
+format: "akn"
+---
+
+916.111.311.2
+
+Verordnung <br>über die Anwendung des Übereinkommens <br>betreffend Nahrungsmittelhilfe <br>des Internationalen Weizenabkommens von 1986**[^1]**
+
+vom 21. Dezember 1988 (Stand am 1. Januar 2013)
+
+Der Schweizerische Bundesrat,
+
+in Ausführung des Übereinkommens vom 13. März 1986[^2] <br>betreffend Nahrungsmittelhilfe des Internationalen Weizenabkommens von 1986,
+
+verordnet:
+
+###### Art. 1 Zuständige Bundesstellen für die Anwendung und den Vollzug <br>des Übereinkommens
+
+<sup>1</sup> Die Grundsatzfragen der Anwendung des Übereinkommens betreffend Nahrungsmittelhilfe des Internationalen Weizenabkommens von 1986[^3] (Übereinkommen) behandelt das Interdepartementale Komitee für internationale Entwicklungszusammenarbeit und humanitäre Hilfe (IKEH) gemäss Artikel 24 der Verordnung vom 12. Dezember 1977[^4] über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe. Das Bundesamt für Landwirtschaft[^5] und weitere betroffene Bundesstellen nehmen an den entsprechenden Sitzungen teil.
+
+<sup>2</sup>
+
+Im übrigen werden mit der Anwendung und dem Vollzug des Übereinkommens beauftragt:
+
+- a. die Direktion für Entwicklungszusammenarbeit und humanitäre Hilfe des Eidgenössischen Departementes für auswärtige Angelegenheiten;
+- b. das Bundesamt für Landwirtschaft des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung[^6].
+
+###### Art. 2 Finanzielle Mittel
+
+Die für die Anwendung des Übereinkommens benötigten Mittel werden im Voranschlag beim Eidgenössischen Departement für auswärtige Angelegenheiten eingesetzt und dem Rahmenkredit für die Weiterführung der internationalen humanitären Hilfe der Eidgenossenschaft belastet.
+
+###### Art. 3 Zuteilung der Hilfslieferungen
+
+<sup>1</sup> Die Direktion für Entwicklungszusammenarbeit und humanitäre Hilfe teilt im Einvernehmen mit dem Bundesamt für Landwirtschaft den Empfängern die Hilfslieferungen von Getreide oder seinen Verarbeitungsprodukten direkt oder über zwischenstaatliche Organisationen und private Hilfswerke zu.
+
+<sup>2</sup> Die Finanzkompetenzen richten sich nach Artikel 16 Absatz 2 und Anhang 2 der Verordnung vom 12. Dezember 1977[^7] über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe.
+
+###### Art. 4 Abschluss von Vereinbarungen
+
+Werden Getreide oder seine Verarbeitungsprodukte vom Bund selber beschafft, schliesst das Bundesamt für Landwirtschaft die entsprechenden Vereinbarungen ab und überwacht ihre Einhaltung.
+
+###### Art. 5 Berichterstattung
+
+Das Bundesamt für Landwirtschaft erstattet im Einvernehmen mit der Direktion für Entwicklungszusammenarbeit und humanitäre Hilfe dem in Artikel IX des Übereinkommens genannten Komitee für die Nahrungsmittelhilfe Bericht über die Erfüllung der schweizerischen Verpflichtungen. Das Bundesamt für Landwirtschaft vertritt die Schweiz an den Verhandlungen dieses Komitees.
+
+###### Art. 6 Schlussbestimmung
+
+<sup>1</sup> Der Bundesratsbeschluss vom 26. Januar 1972[^8] über die Durchführung des Internationalen Weizenabkommens 1971 (Übereinkommen betreffend Nahrungsmittelhilfe) wird aufgehoben.
+
+<sup>2</sup> Diese Verordnung tritt am 1. Januar 1989 in Kraft.
+
+[^1]: Heute: des Internationalen Getreideabkommens von 1995
+[^2]: [AS 1987 1362, 1994 357. AS 1996 2642]. Siehe heute: das Internationales Getreide-Abkommen von 1995 (SR 0.916.111.311).
+[^3]: [AS 1987 1362, 1994 357. AS 1996 2642]. Siehe heute: das Internationales Getreide-Abkommen von 1995 (SR 0.916.111.311).
+[^4]: SR 974.01
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Juni 1993 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+[^7]: SR 974.01
+[^8]: [AS 1972 239, AS 1983 1555]
