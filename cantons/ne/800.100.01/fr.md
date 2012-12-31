@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.100.01"
 title: "Règlement sur l'autorisation d'exploitation et la surveillance des institutions"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/57505/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/57506/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10883"
 format: "pdf"
 ---
@@ -15,18 +15,17 @@ août
 2002
 
 Règlement
-sur l'autorisation d'exploitation
-et la surveillance des institutions
+sur l'autorisation d'exploitation et la surveillance des
+institutions (RASI), du 21 août 20021)
 
 Etat au
-er
-1 janvier 2011
+1er janvier 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
+vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19942);
 vu la loi fédérale sur les produits thérapeutiques (LPT), du 13 décembre
-20002);
-vu la loi de santé, du 6 février 19953);
+20003);
+vu la loi de santé, du 6 février 19954);
 vu le préavis du Conseil de santé, du 20 juin 2002;
 sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
 de la santé et de la sécurité,
@@ -46,7 +45,7 @@ des soins appropriés de qualité.
 Autorités
 compétentes
 
-Art. 24) 1Le Département de la santé et des affaires sociales (ci-après: le
+Art. 25) 1Le Département de la santé et des affaires sociales (ci-après: le
 département) est l'autorité compétente pour octroyer, renouveler, limiter ou
 retirer toute autorisation d'exploitation ainsi que pour exercer la surveillance
 des institutions au sens de l'article 81 de la loi de santé.
@@ -60,28 +59,33 @@ cette compétence à un autre département.
 Catégories
 d'institutions
 
-Art. 3 Au sens du présent règlement, les institutions, services et structures
+Art. 36) Au sens du présent règlement, les institutions, services et structures
 d'accueil (ci-après: les institutions) se répartissent dans les catégories
 suivantes:
 a) les services de prévention et de conseil;
-b) les services d'aide et de soins à domicile et les centres régionaux de santé;
-o
-
-FO 2002 N 63
 1)
-RS 832.10
+
+er
+
+Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+FO 2002 No 63
 2)
-RS 812.21
+RS 832.10
 3)
-RSN 800.1
+RS 812.21
 4)
+RSN 800.1
+5)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+6)
+Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013
 
 1
 
 800.100.01
-c) les établissements spécialisés, à savoir les foyers de jour, les familles
-d'accueil, les appartements protégés, les homes et les homes médicalisés;
+b) les services d'aide et de soins à domicile et les centres régionaux de santé;
+c) les établissements spécialisés pour personnes âgées, à savoir les foyers de
+jour ou de nuit, les appartements protégés et les établissements médicosociaux (EMS);
 d) les hôpitaux, les cliniques et les centres de soins et de réadaptation;
 e) les institutions parahospitalières, les laboratoires et autres institutions.
 
@@ -107,7 +111,7 @@ figurant à l'article 5, lettre a, soient remplies.
 Conditions de
 l'octroi
 
-Art. 55) 1L'autorisation est délivrée à l'institution qui, en fonction de sa mission
+Art. 57) 1L'autorisation est délivrée à l'institution qui, en fonction de sa mission
 et des prestations qu'elle offre, démontre que:
 a) elle est dirigée par une ou des personnes de moins de 65 ans dans les
 institutions reconnues d'utilité publique, respectivement de 70 ans au plus
@@ -133,7 +137,7 @@ statistiques fédérales et cantonales ainsi que toutes autres données
 nécessaires à la politique de santé publique. Les dispositions de la loi fédérale
 sur la protection des données demeurent réservées.
 
-5)
+7)
 
 2
 
@@ -404,9 +408,11 @@ Les soins de base délégués et les autres prestations au sens de l'article 19 
 présent règlement sont effectués par du personnel disposant des qualifications
 requises à cet effet.
 Evaluation;
-Art. 24 Les services d'aide et de soins à domicile appliquent la méthode
-méthode reconnue d’évaluation des besoins et d’allocation des ressources reconnue par le
+Art. 24
+méthode reconnue
 
+Les services d'aide et de soins à domicile appliquent la méthode
+d’évaluation des besoins et d’allocation des ressources reconnue par le
 canton.
 
 Section 3: Centres régionaux de santé
@@ -422,7 +428,7 @@ de protection de la grossesse.
 Forme juridique
 
 Art. 26 Les centres régionaux de santé sont organisés sous la forme juridique
-de la fondation au sens des articles 80 et suivants du code civil6).
+de la fondation au sens des articles 80 et suivants du code civil 8).
 
 Organisation
 
@@ -436,29 +442,31 @@ Section 1: Définitions
 Etablissements
 spécialisés
 
-Art. 28 1Les établissements spécialisés sont des structures destinées à
-l'hébergement de personnes adultes, âgées, handicapées ou dépendantes.
-2
-
-Sont considérés comme structures d'hébergement:
-
-a) les foyers de jour;
+Art. 289) 1Sont considérés comme établissements spécialisés pour personnes
+âgées les:
+a) foyers de jour ou de nuit;
 b) les familles d'accueil;
-6)
+c) appartements protégés;
+8)
+9)
 
 6
 
 RS 210
+Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013
 
 800.100.01
-c) les appartements protégés;
-d) les homes;
+d) établissements médico-sociaux (EMS);
 e) les homes médicalisés.
+2
+
+Par personnes âgées, on entend les personnes qui sont en principe en âge de
+bénéficier des prestations selon la loi fédérale sur l'assurance vieillesse et
+survivants (LAVS), du 20 décembre 1946
 3
 
-Les établissements spécialisés prenant en charge des personnes sujettes à
-des conduites addictives et tributaires de soins sont soumis à l'arrêté
-spécifique sur la surveillance des institutions, du 16 août 19997).
+Abrogé
+
 Foyers de jour
 
 Art. 29 1Les foyers de jour sont des structures qui accueillent des personnes
@@ -472,15 +480,7 @@ en animation socio-culturelle ou dans le domaine médico-social.
 
 La dotation en personnel d'encadrement et d'animation doit être au moins de
 0,25 employé-e par journée de personne accueillie.
-Familles d'accueil
-
-Art. 30 1Les familles d'accueil sont des personnes ou familles qui accueillent
-au maximum quatre résidants. Elles ne sont pas reconnues comme
-prestataires de soins au sens de la LAMal.
-2
-
-Dans les familles d'accueil, la dotation en personnel doit être au moins de
-0,30 employé-e par personne hébergée.
+Art. 3010)
 Appartements
 protégés
 
@@ -488,63 +488,60 @@ Art. 31 1Les appartements protégés sont des immeubles ou parties
 d'immeubles spécialement aménagés pour loger des personnes ayant besoin
 d'une aide médico-sociale et respectant les normes applicables selon la loi
 fédérale encourageant la construction et l'accession à la propriété de
-logements, du 4 octobre 19748), et ses ordonnances d'exécution.
+logements, du 4 octobre 197411), et ses ordonnances d'exécution.
 2
 
 Les organisations qui gèrent de tels appartements garantissent et
 coordonnent une offre de prestations adéquates en matière de soins, de
 ménage, de buanderie, de repas, d’animation et de sécurité.
-Homes
+Etablissements
+médico-sociaux
+(EMS)
 
-Art. 329) 1Les homes sont des établissements destinés à héberger, avec
-l'aide d'un personnel qualifié suffisant, des personnes adultes qui nécessitent
-de l'aide, une surveillance ou des soins.
+Art. 3212) 1Les EMS sont des institutions qui accueillent des personnes qui
+sont en principe en âge de bénéficier des prestations selon la loi fédérale sur
+l'assurance vieillesse et survivants, dont l'état de santé, physique ou
+psychique, exige de l’aide et des soins sous surveillance médicale, sans
+justifier un traitement hospitalier.
 2
 
-Leur équipement ne comporte pas de moyens paramédicaux spéciaux ni
-d'installations médicales.
+Sur dérogation de l'autorité compétente, ils peuvent accueillir des personnes
+plus jeunes dont l'état de santé, physique ou psychique, exige des aides ou
+des soins sans justifier un traitement hospitalier.
 3
 
-Ils sont reconnus en qualité de prestataires de soins qui peuvent accueillir
-plus de quatre résident-e-s semi-dépendant-e-s (degrés 1 à 12 de la Méthode
-"Planification informatisée des soins infirmiers requis" (PLAISIR)).
+Ils peuvent être reconnus en qualité de prestataires de soins et accueillir plus
+de quatre résident-e-s dépendant-e-s (degrés 1 à 12 de la "Méthode
+planification informatisée des soins infirmiers requis" (PLAISIR)).
 4
 
-L’accueil de résidents dans les degrés 9 à 12 est soumis à autorisation du
-département.
-Homes
-médicalisés
+Leur infrastructure et leurs équipements sont adaptés à leur mission.
 
-Art. 3310) 1Les homes médicalisés sont des établissements destinés à
-héberger et à soigner, sous surveillance médicale et avec l'aide d'un personnel
-qualifié suffisant, des personnes adultes dont l'état de santé nécessite de
-l'aide, une surveillance ou des soins mais non une hospitalisation.
-7)
+Art. 3313)
 
-RSN 802.6
-RS 843
-9)
-er
-Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
 10)
+
+1
+
 er
-Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-8)
+
+Abrogé par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+RS 843
+12)
+er
+Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011 et A du
+er
+19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+13)
+Abrogé par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1er janvier 2013
+11)
 
 7
 
 800.100.01
-2
-
-Leur équipement se compose de mobilier et d'installations sanitaires et
-thérapeutiques adaptés à leur mission.
-3
-
-Ils sont reconnus en qualité de prestataires de soins qui peuvent accueillir
-plus de quatre résident-e-s dépendant-e-s (degrés PLAISIR 1 à 12).
 Méthode PLAISIR
 
-Art. 3411) On entend par "Planification informatisée des soins infirmiers
+Art. 3414) On entend par "Planification informatisée des soins infirmiers
 requis" (PLAISIR), la méthode d'évaluation de la charge en soins retenue par
 le département et qui détermine douze degrés de dépendance.
 
@@ -565,7 +562,7 @@ b) pour les
 personnes
 responsables
 
-Art. 3612) 1La personne responsable de la gestion de l'institution au sens de
+Art. 3615) 1La personne responsable de la gestion de l'institution au sens de
 l’article 5, lettre a, du présent règlement doit:
 a) être au bénéfice d’un des titres suivants:
 – diplôme sanctionnant des formations aux professions sociales ou de la
@@ -589,7 +586,7 @@ Changement de
 personne
 responsable
 
-Art. 3713) 1En dérogation à l’article 36, alinéa 1, du présent règlement, en cas
+Art. 3716) 1En dérogation à l’article 36, alinéa 1, du présent règlement, en cas
 de changement de personne responsable de l’institution, le département peut,
 à titre provisoire pour une durée de 5 ans au plus, non renouvelable,
 reconnaître comme nouveau responsable une personne qui est admise à la
@@ -599,23 +596,31 @@ formation de direction d’institutions éducatives, sociales et médico-sociale
 En cas de non-obtention du diplôme ou du certificat postgrade HES de
 direction d’institutions éducatives, sociales et médico-sociales, l’autorisation
 provisoire devient caduque.
-11)
+Personnel
+
+Art. 3817)
+EMS:
+
+14)
+
+1
+
+La dotation minimale en personnel doit être la suivante dans les
 
 er
 
 Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
 Teneur selon A du 27 septembre 2006 (FO 2006 N° 74)
-13)
+16)
 Teneur selon A du 27 septembre 2006 (FO 2006 N° 74)
-12)
+17)
+Teneur selon A du 27 septembre 2006 (FO 2006 N° 74) et A du 19 décembre 2012 (FO 2012
+N° 51) avec effet au 1er janvier 2013
+15)
 
 8
 
 800.100.01
-Personnel
-
-Art. 3814) 1La dotation minimale en personnel doit être la suivante dans les
-homes et les homes médicalisés:
 a) personnel socio-hôtelier et d’administration, direction et personnel
 spécifiquement dévolu à l’animation compris: 0,25 poste par personne
 hébergée;
@@ -627,16 +632,14 @@ soignant-e-s, certifié-e-s ou non. Il comprend également le personnel
 éducatif dans les homes médicalisés psychiatriques.
 2
 
-L'effectif en personnel soignant total selon l'alinéa 1, lettres b, c et d, doit
-comprendre au moins 20% de personnel infirmier diplômé. A titre d'exception,
-les infirmier-ère-s assistant-e-s certifié-e-s sont pris en compte dans le
-pourcentage exigé.
+L'effectif en personnel soignant total selon l'alinéa 1, lettre b, doit comprendre
+au moins 20% de personnel infirmier diplômé. A titre d'exception, les infirmierère-s assistant-e-s certifié-e-s sont pris en compte dans le pourcentage exigé.
 3
 
-Dans les homes médicalisés, une présence en personnel infirmier diplômé
-d’au moins 8 heures par jour doit être assurée entre 7h00 et 20h00. Le reste
-du temps doit être couvert par un piquet. La personne de piquet doit être
-atteignable en tout temps et en mesure d’intervenir dans les 30 minutes.
+Une présence en personnel infirmier diplômé d’au moins 8 heures par jour
+doit être assurée entre 7h00 et 20h00. Le reste du temps doit être couvert par
+un piquet. La personne de piquet doit être atteignable en tout temps et en
+mesure d’intervenir dans les 30 minutes.
 4
 
 Une présence constante de personnel soignant 24 heures sur 24 et 7 jours
@@ -646,7 +649,8 @@ résidant-e-s:
 surfaces et
 équipements
 
-Art. 39 Le nombre maximum de résidant-e-s admissible est fixé en fonction:
+Art. 3918) Le nombre maximum de résidant-e-s admissible est fixé en
+fonction:
 1. de la surface utile des chambres mises à disposition, à savoir:
 a) 1 personne
 b) 2 personnes
@@ -658,32 +662,36 @@ b) 2 personnes
 installations nécessaires, dont notamment:
 a) des locaux communs (salon, salle à manger, salle de séjour) d'une
 surface totale d'au moins 3 m2 par pensionnaire;
-b) une salle de bains au moins pour dix personnes hébergées. Dans les
-homes médicalisés, l'installation pour le bain ou la douche doit être
-adaptée aux personnes handicapées, munie de moyens auxiliaires
-permettant l'installation du résidant en garantissant son confort, sa
-sécurité et un accès possible en fauteuil roulant;
+b) une salle de bains au moins pour dix personnes hébergées. L'installation
+pour le bain ou la douche doit être adaptée aux personnes handicapées,
+munie de moyens auxiliaires permettant l'installation du résidant en
+garantissant son confort, sa sécurité et un accès possible en fauteuil
+roulant;
 c) un WC au moins pour quatre personnes hébergées (dont un adapté aux
 personnes handicapées au moins sur chaque étage).
 Infrastructure et
-Art. 40 1L'infrastructure et l'aménagement des locaux doivent comprendre:
+Art. 4019) 1L'infrastructure et l'aménagement des locaux doivent comprendre:
 aménagement des
 locaux
 a) un lavabo par chambre;
 
-b) un vidoir par unité de soins ou par étage dans les homes médicalisés;
-c) un bureau par unité de soins pouvant également tenir lieu de pharmacie
-dans les homes et les homes médicalisés;
-14)
+b) un vidoir par unité de soins ou par étage;
+c) un bureau par unité de soins pouvant également tenir lieu de pharmacie;
+d) un ascenseur accessible aux fauteuils roulants et aux brancards de
+dimensions minimales de 1,10 x 2,10 m. L'ascenseur doit être pourvu de
+portes automatiques internes et externes;
 
-Teneur selon A du 27 septembre 2006 (FO 2006 N° 74)
+18)
+19)
+
+er
+
+Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013
 
 9
 
 800.100.01
-d) un ascenseur accessible aux fauteuils roulants et aux brancards de
-dimensions minimales de 1,10 x 2,10 m pour les homes médicalisés.
-L'ascenseur doit être pourvu de portes automatiques internes et externes;
 e) un système d'appel du personnel, fixe dans les chambres ou mobile pour
 chaque résidant-e, et installé dans tous les sanitaires de l'établissement;
 f) des moyens de séparation visant à préserver l'intimité des personnes
@@ -696,9 +704,7 @@ par les services compétents dans le domaine de l'hygiène.
 3
 
 Les barrières architecturales limitant les déplacements des personnes
-handicapées ne sont pas admises dans les homes médicalisés; elles sont à
-éviter dans les homes. Les normes SN 521.500 éditées par l'Association
-suisse des invalides sont applicables.
+handicapées ne sont pas admises. La norme SIA 500 est applicables.
 Dispositions
 particulières
 
@@ -732,20 +738,20 @@ Section 1: Définitions
 Hôpitaux et
 cliniques
 
-10
-
 Art. 43 Les hôpitaux et cliniques ainsi que les centres de soins et de
 réadaptation sont des institutions qui accueillent et traitent des personnes dont
 l’état de santé physique, psychique ou mentale nécessite des soins aigus ou
 de réadaptation de nature médicale; ils se répartissent dans les catégories
 suivantes:
-
-800.100.01
 a) soins physiques aigus;
 b) soins psychiatriques;
 c) transition dans le domaine des soins physiques (centres de soins et de
 réadaptation - CSR);
 d) transition dans le domaine des soins psychiatriques;
+
+10
+
+800.100.01
 e) soins palliatifs.
 Service de garde
 ou de piquet
@@ -802,14 +808,10 @@ permettre d'assurer 24 h sur 24 une présence suffisante de personnel diplômé.
 
 Surface
 
-Art. 49 1La surface brute par lit ne doit pas être inférieure à 40 m2. Celle-ci
+Art. 49 1La surface brute par lit ne doit pas être inférieure à 40 m 2. Celle-ci
 est constituée de la surface hors tout du ou des bâtiments de l'institution, y
 compris les éléments de la construction, les circulations horizontales et
 verticales ainsi que les locaux techniques.
-
-11
-
-800.100.01
 2
 
 Dans les combles ou sous-pentes, la surface n'est comptée qu'à partir d'une
@@ -819,6 +821,9 @@ que s'ils sont importants.
 
 Ne sont pas comprises dans la surface brute:
 
+11
+
+800.100.01
 a) les surfaces non chauffées (balcons, couloirs de liaison ou escaliers
 extérieurs, passages couverts, combles ou abris non utilisables ou
 difficilement accessibles, vides techniques);
@@ -874,26 +879,29 @@ Chambres
 
 Art. 54 1Les surfaces des chambres, WC et locaux sanitaires non compris, ne
 doivent pas être inférieures aux normes suivantes:
-– chambre à 1 lit ...............................................................
-– chambre à 2 lits ..............................................................
-– chambre à 3 lits ..............................................................
+–
+–
+–
+–
+2
 
-12
+chambre à 1 lit ...............................................................
+chambre à 2 lits ..............................................................
+chambre à 3 lits ..............................................................
+chambre à 4 lits ..............................................................
 
 12 m2
 19 m2
 26 m2
-
-800.100.01
-– chambre à 4 lits ..............................................................
-
 33 m2
-
-2
 
 Chaque chambre doit disposer d’un lavabo et, par lit, d’une table de nuit et
 d’une armoire. Son agencement doit permettre de respecter l’intimité des
 personnes hospitalisées.
+
+12
+
+800.100.01
 3
 
 Dans les hôpitaux et les cliniques pour soins physiques ainsi que les CSR,
@@ -957,9 +965,6 @@ f) immunologie;
 g) microbiologie;
 h) parasitologie;
 i) radiologie.
-13
-
-800.100.01
 Laboratoires
 d’analyses
 médicales
@@ -967,6 +972,10 @@ médicales
 Art. 59 1Les laboratoires d’analyses médicales sont des institutions
 parahospitalières qui fournissent des prestations au sens de l'article 58, alinéa
 2, lettres b à g. Ils se répartissent dans les catégories suivantes:
+
+13
+
+800.100.01
 a) les laboratoires de cabinets médicaux;
 b) les laboratoires de pharmacie d’officine;
 c) les laboratoires de groupe;
@@ -1064,7 +1073,7 @@ Voies de droit
 
 Art. 66 Sous réserve des dispositions particulières prévues par la loi de
 santé, la procédure et les voies de droit sont régies par loi sur la procédure et
-la juridiction administratives (LPJA), du 27 juin 197915).
+la juridiction administratives (LPJA), du 27 juin 197920).
 
 Dispositions
 pénales, mesures
@@ -1072,7 +1081,7 @@ administratives et
 mesures
 disciplinaires
 
-Art. 6716) Les dispositions pénales, les mesures administratives ainsi que les
+Art. 6721) Les dispositions pénales, les mesures administratives ainsi que les
 mesures disciplinaires prévues aux articles 122, 123 et 123b de la loi de santé
 sont applicables au présent règlement.
 
@@ -1080,8 +1089,9 @@ TITRE V
 Dispositions d'exécution, transitoires et finales
 Dispositions
 transitoires
+a) en général
 
-Art. 68 1Les autorisations délivrées avant l’entrée en vigueur du présent
+Art. 6822) 1Les autorisations délivrées avant l’entrée en vigueur du présent
 règlement restent valables pour autant que leurs titulaires satisfassent aux
 nouvelles exigences.
 2
@@ -1092,15 +1102,42 @@ ont un délai de trois ans pour s’adapter aux exigences du présent règlement
 
 Pendant cette période transitoire, le département décide, au besoin, des
 modalités particulières d’autorisation d’exploitation.
+b) familles
+d'accueil
+
+Art. 68a23) 1Les familles d'accueil bénéficiant d'une autorisation octroyée
+avant le 1er janvier 2013 doivent répondre aux exigences imposées par l'ancien
+droit (ancien article 30).
+2
+
+Elles sont soumises à surveillance au sens des articles 15 à 17 du présent
+règlement
 Abrogation
 
 Art. 69 Sont abrogés dès l'entrée en vigueur du présent règlement:
 a) le règlement provisoire sur les hôpitaux, cliniques et établissements
-spécialisés dans le canton de Neuchâtel, du 3 juillet 199617);
+spécialisés dans le canton de Neuchâtel, du 3 juillet 199624);
+
+20)
+
+RSN 152.130
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+22)
+er
+Modifié par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+23)
+er
+Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+24)
+FO 1996 N° 51
+21)
+
+15
+
+800.100.01
 b) l'arrêté concernant la surveillance des structures d'hébergement et d'accueil
 de personnes adultes, âgées, handicapées ou dépendantes, du 10 janvier
-200018).
-
+200025).
 Entrée en vigueur
 et publication
 
@@ -1114,14 +1151,9 @@ Le présent règlement entre immédiatement en vigueur.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-15)
 
-RSN 152.130
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-17)
-FO 1996 N° 51
-18)
+25)
+
+16
+
 FO 2000 N° 4
-16)
-
-15
