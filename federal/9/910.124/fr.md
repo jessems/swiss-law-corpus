@@ -4,12 +4,12 @@ sr: "910.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/350"
 title: "Ordonnance du DEFR du 11 juin 1999 sur les exigences minimales relatives au contrôle des appellations d'origine et des indications géographiques protégées (Ordonnance sur le contrôle des AOP et des IGP)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/350/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-350-20080101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/350/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-350-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance du DFE
+Ordonnance du DEFR
 sur les exigences minimales relatives au contrôle
 des appellations d’origine et des indications
 géographiques protégées
@@ -17,10 +17,10 @@ géographiques protégées
 910.124
 
 (Ordonnance sur le contrôle des AOP et des IGP)
-du 11 juin 1999 (Etat le 1er janvier 2008)
+du 11 juin 1999 (Etat le 1er janvier 2013)
 
-Le Département fédéral de l’économie,
-vu l’art. 18, al. 2, de l’ordonnance du 28 mai 1997 sur les AOP et les IGP1,
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
+vu l’art. 18, al. 2, de l’ordonnance du 28 mai 1997 sur les AOP et les IGP2,
 arrête:
 Art. 1
 
@@ -64,23 +64,26 @@ processus est effectué au minimum tous les deux ans dans les entreprises de tra
 des entreprises pour les indications géographiques protégées (IGP). Pour les appellations d’origine protégées (AOP), il a lieu au minimum une fois par année dans
 chaque entreprise de production, de transformation ou d’élaboration mettant le
 produit final sur le marché. Lorsqu’une entreprise met sur le marché la production de
-plusieurs opérateurs, le test du produit final doit être effectué sur un échantillon des
-lots de chaque opérateur.2
-4 Si une irrégularité est constatée, l’entreprise est recontrôlée systématiquement.
 
 RO 1999 2214
 1
-RS 910.12
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 2
-Nouvelle teneur selon le ch. I de l'O du DFE du 16 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6115).
+RS 910.12
 
 1
 
 910.124
-Art. 3
 
 Agriculture
+
+plusieurs opérateurs, le test du produit final doit être effectué sur un échantillon des
+lots de chaque opérateur.3
+4 Si une irrégularité est constatée, l’entreprise est recontrôlée systématiquement.
+
+Art. 3
 
 Conditions structurelles et conditions liées au processus
 
@@ -110,8 +113,8 @@ Test du produit final
 examen organoleptique.
 2 L’examen organoleptique vise à vérifier la conformité des produits à la description
 
-sensorielle qui figure dans le cahier des charges.3
-3 ...4
+sensorielle qui figure dans le cahier des charges.4
+3 ...5
 4 Le prélèvement des échantillons est réalisé sous la responsabilité de l’organisme de
 
 certification. L’examen organoleptique est effectué par le groupement demandeur
@@ -125,6 +128,7 @@ un rapport par dénomination protégée, qui contient:
 
 3
 4
+5
 
 2
 
@@ -137,22 +141,23 @@ b.
 
 la quantité totale des produits commercialisés sous la dénomination protégée;
 
-c.
-
-le nombre et le type des actions correctives et des retraits de certification par
-dénomination protégée.
-
-Nouvelle teneur selon le ch. I de l'O du DFE du 16 nov. 2007, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 16 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6115).
-Abrogé par le ch. I de l'O du DFE du 16 nov. 2007, avec effet au 1er janv. 2008
+Nouvelle teneur selon le ch. I de l’O du DEFR du 16 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6115).
+Abrogé par le ch. I de l’O du DEFR du 16 nov. 2007, avec effet au 1er janv. 2008
 (RO 2007 6115).
 
 Contrôle des AOP et des IGP
+
+c.
 
 Art. 7
 
 910.124
 
+le nombre et le type des actions correctives et des retraits de certification par
+dénomination protégée.
 Accès aux entreprises et aux documents
 
 L’organisme de certification doit s’assurer:
