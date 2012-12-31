@@ -4,611 +4,287 @@ sr: "901.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/136"
 title: "Loi fédérale du 6 octobre 2006 sur la politique régionale"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/136/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-136-20080101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/136/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-136-20130101-fr-xml-3.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur la politique régionale
-
 901.0
 
-du 6 octobre 2006 (Etat le 1er janvier 2008)
+Loi fédérale<br>sur la politique régionale
+
+du 6 octobre 2006 (Etat le 1<sup>er</sup> janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 103 de la Constitution1,
-vu le message du Conseil fédéral du 16 novembre 20052,
+
+vu l’art. 103 de la Constitution[^1],<br>vu le message du Conseil fédéral du 16 novembre 2005[^2],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 But
 
-Art. 1
+La présente loi vise à améliorer la compétitivité de certaines régions et à y générer de la valeur ajoutée, contribuant ainsi à la création et à la sauvegarde d’emplois dans ces régions, à l’occupation décentralisée du territoire et à l’élimination des inégalités régionales.
 
-But
-
-La présente loi vise à améliorer la compétitivité de certaines régions et à y générer
-de la valeur ajoutée, contribuant ainsi à la création et à la sauvegarde d’emplois dans
-ces régions, à l’occupation décentralisée du territoire et à l’élimination des inégalités
-régionales.
-Art. 2
-
-Principes
+###### Art. 2 Principes
 
 La politique régionale se fonde sur les principes suivants:
-a.
 
-les exigences du développement durable sont prises en considération;
+- a. les exigences du développement durable sont prises en considération;
+- b. les régions prennent des initiatives afin d’améliorer la compétitivité et de générer de la valeur ajoutée;
+- c. les centres régionaux sont les moteurs du développement;
+- d. les cantons sont les interlocuteurs principaux de la Confédération et assurent la collaboration avec les régions;
+- e. les services fédéraux collaborent étroitement entre eux et avec les institutions et organisations suisses ou étrangères.
 
-b.
+###### Art. 3 Régions
 
-les régions prennent des initiatives afin d’améliorer la compétitivité et de
-générer de la valeur ajoutée;
+<sup>1</sup> Sont réputés régions au sens de la présente loi les regroupements de cantons et de communes et les regroupements de cantons ou de communes avec d’autres corporations ou associations de droit public ou privé.
 
-c.
+<sup>2</sup> La cohésion géographique, le rationalisme économique et l’exécution commune des tâches priment les frontières institutionnelles pour la formation de régions.
 
-les centres régionaux sont les moteurs du développement;
+<sup>3</sup> Les structures régionales existantes sont prises en compte dans la mesure où elles répondent au but de la présente loi.
 
-d.
+<sup>4</sup> Il appartient aux régions de déterminer les unités organisationnelles qu’elles entendent instituer pour remplir leurs tâches.
 
-les cantons sont les interlocuteurs principaux de la Confédération et assurent
-la collaboration avec les régions;
+# Section 2 Mesures
 
-e.
+###### Art. 4 Encouragement d’initiatives, de programmes et de projets
 
-les services fédéraux collaborent étroitement entre eux et avec les institutions et organisations suisses ou étrangères.
+<sup>1</sup>
 
-Art. 3
+Des aides financières peuvent être octroyées pour la préparation, l’exécution et l’évaluation d’initiatives, de programmes et de projets qui:
 
-Régions
+- a. encouragent l’esprit d’entreprise et l’activité entrepreneuriale dans une région donnée;
+- b. renforcent la capacité d’innovation dans une région donnée;
+- c. exploitent les potentiels régionaux et mettent en place ou améliorent des systèmes de valeur ajoutée;
+- d. améliorent la coopération entre les institutions publiques et privées, entre régions ou avec les agglomérations.
 
-1 Sont réputés régions au sens de la présente loi les regroupements de cantons et de
+<sup>2</sup>
 
-communes et les regroupements de cantons ou de communes avec d’autres corporations ou associations de droit public ou privé.
-2 La cohésion géographique, le rationalisme économique et l’exécution commune
+Les aides financières ne sont octroyées qu’aux conditions suivantes:
 
-des tâches priment les frontières institutionnelles pour la formation de régions.
+- a. les initiatives, programmes et projets ont un caractère novateur pour la région concernée;
+- b. les effets des initiatives, programmes et projets soutenus bénéficient en majeure partie à des régions qui présentent essentiellement les problèmes et les possibilités de développement spécifiques aux régions de montagne et au milieu rural en général.
 
-RO 2007 681
-1
-RS 101
-2
-FF 2006 223
+###### Art. 5 Encouragement des organismes de développement régional, des secrétariats régionaux et des autres acteurs régionaux
 
-1
+Des aides financières peuvent être octroyées à des organismes de développement régional, des secrétariats régionaux et d’autres acteurs régionaux pour:
 
-901.0
+- a. élaborer et réaliser des stratégies de promotion pluriannuelles;
+- b. coordonner et suivre les initiatives, programmes et projets de leur région.
 
-Développement économique
+###### Art. 6 Encouragement de la coopération transfrontalière
 
-3 Les structures régionales existantes sont prises en compte dans la mesure où elles
+<sup>1</sup>
 
-répondent au but de la présente loi.
-4 Il appartient aux régions de déterminer les unités organisationnelles qu’elles enten-
+Des aides financières peuvent être octroyées pour la participation suisse aux programmes, projets et actions innovatrices de la coopération transfrontalière à l’une des conditions suivantes:
 
-dent instituer pour remplir leurs tâches.
+- a. elle génère, directement ou indirectement, de la valeur ajoutée dans une région frontalière;
+- b. elle a une importance stratégique du point de vue national.
 
-Section 2
+<sup>2</sup> Les participations d’importance stratégique nationale sont coordonnées par la Confédération, en collaboration avec les cantons.
 
-Mesures
+<sup>3</sup> Aucune aide financière n’est octroyée pour des projets de construction.
 
-Art. 4
+<sup>4</sup> L’encouragement de la coopération transfrontalière tient compte de la politique de coopération territoriale européenne et nationale, de leur mise en œuvre et de leur calendrier.
 
-Encouragement d’initiatives, de programmes et de projets
+###### Art. 7 Prêts destinés aux projets d’infrastructure
 
-1 Des aides financières peuvent être octroyées pour la préparation, l’exécution et
+<sup>1</sup>
 
-l’évaluation d’initiatives, de programmes et de projets qui:
-a.
+La Confédération peut octroyer des prêts à taux d’intérêt favorable ou sans intérêts pour financer des projets d’infrastructure, pour autant que ces projets remplissent l’une des conditions suivantes:
 
-encouragent l’esprit d’entreprise et l’activité entrepreneuriale dans une
-région donnée;
+- a. ils sont en relation directe avec la réalisation et la poursuite de projets au sens de l’art. 4;
+- b. ils font partie d’un système de valeur ajoutée qu’ils contribuent à renforcer;
+- c. ils induisent directement des investissements complémentaires dans d’autres secteurs économiques d’une région.
 
-b.
+<sup>2</sup>
 
-renforcent la capacité d’innovation dans une région donnée;
+Les prêts ne peuvent être accordés qu’à des projets d’infrastructure:
 
-c.
+- a. qui bénéficient en majeure partie à des régions qui présentent essentiellement les problèmes et les possibilités de développement spécifiques aux régions de montagne et au milieu rural en général;
+- b. au financement desquels le canton participe au moins de manière équivalente;
+- c. que la Confédération ne soutient pas déjà d’une autre manière.
 
-exploitent les potentiels régionaux et mettent en place ou améliorent des systèmes de valeur ajoutée;
+###### Art. 8 Intérêts, remboursement des prêts et pertes
 
-d.
+<sup>1</sup> Le taux d’intérêt est fixé compte tenu des possibilités financières du bénéficiaire.
 
-améliorent la coopération entre les institutions publiques et privées, entre
-régions ou avec les agglomérations.
+<sup>2</sup> Les prêts doivent être remboursés après 25 ans au plus tard. L’échéance est fixée compte tenu de la longévité de l’infrastructure soutenue.
 
-2 Les aides financières ne sont octroyées qu’aux conditions suivantes:
+<sup>3</sup> Les pertes éventuelles sur les prêts sont supportées pour moitié par le canton qui les a alloués.
 
-a.
+###### Art. 9 Conditions
 
-les initiatives, programmes et projets ont un caractère novateur pour la
-région concernée;
+<sup>1</sup> Les bénéficiaires des aides financières prévues aux art. 4 à 6 et des prêts prévus à l’art. 7 participent à leur projet par des fonds propres.
 
-b.
+<sup>2</sup> Ils prennent les mesures appropriées pour surveiller la réalisation et évaluer des projets soutenus.
 
-les effets des initiatives, programmes et projets soutenus bénéficient en
-majeure partie à des régions qui présentent essentiellement les problèmes et
-les possibilités de développement spécifiques aux régions de montagne et au
-milieu rural en général.
+<sup>3</sup> Ils tiennent compte, dans la mesure du possible, des politiques sectorielles de la Confédération en matière de territoire et de l’aménagement du territoire.
 
-Art. 5
+<sup>4</sup> Dans des cas particuliers, les aides financières et les prêts peuvent être assujettis à d’autres conditions et charges.
 
-Encouragement des organismes de développement régional, des
-secrétariats régionaux et des autres acteurs régionaux
+###### Art. 10 Régions de montagne et milieu rural en général
 
-Des aides financières peuvent être octroyées à des organismes de développement
-régional, des secrétariats régionaux et d’autres acteurs régionaux pour:
-a.
+Le Conseil fédéral définit avec les cantons le territoire qui présente essentiellement les problèmes et les possibilités de développement spécifiques aux régions de montagne et au milieu rural en général (art. 4, al. 2, let. b, et 7, al. 2, let. a).
 
-élaborer et réaliser des stratégies de promotion pluriannuelles;
+###### Art. 11 Versement des aides financières et des prêts
 
-b.
+<sup>1</sup> Les aides financières prévues aux art. 4 à 6 et les prêts prévus à l’art. 7 sont octroyés sous forme de forfaits sur la base de conventions-programmes.
 
-coordonner et suivre les initiatives, programmes et projets de leur région.
+<sup>2</sup> Le montant des aides financières et des prêts est fonction de l’effet général des programmes et des mesures.
 
-Art. 6
+###### Art. 12 Allégements fiscaux
 
-Encouragement de la coopération transfrontalière
+<sup>1</sup> Si un canton accorde des allégements fiscaux conformément à l’art. 23, al. 3, de la loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes[^3], la Confédération peut également accorder des allégements pour l’impôt fédéral direct.
 
-1 Des aides financières peuvent être octroyées pour la participation suisse aux pro-
+<sup>2</sup>
 
-grammes, projets et actions innovatrices de la coopération transfrontalière à l’une
-des conditions suivantes:
+Les allégements de l’impôt fédéral direct sont accordés uniquement:
 
-2
+- a. aux entreprises industrielles ou aux entreprises de services proches de la production qui créent ou réorientent des emplois;
+- b. pour des projets qui satisfont aux exigences de la présente loi en matière d’économie régionale;
+- c. aux cantons prévoyant le remboursement des allégements fiscaux touchés indûment.
 
-a.
+<sup>3</sup> Le Conseil fédéral, après consultation des cantons, définit les zones dans lesquelles les entreprises peuvent bénéficier d’allégements fiscaux et règle les modalités de la surveillance financière, notamment l’obligation de collecter et de transmettre les informations relatives aux effets des allégements accordés.
 
-elle génère, directement ou indirectement, de la valeur ajoutée dans une
-région frontalière;
-
-b.
-
-elle a une importance stratégique du point de vue national.
-
-Politique régionale
-
-901.0
-
-2 Les
-
-participations d’importance stratégique nationale sont coordonnées par la
-Confédération, en collaboration avec les cantons.
-
-3 Aucune aide financière n’est octroyée pour des projets de construction.
-4 L’encouragement de la coopération transfrontalière tient compte de la politique de
-
-coopération territoriale européenne et nationale, de leur mise en œuvre et de leur
-calendrier.
-Art. 7
-
-Prêts destinés aux projets d’infrastructure
-
-1 La Confédération peut octroyer des prêts à taux d’intérêt favorable ou sans intérêts
-
-pour financer des projets d’infrastructure, pour autant que ces projets remplissent
-l’une des conditions suivantes:
-a.
-
-ils sont en relation directe avec la réalisation et la poursuite de projets au
-sens de l’art. 4;
-
-b.
-
-ils font partie d’un système de valeur ajoutée qu’ils contribuent à renforcer;
-
-c.
-
-ils induisent directement des investissements complémentaires dans d’autres
-secteurs économiques d’une région.
-
-2 Les prêts ne peuvent être accordés qu’à des projets d’infrastructure:
-
-a.
-
-qui bénéficient en majeure partie à des régions qui présentent essentiellement les problèmes et les possibilités de développement spécifiques aux
-régions de montagne et au milieu rural en général;
-
-b.
-
-au financement desquels le canton participe au moins de manière équivalente;
-
-c.
-
-que la Confédération ne soutient pas déjà d’une autre manière.
-
-Art. 8
-
-Intérêts, remboursement des prêts et pertes
-
-1 Le taux d’intérêt est fixé compte tenu des possibilités financières du bénéficiaire.
-2 Les prêts doivent être remboursés après 25 ans au plus tard. L’échéance est fixée
-
-compte tenu de la longévité de l’infrastructure soutenue.
-3 Les pertes éventuelles sur les prêts sont supportées pour moitié par le canton qui
-
-les a alloués.
-Art. 9
-
-Conditions
-
-1 Les bénéficiaires des aides financières prévues aux art. 4 à 6 et des prêts prévus à
-
-l’art. 7 participent à leur projet par des fonds propres.
-2 Ils prennent les mesures appropriées pour surveiller la réalisation et évaluer des
-
-projets soutenus.
-
-3
-
-901.0
-
-Développement économique
-
-3 Ils tiennent compte, dans la mesure du possible, des politiques sectorielles de la
-
-Confédération en matière de territoire et de l’aménagement du territoire.
-4 Dans des cas particuliers, les aides financières et les prêts peuvent être assujettis à
-
-d’autres conditions et charges.
-Art. 10
-
-Régions de montagne et milieu rural en général
-
-Le Conseil fédéral définit avec les cantons le territoire qui présente essentiellement
-les problèmes et les possibilités de développement spécifiques aux régions de montagne et au milieu rural en général (art. 4, al. 2, let. b, et 7, al. 2, let. a).
-Art. 11
-
-Versement des aides financières et des prêts
-
-1 Les aides financières prévues aux art. 4 à 6 et les prêts prévus à l’art. 7 sont
-
-octroyés sous forme de forfaits sur la base de conventions-programmes.
-2 Le montant des aides financières et des prêts est fonction de l’effet général des
-
-programmes et des mesures.
-Art. 12
-
-Allégements fiscaux
-
-1 Si un canton accorde des allégements fiscaux conformément à l’art. 23, al. 3, de la
-
-loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts directs des cantons
-et des communes3, la Confédération peut également accorder des allégements pour
-l’impôt fédéral direct.
-2 Les allégements de l’impôt fédéral direct sont accordés uniquement:
-
-a.
-
-aux entreprises industrielles ou aux entreprises de services proches de la
-production qui créent ou réorientent des emplois;
-
-b.
-
-pour des projets qui satisfont aux exigences de la présente loi en matière
-d’économie régionale;
-
-c.
-
-aux cantons prévoyant le remboursement des allégements fiscaux touchés
-indûment.
-
-3 Le Conseil fédéral, après consultation des cantons, définit les zones dans lesquelles
-
-les entreprises peuvent bénéficier d’allégements fiscaux et règle les modalités de la
-surveillance financière, notamment l’obligation de collecter et de transmettre les
-informations relatives aux effets des allégements accordés.
-Art. 13
-
-Mesures d’accompagnement
+###### Art. 13 Mesures d’accompagnement
 
 La Confédération peut prendre des mesures pour:
 
-3
+- a. renforcer la coopération et exploiter les synergies entre la politique régionale et les autres politiques sectorielles;
+- b. soutenir des zones qui présentent des problèmes particuliers;
+- c. créer et exploiter un système de connaissances sur le développement régional;
+- d. qualifier les secrétaires et autres acteurs régionaux, ainsi que les personnes chargées d’élaborer et de réaliser des initiatives, programmes et projets.
 
-4
+# Section 3 Mise en œuvre
 
-a.
+###### Art. 14 Programme pluriannuel
 
-renforcer la coopération et exploiter les synergies entre la politique régionale
-et les autres politiques sectorielles;
+<sup>1</sup>
 
-b.
+L’Assemblée fédérale fixe dans un programme pluriannuel:
 
-soutenir des zones qui présentent des problèmes particuliers;
+- a. les priorités et le contenu de la promotion au titre de la politique régionale;
+- b. les priorités des mesures d’accompagnement au sens de l’art. 13.
 
-RS 642.14
+<sup>2</sup> Le programme pluriannuel s’étend sur huit ans.
 
-Politique régionale
+<sup>3</sup> Les cantons contribuent à l’élaboration du programme pluriannuel en y intégrant leurs besoins et leurs réflexions stratégiques et en tenant compte de ceux de leurs régions.
 
-901.0
+###### Art. 15 Tâches des cantons
 
-c.
+<sup>1</sup> Sur la base du programme pluriannuel, les cantons élaborent, avec leurs organismes de développement régional et les secrétariats régionaux ou d’autres acteurs régionaux, des programmes cantonaux pluriannuels de mise en œuvre, qu’ils mettent périodiquement à jour.
 
-créer et exploiter un système de connaissances sur le développement régional;
+<sup>2</sup> Ils assurent, avec les organismes de développement régional et les secrétariats régionaux ou d’autres acteurs régionaux, la coordination des projets suprarégionaux, intercantonaux et transfrontaliers.
 
-d.
+<sup>3</sup> Ils décident, dans les limites des moyens disponibles, pour quels projets les aides financières ou les prêts sont octroyés.
 
-qualifier les secrétaires et autres acteurs régionaux, ainsi que les personnes
-chargées d’élaborer et de réaliser des initiatives, programmes et projets.
+###### Art. 16 Conventions-programmes et participation financière des cantons
 
-Section 3
+<sup>1</sup> Sur la base des programmes cantonaux de mise en œuvre, la Confédération conclut avec les cantons des conventions-programmes pluriannuelles. Elle fixe une contribution forfaitaire en se fondant sur ces conventions.
 
-Mise en œuvre
+<sup>2</sup> Les cantons sont tenus d’apporter à la réalisation de leurs programmes de mise en œuvre une contribution financière égale à celle de la Confédération.
 
-Art. 14
+###### Art. 17 Surveillance
 
-Programme pluriannuel
+<sup>1</sup> Le canton veille à ce que soient prises des mesures appropriées pour surveiller la réalisation des initiatives, programmes, projets et projets d’infrastructure soutenus.
 
-1 L’Assemblée fédérale fixe dans un programme pluriannuel:
+<sup>2</sup> La Confédération prend des mesures appropriées pour surveiller la réalisation du programme pluriannuel.
 
-a.
+###### Art. 18 Evaluation du programme pluriannuel
 
-les priorités et le contenu de la promotion au titre de la politique régionale;
+Le Conseil fédéral veille à ce que le programme pluriannuel fasse l’objet d’une évaluation scientifique et présente un rapport à l’Assemblée fédérale.
 
-b.
+###### Art. 19 Demandes d’allégements fiscaux et procédure
 
-les priorités des mesures d’accompagnement au sens de l’art. 13.
+<sup>1</sup> Le canton décide de l’octroi d’allégements fiscaux cantonaux. Il transmet la demande accompagnée de ses décisions et propositions au Secrétariat d’Etat à l’économie (SECO).
 
-2 Le programme pluriannuel s’étend sur huit ans.
-3 Les cantons contribuent à l’élaboration du programme pluriannuel en y intégrant
-leurs besoins et leurs réflexions stratégiques et en tenant compte de ceux de leurs
-régions.
+<sup>2</sup> Le SECO examine les demandes et les transmet au Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^4]. Celui-ci statue sur l’octroi et l’ampleur des allégements de l’impôt fédéral direct.
 
-Art. 15
+<sup>3</sup> Les allégements de l’impôt fédéral direct sont notifiés par l’autorité cantonale compétente pour l’imposition des entreprises, en fonction de la décision prise par le DEFR en accord avec le Département fédéral des finances.
 
-Tâches des cantons
+###### Art. 20 Collaboration
 
-1 Sur la base du programme pluriannuel, les cantons élaborent, avec leurs organis-
+Le Conseil fédéral détermine la forme organisationnelle permettant d’assurer la collaboration avec les cantons, les régions de montagne et le milieu rural en général.
 
-mes de développement régional et les secrétariats régionaux ou d’autres acteurs
-régionaux, des programmes cantonaux pluriannuels de mise en œuvre, qu’ils mettent
-périodiquement à jour.
-2 Ils assurent, avec les organismes de développement régional et les secrétariats
+# Section 4 Financement
 
-régionaux ou d’autres acteurs régionaux, la coordination des projets suprarégionaux,
-intercantonaux et transfrontaliers.
-3 Ils décident, dans les limites des moyens disponibles, pour quels projets les aides
+###### Art. 21 Fonds de développement régional
 
-financières ou les prêts sont octroyés.
-Art. 16
+<sup>1</sup> La Confédération institue un Fonds de développement régional pour financer les mesures prévues par la présente loi.
 
-Conventions-programmes et participation financière des cantons
+<sup>2</sup> Le produit des intérêts annuels, les remboursements et les garanties qui sont encaissés d’une part sur les prêts de la Confédération alloués et versés en vertu de la loi fédérale du 21 mars 1997 sur l’aide aux investissements dans les régions de montagne (LIM)[^5] et d’autre part sur les prêts accordés en vertu de l’art. 7 de la présente loi sont portés au crédit du Fonds de développement régional.
 
-1 Sur la base des programmes cantonaux de mise en œuvre, la Confédération conclut
+<sup>3</sup> Les retraits du fonds et les conditions de prêt sont fixés en tenant compte des pertes sur les prêts en cours, du produit des intérêts et du renchérissement. Dans la mesure du possible, la valeur du fonds doit être maintenue à long terme.
 
-avec les cantons des conventions-programmes pluriannuelles. Elle fixe une contribution forfaitaire en se fondant sur ces conventions.
-2 Les cantons sont tenus d’apporter à la réalisation de leurs programmes de mise en
+###### Art. 22 Moyens financiers disponibles
 
-œuvre une contribution financière égale à celle de la Confédération.
-Art. 17
+<sup>1</sup> L’Assemblée fédérale approuve par un arrêté fédéral simple un plafond de dépenses limité à huit ans pour de nouveaux apports au Fonds de développement régional.
 
-Surveillance
+<sup>2</sup> Elle tient compte des besoins définis dans le programme pluriannuel, des moyens disponibles du Fonds de développement régional et de la situation financière de la Confédération.
 
-1 Le canton veille à ce que soient prises des mesures appropriées pour surveiller la
+# Section 5 Voies de droit
 
-réalisation des initiatives, programmes, projets et projets d’infrastructure soutenus.
-2 La Confédération prend des mesures appropriées pour surveiller la réalisation du
+###### Art. 23
 
-programme pluriannuel.
-5
+Les décisions des autorités administratives fédérales et les décisions cantonales de dernière instance peuvent faire l’objet d’un recours au Tribunal administratif fédéral.
 
-901.0
-Art. 18
+# Section 6 Dispositions finales
 
-Développement économique
-
-Evaluation du programme pluriannuel
-
-Le Conseil fédéral veille à ce que le programme pluriannuel fasse l’objet d’une
-évaluation scientifique et présente un rapport à l’Assemblée fédérale.
-Art. 19
-
-Demandes d’allégements fiscaux et procédure
-
-1 Le
-
-canton décide de l’octroi d’allégements fiscaux cantonaux. Il transmet la
-demande accompagnée de ses décisions et propositions au Secrétariat d’Etat à
-l’économie (SECO).
-
-2 Le SECO examine les demandes et les transmet au Département fédéral de l’éco-
-
-nomie. Celui-ci statue sur l’octroi et l’ampleur des allégements de l’impôt fédéral
-direct.
-3 Les allégements de l’impôt fédéral direct sont notifiés par l’autorité cantonale
-
-compétente pour l’imposition des entreprises, en fonction de la décision prise par le
-Département fédéral de l’économie en accord avec le Département fédéral des
-finances.
-Art. 20
-
-Collaboration
-
-Le Conseil fédéral détermine la forme organisationnelle permettant d’assurer la
-collaboration avec les cantons, les régions de montagne et le milieu rural en général.
-
-Section 4
-
-Financement
-
-Art. 21
-
-Fonds de développement régional
-
-1 La Confédération institue un Fonds de développement régional pour financer les
-
-mesures prévues par la présente loi.
-2 Le
-
-produit des intérêts annuels, les remboursements et les garanties qui sont
-encaissés d’une part sur les prêts de la Confédération alloués et versés en vertu de la
-loi fédérale du 21 mars 1997 sur l’aide aux investissements dans les régions de
-montagne (LIM)4 et d’autre part sur les prêts accordés en vertu de l’art. 7 de la
-présente loi sont portés au crédit du Fonds de développement régional.
-3 Les retraits du fonds et les conditions de prêt sont fixés en tenant compte des pertes
-
-sur les prêts en cours, du produit des intérêts et du renchérissement. Dans la mesure
-du possible, la valeur du fonds doit être maintenue à long terme.
-
-4
-
-6
-
-[RO 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1,
-2006 2197 annexe ch. 122 2359 art. 1]
-
-Politique régionale
-
-Art. 22
-
-901.0
-
-Moyens financiers disponibles
-
-1 L’Assemblée fédérale approuve par un arrêté fédéral simple un plafond de dépen-
-
-ses limité à huit ans pour de nouveaux apports au Fonds de développement régional.
-2 Elle tient compte des besoins définis dans le programme pluriannuel, des moyens
-
-disponibles du Fonds de développement régional et de la situation financière de la
-Confédération.
-
-Section 5
-
-Voies de droit
-
-Art. 23
-Les décisions des autorités administratives fédérales et les décisions cantonales de
-dernière instance peuvent faire l’objet d’un recours au Tribunal administratif fédéral.
-
-Section 6
-
-Dispositions finales
-
-Art. 24
-
-Abrogation et modification du droit en vigueur
+###### Art. 24 Abrogation et modification du droit en vigueur
 
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
-Art. 25
 
-Dispositions transitoires
+###### Art. 25 Dispositions transitoires
 
-1 Les ressources du fonds d’aide aux investissements prévu à l’art. 14 LIM5 sont
+<sup>1</sup> Les ressources du fonds d’aide aux investissements prévu à l’art. 14 LIM[^6] sont portées au crédit du Fonds de développement régional lors de l’entrée en vigueur de la présente loi.
 
-portées au crédit du Fonds de développement régional lors de l’entrée en vigueur de
-la présente loi.
-2 Les prêts d’aide aux investissements demeurent régis par les dispositions de la
+<sup>2</sup> Les prêts d’aide aux investissements demeurent régis par les dispositions de la LIM jusqu’à leur remboursement intégral.
 
-LIM jusqu’à leur remboursement intégral.
-3 Le paiement des engagements pris par la Confédération au titre de la LIM, la loi
+<sup>3</sup> Le paiement des engagements pris par la Confédération au titre de la LIM, la loi fédérale du 8 octobre 1999 relative à la promotion de la participation suisse à l’initiative communautaire de coopération transfrontalière, transnationale et interrégionale (INTERREG III), pour la période 2000 à 2006[^7], l’arrêté fédéral du 21 mars 1997 instituant une aide à l’évolution structurelle en milieu rural[^8] et l’art. 6*a* de l’arrêté fédéral du 6 octobre 1995 en faveur des zones économiques en redéploiement[^9], est assuré par le Fonds de développement régional après l’entrée en vigueur de la présente loi.
 
-fédérale du 8 octobre 1999 relative à la promotion de la participation suisse à l’initiative communautaire de coopération transfrontalière, transnationale et interrégionale (INTERREG III), pour la période 2000 à 20066, l’arrêté fédéral du 21 mars
-1997 instituant une aide à l’évolution structurelle en milieu rural7 et l’art. 6a de
-l’arrêté fédéral du 6 octobre 1995 en faveur des zones économiques en redéploiement8, est assuré par le Fonds de développement régional après l’entrée en vigueur
-de la présente loi.
+###### Art. 26 Référendum et entrée en vigueur
 
-5
-6
-7
-8
+<sup>1</sup> La présente loi est sujette au référendum.
 
-[RO 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1,
-2006 2197 annexe ch. 122 2359 art. 1]
-[RO 2000 609, 2006 4275]
-[RO 1997 1610, 2000 187 art. 11, 2006 2197 annexe ch. 124 4297]
-[RO 1996 1918, 2001 1911, 2006 2197 annexe ch. 144 4301]
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-7
-
-901.0
-Art. 26
-
-Développement économique
-
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er janvier 20089
-Art. 14 et 22: 15 mars 200710
-
-9
-10
-
-8
-
-O du 28 nov. 2007 (RO 2007 6861)
-ACF du 28 fév. 2007 (RO 2007 688)
-
-901.0
-
-Politique régionale
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2008[^10]<br>Art. 14 et 22: 15 mars 2007[^11]
 
 Annexe
+
 (art. 24)
 
-Abrogation et modification du droit en vigueur
+# Abrogation et modification du droit en vigueur
+
 I
+
 Les actes législatifs suivants sont abrogés:
-1.
 
-loi fédérale du 8 octobre 1999 relative à la promotion de la participation
-suisse à l’initiative communautaire de coopération transfrontalière, transnationale et interrégionale (INTERREG III), pour la période 2000 à 200611;
-
-2.
-
-loi fédérale du 21 mars 1997 sur l’aide aux investissements dans les régions
-de montagne (LIM)12;
-
-3.
-
-arrêté fédéral du 21 mars 1997 instituant une aide à l’évolution structurelle
-en milieu rural13;
-
-4.
-
-arrêté fédéral du 6 octobre 1995 en faveur des zones économiques en redéploiement14.
+- 1. loi fédérale du 8 octobre 1999 relative à la promotion de la participation suisse à l’initiative communautaire de coopération transfrontalière, transnationale et interrégionale (INTERREG III), pour la période 2000 à 2006[^12];
+- 2. loi fédérale du 21 mars 1997 sur l’aide aux investissements dans les régions de montagne (LIM)[^13];
+- 3. arrêté fédéral du 21 mars 1997 instituant une aide à l’évolution structurelle en milieu rural[^14];
+- 4. arrêté fédéral du 6 octobre 1995 en faveur des zones économiques en redéploiement[^15].
 
 II
-La loi fédérale du 25 juin 1976 encourageant l’octroi de cautionnements et de
-contributions au service de l’intérêt dans les régions de montagne15 est modifiée
-comme suit:
-Titre
-...
-Art. 1, al. 1
-...
-Art. 2
-...
-Art. 3
-...
-11
-12
-13
-14
-15
 
-[RO 2000 609, 2006 4275]
-[RO 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1,
-2006 2197 annexe ch. 122 2359 art. 1]
-[RO 1997 1610, 2000 187 art. 11, 2006 2197 annexe ch. 124 4297]
-[RO 1996 1918, 2001 1911, 2006 2197 annexe ch. 144 4301]
-RS 901.2. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+...[^16]
 
-9
-
-901.0
-Art. 9, al. 3
-Abrogé
-Art. 10, al. 1
-...
-Art. 10, al. 4
-Abrogé
-
-10
-
-Développement économique
+[^1]: RS 101
+[^2]: FF 2006 223
+[^3]: RS 642.14
+[^4]: Nouvelle expression selon le ch. I 26 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
+[^5]: [RO 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1, 2006 2197 annexe ch. 122 2359 art. 1]
+[^6]: [RO 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1, 2006 2197 annexe ch. 122 2359 art. 1]
+[^7]: [RO 2000 609, 2006 4275]
+[^8]: [RO 1997 1610, 2000 187 art. 11, 2006 2197 annexe ch. 124 4297]
+[^9]: [RO 1996 1918, 2001 1911, 2006 2197 annexe ch. 144 4301]
+[^10]: O du 28 nov. 2007 (RO 2007 6861)
+[^11]: ACF du 28 fév. 2007
+[^12]: [RO 2000 609, 2006 4275]
+[^13]: [RO 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1, 2006 2197 annexe ch. 122 2359 art. 1]
+[^14]: [RO 1997 1610, 2000 187 art. 11, 2006 2197 annexe ch. 124 4297]
+[^15]: [RO 1996 1918, 2001 1911, 2006 2197 annexe ch. 144 4301]
+[^16]: Les mod. peuvent être consultées au RO 2007 681.
