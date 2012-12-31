@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "813.133"
 title: "Verordnung über die Kantonale Kommission für Gesundheitsförderungs- und Suchtfragen"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/105167/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/105174/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20112"
 format: "pdf"
 ---
@@ -16,8 +16,8 @@ Ordonnance
 sur la Commission cantonale de promotion de la santé et de lutte
 contre les dépendances (OCPSD)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 37 de la loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (loi
-d’organisation, LOCA) [RSB 152.01] et l’article 69 de la loi du 11 juin 2001 sur l’aide sociale (LASoc) [RSB
+vu l'article 37 de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi
+d'organisation, LOCA) [RSB 152.01] et l'article 69 de la loi du 11 juin 2001 sur l'aide sociale (LASoc) [RSB
 860.1],
 sur proposition de la Direction de la santé publique et de la prévoyance sociale,
 arrête:
@@ -30,44 +30,44 @@ consultatif de la Direction de la santé publique et de la prévoyance sociale.
 2 Elle s’occupe des questions de promotion de la santé, de prévention des dépendances et d’aide aux
 
 personnes dépendantes.
-Art. 2
+Art. 2 [Teneur du 24. 10. 2012]
 Composition
-1 La Commission compte dix-sept membres au maximum.
-2 Elle est composée des personnes suivantes: [Alinéa 2 selon teneur du 2. 4. 2008]
+1 La Commission se compose des personnes suivantes:
 
 a
 
-le directeur ou la directrice de la santé publique et de la prévoyance sociale en tant que président
-ou présidente,
+un représentant ou une représentante du partenaire stratégique de chacun des domaines de
+prestations que sont la consultation et la thérapie ambulatoire, la sociothérapie résidentielle, la
+médecine de l'addiction et la psychiatrie, la substitution, la réduction des risques, le logement et
+le travail ainsi que la promotion de la santé et la répression,
 
 b
 
-deux médecins,
+un représentant ou une représentante de chacune des plateformes régionales,
 
 c
 
-un pharmacien ou une pharmacienne,
+respectivement un représentant ou une représentante de la Direction de l'instruction publique, de
+la Direction de la justice, des affaires communales et des affaires ecclésiastiques et de la
+Direction de la police et des affaires militaires,
 
 d
 
-respectivement un représentant ou une représentante des organisations de promotion de la
-santé/prévention des dépendances, des centres de consultation et de thérapie ambulatoires et
-des institutions résidentielles d’aide aux toxicomanes,
+un représentant ou une représentante de l'Office fédéral de la santé publique,
 
 e
 
-respectivement un représentant ou une représentante de la Direction de la police et des affaires
-militaires et de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
+un représentant ou une représentante de chacun des partis gouvernementaux,
 
 f
 
-quatre députés au Grand Conseil appartenant à des partis différents,
+des représentants et représentantes de l'Office des affaires sociales,
 
 g
 
-le chef ou la cheffe de l’Office des affaires sociales.
+d'autres membres.
 
-3 Les autres membres de la Commission sont issus de milieux directement concernés par la promotion de
+2 Les autres membres de la Commission sont issus de milieux directement concernés par la promotion de
 
 la santé et la lutte contre les dépendances.
 Art. 3 [Teneur du 2. 4. 2008]
@@ -75,16 +75,18 @@ Nomination et constitution [Teneur du 2. 4. 2008]
 1 Le Conseil-exécutif nomme, sur proposition de la Direction de la santé publique et de la prévoyance
 
 sociale, les membres de la Commission pour un mandat de quatre ans.
-2 La Commission se constitue elle-même.
+2 Il nomme le président ou la présidente de la Commission. Pour le reste, la Commission se constitue elle-
+
+même. [Teneur du 24. 10. 2012]
 3 La vice-présidence peut être exercée conjointement par deux personnes.
 
 Art. 4
 Séances
 
-1 Le président ou la présidente convoque la Commission aussi souvent que les affaires l’exigent, mais au
+1 Le président ou la présidente convoque la Commission aussi souvent que les affaires l'exigent, mais au
 
-moins quatre fois par an.
-2 Les affaires urgentes et celles qui ne revêtent pas d’importance majeure peuvent être réglées par voie
+moins deux [Teneur du 24. 10. 2012] fois par an.
+2 Les affaires urgentes et celles qui ne revêtent pas d'importance majeure peuvent être réglées par voie
 
 de circulation.
 3 La Direction de la santé publique et de la prévoyance sociale peut en tout temps demander que la
@@ -133,33 +135,39 @@ Tâches
 La Commission
 a
 
-conseille le Conseil-exécutif et l’administration cantonale sur les questions de promotion de la
+conseille le Conseil-exécutif et l'administration cantonale sur les questions de promotion de la
 santé et de lutte contre les dépendances,
 
 b
 
-prend position au sujet des actes législatifs, des stratégies et des interventions parlementaires
-traitant de la promotion de la santé et de la lutte contre les dépendances,
+prend position au sujet des questions spécifiques, des stratégies et des projets, ainsi que des
+actes législatifs et des interventions parlementaires traitant de la promotion de la santé et de la
+lutte contre les dépendances; [Teneur du 24. 10. 2012]
 
 c
 
-se prononce sur d’autres dossiers que lui soumet la Direction de la santé publique et de la
+se prononce sur d'autres dossiers que lui soumet la Direction de la santé publique et de la
 prévoyance sociale,
 
 d
 
-peut demander à la Direction de la santé publique et de la prévoyance sociale d’étudier, de
+peut demander à la Direction de la santé publique et de la prévoyance sociale d'étudier, de
 mettre en œuvre et de coordonner des mesures de promotion de la santé, de prévention, de
 conseil, de thérapie, de répression et de réduction des risques,
 
 e
 
-s’exprime au sujet des mesures de pilotage et de régulation de l’offre,
+s'exprime au sujet des mesures de pilotage et de régulation de l'offre,
 
 f
 
-peut émettre des recommandations à l’intention de la Direction de la santé publique et de la
-prévoyance sociale ainsi que du Conseil-exécutif.
+peut émettre des recommandations à l'intention de la Direction de la santé publique et de la
+prévoyance sociale ainsi que du Conseil-exécutif,
+
+g
+
+évalue les besoins et valide le programme d'aide aux personnes dépendantes prévu par la
+Direction de la santé publique et de la prévoyance sociale. [Introduite le 24. 10. 2012]
 
 Art. 12
 Relations avec les autorités
@@ -167,9 +175,10 @@ Les relations avec d’autres autorités sont réservées à la Direction de la 
 prévoyance sociale qui peut, de cas en cas, transférer cette compétence à la Commission.
 3. Dispositions finales
 Art. 13
-Modification d’un acte législatif
-L’ordonnance du 1er mai 1985 relative à la loi fédérale sur les stupéfiants [RSB 813.131] est modifiée
-comme suit:
+Modification d'un acte législatif
+L'ordonnance du 1er mai 1985 relative à la loi fédérale sur les stupéfiants [Abrogée par O du 20. 6. 2012
+portant introduction de la législation fédérale sur les stupéfiants (OiLStup); RSB 813.131] est modifiée comme
+suit:
 Art. 14
 Abrogation d’un acte législatif
 L’ordonnance du 30 mai 1990 sur la Commission cantonale de lutte contre les toxicomanies (RSB
@@ -184,6 +193,8 @@ le chancelier: Nuspliger
 Appendice
 19.9.2007 O
 ROB 07–98; en vigueur dès le 1. 1. 2008
-Modification
+Modifications
 2.4.2008 O
 ROB 08–41; en vigueur dès le 1. 7. 2008
+24.10.2012 O
+ROB 12–99; en vigueur dès le 1. 1. 2013

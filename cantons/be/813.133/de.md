@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "813.133"
 title: "Verordnung über die Kantonale Kommission für Gesundheitsförderungs- und Suchtfragen"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/105167/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/105174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20112"
 format: "pdf"
 ---
@@ -28,42 +28,43 @@ Zweck
 Gesundheits- und Fürsorgedirektion.
 2 Sie befasst sich mit Themen aus den Bereichen Gesundheitsförderung, Suchtprävention und Suchthilfe.
 
-Art. 2
+Art. 2 [Fassung vom 24. 10. 2012]
 Zusammensetzung
-1 Die Kommission besteht aus höchstens siebzehn Mitgliedern.
-2 Sie setzt sich wie folgt zusammen: [Absatz 2 Fassung vom 2. 4. 2008]
+1 Die Kommission setzt sich wie folgt zusammen:
 
 a
 
-Gesundheits- und Fürsorgedirektorin oder Gesundheits- und Fürsorgedirektor als Präsidentin
-oder als Präsident,
+je eine Vertreterin oder ein Vertreter der strategischen Partner aus den Leistungsbereichen
+ambulante Beratung und Therapie, stationäre Sozialtherapie, Suchtmedizin und Psychiatrie,
+Substitution, Schadensminderung, Wohnen und Arbeit sowie Gesundheitsförderung und
+Repression,
 
 b
 
-zwei Ärztinnen oder Ärzte,
+je eine Vertreterin oder ein Vertreter der regionalen Plattformen,
 
 c
 
-eine Apothekerin oder ein Apotheker,
+je eine Vertreterin oder ein Vertreter der Erziehungsdirektion, der Justiz-, Gemeinde- und
+Kirchendirektion und der Polizei- und Militärdirektion,
 
 d
 
-je eine Vertreterin oder ein Vertreter der Gesundheitsförderung/ Suchtprävention, der
-ambulanten und der stationären Betreuung und Behandlung Suchtkranker,
+eine Vertreterin oder ein Vertreter des Bundesamtes für Gesundheit,
 
 e
 
-je eine Vertreterin oder ein Vertreter der Justiz-, Gemeinde- und Kirchendirektion und der Polizeiund Militärdirektion,
+je eine Vertreterin oder ein Vertreter der Regierungsparteien,
 
 f
 
-vier Mitglieder des Grossen Rates aus verschiedenen Parteien,
+Vertreterinnen und Vertreter des Sozialamts,
 
 g
 
-Amtsvorsteherin oder Amtsvorsteher des Sozialamts.
+weitere Mitglieder.
 
-3 Die übrigen Mitglieder der Kommission sollen Kreisen angehören, die sich intensiv mit
+2 Die weiteren Mitglieder der Kommission sollen Kreisen angehören, die sich intensiv mit
 
 Gesundheitsförderungs- und Suchtfragen befassen.
 Art. 3 [Fassung vom 2. 4. 2008]
@@ -71,14 +72,16 @@ Ernennung und Konstituierung
 1 Der Regierungsrat ernennt die Kommissionsmitglieder auf Antrag der Gesundheits- und
 
 Fürsorgedirektion für eine Amtsdauer von vier Jahren.
-2 Die Kommission konstituiert sich selbst.
+2 Er ernennt die Präsidentin oder den Präsidenten der Kommission. Im Übrigen konstituiert sich die
+
+Kommission selbst. [Fassung vom 24. 10. 2012]
 3 Das Vizepräsidium kann mit zwei Personen besetzt werden.
 
 Art. 4
 Sitzungen
 1 Die Präsidentin oder der Präsident beruft die Kommission zu Sitzungen ein, so oft es die Geschäfte
 
-erfordern, jedoch mindestens vier Mal pro Jahr.
+erfordern, jedoch mindestens zweimal [Fassung vom 24. 10. 2012] pro Jahr.
 
 2 Dringende Geschäfte und Geschäfte von geringer Bedeutung können auf dem Zirkulationsweg erledigt
 
@@ -134,8 +137,9 @@ berät den Regierungsrat und die Kantonsverwaltung in Gesundheitsförderungs- un
 
 b
 
-nimmt Stellung zu Erlassen, Konzepten und parlamentarischen Vorstössen im Bereich
-Gesundheitsförderung und Sucht,
+nimmt Stellung zu Fachfragen, Konzepten und Projekten sowie zu Erlassen und
+parlamentarischen Vorstössen im Bereich der Gesundheitsförderung und Sucht, [Fassung vom
+24. 10. 2012]
 
 c
 
@@ -153,7 +157,12 @@ nimmt Stellung zu Massnahmen im Bereich Marktsteuerung und -regulierung,
 
 f
 
-kann der Gesundheits- und Fürsorgedirektion und dem Regierungsrat Empfehlungen abgeben.
+kann der Gesundheits- und Fürsorgedirektion und dem Regierungsrat Empfehlungen abgeben,
+
+g
+
+nimmt Bedarfseinschätzungen vor und validiert das von der Gesundheits- und Fürsorgedirektion
+geplante Angebotsprogramm der Suchthilfe. [Eingefügt am 24. 10. 2012]
 
 Art. 12
 Verkehr mit Behörden
@@ -181,3 +190,5 @@ BAG 07–98, in Kraft am 1. 1. 2008
 Änderungen
 2.4.2008 V
 BAG 08–41, in Kraft am 1. 7. 2008
+24.10.2012 V
+BAG 12–99, in Kraft am 1. 1. 2013
