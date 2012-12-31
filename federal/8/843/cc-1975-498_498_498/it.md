@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
 title: "Legge federale del 4 ottobre 1974 che promuove la costruzione d'abitazioni e l'accesso alla loro proprietà (LCAP)"
 short: "LCAP"
 lang: "it"
-version: "2009-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/498_498_498/20090321/it/xml/fedlex-data-admin-ch-eli-cc-1975-498_498_498-20090321-it-xml-2.xml"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/498_498_498/20130101/it/xml/fedlex-data-admin-ch-eli-cc-1975-498_498_498-20130101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge federale<br>che promuove la costruzione d’abitazioni <br>e l’accesso a
 
 (LCAP)[^1]
 
-del 4 ottobre 1974 (Stato 21 marzo 2009)
+del 4 ottobre 1974 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto l’articolo 34<sup>sexies</sup> della Costituzione federale (Stato 21 marzo 2009)[^2];[^3]<br>visto il messaggio del Consiglio federale del 17 settembre 1973[^4],
+visto l’articolo 34<sup>sexies</sup> della Costituzione federale (Stato 1° gennaio 2013)[^2];[^3]<br>visto il messaggio del Consiglio federale del 17 settembre 1973[^4],
 
 decreta:
 
@@ -326,15 +326,16 @@ L’aiuto al finanziamento residuo è concesso al proprietario che si obbliga a 
 
 <sup>1</sup> Se, in seguito a circostanze particolari, sorgono perdite di pigioni oppure il piano di quest’ultime è modificato in sfavore del proprietario, la Confederazione può concedere a quest’ultimo, per adempiere gli obblighi inerenti al piano di finanziamento e di ammortamento, ulteriori anticipazioni oppure, se le circostanze lo giustificano, contributi a fondo perso. Se necessario possono essere differiti i rimborsi di anticipazioni.
 
-<sup>2</sup> Le anticipazioni e gli interessi ancora dovuti dopo 30 anni sono condonati dalla Confederazione, sempre che:
+<sup>2</sup>
 
-a quel momento non ne sia esigibile il rimborso come previsto nel piano di finanziamento e di ammortamento; e
+Le anticipazioni e gli interessi ancora dovuti dopo 30 anni sono condonati dalla Confederazione, sempre che:
 
-le anticipazioni e gli interessi esigibili siano stati pagati.[^13]
+- a. quel momento non ne sia esigibile il rimborso come previsto nel piano di finanziamento e di ammortamento; e
+- b. le anticipazioni e gli interessi esigibili siano stati pagati.[^13]
 
 <sup>2bis</sup> Un condono prima dei 30 anni è possibile se le condizioni di mercato lo richiedono e se si possono ridurre o evitare perdite da fideiussioni o impegni debitori oppure in caso di realizzazione forzata di immobili.[^14]
 
-<sup>2ter</sup> Un condono prima dei 30 anni è pure possibile in caso di risanamento energetico sostanziale di edifici costruiti oltre 20 anni prima.[^15]
+<sup>2ter</sup> ...[^15]
 
 <sup>3</sup> Il Consiglio federale disciplina i particolari.
 

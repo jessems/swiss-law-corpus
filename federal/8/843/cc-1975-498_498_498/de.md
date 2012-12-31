@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
 title: "Wohnbau- und Eigentumsförderungsgesetz vom 4. Oktober 1974 (WEG)"
 short: "WEG"
 lang: "de"
-version: "2009-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/498_498_498/20090321/de/xml/fedlex-data-admin-ch-eli-cc-1975-498_498_498-20090321-de-xml-2.xml"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/498_498_498/20130101/de/xml/fedlex-data-admin-ch-eli-cc-1975-498_498_498-20130101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Wohnbau- und Eigentumsförderungsgesetz
 
 (WEG)[^1]
 
-vom 4. Oktober 1974 (Stand am 21. März 2009)
+vom 4. Oktober 1974 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -182,7 +182,7 @@ Der Bund kann den vorsorglichen Erwerb von Land für den Wohnungsbau fördern.
 
 ###### Art. 23 Baurecht
 
-Die Hilfe des Bundes für den vorsorglichen Landerwerb kann auch für die Bevorschussung von Baurechtszinsen gewährt werden, sofern
+Die Hilfe des Bundes für den vorsorglichen Landerwerb kann auch für die Bevorschussung von Baurechtszinsen gewährt werden, sofern:
 
 - – das Baurecht von einer öffentlich-rechtlichen Körperschaft oder einer gemeinnützigen Institution erteilt wird,
 - – es zu Bedingungen gewährt wird, die für den Baurechtsnehmer gegenüber dem Kauf des Landes nachweisbar erheblich günstiger sind und
@@ -284,7 +284,9 @@ Ist die Finanzierung einer ausreichenden Zahl von Wohnungen nicht sichergestellt
 
 <sup>1</sup> Der Bund unterstützt durch gezielte Massnahmen nach den folgenden Bestimmungen den Bau von Wohnungen zu besonders günstigen Mietzinsen.
 
-<sup>2</sup> Diese Massnahmen erstrecken sich auf
+<sup>2</sup>
+
+Diese Massnahmen erstrecken sich auf:
 
 - a. die Grundverbilligung, die bei Erfüllung bestimmter Voraussetzungen mit der Restfinanzierungshilfe eine möglichst tiefe Ansetzung des Anfangsmietzinses unter den Eigentümerlasten ermöglicht;
 - b. die Zusatzverbilligung zur Senkung des kostendeckenden Anfangsmietzinses um insgesamt 30 Prozent für Wohnungen für Bevölkerungskreise mit beschränkten Einkommen;
@@ -333,7 +335,7 @@ Nach 30 Jahren noch geschuldete Vorschüsse und Zinsbetreffnisse werden vom Bund
 
 <sup>2bis</sup> Ein Erlass vor Ablauf von 30 Jahren ist möglich, wenn die Marktverhältnisse es erfordern und Verluste aus Bürgschafts- oder Schuldverpflichtungen verringert oder vermieden werden können, oder bei der Zwangsverwertung von Liegenschaften.[^14]
 
-<sup>2ter</sup> Ein Erlass vor Ablauf von 30 Jahren ist auch möglich bei substanziellen energetischen Erneuerungen von Gebäuden mit einem Baualter von mehr als 20 Jahren.[^15]
+<sup>2ter</sup> ...[^15]
 
 <sup>3</sup> Der Bundesrat ordnet die Einzelheiten.
 
