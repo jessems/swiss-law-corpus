@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.01"
 title: "LOI d'organisation judiciaire"
 lang: "fr"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/96875/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/96883/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19064"
 format: "pdf"
 ---
@@ -36,8 +36,11 @@ Art. 1
 
 Composition
 a) Ordre judiciaire
+
 1
+
 L'ordre judiciaire, au sens de la Constitution Ase compose des autorités et des offices judiciaires.
+
 2
 
 La présente loi règle l'organisation et les attributions des autorités mentionnées à l'article 2.
@@ -45,10 +48,11 @@ La présente loi règle l'organisation et les attributions des autorités mentio
 3
 
 Sont réservées les dispositions des lois spéciales attribuant un pouvoir juridictionnel à d'autres autorités.
-
 b) Autorités judiciaires 2, 12, 13, 18, 19, 22, 26, 28, 29
+
 Art. 2
 1
+
 Les autorités judiciaires sont :
 1. Pour le canton :
 a.
@@ -74,59 +78,89 @@ j. les justices de paix ;
 k. les tribunaux d'expropriation ;
 l. les tribunaux de prud'hommes.
 c) Lois spéciales 2, 22, 26, 28
+
 Art. 3
 1
+
 Le Tribunal des mineurs, les tribunaux d'expropriation, le Tribunal des baux, les tribunaux de prud'hommes, l'Office du
 juge d'application des peines et le Tribunal des mesures de contrainte sont organisés par des lois spéciales.
 d) Offices judiciaires 13, 14, 25
+
 Art. 4
 1
+
 Les offices judiciaires sont :
-a. les greffes des autorités judiciaires ;
-b. les offices des poursuites et faillites ;
-c. ...
-d. l'office du registre du commerce.
+a.
+b.
+c.
+d.
+
 2
+
+les greffes des autorités judiciaires ;
+les offices des poursuites et faillites ;
+...
+l'office du registre du commerce.
+
 Les offices des poursuites et faillites et du registre du commerce sont organisés par des lois spéciales A.
-Art. 5 28
-
-…
-
-f) Magistrats judiciaires
-Art. 6
-1
-Sont magistrats judiciaires les personnes constituant les autorités judiciaires et leurs suppléants.
-2
-
-La présente loi règle leur statut.
 
 173.01
 
 L. organisation judiciaire
 
+Art. 5 28
+
+…
+
+Art. 6
+
+f) Magistrats judiciaires
+
+1
+
+Sont magistrats judiciaires les personnes constituant les autorités judiciaires et leurs suppléants.
+
+2
+
+La présente loi règle leur statut.
 g) Collaborateurs judiciaires 8, 13, 14, 19, 21, 24, 25
+
 Art. 7
 1
+
 Sont collaborateurs judiciaires :
-a. le secrétaire général de l'ordre judiciaire et ses collaborateurs ;
-b. ...
-c. les collaborateurs des greffes des autorités judiciaires ;
-d. les préposés aux poursuites et faillites et les collaborateurs de leurs offices ;
-e. ...
-f. ...
-g. ...
-h. le préposé au registre du commerce et les collaborateurs de son office.
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+
+le secrétaire général de l'ordre judiciaire et ses collaborateurs ;
+...
+les collaborateurs des greffes des autorités judiciaires ;
+les préposés aux poursuites et faillites et les collaborateurs de leurs offices ;
+...
+...
+...
+le préposé au registre du commerce et les collaborateurs de son office.
+
 2
+
 Sur proposition du Tribunal cantonal, le Conseil d'Etat peut créer d'autres fonctions judiciaires.
+
 3
 
 Le Tribunal cantonal peut autoriser un magistrat judiciaire à engager un ou plusieurs greffiers ad hoc.
-
 Attributions 21, 24
 a) Tribunal cantonal
-1
-Le Tribunal cantonal dirige l’ordre judiciaire avec l’assistance du secrétaire général.
+
 Art. 8
+1
+
+Le Tribunal cantonal dirige l’ordre judiciaire avec l’assistance du secrétaire général.
 
 2
 
@@ -143,35 +177,41 @@ Il édicte les tarifs des frais judiciaires A, qui sont publiés sous la même f
 5
 
 Il adopte le projet de budget.
-
 b) Conseil d'Etat 19, 21, 24
+
 Art. 9
 1
+
 Sur proposition du Tribunal cantonal, le Conseil d'Etat :
 a.
 b.
 c.
 d.
 
+Art. 10
+
 fixe par catégories le nombre des magistrats et collaborateurs judiciaires et, sous réserve des compétences du
 Grand Conseil, leur rétribution. L'article 108b est réservé ;
 arrête le budget et les comptes de l'ordre judiciaire, pour les soumettre au Grand Conseil ;
 pourvoit aux locaux de l'ordre judiciaire, sous réserve des obligations des communes ;
 assure l'économat de l'ordre judiciaire.
-
 c) Grand Conseil 31
-Art. 10
+
 1
+
 Le Tribunal cantonal est placé sous la haute surveillance du Grand Conseil.
+
 2
 
 Celle-ci est réglée par une loi spéciale A.
 
+Art. 11
+1
+
 Siège des autorités et des offices judiciaires 13, 19
 a) Lieu
-1
+
 Les autorités judiciaires siègent en règle générale au chef-lieu de la circonscription sur laquelle s'exerce la juridiction.
-Art. 11
 
 2
 
@@ -181,14 +221,22 @@ circonscription sur laquelle s'exerce sa juridiction.
 
 L'autorité de nomination fixe également le siège des offices judiciaires qui est en règle générale le même que celui de
 l'autorité dont ils relèvent. Le Tribunal cantonal fixe le siège des offices desservant plusieurs districts.
-b) Heures d'ouverture 19
 Art. 12
 1
+
+b) Heures d'ouverture 19
+
 Les heures d'ouverture des guichets au public sont fixées et publiées par le Tribunal cantonal.
+
 Art. 13
 Groupements d'offices
 1
 Le Tribunal cantonal peut réunir en un seul plusieurs greffes, même s'il s'agit d'offices différents.
+
+173.01
+
+Organisation judiciaire
+
 Art. 14
 Direction des offices 12, 13, 19, 22, 24
 1
@@ -198,23 +246,18 @@ Recettes, dépenses, comptabilité 19
 1
 Les recettes de l'ordre judiciaire appartiennent à l'Etat.
 2
-3
 
 Les dépenses de l'ordre judiciaire incombent à l'Etat, compte tenu des obligations des communes.
+
+3
 
 La comptabilité des offices judiciaires est contrôlée par les soins du Tribunal cantonal, sous réserve des compétences du
 Contrôle cantonal des finances.
 
-173.01
-
-Organisation judiciaire
-
 Chapitre II
-
-Magistrats de l'ordre judiciaire
-
 SECTION I
 
+Magistrats de l'ordre judiciaire
 ELECTIONS ET NOMINATIONS
 
 Art. 16
@@ -240,12 +283,13 @@ sont magistrats judiciaires professionnels.
 
 Le Tribunal cantonal désigne parmi les autres magistrats ceux qui sont également professionnels.
 
+Art. 18
+1
+
 Incompatibilités 23, 27
 a) Parenté et alliance
-1
-Ne peuvent appartenir comme magistrats à la même autorité judiciaire :
-Art. 18
 
+Ne peuvent appartenir comme magistrats à la même autorité judiciaire :
 a.
 b.
 c.
@@ -269,10 +313,14 @@ inclusivement.
 
 Celui qui donne lieu à une alliance d'un degré prohibé est réputé démissionnaire.
 
-a bis) Fonctions 20, 24, 30
 Art. 18a
+
+a bis) Fonctions 20, 24, 30
+
 1
+
 Les collaborateurs de l'Etat ne peuvent pas être magistrats judiciaires, sous réserve d'exceptions prévues par la loi.
+
 2
 
 Les greffiers, greffiers-substituts et greffiers ad hoc peuvent être magistrats judiciaires.
@@ -293,9 +341,15 @@ Tribunal des baux ainsi que juges au Tribunal des mineurs.
 
 L'article 15 alinéa 2 de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud Aest réservé.
 
-b) Activités diverses 2, 13, 24, 26, 28
+173.01
 Art. 19
+
+L. organisation judiciaire
+
+b) Activités diverses 2, 13, 24, 26, 28
+
 1
+
 Les magistrats judiciaires ne peuvent participer à aucune activité ni exercer aucune profession qui soit de nature à nuire à
 l’exercice de leur charge, à compromettre leur situation officielle ou à gêner leur indépendance. Le Tribunal cantonal veille
 à l’application de cette disposition, limite et contrôle le nombre de mandats privés qui leur sont confiés.
@@ -310,60 +364,72 @@ plaider devant la juridiction à laquelle ils sont rattachés.
 
 …
 
-c) Activités politiques 2, 13
 Art. 20
+
+c) Activités politiques 2, 13
+
 1
+
 Les magistrats judiciaires professionnels ne peuvent assumer aucun mandat politique. Les autres magistrats judiciaires ne
 peuvent siéger ni au Grand Conseil, ni au Conseil des Etats, à l'exception des jurés.
-
-173.01
-
-L. organisation judiciaire
-
-d) Récusation
 Art. 21
 1
+
+d) Récusation
+
 Tout magistrat est tenu de se récuser lorsqu'il a déjà été saisi du même litige à raison d'une autre qualité ou fonction.
+
 Art. 22
 Cumul de fonctions judiciaires
 1
 Le Tribunal cantonal peut confier plusieurs charges à un magistrat judiciaire, lorsque celles-ci sont compatibles entre
 elles.
+Art. 23
+
 Autorités compétentes 24, 26
 a) Pour l'élection des juges du Tribunal cantonal
+
 1
+
 Les juges, les juges suppléants du Tribunal cantonal, les assesseurs de la Cour de droit administratif et public et les
 assesseurs de la Cour des assurances sociales sont élus pour une durée de cinq ans par le Grand Conseil, à compter du 1er
 janvier de l’année qui suit le renouvellement du Grand Conseil ; ils sont rééligibles.
-Art. 23
-
 2
 
 Si une vacance se produit au cours d'une législature, le nouveau juge est élu pour la fin de la période dans la prochaine
 session du Grand Conseil.
-b) Pour l'élection des assesseurs de la Cour de droit administratif et public 24, 26
 Art. 23a
+
+b) Pour l'élection des assesseurs de la Cour de droit administratif et public 24, 26
+
 1
+
 Le nombre des assesseurs de la Cour de droit administratif et public est au maximum de quarante.
+
 2
 
 Le nombre des assesseurs de la Cour des assurances sociales est au maximum de vingt.
 
+Art. 24
+
 c) Pour la nomination des autres magistrats 13, 24
 ca) Principe
+
 1
+
 Sauf les jurés, les autres magistrats judiciaires sont nommés pour cinq ans par le Tribunal cantonal, dans le mois de
 janvier de la première année de chaque législature ; en règle générale, ils entrent en charge le 1er février suivant ; ils sont
 rééligibles.
-Art. 24
-
 2
 
 Si une vacance se produit au cours d’une période de cinq ans, le nouveau magistrat est nommé pour la fin de cette période.
 
-bb) Procédure de nomination 21
 Art. 25
+
+bb) Procédure de nomination 21
+
 1
+
 Sauf pour les charges que le Tribunal cantonal désigne par voie de règlement, toute nomination doit être précédée d'une
 annonce publique indiquant la charge vacante, les conditions posées aux candidats, le délai d'inscription et, le cas échéant,
 la classe de salaire.
@@ -388,11 +454,17 @@ aucun cas de parenté ou d'alliance prohibé.
 
 Les dispositions du présent article ne s'appliquent ni aux jurés, ni aux assesseurs des tribunaux d'expropriation.
 
+173.01
+
+Organisation judiciaire
+
 Art. 27
 
 Promesse solennelle
 a) Formule
+
 1
+
 Au moment d'entrer en charge et après chaque réélection, tout magistrat judiciaire fait la promesse solennelle, en séance
 publique, selon la formule suivante: «Vous promettez d'être fidèle à la Constitution fédérale Aet à la Constitution du canton
 de Vaud B, de maintenir et de défendre, en toute occasion et de tout votre pouvoir, les droits, la liberté, l'indépendance et
@@ -403,9 +475,12 @@ dignité.»
 
 Cette lecture terminée, le magistrat lève la main et prononce ces mots: «Je le promets.»
 
-b) Autorités recevant la promesse 2, 12, 13, 20, 22, 24
 Art. 28
+
+b) Autorités recevant la promesse 2, 12, 13, 20, 22, 24
+
 1
+
 Les juges et les juges suppléants du Tribunal cantonal ainsi que les juges du Tribunal neutre font la promesse devant le
 Grand Conseil.
 2
@@ -415,10 +490,6 @@ Les autres magistrats professionnels énumérés à l’article 17 font la prome
 3
 
 Les autres magistrats font la promesse devant le corps auquel ils appartiennent.
-
-173.01
-
-Organisation judiciaire
 
 SECTION II
 
@@ -463,31 +534,43 @@ outre déléguer ses compétences à des collaborateurs dans la mesure où il s�
 
 Il donne aux magistrats judiciaires les instructions utiles. Il peut les rappeler à l'ordre.
 
+Art. 31a
+1
+
 Autorité 24
 a) Composition
-1
+
 L’autorité de surveillance est composée de trois juges du Tribunal cantonal.
-Art. 31a
+
+Art. 31b
 
 b) Compétences 24
 ba) Autorité de surveillance
+
 1
+
 L’autorité de surveillance est compétente en matière disciplinaire et de renvoi pour justes motifs au sens de l’article 32a.
-Art. 31b
 
 2
 
 Elle exerce en outre la surveillance des agents d’affaires brevetés, selon l’article 69 LPAg A.
 
-bb) Tribunal neutre 24, 28
 Art. 31c
 1
-Le Tribunal neutre statue sur recours contre les décisions de l’autorité de surveillance.
 2
+
+bb) Tribunal neutre 24, 28
+
+Le Tribunal neutre statue sur recours contre les décisions de l’autorité de surveillance.
 
 Le Tribunal neutre est compétent pour prononcer une peine disciplinaire ou un renvoi pour justes motifs à l'égard d'un
 juge ou d'un juge suppléant du Tribunal cantonal, ainsi qu'à l'égard du procureur général. Le Tribunal neutre statue sans
 recours.
+
+173.01
+
+L. organisation judiciaire
+
 Art. 32
 Sanctions disciplinaires
 1
@@ -507,26 +590,29 @@ Renvoi pour justes motifs 24
 Les magistrats judiciaires peuvent être renvoyés avec effet immédiat pour justes motifs. Sont considérés comme tels
 toutes les circonstances même non imputables à faute, qui, selon les règles de la bonne foi, excluent la poursuite des
 fonctions.
+Art. 33
+
 Enquête administrative 24
 a) Principe
+
 1
+
 Une peine disciplinaire ou un renvoi pour justes motifs ne peut être prononcé qu’après enquête administrative.
-Art. 33
 
 2
 
 La cessation définitive des fonctions du magistrat impliqué met fin de plein droit à la procédure disciplinaire.
 
-b) Prescription
-ba) Principe
-1
-La poursuite disciplinaire se prescrit par cinq ans à compter de l'acte répréhensible.
 Art. 34
 
-173.01
-2
+b) Prescription
+ba) Principe
 
-L. organisation judiciaire
+1
+
+La poursuite disciplinaire se prescrit par cinq ans à compter de l'acte répréhensible.
+
+2
 
 Si les agissements punissables ont une certaine durée, le délai court du jour où ils ont cessé.
 
@@ -534,33 +620,44 @@ Si les agissements punissables ont une certaine durée, le délai court du jour 
 
 Si l'acte disciplinairement répréhensible constitue en outre une infraction pénale, la prescription est celle de l'action
 pénale.
-bb) Interruption
 Art. 35
+
+bb) Interruption
+
 1
+
 La prescription est interrompue par tout acte d'instruction notifié au magistrat intéressé ou accompli en sa présence.
+
 2
 
 La prescription interrompue recommence immédiatement à courir.
 
-bc) Suspension
 Art. 36
+
+bc) Suspension
+
 1
+
 La prescription est suspendue pendant toute la durée de la procédure pénale engagée en raison de l'acte disciplinairement
 répréhensible.
-c) Ouverture de l'enquête administrative 24, 30
 Art. 37
 1
+
+c) Ouverture de l'enquête administrative 24, 30
+
 L'autorité compétente pour ordonner, d'office ou sur dénonciation, l'ouverture d'une enquête administrative est :
 a.
 b.
 
+Art. 38
+
 à l'égard d'un juge, d'un juge suppléant du Tribunal cantonal, ou d'un assesseur de la Cour de droit administratif
 et public ou de la Cour des assurances sociales, le bureau du Grand Conseil ;
 à l'égard d'un autre magistrat, l'autorité de surveillance.
-
 d) Suspension des fonctions 5, 21, 24
-Art. 38
+
 1
+
 Lorsque la bonne marche de la justice l'exige, l'autorité prévue à l'article 37 ci-dessus peut, par mesure préventive,
 ordonner à un magistrat de suspendre immédiatement son activité.
 2
@@ -575,20 +672,29 @@ Si la suspension s'avère ensuite injustifiée, le magistrat a droit au paiement
 
 Il y a recours au Tribunal neutre contre la décision de l’autorité de surveillance de supprimer totalement ou partiellement
 le salaire.
-e) Enquêteur 24, 30
 Art. 39
 1
+
+e) Enquêteur 24, 30
+
 L'enquête administrative est instruite par un magistrat, un ancien magistrat ou un avocat désigné par le bureau du Grand
 Conseil si elle est dirigée contre un juge, un juge suppléant du Tribunal cantonal, ou un assesseur de la Cour de droit
 administratif et public ou de la Cour des assurances sociales ; dans les autres cas, l'autorité de surveillance désigne
 l'enquêteur.
-Procédure 24
-a) Enquête
-1
-Le magistrat impliqué doit être entendu, sauf s'il y renonce par écrit ou s'il ne peut pas être atteint. Il peut être assisté d'un
-avocat.
+
+173.01
+
+Organisation judiciaire
+
 Art. 40
 
+Procédure 24
+a) Enquête
+
+1
+
+Le magistrat impliqué doit être entendu, sauf s'il y renonce par écrit ou s'il ne peut pas être atteint. Il peut être assisté d'un
+avocat.
 2
 
 Il a le droit de consulter le dossier avant la clôture de l'enquête et de requérir des compléments d'instruction.
@@ -597,9 +703,12 @@ Il a le droit de consulter le dossier avant la clôture de l'enquête et de requ
 
 L'enquêteur entend le dénonciateur.
 
-b) Transmission du rapport d'enquête 24
 Art. 41
+
+b) Transmission du rapport d'enquête 24
+
 1
+
 Ses investigations terminées, l’enquêteur les résume dans un rapport qu’il remet avec son dossier selon le cas au Bureau
 du Grand Conseil ou à l’autorité de surveillance, à charge d’en notifier un exemplaire au magistrat impliqué.
 2
@@ -610,43 +719,48 @@ Ce dernier peut consulter le dossier.
 
 Le Bureau du Grand Conseil peut transmettre le dossier au Tribunal neutre ou mettre fin à la procédure.
 
+Art. 42
+
 Suite de la procédure 24, 30
 a) D'entrée de cause
+
 1
+
 Le Tribunal neutre, pour les juges, les juges suppléants du Tribunal cantonal et les assesseurs de la Cour de droit
 administratif et public et de la Cour des assurances sociales, ou l'autorité de surveillance pour les autres magistrats, décide,
 sans recours, de :
-Art. 42
-
 a.
 b.
 c.
+Art. 43
 
 poursuivre la procédure en vue d'une sanction disciplinaire ;
 poursuivre la procédure en vue d'un renvoi pour justes motifs ;
 mettre fin à la procédure.
-
 b) Audition et décision 24, 27
-Art. 43
+
 1
+
 Le magistrat impliqué est cité à comparaître devant l'autorité compétente. Il peut présenter sa défense oralement ou par
 écrit et se faire assister d'un avocat.
 2
 
 L’autorité statue à huis clos sur le sort de l’enquête et sur les frais.
 
-173.01
-
-Organisation judiciaire
-
-c) Notification du prononcé 24
 Art. 44
 1
+
 Le prononcé motivé est notifié par écrit au magistrat concerné.
-d) Recours et révision 24
+
 Art. 45
 1
+
+c) Notification du prononcé 24
+
+d) Recours et révision 24
+
 Le prononcé rendu par l’autorité de surveillance peut faire l’objet d’un recours auprès du Tribunal neutre.
+
 2
 
 La révision peut en être demandée dans le délai de deux ans en invoquant des faits importants ou des moyens de preuve
@@ -655,9 +769,12 @@ sérieux, que l’autorité compétente ne connaissait pas. Celle-ci ordonne une
 
 Si le prononcé est révisé, le magistrat peut agir contre l’Etat devant les tribunaux ordinaires pour réparation du préjudice
 subi.
-e) Responsabilité civile 21
 Art. 46
+
+e) Responsabilité civile 21
+
 1
+
 La responsabilité civile des magistrats judiciaires pour le dommage causé à un tiers dans l'exercice de leur charge est
 réglée par une loi spéciale A.
 2
@@ -682,6 +799,11 @@ caisse Afixe:
 a. l'âge de mise à la retraite obligatoire;
 b. les conditions auxquelles l'autorité de nomination a la faculté de mettre le magistrat à la retraite;
 c. les conditions auxquelles le magistrat a la faculté de prendre sa retraite.
+
+173.01
+
+L. organisation judiciaire
+
 2
 
 Les magistrats judiciaires non affiliés à la Caisse de pensions de l'Etat de Vaud sont tenus de résigner leurs fonctions à
@@ -731,11 +853,6 @@ Principe 21
 1
 Le Tribunal cantonal prend les mesures nécessaires à la formation et au perfectionnement des magistrats et collaborateurs
 de l'ordre judiciaire, notamment par des cours et séminaires. Il peut en rendre la fréquentation obligatoire.
-
-173.01
-
-L. organisation judiciaire
-
 Art. 54
 Stagiaires 21
 1
@@ -763,21 +880,28 @@ Il décide dans chaque cas, après avoir requis le préavis du Département des 
 continuera à être versé pendant le congé et si celui-ci comptera comme temps de service.
 
 Chapitre V
-
-Dispositions diverses
-
 Art. 57
 
+Dispositions diverses
 Police de l'audience
 a) Force publique
+
 1
+
 Les magistrats judiciaires exercent la police de leurs audiences. Pour assurer la sécurité des personnes qui y participent et
 pour faire respecter l'ordre, ils disposent au besoin de la force publique.
-b) Fauteur de trouble 27, 28
 Art. 58
 1
+
+b) Fauteur de trouble 27, 28
+
 Celui qui, à l'audience d'une autorité judiciaire, trouble l'ordre ou manque gravement aux convenances, est passible d'une
 amende de cinq mille francs au plus.
+
+173.01
+
+Organisation judiciaire
+
 2
 
 L'autorité statue séance tenante; son prononcé, motivé, est inscrit au procès-verbal de l'audience.
@@ -789,15 +913,16 @@ L'autorité statue séance tenante; son prononcé, motivé, est inscrit au proc�
 4
 
 Le condamné a le droit de recourir selon l'article 64, alinéa 2 du Code de procédure pénale suisse (ci-après : CPP) A.
-
 c) Infraction commise en audience 28
+
 Art. 59
 1
+
 Si un fait paraissant constituer une infraction pénale est commis en audience, il en est dressé procès-verbal ainsi que des
 plaintes éventuelles, et une copie de celui-ci est adressée sans délai au Ministère public.
 2
 
-Les dispositions du Code de procédure civile (CPC) Aet du CPP Brelatives au faux témoignage sont réservées.
+Les dispositions du Code de procédure civile (CPC)A et du CPP Brelatives au faux témoignage sont réservées.
 
 Art. 60
 Préséances
@@ -833,9 +958,6 @@ documents, valeurs, meubles et objets lorsqu'un magistrat ou collaborateur de l'
 
 Il réglemente la conservation des archives judiciaires.
 
-173.01
-
-Organisation judiciaire
 3
 
 Celles-ci sont entreposées aux frais de l'Etat.
@@ -855,24 +977,44 @@ Chapitre I
 Le Tribunal cantonal
 
 Art. 67
-Les cours du Tribunal cantonal 18, 19, 24, 26, 28, 29
+Les cours du Tribunal cantonal 18, 19, 24, 26, 28, 29, 32
 1
 Le Tribunal cantonal comprend, outre la Cour plénière, des cours qui siègent à trois ou cinq juges, savoir :
-a. une cour administrative ;
-b. une cour civile ;
-c. une chambre des recours civile ;
-d. une cour des poursuites et faillites ;
-e. une chambre des tutelles ;
-f. une cour constitutionnelle ;
-g. ...
-h. une cour d'appel pénale ;
-i. une chambre des recours pénale ;
-j. ...
-k. une cour de droit administratif et public ;
-l. une cour d'appel civile ;
-m. une cour des assurances sociales.
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+i.
+j.
+k.
+l.
+m.
 2
+
+une cour administrative ;
+une cour civile ;
+une chambre des recours civile ;
+une cour des poursuites et faillites ;
+une chambre des curatelles ;
+une cour constitutionnelle ;
+...
+une cour d'appel pénale ;
+une chambre des recours pénale ;
+...
+une cour de droit administratif et public ;
+une cour d'appel civile ;
+une cour des assurances sociales.
+
 Une cour peut être subdivisée en sections.
+
+173.01
+
+L. organisation judiciaire
+
 3
 
 …
@@ -882,16 +1024,20 @@ Une cour peut être subdivisée en sections.
 Les articles 13, alinéa 2 et 14, alinéa 3 de la loi d'introduction du Code de procédure pénale suisse (ci-après : LVCPP) A,
 ainsi que l'article 84 de la présente loi sont réservés.
 Art. 68
-Juges du Tribunal cantonal 24, 27
+Juges du Tribunal cantonal 24, 27, 33
 1
 Sur proposition du Bureau du Grand Conseil, après consultation du Conseil d'Etat, le Grand Conseil détermine par décret
-Aau début de chaque législature le nombre de juges occupant leurs fonctions à temps complet et de juges occupant leurs
+au début de chaque législature le nombre de juges occupant leurs fonctions à temps complet et de juges occupant leurs
 fonctions à temps partiel (au minimum à mi-temps) pour la durée de la législature. Selon la même procédure, il peut
-augmenter par voie de décret le nombre de juges en cours de législature. L'effectif total des juges est d'au moins 25.5 postes
-équivalent plein temps.
+augmenter, ou en cas de vacance, diminuer par voie de décret le nombre de juges en cours de législature. L'effectif total des
+juges est d'au moins 25,5 postes équivalent plein temps.
 2
 
-Les juges cantonaux suppléants sont au nombre de onze. Ils ne siègent pas en Cour plénière ni en Cour administrative.
+Sur proposition du Tribunal cantonal et après consultation du Conseil d'Etat, le Grand Conseil fixe dans le même décret le
+nombre de juges cantonaux suppléants.
+2bis
+
+Les juges cantonaux suppléants ne siègent pas en Cour plénière ni en Cour administrative.
 
 3
 
@@ -906,17 +1052,20 @@ Assesseurs de la Cour de droit administratif et public et de la Cour des assuran
 1
 Les assesseurs de la Cour de droit administratif et public et ceux de la Cour des assurances sociales ne siègent pas en Cour
 plénière ni en Cour administrative.
+Art. 69
+1
+
 Cour plénière 24
 a) Attributions
-1
-La Cour plénière :
-Art. 69
 
+La Cour plénière :
 a.
 b.
 c.
 d.
 e.
+
+Art. 70
 
 élit le président et le vice-président du Tribunal cantonal ;
 répartit les juges entre les cours du Tribunal ;
@@ -924,11 +1073,12 @@ répartit les juges entre les cours du Tribunal ;
 nomme les magistrats professionnels ;
 nomme les autres magistrats judiciaires. Un règlement du Tribunal cantonal peut déléguer cette compétence à
 la Cour administrative.
-
 b) Président et vice-président 24
-Art. 70
+
 1
+
 L’élection du président et du vice-président du Tribunal cantonal a lieu chaque année.
+
 2
 
 Le président et le vice-président sont rééligibles, mais ne peuvent rester en fonction plus de cinq ans consécutifs.
@@ -938,18 +1088,15 @@ Règlement du Tribunal cantonal 24
 1
 Le Tribunal cantonal fixe par voie de règlements A, dans les limites de la présente loi, les règles relatives aux attributions
 des cours et des sections, du président, du secrétaire général de l’ordre judiciaire et du greffier.
-
-173.01
-
-L. organisation judiciaire
+Art. 72
 
 Attribution des sections 24
 a) La Cour administrative
+
 1
+
 La Cour administrative règle les affaires administratives qui, selon la loi ou les règlements du Tribunal cantonal A, ne
 relèvent pas de la Cour plénière et vont au-delà de l’administration courante confiée au secrétaire général.
-Art. 72
-
 2
 
 …
@@ -958,9 +1105,12 @@ Art. 72
 
 …
 
-b) La Chambre des recours civile 24, 29
 Art. 73
+
+b) La Chambre des recours civile 24, 29
+
 1
+
 La Chambre des recours civile connaît de tous les recours contre les décisions d'autorités judiciaires qui ne sont pas
 attribués par la loi ou le règlement à une autre section du Tribunal cantonal ou à une autre autorité judiciaire.
 2
@@ -968,21 +1118,30 @@ attribués par la loi ou le règlement à une autre section du Tribunal cantonal
 Elle connaît également des recours qui peuvent être formés, aux termes de la loi sur la profession d’avocat A, de la loi sur
 la profession d’agent d’affaires breveté Bet de la loi sur le notariat Ccontre les décisions de modération des notes
 d’honoraires et débours des avocats, agents d’affaires brevetés et notaires.
-c) La Cour civile 7, 13, 29
 Art. 74
+
+c) La Cour civile 7, 13, 29
+
 1
+
 La Cour civile statue sur toute cause que la loi place dans sa compétence.
+
 2
 
-Elle connaît des actions directes prévues à l'article 8 du Code de procédure civile suisse (CPC) A.
+Elle connaît des actions directes prévues à l'article 8 du Code de procédure civile suisse (CPC)A.
+
+Organisation judiciaire
 
 3
 
-Elle statue dans les causes pour lesquelles le droit fédéral impose une instance cantonale unique (art. 5 CPC).
+173.01
 
+Elle statue dans les causes pour lesquelles le droit fédéral impose une instance cantonale unique (art. 5 CPC).
 d) La Cour des poursuites et faillites 24, 29
+
 Art. 75
 1
+
 La Cour des poursuites et faillites est l'autorité supérieure de surveillance, au sens de la loi fédérale, en matière de
 poursuites et de faillites A; elle prononce, en outre, sur les recours formés contre les prononcés rendus en procédure
 sommaire de poursuites et de faillites et dans la procédure de séquestre.
@@ -990,84 +1149,117 @@ sommaire de poursuites et de faillites et dans la procédure de séquestre.
 
 Elle statue également sur les appels et recours en matière d'exécution forcée et d'exequatur de créances pécunaires ou en
 constitution de sûretés.
-e) La Chambre des tutelles 19
+e) La Chambre des curatelles 19, 32
+
 Art. 76
 1
-La Chambre des tutelles est l'autorité de surveillance en matière de tutelle.
+
+La Chambre des curatelles est l'autorité de surveillance en matière de protection de l'adulte et de l'enfant.
+
 2
 
 Elle connaît de tous les recours ou appels contre les décisions et jugements des justices de paix.
 
-ebis) La Cour constitutionnelle 24
 Art. 76a
 1
+
+ebis) La Cour constitutionnelle 24
+
 La Cour constitutionnelle connaît des causes qui lui sont confiées par la loi sur la juridiction constitutionnelle A.
+
 Art. 77 19
 
 …
 
-Art. 78 24
+24
 
 …
 
-h) La Cour d'appel pénale 28
+Art. 78
 Art. 79
 1
+
+h) La Cour d'appel pénale 28
+
 La Cour d'appel pénale statue sur :
-a. les appels formés contre les jugements rendus par les tribunaux de première instance ;
-b. les demandes de révision.
+a.
+b.
+
+les appels formés contre les jugements rendus par les tribunaux de première instance ;
+les demandes de révision.
+
 2
+
 Les membres de l'autorité de recours ne peuvent pas statuer dans la même affaire comme membres de la juridiction
 d'appel.
 3
 
 Les membres de la juridiction d'appel ne peuvent pas statuer en révision dans la même affaire.
 
-i) La Chambre des recours pénale 28
 Art. 80
+
+i) La Chambre des recours pénale 28
+
 1
+
 La Chambre des recours pénale statue sur les recours dirigés contre les actes de procédure et contre les décisions non
 sujettes à appel rendues par:
-a. les tribunaux de première instance ;
-b. la police, le Ministère public et les autorités pénales compétentes en matière de contravention ;
-c. le Tribunal des mesures de contrainte dans les cas prévus par le CPP A ;
-d. le juge d'application des peines selon la loi sur l'exécution des peines.
+a.
+b.
+c.
+d.
 2
+
+les tribunaux de première instance ;
+la police, le Ministère public et les autorités pénales compétentes en matière de contravention ;
+le Tribunal des mesures de contrainte dans les cas prévus par le CPP A ;
+le juge d'application des peines selon la loi sur l'exécution des peines.
+
 En principe, les membres de la juridiction de recours ne peuvent pas statuer en révision dans la même affaire.
-
-173.01
-
-Organisation judiciaire
 
 Art. 81 19, 28 …
 Art. 82 10, 24 …
-j) La Cour de droit administratif et public 18, 24, 27
-ja) En général
-1
-La compétence de la Cour de droit administratif et public est définie par l'article 92 de la loi sur la procédure
-administrative A.
 Art. 83
 
-jb) Composition 24
-Art. 83a
+j) La Cour de droit administratif et public 18, 24, 27
+ja) En général
+
 1
+
+La compétence de la Cour de droit administratif et public est définie par l'article 92 de la loi sur la procédure
+administrative A.
+Art. 83a
+
+jb) Composition 24
+
+1
+
 Lorsqu’elle statue, la Cour de droit administratif et public est composée de trois magistrats, dont au moins un juge du
 Tribunal cantonal.
 2
 
 Le mode de composition de la cour est arrêté par un règlement.
 
-k) La Cour des assurances sociales 27
-ka) En général
-1
-La compétence de la Cour des assurances sociales est définie par l'article 93 de la loi sur la procédure administrative A.
 Art. 83b
+1
 
-kb) Composition 27
+La compétence de la Cour des assurances sociales est définie par l'article 93 de la loi sur la procédure administrative A.
+
 Art. 83c
 1
+
+k) La Cour des assurances sociales 27
+ka) En général
+
+kb) Composition 27
+
 Lorsqu'elle statue, la Cour des assurances sociales est composée de trois magistrats, dont au moins un juge du Tribunal
 cantonal.
+
+173.01
+
+L. organisation judiciaire
+
 2
 
 L'article 94 de la loi sur la procédure administrative Aest réservé.
@@ -1076,17 +1268,23 @@ L'article 94 de la loi sur la procédure administrative Aest réservé.
 
 Le mode de composition de la cour est arrêté par un règlement B.
 
-l) La Cour d'appel civile 28, 29
 Art. 84
 1
-La Cour d'appel civile connaît de tous les appels formés en application de l'article 308 CPC A.
+
+l) La Cour d'appel civile 28, 29
+
+La Cour d'appel civile connaît de tous les appels formés en application de l'article 308 CPCA.
+
 2
 
 Un membre de la Cour d'appel civile statue comme juge unique sur les appels formés contre les décisions sur mesures
 provisionnelles et sur mesures protectrices de l'union conjugale.
-m) Attributions spéciales 8
 Art. 85
+
+m) Attributions spéciales 8
+
 1
+
 Le Tribunal cantonal est l'autorité de surveillance en matière de registre du commerce dans la mesure prévue par la loi
 spéciale en la matière A.
 2
@@ -1143,27 +1341,29 @@ Il y a pour chaque arrondissement un tribunal avec son greffe.
 
 Sur proposition du Tribunal cantonal, le Conseil d'Etat fixe le siège des tribunaux d'arrondissement A.
 
-173.01
-
-L. organisation judiciaire
-
 3
 
 …
 
+Art. 89
+
 Président 13
 a) Président d'arrondissement
+
 1
+
 Les présidents de tribunaux d'arrondissement exercent leur charge dans un arrondissement.
-Art. 89
 
 2
 
 Le Tribunal cantonal fixe le nombre de présidents exerçant leur charge dans chaque arrondissement.
 
-b) Président itinérant 13
 Art. 90
+
+b) Président itinérant 13
+
 1
+
 Le Tribunal cantonal peut nommer des présidents itinérants, habilités à exercer leur charge dans plusieurs arrondissements
 sans être titulaires d'aucun.
 2
@@ -1178,20 +1378,29 @@ sans être titulaires d'aucun.
 
 …
 
+Art. 91
+1
+
 c) Premier président 13, 24
 ca) Désignation
-1
+
 Le Tribunal cantonal nomme un premier président et son suppléant.
-Art. 91
+
+Organisation judiciaire
+
+173.01
 
 2
 
 …
 
-cb) Attributions 13, 24
 Art. 92
 1
+
+cb) Attributions 13, 24
+
 Le premier président assume la direction générale du tribunal d’arrondissement et répond de son fonctionnement.
+
 2
 
 …
@@ -1252,21 +1461,23 @@ Les présidents d'un même arrondissement exercent leur charge dans une ou plusi
 
 A la fin de chaque année, les présidents de l'arrondissement constituent les chambres du tribunal pour l'année suivante.
 
-Attributions 13, 28
-a) Affaires pénales
-1
-Pour les causes pénales, le tribunal d'arrondissement est formé, en tant que tribunal correctionnel, du président et de deux
-juges, et, en tant que tribunal criminel, du président et de quatre juges (art. 9 et 10 LVCPP A).
 Art. 96a
 
-b) Affaires civiles 13
-Art. 96b
+Attributions 13, 28
+a) Affaires pénales
+
 1
+
+Pour les causes pénales, le tribunal d'arrondissement est formé, en tant que tribunal correctionnel, du président et de deux
+juges, et, en tant que tribunal criminel, du président et de quatre juges (art. 9 et 10 LVCPP A).
+Art. 96b
+
+b) Affaires civiles 13
+
+1
+
 Pour les causes civiles, le tribunal d'arrondissement est formé du président et de deux juges.
 
-173.01
-
-Organisation judiciaire
 2
 
 Le tribunal d'arrondissement statue sur toute cause que la loi place dans sa compétence.
@@ -1275,27 +1486,39 @@ Le tribunal d'arrondissement statue sur toute cause que la loi place dans sa com
 
 Le tribunal d'arrondissement connaît de toutes les causes patrimoniales dont la valeur litigieuse est supérieure à 30'000
 francs et inférieure ou égale à 100'000 francs et qui ne sont pas attribuées par la loi à une autre autorité.
+Art. 96c
+
 Président 13, 28
 a) Affaires pénales
+
 1
+
 Le président du tribunal d'arrondissement, siégeant comme juge unique, constitue le tribunal de police (art. 8 LVCPP A).
-Art. 96c
 
 2
 
 Il exerce en outre les attributions qui lui sont conférées par les lois spéciales.
 
-b) Affaires civiles 13, 29
 Art. 96d
 1
-Le président du tribunal d'arrondissement statue sur toute cause que la loi place dans sa compétence.
 2
+
+b) Affaires civiles 13, 29
+
+Le président du tribunal d'arrondissement statue sur toute cause que la loi place dans sa compétence.
 
 Le président du tribunal d'arrondissement connaît de toutes les causes patrimoniales dont la valeur litigieuse est comprise
 entre 10'000 et 30'000 francs et qui ne sont pas attribuées par la loi à une autre autorité.
-c) Compétence générale 13
+
+173.01
 Art. 96e
+
+L. organisation judiciaire
+
+c) Compétence générale 13
+
 1
+
 Le président du tribunal d'arrondissement est compétent pour statuer sur toute action civile, pénale ou administrative qui
 peut en vertu de la loi être portée devant une autorité judiciaire, lorsqu'aucune autre autorité n'est désignée pour en
 connaître.
@@ -1369,11 +1592,6 @@ Art. 107
 Définition 19
 1
 La justice de paix est formée des juges de paix, des vice-juges de paix et des assesseurs.
-
-173.01
-
-L. organisation judiciaire
-
 Art. 107a
 Principe 19
 1
@@ -1397,6 +1615,10 @@ Il exerce sa charge dans un ressort, constitué d’un ou de plusieurs districts
 3
 
 Le Tribunal cantonal détermine et organise les suppléances.
+
+173.01
+
+Organisation judiciaire
 
 4
 
@@ -1428,21 +1650,24 @@ Greffe 19, 27
 Le premier juge de paix est assisté dans la gestion de la justice de paix par le greffier auquel il peut déléguer certaines
 compétences. Pour le surplus, l'article 95 s'applique par analogie.
 Art. 110
-Attributions et composition de la justice de paix 19, 29
+Attributions et composition de la justice de paix 19, 29, 32
 1
-La justice de paix est l'autorité tutélaire au sens du Code civil suisse A. Elle fonctionne en outre comme autorité
-compétente, sous réserve de recours au Tribunal cantonal :
+La justice de paix est l'autorité de protection de l'adulte et de l'enfant au sens du Code civil suisse A. Elle fonctionne en
+outre comme autorité compétente, sous réserve de recours au Tribunal cantonal :
 1.
+2.
+3.
+4.
 
-pour prononcer l'interdiction ou pour désigner un tuteur ou un conseil légal, en vertu des articles 311, alinéa 2,
-369, 370, 395 et 397 CC et pour ordonner la mainlevée de ces mesures, art. 433 et 439, al. 3 CC ;
-2. pour désigner un tuteur à tout majeur condamné pour un an ou plus à une peine privative de liberté
-(art. 371 CC) et pour lever cette tutelle ;
-3. pour statuer sur les demandes d'interdiction volontaire, de curatelle volontaire ou de désignation volontaire d'un
-conseil légal (art. 372, 394 et 395 CC), ainsi que sur les demandes de mainlevée de ces mesures
-(art. 438 et 439 CC) ;
-4. pour prononcer les privations de liberté à des fins d'assistance et en ordonner la mainlevée (art. 397b CC).
+pour prononcer une curatelle de portée générale ou pour désigner un curateur, en vertu des articles 393 et
+suivants CC et pour ordonner la mainlevée de ces mesures ;
+...
+pour statuer sur les demandes volontaires de mesures de protection, ainsi que sur les demandes de mainlevée de
+ces mesures ;
+pour prononcer les placements à des fins d'assistance et en ordonner la mainlevée (art. 426 CC).
+
 2
+
 Pour ces causes, la justice de paix est constituée du juge de paix ou du vice-juge de paix, qui la préside, et de deux
 assesseurs.
 3
@@ -1450,6 +1675,9 @@ assesseurs.
 La possibilité de siéger à quatre assesseurs est réservée.
 
 Chapitre VIII
+
+... 19
+
 Art. 111 19
 
 …
@@ -1458,13 +1686,14 @@ Art. 112 19
 
 …
 
-... 19
+Art. 113
 
 Attributions du juge de paix 1, 13, 16, 19, 29
 a) Principe
+
 1
+
 Le juge de paix statue sur toute cause que la loi place dans sa compétence.
-Art. 113
 
 1bis
 
@@ -1473,7 +1702,8 @@ sont pas attribuées par la loi à une autre autorité. Cette règle est impéra
 
 173.01
 
-Organisation judiciaire
+L. organisation judiciaire
+
 2
 
 …
@@ -1481,15 +1711,24 @@ Organisation judiciaire
 Art. 114 19, 29 …
 
 TITRE III
+
+DISPOSITIONS COMPLÉMENTAIRES SUR LA COMPÉTENCE ET LA PROCÉDURE
+
 Art. 115
 
 29
 
-DISPOSITIONS COMPLÉMENTAIRES SUR LA COMPÉTENCE ET LA PROCÉDURE
 …
 
-Art. 116 13, 29 …
-Art. 117 29
+Art. 116
+
+13, 29
+
+…
+
+Art. 117
+
+29
 
 …
 
@@ -1498,11 +1737,10 @@ Art. 117a 9, 29 …
 Art. 117b 9, 11,…
 
 Art. 118 28, 29 …
-Art. 119
-
 Entraide judiciaire 2, 13, 29
 a) En matière civile et de poursuite et faillite
 
+Art. 119
 1
 
 …
@@ -1531,10 +1769,12 @@ Le Tribunal cantonal réglemente les modalités d'application de la présente lo
 d'Etat.
 
 TITRE IV
+Art. 123
 
 DISPOSITIONS TRANSITOIRES, ABROGATOIRES ET FINALES
 
-Art. 123 19
+19
+
 1
 
 Les causes pendantes lors de l'entrée en vigueur de la loi du 5 décembre 2001 modifiant la loi du 12 décembre 1979
@@ -1572,9 +1812,9 @@ Présidents itinérants 6
 Durant cette même période, et en dérogation à l'article 89 de la présente loi, le Tribunal cantonal peut nommer deux
 présidents itinérants supplémentaires.
 
-173.01
+Organisation judiciaire
 
-L. organisation judiciaire
+173.01
 
 Art. 124c
 Incompatibilités 23
@@ -1598,17 +1838,25 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publier
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigueur : 01.01.1981.
 
+en vigueur
+Etat au 01.01.2013
+
 Tableau des modifications ( LOJV )
 
 173.01
-
-en vigueur
-Etat au 01.01.2013
 
 Loi d'organisation judiciaire (LOJV)
 du 12.12.1979
 
 (RA/FAO 1979 563)
+
+ev le 01.01.1981
+
+(RA/FAO 1979 563)
+
+ev le 01.01.1981
+
+(RA/FAO 1980 259)
 
 EMPL :
 05.12.1979 am 789
@@ -1623,17 +1871,6 @@ EMPL :
 
 modif. en
 
-(RA/FAO 1980 259)
-
-ev le 01.01.1981
-
-(RA/FAO 1979 563)
-
-ev le 01.01.1981
-
-(RA/FAO 1980 259)
-
-bloc le 17.09.1980
 EMPL :
 09.09.1980 pm 1197
 
@@ -1645,33 +1882,46 @@ EMPL :
 
 Art.
 95
-99
-101
-113
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
 Modification
-Modification
-Modification
+
+historique
+
+(RA/FAO 1980 259)
+
+bloc le 17.09.1980
 
 Alinéa(s)
 
+99
+101
+
 3
+
+Modification
+
+historique
+
+113
+
 1
+
+Modification
+
+historique
 
 173.01-02
 
 modif. en
 
 (RA/FAO 1982 143)
-
-historique
-historique
-historique
-historique
 
 ev le 01.01.1983
 
@@ -1689,37 +1939,76 @@ EMPL :
 
 Art.
 2
-3
-17
-19
-20
-28
-29
-61
-119
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
+3
+
 Modification
+
+historique
+
+17
+
 Modification
+
+historique
+
+19
+
 Modification
+
+historique
+
+20
+
 Modification
+
+historique
+
+28
+
 Modification
+
+historique
+
+29
+
 Modification
+
+historique
+
+61
+
 Modification
+
+historique
+
+119
+
 Modification
+
+historique
 
 Alinéa(s)
 1 ch.1
-
-(RA/FAO 1982 256)
 
 173.01-03
 
 modif. en
 
+(RA/FAO 1982 256)
+
+ev le 01.01.1983
+
+(RA/FAO 1982 256)
+
+bloc le 15.09.1982
 EMPL :
 08.09.1982 am 1089
 
@@ -1737,26 +2026,8 @@ En vigueur le
 Etat
 Modification
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.01.1983
-
-(RA/FAO 1982 256)
-
-bloc le 15.09.1982
-
 Alinéa(s)
 6,7
-
-(RA/FAO 1982 369)
 
 173.01-04
 
@@ -1779,6 +2050,8 @@ En vigueur le
 Etat
 Modification
 
+(RA/FAO 1982 369)
+
 historique
 
 ev le 01.01.1983
@@ -1789,12 +2062,13 @@ bloc le 23.11.1982
 
 Alinéa(s)
 
-(RA/FAO 1984 248)
-
 173.01-05
 
 modif. en
 
+(RA/FAO 1984 248)
+
+bloc le 18.06.1984
 EMPL :
 30.05.1984 pm 1042
 
@@ -1804,24 +2078,21 @@ EMPL :
 2ème débat :
 18.06.1984 am 1780
 
-Art.
-38
-
-En vigueur le
-
-Etat
-Abrogation
-
 historique
 
 ev le 01.01.1985
 
 (RA/FAO 1984 248)
 
-bloc le 18.06.1984
+Art.
 
 Alinéa(s)
+
+38
+
 4
+
+Abrogation
 
 historique
 
@@ -1829,15 +2100,19 @@ historique
 
 1
 
+Abrogation
+
+historique
+
 173.01-06
 
-Abrogation
+En vigueur le
 
 modif. en
 
-(RA/FAO 1989 77)
+Etat
 
-historique
+(RA/FAO 1989 77)
 
 ev le 02.05.1989
 
@@ -1855,30 +2130,26 @@ EMPL :
 
 Art.
 124a
-124b
 
 En vigueur le
 
 Etat
 Introduction
+
+historique
+
 Introduction
 
+historique
+
 Alinéa(s)
+
+124b
 
 173.01-07
 
 modif. en
 
-(RA/FAO 1990 55)
-
-historique
-historique
-
-ev le 18.05.1990
-
-(RA/FAO 1990 55)
-
-bloc le 27.02.1990
 EMPL :
 21.02.1990 am 2411
 
@@ -1895,6 +2166,14 @@ En vigueur le
 
 Etat
 Modification
+
+(RA/FAO 1990 55)
+
+ev le 18.05.1990
+
+(RA/FAO 1990 55)
+
+bloc le 27.02.1990
 
 Alinéa(s)
 
@@ -1922,26 +2201,30 @@ EMPL :
 
 Art.
 7
-85
+
+Alinéa(s)
+1h
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
+85
+
+1
+
 Modification
 
-Alinéa(s)
-1h
-1
+historique
 
 173.01-09
 
 modif. en
 
 (RA/FAO 1993 214)
-
-historique
-historique
 
 ev le 01.09.1993
 
@@ -1959,22 +2242,33 @@ EMPL :
 
 Art.
 117a
-117b
 
 En vigueur le
 
 Etat
 Introduction
+
+historique
+
 Introduction
+
+historique
 
 Alinéa(s)
 
-(RA/FAO 1995 36)
+117b
 
 173.01-10
 
 modif. en
 
+(RA/FAO 1995 36)
+
+ev le 09.05.1995
+
+(RA/FAO 1995 36)
+
+bloc le 27.02.1995
 EMPL :
 20.02.1995 pm 4228
 
@@ -1992,18 +2286,7 @@ En vigueur le
 Etat
 Modification
 
-historique
-historique
-
-ev le 09.05.1995
-
-(RA/FAO 1995 36)
-
-bloc le 27.02.1995
-
 Alinéa(s)
-
-(RA/FAO 1995 37)
 
 173.01-11
 
@@ -2026,6 +2309,8 @@ En vigueur le
 Etat
 Modification
 
+(RA/FAO 1995 37)
+
 historique
 
 ev le 09.05.1995
@@ -2034,12 +2319,13 @@ ev le 09.05.1995
 
 bloc le 27.02.1995
 
+173.01-12
+
 Alinéa(s)
 1a
 
-173.01-12
-
 modif. en
+bloc le 19.06.1995
 
 (RA/FAO 1995 195)
 
@@ -2049,7 +2335,6 @@ ev le 29.08.1995
 
 (RA/FAO 1995 195)
 
-bloc le 19.06.1995
 EMPL :
 12.06.1995 pm 674
 
@@ -2061,47 +2346,80 @@ EMPL :
 
 Art.
 T2, C6
-2
-14
+
+Alinéa(s)
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Modification
 
-Alinéa(s)
+historique
+
+2
+
 1 ch.2 g
 
-historique
-historique
+Modification
+
 historique
 
+Modification
+
+historique
+
+14
 17
+
+1
+
+Modification
+
+historique
+
 28
+
+1
+
+Modification
+
+historique
+
 61
+
+Modification
+
+historique
+
 65
+
+Modification
+
+historique
+
 105
+
+1
+
+Modification
+
+historique
+
 106
+
+1
+
+Modification
+
+historique
+
 120
 
 1
-1
 
 Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
 
-1
-1
-1
-
-(RA/FAO 1999 152)
+historique
 
 173.01-13
 
@@ -2118,99 +2436,54 @@ EMPL :
 
 Art.
 2
-4
-7
-11
-14
-17
-19
-19
-20
-24
-26
-28
-29
-29
-61
-65
-74
-87
-88
-88
-89
-90
-90
-91
-91
-92
-92
-93
-93
-94
-95
-96
-96a
-96b
-96c
-96d
-96e
-113
-116
-119
-123a
+
+Alinéa(s)
+1 ch.2 f
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Introduction
 
 historique
+
+4
+
+1 d,2
+
+Modification
+
 historique
+
+7
+
+1f
+
+Modification
+
 historique
+
+11
+
+3
+
+Modification
+
 historique
+
+14
+
+Modification
+
 historique
+
+17
+
+Modification
+
 historique
-historique
+
+(RA/FAO 1999 152)
 
 ev le 01.10.2000
 
@@ -2218,31 +2491,247 @@ ev le 01.10.2000
 
 bloc le 17.05.1999
 
-Alinéa(s)
-1 ch.2 f
-1 d,2
-1f
-3
+19
 
 1
+
+Modification
+
+historique
+
+19
+
 2,3
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+20
+24
+
 1
+
+Modification
+
+historique
+
+26
+
 3
+
+Modification
+
+historique
+
+28
+
 1
+
+Modification
+
+historique
+
+29
+
 2,3
+
+Modification
+
+historique
+
+29
+
 4
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+74
+
+Modification
+
+historique
+
+87
+
+Modification
+
+historique
+
+61
+65
+
 1
+
+88
 
 1-2
+
+Modification
+
+historique
+
+88
+
 3
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+89
+90
+
 1
+
+Modification
+
+historique
+
+90
+
 2-4
+
+Abrogation
+
+historique
+
+91
+
 1
+
+Modification
+
+historique
+
+91
+
 2
+
+Abrogation
+
+historique
+
+92
+
 2,3
+
+Modification
+
+historique
+
+92
+
 1 a,b
+
+Abrogation
+
+historique
+
+93
+
 1,2
+
+Modification
+
+historique
+
+93
+
 3
+
+Abrogation
+
+historique
+
+94
+
+Modification
+
+historique
+
+95
+
+Modification
+
+historique
+
+96
+
+Modification
+
+historique
+
+96a
+
+Introduction
+
+historique
+
+96b
+
+Introduction
+
+historique
+
+96c
+
+Introduction
+
+historique
+
+96d
+
+Introduction
+
+historique
+
+96e
+
+Introduction
+
+historique
+
+113
+
+Modification
+
+historique
+
+116
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+119
+123a
 
 2
 
@@ -2251,48 +2740,6 @@ Alinéa(s)
 modif. en
 
 (RA/FAO 1999 358)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.02.2000
 
@@ -2310,23 +2757,31 @@ EMPL :
 
 Art.
 4
-7
-7
+
+Alinéa(s)
+1d
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Abrogation
 
-Alinéa(s)
-1d
+historique
+
+7
+
 1h
+
+Modification
+
+historique
+
+7
+
 1f
 
-historique
-historique
+Abrogation
+
 historique
 
 173.01-15
@@ -2359,12 +2814,19 @@ Abrogation
 
 Alinéa(s)
 
-(RA/FAO 2001 84)
-
 173.01-16
 
 modif. en
 
+(RA/FAO 2001 84)
+
+historique
+
+ev le 17.04.2001
+
+(RA/FAO 2001 84)
+
+bloc le 30.01.2001
 EMPL :
 16.01.2001 pm 6149
 
@@ -2382,23 +2844,22 @@ En vigueur le
 Etat
 Modification
 
-historique
-
-ev le 17.04.2001
-
-(RA/FAO 2001 84)
-
-bloc le 30.01.2001
-
 Alinéa(s)
 1
-
-(RA/FAO 2001 629)
 
 173.01-17
 
 modif. en
 
+(RA/FAO 2001 629)
+
+historique
+
+ev le 18.01.2002
+
+(RA/FAO 2001 629)
+
+bloc le 12.11.2001
 EMPL :
 06.11.2001 pm 4649
 
@@ -2416,23 +2877,22 @@ En vigueur le
 Etat
 Introduction
 
-historique
-
-ev le 18.01.2002
-
-(RA/FAO 2001 629)
-
-bloc le 12.11.2001
-
 Alinéa(s)
 3
-
-(RA/FAO 2001 630)
 
 173.01-18
 
 modif. en
 
+(RA/FAO 2001 630)
+
+historique
+
+ev le 01.01.2003
+
+(RA/FAO 2002 656)
+
+bloc le 12.11.2001
 EMPL :
 06.11.2001 pm 4300
 
@@ -2444,43 +2904,35 @@ EMPL :
 
 Art.
 2
-67
-83
+
+Alinéa(s)
+1 ch.1 f
 
 En vigueur le
 
 Etat
 Introduction
-Abrogation
+
+historique
+
+67
+
+1k
+
 Abrogation
 
 historique
 
-ev le 01.01.2003
+Abrogation
 
-(RA/FAO 2002 656)
+historique
 
-bloc le 12.11.2001
-
-Alinéa(s)
-1 ch.1 f
-1k
+83
 
 173.01-19
 
 modif. en
 
-(RA/FAO 2001 737)
-
-historique
-historique
-historique
-
-ev le 01.10.2004
-
-(RA/FAO 2004 630)
-
-bloc le 05.12.2001
 EMPL :
 13.11.2001 am 4786
 
@@ -2492,126 +2944,226 @@ EMPL :
 
 Art.
 C8
-2
-7
-9
-11
-12
-14
-15
-29
-29
-52
-67
-76
-77
-81
-107
-107a
-108
-108a
-108b
-109
-109a
-110
-111
+
+Alinéa(s)
+t
 
 En vigueur le
 
 Etat
 Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Modification
-Introduction
-Introduction
+
+historique
+
+2
+
+1 ch.2 h
+
 Abrogation
 
-Alinéa(s)
-t
-1 ch.2 h
+historique
+
+7
+
 1g
+
+Abrogation
+
+historique
+
+9
+
 1a
+
+Modification
+
+historique
+
+11
+
 3
 
+Modification
+
+historique
+
+12
+
+Modification
+
+historique
+
+14
+
+Modification
+
+historique
+
+(RA/FAO 2001 737)
+
+ev le 01.10.2004
+
+(RA/FAO 2004 630)
+
+bloc le 05.12.2001
+
+15
+
 1,3
+
+Modification
+
+historique
+
+29
+
 2
+
+Modification
+
+historique
+
+29
+
 5
+
+Abrogation
+
+historique
+
+52
+
 2
+
+Abrogation
+
+historique
+
+67
+
 1f
+
+Abrogation
+
+historique
+
+76
+
 2
 
-2,3
+Modification
 
 historique
+
+77
+
+Abrogation
+
 historique
+
+81
+
+Modification
+
 historique
+
+107
+
+Modification
+
 historique
+
+107a
+
+Introduction
+
 historique
+
+108
+
+Modification
+
 historique
+
+108a
+
+Introduction
+
 historique
+
+108b
+
+Introduction
+
 historique
+
+109
+
+Modification
+
 historique
+
+109a
+
+Introduction
+
 historique
+
+Introduction
+
 historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+111
+
+Abrogation
+
 historique
 
 112
-113
-113
-114
-123
 
 Abrogation
-Modification
-Introduction
-Modification
-Modification
+
+historique
+
+110
+
+2,3
+
+113
 
 1,2
+
+Modification
+
+historique
+
+113
+
 3
+
+Introduction
+
+historique
+
+114
+
 t
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+123
 
 173.01-20
 
 modif. en
 
 (RA/FAO 2004 673)
-
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.01.2005
 
@@ -2629,446 +3181,766 @@ EMPL :
 
 Art.
 18a
-28
-86
-101
+
+Alinéa(s)
 
 En vigueur le
 
 Etat
 Introduction
-Modification
-Modification
+
+historique
+
+28
+
+1
+
 Modification
 
-Alinéa(s)
-1
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+86
+101
+
 1
 
 173.01-21
 
 modif. en
 
-EMPL :
-08.12.2004 pm 5995
-
-1er débat :
-08.12.2004 pm 6145
-
 (RA/FAO 01.03.2005)
-
-historique
-historique
-historique
-historique
 
 ev le 01.05.2005
 
 (RA/FAO 26.04.2005)
 
 bloc le 18.01.2005
+EMPL :
+08.12.2004 pm 5995
+
+1er débat :
+08.12.2004 pm 6145
+
 2ème débat :
 18.01.2005 am 6974
 
 La modiﬁcation de l'art.86 n'a pas tenu compte de la modifcation précédente du 21.09.2004, elle est donc incohérente et n'est pas prise en compte
 dans le cadre de la mise à jour
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-1 c-f,h
-Modification
-historique
 7
-2
-Modification
-historique
+
+Alinéa(s)
+1 c-f,h
+
 8
-1a
+
+En vigueur le
+
+Etat
 Modification
+
 historique
+
+2
+
+Modification
+
+historique
+
 9
-1
+
+1a
+
 Modification
+
 historique
+
 25
-1-3
+
+1
+
 Modification
+
 historique
+
 29
+
+1-3
+
 Modification
+
 historique
+
+Modification
+
+historique
+
 30
-1
-Modification
-historique
 31
-2,3
+
+1
+
 Modification
+
 historique
+
 38
-2
+
+2,3
+
 Modification
+
 historique
+
 46
-4
-Modification
-historique
-48
-1
-Modification
-historique
-49
-Modification
-historique
-50
-1
-Modification
-historique
-51
-Modification
-historique
-52
-Modification
-historique
-53
+
 2
+
 Modification
+
 historique
-54
+
+48
+
+4
+
 Modification
+
 historique
-55
-Modification
-historique
-56
+
+49
+
 1
+
 Modification
+
 historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+52
+
+Modification
+
+historique
+
+53
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+55
+
+Modification
+
+historique
+
+56
+
+Modification
+
+historique
+
+50
+51
+
+54
+
+1
+
+2
+
 64
-2 b,c,g
+
+1
+
 Modification
+
 historique
+
 101
+
+2 b,c,g
+
+Modification
+
+historique
 
 173.01-22
 
 modif. en
+bloc le 04.07.2006
 
 (RA/FAO 25.07.2006)
 
-ev le 01.01.2007
+ev le 31.12.2006
 
 (RA/FAO 10.10.2006)
 
-bloc le 04.07.2006
 EMPL :
 20.06.2006 am 1349
 Art.
 2
-3
-14
-17
-28
 
 Alinéa(s)
 1 g-i
-1
-1
-1
-1
 
-173.01-23
+3
 
 1er débat :
 2ème débat :
 20.06.2006 am 1349, 1629, 27.06.2006 pm 1922 04.07.2006 pm 2278
 En vigueur le
 
-modif. en
-
 Etat
 Modification
+
+historique
+
+1
+
 Modification
+
+historique
+
+14
+
+1
+
 Modification
+
+historique
+
+17
+
+1
+
 Modification
+
+historique
+
+28
+
+1
+
 Modification
 
-(RA/FAO 29.12.2006)
-
-historique
-historique
-historique
-historique
 historique
 
-ev le 01.01.2007
+173.01-23
 
-(RA/FAO 20.02.2007)
+modif. en
 
-bloc le 19.12.2006
 EMPL :
 13.12.2006 am 6638
 
 1er débat :
 13.12.2006 am 6794
 
+(RA/FAO 29.12.2006)
+
+ev le 01.01.2007
+
+(RA/FAO 20.02.2007)
+
+bloc le 19.12.2006
 2ème débat :
 19.12.2006 pm 7105
 
+Les modiﬁcations 22 et 23 entrent en vigueur au 1er janvier 2007. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
+différentes sont mentionnées.
 Art.
 18
-
-En vigueur le
-
-Etat
-Modification
 
 Alinéa(s)
 1,2
 
-historique
+En vigueur le
 
 124c
 
 173.01-24
 
-Introduction
-
-modif. diff. le 12.06.2007 (RA/FAO 29.06.2007)
+Etat
+Modification
 
 historique
 
-ev le 01.01.2008
+Introduction
+
+historique
+
+modif. diff. le 12.06.2007 (RA/FAO 29.06.2007)
+
+ev le 31.12.2007
 
 (RA/FAO 21.08.2007)
 Actes liés
 
 L'art. 2 de cette loi (e.v. au 01.07.2007 - FAO 21.08.2007) prolonge la durée de la charge des jurés élus en 2002 jusqu'au 31.01.2008
 Art.
+T1, C2, S3
+
 Alinéa(s)
+
+7
+
 En vigueur le
+
 Etat
 Modification
+
 historique
-T1, C2, S3
+
 1
+
 Modification
+
 historique
-7
-1-2
-Modification
-historique
+
 8
-1a
+
+1-2
+
 Modification
+
 historique
+
 9
-1
+
+1a
+
 Modification
+
 historique
+
 14
-3
+
+1
+
 Modification
+
 historique
+
 16
-4-4bis
+
+3
+
 Modification
+
 historique
+
 18a
-1-2
+
+4-4bis
+
 Modification
+
 historique
+
 19
-t,1
+
+1-2
+
 Modification
+
 historique
+
 23
-Introduction
-historique
-23a
-Modification
-historique
-24
-1-2
-Modification
-historique
-28
-3
-Introduction
-historique
-28
-1-2
-Modification
-historique
-29
-1
-Modification
-historique
-31
-Introduction
-historique
-31a
-Introduction
-historique
-31b
-Introduction
-historique
-31c
-Introduction
-historique
-32a
-Modification
-historique
-33
-Modification
-historique
-37
-2,4
-Modification
-historique
-38
-Modification
-historique
-39
-t
-Modification
-historique
-40
-1
-Modification
-historique
-41
-3
-Introduction
-historique
-41
-Modification
-historique
-42
-Modification
-historique
-43
-1
-Modification
-historique
-44
-Modification
-historique
-45
-Abrogation
-historique
-49
-Abrogation
-historique
-61
-Abrogation
-historique
-66
-1 f,k, 2
-Modification
-historique
-67
-1 g,j
-Abrogation
-historique
-67
-1
-01.07.2007
-Modification
-historique
-68
-t,2
-Modification
-historique
-68
-3
-Introduction
-historique
-68
-Introduction
-historique
-68a
-1 b-d
-Modification
-historique
-69
-1e
-Introduction
-historique
-69
-1-2
-Modification
-historique
-70
-1
-Modification
-historique
-71
-1
-Modification
-historique
-72
-2-3
-Abrogation
-historique
-72
-2
-Introduction
-historique
-73
-2
-Introduction
-historique
-75
-Introduction
-historique
-76a
-Abrogation
-historique
-78
-Abrogation
-historique
-82
-Modification
-historique
-83
-Introduction
-historique
-83a
-5-6
-Introduction
-historique
-86
-Modification
-historique
-91
+
 t,1
+
 Modification
+
 historique
-92
+
+23a
+
+Introduction
+
+historique
+
+24
+
+Modification
+
+historique
+
+28
+
+1-2
+
+Modification
+
+historique
+
+28
+
+3
+
+Introduction
+
+historique
+
+29
+
+1-2
+
+Modification
+
+historique
+
+31
+
+1
+
+Modification
+
+historique
+
+31a
+
+Introduction
+
+historique
+
+31b
+
+Introduction
+
+historique
+
+31c
+
+Introduction
+
+historique
+
+32a
+
+Introduction
+
+historique
+
+33
+
+Modification
+
+historique
+
+37
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+38
+
+2,4
+
+39
+40
+
+t
+
+Modification
+
+historique
+
+41
+
+1
+
+Modification
+
+historique
+
+41
+
+3
+
+Introduction
+
+historique
+
+42
+
+Modification
+
+historique
+
+43
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+45
+
+Modification
+
+historique
+
+49
+
+Abrogation
+
+historique
+
+61
+
+Abrogation
+
+historique
+
+66
+
+Abrogation
+
+historique
+
+44
+
+1
+
+67
+
+1 f,k, 2
+
+Modification
+
+historique
+
+67
+
+1 g,j
+
+Abrogation
+
+historique
+
+68
+
+1
+
+Modification
+
+historique
+
+68
+
+t,2
+
+Modification
+
+historique
+
+01.07.2007
+
+68
+
+3
+
+68a
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
+69
+
+1 b-d
+
+Modification
+
+historique
+
+69
+
+1e
+
+Introduction
+
+historique
+
+70
+
+1-2
+
+Modification
+
+historique
+
+71
+
+1
+
+Modification
+
+historique
+
+72
+
+1
+
+Modification
+
+historique
+
+72
+
 2-3
+
 Abrogation
+
 historique
-92
-1
-Modification
-historique
-98
+
+73
+
 2
-Modification
+
+Introduction
+
 historique
-108
-4
+
+75
+
+2
+
+Introduction
+
+historique
+
+76a
+
+Introduction
+
+historique
+
+78
+
 Abrogation
+
 historique
-108
+
+82
+
+Abrogation
+
+historique
+
+83
+
+Modification
+
+historique
+
+83a
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+86
+
+5-6
+
+91
+92
+
+t,1
+
+Modification
+
+historique
+
+92
+
+2-3
+
+Abrogation
+
+historique
+
+98
+
 1
+
 Modification
+
 historique
+
+108
+
+2
+
+Modification
+
+historique
+
+108
+
+4
+
+Abrogation
+
+historique
+
 108b
+
+1
+
 Modification
+
 historique
+
+Modification
+
+historique
+
 109
 
 173.01-25
@@ -3083,12 +3955,16 @@ ev le 01.01.2008
 
 bloc le 30.10.2007
 Actes liés
+Les modiﬁcations 24 et 25 entrent en vigueur au 1er janvier 2008. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
+différentes sont mentionnées.
 Art.
 4
-7
 
 Alinéa(s)
 1c
+
+7
+
 1e
 
 173.01-26
@@ -3099,14 +3975,16 @@ modif. en
 
 Etat
 Abrogation
+
+historique
+
 Abrogation
+
+historique
 
 (RA/FAO 20.05.2008)
 
-historique
-historique
-
-ev le 01.01.2009
+ev le 31.12.2008
 
 (RA/FAO 12.09.2008)
 
@@ -3114,62 +3992,100 @@ bloc le 06.05.2008
 Actes liés
 Art.
 2
-3
-17
-19
-23
-23a
-29
-67
-67
-101
-101
 
 Alinéa(s)
 1 ch.1
 
 En vigueur le
 
+3
+
+Etat
+Modification
+
+historique
+
+Modification
+
+historique
+
+17
+
 1
+
+Modification
+
+historique
+
+19
+
 2
+
+Modification
+
+historique
+
+23
+
 1
+
+Modification
+
+historique
+
+23a
+
 2
+
+Introduction
+
+historique
+
+29
+
 2
+
+Modification
+
+historique
+
+67
+
 1m
+
+Modification
+
+historique
+
+67
+
 3
+
+Abrogation
+
+historique
+
+101
+
 2e
+
+Abrogation
+
+historique
+
+101
+
 3
+
+Modification
+
+historique
 
 173.01-27
 
 modif. en
 
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-
 (RA/FAO 11.11.2008)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.01.2009
 
@@ -3177,74 +4093,122 @@ ev le 01.01.2009
 
 bloc le 28.10.2008
 Actes liés
+Les modiﬁcations 26 et 27 entrent en vigueur au 1er janvier 2009. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
+différentes sont mentionnées.
 Art.
 17
-18
-26
-43
-58
-58
-68
-68
-68a
-83
-83b
-83c
-86
-109a
 
 Alinéa(s)
 1
+
+18
+
 1
-2
-1
-1
-3
-1,3
-4
 
 En vigueur le
 
+Etat
+Modification
+
+historique
+
+Modification
+
+historique
+
+26
+
 2
+
+Modification
+
+historique
+
+43
+
+1
+
+Modification
+
+historique
+
+58
+
+1
+
+Modification
+
+historique
+
+58
+
+3
+
+Abrogation
+
+historique
+
+68
+
+1,3
+
+Modification
+
+historique
+
+68
+
+4
+
+Introduction
+
+historique
+
+68a
+
+Modification
+
+historique
+
+83
+
+Modification
+
+historique
+
+83b
+
+Introduction
+
+historique
+
+83c
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+86
+
+2
+
+109a
 
 173.01-28
 
 modif. en
 
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Introduction
-Modification
-Modification
-
 (RA/FAO 16.06.2009)
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.01.2011
+ev le 31.12.2010
 
 (RA/FAO 27.04.2010)
 
@@ -3252,115 +4216,232 @@ bloc le 19.05.2009
 Actes liés
 Art.
 T2, C4
-T2, C5
-T2, C6
-2
-2
-2
-3
-5
-17
-19
-29
-31c
 
 Alinéa(s)
-
-58
-59
-67
-
-4
-
-1 ch.2 i
-1 ch.1 h
-1 ch.1 c
-
-1
-2
-2
-2
-
-4
 
 En vigueur le
 
 Etat
 Abrogation
+
+historique
+
+T2, C5
+
 Abrogation
+
+historique
+
+T2, C6
+
 Abrogation
+
+historique
+
+2
+
+1 ch.2 i
+
 Modification
+
+historique
+
+2
+
+1 ch.1 h
+
 Introduction
+
+historique
+
+2
+
+1 ch.1 c
+
 Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Modification
+
+historique
+
+3
+
 Modification
 
 historique
+
+5
+
+Abrogation
+
 historique
+
+17
+
+1
+
+Modification
+
 historique
+
+19
+
+2
+
+Modification
+
 historique
+
+29
+
+2
+
+Modification
+
 historique
+
+31c
+
+2
+
+Modification
+
 historique
-historique
-historique
-historique
-historique
-historique
+
+58
+
+4
+
+Modification
+
 historique
 
 Modification
-Modification
+
+historique
+
+59
+67
+
+4
+
 Introduction
 
-historique
-historique
 historique
 
 79
-80
-81
-84
-96a
-96c
-97
-98
-99
-100
-101
-102
-103
-104
-105
-106
-118
-120
-121
 
 2-3
 
 Introduction
+
+historique
+
+80
+
 Modification
+
+historique
+
+81
+
 Abrogation
+
+historique
+
 Modification
+
+historique
+
+96a
+
 Modification
+
+historique
+
+96c
+
 Modification
+
+historique
+
+97
+
 Abrogation
+
+historique
+
+98
+
 Abrogation
+
+historique
+
+99
+
 Abrogation
+
+historique
+
+100
+
 Abrogation
+
+historique
+
+101
+
 Abrogation
+
+historique
+
+102
+
 Abrogation
+
+historique
+
+103
+
 Abrogation
+
+historique
+
+104
+
 Abrogation
+
+historique
+
+105
+
 Abrogation
+
+historique
+
+106
+
 Abrogation
+
+historique
+
 Modification
+
+historique
+
+120
+
 Abrogation
+
+historique
+
+121
+
 Abrogation
+
+historique
+
+84
+
+118
 
 1
 
@@ -3372,26 +4453,6 @@ modif. en
 
 (RA/FAO 26.01.2010)
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
 ev le 01.01.2011
 
 (RA/FAO 27.04.2010)
@@ -3400,141 +4461,230 @@ bloc le 16.12.2009
 Actes liés
 Art.
 T2, C3bis
-2
-67
-73
-74
-75
-84
-96d
-96f
-96g
-110
-113
-113
-114
-115
-116
-117
-117a
-117b
-118
-119
-119
 
 Alinéa(s)
 
+2
+
 En vigueur le
 
+Etat
+Introduction
+
+historique
+
 1 ch.1 hbis
+
+Introduction
+
+historique
+
+67
+
 1 c,l, 4
-1
-2-3
-2
-2
+
+Modification
+
+historique
+
+73
 
 1
-1bis
+
+Modification
+
+historique
+
+74
+
+2-3
+
+Modification
+
+historique
+
+75
+
 2
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+96f
+
+Introduction
+
+historique
+
+96g
+
+Introduction
+
+historique
+
+84
+96d
+
+2
+
+110
+
+1
+
+Modification
+
+historique
+
+113
+
+1bis
+
+Modification
+
+historique
+
+113
+
+2
+
+Abrogation
+
+historique
+
+114
+
+Abrogation
+
+historique
+
+115
+
+Abrogation
+
+historique
+
+116
+
+Abrogation
+
+historique
+
+117
+
+Abrogation
+
+historique
+
+117a
+
+Abrogation
+
+historique
+
+117b
+
+Abrogation
+
+historique
+
+118
+
+Abrogation
+
+historique
+
+119
 
 1-3
+
+Abrogation
+
+historique
+
+119
+
 4
+
+Introduction
+
+historique
 
 173.01-30
 
 modif. en
 
-Etat
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Introduction
-
 (RA/FAO 16.11.2010)
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.01.2011
+ev le 02.01.2011
 
 (RA/FAO 16.11.2010)
 
 bloc le 09.11.2010
 Actes liés
+Les modiﬁcations 28, 29 et 30 entrent en vigueur au 1er janvier 2011. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
+différentes sont mentionnées.
 Art.
 17
-18a
-29
-37
-39
-42
 
 Alinéa(s)
 
-En vigueur le
-
-4bis
-2
-1
-
-173.01-31
-
-modif. en
+18a
 
 Etat
 Modification
+
+historique
+
+4bis
+
 Abrogation
+
+historique
+
+29
+
+2
+
 Modification
+
+historique
+
+37
+
+1
+
 Modification
+
+historique
+
+39
+
 Modification
+
+historique
+
+42
+
 Modification
+
+historique
+
+173.01-31
+
+En vigueur le
+
+modif. en
 
 (RA/FAO 22.03.2010)
-
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.06.2011
 
@@ -3547,20 +4697,20 @@ Art.
 
 Alinéa(s)
 
+173.01-32
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 
-historique
-
-173.01-32
-
-modif. en
-
 (RA/FAO 26.06.2012)
 
-ev le 01.01.2013
+historique
+
+ev le 31.12.2012
 
 (RA/FAO 21.08.2012)
 
@@ -3568,23 +4718,65 @@ bloc le 29.05.2012
 Actes liés
 Art.
 67
-76
-110
 
 Alinéa(s)
 1e
+
+76
+110
+
+Etat
+Modification
+
+historique
+
 1
+
+Modification
+
+historique
+
 1
+
+Modification
+
+historique
+
+173.01-33
+
+En vigueur le
+
+modif. en
+
+(RA/FAO 13.11.2012)
+
+ev le 01.01.2013
+
+(RA/FAO 18.01.2013)
+
+bloc le 30.10.2012
+Actes liés
+Les modiﬁcations 32 et 33 entrent en vigueur au 1er janvier 2013. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
+différentes sont mentionnées.
+Art.
+68
+
+Alinéa(s)
+1,2
+
+68
+
+2bis
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Modification
 
 historique
-historique
+
+Introduction
+
 historique
 
 Tableau des commentaires (LOJV)
@@ -3597,19 +4789,20 @@ lien vers acte en vigueur
 
 Loi d'organisation judiciaire (LOJV)
 du 12.12.1979
+
 Art. 1
 
 lien vers article
 
-Comm. A : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
+Comm. A : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
 
 Art. 4
 
 lien vers article
 
 Comm. A : Voir respectivement loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale sur
-la poursuite pour dettes et la faillite ( RSV 280.05) et loi du 15.06.1999 sur le registre du
-commerce ( RSV 221.41)
+la poursuite pour dettes et la faillite (RSV 280.05) et loi du 15.06.1999 sur le registre du
+commerce (RSV 221.41)
 
 Art. 8
 
@@ -3622,17 +4815,17 @@ Art. 10
 
 lien vers article
 
-Comm. A : Loi du 08.03.2011 sur la haute surveillance du Tribunal cantonal ( RSV 173.35)
+Comm. A : Loi du 08.03.2011 sur la haute surveillance du Tribunal cantonal (RSV 173.35)
 
 Art. 18a lien vers article
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 27
 
 lien vers article
 
 Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
-Comm. B : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
+Comm. B : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
 
 Art. 29
 
@@ -3641,23 +4834,22 @@ lien vers article
 Comm. A : Voir loi du 06.12.1967 sur la rémunération et les pensions des juges cantonaux ( RSV 173.33)
 Comm. B : Voir décret du 24.09.2002 ﬁxant les traitements de certains magistrats de l'ordre judiciaire ( RSV
 173.071)
-Comm. C : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. C : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 30
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 31b lien vers article
-Comm. A : Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés ( RSV 179.11)
+Comm. A : Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés (RSV 179.11)
 
 Art. 42
 
 lien vers article
 
-Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (
-RSV 312.01)
+Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (RSV 312.01)
 
 Art. 46
 
@@ -3665,7 +4857,7 @@ lien vers article
 
 Comm. A : Voir loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents ( RSV
 170.11)
-Comm. B : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. B : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 46
 
@@ -3673,41 +4865,39 @@ lien vers article
 
 Comm. A : Voir loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents ( RSV
 170.11)
-Comm. B : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. B : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 48
 
 lien vers article
 
-Comm. A : Loi du 18.06.1984 sur la Caisse de pensions de l'Etat de Vaud ( RSV 172.43)
-Comm. B : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 18.06.2013 sur la Caisse de pensions de l'Etat de Vaud (RSV 172.43)
+Comm. B : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 49
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 50
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 58
 
 lien vers article
 
-Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (
-RSV 312.01)
+Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (RSV 312.01)
 
 Art. 59
 
 lien vers article
 
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-Comm. B : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (
-RSV 312.01)
+Comm. A : Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
+Comm. B : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (RSV 312.01)
 
 Art. 64
 
@@ -3728,6 +4918,7 @@ lien vers article
 Comm. A : Décret du 06.05.2008 ﬁxant le nombre de juges cantonaux et leur taux d'activité ainsi que le
 nombre d'assesseurs de la Cour de deroit administratif et public et de la Cour des assurances
 sociales du Tribunal cantonal pour la législature 2008-2012 (RI 173.01)
+
 Art. 71
 
 lien vers article
@@ -3745,24 +4936,23 @@ Art. 73
 lien vers article
 
 Comm. A : Loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
-Comm. B : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté ( RSV 179.11)
-Comm. C : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
+Comm. B : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (RSV 179.11)
+Comm. C : Loi du 29.06.2004 sur le notariat (RSV 178.11)
 
 Art. 74
 
 lien vers article
 
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
+Comm. A : Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
 
 Art. 75
 
 lien vers article
 
 Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-Comm. B : Code de procédure civile du 14.12.1966 ( RSV 270.11)
 
 Art. 76a lien vers article
-Comm. A : Loi du 09.10.2004 sur la juridiction constitutionnelle ( RSV 173.32)
+Comm. A : Loi du 09.10.2004 sur la juridiction constitutionnelle (RSV 173.32)
 
 Art. 80
 
@@ -3774,7 +4964,7 @@ Art. 82
 
 lien vers article
 
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
+Comm. A : Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
 
 Art. 83
 
@@ -3793,13 +4983,13 @@ Art. 84
 
 lien vers article
 
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
+Comm. A : Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
 
 Art. 85
 
 lien vers article
 
-Comm. A : Loi du 15.06.1999 sur le registre du commerce ( RSV 221.41)
+Comm. A : Loi du 15.06.1999 sur le registre du commerce (RSV 221.41)
 Comm. B : Règlement du 29.09.1961 concernant l'engagement du bétail et la tenue des registres ( RSV
 211.45.1)
 
@@ -3808,14 +4998,14 @@ Art. 87
 lien vers article
 
 Comm. A : Voir arrêté du 10.04.2000 sur les arrondissements judiciaires et le siège des tribunaux
-d’arrondissement ( RSV 173.01.2)
+d’arrondissement (RSV 173.01.2)
 
 Art. 88
 
 lien vers article
 
 Comm. A : Voir arrêté du 10.04.2000 sur les arrondissements judiciaires et le siège des tribunaux
-d’arrondissement ( RSV 173.01.2)
+d’arrondissement (RSV 173.01.2)
 
 Art. 96a lien vers article
 Comm. A : Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( RSV 312.01)
@@ -3827,13 +5017,13 @@ Comm. B : Cette loi a été abrogée par décret du 25.07.2006 (FAO 25.07.2006),
 
 Art. 110 lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-Comm. B : Loi du 30.11.1910 d'introduction dans le canton de Vaud du Code civil suisse ( RSV 211.01)
+Comm. B : Loi du 30.11.1910 d'introduction dans le canton de Vaud du Code civil suisse (RSV 211.01)
 
 Art. 114 lien vers article
-Comm. A : Loi du 30.11.1910 d'introduction dans le canton de Vaud du Code civil suisse ( RSV 211.01)
+Comm. A : Loi du 30.11.1910 d'introduction dans le canton de Vaud du Code civil suisse (RSV 211.01)
 Comm. B : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 Comm. C : Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour
-dettes et la faillite ( RSV 280.05)
+dettes et la faillite (RSV 280.05)
 
 Art. 123 lien vers article
 Comm. A : La loi du 05.12.2001 est entrée en vigueur le 01.10.2004 (FAO 20.08.2004)
