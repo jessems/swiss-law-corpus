@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2012-12-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20121214/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20121214-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 14. Dezember 2012)
+vom 2. Oktober 2000 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -301,7 +301,7 @@ www.un.org/sc/committees/1988/list.shtml
 
 6
 
-Fassung gemäss Ziff. I der V des EVD vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+Fassung gemäss Ziff. I der V des WBF vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 (AS 2012 5079). Siehe auch die Änd. vom 15. Okt. 2012 (AS 2012 5569), vom
 25. Okt. 2012 (AS 2012 5833) , vom 21. Nov. 2012 (AS 2012 6627) und vom 12. Dez.
 2012, in Kraft seit 14. Dez. 2012 (AS 2012 7287).
