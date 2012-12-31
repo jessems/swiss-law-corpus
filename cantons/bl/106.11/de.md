@@ -3,170 +3,456 @@ jurisdiction: "BL"
 number: "106.11"
 title: "Verordnung über das Amtsblatt"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/15672/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/15680/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3676"
 format: "pdf"
 ---
 
-Erlasstitel
-
-Verordnung
-über das Amtsblatt
-
 1
-
-SGS-Nr.
 
 106.11
 
-GS-Nr.
-
-27.607
-
 Verordnung
-über das Amtsblatt1
+über das Amtsblatt *
+Vom 25. November 1980 (Stand 1. Januar 2013)
 
-Erlass-Datum
-
-25. November 1980
-
-In Kraft seit
-
-1. Januar 1981
-
-Inkrafttreten der
-letzten Änderung
-
-1. Januar 2012
-
-106.11
-
-Vom 25. November 1980
-
-GS 27.607
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 22 der Staatsverfassung 2 , beschliesst:
-§1
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 22 der Staatsverfassung1),
+beschliesst:
+§ 1
 1
-Mit der Herausgabe und Administration (Rechnungstellung, Versand usw.) "des
-Amtsblattes des Kantons Basel-Landschaft" wird die Landeskanzlei beauftragt.
+Mit der Herausgabe und Administration (Rechnungstellung, Versand usw.)
+«des Amtsblattes des Kantons Basel-Landschaft» wird die Landeskanzlei beauftragt.
 2
 Das Amtsblatt enthält neben den amtlichen und halbamtlichen Publikationen
-auch kommerzielle Inserate.3
+auch kommerzielle Inserate. *
 3
-Die Landeskanzlei verpachtet den kommerziellen Inseratenteil des Amtsblattes.4
-§ 25
+Die Landeskanzlei verpachtet den kommerziellen Inseratenteil des Amtsblattes. *
+§ 2*
 1
-Der Abonnementspreis des Amtsblattes inkl. Beilagen Gesetzessammlung und
-Register beträgt 70 Fr. im Jahr, die Zustellung durch die Post im Gebiet der
-Schweiz inbegriffen, beginnend jeweils am 1. Januar. Für das angebrochene Jahr
-wird der Preis pro Monat durch die Landeskanzlei festgelegt.
+Der Abonnementspreis des Amtsblattes inkl. Beilagen Gesetzessammlung
+und Register beträgt CHF 70 im Jahr, die Zustellung durch die Post im Gebiet
+der Schweiz inbegriffen, beginnend jeweils am 1. Januar. Für das angebrochene Jahr wird der Preis pro Monat durch die Landeskanzlei festgelegt.
 2
-Der Preis der Einzelnummer des Amtsblattes inkl. Porto beträgt 3 Fr.
+Der Preis der Einzelnummer des Amtsblattes inkl. Porto beträgt CHF 3.
 3
-Der Preis der Einzelbroschüre Gesetzessammlung inkl. Porto beträgt 3.50 Fr.
+Der Preis der Einzelbroschüre Gesetzessammlung inkl. Porto beträgt
+CHF 3.50.
 4
 Dienststellen, Ämter, Behörden, Mitglieder von Behörden, Schulen, Spitäler,
-Öffentlichrechtliche Institutionen usw. erhalten das Amtsblatt-Abonnement gratis.6
-§ 37
+Öffentlichrechtliche Institutionen usw. erhalten das Amtsblatt-Abonnement gratis. *
+§ 3*
 1
-Der Zeilenpreis für folgende Publikationen beträgt 3 Fr., pro Publikation aber
-mindestens 12 Fr.:8
+Der Zeilenpreis für folgende Publikationen beträgt CHF 3, pro Publikation
+aber mindestens CHF 12: *
+a.
+allgemeine Bekanntmachungen;
+b.
+ausserkantonale Publikationen;
+1) Aufgehoben. Heute: Kantonsverfassung vom 17. Mai 1984 (SGS 100, GS 29.276)
 
-1
-2
-3
-4
-5
-6
-7
-8
+* Änderungstabellen am Schluss des Erlasses
 
-Fassung vom 1. November 1994 (GS 31.806), in Kraft seit 1. Januar 1995.
-Aufgehoben. Heute: Kantonsverfassung vom 17. Mai 1984 (GS 29.276, SGS 100)
-Eingefügt am 9. Dezember 1986 (GS 29.364), in Kraft seit 1. Januar 1987.
-Eingefügt am 9. Dezember 1986 (GS 29.364), in Kraft seit 1. Januar 1987.
-Fassung vom 1. November 1994 (GS 31.806), in Kraft seit 1. Januar 1995.
-Ergänzung vom 29. Februar 2000 (GS 33.1163), rückwirkend in Kraft seit 1. Januar 2000.
-Fassung vom 3. April 2001 (GS 34.68), in Kraft seit 1. Mai 2001.
-Fassung vom 6. Dezember 2011 (GS 37.722), in Kraft seit 1. Januar 2012.
-
-88 - 1.1.2012
-
-2
+GS 27.607
 
 106.11
 
-a.
-b.
+2
 c.
-d.
+d. *
 e.
 f.
 
-Allgemeine Bekanntmachungen;
-Ausserkantonale Publikationen;
-Kirchliche Publikationen;
-Vormundschaftliche Publikationen;
+kirchliche Publikationen;
+...
 Stellenausschreibungen;
-Gerichtliche Publikationen, ausgenommen der in Absatz 2 Buchstabe b
+gerichtliche Publikationen, ausgenommen der in Absatz 2 Buchstabe b
 genannten Vorladungen, Verbotsbewilligungen und Konkurseröffnungen
 bevorstehend;
-Betreibungs- und Konkursämter.
-
 g.
+Betreibungs- und Konkursämter.
+2
+Die Pauschale für folgende Publikationen beträgt:
+a.
+pro Planauflage CHF 35;
+b.
+gerichtliche Publikationen:
+1.
+für eine Vorladung CHF 20;
+2.
+für eine Verbotsbewilligung CHF 30;
+3.
+für eine Konkurseröffnung bevorstehend CHF 20;
+c. * pro Submission CHF 90 bzw. Zeilenpreis;
+d.
+pro Erbenaufruf oder Erbschaftsausschlagung CHF 25.
+3
+Für 3-malige Publikation der übrigen erbschaftsamtlichen Publikationen wird
+eine Pauschale von CHF 65 erhoben. *
+§ 4
+1
+Die Publikationspreise sind zu entrichten für:
+a. * die Veröffentlichung von Vorladungen, Urteilen, Verschollenerklärungen,
+Namensänderungen, Versteigerungen, Konzessionsgesuchen usw. durch
+die Zentral- und Bezirksverwaltung sowie die richterlichen Behörden,
+b.
+die Bekanntmachungen der Gemeinden,
+c.
+die Bekanntmachungen ausserkantonaler Amtsstellen und öffentlich-rechtlicher Anstalten,
+d.
+alle anderen amtlichen und halbamtlichen Publikationen.
+§ 5*
+
+…
+
+§ 5a *
+1
+Die Preise gemäss §§ 2 und 3 verstehen sich inklusive Mehrwertsteuer.
+§ 6
+1
+Es werden aufgehoben:
+a.
+die Regierungsratsverordnung vom 2. November 1976 1) über die Abonnements- und Publikationspreise für das Amtsblatt,
+1) GS 26.207, 226
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 27.607
 
 3
 
 106.11
 
-§6
-Es werden aufgehoben:
-a. die Regierungsratsverordnung vom 2. November 1976 1 über die Abonnements- und Publikationspreise für das Amtsblatt,
-b. der Regierungsratsbeschluss Nr. 3355 vom 15. Oktober 1974 2 betreffend
+b.
+
+der Regierungsratsbeschluss Nr. 3355 vom 15. Oktober 1974 2) betreffend
 Verwaltungsbeiträge an die Kosten des Amtsblattes.
-§7
+
+§ 7
+1
 Diese Verordnung tritt am 1. Januar 1981 in Kraft.
 
-2
+2) Nicht publiziert.
 
-Die Pauschale für folgende Publikationen beträgt:
-a. Pro Planauflage 35 Fr.
-b. Gerichtliche Publikationen:
-– für eine Vorladung 20 Fr.
-– für eine Verbotsbewilligung 30 Fr.
-– für eine Konkurseröffnung bevorstehend 20 Fr.
-c.1 Pro Submission 90 Fr. bzw. Zeilenpreis
-d. Pro Erbenaufruf oder Erbschaftsausschlagung 25 Fr.
-3
+* Änderungstabellen am Schluss des Erlasses
 
-Für dreimalige Publikation der übrigen erbschaftsamtlichen Publikationen wird
-eine Pauschale von 65 Fr. erhoben.2
-§4
-Die Publikationspreise sind zu entrichten für:
-a. die Veröffentlichung von Vorladungen, Urteilen, Bevormundungen, Verschollenerklärungen, Namensänderungen, Versteigerungen, Konzessionsgesuchen usw. durch die Zentral- und Bezirksverwaltung sowie die richterlichen Behörden,
-b. die Bekanntmachungen der Gemeinden,
-c. die Bekanntmachungen ausserkantonaler Amtsstellen und öffentlich-rechtlicher Anstalten,
-d. alle anderen amtlichen und halbamtlichen Publikationen.
-§ 53
-§ 5a4
-Die Preise gemäss §§ 2 und 3 verstehen sich inklusive Mehrwertsteuer.
+GS 27.607
 
-1
-2
-3
+106.11
+
 4
 
-Fassung vom 6. Dezember 2011 (GS 37.722), in Kraft seit 1. Januar 2012.
-Fassung vom 6. Dezember 2011 (GS 37.722), in Kraft seit 1. Januar 2012.
-Aufgehoben am 6. Dezember 2011 (GS 37.722), mit Wirkung ab 1. Januar 2012.
-Fassung vom 6. Dezember 2011 (GS 37.722), in Kraft seit 1. Januar 2012.
+Änderungstabelle - Nach Beschluss
+Beschluss
 
-1
-2
+Inkraft seit
 
-GS 26.207, 226
-Nicht publiziert.
+Element
 
-88 - 1.1.2012
+Wirkung
+
+Publiziert mit
+
+25.11.1980
+
+01.01.1981
+
+Erlass
+
+Erstfassung
+
+GS 27.607
+
+09.12.1986
+
+01.01.1987
+
+§ 1 Abs. 2
+
+eingefügt
+
+GS 29.364
+
+09.12.1986
+
+01.01.1987
+
+§ 1 Abs. 3
+
+eingefügt
+
+GS 29.364
+
+01.11.1994
+
+01.01.1995
+
+Erlasstitel
+
+geändert
+
+GS 31.806
+
+01.11.1994
+
+01.01.1995
+
+§2
+
+totalrevidiert
+
+GS 31.806
+
+29.02.2000
+
+01.01.2000
+
+§ 2 Abs. 4
+
+eingefügt
+
+GS 33.1163
+
+03.04.2001
+
+01.05.2001
+
+§3
+
+totalrevidiert
+
+GS 34.68
+
+06.12.2011
+
+01.01.2012
+
+§ 3 Abs. 1
+
+geändert
+
+GS 37.722
+
+06.12.2011
+
+01.01.2012
+
+§ 3 Abs. 2, lit. c.
+
+geändert
+
+GS 37.722
+
+06.12.2011
+
+01.01.2012
+
+§ 3 Abs. 3
+
+geändert
+
+GS 37.722
+
+06.12.2011
+
+01.01.2012
+
+§5
+
+aufgehoben
+
+GS 37.722
+
+06.12.2011
+
+01.01.2012
+
+§ 5a
+
+totalrevidiert
+
+GS 37.722
+
+04.12.2012
+
+01.01.2013
+
+§ 3 Abs. 1, lit. d.
+
+aufgehoben
+
+wg. GS 37.1145
+
+04.12.2012
+
+01.01.2013
+
+§ 4 Abs. 1, lit. a.
+
+geändert
+
+wg. GS 37.1145
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 27.607
+
+106.11
+
+5
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+25.11.1980
+
+01.01.1981
+
+Erstfassung
+
+GS 27.607
+
+Erlasstitel
+
+01.11.1994
+
+01.01.1995
+
+geändert
+
+GS 31.806
+
+§ 1 Abs. 2
+
+09.12.1986
+
+01.01.1987
+
+eingefügt
+
+GS 29.364
+
+§ 1 Abs. 3
+
+09.12.1986
+
+01.01.1987
+
+eingefügt
+
+GS 29.364
+
+§2
+
+01.11.1994
+
+01.01.1995
+
+totalrevidiert
+
+GS 31.806
+
+§ 2 Abs. 4
+
+29.02.2000
+
+01.01.2000
+
+eingefügt
+
+GS 33.1163
+
+§3
+
+03.04.2001
+
+01.05.2001
+
+totalrevidiert
+
+GS 34.68
+
+§ 3 Abs. 1
+
+06.12.2011
+
+01.01.2012
+
+geändert
+
+GS 37.722
+
+§ 3 Abs. 1, lit. d.
+
+04.12.2012
+
+01.01.2013
+
+aufgehoben
+
+wg. GS 37.1145
+
+§ 3 Abs. 2, lit. c.
+
+06.12.2011
+
+01.01.2012
+
+geändert
+
+GS 37.722
+
+§ 3 Abs. 3
+
+06.12.2011
+
+01.01.2012
+
+geändert
+
+GS 37.722
+
+§ 4 Abs. 1, lit. a.
+
+04.12.2012
+
+01.01.2013
+
+geändert
+
+wg. GS 37.1145
+
+§5
+
+06.12.2011
+
+01.01.2012
+
+aufgehoben
+
+GS 37.722
+
+§ 5a
+
+06.12.2011
+
+01.01.2012
+
+totalrevidiert
+
+GS 37.722
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 27.607
