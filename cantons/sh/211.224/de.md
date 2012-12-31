@@ -1,46 +1,55 @@
 ---
 jurisdiction: "SH"
 number: "211.224"
-title: "Verordnung über die Aufnahme von Kindern zur Pflege und Adoption"
+title: "Kantonale Pflegekinderverordnung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/71870/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/71872/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14223"
 format: "pdf"
 ---
 
 211.224
 
-Verordnung über die Aufnahme
-von Kindern zur Pflege und Adoption
-(Kantonale Pflegekinderverordnung)
-vom 10. Dezember 2002
+Kantonale Pflegekinderverordnung
+vom 4. Dezember 2012
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 3 der eidgenössischen Verordnung vom 19. Oktober 1977 über die Aufnahme von Kindern zur Pflege und Adoption
-(PAVO) und Art. 43f des Gesetzes über die Einführung des
-Schweizerischen Zivilgesetzbuches vom 27. Juni 1911 (EG zum
-ZGB),
+gestützt auf die Verordnung über die Aufnahme von Pflegekindern
+(Pflegekinderverordnung, PAVO) vom 19. Oktober 1977 und Art.
+43 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 27. Juni 1911 (EG ZGB),
 verordnet:
-§ 1
-Diese Verordnung vollzieht und ergänzt die eidgenössische Ver- Geltungsbereich
-ordnung über die Aufnahme von Kindern zur Pflege und Adoption.
-§ 2
-Organe
-Die Pflegekinderaufsicht obliegt folgenden Organen:
-a) den vormundschaftlichen Behörden
-b) dem Amt für Justiz und Gemeinden als zentrale Behörde gemäss Art. 3 des Bundesgesetzes zum Haager Adoptionsübereinkommen
-c) den Vertrauenspersonen
-§ 3
-1
-Die Vormundschaftsbehörde am Ort der Unterbringung ist zu- Vormundständig für die folgenden Aufgaben, sofern diese Verordnung keine schaftsbehörden
-andere Regelung vorsieht:
-a) die Erteilung und den Widerruf der Bewilligung für die Familienpflege sowie zu ihrer Beaufsichtigung (Art. 4 ff. PAVO);
 
-Amtsblatt 2002, S. 1933.
+I.
+
+Zuständige Stellen
+
+§1
+Die Kindes- und Erwachsenenschutzbehörde ist zuständige Behör- Kindes- und
+de gemäss Art. 2 Abs. 1 und Art. 2a PAVO, sofern diese Verord- Erwachsenenschutzbehörde
+nung nichts anderes regelt.
+§2
+1 Gestützt auf Art. 2 Abs. 2 PAVO sind folgende Dienststellen für
+Andere kantodie Aufgaben gemäss Art. 2 Abs. 1 PAVO (Bewilligung und Auf- nale Dienststellen
+sicht) zuständig:
+a) das Amt für Justiz und Gemeinden bei Pflegeverhältnissen im
+Zusammenhang mit einer Adoption;
+b) das Kantonale Sozialamt bei Heimen gemäss § 7 Abs. 1 lit. a.
+2
+Bewilligung und Aufsicht im Bereich sonderpädagogische Heime
+1)
+und Platzierungen richten sich nach der Sonderschulverordnung .
+
+§3
+Das kantonale Sozialamt ist die Fachstelle im Bereich der inter- Zuständigkeit im
+kantonalen sozialen Platzierungen gemäss Interkantonaler Verein- Bereich IVSE
+barung Soziale Einrichtungen (IVSE) Bereich A.
+1
+
+Amtsblatt 2012, S. 1831
 Schaffhauser Rechtsbuch 1997
 
-1/2003
+1/2013
 
 1
 
@@ -48,117 +57,100 @@ Schaffhauser Rechtsbuch 1997
 
 Kantonale Pflegekinderverordnung
 
-b) die Aufsicht über die Tagespflege (Art. 12 PAVO);
-c) die Erteilung und den Widerruf der Bewilligung für Kinderkrippen, Kinderhorte und für die Heimpflege sowie zu ihrer Beaufsichtigung (Art. 13 ff. PAVO);
-d) die Bezeichnung einer Vertrauensperson zur Überwachung der
-von ihr bewilligten Pflegeverhältnisse oder die Übertragung dieser Aufgabe an eine andere geeignete Stelle, unter Einschluss
-des Rechts zur Bezeichnung der Vertrauensperson (Art. 2 Abs.
-1 lit. a PAVO), sowie die Prüfung ihrer Berichte;
-e) die Führung eines Verzeichnisses über die erteilten Bewilligungen für die Familien- und Heimpflege, für Kinderkrippen und
-Kinderhorte sowie über die gemeldeten Tagespflegeplätze.
 2
-Die Vormundschaftsbehörde teilt dem Volkswirtschaftsdepartement die erteilten Bewilligungen für die Familien- und Heimpflege,
-für Kinderkrippen und Kinderhorte sowie die gemeldeten Tagespflegeplätze mit.
+Das kantonale Sozialamt
+a) prüft die Gesuche um IVSE-Anerkennung im Bereich A;
+b) erteilt die Bewilligung gemäss IVSE-Richtlinien;
+c) prüft die Kostenübernahmegarantien.
+3 Die IVSE-Zuständigkeit im Bereich Sonderschulung richtet sich
+nach der Sonderschulverordnung.
 
-Amt für Justiz
-und Gemeinden
+§4
+Vertrauensperson
 
-Vertrauenspersonen
+Die Vertrauensperson gemäss Art. 1a Abs. 2 lit. b PAVO muss
+nicht der Kindes- und Erwachsenenschutzbehörde angehören.
 
-Volkswirtschaftsdepartement
+II.
 
-Meldepflicht
+Pflegeverhältnisse
+
+§5
+Tagespflege
+
+1 Die Meldepflicht bei der Tagespflege richtet sich nach Art. 12
+PAVO.
+2 Die Kindes- und Erwachsenenschutzbehörde kann die Entgegennahme der Meldung und die Aufsicht im Bereich der Tagespflege
+mittels Leistungsvereinbarung einer anderen kantonalen oder
+kommunalen Behörde oder Stelle übertragen.
+
+§6
+Familienpflege
+
+Die Bewilligungspflicht bei der Familienpflege richtet sich nach Art.
+4 ff. PAVO.
+§7
+
+Heimpflege
 
 2
 
-§ 4
-1
-Das Amt für Justiz und Gemeinden ist die zuständige kantonale
-Behörde gemäss Art. 316 Abs. 1bis ZGB.
-2
-Es ist zuständig für die Erteilung und den Widerruf der Bewilligung
-zur Aufnahme eines Kindes zum Zweck der Adoption.
-3
-Es bezeichnet eine Vertrauensperson für die unmittelbare Aufsicht (Art. 2 Abs. 1 lit. b PAVO).
-§ 5
-1
-Die Vertrauensperson übt die direkte Aufsicht über das Pflegekinderverhältnis aus.
-2
-Sie erstattet der zuständigen Behörde sooft als nötig beziehungsweise bei besonderen Vorkommnissen, mindestens jedoch
-einmal jährlich, Bericht über das Pflegeverhältnis.
-§ 6
-Das Volkswirtschaftsdepartement informiert die Öffentlichkeit periodisch über die Bewilligungs- und Meldepflicht für die Aufnahme
-von Pflegekindern.
-§ 7
-Die Aufnahme in Tagespflege untersteht der Meldepflicht an die
-Vormundschaftsbehörde. Nicht meldepflichtig ist die Tagespflege
-bei Verwandten und Verschwägerten bis zum zweiten Grad.
+1 Die Bewilligung für die Heimpflege richtet sich, unter Berücksichtigung des kantonalen Bedarfes, nach Art. 13 ff. PAVO. Sie gilt für:
+a) die Aufnahme von mehr als sechs Minderjährigen zur Erziehung, Betreuung, Ausbildung, Beobachtung oder Behandlung
+tags- und nachtsüber;
+b) die Aufnahme von mehr als sechs Kindern unter zwölf Jahren
+zur regelmässigen Betreuung tagsüber, inklusive Kinderkrippen
+und Kinderhorte.
+2 Die Aufnahme von weniger Kindern oder Minderjährigen fällt gegebenenfalls unter die Tagespflege oder die Familienpflege.
 
 Schaffhauser Rechtsbuch 1997
 
-211.224
-
 Kantonale Pflegekinderverordnung
 
-§ 8
-Werden bis zu sechs Kinder unter zwölf Jahren regelmässig tags- Tagespflege
-über an mindestens zweieinhalb Tagen pro Woche gegen Entgelt
-während mehr als drei Monaten oder auf unbestimmte Zeit zur
-Betreuung aufgenommen, so sind die Bestimmungen über die Tagespflege anwendbar (Art. 12 PAVO).
-§ 9
-Werden mehr als sechs Kinder unter zwölf Jahren regelmässig Kinderkrippen
-tagsüber zur Betreuung aufgenommen, so sind die Vorschriften und Kinderhorte
-über die Heimpflege anwendbar (Art. 13 ff. PAVO).
-§ 10
-Werden mehr als sechs Unmündige zur Erziehung, Betreuung, Heimpflege
-Ausbildung, Beobachtung oder Behandlung tags- und nachtsüber
-aufgenommen, so sind die Vorschriften über die Heimpflege anwendbar (Art. 13 ff. PAVO).
-§ 11
-Die Formulare werden vom Kanton zur Verfügung gestellt. Sie Formularbezug
-können bei der kantonalen Drucksachen- und Materialverwaltung
-bezogen werden.
-§ 12
+211.224
+
+III. Schlussbestimmungen
+§8
 1
-Entscheide der Vormundschaftsbehörden unterliegen der Be- Rechtsschutz
-schwerde nach Art. 420 ZGB. Das Verfahren richtet sich nach Art.
-60a ff. EG zum ZGB.
-2
-In den übrigen Fällen richtet sich das Verfahren nach den Bestimmungen des Verwaltungsrechtspflegegesetzes.
-§ 13
-1
-Auf die am 1. Januar 2003 pendenten Verfahren finden die neuen Übergangsbestimmungen
+Auf die am 1. Januar 2013 pendenten Verfahren finden die neuen Übergangsbestimmungen
 Bestimmungen Anwendung.
+2 Die bisherigen Vertrauenspersonen kontaktieren bis 31. Dezember 2012 die Kindes- und Erwachsenenschutzbehörde zwecks
+Übergabe der Akten.
+3 Bei den Vormundschaftsbehörden oder bei kantonalen Behörden
+hängige Verfahren und offene Dossiers werden bis 31. Dezember
+2012 der Kindes- und Erwachsenenschutzbehörde übergeben.
+4 Die bisher gestützt auf die PAVO erteilten Heimbewilligungen sind
+bis 31. Dezember 2013 dem neuen Recht anzupassen. Für die
+Pflegeverhältnisse gilt Art. 29a PAVO.
+5 Die Kindes- und Erwachsenenschutzbehörde sorgt für die notwendige Information der Öffentlichkeit, der Pflegefamilien sowie der
+Heime.
+
+§9
+1 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
+Inkrafttreten und
+2)
 2
-Die Dossiers der am 1. Januar 2003 hängigen Fälle sind an das
-Amt für Justiz und Gemeinden zu übermitteln.
+Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Ge- Aufhebung bisherigen Rechts
+setzessammlung aufzunehmen.
 3
-Die Aufsicht über die Pflegeverhältnisse zum Zweck der Adoption
-geht an das Amt für Justiz und Gemeinden über. Die bisher eingesetzten Vertrauenspersonen führen die Aufsicht weiter, bis eine
-neue Aufsichtsperson bestimmt ist oder bis die Adoption ausgesprochen ist. Sie erstatten dem Amt für Justiz und Gemeinden Bericht.
-Schaffhauser Rechtsbuch 1997
-
-1/2003
-
-3
-
-211.224
-
-Inkrafttreten
-
-Kantonale Pflegekinderverordnung
-
-§ 14
-1
-Diese Verordnung tritt unter dem Vorbehalt der Genehmigung
-durch den Bund am 1. Januar 2003 in Kraft.
-2
-Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
-3
-Sie ersetzt die gleichnamige Verordnung vom 25. Juni 1996.
+Sie ersetzt die Verordnung über die Aufnahme von Kindern zur
+Pflege und zur Adoption (Kantonale Pflegekinderverordnung) vom
+10. Dezember 2002.
 
 Fussnoten:
-1) Amtsblatt 2002, S. 1933.
+1) SHR 411.222.
+2) Amtsblatt 2012, S. 1831.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+3
+
+211.224
 
 4
+
+Kantonale Pflegekinderverordnung
 
 Schaffhauser Rechtsbuch 1997
