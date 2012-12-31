@@ -3,17 +3,19 @@ jurisdiction: "ZG"
 number: "512.26"
 title: "Verordnung über den Kostenersatz für polizeiliche Leistungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/115293/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/115306/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21134"
 format: "pdf"
 ---
+
+Kanton Zug
 
 512.26
 
 Verordnung
 über den Kostenersatz für polizeiliche Leistungen
-Vom 11. Dezember 2007 (Stand 1. Januar 2008)
+Vom 11. Dezember 2007 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung1) und auf § 25 des
@@ -30,21 +32,19 @@ der Rechnungsstellung.
 § 2
 Stundenpauschalen
 1
-Für folgende Personalkategorien werden Stundenpauschalen festgelegt
-a) ausgebildete Polizistinnen und Polizisten;
-b) Sicherheitsassistentinnen und -assistenten;
-c) Mitarbeitende des Verkehrskontrolldienstes;
-d) Hilfspolizistinnen und -polizisten.
+…*
 2
-Die Stundenpauschalen betragen für
-a) ausgebildete Polizistinnen und Polizisten
-1.
-Fr. 120.– pro eingesetzte Person an Werktagen zwischen 06.00
-Uhr und 20.00 Uhr;
-2.
-Fr. 150.– pro eingesetzte Person an Sonn- und Feiertagen sowie
-zwischen 20.00 Uhr und 06.00 Uhr.
-
+Die Stundenpauschalen betragen an Werktagen zwischen 06.00 Uhr und
+20.00 Uhr pro eingesetzte Person für *
+a) * ausgebildete Polizistinnen und Polizisten Fr. 100.–;
+1. * …
+2. * …
+b) * Sicherheitsassistentinnen und -assistenten Fr. 60.–;
+1. * …
+c) * Mitarbeitende des Verkehrskontrolldienstes Fr. 48.–;
+1. * …
+d) * Hilfspolizistinnen und -polizisten Fr. 36.–.
+1. * …
 1)
 2)
 
@@ -56,19 +56,15 @@ GS 29, 549
 1
 
 512.26
-b)
+2a
 
-Sicherheitsassistentinnen und -assistenten
-1.
-Fr. 95.– pro eingesetzte Person an Werktagen sowie an Sonnund Feiertagen.
-c) Mitarbeitende des Verkehrskontrolldienstes
-1.
-Fr. 85.– pro eingesetzte Person an Werktagen sowie an Sonnund Feiertagen.
-d) Hilfspolizistinnen und -polizisten
-1.
-Fr. 55.– pro eingesetzte Person an Werktagen sowie an Sonnund Feiertagen.
+Pro eingesetzte Person wird ein Zuschlag von 25 % an Werktagen zwischen 20.00 Uhr und 06.00 Uhr und von 50 % an Sonn- und Feiertagen erhoben. *
+2b
+Die Stundenpauschalen für eingesetzte Diensthunde betragen *
+a) pro Diensthund der Kriminal- und Betäubungsmittelklasse Fr. 30.–;
+b) pro Spezialhund Fr. 50.–.
 3
-Mit den Stundenpauschalen sind die Personal-, Infrastruktur- und Materialkosten abgegolten.
+Mit den Stundenpauschalen sind sämtliche Kosten abgegolten. *
 4
 Für angebrochene Stunden wird bis 30 Minuten die Hälfte der jeweiligen
 Stundenpauschale in Rechnung gestellt, darüber hinaus die jeweilige volle
@@ -99,6 +95,7 @@ wird, kann sie bei ihnen den Ersatz der Kosten für den Polizei-Einsatz geltend 
 2
 Der Kostenersatz entspricht dem Betrag, den die Behörden oder Dienststellen Dritten gegenüber geltend machen bzw. geltend machen können,
 wenn sie selbst tätig geworden wären.
+
 2
 
 512.26
@@ -122,3 +119,183 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 3
+
+512.26
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.12.2007
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+
+4
+
+Inkrafttreten
+01.01.2008
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+Erlass
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 2, a)
+§ 2 Abs. 2, a), 1.
+§ 2 Abs. 2, a), 2.
+§ 2 Abs. 2, b)
+§ 2 Abs. 2, b), 1.
+§ 2 Abs. 2, c)
+§ 2 Abs. 2, c), 1.
+§ 2 Abs. 2, d)
+§ 2 Abs. 2, d), 1.
+§ 2 Abs. 2a
+§ 2 Abs. 2b
+§ 2 Abs. 3
+
+Änderung
+Erstfassung
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+
+GS Fundstelle
+GS 29, 549
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+
+512.26
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 2, a)
+§ 2 Abs. 2, a), 1.
+§ 2 Abs. 2, a), 2.
+§ 2 Abs. 2, b)
+§ 2 Abs. 2, b), 1.
+§ 2 Abs. 2, c)
+§ 2 Abs. 2, c), 1.
+§ 2 Abs. 2, d)
+§ 2 Abs. 2, d), 1.
+§ 2 Abs. 2a
+§ 2 Abs. 2b
+§ 2 Abs. 3
+
+Beschluss
+11.12.2007
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+
+Inkrafttreten
+01.01.2008
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+Erstfassung
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+
+GS Fundstelle
+GS 29, 549
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+GS 31, 629
+
+5
