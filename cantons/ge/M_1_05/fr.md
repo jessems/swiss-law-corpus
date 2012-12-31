@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 05"
 title: "Loi sur les améliorations foncières"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/176234/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/176235/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31495"
 format: "pdf"
 ---
@@ -343,7 +343,7 @@ Lorsque les travaux sont terminés, le comité fait procéder à leur réception
 commune.
 Art. 70 Transfert de la propriété des ouvrages collectifs
 1 Dès la réception des travaux, les ouvrages collectifs sont transférés de la propriété privée du syndicat au domaine public de la commune concernée.
-2 Le syndicat conserve toutefois les droits et obligations du maître de l’oeuvre jusqu’à la vérification finale des travaux ou jusqu’à l’échéance du délai de garantie.
+2 Le syndicat conserve toutefois les droits et obligations du maître de l’œuvre jusqu’à la vérification finale des travaux ou jusqu’à l’échéance du délai de garantie.
 3 A la demande d’une commune ou des propriétaires concernés et avec l’accord du département, la propriété d’un ouvrage collectif peut être transférée à un groupe de propriétaires qui
 s’engagent à en assumer l’entretien.
 Art. 71 Estimation des valeurs passagères
@@ -361,8 +361,8 @@ mutation.
 3 Les droits personnels sont transférés sur les nouvelles parcelles en appliquant par analogie les dispositions relatives aux gages immobiliers.
 4 En règle générale, les servitudes maintenues passent en conservant leur rang sur les nouveaux immeubles. Les servitudes modifiées et nouvelles sont inscrites à un rang préférable
 aux gages immobiliers et aux droits personnels annotés.
-5 Les formalités de l’inscription sont régies conformément aux dispositions de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010,
-lorsque cette inscription coïncide avec l’introduction du registre foncier fédéral et, par analogie, lorsque celui-ci existe déjà.(7)
+5 Les formalités de l'inscription sont régies conformément aux dispositions de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012,
+lorsque cette inscription coïncide avec l'introduction du registre foncier fédéral et, par analogie, lorsque celui-ci existe déjà.(9)
 Art. 74 Mise à l’enquête
 1 L’immatriculation du nouvel état est mise à l’enquête publique au registre foncier, conformément aux dispositions de la loi d’application du code civil suisse et autres lois fédérales en
 matière civile, du 28 novembre 2010(8).
@@ -394,9 +394,9 @@ Art. 81 Notification individuelle
 1 Le comité notifie par lettre recommandée à chaque propriétaire un extrait du document qui répartit définitivement les frais en lui indiquant le montant de sa contribution.
 2 Cette contribution est payable dans un délai de 3 mois.
 3 Une réclamation, portant sur son décompte individuel, peut être adressée dans les 30 jours par le propriétaire à la commission de classification.
-Art. 82(7) Hypothèque légale
-Le paiement des frais d’exécution et de toutes les sommes dues par les propriétaires ressortant du tableau comparatif est garanti par une hypothèque légale privilégiée, conformément à
-la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
+Art. 82(9) Hypothèque légale
+Le paiement des frais d'exécution et de toutes les sommes dues par les propriétaires ressortant du tableau comparatif est garanti par une hypothèque légale privilégiée, conformément à
+la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.
 
 § 8 Procédure de dissolution
 Art. 83 Dissolution
@@ -484,6 +484,7 @@ Entrée en vigueur
 11.11.2008
 28.11.2010
 01.01.2011
+11.10.2012
 
 12.02.1994
 15.11.1999
@@ -493,6 +494,7 @@ Entrée en vigueur
 11.11.2008
 01.01.2011
 01.01.2011
+01.01.2013
 
 a. approuvée par le Conseil fédéral
 le 15.12.1987
@@ -505,3 +507,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (10)
 7. n.t. : 73/5, 82
 8. n.t. : rectification selon 7C/1, B 2 05 (7/2, 74/1)
+9. n.t. : 73/5, 82
