@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "632.1"
 title: "Gesetz über die Gemeindesteuern"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/18510/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/18516/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4329"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Gesetz
 vom 10. Mai 1963
 
 über die Gemeindesteuern
-
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Botschaft des Staatsrates vom 9. November 1962;
 auf Antrag dieser Behörde,
@@ -23,15 +22,22 @@ beschliesst:
 I. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
+
 Steuerautonomie
+
 1 Die politischen Gemeinden besitzen von sich aus das Recht, Personen und
+
 Güter zu besteuern.
 2 Den gemäss den Gesetzen über das Erziehungswesen errichteten
 Schulkreisen wird das Besteuerungsrecht zuerkannt.
 3 Es gibt ordentliche und besondere Steuern.
-4 Die allgemeinen Vorschriften des Gesetzes über die direkten
+
+Die allgemeinen Vorschriften des Gesetzes über die direkten
 Kantonssteuern sind sinngemäss anwendbar; vorbehalten bleiben die
 Bussenverfügungen und die besonderen Bestimmungen dieses Gesetzes.
+
+4
+
 Art. 2
 Steuerbefreiung
 1 Die Befreiung von der Kantonssteuer zieht die Befreiung von der
@@ -49,8 +55,6 @@ Bankliegenschaften.
 Gemeindesteuern – G
 
 632.1
-
-4
 
 Einrichtungen
 der
@@ -79,11 +83,16 @@ die in Artikel 25 vorgesehenen öffentlich-rechtlichen Abgaben.
 7 Die vom Staatsrat gewährten Steuererleichterungen für Unternehmen, die
 neu eröffnet werden, erstrecken sich auf die Gemeinde- und
 Schulgemeindesteuern.
+4
+
 II. KAPITEL
 Ordentliche Gemeindesteuern
 Art. 3
+
 Ordentliche Steuern
+
 1 Die ordentlichen Gemeindesteuern sind:
+
 1. für die natürlichen Personen:
 a) die Einkommenssteuer;
 b) die Vermögenssteuer;
@@ -91,6 +100,7 @@ b) die Vermögenssteuer;
 a) die Gewinnsteuer;
 b) die Kapitalsteuer.
 2 Die natürlichen und die juristischen Personen müssen beide gleichzeitig
+
 besteuert werden; desgleichen das Einkommen und das Vermögen, der
 Gewinn und das Kapital.
 3 Der Steuerfuss der ordentlichen Gemeindesteuern wird in Prozenten der
@@ -110,10 +120,10 @@ Gemeindesteuern – G
 
 632.1
 
-3
-
 Die Steuerfüsse der Einkommens- und Vermögenssteuer dürfen nicht
 verschieden sein.
+3
+
 Art. 5
 
 b) der Gewinn- und Kapitalsteuer
@@ -121,16 +131,16 @@ b) der Gewinn- und Kapitalsteuer
 1 Der Steuerfuss der Gewinn- und Kapitalsteuer wird in den Grenzen des
 
 Artikels 4 Abs. 1 festgesetzt.
+
 2 Die Steuerfüsse der Gewinn- und Kapitalsteuer dürfen nicht verschieden
+
 sein.
+
 Art. 6–8
 ...
 Art. 9
-
 Interkommunales Verhältnis
-
 1 Der Aufenthalt einer steuerpflichtigen Person ausserhalb ihres Wohnsitzes
-
 wird einem neuen Domizil gleichgestellt. In diesem Fall werden die
 jährlichen Steuern auf dem Einkommen und Vermögen pro rata temporis
 auf die Wohn- und die Aufenthaltsgemeinde verteilt.
@@ -169,10 +179,10 @@ verteilt.
 Einkommen werden in der Gemeinde besteuert, in der die Liegenschaften
 gelegen sind.
 Art. 10
-...
 
 Schuldenverteilung
 
+...
 Art. 11
 
 Vorbehaltenes Recht
@@ -199,17 +209,19 @@ berechnet auf dem Steuerwert, der am 31. Dezember des der Steuerperiode
 vorangehenden Kalenderjahres gilt.
 4 Für Waldgrundstücke, die ihm auf dem Gemeindegebiet gehören, ist der
 Staat von der Liegenschaftssteuer befreit.
+
 Art. 14
-…
 
 Personalsteuer
 
+…
 Art. 15
 
 Erbschafts- und Schenkungssteuer
 
-1 Die Gemeinden können auf der Erbschafts- und Schenkungssteuer für
+1 Die Gemeinden können auf der Erbschafts- und Schenkungssteuer
 
+für
 unentgeltliche Zuwendungen unter Lebenden oder von Todes wegen eine
 4
 
@@ -223,10 +235,11 @@ Erbschafts- und Schenkungssteuer.
 Zuwendung gleichgesetzt.
 3 Die Zusatzabgabe wird der Gemeinde geschuldet, in der der Erblasser
 oder Schenker seinen letzten Wohnsitz hatte, oder, wenn es sich um eine
-unter Vormundschaft stehende Person handelt, der Gemeinde, in der sie
-ihren letzten tatsächlichen Wohnsitz hatte, wobei der letzte Aufenthaltsort
-nicht massgebend ist, sofern sich dieser letzte Wohnsitz im Kanton
-befindet.
+unter umfassender Beistandschaft stehende oder durch eine
+vorsorgebeauftrage Person vertretene Person handelt, der Gemeinde, in der
+sie ihren letzten tatsächlichen Wohnsitz hatte, wobei der letzte
+Aufenthaltsort nicht massgebend ist, sofern sich dieser letzte Wohnsitz im
+Kanton befindet.
 4 Beinhaltet eine Erbschaft, ein Vermächtnis oder eine Schenkung ein
 Grundstück, so werden die Zusatzabgaben verhältnismässig jener
 Gemeinde geschuldet, in der das Grundstück liegt.
@@ -303,17 +316,15 @@ Art. 25
 
 Zeitweilige Abgaben
 
-1
-
 Zur Deckung der Kosten von Arbeiten für Verkehrswege,
 Gewässerverbauungen, Sanierungen, Wasserversorgungen können die
 Gemeinden eine zeitweilige Abgabe erheben.
 2 Diese Abgabe trifft die Grundeigentümer im Verhältnis zu dem von jedem
 einzelnen aus den ausgeführten Arbeiten erzielten Nutzen.
+1
+
 Art. 26
-
 Frondienste
-
 Die Gemeinden können allgemeine Frondienste verordnen. Sie können von
 den Frondienstpflichtigen, die die Arbeiten nicht ausführen wollen oder
 können, eine gleichwertige Geldleistung fordern.
@@ -331,8 +342,11 @@ Gemeindesteuern – G
 V. KAPITEL
 Schulsteuern
 Art. 34
+
 Steuermasse und Steuersatz
+
 1 Die Gemeinden und die öffentlichen Schulkreise können Steuern in der in
+
 den Artikeln 27, 28 und 29 vorgesehenen Form zur Erfüllung folgender
 Aufgaben erheben:
 a) zum Bau, zum Umbau und zum Unterhalt der Schulhäuser,
@@ -341,6 +355,7 @@ b) für die Besoldung der Lehrer und Lehrerinnen.
 3 Alle übrigen Schulauslagen, die nicht durch Erträge besonderer Stiftungen
 gedeckt werden, sind aus der Gemeindekasse zu bestreiten und dürfen unter
 keinen Umständen Gegenstand einer besonderen Steuer bilden.
+
 Art. 35–37
 ...
 VI. KAPITEL
@@ -348,8 +363,6 @@ Gemeinsame Bestimmungen
 Art. 38
 
 Zuständigkeit und verschiedene Bestimmungen
-
-1
 
 Für die Beschlussfassung über die Erhebung einer Steuer und die
 Festsetzung
@@ -367,6 +380,8 @@ Steuervorschlag.
 unbestimmte Dauer gefasst.
 4 Vorbehalten bleibt das in Artikel 52 des Gemeindegesetzes vorgesehene
 Referendum.
+1
+
 Art. 39
 Mitteilung an das Amt für Gemeinden
 Beschlüsse der Versammlungen oder des Generalrates betreffend die
@@ -376,12 +391,10 @@ Gemeinde- oder Schulsteuern sind dem Amt für Gemeinden mitzuteilen.
 
 Gemeindesteuern – G
 
-Art. 40
-
 632.1
 
+Art. 40
 Steuerzwang
-
 Weigern sich eine Gemeinde oder ein Schulkreis, die durch ihre finanzielle
 Lage erforderte Steuererhebung vorzunehmen, so kann der Staatsrat sie
 dazu anhalten und nötigenfalls selber beschliessen, welche Steuern zu
@@ -418,9 +431,7 @@ Rechtsmittelbestimmungen des Gesetzes über die Kantonssteuern und im
 4 Entscheide über Einregistrierungsgebühren sind nach dem Gesetz
 betreffend die Einregistrierungsgebühren anfechtbar.
 Art. 43
-
 Streitigkeiten über die Ausübung der Steuerhoheit
-
 Streitigkeiten über die Ausübung der Steuerhoheit unter Gemeinden und
 Schulkreisen werden vom Kantonsgericht entschieden.
 8
@@ -440,6 +451,7 @@ fest, ausser der Bezug erfolgt durch die Kantonale Steuerverwaltung.
 Bezug ausschliesslich die Bestimmungen für die entsprechenden
 Kantonssteuern anwendbar.
 3 Im Übrigen gelten die Vorschriften für die Kantonssteuer sinngemäss.
+
 Art. 45
 
 b) Ausnahme
@@ -448,21 +460,21 @@ Für den Bezug der ausschliesslich der Gemeinde zustehenden Steuern setzt
 der Gemeinderat die Fälligkeiten fest; die Zinsen werden gemäss den
 Bestimmungen über die ordentlichen Steuern festgelegt.
 Art. 46
-…
 
 Vollstreckbarkeit
 
+…
 Art. 47
 
 Gesetzliches Grundpfandrecht
 
 1 Auf den der Steuer unterliegenden Grundstücken besteht ein gesetzliches
 
-Grundpfandrecht (Art. 324 EGZGB) gleich wie bei den entsprechenden
+Grundpfandrecht (Art. 73 EGZGB) gleich wie bei den entsprechenden
 Kantonssteuern.
 2 Die Bezahlung der Liegenschaftssteuer wird für die zwei vorangehenden
 Steuerjahre und für das laufende Steuerjahr durch ein gesetzliches
-Grundpfandrecht sichergestellt (Art. 324 EGZGB).
+Grundpfandrecht sichergestellt (Art. 73 EGZGB).
 Art. 47a
 
 Übergangsbestimmungen
@@ -470,10 +482,7 @@ a) Wechsel zur jährlichen Besteuerung
 Der massgebende Steuerwert für die Erhebung der von den natürlichen
 Personen für das Jahr 2001 geschuldeten Liegenschaftssteuer entspricht
 dem für die Steuerperiode 1999/2000 geltenden Steuerwert.
-Art. 47b
-
-b) Steuerbezug
-
+Art. 47b b) Steuerbezug
 Der Gemeinderat kann bestimmen, dass die vor dem 1. Januar 2001
 geltende Regelung über den Bezug der ordentlichen Steuern längstens bis
 zum 31. Dezember 2002 anwendbar bleibt.
@@ -491,7 +500,6 @@ Gemeindesteuern – G
 –
 –
 –
-
 –
 –
 –
@@ -516,10 +524,8 @@ Einregistrierungsgebühren vom 4. Mai 1934.
 
 Art. 49
 1 Der Staatsrat ist mit der Veröffentlichung und der Promulgierung dieses
-
 Gesetzes beauftragt. 1)
 2 Das Gesetz kann rückwirkend in Kraft gesetzt werden.
-
 1) Datum des Inkrafttretens: 1. Januar 1964; ausgenommen sind die Artikel 1 bis
 
 11 und 34 bis 37, die am 1. Januar 1963 in Kraft getreten sind (StRB
@@ -531,9 +537,3 @@ Die Änderung vom 8.9.2011 ist vom Eidgenössischen Justiz- und
 Polizeidepartement am 21.12.2011 genehmigt worden.
 
 10
-
-Gemeindesteuern – G
-
-632.1
-
-11
