@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Loi du 26 juin 1998 sur l'asile (LAsi)"
 short: "LAsi"
 lang: "fr"
-version: "2012-09-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20120929/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20120929-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur l’asile
 142.31
 
 (LAsi)
-du 26 juin 1998 (Etat le 29 septembre 2012)
+du 26 juin 1998 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 121, al. 1, de la Constitution1,2
@@ -1322,10 +1322,11 @@ voie de droit extraordinaire ou d’un moyen de recours et que l’exécution du
 été suspendue. Si l’office prolonge ce délai dans le cadre de la procédure ordinaire,
 l’exercice d’une activité lucrative peut être autorisé.
 
-3 Le département peut, en accord avec le Département fédéral de l’économie74,
+3 Le département peut, en accord avec Département fédéral de l’économie, de la
 
-habiliter les cantons à prolonger, au-delà du délai de départ, les autorisations
-d’exercer une activité lucrative de certaines catégories de personnes si des circonstances particulières le justifient.
+formation et de la recherche74, habiliter les cantons à prolonger, au-delà du délai de
+départ, les autorisations d’exercer une activité lucrative de certaines catégories de
+personnes si des circonstances particulières le justifient.
 3bis Le Conseil fédéral peut édicter une interdiction temporaire d’exercer une activité
 lucrative pour certaines catégories de requérants d’asile.75
 4 Le requérant qui est autorisé à exercer une activité lucrative conformément aux dis-
@@ -1359,7 +1360,8 @@ ment exigée, l’office règle les conditions de résidence conformément aux d
 RS 142.20
 Introduit par le ch. II 1 de l’annexe à la LF du 16 déc. 2005 sur les étrangers, en vigueur
 depuis le 1er janv. 2008 (RO 2007 5437, 2008 5405; FF 2002 3469).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Nouvelle expression selon le ch. I 1 de l’O du 15 juin 2012 (Réorganisation des
+départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
 Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
 (RO 2006 4745, 2007 5573; FF 2002 6359).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
