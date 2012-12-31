@@ -5,354 +5,186 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/175"
 title: "Verordnung vom 12. März 2004 über die Sanktionen bei unzulässigen Wettbewerbsbeschränkungen (KG-Sanktionsverordnung, SVKG)"
 short: "SVKG"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/175/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-175-20040401-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/175/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2004-175-20130101-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Sanktionen bei unzulässigen
-Wettbewerbsbeschränkungen
-
 251.5
+
+Verordnung<br>über die Sanktionen bei unzulässigen<br>Wettbewerbsbeschränkungen
 
 (KG-Sanktionsverordnung, SVKG)
-vom 12. März 2004 (Stand am 23. März 2004)
+
+vom 12. März 2004 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 60 des Kartellgesetzes vom 6. Oktober 19951 (KG),
+
+gestützt auf Artikel 60 des Kartellgesetzes vom 6. Oktober 1995[^1] (KG),
+
 verordnet:
 
-1. Abschnitt: Allgemeines
-Art. 1
+# 1. Abschnitt: Allgemeines
+
+###### Art. 1
+
 Diese Verordnung regelt:
-a.
 
-die Bemessungskriterien bei der Verhängung von Sanktionen gemäss Artikel 49a Absatz 1 KG;
+- a. die Bemessungskriterien bei der Verhängung von Sanktionen gemäss Artikel 49*a* Absatz 1 KG;
+- b. die Voraussetzungen und das Verfahren beim gänzlichen oder teilweisen Verzicht auf eine Sanktion gemäss Artikel 49*a* Absatz 2 KG;
+- c. die Voraussetzungen und das Verfahren der Meldung nach Artikel 49*a* Absatz 3 Buchstabe a KG.
 
-b.
+# 2. Abschnitt: Sanktionsbemessung
 
-die Voraussetzungen und das Verfahren beim gänzlichen oder teilweisen
-Verzicht auf eine Sanktion gemäss Artikel 49a Absatz 2 KG;
+###### Art. 2 Grundsätze
 
-c.
+<sup>1</sup> Die Sanktion bemisst sich nach der Dauer und der Schwere des unzulässigen Verhaltens. Der mutmassliche Gewinn, den das Unternehmen dadurch erzielt hat, ist angemessen zu berücksichtigen.
 
-die Voraussetzungen und das Verfahren der Meldung nach Artikel 49a
-Absatz 3 Buchstabe a KG.
+<sup>2</sup> Bei der Festsetzung der Sanktion ist das Prinzip der Verhältnismässigkeit zu beachten.
 
-2. Abschnitt: Sanktionsbemessung
-Art. 2
+###### Art. 3 Basisbetrag
 
-Grundsätze
+Der Basisbetrag der Sanktion bildet je nach Schwere und Art des Verstosses bis zu 10 Prozent des Umsatzes, den das betreffende Unternehmen in den letzten drei Geschäftsjahren auf den relevanten Märkten in der Schweiz erzielt hat.
 
-1 Die Sanktion bemisst sich nach der Dauer und der Schwere des unzulässigen
+###### Art. 4 Dauer
 
-Verhaltens. Der mutmassliche Gewinn, den das Unternehmen dadurch erzielt hat, ist
-angemessen zu berücksichtigen.
-2 Bei
+Dauerte der Wettbewerbsverstoss zwischen ein und fünf Jahren, so wird der Basisbetrag um bis zu 50 Prozent erhöht. Dauerte der Wettbewerbsverstoss mehr als fünf Jahre, so wird der Basisbetrag für jedes zusätzliche Jahr mit einem Zuschlag von je bis zu 10 Prozent erhöht.
 
-der Festsetzung der Sanktion ist das Prinzip der Verhältnismässigkeit zu
-beachten.
-Art. 3
+###### Art. 5 Erschwerende Umstände
 
-Basisbetrag
+<sup>1</sup>
 
-Der Basisbetrag der Sanktion bildet je nach Schwere und Art des Verstosses bis zu
-10 Prozent des Umsatzes, den das betreffende Unternehmen in den letzten drei
-Geschäftsjahren auf den relevanten Märkten in der Schweiz erzielt hat.
+Bei erschwerenden Umständen wird der Betrag nach den Artikeln 3 und 4 erhöht, insbesondere wenn das Unternehmen:
 
-AS 2004 1397
-1
-SR 251
+- a. wiederholt gegen das Kartellgesetz verstossen hat;
+- b. mit einem Verstoss einen Gewinn erzielt hat, der nach objektiver Ermittlung besonders hoch ausgefallen ist;
+- c. die Zusammenarbeit mit den Behörden verweigert oder versucht hat, die Untersuchungen sonstwie zu behindern.
 
-1
+<sup>2</sup>
 
-251.5
-Art. 4
+Bei Wettbewerbsbeschränkungen nach Artikel 5 Absätze 3 und 4 KG wird der Betrag nach den Artikeln 3 und 4 zusätzlich erhöht, wenn das Unternehmen:
 
-Kartelle
+- a. zur Wettbewerbsbeschränkung angestiftet oder dabei eine führende Rolle gespielt hat;
+- b. zur Durchsetzung der Wettbewerbsabrede gegenüber anderen an der Wettbewerbsbeschränkung Beteiligten Vergeltungsmassnahmen angeordnet oder durchgeführt hat.
 
-Dauer
+###### Art. 6 Mildernde Umstände
 
-Dauerte der Wettbewerbsverstoss zwischen ein und fünf Jahren, so wird der Basisbetrag um bis zu 50 Prozent erhöht. Dauerte der Wettbewerbsverstoss mehr als fünf
-Jahre, so wird der Basisbetrag für jedes zusätzliche Jahr mit einem Zuschlag von je
-bis zu 10 Prozent erhöht.
-Art. 5
+<sup>1</sup> Bei mildernden Umständen, insbesondere wenn das Unternehmen die Wettbewerbsbeschränkung nach dem ersten Eingreifen des Sekretariats der Wettbewerbskommission, spätestens aber vor der Eröffnung eines Verfahrens nach den Artikeln 26–30 KG beendet, wird der Betrag nach den Artikeln 3 und 4 vermindert.
 
-Erschwerende Umstände
+<sup>2</sup>
 
-1 Bei erschwerenden Umständen wird der Betrag nach den Artikeln 3 und 4 erhöht,
+Bei Wettbewerbsbeschränkungen gemäss Artikel 5 Absätze 3 und 4 KG wird der Betrag nach den Artikeln 3 und 4 vermindert, wenn das Unternehmen:
 
-insbesondere wenn das Unternehmen:
-a.
+- a. dabei ausschliesslich eine passive Rolle gespielt hat;
+- b. Vergeltungsmassnahmen, die zur Durchsetzung der Wettbewerbsabrede vereinbart waren, nicht durchgeführt hat.
 
-wiederholt gegen das Kartellgesetz verstossen hat;
+###### Art. 7 Maximale Sanktion
 
-b.
+Die Sanktion beträgt in keinem Fall mehr als 10 Prozent des in den letzten drei Geschäftsjahren in der Schweiz erzielten Umsatzes des Unternehmens (Art. 49*a* Abs. 1 KG).
 
-mit einem Verstoss einen Gewinn erzielt hat, der nach objektiver Ermittlung
-besonders hoch ausgefallen ist;
+# 3. Abschnitt: Vollständiger Erlass der Sanktion
 
-c.
+###### Art. 8 Voraussetzungen
 
-die Zusammenarbeit mit den Behörden verweigert oder versucht hat, die
-Untersuchungen sonstwie zu behindern.
+<sup>1</sup>
 
-2 Bei Wettbewerbsbeschränkungen nach Artikel 5 Absätze 3 und 4 KG wird der
+Die Wettbewerbskommission erlässt einem Unternehmen die Sanktion vollständig, wenn es seine Beteiligung an einer Wettbewerbsbeschränkung im Sinne von Artikel 5 Absätze 3 und 4 KG anzeigt und als Erstes:
 
-Betrag nach den Artikeln 3 und 4 zusätzlich erhöht, wenn das Unternehmen:
-a.
+- a. Informationen liefert, die es der Wettbewerbsbehörde ermöglichen, ein kartellrechtliches Verfahren gemäss Artikel 27 KG zu eröffnen; oder
+- b. Beweismittel vorlegt, welche der Wettbewerbsbehörde ermöglichen, einen Wettbewerbsverstoss gemäss Artikel 5 Absätze 3 oder 4 KG festzustellen.
 
-zur Wettbewerbsbeschränkung angestiftet oder dabei eine führende Rolle
-gespielt hat;
+<sup>2</sup>
 
-b.
+Sie erlässt die Sanktion nur, wenn das Unternehmen:
 
-zur Durchsetzung der Wettbewerbsabrede gegenüber anderen an der Wettbewerbsbeschränkung Beteiligten Vergeltungsmassnahmen angeordnet oder
-durchgeführt hat.
+- a. kein anderes Unternehmen zur Teilnahme an dem Wettbewerbsverstoss gezwungen hat und nicht die anstiftende oder führende Rolle im betreffenden Wettbewerbsverstoss eingenommen hat;
+- b. der Wettbewerbsbehörde unaufgefordert sämtliche in seinem Einflussbereich liegenden Informationen und Beweismittel betreffend den Wettbewerbsverstoss vorlegt;
+- c. während der gesamten Dauer des Verfahrens ununterbrochen, uneingeschränkt und ohne Verzug mit der Wettbewerbsbehörde zusammenarbeitet;
+- d. seine Beteiligung am Wettbewerbsverstoss spätestens zum Zeitpunkt der Selbstanzeige oder auf erste Anordnung der Wettbewerbsbehörde einstellt.
 
-Art. 6
+<sup>3</sup> Der Erlass der Sanktion gemäss Absatz 1 Buchstabe a wird nur gewährt, sofern die Wettbewerbsbehörde nicht bereits über ausreichende Informationen verfügt, um ein Verfahren nach den Artikeln 26 und 27 KG betreffend die angezeigte Wettbewerbsbeschränkung zu eröffnen.
 
-Mildernde Umstände
+<sup>4</sup>
 
-1 Bei
+Der Erlass der Sanktion gemäss Absatz 1 Buchstabe b wird nur gewährt, sofern:
 
-mildernden Umständen, insbesondere wenn das Unternehmen die Wettbewerbsbeschränkung nach dem ersten Eingreifen des Sekretariats der Wettbewerbskommission, spätestens aber vor der Eröffnung eines Verfahrens nach den
-Artikeln 26–30 KG beendet, wird der Betrag nach den Artikeln 3 und 4 vermindert.
+- a. nicht bereits ein anderes Unternehmen die Voraussetzungen für einen Erlass gemäss Absatz 1 Buchstabe a erfüllt; und
+- b. die Wettbewerbsbehörde nicht bereits über ausreichende Beweismittel verfügt, um den Wettbewerbsverstoss zu beweisen.
 
-2 Bei Wettbewerbsbeschränkungen gemäss Artikel 5 Absätze 3 und 4 KG wird der
+###### Art. 9 Form und Inhalt der Selbstanzeige
 
-Betrag nach den Artikeln 3 und 4 vermindert, wenn das Unternehmen:
-a.
+<sup>1</sup> Die Selbstanzeige enthält die nötigen Informationen zum anzeigenden Unternehmen, zur Art des angezeigten Wettbewerbsverstosses, zu den an diesem Verstoss beteiligten Unternehmen und zu den betroffenen bzw. relevanten Märkten. Die Selbstanzeige kann auch mündlich zu Protokoll gegeben werden.
 
-dabei ausschliesslich eine passive Rolle gespielt hat;
+<sup>2</sup> Das Unternehmen kann die Selbstanzeige unter Einreichung der Informationen in anonymisierter Form stellen. Das Sekretariat regelt die Modalitäten im Einzelfall im Einvernehmen mit einem Mitglied des Präsidiums der Wettbewerbskommission.
 
-b.
+<sup>3</sup>
 
-Vergeltungsmassnahmen, die zur Durchsetzung der Wettbewerbsabrede vereinbart waren, nicht durchgeführt hat.
+Das Sekretariat bestätigt den Eingang der Selbstanzeige unter Angabe der Eingangszeit. Es teilt dem anzeigenden Unternehmen im Einvernehmen mit einem Mitglied des Präsidiums mit:
 
-Art. 7
+- a. inwieweit es die Voraussetzungen für einen vollständigen Erlass der Sanktion nach Artikel 8 Absatz 1 als gegeben erachtet;
+- b. welche Informationen das anzeigende Unternehmen zusätzlich einzureichen hat, insbesondere um die Voraussetzungen von Artikel 8 Absatz 1 zu erfüllen; und
+- c. im Falle einer anonymen Selbstanzeige, binnen welcher Frist das Unternehmen seine Identität offen legen muss.
 
-Maximale Sanktion
+###### Art. 10 Verfahren bei mehreren Selbstanzeigen
 
-Die Sanktion beträgt in keinem Fall mehr als 10 Prozent des in den letzten drei
-Geschäftsjahren in der Schweiz erzielten Umsatzes des Unternehmens (Art. 49a
-Abs. 1 KG).
+Die Wettbewerbsbehörde prüft später eingegangene Selbstanzeigen erst, wenn sie über früher eingegangene Selbstanzeigen nach Massgabe von Artikel 9 Absatz 3 befunden hat.
 
-2
+###### Art. 11 Entscheid über den vollständigen Erlass der Sanktion
 
-KG-Sanktionsverordnung
+<sup>1</sup> Die Wettbewerbskommission entscheidet über die Gewährung des vollständigen Erlasses der Sanktion.
 
-251.5
+<sup>2</sup> Die Wettbewerbskommission kann von einer Mitteilung des Sekretariats gemäss Artikel 9 Absatz 3 Buchstabe a nur abweichen, wenn ihr nachträglich Tatsachen bekannt werden, die dem Erlass der Sanktion entgegenstehen.
 
-3. Abschnitt: Vollständiger Erlass der Sanktion
-Art. 8
+# 4. Abschnitt: Reduktion der Sanktion
 
-Voraussetzungen
+###### Art. 12 Voraussetzungen
 
-1 Die Wettbewerbskommission erlässt einem Unternehmen die Sanktion vollständig,
+<sup>1</sup> Die Wettbewerbskommission reduziert die Sanktion, wenn ein Unternehmen an einem Verfahren unaufgefordert mitgewirkt und im Zeitpunkt der Vorlage der Beweismittel die Teilnahme am betreffenden Wettbewerbsverstoss eingestellt hat.
 
-wenn es seine Beteiligung an einer Wettbewerbsbeschränkung im Sinne von Artikel 5 Absätze 3 und 4 KG anzeigt und als Erstes:
-a.
+<sup>2</sup> Die Reduktion beträgt bis zu 50 Prozent des nach den Artikeln 3–7 berechneten Sanktionsbetrags. Massgebend ist die Wichtigkeit des Beitrags des Unternehmens zum Verfahrenserfolg.
 
-Informationen liefert, die es der Wettbewerbsbehörde ermöglichen, ein
-kartellrechtliches Verfahren gemäss Artikel 27 KG zu eröffnen; oder
+<sup>3</sup> Die Reduktion beträgt bis zu 80 Prozent des nach den Artikeln 3–7 berechneten Sanktionsbetrags, wenn ein Unternehmen unaufgefordert Informationen liefert oder Beweismittel vorlegt über weitere Wettbewerbsverstösse gemäss Artikel 5 Absatz 3 oder 4 KG.
 
-b.
+###### Art. 13 Form und Inhalt der Kooperation
 
-Beweismittel vorlegt, welche der Wettbewerbsbehörde ermöglichen, einen
-Wettbewerbsverstoss gemäss Artikel 5 Absätze 3 oder 4 KG festzustellen.
+<sup>1</sup> Das Unternehmen legt der Wettbewerbsbehörde die nötigen Informationen zum anzeigenden Unternehmen, zur Art des angezeigten Wettbewerbsverstosses, zu den an diesem Verstoss beteiligten Unternehmen und zu den betroffenen bzw. relevanten Märkten vor.
 
-2 Sie erlässt die Sanktion nur, wenn das Unternehmen:
+<sup>2</sup> Das Sekretariat bestätigt den Eingang der Beweismittel unter Angabe der Eingangszeit.
 
-a.
+###### Art. 14 Entscheid über die Reduktion
 
-kein anderes Unternehmen zur Teilnahme an dem Wettbewerbsverstoss
-gezwungen hat und nicht die anstiftende oder führende Rolle im betreffenden Wettbewerbsverstoss eingenommen hat;
+<sup>1</sup> Die Wettbewerbskommission entscheidet darüber, um wie viel die Sanktion gegen das kooperierende Unternehmen reduziert wird.
 
-b.
+<sup>2</sup> Legt das kooperierende Unternehmen der Wettbewerbskommission Beweismittel über die Dauer des Wettbewerbsverstosses vor, von welchen diese keine Kenntnis hatte, so berechnet sie die Sanktion ohne Berücksichtigung dieses Zeitraumes.
 
-der Wettbewerbsbehörde unaufgefordert sämtliche in seinem Einflussbereich liegenden Informationen und Beweismittel betreffend den Wettbewerbsverstoss vorlegt;
+# 5. Abschnitt: Meldung und Widerspruchsverfahren
 
-c.
+###### Art. 15 Meldung einer möglicherweise unzulässigen<br>Wettbewerbsbeschränkung
 
-während der gesamten Dauer des Verfahrens ununterbrochen, uneingeschränkt und ohne Verzug mit der Wettbewerbsbehörde zusammenarbeitet;
+Die Meldung gemäss Artikel 49*a* Absatz 3 Buchstabe a KG ist in einer der Amtssprachen in dreifacher Ausfertigung beim Sekretariat einzureichen.
 
-d.
+###### Art. 16 Meldeformulare und Erläuterungen
 
-seine Beteiligung am Wettbewerbsverstoss spätestens zum Zeitpunkt der
-Selbstanzeige oder auf erste Anordnung der Wettbewerbsbehörde einstellt.
+<sup>1</sup> Die Wettbewerbskommission umschreibt die für die Meldung erforderlichen Angaben in einem Meldeformular. Sie gibt bekannt, inwieweit eine bei einer ausländischen Behörde eingereichte Meldung für die Meldung in der Schweiz verwendet werden kann.
 
-3 Der Erlass der Sanktion gemäss Absatz 1 Buchstabe a wird nur gewährt, sofern die
+<sup>2</sup> Sie veranlasst die Veröffentlichung der Meldeformulare und der Erläuterungen im Bundesblatt.
 
-Wettbewerbsbehörde nicht bereits über ausreichende Informationen verfügt, um ein
-Verfahren nach den Artikeln 26 und 27 KG betreffend die angezeigte Wettbewerbsbeschränkung zu eröffnen.
-4 Der Erlass der Sanktion gemäss Absatz 1 Buchstabe b wird nur gewährt, sofern:
+###### Art. 17 Erleichterte Meldung
 
-a.
+Das Sekretariat und das meldende Unternehmen können vor der Meldung einer Wettbewerbsbeschränkung Einzelheiten des Inhalts der Meldung einvernehmlich festlegen. Das Sekretariat kann dabei das Unternehmen von der Vorlage von einzelnen Angaben oder Unterlagen befreien, wenn es der Ansicht ist, dass diese für die Beurteilung des Falles nicht notwendig sind.
 
-nicht bereits ein anderes Unternehmen die Voraussetzungen für einen Erlass
-gemäss Absatz 1 Buchstabe a erfüllt; und
+###### Art. 18 Bestätigung des Eingangs der Meldung
 
-b.
+Das Sekretariat bestätigt dem meldenden Unternehmen den Eingang der Meldung. Sind die Angaben oder Beilagen in einem wesentlichen Punkt unvollständig, so fordert das Sekretariat das meldende Unternehmen auf, die Meldung zu ergänzen.
 
-die Wettbewerbsbehörde nicht bereits über ausreichende Beweismittel verfügt, um den Wettbewerbsverstoss zu beweisen.
+###### Art. 19 Widerspruchsverfahren
 
-Art. 9
+Wird dem Unternehmen innerhalb von fünf Monaten nach Eingang der Meldung keine Eröffnung eines Verfahrens nach den Artikeln 26–30 KG mitgeteilt, so entfällt für den gemeldeten Sachverhalt eine Sanktion nach Artikel 49*a* Absatz 1 KG.
 
-Form und Inhalt der Selbstanzeige
+# 6. Abschnitt: Inkrafttreten
 
-1 Die Selbstanzeige enthält die nötigen Informationen zum anzeigenden Unterneh-
+###### Art. 20
 
-men, zur Art des angezeigten Wettbewerbsverstosses, zu den an diesem Verstoss
-beteiligten Unternehmen und zu den betroffenen bzw. relevanten Märkten. Die
-Selbstanzeige kann auch mündlich zu Protokoll gegeben werden.
-2 Das Unternehmen kann die Selbstanzeige unter Einreichung der Informationen in
-
-anonymisierter Form stellen. Das Sekretariat regelt die Modalitäten im Einzelfall im
-Einvernehmen mit einem Mitglied des Präsidiums der Wettbewerbskommission.
-
-3
-
-251.5
-
-Kartelle
-
-3 Das Sekretariat bestätigt den Eingang der Selbstanzeige unter Angabe der Ein-
-
-gangszeit. Es teilt dem anzeigenden Unternehmen im Einvernehmen mit einem
-Mitglied des Präsidiums mit:
-a.
-
-inwieweit es die Voraussetzungen für einen vollständigen Erlass der Sanktion nach Artikel 8 Absatz 1 als gegeben erachtet;
-
-b.
-
-welche Informationen das anzeigende Unternehmen zusätzlich einzureichen
-hat, insbesondere um die Voraussetzungen von Artikel 8 Absatz 1 zu erfüllen; und
-
-c.
-
-im Falle einer anonymen Selbstanzeige, binnen welcher Frist das Unternehmen seine Identität offen legen muss.
-
-Art. 10
-
-Verfahren bei mehreren Selbstanzeigen
-
-Die Wettbewerbsbehörde prüft später eingegangene Selbstanzeigen erst, wenn sie
-über früher eingegangene Selbstanzeigen nach Massgabe von Artikel 9 Absatz 3
-befunden hat.
-Art. 11
-
-Entscheid über den vollständigen Erlass der Sanktion
-
-1 Die Wettbewerbskommission entscheidet über die Gewährung des vollständigen
-
-Erlasses der Sanktion.
-2 Die Wettbewerbskommission kann von einer Mitteilung des Sekretariats gemäss
-
-Artikel 9 Absatz 3 Buchstabe a nur abweichen, wenn ihr nachträglich Tatsachen
-bekannt werden, die dem Erlass der Sanktion entgegenstehen.
-
-4. Abschnitt: Reduktion der Sanktion
-Art. 12
-
-Voraussetzungen
-
-1 Die Wettbewerbskommission reduziert die Sanktion, wenn ein Unternehmen an
-
-einem Verfahren unaufgefordert mitgewirkt und im Zeitpunkt der Vorlage der
-Beweismittel die Teilnahme am betreffenden Wettbewerbsverstoss eingestellt hat.
-2 Die Reduktion beträgt bis zu 50 Prozent des nach den Artikeln 3–7 berechneten
-
-Sanktionsbetrags. Massgebend ist die Wichtigkeit des Beitrags des Unternehmens
-zum Verfahrenserfolg.
-3 Die Reduktion beträgt bis zu 80 Prozent des nach den Artikeln 3–7 berechneten
-
-Sanktionsbetrags, wenn ein Unternehmen unaufgefordert Informationen liefert oder
-Beweismittel vorlegt über weitere Wettbewerbsverstösse gemäss Artikel 5 Absatz 3
-oder 4 KG.
-
-4
-
-KG-Sanktionsverordnung
-
-Art. 13
-
-251.5
-
-Form und Inhalt der Kooperation
-
-1 Das Unternehmen legt der Wettbewerbsbehörde die nötigen Informationen zum
-
-anzeigenden Unternehmen, zur Art des angezeigten Wettbewerbsverstosses, zu den
-an diesem Verstoss beteiligten Unternehmen und zu den betroffenen bzw. relevanten
-Märkten vor.
-2 Das Sekretariat bestätigt den Eingang der Beweismittel unter Angabe der Ein-
-
-gangszeit.
-Art. 14
-
-Entscheid über die Reduktion
-
-1 Die Wettbewerbskommission entscheidet darüber, um wie viel die Sanktion gegen
-
-das kooperierende Unternehmen reduziert wird.
-2 Legt das kooperierende Unternehmen der Wettbewerbskommission Beweismittel
-
-über die Dauer des Wettbewerbsverstosses vor, von welchen diese keine Kenntnis
-hatte, so berechnet sie die Sanktion ohne Berücksichtigung dieses Zeitraumes.
-
-5. Abschnitt: Meldung und Widerspruchsverfahren
-Art. 15
-
-Meldung einer möglicherweise unzulässigen
-Wettbewerbsbeschränkung
-
-Die Meldung gemäss Artikel 49a Absatz 3 Buchstabe a KG ist in einer der Amtssprachen in dreifacher Ausfertigung beim Sekretariat einzureichen.
-Art. 16
-
-Meldeformulare und Erläuterungen
-
-1 Die
-
-Wettbewerbskommission umschreibt die für die Meldung erforderlichen
-Angaben in einem Meldeformular. Sie gibt bekannt, inwieweit eine bei einer ausländischen Behörde eingereichte Meldung für die Meldung in der Schweiz verwendet
-werden kann.
-
-2 Sie veranlasst die Veröffentlichung der Meldeformulare und der Erläuterungen im
-
-Bundesblatt.
-Art. 17
-
-Erleichterte Meldung
-
-Das Sekretariat und das meldende Unternehmen können vor der Meldung einer
-Wettbewerbsbeschränkung Einzelheiten des Inhalts der Meldung einvernehmlich
-festlegen. Das Sekretariat kann dabei das Unternehmen von der Vorlage von einzelnen Angaben oder Unterlagen befreien, wenn es der Ansicht ist, dass diese für die
-Beurteilung des Falles nicht notwendig sind.
-Art. 18
-
-Bestätigung des Eingangs der Meldung
-
-Das Sekretariat bestätigt dem meldenden Unternehmen den Eingang der Meldung.
-Sind die Angaben oder Beilagen in einem wesentlichen Punkt unvollständig, so
-fordert das Sekretariat das meldende Unternehmen auf, die Meldung zu ergänzen.
-5
-
-251.5
-Art. 19
-
-Kartelle
-
-Widerspruchsverfahren
-
-Wird dem Unternehmen innerhalb von fünf Monaten nach Eingang der Meldung
-keine Eröffnung eines Verfahrens nach den Artikeln 26–30 KG mitgeteilt, so entfällt
-für den gemeldeten Sachverhalt eine Sanktion nach Artikel 49a Absatz 1 KG.
-
-6. Abschnitt: Inkrafttreten
-Art. 20
 Diese Verordnung tritt am 1. April 2004 in Kraft.
 
-6
+[^1]: SR 251
