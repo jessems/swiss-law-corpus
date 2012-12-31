@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "331.1"
 title: "Justizvollzugsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/331.1-071.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/331.1-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22620"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,7 +16,7 @@ Justizvollzugsverordnung (JVV)
 
 Der Regierungsrat,
 
-gestützt auf §§ 14 Abs. 2, 15, 18 und 31 des Straf- und Justizvollzugsgesetzes vom 19. Juni 2006 (StJVG)[^2], Art. 235f. und 445 StPO[^3], Art. 75ff. und 124 Abs. 2 des Bundesgesetzes vom 16. Dezember 2005 über die Ausländerinnen und Ausländer (AuG)[^4]
+gestützt auf §§ 14 Abs. 2, 15, 18 und 31 des Straf- und Justizvollzugsgesetzes vom 19. Juni 2006 (StJVG)[^2], Art. 235f. und 445 StPO[^3], Art. 75 ff. und 124 Abs. 2 des Bundesgesetzes vom 16. Dezember 2005 über die Ausländerinnen und Ausländer (AuG)[^4]
 
 und Art. 49 des Bundesgesetzes vom 20. März 1981 über internationale Rechtshilfe in Strafsachen (Rechtshilfegesetz, IRSG)[^5][^6]
 
@@ -359,7 +359,7 @@ Der Abschluss des Arbeitseinsatzes wird der verurteilten Person bestätigt.
 
 <sup>3</sup> Mehrere Freiheitsstrafen werden gemeinsam vollzogen und deren Dauer zusammengerechnet.
 
-###### § 42 Änderung der massgeblichen Strafdauer
+###### § 42 b. Änderung der massgeblichen Strafdauer
 
 <sup>1</sup> Wird durch Einbezug einer neuen rechtskräftigen Strafe die zulässige Höchstdauer für die Halbgefangenschaft überschritten, nachdem die Vollzugsregelung mit der verurteilten Person getroffen worden ist, kann auf Gesuch die Erststrafe weiterhin durch Halbgefangenschaft verbüsst werden, sofern keine triftigen Gründe dagegen sprechen.
 
@@ -950,7 +950,14 @@ Verurteilte Personen in Halbgefangenschaft oder im Arbeitsexternat können in de
 
 ###### § 121 Privilegierte Kontakte
 
-<sup>1</sup> Der Vormündin oder dem Vormund, in der Schweiz ansässigen Personen, die zur Wahrung eines Berufs- oder Amtsgeheimnisses verpflichtet sind, schweizerischen Amtspersonen und Amtsstellen oder konsularischen Vertretungen ist innerhalb der Anstaltsordnung der freie Verkehr mit den verurteilten Personen zu gewähren.
+<sup>1</sup> Unter Beachtung der Anstaltsordnung ist der freie Verkehr mit den verurteilten Personen zu gewähren:[^12]
+
+- a. der Vormundin oder dem Vormund,
+- b. der Beiständin oder dem Beistand gemäss Art. 398 ZGB[^13],
+- c. der durch einem wirksam gewordenen Vorsorgeauftrag beauftragten Person,
+- d. in der Schweiz ansässigen Personen, die zur Wahrung eines Berufs- oder Amtsgeheimnisses verpflichtet sind,
+- e. schweizerischen Amtspersonen,
+- f. konsularischen Vertretungen.
 
 <sup>2</sup> Besuche dieser Personen werden nicht überwacht, in Räumen ohne Trennscheibe durchgeführt und unterliegen keiner zeitlichen Beschränkung, soweit die Verfügbarkeit der Besuchsräume dies zulässt.
 
@@ -1079,9 +1086,16 @@ Soweit dies durch die jeweilige Vollzugsform geboten ist, regelt die Hausordnung
 
 <sup>3</sup> Ehegatten, eingetragene Partnerinnen oder Partner, Lebenspartnerinnen oder -partner, Kinder, Eltern oder Geschwister dürfen nicht dauerhaft vom Besuch ausgeschlossen werden.
 
-###### § 136 c. Privilegierte Kontakte
+###### § 136[^12] c. Privilegierte Kontakte
 
-Das Recht auf privilegierte Kontakte und Besuche ohne Überwachung gemäss § 121 steht nur der zugelassenen Rechtsvertreterin oder dem zugelassenen Rechtsvertreter, der Vormündin oder dem Vormund sowie schweizerischen Amtspersonen oder konsularischen Vertretungen zu.
+Das Recht auf privilegierte Kontakte und Besuche ohne Überwachung gemäss § 121 steht nur zu:
+
+- a. der zugelassenen Rechtsvertreterin oder dem zugelassenen Rechtsvertreter,
+- b. der Vormundin oder dem Vormund,
+- c. der Beiständin oder dem Beistand gemäss Art. 398 ZGB[^13],
+- d. der durch einen wirksam gewordenen Vorsorgeauftrag beauftragten Person,
+- e. schweizerischen Amtspersonen,
+- f. konsularischen Vertretungen.
 
 # 5. Teil: Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft[^6]
 
@@ -1191,7 +1205,7 @@ Die inhaftierten Personen sind berechtigt, sich selbst zu beschäftigen. Die sel
 
 Das Disziplinarwesen dient zur Aufrechterhaltung der Ordnung und Sicherheit in den Vollzugseinrichtungen.
 
-§§ 153–155.13
+§§ 153–155.[^10]
 
 ###### § 156 Sicherstellung und Beschlagnahmung
 
@@ -1260,9 +1274,9 @@ Für den Vollzug des Arrests können verurteilte Personen in Halbgefangenschaft,
 
 # 7. Teil: Rechtsmittel und Schlussbestimmungen
 
-###### § 167[^12] Rekurs
+###### § 167[^14] Rekurs
 
-Die Anordnungen des Amtes für Justizvollzug und seiner Hauptabteilungen können mit Rekurs nach §§ 19 ff. des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^13] angefochten werden.
+Die Anordnungen des Amtes für Justizvollzug und seiner Hauptabteilungen können mit Rekurs nach §§ 19 ff. des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^15] angefochten werden.
 
 ###### § 168 Abweichungen für Vollzugsversuche
 
@@ -1282,8 +1296,6 @@ Für die Erprobung neuer Vollzugsformen und für Versuche zur Weiterentwicklung 
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-.
-
 [^1]: OS 61, 546; Begründung siehe ABl 2006, 1771.
 [^2]: LS 331.
 [^3]: SR 312.0.
@@ -1295,5 +1307,7 @@ Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 [^9]: SR 311.0.
 [^10]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 789; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 [^11]: Eingefügt durch RRB vom 3. November 2010 (OS 65, 789; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^12]: Fassung gemäss RRB vom 26. Mai 2010 (OS 65, 342; ABl 2010, 1187). In Kraft seit 1. Juli 2010.
-[^13]: LS 175.2.
+[^12]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 603; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^13]: SR 210.
+[^14]: Fassung gemäss RRB vom 26. Mai 2010 (OS 65, 342; ABl 2010, 1187). In Kraft seit 1. Juli 2010.
+[^15]: LS 175.2.
