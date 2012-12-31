@@ -5,49 +5,48 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/247"
 title: "Verordnung des EJPD vom 19. März 2006 über Messanlagen und Messmittel für Flüssigkeiten ausser Wasser (VFlaW)"
 short: "VFlaW"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/247/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-247-20110101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/247/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-247-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung des EJPD
-über Messanlagen für Flüssigkeiten ausser Wasser
+über Messanlagen und Messmittel
+für Flüssigkeiten ausser Wasser1
 
 941.212
 
-vom 19. März 2006 (Stand am 1. Januar 2011)
+vom 19. März 2006 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Justiz- und Polizeidepartement,
-gestützt auf Artikel 9 Absatz 2 des Bundesgesetzes vom 9. Juni 19771
-über das Messwesen
-und die Artikel 5 Absatz 2, 7 Absatz 1, 11 Absatz 2, 24 Absatz 3 und 33
-der Messmittelverordnung vom 15. Februar 20062 (Messmittelverordnung)
-sowie in Ausführung des Abkommens vom 21. Juni 19993 zwischen
-der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft
-über die gegenseitige Anerkennung von Konformitätsbewertungen,
+Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
+gestützt auf die Artikel 5 Absatz 2, 8 Absatz 2, 11 Absatz 2, 24 Absatz 3 und 33 der
+Messmittelverordnung vom 15. Februar 20062 (Messmittelverordnung),3
 verordnet:
-Art. 1
+
+Art. 14
 
 Gegenstand
 
 Diese Verordnung regelt:
 a.
 
-die Anforderungen an Messgeräte für Flüssigkeiten ausser Wasser;
+die Anforderungen an Messanlagen und Messmittel für Flüssigkeiten ausser
+Wasser;
 
 b.
 
-die Verfahren für das Inverkehrbringen dieser Messgeräte;
+die Verfahren für das Inverkehrbringen dieser Messanlagen und Messmittel;
 
 c.
 
-die Verfahren zur Erhaltung der Messbeständigkeit dieser Messgeräte.
+die Verfahren zur Erhaltung der Messbeständigkeit dieser Messanlagen und
+Messmittel.
 
 Art. 2
 
 Geltungsbereich
 
-Dieser Verordnung unterstehen Messgeräte und Messanlagen, die dafür bestimmt
+Dieser Verordnung unterstehen Messmittel5 und Messanlagen, die dafür bestimmt
 sind, Mengen (Volumen oder Masse) von Flüssigkeiten ausser Wasser kontinuierlich
 und dynamisch zu messen.
 Art. 3
@@ -57,40 +56,49 @@ Begriffe
 In dieser Verordnung bedeuten:
 a.
 
-Zähler: Messgerät, das für das kontinuierliche Messen, das Speichern und das
-Anzeigen der Menge einer Flüssigkeit, die den Messwertaufnehmer in einer
-geschlossenen, vollständig gefüllten Leitung durchfliesst, bei Betriebsbedingungen ausgelegt ist;
-
-b.
-
-Rechenwerk: Teil eines Zählers, der die Ausgangssignale des Messwertaufnehmers oder der Messwertaufnehmer und etwaiger verbundener Messgeräte
-aufnimmt und die Messergebnisse anzeigt;
+Zähler: Messmittel, das für das kontinuierliche Messen, das Speichern und
+das Anzeigen der Menge einer Flüssigkeit, die den Messwertaufnehmer in
+einer geschlossenen, vollständig gefüllten Leitung durchfliesst, bei Betriebsbedingungen ausgelegt ist;
 
 AS 2006 1533
 1
-SR 941.20
+Fassung gemäss Ziff. I 7 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen
+im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
 2
 SR 941.210
 3
-SR 0.946.526.81
+Fassung gemäss Ziff. I 7 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen
+im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
+4
+Fassung gemäss Ziff. I 7 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen
+im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
+5
+Ausdruck gemäss Ziff. I 7 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen
+im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183). Die Anpassung wurde im
+ganzen Text vorgenommen.
 
 1
 
 941.212
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+b.
+
+Rechenwerk: Teil eines Zählers, der die Ausgangssignale des Messwertaufnehmers oder der Messwertaufnehmer und etwaiger verbundener Messmittel
+aufnimmt und die Messergebnisse anzeigt;
 
 c.
 
-Verbundenes Messgerät: Messgerät, das mit dem Rechenwerk verbunden ist
+Verbundenes Messmittel: Messmittel, das mit dem Rechenwerk verbunden ist
 und zum Zwecke einer Korrektur oder Umwertung bestimmte für die Flüssigkeit charakteristische Grössen misst.
 
 d.
 
 Mengenumwerter: Teil des Rechenwerks, bestehend aus verbundenen
-Messgeräten, der unter Berücksichtigung der Eigenschaften der Flüssigkeit
+Messmitteln, der unter Berücksichtigung der Eigenschaften der Flüssigkeit
 wie Temperatur oder Dichte, die mittels der betreffenden verbundenen
-Messgeräte ermittelt werden oder in einem Speicher gespeichert sind, automatisch:
+Messmittel ermittelt werden oder in einem Speicher gespeichert sind, automatisch:
 1. das im Messzustand ermittelte Volumen der Flüssigkeit in ein Volumen
 im Basiszustand oder in eine Masse umrechnet, oder
 2. die im Messzustand ermittelte Masse der Flüssigkeit in ein Volumen im
@@ -149,7 +157,7 @@ Anhang 1 der Messmittelverordnung und nach Anhang 2 der vorliegenden Verordnung 
 
 2
 
-Messanlagen für Flüssigkeiten ausser Wasser
+Messanlagen und Messmittel für Flüssigkeiten ausser Wasser. V des EJPD
 
 Art. 7
 
@@ -196,15 +204,16 @@ ein Jahr bei Messanlagen zur Messung verflüssigter Gase, die auf Zisternenwagen
 
 c.
 
-ein Jahr bei Temperaturkompensatoren, Dichtemessgeräten und Zusatzgeräten;
+ein Jahr bei Temperaturkompensatoren, Dichtemessmitteln und Zusatzgeräten;
 
 d.
 
 zwei Jahre bei allen übrigen Messanlagen.
 
-3 Das Bundesamt für Metrologie kann diese Fristen für einzelne Bauarten verlängern
+3 Das Eidgenössische Institut für Metrologie6 kann diese Fristen für einzelne Bau-
 
-oder verkürzen, wenn die messtechnischen Eigenschaften der verwendeten Messgeräte dies erlauben oder verlangen.
+arten verlängern oder verkürzen, wenn die messtechnischen Eigenschaften der
+verwendeten Messmittel dies erlauben oder verlangen.
 4 Ausserhalb des festgelegten Messbereichs gelten die Messanlagen nicht als amtlich
 
 geprüft.
@@ -214,22 +223,28 @@ Pflichten der Verwenderin
 
 Zusätzlich zur Verantwortung nach Artikel 21 Absatz 1 der Messmittelverordnung
 trägt die Verwenderin auch die Verantwortung dafür, dass:
+
+6
+
 a.
 
 die Anweisungen der Herstellerin zum Einbau und zur Inbetriebnahme des
-Messgeräts befolgt werden;
+Messmittels befolgt werden;
 
 b.
 
-die Messgeräte in Stand gehalten werden und die der Abnützung, Alterung
+die Messmittel in Stand gehalten werden und die der Abnützung, Alterung
 und Verschmutzung unterworfenen Teile periodisch revidiert werden.
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 3
 
 941.212
 Art. 10
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Fehlergrenzen bei Kontrollen
 
@@ -240,7 +255,7 @@ Art. 11
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Dezember 19864 über Messapparate für Flüssigkeiten ausser
+Die Verordnung vom 1. Dezember 19867 über Messapparate für Flüssigkeiten ausser
 Wasser wird aufgehoben.
 Art. 12
 
@@ -260,7 +275,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 30. Oktober 2006 in Kraft.
 
-4
+7
 
 4
 
@@ -268,40 +283,39 @@ Diese Verordnung tritt am 30. Oktober 2006 in Kraft.
 
 941.212
 
-Messanlagen für Flüssigkeiten ausser Wasser
+Messanlagen und Messmittel für Flüssigkeiten ausser Wasser. V des EJPD
 
 Anhang 1
 (Art. 5 Abs. 1)
 
 Umrechnungstabellen für flüssige Brenn- und Treibstoffe
 
-5
+8
 
-6
+9
 
 –
 
-Recommandation Internationale OIML5 R 63: Tables de mesure du pétrole,
+Recommandation Internationale OIML8 R 63: Tables de mesure du pétrole,
 (1994);
 
 –
 
-Internationale Norm ISO 91-1:19926: Mineralölmesstafeln;
+Internationale Norm ISO 91-1:19929: Mineralölmesstafeln;
 Teil 1: Auf Bezugstemperatur von 15 °C und 60 °F basierende Tafeln.
 
-OIML: Organisation Internationale de Métrologie Légale. Auskunft über
-OIML-Empfehlungen erteilt das Bundesamt für Metrologie (METAS),
-3003 Bern-Wabern.
+OIML: Organisation Internationale de Métrologie Légale. Auskunft über OIMLEmpfehlungen erteilt das Eidgenössische Institut für Metrologie (METAS), 3003
+Bern-Wabern.
 Auskunft über die in diesem Anhang aufgeführten Normen erteilt die Schweizerische
-Normenvereinigung (SNV), Bürglistrasse 29, 8400 Winterthur.
+Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
 5
 
 941.212
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 27
+Anhang 210
 (Art. 6)
 
 Spezifische Anforderungen an Messanlagen für Flüssigkeiten
@@ -328,7 +342,7 @@ Kleinste Flüssigkeitsmenge, für die die Messung mit der Messanlage messtechnis
 zulässig ist.
 Direktanzeige
 Anzeige des Volumens oder der Masse, das bzw. die der Messgrösse entspricht, für
-deren Messung das Messgerät physikalisch geeignet ist.
+deren Messung das Messmittel physikalisch geeignet ist.
 Die Direktanzeige kann mittels eines Mengenumwerters in eine andere Grösse
 umgewertet werden.
 Messanlage mit Unterbrechungsmöglichkeit
@@ -337,7 +351,7 @@ kann.
 Durchflussbereich
 Bereich zwischen dem Mindestdurchfluss Qmin und dem Höchstdurchfluss Qmax.
 
-7
+10
 
 6
 
@@ -346,14 +360,12 @@ seit 1. Jan. 2011 (AS 2010 4595).
 
 941.212
 
-Messanlagen für Flüssigkeiten ausser Wasser
+Messanlagen und Messmittel für Flüssigkeiten ausser Wasser. V des EJPD
 
 B
-
-Messtechnische Anforderungen
-
 1
 
+Messtechnische Anforderungen
 Nennbetriebsbedingungen
 
 1.1
@@ -419,12 +431,6 @@ der Gleichspannungsversorgung.
 
 Die Herstellerin muss den Basiszustand für umgewertete Mengen angeben.
 
-7
-
-941.212
-
-Handel
-
 2
 
 Fehlergrenzen
@@ -433,6 +439,13 @@ Fehlergrenzen
 
 Für Mengen von mindestens 2 L lauten die Fehlergrenzen für Anzeigen wie
 folgt:
+
+7
+
+941.212
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 Tabelle 2
 Genauigkeitsklasse
 
@@ -484,11 +497,6 @@ das Vierfache des Wertes der Tabelle 2, bezogen auf 0,1 L
 
 0,1 L ≤ V < 0,2 L das Vierfache des Wertes der Tabelle 2
 0,2 L ≤ V < 0,4 L das Doppelte des Wertes der Tabelle 2, bezogen auf 0,4 L
-
-2.3
-
-2.4.1
-
 0,4 L ≤ V < 1 L
 
 das Doppelte des Wertes der Tabelle 2
@@ -497,10 +505,15 @@ das Doppelte des Wertes der Tabelle 2
 
 der Wert der Tabelle 2, bezogen auf 2 L
 
+2.3
+
 Unabhängig von der Messmenge wird der Absolutbetrag der Fehlergrenze
 durch den grösseren der beiden folgenden Werte angegeben:
 – der Absolutbetrag der in Tabelle 2 oder 3 angegebenen Fehlergrenzen;
 – der Absolutbetrag der Fehlergrenzen für die kleinste Messmenge Emin.
+
+2.4.1
+
 Für kleinste Messmengen ab 2 L gelten die folgenden Bedingungen:
 Bedingung 1
 Emin erfüllt die Bedingung: Emin  2×R, wobei R der kleinste Teilungswert der
@@ -513,15 +526,9 @@ wobei gilt:
 
 2.4.2
 
-8
-
 Für kleinste Messmengen unter 2 L gilt Bedingung 1 der Ziffer 2.4.1, und Emin
 ist gleich dem Doppelten des in Tabelle 3 festgelegten Wertes, der sich auf
 Tabelle 2 Buchstabe A bezieht.
-
-941.212
-
-Messanlagen für Flüssigkeiten ausser Wasser
 
 2.5
 
@@ -529,7 +536,13 @@ Umgewertete Anzeige
 Im Falle einer umgewerteten Anzeige gelten die Fehlergrenzen in Tabelle 2
 Buchstabe A.
 
+8
+
+Messanlagen und Messmittel für Flüssigkeiten ausser Wasser. V des EJPD
+
 2.6
+
+941.212
 
 Mengenumwerter
 Die auf einen Mengenumwerter zurückzuführenden Fehlergrenzen bei
@@ -539,8 +552,8 @@ Teile von Umwertern, die getrennt geprüft werden können:
 a. Rechenwerk:
 Auf Rechenwerke anwendbare positive oder negative Fehlergrenzen für
 die Anzeigen von Flüssigkeitsmengen betragen ein Zehntel der Fehlergrenzen nach Tabelle 2 Buchstabe A.
-b. Verbundene Messgeräte:
-Die Genauigkeit verbundener Messgeräte muss mindestens die Werte in
+b. Verbundene Messmittel:
+Die Genauigkeit verbundener Messmittel muss mindestens die Werte in
 Tabelle 4 erreichen:
 Tabelle 4
 Fehlergrenzen
@@ -600,24 +613,19 @@ Eine elektromagnetische Störgrösse darf sich auf eine Messanlage nur soweit
 auswirken, dass:
 – die Veränderung des Messergebnisses nicht höher ausfällt als der
 Grenzwert nach Ziffer 3.2;
+– die Anzeige des Messergebnisses eine kurzzeitige Änderung zeigt, die
+nicht als Messergebnis interpretiert, gespeichert oder übertragen werden
+kann; oder
+– die Veränderung des Messergebnisses höher ausfällt als der Grenzwert,
+wobei es dann möglich sein muss, an der Messanlage das unmittelbar vor
 
 9
 
 941.212
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-–
-
-die Anzeige des Messergebnisses eine kurzzeitige Änderung zeigt, die
-nicht als Messergebnis interpretiert, gespeichert oder übertragen werden
-kann; oder
-die Veränderung des Messergebnisses höher ausfällt als der Grenzwert,
-wobei es dann möglich sein muss, an der Messanlage das unmittelbar vor
 dem Auftreten des Grenzwertes erfasste Messergebnis wiederherzustellen und den Flüssigkeitsstrom zu unterbrechen.
-
-–
-
 3.2
 
 Der Grenzwert ist der jeweils grössere der folgenden Werte: ein Fünftel der
@@ -663,18 +671,12 @@ kleinsten Messmenge ist.
 
 5.4
 
-Messgeräte für Direktverkäufe
+Messmittel für Direktverkäufe
 
 5.4.1
 
 Eine Messanlage für Direktverkäufe muss mit einer Einrichtung zur Nullstellung der Anzeige ausgestattet sein. Eine Umleitung der gemessenen
 Menge darf nicht möglich sein.
-
-10
-
-Messanlagen für Flüssigkeiten ausser Wasser
-
-941.212
 
 5.4.2
 
@@ -685,6 +687,12 @@ angezeigt werden, bis alle von dem Vorgang betroffenen Parteien das Messergebnis
 
 Messanlagen für Direktverkäufe müssen eine Unterbrechungsmöglichkeit
 bieten.
+
+10
+
+Messanlagen und Messmittel für Flüssigkeiten ausser Wasser. V des EJPD
+
+941.212
 
 5.4.4
 
@@ -725,7 +733,9 @@ einer Vorrichtung, die den Durchfluss im Moment des Ausfalls der Hauptstromverso
 7
 
 Inbetriebnahme
+
 Tabelle 5
+
 Genauigkeitsklasse
 
 Arten von Messanlagen
@@ -742,20 +752,9 @@ genannt werden, insbesondere:
 – Treibstoffzapfanlagen (ausser Flüssiggas);
 – Messanlagen auf Strassentankwagen für Flüssigkeiten mit
 niedriger Viskosität (≤ 20 mPa·s);
-– Messanlagen zur Be- oder Entladung von Schiffen,
-Kesselwagen und Tankwagena;
+– Messanlagen zur Be- oder Entladung von Schiffen, Kesselwagen und Tankwagena;
 – Messanlagen für Milch;
 – Messanlagen zur Betankung von Flugzeugen.
-
-11
-
-941.212
-
-Handel
-
-Genauigkeitsklasse
-
-Arten von Messanlagen
 
 1,0
 
@@ -765,10 +764,19 @@ Messanlagen, die üblicherweise zur Klasse 0,3 oder 0,5 gehören,
 jedoch für Flüssigkeiten verwendet werden:
 – deren Temperatur kleiner als –10 °C oder grösser als +50 °C
 ist;
+11
+
+941.212
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+Genauigkeitsklasse
+
+Arten von Messanlagen
+
 – deren Viskosität höher als 1000 mPa·s ist;
 – deren maximaler Volumendurchfluss nicht höher als 20 L/h
 ist.
-
 1,5
 
 Messanlagen für verflüssigtes Kohlendioxid;
@@ -777,19 +785,17 @@ gemessen bei einer Temperatur unter –10 °C
 (ausser kryogene Flüssigkeiten).
 
 2,5
+a
+
+8
 
 Messanlagen für kryogene Flüssigkeiten
 (Temperaturen unter –153 °C).
-
-a
-
 Messanlagen zur Be- oder Entladung von Schiffen, Kesselwagen und Tankwagen,
 die zur Erhebung von Verbrauchsteuern auf Mineralöle verwendet werden, dürfen
 auch der Genauigkeitsklasse 0,3 angehören.
 Die Herstellerin kann jedoch für einen bestimmten Messanlagentyp eine bessere
 Genauigkeit angeben.
-
-8
 
 Masseinheiten
 Die Anzeige der gemessenen Menge muss in ml, cm3, L bzw. l, m3, g, kg oder
