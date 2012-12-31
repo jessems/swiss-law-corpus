@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.1"
 title: "Gesetz über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/123997/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/124010/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22285"
 format: "pdf"
 ---
@@ -594,15 +594,14 @@ collaboratrices des autorités judiciaires et du Ministère public sont régis p
 8.1 Cour suprême
 Art. 35
 Statut, siège et structure
-1 La Cour suprême est l’autorité judiciaire suprême du canton en matière civile et en matière pénale
+1 La Cour suprême est l'autorité judiciaire suprême du canton en matière civile et en matière pénale
 
 conformément au régime légal des compétences. Son siège est à Berne.
 2 Elle se compose de la Section civile et de la Section pénale.
-3 Le Tribunal de commerce, l’autorité de surveillance en matière de poursuite et de faillite ainsi que la
+3 Le Tribunal de commerce, l'autorité de surveillance en matière de poursuite et de faillite ainsi que le
 
-Commission de recours en matière de privation de liberté à des fins d’assistance font partie de la Section
-civile.
-4 L’autorité de surveillance des avocats et la commission des examens d’avocat sont rattachées
+Tribunal de la protection de l'enfant et de l'adulte [Teneur du 1. 2. 2012] font partie de la Section civile.
+4 L'autorité de surveillance des avocats et la commission des examens d'avocat sont rattachées
 
 administrativement à la Cour suprême.
 Art. 36
@@ -620,6 +619,7 @@ représente en outre la Cour suprême vis-à-vis des tiers.
 3 Sa suppléance est assurée par un vice-président ou une vice-présidente.
 
 Art. 38
+
 Plénum
 1 Les juges à titre principal constituent le plénum.
 2 Il incombe au plénum
@@ -627,19 +627,19 @@ Plénum
 a
 
 de fixer les principes applicables aux juridictions civile et pénale et à la juridiction des mineurs
-ainsi que d’approuver la stratégie de la Cour suprême et la conception sur la surveillance et le
+ainsi que d'approuver la stratégie de la Cour suprême et la conception sur la surveillance et le
 controlling;
 
 b
 
-d’édicter des règlements, en particulier sur l’organisation et l’administration de la Cour suprême
+d'édicter des règlements, en particulier sur l'organisation et l'administration de la Cour suprême
 ainsi que sur la surveillance;
 
 c
 
-d’affecter les juges aux sections, au Tribunal de commerce, à l’autorité de surveillance en
-matière de poursuite et de faillite et à la Commission de recours en matière de privation de liberté
-à des fins d’assistance;
+d'affecter les juges aux sections, au Tribunal de commerce, à l'autorité de surveillance en matière
+de poursuite et de faillite et au Tribunal de la protection de l'enfant et de l'adulte [Teneur du 1. 2.
+2012];
 
 d
 
@@ -647,8 +647,8 @@ de désigner les présidents et présidentes des sections;
 
 e
 
-de nommer les membres de l’autorité de surveillance des avocats et de la commission des
-examens d’avocat;
+de nommer les membres de l'autorité de surveillance des avocats et de la commission des
+examens d'avocat;
 
 f
 
@@ -662,26 +662,26 @@ création de postes à temps partiel;
 
 h
 
-d’approuver les objectifs de prestation, le budget, le plan intégré «mission-financement» et le
-rapport de gestion à l’intention de la Direction de la magistrature;
+d'approuver les objectifs de prestation, le budget, le plan intégré «mission-financement» et le
+rapport de gestion à l'intention de la Direction de la magistrature;
 
 i
 
-d’engager le secrétaire général ou la secrétaire générale ainsi que de désigner son suppléant ou
+d'engager le secrétaire général ou la secrétaire générale ainsi que de désigner son suppléant ou
 sa suppléante;
 
 k
 
-d’engager le ou la responsable des ressources ainsi que de désigner son suppléant ou sa
+d'engager le ou la responsable des ressources ainsi que de désigner son suppléant ou sa
 suppléante;
 
 l
 
 de statuer sur les modifications apportées au cours de la période de fonction au taux
-d’occupation des juges de la Cour suprême, avec l’accord des titulaires et pour autant que le
-nombre total de pourcentages de postes n’augmente pas;
+d'occupation des juges de la Cour suprême, avec l'accord des titulaires et pour autant que le
+nombre total de pourcentages de postes n'augmente pas;
 
-m d’octroyer le brevet d’avocat.
+m d'octroyer le brevet d'avocat.
 Art. 39
 Directoire
 1 Le directoire de la Cour suprême se compose
@@ -814,23 +814,39 @@ Président ou présidente de section
 1 Le président ou la présidente d’une section dirige cette dernière et est responsable de l’attribution des
 
 cas ainsi que de l’équilibre de la charge de travail.
+
 2 Il ou elle décide du recours à des membres suppléants.
 3 Il ou elle exerce simultanément la fonction de vice-président ou de vice-présidente de la Cour suprême.
 4 Un greffier ou une greffière en chef ainsi qu’un chef ou une cheffe de chancellerie lui sont adjoints.
 
 Art. 45
 Autorité appelée à statuer
-1 Sauf dispositions contraires de la loi, l’autorité appelée à statuer se compose de trois juges.
+1 Sauf dispositions contraires de la loi, l'autorité appelée à statuer se compose de trois juges.
 2 Les jugements du Tribunal de commerce sont rendus par trois juges, dont deux juges spécialisés.
 
-Lorsque toutes les parties le requièrent dans l’échange des mémoires ou sur ordre du juge instructeur ou
+Lorsque toutes les parties le requièrent dans l'échange des mémoires ou sur ordre du juge instructeur ou
 de la juge instructrice, un second membre juriste et un troisième juge spécialisé ou une troisième juge
 spécialisée participent au jugement. Le président ou la présidente ordonne les mesures provisionnelles
 requises avant litispendance.
-3 Les jugements de la Commission de recours en matière de privation de liberté à des fins d’assistance
+3 Les jugements du Tribunal de la protection de l'enfant et de l'adulte sont en règle générale rendus par
 
-sont rendus par trois juges, dont deux juges spécialisés.
-4 Les demandes de révocation de membres d’autorité à titre principal sont traitées par la Section civile
+trois juges, dont deux juges spécialisés. Il est possible de renoncer à faire appel aux juges spécialisés
+lorsque les faits sont établis ou qu'aucune question spécifique à une discipline ne se pose. Dans ce cas, la
+décision appartient [Teneur du 1. 2. 2012]
+a
+
+au président ou à la présidente, qui connaît en tant que juge unique des recours contre
+1. les décisions et décisions sur recours incidentes, y compris en matière d'assistance
+judiciaire gratuite,
+2. les décisions et décisions sur recours d'irrecevabilité,
+3. les décisions et décisions sur recours ordonnant la radiation du rôle;
+
+b
+
+à une autorité appelée à statuer composée de trois juges à titre principal dans tous les autres
+cas.
+
+4 Les demandes de révocation de membres d'autorité à titre principal sont traitées par la Section civile
 
 dans une composition de cinq juges.
 5 En cas de besoin, les juges sont tenus de se prêter main-forte.
@@ -869,6 +885,7 @@ la Cour des affaires de langue française.
 
 Art. 48
 Election et éligibilité
+
 1 Le Grand Conseil élit les juges de chaque cour du Tribunal administratif.
 2 Il élit en outre, pour le Tribunal arbitral des assurances sociales, deux à cinq représentants ou
 
@@ -1053,6 +1070,7 @@ Cours
 1 Les cours sont compétentes pour connaître des litiges déférés au Tribunal administratif selon la
 
 répartition suivante:
+
 a
 
 La Cour des assurances sociales connaît de tous les litiges découlant du droit des assurances
@@ -1077,7 +1095,6 @@ déterminées à une autre cour.
 4 Elles désignent un suppléant ou une suppléante à leur président ou présidente et décident de leur
 
 organisation par voie de règlement.
-
 5 En cas de besoin, les juges sont tenus de prêter main-forte aux juges des autres cours. Ils peuvent être
 
 détachés dans une autre cour pour des affaires déterminées.
@@ -1218,7 +1235,6 @@ présidents ou présidentes de tribunal ainsi que de membres suppléants.
 2 Il se trouve au siège du Tribunal régional de Berne-Mittelland, dont il utilise l’infrastructure.
 
 Art. 64
-
 Juge en chef
 1 La Cour suprême désigne le ou la juge en chef du Tribunal pénal économique. La personne désignée
 
@@ -1264,6 +1280,7 @@ Seeland en qualité de présidents ou de présidentes de tribunal.
 
 parviennent pas à s’entendre, le directoire de la Cour suprême tranche.
 9.4 Commission des recours en matière fiscale
+
 Art. 69
 Composition, siège et structure
 1 Il existe pour l’ensemble du territoire cantonal une Commission des recours en matière fiscale. Son
@@ -1278,7 +1295,6 @@ nombre identique de juges spécialisés.
 Art. 70
 Autorité appelée à statuer
 1 Les juges à titre principal président les chambres. Ils se suppléent mutuellement.
-
 2 Les juges spécialisés ne sont pas rattachés à une chambre en particulier. Leur affectation est décidée
 
 par le ou la juge à titre principal selon les besoins.
@@ -1412,6 +1428,7 @@ présidente et de juges spécialisés.
 3 En cas de besoin, le Tribunal administratif peut nommer un président ou une présidente extraordinaire.
 
 Art. 79
+
 Autorité appelée à statuer
 La Commission des améliorations foncières statue dans une composition de trois juges. L’autorité
 appelée à statuer se compose du président ou de la présidente, ou du vice-président ou de la viceprésidente, qui dirige les débats, et de deux juges spécialisés.
@@ -1490,6 +1507,7 @@ régionaux fixent les détails.
 fonction dans la région concernée. La personne désignée l’est pour trois ans et peut être reconduite dans
 sa fonction. Les présidents et présidentes de tribunal du tribunal régional concerné soumettent une
 proposition à la Cour suprême.
+
 5 Les présidents et présidentes de tribunal du tribunal régional concerné désignent le juge en chef
 
 suppléant ou la juge en chef suppléante, le greffier ou la greffière en chef ainsi que le ou la responsable
@@ -1506,7 +1524,6 @@ leur région et rendent les autres décisions qui leur incombent de par la loi.
 3 S’il n’est possible d’atteindre ni les juges régionaux des mesures de contrainte ni leurs suppléants ou
 
 suppléantes, un autre président ou une autre présidente de tribunal de la région judiciaire concernée les
-
 remplace.
 10.4 Autorités régionales de conciliation
 Art. 84
@@ -1550,6 +1567,7 @@ d’autre part.
 
 à ferme agricoles, l’autorité de conciliation se compose d’un président ou d’une présidente, ainsi que d’un
 représentant ou d’une représentante des locataires d’une part et des bailleurs d’autre part.
+
 4 Dans les litiges relevant de la loi sur l’égalité, l’autorité de conciliation statue dans une composition de
 
 cinq membres. L’autorité appelée à statuer se compose d’un président ou d’une présidente et d’une
@@ -1705,6 +1723,7 @@ s’écarter de cette réglementation.
 Art. 97
 Greffiers et greffières des tribunaux des mineurs
 Les greffiers et greffières en fonction dans un tribunal des mineurs au moment de l’entrée en vigueur de la
+
 présente loi sont éligibles à la charge de procureur ou de procureure des mineurs.
 Art. 98
 Budget du premier exercice
@@ -1713,29 +1732,30 @@ vigueur de la présente loi est préparé et adopté par les autorités compéte
 de même du premier plan intégré «mission-financement» qui est soumis au Grand Conseil en même
 temps que ce budget.
 Art. 99
-Modification d’actes législatifs
+Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
-
 1. Loi du 5 mai 1980 sur les droits politiques (LDP) [RSB 141.1]
-2. Loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (Loi
-d’organisation, LOCA) [RSB 152.01]
+2. Loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (Loi
+d'organisation, LOCA) [RSB 152.01]
 3. Loi du 19 février 1986 sur la protection des données (LCPD) [RSB 152.04]
 4. Loi du 28 mars 2006 sur les préfets et les préfètes (LPr) [RSB 152.321]
 5. Loi du 16 septembre 2004 sur le personnel (LPers) [RSB 153.01]
 6.. Loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21]
 7. Loi du 16 mars 1998 sur les communes (LCo) [RSB 170.11]
-8. Loi du 22 novembre 1989 sur la privation de liberté à des fins d’assistance et sur d’autres
-mesures de l’assistance personnelle (LPLA) [RSB 213.316]
-9. Loi du 25 juin 2003 sur l’exécution des peines et mesures (LEPM) [RSB 341.1]
+8. Loi du 22 novembre 1989 sur la privation de liberté à des fins d'assistance et sur d'autres
+mesures de l'assistance personnelle (LPLA) [Abrogée par L du 1. 2. 2012 sur la protection de
+l'enfant et de l'adulte (LPEA), RSB 213.316]
+
+9. Loi du 25 juin 2003 sur l'exécution des peines et mesures (LEPM) [RSB 341.1]
 10. Loi du 26 mars 2002 sur le pilotage des finances et des prestations (LFP) [RSB 620.0]
 11. Loi du 23 novembre 1999 sur la Commission des recours en matière fiscale (LCRF) [RSB
 661.611]
 
-12. Loi du 3 octobre 1965 sur l’expropriation [RSB 711.0]
+12. Loi du 3 octobre 1965 sur l'expropriation [RSB 711.0]
 13. Loi cantonale du 27 mars 2006 sur la circulation routière [RSB 761.11]
-14. Loi du 16 novembre 1989 sur la protection de l’air (LPAir) [RSB 823.1]
-15. Loi du 6 juin 2000 portant introduction des lois fédérales sur l’assurance-maladie, sur
-l’assurance-accidents et sur l’assurance militaire (LiLAMAM) ) [RSB 842.11]
+14. Loi du 16 novembre 1989 sur la protection de l'air (LPAir) [RSB 823.1]
+15. Loi du 6 juin 2000 portant introduction des lois fédérales sur l'assurance-maladie, sur
+l'assurance-accidents et sur l'assurance militaire (LiLAMAM) ) [RSB 842.11]
 16. Loi du 16 juin 1997 sur la procédure des améliorations foncières et forestières (LPAF) [RSB
 913.1]
 
@@ -1751,6 +1771,7 @@ Art. 101
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
 Berne, le 11 juin 2009
+
 Au nom du Grand Conseil,
 la présidente: Bornoz Flück
 le chancelier: Nuspliger
@@ -1765,7 +1786,6 @@ Article 99, chiffre 4 (modifications de la loi du 28 mars 2006 sur les préfets 
 152.321])
 ACE no 591 du 21 avril 2010 (ROB 10–44)
 Entrée en vigueur de la réorganisation de l'administration de la justice et des tribunaux
-
 1. Loi du 11 juin 2009 sur l'organisation des autorités judiciaires et du Ministère public
 (LOJM)
 1.1 La loi du 11 juin 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM)
@@ -1782,3 +1802,6 @@ LOJM (loi du 19 février 1986 sur la protection des données [LCPD; RSB 152.04])
 Appendice
 11.6.2009 L
 ROB 09–147; en vigueur dès le 1. 1. 2010 et le 1. 1. 2011
+Modification
+1.2.2012 L
+ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en vigueur dès le 1. 1. 2013
