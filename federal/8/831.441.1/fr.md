@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543"
 title: "Ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2)"
 short: "OPP 2"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ survivants et invalidité
 831.441.1
 
 (OPP 2)
-du 18 avril 1984 (Etat le 1er janvier 2012)
+du 18 avril 1984 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 97, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance
@@ -398,8 +398,8 @@ Montant minimal du salaire assuré
 
 1 Pour les personnes qui sont assurées obligatoirement selon l’art. 2 LPP et qui
 
-perçoivent d’un même employeur un salaire AVS supérieur à 20 880 francs, un
-montant de 3480 francs au moins doit être assuré.17
+perçoivent d’un même employeur un salaire AVS supérieur à 21 060 francs, un
+montant de 3510 francs au moins doit être assuré.17
 2 Le salaire assuré minimal prévu à l’al. 1 est aussi valable pour l’assurance obliga-
 
 toire des personnes pour lesquelles les montants-limites ont été réduits conformément à l’art. 4.
@@ -436,15 +436,15 @@ Francs
 Nouveaux montants
 Francs
 
-20 520
-23 940
-82 080
-3 420
-
 20 880
 24 360
 83 520
 3 480
+
+21 060
+24 570
+84 240
+3 510
 
 16
 17
@@ -454,13 +454,13 @@ Francs
 
 Introduit parle ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4279 4653).
-Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 4587).
-Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4279 4653).
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6347).
+Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4279 4653).
 RS 831.20
-Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 4587).
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6347).
 
 7
 
@@ -594,7 +594,8 @@ Introduit par le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv.
 (RO 2004 4279 4653).
 Nouvelle teneur selon le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 3435).
-Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996 (RO 1996 3452).
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 3452).
 RS 831.42
 
 9
@@ -745,7 +746,8 @@ traité, à la fin des rapports de travail, selon les art. 3 à 5 LFLP42.
 
 Voir aussi les disp. fin. mod. 18 août 2004, à la fin du présent texte.
 RS 831.42
-Nouvelle teneur de la parenthèse selon le ch. I de l’O du 9 déc. 1996 (RO 1996 3452).
+Nouvelle teneur de la parenthèse selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le
+1er janv. 1997 (RO 1996 3452).
 Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4279 4653).
 RS 831.42
@@ -806,16 +808,19 @@ versement des prestations.
 12
 
 RS 831.42
-Nouvelle teneur de la parenthèse selon le ch. I de l’O du 9 déc. 1996 (RO 1996 3452).
-Parenthèse abrogée par le ch. I de l’O du 9 déc. 1996 (RO 1996 3452).
+Nouvelle teneur de la parenthèse selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le
+1er janv. 1997 (RO 1996 3452).
+Parenthèse abrogée par le ch. I de l’O du 9 déc. 1996, avec effet au 1er janv. 1997
+(RO 1996 3452).
 Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4279 4653).
-Introduite par le ch. I de l’O du 24 mars 2004 (RO 2004 1709).
+Introduite par le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avril 2004
+(RO 2004 1709).
 RS 831.42
 RS 831.425
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
+de cette mod. dans tout le texte.
 
 831.441.1
 
@@ -2050,11 +2055,13 @@ Nouvelle teneur selon le ch. I de l’O des 10 et 22 juin 2011, avec effet au 1e
 (RO 2011 3435).
 RS 831.42
 Nouvelle teneur selon le ch. I de l’O du 24 avril 1996, en vigueur depuis le
-1er juillet 1996 (RO 1996 1494).
+1er juil. 1996 (RO 1996 1494).
 Nouvelle teneur selon le ch. I de l’O du 24 avril 1996, en vigueur depuis le
-1er juillet 1996 (RO 1996 1494).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004 (RO 2004 1709).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004 (RO 2004 1709).
+1er juil. 1996 (RO 1996 1494).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2004 , en vigueur depuis le 1er avril 2004
+(RO 2004 1709).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avril 2004
+(RO 2004 1709).
 
 831.441.1
 
@@ -2088,6 +2095,16 @@ Frais d’administration
 1 Les frais d’administration suivants doivent être indiqués dans le compte d’exploi-
 
 tation:
+
+123
+124
+125
+126
+127
+128
+129
+130
+
 a.
 
 les coûts de l’administration générale;
@@ -2111,25 +2128,15 @@ les honoraires de l’organe de révision et de l’expert en matière de prévo
 f.
 
 les émoluments des autorités de surveillance.130
-
-2 Les frais d’administration doivent être indiqués conformément aux recommanda-
-
-tions comptables Swiss GAAP RPC 26.
-123
-124
-125
-126
-127
-128
-129
-130
-
 Commande: Editions SKV, Hans Huber-Strasse 4, case postale 687, 8027 Zurich;
 www.verlagskv.ch.
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004 (RO 2004 1709).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avril 2004
+(RO 2004 1709).
 RS 220
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004 (RO 2004 1709).
-Introduit par le ch. I de l’O du 24 mars 2004 (RO 2004 1709).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avril 2004
+(RO 2004 1709).
+Introduit par le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avril 2004
+(RO 2004 1709).
 Introduite par le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 3435).
 Introduite par le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012
@@ -2143,6 +2150,9 @@ Introduite par le ch. I de l’O des 10 et 22 juin 2011, avec effet au 1er janv.
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
+2 Les frais d’administration doivent être indiqués conformément aux recommanda-
+
+tions comptables Swiss GAAP RPC 26.
 3 Si les frais de gestion de la fortune pour un ou plusieurs placements ne peuvent être
 
 indiqués, le montant de la fortune investie dans ces placements figure séparément
@@ -2199,29 +2209,25 @@ informations visées à l’art. 48b qui les concernent.
 2 La commission de prévoyance communique par écrit aux assurés qui le demandent
 
 les informations concernant la caisse de pensions affiliée.
-Art. 48d135
-131
-132
-133
-134
-135
 
-32
+131
 
 Introduit par le ch. I de l’O des 10 et 22 juin 2011, avec effet au 1er janv. 2012
 (RO 2011 3435).
-Introduite par le ch. I de l’O du 24 mars 2004 (RO 2004 1709).
-Nouvelle teneur selon le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le
+132 Introduite par le ch. I de l’O du 24 mars 2004 , en vigueur depuis le 1er avril 2004
+(RO 2004 1709).
+133 Nouvelle teneur selon le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 3435).
-Nouvelle teneur selon le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le
+134 Nouvelle teneur selon le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 3435).
-Abrogé par le ch. I de l’O des 10 et 22 juin 2011, avec effet au 1er janv. 2012
-(RO 2011 3435).
+
+32
 
 831.441.1
 
 OPP 2
 
+Art. 48d135
 Art. 48e136
 
 Réserves de fluctuation et autres réserves
@@ -2260,18 +2266,12 @@ de telles institutions, dans le cadre de l’examen visé à l’art. 13 de l’
 gestion, au sein de l’administration, ou dans la gestion de fortune doivent être
 annoncés immédiatement à l’autorité de surveillance compétente. Celle-ci peut
 examiner l’intégrité et la loyauté des personnes concernées.
-Art. 48h
 
-Prévention des conflits d’intérêts
-(art. 51b, al. 2, LPP)
+135
 
-1 Les personnes externes chargées de la gestion ou de la gestion de la fortune et les
-ayants droit économiques des entreprises chargées de ces tâches ne peuvent pas être
-membres de l’organe suprême de l’institution.
-
-136
-
-Introduit parle ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
+Abrogé par le ch. I de l’O des 10 et 22 juin 2011, avec effet au 1er janv. 2012
+(RO 2011 3435).
+136 Introduit parle ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4279 4653).
 137 Introduite par le ch. I de l’O du 18 août 2004 (RO 2004 4279 4653). Nouvelle teneur
 selon le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er août 2011
@@ -2282,8 +2282,17 @@ selon le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er août 2
 
 831.441.1
 
+Art. 48h
+
 Assurance-vieillesse et survivants, assurance-invalidité
 
+Prévention des conflits d’intérêts
+(art. 51b, al. 2, LPP)
+
+1 Les personnes externes chargées de la gestion ou de la gestion de la fortune et les
+
+ayants droit économiques des entreprises chargées de ces tâches ne peuvent pas être
+membres de l’organe suprême de l’institution.
 2 Les contrats de gestion de fortune, d’assurance et d’administration passés par
 
 l’institution pour la mise en œuvre de la prévoyance professionnelle doivent pouvoir
@@ -2338,17 +2347,16 @@ tout autre avantage financier en rapport avec l’exercice de leur activité pou
 
 voyance fournissent, dès le premier contact avec leur client, des informations sur la
 nature et l’origine de toutes les indemnités qu’elles ont reçues pour leur activité de
-courtage. Les modalités de l’indemnisation sont impérativement réglées dans une
-convention, qui est remise à l’institution de prévoyance et à l’employeur. Il est
-interdit de verser ou d’accepter d’autres indemnités en fonction du volume des
-affaires, de leur croissance ou des dommages subis.
-
 34
 
 831.441.1
 
 OPP 2
 
+courtage. Les modalités de l’indemnisation sont impérativement réglées dans une
+convention, qui est remise à l’institution de prévoyance et à l’employeur. Il est
+interdit de verser ou d’accepter d’autres indemnités en fonction du volume des
+affaires, de leur croissance ou des dommages subis.
 Art. 48l
 
 Déclaration
@@ -2404,24 +2412,22 @@ l’institution de prévoyance;
 
 c.141 prendre les mesures organisationnelles appropriées pour l’application des
 art. 48f à 48l.
-d.
-
-définir les exigences auxquelles doivent satisfaire les personnes et les institutions qui placent ou qui gèrent la fortune de l’institution de prévoyance.
-
 139
 
 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4651).
 140 Introduit par le ch. I de l’O du 24 avril 1996 (RO 1996 1494). Nouvelle teneur selon le
 ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4651).
-141 Nouvelle teneur selon le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 3435).
 
 35
 
 831.441.1
 
+d.
+
 Assurance-vieillesse et survivants, assurance-invalidité
+
+définir les exigences auxquelles doivent satisfaire les personnes et les institutions qui placent ou qui gèrent la fortune de l’institution de prévoyance.
 
 3 Lorsqu’il édicte les prescriptions selon l’al. 2, let. c et d, l’organe suprême peut se
 
@@ -2462,21 +2468,27 @@ Rendement
 
 L’institution de prévoyance doit tendre à un rendement correspondant aux revenus
 réalisables sur le marché de l’argent, des capitaux et des immeubles.
-
+141
 142
 143
-
-Nouvelle teneur selon le ch. I de l’O du 20 mars 2000 (RO 2000 1265).
-Introduit par le ch. I de l’O du 24 avril 1996 (RO 1996 1494). Nouvelle teneur selon le
-ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4651).
-144 Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4651).
-145 Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4651).
-146 Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4651).
+144
+145
+146
 
 36
+
+Nouvelle teneur selon le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 3435).
+Nouvelle teneur selon le ch. I de l’O du 20 mars 2000, en vigueur depuis le 1er avril 2000
+(RO 2000 1265).
+Introduit par le ch. I de l’O du 24 avril 1996 (RO 1996 1494). Nouvelle teneur selon le
+ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4651).
+Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4651).
+Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4651).
+Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4651).
 
 831.441.1
 
@@ -2698,10 +2710,10 @@ totale de l’institution de prévoyance.
 directs lorsqu’elles remplissent les conditions selon les al. 2 et 3.
 
 152
-153
 
-Nouvelle teneur selon le ch. I de l’O du 20 mars 2000 (RO 2000 1265).
-Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 20 mars 2000, en vigueur depuis le 1er avril 2000
+(RO 2000 1265).
+153 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4651).
 154 Introduite par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4651).
@@ -2768,11 +2780,12 @@ nérées à un taux d’intérêt conforme à celui du marché.160
 
 40
 
-Introduit par le ch. I de l’O du 24 avril 1996, en vigueur depuis le 1er juillet 1996
+Introduit par le ch. I de l’O du 24 avril 1996, en vigueur depuis le 1er juil. 1996
 (RO 1996 1494).
 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4651).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004 (RO 2004 1709).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avril 2004
+(RO 2004 1709).
 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4651).
 Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
@@ -2822,14 +2835,7 @@ nouveaux placements en les justifiant de manière suffisante.
 
 de prévoyance informe immédiatement l’organe de révision des
 communications visées aux al. 1 et 2.167
-Art. 59168
 
-Application des prescriptions de placement à d’autres institutions
-de la prévoyance professionnelle
-(art. 71, al. 1, LPP)
-
-Les dispositions de la présente section s’appliquent par analogie:
-a.
 161
 162
 163
@@ -2837,18 +2843,18 @@ a.
 165
 166
 167
-168
 
-aux fondations de financement;
-Nouvelle teneur selon le ch. I de l’O du 1er juin 1993 (RO 1993 1881).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004 (RO 2004 1709).
+Nouvelle teneur selon le ch. I de l’O du 1er juin 1993, en vigueur depuis le 1er juil. 1993
+(RO 1993 1881).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avril 2004
+(RO 2004 1709).
 RS 952.0
 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4651).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004 (RO 2004 1709).
-Introduit par le ch. I de l’O du 1er juin 1993 (RO 1993 1881).
-Nouvelle teneur selon le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 3435).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avril 2004
+(RO 2004 1709).
+Introduit par le ch. I de l’O du 1er juin 1993, en vigueur depuis le 1er juil. 1993
+(RO 1993 1881).
 Nouvelle teneur selon le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 3435).
 
@@ -2856,7 +2862,18 @@ Nouvelle teneur selon le ch. I de l’O des 10 et 22 juin 2011, en vigueur depui
 
 831.441.1
 
+Art. 59168
+
 Assurance-vieillesse et survivants, assurance-invalidité
+
+Application des prescriptions de placement à d’autres institutions
+de la prévoyance professionnelle
+(art. 71, al. 1, LPP)
+
+Les dispositions de la présente section s’appliquent par analogie:
+a.
+
+aux fondations de financement;
 
 b.
 
@@ -2898,28 +2915,33 @@ Cas particuliers
 1 La somme de rachat annuelle versée par les personnes arrivant de l’étranger qui
 
 n’ont jamais été affiliées à une institution de prévoyance en Suisse ne doit pas
-dépasser, pendant les cinq années qui suivent leur entrée dans l’institution de prévoyance suisse, 20 % du salaire assuré tel qu’il est défini par le règlement. Après
-l’échéance du délai de cinq ans, l’institution de prévoyance doit permettre à l’assuré
-qui n’aurait pas encore racheté la totalité des prestations réglementaires de procéder
-à ce rachat.
-
+dépasser, pendant les cinq années qui suivent leur entrée dans l’institution de pré168
 169
 170
+171
+172
+173
 
+42
+
+Nouvelle teneur selon le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 3435).
 Abrogé par le ch. I de l’O du 1er avril 2009, avec effet au 1er juin 2009 (RO 2009 1667).
 Introduit par le ch. I de l’O du 27 nov. 2000 (RO 2000 3086). Nouvelle teneur selon
 le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4279).
-171 RS 831.461.3
-172 RS 831.42
-173 Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011
+RS 831.461.3
+RS 831.42
+Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 4587).
-
-42
 
 831.441.1
 
 OPP 2
 
+voyance suisse, 20 % du salaire assuré tel qu’il est défini par le règlement. Après
+l’échéance du délai de cinq ans, l’institution de prévoyance doit permettre à l’assuré
+qui n’aurait pas encore racheté la totalité des prestations réglementaires de procéder
+à ce rachat.
 2 Lorsque l’assuré fait transférer des droits ou des avoirs de prévoyance acquis à
 
 l’étranger, la limite de rachat fixée à l’al. 1, 1re phrase ne s’applique pas, pour autant
