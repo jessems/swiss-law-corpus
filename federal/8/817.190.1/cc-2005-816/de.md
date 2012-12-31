@@ -5,24 +5,24 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/816"
 title: "Verordnung des EDI vom 23. November 2005 über die Hygiene beim Schlachten (VHyS)"
 short: "VHyS"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20090101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung des EVD
+Verordnung des EDI
 über die Hygiene beim Schlachten
 
 817.190.1
 
 (VHyS)
-vom 23. November 2005 (Stand am 1. Januar 2009)
+vom 23. November 2005 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Volkswirtschaftsdepartement,
+Das Eidgenössische Departement der Innern (EDI)1,
 gestützt auf die Artikel 4 Absatz 4, 6 Absatz 5, 17 Absatz 5, 27 Absatz 4,
 30 Absatz 2, 34 Absatz 1, 39 Absatz 3 und 41 der Verordnung vom 23. November
-20051 über das Schlachten und die Fleischkontrolle und
-Artikel 303 der Tierseuchenverordnung vom 27. Juni 19952,3
+20052 über das Schlachten und die Fleischkontrolle und
+Artikel 303 der Tierseuchenverordnung vom 27. Juni 19953,4
 verordnet:
 
 1. Abschnitt: Schlachtanlagen
@@ -31,7 +31,7 @@ Art. 1
 Anforderungen an Schlachtanlagen
 
 Schlachtanlagen müssen den Anforderungen nach Anhang 1 genügen.
-Art. 24
+Art. 25
 
 2. Abschnitt: Hygienemassnahmen in den Schlachtanlagen
 Art. 3
@@ -41,16 +41,18 @@ Anhang 3.
 3. Abschnitt: Vorgehen bei der Schlachttieruntersuchung
 Art. 4
 Für die Schlachttieruntersuchung gelten die Vorschriften nach Anhang 4.
-
 AS 2005 6591
 1
-SR 817.190
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 2
-SR 916.401
+SR 817.190
 3
-Fassung gemäss Art. 6 Ziff. 2 der EDAV-Kontrollverordnung des EVD vom 16. Mai 2007,
-in Kraft seit 1. Juli 2007 (SR 916.443.106).
+SR 916.401
 4
+Fassung gemäss Art. 6 Ziff. 2 der EDAV-Kontrollverordnung vom 16. Mai 2007, in Kraft
+seit 1. Juli 2007 (AS 2007 2717).
+5
 Aufgehoben durch Ziff. II 3 der V vom 16. Mai 2007, mit Wirkung seit 1. Juli 2007
 (AS 2007 2711).
 
@@ -74,7 +76,7 @@ Lymphknoten untersucht werden müssen.
 3 Für
 
 gastronomische Spezialitäten kann die amtliche Tierärztin oder amtlicher
-Tierarzt5 im Einzelfall Abweichungen von der Art der Präsentation erlauben.
+Tierarzt6 im Einzelfall Abweichungen von der Art der Präsentation erlauben.
 
 Art. 6
 
@@ -107,7 +109,7 @@ vom Normalzustand abweichen, der Person bekannt gegeben werden, welche die
 abschliessende Beurteilung vornimmt.
 6 Für gastronomische Spezialitäten kann die amtliche Tierärztin oder der amtlicher
 
-Tierarzt im Einzelfall Abweichungen von der Art der Untersuchung erlauben.6
+Tierarzt im Einzelfall Abweichungen von der Art der Untersuchung erlauben.7
 Art. 7
 
 Entscheid
@@ -116,23 +118,23 @@ Entscheid
 
 erzeugnissen ist auf Grund der Prüfung aller zweckdienlichen Informationen und der
 Beanstandungsgründe nach Anhang 7 zu treffen.
-
-5
+2 Die amtliche Tierärztin oder der amtlicher Tierarzt kann:
 
 6
 
+7
+
 2
 
-Die Bezeichnung gemäss Anhang 2 Ziff. 3 der V vom 24. Jan. 2007 über die Aus-, Weiterund Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
-(SR 916.402). Die Anpassung wurde im ganzen Text vorgenommen.
-Eingefügt durch Ziff. I der V des EVD vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+Bezeichnung gemäss Anhang 2 Ziff. 3 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
+(AS 2007 561). Die Anpassung wurde im ganzen Text vorgenommen.
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4811).
 
 Hygiene beim Schlachten
 
 817.190.1
-
-2 Die amtliche Tierärztin oder der amtlicher Tierarzt kann:
 
 a.
 
@@ -153,7 +155,7 @@ Kennzeichnung des Fleisches
 a.
 
 mit einem Genusstauglichkeitskennzeichen:
-1.7 bei Fleisch von Tieren der Pferde- und Rindergattung mit je einem
+1.8 bei Fleisch von Tieren der Pferde- und Rindergattung mit je einem
 Stempelabdruck auf die Viertel oder Sechstel; ausgenommen davon ist
 Fleisch von Tieren der Rindergattung, die jünger sind als 6 Wochen,
 2. bei anderem Schlachtvieh mit einem Stempelabdruck auf jede Hälfte; bei
@@ -178,7 +180,7 @@ werden. Form und Schriftinhalt richten sich nach Anhang 9.
 4 Für die Genusstauglichkeitskennzeichnung sowie für alle nicht amtlichen Kenn-
 
 zeichnungen dürfen nur Farben verwendet werden, die nicht auslöschbar, gut sichtbar
-und nach der Zusatzstoffverordnung vom 23. November 20058 zugelassen sind.
+und nach der Zusatzstoffverordnung vom 23. November 20059 zugelassen sind.
 
 5. Abschnitt: Organisatorische und technische Bestimmungen
 Art. 9
@@ -191,10 +193,10 @@ mit einer Förderanlage für Schlachttierkörper müssen deren
 Geschwindigkeit so regulieren, dass je Schlachttierkörper und dazugehörende Teile
 mindestens folgende Zeitspanne für die Fleischuntersuchung zur Verfügung steht:
 
-7
 8
+9
 
-Fassung gemäss Ziff. I der V des EVD vom 29. Okt. 2008, in Kraft seit 1. Jan. 2009
+Fassung gemäss Ziff. I der V des EDI vom 29. Okt. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5173).
 [AS 2005 6191. AS 2007 2977 Art. 7]. Siehe heute die V vom 22. Juni 2007
 (SR 817.022.31).
@@ -234,6 +236,7 @@ Trichinellen):
 
 4 Minuten;
 
+e.
 f.
 
 für anderes Schlachtvieh:
@@ -257,8 +260,6 @@ i.
 für Hausgeflügel und Hauskaninchen:
 
 2,5 Sekunden.
-
-e.
 
 2 Die Zeitspannen nach Absatz 1 gelten für die Untersuchung von Schlachttierkörpern
 
@@ -304,21 +305,19 @@ mehreren zu werten, die nach Anhang 7 beim Entscheid über die Verwendbarkeit de
 Schlachttierkörpers berücksichtigt werden müssen. Ein günstiges Ergebnis der
 mikrobiologischen Untersuchung allein erlaubt noch nicht, ohne weiteres einen
 Schlachttierkörper als genusstauglich zu bezeichnen.
-
-4
-
-Hygiene beim Schlachten
-
 Art. 11
-
-817.190.1
 
 Formulare
 
 Die folgenden Formulare sind zu verwenden:
 a.
+4
 
 amtlicher Probenerhebungsrapport nach Anhang 10;
+
+Hygiene beim Schlachten
+
+817.190.1
 
 b.
 
@@ -348,20 +347,20 @@ Art. 12
 bis zum 31. Dezember 2006 auf 6 Monate festgelegt.
 2 Bis zum 31. Dezember 2006 können anstelle des Genusstauglichkeitskennzeichens
 
-(Anhang 9) die Fleischkontrollstempel nach Anhang 5 der Fleischuntersuchungsverordnung vom 3. März 19959 verwendet werden.
+(Anhang 9) die Fleischkontrollstempel nach Anhang 5 der Fleischuntersuchungsverordnung vom 3. März 199510 verwendet werden.
 Art. 13
 
 Aufhebung bisherigen Rechts
 
-Die Fleischuntersuchungsverordnung vom 3. März 199510 wird aufgehoben.
+Die Fleischuntersuchungsverordnung vom 3. März 199511 wird aufgehoben.
 Art. 14
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-9
 10
+11
 
 [AS 1995 1703]
 [AS 1995 1703]
@@ -466,6 +465,8 @@ a.
 
 in Arbeitsräumen
 
+220
+
 b.
 
 in Kühl- und Tiefkühlräumen
@@ -492,8 +493,6 @@ Bereichen
 220
 
 1.4
-
-220
 
 Lüftung
 
@@ -603,8 +602,8 @@ ein besonderer Raum für grosse Mengen oder zur Zwischenlagerung.
 
 Schutz vor unbefugtem Zugriff verschlossen werden können. Diese müssen gekühlt
 sein, wenn sie nicht täglich abgeführt werden. Die Kennzeichnung richtet sich nach
-Anhang 1 Ziffer 12 der Verordnung vom 23. Juni 200411 über die Entsorgung von
-tierischen Nebenprodukten.
+Anhang 4 Ziffer 11 der Verordnung vom 25. Mai 201112 über die Entsorgung von
+tierischen Nebenprodukten13.
 5 Für die Zwischenlagerung von Stoffwechselprodukten (Mist, Pansen-, Magen- und
 
 Darminhalt) auf dem Areal der Schlachtanlage muss ein eingefasster Platz vorhanden
@@ -621,9 +620,9 @@ Abwasser
 
 weder über eine Einrichtung zum Vorklären des Abwassers verfügen (Flotationsoder Filteranlage) oder mit Bodenabläufen ausgestattet sein, die durch Gitter mit einer
 maximalen Durchlassgrösse von 1 cm2 abgedeckt sind.
-2 Die anfallenden Feststoffe sind gemäss Verordnung vom 23. Juni 2004 über die
+2 Die anfallenden Feststoffe sind gemäss Verordnung vom 25. Mai 2011 über die
 
-Entsorgung von tierischen Nebenprodukten zu entsorgen.
+Entsorgung von tierischen Nebenprodukten zu entsorgen14.
 
 2
 2.1
@@ -635,10 +634,15 @@ Ausstattung des Areals
 
 werden können, dass unbefugte Personen keinen Zutritt zum Areal der Schlachtanlage
 haben.
-
-11
+12
+13
+14
 
 SR 916.441.22
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) angepasst.
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) angepasst.
 
 9
 
@@ -911,7 +915,8 @@ Räume und Einrichtungen verfügbar sein:
 a.
 
 ein abschliessbarer Sanitätsstall oder ein abtrennbarer Bereich im Stall mit
-ausschliesslich dafür vorgesehenen Wasserabläufen für das Absondern kranker oder krankheitsverdächtiger Tiere;
+ausschliesslich dafür vorgesehenen Wasserabläufen für das Absondern
+kranker oder krankheitsverdächtiger Tiere;
 
 b.
 
@@ -1031,10 +1036,10 @@ Einrichtung zur Verfügung stehen.
 Hygiene beim Schlachten
 
 817.190.1
-Anhang 212
+Anhang 215
 (Art. 2)
 
-12
+15
 
 Aufgehoben durch Ziff. II 3 der V vom 16. Mai 2007, mit Wirkung seit 1. Juli 2007
 (AS 2007 2711).
@@ -1045,7 +1050,7 @@ Aufgehoben durch Ziff. II 3 der V vom 16. Mai 2007, mit Wirkung seit 1. Juli 200
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 313
+Anhang 316
 (Art. 3)
 
 Hygienemassnahmen in Schlachtanlagen
@@ -1098,11 +1103,11 @@ mit dem Boden in Berührung kommen.
 werden.
 5 Messer müssen in einem besonderen Bereich geschliffen werden.
 
-13
+16
 
 16
 
-Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 29. Okt. 2008, in Kraft seit
+Bereinigt gemäss Ziff. II Abs. 1 der V des EDI vom 29. Okt. 2008, in Kraft seit
 1. Jan. 2009 (AS 2008 5173).
 
 Hygiene beim Schlachten
@@ -1158,7 +1163,7 @@ Schlachten
 
 Beim Schlachten müssen jene Teile vom Schlachttierkörper abgetrennt werden, die:
 
-14
+17
 
 a.
 
@@ -1170,7 +1175,7 @@ für die Fleischuntersuchung gesondert präsentiert werden müssen;
 
 c.
 
-allenfalls nach der Schlachtgewichtsverordnung vom 3. März 199514 abzutrennen sind.
+allenfalls nach der Schlachtgewichtsverordnung vom 3. März 199517 abzutrennen sind.
 
 SR 817.190.4
 
@@ -1426,7 +1431,7 @@ Bestimmungen von Ziffer 3.3.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 415
+Anhang 418
 (Art. 4)
 
 Schlachttieruntersuchung
@@ -1485,13 +1490,13 @@ Tiere beziehen, können berücksichtigt werden.
 ergibt der Augenschein und die Kontrolle der Gesundheitsbescheinigung (Anhang 13)
 keine besonderen Anhaltspunkte, ist keine weitere Untersuchung nötig.
 
-15
+18
 
 22
 
 Bereinigt gemäss Anhang 2 Ziff. 3 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
 Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
-(SR 916.402).
+(AS 2007 561).
 
 Hygiene beim Schlachten
 
@@ -1551,7 +1556,7 @@ Diese Vorschrift gilt auch für das Schlachten von Pferden ausserhalb von Schlac
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 516
+Anhang 519
 (Art. 5 Abs. 1)
 
 Vorbereitung des Schlachttierkörpers zur Fleischuntersuchung
@@ -1608,7 +1613,7 @@ die Füsse, sofern sie als Lebensmittel vorgesehen sind.
 1.2.9
 1.2.10
 
-16
+19
 
 24
 
@@ -1626,9 +1631,9 @@ die Gallenblase;
 das Euter, sofern es nicht als Lebensmittel vorgesehen ist;
 die männlichen Geschlechtsorgane.
 
-Bereinigt gemäss Ziff. II der V des EVD vom 15. Nov. 2006 (AS 2006 4811) und Anhang 2
+Bereinigt gemäss Ziff. II der V des EDI vom 15. Nov. 2006 (AS 2006 4811) und Anhang 2
 Ziff. 3 der V vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Personen im
-öffentlichen Veterinärdienst (SR 916.402) und Ziff. II Abs. 1 der V des EVD vom
+öffentlichen Veterinärdienst (AS 2007 561) und Ziff. II Abs. 1 der V des EDI vom
 29. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5173).
 
 Hygiene beim Schlachten
@@ -1948,7 +1953,7 @@ und die Fleischkontrolle durchgeführt worden ist.
 
 Hygiene beim Schlachten
 
-Anhang 617
+Anhang 620
 (Art. 6 Abs. 1)
 
 Untersuchungsvorschrift für die Fleischuntersuchung
@@ -1980,7 +1985,7 @@ lymphatischer Rachenring, Mandeln
 
 1.2
 
-17
+20
 
 Lunge
 
@@ -2006,9 +2011,9 @@ Längsschnitt durch Hauptluftröhrenäste, Querschnitt im
 hinteren Drittel der Lunge
 durch Hauptluftröhrenäste;
 
-Bereinigt gemäss Ziff. II der V des EVD vom 15. Nov. 2006 (AS 2006 4811) und Anhang 2
+Bereinigt gemäss Ziff. II der V des EDI vom 15. Nov. 2006 (AS 2006 4811) und Anhang 2
 Ziff. 3 der V vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Personen im
-öffentlichen Veterinärdienst (SR 916.402) und Ziff. II Abs. 1 der V des EVD vom
+öffentlichen Veterinärdienst (AS 2007 561) und Ziff. II Abs. 1 der V des EDI vom
 29. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5173).
 
 29
@@ -2076,10 +2081,10 @@ Magen und Darm
 besichtigen
 Gekröse (Mesenterium)
 besichtigen
-besichtigen, durchtasten und
 Lymphknoten der Magengegend und
-erforderlichenfalls anschneiden
+besichtigen, durchtasten und
 Gekröselymphknoten (Lnn. gastrici,
+erforderlichenfalls anschneiden
 Lnn. mesenterici craniales et caudales)
 Milz
 besichtigen
@@ -2719,8 +2724,8 @@ Nutrias
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 7
-(Art. 7 Abs. 2)
+Anhang 721
+(Art. 7 Abs. 1)
 
 Beanstandungsgründe und Massnahmen
 bei der Fleischuntersuchung
@@ -2736,6 +2741,8 @@ Ganzer Schlachttierkörper genussuntauglich
 1.1.1
 
 1.1.2
+
+21
 
 38
 
@@ -2772,9 +2779,9 @@ bovis);
 h. Salmonellose, sofern Erregernachweis in der Muskulatur oder in
 zur Verwendung als Lebensmittel vorgesehenen Organen (ausgenommen Darm);
 i. Transmissible Spongiforme Enzephalopathien;
-j. Traberkrankheit;
-k. generalisierte Aktinobazillose oder Aktinomykose;
-l. generalisierte Lymphadenitis;
+
+Bereinigt gemäss Ziff. I der V des EDI vom 12. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6847)
 
 Hygiene beim Schlachten
 
@@ -2787,10 +2794,12 @@ Hygiene beim Schlachten
 1.1.6
 
 1.1.7
-1.1.8
 
 817.190.1
 
+j. Traberkrankheit;
+k. generalisierte Aktinobazillose oder Aktinomykose;
+l. generalisierte Lymphadenitis;
 m. Tetanus;
 n. Hautrotlauf der Schweine;
 o. Botulismus;
@@ -2829,17 +2838,12 @@ Fremdkörpern;
 Fleisch, das vom Üblichen deutlich abweicht bezüglich Farbe, Geruch,
 insbesondere starkem Geschlechtsgeruch, Konsistenz, Geschmack,
 Aussehen (pathophysiologische Veränderungen);
-Fremdstoffe und Behandlungen:
-a. Überschreiten eines Grenzwertes;
-b. akute Vergiftung;
-c. Nachweis eines verbotenen Stoffes;
+
 39
 
 817.190.1
+1.1.8
 
-Lebensmittel und Gebrauchsgegenstände
-
-d.
 1.2
 
 1.2.1
@@ -2851,9 +2855,18 @@ d.
 
 1.2.7
 
-Schlachttierkörper oder Teile davon, die auf unzulässige Weise
-physikalisch oder mit Dekontaminierungsmittel behandelt sind.
+1.2.8
 
+40
+
+Lebensmittel und Gebrauchsgegenstände
+
+Fremdstoffe und Behandlungen:
+a. Überschreiten eines Grenzwertes;
+b. akute Vergiftung;
+c. Nachweis eines verbotenen Stoffes;
+d. Schlachttierkörper oder Teile davon, die auf unzulässige Weise
+physikalisch oder mit Dekontaminierungsmittel behandelt sind.
 Teile des Schlachttierkörpers genussuntauglich
 Nur Teile müssen als tierische Nebenprodukte entsorgt werden, wenn
 keine Beanstandung nach Ziffer 1.1 erfolgt und Folgendes festgestellt
@@ -2886,6 +2899,12 @@ sowie Blut, das aufgrund des Gesundheitszustandes des
 Schlachttieres ein Gesundheitsrisiko darstellen kann;
 j. ekelerregende Veränderungen;
 k. Überschreiten eines Grenzwertes für ein bestimmtes Organ.
+Fleischstück, das den Mikrochip enthält, sofern dieser nicht entfernt
+werden kann.
+
+Hygiene beim Schlachten
+
+817.190.1
 
 1.3
 
@@ -2894,18 +2913,13 @@ bevor er als Lebensmittel verwendet werden darf
 
 1.3.1
 
+2
+
 Schlachttierkörper, die mit Zystizerken (Cysticercus bovis und
 Cysticercus cellulosae; lebend oder tot) befallen sind, vorbehältlich
 Ziffer 1.1.3 Buchstabe b:
 Sie sind während einem Tag bei 0–2 °C und anschliessend während
 5 Tagen bei –20 °C zu lagern.
-
-40
-
-Hygiene beim Schlachten
-
-2
-
 Hauskaninchen, Hausgeflügel und Laufvögel
 
 2.1
@@ -2922,10 +2936,6 @@ Ganzer Schlachttierkörper genussuntauglich
 2.1.6
 
 2.1.7
-
-2.2
-
-817.190.1
 
 Der Schlachttierkörper sowie die Teile davon, einschliesslich des
 Blutes, müssen als tierische Nebenprodukte entsorgt werden, wenn
@@ -2958,11 +2968,6 @@ b. akute Vergiftung;
 c. Nachweis eines verbotenen Stoffes;
 d. Schlachttierkörper oder Teile davon, die auf unzulässige Weise
 physikalisch behandelt sind.
-Teile des Schlachttierkörpers genussuntauglich
-Nur Teile müssen als tierische Nebenprodukte entsorgt werden, wenn
-keine Beanstandung nach Ziffer 2.1 erfolgt und Läsionen oder
-Kontaminationen, welche die Verwendbarkeit des übrigen Fleisches
-nicht beeinträchtigen, festgestellt werden.
 
 41
 
@@ -2970,15 +2975,34 @@ nicht beeinträchtigen, festgestellt werden.
 
 Lebensmittel und Gebrauchsgegenstände
 
+2.2
+
+Teile des Schlachttierkörpers genussuntauglich
+
 3
 
+Nur Teile müssen als tierische Nebenprodukte entsorgt werden, wenn
+keine Beanstandung nach Ziffer 2.1 erfolgt und Läsionen oder
+Kontaminationen, welche die Verwendbarkeit des übrigen Fleisches
+nicht beeinträchtigen, festgestellt werden.
 Wild
 
 3.1
 
 Ganzer Schlachttierkörper genussuntauglich
 
+3.1.1
+3.1.2
+3.1.3
+3.1.4
+3.1.5
+3.1.6
+3.1.7
+3.1.8
+3.1.9
+3.1.10
 3.1.11
+3.2
 
 Der Schlachttierkörper sowie die Teile davon, einschliesslich des
 Blutes, müssen als tierische Nebenprodukte entsorgt werden, wenn
@@ -3000,22 +3024,7 @@ Auszehrung (Kachexie) oder generalisierte oder lokalisierte Ödeme
 frische Verklebungen oder Verwachsungen mit Brust- oder Bauchfell;
 sonstige augenfällige und grossflächige Veränderungen wie beispielsweise Verwesung;
 Anzeichen, dass das Tier unabhängig von der Jagd verendet ist.
-
-3.2
-
 Teile des Schlachttierkörpers genussuntauglich
-
-3.1.1
-3.1.2
-3.1.3
-3.1.4
-3.1.5
-3.1.6
-3.1.7
-3.1.8
-3.1.9
-3.1.10
-
 Nur Teile müssen als tierische Nebenprodukte entsorgt werden, wenn
 keine Beanstandung nach Ziffer 3.1 erfolgt und Läsionen oder
 Kontaminationen, welche die Verwendbarkeit des übrigen Fleisches
@@ -3052,7 +3061,7 @@ Abdruck des Genusstauglichkeitskennzeichens
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 918
+Anhang 922
 (Art. 8)
 
 Genusstauglichkeitskennzeichen
@@ -3084,18 +3093,18 @@ a. Höhe der Buchstaben: mindestens 0,8 cm
 b. Höhe der Ziffern: mindestens 1 cm
 
 Das Genusstauglichkeitskennzeichen für Fleisch von Schweinen, die keiner Trichinellenuntersuchung unterzogen worden sind und aus Betrieben nach Artikel 31
-Absatz 4 der Verordnung vom 23. November 200519 über das Schlachten und die
+Absatz 4 der Verordnung vom 23. November 200523 über das Schlachten und die
 Fleischkontrolle stammen, ist oval, hat eine Breite von 4,5 cm und eine Höhe von
-2,7 cm und enthält die Kontrollnummer des Schlachtbetriebes. Die Fleischkontrollstempel nach Anhang 5 der Fleischuntersuchungsverordnung vom 3. März 199520
+2,7 cm und enthält die Kontrollnummer des Schlachtbetriebes. Die Fleischkontrollstempel nach Anhang 5 der Fleischuntersuchungsverordnung vom 3. März 199524
 dürfen weiterhin verwendet werden.
 
-18
-19
-20
+22
+23
+24
 
 44
 
-Bereinigt gemäss Ziff. II der V des EVD vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+Bereinigt gemäss Ziff. II der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4811).
 SR 817.190
 [AS 1995 1703]
@@ -3178,36 +3187,47 @@ Kennzeichnung
 Tierhaltung, TVD-Nr.
 
 Beanstandung:
-Schlachttierkörper
+
 Sofortmassnahmen:
 
 Entscheid (Verfügung):
+
+Schlachttierkörper
 
 Teile
 
 Beschlagnahme
 
-_________________
+
+
+ _________________
 
 Anderes
 Datum:
 
-_________________
+
+
+ _________________
 Visum:
+
+
+
+
+ _________________
+ _________________
+
+Entsorgung als tier.
+Nebenprodukt
+
+Anderes
+
+
+ _________________
+ _________________
 
 Freigabe ohne
 Auflagen
 Behandlung
-
-_________________
-_________________
-
-Entsorgung als tier.
-Nebenprodukt
-Anderes
-
-_________________
-_________________
 
 Begründung (s. Rückseite)
 Den Empfang bestätigt:
@@ -3236,7 +3256,7 @@ Nein
 
 Hygiene beim Schlachten
 
-Anhang 1221
+Anhang 1225
 (Art. 11 Bst. c)
 Vorderseite
 Kanton:
@@ -3250,18 +3270,19 @@ Adresse: ___________________________
 PLZ/Ort: __________________________
 Telefon: ___________________________
 
-Revisionen
-Revisionen
-
-Betriebsbewilligung
-Rind
-
 amtliche Tierärztin/amtlicher Tierarzt
 Name: ____________________________
 Vorname: __________________________
 Adresse: ___________________________
 PLZ/Ort: __________________________
 Telefon: ___________________________
+
+Betriebsbewilligung
+
+Revisionen
+Revisionen
+
+Rind
 
 Schaf
 
@@ -3319,7 +3340,7 @@ Ja
 Räume/Einrichtungen für tier. Nebenprod.
 Ja
 Räume/Einrichtungen für amtliche Kontrolle Ja
-21
+25
 
 Nein
 Nein
@@ -3356,7 +3377,7 @@ ____________________________
 ____________________________
 ____________________________
 
-Fassung gemäss Ziff. II Abs. 2 der V des EVD vom 29. Okt. 2008, in Kraft seit 1. Jan. 2009
+Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 29. Okt. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5173).
 
 47
@@ -3365,7 +3386,7 @@ Fassung gemäss Ziff. II Abs. 2 der V des EVD vom 29. Okt. 2008, in Kraft seit 1
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 1322
+Anhang 1326
 (Art. 11 Bst. d)
 Vorderseite
 
@@ -3411,18 +3432,18 @@ Unterschrift
 
 Amtsstempel
 
-22
+26
 
 48
 
-Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 29. Okt. 2008, in Kraft seit
+Bereinigt gemäss Ziff. II Abs. 1 der V des EDI vom 29. Okt. 2008, in Kraft seit
 1. Jan. 2009 (AS 2008 5173).
 
 817.190.1
 
 Hygiene beim Schlachten
 
-Anhang 1423
+Anhang 1427
 (Art. 11 Bst. e)
 Vorderseite
 
@@ -3456,9 +3477,9 @@ Unterschrift
 
 Stempel
 
-23
+27
 
-Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 29. Okt. 2008, in Kraft seit
+Bereinigt gemäss Ziff. II Abs. 1 der V des EDI vom 29. Okt. 2008, in Kraft seit
 1. Jan. 2009 (AS 2008 5173).
 
 49
