@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2588_2588_2588"
 title: "Legge federale del 6 ottobre 1995 sulle scuole universitarie professionali (LSUP)"
 short: "LSUP"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2588_2588_2588/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2588_2588_2588-20070101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2588_2588_2588/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2588_2588_2588-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle scuole universitarie professionali
 414.71
 
 (LSUP)
-del 6 ottobre 1995 (Stato 13 giugno 2006)
+del 6 ottobre 1995 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 27 capoverso 1, 27quater capoverso 2, 27sexies e 34ter
@@ -78,18 +78,18 @@ linguistica applicata.5
 
 RU 1996 2588
 1
-[CS 1 3; RU 1964 93, 1973 1051]. A queste disposizioni corrispondono ora gli art. 63, 64
-e 66 della Cost. federale del 18 apr. 1999 (RS 101).
+[CS 1 3; RU 1964 93, 1973 1051]. A queste disp. corrispondono ora gli art. 63, 64 e 66
+della Cost. federale del 18 apr. 1999 (RS 101).
 2
 Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° giu. 2002
-(RU 2002 953 954; FF 1999 243).
+(RU 2002 953; FF 1999 243).
 3
 FF 1994 III 713
 4
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
+(RU 2005 4635; FF 2004 113).
 5
-Vedi anche le disp. fin. della mod. del 17 dc. 2004 alla fine del presente testo.
+Vedi anche le disp. fin. della mod. del 17 dic. 2004 alla fine del presente testo.
 
 1
 
@@ -132,12 +132,10 @@ con i loro organi comuni.
 2 La Confederazione considera la specificità delle strutture organizzative delle scuo-
 
 le universitarie professionali cui partecipano più Cantoni o Stati esteri.
-Nel quadro della collaborazione a livello nazionale come pure in considerazione
+3 Nel quadro della collaborazione a livello nazionale come pure in considerazione
+
 del riconoscimento internazionale dei diplomi, la Confederazione può gestire propri
 cicli di studio a livello di scuola universitaria professionale.
-
-3
-
 Art. 1b
 
 Promozione della permeabilità
@@ -163,7 +161,7 @@ professionale di base.
 
 2
 
-Scuole universitarie professionali – LF
+Scuole universitarie professionali. LF
 
 Art. 3
 
@@ -239,11 +237,11 @@ e.
 
 assumere responsabilità per la tutela dell’ambiente e delle basi vitali naturali.
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
-Introdotto dal n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
+(RU 2005 4635; FF 2004 113).
+Introdotto dal n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005 (RU 2005 4635;
+FF 2004 113).
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
+(RU 2005 4635; FF 2004 113).
 
 3
 
@@ -272,7 +270,7 @@ b.
 
 una maturità federale o riconosciuta dalla Confederazione e di regola
 un’esperienza lavorativa di almeno un anno che fornisca conoscenze professionali pratiche e teoriche in una professione connessa con il programma di
-studio. Il Dipartimento determina le eccezioni.
+studio.
 
 2 Per l’ammissione in una scuola universitaria professionale a livello di bachelor, nei
 
@@ -295,7 +293,14 @@ decisioni dell’Assemblea generale della Conferenza dei direttori cantonali
 dell’istruzione pubblica per le scuole universitarie di musica, di teatro, di arti
 visive e applicate nonché per la formazione in psicologia applicata e la formazione in linguistica applicata nell’ambito delle scuole universitarie professionali.
 
-3 Il Dipartimento federale dell’economia (Dipartimento) definisce:
+3 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)11
+definisce:
+
+9
+10
+11
+
+4
 
 a.
 
@@ -310,28 +315,25 @@ c.
 gli obiettivi pedagogici dell’esperienza lavorativa di un anno nelle singole
 discipline.
 
+Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
+(RU 2005 4635; FF 2004 113).
+Non pubblicate nella RU. Il testo di tali Dec. può essere chiesto all’Ufficio federale della
+formazione professionale e della tecnologia (UFFT), Effingerstrasse 27, 3003 Berna.
+Nuova espr. giusta il n. I 11 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
+in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. é tenuto conto in tutto il presente testo.
+
+Scuole universitarie professionali. LF
+
+414.71
+
 4 L’ammissione in una scuola universitaria professionale a livello di master presup-
 
 pone il conseguimento di un diploma di bachelor o di un diploma equivalente di una
 scuola universitaria. Le scuole universitarie professionali possono definire ulteriori
 condizioni di ammissione.
-9
-10
-
-4
-
-Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
-Non pubblicate nella RU. Il testo di tali Dec. può essere chiesto all’Ufficio federale della
-formazione professionale e della tecnologia (UFFT), Effingerstrasse 27, 3003 Berna.
-
-Scuole universitarie professionali – LF
-
-414.71
-
 5 Gli studi già effettuati in una scuola universitaria professionale sono tenuti in considerazione in caso di passaggio da una scuola universitaria professionale all’altra.
 
-Art. 611
+Art. 612
 
 Genere e durata degli studi
 
@@ -344,7 +346,7 @@ anni di studio a tempo pieno.
 3 In linea di massima i cicli di studio sono impostati sui criteri internazionali, in par-
 
 ticolare europei, di riconoscimento dei diplomi.
-Art. 712
+Art. 713
 
 Prestazioni di studio, diplomi e titoli
 
@@ -354,7 +356,7 @@ master della scuola universitaria professionale.
 2 L’organo responsabile della scuola universitaria professionale stabilisce le presta-
 
 zioni di studio richieste.
-3 Il Dipartimento:
+3 Il DEFR:
 
 a.
 
@@ -379,19 +381,14 @@ Perfezionamento
 
 dire le loro conoscenze in un settore specifico di studio o di acquisire conoscenze
 specifiche in nuovi settori.
-1bis Le scuole universitarie professionali offrono in particolare studi postdiploma che
-portano al conseguimento di un pertinente diploma.13
 
-11
 12
 13
 
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
+(RU 2005 4635; FF 2004 113).
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
-Introdotto dal n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
+(RU 2005 4635; FF 2004 113).
 
 5
 
@@ -399,7 +396,9 @@ Introdotto dal n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
 
 Scuola universitaria
 
-2 Il Dipartimento:
+1bis Le scuole universitarie professionali offrono in particolare studi postdiploma che
+portano al conseguimento di un pertinente diploma.14
+2 Il DEFR:
 
 a.
 
@@ -411,9 +410,9 @@ riconosce i diplomi, purché gli studi postdiploma siano conformi alle esigenze 
 
 c.
 
-definisce i titoli.14
+definisce i titoli.15
 
-3 Il diploma riconosciuto autorizza il titolare a portare il titolo corrispondente.15
+3 Il diploma riconosciuto autorizza il titolare a portare il titolo corrispondente.16
 
 Art. 9
 
@@ -422,7 +421,7 @@ Ricerca e sviluppo
 1 Le scuole universitarie professionali esercitano attività nel campo della ricerca
 
 applicata e dello sviluppo, assicurando in tal modo il collegamento con le cerchie
-scientifiche e con la prassi. Esse integrano nell’insegnamento i risultati di tali attività.16
+scientifiche e con la prassi. Esse integrano nell’insegnamento i risultati di tali attività.17
 2 Le
 
 scuole universitarie professionali prevedono una collaborazione adeguata e
@@ -430,21 +429,20 @@ l’uso di infrastrutture comuni con gli istituti universitari per la ricerca e 
 
 3 Le scuole universitarie professionali prendono accordi contrattuali con i commit-
 
-tenti sulla valorizzazione di risultati di progetti di ricerca brevettabili e non brevettabili che sono cofinanziati dagli enti pubblici.17
+tenti sulla valorizzazione di risultati di progetti di ricerca brevettabili e non brevettabili che sono cofinanziati dagli enti pubblici.18
 4 Le scuole universitarie professionali sostengono la valorizzazione dei risultati di
 
-ricerche.18
+ricerche.19
 5 Se la scuola o il partner contrattuale non utilizza i risultati entro due anni dalla fine
 
 del progetto, i diritti di valorizzazione devono essere offerti agli istituti che hanno
-sostenuto il progetto in misura decisiva.19
-Art. 1020
+sostenuto il progetto in misura decisiva.20
+Art. 1021
 
 Servizi
 
 Fornendo servizi a terzi, le scuole universitarie professionali assicurano le relazioni
 con la prassi.
-
 14
 15
 16
@@ -452,25 +450,28 @@ con la prassi.
 18
 19
 20
+21
 
 6
 
+Introdotto dal n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005 (RU 2005 4635;
+FF 2004 113).
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
+(RU 2005 4635; FF 2004 113).
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
+(RU 2005 4635; FF 2004 113).
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
-Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° giu. 2002
-(RU 2002 953 954; FF 1999 243).
-Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° giu. 2002
-(RU 2002 953 954; FF 1999 243).
-Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° giu. 2002
-(RU 2002 953 954; FF 1999 243).
+(RU 2005 4635; FF 2004 113).
+Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° giu. 2002 (RU 2002 953;
+FF 1999 243).
+Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° giu. 2002 (RU 2002 953;
+FF 1999 243).
+Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° giu. 2002 (RU 2002 953;
+FF 1999 243).
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
+(RU 2005 4635; FF 2004 113).
 
-Scuole universitarie professionali – LF
+Scuole universitarie professionali. LF
 
 Art. 11
 
@@ -480,7 +481,7 @@ Concorrenza
 
 In caso di servizi forniti dall’economia privata in modo equivalente, la concorrenza
 non deve essere distorta.
-Art. 1221
+Art. 1222
 
 Qualifiche degli insegnanti
 
@@ -503,7 +504,7 @@ Le scuole universitarie professionali possono assumere assistenti e altro person
 scientifico, tecnico e amministrativo per l’esecuzione dei compiti di loro competenza.
 Art. 14
 
-Autorizzazione22
+Autorizzazione23
 
 1 L’istituzione e l’esercizio di una scuola universitaria professionale soggiacciono
 
@@ -535,18 +536,18 @@ f.
 
 assicura controlli di qualità e valutazioni interne;
 
-fbis.23 è accreditata;
+fbis.24 è accreditata;
 
-21
 22
 23
+24
 
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
+(RU 2005 4635; FF 2004 113).
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
-Introdotta dal n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
+(RU 2005 4635; FF 2004 113).
+Introdotta dal n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005 (RU 2005 4635;
+FF 2004 113).
 
 7
 
@@ -572,17 +573,16 @@ Procedura
 1 Le
 
 domande per l’istituzione e l’esercizio di scuole universitarie professionali
-devono essere inoltrate al dipartimento competente. Il Cantone nel quale la scuola ha
-sede deve esprimere un parere in merito alla domanda, se non è esso stesso organo
-responsabile della scuola.
+devono essere inoltrate al DEFR. Il Cantone nel quale la scuola ha sede deve esprimere un parere in merito alla domanda, se non è esso stesso organo responsabile
+della scuola.
 2 In ogni caso deve essere richiesto il parere degli organi responsabili federali e
 
 cantonali competenti in materia di politica delle scuole universitarie e della ricerca.
 
 Sezione 3:
 Pianificazione, accreditamento e assicurazione della qualità delle
-scuole universitarie professionali24
-Art. 1625
+scuole universitarie professionali25
+Art. 1626
 
 Obiettivi fissati dalla Confederazione e cicli di studio
 
@@ -593,9 +593,9 @@ determina gli obiettivi per le scuole universitarie professionali.
 2 La Confederazione e i Cantoni stabiliscono in una convenzione i principi per l’of-
 
 ferta di cicli di studio che portano al conseguimento di un diploma.
-3 Il Dipartimento determina i cicli di studio e la loro designazione e li attribuisce ai
+3 Il DEFR determina i cicli di studio e la loro designazione e li attribuisce ai vari
 
-vari settori di studio.
+settori di studio.
 4 Esso sente previamente i Cantoni, i responsabili delle scuole universitarie profes-
 
 sionali e i loro organi comuni.
@@ -607,21 +607,21 @@ Programmi di sviluppo
 
 organi responsabili delle scuole universitarie professionali elaborano programmi di sviluppo pluriennali in base agli obiettivi fissati dal Consiglio federale.
 
-2 I programmi di sviluppo devono essere autorizzati dal dipartimento competente.
+2 I programmi di sviluppo devono essere autorizzati dal DEFR.
 
-24
 25
+26
 
 8
 
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
+(RU 2005 4635; FF 2004 113).
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
+(RU 2005 4635; FF 2004 113).
 
-Scuole universitarie professionali – LF
+Scuole universitarie professionali. LF
 
-Art. 17a26
+Art. 17a27
 
 414.71
 
@@ -632,13 +632,13 @@ Accreditamento e assicurazione della qualità
 le universitarie professionali garantiscono e promuovono la qualità della formazione
 che porta al conseguimento di un diploma, della ricerca applicata, del perfezionamento e dei servizi forniti a terzi. Le scuole universitarie professionali e i loro cicli
 di studio necessitano dell’accreditamento.
-2 Il Dipartimento accredita le scuole universitarie professionali e i loro cicli di stu-
+2 Il DEFR accredita le scuole universitarie professionali e i loro cicli di studio. Esso
 
-dio. Esso emana direttive sull’accreditamento.
-3 Il Dipartimento può convenire con i Cantoni di delegare a terzi la valutazione delle
+emana direttive sull’accreditamento.
+3 Il DEFR può convenire con i Cantoni di delegare a terzi la valutazione delle richie-
 
-richieste di accreditamento e, a richiesta, in casi motivati, l’accreditamento di singoli
-cicli di studio.
+ste di accreditamento e, a richiesta, in casi motivati, l’accreditamento di singoli cicli
+di studio.
 4 La Confederazione prende a carico le spese per la valutazione delle richieste di
 
 accreditamento e per l’accreditamento. Se, a richiesta, l’accreditamento di singoli
@@ -653,7 +653,7 @@ Sussidi assegnati alle scuole universitarie professionali
 1 Nei
 
 limiti dei crediti stanziati, la Confederazione sussidia gli investimenti e
-l’esercizio di scuole universitarie professionali di diritto pubblico, purché siano conformi alle disposizioni della presente legge e delle relative ordinanze federali.27
+l’esercizio di scuole universitarie professionali di diritto pubblico, purché siano conformi alle disposizioni della presente legge e delle relative ordinanze federali.28
 
 2 La Confederazione assegna sussidi se la scuola universitaria professionale:
 
@@ -674,21 +674,21 @@ d.
 
 è organizzata in maniera adeguata.
 
-3 ...28
+3 ...29
 4 Di norma la Confederazione assegna sussidi solo se il Cantone nel quale la scuola
 
 ha sede o l’organo responsabile fornisce un contributo adeguato.
 
-26
 27
 28
+29
 
-Introdotto dal n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
+Introdotto dal n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005 (RU 2005 4635;
+FF 2004 113).
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
-Abrogato dal n. I della LF del 17 dic. 2004, con effetto dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
+(RU 2005 4635; FF 2004 113).
+Abrogato dal n. I della LF del 17 dic. 2004, con effetto dal 5 ott. 2005 (RU 2005 4635;
+FF 2004 113).
 
 9
 
@@ -724,9 +724,9 @@ progetti UE o di fondi privati di terzi);
 c.
 
 per l’istituzione di competenze in materia di ricerca e di perfezionamento
-nelle scuole universitarie professionali possono essere versati sussidi a misure di qualificazione.29
+nelle scuole universitarie professionali possono essere versati sussidi a misure di qualificazione.30
 
-Art. 2030
+Art. 2031
 Art. 21
 
 Sussidi per la formazione all’estero
@@ -734,42 +734,39 @@ Sussidi per la formazione all’estero
 Agli studenti che hanno conseguito il diploma di una scuola universitaria professionale con voti eccellenti la Confederazione può accordare sussidi adeguati che consentano loro di proseguire la formazione all’estero.
 
 Sezione 5: Disposizioni penali
-Art. 2231
+Art. 22
 1 Chi usurpa un titolo ai sensi degli articoli 7 capoverso 4 o 8 capoverso 3 è punito
 
-con l’arresto o la multa.32
+con la multa.32
+2 Chiunque esercita o designa una scuola con il nome di scuola universitaria profes-
 
-29
+sionale senza l’autorizzazione corrispondente (art. 14) ai sensi della presente legge è
+punito con la multa.33
 30
 31
-
 32
+33
 
 10
 
 Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2003
-(RU 2002 953 954; FF 1999 243).
-Abrogato dal n. I della LF del 17 dic. 2004, con effetto dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
-Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
+(RU 2002 953; FF 1999 243).
+Abrogato dal n. I della LF del 17 dic. 2004, con effetto dal 5 ott. 2005 (RU 2005 4635;
+FF 2004 113).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13
+dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13
+dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
 
-Scuole universitarie professionali – LF
+Scuole universitarie professionali. LF
 
 414.71
 
-2 Chiunque esercita o designa una scuola con il nome di scuola universitaria profes-
-
-sionale senza l’autorizzazione corrispondente (art. 14) ai sensi della presente legge è
-punito con l’arresto o la multa.
 3 Le infrazioni sono punibili anche se sono commesse per negligenza.
 4 Il perseguimento penale spetta ai Cantoni.
 
-Sezione 5a:33 ...
-Art. 22a
+Sezione 5a: ...
+Art. 22a34
 
 Sezione 6: Esecuzione
 Art. 23
@@ -786,7 +783,7 @@ Commissione federale delle scuole universitarie professionali
 sionali incaricata di fornire consulenza nell’esecuzione della presente legge.
 2 La Commissione federale delle scuole universitarie professionali ha in particolare i
 
-compiti seguenti:34
+compiti seguenti:35
 a.
 
 esaminare le domande per l’istituzione e l’esercizio di una scuola universitaria professionale;
@@ -800,34 +797,18 @@ c.
 esaminare periodicamente se sono adempite le condizioni per l’esercizio
 delle singole scuole universitarie professionali;
 
-d.35 esaminare le richieste d’accreditamento, di delega della valutazione delle
+d.36 esaminare le richieste d’accreditamento, di delega della valutazione delle
 richieste d’accreditamento o di delega dell’accreditamento a terzi;
-e.
-
-33
 
 34
+
 35
 36
+37
 
-...36
+e.
 
-Introdotta dal n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113). Abrogata dal n. 37 dell’all. alla l del
-17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007
-(RS 173.32).
-Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
-Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
-Abrogata dal n. I della LF del 17 dic. 2004, con effetto dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
-
-11
-
-414.71
-
-Scuola universitaria
+...37
 
 f.
 
@@ -836,13 +817,27 @@ fissati dalla Confederazione per lo sviluppo delle scuole universitarie professi
 
 g.
 
-esprimere un parere all’attenzione del dipartimento competente in merito ai
-programmi di sviluppo delle singole scuole universitarie professionali;
+esprimere un parere all’attenzione del DEFR in merito ai programmi di sviluppo delle singole scuole universitarie professionali;
 
 h.
 
-fornire consulenza al dipartimento competente nel definire le condizioni di
-ammissione.
+fornire consulenza al DEFR nel definire le condizioni di ammissione.
+
+Introdotto dal n. I della LF del 17 dic. 2004 (RU 2005 4635; FF 2004 113). Abrogato dal
+n. 37 dell’all. alla l del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal
+1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
+(RU 2005 4635; FF 2004 113).
+Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
+(RU 2005 4635; FF 2004 113).
+Abrogata dal n. I della LF del 17 dic. 2004, con effetto dal 5 ott. 2005 (RU 2005 4635;
+FF 2004 113).
+
+11
+
+414.71
+
+Scuola universitaria
 
 3 La Commissione delle scuole universitarie professionali può avvalersi d’esperti per
 
@@ -859,7 +854,7 @@ lizzate superiori riconosciute in scuole universitarie professionali e definisce
 portati finora dai diplomati.
 2 Gli articoli 59, 60 e 64 capoverso 1 lettera d della legge federale del 13 dicembre
 
-200237 sulla formazione professionale sono abrogati dopo cinque anni a decorrere
+200238 sulla formazione professionale sono abrogati dopo cinque anni a decorrere
 dall’entrata in vigore della presente legge.
 Art. 26
 
@@ -868,24 +863,9 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 199638
+Data dell’entrata in vigore: 1° ottobre 199639
 
-37
-
-38
-
-12
-
-[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 cpv. 3, 1991 857 all. n. 4,
-1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 all. n. 1, 1998 1822 art. 2, 1999 2374
-n. I 2, 2003 187 all. n. II 2. RU 2003 4557 al. n. I 1]
-DCF dell’11 set. 1996 (RU 1996 2595).
-
-Scuole universitarie professionali – LF
-
-414.71
-
-Disposizioni transitorie relative alla modifica del 17 dicembre 200439
+Disposizioni transitorie relative alla modifica del 17 dicembre 200440
 A
 Studi per il conseguimento del diploma secondo il diritto anteriore
 1 Agli studenti che hanno cominciato gli studi prima dell’entrata in vigore della
@@ -895,6 +875,24 @@ per al massimo otto anni dall’entrata in vigore della presente modifica.
 
 guimento del diploma secondo il diritto anteriore soltanto nei due anni successivi
 all’entrata in vigore della modifica della presente legge del 17 dicembre 2004.
+
+38
+
+39
+40
+
+12
+
+[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 cpv. 3, 1991 857 all. n. 4,
+1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 all. n. 1, 1998 1822 art. 2, 1999 2374
+n. I 2, 2003 187 all. n. II 2. RU 2003 4557 al. n. I 1]
+DCF dell’11 set. 1996
+RU 2005 4635; FF 2004 113.
+
+Scuole universitarie professionali. LF
+
+414.71
+
 B
 Riconoscimento di diplomi e diritto di portare un titolo
 1 Per i settori di studio di cui all’articolo 1 capoverso 1 lettere g–k vale quanto
@@ -909,14 +907,13 @@ considerati riconosciuti dalla Confederazione;
 b.
 
 le domande di riconoscimento di diplomi rilasciati da scuole universitarie
-professionali, pendenti al momento dell’entrata in vigore della modifica della presente legge del 17 dicembre 2004, sono decise dal Dipartimento secondo il diritto anteriore;
+professionali, pendenti al momento dell’entrata in vigore della modifica della presente legge del 17 dicembre 2004, sono decise dal DEFR secondo il diritto anteriore;
 
 c.
 
 dopo l’entrata in vigore della modifica della presente legge del 17 dicembre
 2004, la Confederazione provvede a organizzare le necessarie conversioni
-dei titoli conferiti secondo il diritto anteriore. Il Dipartimento disciplina le
-modalità.
+dei titoli conferiti secondo il diritto anteriore. Il DEFR disciplina le modalità.
 
 2 Il Consiglio federale disciplina il diritto di portare titoli conferito a persone che
 
@@ -929,17 +926,6 @@ Aiuti finanziari
 
 lettere g–k la Confederazione accorda, fino al 31 dicembre 2007, soltanto aiuti
 finanziari per i costi d’esercizio di cicli di studio delle scuole universitarie professionali.
-
-39
-
-RU 2005 4635 4643; FF 2004 113.
-
-13
-
-414.71
-
-Scuola universitaria
-
 2 Gli aiuti finanziari sono assegnati soltanto se:
 
 a.
@@ -963,58 +949,19 @@ i cicli di studio sono organizzati in maniera adeguata.
 
 stazioni.
 
-14
-
-414.71
-
-Scuole universitarie professionali – LF
-
-Allegato
-
-Modifica del diritto vigente
-1. Legge federale del 19 aprile 197840 sulla formazione professionale
-Art. 29 cpv. 1 primo periodo
-...
-Art. 29a
-...
-Art. 29b
-...
-Art. 47 cpv. 5
-...
-Art. 50 cpv. 4
-...
-Titolo prima dell’articolo 61
-...
-Art. 61 cpv. 1
-...
-Art. 64 cpv. 2 lett. g
-...
-
-40
-
-[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 cpv. 3, 1991 857 all. n. 4,
-1992 288 al. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2, 1998 1822 art. 2,
-1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557 all. n. I 1]. Le modifiche qui
-appresso sono state inserite nella LF menzionata.
-
-15
+13
 
 414.71
 
 Scuola universitaria
 
-2. Legge del 3 ottobre 195141 sull’agricoltura
-Art. 10e
-...
+Allegato
+
+Modifica del diritto vigente
+...41
 
 41
 
-16
+14
 
-[RU 1953 1133, 1962 1195 art. 14, 1967 760, 1968 95, 1971 1461 disp. fin. trans. tit. X,
-art. 6 n. 7, 1974 763, 1975 1088, 1977 2249 n. I 921 942 931, 1979 2060, 1982 1676
-all. n. 6, 1988 640, 1989 504 art. 33 lett. c, 1991 362 n. II 51 857 all. n. 25 2611,
-1992 1860 art. 75 n. 5 1986 art. 36 cpv. 1, 1993 1410 art. 92 n. 4 1571 2080 all. n. 11,
-1994 28, 1995 1469 art. 59 n. 3 1837 3517 n. I 2, 1997 1187 1190, 1998 1822 art. 15.
-RU 1998 3033 all. lett. c]. Le modifiche qui appresso sono state inserite nella L
-menzionata.
+Le mod. possono essere consultate alla RU 1996 2588.

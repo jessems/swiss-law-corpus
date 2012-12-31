@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2588_2588_2588"
 title: "Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen (Fachhochschulgesetz, FHSG)"
 short: "FHSG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2588_2588_2588/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2588_2588_2588-20070101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2588_2588_2588/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2588_2588_2588-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 414.71
 
 (Fachhochschulgesetz, FHSG)
-vom 6. Oktober 1995 (Stand am 13. Juni 2006)
+vom 6. Oktober 1995 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 27 Absatz 1, 27quater Absatz 2, 27sexies und 34ter Absatz 1
@@ -82,14 +82,14 @@ AS 1996 2588
 Art. 63, 64 und 66 der BV vom 18. April 1999 (SR 101).
 2
 Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
-(AS 2002 953 954; BBl 1999 297).
+(AS 2002 953; BBl 1999 297).
 3
 BBl 1994 III 789
 4
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 5
-Siehe auch die UeB zur Änd. vom 17. Dez. 2004 vor dem Anhang.
+Siehe auch die UeB zur Änd. vom 17. Dez. 2004 am Schluss dieses Textes.
 
 1
 
@@ -156,20 +156,20 @@ Stellung
 
 Fachhochschulen sind Ausbildungsstätten der Hochschulstufe, die grundsätzlich auf
 einer beruflichen Grundausbildung aufbauen.
-
-2
-
-Fachhochschulgesetz
-
 Art. 3
-
-414.71
 
 Aufgaben
 
 1 Die Fachhochschulen bereiten durch praxisorientierte Diplomstudien auf beruf-
 
 liche Tätigkeiten vor, welche die Anwendung wissenschaftlicher Erkenntnisse und
+
+2
+
+Fachhochschulgesetz
+
+414.71
+
 Methoden sowie, je nach Fachbereich, gestalterische und künstlerische Fähigkeiten
 erfordern.6
 2 Sie ergänzen die Diplomstudien durch ein Angebot an Weiterbildungsveranstal-
@@ -235,25 +235,25 @@ Menschen zu übernehmen.
 3 Auf der Masterstufe vermitteln die Fachhochschulen den Studierenden zusätzlich
 
 vertieftes, spezialisiertes und forschungsgestütztes Wissen und bereiten sie auf einen
-weiter gehenden berufsqualifizierenden Abschluss vor. Dabei ist der interdiszi6
+weiter gehenden berufsqualifizierenden Abschluss vor. Dabei ist der interdisziplinären Studiengestaltung mit angewandt-wissenschaftlicher Ausrichtung besondere Bedeutung beizumessen.
+
+6
 7
 8
 
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 
 3
 
 414.71
+Art. 59
 
 Hochschule
-
-plinären Studiengestaltung mit angewandt-wissenschaftlicher Ausrichtung besondere Bedeutung beizumessen.
-Art. 59
 
 Zulassung
 
@@ -290,7 +290,8 @@ die Musikhochschulen, die Hochschulen für Theater, die Hochschulen für
 Gestaltung und Kunst, den Fachhochschulbereich angewandte Psychologie
 und den Fachhochschulbereich angewandte Linguistik.
 
-3 Das Eidgenössische Volkswirtschaftsdepartement (Departement) bestimmt:
+3 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)11
+bestimmt:
 
 a.
 
@@ -316,17 +317,21 @@ andere Fachhochschule angerechnet.
 9
 10
 
+11
+
 4
 
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 Nicht in der AS veröffentlicht. Der Text dieser Beschlüsse kann beim Bundesamt für
-Berufsbildung und Technologie (BBT), Effingerstrasse 27, 3003 Bern, bezogen und unter
+Berufsbildung und Technologie (BBT), Effingerstrasse 27, 3003 Bern bezogen oder unter
 www.bbt.admin.ch eingesehen werden.
+Ausdruck gemäss Ziff. I 11 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 Fachhochschulgesetz
 
-Art. 611
+Art. 612
 
 414.71
 
@@ -341,7 +346,7 @@ gen einem Vollzeitstudium von mindestens drei Jahren.
 3 Die Studiengänge sind grundsätzlich auf die Kriterien der internationalen, insbe-
 
 sondere der europäischen Anerkennung der Diplome auszurichten.
-Art. 712
+Art. 713
 
 Studienleistungen, Diplome und Titel
 
@@ -351,7 +356,7 @@ Masterdiplom der Fachhochschule.
 2 Die Trägerschaft der Fachhochschule legt die zu erbringenden Studienleistungen
 
 fest.
-3 Das Departement:
+3 Das WBF:
 
 a.
 
@@ -375,13 +380,13 @@ Weiterbildung
 gebiet zu vertiefen oder sich gezielt Wissen auf neuen Gebieten anzueignen.
 1bis Die Fachhochschulen bieten insbesondere Nachdiplomstudien an, die zu einem
 
-Diplom der Fachhochschule führen.13
-2 Das Departement:
+Diplom der Fachhochschule führen.14
+2 Das WBF:
 
-11
 12
 13
 14
+15
 
 a.
 
@@ -394,15 +399,15 @@ Anforderungen erfüllen;
 
 c.
 
-legt die Titel fest.14
+legt die Titel fest.15
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 
 5
 
@@ -410,7 +415,7 @@ Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
 
 Hochschule
 
-3 Das anerkannte Diplom berechtigt zur Führung des entsprechenden Titels.15
+3 Das anerkannte Diplom berechtigt zur Führung des entsprechenden Titels.16
 
 Art. 9
 
@@ -418,19 +423,19 @@ Forschung und Entwicklung
 
 1 Die Fachhochschulen betreiben anwendungsorientierte Forschung und Entwick-
 
-lung und sichern damit die Verbindung zur Wissenschaft und zur Praxis. Sie integrieren die Ergebnisse in die Lehre.16
+lung und sichern damit die Verbindung zur Wissenschaft und zur Praxis. Sie integrieren die Ergebnisse in die Lehre.17
 2 Sie streben eine zweckmässige Zusammenarbeit und gemeinsame Nutzung von
 
 Infrastrukturen mit den universitären Forschungs- und Entwicklungsinstitutionen an.
 3 Die Fachhochschulen treffen mit den Auftraggebenden vertragliche Abmachungen
 
-über die Verwertung patentierbarer und nicht patentierbarer Ergebnisse von Forschungsprojekten, die von der öffentlichen Hand mitfinanziert werden.17
-4 Die Fachhochschulen fördern die Verwertung von Forschungsergebnissen.18
+über die Verwertung patentierbarer und nicht patentierbarer Ergebnisse von Forschungsprojekten, die von der öffentlichen Hand mitfinanziert werden.18
+4 Die Fachhochschulen fördern die Verwertung von Forschungsergebnissen.19
 5 Verwerten die Schule oder die Vertragspartner Forschungsergebnisse nicht inner-
 
 halb von zwei Jahren nach Projektabschluss, müssen die Verwertungsrechte den
-Institutionen angeboten werden, welche das Projekt massgeblich unterstützt haben.19
-Art. 1020
+Institutionen angeboten werden, welche das Projekt massgeblich unterstützt haben.20
+Art. 1021
 
 Dienstleistungen
 
@@ -441,7 +446,7 @@ Art. 11
 Wettbewerb
 
 Bei allen Dienstleistungen, die gleichwertig durch die Privatwirtschaft erbracht werden, darf der Wettbewerb nicht verfälscht werden.
-Art. 1221
+Art. 1222
 
 Anforderungen an die Lehrkräfte
 
@@ -450,30 +455,30 @@ Anforderungen an die Lehrkräfte
 ausbildung, über Forschungsinteresse sowie über eine didaktische Qualifikation
 ausweisen. Die Lehre in den richtungsspezifischen Fächern setzt zudem eine mehrjährige Berufserfahrung voraus.
 
-15
 16
 17
 18
 19
 20
 21
+22
 
 6
 
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
-(AS 2002 953 954; BBl 1999 297).
+(AS 2002 953; BBl 1999 297).
 Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
-(AS 2002 953 954; BBl 1999 297).
+(AS 2002 953; BBl 1999 297).
 Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
-(AS 2002 953 954; BBl 1999 297).
+(AS 2002 953; BBl 1999 297).
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 
 Fachhochschulgesetz
 
@@ -494,7 +499,7 @@ Assistenten sowie weiteres wissenschaftliches, technisches und administratives
 Personal beiziehen.
 Art. 14
 
-Genehmigung22
+Genehmigung23
 
 1 Die Errichtung und die Führung einer Fachhochschule bedürfen der Genehmigung
 
@@ -526,7 +531,7 @@ f.
 
 die Qualitätskontrolle und die interne Evaluation sicherstellt;
 
-f bis.23 akkreditiert ist;
+f bis.24 akkreditiert ist;
 g.
 
 allen Fachhochschulangehörigen in angemessener Weise Mitwirkungsrechte
@@ -543,17 +548,17 @@ Art. 15
 
 Verfahren für die Errichtung
 
-1 Gesuche um Errichtung und Führung von Fachhochschulen sind dem zuständigen
+1 Gesuche um Errichtung und Führung von Fachhochschulen sind dem WBF einzu-
 
-Departement einzureichen. Der Standortkanton hat zum Gesuch Stellung zu nehmen,
-falls er nicht selbst Träger der Schule ist.
-22
+reichen. Der Standortkanton hat zum Gesuch Stellung zu nehmen, falls er nicht
+selbst Träger der Schule ist.
 23
+24
 
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 
 7
 
@@ -567,8 +572,8 @@ Organe des Bundes und der Kantone einzuholen.
 
 3. Abschnitt:
 Planung, Akkreditierung und Qualitätssicherung von
-Fachhochschulen24
-Art. 1625
+Fachhochschulen25
+Art. 1626
 
 Zielvorgaben des Bundes, Studiengänge
 
@@ -578,9 +583,9 @@ Organe des Bundes und der Kantone sowie der Praxis Zielvorgaben für die Fachhoc
 2 Der Bund und die Kantone legen in einer Vereinbarung Grundsätze für das Ange-
 
 bot an Diplomstudiengängen fest.
-3 Das Departement bestimmt die Studiengänge und ihre Bezeichnung und ordnet sie
+3 Das WBF bestimmt die Studiengänge und ihre Bezeichnung und ordnet sie den
 
-den Fachbereichen zu.
+Fachbereichen zu.
 4 Es hört vorgängig die Kantone, die Träger der Fachhochschulen und ihre gemein-
 
 samen Organe an.
@@ -591,10 +596,9 @@ Entwicklungspläne
 1 Die Träger der Fachhochschulen erarbeiten auf der Grundlage der Zielvorgaben
 
 des Bundesrates mehrjährige Entwicklungspläne.
-2 Die Entwicklungspläne bedürfen der Genehmigung durch das zuständige Departe-
+2 Die Entwicklungspläne bedürfen der Genehmigung durch das WBF.
 
-ment.
-Art. 17a26
+Art. 17a27
 
 Akkreditierung und Qualitätssicherung
 
@@ -604,26 +608,25 @@ fördern die Qualität der Diplomausbildung, der anwendungsorientierten Forschun
 der Weiterbildung und der Dienstleistungen. Die Fachhochschulen und ihre Studiengänge werden akkreditiert.
 2 Das
 
-Departement akkreditiert die Fachhochschulen und die Studiengänge. Es
-erlässt Richtlinien über die Akkreditierung.
+WBF akkreditiert die Fachhochschulen und die Studiengänge. Es erlässt
+Richtlinien über die Akkreditierung.
 
-3 Das Departement kann mit den Kantonen vereinbaren, die Prüfung der Akkreditie-
+3 Das WBF kann mit den Kantonen vereinbaren, die Prüfung der Akkreditierungsge-
 
-rungsgesuche und, auf Gesuch in begründeten Fällen, die Akkreditierung einzelner
-Studiengänge Dritten zu übertragen.
+suche und, auf Gesuch in begründeten Fällen, die Akkreditierung einzelner Studiengänge Dritten zu übertragen.
 
-24
 25
 26
+27
 
 8
 
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 
 Fachhochschulgesetz
 
@@ -642,7 +645,7 @@ Abgeltungen an Fachhochschulen
 
 1 Der Bund leistet im Rahmen der bewilligten Kredite Abgeltungen für Investitionen
 
-und Betrieb von öffentlichrechtlichen Fachhochschulen, sofern diese den Bestimmungen dieses Gesetzes und den einschlägigen Verordnungen des Bundes entsprechen.27
+und Betrieb von öffentlichrechtlichen Fachhochschulen, sofern diese den Bestimmungen dieses Gesetzes und den einschlägigen Verordnungen des Bundes entsprechen.28
 2 Bundesbeiträge werden nur gewährt, wenn die Fachhochschule:
 
 a.
@@ -661,7 +664,7 @@ d.
 
 zweckmässig organisiert ist.
 
-3 ...28
+3 ...29
 4 Ein Bundesbeitrag wird in der Regel nur gewährt, wenn der Standortkanton oder
 
 die Trägerschaft eine angemessene Eigenleistung erbringt.
@@ -677,8 +680,8 @@ hochschulen. Als anrechenbare Kosten gelten die effektiv notwendigen Aufwendunge
 Forschung ausgerichtet. Der Bundesrat regelt das Verfahren der Beitragsgewährung
 und legt die Einzelheiten der Bemessungskriterien sowie der Berechnungsgrundlagen fest. Die Betriebsbeiträge setzen sich wie folgt zusammen:
 
-27
 28
+29
 
 a.
 
@@ -691,9 +694,9 @@ von Drittmitteln (Gelder aus Projekten der Kommission für Technologie und
 Innovation oder des Nationalfonds, aus EU-Projekten und privaten Drittmitteln) berücksichtigt.
 
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 Aufgehoben durch Ziff. I des BG vom 17. Dez. 2004, mit Wirkung seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 
 9
 
@@ -704,29 +707,28 @@ Hochschule
 
 Für den Aufbau von Forschungs- und Weiterbildungskompetenz an den
 Fachhochschulen können Beiträge an Qualifizierungsmassnahmen entrichtet
-werden.29
+werden.30
 
-Art. 2030
+Art. 2031
 Art. 21
 
 Beiträge an die Weiterbildung im Ausland
 
 Der Bund kann an hervorragende Absolventinnen und Absolventen von Fachhochschulen leistungsbezogene Beiträge an die Weiterbildung im Ausland ausrichten.
 
-5. Abschnitt: Strafbestimmungen31
+5. Abschnitt: Strafbestimmungen
 Art. 22
 1 Wer sich einen Titel nach den Artikeln 7 Absatz 4 oder 8 Absatz 3 anmasst, wird
 
-mit Haft oder Busse bestraft.32
+mit Busse bestraft.32
 2 Wer eine Schule ohne die entsprechende Genehmigung (Art. 14) als Fachhoch-
 
-schule im Sinne dieses Gesetzes führt oder bezeichnet, wird mit Haft oder Busse
-bestraft.
+schule im Sinne dieses Gesetzes führt oder bezeichnet, wird mit Busse bestraft.33
 3 Widerhandlungen sind auch strafbar, wenn sie fahrlässig begangen werden.
 4 Die Strafverfolgung ist Sache der Kantone.
 
-Abschnitt 5a:33 ...
-Art. 22a
+Abschnitt 5a: ...
+Art. 22a34
 
 6. Abschnitt: Vollzug
 Art. 23
@@ -734,27 +736,26 @@ Art. 23
 Bundesrat
 
 Der Bundesrat erlässt die Vollzugsvorschriften.
-29
+
 30
 31
-
 32
 33
+34
 
 10
 
 Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2003
-(AS 2002 953 954; BBl 1999 297).
+(AS 2002 953; BBl 1999 297).
 Aufgehoben durch Ziff. I des BG vom 17. Dez. 2004, mit Wirkung seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
-Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
-Eingefügt durch Ziff. I des BG vom 17. Dez. 2004 (AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+Eingefügt durch Ziff. I des BG vom 17. Dez. 2004 (AS 2005 4635; BBl 2004 145).
 Aufgehoben durch Anhang Ziff. 37 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Fachhochschulgesetz
 
@@ -767,7 +768,7 @@ Eidgenössische Fachhochschulkommission
 1 Zur Beratung beim Vollzug dieses Gesetzes setzt der Bundesrat eine Eidgenössi-
 
 sche Fachhochschulkommission ein.
-2 Die Fachhochschulkommission hat insbesondere folgende Aufgaben:34
+2 Die Fachhochschulkommission hat insbesondere folgende Aufgaben:35
 
 a.
 
@@ -781,11 +782,11 @@ c.
 
 Sie beurteilt periodisch, ob die Voraussetzungen für die Führung der einzelnen Fachhochschulen erfüllt sind.
 
-d.35 Sie beurteilt Anträge auf Akkreditierung und Anträge auf Übertragung der
+d.36 Sie beurteilt Anträge auf Akkreditierung und Anträge auf Übertragung der
 Prüfung der Akkreditierungsgesuche oder der Akkreditierung auf Dritte.
 e.
 
-...36
+...37
 
 f.
 
@@ -794,11 +795,11 @@ für die Entwicklung der Fachhochschulen.
 
 g.
 
-Sie nimmt zuhanden des zuständigen Departements Stellung zu den Entwicklungsplänen der einzelnen Fachhochschulen.
+Sie nimmt zuhanden des WBF Stellung zu den Entwicklungsplänen der einzelnen Fachhochschulen.
 
 h.
 
-Sie berät das zuständige Departement bei der Regelung der Zulassungsvoraussetzungen.
+Sie berät das WBF bei der Regelung der Zulassungsvoraussetzungen.
 
 3 Die Fachhochschulkommission kann zur Erfüllung ihrer Aufgaben Fachleute bei-
 
@@ -814,20 +815,20 @@ Art. 25
 schulen in Fachhochschulen und die Titelführung der bisherigen Absolventen.
 2 Die Artikel 59, 60 und 64 Absatz 1 Buchstabe d des Bundesgesetzes vom 19. April
 
-197837 über die Berufsbildung treten fünf Jahre nach Inkrafttreten dieses Gesetzes
+197838 über die Berufsbildung treten fünf Jahre nach Inkrafttreten dieses Gesetzes
 ausser Kraft.
 
-34
 35
 36
 37
+38
 
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 Aufgehoben durch Ziff. I des BG vom 17. Dez. 2004, mit Wirkung seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
+(AS 2005 4635; BBl 2004 145).
 [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Anhang Ziff. 1, 1998 1822
 Art. 2, 1999 2374 Ziff. I 2. AS 2003 4557 Anhang Ziff. I 1]
@@ -844,19 +845,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 199638
+Datum des Inkrafttretens: 1. Oktober 199639
 
-38
-
-12
-
-BRB vom 11. Sept. 1996 (AS 1996 2595).
-
-Fachhochschulgesetz
-
-414.71
-
-Übergangsbestimmungen zur Änderung vom 17. Dezember 200439
+Übergangsbestimmungen zur Änderung vom 17. Dezember 200440
 A
 Diplomstudien nach bisherigem Recht
 1 Die Fachhochschulen bieten für Studierende, die ihr Studium vor dem Inkrafttreten
@@ -877,18 +868,31 @@ Gesetzes von den zuständigen kantonalen Direktorenkonferenzen anerkannten Fachh
 b.
 
 Die beim Inkrafttreten der Änderung vom 17. Dezember 2004 dieses Gesetzes hängigen Gesuche um Anerkennung der Fachhochschuldiplome werden
-nach bisherigem Recht durch das Departement beurteilt.
+nach bisherigem Recht durch das WBF beurteilt.
 
 c.
 
 Der Bund sorgt nach Inkrafttreten der Änderung vom 17. Dezember 2004
 dieses Gesetzes für die notwendigen Umwandlungen von nach bisherigem
-Recht verliehenen Titeln. Das Departement regelt die Einzelheiten.
+Recht verliehenen Titeln. Das WBF regelt die Einzelheiten.
 
 2 Der Bundesrat regelt die Titelführung für Personen, die vor dem Inkrafttreten der
 
 Änderung vom 17. Dezember 2004 dieses Gesetzes ein Fachhochschuldiplom
 erworben oder ein Studium an einer Fachhochschule aufgenommen haben.
+
+39
+40
+
+12
+
+BRB vom 11. Sept. 1996
+AS 2005 4635; BBl 2004 145
+
+Fachhochschulgesetz
+
+414.71
+
 C
 Finanzhilfen
 1 In den Bereichen nach Artikel 1 Absatz 1 Buchstaben g–k leistet der Bund bis zum
@@ -897,8 +901,6 @@ Finanzhilfen
 an die Betriebskosten von Fachhochschulstudiengängen.
 2 Finanzhilfen werden nur gewährt, wenn:
 
-39
-
 a.
 
 die Einrichtung keinen Erwerbszweck verfolgt;
@@ -906,14 +908,6 @@ die Einrichtung keinen Erwerbszweck verfolgt;
 b.
 
 der Studiengang grundsätzlich allen Personen offen steht, welche die Zulassungsvoraussetzungen erfüllen;
-
-AS 2005 4635 4643; BBl 2004 145
-
-13
-
-414.71
-
-Hochschule
 
 c.
 
@@ -925,57 +919,19 @@ der Studiengang zweckmässig organisiert ist.
 
 3 Die Beiträge sind im Sinne von Artikel 19 Absatz 2 leistungsbezogen auszurichten.
 
-14
-
-Fachhochschulgesetz
-
-414.71
-Anhang
-
-Änderung bisherigen Rechts
-1. Bundesgesetz vom 19. April 197840 über die Berufsbildung
-Art. 29 Abs. 1 erster Satz
-...
-Art. 29a
-...
-Art. 29b
-...
-Art. 47 Abs. 5
-...
-Art. 50 Abs. 4
-...
-Gliederungstitel vor Art. 61
-...
-Art. 61 Abs. 1
-...
-Art. 64 Abs. 2 Bst. g
-...
-
-40
-
-[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
-
-1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2, 1998 1822
-Art. 2, 1999 2374 Ziff. I 2. AS 2003 4557 Anhang Ziff. I 1]
-
-15
+13
 
 414.71
 
 Hochschule
 
-2. Landwirtschaftsgesetz vom 3. Oktober 195141
-Art. 10e
-...
+Anhang
+
+Änderung bisherigen Rechts
+...41
 
 41
 
-16
+14
 
-[AS 1953 1073, 1962 1144 Art. 14, 1967 722, 1968 92, 1971 1465 SchlB und UeB zum
-X. Tit. Ziff. II Art. 6 Ziff. 7, 1974 763, 1975 1088, 1977 2249 Ziff. I 921 942 931,
-1979 2058, 1982 1676 Anhang Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362
-Ziff. II 51 857 Anhang Ziff. 25 2611, 1992 1860 Art. 75 Ziff. 5 1986 Art. 36 Abs. 1,
-1993 1410 Art. 92 Ziff. 4 1571 2080 Anhang Ziff. 11, 1994 28, 1995 1469 Art. 59 Ziff. 3
-1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2, 1997 1187 1190, 1998 1822 Art. 15.
-AS 1998 3033 Anhang Bst. c]
+Die Änderungen können unter AS 1996 2588 konsultiert werden.
