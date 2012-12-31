@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "550.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/550.1-071.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/550.1-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23646"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -217,7 +217,7 @@ Die Polizei darf eine Person in Gewahrsam nehmen, wenn
 
 <sup>2</sup> Sie gibt ihr Gelegenheit, eine Anwältin oder einen Anwalt zu bestellen, und, soweit dadurch der Zweck des polizeilichen Gewahrsams nicht gefährdet wird, eine Person ihres Vertrauens zu benachrichtigen. Ist die in Gewahrsam genommene Person dazu nicht in der Lage, hat die Polizei so schnell wie möglich Angehörige oder Familiengenossen zu benachrichtigen, soweit dies nicht dem mutmasslichen Willen der Person widerspricht.
 
-<sup>3</sup> Ist die Person unmündig oder entmündigt, ist ohne Verzug eine für die elterliche Sorge oder Obhut oder für die vormundschaftliche Aufsicht verantwortliche Person oder Stelle zu benachrichtigen.
+<sup>3</sup> Ist die Person minderjährig oder steht sie unter umfassender Beistandschaft, ist ohne Verzug eine für die elterliche Sorge, Obhut oder Vormundschaft oder für die Beistandschaft verantwortliche Person oder Stelle zu benachrichtigen.[^8]
 
 <sup>4</sup> Die Person muss mit den sie bewachenden Personen Kontakt aufnehmen können, wenn sie Hilfe benötigt.
 
@@ -233,20 +233,20 @@ Die Polizei darf eine Person in Gewahrsam nehmen, wenn
 
 Auf Ersuchen der zuständigen Stelle führt die Polizei eine Person dieser Stelle vor oder einer anderen Stelle zu.
 
-###### § 29 Zuführung von Unmündigen und Entmündigten
+###### § 29[^8] Zuführung von minderjährigen und unter umfassender Beistandschaft stehenden Personen
 
-<sup>1</sup> Die Polizei darf eine unmündige oder entmündigte Person in ihre Obhut nehmen, wenn sich die Person
+<sup>1</sup> Die Polizei darf eine minderjährige oder unter umfassender Beistandschaft stehende Person in ihre Obhut nehmen, wenn sich die Person
 
-- a. der elterlichen oder vormundschaftlichen Aufsicht entzieht,
+- a. der elterlichen oder der von der Kindes- und Erwachsenenschutzbehörde (KESB) angeordneten Aufsicht entzieht,
 - b. an Orten aufhält, wo ihr eine Gefahr für ihre körperliche, sexuelle oder psychische Integrität droht.
 
-<sup>2</sup> Die Polizei führt die Person ohne Verzug der Inhaberin oder dem Inhaber der elterlichen Sorge oder Obhut, der zuständigen Vormundschaftsbehörde oder einer von diesen Stellen bezeichneten Stelle zu.
+<sup>2</sup> Die Polizei führt die Person ohne Verzug der Inhaberin oder dem Inhaber der elterlichen Sorge oder Obhut, der zuständigen KESB oder einer von diesen Stellen bezeichneten Stelle zu.
 
-<sup>3</sup> Zuführungen im Sinne von Abs. 2 dürfen auch bei unmündigen und entmündigten Personen erfolgen, die in Gewahrsam genommen worden sind.
+<sup>3</sup> Zuführungen im Sinne von Abs. 2 dürfen auch bei minderjährigen und unter umfassender Beistandschaft stehenden Personen erfolgen, die in Gewahrsam genommen worden sind.
 
 ###### § 30 Transporte
 
-Der Transport von in Gewahrsam genommenen, festgenommenen oder gefangenen Personen erfolgt durch die Polizei. Vorbehalten bleibt § 5 Abs. 2 des Polizeiorganisationsgesetzes (POG) vom 29. November 2004[^8].
+Der Transport von in Gewahrsam genommenen, festgenommenen oder gefangenen Personen erfolgt durch die Polizei. Vorbehalten bleibt § 5 Abs. 2 des Polizeiorganisationsgesetzes (POG) vom 29. November 2004[^9].
 
 ###### § 31 Rückführung von ausreisepflichtigen Personen
 
@@ -278,7 +278,7 @@ Die Polizei darf eine Person von einem Ort wegweisen oder für längstens 24 Stu
 
 <sup>3</sup> Die Verfügung legt die Dauer und den räumlichen Geltungsbereich der Massnahme fest.
 
-<sup>4</sup> In Fällen von Abs. 2 kann die Verfügung innert fünf Tagen nach ihrer Mitteilung beim Haftrichter angefochten werden. Dem Lauf der Rechtsmittelfrist und der Einreichung des Rechtsmittels kommen keine aufschiebende Wirkung zu. Im Übrigen gelten für das Verfahren sinngemäss die Bestimmungen des Gewaltschutzgesetzes vom 19. Juni 2006[^9]. \* Aufgehoben durch Urteil des Bundesgerichts 1C_179/2008 vom 30. September 2009.
+<sup>4</sup> In Fällen von Abs. 2 kann die Verfügung innert fünf Tagen nach ihrer Mitteilung beim Haftrichter angefochten werden. Dem Lauf der Rechtsmittelfrist und der Einreichung des Rechtsmittels kommen keine aufschiebende Wirkung zu. Im Übrigen gelten für das Verfahren sinngemäss die Bestimmungen des Gewaltschutzgesetzes vom 19. Juni 2006[^10]. \* Aufgehoben durch BGE 136 I 87 (Urteil des Bundesgerichts 1C_179/2008 vom 30. September 2009).
 
 ## G. Durchsuchung
 
@@ -426,11 +426,11 @@ Die Polizei darf Tiere sowie Fahrzeuge und andere Gegenstände von einem Ort fer
 
 ###### § 48 Rechtsschutz und Schadenersatz
 
-<sup>1</sup> Die Gemeinden schützen die Angehörigen und Hilfskräfte ihrer Polizeien im Sinne von § 32 des Personalgesetzes vom 27. September 1998[^10].
+<sup>1</sup> Die Gemeinden schützen die Angehörigen und Hilfskräfte ihrer Polizeien im Sinne von § 32 des Personalgesetzes vom 27. September 1998[^11].
 
-<sup>2</sup> Erleiden Angehörige oder Hilfskräfte einer kommunalen Polizei im Zusammenhang mit der Dienstausübung einen Schaden, so stehen ihnen wenigstens jene Rechtsansprüche zu, über welche die Angehörigen und Hilfskräfte der Kantonspolizei gemäss § 42 lit. b des Personalgesetzes[^10] verfügen.
+<sup>2</sup> Erleiden Angehörige oder Hilfskräfte einer kommunalen Polizei im Zusammenhang mit der Dienstausübung einen Schaden, so stehen ihnen wenigstens jene Rechtsansprüche zu, über welche die Angehörigen und Hilfskräfte der Kantonspolizei gemäss § 42 lit. b des Personalgesetzes[^11] verfügen.
 
-<sup>3</sup> Hat die amtliche Tätigkeit zu ausserkantonalen Einsätzen entsandter kantonaler oder kommunaler Angehöriger der Polizei oder Hilfskräfte eine persönliche Haftung zur Folge, so werden sie gemäss § 28 des Haftungsgesetzes vom 14. September 1969[^11] wie bei Einsätzen im Kanton Zürich schadlos gehalten.
+<sup>3</sup> Hat die amtliche Tätigkeit zu ausserkantonalen Einsätzen entsandter kantonaler oder kommunaler Angehöriger der Polizei oder Hilfskräfte eine persönliche Haftung zur Folge, so werden sie gemäss § 28 des Haftungsgesetzes vom 14. September 1969[^12] wie bei Einsätzen im Kanton Zürich schadlos gehalten.
 
 # 6. Abschnitt: Gefahrenabwehr durch Private
 
@@ -462,11 +462,11 @@ Private Alarmanlagen, mit denen die Polizei direkt alarmiert werden kann, bedür
 
 ###### § 51 Grundsatz
 
-Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^12].
+Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^13].
 
 ###### § 52 Datenbearbeitung
 
-<sup>1</sup> Die Datenbearbeitung und der Betrieb von Datenbearbeitungssystemen erfolgen gemäss § 34 POG[^8].
+<sup>1</sup> Die Datenbearbeitung und der Betrieb von Datenbearbeitungssystemen erfolgen gemäss § 34 POG[^9].
 
 <sup>2</sup> Die Polizei kann besonders schützenswerte Personendaten und Persönlichkeitsprofile bearbeiten, soweit es zur Erfüllung ihrer Aufgaben unentbehrlich ist.
 
@@ -483,7 +483,7 @@ Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes
 
 <sup>1</sup> Die Polizei kann Personendaten an andere Polizeistellen und Dritte weiterleiten, wenn dies
 
-- a. gesetzlich vorgesehen ist, \* Aufgehoben durch Urteil des Bundesgerichts 1C_179/2008 vom 30. September 2009.
+- a. gesetzlich vorgesehen ist, \* Aufgehoben durch BGE 136 I 87 (Urteil des Bundesgerichts 1C_179/2008 vom 30. September 2009).
 - b. für die Erfüllung der jeweiligen öffentlichen Aufgabe notwendig ist oder
 - c. für den Schutz der Empfängerinnen und Empfänger notwendig ist.
 
@@ -495,7 +495,7 @@ Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes
 
 ###### § 55 Grundsatz
 
-Die Haftung richtet sich nach den Bestimmungen des Haftungsgesetzes[^11].
+Die Haftung richtet sich nach den Bestimmungen des Haftungsgesetzes[^12].
 
 ###### § 56 Schädigung aus rechtmässiger Tätigkeit
 
@@ -540,13 +540,13 @@ Fallen bei Sicherstellung, Fernhaltung, Wegschaffung, Aufbewahrung, Vorkehrungen
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten vom 14. September 1969[^11]: . . .[^13]
-- b. Das Polizeiorganisationsgesetz vom 29. November 2004[^8]: . . .[^13]
+- a. Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten vom 14. September 1969[^12]: . . .[^14]
+- b. Das Polizeiorganisationsgesetz vom 29. November 2004[^9]: . . .[^14]
 - c. Die
 
 # Strafprozessordnung
 
-vom 4. Mai 1919[^14]: . . .[^13]
+vom 4. Mai 1919[^15]: . . .[^14]
 
 [^1]: OS 64, 324.
 [^2]: Inkrafttreten: 1. Juli 2009.
@@ -555,10 +555,11 @@ vom 4. Mai 1919[^14]: . . .[^13]
 [^5]: LS 211.1.
 [^6]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 585; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 [^7]: SR 311.0.
-[^8]: LS 551.1.
-[^9]: LS 351.
-[^10]: LS 177.10.
-[^11]: LS 170.1; heute: Haftungsgesetz.
-[^12]: LS 170.4.
-[^13]: Text siehe OS 64, 324.
-[^14]: Aufgehoben.
+[^8]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^9]: LS 551.1.
+[^10]: LS 351.
+[^11]: LS 177.10.
+[^12]: LS 170.1; heute: Haftungsgesetz.
+[^13]: LS 170.4.
+[^14]: Text siehe OS 64, 324.
+[^15]: Aufgehoben.
