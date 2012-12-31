@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/786"
 title: "Ordonnance du 7 novembre 2007 régissant les émoluments de l'Office fédéral des routes (Ordonnance sur les émoluments de l'OFROU, OEmol-OFROU)"
 short: "OEmol-OFRO"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20121001-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des routes
 172.047.40
 
 (Ordonnance sur les émoluments de l’OFROU, OEmol-OFROU)
-du 7 novembre 2007 (Etat le 1er octobre 2012)
+du 7 novembre 2007 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -76,18 +76,46 @@ RS 172.041.1
 1
 
 172.047.40
-Art. 5
+Art. 54
 
 Emoluments et frais perçus selon la législation fédérale
 
 Renonciation aux émoluments
 
-1 Les données extraites du système d’information pour la gestion des routes et du
+1 Les données relatives à l’infrastructure extraites du système d’information pour la
 
-trafic sont remises gratuitement si elles sont destinées à l’usage privé. Cette disposition ne s’applique pas aux exploitations spéciales faisant l’objet d’une commande.
-2 Aucun émolument n’est perçu pour la transmission des données de l’inventaire
-fédéral visé à l’art. 3, al. 1, de l’ordonnance du 14 avril 2010 concernant l’inventaire
-fédéral des voies de communication historiques de la Suisse4.5
+gestion des routes et du trafic (MISTRA) sont remises gratuitement si elles sont
+destinées à l’usage privé.
+2 Les données de l’inventaire fédéral visé à l’art. 3, al. 1, de l’ordonnance du 14 avril
+
+2010 concernant l’inventaire fédéral des voies de communication historiques de la
+Suisse5 sont remises gratuitement.
+3 Les données extraites de la partie analyse du registre des accidents de la route
+
+(registre d’analyse), lorsqu’elles relèvent de la compétence d’un canton en vertu de
+l’art. 16, al. 2, de l’ordonnance du 14 avril 2010 sur le registre des accidents de la
+route6, sont remises gratuitement au canton compétent ainsi qu’aux tiers qu’il mandate pour le traitement de ces données.
+4 Les données suisses extraites du registre d’analyse sont remises gratuitement aux
+
+unités administratives de la Confédération visées à l’art. 6 de l’ordonnance du
+25 novembre 1998 sur l’organisation du gouvernement et de l’administration7 ainsi
+qu’aux tiers qu’elles mandatent pour le traitement de ces données.
+5 Les données suisses relatives au monitorage du trafic sont remises gratuitement
+
+aux cantons, aux unités administratives de la Confédération ainsi qu’aux tiers qu’ils
+mandatent pour le traitement de ces données.
+Art. 5a8
+
+Réduction des émoluments
+
+1 Une réduction des émoluments de 50 % est accordée lorsque les données suisses
+
+extraites du registre d’analyse sont remises aux cantons ainsi qu’aux tiers qu’ils
+mandatent pour le traitement de ces données.
+2 Une réduction des émoluments de 50 % est accordée lorsque les données suisses
+
+extraites du registre d’analyse et liées à d’autres données sont remises aux cantons
+ainsi qu’aux tiers qu’ils mandatent pour le traitement de ces données.
 
 Art. 6
 
@@ -96,7 +124,28 @@ Supplément d’émolument
 Lorsque la décision ou la prestation demandée est particulièrement étendue, qu’elle
 présente un degré de difficulté ou d’urgence particulier, l’émolument peut être
 majoré de 50 % au plus.
+
+4
+5
+6
+7
+8
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6963).
+RS 451.13
+RS 741.57
+RS 172.010.1
+Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6963).
+
+Ordonnance sur les émoluments de l’OFROU
+
 Art. 7
+
+172.047.40
 
 Encaissement
 
@@ -119,7 +168,7 @@ Art. 9
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 19 juin 1995 sur les émoluments de l’OFROU6 est abrogée.
+L’ordonnance du 19 juin 1995 sur les émoluments de l’OFROU9 est abrogée.
 Art. 10
 
 Disposition transitoire
@@ -127,30 +176,16 @@ Disposition transitoire
 Les procédures administratives et les prestations qui ne sont pas encore achevées au
 moment de l’entrée en vigueur de la présente ordonnance sont régies par le droit
 antérieur.
-
-4
-5
-
-6
-
-2
-
-RS 451.13
-Introduit par le ch. 1 de l’annexe à l’O du 14 avril 2010 concernant l’inventaire fédéral
-des voies de communication historiques de la Suisse, en vigueur depuis le 1er juillet 2010
-(RO 2010 1593).
-[RO 1995 3991, 1998 1796 art. 1 ch. 3, 2002 4212 art. 29 al. 2 ch. 3, 2003 3369,
-2006 1673 4705 ch. II 61]
-
-Ordonnance sur les émoluments de l’OFROU
-
 Art. 11
-
-172.047.40
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
+
+9
+
+[RO 1995 3991, 1998 1796 art. 1 ch. 3, 2002 4212 art. 29 al. 2 ch. 3, 2003 3369,
+2006 1673 4705 ch. II 61]
 
 3
 
@@ -158,7 +193,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2008.
 
 Emoluments et frais perçus selon la législation fédérale
 
-Annexe7
+Annexe10
 (art. 4)
 
 Emoluments pour prestations et autorisations spéciales
@@ -169,7 +204,7 @@ francs
 Octroi ou refus d’autorisations pour l’importation ou le transit
 transfrontalier avec un véhicule spécial ou un chargement
 indivisible (art. 78, al. 2, et 79, al. 1 et 5, de l’ordonnance du
-13 nov. 1962 sur les règles de la circulation routière, OCR8)
+13 nov. 1962 sur les règles de la circulation routière, OCR11)
 
 1.1
 
@@ -218,64 +253,61 @@ Autorisation durable
 
 3
 
-Requêtes des registres de la circulation routière
+Requêtes aux systèmes d’information de l’OFROU
 
 3.1
+
+Registres relatifs à l’admission à la circulation
+
+3.1.1
 
 Données sur les détenteurs dans le cadre d’une procédure
 relative aux amendes d’ordre, par adresse
 
 2
 
-3.2
+3.1.2
 
 Requête dans la banque de données, par véhicule ou détenteur
 
 50
 
-3.3
+3.1.3
 
 Requête sur microfilm, par véhicule
 
 80
 
-3.4
+3.1.4
 
 Renseignements sur l’historique du véhicule dans la banque
 de données, par véhicule
 
 50
 
-3.5
-
 Renseignements sur l’historique du véhicule sur microfilm,
 par véhicule
 
 100
 
-3.6
-
 Rappel de véhicules pour raison de sécurité, par manque
 
 2500
 
-3.7
+3.1.5
+3.1.6
 
-Evaluation de base au moyen de la banque de données
-d’évaluation sur support de données électronique
-(données brutes), par évaluation
+10
 
-2100
-
-7
-8
+11
 
 4
 
 400
 
-Mise à jour selon le ch. II 2 de l’annexe 2 à l’O du 29 août 2012 sur la poste, en vigueur
-depuis le 1er oct. 2012 (RO 2012 5009).
+Mise à jour selon le ch. I de l’O du 29 juin 2011 (RO 2011 3893), le ch. II 2 de l’annexe
+2 à l’O du 29 août 2012 sur la poste (RO 2012 5009 et le ch. II de l’O du 30 nov. 2012, en
+vigueur depuis le 1er janv. 2013 (RO 2012 6963).
 RS 741.11
 
 Ordonnance sur les émoluments de l’OFROU
@@ -283,11 +315,15 @@ Ordonnance sur les émoluments de l’OFROU
 172.047.40
 francs
 
-3.8
+3.1.7
 
-3.9
-3.10
-3.11
+Evaluation de base au moyen de la banque de données
+d’évaluation sur support de données électronique
+(données brutes), par évaluation
+
+2100
+
+3.1.8
 
 Evaluation individuelle au moyen de la banque de données
 d’évaluation sur support de données électronique (données
@@ -295,20 +331,61 @@ brutes), par évaluation
 
 2500
 
+3.1.9
+
 Evaluation de la marque, de la forme de la carrosserie, du
 genre de véhicule sur support de données électronique (totaux)
 
 425
 
-Recherches pour les autorités pénales (version électronique),
+3.1.10 Recherches pour les autorités pénales (version électronique),
 par mandat
 
 425
 
-Renseignements sur les données collectives (à partir de la
-liste) sur l’état des mises en circulation, par véhicule
+3.1.11 Renseignements sur les données collectives (à partir de
+la liste) sur l’état des mises en circulation, par véhicule
 
 10
+
+3.2
+
+Registre des accidents de la route
+
+3.2.1
+
+Remise des données suisses extraites du registre d’analyse,
+par bloc, par année
+
+500
+
+Accès aux données suisses extraites du registre d’analyse,
+pour une durée d’une année
+a. pour le 1er à 3e accès, chacun
+b. pour le 4e à 7e accès, chacun
+c. à partir du 8e accès, chacun
+
+2000
+1000
+500
+
+Accès aux données suisses extraites du registre d’analyse qui
+sont liées à d’autres données, pour une durée d’une année
+a. jusqu’à 3 accès
+b. pour tout accès supplémentaire, chacun
+
+10 000
+3000
+
+3.2.2
+
+3.2.3
+
+3.3
+
+Monitorage du trafic
+Accès aux données suisses concernant le monitorage du trafic,
+pour une durée d’une année
 
 4
 
@@ -357,6 +434,14 @@ de la durée de validité restante
 
 5
 
+172.047.40
+
+Emoluments et frais perçus selon la législation fédérale
+
+francs
+
+5
+
 Octroi et refus d’autorisation dans la zone des routes
 nationales
 
@@ -364,7 +449,7 @@ nationales
 
 Autorisation pour des installations destinées au ravitaillement
 et à la restauration sur les aires de repos
-(art. 7 de l’ordonnance du 7 nov. 2007 sur les routes nationales9)
+(art. 7 de l’ordonnance du 7 nov. 2007 sur les routes nationales12)
 
 300
 
@@ -384,14 +469,8 @@ routière: en fonction du temps consacré
 jusqu’à
 5000
 
-9
-
-RS 725.111
-
-5
-
-172.047.40
+12
 
 6
 
-Emoluments et frais perçus selon la législation fédérale
+RS 725.111
