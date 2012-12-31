@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 07.01"
 title: "Règlement d’application de la loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/178260/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/178262/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31687"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ assurance en cas de maternité et d’adoption
 J 5 07.01
 
 Tableau historique
-du 11 mai 2001
+du 11 mai 2005
 (Entrée en vigueur : 1 er juillet 2005)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 16h de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité, du 25 septembre 1952;
 vu le règlement sur les allocations pour perte de gains, du 24 novembre 2004;
 vu la loi instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005, (ci-après : la loi),
@@ -33,8 +33,8 @@ Genève pour le compte d'employeurs assujettis.
 activité salariée dans le canton.
 Art. 2 Cotisations
 1 Les cotisations sont uniquement destinées à couvrir les prestations de l'assurance en cas de maternité et d'adoption et les frais d'administration.
-2 Le taux de cotisation des assurés exerçant une activité lucrative salariée est fixé à 0,09%. Ces cotisations sont réparties en parts égales entre l'employeur et le salarié. Il incombe
-toutefois à l'employeur de payer l'intégralité des cotisations à la caisse de compensation à laquelle il est affilié.(5)
+2 Le taux de cotisation des assurés exerçant une activité lucrative salariée est fixé à 0,084%. Ces cotisations sont réparties en parts égales entre l'employeur et le salarié. Il incombe
+toutefois à l'employeur de payer l'intégralité des cotisations à la caisse de compensation à laquelle il est affilié.(7)
 3 Pour les personnes de condition indépendante et les salariés d'employeurs non tenus de cotiser à l'AVS, les cotisations sont assumées uniquement par la personne de condition
 indépendante ou par le salarié d'un employeur non tenu de cotiser. Ces cotisations sont en principe calculées sur la base du revenu d'indépendant taxé fiscalement dans le canton de
 Genève. En cas de revenu taxé par un autre canton, la personne de condition indépendante peut apporter la preuve de son revenu réalisé exclusivement dans le canton de Genève.
@@ -160,6 +160,7 @@ Entrée en vigueur
 22.07.2009
 28.10.2009
 01.01.2011
+14.11.2012
 
 01.01.2006
 28.02.2006
@@ -167,6 +168,7 @@ Entrée en vigueur
 01.01.2009
 01.01.2010
 01.01.2011
+01.01.2013
 
 Modifications :
 1. n.t. : 2/2, 7/3
@@ -175,3 +177,4 @@ Modifications :
 4. n.t. : 7/3
 5. n.t. : 2/2
 6. n.t. : rectification selon 7C/1, B 2 05 (18/3)
+7. n.t. : 2/2
