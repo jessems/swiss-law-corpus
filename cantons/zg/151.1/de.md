@@ -3,17 +3,19 @@ jurisdiction: "ZG"
 number: "151.1"
 title: "Kantonsratsbeschluss über die Geschäftsordnung des Regierungsrates und der Direktionen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/112917/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/112928/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20901"
 format: "pdf"
 ---
+
+Kanton Zug
 
 151.1
 
 Kantonsratsbeschluss über die Geschäftsordnung des
 Regierungsrates und der Direktionen
-Vom 25. April 1949 (Stand 1. Januar 2008)
+Vom 25. April 1949 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 48 der Kantonsverfassung1),
@@ -358,8 +360,7 @@ die Aufsicht über die Wahlen und Abstimmungen;
 3.
 die Aufsicht über sämtliche Gemeindeangelegenheiten, insbesondere
 über das Rechnungswesen der Einwohner- und Bürgergemeinden;
-4.
-die Aufsicht über das Armen-, Fürsorge- und Vormundschaftswesen;
+4. * die Aufsicht über das Sozialwesen und den Kindes- und Erwachsenenschutz;
 5.
 die Aufsicht über das Zivilstands- und Bürgerrechtswesen;
 6.
@@ -681,6 +682,7 @@ GS 7, 85
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+25.04.1949
 05.11.1959
 05.11.1959
 05.11.1959
@@ -690,10 +692,12 @@ Beschluss
 31.08.2006
 30.11.2006
 29.03.2007
+26.01.2012
 
 16
 
 Inkrafttreten
+01.07.1949
 01.01.1960
 01.01.1960
 01.01.1960
@@ -703,8 +707,10 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2007
+01.01.2013
 
 Element
+Erlass
 § 36
 § 44
 § 45
@@ -714,8 +720,10 @@ Element
 § 51 Abs. 1, 5.
 § 47
 § 11 Abs. 1, 2.
+§ 42 Abs. 1, 4.
 
 Änderung
+Erstfassung
 totalrevidiert
 totalrevidiert
 aufgehoben
@@ -725,8 +733,10 @@ geändert
 geändert
 totalrevidiert
 geändert
+geändert
 
 GS Fundstelle
+GS 16, 281
 GS 17, 554
 GS 17, 554
 GS 17, 554
@@ -736,13 +746,16 @@ GS 25, 39
 GS 29, 435
 GS 29, 33
 GS 29, 203
+GS 31, 441
 
 151.1
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
 § 11 Abs. 1, 2.
 § 36
+§ 42 Abs. 1, 4.
 § 44
 § 45
 § 46 Abs. 1, 6.
@@ -752,8 +765,10 @@ Element
 § 51 Abs. 1, 5.
 
 Beschluss
+25.04.1949
 29.03.2007
 05.11.1959
+26.01.2012
 05.11.1959
 05.11.1959
 30.05.1985
@@ -763,8 +778,10 @@ Beschluss
 31.08.2006
 
 Inkrafttreten
+01.07.1949
 01.01.2007
 01.01.1960
+01.01.2013
 01.01.1960
 01.01.1960
 01.07.1985
@@ -774,8 +791,10 @@ Inkrafttreten
 01.01.2008
 
 Änderung
+Erstfassung
 geändert
 totalrevidiert
+geändert
 totalrevidiert
 aufgehoben
 eingefügt
@@ -785,8 +804,10 @@ geändert
 geändert
 
 GS Fundstelle
+GS 16, 281
 GS 29, 203
 GS 17, 554
+GS 31, 441
 GS 17, 554
 GS 17, 554
 GS 22, 695
