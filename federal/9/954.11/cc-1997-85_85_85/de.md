@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Verordnung vom 2. Dezember 1996 über die Börsen und den Effektenhandel (Börsenverordnung, BEHV)"
 short: "BEHV"
 lang: "de"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20110801-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 954.11
 
 (Börsenverordnung, BEHV)
-vom 2. Dezember 1996 (Stand am 1. August 2011)
+vom 2. Dezember 1996 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 24. März 19951 über die Börsen
@@ -601,9 +601,9 @@ anstelle eines Mindestkapitals nach den Absätzen 2 und 3 eine Sicherheit von mi
 5 In begründeten Einzelfällen kann die FINMA einen anderen Mindestansatz fest-
 
 legen.
-6 Für Banken gelten die Bestimmungen der Eigenmittelverordnung vom 29. Sep-
+6 Für Banken gelten die Bestimmungen der Eigenmittelverordnung vom vom 1. Juni
 
-tember 200614.15
+201214 (ERV).15
 Art. 23
 
 Angaben über die verantwortlichen Mitarbeiterinnen und Mitarbeiter
@@ -651,8 +651,8 @@ b.16 die Leiterin oder der Leiter der internen Revisionsstelle.
 16
 
 SR 952.03
-Fassung gemäss Anhang 7 Ziff. 2 der Eigenmittelverordnung vom 29. Sept. 2006,
-in Kraft seit 1. Jan. 2007 (AS 2006 4307).
+Fassung gemäss Anhang 6 Ziff. 3 der Eigenmittelverordnung vom 1. Juni 2012, in Kraft
+seit 1. Jan. 2013 (AS 2012 5441).
 Fassung gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
 in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 
@@ -807,29 +807,27 @@ lern müssen die Eigenmittel mindestens einen Viertel der jährlichen Vollkosten
 betragen, wenn:
 a.
 
-die Anforderungen nach Artikel 33 der Eigenmittelverordnung vom 29. September 2006 geringer sind; und
+die Anforderungen nach Artikel 42 und 43 ERV24 geringer sind; und
 
 b.
 
-das Kernkapital nach Artikel 18 der Eigenmittelverordnung vom 29. September 2006 10 Millionen Franken nicht erreicht.
+das harte Kernkapital nach Artikel 21 ERV 10 Millionen Franken nicht erreicht.25
 
 4 Als Vollkosten gelten die Aufwendungen, die in der Erfolgsrechnung des letzten
 
 Jahresabschlusses unter den Positionen 1.5.1 (Personalaufwand), 1.5.2 (Sachaufwand), 2.2 (Abschreibungen auf dem Anlagevermögen) und 2.3 (Wertberichtigungen, Rückstellungen und Verluste) nach Artikel 25a Absatz 1 der Bankenverordnung vom 17. Mai 1972 ausgewiesen sind.
-Art. 29a24
+Art. 29a26
 
 Einlagensicherung
 (Art. 17, Art. 19 und 36a BEHG)
 
 1 Für Effektenhändler, die Zusatzliquidität nach Artikel 37h Absatz 3 des Banken-
 
-gesetzes vom 8. November 193425 sicherzustellen haben, gilt Artikel 19 der Bankenverordnung vom 17. Mai 197226.
+gesetzes vom 8. November 193427 sicherzustellen haben, gilt Artikel 19 der Bankenverordnung vom 17. Mai 197228.
 2 Die Prüfgesellschaft prüft im Rahmen ihrer Prüftätigkeit, ob die notwendige Zu-
 
-satzliquidität vorhanden ist, und hält das Prüfergebnis in ihrem Prüfbericht fest.27
-
-…
-Art. 30–3728
+satzliquidität vorhanden ist, und hält das Prüfergebnis in ihrem Prüfbericht fest.29
+Art. 30–3730
 
 23
 24
@@ -837,10 +835,15 @@ Art. 30–3728
 26
 27
 28
+29
+30
 
 12
 
 SR 952.0
+SR 952.03
+Fassung gemäss Anhang 6 Ziff. 3 der Eigenmittelverordnung vom 1. Juni 2012, in Kraft
+seit 1. Jan. 2013 (AS 2012 5441).
 Eingefügt durch Ziff. III der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 4849).
 SR 952.0
@@ -1015,7 +1018,7 @@ unter ihnen eine bezeichnen, die für die Beziehungen zur FINMA verantwortlich i
 
 2 Diese Zweigniederlassungen müssen die Voraussetzungen des Gesetzes und dieser
 
-Verordnung gemeinsam erfüllen. Es genügt ein Prüfbericht29.
+Verordnung gemeinsam erfüllen. Es genügt ein Prüfbericht31.
 Art. 44
 
 Sicherheiten
@@ -1036,7 +1039,7 @@ nach den Vorschriften erstellen, die auf den ausländischen Effektenhändler Anw
 
 2 Separat auszuweisen sind die Forderungen und Verpflichtungen:
 
-29
+31
 
 a.
 
@@ -1076,7 +1079,7 @@ allen, die es verlangen, zur Verfügung und sendet der FINMA ein Exemplar.
 2 Der Geschäftsbericht des ausländischen Effektenhändlers muss in einer schweizeri-
 
 schen Amtssprache oder in Englisch verfasst sein.
-Art. 4730
+Art. 4732
 Art. 48
 
 Aufhebung einer Zweigniederlassung
@@ -1112,7 +1115,7 @@ die mit ihrer Leitung betrauten Personen Gewähr für eine einwandfreie Vertretu
 
 Effektenhändler nicht anwendbar.
 
-30
+32
 
 16
 
@@ -1155,7 +1158,7 @@ mit.
 4. Abschnitt: Ausländische Börsenmitglieder
 Art. 53
 
-Ausländische Effektenhändler31
+Ausländische Effektenhändler33
 
 (Art. 10 Abs. 4 und Art. 37 BEHG)
 1 Die FINMA erteilt dem ausländischen Effektenhändler, der Mitglied einer Börse
@@ -1180,7 +1183,7 @@ FINMA Amtshilfe zu leisten.
 
 nicht anwendbar.
 
-31
+33
 
 Eingefügt durch Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Aug. 2011
 (AS 2011 3461).
@@ -1191,7 +1194,7 @@ Eingefügt durch Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Aug. 2011
 
 Kredit
 
-Art. 53a32
+Art. 53a34
 
 Nichtbeaufsichtigte ausländische Eigenhändler
 (Art. 10 Abs. 4 und 37 BEHG)
@@ -1243,7 +1246,7 @@ beitreten können. Die Richterin oder der Richter setzt dafür eine Frist von mi
 blatt zu veröffentlichen. In besonderen Fällen kann die Richterin oder der Richter
 noch in anderer Weise für angemessene Veröffentlichung sorgen.
 
-32
+34
 
 18
 
@@ -1296,17 +1299,17 @@ ausländischen Personen mit massgebenden Beteiligungen schliessen lassen.
 
 5 Für ausländisch beherrschte Banken gelten ausschliesslich die Vorschriften des
 
-Bankengesetzes vom 8. November 193433.
+Bankengesetzes vom 8. November 193435.
 
 7. Kapitel: Schlussbestimmungen
 Art. 57
 
 Änderung bisherigen Rechts
 
-…34
+…36
 
-33
-34
+35
+36
 
 SR 952.0
 Die Änderungen können unter AS 1997 85 konsultiert werden.
@@ -1317,16 +1320,16 @@ Die Änderungen können unter AS 1997 85 konsultiert werden.
 
 Kredit
 
-Art. 5835
+Art. 5837
 Art. 59
 
 Inkrafttreten
 
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Februar 1997 in Kraft.
-2 Das Inkrafttreten der Artikel 54, 55 und 58 Absätze 8–11 wird später festgelegt.36
+2 Das Inkrafttreten der Artikel 54, 55 und 58 Absätze 8–11 wird später festgelegt.38
 
-35
-36
+37
+38
 
 20
 
