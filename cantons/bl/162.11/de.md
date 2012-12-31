@@ -1,367 +1,266 @@
 ---
 jurisdiction: "BL"
 number: "162.11"
-title: "Verordnung zum Datenschutzgesetz"
+title: "Verordnung zum Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/11648/de"
+version: "2013-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/162.11/versions/2853/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2999"
-format: "pdf"
+format: "lexwork"
 ---
 
-> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-1
-
-Erlasstitel
-
-Verordnung
-zum Datenschutzgesetz
-
-Verordnung
-zum Datenschutzgesetz
-
-SGS-Nr.
-
 162.11
 
-GS-Nr.
+Verordnung<br>zum Gesetz über die Information und den Datenschutz
 
-30.634
+(Informations- und Datenschutzverordnung, IDV)
 
-Erlass-Datum
+Vom 04.12.2012 (Stand 01.01.2013)
 
-13. August 1991
+Der Regierungsrat des Kantons Basel-Landschaft,
 
-In Kraft seit
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und das Gesetz vom 10. Februar 2011[^2] über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG),
 
-1. Januar 1992
+beschliesst:
 
-Inkrafttreten der
-letzten Änderung
+# 1 Informationssicherheit
 
-1. Januar 2009
+###### § 1 Vorrang der Verordnung über die Informationssicherheit
 
-162.11
+<sup>1</sup> Die §§ 2–7 dieser Verordnung gelten für alle Datenbearbeitungen und für alle IT-Systeme, auf die die Verordnung über die Informationssicherheit (VIS)[^3] nicht anwendbar ist oder für die noch keine Sicherheitsmassnahmen im Sinne von § 1 VIS festgelegt sind.
 
-Vom 13. August 1991
+###### § 2 Verantwortlichkeit, Massnahmen zum Schutz der Informationen (§ 6 IDG)
 
-GS 30.634
+<sup>1</sup> Die öffentlichen Organe sind für die Sicherheit der von ihnen bearbeiteten Informationsbestände verantwortlich. Sie bezeichnen eine für die Umsetzung des Datenschutzes verantwortliche Person.
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf die §§ 10 Absatz
-3, 14 Absatz 2, 15 Absatz 3 und 29 Absatz 3 des Gesetzes vom 7. März 1991 1
-über den Schutz von Personendaten (Datenschutzgesetz), beschliesst:
-A.2
-§ 13
-§ 1a 4
-Vorrang der Verordnung über die Informationssicherheit
-Die §§ 2-7 dieser Verordnung gelten für alle Datenbearbeitungen und für alle ITSysteme, auf welche die Verordnung über die Informationssicherheit (VIS) nicht
-anwendbar ist oder für welche noch keine Sicherheitsmassnahmen im Sinne von
-§ 1 der VIS festgelegt sind.
+<sup>2</sup> Die öffentlichen Organe sorgen mit angemessenen organisatorischen und technischen Massnahmen für die Vertraulichkeit, die Verfügbarkeit und die Richtigkeit der Daten.
 
-B.
+<sup>3</sup> Die gemäss § 8 IDG zu treffenden Massnahmen berücksichtigen die mit der Datenbearbeitung verbundenen Risiken für die Persönlichkeitsrechte der betroffenen Personen.
 
-Datensicherung
+<sup>4</sup> Die verantwortlichen Organe prüfen periodisch die Angemessenheit der in ihrer Organisation ergriffenen Sicherheitsmassnahmen und passen diese dem aktuellen Stand der Technik an.
 
-§2
-Grundsatz
-Personendaten sind dem Stand der Technik und den betrieblichen Möglichkeiten
-entsprechend durch organisatorische und technische Massnahmen zu sichern.
-§3
-Begriffe
-1
-Berechtigte Personen sind Personen, die zur Erfüllung einer gesetzlichen Aufgabe Zugang zu Personendaten haben müssen.
-2
-Datenträger ist jedes Medium, auf dem Personendaten in irgendeiner Form
-aufgezeichnet und festgehalten sind.
-3
-IT-Systeme umfassen die Hardware (inklusive sämtliche Verbindungen zu
-1
-2
-3
-4
+###### § 3 Zugangsberechtigung zu Räumlichkeiten
 
-GS 30.625, SGS 162
-Aufgehoben am 17. März 2009 (GS 36.980), rückwirkend ab 1. Januar 2009.
-Aufgehoben am 17. März 2009 (GS 36.980), rückwirkend ab 1. Januar 2009.
-Ergänzung vom 11. März 2008 (GS 36.550), in Kraft seit 30. Juni 2008.
+<sup>1</sup> Unbefugten Personen ist der Zugang zu Räumlichkeiten zu verwehren, in denen Personendaten oder vertrauliche Informationen bearbeitet werden.
 
-83 - 1.9.2009
+###### § 4 Zugriff auf IT-Systeme und auf Datenbestände
 
-2
+<sup>1</sup> Das verantwortliche öffentliche Organ (§ 6 IDG) stellt beim Entwurf und beim Betrieb von IT-Systemen und Anwendungen sicher, dass nur berechtigte Personen auf IT-Systeme und auf Datenbestände zugreifen können.
 
-162.11
+<sup>2</sup> Der Zugriff auf ein IT-System darf nur mit Hilfe von persönlichen Passwörtern, die periodisch zu wechseln und geheim zu halten sind, oder mit Hilfe einer anderen Authentifizierung möglich sein.
 
-3
+###### § 5 Speicherung und Sicherung der Daten
 
-162.11
+<sup>1</sup> Datenbearbeitungen, die Personendaten umfassen, sind so zu speichern und zu sichern, dass sie nötigenfalls rekonstruiert werden können.
 
-anderen Systemen, die Betriebssysteme und die systemnahe Software) und die
-IT-Anwendungen, die für die Bearbeitung von Personendaten eingesetzt werden.1
-4
-IT-Anwendungen sind die Programme und die dazugehörigen Daten für die ITunterstützte Erfüllung behördlicher Aufgaben.2
+###### § 6 Funktionstrennung
 
-a.
+<sup>1</sup> Die elektronische Bearbeitung von Personendaten (namentlich Vorbereitung/Durchführung und Programmierung/Operating) ist in der Regel so aufzuteilen, dass nicht eine Person allein die wichtigen Funktionen als Ganzes bearbeiten kann.
 
-Staatsarchiv für die kantonalen Behörden gemäss Kantonsverfassung und
-Verwaltungsverfahrensgesetz vom 13. Juni 1988 1 sowie für die Organe der
-Körperschaften und Anstalten des kantonalen öffentlichen Rechts;
-Gemeindearchiv für die Behörden und die Organe der Einwohnergemeinden
-gemäss Gemeindegesetz vom 28. Mai 1970 2 sowie für die Organe der Körperschaften und Anstalten des kommunalen öffentlichen Rechts;
-Bürgerarchiv für die Behörden und die Organe der Bürgergemeinden gemäss
-Gemeindegesetz vom 28. Mai 1970 3 .
+###### § 7 Sensibilisierung für die Informationssicherheit
 
-§ 43
-Zutritt zu den Räumen
-Es dürfen nur berechtigte Personen freien Zutritt zu Räumlichkeiten haben, in
-denen sich Datenträger oder grössere Datensammlungen (Datenbanken etc.)
-befinden.
-§5
-Sicherung der Personendaten
-1
-Datenträger müssen angemessen gegen Beschädigung, Zerstörung, Diebstahl
-und unbefugten Zugriff gesichert sein.
-2
-IT-Anwendungen für die Bearbeitung von Personendaten sind so zu speichern
-und zu sichern, dass sie nötigenfalls rekonstruiert werden können.4
-§6
-Zugriff auf IT-Systeme5
-1
-Es dürfen nur berechtigte Personen Zugriff auf das IT-System haben.6
-2
-Es ist durch technische Massnahmen dafür zu sorgen, dass der Zugang zum ITSystem nur mit Hilfe von persönlichen Passworten möglich ist. Die persönlichen
-Passworte sind periodisch zu wechseln. Die Passworte sind geheim zu halten.7
-3
-Die im Sinne von § 4 Absatz 1 Datenschutzgesetz8 verantwortliche Behörde legt
-fest, welche Personen auf welche Daten greifen und welche Daten sie verändern
-können.
-§7
-Funktionstrennung
-Die elektronische Bearbeitung von Personendaten (namentlich Vorbereitung/
-Durchführung und Programmierung/Operating) ist in der Regel so aufzuteilen,
-dass nicht eine Person allein die wichtigen Funktionen als Ganzes bearbeiten
-kann.
-C.
+<sup>1</sup> Das verantwortliche öffentliche Organ (§ 6 IDG) sensibilisiert seine Mitarbeitenden, die Auftragnehmerinnen und Auftragnehmer sowie die zugriffsberechtigten Dritten für die Belange der Informationssicherheit und stellt sicher, dass diese ihre Verantwortlichkeit kennen.
 
-Archivierung und Vernichtung
+# 2 Datenbearbeitung im Auftrag (§ 7 IDG)
 
-§8
-Zuständige Archive
-1
-Zuständiges öffentliches Archiv ist das:
-1
-2
-3
-4
-5
-6
-7
-8
+###### § 8 Inhalt der schriftlichen Vereinbarung
 
-Fassung vom 11. März 2008 (GS 36.550), in Kraft seit 30. Juni 2008.
-Fassung vom 11. März 2008 (GS 36.550), in Kraft seit 30. Juni 2008.
-Fassung vom 11. März 2008 (GS 36.550), in Kraft seit 30. Juni 2008.
-Fassung vom 11. März 2008 (GS 36.550), in Kraft seit 30. Juni 2008.
-Fassung vom 11. März 2008 (GS 36.550), in Kraft seit 30. Juni 2008.
-Fassung vom 11. März 2008 (GS 36.550), in Kraft seit 30. Juni 2008.
-Fassung vom 11. März 2008 (GS 36.550), in Kraft seit 30. Juni 2008.
-GS 30.625, SGS 162
+<sup>1</sup> Aufträge zum Bearbeiten von Personendaten durch Organisationseinheiten oder Private, die nicht dem Informations- und Datenschutzgesetz (IDG) unterstehen, müssen schriftlich erteilt werden.
 
-b.
+<sup>2</sup> Das verantwortliche öffentliche Organ stellt mit organisatorischen oder technischen Massnahmen sowie vertraglich sicher, dass die staatliche Aufgabenerfüllung auch dann ohne wesentliche Beeinträchtigung gewährleistet ist, wenn der Auftragsnehmer oder die Auftragsnehmerin die schriftliche Vereinbarung nicht einhält oder die Geschäftstätigkeit einstellt.
 
-c.
-2
+# 3 Vorabkontrolle (§ 12 IDG)
 
-Die Gemeinden bezeichnen eine für die Besorgung ihres Archivs zuständige
-Person.
+###### § 9 Besondere Risiken
 
-§9
-Begriffe
-Zwischenarchivierung ist die Aufbewahrung von Personendaten durch das Archiv zu Sicherungs- und Beweiszwecken für eine bestimmte Dauer.4
-1bis
-Endarchivierung ist die Aufbewahrung von Personendaten, welche für die
-wissenschaftliche Forschung benötigt werden, durch das Archiv für unbestimmte
-Dauer.5
-2
-Die Aufbewahrungsfrist begrenzt die Dauer, während welcher die Personendaten zu Sicherungs- und Beweiszwecken aufzubewahren sind.6
-3
-Verwaltung von Personendaten ist die ordnungsgemässe Ablage und die Verzeichnung der Personendaten durch die Behörde.
-1
+<sup>1</sup> Besondere Risiken im Sinne von § 12 Abs. 1 IDG liegen insbesondere vor, wenn die Datenbearbeitung:
 
-§ 10
-Verfahren der Archivierung und Vernichtung
-1
-Die Behörde bezeichnet eine für die Verwaltung der Personendaten zuständige
-Person (Registrator oder Registratorin). Diese überprüft periodisch, ob Personendaten dem Archiv anzubieten sind.
-2
-Die Verwaltung der Personendaten und das Verfahren der Archivierung von
-Personendaten stehen unter der Aufsicht des Archivs.
-3
-Die Behörde hat Personendaten, die sie zur Erfüllung der gesetzlichen Aufgaben voraussichtlich nicht mehr regelmässig benötigt, dem zuständigen Archiv zur
-Archivierung anzubieten.
-4
-Die Behörde, welche die Personendaten zur Archivierung anbietet, legt deren
-Aufbewahrungsfrist fest.
-5
-Das Archiv entscheidet nach Ablauf der Aufbewahrungsfrist, ob die Personendaten für die wissenschaftliche Forschung benötigt werden.
-6
-Das Archiv kann sich mit der Behörde schriftlich über Datensammlungen verständigen, die ihm nicht anzubieten sind. Die Personendaten sind in diesem Falle
-1
-2
-3
-4
-5
-6
+- a. ein Abrufverfahren vorsieht oder
+- b. besondere Personendaten (§ 3 Abs. 4 IDG) betrifft oder
+- c. mit dem Einsatz neuer Technologien verbunden ist oder
+- d. eine grosse Anzahl von Personen betrifft oder
+- e. durch mehrere öffentliche Organe erfolgt.
 
-GS 29.677, SGS 175
-GS 24.293, SGS 180
-GS 24.293, SGS 180
-Fassung vom 15. August 1995 (GS 32.233), in Kraft seit 1. Oktober 1995.
-Ergänzung vom 15. August 1995 (GS 32.233), in Kraft seit 1. Oktober 1995.
-Fassung vom 15. August 1995 (GS 32.233), in Kraft seit 1. Oktober 1995.
+###### § 10 Zeitpunkt und Durchführung der Vorabkontrolle
 
-83 - 1.9.2009
+<sup>1</sup> Die erste Kontaktaufnahme mit der oder dem Datenschutzbeauftragten muss zu einem Zeitpunkt erfolgen, der es dem verantwortlichen öffentlichen Organ ermöglicht, das Ergebnis der Vorabkontrolle noch zu berücksichtigen.
 
-4
+<sup>2</sup> Die Vorabkontrolle findet je nach Umfang des Vorhabens in 1 Prüfungsschritt oder in mehreren Prüfungsschritten statt.
 
-162.11
+<sup>3</sup> Die oder der Datenschutzbeauftragte nimmt den jeweiligen Prüfungsschritt innert angemessener Frist vor und teilt dem öffentlichen Organ das Prüfungsergebnis mit.
 
-5
+###### § 11 Inhalt der vorzulegenden Dokumentation
 
-von der Behörde zu vernichten, sobald sie nicht mehr benötigt werden.
-Die Behörde hat der Ablieferung von Personendaten an das Archiv ein Verzeichnis beizulegen, in dem die Art der Datensammlung und allfällige Aufbewahrungsfristen vermerkt sind.
-8
-...1
-9
-Die Behörde hat Personendaten, die sie zur Erfüllung der gesetzlichen Aufgaben nicht mehr benötigt und die nicht zu archivieren sind, spätestens innert einem Jahr zu vernichten.
+<sup>1</sup> Die vom öffentlichen Organ der oder dem Datenschutzbeauftragten vorzulegende Dokumentation enthält alle für die Beurteilung relevanten Unterlagen, insbesondere:
 
-2
+- a. die Beschreibung des Vorhabens (einschliesslich der Prozesse und Abläufe),
+- b. die Rechtsgrundlage für die Datenbearbeitung und
+- c. eine Übersicht über die Massnahmen zur Verhinderung von Persönlichkeitsverletzungen.
 
-7
+# 4 Verzeichnis der Informationsbestände mit Personendaten (§ 22 IDG)
 
-§ 112
-Bearbeiten zwischenarchivierter Personendaten
-1
-Zwischenarchivierte Personendaten stehen der Behörde, welche sie abgeliefert
-hat, weiterhin zur Aufgabenerfüllung zur Verfügung.
-2
-Das Archiv ist verantwortlich für die Aufbewahrung von zwischenarchivierten
-Personendaten.
-3
-Die Behörde, welche die zwischenarchivierten Daten abgeliefert hat, bleibt verantwortlich für die anderen Bearbeitungsarten zu personenbezogenen Zwecken,
-insbesondere für die Bekanntgabe an andere Behörden oder Private gemäss den
-§§ 8–10 Datenschutzgesetz3 , und für die Gewährung der Rechte der betroffenen
-Personen gemäss den §§ 18–21 Datenschutzgesetz.
-4
-Die Behörde, welche die Daten abgeliefert hat, und das Archiv können vereinbaren, dass das Archiv zwischenarchivierte Daten gemäss § 8 Datenschutzgesetz4 an Behörden bekanntgibt und den betroffenen Personen gemäss § 18 Datenschutzgesetz Auskunft erteilt bzw. Einsicht gewährt.
-§ 11a 5
-Bearbeiten endarchivierter Personendaten
-Das Archiv ist verantwortlich für das Bearbeiten von endarchivierten Personendaten.
-2
-Die Bekanntgabe von endarchivierten Personendaten gemäss den §§ 8–10
-Datenschutzgesetz6 und die Gewährung der Rechte der betroffenen Personen
-gemäss den §§ 18–21 Datenschutzgesetz erfolgt durch das Archiv aufgrund einer Stellungnahme der Behörde, welche die Personendaten abgeliefert hat.
+###### § 12 Mindestangaben im Verzeichnis
 
-1
+<sup>1</sup> Das Verzeichnis der Informationsbestände, die Personendaten enthalten, weist für jeden Datenbestand mindestens folgende Angaben auf:
 
-§ 12
+- a. die Bezeichnung des Informationsbestands,
+- b. die Rechtsgrundlage für die Datenbearbeitung,
+- c. den Zweck der Datenbearbeitung und
+- d. das verantwortliche öffentliche Organ.
 
-Bekanntgabe archivierter Personendaten für
-nichtpersonenbezogene Zwecke
-1
-Gesuche um Bekanntgabe archivierter Personendaten für nichtpersonenbezogene Zwecke sind an das Archiv zu richten. Sie haben den Zweck sowie die Methode der Bearbeitung zu enthalten.
-1
-2
-3
-4
-5
-6
+# 5 Zugang zu amtlichen Informationen auf Gesuch (§§ 23 ff. IDG)
 
-Aufhebung vom 15. August 1995 (GS 32.233), mit Wirkung ab 1. Oktober 1995.
-Fassung vom 15. August 1995 (GS 32.233), in Kraft seit 1. Oktober 1995.
-GS 30.625, SGS 162
-GS 30.625, SGS 162
-Ergänzung vom 15. August 1995 (GS 32.233), in Kraft seit 1. Oktober 1995.
-GS 30.625, SGS 162
+###### § 13 Umsetzung des Öffentlichkeitsprinzips
 
-162.11
+<sup>1</sup> Die Landeskanzlei setzt das Öffentlichkeitsprinzip bei den Geschäften des Gesamt-Regierungsrats um.
 
-Das Archiv entscheidet unter Vorbehalt der Zustimmung der Aufsichtsstelle und
-nach Rücksprache mit der Behörde, welche die Personendaten angeboten hat,
-über die Bekanntgabe archivierter Personendaten für nichtpersonenbezogene
-Zwecke.
-3
-W er archivierte Personendaten für nichtpersonenbezogene Zwecke bearbeitet,
-hat sich unterschriftlich zu verpflichten, dass
-a. die bekanntgegebenen Personendaten zu keinem anderen Zweck als dem
-im Gesuch angegebenen bearbeitet werden;
-b. die Personendaten nicht an Dritte weitergegeben werden;
-c. aufgrund der Bearbeitungsunterlagen keine schutzwürdigen Interessen von
-Personen verletzt werden können (Anonymisierung);
-d. dem Archiv auf Verlangen das Manuskript vor dessen Publikation unterbreitet
-wird und dass diejenigen Personendaten, deren Publikation nach Auffassung
-des Archivs schutzwürdige Interessen von Personen verletzen würden, nicht
-publiziert werden;
-e. im Falle einer Publikation dem Archiv unaufgefordert und kostenlos ein Belegexemplar zugestellt wird.
-4
-Die Befugnis zur Bearbeitung von Personendaten für nichtpersonenbezogene
-Zwecke ist zu befristen. Bei begründetem Verdacht der Nichteinhaltung der Verpflichtung durch die bearbeitende Person ist die Befugnis zu entziehen.
+<sup>2</sup> Die Direktionen der kantonalen Verwaltung, die Landeskanzlei, die Gerichte, die Gemeinden und weiteren Körperschaften sowie die selbständigen kantonalen und kommunalen Betriebe setzen das Öffentlichkeitsprinzip selbständig um.
 
-D.
+<sup>3</sup> Die Direktionen der kantonalen Verwaltung und die Landeskanzlei bezeichnen je eine Stelle, die mit der Umsetzung des Öffentlichkeitsprinzips in der Direktion respektive in der Landeskanzlei betraut ist.
 
-Gebühren
+<sup>4</sup> Die Landeskanzlei erlässt Richtlinien für die Umsetzung des Öffentlichkeitsprinzips im Bereich der Kommunikation der Direktionen.
 
-§ 13
-Gebühren allgemein
-Unter Vorbehalt von § 14 und sofern Gebühren nicht durch andere gesetzliche
-Erlasse geregelt sind, gelten folgende Gebühren:
-a. Schriftliche Auskünfte an private Dritte über eine Einzelperson
-10–50 Fr.
-b. Gewährung von Einsicht an private Dritte über eine Einzelper10–50 Fr.
-son
-c. Behandlung von Gesuchen nach § 20 Datenschutzgesetz1
-50–200 Fr.
-sofern der Anspruch nicht anerkannt oder durch Entscheid
-nicht gutgeheissen wurde
-d. Behandlung von Gesuchen nach § 21 Datenschutzgesetz 2 ,
-50–200 Fr.
-sofern der Anspruch nicht anerkannt oder durch Entscheid
-nicht gutgeheissen wurde
+<sup>5</sup> Die Direktionen der kantonalen Verwaltung teilen der Landeskanzlei jährlich mit:
 
-1
-2
+- a. die Anzahl der im Berichtsjahr schriftlich eingereichten Gesuche um Informationszugang,
+- b. die Anzahl der gutgeheissenen und der ganz oder teilweise abgewiesenen schriftlichen Gesuche, und
+- c. besondere Vorkommnisse im Zusammenhang mit der Gewährung des Informationszugangs.
 
-GS 30.625, SGS 162
-GS 30.625, SGS 162
+<sup>6</sup> Die Landeskanzlei stellt die Informationen der oder dem Datenschutzbeauftragten für die Berichterstattung gemäss § 47 IDG zur Verfügung.
 
-83 - 1.9.2009
+###### § 14 Zuständigkeit für die Gesuchsbehandlung
 
-6
+<sup>1</sup> Gesuche um Zugang zu Informationen sind zu behandeln:
 
-162.11
+- a. vom öffentlichen Organ, das die Informationen bearbeitet oder durch Dritte bearbeiten lässt;
+- b. bei internen und externen Gutachten vom öffentlichen Organ, welches das Gutachten in Auftrag gegeben hat.
 
-§ 14
-Gebühren der Einwohnerkontrolle
-Für schriftliche Auskünfte der Einwohnerkontrolle an private Dritte werden folgende Gebühren erhoben:
-a. Schriftliche Auskünfte über eine Einzelperson im Sinne von § 10 Absätze 1
-und 2 Datenschutzgesetz 1 , sofern es sich nicht um persönlich ausgehändigte
-einfache Computerausdrucke handelt, 10–50 Fr.;
-b. Adresslisten über Einwohner im Sinne von § 10 Absatz 3 Datenschutzgesetz2 pro Adresse 30 Rp. oder per EDV-Stunde 100 Fr.
-§ 15
+<sup>2</sup> Für die Behandlung von Gesuchen um Informationszugang zu den Geschäften des Gesamt-Regierungsrats ist die Landeskanzlei zuständig.
 
-Änderung der Verordnung über die Akteneinsicht und
-Aktenherausgabe
-Die Verordnung vom 27. März 1990 3 über die Akteneinsicht und Aktenherausgabe wird wie folgt geändert: ...4
-§ 16
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 1992 in Kraft.
+<sup>3</sup> Betrifft das Gesuch offensichtlich Informationen, die ein anderes öffentliches Organ bearbeitet oder durch Dritte bearbeiten lässt, wird das Gesuch unter Mitteilung an die gesuchstellende Person an das zuständige öffentliche Organ weitergeleitet. Dies gilt namentlich, wenn das angefragte öffentliche Organ zwar über die verlangte Information verfügt, sie aber nicht selbst erstellt oder in Auftrag gegeben oder als Hauptadressatin empfangen hat.
 
-1
-2
-3
-4
+<sup>4</sup> Betrifft das Gesuch Informationen mehrerer öffentlicher Organe, sprechen sich diese über die Behandlung des Gesuchs ab.
 
-GS 30.625, SGS 162
-GS 30.625, SGS 162
-GS 30.266, SGS 175.11
-GS 30.638
+###### § 15 Nicht fertig gestellte Aufzeichnungen (§ 23 Abs. 1 IDG)
+
+<sup>1</sup> Eine Aufzeichnung gilt insbesondere als nicht fertig gestellt, wenn:
+
+- a. die Erstellerin oder der Ersteller sie noch nicht unterzeichnet hat;
+- b. die Erstellerin oder der Ersteller sie noch nicht der Adressatin oder dem Adressaten übergeben hat;
+- c. sie sich im Entwurfsstadium befindet;
+- d. der handschriftlich oder elektronisch verfasste Text mit Streichungen oder Anmerkungen versehen ist;
+- e. sie als informelle Arbeitsnotiz dient.
+
+###### § 16 Schutz der eigenen Personendaten (§ 25 IDG), Ausgestaltung der Datensammlungen
+
+<sup>1</sup> Datensammlungen sind so zu gestalten, dass die betroffene Person ihr Auskunftsrecht und ihr Recht auf Berichtigung wahrnehmen kann.
+
+###### § 17 Sperrung der Bekanntgabe von Personendaten an Private (§ 26 IDG)
+
+<sup>1</sup> Das öffentliche Organ macht auf das Sperrecht aufmerksam durch:
+
+- a. einen schriftlichen Hinweis auf Formularen, mit denen es Daten erhebt;
+- b. einen Hinweis auf der Website bei Online-Datenerfassungen;
+- c. Hinweise in Publikationen, die über Datenerhebungen informieren.
+
+<sup>2</sup> Das öffentliche Organ, das die Sperrung vollzogen hat, sorgt dafür, dass andere öffentliche Organe, die von ihm gesperrte Personendaten erhalten, über die Sperrung informiert werden.
+
+<sup>3</sup> Verlangt die betroffene Person die Aufhebung der Sperrung, teilt sie dies dem öffentlichen Organ schriftlich mit.
+
+###### § 18 Überwiegender Schutz privater Interessen (§ 27 Abs. 3 und § 28 IDG)
+
+<sup>1</sup> Bei besonderen Personendaten (§ 3 Abs. 4 IDG) wird vermutet, dass das private Interesse der betroffenen Person gegenüber dem Interesse einer Drittperson am Zugang überwiegt.
+
+###### § 19 Einschränkung des Informationszugangs zum Schutz des Kollegialitätsprinzips (§ 27 Abs. 2 Bst. c IDG)
+
+<sup>1</sup> Es besteht kein Anspruch auf Zugang zu den Beschlussentwürfen und Berichten sowie zu den verwaltungsinternen Mitberichten oder Vernehmlassungen und anderen vergleichbaren Meinungsäusserungen, die die Direktionen und die Landeskanzlei sowie der Rechtsdienst des Regierungsrats im Hinblick auf die Beschlussfassung durch den Regierungsrat erstellen.
+
+<sup>2</sup> Dies gilt sinngemäss auch für die Beschlussentwürfe und Berichte sowie die verwaltungsinternen Mitberichte oder Vernehmlassungen und anderen vergleichbaren Meinungsäusserungen, die im Hinblick auf die Beschlussfassung durch den Gemeinderat erstellt werden, sofern die Gemeinde keine abweichende Regelungen erlassen hat.
+
+###### § 20 Gesuchsform und Gesuchsinhalt (§ 29 Abs. 1 IDG)
+
+<sup>1</sup> Das Gesuch um Zugang zu Informationen kann mündlich oder schriftlich gestellt werden und muss nicht begründet werden.
+
+<sup>2</sup> Auf mündliche Anfragen kann das öffentliche Organ mündlich Auskunft erteilen.
+
+<sup>3</sup> Die Gesuchstellerin oder der Gesuchsteller hat die ihr oder ihm zumutbaren Angaben zu machen, die es dem öffentlichen Organ erlauben, das verlangte amtliche Dokument zu identifizieren.
+
+<sup>4</sup> Das öffentliche Organ kann ein schriftliches Gesuch verlangen, wenn:
+
+- a. das mündliche Gesuch unklar oder umfangreich ist oder
+- b. für die Gesuchsbearbeitung eine Anhörung betroffener Dritter nach § 30 Abs. 2 IDG erforderlich ist oder
+- c. für die Vornahme der Interessenabwägung vertiefte Abklärungen zu treffen sind oder
+- d. die Gesuchsbearbeitung mit besonderem Aufwand verbunden ist.
+
+<sup>5</sup> Das öffentliche Organ kann verlangen, dass die Gesuchstellerin oder der Gesuchsteller das Gesuch präzisiert; es weist darauf hin, dass auf das Gesuch nicht eingetreten wird, falls die zur Identifizierung des verlangten Dokuments erforderliche Präzisierung nicht innert einer Frist von 20 Tagen erfolgt.
+
+<sup>6</sup> Bleibt die verlangte Präzisierung aus, teilt das öffentliche Organ der Gesuchstellerin oder dem Gesuchsteller schriftlich mit, dass auf das Gesuch nicht eingetreten wird.
+
+###### § 21 Zugang zu den eigenen Personendaten (§ 29 Abs. 2 IDG)
+
+<sup>1</sup> Das öffentliche Organ nimmt eine Kopie des Identitätsausweises zu den Akten, falls es einen Ausweis verlangen muss, weil die Identität der gesuchstellenden Person nicht zweifelsfrei fest steht.
+
+###### § 22 Frist für die Stellungnahme zu Informationszugangsgesuchen (§ 30 Abs. 2 IDG)
+
+<sup>1</sup> In der Regel beträgt die Frist für die Stellungnahme zu einem Informationszugangsgesuch:
+
+- a. 7 Tage für andere öffentliche Organe, die vom Gesuch betroffen sind;
+- b. 14 Tage für Drittpersonen, die vom Gesuch betroffen sind; geht innert Frist keine Stellungnahme ein, wird eine Nachfrist von höchstens 14 Tagen gewährt.
+
+<sup>2</sup> Wird keine Stellungnahme eingereicht, entscheidet das für die Zugangsgewährung zuständige öffentliche Organ aufgrund der ihm vorliegenden Akten.
+
+###### § 23 Behandlungsfrist; besondere Bedürfnisse der Medien (§ 33 IDG)
+
+<sup>1</sup> Bei der Behandlung von Zugangsgesuchen Medienschaffender ist, soweit möglich, auf die zeitliche Dringlichkeit der Berichterstattung Rücksicht zu nehmen.
+
+###### § 24 Gebühren bei aufwendigen Verfahren (§ 34 Abs. 1 und Abs. 2 Bst. a IDG)
+
+<sup>1</sup> Der Arbeitsaufwand für das Verfahren auf Informationszugang ist bis zu 1 Stunde kostenlos.
+
+<sup>2</sup> Für den Arbeitsaufwand ab der 2. Stunde wird ein Stundenansatz von CHF 100.– in Rechnung gestellt.
+
+<sup>3</sup> Das öffentliche Organ teilt der gesuchstellenden Person mit, wenn der Arbeitsaufwand voraussichtlich mehr als 1 Stunde beträgt und nennt die ungefähren Kosten; gleichzeitig setzt es eine Frist für die Mitteilung, ob am Gesuch festgehalten wird.
+
+###### § 25 Gebühren für Kopien oder sonstige Datenträger (§ 34 Abs. 2 Bst. b IDG)
+
+<sup>1</sup> Für die Anfertigung von Kopien oder von sonstigen Datenträgern werden folgende Gebühren erhoben:
+
+- a. für die Herstellung von Fotokopien oder von elektronischen Kopien (falls die Dokumente nicht bereits elektronisch vorliegen) pro Seite CHF 1.–; ab der 40. Seite pro Seite CHF 0.50;
+- b. für elektronische Kopien auf maschinenlesbarem Datenträger, zusätzlich zum allfälligen Seitenpreis nach Bst. a., pro Datenträger CHF 20.–;
+- c. pro Tonbandkassette, bespielt durch das öffentliche Organ, CHF 20.–;
+- d. für Vervielfältigungen, die durch externe Dienstleister angefertigt werden müssen, nach Offerte.
+
+# 6 Schlussbestimmungen
+
+###### § 26 Änderung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung vom 11. März 2008[^4] über die Informationssicherheit (VIS) wird wie folgt geändert: ...[^5]
+
+###### § 27 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung vom 13. August 1991[^6] zum Datenschutzgesetz wird aufgehoben.
+
+###### § 28 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.
+
+GS 37.1185
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 04.12.2012 | 01.01.2013 | Erlass | Erstfassung | GS 37.1185 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 04.12.2012 | 01.01.2013 | Erstfassung | GS 37.1185 |
+
+[^1]: SGS 100
+[^2]: SGS 162
+[^3]: SGS 162.51
+[^4]: SGS 162.51
+[^5]: Vgl. GS 37.1185
+[^6]: GS 30.634
