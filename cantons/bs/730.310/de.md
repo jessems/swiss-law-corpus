@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.310"
 title: "Verordnung über die Erstellung von Parkplätzen für Personenwagen"
 lang: "de"
-version: "2010-06-20"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.310/versions/2440/show_as_json"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.310/versions/2454/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3749"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Erstellung von Parkplätzen für Personenwagen[^1] \*
 
 (Parkplatzverordnung, PPV)
 
-Vom 22. Dezember 1992 (Stand 20. Juni 2010)
+Vom 22. Dezember 1992 (Stand 20. Januar 2013)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -134,7 +134,7 @@ erlässt folgende Verordnung:
 
 <sup>3</sup> Die Parkplätze gemäss Abs. 1 und 2 bleiben der speziellen Benützerkategorie vorbehalten. Wie dies sichergestellt werden soll, ist durch die Gesuchstellerin oder den Gesuchsteller mit Einreichung des Gesuchs darzutun (Kennzeichnung des Parkplatzes und des Fahrzeuges, Absperrung, Zutrittskontrolle). \*
 
-<sup>4</sup> Für spezielle Nutzungen wie Schulen, Spitäler, Sport- und Freizeitanlagen, kulturelle Einrichtungen, Hotels und Restaurants und dergleichen ist die Anzahl der Parkplätze unter Berücksichtigung der vorhandenen Erschliessungsqualität und der Normen der Vereinigung der Schweizerischen Strassenfachleute zu ermitteln.
+<sup>4</sup> Für spezielle Nutzungen wie Schulen, Spitäler, Sport- und Freizeitanlagen, kulturelle Einrichtungen, Hotels und Restaurants und dergleichen ist die Anzahl der Parkplätze gemäss den Normen der Vereinigung der Schweizerischen Strassenfachleute zu ermitteln. Bezüglich Erschliessungsqualität werden grundsätzlich die unteren Gabelwerte der Norm verwendet. \*
 
 ## (II.)5. Parkplätze auf anderen Grundstücken, Quartierparkgaragen \*
 
@@ -255,6 +255,7 @@ KB 19.06.2010
 | 15.06.2010 | 20.06.2010 | § 20 | eingefügt | - |
 | 15.06.2010 | 20.06.2010 | § 21 | eingefügt | - |
 | 15.06.2010 | 20.06.2010 | § 22 | eingefügt | - |
+| 15.01.2013 | 20.01.2013 | § 10 Abs. 4 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -270,6 +271,7 @@ KB 19.06.2010
 | § 10 | 14.10.2003 | 26.10.2003 | Titel geändert | - |
 | § 10 Abs. 2 | 14.10.2003 | 26.10.2003 | geändert | - |
 | § 10 Abs. 3 | 14.10.2003 | 26.10.2003 | geändert | - |
+| § 10 Abs. 4 | 15.01.2013 | 20.01.2013 | geändert | - |
 | Titel (II.)5. | 26.01.1999 | 31.01.1999 | geändert | - |
 | § 11 Abs. 2 | 26.01.1999 | 31.01.1999 | eingefügt | - |
 | § 11 Abs. 3 | 26.01.1999 | 31.01.1999 | eingefügt | - |
