@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.11"
 title: "Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/23678/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/23682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5362"
 format: "pdf"
 ---
@@ -17,7 +17,6 @@ d’exécution de la loi du 16 novembre 1965 sur les
 prestations complémentaires à l’assurance-vieillesse,
 survivants et invalidité, modifiée par celle du 11 novembre
 1970
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 16 novembre 1965 sur les prestations complémentaires à
 l’assurance-vieillesse, survivants et invalidité modifiée par celle du 11
@@ -36,12 +35,8 @@ commerce, de l’artisanat et des affaires sociales,
 
 Arrête :
 Art. 1
-
 Exercice du droit à une prestation complémentaire
-
-1
-
-Peuvent faire valoir un droit à une prestation complémentaire le
+1 Peuvent faire valoir un droit à une prestation complémentaire le
 bénéficiaire de rente AVS ou AI ou d’allocation pour impotent, son
 représentant légal, son conjoint ou son partenaire enregistré, ses parents en
 ligne directe ascendante ou descendante, ses frères et sœurs ainsi qu’un
@@ -57,27 +52,28 @@ Prestations complémentaires à l'AVS/AI – A
 
 justificatives nécessaires, au conseil communal de sa commune de domicile
 civil. Restent réservés les alinéas 3 et 4.
-3 Pour les interdits et les mineurs sous tutelle, la requête doit être présentée
-au conseil communal du lieu de résidence ; cependant, s’il s’agit de
-personnes assistées et placées dans un établissement, est compétent le
-conseil communal qui les a placées.
+3 Pour les personnes sous curatelle de portée générale et les mineurs sous
+tutelle, la requête doit être présentée au conseil communal du lieu de
+résidence ; cependant, s’il s’agit de personnes assistées et placées dans un
+établissement, est compétent le conseil communal qui les a placées.
 4 Pour les requérants placés par le Service de l’action sociale dans un
 établissement du canton, la demande doit être présentée à ce service.
 Art. 2
 
 Tâches et obligations des communes
 
-1
-
 A la demande de l’intéressé, le conseil communal aide à remplir la
 requête. Au besoin, il la complète, demande des pièces justificatives
 manquantes et procède aux enquêtes nécessaires, en application de l’article
 12 de la loi. Il peut confier cette tâche à une personne ou à un service.
+1
+
 2 Le conseil communal reste néanmoins responsable de l’attestation.
 3 Le conseil communal compétent a l’obligation de signaler spontanément
 et immédiatement à la Caisse cantonale de compensation AVS (ci-après : la
 Caisse AVS) les modifications suivantes concernant l’ayant droit ou ses
 proches intéressés :
+
 a) toute modification dans la situation personnelle ;
 b) tout changement important dont il a connaissance dans le revenu ou la
 fortune ;
@@ -121,36 +117,36 @@ cette rente, au moyen d’une assignation unique.
 sur le paiement et la garantie d’une utilisation rationnelle de la rente sont
 applicables par analogie aux prestations complémentaires.
 Art. 5
-…
 
 Frais de maladie et d’invalidité
 
+…
 Art. 5bis
 
 Déduction pour loyer
 
 ...
-Art. 5ter
-
-Dépenses personnelles
-
+Art. 5ter Dépenses personnelles
 Pour le calcul de la prestation complémentaire selon l’article 2 let. b de la
 loi, le montant laissé à la disposition des pensionnaires de homes pour leurs
 dépenses personnelles est fixé à 320 francs par mois et par personne.
 Art. 5quater Frais de séjour en établissement
 1 Les taxes journalières sont prises en considération jusqu’à concurrence
+
 des maxima suivants :
 
 Fr.
 
 a) Etablissements médico-sociaux pour personnes
 âgées (EMS)
-160.–
 b) Institutions spécialisées pour personnes
 handicapées ou inadaptées
+
+160.–
 140.–
+
 c) Autres établissements
-111.–
+111.50
 2 Dans les limites maximales fixées à l’alinéa 1 ci-dessus, les critères
 suivants sont également applicables :
 
@@ -162,7 +158,7 @@ Prestations complémentaires à l'AVS/AI – A
 
 a) pour les EMS reconnus au sens de l’article 5 LEMS, les frais de
 pension sont admis jusqu’à concurrence d’une taxe journalière de
-référence s’élevant à 102 fr. 50 pour l’ensemble des niveaux de soins.
+référence s’élevant à 103 francs pour l’ensemble des niveaux de soins.
 Les frais d’accompagnement sont pris en considération jusqu’à
 concurrence du montant fixé selon les critères définis à l’article 22
 LEMS ;
@@ -204,9 +200,11 @@ Comptabilité, révision et rapport de gestion
 1 La Caisse AVS a l’obligation de tenir une comptabilité des prestations
 
 complémentaires, conformément aux dispositions fédérales.
-2 L’organe de révision de la Caisse AVS fonctionne également pour le
+L’organe de révision de la Caisse AVS fonctionne également pour le
 contrôle des prestations complémentaires, qui a lieu une fois par année,
 conformément aux dispositions fédérales.
+
+2
 
 4
 
@@ -222,8 +220,6 @@ Art. 9
 
 Financement
 
-1
-
 La part de chaque commune est calculée annuellement au prorata du
 chiffre de sa population dite légale.
 2 Les communes versent à l’Administration des finances, au plus tard à la
@@ -234,10 +230,10 @@ d’avance.
 décompte annuel.
 4 La Caisse AVS présente mensuellement à l’Administration des finances
 ses demandes d’avance.
+1
+
 Art. 10
-
 Dispositions transitoires
-
 Pour les demandes présentées jusqu’au 30 juin 1971, le droit à la prestation
 complémentaire prend naissance au 1er janvier 1971, sous réserve que les
 autres conditions légales soient remplies.
@@ -247,9 +243,7 @@ les avances trimestrielles des communes pour 1971, prévues à l’article 9 al.
 2 du présent arrêté, seront calculées à raison du quart de la participation de
 1970, majoré de 75 %.
 Art. 12
-
 Entrée en vigueur
-
 Le présent arrêté entre en vigueur le 1er janvier 1971. Il abroge celui du 21
 janvier 1966, modifié par les arrêtés des 15 juillet 1966, 30 septembre
 1966, 3 novembre 1967 et 7 février 1969. Il sera publié dans la Feuille
