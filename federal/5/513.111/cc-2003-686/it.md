@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/686"
 title: "Ordinanza del DDPS del 28 novembre 2003 sull'organizzazione dell'esercito (OOE-DDPS)"
 short: "OOE-DDPS"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sull’organizzazione dell’esercito
 513.111
 
 (OOE-DDPS)
-del 28 novembre 2003 (Stato 1° gennaio 2012)
+del 28 novembre 2003 (Stato 1° gennaio 2013)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
-dello sport,
+dello sport (DDPS),
 visto l’articolo 9 capoverso 2 dell’ordinanza dell’Assemblea federale
 del 4 ottobre 20021 sull’organizzazione dell’esercito (OEs);
 visti gli articoli 2 capoversi 2 e 3, 4 capoverso 4 e 7 dell’ordinanza del
@@ -38,9 +38,9 @@ a.
 
 la designazione e il numero della formazione;
 
-b.
+b.3
 
-...3
+...
 
 c.
 
@@ -81,7 +81,7 @@ RS 513.1
 2
 RS 513.11
 3
-Abrogata dal n. I dell'O del DDPS del 1° dic. 2008, con effetto dal 1° gen. 2009
+Abrogata dal n. I dell’O del DDPS del 1° dic. 2008, con effetto dal 1° gen. 2009
 (RU 2008 6451).
 
 1
@@ -131,8 +131,8 @@ Appendici 1 e 27
 
 7
 
-Le appendici e le loro modifiche non sono pubblicate nella RU (vedi RU 2004 5385, 2005
-5445, 2007 81 5255, 2008 6451, 2009 6501, 2010 6103, 2011 6197).
+La presente appendice e le sue mod. non sono pubblicate nella RU (vedi RU 2004 5385,
+2005 5445, 2007 81 5255, 2008 6451, 2009 6501, 2010 6103, 2011 6197, 2012 6987).
 
 3
 
@@ -147,5 +147,5 @@ Appendice 38
 
 4
 
-L’appendice e le sue modifiche non sono pubblicate nella RU (vedi RU 2004 5385,
+La presente appendice e le sue mod. non sono pubblicate nella RU (vedi RU 2004 5385,
 2011 6197).
