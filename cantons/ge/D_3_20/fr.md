@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 20"
 title: "Loi sur l’imposition à la source des personnes physiques et morales"
 lang: "fr"
-version: "2010-12-07"
-source: "https://www.lexfind.ch/tolv/174212/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/174213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31309"
 format: "pdf"
 ---
@@ -149,7 +149,8 @@ c) de verser périodiquement les impôts à l’autorité fiscale compétente, d
 contrôle de la perception de l’impôt.
 2 L’impôt doit également être retenu lorsque le contribuable est assujetti à l’impôt dans un autre canton.
 3 Le débiteur de la prestation imposable est responsable du paiement de l’impôt à la source.
-4 Il reçoit une commission de perception de 3% des montants perçus pour l’impôt fédéral, cantonal et communal.
+4 Il reçoit une commission de perception calculée, par liste récapitulative annuelle au sens de l’article 18A, sur les montants perçus pour l’impôt fédéral, cantonal et communal. La
+commission s’élève à 2%.(8)
 Art. 18A(5) Facture sur listes récapitulatives
 Les listes récapitulatives établies par les débiteurs de prestations imposables, conformément à l'article 18, alinéa 1, lettre c, font l’objet de factures établies par le département. Ces
 factures sont assimilées à des décisions de taxation.
@@ -188,8 +189,8 @@ Art. 22(3) Taxation d’office
 Le débiteur de la prestation imposable ou le contribuable qui n’a pas répondu à une demande de renseignements ou de justification que le département lui a adressée est taxé d’office
 après notification, à ses frais, d’un rappel recommandé avec fixation d’un délai. L’article 37 de la loi de procédure fiscale, du 4 octobre 2001, est applicable.
 Art. 23 Réclamation
-1 Lorsque l’assujettissement même à l’impôt est contesté, le contribuable ou le débiteur des prestations imposables peut, jusqu’au 31 mars de l’année qui suit l’échéance de la
 
+1 Lorsque l’assujettissement même à l’impôt est contesté, le contribuable ou le débiteur des prestations imposables peut, jusqu’au 31 mars de l’année qui suit l’échéance de la
 prestation, exiger une décision.
 2 Le contribuable qui conteste le montant de la retenue à la source qui lui est faite peut déposer une réclamation écrite et motivée auprès du département :
 a) si l’attestation tenant lieu de quittance a été remise avant le dernier jour du mois de février de l’année qui suit celle pour laquelle l’impôt a été retenu : jusqu’au 31 mars de cette
@@ -255,8 +256,10 @@ Entrée en vigueur
 01.01.2010
 
 23.09.2010
+15.09.2012
 
 07.12.2010
+01.01.2013
 
 Modifications :
 1. n. : 27/2
@@ -266,4 +269,5 @@ Modifications :
 5. n. : 18A, 21A, 21B, 21C, 21D; n.t. : 27A
 6. n. : 1/1 phr. 2, 4/3, 7 phr. 2;
 n.t. : 10/3, 11/3
-7. n. :27A/2
+7. n. : 27A/2
+8. n.t. : 18/4
