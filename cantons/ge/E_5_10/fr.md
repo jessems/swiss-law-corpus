@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 5 10"
 title: "Loi sur la procédure administrative"
 lang: "fr"
-version: "2011-09-27"
-source: "https://www.lexfind.ch/tolv/174042/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/174044/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31296"
 format: "pdf"
 ---
@@ -574,7 +574,7 @@ Art. 78 Motif de la suspension
 L’instruction du recours est suspendue par :
 a) la requête simultanée de toutes les parties;
 b) le décès d’une partie;
-c) la faillite d’une partie;
+c) sa mise sous curatelle de portée générale; (23)
 d) son interdiction;
 e) la cessation des fonctions en vertu desquelles l’une des parties agissait;
 f) le décès, la démission, la suspension ou la destitution de l’avocat ou du mandataire qualifié constitué.
@@ -767,6 +767,10 @@ vigueur
 01.01.2011
 27.09.2011
 
+11.10.2012
+
+01.01.2013
+
 Modifications :
 1. a. : 62 (ATF non publié)
 2. a. : 33
@@ -792,12 +796,13 @@ n.t. : 25/2, 25/4, 44/1;
 a. : 44/3
 17. n. : 60/2
 18. n. : 18A; n.t. : 46/1, 46/2, 86/1
-19. n. : (d. : 6/1a-d >> 6/1b-e) 6/1a, 10/3, 15A, 15B, 21A, ( d. : 63 >> 62) 63, 76A, 77A,
+19. n. : (d. : 6/1a-d >> 6/1b-e) 6/1a, 10/3, 15A, 15B, 21A, ( d. : 63 >> 62) 63, 76A, 77A;
 n.t. : 6/1b, 6/1c, 10/2, 15, 81/2 phr. 3, 86/1, titre IVA;
-Remplacement de « Tribunal des assurances sociales » par « chambre des assurances sociales de la Cour de justice » : 89B/1 phr. 1, 89B/3, 89B/4, 89D, 89E,
-89F, 89G/1, 89H/1
+Remplacement de « Tribunal cantonal des assurances sociales » par « chambre des assurances sociales de la Cour de justice » : 89B/1 phr. 1, 89B/3, 89B/4, 89D,
+89E, 89F, 89G/1, 89H/1
 20. n. : 89H/5
 21. n.t. : rectification selon 7C/1, B 2 05 (18A/6)
 22. n. : 10/4, 17A, chap. IA du titre IV, 65A, 65B, 65C;
 n.t. : 10/1, 15A/5, 51/4, 84/2, 87/1, 89I/2, 89I/3;
 a. : 21A, 63, 89H/5
+23. n.t. : 78/c
