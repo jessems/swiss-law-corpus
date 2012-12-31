@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "935.111"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2011-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/935.111/versions/1157/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/935.111/versions/1649/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/732"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Fischereiverordnung
 
-Vom 26.09.1977 (Stand 01.09.2011)
+Vom 26.09.1977 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -193,7 +193,7 @@ zuschlägt, sofern dieser sich an der Steigerung beteiligt und mindestens ein An
 
 ###### § 24 \* Freianglerkarte
 
-<sup>1</sup> Wer die Freianglerei ausüben will, hat beim Bezirksamt, in dessen Amtsbereich er wohnt, gegen Vorlage eines Personalausweises eine Freianglerkarte zu lösen. Sie wird gegen eine Gebühr, die nach Abzug des Kanzleiaufwandes für fischbiologische Massnahmen bestimmt ist, abgegeben.
+<sup>1</sup> Wer die Freianglerei ausüben will, hat beim Departement Bau, Verkehr und Umwelt gegen Vorlage eines Personalausweises eine Freianglerkarte zu lösen. Sie wird gegen eine Gebühr, die nach Abzug des Kanzleiaufwands für fischbiologische Massnahmen bestimmt ist, abgegeben. \*
 
 <sup>2</sup> Jugendliche zwischen dem 9. und 11. Altersjahr können unter Aufsicht einer Person mit Sachkunde-Nachweis die Freianglerei ohne Freianglerkarte ausüben. \*
 
@@ -364,7 +364,7 @@ zuschlägt, sofern dieser sich an der Steigerung beteiligt und mindestens ein An
 
 ###### § 46 Fischereistatistik
 
-<sup>1</sup> Jeder Fischer ist verpflichtet, über die von ihm gefangenen Fische und Krebse genaue Kontrolle nach Massgabe des ihm abgegebenen Statistikformulars zu führen. Die Freiangler haben diese Fangstatistik jährlich dem zuständigen Bezirksamt zuhanden des Departements Bau, Verkehr und Umwelt, die übrigen Fischereiberechtigten dem Fischenzinhaber oder -pächter einzureichen. \*
+<sup>1</sup> Jede Fischerin beziehungsweise jeder Fischer ist verpflichtet, über die von ihr oder ihm gefangenen Fische und Krebse genaue Kontrolle nach Massgabe des ihr oder ihm abgegebenen Statistikformulars zu führen. Die Freianglerinnen beziehungsweise Freiangler haben diese Fangstatistik jährlich dem Departement Bau, Verkehr und Umwelt, die übrigen Fischereiberechtigten der Fischenzinhaberin oder dem Fischenzinhaber beziehungsweise der Fischenzpächterin oder dem Fischenzpächter einzureichen. \*
 
 <sup>2</sup> Der Freiangler, welcher seine Fischfangstatistik nicht abliefert, hat im folgenden Jahr keinen Anspruch auf eine Freianglerkarte. Die Fischenzinhaber oder -pächter können die Abgabe einer Fischerkarte von der Einreichung des Statistikformulars für das vorangegangene Fischereijahr abhängig machen.
 
@@ -384,7 +384,7 @@ zuschlägt, sofern dieser sich an der Steigerung beteiligt und mindestens ein An
 
 <sup>1</sup> Den vom Departement Bau, Verkehr und Umwelt für bestimmte Gebiete ernannten und instruierten staatlichen Fischereiaufsehern obliegt die unmittelbare Aufsicht über die Ausübung der Fischerei.
 
-<sup>2</sup> Die privaten Fischereiaufseher üben ihre Tätigkeit nach Instruktion des Departements Bau, Verkehr und Umwelt in einem bestimmten Gebiet aus. Sie werden auf Vorschlag des Fischenzinhabers oder -pächters nach Genehmigung durch das Departement Bau, Verkehr und Umwelt vom zuständigen Bezirksamt in Pflicht genommen und erhalten einen Ausweis. Sie sind verpflichtet, die periodischen Fischereiaufseherkurse des Departements Bau, Verkehr und Umwelt zu besuchen. Bei Nichtbesuch der Instruktionskurse kann das Departement Bau, Verkehr und Umwelt dem Fischereiaufseher den Ausweis entziehen.
+<sup>2</sup> Die privaten Fischereiaufseherinnen beziehungsweise Fischereiaufseher üben ihre Tätigkeit nach Instruktion des Departements Bau, Verkehr und Umwelt in einem bestimmten Gebiet aus. Sie werden auf Vorschlag der Fischenzinhaberin oder des Fischenzinhabers beziehungsweise der Fischenzpächterin oder des Fischenzpächters vom Departement Bau, Verkehr und Umwelt in Pflicht genommen und erhalten einen Ausweis. Sie sind verpflichtet, die periodischen Fischereiaufseherkurse des Departements Bau, Verkehr und Umwelt zu besuchen. Bei Nichtbesuch der Instruktionskurse kann das Departement Bau, Verkehr und Umwelt den Ausweis entziehen. \*
 
 # 9. Straf- und Schlussbestimmungen
 
@@ -512,6 +512,9 @@ Bd. 9 S. 431
 | 03.12.2008 | 01.04.2009 | § 54 Abs. 4 | eingefügt | 2009 S. 30 |
 | 03.12.2008 | 01.04.2009 | § 54 Abs. 5 | eingefügt | 2009 S. 30 |
 | 25.05.2011 | 01.09.2011 | § 2 Abs. 1 | geändert | 2011/4-02 |
+| 29.08.2012 | 01.01.2013 | § 24 Abs. 1 | geändert | 2012/6-12 |
+| 29.08.2012 | 01.01.2013 | § 46 Abs. 1 | geändert | 2012/6-12 |
+| 29.08.2012 | 01.01.2013 | § 49 Abs. 2 | geändert | 2012/6-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -546,6 +549,7 @@ Bd. 9 S. 431
 | § 22 | 19.10.2005 | 01.01.2006 | totalrevidiert | 2005 S. 675 |
 | § 23 | 19.10.2005 | 01.01.2006 | totalrevidiert | 2005 S. 675 |
 | § 24 | 19.10.2005 | 01.01.2006 | totalrevidiert | 2005 S. 675 |
+| § 24 Abs. 1 | 29.08.2012 | 01.01.2013 | geändert | 2012/6-12 |
 | § 24 Abs. 2 | 03.12.2008 | 01.04.2009 | eingefügt | 2009 S. 30 |
 | § 25 Abs. 4 | 14.03.2001 | 01.05.2001 | geändert | 2001 S. 73 |
 | § 25 Abs. 5 | 14.03.2001 | 01.05.2001 | geändert | 2001 S. 73 |
@@ -583,10 +587,12 @@ Bd. 9 S. 431
 | § 42 Abs. 3 | 20.11.1996 | 01.01.1997 | eingefügt | 1996 S. 395 |
 | § 43 | 19.10.2005 | 01.01.2006 | totalrevidiert | 2005 S. 675 |
 | § 46 Abs. 1 | 19.10.2005 | 01.01.2006 | geändert | 2005 S. 675 |
+| § 46 Abs. 1 | 29.08.2012 | 01.01.2013 | geändert | 2012/6-12 |
 | § 46 Abs. 3 | 19.10.2005 | 01.01.2006 | geändert | 2005 S. 675 |
 | § 47 | 19.10.2005 | 01.01.2006 | totalrevidiert | 2005 S. 675 |
 | § 48 | 19.10.2005 | 01.01.2006 | totalrevidiert | 2005 S. 675 |
 | § 49 | 19.10.2005 | 01.01.2006 | totalrevidiert | 2005 S. 675 |
+| § 49 Abs. 2 | 29.08.2012 | 01.01.2013 | geändert | 2012/6-12 |
 | § 50 | 19.10.2005 | 01.01.2006 | totalrevidiert | 2005 S. 675 |
 | § 51 Abs. 1 | 19.10.2005 | 01.01.2006 | geändert | 2005 S. 675 |
 | § 54 Abs. 4 | 03.12.2008 | 01.04.2009 | eingefügt | 2009 S. 30 |
