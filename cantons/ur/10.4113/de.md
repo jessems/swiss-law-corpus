@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.4113"
 title: "REGLEMENT über die Förderung des Sports"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/90395/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/90398/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18204"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.4113
 REGLEMENT
 über die Förderung des Sports (Sportreglement)
-(vom 7. Februar 2012 1 ; Stand am 1. Januar 2012)
+(vom 7. Februar 2012 1 ; Stand am 1. Januar 2013)
 
 Der Regierungsrat des Kantons Uri
 gestützt auf Artikel 23 der Verordnung vom 20. September 2006 über die
@@ -98,17 +98,14 @@ Artikel 5
 
 Beiträge an Organisationen
 
-1 Private Organisationen, die sich der Sportförderung von Kindern und Ju-
-
-gendlichen widmen und regelmässige Trainings für Kinder und Jugendliche
+Private Organisationen, die sich der Sportförderung von Kindern und Jugendlichen widmen und regelmässige Trainings für Kinder und Jugendliche
 durchführen, erhalten für die Teilnehmerinnen oder Teilnehmer ab dem
-Jahr, in dem die Schulpflicht beginnt bis Ende des Jahrs, in dem das 20.
+Jahr, in dem die Schulpflicht beginnt, bis Ende des Jahrs, in dem das 20.
 2
 
 10.4113
-Altersjahr vollendet wird, einen Beitrag. Der Beitrag pro Jahr beträgt 5 Franken pro Teilnehmerin und Teilnehmer und 60 Rappen pro Teilnehmerin und
-Teilnehmer und Trainingsstunde.
-2 Jugendverbände wie Pfadi, Jungwacht oder Blauring erhalten einen Beitrag von 5 Franken pro Teilnehmerin oder Teilnehmer und Jahr im Alter gemäss Absatz 1.
+Altersjahr vollendet wird, einen Beitrag. Der Beitrag pro Jahr beträgt 5 Franken pro Teilnehmerin und Teilnehmer und 45 Rappen pro Teilnehmerin und
+Teilnehmer und Trainingsstunde. 3
 2. Abschnitt:
 
 Nachwuchsförderung
@@ -121,7 +118,7 @@ Besucht eine Schülerin oder ein Schüler während der obligatorischen
 Schulzeit im Rahmen einer Schulgeldvereinbarung nach Artikel 12 der
 Sportverordnung eine spezialisierte ausserkantonale Schule, hat sich die
 Wohnsitzgemeinde im Umfang von 20 Prozent, mindestens jedoch in der
-Höhe des Pauschalbeitrags nach Artikel 3 Absatz 1 der Schulischen Beitragsverordnung 3 , an den Kosten des Schulgeldbeitrags zu beteiligen.
+Höhe des Pauschalbeitrags nach Artikel 3 Absatz 1 der Schulischen Beitragsverordnung 4 , an den Kosten des Schulgeldbeitrags zu beteiligen.
 Artikel 7
 
 Beiträge an die ungedeckten Kosten der Ausbildung
@@ -143,6 +140,9 @@ wird.
 ___________
 3
 
+Fassung gemäss RRB vom 26. November 2013, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 6. Dezember 2013).
+4
 RB 10.1222
 
 3
@@ -428,7 +428,7 @@ Artikel 23
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 14. August 2007 über die Förderung des Sports 4 wird
+Das Reglement vom 14. August 2007 über die Förderung des Sports 5 wird
 aufgehoben.
 Artikel 24
 
@@ -441,7 +441,7 @@ Der Landammann: Markus Züst
 Der Kanzleidirektor: Roman Balli
 
 ___________
-4
+5
 
 RB 10.4113
 
