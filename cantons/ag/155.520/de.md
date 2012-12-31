@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.520"
 title: "Dekret über die Besoldung der Mitglieder des Obergerichts"
 lang: "de"
-version: "2008-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.520/versions/526/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.520/versions/3575/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1358"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>über die Besoldung der Mitglieder des Obergerichts
 
-Vom 08.01.2008 (Stand 01.04.2008)
+Vom 08.01.2008 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -29,7 +29,9 @@ beschliesst:
 
 ###### § 2
 
-<sup>1</sup> Die Zulage für den Präsidenten des Obergerichts beträgt Fr. 5'000.–.
+<sup>1</sup> Die Zulage für die Präsidentin beziehungsweise den Präsidenten des Obergerichts beträgt Fr. 5'000.–, für die Vizepräsidentin beziehungsweise den Vizepräsidenten des Obergerichts Fr. 2'000.–. \*
+
+<sup>2</sup> Die Präsidentin beziehungsweise der Präsident des Obergerichts bezieht eine jährliche Spesenpauschale von Fr. 4'000.– zur Deckung der amtlich bedingten Auslagen. \*
 
 ###### § 3
 
@@ -58,12 +60,16 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 08.01.2008 | 01.04.2008 | Erlass | Erstfassung | 2008 S. 19 |
+| 06.12.2011 | 01.01.2013 | § 2 Abs. 1 | geändert | 2012/6-05 |
+| 06.12.2011 | 01.01.2013 | § 2 Abs. 2 | eingefügt | 2012/6-05 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.01.2008 | 01.04.2008 | Erstfassung | 2008 S. 19 |
+| § 2 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
+| § 2 Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-05 |
 
 [^1]: Dekret über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999, SAR 165.130
 [^2]: AGS Bd. 13 S. 367
