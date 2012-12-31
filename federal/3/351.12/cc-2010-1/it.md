@@ -4,8 +4,8 @@ sr: "351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/1"
 title: "Ordinanza del 16 dicembre 2009 sul sistema di gestione delle persone, degli atti e delle pratiche (PAGIRUS) dell'Ufficio federale di giustizia (Ordinanza PAGIRUS)"
 lang: "it"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/1/20100201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-1-20100201-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/1/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-1-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 sul sistema di gestione delle persone, degli atti e
 delle pratiche (PAGIRUS) dell’Ufficio federale di giustizia
 (Ordinanza PAGIRUS)
-del 16 dicembre 2009 (Stato 1° febbraio 2010)
+del 16 dicembre 2009 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 57h della legge del 21 marzo 19971 sull’organizzazione del Governo
@@ -266,7 +266,11 @@ Divisione principale Servizi: settore Ricerca di persone in RIPOL;
 e.
 
 Stato maggiore: sezione Servizio giuridico/Protezione dei dati e Ufficio di
-comunicazione in materia di riciclaggio di denaro MROS.
+comunicazione in materia di riciclaggio di denaro MROS;
+
+f.3
+
+Servizio di protezione dei testimoni della Confederazione.
 
 2 Se il dossier è stato allestito prima del 1° gennaio 2002, le unità organizzative
 
@@ -291,10 +295,11 @@ capoverso 3 AIMP, la divisione Centrale operativa della Divisione principale Coo
 campo d’applicazione dell’assistenza giudiziaria internazionale in materia penale e
 necessari alla localizzazione dei dossier.
 4
-
 Se il dossier è stato allestito prima del 1° gennaio 2002, la divisione Centrale
 operativa della Divisione principale Cooperazione internazionale di polizia può
 inoltre, nella misura in cui esegue compiti attribuiti all’UFG in virtù dell’articolo 11a capoverso 3 AIMP, accedere in linea:
+
+3
 
 4
 
@@ -310,6 +315,9 @@ b.
 ai dati rientranti nel campo d’applicazione dell’assistenza amministrativa
 secondo l’articolo 3 lettera c e necessari alla localizzazione dei dossier.
 
+Introdotta dal n. 5 dell’all. all’O del 7 nov. 2012 sulla protezione extraprocessuale dei
+testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
+
 Ordinanza PAGIRUS
 
 Art. 8
@@ -320,7 +328,7 @@ Accesso del Servizio delle attività informative della Confederazione
 
 1 Le unità organizzative del Servizio delle attività informative della Confederazione
 
-competenti per l’esecuzione della legge federale del 21 marzo 19973 sulle misure per
+competenti per l’esecuzione della legge federale del 21 marzo 19974 sulle misure per
 la salvaguardia della sicurezza interna possono accedere in linea alle generalità delle
 persone i cui dati sono trattati dall’UFG nell’ambito dell’assistenza giudiziaria
 internazionale in materia penale.
@@ -370,7 +378,7 @@ protezione internazionale di minori.
 cui lo richieda il compito loro assegnato, trattare direttamente nel sistema i dati
 rilevati riguardanti i campi d’applicazione di cui all’articolo 3 lettera b.
 
-3
+4
 
 RS 120
 
@@ -427,22 +435,20 @@ Sicurezza informatica
 
 1 La sicurezza dei dati è retta:
 
-4
 5
 
 6
 
 a.
 
-dall’ordinanza del 14 giugno 19934 relativa alla legge federale sulla protezione dei dati;
+dall’ordinanza del 14 giugno 19935 relativa alla legge federale sulla protezione dei dati;
 
 b.
 
 dalla sezione sulla sicurezza informatica dell’ordinanza del 26 settembre
-20035 sull’informatica nell’Amministrazione federale;
+20036 sull’informatica nell’Amministrazione federale;
 
 RS 235.11
-RS 172.010.58
 
 Ordinanza PAGIRUS
 
@@ -486,7 +492,7 @@ Statistica
 1 L’impiego
 
 dei dati personali rilevati in PAGIRUS per scopi statistici è retto
-dall’articolo 22 della legge federale del 19 giugno 19926 sulla protezione dei dati.
+dall’articolo 22 della legge federale del 19 giugno 19927 sulla protezione dei dati.
 
 2 I dati impiegati e pubblicati per scopi statistici devono essere trattati in modo da
 
@@ -500,7 +506,10 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° febbraio 2010.
 
 6
+7
 
+[RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491. RU 2011 6093
+art. 29 cpv. 1]. Vedo ora l’O del 9 dic. 2011 (RS 172.010.58).
 RS 235.1
 
 7
