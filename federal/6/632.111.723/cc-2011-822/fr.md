@@ -4,8 +4,8 @@ sr: "632.111.723"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/822"
 title: "Ordonnance du 23 novembre 2011 réglant les contributions à l'exportation de produits agricoles transformés (Ordonnance sur les contributions à l'exportation)"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/822/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-822-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/822/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-822-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de produits agricoles transformés
 632.111.723
 
 (Ordonnance sur les contributions à l’exportation)
-du 23 novembre 2011 (Etat le 1er janvier 2012)
+du 23 novembre 2011 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 10 de la loi fédérale du 13 décembre 1974 sur l’importation et
@@ -77,13 +77,12 @@ RS 172.010
 
 Tarif douanier suisse
 
-2 En
+2 En accord avec le Département fédéral de l’économie, de la formation et de la
 
-accord avec le Département fédéral de l’économie (DFE), le Département fédéral des finances (DFF) peut accorder des contributions à l’exportation
-pour les ovoproduits des nos 0408.1110/1190, 0408.1910/1990, 0408.9110/9190 et
-0408.9910/9990 du tarif des douanes.
-
-3 En accord avec le DFE, le DFF peut accorder des contributions à l’exportation
+recherche (DEFR)3, le Département fédéral des finances (DFF) peut accorder des
+contributions à l’exportation pour les ovoproduits des nos 0408.1110/1190,
+0408.1910/1990, 0408.9110/9190 et 0408.9910/9990 du tarif des douanes.
+3 En accord avec le DEFR, le DFF peut accorder des contributions à l’exportation
 
 pour les sucres et les mélasses des nos 1701, 1702 et 1703 du tarif des douanes (à
 l’exclusion des sucres, sirops et mélasses aromatisés ou additionnés de colorants, du
@@ -100,7 +99,7 @@ l’art. 1:
 a.
 
 sont exportés sous forme de produits alimentaires relevant des chap. 15 à 22
-du tarif des douanes3, et
+du tarif des douanes4; et
 
 b.
 
@@ -126,20 +125,26 @@ Art. 3
 
 Répartition des moyens financiers en catégories de produits de base
 
-En accord avec le DFE, le DFF peut répartir les moyens à disposition pour des
+En accord avec le DEFR, le DFF peut répartir les moyens à disposition pour des
 contributions à l’exportation entre les catégories «produits laitiers de base», «produits céréaliers de base» et «autres» en fonction des besoins manifestés l’année
 précédente.
 Art. 4
 
 Réduction des contributions
 
-En accord avec le DFE, le DFF peut fixer des contributions moins élevées ou renoncer à l’allocation de contributions pour l’exportation de produits de base vers des
-pays de destination qui offrent des conditions particulières facilitant leur importation.
+En accord avec le DEFR, le DFF peut fixer des contributions moins élevées ou
+renoncer à l’allocation de contributions pour l’exportation de produits de base vers
+des pays de destination qui offrent des conditions particulières facilitant leur importation.
 
 3
 
+4
+
 2
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 RS 632.10, Annexe
 
 Ordonnance sur les contributions à l’exportation
@@ -160,7 +165,7 @@ sition, la différence entre les prix suisses et étrangers des produits de base
 2 Pour les exportations vers des Etats membres de l’UE, la différence entre les prix
 
 des produits de base pratiqués en Suisse et ceux pratiqués dans l’UE est déterminante. Les taux des contributions à l’exportation ne doivent pas dépasser les différences de prix figurant dans le tableau III du protocole no 2 du 22 juillet 1972
-concernant certains produits agricoles transformés4.
+concernant certains produits agricoles transformés5.
 3 Pour les exportations vers des pays autres que les Etats membres de l’UE, la diffé-
 
 rence entre les prix des produits de base pratiqués en Suisse et les prix de ces produits sur le marché mondial est déterminante.
@@ -172,7 +177,7 @@ Art. 6
 
 Calcul des taux des contributions à l’exportation
 
-1 Le DFE procède au relevé des prix représentatifs des produits de base pour le
+1 Le DEFR procède au relevé des prix représentatifs des produits de base pour le
 
 calcul des taux des contributions à l’exportation.
 2 Le taux des contributions à l’exportation de produits laitiers de base est calculé en
@@ -181,10 +186,11 @@ fonction de leur teneur en matière grasse du lait et en protéine lactique. Les
 contributions à l’exportation de matière grasse du lait et de protéine lactique sont
 calculés sur la base de la différence de prix relevée pour les produits de référence
 que sont le lait écrémé en poudre, le lait entier en poudre et le beurre. Le DFF fixe la
-méthode de calcul des contributions à l’exportation en accord avec le DFE. Le cas
+méthode de calcul des contributions à l’exportation en accord avec le DEFR. Le cas
 échéant, les aides accordées pour la promotion des ventes de produits laitiers dans le
 pays sont déduites des taux calculés.
-3 Par dérogation à l’al. 2, le DFF peut, en accord avec le DFE, calculer les taux des
+3 Par dérogation à l’al. 2, le DFF peut, en accord avec le DEFR, calculer les taux des
+
 contributions à l’exportation de certains produits laitiers de base non pas en fonction
 de leur teneur en matière grasse du lait, mais des écarts entre les prix pratiqués en
 Suisse et les prix pratiqués à l’étranger pour le produit de base correspondant.
@@ -199,7 +205,7 @@ l’industrie alimentaire.
 
 al. 3, correspond au droit de douane perçu à l’importation de ces produits de base.
 
-4
+5
 
 RS 0.632.401.2
 
@@ -218,7 +224,7 @@ Art. 7
 
 Fixation des taux des contributions à l’exportation
 
-1 Le DFF fixe les taux des contributions à l’exportation en accord avec le DFE.
+1 Le DFF fixe les taux des contributions à l’exportation en accord avec le DEFR.
 2 Les taux des contributions à l’exportation sont vérifiés régulièrement. Ils sont
 
 adaptés lorsque des variations importantes de prix l’exigent.
@@ -474,14 +480,14 @@ Art. 21
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 22 décembre 2004 sur les contributions à l’exportation5 est abrogée.
+L’ordonnance du 22 décembre 2004 sur les contributions à l’exportation6 est abrogée.
 Art. 22
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-5
+6
 
 [RO 2005 533, 2006 867 annexe ch. 1, 2007 1469 annexe 4 ch. 16]
 
