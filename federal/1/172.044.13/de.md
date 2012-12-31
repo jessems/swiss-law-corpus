@@ -4,8 +4,8 @@ sr: "172.044.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/820"
 title: "Verordnung vom 3. November 2010 über Gebühren und Entschädigungen für die schweizerische Maturitätsprüfung und die Ergänzungsprüfungen"
 lang: "de"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/820/20111101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-820-20111101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/820/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-820-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ die Ergänzungsprüfungen
 
 172.044.13
 
-vom 3. November 2010 (Stand am 1. November 2011)
+vom 3. November 2010 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
@@ -46,15 +46,6 @@ Anwendbarkeit der allgemeinen Gebührenverordnung
 
 Soweit diese Verordnung keine besondere Regelung enthält, gelten für die Gebühren
 die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20042.
-Art. 3
-
-Anmeldegebühr
-
-1 Für die Anmeldung wird eine Gebühr von 200 Franken erhoben.
-2 Die Anmeldegebühr ist dem Staatssekretariat für Bildung und Forschung (SBF)
-
-vor Prüfungsbeginn zu bezahlen.
-3 Sie wird nicht zurückerstattet.
 
 AS 2010 5787
 1
@@ -65,9 +56,19 @@ SR 172.041.1
 1
 
 172.044.13
-Art. 4
+Art. 3
 
 Gemäss Bundesgesetzgebung erhobene Gebühren und Kosten
+
+Anmeldegebühr
+
+1 Für die Anmeldung wird eine Gebühr von 200 Franken erhoben.
+2 Die Anmeldegebühr ist dem Staatsekretariat für Bildung, Forschung und Innovati-
+
+on (SBFI)3 vor Prüfungsbeginn zu bezahlen.
+3 Sie wird nicht zurückerstattet.
+
+Art. 4
 
 Prüfungsgebühren
 
@@ -121,7 +122,7 @@ b.
 
 e.
 
-2 Die Prüfungsgebühren sind dem SBF vor Prüfungsbeginn zu bezahlen.
+2 Die Prüfungsgebühren sind dem SBFI vor Prüfungsbeginn zu bezahlen.
 3 Für die Wiederholung einer Prüfung ist die betreffende Gebühr erneut zu entrich-
 
 ten.
@@ -129,9 +130,21 @@ Art. 5
 
 Erlass der Prüfungsgebühren
 
-Das SBF kann Kandidatinnen und Kandidaten in bescheidenen wirtschaftlichen
+Das SBFI kann Kandidatinnen und Kandidaten in bescheidenen wirtschaftlichen
 Verhältnissen auf begründetes Gesuch hin die Prüfungsgebühren ganz oder teilweise
 erlassen.
+
+3
+
+2
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+
+Gebühren und Entschädigungen für die schweizerische
+Maturitätsprüfung und die Ergänzungsprüfungen
+
+172.044.13
 
 3. Abschnitt: Entschädigungen
 Art. 6
@@ -139,9 +152,6 @@ Art. 6
 Sessionspräsidentinnen und -präsidenten
 
 Die Sessionspräsidentin oder der Sessionspräsident erhält:
-
-2
-
 a.
 
 eine Pauschalentschädigung von 3000 Franken für den Planungs- und Vorbereitungsaufwand für eine Prüfungssession sowie den Aufwand im Nachgang zu einer Prüfungssession;
@@ -151,12 +161,7 @@ b.
 eine Halbtagesentschädigung von 180 Franken für den Aufwand während
 der Prüfungssession.
 
-Gebühren und Entschädigungen für die schweizerische
-Maturitätsprüfung und die Ergänzungsprüfungen
-
 Art. 7
-
-172.044.13
 
 Examinatorinnen und Examinatoren
 
@@ -219,28 +224,6 @@ mündliche Prüfung, einschliesslich Vorbereitung und Notenbesprechung), pro Kan
 
 70.–
 
-e.
-
-für die Maturaarbeit (Durchsicht und Beurteilung der Arbeit,
-mündliche Befragung, einschliesslich Vorbereitung und Notenbesprechung), pro Kandidatin oder Kandidat
-
-250.–
-
-f.
-
-für die Prüfungen im Fach bildnerisches Gestalten:
-1. als GF und EF
-– pro Kandidatin oder Kandidat
-– und für die Beaufsichtigung, pro Stunde
-2. als SF
-– pro Kandidat und Kandidatin
-– und für die Beaufsichtigung, pro Stunde
-
-20.–
-25.–
-70.–
-25.–
-
 3
 
 172.044.13
@@ -249,12 +232,32 @@ Gemäss Bundesgesetzgebung erhobene Gebühren und Kosten
 
 Franken
 
+e.
+
+für die Maturaarbeit (Durchsicht und Beurteilung der Arbeit,
+mündliche Befragung, einschliesslich Vorbereitung und Notenbesprechung), pro Kandidatin oder Kandidat
+
+f.
+
 g.
 
+für die Prüfungen im Fach bildnerisches Gestalten:
+1. als GF und EF
+– pro Kandidatin oder Kandidat
+– und für die Beaufsichtigung, pro Stunde
+2. als SF
+– pro Kandidat und Kandidatin
+– und für die Beaufsichtigung, pro Stunde
 für die Prüfungen im Fach Musik
 1. als GF und EF pro Kandidatin oder Kandidat
 2. als SF pro Kandidatin oder Kandidat
 
+250.–
+
+20.–
+25.–
+70.–
+25.–
 35.–
 70.–
 
@@ -297,33 +300,29 @@ Art. 10
 Entschädigungen für Mahlzeiten, Reisen und Übernachtungen
 
 Die Sessionspräsidentinnen und -präsidenten, die Expertinnen und Experten sowie
-die Examinatorinnen und Examinatoren werden für Mahlzeiten, Reisen und Übernachtungen nach den Bestimmungen entschädigt, die das Eidgenössische Finanzdepartement gestützt auf die Bundespersonalverordnung vom 3. Juli 20013 erlässt.
-
-4. Abschnitt: Schlussbestimmungen
-Art. 11
-
-Aufhebung und Änderung bisherigen Rechts
-
-1 Die Verordnung vom 4. Februar 19704 über Gebühren und Entschädigungen für
-
-die schweizerische Maturitätsprüfung wird aufgehoben.
-
-3
+die Examinatorinnen und Examinatoren werden für Mahlzeiten, Reisen und Übernachtungen nach den Bestimmungen entschädigt, die das Eidgenössische Finanzdepartement gestützt auf die Bundespersonalverordnung vom 3. Juli 20014 erlässt.
 4
 
 4
 
 SR 172.220.111.3
-[AS 1970 260, 1974 1056, 1981 1636, 1988 1872, 1993 1999, 2002 3637]
 
 Gebühren und Entschädigungen für die schweizerische
 Maturitätsprüfung und die Ergänzungsprüfungen
 
 172.044.13
 
+4. Abschnitt: Schlussbestimmungen
+Art. 11
+
+Aufhebung und Änderung bisherigen Rechts
+
+1 Die Verordnung vom 4. Februar 19705 über Gebühren und Entschädigungen für
+
+die schweizerische Maturitätsprüfung wird aufgehoben.
 2 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…5
+…6
 Art. 12
 
 Inkrafttreten
@@ -331,7 +330,9 @@ Inkrafttreten
 Diese Verordnung tritt am 1. November 2011 in Kraft.
 
 5
+6
 
+[AS 1970 260, 1974 1056, 1981 1636, 1988 1872, 1993 1999, 2002 3637]
 Die Änderungen können unter AS 2010 5787 konsultiert werden.
 
 5
