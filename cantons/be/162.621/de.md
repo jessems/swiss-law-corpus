@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.621"
 title: "Organisationsreglement des Verwaltungsgerichts"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/123705/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/123710/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22255"
 format: "pdf"
 ---
@@ -675,16 +675,68 @@ wesentliche Angelegenheit, die im Rahmen der Oberaufsicht von Bedeutung sein kan
 Geschäftsleitung die Justizleitung zuhanden der Justizkommission des Grossen Rates.
 9. Information und Gerichtsberichterstattung
 Art. 38
-Information der Öffentlichkeit
-1 Urteile von besonderem Interesse werden veröffentlicht. Die Abteilungen regeln das Verfahren über die
+Information
+1 Das Verwaltungsgericht informiert die Öffentlichkeit über seine Rechtsprechung mit folgenden Mitteln:
 
-Auswahl der Urteile.
+[Fassung vom 25. 10. 2012]
+
+a
+
+autorisierte Sammlung von Entscheiden des Verwaltungsgerichts,
+
+b
+
+Internet,
+
+c
+
+Auflage der Entscheide zuhanden der akkreditierten Medienschaffenden,
+
+d
+
+Mitteilungen an die Medien,
+
+e
+
+Entscheidpublikation in Fachzeitschriften.
+
 2 Die Information der Öffentlichkeit über hängige und erledigte Fälle liegt in der Verantwortung der
 
 Abteilungspräsidentin oder des Abteilungspräsidenten.
 3 Die Generalsekretärin oder der Generalsekretär informiert die Öffentlichkeit über weitere Geschäfte und
 
 Tätigkeiten des Verwaltungsgerichts.
+Art. 38a [Eingefügt am 25. 10. 2012]
+Publikationskonzept
+1 Das Plenum erlässt ein Publikationskonzept, das insbesondere festlegt
+
+a
+
+den Prozess von der Unterzeichnung des Urteils bis zur Publikation im Internet und in der
+autorisierten Sammlung,
+
+b
+
+die Grundsätze zur Anonymisierung der Urteile.
+
+2 In Zweifelsfällen trifft die Abteilungspräsidentin oder der Abteilungspräsident die geeigneten
+
+Massnahmen zum Persönlichkeitsschutz der Parteien.
+Art. 38b [Eingefügt am 25. 10. 2012]
+Internet
+1 Im Internet werden alle Entscheide gemäss dem Publikationskonzept im Sinn von Artikel 38a
+
+veröffentlicht.
+2 Über Ausnahmen im Einzelfall entscheidet die Abteilungspräsidentin oder der Abteilungspräsident.
+
+Art. 38c [Eingefügt am 25. 10. 2012]
+Autorisierte Sammlung
+1 Entscheide, die von grundsätzlicher Bedeutung oder für die Rechtsfortbildung wichtig sind, werden in
+
+der Bernischen Verwaltungsrechtsprechung (BVR) veröffentlicht oder mitgeteilt.
+2 Die Geschäftsleitung schliesst mit der Trägerschaft der BVR einen Leistungsvertrag ab.
+3 Über die Veröffentlichung in der BVR im Einzelfall bestimmen die erweiterten Abteilungskonferenzen.
+
 Art. 39
 Gerichtsberichterstattung
 1 Wer über die Rechtsprechung des Verwaltungsgerichts Bericht erstattet, hat auf die schutzwürdigen
@@ -700,7 +752,6 @@ Akkreditierung
 1 Medienschaffende, die regelmässig für in der Schweiz erscheinende oder niedergelassene Medien über
 
 die Rechtsprechung des Verwaltungsgerichts Bericht erstatten wollen, können ein schriftliches Gesuch um
-
 Akkreditierung einreichen.
 2 Die Geschäftsleitung erteilt die Akkreditierung, wenn
 
@@ -764,7 +815,6 @@ Das Geschäftsreglement des Verwaltungsgerichts des Kantons Bern vom 6. November
 aufgehoben (BSG 162.621).
 Art. 46
 Inkrafttreten und Veröffentlichung
-
 1 Dieses Reglement tritt am 1. Januar 2011 in Kraft.
 2 Es wird in der Bernischen Gesetzessammlung publiziert.
 
@@ -775,3 +825,6 @@ Der Generalsekretär: Bloesch
 Anhang
 22.9.2010 R
 BAG 10-79, in Kraft am 1. 1. 2011
+Änderungen
+25.10.2012 R
+BAG 13–22, in Kraft am 1. 1. 2013

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.621"
 title: "Organisationsreglement des Verwaltungsgerichts"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/123705/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/123710/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22255"
 format: "pdf"
 ---
@@ -652,16 +652,69 @@ qui peut avoir une incidence au niveau de la haute surveillance, le directoire i
 magistrature à l'intention de la Commission de justice du Grand Conseil.
 9. Information et compte rendu judiciaire
 Art. 38
-Information du public
-1 Les jugements présentant un intérêt particulier sont publiés. Les cours réglent la procédure de choix des
+Information [Teneur du 25. 10. 2012]
+1 Le Tribunal administratif informe le public de sa jurisprudence en faisant usage des moyens suivants:
 
-jugements.
+[Alinéa 1 selon teneur du 25. 10. 2012]
+
+a
+
+recueil autorisé des jugements du Tribunal administratif,
+
+b
+
+internet,
+
+c
+
+mise à disposition des jugements à l'intention des journalistes accrédités,
+
+d
+
+communiqués aux médias,
+
+e
+
+publication des jugements dans des revues spécialisées.
+
 2 Le président ou la présidente de la cour est responsable de l'information du public concernant les cas
 
 pendants et liquidés.
 3 Le secrétaire général ou la secrétaire générale informe le public d'autres affaires et activités du Tribunal
 
 administratif.
+Art. 38a [Introduit le 25. 10. 2012]
+Concept de publication
+1 Le plénum édicte un concept de publication qui fixe notamment
+
+a
+
+la procédure à suivre de la signature du jugement jusqu'à sa publication sur internet ainsi que
+dans le recueil autorisé,
+
+b
+
+les principes applicables à l'anonymisation des jugements.
+
+2 En cas de doute, le président ou la présidente de cour prend les mesures appropriées pour protéger la
+
+personnalité des parties.
+Art. 38b [Introduit le 25. 10. 2012]
+Internet
+1 Tous les jugements publiés sur internet le sont conformément au concept de publication prévu par
+
+l'article 38a.
+2 Le président ou la présidente de cour décide des exceptions dans des cas particuliers.
+
+Art. 38c [Introduit le 25. 10. 2012]
+Recueil autorisé
+1 Les jugements de principe ou revêtant une importance pour l'évolution de la jurisprudence sont publiés
+
+ou communiqués dans la Jurisprudence administrative bernoise (JAB).
+
+2 Le directoire conclut un contrat de prestations avec l'organe responsable de la JAB.
+3 Les conférences élargies des juges décident de la publication dans la JAB dans chaque cas particulier.
+
 Art. 39
 Compte rendu judiciaire
 1 Quiconque rédige un compte rendu de la jurisprudence du Tribunal administratif est tenu de veiller au
@@ -699,7 +752,6 @@ Prestations de service du Tribunal administratif
 1 Les personnes accréditées sont informées par le Tribunal administratif des dates des délibérations et
 
 débats publics. En vue des délibérations, ils reçoivent en général un résumé de l'état de fait.
-
 2 Si aucun intérêt prépondérant ne s'y oppose, les jugements rendus peuvent être consultés auprès du
 
 secrétariat du Tribunal par les journalistes accrédités pendant trois jours ouvrables à partir du premier et
@@ -726,6 +778,7 @@ Art. 43
 Prises de vue et de son
 Les prises de vue et de son dans le bâtiment du tribunal ou aux abords de ses entrées, de même que lors
 d'actes de procédure en dehors du bâtiment ne sont pas autorisées.
+
 10. Dispositions finales et transitoires
 Art. 44
 Dispositions transitoires
@@ -747,3 +800,6 @@ le secrétaire général: Bloesch
 Appendice
 22.9.2010 R
 ROB 10–79; en vigueur dès le 1. 1. 2011
+Modification
+25.10.2012 R
+ROB 13–22; en vigueur dès le 1. 1. 2013
