@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.215"
 title: "Verordnung über den Betrieb des Informationssystems CaseNet im Bereich der häuslichen Gewalt"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.215/versions/907/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.215/versions/1639/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1527"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Betrieb des Informationssystems CaseNet im Bereich der h
 
 (V CaseNet)
 
-Vom 17.11.2010 (Stand 01.01.2011)
+Vom 17.11.2010 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -34,7 +34,7 @@ beschliesst:
 - a) Personalien der von Gewalt betroffenen Person: Name, Vorname, Geschlecht, Geburtsdatum, Heimatort, Adresse, Wohnort, Beruf, Telefonnummer, Status,
 - b) Personalien der Gewalt ausübenden Person: Name, Vorname, Geschlecht, Geburtsdatum, Heimatort, Adresse, Wohnort, Beruf, Telefonnummer, Status,
 - c) Personalien der minderjährigen Kinder von betroffenen Personen: Name, Vorname, Geschlecht, Geburtsdatum,
-- d) Ereignis und dessen Folgen: Ort und Zeit des Polizeieinsatzes, zuständige Polizeikraft, erfolgte Strafanzeige, getroffene Massnahmen wie Inhaftierung, Wegweisung oder Einweisung, Information der Gemeinde beziehungsweise der Vormundschaftsbehörde, Zustimmung der von Gewalt betroffenen Person zur Übermittlung der Daten an die Opferhilfestelle,
+- d) \* Ereignis und dessen Folgen: Ort und Zeit des Polizeieinsatzes, zuständige Polizeikraft, erfolgte Strafanzeige, getroffene Massnahmen wie Inhaftierung, Wegweisung oder Einweisung, Information der Gemeinde und der Kindes- und Erwachsenenschutzbehörde, Zustimmung der von Gewalt betroffenen Person zur Übermittlung der Daten an die Opferhilfestelle,
 - e) weitere für die Fallbearbeitung notwendige Personendaten.
 
 ###### § 2 Datenbearbeitung durch die AHG
@@ -131,12 +131,14 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 17.11.2010 | 01.01.2011 | Erlass | Erstfassung | 2010/5-37 |
+| 30.05.2012 | 01.01.2013 | § 1 Abs. 2, lit. d) | geändert | 2012/6-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.11.2010 | 01.01.2011 | Erstfassung | 2010/5-37 |
+| § 1 Abs. 2, lit. d) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 
 [^1]: SAR 851.200
 [^2]: SAR 150.700
