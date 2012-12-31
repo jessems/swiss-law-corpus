@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/105893/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/105903/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -524,8 +524,8 @@ und Leben, die öffentliche Gesundheit oder die sexuelle Integrität schliessen 
 3 Sie ist ohne Rücksicht auf die Bindung an das Berufsgeheimnis ermächtigt, den zuständigen Behörden
 
 Wahrnehmungen zu melden, die bei einer im Rahmen des Straf- und Massnahmenvollzugs oder des
-Vollzugs der fürsorgerischen Freiheitsentziehung behandelten Person auf Gemeingefährlichkeit oder bei
-erkannter Gemeingefährlichkeit auf deren Veränderung schliessen lassen.
+Vollzugs der fürsorgerischen Unterbringung [Fassung vom 1. 2. 2012] behandelten Person auf
+Gemeingefährlichkeit oder bei erkannter Gemeingefährlichkeit auf deren Veränderung schliessen lassen.
 4 Sie ist von der Anzeigepflicht an die Staatsanwaltschaft für ein von Amtes wegen zu verfolgendes
 
 Verbrechen nach Artikel 48 Absatz 1 des Einführungsgesetzes vom 11. Juni 2009 zur
@@ -609,8 +609,9 @@ Ethikkommission zulässig.
 
 wenn sie nach vorgängiger vollständiger und verständlicher Aufklärung schriftlich eingewilligt haben. Der
 Regierungsrat bestimmt in Übereinstimmung mit den gesamtschweizerisch anerkannten Regeln, unter
-welchen Bedingungen ausnahmsweise medizinische Forschungsuntersuchungen an urteilsunfähigen,
-unmündigen oder entmündigten Personen zulässig sind.
+welchen Bedingungen ausnahmsweise medizinische Forschungsuntersuchungen an minderjährigen,
+urteilsunfähigen oder unter umfassender Beistandschaft stehenden Personen [Fassung vom 1. 2. 2012]
+zulässig sind.
 3 Medizinische Forschungsuntersuchungen dürfen nur von wissenschaftlich qualifizierten Personen und
 
 unter Einhaltung der einschlägigen fachlichen Grundsätze erfolgen.
@@ -648,7 +649,6 @@ verfügt haben. [Fassung vom 28. 11. 2006]
 3 Die Entnahme von Organen und Gewebe bei Verstorbenen zu anderen Zwecken ist nur zulässig, wenn
 
 die verstorbene Person oder an ihrer Stelle die nächsten Angehörigen oder eine ihr nahe stehende Person
-
 ausdrücklich eingewilligt haben. [Fassung vom 28. 11. 2006]
 4 Die Bevölkerung ist auf angemessene Weise über die Rechte und Pflichten bei der Organentnahme zu
 
@@ -726,103 +726,17 @@ vorgängiger Aufklärung eingewilligt hat.
 unmittelbare und schwere Gefährdung des Lebens oder der Gesundheit der Patientin oder des Patienten
 abzuwenden, und wenn keine entgegenstehende Meinungsäusserung bekannt ist. Die Aufklärung ist
 nachzuholen, sobald die Umstände es erlauben.
-Art. 40a [Eingefügt am 6. 2. 2001]
-3.2 Urteilsunfähige
-1 Ist die Patientin oder der Patient urteilsunfähig, eine gesetzliche Vertretung vorhanden und im konkreten
-
-Fall zulässig, so hat die Fachperson die Einwilligung der gesetzlichen Vertretung einzuholen. Liegt eine
-schwere, nicht anders abwendbare Gefahr für Leben und Gesundheit der Patientin oder des Patienten vor,
-so kann die Fachperson die erforderliche Massnahme auch ohne oder gegen den Willen der gesetzlichen
-Vertretung durchführen. Die Vormundschaftsbehörde ist in diesem Fall unverzüglich zu benachrichtigen.
-2 Ist die Patientin oder der Patient urteilsunfähig und nicht gesetzlich vertreten, so hört die Fachperson die
-
-nächsten Angehörigen oder eine nahe stehende Person an und handelt gemäss den objektiven
-Interessen, dem mutmasslichen Willen sowie allfälligen im Zustand der Urteilsfähigkeit getroffenen
-Anordnungen der Patientin oder des Patienten. Grosse oder risikoreiche Eingriffe dürfen nur durchgeführt
-werden, wenn eine schwere, nicht anders abwendbare Gefahr für Leben und Gesundheit vorliegt.
-Art. 40b [Eingefügt am 6. 2. 2001]
-3.3 Patientenverfügung
-1 Hat eine Person im Voraus im Zustand der Urteilsfähigkeit schriftlich oder mündlich angeordnet, welche
-
-Behandlungsmassnahmen sie im Fall ihrer Urteilsunfähigkeit in einer bestimmten Situation erhalten oder
-verweigern will, so hat die Fachperson dies im Rahmen der Rechtsordnung zu beachten.
-2 Jede Person kann im Voraus bestimmen, wer im Fall ihrer Urteilsunfähigkeit über die zu treffenden
-
-Massnahmen aufzuklären und anzuhören ist.
-3 Die im Voraus getroffenen Anordnungen sind nicht mehr verbindlich, wenn die Fachperson Kenntnis
-
-davon erhält, dass sie nicht mehr dem aktuellen Willen der Patientin oder des Patienten entsprechen.
+Art. 40a
+... [Aufgehoben am 1. 2. 2012]
+Art. 40b
+... [Aufgehoben am 1. 2. 2012]
 Art. 40c [Eingefügt am 6. 2. 2001]
 4. Ausführungsbestimmungen
 Der Regierungsrat erlässt durch Verordnung ausführende Bestimmungen über die Rechte und Pflichten
 der Patientinnen und Patienten.
-2. Medizinische Zwangsmassnahmen [Titel eingefügt am 6. 2. 2001]
-Art. 41 [Fassung vom 6. 2. 2001]
-1. Geltungsbereich, Grundsatz
-1 Die nachfolgenden Bestimmungen über die medizinischen Zwangsmassnahmen gelten für Personen,
-
-die nach den eidgenössischen und kantonalen Bestimmungen über die fürsorgerische Freiheitsentziehung
-in eine Institution eingewiesen worden sind.
-2 Medizinische Zwangsmassnahmen im Sinn dieses Gesetzes sind Massnahmen, die gegen den Willen
-
-der betroffenen Person durchgeführt werden mit dem Ziel, deren Gesundheitszustand zu erhalten, zu
-verbessern oder Dritte zu schützen, insbesondere medikamentöse Behandlung, Isolierung, Anbindung
-oder Beschränkung der Aussenkontakte.
-3 Die allgemeinen Rechte und Pflichten der Patientinnen und Patienten gelten auch bei Anordnung von
-
-medizinischen Zwangsmassnahmen, soweit nachfolgend nichts Abweichendes bestimmt ist.
-Art. 41a [Eingefügt am 6. 2. 2001]
-2.Voraussetzungen
-Medizinische Zwangsmassnahmen sind nur zulässig, wenn freiwillige Massnahmen versagt haben oder
-nicht zur Verfügung stehen und
-
-a
-
-wenn das Verhalten der betroffenen Person ihre eigene Sicherheit oder Gesundheit
-schwerwiegend gefährdet;
-
-b
-
-um eine unmittelbare Gefahr für Leib und Leben Dritter abzuwenden;
-
-c
-
-um eine schwer wiegende Störung des Zusammenlebens im Falle massiver sozialer Auffälligkeit
-oder bei erheblich destruktivem Potenzial der betroffenen Person zu beseitigen.
-
-Art. 41b [Eingefügt am 6. 2. 2001]
-3. Allgemeine Bestimmungen
-1 Über Anordnung, Durchführung und Beendigung einer medizinischen Zwangsmassnahme entscheidet
-
-die zuständige ärztliche Leitung der Institution auf Vorschlag der behandelnden Ärztin oder des
-behandelnden Arztes.
-2 Es sind alle Vorkehrungen zu treffen, damit medizinische Zwangsmassnahmen vermieden werden
-
-können. Den betroffenen Personen ist soweit Freiheit zu belassen, als es mit ihrer eigenen und der
-öffentlichen Sicherheit vereinbar ist.
-3 Es ist die jeweils mildeste geeignete Zwangsmassnahme zu wählen. Sie darf nur so lange andauern, als
-
-die sie rechtfertigenden Voraussetzungen gegeben sind.
-Art. 41c [Eingefügt am 6. 2. 2001]
-4. Aufklärung, Patientenverfügung
-1 Die betroffene Person ist über die angeordneten medizinischen Zwangsmassnahmen sowie über ihr
-
-Rekursrecht aufzuklären. Die Angehörigen oder eine von ihr bezeichnete nahe stehende Person sind in
-geeigneter Form zu informieren.
-2 Patientenverfügungen sind im Rahmen der gesetzlichen Vorgaben zu beachten, sofern dadurch der
-
-Zweck der medizinischen Zwangsmassnahme nicht verunmöglicht wird.
-Art. 41d [Eingefügt am 6. 2. 2001]
-5. Rekurs
-Die von der Zwangsmassnahme betroffene oder eine ihr nahe stehende Person kann gegen die
-Anordnung der Zwangsmassnahme innert zehn Tagen bei der Rekurskommission für fürsorgerische
-Freiheitsentziehung schriftlich Rekurs erheben. Das Verfahren richtet sich nach den Bestimmungen des
-Gesetzes über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen
-Fürsorge.
-Art. 41e [Eingefügt am 6. 2. 2001]
-6. Ausführungsbestimmungen
-Der Regierungsrat erlässt durch Verordnung ausführende Bestimmungen über die Anordnung,
-Durchführung und Beendigung der medizinischen Zwangsmassnahmen.
+2. ... [Aufgehoben am 1. 2. 2012]
+Art. 41 bis Art. 41e
+... [Aufgehoben am 1. 2. 2012]
 IV. Finanzielles [Titel Fassung vom 6. 2. 2001]
 Art. 42
 Kosten für Gesundheitspolizei und Verwaltung
@@ -835,7 +749,6 @@ Art. 43 a
 Art. 44
 Vorbehalt
 Soweit Spezialgesetzgebungen Finanzierungen vorsehen, gelangen jene Vorschriften zur Anwendung.
-
 Art. 45
 Gebühren
 Die Erhebung von Gebühren richtet sich nach den Vorschriften des Gesetzes über den Finanzhaushalt
@@ -846,6 +759,7 @@ Art. 45a bis 45d
 V. Rechtspflege, Strafbestimmungen und Einführung des Gesetzes [Titel Fassung vom 6. 2. 2001]
 1. Rechtspflege und Strafbestimmungen
 Art. 46 [Fassung vom 17. 9. 1992]
+
 1. Rechtspflege
 Für Rechtsmittel gegen Verfügungen und für Klagen gegenüber Staat und Gemeinden gelten die
 Vorschriften des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21] und des Gemeindegesetzes
@@ -899,7 +813,6 @@ Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlic
 Personen oder Liquidatoren angewendet.
 Art. 49a [Eingefügt am 6. 2. 2001]
 2.4 Information
-
 Die Gerichte teilen rechtskräftige Urteile betreffend Pflichtverletzungen von Fachpersonen der
 zuständigen Stelle der Gesundheits- und Fürsorgedirektion mit.
 Art. 50
@@ -946,8 +859,7 @@ Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens [RRB Nr. 4718 vom 19
 Buchst. e), Leiter medizinischer Labors mit Einschluss der Betriebsbewilligung (Art. 17 und Art.
 38 Buchst. h) und Psychotherapeuten (Art. 38 Buchst. k) treten mit dem Erlass der
 entsprechenden Verordnung in Kraft.
-] dieses Gesetzes.
-
+dieses Gesetzes.
 Art. 54
 Aufhebung früherer Erlasse
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz vom 14. März 1865 über die Ausübung der
@@ -955,7 +867,6 @@ medizinischen Berufsarten aufgehoben.
 Art. 55
 ... [Aufgehoben am 16. 3. 1993]
 Bern, 16. Februar 1984
-
 Im Namen des Grossen Rates
 Der Präsident: Bärtschi
 Der Vizestaatsschreiber: Nuspliger
@@ -966,6 +877,7 @@ GS 1984/191, in Kraft am 1. 1. 1985
 17.9.1992 D
 GS 1992/332, in Kraft am 15. 12. 1992
 10.3.1993 V
+
 GS 1993/211, in Kraft am 1. 1. 1993
 16.3.1993 G
 GS 1993/233, in Kraft am 1. 1. 1994
@@ -1011,7 +923,6 @@ Spitalversorgungsgesetz, BAG 05–106 (Art. 109), in Kraft am 1. 1. 2006
 2010
 28.11.2006 G
 BAG 07–51, in Kraft am 1. 7. 2007
-
 31.3.2008 G
 Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
 11.6.2009 EG
@@ -1019,3 +930,5 @@ zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnu
 97),[BAG 10–5], in Kraft am 1. 1. 2011
 19.1.2010 G
 BAG 10–86, in Kraft am 1. 1. 2011
+1.2.2012 G
+über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
