@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658"
 title: "Legge federale del 28 settembre 1956 concernente il conferimento del carattere obbligatorio generale al contratto collettivo di lavoro (LOCCL)"
 short: "LOCCL"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1543_1645_1658-20060401-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1543_1645_1658-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ al contratto collettivo di lavoro
 
 221.215.311
 
-del 28 settembre 1956 (Stato 28 marzo 2006)
+del 28 settembre 1956 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 34ter della Costituzione federale1; 2,
+visto l’articolo 34ter della Costituzione federale1,2,
 visto il messaggio del Consiglio federale del 29 gennaio 1954,
 decreta:
 
@@ -52,10 +52,10 @@ RU 1956 1658
 del 18 apr. 1999 (RS 101).
 2
 Nuovo testo giusta il n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in
-Svizzera, in vigore dal 1° giu. 2004 (RS 823.20).
+Svizzera, in vigore dal 1° giu. 2004 (RU 2003 1370; FF 1999 5092).
 3
 Nuovo testo giusta il n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in
-Svizzera, in vigore dal 1° giu. 2004 (RS 823.20).
+Svizzera, in vigore dal 1° giu. 2004 (RU 2003 1370; FF 1999 5092).
 4
 RS 220. All’art. cit., nel testo in vigore alla data della presente L (RU 1956 1658
 art. 19), corrispondono ora gli art. 357 e 341 cpv. 1, nel testo del 25 giu. 1971.
@@ -67,21 +67,49 @@ art. 19), corrisponde ora l’art. 357b, nel testo del 25 giu. 1971.
 
 221.215.311
 
-Disposizioni di complemento e d'applicazione del CO
+Disposizioni di complemento e d’applicazione del CO
 
 Art. 1a6
 2. In caso
 di abusi
 
-Se constata che in un ramo o in una professione vengono ripetutamente e abusivamente offerti salari e durate di lavoro inferiori a quelli
-usuali per il luogo, il ramo o la professione, la Commissione tripartita
-di cui all’articolo 360b del Codice delle obbligazioni7 può, con il consenso delle parti contraenti, chiedere che venga conferito il carattere
-obbligatorio generale alle disposizioni in materia di retribuzione
-minima e di corrispondente durata del lavoro, nonché controlli paritetici del contratto collettivo di lavoro valido per il ramo interessato.
-Art. 2
+1 Se constata che in un ramo o in una professione vengono ripetuta-
 
+mente e abusivamente offerti salari e durate di lavoro inferiori a quelli
+usuali per il luogo, il ramo o la professione, la Commissione tripartita
+di cui all’articolo 360b del Codice delle obbligazioni7 può, con il
+consenso delle parti contraenti, chiedere che venga conferito il carattere obbligatorio generale al contratto collettivo di lavoro valido per il
+ramo interessato.
+2 Il carattere obbligatorio generale può in tal caso essere conferito:
+
+a.
+
+alla retribuzione minima e alla corrispondente durata del
+lavoro;
+
+b.
+
+ai contributi ai costi d’esecuzione;
+
+c.
+
+ai controlli paritetici;
+
+d.
+
+alle sanzioni contro datori di lavoro e lavoratori inadempienti,
+in particolare alle pene convenzionali e all’addossamento delle
+spese dei controlli.
+
+Art. 2
 Condizioni
 generali
+
+6
+
+7
+
+2
 
 Il conferimento del carattere obbligatorio generale è subordinato alle
 condizioni seguenti:
@@ -107,30 +135,19 @@ quando ad esso fosse conferita l’obbligatorietà generale. I
 datori di lavoro vincolati devono inoltre impiegare la maggioranza di tutti i lavoratori. Se circostanze particolari lo giustificano, si può eccezionalmente derogare all’esigenza che i
 lavoratori già vincolati abbiano a formare la maggioranza;
 
-3.bis in caso di istanza di conferimento dell’obbligatorietà generale
-ai sensi dell’articolo 1a i datori di lavoro vincolati dal contratto collettivo devono impiegare almeno il 50 per cento di tutti i
-lavoratori;8
-
-6
-7
-8
-
-2
-
-Introdotto dal n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in
-vigore dal 1° giu. 2004 (RS 823.20).
+Introdotto dal n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera
+(RU 2003 1370; FF 1999 5092). Nuovo testo giusta il n. I 1 della LF del 15 giu. 2012
+(misure collaterali alla libera circolazione delle persone), in vigore dal 1° gen. 2013
+(RU 2012 6703; FF 2012 3017).
 RS 220
-Introdotto dal n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera,
-in vigore dal 1° giu. 2004 (RS 823.20). Nuovo testo giusta l'art. 2 n. 3 del DF del
-17 dic. 2004 che approva e traspone nel diritto svizzero, mediante revisione delle misure
-collaterali, il Prot. concluso con la CE e i suoi Stati membri relativo all’estensione
-dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE, in vigore
-dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203 5863).
 
-Contratto collettivo di lavoro – Carattere obbligatorio generale
+Contratto collettivo di lavoro. Carattere obbligatorio generale
 
 221.215.311
 
+3.bis in caso di istanza di conferimento dell’obbligatorietà generale
+ai sensi dell’articolo 1a i datori di lavoro vincolati dal contratto collettivo devono impiegare almeno il 50 per cento di tutti i
+lavoratori;8
 4.
 
 il contratto collettivo non deve violare l’eguaglianza davanti
@@ -168,6 +185,8 @@ corretta.
 
 zioni su i controlli, i depositi di cauzioni e le pene convenzionali soltanto se:
 
+8
+
 9
 10
 
@@ -179,16 +198,13 @@ b.
 
 i contributi alle spese di controllo richiesti ai datori di lavoro e
 ai lavoratori non vincolati dal contratto collettivo non superano le quote date dalla ripartizione uniforme delle spese
-effettive fra tutti i datori di lavoro da una parte e fra tutti i
-lavoratori dall’altra;
 
-c.
-
-le pene convenzionali sono destinate alla copertura delle spese
-di controllo e le eccedenze sono impiegate in modo adeguato e
-innanzitutto per gli scopi generali del ramo economico o della
-professione.
-
+Introdotto dal n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera
+(RU 2003 1370; FF 1999 5092). Nuovo testo giusta l’art. 2 n. 3 del DF del 17 dic. 2004
+che approva e traspone nel diritto svizzero, mediante revisione delle misure collaterali, il
+Prot. concluso con la CE e i suoi Stati membri relativo all’estensione dell’Acc. sulla libera
+circolazione delle persone ai nuovi Stati membri della CE, in vigore dal 1° apr. 2006
+(RU 2006 979; FF 2004 5203 5863).
 RS 220. All’art. cit., nel testo in vigore alla data della presente L (RU 1956 1658
 art. 19), corrisponde ora l’art. 358, nel testo del 25 giu. 1971.
 RS 220. Alla disp. cit., nel testo in vigore alla data della presente L (RU 1956 1658
@@ -198,7 +214,16 @@ art. 19), corrisponde ora l’art. 357b cpv. 1 lett. b, nel testo del 25 giu. 19
 
 221.215.311
 
-Disposizioni di complemento e d'applicazione del CO
+Disposizioni di complemento e d’applicazione del CO
+
+effettive fra tutti i datori di lavoro da una parte e fra tutti i
+lavoratori dall’altra;
+c.
+
+le pene convenzionali sono destinate alla copertura delle spese
+di controllo e le eccedenze sono impiegate in modo adeguato e
+innanzitutto per gli scopi generali del ramo economico o della
+professione.
 
 Art. 4
 Effetti per
@@ -241,11 +266,32 @@ Art. 614
 Organo speciale
 di controllo
 
+11
+12
+13
+14
+
+4
+
 1 I datori di lavoro e i lavoratori ai quali viene esteso il campo d’appli-
 
 cazione del contratto collettivo di lavoro possono chiedere in ogni
 momento all’autorità competente l’istituzione di uno speciale organo
 di controllo indipendente dalle parti contraenti al posto degli organi di
+
+RS 220. All’art. cit., nel testo in vigore alla data della presente L (RU 1956 1658
+art. 19), corrispondono ora gli art. 357 e 341 cpv. 1, nel testo del 25 giu. 1971.
+RS 220. Alla disp. cit., nel testo in vigore alla data della presente L (RU 1956 1658
+art. 19), corrisponde ora l’art. 357b cpv. 1, nel testo del 25 giu. 1971.
+RS 220. Alla disp. cit., nel testo in vigore alla data della presente L (RU 1956 1658
+art. 19), corrisponde ora l’art 357b, cpv. 1 lett. b, nel testo del 25 giu. 1971.
+Nuovo testo giusta il n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in
+Svizzera, in vigore dal 1° giu. 2004 (RU 2003 1370; FF 1999 5092).
+
+Contratto collettivo di lavoro. Carattere obbligatorio generale
+
+221.215.311
+
 controllo previsti nel contratto. Questo organo di controllo può essere
 anche istituito su richiesta delle parti contraenti, se un datore di lavoro
 che non fa parte del contratto si rifiuta di sottoporsi a un controllo
@@ -256,26 +302,6 @@ competente definisce l’oggetto e l’entità del controllo,
 dopo aver sentito le parti contraenti e il datore di lavoro o il lavoratore
 che chiede l’istituzione di uno speciale organo di controllo o che si è
 rifiutato di sottoporsi a un controllo dell’organo paritetico.
-
-11
-12
-13
-14
-
-4
-
-RS 220. All’art. cit., nel testo in vigore alla data della presente L (RU 1956 1658
-art. 19), corrispondono ora gli art. 357 e 341 cpv. 1, nel testo del 25 giu. 1971.
-RS 220. Alla disp. cit., nel testo in vigore alla data della presente L (RU 1956 1658
-art. 19), corrisponde ora l’art. 357b cpv. 1, nel testo del 25 giu. 1971.
-RS 220. Alla disp. cit., nel testo in vigore alla data della presente L (RU 1956 1658
-art. 19), corrisponde ora l’art 357b, cpv. 1 lett. b, nel testo del 25 giu. 1971.
-Nuovo testo giusta il n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in
-Svizzera, in vigore dal 1° giu. 2004 (RS 823.20).
-
-Contratto collettivo di lavoro – Carattere obbligatorio generale
-
-221.215.311
 
 3 Le spese del controllo sono a carico del datore di lavoro o del lavo-
 
@@ -322,6 +348,13 @@ articoli 2 e 3.
 le indicazioni richieste, la procedura è sospesa e la domanda diventa
 caduca, semprechè le parti non facciano il necessario entro il termine
 assegnato dall’autorità.
+
+5
+
+221.215.311
+
+Disposizioni di complemento e d’applicazione del CO
+
 Art. 9
 Pubblicazione
 della domanda
@@ -333,13 +366,6 @@ l’oggetto nelle lingue ufficiali che entrano in considerazione e deve
 fissare un termine d’opposizione adeguato, di quattordici a trenta
 giorni. Essa può tuttavia rinunciare alla pubblicazione se le condizioni
 per il conferimento del carattere obbligatorio generale non sono manifestamente adempiute.
-
-5
-
-221.215.311
-
-Disposizioni di complemento e d'applicazione del CO
-
 2 Le domande di competenza del Consiglio federale devono essere
 
 pubblicate nel Foglio ufficiale svizzero di commercio e sottoposte al
@@ -388,21 +414,21 @@ risoluzione, debitamente motivata, deve essere notificata per
 iscritto alle parti e, in quanto essa le riguarda, alle persone che hanno
 fatto opposizione.
 
-4 Il Dipartimento federale dell’economia15 o l’autorità cantonale competente a conferire l’obbligatorietà generale devono, dopo ave sentito
-le parti, determinare in modo più preciso il campo d’applicazione che
-fosse apparso successivamente dubbio.
-
-15
-
 6
 
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-
-Contratto collettivo di lavoro – Carattere obbligatorio generale
+Contratto collettivo di lavoro. Carattere obbligatorio generale
 
 221.215.311
 
+4 Il
+
+Dipartimento federale dell’economia, della formazione e della
+ricerca15 o l’autorità cantonale competente a conferire l’obbligatorietà
+generale devono, dopo ave sentito le parti, determinare in modo più
+preciso il campo d’applicazione che fosse apparso successivamente
+dubbio.
 Art. 13
+
 Approvazione
 della decisione
 cantonale che
@@ -451,32 +477,32 @@ parimente per le spese di perizia e altre.
 2 Dopo la chiusura della procedura, l’autorità competente statuisce
 
 sulle spese e le ripartisce tra le parti. Le decisioni passate in giudicato
-concernenti tali spese sono sentenze esecutive secondo l’articolo 80
-della legge federale dell’11 aprile 188919 sulla esecuzione e sul fallimento.
-
+15
 16
 
 17
 
 18
-19
 
+Nuova espr. giusta il n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
+vigore dal 1° gen. 2013 (RU 2012 3655).
 Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti
 legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
-(RU 1991 362 369; FF 1988 II 1149).
+(RU 1991 362; FF 1988 II 1149).
 Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti
 legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
-(RU 1991 362 369; FF 1988 II 1149).
+(RU 1991 362; FF 1988 II 1149).
 Nuovo testo del per. 2 giusta l’art. 17 n. 2 della LF del 21 mar. 1986 sulle pubblicazioni
-ufficiali, in vigore dal 15 mag. 1987 [RU 1987 600].
-RS 281.1
+ufficiali, in vigore dal 15 mag. 1987 (RU 1987 600; FF 1983 III 333).
 
 7
 
 221.215.311
 
-Disposizioni di complemento e d'applicazione del CO
+Disposizioni di complemento e d’applicazione del CO
 
+concernenti tali spese sono sentenze esecutive secondo l’articolo 80
+della legge federale dell’11 aprile 188919 sulla esecuzione e sul fallimento.
 Art. 16
 Modificazioni
 
@@ -520,20 +546,18 @@ deve abrogarlo se constata, d’ufficio o su denuncia, che le condizioni
 non ne erano e non ne sono più adempiute: essa può parimente abrogarlo qualora si sia contravvenuto al principio della parità di trattamento, previsto nell’articolo 5 capoverso 1 oppure se, malgrado l’articolo 5 capoverso 2 una cassa o una istituzione non sono amministrate
 correttamente.
 
-III. Disposizioni finali
-Art. 1920
-
-20
+19
 
 8
 
-Abrogato dal n. II art. 6 n. 9 della LF del 25 giu. 1971 sulla revisione dei tit. X e Xbis del
-CO (Contratto di lavoro) (RS 220 in fine, disp. fin. e trans. tit. X).
+RS 281.1
 
-Contratto collettivo di lavoro – Carattere obbligatorio generale
+Contratto collettivo di lavoro. Carattere obbligatorio generale
 
 221.215.311
 
+III. Disposizioni finali
+Art. 1920
 Art. 20
 Designazione
 delle autorità
@@ -555,14 +579,17 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente
 legge.
 Data dell’entrata in vigore: 1° gennaio 195723
 
+20
 21
 22
 23
 
-Attualmente il Segretariato di Stato dell’economia (Seco).
+Abrogato dal n. II art. 6 n. 9 della LF del 25 giu. 1971 (Contratto di lavoro), con effetto
+dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
+Attualmente la Segreteria di Stato dell’economia (SECO).
 Nuovo testo giusta il n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati
-in Svizzera, in vigore dal 1° lug. 2004 (RS 823.20).
-DCF del 29 dic. 1956 (RU 1956 1668).
+in Svizzera, in vigore dal 1° lug. 2004 (RU 2003 1370; FF 1999 5092).
+DCF del 29 dic. 1956
 
 9
 
@@ -570,4 +597,4 @@ DCF del 29 dic. 1956 (RU 1956 1668).
 
 10
 
-Disposizioni di complemento e d'applicazione del CO
+Disposizioni di complemento e d’applicazione del CO
