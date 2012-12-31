@@ -3,981 +3,1847 @@ jurisdiction: "BE"
 number: "426.11"
 title: "Naturschutzgesetz"
 lang: "fr"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/117435/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/117445/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21359"
 format: "pdf"
 ---
 
+1
+
 426.11
-15 septembre 1992
 
 Loi
 sur la protection de la nature
+du 15.09.1992 (état au 01.01.2013)
+
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
 arrête:
-1. Généralités et organisation
+
+1 Généralités et organisation
 1.1 Généralités
-Article premier
+Art. 1
 But
+1
 La présente loi vise à
 a
 
-protéger les espaces vitaux naturels ou proches de l'état naturel propres aux animaux sauvages
-et à la flore indigènes, pour eux-mêmes et en tant que communauté d'espaces de vie, ainsi qu'à
-en rétablir ou à en créer si nécessaire;
-
 b
-
-conserver la faune et la flore indigènes et à en favoriser l'existence;
-
 c
-
-sauvegarder ou rétablir l'équilibre naturel;
-
 d
-
-éviter de porter atteinte à des espaces vitaux sensibles;
-
 e
-
-encourager des modes d'utilisation respectant l'environnement et le lieu de situation;
-
 f
-
-assurer la sauvegarde d'objets géologiques dignes de protection et à
-
 g
 
+protéger les espaces vitaux naturels ou proches de l'état naturel propres
+aux animaux sauvages et à la flore indigènes, pour eux-mêmes et en tant
+que communauté d'espaces de vie, ainsi qu'à en rétablir ou à en créer si
+nécessaire;
+conserver la faune et la flore indigènes et à en favoriser l'existence;
+sauvegarder ou rétablir l'équilibre naturel;
+éviter de porter atteinte à des espaces vitaux sensibles;
+encourager des modes d'utilisation respectant l'environnement et le lieu
+de situation;
+assurer la sauvegarde d'objets géologiques dignes de protection et à
 éveiller la compréhension pour les interactions dans la nature.
 
 Art. 2
 Tâches générales des autorités
-1 Les autorités du canton et des communes tiennent compte, en exécutant leurs tâches, des exigences
+1
+Les autorités du canton et des communes tiennent compte, en exécutant
+leurs tâches, des exigences relatives à la protection de la nature. Elles veillent
+à une compensation lorsque des surfaces dignes de protection doivent être
+utilisées pour l'exécution de tâches publiques.
+2
 
-relatives à la protection de la nature. Elles veillent à une compensation lorsque des surfaces dignes de
-protection doivent être utilisées pour l'exécution de tâches publiques.
-2 Lorsqu'elles examinent des projets dont l'exécution implique des atteintes à la nature, elles collaborent
+Lorsqu'elles examinent des projets dont l'exécution implique des atteintes à la
+nature, elles collaborent étroitement avec les autorités chargées d'exécuter la
+présente loi.
 
-étroitement avec les autorités chargées d'exécuter la présente loi.
+* Tableaux des modifications à la fin du document
+1993 d 5 | f 6
+
+426.11
+
+2
+
 Art. 3
 Tâches et mesures
-Les tâches et les mesures visant à protéger la nature consistent en particulier à
+1
+Les tâches et les mesures visant à protéger la nature consistent en particulier
+à
 a
+b
+c
+d
+e
+f
+g
+h
+i
+k
+l
+m
 
 assurer la sauvegarde de zones dignes de protection;
-
-b
-
-assurer la sauvegarde d'objets botaniques et géologiques dignes de protection;
-
-c
-
-désigner les espèces végétales et animales rares ou menacées et à définir la nature de leur
+assurer la sauvegarde d'objets botaniques et géologiques dignes de
 protection;
-
-d
-
-acquérir des terres pour l'application et l'exécution de tâches et de mesures relevant de la
-protection de la nature;
-
-e
-
-conclure des conventions stipulant l'utilisation de surfaces de compensation adaptée au but visé;
-
-f
-
-exécuter des mesures d'entretien, d'aménagement et de rétablissement destinées à assurer la
-protection de la nature;
-
-g
-
+désigner les espèces végétales et animales rares ou menacées et à
+définir la nature de leur protection;
+acquérir des terres pour l'application et l'exécution de tâches et de
+mesures relevant de la protection de la nature;
+conclure des conventions stipulant l'utilisation de surfaces de
+compensation adaptée au but visé;
+exécuter des mesures d'entretien, d'aménagement et de rétablissement
+destinées à assurer la protection de la nature;
 établir des inventaires;
-
-h
-
-veiller à ce que les intérêts de la protection de la nature soient pris en considération lors de
-planifications et de l'établissement de projets;
-
-i
-
+veiller à ce que les intérêts de la protection de la nature soient pris en
+considération lors de planifications et de l'établissement de projets;
 procurer les données nécessaires à la protection de la nature;
-
-k
-
 soutenir l'activité des organisations pour la protection de la nature;
+développer dans la population la connaissance de la nature et des
+interactions d'ordre écologique et à
+contrôler le succès des mesures promulguées par la présente loi.
 
-l
-
-développer dans la population la connaissance de la nature et des interactions d'ordre
-écologique et à
-
-m contrôler le succès des mesures promulguées par la présente loi.
 Art. 4
+
 Contrats
-1. Principe
-1 La sauvegarde de zones et d'objets dignes de protection est assurée en principe par la conclusion de
+1 Principe
+1
+La sauvegarde de zones et d'objets dignes de protection est assurée en
+principe par la conclusion de contrats. Les mesures de protection prises par les
+communes en vertu de la législation sur les constructions sont réservées.
+2
 
-contrats. Les mesures de protection prises par les communes en vertu de la législation sur les
-constructions sont réservées.
-2 La sauvegarde des surfaces de compensation est exclusivement assurée par contrat.
-3 Les contrats prévoient des indemnités ou des dédommagements équitables lorsque l'exploitation
+La sauvegarde des surfaces de compensation est exclusivement assurée par
+contrat.
+3
 
-actuelle doit être limitée par souci de garantir la protection visée ou qu'une prestation doit être fournie sans
-avantage lucratif correspondant. Ils fixent les charges imposées à l'exploitation et les restrictions de
-l'utilisation qui sont nécessaires.
+Les contrats prévoient des indemnités ou des dédommagements équitables
+lorsque l'exploitation actuelle doit être limitée par souci de garantir la protection
+visée ou qu'une prestation doit être fournie sans avantage lucratif
+correspondant. Ils fixent les charges imposées à l'exploitation et les restrictions
+de l'utilisation qui sont nécessaires.
+
+3
+
+426.11
+
 Art. 5
-2. Durée
-1 Les contrats sont en règle générale conclus pour une durée de six ans au moins.
-2 Faute de résiliation écrite intervenue trois mois au moins avant leur expiration, ils sont réputés
+2 Durée
+1
+Les contrats sont en règle générale conclus pour une durée de six ans au
+moins.
+2
 
-renouvelés pour six nouvelles années.
-3 Une durée de validité différente peut être convenue dans des cas particuliers.
-4 Celui qui aménage une nouvelle surface de compensation écologique a droit, en principe et au
+Faute de résiliation écrite intervenue trois mois au moins avant leur
+expiration, ils sont réputés renouvelés pour six nouvelles années.
+3
 
-minimum, à une double prolongation de son contrat.
+Une durée de validité différente peut être convenue dans des cas particuliers.
+
+4
+
+Celui qui aménage une nouvelle surface de compensation écologique a droit,
+en principe et au minimum, à une double prolongation de son contrat.
 Art. 6
 Décisions de mise sous protection
-1 La sauvegarde de zones et d'objets dignes de protection est assurée par une décision de mise sous
-
-protection
+1
+La sauvegarde de zones et d'objets dignes de protection est assurée par une
+décision de mise sous protection
 a
 
-lorsque les propriétaires fonciers et les communes touchés acceptent par déclaration écrite la
-mise sous protection;
-
+lorsque les propriétaires fonciers et les communes touchés acceptent par
+déclaration écrite la mise sous protection;
 b
-
-lorsqu'une réglementation contractuelle est impossible ou inefficace dans une zone d'importance
-nationale ou régionale. Le Conseil-exécutif règle la participation des propriétaires fonciers et des
-communes touchés à cette procédure par voie d'ordonnance.
-
-2 Les zones et objets dignes de protection mis sous protection en vertu de la loi ou par décision sont
-
-désignés comme respectivement réserves naturelles et objets naturels protégés.
+lorsqu'une réglementation contractuelle est impossible ou inefficace dans
+une zone d'importance nationale ou régionale. Le Conseil-exécutif règle la
+participation des propriétaires fonciers et des communes touchés à cette
+procédure par voie d'ordonnance.
+2
+Les zones et objets dignes de protection mis sous protection en vertu de la loi
+ou par décision sont désignés comme respectivement réserves naturelles et
+objets naturels protégés.
 Art. 7
 Dérogations
-1 Des dérogations aux prescriptions sur la protection peuvent être accordées pour des motifs importants,
+1
+Des dérogations aux prescriptions sur la protection peuvent être accordées
+pour des motifs importants, en particulier pour des dessertes sauvegardant la
+colonisation et l'exploitation de régions isolées, dans la mesure toutefois où les
+intérêts publics ne s'en trouvent pas lésés.
+2
 
-en particulier pour des dessertes sauvegardant la colonisation et l'exploitation de régions isolées, dans la
-mesure toutefois où les intérêts publics ne s'en trouvent pas lésés.
-2 Une autorisation de dérogation est notamment exigée pour des atteintes portées à des réserves
+Une autorisation de dérogation est notamment exigée pour des atteintes
+portées à des réserves naturelles ou à des objets naturels protégés telles que
+remblayages, destruction ou déboisement d'associations végétales,
+excavations, remplissage de cavités et modifications du régime des eaux.
+3
 
-naturelles ou à des objets naturels protégés telles que remblayages, destruction ou déboisement
-d'associations végétales, excavations, remplissage de cavités et modifications du régime des eaux.
-3 Les autorisations de dérogation peuvent être assorties de conditions et de charges. Lorsque des
+Les autorisations de dérogation peuvent être assorties de conditions et de
+charges. Lorsque des atteintes à un espace vital protégé ne peuvent pas être
+évitées, leur auteur sera tenu d'assurer la meilleure protection possible, de
+remettre les lieux en l'état ou de verser un dédommagement équitable.
 
-atteintes à un espace vital protégé ne peuvent pas être évitées, leur auteur sera tenu d'assurer la
-meilleure protection possible, de remettre les lieux en l'état ou de verser un dédommagement équitable.
+426.11
+
+4
 
 Art. 8
 Catégories
-1 Les zones et objets dignes de protection sont classés selon leur importance.
-2 Une distinction est faite entre objets d'importance nationale, d'importance régionale ou d'importance
+1
+Les zones et objets dignes de protection sont classés selon leur importance.
+2
 
-locale.
-3 En l'absence de décision contraire de la Confédération ou du canton, les zones ou objets sont réputés
+Une distinction est faite entre objets d'importance nationale, d'importance
+régionale ou d'importance locale.
+3
 
-d'importance locale.
+En l'absence de décision contraire de la Confédération ou du canton, les
+zones ou objets sont réputés d'importance locale.
 Art. 9
+
 Inventaires
-1. Compétences
-1 Le canton établit et met à jour les inventaires des zones et des objets dignes de protection qui sont
+1 Compétences
+1
+Le canton établit et met à jour les inventaires des zones et des objets dignes
+de protection qui sont d'importance nationale ou régionale.
+2
 
-d'importance nationale ou régionale.
-2 Les communes peuvent établir et mettre à jour les inventaires des zones et objets dignes de protection
+Les communes peuvent établir et mettre à jour les inventaires des zones et
+objets dignes de protection qui sont d'importance locale.
+3
 
-qui sont d'importance locale.
-3 La Direction de l'économie publique approuve les inventaires cantonaux, le conseil communal les
-
-inventaires communaux.
+La Direction de l'économie publique approuve les inventaires cantonaux, le
+conseil communal les inventaires communaux.
 Art. 10
-2. Fonction
-1 Les inventaires cantonaux et communaux concernant les zones et les objets dignes de protection n'ont
+2 Fonction
+1
+Les inventaires cantonaux et communaux concernant les zones et les objets
+dignes de protection n'ont qu'un caractère informatif et ne lient ni les autorités,
+ni les particuliers, sous réserve de dispositions légales particulières.
+2
 
-qu'un caractère informatif et ne lient ni les autorités, ni les particuliers, sous réserve de dispositions légales
-particulières.
-2 Ils sont publics et peuvent être consultés librement.
+Ils sont publics et peuvent être consultés librement.
 
 Art. 11
-Utilisation de produits toxiques et de substances dangereuses pour l'environnement
-1 Il est interdit d'utiliser des substances toxiques, des produits phytosanitaires, des engrais et des
 
-adjuvants fertilisateurs dans les réserves naturelles ou de les appliquer sur des objets naturels protégés.
-2 Les prescriptions et les réglementations contractuelles complémentaires relatives aux réserves
+Utilisation de produits toxiques et de substances dangereuses
+pour l'environnement
+1
+Il est interdit d'utiliser des substances toxiques, des produits phytosanitaires,
+des engrais et des adjuvants fertilisateurs dans les réserves naturelles ou de
+les appliquer sur des objets naturels protégés.
+2
 
-naturelles et aux objets naturels protégés peuvent prévoir des dérogations pour certaines substances.
-3 Les autorités compétentes peuvent, dans des cas particuliers, autoriser des dérogations selon l'article 7.
+Les prescriptions et les réglementations contractuelles complémentaires
+relatives aux réserves naturelles et aux objets naturels protégés peuvent
+prévoir des dérogations pour certaines substances.
+3
 
-Le service forestier statue, d'entente avec le service compétent de la Direction de l'économie publique dont
-relève la protection de la nature [Teneur du 29. 10. 1997] , sur les dérogations à l'interdiction d'utiliser, dans
-les forêts, des produits toxiques et des substances dangereuses pour l'environnement, quelle que soit la
-catégorie à laquelle appartient l'objet protégé.
+Les autorités compétentes peuvent, dans des cas particuliers, autoriser des
+dérogations selon l'article 7. Le service forestier statue, d'entente avec le
+service compétent de la Direction de l'économie publique dont relève la
+protection de la nature, sur les dérogations à l'interdiction d'utiliser, dans les
+forêts, des produits toxiques et des substances dangereuses pour
+l'environnement, quelle que soit la catégorie à laquelle appartient l'objet
+protégé. *
+
+5
+
+426.11
+
 1.2 Organisation
 Art. 12
 Organes
-1 L'exécution de la législation sur la protection de la nature incombe en particulier
-
-a
-
-... [Abrogée le 10. 4. 2008]
-
+1
+L'exécution de la législation sur la protection de la nature incombe en
+particulier
+a*
 b
-
-à la Direction de l'économie publique,
-
-c
-
-au service compétent de cette Direction [Teneur du 29.10.1997],
-
+c*
 d
-
-aux communes,
-
 e
 
-aux organes de surveillance de la protection de la nature désignés par le Conseil-exécutif, et
-
+…
+à la Direction de l'économie publique,
+au service compétent de cette Direction ,
+aux communes,
+aux organes de surveillance de la protection de la nature désignés par le
+Conseil-exécutif, et
 f
+aux organisations pour la protection de la nature mandatées, dans les
+limites de leur mandat.
+2
+Est réservée la compétence d'autres Directions et offices dans les cas prévus
+par la loi ou en vertu d'une réglementation particulière du Conseil-exécutif.
+Art. 13 *
 
-aux organisations pour la protection de la nature mandatées, dans les limites de leur mandat.
+…
 
-2 Est réservée la compétence d'autres Directions et offices dans les cas prévus par la loi ou en vertu
-
-d'une réglementation particulière du Conseil-exécutif.
-Art. 13
-
-... [Abrogé le 10. 4. 2008]
 Art. 14
-2. Direction de l'économie publique
-1 La Direction de l'économie publique est l'autorité de surveillance en matière de protection de la nature.
-2 Elle met sous protection les zones et les objets dignes de l’être qui sont d’importance nationale ou
+2 Direction de l'économie publique
+1
+La Direction de l'économie publique est l'autorité de surveillance en matière
+de protection de la nature.
+2
 
-régionale et édicte les prescriptions de protection nécessaires. [Teneur du 10. 4. 2008]
-3 Son service compétent nomme les surveillants cantonaux et les surveillants volontaires de la protection
+Elle met sous protection les zones et les objets dignes de l’être qui sont
+d’importance nationale ou régionale et édicte les prescriptions de protection
+nécessaires. *
+3
 
-de la nature et fixe les conditions d'engagement, en accord avec la Direction des finances. [Anciens alinéas
-2 et 3]
-4 Elle représente le canton dans les litiges. [Anciens alinéas 2 et 3]
+Son service compétent nomme les surveillants cantonaux et les surveillants
+volontaires de la protection de la nature et fixe les conditions d'engagement, en
+accord avec la Direction des finances.1)
+4
+
+Elle représente le canton dans les litiges. 2)
 
 Art. 15
-3. Service cantonal spécialisé dont relève la protection de la nature [Teneur du 29. 10. 1997]
-1 Le service compétent de la Direction de l'économie publique [Teneur du 29.10.1997] est le service
 
-cantonal spécialisé dont relève la protection de la nature.
-2 Il exécute les prescriptions régissant la protection de la nature, de même qu'il en coordonne les
+3 Service cantonal spécialisé dont relève la protection de la
+nature *
+1
+Le service compétent de la Direction de l'économie publique est le service
+cantonal spécialisé dont relève la protection de la nature. *
+2
 
-mesures, pour autant que la loi n'en dispose pas autrement ou que le Conseil-exécutif n'adopte pas de
-réglementation particulière.
-3 Le service compétent de la Direction de l'économie publique [Teneur du 29.10.1997]
+Il exécute les prescriptions régissant la protection de la nature, de même qu'il
+en coordonne les mesures, pour autant que la loi n'en dispose pas autrement
+ou que le Conseil-exécutif n'adopte pas de réglementation particulière.
+1)
+2)
 
-a
+Anciens alinéas 2 et 3
+Anciens alinéas 2 et 3
 
-prépare les décisions de mise sous protection par la Direction de l’économie publique [Teneur du
-10. 4. 2008];
+426.11
+3
 
+Le service compétent de la Direction de l'économie publique *
+
+a*
 b
-
-rend les décisions nécessaires;
-
 c
-
-accorde des dérogations dans la mesure où des réserves naturelles ou des objets naturels
-protégés d'importance locale ne sont pas touchés;
-
 d
-
-s'occupe des mesures d'aménagement et d'entretien nécessaires dans les réserves naturelles
-d'importance nationale et régionale;
-
 e
 
-conclut, dans les limites de sa compétence financière, des conventions stipulant la conservation,
-l'affectation et l'exploitation de réserves naturelles et d'objets naturels protégés ainsi que de
-surfaces de compensation d'importance nationale ou régionale;
-
 f
-
-verse, dans les limites de sa compétence financière, des dédommagements, des indemnités ou
-des contributions;
-
 g
-
-conseille et soutient les communes dans le domaine de la protection de la nature;
-
 h
-
-tient les inventaires des zones et des objets dignes de protection qui sont d'importance nationale
-ou régionale;
-
-i
-
-attribue des tâches de la protection de la nature aux organes de surveillance de la protection de
-la nature d'entente avec les services spécialisés; [Teneur du 25. 3. 2002]
-
+i*
 k
-
-rédige des corapports sur des plans et des projets;
-
 l
-
-procure les données nécessaires à la protection de la nature;
-
-m renseigne la population et les organes d'exécution sur les exigences de la protection de la nature
-et organise des cours de formation et
+m
 n
 
+6
+
+prépare les décisions de mise sous protection par la Direction de
+l’économie publique;
+rend les décisions nécessaires;
+accorde des dérogations dans la mesure où des réserves naturelles ou
+des objets naturels protégés d'importance locale ne sont pas touchés;
+s'occupe des mesures d'aménagement et d'entretien nécessaires dans
+les réserves naturelles d'importance nationale et régionale;
+conclut, dans les limites de sa compétence financière, des conventions
+stipulant la conservation, l'affectation et l'exploitation de réserves
+naturelles et d'objets naturels protégés ainsi que de surfaces de
+compensation d'importance nationale ou régionale;
+verse, dans les limites de sa compétence financière, des
+dédommagements, des indemnités ou des contributions;
+conseille et soutient les communes dans le domaine de la protection de la
+nature;
+tient les inventaires des zones et des objets dignes de protection qui sont
+d'importance nationale ou régionale;
+attribue des tâches de la protection de la nature aux organes de
+surveillance de la protection de la nature d'entente avec les services
+spécialisés;
+rédige des corapports sur des plans et des projets;
+procure les données nécessaires à la protection de la nature;
+renseigne la population et les organes d'exécution sur les exigences de la
+protection de la nature et organise des cours de formation et
 contrôle le succès des mesures ordonnées.
 
 Art. 16
-4. Communes
-1 Les communes exécutent la législation sur la protection de la nature à l'échelon local.
-2 Les communes
+4 Communes
+1
+Les communes exécutent la législation sur la protection de la nature à
+l'échelon local.
+2
 
 a
-
-assurent la sauvegarde des zones et des objets dignes de protection qui sont d'importance locale
-et décident leur mise sous protection;
-
 b
-
-rendent les décisions nécessaires;
-
 c
-
-peuvent conclure des conventions sur la conservation, l'affectation et l'exploitation desdits zones
-et objets, en particulier s'il s'agit de surfaces de compensation d'importance locale;
-
 d
 
-peuvent verser des dédommagements, des indemnités et des contributions;
+Les communes
+assurent la sauvegarde des zones et des objets dignes de protection qui
+sont d'importance locale et décident leur mise sous protection;
+rendent les décisions nécessaires;
+peuvent conclure des conventions sur la conservation, l'affectation et
+l'exploitation desdits zones et objets, en particulier s'il s'agit de surfaces
+de compensation d'importance locale;
+peuvent verser des dédommagements, des indemnités et des
+contributions;
+
+7
+
+426.11
 
 e
 
-peuvent tenir les inventaires des zones et des objets dignes de protection qui sont d'importance
-locale.
+peuvent tenir les inventaires des zones et des objets dignes de protection
+qui sont d'importance locale.
 
 Art. 17
-5. Surveillance de la protection de la nature
-1 La surveillance de la protection de la nature est assurée par [Alinéa 1 selon teneur du 21. 6. 1995]
+5 Surveillance de la protection de la nature
+1
+La surveillance de la protection de la nature est assurée par *
+a*
 
-a
+les surveillants et surveillantes volontaires de la protection de la nature et,
+de manière subsidiaire,
+b * les autres organes de police du canton et des communes.
+c* …
+d* …
+2
+Les organes de surveillance de la protection de la nature assument les tâches
+qui leur sont conférées.1)
+3
 
-les surveillants et surveillantes volontaires de la protection de la nature et, de manière
-subsidiaire, [Teneur du 25. 3. 2002]
+Ils se remplacent mutuellement lorsque la tâche le permet ou que la situation
+l'exige. *
+4
 
-b
-
-les autres organes de police du canton et des communes. [Teneur du 25. 3. 2002]
-
-c-d ... [Abrogées le 25. 3. 2002]
-2 Les organes de surveillance de la protection de la nature assument les tâches qui leur sont conférées.
-
-[Ancien alinéa 1]
-3 Ils se remplacent mutuellement lorsque la tâche le permet ou que la situation l'exige. [Teneur du 25. 3.
-
-2002]
-4 Ils font partie de la police judiciaire. [Ancien alinéa 3]
+Ils font partie de la police judiciaire.2)
 
 Art. 18
-6. Organisations pour la protection de la nature
-Le canton et les communes peuvent charger des organisations pour la protection de la nature, des
-services spécialisés et des spécialistes d'assumer des tâches consistant à
+6 Organisations pour la protection de la nature
+1
+Le canton et les communes peuvent charger des organisations pour la
+protection de la nature, des services spécialisés et des spécialistes d'assumer
+des tâches consistant à
 a
-
-donner des conseils;
-
 b
-
-assurer la formation et l'information;
-
 c
-
-procurer les données nécessaires;
-
 d
-
-déterminer et inventorier des objets;
-
 e
-
-préparer des conventions;
-
 f
-
-assumer l'entretien et l'aménagement d'objets, ainsi qu'à
-
 g
 
+donner des conseils;
+assurer la formation et l'information;
+procurer les données nécessaires;
+déterminer et inventorier des objets;
+préparer des conventions;
+assumer l'entretien et l'aménagement d'objets, ainsi qu'à
 procéder à des contrôles.
 
-2. Domaines de protection et mise sous protection
+2 Domaines de protection et mise sous protection
 2.1 Protection des biotopes
 Art. 19
 Compétence
-1 Le canton veille à la protection et à l'entretien des biotopes d'importance nationale ou régionale.
-2 Les communes veillent à la protection et à l'entretien des biotopes d'importance locale.
-3 Le canton et les communes recourent à la collaboration du Service des forêts pour réglementer la
+1
+Le canton veille à la protection et à l'entretien des biotopes d'importance
+nationale ou régionale.
 
-protection et l'entretien de biotopes dans les forêts.
-4 Après avoir entendu les services spécialisés compétents, la Direction de l’économie publique fixe les
+1)
+2)
 
-restrictions en matière de chasse et de pêche à l’intérieur des réserves naturelles dans la décision de mise
-sous protection. [Teneur du 10. 4. 2008]
+Ancien alinéa 1
+Ancien alinéa 3
+
+426.11
+
+8
+
+2
+
+Les communes veillent à la protection et à l'entretien des biotopes
+d'importance locale.
+3
+
+Le canton et les communes recourent à la collaboration du Service des forêts
+pour réglementer la protection et l'entretien de biotopes dans les forêts.
+4
+
+Après avoir entendu les services spécialisés compétents, la Direction de
+l’économie publique fixe les restrictions en matière de chasse et de pêche à
+l’intérieur des réserves naturelles dans la décision de mise sous protection. *
 Art. 20
 Définition
-1 Sont réputés biotopes les espaces vitaux dignes de protection importants, naturels ou proches de l'état
+1
+Sont réputés biotopes les espaces vitaux dignes de protection importants,
+naturels ou proches de l'état naturel, d'espèces animales et végétales
+indigènes tels que d'importantes zones d'habitat pour les animaux, des
+associations forestières rares, des prairies et des orées riches en espèces
+végétales, des vergers à hautes tiges ayant une valeur écologique, des
+tourbières et marais, des roselières et cariçaies, des rives, des ruisseaux, des
+mares et des étangs.
+2
 
-naturel, d'espèces animales et végétales indigènes tels que d'importantes zones d'habitat pour les
-animaux, des associations forestières rares, des prairies et des orées riches en espèces végétales, des
-
-vergers à hautes tiges ayant une valeur écologique, des tourbières et marais, des roselières et cariçaies,
-des rives, des ruisseaux, des mares et des étangs.
-2 Le canton et les communes s'efforcent d'assurer des possibilités d'interaction entre les biotopes.
-
+Le canton et les communes s'efforcent d'assurer des possibilités d'interaction
+entre les biotopes.
 Art. 21
 Compensation écologique
-1 Afin d'assurer la compensation écologique, le canton et les communes concluent des contrats
-
-s'appliquant à certaines surfaces ou à des exploitations agricoles entières. Ils conviennent en particulier
-les restrictions de l'utilisation, les charges imposées à l'exploitation ainsi que les mesures d'entretien,
+1
+Afin d'assurer la compensation écologique, le canton et les communes
+concluent des contrats s'appliquant à certaines surfaces ou à des exploitations
+agricoles entières. Ils conviennent en particulier les restrictions de l'utilisation,
+les charges imposées à l'exploitation ainsi que les mesures d'entretien,
 d'aménagement et de plantation qui sont nécessaires.
-2 Les surfaces de compensation sont des surfaces exploitées de manière peu intensive ou se trouvant
+2
 
-dans un état proche du naturel. Elles complètent les biotopes et ont pour but d'assurer judicieusement
-l'interaction écologique nécessaire en formant des îlots ou des bandes.
-3 Elles servent de lieux de refuge et de voies de propagation devant contribuer à la survie d'espèces
+Les surfaces de compensation sont des surfaces exploitées de manière peu
+intensive ou se trouvant dans un état proche du naturel. Elles complètent les
+biotopes et ont pour but d'assurer judicieusement l'interaction écologique
+nécessaire en formant des îlots ou des bandes.
+3
 
-animales et végétales ainsi qu'à améliorer l'équilibre naturel, particulièrement dans les régions exploitées
-de manière intensive à l'intérieur ou hors des agglomérations.
-4 En sus des surfaces dignes de protection, telles que les zones humides et mouillées, les rives de
+Elles servent de lieux de refuge et de voies de propagation devant contribuer
+à la survie d'espèces animales et végétales ainsi qu'à améliorer l'équilibre
+naturel, particulièrement dans les régions exploitées de manière intensive à
+l'intérieur ou hors des agglomérations.
 
-ruisseaux et les terrains maigres, il y a lieu de délimiter ou de réaménager des surfaces de compensation
-consistant en particulier en vergers à haute tige et en prairies irriguées, en lisières et bandes de buissons
+9
+
+426.11
+
+4
+
+En sus des surfaces dignes de protection, telles que les zones humides et
+mouillées, les rives de ruisseaux et les terrains maigres, il y a lieu de délimiter
+ou de réaménager des surfaces de compensation consistant en particulier en
+vergers à haute tige et en prairies irriguées, en lisières et bandes de buissons
 le long des ruisseaux, orées, haies, champs et espaces verts.
 Art. 22
-Terrains secs, zones humides et prairies grasses riches en espèces
-1. Encouragement
-1 Le canton soutient par des contributions la conservation et l'entretien de terrains secs, de zones
 
-humides et de prairies grasses riches en espèces d'importance nationale ou régionale.
-2 A droit à une contribution celui ou celle qui exploite un terrain sec, une zone humide ou une prairie
+Terrains secs, zones humides et prairies grasses riches en
+espèces
+1 Encouragement
+1
+Le canton soutient par des contributions la conservation et l'entretien de
+terrains secs, de zones humides et de prairies grasses riches en espèces
+d'importance nationale ou régionale.
+2
 
-grasse riche en espèces et a conclu un contrat d'exploitation avec le service compétent de la Direction de
-l'économie publique [Teneur du 29. 10. 1997] .
-3 Les mesures de protection prises en vertu de la présente loi ou de la législation sur les constructions
+A droit à une contribution celui ou celle qui exploite un terrain sec, une zone
+humide ou une prairie grasse riche en espèces et a conclu un contrat
+d'exploitation avec le service compétent de la Direction de l'économie
+publique. *
+3
 
-sont réservées.
+Les mesures de protection prises en vertu de la présente loi ou de la
+législation sur les constructions sont réservées.
 Art. 23
-2. Définitions
-1 Les terrains secs sont des prés et des pâturages exploités de manière extensive où croissent sur sol sec
+2 Définitions
+1
+Les terrains secs sont des prés et des pâturages exploités de manière
+extensive où croissent sur sol sec des espèces végétales particulièrement
+dignes de protection.
+2
 
-des espèces végétales particulièrement dignes de protection.
-2 Les zones humides sont des espaces verts exploités de manière extensive où croissent sur sol humide
+Les zones humides sont des espaces verts exploités de manière extensive où
+croissent sur sol humide à mouillé des espèces végétales particulièrement
+dignes de protection.
+3
 
-à mouillé des espèces végétales particulièrement dignes de protection.
-3 Les prairies grasses riches en espèces sont des prés et des pâturages modérément fumés et fauchés
-
-deux fois par an où croissent sur sol moyen des espèces végétales particulièrement dignes de protection.
+Les prairies grasses riches en espèces sont des prés et des pâturages
+modérément fumés et fauchés deux fois par an où croissent sur sol moyen des
+espèces végétales particulièrement dignes de protection.
 Art. 24
-3. Contributions
-3.1. Contributions ordinaires
-1 Les contributions ordinaires du canton à l'exploitation sont déterminées selon
 
+3 Contributions
+3.1 Contributions ordinaires
+1
+Les contributions ordinaires du canton à l'exploitation sont déterminées selon
 a
-
-les frais d'exploitation,
-
 b
-
-la valeur biologique,
-
 c
-
-le mode d'exploitation et
-
 d
 
+les frais d'exploitation,
+la valeur biologique,
+le mode d'exploitation et
 la surface de la zone donnant droit à contribution.
 
-2 Le Conseil-exécutif fixe les taux de contribution et les adapte au début de l'année suivante au
+426.11
 
-renchérissement dès que celui-ci a atteint dix pour cent. Il est habilité à prévoir une surface minimale.
-3 Les sommes nécessaires au versement de contributions à l'exploitation figurent chaque année au
+10
 
-budget du service compétent de la Direction de l'économie publique dont relève la protection de la nature
+2
 
-[Teneur du 29.10.1997].
+Le Conseil-exécutif fixe les taux de contribution et les adapte au début de
+l'année suivante au renchérissement dès que celui-ci a atteint dix pour cent. Il
+est habilité à prévoir une surface minimale.
+3
 
+Les sommes nécessaires au versement de contributions à l'exploitation
+figurent chaque année au budget du service compétent de la Direction de
+l'économie publique dont relève la protection de la nature . *
 Art. 25
 3.2 Contributions uniques
-1 Le canton peut verser des contributions uniques pour des mesures visant à réduire un
+1
+Le canton peut verser des contributions uniques pour des mesures visant à
+réduire un embroussaillement excessif de stations sèches et de zones
+humides.
+2
 
-embroussaillement excessif de stations sèches et de zones humides.
-2 Les contributions sont fixées d'après le coût d'amélioration de la surface.
+Les contributions sont fixées d'après le coût d'amélioration de la surface.
 
 Art. 26
-4. Contrat d'exploitation
-1 L'exploitant d'une zone répertoriée dans l'inventaire cantonal peut exiger la conclusion d'un contrat
+4 Contrat d'exploitation
+1
+L'exploitant d'une zone répertoriée dans l'inventaire cantonal peut exiger la
+conclusion d'un contrat d'exploitation avec le service compétent de la Direction
+de l'économie publique. *
+2
 
-d'exploitation avec le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] .
-2 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] propose à
+Le service compétent de la Direction de l'économie publique propose à
+l'exploitant d'une zone répertoriée la conclusion d'un contrat d'exploitation et
+l'informe du montant du dédommagement, des charges imposées à
+l'exploitation et des restrictions de l'utilisation.
+3
 
-l'exploitant d'une zone répertoriée la conclusion d'un contrat d'exploitation et l'informe du montant du
-dédommagement, des charges imposées à l'exploitation et des restrictions de l'utilisation.
-3 L'exploitant souhaitant conclure un contrat d'exploitation, mais n'acceptant pas le dédommagement
-
-prévu, les charges imposées à l'exploitation ou les restrictions de l'utilisation, peut demander que
-l'Inspection de la protection de la nature les fixe dans une décision susceptible de recours.
+L'exploitant souhaitant conclure un contrat d'exploitation, mais n'acceptant
+pas le dédommagement prévu, les charges imposées à l'exploitation ou les
+restrictions de l'utilisation, peut demander que l'Inspection de la protection de la
+nature les fixe dans une décision susceptible de recours.
 Art. 27
+
 Haies et bosquets
-1. Protection
-1 Les haies et les bosquets sont protégés dans leur état actuel.
-2 Le préfet ou la préfète statue sur les dérogations à l'interdiction de les détruire. Il ou elle fait part aux
+1 Protection
+1
+Les haies et les bosquets sont protégés dans leur état actuel.
+2
 
-organisations ayant qualité pour recourir et au service compétent de la Direction de l'économie publique
-[Teneur du 29. 10. 1997] des dérogations accordées.
+Le préfet ou la préfète statue sur les dérogations à l'interdiction de les
+détruire. Il ou elle fait part aux organisations ayant qualité pour recourir et au
+service compétent de la Direction de l'économie publique des dérogations
+accordées. *
 Art. 28
-2. Définitions
-1 Sont réputés haies les peuplements rectilignes recouverts de buissons indigènes, voire de plantes
+2 Définitions
+1
+Sont réputés haies les peuplements rectilignes recouverts de buissons
+indigènes, voire de plantes sauvages et d'arbres.
 
-sauvages et d'arbres.
-2 Sont réputées bosquets les surfaces peuplées de buissons indigènes, voire recouvertes de plantes
+11
 
-sauvages et d'arbres.
+426.11
+
+2
+
+Sont réputées bosquets les surfaces peuplées de buissons indigènes, voire
+recouvertes de plantes sauvages et d'arbres.
+
 2.2 Protection d'objets géologiques et botaniques
 Art. 29
 Compétence
-1 Le canton veille à la protection et à l'entretien d'objets géologiques et botaniques d'importance nationale
+1
+Le canton veille à la protection et à l'entretien d'objets géologiques et
+botaniques d'importance nationale ou régionale.
+2
 
-ou régionale.
-2 Les communes veillent à la protection et à l'entretien des objets géologiques et botaniques d'importance
-
-locale.
+Les communes veillent à la protection et à l'entretien des objets géologiques
+et botaniques d'importance locale.
 Art. 30
 Définitions
-1 Sont notamment réputés objets géologiques dignes de protection les blocs erratiques, les polis
+1
+Sont notamment réputés objets géologiques dignes de protection les blocs
+erratiques, les polis glaciaires, les moulins glaciaires, les affleurements
+géologiques, les lieux de découverte de minéraux et de fossiles, les cavernes
+et les sources présentant un intérêt pour l'orogénèse et la science en général,
+ou en raison de leur beauté particulière.
+2
 
-glaciaires, les moulins glaciaires, les affleurements géologiques, les lieux de découverte de minéraux et de
-fossiles, les cavernes et les sources présentant un intérêt pour l'orogénèse et la science en général, ou en
-raison de leur beauté particulière.
-2 Sont notamment réputés objets botaniques dignes de protection des arbres isolés ou des buissons, des
+Sont notamment réputés objets botaniques dignes de protection des arbres
+isolés ou des buissons, des groupes d'arbres et des allées significatifs ou de
+valeur.
 
-groupes d'arbres et des allées significatifs ou de valeur.
 2.3 Protection de la faune et de la flore
 Art. 31
 
 Protection d'espèces
-1. Plantes et animaux protégés
-1 Le canton prend des mesures pour conserver des espèces de plantes et d'animaux rares ou menacées.
-2 Le Conseil-exécutif désigne par voie d'ordonnance les plantes et les animaux qui doivent être protégés
+1 Plantes et animaux protégés
+1
+Le canton prend des mesures pour conserver des espèces de plantes et
+d'animaux rares ou menacées.
+2
 
-en sus des espèces visées par le droit fédéral.
-3 Il détermine les mesures de protection nécessaires pour autant qu'elles s'appliquent à l'ensemble du
+Le Conseil-exécutif désigne par voie d'ordonnance les plantes et les animaux
+qui doivent être protégés en sus des espèces visées par le droit fédéral.
+3
 
-canton. La Direction de l'économie publique est compétente dans les autres cas.
-4 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] peut saisir les
+Il détermine les mesures de protection nécessaires pour autant qu'elles
+s'appliquent à l'ensemble du canton. La Direction de l'économie publique est
+compétente dans les autres cas.
+4
 
-plantes cueillies ou les animaux détenus illicitement et contraindre les personnes fautives à en assurer le
-remplacement dans le délai imparti, sous commination d'exécution par substitution. Dans des cas
-exceptionnels, il peut fixer une réparation en argent équitable.
+Le service compétent de la Direction de l'économie publique peut saisir les
+plantes cueillies ou les animaux détenus illicitement et contraindre les
+personnes fautives à en assurer le remplacement dans le délai imparti, sous
+commination d'exécution par substitution. Dans des cas exceptionnels, il peut
+fixer une réparation en argent équitable. *
+
+426.11
+
+12
+
 Art. 32
-2. Dérogations
-1 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] peut, pour des
-
-motifs importants, accorder des dérogations
+2 Dérogations
+1
+Le service compétent de la Direction de l'économie publique peut, pour des
+motifs importants, accorder des dérogations *
 a
-
-pour récolter des plantes protégées;
-
 b
 
-pour capturer, garder en élevage, mettre à mort, empailler ou préparer des animaux protégés
-auxquels la législation sur la chasse ne s'applique pas.
-
-2 Sont notamment réputés motifs importants, des buts d'ordre scientifique, pédagogique ou thérapeutique.
-
+pour récolter des plantes protégées;
+pour capturer, garder en élevage, mettre à mort, empailler ou préparer
+des animaux protégés auxquels la législation sur la chasse ne s'applique
+pas.
+2
+Sont notamment réputés motifs importants, des buts d'ordre scientifique,
+pédagogique ou thérapeutique.
 Art. 33
 Plantes sauvages
-1 La récolte de plantes sauvages (y compris de fruits, de champignons, de mousses et de lichens) à des
+1
+La récolte de plantes sauvages (y compris de fruits, de champignons, de
+mousses et de lichens) à des fins lucratives est soumise à l'autorisation du
+service compétent de la Direction de l'économie publique . Sont exceptées les
+exploitations agricole et sylvicole ordinaires ainsi que la récolte de
+champignons, de baies et d'herbes à tisanes et médicinales selon l'usage
+local. *
+2
 
-fins lucratives est soumise à l'autorisation du service compétent de la Direction de l'économie publique
-[Teneur du 29. 10. 1997] . Sont exceptées les exploitations agricole et sylvicole ordinaires ainsi que la
-récolte de champignons, de baies et d'herbes à tisanes et médicinales selon l'usage local.
-2 Le Conseil-exécutif édicte des prescriptions de détail.
+Le Conseil-exécutif édicte des prescriptions de détail.
 
 Art. 34
 Animaux sauvages
-La capture d'animaux sauvages à des fins lucratives est soumise à l'autorisation du service compétent de
-la Direction de l'économie publique [Teneur du 29. 10. 1997] , pour autant qu'une autorisation délivrée en
-vertu de la législation sur la protection des animaux, sur la chasse ou sur la pêche ne soit pas nécessaire.
+1
+La capture d'animaux sauvages à des fins lucratives est soumise à
+l'autorisation du service compétent de la Direction de l'économie publique, pour
+autant qu'une autorisation délivrée en vertu de la législation sur la protection
+des animaux, sur la chasse ou sur la pêche ne soit pas nécessaire. *
 Art. 35
 Acclimatation d'espèces animales ou végétales étrangères
-1 L'acclimatation des espèces d'animaux ou de plantes étrangères au pays ou au lieu fera l'objet d'une
+1
+L'acclimatation des espèces d'animaux ou de plantes étrangères au pays ou
+au lieu fera l'objet d'une demande auprès du service compétent de la Direction
+de l'économie publique. *
+2
 
-demande auprès du service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] .
-2 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] transmet les
+Le service compétent de la Direction de l'économie publique transmet les
+demandes aux autorités fédérales avec son corapport. *
+3
 
-demandes aux autorités fédérales avec son corapport.
-3 Lorsqu'il s'agit de l'acclimatation d'espèces animales étrangères au pays ou au lieu qui sont soumises à
+Lorsqu'il s'agit de l'acclimatation d'espèces animales étrangères au pays ou
+au lieu qui sont soumises à la législation sur la chasse ou la pêche, les
+services spécialisés de la chasse ou de la pêche interviennent en lieu et place
+du service compétent de la Direction de l'économie publique. *
 
-la législation sur la chasse ou la pêche, les services spécialisés de la chasse ou de la pêche interviennent
-en lieu et place du service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] .
+13
+
+426.11
+
 2.4 Mise sous protection
 Art. 36
+
 Décision cantonale de mise sous protection
-1. Teneur
-1 Les zones et objets dignes de protection d'importance nationale ou régionale sont mis sous protection
+1 Teneur
+1
+Les zones et objets dignes de protection d'importance nationale ou régionale
+sont mis sous protection en vertu d'une décision cantonale.
+2
 
-en vertu d'une décision cantonale.
-2 La décision de mise sous protection comprend un plan de protection et les prescriptions afférentes.
+La décision de mise sous protection comprend un plan de protection et les
+prescriptions afférentes. Celles-ci précisent le but et les mesures de protection.
+3
 
-Celles-ci précisent le but et les mesures de protection.
+Les prescriptions régissant la mise sous protection s'appliquent par analogie
+à la modification des décisions de mise sous protection en vigueur.
+4
 
-3 Les prescriptions régissant la mise sous protection s'appliquent par analogie à la modification des
-
-décisions de mise sous protection en vigueur.
-4 Les mises sous protection peuvent être demandées auprès du service compétent de la Direction de
-
-l'économie publique [Teneur du 29. 10. 1997] ou auprès de la commune.
+Les mises sous protection peuvent être demandées auprès du service
+compétent de la Direction de l'économie publique ou auprès de la commune. *
 Art. 37
-2. Procédure d'opposition
-2.1. Mise à l'enquête
-1 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] ordonne la
 
-publication du projet de plan ainsi que des prescriptions prévues dans les communes touchées et il
-renseigne les propriétaires fonciers concernés qui lui sont connus.
-2 La mise à l'enquête est publiée dans la Feuille officielle et dans la feuille officielle d'avis [Teneur du 24. 3.
+2 Procédure d'opposition
+2.1 Mise à l'enquête
+1
+Le service compétent de la Direction de l'économie publique ordonne la
+publication du projet de plan ainsi que des prescriptions prévues dans les
+communes touchées et il renseigne les propriétaires fonciers concernés qui lui
+sont connus. *
+2
 
-2010].
-3 Après la communication ou la publication dans la Feuille officielle, rien qui puisse porter atteinte au but
+La mise à l'enquête est publiée dans la Feuille officielle et dans la feuille
+officielle d'avis. *
+3
 
-de la protection ne saurait être entrepris dans la zone protégée ou sur l'objet protégé en vertu du plan.
-4 Le délai de mise à l'enquête est de 30 jours. Il commence à courir au moment de la publication de la
+Après la communication ou la publication dans la Feuille officielle, rien qui
+puisse porter atteinte au but de la protection ne saurait être entrepris dans la
+zone protégée ou sur l'objet protégé en vertu du plan.
+4
 
-mise à l'enquête dans la Feuille officielle.
+Le délai de mise à l'enquête est de 30 jours. Il commence à courir au moment
+de la publication de la mise à l'enquête dans la Feuille officielle.
 Art. 38
 2.2 Opposition
-1 Opposition peut être formée auprès de la commune durant le délai de mise à l'enquête.
-2 Ont qualité pour former opposition
+1
+Opposition peut être formée auprès de la commune durant le délai de mise à
+l'enquête.
+2
 
-a
+Ont qualité pour former opposition
 
-les personnes particulièrement atteintes et touchées dans leurs intérêts dignes de protection par
-la décision de mise sous protection; [Teneur du 10. 4. 2008]
+a*
+b*
 
-b
+1)
 
-les organisations privées visées aux articles 35a et 35c, alinéa 3 de la loi du 9 juin 1985 sur les
-constructions (LC) [RSB 721.0]; [Teneur du 28. 1. 2009]
+les personnes particulièrement atteintes et touchées dans leurs intérêts
+dignes de protection par la décision de mise sous protection;
+les organisations privées visées aux articles 35a et 35c, alinéa 3 de la loi
+du 9 juin 1985 sur les constructions (LC)1);
+
+RSB 721.0
+
+426.11
+
+14
 
 c
 
-les autorités des communes et les organes d'associations de communes, du canton et de la
-Confédération s'il s'agit de sauvegarder les intérêts publics dont ils ont la charge.
-
-3 La procédure est régie par les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction
-
-administratives (LPJA) [RSB 155.21]. [Teneur du 10. 4. 2008]
+les autorités des communes et les organes d'associations de communes,
+du canton et de la Confédération s'il s'agit de sauvegarder les intérêts
+publics dont ils ont la charge.
+3
+La procédure est régie par les dispositions de la loi du 23 mai 1989 sur la
+procédure et la juridiction administratives (LPJA)2). *
 Art. 39
-2.3 Pourparlers de conciliation [Teneur du 10. 4. 2008]
-1 La commune remet l’opposition au service compétent de la Direction de l’économie publique. Celui-ci
+2.3 Pourparlers de conciliation *
+1
+La commune remet l’opposition au service compétent de la Direction de
+l’économie publique. Celui-ci peut mener des pourparlers de conciliation. *
+2
 
-peut mener des pourparlers de conciliation. [Teneur du 10. 4. 2008]
-2 Il transmet les documents relatifs à la décision de mise sous protection accompagnés de son préavis à
+Il transmet les documents relatifs à la décision de mise sous protection
+accompagnés de son préavis à la Direction de l’économie publique. *
+3
 
-la Direction de l’économie publique. [Teneur du 10. 4. 2008]
-3 Lorsque des plans ou des prescriptions mis à l'enquête publique sont modifiés avant la mise sous
-
-protection, connaissance doit en être donnée aux personnes directement touchées pour leur permettre de
-former opposition ou de recourir.
-Art. 40 [Teneur du 10. 4. 2008]
-3. Prise de décision
-La Direction de l’économie publique statue sur les oppositions encore pendantes et sur la mise sous
-protection.
+Lorsque des plans ou des prescriptions mis à l'enquête publique sont
+modifiés avant la mise sous protection, connaissance doit en être donnée aux
+personnes directement touchées pour leur permettre de former opposition ou
+de recourir.
+Art. 40 *
+3 Prise de décision
+1
+La Direction de l’économie publique statue sur les oppositions encore
+pendantes et sur la mise sous protection.
 Art. 41
 Décisions communales de mise sous protection
-1 La mise sous protection de zones et d'objets dignes de protection d'importance locale est régie par les
+1
+La mise sous protection de zones et d'objets dignes de protection
+d'importance locale est régie par les dispositions de la législation sur les
+constructions qui s'appliquent à l'adoption de la réglementation fondamentale
+en matière de construction.
+2
 
-dispositions de la législation sur les constructions qui s'appliquent à l'adoption de la réglementation
-fondamentale en matière de construction.
-2 La procédure relative à une modification minime de plans d'affectation s'applique par analogie à de
+La procédure relative à une modification minime de plans d'affectation
+s'applique par analogie à de minimes modifications de la décision de mise sous
+protection.
+3
 
-minimes modifications de la décision de mise sous protection.
+Le préfet ou la préfète statue sur les dérogations aux décisions de mise sous
+protection. Les prescriptions sur la procédure d'octroi du permis de construire
+s'appliquent par analogie à cette procédure. Le préfet ou la préfète
+communique au service compétent de la Direction de l'économie publique les
+dérogations accordées. *
 
-3 Le préfet ou la préfète statue sur les dérogations aux décisions de mise sous protection. Les
+2)
 
-prescriptions sur la procédure d'octroi du permis de construire s'appliquent par analogie à cette procédure.
-Le préfet ou la préfète communique au service compétent de la Direction de l'économie publique [Teneur
-du 29. 10. 1997] les dérogations accordées.
-3. Mesures particulières et financement
+RSB 155.21
+
+15
+
+426.11
+
+3 Mesures particulières et financement
 3.1 Exécution
 Art. 42
 Conseil
-Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] conseille et assiste
-les communes dans l'exécution des tâches découlant de la protection de la nature.
+1
+Le service compétent de la Direction de l'économie publique conseille et
+assiste les communes dans l'exécution des tâches découlant de la protection
+de la nature. *
 Art. 43
+
 Police de la protection de la nature
-1. Tâches
-1 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] et les communes
+1 Tâches
+1
+Le service compétent de la Direction de l'économie publique et les communes
+assurent la police de la protection de la nature sous la surveillance de la
+Direction de l'économie publique. *
+2
 
-assurent la police de la protection de la nature sous la surveillance de la Direction de l'économie publique.
-[Teneur du 10. 4. 2008]
-2 Les organes de la police de la protection de la nature prennent, dans les limites de leur compétence,
+Les organes de la police de la protection de la nature prennent, dans les
+limites de leur compétence, toutes les mesures nécessaires à l'exécution de la
+présente loi et des prescriptions et décisions adoptées en vertu de celle-ci.
+3
 
-toutes les mesures nécessaires à l'exécution de la présente loi et des prescriptions et décisions adoptées
-en vertu de celle-ci.
-3 Ils ordonnent le rétablissement de l'état conforme à la loi et les mesures provisoires.
-
+Ils ordonnent le rétablissement de l'état conforme à la loi et les mesures
+provisoires.
 Art. 44
-2. Mesures provisoires
-1 Lorsqu'une zone ou un objet dignes de protection, une réserve naturelle ou un objet naturel protégé sont
+2 Mesures provisoires
+1
+Lorsqu'une zone ou un objet dignes de protection, une réserve naturelle ou
+un objet naturel protégé sont menacés, l'autorité compétente prend les
+mesures provisoires nécessaires pour en assurer la sauvegarde et la
+conservation. Ces décisions sont immédiatement exécutoires.
+2
 
-menacés, l'autorité compétente prend les mesures provisoires nécessaires pour en assurer la sauvegarde
-et la conservation. Ces décisions sont immédiatement exécutoires.
-2 Dès l'adoption de mesures provisoires, l'autorité compétente introduit la procédure de mise sous
+Dès l'adoption de mesures provisoires, l'autorité compétente introduit la
+procédure de mise sous protection des zones ou objets dignes de protection.
+3
 
-protection des zones ou objets dignes de protection.
-3 Une autorisation du service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997]
-
-est nécessaire pour procéder à des interventions affectant le régime des eaux ou pour exécuter des
-travaux soumis à l'octroi d'un permis de construire dans des biotopes, répertoriés dans les inventaires
-fédéraux, mais dont l'existence n'est pas encore garantie par des obligations liant les propriétaires
-fonciers.
+Une autorisation du service compétent de la Direction de l'économie publique
+est nécessaire pour procéder à des interventions affectant le régime des eaux
+ou pour exécuter des travaux soumis à l'octroi d'un permis de construire dans
+des biotopes, répertoriés dans les inventaires fédéraux, mais dont l'existence
+n'est pas encore garantie par des obligations liant les propriétaires fonciers. *
 Art. 45
-3. Rétablissement de l'état conforme à la loi
-1 Lorsqu'une intervention illicite porte atteinte à une réserve naturelle ou à un objet naturel protégé, ou
+3 Rétablissement de l'état conforme à la loi
+1
+Lorsqu'une intervention illicite porte atteinte à une réserve naturelle ou à un
+objet naturel protégé, ou que des obligations légales ou contractuelles ne sont
+pas respectées, la collectivité publique compétente interdit tout acte
+dommageable. Cette décision est immédiatement exécutoire.
 
-que des obligations légales ou contractuelles ne sont pas respectées, la collectivité publique compétente
-interdit tout acte dommageable. Cette décision est immédiatement exécutoire.
-2 Si l'acte dommageable ne peut être autorisé ultérieurement, l'autorité compétente fixe à l'auteur un délai
+426.11
 
-convenable pour procéder au rétablissement de l'état conforme à la loi, sous commination d'exécution par
+16
+
+2
+
+Si l'acte dommageable ne peut être autorisé ultérieurement, l'autorité
+compétente fixe à l'auteur un délai convenable pour procéder au
+rétablissement de l'état conforme à la loi, sous commination d'exécution par
 substitution.
-3 Lorsque le rétablissement de l'état conforme à la loi est impossible, l'autorité compétente contraint
+3
 
-l'auteur à fournir un dédommagement équitable en nature. Dans des cas exceptionnels, elle peut fixer une
-réparation en argent.
-4 La collectivité publique fait exécuter aux frais de l'auteur les mesures ordonnées par décision entrée en
+Lorsque le rétablissement de l'état conforme à la loi est impossible, l'autorité
+compétente contraint l'auteur à fournir un dédommagement équitable en
+nature. Dans des cas exceptionnels, elle peut fixer une réparation en argent.
+4
 
-force de chose jugée qu'il n'a pas prises durant le délai fixé ou qu'il n'a pas exécutées selon les
-prescriptions.
+La collectivité publique fait exécuter aux frais de l'auteur les mesures
+ordonnées par décision entrée en force de chose jugée qu'il n'a pas prises
+durant le délai fixé ou qu'il n'a pas exécutées selon les prescriptions.
 Art. 46
 Décisions de l'autorité cantonale de surveillance
-1 Lorsqu'une commune néglige les tâches qui lui sont imposées par la présente loi, la Direction de
+1
+Lorsqu'une commune néglige les tâches qui lui sont imposées par la présente
+loi, la Direction de l'économie publique lui impartit un délai convenable pour
+qu'elle prenne les mesures nécessaires, sous commination d'exécution par
+substitution.
+2
 
-l'économie publique lui impartit un délai convenable pour qu'elle prenne les mesures nécessaires, sous
-commination d'exécution par substitution.
-2 Lorsque les mesures nécessaires ne sont pas prises durant le délai fixé ou ne sont pas exécutées
+Lorsque les mesures nécessaires ne sont pas prises durant le délai fixé ou ne
+sont pas exécutées conformément aux prescriptions, la Direction de l'économie
+publique les fait exécuter aux frais de la commune. La procédure afférente à la
+décision cantonale de mise sous protection s'applique aux mises sous
+protection.
 
-conformément aux prescriptions, la Direction de l'économie publique les fait exécuter aux frais de la
-commune. La procédure afférente à la décision cantonale de mise sous protection s'applique aux mises
-sous protection.
 3.2 Expropriation et restrictions de la propriété
 Art. 47
 Rapports avec la loi sur l'expropriation
-1 La loi sur l'expropriation s'applique aux expropriations formelle et matérielle dans la mesure où la
+1
+La loi sur l'expropriation s'applique aux expropriations formelle et matérielle
+dans la mesure où la présente loi n'établit pas de dispositions complémentaires
+ou contraires.
+2
 
-présente loi n'établit pas de dispositions complémentaires ou contraires.
-2 La législation fédérale régissant l'expropriation est réservée.
+La législation fédérale régissant l'expropriation est réservée.
 
-Art. 48 [Teneur du 10. 4. 2008]
+Art. 48 *
 Expropriation formelle
-1 Le droit d’expropriation est accordé au canton ou aux communes avec la décision de mise sous
+1
+Le droit d’expropriation est accordé au canton ou aux communes avec la
+décision de mise sous protection au sens de l’article 40 pour la réalisation des
+buts de protection qu’énonce cette dernière.
+2
 
-protection au sens de l’article 40 pour la réalisation des buts de protection qu’énonce cette dernière.
-2 Le droit d’expropriation s’étend aux droits réels, contractuels ou de voisinage qui sont nécessaires à la
+Le droit d’expropriation s’étend aux droits réels, contractuels ou de voisinage
+qui sont nécessaires à la réalisation du but de protection, ou alors qui s’y
+opposent.
 
-réalisation du but de protection, ou alors qui s’y opposent.
+17
+
+426.11
+
 Art. 49
 Expropriation matérielle
-1 Les restrictions de la propriété telles que les restrictions apportées à l'usage d'immeubles confèrent au
+1
+Les restrictions de la propriété telles que les restrictions apportées à l'usage
+d'immeubles confèrent au propriétaire le droit à une indemnité lorsque, par
+leurs effets, elles équivalent à une expropriation.
+2
 
-propriétaire le droit à une indemnité lorsque, par leurs effets, elles équivalent à une expropriation.
-2 La demande d'indemnisation sera adressée à la collectivité dans l'intérêt de laquelle les restrictions de la
-
-propriété ont été ordonnées.
+La demande d'indemnisation sera adressée à la collectivité dans l'intérêt de
+laquelle les restrictions de la propriété ont été ordonnées.
 Art. 50
 Renonciation et prescription
-Les dispositions de la loi sur les constructions s'appliquent par analogie à la renonciation à l'expropriation
-et à la prescription du droit à l'indemnité.
+1
+Les dispositions de la loi sur les constructions s'appliquent par analogie à la
+renonciation à l'expropriation et à la prescription du droit à l'indemnité.
+
 3.3 Financement
 Art. 51
 Tâches du canton
-Le canton finance les tâches assumées par lui-même ou ses organes, notamment les mesures utiles
-d'entretien et d'aménagement s'il s'agit de zones ou d'objets d'importance nationale ou régionale.
-Art. 52
-Soutien des communes
-1 Le canton peut soutenir les communes en vertu de l'article 140 de la loi du 9 juin 1985 sur les
+1
+Le canton finance les tâches assumées par lui-même ou ses organes,
+notamment les mesures utiles d'entretien et d'aménagement s'il s'agit de zones
+ou d'objets d'importance nationale ou régionale.
+Art. 52 *
+Contributions aux projets de communes ou de tiers
+1
+Le canton peut verser des contributions à des communes ou à des tiers pour
+leurs projets de protection, d’aménagement et d’entretien des biotopes ainsi
+que pour leurs projets de conservation et de promotion des espèces protégées
+et menacées.
+2
 
-constructions [RSB 721.0] en allouant [Alinéa 1 teneur du 18. 6. 1997]
-a
-
-des contributions à l'établissement et à la tenue d'inventaires;
-
-b
-
-des contributions aux travaux de mise sous protection, d'entretien et d'aménagement.
-
-c
-
-... [Abrogée le 27. 11. 2000]
-
-2 Il transmet aux communes les contributions fédérales allouées pour la protection et l'entretien de
-
-biotopes et pour les mesures de compensation écologique d'importance locale.
-3 ... [Abrogé le 27. 11. 2000]
-
+Les contributions sont échelonnées en fonction de l’importance, au regard de
+la protection de la nature, de la mesure ou de l’objet encouragé par le projet, et
+peuvent représenter jusqu’à 80 pour cent des coûts déterminants ou jusqu’à
+100 pour cent des coûts déterminants de la surveillance des sites marécageux
+par les communes.
 Art. 53
-Dédommagements et indemnités
 
-1 Un dédommagement équitable est convenu en compensation des charges imposées à l'exploitation
+Dédommagements et indemnités dans le cadre de projets
+cantonaux *
+1
+Un dédommagement équitable est convenu en compensation des charges
+imposées à l'exploitation ainsi que des mesures prises en matière d’entretien,
+d’aménagement et de plantation dans le cadre de projets cantonaux. Il
+n'excédera pas le montant des dépenses liées à une exécution judicieuse et
+rationnelle de ces mesures ni le montant des dépenses qui ne sont pas
+couvertes par des recettes ou des contributions de tiers. *
 
-ainsi que des mesures prises en matière d'entretien, d'aménagement et de plantation. Il n'excédera pas le
-montant des dépenses liées à une exécution judicieuse et rationnelle de ces mesures ni le montant des
-dépenses qui ne sont pas couvertes par des recettes ou des contributions de tiers.
-2 Une indemnité équitable est convenue pour les restrictions de l'utilisation. Elle ne doit pas dépasser le
+426.11
 
-manque à gagner causé par la renonciation à des possibilités d'utilisation plus intensives ni être
-compensée par des recettes de remplacement ou des contributions de tiers.
-3 Dédommagements et indemnités sont alloués concurremment lorsque les conditions requises sont
+18
 
-remplies.
-4 Les sommes nécessaires au versement de dédommagements et d'indemnités figurent chaque année au
+2
 
-budget du service compétent de la Direction de l'économie publique dont relève la protection de la nature
-[Teneur du 29. 10. 1997] .
-5 Les dédommagements et les indemnités convenus contractuellement sont adaptés au début de l'année
+Une indemnité équitable est convenue pour les restrictions de l'utilisation. Elle
+ne doit pas dépasser le manque à gagner causé par la renonciation à des
+possibilités d'utilisation plus intensives ni être compensée par des recettes de
+remplacement ou des contributions de tiers.
+3
 
-suivante au renchérissement dès que celui-ci a atteint dix pour cent.
+Dédommagements et indemnités sont alloués concurremment lorsque les
+conditions requises sont remplies.
+4
+
+Les sommes nécessaires au versement de dédommagements et d'indemnités
+figurent chaque année au budget du service compétent de la Direction de
+l'économie publique dont relève la protection de la nature. *
+5
+
+Les dédommagements et les indemnités convenus contractuellement sont
+adaptés au début de l'année suivante au renchérissement dès que celui-ci a
+atteint dix pour cent.
 Art. 54
 Bonifications
-1 Le canton bonifie aux organisations et aux services spécialisés qu'il a mandatés les dépenses liées à
+1
+Le canton bonifie aux organisations et aux services spécialisés qu'il a
+mandatés les dépenses liées à l'accomplissement judicieux et rationnel de
+leurs tâches et non couvertes par des recettes ou des contributions de tiers.
+2
 
-l'accomplissement judicieux et rationnel de leurs tâches et non couvertes par des recettes ou des
-contributions de tiers.
-2 Les bonifications sont fixées par la Direction de l'économie publique dans les limites de ses
-
-compétences financières et par le Conseil-exécutif dans les autres cas.
+Les bonifications sont fixées par la Direction de l'économie publique dans les
+limites de ses compétences financières et par le Conseil-exécutif dans les
+autres cas.
 Art. 55
 Soutien d'organisations
-Le canton peut verser des contributions de soutien uniques ou annuelles à des organisations ou à des
-établissements exerçant une activité en faveur de la protection de la nature.
+1
+Le canton peut verser des contributions de soutien uniques ou annuelles à
+des organisations ou à des établissements exerçant une activité en faveur de
+la protection de la nature.
 Art. 56
 Restitution
-Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] ordonne la restitution
-de contributions de l'Etat obtenues indûment.
-4. Peines
+1
+Le service compétent de la Direction de l'économie publique ordonne la
+restitution de contributions de l'Etat obtenues indûment. *
+
+4 Peines
 Art. 57
 Eléments constitutifs de l'infraction pénale
-1 Est frappé d'une amende de 100 à 50 000 francs [Teneur du 14. 12. 2004] quiconque
-
+1
+Est frappé d'une amende de 100 à 50 000 francs quiconque *
 a
-
-endommage ou détruit une réserve naturelle ou un objet naturel protégé;
-
 b
-
-contrevient à une interdiction ou à une mesure ordonnées en vertu des articles 31, 36 ou 41;
-
 c
 
+endommage ou détruit une réserve naturelle ou un objet naturel protégé;
+contrevient à une interdiction ou à une mesure ordonnées en vertu des
+articles 31, 36 ou 41;
 agit sans être au bénéfice d'une autorisation exigée par la loi;
 
+19
+
+426.11
+
 d
-
-transgresse une autorisation ou
-
 e
 
+transgresse une autorisation ou
 ne satisfait pas à des mesures exécutoires qui lui sont imposées.
+2
+Dans les cas graves, l’amende peut aller jusqu’à 100 000 francs. *
+3
 
-2 Dans les cas graves, l’amende peut aller jusqu’à 100 000 francs. [Teneur du 14. 12. 2004]
-3 Dans les cas de peu de gravité, il est possible de renoncer à toute peine.
+Dans les cas de peu de gravité, il est possible de renoncer à toute peine.
 
 Art. 58
 Prescription
-1 Les infractions visées à l'article 57 se prescrivent par trois ans.
-2 La prescription absolue survient après six ans.
+1
+Les infractions visées à l'article 57 se prescrivent par trois ans.
+2
+
+La prescription absolue survient après six ans.
 
 Art. 59
-
 Dispositions diverses
-1 Lorsque l'acte punissable a été commis dans l'entreprise commerciale d'une personne morale ou d'une
+1
+Lorsque l'acte punissable a été commis dans l'entreprise commerciale d'une
+personne morale ou d'une société en nom collectif ou en commandite, celle-ci
+répond solidairement de l'amende, du gain à restituer, des émoluments et des
+frais.
+2
 
-société en nom collectif ou en commandite, celle-ci répond solidairement de l'amende, du gain à restituer,
-des émoluments et des frais.
-2 Elle jouit des droits de partie dans la procédure pénale.
+Elle jouit des droits de partie dans la procédure pénale.
 
-5. Voies de droit
-Art. 60 [Teneur du 10. 4. 2008]
-Compétence et procédure [Teneur du 10. 4. 2008]
-1 Les décisions rendues en application de la législation sur la protection de la nature sont susceptibles de
+5 Voies de droit
+Art. 60 *
+Compétence et procédure
+1
+Les décisions rendues en application de la législation sur la protection de la
+nature sont susceptibles de recours devant la Direction de l’économie publique.
+2
 
-recours devant la Direction de l’économie publique.
-2 Au surplus, les dispositions de la loi sur la procédure et la juridiction administratives sont applicables.
+Au surplus, les dispositions de la loi sur la procédure et la juridiction
+administratives sont applicables.
+Art. 61 *
+Qualité pour recourir des communes et des organisations *
+1
+Ont également qualité pour recourir contre les décisions concernant des
+mesures provisoires, des autorisations, des dérogations, la saisie, le
+rétablissement de l’état conforme à la loi ou la réparation du dommage les
+autorités communales compétentes et les organisations privées visées à
+l’article 40a LC1).
 
-Art. 61 [Teneur du 28. 1. 2009]
-Qualité pour recourir des communes et des organisations [Teneur du 10. 4. 2008]
-Ont également qualité pour recourir contre les décisions concernant des mesures provisoires, des
-autorisations, des dérogations, la saisie, le rétablissement de l’état conforme à la loi ou la réparation du
-dommage les autorités communales compétentes et les organisations privées visées à l’article 40a LC
-[RSB 721.0] .
-6. Exécution
+6 Exécution
 Art. 62
+1
 Le Conseil-exécutif édicte les prescriptions d'exécution nécessaires.
-7. Dispositions transitoires et finales
+
+1)
+
+RSB 721.0
+
+426.11
+
+20
+
+7 Dispositions transitoires et finales
 Art. 63
 Droit applicable
-1 Les procédures pendantes lors de l'entrée en vigueur de la présente loi sont liquidées selon le nouveau
+1
+Les procédures pendantes lors de l'entrée en vigueur de la présente loi sont
+liquidées selon le nouveau droit par l'autorité compétente selon l'ancien droit.
+2
 
-droit par l'autorité compétente selon l'ancien droit.
-2 Le régime des compétences prévu par le nouveau droit s'applique à la procédure de recours.
-
+Le régime des compétences prévu par le nouveau droit s'applique à la
+procédure de recours.
 Art. 64
 Entrée en vigueur
+1
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Art. 65
 Modification d'un texte législatif
-Avec l'entrée en vigueur du présent texte, la loi du 27 août 1981 instituant des contributions à l'exploitation
-[Abrogée par L cantonale du 16. 6. 1997 sur l'agriculture; RSB 910.1] est modifiée comme suit:
-
+1
+Avec l'entrée en vigueur du présent texte, la loi du 27 août 1981 instituant des
+contributions à l'exploitation2) est modifiée comme suit:
 Art. 66
 Adaptation de prescriptions et de plans
-1 Les prescriptions et les plans des communes et des régions seront, si nécessaire, adaptés aux
+1
+Les prescriptions et les plans des communes et des régions seront, si
+nécessaire, adaptés aux dispositions de la présente loi lors de la prochaine
+révision complète du plan d'aménagement local.
+2
 
-dispositions de la présente loi lors de la prochaine révision complète du plan d'aménagement local.
-2 L'article 146 de la loi sur les constructions [RSB 721.0] s'applique par analogie à la procédure.
+L'article 146 de la loi sur les constructions 3) s'applique par analogie à la
+procédure.
 
-Berne, 15 septembre 1992
+Berne, le 15 septembre 1992
+
 Au nom du Grand Conseil,
 la présidente: Zbinden
 le vice-chancelier: Krähenbühl
-ACE no 3993 du 17 novembre 1993:
+
+ACE n° 3993 du 17 novembre 1993:
 entrée en vigueur le 1er janvier 1994
 
-Appendice
-15.9.1992 L
-BL 1993/6; en vigueur dès le 1. 1. 1994
-Modifications
-21.6.1995 L
-ROB 95–110 (art. 72); L sur la pêche; en vigueur dès le 1. 1. 1996
-18.6.1997 L
-ROB 97–130 (III.); L sur les constructions; en vigueur dès le 1. 1. 1998
-29.10.1997 O
-ROB 97–94; en vigueur dès le 1. 1. 1998
-27.11.2000 L
-ROB 01–48 (art. 53); L sur la péréquation financière et la compensation des charges (LPFC); en vigueur
-dès le 1. 1. 2002
-25.3.2002 L
-ROB 02–68 (art. 36); L sur la chasse et la protection de la faune sauvage (LCh); en vigueur dès le 1. 5.
-2003 [ACE n o 547 du 26. 2. 2003 (ROB 03–33)]
-14.12.2004 L
-ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
-10.4.2008 L
-ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
-28.1.2009 L
-ROB 09–64 (II.); L sur les constructions (LC); en vigueur dès le 1. 9. 2009
-24.3.2010 L
-ROB 10–75 (II.); L sur les communes (LCo); en vigueur dès le 1. 11. 2010
+2)
+3)
+
+Abrogée par L cantonale du 16. 6. 1997 sur l'agriculture; RSB 910.1
+RSB 721.0
+
+21
+
+426.11
+
+Tableau des modifications par date de décision
+Décision
+15.09.1992
+21.06.1995
+18.06.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+27.11.2000
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+14.12.2004
+14.12.2004
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+
+Entrée en
+vigueur
+01.01.1994
+01.01.1996
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.2002
+01.05.2003
+01.05.2003
+01.05.2003
+01.05.2003
+01.05.2003
+01.05.2003
+01.01.2007
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+Art. 17 al. 1
+Art. 52
+Art. 11 al. 3
+Art. 12 al. 1, c
+Art. 15
+Art. 15 al. 1
+Art. 15 al. 3
+Art. 22 al. 2
+Art. 24 al. 3
+Art. 26 al. 1
+Art. 27 al. 2
+Art. 31 al. 4
+Art. 32 al. 1
+Art. 33 al. 1
+Art. 34 al. 1
+Art. 35 al. 1
+Art. 35 al. 2
+Art. 35 al. 3
+Art. 36 al. 4
+Art. 37 al. 1
+Art. 41 al. 3
+Art. 42 al. 1
+Art. 43 al. 1
+Art. 44 al. 3
+Art. 53 al. 4
+Art. 56 al. 1
+Art. 52
+Art. 15 al. 3, i
+Art. 17 al. 1, a
+Art. 17 al. 1, b
+Art. 17 al. 1, c
+Art. 17 al. 1, d
+Art. 17 al. 3
+Art. 57 al. 1
+Art. 57 al. 2
+Art. 12 al. 1, a
+Art. 13
+Art. 14 al. 2
+Art. 15 al. 3, a
+Art. 19 al. 4
+
+première version
+introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
+modifié
+modifié
+
+1993 d 5 | f 6
+95-110
+97-130
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+01-48
+02-68
+02-68
+02-68
+02-68
+02-68
+02-68
+06-129
+06-129
+08-109
+08-109
+08-109
+08-109
+08-109
+
+426.11
+Décision
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+28.01.2009
+28.01.2009
+24.03.2010
+23.11.2011
+23.11.2011
+23.11.2011
+
+22
+Entrée en
+vigueur
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.09.2009
+01.09.2009
+01.11.2010
+01.01.2013
+01.01.2013
+01.01.2013
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 38 al. 2, a
+Art. 38 al. 3
+Art. 39
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 40
+Art. 43 al. 1
+Art. 48
+Art. 60
+Art. 61
+Art. 38 al. 2, b
+Art. 61
+Art. 37 al. 2
+Art. 52
+Art. 53
+Art. 53 al. 1
+
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+09-64
+09-64
+10-75
+12-29
+12-29
+12-29
+
+23
+
+426.11
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+Art. 11 al. 3
+Art. 12 al. 1, a
+Art. 12 al. 1, c
+Art. 13
+Art. 14 al. 2
+Art. 15
+Art. 15 al. 1
+Art. 15 al. 3
+Art. 15 al. 3, a
+Art. 15 al. 3, i
+Art. 17 al. 1
+Art. 17 al. 1, a
+Art. 17 al. 1, b
+Art. 17 al. 1, c
+Art. 17 al. 1, d
+Art. 17 al. 3
+Art. 19 al. 4
+Art. 22 al. 2
+Art. 24 al. 3
+Art. 26 al. 1
+Art. 27 al. 2
+Art. 31 al. 4
+Art. 32 al. 1
+Art. 33 al. 1
+Art. 34 al. 1
+Art. 35 al. 1
+Art. 35 al. 2
+Art. 35 al. 3
+Art. 36 al. 4
+Art. 37 al. 1
+Art. 37 al. 2
+Art. 38 al. 2, a
+Art. 38 al. 2, b
+Art. 38 al. 3
+Art. 39
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 40
+Art. 41 al. 3
+Art. 42 al. 1
+
+15.09.1992
+29.10.1997
+10.04.2008
+29.10.1997
+10.04.2008
+10.04.2008
+29.10.1997
+29.10.1997
+29.10.1997
+10.04.2008
+25.03.2002
+21.06.1995
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+10.04.2008
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+24.03.2010
+10.04.2008
+28.01.2009
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+29.10.1997
+29.10.1997
+
+Entrée en
+vigueur
+01.01.1994
+01.01.1998
+01.01.2009
+01.01.1998
+01.01.2009
+01.01.2009
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.2009
+01.05.2003
+01.01.1996
+01.05.2003
+01.05.2003
+01.05.2003
+01.05.2003
+01.05.2003
+01.01.2009
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.11.2010
+01.01.2009
+01.09.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.1998
+01.01.1998
+
+Modification
+
+Référence ROB
+
+première version
+modifié
+abrogé
+modifié
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+1993 d 5 | f 6
+97-94
+08-109
+97-94
+08-109
+08-109
+97-94
+97-94
+97-94
+08-109
+02-68
+95-110
+02-68
+02-68
+02-68
+02-68
+02-68
+08-109
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+97-94
+10-75
+08-109
+09-64
+08-109
+08-109
+08-109
+08-109
+08-109
+97-94
+97-94
+
+426.11
+
+24
+
+Elément
+
+Décision
+
+Art. 43 al. 1
+Art. 43 al. 1
+Art. 44 al. 3
+Art. 48
+Art. 52
+Art. 52
+Art. 52
+Art. 53
+Art. 53 al. 1
+Art. 53 al. 4
+Art. 56 al. 1
+Art. 57 al. 1
+Art. 57 al. 2
+Art. 60
+Art. 61
+Art. 61
+
+29.10.1997
+10.04.2008
+29.10.1997
+10.04.2008
+18.06.1997
+27.11.2000
+23.11.2011
+23.11.2011
+23.11.2011
+29.10.1997
+29.10.1997
+14.12.2004
+14.12.2004
+10.04.2008
+10.04.2008
+28.01.2009
+
+Entrée en
+vigueur
+01.01.1998
+01.01.2009
+01.01.1998
+01.01.2009
+01.01.1998
+01.01.2002
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.1998
+01.01.1998
+01.01.2007
+01.01.2007
+01.01.2009
+01.01.2009
+01.09.2009
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+
+97-94
+08-109
+97-94
+08-109
+97-130
+01-48
+12-29
+12-29
+12-29
+97-94
+97-94
+06-129
+06-129
+08-109
+08-109
+09-64
