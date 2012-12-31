@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.651"
 title: "Verordnung über den Religionsunterricht an den Kantonsschulen"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/77320/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/77322/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15513"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über den
 Religionsunterricht an den
 Kantonsschulen
-Vom 27. April 1973 (Stand 1. August 2002)
+Vom 27. April 1973 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 3 des Gesetzes über die Kantonsschule vom 29. August
@@ -54,8 +54,8 @@ Die Verfügung des Rektors über das Gesuch ist dem Gesuchsteller zu eröffnen. 
 Gesuchsteller
 1
 Für Schüler, die das sechzehnte Altersjahr noch nicht vollendet haben, hat
-der Inhaber der elterlichen oder vormundschaftlichen Gewalt das Gesuch
-zu stellen.
+deren gesetzliche Vertretung das Gesuch zu stellen.*
+
 1)
 
 BGS 414.111.
@@ -66,7 +66,7 @@ GS 86, 133
 
 414.651
 Schüler, die das sechzehnte Altersjahr vollendet haben, stellen das Gesuch
-selbst. Der Rektor gibt dem Inhaber der Gewalt im Sinne einer Orientierung von der Dispensation Kenntnis.
+selbst. Der Rektor gibt der gesetzlichen Vertretung im Sinne einer Orientierung von der Dispensation Kenntnis.*
 2
 
 § 4
@@ -104,12 +104,12 @@ Altersjahr vollendet.
 2
 Dispensationen nach § 3 Absatz 2 gelten jeweils für ein Schuljahr. Für das
 folgende Schuljahr ist ein neues Gesuch zu stellen. Die Verlängerung der
-Dispensation ist dem Inhaber der elterlichen oder vormundschaftlichen Gewalt nicht mitzuteilen.
+Dispensation ist der gesetzlichen Vertretung des Schülers nicht mitzuteilen.*
 § 8
 Orientierung
 1
 Die Rektoren sorgen dafür, dass Eltern und Schüler in angemessener Weise über die Dispensationsordnung orientiert werden. Die Orientierung ist
-insbesondere vorzunehmen für Schüler, die neu in die Kantonsschule eintreten, und für solche, die vor der Vollendung des sechzehnten Altersjahres stehen.
+insbesondere vorzunehmen für Schüler, die neu in die Kantonsschule eintreten, und für solche, die vor der Vollendung des sechzehnten Altersjah res stehen.
 § 9*
 Weiterzug
 1
@@ -141,13 +141,16 @@ Diese Verordnung tritt am 16. April 1973 in Kraft.
 3
 
 414.651
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 08.09.1981
 23.06.1998
 23.06.1998
 23.06.1998
 17.06.2002
+03.09.2012
+03.09.2012
+03.09.2012
 
 4
 
@@ -157,6 +160,9 @@ Inkrafttreten
 01.08.1998
 01.08.1998
 01.08.2002
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
 §9
@@ -164,6 +170,9 @@ Element
 § 1bis
 § 9bis
 § 1 Abs. 1, b)
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 7 Abs. 2
 
 Änderung
 totalrevidiert
@@ -171,16 +180,24 @@ totalrevidiert
 eingefügt
 eingefügt
 aufgehoben
+geändert
+geändert
+geändert
 
 GS Fundstelle
--
+GS 2012, 55
+GS 2012, 55
+GS 2012, 55
 
 414.651
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 §1
 § 1 Abs. 1, b)
 § 1bis
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 7 Abs. 2
 §9
 § 9bis
 
@@ -188,6 +205,9 @@ Beschluss
 23.06.1998
 17.06.2002
 23.06.1998
+03.09.2012
+03.09.2012
+03.09.2012
 08.09.1981
 23.06.1998
 
@@ -195,6 +215,9 @@ Inkrafttreten
 01.08.1998
 01.08.2002
 01.08.1998
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.1982
 01.08.1998
 
@@ -202,10 +225,16 @@ Inkrafttreten
 totalrevidiert
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
 totalrevidiert
 eingefügt
 
 GS Fundstelle
+GS 2012, 55
+GS 2012, 55
+GS 2012, 55
 -
 
 5
