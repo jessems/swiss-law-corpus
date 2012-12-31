@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.08"
 title: "Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et des sanctions disciplinaires"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/172363/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/172365/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31138"
 format: "pdf"
 ---
@@ -106,13 +106,12 @@ lieu en dehors du service.
 Art. 6 Organisation et rattachement
 1 Pour atteindre les objectifs fixés par l'exécution de la sanction pénale, les établissements disposent d'une direction, de personnel de surveillance, social, éducatif et administratif.
 2 Les établissements peuvent également bénéficier de l'appui de personnel thérapeutique, social et médical externe.
-3 Les établissements sont rattachés au service des établissements de détention et des peines alternatives (ci-après : service) qui est placé sous l'autorité du directeur de l'office
-pénitentiaire.
+3 Les établissements sont placés sous l'autorité du directeur général de l'office cantonal de la détention. (4)
 Art. 7 Buts des établissements
 1 Les établissements ont notamment pour but d'améliorer le comportement de la personne détenue et de lui permettre d'établir au point de vue social et professionnel des liens
 indispensables à sa réinsertion, afin de prévenir la récidive.
-
 2 Les établissements qui pratiquent la semi-détention ont pour but de maintenir, dans la mesure du possible, les relations sociales et professionnelles de la personne détenue et de lui
+
 assurer un accompagnement adéquat.
 Art. 8 Plan d'exécution de la sanction pénale ou à titre anticipé
 Les établissements élaborent un plan d'exécution de la sanction pénale en fonction de la forme d'exécution décidée et de la durée de la peine.
@@ -120,7 +119,7 @@ Art. 9 Autorité de placement et gestion des entrées
 1 Les autorités de placement sont désignées par les cantons auxquels incombe l'exécution du jugement ou de la décision. Le service de l'application des peines et mesures (ci-après :
 service placeur) est l'autorité de placement du canton de Genève.
 2 Les autorités de placement décident de la forme d'exécution.
-3 Le directeur du service gère les entrées. Il peut déléguer cette tâche au directeur de l'établissement.
+3 Le service placeur gère les entrées. (4)
 Art. 10 Informations à l'autorité de placement
 1 Le directeur de l'établissement porte à la connaissance du service placeur les informations et pièces susceptibles d'être transmises au Ministère public pour requérir une décision du
 Tribunal d'application des peines et des mesures ou pouvant justifier une modification de la forme d'exécution.(2)
@@ -133,14 +132,16 @@ Art. 12 Libération
 1 A l'expiration de la validité de l'écrou, le directeur de l'établissement a l'obligation de libérer la personne détenue, à moins que celle-ci ne soit retenue pour une autre cause.
 2 Hormis le cas prévu à l'alinéa 1, la libération d'une personne détenue ne peut avoir lieu que sur l'ordre écrit et signé de l'autorité compétente.
 Art. 13 Volontaires
-1 Avec l'accord du directeur du service et à titre exceptionnel, les établissements peuvent prolonger temporairement le séjour des personnes qui en font la demande et qui ont déjà été
-placées dans le cadre de l'exécution d'une sanction pénale.
+1 Avec l'accord du directeur général de l'office cantonal de la détention et à titre exceptionnel, les établissements peuvent prolonger temporairement le séjour des personnes qui en font
+la demande et qui ont déjà été placées dans le cadre de l'exécution d'une sanction pénale.(4)
 2 Le présent règlement s'applique par analogie à ces personnes.
-Art. 14 Garde d'enfant
-Un parent détenu peut être autorisé à garder son enfant au sein de l'établissement selon les modalités fixées par le directeur du service, sur préavis du directeur de l'établissement.
+Art. 14(4) Garde d'enfant
+Un parent détenu peut être autorisé à garder son enfant au sein de l'établissement selon les modalités fixées par le directeur général de l'office cantonal de la détention, sur préavis du
+directeur de l'établissement.
 Art. 15 Personnes étrangères à l'établissement
-1 Sous réserve des visites officielles et des cas prévus par le présent règlement, l'accès à l'établissement est interdit aux personnes qui lui sont étrangères. Exceptionnellement, les
-personnes en mesure de faire valoir un intérêt légitime peuvent être autorisées par le directeur de l'office pénitentiaire ou le directeur du service à visiter l'établissement.
+1 Sous réserve des visites officielles et des cas prévus par le présent règlement, l'accès à l'établissement est interdit aux personnes qui lui sont étrangères. Exceptionnellement, le
+directeur général de l'office cantonal de la détention ou le directeur de l'établissement peuvent autoriser une personne en mesure de justifier d'un intérêt légitime à visiter
+l'établissement.(4)
 2 Toute personne admise à pénétrer dans l'établissement doit justifier de son identité et se conformer aux prescriptions en vigueur dans l'établissement.
 Art. 16 Publicité du règlement
 1 Dans chaque chambre ou cellule, un exemplaire du présent règlement est à disposition des personnes détenues. Celui-ci est affiché dans l'établissement.
@@ -151,8 +152,8 @@ Titre II Régime de la détention
 Chapitre I Autorités compétentes
 Art. 17 Compétences
 1 Le directeur de l'établissement est l'autorité de décision ordinaire en matière de gestion des établissements.
-2 Le directeur du service placeur est l'autorité de décision ordinaire en matière d'exécution des peines et des mesures. Les autorités de placement des autres canton informent le
-directeur du service au sujet des autorités compétentes pour l'exécution des peines et des mesures.
+2 Le directeur du service placeur est l'autorité de décision ordinaire en matière d'exécution des peines et des mesures. Les autorités de placement des autres cantons informent le
+directeur général de l'office cantonal de la détention au sujet des autorités compétentes pour l'exécution des peines et des mesures.(4)
 3 Les compétences de la commission visée aux articles 62d, alinéa 2, et 75a du code pénal suisse sont réservées.
 
 Chapitre II Inventaire et locaux
@@ -186,8 +187,8 @@ Chapitre IV Service médical
 Art. 24 Service médical
 1 Sur demande, la personne détenue est autorisée à consulter un médecin. Le directeur de l'établissement peut contraindre une personne détenue à se soumettre à un contrôle médical,
 dans l'intérêt de celle-ci, des autres personnes détenues et du personnel.
-2 Les établissements bénéficient des services d'une unité mobile de médecine pénitentiaire ou d'un service médical sur site.
 
+2 Les établissements bénéficient des services d'une unité mobile de médecine pénitentiaire ou d'un service médical sur site.
 3 En cas d'urgence ou de nécessité, la personne détenue peut être transférée dans un établissement hospitalier. Elle bénéficie alors du régime ordinaire des patients ou est placée, par
 nécessité, au quartier cellulaire de l'Hôpital cantonal. Est réservé l'article 92 du code pénal suisse.
 4 Lorsqu'elles consomment des médicaments, les personnes détenues en informent le personnel. En règle générale, les médicaments ne peuvent être conservés en chambre ou en
@@ -221,10 +222,7 @@ Montfleury et une fois par semaine aux établissements de Favra et de la Brenaz.
 5 Le directeur de l'établissement, sous sa responsabilité, fait tenir à jour un registre des visites.
 Art. 31 Correspondance et colis
 1 La correspondance et les colis peuvent être ouverts par le directeur de l'établissement ou le personnel, en cas de doute quant à leur contenu.
-
-2 L'examen du contenu de la
-
-correspondance et des écrits de l'avocat n'est pas permis.
+2 L'examen du contenu de la correspondance et des écrits de l'avocat n'est pas permis.
 Art. 32 Téléphone
 1 Les appels téléphoniques sont autorisés pendant les heures fixées par le directeur de l'établissement. L'utilisation du téléphone portable est interdite pour les personnes détenues
 placées en exécution ordinaire.
@@ -262,15 +260,15 @@ Le prix de pension et la participation de la personne condamnée aux frais d'ex�
 
 Chapitre IX Activités professionnelles, culturelles ou sportives
 Art. 41 Activités diverses – plan d'exécution de la sanction pénale
-1 Le directeur de l'établissement peut organiser des activités professionnelles, culturelles ou sportives avec l'accord du service.
+1 Le directeur de l'établissement peut organiser des activités professionnelles, culturelles ou sportives avec l'accord du directeur général de l'office cantonal de la détention. (4)
 2 Les personnes détenues ont la faculté de participer, à l'extérieur, à des activités semblables, dans un cadre adapté et reconnu par l'établissement. Celles-ci peuvent faire l'objet, en
 tout temps, d'un contrôle par le directeur de l'établissement ou le personnel.
 
 Chapitre X Discipline et sanctions
-Art. 42 Devoir général
-Les personnes détenues ont l'obligation de respecter les dispositions du présent règlement, les instructions du directeur de l'office pénitentiaire, du directeur du service, ainsi que les
 
-ordres du directeur de l'établissement et du personnel.
+Art. 42(4) Devoir général
+Les personnes détenues ont l'obligation de respecter les dispositions du présent règlement, les instructions du directeur général de l'office cantonal de la détention, ainsi que les ordres
+du directeur de l'établissement et du personnel.
 Art. 43 Attitude de la personne détenue
 La personne détenue doit observer une attitude correcte à l'égard du personnel, des autres personnes détenues et des tiers.
 Art. 44 Actes prohibés
@@ -298,29 +296,26 @@ gravité de l'infraction, lui est infligée.
 2 Avant le prononcé de la sanction, la personne détenue doit être informée des faits qui lui sont reprochés et être entendue. Elle peut s'exprimer oralement ou par écrit.
 3 Le directeur de l'établissement est compétent pour prononcer :
 a) un avertissement écrit;
-b) la suppression, complète ou partielle, pour 15 jours au plus, des autorisations de sortie, des loisirs, des visites et de la possibilité de disposer des ressources financières;
-c) l'amende jusqu'à 300 F;
-d) les arrêts pour 3 jours au plus.
-4 Le directeur du service est compétent pour prononcer :
-a) les sanctions prévues à la lettre b de l'alinéa 3 pour une durée maximum de 3 mois;
-b) l'amende jusqu'à 1 000 F;
-c) les arrêts jusqu'à 5 jours.
-5 Le directeur de l'office pénitentiaire est compétent pour prononcer les arrêts jusqu'à 10 jours.
-6 Les sanctions prévues respectivement aux alinéas 3, lettres a, b, c et d, et 4, lettres a, b et c, peuvent être cumulées.
-7 Les arrêts peuvent être exécutés dans un autre établissement.
-8 Le directeur de l'établissement, sous sa responsabilité, fait tenir à jour un registre des sanctions infligées.
-9 Est réservée l'application des dispositions pénales en cas de crime, délit ou contravention.
+b) la suppression, complète ou partielle, pour une durée maximum de 3 mois, des autorisations de sortie, des loisirs, des visites et de la possibilité de disposer des ressources
+financières;
+c) l'amende jusqu'à 1 000 F;
+d) les arrêts pour 5 jours au plus. (4)
+4 Le directeur général de l'office cantonal de la détention est compétent pour prononcer les arrêts jusqu'à 10 jours. (4)
+5 Les sanctions prévues à l’alinéa 3, lettres a, b, c et d, peuvent être cumulées. (4)
+6 Les arrêts peuvent être exécutés dans un autre établissement. (4)
+7 Le directeur de l'établissement, sous sa responsabilité, fait tenir à jour un registre des sanctions infligées. (4)
+8 Est réservée l'application des dispositions pénales en cas de crime, délit ou contravention. (4)
 
 Titre III Droit de plainte et recours
 Art. 47 Observations
 1 Lorsqu'une personne détenue a une requête ou une remarque à présenter, elle s'adresse au directeur de l'établissement, verbalement ou par écrit.
-2 Si un différend subsiste, le directeur, transmet les requêtes et remarques au directeur du service.
-Art. 48 Pétitions, plaintes et dénonciations
-En tout temps, la personne détenue peut adresser, sous pli fermé, une pétition, une plainte ou une dénonciation au directeur de l'établissement, au directeur du service, à l'autorité de
-placement, au directeur de l'office pénitentiaire, au chef du département, à la commission des visiteurs officiels du Grand Conseil ou à toute autre autorité.
+2 Si un différend subsiste, le directeur de l’établissement transmet les requêtes et remarques au directeur général de l'office cantonal de la détention. (4)
+Art. 48(4) Pétitions, plaintes et dénonciations
+En tout temps, la personne détenue peut adresser, sous pli fermé, une pétition, une plainte ou une dénonciation au directeur de l'établissement, à l'autorité de placement, au directeur
+général de l'office cantonal de la détention, au chef du département, à la commission des visiteurs officiels du Grand Conseil ou à toute autre autorité.
 Art. 49 Recours
 1 Le Ministère public et la personne condamnée peuvent recourir auprès de la chambre pénale d’appel et de révision de la Cour de justice contre les décisions prises par le directeur de
-l'établissement, le directeur du service et le directeur de l'office pénitentiaire en matière d'exécution des peines et des mesures ainsi que de sanctions disciplinaires.(2)
+l'établissement, le directeur général de l'office cantonal de la détention en matière d'exécution des peines et des mesures ainsi que de sanctions disciplinaires.(4)
 2 Le délai de recours est de 30 jours à partir de la notification de la décision.
 3 Toute décision indique le délai et l'autorité de recours.
 4 Le recours n'a d'effet suspensif que si le président de la chambre le décide.
@@ -342,9 +337,9 @@ Art. 52 Régime concordataire
 2 Elles s'appliquent par analogie aux placements décidés par les autorités compétentes des cantons non concordataires ou dans les établissements non concordataires.
 
 Titre VI Dispositions finales et transitoires
-Art. 53 Instructions complémentaires et ordres de service
-1 Le directeur de l'office pénitentiaire et le directeur du service édictent, sur la base du présent règlement, les instructions complémentaires nécessaires.
-2 Les ordres de service des directeurs des établissements sont soumis à l'approbation du directeur du service et du directeur de l'office pénitentiaire.
+Art. 53(4) Instructions complémentaires et ordres de service
+1 Le directeur général de l'office cantonal de la détention édicte, sur la base du présent règlement, les instructions complémentaires nécessaires.
+2 Les ordres de service ou directives des directeurs des établissements sont soumis à l'approbation du directeur général de l'office cantonal de la détention.
 Art. 54 Clause abrogatoire
 Les règlements suivants sont abrogés :
 a) le règlement relatif aux établissements d'exécution de peines de courte durée, de fin de peine et de semi-détention, du 29 mai 1996;
@@ -380,11 +375,15 @@ Entrée en vigueur
 14.04.2011
 
 03.09.2012
+19.12.2012
 
 03.09.2012
+01.01.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (26/1)
 2. n.t. : 6°cons., 8°cons., 10/1, 49/1, 49/5;
 a. : 9°cons.
 3. n.t. : rectification selon 7C/1, B 2 05 (26/1)
+4. n.t. : 6/3, 9/3, 13/1, 14, 15/1, 17/2, 41/1, 42, 46/3, 46/4, 46/5, 47/2, 48, 49/1, 53;
+a. : 46/6 (d. : 46/7-9 >> 46/6-8)
