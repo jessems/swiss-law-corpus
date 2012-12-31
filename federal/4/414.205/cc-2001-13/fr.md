@@ -4,8 +4,8 @@ sr: "414.205"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/13"
 title: "Convention du 14 décembre 2000 entre la Confédération et les cantons universitaires sur la coopération dans le domaine des hautes écoles universitaires"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/13/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-13-20010101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/13/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-13-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Convention
 entre la Confédération et les cantons universitaires
 sur la coopération dans le domaine des hautes écoles
 universitaires
-du 4 décembre 2000 (Etat le 16 janvier 2001)
+du 14 décembre 2000 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu la loi du 8 octobre 1999 sur l’aide aux universités (LAU)1,
@@ -107,6 +107,7 @@ assurer la comparabilité des coûts, des prestations et des filières d’étud
 
 3 Ils appliquent ce faisant le principe de l’unité de l’enseignement et de la recherche.
 4 Ils encouragent la coopération entre les hautes écoles universitaires, en particulier
+
 pour répondre à des besoins d’importance nationale.
 
 Section 2
@@ -128,27 +129,38 @@ Composition
 
 1 Sont membres de la Conférence universitaire suisse:
 
+3
+4
+
+2
+
 a.
 
 les directeurs de l’instruction publique des cantons universitaires;
 
 b.
 
-deux directeurs de l’instruction publique de cantons non universitaires, désignés par la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP);
+deux directeurs de l’instruction publique de cantons non universitaires, désignés par la Conférence suisse des directeurs cantonaux de l’instruction
+publique (CDIP);
 
 c.
 
-le secrétaire d’Etat à la science et à la recherche;
+le secrétaire d’Etat à la formation, à la recherche et à l’innovation4;
 
 d.
 
 le président du Conseil des EPF.
 
+RS 414.23
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+Coopération dans le domaine des hautes écoles universitaires
+
+414.205
+
 2 Participent aux séances avec voix consultative:
-
-3
-
-2
 
 a.
 
@@ -156,26 +168,23 @@ le président de la Conférence des recteurs;
 
 b.
 
-le directeur de l’Office fédéral de l’éducation et de la science;
+le vice-directeur du domaine éducation du Secrétariat d’Etat à la formation,
+à la recherche et à l’innovation;
 
 c.
 
-le directeur de l’Office fédéral de la formation professionnelle et de la technologie.
-RS 414.23
-
-Coopération dans le domaine des hautes écoles universitaires
-
-414.205
+…5
 
 3 En fonction de l’ordre du jour, d’autres personnes peuvent être invitées à participer
+
 aux séances avec voix consultative.
 4 La Conférence universitaire suisse désigne l’un de ses membres à sa présidence et
 
 un autre à sa vice-présidence. Si la présidence est assurée par un représentant des
 cantons, la vice-présidence revient à un représentant de la Confédération et inversement.
 5 La durée du mandat du président est de deux ans. Une réélection pour la période
-suivante est exclue.
 
+suivante est exclue.
 Art. 6
 
 Compétences et tâches
@@ -209,8 +218,9 @@ f.
 édicte des directives relatives à la valorisation des connaissances acquises
 par la recherche.
 
-2 Elle émet des recommandations à l’adresse de la Confédération et des cantons universitaires:
+2 Elle émet des recommandations à l’adresse de la Confédération et des cantons uni-
 
+versitaires:
 a.
 
 sur la collaboration dans le domaine des hautes écoles universitaires;
@@ -228,12 +238,22 @@ universitaires.
 
 a.
 
+5
+
 les parties à la convention;
+
+Cette disp. est sans objet à partir du 1er janv. 2013.
+
+3
+
+414.205
+
+Haute école
 
 b.
 
 la Commission de l’Accord intercantonal universitaire selon l’art. 16 de
-l’Accord intercantonal universitaire du 20 février 19974;
+l’Accord intercantonal universitaire du 20 février 19976;
 
 c.
 
@@ -244,17 +264,7 @@ la CDIP.
 universitaire suisse, en particulier:
 a.
 
-4
-
 les instances dirigeantes des hautes écoles universitaires;
-
-RS 414.23
-
-3
-
-414.205
-
-Haute école
 
 b.
 
@@ -299,28 +309,40 @@ Accréditation d’institutions universitaires et de filières d’études
 1 La Conférence universitaire suisse accrédite des institutions universitaires privées
 
 ou publiques ou certaines de leurs filières d’études sur demande des institutions
-concernées et sur la base d’un examen de la qualité de l’enseignement et de la recherche.
+concernées et sur la base d’un examen de la qualité de l’enseignement et de la
+recherche.
 2 Elle définit la procédure d’accréditation d’institutions et de filières d’études sur
-proposition de l’organe d’accréditation et d’assurance qualité (art. 18 à 23).
 
+proposition de l’organe d’accréditation et d’assurance qualité (art. 18 à 23).
 Art. 8
 
 Décisions
 
 1 Chaque membre de la Conférence universitaire suisse dispose d’une voix.
-2 Les décisions au sens de l’art. 5, al. 4, et 6, al. 1, let. a et c à f, sont prises à la ma-
+2 Les décisions au sens de l’art. 5, al. 4, et 6, al. 1, let. a et c à f, sont prises à la
 
-jorité qualifiée des deux tiers des voix de l’ensemble des membres. Ces décisions
+majorité qualifiée des deux tiers des voix de l’ensemble des membres. Ces décisions
 sont valables dans la mesure où les membres de la Conférence universitaire suisse
-qui les ont approuvées représentent plus de la moitié des étudiants immatriculés
-dans les hautes écoles universitaires représentées à la Conférence universitaire
-suisse.
+qui les ont approuvées représentent plus de la moitié des étudiants immatriculés dans
+les hautes écoles universitaires représentées à la Conférence universitaire suisse.
 3 Les décisions au sens de l’art. 6, al. 1, let. b, sont prises à la majorité simple des
+
 voix de l’ensemble des membres. Elles doivent en outre être approuvées par les
 membres qui contribuent financièrement aux projets.
-4 Les autres décisions sont prises à la majorité simple des voix de l’ensemble des
-membres. En cas d’égalité des voix, le président tranche.
 
+6
+
+4
+
+RS 414.23
+
+Coopération dans le domaine des hautes écoles universitaires
+
+414.205
+
+4 Les autres décisions sont prises à la majorité simple des voix de l’ensemble des
+
+membres. En cas d’égalité des voix, le président tranche.
 Art. 9
 
 Voies de droit
@@ -329,34 +351,36 @@ Voies de droit
 
 d, peuvent faire l’objet d’un recours auprès d’une instance d’arbitrage.
 2 L’instance d’arbitrage se compose de trois membres. Le Département fédéral de
+
 justice et police et la Conférence des départements cantonaux de justice désignent
-
-4
-
-Coopération dans le domaine des hautes écoles universitaires
-
-414.205
-
 chacun un membre, qui désignent eux-mêmes le troisième membre. La durée du
 mandat est de quatre ans. Il peut être renouvelé une fois.
-3 L’instance d’arbitrage s’organise elle-même; le secrétariat est assuré par son président.
-4 Pour le reste, la procédure devant l’instance d’arbitrage est régie par la loi fédérale
-du 20 décembre 1968 sur la procédure administrative5.
-5 Les décisions de l’instance d’arbitrage peuvent être contestées auprès du Tribunal
-fédéral par un recours de droit administratif, conformément à l’art. 98, let. e, de la
-loi fédérale d’organisation judiciaire du 16 décembre 19436.
+3 L’instance d’arbitrage s’organise elle-même; le secrétariat est assuré par son prési-
 
+dent.
+4 Pour le reste, la procédure devant l’instance d’arbitrage est régie par la loi fédérale
+
+du 20 décembre 1968 sur la procédure administrative7.
+5 Les décisions de l’instance d’arbitrage peuvent être contestées auprès du Tribunal
+
+fédéral par un recours de droit administratif, conformément à l’art. 98, let. e, de la
+loi fédérale d’organisation judiciaire du 16 décembre 19438.
 Art. 10
 
 Collaboration avec le domaine des hautes écoles spécialisées
 
-1 La Conférence universitaire suisse collabore avec les organes nationaux du do-
+1 La
 
-maine des hautes écoles spécialisées.
+Conférence universitaire suisse collabore avec les organes nationaux du
+domaine des hautes écoles spécialisées.
+
 2 Elle émet en collaboration avec ces organes des recommandations sur le passage
 
 des hautes écoles spécialisées aux hautes écoles universitaires et inversement.
 3 Elle encourage:
+
+7
+8
 
 a.
 
@@ -373,6 +397,27 @@ l’application du système des crédits;
 d.
 
 les mécanismes communs d’assurance qualité.
+
+RS 172.021
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
+ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
+1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
+art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
+ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
+2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
+894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
+annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
+2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
+ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la loi du 17 juin 2005 sur le Tribunal fédéral (RS 173.110).
+
+5
+
+414.205
+
+Haute école
 
 Section 3
 
@@ -401,19 +446,7 @@ les présidents des Ecoles polytechniques fédérales.
 
 2 Pour le reste, la Conférence des recteurs se constitue elle-même.
 
-5
-6
-
-RS 172.021
-RS 173.110
-
-5
-
-414.205
-
 Art. 13
-
-Haute école
 
 Compétences et tâches
 
@@ -448,16 +481,22 @@ de mettre en œuvre les décisions de la Conférence universitaire suisse qui
 relèvent de la compétence de ses membres.
 
 3 La Conférence des recteurs prend en outre, dans la limite des compétences de ses
+
 membres, les mesures et initiatives qu’elle juge utiles pour favoriser la réalisation
 des buts de la politique universitaire commune, en particulier pour la conception des
 plans d’études et la comparabilité des diplômes. Elle en informe la Conférence universitaire suisse.
-
 Art. 14
 
 Décisions
 
 Les décisions de la Conférence des recteurs concernant les tâches selon l’art. 13,
 al. 2, sont prises à la majorité des voix de tous les membres.
+
+6
+
+Coopération dans le domaine des hautes écoles universitaires
+
+414.205
 
 Section 4
 Organisation et financement de la Conférence universitaire suisse et
@@ -477,15 +516,7 @@ Secrétariats généraux
 d’un secrétariat général. Les secrétariats travaillent en étroite collaboration. Leur
 siège est à Berne.
 2 Chaque conférence nomme un secrétaire général.
-
-6
-
-Coopération dans le domaine des hautes écoles universitaires
-
-414.205
-
 3 Le statut du secrétaire général et du personnel des secrétariats est régi par le droit
-
 privé. Le droit public des employés de la Confédération est applicable en tant que
 droit privé complémentaire. Les rapports de travail sont en principe de durée indéterminée.
 4 Le personnel des secrétariats est affilié à la Caisse fédérale de pensions.
@@ -502,7 +533,6 @@ pour moitié par la Confédération et pour moitié par les cantons universitair
 le cadre du budget de la Conférence universitaire suisse.
 2 Les cantons universitaires fixent la clé de répartition entre eux.
 3 Le Contrôle fédéral des finances révise les comptes de la Conférence universitaire
-
 suisse et de la Conférence des recteurs.
 
 Section 5
@@ -517,18 +547,24 @@ Constitution
 
 d’accréditation et d’assurance qualité pour le domaine des hautes écoles universitaires (organe).
 2 La Conférence universitaire suisse émet un règlement pour l’organe. L’organe
-s’organise et se gère de manière autonome dans les limites fixées par ce règlement. Il
-tient sa propre comptabilité. Son siège est à Berne.
+
+s’organise et se gère de manière autonome dans les limites fixées par ce règlement.
+Il tient sa propre comptabilité. Son siège est à Berne.
 3 Il peut instituer des commissions et faire appel à des experts.
 
+7
+
+414.205
 Art. 19
+
+Haute école
 
 Compétences et tâches
 
 1 L’organe contribue à assurer et à encourager la qualité de l’enseignement et de la
 
 recherche dans les hautes écoles universitaires suisses.
-2 Il prépare des décisions de la Conférence universitaire suisse relatives à l'accrédi-
+2 Il prépare des décisions de la Conférence universitaire suisse relatives à l’accrédi-
 
 tation d’institutions universitaires et de filières d’études.
 3 A l’intention de la Conférence universitaire suisse:
@@ -541,14 +577,9 @@ qu’elles sont remplies;
 b.
 
 il formule des propositions en vue de mettre en place à l’échelle nationale
-une procédure d’accréditation pour les institutions qui souhaitent obtenir
-une telle accréditation soit pour elles-mêmes, soit pour certaines de leurs filières d’études;
-
-7
-
-414.205
-
-Haute école
+une procédure d’accréditation pour les institutions qui souhaitent obtenir une
+telle accréditation soit pour elles-mêmes, soit pour certaines de leurs filières
+d’études;
 
 c.
 
@@ -573,10 +604,12 @@ recteurs.
 
 4 L’organe collabore avec la Conférence des recteurs.
 5 Il peut fournir d’autres prestations, à titre onéreux, aux parties à la convention ou à
-des tiers, dans leur domaine de compétences propre.
-6 Le secrétariat de l’organe fournit des renseignements sur l’accréditation d'institutions et de filières d’études et, en coordination avec la Conférence des recteurs, sur
-la reconnaissance de diplômes suisses et étrangers.
 
+des tiers, dans leur domaine de compétences propre.
+6 Le secrétariat de l’organe fournit des renseignements sur l’accréditation d’institu-
+
+tions et de filières d’études et, en coordination avec la Conférence des recteurs, sur
+la reconnaissance de diplômes suisses et étrangers.
 Art. 20
 
 Organisation
@@ -600,7 +633,13 @@ quatre ans par la Conférence universitaire suisse sur proposition de la Confér
 des recteurs des universités suisses. Ils peuvent être réélus une fois.
 4 Le directeur participe aux séances du conseil scientifique avec voix consultative.
 
+8
+
+Coopération dans le domaine des hautes écoles universitaires
+
 Art. 21
+
+414.205
 
 Compétences et tâches du conseil scientifique et du secrétariat
 
@@ -617,8 +656,6 @@ que les procédures appliquées sont conformes aux normes internationales.
 
 2 Le directeur:
 
-8
-
 a.
 
 dirige le secrétariat;
@@ -630,10 +667,6 @@ est responsable de la gestion des affaires de l’organe;
 c.
 
 établit le projet de programme annuel et le budget à l’intention de la Conférence universitaire suisse;
-
-Coopération dans le domaine des hautes écoles universitaires
-
-414.205
 
 d.
 
@@ -654,8 +687,8 @@ g.
 représente l’organe dans les conférences internationales traitant de l’accréditation et de l’assurance qualité.
 
 3 Pour le reste, les compétences et les tâches sont décrites dans le règlement de
-
 l’organe.
+
 Art. 22
 
 Personnel
@@ -675,10 +708,17 @@ versitaire suisse sont assumés pour moitié par la Confédération et pour moit
 cantons universitaires.
 2 Les cantons universitaires fixent la clé de répartition entre eux.
 3 L’organe perçoit des taxes pour les prestations fournies en vertu de l’art. 19, al. 5.
+
 Celles-ci doivent en principe couvrir les frais et sont fixées par le règlement de
 l’organe.
 4 L’organe peut recevoir des dons.
 5 Le Contrôle fédéral des finances révise les comptes de l’organe.
+
+9
+
+414.205
+
+Haute école
 
 Section 6
 
@@ -695,23 +735,16 @@ remplie.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur en accord avec les cantons
 
 universitaires qui ont adhéré à la Convention.
-
-9
-
-414.205
-
 Art. 25
-
-Haute école
 
 Résiliation
 
 La présente convention peut être résiliée par chaque contractant avec effet à la fin
 d’une année civile, le délai de résiliation étant de trois ans.
-Date de l’entrée en vigueur: 1er janvier 20017
+Date de l’entrée en vigueur: 1er janvier 20019
 
-7
+9
 
 10
 
-ACF du 4 déc. 2000 (RO 2001 77).
+ACF du 4 déc. 2000
