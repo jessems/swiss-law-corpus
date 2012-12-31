@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.100"
 title: "Gesetz über die Grundzüge des Personalrechts"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/841/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/234"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 165.100
 
 Gesetz
-über die Grundzüge des Personalrechts (Personalgesetz,
-PersG)
-Vom 16. Mai 2000 (Stand 1. September 2012)
+über die Grundzüge des Personalrechts
+(Personalgesetz, PersG)
+Vom 16. Mai 2000 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 94 Abs. 1 der Kantonsverfassung,
@@ -31,22 +31,16 @@ Es gilt für alle Mitarbeiterinnen und Mitarbeiter des Kantons, soweit für sie 
 in einem anderen Gesetz besondere Bestimmungen vorgesehen sind.
 § 2
 Personalpolitik
-Der Regierungsrat erlässt ein Leitbild für die Personalpolitik. Dieses enthält unter
-anderem Grundsätze über
-a)
-die Ziele der Personalpolitik im Zusammenhang mit den übrigen Zielen des
-Kantons;
-b)
-die Personalführung und die Personalentwicklung;
-c)
-die Umsetzung der Grundsätze der Gleichberechtigung und der Chancengleichheit der Mitarbeiterinnen und Mitarbeiter;
-d)
-die Realisierung der Partnerschaft zwischen dem Kanton und den Mitarbeiterinnen und Mitarbeitern;
-e)
-die betriebliche Aus-, Fort- und Weiterbildung;
-f)
-die Beschäftigung und Eingliederung von Menschen mit Behinderungen.
-
+Der Regierungsrat erlässt zu Beginn einer Legislaturperiode ein Leitbild für die
+Personalpolitik. Dieses enthält die aktuellen personalpolitischen Ziele und Entwicklungsstrategien. *
+a) * …
+b) * …
+c) * …
+d) * …
+e) * …
+f) * …
+2
+…*
 1
 
 * Änderungstabellen am Schluss des Erlasses
@@ -55,14 +49,9 @@ AGS 2000 S. 228
 1
 
 165.100
-2
-
-Er legt dem Grossen Rat das Leitbild mindestens einmal pro Amtsdauer zur
-Kenntnisnahme vor. Der Grosse Rat kann abweichende Vorstellungen formulieren
-und den Regierungsrat mit der Abklärung zusätzlicher Fragen beauftragen. *
-
 § 3
 Arbeitsverhältnisse
+1
 Angestellte sind Mitarbeiterinnen und Mitarbeiter, deren Arbeitsverhältnis durch
 öffentlich-rechtlichen Anstellungsvertrag auf unbefristete oder befristete Dauer begründet wird. Befristete Anstellungsverhältnisse dürfen insgesamt höchstens 5 Jahre
 dauern.
@@ -74,8 +63,6 @@ werden.
 3
 Der Regierungsrat legt die bei Anstellungs- und Beamtenverhältnissen durch Verfügung zu regelnden Personal- und Lohnfragen fest, soweit diese nicht durch Dekret
 bestimmt sind.
-1
-
 § 4
 Inhaltliche Ausgestaltung
 Der Regierungsrat erlässt ergänzende und vollziehende Vorschriften über die inhaltliche Ausgestaltung der Verträge und Verfügungen.
@@ -100,6 +87,9 @@ Die Bestimmungen der Gesamtarbeitsverträge werden zu Bestandteilen der einzelne
 4
 Soweit der Inhalt der Gesamtarbeitsverträge und einer allfälligen allgemeinen Verbindlicherklärung den Kompetenzbereich des Regierungsrates überschreitet, bedarf
 es der vorgängigen Zustimmung des Grossen Rates.
+5
+In jedem Fall müssen sich die Gesamtarbeitsverträge im Rahmen von Gesetz und
+Dekret bewegen.
 1
 
 1)
@@ -109,17 +99,11 @@ es der vorgängigen Zustimmung des Grossen Rates.
 SR 220
 
 165.100
-5
-
-In jedem Fall müssen sich die Gesamtarbeitsverträge im Rahmen von Gesetz und
-Dekret bewegen.
-
 § 6
 Zuständigkeiten
+1
 Der Regierungsrat regelt die Zuständigkeiten, soweit nicht Gesetz oder Dekret
 besondere Vorschriften enthalten.
-
-1
 
 2. Begründung, Entstehung und Beendigung des
 Arbeitsverhältnisses
@@ -159,13 +143,12 @@ b)
 ab dem zweiten Anstellungsjahr 3 Monate.
 4
 Im Anstellungsvertrag kann eine längere Kündigungsfrist vereinbart werden.
+5
+Werden aus organisatorischen oder wirtschaftlichen Gründen ganze Verwaltungseinheiten aufgehoben oder andere Umstrukturierungen vorgenommen, wird ein Sozialplan ausgearbeitet.
 
 3
 
 165.100
-5
-
-Werden aus organisatorischen oder wirtschaftlichen Gründen ganze Verwaltungseinheiten aufgehoben oder andere Umstrukturierungen vorgenommen, wird ein Sozialplan ausgearbeitet.
 § 10
 b) Ordentliche Kündigung
 1
@@ -247,19 +230,20 @@ des Rechtsweges als notwendig erweist.
 Lohn
 1
 Der Anspruch auf Lohn, Lohnfortzahlungen, Entschädigungen und Vorsorgeleistungen richtet sich nach den Dekreten des Grossen Rates.
+§ 16a * Taggeldversicherung
+Die Mitarbeiterinnen und Mitarbeiter werden gegen die wirtschaftlichen Folgen
+von Krankheit und Unfall versichert. Der Grosse Rat regelt den Umfang der auszurichtenden Leistungen durch Dekret.
+2
+Der Beitritt zur Taggeldversicherung ist obligatorisch.
+3
+Beiträge der Arbeitnehmenden an die Taggeldversicherung werden vom Lohn in
+Abzug gebracht.
+1
+
 § 17
 Arbeitszeugnis
 Die Mitarbeiterinnen und Mitarbeiter können jederzeit ein Zeugnis verlangen, das
-sich über Art und Dauer des Arbeitsverhältnisses sowie über Leistung und Verhalten
-ausspricht.
-2
-Auf Verlangen der Mitarbeiterinnen und Mitarbeiter hat sich das Zeugnis auf Angaben über Art und Dauer des Arbeitsverhältnisses zu beschränken.
-1
-
-§ 18
-Mitarbeiterinnen- und Mitarbeitergespräch
-Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf periodische Gespräche
-über Leistung, Fähigkeiten, Eignung und Verhalten.
+sich über Art und Dauer des Anstellungsverhältnisses sowie über Leistung und Verhalten ausspricht. *
 
 1
 
@@ -272,10 +256,19 @@ SAR 150.700
 165.100
 2
 
+Auf Verlangen der Mitarbeiterinnen und Mitarbeiter hat sich das Zeugnis auf Angaben über Art und Dauer des Anstellungsverhältnisses zu beschränken. *
+
+§ 18
+Mitarbeiterinnen- und Mitarbeitergespräch
+Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf periodische Gespräche
+über Leistung, Fähigkeiten, Eignung und Verhalten.
+2
 Die periodischen Gespräche bilden die Grundlage für Standortbestimmung, Beurteilung der Entwicklungsmöglichkeiten sowie Festlegung der Aus- und Weiterbildungsbedürfnisse.
 3
 Der wesentliche Inhalt der Gespräche ist in einem gemeinsam unterzeichneten,
 vertraulichen Kurzprotokoll festzuhalten.
+1
+
 § 19
 Betriebliche Bildung
 Der Regierungsrat schafft die Voraussetzungen für eine nachhaltige Personalentwicklung und regelt die entsprechende Aus-, Fort- und Weiterbildung.
@@ -324,7 +317,7 @@ Dritte bestimmt sind. Das Gleiche gilt zum Schutz von Persönlichkeitsrechten od
 bei Vorliegen einer besonderen Vorschrift. Der Regierungsrat kann in einzelnen
 Fällen entsprechende Anordnungen treffen.
 2
-Diese Verpflichtung bleibt nach Beendigung des Arbeitsverhältnisses bestehen.
+Diese Verpflichtung bleibt nach Beendigung des Anstellungsverhältnisses bestehen. *
 3
 Der Regierungsrat regelt die Entbindung vom Amtsgeheimnis.
 4
@@ -332,8 +325,9 @@ Eine Verletzung des Amtsgeheimnisses liegt nicht vor, wenn schwerwiegende
 Missstände, nach Ausschöpfung des Dienstweges, der Präsidentin oder dem Präsidenten des Grossen Rates gemeldet werden.
 § 24
 Annahme von Geschenken
-Die Mitarbeiterinnen und Mitarbeiter dürfen keine Geschenke oder andere Vergünstigungen, die im Zusammenhang mit dem Arbeitsverhältnis stehen oder stehen
-könnten, für sich oder für andere fordern, annehmen oder sich versprechen lassen.
+Die Mitarbeiterinnen und Mitarbeiter dürfen keine Geschenke oder andere Vergünstigungen, die im Zusammenhang mit dem Anstellungsverhältnis stehen oder
+stehen könnten, für sich oder für andere fordern, annehmen oder sich versprechen
+lassen. *
 2
 Ausgenommen ist die Annahme von Höflichkeitsgeschenken von geringem Wert.
 1
@@ -371,11 +365,11 @@ ihren ursprünglichen Aufgaben gemäss Anstellungsvertrag gehört.
 § 27
 Nebenbeschäftigungen
 1
-Nebenbeschäftigungen dürfen die Erfüllung der Pflichten aus dem Arbeitsverhältnis nicht beeinträchtigen.
+Nebenbeschäftigungen dürfen die Erfüllung der Pflichten aus dem Anstellungsverhältnis nicht beeinträchtigen. *
 2
-Sie bedürfen der Bewilligung des zuständigen Departementes beziehungsweise des
-Obergerichtes beziehungsweise des zuständigen Organs der selbstständigen Anstalt,
-wenn
+Sie bedürfen der Bewilligung des zuständigen Departementes beziehungsweise der
+Justizleitung beziehungsweise des zuständigen Organs der selbstständigen Anstalt,
+wenn *
 a)
 die Möglichkeit einer Interessenkollision besteht,
 b)
@@ -385,18 +379,18 @@ c)
 dafür Arbeitszeit in Anspruch genommen wird.
 § 28
 Öffentliche Ämter
+1
 Die Bewerbung für ein öffentliches Amt bedarf der Bewilligung des zuständigen
-Departementes beziehungsweise des Obergerichtes beziehungsweise des zuständigen Organs der selbstständigen Anstalt.
+Departementes beziehungsweise der Justizleitung beziehungsweise des zuständigen
+Organs der selbstständigen Anstalt. *
 2
 Die Bewilligung wird verbunden mit einer Regelung bezüglich Inanspruchnahme
 von Arbeitszeit, Kompensation beanspruchter Arbeitszeit und Verwendung von
 Nebeneinnahmen. Der Regierungsrat erlässt hiezu Richtlinien.
 3
 Die Bewilligung kann verweigert oder mit Auflagen verbunden werden, wenn die
-Erfüllung der Pflichten aus dem Arbeitsverhältnis beeinträchtigt werden oder eine
-Interessenkollision entstehen könnte.
-1
-
+Erfüllung der Pflichten aus dem Anstellungsverhältnis beeinträchtigt wird oder eine
+Interessenkollision entstehen könnte. *
 § 29
 Vertrauensärztliche Untersuchung
 1
@@ -465,13 +459,11 @@ der Aufsichtsbehörde mit einer angemessenen Frist entlassen werden.
 
 § 35
 Beendigung aus wichtigen Gründen
-Die Aufsichtsbehörde kann das Arbeitsverhältnis in folgenden Fällen vor Ablauf
-der Amtsperiode auflösen:
+Die Aufsichtsbehörde kann das Anstellungsverhältnis in folgenden Fällen vor Ablauf der Amtsperiode auflösen: *
 a)
 mit Ansetzung einer Übergangsfrist bei Wegfall der Stelle,
 b)
 fristlos bei Vorliegen eines wichtigen Grundes gemäss Schweizerischem Obligationenrecht.
-
 1
 
 9
@@ -508,65 +500,74 @@ Vor Einreichung einer gerichtlichen Klage nach § 39 oder einer Beschwerde nach
 Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März
 1995 1), der Schlichtungskommission vorzulegen. Bei Verfügungen und Vertragsauflösungen ist eine Frist von 30 Tagen nach Zustellung einzuhalten. *
 2
-Die Schlichtungskommission gibt eine Empfehlung ab. Innert 30 Tagen nach Zustellung der Empfehlung stellt die zuständige Stelle einen neuen Entscheid zu. Die
-betroffene Person kann innert 30 Tagen eine gerichtliche Klage nach § 39 einreichen
-beziehungsweise gerichtliche Beschwerde nach § 40 führen. Der Klageanspruch
-verwirkt 6 Monate ab Zustellung des neuen Entscheids. *
+Die Schlichtungskommission gibt eine Empfehlung ab. Innert 30 Tagen nach Zustellung der Empfehlung stellt die zuständige Stelle einen neuen Entscheid oder eine
+neue Verfügung zu. Die betroffene Person kann innert sechs Monaten nach Zustellung des neuen Entscheids gerichtliche Klage gemäss § 39 einreichen beziehungsweise innert 30 Tagen nach Zustellung der neuen Verfügung gerichtliche Beschwerde gemäss § 40 erheben. *
 3
-Die Schlichtungskommission besteht aus mindestens einer unabhängigen, nicht
-beim Kanton in einem Arbeitsverhältnis stehenden Person und zwei weiteren Mitgliedern sowie zwei bis sechs Ersatzpersonen. Sie wird im Einvernehmen mit dem
-Obergericht und nach Anhörung der Personalverbände und der Arbeitgeber gewählt.
-Beide Geschlechter müssen genügend vertreten sein. Der Regierungsrat regelt das
-Verfahren. *
-§ 38 *
-
+Die Schlichtungskommission besteht aus der Präsidentin beziehungsweise dem
+Präsidenten und vier bis acht Mitgliedern. Beide Geschlechter müssen genügend
+vertreten sein. Mindestens ein Mitglied darf in keinem Anstellungsverhältnis zu
+einer öffentlichen Arbeitgeberin oder einem öffentlichen Arbeitgeber stehen. *
+4
+Die Präsidentin beziehungsweise der Präsident darf in keinem zusätzlichen Anstellungsverhältnis zum Kanton stehen. *
+5
+Die Schlichtungskommission wird im Einvernehmen mit der Justizleitung und
+nach Anhörung der Personalverbände und der Arbeitgebenden gewählt. Der Regierungsrat regelt das Verfahren durch Verordnung. *
 1)
 
 10
 
-…
-
 SR 151.1
 
 165.100
+§ 38 *
+
+…
+
 § 39
 Gerichtliche Klage
 1
-Das Rekursgericht in Personal- und Lohnfragen (Personalrekursgericht) beurteilt
-im Klageverfahren
-a)
-vertragliche Streitigkeiten aus dem Arbeitsverhältnis,
+Das Verwaltungsgericht beurteilt im Klageverfahren *
+a) * vertragliche Streitigkeiten aus dem Anstellungsverhältnis,
 b)
-Schadenersatzforderungen des Kantons gegen seine Mitarbeiterinnen und
-Mitarbeiter und dieser gegen den Kanton,
+Schadenersatzforderungen des Kantons gegen seine Mitarbeiterinnen und Mitarbeiter und dieser gegen den Kanton,
 c) * …
 § 40 * Gerichtliche Beschwerde
 1
 Gegen Verfügungen in Personal- und Lohnfragen kann nach durchgeführtem
-Schlichtungsverfahren beim Personalrekursgericht Beschwerde erhoben werden. Die
-Frist beträgt 30 Tage ab Zustellung des neuen Entscheids.
+Schlichtungsverfahren beim Verwaltungsgericht Beschwerde erhoben werden. Die
+Frist beträgt 30 Tage ab Zustellung des neuen Entscheids. *
 § 41
-Verfahrenskosten
-Das Schlichtungsverfahren ist kostenlos. Im Übrigen gelten die Bestimmungen des
-Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
-vom 9. Juli 1968 1).
 
+Verfahrens- und Parteikosten
+a) Schlichtungsverfahren *
+1
+Im Verfahren vor der Schlichtungskommission werden keine Verfahrenskosten
+erhoben und keine Parteikosten zugesprochen. *
+§ 41a * b) Verfahren vor Verwaltungsgericht
+Im Verfahren vor Verwaltungsgericht werden bis zu einem Streitwert von Fr.
+30'000.– keine Verfahrenskosten erhoben.
+2
+Die Verlegung der Parteikosten richtet sich nach den Bestimmungen über das Beschwerdeverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1).
 1
 
 § 42
-Personalrekursgericht
-Der Grosse Rat wählt das Personalrekursgericht. Es besteht aus einer Präsidentin
-oder einem Präsidenten, zwei Mitgliedern und zwei Ersatzpersonen.
+Verwaltungsgericht *
+In den personalrechtlichen Streitsachen vor Verwaltungsgericht müssen beide Geschlechter mit mindestens einer Person vertreten sein. *
 2
-Für die Organisation und das Verfahren sind die für das Verwaltungsgericht geltenden Vorschriften anwendbar, soweit keine abweichenden Vorschriften bestehen.
 Die Rüge der Unangemessenheit ist zulässig. *
 3
-In allen Streitsachen müssen beide Geschlechter mit mindestens einer Person vertreten sein.
+…*
 4
-Die Entscheide des Rekursgerichts sind endgültig im Sinne der letzten kantonalen
-Instanz.
+…*
 1
 
+1)
+
+SAR 271.200
+
+11
+
+165.100
 7. Mitwirkungsrechte
 § 43
 Information und Mitsprache
@@ -575,24 +576,15 @@ Vor dem Erlass und vor der Änderung von Bestimmungen des Personal- und
 Lohnrechts ist dem Personal die Möglichkeit einer Stellungnahme zu geben.
 2
 Die Vorgesetzten informieren das Personal nach Möglichkeit im Voraus über Entwicklungen und Vorhaben, die für seine Tätigkeit oder seine Stellung von Bedeutung sind.
-
-1)
-
-Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
-vom 4. Dezember 2008, SAR 271.200
-
-11
-
-165.100
 3
-
 Der Regierungsrat regelt das Recht auf Information und die Mitwirkungsrechte der
 Mitarbeiterinnen und Mitarbeiter in Fragen der Arbeitssicherheit und des Gesundheitsschutzes.
 § 44
 Personalkommission
 1
-Das Personal kann eine Personalkommission bilden, in der das Personal der Departemente beziehungsweise des Obergerichtes beziehungsweise der selbstständigen
-Anstalten gleichmässig vertreten sein soll. Für die Zusammenarbeit zwischen Personalkommission und Kanton gelten die entsprechenden Bestimmungen des Bundesgesetzes über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben (Mitwirkungsgesetz) vom 17. Dezember 1993 1) sinngemäss.
+Das Personal kann eine Personalkommission bilden, in der das Personal der Departemente beziehungsweise der Justiz gleichmässig vertreten sein soll. Für die Zusammenarbeit zwischen Personalkommission und Kanton gelten die entsprechenden
+Bestimmungen des Bundesgesetzes über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben (Mitwirkungsgesetz) vom
+17. Dezember 1993 1) sinngemäss. *
 2
 Die Personalkommission nimmt gegenüber dem Kanton die gemeinsamen Interessen der Mitarbeiterinnen und Mitarbeiter wahr. Besondere Mitwirkungsrechte stehen
 ihr in Fragen der Arbeitssicherheit und des Gesundheitsschutzes sowie bei Entlassung ganzer Gruppen gemäss Art. 335d–335g des Schweizerischen Obligationenrechts (Stand 1. Januar 1998; vgl. Anhang) zu.
@@ -627,8 +619,8 @@ Gebot der Rechtsgleichheit zu beachten und ein genügender Rechtsschutz sicherzu
 nicht zu Ungunsten der Mitarbeiterinnen und Mitarbeiter unterschritten werden.
 2
 Soweit öffentliches Recht anwendbar erklärt wird, gelten die Bestimmungen über
-das gerichtliche Klage- und Beschwerdeverfahren gemäss §§ 39 und 40. Die Frist
-für die Beschwerde an das Personalrekursgericht beträgt 30 Tage nach Zustellung
+das gerichtliche Klage- und Beschwerdeverfahren gemäss den §§ 39 und 40. Die
+Frist für die Beschwerde an das Verwaltungsgericht beträgt 30 Tage nach Zustellung
 des Entscheids des letztinstanzlich zuständigen Anstaltsorgans. *
 § 47
 Weitere diesem Gesetz unterstehende Personen
@@ -641,16 +633,17 @@ und nicht Spezialgesetze besondere Vorschriften enthalten. *
 
 Rechtsschutz für Personal von Gemeinden und anderen öffentlichrechtlichen Körperschaften
 1
-Bei Streitigkeiten aus einem öffentlich-rechtlichen Arbeitsverhältnis von Gemeinden, Gemeindeverbänden oder anderen öffentlich-rechtlichen Körperschaften mit
-Ausnahme der Landeskirchen gelten die Bestimmungen über das gerichtliche Klageund Beschwerdeverfahren gemäss §§ 39 und 40. Das Schlichtungsverfahren nach
-§ 37 entfällt.
+Bei Streitigkeiten aus einem öffentlich-rechtlichen Anstellungsverhältnis von Gemeinden, Gemeindeverbänden oder anderen öffentlich-rechtlichen Körperschaften
+mit Ausnahme der Landeskirchen gelten die Bestimmungen über das gerichtliche
+Klage- und Beschwerdeverfahren gemäss den §§ 39 ff. Das Schlichtungsverfahren
+gemäss § 37 entfällt. *
 2
-Die Frist für die Beschwerde an das Personalrekursgericht beträgt 30 Tage nach
-Zustellung des Entscheids des letztinstanzlich zuständigen Organs der Gemeinde
-beziehungsweise der Körperschaft.
+Die Frist für die Beschwerde an das Verwaltungsgericht beträgt 30 Tage nach Zustellung des Entscheids des letztinstanzlich zuständigen Organs der Gemeinde beziehungsweise der Körperschaft. *
 3
 Bei Beschwerden wegen ungerechtfertigter Entlassung ist subsidiär § 12 analog
 anwendbar.
+4
+Klagen betreffend Vertragsauflösungen sind innert sechs Monaten ab deren Zustellung beim Verwaltungsgericht einzureichen. *
 
 9. Schluss- und Übergangsbestimmungen
 § 49
@@ -694,12 +687,6 @@ Text im betreffenden Erlass eingefügt.
 6
 Anpassungen oder Aufhebungen von Dekreten und Verordnungen im Rahmen des
 Vollzugs haben innerhalb von 6 Monaten zu erfolgen.
-§ 51
-Übergangsrecht
-Im Zeitpunkt des Inkrafttretens bestehende und nach diesem Gesetz nicht mehr
-vorgesehene Beamtenverhältnisse laufen am 31. März 2001 aus. Sie werden auf den
-1. April 2001 durch Anstellungsverhältnisse nach diesem Gesetz abgelöst.
-1
 
 1)
 2)
@@ -726,8 +713,14 @@ AGS Bd. 10 S. 169, 214; Bd. 11 S. 216; Bd. 12 S. 685; Bd. 14 S. 189, 508; 1997 S
 AGS Bd. 2 S. 509; aufgehoben (AGS 2007 S. 156)
 
 165.100
-2
 
+§ 51
+Übergangsrecht
+1
+Im Zeitpunkt des Inkrafttretens bestehende und nach diesem Gesetz nicht mehr
+vorgesehene Beamtenverhältnisse laufen am 31. März 2001 aus. Sie werden auf den
+1. April 2001 durch Anstellungsverhältnisse nach diesem Gesetz abgelöst.
+2
 Soweit die bestehenden durch neue Beamtenverhältnisse abgelöst werden, gilt
 zunächst für die bisherigen Amtsinhaberinnen und -inhaber eine Verlängerung der
 Amtsperiode bis 30. September 2001. Anschliessend beginnt die erste ordentliche
@@ -746,6 +739,12 @@ und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November
 Die am 1. Oktober 2013 beginnende Amtsperiode der in § 32 Abs. 2 genannten
 Personen wird um 15 Monate bis 31. Dezember 2018 verlängert. Die nachfolgende
 vierjährige Amtsperiode beginnt am 1. Januar 2019. *
+7
+Für die im Zeitpunkt des Inkrafttretens der neuen Verfahrenskostenregelung
+(§ 41a) gerichtlich hängigen Verfahren gelten die bisherigen Bestimmungen. *
+8
+Für Vertragsauflösungen, die vor dem Datum des Inkrafttretens von § 48 Abs. 4
+erfolgen, gelten die bisherigen Bestimmungen. *
 
 Aarau, 16. Mai 2000
 
@@ -757,9 +756,8 @@ i.V. MEIER
 Angenommen in der Volksabstimmung vom 24. September 2000.
 Inkrafttreten: 1. April 2001
 §§ 1, 3, 6–8, 37–42, 50 Abs. 2 (Änderung von § 18 Abs. 3 und § 60 Ziff. 1 und 3
-VRPG), 50 Abs. 3 (Änderung der §§ 40 und 62 GOG) sowie 51 Abs. 1, 3 und 4:
-1. November 2000
-
+VRPG), 50 Abs. 3 (Änderung der §§ 40 und 62 GOG) sowie 51 Abs. 1, 3 und 4: 1.
+November 2000
 1)
 
 AGS. Bd. 7 S. 728; aufgehoben (AGS 1999 S. 408)
@@ -787,6 +785,47 @@ Beschluss
 03.05.2011
 03.05.2011
 06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
 
 16
 
@@ -807,7 +846,48 @@ Inkrafttreten
 01.03.2010
 01.01.2012
 01.01.2012
+01.01.2013
+01.01.2013
 01.09.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
 § 37
@@ -826,7 +906,48 @@ Element
 § 39 Abs. 1, lit. c)
 § 32 Abs. 2
 § 51 Abs. 6
+§ 27 Abs. 2
+§ 28 Abs. 1
 § 35a
+§ 39 Abs. 1
+§ 40 Abs. 1
+§ 42
+§ 42 Abs. 1
+§ 42 Abs. 2
+§ 42 Abs. 3
+§ 42 Abs. 4
+§ 44 Abs. 1
+§ 46 Abs. 2
+§ 48 Abs. 2
+§ 2 Abs. 1
+§ 2 Abs. 1, lit. a)
+§ 2 Abs. 1, lit. b)
+§ 2 Abs. 1, lit. c)
+§ 2 Abs. 1, lit. d)
+§ 2 Abs. 1, lit. e)
+§ 2 Abs. 1, lit. f)
+§ 2 Abs. 2
+§ 16a
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 23 Abs. 2
+§ 24 Abs. 1
+§ 27 Abs. 1
+§ 28 Abs. 3
+§ 35 Abs. 1
+§ 37 Abs. 2
+§ 37 Abs. 3
+§ 37 Abs. 4
+§ 37 Abs. 5
+§ 39 Abs. 1, lit. a)
+§ 41
+§ 41 Abs. 1
+§ 41a
+§ 44 Abs. 1
+§ 48 Abs. 1
+§ 48 Abs. 4
+§ 51 Abs. 7
+§ 51 Abs. 8
 
 Änderung
 Titel geändert
@@ -844,6 +965,47 @@ geändert
 totalrevidiert
 aufgehoben
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -865,71 +1027,270 @@ AGS 2010 S. S. 17
 AGS 2011/6-5
 AGS 2011/6-5
 AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
 
 165.100
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 2 Abs. 1
+§ 2 Abs. 1, lit. a)
+§ 2 Abs. 1, lit. b)
+§ 2 Abs. 1, lit. c)
+§ 2 Abs. 1, lit. d)
+§ 2 Abs. 1, lit. e)
+§ 2 Abs. 1, lit. f)
+§ 2 Abs. 2
 § 2 Abs. 2
 § 12 Abs. 2
 § 14 Abs. 4
+§ 16a
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 23 Abs. 2
+§ 24 Abs. 1
+§ 27 Abs. 1
+§ 27 Abs. 2
+§ 28 Abs. 1
+§ 28 Abs. 3
 § 32 Abs. 2
+§ 35 Abs. 1
 § 35a
 § 37
 § 37 Abs. 1
 § 37 Abs. 2
+§ 37 Abs. 2
 § 37 Abs. 3
+§ 37 Abs. 3
+§ 37 Abs. 4
+§ 37 Abs. 5
 § 38
+§ 39 Abs. 1
+§ 39 Abs. 1, lit. a)
 § 39 Abs. 1, lit. c)
 § 40
+§ 40 Abs. 1
+§ 41
+§ 41 Abs. 1
+§ 41a
+§ 42
+§ 42 Abs. 1
 § 42 Abs. 2
+§ 42 Abs. 2
+§ 42 Abs. 3
+§ 42 Abs. 4
+§ 44 Abs. 1
+§ 44 Abs. 1
+§ 46 Abs. 2
 § 46 Abs. 2
 § 47 Abs. 1
 § 48
+§ 48 Abs. 1
+§ 48 Abs. 2
+§ 48 Abs. 4
 § 51 Abs. 6
+§ 51 Abs. 7
+§ 51 Abs. 8
 
 Beschluss
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
 11.01.2005
+05.06.2012
 04.12.2007
 24.10.2006
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+06.12.2011
+06.12.2011
+05.06.2012
 03.05.2011
+05.06.2012
 06.12.2011
 17.12.2002
 04.12.2007
 04.12.2007
+05.06.2012
 17.12.2002
+05.06.2012
+05.06.2012
+05.06.2012
 04.12.2007
+06.12.2011
+05.06.2012
 24.03.2009
 04.12.2007
+06.12.2011
+05.06.2012
+05.06.2012
+05.06.2012
+06.12.2011
+06.12.2011
 04.12.2007
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+05.06.2012
 04.12.2007
+06.12.2011
 17.12.2002
 04.12.2007
+05.06.2012
+06.12.2011
+05.06.2012
 03.05.2011
+05.06.2012
+05.06.2012
 
 Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.08.2005
+01.01.2013
 01.01.2009
 01.07.2008
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2012
+01.01.2013
 01.09.2012
 01.01.2005
 01.01.2009
 01.01.2009
+01.01.2013
 01.01.2005
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2009
+01.01.2013
+01.01.2013
 01.03.2010
 01.01.2009
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2009
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2009
+01.01.2013
 01.01.2005
 01.01.2009
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2012
+01.01.2013
+01.01.2013
 
 Änderung
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
 eingefügt
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+totalrevidiert
+geändert
+Titel geändert
 geändert
 eingefügt
 Titel geändert
@@ -938,31 +1299,78 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 totalrevidiert
 geändert
 geändert
-geändert
-totalrevidiert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
 AGS 2005 S. 210
+AGS 2012/7-6
 AGS 2008 S. 357
 AGS 2008 S. 67
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/7-6
 AGS 2011/6-5
+AGS 2012/7-6
 AGS 2012/5-2
 AGS 2004 S. 159
 AGS 2008 S. 357
 AGS 2008 S. 357
+AGS 2012/7-6
 AGS 2004 S. 159
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
 AGS 2008 S. 357
+AGS 2012/5-2
+AGS 2012/7-6
 AGS 2010 S. S. 17
 AGS 2008 S. 357
+AGS 2012/5-2
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/5-2
+AGS 2012/5-2
 AGS 2008 S. 357
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/7-6
 AGS 2008 S. 357
+AGS 2012/5-2
 AGS 2004 S. 159
 AGS 2008 S. 357
+AGS 2012/7-6
+AGS 2012/5-2
+AGS 2012/7-6
 AGS 2011/6-5
+AGS 2012/7-6
+AGS 2012/7-6
 
 17
 
