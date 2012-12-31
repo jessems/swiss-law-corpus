@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.400"
 title: "Verordnung betreffend verschiedene Einrichtungen für die Jugend"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/95801/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/95804/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18933"
 format: "pdf"
 ---
@@ -1389,9 +1389,11 @@ Art. 93
 Contribution aux frais d'exploitation des institutions d'éducation
 spécialisée reconnues
 1
-L'Etat participe aux frais d'exploitation par une subvention pouvant atteindre
-au maximum 65 pour cent des charges d'exploitation reconnues du nombre de
-journées concernant les enfants placés qui sont domiciliés en Valais.
+L’Etat participe aux frais d’exploitation par une subvention pouvant atteindre
+au maximum 75 pour cent des charges d’exploitation reconnues du nombre de
+journées concernant les enfants placés qui sont domiciliés en Valais. Cette
+subvention ne peut cependant pas excéder 100 pour cent du coût des
+prestations reconnues. 5
 2
 Pour le calcul du subventionnement, il est tenu compte des capacités
 d'autofinancement des institutions.
@@ -1415,12 +1417,13 @@ Département.
 Les établissements ayant bénéficié d'une subvention d'exploitation doivent
 présenter en fin de chaque exercice les comptes, le rapport annuel et le rapport
 de l'organe de contrôle.
-4
-Tout versement de subvention est suspendu jusqu'à l'approbation de ces
-documents par le Département.
 
 850.400
-- 24 Art. 95
+- 24 Tout versement de subvention est suspendu jusqu'à l'approbation de ces
+documents par le Département.
+4
+
+Art. 95
 
 Subvention d'investissement des institutions d'éducation
 spécialisée reconnues
@@ -1478,12 +1481,218 @@ Plan comptable et contrôle administratif
 1
 Les institutions subventionnées présentent leur comptabilité selon un plan
 comptable agréé par le Département.
-2
-Le Département a en tout temps un droit de regard dans l'exploitation, les
-livres, les justificatifs et les dossiers des institutions bénéficiaires.
 
 850.400
-- 25 -
+- 25 Le Département a en tout temps un droit de regard dans l'exploitation, les
+livres, les justificatifs et les dossiers des institutions bénéficiaires.
+2
+
+Section 7:
+
+Mesures restreignant la liberté des mineurs et
+conditions pour la création de chambres d’isolement
+(47bis, 47ter, 47quater)
+
+Art. 98a 5 Buts et principes des mesures restreignant la liberté
+1
+
+Sont considérés comme des mesures restreignant la liberté, les sanctions
+disciplinaires, les mesures de sûreté ainsi que les moyens de contrainte.
+2
+Le but d'une sanction disciplinaire est de maintenir l'ordre régnant dans
+l'institution, de renforcer le sens des responsabilités des mineurs et de les
+influencer de manière à mieux les intégrer dans l'institution et dans la vie
+publique.
+3
+Les mesures de sûreté et les moyens de contrainte servent à protéger les
+mineurs, le personnel ainsi que la collectivité.
+4
+Les mesures restreignant la liberté sont prises uniquement lorsqu'il n'est pas
+possible d'atteindre le but par d'autres moyens.
+5
+L'utilisation de mesures restreignant la liberté ne doit pas mettre le mineur en
+danger.
+6
+Le mineur concerné peut informer son représentant légal dès le prononcé
+d'une mesure restreignant la liberté.
+7
+Le personnel de l'établissement est instruit et sensibilisé à l'exécution des
+mesures restreignant la liberté.
+8
+Les mesures de sûreté et les moyens de contrainte peuvent être prononcés
+contre tout mineur placé dans une institution, dans la mesure où celle-ci les
+prévoit dans son concept.
+9
+Le recours à des mesures de sûreté ainsi qu'à des moyens de contrainte tient
+compte du degré de développement et de la personnalité du mineur.
+10
+Lorsque le motif du moyen de contrainte et/ou de la mesure de sûreté a
+disparu, ceux-ci sont immédiatement interrompus.
+98b 5
+1
+
+Éléments constitutifs d’une infraction disciplinaire
+
+Peuvent faire l'objet de sanctions disciplinaires, les mineurs qui
+contreviennent de façon fautive à une prescription réglant la vie commune au
+sein de l'institution ou à un ordre de la direction, du personnel de l'institution
+ou de l'autorité de placement.
+2
+Sont notamment considérés comme éléments constitutifs d'une infraction
+disciplinaire:
+a) la violence physique, sexuelle ou verbale contre le personnel, d'autres
+résidents ou des tiers présents au sein de l’institution;
+b) le commerce d'alcool ou de stupéfiants, leur possession et leur
+consommation ainsi que l'usage abusif de médicaments;
+c) la fugue ou tout acte préparatoire;
+d) les atteintes illicites au patrimoine d'autrui;
+e) la perturbation du programme éducatif, du travail ou des cours;
+
+850.400
+- 26 f) l'utilisation abusive d'appareils électroniques de communication ou de
+divertissement, de logiciels et d'équipement informatique;
+g) la possession d'objets interdits;
+h) tout autre acte tombant sur le coup de la loi pénale.
+3
+Les institutions peuvent prévoir d'autres éléments constitutifs d'infractions
+disciplinaires dans leur règlement, approuvé par l'autorité de surveillance.
+4
+La tentative, la complicité et l'instigation à commettre des infractions
+disciplinaires sont également punissables.
+5
+La poursuite pénale est réservée.
+Art. 98c 5 Sanctions disciplinaires
+1
+
+Les sanctions disciplinaires sont:
+a) le blâme;
+b) l'avertissement écrit;
+c) une retenue sur l’argent de poche;
+d) la restriction du droit de participer à des manifestations récréatives;
+e) le retrait ou la restriction du droit à effectuer des séjours hors du cadre
+institutionnel;
+f) le retrait ou la restriction de l'autorisation de posséder des appareils
+électroniques de communication ou de divertissement, des logiciels
+informatiques, des supports de données munis d'équipement informatique;
+g) le maintien en chambre;
+h) le placement en chambre d’isolement;
+i) les arrêts disciplinaires effectués hors de l’institution.
+2
+Lors du maintien en chambre, le mineur passe son temps libre et de repos
+dans sa chambre.
+3
+Durant le maintien en chambre, le mineur bénéficie d’un suivi socio-éducatif
+par son éducateur de référence.
+4
+La durée des sanctions prévues aux lettres c, d, e et f ne peut excéder 15
+jours; celle prévue aux lettres g et h ne peut excéder sept jours.
+5
+La sanction prévue à la lettre h n’est possible que pour les foyers de
+l’institution La Fontanelle.
+6
+Les arrêts disciplinaires effectués hors de l’institution doivent être
+préalablement autorisés par l’autorité compétente.
+7
+Les sanctions disciplinaires prévues aux lettres g et h ne peuvent pas être
+combinées.
+Art. 98d 5 Organe compétent et quotité de la sanction
+1
+
+Les sanctions disciplinaires sont prononcées par écrit par la direction de
+l'institution qui veille à ce que le sens en soit explicité à son destinataire.
+2
+Les sanctions disciplinaires sont prononcées par le service compétent chargé
+de surveillance de l’institution lorsque la direction est concernée par
+l'infraction.
+3
+Le mineur doit être entendu par oral ou par écrit avant le prononcé de la
+sanction disciplinaire, sauf en situation de péril en la demeure.
+
+850.400
+- 27 La sanction disciplinaire est fixée notamment en fonction de l'importance de
+la faute ou de l'infraction, de la mise en danger de l'ordre et de la sécurité de
+l'institution.
+5
+Il est également tenu compte de la situation personnelle du mineur et de
+l'effet de la sanction sur son évolution.
+6
+La tentative, l'incitation et la complicité peuvent être sanctionnées.
+4
+
+Art. 98e 5 Modalités de création d’une chambre d’isolement
+1
+
+La chambre d'isolement est pourvue d'un apport en air frais suffisant et d'un
+éclairage naturel pendant la journée. Elle comporte des installations sanitaires
+adéquates.
+2
+Elle ne diffère pas, dans son agencement, d'une chambre ordinaire. La
+chambre d’isolement doit être équipée d’un interphone activable 24 heures sur
+24.
+3
+Pour le surplus, la création d’une chambre doit répondre aux normes édictées
+par l’Office fédéral de la justice.
+Art. 98f 5 Conditions d’utilisation d’une chambre d’isolement
+1
+
+Les institutions exploitant une chambre d’isolement doivent le prévoir
+expressément dans leur concept. De plus, cette mesure ne peut s’appliquer
+qu’aux enfants âgés de 15 ans révolus.
+2
+Avant tout placement d’un mineur en chambre d’isolement, un avis médical
+et/ou psychologique est requis.
+3
+Le mineur placé dans la chambre d'isolement ne participe pas à la vie
+communautaire. Il a le droit à une aération quotidienne d'une heure sous
+surveillance.
+4
+Le mineur continue de faire l’objet d’un suivi socioéducatif par son éducateur
+de référence qui travaille avec lui sur une réflexion personnelle. Cette
+réflexion portera notamment sur la préparation à la sortie de la chambre
+d’isolement ainsi qu’au retour du mineur dans son groupe.
+Art. 98g 5 Mesures de sûreté
+1
+
+La direction de l'institution ou le personnel désigné par ses soins peut
+ordonner les mesures suivantes:
+a) contrôle des objets personnels et de la chambre qui doit se faire, en
+principe, en présence du mineur;
+b) fouille corporelle superficielle sans déshabillage;
+c) fouille corporelle superficielle avec déshabillage lorsque la situation
+l’impose;
+d) fouille corporelle invasive;
+e) examen corporel (haleine, analyse du sang, urine, etc.).
+2
+La fouille corporelle superficielle sans déshabillage est effectuée par une
+personne du même sexe.
+3
+La fouille corporelle superficielle avec déshabillage est effectuée par une
+personne du même sexe, en présence d'une tierce personne du même sexe.
+
+850.400
+- 28 La fouille corporelle invasive ne peut pas être effectuée par le personnel de
+l’institution, mais doit être exécutée par du personnel médical et/ou dûment
+formé à cet effet.
+4
+
+Art. 98h 5 Moyens de contrainte
+La direction de l'institution ou le personnel désigné par ses soins peut recourir
+à des moyens de contrainte physique en cas de risque immédiat pour le
+mineur, pour des tiers ou pour des objets ainsi que dans les cas de fugue ou de
+tentative de fugue, dans la mesure où il n'existe aucun autre moyen propre à
+éviter ces dangers.
+Art. 98i 5 Accord à l’amiable
+1
+
+En cas de recours contre une décision portant sur des mesures restreignant la
+liberté, le Département statue. Il peut mandater le service compétent pour
+tenter d’obtenir un accord à l'amiable.
+2
+L'institution devra prendre position. Le mineur doit être entendu.
+3
+Si aucun accord à l'amiable n’intervient dans un délai de trente jours à
+compter du dépôt du recours, la procédure suit son cours en vue du prononcé
+d'une décision.
 
 Chapitre 10:
 
@@ -1521,7 +1730,9 @@ Art. 101 Formation
 1
 Pour être autorisé à fournir des prestations d'éducation précoce spécialisée, le
 praticien doit remplir les conditions suivantes:
-a) être porteur soit d'un diplôme en pédagogie spécialisée ou en pédagogie
+
+850.400
+- 29 a) être porteur soit d'un diplôme en pédagogie spécialisée ou en pédagogie
 curative, soit d'un titre attestant d'une formation jugée équivalente par le
 Département;
 b) avoir acquis (ou s'engager à le faire) une formation complémentaire pour
@@ -1544,9 +1755,7 @@ Il est tenu un dossier pour chacune des situations prises en charge.
 2
 Les dossiers sont conservés durant dix ans après la dernière intervention et
 sont ensuite détruits.
-
-850.400
-- 26 Art. 104 Secret
+Art. 104 Secret
 1
 Les collaborateurs de l'OEI sont soumis au secret de fonction.
 2
@@ -1576,7 +1785,9 @@ Art. 106 Prise en charge de la mesure par l'Assurance invalidité
 Lorsque la prise en charge financière de la prestation d'éducation précoce
 spécialisée est assumée par l'Assurance invalidité le financement est réglé par
 les conventions passées avec l'Office fédéral des assurances sociales.
-Art. 107 Mesures non prises en charge par l'Assurance invalidité.
+
+850.400
+- 30 Art. 107 Mesures non prises en charge par l'Assurance invalidité.
 1
 Lorsque la prise en charge financière de la prestation d'éducation précoce
 spécialisée n'est pas assumée par l'Assurance invalidité (enfants étrangers en
@@ -1602,9 +1813,7 @@ vigueur au 1er janvier 2002.
 Les directives du département de l'éducation, de la culture et du sport, pour le
 placement d'enfants en structures d'accueil et en milieu familial à la journée
 du 1er octobre 1998 demeurent applicables jusqu'au 1er janvier 2002.
-
-850.400
-- 27 Art. 109
+Art. 109
 
 Participation du canton aux réseaux d'accueil à la journée (art. 42
 à 45)
@@ -1631,7 +1840,9 @@ L'obligation pour les personnes responsables de l'encadrement des enfants
 ainsi que les aides-moniteurs d'être au bénéfice d'une formation spécifique de
 base dispensée par un organisme reconnu par le canton entre en vigueur au 1er
 janvier 2002.
-Art. 112
+
+850.400
+- 31 Art. 112
 
 Placement de mineurs hors canton dans des institutions
 d'éducation spécialisées reconnues (art. 91)
@@ -1652,9 +1863,7 @@ L'exécution de la présente ordonnance est confiée au Département.
 Art. 115 Publication et entrée en vigueur
 La présente ordonnance sera publiée au Bulletin officiel et entre en vigueur en
 même temps que la loi.
-
-850.400
-- 28 Ainsi adopté en Conseil d'Etat à Sion, le 9 mai 2001.
+Ainsi adopté en Conseil d'Etat à Sion, le 9 mai 2001.
 Le président du Conseil d'Etat: Wilhelm Schnyder
 Le chancelier d'Etat: Henri v. Roten
 Intitulé et modifications
@@ -1669,6 +1878,8 @@ d'application du code de procédure civile
 suisse (LACPC) du 11.02.2009
 4
 Modification du 21.12.2011
+5
+Modification du 21.11.2012
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -1686,5 +1897,7 @@ vigueur
 1.01.2011
 
 BO No 52/2011
+BO No 48/2012
 
 1.01.2012
+1.01.2013
