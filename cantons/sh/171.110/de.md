@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "171.110"
 title: "Geschäftsordnung des Kantonsrates Schaffhausen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/70799/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/70803/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14019"
 format: "pdf"
 ---
@@ -159,11 +159,11 @@ wählt für die Amtsdauer folgende ständigen Auf- Ständige
 Kommissionen
 sichtskommissionen:
 1.
-die Geschäftsprüfungskommission (7 Mitglieder) für die Prüfung und Vorberatung der Verwaltungsberichte, der Staatsrechnung und der Voranschläge, des Geschäftsberichts der
+die Geschäftsprüfungskommission (9 Mitglieder) für die Prüfung und Vorberatung der Verwaltungsberichte, der Staatsrechnung und der Voranschläge, des Geschäftsberichts der
 Kantonalbank sowie anderer Geschäfte, die ihr vom Kantonsrat zugewiesen werden. Der Regierungsrat hat die Geschäftsprüfungskommission zu konsultieren, bevor er festlegt,
 in welcher Weise er bei privatrechtlich organisierten juristischen Personen, an denen der Kanton eine Mehrheitsbeteiligung hält, die Mitgliedschaftsrechte ausübt. Der Regierungsrat informiert die Geschäftsprüfungskommission regelmässig,
 frühzeitig und umfassend über die Projekte zur Förderung der
-14)
+21)
 Regional- und Standortentwicklung.
 2.
 die Justizkommission (5 Mitglieder) für die Prüfung und Vorberatung des Amtsberichts des Obergerichts und der Beschwerden über das Obergericht, die Vorberatung des Voranschlages des Regierungsrates und der Staatsrechnung, soweit sie die Gerichte betreffen, unter Vorbehalt der Zuständigkeit der Geschäftsprüfungskommission, die Vorberatung der
@@ -173,13 +173,12 @@ Vorschlagsrecht zusteht, und die Behandlung weiterer Ge7)
 schäfte, die ihr der Kantonsrat zuweist.
 2 Daneben wählt der Kantonsrat für die Amtsdauer folgende weitere
 ständige Kommissionen:
-20)
-die Gesundheitskommission (7 Mitglieder) für die Wahrneh1.
-mung der Aufgaben gemäss Art. 11 Abs. 2 und 3 des Spital-
+1.
+die Gesundheitskommission (9 Mitglieder) für die Wahrnehmung der Aufgaben gemäss Art. 11 Abs. 2 und 3 des Spital-
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 3
 
@@ -189,7 +188,8 @@ Geschäftsordnung des Kantonsrates Schaffhausen
 gesetzes vom 22. November 2004, die Vorberatung des Voranschlages des Regierungsrates und der Staatsrechnung,
 soweit sie die Spitalversorgung betreffen, unter Vorbehalt der
 Zuständigkeit der Geschäftsprüfungskommission, sowie die
-Vorberatung der Planungsberichte gemäss Art. 4 des Spitalgesetzes und anderer Geschäfte im Bereich des Gesundheitswesens, die ihr der Kantonsrat zuweist;
+Vorberatung der Planungsberichte gemäss Art. 4 des Spitalgesetzes und anderer Geschäfte im Bereich des Gesund21)
+heitswesens, die ihr der Kantonsrat zuweist;
 17)
 2.
 …
@@ -206,17 +206,21 @@ regelmässig, frühzeitig und umfassend über wichtige Entwick15)
 lungen in den grenzüberschreitenden Beziehungen.
 3 Ein Ratsmitglied kann gleichzeitig nur einer der ständigen Kommissionen und nicht länger als acht aufeinanderfolgende Jahre der
 gleichen ständigen Kommission angehören.
+4 Eine Fraktion kann nicht länger als zwei aufeinanderfolgende Jahre das Kommissionspräsidium einer ständigen Kommission über22)
+nehmen.
 § 11
 
 Spezialkommissionen
 
-1 Zur Vorberatung einzelner Geschäfte, die nicht einer der ständigen Kommissionen zugewiesen werden, wählt der Kantonsrat Spe15)
+Zur Vorberatung einzelner Geschäfte, die nicht einer der ständigen Kommissionen zugewiesen werden, wählt der Kantonsrat Spe15)
 zialkommissionen von 5 bis 11 Mitgliedern.
-2 Vor der ersten Sitzung einer Spezialkommission können Kommissionsmitglieder in Absprache mit dem Präsidium ersetzt werden.
+2
+Vor der ersten Sitzung einer Spezialkommission können Kommissionsmitglieder in Absprache mit dem Präsidium ersetzt werden.
 Der Rat ist darüber zu informieren.
 3
 Nach Aufnahme der Kommissionstätigkeit können Kommissions7)
 mitglieder mit Zustimmung des Kantonsrates ausgewechselt werden.
+1
 
 § 12
 Erstgewählte
@@ -226,18 +230,20 @@ von Kommissionen
 
 7)
 
-1
 Wird eine Kommission des Kantonsrates nicht geheim gewählt,
 so bestimmt das Büro das erstgewählte Mitglied.
-2 Bei geheimen Wahlen ist das Mitglied mit der höchsten Stimmenzahl das erstgewählte. Bei Stimmengleichheit entscheidet das vom
-4)
-Präsidium gezogene Los.
+1
 
 Schaffhauser Rechtsbuch 1997
 
 171.110
 
 Geschäftsordnung des Kantonsrates Schaffhausen
+Bei geheimen Wahlen ist das Mitglied mit der höchsten Stimmenzahl das erstgewählte. Bei Stimmengleichheit entscheidet das vom
+4)
+Präsidium gezogene Los.
+2
+
 § 13
 7)
 
@@ -251,15 +257,16 @@ Sitzung und die Durchführung der Konstituierung.
 1
 
 § 14
-Die Bestimmungen über die Ratsverhandlungen gelten für die Verhandlungsordnung
+1 Die Bestimmungen über die Ratsverhandlungen gelten für die Verhandlungsordnung
 Verhandlungen der Kommissionen sinngemäss.
 2 Die Kommissionen werden in der Regel spätestens 5 Tage vor
 dem Sitzungsdatum zu einer Sitzung eingeladen.
-3 Für Abstimmungen, auch bei Wahlvorschlägen, gilt ausschliesslich das einfache Mehr. Der Vorsitzende bzw. die Vorsitzende
+3
+Für Abstimmungen, auch bei Wahlvorschlägen, gilt ausschliesslich das einfache Mehr. Der Vorsitzende bzw. die Vorsitzende
 stimmt mit. Ist die Zahl der Stimmen gleich, so gilt jene Hälfte als
 Mehrheit, bei der sich die Stimme des Vorsitzenden bzw. der Vorsitzenden befindet.
-4 Eine Kommission ist beschlussfähig, wenn die Mehrheit ihrer Mitglieder anwesend ist.
-1
+4
+Eine Kommission ist beschlussfähig, wenn die Mehrheit ihrer Mitglieder anwesend ist.
 
 § 15
 1
@@ -277,22 +284,22 @@ Jede Kommission unterbreitet dem Kantonsrat über das von ihr Berichterstattung
 beratene Geschäft schriftlich oder mündlich Bericht.
 2 Sie bezeichnet zur Begründung ihrer Anträge einen Sprecher
 bzw. eine Sprecherin, der oder die während der Dauer der Beratungen am Tisch des Sekretariats Platz nimmt.
-3 Die Minderheit einer Kommission hat das Recht, einen Sprecher
-bzw. eine Sprecherin zu bezeichnen.
 1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 5
 
 171.110
 
 Geschäftsordnung des Kantonsrates Schaffhausen
+3 Die Minderheit einer Kommission hat das Recht, einen Sprecher
+bzw. eine Sprecherin zu bezeichnen.
+4
 Kommissionsanträge und Minderheitsanträge sind den Ratsmitgliedern in der Regel spätestens mit der Einladung zur Ratssitzung
 schriftlich mitzuteilen.
-4
 
 4.
 
@@ -311,7 +318,8 @@ tes besorgt.
 2 Alle vom Kantonsrat 7) ausgehenden Aktenstücke sind vom Präsidium und vom Sekretariat zu unterzeichnen.
 3 Das Büro regelt die Stellvertretung; es kann dem Ratssekretariat
 weitere Aushilfskräfte bewilligen.
-4 Das Büro erlässt das Pflichtenheft des Ratssekretariats.
+4
+Das Büro erlässt das Pflichtenheft des Ratssekretariats.
 1
 
 § 18
@@ -322,8 +330,7 @@ Inpflichtnahme
 Der Sekretär bzw. die Sekretärin des Kantonsrates und die
 Stellvertretung werden vom Präsidenten bzw. von der Präsidentin
 durch die Ablegung des Gelübdes in Pflicht genommen.
-2
-Das Gelübde lautet: "Ich gelobe, die mir übertragenen Aufgaben
+2 Das Gelübde lautet: "Ich gelobe, die mir übertragenen Aufgaben
 treu und gewissenhaft zu besorgen." Das Gelübde wird durch das
 Nachsprechen der Worte "ich gelobe es" geleistet.
 1
@@ -333,17 +340,17 @@ Protokoll
 
 6
 
-1 Das Protokoll soll die Namen des Vorsitzenden bzw. der Vorsitzenden und des Sekretärs bzw. der Sekretärin, die Präsenz des
+1
+Das Protokoll soll die Namen des Vorsitzenden bzw. der Vorsitzenden und des Sekretärs bzw. der Sekretärin, die Präsenz des
 7)
 Kantonsrates , das Verzeichnis der Geschäfte und der Neueingänge, die Beratungen mit den Namen der Redner und Rednerinnen und den wesentlichen Inhalt der Voten, die Ergebnisse von
 Abstimmungen und Wahlen sowie die gefassten Beschlüsse enthalten. Schriftliche Begründungen von Motionen und Interpellationen sowie schriftliche Stellungnahmen und Antworten des Regierungsrates dazu sind in das Protokoll der Sitzung aufzunehmen, in
 welcher die betreffenden Geschäfte behandelt werden.
-2
-Die Protokolle werden veröffentlicht. Das Büro regelt die Art und
+2 Die Protokolle werden veröffentlicht. Das Büro regelt die Art und
 Weise der Veröffentlichung und legt fest, wem die gedruckte Versi3)
 on des Protokolls unentgeltlich abgegeben wird.
-3 Als technisches Hilfsmittel kann für die Protokollierung ein Tonbandgerät eingesetzt werden. Nach Genehmigung des Protokolls
-durch das Büro wird das Tonband wieder gelöscht. Über die ausnahmsweise längere Aufbewahrung von Tonbändern entscheidet
+3
+Als technisches Hilfsmittel kann für die Protokollierung ein Tonbandgerät eingesetzt werden. Nach Genehmigung des Protokolls
 
 Schaffhauser Rechtsbuch 1997
 
@@ -351,6 +358,7 @@ Geschäftsordnung des Kantonsrates Schaffhausen
 
 171.110
 
+durch das Büro wird das Tonband wieder gelöscht. Über die ausnahmsweise längere Aufbewahrung von Tonbändern entscheidet
 das Büro. Das Abhören von Tonbändern vor der Veröffentlichung
 des gedruckten Protokolls erfordert die Zustimmung des Büros.
 
@@ -366,14 +374,15 @@ nicht beschränkt.
 2 In Fällen, die eine Teilnahme verhindern, haben sich die Mitglieder des Regierungsrates rechtzeitig beim Präsidium oder Sekretariat zu entschuldigen.
 
 § 21
+1
 Entwürfe und Anträge zu Gesetzen, Dekreten oder Beschlüssen Vorlagen
 7)
 des Kantonsrates sind vom Regierungsrat mit einem erläuternden
 Bericht einzubringen.
-2 Ist die Ausarbeitung einer Vorlage durch Beschluss des Kantons7)
+2
+Ist die Ausarbeitung einer Vorlage durch Beschluss des Kantons7)
 rates einer Kommission übertragen worden, so legt sie nach Abschluss ihrer Arbeiten dem Rat einen Bericht und Antrag vor, der
 den Anforderungen an eine Vorlage des Regierungsrates entspricht. Sie überweist den Bericht und Antrag gleichzeitig dem Regierungsrat zur Stellungnahme.
-1
 
 § 22
 Die Staatskanzlei stellt die Verbindung zwischen dem Regie- Staatskanzlei
@@ -395,13 +404,11 @@ Die Kanzlei-, Weibel-, Archiv- und die weiteren administrativen Sekretariat,
 7)
 Aufgaben für den Kantonsrat werden in gegenseitiger Absprache Archiv
 von der Staatskanzlei und der Verwaltung wahrgenommen.
-2 Während der Sitzungen des Kantonsrates 7) ist der Weibeldienst
-gewährleistet.
 1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 7
 
@@ -410,8 +417,12 @@ Schaffhauser Rechtsbuch 1997
 Geschäftsordnung des Kantonsrates Schaffhausen
 7)
 
-Protokolle des Kantonsrates , seines Büros und seiner Kommissionen sowie alle weiteren Akten sind der Staatskanzlei zu übergeben, die für ihre zweckmässige Verwahrung verantwortlich ist.
+2 Während der Sitzungen des Kantonsrates
+ist der Weibeldienst
+gewährleistet.
+7)
 3
+Protokolle des Kantonsrates , seines Büros und seiner Kommissionen sowie alle weiteren Akten sind der Staatskanzlei zu übergeben, die für ihre zweckmässige Verwahrung verantwortlich ist.
 
 III. Inpflichtnahme und Konstituierung
 § 24
@@ -437,24 +448,25 @@ einem Protokollführer bzw. einer Protokollführerin das provisorische Büro.
 
 § 26
 1 Der Kantonsrat 7) nimmt Kenntnis vom Resultat der Wahlen.
-2 Ratsmitglieder, deren Wahl beanstandet wird, nehmen den Ausstand, bis über die Gültigkeit ihrer Wahl entschieden ist.
+2
+Ratsmitglieder, deren Wahl beanstandet wird, nehmen den Ausstand, bis über die Gültigkeit ihrer Wahl entschieden ist.
 § 27
 
 Inpflichtnahme
 
 8
 
-1 Nach der Kenntnisnahme vom Wahlresultat werden die Ratsmitglieder vom Alterspräsidenten bzw. von der Alterspräsidentin durch
+Nach der Kenntnisnahme vom Wahlresultat werden die Ratsmitglieder vom Alterspräsidenten bzw. von der Alterspräsidentin durch
 die Ablegung des Gelübdes in Pflicht genommen.
 2 Das Gelübde lautet: "Die Mitglieder des Kantonsrates 7) geloben,
 die Ehre, die Wohlfahrt und den Nutzen des Kantons Schaffhausen
 zu fördern und ihr Amt der Verfassung und den Gesetzen gemäss
 nach bestem Wissen und Gewissen zu führen". Das Gelübde wird
 durch Nachsprechen der Worte "ich gelobe es" geleistet.
-3
-Der Alterspräsident bzw. die Alterspräsidentin sowie nach der
+3 Der Alterspräsident bzw. die Alterspräsidentin sowie nach der
 7)
 konstituierenden Sitzung in den Kantonsrat eintretende Ratsmitglieder sind in gleicher Weise in Pflicht zu nehmen.
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1279,10 +1291,10 @@ Geschäftsordnung des Kantonsrates Schaffhausen
 
 171.110
 
-16)
+23)
 
 Die Fraktionen erhalten eine jährliche Fraktionsentschädigung im Fraktionsentschädigung
-Umfang von sechs Sitzungsgeldern je Fraktionsmitglied.
+Umfang von vier Sitzungsgeldern je Fraktionsmitglied.
 § 83
 Die Sitzungsgelder und Entschädigungen werden durch das Sekre- Abrechnung
 tariat in Zusammenarbeit mit dem Personalamt semesterweise ab- und Auszahlung
@@ -1329,7 +1341,7 @@ am 1. Januar 2003 (Amtsblatt 2002, S. 1759).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2014
 
 23
 
@@ -1344,8 +1356,6 @@ Geschäftsordnung des Kantonsrates Schaffhausen
 1. Januar 2005 (Amtsblatt 2005, S. 153).
 10) Eingefügt durch KRB vom 24. Januar 2005, in Kraft getreten am
 1. Januar 2005 (Amtsblatt 2005, S. 153).
-14) Fassung gemäss KRB vom 19. Mai 2008, in Kraft getreten am
-1. September 2008 (Amtsblatt 2008, S. 747).
 15) Fassung gemäss KRB vom 10. November 2008, in Kraft getreten am
 1. Januar 2009 (Amtsblatt 2008, S. 1663).
 16) Eingefügt durch KRB vom 10. November 2008, in Kraft getreten am
@@ -1358,6 +1368,12 @@ am 1. Januar 2009 (Amtsblatt 2008, S. 1663).
 1. April 2010 (Amtsblatt 2010, S. 462, S. 463).
 20) Fassung gemäss KRB vom 5. Dezember 2011, in Kraft getreten am
 1. Januar 2012 (Amtsblatt 2011, S. 1667).
+21) Fassung gemäss KRB vom 10. Dezember 2012, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2012, S. 1877).
+22) Eingefügt durch KRB vom 10. Dezember 2012, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2012, S. 1877).
+23) Fassung gemäss KRB vom 25. März 2013, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2013, S. 480).
 
 24
 
