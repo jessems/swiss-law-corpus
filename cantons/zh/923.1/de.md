@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "923.1"
 title: "Gesetz über die Fischerei"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/923.1-071.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/923.1-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22097"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -70,13 +70,16 @@ Gesetz über die Fischerei
 <sup>1</sup> Von der Verleihung einer Fischereiberechtigung sind ausgeschlossen:
 
 - a. Personen, die durch rechtskräftiges Urteil von der Fischereiberechtigung ausgeschlossen sind,
-- b. Personen, die einmal wegen schwerer oder mehrmals wegen leichter Verletzung der Fischerei- und Jagdvorschriften bestraft worden sind. Von der Pacht sind zudem ausgeschlossen:
+- b. Personen, die einmal wegen schwerer oder mehrmals wegen leichter Verletzung der Fischerei- und Jagdvorschriften bestraft worden sind.
+
+<sup>2</sup> Von der Pacht sind zudem ausgeschlossen:
+
 - c. Personen, die mit der Bezahlung von Steuern im Verzug sind,
-- d. Unmündige, Bevormundete und Verbeiständete,
+- d. [^4] Minderjährige und umfassend Verbeiständete,
 - e. Personen, die für sich oder ihre Angehörigen öffentliche Unterstützung beziehen oder eine solche nicht zurückerstattet haben,
 - f. Personen, auf welche infolge Konkurses oder fruchtloser Pfändung Verlustscheine bestehen, sofern sie nicht nachweisen, dass diese durch Zahlung, Nachlass oder Verzicht der Gläubiger hinfällig geworden sind, sowie Personen, gegen die der Konkurs mangels Aktiven eingestellt worden ist.
 
-<sup>2</sup> In den Fällen gemäss lit. b verfügt die zuständige Direktion[^3] im Einzelfall eine ein- bis zehnjährige administrative Sperrfrist, welche vom Datum des Strafurteils an läuft.
+<sup>3</sup> In den Fällen gemäss lit. b verfügt die zuständige Direktion[^3] im Einzelfall eine ein- bis zehnjährige administrative Sperrfrist, welche vom Datum des Strafurteils an läuft.
 
 ###### § 8 Krebse und andere Wassertiere
 
@@ -122,7 +125,7 @@ Die zuständige Direktion[^3] legt vor Beginn jeder Pachtperiode die minimale un
 
 ###### § 14 Pachtgesellschaften
 
-Sofern nichts anderes vereinbart wird, entsteht unter den Pächtern eine einfache Gesellschaft nach Art. 530ff. OR[^4]. Die Gesellschafter haben einen im Kanton Zürich niedergelassenen Bevollmächtigten zu bezeichnen, der sie gegenüber Behörden und Privaten vertritt. Sie haften für den Pachtzins solidarisch.
+Sofern nichts anderes vereinbart wird, entsteht unter den Pächtern eine einfache Gesellschaft nach Art. 530 ff. OR[^5]. Die Gesellschafter haben einen im Kanton Zürich niedergelassenen Bevollmächtigten zu bezeichnen, der sie gegenüber Behörden und Privaten vertritt. Sie haften für den Pachtzins solidarisch.
 
 ###### § 15 Beteiligung an Revieren
 
@@ -156,7 +159,7 @@ Jeder Pächter ist berechtigt, in seiner Anwesenheit eine Person zur Mithilfe be
 
 # III. Patente
 
-###### § 19[^5] Gebühren und Einsatzkosten
+###### § 19[^6] Gebühren und Einsatzkosten
 
 <sup>1</sup> Die zuständige Direktion umschreibt die verschiedenen Arten von Patenten und setzt die Gebühren fest, welche auch die Beiträge an die Kosten der Jungfischeinsätze umfassen.
 
@@ -166,7 +169,7 @@ Jeder Pächter ist berechtigt, in seiner Anwesenheit eine Person zur Mithilfe be
 
 Der Regierungsrat kann auf Beginn jeder Pachtperiode die Berechtigung zur Angelfischerei vom Ufer aus in grösseren Stauhaltungen der Flüsse ebenfalls dem Patentsystem unterwerfen.
 
-###### § 21[^5] Beschränkungen
+###### § 21[^6] Beschränkungen
 
 Die zuständige Direktion kann die Ausgabe von Patenten aufgrund fischereiwirtschaftlicher oder anderer öffentlicher Interessen beschränken
 
@@ -244,11 +247,11 @@ Der zuständigen Direktion[^3] ist eine beratende Fischereikommission beigegeben
 
 ###### § 37 Fischereiaufseher
 
-<sup>1</sup> Die zuständige Direktion stellt Fischereiaufseher an und bestimmt ihre Aufgaben.[^6]
+<sup>1</sup> Die zuständige Direktion stellt Fischereiaufseher an und bestimmt ihre Aufgaben.[^7]
 
 <sup>2</sup> Die zuständige Direktion[^3] kann nebenamtliche Fischereiaufseher ernennen. Sie regelt deren Ausbildung.
 
-<sup>3</sup> Die Fischereiaufseher sind vom Statthalter ins Handgelübde zu nehmen.[^7]
+<sup>3</sup> Die Fischereiaufseher sind vom Statthalter ins Handgelübde zu nehmen.[^8]
 
 <sup>4</sup> Die besondern Bestimmungen für die Grenzgewässer bleiben vorbehalten.
 
@@ -268,7 +271,7 @@ Die zuständige Direktion[^3] führt eine Fang- und eine Besatzstatistik. Sie re
 
 ###### § 41 Strafbestimmung
 
-<sup>1</sup> Übertretungen dieses Gesetzes und der gestützt darauf erlassenen Verordnungen und Verfügungen werden, soweit nicht die Strafbestimmungen des Bundes zur Anwendung kommen, mit Busse bestraft. In leichten Fällen kann ein Verweis erteilt werden.[^8]
+<sup>1</sup> Übertretungen dieses Gesetzes und der gestützt darauf erlassenen Verordnungen und Verfügungen werden, soweit nicht die Strafbestimmungen des Bundes zur Anwendung kommen, mit Busse bestraft. In leichten Fällen kann ein Verweis erteilt werden.[^9]
 
 <sup>2</sup> Die Untersuchung und Beurteilung der Übertretungen obliegt den Statthalterämtern.
 
@@ -276,22 +279,23 @@ Die zuständige Direktion[^3] führt eine Fang- und eine Besatzstatistik. Sie re
 
 ###### § 42 Ausführungsbestimmungen
 
-Der Regierungsrat erlässt eine Verordnung[^9] zu diesem Gesetz.
+Der Regierungsrat erlässt eine Verordnung[^10] zu diesem Gesetz.
 
 ###### § 43 Inkrafttreten, Aufhebung bisheriger Erlasse
 
-<sup>1</sup> Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung und nach der Genehmigung durch das Eidgenössische Departement des Innern[^10] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^11].
+<sup>1</sup> Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung und nach der Genehmigung durch das Eidgenössische Departement des Innern[^11] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^12].
 
 <sup>2</sup> Auf den gleichen Zeitpunkt wird das Gesetz betreffend die Fischerei vom 29. März 1885 aufgehoben.
 
 [^1]: OS 46, 592 und GS VII, 279.
 [^2]: LS 781.
 [^3]: Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
-[^4]: SR 220.
-[^5]: Fassung gemäss G vom 10. Mai 2004 (OS 59, 247). In Kraft seit 1. Januar 2005 (OS 59, 385).
-[^6]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^7]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 587; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^8]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^9]: LS 923.11.
-[^10]: Vom Eidgenössischen Departement des Innern genehmigt am 12. Juli 1977.
-[^11]: In Kraft seit 1. Januar 1978.
+[^4]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^5]: SR 220.
+[^6]: Fassung gemäss G vom 10. Mai 2004 (OS 59, 247). In Kraft seit 1. Januar 2005 (OS 59, 385).
+[^7]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^8]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 587; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^9]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^10]: LS 923.11.
+[^11]: Vom Eidgenössischen Departement des Innern genehmigt am 12. Juli 1977.
+[^12]: In Kraft seit 1. Januar 1978.
