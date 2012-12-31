@@ -4,26 +4,26 @@ sr: "414.711.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/294"
 title: "Ordinanza del DEFR del 4 maggio 2007 sul riconoscimento di agenzie per la valutazione e l'accreditamento di scuole universitarie professionali e dei loro cicli di studio (Ordinanza sulle agenzie di accreditamento di SUP)"
 lang: "it"
-version: "2007-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/294/20070515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-294-20070515-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/294/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-294-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza del DFE
+Ordinanza del DEFR
 
 414.711.43
 
 sul riconoscimento di agenzie per la valutazione e l’accreditamento
 di scuole universitarie professionali e dei loro cicli di studio
 (Ordinanza sulle agenzie di accreditamento di SUP)
-del 4 maggio 2007 (Stato 15 maggio 2007)
+del 4 maggio 2007 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’economia (DFE),
-visto l’articolo 17a capoverso 3 della legge federale del 6 ottobre 19951 sulle scuole
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
+visto l’articolo 17a capoverso 3 della legge federale del 6 ottobre 19952 sulle scuole
 universitarie professionali (LSUP);
-visto l’articolo 25a dell’ordinanza dell’11 settembre 19962 sulle scuole universitarie
+visto l’articolo 25a dell’ordinanza dell’11 settembre 19963 sulle scuole universitarie
 professionali (OSUP);
-visto l’accordo del 2 maggio 20073 sull’accreditamento di SUP,
+visto l’accordo del 23 maggio 20074 sull’accreditamento di SUP,
 ordina:
 
 Sezione 1: Oggetto
@@ -55,10 +55,14 @@ essere autorizzate dalla competente autorità dello Stato in cui hanno sede;
 
 RU 2007 2067
 1
-RS 414.71
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 2
-RS 414.711
+RS 414.71
 3
+RS 414.711
+4
 RS 414.713.2
 
 1
@@ -99,19 +103,21 @@ Procedura
 
 re, allegando la rispettiva documentazione, di adempiere le condizioni di cui
 all’articolo 2.
-2 La richiesta scritta va presentata in duplice copia all’Ufficio federale della forma-
+2 La richiesta scritta va presentata in duplice copia alla Segreteria di Stato per la
 
-zione professionale e della tecnologia (UFFT).
-3 L’UFFT trasmette il dossier della richiesta alla Commissione federale delle scuole
+formazione, la ricerca e l’innovazione (SEFRI)5.
+3 La
 
-universitarie professionali per la valutazione.
+SEFRI trasmette il dossier della richiesta alla Commissione federale delle
+scuole universitarie professionali per la valutazione.
+
 4 Fondandosi sulla valutazione della Commissione federale delle scuole universitarie
 
-professionali e sentito il Consiglio SUP della CDPE, il DFE emana una decisione
+professionali e sentito il Consiglio SUP della CDPE, il DEFR emana una decisione
 concernente la richiesta. Può vincolare il riconoscimento a oneri.
-5 L’UFFT tiene un elenco delle agenzie riconosciute e lo pubblica in formato elet-
+5 La SEFRI tiene un elenco delle agenzie riconosciute e lo pubblica in formato
 
-tronico.
+elettronico.
 Art. 4
 
 Durata
@@ -128,8 +134,13 @@ Validità delle direttive sull’accreditamento
 
 Salvo disposizione contraria nella presente ordinanza, per la valutazione delle richieste e per l’accreditamento le agenzie si attengono alle direttive del 4 maggio 2007
 per l’accreditamento di SUP.
+5
 
 2
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 Ordinanza sulle agenzie di accreditamento di SUP
 
@@ -144,10 +155,10 @@ Procedura per la valutazione di richieste di accreditamento
 scuola universitaria professionale che intende far valutare una richiesta di
 accreditamento da parte di un’agenzia riconosciuta, stipula con questa un contratto.
 
-2 Presenta la richiesta direttamente all’agenzia trasmettendone copia all’UFFT.
+2 Presenta la richiesta direttamente all’agenzia trasmettendone copia alla SEFRI.
 3 Conclusa la valutazione della richiesta di accreditamento, l’agenzia trasmette la
 perizia e la raccomandazione di accreditamento alla scuola universitaria professionale
-e all’UFFT per la preparazione della decisione di accreditamento da parte del DFE.
+e alla SEFRI per la preparazione della decisione di accreditamento da parte del DEFR.
 
 Art. 7
 
@@ -155,21 +166,21 @@ Procedura per l’accreditamento di cicli di studio
 
 1 La scuola universitaria professionale che intende far accreditare un ciclo di studio
 
-da parte di un’agenzia, presenta una richiesta motivata all’UFFT.
+da parte di un’agenzia, presenta una richiesta motivata alla SEFRI.
 2 Fondandosi sulla valutazione della Commissione federale delle scuole universitarie
 
-professionali, il DFE emana una decisione concernente la richiesta.
+professionali, il DEFR emana una decisione concernente la richiesta.
 3 Qualora l’agenzia sia stata autorizzata a decidere sull’accreditamento, la scuola
 
 universitaria professionale stipula con questa un contratto. Il contratto è subordinato
-all’approvazione dell’UFFT.
+all’approvazione della SEFRI.
 4 L’agenzia autorizzata ad accreditare emana una decisione di accreditamento. La
 
 decisione può essere impugnata al Tribunale amministrativo federale.
 5 L’agenzia
 
 notifica la sua decisione di accreditamento alla scuola universitaria
-professionale e al DFE.
+professionale e al DEFR.
 
 6 Trasmette un certificato d’accreditamento alla scuola universitaria professionale.
 
@@ -195,13 +206,13 @@ la raccomandazione di accreditamento da parte dell’agenzia.
 
 2 La composizione del gruppo di esperti avviene conformemente al capitolo 3.7
 
-degli standard Enqa4. A tal fine vanno considerate le caratteristiche specifiche delle
+degli standard Enqa6. A tal fine vanno considerate le caratteristiche specifiche delle
 scuole universitarie professionali.
 3 L’agenzia deve assicurare che il gruppo di esperti abbia dimestichezza con le
 
 particolarità del sistema svizzero delle scuole universitarie professionali e sia indipendente.
 
-4
+6
 
 Standards and Guidlines for Quality Assurance in the European Higher Education Area.
 European Association for Quality Assurance in Higher Education (Enqa), Helsinki 2005.
@@ -220,7 +231,7 @@ Agenzie: responsabilità e obbligo di annunciare
 1 Le agenzie sono responsabili del risultato delle proprie valutazioni e decisioni di
 
 accreditamento.
-2 Devono annunciare immediatamente e spontaneamente all’UFFT tutte le modifi-
+2 Devono annunciare immediatamente e spontaneamente alla SEFRI tutte le modifi-
 
 che essenziali concernenti le loro attività, segnatamente una comminatoria di fallimento nei loro confronti, la cessazione dell’attività commerciale, la modifica del
 campo di attività, dell’organizzazione, del personale responsabile, dei rapporti di
@@ -238,27 +249,28 @@ Protezione del segreto e dei dati
 nersi al segreto d’ufficio, professionale e d’affari.
 2 Alla procedura di accreditamento si applicano le disposizioni della legge federale
 
-del 19 giugno 19925 sulla protezione dei dati.
+del 19 giugno 19927 sulla protezione dei dati.
 Art. 11
 
 Vigilanza e obbligo di informare
 
-1 L’UFFT esercita la vigilanza sulle agenzie.
-2 Le agenzie devono fornire all’UFFT tutte le informazioni necessarie per adempiere
-la sua funzione di vigilanza.
-3 Qualora constati inadempienze presso un’agenzia, l’UFFT può fissare un termine
+1 La SEFRI esercita la vigilanza sulle agenzie.
+2 Le agenzie devono fornire alla SEFRI tutte le informazioni necessarie per adem-
+
+piere la sua funzione di vigilanza.
+3 Qualora constati inadempienze presso un’agenzia, la SEFRI può fissare un termine
 
 entro il quale devono essere eliminate e stabilire condizioni.
-4 In caso di gravi irregolarità, l’UFFT può sospendere il riconoscimento con effetto
+4 In caso di gravi irregolarità, la SEFRI può sospendere il riconoscimento con effetto
 
-immediato; in tal caso presenta contemporaneamente al DFE una richiesta di revoca
-del riconoscimento.
+immediato; in tal caso presenta contemporaneamente al DEFR una richiesta di
+revoca del riconoscimento.
 
 Sezione 5: Entrata in vigore
 Art. 12
 La presente ordinanza entra in vigore il 15 maggio 2007.
 
-5
+7
 
 4
 
@@ -272,31 +284,31 @@ Allegato
 
 Standard per agenzie di accreditamento
 Se vogliono essere riconosciute, le agenzie di accreditamento devono adempiere
-la parte 3 degli standard Enqa del 20056 (Parte 3: Standard europei per agenzie
-di garanzia esterna della qualità7, pagg. 23–27)
+la parte 3 degli standard Enqa del 20058 (Parte 3: Standard europei per agenzie
+di garanzia esterna della qualità9, pagg. 23–27)
 3.1
 
 Utilizzo di procedure per la garanzia esterna della qualità presso scuole
 universitarie: in caso di garanzia esterna della qualità da parte di agenzie, si
 devono considerare la presenza e l’efficienza delle procedure per la garanzia
-esterna della qualità descritte nella parte 28 delle direttive e degli standard
+esterna della qualità descritte nella parte 210 delle direttive e degli standard
 europei.
 
 3.2
 
 Statuto ufficiale: le agenzie devono essere riconosciute formalmente dalle
-competenti autorità nello spazio universitario europeo9 come agenzie qualificate per la garanzia esterna della qualità e disporre di uno statuto giuridico.
+competenti autorità nello spazio universitario europeo11 come agenzie qualificate per la garanzia esterna della qualità e disporre di uno statuto giuridico.
 Devono attenersi alle direttive del quadro giuridico entro cui operano.
 
-6
-7
 8
-
 9
+10
+
+11
 
 Standards and Guidelines for Quality Assurance in the European Higher Education Area:
 European Association for Quality Assurance in Higher Education (Enqa), Helsinki 2005.
-Traduzione a cura del DFE.
+Traduzione a cura del DEFR.
 Standard Enqa, parte 2:
 2.1 Utilizzo di procedure di garanzia interna della qualità: in caso di procedure di garanzia
 esterna della qualità deve essere considerata l’efficacia delle procedure di garanzia interna
@@ -325,7 +337,7 @@ pubbliche.
 2.8 Analisi del sistema complessivo: le agenzie di garanzia della qualità devono redigere
 periodicamente un rapporto riassuntivo che descrive e analizza risultati generali delle loro
 review, valutazioni, assessement ecc.
-Il DFE esige un riconoscimento formale da parte delle autorità competenti del settore
+Il DEFR esige un riconoscimento formale da parte delle autorità competenti del settore
 universitario di provenienza dell’agenzia.
 
 5
@@ -355,9 +367,9 @@ accessibile (mission statement).
 3.6
 
 Indipendenza: le agenzie devono essere indipendenti secondo due punti di
-vista: devono essere autonome e operare sotto la propria responsabilità; i terzi, come scuole universitarie, ministeri o altri gruppi di interesse non devono
-avere nessuna possibilità di influenzare le conclusioni e le raccomandazioni
-presentate nei rapporti delle agenzie.
+vista: devono essere autonome e operare sotto la propria responsabilità; i
+terzi, come scuole universitarie, ministeri o altri gruppi di interesse non
+devono avere nessuna possibilità di influenzare le conclusioni e le raccomandazioni presentate nei rapporti delle agenzie.
 
 3.7
 
@@ -365,9 +377,8 @@ Criteri e metodi applicati dalle agenzie per la garanzia esterna della qualità:
 seguenti elementi:
 – un’autovalutazione o una corrispondente procedura da parte dell’unità
 la cui qualità viene valutata;
-– una valutazione esterna da parte di un gruppo di esperti svolta con il
-coinvolgimento, se ritenuto adeguato, di uno o più studenti e con visite
-sul posto da parte dell’agenzia;
+– una valutazione esterna da parte di un gruppo di esperti svolta con il coinvolgimento, se ritenuto adeguato, di uno o più studenti e con visite sul
+posto da parte dell’agenzia;
 – la pubblicazione di un rapporto, compresi decisioni, raccomandazioni o
 altri risultati formali;
 – una procedura successiva di controllo per la verifica dei provvedimenti
