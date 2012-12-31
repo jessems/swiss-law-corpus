@@ -3,123 +3,106 @@ jurisdiction: "NW"
 number: "762.11"
 title: "Vollzugsverordnung zum kantonalen Familienzulagengesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/63958/de"
+version: "2013-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/762.11/versions/718/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12225"
-format: "pdf"
+format: "lexwork"
 ---
 
-762.11 Vollzugsverordnung zum kantonalen Familienzulagengesetz (Kantonale
-Familienzulagenverordnung, kFamZV)
-vom 18. November 2008 1
+762.11
+
+Vollzugsverordnung<br>zum kantonalen Familienzulagengesetz
+
+(Kantonale Familienzulagenverordnung, kFamZV)
+
+vom 18.11.2008 (Stand 01.01.2013)
+
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 15, 18 und 28 des Einführungsgesetzes vom 25. Juni
-2008 zum Gesetz über die Familienzulagen (kFamZG) 2 ,
+
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 15, 18 und 28 des Einführungsgesetzes vom 25. Juni 2008 zum Gesetz über die Familienzulagen (kFamZG)[^1],
+
 beschliesst:
-I.
 
-GESCHÄFTSFÜHRUNG DER FAMILIENAUSGLEICHSKASSEN
+# 1 Geschäftsführung der Familienausgleichskassen
 
-§ 1
+###### § 1 Einreichung der Unterlagen
 
-Einreichung der Unterlagen
+<sup>1</sup> Jahresrechnung, Geschäfts- und Revisionsberichte sind der Familienausgleichskasse Nidwalden zuhanden der kantonalen Aufsichtskommission binnen sechs Monaten nach Abschluss des Rechnungsjahres einzureichen.
 
-Jahresrechnung, Geschäfts- und Revisionsberichte sind der Familienausgleichskasse Nidwalden zuhanden der
-kantonalen Aufsichtskommission binnen sechs Monaten nach Abschluss des Rechnungsjahres einzureichen.
-§ 2
+###### § 2 Rechnungsführung
 
-Rechnungsführung
+<sup>1</sup> Die Rechnungsführung hat sich nach den Weisungen des Bundesamtes für Sozialversicherungen über Buchführung und Geldverkehr der Ausgleichskassen zu richten.
 
-Die Rechnungsführung hat sich nach den Weisungen des Bundesamtes für Sozialversicherungen über Buchführung und
-Geldverkehr der Ausgleichskassen zu richten.
-§ 3
+###### § 3 Anlage des Vermögens
 
-Anlage des Vermögens
+<sup>1</sup> Das zuständige Organ der Familienausgleichskasse erlässt Richtlinien für die Vermögensanlagen.
 
-Das zuständige Organ der Familienausgleichskasse erlässt Richtlinien für die Vermögensanlagen.
-§ 4
+###### § 4 Revision
 
-Revision
+<sup>1</sup> Für die Revision gelten die Vorschriften des Bundesamtes für Sozialversicherungen betreffend die AHV-Ausgleichskassen.
 
-1 Für die Revision gelten die Vorschriften des Bundesamtes für Sozialversicherungen betreffend die AHVAusgleichskassen.
-2 Die Revisionsstelle hat in ihrem Bericht zudem folgende Angaben zu bestätigen:
+<sup>2</sup> Die Revisionsstelle hat in ihrem Bericht zudem folgende Angaben zu bestätigen:
 
-1.
+- 1. notwendige Angaben betreffend den Lastenausgleich (Art. 23–25 kFamZG[^2]);
+- 2. Höhe der Verwaltungskosten und deren Angemessenheit (Art. 18 Abs. 3 kFamZG).
 
-notwendige Angaben betreffend den Lastenausgleich (Art. 23–25 kFamZG 2 );
+# 2 Finanzierung und Lastenausgleich
 
-2.
+###### § 5 \* Beitragssatz der Familienausgleichskasse Nidwalden
 
-Höhe der Verwaltungskosten und deren Angemessenheit (Art. 18 Abs. 3 kFamZG 2 ).
+<sup>1</sup> Der Beitragssatz gemäss Art. 18 Abs. 4 kFamZG[^3]); für die der Familienausgleichskasse Nidwalden angeschlossenen Arbeitgeberinnen und Arbeitgeber sowie Selbständigerwerbenden beträgt 1.5 Prozent der AHV-pflichtigen Einkommenssumme.
 
-II.
+###### § 6 Abrechnung der Zulagen für Nichterwerbstätige \*
 
-FINANZIERUNG UND LASTENAUSGLEICH
+<sup>1</sup> Nach Abschluss des Rechnungsjahres stellt die Familienausgleichskasse Nidwalden die ausbezahlten Familienzulagen für Nichterwerbstätige sowie die Durchführungskosten dem Kanton in Rechnung. \*
 
-§ 5
+<sup>2</sup> Als Rechnungsjahr gilt das Kalenderjahr.
 
-Beitragssatz der Familienausgleichskasse Nidwalden
+<sup>3</sup> Die Familienausgleichskasse Nidwalden kann Vorschusszahlungen einfordern.
 
-Der Beitragssatz gemäss Art. 18 Abs. 4 kFamZG 2 für die der Familienausgleichskasse Nidwalden angeschlossenen
-Arbeitgeberinnen und Arbeitgeber beträgt 1.5 Prozent der AHV-pflichtigen Lohnsumme.
-§ 6
+###### § 7 Lastenausgleich
 
-Abrechnung der Zulagen für Selbständigerwerbende und Nichterwerbstätige
+<sup>1</sup> Die durch die Familienausgleichskassen gemäss Art. 25 Abs. 2 kFamZG[^4] gemeldeten Summen sind für den Lastenausgleich verbindlich. Allfällige durch die Revisionsstellen bestätigte Korrekturen werden in der Abrechnung des Folgejahres berücksichtigt.
 
-1 Nach Abschluss des Rechnungsjahres stellt die Familienausgleichskasse Nidwalden die ausbezahlten
-Familienzulagen für Selbständigerwerbende und Nichterwerbstätige sowie die Durchführungskosten dem Kanton in
-Rechnung.
-2 Als Rechnungsjahr gilt das Kalenderjahr.
-3 Die Familienausgleichskasse Nidwalden kann Vorschusszahlungen einfordern.
+<sup>2</sup> Die Familienausgleichskasse Nidwalden erstellt jährlich eine Abrechnung aufgrund der gemeldeten Daten und nimmt die Ausgleichszahlungen vor.
 
-§ 7
+# 3 Schlussbestimmungen
 
-Lastenausgleich
+###### § 8 Änderung der Entlöhnungsverordnung
 
-1 Die durch die Familienausgleichskassen gemäss Art. 25 Abs. 2 kFamZG 2 gemeldeten Summen sind für den
+<sup>1</sup> Die Vollzugsverordnung vom 1. Dezember 1998 zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Entlöhnungsverordnung)[^5] wird wie folgt geändert: …
 
-Lastenausgleich verbindlich. Allfällige durch die Revisionsstellen bestätigte Korrekturen werden in der Abrechnung des
-Folgejahres berücksichtigt.
-2 Die Familienausgleichskasse Nidwalden erstellt jährlich eine Abrechnung aufgrund der gemeldeten Daten und nimmt
-die Ausgleichszahlungen vor.
+###### § 9 Aufhebung bisherigen Rechts
 
-III.
-§ 8
+<sup>1</sup> Die Vollzugsverordnung vom 17. Dezember 2002 zum Gesetz über die Familienzulagen (Familienzulagenverordnung)[^6] wird aufgehoben.
 
-SCHLUSSBESTIMMUNGEN
-Änderung der Entlöhnungsverordnung
+###### § 10 Inkrafttreten
 
-Die Vollzugsverordnung vom 1. Dezember 1998 zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung
-(Entlöhnungsverordnung) 3 wird wie folgt geändert: ...
-
-§ 9
-
-Aufhebung bisherigen Rechts
-
-Die Vollzugsverordnung vom 17. Dezember 2002 zum Gesetz über die Familienzulagen (Familienzulagenverordnung) 5
-wird aufgehoben.
-§ 10
-
-Inkrafttreten
-
-Diese Verordnung tritt auf den 1. Januar 2009 in Kraft.
-Endnoten
-1
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2009 in Kraft.
 
 A 2008, 2317
 
-2
+# Änderungstabelle - Nach Beschluss
 
-NG 762.1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 18.11.2008 | 01.01.2009 | Erlass | Erstfassung | A 2008, 2317 |
+| 18.12.2012 | 01.01.2013 | § 5 | totalrevidiert | A 2013, 27 |
+| 18.12.2012 | 01.01.2013 | § 6 | Titel geändert | A 2013, 27 |
+| 18.12.2012 | 01.01.2013 | § 6 Abs. 1 | geändert | A 2013, 27 |
 
-3
+# Änderungstabelle - Nach Artikel
 
-NG 165.113
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.11.2008 | 01.01.2009 | Erstfassung | A 2008, 2317 |
+| § 5 | 18.12.2012 | 01.01.2013 | totalrevidiert | A 2013, 27 |
+| § 6 | 18.12.2012 | 01.01.2013 | Titel geändert | A 2013, 27 |
+| § 6 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | A 2013, 27 |
 
-4
-
-SR 836.2
-
-5
-
-A 2002, 2061
+[^1]: NG 762.1
+[^2]: NG 762.1
+[^3]: NG 762.1
+[^4]: NG 762.1
+[^5]: NG 165.113
+[^6]: A 2002, 2061
