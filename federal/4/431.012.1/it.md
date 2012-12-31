@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordinanza del 30 giugno 1993 sull'esecuzione di rilevazioni statistiche federali (Ordinanza sulle rilevazioni statistiche)"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20121001-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sull’esecuzione di rilevazioni statistiche federali
 431.012.1
 
 (Ordinanza sulle rilevazioni statistiche)1
-del 30 giugno 1993 (Stato 1° ottobre 2012)
+del 30 giugno 1993 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 1, 6 capoverso 4 e 10 capoverso 3quinquies della legge
@@ -255,10 +255,7 @@ Art. 1313
 
 Tasse postali per i censimenti federali
 
-1 L’Ufficio federale paga le tasse postali per i seguenti invii concernenti i censimenti
-
-federali:
-a.
+1 L’UST paga le tasse postali per i seguenti invii concernenti i censimenti federali:
 
 11
 
@@ -267,8 +264,14 @@ a.
 
 4
 
+a.
+
 invii fino a 20 kg nel traffico tra autorità e servizi federali, cantonali e
 comunali;
+
+b.
+
+invii fino a 5 kg nel traffico tra autorità, servizi comunali e tra le commissioni e gli incaricati del censimento, da essi designati.
 
 GU L 133 del 18.5.2002, pag. 7, modificato dal regolamento (CE) n. 1104/2006
 (GU L 197 del 19.7.2006, pag. 3)
@@ -280,15 +283,11 @@ Nuovo testo giusta il n. I dell’O del 14 giu. 2002, in vigore dal 1° ago. 200
 
 Esecuzione di rilevazioni statistiche federali
 
-b.
-
 431.012.1
 
-invii fino a 5 kg nel traffico tra autorità, servizi comunali e tra le commissioni e gli incaricati del censimento, da essi designati.
+2 I Cantoni e i Comuni possono fatturare all’UST le spese postali sostenute per i
 
-2 I Cantoni e i Comuni possono fatturare all’Ufficio federale le spese postali soste-
-
-nute per i censimenti federali.
+censimenti federali.
 
 Sezione 2:14 Registro di campionamento
 Art. 13a15
@@ -351,6 +350,11 @@ sull’organizzazione del Governo e dell’Amministrazione nonché da centri di
 ricerca federali e considerati d’importanza nazionale ai sensi dell’articolo 3
 capoverso 2 lettera c LStat;
 
+d.
+
+i progetti di ricerca regolari finanziati dal Fondo nazionale svizzero e considerati progetti di ricerca d’importanza nazionale ai sensi dell’articolo 3
+capoverso 2 lettera c LStat;
+
 Introdotta dal n. I dell’O del 16 gen. 2008, in vigore dal 10 feb. 2008 (RU 2008 315).
 Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010
 (RU 2010 3875).
@@ -363,15 +367,9 @@ RS 172.010.1
 5
 
 431.012.1
+e.
 
 Statistica
-
-d.
-
-i progetti di ricerca regolari finanziati dal Fondo nazionale svizzero e considerati progetti di ricerca d’importanza nazionale ai sensi dell’articolo 3
-capoverso 2 lettera c LStat;
-
-e.
 
 i progetti di ricerca internazionali cofinanziati dal Fondo nazionale svizzero.
 
@@ -435,10 +433,17 @@ lavorativi dopo l’ultimo sabato dei mesi di marzo, giugno, settembre e dicembr
 3 In caso di modifica del formato dei dati inviati al concessionario del servizio
 
 universale, i fornitori ne informano senza indugio l’UST.
+Art. 13g22
 
+Indennizzo per gli invii di dati
+
+1 L’UST indennizza il concessionario del servizio universale per le spese effettive
+
+degli invii di dati, tuttavia con un importo non superiore a 8000 franchi all’anno.
 19
 20
 21
+22
 
 6
 
@@ -448,20 +453,13 @@ Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 201
 (RU 2010 3875).
 Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010
 (RU 2010 3875).
+Introdotto dal n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3875).
 
 Esecuzione di rilevazioni statistiche federali
 
-Art. 13g22
-
 431.012.1
 
-Indennizzo per gli invii di dati
-
-1 L’UST indennizza il concessionario del servizio universale per le spese effettive
-
-degli invii di dati, tuttavia con un importo non superiore a 8000 franchi all’anno.
 2 L’UST indennizza i fornitori per le spese effettive degli invii della lingua per la
-
 corrispondenza, tuttavia con un importo non superiore a 2000 franchi all’anno.
 
 Sezione 3: Disposizioni finali23
@@ -515,7 +513,9 @@ l’ordinanza del 5 ottobre 199232 sul censimento federale del bestiame 1993;
 
 10. l’ordinanza del 7 settembre 198833 sul censimento federale dei suini;
 11. l’ordinanza dell’11 marzo 199134 sul censimento degli alberi da frutta;
-22
+12. l’ordinanza del 17 ottobre 193335 circa l’esecuzione d’una statistica svizzera
+del turismo;
+
 23
 24
 25
@@ -528,8 +528,8 @@ l’ordinanza del 5 ottobre 199232 sul censimento federale del bestiame 1993;
 32
 33
 34
+35
 
-Introdotto dal n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3875).
 Introdotto dal n. I dell’O del 16 gen. 2008, in vigore dal 10 feb. 2008 (RU 2008 315).
 [RU 1986 1362]
 [RU 1980 1699]
@@ -542,6 +542,7 @@ RS 951.951
 [RU 1992 1854]
 [RU 1988 1510]
 [RU 1991 631]
+[CS 4 289; 1974 1947, RS 172.011.1 art. 1]
 
 7
 
@@ -549,8 +550,6 @@ RS 951.951
 
 Statistica
 
-12. l’ordinanza del 17 ottobre 193335 circa l’esecuzione d’una statistica svizzera
-del turismo;
 13. l’ordinanza del 16 novembre 197836 concernente la statistica del turismo
 paraalberghiero;
 14. l’ordinanza del 17 febbraio 198837 sulle indagini statistiche nella previdenza
@@ -576,7 +575,6 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 1993.
 
-35
 36
 37
 38
@@ -591,7 +589,6 @@ La presente ordinanza entra in vigore il 1° agosto 1993.
 
 8
 
-[CS 4 289; 1974 1947, RS 172.011.1 art. 1]
 [RU 1978 1828]
 [RU 1988 498]
 [RU 1991 2285]
@@ -718,13 +715,9 @@ Disposizioni speciali:
 1. La notifica delle cause della morte
 di un feto avviene in forma
 elettronica o cartacea da parte del
-medico o della levatrice direttamente all’Ufficio federale di
-statistica.
-2. L’Ufficio federale di statistica può
-trasmettere al medico competente
-le domande di complementi
-d’informazione presentate
-da servizi statistici, ricercatori o
+medico o della levatrice direttamente all’UST.
+2. L’UST può trasmettere al medico
+competente le domande di complementi d’informazione presentate da servizi statistici, ricercatori o
 centri di ricerca. In deroga
 all’articolo 11, i moduli di
 rilevazione dei nati morti possono
@@ -780,11 +773,9 @@ Partecipanti all’esecuzione:
 
 Disposizioni speciali:
 
-L’Ufficio federale può trasmettere al
-medico competente le domande di
-complementi d’informazione
-presentate da servizi statistici o
-centri di ricerca
+L’UST può trasmettere al medico
+competente le domande di complementi d’informazione presentate da
+servizi statistici o centri di ricerca
 
 11
 
@@ -1218,10 +1209,10 @@ Cantoni
 
 Disposizioni speciali:
 
-Per un periodo transitorio, l’Ufficio federale
-può stabilire una regolamentazione speciale
-con i Cantoni che non sono ancora in grado
-di comunicare dati individuali
+Per un periodo transitorio, l’UST può
+stabilire una regolamentazione speciale con
+i Cantoni che non sono ancora in grado di
+comunicare dati individuali
 
 20
 
@@ -1640,8 +1631,8 @@ Trimestrale
 
 Partecipanti all’esecuzione:
 
-Ufficio federale di statistica (responsabile
-dell’elaborazione della statistica)
+UST (responsabile dell’elaborazione della
+statistica)
 
 Disposizioni speciali:
 
@@ -2765,19 +2756,16 @@ Cantoni, Comuni
 Disposizioni speciali:
 
 I Cantoni e i Comuni sono tenuti a fornire
-all’Ufficio federale di statistica nel quadro
-della statistica delle costruzioni e
-dell’edilizia abitativa anche i dati necessari
-all’aggiornamento del Registro federale
-degli edifici e delle abitazioni, sempreché
-non siano già noti all’Ufficio federale di
-statistica da altre fonti (art. 7 cpv. 2 e 3
-dell’O del 31 mag. 2000 sul registro
-federale degli edifici e delle abitazioni –
-RS 431.841). Contiene anche informazioni
-secondo l’articolo 45 capoverso 2
-dell’ordinanza del 28 giugno 2000 sulla
-pianificazione del territorio, OPT
+all’UST nel quadro della statistica delle
+costruzioni e dell’edilizia abitativa anche i
+dati necessari all’aggiornamento del
+Registro federale degli edifici e delle abitazioni, sempreché non siano già noti all’UST
+da altre fonti (art. 7 cpv. 2 e 3 dell’O del 31
+mag. 2000 sul registro federale degli edifici
+e delle abitazioni – RS 431.841). Contiene
+anche informazioni secondo l’articolo 45
+capoverso 2 dell’ordinanza del 28 giugno
+2000 sulla pianificazione del territorio, OPT
 (RS 700.1)
 
 52
@@ -3529,8 +3517,8 @@ Rilevazione totale
 Fonte dei dati:
 
 Amministrazione federale delle
-contribuzioni (AFC) e Ufficio
-centrale di compensazione (UCC)
+contribuzioni e Ufficio centrale di
+compensazione
 
 Obbligo d’informare:
 
@@ -3546,7 +3534,9 @@ Permanente
 
 Partecipanti all’esecuzione:
 
-AFC, UCC
+Amministrazione federale delle
+contribuzioni, Ufficio centrale di
+compensazione
 
 Disposizioni speciali:
 
@@ -4278,11 +4268,11 @@ numero di assicurato AVS
 Fonte dei dati:
 
 Cantoni, istituzioni preposte all’educazione,
-associazioni, Segreteria di Stato per
-l’educazione e la ricerca (SER) per la
-Commissione svizzera di maturità (CSM),
-Ufficio federale della formazione professionale e della tecnologia (UFFT), Commissione federale di maturità professionale
-(CFMP)
+associazioni, Segreteria di Stato per la
+formazione, la ricerca e l’innovazione
+(SEFRI)48 per la Commissione svizzera di
+maturità (CSM), Commissione federale di
+maturità professionale (CFMP)
 
 Obbligo d’informare:
 
@@ -4299,13 +4289,19 @@ Annuale
 Partecipanti all’esecuzione:
 
 Cantoni, istituzioni preposte all’educazione,
-associazioni, SER, UFFT
+associazioni, SEFRI
 
 Disposizioni speciali:
 
 –
 
+48
+
 82
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 431.012.1
 
@@ -4402,7 +4398,7 @@ Partecipanti all’esecuzione:
 
 Conferenza dei segretari delle università
 svizzere, Conferenza svizzera dei direttori
-cantonali della pubblica educazione, UFFT
+cantonali della pubblica educazione, SEFRI
 
 Disposizioni speciali:
 
@@ -4579,8 +4575,8 @@ Annuale
 Partecipanti all’esecuzione:
 
 Cantoni, Conferenza intercantonale
-sulle borse di studio (CIBS), Segreteria di Stato per l’educazione e la
-ricerca (SER)
+sulle borse di studio (CIBS), Segreteria di Stato per la formazione, la
+ricerca e l’innovazione (SEFRI)
 
 Disposizioni speciali:
 
@@ -4631,7 +4627,7 @@ Partecipanti all’esecuzione:
 Conferenza dei segretari generali
 delle università svizzere, Conferenza
 svizzera dei direttori cantonali della
-pubblica educazione, UFFT, Conferenza svizzera dei rettori delle alte
+pubblica educazione, SEFRI, Conferenza svizzera dei rettori delle alte
 scuole pedagogiche
 
 Disposizioni speciali:
@@ -4679,10 +4675,7 @@ Partecipanti all’esecuzione:
 
 Conferenza dei segretari generali delle
 università, Conferenza dei direttori della
-pubblica educazione, Ufficio federale della
-formazione professionale e della tecnologia,
-Segreteria di Stato per l’educazione e la
-ricerca
+pubblica educazione, SEFRI
 
 Disposizioni speciali:
 
@@ -4819,9 +4812,10 @@ Annuale
 
 Partecipanti all’esecuzione:
 
-Ufficio federale delle comunicazioni
-(UFCOM), istituzioni che elaborano statistiche relative ai media e alle tecnologie
-dell’informazione e della comunicazione
+Ufficio federale delle comunicazioni,
+istituzioni che elaborano statistiche relative
+ai media e alle tecnologie dell’informazione
+e della comunicazione
 
 Disposizioni speciali:
 
@@ -5141,8 +5135,8 @@ Annuale
 
 Partecipanti all’esecuzione:
 
-Ufficio federale di statistica, servizi di
-polizia di Confederazione e Cantoni
+UST, servizi di polizia di Confederazione e
+Cantoni
 
 Disposizioni speciali:
 
@@ -6006,8 +6000,9 @@ Ufficio federale dello sviluppo territoriale
 (corresponsabilità), Ufficio federale delle
 strade, Ufficio federale dei trasporti,
 Ufficio federale dell’aviazione civile,
-UFSP, Politecnici federali, Cantoni e
-regioni, istituti di sondaggio privati
+Ufficio federale della sanità pubblica,
+Politecnici federali, Cantoni e regioni,
+istituti di sondaggio privati
 
 Disposizioni speciali:
 
@@ -6499,10 +6494,10 @@ Economia forestale Svizzera
 
 Disposizioni speciali:
 
-Su mandato dell’UFAM
-l’associazione «Economia forestale
-Svizzera» raccoglie dati e li mette a
-disposizione dell’UST
+Su mandato dell’Ufficio federale
+dell’ambiente l’associazione «Economia forestale Svizzera» raccoglie
+dati e li mette a disposizione
+dell’UST
 
 127
 
@@ -6645,14 +6640,12 @@ Annuale
 Partecipanti all’esecuzione:
 
 Ufficio federale dell’energia, Ufficio
-federale dell’aviazione civile, Ufficio
-federale di statistica, Istituto federale
-di ricerca per la foresta, la neve e il
-paesaggio, Stazione di ricerca Agroscope Reckenholz-Tänikon ART,
-Ufficio federale dell’agricoltura,
-Dipartimento federale della difesa,
-della protezione della popolazione e
-dello sport, mandatari privati, associazioni di categoria
+federale dell’aviazione civile, UST,
+Istituto federale di ricerca per la
+foresta, la neve e il paesaggio, Stazione di ricerca Agroscope Reckenholz-Tänikon ART, Ufficio federale
+dell’agricoltura, Dipartimento federale della difesa, della protezione della
+popolazione e dello sport, mandatari
+privati, associazioni di categoria
 
 Disposizioni speciali:
 
@@ -7242,7 +7235,7 @@ Periodicità:
 
 Partecipanti all’esecuzione:
 
-Ufficio federale di statistica
+UST
 
 Disposizioni speciali:
 
@@ -7456,8 +7449,7 @@ Rilevazione totale
 Fonte dei dati:
 
 Autorità di vigilanza in materia di stato
-civile, Uffici dello stato civile, Ufficio
-federale di statistica
+civile, Uffici dello stato civile, UST
 
 Obbligo d’informare:
 
@@ -7519,13 +7511,13 @@ Annuale
 Partecipanti all’esecuzione:
 
 Ufficio federale della sanità pubblica,
-Ufficio federale di statistica
+UST
 
 Disposizioni speciali:
 
-I dati sono messi a disposizione dell’Ufficio
-federale di statistica nell’ambito della
-statistica delle cause di morte
+I dati sono messi a disposizione dell’UST
+nell’ambito della statistica delle cause di
+morte
 
 148
 
@@ -8306,8 +8298,8 @@ Esecuzione di rilevazioni statistiche federali
 152. Esami di professione ed esami professionali superiori
 Organo di rilevazione:
 
-Ufficio federale della formazione
-professionale e della tecnologia
+Segreteria di Stato per la formazione,
+la ricerca e l’innovazione
 
 Oggetto della rilevazione:
 
@@ -8325,7 +8317,7 @@ Associazioni professionali
 Obbligo d’informare:
 
 Informazione obbligatoria per le professioni
-riconosciute dall’UFFPT
+riconosciute dalla SEFRI
 
 Data della rilevazione:
 
@@ -8353,8 +8345,8 @@ Statistica
 professionale
 Organo di rilevazione:
 
-Ufficio federale della formazione
-professionale e della tecnologia
+Segreteria di Stato per la formazione,
+la ricerca e l’innovazione
 
 Oggetto della rilevazione:
 
@@ -8785,14 +8777,16 @@ accompagnato, strada viaggiante)
 Tipo e metodo di rilevazione:
 
 Rilevazione annuale: rilevazione
-totale per mezzo dei contatori automatici svolto dall’USTRA, conteggi
-manuali supplementari durante
-15 giorni del traffico pesante, impiego dei dati degli apparecchi di rilevamento del peso (Weight In Motion
-– WIM) dell’USTRA; volume di
-merci trasportate su rotaia secondo
-l’elaborazione dei dati delle imprese
-di trasporto ferroviarie (ITF) e di
-FFS Infrastruttura.
+totale per mezzo dei contatori automatici svolto dall’Ufficio federale
+delle strade, conteggi manuali supplementari durante 15 giorni del
+traffico pesante, impiego dei dati
+degli apparecchi di rilevamento del
+peso (Weight In Motion – WIM)
+dell’Ufficio federale delle strade;
+volume di merci trasportate su rotaia
+secondo l’elaborazione dei dati delle
+imprese di trasporto ferroviarie (ITF)
+e di FFS Infrastruttura.
 Rilevazione principale: combinazione dei conteggi della rilevazione
 annuale e dei dati di un campione
 rappresentativo di veicoli del traffico
@@ -8815,24 +8809,26 @@ Data della rilevazione:
 
 La prima volta nel 1979
 
-Periodicità:
-
-Annuale (rilevazione totale per
-mezzo dei contatori automatici
-dell’USTRA, conteggi manuali ed
-elaborazione dei dati ITF); quinquennale (rilevazione principale)
-
 175
 
 431.012.1
 
 Statistica
 
+Periodicità:
+
+Annuale (rilevazione totale per
+mezzo dei contatori automatici dell’
+Ufficio federale delle strade, conteggi manuali ed elaborazione dei dati
+ITF); quinquennale (rilevazione
+principale)
+
 Partecipanti all’esecuzione:
 
 Ufficio federale delle strade,
 Ufficio federale dello sviluppo
-territoriale, Ufficio federale di statistica, ITF svizzere, Cantoni, mandatari privati
+territoriale, UST, ITF svizzere,
+Cantoni, mandatari privati
 
 Disposizioni speciali:
 
@@ -8927,7 +8923,7 @@ Mensile
 
 Partecipanti all’esecuzione:
 
-Ufficio federale di statistica
+UST
 
 Disposizioni speciali:
 
@@ -9192,7 +9188,7 @@ Mensile
 
 Partecipanti all’esecuzione:
 
-Ufficio federale di statistica
+UST
 
 Disposizioni speciali:
 
@@ -9358,8 +9354,8 @@ Ufficio federale di statistica
 
 Oggetto della rilevazione:
 
-Dati riguardanti le ordinazioni e
-le cifre d’affari nel settore delle costruzioni
+Dati riguardanti le ordinazioni e le cifre
+d’affari nel settore delle costruzioni
 
 Tipo e metodo di rilevazione:
 
