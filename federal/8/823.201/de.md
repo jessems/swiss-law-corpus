@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Verordnung vom 21. Mai 2003 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (EntsV)"
 short: "EntsV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20100101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die in die Schweiz entsandten Arbeitnehmerinnen
 und Arbeitnehmer
 (EntsV)
-vom 21. Mai 2003 (Stand am 1. Januar 2010)
+vom 21. Mai 2003 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat
 gestützt auf die Artikel 2, 4, 6, 7, 9, 14 und 15 des Bundesgesetzes
@@ -167,7 +167,7 @@ eigentliche Bauarbeiten
 
 Errichtung und Abbau von Fertigbauelementen
 
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer. V
 
 5.
 
@@ -236,10 +236,17 @@ Erotikgewerbe.
 hersehbaren Ereignissen kann die Arbeit ausnahmsweise vor Ablauf der achttägigen
 Frist nach Artikel 6 Absatz 3 des Gesetzes beginnen, frühestens jedoch am Tag der
 Meldung.
+4 Die Meldung muss auf einem offiziellen Formular erstattet werden. Sie muss
+
+enthalten:
+a.
 
 3
 4
 5
+
+Namen, Vornamen, Staatsangehörigkeit, Geschlecht und Geburtsdaten der
+Arbeitnehmerinnen und Arbeitnehmer, die in die Schweiz entsandt werden,
 
 Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
 (AS 2006 965).
@@ -253,16 +260,8 @@ Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-4 Die Meldung muss auf einem offiziellen Formular erstattet werden. Sie muss
-
-enthalten:
-a.
-
-Namen, Vornamen, Staatsangehörigkeit, Geschlecht und Geburtsdaten der
-Arbeitnehmerinnen und Arbeitnehmer, die in die Schweiz entsandt werden,
 sowie deren Sozialversicherungsnummern im Staat, in dem der Arbeitgeber
 seinen Sitz hat;
-
 b.
 
 das Datum des Arbeitsbeginns und die voraussichtliche Dauer der Arbeiten;
@@ -308,6 +307,12 @@ Niederlassung der Ausländer in der Schweiz unterliegt.
 
 den Erhalt der Meldungen zuständig ist, eine Kopie der erteilten Bewilligungen.
 
+3. Abschnitt: Nachweis der Einzahlung der Sozialbeiträge im Ausland
+Art. 8
+Die Kontrollorgane können vom ausländischen Arbeitgeber den Nachweis mittels
+eines Dokuments verlangen, dass er die Zahlungen der Sozialbeiträge zugunsten
+seiner Arbeitnehmerinnen und Arbeitnehmer im Ausland effektiv erbracht hat,
+wenn:
 6
 
 7
@@ -319,19 +324,12 @@ den Erhalt der Meldungen zuständig ist, eine Kopie der erteilten Bewilligungen.
 Art. 18 Ziff. 1, 2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321. AS 2006 1945
 Art. 23]. Siehe heute die V vom 12. April 2006 über das Zentrale Migrationsinformationssystem (SR 142.513).
 SR 142.513
-Eingefügt durch Anhang 3 Ziff. 11 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (SR 142.513).
+Eingefügt durch Anhang 3 Ziff. 11 der V vom 12. April 2006 über das Zentrale Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (AS 2006 1945).
 
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer. V
 
 823.201
 
-3. Abschnitt: Nachweis der Einzahlung der Sozialbeiträge im Ausland
-Art. 8
-Die Kontrollorgane können vom ausländischen Arbeitgeber den Nachweis mittels
-eines Dokuments verlangen, dass er die Zahlungen der Sozialbeiträge zugunsten
-seiner Arbeitnehmerinnen und Arbeitnehmer im Ausland effektiv erbracht hat,
-wenn:
 a.
 
 eine Kontrolle nach Artikel 7 des Gesetzes ergibt, dass der Arbeitgeber alle
@@ -358,19 +356,27 @@ Art. 9
 Entschädigung der Sozialpartner11
 
 1 Die Sozialpartner, die Vertragspartei eines allgemeinverbindlich erklärten GAV
-
 sind, haben Anspruch auf eine Entschädigung der Kosten, die ihnen aus dem Vollzug des Gesetzes zusätzlich zum üblichen Vollzug des GAV entstehen.12
 1bis Sie haben Anspruch auf Entschädigung der nicht gedeckten Kosten, die ihnen
 beim Vollzug des GAV aus den Kontrollen von meldepflichtigen Stellenantritten
 nach Artikel 9 Absatz 1bis der Verordnung vom 22. Mai 200213 über die Einführung
 des freien Personenverkehrs entstehen.14
+2 Im Falle einer Allgemeinverbindlicherklärung des Bundes kommt der Bund für die
 
+Entschädigungen nach den Absätzen 1 und 1bis auf; im Falle einer kantonalen Allgemeinverbindlicherklärung kommt derjenige Kanton für die Entschädigungen auf,
+der den entsprechenden Beschluss getroffen hat.15
+3 Höhe und Modalitäten der Entschädigungsansprüche nach den Absätzen 1 und 1bis
+
+werden von der Direktion für Arbeit des Staatssekretariates für Wirtschaft (SECO)
+beziehungsweise von der durch den Kanton bezeichneten Behörde festgelegt.
+Grundlage für die Entschädigung bilden die Kosten für diese Vollzugsaufgaben. Die
 9
 10
 11
 12
 13
 14
+15
 
 Ursprünglich vor Art. 9.
 Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
@@ -382,6 +388,8 @@ Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
 SR 142.203
 Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5655).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5655).
 
 5
 
@@ -389,15 +397,6 @@ Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-2 Im Falle einer Allgemeinverbindlicherklärung des Bundes kommt der Bund für die
-
-Entschädigungen nach den Absätzen 1 und 1bis auf; im Falle einer kantonalen Allgemeinverbindlicherklärung kommt derjenige Kanton für die Entschädigungen auf,
-der den entsprechenden Beschluss getroffen hat.15
-3 Höhe und Modalitäten der Entschädigungsansprüche nach den Absätzen 1 und 1bis
-
-werden von der Direktion für Arbeit des Staatssekretariates für Wirtschaft (SECO)
-beziehungsweise von der durch den Kanton bezeichneten Behörde festgelegt.
-Grundlage für die Entschädigung bilden die Kosten für diese Vollzugsaufgaben. Die
 Behörden können mit den Sozialpartnern Leistungsvereinbarungen abschliessen. Die
 Artikel 16b Absätze 2 und 3 und 16c Buchstaben c–h gelten sinngemäss.16
 
@@ -418,7 +417,6 @@ Aufgaben der tripartiten Kommissionen
 
 zunehmen:
 
-15
 16
 17
 18
@@ -447,18 +445,6 @@ d.
 Sie klären Einzelfälle ab und führen das Verständigungsverfahren gemäss
 Artikel 360b Absatz 3 des OR durch;
 
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5655).
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5655).
-SR 220
-SR 220
-SR 221.215.311
-
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
-
-823.201
-
 e.
 
 Sie stellen Antrag an Kanton oder Bund zum Erlass von Normalarbeitsverträgen und zur Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen
@@ -478,7 +464,17 @@ h.
 
 Sie melden Verstösse gemäss Artikel 9 Absatz 1 des Gesetzes;
 
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5655).
+SR 220
+SR 220
+SR 221.215.311
+
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer. V
+
 i.
+
+823.201
 
 Sie prüfen die Missbrauchs- und Umgehungsmöglichkeiten, wie Scheinselbständigkeit, Aufenthalte unter drei Monaten usw.;
 
@@ -522,13 +518,6 @@ Tripartite Kommissionen der Kantone
 
 besondere die Kosten für das Sekretariat. Ferner regelt er die Entschädigung an die
 Sozialpartner.
-
-7
-
-823.201
-
-Arbeitsmarkt und Arbeitsbeschaffung
-
 2 Wenn mehrere Kantone eine gemeinsame tripartite Kommission eingesetzt haben,
 
 teilen sie deren Kosten unter sich auf.
@@ -540,6 +529,12 @@ Tripartite Kommission des Bundes
 2 Der Bund stellt der tripartiten Kommission des Bundes die Räume, das Personal
 
 und das Material zur Verfügung, die diese für ihre Tätigkeit benötigt.
+
+7
+
+823.201
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 3. Abschnitt: Tripartite Kommission des Bundes
 Art. 16
@@ -562,9 +557,10 @@ Arbeit des SECO geleitet. Die Direktion für Arbeit führt auch das Sekretariat.
 Übrigen konstituiert sich die Kommission selbst. Sie erlässt ein Reglement, das die
 Details ihrer Organisation und namentlich ihre Kompetenzen sowie diejenigen der
 Subkommissionen, der Mitglieder und des Präsidiums festhält. Das Reglement muss
-vom Eidgenössischen Departement für Volkswirtschaft genehmigt werden.22
+vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF)22
+genehmigt werden.23
 
-4. Abschnitt:23 Inspektorinnen und Inspektoren
+4. Abschnitt:24 Inspektorinnen und Inspektoren
 Art. 16a
 
 Umfang der Inspektionstätigkeit
@@ -574,7 +570,9 @@ Bei der Festlegung des Umfangs der Inspektionstätigkeit nach Artikel 7a des Ges
 20
 21
 22
+
 23
+24
 
 8
 
@@ -586,19 +584,6 @@ b.
 
 der Anteil an ausländischen Arbeitnehmerinnen und Arbeitnehmer auf dem
 kantonalen Arbeitsmarkt;
-
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5655).
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5655).
-Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5655).
-Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
-(AS 2006 965).
-
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
-
-823.201
 
 c.
 
@@ -613,12 +598,26 @@ die geografische Verteilung der Unternehmen;
 e.
 
 grenzüberschreitende Beziehungen;
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5655).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5655).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5655).
+Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
+(AS 2006 965).
+
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer. V
+
+823.201
 
 f.
 
 die mit dem Ziel eines gemeinsamen Vollzuges des Gesetzes bestehende
 Zusammenarbeit zwischen dem Kanton und den Sozialpartnern sowie
-Arbeitsmarktbeobachtungstätigkeiten nach Artikel 360b Absatz 3 OR24;
+Arbeitsmarktbeobachtungstätigkeiten nach Artikel 360b Absatz 3 OR25;
 
 g.
 
@@ -628,9 +627,9 @@ Art. 16b
 
 Leistungsvereinbarung
 
-1 Die Leistungsvereinbarung wird zwischen dem Eidgenössischen Volkswirtschafts-
+1 Die Leistungsvereinbarung wird zwischen dem WBF und dem einzelnen Kanton
 
-departement (EVD) und dem einzelnen Kanton nach Artikel 7a Absatz 3 des Gesetzes abgeschlossen.
+nach Artikel 7a Absatz 3 des Gesetzes abgeschlossen.
 2 In der Leistungsvereinbarung müssen insbesondere festgelegt werden:
 
 a.
@@ -666,7 +665,7 @@ Inspektionsaufgaben
 
 Die Inspektionstätigkeit umfasst folgende Aufgaben:
 
-24
+25
 
 a.
 
@@ -689,14 +688,6 @@ e.
 
 Kontrolle der Lohnbücher;
 
-SR 220
-
-9
-
-823.201
-
-Arbeitsmarkt und Arbeitsbeschaffung
-
 f.
 
 Abklärung von Zweifelsfällen, namentlich durch:
@@ -712,7 +703,14 @@ h.
 
 Vorbereitung von Entscheiden zuhanden der zuständigen Behörde.
 
+SR 220
+
+9
+
+823.201
 Art. 16d
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 Finanzierung der Inspektionstätigkeit
 
@@ -725,7 +723,7 @@ Sozialversicherungen. Er übernimmt die Ausrüstungs- und Infrastrukturkosten ni
 
 Behörden und den Sozialpartnern festgelegt wurde.
 
-5. Abschnitt:25 Anzahl Kontrollen
+5. Abschnitt:26 Anzahl Kontrollen
 Art. 16e
 Die mit dem Vollzug von Gesamtarbeitsverträgen betrauten paritätischen Organe
 und die mit der Inspektionstätigkeit nach Artikel 7a des Gesetzes beauftragten
@@ -740,25 +738,8 @@ ist die Direktion für Arbeit des SECO.
 2 Die zuständige Bundesbehörde zur Behandlung von Streitfällen, die sich aus dem
 
 Vollzug durch die tripartite Kommission im Sinne von Artikel 360b Absatz 5 des
-OR26 ergeben, ist das Eidgenössische Volkswirtschaftsdepartement.27
-
-25
-26
-27
-
-10
-
-Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5655).
-SR 220
-Fassung gemäss Ziff. II 86 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
-in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
-
-Art. 17a28
-
-823.201
+OR27 ergeben, ist das WBF.28
+Art. 17a29
 
 Liste der sanktionierten Arbeitgeber
 
@@ -766,6 +747,15 @@ Liste der sanktionierten Arbeitgeber
 
 Arbeitgeber zugänglich, gegenüber denen folgende Sanktionen ausgesprochen
 wurden:
+
+26
+27
+28
+
+29
+
+10
+
 a.
 
 Bussen;
@@ -774,6 +764,18 @@ b.
 
 das vorübergehende Verbot, ihre Dienste in der Schweiz anzubieten.
 
+Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5655).
+SR 220
+Fassung gemäss Ziff. II 86 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
+(AS 2006 965).
+
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer. V
+
+823.201
+
 2 Die Sanktionen werden fünf Jahre, nachdem sie ausgesprochen wurden, aus der
 
 Liste gelöscht.
@@ -781,30 +783,16 @@ Liste gelöscht.
 5. Kapitel: Schlussbestimmungen
 1. Abschnitt: Änderung bisherigen Rechts
 Art. 18
-Die nachstehenden Verordnungen werden wir folgt geändert:
-1. Verordnung vom 23. November 199429 über das Zentrale Ausländerregister
-(ZAR-Verordnung)
-Art. 2 Abs. 1 Bst. e
-…
-Art. 4 Abs. 1 Bst. m
-…
-Art. 7 Abs. 2 Bst. h
-…
-2. Verordnung vom 20. Mai 198730 über die Gebühren zum Bundesgesetz über
-Aufenthalt und Niederlassung der Ausländer (Gebührenverordnung ANAG)
-Art. 12 Abs. 1 Bst. n
-…
+…30
 
-28
-29
+2. Abschnitt: Inkrafttreten
+Art. 19
+1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juni 2003 in Kraft.
+2 Die Artikel 1–9 sowie 17 und 18 treten am 1. Juni 2004 in Kraft.
+
 30
 
-Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
-(AS 2006 965).
-[AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 Art. 35 Ziff. 3,
-2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321. AS 2006 1945 Art. 23]
-[AS 1987 784, 1995 5266, 1998 194 Art. 30 847, 2002 3985, 2003 4331, 2004 1569
-Ziff. II 4, 2006 1945 Anhang 3 Ziff. 3 3363 4869 Ziff. I 1. AS 2007 5561 Art. 14]
+Die Änderungen können unter AS 2003 1380 konsultiert werden.
 
 11
 
@@ -812,29 +800,12 @@ Ziff. II 4, 2006 1945 Anhang 3 Ziff. 3 3363 4869 Ziff. I 1. AS 2007 5561 Art. 14
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-2. Abschnitt: Inkrafttreten
-Art. 19
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juni 2003 in Kraft.
-2 Die Artikel 1–9 sowie 17 und 18 treten am 1. Juni 2004 in Kraft.
-
-12
-
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
-
-823.201
 Anhang31
-
 …
 
 31
 
+12
+
 Aufgehoben durch Anhang 3 Ziff. 11 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
-
-13
-
-823.201
-
-14
-
-Arbeitsmarkt und Arbeitsbeschaffung
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).

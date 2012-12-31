@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordonnance du 21 mai 2003 sur les travailleurs détachés en Suisse (Odét)"
 short: "Odét"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20100101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les travailleurs détachés en Suisse
 823.201
 
 (Odét)
-du 21 mai 2003 (Etat le 1er janvier 2010)
+du 21 mai 2003 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 2, 4, 6, 7, 9, 14 et 15 de la loi fédérale du 8 octobre 1999
@@ -173,7 +173,7 @@ construction proprement dite
 
 montage et démontage d’éléments préfabriqués
 
-Travailleurs détachés – O
+Travailleurs détachés. O
 
 5.
 
@@ -344,9 +344,9 @@ Voir actuellement O du 12 avril 2006 sur le système d’information central sur
 migration (RS 142.513).
 RS 142.513
 Introduit par le ch. 11 de l’annexe 3 à l’O du 12 avril 2006 sur le système d’information
-central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
+central sur la migration, en vigueur depuis le 29 mai 2006 (RO 2006 1945).
 
-Travailleurs détachés – O
+Travailleurs détachés. O
 
 c.
 
@@ -498,7 +498,7 @@ RS 220
 RS 220
 RS 221.215.311
 
-Travailleurs détachés – O
+Travailleurs détachés. O
 
 k.
 
@@ -587,9 +587,9 @@ fédéral des migrations et de deux personnes de la Direction du travail du SECO
 
 Direction du travail du SECO La Direction en assure aussi le secrétariat. La commission se constitue elle-même. Elle édicte un règlement qui fixe les modalités de
 son organisation et notamment ses compétences, celles des sous-commissions, des
-membres et de la présidence. Elle soumet son règlement à l’approbation du Département fédéral de l’économie.22
+membres et de la présidence. Elle soumet son règlement à l’approbation du Département fédéral de l’économie, de la formation et de la recherche (DEFR)22.23
 
-Section 423
+Section 424
 
 Inspecteurs
 
@@ -602,7 +602,9 @@ Le volume de l’activité d’inspection visé à l’art. 7a de la loi est dé
 20
 21
 22
+
 23
+24
 
 8
 
@@ -631,19 +633,22 @@ Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er
 (RO 2009 5655).
 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5655).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5655).
 Introduite par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
 (RO 2006 965).
 
-Travailleurs détachés – O
+Travailleurs détachés. O
 
 823.201
 
 f.
 
 collaboration mise en place entre le canton et les partenaires sociaux dans le
-but de procéder à l’exécution commune de la loi et à l’observation du marché du travail au sens de l’art. 360b, al. 3, CO24;
+but de procéder à l’exécution commune de la loi et à l’observation du marché du travail au sens de l’art. 360b, al. 3, CO25;
 
 g.
 
@@ -653,11 +658,9 @@ Art. 16b
 
 Accord de prestations
 
-1 L’accord
+1 L’accord de prestations est passé entre le DEFR et chaque canton en vertu de l’art.
 
-de prestations est passé entre le Département fédéral de l’économie
-(DFE) et chaque canton en vertu de l’art. 7a, al. 3, de la loi.
-
+7a, al. 3, de la loi.
 2 L’accord de prestations précise en particulier:
 
 a.
@@ -693,7 +696,7 @@ Tâches de l’inspection
 
 Les activités de l’inspection portent sur les tâches suivantes:
 
-24
+25
 
 a.
 
@@ -752,7 +755,7 @@ ne sont en revanche pas pris en compte.
 
 et les partenaires sociaux a été fixée.
 
-Section 525
+Section 526
 
 Nombre de contrôles
 
@@ -773,9 +776,9 @@ Art. 17
 tion du travail du Secrétariat d’Etat à l’économie.
 2 L’autorité fédérale compétente pour connaître des litiges découlant de l’exécution
 
-de contrôles par la commission tripartite au sens de l’art. 360b, al. 5, CO26 est la
-Département fédéral de l’économie.27
-Art. 17a28
+de contrôles par la commission tripartite au sens de l’art. 360b, al. 5, CO27 est le
+DEFR.28
+Art. 17a29
 
 Liste des employeurs sanctionnés
 
@@ -791,11 +794,11 @@ b.
 interdiction temporaire d’offrir leurs services en Suisse.
 
 2 Les sanctions sont biffées de la liste cinq ans après leur prononcé.
-25
 26
 27
-
 28
+
+29
 
 10
 
@@ -808,7 +811,7 @@ du Conseil fédéral à la révision totale de la procédure fédérale, en vigu
 Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
 (RO 2006 965).
 
-Travailleurs détachés – O
+Travailleurs détachés. O
 
 Chapitre 5
 Section 1
@@ -820,7 +823,7 @@ Modification du droit en vigueur
 
 Art. 18
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-1. Ordonnance du 23 novembre 1994 sur le Registre central des étrangers29
+1. Ordonnance du 23 novembre 1994 sur le Registre central des étrangers30
 Art. 2, al. 1, let. e
 …
 Art. 4, al. 1, let. m
@@ -828,7 +831,7 @@ Art. 4, al. 1, let. m
 Art. 7, al. 2, let. h
 …
 2. Ordonnance du 20 mai 1987 sur les taxes perçues en application de la loi
-fédérale sur le séjour et l’établissement des étrangers (Tarif des taxes LSEE)30
+fédérale sur le séjour et l’établissement des étrangers (Tarif des taxes LSEE)31
 Art. 12, al. 1, let. n
 …
 
@@ -840,9 +843,9 @@ Art. 19
 1 La présente ordonnance entre en vigueur, sous réserve de l’al. 2, le 1er juin 2003.
 2 Les art. 1 à 9, 17 et 18 entrent en vigueur le 1er juin 2004.
 
-29
-
 30
+
+31
 
 [RO 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 ch. 3,
 2003 1380 art. 18 ch. 1, 2004 1569 ch. II 3 4813 annexe ch. 4, 2005 1321.
@@ -856,11 +859,11 @@ RO 2006 1945 art. 23]
 
 Marché du travail et possibilité de travail
 
-Annexe31
+Annexe32
 
-31
+32
 
 12
 
 Abrogée par le ch. 11 de l’annexe 3 à l’O du 12 avril 2006 sur le système
-d’information central sur la migration, avec effet au 29 mai 2006 (RS 142.513).
+d’information central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
