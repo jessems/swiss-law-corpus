@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "687"
 title: "Verordnung über den Gebührenbezug der Gemeinden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/61278/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/61280/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11580"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 687
 Verordnung
 über den Gebührenbezug der Gemeinden
-vom 23. November 2010* (Stand 1. Januar 2011)
+vom 23. November 2010* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1 und § 194
@@ -25,9 +25,13 @@ I. Allgemeine Bestimmungen
 
 Inhalt
 
-Die Verordnung regelt die Gebühren und den Ersatz von Auslagen für Amtshandlungen
-der Einwohner-, der Korporations- und der Kirchgemeinden. Sonderregelungen bleiben
-vorbehalten.
+1
+
+Die Verordnung regelt die Gebühren und den Ersatz von Auslagen für Amtshandlungen der Einwohner-, der Korporations- und der Kirchgemeinden. Sonderregelungen
+bleiben vorbehalten.
+2
+Sie regelt auch die Gebühren und den Ersatz von Auslagen für Amtshandlungen der
+Kindes- und Erwachsenenschutzbehörden. 3
 
 §2
 
@@ -36,22 +40,24 @@ Bezugsberechtigung
 Die Berechtigung zum Bezug von Gebühren steht den Gemeinden zu. Alle Gebühren
 und der Ersatz von Auslagen fallen in die Gemeindekasse.
 
+* G 2010 296
+1
+SRL Nr. 680
+2
+SRL Nr. 40
+3
+Eingefügt durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
+
+2
+
+Nr. 687
+
 §3
 
 Gebühr nach Zeitaufwand
 
 Bemisst sich die Gebühr nach dem Zeitaufwand, kommt grundsätzlich ein Stundenansatz von 60 bis 175 Franken zur Anwendung. Dieser ist von der Qualifikation und der
 Erfahrung der eingesetzten Mitarbeiterinnen und Mitarbeiter abhängig.
-
-* G 2010 296
-1
-SRL Nr. 680
-2
-SRL Nr. 40
-
-2
-
-Nr. 687
 
 II. Gebühren
 §4
@@ -93,8 +99,7 @@ Erstellung Publikation (für Zeitung, Anschlag, Internet), pro Seite
 Teilnahme an einer Sitzung, Augenschein, Einvernahme, Inventarisation, Dienstreise und dergleichen, wenn keine Gebühr für ein Rechtsgeschäft erhoben wird,
 Bei Dienstreisen werden zusätzlich die Fahrtauslagen und übrigen Spesen verrechnet.
 Aktenstudium, Vorbereitung von Sitzungen oder
-Beschlüssen, Entwurf von Entscheiden oder Vernehmlassungen, Nachschlagen in Protokollen und
-Registern usw., wenn keine Gebühr für ein Rechtsgeschäft erhoben wird,
+Beschlüssen, Entwurf von Entscheiden oder Ver-
 
 bis
 bis
@@ -142,6 +147,7 @@ nach Zeitaufwand
 nach Zeitaufwand
 
 Nr. 687
+
 10.
 11.
 12.
@@ -153,7 +159,11 @@ Nr. 687
 4.
 5.
 
+§6
+
 3
+nehmlassungen, Nachschlagen in Protokollen und
+Registern usw., wenn keine Gebühr für ein Rechtsgeschäft erhoben wird,
 Einlegen der Akten eines erledigten Falles in das
 Archiv, Scanning externer Dokumente, inbegriffen
 Registrierung usw.
@@ -163,9 +173,19 @@ mindestens
 Quittung und Kontrolle des hinterlegten Vermögenswertes
 
 nach Zeitaufwand
-Fr.
 
-2.50
+1.
+
+Anmeldung bei der Einwohnerkontrolle, für Familie oder Einzelperson
+Die Abmeldung ist unentgeltlich.
+Aufforderung zur Abgabe, Erneuerung oder Vorweisung von Schriften, zur Anmeldung oder zur
+Meldung eines Adresswechsels, je
+Ausstellung eines Interimsausweises, inbegriffen
+Kontrolle
+Erneuerung Interimsausweis
+Ausstellung einer Wohnsitzbestätigung
+Versenden nicht abgeholter Ausweisschriften an
+den Inhaber oder die Inhaberin
 
 Fr.
 
@@ -196,55 +216,46 @@ Fr.
 
 25.–
 
-Gebühren im Niederlassungswesen
-Anmeldung bei der Einwohnerkontrolle, für Familie oder Einzelperson
-Die Abmeldung ist unentgeltlich.
-Aufforderung zur Abgabe, Erneuerung oder Vorweisung von Schriften, zur Anmeldung oder zur
-Meldung eines Adresswechsels, je
-Ausstellung eines Interimsausweises, inbegriffen
-Kontrolle
-Erneuerung Interimsausweis
-Ausstellung einer Wohnsitzbestätigung
-Versenden nicht abgeholter Ausweisschriften an
-den Inhaber oder die Inhaberin
-
-§6
-
 Gebühren im Zivilstandswesen
-Bestattungsbewilligung / Kremationsbewilligung
 
-§7
-1.
-
-Gebühren und Auslagen der Vormundschaftsbehörde
-Prüfung und Genehmigung der Rechnung
-und des Berichts eines Vormundes oder
-einer Vormundin, eines Beirates oder einer Beirätin oder eines Beistandes oder
-einer Beiständin:
+Gebühren und Auslagen der Kindes- und Erwachsenenschutzbehörde
+Genehmigung der Rechnung und Prüfung
+des Berichts eines Vormundes oder einer
+Vormundin, eines Beistandes oder einer
+Beiständin:
 Die Gebühr beträgt generell
 Massgebend ist das Reinvermögen.
-In besonders umfangreichen und zeitraubenden Fällen kann die generelle Gebühr
-bis zum anderthalbfachen Betrag erhöht
-werden
+In besonders umfangreichen und zeitaufwendigen Fällen kann die generelle
 
-mindestens
-höchstens
+4
+
+2.50
+
+Gebühren im Niederlassungswesen
+
+Bestattungsbewilligung / Kremationsbewilligung
+
+§ 74
+
+Fr.
+
 mindestens
 höchstens
 
 Fr.
 Fr.
-.
 
 1,5‰
 100.–
-2 300.–
-150.–
-3 450.–
+2 500.–
+
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
 
 4
 
 Nr. 687
+Gebühr bis zum anderthalbfachen Betrag
+erhöht werden:
 
 2.
 
@@ -266,11 +277,19 @@ Nr. 687
 
 Ausfertigung
 Kopien
-Übrige Verrichtungen der Vormundschaftsbehörde
+Übrige Verrichtungen der Kindes- und
+Erwachsenenschutzbehörde
 
+mindestens
+Fr.
+höchstens
+Fr.
 gemäss § 4 Ziffer 3
 gemäss § 4 Ziffer 4
 gemäss § 4
+
+150.–
+3 750.–
 
 Gebühren und Auslagen der Teilungsbehörde
 Aufbewahrung Verfügungen von Todes wegen (inkl. Registereintrag und
@@ -367,7 +386,7 @@ Nr. 687
 
 6.
 
-3
+5
 
 SR 210
 
@@ -378,7 +397,7 @@ Anstelle der Gebühren gemäss den Ziffern
 sich nach dem Zeitaufwand und der Höhe
 des Nachlasses.
 Erbgangsbescheinigung gemäss Artikel
-559 des Schweizerischen Zivilgesetzbuches 3:
+559 des Schweizerischen Zivilgesetzbuches 5:
 Gebührenrahmen
 Ausfertigung
 Kopien
@@ -441,14 +460,14 @@ III. Schlussbestimmungen
 
 Aufhebung eines Erlasses
 
-Die Verordnung über den Gebührenbezug der Gemeinden vom 16. Dezember 2003 4
+Die Verordnung über den Gebührenbezug der Gemeinden vom 16. Dezember 2003 6
 wird aufgehoben.
 
 § 11
 
 Änderung eines Erlasses
 
-Die Verordnung über das Vormundschaftswesen vom 25. September 2001 5 wird wie
+Die Verordnung über das Vormundschaftswesen vom 25. September 2001 7 wird wie
 folgt geändert:
 § 27 Absatz 1
 1
@@ -459,10 +478,10 @@ Für ihre Verrichtungen erhebt die Vormundschaftsbehörde Gebühren nach den
 
 Änderung weiterer Erlasse
 In den folgenden Erlassen werden die Verweise auf diese Verordnung angepasst (Beschlussdatum):
-– Verordnung zum Bürgerrechtsgesetz vom 9. Mai 1995 6,
+– Verordnung zum Bürgerrechtsgesetz vom 9. Mai 1995 8,
 – Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen
-und Ausländer und zum Asylgesetz vom 27. November 2009 7,
-– Verordnung über die Gebühren im Schatzungswesen vom 24. Juni 1983 8.
+und Ausländer und zum Asylgesetz vom 27. November 2009 9,
+– Verordnung über die Gebühren im Schatzungswesen vom 24. Juni 1983 10.
 
 § 13
 
@@ -474,14 +493,14 @@ Im Namen des Regierungsrates
 Der Präsident: Anton Schwinggruber
 Der Staatsschreiber: Markus Hodel
 
-4
+6
 
 G 2003 430 (SRL Nr. 687)
 SRL Nr. 206
-6
-SRL Nr. 3
-7
-SRL Nr. 8
 8
+SRL Nr. 3
+9
+SRL Nr. 8
+10
 SRL Nr. 686
-5
+7
