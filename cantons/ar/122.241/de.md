@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "122.241"
 title: "Verordnung des Regierungsrates zum Asylwesen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/8981/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/8982/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2477"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 des Regierungsrates zum Asylwesen
 (RR AsylVo)
-vom 11. Dezember 2007 (Stand 1. Januar 2008)
+vom 11. Dezember 2007 (Stand 1. Januar 2013)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf die Verordnung des Kantonsrates vom 24. September 2007
@@ -26,7 +26,8 @@ Zuweisungsgrenze (Art. 2 KR AsylVo)
 
 1
 
-Die Zuweisungsgrenze gemäss Art. 2 Abs. 1 lit. b der Verordnung des Kantonsrates zum Asylwesen beträgt 1 Prozent.
+Die Zuweisungsgrenze gemäss Art. 2 Abs. 1 lit. b der Verordnung des
+Kantonsrates zum Asylwesen beträgt 1 Prozent.
 Art. 2
 
 Unterstützungen (Art. 13 KR AsylVo)
@@ -54,8 +55,8 @@ Die Rückkehrhilfe des Kantons beträgt pro Person höchstens 1 000 Franken, pro
 1)
 
 KR AsylVO (bGS 122.24)
-
-1060
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 1060
 
 1
 
@@ -108,7 +109,8 @@ Der Pauschalbeitrag an die Bildungs- und Beschäftigungsprogramme richtet sich n
 Gemeinden bedarf es einer Leistungsvereinbarung mit dem Departement Inneres und Kultur.
 3
 
-Bei vormundschaftlichen Massnahmen, deren Kosten nicht durch Sozialversicherungen oder Dritte abgedeckt sind, setzt die Anrechnung eine vorgängige Kostengutsprache des Betreuungsdienstes voraus.
+Bei kindes- oder erwachsenenschutzrechtlichen Massnahmen, deren Kosten nicht durch Sozialversicherungen oder Dritte abgedeckt sind, setzt die
+Anrechnung eine vorgängige Kostengutsprache des Amtes für Gesellschaft voraus. *
 4
 
 Für Kinder von Asylpersonen, die den obligatorischen Schulunterricht besuchen, wird ein Beitrag von 7 500 Franken pro Kind und Schuljahr an die
@@ -120,14 +122,65 @@ Erhalten Asylpersonen durch Anerkennung oder aus anderen Gründen
 einen dauernden Aufenthalt in der Schweiz, werden allfällige Nachzahlungen von Beiträgen an die Sozialversicherungen (insbesondere AHV, IV) für
 die Dauer einer Sozialhilfeabhängigkeit während dem Status als Asylperson
 anerkannt.
+
+2
+
+Ausserrhodische Gesetzessammlung
+
 Art. 6
 1
 
-2
+122.241
 
 Schlussbestimmung
 
 Die Verordnung tritt am 1. Januar 2008 in Kraft.
+
+3
+
+122.241
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.12.2012
+
+4
+
+Inkrafttreten
+01.01.2013
+
+Element
+Art. 5 Abs. 3
+
+Änderung
+geändert
+
+Lf. Nr. / Abl.
+1241 / 2012, S. 1504
+
+Ausserrhodische Gesetzessammlung
+
+122.241
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 5 Abs. 3
+
+Beschluss
+11.12.2012
+
+Inkrafttreten
+01.01.2013
+
+Änderung
+geändert
+
+Lf. Nr. / Abl.
+1241 / 2012, S. 1504
+
+5
 
 122.241
 
