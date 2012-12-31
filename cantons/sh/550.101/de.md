@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "550.101"
 title: "Brandschutzverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/73766/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/73768/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14599"
 format: "pdf"
 ---
@@ -264,7 +264,7 @@ kantonale Fachstelle für die Bereiche Feuerwehralarmierung, Feuerwehrtechnik, L
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010
+1/2013
 
 5
 
@@ -302,9 +302,9 @@ Die Feuerwehr der Stadt Schaffhausen ist kantonale Stützpunktfeuerwehr.
 2 Regionale Stützpunktfeuerwehren sind
 a) Schaffhausen für Bargen, Dörflingen und Merishausen;
 b) Neuhausen am Rheinfall für Beggingen, Beringen, Buchberg,
-Gächlingen, Guntmadingen, Hallau, Löhningen, Neunkirch,
-Oberhallau, Rüdlingen, Schleitheim, Siblingen, Trasadingen
-und Wilchingen.
+16)
+Gächlingen, … , Hallau, Löhningen, Neunkirch, Oberhallau,
+Rüdlingen, Schleitheim, Siblingen, Trasadingen und Wilchingen.
 c) Stein am Rhein für Buch, Hemishofen und Ramsen;
 d) Thayngen für Büttenhardt, Lohn und Stetten.
 
@@ -357,7 +357,8 @@ der Schaffhauser Polizei.
 Feuerwehren.
 3 Die Kosten für die Beschaffung und den Unterhalt der Alarmzentrale werden dem Brandschutzfonds belastet. Die Schaffhauser Polizei stellt das Personal für den Betrieb der Alarmzentrale ohne
 Kostenverrechnung zur Verfügung. Diese Leistung wird mit dem
-Anschluss der Mitarbeitenden der Schaffhauser Polizei an die Alarmzentrale ohne Kostenverrechnung ausgeglichen.
+Anschluss der Mitarbeitenden der Schaffhauser Polizei an die
+Alarmzentrale ohne Kostenverrechnung ausgeglichen.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -798,6 +799,9 @@ dem Stand der Technik entsprechen.
 3 Beiträge des Bundes oder Dritter werden für die Berechnung der
 beitragsberechtigten Kosten abgezogen, ausgenommen die Beiträge der Grundeigentümer.
 
+§ 44
+Auflagen
+
 Schaffhauser Rechtsbuch 1997
 
 1/2010
@@ -808,16 +812,14 @@ Schaffhauser Rechtsbuch 1997
 
 Brandschutzverordnung
 
-§ 44
-Auflagen
-
-Rückforderung
-von Beiträgen
-
 Der Beitragsempfänger und dessen Rechtsnachfolger hat die Anlage, die Einrichtung oder das Gerät einwandfrei zu unterhalten
 und dauernd betriebsbereit zu halten. Die Kantonale Feuerpolizei
 kann Anlagen, Einrichtungen und Geräte, für die Beiträge geleistet
 wurden, jederzeit kontrollieren.
+
+Rückforderung
+von Beiträgen
+
 § 45
 Beiträge können zurückgefordert werden, wenn:
 a) Auflagen nach § 44 dieser Verordnung trotz Mahnung nicht
@@ -836,7 +838,8 @@ Beiträge
 Ein Beitrag ist verwirkt, wenn er nicht innert Jahresfrist nach der
 Anschaffung, Inbetriebnahme oder Abnahme der beitragsberechtigten Einrichtungen, Geräte und Ausrüstungen beansprucht wird.
 2 Wenn Bedingungen der Beitragszusicherung oder dieser Verordnung nicht eingehalten worden sind, wird kein Beitrag ausgerichtet.
-3 Für Beiträge im baulichen Brandschutz beginnt die Jahresfrist mit
+3
+Für Beiträge im baulichen Brandschutz beginnt die Jahresfrist mit
 dem Bezug des Gebäudes beziehungsweise der Inbetriebnahme
 12)
 der beitragsberechtigten Anlage.
@@ -854,11 +857,14 @@ Beiträge an Massnahmen des vorbeugenden
 Brandschutzes
 11)
 
-1 Für die nachfolgenden, freiwillig erstellten, in oder an das Gebäude ein- oder angebaute Brandschutzmassnahmen leistet der Kanton nach der Abnahme durch die Kantonale Feuerpolizei einen Beitrag von maximal 25 % der Erstellungskosten:
+1
+Für die nachfolgenden, freiwillig erstellten, in oder an das Gebäude ein- oder angebaute Brandschutzmassnahmen leistet der Kanton nach der Abnahme durch die Kantonale Feuerpolizei einen Beitrag von maximal 25 % der Erstellungskosten:
 a) Von der VKF zugelassene Brandmeldeanlagen mit automatischer Alarmübermittlung zur Einsatzzentrale der Schaffhauser
 Polizei;
 b) Von der VKF zugelassene Sprinkleranlagen mit automatischer
 Alarmübermittlung zur Einsatzzentrale der Schaffhauser Polizei;
+c) Gasmeldeanlagen mit automatischer Alarmübermittlung zur
+Einsatzzentrale der Schaffhauser Polizei;
 
 Schaffhauser Rechtsbuch 1997
 
@@ -866,12 +872,11 @@ Brandschutzverordnung
 
 550.101
 
-c) Gasmeldeanlagen mit automatischer Alarmübermittlung zur
-Einsatzzentrale der Schaffhauser Polizei;
 d) Sprühflutanlagen;
 e) Blitzschutzanlagen;
 f) Wasserlöschposten.
-2 Als Berechnungsgrundlage für den Beitrag gilt die Minimalvariante, welche zur Erreichung des Schutzzieles genügt. Von der Minimalvariante abweichende Kosten sind durch den Gesuchsteller mit
+2
+Als Berechnungsgrundlage für den Beitrag gilt die Minimalvariante, welche zur Erreichung des Schutzzieles genügt. Von der Minimalvariante abweichende Kosten sind durch den Gesuchsteller mit
 dem Beitragsgesuch auszuweisen.
 3 Keine Beiträge werden ausgerichtet für die Planung und die periodischen Kontrollen von Brandschutzeinrichtungen.
 § 48
@@ -889,17 +894,23 @@ III.
 Beiträge an die Feuerwehren
 
 § 50
-1 Der Kanton leistet Beiträge für die Anschaffung von Alarmie- Berechtigung
+Der Kanton leistet Beiträge für die Anschaffung von Alarmie- Berechtigung
 rungseinrichtungen, beweglichem Feuerwehrmaterial und Mannschaftsausrüstung, die für die Schadenabwehr bei Bränden, Explosionen und Elementarereignissen sowie bei technischen Einsätzen
 notwendig und zweckmässig sind. Bei gemeinsamen Beschaffungen werden die Beiträge gemäss Art. 32 BSG an den Endverbraucher ausgerichtet.
-2 An Anschaffungen, die nicht notwendig, unwirtschaftlich oder, abgesehen von Löschmitteln, für den Verbrauch bestimmt sind, werden keine Beiträge gewährt.
+2
+An Anschaffungen, die nicht notwendig, unwirtschaftlich oder, abgesehen von Löschmitteln, für den Verbrauch bestimmt sind, werden keine Beiträge gewährt.
 3 Beiträge an die Beschaffung von besonderen oder kostenintensiven Geräten oder Fahrzeugen können davon abhängig gemacht
 werden, dass mehrere Feuerwehren diese gemeinsam beschaffen,
 unterhalten und einsetzen.
-4 Gemeinden, welche infolge Zusammenschlusses mit anderen
+4
+Gemeinden, welche infolge Zusammenschlusses mit anderen
 Gemeinden nach dem 31. Dezember 2004 aus mehreren Ortsteilen
 bestehen, erhalten den Subventionssatz für Verbandsfeuerwehren,
 sofern sie deren Leistungsauftrag gemäss § 13 und § 21 erfüllen.
+5
+Bundesbeiträge an die Schadenwehren werden dem Kantonalen
+Brandschutzfonds gutgeschrieben. Für Anschaffungen, welche
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -911,11 +922,8 @@ Schaffhauser Rechtsbuch 1997
 
 Brandschutzverordnung
 
-5 Bundesbeiträge an die Schadenwehren werden dem Kantonalen
-Brandschutzfonds gutgeschrieben. Für Anschaffungen, welche
 aufgrund von Bundesbeiträgen getätigt werden, leistet der Kanton
 Beiträge gemäss Art. 32 BSG.
-
 § 50a
 Stützpunktfeuerwehren
 
@@ -933,8 +941,7 @@ c) regionalen Stützpunktfeuerwehren Stein am Rhein und Thayngen je 10'000 Frank
 § 51
 Verfahren
 
-1
-Für einzelne Anschaffungen von mehr als 250'000 Franken ist vor
+1 Für einzelne Anschaffungen von mehr als 250'000 Franken ist vor
 der Bestellung ein Beitragsgesuch mit den technischen Grundlagen
 sowie ein detaillierter Kostenvoranschlag an die Kantonale Feuerpolizei einzureichen. Für die Beschaffung sind die Submissionsvorschriften zu beachten. Das Feuerwehrinspektorat ist vor der Ausschreibung beratend beizuziehen.
 2 Die Kantonale Feuerpolizei stellt die beitragsberechtigten Kosten
@@ -952,7 +959,8 @@ Ersatz
 18
 
 1 Bei Ersatzbeschaffungen vor Ablauf der Amortisationszeit werden
-die Beiträge anteilsmässig gekürzt. Ersatzbeschaffungen nach Ab-
+die Beiträge anteilsmässig gekürzt. Ersatzbeschaffungen nach Ablauf der Amortisationszeit werden subventioniert, wenn sie einem
+Bedürfnis entsprechen. Erlöse aus ersetzten Fahrzeugen, Geräten
 
 Schaffhauser Rechtsbuch 1997
 
@@ -960,11 +968,8 @@ Brandschutzverordnung
 
 550.101
 
-lauf der Amortisationszeit werden subventioniert, wenn sie einem
-Bedürfnis entsprechen. Erlöse aus ersetzten Fahrzeugen, Geräten
 oder Ausrüstungen werden bei der Festlegung der beitragsberechtigten Kosten der Ersatzbeschaffung angerechnet.
-2
-Unterhalts- und Reparaturkosten sowie Abonnements- und Servicekosten sind nicht beitragsberechtigt.
+2 Unterhalts- und Reparaturkosten sowie Abonnements- und Servicekosten sind nicht beitragsberechtigt.
 
 IV.
 § 53
@@ -993,8 +998,10 @@ richtet sich nach der Empfehlung zur Finanzierung der Wasserversorgung (W1006) d
 h) die Erstellung netzunabhängiger Löschwassereinrichtungen,
 welche für die Löschwasserentnahme durch die Feuerwehr
 notwendig und geeignet sind.
-3 Für Anlagen oder Einrichtungen, die überwiegend zur Verbesserung der Trink- und Brauchwasserversorgung dienen, werden die
+3
+Für Anlagen oder Einrichtungen, die überwiegend zur Verbesserung der Trink- und Brauchwasserversorgung dienen, werden die
 Beiträge um 50 % gekürzt.
+4 An Einkaufssummen, welche Gemeinden an regionale Wasserversorgungen zu erbringen haben, werden einmalige Beiträge von
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1006,9 +1013,9 @@ Schaffhauser Rechtsbuch 1997
 
 Brandschutzverordnung
 
-4 An Einkaufssummen, welche Gemeinden an regionale Wasserversorgungen zu erbringen haben, werden einmalige Beiträge von
 25 % ausgerichtet, sofern die Anlagen für die Löschwasserversorgung notwendig und für diese nicht bereits früher Beiträge ausgerichtet worden sind.
-5 Es werden keine Beiträge gewährt für:
+5
+Es werden keine Beiträge gewährt für:
 a) Projekte, die den kantonalen Konzepten, Vorschriften und Normen widersprechen;
 b) Projekte mit erteilter Beitragszusicherung, bei denen wesentliche Änderungen ohne schriftliche Zustimmung der kantonalen
 Feuerpolizei vorgenommen wurden;
@@ -1025,34 +1032,31 @@ Funktionären;
 l) Öffentlichkeitsarbeit;
 m) Versicherungsprämien und amtliche Gebühren;
 n) die Mehrwertsteuer bei mehrwertsteuerpflichtigen Wasserversorgungen.
-
 § 54
 Verfahren
 
 20
 
-Beitragsgesuche mit einer Investitionssumme über 20'000 Franken sind vor Baubeginn der Kantonalen Feuerpolizei einzureichen.
+1 Beitragsgesuche mit einer Investitionssumme über 20'000 Franken sind vor Baubeginn der Kantonalen Feuerpolizei einzureichen.
 Bauarbeiten dürfen erst aufgenommen werden, wenn der Beitrag
 durch die Kantonale Feuerpolizei schriftlich zugesichert worden ist.
 2 Gesuche mit einer Investitionssumme von weniger als 20'000
 Franken können, sofern die erstellten Anlagen und Einrichtung den
 Vorschriften und Normen für die Löschwasserversorgung entsprechen, nach Vorliegen der Schlussabrechnung eingereicht werden.
 3 … 13)
-4
-Die Kantonale Feuerpolizei prüft die Gesuche in Zusammenarbeit
+4 Die Kantonale Feuerpolizei prüft die Gesuche in Zusammenarbeit
 14)
 mit dem Kantonalen Tiefbauamt und dem Interkantonalen Labor
 auf die Notwendigkeit, Zweckmässigkeit, Wirtschaftlichkeit und, ob
 die Anlagen den kantonalen und regionalen Planungen sowie den
-1
+geltenden Vorschriften entsprechen. Vor der Zusicherung des Beitrages kann eine Analyse durch Experten in Bezug auf Machbarkeit
 
 Schaffhauser Rechtsbuch 1997
 
-Brandschutzverordnung
-
 550.101
 
-geltenden Vorschriften entsprechen. Vor der Zusicherung des Beitrages kann eine Analyse durch Experten in Bezug auf Machbarkeit
+Brandschutzverordnung
+
 und Kosten angeordnet werden. Vor der Zusicherung des Beitrages kann die Kantonale Feuerpolizei die nötigen Abklärungen und
 Ergänzungen verlangen. Mit der Beitragszusicherung wird die voraussichtliche Höhe des Beitrages bekannt gegeben und die Aus5)
 führungsfrist festgesetzt.
@@ -1077,12 +1081,17 @@ F.
 Finanzierung
 
 § 56
-Der Kanton finanziert seine Aufwendungen für den Brandschutz Brandschutzdurch die Brandschutzabgabe der Gebäudeeigentümer, Beiträge abgabe
+1 Der Kanton finanziert seine Aufwendungen für den Brandschutz Brandschutzdurch die Brandschutzabgabe der Gebäudeeigentümer, Beiträge abgabe
 11)
 der Versicherungsgesellschaften sowie Gebühren.
 2 Die Höhe der Brandschutzabgabe richtet sich nach dem Gebäudeversicherungswert und nach der Bau- und Betriebsklasse gemäss der letzten Gebäudeschätzung.
 3 Die Gebäude werden in folgende Bau- und Betriebsklassen eingeteilt: Zur Bauklasse 1 gehören Gebäude, deren Umfassungswände, Dachflächen, Tragkonstruktionen und Decken zu mindestens vier Fünftel aus Bauelementen, die wenigstens als feuerhemmend (F30) gelten, bestehen. Zur Bauklasse 2 gehören alle Gebäude, die nicht unter die Bauklasse 1 fallen. Die Einteilung in Betriebsklassen erfolgt nach der nutzungsabhängigen Gefährdung:
+
+Betriebsklasse
 1
+
+Gefährdung
+gering
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1094,17 +1103,14 @@ Schaffhauser Rechtsbuch 1997
 
 Brandschutzverordnung
 
-Betriebsklasse
-Gefährdung
-1
-gering
 2
 erhöht
 3
 hoch
 4
 sehr hoch
-4 Die Brandschutzabgabe wird jährlich erhoben und beträgt pro
+4
+Die Brandschutzabgabe wird jährlich erhoben und beträgt pro
 tausend Franken Versicherungswert für ein ganzes Kalender15)
 jahr:
 Bauklasse
@@ -1139,19 +1145,21 @@ zu entrichten. Angebrochene Monate werden voll berechnet. Vorbehalten bleibt die
 § 58
 Brandschutzfonds
 
-22
-
-1
-Die Brandschutzabgabe und die Beiträge der privaten Versicherungsgesellschaften gemäss Art. 39 BSG werden dem Kantonalen
+1 Die Brandschutzabgabe und die Beiträge der privaten Versicherungsgesellschaften gemäss Art. 39 BSG werden dem Kantonalen
 Brandschutzfonds gutgeschrieben. Aus diesem werden sämtliche
 Aufwendungen des Brandschutzes und der Feuerpolizei bestritten.
-2
-Zeigt die Jahresrechnung, dass der Brandschutzfonds zur Deckung der Brandschutzaufwendungen nicht ausgereicht hat, wird
+2 Zeigt die Jahresrechnung, dass der Brandschutzfonds zur Deckung der Brandschutzaufwendungen nicht ausgereicht hat, wird
 die Brandschutzabgabe für das Folgejahr entsprechend erhöht.
-3
-Erreicht der Brandschutzfonds infolge von Überschüssen eine
+3 Erreicht der Brandschutzfonds infolge von Überschüssen eine
 Höhe von mehr als der Hälfte des durchschnittlichen Jahresumsatzes, wird die Brandschutzabgabe im Folgejahr reduziert.
-4 Der Brandschutzfonds wird durch die Gebäudeversicherung verwaltet. Er ist zum Zinssatz für variable Hypotheken der Schaffhauser Kantonalbank zu verzinsen.
+4
+Der Brandschutzfonds wird durch die Gebäudeversicherung verwaltet. Er ist zum Zinssatz für variable Hypotheken der Schaffhauser Kantonalbank zu verzinsen.
+
+§ 59
+Verrechnung
+von Feuerwehreinsatzkosten
+
+22
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1159,14 +1167,9 @@ Brandschutzverordnung
 
 550.101
 
-§ 59
-1
-Die Gemeinden erlassen eine Gebührenordnung über die verre- Verrechnung
-Feuerwehrchenbaren Einsatzkosten der Feuerwehr gemäss Art. 27 Abs. 2 von
-einsatzkosten
+1 Die Gemeinden erlassen eine Gebührenordnung über die verrechenbaren Einsatzkosten der Feuerwehr gemäss Art. 27 Abs. 2
 und 3 BSG.
-2
-Bei ausserordentlichen Unterstützungseinsätzen von Stützpunktoder Nachbarwehren kann die Kantonale Feuerpolizei die Einsatzkosten der unterstützenden Feuerwehr ganz oder teilweise übernehmen, wenn sie den Einsatz nach Absprache mit der Einsatzleitung angeordnet oder genehmigt hat. Ausserordentliche Unterstützungseinsätze sind insbesondere dann gegeben, wenn die zuständige Orts-, Betriebs- oder Verbandsfeuerwehr das Ereignis auch
+2 Bei ausserordentlichen Unterstützungseinsätzen von Stützpunktoder Nachbarwehren kann die Kantonale Feuerpolizei die Einsatzkosten der unterstützenden Feuerwehr ganz oder teilweise übernehmen, wenn sie den Einsatz nach Absprache mit der Einsatzleitung angeordnet oder genehmigt hat. Ausserordentliche Unterstützungseinsätze sind insbesondere dann gegeben, wenn die zuständige Orts-, Betriebs- oder Verbandsfeuerwehr das Ereignis auch
 mit ihren gesamten personellen und materiellen Mitteln nicht zu
 bewältigen vermag. Über die Kostenübernahme entscheidet die
 7)
@@ -1182,8 +1185,7 @@ und Ingenieuren, Kategorie C, verrechnet.
 2 Der Aufwand des Feuerwehrinspektorates gemäss Art. 32a Abs.
 2 BSG wird pauschal mit 80 Franken pro Stunde verrechnet. Die
 Kostenverrechnung ist vorgängig anzukündigen.
-3
-Für Verfügungen der Feuerpolizei werden keine Gebühren erhoben. Ausgenommen sind Verfügungen, mit denen bereits verfügte
+3 Für Verfügungen der Feuerpolizei werden keine Gebühren erhoben. Ausgenommen sind Verfügungen, mit denen bereits verfügte
 Anordnungen durchgesetzt werden. Die Verwaltungsgebührenverordnung ist anwendbar.
 
 G.
@@ -1194,11 +1196,15 @@ G.
 Die in dieser Verordnung definierten technischen und organisatori- Übergangsschen Anforderungen an die Feuerwehren und Wasserversorgun- bestimmung
 gen sind bis 31. Dezember 2006 umzusetzen.
 § 61
-1 Mit dem In-Kraft-Treten dieser Verordnung werden aufgehoben:
+Mit dem In-Kraft-Treten dieser Verordnung werden aufgehoben:
 Änderung
 bisherigen
-- § 1 Abs. 2; § 6 Abs. 2; §§ 18 - 35 der Verordnung über die Or- Rechts
+§ 1 Abs. 2; § 6 Abs. 2; §§ 18 - 35 der Verordnung über die Or- Rechts
 ganisation und Schutzmassnahmen bei ausserordentlichen Ereignissen (Katastrophen- und Nothilfeverordnung) vom 28. Oktober 1997.
+- Verordnung über den Brandschutz vom 9. August 1994.
+1
+
+-
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1210,13 +1216,9 @@ Schaffhauser Rechtsbuch 1997
 
 Brandschutzverordnung
 
-Verordnung über den Brandschutz vom 9. August 1994.
-Mit dem In-Kraft-Treten dieser Verordnung werden folgende Erlasse geändert:
+2 Mit dem In-Kraft-Treten dieser Verordnung werden folgende Erlasse geändert:
 - Verordnung über die Organisation und Schutzmassnahmen bei
 ausserordentlichen Ereignissen (Katastrophen- und Nothilfeverordnung) vom 28. Oktober 1997:
--
-
-2
 
 §
 
@@ -1228,7 +1230,8 @@ b) Feuerwehren der Gemeinden und Betriebsfeuerwehren
 13 Abs. 1
 
 Die Gemeinden legen fest, wer innerhalb der Gemeinde für die
-Alarmierung verantwortlich ist. Diese Stelle koordiniert alle Alarmierungsbelange in der Gemeinde (insbesondere Feuerwehr, Samaritervereine, Gemeindeführungsstab, Bevölkerung),
+Alarmierung verantwortlich ist. Diese Stelle koordiniert alle
+Alarmierungsbelange in der Gemeinde (insbesondere Feuerwehr, Samaritervereine, Gemeindeführungsstab, Bevölkerung),
 und ist für die Kontakte zu den Nachbargemeinden und den
 kantonalen Behörden zuständig.
 §
@@ -1252,9 +1255,7 @@ In-Kraft-Treten
 
 § 62
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
-3)
-2
-Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+2 Sie ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -1276,6 +1277,7 @@ Fussnoten:
 13)
 14)
 15)
+16)
 
 SHR 700.100.
 SHR 550.100.
@@ -1298,10 +1300,12 @@ Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
 2010 (Amtsblatt 2010, S. 726).
 Fassung gemäss RRB vom 19. Oktober 2010, in Kraft getreten am
 1. Januar 2011 (Amtsblatt 2010, S. 1529).
+Aufgehoben durch RRB vom 20. November 2012, in Kraft getreten
+am 1. Januar 2013 (Amtsblatt 2012, S. 1729).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 25
 
