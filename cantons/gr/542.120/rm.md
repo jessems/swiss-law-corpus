@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.120"
 title: "Verordnung zum Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "rm"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/44882/rm"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/44884/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8347"
 format: "pdf"
 ---
@@ -54,14 +54,20 @@ L'uffizi è cumpetent per:
 a) dar las infurmaziuns tar dumondas cumplexas en connex cun la
 subordinaziun sut l'obligaziun da s'assicurar respectivamain cun la
 liberaziun da l'obligaziun da s'assicurar;
-b) coordinar l'execuziun da l'obligaziun da s'assicurar cun la
-confederaziun e cun ils chantuns;
+
 1) DG 542.100
+
+1-1-2013
 
 1
 
 542.120
 
+O tar la lescha davart l'assicuranza da malsauns e la red. da las premias
+b)
+c)
+
+II.
 Retard dal
 pajament
 1. definiziuns
@@ -73,13 +79,10 @@ perdita
 3. annunzias
 davart scussiuns
 
-O tar la lescha davart l'assicuranza da malsauns e la red. da las premias
-c)
-
+coordinar l'execuziun da l'obligaziun da s'assicurar cun la
+confederaziun e cun ils chantuns;
 sclerir dumondas da princip tar assicuranzas da l'exteriur en connex
 cun l'execuziun da l'obligaziun da s'assicurar.
-
-II.
 
 Ometter da pajar premias e participaziuns als custs
 
@@ -105,7 +108,6 @@ c) tschains da retard;
 d) custs da scussiun;
 e) perioda pertutgada.
 Art. 5 4)
-1
 Las assicuranzas ston annunziar a l'institut d'assicuranza sociala dal
 chantun Grischun (IAS) debituras e debiturs stumads, e quai entaifer
 30 dis suenter che la dumonda da cuntinuaziun è vegnida inoltrada u
@@ -115,9 +117,8 @@ federala davart la scussiun ed il concurs 5).
 2
 Las annunzias ston cuntegnair las indicaziuns prescrittas en l'artitgel 4
 literas a fin e.
-3
-Ellas han la pussaivladad d'annunziar debituras e debiturs al IAS gia
-suenter che la dumonda da scussiun è vegnida inoltrada a l'uffizi da
+1
+
 1) DG 542.100
 2) CS 281.1
 3) CS 832.102
@@ -126,10 +127,15 @@ suenter che la dumonda da scussiun è vegnida inoltrada a l'uffizi da
 
 2
 
+1-1-2013
+
 O tar la lescha davart l'assicuranza da malsauns e la red. da las premias
 
 542.120
 
+3
+Ellas han la pussaivladad d'annunziar debituras e debiturs al IAS gia
+suenter che la dumonda da scussiun è vegnida inoltrada a l'uffizi da
 scussiun per laschar examinar, sch'il chantun surpiglia las pretensiuns. En
 quests cas na dastga la dumonda da cuntinuaziun betg vegnir inoltrada fin
 che la resposta dal IAS è avant maun.
@@ -138,6 +144,7 @@ Il IAS communitgescha a las assicuranzas il pli tard 30 dis suenter
 l'annunzia, sche las pretensiuns vegnan surpigliadas dal chantun dal
 tuttafatg u per part sin basa d'in dretg d'ina reducziun individuala da las
 premias u perquai che las pretensiuns na pon betg vegnir incassadas.
+
 Art. 6
 Il barat da datas sa drizza tenor las prescripziuns da la confederaziun 4. barat da datas
 davart il barat da datas per reducir las premias. Sche talas n'èn betg avant
@@ -174,10 +181,11 @@ attest da perdita è avant maun.
 3
 Sche las premissas da l'alinea 1 èn ademplidas, po il chantun far
 extincziuns da sai anora.
-
 1) l'art. 7 vegn mess en vigur pir pli tard – cf. art. 29 al. 2
 2) CS 832.10
 3) l'art. 8 vegn mess en vigur pir pli tard – cf. art. 29 al. 2
+
+1-1-2013
 
 3
 
@@ -189,6 +197,7 @@ c) access e custs
 da revisiun
 
 O tar la lescha davart l'assicuranza da malsauns e la red. da las premias
+
 Art. 9 1)
 1
 Las furnituras ed ils furniturs da prestaziuns ch'èn admess a quint da
@@ -242,7 +251,6 @@ Art. 13
 1
 Persunas ch'èn obligadas da pajar taglia e ch'èn en scolaziun han in dretg
 independent che las premias vegnian reducidas, premess che terzas
-persunas na survegnian – en il rom da la taxaziun da la taglia – naginas
 1) l'art. 9 vegn mess en vigur pir pli tard – cf. art. 29 al. 2
 2) CS 832.10
 3) CS 832.10
@@ -250,10 +258,13 @@ persunas na survegnian – en il rom da la taxaziun da la taglia – naginas
 
 4
 
+1-1-2013
+
 O tar la lescha davart l'assicuranza da malsauns e la red. da las premias
 
 542.120
 
+persunas na survegnian – en il rom da la taxaziun da la taglia – naginas
 deducziuns per uffants u naginas deducziuns da sustegn per questa
 scolaziun tenor la lescha chantunala da taglia.
 2
@@ -290,15 +301,19 @@ La cessiun dal dretg sin reducziun da las premias vegn resguardada da la Resguar
 cassa da cumpensaziun da la AVS il pli tard 3 mais suenter l'entrada da cessiun
 l'annunzia.
 Art. 17
-1
+1 1)
 Per fixar las premias ch'èn decisivas per la reducziun da las premias Premias decisivas
 vegnan las premias medias mensilas per l'assicuranza obligatorica per la
 tgira da persunas malsaunas, ch'èn vegnidas fixadas da la confederaziun
-per categoria da persunas e per regiun, reducidas per 8 pertschient.
+per categoria da persunas e per regiun, reducidas per 10 pertschient.
 Quellas ston vegnir arrundadas sin il proxim franc.
 2
 Tar l'eruida dal dretg cumplain resulta la premia decisiva sco summa da
 las singulas premias decisivas.
+
+1) versiun tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner 2013
+
+1-1-2013
 
 5
 
@@ -309,8 +324,8 @@ taglia a la
 funtauna
 
 Reducziun
-cumpletta da las
-premias
+cumpletta da
+las premias
 1. persunas cun
 sustegn dal maun
 public
@@ -379,6 +394,8 @@ assicuranzas vegn pajà in dretg cumplain proporziunalmain en relaziun
 
 6
 
+1-1-2013
+
 O tar la lescha davart l'assicuranza da malsauns e la red. da las premias
 
 542.120
@@ -431,6 +448,8 @@ betg u existivan mo per part il mument da la calculaziun.
 
 1) CS 831.10
 2) CS 830.1
+
+1-1-2013
 
 7
 
@@ -490,23 +509,28 @@ Art. 29
 Questa ordinaziun entra en vigur ensemen cun la revisiun parziala da la
 lescha davart l'assicuranza da malsauns e la reducziun da las premias dals
 26 da november 1995 2).
-2 3)
-Ils artitgels 5, 7, 8 e 9 da questa ordinaziun entran en vigur ensemen
-cun la messa en vigur dals artitgels 2a ed 11a sco er da l'aboliziun da
+
 1) CUL 2002, 3954; CUL 2003, 2082; CUL 2006, 5104; CUL 2007, 4702
 2) 1. da schaner 2012
-3) tenor CR dals 22 da november 2011 vegnan ils art. 2a ed 11a sco er l'aboliziun
-
-da l'art. 11 da la revisiun parziala da la lescha davart l'assicuranza da malsauns e
-la reducziun da las premias mess en vigur pli tard
 
 8
+
+1-1-2013
 
 O tar la lescha davart l'assicuranza da malsauns e la red. da las premias
 
 542.120
 
+2 1)
+Ils artitgels 5, 7, 8 e 9 da questa ordinaziun entran en vigur ensemen
+cun la messa en vigur dals artitgels 2a ed 11a sco er da l'aboliziun da
 l'artitgel 11 da la revisiun parziala da la lescha davart l'assicuranza da
 malsauns e la reducziun da las premias dals 26 da november 1995.
+
+1) tenor CR dals 22 da november 2011 vegnan ils art. 2a ed 11a sco er l'aboliziun
+
+da l'art. 11 da la revisiun parziala da la lescha davart l'assicuranza da malsauns e
+la reducziun da las premias mess en vigur pli tard
+1-1-2013
 
 9

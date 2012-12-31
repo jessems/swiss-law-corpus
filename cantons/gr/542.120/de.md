@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.120"
 title: "Verordnung zum Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/44882/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/44884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8347"
 format: "pdf"
 ---
@@ -46,6 +46,8 @@ Das Amt ist zuständig für:
 a) die Auskunftserteilung bei komplexen Fragestellungen im Zusammenhang mit der Unterstellung unter die beziehungsweise mit der
 Befreiung von der Versicherungspflicht;
 1) BR 542.100
+
+01.01.2013
 
 1
 
@@ -110,9 +112,12 @@ Die Meldungen haben die in Artikel 4 Litera a bis e vorgegebenen Angaben zu enth
 
 2
 
+01.01.2013
+
 V zum Gesetz über die Krankenversicherung und die Prämienverbilligung
 
 542.120
+
 Sie haben die Möglichkeit, bereits nach der Einreichung des Betreibungsbegehrens an das Betreibungsamt Schuldnerinnen und Schuldner
 der SVA zu melden, um die Übernahme der Forderungen durch den Kanton prüfen zu lassen. In diesen Fällen darf bis zum Bescheid der SVA das
 Fortsetzungsbegehren nicht eingereicht werden.
@@ -158,6 +163,8 @@ sich aus Löschungen vornehmen.
 1) Art. 7 wird erst später in Kraft gesetzt - Vgl. Art. 29 Abs. 2
 2) SR 832.10
 3) Art. 8 wird erst später in Kraft gesetzt - Vgl. Art. 29 Abs. 2
+
+01.01.2013
 
 3
 
@@ -215,10 +222,9 @@ die Krankenversicherung 4) haben für die Dauer ihres Aufenthaltes im
 Kanton Anspruch auf Prämienverbilligung, sofern der Bund dem Kanton
 für diese Personen nicht die Prämie für die obligatorische Krankenpflegeversicherung vergütet.
 Art. 13
+1
 Steuerpflichtige Personen in Ausbildung haben einen selbstständigen
 Anspruch auf Prämienverbilligung, sofern Drittpersonen für diese Ausbildung im Rahmen der Steuerveranlagung kein Kinder- oder Unterstützungsabzug nach kantonalem Steuergesetz gewährt wird.
-1
-
 1) Art. 9 wird erst später in Kraft gesetzt - Vgl. Art. 29 Abs. 2
 2) SR 832.10
 3) SR 832.10
@@ -226,9 +232,12 @@ Anspruch auf Prämienverbilligung, sofern Drittpersonen für diese Ausbildung im
 
 4
 
+01.01.2013
+
 V zum Gesetz über die Krankenversicherung und die Prämienverbilligung
 
 542.120
+
 2
 Erhebt eine steuerpflichtige Person in Ausbildung, die dem Gesamtanspruch unterliegt, einen Anspruch auf Prämienverbilligung, wird nicht
 darauf eingetreten.
@@ -260,27 +269,31 @@ Die Abtretung des Prämienverbilligungsanspruchs wird von der AHV- Berücksichti
 Ausgleichskasse spätestens drei Monate nach Eingang der Meldung be- der Abtretung
 rücksichtigt.
 Art. 17
-1
+1 1)
 Für die Festlegung der für die Prämienverbilligung massgebenden Prä- Massgebende
 mien werden die vom Bund pro Personenkategorie und Region festgeleg- Prämien
-ten monatlichen Durchschnittsprämien für die obligatorische Krankenpflegeversicherung um 8 Prozent reduziert. Diese sind auf den nächsten
-Franken aufzurunden.
+ten monatlichen Durchschnittsprämien für die obligatorische
+Krankenpflegeversicherung um 10 Prozent reduziert. Diese sind auf den
+nächsten Franken aufzurunden.
 2
 Bei der Ermittlung des Gesamtanspruchs ergibt sich die massgebende
 Prämie als Summe der einzelnen massgebenden Prämien.
-Art. 18
-1
-Das anrechenbare Einkommen von quellenbesteuerten Personen wird ge- Quellenbesteuerte
-mäss Artikel 99 des Steuergesetzes für den Kanton Graubünden 1) berech- Personen
-net.
 
-1) BR 720.000
+1) Fassung gemäss RB vom 18. Dezember 2012; am 1. Januar 2013 in Kraft
+
+getreten.
+01.01.2013
 
 5
 
 542.120
 
 V zum Gesetz über die Krankenversicherung und die Prämienverbilligung
+
+Art. 18
+Quellenbesteuerte 1 Das anrechenbare Einkommen von quellenbesteuerten Personen wird gePersonen
+mäss Artikel 99 des Steuergesetzes für den Kanton Graubünden 1) berechnet.
+2
 Bei Personen ohne Wohnsitz oder Aufenthaltsbewilligung in der
 Schweiz wird das Einkommen gemäss Absatz 1 zudem in die Kaufkraft
 des Wohnlandes umgerechnet.
@@ -289,7 +302,6 @@ Bei nicht erwerbstätigen Familienangehörigen sind die Steuerdaten oder
 das quellensteuerpflichtige Einkommen der in der Schweiz erwerbstätigen
 Familienangehörigen und der Familienangehörigen mit einer Leistung der
 schweizerischen Arbeitslosenversicherung massgebend.
-2
 
 Volle Prämienverbilligung
 1. Personen mit
@@ -303,8 +315,6 @@ Auszahlung
 1. Zeitpunkt
 
 2. Modalitäten
-
-6
 
 Art. 19
 Die Prämie von unterstützungsbedürftigen Personen wird ab dem ersten
@@ -337,18 +347,24 @@ ausbezahlt.
 3
 Versicherten Personen, die eine getrennte Auszahlung verlangen, und
 Versicherern wird ein Gesamtanspruch anteilmässig im Verhältnis zur
+1
+
+1) BR 720.000
+
+6
+
+01.01.2013
+
+V zum Gesetz über die Krankenversicherung und die Prämienverbilligung
+
+542.120
+
 Summe aller massgebenden Prämien ausbezahlt. Änderungen der Auszahlung werden spätestens drei Monate nach Eingang der Mutationsmeldung
 bei der AHV-Ausgleichskasse berücksichtigt.
 4
 Meldet der Versicherer der AHV-Ausgleichskasse Personen, deren Versicherungspflicht sistiert worden ist, so zahlt die AHV-Ausgleichskasse für
 die Dauer der Sistierung keine Prämienverbilligung aus.
-1
-
-V zum Gesetz über die Krankenversicherung und die Prämienverbilligung
-
-542.120
 Art. 23
-1
 Der Antrag auf eine Neuberechnung des Anspruchs auf Grund einer Än- Neuberechnung
 derung der persönlichen und familiären Verhältnisse ist innerhalb des anspruchsbegründenden Jahres bei der AHV-Ausgleichskasse oder der AHVZweigstelle einzureichen.
 2
@@ -361,6 +377,8 @@ der definitiven Veranlagung, die Änderung der familiären und persönlichen Ver
 4
 Sind der AHV-Ausgleichskasse Änderungen der familiären oder wirtschaftlichen Verhältnisse bekannt, kann diese eine Neuberechnung von
 Amtes wegen vornehmen.
+1
+
 Art. 24
 1
 Unrechtmässig bezogene Beiträge sind der AHV-Ausgleichskasse vom Rückforderung
@@ -374,27 +392,27 @@ familiären Verhältnisse nicht oder nur teilweise vorgeherrscht haben.
 Beträgt ein zu Unrecht bezogener Beitrag weniger als 500 Franken, kann
 die AHV-Ausgleichskasse auf dessen Inkasso verzichten.
 
-2.
-
-ORGANISATION UND VERFAHREN
-
-Art. 25
-Die konzeptionelle Ausgestaltung des Vollzuges der Prämienverbilligung Zuständigkeit
-ist der Regierung zur Genehmigung vorzulegen.
-
 1) SR 831.10
 2) SR 830.1
+
+01.01.2013
 
 7
 
 542.120
 
+V zum Gesetz über die Krankenversicherung und die Prämienverbilligung
+
+2.
+Zuständigkeit
+
 Revision
 
 Aufsicht
 
-V zum Gesetz über die Krankenversicherung und die Prämienverbilligung
-
+Art. 25
+Die konzeptionelle Ausgestaltung des Vollzuges der Prämienverbilligung
+ist der Regierung zur Genehmigung vorzulegen.
 Art. 26
 1
 Die Revision der AHV-Ausgleichskasse bezüglich des Vollzuges der Prämienverbilligung obliegt der Revisionsstelle der Sozialversicherungsanstalt.
@@ -413,11 +431,14 @@ Erlassen
 
 Inkrafttreten
 
+ORGANISATION UND VERFAHREN
+
 Schlussbestimmungen
 
 Art. 28
 Die Verordnung vom 17. Dezember 2002 zum Gesetz über die Krankenversicherung und die Prämienverbilligung 1) wird aufgehoben.
 Art. 29
+1
 Diese Verordnung tritt zusammen mit der Teilrevision des Gesetzes über
 die Krankenversicherung und die Prämienverbilligung vom 26. November
 1995 in Kraft 2).
@@ -425,7 +446,6 @@ die Krankenversicherung und die Prämienverbilligung vom 26. November
 Die Artikel 5, 7, 8 und 9 dieser Verordnung treten zusammen mit der
 Inkraftsetzung der Artikel 2a und 11a sowie der Aufhebung von Artikel 11
 der Teilrevision des Gesetzes über die Krankenversicherung und die Prämienverbilligung vom 26. November 1995 in Kraft.
-1
 
 1) AGS 2002, 3954; AGS 2003, 2082; AGS 2006, 5104; AGS 2007, 4702
 2) 1. Januar 2012
@@ -434,3 +454,5 @@ der Teilrevision des Gesetzes über die Krankenversicherung und die Prämienverb
 Aufhebung von Artikel 11 der Teilrevision des Gesetzes über die Krankenversicherung und die Prämienverbilligung zu einem späteren Zeitpunkt in Kraft gesetzt.
 
 8
+
+01.01.2013
