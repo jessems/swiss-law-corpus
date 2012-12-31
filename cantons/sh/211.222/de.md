@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "211.222"
 title: "Verordnung über die Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für Kinder"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/73649/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/73650/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14578"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ der unterhaltsberechtigten Person zur Durchsetzung der Forderungen ein.
 Amtsblatt 2010, S. 1809
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 1
 
@@ -57,21 +57,19 @@ Schaffhauser Rechtsbuch 1997
 Alimentenbevorschussungsverordnung
 
 §3
-Zuständigkeit
 
-Zuständig für die Inkassohilfe ist die Vormundschaftsbehörde am
-zivilrechtlichen Wohnsitz der unterhaltsberechtigten Person.
+3)
 
-III.
+Zuständig für die Inkassohilfe ist der Gemeinderat am zivilrechtlichen Wohnsitz der unterhaltsberechtigten Person.
 
-Gegenstand der Bevorschussung
-
+III. Gegenstand der Bevorschussung
 §4
 Unterhaltsbeitrag
 
 1 Gegenstand der Bevorschussung sind die nach Eingang des unterzeichneten Gesuchs und der nötigen Unterlagen fällig werdenden, laufenden Unterhaltsbeiträge für Kinder, welche
 a) in einem gerichtlichen Entscheid über den Unterhalt von Kindern,
-b) in einer aussergerichtlichen, durch die zuständige vormundschaftliche Behörde genehmigten Unterhaltsverpflichtung oder
+b) in einer aussergerichtlichen durch die zuständige Kindes3)
+schutzbehörde genehmigten Unterhaltsverpflichtung oder
 c) in einem ausländischen Rechtstitel aufgrund internationaler
 Vereinbarungen über den Unterhalt von Kindern festgelegt sind.
 2 Kinderzulagen werden nicht bevorschusst.
@@ -79,15 +77,11 @@ Vereinbarungen über den Unterhalt von Kindern festgelegt sind.
 §5
 Abgrenzung
 
-Die Vorschüsse sind keine Sozialhilfeleistungen und erfolgen unabhängig davon.
+1 Die Vorschüsse sind keine Sozialhilfeleistungen und erfolgen unabhängig davon.
 2 Bevorschusste Unterhaltsbeiträge können nur vom verpflichteten
 Elternteil zurückgefordert werden.
-1
 
-IV.
-
-Voraussetzungen der Bevorschussung
-
+IV. Voraussetzungen der Bevorschussung
 §6
 Verspätete
 Erfüllung
@@ -153,7 +147,7 @@ lebenden Elternteil:
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 3
 
@@ -206,10 +200,7 @@ aus eigenem Erwerb zu bestreiten;
 b) in einem Eheschutzverfahren oder in einem Beschluss betreffend vorsorgliche Massnahmen die Anweisung an den Schuldner des Pflichtigen zu Direktzahlungen (Art. 177 ZGB) durchgesetzt werden kann;
 c) die gesuchstellende Person absichtlich falsche Angaben macht.
 
-V.
-
-Umfang der Vorschussleistungen
-
+V. Umfang der Vorschussleistungen
 § 12
 Bevorschusst werden die im Rechtstitel gemäss § 4 festgelegten Grundsatz
 Unterhaltsbeiträge bis zum Betrag der höchsten einfachen Waisenrente der eidgenössischen Alters- und Hinterlassenenversicherung.
@@ -225,10 +216,7 @@ Ist das Kind in einer Anstalt, einem Heim oder einer Pflegefamilie Fremduntergeb
 festgelegten Grenzen nur bis zum Betrag, der zur Deckung des
 Kostgeldes einschliesslich der erforderlichen Nebenauslagen notwendig ist.
 
-VI.
-
-Organisation und Verfahren
-
+VI. Organisation und Verfahren
 § 14
 Wo die Gemeinden nichts Abweichendes bestimmen, obliegt die Zuständige
 Durchführung der Bevorschussung der Inkassohilfestelle am zivil- Stelle
@@ -318,10 +306,7 @@ Bezahlt die pflichtige Person bevorschusste Unterhaltsbeträge direkt an die ber
 sind, entfällt der Anspruch auf weitere Vorschüsse.
 1
 
-VII.
-
-Übergangs- und Schlussbestimmungen
-
+VII. Übergangs- und Schlussbestimmungen
 § 22
 1
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
@@ -331,10 +316,11 @@ Inkrafttreten
 Fussnoten:
 1) SHR 210.100.
 2) Amtsblatt 2010, S. 1809.
+3) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am 1. Januar 2013 (Amtsblatt 2012, S. 1817).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 7
 
