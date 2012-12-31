@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/551"
 title: "Legge federale del 20 giugno 2003 sul diritto penale minorile (Diritto penale minorile, DPMin)"
 short: "DPMin"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-551-20110101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-551-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul diritto penale minorile
 311.1
 
 (Diritto penale minorile, DPMin)
-del 20 giugno 2003 (Stato 1° gennaio 2011)
+del 20 giugno 2003 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 123 della Costituzione federale1;
@@ -89,30 +89,31 @@ FF 1999 1669
 3
 RS 311.0
 4
-Abrogata dal n. 1 dell'all. alla Procedura penale minorile del 20 mar. 2009, con effetto dal
+Abrogata dal n. 1 dell’all. alla Procedura penale minorile del 20 mar. 2009, con effetto dal
 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
 
 1
 
 311.1
-j.
 
 Codice penale svizzero
 
-gli articoli 98, 99 capoverso 2, art. 100 e 101 (Prescrizione);
+j.5
 
-k.5 gli articoli 103, 104 e 105 capoverso 2 (Contravvenzioni);
+gli articoli 98, 99 capoverso 2, 100 e 101 capoversi 1 lettere a‒d, 2 e 3 (Prescrizione);
+
+k.6 gli articoli 103, 104 e 105 capoverso 2 (Contravvenzioni);
 l.
 
 l’articolo 110 (Definizioni);
 
 m. gli articoli 111–332 (Libro secondo: Disposizioni speciali);
-n.6 gli articoli 333–392 (Libro terzo: Dell’attuazione e dell’applicazione del
+n.7 gli articoli 333–392 (Libro terzo: Dell’attuazione e dell’applicazione del
 Codice penale), eccetto gli articoli 380 (Spese), 387 capoverso 1 lettera d e
 capoverso 2 (Disposizioni completive del Consiglio federale) e 388 capoverso 3 (Esecuzione di sentenze anteriori);
 o.
 
-la cifra 3 delle disposizioni transitorie della modifica del 13 dicembre 20027
+la cifra 3 delle disposizioni transitorie della modifica del 13 dicembre 20028
 (Casellario giudiziale).
 
 3 Nell’applicare le suddette disposizioni del CP vanno considerati i principi di cui
@@ -138,36 +139,42 @@ anni compiuti, un atto per cui la legge commina una pena.
 2 Se si devono giudicare contemporaneamente un atto commesso prima e un atto
 
 commesso dopo il compimento del 18° anno di età, per quanto concerne le pene si
-applica unicamente il CP8. Lo stesso vale per la pena complementare (art. 49 cpv. 2
+applica unicamente il CP9. Lo stesso vale per la pena complementare (art. 49 cpv. 2
 CP) da pronunciarsi per un atto commesso prima del compimento del 18° anno di
 età. Se l’autore necessita di una misura, dev’essere ordinata la misura prevista dal
 CP o dalla presente legge che si impone a seconda delle circostanze. In questi casi
 rimane applicabile la procedura penale minorile avviata prima di essere venuti a
 conoscenza dell’atto commesso dopo il compimento del 18° anno di età. Negli altri
 casi si applica la procedura prevista per gli adulti.
-Art. 4
 
-Atti commessi prima del 10° anno di età
-
-Se nel corso di un procedimento l’autorità competente accerta che un atto è stato
-compiuto da un fanciullo di età inferiore ai dieci anni, essa ne informa i rappresentanti legali del fanciullo stesso. Qualora vi siano indizi secondo i quali il fanciullo
 5
+
 6
 7
 8
+9
 
 2
 
+Nuovo testo giusta il n. I 2 della LF del 15 giu. 2012 (Imprescrittibilità dei reati
+sessuali o di pornografia commessi su fanciulli impuberi), in vigore dal 1° gen. 2013
+(RU 2012 5951; FF 2011 5393).
 RU 2009 6103
-Nuovo testo giusta il n. 1 dell'all. alla Procedura penale minorile del 20 mar. 2009,
+Nuovo testo giusta il n. 1 dell’all. alla Procedura penale minorile del 20 mar. 2009,
 in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
 RS 311.0 in fine
 RS 311.0
 
 Diritto penale minorile
 
+Art. 4
+
 311.1
 
+Atti commessi prima del 10° anno di età
+
+Se nel corso di un procedimento l’autorità competente accerta che un atto è stato
+compiuto da un fanciullo di età inferiore ai dieci anni, essa ne informa i rappresentanti legali del fanciullo stesso. Qualora vi siano indizi secondo i quali il fanciullo
 necessita di un aiuto particolare, va informata anche l’autorità tutoria o il servizio di
 aiuto alla gioventù designato dal diritto cantonale.
 
@@ -178,7 +185,7 @@ Misure protettive cautelari
 
 Durante l’istruzione l’autorità competente può ordinare le misure protettive cautelari
 di cui agli articoli 12–15.
-Art. 6 a 89
+Art. 6 a 810
 Art. 9
 
 Inchiesta in merito alla situazione personale, osservazione e perizia
@@ -211,10 +218,9 @@ circostanze, indipendentemente dal fatto che egli abbia agito in modo colpevole.
 2 Se il minore non dimora abitualmente in Svizzera, l’autorità giudicante può pre-
 
 scindere dall’ordinare una misura protettiva.
+10
 
-9
-
-Abrogati dal n. 1 dell'all alla Procedura penale minorile del 20 mar. 2009, con effetto dal
+Abrogati dal n. 1 dell’all alla Procedura penale minorile del 20 mar. 2009, con effetto dal
 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
 
 3
@@ -258,7 +264,7 @@ compiti educativi e assista il minore.
 2 L’autorità giudicante può conferire alla persona incaricata del sostegno esterno
 determinati poteri per quanto concerne l’educazione, il trattamento e la formazione
 del minore e limitare di conseguenza l’autorità parentale. In deroga all’articolo 323
-capoverso 1 del Codice civile10 (CC), può affidarle anche l’amministrazione del
+capoverso 1 del Codice civile11 (CC), può affidarle anche l’amministrazione del
 reddito lavorativo del minore.
 3 Se il minore è sotto tutela, il sostegno esterno non può essere ordinato.
 4 Dopo il raggiungimento della maggiore età il sostegno esterno può essere ordinato
@@ -276,7 +282,7 @@ ordinare che egli sia sottoposto a un trattamento ambulatoriale.
 
 sostegno esterno (art. 13) o con il collocamento in un istituto educativo (art. 15 cpv. 1).
 
-10
+11
 
 4
 
@@ -322,14 +328,14 @@ b. Esecuzione
 
 1 Per la durata del collocamento l’autorità d’esecuzione disciplina l’esercizio del
 
-diritto dei genitori o di terzi di mantenere relazioni personali con il minore conformemente agli articoli 273 segg. CC11.
+diritto dei genitori o di terzi di mantenere relazioni personali con il minore conformemente agli articoli 273 segg. CC12.
 2 Nell’esecuzione di una misura disciplinare il minore può essere separato dagli altri
 
 minori soltanto eccezionalmente e comunque per non più di sette giorni consecutivi.
 3 Se il minore ha già compiuto i 17 anni, la misura può essere eseguita o proseguita
 
-in un istituto per giovani adulti (art. 61 CP12).
-4 Per l’esecuzione delle misure si può far capo a istituti privati.13
+in un istituto per giovani adulti (art. 61 CP13).
+4 Per l’esecuzione delle misure si può far capo a istituti privati.14
 
 Art. 17
 
@@ -345,13 +351,13 @@ necessarie istruzioni e stabilisce con quale frequenza le si deve fare rapporto.
 
 zione e una formazione adeguate.
 
-11
 12
 13
+14
 
 RS 210
 RS 311.0
-Introdotto dal n. 1 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal
+Introdotto dal n. 1 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal
 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
 
 5
@@ -465,7 +471,7 @@ dal fatto è trascorso un periodo relativamente lungo, il minore si è ben compo
 
 dimora abitualmente ha già avviato un procedimento a causa dell’atto commesso dal
 minore o si è dichiarato disposto a farlo.
-3 ...14
+3 ...15
 
 Art. 22
 
@@ -497,9 +503,9 @@ ad attività analoghe.
 momento del fatto avevano compiuto i 15 anni e hanno commesso un crimine o un
 delitto, la prestazione personale può essere ordinata per una durata massima di tre
 mesi ed essere combinata con la residenza coatta.
-14
+15
 
-Abrogato dal n. 1 dell'all. alla Procedura penale minorile del 20 mar. 2009, con effetto dal
+Abrogato dal n. 1 dell’all. alla Procedura penale minorile del 20 mar. 2009, con effetto dal
 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
 
 7
@@ -574,7 +580,7 @@ Art. 26
 
 311.1
 
-ha commesso un atto di cui agli articoli 122, 140 numero 3 o 184 CP15 agendo con particolare mancanza di scrupoli, segnatamente con movente,
+ha commesso un atto di cui agli articoli 122, 140 numero 3 o 184 CP16 agendo con particolare mancanza di scrupoli, segnatamente con movente,
 scopo o modalità particolarmente perversi.
 b. Commutazione in prestazione personale
 
@@ -589,7 +595,7 @@ c. Esecuzione
 
 1 La privazione della libertà fino a un anno può essere eseguita sotto forma di semi-
 
-prigionia (art. 77b CP16). La privazione della libertà fino a un mese può essere
+prigionia (art. 77b CP17). La privazione della libertà fino a un mese può essere
 eseguita per giorni (art. 79 cpv. 2 CP) o sotto forma di semiprigionia.
 2 La privazione della libertà dev’essere eseguita in un istituto per minori nel quale a
 
@@ -606,7 +612,7 @@ gno e dimostri disponibilità.
 5 Qualora la privazione della libertà sia superiore a un mese, una persona idonea,
 
 indipendente dall’istituto, accompagna il minore e lo aiuta a tutelare i suoi interessi.
-6 Per l’esecuzione delle pene si può far capo a istituti privati.17
+6 Per l’esecuzione delle pene si può far capo a istituti privati.18
 
 Art. 28
 
@@ -622,13 +628,13 @@ se non si debba presumere che commetterà nuovi crimini o delitti.
 zionalmente. Chiede a tal fine una relazione alla direzione dell’istituto e una alla
 persona che accompagna il minore. Il minore dev’essere sentito se l’autorità d’esecuzione intende rifiutare la liberazione condizionale.
 
-15
 16
 17
+18
 
 RS 311.0
 RS 311.0
-Introdotto dal n. 1 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal
+Introdotto dal n. 1 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal
 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
 
 9
@@ -638,7 +644,7 @@ Introdotto dal n. 1 dell'all. alla Procedura penale minorile del 20 mar. 2009, i
 Codice penale svizzero
 
 3 Se la privazione della libertà è stata inflitta conformemente all’articolo 25 capoverso 2, l’autorità d’esecuzione decide dopo aver sentito una commissione costituita
-secondo l’articolo 62d capoverso 2 CP18.
+secondo l’articolo 62d capoverso 2 CP19.
 4 Se non concede la liberazione condizionale, l’autorità competente riesamina la
 
 questione almeno una volta ogni sei mesi.
@@ -688,7 +694,7 @@ ammonire il minore e prorogare il periodo di prova di un anno al massimo. Se
 subentra al termine del periodo di prova, la proroga decorre a partire dal giorno in
 cui è stata ordinata.
 
-18
+19
 
 10
 
@@ -701,7 +707,7 @@ Diritto penale minorile
 4 Il ripristino dell’esecuzione non può più essere ordinato trascorsi due anni dalla
 
 fine del periodo di prova.
-5 Se per il giudizio del nuovo fatto è applicabile il CP19, l’autorità giudicante appli-
+5 Se per il giudizio del nuovo fatto è applicabile il CP20, l’autorità giudicante appli-
 
 ca, per quanto concerne la revoca, l’articolo 89 CP.
 Art. 32
@@ -759,7 +765,7 @@ Sospensione condizionale della pena
 giudicante sospende completamente o in parte l’esecuzione di una
 multa, di una prestazione personale o di una privazione della libertà non superiore ai
 
-19
+20
 
 RS 311.0
 
@@ -796,7 +802,7 @@ c.
 
 in un anno, se secondo il diritto applicabile agli adulti per il reato è comminata un’altra pena.
 
-2 In caso di reati secondo gli articoli 111–113, 122, 189–191, 195 e 196 CP20, diretti
+2 In caso di reati secondo gli articoli 111–113, 122, 189–191, 195 e 196 CP21, diretti
 
 contro una persona minore di 16 anni, l’azione penale non si prescrive in nessun
 caso prima che la vittima compia il 25° anno di età. Ciò vale anche se il reato è stato
@@ -820,16 +826,16 @@ in due anni, se si tratta di un’altra pena.
 
 ciata conformemente alla presente legge.
 
-Capitolo 5:21
-Art. 38 a 43
+Capitolo 5: ...
+Art. 38 a 4322
 
-20
 21
+22
 
 12
 
 RS 311.0. Ora: secondo gli art. 111–113, 122, 182, 189–191 e 195.
-Abrogato dal n. 1 dell'all. alla Procedura penale minorile del 20 mar. 2009, con effetto dal
+Abrogati dal n. 1 dell’all. alla Procedura penale minorile del 20 mar. 2009, con effetto dal
 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
 
 Diritto penale minorile
@@ -839,7 +845,7 @@ Diritto penale minorile
 Capitolo 6: Disposizioni finali
 Sezione 1: Modifica del diritto vigente
 Art. 44
-...22
+...23
 
 Sezione 2: Disposizioni transitorie
 Art. 45
@@ -848,7 +854,7 @@ Fanciulli di età compresa tra i sette e i dieci anni
 
 1 Le misure educative, i trattamenti speciali e le pene disciplinari ordinati in virtù
 
-degli ex articoli 84, 85 o 87 CP23 nei confronti di fanciulli che al momento del fatto
+degli ex articoli 84, 85 o 87 CP24 nei confronti di fanciulli che al momento del fatto
 non avevano ancora compiuto i dieci anni e non ancora eseguiti o eseguiti soltanto in
 parte non sono più eseguiti dopo l’entrata in vigore della presente legge.
 2 Qualora vi siano indizi secondo i quali il fanciullo necessita di un aiuto particolare,
@@ -858,7 +864,7 @@ Art. 46
 
 Esecuzione della privazione della libertà
 
-1 Ai minori che in virtù dell’ex articolo 95 numero 1 primo comma CP24 sono stati
+1 Ai minori che in virtù dell’ex articolo 95 numero 1 primo comma CP25 sono stati
 
 condannati alla carcerazione si applicano le seguenti disposizioni della presente
 legge:
@@ -883,16 +889,16 @@ gli articoli 28–31 sulla liberazione condizionale.
 2 Fino a quando i Cantoni non abbiano creato gli istituti necessari per l’esecuzione
 
 della privazione della libertà secondo l’articolo 27 della presente legge (art. 48), l’ex
-articolo 95 numero 3 primo comma CP25 rimane applicabile. La privazione della
+articolo 95 numero 3 primo comma CP26 rimane applicabile. La privazione della
 libertà dev’essere eseguita per quanto possibile conformemente all’articolo 27
 capoversi 2–4 della presente legge.
 
-22
 23
 24
 25
+26
 
-Le modifiche possono essere consultate alla RU 2006 3545.
+Le mod. possono essere consultate alla RU 2006 3545.
 RU 1971 777
 RU 1971 777
 RU 1971 777
@@ -912,7 +918,7 @@ anche quando un atto è stato commesso o giudicato prima dell’entrata in vigor
 presente legge. Le misure protettive cessano al più tardi quando l’interessato compie
 il ventesimo anno di età se sono state ordinate per atti ch’egli aveva commesso
 prima di aver compiuto i 15 anni e prima dell’entrata in vigore della presente legge.
-2 I trattamenti speciali ai sensi degli ex articoli 85 e 92 CP26 vengono proseguiti
+2 I trattamenti speciali ai sensi degli ex articoli 85 e 92 CP27 vengono proseguiti
 
 sotto forma di trattamento ambulatoriale (art. 14) o di collocamento (art. 15). Se i
 presupposti per queste misure protettive non sono adempiuti, l’autorità d’esecuzione
@@ -928,17 +934,17 @@ legge gli istituti necessari per l’esecuzione del collocamento (art. 15) e del
 Sezione 3: Referendum ed entrata in vigore
 Art. 49
 1 La presente legge sottostà al referendum facoltativo.
-2 Entra in vigore contemporaneamente alla modifica del 13 dicembre 200227 del
+2 Entra in vigore contemporaneamente alla modifica del 13 dicembre 200228 del
 
-Codice penale e alla modifica del 21 marzo 200328 del Codice penale militare.
+Codice penale e alla modifica del 21 marzo 200329 del Codice penale militare.
 3 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200729
+Data dell’entrata in vigore: 1° gennaio 200730
 
-26
 27
 28
 29
+30
 
 14
 
