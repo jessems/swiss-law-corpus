@@ -4,8 +4,8 @@ sr: "420.123"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/280"
 title: "Ordinanza del 4 luglio 2001 sulla concessione di contributi per la cooperazione internazionale nell'ambito della formazione e della scienza"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/280/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-280-20050101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/280/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-280-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,10 +13,10 @@ format: "pdf"
 Ordinanza
 sulla concessione di contributi per la cooperazione
 internazionale nell’ambito della formazione e della scienza
-del 4 luglio 2001 (Stato 7 dicembre 2004)
+del 4 luglio 2001 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’interno (Dipartimento),
-visto l’articolo 16 capoverso 3c della legge federale del 7 ottobre 19831 sulla ricerca,
+Il Dipartimento federale dell'economia, della formazione e della ricerca (DEFR) 1,
+visto l’articolo 16 capoverso 3c della legge federale del 7 ottobre 19832 sulla ricerca,
 ordina:
 Art. 1
 
@@ -68,24 +68,29 @@ i contributi siano utilizzati in maniera economica e il dispendio amministrativo
 2 Per la partecipazione a incontri internazionali sono concessi contributi solo se il
 
 progetto non rientra nell’ambito di competenza della promozione della ricerca.
-3 I contributi sono concessi per cinque anni al massimo. Prima di accordare un’even-
-
-tuale prosecuzione del finanziamento se ne riesamina la fondatezza.
 RU 2001 1818
 1
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen.
+2013. Di detta mod. è tenuto conto in tutto il presente testo.
+2
 RS 420.1
 
 1
 
 420.123
-Art. 4
 
 Scienza e ricerca
 
+3 I contributi sono concessi per cinque anni al massimo. Prima di accordare un’even-
+
+tuale prosecuzione del finanziamento se ne riesamina la fondatezza.
+Art. 4
+
 Domande
 
-Le domande di contributo vanno inoltrate alla Segreteria di Stato per l’educazione e la
-ricerca (Segreteria di Stato) e devono contenere le indicazioni seguenti:2
+Le domande di contributo vanno inoltrate alla Segreteria di Stato per la formazione, la
+ricerca e l’innovazione (SEFRI)3 e devono contenere le indicazioni seguenti:4
 a.
 
 il nome del richiedente;
@@ -110,11 +115,11 @@ f.
 
 il contributo richiesto alla Confederazione.
 
-Art. 53
+Art. 55
 
 Consultazioni
 
-La Segreteria di Stato consulta altri uffici o organi di ricerca coinvolti nel progetto.
+La SEFRI consulta altri uffici o organi di ricerca coinvolti nel progetto.
 Art. 6
 
 Assegnazione di contributi
@@ -145,30 +150,26 @@ Art. 7
 
 Decisioni
 
-1 ...4
-2 Il segretario di Stato per l’educazione e la ricerca decide in merito ai contributi
+1 ...6
+2 La SEFRI per l’educazione e la ricerca decide in merito ai contributi inferiori a 1
 
-inferiori a 1 milione di franchi.5
-3 Su proposta della Segreteria di Stato, il Dipartimento decide in merito ai contributi
-
-che oltrepassano 1 milione di franchi.6
-2
+milione di franchi.7
 3
+
 4
 5
 6
 
 2
 
-Nuovo testo giusta in n. I dell’O del DFI del 24 nov. 2004, in vigore dal 1° gen. 2005
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen.
+2013. Di detta mod. è tenuto conto in tutto il presente testo
+Nuovo testo giusta in n. I dell’O del DEFR del 24 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4873).
-Nuovo testo giusta in n. I dell’O del DFI del 24 nov. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta in n. I dell’O del DEFR del 24 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4873).
-Abrogato dal n. I dell’O del DFI del 24 nov. 2004, con effetto dal 1° gen. 2005
-(RU 2004 4873).
-Nuovo testo giusta in n. I dell’O del DFI del 24 nov. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4873).
-Nuovo testo giusta in n. I dell’O del DFI del 24 nov. 2004, in vigore dal 1° gen. 2005
+Abrogato dal n. I dell’O del DEFR del 24 nov. 2004, con effetto dal 1° gen. 2005
 (RU 2004 4873).
 
 Concessione di contributi per la cooperazione internazionale nell’ambito
@@ -176,20 +177,23 @@ della formazione e della ricerca
 
 420.123
 
-4 Per i contributi superiori a 2 milioni di franchi va ottenuto previamente il consenso
-del Dipartimento federale delle finanze. Se un accordo non è possibile, il Consiglio
-federale decide su proposta del Dipartimento.
+3 Su proposta della SEFRI, il DEFR decide in merito ai contributi che oltrepassano 1
 
-Art. 87
+milione di franchi.8
+4 Per i contributi superiori a 2 milioni di franchi va ottenuto previamente il consenso
+
+del Dipartimento federale delle finanze. Se un accordo non è possibile, il Consiglio
+federale decide su proposta del DEFR.
+Art. 89
 
 Controlli
 
-La Segreteria di Stato controlla l’utilizzazione dei contributi federali.
+La SEFRI controlla l’utilizzazione dei contributi federali.
 Art. 9
 
 Diritto previgente: abrogazione
 
-La presente ordinanza sostituisce le «Direttive del 9 marzo 19938 del Dipartimento
+La presente ordinanza sostituisce le «Direttive del 9 marzo 199310 del Dipartimento
 per la concessione di contributi dal credito 327.3600.308: «Cooperazione internazionale Formazione e scienza».
 Art. 10
 
@@ -199,8 +203,14 @@ La presente ordinanza entra in vigore il 1° agosto 2001.
 
 7
 8
+9
+10
 
-Nuovo testo giusta in n. I dell’O del DFI del 24 nov. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta in n. I dell’O del DEFR del 24 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4873).
+Nuovo testo giusta in n. I dell’O del DEFR del 24 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4873).
+Nuovo testo giusta in n. I dell’O del DEFR del 24 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4873).
 Non pubblicate nella RU.
 
