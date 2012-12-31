@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "867.11"
 title: "Vollziehungsverordnung zum Gesetz über die Nidwaldner Gebäude- und Mobiliarversicherung"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/180816/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/180818/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32101"
 format: "pdf"
 ---
 
 867.11 Vollziehungsverordnung zum Gesetz über die Nidwaldner Gebäude- und
-Mobiliarversicherung (Sachversicherungsverordnung)
+Mobiliarversicherung (Sachversicherungsverordnung, NSVV) 12
 vom 10. September 1986 1
 Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 113 des Gesetzes vom 27. April 1986 über die
@@ -252,7 +252,7 @@ Revisionsstelle 11
 
 § 9
 
-... 11
+… 11
 
 § 10
 
@@ -375,7 +375,7 @@ betrieblichen Einrichtungen ein zusammenhängendes Ganzes bilden.
 
 Ausnahme vom Obligatorium
 
-Vom Versicherungsobligatorium sind Gebäude ausgenommen, deren Neuwert Fr. 5000.- nicht übersteigt.
+Vom Versicherungsobligatorium sind Gebäude ausgenommen, deren Neuwert Fr. 5000.– nicht übersteigt.
 § 17
 
 Ausschluss von der Versicherung
@@ -432,7 +432,7 @@ Bauarbeiten (für die Beantragung der definitiven Einschätzung) der Anstalt mit
 
 Bauzeitversicherung
 
-Neubauten mit einem Wert über Fr. 5000.- sowie bauliche Wertvermehrungen an bestehenden Gebäuden sind zum
+Neubauten mit einem Wert über Fr. 5000.– sowie bauliche Wertvermehrungen an bestehenden Gebäuden sind zum
 steigenden Bauwert zu versichern.
 § 21
 
@@ -684,7 +684,7 @@ Wenn gemäss Art. 23 des Sachversicherungsgesetzes der Gebäudeeigentümer für 
 muss, werden ihm in Rechnung gestellt:
 1.
 
-Fr. 35.- je Arbeitsstunde eines anstaltseigenen Schätzers;
+Fr. 35.– je Arbeitsstunde eines anstaltseigenen Schätzers;
 
 2.
 
@@ -744,7 +744,7 @@ Versicherungspflicht
 Obligatorium
 
 1 Dem Obligatorium nicht unterstellt sind Gegenstände von künstlerischem beziehungsweise kulturellem Wert, wenn
-dieser je Einzelobjekt Fr. 10 000.- übersteigt.
+dieser je Einzelobjekt Fr. 10'000.– übersteigt.
 2 Als Warenlager im Freien im Sinne von Art. 30 Abs. 2 Ziff. 9 des Sachversicherungsgesetzes gilt auch der Inhalt von
 ober- oder unterirdischen Behältern aller Art, sofern die Behälter nicht in einem Gebäude integriert sind.
 3 Unter den Begriff Nutzvieh fallen Zugtiere sowie jene Haustiere, die zu Erwerbszwecken (Milch-, Fleisch- oder
@@ -793,8 +793,7 @@ detaillierte Versicherung verlangen.
 
 § 42
 
-2. Warenlager usw., die wert- oder mengenmässig
-grossen Schwankungen unterworfen sind
+2. Warenlager usw., die wert- oder mengenmässig grossen Schwankungen unterworfen sind
 a) Stichtagversicherung
 
 1 Unter den in Art. 40 Abs. 4 des Sachversicherungsgesetzes umschriebenen Voraussetzungen kann der
@@ -987,8 +986,7 @@ werden.
 Prämienpflicht
 
 1 Der Mindestbetrag, unter welchem die Versicherungsprämie nicht eingefordert oder zurückerstattet wird, beträgt Fr.
-
-5.-.
+5.–.
 2 Der Verwaltungsrat der Anstalt kann diesen Mindestbetrag auf den Beginn eines Kalenderjahres bis um 100 Prozent
 erhöhen oder herabsetzen.
 
@@ -1134,7 +1132,7 @@ für die Aufräumungskosten begrenzt werden.
 Verzinsung
 
 1 Im Rahmen der Vorschriften von Art. 92 des Sachversicherungsgesetzes verzinst die Anstalt im Bereich
-Gebäudeversicherung ihre Schadenvergütungen, wenn der Entschädigungsbetrag Fr. 20 000.- oder mehr erreicht.
+Gebäudeversicherung ihre Schadenvergütungen, wenn der Entschädigungsbetrag Fr. 20'000.– oder mehr erreicht.
 2 Die Verzinsung entfällt:
 
 1.
@@ -1304,40 +1302,50 @@ Gestehungskosten bis zu einem in der Verfügung festzusetzenden Höchstbetrag zu
 
 § 77
 
-Höchstansätze für Beiträge 8
+Höchstansätze für Beiträge 12
 1. bauliche Anlagen
 
-1 Der höchste Beitragsansatz für beitragsberechtigte bauliche Anlagen beträgt:
+1 Bei den Beitragsansätzen für bauliche Anlagen und Anschaffungen handelt es sich um Höchstansätze.
+2 Diese können um höchstens 100 Prozent erhöht werden, wenn das Zusammenarbeitspotential oder die
+Optimierungsmöglichkeiten der Feuerwehren im Sinne von Art. 2 des Feuerschutzgesetzes 2 vollständig genutzt
+werden. Das Feuerwehrinspektorat nimmt dazu eine technische Beurteilung vor.
+3 Von einer Beitragszusicherung ist abzusehen, wenn keine erfolgversprechenden Bemühungen um Zusammenlegung
+und Optimierung gemäss technischer Beurteilung des Feuerwehrinspektorats erfolgt sind.
+4 Der Verwaltungsrat legt im Reglement über die Beitragsleistung die Bedingungen und Auflagen für die
+
+Beitragsausrichtung fest. Er ist dabei an die Grundsätze der Feuerwehr Koordination Schweiz 13 gebunden.
+77a
+
+2. bauliche Anlagen 12
+
+1 Die Beitragsansätze für beitragsberechtigte bauliche Anlagen betragen:
 
 1.
 
-an die Kosten von Sanitärarbeiten bei der
-Neuerstellung und der Erweiterung von
-Wasserleitungen, sofern sie vorwiegend dem
-Feuerschutz dienen und einen vom Verwaltungsrat
-festgelegten minimalen Durchmesser erreichen
-
 2.
-
-an die Anschaffungskosten von Hydrantenstöcken in
-normaler Ausführung
-
 3.
-
-für die Neuerstellung und Erweiterung von
-zweckgebundenen Feuerlöschwasserreserven,
-sofern sie ausschliesslich der
-Feuerlöschwasserreserve dienen
 
 4.
 
-für den Neu- und Umbau von zweckmässigen
-Feuerwehrlokalen
+an die Kosten von Rohrnetzarbeiten bei der Neuerstellung und der
+Erweiterung von Wasserleitungen, sofern sie vorwiegend dem
+Feuerschutz dienen und einen vom Verwaltungsrat festgelegten
+minimalen Durchmesser erreichen
 
 20 Prozent;
 
+an die Anschaffungskosten von Hydrantenstöcken in normaler
+Ausführung
+
 100 Prozent;
+
+für die Neuerstellung und Erweiterung von zweckgebundenen
+Feuerlöschwasserreserven, sofern sie ausschliesslich der
+Feuerlöschwasserreserve dienen
+
 15 Prozent;
+
+für den Neu- und Umbau von zweckmässigen Feuerwehrlokalen
 
 20 Prozent.
 
@@ -1348,9 +1356,9 @@ aufstellen.
 
 § 78
 
-2. Anschaffungen
+3. Anschaffungen
 
-Der höchste Beitragsansatz für beitragsberechtigte Anschaffungen beträgt:
+Die Beitragsansätze für beitragsberechtigte Anschaffungen betragen 12 :
 1.
 
 für Tanklöschfahrzeuge und Motorspritzen
@@ -1381,9 +1389,9 @@ für Rettungsgeräte
 
 30 Prozent;
 
-6.
+6. 12
 
-für Gasschutz- und Funkgeräte
+für Atemschutz- und Funkgeräte
 
 30 Prozent;
 
@@ -1395,9 +1403,8 @@ für Gegenstände der persönlichen Ausrüstung
 
 8.
 
-für Alarmanlagen (Anschaffung, jährliche
-Abonnements- und Regalgebühren sowie jährliche
-Schaltungsänderungen)
+für Alarmanlagen (Anschaffung, jährliche Abonnements- und
+Regalgebühren sowie jährliche Schaltungsänderungen)
 
 50 Prozent.
 
@@ -1405,12 +1412,13 @@ Schaltungsänderungen)
 
 Abstufung nach der Finanzkraft der Gemeinde
 
-1 Die Berechnung der tatsächlichen Ansätze gemäss den Paragraphen 77 und 78 richtet sich im Einzelfall nach der
-Finanzkraft der Gemeinde.
+1 Die Berechnung der tatsächlichen Ansätze gemäss den §§ 77–78 richtet sich im Einzelfall nach der Finanzkraft der
+
+Gemeinde. 12
 2 Massgebend ist dabei die prozentuale Abweichung, die sich ergibt, wenn einmal die prozentuale Abweichung vom
-kantonalen Mittel des Steuerkraftfaktors der Gemeinde und zweimal die prozentuale Abweichung vom kantonalen Mittel
-des Feuerwehrersatzabgabe-Faktors der Gemeinde berücksichtigt wird.
-3 Der Steuerkraftfaktor wird nach den Bestimmungen der kantonalen Finanzausgleichsgesetzgebung 6 ermittelt.
+kantonalen Mittel des Finanzkraftfaktors der Gemeinde und zweimal die prozentuale Abweichung vom kantonalen Mittel
+des Feuerwehrersatzabgabe-Faktors der Gemeinde berücksichtigt werden. 12
+3 Der Finanzkraftfaktor wird nach den Bestimmungen der kantonalen Finanzausgleichsgesetzgebung ermittelt. 12
 4 Der Feuerwehrersatzabgabe-Faktor ergibt sich aus der Teilung des Ertrages der Feuerwehrersatzabgabe der
 Gemeinde durch die Anzahl der Gemeindeeinwohner.
 5 Die kantonalen Mittelwerte werden errechnet, indem die Gesamtheit aller Steuererträge der Gemeinden je Einheit
@@ -1426,27 +1434,27 @@ Summe der zwei Faktoren
 Tatsächlicher Beitragsansatz in
 Prozenten des Höchstansatzes
 
-- 90 und mehr
+–90 und mehr
 
 100
 
-- 60 bis - 89
+–60 bis –89
 
 90
 
-- 30 bis - 59
+–30 bis –59
 
 80
 
-0 bis - 29
+0 bis –29
 
 70
 
-+ 1 bis + 30
++1 bis +30
 
 60
 
-+ 31 und mehr
++31 und mehr
 
 50
 
@@ -1454,10 +1462,10 @@ Prozenten des Höchstansatzes
 
 § 80
 
-Härtefälle
+Härtefälle 12
 
-In besonderen Härtefällen kann der Verwaltungsrat über die in den Paragraphen 77 und 78 enthaltenen Höchstansätze
-hinaus einen Beitragszuschlag gewähren, der höchstens 20 Prozent des Betrages erreichen darf, der sich aufgrund des
+In besonderen Härtefällen kann der Verwaltungsrat über die in den §§ 77–78 enthaltenen Höchstansätze hinaus einen
+Beitragszuschlag gewähren, der höchstens 20 Prozent des Betrages erreichen darf, der sich aufgrund des
 Höchstansatzes ergibt.
 § 81
 
@@ -1466,7 +1474,8 @@ Beitragsansatz für private Wasserversorgungen und Betriebsfeuerwehren
 1 Private Wasserversorgungen werden in bezug auf die Beitragsfestsetzung öffentlichen
 Gemeindewasserversorgungen gleichgestellt, sofern sie über eine hinreichende Hydrantenanlage verfügen.
 2 Für Betriebsfeuerwehren, soweit die Objekte der Betriebe bei der Anstalt versichert sind, erreicht die Beitragsleistung
-der Anstalt die Hälfte der Höchstansätze gemäss den Paragraphen 77 und 78.
+
+der Anstalt die Hälfte der Höchstansätze gemäss den §§ 77–78. 12
 3 Betriebsfeuerwehren sind für Fahrzeuge und Feuerwehrlokale nicht beitragsberechtigt.
 
 § 82
@@ -1474,6 +1483,7 @@ der Anstalt die Hälfte der Höchstansätze gemäss den Paragraphen 77 und 78.
 Beitragsansatz für Handfeuerlöscher und Löschposten 8
 
 1 An die Anschaffungskosten von Handfeuerlöschern von Betrieben wird ein Beitrag von 20 Prozent entrichtet.
+
 2 An die Anschaffungskosten (ohne Leitungen und Installation) von Löschposten durch Betriebe und private
 Gebäudeeigentümer wird ein Beitrag von 25 Prozent entrichtet.
 3 Die Anforderungen, welche die Handfeuerlöscher und Löschposten zu erfüllen haben, umschreibt der Verwaltungsrat
@@ -1536,7 +1546,7 @@ Gerätschaften oder Fahrzeugen aufgegeben werden, bevor die Anstalt eine Beitrag
 Ermunterungsprämie
 
 Die Anstalt bezahlt der Feuerwehr für jeden Feuerwehrdienstpflichtigen, der die Feuerwehrdienstpflicht gemäss § 130
-der Feuerschutzverordnung 7 erfüllt hat, eine Ermunterungsprämie von Fr. 8.-.
+der Feuerschutzverordnung 7 erfüllt hat, eine Ermunterungsprämie von Fr. 8.–.
 § 88
 
 Unterhalt
@@ -1563,6 +1573,10 @@ VI.
 § 91
 
 ALLGEMEINE BESTIMMUNGEN
+Geschäftsjahr
+
+§ 91
+
 Geschäftsjahr
 
 Geschäftsjahr ist das Kalenderjahr.
@@ -1608,11 +1622,11 @@ VII.
 
 § 93
 
-... 8
+… 8
 
 § 94
 
-... 8
+… 8
 
 § 95
 
@@ -1677,3 +1691,11 @@ Fassung gemäss Landratsbeschluss vom 10. Dezember 1997, A 1997, 2112, A 1998, 2
 11
 
 Fassung gemäss Landratsbeschluss vom 22. Oktober 2003, A 2003, 1461, A 2004, 56; in Kraft seit 1. Juli 2004
+
+12
+
+Fassung gemäss Landratsbeschluss vom 28. März 2012, A 2012, 529, 996; in Kraft seit 1. Januar 2013
+
+13
+
+www.feukos.ch
