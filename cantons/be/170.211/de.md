@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/130865/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/130869/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -129,9 +129,9 @@ Rechnungswesen
 1 Die Regionalkonferenzen führen ihren Finanzhaushalt nach den für die Gemeinden geltenden
 
 Bestimmungen.
-2 Der Kontenplan richtet sich nach den verbindlichen Vorgaben im Anhang 2. Abweichungen von der
+2 Der Kontenplan richtet sich nach den Vorgaben der Verordnung der Justiz-, Gemeinde- und
 
-funktionalen Gliederung bedürfen einer Bewilligung des Amtes für Gemeinden und Raumordnung.
+Kirchendirektion. [Fassung vom 17. 10. 2012]
 Art. 10
 Weitergeltung von Beschlüssen
 Rechtskräftige Beschlüsse von bestehenden regionalen Organisationen, insbesondere über Planungen,
@@ -160,7 +160,7 @@ Der Staatsschreiber: Nuspliger
 Anhang 1
 zu Artikel 4 und 5
 Gebiete der Regionalkonferenzen
-1. Regionalkonferenz Biel/Bienne-Seeland-Jura bernois
+1. Regionalkonferenz Biel/Bienne-Seeland-Jura Bernois
 Perimeter
 Die Regionalkonferenz Biel/Bienne-Seeland-Jura bernois umfasst das Gebiet der Verwaltungskreise
 Biel/Bienne, Seeland und Jura bernois (Verwaltungsregionen Seeland und Jura bernois) mit den
@@ -188,7 +188,7 @@ Gemeinden der Regionalkonferenz Biel/Bienne-Seeland-Jura bernois
 
 6. Bellmund
 
-64. Niederried bei Kallnach
+64. ... [Aufgehoben am 7. 11. 2012]
 
 7. Belprahon
 
@@ -264,7 +264,7 @@ Gemeinden der Regionalkonferenz Biel/Bienne-Seeland-Jura bernois
 
 25. Diessbach bei Büren
 
-83. Ruppoldsried
+83. ... [Aufgehoben am 7. 11. 2012]
 
 26. Diesse
 
@@ -509,8 +509,8 @@ Gemeinden der Regionalkonferenz Oberaargau
 Perimeter
 Die Regionalkonferenz Emmental umfasst das Gebiet des Verwaltungskreises Emmental (als Teil der
 Verwaltungsregion Emmental- Oberaargau) mit den nachfolgend aufgeführten Gemeinden.
-
 Gemeinden der Regionalkonferenz Emmental
+
 1. Aefligen
 
 22. Mötschwil
@@ -746,7 +746,7 @@ Gemeinden der Regionalkonferenz Bern-Mittelland
 
 37. Jegenstorf
 
-87. Trimstein
+87. ... [Aufgehoben am 7. 11. 2012]
 
 38. Kaufdorf
 
@@ -806,8 +806,9 @@ Gemeinden der Regionalkonferenz Bern-Mittelland
 
 5. Regionalkonferenz Thun Oberland-West
 Perimeter
+Die Regionalkonferenz Thun Oberland-West umfasst das Gebiet der Verwaltungskreise Thun, Frutigen-
 
-Die Regionalkonferenz Thun Oberland-West umfasst das Gebiet der Verwaltungskreise Thun, FrutigenNiedersimmental sowie Obersimmental- Saanen (als Teile der Verwaltungsregion Oberland) mit den
+Niedersimmental sowie Obersimmental- Saanen (als Teile der Verwaltungsregion Oberland) mit den
 nachfolgend aufgeführten Gemeinden.
 Gemeinden der Regionalkonferenz Thun-Oberland West
 1. Adelboden
@@ -981,394 +982,7 @@ Gemeinden der Regionalkonferenz Oberland Ost
 29. Wilderswil
 
 15. Interlaken
-Anhang 2
-zu Artikel 9
-Kontenplan für die Regionalkonferenzen
-I. Funktionale Gliederung der Verwaltungsrechnung
-0 Verwaltung Regionalkonferenz
-
-7 Umwelt und Raumordnung
-
-01 Organe der Regionalkonferenz
-
-79 Raumordnung
-
-013 Regionalversammlung
-
-793 Regionales Gesamtverkehrs- und
-Siedlungskonzept (RGSK)
-
-014 Kommissionen
-
-794 Regionale Richtplanung
-
-015 Geschäftsleitung
-
-795 Sachpläne, Konzepte, Grundlagen
-
-02 Geschäftsstelle
-
-796 Regionale Überbauungsordnungen
-
-029 Geschäftsstelle
-
-8 Volkswirtschaft
-
-3 Kultur
-
-83 Tourismus
-
-30 Kulturförderung
-
-831 Regionale Tourismusförderung
-
-301 Museen
-
-832 Regionales Marketing
-
-302 Theater
-
-84 Industrie, Gewerbe, Handel
-
-303 Orchester
-
-841 Regionale Wirtschaftsförderung
-
-304 Übrige regionale Kulturförderung
-
-86 Energie
-
-5 Soziales
-
-863 Regionale Energieberatung
-
-58 Sozialhilfe
-
-88 Regionalpolitik
-
-586 Regionale Projekte im Sozialbereich
-
-880 Regionalmanagement
-
-589 Sozialkommission
-
-881 Regionale Entwicklungsstrategien und
-Programme
-
-6 Verkehr
-
-882 Übrige Aufgaben der Regionalpolitik
-
-65 Regionalverkehr
-
-9 Finanzen
-
-650 Regionalverkehrsbetriebe
-
-94 Vermögens- und Schuldenverwaltung
-
-651 Nahverkehrsbetriebe
-
-940 Zinsen
-
-652 Seil- und Bergbahnen
-
-99 Nicht aufgeteilte Posten
-
-653 Regionale Verkehrsplanung und -koordination 990 Abschreibungen
-
-654 Kombinierter Verkehr (Park-and-Ride, Bikeand- Ride)
-
-995 Neutrale Aufwendungen und Erträge
-
-655 Regionale Zusatzangebote
-
-999 Abschluss
-
-II. Artengliederung der Laufenden Rechnung
-3 Aufwand
-
-37 Durchlaufende Beiträge
-
-30 Personalaufwand
-
-372 Gemeinden
-
-300 Entschädigungen, Sitzungsgelder für
-Regionalversammlung, Geschäftsleitung und
-Kommissionen
-
-374 Gemischtwirtschaftliche Unternehmen
-
-301 Löhne Geschäftsstelle
-
-375 Private Institutionen
-
-303 Sozialversicherungsbeiträge
-
-38 Einlagen in Spezialfinanzierungen
-
-304 Beiträge an Personalvorsorge
-
-380 Einlagen in Spezialfinanzierungen
-
-305 Unfall- und Krankenversicherungsbeiträge
-
-39 Interne Verrechnungen
-
-308 Entschädigung für temporäre Arbeitskräfte
-
-390 Verrechneter Aufwand
-
-309 Übriger Personalaufwand
-
-391 Verrechnete Zinsen
-
-31 Sachaufwand
-
-392 Verrechnete Abschreibungen
-
-310 Büromaterial, Drucksachen
-
-395 Verrechneter Ertrag
-
-311 Anschaffung Mobilien
-
-4 Ertrag
-
-312 Wasser, Energie, Heizmaterialien
-
-42 Vermögenserträge
-
-313 Verbrauchsmaterialien
-
-421 Flüssige Mittel und Guthaben
-
-314 Dienstleistungen Dritter für den baulichen
-Unterhalt
-
-422 Anlagen des Finanzvermögens
-
-315 Dienstleistungen Dritter für den übrigen
-Unterhalt
-
-429 Übrige Vermögenserträge
-
-316 Mieten, Pachten, Benützungskosten
-
-43 Entgelte
-
-317 Spesenentschädigungen
-
-434 Erträge aus Dienstleistungen
-
-318 Honorare für Dienstleistungen
-
-435 Verkaufserlöse
-
-319 Übriger Sachaufwand
-
-436 Rückerstattungen
-
-32 Passivzinsen
-
-439 Übrige Entgelte
-
-321 Kurzfristige Schulden
-
-45 Rückerstattungen von Gemeinwesen
-
-322 Mittel- und langfristige Schulden
-
-451 Kanton
-
-323 Sonderrechnungen
-
-452 Gemeinden
-
-329 Übrige Passivzinsen
-
-46 Beiträge
-
-33 Abschreibungen
-
-460 Bund
-
-330 Finanzvermögen
-
-461 Kanton
-
-331 Harmonisierte Abschreibungen
-
-462 Gemeinden
-
-332 Übrige Abschreibungen
-
-469 Übrige Beiträge für eigene Rechnung
-
-333 Bilanzfehlbetrag
-
-47 Durchlaufende Beiträge
-
-34 Anteile und Beiträge ohne Zweckbindung
-
-472 Gemeinden
-
-341 Kanton
-
-474 Gemischtwirtschaftliche Unternehmen
-
-35 Entschädigungen an Gemeinwesen
-
-475 Private Institutionen
-
-351 Kanton
-
-48 Entnahmen aus Spezialfinanzierungen
-
-352 Gemeinden
-
-480 Entnahmen aus Spezialfinanzierungen
-
-36 Eigene Beiträge
-
-49 Interne Verrechnungen
-
-362 Gemeinden
-
-490 Verrechneter Aufwand
-
-364 Gemischtwirtschaftliche Unternehmen
-
-491 Verrechnete Zinsen
-
-365 Private Institutionen
-
-492 Verrechnete Abschreibungen
-
-367 Ausland / internationale Organisationen
-
-495 Verrechneter Ertrag
-
-III. Konten der Bestandesrechnung
-1 Aktiven
-
-1390 Bilanzfehlbetrag
-
-10 Finanzvermögen
-
-2 Passiven
-
-100 Flüssige Mittel
-
-20 Fremdkapital
-
-1000 Kasse
-
-200 Laufende Verpflichtungen
-
-1001 Post
-
-2000 Kreditoren
-
-1002 Banken
-
-2001 Depotgelder
-
-101 Guthaben
-
-2003 Entschädigungen an Gemeinwesen
-
-1010 Vorschüsse
-
-2005 Durchlaufende Beiträge
-
-1011 Kontokorrente
-
-2006 Kontokorrente
-
-1013 Rückerstattungen von Gemeinwesen
-
-2009 Übrige laufende Verpflichtungen
-
-1014 Beiträge von Gemeinwesen
-
-201 Kurzfristige Schulden
-
-1015 Andere Debitoren
-
-2010 Banken
-
-1016 Festgelder
-
-2011 Gemeinwesen
-
-1019 Übrige Guthaben
-
-2019 Übrige kurzfristige Schulden
-
-102 Anlagen
-
-202 Mittel- und langfristige Schulden
-
-1020 Festverzinsliche Wertpapiere
-
-2021 Schuldscheine
-
-1022 Darlehen
-
-2029 Übrige mittel- und langfristige Schulden
-
-103 Transitorische Aktiven
-
-204 Rückstellungen
-
-1030 Transitorische Aktiven
-
-2040 Laufende Rechnung
-
-11 Verwaltungsvermögen
-
-2049 Wertberichtigung auf Guthaben
-
-114 Sachgüter
-
-205 Transitorische Passiven
-
-1146 Mobilien, Maschinen, Fahrzeuge
-
-2050 Transitorische Passiven
-
-115 Darlehen und Beteiligungen
-
-22 Spezialfinanzierungen
-
-1155 Private Institutionen
-
-228 Verpflichtungen für Spezialfinanzierungen
-
-12 Spezialfinanzierungen
-
-2280 Verpflichtungen für Spezialfinanzierungen
-gestützt auf übergeordnetes Recht
-
-128 Vorschüsse für Spezialfinanzierungen
-
-2281 Verpflichtungen für Spezialfinanzierungen
-gestützt auf Reglemente
-
-1280 Vorschüsse für Spezialfinanzierungen
-gestützt auf übergeordnetes Recht
-
-23 Eigenkapital
-
-1281 Vorschüsse für Spezialfinanzierungen
-gestützt auf Reglemente
-
-2390 Eigenkapital
-
-13 Bilanzfehlbetrag
-
+Anhang 2 ... [Aufgehoben am 17. 10. 2012]
 Anhang 3
 24.10.2007 V
 BAG 07–119, in Kraft am 1. 1. 2008
@@ -1384,3 +998,7 @@ BAG 10–105, in Kraft am 1. 1. 2011
 BAG 11–6, in Kraft am 1. 1. 2011
 14.12.2011 V
 BAG 12–8, in Kraft am 1. 1. 2012
+17.10.2012 V
+Gemeindeverordnung, BAG 12–94 (II.), in Kraft am 1. 1. 2013
+7.11.2012 V
+BAG 12–104, in Kraft am 1. 1. 2013
