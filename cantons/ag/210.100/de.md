@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.100/versions/1425/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.100/versions/1803/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/316"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz 
 
 (EG ZGB)
 
-Vom 27.03.1911 (Stand 01.01.2012)
+Vom 27.03.1911 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -37,89 +37,49 @@ beschliesst:
 
 <sup>2</sup> Mit Beschwerde können angefochten werden: \*
 
-- a) Verfügungen der Vormundschaftsbehörde beim Bezirksamt innert 10 Tagen seit Zustellung,
-- b) Verfügungen des Gemeinderates beim Bezirksamt innert 20 Tagen seit Zustellung,
-- c) Verfügungen des Bezirksamtes in Vormundschaftssachen beim Obergericht innert 20 Tagen seit Zustellung,
-- d) \* alle übrigen Verfügungen des Bezirksamtes beim Regierungsrat innert 20 Tagen seit Zustellung;
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
 - e) \* Entscheide des Regierungsrates über Namensänderungsgesuche, der Adoptionsbehörde und der kantonalen Aufsichtsbehörde im Zivilstandswesen, soweit sie nicht Disziplinarmassnahmen zum Gegenstand haben, beim Obergericht innert 20 Tagen seit Zustellung.
 
 ###### § 2a \*
 
 <sup>1</sup> Die in diesem Gesetz verwendeten Personenbezeichnungen beziehen sich auf beide Geschlechter.
 
-## 0.2. Öffentliche Beurkundung
+## 0.2. … \*
 
-###### § 3
+###### § 3 \* …
 
-<sup>1</sup> Zur öffentlichen Beurkundung eines Rechtsgeschäftes ist zuständig, wer als Notar patentiert ist.
+###### § 4 \* …
 
-<sup>2</sup> Verträge über Veräusserung und Verpfändung von Liegenschaften sowie solche über Aufhebung oder Abänderung gesetzlicher Eigentumsbeschränkungen können auch die Gemeindeschreiber öffentlich beurkunden, sofern sie auf Grund einer Prüfung das Fähigkeitszeugnis dazu erworben haben. Ihre Urkundsberechtigung erstreckt sich nur auf die in ihrer Gemeinde gelegenen Liegenschaften, vorbehältlich der Fälle, in denen der nämliche Vertrag Grundstücke betrifft, die in verschiedenen Gemeinden liegen. In einer Gemeinde, deren Gemeindeschreiber ein Fähigkeitszeugnis nicht besitzt, überträgt der Gemeinderat die Beurkundung für seine Gemeinde dem urkundsberechtigten Gemeindeschreiber einer Nachbargemeinde.
+###### § 5 \* …
 
-###### § 4
+###### § 6 \* …
 
-<sup>1</sup> Über die Patentierung der Notare und die Erteilung des Fähigkeitszeugnisses an Gemeindeschreiber, über ihre Prüfung, Geschäftsführung und Sicherheitsleistung sowie über ihre Beaufsichtigung und ihren Tarif erlässt der Grosse Rat eine Verordnung.
+###### § 7 \* …
 
-###### § 5
+###### § 8 \* …
 
-<sup>1</sup> Die Urkundsperson ist für die Richtigkeit der von ihr bezeugten Tatsachen und für die Beobachtung der gesetzlichen Formen verantwortlich.
+###### § 9 \* …
 
-###### § 6
+###### § 10 \* …
 
-<sup>1</sup> Die Parteien oder deren Vertreter müssen persönlich dem Beurkundenden erklären, dass sie die Urkunde gelesen und dass sie mit deren Inhalt einverstanden seien. Sie müssen vor ihm die Urkunde eigenhändig unterzeichnen.
+###### § 11 \* …
 
-###### § 7
+###### § 12 \* …
 
-<sup>1</sup> Ist eine Partei durch einen Bevollmächtigten vertreten, so muss eine beglaubigte Vollmacht vorgewiesen und deren Vorlage in der Urkunde bescheinigt werden.
+###### § 13 \* …
 
-###### § 8
+## 0.3. … \*
 
-<sup>1</sup> Kann eine Partei nicht schreiben oder nicht lesen, so hat ihr der Beurkundende in Gegenwart zweier Zeugen die Urkunde vorzulesen; die Zeugen müssen unterschriftlich bestätigen, dass der Partei die Urkunde vorgelesen worden sei und dass sie sich mit ihrem Inhalt einverstanden erklärt habe.
+###### § 14 \* …
 
-###### § 9
+###### § 15 \* …
 
-<sup>1</sup> Kennt eine Partei die Sprache nicht, in der die Urkunde abgefasst ist, so hat der Beurkundende oder eine andere beider Sprachen mächtige Person ihr die Urkunde zu übersetzen und darin zu bezeugen, dass die Übersetzung gewissenhaft erfolgt sei.
+###### § 16 \* …
 
-###### § 10
-
-<sup>1</sup> Personen, die nicht handlungsfähig sind, die infolge eines strafgerichtlichen Urteils nicht im Besitz der bürgerlichen Ehren und Rechte sich befinden oder die des Schreibens und Lesens unkundig sind, können bei der öffentlichen Beurkundung weder als Zeugen noch als Übersetzer mitwirken.
-
-###### § 11 \*
-
-<sup>1</sup> Die Urkundsperson, der Zeuge und der Übersetzer dürfen nicht mit einer der Parteien verheiratet, in eingetragener Partnerschaft lebend, in gerader Linie verwandt oder verschwägert sein und auch nicht ihre Geschwister oder deren Ehegatten beziehungsweise eingetragenen Partner sein.
-
-<sup>2</sup> Es dürfen weder ihnen selbst, noch ihren Ehegatten beziehungsweise eingetragenen Partnern, noch ihren Blutsverwandten in gerader Linie oder ihren Geschwistern durch die Urkunde Rechte oder Vorteile verschafft werden.
-
-###### § 12
-
-<sup>1</sup> Der Beurkundende hat am Schlusse die Urkunde zu unterzeichnen mit der Erklärung, dass sie von ihm verfasst und dass bei ihrer Errichtung die gesetzlichen Vorschriften befolgt worden seien.
-
-<sup>2</sup> Seiner Unterschrift hat er seinen amtlichen Stempel beizufügen.
-
-###### § 13
-
-<sup>1</sup> Urkunden, die diesen Vorschriften nicht entsprechen, kommt die Wirkung der öffentlichen Beurkundung nicht zu.
-
-<sup>2</sup> Vorbehalten bleiben die im Zivilgesetzbuch aufgestellten besonderen Formvorschriften und ihre Bedeutung für die Gültigkeit des Rechtsgeschäfts.
-
-## 0.3. Amtliche Beglaubigung
-
-###### § 14
-
-<sup>1</sup> Zur Beglaubigung einer Unterschrift, einer Abschrift oder eines Auszuges sind die Notare, Gemeindeammänner und Gemeindeschreiber zuständig.
-
-###### § 15
-
-<sup>1</sup> Der Beglaubigende ist für die Echtheit der Unterschrift und die Richtigkeit der Abschrift oder des Auszuges verantwortlich.
-
-###### § 16
-
-<sup>1</sup> Er darf eine Unterschrift nur beglaubigen, wenn sie vor ihm gezeichnet oder wenn sie ihm vom Aussteller persönlich als die seinige bezeichnet worden ist. Ebenso darf er eine Abschrift oder einen Auszug nur beglaubigen, wenn er die Originalurkunde eingesehen hat.
-
-<sup>2</sup> Er hat in der Beglaubigung zu erklären, dass nach diesen Vorschriften verfahren worden sei, und seiner Unterschrift den amtlichen Stempel beizufügen.
-
-###### § 17
-
-<sup>1</sup> Für seine Verhinderung wegen Verwandtschaft oder Interesse gelten die gleichen Vorschriften wie für den Notar.
+###### § 17 \* …
 
 ## 0.4. Veröffentlichungen
 
@@ -338,41 +298,29 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 <sup>1</sup> Die Inkassohilfe gemäss Art. 131 Abs. 1 und Art. 290 ZGB richtet sich nach den Bestimmungen des Sozialhilfe- und Präventionsgesetzes (SPG) vom 6. März 2001[^7]. \*
 
-<sup>2</sup> Soweit gerichtliche Verfahren eingeleitet werden müssen, fällt die Vertretung durch die Vormundschaftsbehörde, eine von ihr bezeichnete Amtsstelle oder gemeinnützige private Institution nicht unter die den Anwälten vorbehaltene Tätigkeit. \*
+<sup>2</sup> Soweit gerichtliche Verfahren eingeleitet werden müssen, fällt die Vertretung durch den Gemeinderat, eine von ihm bezeichnete Amtsstelle oder gemeinnützige private Institution nicht unter die den Rechtsanwältinnen und Rechtsanwälten vorbehaltene Tätigkeit. \*
 
 ###### § 55 \* …
 
 ###### § 55a \*
 
-<sup>1</sup> Zur Einreichung des Begehrens um Anweisung an die Schuldner und um Sicherstellung (291, 292) sind auch die vormundschaftlichen Organe und die Fürsorgebehörden zuständig.
+<sup>1</sup> Zur Einreichung des Begehrens um Anweisung an die Schuldner und um Sicherstellung (291, 292) sind auch die Kindes- und Erwachsenenschutzbehörde, das Obergericht, soweit es im Rahmen des Kindes- und Erwachsenenschutzrechts tätig wird, und die Fürsorgebehörden zuständig. \*
 
-###### § 55b \*
+###### § 55b \* …
 
-<sup>1</sup> Jedermann ist berechtigt, die Gefährdung von Kindern der Vormundschaftsbehörde zu melden.
+###### § 55c \* …
 
-<sup>2</sup> Behörden und Beamte, namentlich Gerichte, Fürsorge-, Gesundheits- und Schulbehörden sowie Polizeiorgane sind zur Meldung an die Vormundschaftsbehörde verpflichtet.
-
-###### § 55c \*
-
-<sup>1</sup> Das Begehren um Entzug der elterlichen Gewalt gemäss Art. 311 Abs. 1 ZGB ist von der Vormundschaftsbehörde zu stellen.
-
-<sup>2</sup> Für die Vormundschaftsbehörde und die vormundschaftliche Aufsichtsbehörde gelten bei Verfahren um Entzug und Wiederherstellung der elterlichen Gewalt die Verfahrensregeln des Gesetzes über die Verwaltungsrechtspflege.
-
-<sup>3</sup> Entscheidet die vormundschaftliche Aufsichtsbehörde erstinstanzlich, ist den Eltern Gelegenheit zu geben, sich zu äussern.
-
-<sup>4</sup> Entscheide der vormundschaftlichen Aufsichtsbehörde über die Entziehung der elterlichen Gewalt können innert 20 Tagen durch Beschwerde an das Obergericht weitergezogen werden.
-
-###### § 55d \*
-
-<sup>1</sup> Der Grosse Rat legt die Gebühren für die Entgegennahme, Prüfung und Aufbewahrung des Inventars über das Kindesvermögen (318 Abs. 2) fest.
+###### § 55d \* …
 
 ###### § 55e \*
 
-<sup>1</sup> Zuständige Behörde für die Einrichtungen der Heimpflege gemäss Art. 13 Abs. 1 lit. a der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO) vom 19. Oktober 1977[^8]) ist das vom Regierungsrat bezeichnete Departement.
+<sup>1</sup> Zuständige Behörde für die Einrichtungen der Heimpflege gemäss Art. 13 Abs. 1 lit. a der Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^8][^9] ist das vom Regierungsrat bezeichnete Departement.
+
+<sup>2</sup> Im Übrigen ist der Gemeinderat am Ort der Unterbringung die zuständige Behörde für die Bewilligung und die Aufsicht im Pflegekinderwesen (316 Abs. 1). \*
 
 ###### § 55f \*
 
-<sup>1</sup> Zentrale Behörde gemäss Art. 2 Abs. 1 des Bundesgesetzes über die internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) vom 21. Dezember 2007[^9] ist das Departement Volkswirtschaft und Inneres.
+<sup>1</sup> Zentrale Behörde gemäss Art. 2 Abs. 1 des Bundesgesetzes über die internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) vom 21. Dezember 2007[^10] ist das Departement Volkswirtschaft und Inneres.
 
 <sup>2</sup> Vollstreckungsbehörde gemäss Art. 12 Abs. 1 BG-KKE ist das Departement Volkswirtschaft und Inneres.
 
@@ -386,193 +334,365 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 57
 
-<sup>1</sup> Vorkehrungen gegenüber geisteskranken oder geistesschwachen Hausgenossen (333 Abs. 3) trifft der Gemeinderat.
+<sup>1</sup> Anzeigen gemäss Art. 333 Abs. 3 ZGB sind bei der zuständigen Kindes- und Erwachsenenschutzbehörde einzureichen. \*
 
 <sup>2</sup> … \*
 
 ###### § 58 \* …
 
-## 2.3. Die Vormundschaft
+## 2.3. Der Erwachsenenschutz \*
 
-### 2.3.1. Allgemeines \*
+### 2.3.1. Organisation \*
 
-###### § 59 \*
+###### § 59 \* Kindes- und Erwachsenenschutzbehörde \*
 
-<sup>1</sup> Vormundschaftsbehörde ist der Gemeinderat.
+<sup>1</sup> Kindes- und Erwachsenenschutzbehörde ist das Familiengericht. \*
 
-<sup>2</sup> Die Aufgaben der Vormundschaftsbehörde können einer aus mindestens 5 Mitgliedern bestehenden Vormundschaftskommission übertragen werden. Ein Mitglied des Gemeinderates gehört ihr von Amtes wegen an. Sie konstituiert sich selbst. Das Aktuariat kann von einem Nichtmitglied geführt werden. \*
+<sup>2</sup> Aufsichtsbehörde über die Kindes- und Erwachsenenschutzbehörde ist das Obergericht (Zivilgericht). \*
 
-<sup>3</sup> Zwei oder mehr Gemeinden können die Bildung einer gemeinsamen Vormundschaftskommission vertraglich vereinbaren. Deren Zuständigkeit erstreckt sich auf die vertragschliessenden Gemeinden. Der Vertrag hat den Schlüssel für die Wahl der Mitglieder der Kommission durch die beteiligten Gemeinden sowie für die Kostentragung festzulegen. Der Vertrag bedarf der Genehmigung durch den Regierungsrat.
+<sup>3</sup> … \*
 
-<sup>4</sup> Vormundschaftliche Aufsichtsbehörde ist das Bezirksamt, Aufsichtsbehörde zweiter Instanz eine Kammer des Obergerichtes.
+<sup>4</sup> … \*
 
-<sup>5</sup> Für das Verfahren vor den Aufsichtsbehörden gelten sinngemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege, insbesondere diejenigen über die Verwaltungsgerichtsbeschwerden.
+<sup>5</sup> … \*
 
-###### § 60
+###### § 60 Sitz der Kindes- und Erwachsenenschutzbehörde \*
 
-<sup>1</sup> Zuständig sind die Behörden des Wohnsitzes des Bevormundeten.
+<sup>1</sup> Als Sitz der Kindes- und Erwachsenenschutzbehörde und damit als Wohnsitz der bevormundeten Kinder oder der unter umfassender Beistandschaft stehenden Volljährigen gilt die Gemeinde, in \*
 
-<sup>2</sup> Der Vormundschaftsbehörde der Heimat stehen gegenüber Angehörigen, die in einer andern Gemeinde des Kantons wohnen, die gleichen Befugnisse zu, die ihr das Zivilgesetzbuch (378) gegenüber Angehörigen in andern Kantonen einräumt.
+- a) \* welcher die betroffene Person bei Errichtung der Vormundschaft oder der umfassenden Beistandschaft ihren Wohnsitz hat,
+- b) \* welche die Person mit Zustimmung der Kindes- und Erwachsenenschutzbehörde innerhalb deren Zuständigkeitskreises ihren gewöhnlichen Aufenthalt verlegt, oder
+- c) \* welcher die Person bei Übertragung der Massnahme von einer anderen Kindes- und Erwachsenenschutzbehörde ihren gewöhnlichen Aufenthalt hat.
 
-###### § 61
+<sup>2</sup> … \*
 
-<sup>1</sup> Die Entmündigung gemäss Art. 369 und 370 ZGB und deren Aufhebung (433, 436, 437) erfolgen im gerichtlichen Verfahren (§ 62 hienach).
+###### § 60a \* Hinterlegung von Vorsorgeauftrag und Patientenverfügung
 
-<sup>2</sup> In allen andern Fällen entscheidet über die Anordnung oder Aufhebung einer Vormundschaft oder einer Beistandschaft die Vormundschaftsbehörde, vorbehältlich der Anordnung oder Aufhebung der Familienvormundschaft durch die Aufsichtsbehörde (363 und 366).
+<sup>1</sup> Vorsorgeaufträge und Patientenverfügungen können bei der Kindes- und Erwachsenenschutzbehörde am Wohnsitz der betroffenen Person gegen Gebühr hinterlegt werden.
 
-###### § 62
+<sup>2</sup> Die Kindes- und Erwachsenenschutzbehörde führt über hinterlegte Vorsorgeaufträge und Patientenverfügungen ein Verzeichnis und bewahrt sie an einem sicheren Ort auf.
 
-<sup>1</sup> Zur Klageanhebung sind die Verwandten und Verschwägerten, der Gemeinderat des Heimatorts und die Vormundschaftsbehörde berechtigt. Die letztere ist dazu verpflichtet, wenn ihr durch eigene Wahrnehmung oder durch eine glaubhafte Anzeige Gründe zur Entmündigung bekannt werden. Um Aufhebung der Entmündigung kann auch der Bevormundete sowie jedermann, der ein Interesse hat, beim Gericht nachsuchen. \*
+### 2.3.1<sup>bis</sup>. Verfahren \*
+
+###### § 60b \* Einzelzuständigkeiten
+
+<sup>1</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident entscheidet in Einzelzuständigkeit über vorsorgliche Massnahmen, Auskunftsbegehren (451 Abs. 2) und Vollstreckungen (450g).
+
+<sup>2</sup> In die Einzelzuständigkeit fallen ferner folgende Geschäfte des Kindesschutzes:
+
+- a) Genehmigung von Unterhaltsverträgen sowie Neuregelung der elterlichen Sorge bei Einigkeit der Eltern (134 Abs. 3 und 287),
+- b) Zustimmung zur Adoption des bevormundeten Kindes (265 Abs. 3),
+- c) Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (265a Abs. 2),
+- d) Übertragung der elterlichen Sorge von einem Elternteil auf den anderen auf gemeinsamen Antrag der unverheirateten Eltern (298 Abs. 3),
+- e) Übertragung der gemeinsamen elterlichen Sorge auf gemeinsamen Antrag (298a Abs. 1),
+- f) Ernennung der Beiständin oder des Beistands zur Vaterschaftsabklärung und zur Sicherstellung der Regelung der Unterhaltspflicht des Vaters (309 Abs. 1 und 308 Abs. 2),
+- g) Anordnung der Inventaraufnahme sowie der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen (318 Abs. 3 und 322 Abs. 2),
+- h) Entgegennahme des Kindesvermögensinventars nach Tod eines Elternteils (318 Abs. 2),
+- i) Bewilligung zur Anzehrung des Kindesvermögens (320 Abs. 2),
+- k) Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (544 Abs. 1<sup>bis</sup>),
+- l) Berichtsprüfung, wenn die angeordnete Massnahme in der Einzelzuständigkeit liegt (Vaterschaftsregelung, 309).
+
+<sup>3</sup> In die Einzelzuständigkeit fallen ferner folgende Geschäfte des Erwachsenenschutzes:
+
+- a) Überprüfung, Auslegung und Ergänzung des Vorsorgeauftrags und Einweisung der beauftragten Person in ihre Pflichten (363 und 364),
+- b) Prüfung der Kündigung des Vorsorgeauftrags (367),
+- c) Zustimmung zu Rechtshandlungen des Ehegatten beziehungsweise der eingetragenen Partnerin oder des eingetragenen Partners im Rahmen der ausserordentlichen Vermögensverwaltung (374 Abs. 3),
+- d) Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (381 Abs. 2 und 3, 382 Abs. 3),
+- e) Aufnahme eines Inventars und Anordnung zur Aufnahme eines öffentlichen Inventars (405 Abs. 2 und 3),
+- f) Prüfung der Rechnung und des Berichts (415 Abs. 1 und 2, 425 Abs. 2),
+- g) Entbindung von der Pflicht zur Ablage des Schlussberichts und der Schlussrechnung (425 Abs. 1 Satz 2),
+- h) Antragstellung auf Anordnung eines Erbschaftsinventars (553 Abs. 1),
+- i) Einleitung der Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (442 und 444),
+- k) Erhebung des Strafantrags (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuchs [StGB] vom 21. Dezember 1937[^11]).
+
+<sup>4</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident kann die Angelegenheiten gemäss § 60b Abs. 1–3 dem Kollegium zur Beurteilung überweisen, wenn es die rechtlichen oder tatbeständlichen Verhältnisse rechtfertigen.
+
+###### § 60c \* Verfahrensart; Fristenstillstand
+
+<sup>1</sup> Auf alle im Kindes- und Erwachsenenschutzrecht zu entscheidenden Fälle ist das summarische Verfahren gemäss den Art. 248 ff. der Schweizerischen Zivilprozessordnung [Zivilprozessordnung, ZPO] vom 19. Dezember 2008[^12] anwendbar.
+
+<sup>2</sup> Der Fristenstillstand gemäss den Art. 145 f. ZPO gilt weder in erster noch in zweiter Instanz.
+
+###### § 61 Beiladung \*
+
+<sup>1</sup> Die instruierende Kindes- und Erwachsenenschutzbehörde kann Dritte von Amtes wegen oder auf Antrag zum Verfahren beiladen, wenn diese durch den Ausgang des Verfahrens in eigenen Interessen berührt werden könnten. \*
+
+<sup>2</sup> Beigeladene haben Parteistellung und die damit verbundenen Rechte und Pflichten. Über die Anträge der ursprünglichen Parteien können sie nicht hinausgehen. Die Verfügung über den Streitgegenstand steht ihnen nicht zu. Mit der Beiladung wird der Entscheid auch für die Beigeladenen verbindlich. \*
+
+<sup>3</sup> Verzichten Beigeladene auf eine aktive Teilnahme am Verfahren, tragen sie keine Kosten. \*
+
+###### § 62 Parteien \*
+
+<sup>1</sup> Im erstinstanzlichen Verfahren vor der Kindes- und Erwachsenenschutzbehörde sind Partei, \*
+
+- a) \* …
+- b) \* …
+- c) \* wer durch Gesuch ein Verfahren einleitet,
+- d) \* gegen wen ein Verfahren eingeleitet wird,
+- e) \* Dritte, die sich am Verfahren mit eigenen Anträgen beteiligen,
+- f) \* wer beigeladen ist.
+
+<sup>2</sup> … \*
+
+###### § 62a \* Vertretung
+
+<sup>1</sup> In erstinstanzlichen Verfahren im Kindes- und Erwachsenenschutzrecht können sich die Beteiligten durch Personen nach freier Wahl verbeiständen und, soweit nicht persönliches Handeln oder Erscheinen nötig ist, vertreten lassen.
+
+###### § 62b \* Verfahrensbeistandschaft
+
+<sup>1</sup> Die Verfahrensbeiständin oder der Verfahrensbeistand (314a<sup>bis</sup>, 449a, Art. 299 Abs. 1 ZPO) wird nach dem üblichen Berufsansatz oder, wenn es sich um eine ordentliche Beiständin oder einen ordentlichen Beistand handelt, nach den Regelungen über die Entschädigung der Beiständinnen und Beistände entschädigt.
+
+<sup>2</sup> Handelt es sich bei der Verfahrensbeiständin oder dem Verfahrensbeistand um eine Rechtsanwältin oder einen Rechtsanwalt, kommen die Regelungen über die Entschädigung der Rechtsanwältinnen und Rechtsanwälte zur Anwendung.
+
+###### § 63 Abklärungen durch die Gemeinden \*
+
+<sup>1</sup> Die Gemeinden führen im Auftrag der Kindes- und Erwachsenenschutzbehörde Sachverhaltsabklärungen durch und tragen deren Kosten. \*
+
+<sup>2</sup> Sie können diese Aufgabe an Dritte übertragen. Dabei stellen sie den Datenschutz sicher. \*
+
+<sup>3</sup> Die Kindes- und Erwachsenenschutzbehörde kann gegenüber der Gemeinde eine Nachbesserung der Abklärungsarbeiten anordnen. Notfalls ordnet sie nach vorheriger Androhung die Ersatzvornahme auf Kosten der Gemeinde an. \*
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung. \*
+
+###### § 64 Einbezug der Gemeinde \*
+
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde gibt der Gemeinde vorgängig Gelegenheit zur Stellungnahme, wenn sie durch eine geplante Massnahme in ihren Interessen, insbesondere finanzieller Art, wesentlich berührt werden könnte. Die Gemeinde wird dadurch nicht zur Verfahrenspartei. \*
+
+<sup>2</sup> Der Gemeinde ist Akteneinsicht zu gewähren, soweit dies zur Wahrnehmung ihres Anhörungsrechts notwendig ist. Die Personen, denen Akteneinsicht gewährt wird, unterstehen der Verschwiegenheitspflicht. \*
+
+<sup>3</sup> Bei Gefahr im Verzug ist der Gemeinde nachträglich Gelegenheit zur Stellungnahme zu geben. \*
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung. \*
+
+###### § 64a \* Anhörung gemäss Art. 447 ZGB \*
+
+<sup>1</sup> Die betroffene Person wird unter Vorbehalt von Art. 447 Abs. 2 ZGB durch die Kindes- und Erwachsenenschutzbehörde oder ein einzelnes Mitglied der Kindes- und Erwachsenenschutzbehörde angehört. \*
+
+###### § 64b \* Vorgehen bei Kindesanhörung gemäss Art. 314a ZGB
+
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde lädt das Kind zur Anhörung ein, orientiert es in altersgerechter Weise über seine Rechte und hört es an.
+
+<sup>2</sup> Das Kind wird in der Regel durch ein einzelnes Mitglied der Kindes- und Erwachsenenschutzbehörde angehört.
+
+<sup>3</sup> Verzichtet die Kindes- und Erwachsenenschutzbehörde entgegen dem Wunsch des Kindes auf die Anhörung, eröffnet sie dies dem urteilsfähigen Kind in einem Entscheid.
+
+###### § 65 Protokoll \*
+
+<sup>1</sup> Von der Unterzeichnung des Protokolls durch die Parteien, die Zeuginnen und Zeugen sowie die Gutachterinnen und Gutachter kann abgesehen werden. \*
+
+###### § 65a \* Kosten im Erwachsenenschutzverfahren
+
+<sup>1</sup> In Erwachsenenschutzverfahren werden die Gerichtskosten in erster Instanz der betroffenen Person auferlegt, es sei denn, besondere Umstände rechtfertigen eine andere Verteilung oder den Verzicht auf die Erhebung von Gerichtskosten.
+
+<sup>2</sup> Besondere Umstände, die den Verzicht auf die Erhebung von Gerichtskosten rechtfertigen, liegen namentlich vor, wenn von der Anordnung einer Massnahme abgesehen wird.
+
+<sup>3</sup> Keine Gerichtskosten werden erhoben in
+
+- a) erster Instanz im Zusammenhang mit Art. 419 ZGB, es sei denn, das Verfahren ist mutwillig oder leichtfertig veranlasst oder dessen Durchführung in rechtlich vorwerfbarer Weise erschwert worden,
+- b) erster und zweiter Instanz in Verfahren auf Erlass ambulanter Massnahmen, fürsorgerischer Unterbringungen und Nachbetreuungen sowie in Verfahren betreffend die Sterilisation von Personen unter umfassender Beistandschaft und von dauernd urteilsunfähigen Personen.
+
+<sup>4</sup> Im Übrigen sind die Bestimmungen der Zivilprozessordnung zu den Kosten anwendbar, insbesondere im Beschwerdeverfahren, für die Parteientschädigung sowie die unentgeltliche Rechtspflege.
+
+###### § 65b \* Kosten im Kindesschutzverfahren
+
+<sup>1</sup> In Kindesschutzverfahren kann in erster Instanz auf die Erhebung von Gerichtskosten verzichtet werden, wenn besondere Umstände es rechtfertigen.
+
+<sup>2</sup> Besondere Umstände, die den Verzicht auf die Erhebung von Gerichtskosten rechtfertigen, liegen namentlich vor, wenn von der Anordnung einer Massnahme abgesehen wird.
+
+<sup>3</sup> Keine Gerichtskosten werden erhoben in erster Instanz im Zusammenhang mit Art. 419 ZGB, es sei denn, das Verfahren ist mutwillig oder leichtfertig veranlasst oder dessen Durchführung in rechtlich vorwerfbarer Weise erschwert worden.
+
+<sup>4</sup> Im Übrigen sind die Bestimmungen der Zivilprozessordnung zu den Kosten anwendbar, insbesondere bei der Kostenverteilung, im Beschwerdeverfahren, für die Parteientschädigung sowie die unentgeltliche Rechtspflege.
+
+###### § 65c \* Mitteilung an Gemeinde und andere Behörden
+
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde informiert die Wohnsitzgemeinde über die Anordnung und Aufhebung von Massnahmen im Kindes- und Erwachsenenschutz, soweit nicht überwiegende Interessen entgegenstehen. Sie informiert weitere Amtsstellen und Behörden, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist.
+
+###### § 65d \* Rechtsschutz; Rechtsmittelinstanz
+
+<sup>1</sup> Das Obergericht (Zivilgericht) beurteilt unter Vorbehalt von § 67q Beschwerden gegen Entscheide der Kindes- und Erwachsenenschutzbehörde.
+
+### 2.3.1<sup>ter</sup>. Mandatsführung \*
+
+###### § 66 Pflichten der Kindes- und Erwachsenenschutzbehörde \*
+
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ernennt Berufsbeiständinnen und Berufsbeistände oder geeignete Privatpersonen für die Führung von Beistandschaften. \*
+
+<sup>2</sup> Sie ist verantwortlich für die fachliche Führung, Instruktion und Unterstützung der Beiständinnen und Beistände. \*
+
+###### § 67 Pflichten der Gemeinden \*
+
+<sup>1</sup> Die Gemeinden sorgen dafür, dass genügend und geeignete Beiständinnen und Beistände zur Verfügung stehen. Sie schlagen der Kindes- und Erwachsenenschutzbehörde auf deren Ersuchen hin geeignete Personen vor. \*
+
+<sup>2</sup> Unterlassen es die Gemeinden, Berufsbeiständinnen und Berufsbeistände zu stellen, ernennt die Kindes- und Erwachsenenschutzbehörde die nötigen Fachleute auf deren Kosten. \*
+
+<sup>3</sup> Der Regierungsrat regelt die fachlichen Anforderungen an die Beiständinnen und Beistände, deren Aktenführung sowie die Ablage und Prüfung der Rechnungen durch Verordnung. \*
+
+<sup>4</sup> Die Entschädigung der Beiständinnen und Beistände regelt der Regierungsrat durch Verordnung. Bei volljährigen Personen wird die Entschädigung aus deren Vermögen entrichtet. Unterschreitet das Vermögen einen vom Regierungsrat durch Verordnung festzulegenden Mindestsatz, trägt die Gemeinde die Entschädigung sowie den Spesen- und Auslagenersatz. \*
+
+<sup>5</sup> Bei Kindesschutzmassnahmen bevorschusst die Gemeinde die entsprechenden Kosten. Sie kann diese von den Eltern im Rahmen ihrer Unterhaltspflicht zurückfordern. \*
+
+### 2.3.2. Fürsorgerische Unterbringung \*
+
+###### § 67a \* Zuständigkeit bei Zurückbehaltung \*
+
+<sup>1</sup> In Einrichtungen mit ärztlicher Leitung gelten die diensthabenden Kaderärztinnen und Kaderärzte als ärztliche Leitung (427 Abs. 1). \*
+
+<sup>2</sup> In Einrichtungen ohne ärztliche Leitung kann eine freiwillig eingetretene Person nur mittels eines Unterbringungsentscheids am Verlassen der Einrichtung gehindert werden. \*
+
+###### § 67b \* Vorsorglich angeordnete Unterbringung \*
+
+<sup>1</sup> Über die vom zuständigen Mitglied der Kindes- und Erwachsenenschutzbehörde als vorsorgliche Massnahme angeordnete fürsorgerische Unterbringung entscheidet die Behörde in ordentlicher Besetzung spätestens innert 96 Stunden seit dem Entzug der Bewegungsfreiheit. \*
 
 - a) \* …
 - b) \* …
 
-<sup>2</sup> Das Gericht trifft von Amtes wegen die erforderlichen Massnahmen, um die Gründe zur Entmündigung oder deren Aufhebung festzustellen (369, 370, 374, 436, 437). \*
+<sup>2</sup> … \*
 
-###### § 63
+###### § 67c \* Zuständigkeit bei ärztlicher Unterbringung \*
 
-<sup>1</sup> Die Vormundschaftsbehörde gibt von jeder Anordnung oder Aufhebung einer Vormundschaft oder Beistandschaft der Aufsichtsbehörde Kenntnis.
+<sup>1</sup> Alle kantonalen Amtsärztinnen und Amtsärzte und, wenn Gefahr im Verzug ist, die im Kanton niedergelassenen, zur Berufsausübung berechtigten Ärztinnen und Ärzte, die Kaderärztinnen und Kaderärzte sowie die Heimärztinnen und Heimärzte der überweisenden Einrichtung können eine fürsorgerische Unterbringung einer volljährigen Person für längstens sechs Wochen anordnen (429). \*
 
-###### § 64
+<sup>2</sup> Das Gleiche gilt für die fürsorgerische Unterbringung einer minderjährigen Person zur Behandlung einer psychischen Störung (314b). \*
 
-<sup>1</sup> Die Veröffentlichungen betreffend Bevormundung und Verbeiständung und deren Aufhebung werden von der Aufsichtsbehörde angeordnet.
+###### § 67d \* Verfahren bei ärztlicher Unterbringung \*
 
-###### § 64a \*
+<sup>1</sup> Je ein Exemplar des ärztlichen Unterbringungsentscheids ist der betroffenen Person, der Einrichtung, der Kindes- und Erwachsenenschutzbehörde sowie gegebenenfalls der Beiständin oder dem Beistand zukommen zu lassen. \*
 
-<sup>1</sup> Der Grosse Rat legt die Gebühr für die Ausstellung von Handlungsfähigkeitszeugnissen fest.
+<sup>2</sup> Im Fall einer aus ärztlicher Sicht notwendigen Verlängerung der Unterbringung hat die Einrichtung den entsprechenden Antrag zusammen mit den Akten der Kindes- und Erwachsenenschutzbehörde mindestens 10 Arbeitstage vor Ablauf der sechswöchigen Frist gemäss § 67c einzureichen. \*
 
-###### § 65
+<sup>3</sup> Wird innert der sechswöchigen Frist gemäss § 67c eine ärztliche Einweisung oder eine Ablehnung der Entlassung durch die Einrichtung in einem gerichtlichen Verfahren materiell überprüft und bestätigt, erübrigt sich ein Unterbringungsentscheid der Kindes- und Erwachsenenschutzbehörde gemäss Art. 429 Abs. 2 ZGB. \*
 
-<sup>1</sup> Die Vormundschaftsbehörden können das Amt des Vormundes und Beistandes für alle oder für gewisse, von ihnen zu bezeichnende Fälle einem oder mehreren ständigen Vormundschaftsverwaltern übertragen, unter Vorbehalt der Art. 380 und 381 des Zivilgesetzbuches.
+<sup>4</sup> Liegt ein gerichtliches Urteil gemäss Absatz 3 vor, ist bis zum Ablauf von sechs Wochen ab dem ärztlichen Unterbringungsentscheid die Einrichtung und danach die Kindes- und Erwachsenenschutzbehörde für die Entlassung der betroffenen Person zuständig. Die betroffene Person wird mit dem gerichtlichen Urteil schriftlich darüber informiert, welche Stelle in welchem Zeitraum für die Behandlung eines Entlassungsgesuchs zuständig ist. \*
 
-###### § 66
+###### § 67e \* Beizug einer Vertrauensperson \*
 
-<sup>1</sup> Über die Aufbewahrung und die Anlage vormundschaftlichen Vermögens sowie über die Ablage und die Prüfung der Vormundschaftsrechnungen erlässt der Regierungsrat eine Verordnung (425).
+<sup>1</sup> Jede in eine Einrichtung eingewiesene Person hat das Recht, eine Vertrauensperson beizuziehen. Sie ist sofort nach dem Eintritt in geeigneter Form auf dieses Recht aufmerksam zu machen. \*
 
-<sup>2</sup> Der Grosse Rat legt die Gebühren für die Prüfung der Rechnungen in Vormundschafts-, Beistandschafts- und Beiratschaftssachen fest. \*
+###### § 67e<sup>bis</sup> \* …
 
-###### § 67
+###### § 67f \* …
 
-<sup>1</sup> Für Schaden, der vom Vormund oder von der Vormundschaftsbehörde verschuldet worden ist und von ihnen nicht gedeckt wird, haftet zunächst die beteiligte Gemeinde und erst nach dieser der Kanton.
+###### § 67g \* Einschränkung der Bewegungsfreiheit im Rahmen einer fürsorgerischen Unterbringung \*
 
-<sup>2</sup> Für Schaden, der von der Aufsichtsbehörde verschuldet worden und von ihr nicht gedeckt ist, haftet der Kanton (426 und 427).
+<sup>1</sup> Zuständig zur Anordnung von bewegungseinschränkenden Massnahmen gemäss Art. 438 ZGB sind in Einrichtungen mit ärztlicher Leitung die diensthabenden Kaderärztinnen und Kaderärzte sowie die Heimärztinnen und Heimärzte. \*
 
-### 2.3.2. Fürsorgerische Freiheitsentziehung \*
+<sup>2</sup> In Einrichtungen ohne ärztliche Leitung sind Massnahmen zur Einschränkung der Bewegungsfreiheit von Kaderpersonen primär aus dem pflegerischen Bereich anzuordnen. Die Einrichtungen bezeichnen in einem Reglement die Funktionen der für die Anordnung zuständigen Kaderpersonen. Die behandelnde Ärztin oder der behandelnde Arzt ist bei der Anordnung bewegungseinschränkender Massnahmen zwingend miteinzubeziehen. \*
 
-###### § 67a \*
+<sup>3</sup> … \*
 
-<sup>1</sup> Vor jeder zwangsweisen Freiheitsentziehung soll der freiwillige Eintritt oder Verbleib in einer Anstalt angestrebt werden.
+###### § 67h \* Verlegung in eine andere Einrichtung \*
 
-###### § 67b \*
+<sup>1</sup> Bei Verlegung in eine andere Einrichtung ist ein neuer Unterbringungsentscheid zu erlassen. \*
 
-<sup>1</sup> Über die Unterbringung oder Zurückbehaltung in einer geeigneten Anstalt (397) entscheidet
+<sup>2</sup> Bei ärztlicher Zuständigkeit sind auch die Kaderärztinnen und Kaderärzte sowie die Heimärztinnen und Heimärzte der überweisenden Einrichtung zur Anordnung der Verlegung befugt. \*
 
-- a) bei mündigen oder entmündigten Personen das Bezirksamt,
-- b) bei Unmündigen die Vormundschaftsbehörde (310, 405a).
+<sup>3</sup> Die gesamte Dauer der ärztlichen Einweisung darf sechs Wochen nicht übersteigen. \*
 
-<sup>2</sup> Bei psychisch Kranken kann auch der Bezirksarzt die Unterbringung oder Zurückbehaltung anordnen.
+###### § 67i \* Entlassung \*
 
-###### § 67c \*
+<sup>1</sup> Ist die Einrichtung nicht selbst für die Entlassung zuständig, erstattet sie der Kindes- und Erwachsenenschutzbehörde unverzüglich Meldung, sobald die Voraussetzungen für die Unterbringung nicht mehr erfüllt sind. \*
 
-<sup>1</sup> Ist Gefahr im Verzuge, kann auch jeder praktizierende Arzt oder der Vormund die Unterbringung oder Zurückbehaltung vorläufig anordnen. Er benachrichtigt hierüber unverzüglich die zuständige Einweisungsbehörde, welche eine neue Anordnung erlässt und die nächsten Angehörigen davon in Kenntnis setzt.
+<sup>2</sup> Entlassungsgesuche der betroffenen oder einer ihr nahe stehenden Person sind an die Einrichtung zu richten. Ist diese nicht selbst zuständig, leitet sie das Gesuch mit einem begründeten Antrag ohne Verzug an die Kindes- und Erwachsenenschutzbehörde weiter. \*
 
-###### § 67d \*
+<sup>3</sup> Ist die Einrichtung für die Entlassung zuständig, hört sie die betroffene Person persönlich an, bevor sie einen Entscheid fällt. Der schriftliche Entlassungsentscheid ist mit einer Rechtsmittelbelehrung zu versehen. \*
 
-<sup>1</sup> Vor dem Entscheid über eine Anstaltsunterbringung kann die Einweisungsbehörde eine ärztliche Untersuchung anordnen. Für psychisch Kranke gilt Art. 397e Ziff. 5 ZGB.
+<sup>4</sup> Die für die Entlassung zuständige Stelle hat die Beiständin oder den Beistand rechtzeitig über die bevorstehende Entlassung zu orientieren. \*
 
-<sup>2</sup> Zur Durchführung der Untersuchung kann die Person vorübergehend in eine Anstalt eingewiesen werden.
+###### § 67k \* Nachbetreuung im Allgemeinen \*
 
-<sup>3</sup> Die Person darf nur so lange zurückbehalten werden, als es für die Untersuchung unbedingt erforderlich ist.
+<sup>1</sup> Bei Rückfallgefahr ist beim Austritt eine Nachbetreuung vorzusehen. Im Rahmen der Nachbetreuung sind jene Massnahmen zulässig, die geeignet erscheinen, einen Rückfall zu vermeiden, namentlich die \*
 
-###### § 67e \*
+- a) \* Verpflichtung, regelmässig eine fachliche Beratung oder Begleitung in Anspruch zu nehmen oder sich einer Therapie zu unterziehen,
+- b) \* Anweisung, bestimmte Medikamente einzunehmen,
+- c) \* Anweisung, sich alkoholischer Getränke oder anderer Suchtmittel zu enthalten und dies gegebenenfalls mittels entsprechender Untersuchungen nachzuweisen.
+- d) \* …
 
-<sup>1</sup> Ist die Unterbringung oder Zurückbehaltung vom Bezirksarzt angeordnet worden oder liegt nach einer vorläufigen Anordnung des Arztes oder des Vormundes noch kein Entscheid der Einweisungsbehörde vor, ist die Anstalt für die Entlassung zuständig, in allen übrigen Fällen die Einweisungsbehörde.
+<sup>2</sup> Stimmt die betroffene Person der Nachbetreuung zu, trifft die Einrichtung mit ihr im Rahmen des Austrittsgesprächs eine schriftliche Vereinbarung über die Durchführung der Nachbetreuung. Ist diese Vereinbarung sachgerecht, wird sie im Entlassungsentscheid genehmigt. \*
 
-###### § 67e<sup>bis</sup> \*
+<sup>3</sup> Fehlt die Zustimmung der betroffenen Person oder ist die Nachbetreuungsvereinbarung gemäss Absatz 2 nicht sachgerecht, entscheidet die für die Entlassung zuständige Stelle über die Nachbetreuung. \*
 
-<sup>1</sup> Im Rahmen einer fürsorgerischen Freiheitsentziehung in der Psychiatrischen Klinik in Königsfelden dürfen Behandlungen und andere Vorkehrungen, die nach Massgabe des Einweisungsgrundes medizinisch indiziert sind, auch gegen den Willen der betroffenen Person vorgenommen werden, wenn die notwendige Fürsorge auf andere Weise nicht gewährleistet werden kann. Beim Entscheid über den Einsatz von Zwangsmassnahmen kann auch das Schutzbedürfnis Dritter in die Beurteilung miteinbezogen werden.
+###### § 67l \* Nachbetreuung bei Entlassung durch die Einrichtung \*
 
-<sup>2</sup> Der Entscheid über den Einsatz von Zwangsmassnahmen obliegt ausschliesslich Fachärzten in leitender Stellung. Die ermächtigten Personen sind vom Vorsteher des Gesundheitsdepartementes[^10] namentlich zu bezeichnen.
+<sup>1</sup> Ist die Einrichtung für die Entlassung zuständig, legen in Einrichtungen mit ärztlicher Leitung die diensthabenden Kaderärztinnen und Kaderärzte die Nachbetreuung fest. \*
 
-<sup>3</sup> Vor dem Entscheid sind die Patienten vom zuständigen entscheidungsberechtigten Arzt anzuhören. Der Entscheid ist der betroffenen Person auch nach mündlicher Mitteilung mit Begründung und mit Rechtsmittelbelehrung schriftlich zu eröffnen, unter Mitteilung an den Kantonsarzt. Dieser führt ein entsprechendes Verzeichnis.
+<sup>2</sup> Die Nachbetreuung ist auf höchstens sechs Monate zu befristen. Sie fällt spätestens mit Ablauf der festgelegten Dauer dahin, wenn keine Anordnung der Kindes- und Erwachsenenschutzbehörde vorliegt. \*
 
-<sup>4</sup> Der Entscheid über den Einsatz von Zwangsmassnahmen kann innert 10 Tagen mit Beschwerde an das Verwaltungsgericht weitergezogen werden. § 67p gilt sinngemäss.
+<sup>3</sup> Die Einrichtung lässt der Kindes- und Erwachsenenschutzbehörde sowie gegebenenfalls der Beiständin oder dem Beistand eine Kopie des Entlassungsentscheids, einschliesslich der vorgesehenen Nachbetreuung, zukommen. \*
 
-###### § 67f \*
+<sup>4</sup> In Einrichtungen ohne ärztliche Leitung richtet sich die Nachbetreuung nach § 67m. \*
 
-<sup>1</sup> Sobald der Zustand der betroffenen Person es erlaubt, hat die Anstalt
+###### § 67m \* Nachbetreuung bei Entlassung durch die Kindes- und Erwachsenenschutzbehörde \*
 
-- a) wenn sie für den Entscheid selber zuständig ist, die Entlassung zu verfügen,
-- b) in den übrigen Fällen bei der Einweisungsbehörde die definitive oder probeweise Entlassung zu beantragen.
+<sup>1</sup> Ist die Kindes- und Erwachsenenschutzbehörde für die Entlassung zuständig, entscheidet sie gestützt auf die ärztliche Beurteilung über die Anordnung der Nachbetreuung. Sie lässt ihren Entscheid gegebenenfalls der Beiständin oder dem Beistand zukommen. \*
 
-###### § 67g \*
+<sup>2</sup> Die Nachbetreuung ist auf höchstens zwölf Monate zu befristen. Sie fällt spätestens mit Ablauf der festgelegten Dauer dahin, wenn keine neue Anordnung der Kindes- und Erwachsenenschutzbehörde vorliegt. \*
 
-<sup>1</sup> Das Recht, die Entlassung zu beantragen, steht der betroffenen oder einer ihr nahe stehenden Person, der Anstalt sowie den Fürsorge- und Vormundschaftsbehörden zu.
+<sup>3</sup> Die Einrichtung lässt der Kindes- und Erwachsenenschutzbehörde ihren begründeten Antrag bezüglich der Entlassung und der Nachbetreuung zukommen. \*
 
-<sup>2</sup> Entlassungsgesuche sind an die Anstalt zu richten. Diese leitet sie, soweit sie nicht selber zuständig ist, mit eigenem Antrag an die Einweisungsbehörde weiter.
+###### § 67n \* Ambulante Massnahmen \*
 
-<sup>3</sup> Liegt kein Entlassungsgesuch vor, prüft die Anstalt von Amtes wegen mindestens halbjährlich unter Kenntnisgabe an die Einweisungsbehörde, ob der weitere Aufenthalt in der Anstalt notwendig ist.
+<sup>1</sup> Um die Einweisung in eine Einrichtung zu vermeiden, kann die Kindes- und Erwachsenenschutzbehörde bei einer Person, die an einer psychischen Störung oder an geistiger Behinderung leidet oder schwer verwahrlost ist, ambulante Massnahmen gegen den Willen der betroffenen Person anordnen, wenn die nötige Behandlung oder Betreuung nicht anders erfolgen kann. § 67k Abs. 1 gilt sinngemäss. Sie lässt ihren Entscheid gegebenenfalls der Beiständin oder dem Beistand zukommen. \*
 
-###### § 67h \*
+<sup>2</sup> Ambulante Massnahmen sind auf höchstens zwölf Monate zu befristen. Sie fallen spätestens mit Ablauf der festgelegten Dauer dahin, wenn keine neue Anordnung der Kindes- und Erwachsenenschutzbehörde vorliegt. \*
 
-<sup>1</sup> Sind die Voraussetzungen für eine Entlassung nicht in allen Teilen erfüllt, kann die probeweise Entlassung, nötigenfalls mit Weisungen, angeordnet werden.
+###### § 67o \* Rückmeldung der Durchführungsstelle \*
 
-<sup>2</sup> Mindestens einmal jährlich befindet die für die Entlassung zuständige Behörde von Amtes wegen darüber, ob die probeweise Entlassung in eine definitive umgewandelt werden kann.
+<sup>1</sup> Die mit der Durchführung der angeordneten Massnahmen im Einzelfall beauftragte Stelle hat der Kindes- und Erwachsenenschutzbehörde Meldung zu erstatten, sobald sich die betroffene Person nicht an die Anordnungen hält oder die Nachbetreuung beziehungsweise die ambulanten Massnahmen die gewünschte Wirkung nicht erzielen. \*
 
-###### § 67i \*
+###### § 67p \* Vollstreckung der Nachbetreuung und ambulanten Massnahmen \*
 
-<sup>1</sup> Die Versetzung der eingewiesenen Person in eine andere Art von Anstalt erfolgt im ordentlichen Einweisungsverfahren.
+<sup>1</sup> Für das Vollstreckungsverfahren der angeordneten Nachbetreuung und ambulanten Massnahmen ist die Kindes- und Erwachsenenschutzbehörde zuständig. \*
 
-###### § 67k \*
+<sup>2</sup> Die polizeiliche Zuführung ist möglich, falls sie verhältnismässig erscheint. Im Übrigen ist die Anwendung von körperlichem Zwang unzulässig. \*
 
-<sup>1</sup> Die zuständige Behörde oder eine Abordnung derselben hat die betroffene Person persönlich anzuhören
+<sup>3</sup> … \*
 
-- a) vor dem Entscheid über die Unterbringung oder Zurückbehaltung in einer Anstalt,
-- b) vor der Bestätigung der vorläufigen Anordnung eines praktizierenden Arztes oder eines Vormundes (§ 67c),
-- c) vor einer Einweisung zur Untersuchung (§ 67d Abs. 2),
-- d) sofern die Umstände es erfordern, vor dem Entscheid über ein Entlassungsgesuch.
+###### § 67q \* Beschwerdeverfahren; besondere Bestimmungen bei fürsorgerischer Unterbringung \*
 
-###### § 67l \*
+<sup>1</sup> Das Verwaltungsgericht entscheidet als Kollegialgericht über Beschwerden gegen \*
 
-<sup>1</sup> Der Entscheid über die Unterbringung oder Zurückbehaltung in einer Anstalt sowie über Entlassungsgesuche ist der betroffenen Person mündlich oder schriftlich zu eröffnen. Er ist in jedem Fall mit schriftlicher Begründung und Rechtsmittelbelehrung zuzustellen.
+- a) \* eine fürsorgerische Unterbringung einer volljährigen Person,
+- b) \* eine fürsorgerische Unterbringung einer minderjährigen Person zur Behandlung einer psychischen Störung,
+- c) \* eine Zurückbehaltung,
+- d) \* eine Abweisung eines Entlassungsgesuchs,
+- e) \* eine Behandlung einer psychischen Störung ohne Zustimmung,
+- f) \* eine Massnahme zur Einschränkung der Bewegungsfreiheit im Rahmen einer fürsorgerischen Unterbringung,
+- g) \* eine angeordnete Nachbetreuung oder ambulante Massnahme,
+- h) \* die Vollstreckung dieser Massnahmen.
 
-<sup>2</sup> Wo die Umstände es erfordern, wird der Entscheid zusätzlich an eine dem Betroffenen nahe stehende Person zugestellt.
+<sup>2</sup> In sämtlichen Fällen gelangt Art. 450e Abs. 2 ZGB sinngemäss zur Anwendung. \*
 
-###### § 67m \*
+<sup>3</sup> Der betroffenen Person ist eine amtliche Rechtsvertretung zu bestellen, wenn sie ihre Interessen nicht genügend zu wahren vermag oder andere Umstände dies erfordern. Die Entschädigung der Rechtsvertretung richtet sich nach dem massgebenden Tarif und kann von der kostenpflichtigen betroffenen Person zurückgefordert werden. \*
 
-<sup>1</sup> Vorschüsse für Verfahrenskosten, einschliesslich Expertisen, dürfen nicht verlangt werden.
+<sup>4</sup> Die schriftliche Eröffnung des Entscheids kann auf die Zustellung des Dispositivs beschränkt werden mit dem Hinweis, dass der Entscheid rechtskräftig wird, wenn innert 30 Tagen keine Partei eine schriftlich begründete Ausfertigung verlangt. Verzichten die Parteien auf eine vollständige Ausfertigung, ist eine kurze Begründung in die Akten aufzunehmen. \*
 
-###### § 67n \*
+###### § 67r \* Kosten \*
 
-<sup>1</sup> Der betroffenen Person ist ein amtlicher Anwalt zu bestellen, wenn sie ihre Interessen nicht genügend zu wahren vermag oder andere Umstände dies erfordern.
+<sup>1</sup> Die Kosten einer fürsorgerischen Unterbringung, der stationären oder ambulanten Behandlung sowie der Nachbetreuung gehen zu Lasten der betroffenen Person. \*
 
-<sup>2</sup> Die Entschädigung des amtlichen Anwaltes richtet sich nach dem massgebenden Tarif. Sie kann vom kostenpflichtigen Betroffenen zurückgefordert werden.
+<sup>2</sup> Subsidiär werden die Kosten gemäss der Gesetzgebung über die öffentliche Sozialhilfe und die soziale Prävention von der Wohnsitzgemeinde der betroffenen Person getragen. \*
 
-###### § 67o \*
+### 2.3.3. Verschiedene Bestimmungen \*
 
-<sup>1</sup> Zuständig für die gerichtliche Beurteilung einer fürsorgerischen Freiheitsentziehung (397d) ist das Verwaltungsgericht.
+###### § 67s \* Erfahrungsaustausch und Praxisentwicklung \*
 
-###### § 67p \*
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde sorgt für eine effiziente und wirkungsvolle Zusammenarbeit zwischen ihr, den Gemeinden, den mit den Abklärungen betrauten Personen sowie den Beiständinnen und Beiständen. \*
 
-<sup>1</sup> Für die Frist zur Anrufung des Richters und das gerichtliche Verfahren gilt der Stillstand der Fristen gemäss Zivilprozessrecht nicht. \*
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung. \*
 
-<sup>2</sup> Das Begehren um gerichtliche Beurteilung hat nur aufschiebende Wirkung, wenn die Einweisungsbehörde oder das Verwaltungsgericht sie verfügt.
+###### § 67t \* Einschränkung der Bewegungsfreiheit in Wohn- oder Pflegeeinrichtungen
 
-<sup>3</sup> Entscheidet das Verwaltungsgericht nicht innert Monatsfrist, so hat es von Amtes wegen unverzüglich darüber zu befinden, ob der in der Anstalt Untergebrachte oder Zurückbehaltene für die Dauer des Verfahrens aus der Anstalt entlassen werden kann (§ 44 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege[^11]).
+<sup>1</sup> In Wohn- oder Pflegeeinrichtungen sind Massnahmen zur Einschränkung der Bewegungsfreiheit bei urteilsunfähigen volljährigen Personen von Kaderpersonen primär aus dem ärztlichen oder pflegerischen Bereich anzuordnen (383–385).
 
-###### § 67q \*
+<sup>2</sup> Die Einrichtungen bezeichnen in einem Reglement die Funktionen der für die Anordnung zuständigen Kaderpersonen.
 
-<sup>1</sup> Im Übrigen gelten für das gesamte Verfahren der fürsorgerischen Freiheitsentziehung unter Vorbehalt des Bundesrechts die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^12].
+###### § 67u \* Regress
 
-###### § 67r \*
+<sup>1</sup> Hat der Kanton Schadenersatz oder Genugtuung gemäss Art. 454 ZGB geleistet, kann er gegen die Mitglieder und Mitarbeitenden der Kindes- und Erwachsenenschutzbehörde sowie die von der Kindes- und Erwachsenenschutzbehörde als Beiständinnen und Beistände ernannten Privatpersonen Rückgriff nehmen, wenn diese den Schaden vorsätzlich oder grobfahrlässig verursacht haben.
 
-<sup>1</sup> Die Kosten der Anstaltsunterbringung sind in erster Linie von der versorgten Person zu tragen. Soweit die eigenen Mittel nicht ausreichen, haben die Verwandten nach Art. 328 und 329 ZGB und subsidiär die unterstützungspflichtigen Gemeinwesen nach der Gesetzgebung über die öffentliche Fürsorge für die Kosten aufzukommen.
+<sup>2</sup> Bei widerrechtlichen Handlungen einer von einer Gemeinde oder einem Gemeindeverband angestellten oder beauftragten Person oder weiteren Stelle kann der Kanton auch dann Rückgriff auf das betroffene Gemeinwesen nehmen, wenn die Person oder weitere Stelle kein Verschulden trifft. Der Rückgriff des betroffenen Gemeinwesens auf die Person oder weitere Stelle richtet sich nach kantonalem Haftungsrecht.
 
-###### § 67s \*
-
-<sup>1</sup> Für die Beurteilung von Ansprüchen gemäss Art. 429a ZGB ist der Zivilrichter zuständig.
-
-<sup>2</sup> Es gelten sinngemäss die Bestimmungen des Gesetzes über die Verantwortlichkeit der öffentlichen Beamten und Angestellten und über die Haftung des Staates und der Gemeinden für ihre Beamten[^13].
+<sup>3</sup> Unter Vorbehalt von § 17 des Haftungsgesetzes (HG) vom 24. März 2009[^13] sind Rückgriffsansprüche beim Verwaltungsgericht geltend zu machen.
 
 # 3. Ausführungsvorschriften zum Erbrecht
 
@@ -584,9 +704,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ## 3.2. Letztwillige Verfügungen
 
-###### § 70
-
-<sup>1</sup> Amtliche Urkundsperson bei Errichtung öffentlicher letztwilliger Verfügungen (499) und für Erbverträge (512) ist der Notar.
+###### § 70 \* …
 
 ###### § 71
 
@@ -604,11 +722,11 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 74
 
-<sup>1</sup> Die bei Beerbung eines Verschollenen zu leistende Sicherheit (546, 548 Abs. 2 und 3) sowie der einer verschwundenen Person anfallende Erbteil (548 Abs. 1) werden von der Vormundschaftsbehörde verwaltet.
+<sup>1</sup> Die bei Beerbung einer verschollenen Person zu leistende Sicherheit (546, 548 Abs. 2 und 3) sowie der einer verschwundenen Person anfallende Erbteil (548 Abs. 1) werden von der Kindes- und Erwachsenenschutzbehörde verwaltet. \*
 
 <sup>2</sup> Sie entscheidet über die Höhe, die Art, die Dauer und die Rückgabe der Sicherheit.
 
-<sup>3</sup> Die Vormundschaftsbehörde, die das Vermögen oder den Erbteil eines Verschwundenen verwaltet, kann, sobald die gesetzlichen Voraussetzungen zutreffen, die Verschollenerklärung verlangen (550).
+<sup>3</sup> Die Kindes- und Erwachsenenschutzbehörde, die das Vermögen oder den Erbteil einer verschwundenen Person verwaltet, kann die Verschollenerklärung verlangen (550), sobald die gesetzlichen Voraussetzungen zutreffen. \*
 
 ###### § 75
 
@@ -716,7 +834,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 92
 
-<sup>1</sup> Die im Interesse der Kulturen vorbehaltenen Verbote betreffend Wald und Weide (699) werden vom Bezirksamt erlassen, in dessen Bezirk das Grundstück liegt.
+<sup>1</sup> Die im Interesse der Kulturen vorbehaltenen Verbote betreffend Wald und Weide (699) werden vom zuständigen Departement erlassen. \*
 
 <sup>2</sup> Gegen ein erlassenes Verbot kann jederzeit Beschwerde geführt werden.
 
@@ -894,11 +1012,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 141a \* …
 
-###### § 142
-
-<sup>1</sup> Die Notare und Gemeindeschreiber haben die Verträge, die sie für das Grundbuch beurkunden, dem Grundbuchamt zur Eintragung anzumelden.
-
-<sup>2</sup> Die Beamten und Angestellten des Grundbuchamtes dürfen, auch wenn sie zur öffentlichen Beurkundung berechtigte Personen sind, diese Beurkundungen nicht selber vornehmen.
+###### § 142 \* …
 
 ###### § 143 \*
 
@@ -994,17 +1108,17 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 <sup>1</sup> Die näheren Vorschriften über die Führung der Interimregister, über das bei der Bereinigung zu beobachtende Verfahren, über die Anlegung des Grundbuches und den Zeitpunkt seines Inkrafttretens erlässt der Grosse Rat.
 
-###### § 160
-
-<sup>1</sup> Die auf Grund der Verordnung vom 11. Juli 1887 patentierten Fertigungsaktuare, die Ende 1911 ihr Amt bekleiden, werden, sofern sie noch einen Kurs mit Erfolg bestehen und entweder als Gemeindeschreiber oder bis zur Einführung des Grundbuches als Fertigungsaktuare gewählt sind, hinsichtlich der öffentlichen Beurkundung von Liegenschaften den Gemeindeschreibern mit Fähigkeitsausweis gleichgestellt.
-
-<sup>2</sup> Die Kurse werden vom Regierungsrat veranstaltet.
+###### § 160 \* …
 
 ### 5.1.3. Andere Übergangsbestimmungen \*
 
 ###### § 160a \*
 
 <sup>1</sup> Für Gehölze in Baumschulen, die vor dem 1. Januar 2010 angepflanzt worden sind, beträgt der Grenzabstand (§ 88), ab Stockmitte gemessen, 60 cm.
+
+###### § 160b \*
+
+<sup>1</sup> Die Akten über bestehende Massnahmen und hängige Verfahren sind mit Inkrafttreten dieses Gesetzes unverzüglich der Kindes- und Erwachsenenschutzbehörde zu übergeben.
 
 ## 5.2. Änderung bisherigen Rechtes
 
@@ -1273,6 +1387,8 @@ Bd. 1 S. 603
 | 10.03.2009 | 01.01.2010 | § 160a | eingefügt | 2009 S. 258 |
 | 17.03.2009 | 01.01.2010 | § 117 | totalrevidiert | 2009 S. 272 |
 | 31.03.2009 | 01.01.2010 | § 117a | eingefügt | 2009 S. 302 |
+| 16.03.2010 | 01.01.2013 | § 2 Abs. 2, lit. b) | aufgehoben | 2010/5-03 |
+| 16.03.2010 | 01.01.2013 | § 92 Abs. 1 | geändert | 2010/5-03 |
 | 23.03.2010 | 01.01.2011 | § 1 Abs. 1 | geändert | 2010/5-07 |
 | 23.03.2010 | 01.01.2011 | § 2 Abs. 2, lit. d) | geändert | 2010/5-07 |
 | 23.03.2010 | 01.01.2011 | § 20 | aufgehoben | 2010/5-07 |
@@ -1335,6 +1451,181 @@ Bd. 1 S. 603
 | 24.05.2011 | 01.01.2012 | § 145 Abs. 1 | geändert | 2011/6-07 |
 | 24.05.2011 | 01.01.2012 | § 148a | eingefügt | 2011/6-07 |
 | 24.05.2011 | 01.01.2012 | § 157 Abs. 2 | eingefügt | 2011/6-07 |
+| 30.08.2011 | 01.01.2013 | Titel 0.2. | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | § 3 | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | § 4 | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | § 5 | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | § 6 | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | § 7 | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | § 8 | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | § 9 | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | § 10 | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | § 11 | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | § 12 | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | § 13 | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | Titel 0.3. | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | § 14 | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | § 15 | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | § 16 | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | § 17 | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | § 70 | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | § 142 | aufgehoben | 2012/4-01 |
+| 30.08.2011 | 01.01.2013 | § 160 | aufgehoben | 2012/4-01 |
+| 06.12.2011 | 01.01.2013 | § 2 Abs. 2, lit. a) | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 2 Abs. 2, lit. c) | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 2 Abs. 2, lit. d) | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 54 Abs. 2 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 55a Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 55b | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 55c | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 55d | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 55e Abs. 2 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 57 Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | Titel 2.3. | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | Titel 2.3.1. | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 59 | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 59 Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 59 Abs. 2 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 59 Abs. 3 | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 59 Abs. 4 | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 59 Abs. 5 | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 60 | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 60 Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 60 Abs. 1, lit. a) | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 60 Abs. 1, lit. b) | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 60 Abs. 1, lit. c) | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 60 Abs. 2 | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 60a | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | Titel 2.3.1<sup>bis</sup>. | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 60b | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 60c | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 61 | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 61 Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 61 Abs. 2 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 61 Abs. 3 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 62 | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 62 Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 62 Abs. 1, lit. c) | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 62 Abs. 1, lit. d) | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 62 Abs. 1, lit. e) | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 62 Abs. 1, lit. f) | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 62 Abs. 2 | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 62a | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 62b | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 63 | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 63 Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 63 Abs. 2 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 63 Abs. 3 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 63 Abs. 4 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 64 | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 64 Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 64 Abs. 2 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 64 Abs. 3 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 64 Abs. 4 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 64a | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 64a Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 64b | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 65 | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 65 Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 65a | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 65b | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 65c | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 65d | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | Titel 2.3.1<sup>ter</sup>. | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 66 | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 66 Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 66 Abs. 2 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67 | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67 Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67 Abs. 2 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67 Abs. 3 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67 Abs. 4 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67 Abs. 5 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | Titel 2.3.2. | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67a | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67a Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67a Abs. 2 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67b | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67b Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67b Abs. 1, lit. a) | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67b Abs. 1, lit. b) | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67b Abs. 2 | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67c | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67c Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67c Abs. 2 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67d | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67d Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67d Abs. 2 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67d Abs. 3 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67d Abs. 4 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67e | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67e Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67e<sup>bis</sup> | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67f | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67g | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67g Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67g Abs. 2 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67g Abs. 3 | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67h | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67h Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67h Abs. 2 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67h Abs. 3 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67i | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67i Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67i Abs. 2 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67i Abs. 3 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67i Abs. 4 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67k | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67k Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67k Abs. 1, lit. a) | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67k Abs. 1, lit. b) | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67k Abs. 1, lit. c) | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67k Abs. 1, lit. d) | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67k Abs. 2 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67k Abs. 3 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67l | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67l Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67l Abs. 2 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67l Abs. 3 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67l Abs. 4 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67m | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67m Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67m Abs. 2 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67m Abs. 3 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67n | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67n Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67n Abs. 2 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67o | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67o Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67p | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67p Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67p Abs. 2 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67p Abs. 3 | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67q | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67q Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67q Abs. 1, lit. a) | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67q Abs. 1, lit. b) | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67q Abs. 1, lit. c) | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67q Abs. 1, lit. d) | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67q Abs. 1, lit. e) | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67q Abs. 1, lit. f) | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67q Abs. 1, lit. g) | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67q Abs. 1, lit. h) | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67q Abs. 2 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67q Abs. 3 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67q Abs. 4 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67r | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67r Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67r Abs. 2 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | Titel 2.3.3. | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67s | Titel geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67s Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67s Abs. 2 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67t | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 67u | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 74 Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 74 Abs. 3 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 160b | eingefügt | 2012/6-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1344,10 +1635,31 @@ Bd. 1 S. 603
 | Erlasstitel | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 318 |
 | § 1 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 2 Abs. 2 | 27.09.1977 | 01.01.1978 | geändert | Bd. 9 S. 511 |
+| § 2 Abs. 2, lit. a) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
+| § 2 Abs. 2, lit. b) | 16.03.2010 | 01.01.2013 | aufgehoben | 2010/5-03 |
+| § 2 Abs. 2, lit. c) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
 | § 2 Abs. 2, lit. d) | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 2 Abs. 2, lit. d) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
 | § 2 Abs. 2, lit. e) | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
 | § 2a | 09.03.1999 | 01.08.1999 | eingefügt | 1999 S. 116 |
+| Titel 0.2. | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
+| § 3 | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
+| § 4 | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
+| § 5 | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
+| § 6 | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
+| § 7 | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
+| § 8 | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
+| § 9 | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
+| § 10 | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
 | § 11 | 20.03.2007 | 01.01.2008 | totalrevidiert | 2007 S. 319 |
+| § 11 | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
+| § 12 | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
+| § 13 | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
+| Titel 0.3. | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
+| § 14 | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
+| § 15 | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
+| § 16 | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
+| § 17 | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
 | § 20 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 21 Abs. 2 | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
 | Titel 1.1.1. | 18.12.1984 | 01.01.1988 | geändert | Bd. 12 S. 390 |
@@ -1424,52 +1736,204 @@ Bd. 1 S. 603
 | § 53 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 54 Abs. 1 | 06.03.2001 | 01.01.2003 | geändert | 2002 S. 274 |
 | § 54 Abs. 2 | 18.12.1984 | 01.01.1988 | eingefügt | Bd. 12 S. 390 |
+| § 54 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 55 | 25.02.2003 | 01.09.2003 | totalrevidiert | 2003 S. 165 |
 | § 55 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 55a | 27.09.1977 | 01.01.1978 | eingefügt | Bd. 9 S. 511 |
+| § 55a Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 55b | 27.09.1977 | 01.01.1978 | eingefügt | Bd. 9 S. 511 |
+| § 55b | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
 | § 55c | 27.09.1977 | 01.01.1978 | eingefügt | Bd. 9 S. 511 |
+| § 55c | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
 | § 55d | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
+| § 55d | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
 | § 55e | 02.05.2006 | 01.01.2007 | eingefügt | 2006 S. 130 |
+| § 55e Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 55f | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
 | § 56 Abs. 1 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 56 Abs. 2 | 02.03.1982 | 01.07.1983 | aufgehoben | Bd. 11 S. 27 |
+| § 57 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 57 Abs. 2 | 28.10.1980 | 01.03.1981 | aufgehoben | Bd. 10 S. 305 |
 | § 58 | 25.02.2003 | 01.09.2003 | aufgehoben | 2003 S. 165 |
+| Titel 2.3. | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | Titel 2.3.1. | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| Titel 2.3.1. | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 59 | 19.12.1978 | 01.07.1981 | totalrevidiert | Bd. 10 S. 201 |
+| § 59 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 59 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 59 Abs. 2 | 02.07.2002 | 01.01.2003 | geändert | 2002 S. 386 |
 | § 59 Abs. 2 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 59 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 59 Abs. 3 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
+| § 59 Abs. 4 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
+| § 59 Abs. 5 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
+| § 60 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 60 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 60 Abs. 1, lit. a) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 60 Abs. 1, lit. b) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 60 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 60 Abs. 2 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
+| § 60a | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| Titel 2.3.1<sup>bis</sup>. | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 60b | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 60c | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 61 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 61 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 61 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 61 Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 62 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
 | § 62 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 62 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 62 Abs. 1, lit. a) | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 62 Abs. 1, lit. b) | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 62 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 62 Abs. 1, lit. d) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 62 Abs. 1, lit. e) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 62 Abs. 1, lit. f) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 62 Abs. 2 | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
+| § 62 Abs. 2 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
+| § 62a | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 62b | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 63 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 63 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 63 Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 63 Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 63 Abs. 4 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 64 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 64 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 64 Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 64 Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 64 Abs. 4 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 64a | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
+| § 64a | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 64a Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 64b | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 65 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 65 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 65a | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 65b | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 65c | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 65d | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| Titel 2.3.1<sup>ter</sup>. | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 66 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 66 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 66 Abs. 2 | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
+| § 66 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 67 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67 Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67 Abs. 4 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67 Abs. 5 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | Titel 2.3.2. | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| Titel 2.3.2. | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 67a | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67a | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 67a Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67a Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 67b | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67b | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 67b Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67b Abs. 1, lit. a) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
+| § 67b Abs. 1, lit. b) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
+| § 67b Abs. 2 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
 | § 67c | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67c | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 67c Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67c Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 67d | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67d | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 67d Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67d Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67d Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67d Abs. 4 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 67e | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67e | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 67e Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 67e<sup>bis</sup> | 16.11.1999 | 03.12.1999 | eingefügt | 1999 S. 367 |
+| § 67e<sup>bis</sup> | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
 | § 67f | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67f | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
 | § 67g | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67g | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 67g Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67g Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67g Abs. 3 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
 | § 67h | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67h | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 67h Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67h Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67h Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 67i | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67i | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 67i Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67i Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67i Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67i Abs. 4 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 67k | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67k | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 67k Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67k Abs. 1, lit. a) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67k Abs. 1, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67k Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67k Abs. 1, lit. d) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
+| § 67k Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67k Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 67l | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67l | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 67l Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67l Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67l Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67l Abs. 4 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 67m | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67m | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 67m Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67m Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67m Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 67n | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67n | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 67n Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67n Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 67o | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67o | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 67o Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 67p | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67p | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
 | § 67p Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 67p Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67p Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67p Abs. 3 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
 | § 67q | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67q | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 67q Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67q Abs. 1, lit. a) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67q Abs. 1, lit. b) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67q Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67q Abs. 1, lit. d) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67q Abs. 1, lit. e) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67q Abs. 1, lit. f) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67q Abs. 1, lit. g) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67q Abs. 1, lit. h) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67q Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67q Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67q Abs. 4 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 67r | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67r | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 67r Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67r Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| Titel 2.3.3. | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 67s | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67s | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
+| § 67s Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67s Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67t | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67u | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 68 | 25.02.2003 | 01.09.2003 | aufgehoben | 2003 S. 165 |
 | § 69 | 23.06.1987 | 01.01.1988 | aufgehoben | Bd. 12 S. 499 |
+| § 70 | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
 | § 72 | 25.02.2003 | 01.09.2003 | totalrevidiert | 2003 S. 165 |
+| § 74 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 74 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 76a | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
 | § 77 Abs. 1 | 25.02.2003 | 01.09.2003 | geändert | 2003 S. 165 |
 | § 77 Abs. 2 | 18.12.1984 | 01.01.1988 | geändert | Bd. 12 S. 390 |
@@ -1488,6 +1952,7 @@ Bd. 1 S. 603
 | § 88 Abs. 6 | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 258 |
 | § 89 | 10.03.2009 | 01.01.2010 | totalrevidiert | 2009 S. 258 |
 | § 91 | 10.03.2009 | 01.01.2010 | totalrevidiert | 2009 S. 258 |
+| § 92 Abs. 1 | 16.03.2010 | 01.01.2013 | geändert | 2010/5-03 |
 | § 93 | 02.02.1971 | 01.05.1972 | aufgehoben | Bd. 8 S. 196 |
 | § 94 Abs. 1 | 11.11.1980 | 01.01.1982 | geändert | Bd. 10 S. 497 |
 | § 95 | 09.07.1968 | 01.04.1969 | totalrevidiert | Bd. 7 S. 219 |
@@ -1544,6 +2009,7 @@ Bd. 1 S. 603
 | § 141a | 09.03.1999 | 01.08.1999 | totalrevidiert | 1999 S. 116 |
 | § 141a | 24.05.2011 | 01.01.2012 | aufgehoben | 2011/6-08 |
 | § 141a Abs. 3 | 26.06.2007 | 01.01.2008 | eingefügt | 2007 S. 331 |
+| § 142 | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
 | § 143 | 18.11.2008 | 01.05.2009 | totalrevidiert | 2009 S. 58 |
 | § 144 | 24.05.2011 | 01.01.2012 | aufgehoben | 2011/6-07 |
 | § 145 Abs. 1 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
@@ -1562,8 +2028,10 @@ Bd. 1 S. 603
 | § 151b | 23.06.1987 | 01.01.1988 | eingefügt | Bd. 12 S. 499 |
 | § 152 | 02.02.1971 | 01.05.1972 | aufgehoben | Bd. 8 S. 196 |
 | § 157 Abs. 2 | 24.05.2011 | 01.01.2012 | eingefügt | 2011/6-07 |
+| § 160 | 30.08.2011 | 01.01.2013 | aufgehoben | 2012/4-01 |
 | Titel 5.1.3. | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 258 |
 | § 160a | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 258 |
+| § 160b | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 161a | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
 | Titel 5.2.5. | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
 | § 165a | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
@@ -1579,11 +2047,11 @@ Bd. 1 S. 603
 [^6]: Dekret über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975 (SAR 661.710) und Dekret über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 (SAR 661.110).
 [^7]: SAR 851.200
 [^8]: SR 211.222.338
-[^9]: SR 211.222.32
-[^10]: Heute: Departement Gesundheit und Soziales
-[^11]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
-[^12]: SAR 271.200
-[^13]: AGS Bd. 3 S. 29; aufgehoben (AGS 2010 S. 18)
+[^9]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+[^10]: SR 211.222.32
+[^11]: SR 311.0
+[^12]: SR 272.0
+[^13]: SAR 150.200
 [^14]: Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
 [^15]: Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
 [^16]: Heute: Departement Volkswirtschaft und Inneres
