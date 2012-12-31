@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.1"
 title: "Verfassung des Kantons Bern"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/130254/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/130258/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23149"
 format: "pdf"
 ---
@@ -1423,13 +1423,22 @@ mesure où le droit cantonal le permet.
 Art. 108
 Existence, territoire et biens
 1 L'existence, le territoire et les biens des communes sont garantis.
-2 Le Grand Conseil peut, par un arrêté, créer une commune, la supprimer ou en modifier le territoire. Les
+2 Le Conseil-exécutif approuve la création, la suppression ou la modification du territoire de communes,
 
-communes concernées doivent être entendues.
-3 La suppression d'une commune nécessite son accord.
+ainsi que les fusions adoptées par les communes concernées. S'il refuse de donner son approbation, le
+Grand Conseil tranche. [Teneur du 23. 9. 2012]
+3 Le Grand Conseil peut ordonner la fusion de communes contre leur volonté lorsque des intérêts
+
+communaux, régionaux ou cantonaux prépondérants l'exigent. Les communes concernées sont entendues
+au préalable. [Teneur du 23. 9. 2012]
+4 La loi règle les détails, en particulier les conditions et la procédure à respecter pour ordonner une fusion
+
+de communes contre leur volonté. [Introduit le 23. 9. 2012]
+5 Le canton encourage les fusions de communes. [Introduit le 23. 9. 2012]
 
 Art. 109
 Autonomie
+
 1 L'autonomie communale est garantie. Son étendue est déterminée par le droit cantonal et le droit
 
 fédéral.
@@ -1437,7 +1446,6 @@ fédéral.
 
 Art. 110
 Coopération intercommunale
-
 1 Le canton encourage la coopération intercommunale.
 2 Les communes peuvent participer à des syndicats de communes ou à d'autres organisations afin
 
@@ -1485,9 +1493,11 @@ des impôts.
 2 Elles peuvent prélever d'autres impôts pour autant que la loi le prévoie.
 3 La péréquation financière atténue les inégalités résultant des différences de capacité contributive entre
 
-les communes municipales et tend à équilibrer la charge fiscale.
+les communes municipales et tend à équilibrer la charge fiscale. Dans les cas prévus par la loi, les
+prestations liées à la péréquation financière peuvent être réduites ou refusées. [Teneur du 23. 9. 2012]
 Art. 114
 Droit de vote
+
 Le droit de vote appartient à toute personne qui a le droit de vote en matière cantonale et qui réside dans
 la commune depuis trois mois au moins.
 Art. 115
@@ -1495,7 +1505,6 @@ Elections
 1 Le corps électoral élit le conseil communal ainsi que le parlement communal si le règlement
 
 d'organisation en institue un.
-
 2 Les minorités seront prises en considération lors de la constitution des autorités.
 
 Art. 116
@@ -1545,6 +1554,7 @@ bourgeoises existant sur son territoire.
 8.1 Eglises nationales
 Art. 121
 Généralités
+
 1 L'Eglise réformée évangélique, l'Eglise catholique romaine et l'Eglise catholique chrétienne sont les
 
 Eglises nationales reconnues par le canton.
@@ -1553,7 +1563,6 @@ Eglises nationales reconnues par le canton.
 Art. 122
 Autonomie, droit de proposition
 1 Les Eglises nationales règlent librement leurs affaires intérieures dans les limites du droit cantonal.
-
 2 Elles règlent le droit de vote de leurs membres en matière ecclésiale et paroissiale.
 3 Elles ont un droit de préavis et de proposition dans les affaires cantonales et intercantonales qui les
 
@@ -1599,6 +1608,7 @@ Révision partielle
 La demande de révision partielle tend à modifier une disposition constitutionnelle ou plusieurs dispositions
 constitutionnelles intrinsèquement liées.
 Art. 129
+
 Révision totale
 1 Le corps électoral décide de l'ouverture de la procédure de révision totale. Il décide en outre si la
 
@@ -1608,7 +1618,6 @@ révision sera préparée par une assemblée constituante ou par le Grand Consei
 élue sans délai. Les dispositions sur l'élection des membres du Grand Conseil sont applicables, à
 l'exception de celles sur les incompatibilités et la durée de fonction. L'assemblée constituante adopte son
 propre règlement.
-
 3 Au lieu d'un projet alternatif au sens de l'article 63, le projet de constitution peut comporter des variantes
 
 sur lesquelles le corps électoral se prononcera séparément, soit préalablement, soit simultanément.
@@ -1663,6 +1672,7 @@ Ediction du nouveau droit
 2 Le Grand Conseil arrête un programme législatif.
 
 Art. 134
+
 Droits politiques
 1 L'ancien droit demeure applicable aux initiatives déposées avant le 1er janvier 1995 et aux demandes de
 
@@ -1671,7 +1681,6 @@ vote populaire sur des projets adoptés avant cette date.
 
 l'adoption de la présente Constitution sera transformée par le Grand Conseil en projet de révision de cette
 dernière.
-
 Art. 135
 District de Laufon
 1 Les articles 105 à 108 de l'ancienne Constitution s'appliquent à la séparation du district de Laufon du
@@ -1718,5 +1727,8 @@ Les Chambres fédérales ont accordé leur garantie à cette modification consti
 2008 (Conseil des Etats) et le 18 décembre 2008 (Conseil national).(ROB 09–14)
 30.11.2008 Const
 ROB 09–84; en vigueur dès le 1. 1. 2010
+
 Les Chambres fédérales ont accordé leur garantie à cette modification constitutionnelle le 23 novembre
 2009 (Conseil des Etats) et le 10 décembre 2009 (Conseil national). (ROB 10–14)
+23.9.2012 Const
+ROB 12–82; en vigueur dès le 1. 1. 2013
