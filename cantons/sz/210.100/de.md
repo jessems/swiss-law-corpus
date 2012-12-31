@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "210.100"
 title: "Einführungsgesetz zum schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/84113/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/84115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17030"
 format: "pdf-layout"
 ---
@@ -34,85 +34,99 @@ Zuständigkeit und Verfahren für gerichtliche Entscheidungen beurteilen sich na
 <sup>1</sup> Das Bezirksgericht beurteilt einzelrichterlich im summarischen Verfahren nebst den in Art. 249, 271, 302 und 305 der Schweizerischen Zivilprozessordnung erwähnten Angelegenheiten:
 
 - a) Personenrecht:
-- 1. Begehren zur Aufhebung, Abänderung oder Verlängerung von Massnahmen gegen häusliche Gewalt (Art. 28b Abs. 4 ZGB und § 19b Polizeiverordnung)
+- 1. Begehren zur Aufhebung, Abänderung oder Verlängerung von Massnahmen gegen häusliche Gewalt (Art. 28b Abs. 4 ZGB und § 19b Polizeiverordnung).
 - b) Familienrecht:
-- 1. Zustimmung zur Eheschliessung einer entmündigten Person (Art. 94 Abs. 2 ZGB)
-- 2. Einräumung von Zahlungsfristen (Art. 11 SchlTZGB)
+- 1. Einräumung von Zahlungsfristen (Art. 11 SchlTZGB).
 - c) Erbrecht:
-- 1. Aufsicht über den Willensvollstrecker (Art. 517 und 518 ZGB)
-- 2. Entgegennahme von Ausschlagungserklärungen und erforderliche Anordnungen (Art. 570 und 574-576 ZGB)
-- 3. Anordnung des öffentlichen Inventars (Art. 580 ZGB)
-- 4. Sicherstellung der Ansprüche von Miterben bei Fortsetzung des Geschäftes des Erblassers (Art. 585 Abs. 2 ZGB)
-- 5. Aufforderung zur Erklärung über den Erwerb der Erbschaft und Einräumung einer weiteren Frist (Art. 587 ZGB)
-- 6. Anordnung der amtlichen Liquidation (Art. 593 und 594 ZGB) und Feststellung der Überschuldung (Art. 597 ZGB)
-- 7. Bestellung eines Vertreters für die Erbengemeinschaft (Art. 602 Abs. 3 ZGB)
-- 8. Beauftragung der Schätzungskommission mit der Feststellung des Anrechnungswertes von Grundstücken vor Anhebung des Erbteilungsprozesses (Art. 618 ZGB)
+- 1. Aufsicht über den Willensvollstrecker (Art. 517 und 518 ZGB);
+- 2. Eröffnung der Verfügungen von Todes wegen (Art. 557 ZGB);
+- 3. Ausstellung der Erbbescheinigung (Art. 559 ZGB);
+- 4. Entgegennahme von Ausschlagungserklärungen und erforderliche Anordnungen (Art. 570 und 574-576 ZGB);
+- 5. Anordnung des öffentlichen Inventars (Art. 580 ZGB);
+- 6. Sicherstellung der Ansprüche von Miterben bei Fortsetzung des Geschäftes des Erblassers (Art. 585 Abs. 2 ZGB);
+- 7. Aufforderung zur Erklärung über den Erwerb der Erbschaft und Einräumung einer weiteren Frist (Art. 587 ZGB);
+- 8. Anordnung der amtlichen Liquidation (Art. 593 und 594 ZGB) und Feststellung der Überschuldung (Art. 597 ZGB);
+- 9. Bestellung eines Vertreters für die Erbengemeinschaft (Art. 602 Abs. 3 ZGB);
+
+10.Beauftragung der Schätzungskommission mit der Feststellung des Anrechnungswertes von Grundstücken vor Anhebung des Erbteilungsprozesses (Art. 618 ZGB).
+
 - d) Sachenrecht:
-- 1. Festlegung einer ungewissen Grenze (Art. 669 ZGB)
-- 2. Bewilligung der Durchleitung und Verlegung von Röhren und Leitungen durch ein fremdes Grundstück (Art. 691-693 ZGB)
-- 3. Verbot des Betretens von Wald und Weide (Art. 699 ZGB)
-- 4. Fristansetzung zur Sicherstellung bei Nutzniessung, Entzug des Besitzes und Anordnung des Inventars (Art. 760, 762 und 763 ZGB)
-- 5. Anordnung der Abtretung von Nutzniessungsforderungen (Art. 775 ZGB)
-- 6. Ordnung der Pfandrechte (Art. 833 ZGB)
-- 7. Anordnungen über die Hinterlegung von Zahlungen beim Schuldbrief (Art. 851 ZGB)
-- 8. Ansprüche aus Besitzesentziehung und Besitzesstörung (Art. 927 und 928 ZGB)
-- 9. Massnahmen bei unauffindbarem Eigentümer, Dienstbarkeitsberechtigten oder Grundpfandgläubiger sowie bei Fehlen der vorgeschriebenen Organe (Art. 666a, 666b, 781a und 823 ZGB)
-- 10. Anordnung der Löschung von rechtlich bedeutungslosen Einträgen (Art. 976b ZGB)
+- 1. Festlegung einer ungewissen Grenze (Art. 669 ZGB);
+- 2. Bewilligung der Durchleitung und Verlegung von Röhren und Leitungen durch ein fremdes Grundstück (Art. 691-693 ZGB);
+- 3. Verbot des Betretens von Wald und Weide (Art. 699 ZGB);
+- 4. Fristansetzung zur Sicherstellung bei Nutzniessung, Entzug des Besitzes und Anordnung des Inventars (Art. 760, 762 und 763 ZGB);
+- 5. Anordnung der Abtretung von Nutzniessungsforderungen (Art. 775 ZGB);
+- 6. Ordnung der Pfandrechte (Art. 833 ZGB);
+- 7. Anordnungen über die Hinterlegung von Zahlungen beim Schuldbrief (Art. 851 ZGB);
+- 8. Ansprüche aus Besitzesentziehung und Besitzesstörung (Art. 927 und 928 ZGB);
+- 9. Massnahmen bei unauffindbarem Eigentümer, Dienstbarkeitsberechtigten oder Grundpfandgläubiger sowie bei Fehlen der vorgeschriebenen Organe (Art. 666a, 666b, 781a und 823 ZGB);
+- 10. Anordnung der Löschung von rechtlich bedeutungslosen Einträgen (Art. 976b ZGB).
 
-<sup>2</sup> Das Bezirksgericht beurteilt einzelrichterlich im summarischen Verfahren aufgrund des Partnerschaftsgesetzes die folgenden Angelegenheiten:
+<sup>2</sup> Das Bezirksgericht beurteilt einzelrichterlich im summarischen Verfahren aufgrund des Bundesgesetzes vom 18. Juni 2004 über die eingetragene Partnerschaft gleichgeschlechtlicher Paare[^5] die folgenden Angelegenheiten:
 
-- a) Zustimmung zur Eintragung der Partnerschaft einer entmündigten Person (Art. 3 Abs. 2 PartG)
-- b) Zuweisung von Miteigentum (Art. 24 PartG)
-- c) Aufhebung des Vermögensvertrages (Art. 25 Abs. 4 PartG).
+- a) Zuweisung von Miteigentum (Art. 24 PartG);
+- b) Aufhebung des Vermögensvertrages (Art. 25 Abs. 4 PartG).
 
-# 2. Abschnitt: Verwaltungs- und Verwaltungsgerichtsbehörden
+###### § 2a[^6] III. Kantonsgericht
 
-###### § 3[^5] I. Gemeindepräsident
+<sup>1</sup> Das Kantonsgericht ist zuständig für die Beurteilung von Rückführungsgesuchen nach Art. 7 Abs. 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) vom 21. Dezember 2007.[^7]
+
+<sup>2</sup> Es ist überdies Vollstreckungsbehörde nach Art. 12 Abs. 1 BG-KKE.
+
+###### § 2b[^8] IV. Verwaltungsgericht
+
+<sup>1</sup> Das Verwaltungsgericht beurteilt:
+
+- a) Beschwerden gegen Verfügungen und Entscheide der Kindes- und Erwachsenenschutzbehörde (Art. 450 ZGB);
+- b) Beschwerden gegen die Anordnung einer fürsorgerischen Unterbringung, gegen die Zurückbehaltung in einer Einrichtung und die Abweisung von Entlassungsgesuchen, gegen die Behandlung einer psychischen Störung ohne Zustimmung sowie gegen Massnahmen zur Einschränkung der Bewegungsfreiheit (Art. 439 ZGB).
+
+<sup>2</sup> Das Verwaltungsgericht beurteilt die Beschwerden nach Massgabe der gesetzlichen Bestimmungen als Gesamtgericht, in einer Kammer oder als Einzelrichter. Ergänzend zu den §§ 28 und 60 der Verordnung über die Verwaltungsrechtspflege[^9] kann eine Beurteilung durch den Einzelrichter auch dann erfolgen, wenn das Gericht in kurzem zeitlichem Abstand erneut oder innert Jahresfrist wiederholt angerufen wird, ohne dass ein geänderter Sachverhalt glaubhaft gemacht wird.
+
+# 2. Abschnitt: Verwaltungsbehörden[^10]
+
+###### § 3[^11] I. Gemeindepräsident
 
 Der Gemeindepräsident ist aufgrund des Zivilgesetzbuches zuständig für die Anordnung der Versteigerung gefundener Sachen (Art. 721 ZGB).
 
-###### § 4[^6] II. Vormundschaftsbehörde
-
-<sup>1</sup> Die Vormundschaftsbehörde besteht aus 3 bis 5 Mitgliedern, die der Gemeinderat aus seiner Mitte wählt.
-
-<sup>2</sup> Die Zuständigkeiten der Vormundschaftsbehörde richten sich nach folgenden Bestimmungen dieses Gesetzes:
-
-- a) Eltern- und Kindesrecht (§ 24)
-- b) Vormundschaftsrecht (§ 28)
-- c) Fürsorgerische Freiheitsentziehung (§ 36a)
-- d) Erbrecht (§ 38, § 40 und § 49)
-
-###### § 5[^7] III. Gemeinderat
+###### § 4[^12] II. Gemeinderat
 
 Der Gemeinderat ist aufgrund des Zivilgesetzbuches zuständig in folgenden Fällen:
 
-- a) Aufsicht über die Stiftungen, die ihrer Bestimmung nach ausschliesslich der Gemeinde angehören (Art. 84 Abs. 1 ZGB)
-- b) (aufgehoben)
-- c) (aufgehoben)
-- d) Erhebung der Klage auf Anfechtung der Anerkennung (Art. 260a Abs. 1 und 259 Abs. 2 Ziff. 3 ZGB)
-- e) als beklagte Partei im Vaterschaftsprozess (Art. 261 Abs. 2 ZGB)
-- f) Anfechtung der Adoption (Art. 269a Abs. 1 ZGB)
-- g) amtliches Begehren um Verschollenerklärung (Art. 550 ZGB)
+- a) Aufsicht über Stiftungen, die ihrer Bestimmung nach ausschliesslich der Gemeinde angehören (Art. 84 Abs. 1 ZGB);
+- b) Erhebung der Klage auf Anfechtung der Anerkennung (Art. 260 Abs. 1 und 259 Abs. 2 Ziff. 3 ZGB);
+- c) als beklagte Partei im Vaterschaftsprozess (Art. 261 Abs. 2 ZGB);
+- d) Anfechtung der Adoption (Art. 269a Abs. 1 ZGB);
+- e) amtliches Begehren um Verschollenerklärung (Art. 550 ZGB).
 
-###### § 6[^8] IV. Departement des Regierungsrates
+###### § 5[^13] III. Kindes- und Erwachsenenschutzbehörden
 
-<sup>1</sup> Das vom Regierungsrat bezeichnete Departement ist zuständig für folgende Fälle:
+<sup>1</sup> Die kantonalen Kindes- und Erwachsenenschutzbehörden sind Fachbehörden und bestehen aus je drei bis fünf Mitgliedern (Art. 440 ZGB).
 
-- a) Namensänderung (Art. 30 ZGB)
-- b) Erhebung der Eheungültigkeitsklage (Art. 106 Abs. 1 ZGB)
+<sup>2</sup> Sie nehmen die ihnen im Zivilgesetzbuch und im übrigen Bundesrecht zugewiesenen Aufgaben im Kindesschutz, im Erwachsenenschutz und bei der fürsorgerischen Unterbringung wahr.
+
+<sup>3</sup> Der Regierungsrat unterteilt für die Kindes- und Erwachsenenschutzbehörden das Kantonsgebiet in Zuständigkeitskreise.
+
+###### § 6[^14] IV. Departement
+
+<sup>1</sup> Das vom Regierungsrat bezeichnete Departement ist die Aufsichtsbehörde über die Kindes- und Erwachsenenschutzbehörden (Art. 441 ZGB).
+
+<sup>2</sup> Es ist überdies zuständig in folgenden Fällen:
+
+- a) Namensänderung (Art. 30 ZGB);
+- b) Erhebung der Eheungültigkeitsklage (Art. 106 Abs. 1 ZGB);
 - c) Erhebung der Klage auf Ungültigkeit der eingetragenen Partnerschaft (Art. 9 Abs. 2 PartG).
 
-<sup>2</sup> Es ist Zentrale Behörde nach Art. 3 Bundesgesetz zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutze des Kindes bei internationalen Adoptionen vom 22. Juni 2001 (BG-HAÜ)[^9] und überdies zuständig in folgenden Fällen:
+<sup>3</sup> Es ist Zentrale Behörde nach Art. 2 BG-KKE sowie nach Art. 3 Bundesgesetz zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutze des Kindes bei internationalen Adoptionen vom 22. Juni 2001 (BG-HAÜ)[^15] und überdies zuständig in folgenden Fällen:
 
-- a) Aussprechung der Adoption (Art. 268 Abs. 1 ZGB)
-- b) Bewilligung zur Aufnahme von Pflegekindern zwecks späterer Adoption sowie Aufsicht über diese Pflegeverhältnisse (Art. 316 Abs. 1<sup>bis</sup> ZGB)
-- c) beratende Unterstützung der Adoptierten bei Nachforschungen über die Personalien ihrer leiblichen Eltern (Art. 268c ZGB)
+- a) Aussprechung der Adoption (Art. 268 Abs. 1 ZGB);
+- b) Bewilligung zur Aufnahme von Pflegekindern zwecks späterer Adoption sowie Aufsicht über diese Pflegeverhältnisse (Art. 316 Abs. 1<sup>bis</sup> ZGB);
+- c) beratende Unterstützung der Adoptierten bei Nachforschungen über die Personalien ihrer leiblichen Eltern (Art. 268c ZGB).
 
-###### § 7[^10] V. Regierungsrat
+###### § 7[^16] V. Regierungsrat
 
-<sup>1</sup> Der Regierungsrat ist vormundschaftliche Aufsichtsbehörde (Art. 361 ZGB) und beurteilt Beschwerden gegen Verfügungen und Entscheide der Vormundschaftsbehörde.
+<sup>1</sup> Der Regierungsrat ist zuständig, wo das Zivilgesetzbuch ihm unmittelbar Aufgaben zuweist. Von ihm sowie dem Departement zu erbringende Dienstleistungen kann er vertraglich anderen Kantonen, Organisationen oder Privatpersonen übertragen.
 
-<sup>2</sup> Der Regierungsrat ist zuständig, wo das Zivilgesetzbuch ihm unmittelbar oder als vormundschaftlicher Aufsichtsbehörde Aufgaben zuweist. Von ihm sowie dem Departement zu erbringende Dienstleistungen kann er vertraglich anderen Kantonen, Organisationen oder Privatpersonen übertragen.
+<sup>2</sup> Der Regierungsrat bestellt eine Kindes- und Erwachsenenschutzkommission. Sie setzt sich aus vier Vertretern der Gemeinden, aus zwei Vertretern der Kindes- und Erwachsenenschutzbehörden sowie dem Vorsteher des zuständigen Departements zusammen und hat beratende Funktion.
 
 <sup>3</sup> Er ist überdies in folgenden Fällen zuständig:
 
@@ -121,19 +135,14 @@ Der Gemeinderat ist aufgrund des Zivilgesetzbuches zuständig in folgenden Fäll
 - c) …
 - d) Ermächtigung von Geldinstituten und Genossenschaften zur Annahme von Viehverpfändung (Art. 885 ZGB).
 
-###### § 8[^11] VI. Verwaltungsgericht
+###### § 8[^17]
 
-Das Verwaltungsgericht beurteilt:
-
-- a) Beschwerden gegen die Anordnung der fürsorgerischen Freiheitsentziehung, gegen die Zurückbehaltung in einer Anstalt und die Abweisung von Entlassungsgesuchen (Art. 397d ZGB)
-- b) …..
-
-###### § 8a[^12] VII. Zentralschweizer BVG- und Stiftungsaufsicht
+###### § 8a[^18] VII. Zentralschweizer BVG- und Stiftungsaufsicht
 
 Die Zentralschweizer BVG- und Stiftungsaufsicht ist zuständig:
 
-- a) Aufsicht über Stiftungen, die ihrer Bestimmung nach dem Kanton oder mehreren Gemeinden angehören (Art. 84 Abs. 1 ZGB)
-- b) Abänderung der Organisation oder des Zweckes einer Stiftung (Art. 85, 86 Abs. 1, 86a und 86b ZGB)
+- a) Aufsicht über Stiftungen, die ihrer Bestimmung nach dem Kanton oder mehreren Gemeinden angehören (Art. 84 Abs. 1 ZGB);
+- b) Abänderung der Organisation oder des Zweckes einer Stiftung (Art. 85, 86 Abs. 1, 86a und 86b ZGB).
 
 # Il. Titel:
 
@@ -143,25 +152,25 @@ Die Zentralschweizer BVG- und Stiftungsaufsicht ist zuständig:
 
 ### a) Öffentliche Beurkundung
 
-###### § 9[^13] I. Begriff und Gegenstand
+###### § 9[^19] I. Begriff und Gegenstand
 
 Öffentliche Beurkundung ist die Aufzeichnung rechtserheblicher Tatsachen oder rechtsgeschäftlicher Erklärungen durch eine gemäss § 10 dazu befugte Person, in der vorgeschriebenen Form und dem dafür vorgesehenen Verfahren. Darunter fallen die Beurkundung individueller Erklärungen, die Protokollierung veranstaltungsgebundener Erklärungen sowie die Beurkundung bestehender Tatsachen.
 
-###### § 10[^14] II. Zuständigkeit
+###### § 10[^20] II. Zuständigkeit
 
 Für die öffentliche Beurkundung sind zuständig:
 
 - a) der Notar, wobei für die Beurkundung von Verträgen über dingliche Rechtean schwyzerischen Grundstücken die eingesetzten Amtsnotare des Kreises ausschliesslich zuständig sind, in welchem das Grundstück ganz oder der grösste Teil desselben liegt;
 - b) die im Kanton Schwyz wohnhaften und beim Kantonsgericht als Urkundspersonen registrierten Inhaber des schwyzerischen Anwaltspatents und des schwyzerischen Wahlfähigkeitszeugnisses für Notare für alle Rechtsgeschäfte, die nicht gemäss Buchst. a den Notaren vorbehalten sind, wobei der Regierungsrat für die Anerkennung ausserkantonaler Patente Gegenrechtserklärungen abgeben kann;
-- c) Gemeindeschreiber und deren Stellvertreter für öffentliche letztwillige Verfügungen.
+- c) Gemeindeschreiber und deren Stellvertreter für öffentliche letztwillige Verfügungen und Vorsorgeaufträge.
 
 ### b) Amtliche Beglaubigung
 
-###### § 11[^15] I. Begriff
+###### § 11[^21] I. Begriff
 
 Die amtliche Beglaubigung besteht in der Bescheinigung der Beglaubigungsperson über die Echtheit einer Unterschrift oder eines Handzeichens, die Übereinstimmung einer Abschrift, eines Auszuges oder einer andern Wiedergabe mit dem vorgelegten Schriftstück sowie die korrekte Vornahme einer Übersetzung.
 
-###### § 12[^16] II. Zuständigkeit
+###### § 12[^22] II. Zuständigkeit
 
 Für die Vornahme von Beglaubigungen sind die Urkundspersonen gemäss § 10, der Staatsschreiber und die vom Regierungsrat bezeichneten Mitarbeiter der Staatskanzlei, der Staatsarchivar, die Gerichtsschreiber der schwyzerischen Gerichte sowie die Staatsanwälte zuständig.
 
@@ -173,11 +182,11 @@ Für die Vornahme von Beglaubigungen sind die Urkundspersonen gemäss § 10, der
 
 <sup>2</sup> Der Kantonsrat ordnet das Verfahren.
 
-###### § 14[^17] II. Ausstand
+###### § 14[^23] II. Ausstand
 
 Urkunds- und Beglaubigungspersonen treten in den Ausstand, wenn ein Ausschlussgrund gemäss den Bestimmungen der Schweizerischen Zivilprozessordnung vorliegt.
 
-###### § 15[^18]
+###### § 15[^24]
 
 ### d) Veröffentlichung
 
@@ -189,11 +198,19 @@ Urkunds- und Beglaubigungspersonen treten in den Ausstand, wenn ein Ausschlussgr
 
 # 2. Abschnitt: Personenrecht
 
-###### § 17[^19] I. Zivilstandswesen
+###### § 17[^25] I. Zivilstandswesen
 
 Der Regierungsrat ordnet das Zivilstandswesen.
 
-###### § 18 II. Juristische Personen nach kantonalem Recht – 1. Bestand
+###### § 17a[^26] II. Wohnsitz
+
+Als Sitz der Kindes- und Erwachsenenschutzbehörde und damit als Wohnsitz des bevormundeten Kindes und der unter umfassender Beistandschaft stehenden Volljährigen gilt die Gemeinde (Art. 25, 26 ZGB),
+
+- a) in welcher die betroffene Person bei Errichtung der Vormundschaft oder der umfassenden Beistandschaft ihren Wohnsitz hat,
+- b) in welche sie mit Zustimmung der Kindes- und Erwachsenenschutzbehörde innerhalb deren Zuständigkeitskreises ihren gewöhnlichen Aufenthalt verlegt, oder
+- c) in welcher sie bei Übertragung der Massnahme von einer anderen Kindes- und Erwachsenenschutzbehörde ihren gewöhnlichen Aufenthalt hat.
+
+###### § 18[^27] III. Juristische Personen nach kantonalem Recht – 1. Bestand
 
 Bestehende Allmendgenossenschaften und ähnliche Körperschaften im Sinne von Art. 59 Abs. 3 ZGB sind Genossenschaften des kantonalen öffentlichen Rechtes.
 
@@ -201,15 +218,15 @@ Bestehende Allmendgenossenschaften und ähnliche Körperschaften im Sinne von Ar
 
 <sup>1</sup> Die Statuten dieser Genossenschaften müssen Bestimmungen enthalten über:
 
-- a) Name und Sitz
-- b) Zweck
-- c) Mitgliedschaft
-- d) Organe und Vertretung
-- e) Mittel und Haftung
+- a) Name und Sitz;
+- b) Zweck;
+- c) Mitgliedschaft;
+- d) Organe und Vertretung;
+- e) Mittel und Haftung.
 
 <sup>2</sup> Die Änderung der Statuten unterliegt der Genehmigung durch den Regierungsrat.
 
-###### § 20[^20] 3. Anfechtung von Beschlüssen
+###### § 20[^28] 3. Anfechtung von Beschlüssen
 
 Jedes Mitglied kann Beschlüsse der Genossenversammlung, die Gesetze oder Statuten verletzen oder ein wohlerworbenes Recht aufheben oder beeinträchtigen, innert zehn Tagen seit der Beschlussfassung nach den Vorschriften über die Verwaltungsrechtspflege beim Verwaltungsgericht anfechten.
 
@@ -217,145 +234,175 @@ Jedes Mitglied kann Beschlüsse der Genossenversammlung, die Gesetze oder Statut
 
 Enthalten dieses Gesetz oder die Statuten keine Regel, so ist das Gemeindeorganisationsgesetz sinngemäss anzuwenden.
 
-###### § 22 III. Stiftungsaufsicht
+###### § 22[^29] IV. Stiftungsaufsicht
 
 Der Regierungsrat ordnet die Stiftungsaufsicht.
 
 # 3. Abschnitt: Familienrecht
 
-### a) Eherecht[^21]
+### a) Eherecht[^30]
 
-###### § 22a[^22] I. Kinder
+###### § 22a[^31]
 
-<sup>1</sup> Die Vormundschaftsbehörde bezeichnet auf Anordnung des Gerichtes zur Vertretung der Kinder im Prozess einen Beistand.
-
-<sup>2</sup> Für die Vertretungskosten kann eine Entschädigung zugesprochen werden.
-
-###### § 22b[^23] II. Inkassohilfe
+###### § 22b[^32] II. Inkassohilfe
 
 <sup>1</sup> Die Fürsorgebehörde am Wohnsitz der berechtigten Person leistet auf Gesuch hin der berechtigten Person bei der Vollstreckung des Unterhaltsanspruchs in geeigneter Weise und in der Regel unentgeltlich Inkassohilfe (Art. 131 ZGB).
 
 <sup>2</sup> Die Gemeinden können diese Aufgabe gemeinsam durchführen oder geeigneten privaten Stellen übertragen.
 
-###### § 23[^24] III. Ehe- und Familienberatungsstellen
+###### § 23[^33] III. Ehe- und Familienberatungsstellen
 
 Die Ehe- und Familienberatung wird den besonderen Spezialdiensten gemäss § 13 des Gesetzes über die Sozialhilfe übertragen.
 
-### b) Eltern- und Kindesrecht
+### b) Kindes- und Erwachsenenschutz[^34]
 
-###### § 24[^25] I. Zuständigkeit der Vormundschaftsbehörde
+###### § 24[^35] I. Organisation – 1. Ämter
 
-<sup>1</sup> Die Vormundschaftsbehörde der Wohngemeinde ist zuständig, wo ihr das Zivilgesetzbuch eine Aufgabe zuweist.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörden bilden zusammen mit den Behördensekretariaten und den unterstellten Amtsbeistandschaften Ämter der kantonalen Verwaltung.
 
-<sup>2</sup> Die Vormundschaftsbehörde ist insbesondere in folgenden Fällen zuständig:
+<sup>2</sup> Der Regierungsrat erlässt weitere Bestimmungen über die Organisation der Kindes- und Erwachsenenschutzbehörden.
 
-- a) Entgegennahme der Zustimmung des Vaters und der Mutter des Kindes zur Adoption sowie des Widerrufs einer Zustimmung (Art. 265a und b ZGB)
-- b) Entscheid bei fehlender Zustimmung eines Elternteiles zur Adoption (Art. 265d ZGB)
-- c) Anordnung über den persönlichen Verkehr (Art. 275 Abs. 1 ZGB)
-- d) Genehmigung von Unterhaltsverträgen (Art. 287 Abs. 1 ZGB)
-- e) Massnahmen bei unverheirateten Eltern (Art. 298 Abs. 2 und 298a ZGB)
-- f) geeignete Massnahmen zum Kindesschutz (Art. 307 und 315b Abs. 2 ZGB)
-- g) Bestellung oder Aufhebung einer Beistandschaft (Art. 308 und 309 ZGB)
-- h) Aufhebung der elterlichen Obhut (Art. 310 ZGB)
-- i) Entziehung und Wiederherstellung der elterlichen Sorge (Art. 312 und 313 ZGB)
-- k) Bewilligung zur Aufnahme von Pflegekindern ohne Adoptionsabsicht sowie Aufsicht über diese Pflegeverhältnisse (Art. 316 ZGB)
-- l) Verwaltung über das Kindesvermögen (Art. 318-325 ZGB)
-- m) Vorkehren betreffend geisteskranke oder geistesschwache Hausgenossen (Art. 333 ZGB)
+###### § 25[^36] 2. Anstellung
 
-###### § 25 II. Verfahren – 1. Einschreiten von Amtes wegen
+Die Mitglieder der Kindes- und Erwachsenenschutzbehörden sowie die Mitarbeiter der Behördensekretariate und der Amtsbeistandschaften werden nach Massgabe der Personal- und Besoldungsverordnung[^37] angestellt.
 
-Die Vormundschaftsbehörde schreitet in den Fällen von Art. 307-310, 324 und 325 ZGB von Amtes wegen ein.
+###### § 26[^38] 3. Zuständigkeit
 
-###### § 26 2. Anzeigerecht und Anzeigepflicht
+<sup>1</sup> Örtlich zuständig ist die Kindes- und Erwachsenenschutzbehörde am zivilrechtlichen Wohnsitz der betroffenen Person.
 
-<sup>1</sup> Anzeigeberechtigt ist jedermann.
+<sup>2</sup> Sie ist sachlich zuständig, wo ihr das Zivilgesetzbuch oder ein anderes Gesetz eine Aufgabe zuweist. Insbesondere ist dies:
 
-<sup>2</sup> Behördemitglieder, Beamte und Lehrer, die in Ausübung ihres Berufes von Pflichtwidrigkeiten Kenntnis erhalten, sind zur Anzeige verpflichtet.
+- a) die Regelung des persönlichen Verkehrs zwischen Eltern und Kindern (Art. 273 – 275a ZGB) sowie die Anordnung von Massnahmen zum Schutze des Kindes und des Kindesvermögens (Art. 307 – 325 ZGB);
+- b) die Förderung der eigenen Vorsorge (Art. 360 – 373 ZGB);
+- c) die Abklärung und Anordnung von Massnahmen von Gesetzes wegen für urteilsunfähige Personen (Art. 374 – 387 ZGB);
+- d) die Errichtung und Aufhebung von Beistandschaften (Art. 390 – 399 ZGB);
+- e) die fürsorgerische Unterbringung (Art. 426 ZGB).
 
-### c) Vormundschaftsordnung
+###### § 27[^39] 4. Besetzung und Vertretung
 
-###### § 27 I. Behörden – 1. Vormundschaftsbehörde
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde trifft ihre Verfügungen und fällt ihre Entscheide vorbehältlich abweichender Bestimmungen als Kollegialbehörde mit drei Mitgliedern.
 
-Die Vormundschaftsbehörde ist zuständig in Entmündigungs- und Vormundschaftssachen.
+<sup>2</sup> Der Regierungsrat regelt die Vertretung.
 
-###### § 28[^26] 2. Aufgaben
+###### § 28[^40] 5. Einzelzuständigkeit
 
-Die Vormundschaftsbehörde ist insbesondere zuständig zur:
+<sup>1</sup> Der Vorsteher oder ein von ihm beauftragtes Mitglied der Kindes- und Erwachsenenschutzbehörde sorgt für die Verfahrensleitung, namentlich den Erlass von Vorladungen, die Prüfung der Zuständigkeit und die Einberufung der Behörde.
 
-- a) Bestellung des Vormundes (Art. 298 Abs. 2 ZGB)
-- b) Anordnung der Vormundschaft (Art. 368-372 ZGB)
-- c) Bestellung und Aufhebung der Beistandschaft und Beiratschaft (Art. 392 ff und 439 ZGB)
-- d) Aufhebung der Vormundschaft (Art. 433 ZGB)
+<sup>2</sup> In die Einzelzuständigkeit jedes Mitgliedes fallen folgende Geschäfte des Kindesschutzes:
 
-###### § 29 II. Der Vormund – 1. Bestellung
+- a) Antragstellung auf Neuregelung der elterlichen Sorge beim Scheidungs- oder Trennungsgericht (Art. 134 Abs. 1 ZGB);
+- b) Genehmigung von Unterhaltsverträgen sowie Neuregelung der elterlichen Sorge bei Einigkeit der Eltern (Art. 134 Abs. 3 und 287 ZGB);
+- c) Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 Abs. 2 Bst. b ZPO);
+- d) Zustimmung zur Adoption des bevormundeten Kindes (Art. 265 Abs. 3 ZGB);
+- e) Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (Art. 265a Abs. 2 ZGB);
+- f) Zuteilung der elterlichen Sorge an den Vater (Art. 298 Abs. 2 ZGB);
+- g) Übertragung der elterlichen Sorge an den anderen Elternteil (Art. 298 Abs. 3 ZGB);
+- h) Übertragung der gemeinsamen elterlichen Sorge (Art. 298a Abs. 1 ZGB);
+- i) Ernennung des Beistandes zur Vaterschaftsabklärung (Art. 309 Abs. 1 ZGB);
+- j) Erteilung der Bewilligung zur Aufnahme eines Pflegekindes und Ausübung der Pflegekinderaufsicht (Art. 316 Abs. 1 ZGB);
+- k) Anordnung der Inventaraufnahme sowie der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3 und 322 Abs. 2 ZGB);
+- l) Entgegennahme des Kindsvermögensinventars nach Tod eines Elternteils (Art. 318 Abs. 2 ZGB);
+- m) Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2 ZGB);
+- n) Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1<sup>bis</sup> ZGB);
+- o) Mitteilung an das zuständige Einwohneramt über Zuteilung der elterlichen Sorge und Bevormundung von Kindern;
+- p) Mitteilung der Ernennung des Beistandes an das Betreibungsamt (Art. 68c SchKG).
 
-<sup>1</sup> Die Vormundschaftsbehörde wählt den Vormund (Art. 379 ZGB).
+<sup>3</sup> In die Einzelzuständigkeit jedes Mitgliedes fallen folgende Geschäfte des Erwachsenenschutzes:
 
-<sup>2</sup> Der Gemeinderat kann die Amtsvormundschaft einführen oder die Gemeinde einer regionalen Amtsvormundschaft anschliessen.
+- a) Überprüfung, Auslegung und Ergänzung des Vorsorgeauftrages sowie Einweisung der beauftragten Person in ihre Pflichten (Art. 363 und 364 ZGB);
+- b) Zustimmung zu Rechtshandlungen des Ehegatten im Rahmen der ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3 ZGB);
+- c) Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (Art. 381 und 382 Abs. 3 ZGB);
+- d) Anordnung eines Inventars und Anordnung zur Aufnahme eines öffentlichen Inventars (Art. 405 Abs. 2 und 3 ZGB);
+- e) Rechnungsprüfung (Art. 415 Abs. 1 und 425 Abs. 2 ZGB);
+- f) Übertragung der Zuständigkeit für die Entlassung einer Person an die Einrichtung (Art. 428 Abs. 2 ZGB);
+- g) Mitteilung an Zivilstandsamt, Einwohneramt und Betreibungsamt über das Bestehen einer umfassenden Beistandschaft (Art. 449c ZGB);
+- h) Mitteilung an das Zivilstandsamt über das Bestehen eines Vorsorgeauftrages (Art. 449c ZGB);
+- i) Vollstreckungsverfügung (Art. 450g ZGB);
+- j) Information über das Bestehen einer Massnahme des Erwachsenenschutzes und Gewähren des Akteneinsichtsrechts (Art. 451 Abs. 2 und 449b ZGB);
+- k) Mitteilung eingeschränkter oder entzogener Handlungsfähigkeit an die Schuldner (Art. 452 Abs. 2 ZGB);
+- l) Antrag auf Anordnung eines Erbschaftsinventars (Art. 553 Abs. 1 ZGB);
+- m) Einleitung der Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (Art. 442 und 444 ZGB);
+- n) Mitteilung der Vermögensverwaltung durch einen Beistand oder eine vorsorgebeauftragte Person an das Betreibungsamt (Art. 68d SchKG).
 
-###### § 30 2. Entschädigung
+###### § 29[^41] II. Melderecht und Meldepflicht
 
-<sup>1</sup> Vormund, Beirat und Beistand haben Anspruch auf eine Entschädigung, die aus dem Vermögen des Bevormundeten ausgerichtet und von der Vormundschaftsbehörde festgelegt wird. Die Höhe der Entschädigung richtet sich nach der Mühe der Verwaltung und dem Ertrag des Vermögens.
+<sup>1</sup> Jede Person ist berechtigt, der Kindes- und Erwachsenenschutzbehörde eine hilfsbedürftige Person zu melden.
 
-<sup>2</sup> Ist kein Vermögen vorhanden, kann die Gemeinde eine von der Vormundschaftsbehörde festzusetzende angemessene Entschädigung ausrichten.
+<sup>2</sup> Mitarbeitende des Kantons, der Bezirke und Gemeinden sowie Lehrpersonen und Ärzte, die in Ausübung ihres Berufes von der Hilfsbedürftigkeit Kenntnis erhalten, sind zur Meldung verpflichtet, sofern mit anderen Massnahmen keine Abhilfe geschaffen werden kann.
 
-###### § 31 3. Rechnungsablage
+###### § 30[^42] III. Mandatsführung – 1. Beistand
 
-<sup>1</sup> Die Vormundschaftsbehörde lässt sich alle zwei Jahre und ausserordentlicherweise so oft es nötig ist Rechnung über die Vermögensverwaltung ablegen.
+<sup>1</sup> Als Beistand ist jede natürliche Person ernennbar, welche die für die vorgesehenen Aufgaben notwendigen persönlichen und fachlichen Voraussetzungen vorweisen kann (Art. 400 ZGB).
 
-<sup>2</sup> Der Vormund kann zur Rechnungsablage vorgeladen werden.
+<sup>2</sup> Die Berufsbeistände der zuständigen Amtsbeistandschaft übernehmen die Betreuungs- und Verwaltungsmandate, welche die Kindes- und Erwachsenenschutzbehörde nicht einem Mitarbeiter einer Fachstelle oder einer Privatperson überträgt.
 
-<sup>3</sup> Wird die Rechnung nicht fristgemäss erstellt, ist dem Vormund eine Nachfrist anzusetzen mit der Androhung, dass bei weiterer Säumnis die Rechnung auf seine Kosten durch einen Sachverständigen erstellt wird.
+###### § 31[^43] 2. Entschädigung und Spesen
 
-###### § 32 4. Vormundschaftsrechnung
+<sup>1</sup> Der Beistand hat Anspruch auf Entschädigung und Spesenersatz nach Massgabe von Art. 404 Abs. 1 und 2 ZGB.
 
-<sup>1</sup> Die Vormundschaftsrechnung soll die Einnahmen und Ausgaben spezifiziert enthalten und, soweit möglich, mit den Belegen zu den Rechnungsposten begleitet sein.
+<sup>2</sup> Ist kein Vermögen vorhanden, trägt der Kanton die Entschädigung und den Spesenersatz.
 
-<sup>2</sup> Der Rechnung ist eine Bilanz auf den Tag des Rechnungsabschlusses beizufügen.
+<sup>3</sup> Der Regierungsrat erlässt die weiteren Ausführungsbestimmungen.
 
-<sup>3</sup> Der Vormund hat Rechnung und Bilanz zu unterzeichnen.
+###### § 32[^44] 3. Aufsicht
 
-###### § 33 5. Berichterstattung
+Die Kindes- und Erwachsenenschutzbehörde nimmt die Aufsicht über die Beistände wahr und kann ihnen Weisungen erteilen.
 
-<sup>1</sup> Der Vormund hat der Vormundschaftsbehörde alle zwei Jahre oder auf besonderes Verlangen hin einen schriftlichen Bericht über die persönlichen Verhältnisse des Mündels zu erstatten.
+###### § 33[^45] IV. Amtsbeistandschaft
 
-<sup>2</sup> Der Vormund kann zur mündlichen Berichterstattung vorgeladen werden.
+<sup>1</sup> Jeder Kindes- und Erwachsenenschutzbehörde ist mindestens eine kantonale Amtsbeistandschaft angegliedert, welche für die Umsetzung der behördlichen Massnahmen verantwortlich ist.
 
-###### § 34 III. Vermögensverwaltung – 1. Aufbewahrung von Wertsachen
+<sup>2</sup> Der Regierungsrat ordnet die Amtsbeistandschaften.
 
-Wertschriften, Kostbarkeiten, wichtige Dokumente und dergleichen sind von der Vormundschaftsbehörde in Verwahrung zu nehmen, an einem sicheren und feuerfesten Ort, in der Regel auf einer Bank, aufzubewahren und alle zwei Jahre zu prüfen.
+###### § 34[^46] V. Fürsorgerische Unterbringung – 1. Zuständigkeit zur Anordnung
 
-###### § 35 2. Versteigerung
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ist befugt, die fürsorgerische Unterbringung anzuordnen (Art. 428 ZGB).
 
-Für die Versteigerung von beweglichen Sachen (Art. 400 ZGB) und von Grundstücken gelten die Bestimmungen des Obligationenrechtes (Art. 229 ff.) sowie der kantonalen Einführungsverordnung zum Obligationenrecht.
+<sup>2</sup> Liegt Gefahr im Verzug, ist nebst der Kindes- und Erwachsenenschutzbehörde auch jeder in der Schweiz zur selbstständigen Berufsausübung zugelassene Arzt befugt, die fürsorgerische Unterbringung anzuordnen (Art. 429 ZGB).
 
-###### § 36 IV. Verantwortlichkeit
+<sup>3</sup> Der ärztliche Unterbringungsentscheid ist der Kindes- und Erwachsenenschutzbehörde zur Kenntnis zu bringen.
 
-Für Schaden, den ein Vormund, ein Beistand, ein Beirat oder Mitglieder der Vormundschaftsbehörde rechtswidrig verursachen, haftet zunächst die beteiligte Gemeinde, erst nach dieser der Kanton.
+<sup>4</sup> Dauert eine vom Arzt angeordnete Unterbringung länger als sechs Wochen, hat die Kindes- und Erwachsenenschutzbehörde über die weitere Unterbringung zu entscheiden.
 
-### d) Fürsorgerische Freiheitsentziehung[^27]
+###### § 35[^47] 2. Nachbetreuung
 
-###### § 36a[^28] Zuständigkeit: – 1. Zur Anordnung im allgemeinen
+<sup>1</sup> Besteht Rückfallgefahr, so beantragt der behandelnde Arzt vor der Entlassung bei der Kindes- und Erwachsenenschutzbehörde eine geeignete Nachbetreuung.
 
-<sup>1</sup> Die Vormundschaftsbehörde ist zuständig für die Anordnung der fürsorgerischen Freiheitsentziehung (Art. 310 in Verbindung mit Art. 314a, Art. 397a Abs. 1, Art. 405a ZGB).
+<sup>2</sup> Ist die Kindes- und Erwachsenenschutzbehörde für die Entlassung zuständig, so holt sie die Meinung des behandelnden Arztes ein.
 
-<sup>2</sup> Über die Anstaltseinweisung einer psychisch kranken Person entscheidet die Vormundschaftsbehörde unter Beizug eines Arztes (Art. 397e Ziffer 5 ZGB).
+<sup>3</sup> Die Kindes- und Erwachsenenschutzbehörde kann der betroffenen Person einen Beistand bestellen mit der Aufgabe, sie zu begleiten und durch geeignete Kontrollen die Einhaltung der Anweisungen zu überwachen.
 
-<sup>3</sup> Kann die Vormundschaftsbehörde nicht rechtzeitig einberufen werden, so entscheidet der Vormundschaftspräsident oder bei dessen Abwesenheit oder Verhinderung der Vizepräsident. Solche Verfügungen sind innert 20 Tagen der Vormundschaftsbehörde zur Genehmigung zu unterbreiten.
+###### § 35a[^48] 3. Ambulante Massnahmen – a) Gegenstand
 
-###### § 36b[^29] 2. Bei Gefahr im Verzuge
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde kann auf ärztliche Vormeinung ambulante Massnahmen anordnen.
 
-<sup>1</sup> Liegt Gefahr im Verzuge, ist jeder in der Schweiz zur selbständigen Berufsausübung zugelassene Arzt befugt, die fürsorgerische Freiheitsentziehung anzuordnen (Art. 314a Abs. 3, Art. 397b Abs. 2 ZGB).
+<sup>2</sup> Zulässig sind jene Massnahmen, die geeignet erscheinen, eine Einweisung in eine Einrichtung zu verhindern oder einen Rückfall zu vermeiden. Insbesondere sind dies:
 
-<sup>2</sup> Dauert eine vom Arzt angeordnete Freiheitsentziehung voraussichtlich länger als 20 Tage, hat die Anstaltsleitung die Vormundschaftsbehörde zu benachrichtigen, die unverzüglich über die Weiterführung oder Aufhebung der Massnahme entscheidet.
+- a) die Verpflichtung, regelmässig eine fachliche Beratung oder Begleitung in Anspruch zu nehmen oder sich einer Therapie zu unterziehen,
+- b) die Anweisung, bestimmte Medikamente einzunehmen,
+- c) die Anweisung, sich alkoholischer Getränke und anderer Suchtmittel zu enthalten.
 
-<sup>3</sup> Der Arzt, der eine fürsorgerische Freiheitsentziehung anordnet, benachrichtigt die Vormundschaftsbehörde, wenn die eingewiesene Person entmündigt ist oder für eine mündige Person weitere vormundschaftliche Massnahmen zu treffen sind (Art. 397c ZGB).
+<sup>3</sup> Ambulante Massnahmen können Teil der Nachbetreuung sein.
 
-###### § 36c[^30] 3. Zur Entlassung
+###### § 35b[^49] b) Kontrolle
 
-<sup>1</sup> Hat die Vormundschaftsbehörde die Unterbringung oder Zurückbehaltung in einer Anstalt angeordnet, entscheidet sie auch über die Entlassung (Art. 397b Abs. 3 ZGB). Sie zieht einen Bericht der Anstaltsleitung bei.
+<sup>1</sup> Die Anweisung, sich alkoholischer Getränke zu enthalten, kann die Kindes- und Erwachsenenschutzbehörde den Wirten und Alkoholverkaufsstellen des Wohnsitz- und Aufenthaltsortes sowie der näheren Umgebung der betroffenen Person bekannt geben.
 
-<sup>2</sup> Ist die Anstaltseinweisung durch einen Arzt angeordnet worden, verfügt die Anstaltsleitung die Entlassung, sobald der Zustand der betroffenen Person es erlaubt (Art. 397b Abs. 3 in Verbindung mit Art. 397a Abs. 3 ZGB).
+<sup>2</sup> Die Kindes- und Erwachsenenschutzbehörde kann den Beistand oder andere Beauftragte ermächtigen, die Wohnung der betroffenen Person in deren Anwesenheit zu betreten und die Befolgung der ambulanten Massnahmen zu kontrollieren.
+
+###### § 36[^50] VI. Verantwortlichkeit
+
+<sup>1</sup> Der Kanton haftet für den Schaden, der einer Person im Rahmen der behördlichen Massnahmen des Kindes- und Erwachsenenschutzes durch widerrechtliches Handeln oder Unterlassen entstanden ist (Art. 454 ZGB).
+
+<sup>2</sup> Für den Rückgriff auf die Person, die den Schaden verursacht hat, ist das kantonale Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre[^51] anwendbar.
+
+###### § 36a[^52] VII. Anwendbares Recht
+
+Auf das Verfahren vor den Kindes- und Erwachsenenschutzbehörden und vor Verwaltungsgericht ist, unter Vorbehalt abweichender Bestimmungen dieses Gesetzes und des Bundesrechts, die Verordnung über die Verwaltungsrechtspflege anwendbar.
+
+###### § 36b[^53]
+
+###### § 36c[^54]
 
 # 4. Abschnitt: Erbrecht
 
@@ -367,53 +414,65 @@ Hinterlässt der Erblasser keine erbberechtigten Personen, so fällt die Erbscha
 
 ### b) Erbgang
 
-###### § 38 I. Sicherung des Erbganges – 1. Siegelung und Inventar – a) Fälle
+###### § 38[^55] I. Sicherung des Erbganges – 1. Erbschaftsamt
 
-<sup>1</sup> Die Vormundschaftsbehörde trifft die zur Sicherung des Erbganges erforderlichen Massnahmen (Art. 490, 546 Abs. 3, 548 Abs. 1 und 551-559 ZGB).
+<sup>1</sup> Der Bezirksrat bezeichnet das Erbschaftsamt. Er kann diese Aufgabe mit Zustimmung eines andern Bezirks dessen Erbschaftsamt übertragen.
 
-<sup>2</sup> Sie ordnet die Siegelung an, wenn sie diese als notwendig erachtet oder wenn ein Erbe sie verlangt.
+<sup>2</sup> Das Erbschaftsamt trifft die zur Sicherung des Erbganges erforderlichen Massnahmen (Art. 490, 546, 548 und 551-556 ZGB).
 
-###### § 39 b) Verfahren
+<sup>3</sup> Der Regierungsrat ordnet das Verfahren zur Sicherung des Erbganges.
 
-<sup>1</sup> Das Zivilstandsamt gibt der Vormundschaftsbehörde den Hinschied einer Person sofort bekannt.
+###### § 38a[^56] 2. Mitteilung von Todesfall
 
-<sup>2</sup> Zusammen mit dem Schreiber nimmt ein Mitglied der Vormundschaftsbehörde das Inventar auf.
+<sup>1</sup> Das Zivilstandsamt gibt dem Erbschaftsamt den Hinschied einer Person sofort bekannt.
+
+<sup>2</sup> Das Erbschaftsamt nimmt das Inventar auf (Art. 553 ZGB).
 
 <sup>3</sup> Das Inventar enthält ein möglichst genaues Verzeichnis des Erbschaftsvermögens.
 
-<sup>4</sup> Der Regierungsrat ordnet das Verfahren zur Sicherung des Erbganges.
+###### § 39[^57] 3. Siegelung
 
-###### § 40 2. Verfügung von Todes wegen und Eheverträge – a) Hinterlegung
+Das Erbschaftsamt ordnet die Siegelung an, wenn es diese als notwendig erachtet oder wenn ein Erbe sie verlangt.
 
-<sup>1</sup> Die Vormundschaftsbehörde ist die Hinterlegungsstelle für Verfügungen von Todes wegen (Art. 504 und 505 Abs. 2 ZGB).
+###### § 40[^58] 4. Verfügungen von Todes wegen und Eheverträge – a) Hinterlegung
 
-<sup>2</sup> Sie registriert die eingereichten Verfügungen von Todes wegen und bewahrt sie an einem sicheren Orte auf.
+<sup>1</sup> Das Einwohneramt ist die Hinterlegungsstelle für Verfügungen von Todes wegen (Art. 504 und 505 Abs. 2 ZGB).
 
-###### § 41 b) Eröffnung
+<sup>2</sup> Es registriert die eingereichten Verfügungen von Todes wegen und bewahrt sie an einem sicheren Orte auf.
 
-<sup>1</sup> Die Vormundschaftsbehörde eröffnet die eingereichten Verfügungen von Todes wegen und die Eheverträge.
+<sup>3</sup> Bei einem Wegzug händigt es die Verfügungen von Todes wegen der wegziehenden Person aus oder sendet sie ihr per Post nach.
 
-<sup>2</sup> Sie teilt dem Willensvollstrecker den Auftrag mit.
+###### § 41[^59] b) Eröffnung
+
+<sup>1</sup> Der Einzelrichter eröffnet die eingereichten Verfügungen von Todes wegen und die Eheverträge (Art. 557 ZGB).
+
+<sup>2</sup> Er teilt dem Willensvollstrecker den Auftrag mit.
+
+###### § 41a[^60] 5. Erbbescheinigung
+
+<sup>1</sup> Der Einzelrichter stellt die Erbbescheinigung aus (Art. 559 ZGB).
+
+<sup>2</sup> Er kann beim Erbschaftsamt ein Verzeichnis der dem Erbschaftsamt bekannten Erben verlangen.
 
 ###### § 42 II. Öffentliches Inventar – 1. Zuständigkeit
 
 Der Einzelrichter beauftragt mit der Errichtung des öffentlichen Inventars den Notar (Art. 580-584 ZGB).
 
-###### § 43 2. Verfahren
+###### § 43[^61] 2. Verfahren
 
-<sup>1</sup> Der Notar hat sich von der Vormundschaftsbehörde die Erbschaft mit der amtlichen Inventaraufnahme, soweit diese bereits vorliegt, übergeben zu lassen und das öffentliche Inventar binnen 60 Tagen nach Erteilung des Auftrages zustandezubringen.
+<sup>1</sup> Der Notar hat sich vom Erbschaftsamt die Erbschaft mit der amtlichen Inventaraufnahme, soweit diese bereits vorliegt, übergeben zu lassen und das öffentliche Inventar in der Regel binnen dreier Monate zustande zu bringen.
 
 <sup>2</sup> Liegt die amtliche Inventaraufnahme nicht vor, hat der Notar bei ihr mitzuwirken.
 
-###### § 44 3. Verwaltung der Erbschaft
+###### § 44[^62] 3. Verwaltung der Erbschaft
 
-<sup>1</sup> Der Notar verwaltet die Erbschaft, bis sich die Erben gemäss Art. 588 ZGB erklärt haben.
+<sup>1</sup> Der Notar oder eine von ihm bestimmte Person verwaltet die Erbschaft, bis sich die Erben gemäss Art. 588 ZGB erklärt haben.
 
 <sup>2</sup> Geld, Wertpapiere und andere Gegenstände, die leicht entwendet werden können, sind nach ihrer Aufzeichnung sicher zu verwahren.
 
 <sup>3</sup> Inventarstücke, deren Aufbewahrung unverhältnismässige Kosten verursacht oder sie Schaden nehmen lässt, können öffentlich versteigert werden. Rasch verderbliche Waren können auch freihändig verkauft werden.
 
-<sup>4</sup> Erweist sich die Fortsetzung eines Gewerbes als wünschbar, so trifft der Notar die hiefür notwendigen Massnahmen unter Vorbehalt der Genehmigung durch den Einzelrichter (Art. 585 ZGB).
+<sup>4</sup> Erweist sich die Fortsetzung eines Gewerbes als wünschbar, so sind die hiefür notwendigen Massnahmen unter Vorbehalt der Genehmigung durch den Einzelrichter zu treffen.
 
 ###### § 45 4. Rechnungsruf
 
@@ -435,9 +494,9 @@ Fällt die Erbschaft an das Gemeinwesen (Art. 592 ZGB), finden die Bestimmungen 
 
 Der Einzelrichter beauftragt den Notar mit der amtlichen Liquidation (Art. 595 ZGB).
 
-###### § 49 IV. Teilung der Erbschaft – 1. Vormundschaftsbehörde
+###### § 49[^63] IV. Teilung der Erbschaft – 1. Erbschaftsamt
 
-<sup>1</sup> Die Vormundschaftsbehörde ist zuständig in folgenden Fällen:
+<sup>1</sup> Das Erbschaftsamt ist zuständig in folgenden Fällen:
 
 - a) Mitwirkung bei der Teilung anstelle eines Erben auf Verlangen seines Gläubigers (Art. 609 ZGB),
 - b) Losbildung (Art. 611 ZGB),
@@ -587,9 +646,9 @@ Soweit sie das Wasserrechtsgesetz nicht als öffentlich erklärt, sind Quellen u
 
 Wassermangel trifft zuerst die jüngste oder, wenn das Alter nicht feststeht, die unterste Anlage.
 
-### f) Bergregal und Untergrund[^31]
+### f) Bergregal und Untergrund[^64]
 
-###### § 72[^32] Hoheit
+###### § 72[^65] Hoheit
 
 <sup>1</sup> Die Verfügung über Bodenschätze, insbesondere über die Vorkommen von Erzen, Kohle, Erdgas und anderen Kohlenwasserstoffen sowie über Salzlagerstätten steht dem Kanton als Regal zu.
 
@@ -603,15 +662,15 @@ Wassermangel trifft zuerst die jüngste oder, wenn das Alter nicht feststeht, di
 
 Üblicher Zinstag ist der 11. November (St. Martinstag).
 
-###### §§ 74 - 76[^33]
+###### §§ 74 - 76[^66]
 
-###### § 77[^34] II. Versicherung
+###### § 77[^67] II. Versicherung
 
 <sup>1</sup> Die Gebäude und andere Anlagen des Hochbaus sind bei einer gemäss Versicherungsaufsicht zum Geschäftsbetrieb zugelassenen Versicherungsgesellschaft wertgerecht gegen Feuer- und versicherbare Elementarschäden zu versichern.
 
 <sup>2</sup> Der Kantonsrat erlässt darüber eine Verordnung. Darin hat er den Regierungsrat zu ermächtigen, mit den im Kanton arbeitenden Versicherungsgesellschaften entsprechende Vereinbarungen abzuschliessen.
 
-###### § 77a[^35] III. Kantonale gesetzliche Grundpfandrechte
+###### § 77a[^68] III. Kantonale gesetzliche Grundpfandrechte
 
 <sup>1</sup> Gesetzliche Pfandrechte bedürfen zu ihrer Entstehung keiner Eintragung im Grundbuch.
 
@@ -623,17 +682,17 @@ Wassermangel trifft zuerst die jüngste oder, wenn das Alter nicht feststeht, di
 
 ### h) Fahrnispfandrecht
 
-###### § 78[^36] I. Viehverpfändung
+###### § 78[^69] I. Viehverpfändung
 
 <sup>1</sup> Der Regierungsrat erteilt die Ermächtigung zur Annahme von Viehverpfändungen (Art. 885 ZGB).
 
 <sup>2</sup> Das Betreibungsamt am Ort der Pfandsache führt das Verschreibungsprotokoll.
 
-###### § 78a[^37] II. Pfandleihgewerbe – 1. Bewilligungspflicht
+###### § 78a[^70] II. Pfandleihgewerbe – 1. Bewilligungspflicht
 
 Wer das Pfandleihgewerbe im Sinne der Art. 907 ff. ZGB betreiben will, bedarf einer Bewilligung des Regierungsrates.
 
-###### § 78b[^38] 2. Bewilligungsvoraussetzungen
+###### § 78b[^71] 2. Bewilligungsvoraussetzungen
 
 <sup>1</sup> Die Bewilligung wird erteilt, wenn der Gesuchsteller:
 
@@ -643,25 +702,25 @@ Wer das Pfandleihgewerbe im Sinne der Art. 907 ff. ZGB betreiben will, bedarf ei
 
 <sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
 
-###### § 78c[^39] 3. Bewilligungserteilung
+###### § 78c[^72] 3. Bewilligungserteilung
 
 <sup>1</sup> Die Bewilligung wird in der Regel auf fünf Jahre befristet. Sie wird verlängert, wenn die Bewilligungsvoraussetzungen nach wie vor erfüllt sind.
 
-<sup>2</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege.[^40]
+<sup>2</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege.[^73]
 
-<sup>3</sup> Es wird eine Gebühr nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz[^41] erhoben.
+<sup>3</sup> Es wird eine Gebühr nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz[^74] erhoben.
 
-###### § 78d[^42] 4. Höchstzinssatz
+###### § 78d[^75] 4. Höchstzinssatz
 
 Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoch 12 % nicht überschreiten.
 
-###### § 78e[^43] 5. Zustimmung des gesetzlichen Vertreters
+###### § 78e[^76] 5. Zustimmung des gesetzlichen Vertreters
 
 <sup>1</sup> Ist der Verpfänder minderjährig, so bedarf der Abschluss des Pfandvertrages zu seiner Gültigkeit der schriftlichen Zustimmung der gesetzlichen Vertreterin oder des gesetzlichen Vertreters.
 
 <sup>2</sup> Die Zustimmung muss spätestens beim Vertragsabschluss vorliegen.
 
-###### § 78f[^44] 6. Kosten
+###### § 78f[^77] 6. Kosten
 
 <sup>1</sup> Die angemessenen Kosten der Aufbewahrung und Versicherung der Pfandgegenstände dürfen dem Verpfänder (Darlehensnehmer) in Rechnung gestellt werden.
 
@@ -669,7 +728,7 @@ Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoc
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
-###### § 78g[^45] 7. Amtlicher Verkauf
+###### § 78g[^78] 7. Amtlicher Verkauf
 
 <sup>1</sup> Der amtliche Verkauf (Art. 910 ZGB) erfolgt auf dem Wege der öffentlichen Versteigerung (Art. 229 ff. OR) durch das Betreibungsamt am Sitz des Pfandleihers.
 
@@ -681,13 +740,13 @@ Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoc
 
 <sup>5</sup> Der Regierungsrat regelt das Verfahren.
 
-###### § 78h[^46] 8. Aufsicht
+###### § 78h[^79] 8. Aufsicht
 
 <sup>1</sup> Der Pfandleiher hat dem zuständigen Departement auf Ersuchen Auskunft über die bewilligungspflichtige Tätigkeit zu erteilen sowie Einsicht in alle Dokumente und Zugang zu den Geschäftsräumlichkeiten zu gewähren.
 
 <sup>2</sup> Die Kosten der Aufsichtstätigkeit sind gemäss der Gebührenordnung über die Verwaltung und die Rechtspflege im Kanton Schwyz vom Bewilligungsinhaber zu tragen.
 
-###### § 78i[^47] 9. Übergangsbestimmung
+###### § 78i[^80] 9. Übergangsbestimmung
 
 <sup>1</sup> Bereits erteilte Bewilligungen fallen spätestens fünf Jahre nach Inkrafttreten der §§ 78a ff. dahin.
 
@@ -697,7 +756,7 @@ Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoc
 
 ### i) Grundbuch
 
-###### § 79[^48] I. Allgemeines
+###### § 79[^81] I. Allgemeines
 
 <sup>1</sup> Das Grundbuch wird nach politischen Gemeinden angelegt.
 
@@ -732,7 +791,7 @@ Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoc
 
 <sup>3</sup> Der Kantonsrat kann die Einteilung der Notariatskreise ändern oder neue Kreise errichten.
 
-###### § 82[^49] IV. Notar
+###### § 82[^82] IV. Notar
 
 <sup>1</sup> Als Notar ist wählbar, wer das schwyzerische Rechtsanwaltspatent besitzt oder die Prüfung für Notare bestanden hat. Das Kantonsgericht erlässt das Prüfungsreglement.
 
@@ -740,7 +799,7 @@ Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoc
 
 <sup>3</sup> Der Bezirksrat wählt den Notar. Fehlt es an einer gesetzlichen Regelung des Bezirkes, so setzt der Bezirksrat die Art der Entlöhnung fest und regelt die gegenseitigen Rechte und Pflichten im Verhältnis zwischen Bezirk und Notar.
 
-###### § 83[^50] V. Stellvertretung
+###### § 83[^83] V. Stellvertretung
 
 <sup>1</sup> Der zuständige Bezirksrat bezeichnet für jeden Notariatskreis einen oder mehrere Stellvertreter.
 
@@ -748,13 +807,13 @@ Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoc
 
 <sup>3</sup> Ist auch der Stellvertreter verhindert, so bestimmt der Bezirksammann für besondere Fälle eine andere, als Notar wahlfähige Person.
 
-###### § 84[^51] VI. Versicherung
+###### § 84[^84] VI. Versicherung
 
 Der Bezirksrat hat für Schäden, die Dritte durch die Amtsausübung des Notars und seiner Hilfspersonen erleiden und für die der Bezirk einstehen muss, eine angemessene Haftpflichtversicherung abzuschliessen.
 
-###### § 85[^52]
+###### § 85[^85]
 
-###### § 86[^53] VII. Aufsicht
+###### § 86[^86] VII. Aufsicht
 
 <sup>1</sup> Das Kantonsgericht übt die Fachaufsicht und der Bezirksrat die Dienstaufsicht über die Notare aus.
 
@@ -778,9 +837,9 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 
 ###### § 89 III. Abänderung geltender Erlasse
 
-<sup>1</sup> Geltende Erlasse werden gemäss Anhang, welcher Bestandteil dieses Gesetzes ist, abgeändert.[^54]
+<sup>1</sup> Geltende Erlasse werden gemäss Anhang, welcher Bestandteil dieses Gesetzes ist, abgeändert.[^87]
 
-<sup>2</sup> Der Regierungsrat passt die von ihm erlassenen Vorschriften diesem Gesetze an.[^55]
+<sup>2</sup> Der Regierungsrat passt die von ihm erlassenen Vorschriften diesem Gesetze an.[^88]
 
 ###### § 90 IV. Aufhebung geltenden Rechts
 
@@ -788,10 +847,10 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 
 <sup>2</sup> Insbesondere werden aufgehoben:
 
-- a) das Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches im Kanton Schwyz, vom 29. November 1910,[^56]
-- b) die Vollziehungsverordnung zum kantonalen Gesetz vom 29. November 1910 betreffend die Einführung des schweizerischen Zivilgesetzbuches, vom 9. September 1911,[^57]
-- c) die Verordnung betreffend die Viehverpfändung, vom 26. Oktober 1911,[^58]
-- d) die Einführungsverordnung zu einer Änderung des Schweizerischen Zivilgesetzbuches (Adoptionsrecht und Kindesverhältnis), vom 2. Dezember 1977.[^59]
+- a) das Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches im Kanton Schwyz, vom 29. November 1910,[^89]
+- b) die Vollziehungsverordnung zum kantonalen Gesetz vom 29. November 1910 betreffend die Einführung des schweizerischen Zivilgesetzbuches, vom 9. September 1911,[^90]
+- c) die Verordnung betreffend die Viehverpfändung, vom 26. Oktober 1911,[^91]
+- d) die Einführungsverordnung zu einer Änderung des Schweizerischen Zivilgesetzbuches (Adoptionsrecht und Kindesverhältnis), vom 2. Dezember 1977.[^92]
 
 ###### § 91 V. Beschränkte dingliche Rechte des bisherigen Privatrechtes – 1. Zehnten, Grundzinse und Grunddienstbarkeiten
 
@@ -801,7 +860,7 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 
 <sup>3</sup> Der Kantonsrat regelt die Ablösung der Grunddienstbarkeiten alten Rechts (§ 21 der Kantonsverfassung).
 
-###### § 92[^60] 2. Grundpfandrechte
+###### § 92[^93] 2. Grundpfandrechte
 
 <sup>1</sup> Grundversicherungen des kantonalen Privatrechtes, wie Versicherungen (Obligationen), Gülten und Schuldbriefe, Kautionsurkunden, Widerlagsbriefe, Ausrichtungs- oder Auskaufbriefe und Kaufschuldbriefe sind dem Schuldbrief des neuen Rechtes gleichgestellt.
 
@@ -813,27 +872,27 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 
 <sup>2</sup> Das Konzeptprotokoll und das Handänderungsprotokoll für die Handänderungen und das Konzeptprotokoll sowie das Hypothekenprotokoll für das Hypothekarwesen der bisherigen Grundbuchordnung sind dem Tagebuch des neuen Rechtes gleichgestellt, ebenso das bisherige Grundbuch für die Handänderungen und für das Hypothekarwesen dem Hauptbuch des neuen Rechtes.
 
-###### § 94[^61] VII. Eidgenössisches Grundbuch
+###### § 94[^94] VII. Eidgenössisches Grundbuch
 
 Mit der Einführung des Eidgenössischen Grundbuches in einer Gemeinde treten die in den §§ 91-93 enthaltenen Übergangsbestimmungen ausser Kraft.
 
-###### § 95[^62] VIII. Güterrechtsregister
+###### § 95[^95] VIII. Güterrechtsregister
 
 Das Güterrechtsregister wird beim Handelsregisteramt aufbewahrt.
 
-###### § 96[^63] IX. Verfahrensregelung
+###### § 96[^96] IX. Verfahrensregelung
 
 <sup>1</sup> Die nach bisherigem Recht zuständigen Instanzen führen jene Verfahren zu Ende, die bei Inkrafttreten dieses Gesetzes bei ihnen rechtshängig sind. Vorbehalten bleiben erstinstanzlich hängige Ungültigkeits-, Scheidungs- und Trennungsverfahren, die formlos und von Amtes wegen an die zuständige Instanz überwiesen werden; den Parteien wird Frist angesetzt, um neue Anträge, Tatsachen und Beweismittel vorzubringen.
 
 <sup>2</sup> Verfügungen und Entscheide, die nach Inkrafttreten dieses Gesetzes eröffnet werden, können an die nach neuem Recht zuständige Rechtsmittelinstanz weitergezogen werden.
 
-###### § 97[^64] X. Volksabstimmung, Inkraftsetzung
+###### § 97[^97] X. Volksabstimmung, Inkraftsetzung
 
 <sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
 
-<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten und Genehmigung durch den Bundesrat[^65] in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten und Genehmigung durch den Bundesrat[^98] in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^66]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^99]
 
 ## Übergangsbestimmung zur Änderung vom 24. Mai 2000
 
@@ -845,69 +904,118 @@ Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete
 
 <sup>2</sup> Der Regierungsrat erlässt weitere Regelungen.
 
+## Übergangsbestimmung zur Änderung vom 14. September 2011
+
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieser Änderung hängigen Verfahren zum Erbgang werden nach neuem Recht weitergeführt.
+
+<sup>2</sup> Die nach neuem Recht zuständige Behörde entscheidet darüber, in welchem Umfang das bisherige Verfahren ergänzt werden muss.
+
+Besondere Übergangsbestimmung zur fürsorgerischen Freiheitsentziehung zur Änderung vom 14. September 2011
+
+Das Einführungsgesetz zum schweizerischen Zivilgesetzbuch vom 14. September 1978 wird wie folgt geändert:
+
+§ 36a Abs. 3 (neu)
+
+<sup>3</sup> Kann die Vormundschaftsbehörde nicht rechtzeitig einberufen werden, so entscheidet der Vormundschaftspräsident oder bei dessen Abwesenheit oder Verhinderung der Vizepräsident. Solche Verfügungen sind innert 20 Tagen der Vormundschaftsbehörde zur Genehmigung zu unterbreiten.
+
+Mit Inkrafttreten der vollständigen Änderung vom 14. September 2011 wird § 36a Abs. 3 aufgehoben.
+
 [^1]: GS 17-79 mit Änderungen vom 20. November 1980 (GS 17-272), vom 30. November 1983 (GS 17-459), vom 7. März 1985 (GS 17-538), vom 24. April 1985 (GS 17-553), vom 14. Mai 1987 (GS 17-662), vom 26. Oktober 1994 (GS 18-537), vom 26. Oktober 1994 (GS 19-10), vom 4. Februar 1998 (GS 19-372), vom 27. Oktober 1999 (GS 19-445), vom 24. Mai 2000 (GS 19-595), vom 28. Mai 2003 (GS 20-407), vom 17. Dezember 2003 (GS 20-478), vom 16. Februar 2005 (GS 21-7), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98b), vom 28. Juni 2007 (Polizeiverordnung, GS 21-131a) vom 28. Juni 2007 (GS 21-154), vom 18. November 2009 (Justizverordnung, GS 22-82q), vom 14. September 2011 (GS 23-14) und vom 23. November 2011 (GS 23-18a).
 [^2]: Angenommen in der Volksabstimmung vom 3. Dezember 1978 mit 13 245 Ja gegen 8482 Nein (Abl 1978 1075); Änderungen vom 4. Februar 1998 in der Volksabstimmung vom 7. Juni 1998 mit 18 117 Ja gegen 7100 Nein (Abl 1998 784), vom 28. Juni 2007 in der Volksabstimmung vom 24. Februar 2008 mit 25 360 Ja gegen 7965 Nein (Abl 2008 485).
 [^3]: Fassung vom 18. November 2009.
-[^4]: Fassung vom 18. November 2009; Abs. 1 Bst. d Ziff. 2, 6 und 7 in der Fassung vom sowie Ziff. 9 und 10 neu eingefügt am 23. November 2011.
-[^5]: Fassung vom 23. November 2011.
-[^6]: Abs. 2 in der Fassung vom 30. November 1983.
-[^7]: Bst. b und c aufgehoben am 27. Oktober 1999.
-[^8]: Fassung vom 17. Dezember 2003; Abs. 1 Bst. c neu eingefügt am 22. November 2006.
-[^9]: SR 211.221.31.
-[^10]: Abs. 2 in der Fassung vom 17. Dezember 2003; Abs. 3 Bst. b und c aufgehoben am 16. Februar 2005.
-[^11]: Bst. b aufgehoben am 18. November 2009.
-[^12]: Neu eingefügt am 16. Februar 2005.
-[^13]: Fassung vom 24. Mai 2000.
-[^14]: Bst. b in der Fassung vom 26. Oktober 1994; Bst. a und c in der Fassung vom 24. Mai 2000.
-[^15]: Fassung vom 24. Mai 2000.
-[^16]: Fassung vom 18. November 2009.
-[^17]: Fassung vom 18. November 2009.
-[^18]: Aufgehoben am 26. Oktober 1994.
-[^19]: Abs. 2 aufgehoben am 27. Oktober 1999.
-[^20]: Fassung vom 14. Mai 1987.
-[^21]: Fassung vom 27. Oktober 1999.
-[^22]: Neu eingefügt am 27. Oktober 1999.
-[^23]: Neu eingefügt am 27. Oktober 1999.
-[^24]: Fassung vom 14. Mai 1987 und Überschrift Fassung vom 27. Oktober 1999.
-[^25]: Abs. 2 Bst. e, f und i Fassung vom 27. Oktober 1999 und Bst. k Fassung vom 17. Dezember 2003.
-[^26]: Fassung vom 30. November 1983.
-[^27]: Fassung vom 30. November 1983.
-[^28]: Abs. 1 und 2 in der Fassung vom 30. November 1983. Abs. 3 neu eingefügt am 14. September 2011 als besondere Übergangsbestimmung gemäss Ziff. IV.
-[^29]: Fassung vom 30. November 1983.
-[^30]: Fassung vom 30. November 1983.
-[^31]: Fassung vom 4. Februar 1998.
-[^32]: Fassung vom 4. Februar 1998; Abs. 3 neu.
-[^33]: Aufgehoben am 23. November 2011.
-[^34]: Überschrift in der Fassung vom 23. November 2011.
-[^35]: Überschrift, Abs. 1, 3 und 4 (neu) in der Fassung vom 23. November 2011. Bisheriger Abs. 3 wird zu Abs. 4.
-[^36]: Randtitel in der Fassung vom 28. Juni 2007.
-[^37]: Neu eingefügt am 28. Juni 2007.
-[^38]: Neu eingefügt am 28. Juni 2007.
-[^39]: Neu eingefügt am 28. Juni 2007.
-[^40]: SRSZ 234.110.
-[^41]: SRSZ 173.111.
-[^42]: Neu eingefügt am 28. Juni 2007.
-[^43]: Neu eingefügt am 28. Juni 2007.
-[^44]: Neu eingefügt am 28. Juni 2007.
-[^45]: Neu eingefügt am 28. Juni 2007.
-[^46]: Neu eingefügt am 28. Juni 2007.
-[^47]: Neu eingefügt am 28. Juni 2007.
-[^48]: Abs. 3 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 23. November 2011.
-[^49]: Abs. 3 in der Fassung vom 24. Mai 2000.
-[^50]: Abs. 1 in der Fassung vom 24. Mai 2000.
-[^51]: Neu eingefügt am 24. Mai 2000.
-[^52]: Aufgehoben am 23. November 2011.
-[^53]: Abs. 1 und 2 in der Fassung vom 14. Mai 1987; Überschrift in der Fassung vom 23. November 2011.
-[^54]: In der systematischen Sammlung nicht mehr aufgeführt, sondern durch Änderung der entsprechenden Erlasse berücksichtigt.
-[^55]: Abl 1979 741.
-[^56]: GS 7-16.
-[^57]: GS 7-160.
-[^58]: GS 7-203.
-[^59]: GS 16-871.
-[^60]: Abs. 1 in der Fassung vom 23. November 2011.
-[^61]: § 94 wurde vom Bundesrat nicht genehmigt, soweit er die Ausserkraftsetzung des § 92 betrifft.
-[^62]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X.
-[^63]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X; Abs. 1 Fassung vom 27. Oktober 1999.
-[^64]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X.
-[^65]: Vom Bundesrat genehmigt am 22. Februar 1979; Änderungen vom 24. Mai 2000 vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 und vom 28. Mai 2003 am 17. Juli 2003.
-[^66]: Am 1. September 1979 in Kraft getreten (Abl 1979 740); Änderungen vom 20. November 1980 am 1. Januar 1981 (GS 17-273), vom 30. November 1983 am 1. Januar 1984 (Abl 1984 90), vom 7. März 1985 am 1. Juli 1985 (GS 17-539), vom 24. April 1985 am 1. Januar 1987 (GS 17-554), vom 14. Mai 1987 am 1. Januar 1988 (Abl 1987 1212), vom 26. Oktober 1994 am 1. Januar 1996 (GS 18-538) bzw. am 1. November 1995 (§ 77, Abl 1995 1525), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 4. Februar 1998 am 1. Juli 2000 (Abl 2000 1002), vom 24. Mai 2000 am 1. Januar 2001 (Abl 2000 1684), vom 28. Mai 2003 am 1. August 2003 (Abl 2003 1284), vom 17. Dezember 2003 am 1. März 2004 (Abl 2004 435), vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675), vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51), vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569) sowie am 1. September 2008 (Abl 2008 1746), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), § 36a Abs. 3 vom 14. September 2011 am 1. November 2011 (Abl 2011 2236) und vom 23. November 2011 am 1. Januar 2012 (Abl 2012 238).
+[^4]: Fassung vom 18. November 2009; Abs. 1 Bst. b in der Fassung vom, Bst. c, Ziff. 2 und 3 neu eingefügt (bisherige Ziff. 2 bis 8 werden zu Ziff. 4 bis 10) am, Abs. 2 in der Fassung vom 14. September 2011; Abs. 1 Bst. d Ziff. 2, 6 und 7 in der Fassung vom sowie Ziff. 9 und 10 neu eingefügt am 23. November 2011.
+[^5]: SR 211.231, Partnerschaftsgesetz, PartG.
+[^6]: Neu eingefügt am 14. September 2011.
+[^7]: SR 211.222.32.
+[^8]: Neu eingefügt am 14. September 2011.
+[^9]: SRSZ 234.110.
+[^10]: Überschrift in der Fassung vom 14. September 2011.
+[^11]: Fassung vom 23. November 2011.
+[^12]: Fassung vom 14. September 2011.
+[^13]: Fassung vom 14. September 2011.
+[^14]: Fassung vom 14. September 2011.
+[^15]: SR 211.221.31.
+[^16]: Abs. 3 Bst. b und c aufgehoben am 16. Februar 2005; Abs. 1 und 2 in der Fassung vom 14. September 2011.
+[^17]: Aufgehoben am 14. September 2011.
+[^18]: Neu eingefügt am 16. Februar 2005.
+[^19]: Fassung vom 24. Mai 2000.
+[^20]: Bst. b in der Fassung vom 26. Oktober 1994; Bst. a in der Fassung vom 24. Mai 2000; Bst. c in der Fassung vom 14. September 2011.
+[^21]: Fassung vom 24. Mai 2000.
+[^22]: Fassung vom 18. November 2009.
+[^23]: Fassung vom 18. November 2009.
+[^24]: Aufgehoben am 26. Oktober 1994.
+[^25]: Abs. 2 aufgehoben am 27. Oktober 1999.
+[^26]: Neu eingefügt am 14. September 2011.
+[^27]: Überschrift in der Fassung vom 14. September 2011.
+[^28]: Fassung vom 14. Mai 1987.
+[^29]: Überschrift in der Fassung vom 14. September 2011.
+[^30]: Fassung vom 27. Oktober 1999.
+[^31]: Aufgehoben am 14. September 2011.
+[^32]: Neu eingefügt am 27. Oktober 1999.
+[^33]: Fassung vom 14. Mai 1987 und Überschrift Fassung vom 27. Oktober 1999.
+[^34]: Überschrift in der Fassung vom 14. September 2011.
+[^35]: Fassung vom 14. September 2011.
+[^36]: Fassung vom 14. September 2011.
+[^37]: SRSZ 145.110.
+[^38]: Fassung vom 14. September 2011.
+[^39]: Fassung vom und Überschrift vor § 27 aufgehoben am 14. September 2011.
+[^40]: Fassung vom 14. September 2011.
+[^41]: Fassung vom 14. September 2011.
+[^42]: Fassung vom 14. September 2011.
+[^43]: Fassung vom 14. September 2011.
+[^44]: Fassung vom 14. September 2011.
+[^45]: Fassung vom 14. September 2011.
+[^46]: Fassung vom 14. September 2011.
+[^47]: Fassung vom 14. September 2011.
+[^48]: Neu eingefügt am 14. September 2011.
+[^49]: Neu eingefügt am 14. September 2011.
+[^50]: Fassung vom 14. September 2011.
+[^51]: SRSZ 140.100.
+[^52]: Abs. 1 in der Fassung vom 14. September 2011. Überschrift vor § 36 a und Abs. 2 aufgehoben am 14. September 2011. Abs. 3 neu eingefügt am 14. September 2011 (in Kraft getreten am 1. November 2011) als besondere Übergangsbestimmung gemäss Ziff. IV und mit dem Inkrafttreten der vollständigen Änderung vom 14. September 2011 wieder aufgehoben.
+[^53]: Aufgehoben am 14. September 2011.
+[^54]: Aufgehoben am 14. September 2011.
+[^55]: Fassung vom 11. September 2011.
+[^56]: Neu eingefügt am 14. September 2011.
+[^57]: Fassung vom und Abs. 2, 3 und 4 aufgehoben am 14. September 2011.
+[^58]: Fassung vom 14. September 2011.
+[^59]: Abs. 1 und 2 in der Fassung vom 14. September 2011.
+[^60]: Neu eingefügt am 14. September 2011.
+[^61]: Abs. 1 in der Fassung vom 14. September 2011.
+[^62]: Abs. 1 und 4 in der Fassung vom 14. September 2011.
+[^63]: Abs. 1 in der Fassung vom 14. September 2011.
+[^64]: Fassung vom 4. Februar 1998.
+[^65]: Fassung vom 4. Februar 1998; Abs. 3 neu.
+[^66]: Aufgehoben am 23. November 2011.
+[^67]: Überschrift in der Fassung vom 23. November 2011.
+[^68]: Überschrift, Abs. 1, 3 und 4 (neu) in der Fassung vom 23. November 2011. Bisheriger Abs. 3 wird zu Abs. 4.
+[^69]: Randtitel in der Fassung vom 28. Juni 2007.
+[^70]: Neu eingefügt am 28. Juni 2007.
+[^71]: Neu eingefügt am 28. Juni 2007.
+[^72]: Neu eingefügt am 28. Juni 2007.
+[^73]: SRSZ 234.110.
+[^74]: SRSZ 173.111.
+[^75]: Neu eingefügt am 28. Juni 2007.
+[^76]: Neu eingefügt am 28. Juni 2007.
+[^77]: Neu eingefügt am 28. Juni 2007.
+[^78]: Neu eingefügt am 28. Juni 2007.
+[^79]: Neu eingefügt am 28. Juni 2007.
+[^80]: Neu eingefügt am 28. Juni 2007.
+[^81]: Abs. 3 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 23. November 2011.
+[^82]: Abs. 3 in der Fassung vom 24. Mai 2000.
+[^83]: Abs. 1 in der Fassung vom 24. Mai 2000.
+[^84]: Neu eingefügt am 24. Mai 2000.
+[^85]: Aufgehoben am 23. November 2011.
+[^86]: Abs. 1 und 2 in der Fassung vom 14. Mai 1987; Überschrift in der Fassung vom 23. November 2011.
+[^87]: In der systematischen Sammlung nicht mehr aufgeführt, sondern durch Änderung der entsprechenden Erlasse berücksichtigt.
+[^88]: Abl 1979 741.
+[^89]: GS 7-16.
+[^90]: GS 7-160.
+[^91]: GS 7-203.
+[^92]: GS 16-871.
+[^93]: Abs. 1 in der Fassung vom 23. November 2011.
+[^94]: § 94 wurde vom Bundesrat nicht genehmigt, soweit er die Ausserkraftsetzung des § 92 betrifft.
+[^95]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X.
+[^96]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X; Abs. 1 Fassung vom 27. Oktober 1999.
+[^97]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X.
+[^98]: Vom Bundesrat genehmigt am 22. Februar 1979; Änderungen vom 24. Mai 2000 vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 und vom 28. Mai 2003 am 17. Juli 2003.
+[^99]: Am 1. September 1979 in Kraft getreten (Abl 1979 740); Änderungen vom 20. November 1980 am 1. Januar 1981 (GS 17-273), vom 30. November 1983 am 1. Januar 1984 (Abl 1984 90), vom 7. März 1985 am 1. Juli 1985 (GS 17-539), vom 24. April 1985 am 1. Januar 1987 (GS 17-554), vom 14. Mai 1987 am 1. Januar 1988 (Abl 1987 1212), vom 26. Oktober 1994 am 1. Januar 1996 (GS 18-538) bzw. am 1. November 1995 (§ 77, Abl 1995 1525), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 4. Februar 1998 am 1. Juli 2000 (Abl 2000 1002), vom 24. Mai 2000 am 1. Januar 2001 (Abl 2000 1684), vom 28. Mai 2003 am 1. August 2003 (Abl 2003 1284), vom 17. Dezember 2003 am 1. März 2004 (Abl 2004 435), vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675), vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51), vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569) sowie am 1. September 2008 (Abl 2008 1746), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), § 36a Abs. 3 vom 14. September 2011 am 1. November 2011 (Abl 2011 2236), vom 14. November 2011 (mit Ausnahme von § 36a Abs. 3) am 1. Januar 2013 (Abl 2012 2962) und vom 23. November 2011 am 1. Januar 2012 (Abl 2012 238) in Kraft getreten.
