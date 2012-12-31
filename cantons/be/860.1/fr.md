@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/102798/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/102805/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -200,15 +200,14 @@ et la faillite (LP) [RS 281.1];
 
 d
 
-aux autorités tutélaires conformément à l'article 364 du Code pénal suisse du 21 décembre 1937
-(CP) [RS 311.0] et à l'article 25 de la loi du 28 mai 1911 sur l'introduction du Code civil suisse
-(LiCCS) [RSB 211.1];
+aux autorités de protection de l'enfant et de l'adulte conformément à l'article 364 du Code pénal
+suisse du 21 décembre 1937 (CPS) [RS 311.0], à l'article 443 du Code civil suisse (CCS) [RS
+210] et à l'article 25, alinéa 2 de la loi du 1er février 2012 sur la protection de l'enfant et de l'adulte
+(LPEA) [RSB 213.316]; [Teneur du 1. 2. 2012]
 
 e
 
-aux autorités compétentes pour ordonner des mesures conformément à la loi du 22 novembre
-1989 sur la privation de liberté à des fins d'assistance et sur d'autres mesures de l'assistance
-personnelle (LPLA) [RSB 213.316];
+... [Abrogée le 1. 2. 2012]
 
 f
 
@@ -365,8 +364,8 @@ La procédure et les voies de recours sont régies par la loi du 23 mai 1989 sur
 administratives (LPJA) [RSB 155.21] pour autant que la présente loi n'en dispose autrement.
 II. Organisation et compétences
 Art. 11
-
 Principe
+
 L'aide sociale est assurée conjointement par le canton et les communes à moins que la présente loi n'en
 dispose autrement.
 Art. 12
@@ -462,6 +461,7 @@ Autorités sociales
 2 Le conseil communal fait office d'autorité sociale à moins que la commune n'en dispose autrement.
 
 [Teneur du 24. 1. 2011]
+
 3 Les communes peuvent constituer une autorité sociale conjointe avec d'autres communes. [Teneur du
 
 24. 1. 2011]
@@ -571,10 +571,11 @@ f
 
 fixent le montant de l'aide et octroient les prestations.
 
-2 Ils remplissent des tâches relevant de la législation spéciale, notamment en matière de tutelle et de
+2 Ils remplissent également des tâches relevant de la législation spéciale, notamment en matière d'aide au
 
-protection de l'enfance, ou d'un contrat de prestations passé entre l'organisme [Teneur du 24. 1. 2011]
-responsable et la Direction de la santé publique et de la prévoyance sociale.
+recouvrement et d'avance des contributions d'entretien ainsi que de protection de l'enfant et de l'adulte, ou
+d'un contrat de prestations passé entre l'organisme responsable et la Direction de la santé publique et de
+la prévoyance sociale. [Teneur du 1. 2. 2012]
 3 Les organismes [Teneur du 24. 1. 2011] responsables des services sociaux rendent régulièrement
 
 compte à la Direction de la santé publique et de la prévoyance sociale et lui fournissent les données
@@ -627,8 +628,8 @@ Art. 21
 Organes de médiation
 La Direction de la santé publique et de la prévoyance sociale peut encourager la mise sur pied d'organes
 de médiation dans le domaine de l'aide sociale institutionnelle et les soutenir.
-
 III. Aide sociale individuelle
+
 1. Dispositions générales
 Art. 22
 Prestations
@@ -691,6 +692,7 @@ considéré comme convenable tout travail adapté à l'âge, à l'état de sant�
 personnelle et aux aptitudes de la personne dans le besoin.
 
 2. Aide personnelle
+
 Art. 29
 L'aide personnelle est octroyée sous forme de conseil, d'encadrement, de médiation et d'information.
 3. Aide matérielle
@@ -771,7 +773,6 @@ Aide particulière
 
 allocations spéciales aux personnes dans le besoin ayant droit aux prestations de l'assurance-vieillesse et
 survivants ou à l'assurance-invalidité.
-
 2 Le Grand Conseil règle les détails par voie de décret.
 
 Art. 34
@@ -835,10 +836,10 @@ fournir.
 
 Art. 39
 Usage réservé
-
 1 Le service social peut verser l'aide matérielle à des tiers afin de s'assurer que les bénéficiaires en font
 
 l'usage prévu.
+
 2 L'aide matérielle ne peut pas être mise en gage ou cédée. Sauf créance en remboursement, elle ne peut
 
 pas être créditée à la commune à titre de compensation.
@@ -982,9 +983,9 @@ prescription plus long, celui-ci est également applicable à la créance en rem
 5 Le remboursement garanti par un gage immobilier est imprescriptible.
 
 5. Compétence
-
 Art. 46
 Commune de domicile et commune de séjour
+
 1. Généralités [Teneur du 20. 1. 2009]
 1 L'octroi de l'aide sociale aux personnes séjournant dans le canton de Berne incombe à la commune
 
@@ -1053,9 +1054,9 @@ au canton les coûts de l'aide sociale accordée à ses ressortissants.
 3 Les communes bourgeoises peuvent en tout temps renoncer à exercer l'aide sociale bourgeoise pour la
 
 fin d'une année civile. Le Conseil-exécutif règle la procédure.
-
 Art. 48
 2. Contribution des biens de bourgeoisie
+
 1 Les communes et les corporations bourgeoises qui n'exercent pas l'aide sociale bourgeoise sont tenues
 
 de verser chaque année une contribution des biens de bourgeoisie à la Direction de la santé publique et
@@ -1082,9 +1083,9 @@ Mesures
 1 Le service social applique les mesures provisoires qui s'imposent et prend les dispositions nécessaires
 
 pour évaluer la demande.
-2 Lorsque des mesures tutélaires sont indiquées, il adresse un rapport à l'autorité tutélaire et lui soumet
+2 Lorsqu'une mesure de protection de l'enfant ou de l'adulte est indiquée, il adresse un rapport à l'autorité
 
-une proposition.
+de protection de l'enfant et de l'adulte et lui soumet une proposition. [Teneur du 1. 2. 2012]
 3 Si des examens médicaux supplémentaires sont nécessaires en ce qui concerne l'intégration d'une
 
 personne dans le besoin dans le monde du travail, le service social peut les ordonner. [Introduit le 1. 2.
@@ -1127,7 +1128,6 @@ d
 leur revenu et leur fortune.
 
 Art. 50c [Introduit le 1. 2. 2011]
-
 3. Administration des preuves
 1 Les inspecteurs sociaux et les inspectrices sociales procèdent à l'administration des preuves
 
@@ -1198,10 +1198,10 @@ preuves.
 prévoyance sociale des inspections effectuées ainsi que des résultats obtenus.
 Art. 51
 Décision
-
 1 En principe, le service social rédige et notifie ses décisions sous forme de décisions susceptibles de
 
 recours.
+
 2 Les décisions favorables peuvent être rédigées et notifiées sous une autre forme. Sur demande, le
 
 service social est toutefois tenu de rendre une décision susceptible de recours.
@@ -1213,9 +1213,11 @@ compétence d'une commune peuvent faire l'objet d'un recours auprès du préfet 
 Direction de la santé publique et de la prévoyance sociale connaît pour sa part des recours formés contre
 les décisions rendues par un organisme responsable public ou privé qui relève de sa compétence. [Teneur
 du 24. 1. 2011]
-2 Les décisions émanant des autorités sociales de la commune bourgeoise de Berne ou de ses abbayes
+2 La Chambre des orphelins connaît en lieu et place du préfet ou de la préfète des recours contre les
 
-et sociétés peuvent faire l'objet d'un recours auprès de la Chambre des orphelins.
+décisions émanant des autorités sociales de la commune bourgeoise de Berne ou de ses abbayes et
+sociétés. Le Conseil-exécutif règle l'organisation de la Chambre des orphelins par voie d'ordonnance.
+[Teneur du 1. 2. 2012]
 3 Les décisions sur recours sont susceptibles de recours devant le Tribunal administratif. [Teneur du 24. 1.
 
 2011]
@@ -2047,7 +2049,9 @@ Les actes législatifs suivants sont modifiés:
 2. Loi du 6 février 1980 sur l'aide au recouvrement et les avances de contributions d'entretien pour
 enfants [RSB 213.22]
 3. Loi du 22 novembre 1989 sur la privation de liberté à des fins d'assistance et sur d'autres
-mesures de l'assistance personnelle (LPLA) [RSB 213.316]
+mesures de l'assistance personnelle (LPLA) [Abrogée par L du 1. 2. 2012 sur la protection de
+l'enfant et de l'adulte (LPEA), RSB 213.316]
+
 4. Loi du 21 janvier 1993 sur le régime applicable aux mineurs délinquants (LRM) [Abrogée par L du
 11. 6. 2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur
 la procédure pénale applicable aux mineurs (LiCPM); RSB 271.1]
@@ -2069,8 +2073,8 @@ institutions particulières de prévoyance et d'aide sociale (RSB 862.2),
 7. décret du 19 février 1962 sur les contributions des biens de bourgeoisie (RSB 867.21).
 Art. 90
 Entrée en vigueur
-La présente loi entre en vigueur le 1er janvier 2002.
 
+La présente loi entre en vigueur le 1er janvier 2002.
 Berne, le 11 juin 2001
 Au nom du Grand Conseil,
 la présidente: Egger-Jenzer
@@ -2112,3 +2116,5 @@ ROB 11–105 (II.); L sur la péréquation financière et la compensation des ch
 le 1. 1. 2012
 16.6.2011 L
 ROB 11–116 (II.); L sur l'introduction du Code civil suisse (LiCCS); en vigueur dès le 1. 1. 2012
+1.2.2012 L
+ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en vigueur dès le 1. 1. 2013
