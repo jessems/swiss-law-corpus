@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.0"
 title: "Loi concernant l'harmonisation des registres officiels de personnes et le contrôle des habitants"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/53992/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/53993/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10153"
 format: "pdf"
 ---
@@ -20,13 +20,13 @@ personnes et le contrôle des habitants (LHRCH)
 
 Etat au
 er
-1 janvier 2011
+1 janvier 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 11, alinéa 3, 15, 33 et 55 de la Constitution de la République et
-Canton de Neuchâtel, du 24 septembre 20001);
+Canton de Neuchâtel (Cst. NE), du 24 septembre 20001);
 vu la loi fédérale sur l'harmonisation des registres des habitants et d'autres
-registres officiels de personnes (Loi sur l'harmonisation des registres, LHR), du
+registres officiels de personnes (loi sur l'harmonisation des registres, LHR), du
 23 juin 20062), et son ordonnance (OHR), du 21 novembre 20073);
 vu la loi fédérale sur l'assurance-vieillesse et survivants (LAVS), du 20
 décembre 19464), et son règlement (RAVS), du 31 octobre 19475);
@@ -604,7 +604,7 @@ personnellement pour déclarer leur arrivée, à moins d’en avoir été dispen
 pour de justes motifs par la personne préposée au contrôle des habitants.
 d) Représentants
 
-Art. 42 1Aussi longtemps que celles-ci font ménage commun avec lui, la
+Art. 429) 1Aussi longtemps que celles-ci font ménage commun avec lui, la
 déclaration du conjoint ou du partenaire enregistré vaut pour l’autre conjoint ou
 partenaire, celle du titulaire de l’autorité parentale ou du droit de garde pour les
 enfants mineurs, ou pour toutes autres personnes aussi longtemps que cellesci font ménage commun avec lui.
@@ -613,8 +613,8 @@ enfants mineurs, ou pour toutes autres personnes aussi longtemps que cellesci fo
 La déclaration d’arrivée incombe:
 
 a) au représentant légal, pour les mineurs vivant hors du ménage de leurs
-parents et les interdits ou, s’ils séjournent dans un établissement, à la
-direction de ce dernier;
+parents et les personnes sous curatelle de portée générale ou, s’ils
+séjournent dans un établissement, à la direction de ce dernier;
 b) à la direction, pour les personnes en séjour plus de trois mois dans un
 établissement d’éducation, dans un hospice, dans un hôpital ou une maison
 de détention;
@@ -659,12 +659,18 @@ g) Enregistrement
 
 Art. 45 Sur la base des données fournies par la personne à enregistrer et, si
 son précédent domicile était en Suisse, après avoir vérifié que celles-ci
-concordent avec les données transmises par voie électronique par la
-commune de provenance, la personne préposée au contrôle des habitants
+9)
+
+er
+
+Teneur selon L du 6 novembre 2012 (RSN 213.32; FO 2012 N°46) avec effet au 1 janvier
+2013
 
 9
 
 132.0
+concordent avec les données transmises par voie électronique par la
+commune de provenance, la personne préposée au contrôle des habitants
 enregistre le nouvel arrivant, en mentionnant s’il établit son domicile dans la
 commune ou s’il ne fait qu’y séjourner.
 h) Attestation de
@@ -732,20 +738,20 @@ même si elles demeurent dans le ménage de leurs parents.
 Déclaration de
 départ
 
+10
+
 Art. 50 1La personne qui quitte la commune où elle est domiciliée ou dont la
 durée de séjour n’atteint plus trois mois par an doit annoncer au service
 communal, conformément à l’article 41 appliqué par analogie, son départ dans
 les quatorze jours qui suivent le changement de domicile et indiquer sa
 destination.
+
+132.0
 2
 
 Si le nouveau domicile est situé en Suisse, la personne préposée au contrôle
 des habitants informe la commune de destination et lui communique les
 données en sa possession.
-
-10
-
-132.0
 Restitution de
 documents
 
@@ -819,15 +825,16 @@ d’une entreprise
 
 La personne morale, la société ou le propriétaire de l’entreprise est
 solidairement responsable de l’amende et des frais, à moins qu’il ne prouve
+
+11
+
+132.0
 avoir pris toute mesure utile pour assurer une gestion conforme aux
 prescriptions légales et réglementaires en vigueur.
 3
 
 Le jugement pénal fixe l’étendue de cette responsabilité.
 
-11
-
-132.0
 Communication
 des décisions
 
@@ -851,7 +858,7 @@ contrôle des habitants, du 3 février 1998, est réputé avoir satisfait aux
 obligations de la présente loi jusqu’à ce que se produise un fait qui, aux termes
 de cette dernière, l’oblige à une nouvelle annonce.
 
-Abrogation du droit Art. 60 La loi sur le contrôle des habitants (LCdH), du 3 février 19989), est
+Abrogation du droit Art. 60 La loi sur le contrôle des habitants (LCdH), du 3 février 199810), est
 antérieur
 abrogée.
 Promulgation
@@ -871,9 +878,8 @@ Le Conseil d’Etat pourvoit, s’il y a lieu, à sa promulgation et à son exé
 Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 9 décembre 2009.
-L'entrée en vigueur est fixée avec effet au 1er janvier 2010.
 
-9)
+10)
 
 12
 
