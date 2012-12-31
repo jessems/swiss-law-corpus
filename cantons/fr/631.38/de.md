@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.38"
 title: "Beschluss über das Steuerinventar im Todesfall"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/24388/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/24390/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5467"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Beschluss
 vom 20. März 2001
 
 über das Steuerinventar im Todesfall
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 195 ff. des Gesetzes vom 6. Juni 2000 über die
 direkten Kantonssteuern (DStG);
@@ -37,29 +36,31 @@ Auf Antrag der Finanzdirektion,
 beschliesst:
 Art. 1
 Alle Bestimmungen, die für die Errichtung des Nachlassinventars für die
-direkte Bundessteuer gelten, gelten sinngemäss für die direkte
-Kantonssteuer.
+direkte Bundesteuer gelten, gelten sinngemäss für die direkte Kantonssteuer
+und die Erbschaftssteuer.
 Art. 2
-1 Das Nachlassinventar, das nach den Artikeln 195 ff. DStG errichtet wird,
-wird unabhängig von dem im Zivilrecht vorgesehenen Inventar
-aufgenommen.
+1 Die Friedensrichterin oder der Friedensrichter ist die zuständige Behörde
+für die Errichtung des Steuerinventars im Todesfall.
 
 1
 
 631.38
-2 Für
+Für die direkte Bundessteuer, die direkte Kantonssteuer und die
+Erbschaftssteuer wird ein einziges Inventar erstellt. Es dient als
+Sicherungsinventar.
 
-die direkte Bundessteuer und die direkte Kantonssteuer wird ein
-einziges Inventar erstellt.
+2
+
 Art. 3
 Der Beschluss vom 5. Januar 1995 über das Steuerinventar im Todesfall
 (SGF 631.38) wird aufgehoben.
 Art. 4
-
 1 Die Finanzdirektion wird mit dem Vollzug dieses Beschlusses beauftragt,
 
 der rückwirkend auf den 1. Januar 2001 in Kraft gesetzt wird.
+
 2 Dieser Beschluss wird im Amtsblatt veröffentlicht und in die Amtliche
+
 Gesetzessammlung aufgenommen.
 
 2
