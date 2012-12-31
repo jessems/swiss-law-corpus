@@ -3,18 +3,20 @@ jurisdiction: "ZG"
 number: "423.11"
 title: "Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/109891/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/109902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20599"
 format: "pdf"
 ---
+
+Kanton Zug
 
 423.11
 
 Gesetz
 über Denkmalpflege, Archäologie und Kulturgüterschutz
 (Denkmalschutzgesetz)
-Vom 26. April 1990 (Stand 1. Januar 2012)
+Vom 26. April 1990 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1) sowie in Vollziehung von
@@ -69,6 +71,9 @@ werden unter kantonalen Schutz gestellt und in das Verzeichnis der geschützten 
 Inventar der schützenswerten Denkmäler
 1
 Objekte, deren Schutz erwogen wird, sind im Inventar der schützenswerten Denkmäler festzuhalten.
+§ 5a *
+1
+Das Verzeichnis nach § 4 und das Inventar nach § 5 sind ins GIS Zug gemäss Gesetz über Geoinformation im Kanton Zug2) aufzunehmen.
 § 6
 Ortsbildschutz
 1
@@ -84,23 +89,26 @@ gelangen sie in das Eigentum des Kantons (Art. 724 ZGB).
 Urgeschichtliches Museum
 1
 Der Kanton unterhält ein urgeschichtliches Museum.
-2
-Es dient namentlich der Sammlung, Aufbewahrung, Inventarisation und
-Ausstellung der auf Kantonsgebiet gehobenen ur- und frühgeschichtlichen
-Bodenfunde sowie der wissenschaftlichen Bearbeitung und Veröffentlichung der Museumsbestände.
 
 5)
+2)
 
 2
 
 SR 520.3
+BGS 215.71
 
 423.11
+2
+
+Es dient namentlich der Sammlung, Aufbewahrung, Inventarisation und
+Ausstellung der auf Kantonsgebiet gehobenen ur- und frühgeschichtlichen
+Bodenfunde sowie der wissenschaftlichen Bearbeitung und Veröffentlichung der Museumsbestände.
 § 9
 Kulturgüterschutz bei bewaffneten Konflikten
 1
 Die Sicherung und Respektierung von Kulturgütern bei bewaffneten Konflikten ist im Sinne des Bundesgesetzes über den Schutz der Kulturgüter bei
-bewaffneten Konflikten vom 6. Oktober 1966 1) und der Kulturgüterschutzverordnung vom 17. Oktober 19842) zu gewährleisten.
+bewaffneten Konflikten vom 6. Oktober 19661) und der Kulturgüterschutzverordnung vom 17. Oktober 19842) zu gewährleisten.
 
 2. Zuständigkeiten
 § 10
@@ -126,13 +134,6 @@ unmittelbare Aufsicht über das Amt für Denkmalpflege und Archäologie
 aus.
 2
 Sie vollzieht in Zusammenarbeit mit der Sicherheitsdirektion die Massnahmen für den Kulturgüterschutz bei bewaffneten Konflikten und Katastrophenfällen.
-3
-Sie beschliesst über die Unterstellung von Denkmälern, deren Änderung
-oder Aufhebung sowie die Ausrichtung von kantonalen Beiträgen an die
-Restaurierung. Diese Zuständigkeit betrifft nur Denkmäler, bei denen der
-mutmassliche erstmalige Kantonsbeitrag an die Restaurierung in Folge der
-Unterschutzstellung den Betrag von Fr. 200 000.– nicht übersteigen wird
-und die Standortgemeinde damit einverstanden ist. *
 
 1)
 2)
@@ -145,6 +146,14 @@ SR 451
 3
 
 423.11
+3
+
+Sie beschliesst über die Unterstellung von Denkmälern, deren Änderung
+oder Aufhebung sowie die Ausrichtung von kantonalen Beiträgen an die
+Restaurierung. Diese Zuständigkeit betrifft nur Denkmäler, bei denen der
+mutmassliche erstmalige Kantonsbeitrag an die Restaurierung in Folge der
+Unterschutzstellung den Betrag von Fr. 200 000.– nicht übersteigen wird
+und die Standortgemeinde damit einverstanden ist. *
 § 12
 Denkmalkommission – Organisation
 1
@@ -174,19 +183,19 @@ Das Amt für Denkmalpflege und Archäologie ist die kantonale Fachstelle
 für Denkmalpflege (Art. 25 Abs. 2 NHG) und hat namentlich folgende Aufgaben zu erfüllen: *
 a) Vorbereitung der Geschäfte zuhanden der zuständigen Behörden;
 b) Führung des kantonalen Verzeichnisses der geschützten Denkmäler;
-c) Inventarisation der schützenswerten Denkmäler und Führung des Inventars;
+4
+
+423.11
+c)
+
+Inventarisation der schützenswerten Denkmäler und Führung des Inventars;
 d) Überwachung des Denkmälerbestandes;
 e) Überwachung der Restaurierung von Denkmälern;
 f)
 Durchführung von archäologischen Boden- und Bauuntersuchungen
 sowie vorsorgliche Konservierung der archäologischen Funde;
 g) Antragstellung für vorsorgliche Schutzmassnahmen;
-4
-
-423.11
-h)
-
-Beratung von Behörden und Privatpersonen in allen Fragen des Denkmal- und Kulturgüterschutzes;
+h) Beratung von Behörden und Privatpersonen in allen Fragen des Denkmal- und Kulturgüterschutzes;
 i) * Durchführung von Kulturgüterschutzmassnahmen in Zusammenarbeit
 mit dem Amt für Zivilschutz und Militär;
 k) Öffentlichkeitsarbeit;
@@ -214,16 +223,15 @@ Die mit dem Vollzug dieses Gesetzes befassten Organe des Kantons und
 der Gemeinden sind befugt, schützenswerte oder geschützte Denkmäler zu
 besichtigen. Eigentümer und Besitzer der Denkmäler sind vorher zu benachrichtigen.
 
+5
+
+423.11
 3. Massnahmen
 § 17
 Forschung im Allgemeinen
 1
 Die Denkmäler sollen wissenschaftlich erforscht werden. Die Forschungsergebnisse sind zu publizieren. Eigentümer und Besitzer von Denkmälern
 haben Untersuchungen zu gestatten.
-
-5
-
-423.11
 § 18
 Archäologische Forschungen
 1
@@ -254,18 +262,17 @@ In den vom Zonenplan der Gemeinde bezeichneten Ortsbildschutzzonen
 sind die prägenden Bestandteile der Siedlungen und gestalteten Freiräume
 zu bewahren. Im Baubewilligungsverfahren für Bauten und Anlagen innerhalb der Schutzzonen wirkt das Amt für Denkmalpflege und Archäologie
 beratend mit.
+
+6
+
+423.11
 § 21
 Inventarisation der schützenswerten Denkmäler
 1
 Objekte, deren Schutz erwogen wird, sind im kantonalen Inventar der
 schützenswerten Denkmäler zu verzeichnen. Die Direktion des Innern unterrichtet den Eigentümer und die Standortgemeinde des Denkmals über die
 Aufnahme ins Inventar.
-
-6
-
-423.11
 2
-
 Beabsichtigt der Eigentümer eines inventarisierten Denkmals, irgendwelche Änderungen am Objekt vorzunehmen, hat er dies dem Bauamt der
 Standortgemeinde zuhanden des Amtes für Denkmalpflege und Archäologie
 mitzuteilen. Die Behörden der Standortgemeinde haben entsprechend Mitteilung zu machen, wenn sie sich mit Bauermittlungs- oder Baugesuchen
@@ -399,9 +406,10 @@ BGS 721.11 (Fassung gemäss § 75 Bst. b PBG)
 § 33
 Ersatzvornahme
 1
-Kommt der Eigentümer eines geschützten Denkmals seinen Verpflichtungen gemäss § 26 trotz Mahnung nicht nach, kann der Regierungsrat die Ersatzvornahme nach den Bestimmungen des Planungs- und Baugesetzes für
-den Kanton Zug1) zu Lasten des Eigentümers anordnen. Der Kanton hat für
-seine Forderungen und Schadenersatzansprüche ein gesetzliches Grundpfandrecht im Sinne von § 137 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch2).
+Kommt der Eigentümer eines geschützten Denkmals seinen Verpflichtungen gemäss § 26 trotz Mahnung nicht nach, kann der Regierungsrat die
+Ersatzvornahme nach den Bestimmungen des Planungs- und Baugesetzes
+für den Kanton Zug1) zu Lasten des Eigentümers anordnen. Der Kanton hat
+für seine Forderungen und Schadenersatzansprüche ein gesetzliches Grundpfandrecht im Sinne von § 137 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch2).
 
 4. Finanzielle Leistungen
 § 34
@@ -461,7 +469,7 @@ bewilligen, wenn sie pro Objekt und Grabung 2 Mio. Franken übersteigen.
 Rechtsschutz
 1
 Ein nach diesem Gesetz getroffener behördlicher Entscheid kann von den
-Parteien gemäss Verwaltungsrechtspflegegesetz2) mit Beschwerden an den
+Parteien gemäss Verwaltungsrechtspflegegesetz 2) mit Beschwerden an den
 Regierungsrat bzw. an das Verwaltungsgericht weitergezogen werden.
 2
 Das Beschwerderecht gegen Entscheide des Regierungsrates im Verfahren
@@ -480,7 +488,8 @@ BGS 162.1
 § 40
 Strafbestimmung
 1
-Wer eine in diesem Gesetz angeordnete Meldepflicht verletzt, wer ein Verbot missachtet, das der Regierungsrat gestützt auf dieses Gesetz erlassen
+Wer eine in diesem Gesetz angeordnete Meldepflicht verletzt, wer ein
+Verbot missachtet, das der Regierungsrat gestützt auf dieses Gesetz erlassen
 hat, wer eine bei der Gewährung eines Beitrages an die Erhaltung oder Instandstellung eines geschützten Denkmals gestellte Bedingung nicht erfüllt,
 wird nach § 8 des Polizeistrafgesetzes1) bestraft. Die Bestrafung gemäss
 dem Bundesgesetz über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 19662) bleibt vorbehalten.
@@ -539,6 +548,7 @@ Kantonsverfassung auf den 1. Januar 1991 in Kraft.
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+26.04.1990
 23.11.1999
 23.11.1999
 02.06.2005
@@ -553,10 +563,12 @@ Beschluss
 28.08.2008
 30.06.2011
 27.10.2011
+29.03.2012
 
 14
 
 Inkrafttreten
+01.01.1991
 01.01.2000
 01.01.2000
 01.01.2006
@@ -571,8 +583,10 @@ Inkrafttreten
 01.01.2009
 01.01.2012
 01.01.2012
+01.01.2013
 
 Element
+Erlass
 § 11 Abs. 3
 § 25 Abs. 3
 § 34 Abs. 2
@@ -587,8 +601,10 @@ Element
 § 25 Abs. 1, a)
 § 6 Abs. 1
 § 27
+§ 5a
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -603,8 +619,10 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
 
 GS Fundstelle
+GS 23, 545
 GS 26, 471
 GS 26, 471
 GS 28, 415
@@ -619,13 +637,16 @@ GS 29, 925
 GS 29, 925
 GS 31, 221
 GS 31, 377
+GS 31, 507
 
 423.11
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
 § 2 Abs. 1
 § 4 Abs. 1
+§ 5a
 § 6 Abs. 1
 § 10 Abs. 2
 § 10 Abs. 3
@@ -640,8 +661,10 @@ Element
 § 34 Abs. 2
 
 Beschluss
+26.04.1990
 28.08.2008
 28.08.2008
+29.03.2012
 30.06.2011
 05.07.2007
 05.07.2007
@@ -656,8 +679,10 @@ Beschluss
 02.06.2005
 
 Inkrafttreten
+01.01.1991
 01.01.2009
 01.01.2009
+01.01.2013
 01.01.2012
 01.01.2008
 01.01.2008
@@ -672,8 +697,10 @@ Inkrafttreten
 01.01.2006
 
 Änderung
+Erstfassung
 geändert
 geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -688,8 +715,10 @@ geändert
 geändert
 
 GS Fundstelle
+GS 23, 545
 GS 29, 925
 GS 29, 925
+GS 31, 507
 GS 31, 221
 GS 29, 332
 GS 29, 332
