@@ -4,8 +4,8 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Ordinanza del 13 maggio 2009 che istituisce provvedimenti nei confronti della Somalia"
 lang: "it"
-version: "2012-09-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20120911/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20120911-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Somalia
 
 946.231.169.4
 
-del 13 maggio 2009 (Stato 11 settembre 2012)
+del 13 maggio 2009 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb)
@@ -261,7 +261,7 @@ illegale) dell’interessato
 alt. Location: indirizzo alternativo
 5
 
-Nuovo testo giusta il n. I dell’O del DFE del 7 set. 2012, in vigore dall’11 set. 2012
+Nuovo testo giusta il n. I dell’O del DEFR del 7 set. 2012, in vigore dall’11 set. 2012
 (RU 2012 4863).
 
 5

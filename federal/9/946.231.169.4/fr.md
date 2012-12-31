@@ -4,15 +4,15 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Ordonnance du 13 mai 2009 instituant des mesures à l'encontre de la Somalie"
 lang: "fr"
-version: "2012-09-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20120911/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20120911-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.169.4
 Ordonnance
 instituant des mesures à l’encontre de la Somalie
-du 13 mai 2009 (Etat le 11 septembre 2012)
+du 13 mai 2009 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -257,7 +257,7 @@ illégale) de l’intéressé
 alt. Location: adresse alternative
 5
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 7 sept. 2012, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 7 sept. 2012, en vigueur depuis le
 11 sept. 2012 (RO 2012 4863).
 
 5
