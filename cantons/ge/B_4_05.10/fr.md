@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2012-11-14"
-source: "https://www.lexfind.ch/tolv/169779/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/169780/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -169,7 +169,13 @@ a) le secrétariat général, qui comprend :
 2° les finances,
 3° les systèmes d'information, de la logistique et de l'organisation,
 4° les archives et la gestion de l'information documentaire,
-5° le contrôle interne;
+5° le contrôle interne,
+6° les Archives d'Etat de Genève, (21)
+7° le bureau de la Genève internationale, (21)
+8° le bureau de la solidarité internationale, (21)
+9° le bureau de l'intégration des étrangers, (21)
+10° le bureau de la promotion de l'égalité entre femmes et hommes, (21)
+11° le bureau des violences domestiques; (21)
 b) le corps de police, qui comprend :
 1° la police judiciaire,
 2° la gendarmerie,
@@ -180,13 +186,20 @@ b) le corps de police, qui comprend :
 7° les services généraux,
 8° le service de presse,
 9° le service des contraventions,
-10° le personnel administratif rattaché aux divers services de police;
-c) l’office cantonal des automobiles et de la navigation;
-d) l'office pénitentiaire, qui comprend :
-1° la prison de Champ-Dollon,
-2° le service des établissements de détention et des peines alternatives,
-3° le service de l'application des peines et mesures,
-4° le service de probation et d'insertion;
+10° le personnel administratif rattaché aux divers services de police,
+11° le service cantonal des objets trouvés; (21)
+c) l'office cantonal des véhicules; (21)
+d) l'office cantonal de la détention, qui comprend :
+1° le service de l'application des peines et mesures,
+2° le service de probation et d'insertion,
+3° la prison de Champ-Dollon,
+4° l'établissement fermé de La Brenaz,
+5° l'établissement fermé de Favra,
+6° l'établissement de Riant-Parc,
+7° l'établissement de Villars,
+8° l'établissement ouvert Le Vallon,
+9° l'établissement ouvert de Montfleury,
+10° le centre éducatif de détention et d'observation de la Clairière; (21)
 e) l'office cantonal de la population, qui comprend :
 1° le service Suisses et gestion des données,
 2° le service étrangers,
@@ -194,23 +207,19 @@ e) l'office cantonal de la population, qui comprend :
 4° le service des passeports et de la nationalité,
 5° la direction cantonale de l'état civil,
 6° le service cantonal des naturalisations; (17)
-f) le service cantonal des objets trouvés;
-g) le service de l’énergie;(16)
-h) l'office des droits humains, qui comprend :
-1° le service pour la promotion de l'égalité entre homme et femme,
-2° le bureau de l'intégration des étrangers,
-3° le service de la solidarité internationale,
-4° le bureau du délégué aux violences domestiques;
-i) le bureau du délégué aux relations de la Genève internationale;
-j) les Archives d'Etat;
-k) le service des affaires militaires;
+f) (21)
+
+g) l'office cantonal de l'énergie; (21)
+h) (21)
+i) (21)
+j) (21)
+k) l'office cantonal de la protection de la population et des affaires militaires; (21)
 l) la direction générale des systèmes d’information; (16)
-m) le service de la sécurité civile. (16)
+m) (21)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) les Services industriels de Genève (SIG);
 b) (1)
 c) (1)
-
 d) les offices de l'état civil;
 e) l'état-major civil cantonal de la défense;
 f) le centre d'accueil pour la Genève internationale;
@@ -296,6 +305,7 @@ e) la direction générale de l’environnement, qui comprend :
 f) la direction générale de l'eau, qui comprend :
 1° le service de la planification de l'eau,
 2° le service de l'écologie de l'eau,
+
 3° le service de la renaturation des cours d'eau;
 g) la direction générale de la nature et du paysage, qui comprend :
 1° la direction de la biodiversité,
@@ -309,7 +319,6 @@ h) la direction générale de l'agriculture, qui comprend :
 a) les Transports publics genevois (TPG);
 b) la Fondation des parkings (FP);
 c) l'office de promotion des produits agricoles de Genève (OPAGE);
-
 d) la Fondation pour les zones agricoles spéciales. (16)
 Art. 8 Solidarité et emploi (DSE)
 1 Le département de la solidarité et de l'emploi comprend :
@@ -376,13 +385,9 @@ b) Genève Tourisme & Congrès; (16)
 c) la Fondation d'aide aux entreprises (FAE);
 d) la Fondation pour les terrains industriels de Genève (FTI);
 e) l'Office pour la promotion de l'industrie et des technologies (OPI);
-f) la Fondation des services d'aide et de soins à domicile (FSASD);
+f) l’Institution de maintien, d’aide et de soins à domicile (IMAD) (22);
 g) les Hôpitaux universitaires de Genève (HUG);
 h) les cliniques genevoises de Joli-Mont et de Montana. (3)
-3 Les organismes suivants sont rattachés administrativement au département,
-soit pour lui à la direction générale de la santé :
-a) la commission de surveillance des professions de la santé et des droits des patients;
-b) (1)
 Art. 10 Rectifications de dénominations
 La chancellerie d’Etat modifie la dénomination des départements et services de l’administration cantonale dans les lois et règlements qui les citent.
 Art. 11 Clause abrogatoire
@@ -447,10 +452,18 @@ Entrée en vigueur
 21.08.2012
 21.08.2012
 07.11.2012
+12.12.2012
+19.12.2012
 
 29.08.2012
 29.08.2012
 14.11.2012
+01.01.2013
+01.01.2013
+
+01.01.2013
+
+01.01.2013
 
 Modifications :
 1. n.t. : 2/1a 1°;
@@ -477,3 +490,8 @@ a. : 3/2c, 6/1f, 6/1g, 6/1h
 17. n.t. : 5/1e
 18. n.t. : 6/1d
 19. n.t. : 7/1e 3°, 7/1e 4°
+20. a. : 9/3
+21. n. : 5/1a 6°, 5/1a 7°, 5/1a 8°, 5/1a 9°, 5/1a 10°, 5/1a 11°, 5/1b 11°;
+n.t. : 5/1c, 5/1d, 5/1g, 5/1k;
+a. : 5/1f, 5/1h, 5/1i, 5/1j, 5/1m
+22. n.t. : rectification selon 7C/1, B 2 05 (9/2f)
