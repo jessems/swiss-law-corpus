@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.07"
 title: "Steuerverordnung Nr. 7: Auskünfte aus Steuerakten und Herausgabe von Steuerakten an Verwaltungsbehörden und Gerichte"
 lang: "de"
-version: "2011-02-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.07/versions/3411/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.07/versions/4048/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15762"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 7: Auskünfte aus Steuerakten und Herausgabe von Steuerakten an Verwaltungsbehörden und Gerichte
 
-Vom 01.07.1986 (Stand 01.02.2011)
+Vom 01.07.1986 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -59,22 +59,22 @@ beschliesst:
 - b)\* dem Departement für Bildung und Kultur[^5]
   -  zur Feststellung der Einkommensverhältnisse der Lehrer an staatlich subventionierten Schulen und Kindergärten;
   -  für den Vollzug des Gesetzes über Ausbildungsbeiträge vom 30. Juni 1985[^6];
-- c) dem Departement des Innern und den Oberämtern im Verfahren auf fürsorgerische Freiheitsentziehung (Einführungsgesetz zur fürsorgerischen Freiheitsentziehung vom 2. Dezember 1984[^7]);
+- c)\* …
 - d)\* den Strafverfolgungsbehörden zur Feststellung der wirtschaftlichen Verhältnisse des Beschuldigten für die richtige Strafzumessung sowie zur Feststellung von strafbaren Handlungen, die von Amtes wegen verfolgt werden (Offizialdelikte);
 - e)\* den Polizeiorganen zur Durchführung von polizeilichen Abklärungen und Ermittlungen im gleichen Rahmen wie den Strafverfolgungsbehörden gemäss Buchstabe d, ausserdem zur Feststellung der Personalien von Grundeigentümern;
 - f)\* dem Amt für Landwirtschaft zum Vollzug der Landwirtschaftsgesetzgebung;
-- g)\* den zuständigen Behörden für die Festlegung, Änderung, Sicherstellung, Auszahlung und Rückforderung von Sozialleistungen gemäss Sozialgesetz[^8] (§ 2 Abs. 1 und § 18 Abs. 2 SG);
-- h)\* den vormundschaftlichen Behörden und den von diesen beauftragten Polizeiorganen, soweit sie Tatsachen von Amtes wegen feststellen müssen;
+- g)\* den zuständigen Behörden für die Festlegung, Änderung, Sicherstellung, Auszahlung und Rückforderung von Sozialleistungen gemäss Sozialgesetz[^7] (§ 2 Abs. 1 und § 18 Abs. 2 SG);
+- h)\* den Kindes- und Erwachsenenschutzbehörden;
 - i)\* …
 - k) den zuständigen Gemeindebehörden zur Festsetzung von Elternbeiträgen
   -  an die Kosten der schulzahnärztlichen Behandlung nach dem staatlich genehmigten Regulativ;
   -  an die Kosten von Einrichtungen und Veranstaltungen der Schule wie Musikunterricht, Klassen- und Ferienlager.
-- l)\* dem Finanzdepartement für Abklärungen über den Rückforderungsanspruch des Staates aus unentgeltlicher Rechtspflege und unentgeltlichem Rechtsbeistand (Art. 123 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^9] i.V.m. § 12 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung vom 10. März 2010[^10]);
-- m)\* den Betreibungs- und Konkursämtern beim Pfändungsvollzug (Art. 91 Abs. 5 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889, SchKG[^11] und zur Feststellung der Konkursmasse (Art. 222 Abs. 5 SchKG);
+- l)\* dem Finanzdepartement für Abklärungen über den Rückforderungsanspruch des Staates aus unentgeltlicher Rechtspflege und unentgeltlichem Rechtsbeistand (Art. 123 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^8] i.V.m. § 12 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung vom 10. März 2010[^9]);
+- m)\* den Betreibungs- und Konkursämtern beim Pfändungsvollzug (Art. 91 Abs. 5 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889, SchKG[^10] und zur Feststellung der Konkursmasse (Art. 222 Abs. 5 SchKG);
 - n)\* dem Departement des Innern (Amt für öffentliche Sicherheit) zur Bemessung der Gebühren nach dem Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken vom 9. Juni 1996;
 - o)\* den Behörden, die für die Aufsicht über Stiftungen und Einrichtungen der beruflichen Vorsorge zuständig sind, zur Ausübung dieser Aufsicht.
 - p)\* dem Amt für Umwelt zur Feststellung der Eigentümeradressen von Grundstücken an Standorten, die durch Abfälle belastet sein können.
-- q)\* den Jugendstrafbehörden für die Festsetzung des Elternbeitrags an die Kosten von Massnahmen (Art. 45 Abs. 5 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009[^12] i.V.m. § 37 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung vom 10. März 2010[^13]);
+- q)\* den Jugendstrafbehörden für die Festsetzung des Elternbeitrags an die Kosten von Massnahmen (Art. 45 Abs. 5 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009[^11] i.V.m. § 37 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung vom 10. März 2010[^12]);
 - r)\* der Motorfahrzeugkontrolle zur Abklärung der Personalien und Adressen von Motorfahrzeughaltern.
 
 <sup>2</sup> Die in Absatz 1 genannten Behörden dürfen Auskünfte aus Steuerakten verlangen, soweit diese für die Erfüllung ihrer Aufgaben erforderlich sind.
@@ -89,7 +89,7 @@ beschliesst:
 
 - a) in Verfahren des Verwaltungsgerichtes, des Versicherungsgerichtes, des kantonalen Steuergerichtes und der kantonalen Schätzungskommission;
 - b)\* in Strafprozessen über strafbare Handlungen, die von Amtes wegen verfolgt werden (Offizialdelikte), in anderen Strafprozessen nur zur Feststellung der wirtschaftlichen Verhältnisse des Beschuldigten für die richtige Strafzumessung oder mit besonderer Ermächtigung des Regierungsrates
-- c) in Zivilprozessen, in denen der Richter die massgebenden Tatsachen von Amtes wegen feststellen muss (Offizialmaxime), wie Prozesse über Ehescheidung, Vaterschaft, Entmündigung, in andern Zivilprozessen nur, wenn der Steuerpflichtige die Auskunft oder die Edition selbst beantragt hat oder damit einverstanden ist;
+- c)\* in Zivilprozessen, in denen der Richter die massgebenden Tatsachen von Amtes wegen feststellen muss (Offizialmaxime), wie Prozesse über Ehescheidung, Vaterschaft, Kinderunterhalt, in andern Zivilprozessen nur, wenn der Steuerpflichtige die Auskunft oder die Edition selbst beantragt hat oder damit einverstanden ist;
 - d)\* in Prozessen über den Pfändungsvollzug (§ 91 Abs. 5 SchKG) oder über die Feststellung der Konkursmasse (§ 222 Abs. 5 SchKG).
 
 ###### § 7\* 2. Aussagen vor Gericht
@@ -117,10 +117,10 @@ beschliesst:
 <sup>1</sup> Verwaltungsbehörden und Gerichten können die für die Erfüllung ihrer Aufgaben erforderlichen Auskünfte aus Steuerakten mittels eines elektronischen Abrufverfahrens aus den Datenbanken des Steueramtes erteilt werden. Berechtigt sind:
 
 - a) das Amt für Finanzen für die Bewirtschaftung von Verlustscheinen;
-- b) das Amt für soziale Sicherheit für die Abklärung der wirtschaftlichen Verhältnisse im Zusammenhang mit
+- b)\* das Amt für soziale Sicherheit und die Oberämter für die Abklärung der wirtschaftlichen Verhältnisse im Zusammenhang mit
   -  der Ausrichtung und Rückerstattung von Sozialhilfeleistungen und Pflegekostenbeiträgen,
   -  der Inanspruchnahme der Verwandtenunterstützungspflicht,
-  -  der Ausrichtung und Rückforderung von Genugtuung und Entschädigung nach Opferhilfegesetz[^14],
+  -  der Ausrichtung und Rückforderung von Genugtuung und Entschädigung nach Opferhilfegesetz[^13],
   -  der Ausrichtung und dem Inkasso von Alimentenbevorschussungen,
   -  der Bewirtschaftung von Verlustscheinen in Zusammenhang mit diesen Aufgaben;
 - c) die Ausgleichskasse des Kantons Solothurn zur Abklärung der wirtschaftlichen Verhältnisse im Zusammenhang mit
@@ -135,10 +135,11 @@ beschliesst:
   -  die Strafzumessung;
 - f) das Amt für Landwirtschaft zur Abklärung der Personalien beim Vollzug der Landwirtschaftsgesetzgebung;
 - g) die Kantonspolizei für die Feststellung der Personalien von Grundeigentümern in Ernstfalleinsätzen und für die Aufklärung von Straftaten;
-- h) das Amt für Umwelt für die Feststellung der Eigentümeradressen von Grundstücken an Standorten, die durch Abfälle belastet sein können.
-- i)\* dem Departement für Bildung und Kultur für den Vollzug des Gesetzes über Ausbildungsbeiträge vom 30. Juni 1985[^15];
-- j)\* der Motorfahrzeugkontrolle zur Abklärung der Personalien und Adressen.
-- k)\* die Zentrale Gerichtskasse zur Abklärung der Personalien für den Vollzug von Gerichtskosten, Geldstrafen und Bussen.
+- h)\* das Amt für Umwelt für die Feststellung der Eigentümeradressen von Grundstücken an Standorten, die durch Abfälle belastet sein können;
+- i)\* dem Departement für Bildung und Kultur für den Vollzug des Gesetzes über Ausbildungsbeiträge vom 30. Juni 1985[^14];
+- j)\* der Motorfahrzeugkontrolle zur Abklärung der Personalien und Adressen;
+- k)\* die Zentrale Gerichtskasse zur Abklärung der Personalien für den Vollzug von Gerichtskosten, Geldstrafen und Bussen;
+- l)\* die Kindes- und Erwachsenenschutzbehörde zur Abklärung der wirtschaftlichen Verhältnisse einer schutzbedürftigen Person sowie zur Ermittlung von Unterhaltsbeiträgen.
 
 <sup>2</sup> Das Steueramt und die berechtigte Verwaltungsbehörde oder das berechtigte Gericht stellen sicher, dass die berechtigte Stelle nur auf jene Daten Zugriff erhält, die sie zur Erfüllung der in Absatz 1 genannten Aufgaben benötigt, und dass der Zugriff an nicht mehr Arbeitsplätzen als erforderlich ermöglicht wird. Die Zugriffe sind zu protokollieren.
 
@@ -156,10 +157,10 @@ beschliesst:
 
 <sup>1</sup> Mit dem Inkrafttreten dieser Verordnung sind alle ihr widersprechenden Bestimmungen aufgehoben, insbesondere
 
-- a) die Verordnung über die Herausgabe von Steuerakten an Gerichts- und Verwaltungsbehörden und über die Aussagen vor Gericht von Steuerfunktionären (Steuerweisung Nr. 7) vom 26. Dezember 1961[^16];
-- b) der Regierungsratsbeschluss über Einsichtnahme in Steuerakten durch die Ausgleichskasse des Kantons vom 4. Mai 1962[^17];
-- c) der Regierungsratsbeschluss über Einsichtnahme in Steuerakten durch die Schweizerische Unfallversicherungsanstalt, Kreisagentur Aarau, vom 24. Mai 1974[^18];
-- d) der Regierungsratsbeschluss über Einsichtnahme in Steuerakten in verwaltungsgerichtlichen Verfahren vom 4. November 1977[^19].
+- a) die Verordnung über die Herausgabe von Steuerakten an Gerichts- und Verwaltungsbehörden und über die Aussagen vor Gericht von Steuerfunktionären (Steuerweisung Nr. 7) vom 26. Dezember 1961[^15];
+- b) der Regierungsratsbeschluss über Einsichtnahme in Steuerakten durch die Ausgleichskasse des Kantons vom 4. Mai 1962[^16];
+- c) der Regierungsratsbeschluss über Einsichtnahme in Steuerakten durch die Schweizerische Unfallversicherungsanstalt, Kreisagentur Aarau, vom 24. Mai 1974[^17];
+- d) der Regierungsratsbeschluss über Einsichtnahme in Steuerakten in verwaltungsgerichtlichen Verfahren vom 4. November 1977[^18].
 
 ###### § 11 2. Inkrafttreten
 
@@ -197,6 +198,14 @@ GS 90, 494
 | 24.08.2009 | 01.01.2010 | § 9<sup>bis</sup> Abs. 1, k) | eingefügt | - |
 | 09.11.2010 | 01.02.2011 | § 5 Abs. 1, l) | geändert | - |
 | 09.11.2010 | 01.02.2011 | § 5 Abs. 1, q) | geändert | - |
+| 03.09.2012 | 01.01.2013 | § 5 Abs. 1, c) | aufgehoben | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 5 Abs. 1, h) | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 6 Abs. 1, c) | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 9<sup>bis</sup> Abs. 1, b) | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 9<sup>bis</sup> Abs. 1, h) | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 9<sup>bis</sup> Abs. 1, j) | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 9<sup>bis</sup> Abs. 1, k) | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 9<sup>bis</sup> Abs. 1, l) | eingefügt | GS 2012, 55 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -205,11 +214,13 @@ GS 90, 494
 | Erlass | 01.07.1986 | 01.01.1986 | Erstfassung | GS 90, 494 |
 | § 4 Abs. 2 | 21.04.1998 | 01.07.1998 | geändert | - |
 | § 5 Abs. 1, b) | 03.09.1996 | 01.01.1997 | geändert | - |
+| § 5 Abs. 1, c) | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 55 |
 | § 5 Abs. 1, d) | 28.03.1995 | 01.01.1995 | geändert | - |
 | § 5 Abs. 1, e) | 26.09.2006 | 01.01.2007 | geändert | - |
 | § 5 Abs. 1, f) | 26.09.2006 | 01.01.2007 | geändert | - |
 | § 5 Abs. 1, g) | 24.08.2009 | 01.01.2010 | geändert | - |
 | § 5 Abs. 1, h) | 24.08.2009 | 01.01.2010 | geändert | - |
+| § 5 Abs. 1, h) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 5 Abs. 1, i) | 24.08.2009 | 01.01.2010 | aufgehoben | - |
 | § 5 Abs. 1, l) | 09.11.2010 | 01.02.2011 | geändert | - |
 | § 5 Abs. 1, m) | 03.09.1996 | 01.01.1997 | eingefügt | - |
@@ -220,12 +231,18 @@ GS 90, 494
 | § 5 Abs. 1, r) | 29.10.2007 | 01.01.2008 | eingefügt | - |
 | § 5<sup>bis</sup> | 26.09.2006 | 01.01.2007 | aufgehoben | - |
 | § 6 Abs. 1, b) | 28.03.1995 | 01.01.1995 | geändert | - |
+| § 6 Abs. 1, c) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 6 Abs. 1, d) | 03.09.1996 | 01.01.1997 | eingefügt | - |
 | § 7 | 03.09.1996 | 01.01.1997 | totalrevidiert | - |
 | § 9<sup>bis</sup> | 26.09.2006 | 01.01.2007 | totalrevidiert | - |
+| § 9<sup>bis</sup> Abs. 1, b) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
+| § 9<sup>bis</sup> Abs. 1, h) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 9<sup>bis</sup> Abs. 1, i) | 29.10.2007 | 01.01.2008 | eingefügt | - |
 | § 9<sup>bis</sup> Abs. 1, j) | 29.10.2007 | 01.01.2008 | eingefügt | - |
+| § 9<sup>bis</sup> Abs. 1, j) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 9<sup>bis</sup> Abs. 1, k) | 24.08.2009 | 01.01.2010 | eingefügt | - |
+| § 9<sup>bis</sup> Abs. 1, k) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
+| § 9<sup>bis</sup> Abs. 1, l) | 03.09.2012 | 01.01.2013 | eingefügt | GS 2012, 55 |
 | Titel 4<sup>bis</sup> | 19.10.1998 | 01.01.1999 | eingefügt | - |
 | § 9<sup>ter</sup> | 26.09.2006 | 01.01.2007 | eingefügt | - |
 
@@ -235,16 +252,15 @@ GS 90, 494
 [^4]: Neue Departementsbezeichnung ab 1. August 2000.
 [^5]: Neue Departementsbezeichnung ab 1. August 2000.
 [^6]: BGS 419.11.
-[^7]: BGS 212.233.1.
-[^8]: BGS 831.1.
-[^9]: SR 272.
-[^10]: BGS 221.2.
-[^11]: SR 281.1.
-[^12]: SR 312.1.
-[^13]: BGS 321.3.
-[^14]: SR 312.5.
-[^15]: BGS 419.11.
-[^16]: GS 82, 182.
-[^17]: GS 82, 262.
-[^18]: Nicht publiziert.
-[^19]: GS 87, 351.
+[^7]: BGS 831.1.
+[^8]: SR 272.
+[^9]: BGS 221.2.
+[^10]: SR 281.1.
+[^11]: SR 312.1.
+[^12]: BGS 321.3.
+[^13]: SR 312.5.
+[^14]: BGS 419.11.
+[^15]: GS 82, 182.
+[^16]: GS 82, 262.
+[^17]: Nicht publiziert.
+[^18]: GS 87, 351.
