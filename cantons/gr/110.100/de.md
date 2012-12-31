@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50679/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/50682/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ und Amtssprachen des Kantons.
 1) B vom 15. Januar 2002, 479; GRP 2002/2003; 216 und 346 (1. Lesung) und 464
 
 und 690 (2. Lesung); Gewährleistung vom 15. Juni 2004, BBL 2004, 3643
-1.01.2011
+01.01.2013
 
 1
 
@@ -115,7 +115,7 @@ und der für die Schweiz verbindlichen internationalen Abkommen gewährleistet.
 Art. 8
 Die Verfahrensgarantien und der Rechtsschutz sind im Rahmen der Bundesverfassung und der für die Schweiz verbindlichen internationalen Abkommen gewährleistet.
 
-1.01.2011
+01.01.2013
 
 Kantonsverfassung
 
@@ -133,9 +133,10 @@ Art. 9
 1
 Das Stimm- und Wahlrecht steht allen Schweizerbürgerinnen und -bür- Stimm- und
 gern zu, die das 18. Lebensjahr zurückgelegt haben und im Kanton wohnen. Wahlrecht
-2
-Wegen Geistesschwäche oder Geisteskrankheit Entmündigte sind nicht
-stimm- und wahlberechtigt.
+2 1)
+Vom Stimm- und Wahlrecht ausgeschlossen sind Personen, die wegen
+dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen
+oder durch eine vorsorgebeauftragte Person vertreten werden.
 3
 Das Gesetz regelt das Stimm- und Wahlrecht der Auslandschweizerinnen
 und Auslandschweizer in kantonalen Angelegenheiten.
@@ -162,8 +163,11 @@ Stellvertreter;
 7. die Mitglieder der Gemeindebehörden nach Massgabe der Gesetzgebung;
 8. weitere Behörden, Amtsträgerinnen und Amtsträger nach Massgabe
 der Gesetzgebung.
+1) Fassung gemäss Volksbeschluss vom 11. März 2012; B vom 20. September
 
-1.01.2011
+2011, 1009; GRP 2011/2012, 480; mit RB vom 11. Dezember 2012 auf den 1.
+Januar 2013 in Kraft gesetzt.
+01.01.2013
 
 3
 
@@ -227,7 +231,7 @@ Der Grosse Rat kann jeder Initiative einen Gegenvorschlag gegenüberstellen.
 3
 Die Abstimmungen über die Initiative und den Gegenvorschlag finden
 gleichzeitig statt.
-1.01.2011
+01.01.2013
 
 Kantonsverfassung
 
@@ -278,7 +282,7 @@ Art. 19
 Der Grosse Rat kann Volksabstimmungen über Grundsatzfragen be- Grundsatzfragen
 und Varianten
 schliessen.
-1.01.2011
+01.01.2013
 
 5
 
@@ -351,7 +355,7 @@ angehören.
 
 6
 
-1.01.2011
+01.01.2013
 
 Kantonsverfassung
 
@@ -405,7 +409,7 @@ Die Wahl erfolgt nach dem Mehrheitswahlverfahren.
 3
 Die Kreise bilden die Wahlkreise.
 
-1.01.2011
+01.01.2013
 
 Zusammensetzung und Wahl
 
@@ -466,7 +470,7 @@ kantonalen Verwaltung.
 Die Gültigkeit der Gesetze kann befristet werden. Vor der Verlängerung
 sind die Gesetze auf ihre Wirksamkeit zu prüfen.
 
-1.01.2011
+01.01.2013
 
 Kantonsverfassung
 
@@ -524,7 +528,7 @@ Der Grosse Rat wählt:
 
 93; GRP 2004/05, 137; mit RB vom 14. Dezember 2004 auf den 1. Januar 2005
 in Kraft gesetzt; Gewährleistung vom 6. Oktober 2005, BBL 2005, 5995.
-1.01.2011
+01.01.2013
 
 9
 
@@ -597,7 +601,7 @@ Grossen Rates.
 4
 Sie vertritt den Kanton nach innen und nach aussen.
 
-1.01.2011
+01.01.2013
 
 Kantonsverfassung
 
@@ -650,7 +654,7 @@ oder Beschlüsse fassen, um eingetretenen oder unmittelbar drohenden e Lagen
 schwerwiegenden Störungen der öffentlichen Sicherheit sowie sozialen
 Notständen zu begegnen.
 
-1.01.2011
+01.01.2013
 
 11
 
@@ -710,7 +714,7 @@ Vollamtlichen Mitgliedern einer richterlichen Behörde ist jede Nebenbeschäftig
 
 12
 
-1.01.2011
+01.01.2013
 
 Kantonsverfassung
 
@@ -759,7 +763,7 @@ Zivil- und Strafgerichtsbarkeit
 2) Aufgehoben gemäss Volksbeschluss vom 17. Mai 2009; B vom 19. August 2008,
 453; GRP 2008/2009, 547; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011
 in Kraft gesetzt; Gewährleistung vom 8. Juni 2010, BBL 2010, 4365
-1.01.2011
+01.01.2013
 
 13
 
@@ -822,7 +826,7 @@ Die Einreichung einer Standesinitiative kann auch mit einer Volksinitiative verl
 
 14
 
-1.01.2011
+01.01.2013
 
 Kantonsverfassung
 
@@ -881,7 +885,7 @@ Zusammenarbeit
 Erfüllung ihrer Aufgaben sicherzustellen.
 und Zusammenschluss
 
-1.01.2011
+01.01.2013
 
 15
 
@@ -948,7 +952,7 @@ Der Kanton ist in folgende Bezirke und Kreise gegliedert:
 6. Landquart (Kreise Fünf Dörfer und Maienfeld);
 7. Maloja (Kreise Bregaglia und Oberengadin);
 8. Moesa (Kreise Calanca, Mesocco und Roveredo);
-1.01.2011
+01.01.2013
 
 Kantonsverfassung
 
@@ -1005,20 +1009,21 @@ Art. 73
 Organe
 Die obligatorischen Organe der Kreise und Regionalverbände sind:
 1. die Gesamtheit der Stimmberechtigten, welche ihre politischen Rechte an der Urne oder an der Landsgemeinde ausüben;
-1.01.2011
+01.01.2013
 
 17
 
 110.100
 
 Kantonsverfassung
+2.
+
 der Kreisrat beziehungsweise die Delegierten des Regionalverbandes;
 3. die Präsidentin oder der Präsident des Kreises beziehungsweise des
 Regionalverbandes;
 4. weitere Organe nach Massgabe der Gesetzgebung.
 2
 Das Gesetz stellt sicher, dass Kreise und Regionalverbände die politischen Rechte gewährleisten.
-2.
 
 Aufsicht
 
@@ -1071,7 +1076,7 @@ ist soweit als möglich anzustreben.
 Art. 77
 Der Kanton erfüllt öffentliche Aufgaben dezentral, wenn insbesondere die
 Art der Aufgabe, wirtschaftlicher Mitteleinsatz oder wirksame Aufgabenerfüllung es ermöglichen.
-1.01.2011
+01.01.2013
 
 Kantonsverfassung
 
@@ -1129,7 +1134,7 @@ mit Energie, deren sparsame und rationelle Verwendung sowie die Nutzung erneuerb
 Sie sorgen für eine bedarfsgerechte, umweltschonende und wirtschaftliche Verkehrsordnung und fördern den öffentlichen Verkehr.
 1
 
-1.01.2011
+01.01.2013
 
 19
 
@@ -1198,7 +1203,7 @@ Kanton und Gemeinden sorgen für ausreichende Betreuung, Unterstützung und Eing
 Sie fördern die soziale und berufliche Eingliederung von Menschen, die
 wegen einer Behinderung, einer Krankheit oder aus anderen Gründen benachteiligt sind.
 
-1.01.2011
+01.01.2013
 
 Kantonsverfassung
 
@@ -1250,7 +1255,7 @@ Kanton und Gemeinden unterstützen die sinnvolle Freizeitgestaltung, die Freizei
 und Sport
 Jugendarbeit und den Sport.
 
-1.01.2011
+01.01.2013
 
 21
 
@@ -1318,7 +1323,7 @@ Der Kanton stellt den Finanzausgleich sicher.
 Durch den Finanzausgleich werden ausgewogene Verhältnisse in der
 Steuerbelastung und in den Leistungen der Gemeinden und Regionen angestrebt.
 
-1.01.2011
+01.01.2013
 
 Kantonsverfassung
 
@@ -1375,7 +1380,7 @@ Teilrevision
 Eine Teilrevision kann eine einzelne Bestimmung oder mehrere sachlich
 zusammenhängende Bestimmungen umfassen.
 
-1.01.2011
+01.01.2013
 
 23
 
@@ -1437,7 +1442,7 @@ vorsieht, den Präsidenten der Kreisgemeinden.
 
 24
 
-1.01.2011
+01.01.2013
 
 Kantonsverfassung
 
@@ -1483,7 +1488,7 @@ Erlass entsprechender gesetzlicher Bestimmungen der Bewilligung der
 Justizkommission des Grossen Rates für jegliches Ausüben einer Nebenbeschäftigung. Diese Tätigkeiten dürfen die uneingeschränkte Erfüllung
 1
 
-1.01.2011
+01.01.2013
 
 25
 
@@ -1521,4 +1526,4 @@ im Sinne der Verfassung sind, werden bis 31. Dezember 2006 wie Regionalverbände
 Dem Vorstand der Regionalverbände obliegt es, den zuständigen Organen und Gemeinden bis 31. Dezember 2004 Vorschläge für die künftige
 Ausgestaltung eines Regionalverbandes zu unterbreiten.
 
-1.01.2011
+01.01.2013
