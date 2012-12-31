@@ -3,18 +3,20 @@ jurisdiction: "ZG"
 number: "844.4"
 title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/114250/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/114267/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21040"
 format: "pdf"
 ---
+
+Kanton Zug
 
 844.4
 
 Einführungsgesetz zum Bundesgesetz über die
 Familienzulagen
 (FamZG)
-Vom 30. April 2009 (Stand 1. Januar 2009)
+Vom 30. April 2009 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 in Ausführung des Bundesgesetzes über die Familienzulagen vom 24. März
@@ -52,11 +54,11 @@ GS 30, 215
 § 3
 Kassenzugehörigkeit
 1
-Der Familienausgleichskasse Zug werden alle Arbeitgeber angeschlossen,
-die nicht einer anderen von einer AHV-Ausgleichskasse geführten Familienausgleichskasse angehören. Nichterwerbstätige werden bei der Familienausgleichskasse Zug angeschlossen.
+Gehört der Arbeitgeber oder die bzw. der Selbstständigerwerbende einer
+AHV-Ausgleichskasse gemäss Art. 64 AHVG an und führt diese Kasse eine
+Familienausgleichskasse, hat sie bzw. er sich dieser Familienausgleichskasse anzuschliessen. *
 2
-Der Anschluss der Arbeitgeber an eine andere Familienausgleichskasse ist
-nur dann möglich, wenn gleichzeitig eine Kassenzugehörigkeit gemäss Artikel 64 AHVG1) gegeben ist.
+Der Familienausgleichskasse Zug werden alle Arbeitgeber und Selbstständigerwerbenden angeschlossen, die nicht einer anderen von einer AHV-Ausgleichskasse geführten Familienausgleichskasse angehören. Nichterwerbstätige werden bei der Familienausgleichskasse Zug angeschlossen. *
 3
 Gemeinwesen sowie öffentliche Verwaltungen, Betriebe, Anstalten und
 übrige Körperschaften des öffentlichen Rechts werden der Familienausgleichskasse Zug angeschlossen.
@@ -84,11 +86,7 @@ Unter dem Namen «Familienausgleichskasse Zug» besteht eine kantonale
 Familienausgleichskasse als öffentlich-rechtliche Anstalt mit eigener
 Rechtspersönlichkeit. Ihre Führung ist der Ausgleichskasse Zug übertragen.
 
-1)
-
 2
-
-SR 831.10
 
 844.4
 2
@@ -96,12 +94,14 @@ SR 831.10
 Die Bestimmungen des Einführungsgesetzes zu den Bundesgesetzen über
 die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung1) kommen, soweit das vorliegende Gesetz keine besonderen Bestimmungen enthält, sinngemäss zur Anwendung.
 3
-Der Familienausgleichskasse Zug obliegt die Kontrolle über die Unterstellung der Arbeitgeber. Sie ist Verbindungsstelle bei internationalen Verhältnissen. Sie kann Abrechnungsstellen anerkennen.
+Der Familienausgleichskasse Zug obliegt die Kontrolle über die Unterstellung der Arbeitgeber und Selbstständigerwerbenden. Sie ist Verbindungsstelle bei internationalen Verhältnissen. Sie kann Abrechnungsstellen anerkennen. *
 § 6
 Andere Familienausgleichskassen
 1
 Andere Familienausgleichskassen gemäss § 3 Abs. 2 sind die von den
-AHV-Ausgleichskassen geführten Familienausgleichskassen.
+AHV-Ausgleichskassen geführten Familienausgleichkassen. Diese dürfen
+nicht ausschliesslich Arbeitgeber oder Selbstständigerwerbende aufnehmen
+und bilden eine jeweils einheitliche Solidargemeinschaft. *
 § 7
 Aufgaben und Pflichten der Arbeitgeber
 1
@@ -137,18 +137,25 @@ BGS 841.1
 844.4
 5. Finanzierung
 § 11
-Zulagen für Arbeitnehmerinnen und Arbeitnehmer
+Zulagen für Erwerbstätige *
 1
-Die Zulagen für die Arbeitnehmerinnen und Arbeitnehmer werden durch
-die diesem Gesetz unterstellten Arbeitgeber finanziert. Der Beitragssatz beträgt höchstens 3.0 Prozent des AHV-pflichtigen Einkommens.
+Die Zulagen für die Erwerbstätigen werden durch die diesem Gesetz unterstellten Arbeitgeber und die Selbstständigerwerbenden finanziert. Der Beitragssatz beträgt höchstens 3.0 Prozent des AHV-pflichtigen Einkommens. *
 2
 Die Familienausgleichskassen legen die Höhe des Beitragssatzes fest. Sie
-berücksichtigen dabei ihren Bedarf für die Familienzulagen, für die Äufnung der Schwankungsreserven, für die Deckung der Verwaltungskosten
-sowie für allfällige Zahlungen an den Lastenausgleich.
+dürfen für Arbeitgeber und Selbstständigerwerbende keine unterschiedlichen Beitragssätze festlegen. Sie berücksichtigen dabei ihren Bedarf für die
+Familienzulagen, für die Äufnung der Schwankungsreserven, für die Deckung der Verwaltungskosten sowie für allfällige Zahlungen an den Lastenausgleich. *
 3
 Der Regierungsrat legt den Beitragssatz für die Familienausgleichskasse
 Zug fest. Er berücksichtigt dabei eine angemessene Reserve, die grundsätzlich nicht unter einem halben und nicht über einem ganzen Jahresaufwand
 liegen soll.
+§ 11a *
+
+Ermittlung des massgebenden Einkommens bei
+Selbstständigerwerbenden
+1
+Das massgebende Einkommen aus selbstständiger Erwerbstätigkeit wird
+von den kantonalen Steuerbehörden analog der AHV-Gesetzgebung (Art. 9
+AHVG) ermittelt und den Familienausgleichskassen gemeldet.
 § 12
 
 Zulagen für Arbeitnehmerinnen und Arbeitnehmer nicht
@@ -165,14 +172,17 @@ Die Durchführungskosten trägt der Kanton.
 § 14
 Verwendung der Beiträge
 1
-Die Beiträge der Arbeitgeber sowie die Erträge aus Anlagen dürfen nur
-zur Finanzierung der Familienzulagen und zur Deckung der Verwaltungskosten verwendet werden.
-2
-Die Revisionsstelle der jeweiligen Familienausgleichskasse hat zu überprüfen, dass für die Durchführung des Gesetzes nur tatsächliche und angemessene Verwaltungskosten abgerechnet werden.
+Die Beiträge der Arbeitgeber und der Selbstständigerwerbenden sowie die
+Erträge aus Anlagen dürfen nur zur Finanzierung der Familienzulagen und
+zur Deckung der Verwaltungskosten verwendet werden. *
 
 4
 
 844.4
+2
+
+Die Revisionsstelle der jeweiligen Familienausgleichskasse hat zu überprüfen, dass für die Durchführung des Gesetzes nur tatsächliche und angemessene Verwaltungskosten abgerechnet werden.
+
 6. Lastenausgleich
 § 15
 Grundsatz
@@ -180,20 +190,19 @@ Grundsatz
 Die im Kanton tätigen Familienausgleichskassen beteiligen sich am Lastenausgleich.
 2
 Darin einbezogen werden die im Kanton Zug
-a) abgerechnete beitragspflichtige jährliche Lohnsumme und
-b) jährlich ausgerichteten Familienzulagen für Arbeitnehmerinnen und
-Arbeitnehmer.
+a) * abgerechnete beitragspflichtige jährliche Einkommenssumme und
+b) * jährlich ausgerichteten Familienzulagen für Erwerbstätige.
 § 16
 Berechnungsgrundlagen
 1
 Für den Lastenausgleich ist das Verhältnis zwischen dem durchschnittlichen Risikosatz aller am Lastenausgleich beteiligten Familienausgleichskassen und dem individuellen Risikosatz der einzelnen Familienausgleichskasse massgebend.
 2
 Der in Prozenten ausgedrückte durchschnittliche Risikoausgleichssatz bestimmt sich nach dem Quotienten aus dem Total der gemäss dem gesetzlichen Umfang geleisteten Familienzulagen aller Familienausgleichskassen
-über dem Total aller beitragspflichtigen Lohnsummen.
+über dem Total aller beitragspflichtigen Einkommenssummen. *
 3
 Der Risikosatz der einzelnen Familienausgleichskasse ergibt sich aus dem
 Verhältnis zwischen dem durchschnittlichen Risikosatz aller Familienausgleichskassen und dem Risikosatz der einzelnen Familienausgleichskasse
-auf Basis der von ihr ausbezahlten Familienzulagen über der beitragspflichtigen Lohnsumme.
+auf der Basis der von ihr ausbezahlten Familienzulagen über der beitragspflichtigen Einkommenssumme. *
 § 17
 Verfahren
 1
@@ -202,7 +211,8 @@ durchschnittlichen Risikosatz aller Familienausgleichskassen ab, so erhält
 oder zahlt sie einen Ausgleich im Betrag der Differenz dieser beiden Sätze.
 2
 Die Familienausgleichskasse Zug rechnet mit den Familienausgleichskassen ab. Diese haben ihr bis spätestens 31. März des folgenden Jahres die
-Angaben über die Lohnsummen sowie die ausbezahlten Zulagen auszuweisen.
+Angaben über die Einkommenssummen sowie die ausbezahlten Zulagen
+auszuweisen. *
 
 5
 
@@ -287,3 +297,183 @@ SR 281.1
 BGS 844.4
 
 7
+
+844.4
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+30.04.2009
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+
+8
+
+Inkrafttreten
+01.01.2009
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+Erlass
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 5 Abs. 3
+§ 6 Abs. 1
+§ 11
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 11a
+§ 14 Abs. 1
+§ 15 Abs. 2, a)
+§ 15 Abs. 2, b)
+§ 16 Abs. 2
+§ 16 Abs. 3
+§ 17 Abs. 2
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 30, 215
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+
+844.4
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 5 Abs. 3
+§ 6 Abs. 1
+§ 11
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 11a
+§ 14 Abs. 1
+§ 15 Abs. 2, a)
+§ 15 Abs. 2, b)
+§ 16 Abs. 2
+§ 16 Abs. 3
+§ 17 Abs. 2
+
+Beschluss
+30.04.2009
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+
+Inkrafttreten
+01.01.2009
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 30, 215
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+GS 31, 637
+
+9
