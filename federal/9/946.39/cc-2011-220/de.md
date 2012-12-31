@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/220"
 title: "Verordnung vom 30. März 2011 über die Ursprungsregeln für Zollpräferenzen zugunsten der Entwicklungsländer (Ursprungsregelnverordnung, VUZPE)"
 short: "VUZPE"
 lang: "de"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/220/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-220-20120701-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/220/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-220-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ zugunsten der Entwicklungsländer
 946.39
 
 (Ursprungsregelnverordnung, VUZPE)
-vom 30. März 2011 (Stand am 1. Juli 2012)
+vom 30. März 2011 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 Absatz 1 des Zollpräferenzengesetzes vom 9. Oktober 19811;
@@ -600,13 +600,12 @@ zuerst erworben haben.
 Abweichungen zugunsten der am wenigsten fortgeschrittenen
 Entwicklungsländer
 Art. 16
-1 Das Eidgenössische Volkswirtschaftsdepartement kann mit der Zustimmung des
-
-Eidgenössischen Finanzdepartements zugunsten der am wenigsten fortgeschrittenen
-Entwicklungsländer nach Anhang 1 Spalten C und D der Zollpräferenzenverordnung
-vom 16. März 200711 zeitlich befristete Abweichungen von den Bestimmungen
-dieser Verordnung bewilligen, wenn die Entwicklung bestehender oder die Ansiedlung neuer Industrien dies rechtfertigt. Zu diesem Zweck stellt das betreffende
-begünstigte Land der Schweiz Antrag.
+1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung11 kann
+mit der Zustimmung des Eidgenössischen Finanzdepartements zugunsten der am
+wenigsten fortgeschrittenen Entwicklungsländer nach Anhang 1 Spalten C und D
+der Zollpräferenzenverordnung vom 16. März 200712 zeitlich befristete Abweichungen von den Bestimmungen dieser Verordnung bewilligen, wenn die Entwicklung
+bestehender oder die Ansiedlung neuer Industrien dies rechtfertigt. Zu diesem
+Zweck stellt das betreffende begünstigte Land der Schweiz Antrag.
 2 Bei der Prüfung der Anträge werden insbesondere berücksichtigt:
 
 a.
@@ -628,12 +627,21 @@ Beschäftigungslage.
 
 Begründung seines Antrags möglichst vollständige Unterlagen vor. Diese sollen
 insbesondere enthalten:
-
+a.
 11
 
-a.
+12
 
 die Bezeichnung des fertigen Erzeugnisses;
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+SR 632.911
+
+9
+
+946.39
+
+Aussenhandel
 
 b.
 
@@ -642,13 +650,6 @@ die Art und Menge der Vormaterialien mit Ursprung in Drittländern;
 c.
 
 das Herstellungsverfahren;
-SR 632.911
-
-9
-
-946.39
-
-Aussenhandel
 
 d.
 
@@ -714,9 +715,6 @@ Unmittelbare Beförderung
 1 Die Zollpräferenzen werden nur gewährt, wenn die Erzeugnisse unmittelbar aus
 
 dem betreffenden begünstigten Land in die Schweiz befördert werden.
-2 Als unmittelbar aus dem begünstigten Land in die Schweiz oder aus der Schweiz in
-
-das begünstigte Land befördert gelten Erzeugnisse:
 
 10
 
@@ -724,6 +722,9 @@ Ursprungsregelnverordnung
 
 946.39
 
+2 Als unmittelbar aus dem begünstigten Land in die Schweiz oder aus der Schweiz in
+
+das begünstigte Land befördert gelten Erzeugnisse:
 a.
 
 die bei ihrer Beförderung nicht das Gebiet eines anderen Landes berühren;
@@ -779,7 +780,6 @@ falls diese Papiere nicht vorgelegt werden können, alle sonstigen beweiskräfti
 
 eines Mitgliedlandes eines Regionalzusammenschlusses
 dürfen über das Gebiet eines anderen Mitgliedlandes des gleichen Regionalzusammenschlusses befördert und dort auch be- oder verarbeitet werden.
-
 11
 
 946.39
@@ -1158,15 +1158,15 @@ des ursprünglichen Zeugnisses mit einem Sichtvermerk versehen und dem Ersatzurs
 Art. 35
 1 Eine Erklärung auf der Rechnung darf ausgestellt werden:
 
-a.12 von einem ermächtigten Ausführer in der Schweiz gemäss den Bestimmungen der Verordnung vom 23. Mai 201213 über das Ausstellen von Ursprungsnachweisen;
+a.13 von einem ermächtigten Ausführer in der Schweiz gemäss den Bestimmungen der Verordnung vom 23. Mai 201214 über das Ausstellen von Ursprungsnachweisen;
 b.
 
 von jedem Ausführer für Sendungen von Ursprungserzeugnissen, deren Gesamtwert (Ab-Werk-Preis) 10 300 Schweizer Franken nicht übersteigt.
 
 2 Für die Ausstellung der Erklärung auf der Rechnung gilt ferner:
 
-12
 13
+14
 
 a.
 
@@ -1478,7 +1478,7 @@ Art. 48
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. April 199614 über die Ursprungsregeln für Zollpräferenzen
+Die Verordnung vom 17. April 199615 über die Ursprungsregeln für Zollpräferenzen
 zugunsten der Entwicklungsländer wird aufgehoben.
 Art. 49
 
@@ -1486,7 +1486,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2011 in Kraft.
 
-14
+15
 
 22
 
@@ -1996,7 +1996,7 @@ ausgenommen:
 
 ex 2707
 
-15
+16
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
@@ -2011,7 +2011,7 @@ Vormaterialien 70 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 Öle, in denen die
 Raffination und/oder ein oder mehrere
-aromatischen Bestand- begünstigte(s) Verfahren15
+aromatischen Bestand- begünstigte(s) Verfahren16
 teile gegenüber den
 oder
 nicht aromatischen
@@ -2064,25 +2064,16 @@ gasförmige Kohlenwasserstoffe
 
 2713
 
-16
 17
 18
 19
+20
 
 32
 
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
-
-Raffination und/oder ein oder mehrere
-begünstigte(s) Verfahren16
-oder
-andere Verfahren, bei denen alle verwendeten
-Vormaterialien in eine andere Position als die
-hergestellte Ware einzureihen sind. Jedoch dürfen
-Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
 
 Raffination und/oder ein oder mehrere
 begünstigte(s) Verfahren17
@@ -2092,9 +2083,18 @@ Vormaterialien in eine andere Position als die
 hergestellte Ware einzureihen sind. Jedoch dürfen
 Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 % des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
+
+Raffination und/oder ein oder mehrere
+begünstigte(s) Verfahren18
+oder
+andere Verfahren, bei denen alle verwendeten
+Vormaterialien in eine andere Position als die
+hergestellte Ware einzureihen sind. Jedoch dürfen
+Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 Raffination und/oder ein oder mehrere
 Vaselin; Paraffin,
-begünstigte(s) Verfahren18
+begünstigte(s) Verfahren19
 mikrokristallines Erdölwachs, «slack wax»,
 oder
 Ozokerit, Montanwachs,
@@ -2113,7 +2113,7 @@ gefärbt
 Petrolkoks, Bitumen
 Raffination und/oder ein oder mehrere
 aus Erdöl und andere
-begünstigte(s) Verfahren19
+begünstigte(s) Verfahren20
 Rückstände aus Erdölen oder
 oder Ölen aus bituminöandere Verfahren, bei denen alle verwendeten
 sen Mineralien
@@ -2940,7 +2940,7 @@ a)
 LDC
 Herstellen aus Vormaterialien jeder Position,
 einschliesslich aus Vormaterialien einer anderen
-Warengruppe20 dieser
+Warengruppe21 dieser
 Position. Jedoch dürfen
 Vormaterialien derselben
 Warengruppe wie die
@@ -2972,7 +2972,7 @@ Position wie die hergestellte Ware. Jedoch dürfen
 Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 % des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
-20
+21
 
 40
 
@@ -3553,7 +3553,7 @@ hergestellte Ware verwendet werden, wenn ihr
 Gesamtwert 50 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
-überschreitet21
+überschreitet22
 oder
 Herstellen, bei dem der
 Wert aller verwendeten
@@ -3564,9 +3564,9 @@ hergestellten Ware nicht
 
 – Polyester
 
-21
-
 22
+
+23
 
 46
 
@@ -3579,7 +3579,7 @@ Position wie die
 hergestellte Ware
 verwendet werden,
 wenn ihr Gesamtwert
-50 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet22
+50 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet23
 oder
 Herstellen, bei dem
 der Wert aller verwendeten Vormaterialien 50 % des
@@ -3639,9 +3639,9 @@ ex 3921
 
 ex Kapitel 40
 
-23
-
 24
+
+25
 
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
@@ -3690,12 +3690,12 @@ LDC
 Herstellen aus hochtrans- Länder
 Herstellen aus hochparenten Polyesterfolien
 transparenten Polyesmit einer Dicke von
-23
+24
 terfolien mit einer
 weniger als 23 Mikron
 Dicke von weniger als
 oder
-23 Mikron24
+23 Mikron25
 Herstellen, bei dem der
 oder
 Wert aller verwendeten
@@ -4131,8 +4131,8 @@ Krempeln oder Kämmen von Abfällen von Seide
 5004–ex 5006
 5007
 
-25
 26
+27
 
 52
 
@@ -4141,13 +4141,13 @@ Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
 Spinnen von natürlichen Fasern oder Extrudieren
-von Chemiefasern mit Spinnen oder Zwirnen25
+von Chemiefasern mit Spinnen oder Zwirnen26
 a)
 b)
 LDC
 Andere begünstigte
 Länder
-Weben26
+Weben27
 Spinnen von natüroder
 lichen und/oder
 Bedrucken mit mindessynthetischen oder
@@ -4195,9 +4195,9 @@ ex Kapitel 51
 5106–5110
 5111–5113
 
-27
 28
 29
+30
 
 Wolle, feine und grobe
 Tierhaare; Garne und
@@ -4222,16 +4222,16 @@ der Wert des verwendeten unbedruckten
 Gewebes 47,5 % des
 Ab-Werk-Preises der
 hergestellten Ware
-nicht überschreitet27
+nicht überschreitet28
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
 Spinnen von natürlichen Fasern oder Extrudieren
-von Chemiefasern mit Spinnen28
+von Chemiefasern mit Spinnen29
 a)
 LDC
-Weben29
+Weben30
 oder
 Bedrucken mit mindestens zwei Vor- oder
 Nachbehandlungen
@@ -4295,9 +4295,9 @@ Gewebe aus Baumwolle:
 
 5208–5212
 
-30
 31
 32
+33
 
 54
 
@@ -4314,19 +4314,19 @@ der Wert des verwendeten unbedruckten
 Gewebes 47,5 % des
 Ab-Werk-Preises der
 hergestellten Ware
-nicht überschreitet30
+nicht überschreitet31
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
 Spinnen von natürlichen Fasern oder Extrudieren
-von Chemiefasern mit Spinnen31
+von Chemiefasern mit Spinnen32
 a)
 b)
 LDC
 Andere begünstigte
 Länder
-Weben32
+Weben33
 Spinnen von natüroder
 lichen und/oder
 Bedrucken mit mindessynthetischen oder
@@ -4374,9 +4374,9 @@ ex Kapitel 53
 5306–5308
 5309–5311
 
-33
 34
 35
+36
 
 Andere pflanzliche
 Spinnstoffe; Papiergarne
@@ -4399,16 +4399,16 @@ der Wert des verwendeten unbedruckten
 Gewebes 47,5 % des
 Ab-Werk-Preises der
 hergestellten Ware
-nicht überschreitet33
+nicht überschreitet34
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
 Spinnen von natürlichen Fasern oder Extrudieren
-von Chemiefasern mit Spinnen34
+von Chemiefasern mit Spinnen35
 a)
 LDC
-Weben35
+Weben36
 oder
 Bedrucken mit mindestens zwei Vor- oder
 Nachbehandlungen
@@ -4464,9 +4464,9 @@ hergestellten Ware nicht
 
 5407–5408
 
-36
 37
 38
+39
 
 56
 
@@ -4484,18 +4484,18 @@ der Wert des verwendeten unbedruckten
 Gewebes 47,5 % des
 Ab-Werk-Preises der
 hergestellten Ware
-nicht überschreitet36
+nicht überschreitet37
 
 Extrudieren von synthetischen oder künstlichen
 Fasern mit Spinnen
 oder
-Spinnen von natürlichen Fasern37
+Spinnen von natürlichen Fasern38
 Gewebe aus Garnen aus a)
 b)
 synthetischen oder
 LDC
 Andere begünstigte
-künstlichen Filamenten: Weben38
+künstlichen Filamenten: Weben39
 Länder
 Spinnen von natüroder
 lichen und/oder
@@ -4547,9 +4547,9 @@ hergestellten Ware nicht
 5508–5511
 5512–5516
 
-39
 40
 41
+42
 
 Synthetische oder künstliche Spinnfasern
 Garne und Nähgarne aus
@@ -4578,14 +4578,14 @@ der Wert des verwendeten unbedruckten
 Gewebes 47,5 % des
 Ab-Werk-Preises der
 hergestellten Ware
-nicht überschreitet39
+nicht überschreitet40
 
 Extrudieren von Chemiefasern
 Spinnen von natürlichen Fasern oder Extrudieren
-von Chemiefasern mit Spinnen40
+von Chemiefasern mit Spinnen41
 a)
 LDC
-Weben41
+Weben42
 oder
 Bedrucken mit mindestens zwei Vor- oder
 Nachbehandlungen
@@ -4638,8 +4638,8 @@ ex Kapitel 56
 
 5602
 
-42
 43
+44
 
 58
 
@@ -4671,12 +4671,12 @@ der Wert des verwendeten unbedruckten
 Gewebes 47,5 % des
 Ab-Werk-Preises der
 hergestellten Ware
-nicht überschreitet42
+nicht überschreitet43
 
 Extrudieren von Chemiefasern mit Spinnen oder
 Spinnen von natürlichen Fasern
 oder
-Beflocken mit Färben oder Bedrucken43
+Beflocken mit Färben oder Bedrucken44
 
 Extrudieren von Chemiefasern mit Gewebebildung
 Jedoch können
@@ -4726,10 +4726,10 @@ Spinnstoffen
 
 5605
 
-44
 45
 46
 47
+48
 
 Metallgarne und metallisierte Garne, auch
 umsponnen, bestehend
@@ -4745,11 +4745,11 @@ Gesamtwert 40 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 oder
 nur Gewebebildung bei Filz aus natürlichen
-Fasern44
+Fasern45
 Extrudieren von Chemiefasern mit Gewebebildung
 oder
 Nur Gewebebildung bei Filz aus natürlichen
-Fasern45
+Fasern46
 a)
 b)
 LDC
@@ -4766,10 +4766,10 @@ Techniken zur Vliesbildung, einschliesslich Nadeln
 Herstellen aus Kautschukfäden und -schnüren
 ohne Überzug aus Spinnstoffen
 Extrudieren von Chemiefasern mit Spinnen oder
-Spinnen von natürlichen Fasern46
+Spinnen von natürlichen Fasern47
 Extrudieren von Chemiefasern mit Spinnen oder
 Spinnen von natürlichen und/oder synthetischen
-oder künstlichen Spinnfasern47
+oder künstlichen Spinnfasern48
 
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
@@ -4810,8 +4810,8 @@ Rosshaar); Chenillegarne; Maschengarne
 
 Kapitel 57
 
-48
 49
+50
 
 60
 
@@ -4829,7 +4829,7 @@ oder künstlichen Spinnfasern
 oder
 Spinnen mit Beflocken
 oder
-Beflocken mit Färben48
+Beflocken mit Färben49
 Spinnen von natürlichen und/oder synthetischen
 oder künstlichen Spinnfasern oder Extrudieren von
 synthetischen oder künstlichen Filamentgarnen, in
@@ -4842,7 +4842,7 @@ Beflocken mit Färben oder mit Bedrucken
 oder
 Tuften mit Färben oder mit Bedrucken
 Extrudieren von Chemiefasern mit Techniken zur
-Vliesbildung, einschliesslich Nadeln49
+Vliesbildung, einschliesslich Nadeln50
 Jedoch können
 – Polypropylen-Filamente der Position 5402,
 – Polypropylen-Spinnfasern der Position 5503
@@ -4878,8 +4878,8 @@ getuftete Spinnstofferzeugnisse; Spitzen;
 Tapisserien; Posamentierwaren; Stickereien;
 ausgenommen:
 
-50
 51
+52
 
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
@@ -4887,7 +4887,7 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 a)
 LDC
-Weben50
+Weben51
 oder
 Bedrucken mit mindestens zwei Vor- oder
 Nachbehandlungen
@@ -4935,7 +4935,7 @@ der Wert des verwendeten unbedruckten
 Gewebes 47,5 % des
 Ab-Werk-Preises der
 hergestellten Ware
-nicht überschreitet51
+nicht überschreitet52
 
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
@@ -5066,8 +5066,8 @@ oder anderem Material versehen
 
 5906
 
-52
 53
+54
 
 Kautschutierte Gewebe,
 andere als solche der
@@ -5079,7 +5079,7 @@ Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
-Weben mit Färben oder mit Beschichten52
+Weben mit Färben oder mit Beschichten53
 
 Weben mit Färben oder mit Beschichten
 
@@ -5095,7 +5095,7 @@ krumpfecht Ausrüsten, Fixieren, Dekatieren,
 Imprägnieren, Ausbessern und Noppen), wenn der
 Wert des verwendeten unbedruckten Gewebes
 47,5 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet53
+Ware nicht überschreitet54
 
 Spinnen von natürlichen, synthetischen und/oder
 künstlichen Spinnfasern oder Extrudieren von
@@ -5127,7 +5127,7 @@ Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
 Färben von Garnen aus natürlichen Fasern mit
-Stricken54
+Stricken55
 Extrudieren von Chemiefasern mit Weben
 
 5907
@@ -5136,7 +5136,7 @@ Extrudieren von Chemiefasern mit Weben
 
 5909–5911
 
-54
+55
 
 64
 
@@ -5220,9 +5220,9 @@ mit mehrfacher Kette
 und/oder mehrfachem Schuss der
 Nr. 5911
 
-55
 56
 57
+58
 
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
@@ -5231,7 +5231,7 @@ Ursprungseigenschaft, die Ursprung verleihen
 Weben
 a)
 LDC
-Weben55
+Weben56
 
 b)
 Andere begünstigte
@@ -5249,7 +5249,7 @@ Es dürfen nur die
 folgenden Fasern
 verwendet werden:
 – Kokosgarne,
-– Garne aus Polytetrafluorethylen56,
+– Garne aus Polytetrafluorethylen57,
 – Garne aus Polyamid, gezwirnt
 und bestrichen,
 getränkt oder
@@ -5260,7 +5260,7 @@ durch Polykondensation von
 Metaphenylendiamin und
 Isophthalsäure,
 – Monofile aus
-Polytetrafluorethylen57,
+Polytetrafluorethylen58,
 – Garne aus synthetischen
 Spinnfasern
 
@@ -5288,8 +5288,8 @@ Warenbezeichnung nach HS
 
 Kapitel 60
 
-58
 59
+60
 
 66
 
@@ -5305,7 +5305,7 @@ aus Poly
 rephthalamid),
 – Garne aus Glasfasern, bestrichen mit Phenoplast und
 umsponnen mit
-Acrylfasern58,
+Acrylfasern59,
 – Monofile aus
 Copolyester, aus
 einem Polyester,
@@ -5316,7 +5316,7 @@ bestehend
 Extrudieren von synthetischen oder künstlichen
 Filamentgarnen ODER Spinnen von natürlichen,
 synthetischen oder künstlichen Spinnfasern, mit
-Weben59
+Weben60
 oder
 Weben mit Färben oder mit Beschichten
 Spinnen von natürlichen und/oder synthetischen
@@ -5368,9 +5368,9 @@ Teilen
 
 ex Kapitel 62
 
-60
 61
 62
+63
 
 Bekleidung und Bekleidungszubehör, weder
 gewirkt noch gestrickt;
@@ -5389,7 +5389,7 @@ b)
 Andere begünstigte
 Länder
 Stricken und Konfektion (einschliesslich
-Zuschneiden)60, 61
+Zuschneiden)61, 62
 
 Spinnen von natürlichen und/oder synthetischen
 oder künstlichen Spinnfasern oder Extrudieren von
@@ -5397,7 +5397,7 @@ synthetischen oder künstlichen Filamentgarnen, in
 jedem Fall mit Stricken (Herstellen von Formgestricken)
 oder
 Färben von Garnen aus natürlichen Fasern mit
-Stricken (Herstellen von Formgestricken)62
+Stricken (Herstellen von Formgestricken)63
 a)
 LDC
 Herstellen aus Geweben
@@ -5471,17 +5471,17 @@ LDC
 Es gilt die Regel für das
 Kapitel
 
-63
 64
 65
 66
 67
+68
 
 68
 
 47,5 % des Ab-WerkPreises
 der hergestellten
-Ware nicht überschreitet63, 64
+Ware nicht überschreitet64, 65
 b)
 Andere begünstigte
 Länder
@@ -5492,7 +5492,7 @@ bestickten Geweben,
 wenn der Wert der
 verwendeten nicht
 bestickten Gewebe
-40 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet65, 66
+40 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet66, 67
 b)
 Andere begünstigte
 Länder
@@ -5507,7 +5507,7 @@ hergestellten Ware
 nicht überschreitet,
 mit Konfektionieren
 (einschliesslich
-Zuschneiden)67
+Zuschneiden)68
 
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Siehe Einleitende Bemerkung 6.
@@ -5539,11 +5539,11 @@ und ähnliche Waren:
 
 6217
 
-68
 69
 70
 71
 72
+73
 
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
@@ -5555,14 +5555,14 @@ oder
 Herstellen aus nicht bestickten Geweben, wenn der
 Wert der verwendeten nicht bestickten Gewebe
 40 % des Ab-Werk-Preises der hergestellten Ware
-nicht überschreitet68
+nicht überschreitet69
 oder
 Konfektionieren nach Bedrucken mit mindestens
 zwei Vor- oder Nachbehandlungen (wie Reinigen,
 Bleichen, Mercerisieren, Thermofixieren, Aufhellen, Kalandrieren, krumpfecht Ausrüsten, Fixieren,
 Dekatieren, Imprägnieren, Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des
 Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet69, 70
+überschreitet70, 71
 Weben mit Konfektionieren (einschliesslich
 Zuschneiden)
 oder
@@ -5571,7 +5571,7 @@ zwei Vor- oder Nachbehandlungen (wie Reinigen,
 Bleichen, Mercerisieren, Thermofixieren, Aufhellen, Kalandrieren, krumpfecht Ausrüsten, Fixieren,
 Dekatieren, Imprägnieren, Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des
 Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet71, 72
+überschreitet72, 73
 
 Anderes konfektioniertes Bekleidungszubehör;
 Teile von Bekleidung
@@ -5612,9 +5612,9 @@ ex Kapitel 63
 
 6301 bis 6304
 
-73
 74
 75
+76
 
 70
 
@@ -5642,14 +5642,14 @@ oder
 Herstellen aus nicht bestickten Geweben, wenn der
 Wert der verwendeten nicht bestickten Gewebe
 40 % des Ab-Werk-Preises der hergestellten Ware
-nicht überschreitet73
+nicht überschreitet74
 Weben mit Konfektionieren (einschliesslich
 Zuschneiden)
 oder
 Beschichten, wenn der Wert der verwendeten nicht
 beschichteten Gewebe 40 % des Ab-Werk-Preises
 der hergestellten Ware nicht überschreitet, mit
-Konfektionieren (einschliesslich Zuschneiden)74
+Konfektionieren (einschliesslich Zuschneiden)75
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware, wenn der Wert
@@ -5663,7 +5663,7 @@ Andere begünstigte
 Länder
 Es gilt die Regel für das
 Kapitel
-Weben mit Konfektionieren (einschliesslich Zuschneiden)75
+Weben mit Konfektionieren (einschliesslich Zuschneiden)76
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
@@ -5702,7 +5702,7 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 und Konfektionieren
 (einschliesslich
-Zuschneiden)76
+Zuschneiden)77
 – andere
 – bestickt
 
@@ -5721,18 +5721,18 @@ Segelbretter oder
 Segelwagen; Campingausrüstungen:
 – aus Vliesstoffen
 
-76
 77
 78
 79
 80
+81
 
 Weben oder Stricken mit Konfektionieren (einschliesslich Zuschneiden)
 oder
 Herstellen aus nicht bestickten Geweben, wenn der
 Wert der verwendeten nicht bestickten Gewebe
 40 % des Ab-Werk-Preises der hergestellten Ware
-nicht überschreitet77, 78
+nicht überschreitet78, 79
 Weben oder Stricken mit Konfektionieren (einschliesslich Zuschneiden)
 b)
 a)
@@ -5740,10 +5740,10 @@ Andere begünstigte
 LDC
 Weben oder Stricken mit Länder
 Extrudieren von CheKonfektionieren (einmiefasern oder Spinschliesslich Zuschneinen von natürlichen
-den)79
+den)80
 und/oder synthetschen
 oder künstlichen Fasern mit Weben oder
-Stricken und Konfektionieren (einschliesslich Zuschneiden)80
+Stricken und Konfektionieren (einschliesslich Zuschneiden)81
 
 a)
 LDC
@@ -5806,8 +5806,8 @@ ex Kapitel 64
 
 6406
 
-81
 82
+83
 
 72
 
@@ -5816,7 +5816,7 @@ Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
 Weben mit Konfektionieren (einschliesslich
-Zuschneiden)81, 82
+Zuschneiden)82, 83
 oder
 Beschichten, wenn der Wert der verwendeten
 unbeschichteten Gewebe 40 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet,
@@ -6020,7 +6020,7 @@ weder gerahmt noch in
 Verbindung mit anderem Material
 – Glasplatten (Substrate) von einer dielektrischen Metallschicht überzogen,
 nach den Normen des
-SEMII Halbleiter83
+SEMII Halbleiter84
 – andere
 Ballons, Korbflaschen,
 Flaschen, Flakons,
@@ -6039,7 +6039,7 @@ im Büro, zum Ausschmücken von Wohnungen oder zu ähnli-
 
 7013
 
-83
+84
 
 74
 
@@ -7877,35 +7877,35 @@ http://www.unctad.org/Templates/Page.asp?intItemID=4392&lang=1.
 Ursprungsregelnverordnung
 
 946.39
-Anhang 384
+Anhang 385
 (Art. 35)
 
 Rechnungserklärung
 Die Ursprungserklärung auf der Rechnung, deren Wortlaut nachstehend wiedergegeben ist, ist nach den Fussnoten auszustellen. Die Fussnoten müssen nicht wiedergegeben werden.
 Französische Fassung:
 L’exportateur des produits couverts par le présent document (autorisation douanière
-no …85) déclare que, sauf indication claire du contraire, ces produits ont l’origine
-préférentielle …86 au sens des règles d’origine du Système généralisé de préférences
+no …86) déclare que, sauf indication claire du contraire, ces produits ont l’origine
+préférentielle …87 au sens des règles d’origine du Système généralisé de préférences
 tarifaires de la Suisse.
 Englische Fassung:
 The exporter of the products covered by this document (customs authorization
-No …87) declares that, except where otherwise clearly indicated, these products are
-of preferential …88 origin according to the rules of origin of the Generalized System
+No …88) declares that, except where otherwise clearly indicated, these products are
+of preferential …89 origin according to the rules of origin of the Generalized System
 of Preferences of Switzerland.
 
-(Ort und Datum)89
+(Ort und Datum)90
 (Unterschrift des Exporteurs und Name
-des Unterzeichneten in Druckschrift)90
+des Unterzeichneten in Druckschrift)91
 
-84
 85
-
 86
-87
 
+87
 88
+
 89
 90
+91
 
 Fassung gemäss Anhang Ziff. 4 der V vom 23. Mai 2012 über das Ausstellen von
 Ursprungsnachweisen, in Kraft seit 1. Juli 2012 (AS 2012 3477).

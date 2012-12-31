@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/220"
 title: "Ordonnance du 30 mars 2011 relative aux règles d'origine régissant l'octroi de préférences tarifaires aux pays en développement (Ordonnance relative aux règles d'origine, OROPD)"
 short: "OROPD"
 lang: "fr"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/220/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-220-20120701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/220/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-220-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ préférences tarifaires aux pays en développement
 946.39
 
 (Ordonnance relative aux règles d’origine, OROPD)
-du 30 mars 2011 (Etat le 1er juillet 2012)
+du 30 mars 2011 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2, al. 1, de la loi du 9 octobre 1981 sur les préférences tarifaires1,
@@ -623,14 +623,11 @@ Ordonnance relative aux règles d’origine
 Section 3
 Dérogations en faveur des pays en développement les moins avancés
 Art. 16
-1 Le Département fédéral de l’économie peut, en accord avec le Département fédéral
-
-des finances, accorder des dérogations, limitées dans le temps, aux dispositions de la
-présente ordonnance, en faveur des pays en développement les moins avancés
-(PMA) figurant dans l’annexe 1, colonnes C et D, de l’ordonnance du 16 mars 2007
-sur les préférences tarifaires11, lorsque le développement des industries existantes ou
-l’implantation de nouvelles industries le justifie. A cette fin, le pays bénéficiaire
-concerné présente une demande à la Suisse.
+1 Le Département fédéral de l’économie, de la formation et de la recherche11 peut,
+en accord avec le Département fédéral des finances, accorder des dérogations, limitées dans le temps, aux dispositions de la présente ordonnance, en faveur des pays en
+développement les moins avancés (PMA) figurant dans l’annexe 1, colonnes C et D,
+de l’ordonnance du 16 mars 2007 sur les préférences tarifaires12, lorsque le développement des industries existantes ou l’implantation de nouvelles industries le justifie.
+A cette fin, le pays bénéficiaire concerné présente une demande à la Suisse.
 2 Lors de l’examen des demandes, il est tenu compte en particulier:
 
 a.
@@ -692,7 +689,10 @@ justification de la durée demandée.
 sont soumises aux al. 1 à 3.
 
 11
+12
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 RS 632.911
 
 9
@@ -1207,7 +1207,7 @@ Déclaration sur facture
 Art. 35
 1 Une déclaration sur facture peut être établie:
 
-a.12 par un exportateur agréé en Suisse, conformément aux dispositions de
+a.13 par un exportateur agréé en Suisse, conformément aux dispositions de
 l’ordonnance du 23 mai 2012 sur la délivrance des preuves d’origine;
 b.
 
@@ -1249,7 +1249,7 @@ La preuve du caractère originaire de marchandises exportées d’un pays membre
 groupement régional vers un autre pays membre du même groupement est fournie
 aux autorités douanières ou aux autres autorités gouvernementales du pays importateur par la présentation:
 
-12
+13
 
 a.
 
@@ -1262,7 +1262,7 @@ d’une déclaration sur facture établie dans le pays bénéficiaire aux termes
 l’art. 35.
 
 Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 23 mai 2012 sur la délivrance des
-preuves d’origine, en vigueur depuis le 1er juillet 2012 (RO 2012 3477).
+preuves d’origine, en vigueur depuis le 1er juil. 2012 (RO 2012 3477).
 
 17
 
@@ -1540,14 +1540,14 @@ Art. 48
 Abrogation du droit en vigueur
 
 L’ordonnance du 17 avril 1996 relative aux règles d’origine régissant l’octroi de
-préférences tarifaires aux pays en développement13 est abrogée.
+préférences tarifaires aux pays en développement14 est abrogée.
 Art. 49
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2011.
 
-13
+14
 
 22
 
@@ -2112,8 +2112,8 @@ ex 2707
 
 2710
 
-14
 15
+16
 
 32
 
@@ -2129,7 +2129,7 @@ fabrication dans laquelle la valeur de toutes les
 matières utilisées n’excède pas 70 % du prix
 départ usine du produit
 Huiles dans lesquelles les Opérations de raffinage et/ou un ou plusieurs
-constituants aromatiques traitements spécifiques14
+constituants aromatiques traitements spécifiques15
 prédominent en poids par ou
 rapport aux constituants
 non aromatiques, similai- autres opérations, dans lesquelles toutes les matières utilisées doivent être classées dans une position
@@ -2148,7 +2148,7 @@ utilisées comme carburants ou comme combustibles
 Huiles de pétrole ou de
 Opérations de raffinage et/ou un ou plusieurs
 minéraux bitumineux,
-traitements spécifiques15
+traitements spécifiques16
 autres que les huiles
 ou
 brutes; préparations non
@@ -2214,23 +2214,14 @@ métaux des terres rares ou
 d’isotopes; à l’exclusion
 des:
 
-16
 17
 18
+19
 
 Ouvraison ou transformation appliquée à des matières non
 originaires conférant le caractère de produit originaire
 (3)
 
-totale n’excède pas 50 % du prix départ usine du
-produit.
-Opérations de raffinage et/ou un ou plusieurs
-traitements spécifiques16
-ou
-autres opérations, dans lesquelles toutes les matières utilisées doivent être classées dans une position
-différente de celle du produit. Toutefois, des
-matières de la même position que le produit
-peuvent être utilisées, à condition que leur valeur
 totale n’excède pas 50 % du prix départ usine du
 produit.
 Opérations de raffinage et/ou un ou plusieurs
@@ -2244,6 +2235,15 @@ totale n’excède pas 50 % du prix départ usine du
 produit.
 Opérations de raffinage et/ou un ou plusieurs
 traitements spécifiques18
+ou
+autres opérations, dans lesquelles toutes les matières utilisées doivent être classées dans une position
+différente de celle du produit. Toutefois, des
+matières de la même position que le produit
+peuvent être utilisées, à condition que leur valeur
+totale n’excède pas 50 % du prix départ usine du
+produit.
+Opérations de raffinage et/ou un ou plusieurs
+traitements spécifiques19
 ou
 autres opérations, dans lesquelles toutes les matières utilisées doivent être classées dans une position
 différente de celle du produit. Toutefois, des
@@ -3027,7 +3027,7 @@ ex chap. 33
 
 3301
 
-19
+20
 
 40
 
@@ -3067,7 +3067,7 @@ lues»; résinoïdes; oléoré- y compris à partir des
 matières de toute
 sines d’extraction; soluposition, à l’exclusion
 matières d’un autre
-tions concentrées d’huiles groupe19 de la présente
+tions concentrées d’huiles groupe20 de la présente
 des matières de la
 essentielles dans les
 position. Toutefois, les
@@ -3756,7 +3756,7 @@ originaires conférant le caractère de produit originaire
 (3)
 
 prix départ usine du
-produit20.
+produit21.
 ou
 fabrication dans laquelle
 la valeur de toutes les
@@ -3769,9 +3769,9 @@ produit
 
 ex 3920
 
-20
-
 21
+
+22
 
 46
 
@@ -3781,7 +3781,7 @@ d’ionomères
 valeur totale n’excède
 pas 50 % du prix
 départ usine du
-produit21.
+produit22.
 ou
 fabrication dans
 laquelle la valeur de
@@ -3882,12 +3882,12 @@ Fabrication à partir de
 bandes hautement transFabrication à partir de
 parentes en polyester
 bandes de polyester
-d’une épaisseur inférieure hautement transparen22
+d’une épaisseur inférieure hautement transparen23
 à 23 microns
 tes d’une épaisseur
 inférieure à
 ou
-23 microns23
+23 microns24
 fabrication dans laquelle
 ou
 la valeur de toutes les
@@ -3933,9 +3933,9 @@ usagés
 creux), rechapés en
 caoutchouc
 
-22
-
 23
+
+24
 
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que
@@ -4325,7 +4325,7 @@ Cardage ou peignage de déchets de soie
 5004 à
 ex 5006
 
-24
+25
 
 Ouvraison ou transformation appliquée à des matières non
 originaires conférant le caractère de produit originaire
@@ -4333,7 +4333,7 @@ originaires conférant le caractère de produit originaire
 
 Filage de fibres naturelles ou extrusion de fibres
 synthétiques ou artificielles avec filage ou
-torsion24
+torsion25
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
@@ -4357,8 +4357,8 @@ Désignation des marchandises
 Tissus de soie ou de
 déchets de soie:
 
-25
 26
+27
 
 52
 
@@ -4368,7 +4368,7 @@ originaires conférant le caractère de produit originaire
 
 a)
 PMA
-Tissage25
+Tissage26
 ou
 impression accompagnée
 d’au moins deux opérations de préparation ou de
@@ -4414,7 +4414,7 @@ la valeur des tissus
 non imprimés utilisés
 n’excède pas 47,5 %
 du prix départ usine
-du produit26
+du produit27
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
@@ -4444,9 +4444,9 @@ ou grossiers ou de crin
 5106 à 5110
 5111 à 5113
 
-27
 28
 29
+30
 
 Tissus de laine, de poils
 fins ou grossiers ou de
@@ -4461,12 +4461,12 @@ l’exclusion des matières de la même position que
 le produit
 Filage de fibres naturelles ou extrusion de fibres
 synthétiques ou artificielles accompagnée d’un
-filage27
+filage28
 b)
 a)
 Autres pays bénéfiPMA
 ciaires
-Tissage28
+Tissage29
 Filage de fibres
 ou
 discontinues naturelles
@@ -4502,7 +4502,7 @@ la valeur des tissus
 non imprimés utilisés
 n’excède pas 47,5 %
 du prix départ usine
-du produit29
+du produit30
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
@@ -4537,9 +4537,9 @@ Fils de coton
 
 Tissus de coton:
 
-30
 31
 32
+33
 
 54
 
@@ -4552,12 +4552,12 @@ Fabrication à partir de matières de toute position,
 le produit
 Filage de fibres naturelles ou extrusion de fibres
 synthétiques ou artificielles accompagnée d’un
-filage30
+filage31
 b)
 a)
 Autres pays bénéfiPMA
 ciaires
-Tissage31
+Tissage32
 Filage de fibres
 ou
 discontinues naturelles
@@ -4592,7 +4592,7 @@ la valeur des tissus
 non imprimés utilisés
 n’excède pas 47,5 %
 du prix départ usine
-du produit32
+du produit33
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
@@ -4629,8 +4629,8 @@ de fils de papier:
 5306 à 5308
 5309 à 5311
 
-33
 34
+35
 
 Ouvraison ou transformation appliquée à des matières non
 originaires conférant le caractère de produit originaire
@@ -4641,12 +4641,12 @@ Fabrication à partir de matières de toute position,
 le produit
 Filage de fibres naturelles ou extrusion de fibres
 synthétiques ou artificielles accompagnée d’un
-filage33
+filage34
 a)
 b)
 PMA
 Autres pays bénéficiaires
-Tissage34
+Tissage35
 Filage de fibres
 ou
 discontinues naturelles
@@ -4707,14 +4707,14 @@ originaires conférant le caractère de produit originaire
 (3)
 
 du prix départ usine
-du produit35
+du produit36
 5401 à 5406
 
 5407 et 5408
 
-35
 36
 37
+38
 
 56
 
@@ -4724,12 +4724,12 @@ fils de filaments synthétiques ou artificiels
 Extrusion de fibres synthétiques ou artificielles
 accompagnée d’un filage
 ou
-filage de fibres naturelles36
+filage de fibres naturelles37
 b)
 Tissus de fils de filaments a)
 Autres pays bénéfisynthétiques ou artificiels: PMA
 ciaires
-Tissage37
+Tissage38
 Filage de fibres
 ou
 discontinues naturelles
@@ -4797,7 +4797,7 @@ la valeur des tissus
 non imprimés utilisés
 n’excède pas 47,5 %
 du prix départ usine
-du produit38
+du produit39
 5501 à 5507
 
 Fibres synthétiques ou
@@ -4815,12 +4815,12 @@ discontinues
 
 Filage de fibres naturelles ou extrusion de fibres
 synthétiques ou artificielles accompagnée d’un
-filage39
+filage40
 b)
 a)
 Autres pays bénéfiPMA
 ciaires
-Tissage40
+Tissage41
 Filage de fibres
 ou
 discontinues naturelles
@@ -4854,9 +4854,9 @@ rétrécissement, fini
 
 5512 à 5516
 
-38
 39
 40
+41
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
@@ -4889,7 +4889,7 @@ la valeur des tissus
 non imprimés utilisés
 n’excède pas 47,5 %
 du prix départ usine
-du produit41
+du produit42
 ex chap. 56
 
 Ouates, feutres et nontissés; fils spéciaux;
@@ -4918,11 +4918,11 @@ leur valeur totale n’excède pas 40 % du prix départ
 usine du produit.
 ou
 fabrication de tissu uniquement dans le cas des
-feutres élaborés à partir de fibres naturelles43
+feutres élaborés à partir de fibres naturelles44
 
-41
 42
 43
+44
 
 58
 
@@ -4931,7 +4931,7 @@ accompagnée d’un filage, ou filage de fibres
 naturelles
 ou
 flocage accompagné de teinture ou
-d’impression42
+d’impression43
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
@@ -4961,7 +4961,7 @@ originaires conférant le caractère de produit originaire
 Extrusion de fibres synthétiques ou artificielles
 accompagnée de fabrication de tissu
 ou
-fabrication de tissu uniquement dans le cas des autres feutres élaborés à partir de fibres naturelles44
+fabrication de tissu uniquement dans le cas des autres feutres élaborés à partir de fibres naturelles45
 a)
 b)
 PMA
@@ -4998,13 +4998,13 @@ de textiles
 – Autres
 Extrusion de fibres synthétiques ou artificielles
 accompagnée d’un filage, ou filage de fibres
-naturelles45
+naturelles46
 Filés métalliques et fils
 Extrusion de fibres synthétiques ou artificielles
 métallisés, même guipés, accompagnée d’un filage, ou filage de fibres
 constitués par des fils
 naturelles et/ou synthétiques ou artificielles distextiles, des lames ou
-continues46
+continues47
 formes similaires des
 positions 5404 ou 5405,
 combinés avec du métal
@@ -5014,9 +5014,9 @@ recouverts de métal
 
 5605
 
-44
 45
 46
+47
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
@@ -5056,7 +5056,7 @@ naturelles et/ou synthétiques ou artificielles discontinues
 ou
 filage accompagné de flocage
 ou
-flocage accompagné de teinture47
+flocage accompagné de teinture48
 
 Chap. 57
 
@@ -5077,7 +5077,7 @@ touffetage accompagné de teinture ou d’impression
 Extrusion de fibres synthétiques ou artificielles
 accompagnée de l’utilisation de techniques de
 fabrication de non-tissés, y compris
-l’aiguilletage48
+l’aiguilletage49
 Toutefois:
 – des fils de filaments de polypropylène de la
 position 5402,
@@ -5092,8 +5092,8 @@ n’excède pas 40 % du prix départ usine du produit.
 De la toile de jute peut être utilisée en tant que
 support.
 
-47
 48
+49
 
 60
 
@@ -5124,8 +5124,8 @@ Tissus spéciaux: surfaces
 textiles touffetées; dentelles; tapisseries; passementeries; broderies;
 à l’exclusion des:
 
-49
 50
+51
 
 Ouvraison ou transformation appliquée à des matières non
 originaires conférant le caractère de produit originaire
@@ -5133,7 +5133,7 @@ originaires conférant le caractère de produit originaire
 
 a)
 PMA
-Tissage49
+Tissage50
 ou
 impression accompagnée
 d’au moins deux opérations de préparation ou de
@@ -5179,7 +5179,7 @@ la valeur des tissus
 non imprimés utilisés
 n’excède pas 47,5 %
 du prix départ usine
-du produit50
+du produit51
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
@@ -5292,7 +5292,7 @@ Désignation des marchandises
 5904
 
 Linoléums, même
-Tissage accompagné de teinture ou d’enduisage51
+Tissage accompagné de teinture ou d’enduisage52
 découpés; revêtements
 de sol consistant en un
 enduit ou un recouvrement appliqué sur un
@@ -5319,7 +5319,7 @@ lavage, blanchiment, mercerisage, thermofixage,
 lainage, calandrage, opération de rétrécissement,
 fini permanent, décatissage, imprégnation, stoppage et épincetage), à condition que la valeur des
 tissus non imprimés utilisés n’excède pas 47,5 %
-du prix départ usine du produit52
+du prix départ usine du produit53
 Tissus caoutchoutés,
 autres que ceux de la
 position 5902:
@@ -5335,8 +5335,8 @@ tricotage accompagné de teinture ou d’enduisage
 
 5906
 
-51
 52
+53
 
 Ouvraison ou transformation appliquée à des matières non
 originaires conférant le caractère de produit originaire
@@ -5367,7 +5367,7 @@ originaires conférant le caractère de produit originaire
 
 ou
 teinture de fils de fibres naturelles accompagnée
-d’un tricotage53
+d’un tricotage54
 Extrusion de fibres synthétiques ou artificielles
 accompagnée de tissage
 
@@ -5375,7 +5375,7 @@ accompagnée de tissage
 
 5908
 
-53
+54
 
 64
 
@@ -5452,8 +5452,8 @@ plat, à chaînes et/ou à
 trames multiples de la
 position 5911
 
-54
 55
+56
 
 Ouvraison ou transformation appliquée à des matières non
 originaires conférant le caractère de produit originaire
@@ -5462,7 +5462,7 @@ originaires conférant le caractère de produit originaire
 Tissage
 a)
 PMA
-Tissage54
+Tissage55
 
 b)
 Autres pays bénéficiaires
@@ -5481,7 +5481,7 @@ Seules peuvent être
 utilisées les fibres
 suivantes:
 – fils de coco,
-– fils de polytétrafluoroéthylène55,
+– fils de polytétrafluoroéthylène56,
 – fils de polyamide, retors et enduits, imprégnés
 ou couverts de
 résine phénolique,
@@ -5489,7 +5489,7 @@ résine phénolique,
 obtenus par polycondensation
 de métaphénylènediamine et
 d’acide isophtalique,
-– monofils de polytétrafluoroéthylène56,
+– monofils de polytétrafluoroéthylène57,
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
@@ -5514,9 +5514,9 @@ Désignation des marchandises
 
 Chap. 60
 
-56
 57
 58
+59
 
 66
 
@@ -5531,7 +5531,7 @@ textiles synthétiques de poly(pphénylènetéréphtalamide),
 – fils de fibres de
 verre, enduits de
 résine phénoplaste et guipés
-de fils acryliques57,
+de fils acryliques58,
 – monofilaments
 de copolyester
 d’un polyester,
@@ -5540,7 +5540,7 @@ d’acide téréphtalique, de 1,4cyclohexanediéthanol et d’acide
 isophtalique.
 Extrusion de fils de filaments synthétiques ou
 artificiels, ou filage de fibres discontinues naturelles ou synthétiques ou artificielles, accompagnés
-d’un tissage58
+d’un tissage59
 ou
 tissage accompagné de teinture ou d’enduisage
 Filage de fibres naturelles et/ou de fibres synthétiques ou artificielles discontinues, ou extrusion de
@@ -5586,9 +5586,9 @@ Chap. 61
 
 ex chap. 62
 
-59
 60
 61
+62
 
 Vêtements et accessoires
 du vêtement, en bonneterie:
@@ -5614,7 +5614,7 @@ tissus
 b)
 Autres pays bénéficiaires
 Tricotage accompagné
-de confection (y compris la coupe)59, 60
+de confection (y compris la coupe)60, 61
 
 Filage de fibres discontinues naturelles et/ou
 synthétiques ou artificielles, ou extrusion de fils de
@@ -5624,7 +5624,7 @@ directement en forme)
 ou
 teinture de fils de fibres naturelles accompagnée
 d’un tricotage (articles tricotés directement en
-forme)61
+forme)62
 a)
 PMA
 Fabrication à partir de
@@ -5707,11 +5707,11 @@ cache-nez, cache-col,
 mantilles, voiles et
 voilettes et articles similaires:
 
-62
 63
 64
 65
 66
+67
 
 68
 
@@ -5721,7 +5721,7 @@ la valeur des tissus
 non imprimés utilisés
 n’excède pas 47,5 %
 du prix départ usine
-du produit62, 63
+du produit63, 64
 b)
 Autres pays bénéficiaires
 Tissage accompagné
@@ -5732,7 +5732,7 @@ de tissus non brodés
 dont la valeur
 n’excède pas 40 % du
 prix départ usine du
-produit64, 65
+produit65, 66
 b)
 Autres pays bénéficiaires
 Tissage accompagné
@@ -5744,7 +5744,7 @@ avant enduisage
 n’excède pas 40 % du
 prix départ usine du
 produit, accompagné
-de confection (y compris la coupe)66
+de confection (y compris la coupe)67
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
@@ -5771,12 +5771,12 @@ Désignation des marchandises
 
 6217
 
-67
 68
 69
 70
 71
 72
+73
 
 Ouvraison ou transformation appliquée à des matières non
 originaires conférant le caractère de produit originaire
@@ -5787,7 +5787,7 @@ coupe)
 ou
 fabrication à partir de tissus non brodés dont la
 valeur n’excède pas 40 % du prix départ usine du
-produit67
+produit68
 ou
 confection précédée d’une impression accompagnée d’au moins deux opérations de préparation ou
 de finissage (telles que lavage, blanchiment,
@@ -5796,7 +5796,7 @@ rétrécissement, fini permanent, décatissage,
 imprégnation, stoppage et épincetage), à condition
 que la valeur des tissus non imprimés utilisés
 n’excède pas 47,5 % du prix départ usine du
-produit68, 69
+produit69, 70
 Tissage accompagné de confection (y compris la
 coupe)
 ou
@@ -5807,7 +5807,7 @@ de rétrécissement, fini permanent, décatissage,
 imprégnation, stoppage et épincetage), à condition
 que la valeur des tissus non imprimés utilisés
 n’excède pas 47,5 % du prix départ usine du
-produit70, 71
+produit71, 72
 
 Autres accessoires
 confectionnés du vêtement; parties de vêtements ou d’accessoires du
@@ -5819,7 +5819,7 @@ coupe)
 ou
 fabrication à partir de tissus non brodés dont la
 valeur n’excède pas 40 % du prix départ usine du
-produit72
+produit73
 
 Voir la note introductive 6.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
@@ -5856,7 +5856,7 @@ aluminisée
 enduisage, pourvu que la valeur du tissu avant
 enduisage n’excède pas 40 % du prix départ usine
 du produit, accompagné de confection (y compris
-la coupe)73
+la coupe)74
 – Triplures pour cols et
 Fabrication à partir de matières de toute position,
 poignets, découpées
@@ -5872,14 +5872,14 @@ Autres pays bénéficiaires
 Application de la règle
 relative au chapitre
 Tissage accompagné
-de confection (y compris la coupe)74
+de confection (y compris la coupe)75
 ex chap. 63
 
 6301 à 6304
 
-73
 74
 75
+76
 
 70
 
@@ -5911,7 +5911,7 @@ de l’utilisation d’un
 procédé de fabrication
 de non-tissés, y compris l’aiguilletage, et
 de confection
-(y compris la coupe)75
+(y compris la coupe)76
 
 Voir la note introductive 6.
 Voir la note introductive 6.
@@ -5949,11 +5949,11 @@ voile ou chars à voile;
 articles de campement:
 – En non-tissés
 
-76
 77
-
 78
+
 79
+80
 
 Ouvraison ou transformation appliquée à des matières non
 originaires conférant le caractère de produit originaire
@@ -5962,7 +5962,7 @@ Tissage ou tricotage accompagné de confection
 (y compris la coupe)
 ou
 fabrication à partir de tissus (autres qu’en bonneterie) non brodés dont la valeur n’excède pas 40 %
-du prix départ usine du produit76, 77
+du prix départ usine du produit77, 78
 Tissage ou tricotage accompagné de confection
 (y compris la coupe)
 a)
@@ -5971,7 +5971,7 @@ PMA
 Autres pays bénéfiTissage ou tricotage plus ciaires
 confection (y compris la
 Extrusion de fibres
-coupe)78
+coupe)79
 synthétiques ou
 artificielles, ou filage
 de fibres discontinues
@@ -5979,7 +5979,7 @@ naturelles et/ou
 synthétiques ou
 artificielles, accompagnés de tissage ou de
 tricotage et de confection (y compris la
-coupe)79
+coupe)80
 
 a)
 PMA
@@ -6031,7 +6031,7 @@ originaires conférant le caractère de produit originaire
 – Autres
 
 Tissage accompagné de confection (y compris la
-coupe)80, 81
+coupe)81, 82
 ou
 enduisage, pourvu que la valeur du tissu avant
 enduisage n’excède pas 40 % du prix départ usine
@@ -6082,8 +6082,8 @@ ex chap. 64
 
 Chap. 65
 
-80
 81
+82
 
 72
 
@@ -6263,7 +6263,7 @@ matières:
 (substrats), recouvertes
 d’une couche de métal
 diélectrique, semiconductrices selon les
-normes SEMII82
+normes SEMII83
 – Autres
 Bonbonnes, bouteilles,
 flacons, bocaux, pots,
@@ -6288,7 +6288,7 @@ que ceux des positions
 
 ex 7019
 
-82
+83
 
 74
 
@@ -8122,28 +8122,28 @@ La déclaration d’origine sur facture, dont le texte est présenté ci-après,
 pas être retranscrites.
 Version française:
 L’exportateur des produits couverts par le présent document (autorisation douanière
-no …83) déclare que, sauf indication claire du contraire, ces produits ont l’origine
-préférentielle …84 au sens des règles d’origine du Système généralisé de préférences
+no …84) déclare que, sauf indication claire du contraire, ces produits ont l’origine
+préférentielle …85 au sens des règles d’origine du Système généralisé de préférences
 tarifaires de la Suisse.
 Version anglaise:
 The exporter of the products covered by this document (customs authorization
-No …85) declares that, except where otherwise clearly indicated, these products are
-of preferential …86 origin according to the rules of origin of the Generalized System
+No …86) declares that, except where otherwise clearly indicated, these products are
+of preferential …87 origin according to the rules of origin of the Generalized System
 of Preferences of Switzerland.
 
-(Lieu et date)87
+(Lieu et date)88
 (Signature de l’exportateur et nom
 du signataire en caractères
-d’imprimerie)88
-
-83
+d’imprimerie)89
 
 84
-85
 
+85
 86
+
 87
 88
+89
 
 Lorsque la déclaration sur facture est établie par un exportateur agréé conformément
 à l’art. 35, le numéro d’autorisation de l’exportateur agréé doit être reporté à cet endroit.
