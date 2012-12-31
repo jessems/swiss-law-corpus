@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/521"
 title: "Ordinanza del 25 giugno 2008 concernente i supplementi e la registrazione dei dati nel settore lattiero (Ordinanza sul sostegno del prezzo del latte, OSL)"
 short: "OSL"
 lang: "it"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20110701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
