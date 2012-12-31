@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Ordonnance du 2 décembre 1996 sur les bourses et le commerce des valeurs mobilières (Ordonnance sur les bourses, OBVM)"
 short: "OBVM"
 lang: "fr"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20110801-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les bourses et le commerce des valeurs mobilières
 954.11
 
 (Ordonnance sur les bourses, OBVM)
-du 2 décembre 1996 (Etat le 1er août 2011)
+du 2 décembre 1996 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 24 mars 1995 sur les bourses et le commerce des valeurs
@@ -341,10 +341,10 @@ Abrogé par selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits
 financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 Nouvelle expression selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363). Il a été tenu
-compte de cette modification dans tout le présent texte.
+compte de cette mod. dans tout le texte.
 Nouvelle expression selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363). Il a été tenu
-compte de cette modification dans tout le présent texte.
+compte de cette mod. dans tout le texte.
 
 5
 
@@ -548,7 +548,7 @@ a.
 
 8
 
-les principes de gestion des risques,
+les principes de gestion des risques;
 
 Cet article a actuellement une nouvelle teneur.
 
@@ -605,7 +605,7 @@ transformation d’une entreprise en négociant.
 
 a.
 
-les comptes de capital, et
+les comptes de capital; et
 
 b.15
 
@@ -615,7 +615,7 @@ les créances de tous les autres créanciers en cas de liquidation, de faillite 
 
 Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 Nouvelle teneur selon le ch. I de l’O du 31 mars 2004, en vigueur depuis le
-1er juillet 2004 (RO 2004 2781).
+1er juil. 2004 (RO 2004 2781).
 
 9
 
@@ -636,9 +636,9 @@ fournir, au lieu du capital minimum au sens des al. 2 et 3, une garantie s’él
 1,5 million de francs au moins, par exemple sous la forme d’une garantie bancaire
 ou d’un versement en espèces sur un compte bancaire bloqué.
 5 Si les circonstances le justifient, la FINMA peut fixer un autre seuil de garantie.
-6 Les banques sont soumises aux prescriptions de l’ordonnance du 29 septembre
+6 Les banques sont soumises aux prescriptions de l’ordonnance du 1er juin 2012 sur
+les fonds propres (OFR)16.17
 
-2006 sur les fonds propres16.17
 Art. 23
 
 Informations sur les collaborateurs responsables et les personnes
@@ -682,8 +682,8 @@ sont:
 10
 
 RS 952.03
-Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 29 sept. 2006 sur les fonds propres,
-en vigueur depuis le 1er janv. 2007 (RO 2006 4307).
+Nouvelle teneur selon le ch. 3 de l’annexe 6 à l’O du 1er juin 2012 sur les fonds propres,
+en vigueur depuis le 1er janv. 2013 (RO 2012 5441).
 
 Ordonnance sur les bourses
 
@@ -843,13 +843,11 @@ plus courts.
 moins des coûts complets annuels, lorsque:
 a.
 
-les exigences selon l’art. 33 de l’ordonnance du 29 septembre 2006 sur les
-fonds propres sont inférieures, et
+les exigences selon les art. 42 et 43 de l’OFR25 sont inférieures; et
 
 b.
 
-les fonds propres de base selon l’art. 18 de l’ordonnance du 29 septembre
-2006 sur les fonds propres sont inférieurs à 10 millions de francs.
+les fonds propres de base durs selon l’art. 21 OFR sont inférieurs à 10 millions de francs.26
 
 4 Les coûts complets correspondent aux charges du compte de résultat du dernier
 
@@ -862,12 +860,17 @@ sur les banques.
 22
 23
 24
+25
+26
 
 Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 29 sept. 2006 sur les fonds propres,
 en vigueur depuis le 1er janv. 2007 (RO 2006 4307).
 RS 952.03
 RS 952.02
 RS 952.0
+RS 952.03
+Nouvelle teneur selon le ch. 3 de l’annexe 6 à l’O du 1er juin 2012 sur les fonds propres,
+en vigueur depuis le 1er janv. 2013 (RO 2012 5441).
 
 13
 
@@ -875,21 +878,20 @@ RS 952.0
 
 Bourses et commerce des valeurs mobilières
 
-Art. 29a25
+Art. 29a27
 
 Garantie des dépôts
 (art. 17, 19 et 36a LBVM)
 
-1 L’art. 19 de l’ordonnance du 17 mai 1972 sur les banques26 est applicable aux
+1 L’art. 19 de l’ordonnance du 17 mai 1972 sur les banques28 est applicable aux
 
 négociants en valeurs mobilières qui doivent garantir des liquidités complémentaires
-selon l’art. 37h al. 3 de la loi sur les banques27.
+selon l’art. 37h al. 3 de la loi sur les banques29.
 2 La société d’audit examine, dans le cadre de son activité d’audit, si les liquidités
 
-complémentaires nécessaires sont disponibles et elle expose le résultat de cet examen dans son rapport d’audit. 28
+complémentaires nécessaires sont disponibles et elle expose le résultat de cet examen dans son rapport d’audit. 30
 
-…
-Art. 30 à 3729
+Art. 30 à 3731
 
 Chapitre 4
 Section 1
@@ -925,11 +927,11 @@ exerce son activité exclusivement ou de manière prépondérante en Suisse ou d
 la Suisse, il doit être organisé selon le droit suisse et il est soumis aux dispositions
 légales applicables aux négociants suisses.
 
-25
-26
 27
 28
 29
+30
+31
 
 14
 
@@ -1068,7 +1070,7 @@ désigner la succursale responsable des contacts avec la FINMA.
 
 2 Les succursales doivent respecter collectivement les prescriptions de la loi et de la
 
-présente ordonnance. Un seul rapport d’audit30 suffit.
+présente ordonnance. Un seul rapport d’audit32 suffit.
 Art. 44
 
 Sûretés
@@ -1077,7 +1079,7 @@ Sûretés
 La FINMA peut exiger d’une succursale qu’elle fournisse des sûretés lorsque la
 protection des investisseurs l’exige.
 
-30
+32
 
 16
 
@@ -1129,7 +1131,7 @@ de gestion du négociant étranger et en remet un exemplaire à la FINMA.
 2 Le rapport de gestion du négociant étranger doit être rédigé dans une langue offi-
 
 cielle suisse ou en anglais.
-Art. 4731
+Art. 4733
 Art. 48
 
 Dissolution d’une succursale
@@ -1138,7 +1140,7 @@ Dissolution d’une succursale
 Le négociant étranger qui souhaite dissoudre une succursale demande préalablement
 l’autorisation de la FINMA.
 
-31
+33
 
 Abrogé par selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
@@ -1216,7 +1218,7 @@ Art. 53
 954.11
 
 Membres étrangers d’une bourse
-Négociants étrangers32
+Négociants étrangers34
 (art. 10, al. 4, et 37, LBVM)
 
 1 La FINMA autorise un négociant étranger à s’affilier à une bourse ayant son siège
@@ -1238,7 +1240,7 @@ les autorités de surveillance étrangères compétentes sont en mesure de fourn
 3 Les art. 12 à 14, 16 et 17 de la loi ne sont pas applicables aux membres étrangers
 
 d’une bourse.
-Art. 53a33
+Art. 53a35
 
 Négociants étrangers pour compte propre non soumis
 à une surveillance
@@ -1258,8 +1260,8 @@ activité de surveillance.
 
 ter les art. 12 à 14, 16 et 17 de la loi si l’objectif de protection visé par ces dispositions est atteint d’une autre manière.
 
-32
-33
+34
+35
 
 Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er août 2011
 (RO 2011 3461).
@@ -1352,7 +1354,7 @@ communiquent à la FINMA tout fait permettant de conclure que le négociant ou l
 bourse sont sous domination étrangère ou qu’un changement des personnes étrangères détenant une participation prépondérante s’est produit.
 5 Les banques sous domination étrangère sont régies exclusivement par les prescrip-
 
-tions de la loi du 8 novembre 1934 sur les banques34.
+tions de la loi du 8 novembre 1934 sur les banques36.
 
 Chapitre 7
 
@@ -1362,19 +1364,19 @@ Art. 57
 
 Modification du droit en vigueur
 
-…35
-Art. 5836
+…37
+Art. 5838
 Art. 59
 
 Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 1er février 1997, sous réserve de l’al. 2.
-2 La date de l’entrée en vigueur des art. 54, 55 et 58, al. 8 à 11, sera fixée ultérieurement.37
+2 La date de l’entrée en vigueur des art. 54, 55 et 58, al. 8 à 11, sera fixée ultérieurement.39
 
-34
-35
 36
 37
+38
+39
 
 RS 952.0
 Les modifications peuvent être consultées au RO 1997 85.
