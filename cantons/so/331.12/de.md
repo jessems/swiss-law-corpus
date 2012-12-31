@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "331.12"
 title: "Vollzugsverordnung zum Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung"
 lang: "de"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/79844/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/79845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16115"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Ersatzfreiheitsstrafen, gemeinnütziger
 Arbeit, therapeutischen Massnahmen
 und Verwahrung*
 (Strafvollzugsverordnung)
-Vom 5. November 1991 (Stand 1. Februar 2011)
+Vom 5. November 1991 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 43 des Gesetzes über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen
@@ -38,7 +38,7 @@ Es ist insbesondere zuständig für die bedingte und probeweise Entlassung, die 
 Abteilung Straf- und Massnahmenvollzug
 1
 Die Abteilung Straf- und Massnahmenvollzug (nachstehend Abteilung) ist
-Vollzugsbehörde nach § 218 der Strafprozessordnung3) und insbesondere
+Vollzugsbehörde nach § 218 der Strafprozessordnung 3) und insbesondere
 zuständig für Verwarnungen und die Beobachtung bedingt Verurteilter,
 die nicht unter Bewährungshilfe4) stehen.
 2
@@ -91,7 +91,8 @@ Facharzt oder eine Fachärztin.
 2
 Aufgrund der Berichte beantragt die Abteilung dem Departement den
 Entscheid über die bedingte oder probeweise Entlassung, gegebenenfalls
-die geeigneten Massnahmen wie Probezeit, Bewährungshilfe, soziale Betreuung3) und Weisungen.
+die geeigneten Massnahmen wie Probezeit, Bewährungshilfe, soziale
+Betreuung3) und Weisungen.
 
 2. Allgemeine Vollzugsbestimmungen
 § 5
@@ -197,12 +198,9 @@ die Anbringung zusätzlicher Sicherheitseinrichtungen oder die Unterbringung in 
 Die vorübergehende Unterbringung in einer besonderen Zelle ist auch
 bei erheblicher Störung des Anstaltsbetriebes möglich.
 § 11
-
 Freiwillige Arbeit
-
-Selbstbeschäftigung in den Untersuchungsgefängnissen und Freizeitarbeit dürfen nicht zu Beeinträchtigungen der Sicherheit oder der Gefängnisordnung oder zu Belästigungen von Dritten führen oder mit unverhältnismässigem Aufwand für das Personal verbunden sein.
 1
-
+Selbstbeschäftigung in den Untersuchungsgefängnissen und Freizeitarbeit dürfen nicht zu Beeinträchtigungen der Sicherheit oder der Gefängnisordnung oder zu Belästigungen von Dritten führen oder mit unverhältnismässigem Aufwand für das Personal verbunden sein.
 § 12
 Einkauf
 1
@@ -227,7 +225,7 @@ Kosten und unter Orientierung der Gefangenen zurücksenden. Verderbliche Lebensm
 § 15
 Verkehr mit der Verteidigung
 1
-Besuche der Verteidigung sind in der Regel nach Voranmeldung an Werktagen innerhalb der ordentlichen Arbeitszeit möglich. Ausnahmen regelt
+Besuche der Verteidigung sind in der Regel nach Voranmeldung an Werk tagen innerhalb der ordentlichen Arbeitszeit möglich. Ausnahmen regelt
 die Hausordnung.
 § 15bis* Verdienstanteile
 1
@@ -408,7 +406,7 @@ Der Wechsel von der Halbgefangenschaft oder vom Normalvollzug ins
 Electronic Monitoring ist bei kurzen Freiheitsstrafen ausgeschlossen.
 § 33ter* Voraussetzungen
 1
-Die Bewilligung zum Vollzug einer Strafe in der Form des Electronic Monitoring setzt voraus, dass
+Die Bewilligung zum Vollzug einer Strafe in der Form des Electronic Mo nitoring setzt voraus, dass
 a)
 die verurteilte Person ihr Einverständnis zu dieser Form des Strafvollzuges schriftlich erklärt hat;
 b)
@@ -453,30 +451,29 @@ Abteilung Straf- und Massnahmenvollzug.
 Wird das Electronic Monitoring mit gemeinnütziger Arbeit oder Wohnund Arbeitsexternat1) verbunden, richtet sich der Vollzug nach den für die
 gemeinnützige Arbeit oder für die Halbfreiheit geltenden Bestimmungen.
 § 33quinquies* Bedingte Entlassung
+1
 Sind zwei Drittel der Strafe, mindestens jedoch drei Monate, vollzogen,
 so kann das Departement die verurteilte Person bedingt entlassen. Das
 Verfahren richtet sich nach § 1 dieser Verordnung.
-1
-
 § 33sexies*
-
 Unterbrechung
-
+1
 Der Vollzug des Electronic Monitoring darf nur aus wichtigen Gründen
 unterbrochen werden. Als wichtige Gründe gelten ausserordentliche persönliche oder familiäre oder durch Arbeit, Ausbildung oder Beschäftigung
 bedingte Umstände.
-1
-
 § 33septies* Versicherung
 1
 Die verurteilte Person hat selbst für einen genügenden Versicherungsschutz zu sorgen.
 § 33octies*
 Kosten
 1
-Die Kosten der Umrüstung des örtlichen Telefonanschlusses für den Vollzug des Electronic Monitorings trägt die verurteilte Person.
+Die Kosten der Installation der Infrastruktur für den Vollzug des Electronic Monitoring trägt die verurteilte Person.*
 2
-Erzielt die verurteilte Person während der Strafverbüssung ein Einkommen, hat sie pro Vollzugstag einen Kostenbeitrag von 22.50 Franken zu
-leisten.
+Pro Vollzugstag hat die verurteilte Person höchstens 22.50 Franken zu
+leisten. Die Kostenbeteiligung richtet sich nach den finanziellen Verhältnissen.*
+3
+Ist die Bezahlung der Kostenbeteiligung bis zum vereinbarten Termin
+nicht erfolgt, kann das Electronic Monitoring abgebrochen und die verurteilte Person in den Normalvollzug versetzt werden.*
 
 1)
 
@@ -526,7 +523,7 @@ noch von den von der Massnahme Betroffenen selbst bestritten werden
 können (Artikel 380 Absatz 2 StGB), unter Vorbehalt der Unterstützungspflicht der Verwandten (Artikel 328 ZGB) wie folgt getragen:*
 a)
 Wenn der Kanton Solothurn nur Urteilskanton ist, vom Staat.
-b)* Wenn der Kanton Solothurn nur Heimatkanton oder nur Urteilsund Heimatkanton ist, von der Einwohnergemeinde des Heimatortes. Die Kosten werden nach Massgabe des Gesetzes über die öffentliche Sozialhilfe (Sozialhilfegesetz) vom 2. Juli 19891) getragen.
+b)* Wenn der Kanton Solothurn nur Heimatkanton oder nur Urteilsund Heimatkanton ist, von der Einwohnergemeinde des Heimatortes. Die Kosten werden nach Massgabe des Gesetzes über die öffentliche Sozialhilfe (Sozialhilfegesetz) vom 2. Juli 1989 1) getragen.
 c)
 Wenn der Kanton Solothurn nur Wohnkanton oder nur Urteils- und
 Wohnkanton ist, von der Einwohnergemeinde. Der Staat leistet Beiträge nach § 54 des Sozialhilfegesetzes.
@@ -561,7 +558,7 @@ führen die Verhandlungen mit den ausserkantonalen Amtsstellen und den
 Anstalten. Bei Massnahmen nach § 35 stellen sie fest, ob die betroffene
 Person, ihre Eltern oder andere Verwandte zur Bezahlung der Kosten verpflichtet werden können und welche Gemeinwesen allenfalls zahlungspflichtig sind.
 2
-Die Zahlungen für Massnahmen nach § 35 erfolgen zulasten des Massnahmenvollzugskredites des kantonalen Sozialamtes1).
+Die Zahlungen für Massnahmen nach § 35 erfolgen zulasten des Massnahmenvollzugskredites des kantonalen Sozialamtes 1).
 § 40
 Vollzug der aufgeschobenen Strafe
 1
@@ -599,7 +596,7 @@ Die Bestimmungen gelten sinngemäss auch für den Vollzug der Untersuchungshaft 
 § 44
 Aufgabe der Polizei
 44
-Überwachung und Leibesvisitation richten sich nach dem Dienstreglement für die Kantonspolizei vom 21. Mai 19911).
+Überwachung und Leibesvisitation richten sich nach dem Dienstreglement für die Kantonspolizei vom 21. Mai 1991 1).
 § 45
 Einlieferung
 1
@@ -778,7 +775,7 @@ f)
 die Verordnung über die Untersuchungs- und Bezirksgefängnisse
 vom 19. November 19764);
 die Verordnung über die innerkantonale Tragung der Kosten des
-Vollzugs strafrechtlicher Massnahmen vom 14. Oktober 19582);
+Vollzugs strafrechtlicher Massnahmen vom 14. Oktober 1958 2);
 die Hausordnung für die Strafanstalt Oberschöngrün vom 21. Januar
 19763).
 
@@ -801,7 +798,7 @@ GS 81, 95 (BGS 331.51).
 GS 87, 21 (BGS 333.181.1).
 
 331.12
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 12.09.1995
 12.09.1995
@@ -891,6 +888,8 @@ Ingress
 31.08.2010
 31.08.2010
 09.11.2010
+21.08.2012
+21.08.2012
 
 01.01.2007
 01.01.2007
@@ -921,6 +920,8 @@ Ingress
 01.01.2011
 01.01.2011
 01.02.2007
+01.01.2013
+01.01.2013
 
 § 1 Abs. 3
 § 2bis
@@ -951,6 +952,8 @@ Titel 7.
 § 61
 § 62
 § 37 Abs. 1bis
+§ 33octies Abs. 1
+§ 33octies Abs. 2
 
 Änderung
 eingefügt
@@ -998,217 +1001,267 @@ eingefügt
 geändert
 totalrevidiert
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+
+GS Fundstelle
+GS 2012, 50
+GS 2012, 50
+
+15
+
+331.12
+Beschluss
+21.08.2012
+
+16
+
+Inkrafttreten
+01.01.2013
+
+Element
+§ 33octies Abs. 3
+
+Änderung
+eingefügt
+
+GS Fundstelle
+GS 2012, 50
+
+331.12
+* Änderungstabelle - Nach Artikel
+Element
+Erlasstitel
+Ingress
+§1
+
+Beschluss
+24.04.2007
+24.04.2007
+24.04.2007
+
+Inkrafttreten
+01.01.2007
+01.01.2007
+01.01.2007
+
+§ 1 Abs. 3
+§ 2 Abs. 3
+§ 2bis
+§ 2ter
+§ 2quater
+§ 5 Abs. 1, a)
+§ 5 Abs. 1, b)
+§ 5 Abs. 1, e)
+§ 5 Abs. 1, f)
+§ 5 Abs. 1, h)
+§ 5 Abs. 1, k)
+§ 5 Abs. 2
+§6
+§ 15bis
+§ 20
+§ 24
+§ 25 Abs. 1
+§ 26
+§ 30 Abs. 1
+§ 30 Abs. 2
+§ 30 Abs. 3
+§ 32
+§ 33
+§ 33bis
+§ 33ter
+§ 33quater
+§ 33quinquies
+§ 33sexies
+§ 33septies
+§ 33octies
+§ 33octies Abs. 1
+§ 33octies Abs. 2
+§ 33octies Abs. 3
+§ 36
+§ 37 Abs. 1
+§ 37 Abs. 1, b)
+§ 37 Abs. 1, d)
+§ 37 Abs. 1bis
+§ 37 Abs. 2
+§ 38 Abs. 2
+§ 41
+Titel 7.
+§ 59
+§ 60
+§ 61
+§ 62
+
+24.04.2007
+28.10.2002
+24.04.2007
+24.04.2007
+24.04.2007
+24.04.2007
+24.04.2007
+24.04.2007
+24.04.2007
+24.04.2007
+24.04.2007
+24.04.2007
+24.04.2007
+12.09.1995
+24.04.2007
+12.09.1995
+24.04.2007
+24.04.2007
+24.04.2007
+24.04.2007
+17.12.2002
+24.04.2007
+24.04.2007
+23.09.2002
+23.09.2002
+23.09.2002
+23.09.2002
+23.09.2002
+23.09.2002
+23.09.2002
+21.08.2012
+21.08.2012
+21.08.2012
+24.04.2007
+24.04.2007
+23.10.1995
+23.10.1995
+09.11.2010
+15.01.2002
+27.06.2005
+24.04.2007
+31.08.2010
+31.08.2010
+31.08.2010
+31.08.2010
+31.08.2010
+
+01.01.2007
+01.01.2003
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.1996
+01.01.2007
+01.01.1996
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.03.2003
+01.01.2007
+01.01.2007
+01.06.2003
+01.06.2003
+01.06.2003
+01.06.2003
+01.06.2003
+01.06.2003
+01.06.2003
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2007
+01.01.2007
+01.01.1996
+01.01.1996
+01.02.2007
+01.01.2002
+01.08.2005
+01.01.2007
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+Änderung
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+totalrevidiert
+eingefügt
+totalrevidiert
+totalrevidiert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+totalrevidiert
+geändert
+totalrevidiert
 aufgehoben
 aufgehoben
 aufgehoben
 
 GS Fundstelle
+GS 2012, 50
+GS 2012, 50
+GS 2012, 50
 -
 
-15
+17
 
 331.12
-Änderungstabelle - Nach Artikel
 Element
-Erlasstitel
-Ingress
-§1
+§ 62bis
+
+18
 
 Beschluss
-24.04.2007
-24.04.2007
 24.04.2007
 
 Inkrafttreten
 01.01.2007
-01.01.2007
-01.01.2007
-
-§ 1 Abs. 3
-§ 2 Abs. 3
-§ 2bis
-§ 2ter
-§ 2quater
-§ 5 Abs. 1, a)
-§ 5 Abs. 1, b)
-§ 5 Abs. 1, e)
-§ 5 Abs. 1, f)
-§ 5 Abs. 1, h)
-§ 5 Abs. 1, k)
-§ 5 Abs. 2
-§6
-§ 15bis
-§ 20
-§ 24
-§ 25 Abs. 1
-§ 26
-§ 30 Abs. 1
-§ 30 Abs. 2
-§ 30 Abs. 3
-§ 32
-§ 33
-§ 33bis
-§ 33ter
-§ 33quater
-§ 33quinquies
-§ 33sexies
-§ 33septies
-§ 33octies
-§ 36
-§ 37 Abs. 1
-§ 37 Abs. 1, b)
-§ 37 Abs. 1, d)
-§ 37 Abs. 1bis
-§ 37 Abs. 2
-§ 38 Abs. 2
-§ 41
-Titel 7.
-§ 59
-§ 60
-§ 61
-§ 62
-§ 62bis
-
-24.04.2007
-28.10.2002
-24.04.2007
-24.04.2007
-24.04.2007
-24.04.2007
-24.04.2007
-24.04.2007
-24.04.2007
-24.04.2007
-24.04.2007
-24.04.2007
-24.04.2007
-12.09.1995
-24.04.2007
-12.09.1995
-24.04.2007
-24.04.2007
-24.04.2007
-24.04.2007
-17.12.2002
-24.04.2007
-24.04.2007
-23.09.2002
-23.09.2002
-23.09.2002
-23.09.2002
-23.09.2002
-23.09.2002
-23.09.2002
-24.04.2007
-24.04.2007
-23.10.1995
-23.10.1995
-09.11.2010
-15.01.2002
-27.06.2005
-24.04.2007
-31.08.2010
-31.08.2010
-31.08.2010
-31.08.2010
-31.08.2010
-24.04.2007
-
-01.01.2007
-01.01.2003
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.1996
-01.01.2007
-01.01.1996
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.03.2003
-01.01.2007
-01.01.2007
-01.06.2003
-01.06.2003
-01.06.2003
-01.06.2003
-01.06.2003
-01.06.2003
-01.06.2003
-01.01.2007
-01.01.2007
-01.01.1996
-01.01.1996
-01.02.2007
-01.01.2002
-01.08.2005
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2007
-
-16
 
 Änderung
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-totalrevidiert
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-aufgehoben
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
 eingefügt
 
 GS Fundstelle
