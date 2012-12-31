@@ -4,8 +4,8 @@ sr: "531.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/956_956_956"
 title: "Ordinanza del 6 luglio 1983 sui principi generali della costituzione di scorte (Ordinanza sulla costituzione di scorte)"
 lang: "it"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/956_956_956/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-956_956_956-20120601-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/956_956_956/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-956_956_956-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sui principi generali della costituzione di scorte
 531.211
 
 (Ordinanza sulla costituzione di scorte)
-del 6 luglio 1983 (Stato 1° giugno 2012)
+del 6 luglio 1983 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4, 8, 10, 10a, 11, 16, 27, 28 capoverso 4, 52, 55, 56 e 57 della legge
@@ -147,17 +147,16 @@ suo obbligo di costituire scorte a un terzo qualificato (costituzione di scorte 
 2 Sono considerati terzi anche le società la cui attività principale consiste nella
 gestione di depositi con scorte obbligatorie per un determinato ramo dell’economia
 (costituzione di scorte obbligatorie in comune).
-3 Il Dipartimento federale dell’economia (Dipartimento) determina mediante istru-
+3 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)13
 
-zioni la parte dell’obbligo di costituire scorte che i depositari possono trasferire a
-terzi.
+determina mediante istruzioni la parte dell’obbligo di costituire scorte che i depositari possono trasferire a terzi.
 Art. 7
 
 Finanziamento delle scorte obbligatorie
 
-1 Per sgravare finanziariamente i depositari delle scorte obbligatorie, il Dipartimento
+1 Per sgravare finanziariamente i depositari delle scorte obbligatorie, il DEFR prende
 
-prende provvedimenti volti a procurare crediti a basso saggio d’interesse.
+provvedimenti volti a procurare crediti a basso saggio d’interesse.
 2 I depositari delle scorte obbligatorie che intendono assumere un credito bancario
 
 garantito dalla Confederazione devono, nei confronti della banca, dimostrare la loro
@@ -167,8 +166,8 @@ della scorta obbligatoria.
 3 Se i prezzi di base delle merci oggetto di scorte obbligatorie sono ammortizzati e si
 
 situano nettamente al di sotto del valore di mercato, il credito può ammontare fino al
-100 per cento del valore determinante delle merci oggetto della scorta obbligatoria.13
-Art. 7a14
+100 per cento del valore determinante delle merci oggetto della scorta obbligatoria.14
+Art. 7a15
 
 Modalità di tassazione delle scorte obbligatorie
 
@@ -176,6 +175,13 @@ Modalità di tassazione delle scorte obbligatorie
 
 al momento dell’allestimento dell’imposta federale diretta sono ammesse le seguenti
 rettifiche di valore:
+
+12
+13
+
+14
+15
+
 a.
 
 per la costituzione imperativa di scorte obbligatorie, al massimo il 50 per
@@ -186,14 +192,10 @@ b.
 per la costituzione volontaria di scorte obbligatorie, al massimo l’80 per cento del prezzo d’acquisto o di produzione; se è inferiore, il prezzo effettivo
 della merce serve di base per calcolare la rettifica di valore.
 
-2 La tassazione di riserve latenti risultanti dalle rettifiche di valore giusta il capover-
-
-so 1 avviene al momento della liquidazione di queste ultime.
-12
-13
-14
-
 Introdotto dal n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001 (RU 2001 1448).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 Introdotto dal n. I dell’O del 25 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3279).
 Introdotto dal n. I dell’O del 22 nov. 2006, in vigore dal 1° feb. 2007 (RU 2006 5341).
 
@@ -203,6 +205,9 @@ Introdotto dal n. I dell’O del 22 nov. 2006, in vigore dal 1° feb. 2007 (RU 2
 
 Difesa economica
 
+2 La tassazione di riserve latenti risultanti dalle rettifiche di valore giusta il capover-
+
+so 1 avviene al momento della liquidazione di queste ultime.
 3 Qualora in seguito a una modifica del contratto effettuata dall’Ufficio federale il
 
 contenuto delle riserve non sia più soggetto alla costituzione di scorte obbligatorie,
@@ -252,15 +257,13 @@ Art. 10
 Controllo delle scorte obbligatorie
 
 L’Ufficio federale emana istruzioni per gli organi incaricati dell’esecuzione del controllo delle scorte obbligatorie.
-Art. 10a15
+Art. 10a16
 
 Obbligo di fornire informazioni
 
 L’Amministrazione federale delle dogane e l’Istituto svizzero per gli agenti terapeutici (Swissmedic) mettono, nella dovuta forma, i dati necessari per le autorizzazioni
 e le importazioni, in particolare le dichiarazioni doganali, a disposizione dell’Ufficio
-federale e delle organizzazioni da esso incaricate di rilasciare i permessi d’importazione o di censire i depositari delle scorte obbligatorie.
-
-15
+16
 
 4
 
@@ -268,9 +271,10 @@ Introdotto dal n. I dell’O del 22 nov. 2006, in vigore dal 1° feb. 2007 (RU 2
 
 Costituzione di scorte
 
-Art. 1116
-
 531.211
+
+federale e delle organizzazioni da esso incaricate di rilasciare i permessi d’importazione o di censire i depositari delle scorte obbligatorie.
+Art. 1117
 
 Fondi di garanzia e istituzioni analoghe
 
@@ -287,13 +291,13 @@ richiesta motivata:
 a.
 
 le disposizioni emanate per precisare i diritti e gli obblighi dei membri e
-fondate sugli statuti approvati dal Dipartimento;
+fondate sugli statuti approvati dal DEFR;
 
 b.
 
-le decisioni in merito ai contributi versati ai fondi di garanzia. 17
+le decisioni in merito ai contributi versati ai fondi di garanzia. 18
 
-2bis L’approvazione avviene sotto forma di decisione.18
+2bis L’approvazione avviene sotto forma di decisione.19
 3 I fondi di garanzia e altre istituzioni analoghe devono essere esaminati almeno una
 
 volta all’anno da organi di controllo o di revisione indipendenti. Questi presentano
@@ -303,28 +307,25 @@ istituzioni analoghe siano usati conformemente al loro scopo e affinché i contr
 riscossi siano proporzionati al fabbisogno finanziario. Se l’utilizzo dei mezzi
 finanziari non avviene conformemente al loro scopo o i contributi non sono
 proporzionati al fabbisogno finanziario, l’Ufficio federale impone alla corporazione
-interessata di effettuare gli adattamenti necessari.19
+interessata di effettuare gli adattamenti necessari.20
 
-Art. 11a20
+Art. 11a21
 
 Fissazione del livello massimo dei contributi ai fondi di garanzia
 
-1 Il Dipartimento può fissare il livello massimo dei contributi ai fondi di garanzia
+1 Il DEFR può fissare il livello massimo dei contributi ai fondi di garanzia tarifficati
 
-tarifficati nel contesto dell’accordo agrario dell’Uruguay-Round/OMC per lo zucchero, i grassi e gli oli commestibili, i foraggi e i semi da foraggio.
+nel contesto dell’accordo agrario dell’Uruguay-Round/OMC per lo zucchero, i
+grassi e gli oli commestibili, i foraggi e i semi da foraggio.
 2 Se il livello massimo dei contributi ai fondi di garanzia tarifficati è ridotto in fun-
 
 zione degli obblighi dell’OMC, detti montanti sono ridotti nella stessa proporzione
 dell’aliquota doganale per le merci interessate.
-3 È possibile derogare a tale regola qualora gli obiettivi di approvvigionamento eco-
-
-nomico del Paese siano minacciati dall’abbassamento dei contributi ai fondi di ga-
-
-16
 17
 18
 19
 20
+21
 
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
 (RU 2001 1448).
@@ -341,15 +342,16 @@ Introdotto dal n.I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995 (RU 19
 
 Difesa economica
 
-ranzia o i mezzi disponibili dei fondi di garanzia in questione permettano di ridurre i
+3 È possibile derogare a tale regola qualora gli obiettivi di approvvigionamento eco-
+
+nomico del Paese siano minacciati dall’abbassamento dei contributi ai fondi di garanzia o i mezzi disponibili dei fondi di garanzia in questione permettano di ridurre i
 contributi in misura maggiore.
 
-Sezione 3:21 Liberazione di scorte obbligatorie in caso di grave penuria
+Sezione 3:22 Liberazione di scorte obbligatorie in caso di grave penuria
 Art. 12
-1 Il Dipartimento può ordinare la liberazione di scorte obbligatorie se le perturbazio-
+1 Il DEFR può ordinare la liberazione di scorte obbligatorie se le perturbazioni dei
 
-ni dei mercati generano situazioni di grave penuria (Titolo terzo LAP). Esso può
-subordinare la liberazione a determinate condizioni.
+mercati generano situazioni di grave penuria (Titolo terzo LAP). Esso può subordinare la liberazione a determinate condizioni.
 2 L’Ufficio federale disciplina con i depositari delle scorte obbligatorie la liberazio-
 
 ne nel singolo caso. A tal fine, nell’ambito della costituzione imperativa di scorte
@@ -364,21 +366,22 @@ d’importanza vitale devono essere coordinati con le altre statistiche federali
 2 L’Ufficio federale può utilizzare per fini statistici i dati ottenuti nell’esecuzione.
 
 Sezione 5: Disposizioni finali
-Art. 1422
+Art. 1423
 
 Esecuzione
 
-1 L’Ufficio federale è incaricato di eseguire la presente ordinanza in quanto il Dipar-
+1 L’Ufficio federale è incaricato di eseguire la presente ordinanza in quanto il DEFR
 
-timento non affidi l’esecuzione a un altro servizio. Esso può affidare l’esecuzione di
-controlli e rilevamenti, sotto la sua sorveglianza, ai settori dell’approvvigionamento
-economico del Paese, ai Cantoni o a corporazioni di diritto pubblico o privato nonché a organizzazioni dell’economia.
-2 Sentite le cerchie economiche interessate, il Dipartimento emana istruzioni d’ese-
+non affidi l’esecuzione a un altro servizio. Esso può affidare l’esecuzione di controlli
+e rilevamenti, sotto la sua sorveglianza, ai settori dell’approvvigionamento economico del Paese, ai Cantoni o a corporazioni di diritto pubblico o privato nonché a
+organizzazioni dell’economia.
+2 Sentite le cerchie economiche interessate, il DEFR emana istruzioni d’esecuzione
 
-cuzione relative alla costituzione delle scorte obbligatorie all’attenzione delle corporazioni che amministrano un fondo di garanzia o istituzioni analoghe.
+relative alla costituzione delle scorte obbligatorie all’attenzione delle corporazioni
+che amministrano un fondo di garanzia o istituzioni analoghe.
 
-21
 22
+23
 
 6
 
@@ -395,7 +398,7 @@ Art. 15
 
 Abrogazione
 
-L’ordinanza del 15 luglio 195823 concernente la preparazione della difesa nazionale
+L’ordinanza del 15 luglio 195824 concernente la preparazione della difesa nazionale
 economica (misure preparatorie e misure da prendere in tempi malsicuri) è abrogata.
 Art. 16
 
@@ -410,7 +413,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 1983.
 
-23
+24
 
 [RU 1958 482, 1959 599, 1969 81 n. II lett. E n. 10]
 
