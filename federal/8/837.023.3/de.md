@@ -4,214 +4,114 @@ sr: "837.023.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/326"
 title: "Verordnung vom 29. Juni 2001 über die Entschädigung der Kantone für den Vollzug des Arbeitslosenversicherungsgesetzes (AVIG-Vollzugskostenentschädigungs-Verordnung)"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/326/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-326-20020101-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/326/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2001-326-20130101-de-xml-11.xml"
+format: "akn"
 ---
 
 837.023.3
-Verordnung
-über die Entschädigung der Kantone für den Vollzug des
-Arbeitslosenversicherungsgesetzes
-(AVIG-Vollzugskostenentschädigungsverordnung)
-vom 29. Juni 2001 (Stand am 18. September 2001)
 
-Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf die Artikel 122a und 122b der Arbeitslosenversicherungsverordnung
-vom 31. August 19831 (AVIV),
+Verordnung <br>über die Entschädigung der Kantone für den Vollzug des Arbeitslosenversicherungsgesetzes
+
+(AVIG-Vollzugskostenentschädigungsverordnung)
+
+vom 29. Juni 2001 (Stand am 1. Januar 2013) (Stand am 1. Januar 2013)
+
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung[^1],
+
+gestützt auf die Artikel 122*a* und 122*b* der Arbeitslosenversicherungsverordnung vom 31. August 1983[^2] (AVIV),
+
 verordnet:
 
-Art. 1
+###### Art. 1 Entschädigungsanspruch
 
-Entschädigungsanspruch
+Den Kantonen werden nach den Artikeln 17 Absatz 5 und 92 Absatz 7 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^3] (AVIG) die Kosten entschädigt für:
 
-Den Kantonen werden nach den Artikeln 17 Absatz 5 und 92 Absatz 7 des Arbeitslosenversicherungsgesetzes vom 25. Juni 19822 (AVIG) die Kosten entschädigt für:
-a.
+- a. die Wahrnehmung von Aufgaben nach Artikel 85 Absatz 1 Buchstaben d, e und g–k AVIG;
+- b. den Betrieb der Regionalen Arbeitsvermittlungszentren RAV (Art. 85*b*AVIG);
+- c. den Betrieb von Logistikstellen für arbeitsmarktliche Massnahmen, LAM (Art. 119*d* AVIV);
+- d. die Durchführung der Fachberatungsgespräche (Art. 17 Abs. 5 AVIG);
+- e. die tripartiten Kommissionen ( Art. 85*c* AVIG)
+- f. die Erhaltung der erforderlichen Minimalstrukturen (Art. 122*a* Abs. 3 AVIV)
 
-die Wahrnehmung von Aufgaben nach Artikel 85 Absatz 1 Buchstaben d, e
-und g–k AVIG;
+###### Art. 2 Entschädigungsumfang
 
-b.
+Die Entschädigung für die Vollzugsaufgaben nach Artikel 1 bemisst sich nach den anrechenbaren Betriebskosten und den anrechenbaren Investitionskosten. Einnahmen werden von der Entschädigung abgezogen.
 
-den Betrieb der Regionalen Arbeitsvermittlungszentren RAV (Art. 85b
-AVIG);
+###### Art. 3 Bezugsgrösse und Bemessungsperiode
 
-c.
+<sup>1</sup> Bezugsgrösse für die Berechnung der Vollzugskosten ist der Jahresdurchschnitt der gemeldeten Stellensuchenden eines Kantons in der Bemessungsperiode.
 
-den Betrieb von Logistikstellen für arbeitsmarktliche Massnahmen, LAM
-(Art. 119d AVIV);
+<sup>2</sup>
 
-d.
+Als Bemessungsperiode kann gewählt werden:
 
-die Durchführung der Fachberatungsgespräche (Art. 17 Abs. 5 AVIG);
+- a. das Rechnungsjahr; oder
+- b. das Vorjahr des Rechnungsjahres.
 
-e.
+<sup>3</sup> Liegt die nach Absatz 1 ermittelte durchschnittliche Anzahl Stellensuchender im Rechnungsjahr um mehr als 12 Prozent unter dem Wert der Abrechnung des Vorjahres, so wird für die Berechnung der Quote zur Ermittlung des Betriebskostenansatzes der um mindestens 12 Prozent reduzierte Wert der der Abrechnung des Vorjahres zugrunde liegt, herangezogen.
 
-die tripartiten Kommissionen ( Art. 85c AVIG)
+###### Art. 4 Berechnung der Betriebskostenentschädigung
 
-f.
+<sup>1</sup>
 
-die Erhaltung der erforderlichen Minimalstrukturen (Art. 122a Abs. 3
-AVIV)
+Die Entschädigung für die Betriebskosten ergibt sich aus der Multiplikation der Bezugsgrösse (Art. 3 Abs. 1) und einem Betriebskostenansatz, der sich nach der Stellensuchendenquote des Kantons in der gewählten Bemessungsperiode richtet. Der Betriebskostenansatz wird nach folgender Formel ermittelt:
 
-Art. 2
+- a. Stellensuchendenquote ab 1,2 bis und mit 4 Prozent: 3650 Franken – (Stellensuchendenquote × 285 Franken)
+- b. Stellensuchendenquote über 4 bis und mit 10 Prozent: 3182 Franken – (Stellensuchendenquote × 168 Franken)
 
-Entschädigungsumfang
+<sup>2</sup> Liegt die Stellensuchendenquote unter 1,2 oder über 10 Prozent, so wird die Betriebskostenentschädigung auf der Grundlage einer Stellensuchendenquote von 1,2 beziehungsweise von 10 Prozent berechnet.
 
-Die Entschädigung für die Vollzugsaufgaben nach Artikel 1 bemisst sich nach den
-anrechenbaren Betriebskosten und den anrechenbaren Investitionskosten. Einnahmen werden von der Entschädigung abgezogen.
-Art. 3
+<sup>3</sup> Entschädigt werden die effektiv angefallenen, anrechenbaren Betriebskosten.
 
-Bezugsgrösse und Bemessungsperiode
+<sup>4</sup> Nicht ausgeschöpfte Betriebskosten können nicht auf das nächste Rechnungsjahr übertragen werden.
 
-1 Bezugsgrösse für die Berechnung der Vollzugskosten ist der Jahresdurchschnitt
+###### Art. 5 Berechnung der Investitionskosten
 
-der gemeldeten Stellensuchenden eines Kantons in der Bemessungsperiode.
+<sup>1</sup> Die Entschädigung für die Investitionskosten ergibt sich aus der Multiplikation der Bezugsgrösse mit einem Investitionskostenansatz von 60 Franken.
 
-1
-2
+<sup>2</sup> Die Ausgleichsstelle führt für jeden Kanton ein Investitionskonto. Sie kann Investitionskosten bevorschussen.
 
-SR 837.02
-SR 837.0
+<sup>3</sup> Entschädigt werden die effektiv angefallenen, anrechenbaren Investitionskosten.
 
-1
+<sup>4</sup> Werden die maximal anrechenbaren Investitionskosten nach Absatz 1 in einem Rechnungsjahr nicht ausgeschöpft, so wird der nicht ausgeschöpfte Betrag jeweils dem Investitionskonto des betreffenden Kantons gutgeschrieben.
 
-837.023.3
+<sup>5</sup> Die zu Lasten des Ausgleichsfonds erfolgten Investitionen bleiben im Eigentum der Arbeitslosenversicherung.
 
-Arbeitslosenversicherung
+###### Art. 6 Anpassung der Ansätze
 
-2 Als Bemessungsperiode kann gewählt werden:
+<sup>1</sup> Ist gemäss Prognosen für ein Rechnungsjahr eine gesamtschweizerische Stellensuchendenquote von über 6 Prozent zu erwarten, so kann die Aufsichtskommission auf Vorschlag der Ausgleichsstelle die Ansätze nach Artikel 4 Absatz 1 und Artikel 5 Absatz 1 anpassen.
 
-a.
+<sup>2</sup> Die Ansätze nach Artikel 4 Absatz 1 und Artikel 5 Absatz 1 werden jährlich angepasst, sofern die aufgelaufene Teuerung seit der letzten Anpassung 2 Prozent übersteigt.
 
-das Rechnungsjahr; oder
+###### Art. 7 Besondere Situationen
 
-b.
+In besonderen Situationen kann die Ausgleichsstelle Kosten entschädigen, welche über den maximal anrechenbaren Betriebskosten (Art. 4 Abs. 1, 2 und 3) oder den maximal anrechenbaren Investitionskosten (Art. 5 Abs. 1) liegen. Diese Kosten müssen bei einer wirtschaftlichen Betriebsführung notwendig sein. Die Ausgleichsstelle informiert die Aufsichtskommission jährlich über diese besonderen Kosten.
 
-das Vorjahr des Rechnungsjahres.
+###### Art. 8 Buchhaltung und Revision
 
-3 Liegt die nach Absatz 1 ermittelte durchschnittliche Anzahl Stellensuchender im
+<sup>1</sup> Über die aufgewendeten Mittel ist ordnungsgemäss Buch zu führen.
 
-Rechnungsjahr um mehr als 12 Prozent unter dem Wert der Abrechnung des Vorjahres, so wird für die Berechnung der Quote zur Ermittlung des Betriebskostenansatzes der um mindestens 12 Prozent reduzierte Wert der der Abrechnung des
-Vorjahres zugrunde liegt, herangezogen.
-Art. 4
+<sup>2</sup> Die Buchhaltung und die Abrechnung werden von der Ausgleichsstelle auf ihre Richtigkeit und Vollständigkeit geprüft. Die Ausgleichsstelle kann diese Aufgabe einer externen Revisionsgesellschaft übertragen.
 
-Berechnung der Betriebskostenentschädigung
-
-1 Die Entschädigung für die Betriebskosten ergibt sich aus der Multiplikation der
-
-Bezugsgrösse (Art. 3 Abs. 1) und einem Betriebskostenansatz, der sich nach der
-Stellensuchendenquote des Kantons in der gewählten Bemessungsperiode richtet.
-Der Betriebskostenansatz wird nach folgender Formel ermittelt:
-a.
-
-Stellensuchendenquote ab 1,2 bis und mit 4 Prozent:
-3650 Franken – (Stellensuchenquote x 285 Franken)
-
-b.
-
-Stellensuchendenquote über 4 bis und mit 10 Prozent:
-3182 Franken – (Stellensuchenquote x 168 Franken)
-
-2 Liegt die Stellensuchendenquote unter 1,2 oder über 10 Prozent, so wird die Be-
-
-triebskostenentschädigung auf der Grundlage einer Stellensuchendenquote von 1,2
-beziehungsweise von 10 Prozent berechnet.
-3 Entschädigt werden die effektiv angefallenen, anrechenbaren Betriebskosten.
-4 Nicht ausgeschöpfte Betriebskosten können nicht auf das nächste Rechnungsjahr
-
-übertragen werden.
-Art. 5
-
-Berechnung der Investitionskosten
-
-1 Die Entschädigung für die Investitionskosten ergibt sich aus der Multiplikation der
-
-Bezugsgrösse mit einem Investitioskostenansatz von 60 Franken.
-2 Die Ausgleichsstelle führt für jeden Kanton ein Investitionskonto. Sie kann Inves-
-
-titionskosten bevorschussen.
-3 Entschädigt werden die effektiv angefallenen, anrechenbaren Investitionskosten.
-4 Werden die maximal anrechenbaren Investitionskosten nach Absatz 1 in einem
-Rechnungsjahr nicht ausgeschöpft, so wird der nicht ausgeschöpfte Betrag jeweils
-dem Investitionskonto des betreffenden Kantons gutgeschrieben.
-5 Die zu Lasten des Ausgleichsfonds erfolgten Investitionen bleiben im Eigentum
-der Arbeitslosenversicherung.
-
-Art. 6
-
-Anpassung der Ansätze
-
-1 Ist gemäss Prognosen für ein Rechnungsjahr eine gesamtschweizerische Stellen-
-
-suchendenquote von über 6 Prozent zu erwarten, so kann die Aufsichtskommission
-
-2
-
-AVIG-Vollzugskostenentschädigungsverordnung
-
-837.023.3
-
-auf Vorschlag der Ausgleichsstelle die Ansätze nach Artikel 4 Absatz 1 und Artikel 5 Absatz 1 anpassen.
-2 Die Ansätze nach Artikel 4 Absatz 1 und Artikel 5 Absatz 1 werden jährlich ange-
-
-passt, sofern die aufgelaufene Teuerung seit der letzten Anpassung 2 Prozent übersteigt.
-Art. 7
-Besondere Situationen
-In besonderen Situationen kann die Ausgleichsstelle Kosten entschädigen, welche
-über den maximal anrechenbaren Betriebskosten (Art. 4 Abs. 1, 2 und 3) oder den
-maximal anrechenbaren Investitionskosten (Art. 5 Abs.1) liegen. Diese Kosten müssen bei einer wirtschaftlichen Betriebsführung notwendig sein. Die Ausgleichsstelle
-informiert die Aufsichtskommission jährlich über diese besonderen Kosten.
-Art. 8
-
-Buchhaltung und Revision
-
-1 Über die aufgewendeten Mittel ist ordnungsgemäss Buch zu führen.
-2 Die Buchhaltung und die Abrechnung werden von der Ausgleichsstelle auf ihre
-
-Richtigkeit und Vollständigkeit geprüft. Die Ausgleichsstelle kann diese Aufgabe
-einer externen Revisionsgesellschaft übertragen.
-Art. 9
-
-Weisungen der Ausgleichsstelle
+###### Art. 9 Weisungen der Ausgleichsstelle
 
 Die Ausgleichsstelle kann Weisungen erlassen über die:
-a.
 
-Unterscheidung zwischen Investitions- und Betriebskosten;
+- a. Unterscheidung zwischen Investitions- und Betriebskosten;
+- b. Anrechenbarkeit der Kosten;
+- c. Abschreibungsraten der Investitionen;
+- d. Übertragbarkeit und die Bevorschussung nach Artikel 5;
+- e. Organisation der Buchhaltung, insbesondere über Form, Inhalt und EDV-Applikation.
 
-b.
+###### Art. 10 Auszahlung
 
-Anrechenbarkeit der Kosten;
+Empfänger der Vollzugskostenentschädigung ist der Kanton. Das Verfahren für die Auszahlung richtet sich nach Artikel 122*a* AVIV.
 
-c.
-
-Abschreibungsraten der Investitionen;
-
-d.
-
-Übertragbarkeit und die Bevorschussung nach Artikel 5;
-
-e.
-
-Organisation der Buchhaltung, insbesondere über Form, Inhalt und EDVApplikation.
-
-Art. 10
-
-Auszahlung
-
-Empfänger der Vollzugsskostenentschädigung ist der Kanton. Das Verfahren für die
-Auszahlung richtet sich nach Artikel 122a AVIV.
-Art. 11
-
-Inkrafttreten
+###### Art. 11 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-3
-
-837.023.3
-
-4
-
-Arbeitslosenversicherung
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+[^2]: SR 837.02
+[^3]: SR 837.0
