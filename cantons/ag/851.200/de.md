@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.200"
 title: "Gesetz über die öffentliche Sozialhilfe und die soziale Prävention"
 lang: "de"
-version: "2011-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.200/versions/1428/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.200/versions/1665/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die öffentliche Sozialhilfe und die soziale Prävention
 
 (Sozialhilfe- und Präventionsgesetz, SPG)
 
-Vom 06.03.2001 (Stand 01.07.2011)
+Vom 06.03.2001 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -294,11 +294,13 @@ beschliesst:
 
 ###### § 31 Zuständigkeit und Kostenbeteiligung
 
-<sup>1</sup> Die Inkassohilfe im Sinne von Art. 131 Abs. 1 und Art. 290 ZGB sowie für die über die Mündigkeit hinausgehenden Unterhaltsansprüche liegt in der Zuständigkeit der Gemeinde am zivilrechtlichen Wohnsitz der anspruchsberechtigten Person.
+<sup>1</sup> Die Inkassohilfe gemäss Art. 131 Abs. 1 und Art. 290 ZGB sowie für die über die Volljährigkeit hinausgehenden Unterhaltsansprüche liegt in der Zuständigkeit der Gemeinde am zivilrechtlichen Wohnsitz der anspruchsberechtigten Person. \*
 
 <sup>2</sup> Die Gemeinde kann diese Aufgabe an eine geeignete Amtsstelle oder private Institution übertragen.
 
 <sup>3</sup> Unter Vorbehalt von Art. 290 ZGB erheben die Gemeinden jährlich für ihre Aufwändungen im Rahmen der Inkassohilfe bei guten finanziellen Verhältnissen der anspruchsberechtigten Person eine Gebühr. Der Regierungsrat regelt die Einzelheiten und bestimmt die Ansätze.
+
+<sup>4</sup> Die Inkassohilfe gemäss dem internationalen Übereinkommen über die Geltendmachung von Unterhaltsansprüchen im Ausland vom 20. Juni 1956[^5] liegt in der Zuständigkeit der Gemeinde am zivilrechtlichen Wohnsitz der anspruchsberechtigten beziehungsweise unterhaltspflichtigen Person. \*
 
 ## 3.5. Bevorschussung von Unterhaltsbeiträgen für Kinder
 
@@ -308,7 +310,7 @@ beschliesst:
 
 ###### § 33 Anspruchsvoraussetzungen
 
-<sup>1</sup> Unmündige und Personen in Ausbildung bis zum vollendeten 20. Altersjahr haben unter Vorbehalt von § 34 Anspruch auf Bevorschussung der Unterhaltsbeiträge, wenn
+<sup>1</sup> Minderjährige und Personen in Ausbildung bis zum vollendeten 20. Altersjahr haben unter Vorbehalt von § 34 Anspruch auf Bevorschussung der Unterhaltsbeiträge, wenn \*
 
 - a) der unterhaltsbeitragspflichtige Elternteil seiner Unterhaltspflicht nicht oder nicht rechtzeitig nachkommt,
 - b) ein vollstreckbarer Rechtstitel vorliegt,
@@ -347,7 +349,7 @@ beschliesst:
 
 ###### § 38 Vernachlässigung von Unterhaltspflichten
 
-<sup>1</sup> Das Antragsrecht bei Vernachlässigung von Unterhaltspflichten gemäss Art. 217 Abs. 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^5] steht den Sozial- und Vormundschaftsbehörden der Gemeinden zu.
+<sup>1</sup> Das Antragsrecht bei Vernachlässigung von Unterhaltspflichten gemäss Art. 217 Abs. 2 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^6] steht den Sozialbehörden der Gemeinden sowie der Kindes- und Erwachsenenschutzbehörde zu. \*
 
 ## 3.6. Weitere Massnahmen
 
@@ -392,7 +394,8 @@ beschliesst:
 - b) Amtsverkehr mit Gemeinden, anderen Kantonen, dem Bund und dem Ausland;
 - c) Planung, Förderung und Koordination privater und öffentlicher sozialer Tätigkeiten im Kanton;
 - d) Weiterbildung der in der Sozialhilfe tätigen Personen sowie der Mitglieder der Sozialbehörden;
-- e) Führung von Statistiken in Zusammenarbeit mit den Gemeinden.
+- e) \* Führung von Statistiken in Zusammenarbeit mit den Gemeinden;
+- f) \* Umsetzung des Rechtshilfeverfahrens gemäss internationalem Übereinkommen über die Geltendmachung von Unterhaltsansprüchen im Ausland vom 20. Juni 1956 als kantonale Empfangs- und Übermittlungsstelle. Diese beauftragt die gemäss § 31 Abs. 4 zuständige Gemeinde.
 
 <sup>2</sup> Der Kanton kann Aufgaben an Dritte übertragen.
 
@@ -459,7 +462,7 @@ beschliesst:
 - a) der Anzahl der Fälle, bezogen auf die Bevölkerung der Gemeinde, sowie
 - b) den pro Einwohnerin und Einwohner der Gemeinde entstandenen Nettoaufwändungen im Vergleich zum Kantonsmittel.
 
-<sup>4</sup> Massgebend ist die Bevölkerungszahl am 31. Dezember des Beitragsjahres gemäss den Erhebungen des Statistischen Amtes.[^6] \*
+<sup>4</sup> Massgebend ist die Bevölkerungszahl am 31. Dezember des Beitragsjahres gemäss den Erhebungen des Statistischen Amtes.[^7] \*
 
 ###### § 47a \* Massnahmen gegen häusliche Gewalt
 
@@ -542,15 +545,15 @@ beschliesst:
 
 ###### § 58 Rechtsmittel
 
-<sup>1</sup> Verfügungen und Entscheide der Sozialbehörden können mit Beschwerde beim Bezirksamt angefochten werden.
+<sup>1</sup> Verfügungen und Entscheide der Sozialbehörden können mit Beschwerde beim zuständigen Departement angefochten werden. \*
 
-<sup>2</sup> Die Entscheide des Bezirksamtes können an das Verwaltungsgericht weitergezogen werden.
+<sup>2</sup> Die Entscheide des zuständigen Departements können an das Verwaltungsgericht weitergezogen werden. \*
 
 <sup>2<sup>bis</sup></sup> Im Verfahren vor Verwaltungsgericht gelten keine Rechtsstillstandsfristen. \*
 
 <sup>3</sup> Die Beschwerdefrist beträgt 30 Tage. \*
 
-<sup>4</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^7]. \*
+<sup>4</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^8]. \*
 
 # 8. Strafbestimmungen
 
@@ -566,7 +569,7 @@ beschliesst:
 
 ###### § 60 Übergangsrecht
 
-<sup>1</sup> Der Kanton bleibt weiterhin Kostenträger für die nach dem Gesetz über die Armenfürsorge vom 12. März 1936[^8] dauernd durch ihn unterstützten Personen mit Aargauer Bürgerrecht.
+<sup>1</sup> Der Kanton bleibt weiterhin Kostenträger für die nach dem Gesetz über die Armenfürsorge vom 12. März 1936[^9] dauernd durch ihn unterstützten Personen mit Aargauer Bürgerrecht.
 
 <sup>2</sup> Auf die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Gesuche und Verfahren und deren Kostenverteilung ist das bisherige Recht anwendbar, soweit es um Ansprüche oder Leistungen für die Zeit vor dem Inkrafttreten geht.
 
@@ -577,29 +580,31 @@ beschliesst:
 - a) die rückerstattungspflichtige Person nicht mehr im Kanton Aargau Wohnsitz hat oder
 - b) der Kanton eine schriftliche Rückerstattungsverpflichtung, eine pfandrechtliche Sicherstellung oder eine Forderungsabtretung besitzt.
 
-<sup>5</sup> Bestehende Therapieeinrichtungen im Sinne von § 15 Abs. 1 haben innert 6 Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch um Bewilligungserteilung einzureichen. Sie gelten bis zum Entscheid des Gesundheitsdepartementes[^9] als anerkannt.
+<sup>5</sup> Bestehende Therapieeinrichtungen im Sinne von § 15 Abs. 1 haben innert 6 Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch um Bewilligungserteilung einzureichen. Sie gelten bis zum Entscheid des Gesundheitsdepartementes[^10] als anerkannt.
 
 <sup>6</sup> Bewilligungspflichtige stationäre Einrichtungen mit sozialer Zweckbestimmung im Sinne von § 57 haben innert 6 Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch um Bewilligungserteilung einzureichen.
 
 <sup>7</sup> Stationären Einrichtungen mit sozialer Zweckbestimmung, die bereits vor Inkrafttreten dieses Gesetzes in Betrieb waren, kann bei Vorliegen wichtiger Gründe die Bewilligung unter erleichterten Bedingungen erteilt werden.
 
+<sup>8</sup> Die beim Inkrafttreten der Änderung von § 58 Abs. 1 und 2 beim Bezirksamt hängigen Beschwerden sind der neu zuständigen Behörde zur Bearbeitung zu überweisen. \*
+
 ###### § 61 Aufhebung und Änderung bisherigen Rechts
 
 <sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a) das Sozialhilfegesetz vom 2. März 1982[^10] mit Ausnahme der §§ 42 und 44;
-- b) das Gesetz über die unentgeltliche Geburtshilfe und die gesundheitliche Vorsorge für vorschulpflichtige Kinder (Säuglingsfürsorgegesetz) vom 12. November 1946[^11];
-- c) das Gesetz über die Trinkerfürsorge vom 28. Dezember 1915[^12].
+- a) das Sozialhilfegesetz vom 2. März 1982[^11] mit Ausnahme der §§ 42 und 44;
+- b) das Gesetz über die unentgeltliche Geburtshilfe und die gesundheitliche Vorsorge für vorschulpflichtige Kinder (Säuglingsfürsorgegesetz) vom 12. November 1946[^12];
+- c) das Gesetz über die Trinkerfürsorge vom 28. Dezember 1915[^13].
 
-<sup>2</sup> Das Gesundheitsgesetz (GesG) vom 10. November 1987[^13] wird wie folgt geändert:
-
-*Text im betreffenden Erlass eingefügt.*
-
-<sup>3</sup> Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968[^14] wird wie folgt geändert:
+<sup>2</sup> Das Gesundheitsgesetz (GesG) vom 10. November 1987[^14] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>4</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. März 1911[^15] wird wie folgt geändert:
+<sup>3</sup> Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968[^15] wird wie folgt geändert:
+
+*Text im betreffenden Erlass eingefügt.*
+
+<sup>4</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. März 1911[^16] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -627,7 +632,7 @@ i.V. Meier
 
 *Angenommen in der Volksabstimmung vom 10. Juni 2001.*
 
-*Inkrafttreten: 1. Januar 2003*[^16]
+*Inkrafttreten: 1. Januar 2003*[^17]
 
 2002 S. 254
 
@@ -660,6 +665,9 @@ i.V. Meier
 | 18.03.2008 | 01.01.2009 | § 59 Abs. 1 | geändert | 2008 S. 419 |
 | 16.03.2010 | 01.01.2011 | § 46a | eingefügt | 2010/5-03 |
 | 16.03.2010 | 01.01.2011 | § 47 Abs. 4 | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2013 | § 58 Abs. 1 | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2013 | § 58 Abs. 2 | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2013 | § 60 Abs. 8 | eingefügt | 2010/5-03 |
 | 18.01.2011 | 01.07.2011 | § 27 Abs. 1, lit. d) | geändert | 2011/3-17 |
 | 18.01.2011 | 01.07.2011 | § 27 Abs. 1, lit. e) | eingefügt | 2011/3-17 |
 | 18.01.2011 | 01.07.2011 | § 41b | eingefügt | 2011/3-17 |
@@ -667,6 +675,12 @@ i.V. Meier
 | 18.01.2011 | 01.07.2011 | § 43 Abs. 4 | geändert | 2011/3-17 |
 | 18.01.2011 | 01.07.2011 | § 52 Abs. 1, lit. d) | geändert | 2011/3-17 |
 | 18.01.2011 | 01.07.2011 | § 52 Abs. 1, lit. e) | eingefügt | 2011/3-17 |
+| 06.12.2011 | 01.01.2013 | § 31 Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 31 Abs. 4 | eingefügt | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 33 Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 38 Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 42 Abs. 1, lit. e) | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 42 Abs. 1, lit. f) | eingefügt | 2012/6-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -683,9 +697,15 @@ i.V. Meier
 | § 19 Abs. 5 | 22.06.2004 | 01.01.2005 | eingefügt | 2004 S. 190 |
 | § 27 Abs. 1, lit. d) | 18.01.2011 | 01.07.2011 | geändert | 2011/3-17 |
 | § 27 Abs. 1, lit. e) | 18.01.2011 | 01.07.2011 | eingefügt | 2011/3-17 |
+| § 31 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 31 Abs. 4 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 33 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 33 Abs. 1, lit. d) | 09.05.2006 | 01.01.2007 | geändert | 2006 S. 148 |
+| § 38 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 41a | 08.01.2008 | 01.07.2009 | eingefügt | 2009 S. 99 |
 | § 41b | 18.01.2011 | 01.07.2011 | eingefügt | 2011/3-17 |
+| § 42 Abs. 1, lit. e) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 42 Abs. 1, lit. f) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 42 Abs. 3 | 18.01.2011 | 01.07.2011 | eingefügt | 2011/3-17 |
 | § 43 Abs. 4 | 18.01.2011 | 01.07.2011 | geändert | 2011/3-17 |
 | § 46 Abs. 1 | 08.01.2008 | 01.07.2009 | geändert | 2009 S. 99 |
@@ -700,24 +720,28 @@ i.V. Meier
 | § 52 Abs. 1, lit. e) | 18.01.2011 | 01.07.2011 | eingefügt | 2011/3-17 |
 | § 56 | 02.05.2006 | 01.01.2007 | aufgehoben | 2006 S. 133 |
 | § 57 | 26.06.2007 | 01.01.2008 | aufgehoben | 2007 S. 356 |
+| § 58 Abs. 1 | 16.03.2010 | 01.01.2013 | geändert | 2010/5-03 |
+| § 58 Abs. 2 | 16.03.2010 | 01.01.2013 | geändert | 2010/5-03 |
 | § 58 Abs. 2<sup>bis</sup> | 04.12.2007 | 01.01.2009 | eingefügt | 2008 S. 373 |
 | § 58 Abs. 3 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 373 |
 | § 58 Abs. 4 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 373 |
 | § 59 Abs. 1 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 419 |
+| § 60 Abs. 8 | 16.03.2010 | 01.01.2013 | eingefügt | 2010/5-03 |
 
 [^1]: BBl 1999 S. 7027
 [^2]: SR 851.1
 [^3]: SR 210
 [^4]: Heute: Departement Gesundheit und Soziales
-[^5]: SR 311.0
-[^6]: Heute: Statistik Aargau
-[^7]: SAR 271.200
-[^8]: AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11 S. 26)
-[^9]: Heute: Departement Gesundheit und Soziales
-[^10]: AGS Bd. 11 S. 13; 1995 S. 146
-[^11]: AGS Bd. 3 S. 479; Bd. 5 S. 303
-[^12]: AGS Bd. 2 S. 128; Bd. 10 S. 310
-[^13]: AGS Bd. 12 S. 533; aufgehoben (AGS 2009 S. 215)
-[^14]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
-[^15]: AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305, 496, 497, 596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S. 116, 367 (SAR 210.100)
-[^16]: RRB vom 6. März 2002 (AGS 2002 S. 275)
+[^5]: SR 0.274.15
+[^6]: SR 311.0
+[^7]: Heute: Statistik Aargau
+[^8]: SAR 271.200
+[^9]: AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11 S. 26)
+[^10]: Heute: Departement Gesundheit und Soziales
+[^11]: AGS Bd. 11 S. 13; 1995 S. 146
+[^12]: AGS Bd. 3 S. 479; Bd. 5 S. 303
+[^13]: AGS Bd. 2 S. 128; Bd. 10 S. 310
+[^14]: AGS Bd. 12 S. 533; aufgehoben (AGS 2009 S. 215)
+[^15]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
+[^16]: AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305, 496, 497, 596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S. 116, 367 (SAR 210.100)
+[^17]: RRB vom 6. März 2002 (AGS 2002 S. 275)
