@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "890.700"
 title: "Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen"
 lang: "de"
-version: "2012-02-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/890.700/versions/2239/show_as_json"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/890.700/versions/2941/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4685"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialle
 
 (Harmonisierungsgesetz Sozialleistungen, SoHaG)
 
-Vom 25. Juni 2008 (Stand 26. Februar 2012)
+Vom 25. Juni 2008 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -136,7 +136,7 @@ beschliesst:
 
 <sup>2</sup> Sie enthält für die Haushaltseinheit in ihrer Gesamtheit sowie die einzelnen darunter fallenden Personen mindestens die Daten zu den folgenden Identifikatoren und Merkmalen:
 
-- a) Versichertennummer gemäss Art. 92a des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946;
+- a) Versichertennummer gemäss Art. 92a[^8] des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946;
 - b) Name und Vorname;
 - c) Wohnadresse;
 - d) Geburtsdatum;
@@ -272,18 +272,18 @@ beschliesst:
 
 ###### § 29 Änderung anderer Erlasse
 
-<sup>1</sup> Die nachfolgenden Erlasse werden wie folgt geändert:[^8]
+<sup>1</sup> Die nachfolgenden Erlasse werden wie folgt geändert:[^9]
 
-- 1. Das Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern sowie an Bezüger von Alters- und Invalidenrenten (Mietbeitragsgesetz, MBG)[^9] wird wie folgt geändert:
-- 2. Das Gesetz über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November 1989[^10] wird wie folgt geändert:
-- 3. Das Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsgesetz) vom 17. September 2003[^11] wird wie folgt geändert:
+- 1. Das Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern sowie an Bezüger von Alters- und Invalidenrenten (Mietbeitragsgesetz, MBG)[^10] wird wie folgt geändert:
+- 2. Das Gesetz über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November 1989[^11] wird wie folgt geändert:
+- 3. Das Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsgesetz) vom 17. September 2003[^12] wird wie folgt geändert:
 - 4. Das Gesetz zur Förderung des Baus und der Erneuerung von Wohnungen (Wohnförderungsgesetz, WFG) vom 21. November 1990 wird aufgehoben
 
 ###### § 30 Referendum und Wirksamkeit
 
 <sup>1</sup> Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum.
 
-<sup>2</sup> Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^12] Er kann die Ausbildungsbeiträge vorläufig vollständig oder teilweise von der Anwendung dieses Gesetzes ausnehmen. Bei einer definitiven Unterstellung der Ausbildungsbeiträge unter dieses Gesetz kann der Regierungsrat diese von § 5 Abs. 3 ausnehmen.[^13]
+<sup>2</sup> Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^13] Er kann die Ausbildungsbeiträge vorläufig vollständig oder teilweise von der Anwendung dieses Gesetzes ausnehmen. Bei einer definitiven Unterstellung der Ausbildungsbeiträge unter dieses Gesetz kann der Regierungsrat diese von § 5 Abs. 3 ausnehmen.[^14]
 
 KB 28.06.2008
 
@@ -316,11 +316,12 @@ KB 28.06.2008
 [^3]: Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern (Mietbeitragsgesetz, MBG) vom 21. November 1990 (SG 890.500).
 [^4]: Gesetz über die Krankenversicherung im Kanton Basel-Stadt vom 15. November 1989 (SG 834.400).
 [^5]: Gesetz betreffend die Tagesbetreuung von Kindern vom 17. September 2003 (SG 815.100).
-[^6]: Gesetz über die Vormundschaftsbehörde und den behördlichen Jugendschutz vom 13. April 1944 (SG 212.400) in Verbindung mit der Verordnung über Beiträge an die Betreuung von Kindern und Jugendlichen in Heimen und Pflegefamilien vom 25. Oktober 1988 (SG 212.470).
+[^6]: Verordnung über Beiträge an die Betreuung von Kindern und Jugendlichen in Heimen und Pflegefamilien vom 25. Oktober 1988 (SG 212.470; Fussnote in der Fassung von § 27 Abs. 2 lit. q des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr. 11.0811).
 [^7]: § 6: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
-[^8]: § 29: Die Änderungen anderer Erlasse werden hier nicht abgedruckt.
-[^9]: SG 890.500.
-[^10]: SG 834.400.
-[^11]: SG 815.100.
-[^12]: Wirksam seit 1. 1. 2009.
-[^13]: § 30 Abs 2: Mit der Gesetzesänderung vom 26. 2. 2012 sind die Ausbildungsbeiträge definitiv von diesem Gesetz ausgenommen worden. § 30 Abs. 2 ist damit inhaltlich hinfällig geworden.
+[^8]: § 10 Abs. 1 lit. a: Dieser Artikel ist aufgehoben. Massgeblich ist jetzt Art. 50c.
+[^9]: § 29: Die Änderungen anderer Erlasse werden hier nicht abgedruckt.
+[^10]: SG 890.500.
+[^11]: SG 834.400.
+[^12]: SG 815.100.
+[^13]: Wirksam seit 1. 1. 2009.
+[^14]: § 30 Abs 2: Mit der Gesetzesänderung vom 26. 2. 2012 sind die Ausbildungsbeiträge definitiv von diesem Gesetz ausgenommen worden. § 30 Abs. 2 ist damit inhaltlich hinfällig geworden.
