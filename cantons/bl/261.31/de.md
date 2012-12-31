@@ -3,40 +3,11 @@ jurisdiction: "BL"
 number: "261.31"
 title: "Verordnung über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/10350/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/10351/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2805"
 format: "pdf"
 ---
-
-Erlasstitel
-
-Verordnung
-über die Kosten des Straf- und Massnahmenvollzugs
-sowie von Untersuchungsgefangenen
-
-SGS-Nr.
-
-261.31
-
-GS-Nr.
-
-34.0399
-
-Erlass-Datum
-
-15. Januar 2002
-
-In Kraft seit
-
-1. Februar 2002
-
-Inkrafttreten der
-letzten Änderung
-
-1. Januar 2012
-
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 
 1
 
@@ -60,20 +31,20 @@ Untersuchungshaft.
 Sie legt die Ansätze für die Berechnung der Kostenanteile fest:
 a. die dem Urteilskanton belastet werden, wenn eine in einem anderen Kanton
 gefällte Freiheitsstrafe in den Bezirksgefängnissen oder anderen Vollzugsinstitutionen unseres Kantons vollzogen wird;
-b.2 die gemäss Artikel 380 3 des Schweizerischen Strafgesetzbuches der verurteilten Person oder, falls diese unmündig ist, ihren Eltern oder anderen
+b.2 die gemäss Artikel 380 des Schweizerischen Strafgesetzbuches 3 der verurteilten Person oder, falls diese minderjährig ist, ihren Eltern oder anderen
 Kostenträgern überbunden werden können;
 c. die anderen Kantonen für die Unterbringung von Untersuchungsgefangenen
 in einem basellandschaftlichen Bezirksgefängnis oder Arrestlokal der Polizeiposten belastet werden;
 d. die der angeschuldigten oder angeklagten Person für die Dauer der Untersuchungshaft überbunden werden können.
 §2
 Grundsätze
+1
 Die Kosten für den Vollzug von Freiheitsstrafen und von strafrechtlichen Massnahmen trägt vorbehältlich der Bestimmungen der §§ 3 Absatz 3, 4 und 5 die
 Staatskasse.
 2
 Die staatliche Kostentragung ist gegenüber allen gesetzlichen oder vertraglichen Leistungen Dritter subsidiär.
 3
 ...4
-1
 
 1
 2
@@ -81,11 +52,11 @@ Die staatliche Kostentragung ist gegenüber allen gesetzlichen oder vertragliche
 4
 
 GS 29.276, SGS 100
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2011.
+Fassung vom 4. Dezember 2012 (wg. GS 37.1145), in Kraft seit 1. Januar 2013.
 SR 311
 Aufgehoben am 5. September 2006 (GS 35.981), mit Wirkung ab 1. Januar 2007.
 
-88 - 1.1.2012
+90 - 1.1.2013
 
 2
 
@@ -95,36 +66,27 @@ Aufgehoben am 5. September 2006 (GS 35.981), mit Wirkung ab 1. Januar 2007.
 Kostgelder
 1
 Die Tagessätze für die Unterbringung, Verpflegung und Betreuung von Straf-,
-Massnahme- und Untersuchungsgefangenen richten sich nach den Ansätzen des
-Konkordats der Kantone der Nordwest- und Innerschweiz über den Vollzug von
-Strafen und Massnahmen1 , abzüglich allfälliger von den verurteilten Personen
-geleisteter Kostenanteile.2
+Massnahme- und Untersuchungsgefangenen richten sich nach den Ansätzen
+des Konkordats der Kantone der Nordwest- und Innerschweiz über den Vollzug
+von Strafen und Massnahmen 1 , abzüglich allfälliger von den verurteilten Personen geleisteter Kostenanteile.2
 2
 Pro Einzelverpflegung werden 15 Franken in Rechnung gestellt.
 3
-Der von der verurteilten Person zu tragende Kostenanteil beträgt für Halbgefangenschaft pro Tag 20 Franken. Die Sicherheitsdirektion kann diesen Kostenanteil ganz oder teilweise erlassen, soweit dies unter Berücksichtigung der
-persönlichen und finanziellen Verhältnisse der verurteilten Person geboten ist.3
-
-3
-
-261.31
-
-§7
-Aufhebung bisherigen Rechts
-Die Verordnung vom 26. Oktober 1982 1 über die Kosten von Straf- und Untersuchungsgefangenen wird aufgehoben.
-§8
-Inkrafttreten
-Diese Verordnung tritt am 1. Februar 2002 in Kraft.
-
+Der von der verurteilten Person zu tragende Kostenanteil beträgt für Halbgefangenschaft pro Tag 20 Franken. Die Sicherheitsdirektion kann diesen
+Kostenanteil ganz oder teilweise erlassen, soweit dies unter Berücksichtigung
+der persönlichen und finanziellen Verhältnisse der verurteilten Person geboten
+ist.3
 §4
 Erwachsenenstrafrecht: ambulante Massnahmen, Weisungen
-1
 Die Kosten von Weisungen oder ambulanten Massnahmen trägt die betroffene
 Person selbst.
 2
 Die Sicherheitsdirektion kann Beiträge ausrichten, wenn die finanzielle Lage der
 betroffenen Person dies erfordert und keine anderen Kostenträger Leistungen
 erbringen.4
+
+1
+
 §5
 Kinder und Jugendliche
 1
@@ -165,8 +127,52 @@ Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2011.
 GS 30.578, SGS 261.41
 GS 34.401
 
+3
+
+261.31
+
+§7
+Aufhebung bisherigen Rechts
+Die Verordnung vom 26. Oktober 1982 1 über die Kosten von Straf- und Untersuchungsgefangenen wird aufgehoben.
+§8
+Inkrafttreten
+Diese Verordnung tritt am 1. Februar 2002 in Kraft.
+
 1
 
 GS 28.212, SGS 261.31
 
-88 - 1.1.2012
+90 - 1.1.2013
+
+4
+
+261.31
+
+Erlasstitel
+
+Verordnung
+über die Kosten des Straf- und Massnahmenvollzugs
+sowie von Untersuchungsgefangenen
+
+SGS-Nr.
+
+261.31
+
+GS-Nr.
+
+34.0399
+
+Erlass-Datum
+
+15. Januar 2002
+
+In Kraft seit
+
+1. Februar 2002
+
+Inkrafttreten der
+letzten Änderung
+
+1. Januar 2013
+
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
