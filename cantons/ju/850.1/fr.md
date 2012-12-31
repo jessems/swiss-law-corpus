@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.1"
 title: "Loi sur l’action sociale"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/48405/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/48407/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9128"
 format: "pdf"
 ---
@@ -95,9 +95,10 @@ Art. 8 1 Les autorités chargées de l'action sociale collaborent avec les
 institutions spécialisées pour accomplir leur tâche.
 2
 
-Elles signalent sans retard aux autorités tutélaires et aux autorités
-compétentes en matière de mesures d'assistance et de privation de liberté
-les faits pouvant justifier leur intervention.
+Elles signalent sans retard à l'autorité de protection de l'enfant et de
+l'adulte et aux autorités compétentes en matière de mesures d'assistance et
+de placement à des fins d'assistance les faits pouvant justifier leur
+intervention.13)
 Obligation de
 renseigner
 
@@ -111,15 +112,16 @@ ou partiel des prestations.
 De plus, le bénéficiaire d'une aide matérielle est tenu de signaler sans
 délai à l'autorité d'aide sociale tout changement de sa situation pouvant
 entraîner la réduction ou la suppression des prestations.
+
+2
+
+850.1
+
 Protection du
 bénéficiaire
 
 Art. 10 Les personnes chargées de tâches en matière d'action sociale ont
 les attentions et les égards qui conviennent.
-
-2
-
-850.1
 
 Devoir de
 discrétion
@@ -168,7 +170,6 @@ Art. 15 1 L'Etat et les communes mettent en place des programmes
 d'activité, d'occupation et de formation, ainsi que des stages et d'autres
 actions propres à permettre au bénéficiaire de l'aide sociale de retrouver ou
 de développer sa capacité de travail et son autonomie sociale.
-
 3
 
 850.1
@@ -563,22 +564,26 @@ de la commission cantonale de l'action sociale.
 b) Tâches
 
 Art. 49 Les services sociaux régionaux ont notamment pour tâches :
-a) d'apporter l'aide personnelle nécessaire aux personnes dans le besoin;
-b) de recevoir les demandes d'aide matérielle, de constituer les dossiers et
-de transmettre les requêtes aux communes concernées;
+a)
+b)
+
+d'apporter l'aide personnelle nécessaire aux personnes dans le besoin;
+de recevoir les demandes d'aide matérielle, de constituer les dossiers
+et de transmettre les requêtes aux communes concernées;
 c) de signaler aux autorités compétentes les situations nécessitant leur
 intervention et de proposer les mesures de protection à envisager;
 d) d'élaborer et de proposer des projets d'insertion dans le cadre des
 programmes définis à l'article 15;
 e) de prêter leur concours en matière d'information et de prévention;
-f) d'assumer la prise en charge de mesures tutélaires ou de mesures de
-protection de l'enfant;
-g) de soutenir l'aide bénévole fournie par les particuliers dans le domaine
-de l'action sociale et en matière tutélaire;
-h) de procéder, sur requête des autorités, à des rapports d'enquête sociale;
-i) de veiller à une utilisation rationnelle des équipements et des ressources
-mis à disposition.
-
+f)13) d'assumer la prise en charge de mesures de protection de l'enfant et
+de l'adulte;
+g)13) de soutenir l'aide bénévole fournie par les particuliers dans le domaine
+de l'action sociale et en matière de protection de l'enfant et de l'adulte;
+h) de procéder, sur requête des autorités, à des rapports d'enquête
+sociale;
+i)
+de veiller à une utilisation rationnelle des équipements et des
+ressources mis à disposition.
 4. Lutte contre
 les dépendances
 
@@ -798,8 +803,9 @@ autorités d'action sociale extérieures au Canton;
 e) surveille l'administration des institutions subventionnées;
 f) exerce la surveillance des enfants placés et des structures d'accueil de
 l'enfance;
+13)
 g) autorise les placements dans des établissements situés hors du
-Canton, à l'exclusion des mesures de privation de liberté à des fins
+Canton, à l'exclusion des mesures de placement à des fins
 d'assistance;
 h) est l'organe d'exécution en matière d'avance et de recouvrement des
 pensions alimentaires;
@@ -1082,17 +1088,21 @@ Texte inséré dans ladite loi
 RSJU 651
 9)
 Nouvelle teneur selon l'article 43, alinéa 13, de la loi du 20 octobre 2004 concernant la
-péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
+péréquation financière, en vigueur depuis le 1er janvier 2005 (RSJU 651)
 10)
 Nouvelle teneur selon le ch. XXX de l'annexe à la loi du 22 novembre 2006 portant
-application de la loi fédérale sur le partenariat enregistré entre personnes du même sexe
-(RSJU 211.2), en vigueur depuis le 1er janvier 2007
+application de la loi fédérale sur le partenariat enregistré entre personnes du même
+sexe, en vigueur depuis le 1er janvier 2007 (RSJU 211.2)
 11)
 Nouvelle teneur selon le ch. XXlll de la loi du 22 novembre 2006 modifiant les actes
 législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
 12)
 Nouvelle teneur selon l'article 45 de la loi du 16 juin 2010 sur l'organisation
-gérontologique (RSJU 810.41), en vigueur depuis le 1er janvier 2011
+gérontologique, en vigueur depuis le 1er janvier 2011 (RSJU 810.41)
+13)
+Nouvelle teneur selon le ch. XXII de la loi du 23 mai 2012 portant modification des actes
+législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection
+de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 2)
 
 19
