@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "9.2111"
 title: "GESETZ über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/88342/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/88345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17889"
 format: "pdf"
 ---
@@ -13,14 +13,13 @@ format: "pdf"
 GESETZ
 über die Einführung des Schweizerischen Zivilgesetzbuches
 (EG/ZGB)
-(vom 3. März 1989 1 ; Stand am 1. Januar 2011)
+(vom 4. Juni 1989 1 ; Stand am 1. Januar 2013)
 
 Das Volk des Kantons Uri,
 gestützt auf Artikel 5 des Schweizerischen Zivilgesetzbuches (ZGB) 2 , auf
 Artikel 52 des Schlusstitels des ZGB und auf Artikel 24 Buchstabe b der
 Kantonsverfassung 3 ,
 beschliesst:
-
 1. Titel:
 
 ALLGEMEINE BESTIMMUNGEN
@@ -40,11 +39,11 @@ ___________
 
 AB vom 3. März 1989
 SR 210
-3
 RB 1.1101
 4
 SR 220
 2
+3
 
 1
 
@@ -75,10 +74,10 @@ Erlasse ihm oder der Wohnsitzgemeinde ausdrücklich übertragen.
 Fälle:
 1. Art. 109, Einspruch gegen die Eheschliessung,
 2. Art. 261, Beklagte Partei im Vaterschaftsprozess,
-3. Art. 333, Vorkehrungen für geisteskranke oder geistesschwache Hausgenossen,
+3. 9
 4. Art. 490, Anordnung der Inventaraufnahme und der weiteren Sicherungen bei der Nacherbeneinsetzung,
 5. Art. 517, Mitteilung des Auftrags als Willensvollstrecker,
-6. Art. 548, Amtliche Verwaltung und Auslieferung der Erbschaft bei verschollenen Erben, 9
+6. Art. 548, Amtliche Verwaltung und Auslieferung der Erbschaft bei verschollenen Erben, 10
 7. Art. 550, Begehren um Verschollenerklärung,
 8. Art. 570, Entgegennahme und Protokollierung der Erklärung der Erbschaftsausschlagung,
 9. Art. 574 bis 576, Massnahmen bei der Ausschlagung der Erbschaft,
@@ -96,6 +95,9 @@ SR 272
 8
 RB 2.2345
 9
+Aufgehoben durch VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 9. September 2011).
+10
 Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 15. April 1994).
 
@@ -103,10 +105,10 @@ Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
 
 9.2111
 11. Art. 721, Genehmigung zur öffentlichen Versteigerung gefundener Sachen.
-3 Zudem ist der Gemeinderat der Wohnsitzgemeinde zuständig, zu verlangen, dass eine Schenkungsauflage, die im öffentlichen Interesse liegt, vollzogen wird (Art. 246 OR 10 ).
+3 Zudem ist der Gemeinderat der Wohnsitzgemeinde zuständig, zu verlangen, dass eine Schenkungsauflage, die im öffentlichen Interesse liegt, vollzogen wird (Art. 246 OR 11 ).
 4 Darüber hinaus ist der Gemeinderat der Wohnsitzgemeinde zuständig,
 jene Verfügungen zu treffen, die das Bundesprivatrecht, namentlich das
-Zivilgesetzbuch und das Obligationenrecht 11 , der zuständigen Behörde
+Zivilgesetzbuch und das Obligationenrecht 12 , der zuständigen Behörde
 überträgt und für die das kantonale Recht keine besondere Zuständigkeit
 festlegt.
 Artikel 4
@@ -119,7 +121,7 @@ Artikel 5
 
 Zuständige Direktion
 
-1 Die zuständige Direktion 12 erfüllt alle Aufgaben, die ihr dieses Gesetz oder
+1 Die zuständige Direktion 13 erfüllt alle Aufgaben, die ihr dieses Gesetz oder
 
 darauf gestützte Erlasse ausdrücklich übertragen.
 2 Im weitern ist sie zuständig für folgende im Zivilgesetzbuch vorgesehene
@@ -140,17 +142,20 @@ gestützte Erlasse ausdrücklich übertragen.
 
 ständig:
 1. Art. 78, Erhebung der Klage auf Auflösung eines Vereines wegen widerrechtlichen oder unsittlichen Zwecken,
-2. Art. 431, Festlegung des Zeitpunktes des Eintritts der Mündigkeit,
+2. 14
 3. Art. 699, Verbot des Betretens von Wald und Weide und der Aneignung
 wildwachsender Beeren, Pilze und dergleichen.
 ___________
-10
 11
-12
 
 SR 220
 SR 220
+13
 Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+14
+Aufgehoben durch VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 9. September 2011).
+12
 
 3
 
@@ -159,7 +164,7 @@ Artikel 7
 
 b) Zuständigkeiten nach Obligationenrecht
 
-Der Regierungsrat ist in folgenden, im Obligationenrecht 13 vorgesehenen
+Der Regierungsrat ist in folgenden, im Obligationenrecht 15 vorgesehenen
 Fällen zuständig:
 1. Art. 359, Erlass der Normalarbeitsverträge,
 2. Art. 482, Bewilligung zur Ausgabe von Warenpapieren,
@@ -175,13 +180,13 @@ c) Zuständigkeit als Rechtsmittelinstanz
 
 Regierungsrat beurteilt Beschwerden gegen Verfügungen unterer
 Verwaltungsbehörden, soweit nicht der Richter zuständig ist.
-2 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 14 . 15
+2 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 16 . 17
 Artikel 9
 
 Zivilschätzungskommission
 
 Die Zivilschätzungskommission besorgt alle amtlichen Schätzungen, die das
-Zivilgesetzbuch, das Obligationenrecht 16 und dieses Gesetz vorschreiben.
+Zivilgesetzbuch, das Obligationenrecht 18 und dieses Gesetz vorschreiben.
 2. Titel:
 
 ORGANISATORISCHE BESTIMMUNGEN
@@ -204,16 +209,16 @@ Landschreiber und der Gemeindeschreiber (Art. 1035 OR).
 3 Zur
 
 ___________
-13
+15
 
 SR 220
 RB 2.2345
-15
+17
 Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 8. April 1994).
-16
+18
 SR 220
-14
+16
 
 4
 
@@ -223,7 +228,7 @@ Artikel 11
 Ergänzendes Recht
 
 Der Landrat regelt die öffentliche Beurkundung und die Beglaubigung in
-einer Verordnung 17 .
+einer Verordnung 19 .
 2. Kapitel:
 
 VERÖFFENTLICHUNG
@@ -232,7 +237,7 @@ Artikel 12
 
 Publikationsorgan
 
-1 Die im Zivilgesetzbuch und im Obligationenrecht 18 vorgeschriebenen Ver-
+1 Die im Zivilgesetzbuch und im Obligationenrecht 20 vorgeschriebenen Ver-
 
 öffentlichungen erfolgen im Amtsblatt des Kantons Uri, soweit das Bundesrecht nichts anderes vorschreibt.
 2 Die Behörde, welche die Veröffentlichung veranlasst, entscheidet, ob sie
@@ -267,21 +272,21 @@ Aufsicht und ergänzendes Recht
 
 1 Der Regierungsrat übt die Aufsicht aus über das Zivilstandswesen.
 
-Landrat erlässt Ausführungsbestimmungen 19 zur eidgenössischen
-Zivilstandsverordnung 20 .
+Landrat erlässt Ausführungsbestimmungen 21 zur eidgenössischen
+Zivilstandsverordnung 22 .
 
 2 Der
 
 ___________
-17
+19
 
 RB 9.2311
 SR 220
-19
+21
 RB 9.3101
-20
+22
 SR 211.112.1
-18
+20
 
 5
 
@@ -341,8 +346,8 @@ und Anstalten.
 2 Er
 
 entscheidet Verwaltungsbeschwerden gegen ihre Verfügungen. Das
-Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 21 . 22
-3 Die zuständige Direktion 23 führt ein Register über die öffentlich-rechtlichen
+Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 23 . 24
+3 Die zuständige Direktion 25 führt ein Register über die öffentlich-rechtlichen
 Körperschaften und Anstalten.
 Artikel 19
 
@@ -379,14 +384,14 @@ e) die Mittel und die Haftung;
 f) die Form der Bekanntmachungen.
 2 Jede Änderung der Statuten bedarf der Genehmigung des Regierungsrates.
 ___________
-21
+23
 
 RB 2.2345
 Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 8. April 1994).
-23
+25
 Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-22
+24
 
 7
 
@@ -396,12 +401,12 @@ Artikel 22
 Ergänzendes Recht
 
 Soweit den Statuten keine Bestimmung entnommen werden kann, ist das
-Genossenschaftsrecht des Obligationenrechtes 24 sinngemäss anzuwenden.
+Genossenschaftsrecht des Obligationenrechtes 26 sinngemäss anzuwenden.
 Artikel 23
 
 Registrierung
 
-Die zuständige Direktion 25 führt ein Register über die privatrechtlichen Körperschaften.
+Die zuständige Direktion 27 führt ein Register über die privatrechtlichen Körperschaften.
 3. Abschnitt:
 
 Stiftungen
@@ -415,7 +420,7 @@ stalten gelten sinngemäss auch für die öffentlich-rechtlichen Stiftungen.
 und den Regeln privatrechtlicher Stiftungen unterstellt.
 3 Der Landrat regelt die Aufsicht über die Stiftungen (Art. 84 ZGB) in einer
 
-Verordnung 26 .
+Verordnung 28 .
 
 2. Kapitel:
 
@@ -433,21 +438,21 @@ Kanton eine Beratungsstelle ein (Art. 171 ZGB).
 2 Für Ehepaare in bescheidenen finanziellen Verhältnissen ist die Beratung
 unentgeltlich.
 3 Im Rahmen des Voranschlages leistet der Kanton den anerkannten Beratungsstellen Beiträge.
-3bisDiese Regelung gilt sinngemäss für eingetragene Partnerschaften. 27
-4 Der Regierungsrat ordnet das Nähere in einem Reglement 28 .
+3bisDiese Regelung gilt sinngemäss für eingetragene Partnerschaften. 29
+4 Der Regierungsrat ordnet das Nähere in einem Reglement 30 .
 ___________
-24
+26
 
 SR 220
 Justizdirektion; siehe Organisationsreglement (RB 2.3322).
 RB 9.3104
-27
+29
 Eingefügt durch VA vom 26. November 2006, in Kraft gesetzt auf den 1. Januar 2007
 (AB vom 20. Oktober 2006).
-28
+30
 RB 20.3455
-25
-26
+27
+28
 
 8
 
@@ -457,7 +462,7 @@ RB 20.3455
 Güterrechtsregister
 
 Artikel 26
-1 Die vom Regierungsrat bezeichnete Amtsstelle 29 führt das Güterrechtsre-
+1 Die vom Regierungsrat bezeichnete Amtsstelle 31 führt das Güterrechtsre-
 
 gister und die Verzeichnisse der Erklärungen nach Artikel 9e und 10b
 SchlTZGB.
@@ -470,7 +475,7 @@ Artikel 27
 
 Zuständigkeit und Gesuch
 
-zuständige Direktion 30 spricht die Adoption aus und veranlasst die
+zuständige Direktion 32 spricht die Adoption aus und veranlasst die
 Eintragung der Adoption in den Zivilstandsregistern (Art. 268 ZGB).
 2 Das Adoptionsgesuch ist schriftlich einzureichen oder mündlich zu Protokoll zu erklären.
 1 Die
@@ -479,109 +484,11 @@ Artikel 28
 
 Vermittlung zur Adoption
 
-Der Regierungsrat übt die Aufsicht aus über die Adoptionsvermittlung (Art.
-269c ZGB) und ist Bewilligungsbehörde im Sinne der bundesrätlichen Verordnung 31 .
-4. Abschnitt:
-
-Kindesschutzmassnahmen
-
-Artikel 29
-
-Zuständigkeit und Aufgaben
-
-1 Die
-
-Vormundschaftsbehörde besorgt alle Aufgaben, die ihr das Zivilgesetzbuch zum Schutz des Kindes und des Kindesvermögens überträgt. Insbesondere hat sie:
-a) die geeigneten Massnahmen zum Schutz des Kindes und des Kindesvermögens zu treffen (Art. 298, 307 und 324 ZGB);
-b) die Beistandschaften für die Sorge um das persönliche Wohl des Kindes
-(Art. 308 ZGB), zur Feststellung der Vaterschaft (Art. 309 ZGB) und bei
-Gefährdung des Kindesvermögens (Art. 325 ZGB) anzuordnen;
-c) das Kind den Eltern oder Dritten wegzunehmen und in geeigneter Weise
-unterzubringen im Sinne von Artikel 310 ZGB;
-d) die elterliche Gewalt auf Begehren der Eltern oder im Blick auf eine künftige Adoption zu entziehen (Art. 312 ZGB);
-___________
-29
-30
-31
-
-Standeskanzlei; siehe Organisationsreglement (RB 2.3322).
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-SR 211.221.36
-
-9
-
-9.2111
-e) der vormundschaftlichen Aufsichtsbehörde Anzeige zu erstatten, wenn
-sie den Entzug der elterlichen Gewalt nach Artikel 311 ZGB als notwendige Massnahme erachtet.
-2 Die Befugnisse der vormundschaftlichen Aufsichtsbehörde, insbesondere
-deren Recht, die elterliche Gewalt nach Artikel 311 ZGB zu entziehen, sowie jene der Gerichte im Ehescheidungsverfahren (Art. 315a ZGB), bleiben
-vorbehalten.
-Artikel 30
-
-Anzeigerecht und Anzeigepflicht
-
-1 Jedermann ist berechtigt, der Vormundschaftsbehörde Fälle von Gefähr-
-
-dungen des Kindeswohles oder des Kindesvermögens anzuzeigen.
-2 Behördemitglieder, Beamte und Lehrer, die in Ausübung ihrer Amtstätig-
-
-keit oder ihres Berufes von solchen Gefährdungen Kenntnis erhalten, sind
-zur Anzeige verpflichtet.
-Artikel 31
-
-Verfahrensvorschriften
-a) Grundsatz
-
-1 Die Vormundschaftsbehörde hat von Amtes wegen einzuschreiten, sobald
-
-sie davon Kenntnis erhält, dass das Wohl des Kindes gefährdet ist (Art. 307
-bis 311 ZGB) oder dass Massnahmen zum Schutz des Kindesvermögens
-notwendig sind (Art. 324 und 325 ZGB). Sie untersucht den Sachverhalt von
-Amtes wegen.
-2 Für das Verfahren zum Schutz des Kindes und des Kindesvermögens gelten, soweit das Zivilgesetzbuch und dieses Gesetz nicht ausdrücklich etwas
-anderes vorsehen, sinngemäss die Bestimmungen der Verordnung über die
-Verwaltungsrechtspflege 32 . 33
-Artikel 32
-
-b) bei der Aufhebung der elterlichen Obhut
-
-Kinder, die der elterlichen Obhut entzogen werden müssen, sind nach Möglichkeit in einer Familie unterzubringen. Ist ungewiss, welche Unterbringung
-für das Kind geeignet ist, kann es zum Zweck der Abklärung vorübergehend
-in einem Beobachtungs- oder Durchgangsheim untergebracht werden.
-Artikel 33
-
-c) beim Entzug der elterlichen Gewalt
-durch die vormundschaftliche Aufsichtsbehörde
-
-Entscheidungen der vormundschaftlichen Aufsichtsbehörde über den Entzug der elterlichen Gewalt können mit Berufung im Sinne der Zivilprozessordnung 34 beim Obergericht angefochten werden.
-___________
-32
-
-RB 2.2345
-Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
-(AB vom 8. April 1994).
-34
-SR 272
-33
-
-10
-
-9.2111
-Artikel 34
-
-Vollzug der Massnahmen
-
-Um Kindesschutzmassnahmen durchzuführen, können die vormundschaftlichen Behörden geeignete Institutionen oder Privatpersonen oder letztlich
-die Polizei beiziehen.
-Artikel 35
-
-Kosten
-
-1 Können weder die Eltern noch das Kind oder die unterstützungspflichtigen
-
-Verwandten die Kosten der Kindesschutzmassnahmen tragen, gehen die
-Verfahrenskosten zulasten der verfügenden Gemeinde und die Vollzugskosten zulasten der Gemeinde, die nach dem Sozialhilfegesetz 35 unterstützungspflichtig ist.
-2 Unter den gleichen Voraussetzungen hat die Wohnsitzgemeinde der Eltern die Kosten zu tragen, die dadurch entstehen, dass die vormundschaftliche Aufsichtsbehörde die elterliche Gewalt entzieht (Art. 311 ZGB).
+Die Kindes- und Erwachsenenschutzbehörde übt die Aufsicht aus über die
+Adoptionsvermittlung. Sie ist Bewilligungsbehörde im Sinne der Verordnung
+über die Adoptionsvermittlung 33 . 34 .
+4. Abschnitt: 35 …
+Artikel 29-35
 5. Abschnitt:
 
 Pflegekinderaufsicht und Findelkinder
@@ -590,215 +497,39 @@ Artikel 36
 
 Pflegekinderaufsicht
 
-1 Im Rahmen
+1 Im
 
-des Bundesrechts erteilt der Gemeinderat der Wohnsitzgemeinde die Bewilligung für die Aufnahme eines Pflegekindes (Art. 316).
-2 Soll ein ausländisches Pflegekind, das bisher im Ausland gelebt hat, aufgenommen werden, hat der Gemeinderat vorgängig die Zustimmung der
-zuständigen Direktion 36 einzuholen.
-Artikel 37 37
-6. Abschnitt:
-
-Vormundschaft
-
-1. Unterabschnitt:
-Artikel 38
-
-Vormundschaftsbehörde
-
-Gemeinderat
-
-Der Gemeinderat der Wohnsitzgemeinde ist die Vormundschaftsbehörde
-(Art. 361 ZGB).
+Rahmen des Bundesrechts erteilt die Kindes- und Erwachsenenschutzbehörde die Bewilligung für die Aufnahme eines Pflegekindes (Art.
+316). 36
 
 ___________
+31
+
+Standeskanzlei; siehe Organisationsreglement (RB 2.3322).
+Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+33
+SR 211.221.36
+34
+Fassung gemäss VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 9. September 2011).
 35
-
-RB 20.3421
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-37
-Aufgehoben durch VA vom 28. November 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 10. September 2010).
+Aufgehoben durch VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 9. September 2011).
 36
+Fassung gemäss VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 9. September 2011).
+32
 
-11
-
-9.2111
-Artikel 39
-
-Vorbereitung und Vollzug
-
-Die Gemeindesatzung kann die Vorbereitung und den Vollzug vormundschaftlicher Geschäfte einer besonderen Behörde oder Amtsstelle der Gemeinde übertragen.
-Artikel 40
-
-Aufgaben
-
-1 Die
-
-Vormundschaftsbehörde besorgt alle Aufgaben, die ihr das Zivilgesetzbuch oder das kantonale Recht übertragen. Insbesondere hat sie:
-a) Anzeigen über den Eintritt eines Bevormundungsfalles entgegenzunehmen (Art. 368 bis 372 ZGB);
-b) Massnahmen zur vorläufigen Fürsorge zu treffen (Art. 386 ZGB);
-c) die Vormundschaft, Beistandschaft und Beiratschaft anzuordnen (Art.
-373 und 396 ZGB) und aufzuheben (Art. 433 und 439 ZGB);
-d) den Vormund, Beistand und Beirat zu bestellen (Art. 379 und 397 ZGB)
-und zu entlassen (Art. 453 ZGB).
-2 Die Vormundschaftsbehörde unterbreitet der zuständigen Direktion 38 jährlich ein Verzeichnis, das alle Vormundschaften und Beiratschaften nennt.
-Artikel 41
-
-Fürsorgerische Freiheitsentziehung
-
-1 Die Vormundschaftsbehörde ist zuständig, eine fürsorgerische Freiheits-
-
-entziehung anzuordnen (Art. 397b ZGB).
-2 Liegt Gefahr im Verzug, kann auch ein im Kanton Uri zur Berufsausübung
-
-ermächtigter Arzt die fürsorgerische Freiheitsentziehung anordnen (Art.
-397b ZGB). Er hat diesen Entscheid unverzüglich schriftlich zu bestätigen
-und der Vormundschaftsbehörde mitzuteilen.
-3 Beschwerden im Zusammenhang mit der fürsorgerischen Freiheitsentziehung beurteilt der Landgerichtspräsident am Wohnsitz des Betroffenen.
-Artikel 42
-
-Verfahrensvorschriften
-a) Grundsatz
-
-1 Die Vormundschaftsbehörde hat von Amtes wegen einzuschreiten, sobald
-
-nach ihrer vorläufigen Beurteilung eine vormundschaftliche Massnahme
-angezeigt ist. Sie untersucht den Sachverhalt von Amtes wegen.
-
-___________
-38
-
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-
-12
+9
 
 9.2111
-2 Für das Verfahren zur Anordnung oder zur Aufhebung vormundschaftli-
+2 Soll ein ausländisches Pflegekind, das bisher im Ausland gelebt hat, auf-
 
-cher Massnahmen gelten, soweit das Zivilgesetzbuch und dieses Gesetz
-nicht ausdrücklich etwas anderes vorsehen, sinngemäss die Bestimmungen
-der Verordnung über die Verwaltungsrechtspflege 39 . 40
-Artikel 43
-
-b) besondere Aufgaben
-
-Die Vormundschaftsbehörde trifft die notwendigen Abklärungen, holt das im
-Zivilgesetzbuch verlangte Sachverständigengutachten ein (Art. 374 ZGB)
-und gibt dem Betroffenen oder seinem Vertreter Gelegenheit, sich zum ermittelten Sachverhalt zu äussern. Sie hat die betroffene Person, soweit zulässig, anzuhören und darüber ein Protokoll zu führen.
-2. Unterabschnitt:
-Artikel 44
-
-Aufsichtsbehörde
-
-Regierungsrat
-
-Der Regierungsrat ist einzige vormundschaftliche Aufsichtsbehörde (Art.
-361 ZGB).
-Artikel 45
-
-Aufgaben
-
-1 Der
-
-Regierungsrat beaufsichtigt die Tätigkeit der Vormundschaftsbehörden und besorgt die Aufgaben, die das Zivilgesetzbuch der Aufsichtsbehörde zuweist.
-2 Er beurteilt Beschwerden gegen die Vormundschaftsbehörde.
-3. Unterabschnitt:
-Artikel 46
-
-Vormund
-
-Amtspflicht
-
-1 Die
-
-Pflicht, das Amt des Vormundes zu übernehmen, richtet sich nach
-dem Zivilgesetzbuch (Art. 382 ff. ZGB).
-2 Mitglieder des Regierungsrates können die Übernahme des Amtes als
-Vormund ablehnen (Art. 383 ZGB).
-Artikel 47
-
-Entschädigung
-
-1 Die Entschädigung des Vormundes richtet sich nach Artikel 416 ZGB.
-2 Ist kein Vermögen vorhanden, hat die Vormundschaftsbehörde eine an-
-
-gemessene Entschädigung zulasten der Einwohnergemeinde auszurichten.
-___________
-39
-
-RB 2.2345
-Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
-(AB vom 8. April 1994).
-40
-
-13
-
-9.2111
-Artikel 48
-
-Rechnungsablage
-
-1 Der Vormund hat der Vormundschaftsbehörde alle zwei Jahre oder auf
-
-besonderes Verlangen Rechnung über die Vermögensverwaltung abzulegen (Art. 413 ZGB).
-2 Er kann zur Rechnungsablage vorgeladen werden.
-3 Wird die Rechnung nicht rechtzeitig erstellt, setzt die Vormundschaftsbehörde dem Vormund eine Frist an mit der Androhung, dass bei weiterer
-Säumnis die Rechnung auf seine Kosten durch einen Sachverständigen
-erstellt wird.
-4 Geht das vormundschaftliche Amt zu Ende, hat der Vormund der Vormundschaftsbehörde einen Schlussbericht und eine Schlussrechnung einzureichen (Art. 451 ZGB).
-Artikel 49
-
-Berichterstattung
-
-1 Mit
-
-der Rechnungsablage oder auf besonderes Verlangen hat der Vormund der Vormundschaftsbehörde einen schriftlichen Bericht über die persönlichen Verhältnisse des Mündels zu erstatten.
-2 Er kann zur mündlichen Berichterstattung vorgeladen werden.
-Artikel 50
-
-Vermögensverwahrung
-
-Wertsachen des Mündels sind an einem sicheren Ort aufzubewahren (Art.
-399 ZGB). Der Bestand der Wertsachen und deren Verwahrung sind regelmässig zu prüfen.
-Artikel 51
-
-Versteigerung
-
-Für die Versteigerung von beweglichen Sachen (Art. 400 ZGB) und von
-Grundstücken (Art. 404 ZGB) gelten die Bestimmungen des Obligationenrechtes 41 und dieses Gesetzes über die öffentliche Versteigerung.
-Artikel 52
-1 Die
-
-Verantwortlichkeit
-
-Verantwortlichkeit des Vormundes und der Mitglieder der vormundschaftlichen Behörden richtet sich nach Artikel 426 ZGB.
-2 Wird der Schaden durch den Vormund oder die Mitglieder der Vormundschaftsbehörde nicht gedeckt, haftet zunächst die Einwohnergemeinde und
-erst nach dieser der Kanton (Art. 427 ZGB).
-
-___________
-41
-
-SR 220
-
-14
-
-9.2111
-Artikel 53
-
-Beschwerde
-
-Gegen die Handlungen und Unterlassungen des Vormundes kann der Betroffene, der urteilsfähig ist, sowie jedermann, der ein Interesse hat, bei der
-Vormundschaftsbehörde Beschwerde führen (Art. 420 ZGB).
-7. Abschnitt:
-
-Beistandschaft und Beiratschaft
-
-Artikel 54
-
-Ergänzendes Recht
-
-Auf die Beistandschaft und die Beiratschaft (Art. 392 bis 397 ZGB) sind die
-Bestimmungen über die Vormundschaft sinngemäss anwendbar.
+genommen werden, hat der Gemeinderat vorgängig die Zustimmung der
+zuständigen Direktion 37 einzuholen.
+Artikel 37 38
+6. Abschnitt: 39 …
+Artikel 38-54
 3. Kapitel:
 
 ERBRECHT
@@ -839,8 +570,17 @@ Kompetenzdelegation
 Zuständigkeit
 
 Der Gemeinderat am letzten Wohnsitz des Erblassers trifft die zur Sicherung des Erbganges nötigen Massregeln (Art. 551 ff. ZGB).
+___________
+37
 
-15
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+Aufgehoben durch VA vom 28. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 10. September 2010).
+39 Aufgehoben durch VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 9. September 2011).
+38
+
+10
 
 9.2111
 Artikel 58
@@ -896,7 +636,7 @@ ein Erbschaftsinventar auf. Nötigenfalls kann er Sachverständige beiziehen.
 kann, ist verpflichtet, alle für die Inventaraufnahme nötigen Angaben zu machen.
 3 Das Inventar ist in der Regel innert zwei Monaten seit dem Tod des Erblassers aufzunehmen. Es enthält ein Verzeichnis der Erbschaftsgegenstände sowie der Forderungen und der Schulden des Erblassers.
 
-16
+11
 
 9.2111
 Artikel 63
@@ -946,7 +686,7 @@ Rasch verderbliche Waren können auch freihändig verkauft werden.
 4 Der Gemeinderat bewilligt die Fortsetzung des Geschäftes und ordnet auf
 Verlangen eines Miterben Sicherstellung an (Art. 585 ZGB).
 
-17
+12
 
 9.2111
 4. Unterabschnitt:
@@ -961,10 +701,10 @@ Mitwirkung des Gemeinderates
 das kantonale Recht nichts anderes bestimmt, besorgt der Gemeinderat alle Aufgaben im Zusammenhang mit der Erbteilung, die das Zivilgesetzbuch der zuständigen Behörde zuweist.
 2 Er hat insbesondere:
 a) auf Begehren eines Miterben zu entscheiden, ob für die Erbengemeinschaft bis zur Teilung ein Vertreter zu bestellen sei (Art. 602 ZGB);
-b) ... 42
+b) ... 40
 c) bei der Erbteilung mitzuwirken, wenn ein Gläubiger das verlangt, wenn
 ein Erbe handlungsunfähig oder ohne Vertretung unbekannten Aufenthaltes ist oder wenn ein Erbe die gemeinderätliche Mitwirkung ausdrücklich verlangt (Art. 609 ZGB);
-d) die Versteigerung anzuordnen, wobei die Bestimmungen des Obligationenrechts 43 und dieses Gesetzes über die öffentliche Versteigerung
+d) die Versteigerung anzuordnen, wobei die Bestimmungen des Obligationenrechts 41 und dieses Gesetzes über die öffentliche Versteigerung
 sinngemäss anzuwenden sind (Art. 612 Abs. 3 ZGB);
 e) über die Veräusserung oder die Zuweisung besonderer Gegenstände zu
 entscheiden (Art. 613 ZGB).
@@ -995,14 +735,14 @@ bleibt vorbehalten (Art. 642 ZGB).
 2 In diesem Sinne gelten als Bestandteil insbesondere:
 a) die im Boden stehenden Mauern und Einfriedungen;
 ___________
-42
+40
 
 Aufgehoben durch LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 15. April 1994).
-43
+41
 SR 220
 
-18
+13
 
 9.2111
 b) die in den Boden oder in das Gebäude eingebauten Öfen, Kessel und
@@ -1040,14 +780,14 @@ Kanton oder kraft besonderen Nachweises Privaten zusteht.
 3 Das öffentliche Recht des Kantons, der Gemeinden und der Korporationen
 regelt die Hoheit, die Ausbeutung und den Gemeinbrauch hinsichtlich der
 öffentlichen Sachen.
-4 Für das Bergregal und den Untergrund gilt die besondere Gesetzgebung. 44
+4 Für das Bergregal und den Untergrund gilt die besondere Gesetzgebung. 42
 ___________
-44
+42
 
 Fassung gemäss VA vom 26. November 1995, in Kraft gesetzt auf den
 5. Dezember 1995 (AB vom 20. Oktober 1995).
 
-19
+14
 
 9.2111
 3. Abschnitt:
@@ -1101,16 +841,16 @@ Einspracheverfahren
 1 Privatrechtliche
 
 Einsprachen gegen geplante Bauten oder Anlagen sind
-innert 20 Tagen seit der Veröffentlichung beim zuständigen Landgerichtspräsidenten einzureichen. 45
+innert 20 Tagen seit der Veröffentlichung beim zuständigen Landgerichtspräsidenten einzureichen. 43
 2 Das Auflageverfahren und die Profilierungspflicht richten sich nach den
 Bestimmungen des öffentlichen Rechts.
 ___________
-45
+43
 
 Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 8. April 1994).
 
-20
+15
 
 9.2111
 4. Abschnitt:
@@ -1170,7 +910,7 @@ Grundstück zu ziehen;
 e) das Männwegrecht, mit Pferden oder Rindvieh Lasten über das belastete
 Grundstück zu befördern;
 f) das Holzzugrecht, über das belastete Grundstück Holz zu befördern;
-21
+16
 
 9.2111
 g) das Heu- und Streuezugrecht, Heu und Streue über das belastete
@@ -1218,7 +958,7 @@ Wies- und Weidland und seinen Wald betreten, soweit das ohne erhebliche
 Schädigung des Grundeigentums möglich ist (Art. 699 ZGB).
 2 Der Berechtigte hat den entstandenen Schaden zu ersetzen.
 
-22
+17
 
 9.2111
 7. Abschnitt:
@@ -1276,7 +1016,7 @@ Artikel 88
 Die Verpflichtungen, Werke einer Bodenverbesserung zu erstellen oder zu
 unterhalten, bilden öffentlich-rechtliche Grundlasten, die ohne Eintrag im
 Grundbuch bestehen (Art. 784 ZGB).
-23
+18
 
 9.2111
 9. Abschnitt:
@@ -1298,7 +1038,7 @@ ZGB).
 2 Der Betrag der Ablösungssumme ist durch die Zivilschätzungskommission
 
 zu ermitteln, wenn sämtliche Gläubiger es verlangen (Art. 830 ZGB).
-Artikel 91 46
+Artikel 91 44
 Artikel 92
 
 Zahlungsort bei Schuldbrief und Gült
@@ -1306,8 +1046,8 @@ Zahlungsort bei Schuldbrief und Gült
 Der Gemeinderat der Wohnsitzgemeinde des Schuldners oder der früheren
 Wohnsitzgemeinde des Gläubigers ist zuständig, Zahlungen mit befreiender
 Wirkung für den Pfandschuldner entgegenzunehmen (Art. 861 ZGB).
-Artikel 93 47
-Artikel 94 48
+Artikel 93 45
+Artikel 94 46
 Artikel 95
 
 Auslosung und Tilgung von Gültanleihen
@@ -1324,18 +1064,18 @@ Bewilligung zum Abschluss von Viehverpfändungen zu erteilen (Art. 885
 ZGB).
 2 Das Betreibungsamt führt das Verschreibungsprotokoll.
 ___________
+44
+
+Aufgehoben durch VA vom 26. September 2004, in Kraft gesetzt auf den 1. Januar 2005
+(AB vom 20. August 2004).
+45
+Aufgehoben durch VA vom 26. September 2004, in Kraft gesetzt auf den 1. Januar 2005
+(AB vom 20. August 2004).
 46
-
-Aufgehoben durch VA vom 26. September 2004, in Kraft gesetzt auf den 1. Januar 2005
-(AB vom 20. August 2004).
-47
-Aufgehoben durch VA vom 26. September 2004, in Kraft gesetzt auf den 1. Januar 2005
-(AB vom 20. August 2004).
-48
 Aufgehoben durch VA vom 26. September 2004, in Kraft gesetzt auf den 1. Januar 2005
 (AB vom 20. August 2004).
 
-24
+19
 
 9.2111
 Artikel 97
@@ -1396,7 +1136,7 @@ Bestimmungen gegen Missbräuche
 durch die unentgeltliche Abgabe von Getränken und Speisen oder durch die
 Zusicherung anderer Vorteile zu beeinflussen.
 
-25
+20
 
 9.2111
 2 Der Steigerungsbeamte und das Hilfspersonal dürfen weder für sich noch
@@ -1409,7 +1149,7 @@ für andere mitsteigern.
 Handelsregister
 
 Artikel 103
-1 Die vom Regierungsrat bezeichnete Amtsstelle 49 führt das Handelsregister
+1 Die vom Regierungsrat bezeichnete Amtsstelle 47 führt das Handelsregister
 
 (Art. 927 OR).
 2 Der Regierungsrat übt die Aufsicht aus. Er kann weitere Vorschriften er-
@@ -1434,7 +1174,7 @@ Verfahrensvorschriften
 meinde bei, in der das Grundstück gelegen ist. Der Gemeindevertreter hat
 die gleichen Rechte und Pflichten wie ein Kommissionsmitglied.
 2 Der Entscheid der Zivilschätzungskommission kann mit Verwaltungsgerichtsbeschwerde beim Obergericht angefochten werden. Das Verfahren
-richtet sich nach der Verordnung über die Verwaltungsrechtspflege 50 . 51
+richtet sich nach der Verordnung über die Verwaltungsrechtspflege 48 . 49
 3 Im übrigen regelt der Regierungsrat das Verfahren in einem Reglement.
 4. Titel:
 
@@ -1450,16 +1190,16 @@ Zuständigkeit bei altrechtlichen Güterständen
 
 Bei altrechtlichen Güterständen ist der Landgerichtspräsident zuständig:
 ___________
-49
+47
 
 Abteilung Justiz und Handelsregister; siehe Organisationsreglement (RB 2.3322).
 RB 2.2345
-51
+49
 Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 8. April 1994).
-50
+48
 
-26
+21
 
 9.2111
 a) die Gütertrennung auf Begehren eines Gläubigers anzuordnen (Art. 185
@@ -1486,14 +1226,14 @@ Artikel 108
 Änderung bisherigen Rechts
 
 Die mit diesem Gesetz vorgenommenen Änderungen bisherigen Rechts
-finden sich im Anhang, der Bestandteil dieses Gesetzes ist. 52
+finden sich im Anhang, der Bestandteil dieses Gesetzes ist. 50
 Artikel 109
 
 Aufhebung bisherigen Rechts
 
 Es werden folgende Erlasse aufgehoben:
 1. Gesetz vom 7. Mai 1911 betreffend die Einführung des Schweizerischen
-Zivilgesetzbuches 53
+Zivilgesetzbuches 51
 2. Gesetz vom 20. Oktober 1974 über die Mindestdauer der Ferien für jugendliche Arbeitnehmer und Lehrlinge
 3. Verordnung vom 31. Mai 1922 betreffend das Vormundschaftswesen
 4. Verordnung vom 31. Oktober 1949 über das Pflegekindwesen
@@ -1504,13 +1244,13 @@ neuen eidgenössischen Kindschaftsrechts
 8. Provisorische Ausführungsbestimmungen vom 16. Dezember 1980 zu
 den Artikeln 397a ff. ZGB betreffend die fürsorgerische Freiheitsentziehung
 ___________
-52
-53
+50
+51
 
 Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
 RB 9.2111
 
-27
+22
 
 9.2111
 9. Reglement vom 29. September 1956 über die Aufbewahrung von letztwilligen Verfügungen auf dem Staatsarchiv Uri
@@ -1531,19 +1271,19 @@ Inkrafttreten
 
 1 Dieses Gesetz unterliegt der Volksabstimmung. Es bedarf der Genehmi-
 
-gung durch den Bundesrat 54 .
-2 Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt 55 .
+gung durch den Bundesrat 52 .
+2 Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt 53 .
 
 Im Namen des Volkes
 Der Landammann: Carlo Dittli
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-54
+52
 
 Vom Bundesrat genehmigt am 10. November 1989.
 Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 1990
 (AB vom 22. November 1989).
-55
+53
 
-28
+23
