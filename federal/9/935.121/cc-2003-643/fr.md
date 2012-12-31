@@ -4,8 +4,8 @@ sr: "935.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/643"
 title: "Ordonnance du 26 novembre 2003 relative à la loi fédérale sur l'encouragement du secteur de l'hébergement"
 lang: "fr"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/643/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-643-20100801-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/643/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-643-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ du secteur de l’hébergement
 
 935.121
 
-du 26 novembre 2003 (Etat le 1er août 2010)
+du 26 novembre 2003 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 20 juin 2003 sur l’encouragement du secteur de l’hébergement
@@ -26,8 +26,9 @@ Art. 1
 Secteur de l’hébergement
 
 Le secteur de l’hébergement, au sens l’art. 1, al. 1, de la loi, comprend les hôtels, les
-auberges, les motels et les établissements d’hébergement de la parahôtellerie, comme les auberges de jeunesse, les centres de vacances pour familles et d’autres formes
-d’hébergement similaires.
+auberges, les motels et les établissements d’hébergement de la parahôtellerie,
+comme les auberges de jeunesse, les centres de vacances pour familles et d’autres
+formes d’hébergement similaires.
 Art. 2
 
 Régions bénéficiaires
@@ -121,9 +122,16 @@ ou de modification des statuts et du règlement interne sont soumises à l’app
 du Conseil fédéral. Cette approbation doit être demandée avant que l’assemblée générale ne prenne sa décision.
 3 L’administration est l’organe chargé de gérer les affaires de la société. Elle accorde
 
-au Département fédéral de l’économie (département) un droit de regard dans les affaires de la société et lui remet ses rapports annuels.
+au Département fédéral de l’économie, de la formation et de la recherche (DEFR)2
+un droit de regard dans les affaires de la société et lui remet ses rapports annuels.
 
 2
+
+2
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 Encouragement du secteur de l’hébergement. O
 
@@ -131,10 +139,10 @@ Encouragement du secteur de l’hébergement. O
 
 4 Une société fiduciaire qualifiée et indépendante est désignée comme organe de
 
-contrôle. Elle est nommée par l’assemblée générale, en accord avec le département.
+contrôle. Elle est nommée par l’assemblée générale, en accord avec le DEFR.
 5 Le personnel de la société est engagé sur la base d’un contrat soumis au code des
 
-obligations2.3
+obligations3.4
 Art. 9
 
 Administration
@@ -180,20 +188,19 @@ décisions à exécution.
 2 L’administration peut confier la préparation et l’exécution de ses décisions ou la
 
 surveillance de certaines affaires à un ou plusieurs de ses membres, pris individuellement ou groupés en comités. Elle veille à ce que ses membres soient convenablement informés.
-3 L’administration soumet une proposition au département pour l’élection du prési-
+3 L’administration soumet une proposition au DEFR pour l’élection du président.
 
-dent.
 Art. 11
 
 Exécution
 
-Le département est chargé de l’exécution.
+Le DEFR est chargé de l’exécution.
 
-2
 3
+4
 
 RS 220
-Introduit par le ch. 8 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+Introduit par le ch. 8 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3175).
 
 3
@@ -205,14 +212,14 @@ Services
 
 Abrogation du droit en vigueur
 
-L'ordonnance d’exécution du 23 décembre 1966 de la loi fédérale sur l’encouragement du crédit à l’hôtellerie et aux stations de villégiature4 est abrogée.
+L'ordonnance d’exécution du 23 décembre 1966 de la loi fédérale sur l’encouragement du crédit à l’hôtellerie et aux stations de villégiature5 est abrogée.
 Art. 13
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 décembre 2003.
 
-4
+5
 
 4
 
@@ -264,7 +271,8 @@ Le canton de Nidwald.
 
 Dans le canton de Glaris:
 – les communes de Braunwald et Glaris;
-– les communes des régions de Glarner Hinterland Sernftal et de Kerenzerberg (les communes de Filzbach, Mühlehorn und Obstalden).
+– les communes des régions de Glarner Hinterland Sernftal et de
+Kerenzerberg (les communes de Filzbach, Mühlehorn und Obstalden).
 
 8.
 
@@ -275,7 +283,8 @@ Dans le canton de Zoug:
 
 Dans le canton de Fribourg:
 – les communes de Bulle, Cerniat, Charmey, Châtel-Saint-Denis, Châtelsur-Montsalvens, Crésuz, Estavayer-le-Lac, Fribourg, Gruyères, HautIntyamon, Bellegarde, Meyriez, Muntelier, Morat, Planfayon et Romont;
-– les communes riveraines des lacs de la Gruyère, de Morat et de Neuchâtel.
+– les communes riveraines des lacs de la Gruyère, de Morat et de
+Neuchâtel.
 
 5
 
