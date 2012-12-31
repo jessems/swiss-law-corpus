@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/3895/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/4148/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialverordnung
 
 (SV)
 
-Vom 29.10.2007 (Stand 01.01.2012)
+Vom 29.10.2007 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -193,7 +193,7 @@ beschliesst:
 
 <sup>2</sup> Der Kanton trägt die der kantonalen Familienausgleichskasse aus der Durchführung des Lastenausgleichs betreffend Finanzierung der Familienzulagen an nichterwerbstätige Personen erwachsenden Kosten, soweit sie aus den entsprechenden Lastenausgleichszahlungen nicht gedeckt werden können.\*
 
-<sup>3</sup> Die Vergütung der Kosten der Kontrollaufgaben der kantonalen Familienausgleichskasse über die nicht ihr angeschlossenen Arbeitgebenden richtet sich nach § 19 Absatz 2.\*
+<sup>3</sup> Die Vergütung der Kosten der Kontrollaufgaben der kantonalen Familienausgleichskasse über die nicht ihr angeschlossenen Beitragspflichtigen richtet sich nach § 19 Absatz 2.\*
 
 ###### § 22\* 4. Berichtsjahr
 
@@ -203,7 +203,7 @@ beschliesst:
 
 <sup>1</sup> Private Familienausgleichskassen dürfen nur Mitglieder ihrer Gründerverbände aufnehmen.
 
-<sup>2</sup> Sie sind verpflichtet, Arbeitgebenden, welche diese Voraussetzung erfüllen, den Beitritt zu gewähren.
+<sup>2</sup> Sie sind verpflichtet, Arbeitgebenden und Selbständigerwerbenden, welche diese Voraussetzung erfüllen, den Beitritt zu gewähren.\*
 
 ###### § 24 2. Anschluss
 
@@ -320,7 +320,7 @@ beschliesst:
 <sup>2</sup> Pro anerkanntes Dossier kann eine Pauschalabgeltung von 1'500 Franken pro Jahr in den Lastenausgleich eingegeben werden. Der Regierungsrat kann die Pauschalabgeltung nach Anhören der Einwohnergemeinden im Rahmen von +/-20% den geänderten Verhältnissen anpassen. Als anerkanntes Dossier gilt:
 
 - a) im Sozialhilferecht, jedes beim Kanton angemeldetes Dossier, welches im jeweiligen Stichjahr mit Unterstützungsleistungen bebucht wurde;
-- b) im Vormundschaftsrecht, jede geführte Vormundschaft, Beiratschaft und Beistandschaft, die im Mündelregister eingetragen ist, unabhängig davon, ob sie von einer Amts- oder Privatperson geführt wird.
+- b)\* im Kindes- und Erwachsenenschutz, jede Beistandschaft und Vormundschaft, die für eine Kindes- und Erwachsenenschutzbehörde des Kantons Solothurn geführt wird, unabhängig davon, ob von einer Amts- oder Privatperson geführt.
 
 <sup>3</sup> Für die Aufwändungen der Anlaufstelle (Intake) haben sich die Einwohnergemeinden mit zwei Franken pro Einwohner oder Einwohnerin zu beteiligen.
 
@@ -391,7 +391,7 @@ beschliesst:
 
 <sup>1</sup> Arbeitnehmende, die Anspruch auf Familienzulagen erheben, haben mit den nötigen Unterlagen und Ausweisen beim Arbeitgeber eine Anmeldung einzureichen.\*
 
-<sup>2</sup> Arbeitnehmende nicht beitragspflichtiger Arbeitgebender und nichterwerbstätige Personen haben der zuständigen Familienausgleichskasse eine Anmeldung mit den nötigen Unterlagen und Ausweisen einzureichen.\*
+<sup>2</sup> Arbeitnehmende nicht beitragspflichtiger Arbeitgebender, Selbständigerwerbende und nichterwerbstätige Personen haben der zuständigen Familienausgleichskasse eine Anmeldung mit den nötigen Unterlagen und Ausweisen einzureichen.\*
 
 ###### § 47 Lohn, § 68 SG
 
@@ -439,11 +439,11 @@ beschliesst:
 
 <sup>1</sup> Von nichterwerbstätigen Personen werden Beiträge in Höhe von 15 % des persönlichen AHV-Jahresbeitrags erhoben.
 
-###### § 59<sup>ter</sup>\* Ausrichtung an Arbeitnehmende nicht beitragspflichtiger Arbeitgebender und nichterwerbstätige Personen
+###### § 59<sup>ter</sup>\* Ausrichtung an Arbeitnehmende nicht beitragspflichtiger Arbeitgebender, Selbständigerwerbende und nichterwerbstätige Personen\*
 
 <sup>1</sup> Die Familienzulagen werden grundsätzlich jeweils auf Monatsende fällig.
 
-<sup>2</sup> Die Familienzulagen werden grundsätzlich im Rahmen der periodischen Abrechnungen über die persönlichen Beiträge der Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender und der nichterwerbstätigen Personen ausgewiesen.
+<sup>2</sup> Die Familienzulagen werden grundsätzlich im Rahmen der periodischen Abrechnungen über die persönlichen Beiträge der Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender, der Selbständigerwerbenden und der nichterwerbstätigen Personen ausgewiesen.\*
 
 <sup>3</sup> Die fälligen Familienzulagen können verrechnet werden mit Forderungen aufgrund des Sozialgesetzes und des FamZG[^12] sowie Forderungen nach Artikel 20 Absatz 2 AHVG[^13]. Allfällige Guthaben sind in der Regel auszuzahlen.
 
@@ -800,7 +800,7 @@ beschliesst:
 
 ###### § 99<sup>bis</sup>\* 2<sup>bis</sup>. Fachmitarbeitende ohne vorausgesetzte Qualifikationen
 
-<sup>1</sup> Bis zum 31. Dezember 2013 können Personen ohne die vorausgesetzten Qualifikationen als Fachmitarbeitende eingestellt werden, wenn sie während mindestens dreier Jahre in einer Einwohnergemeinde beruflich in der sozialen Arbeit, in der Sozialhilfe oder in der Vormundschaft erwerbstätig waren.
+<sup>1</sup> Bis zum 31. Dezember 2013 können Personen ohne die vorausgesetzten Qualifikationen als Fachmitarbeitende eingestellt werden, wenn sie während mindestens dreier Jahre in einer Einwohnergemeinde beruflich in der sozialen Arbeit, in der Sozialhilfe oder im Kindes- und Erwachsenenschutz erwerbstätig waren.\*
 
 ###### § 100\* …
 
@@ -875,6 +875,13 @@ GS 102, 237
 | 05.01.2010 | 01.04.2010 | § 91<sup>bis</sup> | eingefügt | - |
 | 31.10.2011 | 01.01.2012 | § 70 Abs. 1 | geändert | GS 2011, 54 |
 | 31.10.2011 | 01.01.2012 | § 70 Abs. 2 | geändert | GS 2011, 54 |
+| 03.09.2012 | 01.01.2013 | § 38 Abs. 2, b) | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 99<sup>bis</sup> Abs. 1 | geändert | GS 2012, 55 |
+| 11.12.2012 | 01.01.2013 | § 21 Abs. 3 | geändert | GS 2012, 81 |
+| 11.12.2012 | 01.01.2013 | § 23 Abs. 2 | geändert | GS 2012, 81 |
+| 11.12.2012 | 01.01.2013 | § 46 Abs. 2 | geändert | GS 2012, 81 |
+| 11.12.2012 | 01.01.2013 | § 59<sup>ter</sup> | Sachüberschrift geändert | GS 2012, 81 |
+| 11.12.2012 | 01.01.2013 | § 59<sup>ter</sup> Abs. 2 | geändert | GS 2012, 81 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -888,15 +895,19 @@ GS 102, 237
 | § 19 Abs. 3 | 25.11.2008 | 01.01.2009 | geändert | - |
 | § 21 Abs. 2 | 25.11.2008 | 01.01.2009 | eingefügt | - |
 | § 21 Abs. 3 | 25.11.2008 | 01.01.2009 | eingefügt | - |
+| § 21 Abs. 3 | 11.12.2012 | 01.01.2013 | geändert | GS 2012, 81 |
 | § 22 | 25.11.2008 | 01.01.2009 | totalrevidiert | - |
+| § 23 Abs. 2 | 11.12.2012 | 01.01.2013 | geändert | GS 2012, 81 |
 | § 28 Abs. 2 | 25.11.2008 | 01.01.2009 | eingefügt | - |
 | § 38 | 17.06.2008 | 01.01.2009 | totalrevidiert | - |
+| § 38 Abs. 2, b) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 39 | 17.06.2008 | 01.01.2009 | totalrevidiert | - |
 | Titel 3.2. | 25.11.2008 | 01.01.2009 | geändert | - |
 | Titel 3.2.1. | 25.11.2008 | 01.01.2009 | geändert | - |
 | § 46 | 25.11.2008 | 01.01.2009 | Sachüberschrift geändert | - |
 | § 46 Abs. 1 | 25.11.2008 | 01.01.2009 | geändert | - |
 | § 46 Abs. 2 | 25.11.2008 | 01.01.2009 | eingefügt | - |
+| § 46 Abs. 2 | 11.12.2012 | 01.01.2013 | geändert | GS 2012, 81 |
 | § 48 | 25.11.2008 | 01.01.2009 | aufgehoben | - |
 | § 49 | 25.11.2008 | 01.01.2009 | aufgehoben | - |
 | § 50 | 25.11.2008 | 01.01.2009 | aufgehoben | - |
@@ -913,6 +924,8 @@ GS 102, 237
 | § 59 Abs. 1 | 25.11.2008 | 01.01.2009 | geändert | - |
 | § 59<sup>bis</sup> | 25.11.2008 | 01.01.2009 | eingefügt | - |
 | § 59<sup>ter</sup> | 25.11.2008 | 01.01.2009 | eingefügt | - |
+| § 59<sup>ter</sup> | 11.12.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 81 |
+| § 59<sup>ter</sup> Abs. 2 | 11.12.2012 | 01.01.2013 | geändert | GS 2012, 81 |
 | § 60 | 25.11.2008 | 01.01.2009 | aufgehoben | - |
 | § 60<sup>bis</sup> | 25.11.2008 | 01.01.2009 | eingefügt | - |
 | § 60<sup>ter</sup> | 25.11.2008 | 01.01.2009 | eingefügt | - |
@@ -927,6 +940,7 @@ GS 102, 237
 | § 91<sup>bis</sup> | 05.01.2010 | 01.04.2010 | eingefügt | - |
 | § 99 | 25.11.2008 | 01.01.2009 | totalrevidiert | - |
 | § 99<sup>bis</sup> | 17.06.2008 | 01.01.2009 | eingefügt | - |
+| § 99<sup>bis</sup> Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 100 | 07.12.2009 | 01.01.2010 | aufgehoben | - |
 
 [^1]: BGS 831.1.
