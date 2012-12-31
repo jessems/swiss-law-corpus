@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordonnance du 16 juin 2006 relative aux émoluments perçus par l'Office fédéral de l'agriculture (OEmol-OFAG)"
 short: "OEmol-OFAG"
 lang: "fr"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20120401-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par l’Office fédéral de l’agriculture
 910.11
 
 (OEmol-OFAG)
-du 16 juin 2006 (Etat le 1er avril 2012)
+du 16 juin 2006 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -56,14 +56,14 @@ RO 2006 2689
 1
 RS 172.010
 2
-Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010
 (RO 2010 2315).
 3
 RS 910.1
 4
 RS 431.01
 5
-Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010
 (RO 2010 2315).
 6
 RS 172.041.1
@@ -107,7 +107,7 @@ Art. 5
 
 Supplément
 
-L’office peut percevoir des suppléments allant jusqu’à 50 % pour les prestations et
+L’OFAG peut percevoir des suppléments allant jusqu’à 50 % pour les prestations et
 les décisions sollicitées d’urgence ou en dehors des heures normales de travail.
 Art. 5a13
 
@@ -130,13 +130,12 @@ Nouvelle teneur selon le ch. 6 de l’annexe 7 à l’O du 26 oct. 2011 sur les 
 agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 Abrogé par l’art. 61 ch. 2 de l’O du 27 oct. 2010 sur la protection des végétaux, avec effet
 au 1er janv. 2011 (RO 2010 6167, 2011 1197).
-Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juillet 2010
-(RO 2010 2315).
-Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juil. 2010 (RO 2010 2315).
+Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010
 (RO 2010 2315).
 Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le
-1er juillet 2010 (RO 2010 2315).
-Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+1er juil. 2010 (RO 2010 2315).
+Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010
 (RO 2010 2315).
 
 Emoluments perçus par l’Office fédéral de l’agriculture
@@ -203,8 +202,8 @@ Examen d’une demande de prolongation d’autorisation
 1.4
 
 Etablissement d’un justificatif visé à l’art. 16b, al. 2, let. b, de
-l’ordonnance du DFE du 22 septembre 1997 sur l’agriculture
-biologique17
+l’ordonnance du DEFR17 du 22 septembre 1997 sur
+l’agriculture biologique18
 
 50
 
@@ -212,7 +211,7 @@ biologique17
 
 2
 
-Ordonnance du 7 décembre 1998 sur les zones agricoles18:
+Ordonnance du 7 décembre 1998 sur les zones agricoles19:
 
 2.1
 
@@ -237,34 +236,32 @@ des limites de zones (art. 6); plusieurs requérants
 
 Ordonnance de l’OFAG du 7 décembre 1998 concernant
 le contrôle des moûts de raisin, jus de raisin et vins destinés
-à l’exportation19:
+à l’exportation20:
 
 3.1
 
 Analyse standard pour le contrôle de la qualité de moûts et jus
 de raisin (art. 2, al. 1, let. a)
 
-180
-
-3.2
-
-Analyse standard pour le contrôle de la qualité de vins et moûts
-de raisin partiellement fermentés (art. 2, al. 1, let. b)
-
-250
-
 15
 
 16
 17
+
 18
 19
+20
 
 4
+
+180
 
 Mise à jour selon selon l’art. 61 ch. 2 de l’O du 27 oct. 2010 sur la protection des végétaux (RO 2010 6167), l’art. 85 ch. 2 de l’O du 12 mai 2010 sur les produits phytosanitaires (RO 2010 2331) et le ch. I de l’O du 26 oct. 2011, en vigueur le 1er avril 2012 (RO
 2011 5293).
 RS 910.18
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 RS 910.181
 RS 912.1
 RS 916.145.211
@@ -275,7 +272,13 @@ Emoluments perçus par l’Office fédéral de l’agriculture
 
 Francs
 
+3.2
 3.3
+
+Analyse standard pour le contrôle de la qualité de vins et moûts
+de raisin partiellement fermentés (art. 2, al. 1, let. b)
+
+250
 
 Analyses supplémentaires (art. 2, al. 2)
 a. acide sorbique, CLHP
@@ -286,7 +289,7 @@ b. cendre seule, gravimétrie
 
 4
 
-Ordonnance du 7 décembre 1998 sur les semences20:
+Ordonnance du 7 décembre 1998 sur les semences21:
 
 4.1
 
@@ -313,8 +316,8 @@ b. espèces de trèfles et de graminées
 
 5
 
-Ordonnance du DFE du 7 décembre 1998 sur les semences et
-plants21:
+Ordonnance du DEFR du 7 décembre 1998 sur les semences et
+plants22:
 
 5.1
 
@@ -354,7 +357,7 @@ Contrôle cultural, par échantillon
 
 6
 
-Ordonnance du 12 mai 2010 sur les produits phytosanitaires22
+Ordonnance du 12 mai 2010 sur les produits phytosanitaires23
 
 6.1
 
@@ -370,9 +373,9 @@ doivent être produits
 
 6.2
 
-20
 21
 22
+23
 
 RS 916.151
 RS 916.151.1
@@ -424,7 +427,7 @@ Etablissement d’une permission de vente (art. 43)
 
 7
 
-Ordonnance du 10 janvier 2001 sur les engrais23:
+Ordonnance du 10 janvier 2001 sur les engrais24:
 
 7.1
 
@@ -453,8 +456,8 @@ MS, MO, conductibilité, N, P, K, Ca,
 Mg, Cd, Cr, Cu, Hg, Ni, Pb, Zn
 Analyse de boues
 MS, MO, N, NH4+, P, Ca, Mg, Cd, Co,
-Cr, Cu, Hg, Mo, Ni, Pb, Zn
 d’épuration
+Cr, Cu, Hg, Mo, Ni, Pb, Zn
 
 570
 590
@@ -462,7 +465,7 @@ d’épuration
 8
 
 Ordonnance du 26 mai 1999 sur la production et la mise dans
-le commerce des aliments pour animaux24:
+le commerce des aliments pour animaux25:
 
 8.1
 
@@ -489,12 +492,9 @@ animaux (art. 8)
 8.4
 
 Octroi d’une deuxième autorisation avec l’assentiment du
-premier titulaire (art. 9)
 
-700
-
-23
 24
+25
 
 6
 
@@ -512,17 +512,23 @@ Francs
 8.5
 8.6
 
+premier titulaire (art. 9)
+
+700
+
 Traitement d’une demande de deuxième autorisation sans
 l’assentiment du premier titulaire (art. 9)
+
+1400
+
 Contrôle d’un aliment pour animaux (art. 25) si le produit est
 conforme; sinon, l’émolument est calculé selon l’art. 4, al. 2
 
-1400
 70
 
 9
 
-Ordonnance du 27 octobre 2010 sur la protection des végétaux25:
+Ordonnance du 27 octobre 2010 sur la protection des végétaux26:
 
 9.1
 
@@ -552,7 +558,7 @@ b. en plus, pour chaque lot partiel
 50
 10
 
-25
+26
 
 RS 916.20
 
@@ -562,7 +568,7 @@ RS 916.20
 
 Agriculture
 
-Annexe 226
+Annexe 227
 (art. 4, al. 1, et art. 5a)
 
 Emoluments pour l’acquisition de données laitières
@@ -577,8 +583,8 @@ y compris la TVA
 
 1.3
 
-26
 27
+28
 
 8
 
@@ -614,7 +620,7 @@ Aucun émolument n’est prélevé
 a. de personnes soumises à annonce qui acquièrent les
 données annoncées par elles;
 b. pour l’acquisition de données laitières selon les annexes 1
-et 2 de l’ordonnance du 30 octobre 2002 sur les interprofessions et les organisations de producteurs27.
+et 2 de l’ordonnance du 30 octobre 2002 sur les interprofessions et les organisations de producteurs28.
 
 0.20 par producteur
 de lait

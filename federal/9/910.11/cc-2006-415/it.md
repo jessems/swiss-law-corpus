@@ -4,8 +4,8 @@ sr: "910.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordinanza del 16 giugno 2006 concernente le tasse dell'Ufficio federale dell'agricoltura (Ordinanza sulle tasse UFAG)"
 lang: "it"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20120401-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 concernente le tasse dell’Ufficio federale dell’agricoltura
 (Ordinanza sulle tasse UFAG)
-del 16 giugno 2006 (Stato 1° aprile 2012)
+del 16 giugno 2006 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 46a della legge federale del 21 marzo 19971 sull’organizzazione
@@ -102,8 +102,8 @@ Art. 5
 Supplemento
 
 Per prestazioni e decisioni che su richiesta sono rese d’urgenza o al di fuori del
-normale orario di lavoro, l’Ufficio federale può riscuotere un supplemento fino a
-concorrenza del 50 per cento della tassa.
+normale orario di lavoro, l’UFAG può riscuotere un supplemento fino a concorrenza
+del 50 per cento della tassa.
 Art. 5a13
 
 Acquisizione di dati sul latte e valutazioni
@@ -193,14 +193,14 @@ Esame per la proroga di autorizzazioni concesse
 1.4
 
 Rilascio di una prova giusta l’articolo 16b capoverso 2 lettera b
-dell’ordinanza del DFE del 22 settembre 199717
+dell’ordinanza del DEFR17 del 22 settembre 199718
 sull’agricoltura biologica
 
 50
 
 2
 
-Ordinanza del 7 dicembre 199818 sulle zone agricole:
+Ordinanza del 7 dicembre 199819 sulle zone agricole:
 
 2.1
 
@@ -225,7 +225,7 @@ dei limiti delle zone (art. 6); più richiedenti
 
 3
 
-Ordinanza dell’UFAG del 7 dicembre 199819 concernente il
+Ordinanza dell’UFAG del 7 dicembre 199820 concernente il
 controllo dei mosti d’uva, dei succhi d’uva e dei vini destinati
 all’esportazione:
 
@@ -234,29 +234,27 @@ all’esportazione:
 Analisi standard per il controllo della qualità del mosto d’uva
 e del succo d’uva (art. 2 cpv. 1 lett. a)
 
-180
-
-Analisi standard per il controllo della qualità del vino e
-del mosto d’uva parzialmente fermentato (art. 2 cpv. 1 lett. b)
-
-250
-
-3.2
-
 15
 
 16
 17
+
 18
 19
+20
 
 4
+
+180
 
 Aggiornato dall’art. 85 n. 2 dell’O del 12 mag. 2010 sui prodotti fitosanitari
 (RU 2010 2331), dall’art. 61 n. 2 dell’O del 27 ott. 2010 sulla protezione dei vegetali
 (RU 2010 6167) e dal n. I dell’O del 26 ott. 2011, in vigore dal 1° apr. 2012
 (RU 2011 5293).
 RS 910.18
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 RS 910.181
 RS 912.1
 RS 916.145.211
@@ -267,7 +265,13 @@ O sulle tasse UFAG
 
 Franchi
 
+3.2
 3.3
+
+Analisi standard per il controllo della qualità del vino e
+del mosto d’uva parzialmente fermentato (art. 2 cpv. 1 lett. b)
+
+250
 
 Analisi supplementari (art. 2 cpv. 2)
 a. acido sorbico, HPLC;
@@ -278,7 +282,7 @@ b. cenere sola, gravimetria.
 
 4
 
-Ordinanza del 7 dicembre 199820 sulle sementi:
+Ordinanza del 7 dicembre 199821 sulle sementi:
 
 4.1
 
@@ -305,7 +309,7 @@ b. specie di trifogli e di graminacee.
 
 5
 
-Ordinanza del DFE del 7 dicembre 199821 sulle sementi
+Ordinanza del DEFR del 7 dicembre 199822 sulle sementi
 e i tuberi-seme:
 
 5.1
@@ -346,7 +350,7 @@ Controllo colturale, per campione
 
 6
 
-Ordinanza del 12 maggio 201022 sui prodotti fitosanitari
+Ordinanza del 12 maggio 201023 sui prodotti fitosanitari
 
 6.1
 
@@ -363,9 +367,9 @@ fitosanitario per il quale devono essere presentati tutti i documenti secondo l�
 
 6.2
 
-20
 21
 22
+23
 
 RS 916.151
 RS 916.151.1
@@ -419,7 +423,7 @@ Concessione di un permesso di vendita (art. 43)
 
 7
 
-Ordinanza del 10 gennaio 200123 sui concimi:
+Ordinanza del 10 gennaio 200124 sui concimi:
 
 7.1
 
@@ -459,7 +463,7 @@ Cr, Cu, Hg, Mo, Ni, Pb, Zn
 
 8
 
-Ordinanza del 26 maggio 199924 sugli alimenti per animali:
+Ordinanza del 26 maggio 199925 sugli alimenti per animali:
 
 8.1
 
@@ -490,8 +494,8 @@ del titolare della prima autorizzazione (art. 9)
 
 700
 
-23
 24
+25
 
 6
 
@@ -522,7 +526,7 @@ secondo l’articolo 4 capoverso 2
 
 9
 
-Ordinanza del 27 ottobre 201025 sulla protezione dei vegetali:
+Ordinanza del 27 ottobre 201026 sulla protezione dei vegetali:
 
 9.1
 
@@ -551,7 +555,7 @@ b. inoltre, per ogni invio parziale
 50
 10
 
-25
+26
 
 RS 916.20
 
@@ -561,7 +565,7 @@ RS 916.20
 
 Agricoltura
 
-Allegato 226
+Allegato 227
 (art. 4 cpv. 1 e 5a)
 
 Tasse per l’acquisizione di dati sul latte e valutazioni:
@@ -576,8 +580,8 @@ Franchi incl. IVA
 
 2
 
-26
 27
+28
 
 8
 
@@ -614,7 +618,7 @@ Non sono riscosse tasse
 a. da aziende soggette all’obbligo di comunicare i dati che
 esse stesse acquisiscono dati sul latte;
 b. per l’acquisizione di dati sul latte di cui agli allegati 1 e 2
-dell’ordinanza del 30 ottobre 200227 sulle organizzazioni
+dell’ordinanza del 30 ottobre 200228 sulle organizzazioni
 di categoria e sulle organizzazioni di produttori.
 
 Al massimo 0.30 per
