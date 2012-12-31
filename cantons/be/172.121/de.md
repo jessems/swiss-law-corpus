@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/122446/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/122450/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -66,7 +66,7 @@ Meikirch
 
 8.
 
-Niederried bei Kallnach
+... [Aufgehoben am 7. 11. 2012]
 
 9.
 
@@ -485,7 +485,7 @@ Amtsbezirk Fraubrunnen
 135. Mülchi
 136. Münchenbuchsee
 137. Münchringen
-138. Ruppoldsried
+138. ... [Aufgehoben am 7. 11. 2012]
 139. Schalunen
 140. Scheunen
 141. Urtenen-Schönbühl [Fassung vom 12. 12. 2001]
@@ -559,7 +559,7 @@ Amtsbezirk Konolfingen
 201. Rubigen
 202. Schlosswil
 203. Tägertschi
-203a. Trimstein [Fassung vom 19. 5. 1993]
+203a. ... [Aufgehoben am 7. 11. 2012]
 204. Walkringen
 204a. Wichtrach [Eingefügt am 14. 1. 2004]
 205. Worb
@@ -693,8 +693,8 @@ Amtsbezirk Seftigen
 324. Kienersrüti
 325. Kirchdorf (BE)
 326. Kirchenthurnen
-
 327. Lohnstorf
+
 328. Mühledorf (BE)
 [Mühledorf bei Kirchdorf]
 329. Mühlethurnen
@@ -738,8 +738,8 @@ Amtsbezirk Thun
 [Homberg bei Thun]
 361. Horrenbach-Buchen
 362. ... [Aufgehoben am 1. 11. 2006]
-
 363. Oberhofen am Thunersee
+
 364. Oberlangenegg
 365. Pohlern
 366. Schwendibach
@@ -781,8 +781,8 @@ Amtsbezirk Wangen
 399. Oberbipp
 400. ... [Aufgehoben am 24. 10. 2007]
 401. Ochlenberg
-
 402. ... [Aufgehoben am 15. 10. 2008]
+
 403. Rumisberg
 404. Seeberg
 405. Thörigen
@@ -793,8 +793,7 @@ Amtsbezirk Wangen
 410. ... [Aufgehoben am 15. 10. 2008]
 411. Wiedlisbach
 412. Wolfisberg
-6. Stempel
-mit nicht übereinstimmenden Gemeindenamen sind bis Ende 1956 abzuändern,
+6. Stempel mit nicht übereinstimmenden Gemeindenamen sind bis Ende 1956 abzuändern,
 vorhandene gedruckte Briefköpfe in angemessener Frist durch Neudruck oder Stempelaufdruck
 anzupassen.
 7. Dieser Beschluss ist in die Gesetzessammlung aufzunehmen.
@@ -838,3 +837,5 @@ BAG 10–106, in Kraft am 1. 1. 2011
 BAG 11–7, in Kraft am 1. 1. 2011
 14.12.2011 V
 über die Regionalkonferenzen, BAG 12–8 (II.), in Kraft am 1. 1. 2012
+7.11.2012 V
+über die Regionalkonferenzen, BAG 12–104 (II.), in Kraft am 1. 1. 2013

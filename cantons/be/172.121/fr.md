@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/122446/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/122450/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -72,7 +72,7 @@ Meikirch
 
 8.
 
-Niederried bei Kallnach
+... [Abrogé le 7. 11. 2012]
 
 9.
 
@@ -491,7 +491,7 @@ District de Fraubrunnen
 135. Mülchi
 136. Münchenbuchsee
 137. Münchringen
-138. Ruppoldsried
+138. ... [Abrogé le 7. 11. 2012]
 139. Schalunen
 140. Scheunen
 141. Urtenen-Schönbühl [Teneur du 12. 12. 2001]
@@ -566,7 +566,7 @@ District de Konolfingen
 
 202. Schlosswil
 203. Tägertschi
-203a. Trimstein [Introduit le 19. 5. 1993]
+203a. ... [Abrogé le 7. 11. 2012]
 204. Walkringen
 204a. Wichtrach [Introduit le 14. 1. 2004]
 205. Worb
@@ -846,3 +846,5 @@ ROB 10–106; en vigueur dès le 1. 1. 2011
 ROB 11–7; en vigueur dès le 1. 1. 2011
 14.12.2011 O
 ROB 12–8 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2012
+7.11.2012 O
+ROB 12–104 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2013
