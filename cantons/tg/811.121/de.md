@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "811.121"
 title: "Verordnung des Regierungsrates über Berufe des Gesundheitswesens"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/811.121/versions/414/show_as_json"
+version: "2013-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/811.121/versions/599/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18164"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über Berufe des Gesundheitswesens
 
-vom 17.08.2004 (Stand 01.10.2009)
+vom 17.08.2004 (Stand 01.01.2013)
 
 # 1. Gemeinsame Bestimmungen
 
@@ -57,28 +57,65 @@ vom 17.08.2004 (Stand 01.10.2009)
 
 ###### § 6 Gesuchsunterlagen: 1. Im Allgemeinen
 
-<sup>1</sup> Mit dem Gesuch um Erteilung der Berufsausübungsbewilligung sind folgende Unterlagen einzureichen:
+<sup>1</sup> Mit dem Gesuch um Erteilung einer Berufsausübungsbewilligung sind insbesondere folgende Unterlagen einzureichen: \*
 
-- 1. die im Gesundheitsgesetz und in dieser Verordnung vorgeschriebenen Ausweise über die berufliche Ausbildung und die bisherige Tätigkeit;
-- 2. Auszug aus dem Zentralstrafregister;
-- 3. Bestätigung des Kantons, in welchem die Tätigkeit zuletzt ausgeübt wurde, dass die Berufsausübung zu keinen Beanstandungen Anlass gab;
-- 4. Bestätigung, dass keine schwerwiegenden gesundheitlichen Störungen vorliegen, welche eine einwandfreie Berufsausübung verunmöglichen;
-- 5. Ausweis über das Vorhandensein der zur Berufsausübung nötigen Räumlichkeiten und Einrichtungen.
+- 1. \* gemäss der Bundesgesetzgebung und den kantonalen Rechtsgrundlagen vorgeschriebene Diplome und Ausweise über die berufliche Aus-, Weiter- und Fortbildung sowie Nachweis über die bisherige berufliche Tätigkeit (Curriculum);
+- 2. \* aktueller Auszug aus dem Zentralstrafregister;
+- 3. \* aktueller Auszug aus dem Betreibungsregister;
+- 4. \* Bestätigung, dass im Zeitpunkt des Gesuchs gegen den Gesuchsteller oder die Gesuchstellerin kein Strafverfahren hängig ist (Selbstdeklaration);
+- 5. \* Bestätigung des Kantons, in dem die Tätigkeit zuletzt ausgeübt wurde, dass die Berufsausübung zu keinen Beanstandungen Anlass gegeben hat;
+- 6. \* Bestätigung, dass keine schwerwiegenden gesundheitlichen Störungen vorliegen, die eine einwandfreie Berufsausübung verunmöglichen (Selbstdeklaration);
+- 7. \* Ausweis über das Vorhandensein der zur Berufsausübung nötigen Räume und Einrichtungen, einschliesslich Grundrissplan;
+- 8. \* Police der Berufshaftpflichtversicherung des Gesuchstellers oder der Gesuchstellerin;
+- 9. \* Gesuch zur Führung einer ärztlichen Privatapotheke.
+
+<sup>2</sup> Gesuche sind in Briefform einzureichen. \*
+
+<sup>3</sup> Die zuständigen Stellen können weitere für die Prüfung der persönlichen und sachlichen Bewilligungsvoraussetzungen nötige Unterlagen verlangen. \*
 
 ###### § 7 2. Ausländische Diplome und Ausweise
 
-<sup>1</sup> Personen, die über ein ausländisches Diplom oder einen ausländischen Ausweis verfügen, haben dem Gesuch um Erteilung einer Bewilligung zur Berufsausübung beizulegen:
+<sup>1</sup> Personen, die über ein ausländisches Diplom oder einen ausländischen Ausweis verfügen, haben mit dem Gesuch um Erteilung einer Bewilligung zur Berufsausübung insbesondere einzureichen: \*
 
-- 1. das Original oder eine beglaubigte Abschrift des ausländischen Diploms oder Ausweises;
-- 2. Nachweis der Gleichwertigkeit der Ausbildung;
-- 3. Auszug aus dem Zentralstrafregister oder gleichwertiges Dokument des Herkunftsstaates;
-- 4. Bestätigung des Herkunftsstaates beziehungsweise des Kantons, in welchem die Tätigkeit zuletzt ausgeübt wurde, dass die Berufsausübung zu keinen Beanstandungen Anlass gab;
-- 5. Bestätigung, dass keine schwerwiegenden gesundheitlichen Störungen vorliegen, welche eine einwandfreie Berufsausübung verunmöglichen;
-- 6. Ausweis über das Vorhandensein der zur Berufsausübung nötigen Räumlichkeiten und Einrichtungen.
+- 1. \* Originale oder beglaubigte Abschriften des ausländischen Diploms oder Ausweises und der Nachweis über die berufliche Aus-, Weiter- und Fortbildung sowie Nachweis über die bisherige berufliche Tätigkeit (Curriculum);
+- 2. \* aktueller Auszug aus dem Zentralstrafregister und gleichwertiges Dokument des Herkunftsstaates;
+- 3. \* aktueller Auszug aus dem Betreibungsregister;
+- 4. \* Bestätigung, dass im Zeitpunkt des Gesuchs gegen den Gesuchsteller oder die Gesuchstellerin kein Strafverfahren hängig ist (Selbstdeklaration);
+- 5. \* Bestätigung des Kantons oder des Herkunftsstaates, in dem die Tätigkeit zuletzt ausgeübt wurde, dass die Berufsausübung zu keinen Beanstandungen Anlass gegeben hat;
+- 6. \* Bestätigung, dass keine schwerwiegenden gesundheitlichen Störungen vorliegen, die eine einwandfreie Berufsausübung verunmöglichen (Selbstdeklaration);
+- 7. \* Ausweis über das Vorhandensein der zur Berufsausübung nötigen Räume und Einrichtungen, einschliesslich Grundrissplan;
+- 8. \* Police der Berufshaftpflichtversicherung des Gesuchstellers oder der Gesuchstellerin;
+- 9. \* Gesuch zur Führung einer ärztlichen Privatapotheke.
 
-<sup>2</sup> Den Unterlagen, die nicht in der kantonalen Amtssprache abgefasst sind, ist neben dem Urtext eine beglaubigte Übersetzung beizufügen.
+<sup>2</sup> Den Unterlagen, die nicht in der Amtssprache abgefasst sind, ist neben dem Urtext eine beglaubigte Übersetzung beizufügen. \*
 
-<sup>3</sup> Ausländerrechtliche Bestimmungen bleiben vorbehalten.
+<sup>3</sup> Bei Gesuchen um Erteilung einer Bewilligung zur unselbständigen Berufsausübung ist zusätzlich ein Gesuch der medizinisch verantwortlichen Person erforderlich. \*
+
+<sup>4</sup> Gesuche sind in Briefform einzureichen. \*
+
+<sup>5</sup> Die zuständigen Stellen können weitere Unterlagen verlangen, die für die Prüfung der persönlichen und sachlichen Bewilligungsvoraussetzungen erforderlich sind. \*
+
+<sup>6</sup> Die ausländerrechtlichen Bestimmungen bleiben vorbehalten. \*
+
+###### § 7a \* Ambulante ärztliche Einrichtungen
+
+<sup>1</sup> Beim Departement können eine Betriebsbewilligung beantragen:
+
+- 1. Einrichtungen gemäss Artikel 36a des Bundesgesetzes über die Krankenversicherung (KVG)[^2], die der ambulanten Krankenpflege durch Ärzte und Ärztinnen dienen;
+- 2. Einrichtungen, in denen Ärzte und Ärztinnen Patienten und Patientinnen im Rahmen besonderer Vereinbarungen mit einer oder mehreren Krankenversicherungen behandeln;
+- 3. Einrichtungen, die medizinische Dienstleistungen ausschliesslich für andere Leistungserbringer im diagnostischen oder Behandlungsbereich anbieten, namentlich in den Bereichen diagnostische Radiologie oder Pathologie.
+
+<sup>2</sup> Die Bewilligung wird erteilt, wenn die Einrichtung:
+
+- 1. über die für das Leistungsangebot notwendigen Räume und Ausstattungen verfügt;
+- 2. genügend qualifiziertes Personal in ausreichender Zahl beschäftigt;
+- 3. die gegenüber der Bewilligungsbehörde gesamtverantwortliche Leitungsperson und deren Stellvertretung bezeichnet hat, die über Bewilligungen zur selbständigen Berufsausübung als Arzt oder Ärztin verfügen und die für die Einhaltung der gesundheitspolizeilichen Vorschriften durch den Betrieb und seine Mitarbeiter und Mitarbeiterinnen verantwortlich sind;
+- 4. über eine geeignete Qualitätssicherung verfügt sowie eine sorgfältige, nach anerkannten Grundsätzen des Berufs, der Ethik und der Wirtschaftlichkeit ausgerichtete Leistungserbringung gewährleistet;
+- 5. eine der Art und dem Risiko der Leistungserbringung angemessene Betriebshaftpflichtversicherung abgeschlossen hat.
+
+<sup>3</sup> Die Bewilligung kann natürlichen und juristischen Personen erteilt werden.
+
+<sup>4</sup> Medizinalpersonen und Angehörige anderer Gesundheitsberufe, die in einer Einrichtung der ambulanten Krankenpflege tätig sind, müssen über die gemäss den Vorschriften des Gesundheitsgesetzes und dieser Verordnung notwendigen Berufsausübungsbewilligungen verfügen und haben die damit verbundenen Pflichten zu erfüllen. § 12 dieser Verordnung gilt für Einrichtungen sinngemäss.
 
 ###### § 8 Tätigkeitsbereich
 
@@ -112,7 +149,7 @@ vom 17.08.2004 (Stand 01.10.2009)
 
 ###### § 13 Klinische Versuche
 
-<sup>1</sup> Für die Vornahme von klinischen oder wissenschaftlichen Versuchen ist die Zustimmung der kantonalen Ethikkommission gemäss der Verordnung des Regierungsrates betreffend Heilmittel (Heilmittelverordnung)[^2] einzuholen.
+<sup>1</sup> Für die Vornahme von klinischen oder wissenschaftlichen Versuchen ist die Zustimmung der kantonalen Ethikkommission gemäss der Verordnung des Regierungsrates betreffend Heilmittel (Heilmittelverordnung)[^3] einzuholen.
 
 ###### § 14 Fortbildung
 
@@ -221,7 +258,7 @@ vom 17.08.2004 (Stand 01.10.2009)
 
 ###### § 31 Tätigkeitsbereich
 
-<sup>1</sup> Der Ernährungsberater oder die Ernährungsberaterin berät aufgrund ärztlicher Verordnung Patienten und Patientinnen mit in Artikel 9b der Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung[^3] genannten Krankheiten.
+<sup>1</sup> Der Ernährungsberater oder die Ernährungsberaterin berät aufgrund ärztlicher Verordnung Patienten und Patientinnen mit in Artikel 9b der Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung[^4] genannten Krankheiten.
 
 ###### § 32 Fachkenntnisse
 
@@ -245,7 +282,7 @@ vom 17.08.2004 (Stand 01.10.2009)
 <sup>1</sup> Eine Bewilligung als Hebamme erhält, wer:
 
 - 1. das Hebammendiplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
-- 2. über eine zweijährige praktische Tätigkeit bei einer nach der Verordnung über die Krankenversicherung[^4] zugelassenen Hebamme oder in der geburtshilflichen Abteilung eines Spitals oder in einer fachärztlichen Praxis unter der Leitung einer Hebamme verfügt.
+- 2. über eine zweijährige praktische Tätigkeit bei einer nach der Verordnung über die Krankenversicherung[^5] zugelassenen Hebamme oder in der geburtshilflichen Abteilung eines Spitals oder in einer fachärztlichen Praxis unter der Leitung einer Hebamme verfügt.
 
 ###### § 36 Besondere Berufsausübungsbestimmungen
 
@@ -281,7 +318,7 @@ vom 17.08.2004 (Stand 01.10.2009)
 
 ###### § 41 Fachkenntnisse
 
-<sup>1</sup> Eine Bewilligung als klinischer Logopäde oder klinische Logopädin erhält, wer die in Artikel 50 der Verordnung über die Krankenversicherung[^5] genannten Voraussetzungen erfüllt.
+<sup>1</sup> Eine Bewilligung als klinischer Logopäde oder klinische Logopädin erhält, wer die in Artikel 50 der Verordnung über die Krankenversicherung[^6] genannten Voraussetzungen erfüllt.
 
 ## 2.10. Medizinischer Masseur, medizinische Masseurin
 
@@ -347,8 +384,8 @@ vom 17.08.2004 (Stand 01.10.2009)
 
 <sup>1</sup> Eine Bewilligung als Pflegefachmann oder Pflegefachfrau erhält, wer:
 
-- 1. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule für Gesundheits- und Krankenpflege Diplomniveau I oder II, respektive ein von dieser Stelle als gleichwertig anerkanntes Diplom, erworben hat und
-- 2. eine zweijährige praktische Tätigkeit bei einer Pflegefachperson mit Praxisbewilligung oder in einem Spital oder einer Organisation der Krankenpflege und Hilfe zu Hause unter der Leitung einer Pflegefachperson, welche die Voraussetzungen dieser Verordnung erfüllen, nachweist.
+- 1. \* über ein eidgenössisch anerkanntes Diplom einer höheren Fachschule oder einer Fachhochschule, ein vom Schweizerischen Roten Kreuz anerkanntes Diplom, das zur Führung des Titels dipl. Fachfrau HF oder dipl. Fachmann HF berechtigt, oder über ein entsprechendes eidgenössisch anerkanntes ausländisches Diplom in Pflege verfügt und
+- 2. \* eine zweijährige praktische Tätigkeit bei einer Pflegefachperson mit Bewilligung zur selbständigen Berufsausübung oder in einem Spital oder einer Organisation der Krankenpflege und Hilfe zu Hause nachweist.
 
 <sup>2</sup> Die Bewilligung wird entsprechend der nachgewiesenen Aus- und Weiterbildung für einen bestimmten Tätigkeitsbereich ausgestellt.
 
@@ -438,9 +475,11 @@ vom 17.08.2004 (Stand 01.10.2009)
 
 ###### § 64 \* Rettungsdienste
 
-<sup>1</sup> Rettungsdienste benötigen eine Bewilligung. Eine Bewilligung wird erteilt, wenn sie die Anerkennung des Interverbandes für Rettungswesen besitzen.
+<sup>1</sup> Rettungsdienste benötigen eine Betriebsbewilligung. Sie wird erteilt, wenn der Gesuchsteller über die Anerkennung des Interverbandes für Rettungswesen (IVR) verfügt und der Versorgungsbedarf für den Kanton ausgewiesen ist. \*
 
-<sup>2</sup> Ausserkantonale Rettungsdienste sind verpflichtet, geplante Einsätze vorgängig dem Kantonsärztlichen Dienst zu melden.
+<sup>2</sup> Das Departement erlässt Bestimmungen über die Höchstzahl der für die Versorgung des Kantons notwendigen Rettungsdienste und Stützpunkte. Es richtet sich dabei nach den Anerkennungsrichtlinien für Rettungsdienste des IVR. \*
+
+<sup>3</sup> Ausserkantonale Rettungsdienste haben geplante Einsätze vorgängig dem kantonsärztlichen Dienst zu melden. \*
 
 ## 2.17. Zahntechniker, Zahntechnikerin
 
@@ -496,7 +535,7 @@ vom 17.08.2004 (Stand 01.10.2009)
 
 <sup>1</sup> Bestehende Rettungsdienste ohne Anerkennung des Interverbandes für Rettungswesen haben dem Departement die nachträglich eingeholte Anerkennung innert zwölf Monaten nach Inkrafttreten dieser Verordnung einzureichen.
 
-###### § 70 ...[^6]
+###### § 70 ...[^7]
 
 ###### § 71 Inkrafttreten
 
@@ -509,21 +548,55 @@ ABl. 34/2004
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 17.08.2004 | 01.09.2004 | Erstfassung | ABl. 34/2004 |
-| § 18 | 21.06.2005 | 25.06.2005 | geändert | ABl. 25/2005 |
-| § 45 | 30.10.2007 | 01.01.2008 | geändert | ABl. 44/2007 |
-| § 46 | 30.10.2007 | 01.01.2008 | geändert | ABl. 44/2007 |
-| § 47 | 30.10.2007 | 01.01.2008 | geändert | ABl. 44/2007 |
-| § 51 | 11.12.2007 | 01.01.2008 | geändert | ABl. 50/2007 |
-| § 64 | 15.09.2009 | 01.10.2009 | geändert | ABl. 38/2009 |
-| Titel 2.18. | 30.10.2007 | 01.01.2008 | eingefügt | ABl. 44/2007 |
-| § 67a | 30.10.2007 | 01.01.2008 | eingefügt | ABl. 44/2007 |
-| § 67b | 30.10.2007 | 01.01.2008 | eingefügt | ABl. 44/2007 |
-| § 67c | 30.10.2007 | 01.01.2008 | eingefügt | ABl. 44/2007 |
-| § 69a | 15.09.2009 | 01.10.2009 | eingefügt | ABl. 38/2009 |
+| § 6 Abs. 1 | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 6 Abs. 1, 1. | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 6 Abs. 1, 2. | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 6 Abs. 1, 3. | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 6 Abs. 1, 4. | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 6 Abs. 1, 5. | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 6 Abs. 1, 6. | 11.12.2012 | 01.01.2013 | eingefügt | 50/2012 |
+| § 6 Abs. 1, 7. | 11.12.2012 | 01.01.2013 | eingefügt | 50/2012 |
+| § 6 Abs. 1, 8. | 11.12.2012 | 01.01.2013 | eingefügt | 50/2012 |
+| § 6 Abs. 1, 9. | 11.12.2012 | 01.01.2013 | eingefügt | 50/2012 |
+| § 6 Abs. 2 | 11.12.2012 | 01.01.2013 | eingefügt | 50/2012 |
+| § 6 Abs. 3 | 11.12.2012 | 01.01.2013 | eingefügt | 50/2012 |
+| § 7 Abs. 1 | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 7 Abs. 1, 1. | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 7 Abs. 1, 2. | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 7 Abs. 1, 3. | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 7 Abs. 1, 4. | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 7 Abs. 1, 5. | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 7 Abs. 1, 6. | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 7 Abs. 1, 7. | 11.12.2012 | 01.01.2013 | eingefügt | 50/2012 |
+| § 7 Abs. 1, 8. | 11.12.2012 | 01.01.2013 | eingefügt | 50/2012 |
+| § 7 Abs. 1, 9. | 11.12.2012 | 01.01.2013 | eingefügt | 50/2012 |
+| § 7 Abs. 2 | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 7 Abs. 3 | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 7 Abs. 4 | 11.12.2012 | 01.01.2013 | eingefügt | 50/2012 |
+| § 7 Abs. 5 | 11.12.2012 | 01.01.2013 | eingefügt | 50/2012 |
+| § 7 Abs. 6 | 11.12.2012 | 01.01.2013 | eingefügt | 50/2012 |
+| § 7a | 11.12.2012 | 01.01.2013 | eingefügt | 50/2012 |
+| § 18 | 21.06.2005 | 25.06.2005 | geändert | 25/2005 |
+| § 45 | 30.10.2007 | 01.01.2008 | geändert | 44/2007 |
+| § 46 | 30.10.2007 | 01.01.2008 | geändert | 44/2007 |
+| § 47 | 30.10.2007 | 01.01.2008 | geändert | 44/2007 |
+| § 49 Abs. 1, 1. | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 49 Abs. 1, 2. | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 51 | 11.12.2007 | 01.01.2008 | geändert | 50/2007 |
+| § 64 | 15.09.2009 | 01.10.2009 | geändert | 38/2009 |
+| § 64 Abs. 1 | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 64 Abs. 2 | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
+| § 64 Abs. 3 | 11.12.2012 | 01.01.2013 | eingefügt | 50/2012 |
+| Titel 2.18. | 30.10.2007 | 01.01.2008 | eingefügt | 44/2007 |
+| § 67a | 30.10.2007 | 01.01.2008 | eingefügt | 44/2007 |
+| § 67b | 30.10.2007 | 01.01.2008 | eingefügt | 44/2007 |
+| § 67c | 30.10.2007 | 01.01.2008 | eingefügt | 44/2007 |
+| § 69a | 15.09.2009 | 01.10.2009 | eingefügt | 38/2009 |
 
 [^1]: 810.1
-[^2]: 812.2
-[^3]: SR 832.112.31
-[^4]: SR 832.102
+[^2]: SR 832.10
+[^3]: 812.2
+[^4]: SR 832.112.31
 [^5]: SR 832.102
-[^6]: Aufhebung bisherigen Rechtes, ABl. 2004, Seite 1972 und ABl. 2007, Seite 2395.
+[^6]: SR 832.102
+[^7]: Aufhebung bisherigen Rechtes, ABl. 2004, Seite 1972 und ABl. 2007, Seite 2395.
