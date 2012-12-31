@@ -3,22 +3,24 @@ jurisdiction: "ZG"
 number: "212.1"
 title: "Vollziehungsverordnung über das Zivilstandswesen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/109457/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/243642/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20551"
 format: "pdf"
 ---
+
+Kanton Zug
 
 212.1
 
 Vollziehungsverordnung über das Zivilstandswesen
 (Kantonale Zivilstandsverordnung, kant. ZStV)
-Vom 28. April 1981 (Stand 1. Januar 2009)
+Vom 28. April 1981 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf Art. 45, 49 und 103 des Schweizerischen Zivilgesetzbuches
 (ZGB)1), Art. 52 Abs. 2 Schlusstitel des Schweizerischen Zivilgesetzbuches
-(SchlT ZGB)2), die eidgenössische Zivilstandsverordnung (ZStV)3) sowie
+(SchlT ZGB)2), die eidgenössische Zivilstandsverordnung (ZStV) 3) sowie
 auf § 30 des Einführungsgesetzes zum Zivilgesetzbuch (EG ZGB)4),
 beschliesst:
 
@@ -174,10 +176,10 @@ Amtssprache ist Deutsch. *
 § 21
 Findelkind
 1
-Die Zuger Polizei meldet die Auffindung eines Findelkindes dem Zivilstandsamt, der Vormundschaftsbehörde und dem Untersuchungsrichteramt. *
+Die Zuger Polizei meldet die Auffindung eines Findelkindes dem Zivilstandsamt, der Kindes- und Erwachsenenschutzbehörde (KESB) und dem
+Untersuchungsrichteramt. *
 2
-Die Vormundschaftsbehörde gibt dem Findelkind einen Familiennamen
-und einen Vornamen. *
+Die KESB gibt dem Findelkind einen Familiennamen und einen Vornamen. *
 3
 Das Untersuchungsrichteramt stellt Erhebungen an über die Abstammung
 und den Geburtsort des Findelkindes und teilt das Ergebnis dem Zivilstandsamt mit. *
@@ -232,7 +234,7 @@ Die Direktion des Innern entscheidet über Beschwerden gegen Amtshandlungen der 
 2
 
 Die Entscheide der Direktion des Innern können durch Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht weitergezogen werden. Das
-Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)1).
+Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)6).
 § 27 *
 Strafbestimmungen
 1
@@ -247,15 +249,15 @@ Aufgehobene Erlasse
 Auf den Zeitpunkt des Inkrafttretens dieser Vollziehungsverordnung sind
 alle mit ihr in Widerspruch stehenden Bestimmungen, insbesondere die
 Vollziehungsverordnung über das Zivilstandswesen vom 30. Dezember
-19692), aufgehoben.
+19697), aufgehoben.
 § 29
 Inkrafttreten
 1
-Diese Verordnung tritt nach der Genehmigung durch den Bundesrat 3) sofort in Kraft.
+Diese Verordnung tritt nach der Genehmigung durch den Bundesrat 8) sofort in Kraft.
 
-1)
-2)
-3)
+6)
+7)
+8)
 
 6
 
@@ -268,6 +270,7 @@ genehmigt am 16. Aug. 2000, vom 18. Mai 2004 genehmigt am 16. Juni 2004.
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+28.04.1981
 11.07.2000
 11.07.2000
 11.07.2000
@@ -300,8 +303,11 @@ Beschluss
 02.10.2007
 08.07.2008
 08.07.2008
+27.11.2012
+27.11.2012
 
 Inkrafttreten
+26.05.1981
 26.08.2000
 26.08.2000
 26.08.2000
@@ -334,8 +340,11 @@ Inkrafttreten
 01.01.2008
 01.01.2009
 01.01.2009
+01.01.2013
+01.01.2013
 
 Element
+Erlass
 §8
 § 18
 § 21 Abs. 3
@@ -368,8 +377,11 @@ Element
 § 23
 §1
 §2
+§ 21 Abs. 1
+§ 21 Abs. 2
 
 Änderung
+Erstfassung
 aufgehoben
 aufgehoben
 eingefügt
@@ -402,8 +414,11 @@ totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
+geändert
+geändert
 
 GS Fundstelle
+GS 22, 49
 GS 26, 699
 GS 26, 699
 GS 26, 699
@@ -436,6 +451,8 @@ GS 28, 121
 GS 29, 349
 GS 29, 847
 GS 29, 847
+GS 31, 687
+GS 31, 687
 
 7
 
@@ -443,6 +460,7 @@ GS 29, 847
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
 §1
 § 1bis
 §2
@@ -465,6 +483,8 @@ Element
 § 19
 § 20
 § 21 Abs. 1
+§ 21 Abs. 1
+§ 21 Abs. 2
 § 21 Abs. 2
 § 21 Abs. 3
 § 22 Abs. 1
@@ -479,6 +499,7 @@ Element
 8
 
 Beschluss
+28.04.1981
 08.07.2008
 18.05.2004
 08.07.2008
@@ -501,7 +522,9 @@ Beschluss
 18.05.2004
 18.05.2004
 18.05.2004
+27.11.2012
 18.04.2004
+27.11.2012
 11.07.2000
 18.05.2004
 11.07.2000
@@ -513,6 +536,7 @@ Beschluss
 18.05.2004
 
 Inkrafttreten
+26.05.1981
 01.01.2009
 01.07.2004
 01.01.2009
@@ -535,7 +559,9 @@ Inkrafttreten
 01.07.2004
 01.07.2004
 01.07.2004
+01.01.2013
 01.07.2004
+01.01.2013
 26.08.2000
 01.07.2004
 26.08.2000
@@ -547,6 +573,7 @@ Inkrafttreten
 01.07.2004
 
 Änderung
+Erstfassung
 totalrevidiert
 eingefügt
 totalrevidiert
@@ -568,6 +595,8 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -581,6 +610,7 @@ geändert
 totalrevidiert
 
 GS Fundstelle
+GS 22, 49
 GS 29, 847
 GS 28, 121
 GS 29, 847
@@ -603,7 +633,9 @@ GS 26, 699
 GS 28, 121
 GS 28, 121
 GS 28, 121
+GS 31, 687
 GS 28, 121
+GS 31, 687
 GS 26, 699
 GS 28, 121
 GS 26, 699
