@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Verordnung vom 19. Mai 2010 über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren Überwachung auf dem Markt (Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften, VIPaV)"
 short: "VIPaV"
 lang: "de"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20121201-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ hergestellten Produkten und
 
 (Verordnung über das Inverkehrbringen von Produkten
 nach ausländischen Vorschriften, VIPaV)
-vom 19. Mai 2010 (Stand am 1. Dezember 2012)
+vom 19. Mai 2010 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16a Absatz 2 Buchstabe e und 31 Absatz 1
@@ -219,6 +219,7 @@ und 11 sowie der Anhänge 2.1, 2.2, 2.5, 2.6, 2.7 und 2.9 der Energieverordnung 
 19
 20
 21
+
 22
 23
 24
@@ -229,7 +230,9 @@ SR 742.101
 SR 742.141.1
 SR 742.141.11
 SR 734.0
-SR 734.42
+[AS 1995 1024, 1997 1008 Anhang Ziff. 5 1016 Anhang 5, 1998 54 Anhang Ziff. 6,
+2000 741 Art. 10 Ziff. 1 762 Ziff. II 5, 2009 6243 Anhang 3 Ziff. 6. AS 2011 6233
+Anhang 2 Ziff. II]
 SR 814.318.142.1
 SR 941.31
 SR 730.01
@@ -255,7 +258,7 @@ schweizerische technische Vorschrift fällt, wenn die Europäische Union
 
 b.
 
-vom Bundesrat auf Antrag des Eidgenössischen Volkswirtschaftsdepartements alle fünf Jahre.
+vom Bundesrat auf Antrag des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)28 alle fünf Jahre.
 
 3. Abschnitt: Lebensmittel
 Art. 4
@@ -285,31 +288,34 @@ Markt produzieren.
 
 2 Das Gesuch muss enthalten:
 
+a.
+
 25
 26
 27
-
-a.
+28
 
 den Namen und die Adresse der Gesuchstellerin oder des Gesuchstellers und
 eine Zustelladresse in der Schweiz;
-
-b.
-
-ein Verpackungsmuster mit Etikette in Originalform oder eine Abbildung
-davon in gedruckter oder elektronischer Form;
 
 Eingefügt durch Art. 10 der V vom 4. Juni 2010 über die Deklaration von Holz und
 Holzprodukten, in Kraft seit 1. Okt. 2010 (AS 2010 2873).
 SR 944.021
 Eingefügt durch Ziff. I 4 der V vom 29. Juni 2011 über Anpassungen von Verordnungen
 im Umweltbereich, in Kraft seit 1. Aug. 2011 (AS 2011 3379).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 5
 
 946.513.8
 
 Aussenhandel
+
+b.
+
+ein Verpackungsmuster mit Etikette in Originalform oder eine Abbildung
+davon in gedruckter oder elektronischer Form;
 
 c.
 
@@ -365,7 +371,6 @@ Produktinformation nach Artikel 16e THG erfüllt.
 BAG eine Änderung der Produktinformation einschliesslich der Sachbezeichnung
 nur verlangen, wenn das Lebensmittel sonst die Sicherheit oder die Gesundheit von
 Personen gefährden würde.
-3 Vorbehalten bleiben:
 
 6
 
@@ -373,14 +378,16 @@ Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 946.513.8
 
+3 Vorbehalten bleiben:
+
 a.
 
-die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 199228;
+die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 199229;
 
 b.
 
 die Bestimmungen zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse nach der GUB/GGA-Verordnung vom 28. Mai
-199729.
+199730.
 
 Art. 7
 
@@ -399,7 +406,7 @@ den Eintritt von deren Rechtskraft.
 mitgeteilt.
 5 Im Übrigen richtet sich das Bewilligungsverfahren nach dem Bundesgesetz vom
 
-20. Dezember 196830 über das Verwaltungsverfahren.
+20. Dezember 196831 über das Verwaltungsverfahren.
 Art. 8
 
 Inhalt von Allgemeinverfügungen
@@ -433,9 +440,9 @@ Wirkung der Allgemeinverfügung
 
 Die Allgemeinverfügung gilt für gleichartige Lebensmittel:
 
-28
 29
 30
+31
 
 SR 232.11
 SR 910.12
@@ -477,7 +484,7 @@ Vorschriften zu entsprechen.
 technischen Vorschriften in einer Weise geändert, dass öffentliche Interessen nach
 Artikel 4 Absatz 4 Buchstaben a–e THG gefährdet sind, so widerruft das BAG die
 Allgemeinverfügung.
-Art. 10a31
+Art. 10a32
 
 Ausschluss von Bewilligungen für bestimmte landwirtschaftliche
 Erzeugnisse
@@ -485,27 +492,27 @@ Erzeugnisse
 Herstellern in der Schweiz wird für die folgenden landwirtschaftlichen Erzeugnisse
 keine Bewilligung nach Artikel 16c THG erteilt:
 
-31
 32
 33
 34
+35
 
 8
 
 a.
 
 landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel, die
-nach der Berg- und Alp-Verordnung vom 25. Mai 201132 gekennzeichnet
+nach der Berg- und Alp-Verordnung vom 25. Mai 201133 gekennzeichnet
 werden;
 
 b.
 
-Wein, der unter die Verordnung des EDI vom 23. November 200533 über
+Wein, der unter die Verordnung des EDI vom 23. November 200534 über
 alkoholische Getränke fällt;
 
 c.
 
-Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 199734 gekennzeichnet werden.
+Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 199735 gekennzeichnet werden.
 
 Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5821).
@@ -649,7 +656,7 @@ Art. 17
 
 Nachführung von Artikel 2
 
-Das EVD ändert Artikel 2 dieser Verordnung entsprechend den Entwicklungen des
+Das WBF ändert Artikel 2 dieser Verordnung entsprechend den Entwicklungen des
 departementalen Verordnungsrechts, auf das dort verwiesen wird.
 Art. 18
 
@@ -663,14 +670,15 @@ Art. 19
 1 Gesundheitsbezogene Angaben für nach Artikel 16a Absatz 1 THG in Verkehr
 
 gebrachte Lebensmittel richten sich bis zum 31. Dezember 2010 nach den Anforderungen der Lebensmittelgesetzgebung.
-1bis Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.35
-1ter Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.36
+1bis Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.36
+1ter Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.37
+1quater Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2013 verlängert.38
 2 Energieeffizienzvorschriften
 
 für netzbetriebene, elektrische Normmotoren im
 Leistungsbereich von 0,75 bis 375 kW richten sich bis zum 30. Juni 2011 nach den
 Artikeln 7, 10 und 11 sowie Anhang 2.10 der Energieverordnung vom 7. Dezember
-199837.
+199839.
 
 Art. 20
 
@@ -679,14 +687,17 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juli 2010 in Kraft.
 2 Artikel 2 Buchstabe b Ziffer 11 tritt am 1. Januar 2012 in Kraft.
 
-35
 36
 37
+38
+39
 
 Eingefügt durch Ziff. III der V vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
 (AS 2010 4611).
 Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5821).
+Eingefügt durch Ziff. II der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6809).
 SR 730.01
 
 11
@@ -700,9 +711,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…38
+…40
 
-38
+40
 
 12
 
