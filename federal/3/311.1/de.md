@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/551"
 title: "Bundesgesetz vom 20. Juni 2003 über das Jugendstrafrecht (Jugendstrafgesetz, JStG)"
 short: "JStG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-551-20110101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-551-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 311.1
 
 (Jugendstrafgesetz, JStG)
-vom 20. Juni 2003 (Stand am 1. Januar 2011)
+vom 20. Juni 2003 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 123 der Bundesverfassung1,
@@ -46,8 +46,7 @@ b.
 gemäss anwendbar:
 a.
 
-die Artikel 1–33 (Geltungsbereich und Strafbarkeit), mit Ausnahme von
-Artikel 20 (zweifelhafte Schuldfähigkeit);
+die Artikel 1–33 (Geltungsbereich und Strafbarkeit), mit Ausnahme von Artikel 20 (zweifelhafte Schuldfähigkeit);
 
 b.
 
@@ -98,24 +97,22 @@ i.
 
 Artikel 92 (Unterbrechung des Vollzuges);
 
-j.
+j.5
 
-die Artikel 98, 99 Absatz 2, Artikel 100 und 101 (Verjährung);
+die Artikel 98, 99 Absatz 2, 100 sowie 101 Absätze 1 Buchstaben a–d, 2 und
+3 (Verjährung);
 
-k.5 die Artikel 103, 104 und 105 Absatz 2 (Übertretungen);
+k.6 die Artikel 103, 104 und 105 Absatz 2 (Übertretungen);
 l.
 
 Artikel 110 (Begriffe);
 
 m. die Artikel 111–332 (Zweites Buch: Besondere Bestimmungen);
-n.6 die Artikel 333–392 (Drittes Buch: Einführung und Anwendung des
-Gesetzes), mit Ausnahme der Artikel 380 (Kostentragung), 387 Absatz 1
-Buchstabe d und 2 (Ergänzende Bestimmungen des Bundesrates) und 388
-Absatz 3 (Vollzug früherer Urteile);
+n.7 die Artikel 333–392 (Drittes Buch: Einführung und Anwendung des Gesetzes), mit Ausnahme der Artikel 380 (Kostentragung), 387 Absatz 1 Buchstabe d und 2 (Ergänzende Bestimmungen des Bundesrates) und 388 Absatz 3 (Vollzug früherer Urteile);
 o.
 
 Ziffer 3 der Übergangsbestimmungen der Änderung vom 13. Dezember
-20027 (Strafregister).
+20028 (Strafregister).
 
 3 Bei der Anwendung dieser Bestimmungen des StGB müssen die Grundsätze nach
 
@@ -140,20 +137,23 @@ Persönlicher Geltungsbereich
 endeten 18. Altersjahr eine mit Strafe bedrohte Tat begangen haben.
 2 Sind gleichzeitig eine vor und eine nach Vollendung des 18. Altersjahres began-
 
-gene Tat zu beurteilen, so ist hinsichtlich der Strafen nur das StGB8 anwendbar.
+gene Tat zu beurteilen, so ist hinsichtlich der Strafen nur das StGB9 anwendbar.
 Dies gilt auch für die Zusatzstrafe (Art. 49 Abs. 2 StGB), die für eine Tat auszusprechen ist, welche vor Vollendung des 18. Altersjahres begangen wurde. Bedarf der
 Täter einer Massnahme, so ist diejenige Massnahme nach dem StGB oder nach
 diesem Gesetz anzuordnen, die nach den Umständen erforderlich ist. Wurde ein
-Verfahren gegen Jugendliche eingeleitet, bevor die nach Vollendung des 18. Altersjahres begangene Tat bekannt wurde, so bleibt dieses Verfahren anwendbar.
-Andernfalls ist das Verfahren gegen Erwachsene anwendbar.
-
+Verfahren gegen Jugendliche eingeleitet, bevor die nach Vollendung des 18. Altersjahres begangene Tat bekannt wurde, so bleibt dieses Verfahren anwendbar. Andernfalls ist das Verfahren gegen Erwachsene anwendbar.
 5
+
 6
 7
 8
+9
 
 2
 
+Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 (Unverjährbarkeit sexueller und
+pornografischer Straftaten an Kindern vor der Pubertät), in Kraft seit 1. Jan. 2013
+(AS 2012 5951; BBl 2011 5977).
 AS 2009 6103
 Fassung gemäss Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009, in
 Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
@@ -179,7 +179,7 @@ Art. 5
 Vorsorgliche Anordnung von Schutzmassnahmen
 
 Während der Untersuchung kann die zuständige Behörde vorsorglich die Schutzmassnahmen nach den Artikeln 12–15 anordnen.
-Art. 6–89
+Art. 6–810
 Art. 9
 
 Abklärung der persönlichen Verhältnisse, Beobachtung und
@@ -199,7 +199,7 @@ Jugendlichen zu zweifeln, oder erscheint die Unterbringung zur Behandlung einer
 psychischen Störung in einer offenen Einrichtung oder die Unterbringung in einer
 geschlossenen Einrichtung angezeigt, so ordnet die zuständige Behörde eine medizinische oder psychologische Begutachtung an.
 
-9
+10
 
 Aufgehoben durch Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009,
 mit Wirkung seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
@@ -218,10 +218,7 @@ Anordnung der Schutzmassnahmen
 
 1 Hat der Jugendliche eine mit Strafe bedrohte Tat begangen und ergibt die Abklä-
 
-rung, dass er einer besonderen erzieherischen Betreuung oder therapeutischen
-Behandlung bedarf, so ordnet die urteilende Behörde die nach den Umständen
-erforderlichen Schutzmassnahmen an, unabhängig davon, ob er schuldhaft gehandelt
-hat.
+rung, dass er einer besonderen erzieherischen Betreuung oder therapeutischen Behandlung bedarf, so ordnet die urteilende Behörde die nach den Umständen erforderlichen Schutzmassnahmen an, unabhängig davon, ob er schuldhaft gehandelt hat.
 2 Hat der Jugendliche keinen gewöhnlichen Aufenthalt in der Schweiz, so kann die
 
 urteilende Behörde von der Anordnung einer Schutzmassnahme absehen.
@@ -264,16 +261,18 @@ eine geeignete Person, welche die Eltern in ihrer Erziehungsaufgabe unterstützt
 den Jugendlichen persönlich betreut.
 2 Die urteilende Behörde kann der mit der Betreuung betrauten Person bestimmte
 Befugnisse bezüglich der Erziehung, Behandlung und Ausbildung des Jugendlichen
-übertragen und die elterliche Sorge entsprechend beschränken. Sie kann sie in
+übertragen und die elterliche Sorge entsprechend beschränken. Sie kann sie in Abweichung von Artikel 323 Absatz 1 des Zivilgesetzbuches (ZGB)11 auch mit der
+Verwaltung des Erwerbseinkommens des Jugendlichen beauftragen.
+11
 
 4
+
+SR 210
 
 Jugendstrafgesetz
 
 311.1
 
-Abweichung von Artikel 323 Absatz 1 des Zivilgesetzbuches (ZGB)10 auch mit der
-Verwaltung des Erwerbseinkommens des Jugendlichen beauftragen.
 3 Ist der Jugendliche bevormundet, so darf keine persönliche Betreuung angeordnet
 
 werden.
@@ -328,11 +327,13 @@ b. Vollzug
 1 Die Vollzugsbehörde regelt für die Dauer der Unterbringung die Ausübung des
 
 Rechts der Eltern oder Dritter auf persönlichen Verkehr mit dem Jugendlichen nach
-den Artikeln 273 ff. ZGB11.
-10
-11
+den Artikeln 273 ff. ZGB12.
+2 Im Vollzug einer disziplinarischen Massnahme darf der Jugendliche ausnahms-
 
-SR 210
+weise und nicht länger als sieben Tage ununterbrochen von den andern Jugendlichen
+getrennt werden.
+12
+
 SR 210
 
 5
@@ -341,18 +342,14 @@ SR 210
 
 Schweizerisches Strafgesetzbuch
 
-2 Im Vollzug einer disziplinarischen Massnahme darf der Jugendliche ausnahms-
-
-weise und nicht länger als sieben Tage ununterbrochen von den andern Jugendlichen
-getrennt werden.
 3 Hat der Jugendliche das 17. Altersjahr vollendet, so kann die Massnahme in einer
 
-Einrichtung für junge Erwachsene (Art. 61 StGB12) vollzogen oder weitergeführt
+Einrichtung für junge Erwachsene (Art. 61 StGB13) vollzogen oder weitergeführt
 werden.
 4 Für
 
 den Vollzug von Massnahmen können private Einrichtungen beigezogen
-werden.13
+werden.14
 
 Art. 17
 
@@ -394,8 +391,8 @@ keine erzieherischen oder therapeutischen Wirkungen mehr entfaltet.
 Sicherheit Dritter mit schwer wiegenden Nachteilen verbunden und kann diesen
 nicht auf andere Weise begegnet werden, so beantragt die Vollzugsbehörde rechtzeitig die Anordnung geeigneter vormundschaftlicher Massnahmen.
 
-12
 13
+14
 
 6
 
@@ -494,9 +491,8 @@ an der Strafverfolgung gering sind.
 2 Von einer Bestrafung kann ferner abgesehen werden, wenn der ausländische Staat,
 
 in dem der Jugendliche seinen gewöhnlichen Aufenthalt hat, wegen der Tat des
-Jugendlichen bereits ein Verfahren eingeleitet oder sich bereit erklärt hat, ein
-solches einzuleiten.
-3 …14
+Jugendlichen bereits ein Verfahren eingeleitet oder sich bereit erklärt hat, ein solches einzuleiten.
+3 …15
 
 Art. 22
 
@@ -543,7 +539,7 @@ vollziehende Behörde den Jugendlichen unter Ansetzung einer letzten Frist.
 unmittelbarer Aufsicht der vollziehenden Behörde oder einer von ihr bestimmten
 Person zu erbringen.
 
-14
+15
 
 8
 
@@ -603,7 +599,7 @@ Jahr bestraft werden.
 
 Freiheitsentzug bis zu vier Jahren bestraft, wenn er:
 
-15
+16
 
 a.
 
@@ -612,10 +608,8 @@ Recht mit Freiheitsstrafe nicht unter drei Jahren bedroht ist;
 
 b.
 
-eine Tat nach den Artikeln 122, 140 Ziffer 3 oder Artikel 184 StGB15
-begangen und dabei besonders skrupellos gehandelt hat, namentlich wenn
-der Beweggrund des Jugendlichen, der Zweck der Tat oder die Art ihrer
-Ausführung eine besonders verwerfliche Gesinnung offenbaren.
+eine Tat nach den Artikeln 122, 140 Ziffer 3 oder Artikel 184 StGB16 begangen und dabei besonders skrupellos gehandelt hat, namentlich wenn der
+Beweggrund des Jugendlichen, der Zweck der Tat oder die Art ihrer Ausführung eine besonders verwerfliche Gesinnung offenbaren.
 
 SR 311.0
 
@@ -638,7 +632,7 @@ c. Vollzug
 1 Der
 
 Freiheitsentzug bis zu einem Jahr kann in Form der Halbgefangenschaft
-(Art. 77b StGB16) vollzogen werden. Der Freiheitsentzug bis zu einem Monat kann
+(Art. 77b StGB17) vollzogen werden. Der Freiheitsentzug bis zu einem Monat kann
 entweder tageweise (Art. 79 Abs. 2 StGB) oder in Form der Halbgefangenschaft
 vollzogen werden.
 
@@ -656,7 +650,7 @@ bedarf und für sie zugänglich ist.
 5 Dauert der Freiheitsentzug länger als ein Monat, so begleitet eine geeignete, von
 
 der Einrichtung unabhängige Person den Jugendlichen und hilft ihm, seine Interessen wahrzunehmen.
-6 Für den Vollzug von Strafen können private Einrichtungen beigezogen werden.17
+6 Für den Vollzug von Strafen können private Einrichtungen beigezogen werden.18
 
 Art. 28
 
@@ -672,8 +666,8 @@ werden kann. Sie holt je einen Bericht der Leitung der Einrichtung sowie der Per
 ein, welche den Jugendlichen begleitet. Der Jugendliche ist anzuhören, wenn die
 Vollzugsbehörde beabsichtigt, die bedingte Entlassung zu verweigern.
 
-16
 17
+18
 
 10
 
@@ -688,7 +682,7 @@ Jugendstrafgesetz
 3 Ist der Freiheitsentzug nach Artikel 25 Absatz 2 verhängt worden, so entscheidet
 
 die Vollzugsbehörde nach Anhörung einer Kommission nach Artikel 62d Absatz 2
-StGB18.
+StGB19.
 4 Wird die bedingte Entlassung verweigert, so hat die zuständige Behörde mindes-
 
 tens einmal halbjährlich neu zu prüfen, ob sie gewährt werden kann.
@@ -737,7 +731,7 @@ gegen die Weisungen, die Vollzugsbehörde auf eine Rückversetzung. Sie kann den
 Jugendlichen verwarnen und die Probezeit um höchstens ein Jahr verlängern. Erfolgt
 die Verlängerung erst nach Ablauf der Probezeit, so beginnt sie am Tag der Anordnung.
 
-18
+19
 
 SR 311.0
 
@@ -750,7 +744,7 @@ Schweizerisches Strafgesetzbuch
 4 Die Rückversetzung darf nicht mehr angeordnet werden, wenn seit dem Ablauf der
 
 Probezeit zwei Jahre vergangen sind.
-5 Ist für die Beurteilung der neuen Tat das StGB19 anwendbar, so wendet die urtei-
+5 Ist für die Beurteilung der neuen Tat das StGB20 anwendbar, so wendet die urtei-
 
 lende Behörde bezüglich des Widerrufs Artikel 89 StGB an.
 Art. 32
@@ -799,7 +793,7 @@ teils nach der Altersgrenze begangen hat, die für die Verhängung einer persön
 Leistung bis zu drei Monaten (Art. 23 Abs. 3), einer Busse (Art. 24 Abs. 1) oder
 eines Freiheitsentzugs (Art. 25 Abs. 1 und 2) massgebend ist.
 
-19
+20
 
 12
 
@@ -844,7 +838,7 @@ c.
 einem Jahr, wenn die Tat nach dem für Erwachsene anwendbaren Recht mit
 einer andern Strafe bedroht ist.
 
-2 Bei Straftaten nach den Artikeln 111–113, 122, 189–191, 195 und 196 StGB20, die
+2 Bei Straftaten nach den Artikeln 111–113, 122, 189–191, 195 und 196 StGB21, die
 
 sich gegen ein Kind unter 16 Jahren richten, dauert die Verfolgungsverjährung in
 jedem Fall mindestens bis zum vollendeten 25. Lebensjahr des Opfers. Dies gilt
@@ -868,9 +862,9 @@ zwei Jahren, wenn eine andere Strafe ausgesprochen wurde.
 
 wenn der verurteilte Jugendliche das 25. Altersjahr vollendet.
 
-20
+21
 
-SR 311.0. Heute: nach den Art. 111-113, 122, 182, 189-191 und 195.
+SR 311.0. Heute: nach den Art. 111–113, 122, 182, 189-191 und 195.
 
 13
 
@@ -878,13 +872,13 @@ SR 311.0. Heute: nach den Art. 111-113, 122, 182, 189-191 und 195.
 
 Schweizerisches Strafgesetzbuch
 
-5. Kapitel:21
-Art. 38–43
+5. Kapitel: …
+Art. 38–4322
 
 6. Kapitel: Schlussbestimmungen
 1. Abschnitt: Änderung bisherigen Rechts
 Art. 44
-…22
+…23
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 45
@@ -893,7 +887,7 @@ Kinder im Alter zwischen sieben und zehn Jahren
 
 1 Erziehungsmassnahmen, besondere Behandlungen und Disziplinarstrafen, die nach
 
-den bisherigen Artikeln 84, 85 oder 87 StGB23 gegenüber Kindern, die zur Tatzeit
+den bisherigen Artikeln 84, 85 oder 87 StGB24 gegenüber Kindern, die zur Tatzeit
 das 10. Altersjahr noch nicht vollendet hatten, angeordnet und nicht oder nur teilweise vollzogen wurden, werden nach dem Inkrafttreten dieses Gesetzes nicht mehr
 vollzogen.
 2 Liegen Anzeichen dafür vor, dass das Kind besondere Hilfe benötigt, so benach-
@@ -904,15 +898,15 @@ Art. 46
 
 Vollzug des Freiheitsentzugs
 
-1 Auf Jugendliche, die nach dem bisherigen Artikel 95 Ziffer 1 Absatz 1 StGB24 zu
+1 Auf Jugendliche, die nach dem bisherigen Artikel 95 Ziffer 1 Absatz 1 StGB25 zu
 
 einer Einschliessung verurteilt wurden, sind die folgenden Bestimmungen dieses
 Gesetzes anwendbar:
 
-21
 22
 23
 24
+25
 
 14
 
@@ -946,7 +940,7 @@ Jugendstrafgesetz
 2 Bis die Kantone die notwendigen Einrichtungen zum Vollzug des Freiheitsent-
 
 zuges nach Artikel 27 dieses Gesetzes errichtet haben (Art. 48), bleibt der bisherige
-Artikel 95 Ziffer 3 Absatz 1 StGB25 anwendbar. Der Freiheitsentzug ist soweit als
+Artikel 95 Ziffer 3 Absatz 1 StGB26 anwendbar. Der Freiheitsentzug ist soweit als
 möglich nach Artikel 27 Absätze 2–4 dieses Gesetzes durchzuführen.
 Art. 47
 
@@ -956,7 +950,7 @@ Anordnung und Vollzug von Schutzmassnahmen
 
 Anwendung, wenn eine Tat vor Inkrafttreten dieses Gesetzes begangen oder beurteilt wurde. Schutzmassnahmen enden spätestens mit Vollendung des 20. Altersjahres des Jugendlichen, wenn sie wegen Taten angeordnet wurden, die der Jugendliche
 vor Vollendung seines 15. Altersjahres und vor Inkrafttreten dieses Gesetzes begangen hat.
-2 Besondere Behandlungen im Sinne der bisherigen Artikel 85 und 92 StGB26 wer-
+2 Besondere Behandlungen im Sinne der bisherigen Artikel 85 und 92 StGB27 wer-
 
 den als ambulante Behandlung (Art. 14) oder als Unterbringung (Art. 15) fortgesetzt. Sind die Voraussetzungen für diese Schutzmassnahmen nicht erfüllt, so
 benachrichtigt die Vollzugsbehörde die zuständige zivilrechtliche Behörde des Kantons.
@@ -972,24 +966,24 @@ Freiheitsentzugs (Art. 27).
 3. Abschnitt: Referendum und Inkrafttreten
 Art. 49
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Es tritt gleichzeitig mit den Änderungen vom 13. Dezember 200227 des Straf-
+2 Es tritt gleichzeitig mit den Änderungen vom 13. Dezember 200228 des Straf-
 
-gesetzbuches und denjenigen vom 21. März 200328 des Militärstrafgesetzes in Kraft.
+gesetzbuches und denjenigen vom 21. März 200329 des Militärstrafgesetzes in Kraft.
 3 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200729
+Datum des Inkrafttretens: 1. Januar 200730
 
-25
 26
 27
 28
 29
+30
 
 AS 1971 777
 AS 1971 777
 AS 2006 3459
 AS 2006 3389
-BRB vom 5. Juli 2006 (AS 2006 3564).
+BRB vom 5. Juli 2006
 
 15
 
