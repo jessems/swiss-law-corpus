@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "122.24"
 title: "Verordnung des Kantonsrates zum Asylwesen"
 lang: "de"
-version: "2008-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/122.24/versions/457/show_as_json"
+version: "2013-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/122.24/versions/790/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2505"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>des Kantonsrates zum Asylwesen
 
 (KR AsylVo)
 
-vom 24.09.2007 (Stand 01.01.2008)
+vom 24.09.2007 (Stand 01.01.2013)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -222,7 +222,7 @@ verordnet:
 
 <sup>1</sup> Wird eine Leistungsvereinbarung nach Art. 40 des Sozialhilfegesetzes abgeschlossen, beträgt die Beteiligung des Kantons 10 %.
 
-<sup>2</sup> Die Kosten weiterer Leistungen, insbesondere die Möglichkeit des Schulbesuchs oder Massnahmen von Vormundschaftsbehörden, welche durch die Gemeinden ganz oder teilweise solidarisch getragen werden sollen, können Teil der Leistungsvereinbarung sein.
+<sup>2</sup> Die Kosten weiterer Leistungen, insbesondere die Möglichkeit des Schulbesuchs oder Massnahmen der Kindes- und Erwachsenenschutzbehörde, welche durch die Gemeinden ganz oder teilweise solidarisch getragen werden sollen, können Teil der Leistungsvereinbarung sein. \*
 
 # (8.) VIII. Schlussbestimmung
 
@@ -241,12 +241,14 @@ Lf. Nr. / Abl. 996
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 24.09.2007 | 01.01.2008 | Erlass | Erstfassung | 996 |
+| 20.02.2012 | 01.01.2013 | Art. 22 Abs. 2 | geändert | 1207 / 2012, S. 262 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 24.09.2007 | 01.01.2008 | Erstfassung | 996 |
+| Art. 22 Abs. 2 | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
 
 [^1]: bGS 851.1
 [^2]: Asylsuchende mit Ausweis N und Schutzbedürftige ohne Aufenthaltsbewilligung mit Ausweis S
