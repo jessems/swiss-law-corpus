@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.2.512"
 title: "Reglement über die freiwilligen Aufseher im Naturschutzgebiet des Vanil-Noir"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/21830/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/21833/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4982"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 10. Juli 1987
 
 über die freiwilligen Aufseher im Naturschutzgebiet des
 Vanil-Noir
-
 Die Direktion des Innern und der Landwirtschaft 1)
 1) Heute zuständige Direktion: Raumplanungs-, Umwelt- und Baudirektion.
 
@@ -26,9 +25,9 @@ Naturschutzgebiet des Vanil-Noir,
 
 verfügt:
 Art. 1
-1 Als freiwillige Aufseher des Naturschutzgebietes des Vanil-Noir
+Als freiwillige Aufseher des Naturschutzgebietes des Vanil-Noir
 (nachstehend: Aufseher genannt) kommen Personen in Frage, welche
-mündig und rechtsfähig sind und nicht im Strafregister wegen einer
+volljährig und rechtsfähig sind und nicht im Strafregister wegen einer
 schweren Strafe verzeichnet sind und ausserdem einen einwandfreien
 Leumund geniessen.
 2 Sie haben über die für die Ausübung dieses Amtes notwendigen
@@ -36,9 +35,10 @@ Kenntnisse zu verfügen.
 3 Sie werden auf Vorschlag von Pro Natura Freiburg vom Amt für Wald,
 Wild und Fischerei für eine Dauer von zwei Jahren ernannt. Ihre Ernennung
 kann verlängert werden.
+1
+
 Art. 2
 1 Das Amt für Wald, Wild und Fischerei kann den Aufseher seines Amtes
-
 entheben, wenn er die in Artikel 1 Abs. 1 und 2 festgelegten Anforderungen
 nicht mehr erfüllt oder wenn er seine Pflicht nicht erfüllt.
 2 Der Aufseher kann sein Amt unter Einhaltung einer Frist von drei
@@ -55,12 +55,14 @@ Naturschutzgebiet des Vanil-Noir, freiwillige Aufseher – R
 2 Er erhält eine Legitimationskarte, mit der er sich in der Ausübung seines
 
 Amtes auszuweisen hat.
+
 3 Bei Ablauf der Amtszeit ist die Karte dem Oberamt zurückzugeben.
 
 Art. 4
 1 Der Aufseher erhält für seine Tätigkeit vom Staat weder Entschädigungen
 
 noch eine Entlöhnung.
+
 2 Er versichert sich selber gegen Unfall- und Haftpflichtrisiken.
 
 Art. 5
@@ -80,8 +82,6 @@ Vanil-Noir beachtet werden.
 2 Sein Tätigkeitsfeld erstreckt sich auf das ganze Naturschutzgebiet und
 dessen unmittelbare Umgebung.
 Art. 7
-1
-
 Die Hauptaufgabe des Aufsehers besteht in der Verhütung von
 Zuwiderhandlungen.
 2 Bei geringfügigen Zuwiderhandlungen kann er sich auf eine Belehrung
@@ -93,6 +93,7 @@ verzeigt.
 4 Dem Aufseher steht in der Ausübung seines Amtes das Recht zu,
 Rucksäcke, Fahrzeuge und andere Gegenstände zu durchsuchen, die dazu
 dienen könnten, Tiere und Pflanzen darin mitzuführen oder zu verbergen.
+1
 
 2
 
@@ -113,20 +114,22 @@ Naturschutzgebiet des Vanil-Noir nur in den Fällen abweichen, wo es für
 die Ausübung seiner Tätigkeit notwendig ist, namentlich dann, wenn er
 Zuwiderhandlungen feststellt oder vermutet.
 Art. 10
-1
-
 Begeht der Aufseher selber eine Übertretung, so wird sein Amt als
 erschwerender Umstand betrachtet.
 2 Jede Übertretung oder schwere Nachlässigkeit in der Ausübung seiner
 Tätigkeit zieht die Absetzung des Aufsehers nach sich. Die strafrechtlichen
 Massnahmen bleiben vorbehalten.
+1
+
 Art. 11
 1 Der Aufseher untersteht der Schweigepflicht für alle Angelegenheiten,
 
 von denen er aus seiner Tätigkeit Kenntnis hat.
+
 2 Insbesondere ist ihm untersagt, die Namen der verzeigten Personen und
 
 die behandelten Angelegenheiten zu verbreiten.
+
 3 Das Amtsgeheimnis besteht nach Beendigung seiner Tätigkeit weiter.
 
 Art. 12
@@ -150,9 +153,10 @@ Naturschutzgebiet des Vanil-Noir, freiwillige Aufseher – R
 
 Art. 14
 1 Dieses Reglement tritt am 17. Juli 1987 in Kraft.
-2
 
 Es ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+
+2
 
 4
