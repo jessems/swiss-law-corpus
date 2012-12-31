@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.11"
 title: "Gesetz über die bernischen Landeskirchen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/118966/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/118976/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21560"
 format: "pdf"
 ---
@@ -51,15 +51,20 @@ nationales, des paroisses et des ecclésiastiques, la diaconie ainsi que la miss
 ecclésiastiques intérieures. [Teneur du 12. 9. 1995]
 3 ... [Abrogé le 12. 9. 1995]
 
-Art. 3a [Introduit le 12. 9. 1995]
+Art. 3a [Teneur du 23. 9. 2012]
 Droit de proposition des Eglises nationales
-Dans toutes les affaires ecclésiastiques extérieures, les organes des Eglises nationales institués à cet
+1 Dans toutes les affaires ecclésiastiques extérieures, les organes des Eglises nationales institués à cet
+
 effet conformément à la loi ont un droit de préavis et de proposition.
+2 L'organe compétent de l'Eglise nationale concernée doit être entendu avant que le Grand Conseil
+
+n'ordonne une fusion de paroisses au sens de l'article 108, alinéa 3 ConstC.
 Art. 4
 ... [Abrogé le 12. 9. 1995]
 Art. 5
 ... [Abrogé le 12. 9. 1995]
 Art. 6
+
 Appartenance aux Eglises nationales
 1 La qualité de membre d'une Eglise nationale est déterminée par le Statut de celle-ci, pour autant qu'il ne
 
@@ -93,9 +98,7 @@ Circonscription territoriale et formation des paroisses
 nationales est maintenue.
 2 La création de nouvelles paroisses, de même que la fusion et le remaniement territorial de paroisses
 
-existantes, ont lieu par arrêté de la commission compétente du Grand Conseil après audition des
-paroisses intéressées et de l'autorité ecclésiastique supérieure. Le droit d'évocation du Grand Conseil est
-réservé. [Teneur du 24. 3. 2010]
+existantes sont régies par la législation sur les communes. [Teneur du 23. 9. 2012]
 3 Les remaniements territoriaux de paroisses groupées en paroisse générale requièrent l'approbation de
 
 l'Office des affaires communales et de l'organisation du territoire. [Teneur du 23. 6. 1993]
@@ -122,8 +125,8 @@ prescriptions de la législation sur les droits politiques relatives au registre
 analogie. Les membres d’une Eglise nationale ont le droit de consulter le registre des électeurs de leur
 Eglise.
 Art. 12 [Teneur du 23. 6. 1993]
-Paroisses générales
 
+Paroisses générales
 1 Plusieurs paroisses d'une même Eglise nationale peuvent, avec l'assentiment de l'Office des affaires
 
 communales et de l'organisation du territoire, former une paroisse générale pour administrer leurs affaires
@@ -180,6 +183,7 @@ Création de postes d'ecclésiastiques
 d'ecclésiastiques rémunérés par le canton dans les paroisses et pour les ministères spéciaux. L'ensemble
 des postes autorisés équivaut à la somme des postes disponibles exprimée en pour cent. [Teneur du 12. 9.
 1995]
+
 2 Les paroisses sont autorisées à créer des postes d'ecclésiastiques à leur charge. Les organes
 
 ecclésiastiques compétents peuvent réglementer les détails. [Teneur du 12. 9. 1995]
@@ -311,11 +315,11 @@ dispositions de la présente loi. [Teneur du 5. 4. 2011]
 
 aux ecclésiastiques auxiliaires ainsi que leur participation aux frais de suppléance qui en résultent dans
 leurs paroisses. [Teneur du 23. 2. 2005]
+
 3 Les organes ecclésiastiques compétents édictent des directives sur le temps de travail et les vacances,
 
 congés, jours fériés et jours chômés officiels conformément aux dispositions de la législation sur le
 personnel. [Introduit le 12. 9. 1995]
-
 4 Le Conseil-exécutif peut régler par voie d'ordonnance les indemnités versées aux ecclésiastiques
 
 assumant la responsabilité d'une équipe. [Introduit le 5. 4. 2011]
@@ -375,7 +379,6 @@ service compétent de la Direction de la justice, des affaires communales et des
 
 Art. 34 [Teneur du 5. 4. 2011]
 Résiliation des rapports de travail [Teneur du 5. 4. 2011]
-
 1 L'autorité de résiliation est le conseil de paroisse.
 2 Avant de résilier les rapports de travail d'un ou d'une titulaire de poste d'ecclésiastique ou
 
@@ -429,8 +432,8 @@ principes.
 3 D'autres corporations ne peuvent allouer de traitement complémentaire de quelque nature que ce soit.
 
 Art. 54a [Teneur du 5. 4. 2011]
-Logement de fonction des ecclésiastiques
 
+Logement de fonction des ecclésiastiques
 1 Chaque paroisse fournit un logement de fonction situé sur son territoire (partie d'habitation et locaux de
 
 service dans le même bâtiment) pour lequel elle perçoit une indemnité à un ou une titulaire de poste
@@ -491,8 +494,8 @@ Contributions des paroisses aux Eglises nationales [Teneur du 12. 9. 1995]
 1 Les contributions des paroisses aux Eglises nationales sont calculées en fonction de la capacité
 
 financière des paroisses. La fixation et la perception de ces contributions incombent aux Eglises
-nationales. [Teneur du 12. 9. 1995]
 
+nationales. [Teneur du 12. 9. 1995]
 2 Toutes contestations entre les organes d'une Eglise nationale et ceux d'une paroisse relativement au
 
 montant de la contribution requise, sont tranchées par le Tribunal administratif. [Teneur du 12. 9. 1995]
@@ -555,6 +558,7 @@ régionaux. [Ancien alinéa 3]
 
 d'organisation les tâches qu'il doit accomplir. L'exécution des tâches qui dépassent le cadre de celles
 fixées par le Synode ecclésiastique (4e al.) nécessite l'accord de la majorité de toutes les paroisses.
+
 [Introduit le 12. 9. 1995]
 
 Art. 63 [Teneur du 11. 12. 1985]
@@ -620,6 +624,7 @@ suffrage en matière ecclésiastique.
 
 sont pas de la compétence souveraine du Synode lui-même, aux termes du Statut de l'Eglise, seront
 soumises à une votation générale sur la demande d'un nombre déterminé de membres de l'Eglise ayant
+
 droit de suffrage, ou de paroisses, fixé par le Statut ecclésiastique (droit de referendum).
 3 Un nombre déterminé de membres de l'Eglise ayant droit de suffrage, ou de paroisses, fixé dans le
 
@@ -681,7 +686,6 @@ ecclésiastique.
 
 catholique romaine et qui, aux termes de la constitution elle-même, ne sont pas de la compétence
 souveraine du Synode cantonal, doivent, sur la demande d'un nombre – qui sera fixé dans la Constitution
-
 – de membres de l'Eglise nationale catholique romaine ayant droit de suffrage en matière ecclésiastique
 ou de paroisses, être soumises au vote des membres de l'Eglise nationale catholique romaine ayant droit
 de suffrage en matière ecclésiastique (droit de référendum).
@@ -733,8 +737,8 @@ Pension de retraite des ecclésiastiques catholiques romains [Titre marginal sel
 Les dispositions de la loi du 11 juin 1922 sur les pensions de retraite des ecclésiastiques [dépassé]
 continuent d'être applicables pour les ecclésiastiques catholiques romains âgés de plus de 60 ans et qui
 ont renoncé à entrer dans la Caisse d'assurance de l'administration de l'Etat de Berne.
-Art. 78a [Introduit le 5. 11. 1980]
 
+Art. 78a [Introduit le 5. 11. 1980]
 Première constitution de l'Eglise nationale catholique romaine
 L'élaboration de la première constitution de l'Eglise nationale catholique romaine ainsi que la
 règlementation de la votation pour son adoption incombe à la Commission catholique romaine en fonction
@@ -782,8 +786,8 @@ BL 1976/90; en vigueur dès le 1. 10. 1976
 BL 1980/245; en vigueur dès le 1. 5. 1981
 4.12.1983 L
 BL 1984/335; en vigueur dès le 1. 9. 1984
-9.12.1985 L
 
+9.12.1985 L
 BL 1986/42; en vigueur dès le 1. 7. 1986
 11.12.1985 L
 BL 1986/44; en vigueur dès le 1. 7. 1986
@@ -839,9 +843,9 @@ Les textes législatifs suivants sont abrogés:
 de Berne,
 3. décret du 31 août 1981 sur l'élection des délégués au Synode de l'Eglise catholique romaine,
 4. décret du 18 février 1959 portant création d'un poste de pasteur pour les sourds et sourds-muets,
+
 5. décret du 16 novembre 1960 concernant les attributions des pasteurs officiant dans les maisons
 de santé de la Waldau et Münsingen,
-
 6. décret du 13 novembre 1967 sur les impôts paroissiaux,
 7. les décrets et arrêtés du Grand Conseil portant création de postes d'ecclésiastiques.
 19.4.2004 L
@@ -871,3 +875,5 @@ prononce jusqu'au 30 juin 2013 sur la poursuite de l'engagement à partir du 1er
 dispositions de la présente loi. L'approbation de l'assemblée paroissiale n'est pas requise en cas de
 poursuite de l'engagement. Si le conseil de paroisse entend mettre fin aux rapports de travail, il doit
 appliquer les dispositions des articles 34 et 34a LEgl.
+23.9.2012 L
+ROB 12–83 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2013

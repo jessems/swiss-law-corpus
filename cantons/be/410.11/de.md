@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.11"
 title: "Gesetz über die bernischen Landeskirchen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/118966/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/118976/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21560"
 format: "pdf"
 ---
@@ -50,17 +50,21 @@ Aufgabe der Landeskirchen, des Pfarramtes und der Kirchgemeinden, die Diakonie u
 bezieht, gehört zu den innern kirchlichen Angelegenheiten. [Fassung vom 12. 9. 1995]
 3 ... [Aufgehoben am 12. 9. 1995]
 
-Art. 3a [Eingefügt am 12. 9. 1995]
+Art. 3a [Fassung vom 23. 9. 2012]
 Antragsrecht der Landeskirchen
-In allen äussern Kirchenangelegenheiten kommt den nach dem Gesetz dafür eingesetzten Organen der
-Landeskirchen das Vorberatungs- und Antragsrecht zu.
+1 In allen äusseren Kirchenangelegenheiten kommt den nach dem Gesetz dafür eingesetzten Organen
+
+der Landeskirchen das Vorberatungs- und Antragsrecht zu.
+2 Vor der Anordnung eines Zusammenschlusses von Kirchgemeinden gemäss Artikel 108 Absatz 3 der
+
+Kantonsverfassung ist das zuständige Organ der betreffenden Landeskirche anzuhören.
 Art. 4
 ... [Aufgehoben am 12. 9. 1995]
 Art. 5
 ... [Aufgehoben am 12. 9. 1995]
 Art. 6
-Zugehörigkeit zu den Landeskirchen
 
+Zugehörigkeit zu den Landeskirchen
 1 Die Zugehörigkeit zu einer Landeskirche richtet sich nach deren kirchlichen Ordnung, soweit diese nicht
 
 mit Bestimmungen staatlicher Gesetze unvereinbar ist.
@@ -89,11 +93,10 @@ Umschreibung und Bildung der Kirchgemeinden
 1 Die gegenwärtige Einteilung des Kantonsgebietes [Fassung vom 12. 9. 1995] in Kirchgemeinden der drei
 
 Landeskirchen wird beibehalten.
-2 Die Bildung neuer, die Vereinigung sowie die Veränderung in der Umschreibung bestehender
+2 Die Bildung neuer, die Veränderung in der Umschreibung bestehender Kirchgemeinden sowie der
 
-Kirchgemeinden geschieht nach Anhörung der beteiligten Kirchgemeinden und der kirchlichen
-Oberbehörde durch Beschluss der zuständigen Kommission des Grossen Rates. Vorbehalten bleibt das
-Zugrecht des Grossen Rates. [Fassung vom 24. 3. 2010]
+Zusammenschluss von Kirchgemeinden richten sich nach den Bestimmungen der
+Gemeindegesetzgebung. [Fassung vom 23. 9. 2012]
 3 Änderungen in der Umschreibung von Kirchgemeinden im Gebiet von Gesamtkirchgemeinden
 
 unterliegen der Genehmigung durch das Amt für Gemeinden und Raumordnung. [Fassung vom 23. 6. 1993]
@@ -310,12 +313,11 @@ Massgabe der Personalgesetzgebung. [Eingefügt am 12. 9. 1995]
 
 am 5. 4. 2011]
 
-Art. 30a
-[Eingefügt am 28. 2. 1965] Für die Evangelisch-reformierte Landeskirche finden alle Bestimmungen dieses
-Gesetzes sowie anderer gesetzlicher Erlasse, die Bezeichnungen wie Geistlicher, Pfarrer, Vikar,
-Hilfsgeistlicher, Verweser, Inhaber, Bewerber, Regionalpfarrer [Fassung vom 11. 12. 1985] enthalten, auf
-Pfarrerinnen sinngemäss Anwendung.
-
+Art. 30a [Eingefügt am 28. 2. 1965]
+Für die Evangelisch-reformierte Landeskirche finden alle Bestimmungen dieses Gesetzes sowie anderer
+gesetzlicher Erlasse, die Bezeichnungen wie Geistlicher, Pfarrer, Vikar, Hilfsgeistlicher, Verweser, Inhaber,
+Bewerber, Regionalpfarrer [Fassung vom 11. 12. 1985] enthalten, auf Pfarrerinnen sinngemäss
+Anwendung.
 IV. Begründung und Beendigung des Arbeitsverhältnisses von Inhaberinnen und Inhabern von
 Pfarr- und Hilfspfarrstellen [Titel Fassung vom 5. 4. 2011]
 Art. 31 [Fassung vom 5. 4. 2011]
@@ -855,3 +857,5 @@ Januar 2014 gemäss den Bestimmungen dieses Gesetzes. Bei Weiterführung der Ans
 Genehmigung durch die Kirchgemeindeversammlung nicht erforderlich. Sollte der Kirchgemeinderat das
 Arbeitsverhältnis nicht weiterführen wollen, hat er gemäss den Bestimmungen von Artikel 34 und 34a KG
 vorzugehen.
+23.9.2012 G
+Gemeindegesetz, BAG 12–83 (II.), in Kraft am 1. 1. 2013
