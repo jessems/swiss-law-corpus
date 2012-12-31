@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598"
 title: "Ordonnance du 11 septembre 1996 relative à la création et à la gestion des hautes écoles spécialisées (Ordonnance sur les hautes écoles spécialisées, OHES)"
 short: "OHES"
 lang: "fr"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20090501-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des hautes écoles spécialisées
 414.711
 
 (Ordonnance sur les hautes écoles spécialisées, OHES)
-du 11 septembre 1996 (Etat le 1er mai 2009)
+du 11 septembre 1996 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 16, al. 1, 19, al. 2, et 23 de la loi fédérale du 6 octobre 1995 sur les hautes
@@ -39,8 +39,11 @@ Filières d’études
 hautes écoles spécialisées peuvent proposer des filières d’études dans les
 domaines d’études mentionnés à l’art. 1, al. 1, LHES.4
 
-2 Le Département fédéral de l’économie5 (département) agit, dans tous les cas qui
-relèvent du domaine de l’économie forestière, d’un commun accord avec le Département fédéral de l’intérieur.
+2 Dans tous les cas qui relèvent du domaine de l’économie forestière, le Département
+
+fédéral de l’économie, de la formation et de la recherche (département) agit d’un
+commun accord avec le Département fédéral de l’environnement, des transports, de
+l’énergie et de la communication.5
 3 Le département tient une liste des hautes écoles spécialisées et des filières d’études
 
 reconnues qu’elles proposent.
@@ -52,15 +55,20 @@ RO 1996 2598
 1
 RS 414.71
 2
-Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005, en vigueur depuis le 5 oct. 2005
+(RO 2005 4645).
 3
-Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005, en vigueur depuis le 5 oct. 2005
+(RO 2005 4645).
 4
-Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005, en vigueur depuis le 5 oct. 2005
+(RO 2005 4645).
 5
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Nouvelle teneur selon le ch. I 7 de l’O du 15 juin 2012 (Réorganisation des
+départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
 6
-Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005, en vigueur depuis le 5 oct. 2005
+(RO 2005 4645).
 
 1
 
@@ -87,9 +95,9 @@ Art. 510
 Reconnaissance de diplômes étrangers
 (art. 7, al. 5, LHES)
 
-1 L’Office fédéral de la formation professionnelle et de la technologie (office) ou des
+1 Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)11, ou
 
-tiers au sens de l’art. 7, al. 5, LHES peuvent considérer comme équivalents à un
+des tiers au sens de l’art. 7, al. 5, LHES peuvent considérer comme équivalents à un
 diplôme délivré par une haute école spécialisée un diplôme ou un certificat étranger
 si ces derniers:
 a.
@@ -128,20 +136,27 @@ théoriques mais aussi pratiques.
 8
 9
 10
+11
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
-Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
-Abrogé par le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
-Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005, en vigueur depuis le 5 oct. 2005
+(RO 2005 4645).
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005, en vigueur depuis le 5 oct. 2005
+(RO 2005 4645).
+Abrogé par le ch. I de l’O du 14 sept. 2005, avec effet au 5 oct. 2005 (RO 2005 4645).
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005, en vigueur depuis le 5 oct. 2005
+(RO 2005 4645).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1), avec effet au
+1er janv. 2013. Il a été tenu compte de cette mod. dans tout le texte.
 
-Hautes écoles spécialisées – O
+Hautes écoles spécialisées. O
 
 414.711
 
-Art. 5a11
-Art. 612
+Art. 5a12
+Art. 613
 
 Mesures de perfectionnement professionnel
 (art. 8 LHES)
@@ -158,11 +173,11 @@ Recherche appliquée, développement et prestations à des tiers
 relevant du domaine de la recherche appliquée et du développement soient, en règle
 générale, réalisés en étroite collaboration avec les milieux issus de la pratique ou
 d’autres milieux intéressés. Les résultats des travaux de recherche-développement
-financés par des fonds publics doivent être publiés de manière appropriée.13
+financés par des fonds publics doivent être publiés de manière appropriée.14
 2 Les hautes écoles spécialisées fournissent des prestations à des tiers, notamment
 
 sous la forme de mesures de perfectionnement professionnel, de conseils, d’études et
-d’expertises ainsi que de recherche appliquée et de développement.14
+d’expertises ainsi que de recherche appliquée et de développement.15
 3 Les prestations à des tiers sont facturées aux prix pratiqués sur le marché. Les
 
 organes responsables des hautes écoles spécialisées garantissent la transparence dans
@@ -170,14 +185,36 @@ la structure des prix.
 
 Section 2
 Critères régissant la création et la gestion d’une haute école spécialisée
-Art. 8 et 915
+Art. 8 et 916
 Art. 10
 
 Contrôle de la qualité et évaluation
 (art. 14, al. 2, let. f, LHES)
 
 La haute école spécialisée applique un système de contrôle de la qualité et d’évaluation interne qui prend également en compte l’évaluation effectuée par les étudiants.
+
+12
+13
+14
+15
+16
+
+Introduit par le ch. I de l’O du 24 avril 2002 (RO 2002 1358). Abrogé par le ch. I de
+l’O du 14 sept. 2005, avec effet au 5 oct. 2005 (RO 2005 4645).
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005, en vigueur depuis le 5 oct. 2005
+(RO 2005 4645).
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005, en vigueur depuis le 5 oct. 2005
+(RO 2005 4645).
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005, en vigueur depuis le 5 oct. 2005
+(RO 2005 4645).
+Abrogés par le ch. I de l’O du 14 sept. 2005, avec effet au 5 oct. 2005 (RO 2005 4645).
+
+3
+
+414.711
 Art. 11
+
+Haute école
 
 Objectifs fixés par la Confédération
 (art. 16, al. 1, LHES)
@@ -185,31 +222,9 @@ Objectifs fixés par la Confédération
 1 Les objectifs fixés par la Confédération sont définis dans le document annexé à la
 
 présente ordonnance.
+2 Toute révision du document en question est effectuée par le département. Elle tient
 
-11
-12
-13
-14
-15
-
-Introduit par le ch. I de l’O du 24 avril 2002 (RO 2002 1358). Abrogé par le ch. I de
-l’O du 14 sept. 2005 (RO 2005 4645).
-Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
-Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
-Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
-Abrogés par le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
-
-3
-
-414.711
-
-Haute école
-
-2 Toute révision du document en question est effectuée conjointement par le dépar-
-
-tement et par le Département fédéral de l’intérieur. Elle tient compte des grandes
-orientations définies par la Confédération en matière de politique des hautes écoles
-et de recherche.
+compte des grandes orientations définies par la Confédération en matière de politique des hautes écoles et de la recherche.17
 Art. 12
 
 Plans de développement des hautes écoles spécialisées
@@ -270,9 +285,14 @@ que la structure des dépenses et des frais.
 homogènes de relevé en ce qui concerne les listes de variables, les définitions, les
 périodicités et les délais.
 
+17
+
 4
 
-Hautes écoles spécialisées – O
+Nouvelle teneur selon le ch. I 7 de l’O du 15 juin 2012 (Réorganisation des
+départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
+
+Hautes écoles spécialisées. O
 
 Chapitre 2
 Section 1
@@ -281,15 +301,15 @@ Art. 14
 414.711
 
 Subventions fédérales
-Droit aux subventions16
-…17
-(art. 15 et art. 18, al. 2, LHES)18
+Droit aux subventions18
+…19
+(art. 15 et art. 18, al. 2, LHES)20
 
 En approuvant la création et la gestion d’une haute école spécialisée, il faut aussi
 décider quelles sont les filières d’études et les domaines de recherches de cette école
 qui ont droit aux subventions fédérales.
 
-Section 219
+Section 221
 Subventions pour les coûts d’exploitation liés à l’enseignement
 (art. 18, al. 1 et art. 19 LHES)
 
@@ -311,7 +331,7 @@ amortissements sur les investissements, pour autant que ces derniers aient été
 3 Le département peut prescrire que les frais administratifs ne sont pris en compte
 
 que jusqu’à concurrence d’une part déterminée du total des coûts d’exploitation.
-Art. 1620
+Art. 1622
 
 Calcul des subventions
 
@@ -320,21 +340,22 @@ des coûts d’exploitation des hautes écoles spécialisées pour les mêmes fi
 d’études, pour des filières d’études comparables ou selon un coût standard moyen
 fixé en commun avec les cantons. Pour assurer une meilleure comparabilité des
 coûts d’exploitation, les hautes écoles spécialisées utilisent le manuel sur le calcul
-des coûts publié par l’office.
-
-16
-17
+des coûts publié par le SEFRI.
 18
 19
 20
+21
+22
 
 Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1358).
-Abrogé par le ch. I de l’O du 24 avril 2002 (RO 2002 1358).
-Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
+Abrogé par le ch. I de l’O du 24 avril 2002, avec effet au 1er juin 2002 (RO 2002 1358).
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005, en vigueur depuis le 5 oct. 2005
+(RO 2005 4645).
 Anciennement avant l’art. 17. Nouvelle teneur selon le ch. I de l’O du 24 avril 2002,
 en vigueur depuis le 1er janv. 2003 (RO 2002 1358).
-Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005, en vigueur depuis le 5 oct. 2005
+(RO 2005 4645).
 
 5
 
@@ -342,9 +363,9 @@ Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
 
 Haute école
 
-Art. 16a21
+Art. 16a23
 
-Section 322
+Section 324
 Subventions pour la recherche appliquée et le développement
 (art. 18, al. 1, et art. 19 LHES)
 
@@ -373,7 +394,7 @@ b.
 à chacune est déterminée en fonction de sa part dans le montant total des
 fonds apportés par des tiers.
 
-Section 423
+Section 425
 Subventions pour les coûts d’exploitation des mesures de qualification
 visant la création de compétences en matière de recherche et
 de perfectionnement
@@ -383,19 +404,19 @@ Art. 16c
 1 Le département affecte au maximum 5 % des crédits ouverts aux subventions pour
 
 des mesures de qualification visant la création de compétences en matière de recherche et de perfectionnement.
-21
-22
 23
+24
+25
 
 6
 
-Abrogé par le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
+Abrogé par le ch. I de l’O du 14 sept. 2005, avec effet au 5 oct. 2005 (RO 2005 4645).
 Introduite par le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 1358).
 Introduite par le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 1358).
 
-Hautes écoles spécialisées – O
+Hautes écoles spécialisées. O
 
 414.711
 
@@ -405,7 +426,7 @@ a.
 
 la mise en place de mesures de perfectionnement didactique et méthodologique destinées aux enseignants ;
 
-b.24 l’encouragement de la relève scientifique.
+b.26 l’encouragement de la relève scientifique.
 3 Les subventions sont calculées sur la base des coûts d’exploitation de ce domaine,
 
 conformément à l’art. 15, al. 1.
@@ -413,7 +434,7 @@ conformément à l’art. 15, al. 1.
 
 compte.
 
-Section 4a25
+Section 4a27
 Subventions pour les coûts d’exploitation des mesures visant l’égalité
 effective entre les hommes et les femmes
 (art. 3, al. 5, 18, al. 1 et 19 LHES)
@@ -446,11 +467,13 @@ et les femmes.
 
 sens de l’art. 15, al. 1.
 
-24
-25
+26
+27
 
-Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
-Introduite par le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005, en vigueur depuis le 5 oct. 2005
+(RO 2005 4645).
+Introduite par le ch. I de l’O du 14 sept. 2005, en vigueur depuis le 5 oct. 2005
+(RO 2005 4645).
 
 7
 
@@ -458,7 +481,7 @@ Introduite par le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
 
 Haute école
 
-Section 526
+Section 528
 Subventions aux coûts d’exploitation pour la location d’objets
 appartenant à des tiers
 (art. 18, al. 1, et art. 19 LHES)
@@ -473,16 +496,16 @@ cofinancés en tant qu’investissement immobilier.
 base du contrat de location, sans qu’il soit tenu compte du terrain. Le cas échéant,
 les coûts déterminants pour le calcul de la subvention peuvent être limités en raison
 de l’application du forfait par unité de surface.
-3 L’office édicte des directives sur la présentation des demandes, le mode de calcul
+3 Le SEFRI édicte des directives sur la présentation des demandes, le mode de calcul
 
 et la procédure de paiement.
 
 Section 6
 
-Subventions pour les investissements27
+Subventions pour les investissements29
 (art. 18, al. 1, et art. 19 LHES)
 
-Art. 1728
+Art. 1730
 
 Conditions
 
@@ -493,21 +516,21 @@ l’espace et dont le coût est supérieur à 300 000 francs.
 2 Sont considérés comme projets de construction l’acquisition, la construction et la
 
 transformation de bâtiments, y compris leur premier équipement.
-Art. 1829
+Art. 1831
 
 Montant de la subvention pour les constructions
 
 1 Le montant de la subvention est en règle générale calculé forfaitairement sur la
 
 base du programme des locaux approuvé (forfait par unité de surface). Le département détermine les critères de calcul.
-2 L’office peut exceptionnellement déterminer le montant de la subvention en se
+2 Le SEFRI peut exceptionnellement déterminer le montant de la subvention en se
 
 fondant sur les coûts de construction à prendre en compte au vu du projet de construction et du devis.
 
-26
-27
 28
 29
+30
+31
 
 8
 
@@ -520,7 +543,7 @@ Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 1358).
 
-Hautes écoles spécialisées – O
+Hautes écoles spécialisées. O
 
 414.711
 
@@ -531,15 +554,15 @@ subventions fédérales aux constructions sont applicables.
 
 Section 7
 
-Procédure d’allocation des subventions30
+Procédure d’allocation des subventions32
 (art. 19, al. 2, LHES)
 
-Art. 1931
+Art. 1933
 
 Dépôt de la demande
 
-Les demandes de subvention fédérale doivent être soumises à l’office.
-Art. 2032
+Les demandes de subvention fédérale doivent être soumises au SEFRI.
+Art. 2034
 
 Demande de subvention pour les investissements
 
@@ -569,24 +592,23 @@ dépenses et financement prévus.
 2 Lorsqu’une haute école spécialisée demande des subventions pour un investisse-
 
 ment immobilier dont les frais prévus s’élèvent à plus de 10 millions de francs, elle
-soumet le programme des locaux à l’office, avant l’exécution des plans, en indiquant
-les dépenses annuelles subséquentes prévisibles. Après avoir examiné la demande,
-l’office invite la haute école spécialisée à lui soumettre, pour avis, l’avant-projet, le
-programme des locaux et l’évaluation des coûts. L’octroi des subventions dépend du
-projet de construction.33
+soumet le programme des locaux au SEFRI, avant l’exécution des plans, en indiquant les dépenses annuelles subséquentes prévisibles. Après avoir examiné la
+demande, le SEFRI invite la haute école spécialisée à lui soumettre, pour avis,
+l’avant-projet, le programme des locaux et l’évaluation des coûts. L’octroi des
+subventions dépend du projet de construction.35
 3 Si l’investissement immobilier ne dépasse pas 10 millions de francs, la haute école
 
-spécialisée soumet le programme des locaux à l’approbation de l’office avant
-l’élaboration des plans. Si l’office l’approuve, elle lui transmet ensuite le projet de
+spécialisée soumet le programme des locaux à l’approbation du SEFRI avant
+l’élaboration des plans. Si le SEFRI l’approuve, elle lui transmet ensuite le projet de
 construction, le programme des locaux, la description du projet et un devis.
 4 La demande de la haute école spécialisée doit être accompagnée d’un document
 
 attestant que l’organe responsable a donné son accord de principe pour le financement de sa part. Elle doit également fournir la preuve qu’il n’y a plus d’infrastructures disponibles à l’échelle régionale.
 
-30
-31
 32
 33
+34
+35
 
 Introduit par le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 1358).
@@ -594,7 +616,8 @@ Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1
 (RO 2002 1358).
 Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 1358).
-Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005, en vigueur depuis le 5 oct. 2005
+(RO 2005 4645).
 
 9
 
@@ -602,10 +625,13 @@ Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
 
 Haute école
 
-Art. 2134
+Art. 2136
 
-Chapitre 335 …
-Art. 22
+Chapitre 3
+
+…
+
+Art. 2237
 
 Chapitre 4
 Section 1
@@ -622,7 +648,7 @@ Composition
 
 de 20 membres au maximum. La Confédération, les cantons, les organisations du
 monde du travail, les milieux scientifiques et les hautes écoles spécialisées y sont
-représentés.36
+représentés.38
 2 Le Conseil fédéral désigne le président et les membres pour une période de quatre
 
 ans.
@@ -637,32 +663,34 @@ ment.
 2 Elle peut établir des contacts avec tous les organes compétents en matière de poli-
 
 tique des hautes écoles et de recherche.
-3 …37
+3 …39
 
-34
-35
 36
 37
+38
+39
 
 10
 
-Abrogé par le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
-Abrogé par le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
-Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
-Abrogé par le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
+Abrogé par le ch. I de l’O du 14 sept. 2005, avec effet au 5 oct. 2005 (RO 2005 4645).
+Abrogé par le ch. I de l’O du 14 sept. 2005, avec effet au 5 oct. 2005 (RO 2005 4645).
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005, en vigueur depuis le 5 oct. 2005
+(RO 2005 4645).
+Abrogé par le ch. I de l’O du 14 sept. 2005, avec effet au 5 oct. 2005 (RO 2005 4645).
 
-Hautes écoles spécialisées – O
+Hautes écoles spécialisées. O
 
-Section 238
+Section 240
 
 414.711
 
 Emoluments
 
-Art. 2539
+Art. 2541
 1 Les émoluments perçus pour les décisions rendues et les prestations fournies dans
 
-le domaine de l’office sont régis par l’ordonnance du 16 juin 2006 sur les émoluments de l’OFFT40.
+le domaine du secrétariat d’Etat sont régis par l’ordonnance du 16 juin 2006 sur les
+émoluments du SEFRI42.43
 2 Aucun émolument n’est perçu pour:
 
 a.
@@ -686,7 +714,7 @@ e.
 l’accréditation par le département de hautes écoles spécialisées ou de filières
 d’études (art. 17a, al. 2, LHES).
 
-Section 341
+Section 344
 Reconnaissance des agences chargées de l’examen et de l’accréditation
 des hautes écoles spécialisées et de leurs filières d’études
 Art. 25a
@@ -694,11 +722,33 @@ Le département édicte des dispositions sur la reconnaissance des agences charg
 de l’examen et de l’accréditation des hautes écoles spécialisées et de leurs filières
 d’études.
 
+40
+41
+42
+43
+44
+
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005, en vigueur depuis le 5 oct. 2005
+(RO 2005 4645).
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 16 juin 2006 sur les émoluments de
+l’OFFT, en vigueur depuis le 1er août 2006 (RO 2006 2639).
+RS 412.109.3
+Nouvelle teneur selon le ch. I 7 de l’O du 15 juin 2012 (Réorganisation des
+départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
+Introduite par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 15 mai 2007
+(RO 2007 2065).
+
+11
+
+414.711
+
+Haute école
+
 Chapitre 5
 
 Dispositions finales
 
-Art. 2642
+Art. 2645
 
 Disposition transitoire
 (art. 25, al. 1, LHES)
@@ -710,26 +760,6 @@ d’une école supérieure de cadres pour l’économie et l’administration ES
 familiale ESEF reconnues, ou qui ont obtenu dans les années 1998, 1999 ou 2000 le
 diplôme de l’Ecole hôtelière de Lausanne, peuvent demander, dès que les premiers
 diplômes décernés par les hautes écoles spécialisées auront été reconnus, que le titre
-38
-39
-40
-41
-42
-
-Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
-Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 16 juin 2006 sur les émoluments de
-l’OFFT, en vigueur depuis le 1er août 2006 (RS 412.109.3).
-RS 412.109.3
-Introduite par le ch. I de l’O du 2 mai 2007 (RO 2007 2065).
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1358).
-
-11
-
-414.711
-
-Haute école
-
 HES correspondant leur soit décerné si elles justifient d’une pratique professionnelle
 reconnue de cinq ans au minimum ou de la fréquentation d’un cours postgrade de
 niveau universitaire. Le département fixe les modalités.
@@ -746,15 +776,22 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1996.
 
-Dispositions transitoires de la modification du 14 septembre 200543
+Dispositions transitoires de la modification du 14 septembre 200546
 A
 Titres protégés
 1 Les personnes qui, avant l’entrée en vigueur de la modification du 14 septembre
 
-2005 de l’ordonnance sur les hautes écoles spécialisées, ou conformément à la disposition transitoire A dans la modification du 17 décembre 2004 de la LHES44, ont
+2005 de l’ordonnance sur les hautes écoles spécialisées, ou conformément à la disposition transitoire A dans la modification du 17 décembre 2004 de la LHES47, ont
 obtenu dans les domaines d’études selon l’art. 1, al. 1, let. a à g de la LHES un
 diplôme d’une haute école spécialisée selon l’ancien droit sont autorisées, suivant le
 domaine, à porter les titres protégés ci-après:
+
+45
+46
+47
+
+12
+
 a.
 
 ingénieur HES/Ingénieure HES;
@@ -766,6 +803,13 @@ architecte HES;
 c.
 
 chimiste HES;
+
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1358).
+RO 2005 4645
+RS 414.71 in fine
+
+Hautes écoles spécialisées. O
 
 d.
 
@@ -779,14 +823,9 @@ f.
 
 informaticien de gestion HES/Informaticienne de gestion HES;
 
-fbis.45 juriste d’entreprise HES;
+414.711
 
-43
-44
-45
-
-12
-
+fbis.48 juriste d’entreprise HES;
 g.
 
 designer HES;
@@ -798,15 +837,6 @@ conservateur-restaurateur HES/Conservatrice-restauratrice HES;
 i.
 
 infirmier diplômé HES/Infirmière diplômée HES;
-
-RO 2005 4645
-RS 414.71 in fine
-Introduite par le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er mai 2009
-(RO 2009 1499).
-
-Hautes écoles spécialisées – O
-
-414.711
 
 j.
 
@@ -836,7 +866,7 @@ médicale diplômée HES.
 2005 de l’ordonnance sur les hautes écoles spécialisées, ou conformément à la disposition transitoire A dans la modification du 17 décembre 2004 de la LHES, ont
 obtenu dans les domaines selon l’art. 1, al. 1, let. h à k de la LHES un diplôme d’une
 haute école spécialisée selon l’ancien droit sont autorisées, suivant le domaine, à
-porter les titres protégés en vertu de l’arrêté du 25 octobre 2001 du Conseil des hautes écoles spécialisées46 (annexe du R du 10 juin 1999 de la Conférence suisse des
+porter les titres protégés en vertu de l’arrêté du 25 octobre 2001 du Conseil des hautes écoles spécialisées49 (annexe du R du 10 juin 1999 de la Conférence suisse des
 directeurs cantonaux de l’instruction publique [CDIP] concernant la reconnaissance
 des diplômes cantonaux des hautes écoles spécialisées).
 3 Le titre protégé peut être assorti de la mention «diplômé» ou «diplômée». Il peut
@@ -844,19 +874,29 @@ des diplômes cantonaux des hautes écoles spécialisées).
 4 Le département protège les titres correspondant aux filières d’études autorisées à
 
 titre d’essai.
+
+48
+49
+
+Introduite par le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er mai 2009
+(RO 2009 1499).
+Non publié au RO, cet arrêté peut être obtenu auprès du SEFRI, Effingerstrasse 27,
+3003 Berne, ou consulté sur www.sefri.admin.ch.
+
+13
+
+414.711
+
+Haute école
+
 B
 Titres supplémentaires
 1 Les personnes qui, avant l’entrée en vigueur de la modification du 14 septembre
 
-2005 de l’ordonnance sur les hautes écoles spécialisées, ou conformément à la disposition transitoire A dans la modification du 17 décembre 2004 de la LHES47, ont
+2005 de l’ordonnance sur les hautes écoles spécialisées, ou conformément à la disposition transitoire A dans la modification du 17 décembre 2004 de la LHES50, ont
 obtenu un diplôme d’une haute école spécialisée selon l’ancien droit sont autorisées
 à porter, à partir du 1er janvier 2009, en plus des titres prévus par la disposition transitoire A dans la modification du 14 septembre 2005 de l’ordonnance sur les hautes
 écoles spécialisées, les titres protégés ci-après:
-
-46
-
-47
-
 a.
 
 «Bachelor of Science [nom de la HES] en [désignation de la filière d’études]
@@ -868,17 +908,6 @@ b.
 «Bachelor of Arts [nom de la HES] en [désignation de la filière d’études]
 avec orientation en [désignation de l’orientation]» (abréviation: BA [nom de
 la HES]).
-
-Non publié au RO, cet arrêté peut être obtenu auprès de l’Office fédéral de la formation
-professionnelle et de la technologie (OFFT), Effingerstrasse 27, 3003 Berne, et consulté
-sur le site www.bbt.admin.ch.
-RS 414.71 in fine
-
-13
-
-414.711
-
-Haute école
 
 2 Les hautes écoles spécialisées décident de l’attribution des titres selon l’al. 1, let. a
 et b, aux diplômes HES obtenus en vertu de l’ancien droit.
@@ -899,14 +928,25 @@ Aides financières
 1 Le crédit annuel disponible pour les aides financières prévues par la disposition C
 
 de la disposition transitoire relative à la modification du 17 décembre 2004 de la
-LHES48 est réparti comme suit:
+LHES51 est réparti comme suit:
 a.
+
+50
+51
+
+14
 
 90 % au moins des aides financières sont affectés à la couverture des frais
 d’exploitation de l’enseignement, de la recherche appliquée et du développement, et 10 % au plus à des projets de développement et de coopération
 ainsi qu’à des mesures de qualification en faveur du développement de compétences dans le domaine de la recherche;
+RS 414.71 in fine
+RS 414.71 in fine
+
+Hautes écoles spécialisées. O
 
 b.
+
+414.711
 
 les contributions à la couverture des frais d’exploitation sont réparties à parts
 égales entre les filières d’études du domaine du travail social des hautes écoles spécialisées d’une part, et entre les filières d’études des autres domaines
@@ -930,27 +970,26 @@ musique, arts de la scène et autres arts ainsi que linguistique appliquée: coe
 3 Les aides financières couvrent 20 % au plus des frais moyens d’exploitation, par
 
 domaine, de l’enseignement ainsi que de la recherche appliquée et du développement, et 40 % au plus des coûts des projets et des mesures de qualification.
-4 Les demandes d’aides financières doivent être adressées à l’office.
+4 Les demandes d’aides financières doivent être adressées au SEFRI.
 
-48
-
-14
-
-RS 414.71 in fine
-
-Hautes écoles spécialisées – O
+15
 
 414.711
-Annexe49
+
+Haute école
+
+Annexe52
 (art. 11)
 
 Objectifs fixés par la Confédération
 Les objectifs fixés par le Conseil fédéral servent à définir le développement, à
 l’échelle nationale, des hautes écoles spécialisées, au sens de l’art. 1 LHES en tenant
-compte de la politique nationale en matière de hautes écoles et de recherche50.
+compte de la politique nationale en matière de hautes écoles et de recherche53.
 
-49
-50
+52
+53
+
+16
 
 1.
 
@@ -984,17 +1023,9 @@ l’avenir. Dans ce but, ils conçoivent en commun des principes et des critère
 de subventionnement (p. ex. coût standard moyen, taille minimale d’une
 filière d’études).
 
-Nouvelle teneur selon le ch. IV de l’O du 14 sept. 2005 (RO 2005 4645).
-Voir la décision du Conseil fédéral du 17 nov. 2004 sur les buts de la réforme concernant
-le «Paysage des hautes écoles 2008». Le communiqué de presse paru à ce sujet le
-18 nov. 2004 peut être commandé à l’Office fédéral de la formation professionnelle et de
-la technologie (OFFT), Effingerstrasse 27, 3003 Berne, ou consulté sur Internet à
-l’adresse www.admin.ch.
-
-15
-
-414.711
-
-16
-
-Haute école
+Nouvelle teneur selon le ch. IV de l’O du 14 sept. 2005, en vigueur depuis le 5 oct. 2005
+(RO 2005 4645).
+Voir la D du Conseil fédéral du 17 nov. 2004 sur les buts de la réforme concernant le
+«Paysage des hautes écoles 2008». Le communiqué de presse paru à ce sujet le
+18 nov. 2004 peut être commandé auprès du SEFRI, Effingerstrasse 27, 3003 Berne, ou
+consulté sur www.sefri.admin.ch.
