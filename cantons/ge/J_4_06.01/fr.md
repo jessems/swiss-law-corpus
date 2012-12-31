@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 06.01"
 title: "Règlement d'exécution de la loi sur le revenu déterminant le droit aux prestations sociales cantonales"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/178936/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/178937/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31753"
 format: "pdf"
 ---
@@ -31,19 +31,19 @@ a) les prestations cantonales complémentaires à l'assurance-vieillesse et surv
 b) les différentes prestations d'encouragement à la formation et aux études, à l'exception de celles relevant de la loi sur les bourses et prêts d'études, du 17 décembre 2009. (5)
 Art. 2 (1) Période de référence pour les prestations catégorielles et les prestations tarifaires
 Pour les prestations catégorielles et les prestations tarifaires définies à l'article 12, lettres a et c, de la loi, le revenu déterminant est établi sur la base de la situation économique et
-personnelle du requérant deux ans avant l'année d'ouverture du droit à la prestation.
+personnelle du requérant 2 ans avant l'année d'ouverture du droit à la prestation.
 Art. 2A (1) Calcul du revenu déterminant des contribuables soumis à l'impôt au barème ordinaire
 1 En application de l'article 2, le revenu déterminant est établi sur la base des éléments retenus par l'administration fiscale cantonale pour la taxation définitive.
 2 Les montants de revenu et de fortune pris en compte pour le calcul du revenu déterminant sont ceux retenus par l'administration fiscale cantonale pour le taux d'imposition.
-Art. 3 (3) Calcul du revenu déterminant des contribuables imposés à la source
+Art. 3 (6) Calcul du revenu déterminant des contribuables imposés à la source
 Le revenu déterminant est établi sur la base du salaire brut, en application de l'article 2, multiplié par le coefficient suivant :
-a) 0,91 :
+a) 0,95 :
 1° pour les subsides de l'assurance-maladie,
 2° pour les avances versées par le service cantonal d'avance et de recouvrement des pensions alimentaires;
-b) 1,02 pour les prestations tarifaires.
-Art. 4 (3) Calcul du revenu déterminant des autres contribuables
+b) 1,04 pour les prestations tarifaires.
+Art. 4 (6) Calcul du revenu déterminant des autres contribuables
 Le revenu déterminant est établi sur la base du revenu brut fiscal, en application de l'article 2, multiplié par le coefficient suivant :
-a) 0,91 :
+a) 0,92 :
 1° pour les subsides de l'assurance-maladie,
 2° pour les avances versées par le service cantonal d'avance et de recouvrement des pensions alimentaires;
 b) 1,09 pour les prestations tarifaires.
@@ -91,12 +91,14 @@ Entrée en vigueur
 28.10.2009
 13.01.2010
 23.05.2012
+31.10.2012
 
 01.01.2008
 01.01.2009
 01.01.2010
 21.01.2010
 01.06.2012
+01.01.2013
 
 Modifications :
 1. n. : 2A; n.t. : 2, 3, 4
@@ -104,3 +106,4 @@ Modifications :
 3. n.t. : 3, 4
 4. n.t. : 6
 5. n. : 4A; n.t. : 1/b
+6. n.t. : 3, 4
