@@ -1,169 +1,834 @@
 ---
 jurisdiction: "NE"
 number: "150.30"
-title: "Loi cantonale sur la protection de la personnalité"
+title: "Convention intercantonale relative à la protection des données et à la transparence dans les cantons du Jura et de Neuchâtel"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/55768/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/214831/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10504"
 format: "pdf"
 ---
 
 150.30
-30
-septembre
-2008
 
-Loi
-sur la protection des données (LCPD)
+Convention1)
+intercantonale relative à la protection des données et à la
+transparence dans les cantons du Jura et de Neuchâtel
+(CPDT-JUNE)
+
+8 et 9
+mai
+2012
 
 Etat au
-er
-1 janvier 2012
+1er janvier 2013
 
-Le Grand Conseil de la République et Canton de Neuchâtel,
-vu l'article 11 de la Constitution de la République et Canton de Neuchâtel (Cst.
-NE), du 24 septembre 20001);
-sur la proposition du Conseil d'Etat, du 13 août 2008,
-décrète:
+La République et Canton du Jura et la République et Canton de Neuchâtel,
+vu les articles 8, lettres a, b et f, 67, 68 et 84, lettre b, de la Constitution de la
+République et Canton du Jura du 20 mars 1977;
+vu les articles 5, 11, 17, 18, 51, 56, alinéa 1, 65 et 85 de la Constitution de la
+République et Canton de Neuchâtel (Cst. NE), du 24 septembre 20002);
+considérant les liens qui les unissent et la volonté de développer ceux-ci dans
+un domaine se situant à la croisée des chemins entre la protection de la sphère
+individuelle, la transparence et l'efficacité de l'activité étatique,
+considérant que les termes désignant
+indifféremment aux femmes et aux hommes,
 
-TITRE PREMIER
-But, champ d'application et définitions
-But
+des
 
-Article premier La présente loi a pour but de protéger la personnalité et les
-droits fondamentaux des personnes qui font l’objet d’un traitement de données.
+personnes
 
+s'appliquent
+
+conviennent de ce qui suit:
+
+CHAPITRE PREMIER
+Généralités
+Buts
+
+Article premier 1La présente convention a pour but d'instaurer une législation
+et des institutions communes aux cantons du Jura et de Neuchâtel (ci-après :
+"les cantons") dans les domaines de la protection des données et de la
+transparence.
+2
+
+Elle vise à protéger la personnalité et les droits fondamentaux des personnes
+qui font l'objet d'un traitement de données personnelles.
+3
+
+Elle a également pour buts de permettre la formation autonome des opinions,
+de favoriser la participation des citoyens à la vie publique et de veiller à la
+transparence des activités des autorités.
 Champ
 d'application
 
-Art. 2 1La présente loi régit le traitement de données concernant les
-personnes physiques et morales effectué par les autorités cantonales et
-communales.
-2
+Art. 2
 
-Sont considérées comme telles:
+1
 
-a) le Grand Conseil, son bureau et les commissions qui en dépendent;
-b) le Conseil d'Etat, l'administration cantonale et les commissions qui en
-dépendent;
-c) le pouvoir judiciaire;
-d) les Conseils généraux et communaux, leurs administrations et les
-commissions qui en dépendent;
-e) les établissements et corporations de droit public cantonaux et communaux,
-leurs administrations ainsi que les commissions qui en dépendent;
-f) les personnes morales et autres organismes de droit privé dans lesquels
-une autorité détient une participation majoritaire;
-g) les personnes privées, lorsqu'elles accomplissent une tâche de droit public
-sur délégation d'une autorité;
-h) les groupements d'autorités.
-Exceptions
+La présente convention s'applique:
 
-Art. 3 1La présente loi ne s'applique pas aux délibérations du Grand Conseil
-et des Conseils généraux, ainsi que de leurs commissions.
-2
+a) aux autorités législatives, exécutives, administratives
+cantonales, et aux organes qui en dépendent;
 
-La présente loi ne s'applique pas aux procédures judiciaires, juridictionnelles
-administratives et d'arbitrage pendantes.
+et
 
-o
+judiciaires
 
-FO 2008 N 48
+b) aux communes et aux organes qui en dépendent;
+c) aux collectivités et établissements de droit public cantonaux et communaux;
+d) aux personnes physiques et morales et aux groupements de personnes de
+droit privé qui accomplissent des tâches d'intérêt public ou déléguées par une
+entité au sens des lettres a à c;
+
 1)
+
+2)
+
+Adhésion du canton de Neuchâtel par Décret du 4 septembre 2012 (FO 2012 N° 37) avec effet
+au 1er janvier 2013, promulgué par le Conseil d'Etat le 17 octobre 2012
 RSN 101
 
 1
 
 150.30
+e) aux institutions, établissements ou sociétés de droit privé ou de droit public
+cantonal dans lesquels une ou plusieurs entités au sens des lettres a à c
+disposent ensemble au moins d'une participation majoritaire, dans la mesure
+où ils accomplissent des tâches d'intérêt public.
+Portée
+
+Art. 3 1La présente convention règle les traitements de données concernant
+les personnes physiques et morales effectués par les entités mentionnées à
+l'article 2 (ci-après: "les entités").
+2
+
+Si cela est nécessaire et dans le cadre des principes de la présente convention,
+les cantons peuvent adopter des lois spéciales y dérogeant, celle-ci s'appliquant
+alors à titre de droit supplétif.
 3
 
-Le Conseil d'Etat peut exclure du champ d'application de la loi des autorités
-définies aux lettres e, f et g de l'article précédent si leur soumission à la
-présente loi porte atteinte à leur capacité de concurrence; ces autorités sont
-alors soumises aux dispositions fédérales sur la protection des données
-applicables aux personnes privées.
-Définitions
+En matière de transparence, la présente convention fixe les principes communs
+applicables. La politique d'information et ses modalités sont laissées au soin des
+cantons.
 
-Art. 4 On entend par:
-a) données personnelles (ci-après: les données), toutes les informations qui se
-rapportent à une personne identifiée ou identifiable;
-b) données sensibles, les données personnelles sur:
-1. les opinions ou activités religieuses, philosophiques, politiques ou
-syndicales,
-2. la santé, la sphère intime, l'origine ou l'ethnie;
-3. les mesures d'aide sociale;
-4. les poursuites ou sanctions pénales et administratives;
-c) profil de la personnalité, un assemblage de données qui permet d'apprécier
-les caractéristiques essentielles de la personnalité d'une personne
-physique;
-d) fichier, tout ensemble de données personnelles dont la structure permet de
-rechercher les données par personne concernée;
-e) personne concernée, la personne physique ou morale au sujet de laquelle
-des données sont traitées;
-f) maître du fichier, l’autorité qui décide du but et du contenu du fichier;
-g) traitement, toute opération relative à des données personnelles – quels que
-soient les moyens et procédés utilisés – notamment la collecte, la
-conservation, l'exploitation, la modification, la communication, l'archivage ou
-la destruction de données;
-h) communication, le fait de rendre des données personnelles accessibles, par
-exemple en autorisant leur consultation, en les transmettant ou en les
-diffusant;
-i) communication en ligne, procédure automatisée permettant à un tiers de
-disposer de données sans l’intervention de celui qui les communique;
-j) loi au sens formel, lois et décrets du Grand Conseil, réglementation
-intercantonale approuvée par le Grand Conseil et arrêtés des Conseils
-généraux.
+CHAPITRE II
+Organisation et structure
+SECTION 1: Organes compétents
+Généralités
 
-TITRE II
-Traitement de données personnelles
-CHAPITRE PREMIER
-Principes
-Légalité
+Art. 4
+
+1
+
+Sont chargés de veiller à l'application de la présente convention:
+
+a) le préposé à la protection des données et à la transparence (ci-après : "le
+préposé");
+b) la commission de la protection des données et de la transparence (ci-après:
+"la commission").
+2
+
+Ces organes s'acquittent de leurs tâches de manière autonome et disposent à
+cette fin des moyens nécessaires et, en particulier, de leur propre budget.
+3
+
+Le préposé et les membres de la commission sont soumis au secret de fonction.
+Ils peuvent en être déliés par l'exécutif cantonal concerné, lorsqu'un intérêt privé
+ou public prépondérant l'exige; lorsque les deux cantons sont touchés, le
+préposé et la commission peuvent être déliés conjointement du secret par le
+Gouvernement jurassien et le Conseil d'Etat neuchâtelois (ci-après: "les
+exécutifs cantonaux").
+Nomination et
+indépendance
+
+Art. 5 1Le préposé, ainsi que le président et les membres de la commission,
+sont nommés conjointement par les exécutifs cantonaux.
+2
+
+Ils exercent leur fonction en toute indépendance.
+
+3
+
+Ils ne peuvent exercer une autre activité que si elle est compatible avec leur
+fonction.
+Préposé
+
+Art. 6
+
+1
+
+Le préposé a son siège aux Breuleux.
 
 2
 
-Art. 5 Les autorités ne peuvent traiter des données que s’il existe une base
-légale ou si le traitement sert à l'accomplissement d'une tâche légale.
+Il est nommé pour une durée de cinq ans.
+
+3
+
+Il dispose d'un secrétariat permanent dont les exécutifs cantonaux définissent
+la dotation, le fonctionnement et le statut.
+4
+
+Les rapports de fonction du préposé sont reconduits tacitement pour une
+nouvelle période de cinq ans, à moins que les exécutifs cantonaux, au plus tard
+six mois auparavant, décident conjointement de ne pas les renouveler pour des
+motifs objectifs suffisants.
+2
 
 150.30
-Proportionnalité et
-bonne foi
+5
 
-Art. 6 1Le traitement des données doit être effectué conformément au
-principe de la proportionnalité; les autorités ne peuvent ainsi traiter des
-données que pour autant qu’elles soient nécessaires à l'accomplissement de
-leurs tâches.
+En cours de période, les exécutifs peuvent conjointement révoquer le préposé,
+s’il a violé gravement ses devoirs de fonction ou s’il a perdu durablement la
+capacité d’exercer celle-ci.
+6
+
+Le préposé peut mettre fin aux rapports de fonction moyennant un préavis de
+six mois.
+7
+
+Le taux d'occupation du préposé et son traitement sont fixés conjointement par
+les exécutifs cantonaux. Pour le surplus, son statut est régi par la législation sur
+le personnel de la fonction publique du canton siège.
+8
+
+En cas de litige, le préposé peut interjeter recours au Tribunal cantonal du
+canton siège.
+Commission
+
+Art. 7
+
+1
+
+La commission est composée de cinq membres.
+
 2
 
-Le traitement des données doit de plus être effectué conformément au
-principe de la bonne foi; les données ne doivent notamment être traitées que
-dans le but qui est indiqué lors de leur collecte, qui est prévu par une loi ou qui
-ressort des circonstances.
-Exactitude des
-données
+Elle comprend au moins un juriste et un spécialiste en informatique. Les
+cantons sont équitablement représentés en son sein.
+3
 
-Art. 7 Les autorités qui traitent des données doivent s’assurer qu’elles sont
-exactes.
+Elle a son siège à La Chaux-de-Fonds. Dans la mesure nécessaire, elle
+bénéficie de l'appui du greffe de l'autorité judiciaire neuchâteloise de première
+instance.
+4
+
+Les membres de la commission sont nommés pour une durée de cinq ans. Ils
+peuvent être reconduits dans leur fonction, sous réserve des prescriptions
+relatives à l'âge de la retraite. Ils sont rémunérés selon les modalités fixées par
+les exécutifs cantonaux.
+5
+
+La commission se réunit au moins une fois par année et, pour le surplus, selon
+les affaires à traiter.
+6
+
+Elle peut délibérer valablement en présence d'au moins trois de ses membres.
+
+SECTION 2: Attributions
+Préposé
+
+Art. 8 1Le préposé est chargé de promouvoir la protection des données et la
+transparence, en informant et sensibilisant le public et les entités au sujet des
+principes inscrits dans la présente convention.
+Il se prononce sur les projets d’actes législatifs ayant un impact sur la protection
+des données et la transparence, assiste et conseille les particuliers et les entités
+dans ces deux domaines.
+2
+
+3
+
+Il donne les avis et les conseils prévus par la présente convention, concilie les
+parties et adresse les rapports mentionnés à l'article 13.
+4
+
+En matière de protection des données, il tient en particulier le registre public
+des fichiers, surveille l'application de la présente convention, peut émettre des
+recommandations, saisir la commission et interjeter des recours.
+Commission
+
+Art. 9
+
+1
+
+La commission rend les décisions prévues par la présente convention.
+
+2
+
+Elle adresse le rapport mentionné à l'article 13.
+
+3
+
+Elle s'organise librement et peut se doter d'un règlement interne.
+
+SECTION 3: Financement
+Budgets et
+comptes
+
+3
+
+150.30
+Art. 10 1Sur propositions du préposé et de la commission, les budgets qui leur
+sont alloués annuellement sont préparés conjointement par les exécutifs
+cantonaux.
+2
+
+Dans le cadre de leur rapport annuel, le préposé et la commission présentent
+les comptes de l'exercice précédent.
+3
+
+Les procédures relatives au budget et aux comptes propres à chaque canton
+sont réservées pour le surplus.
+Clé de répartition
+
+Art. 11 1Les charges et les revenus sont répartis entre les cantons au prorata
+de leurs populations résidantes respectives au 31 décembre de l'année
+précédente.
+2
+
+Les exécutifs cantonaux peuvent, selon les circonstances, convenir d'une clef
+de répartition différente.
+Modalités
+
+Art. 12 Au surplus, les modalités financières sont réglées par les chefs de
+Département des finances des cantons.
+
+SECTION 4: Rapports
+Art. 13 1Pour chaque exercice, le préposé et la commission adressent aux
+autorités législatives et exécutives cantonales, jusqu'au 31 mars de l'année
+suivante, un rapport de leur activité.
+2
+
+Ils en assurent la publicité.
+
+3
+
+Le préposé peut en outre adresser en tout temps un rapport spécial à ces
+autorités.
+
+CHAPITRE III
+Protection des données
+SECTION 1: Dispositions générales
+Définitions
+
+Art. 14 On entend par:
+a) données personnelles (ci-après: "les données"), toutes les informations qui
+se rapportent à une personne identifiée ou identifiable;
+b) données sensibles, les données sur:
+1. les opinions ou les activités religieuses, philosophiques, politiques ou
+syndicales;
+2. la santé, la sphère intime, l'origine ou l'ethnie;
+3. les mesures d'aide sociale ou d'assistance;
+4. les poursuites ou sanctions pénales et administratives;
+c) profil de la personnalité, un assemblage de données qui permet d'apprécier
+les caractéristiques essentielles de la personnalité d'une personne physique,
+par exemple son mode de comportement et ses habitudes de consommation;
+d) fichier, tout ensemble de données dont la structure permet de rechercher les
+données par personne concernée;
+e) personne concernée, la personne physique ou morale au sujet de laquelle
+des données sont traitées;
+
+4
+
+150.30
+f) maître du fichier, l’entité qui décide du but et du contenu du fichier;
+g) traitement, toute opération relative à des données – quels que soient les
+moyens et les procédés utilisés – notamment la collecte, la conservation,
+l'exploitation, la modification, la communication, l'archivage ou la destruction
+de données;
+h) communication, le fait de rendre des données accessibles, par exemple en
+autorisant leur consultation, en les transmettant ou en les diffusant;
+i) communication en ligne, procédure automatisée permettant à un tiers de
+disposer de données sans l’intervention de celui qui les communique;
+j) loi au sens formel, les textes législatifs soumis au référendum obligatoire ou
+facultatif, ainsi que les règlements adoptés en assemblée communale.
+Restrictions au
+champ
+d'application
+
+Art. 15 Le présent chapitre ne s'applique pas:
+aux délibérations des autorités législatives cantonales et communales, ainsi qu'à
+celles de leurs commissions;
+aux procédures juridictionnelles et aux arbitrages pendants, à condition que les
+dispositions de procédure applicables assurent une protection au moins
+équivalente à celle découlant du présent chapitre;
+aux entités lorsque celles-ci traitent des données à caractère personnel en
+situation de concurrence économique, pour autant que les données à caractère
+personnel dont elles se servent soient destinées à un usage exclusivement
+interne et à une concurrence loyale.
+
+SECTION 2: Principes régissant le traitement de données personnelles
+Légalité
+
+Art. 16 Des données peuvent être traitées si une base légale le prévoit, si le
+traitement sert à l'accomplissement d'une tâche légale ou si la personne
+concernée y a consenti.
+
+Proportionnalité
+
+Art. 17 Seules peuvent être traitées les données nécessaires et propres à
+atteindre le but visé.
+
+Bonne foi et
+finalité
+
+Art. 18 1Le traitement des données doit être effectué conformément au
+principe de la bonne foi.
+2
+
+Les données ne doivent être traitées que dans le but qui est indiqué lors de leur
+collecte, qui est prévu par une base légale ou qui ressort des circonstances.
+Exactitude
+
+Art. 19 1Les données traitées doivent être exactes, conformes à la réalité et
+complètes.
+2
+
+Elles doivent être régulièrement mises à jour.
 
 Sécurité des
 données
 
-Art. 8 1Les autorités doivent s'assurer que les données sont protégées contre
+Art. 20 1Les entités doivent s'assurer que les données sont protégées contre
 un emploi abusif en prenant des mesures organisationnelles et techniques
 appropriées.
 2
 
-Les autorités veillent à l’intégrité, la disponibilité et la confidentialité des
+Les entités veillent à l'intégrité, à la disponibilité et à la confidentialité des
 données.
+
+5
+
+150.30
+SECTION 3: Répertoire et registre public des fichiers, collecte de
+données
+Répertoire
+
+Art. 21 Les maîtres de fichiers tiennent un répertoire de leurs fichiers.
+
+Registre public
+
+Art. 22 1Le préposé tient un registre public inventoriant les fichiers contenant
+des données sensibles ou des profils de la personnalité.
+2
+
+Ces fichiers lui sont annoncés par les maîtres de fichiers avant d'être
+opérationnels.
+Consultation
+
+Art. 23 Toute personne peut consulter gratuitement les répertoires et le
+registre public.
+
+SECTION 4: Collecte de données
+Art. 24 1La collecte de données et les finalités du traitement doivent être
+reconnaissables pour la personne concernée.
+2
+
+Lorsque la collecte porte sur des données sensibles ou des profils de la
+personnalité et qu'elle requiert le consentement de la personne concernée,
+celui-ci doit être exprès, libre et éclairé.
 3
 
-Le Conseil d'Etat édicte les dispositions nécessaires en matière de sécurité
-des données.
-Traitement des
-données par un
-tiers
+Si la personne interrogée a l'obligation légale de fournir un renseignement, les
+entités qui collectent les données attirent son attention sur les conséquences
+qu'entraînerait un refus de répondre ou une réponse inexacte.
 
-Art. 9 1Le traitement de données ne peut être confié à un tiers qu'aux
+SECTION 5 : Communication
+Conditions
+
+Art. 25 1Les entités ne sont en droit de communiquer des données, d'office ou
+sur requête, que si:
+a) il existe une base légale ou si l'accomplissement par le destinataire d'une
+tâche légale clairement définie l'exige;
+b) la personne concernée y a en l'espèce consenti ou a rendu ses données
+accessibles à tout un chacun et ne s'est pas opposée formellement à la
+communication au sens de l'article 36;
+c) le destinataire rend vraisemblable que la personne concernée ne refuse son
+accord ou ne s’oppose à la communication que dans le but de l’empêcher de
+se prévaloir de prétentions juridiques ou de faire valoir d’autres intérêts
+légitimes; la personne concernée sera auparavant invitée à se prononcer
+selon l'article 30;
+d) les données sont contenues dans un document officiel auquel l'accès est
+demandé selon le chapitre IV, et que la communication est justifiée par un
+intérêt public prépondérant.
+2
+
+Les entités sont en droit de communiquer sur demande le nom, le prénom,
+l’adresse et la date de naissance d’une personne même si les conditions de
+l'alinéa 1 ne sont pas remplies.
+3
+
+En outre, sur demande, d'autres données, telles l'état civil, l'origine, la
+profession, le sexe et la nationalité, la provenance et la destination d'une
+personne peuvent être communiquées lorsque le destinataire justifie d'un intérêt
+digne de protection à la communication primant celui de la personne concernée
+à ce que ces données ne soient pas communiquées.
+6
+
+150.30
+Limites
+
+Art. 26
+
+1
+
+La communication de données est refusée ou restreinte lorsque:
+
+a) un intérêt prépondérant public ou privé, en particulier de la personne
+concernée, l’exige;
+b) une base légale interdit la communication.
+2
+
+Lorsque les raisons qui justifient le refus ou la restriction ne sont que
+temporaires, la communication doit être accordée dès que ces raisons cessent
+d’exister.
+3
+
+Lorsque la communication doit être refusée, restreinte ou différée, elle peut
+néanmoins être accordée en étant assortie de charges qui sauvegardent les
+intérêts à protéger.
+L’entité doit indiquer sommairement et par écrit les motifs de sa position, de
+même que la possibilité de saisir le préposé au sens de l’article 40.
+4
+
+Communication
+transfrontière
+
+Art. 27 1Des données ne peuvent être communiquées à l’étranger que si les
+conditions requises par la législation fédérale sur la protection des données sont
+remplies.
+2
+
+Les entités informent le préposé des garanties prises en vertu de cette
+législation avant la communication de données.
+Communication en Art. 28
+ligne
+
+Si une entité en a régulièrement besoin pour l'accomplissement des
+tâches légales qui lui incombent, l'exécutif cantonal concerné peut rendre
+accessibles en ligne les données nécessaires, après consultation du préposé
+
+Communication de Art. 29 1La remise à des particuliers de listes de données est interdite, sauf
+listes
+autorisation de l'exécutif cantonal ou communal compétent.
+2
+
+Une telle autorisation ne peut être octroyée que si le requérant justifie d'un
+intérêt digne de protection, s'engage à utiliser les données transmises dans le
+but idéal pour lequel elles ont été requises et à ne pas les communiquer à des
+tiers; la remise de listes répétitives doit de plus répondre à un intérêt public.
+3
+
+La remise à des particuliers de listes de données sensibles ou de profils de la
+personnalité, de même que leur commercialisation, sont interdites, à moins
+qu’une base légale ne les justifie.
+Droit d'être
+entendu
+
+Art. 30 1Lorsque la communication de données peut porter atteinte à un intérêt
+prépondérant public ou privé, les entités ou les personnes concernées peuvent
+exercer leur droit d’être entendu.
+Lorsque l’entité ou la personne concernée entend communiquer les données
+malgré une opposition, elle doit en aviser l’opposant en indiquant sommairement
+et par écrit les motifs de sa position, de même que la possibilité de saisir le
+préposé au sens de l’article 40.
+2
+
+SECTION 6: Droits de la personne concernée
+Droit d'accès
+1. Principe
+
+Art. 31 1Toute personne peut demander au maître d’un fichier si des données
+la concernant sont traitées.
+Elle peut demander au maître du fichier qu’il lui communique:
+
+2
+
+7
+
+150.30
+a) toutes les données la concernant qui sont contenues dans le fichier, y
+compris les informations disponibles sur l’origine des données;
+b) le but du traitement, sa base légale, les catégories de données traitées, de
+participants au fichier et de destinataires des données.
+3
+
+Le maître du fichier qui fait traiter des données par un tiers demeure tenu de
+fournir les renseignements demandés.
+Nul ne peut renoncer par avance au droit d’accès.
+
+4
+
+2. Modalités
+
+Art. 32 1Sous réserve de dispositions spéciales contraires, l’accès aux
+données comprend la consultation sur place et l’obtention des données par écrit.
+2
+
+Le maître du fichier peut aussi communiquer oralement les données si le
+requérant s’en satisfait.
+3. Restrictions
+
+Art. 33
+
+L’accès aux données est refusé ou restreint lorsque:
+
+1
+
+a) un intérêt prépondérant public ou privé l’exige;
+b) une loi au sens formel le prévoit.
+2
+
+Lorsque les renseignements ne peuvent être communiqués directement à la
+personne concernée parce qu’elle en serait par trop affectée ou parce que des
+explications complémentaires sont nécessaires, le maître du fichier les transmet
+à un tiers mandaté à cet effet qui jouit de la confiance du requérant.
+Autres droits
+1. Défense en cas
+de traitement
+illicite
+
+Art. 34 Quiconque a un intérêt légitime peut requérir du maître du fichier qu’il:
+
+2. Rectification
+
+Art. 35 1Quiconque a un intérêt légitime peut demander au maître du fichier
+que les données soient:
+
+a) s’abstienne de procéder à un traitement illicite;
+b) supprime les effets d’un traitement illicite;
+c) constate le caractère illicite du traitement.
+
+a) rectifiées ou complétées;
+b) détruites, si elles sont inutiles, périmées ou contraires au droit.
+Si l’exactitude ou l’inexactitude d’une donnée ne peut être prouvée, le maître
+du fichier ajoute à la donnée la mention de son caractère litigieux.
+2
+
+3. Opposition à la
+communication
+
+Art. 36 1La personne concernée qui a un intérêt légitime peut s’opposer à ce
+que le maître du fichier communique des données déterminées.
+L’opposition peut être écartée si:
+
+2
+
+a) le maître du fichier est juridiquement tenu de communiquer les données, ou
+si;
+b) un intérêt public prépondérant exige la communication, notamment lorsque
+le défaut de communication risque de compromettre l’accomplissement des
+tâches du maître du fichier.
+3
+
+Sous réserve des cas graves et urgents, le maître du fichier sursoit à la
+communication de données jusqu’à droit connu quant à l’opposition.
+Rejet d'une
+requête
+
+8
+
+Art. 37 Lorsque le maître du fichier entend ne pas donner suite à une requête
+fondée sur les articles 31 à 36, il en informe par écrit la personne concernée
+
+150.30
+avec de brefs motifs et lui indique la possibilité de saisir le préposé pour
+conciliation.
+
+SECTION 7: Procédure
+Demande
+
+Art. 38 1Les demandes fondées sur la présente convention ne sont soumises
+à aucune exigence de forme.
+En cas de besoin, l’entité peut demander qu’elles soient formulées par écrit.
+
+2
+3
+
+Les demandes sont adressées au maître du fichier.
+
+Traitement
+
+Art. 39 L’entité traite les demandes avec diligence et rapidité.
+
+Ouverture de la
+procédure de
+conciliation
+
+Art. 40 1En cas de divergence quant à l'application du présent chapitre, le
+maître du fichier, une entité ou une personne concernée peut demander au
+préposé de tenir une séance de conciliation.
+2
+
+A cette fin, ils lui adressent une requête écrite sommairement motivée avec
+pièces à l'appui.
+Séance de
+conciliation
+
+Art. 41 1Au cours de la séance, le préposé s’efforce d’amener les parties à un
+accord.
+Si l’une des parties ne comparaît pas, la conciliation est réputée avoir échoué;
+les frais peuvent être mis à la charge de la partie défaillante.
+2
+
+3
+
+Si la conciliation aboutit, la convention conclue entre les parties est portée au
+procès-verbal.
+Saisine de la
+commission
+
+Art. 42 1Si la conciliation échoue ou si la convention au sens de l'article 41,
+alinéa 3, n'est pas exécutée, le maître du fichier, l'entité ou la personne
+concernée, ainsi que le préposé peuvent transmettre la cause pour décision à
+la commission.
+2
+
+Avant de statuer, la commission leur permet d'exercer leur droit d'être entendu.
+
+Recours
+
+Art. 43 1La décision de la commission est sujette à recours devant le Tribunal
+cantonal du canton siège de l’entité.
+2
+
+La procédure est régie par la législation sur la procédure et la juridiction
+administratives du canton concerné.
+3
+
+Le maître du fichier, l'entité ou la personne concernée, ainsi que le préposé ont
+qualité pour recourir.
+Renvoi
+
+Art. 44 Pour le surplus, la législation sur la procédure et la juridiction
+administratives du canton siège de l’entité est applicable.
+
+SECTION 8: Surveillance
+Principe
+
+Art. 45 1Le préposé surveille l’application par les entités des dispositions de la
+présente convention en matière de protection des données.
+2
+
+A cet effet, il contrôle les installations et les modalités de traitement des
+données.
+9
+
+150.30
+Le préposé agit d’office, sur demande d’une personne concernée, du maître du
+fichier ou d’une entité.
+3
+
+Dans l’accomplissement de ses tâches, le préposé a un pouvoir d’investigation
+complet; le secret de fonction et le secret professionnel ne peuvent lui être
+opposés.
+4
+
+5
+
+Les entités et personnes concernées sont tenues de collaborer.
+
+Procédure
+
+Art. 46 1S’il apparaît qu’il y a violation ou risque de violation de prescriptions
+sur la protection des données, le préposé demande au maître du fichier d’y
+remédier. En tant que besoin, il prend des mesures provisoires tendant à
+protéger les personnes concernées.
+S’il n’est pas donné suite à sa demande, il émet une recommandation à
+l’attention du maître du fichier et en informe l’entité dont dépend ce dernier.
+2
+
+Si cette recommandation est rejetée ou n’est pas suivie, le préposé peut porter
+l’affaire pour décision auprès de la commission.
+3
+
+4
+
+Le préposé, le maître de fichier et l'entité concernée ont qualité pour recourir
+contre la décision de la commission.
+5
+
+Pour le surplus, la législation sur la procédure et la juridiction administratives
+du canton siège de l’entité est applicable.
+
+SECTION 9: Vidéosurveillance
+Principe
+
+Art. 47 Les entités peuvent installer un système de vidéosurveillance aux
+conditions suivantes:
+a) l'installation constitue le moyen le plus adéquat pour atteindre le but poursuivi
+et;
+b) elle est prévue expressément dans une base légale.
+
+Consultation du
+préposé
+
+Art. 48 L'entité qui envisage d'installer un système de vidéosurveillance doit au
+préalable consulter le préposé.
+
+Contenu des
+bases légales
+
+Art. 49 La base légale fondant la vidéosurveillance contient au moins :
+a) l'entité responsable;
+b) le but poursuivi;
+c) la durée de conservation des données;
+d) les mesures organisationnelles et techniques propres à assurer l'intégrité, la
+disponibilité et la confidentialité des données;
+e) l'organe auprès duquel la personne concernée peut faire valoir ses droits au
+sens de la section VI;
+f) le cercle des personnes autorisées à consulter les données.
+
+Conservation des
+données
+
+Art. 50
+
+1
+
+La durée de conservation des données est en principe de 96 heures.
+
+2
+
+Si le but de l'installation le rend nécessaire, la durée de conservation peut être
+plus longue, mais au maximum de quatre mois.
+Information
+
+10
+
+Art. 51 L'existence de l'installation doit être rendue visible, avec indication de
+la base légale sur laquelle elle se fonde, ainsi que de l'entité responsable.
+
+150.30
+SECTION 10: Autres cas particuliers (recherche, planification et
+statistique)
+Archivage et
+destruction
+
+Art. 52 Les données dont le maître du fichier n’a plus besoin et qui ne doivent
+pas être conservées à titre de preuve ou par mesure de sûreté sont traitées
+conformément à la législation cantonale concernée relative aux archives.
+
+Recherche,
+planification et
+statistique
+
+Art. 53 1Les entités sont en droit de traiter les données à des fins de recherche,
+de planification et de statistique, indépendamment du but pour lesquels ces
+données ont été collectées, aux conditions suivantes:
+a) le destinataire ne communique des données à des tiers qu’avec le
+consentement de l’entité qui les lui a transmises;
+b) les résultats sont publiés sous une forme ne permettant pas d’identifier les
+personnes concernées.
+2
+
+Si nécessaire, et dans la mesure où le but du traitement le permet, les données
+sont rendues anonymes.
+Traitement sur
+mandat
+
+Art. 54 1Le traitement de données ne peut être confié à un tiers qu’aux
 conditions suivantes:
 a) une base légale ou une convention avec le tiers le prévoit;
 b) le mandant ne peut confier que des traitements qu’il est lui-même en droit
@@ -174,857 +839,457 @@ d) la sécurité des données est assurée.
 
 Le mandant demeure responsable de la protection des données; il veille
 notamment à ce que ne soient pas effectués des traitements autres que ceux
-qu'il a confiés.
+qu’il a confiés.
 3
 
-Le tiers est tenu d'autoriser les autorités à effectuer ou à faire effectuer des
-contrôles.
+Le tiers est assujetti aux mêmes contrôles que le mandant.
 
-CHAPITRE 2
-Inventaire des fichiers et collecte de données
-Inventaire des
-fichiers:
-1. Répertoire
-
-Art. 10
-
-1
-
-Les maîtres de fichiers tiennent un répertoire de leurs fichiers.
-
-2
-
-Toute personne peut consulter gratuitement ce répertoire.
-
-3
-
-Le Conseil d'Etat règle les modalités et le contenu du répertoire.
-
-2. Déclaration
-
-Art. 11 1Les autorités mentionnées à l'article 2, alinéa 2, lettres a à d, sont en
-outre tenues de déclarer au préposé cantonal à la gestion de l'information (ciaprès: le préposé) leurs fichiers qui contiennent des données sensibles ou des
-profils de la personnalité.
-2
-
-La déclaration est faite par le maître du fichier avant que le fichier soit
-opérationnel.
-
-3
-
-150.30
-3
-
-Le Conseil d'Etat règle les modalités et le contenu des déclarations de
-fichiers.
-3. Registre public
-
-Art. 12
-
-1
-
-Le préposé tient un registre public des fichiers déclarés.
-
-2
-
-Toute personne peut consulter gratuitement le registre.
-
-3
-
-La liste des fichiers enregistrés fait l'objet d'une publication dans la Feuille
-officielle.
-4
-
-Le Conseil d'Etat règle les modalités de la tenue et de la publication du
-registre.
-Collecte de
-données
-
-Art. 13 1La collecte de données et les finalités du traitement doivent être
-reconnaissables pour la personne concernée.
-2
-
-Lorsque son consentement est requis pour justifier le traitement de données
-la concernant, la personne concernée ne consent valablement que si elle
-exprime sa volonté librement et après avoir été dûment informée. Lorsqu’il
-s’agit de données sensibles et de profils de la personnalité, son consentement
-doit être au surplus explicite.
-3
-
-Si la personne interrogée a l'obligation légale de fournir un renseignement, les
-autorités qui collectent les données attirent son attention sur les conséquences
-qu'entraînerait un refus de répondre ou une réponse inexacte.
-
-CHAPITRE 3
-Communication
-Conditions
-
-Art. 14
-
-1
-
-Les autorités ne sont en droit de communiquer des données que si:
-
-a) il existe une base légale ou si l'accomplissement par le destinataire d'une
-tâche légale clairement définie dans une loi au sens formel l'exige;
-b) la personne concernée y a en l'espèce consenti ou a rendu ses données
-accessibles à tout un chacun et ne s'est pas opposée formellement à la
-communication au sens de l'article 32;
-c) le ou la destinataire rend vraisemblable que la personne concernée ne
-refuse son accord ou ne s’oppose à la communication que dans le but de
-l’empêcher de se prévaloir de prétentions juridiques ou de faire valoir
-d’autres intérêts légitimes; la personne concernée sera auparavant invitée à
-se prononcer selon l'article 22;
-d) les données sont contenues dans un document officiel auquel l'accès est
-demandé selon la législation cantonale sur la transparence, et que la
-communication est justifiée par un intérêt public prépondérant; la procédure
-d'accès est réglée par la loi sur la transparence.
-2
-
-Les autorités sont en droit de communiquer sur demande le nom, le prénom,
-l’adresse et la date de naissance d’une personne même si les conditions de
-l'alinéa 1 ne sont pas remplies.
-3
-
-En outre, sur demande, l'état civil, l'origine, la profession, le sexe et la
-nationalité, la provenance et la destination d'une personne peuvent être
-communiqués lorsque le ou la destinataire justifie d'un intérêt digne de
-protection à la communication primant celui de la personne concernée à ce
-que ces données ne soient pas communiquées.
-
-4
-
-150.30
-Modalités
-
-Art. 15 1Sous réserve de dispositions spéciales contraires, la communication
-de données comprend la consultation sur place et l'obtention des données par
-écrit.
-2
-
-L'autorité peut aussi communiquer oralement les données si la requérante ou
-le requérant s'en satisfait.
-Communication
-transfrontière
-
-Art. 16 1Des données personnelles ne peuvent être communiquées à
-l’étranger que si les conditions requises par l’article 6 de la loi fédérale sur la
-protection des données (LPD), du 19 juin 19922), sont remplies.
-2
-
-L’autorité informe le préposé des garanties prises en vertu de l’article 6, alinéa
-2, lettre a, LPD avant la communication de données.
-Communication en Art. 17 1Des
-ligne:
-autorités.
-1. Autorités
-
-données peuvent être rendues accessibles en ligne entre
-
-2
-
-Les données sensibles ou les profils de la personnalité ne peuvent être
-rendus accessibles en ligne que si une loi au sens formel ou un arrêté du
-Conseil d’Etat le prévoit expressément.
-2. Particuliers
-
-Art. 18 1Des données peuvent être rendues accessibles en ligne à des
-particuliers si une loi au sens formel ou un arrêté du Conseil d'Etat le prévoit
-expressément.
-2
-
-Les données sensibles ou les profils de la personnalité ne peuvent être
-rendus accessibles en ligne à des particuliers que si une loi au sens formel le
-prévoit expressément.
-Listes:
-1. Conditions
-
-Art. 19 1La remise à des particuliers de listes de données est interdite, sauf
-autorisation du Conseil d’Etat.
-2
-
-Un comité interrégional ou intercommunal, ainsi qu’un Conseil communal
-peuvent autoriser une telle communication lorsque les données requises
-proviennent d’un fichier dont ils sont les maîtres.
-3
-
-Celui qui requiert une liste doit justifier d'un intérêt digne de protection et
-utiliser les données transmises dans un but idéal; la remise de listes répétitives
-doit de plus répondre à un intérêt public.
-4
-
-La remise à des particuliers de listes de données sensibles ou de profils de la
-personnalité, de même que leur commercialisation, sont interdites, à moins
-qu’une base légale ne les justifie.
-2. Obligations
-
-Art. 20 1Les données transmises ne peuvent être utilisées que dans le but
-pour lequel la communication a été autorisée.
-2
-
-Il est interdit de retransmettre ces données à des tiers.
-
-Limites
-
-Art. 21
-
-1
-
-La communication de données est refusée ou restreinte lorsque:
-
-a) un intérêt prépondérant public ou privé, en particulier de la personne
-concernée, l'exige;
-b) une base légale interdit la communication;
-2)
-
-RS 235.1
-
-5
-
-150.30
-c) la communication exige un travail manifestement disproportionné de
-l'autorité.
-2
-
-Lorsque les raisons qui justifient le refus ou la restriction ne sont que
-temporaires, la communication doit être accordée dès que ces raisons cessent
-d'exister.
-3
-
-Lorsque la communication doit être refusée, restreinte ou différée, elle peut
-néanmoins être accordée en étant assortie de charges qui sauvegardent les
-intérêts à protéger.
-4
-
-L'autorité doit indiquer sommairement et par écrit les motifs de sa décision, de
-même que la possibilité de saisir le préposé selon l'article 37.
-Consultation
-
-Art. 22 1Lorsque la communication de données peut porter atteinte à un
-intérêt prépondérant public ou privé, les autorités ou les personnes concernées
-sont consultées.
-2
-
-Elles peuvent indiquer par écrit leur éventuelle opposition à la communication
-des données dans un délai de dix jours dès la consultation.
-3
-
-Lorsque l'autorité entend communiquer les données malgré une opposition,
-elle doit en aviser l'opposant en indiquant sommairement et par écrit les motifs
-de sa décision, de même que la possibilité de saisir le préposé selon l'article
-37.
-4
-
-Durant la procédure d'opposition, l'autorité ne communique pas les données.
-
-Gratuité et
-émolument
-
-Art. 23 1Sous réserve de dispositions spéciales contraires, la communication
-de données est gratuite.
-2
-
-Un émolument est perçu lorsque des copies sont émises ou que la
-communication de données nécessite un travail d’une certaine importance.
-3
-
-Un émolument peut être perçu en cas de renouvellement abusif d'une
-demande.
-4
-
-La communication de listes de données peut être soumise à émolument.
-
-5
-
-Le paiement d’un émolument peut être perçu par avance.
-
-6
-
-Le Conseil d'Etat fixe le tarif des émoluments.
-
-CHAPITRE 4
-Archivage et destruction
-Principe
-
-Art. 243) 1Conformément à la loi sur l’archivage (LArch), du 22 février 20114),
-les autorités proposent à l’office des archives de l'Etat de reprendre toutes les
-données dont elles n'ont plus besoin.
-2
-
-Les autorités détruisent les données que l’office des archives de l'Etat ne
-reprend pas, à moins que celles-ci:
-a) ne soient rendues anonymes;
-b) ne doivent être conservées à titre de preuve ou par mesure de sûreté.
-
-3)
-
-4)
-
-6
-
-Teneur selon L du 22 février 2011 (RSN 442.20; FO 2011 N° 10) avec effet au 1
-2012
-RSN 442.20
-
-er
-
-janvier
-
-150.30
-CHAPITRE 5
-Recherche, planification et statistique
-Principe
-
-Art. 25 Les autorités sont en droit de traiter des données à des fins de
-recherche, de planification et de statistique, indépendamment du but pour
-lequel ces données ont été collectées, aux conditions suivantes:
-a) les données sont rendues anonymes dès que le but du traitement le permet;
-b) le ou la destinataire ne communique les données à des tiers qu’avec le
-consentement de l’autorité qui les lui a transmises;
-c) les résultats du traitement sont publiés sous une forme ne permettant pas
-d’identifier les personnes concernées.
-
-TITRE III
-Droits de la personne concernée
-CHAPITRE PREMIER
-Droit d'accès
-Principe
-
-Art. 26 1Toute personne peut demander au maître d’un fichier si des données
-la concernant sont traitées.
-2
-
-Elle peut demander au maître du fichier qu'il lui communique:
-
-a) toutes les données la concernant qui sont contenues dans le fichier, y
-compris les informations disponibles sur l'origine des données;
-b) le but du traitement, sa base légale, les catégories de données traitées, de
-participants au fichier et de destinataires des données.
-3
-
-Le maître du fichier qui fait traiter des données par un tiers demeure tenu de
-fournir les renseignements demandés.
-4
-
-Nul ne peut renoncer par avance au droit d'accès.
-
-Modalités
-
-Art. 27 1Sous réserve de dispositions spéciales contraires, l'accès aux
-données comprend la consultation sur place et l'obtention des données par
-écrit.
-2
-
-Le maître du fichier peut aussi communiquer oralement les données si la
-requérante ou le requérant s'en satisfait.
-Limites
-
-Art. 28
-
-1
-
-L'accès aux données est refusé ou restreint lorsque:
-
-a) un intérêt prépondérant public ou privé l'exige;
-b) une loi au sens formel le prévoit.
-2
-
-Lorsque les raisons qui justifient le refus ou la restriction ne sont que
-temporaires, l'accès doit être accordé dès que ces raisons cessent d'exister.
-3
-
-L'autorité doit indiquer sommairement et par écrit les motifs de sa décision, de
-même que la possibilité de saisir le préposé selon l'article 37.
-Gratuité et
-émolument
-
-Art. 29 1Sous réserve de dispositions spéciales contraires, l'accès aux
-données est gratuit.
-
-7
-
-150.30
-2
-
-Un émolument est perçu lorsque l'accès aux données nécessite un travail
-d’une certaine importance.
-3
-
-Un émolument peut être perçu en cas de renouvellement abusif d'une
-demande.
-4
-
-Lorsqu’un émolument est requis, il peut être perçu par avance.
-
-5
-
-Le Conseil d'Etat fixe le tarif des émoluments.
-
-CHAPITRE 2
-Autres droits
-Traitement illicite
-
-Art. 30 Quiconque a un intérêt légitime peut requérir du maître du fichier qu’il:
-a) s’abstienne de procéder à un traitement illicite;
-b) supprime les effets d’un traitement illicite;
-c) constate le caractère illicite du traitement.
-
-Rectification
-
-Art. 31 1Quiconque a un intérêt légitime peut exiger du maître du fichier que
-les données soient:
-a) rectifiées ou complétées, si elles sont inexactes;
-b) détruites, si elles sont inutiles, périmées ou contraires au droit.
-2
-
-Si ni l’exactitude, ni l’inexactitude d’une donnée personnelle ne peut être
-prouvée, le maître du fichier ajoute à la donnée la mention de son caractère
-litigieux.
-Opposition à la
-communication
-
-Art. 32 1La personne concernée qui rend vraisemblable un intérêt légitime
-peut s’opposer à ce que le maître du fichier communique des données
-personnelles déterminées.
-2
-
-L'opposition est écartée si:
-
-a) le maître du fichier est juridiquement tenu de communiquer les données, ou
-si
-b) un intérêt public prépondérant exige la communication, notamment lorsque
-le défaut de communication risque de compromettre l’accomplissement des
-tâches du maître du fichier.
-3
-
-Durant la procédure d'opposition, l'autorité ne communique pas le document.
-
-Publication et
-communication
-
-Art. 33 Le demandeur peut, s’il a un intérêt légitime, requérir du maître du
-fichier qu’il publie ou communique à des tiers les décisions prises en
-application des articles 31 et 32.
-
-Procédure
-
-Art. 34 Lorsque le maître du fichier ne donne pas suite à une demande
-fondée sur les articles 30 à 33, il doit indiquer sommairement et par écrit les
-motifs de sa décision, de même que la possibilité de saisir le préposé selon
-l'article 37.
-
-CHAPITRE 3
-Procédure
-
-8
-
-150.30
-Demande
-
-Art. 35 1Les demandes fondées sur la présente loi ne sont soumises à
-aucune exigence de forme; cependant, en cas de besoin, l'autorité peut
-demander qu'elles soient formulées par écrit.
-2
-
-Les demandes sont adressées au maître du fichier.
-
-Traitement
-
-Art. 36 L'autorité traite les demandes avec diligence et rapidité.
-
-Procédure:
-1. Saisine
-
-Art. 37 1Sous réserve des décisions rendues par le Conseil d'Etat et le Grand
-Conseil, lorsque l'autorité rend une décision fondée sur la présente loi, le
-préposé peut être saisi par une requête sommairement motivée, avec pièces à
-l'appui.
-2
-
-Le préposé doit être saisi dans les trente jours qui suivent la notification de la
-décision attaquée.
-2. Citation
-
-Art. 38 1Aussitôt qu'il est saisi de la requête, le préposé la notifie à l'autorité
-et, le cas échéant, à l’opposant à la communication ou au demandeur de
-données.
-2
-
-Il assigne les parties à une audience de conciliation et les invite à produire
-toutes les pièces dont elles entendent faire état; il peut prendre les mesures
-provisionnelles prévues par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19795).
-3
-
-Si elles l'estiment nécessaire, les parties requises peuvent produire, au plus
-tard à l'audience, une réponse écrite à la requête.
-3. Audience et
-décision
-
-Art. 39
-
-1
-
-A l'audience, le préposé s'efforce d'amener les parties à un accord.
-
-2
-
-Si l'une des parties ne comparaît pas, la conciliation est réputée avoir échoué;
-les frais d'audience peuvent être mis à la charge de la partie défaillante.
-3
-
-Si la conciliation aboutit, il en est fait mention au procès-verbal qui vaut
-décision définitive et exécutoire.
-4
-
-Si la conciliation n'aboutit pas, le préposé rend une décision.
-
-4. Gratuité et
-émolument
-
-Art. 40
-
-1
-
-La procédure est gratuite.
-
-2
-
-Un émolument peut être perçu en cas de renouvellement abusif d’une
-demande.
-3
-
-Le Conseil d'Etat fixe le tarif des émoluments.
-
-Recours
-
-Art. 416) 1La décision du préposé est sujette à recours auprès du Tribunal
-cantonal.
-2
-
-Le recours contre les décisions où la cour compétente du Tribunal cantonal
-est elle-même partie pour ses propres données est du ressort de la Cour civile
-du Tribunal cantonal.
-3
-
-La procédure de recours est régie par la LPJA.
-
-4
-
-L'autorité dont la décision a été rejetée par le préposé peut recourir au
-Tribunal cantonal, puis au Tribunal fédéral dans les limites du droit fédéral.
-5)
-6)
-
-RSN 152.130
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-
-9
-
-150.30
-TITRE IV
-Préposé cantonal à la gestion de l'information
-Nomination et
-statut:
-1. Principe
-
-Art. 42
-
-1
-
-Le préposé est nommé par le Conseil d'Etat.
-
-2
-
-Il s’acquitte de ses tâches de manière autonome et est rattaché
-administrativement à la chancellerie d’Etat.
-3
-
-Pour le surplus, le statut du préposé est régi par la loi sur le statut de la
-fonction publique, du 28 juin 19957).
-2. Ressources
-humaines
-
-Art. 43 1Le préposé dispose des moyens nécessaires à l’accomplissement de
-ses tâches.
-2
-
-Il dispose d’un secrétariat permanent.
-1
-
-3. Budget et
-comptes
-
-Art. 44
-
-Compétences:
-1. Principe
-
-Art. 45 1Le préposé est chargé de promouvoir la protection des données au
-sein des autorités, de tenir le registre public des fichiers déclarés, de rendre
-les décisions et donner les avis prévus par la présente loi, ainsi que de
-surveiller l'application de la législation relative à la protection des données.
-
-Le préposé dispose de son propre budget.
-
-2
-
-Il présente au Conseil d’Etat son budget et ses comptes.
-
-2
-
-Il assume les tâches qui lui sont conférées par la loi sur la transparence des
-activités étatiques (LTAE), du 28 juin 20068).
-3
-
-Chaque année, le préposé adresse au Grand Conseil, par le biais de la
-commission de gestion et des finances, et au Conseil d'Etat un rapport sur ses
-activités et en assure la publicité. Il peut en outre leur adresser en tout temps,
-d'office ou sur demande, un rapport spécial.
-2. Droit de
-consultation
-
-Art. 46 1Dans l'accomplissement de ses tâches, le préposé a le droit
-d'accéder en tout temps aux locaux où se trouvent des fichiers, de se faire
-présenter les fichiers et les traitements de données, d'interroger le personnel,
-ainsi que de demander des renseignements et des pièces.
-2
-
-Le secret de fonction et le secret professionnel ne peuvent lui être opposés.
-
-3
-
-Le préposé peut recourir à des experts lorsque des connaissances spéciales
-ou techniques spécifiques sont requises.
-3. Promotion de la Art. 47 Le préposé:
-protection des
-données et avis a) informe le public sur les principes de la présente loi;
-
-b) sensibilise les autorités aux exigences de la protection des données;
-c) se prononce sur les projets d'actes législatifs ayant un impact sur la
-protection des données, en particulier ceux prévoyant l’installation de
-systèmes de vidéosurveillance;
-d) assiste et conseille les particuliers et les autorités en matière de protection
-des données.
-7)
-8)
-
-10
-
-RSN 152.510
-RSN 150.50
-
-150.30
-4. Surveillance:
-a) principe
-
-Art. 48 1Le préposé surveille l'application par les autorités de la législation
-relative à la protection des données.
-2
-
-A cet effet, il contrôle les installations et les modalités de traitement des
-données.
-3
-
-Aucune surveillance ne peut être exercée sur le Conseil d’Etat et sur le Grand
-Conseil.
-b) procédure
-
-Art. 49 1S’il apparaît qu’il y a violation ou risque de violation de prescriptions
-sur la protection des données, le préposé demande au maître du fichier d’y
-remédier.
-2
-
-S’il n’est pas donné suite à sa demande, il émet une recommandation à
-l’attention du maître du fichier et en informe l’autorité cantonale ou communale
-dont dépend ce dernier.
-3
-
-Si cette recommandation est rejetée ou n’est pas suivie, le préposé peut
-porter l’affaire pour décision auprès de l’autorité cantonale ou communale
-compétente.
-4
-
-Il a qualité pour recourir contre cette décision et celle des instances
-supérieures.
-5
-
-La procédure de recours est régie par la LPJA.
-
-c) émoluments
-
-Art. 50 1Le préposé peut percevoir des émoluments auprès des autorités
-concernées, pour les prestations qu’il accomplit dans le cadre de ses activités
-de surveillance.
-2
-
-Le Conseil d’Etat détermine les prestations soumises à émolument et en fixe
-les modalités de perception, ainsi que les tarifs.
-
-TITRE V
-Conséquences en cas de violation de la loi
+SECTION 11: Conséquences en cas de violation de la convention
 Violation du devoir
 de discrétion
 
-Art. 51 1Sous réserve de dispositions spéciales du droit fédéral ou cantonal,
-celui qui, intentionnellement, aura révélé d'une manière illicite des données
-personnelles sensibles et secrètes ou des profils de la personnalité, dont il a
-eu connaissance dans l'exercice de sa fonction au sein d'une autorité, lors de
-sa formation ou dans le cadre d’activités qu’il exerce pour le compte d’une
-autorité sera puni de l'amende.
+Art. 55 1Sous réserve de dispositions spéciales du droit fédéral ou cantonal,
+celui qui, intentionnellement, aura révélé d’une manière illicite des données
+sensibles et secrètes ou des profils de la personnalité, dont il a eu connaissance
+dans l’exercice de sa fonction au sein d’une entité, lors de sa formation ou dans
+le cadre d’activités qu’il exerce pour le compte d’une telle entité, sera puni de
+l’amende.
 2
 
 La révélation demeure punissable alors même que les rapports de service ou
 la formation ont pris fin.
 Responsabilité
-civile
 
-Art. 52 La responsabilité civile de l'autorité est régie par le droit cantonal sur
-la responsabilité des collectivités publiques et de leurs agents.
+Art. 56 1Les entités répondent de tout préjudice qu’un traitement illicite de
+données a causé à une personne concernée ou à un tiers.
+2
 
-TITRE VI
-Dispositions transitoires et finales
-Droit transitoire:
-1. Répertoire et
-déclaration
+Pour le surplus, les dispositions légales relatives à la responsabilité propres à
+chaque canton sont applicables.
 
-Art. 53 1Pour les fichiers existants lors de l'entrée en vigueur de la présente
-loi, le répertoire de fichiers prévu à l'article 10 est constitué dans un délai de
-quatre ans.
 11
 
 150.30
+3
+
+En cas de préjudice causé par le préposé ou la commission, les cantons en
+répondent conjointement selon la clé de répartition de l'article 11. L’action
+récursoire et les modalités sont régies par le droit du canton siège.
+
+CHAPITRE IV
+Transparence
+SECTION 1: Information du public
+Principe
+
+Art. 57 1Les entités communiquent régulièrement et spontanément des
+informations sur leurs activités et leurs projets, à moins qu'un intérêt
+prépondérant public ou privé ne s'y oppose.
 2
 
-Les fichiers existants soumis à déclaration au sens de l'article 11 sont
-déclarés au préposé dans le même délai.
-2. Bases légales
-
-Art. 54 Pour les fichiers existants lors de l'entrée en vigueur de la présente
-loi, les bases légales requises par les articles 5, 17, alinéa 2, et 18, alinéa 1,
-sont créées ou adaptées dans un délai de cinq ans.
-
-3. Sécurité des
-données
-
-Art. 55 Pour les fichiers existants lors de l'entrée en vigueur de la présente
-loi, les mesures organisationnelles et techniques appropriées au sens de
-l'article 8 sont mises en place dans un délai de trois ans.
-
-Exécution
-
-Art. 56 Le Conseil d'Etat édicte les dispositions d'exécution.
-
-Modification du
-droit antérieur
-
-Art. 57 La modification du droit en vigueur est réglée en annexe.
-
-Abrogation
-
-Art. 58 La loi cantonale sur la protection de la personnalité (LCPP), du
-14 décembre 19829), est abrogée.
-
-Publication et
-entrée en vigueur
-
-Art. 59
-
-1
-
-La présente loi est soumise au référendum facultatif.
-
-2
-
-Elle entre en vigueur le 1er décembre 2008.
+Elles donnent l'information de manière exacte, complète, claire et rapide.
 
 3
 
-Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+Elles en assurent la diffusion par des voies appropriées compte tenu de
+l’importance de l’information.
+4
 
-Loi promulguée par le Conseil d'Etat le 12 novembre 2008.
+L'information portant sur une décision prise à huis clos est donnée de manière
+adéquate et respectueuse des intérêts ayant justifié le huis clos.
+Médias
 
-9)
+Art. 58 1Les entités informent, en règle générale, par l'intermédiaire des
+médias, qu'elles considèrent comme des partenaires privilégiés.
+2
+
+Elles prennent en compte, dans la mesure du possible, les besoins et les
+contraintes des différents médias.
+Technologies
+modernes
+
+Art. 59 Selon les moyens dont elles disposent, les entités mettent à disposition
+du public, par le biais des technologies modernes d'information et de
+communication, les informations qu'elles ont transmises aux médias et d'autres
+documents jugés importants.
+
+Législatifs
+cantonaux
+
+Art. 60 1Les objets portés à l'ordre du jour des législatifs cantonaux, ainsi que
+les dates, heures et lieux des sessions, sont portés à la connaissance du public.
+2
+
+Les documents destinés aux délibérations du plénum sont rendus publics
+lorsqu'ils sont remis aux parlementaires.
+3
+
+Les débats du législatif sont consignés rapidement par écrit et rendus
+accessibles au public.
+Sont réservés les cas où un intérêt prépondérant public ou privé s’oppose à la
+diffusion.
+4
+
+Exécutifs
+cantonaux
+
+Art. 61 1Les exécutifs cantonaux donnent une information régulière et suivie
+sur les objets qu'ils traitent, les décisions qu'ils prennent, les travaux importants
+de leur administration, de même que sur les intentions et projets de nature à
+intéresser le public.
+2
+
+Ils rendent publics les documents indispensables à la compréhension de leurs
+décisions, à moins qu'un intérêt public ou privé prépondérant ne s'y oppose.
+3
+
+Ils règlementent les modalités de l'information relative à l'activité de
+l'administration et des commissions cantonales.
 
 12
 
-RLN XI 472
-
 150.30
-Annexe
-(art. 57)
-Les actes législatifs ci-après sont modifiés comme suit:
-Loi sur le contrôle des habitants (LCdH), du 3 février 199810)
-Art. 3111)
-Art. 3512)
-Loi sur la transparence des activités étatiques (LTAE) 13)
-Art. 29, al. 314)
-Art. 3015)
-Art. 31, al. 3bis (nouveau)16)
-Titre précédant l'art. 3617)
-Art. 3618)
-Art. 36a (nouveau)19)
-Art. 36b (nouveau)20)
-Art. 36c (nouveau)21)
-Art. 36d (nouveau)22)
-Art. 36e (nouveau)23)
-Art. 36f (nouveau)24)
-Art. 36g (nouveau)25)
-Art. 36h (nouveau)26)
-Loi cantonale sur les marchés publics (LCMP), du 23 mars 199927)
-Art. 6a, al. 228)
+Autorités
+judiciaires
+1. Principes
 
-10)
+Art. 62 1Les autorités judiciaires informent le public de leurs activités
+juridictionnelles et administratives de nature à l'intéresser.
+2
 
-RSN 132.0
-Texte inséré dans ladite L
-12)
-Texte inséré dans ladite L
-13)
-RSN 150.50
-14)
-Texte inséré dans ladite L
-15)
-Texte inséré dans ladite L
-16)
-Texte inséré dans ladite L
-17)
-Texte inséré dans ladite L
-18)
-Texte inséré dans ladite L
-19)
-Texte inséré dans ladite L
-20)
-Texte inséré dans ladite L
-21)
-Texte inséré dans ladite L
-22)
-Texte inséré dans ladite L
-23)
-Texte inséré dans ladite L
-24)
-Texte inséré dans ladite L
-25)
-Texte inséré dans ladite L
-26)
-Texte inséré dans ladite L
-27)
-RSN 601.72
-28)
-Texte inséré dans ladite L
-11)
+Le Tribunal cantonal de chaque canton peut édicter un règlement relatif aux
+modalités de l'information.
+2. Procédures en
+cours
+
+Art. 63 1Les autorités judiciaires communiquent des informations sur les
+procédures en cours dans la mesure où l'intérêt public l'exige, notamment:
+a) lorsque la collaboration du public est nécessaire pour élucider un crime ou un
+délit;
+b) en raison de la gravité particulière, du caractère ou de la notoriété d'une
+affaire;
+c) lorsque la nécessité s'impose de prévenir ou de corriger des informations
+erronées de nature à inquiéter l'opinion publique;
+d) lorsque la mise en garde du public ou sa protection le requiert.
+2
+
+En informant, les autorités judiciaires veillent au respect des intérêts légitimes
+des parties ou des tiers, de même qu'au respect de la présomption d'innocence,
+et tiennent compte des intérêts de l'enquête.
+3
+
+Les règles particulières en matière de procédure sont réservées.
+
+3. Relations avec
+les médias
+
+Art. 64 Dans les limites de la présente convention et du règlement au sens de
+l'article 62, alinéa 2, l'agenda des audiences publiques des tribunaux est
+accessible aux journalistes qui en ont fait la demande.
+
+Autorités
+communales
+
+Art. 65 1Les conseils communaux informent le public selon les principes
+énoncés à l'article 61.
+2
+
+Les dates, heures et lieux des séances des législatifs communaux, leurs ordres
+du jour et les rapports à l'intention de leurs membres sont rendus publics. Ces
+documents sont envoyés aux médias qui en font la demande.
+3
+
+L'information est destinée en priorité à la population de la commune.
+
+SECTION 2: Accès aux séances
+Séances publiques Art. 66
+
+1
+
+Les sessions des législatifs cantonaux et communaux sont publiques.
+
+2
+
+Les exceptions prévues par le droit cantonal sont réservées.
+
+3
+
+Les audiences et prononcés de jugements des autorités judiciaires sont publics,
+sous réserve des exceptions prévues par les dispositions de procédure.
+Séances non
+publiques
+
+Art. 67 Les séances des autres entités ne sont pas publiques, à moins que
+celles-ci n'en décident autrement.
+
+Prises de vue et
+de son
+
+Art. 68 1Au cours des séances publiques, les prises de vue et de son ou leur
+retransmission sont autorisées à la condition qu'elles ne perturbent pas le
+déroulement des débats et qu'elles ne portent pas atteinte à un intérêt
+prépondérant public ou privé.
 
 13
 
 150.30
-Loi sur la prostitution et la pornographie (LProst), du 29 juin 200529)
-Art. 4, al. 330)
+2
 
-29)
-30)
+Pour les audiences et prononcés de jugements des autorités judiciaires, les
+prises de vue et de son ou leur retransmission ne sont autorisées qu'aux
+conditions fixées par le Tribunal cantonal de chaque canton.
 
+SECTION 3: Accès aux documents officiels
+Principes de la
+transparence
+1. Droit d'accès
+
+Art. 69 1Toute personne a le droit d’accéder aux documents officiels dans la
+mesure prévue par la présente convention.
+L’accès aux documents officiels ayant trait aux procédures et arbitrages
+pendants est régi par les dispositions de procédure.
+2
+
+3
+
+Les procès-verbaux des séances qui ne sont pas publiques ne sont pas
+accessibles.
+4
+
+Sont réservées les dispositions spéciales de lois cantonales qui déclarent
+secrètes certaines informations ou qui les déclarent accessibles à des conditions
+dérogeant à la présente convention.
+2. Documents
+officiels
+
+Art. 70 1Sont considérées comme documents officiels toutes les informations
+détenues par une entité et relatives à l’accomplissement d’une tâche publique
+et ce, quel qu’en soit le support.
+2
+
+Sont notamment des documents officiels les rapports, études, procès-verbaux
+approuvés, statistiques, registres, correspondances, directives, prises de
+position, préavis et décisions.
+Ne sont pas des documents officiels les documents qui n’ont pas atteint leur
+stade définitif d’élaboration, qui sont destinés à l’usage personnel ou qui font
+l’objet d’une commercialisation, ainsi que les documents d'aide à la décision,
+telles des notes internes.
+3
+
+3. Etendue
+
+Art. 71 1En principe, l’accès aux documents officiels comprend la consultation
+sur place, et cas échéant l’obtention de copies.
+L’entité peut aussi donner oralement des renseignements sur le contenu d’un
+document officiel si le requérant s’en satisfait.
+2
+
+L’usage des copies de documents officiels obtenues est soumis à la législation
+fédérale relative à la propriété intellectuelle.
+3
+
+4. Restrictions
+
+Art. 72 1L’accès à un document officiel est refusé lorsqu’un intérêt
+prépondérant public ou privé l’exige.
+Un intérêt public prépondérant est notamment reconnu lorsque l’accès au
+document peut:
+2
+
+a) mettre en danger la sûreté de l’Etat ou la sécurité publique;
+b) compromettre la politique extérieure de l’autorité;
+c) entraver l’exécution de mesures concrètes d’une entité;
+d) affaiblir la position de négociation d’une entité;
+e) influencer le processus décisionnel d’une entité.
+3
+
+Un intérêt privé prépondérant est notamment reconnu lorsque:
+
+a) le document officiel contient des données personnelles et que sa
+communication n’est pas autorisée par les règles applicables en matière de
+protection des données, à moins que la communication ne soit justifiée par
+un intérêt public prépondérant;
 14
 
-RSN 941.70
-Texte inséré dans ladite L
+150.30
+b) l’accès révèle des secrets professionnels, de fabrication ou d’affaires;
+c) l’accès révèle des informations fournies librement par un tiers à une entité qui
+a garanti le secret.
+L’accès à un document officiel peut être refusé lorsqu’il exige un travail
+manifestement disproportionné de l’entité.
+4
+
+5. Accès limité ou
+assorti de
+charges
+
+Art. 73 1Lorsque seules certaines parties d’un document officiel sont
+inaccessibles au sens de l’article 72, l’accès doit être accordé pour le reste, à
+moins que le document ne s’en trouve réduit au point de déformer son sens ou
+sa portée.
+Lorsque l’accès à un document officiel doit être refusé, restreint ou différé, il
+peut néanmoins être accordé en étant assorti de charges qui sauvegardent les
+intérêts protégés au sens de l’article 72.
+2
+
+Procédure d'accès Art. 74 1La demande d’accès n’a pas à être motivée et n’est soumise à aucune
+1. Forme de la
+exigence de forme; cependant, l’autorité peut demander qu’elle soit formulée
+demande
+
+par écrit.
+2
+
+La demande doit contenir des indications suffisantes pour permettre
+l’identification du document officiel demandé.
+2. Destinataire
+
+Art. 75
+
+La demande est adressée à l’entité qui a émis le document officiel.
+
+1
+
+Si celle-ci n’est pas soumise à la présente convention, la demande est adressée
+à l’entité qui est la destinataire principale du document officiel.
+2
+
+3. Traitement
+
+Art. 76 L’entité traite la demande avec diligence et rapidité.
+
+4. Droit d'être
+entendu
+
+Art. 77 Lorsque l’accès à un document officiel peut porter atteinte à un intérêt
+prépondérant public ou privé selon l’article 72, les articles 30 et 36 sont
+applicables par analogie.
+
+5. Refus et
+limitation de
+l'accès
+
+Art. 78 1Lorsque l’entité entend refuser, restreindre, différer ou assortir de
+charges la communication d’un document officiel, elle en informe par écrit la
+personne concernée avec de brefs motifs et lui indique la possibilité de saisir le
+préposé pour conciliation.
+2
+
+Pour le surplus, les articles 40 à 44 sont applicables par analogie.
+
+6. Investigation
+par le préposé
+
+Art. 79 1Dans l’accomplissement de ses tâches, le préposé a le droit de
+consulter tous les documents officiels.
+2
+
+Le secret de fonction et le secret professionnel ne peuvent lui être opposés.
+
+SECTION 4: Classement et archivage
+Art. 80 1Les entités veillent à ce que le classement des documents officiels
+facilite leur accès.
+2
+
+Tout document officiel archivé demeure accessible lorsque le demandeur aurait
+pu y avoir accès avant son archivage en vertu des principes ancrés dans la
+présente convention.
+
+15
+
+150.30
+Pour le reste, les dispositions cantonales en matière d’accès aux archives sont
+réservées.
+3
+
+CHAPITRE V
+Emoluments
+Principe
+
+Art. 81
+
+L’exercice des droits prescrits par la présente convention est gratuit.
+
+1
+
+2
+
+Un émolument et des débours peuvent toutefois être perçus lorsque:
+
+a) une personne agit avec témérité ou légèreté, ou abuse d’une autre manière
+de ses droits;
+b) le requérant a déjà obtenu le même renseignement dans les douze derniers
+mois et ne peut exciper d’un intérêt pressant;
+c) le traitement de la demande nécessite un travail d’une certaine importance
+ou occasionne des débours conséquents;
+d) une liste est communiquée (art. 29).
+3
+
+En matière de transparence, des débours peuvent en outre être perçus, en
+particulier pour l'obtention de copies.
+Frais à la charge
+d'une entité
+
+Art. 82 1En matière de protection des données, le préposé ou la commission
+peuvent facturer à l’entité responsable leur intervention au prix coûtant lorsque
+celle-ci a occasionné une activité disproportionnée due à sa négligence ou à son
+refus de collaborer.
+Dans la mesure du possible, l’entité en aura été préalablement avertie et se
+sera vu impartir un délai suffisant pour remédier aux manquements constatés.
+2
+
+3
+
+La commission et le préposé rendent une décision sujette à recours.
+
+Tarif des
+émoluments
+
+Art. 83 1Les exécutifs cantonaux fixent conjointement le tarif des émoluments
+perçus par le préposé et la commission en vertu du présent chapitre.
+2
+
+Pour le surplus, la législation de chaque canton en matière d'émoluments est
+réservée.
+
+CHAPITRE VI
+Dispositions transitoire et finales
+Disposition
+transitoire
+
+Art. 84 Les affaires pendantes devant les autorités jurassiennes et
+neuchâteloises en matière de protection des données et de transparence sont
+transmises pour traitement aux organes prévus par la présente convention dès
+l'entrée en vigueur de celle-ci.
+
+Exécution
+
+Art. 85 Les exécutifs cantonaux règlent les questions d’organisation et les
+modalités d’application de la présente convention par voie de règlements
+adoptés conjointement.
+
+Durée de la
+convention et
+dénonciation
+
+Art. 86
+
+16
+
+1
+
+La présente convention est conclue pour une durée indéterminée.
+
+Elle peut être dénoncée pour la fin d’une année civile moyennant un préavis de
+trois ans.
+2
+
+150.30
+Entrée en vigueur
+
+Art. 87 1La présente convention est portée à la connaissance de la
+Confédération.
+2
+
+Les exécutifs cantonaux fixent conjointement la date de son entrée en vigueur.
+
+17
