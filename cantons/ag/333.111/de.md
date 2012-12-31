@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "333.111"
 title: "Verordnung über die Rechte und Pflichten der Patientinnen und Patienten"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/5418/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/5420/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1448"
 format: "pdf"
 ---
@@ -14,13 +14,11 @@ format: "pdf"
 Verordnung
 über die Rechte und Pflichten der Patientinnen und
 Patienten (Patientenverordnung, PatV)
-Vom 11. November 2009 (Stand 1. Januar 2010)
+Vom 11. November 2009 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1) und auf die
-§§ 28 Abs. 3 und 5, 29 Abs. 2 sowie 57 des Gesundheitsgesetzes (GesG) vom
-20. Januar 2009 2),
+gestützt auf § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1) und auf die §§ 28 Abs. 3
+und 5, 29 Abs. 2 sowie 57 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009 2),
 beschliesst:
 
 1. Rechte der Patientinnen und Patienten allgemein
@@ -38,13 +36,6 @@ c)
 die Namen und Funktionen der behandelnden Personen,
 d)
 die Möglichkeit, vertrauliche Gespräche führen zu können.
-§ 2
-Information bei Unmündigen, Entmündigten, Urteilsunfähigen
-Bei unmündigen oder entmündigten Patientinnen und Patienten hat auf Wunsch
-der gesetzlichen Vertretung die Information auch ihr gegenüber zu erfolgen, soweit
-die urteilsfähigen Patientinnen und Patienten zustimmen.
-
-1
 
 1)
 2)
@@ -52,15 +43,20 @@ die urteilsfähigen Patientinnen und Patienten zustimmen.
 SAR 271.200
 SAR 301.100
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2009 S. 446
 
 1
 
 333.111
+§ 2
+Information bei Minderjährigen, Verbeiständeten, Urteilsunfähigen *
+1
+Bei minderjährigen oder unter entsprechender Beistandschaft stehenden Patientinnen und Patienten hat auf Wunsch der zur Vertretung oder Mitwirkung berechtigten
+Person die Information auch ihr gegenüber zu erfolgen, soweit die urteilsfähigen
+Patientinnen und Patienten zustimmen. *
 2
-
-Bei urteilsunfähigen Patientinnen und Patienten hat auf Wunsch der nächsten
-Angehörigen die Information auch ihnen gegenüber zu erfolgen.
+Bei urteilsunfähigen Patientinnen und Patienten hat auf Wunsch der nächsten Angehörigen die Information auch ihnen gegenüber zu erfolgen.
 
 1.2. Aufklärung
 § 3
@@ -71,122 +67,111 @@ angemessener und verständlicher Form aufzuklären insbesondere über
 a)
 ihren Gesundheitszustand mit Diagnose und Prognose,
 b)
-beabsichtigte Massnahmen und deren Risiken, Vor- und Nachteile sowie
-Alternativen,
+beabsichtigte Massnahmen und deren Risiken, Vor- und Nachteile sowie Alternativen,
 c)
 voraussichtliche Kosten sowie Pflicht und Umfang der Kostenübernahme
 durch Versicherungen.
 2
 Die umfassende Aufklärung hat zu unterbleiben, wenn sich die Patientinnen und
-Patienten ausdrücklich dagegen aussprechen. Die behandelnden Personen sind
-berechtigt, eine schriftliche Bestätigung dieses Entscheids zu verlangen. Die
-Verweigerung der schriftlichen Bestätigung ist in der Patientendokumentation
-festzuhalten.
+Patienten ausdrücklich dagegen aussprechen. Die behandelnden Personen sind berechtigt, eine schriftliche Bestätigung dieses Entscheids zu verlangen. Die Verweigerung der schriftlichen Bestätigung ist in der Patientendokumentation festzuhalten.
 3
-Die Aufklärung der Patientinnen und Patienten kann unterbleiben, wenn sie
-geeignet ist, diese übermässig zu belasten. Sie hat jedoch auf ausdrücklichen
-Wunsch der Patientinnen und Patienten zu erfolgen.
+Die Aufklärung der Patientinnen und Patienten kann unterbleiben, wenn sie geeignet ist, diese übermässig zu belasten. Sie hat jedoch auf ausdrücklichen Wunsch der
+Patientinnen und Patienten zu erfolgen.
 4
-Für die Aufklärung bei unmündigen, entmündigten oder urteilsunfähigen
-Patientinnen und Patienten gilt § 2 sinngemäss, wobei sich die Aufklärung
-gegenüber den nächsten Angehörigen auf das notwendige Mass zu beschränken hat.
+Für die Aufklärung bei minderjährigen oder unter entsprechender Beistandschaft
+stehenden oder urteilsunfähigen Patientinnen und Patienten gilt § 2 sinngemäss,
+wobei sich die Aufklärung gegenüber den nächsten Angehörigen auf das notwendige
+Mass zu beschränken hat. *
 § 4
 Notfall
+1
 Ist in Notfallsituationen eine vorgängige Aufklärung nicht möglich, ist sie so bald
 als möglich nachzuholen.
-1
 
 1.3. Einwilligung in Untersuchungen und Behandlungen
 § 5
 Grundsatz
 1
-Untersuchungen und Behandlungen dürfen nur nach Einwilligung der
-urteilsfähigen Patientinnen und Patienten erfolgen.
-2
-Ein in urteilsfähigem Zustand zum Voraus geäusserter Wille wird berücksichtigt,
-wenn er klar dokumentiert ist und keine Anhaltspunkte dafür bestehen, dass er sich
-seit seiner Äusserung geändert hat.
-3
-In Notfällen darf die Zustimmung unter Vorbehalt von Absatz 2 vermutet werden.
+Untersuchungen und Behandlungen dürfen nur nach Einwilligung der urteilsfähigen Patientinnen und Patienten erfolgen.
 
 2
 
 333.111
+2
+
+Ein in urteilsfähigem Zustand zum Voraus geäusserter Wille wird entsprechend
+den Bestimmungen zur Patientenverfügung gemäss Art. 370 ff. des Schweizerischen
+Zivilgesetzbuchs (ZGB) vom 10. Dezember 1907 1) berücksichtigt. *
+3
+In Notfällen darf die Zustimmung unter Vorbehalt von Absatz 2 vermutet werden.
 § 6
 Urteilsunfähige Patientinnen und Patienten
-1
-Bei urteilsunfähigen unmündigen oder entmündigten Patientinnen und Patienten ist
-die Einwilligung bei der gesetzlichen Vertretung einzuholen. In Notfällen darf die
-Einwilligung vermutet werden.
+Bei urteilsunfähigen minderjährigen oder unter entsprechender Beistandschaft
+stehenden Patientinnen und Patienten ist die Einwilligung bei der zur Vertretung
+oder Mitwirkung berechtigten Person einzuholen. In Notfällen darf die Einwilligung
+vermutet werden. *
 2
-Verweigert die gesetzliche Vertretung ihre Einwilligung, ist eine solche der
-Vormundschaftsbehörde erforderlich. In dringenden Fällen entscheidet die
-behandelnde Person, ob die Verweigerung der Einwilligung missbräuchlich ist und
-daher missachtet werden darf. Die Verweigerung der Einwilligung in eine
-lebensrettende Massnahme ist immer missbräuchlich.
+Verweigert die zur Vertretung oder Mitwirkung berechtigte Person ihre Einwilligung, ist eine solche der Kindes- und Erwachsenenschutzbehörde erforderlich. In
+dringenden Fällen entscheidet die behandelnde Person, ob die Verweigerung der
+Einwilligung missbräuchlich ist und daher missachtet werden darf. Die Verweigerung der Einwilligung in eine lebensrettende Massnahme ist immer missbräuchlich. *
 3
-Haben urteilsunfähige Patientinnen und Patienten keine gesetzliche Vertretung,
-entscheidet für sie die behandelnde Person im Patienteninteresse. Die nächsten
-Angehörigen sind vor dem Entscheid anzuhören. In Notfällen kann diese Anhörung
-unterbleiben.
+Haben urteilsunfähige Patientinnen und Patienten keine zur Vertretung oder Mitwirkung berechtigte Person, ergreift in dringlichen Fällen die behandelnde Person
+medizinische Massnahmen nach dem mutmasslichen Willen und den Interessen der
+urteilsunfähigen Person. Die nächsten Angehörigen sind vor dem Entscheid anzuhören. In Notfällen kann diese Anhörung unterbleiben. *
+1
+
 § 7
 Ablehnung der Behandlung
 Lehnen die einwilligungsberechtigten Personen oder Behörden die Behandlung
 nach erfolgter Aufklärung ab, sind die behandelnden Personen berechtigt, eine
-schriftliche Bestätigung des Entscheids zu verlangen. Die Verweigerung der
-schriftlichen Bestätigung ist in der Patientendokumentation festzuhalten.
+schriftliche Bestätigung des Entscheids zu verlangen. Die Verweigerung der schriftlichen Bestätigung ist in der Patientendokumentation festzuhalten.
 
 1
 
 § 8
 Ausdehnung von Operationen
-Zeigt sich im Verlauf einer Operation, dass sie über das den Patientinnen und
-Patienten bekanntgegebene Mass hinaus ausgedehnt werden sollte, ist die
-operierende Person dazu nur berechtigt, wenn dies dringlich oder offensichtlich
-nötig ist oder davon ausgegangen werden kann, dass die einwilligungsberechtigten
-Personen und Behörden einer Ausweitung zugestimmt hätten.
-
+Zeigt sich im Verlauf einer Operation, dass sie über das den Patientinnen und Patienten bekanntgegebene Mass hinaus ausgedehnt werden sollte, ist die operierende
+Person dazu nur berechtigt, wenn dies dringlich oder offensichtlich nötig ist oder
+davon ausgegangen werden kann, dass die einwilligungsberechtigten Personen und
+Behörden einer Ausweitung zugestimmt hätten.
 1
 
 § 9
 Abschluss der Behandlung und Entlassung; Grundsatz
+1
 Über den Zeitpunkt des Abschlusses der Behandlung und die Entlassung aus einer
 stationären Einrichtung entscheiden die behandelnden Personen nach Rücksprache
-mit den Patientinnen und Patienten und gegebenenfalls mit den nächsten
-Angehörigen, wobei dem Aspekt der Nachbetreuung gebührend Beachtung zu
-schenken ist.
+mit den Patientinnen und Patienten und gegebenenfalls mit den nächsten Angehörigen, wobei dem Aspekt der Nachbetreuung gebührend Beachtung zu schenken ist.
+1)
 
-1
-
-§ 10
-Vorzeitiger Abbruch der Behandlung
-Urteilsfähige Patientinnen und Patienten können jederzeit auf die Fortsetzung ihrer
-Behandlung verzichten und eine stationäre Einrichtung verlassen.
-2
-Bei urteilsunfähigen Patientinnen und Patienten ist die Zustimmung der
-gesetzlichen Vertretung einzuholen. Fehlt eine gesetzliche Vertretung, ist die
-Zustimmung der nächsten Angehörigen einzuholen.
-1
+SR 210
 
 3
 
 333.111
+§ 10
+Vorzeitiger Abbruch der Behandlung
+1
+Urteilsfähige Patientinnen und Patienten können jederzeit auf die Fortsetzung ihrer
+Behandlung verzichten und eine stationäre Einrichtung verlassen.
+2
+Bei urteilsunfähigen Patientinnen und Patienten ist die Zustimmung der zur Vertretung oder Mitwirkung berechtigten Person einzuholen. *
 3
-
-Die behandelnden Personen sind berechtigt, eine schriftliche Bestätigung des
-Entscheides gemäss Absatz 1 und 2 zu verlangen. Die Verweigerung der
-schriftlichen Bestätigung ist in der Patientendokumentation festzuhalten.
+Die behandelnden Personen sind berechtigt, eine schriftliche Bestätigung des Entscheides gemäss Absatz 1 und 2 zu verlangen. Die Verweigerung der schriftlichen
+Bestätigung ist in der Patientendokumentation festzuhalten.
 
 1.4. Weitere Bestimmungen
+§ 10a * Vorbehalt des Bundesrechts
+1
+Die Vertretung von urteilsunfähigen volljährigen Personen bei medizinischen
+Massnahmen richtet sich nach Art. 377 bis 381 des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907 1).
 § 11
 Nächste Angehörige
 1
-Nächste Angehörige gemäss GesG und dieser Verordnung sind die von den
-urteilsfähigen Patientinnen und Patienten bezeichneten Personen.
+Nächste Angehörige gemäss GesG und dieser Verordnung sind die von den urteilsfähigen Patientinnen und Patienten bezeichneten Personen.
 2
 Erfolgt keine Bezeichnung oder sind die Patientinnen und Patienten urteilsunfähig,
-gelten als nächste Angehörige insbesondere die Lebenspartnerin oder der
-Lebenspartner sowie die nahen Blutsverwandten.
+gelten als nächste Angehörige insbesondere die Lebenspartnerin oder der Lebenspartner sowie die nahen Blutsverwandten.
 § 12
 Uneinigkeit über Massnahmen
 Behandelnde Personen sind nicht verpflichtet, die von Patientinnen und Patienten
@@ -197,9 +182,8 @@ die sie mit ihrem Gewissen nicht vereinbaren können.
 
 § 13
 Besuche
-Patientinnen und Patienten sind berechtigt, während den ordentlichen
-Besuchszeiten ihre Angehörigen und Bekannten zu empfangen, in Ausnahmefällen
-auch zu den übrigen Zeiten.
+Patientinnen und Patienten sind berechtigt, während den ordentlichen Besuchszeiten ihre Angehörigen und Bekannten zu empfangen, in Ausnahmefällen auch zu den
+übrigen Zeiten.
 2
 Auf Wunsch der Patientinnen und Patienten können die Besuchsmöglichkeiten
 eingeschränkt oder aufgehoben werden.
@@ -208,6 +192,13 @@ Erfordert es das medizinische Interesse der Patientinnen und Patienten, können 
 behandelnden Personen ausnahmsweise ein Besuchsverbot anordnen.
 1
 
+1)
+
+4
+
+SR 210
+
+333.111
 2. Besondere Eingriffe
 § 14
 Einschränkung der Bewegungsfreiheit
@@ -216,18 +207,12 @@ Massnahmen zur Einschränkung der Bewegungsfreiheit sind grundsätzlich von
 Kaderpersonen aus dem ärztlichen oder pflegerischen Bereich anzuordnen.
 2
 Zuständige Stelle, die von der betroffenen oder einer ihr nahe stehenden Person
-gemäss § 29 Abs. 2 GesG schriftlich angerufen werden kann, ist die
-Vormundschaftsbehörde.
-
-4
-
-333.111
+gemäss § 29 Abs. 2 GesG schriftlich angerufen werden kann, ist die Kindes- und
+Erwachsenenschutzbehörde. *
 § 15
 Forschung
-1
-Forschungsuntersuchungen sind auf das wissenschaftlich und therapeutisch
-Notwendige zu beschränken. Sie unterstehen der medizinisch-ethischen Kontrolle
-eines Gremiums, das nicht direkt an der Untersuchung beteiligt ist.
+Forschungsuntersuchungen sind auf das wissenschaftlich und therapeutisch Notwendige zu beschränken. Sie unterstehen der medizinisch-ethischen Kontrolle eines
+Gremiums, das nicht direkt an der Untersuchung beteiligt ist.
 2
 Forschungsuntersuchungen an nicht handlungsfähigen Personen sind nur dann
 erlaubt, wenn sie aus medizinischen Gründen nicht an handlungsfähigen Personen
@@ -239,6 +224,8 @@ schriftliches Protokoll zu führen.
 Personen, die sich für Forschungsuntersuchungen zur Verfügung stellen, darf kein
 Entgelt ausgerichtet werden. Erlaubt sind Entschädigungen für entstandene Kosten
 und Erwerbsausfall.
+1
+
 § 16
 Obduktion
 Zuständige Behörde zur Anordnung einer Obduktion im Interesse der öffentlichen
@@ -251,47 +238,41 @@ Soziales.
 § 17
 Pflichten
 1
-Patientinnen und Patienten haben auf Mitpatientinnen und Mitpatienten,
-behandelnde Personen und Dritte Rücksicht zu nehmen und sich an die
-Hausordnung zu halten.
+Patientinnen und Patienten haben auf Mitpatientinnen und Mitpatienten, behandelnde Personen und Dritte Rücksicht zu nehmen und sich an die Hausordnung zu
+halten.
 2
-Sie haben nach Möglichkeit zu einem erfolgreichen Verlauf der Behandlung
-beizutragen, die erforderlichen Auskünfte zu geben und sich an die vereinbarten
-Massnahmen und Verhaltensweisen zu halten.
+Sie haben nach Möglichkeit zu einem erfolgreichen Verlauf der Behandlung beizutragen, die erforderlichen Auskünfte zu geben und sich an die vereinbarten Massnahmen und Verhaltensweisen zu halten.
 § 18
 Schwere Pflichtverletzungen
+Bei schweren Pflichtverletzungen von Patientinnen und Patienten können die Behandlungsverhältnisse durch die behandelnden Personen beendet werden.
 1
-Bei schweren Pflichtverletzungen von Patientinnen und Patienten können die
-Behandlungsverhältnisse durch die behandelnden Personen beendet werden.
-2
-Dabei ist insbesondere bei stationären Aufenthalten eine angemessene Frist zu
-gewähren, die den Patientinnen und Patienten erlaubt, ein anderes
-Behandlungsverhältnis einzugehen.
 
 5
 
 333.111
+2
+
+Dabei ist insbesondere bei stationären Aufenthalten eine angemessene Frist zu
+gewähren, die den Patientinnen und Patienten erlaubt, ein anderes Behandlungsverhältnis einzugehen.
+
 4. Sonderbestimmungen für Spitäler und stationäre
 Pflegeeinrichtungen mit öffentlichem Versorgungsauftrag
 4.1. Informationen an Dritte
 § 19
 Nachbehandlung
 1
-Unmittelbar nachbehandelnde Personen sind über Diagnose und Zustand der
-Patientinnen und Patienten sowie über die erforderlichen weiteren Massnahmen
-rechtzeitig zu informieren, soweit dies für die fachgerechte Nachbehandlung
-erforderlich ist.
+Unmittelbar nachbehandelnde Personen sind über Diagnose und Zustand der Patientinnen und Patienten sowie über die erforderlichen weiteren Massnahmen rechtzeitig zu informieren, soweit dies für die fachgerechte Nachbehandlung erforderlich
+ist.
 2
-Patientinnen und Patienten, gegebenenfalls auch ihre Angehörigen oder andere sie
-pflegende Personen, sind über die Pflege und die Nachbehandlung zu informieren.
+Patientinnen und Patienten beziehungsweise die zur Vertretung oder Mitwirkung
+berechtigten Personen, gegebenenfalls auch die nächsten Angehörigen oder andere
+sie pflegende Personen, sind über die Pflege und die Nachbehandlung zu informieren. *
 § 20
 Vorbehandlung
+1
 Zuweisende Ärztinnen oder Ärzte sind lediglich über die Diagnose zu informieren,
 wenn aus den Umständen nicht auf einen Geheimhaltungswillen der Patientinnen
 und Patienten geschlossen werden muss.
-
-1
-
 § 21
 Andere Zwecke
 Dritten dürfen Auskünfte über Patientinnen und Patienten nur erteilt werden, wenn
@@ -299,7 +280,8 @@ diese ihr Einverständnis gegeben haben.
 2
 Soweit aus den Umständen nicht auf einen Geheimhaltungswillen der Patientinnen
 und Patienten geschlossen werden muss, wird die Zustimmung zu Auskünften an die
-gesetzliche Vertretung und die nächsten Angehörigen vermutet.
+zur Vertretung oder Mitwirkung berechtigte Person und die nächsten Angehörigen
+vermutet. *
 1
 
 4.2. Akteneinsicht
@@ -307,52 +289,39 @@ gesetzliche Vertretung und die nächsten Angehörigen vermutet.
 Eigene Patientendokumentation
 1
 Patientinnen und Patienten ist auf Wunsch Einsicht in ihre Patientendokumentation
-zu gewähren. Ausgenommen davon sind persönliche Aufzeichnungen der
-behandelnden Personen sowie schützenswerte Angaben von Dritten; diese sind
-auszusondern oder zu anonymisieren.
-2
-Auf Wunsch der Patientinnen und Patienten erfolgt anlässlich der Einsichtnahme
-eine Erläuterung der Patientendokumentation durch die behandelnde Person.
-3
-Den Patientinnen und Patienten sind auf Wunsch Kopien der Dokumente
-auszuhändigen, zu deren Einsicht sie berechtigt sind.
-4
-Die Originale der Patientendokumentationen verbleiben bei den Institutionen.
-
+zu gewähren. Ausgenommen davon sind persönliche Aufzeichnungen der behandelnden Personen sowie schützenswerte Angaben von Dritten; diese sind auszusondern oder zu anonymisieren.
 6
 
 333.111
+2
+
+Auf Wunsch der Patientinnen und Patienten erfolgt anlässlich der Einsichtnahme
+eine Erläuterung der Patientendokumentation durch die behandelnde Person.
+3
+Den Patientinnen und Patienten sind auf Wunsch Kopien der Dokumente auszuhändigen, zu deren Einsicht sie berechtigt sind.
+4
+Die Originale der Patientendokumentationen verbleiben bei den Institutionen.
 § 23
 Dritte
-1
 Dritten darf Einsicht in die Patientendokumentation nur mit Einverständnis der
 Patientinnen und Patienten gewährt werden.
 2
-Bei unmündigen oder entmündigten Patientinnen und Patienten steht das
-Einsichtsrecht auch der gesetzlichen Vertretung zu, soweit die urteilsfähigen
-Patientinnen und Patienten zustimmen.
+Bei minderjährigen oder unter entsprechender Beistandschaft stehenden Patientinnen und Patienten steht das Einsichtsrecht auch der zur Vertretung oder Mitwirkung
+berechtigten Person zu, soweit die urteilsfähigen Patientinnen und Patienten zustimmen. *
+1
+
 § 24
 Patientendokumentationen Verstorbener
 Nächste Angehörige sind berechtigt, in den Obduktions- und Schlussbericht über
 verstorbene Personen Einsicht zu nehmen.
 2
-Nächste Angehörige und andere Dritte sind berechtigt, in die Patientendokumentation Einsicht zu nehmen, soweit sie über ein berechtigtes Interesse
-verfügen und keine überwiegenden öffentlichen oder privaten Interessen, namentlich
-der
-weiterbestehende
-Geheimhaltungswille
-der
-verstorbenen
-Person,
-entgegenstehen.
+Nächste Angehörige und andere Dritte sind berechtigt, in die Patientendokumentation Einsicht zu nehmen, soweit sie über ein berechtigtes Interesse verfügen und keine überwiegenden öffentlichen oder privaten Interessen, namentlich der
+weiterbestehende Geheimhaltungswille der verstorbenen Person, entgegenstehen.
 1
 
 § 25
 Rechtsschutz
-Das Daten bearbeitende Spital oder die Daten bearbeitende stationäre
-Pflegeeinrichtung entscheidet nach allfälligem Schlichtungsverfahren gemäss
-§ 36 ff. des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und
-das Archivwesen (IDAG) vom 24. Oktober 2006 1) über die Akteneinsicht.
+Das Daten bearbeitende Spital oder die Daten bearbeitende stationäre Pflegeeinrichtung entscheidet nach allfälligem Schlichtungsverfahren gemäss § 36ff. des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006 1) über die Akteneinsicht.
 2
 Gegen die Verfügung gemäss § 38 IDAG kann beim Departement Gesundheit und
 Soziales Beschwerde erhoben werden.
@@ -361,33 +330,26 @@ Im Beschwerdeverfahren vor dem Departement Gesundheit und Soziales werden
 die Ansprüche aus IDAG beurteilt. Im Umfang der Gutheissung der Beschwerde
 wird gleichzeitig die Ermächtigung zur Offenbarung des Berufsgeheimnisses erteilt.
 4
-Der Entscheid des Departements Gesundheit und Soziales kann beim
-Verwaltungsgericht angefochten werden.
+Der Entscheid des Departements Gesundheit und Soziales kann beim Verwaltungsgericht angefochten werden.
 1
 
+1)
+
+SAR 150.700
+
+7
+
+333.111
 5. Übergangs- und Schlussbestimmungen
 § 26
 Übergangsbestimmung
 1
 Die bei Inkrafttreten dieser Verordnung hängigen Verfahren gemäss den §§ 27 und
-28 des Dekrets über die Rechte und Pflichten der Krankenhauspatienten
-(Patientendekret, PD) vom 21. August 1990 2) werden nach bisherigem Recht zu
-Ende geführt.
-
-1)
-2)
-
-SAR 150.700
-AGS Bd. 13 S. 283; aufgehoben (AGS 2009 S. 217)
-
-7
-
-333.111
+28 des Dekrets über die Rechte und Pflichten der Krankenhauspatienten (Patientendekret, PD) vom 21. August 1990 1) werden nach bisherigem Recht zu Ende geführt.
 § 27
 Publikation und Inkrafttreten
 1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
-1. Januar 2010 in Kraft.
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2010 in Kraft.
 
 Aarau, 11. November 2009
 
@@ -397,4 +359,168 @@ BROGLI
 Staatsschreiber
 DR. GRÜNENFELDER
 
+1)
+
 8
+
+AGS Bd. 13 S. 283; aufgehoben (AGS 2009 S. 217)
+
+333.111
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+§2
+§ 2 Abs. 1
+§ 3 Abs. 4
+§ 5 Abs. 2
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 10 Abs. 2
+§ 10a
+§ 14 Abs. 2
+§ 19 Abs. 2
+§ 21 Abs. 2
+§ 23 Abs. 2
+
+Änderung
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+
+9
+
+333.111
+
+Änderungstabelle - Nach Paragraph
+Element
+§2
+§ 2 Abs. 1
+§ 3 Abs. 4
+§ 5 Abs. 2
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 10 Abs. 2
+§ 10a
+§ 14 Abs. 2
+§ 19 Abs. 2
+§ 21 Abs. 2
+§ 23 Abs. 2
+
+10
+
+Beschluss
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+30.05.2012
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
