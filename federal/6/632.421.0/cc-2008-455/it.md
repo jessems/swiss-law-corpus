@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Ordinanza del 18 giugno 2008 sulle aliquote di dazio per le merci nel traffico con gli Stati membri dell'UE e dell'AELS (Ordinanza sul libero scambio 1)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ con gli Stati membri dell’UE e dell’AELS
 632.421.0
 
 (Ordinanza sul libero scambio 1)
-del 18 giugno 2008 (Stato 1° gennaio 2012)
+del 18 giugno 2008 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge federale del 25 giugno 19821 sulle misure
@@ -97,10 +97,11 @@ Misure protezionistiche all’esportazione
 1 D’intesa
 
 con il Dipartimento federale delle finanze, il Dipartimento federale
-dell’economia può sospendere l’applicazione delle aliquote di dazio fissate nell’allegato 4 o far dipendere l’esportazione delle merci da certe condizioni, o oneri al fine
-di evitare che, riesportando le stesse in Stati non appartenenti all’UE o all’AELS o in
-Stati che non sono partner di libero scambio, siano elusi i dazi della tariffa svizzera
-d’esportazione validi per questi Stati.
+dell’economia, della formazione e della ricerca6 può sospendere l’applicazione delle
+aliquote di dazio fissate nell’allegato 4 o far dipendere l’esportazione delle merci da
+certe condizioni, o oneri al fine di evitare che, riesportando le stesse in Stati non
+appartenenti all’UE o all’AELS o in Stati che non sono partner di libero scambio,
+siano elusi i dazi della tariffa svizzera d’esportazione validi per questi Stati.
 2 La sospensione delle aliquote di dazio o le altre misure giusta il capoverso 1 ven-
 
 gono soppresse non appena le circostanze lo permettono.
@@ -118,6 +119,8 @@ nell’allegato 1.
 voci di tariffa 2309.1021 e 2309.1029, qualora la domanda di attribuzione di una
 quota del contingente doganale n. 32 sia corredata del rispettivo titolo d’esportazione UE AGREX, fornendo la prova che:
 
+6
+
 2
 
 a.
@@ -127,6 +130,10 @@ tutte le materie prime utilizzate sono state prodotte interamente nell’UE; e
 b.
 
 l’UE non ha accordato sovvenzioni per l’esportazione delle merci in questione.
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
 
 Ordinanza sul libero scambio 1
 
@@ -138,27 +145,27 @@ Preferenza doganale in base all’utilizzo della merce
 
 Se l’attribuzione di preferenze doganali è vincolata a un determinato utilizzo della
 merce, si applicano le disposizioni degli articoli 50–54 dell’ordinanza del
-1° novembre 20066 sulle dogane.
+1° novembre 20067 sulle dogane.
 Art. 7
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 8 marzo 20027 sulle aliquote di dazio per le merci nel traffico con
+L’ordinanza del 8 marzo 20028 sulle aliquote di dazio per le merci nel traffico con
 l’AELS e la CE è abrogata.
 Art. 8
 
 Modifica del diritto vigente
 
-…8
+…9
 Art. 9
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2008.
 
-6
 7
 8
+9
 
 RS 631.01
 [RU 2002 1158, 2004 4599 4971, 2005 569, 2006 867 all. n. 3 2901 2995 all. 4 n. II 8
@@ -177,7 +184,6 @@ Allegato 1
 Elenco delle convenzioni, degli accordi e degli scambi di lettere
 1.
 
-9
 10
 11
 12
@@ -185,27 +191,28 @@ Elenco delle convenzioni, degli accordi e degli scambi di lettere
 14
 15
 16
+17
 
 4
 
 Accordi e scambi di lettere con l’Unione europea (UE):
-a. Accordo del 22 luglio 19729 tra la Confederazione Svizzera e la Comunità Economica Europea (con allegati e scambio di lettere);
-b. Accordo del 22 luglio 197210 tra la Confederazione Svizzera e gli Stati
+a. Accordo del 22 luglio 197210 tra la Confederazione Svizzera e la Comunità Economica Europea (con allegati e scambio di lettere);
+b. Accordo del 22 luglio 197211 tra la Confederazione Svizzera e gli Stati
 membri della Comunità Europea del Carbone e dell’Acciaio;
-c. Protocollo addizionale del 14 luglio 198611 all’accordo tra la Confederazione Svizzera e la Comunità economica europea a seguito dell’adesione del Regno di Spagna e della Repubblica Portoghese alla Comunità (con allegati);
-d. Scambio di lettere del 14 luglio 198612 tra la Svizzera e la Commissione delle CE relativo agli adeguamenti degli accordi agricoli esistenti
+c. Protocollo addizionale del 14 luglio 198612 all’accordo tra la Confederazione Svizzera e la Comunità economica europea a seguito dell’adesione del Regno di Spagna e della Repubblica Portoghese alla Comunità (con allegati);
+d. Scambio di lettere del 14 luglio 198613 tra la Svizzera e la Commissione delle CE relativo agli adeguamenti degli accordi agricoli esistenti
 e alle concessioni reciproche su taluni prodotti agricoli (con allegato);
-e. Secondo protocollo aggiuntivo del 20 marzo 198913 all’accordo tra la
+e. Secondo protocollo aggiuntivo del 20 marzo 198914 all’accordo tra la
 Confederazione Svizzera e la Comunità economica europea, a seguito
 dell’adesione del Regno di Spagna e della Repubblica portoghese alla
 Comunità;
-f. Terzo Protocollo aggiuntivo del 23 giugno 198914 all’Accordo tra la
+f. Terzo Protocollo aggiuntivo del 23 giugno 198915 all’Accordo tra la
 Confederazione Svizzera e la Comunità Economica Europea, a seguito
 dell’adesione del Regno di Spagna e della Repubblica portoghese alla
 Comunità;
-g. Scambio di lettere del 30 giugno 199615 tra la Svizzera e la Commissione delle Comunità europee relativo ai negoziati tra la Svizzera e la
+g. Scambio di lettere del 30 giugno 199616 tra la Svizzera e la Commissione delle Comunità europee relativo ai negoziati tra la Svizzera e la
 Comunità europea nel quadro dell’OMC;
-h. Accordo del 21 giugno 199916 tra la Confederazione Svizzera e la
+h. Accordo del 21 giugno 199917 tra la Confederazione Svizzera e la
 Comunità europea sul commercio di prodotti agricoli (con allegati e
 Atto finale).
 
@@ -222,16 +229,16 @@ Ordinanza sul libero scambio 1
 
 2.
 
-17
 18
+19
 
 632.421.0
 
 Convenzioni e accordi nell’ambito dell’Associazione europea di libero
 scambio (AELS):
-a. Convenzione del 4 gennaio 196017 istitutiva dell’Associazione europea
+a. Convenzione del 4 gennaio 196018 istitutiva dell’Associazione europea
 di libero scambio (con allegati, alto finale e dichiarazioni);
-b. Accordo del 21 giugno 200118 di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio.
+b. Accordo del 21 giugno 200119 di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio.
 
 RS 0.632.31
 RU 2003 2685
@@ -242,11 +249,11 @@ RU 2003 2685
 
 Tariffe doganali
 
-Allegato 219
+Allegato 220
 (art. 1)
 
 Aliquote di dazio all’importazione: merci e aliquote
-Voce di tariffa20
+Voce di tariffa21
 
 Aliquota preferenziale
 UE
@@ -268,8 +275,8 @@ applicabile
 0207. 1481
 1491
 2781
-19
 20
+21
 
 6
 
@@ -1807,12 +1814,12 @@ normale meno
 
 Tariffe doganali
 
-Allegato 321
+Allegato 322
 (art. 2 cpv. 1)
 
 Contingenti doganali
 N. del
-Voce di tariffa22
+Voce di tariffa23
 contingente
 doganale
 
@@ -1824,8 +1831,8 @@ doganale
 
 105
 
-21
 22
+23
 
 22
 

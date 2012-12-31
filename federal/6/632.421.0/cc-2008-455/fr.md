@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Ordonnance du 18 juin 2008 sur les droits de douane applicables aux marchandises dans le trafic avec les États membres de l'UE et de l'AELE (Ordonnance sur le libre-échange 1)"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur les droits de douane applicables aux marchandises
 dans le trafic avec les Etats membres de l’UE et de l’AELE
 (Ordonnance sur le libre-échange 1)
-du 18 juin 2008 (Etat le 1er janvier 2012)
+du 18 juin 2008 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques
@@ -91,10 +91,11 @@ Mesures de protection à l’exportation
 
 1 En accord avec le Département fédéral des finances, le Département fédéral de
 
-l’économie peut suspendre l’application des taux des droits de douane figurant à
-l’annexe 4 ou subordonner l’exportation de marchandises à certaines conditions ou
-charges, afin d’empêcher que l’on élude, par la réexportation vers des Etats nonmembres de l’UE ou de l’AELE ou vers des Etats non-partenaires de libre-échange,
-les droits de douane du tarif suisse d’exportation applicables à ces Etats.
+l’économie, de la formation et de la recherche6 peut suspendre l’application des taux
+des droits de douane figurant à l’annexe 4 ou subordonner l’exportation de marchandises à certaines conditions ou charges, afin d’empêcher que l’on élude, par la
+réexportation vers des Etats non-membres de l’UE ou de l’AELE ou vers des Etats
+non-partenaires de libre-échange, les droits de douane du tarif suisse d’exportation
+applicables à ces Etats.
 2 La suspension des taux des droits de douane ou les autres mesures prises en vertu
 
 de l’al. 1 sont levées dès que les circonstances le permettent.
@@ -109,21 +110,25 @@ satisfont aux conditions d’origine fixées dans les conventions, les accords e
 arrangements mentionnés à l’annexe 1.
 2 Les marchandises des numéros de tarif 2309.1021 et 2309.1029 ne peuvent être
 
-importées au «taux préférentiel UE» prévu à l’annexe 2 que si la demande d’attribution d’une part du contingent tarifaire no 32 est accompagnée du permis d’exportation correspondant de l’UE (AGREX), attestant que:
+importées au «taux préférentiel UE» prévu à l’annexe 2 que si la demande d’attribu-
 
 4
 5
+6
 
 2
 
 RS 916.01
 Nouvelle teneur selon le ch. 5 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
 agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 O sur le libre-échange 1
 
 632.421.0
 
+tion d’une part du contingent tarifaire no 32 est accompagnée du permis d’exportation correspondant de l’UE (AGREX), attestant que:
 a.
 
 les matières premières utilisées ont été produites exclusivement dans l’UE,
@@ -140,27 +145,27 @@ Préférences tarifaires selon l’emploi
 
 Si l’octroi d’une préférence tarifaire dépend de l’emploi auquel les marchandises
 sont destinées, les dispositions des art. 50 à 54 de l’ordonnance du 1er novembre
-2006 sur les douanes6 sont applicables.
+2006 sur les douanes7 sont applicables.
 Art. 7
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 8 mars 2002 sur les droits de douane applicables aux marchandises
-dans le trafic avec l’AELE et la CE7 est abrogée.
+dans le trafic avec l’AELE et la CE8 est abrogée.
 Art. 8
 
 Modification du droit en vigueur
 
-…8
+…9
 Art. 9
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2008.
 
-6
 7
 8
+9
 
 RS 631.01
 [RO 2002 1158, 2004 4599 4971, 2005 569, 2006 867 annexe ch. 3 2901 2995 annexe 4
@@ -180,7 +185,6 @@ Liste des conventions, accords et arrangements sous
 forme d’un échange de lettres
 1.
 
-9
 10
 11
 12
@@ -188,30 +192,31 @@ forme d’un échange de lettres
 14
 15
 16
+17
 
 4
 
 Accords et arrangements sous forme d’un échange de lettres avec l’Union
 européenne (UE):
-a. accord du 22 juillet 1972 entre la Confédération suisse et la Communauté économique européenne (avec annexes et échanges de lettres)9,
+a. accord du 22 juillet 1972 entre la Confédération suisse et la Communauté économique européenne (avec annexes et échanges de lettres)10,
 b. accord du 22 juillet 1972 entre la Confédération suisse et les Etats
-membres de la Communauté européenne du charbon et de l’acier10,
+membres de la Communauté européenne du charbon et de l’acier11,
 c. protocole additionnel du 14 juillet 1986 à l’accord entre la Confédération suisse et la Communauté économique européenne à la suite de
 l’adhésion du Royaume d’Espagne et de la République portugaise à la
-Communauté (avec annexes)11,
+Communauté (avec annexes)12,
 d. échange de lettres du 14 juillet 1986 entre la Suisse et la Commission
 des CE concernant les adaptations des accords agricoles existants et les
-concessions réciproques sur certains produits agricoles (avec annexe)12,
+concessions réciproques sur certains produits agricoles (avec annexe)13,
 e. deuxième protocole additionnel, du 20 mars 1989, à l’accord entre la
 Confédération suisse et la Communauté économique européenne à la
-suite de l’adhésion du Royaume d’Espagne et de la République portugaise à la Communauté13,
+suite de l’adhésion du Royaume d’Espagne et de la République portugaise à la Communauté14,
 f. troisième protocole additionnel, du 23 juin 1989, à l’accord entre la
 Confédération suisse et la Communauté économique européenne à la
-suite de l’adhésion du Royaume d’Espagne et de la République portugaise à la Communauté14,
-g. échange de lettres du 30 juin 1996 entre la Suisse et la Commission européenne au sujet de consultations menées entre la Suisse et la Communauté européenne dans le cadre de l’OMC15,
+suite de l’adhésion du Royaume d’Espagne et de la République portugaise à la Communauté15,
+g. échange de lettres du 30 juin 1996 entre la Suisse et la Commission européenne au sujet de consultations menées entre la Suisse et la Communauté européenne dans le cadre de l’OMC16,
 h. accord du 21 juin 1999 entre la Confédération suisse et la Communauté
 européenne relatif aux échanges de produits agricoles (avec annexes et
-acte final)16.
+acte final)17.
 
 RS 0.632.401
 [RO 1973 2057. RO 2010 567]
@@ -226,14 +231,14 @@ O sur le libre-échange 1
 
 2.
 
-17
 18
+19
 
 632.421.0
 
 Conventions et accords dans le cadre de l’Association européenne de libreéchange (AELE):
-a. convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (avec annexes, acte final et déclaration)17,
-b. accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange18.
+a. convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (avec annexes, acte final et déclaration)18,
+b. accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange19.
 
 RS 0.632.31
 RO 2003 2685
@@ -244,7 +249,7 @@ RO 2003 2685
 
 Régime tarifaire selon les accords avec la CEE et la CECA
 
-Annexe 219
+Annexe 220
 (art. 1)
 
 Droits de douane à l’importation: marchandises et taux
@@ -272,7 +277,7 @@ applicable
 2781
 2791
 4210
-19
+20
 
 6
 
@@ -517,7 +522,9 @@ exempt
 exempt
 
 1310
+1410
 
+exempt
 exempt
 
 taux normal
@@ -538,6 +545,7 @@ exempt
 contingent tarifaire no 105
 contingent tarifaire no 105
 contingent tarifaire no 105
+contingent tarifaire no 105
 
 O sur le libre-échange 1
 
@@ -549,7 +557,6 @@ Taux préférentiel
 UE
 applicable
 
-1410
 1510
 1530
 1911/1918
@@ -605,9 +612,7 @@ taux normal
 moins
 
 contingent tarifaire no 105
-contingent tarifaire no 105
 
-exempt
 exempt
 exempt
 exempt
@@ -683,6 +688,7 @@ applicable
 2290
 3290
 5100/5200
+9090
 
 10
 
@@ -700,6 +706,7 @@ exempt
 exempt
 exempt
 
+exempt
 exempt
 exempt
 exempt
@@ -730,6 +737,7 @@ exempt
 exempt
 
 exempt
+exempt
 
 taux normal
 moins
@@ -751,6 +759,7 @@ contingent tarifaire no 138
 contingent tarifaire no 139
 
 contingent tarifaire no 153
+pignons
 
 O sur le libre-échange 1
 
@@ -762,7 +771,6 @@ Taux préférentiel
 UE
 applicable
 
-9090
 0805. 1000/2000
 5000
 0807. 1100/1900
@@ -775,7 +783,6 @@ applicable
 5000
 0811. 1000
 
-exempt
 exempt
 
 2090
@@ -807,12 +814,8 @@ moins
 
 applicable
 
-exempt
-
 taux normal
 moins
-
-pignons
 
 exempt
 exempt
@@ -893,6 +896,7 @@ applicable
 3091/3099
 1505. 0019
 0099
+1506. 0091/0099
 
 12
 
@@ -942,11 +946,14 @@ exempt
 exempt
 exempt
 exempt
+exempt
 
 pour usages techniques
 pour usages techniques
 pour usages techniques
 pour usages techniques
+pour usages techniques
+
 pour usages techniques
 
 O sur le libre-échange 1
@@ -959,7 +966,6 @@ Taux préférentiel
 UE
 applicable
 
-1506. 0091/0099
 1509. 1091
 1099
 9091
@@ -987,6 +993,7 @@ applicable
 0089
 0092
 0093
+0097
 
 13
 
@@ -1001,10 +1008,6 @@ applicable
 taux normal
 moins
 
-exempt
-
-pour usages techniques
-
 54.55
 77.75
 54.55
@@ -1032,6 +1035,7 @@ exempt
 exempt
 exempt
 
+exempt
 exempt
 exempt
 
@@ -1054,7 +1058,6 @@ Taux préférentiel
 UE
 applicable
 
-0097
 1520. 0000/
 1522.0000
 1601. 0011
@@ -1082,6 +1085,11 @@ applicable
 
 14
 
+exempt
+exempt
+exempt
+exempt
+
 Contingents tarifaires; dispositions particulières
 AELE
 
@@ -1092,12 +1100,6 @@ applicable
 
 taux normal
 moins
-
-exempt
-exempt
-exempt
-exempt
-exempt
 
 exempt
 contingent tarifaire no 301
@@ -1220,10 +1222,12 @@ exempt
 9021
 9029
 2003. 1000
+2004. 1012
 
 exempt
 exempt
 exempt
+em
 
 exempt
 
@@ -1245,6 +1249,8 @@ de sel ou d’autres matières de conservation ou d’assaisonnement; pulpes, pu
 concentrés de tomates, en récipients non hermétiquement fermés
 contingent tarifaire no 150
 
+em
+
 632.421.0
 
 Régime tarifaire selon les accords avec la CEE et la CECA
@@ -1263,7 +1269,6 @@ moins
 
 applicable
 
-2004. 1012
 1014
 1092
 1094
@@ -1273,11 +1278,9 @@ applicable
 em
 em
 em
-em
 exempt
 17.50
 
-em
 em
 em
 em
@@ -1304,6 +1307,8 @@ exempt
 2009. 3919
 3920
 2101. 1100
+1211
+1219
 
 exempt
 24.50
@@ -1325,6 +1330,8 @@ exempt
 exempt
 6.—
 14.—
+exempt
+em
 exempt
 
 exempt
@@ -1351,6 +1358,8 @@ arachides grillées
 exempt
 concentrés
 exempt
+em
+exempt
 
 O sur le libre-échange 1
 
@@ -1370,8 +1379,6 @@ moins
 
 applicable
 
-1211
-1219
 1291
 1299
 2011
@@ -1383,11 +1390,7 @@ exempt
 em
 exempt
 em
-exempt
-em
 
-em
-exempt
 em
 exempt
 exempt
@@ -1438,12 +1441,16 @@ exempt
 9010
 9021/9023
 9024
+9029
+9030
 
 em
 em
 exempt
 exempt
 em
+exempt
+exempt
 exempt
 
 17
@@ -1461,6 +1468,8 @@ exempt
 exempt
 em
 exempt
+exempt
+exempt
 
 taux normal
 moins
@@ -1477,8 +1486,6 @@ Taux préférentiel
 UE
 applicable
 
-9029
-9030
 9040
 9050
 9060/9096
@@ -1488,23 +1495,17 @@ applicable
 9031
 
 exempt
-exempt
-exempt
 em
 em
 exempt
 exempt
 exempt
-
-9032
 
 taux normal
 moins
 
 applicable
 
-exempt
-exempt
 exempt
 em
 em
@@ -1514,6 +1515,7 @@ exempt
 4.—
 7.—
 
+9032
 9090
 2203. 0010/0039
 2204. 2121
@@ -1537,8 +1539,12 @@ exempt
 2208. 2011/7000
 9010
 9021
+9022
+9099
 
 8.50
+exempt
+exempt
 exempt
 exempt
 exempt
@@ -1575,6 +1581,8 @@ exempt
 exempt
 exempt
 exempt
+exempt
+exempt
 
 O sur le libre-échange 1
 
@@ -1586,8 +1594,6 @@ Taux préférentiel
 UE
 applicable
 
-9022
-9099
 2209. 0000
 2301. 1090
 2010
@@ -1613,12 +1619,6 @@ applicable
 
 19
 
-exempt
-exempt
-exempt
-
-exempt
-
 Contingents tarifaires; dispositions particulières
 AELE
 
@@ -1631,7 +1631,9 @@ taux normal
 moins
 
 exempt
+
 exempt
+
 exempt
 exempt
 exempt
@@ -1703,6 +1705,7 @@ applicable
 1290
 1300
 1910
+1990/7000
 
 20
 
@@ -1741,28 +1744,28 @@ exempt
 exempt
 exempt
 
+exempt
+
 4.50
+exempt
+exempt
 
+exempt
+
+80.—
+80.—
+80.—
+80.—
+
+exempt
 4.50
-exempt
-exempt
-
-exempt
-
-80.—
-80.—
-80.—
-80.—
-
-exempt
-
-exempt
 
 exempt
 
 taux normal
 moins
 
+exempt
 exempt
 exempt
 
@@ -1780,7 +1783,6 @@ Taux préférentiel
 UE
 applicable
 
-1990/7000
 3824. 1010/9098
 3825. 1000/
 3826.0090
@@ -1793,9 +1795,6 @@ applicable
 
 21
 
-exempt
-exempt
-
 Contingents tarifaires; dispositions particulières
 AELE
 
@@ -1805,6 +1804,8 @@ moins
 applicable
 
 exempt
+exempt
+
 exempt
 exempt
 
@@ -1825,7 +1826,7 @@ moins
 
 Régime tarifaire selon les accords avec la CEE et la CECA
 
-Annexe 320
+Annexe 321
 (art. 2, al. 1)
 
 Contingents tarifaires
@@ -1842,7 +1843,7 @@ tarifaire
 
 105
 
-20
+21
 
 22
 
@@ -2133,7 +2134,6 @@ fabrication de la bière)
 Prunes, fraîches, à découvert,
 du 1er juillet au 30 septembre
 Fraises, fraîches, du 15 mai au 31 août
-Framboises, fraîches,
 
 0207.4300
 0207.5300
@@ -2195,10 +2195,8 @@ ex 0409.0000
 0809.4013
 
 141
-142
 
 0810.1011
-0810.2011
 
 24
 
@@ -2226,7 +2224,6 @@ contingent tarifaire
 
 600 t net
 200 t net
-250 t net
 
 632.421.0
 
@@ -2237,6 +2234,7 @@ No de tarif
 contingent
 tarifaire
 
+142
 143
 
 144
@@ -2254,9 +2252,13 @@ tarifaire
 201
 301
 
+0810.2011
+
 Désignation de la marchandise
 
+Framboises, fraîches,
 du 1er juin au 14 septembre
+ex 0811.1000
 Fraises, non cuites ou cuites à l’eau ou à la
 vapeur, congelées, sans addition de sucre ou
 d’autres édulcorants, en gros, pour la mise en
@@ -2315,11 +2317,11 @@ chevaline, bovine, porcine, ovine, caprine,
 à l’exclusion des sangliers
 ex 1602.4910
 Coppa
-ex 0811.1000
 
 Volume du
 contingent tarifaire
 
+250 t net
 1 000 t net
 
 1200 t net
