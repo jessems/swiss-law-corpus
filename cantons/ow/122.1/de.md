@@ -3,1818 +3,1082 @@ jurisdiction: "OW"
 number: "122.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/68595/de"
+version: "2013-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/122.1/versions/833/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13384"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.1
-Gesetz
-über die Ausübung der politischen Rechte
-(Abstimmungsgesetz)1
-vom 17. Februar 19742
 
-Das Volk des Kantons Obwalden
-erlässt,
-gestützt auf Artikel 47, 65 und 92 der Kantonsverfassung vom 19. Mai 19683,
-in Ausführung der Bundesgesetzgebung über die eidgenössischen Wahlen
-und Abstimmungen4,
+Gesetz<br>über die Ausübung der politischen Rechte \*
+
+(Abstimmungsgesetz)
+
+vom 17.02.1974 (Stand 01.01.2013)
+
+Das Volk des Kantons Obwalden erlässt,
+
+gestützt auf Artikel 47, 65 und 92 der Kantonsverfassung vom 19. Mai 1968[^1],
+
+in Ausführung der Bundesgesetzgebung über die eidgenössischen Wahlen und Abstimmungen[^2],
+
 auf Antrag des Kantonsrates,
+
 als Gesetz:
 
-I. Allgemeines
-Art. 1
+# 1. Allgemeines
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-1
+<sup>1</sup> Dieses Gesetz wird angewendet auf:
 
-Dieses Gesetz wird angewendet auf:
-a. die Volksabstimmungen des Bundes, soweit die eidgenössische
-Gesetzgebung nichts anderes vorschreibt;
-b. die Volksabstimmungen des Kantons;5
-c. die Volksabstimmungen der Gemeinden;
-d. die Volks- und Referendumsbegehren in kantonalen und kommunalen
-Angelegenheiten.6
-2
+- a. die Volksabstimmungen des Bundes, soweit die eidgenössische Gesetzgebung nichts anderes vorschreibt;
+- b. \* die Volksabstimmungen des Kantons;
+- c. die Volksabstimmungen der Gemeinden;
+- d. \* die Volks- und Referendumsbegehren in kantonalen und kommunalen Angelegenheiten.
 
-Vorbehalten bleiben Vorschriften über das Verhältniswahlverfahren des
-Kantonsrates und über das Einbürgerungsverfahren.7
-3
+<sup>2</sup> Vorbehalten bleiben Vorschriften über das Verhältniswahlverfahren des Kantonsrates und über das Einbürgerungsverfahren. \*
 
-Für die Korporationen, Teilsamen und Alpgenossenschaften des
-öffentlichen Rechts gelten sinngemäss die Bestimmungen der Abschnitte II
-und IV8, soweit diese Körperschaften nicht selber anderslautende
-Bestimmungen haben.
-Art. 2
+<sup>3</sup> Für die Korporationen, Teilsamen und Alpgenossenschaften des öffentlichen Rechts gelten sinngemäss die Bestimmungen der Kapitel 2. und 5.[^3], soweit diese Körperschaften nicht selber anderslautende Bestimmungen haben
 
-Begriffsbestimmung
+###### Art. 2 Begriffsbestimmung
 
-Abstimmungen im Sinne dieses Gesetzes sind sowohl Wahlen als auch
-Entscheide über Sachgeschäfte.
-Art. 2a9
+<sup>1</sup> Abstimmungen im Sinne dieses Gesetzes sind sowohl Wahlen als auch Entscheide über Sachgeschäfte.
 
-Ergänzendes Recht
+###### Art. 2a \* Ergänzendes Recht
 
-Soweit die Abstimmungsgesetzgebung10 nicht ausdrücklich etwas anderes
-bestimmt, gelten sinngemäss die Vorschriften des Bundesgesetzes über die
-politischen Rechte11.
-Art. 3
+<sup>1</sup> Soweit die Abstimmungsgesetzgebung[^4] nicht ausdrücklich etwas anderes bestimmt, gelten sinngemäss die Vorschriften des Bundesgesetzes über die politischen Rechte[^5] .
 
-Stimmort
+###### Art. 3 Stimmort
 
-1
+<sup>1</sup> Die Stimmabgabe erfolgt am politischen Wohnsitz, nämlich in der Gemeinde, in welcher die stimmberechtigte Person wohnt und angemeldet ist. \*
 
-Die Stimmabgabe erfolgt am politischen Wohnsitz, nämlich in der
-Gemeinde, in welcher die stimmberechtigte Person wohnt und angemeldet
-ist.12
-2
+<sup>2</sup> Der Regierungsrat kann auf Gesuch des Einwohnergemeinderates Ausnahmen bewilligen.
 
-Der Regierungsrat kann auf Gesuch des Einwohnergemeinderates
-Ausnahmen bewilligen.
-3
+<sup>3</sup> Eine Person, die statt des Heimatscheins einen andern Ausweis (Interims-, Niederlassungs- oder Aufenthaltsausweis usw.) hinterlegt, erwirbt nur politischen Wohnsitz, wenn sie nachweist, dass sie am Ort, wo sich der Heimatschein befindet, nicht im Stimmregister eingetragen ist. \*
 
-Eine Person, die statt des Heimatscheins einen andern Ausweis (Interims-,
-Niederlassungs- oder Aufenthaltsausweis usw.) hinterlegt, erwirbt nur
+<sup>4</sup> Wechselt eine stimmberechtigte Person innerhalb des Kantonsgebietes den Wohnsitz, so gelten für ihre Teilnahme an den kantonalen Abstimmungen folgende Vorschriften: \*
 
-Abstimmungsgesetz
+- a. ist das Stimmregister bei der Anmeldung für Neueintragungen schon geschlossen, besteht bei dieser Abstimmung der bisherige Wohnsitz als Stimmort weiter;
+- b. der neue Wohnsitz wird Stimmort, sobald er vor Abschluss des Stimmregisters gesetzlich geregelt und die Stimmberechtigung zuhanden des Stimmregisters gemeldet ist;
+- c. hat die stimmberechtigte Person am bisherigen Wohnsitz den Stimmrechtsausweis schon erhalten, so muss sie diesen zuhanden des Stimmregisters am neuen Wohnsitz abgeben, wenn sie hier stimmen will.
 
-122.1
+<sup>5</sup> Fahrende können in eidgenössischen Angelegenheiten in ihrer Heimatgemeinde stimmen. \*
 
-politischen Wohnsitz, wenn sie nachweist, dass sie am Ort, wo sich der
-Heimatschein befindet, nicht im Stimmregister eingetragen ist.13
-4
+###### Art. 4 \* Stimmberechtigung \*
 
-Wechselt eine stimmberechtigte Person innerhalb des Kantonsgebietes
-den Wohnsitz, so gelten für ihre Teilnahme an den kantonalen
-Abstimmungen folgende Vorschriften:
-a. ist das Stimmregister bei der Anmeldung für Neueintragungen schon
-geschlossen, besteht bei dieser Abstimmung der bisherige Wohnsitz als
-Stimmort weiter;
-b. der neue Wohnsitz wird Stimmort, sobald er vor Abschluss des
-Stimmregisters gesetzlich geregelt und die Stimmberechtigung zuhanden
-des Stimmregisters gemeldet ist;
-c. hat die stimmberechtigte Person am bisherigen Wohnsitz den Stimmrechtsausweis schon erhalten, so muss sie diesen zuhanden des
-Stimmregisters am neuen Wohnsitz abgeben, wenn sie hier stimmen
-will.14
-5
+<sup>1</sup> Stimmberechtigt ist, wer gemäss Verfassung stimmfähig und im Stimmregister eingetragen ist.
 
-Fahrende können in eidgenössischen
-Heimatgemeinde stimmen.15
-Art. 416
+<sup>2</sup> Vom Stimmrecht ist ausgeschlossen, wer wegen Geisteskrankheit oder Geistesschwäche unter umfassender Beistandschaft steht. \*
 
-Angelegenheiten
+<sup>3</sup> Für die Wählbarkeit sind die Bestimmungen der Verfassung massgebend.
 
-in
+###### Art. 4a \* Unvereinbarkeit der Amtspflichten \*
 
-ihrer
+<sup>1</sup> Unvereinbarkeit der Amtspflichten muss durch Wahlablehnung oder Rücktritt behoben werden.
 
-und
+<sup>2</sup> Kantonale und kommunale Beamte und Angestellte können für eine Behörde, die mit ihrer Stellung unvereinbar ist, nur vorgeschlagen und gewählt werden, wenn sie vor ihrer Wahl ausdrücklich zustimmen und damit auf ihre Stellung als Beamte oder Angestellte verzichten. Der Gewählte scheidet innert spätestens vier Monaten nach der Wahl aus seiner bisherigen Stellung aus.
 
-im
+###### Art. 4b \* Unvereinbarkeit in der Person \*
 
-Stimmberechtigung17
+<sup>1</sup> Es darf niemand zur Wahl vorgeschlagen werden, gegen den in Bezug auf einen schon Gewählten, dessen Amtsdauer nicht abgelaufen ist, ein Unvereinbarkeitsgrund in der Person vorliegt.
 
-1
+###### Art. 5 Ausstandsgründe
 
-Stimmberechtigt ist, wer gemäss
-Stimmregister eingetragen ist.
+<sup>1</sup> Für die Teilnahme an Gemeindeversammlungen und Abstimmungen gelten keine Ausstandsgründe.
 
-Verfassung
+<sup>2</sup> Bei Wahlen können der Versammlungsleiter, die Stimmenzähler und die Mitglieder des Stimmbüros nicht amten, wenn sie selbst in die Wahl kommen oder wenn sie mit einem Vorgeschlagenen verehelicht oder in eingetragener Partnerschaft oder in gerader Linie oder bis und mit dem zweiten Grad in der Seitenlinie blutsverwandt oder verschwägert sind oder in faktischer Lebensgemeinschaft leben. \*
 
-stimmfähig
+###### Art. 6 Fristen
 
-2
+<sup>1</sup> Bei der Berechnung der Fristen wird der Tag, an dem die Frist zu laufen beginnt, nicht mitgezählt.
 
-Vom Stimmrecht ist ausgeschlossen, wer wegen Geisteskrankheit oder
-Geistesschwäche entmündigt ist.
-3
+<sup>2</sup> Ist der letzte Tag einer Frist ein Samstag, Sonntag oder ein für den ganzen Kanton geltender Feiertag, so endigt sie am nächstfolgenden Werktag.
 
-Für die Wählbarkeit sind die Bestimmungen der Verfassung massgebend.
+<sup>3</sup> Eine Frist gilt nur dann als eingehalten, wenn die Handlung innerhalb derselben vorgenommen wird. Schriftliche Eingaben müssen am letzten Tag der Frist bis spätestens 17.00 Uhr an die Stelle, bei der sie einzureichen sind, gelangt sein. \*
 
-Art. 4a18
+<sup>4</sup> Die Vorschriften über den Fristenstillstand gemäss Staatsverwaltungsgesetz[^6] bzw. Gerichtsorganisationsgesetz[^7] finden keine Anwendung. \*
 
-Unvereinbarkeit der Amtspflichten19
+<sup>5</sup> Der Regierungsrat kann die in diesem Gesetz und im Gesetz über die Wahl des Kantonsrates festgehaltenen Fristen für die Wahlverfahren oder für die Entscheide über Sachgeschäfte in begründeten Fällen in Ausführungsbestimmungen über die Wahlanordnung oder im Kreisschreiben zur Volksabstimmung ändern. \*
 
-1
+<sup>6</sup> Der Gemeinderat kann die in diesem Gesetz festgehaltenen Fristen für das Wahlverfahren bei Einzelwahlen in kommunale Behörden oder für Entscheide über Sachgeschäfte in begründeten Fällen ändern. \*
 
-Unvereinbarkeit der Amtspflichten muss durch Wahlablehnung oder
-Rücktritt behoben werden.
-2
+###### Art. 6a \* Elektronische Stimmabgabe
 
-Kantonale und kommunale Beamte und Angestellte können für eine
-Behörde, die mit ihrer Stellung unvereinbar ist, nur vorgeschlagen und
-gewählt werden, wenn sie vor ihrer Wahl ausdrücklich zustimmen und damit
-auf ihre Stellung als Beamte oder Angestellte verzichten. Der Gewählte
-scheidet innert spätestens vier Monaten nach der Wahl aus seiner
-bisherigen Stellung aus.
-Art. 4b20
+<sup>1</sup> Der Regierungsrat kann im Einvernehmen mit dem Bund und den interessierten Gemeinden örtlich, zeitlich und sachlich begrenzte Versuche zur elektronischen Stimmabgabe zulassen.
 
-Unvereinbarkeit in der Person
+<sup>2</sup> Die Kontrolle der Stimmberechtigung, das Stimmgeheimnis und die Erfassung aller Stimmen müssen gewährleistet und Missbräuche ausgeschlossen bleiben.
 
-Es darf niemand zur Wahl vorgeschlagen werden, gegen den in Bezug auf
-einen schon Gewählten, dessen Amtsdauer nicht abgelaufen ist, ein
-Unvereinbarkeitsgrund in der Person vorliegt.
-Art. 5
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten in Ausführungsbestimmungen.
 
-Ausstandsgründe
+###### Art. 6b \* Unentgeltlichkeit der Amtshandlungen
 
-1
+<sup>1</sup> Für Amtshandlungen auf Grund dieses Gesetzes dürfen keine Kosten erhoben werden. Bei trölerischen oder gegen den guten Glauben verstossenden Beschwerden können die Kosten dem Beschwerdeführer überbunden werden.
 
-Für die Teilnahme an Gemeindeversammlungen und Abstimmungen gelten
-keine Ausstandsgründe.
-2
+# 2. Offene Abstimmungen
 
-Bei Wahlen können der Versammlungsleiter, die Stimmenzähler und die
-Mitglieder des Stimmbüros nicht amten, wenn sie selbst in die Wahl
-kommen oder wenn sie mit einem Vorgeschlagenen verehelicht oder in
-eingetragener Partnerschaft oder in gerader Linie oder bis und mit dem
-zweiten Grad in der Seitenlinie blutsverwandt oder verschwägert sind oder in
-faktischer Lebensgemeinschaft leben.21
+## 2.1. Allgemeine Bestimmungen
 
-Abstimmungsgesetz
+###### Art. 7 Bekanntgabe
 
-Art. 6
+<sup>1</sup> Ort, Zeit und Traktanden der Gemeindeversammlung sind mindestens drei Wochen vorher im Amtsblatt bekannt zu geben. \*
 
-122.1
+<sup>2</sup> Die Gemeindeversammlung kann nur über Geschäfte abstimmen, die auf der Traktandenliste angekündigt wurden.
 
-Fristen
+<sup>3</sup> Die Beschlussesanträge und die damit zusammenhängenden, zur Information der Stimmbürger notwendigen Unterlagen sind zugleich mit der Veröffentlichung der Traktandenliste in der Gemeindekanzlei oder, wo keine besteht, an einem vom Gemeinderat bekanntgegebenen, geeigneten Ort öffentlich aufzulegen.
 
-1
+<sup>4</sup> Bei Kreditanträgen sind die Bruttokosten in der Traktandenliste aufzuführen.
 
-Bei der Berechnung der Fristen wird der Tag, an dem die Frist zu laufen
-beginnt, nicht mitgezählt.
-2
+###### Art. 8 Aufrechterhaltung der Versammlungsordnung
 
-Ist der letzte Tag einer Frist ein Samstag, Sonntag oder ein für den ganzen
-Kanton geltender Feiertag, so endigt sie am nächstfolgenden Werktag.
-3
-Eine Frist gilt nur dann als eingehalten, wenn die Handlung innerhalb
-derselben vorgenommen wird. Schriftliche Eingaben müssen am letzten Tag
-der Frist bis spätestens 17.00 Uhr an die Stelle, bei der sie einzureichen
-sind, gelangt sein.22
-4
+<sup>1</sup> Stimmberechtigte, welche die Verhandlungen stören, werden vom Versammlungsleiter verwarnt. Im Wiederholungsfalle hat der Versammlungsleiter mit angemessenen Mitteln einzuschreiten, einem Redner nötigenfalls das Wort zu entziehen.
 
-Die Vorschriften über den Fristenstillstand gemäss Staatsverwaltungsgesetz23 bzw. Gerichtsorganisationsgesetz24 finden keine Anwendung.25
+<sup>2</sup> Wird der ordnungsgemässe Verlauf der Versammlung ernsthaft gestört, können durch Mehrheitsbeschluss der anwesenden Gemeinderäte die Störer aus dem Saal gewiesen oder im äussersten Fall die Versammlung aufgelöst werden.
 
-5
+###### Art. 9 Öffentlichkeit der Gemeindeversammlung
 
-Der Regierungsrat kann die in diesem Gesetz und im Gesetz über die Wahl
-des Kantonsrates festgehaltenen Fristen für die Wahlverfahren oder für die
-Entscheide über Sachgeschäfte in begründeten Fällen in Ausführungsbestimmungen über die Wahlanordnung oder im Kreisschreiben zur
-Volksabstimmung ändern.26
-6
+<sup>1</sup> Die Verhandlungen der Gemeindeversammlung sind öffentlich.
 
-Der Gemeinderat kann die in diesem Gesetz festgehaltenen Fristen für das
-Wahlverfahren bei Einzelwahlen in kommunale Behörden oder für
-Entscheide über Sachgeschäfte in begründeten Fällen ändern.27
-Art. 6a28
+<sup>2</sup> Den Zuhörern wird ein besonderer Platz angewiesen. Sie haben sich ruhig zu verhalten und jede störende Handlung zu unterlassen.
 
-Elektronische Stimmabgabe
+<sup>3</sup> Wer die Verhandlungen stört, wird vom Versammlungsleiter verwarnt und im Wiederholungsfall aus dem Saal gewiesen; bei beharrlicher oder organisierter Störung kann der Versammlungsleiter die Zuhörerplätze räumen lassen.
 
-1
+###### Art. 10 \* Rückzug von Anträgen
 
-Der Regierungsrat kann im Einvernehmen mit dem Bund und den
-interessierten Gemeinden örtlich, zeitlich und sachlich begrenzte Versuche
-zur elektronischen Stimmabgabe zulassen.
-2
-Die Kontrolle der Stimmberechtigung, das Stimmgeheimnis und die
-Erfassung aller Stimmen müssen gewährleistet und Missbräuche
-ausgeschlossen bleiben.
-3
+<sup>1</sup> Sachanträge, mit Ausnahme der Referendumsbegehren, und Wahlvorschläge können bis zur ersten Abstimmung zurückgezogen werden.
 
-Der Regierungsrat regelt die Einzelheiten in Ausführungsbestimmungen.
+###### Art. 11 Handmehr
 
-Art. 6b29
+<sup>1</sup> Die Stimmabgabe an Gemeindeversammlungen erfolgt durch das Handmehr.
 
-Unentgeltlichkeit der Amtshandlungen
+<sup>2</sup> Das Ergebnis wird durch die Stimmenzähler ermittelt und ist endgültig.
 
-Für Amtshandlungen auf Grund dieses Gesetzes dürfen keine Kosten
-erhoben werden. Bei trölerischen oder gegen den guten Glauben
-verstossenden Beschwerden können die Kosten dem Beschwerdeführer
-überbunden werden.
+###### Art. 12 Stimmenzähler
 
-II. Offene Abstimmungen
-A. Allgemeine Bestimmungen
-Art. 7
+<sup>1</sup> Die Gemeindeversammlung wählt aus ihrer Mitte die Stimmenzähler.
 
-Bekanntgabe
+<sup>2</sup> Die Stimmenzähler sind gesamthaft für die ganze Versammlung oder bei Abzählung zu zweien für örtlich begrenzte Abschnitte einzusetzen.
 
-1
+<sup>3</sup> Sie sind berechtigt, ihre eigene Stimme zu zählen.
 
-Ort, Zeit und Traktanden der Gemeindeversammlung sind mindestens drei
-Wochen vorher im Amtsblatt bekannt zu geben.30
-2
+###### Art. 13 Stimmrecht des Versammlungsleiters
 
-Die Gemeindeversammlung kann nur über Geschäfte abstimmen, die auf
-der Traktandenliste angekündigt wurden.
-3
+<sup>1</sup> Der Versammlungsleiter ist berechtigt, seine Stimme mitzuteilen und mitzählen zu lassen.
 
-Die Beschlussesanträge und die damit zusammenhängenden, zur
-Information der Stimmbürger notwendigen Unterlagen sind zugleich mit der
-Veröffentlichung der Traktandenliste in der Gemeindekanzlei oder, wo keine
-besteht, an einem vom Gemeinderat bekanntgegebenen, geeigneten Ort
-öffentlich aufzulegen.
-4
+<sup>2</sup> Bei Abzählungen hat er sich für die Stimmabgabe dem festgelegten Verfahren zu unterziehen.
 
-Bei Kreditanträgen
-aufzuführen.
+###### Art. 14 Bekanntgabe des Ergebnisses
 
-sind
+<sup>1</sup> Das Ergebnis der Abstimmung wird der Versammlung unmittelbar nach den Meldungen der Stimmenzähler vom Versammlungsleiter eröffnet.
 
-die
+###### Art. 15 Stimmengleichheit
 
-Bruttokosten
+<sup>1</sup> Wird bei der Abzählung Stimmengleichheit ermittelt, so ist die Abstimmung innert vier Wochen im Urnenverfahren zu wiederholen. \*
 
-in
+<sup>2</sup> Sachanträge sind bei Stimmengleichheit als abgelehnt zu betrachten. \*
 
-der
+<sup>3</sup> Bei Wahlen dürfen keine neuen Wahlvorschläge eingereicht werden.
 
-Traktandenliste
+## 2.2. Sachabstimmungen
 
-Abstimmungsgesetz
+###### Art. 16 Begründung der Sachgeschäfte
 
-Art. 8
+<sup>1</sup> Bei Sachgeschäften begründet ein Mitglied des Gemeinderates den behördlichen Antrag.
 
-122.1
+<sup>2</sup> Einem Unterzeichner steht bei Verhandlungen über eine Initiative das erste Wort, bei Verhandlungen über ein Referendum das zweite Wort zu.
 
-Aufrechterhaltung der Versammlungsordnung
+<sup>3</sup> Hierauf erfolgt die Anfrage an die Gemeindeversammlung.
 
-1
+###### Art. 16a \* Äusserungsrecht bei Ortsplanungen
 
-Stimmberechtigte, welche die Verhandlungen stören, werden vom
-Versammlungsleiter verwarnt. Im Wiederholungsfalle hat der Versammlungsleiter mit angemessenen Mitteln einzuschreiten, einem Redner nötigenfalls das Wort zu entziehen.
-2
+<sup>1</sup> Wird an einer Gemeindeversammlung über Anträge zum Erlass oder zur Änderung einer Ortsplanung abgestimmt, so steht den nicht stimmberechtigten Grundeigentümern das Recht zu, sich vorher an der Versammlung zum Verhandlungsgegenstand zu äussern.
 
-Wird der ordnungsgemässe Verlauf der Versammlung ernsthaft gestört,
-können durch Mehrheitsbeschluss der anwesenden Gemeinderäte die
-Störer aus dem Saal gewiesen oder im äussersten Fall die Versammlung
-aufgelöst werden.
-Art. 9
-1
+###### Art. 17 Anträge 1. Grundsatz
 
-Öffentlichkeit der Gemeindeversammlung
+<sup>1</sup> Jeder Stimmberechtigte kann zu den gemeinderätlichen Vorlagen Änderungs-, Rückweisungs-, Verwerfungs- sowie Ordnungsanträge stellen.
 
-Die Verhandlungen der Gemeindeversammlung sind öffentlich.
+<sup>2</sup> Über den behördlichen Antrag wird nur abgestimmt, wenn ein Änderungs-, Verwerfungs- oder Rückweisungsantrag gestellt wurde oder wenn der Versammlungsleiter oder der Gemeinderat ausnahmsweise die Abstimmung verfügt.
 
-2
+###### Art. 18 \* 2. Änderungsanträge a. Zulässigkeit
 
-Den Zuhörern wird ein besonderer Platz angewiesen. Sie haben sich ruhig
-zu verhalten und jede störende Handlung zu unterlassen.
-3
+<sup>1</sup> Änderungsanträge sind für jedes Geschäft gesondert, spätestens eine Woche vor der Versammlung schriftlich und kurz begründet bei der Gemeindekanzlei einzureichen.
 
-Wer die Verhandlungen stört, wird vom Versammlungsleiter verwarnt und
-im Wiederholungsfall aus dem Saal gewiesen; bei beharrlicher oder
-organisierter Störung kann der Versammlungsleiter die Zuhörerplätze
-räumen lassen.
+<sup>2</sup> Die Änderungsanträge sind an der Versammlung durch die Gemeindekanzlei den Stimmbürgern schriftlich auszuhändigen oder gut sichtbar anzuschlagen.
 
-Art. 1031
+<sup>3</sup> Änderungsanträge haben mit dem Hauptantrag die Einheit der Materie zu wahren.
 
-Rückzug von Anträgen
+<sup>4</sup> Der Gemeinderat darf rechtswidrige oder nicht begründete Anträge nicht zur Abstimmung vorlegen.
 
-Sachanträge,
-mit
-Ausnahme
-der
-Referendumsbegehren,
-und
-Wahlvorschläge können bis zur ersten Abstimmung zurückgezogen werden.
-Art. 11
-1
+<sup>5</sup> Bei Ortsplanungen sind Änderungsanträge unzulässig. \*
 
-Handmehr
+###### Art. 19 b. Beratung
 
-Die Stimmabgabe
-Handmehr.
-2
+<sup>1</sup> Nach Schluss der Umfrage fasst der Versammlungsleiter die Anträge zusammen und lässt darüber abstimmen. Über Eventualanträge ist zuerst abzustimmen.
 
-Gemeindeversammlungen
+<sup>2</sup> Über die in der Einzelberatung bereinigte Vorlage ist in einer Schlussabstimmung gesamthaft abzustimmen.
 
-erfolgt
+<sup>3</sup> Die Versammlung kann vor der Schlussabstimmung beschliessen, diese sei geheim durchzuführen, sei es an der Gemeindeversammlung oder im Urnenverfahren ausserhalb der Gemeindeversammlung. \*
 
-durch
+###### Art. 20 3. Ordnungsanträge
 
-das
+<sup>1</sup> Anträge auf Verschiebung sowie in bezug auf das Verfahren sind Ordnungsanträge.
 
-Das Ergebnis wird durch die Stimmenzähler ermittelt und ist endgültig.
+<sup>2</sup> Ist ein Ordnungsantrag gestellt, wird die Beratung über die Vorlage bis zu seiner Erledigung unterbrochen.
 
-Art. 12
-1
+###### Art. 21 Erwahrung des Ergebnisses
 
-an
+<sup>1</sup> Die Stimmenzähler melden dem Versammlungsleiter einzeln ihre Ergebnisse. Das Mehr muss aus den Angaben der Stimmenzähler übereinstimmend hervorgehen.
 
-Stimmenzähler
+<sup>2</sup> Ist das Ergebnis nach einmaliger Wiederholung der Abstimmung noch immer nicht übereinstimmend, erfolgt Abzählung.
 
-Die Gemeindeversammlung wählt aus ihrer Mitte die Stimmenzähler.
+<sup>3</sup> Das Verfahren der Abzählung wird vom Versammlungsleiter oder, wenn die Versammlung mit seinem Vorschlag nicht einverstanden ist, von ihr festgesetzt. Nötigenfalls wird zuerst über das Verfahren abgestimmt.
 
-2
+## 2.3. Wahlen
 
-Die Stimmenzähler sind gesamthaft für die ganze Versammlung oder bei
-Abzählung zu zweien für örtlich begrenzte Abschnitte einzusetzen.
-3
+###### Art. 22 Wahlvorschläge
 
-Sie sind berechtigt, ihre eigene Stimme zu zählen.
+<sup>1</sup> Der Versammlungsleiter ersucht die Versammlung um Wahlvorschläge.
 
-Art. 13
+<sup>2</sup> Nach Schluss der Umfrage gefallene Vorschläge sind ungültig.
 
-Stimmrecht des Versammlungsleiters
+<sup>3</sup> Die Vorschläge werden vom Versammlungsleiter in der Reihenfolge, wie sie eingegangen sind, wiederholt und einzeln in die Wahl gebracht.
 
-1
-Der Versammlungsleiter ist berechtigt, seine Stimme mitzuteilen und
-mitzählen zu lassen.
-2
+###### Art. 23 Erforderliches Mehr
 
-Bei Abzählungen hat er sich für die Stimmabgabe dem festgelegten
-Verfahren zu unterziehen.
-Art. 14
+<sup>1</sup> Eine Wahl ist zustandegekommen, wenn ein Vorgeschlagener das absolute Mehr der Stimmenden erreicht hat.
 
-Bekanntgabe des Ergebnisses
+<sup>2</sup> Kommt keine Wahl zustande, fällt der Reihe nach je ein Vorschlag, auf den am wenigsten Stimmen entfallen sind, aus der Wahl. Können die Stimmenzähler nach zweimaliger Aufnahme des Handmehrs nicht übereinstimmend erklären, wer aus der Wahl fällt, so können vom Versammlungsleiter, jedoch nur im Einverständnis der Gemeindeversammlung, gleichzeitig zwei Vorschläge als aus der Wahl fallend erklärt werden. Andernfalls muss abgestimmt werden, wer aus der Wahl fällt.
 
-Das Ergebnis der Abstimmung wird der Versammlung unmittelbar nach den
-Meldungen der Stimmenzähler vom Versammlungsleiter eröffnet.
-Art. 15
+<sup>3</sup> Abzählung darf erst erfolgen, wenn nicht mehr als drei Vorgeschlagene miteinander in der gleichen Wahl stehen.
 
-Stimmengleichheit
+# 3. Geheime Abstimmung an der Gemeindeversammlung \*
 
-1
+###### Art. 23a \* Verfahren
 
-Wird bei der Abzählung Stimmengleichheit ermittelt, so ist die Abstimmung
-innert vier Wochen im Urnenverfahren zu wiederholen.32
-2
+<sup>1</sup> Die Gemeindeversammlung kann beschliessen, eine Abstimmung sei während oder unmittelbar nach der Versammlung geheim durchzuführen.
 
-Sachanträge sind bei Stimmengleichheit als abgelehnt zu betrachten.33
+<sup>2</sup> Dieser Abstimmung können nur Traktanden der Gemeindeversammlung unterliegen.
 
-Abstimmungsgesetz
-3
+<sup>3</sup> Der Versammlungsleiter bestimmt die Art der Durchführung. Er hat für eine zweckmässige Kontrolle der Stimmberechtigten zu sorgen.
 
-122.1
+<sup>4</sup> Das erforderliche Abstimmungsmaterial ist jederzeit zur Verfügung zu halten.
 
-Bei Wahlen dürfen keine neuen Wahlvorschläge eingereicht werden.
+<sup>5</sup> Die Urnen bleiben so lange geöffnet, bis der Versammlungsleiter nach deutlich erfolgter Umfrage, ob noch jemand stimmen wolle, Schluss der Abstimmung erklärt.
 
-B. Sachabstimmungen
-Art. 16
+<sup>6</sup> Das Ergebnis wird durch die Stimmenzähler der Gemeindeversammlung sofort ermittelt und ist endgültig. Es wird der Versammlung eröffnet und im Amtsblatt bekanntgegeben.
 
-Begründung der Sachgeschäfte
+<sup>7</sup> Die Bestimmungen über das Urnenverfahren sind sinngemäss anwendbar.
 
-1
-Bei Sachgeschäften begründet ein Mitglied des Gemeinderates den
-behördlichen Antrag.
-2
+# 4. Urnenabstimmungen \*
 
-Einem Unterzeichner steht bei Verhandlungen über eine Initiative das erste
-Wort, bei Verhandlungen über ein Referendum das zweite Wort zu.
-3
+## 4.1. Gemeinsame Bestimmungen
 
-Hierauf erfolgt die Anfrage an die Gemeindeversammlung.
+###### Art. 24 Geltungsbereich
 
-Art. 16a34
+<sup>1</sup> Dem Urnenverfahren unterliegen:
 
-Äusserungsrecht bei Ortsplanungen
+- a. die Abstimmungen des Bundes;
+- b. \* die Abstimmungen des Kantons
+- c. \* …
+- d. die Abstimmungen der Gemeinden:
+  -  bei der Gesamterneuerung des Einwohnergemeinderates;
+  -  bei Initiativen in der Form der ausgearbeiteten Vorlage auf Erlass, Änderung oder Aufhebung von Verordnungen und allgemeinverbindlichen Reglementen mit Gegenantrag;
+  -  wenn die Gemeindeversammlung oder der Gemeinderat dies beschliessen;
+  -  wenn hundert Stimmberechtigte oder in Gemeinden mit weniger als tausend Stimmbürgern zehn Prozent der Stimmberechtigten innert zehn Tagen nach Veröffentlichung der Traktandenliste dem Gemeinderat für ein bestimmtes Traktandum ein gesondertes bezügliches Begehren schriftlich einreichen;
+  -  bei Stimmengleichheit nach offener Abstimmung bei Wahlen;
+  -  wenn die Gemeindeordnung dies vorsieht.
 
-Wird an einer Gemeindeversammlung über Anträge zum Erlass oder zur
-Änderung einer Ortsplanung abgestimmt, so steht den nicht stimmberechtigten Grundeigentümern das Recht zu, sich vorher an der Versammlung
-zum Verhandlungsgegenstand zu äussern.
-Art. 17
+###### Art. 25 Durchführung
 
-Anträge
-1. Grundsatz
+<sup>1</sup> Die eidgenössischen und kantonalen Urnenabstimmungen werden in den Einwohnergemeinden durchgeführt.
 
-1
+<sup>2</sup> Die Abstimmung ist in allen Gemeinden an den gleichen Tagen durchzuführen.
 
-Jeder Stimmberechtigte kann zu den gemeinderätlichen Vorlagen
-Änderungs-, Rückweisungs-, Verwerfungs- sowie Ordnungsanträge stellen.
-2
+###### Art. 26 Bekanntgabe
 
-Über den behördlichen Antrag wird nur abgestimmt, wenn ein Änderungs-,
-Verwerfungs- oder Rückweisungsantrag gestellt wurde oder wenn der
-Versammlungsleiter oder der Gemeinderat ausnahmsweise die Abstimmung
-verfügt.
-Art. 1835
+<sup>1</sup> Traktanden und Datum einer Urnenabstimmung sind mindestens vier Wochen vorher im Amtsblatt bekanntzugeben.
 
-2. Änderungsanträge
-a. Zulässigkeit
+<sup>2</sup> Bei Wahlen beträgt die Frist acht Wochen. Mit der Bekanntgabe ist zur Einreichung von Wahlvorschlägen aufzufordern. \*
 
-1
+###### Art. 27 Stimmrechtsausweis
 
-Änderungsanträge sind für jedes Geschäft gesondert, spätestens eine
-Woche vor der Versammlung schriftlich und kurz begründet bei der
-Gemeindekanzlei einzureichen.
-2
+<sup>1</sup> Dem Stimmberechtigten ist ein Stimmrechtsausweis zuzustellen, der als amtlicher Ausweis gekennzeichnet sein muss.
 
-Die Änderungsanträge sind an der Versammlung durch die
-Gemeindekanzlei den Stimmbürgern schriftlich auszuhändigen oder gut
-sichtbar anzuschlagen.
-3
+<sup>2</sup> Der Stimmrechtsausweis enthält die zur Identifizierung erforderlichen Angaben über die Person des Stimmberechtigten.
 
-Änderungsanträge haben mit dem Hauptantrag die Einheit der Materie zu
-wahren.
-4
-Der Gemeinderat darf rechtswidrige oder nicht begründete Anträge nicht
-zur Abstimmung vorlegen.
-5
+<sup>3</sup> Ist die Stimmberechtigung unterschiedlich, müssen sich die Stimmrechtsausweise in der Farbe oder durch einen gut sichtbaren Aufdruck unterscheiden.
 
-Bei Ortsplanungen sind Änderungsanträge unzulässig.36
+###### Art. 28 \* Stimmaterial
 
-Art. 19
+<sup>1</sup> Der Stimmrechtsausweis sowie der Stimm- und Wahlzettel sind von der Gemeinde den Stimmberechtigten mindestens drei und frühestens vier Wochen vor dem Abstimmungstag zuzustellen. Die Abstimmungsvorlage und die erläuternde Botschaft dürfen auch früher abgegeben werden. \*
 
-b. Beratung
+<sup>2</sup> Die Abstimmungsvorlage und die erläuternde Botschaft sind überdies auch elektronisch allgemein zugänglich zu machen. Nur bei Vorliegen wichtiger Gründe kann ausnahmsweise darauf verzichtet werden. \*
 
-1
+###### Art. 29 \* Stimmabgabe a. Grundsätze
 
-Nach Schluss der Umfrage fasst der Versammlungsleiter die Anträge
-zusammen und lässt darüber abstimmen. Über Eventualanträge ist zuerst
-abzustimmen.
-2
-Über die in der Einzelberatung bereinigte
-Schlussabstimmung gesamthaft abzustimmen.
+<sup>1</sup> Die Stimmberechtigten können ihre Stimme persönlich an der Urne oder brieflich abgeben.
 
-Vorlage
+<sup>2</sup> Bei der Stimmabgabe haben die Stimmberechtigten ihren Stimmrechtsausweis zurückzugeben.
 
-ist
+<sup>3</sup> Das Stimmgeheimnis ist zu wahren.
 
-in
+###### Art. 30 \* b. Vorzeitige und briefliche Stimmabgabe
 
-einer
+<sup>1</sup> Die Stimmberechtigten können brieflich wählen und stimmen, sobald sie das amtliche Stimmaterial erhalten haben:
 
-3
-Die Versammlung kann vor der Schlussabstimmung beschliessen, diese
-sei geheim durchzuführen, sei es an der Gemeindeversammlung oder im
-Urnenverfahren ausserhalb der Gemeindeversammlung.37
+- a. während den ordentlichen Schalteröffnungszeiten bei der Gemeindekanzlei;
+- b. durch Rücksendung per Post;
+- c. durch Einwurf in den vom Gemeinderat bezeichneten Briefkasten (Abstimmungsbriefkasten).
 
-Abstimmungsgesetz
+<sup>2</sup> Die brieflich abgegebene Stimme muss vor Urnenschluss mit dem unterzeichneten Stimmrechtsausweis am Abstimmungstag beim Stimmbüro eingetroffen sein. \*
 
-Art. 20
+<sup>3</sup> Der Kantonsrat regelt die Einzelheiten der Erleichterungen bei der Stimmabgabe durch Verordnung.
 
-122.1
+###### Art. 30a \* c. Stimmabgabe Invalider
 
-3. Ordnungsanträge
+<sup>1</sup> Stimmberechtigte, die wegen Invalidität oder aus einem andern Grund dauernd unfähig sind, die für die Stimmabgabe nötigen Handlungen selbst vorzunehmen, können eine stimmberechtigte Vertrauensperson damit beauftragen. Die Vertrauensperson hat nach Anweisung und in Gegenwart der Stimmberechtigten oder des Stimmberechtigten den Stimm- oder Wahlzettel auszufüllen und die weiteren Handlungen an der Urne oder bei der brieflichen Stimmabgabe vorzunehmen.
 
-1
+<sup>2</sup> Eine Vertrauensperson darf bei der brieflichen Stimmabgabe nur für eine einzige Stimmberechtigte oder einen einzigen Stimmberechtigten handeln. An der Urne ist nur Mitgliedern des Stimmbüros das Mitwirken als Vertrauensperson gestattet. Die Vertrauensperson hat über den Inhalt der Stimmabgabe zu schweigen.
 
-Anträge auf Verschiebung sowie in bezug auf das Verfahren sind
-Ordnungsanträge.
-2
+###### Art. 31 \* d. Verbot der Stellvertretung
 
-Ist ein Ordnungsantrag gestellt, wird die Beratung über die Vorlage bis zu
-seiner Erledigung unterbrochen.
-Art. 21
+<sup>1</sup> Der Stimmberechtigte hat seine Stimme persönlich an der Urne abzugeben; Stellvertretung ist untersagt.
 
-Erwahrung des Ergebnisses
+<sup>2</sup> Bei brieflicher Stimmabgabe darf das verschlossene Rücksendekuvert durch Drittpersonen zur Post, zum Abstimmungsbriefkasten oder zur Gemeindekanzlei überbracht werden.
 
-1
+###### Art. 31a \* Verbotenes Vorgehen
 
-Die Stimmenzähler melden dem Versammlungsleiter einzeln ihre
-Ergebnisse. Das Mehr muss aus den Angaben der Stimmenzähler
-übereinstimmend hervorgehen.
-2
-Ist das Ergebnis nach einmaliger Wiederholung der Abstimmung noch
-immer nicht übereinstimmend, erfolgt Abzählung.
-3
+<sup>1</sup> Das planmässige Einsammeln, Ausfüllen oder Ändern von Stimm- und Wahlzetteln und das Verteilen schon ausgefüllter oder geänderter Stimm- und Wahlzettel ist verboten.
 
-Das Verfahren der Abzählung wird vom Versammlungsleiter oder, wenn die
-Versammlung mit seinem Vorschlag nicht einverstanden ist, von ihr
-festgesetzt. Nötigenfalls wird zuerst über das Verfahren abgestimmt.
-C. Wahlen
-Art. 22
+###### Art. 31b \* Ungültige Stimm- und Wahlzettel \*
 
-Wahlvorschläge
+<sup>1</sup> Nicht gültig sind:
 
-1
+- a. Stimm- und Wahlzettel, die nicht abgestempelt sind, sowie nicht amtliche Stimm- und Wahlzettel;
+- b. Stimm- und Wahlzettel, die anders als handschriftlich ausgefüllt sowie planmässig eingesammelt, ausgefüllt oder abgeändert worden sind;
+- c. Stimm- und Wahlzettel, die den Willen des Stimmenden nicht eindeutig erkennen lassen;
+- d. Stimm- und Wahlzettel, die ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten;
+- e. \* Wahlzettel, die mehr Namen enthalten, als Sitze zu vergeben sind.
+- f. \* …
 
-Der Versammlungsleiter ersucht die Versammlung um Wahlvorschläge.
+<sup>2</sup> Eine brieflich abgegebene Stimme ist überdies ungültig, wenn: \*
 
-2
+- a. sie nach Urnenschluss beim Stimmbüro eintrifft;
+- b. \* der Stimmrechtsausweis nicht beiliegt;
+- c. \* der Stimmrechtsausweis nicht unterzeichnet ist;
+- d. \* der Stimm- oder Wahlzettel nicht in einem neutralen oder im amtlichen anonymisierten Rücksendekuvert ist.
 
-Nach Schluss der Umfrage gefallene Vorschläge sind ungültig.
+<sup>3</sup> Als leer gilt ein Stimm- oder Wahlzettel, auf dem sich keine Stimme befindet.
 
-3
+<sup>4</sup> … \*
 
-Die Vorschläge werden vom Versammlungsleiter in der Reihenfolge, wie
-sie eingegangen sind, wiederholt und einzeln in die Wahl gebracht.
-Art. 23
+<sup>5</sup> Enthält das Rücksendekuvert für eine Abstimmung oder Wahl keinen Stimm- oder Wahlzettel, so wird dies als „nicht gestimmt“ oder „nicht gewählt“ gewertet. \*
 
-Erforderliches Mehr
+###### Art. 32 Stimmbüro
 
-1
-Eine Wahl ist zustandegekommen, wenn ein Vorgeschlagener das
-absolute Mehr der Stimmenden erreicht hat.
-2
-Kommt keine Wahl zustande, fällt der Reihe nach je ein Vorschlag, auf den
-am wenigsten Stimmen entfallen sind, aus der Wahl. Können die
-Stimmenzähler nach zweimaliger Aufnahme des Handmehrs nicht
-übereinstimmend erklären, wer aus der Wahl fällt, so können vom
-Versammlungsleiter, jedoch nur im Einverständnis der Gemeindeversammlung, gleichzeitig zwei Vorschläge als aus der Wahl fallend erklärt werden.
-Andernfalls muss abgestimmt werden, wer aus der Wahl fällt.
-3
+<sup>1</sup> Der Gemeinderat wählt nach den Gesamterneuerungswahlen des Gemeinderates für eine Amtsdauer von vier Jahren ein Stimmbüro. Die Zahl der ordentlichen und der Ersatzmitglieder richtet sich nach der Anzahl der jeweils aufzustellenden Urnen. Der Gemeinderat bezeichnet einen Präsidenten und einen Stellvertreter.
 
-Abzählung darf erst erfolgen, wenn nicht mehr als drei Vorgeschlagene
-miteinander in der gleichen Wahl stehen.
-III. Geheime Abstimmung an der Gemeindeversammlung38
-Art. 23a39
+<sup>2</sup> Die Leitung und Durchführung der Urnenabstimmungen werden einem Ausschuss aus dem Stimmbüro übertragen.
 
-Verfahren
+<sup>3</sup> Bei jeder Urne müssen während der Urnenöffnungsdauer mindestens zwei Mitglieder des Stimmbüros anwesend sein und für den ordnungsgemässen Verlauf des Verfahrens sorgen. \*
 
-1
-Die Gemeindeversammlung kann beschliessen, eine Abstimmung sei
-während oder unmittelbar nach der Versammlung geheim durchzuführen.
-2
+<sup>4</sup> Über die Abstimmung ist vom Stimmbüro ein Protokoll aufzunehmen, zu unterzeichnen und im Gemeindearchiv niederzulegen.
 
-Dieser Abstimmung können nur Traktanden der Gemeindeversammlung
-unterliegen.
-3
+<sup>5</sup> Der Gemeinderat kann nötigenfalls zusätzliche Stimmenzähler aufbieten. \*
 
-Der Versammlungsleiter bestimmt die Art der Durchführung. Er hat für eine
-zweckmässige Kontrolle der Stimmberechtigten zu sorgen.
-4
+## 4.2. Sachabstimmungen
 
-Das erforderliche Abstimmungsmaterial ist jederzeit zur Verfügung zu
-halten.
+###### Art. 33 \* Botschaft
 
-Abstimmungsgesetz
+<sup>1</sup> Der Regierungsrat bzw. der Gemeinderat informiert die Stimmberechtigten über die Abstimmungsvorlagen. Sie beachten dabei die Grundsätze der Vollständigkeit, der Sachlichkeit, der Transparenz und der Verhältnismässigkeit.
 
-122.1
+<sup>2</sup> Der Regierungsrat bzw. der Gemeinderat erläutert die Abstimmungsvorlagen in einer kurzen, sachlichen Botschaft, die auch den Auffassungen wesentlicher Minderheiten Rechnung trägt. Sie enthält den Wortlaut der auf dem Stimmzettel gestellten Fragen. Bei Volksbegehren und Referenden teilen die Urheberkomitees ihre Argumente dem Regierungsrat bzw. Gemeinderat mit; dieser berücksichtigt sie in seiner erläuternden Botschaft. Der Regierungsrat bzw. der Gemeinderat kann ehrverletzende, krass wahrheitswidrige oder zu lange Äusserungen ändern oder zurückweisen.
 
-5
+###### Art. 33a \* Initiativen mit Gegenantrag
 
-Die Urnen bleiben so lange geöffnet, bis der Versammlungsleiter nach
-deutlich erfolgter Umfrage, ob noch jemand stimmen wolle, Schluss der
-Abstimmung erklärt.
-6
+<sup>1</sup> Bei der Abstimmung über Initiativen und Gegenantrag werden den Stimmberechtigten auf dem gleichen Stimmzettel drei Fragen vorgelegt. Jeder Stimmberechtigte kann uneingeschränkt erklären:
 
-Das Ergebnis wird durch die Stimmenzähler der Gemeindeversammlung
-sofort ermittelt und ist endgültig. Es wird der Versammlung eröffnet und im
-Amtsblatt bekanntgegeben.
-7
+- a. ob er die Initiative dem geltenden Recht vorziehe;
+- b. ob er den Gegenantrag dem geltenden Recht vorziehe;
+- c. welche der beiden Vorlagen in Kraft treten soll, wenn sowohl Initiative als auch Gegenantrag angenommen werden.
 
-Die Bestimmungen über das Urnenverfahren sind sinngemäss anwendbar.
+<sup>2</sup> Alle drei Fragen können unabhängig voneinander beantwortet werden. Das absolute Mehr wird für jede Frage getrennt ermittelt. Unbeantwortete Fragen fallen ausser Betracht.
 
-IV. Urnenabstimmungen40
-A. Gemeinsame Bestimmungen
-Art. 24
+<sup>3</sup> Werden sowohl Initiative als auch Gegenantrag angenommen, so entscheidet das Ergebnis der dritten Frage.
 
-Geltungsbereich
+###### Art. 34 Verfahren
 
-Dem Urnenverfahren unterliegen:
-a. die Abstimmungen des Bundes;
-b. die Abstimmungen des Kantons;
-1. bis 3.41
-c. ...42
-d. die Abstimmungen der Gemeinden:
-1. bei der Gesamterneuerung des Einwohnergemeinderates;
-1a. bei Initiativen in der Form der ausgearbeiteten Vorlage auf Erlass,
-Änderung oder Aufhebung von Verordnungen und allgemeinverbindlichen Reglementen mit Gegenantrag;43
-2. wenn die Gemeindeversammlung oder der Gemeinderat dies
-beschliessen;44
-3. wenn hundert Stimmberechtigte oder in Gemeinden mit weniger als
-tausend Stimmbürgern zehn Prozent der Stimmberechtigten innert
-zehn Tagen nach Veröffentlichung der Traktandenliste dem
-Gemeinderat für ein bestimmtes Traktandum ein gesondertes
-bezügliches Begehren schriftlich einreichen;45
-4. bei Stimmengleichheit nach offener Abstimmung bei Wahlen;46
-5. wenn die Gemeindeordnung dies vorsieht.
-Art. 25
+<sup>1</sup> Der Kantonsrat regelt das Abstimmungsverfahren durch Verordnung.
 
-Durchführung
+## 4.3. Wahlen
 
-1
-Die eidgenössischen und kantonalen Urnenabstimmungen werden in den
-Einwohnergemeinden durchgeführt.
-2
+### 4.3.1. Grundsätze \*
 
-Die Abstimmung ist in allen Gemeinden an den gleichen Tagen durchzuführen.
-Art. 26
+###### Art. 35 \* Wahlverfahren
 
-Bekanntgabe
+<sup>1</sup> Die Wahlen des Kantonsrates erfolgen nach dem Verhältniswahlverfahren, die übrigen Wahlen nach dem Mehrheitswahlverfahren unter angemessener Berücksichtigung der Minderheiten.
 
-1
+###### Art. 35a \* Rücktritte
 
-Traktanden und Datum einer Urnenabstimmung sind mindestens vier
-Wochen vorher im Amtsblatt bekanntzugeben.
-2
-Bei Wahlen beträgt die Frist acht Wochen. Mit der Bekanntgabe ist zur
-Einreichung von Wahlvorschlägen aufzufordern.47
+<sup>1</sup> Rücktritte aus Behörden auf das Ende eines Amtsjahres sind in der Regel bis Ende November des Vorjahres bekannt zu geben.
 
-Art. 27
+<sup>2</sup> Wird ein Behördemitglied während des Amtsjahres in eine andere Behörde gewählt oder in ein anderes öffentliches Amt berufen oder liegen gesundheitliche oder andere wichtige Gründe vor, so kann der Kantonsrat den vom Volk oder vom Kantonsrat gewählten Behördemitgliedern, der Regierungsrat den übrigen kantonalen Behördemitgliedern sowie der Gemeinderat den kommunalen Behördemitgliedern einen vorzeitigen Rücktritt während des Amtsjahres bewilligen. \*
 
-Stimmrechtsausweis
+### 4.3.2. Gesamterneuerungswahlen
 
-1
+###### Art. 36 Wahlvorschläge a. Inhalt
 
-Dem Stimmberechtigten ist ein Stimmrechtsausweis zuzustellen, der als
-amtlicher Ausweis gekennzeichnet sein muss.
-2
-Der Stimmrechtsausweis enthält die zur Identifizierung erforderlichen
-Angaben über die Person des Stimmberechtigten.
+<sup>1</sup> Die Wahlvorschläge dürfen höchstens so viele Namen wählbarer Personen enthalten, als Vertreter zu wählen sind.
 
-Abstimmungsgesetz
+<sup>2</sup> Sind mehrere Vertreter zu wählen, müssen die einzelnen Kandidatennamen untereinander in einer Kolonne aufgeführt werden.
 
-122.1
+<sup>3</sup> Enthält ein Wahlvorschlag überzählige Namen, werden die letzten vom Gemeinderat gestrichen.
 
-3
+###### Art. 37 b. Einreichung
 
-Ist die Stimmberechtigung unterschiedlich, müssen sich die Stimmrechtsausweise in der Farbe oder durch einen gut sichtbaren Aufdruck
-unterscheiden.
-Art. 2848
+<sup>1</sup> Die Wahlvorschläge können bis zum 41. Tag (dem sechstletzten Montag) vor dem Wahlsonntag bei der Gemeindekanzlei schriftlich eingereicht werden. Sie sind zu ihrer Unterscheidung von andern Wahlvorschlägen mit einer Bezeichnung zu versehen. \*
 
-Stimmaterial
+<sup>2</sup> Auf dem Wahlvorschlag sind die Kandidaten mit Namen, Vornamen, Beruf und Wohnadresse aufzuführen; nötigenfalls ist der Jahrgang anzugeben.
 
-1
+###### Art. 38 c. Unterzeichnung
 
-Der Stimmrechtsausweis sowie der Stimm- und Wahlzettel sind von der
-Gemeinde den Stimmberechtigten mindestens drei und frühestens vier
-Wochen vor dem Abstimmungstag zuzustellen. Die Abstimmungsvorlage
-und die erläuternde Botschaft dürfen auch früher abgegeben werden.
-2
+<sup>1</sup> Jeder Wahlvorschlag muss von mindestens fünf in der betreffenden Gemeinde wohnhaften Stimmberechtigten eigenhändig unterzeichnet sein.
 
-Die Abstimmungsvorlage und die erläuternde Botschaft sind überdies auch
-elektronisch allgemein zugänglich zu machen. Nur bei Vorliegen wichtiger
-Gründe kann ausnahmsweise darauf verzichtet werden.
-Art. 2949
+<sup>2</sup> Der Erstunterzeichner ist berechtigt und verpflichtet, im Namen der Unterzeichner die zur Beseitigung von Anständen erforderlichen Erklärungen rechtsverbindlich abzugeben.
 
-Stimmabgabe
-a. Grundsätze
+<sup>3</sup> Ein Stimmberechtigter darf nicht mehr als einen Wahlvorschlag unterzeichnen.
 
-1
+<sup>4</sup> Er kann nach Einreichung des Wahlvorschlages seine Unterschrift nicht zurückziehen.
 
-Die Stimmberechtigten können ihre Stimme persönlich an der Urne oder
-brieflich abgeben.
-2
+###### Art. 39 \* d. Rückzug
 
-Bei der Stimmabgabe haben die Stimmberechtigten ihren Stimmrechtsausweis zurückzugeben.
-3
+<sup>1</sup> Ein Wahlvorschlag kann bis zum 37. Tag (dem sechstletzten Freitag) vor dem Wahlsonntag von der erstunterzeichnenden Person im Einverständnis mit der vorgeschlagenen Person durch schriftliche Erklärung an den Gemeinderat wieder zurückgezogen werden. \*
 
-Das Stimmgeheimnis ist zu wahren.
+###### Art. 40 \* e. Auflage
 
-Art. 3050
+<sup>1</sup> Die Wahlvorschläge liegen vom 41. Tag (dem sechstletzten Montag) vor dem Wahlsonntag an in der Gemeindekanzlei oder, wo keine besteht, an einem vom Gemeinderat bekannt gegebenen, geeigneten Ort zur Einsichtnahme auf. \*
 
-b. Vorzeitige und briefliche Stimmabgabe
+###### Art. 41 \* Einverständnis mit dem Wahlvorschlag
 
-1
-Die Stimmberechtigten können brieflich wählen und stimmen, sobald sie
-das amtliche Stimmaterial erhalten haben:
-a. während
-den
-ordentlichen
-Schalteröffnungszeiten
-bei
-der
-Gemeindekanzlei,
-b. durch Rücksendung per Post,
-c. durch Einwurf in den vom Gemeinderat bezeichneten Briefkasten
-(Abstimmungsbriefkasten).
-2
+<sup>1</sup> Dem Wahlvorschlag ist die Erklärung der vorgeschlagenen Person beizulegen, dass sie mit ihrer Kandidatur einverstanden ist.
 
-Die brieflich abgegebene Stimme muss vor Urnenschluss mit dem
-unterzeichneten Stimmrechtsausweis am Abstimmungstag beim Stimmbüro
-eingetroffen sein.51
-3
+<sup>2</sup> Fehlt eine solche Erklärung, setzt der Gemeinderat der vorgeschlagenen Person eine Frist bis zum 37. Tag (dem sechstletzten Freitag) vor dem Wahlsonntag für eine allfällige Ablehnung. \*
 
-Der Kantonsrat regelt die Einzelheiten der Erleichterungen bei der
-Stimmabgabe durch Verordnung.
-Art. 30a52
+<sup>3</sup> Lehnt eine vorgeschlagene Person ab, so wird ihr Name von Amtes wegen auf dem Wahlvorschlag gestrichen. \*
 
-c. Stimmabgabe Invalider
+###### Art. 42 Mehrfach Vorgeschlagene
 
-1
+<sup>1</sup> Steht eine vorgeschlagene Person auf mehr als einem Wahlvorschlag, fordert der Gemeinderat sie auf, bis zum 37. Tag (dem sechstletzten Freitag) vor dem Wahlsonntag zu erklären, auf welchem Vorschlag ihr Name stehen bleiben soll. Erfolgt keine Erklärung, so entscheidet dies der Gemeinderat durch das Los. Auf den andern Wahlvorschlägen ist dieser Name zu streichen. \*
 
-Stimmberechtigte, die wegen Invalidität oder aus einem andern Grund
-dauernd unfähig sind, die für die Stimmabgabe nötigen Handlungen selbst
-vorzunehmen, können eine stimmberechtigte Vertrauensperson damit
-beauftragen. Die Vertrauensperson hat nach Anweisung und in Gegenwart
-der Stimmberechtigten oder des Stimmberechtigten den Stimm- oder
-Wahlzettel auszufüllen und die weiteren Handlungen an der Urne oder bei
-der brieflichen Stimmabgabe vorzunehmen.
-2
+###### Art. 43 Prüfung des Wahlvorschlages
 
-Eine Vertrauensperson darf bei der brieflichen Stimmabgabe nur für eine
-einzige Stimmberechtigte oder einen einzigen Stimmberechtigten handeln.
-An der Urne ist nur Mitgliedern des Stimmbüros das Mitwirken als
-Vertrauensperson gestattet. Die Vertrauensperson hat über den Inhalt der
-Stimmabgabe zu schweigen.
-Art. 3153
-1
+<sup>1</sup> Der Gemeinderat prüft die Wahlvorschläge auf die gesetzlichen Erfordernisse und auf die Gültigkeit der Unterschriften.
 
-d. Verbot der Stellvertretung
+<sup>2</sup> Er streicht die Namen nicht wählbarer Kandidatinnen oder Kandidaten und setzt den unterzeichnenden Personen eine Frist bis zum 33. Tag (dem fünftletzten Dienstag) vor dem Wahlsonntag, innert der sie Ersatzvorschläge für amtlich gestrichene Vorgeschlagene einreichen, die Bezeichnung von Vorgeschlagenen verbessern oder die Bezeichnung des Wahlvorschlages zum Zweck einer deutlichen Unterscheidung von andern Vorschlägen ändern können. \*
 
-Der Stimmberechtigte hat seine Stimme persönlich an der Urne
-abzugeben; Stellvertretung ist untersagt.
+###### Art. 44 \* Bereinigte Wahlvorschläge
 
-Abstimmungsgesetz
+<sup>1</sup> An den bereinigten Wahlvorschlägen darf nichts geändert werden.
 
-122.1
+<sup>2</sup> Sie werden mit einer Ordnungsnummer versehen, die vom Gemeinderat auszulosen ist.
 
-2
+<sup>3</sup> Der Gemeinderat lässt die Wahlvorschläge gruppenweise in der Reihenfolge ihrer Numerierung und in klar unterscheidbarer Anordnung unter der eingereichten Bezeichnung auf einen Wahlzettel drucken. Der Zusatz hinter den Kandidatennamen «bisher» oder «neu» ist gestattet.
 
-Bei brieflicher Stimmabgabe darf das verschlossene Rücksendekuvert
-durch Drittpersonen zur Post, zum Abstimmungsbriefkasten oder zur
-Gemeindekanzlei überbracht werden.
+###### Art. 45 \* …
 
-Art. 31a54
+###### Art. 46 Ausübung des Wahlrechtes
 
-Verbotenes Vorgehen
+<sup>1</sup> Der Wähler darf nur jenen Kandidaten die Stimme geben, die auf dem Wahlzettel stehen.
 
-Das planmässige Einsammeln, Ausfüllen oder Ändern von Stimm- und
-Wahlzetteln und das Verteilen schon ausgefüllter oder geänderter Stimmund Wahlzettel ist verboten.
-Art. 31b55
+<sup>2</sup> … \*
 
-Ungültige Stimm- und Wahlzettel 56
+###### Art. 47–49 \* …
 
-1
+###### Art. 50 Zustandekommen der Wahl
 
-Nicht gültig sind:
-a. Stimm- und Wahlzettel, die nicht abgestempelt sind, sowie nicht amtliche
-Stimm- und Wahlzettel;
-b. Stimm- und Wahlzettel, die anders als handschriftlich ausgefüllt sowie
-planmässig eingesammelt, ausgefüllt oder abgeändert worden sind;
-c. Stimm- und Wahlzettel, die den Willen des Stimmenden nicht eindeutig
-erkennen lassen;
-d. Stimm- und Wahlzettel, die ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten;
-e. Wahlzettel, die mehr Namen enthalten, als Sitze zu vergeben sind.57
-f. ...58
-2
+<sup>1</sup> Für das Zustandekommen einer Wahl ist im ersten Wahlgang das absolute Mehr der gültigen Stimmen und im zweiten Wahlgang das relative Mehr massgebend. Das absolute Mehr wird für alle Kandidaten einer Behörde gemeinsam ermittelt.
 
-Eine brieflich abgegebene Stimme ist überdies ungültig, wenn:
-a. sie nach Urnenschluss beim Stimmbüro eintrifft;59
-b. der Stimmrechtsausweis nicht beiliegt;60
-c. der Stimmrechtsausweis nicht unterzeichnet ist;61
-d. der Stimm- oder Wahlzettel nicht in einem neutralen oder im amtlichen
-anonymisierten Rücksendekuvert ist.62
-3
+<sup>2</sup> Vereinigen im ersten Wahlgang mehr Kandidaten als zu wählen sind oder Kandidaten, die nicht zugleich derselben Behörde angehören können, das absolute Mehr auf sich, so gelten jene mit der höheren Stimmenzahl als gewählt.
 
-Als leer gilt ein Stimm- oder Wahlzettel, auf dem sich keine Stimme
-befindet.
-4
+###### Art. 51 Zweiter Wahlgang
 
-...63
+<sup>1</sup> Ein allenfalls notwendig werdender zweiter Wahlgang hat in der Regel fünf Wochen nach dem ersten Wahlgang stattzufinden. \*
 
-5
+<sup>2</sup> Die im ersten Wahlgang nicht gewählten Kandidatinnen und Kandidaten werden auf dem Wahlzettel des zweiten Wahlganges wieder aufgeführt, wenn sie nicht bis am Mittwoch nach dem ersten Wahlgang durch schriftliche Mitteilung an die Gemeindekanzlei auf ihre Kandidatur verzichten. Neue Wahlvorschläge sind spätestens am Donnerstag nach dem ersten Wahlgang bei der Gemeindekanzlei einzureichen. \*
 
-Enthält das Rücksendekuvert für eine Abstimmung oder Wahl keinen
-Stimm- oder Wahlzettel, so wird dies als „nicht gestimmt“ oder „nicht
-gewählt“ gewertet.64
-Art. 32
+<sup>3</sup> Die Bestimmungen von Art. 36 ff. dieses Gesetzes, ausgenommen Art. 39, werden sachgemäss angewendet; bei kantonalen Wahlen und kommunalen Gesamterneuerungswahlen bestimmt der Regierungsrat, bei kommunalen Einzelwahlen der Gemeinderat die erforderlichen Fristen. \*
 
-Stimmbüro
+<sup>4</sup> Bei gleicher Stimmenzahl entscheidet der Gemeinderat durch das Los.
 
-1
-Der Gemeinderat wählt nach den Gesamterneuerungswahlen des
-Gemeinderates für eine Amtsdauer von vier Jahren ein Stimmbüro. Die Zahl
-der ordentlichen und der Ersatzmitglieder richtet sich nach der Anzahl der
-jeweils aufzustellenden Urnen. Der Gemeinderat bezeichnet einen
-Präsidenten und einen Stellvertreter.
-2
+###### Art. 52 Stille Wahl, Ergänzungswahl
 
-Die Leitung und Durchführung der Urnenabstimmungen werden einem
-Ausschuss aus dem Stimmbüro übertragen.
-3
+<sup>1</sup> Überschreitet die Gesamtzahl der Kandidaten nicht die Zahl der zu wählenden Vertreter, werden die Kandidaten ohne Wahlverhandlung vom Gemeinderat als gewählt erklärt.
 
-Bei jeder Urne müssen während der Urnenöffnungsdauer mindestens zwei
-Mitglieder des Stimmbüros anwesend sein und für den ordnungsgemässen
-Verlauf des Verfahrens sorgen.65...66
-4
+<sup>2</sup> Ist die Gesamtzahl der Kandidaten geringer als die Zahl der zu wählenden Vertreter, werden zunächst die Kandidaten als gewählt erklärt. Für die unbesetzt gebliebenen Sitze finden Ergänzungswahlen nach den für die Hauptwahlen geltenden Vorschriften statt.
 
-Über die Abstimmung ist vom Stimmbüro ein Protokoll aufzunehmen, zu
-unterzeichnen und im Gemeindearchiv niederzulegen.
-5
+<sup>3</sup> Sind keine Wahlvorschläge vorhanden, können die Wähler für beliebige wählbare Personen stimmen; es sind jene gewählt, die am meisten Stimmen erhalten haben. Bei gleicher Stimmenzahl entscheidet der Gemeinderat durch das Los.
 
-Der Gemeinderat kann nötigenfalls zusätzliche Stimmenzähler aufbieten.67
+### 4.3.3. Übrige Wahlen
 
-Abstimmungsgesetz
+###### Art. 53 \* Einzelwahlen
 
-122.1
+<sup>1</sup> Auf Einzelwahlen werden sachgemäss die Bestimmungen von Art. 36 ff. dieses Gesetzes über die Gesamterneuerungswahlen angewendet, sofern nachfolgend nicht etwas anderes bestimmt ist.
 
-B. Sachabstimmungen
-Art. 3368
+<sup>2</sup> Wahlvorschläge, ausgenommen für die Nationalrats- bzw. die Ständeratswahl, dürfen auch mehr Namen enthalten, als Vertreter zu wählen sind. \*
 
-Botschaft
+<sup>3</sup> Der Gemeinderat lässt im ersten Wahlgang die Namen der vorgeschlagenen Personen mit der angegebenen Bezeichnung in ausgeloster Reihenfolge auf einen Wahlzettel drucken. Auf dem Wahlzettel ist die Anzahl der zu wählenden Mitglieder der betreffenden Behörde anzugeben. \*
 
-1
+<sup>4</sup> Ein zweiter Wahlgang hat in der Regel innerhalb von vier Wochen nach dem ersten Wahlgang stattzufinden. \*
 
-Der Regierungsrat bzw. der Gemeinderat informiert die Stimmberechtigten
-über die Abstimmungsvorlagen. Sie beachten dabei die Grundsätze der
-Vollständigkeit, der Sachlichkeit, der Transparenz und der Verhältnismässigkeit.
+<sup>5</sup> Der Gemeinderat kann bestimmen, dass die Wahl des Präsidiums und des Vizepräsidiums des Gemeinderates zusammen mit den Gesamterneuerungswahlen durchgeführt wird. \*
 
-2
+<sup>6</sup> Eine Ersatzwahl kann unterbleiben, wenn innert sechs Monaten Gesamterneuerungswahlen stattfinden. \*
 
-Der
-Regierungsrat
-bzw.
-der
-Gemeinderat
-erläutert
-die
-Abstimmungsvorlagen in einer kurzen, sachlichen Botschaft, die auch den
-Auffassungen wesentlicher Minderheiten Rechnung trägt. Sie enthält den
-Wortlaut der auf dem Stimmzettel gestellten Fragen. Bei Volksbegehren und
-Referenden teilen die Urheberkomitees ihre Argumente dem Regierungsrat
-bzw. Gemeinderat mit; dieser berücksichtigt sie in seiner erläuternden
-Botschaft. Der Regierungsrat bzw. der Gemeinderat kann ehrverletzende,
-krass wahrheitswidrige oder zu lange Äusserungen ändern oder
-zurückweisen.
-Art. 33a69
+###### Art. 53a \* Nationalratswahl
 
-Initiativen mit Gegenantrag
+<sup>1</sup> Acht Wochen vor dem Wahlsonntag fordert der Regierungsrat im Amtsblatt zur Einreichung von Wahlvorschlägen für die Nationalratswahl auf. \*
 
-1
-Bei der Abstimmung über Initiativen und Gegenantrag werden den
-Stimmberechtigten auf dem gleichen Stimmzettel drei Fragen vorgelegt.
-Jeder Stimmberechtigte kann uneingeschränkt erklären:
-a. ob er die Initiative dem geltenden Recht vorziehe;
-b. ob er den Gegenantrag dem geltenden Recht vorziehe;
-c. welche der beiden Vorlagen in Kraft treten soll, wenn sowohl Initiative als
-auch Gegenantrag angenommen werden.
-2
+<sup>2</sup> Jeder Wahlvorschlag muss von mindestens fünf im Kanton wohnhaften Stimmberechtigten unterzeichnet sein.
 
-Alle drei Fragen können unabhängig voneinander beantwortet werden. Das
-absolute Mehr wird für jede Frage getrennt ermittelt. Unbeantwortete Fragen
-fallen ausser Betracht.
-3
+<sup>3</sup> Jeder Vorgeschlagene muss schriftlich bestätigen, dass er den Wahlvorschlag annimmt. Fehlt die Bestätigung, so wird sein Name gestrichen.
 
-Werden sowohl Initiative als auch Gegenantrag angenommen, so
-entscheidet das Ergebnis der dritten Frage.
-Art. 34
+<sup>4</sup> Die Wahlvorschläge können bis zum 48. Tag (7. Montag) um 12.00 Uhr vor dem Wahlsonntag bei der Staatskanzlei eingereicht werden. Wird bis zu diesem Zeitpunkt nur eine einzige gültige Kandidatur angemeldet, so erklärt der Regierungsrat die angemeldete Person als gewählt. \*
 
-Verfahren
+###### Art. 53b \* Ständeratswahl
 
-Der Kantonsrat regelt das Abstimmungsverfahren durch Verordnung.
-C. Wahlen
-1. Grundsätze70
-Art. 3571
+<sup>1</sup> Die Wahl des Mitglieds des Ständerates erfolgt im gleichen Verfahren wie die Nationalratswahl. Gewählt ist, wer im ersten Wahlgang das absolute Mehr, im zweiten Wahlgang das relative Mehr der Stimmen erreicht.
 
-Wahlverfahren
+<sup>2</sup> Die Amtsdauer und das Amtsjahr des Mitgliedes des Ständerates entsprechen demjenigen des Nationalrates.
 
-Die Wahlen des Kantonsrates erfolgen nach dem Verhältniswahlverfahren,
-die übrigen Wahlen nach dem Mehrheitswahlverfahren unter angemessener
-Berücksichtigung der Minderheiten.
-Art. 35a72
+###### Art. 53c \* Regierungsrats- und Gerichtswahlen
 
-Rücktritte
+<sup>1</sup> Für die Wahlen der Mitglieder des Regierungsrates sowie der Präsidien und Mitglieder des Obergerichts, des Verwaltungsgerichts und des Kantonsgerichts gelten sinngemäss die Bestimmungen von Art. 36 ff. und 53 dieses Gesetzes, sofern nachfolgend nicht etwas anderes bestimmt ist.
 
-1
+<sup>2</sup> Wahlkreis ist der Kanton. Die in der Abstimmungsgesetzgebung dem Gemeinderat zugewiesenen Aufgaben und Befugnisse werden durch den Regierungsrat wahrgenommen. Er kann in Kreisschreiben und Wahlanordnungen einzelne Aufgaben und Befugnisse an die Staatskanzlei übertragen. \*
 
-Rücktritte aus Behörden auf das Ende eines Amtsjahres sind in der Regel
-bis Ende November des Vorjahres bekannt zu geben.
-2
+<sup>3</sup> … \*
 
-Wird ein Behördemitglied während des Amtsjahres in eine andere Behörde
-gewählt oder in ein anderes öffentliches Amt berufen oder liegen
-gesundheitliche oder andere wichtige Gründe vor, so kann der Kantonsrat
-den vom Volk oder vom Kantonsrat gewählten Behördemitgliedern, der
-Regierungsrat den übrigen kantonalen Behördemitgliedern sowie der
+<sup>4</sup> Bei Wahlvorschlägen für Gerichtspräsidien ist die Erfüllung der gesetzlichen Wählbarkeitsvoraussetzungen zu belegen. Für die Wahl muss der für das Stimmrecht (Art. 46 Abs. 1 KV) erforderliche Wohnsitz spätestens mit dem Amtsantritt gegeben sein.
 
-Abstimmungsgesetz
+<sup>5</sup> Art. 52 Abs. 3 dieses Gesetzes findet für die Wahl von Gerichtspräsidien keine Anwendung.
 
-122.1
+# 4a. Volksbegehren und Referendum \*
 
-Gemeinderat den kommunalen Behördemitgliedern einen vorzeitigen
-Rücktritt während des Amtsjahres bewilligen.73
-2. Gesamterneuerungswahlen
-Art. 36
+## 4a.1. Volksbegehren \*
 
-Wahlvorschläge
-a. Inhalt
+###### Art. 53d \* Unterschriftenlisten
 
-1
+<sup>1</sup> Die Unterschriftenlisten für Volksbegehren dürfen in Form und Inhalt nicht voneinander abweichen. Sie haben zu enthalten:
 
-Die Wahlvorschläge dürfen höchstens so viele Namen wählbarer Personen
-enthalten, als Vertreter zu wählen sind.
-2
+- a. die Gemeinde, in welcher die unterzeichnenden Personen politischen Wohnsitz haben;
+- b. den Wortlaut des Volksbegehrens mit Begründung;
+- c. die Namen und Adressen eines mindestens dreiköpfigen Initiativkomitees sowie die Rückzugsberechtigten;
+- d. eine vorbehaltlose Rückzugsklausel;
+- e. \* den Hinweis, dass sich strafbar macht, wer das Ergebnis der Unterschriftensammlung für ein Volksbegehren fälscht (Art. 282 Strafgesetzbuch[^8]) oder wer bei der Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 Strafgesetzbuch).
 
-Sind mehrere Vertreter zu wählen, müssen die einzelnen
-Kandidatennamen untereinander in einer Kolonne aufgeführt werden.
-3
+<sup>2</sup> Werden mehrere Volksbegehren zur Unterzeichnung aufgelegt, so bildet jedes einzelne Gegenstand einer eigenen Unterschriftenliste.
 
-Enthält ein Wahlvorschlag überzählige Namen, werden die letzten vom
-Gemeinderat gestrichen.
-Art. 37
+<sup>3</sup> Wer eine elektronisch zur Verfügung gestellte Unterschriftenliste für Volksbegehren herunterlädt, ist dafür verantwortlich, dass diese allen gesetzlichen Formerfordernissen genügt. \*
 
-b. Einreichung
+###### Art. 53e \* Vorprüfung
 
-1
+<sup>1</sup> Das Initiativkomitee hat vor Beginn der Unterschriftensammlung bei kantonalen Volksbegehren durch die Staatskanzlei prüfen zu lassen, ob die Unterschriftenlisten den gesetzlichen Erfordernissen entsprechen. \*
 
-Die Wahlvorschläge können bis zum 41. Tag (dem sechstletzten Montag)
-vor dem Wahlsonntag bei der Gemeindekanzlei schriftlich eingereicht
-werden. Sie sind zu ihrer Unterscheidung von andern Wahlvorschlägen mit
-einer Bezeichnung zu versehen.74
-2
+<sup>2</sup> Das Vorprüfungsergebnis ist dem Initiativkomitee innert Monatsfrist mitzuteilen.
 
-Auf dem Wahlvorschlag sind die Kandidaten mit Namen, Vornamen, Beruf
-und Wohnadresse aufzuführen; nötigenfalls ist der Jahrgang anzugeben.
-Art. 38
+###### Art. 53f \* Unterzeichnung der Liste
 
-c. Unterzeichnung
+<sup>1</sup> Wer ein Volksbegehren unterzeichnen will, muss auf der Unterschriftenliste Name, Vorname, Jahrgang und Adresse handschriftlich und leserlich eintragen sowie die eigenhändige Unterschrift anbringen.
 
-1
-Jeder Wahlvorschlag muss von mindestens fünf in der betreffenden
-Gemeinde wohnhaften Stimmberechtigten eigenhändig unterzeichnet sein.
-2
+<sup>2</sup> Schreibunfähige Stimmberechtigte können die Unterzeichnung durch eine stimmberechtigte Person ihrer Wahl vornehmen lassen. Diese setzt ihre eigene Unterschrift zum Namen der schreibunfähigen Person.
 
-Der Erstunterzeichner ist berechtigt und verpflichtet, im Namen der
-Unterzeichner die zur Beseitigung von Anständen erforderlichen
-Erklärungen rechtsverbindlich abzugeben.
-3
+<sup>3</sup> Auf der gleichen Unterschriftenliste dürfen nur Stimmberechtigte aus der Gemeinde unterzeichnen, welche auf dem Kopf der Liste erwähnt ist.
 
-Ein Stimmberechtigter darf nicht mehr als einen Wahlvorschlag unterzeichnen.
-4
+###### Art. 53g \* Einreichung, Stimmrechtsbescheinigung
 
-Er kann nach Einreichung des Wahlvorschlages seine Unterschrift nicht
-zurückziehen.
-Art. 39
+<sup>1</sup> Die Unterschriftenlisten sind gesamthaft bei kantonalen Volksbegehren der Staatskanzlei, bei kommunalen Volksbegehren der Gemeindekanzlei einzureichen. \*
 
-d. Rückzug
+<sup>2</sup> Die Staatskanzlei bzw. die Gemeindekanzlei lässt die Stimmberechtigung der unterzeichnenden Personen durch die für das Stimmregister zuständige Instanz bescheinigen.
 
-Ein Wahlvorschlag kann bis zum 37. Tag (dem sechstletzten Freitag) vor
-dem Wahlsonntag von der erstunterzeichnenden Person im Einverständnis
-mit der vorgeschlagenen Person durch schriftliche Erklärung an den
-Gemeinderat wieder zurückgezogen werden.75
-Art. 40
+<sup>3</sup> Die Bescheinigung muss in Worten oder Ziffern die Zahl der bescheinigten Unterschriften angeben.
 
-e. Auflage
+<sup>4</sup> Die Stimmrechtsbescheinigung wird verweigert, wenn die Voraussetzungen von Art. 53f dieses Gesetzes nicht erfüllt sind. Die Verweigerung einer Stimmrechtsbescheinigung ist kurz zu begründen.
 
-Die Wahlvorschläge liegen vom 41. Tag (dem sechstletzten Montag) vor
-dem Wahlsonntag an in der Gemeindekanzlei oder, wo keine besteht, an
-einem vom Gemeinderat bekannt gegebenen, geeigneten Ort zur
-Einsichtnahme auf.76
-Art. 4177
-1
+<sup>5</sup> Hat eine stimmberechtigte Person mehrmals unterschrieben, so wird nur eine Unterschrift bescheinigt.
 
-Einverständnis mit dem Wahlvorschlag
+<sup>6</sup> Die Unterschriftenlisten sind vertraulich zu behandeln.
 
-Dem Wahlvorschlag ist die Erklärung der vorgeschlagenen Person
-beizulegen, dass sie mit ihrer Kandidatur einverstanden ist.
+###### Art. 53h \* Zustandekommen, Gültigkeit a. im Kanton
 
-Abstimmungsgesetz
+<sup>1</sup> Die Staatskanzlei prüft, ob die Unterschriftenlisten den Formvorschriften entsprechen, ermittelt die Zahl der gültigen Unterschriften bis zur Erreichung des verfassungsmässigen Quorums und veröffentlicht die Verfügung über das Zustandekommen im Amtsblatt. \*
 
-122.1
+<sup>2</sup> Über die Gültigkeit oder Ungültigkeit des Volksbegehrens entscheidet der Kantonsrat.
 
-2
+###### Art. 53i \* b. in den Gemeinden
 
-Fehlt eine solche Erklärung, setzt der Gemeinderat der vorgeschlagenen
-Person eine Frist bis zum 37. Tag (dem sechstletzten Freitag) vor dem
-Wahlsonntag für eine allfällige Ablehnung.
-3
+<sup>1</sup> Bei kommunalen Volksbegehren obliegt die Prüfung im Sinne von Art. 53h Abs. 1 dieses Gesetzes der Gemeindekanzlei.
 
-Lehnt eine vorgeschlagene Person ab, so wird ihr Name von Amtes wegen
-auf dem Wahlvorschlag gestrichen.
+<sup>2</sup> Über die Gültigkeit oder Ungültigkeit entscheidet der Gemeinderat.
 
-Art. 42
+###### Art. 53k \* Rückzug
 
-Mehrfach Vorgeschlagene
+<sup>1</sup> Ein Volksbegehren in Form der allgemeinen Anregung kann zurückgezogen werden, solange die zuständige Behörde diesem nicht von sich aus entsprochen hat.
 
-Steht eine vorgeschlagene Person auf mehr als einem Wahlvorschlag,
-fordert der Gemeinderat sie auf, bis zum 37. Tag (dem sechstletzten Freitag)
-vor dem Wahlsonntag zu erklären, auf welchem Vorschlag ihr Name stehen
-bleiben soll. Erfolgt keine Erklärung, so entscheidet dies der Gemeinderat
-durch das Los. Auf den andern Wahlvorschlägen ist dieser Name zu
-streichen.78
-Art. 43
+<sup>2</sup> In den übrigen Fällen ist der Rückzug bis zur Festsetzung der Volksabstimmung zulässig.
 
-Prüfung des Wahlvorschlages
+<sup>3</sup> Der Rückzug ist gültig, wenn er von der Mehrheit der Rückzugsberechtigten beschlossen wurde. Er ist zu veröffentlichen.
 
-1
+###### Art. 53l \* Volksmotion
 
-Der Gemeinderat prüft die Wahlvorschläge auf
-Erfordernisse und auf die Gültigkeit der Unterschriften.
+<sup>1</sup> Für die Volksmotion gelten die vorstehenden Bestimmungen sinngemäss. Sie kann jedoch in jedem Fall von einer einzelnen Person ausgehen.
 
-die
+## 4a.2. Referendum \*
 
-gesetzlichen
+###### Art. 53m \* Unterschriftenlisten
 
-2
+<sup>1</sup> Die Unterschriftenlisten für Referenden dürfen in Form und Inhalt nicht voneinander abweichen. Sie haben zu enthalten:
 
-Er streicht die Namen nicht wählbarer Kandidatinnen oder Kandidaten und
-setzt den unterzeichnenden Personen eine Frist bis zum 33. Tag (dem
-fünftletzten Dienstag) vor dem Wahlsonntag, innert der sie Ersatzvorschläge
-für amtlich gestrichene Vorgeschlagene einreichen, die Bezeichnung von
-Vorgeschlagenen verbessern oder die Bezeichnung des Wahlvorschlages
-zum Zweck einer deutlichen Unterscheidung von andern Vorschlägen
-ändern können.79
-Art. 4480
-1
+- a. die Gemeinde, in welcher die unterzeichnenden Personen politischen Wohnsitz haben;
+- b. die Bezeichnung des Erlasses oder Finanzbeschlusses mit dem Datum der Beschlussfassung durch den Kantonsrat bzw. den Gemeinderat;
+- c. \* den Hinweis, dass sich strafbar macht, wer das Ergebnis der Unterschriftensammlung für ein Referendumsbegehren fälscht (Art. 282 Strafgesetzbuch) oder wer bei der Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 Strafgesetzbuch).
 
-Bereinigte Wahlvorschläge
+<sup>2</sup> Die Unterschriftenlisten dürfen weitere für die unterzeichnenden Personen informative Angaben enthalten.
 
-An den bereinigten Wahlvorschlägen darf nichts geändert werden.
+<sup>3</sup> Eine Rückzugsklausel ist nicht zulässig.
 
-2
+<sup>4</sup> Art. 53d Abs. 2 und 3 dieses Gesetzes gelten auch für Referenden. \*
 
-Sie werden mit einer Ordnungsnummer versehen, die vom Gemeinderat
-auszulosen ist.
-3
+###### Art. 53n \* Ergänzende Bestimmungen
 
-Der Gemeinderat lässt die Wahlvorschläge gruppenweise in der
-Reihenfolge ihrer Numerierung und in klar unterscheidbarer Anordnung
-unter der eingereichten Bezeichnung auf einen Wahlzettel drucken. Der
-Zusatz hinter den Kandidatennamen «bisher» oder «neu» ist gestattet.
-Art. 4581
+<sup>1</sup> Die für die Volksbegehren aufgestellten Bestimmungen über die Unterzeichnung der Liste (Art. 53f), deren Einreichung und die Stimmrechtsbescheinigung (Art. 53g) gelten sinngemäss auch für Referendumsbegehren.
 
-Art. 46
+<sup>2</sup> Referendumsbegehren können nicht zurückgezogen werden.
 
-Ausübung des Wahlrechtes
+###### Art. 53o \* Zustandekommen
 
-1
+<sup>1</sup> Die Staatskanzlei bzw. die Gemeindekanzlei prüft, ob das Referendumsbegehren den verfassungsmässigen und gesetzlichen Anforderungen entspricht; sie ermittelt die Zahl der gültigen Unterschriften bis zur Erreichung des verfassungsmässigen Quorums und veröffentlicht die Verfügung über das Zustandekommen im Amtsblatt.
 
-Der Wähler darf nur jenen Kandidaten die Stimme geben, die auf dem
-Wahlzettel stehen.
-2
+<sup>2</sup> Der Regierungsrat bzw. der Gemeinderat ordnet gegebenenfalls die Volksabstimmung an.
 
-...82
+# 5. Rechtsschutz \*
 
-Art. 47 bis 4983
+###### Art. 54 \* Beschwerden
 
-Art. 50
+<sup>1</sup> Abstimmungen des Kantons und der Gemeinde können durch schriftliche und begründete Beschwerde beim Regierungsrat angefochten werden:
 
-Zustandekommen der Wahl
+- a. wegen Verletzungen des Stimmrechts (Stimmrechtsbeschwerde);
+- b. wegen Unregelmässigkeiten bei der Vorbereitung oder Durchführung der Abstimmung (Abstimmungsbeschwerde).
 
-1
-Für das Zustandekommen einer Wahl ist im ersten Wahlgang das absolute
-Mehr der gültigen Stimmen und im zweiten Wahlgang das relative Mehr
-massgebend. Das absolute Mehr wird für alle Kandidaten einer Behörde
-gemeinsam ermittelt.
-2
+###### Art. 54a \* Beschwerdefrist
 
-Vereinigen im ersten Wahlgang mehr Kandidaten als zu wählen sind oder
-Kandidaten, die nicht zugleich derselben Behörde angehören können, das
+<sup>1</sup> Die Beschwerde ist innert drei Tagen seit der Entdeckung des Beschwerdegrundes einzureichen. Sie muss spätestens am vierten Tag nach der Veröffentlichung der Ergebnisse im Amtsblatt bei der Beschwerdeinstanz eintreffen.[^9]
 
-Abstimmungsgesetz
+###### Art. 54b \* Beschwerdebefugnis
 
-122.1
+<sup>1</sup> Zur Einreichung der Stimmrechts- und der Abstimmungsbeschwerde sind die Stimmberechtigten befugt.
 
-absolute Mehr auf sich, so gelten jene mit der höheren Stimmenzahl als
-gewählt.
-Art. 51
+<sup>2</sup> Bei einer Gemeindeversammlung vorgefallene Verfahrensmängel können als Beschwerdegründe nur geltend gemacht werden, wenn sie vom Beschwerdeführer in der Versammlung bei der Behandlung des betreffenden Geschäfts gerügt worden sind.
 
-Zweiter Wahlgang
+###### Art. 54c \* Aufschiebende Wirkung
 
-1
-Ein allenfalls notwendig werdender zweiter Wahlgang hat in der Regel fünf
-Wochen nach dem ersten Wahlgang stattzufinden.84
-2
+<sup>1</sup> Die Beschwerde hat während eines Abstimmungsverfahrens keine aufschiebende Wirkung, wohl aber nach dessen Abschluss. Die Beschwerdeinstanz kann abweichende Anordnungen treffen.
 
-Die im ersten Wahlgang nicht gewählten Kandidatinnen und Kandidaten
-werden auf dem Wahlzettel des zweiten Wahlganges wieder aufgeführt,
-wenn sie nicht bis am Mittwoch nach dem ersten Wahlgang durch
-schriftliche Mitteilung an die Gemeindekanzlei auf ihre Kandidatur
-verzichten. Neue Wahlvorschläge sind spätestens am Donnerstag nach dem
-ersten Wahlgang bei der Gemeindekanzlei einzureichen.85
-3
+# 6. Schlussbestimmungen \*
 
-Die Bestimmungen von Art. 36 ff. dieses Gesetzes, ausgenommen Art. 39,
-werden sachgemäss angewendet; bei kantonalen Wahlen und kommunalen
-Gesamterneuerungswahlen bestimmt der Regierungsrat, bei kommunalen
-Einzelwahlen der Gemeinderat die erforderlichen Fristen.86
-4
+###### Art. 55 Vollzugsvorschriften
 
-Bei gleicher Stimmenzahl entscheidet der Gemeinderat durch das Los.
+<sup>1</sup> Der Kantonsrat erlässt die erforderlichen Vollzugsvorschriften durch Verordnung.
 
-Art. 52
+###### Art. 55a \* Änderung bisherigen Rechts
 
-Stille Wahl, Ergänzungswahl
+<sup>1</sup> ...[^10]:
 
-1
+###### Art. 56 Aufhebung bisherigen Rechts
 
-Überschreitet die Gesamtzahl der Kandidaten nicht die Zahl der zu
-wählenden Vertreter, werden die Kandidaten ohne Wahlverhandlung vom
-Gemeinderat als gewählt erklärt.
-2
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die ihm widersprechenden Bestimmungen aufgehoben, insbesondere:
 
-Ist die Gesamtzahl der Kandidaten geringer als die Zahl der zu wählenden
-Vertreter, werden zunächst die Kandidaten als gewählt erklärt. Für die
-unbesetzt gebliebenen Sitze finden Ergänzungswahlen nach den für die
-Hauptwahlen geltenden Vorschriften statt.
-3
+- a. das Gesetz über die geheime Abstimmung bei eidgenössischen Wahlen und Volksentscheiden vom 30. April 1911[^11],
+- b. das Gesetz über das Abstimmungs- und Wahlverfahren in den Gemeinden vom 24. Mai 1959[^12] ;
+- c. der Kantonsratsbeschluss betreffend Ermächtigung des Regierungsrates zur Regelung des Verfahrens bei kantonalen Urnenabstimmungen vom 1. April 1922[^13] ;
+- d. die Verordnung über das Zeremoniell und das Verfahren an der Landsgemeinde (Landsgemeindeverordnung) vom 13. November 1975[^14] .
 
-Sind keine Wahlvorschläge vorhanden, können die Wähler für beliebige
-wählbare Personen stimmen; es sind jene gewählt, die am meisten Stimmen
-erhalten haben. Bei gleicher Stimmenzahl entscheidet der Gemeinderat
-durch das Los.
-3. Übrige Wahlen
-Art. 5387
+###### Art. 57 Inkrafttreten
 
-Einzelwahlen
+<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft.[^15]
 
-1
-Auf Einzelwahlen werden sachgemäss die Bestimmungen von Art. 36 ff.
-dieses Gesetzes über die Gesamterneuerungswahlen angewendet, sofern
-nachfolgend nicht etwas anderes bestimmt ist.
-2
+###### Art. 58 Vollzug
 
-Wahlvorschläge, ausgenommen für die Nationalrats- bzw. die
-Ständeratswahl, dürfen auch mehr Namen enthalten, als Vertreter zu wählen
-sind.88
-3
+<sup>1</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-Der Gemeinderat lässt im ersten Wahlgang die Namen der
-vorgeschlagenen Personen mit der angegebenen Bezeichnung in
-ausgeloster Reihenfolge auf einen Wahlzettel drucken. Auf dem Wahlzettel
-ist die Anzahl der zu wählenden Mitglieder der betreffenden Behörde
-anzugeben.89
-4
+**Informationen zum Erlass:**
 
-Ein zweiter Wahlgang hat in der Regel innerhalb von vier Wochen nach
-dem ersten Wahlgang stattzufinden.90
+Ursprüngliche Publikation: OGS 1976, 4
 
-5
+geändert durch:
 
-Der Gemeinderat kann bestimmen, dass die Wahl des Präsidiums und des
-Vizepräsidiums des Gemeinderates zusammen mit den Gesamterneuerungswahlen durchgeführt wird.91
-6
-Eine Ersatzwahl kann unterbleiben,
-Gesamterneuerungswahlen stattfinden.92
+- Nachtrag vom 4. Dezember 1977, in Kraft seit 1. März 1978 (OGS 1978, 24),
+- Gesetz über die Wahl des Kantonsrates vom 26. Februar 1984, in Kraft seit 1. Januar 1986 (OGS 1986, 2),
+- Nachtrag vom 5. März 1989, in Kraft seit 5. März 1989 (OGS 1989, 110),
+- Baugesetz vom 12. Juni 1994, in Kraft seit 12. Juni 1994 (OGS 1995, 22),
+- Nachtrag vom 25. Juni 1995, von der Bundeskanzlei genehmigt am 3. März 1995, in Kraft seit 25. Juni 1995 bzw. die Art. 29, 30, 30a, 31b Abs. 2 und 32 Abs. 3 seit 1. Dezember 1995 (OGS 1995, 84),
+- Nachtrag vom 15. März 1998, von der Bundeskanzlei genehmigt am 21. November 1997, in Kraft seit 15. März 1998 (OGS 1999, 17),
+- Nachtrag vom 22. April 1999, von der Bundeskanzlei genehmigt am 4. Mai 1999, in Kraft seit 1. Juni 1999 bzw. Art. 31b Abs. 2 Bst. d ab 1. Januar 2000 (OGS 1999, 75),
+- Nachtrag vom 15. März 2001, von der Bundeskanzlei genehmigt am 27. April 2001, in Kraft seit 1. Mai 2001 (OGS 2001, 20),
+- Gesetz über die Aufgabenteilung zwischen Kanton und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002 (OGS 2001, 83),
+- Nachtrag vom 23. Oktober 2003, von der Bundeskanzlei genehmigt am 2. Dezember 2003, in Kraft seit 1. Januar 2004 (OGS 2003, 37),
+- Nachtrag zum Bürgerrechtsgesetz vom 27. Januar 2006, in Kraft seit 1. April 2006 (OGS 2006, 5),
+- Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 65)
+- Nachtrag zur Kantonsverfassung (Ergänzung der Unvereinbarkeitsregelung) vom 16. Dezember 2007, in Kraft seit 16. Dezember 2007 (OGS 2007, 95),
+- Nachtrag vom 3. Dezember 2009, von der Bundeskanzlei genehmigt am 13. Januar 2010, in Kraft seit 1. Februar 2010 (OGS 2009, 53),
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43)
 
-wenn
+OGS 1976, 4
 
-innert
+# Änderungstabelle - Nach Beschluss
 
-sechs
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 17.02.1974 | 01.03.1978 | Erlass | Erstfassung | OGS 1976, 4 |
+| 04.12.1977 | 01.03.1978 | Art. 3 Abs. 3 | geändert | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 4 | totalrevidiert | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 4a | eingefügt | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 4b | eingefügt | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 10 | totalrevidiert | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 15 Abs. 1 | geändert | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 15 Abs. 2 | geändert | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 18 | totalrevidiert | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 19 Abs. 3 | geändert | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Titel 3. | eingefügt | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1977 | Art. 23a | eingefügt | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1977 | Titel 4. | geändert | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 24 Abs. 1, d., 2. | geändert | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 24 Abs. 1, d., 3. | geändert | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 24 Abs. 1, d., 4. | geändert | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 26 Abs. 2 | geändert | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 31a | eingefügt | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 31b | eingefügt | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 32 Abs. 3 | geändert | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 39 | totalrevidiert | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 44 | totalrevidiert | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 45 | aufgehoben | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 46 Abs. 2 | aufgehoben | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 47 | aufgehoben | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 48 | aufgehoben | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Art. 49 | aufgehoben | OGS 1978, 24 |
+| 04.12.1977 | 01.03.1978 | Titel 5. | geändert | OGS 1978, 24 |
+| 26.02.1984 | 01.01.1986 | Art. 26 Abs. 2 | geändert | OGS 1986, 2 |
+| 26.02.1984 | 01.01.1986 | Art. 28 Abs. 1 | geändert | OGS 1986, 2 |
+| 26.02.1984 | 01.01.1986 | Art. 31b | Titel geändert | OGS 1986, 2 |
+| 26.02.1984 | 01.01.1986 | Art. 31b Abs. 1, f. | aufgehoben | OGS 1986, 2 |
+| 26.02.1984 | 01.01.1986 | Art. 31b Abs. 4 | eingefügt | OGS 1986, 2 |
+| 26.02.1984 | 01.01.1986 | Art. 35 | totalrevidiert | OGS 1986, 2 |
+| 26.02.1984 | 01.01.1986 | Art. 37 Abs. 1 | geändert | OGS 1986, 2 |
+| 26.02.1984 | 01.01.1986 | Art. 39 | totalrevidiert | OGS 1986, 2 |
+| 26.02.1984 | 01.01.1986 | Art. 40 | totalrevidiert | OGS 1986, 2 |
+| 26.02.1984 | 01.01.1986 | Art. 41 Abs. 2 | geändert | OGS 1986, 2 |
+| 26.02.1984 | 01.01.1986 | Art. 42 Abs. 1 | geändert | OGS 1986, 2 |
+| 26.02.1984 | 01.01.1986 | Art. 43 Abs. 2 | geändert | OGS 1986, 2 |
+| 05.03.1989 | 05.03.1989 | Art. 24 Abs. 1, b. | geändert | OGS 1989, 110 |
+| 05.03.1989 | 05.03.1989 | Art. 24 Abs. 1, d., 1a. | eingefügt | OGS 1989, 110 |
+| 05.03.1989 | 05.03.1989 | Art. 31b Abs. 1, e. | aufgehoben | OGS 1989, 110 |
+| 05.03.1989 | 05.03.1989 | Art. 33a | eingefügt | OGS 1989, 110 |
+| 12.06.1994 | 12.06.1994 | Art. 16a | eingefügt | OGS 1995, 22 |
+| 12.06.1994 | 12.06.1994 | Art. 18 Abs. 5 | eingefügt | OGS 1995, 22 |
+| 25.06.1995 | 25.06.1995 | Art. 3 Abs. 3 | aufgehoben | OGS 1995, 84 |
+| 25.06.1995 | 25.06.1995 | Art. 3 Abs. 4 | geändert | OGS 1995, 84 |
+| 25.06.1995 | 25.06.1995 | Art. 28 Abs. 1 | geändert | OGS 1995, 84 |
+| 25.06.1995 | 01.12.1995 | Art. 29 | totalrevidiert | OGS 1995, 84 |
+| 25.06.1995 | 01.12.1995 | Art. 30 | totalrevidiert | OGS 1995, 84 |
+| 25.06.1995 | 25.06.1995 | Art. 30a | eingefügt | OGS 1995, 84 |
+| 25.06.1995 | 01.12.1995 | Art. 31b Abs. 2 | geändert | OGS 1995, 84 |
+| 25.06.1995 | 01.12.1995 | Art. 32 Abs. 3 | geändert | OGS 1995, 84 |
+| 25.06.1995 | 25.06.1995 | Art. 51 Abs. 1 | geändert | OGS 1995, 84 |
+| 25.06.1995 | 25.06.1995 | Art. 53a | eingefügt | OGS 1995, 84 |
+| 25.06.1995 | 25.06.1995 | Titel 5. | geändert | OGS 1995, 84 |
+| 25.06.1995 | 25.06.1995 | Art. 54 | totalrevidiert | OGS 1995, 84 |
+| 25.06.1995 | 25.06.1995 | Art. 54a | eingefügt | OGS 1995, 84 |
+| 25.06.1995 | 25.06.1995 | Art. 54b | eingefügt | OGS 1995, 84 |
+| 25.06.1995 | 25.06.1995 | Art. 54c | eingefügt | OGS 1995, 84 |
+| 25.06.1995 | 25.06.1995 | Titel 6. | eingefügt | OGS 1995, 84 |
+| 15.03.1998 | 15.03.1998 | Art. 41 Abs. 3 | geändert | OGS 1999, 17 |
+| 15.03.1998 | 15.03.1998 | Art. 51 Abs. 3 | geändert | OGS 1999, 17 |
+| 15.03.1998 | 15.03.1998 | Art. 53 | totalrevidiert | OGS 1999, 17 |
+| 22.04.1999 | 01.01.2000 | Erlasstitel | geändert | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 1 Abs. 1, b. | geändert | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 1 Abs. 1, d. | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 3 Abs. 1 | geändert | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 3 Abs. 3 | geändert | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 3 Abs. 4 | geändert | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 3 Abs. 5 | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 6 Abs. 4 | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.01.2000 | Art. 6 Abs. 5 | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.01.2000 | Art. 6 Abs. 6 | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.01.2000 | Art. 24 Abs. 1, b., 1. | aufgehoben | OGS 1999, 75 |
+| 22.04.1999 | 01.01.2000 | Art. 24 Abs. 1, b., 2. | aufgehoben | OGS 1999, 75 |
+| 22.04.1999 | 01.01.2000 | Art. 24 Abs. 1, b., 3. | aufgehoben | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 24 Abs. 1, c. | aufgehoben | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 26 Abs. 2 | geändert | OGS 1999, 75 |
+| 22.04.1999 | 01.01.2000 | Art. 31b Abs. 2, d. | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 37 Abs. 1 | geändert | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 39 Abs. 1 | geändert | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 40 Abs. 1 | geändert | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 41 | totalrevidiert | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 42 Abs. 1 | geändert | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 43 Abs. 2 | geändert | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 51 Abs. 1 | geändert | OGS 1999, 75 |
+| 22.04.1999 | 01.01.2000 | Art. 51 Abs. 2 | geändert | OGS 1999, 75 |
+| 22.04.1999 | 01.01.2000 | Art. 51 Abs. 3 | geändert | OGS 1999, 75 |
+| 22.04.1999 | 01.01.2000 | Art. 53 Abs. 2 | geändert | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 53 Abs. 3 | geändert | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 53 Abs. 4 | geändert | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 53 Abs. 5 | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 53a Abs. 1 | geändert | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 53b | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 53c | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Titel 4a. | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Titel 4a.1. | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 53d | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 53e | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 53f | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 53g | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 53h | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 53i | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 53k | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 53l | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Titel 4a.2. | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 53m | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 53n | eingefügt | OGS 1999, 75 |
+| 22.04.1999 | 01.06.1999 | Art. 53o | eingefügt | OGs 1999, 75 |
+| 15.03.2001 | 01.05.2001 | Art. 7 Abs. 1 | geändert | OGS 2001, 20 |
+| 15.03.2001 | 01.05.2001 | Art. 30 Abs. 2 | geändert | OGS 2001, 20 |
+| 15.03.2001 | 01.05.2001 | Art. 31b | Titel geändert | OGS 2001, 20 |
+| 15.03.2001 | 01.05.2001 | Art. 31b Abs. 1, e. | eingefügt | OGS 2001, 20 |
+| 15.03.2001 | 01.05.2001 | Art. 31b Abs. 2, b. | geändert | OGS 2001, 20 |
+| 15.03.2001 | 01.05.2001 | Art. 31b Abs. 2, c. | geändert | OGS 2001, 20 |
+| 15.03.2001 | 01.05.2001 | Art. 31b Abs. 4 | aufgehoben | OGS 2001, 20 |
+| 15.03.2001 | 01.05.2001 | Art. 32 Abs. 5 | geändert | OGS 2001, 20 |
+| 15.03.2001 | 01.05.2001 | Art. 51 Abs. 2 | geändert | OGS 2001, 20 |
+| 15.03.2001 | 01.05.2001 | Art. 51 Abs. 3 | geändert | OGS 2001, 20 |
+| 15.03.2001 | 01.05.2001 | Art. 53g Abs. 1 | geändert | OGS 2001, 20 |
+| 15.03.2001 | 01.05.2001 | Art. 55a | eingefügt | OGS 2001, 20 |
+| 20.09.2001 | 01.01.2002 | Art. 28 Abs. 2 | aufgehoben | OGS 2001, 83 |
+| 23.10.2003 | 01.01.2004 | Art. 6 Abs. 3 | geändert | OGS 2003, 37 |
+| 23.10.2003 | 01.01.2004 | Art. 6 Abs. 5 | geändert | OGS 2003, 37 |
+| 23.10.2003 | 01.01.2004 | Art. 6a | eingefügt | OGS 2003, 37 |
+| 23.10.2003 | 01.01.2004 | Art. 6b | eingefügt | OGS 2003, 37 |
+| 23.10.2003 | 01.01.2004 | Art. 31b Abs. 2, d. | geändert | OGS 2003, 37 |
+| 23.10.2003 | 01.01.2004 | Titel 4.3.1. | geändert | OGS 2003, 37 |
+| 23.10.2003 | 01.01.2004 | Art. 35a | eingefügt | OGS 2003, 37 |
+| 23.10.2003 | 01.01.2004 | Art. 51 Abs. 2 | geändert | OGS 2003, 37 |
+| 23.10.2003 | 01.01.2004 | Art. 53c Abs. 2 | geändert | OGS 2003, 37 |
+| 23.10.2003 | 01.01.2004 | Art. 53c Abs. 3 | aufgehoben | OGS 2003, 37 |
+| 23.10.2003 | 01.01.2004 | Art. 53d Abs. 1, e. | geändert | OGS 2003, 37 |
+| 23.10.2003 | 01.01.2004 | Art. 53d Abs. 3 | eingefügt | OGS 2003, 37 |
+| 23.10.2003 | 01.01.2004 | Art. 53h Abs. 1 | geändert | OGS 2003, 37 |
+| 23.10.2003 | 01.01.2004 | Art. 53m Abs. 1, c. | geändert | OGS 2003, 37 |
+| 23.10.2003 | 01.01.2004 | Art. 53m Abs. 4 | geändert | OGS 2003, 37 |
+| 23.10.2003 | 01.01.2004 | Art. 53o | totalrevidiert | OGS 2003, 37 |
+| 23.10.2003 | 01.01.2004 | Art. 54a | totalrevidiert | OGS 2003, 37 |
+| 27.01.2006 | 01.04.2006 | Art. 1 Abs. 2 | geändert | OGS 2006, 5 |
+| 25.10.2007 | 01.01.2008 | Art. 5 Abs. 2 | geändert | OGS 2007, 65 |
+| 16.12.2007 | 16.12.2007 | Art. 4 | Titel geändert | OGS 2007, 95 |
+| 16.12.2007 | 16.12.2007 | Art. 4a | Titel geändert | OGS 2007, 95 |
+| 16.12.2007 | 16.12.2007 | Art. 4b | Titel geändert | OGS 2007, 95 |
+| 03.12.2009 | 01.02.2010 | Art. 2a | eingefügt | OGS 2009, 53 |
+| 03.12.2009 | 01.02.2010 | Art. 6 Abs. 6 | geändert | OGS 2009, 53 |
+| 03.12.2009 | 01.02.2010 | Art. 28 | totalrevidiert | OGS 2009, 53 |
+| 03.12.2009 | 01.02.2010 | Art. 31 | totalrevidiert | OGS 2009, 53 |
+| 03.12.2009 | 01.02.2010 | Art. 31b Abs. 5 | eingefügt | OGS 2009, 53 |
+| 03.12.2009 | 01.02.2010 | Art. 33 | totalrevidiert | OGS 2009, 53 |
+| 03.12.2009 | 01.02.2010 | Art. 35a Abs. 2 | geändert | OGS 2009, 53 |
+| 03.12.2009 | 01.02.2010 | Art. 53 Abs. 2 | geändert | OGS 2009, 53 |
+| 03.12.2009 | 01.02.2010 | Art. 53 Abs. 3 | geändert | OGS 2009, 53 |
+| 03.12.2009 | 01.02.2010 | Art. 53 Abs. 4 | geändert | OGS 2009, 53 |
+| 03.12.2009 | 01.02.2010 | Art. 53 Abs. 5 | geändert | OGS 2009, 53 |
+| 03.12.2009 | 01.02.2010 | Art. 53 Abs. 6 | geändert | OGS 2009, 53 |
+| 03.12.2009 | 01.02.2010 | Art. 53a Abs. 4 | geändert | OGS 2009, 53 |
+| 03.12.2009 | 01.02.2010 | Art. 53e Abs. 1 | geändert | OGS 2009, 53 |
+| 03.05.2012 | 01.01.2013 | Art. 4 Abs. 2 | geändert | OGS 2012, 29 |
 
-Monaten
+# Änderungstabelle - Nach Artikel
 
-Abstimmungsgesetz
-Art. 53a93
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.02.1974 | 01.03.1978 | Erstfassung | OGS 1976, 4 |
+| Erlasstitel | 22.04.1999 | 01.01.2000 | geändert | OGS 1999, 75 |
+| Art. 1 Abs. 1, b. | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 1 Abs. 1, d. | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Art. 1 Abs. 2 | 27.01.2006 | 01.04.2006 | geändert | OGS 2006, 5 |
+| Art. 2a | 03.12.2009 | 01.02.2010 | eingefügt | OGS 2009, 53 |
+| Art. 3 Abs. 1 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 3 Abs. 3 | 04.12.1977 | 01.03.1978 | geändert | OGS 1978, 24 |
+| Art. 3 Abs. 3 | 25.06.1995 | 25.06.1995 | aufgehoben | OGS 1995, 84 |
+| Art. 3 Abs. 3 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 3 Abs. 4 | 25.06.1995 | 25.06.1995 | geändert | OGS 1995, 84 |
+| Art. 3 Abs. 4 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 3 Abs. 5 | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Art. 4 | 04.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 24 |
+| Art. 4 | 16.12.2007 | 16.12.2007 | Titel geändert | OGS 2007, 95 |
+| Art. 4 Abs. 2 | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
+| Art. 4a | 04.12.1977 | 01.03.1978 | eingefügt | OGS 1978, 24 |
+| Art. 4a | 16.12.2007 | 16.12.2007 | Titel geändert | OGS 2007, 95 |
+| Art. 4b | 04.12.1977 | 01.03.1978 | eingefügt | OGS 1978, 24 |
+| Art. 4b | 16.12.2007 | 16.12.2007 | Titel geändert | OGS 2007, 95 |
+| Art. 5 Abs. 2 | 25.10.2007 | 01.01.2008 | geändert | OGS 2007, 65 |
+| Art. 6 Abs. 3 | 23.10.2003 | 01.01.2004 | geändert | OGS 2003, 37 |
+| Art. 6 Abs. 4 | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Art. 6 Abs. 5 | 22.04.1999 | 01.01.2000 | eingefügt | OGS 1999, 75 |
+| Art. 6 Abs. 5 | 23.10.2003 | 01.01.2004 | geändert | OGS 2003, 37 |
+| Art. 6 Abs. 6 | 22.04.1999 | 01.01.2000 | eingefügt | OGS 1999, 75 |
+| Art. 6 Abs. 6 | 03.12.2009 | 01.02.2010 | geändert | OGS 2009, 53 |
+| Art. 6a | 23.10.2003 | 01.01.2004 | eingefügt | OGS 2003, 37 |
+| Art. 6b | 23.10.2003 | 01.01.2004 | eingefügt | OGS 2003, 37 |
+| Art. 7 Abs. 1 | 15.03.2001 | 01.05.2001 | geändert | OGS 2001, 20 |
+| Art. 10 | 04.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 24 |
+| Art. 15 Abs. 1 | 04.12.1977 | 01.03.1978 | geändert | OGS 1978, 24 |
+| Art. 15 Abs. 2 | 04.12.1977 | 01.03.1978 | geändert | OGS 1978, 24 |
+| Art. 16a | 12.06.1994 | 12.06.1994 | eingefügt | OGS 1995, 22 |
+| Art. 18 | 04.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 24 |
+| Art. 18 Abs. 5 | 12.06.1994 | 12.06.1994 | eingefügt | OGS 1995, 22 |
+| Art. 19 Abs. 3 | 04.12.1977 | 01.03.1978 | geändert | OGS 1978, 24 |
+| Titel 3. | 04.12.1977 | 01.03.1978 | eingefügt | OGS 1978, 24 |
+| Art. 23a | 04.12.1977 | 01.03.1977 | eingefügt | OGS 1978, 24 |
+| Titel 4. | 04.12.1977 | 01.03.1977 | geändert | OGS 1978, 24 |
+| Art. 24 Abs. 1, b. | 05.03.1989 | 05.03.1989 | geändert | OGS 1989, 110 |
+| Art. 24 Abs. 1, b., 1. | 22.04.1999 | 01.01.2000 | aufgehoben | OGS 1999, 75 |
+| Art. 24 Abs. 1, b., 2. | 22.04.1999 | 01.01.2000 | aufgehoben | OGS 1999, 75 |
+| Art. 24 Abs. 1, b., 3. | 22.04.1999 | 01.01.2000 | aufgehoben | OGS 1999, 75 |
+| Art. 24 Abs. 1, c. | 22.04.1999 | 01.06.1999 | aufgehoben | OGS 1999, 75 |
+| Art. 24 Abs. 1, d., 1a. | 05.03.1989 | 05.03.1989 | eingefügt | OGS 1989, 110 |
+| Art. 24 Abs. 1, d., 2. | 04.12.1977 | 01.03.1978 | geändert | OGS 1978, 24 |
+| Art. 24 Abs. 1, d., 3. | 04.12.1977 | 01.03.1978 | geändert | OGS 1978, 24 |
+| Art. 24 Abs. 1, d., 4. | 04.12.1977 | 01.03.1978 | geändert | OGS 1978, 24 |
+| Art. 26 Abs. 2 | 04.12.1977 | 01.03.1978 | geändert | OGS 1978, 24 |
+| Art. 26 Abs. 2 | 26.02.1984 | 01.01.1986 | geändert | OGS 1986, 2 |
+| Art. 26 Abs. 2 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 28 | 03.12.2009 | 01.02.2010 | totalrevidiert | OGS 2009, 53 |
+| Art. 28 Abs. 1 | 26.02.1984 | 01.01.1986 | geändert | OGS 1986, 2 |
+| Art. 28 Abs. 1 | 25.06.1995 | 25.06.1995 | geändert | OGS 1995, 84 |
+| Art. 28 Abs. 2 | 20.09.2001 | 01.01.2002 | aufgehoben | OGS 2001, 83 |
+| Art. 29 | 25.06.1995 | 01.12.1995 | totalrevidiert | OGS 1995, 84 |
+| Art. 30 | 25.06.1995 | 01.12.1995 | totalrevidiert | OGS 1995, 84 |
+| Art. 30 Abs. 2 | 15.03.2001 | 01.05.2001 | geändert | OGS 2001, 20 |
+| Art. 30a | 25.06.1995 | 25.06.1995 | eingefügt | OGS 1995, 84 |
+| Art. 31 | 03.12.2009 | 01.02.2010 | totalrevidiert | OGS 2009, 53 |
+| Art. 31a | 04.12.1977 | 01.03.1978 | eingefügt | OGS 1978, 24 |
+| Art. 31b | 04.12.1977 | 01.03.1978 | eingefügt | OGS 1978, 24 |
+| Art. 31b | 26.02.1984 | 01.01.1986 | Titel geändert | OGS 1986, 2 |
+| Art. 31b | 15.03.2001 | 01.05.2001 | Titel geändert | OGS 2001, 20 |
+| Art. 31b Abs. 1, e. | 05.03.1989 | 05.03.1989 | aufgehoben | OGS 1989, 110 |
+| Art. 31b Abs. 1, e. | 15.03.2001 | 01.05.2001 | eingefügt | OGS 2001, 20 |
+| Art. 31b Abs. 1, f. | 26.02.1984 | 01.01.1986 | aufgehoben | OGS 1986, 2 |
+| Art. 31b Abs. 2 | 25.06.1995 | 01.12.1995 | geändert | OGS 1995, 84 |
+| Art. 31b Abs. 2, b. | 15.03.2001 | 01.05.2001 | geändert | OGS 2001, 20 |
+| Art. 31b Abs. 2, c. | 15.03.2001 | 01.05.2001 | geändert | OGS 2001, 20 |
+| Art. 31b Abs. 2, d. | 22.04.1999 | 01.01.2000 | eingefügt | OGS 1999, 75 |
+| Art. 31b Abs. 2, d. | 23.10.2003 | 01.01.2004 | geändert | OGS 2003, 37 |
+| Art. 31b Abs. 4 | 26.02.1984 | 01.01.1986 | eingefügt | OGS 1986, 2 |
+| Art. 31b Abs. 4 | 15.03.2001 | 01.05.2001 | aufgehoben | OGS 2001, 20 |
+| Art. 31b Abs. 5 | 03.12.2009 | 01.02.2010 | eingefügt | OGS 2009, 53 |
+| Art. 32 Abs. 3 | 04.12.1977 | 01.03.1978 | geändert | OGS 1978, 24 |
+| Art. 32 Abs. 3 | 25.06.1995 | 01.12.1995 | geändert | OGS 1995, 84 |
+| Art. 32 Abs. 5 | 15.03.2001 | 01.05.2001 | geändert | OGS 2001, 20 |
+| Art. 33 | 03.12.2009 | 01.02.2010 | totalrevidiert | OGS 2009, 53 |
+| Art. 33a | 05.03.1989 | 05.03.1989 | eingefügt | OGS 1989, 110 |
+| Titel 4.3.1. | 23.10.2003 | 01.01.2004 | geändert | OGS 2003, 37 |
+| Art. 35 | 26.02.1984 | 01.01.1986 | totalrevidiert | OGS 1986, 2 |
+| Art. 35a | 23.10.2003 | 01.01.2004 | eingefügt | OGS 2003, 37 |
+| Art. 35a Abs. 2 | 03.12.2009 | 01.02.2010 | geändert | OGS 2009, 53 |
+| Art. 37 Abs. 1 | 26.02.1984 | 01.01.1986 | geändert | OGS 1986, 2 |
+| Art. 37 Abs. 1 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 39 | 04.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 24 |
+| Art. 39 | 26.02.1984 | 01.01.1986 | totalrevidiert | OGS 1986, 2 |
+| Art. 39 Abs. 1 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 40 | 26.02.1984 | 01.01.1986 | totalrevidiert | OGS 1986, 2 |
+| Art. 40 Abs. 1 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 41 | 22.04.1999 | 01.06.1999 | totalrevidiert | OGS 1999, 75 |
+| Art. 41 Abs. 2 | 26.02.1984 | 01.01.1986 | geändert | OGS 1986, 2 |
+| Art. 41 Abs. 3 | 15.03.1998 | 15.03.1998 | geändert | OGS 1999, 17 |
+| Art. 42 Abs. 1 | 26.02.1984 | 01.01.1986 | geändert | OGS 1986, 2 |
+| Art. 42 Abs. 1 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 43 Abs. 2 | 26.02.1984 | 01.01.1986 | geändert | OGS 1986, 2 |
+| Art. 43 Abs. 2 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 44 | 04.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 24 |
+| Art. 45 | 04.12.1977 | 01.03.1978 | aufgehoben | OGS 1978, 24 |
+| Art. 46 Abs. 2 | 04.12.1977 | 01.03.1978 | aufgehoben | OGS 1978, 24 |
+| Art. 47 | 04.12.1977 | 01.03.1978 | aufgehoben | OGS 1978, 24 |
+| Art. 48 | 04.12.1977 | 01.03.1978 | aufgehoben | OGS 1978, 24 |
+| Art. 49 | 04.12.1977 | 01.03.1978 | aufgehoben | OGS 1978, 24 |
+| Art. 51 Abs. 1 | 25.06.1995 | 25.06.1995 | geändert | OGS 1995, 84 |
+| Art. 51 Abs. 1 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 51 Abs. 2 | 22.04.1999 | 01.01.2000 | geändert | OGS 1999, 75 |
+| Art. 51 Abs. 2 | 15.03.2001 | 01.05.2001 | geändert | OGS 2001, 20 |
+| Art. 51 Abs. 2 | 23.10.2003 | 01.01.2004 | geändert | OGS 2003, 37 |
+| Art. 51 Abs. 3 | 15.03.1998 | 15.03.1998 | geändert | OGS 1999, 17 |
+| Art. 51 Abs. 3 | 22.04.1999 | 01.01.2000 | geändert | OGS 1999, 75 |
+| Art. 51 Abs. 3 | 15.03.2001 | 01.05.2001 | geändert | OGS 2001, 20 |
+| Art. 53 | 15.03.1998 | 15.03.1998 | totalrevidiert | OGS 1999, 17 |
+| Art. 53 Abs. 2 | 22.04.1999 | 01.01.2000 | geändert | OGS 1999, 75 |
+| Art. 53 Abs. 2 | 03.12.2009 | 01.02.2010 | geändert | OGS 2009, 53 |
+| Art. 53 Abs. 3 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 53 Abs. 3 | 03.12.2009 | 01.02.2010 | geändert | OGS 2009, 53 |
+| Art. 53 Abs. 4 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 53 Abs. 4 | 03.12.2009 | 01.02.2010 | geändert | OGS 2009, 53 |
+| Art. 53 Abs. 5 | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Art. 53 Abs. 5 | 03.12.2009 | 01.02.2010 | geändert | OGS 2009, 53 |
+| Art. 53 Abs. 6 | 03.12.2009 | 01.02.2010 | geändert | OGS 2009, 53 |
+| Art. 53a | 25.06.1995 | 25.06.1995 | eingefügt | OGS 1995, 84 |
+| Art. 53a Abs. 1 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 53a Abs. 4 | 03.12.2009 | 01.02.2010 | geändert | OGS 2009, 53 |
+| Art. 53b | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Art. 53c | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Art. 53c Abs. 2 | 23.10.2003 | 01.01.2004 | geändert | OGS 2003, 37 |
+| Art. 53c Abs. 3 | 23.10.2003 | 01.01.2004 | aufgehoben | OGS 2003, 37 |
+| Titel 4a. | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Titel 4a.1. | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Art. 53d | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Art. 53d Abs. 1, e. | 23.10.2003 | 01.01.2004 | geändert | OGS 2003, 37 |
+| Art. 53d Abs. 3 | 23.10.2003 | 01.01.2004 | eingefügt | OGS 2003, 37 |
+| Art. 53e | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Art. 53e Abs. 1 | 03.12.2009 | 01.02.2010 | geändert | OGS 2009, 53 |
+| Art. 53f | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Art. 53g | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Art. 53g Abs. 1 | 15.03.2001 | 01.05.2001 | geändert | OGS 2001, 20 |
+| Art. 53h | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Art. 53h Abs. 1 | 23.10.2003 | 01.01.2004 | geändert | OGS 2003, 37 |
+| Art. 53i | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Art. 53k | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Art. 53l | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Titel 4a.2. | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Art. 53m | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Art. 53m Abs. 1, c. | 23.10.2003 | 01.01.2004 | geändert | OGS 2003, 37 |
+| Art. 53m Abs. 4 | 23.10.2003 | 01.01.2004 | geändert | OGS 2003, 37 |
+| Art. 53n | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Art. 53o | 22.04.1999 | 01.06.1999 | eingefügt | OGs 1999, 75 |
+| Art. 53o | 23.10.2003 | 01.01.2004 | totalrevidiert | OGS 2003, 37 |
+| Titel 5. | 04.12.1977 | 01.03.1978 | geändert | OGS 1978, 24 |
+| Titel 5. | 25.06.1995 | 25.06.1995 | geändert | OGS 1995, 84 |
+| Art. 54 | 25.06.1995 | 25.06.1995 | totalrevidiert | OGS 1995, 84 |
+| Art. 54a | 25.06.1995 | 25.06.1995 | eingefügt | OGS 1995, 84 |
+| Art. 54a | 23.10.2003 | 01.01.2004 | totalrevidiert | OGS 2003, 37 |
+| Art. 54b | 25.06.1995 | 25.06.1995 | eingefügt | OGS 1995, 84 |
+| Art. 54c | 25.06.1995 | 25.06.1995 | eingefügt | OGS 1995, 84 |
+| Titel 6. | 25.06.1995 | 25.06.1995 | eingefügt | OGS 1995, 84 |
+| Art. 55a | 15.03.2001 | 01.05.2001 | eingefügt | OGS 2001, 20 |
 
-122.1
-
-Nationalratswahl
-
-1
-
-Acht Wochen vor dem Wahlsonntag fordert der Regierungsrat im Amtsblatt
-zur Einreichung von Wahlvorschlägen für die Nationalratswahl auf.94
-2
-
-Jeder Wahlvorschlag muss von mindestens fünf im Kanton wohnhaften
-Stimmberechtigten unterzeichnet sein.
-3
-Jeder Vorgeschlagene muss schriftlich bestätigen, dass er den Wahlvorschlag annimmt. Fehlt die Bestätigung, so wird sein Name gestrichen.
-4
-Die Wahlvorschläge können bis zum 48. Tag (7. Montag) um 12.00 Uhr vor
-dem Wahlsonntag bei der Staatskanzlei eingereicht werden. Wird bis zu
-diesem Zeitpunkt nur eine einzige gültige Kandidatur angemeldet, so erklärt
-der Regierungsrat die angemeldete Person als gewählt.95
-
-Art. 53b96
-
-Ständeratswahl
-
-1
-
-Die Wahl des Mitglieds des Ständerates erfolgt im gleichen Verfahren wie
-die Nationalratswahl. Gewählt ist, wer im ersten Wahlgang das absolute
-Mehr, im zweiten Wahlgang das relative Mehr der Stimmen erreicht.
-2
-
-Die Amtsdauer und das Amtsjahr des Mitgliedes des Ständerates
-entsprechen demjenigen des Nationalrates.
-Art. 53c97
-
-Regierungsrats- und Gerichtswahlen
-
-1
-
-Für die Wahlen der Mitglieder des Regierungsrates sowie der Präsidien
-und Mitglieder des Obergerichts, des Verwaltungsgerichts und des
-Kantonsgerichts gelten sinngemäss die Bestimmungen von Art. 36 ff. und 53
-dieses Gesetzes, sofern nachfolgend nicht etwas anderes bestimmt ist.
-2
-
-Wahlkreis ist der Kanton. Die in der Abstimmungsgesetzgebung dem
-Gemeinderat zugewiesenen Aufgaben und Befugnisse werden durch den
-Regierungsrat wahrgenommen. Er kann in Kreisschreiben und Wahlanordnungen einzelne Aufgaben und Befugnisse an die Staatskanzlei
-übertragen.98
-3
-
-...99
-
-4
-
-Bei Wahlvorschlägen für Gerichtspräsidien ist die Erfüllung der
-gesetzlichen Wählbarkeitsvoraussetzungen zu belegen. Für die Wahl muss
-der für das Stimmrecht (Art. 46 Abs. 1 KV) erforderliche Wohnsitz
-spätestens mit dem Amtsantritt gegeben sein.
-5
-
-Art. 52 Abs. 3 dieses Gesetzes findet für die Wahl von Gerichtspräsidien
-keine Anwendung.
-IVa. Volksbegehren und Referendum100
-A. Volksbegehren101
-Art. 53d102
-1
-
-Unterschriftenlisten
-
-Die Unterschriftenlisten für Volksbegehren dürfen in Form und Inhalt nicht
-voneinander abweichen. Sie haben zu enthalten:
-a. die Gemeinde, in welcher die unterzeichnenden Personen politischen
-Wohnsitz haben;
-b. den Wortlaut des Volksbegehrens mit Begründung;
-c. die Namen und Adressen eines mindestens dreiköpfigen Initiativkomitees
-sowie die Rückzugsberechtigten;
-d. eine vorbehaltlose Rückzugsklausel;
-
-Abstimmungsgesetz
-
-122.1
-
-e. den Hinweis, dass sich strafbar macht, wer das Ergebnis der
-Unterschriftensammlung für ein Volksbegehren fälscht (Art. 282 Strafgesetzbuch103) oder wer bei der Unterschriftensammlung besticht oder sich
-bestechen lässt (Art. 281 Strafgesetzbuch).104
-2
-
-Werden mehrere Volksbegehren zur Unterzeichnung aufgelegt, so bildet
-jedes einzelne Gegenstand einer eigenen Unterschriftenliste.
-3
-Wer eine elektronisch zur Verfügung gestellte Unterschriftenliste für
-Volksbegehren herunterlädt, ist dafür verantwortlich, dass diese allen
-gesetzlichen Formerfordernissen genügt.105
-
-Art. 53e106
-
-Vorprüfung
-
-1
-Das Initiativkomitee hat vor Beginn der Unterschriftensammlung bei
-kantonalen Volksbegehren durch die Staatskanzlei prüfen zu lassen, ob die
-Unterschriftenlisten den gesetzlichen Erfordernissen entsprechen.107
-2
-
-Das Vorprüfungsergebnis ist dem Initiativkomitee innert Monatsfrist
-mitzuteilen.
-Art. 53f108
-
-Unterzeichnung der Liste
-
-1
-
-Wer ein Volksbegehren unterzeichnen will, muss auf der Unterschriftenliste
-Name, Vorname, Jahrgang und Adresse handschriftlich und leserlich
-eintragen sowie die eigenhändige Unterschrift anbringen.
-2
-
-Schreibunfähige Stimmberechtigte können die Unterzeichnung durch eine
-stimmberechtigte Person ihrer Wahl vornehmen lassen. Diese setzt ihre
-eigene Unterschrift zum Namen der schreibunfähigen Person.
-3
-
-Auf der gleichen Unterschriftenliste dürfen nur Stimmberechtigte aus der
-Gemeinde unterzeichnen, welche auf dem Kopf der Liste erwähnt ist.
-Art. 53g109
-
-Einreichung, Stimmrechtsbescheinigung
-
-1
-
-Die Unterschriftenlisten sind gesamthaft bei kantonalen Volksbegehren der
-Staatskanzlei, bei kommunalen Volksbegehren der Gemeindekanzlei einzureichen.110
-2
-Die Staatskanzlei bzw. die Gemeindekanzlei lässt die Stimmberechtigung
-der unterzeichnenden Personen durch die für das Stimmregister zuständige
-Instanz bescheinigen.
-3
-
-Die Bescheinigung muss in Worten oder Ziffern die Zahl der bescheinigten
-Unterschriften angeben.
-
-4
-
-Die Stimmrechtsbescheinigung wird verweigert, wenn die Voraussetzungen
-von Art. 53f dieses Gesetzes nicht erfüllt sind. Die Verweigerung einer
-Stimmrechtsbescheinigung ist kurz zu begründen.
-5
-Hat eine stimmberechtigte Person mehrmals unterschrieben, so wird nur
-eine Unterschrift bescheinigt.
-6
-
-Die Unterschriftenlisten sind vertraulich zu behandeln.
-
-Art. 53h111
-
-Zustandekommen, Gültigkeit
-a. im Kanton
-
-1
-
-Die Staatskanzlei prüft, ob die Unterschriftenlisten den Formvorschriften
-entsprechen, ermittelt die Zahl der gültigen Unterschriften bis zur Erreichung
-des verfassungsmässigen Quorums und veröffentlicht die Verfügung über
-das Zustandekommen im Amtsblatt.112
-2
-
-Über die Gültigkeit oder Ungültigkeit des Volksbegehrens entscheidet der
-Kantonsrat.
-
-Abstimmungsgesetz
-Art. 53i113
-
-122.1
-
-b. in den Gemeinden
-
-1
-
-Bei kommunalen Volksbegehren obliegt die Prüfung im Sinne von Art. 53h
-Abs. 1 dieses Gesetzes der Gemeindekanzlei.
-2
-
-Über die Gültigkeit oder Ungültigkeit entscheidet der Gemeinderat.
-
-Art. 53k114
-
-Rückzug
-
-1
-
-Ein Volksbegehren in Form der allgemeinen Anregung kann
-zurückgezogen werden, solange die zuständige Behörde diesem nicht von
-sich aus entsprochen hat.
-2
-
-In den übrigen Fällen ist der Rückzug bis zur Festsetzung der Volksabstimmung zulässig.
-3
-
-Der Rückzug ist gültig, wenn er von der Mehrheit
-Rückzugsberechtigten beschlossen wurde. Er ist zu veröffentlichen.
-Art. 53l115
-
-der
-
-Volksmotion
-
-Für die Volksmotion gelten die vorstehenden Bestimmungen sinngemäss.
-Sie kann jedoch in jedem Fall von einer einzelnen Person ausgehen.
-B. Referendum116
-Art. 53m117 Unterschriftenlisten
-1
-
-Die Unterschriftenlisten für Referenden dürfen in Form und Inhalt nicht
-voneinander abweichen. Sie haben zu enthalten:
-a. die Gemeinde, in welcher die unterzeichnenden Personen politischen
-Wohnsitz haben;
-b. die Bezeichnung des Erlasses oder Finanzbeschlusses mit dem Datum
-der Beschlussfassung durch den Kantonsrat bzw. den Gemeinderat;
-c. den Hinweis, dass sich strafbar macht, wer das Ergebnis der
-Unterschriftensammlung für ein Referendumsbegehren fälscht (Art. 282
-Strafgesetzbuch) oder wer bei der Unterschriftensammlung besticht oder
-sich bestechen lässt (Art. 281 Strafgesetzbuch).118
-2
-
-Die Unterschriftenlisten dürfen weitere für die unterzeichnenden Personen
-informative Angaben enthalten.
-3
-
-Eine Rückzugsklausel ist nicht zulässig.
-
-4
-
-Art. 53d Abs. 2 und 3 dieses Gesetzes gelten auch für Referenden.119
-
-Art. 53n120
-
-Ergänzende Bestimmungen
-
-1
-
-Die für die Volksbegehren aufgestellten Bestimmungen über die
-Unterzeichnung der Liste (Art. 53f), deren Einreichung und die Stimmrechtsbescheinigung
-(Art. 53g)
-gelten
-sinngemäss
-auch
-für
-Referendumsbegehren.
-2
-
-Referendumsbegehren können nicht zurückgezogen werden.
-
-Art. 53o121
-1
-
-Zustandekommen
-
-Die Staatskanzlei bzw. die Gemeindekanzlei prüft, ob das Referendumsbegehren den verfassungsmässigen und gesetzlichen Anforderungen
-entspricht; sie ermittelt die Zahl der gültigen Unterschriften bis zur
-Erreichung des verfassungsmässigen Quorums und veröffentlicht die
-Verfügung über das Zustandekommen im Amtsblatt.
-
-Abstimmungsgesetz
-
-122.1
-
-2
-
-Der Regierungsrat bzw. der Gemeinderat ordnet gegebenenfalls die
-Volksabstimmung an.
-
-V. Rechtsschutz122
-Art. 54123
-
-Beschwerden
-
-Abstimmungen des Kantons und der Gemeinde können durch schriftliche
-und begründete Beschwerde beim Regierungsrat angefochten werden:
-a. wegen Verletzungen des Stimmrechts (Stimmrechtsbeschwerde);
-b. wegen Unregelmässigkeiten bei der Vorbereitung oder Durchführung der
-Abstimmung (Abstimmungsbeschwerde).
-Art. 54a124
-
-Beschwerdefrist
-
-Die Beschwerde ist innert drei Tagen seit der Entdeckung des
-Beschwerdegrundes einzureichen. Sie muss spätestens am vierten Tag
-nach der Veröffentlichung der Ergebnisse im Amtsblatt bei der
-Beschwerdeinstanz eintreffen.125
-Art. 54b126
-
-Beschwerdebefugnis
-
-1
-
-Zur Einreichung der Stimmrechts- und der Abstimmungsbeschwerde sind
-die Stimmberechtigten befugt.
-2
-
-Bei einer Gemeindeversammlung vorgefallene Verfahrensmängel können
-als Beschwerdegründe nur geltend gemacht werden, wenn sie vom
-Beschwerdeführer in der Versammlung bei der Behandlung des
-betreffenden Geschäfts gerügt worden sind.
-Art. 54c127
-
-Aufschiebende Wirkung
-
-Die Beschwerde hat während eines Abstimmungsverfahrens keine
-aufschiebende Wirkung, wohl aber nach dessen Abschluss. Die
-Beschwerdeinstanz kann abweichende Anordnungen treffen.
-VI. Schlussbestimmungen128
-Art. 55
-
-Vollzugsvorschriften
-
-Der Kantonsrat erlässt die erforderlichen Vollzugsvorschriften durch
-Verordnung.
-Art. 55a129
-
-Änderung bisherigen Rechts
-
-Das Gesetz über die Wahl des Kantonsrates vom 26. Februar 1984130 wird
-wie folgt geändert:
-Art. 11 Abs. 3
-3
-
-Es ist gestattet, den gleichen Namen zweimal aufzuführen (kumulieren),
-falls dieser nicht schon zweimal auf der Liste steht.
-
-Art. 13a
-
-Ungültige Wahlzettel und Kandidatenstimmen
-
-1
-
-Wahlzettel sind ungültig, wenn sie keinen Namen eines Kandidaten der
-Gemeinde enthalten.
-2
-
-Steht der Name eines Kandidaten mehr als zweimal auf einem Wahlzettel,
-so werden die überzähligen Wiederholungen gestrichen.
-
-Abstimmungsgesetz
-
-122.1
-
-3
-
-Enthält ein Wahlzettel mehr Namen als Sitze zu vergeben sind, so werden
-die letzten Namen gestrichen.
-Art. 56
-
-Aufhebung bisherigen Rechts
-
-Mit dem Inkrafttreten dieses Gesetzes werden die ihm widersprechenden
-Bestimmungen aufgehoben, insbesondere:
-a. das Gesetz über die geheime Abstimmung bei eidgenössischen Wahlen
-und Volksentscheiden vom 30. April 1911131;
-b. das Gesetz über das Abstimmungs- und Wahlverfahren in den
-Gemeinden vom 24. Mai 1959132;
-c. der Kantonsratsbeschluss betreffend Ermächtigung des Regierungsrates
-zur Regelung des Verfahrens bei kantonalen Urnenabstimmungen vom
-1. April 1922133;
-d. die Verordnung über das Zeremoniell und das Verfahren an der
-Landsgemeinde (Landsgemeindeverordnung) vom 13. November 1975134.
-Art. 57
-
-Inkrafttreten
-
-Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft.
-Art. 58
-
-Vollzug
-
-Der Regierungsrat wird mit dem Vollzug beauftragt.
-
-1
-2
-
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-
-Geändert durch Nachtrag vom 22. April 1999
-LB XV, 10; geändert durch Nachtrag vom 4. Dezember 1977, in Kraft seit 1. März 1978
-(LB XVI, 77), das Gesetz über die Wahl des Kantonsrates vom 26. Februar 1984, in
-Kraft seit 1. Januar 1986 (LB XIX, 2), Nachtrag vom 5. März 1989, in Kraft seit 5. März
-1989 (LB XX, 304), das Baugesetz vom 12. Juni 1994, in Kraft seit 12. Juni 1994
-(LB XXIII, 61), Nachtrag vom 25. Juni 1995, von der Bundeskanzlei genehmigt am
-3. März 1995, in Kraft seit 25. Juni 1995 bzw. die Art. 29, 30, 30a, 31b Abs. 2 und 32
-Abs. 3 seit 1. Dezember 1995 (LB XXIII, 407), Nachtrag vom 15. März 1998, von der
-Bundeskanzlei genehmigt am 21. November 1997, in Kraft seit 15. März 1998
-(LB XXV, 66), Nachtrag vom 22. April 1999, von der Bundeskanzlei genehmigt am
-4. Mai 1999, in Kraft seit 1. Juni 1999 bzw. Art. 31b Abs. 2 Bst. d ab 1. Januar 2000
-(LB XXV, 234), Nachtrag vom 15. März 2001, von der Bundeskanzlei genehmigt am
-27. April 2001, in Kraft seit 1. Mai 2001 (ABl 2001, 325), das Gesetz über die
-Aufgabenteilung zwischen Kanton und Gemeinden (Finanzpaket) vom 20. September
-2001, in Kraft seit 1. Januar 2002 (ABl 2001, Anhang: Abstimmungsvorlage vom
-2. Dezember 2001, S. 48), Nachtrag vom 23. Oktober 2003, von der Bundeskanzlei
-genehmigt am 2. Dezember 2003, in Kraft seit 1. Januar 2004 (ABl 2003, 1230),
-Nachtrag zum Bürgerrechtsgesetz vom 27. Januar 2006, in Kraft seit 1. April 2006
-(ABl 2006, 126), das Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober
-2007, in Kraft seit 1. Januar 2008 (ABl 2007, 1755), Nachtrag zur Kantonsverfassung
-(Ergänzung der Unvereinbarkeitsregelung) vom 16. Dezember 2007, in Kraft seit
-16. Dezember 2007 (ABl 2007, Anhang: Abstimmungsvorlage vom 16. Dezember
-2007, S. 34, Ziff. II.), und Nachtrag vom 3. Dezember 2009, von der Bundeskanzlei
-genehmigt am 13. Januar 2010, in Kraft seit 1. Februar 2010 (ABl 2009, 2114)
-GDB 101
-SR 161.1 und 161.11
-Geändert durch Nachtrag vom 22. April 1999
-Eingefügt durch Nachtrag vom 22. April 1999
-Geändert durch Nachtrag zum Bürgerrechtsgesetz vom 27. Januar 2006
-Seit Nachtrag vom 25. Juni 1995: Abschnitt V (LB XXIII, 407)
-Eingefügt durch Nachtrag vom 3. Dezember 2009
-GDB 122
-SR 161.1
-Fassung gemäss Nachtrag vom 22. April 1999
-Fassung gemäss Nachtrag vom 22. April 1999
-Abs. 4 eingefügt durch Nachtrag vom 22. April 1999
-Geändert durch Nachtrag vom 22. April 1999
-Fassung gemäss Nachtrag vom 4. Dezember 1977
-Geändert durch Nachtrag zur Kantonsverfassung vom 16. Dezember 2007
-Eingefügt durch Nachtrag vom 4. Dezember 1977
-Geändert durch Nachtrag zur Kantonsverfassung vom 16. Dezember 2007
-
-Abstimmungsgesetz
-
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
-67
-68
-69
-70
-71
-72
-73
-74
-75
-76
-77
-78
-79
-80
-81
-82
-83
-84
-85
-86
-87
-88
-89
-90
-
-122.1
-
-Fassung gemäss Nachtrag zur Kantonsverfassung vom 16. Dezember 2007
-Geändert durch EG zum Partnerschaftsgesetz vom 25. Oktober 2007 (Anhang,
-Ziff. II. 1.)
-Geändert durch Nachtrag vom 23. Oktober 2003
-GDB 130.1
-GDB 134.1
-Eingefügt durch Nachtrag vom 22. April 1999
-Geändert durch Nachtrag vom 23. Oktober 2003
-Geändert durch Nachtrag vom 3. Dezember 2009
-Eingefügt durch Nachtrag vom 23. Oktober 2003
-Eingefügt durch Nachtrag vom 23. Oktober 2003
-Geändert durch Nachtrag vom 15. März 2001
-Fassung gemäss Nachtrag vom 4. Dezember 1977
-Geändert durch Nachtrag vom 4. Dezember 1977
-Geändert durch Nachtrag vom 4. Dezember 1977
-Eingefügt durch Art. 65 des Baugesetzes vom 12. Juni 1994
-Fassung gemäss Nachtrag vom 4. Dezember 1977
-Eingefügt durch Art. 65 des Baugesetzes vom 12. Juni 1994
-Geändert durch Nachtrag vom 4. Dezember 1977
-Eingefügt durch Nachtrag vom 4. Dezember 1977
-Eingefügt durch Nachtrag vom 4. Dezember 1977
-Geändert durch Nachtrag vom 4. Dezember 1977
-Aufgehoben durch Nachtrag vom 22. April 1999
-Aufgehoben durch Nachtrag vom 22. April 1999
-Eingefügt durch Nachtrag vom 5. März 1989
-Geändert durch Nachtrag vom 4. Dezember 1977
-Geändert durch Nachtrag vom 4. Dezember 1977
-Geändert durch Nachtrag vom 4. Dezember 1977
-Geändert gemäss Nachtrag vom 22. April 1999
-Fassung gemäss Nachtrag vom 3. Dezember 2009
-Fassung gemäss Nachtrag vom 25. Juni 1995
-Fassung gemäss Nachtrag vom 25. Juni 1995
-Geändert durch Nachtrag vom 15. März 2001
-Eingefügt durch Nachtrag vom 25. Juni 1995
-Fassung gemäss Nachtrag vom 3. Dezember 2009
-Eingefügt durch Nachtrag vom 4. Dezember 1977
-Eingefügt durch Nachtrag vom 4. Dezember 1977
-Geändert durch Nachtrag vom 15. März 2001
-Eingefügt durch Nachtrag vom 15. März 2001
-Aufgehoben durch Art. 23 Bst. d des Gesetzes über die Wahl des Kantonsrates vom
-26. Februar 1984
-Geändert durch Nachtrag vom 25. Juni 1995
-Geändert durch Nachtrag vom 15. März 2001
-Geändert durch Nachtrag vom 15. März 2001
-Geändert durch Nachtrag vom 23. Oktober 2003
-Aufgehoben durch Nachtrag vom 15. März 2001
-Eingefügt durch Nachtrag vom 3. Dezember 2009
-Geändert durch Nachtrag vom 4. Dezember 1977
-Aufgehoben durch Nachtrag vom 25. Juni 1995
-Geändert durch Nachtrag vom 15. März 2001
-Fassung gemäss Nachtrag vom 3. Dezember 2009
-Eingefügt durch Nachtrag vom 5. März 1989
-Geändert durch Nachtrag vom 23. Oktober 2003
-Fassung gemäss Art. 23 Bst. f des Gesetzes über die Wahl des Kantonsrates vom
-26. Februar 1984
-Eingefügt durch Nachtrag vom 23. Oktober 2003
-Geändert durch Nachtrag vom 3. Dezember 2009
-Geändert durch Nachtrag vom 22. April 1999
-Geändert durch Nachtrag vom 22. April 1999
-Geändert durch Nachtrag vom 22. April 1999
-Fassung gemäss Nachtrag vom 22. April 1999
-Geändert durch Nachtrag vom 22. April 1999
-Geändert durch Nachtrag vom 22. April 1999
-Fassung gemäss Nachtrag vom 4. Dezember 1977
-Aufgehoben durch Nachtrag vom 4. Dezember 1977
-Aufgehoben durch Nachtrag vom 4. Dezember 1977
-Aufgehoben durch Nachtrag vom 4. Dezember 1977
-Geändert durch Nachtrag vom 22. April 1999
-Geändert durch Nachtrag vom 23. Oktober 2003
-Geändert durch Nachtrag vom 15. März 2001
-Fassung gemäss Nachtrag vom 15. März 1998
-Abs. 2 eingefügt durch Nachtrag vom 3. Dezember 2009 (Absatznummern 3 bis 6
-angepasst)
-Geändert durch Nachtrag vom 22. April 1999
-Geändert durch Nachtrag vom 22. April 1999
-
-Abstimmungsgesetz
-
-91
-
-122.1
-
-Geändert durch Nachtrag vom 22. April 1999
-Eingefügt durch Nachtrag vom 22. April 1999
-93 Eingefügt durch Nachtrag vom 25. Juni 1995
-94 Geändert durch Nachtrag vom 22. April 1999
-95 Geändert durch Nachtrag vom 3. Dezember 2009
-96 Eingefügt durch Nachtrag vom 22. April 1999
-97 Eingefügt durch Nachtrag vom 22. April 1999
-98 Geändert durch Nachtrag vom 23. Oktober 2003
-99 Aufgehoben durch Nachtrag vom 23. Oktober 2003
-100 Eingefügt durch Nachtrag vom 22. April 1999
-101 Eingefügt durch Nachtrag vom 22. April 1999
-102 Eingefügt durch Nachtrag vom 22. April 1999
-103 SR 311.0
-104 Geändert durch Nachtrag vom 23. Oktober 2003
-105 Eingefügt durch Nachtrag vom 23. Oktober 2003
-106 Eingefügt durch Nachtrag vom 22. April 1999
-107 Geändert durch Nachtrag vom 3. Dezember 2009
-108 Eingefügt durch Nachtrag vom 22. April 1999
-109 Eingefügt durch Nachtrag vom 22. April 1999
-110 Geändert durch Nachtrag vom 15. März 2001
-111 Eingefügt durch Nachtrag vom 22. April 1999
-112 Geändert durch Nachtrag vom 23. Oktober 2003
-113 Eingefügt durch Nachtrag vom 22. April 1999
-114 Eingefügt durch Nachtrag vom 22. April 1999
-115 Eingefügt durch Nachtrag vom 22. April 1999
-116 Eingefügt durch Nachtrag vom 22. April 1999
-117 Eingefügt durch Nachtrag vom 22. April 1999
-118 Geändert durch Nachtrag vom 23. Oktober 2003
-119 Geändert durch Nachtrag vom 23. Oktober 2003
-120 Eingefügt durch Nachtrag vom 22. April 1999
-121 Fassung gemäss Nachtrag vom 23. Oktober 2003
-122 Geändert durch Nachtrag vom 25. Juni 1995
-123 Fassung gemäss Nachtrag vom 25. Juni 1995
-124 Fassung gemäss Nachtrag vom 23. Oktober 2003
-125 Satz 2 ist nicht auf Bundesurnengänge anwendbar (vgl. Art. 77 Abs. 2 BPR, SR 161.1;
-Genehmigung der Bundeskanzlei vom 2.12.2003)
-126 Eingefügt durch Nachtrag vom 25. Juni 1995
-127 Eingefügt durch Nachtrag vom 25. Juni 1995
-128 Eingefügt durch Nachtrag vom 25. Juni 1995
-129 Eingefügt durch Nachtrag vom 15. März 2001
-130 GDB 122.2
-131 LB V, 70
-132 LB X, 38
-133 Nicht veröffentlicht
-134 LB XV, 228, und XXI, 171, aufgehoben durch Nachtrag vom 22. April 1999 (Ziff. II)
-92
+[^1]: GDB 101.0
+[^2]: SR 161.1 und 161.11
+[^3]: Ursprünglich Abschnitte II und IV; seit Nachtrag vom 4. Dezembver 1977: Abschnitt V (OGS 1978, 24); diesen Abschnitten entsprechen heute Kapitel 2. und 5.
+[^4]: GDB 122
+[^5]: SR 161.1
+[^6]: GDB 130.1
+[^7]: GDB 134.1
+[^8]: SR 311.0
+[^9]: Satz 2 ist nicht auf Bundesurnengänge anwendbar (vgl. Art. 77 Abs. 2 BPR, SR 161.1; Genehmigung der Bundeskanzlei vom 2.12.2003)
+[^10]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2001, 20 konsultiert werden
+[^11]: OGS 1922, 8
+[^12]: OGS 1962, 7
+[^13]: Nicht veröffentlicht
+[^14]: OGS 1976, 59, OGS 1991, 48, aufgehoben durch Nachtrag vom 22. April 1999 (Ziff. II)
+[^15]: An der Volksabstimmung vom 17. Februar 1974 angenommen
