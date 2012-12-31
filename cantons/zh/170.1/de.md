@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.1"
 title: "Haftungsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/129099/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/129101/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22991"
 format: "pdf"
 ---
@@ -43,11 +43,9 @@ gelten die Bestimmungen dieses Gesetzes.
 § 5. 1 Soweit die Haftung des Kantons17 und der Angestellten17 D. Andere
 durch Bundesrecht oder andere kantonale Gesetze geregelt ist, findet Haftungsbestimmungen9
 dieses Gesetz keine Anwendung.
-2 Der Kanton17 oder die Gemeinde haftet nach Massgabe dieses
-Gesetzes solidarisch mit den vormundschaftlichen Behörden sowie
-dem Handelsregisterführer und seiner Aufsichtsbehörde.12
+2 . . .19
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 1
 
@@ -145,7 +143,7 @@ des geschädigten Dritten gegen den Kanton17 das Recht der Nebenintervention zu.
 D. Deckung
 2 Ansprüche auf Besoldung, auf Leistungen aus Versicherungsein- des Schadens
 richtungen sowie auf ähnliche Vergütungen können mit Schadenersatzforderungen verrechnet werden, soweit sie nicht der Zwangsvollstreckung entzogen sind.
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 3
 
@@ -227,8 +225,7 @@ belangt werden können.
 § 21. 1 Die Gesetzmässigkeit formell rechtskräftiger Verfügun- 3. Überprüfung
 gen, Entscheide und Urteile darf nicht überprüft werden.
 2 Bei der Beurteilung von Rückgriffsansprüchen des Kantons17 ist
-der Richter an das Urteil über die Ansprüche des Dritten an den
-Kanton17 nicht gebunden.
+der Richter an das Urteil über die Ansprüche des Dritten an den Kanton17 nicht gebunden.
 § 22. 1 Begehren auf Feststellung, Schadenersatz und Genug- B. Verfahren
 bei Schädigung
 tuung sind schriftlich einzureichen:9
@@ -238,7 +235,7 @@ a. dem Regierungsrat bei Ansprüchen gegen den Kanton ,
 1. Vorverfahren
 b. der Gemeindevorsteherschaft bei Ansprüchen gegen die Gemeinde,
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 5
 
@@ -358,7 +355,7 @@ Bundesversammlung auf den vom Regierungsrat zu bestimmenden
 Zeitpunkt in Kraft7.
 2 Vor dem Inkrafttreten verursachte Schäden werden nach bisherigem Recht beurteilt.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 7
 
@@ -400,6 +397,8 @@ In Kraft seit 1. Juli 2009.
 18 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
 und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 569; ABl 2009, 1489).
 In Kraft seit 1. Januar 2011.
+19 Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar
+2013.
 2
 
 8
