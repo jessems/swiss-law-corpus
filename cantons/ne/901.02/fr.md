@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "901.02"
 title: "Loi d'exécution de la loi fédérale sur la politique régionale"
 lang: "fr"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/63498/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/63500/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12104"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ juin
 Loi
 d'exécution de la loi fédérale sur la politique régionale
 (LELPR)
+
+Etat au
+er
+1 janvier 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la politique régionale, du 6 octobre 20061);
@@ -37,7 +41,6 @@ compétitivité du canton et de ses régions limitrophes.
 
 Le périmètre d'application comprend un volet cantonal, un volet intercantonal
 et un volet transfrontalier.
-
 Autorités
 compétentes
 
@@ -57,7 +60,6 @@ Il prend les mesures nécessaires à l’application de la loi, plus particuliè
 établit les programmes pluriannuels de mise en œuvre, passe des accords de
 prestations avec les organismes de développement et conclut toute convention
 de collaboration intercantonale et transfrontalière.
-
 5
 
 Il octroie les aides financières et peut déléguer cette compétence.
@@ -82,35 +84,33 @@ RS 616.1
 901.02
 Procédure
 
-Art. 3 1La procédure liée aux octrois d'allégements fiscaux est traitée
-conformément à la loi sur les contributions directes (LCDir), du 21 mars 20004),
-et à la loi sur la promotion de l'économie cantonale, du 10 octobre 19785), et
-son règlement d'application6).
+Art. 34) 1La procédure liée aux octrois d'allégements fiscaux est traitée
+conformément à la loi sur les contributions directes (LCDir), du 21 mars 20005).
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19797), est applicable.
+19796), est applicable.
 
 CHAPITRE 2
 Organismes de développement régional
 Désignation et
 organisation
 
-Art. 4 1Pour le volet cantonal, l'Association RUN est l'organisme de
-développement régional.
+Art. 47) 1Les autorités compétentes peuvent collaborer avec des organismes
+de développement régional; elles peuvent leur déléguer la compétence
+d'octroyer des aides.
 2
 
-Pour le volet intercantonal, le Conseil d’Etat prend les mesures nécessaires
-pour assurer la mise en œuvre de la loi.
-
+Pour le volet cantonal, les autorités compétentes collaborent avec les
+communes et les entités qui les représentent.
 3
 
-Pour le volet transfrontalier, arcjurassien.ch, par sa commission Coordination
-régionale arc jurassien, est l'organisme de développement régional.
+Abrogé.
+
 4
 
-Les autorités compétentes peuvent collaborer avec d'autres organismes de
-développement régional.
+Abrogé.
+
 Accords et
 financement
 
@@ -149,6 +149,11 @@ financières
 
 Art. 7 1Les aides financières sont allouées sous forme d'aides à fonds perdus
 pour des études, mesures organisationnelles ou manifestations.
+2
+
+Elles sont allouées sous la forme de prêts, avec ou sans intérêts, pour l'achat,
+la réalisation, la rénovation et la transformation d'infrastructures, à l'exclusion
+de l'entretien courant.
 
 4)
 5)
@@ -157,17 +162,15 @@ pour des études, mesures organisationnelles ou manifestations.
 
 2
 
+er
+
+Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier 2013
 RSN 631.0
-RSN 900.1
-RSN 900.10
 RSN 152.130
+er
+Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier 2013
 
 901.02
-2
-
-Elles sont allouées sous la forme de prêts, avec ou sans intérêts, pour l'achat,
-la réalisation, la rénovation et la transformation d'infrastructures, à l'exclusion
-de l'entretien courant.
 3
 
 Elles doivent s'inscrire dans la convention-programme pluriannuelle conclue
@@ -196,22 +199,54 @@ Prêts
 Art. 9 Les prêts sont comptabilisés au patrimoine administratif de l'Etat.
 
 CHAPITRE 5
-Rapport
-Rapport du
-Conseil d’Etat
+Rapports au Grand Conseil et à la commission de gestion et des
+finances apport8)
+Rapport au Grand
+Conseil
 
-Art. 10 Une fois dans le courant de chaque législature, le Conseil d'Etat
+Art. 109) Une fois dans le courant de chaque législature, le Conseil d'Etat
 présente au Grand Conseil un rapport sur l'exécution de la loi fédérale sur la
-politique régionale et sur le programme qu'il se propose de mettre en oeuvre
-en vue de la promotion de la politique régionale.
+politique régionale et sur le programme qu'il se propose de mettre en œuvre en
+vue de la promotion de la politique régionale.
+
+Rapports à la
+commission de
+gestion et des
+finances
+
+Art. 10bis10) 1Le Conseil d'Etat présente deux fois par année à la commission
+de gestion et des finances les décisions prises sur les demandes d'aide ayant
+trait au volet cantonal qui lui ont été adressées.
+2
+
+Pour le volet cantonal, l'aide projetée dépassant 20% de l'enveloppe
+quadriennale fait l'objet d'une information préalable à la commission de gestion
+et des finances.
 
 CHAPITRE 6
 Dispositions finales
 Abrogation
 
 Art. 11 La loi sur le fonds cantonal de politique régionale, du 6 novembre
-20078), est abrogée.
+200711), est abrogée.
 
+8)
+
+er
+
+Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier 2013
+er
+Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier 2013
+10)
+er
+Introduit par L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier 2013
+11)
+FO 2007 No 86
+9)
+
+3
+
+901.02
 Référendum,
 promulgation et
 exécution
@@ -233,8 +268,4 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 22 septembre 2009.
 L'entrée en vigueur est fixée avec effet au 1er octobre 2009.
 
-8)
-
-FO 2007 No 86
-
-3
+4
