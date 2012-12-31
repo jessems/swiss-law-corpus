@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "170.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.1/versions/238/show_as_json"
+version: "2013-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.1/versions/538/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18365"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Verwaltungsrechtspflege
 
-vom 23.02.1981 (Stand 01.01.2011)
+vom 23.02.1981 (Stand 01.01.2013)
 
 # 1. Abschnitt: Geltungsbereich und Begriffe
 
@@ -339,6 +339,7 @@ vom 23.02.1981 (Stand 01.01.2011)
 
 - 1. Einspracheentscheide betreffend Steuerschätzungen von Liegenschaften;
 - 2. Einspracheentscheide und, soweit kein Einspracheverfahren vorgesehen ist, andere Entscheide betreffend Steuerpflicht, Veranlagungen von Steuern einschliesslich Nach- und Strafsteuern sowie Steuerteilung;
+- 2a. \* Entscheide betreffend Mehrwertabschöpfung;
 - 3. \* Einspracheentscheide betreffend Wehrpflichtersatz;
 - 3a. \* Einspracheentscheide betreffend Verrechnungssteuer;
 - 4. \* Entscheide betreffend Strassenverkehrsabgaben.
@@ -698,6 +699,18 @@ vom 23.02.1981 (Stand 01.01.2011)
 
 <sup>2</sup> Sofern es die Umstände erfordern, namentlich im Verfahren vor Verwaltungsgericht, kann einem Beteiligten ein für ihn unentgeltlicher, im kantonalen Anwaltsregister eingetragener Anwalt bewilligt werden. \*
 
+<sup>3</sup> Ist einem Beteiligten im Verfahren vor Verwaltungsgericht, den Rekurskommissionen oder der Enteignungskommission die unentgeltliche Rechtspflege oder ein unentgeltlicher Anwalt bewilligt worden, ist er zur Zahlung des Honorars und der Kosten des Anwalts sowie der gewährten unentgeltlichen Rechtspflege verpflichtet, sobald er dazu in der Lage ist. \*
+
+<sup>4</sup> Der Anspruch verjährt zehn Jahre nach Abschluss des Verfahrens. \*
+
+###### § 81a \* Nachzahlung
+
+<sup>1</sup> Eine besondere, der Finanzverwaltung angegliederte Stelle überprüft regelmässig, ob Beteiligte, denen die unentgeltliche Rechtspflege oder ein unentgeltlicher Anwalt bewilligt worden ist, zur Nachzahlung im Sinne von § 81 Absatz 3 verpflichtet werden können. Die Instanzen gemäss § 81 Absatz 3 teilen entsprechende rechtskräftige Entscheide dieser Stelle mit.
+
+<sup>2</sup> Die Beteiligten haben ihre Einkommens- und Vermögensverhältnisse umfassend darzulegen. Die Steuerbehörden und die übrigen Behörden des Kantons und der Gemeinden sowie die öffentlich-rechtlichen Körperschaften und Anstalten, ausgenommen die Kantonalbank, sind zur unentgeltlichen Auskunftserteilung sowie Offenlegung von Unterlagen verpflichtet, soweit dies zum Vollzug dieser Bestimmung erforderlich ist.
+
+<sup>3</sup> Leistet ein Beteiligter die entsprechende Nachzahlung nicht freiwillig, erlässt die besondere, der Finanzverwaltung angegliederte Stelle nach Anhörung des Beteiligten einen Nachzahlungsentscheid.
+
 ###### § 82 Ergänzende Vorschriften
 
 <sup>1</sup> Das Nähere regelt der Grosse Rat durch Verordnung[^23].
@@ -796,6 +809,8 @@ ABl. 41/1981
 | § 32 Abs. 3 | 20.12.2000 | 01.06.2004 | eingefügt | ABl. 1/2001 |
 | § 33 | 12.05.1997 | 15.09.1997 | geändert | ABl. 21/1997 |
 | § 37 Abs. 1 | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
+| § 38 Abs. 1, 2a. | 21.12.2011 | 01.01.2013 | eingefügt | ABl. 1/2012 |
+| § 38 Abs. 1, 2a. | 29.08.2012 | 01.01.2013 | eingefügt | ABl. 36/2012 |
 | § 38 Abs. 1, 3. | 10.09.2008 | 01.01.2009 | geändert | ABl. 38/2008 |
 | § 38 Abs. 1, 3a. | 10.09.2008 | 01.01.2009 | eingefügt | ABl. 38/2008 |
 | § 38 Abs. 1, 4. | 18.08.1993 | 01.01.1994 | eingefügt | ABl. 34/1993 |
@@ -842,6 +857,9 @@ ABl. 41/1981
 | § 80 Abs. 2 | 16.08.2006 | 01.01.2007 | geändert | ABl. 34/2006 |
 | § 80 Abs. 3 | 17.06.2009 | 01.01.2011 | geändert | ABl. 26/2009 |
 | § 81 Abs. 2 | 19.12.2001 | 01.08.2002 | geändert | ABl. 1/2002 |
+| § 81 Abs. 3 | 29.08.2012 | 01.01.2013 | eingefügt | ABl. 36/2012 |
+| § 81 Abs. 4 | 29.08.2012 | 01.01.2013 | eingefügt | ABl. 36/2012 |
+| § 81a | 29.08.2012 | 01.01.2013 | eingefügt | ABl. 36/2012 |
 | § 87 Abs. 2 | 10.09.2008 | 01.01.2009 | geändert | ABl. 38/2008 |
 | § 89 | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
 | § 90 | 10.09.2008 | 01.01.2009 | geändert | ABl. 38/2008 |
