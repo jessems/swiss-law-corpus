@@ -4,28 +4,33 @@ sr: "412.101.221.34"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/744"
 title: "Ordinanza della SEFRI del 14 settembre 2010 sulla formazione professionale di base Muratrice/Muratore con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/744/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-744-20110101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/744/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-744-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza
+Ordinanza della SEFRI1
 sulla formazione professionale di base
 Muratrice/Muratore
-con attestato federale di capacità (AFC)1
+con attestato federale di capacità (AFC)2
 
 412.101.221.34
 
-del 14 settembre 2010 (Stato 1° gennaio 2011)
+del 14 settembre 2010 (Stato 1° gennaio 2013)
 
 Entrata in vigore: 1° gennaio 2011
 
-RU 2010 5175
 1
-Questa O non è pubblicata né nella RU né nella RS. Può essere ottenuta presso l’Ufficio
-federale delle costruzioni e della logistica, Vendita di pubblicazioni federali, 3003 Berna,
-www.bundespublikationen.ch. Il testo è pubblicato su Internet all’indirizzo
-http://www.bbt.admin.ch/themen/grundbildung/00470/index.html?lang=it
+
+2
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
+Questa O non è pubblicata né nella RU né nella RS (RU 2010 5175). Può essere ottenuta
+presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni
+federali, 3003 Berna, www.bundespublikationen.admin.ch. Il testo è pubblicato su
+Internet all’indirizzo www.sbfi.admin.ch
 
 1
 
