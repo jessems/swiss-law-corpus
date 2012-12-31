@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "521.931"
 title: "Verwaltungsreglement \"Winkelried-Fonds\""
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/79436/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/79437/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15998"
 format: "pdf"
 ---
 
 521.931
 Verwaltungsreglement "WinkelriedFonds"
-Vom 11. April 2000 (Stand 1. Januar 2000)
+Vom 11. April 2000 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Ziffer 3.6 des RRB Nr. 816 vom 11. April 2000 über die Neuorganisation der "Winkelried-Fonds"
@@ -22,11 +22,13 @@ beschliesst:
 1
 Die Mittel des "Winkelried-Fonds" sind wie folgt zu verwenden:
 a)
-50% des jährlichen Fondsertrages für Projekte nach dem herkömmlichen Zweck (Unterstützung von Menschen, die wegen den Folgen
-des Militärdienstes, kriegerischen Ereignissen oder in ausserordentlichen Lagen in Not gekommen sind, gelegentliche Unterstützung kleinerer kultureller oder präventiver Projekte im Zusammenhang mit dem Militär/der Armee, der öffentlichen Sicherheit
+50% des jeweiligen Fondsertrages des Vorjahres für Projekte nach
+dem herkömmlichen Zweck (Unterstützung von Menschen, die wegen den Folgen des Militärdienstes, kriegerischen Ereignissen oder
+in ausserordentlichen Lagen in Not gekommen sind, gelegentliche
+Unterstützung kleinerer kultureller oder präventiver Projekte im Zusammenhang mit dem Militär/der Armee, der öffentlichen Sicherheit
 und dem Bevölkerungsschutz)
 b)
-50% des Fondsertrages und das 2 Mio. Franken überschiessende Vermögen hauptsächlich für Projekte mit
+50% des Fondsertrages des Vorjahres und das 2 Mio. Franken überschiessende Vermögen hauptsächlich für Projekte mit
 1.
 erwerbslosen ausgesteuerten Personen, die in Not geraten
 sind;
@@ -40,7 +42,7 @@ Familien, die wegen den Folgen der Erwerbslosigkeit oder wegen Gewalt in Not ger
 1
 Es besteht kein Rechtsanspruch auf finanzielle Leistungen.
 2
-Leistungen unter Fr. 5'000.-- und über Fr. 50‘000.-- für regionale und über
+Leistungen unter Fr. 500.-- und über Fr. 50‘000.-- für regionale und über
 Fr. 100‘000.-- für kantonale Projekte pro Jahr werden nicht erbracht.
 3
 Die finanziellen Leistungen werden subsidiär und ausschliesslich geleistet.
@@ -146,13 +148,13 @@ Kontrollstelle für die Rechnungsprüfung ist die kantonale Finanzkontrolle.
 1.7. Organisation
 § 8
 1
-Die Verwaltung und Aufsicht über den Winkelried-Fonds führt das Departement des Innern. Verwaltungs- und Auszahlungsstelle ist das Amt für Gemeinden und soziale Sicherheit.
+Die Verwaltung und Aufsicht über den Winkelried-Fonds führt das Departement des Innern. Verwaltungs- und Auszahlungsstelle ist das Amt für soziale Sicherheit.
 
 1.8. Gesuch
 § 9
 1
-Das Gesuch ist schriftlich und begründet beim Amt für Gemeinden und
-soziale Sicherheit einzureichen.
+Das Gesuch ist schriftlich und begründet beim Amt für soziale Sicherheit
+einzureichen.
 3
 
 521.931
@@ -180,7 +182,7 @@ Finanzierung (Eigenleistungen, Reserven, Fremdleistungen);
 k)
 Gemeinnützigkeit.
 3
-Gesuchsformulare können beim Amt für Gemeinden und soziale Sicherheit bezogen werden.
+Gesuchsformulare können beim Amt für soziale Sicherheit bezogen werden.
 2
 
 1.9. Zusicherung und Auszahlung
@@ -189,13 +191,15 @@ Gesuchsformulare können beim Amt für Gemeinden und soziale Sicherheit bezogen 
 Die finanziellen Leistungen werden aufgrund der Gesuchsunterlagen und
 des eingereichten Voranschlages provisorisch zugesichert.
 2
-Die Leistung wird vom Amt für Gemeinden und soziale Sicherheit definitiv festgelegt und ausbezahlt, wenn
+Die Leistung wird vom Amt für soziale Sicherheit definitiv festgelegt und
+ausbezahlt, wenn
 a)
 die Finanzierung weitgehend sichergestellt ist;
 b)
 die Schlussabrechnung vorliegt.
 3
-Höhere Leistungen als die provisorisch zugesicherten werden nicht gewährt.
+Höhere Leistungen als die provisorisch zugesicherten werden nicht
+gewährt.
 4
 In besonderen Fällen können Vorschüsse geleistet werden.
 
