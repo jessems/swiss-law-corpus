@@ -4,276 +4,149 @@ sr: "151.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/634"
 title: "Ordinanza del 14 ottobre 2009 sui progetti in favore dei diritti umani e contro il razzismo"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/634/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-634-20100101-it-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/634/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2009-634-20130101-it-xml-3.xml"
+format: "akn"
 ---
 
-Ordinanza
-sui progetti in favore dei diritti umani e
-contro il razzismo
-
 151.21
 
-del 14 ottobre 2009 (Stato 1° gennaio 2010)
+Ordinanza<br>sui progetti in favore dei diritti umani e <br>contro il razzismo
+
+del 14 ottobre 2009 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
-visto l’articolo 386 capoverso 4 del Codice penale1;
-in esecuzione dell’articolo 7 della Convenzione internazionale del
-21 dicembre 19652 sull’eliminazione di ogni forma di discriminazione razziale,
-ordina:
-Art. 1
 
-Oggetto
+visto l’articolo 386 capoverso 4 del Codice penale[^1];<br>in esecuzione dell’articolo 7 della Convenzione internazionale del<br>21 dicembre 1965[^2] sull’eliminazione di ogni forma di discriminazione razziale,
+
+ordina:
+
+###### Art. 1 Oggetto
 
 La presente ordinanza disciplina:
-a.
 
-la realizzazione, da parte della Confederazione, di progetti di sensibilizzazione sui diritti umani e di prevenzione dell’antisemitismo, del razzismo e
-della xenofobia;
+- a. la realizzazione, da parte della Confederazione, di progetti di sensibilizzazione sui diritti umani e di prevenzione dell’antisemitismo, del razzismo e della xenofobia;
+- b. la concessione di sussidi della Confederazione a progetti di cui alla lettera a realizzati da terzi.
 
-b.
+###### Art. 2 Requisiti dei progetti
 
-la concessione di sussidi della Confederazione a progetti di cui alla lettera a
-realizzati da terzi.
+<sup>1</sup> I progetti devono essere finalizzati alla prevenzione dell’antisemitismo, del razzismo e della xenofobia, alla sensibilizzazione sui diritti umani, nonché all’intervento e alla consulenza nei casi di conflitto. Devono considerare in particolare il settore scolastico e quello formativo.
 
-Art. 2
+<sup>2</sup>
 
-Requisiti dei progetti
+Per raggiungere questi obiettivi, i progetti devono:
 
-1 I progetti devono essere finalizzati alla prevenzione dell’antisemitismo, del razzi-
+- a. essere in grado di conseguire il maggiore impatto e il maggiore effetto moltiplicatore possibili;
+- b. garantire per quanto possibile il coinvolgimento dei diretti interessati;
+- c. proporsi a lungo termine e avere un effetto duraturo;
+- d. permettere una valutazione della loro realizzazione e dei loro effetti.
 
-smo e della xenofobia, alla sensibilizzazione sui diritti umani, nonché all’intervento
-e alla consulenza nei casi di conflitto. Devono considerare in particolare il settore
-scolastico e quello formativo.
-2 Per raggiungere questi obiettivi, i progetti devono:
+<sup>3</sup> Per consentire il raggiungimento degli obiettivi dei progetti possono essere versati sussidi anche per la costituzione e il consolidamento delle strutture necessarie. I sussidi non devono tuttavia essere destinati al mantenimento delle strutture.
 
-a.
+###### Art. 3 Compiti del Servizio per la lotta al razzismo
 
-essere in grado di conseguire il maggiore impatto e il maggiore effetto moltiplicatore possibili;
+Il Servizio per la lotta al razzismo (Servizio), integrato nella Segreteria generale del Dipartimento federale dell’interno (DFI), ha i compiti seguenti:
 
-b.
+- a. promuove e coordina le attività di prevenzione del razzismo, dell’antisemitismo e della xenofobia e di promozione dei diritti umani a livello federale, cantonale e comunale;
+- b. coordina le sue attività con l’Amministrazione federale, le commissioni extraparlamentari, i Cantoni, i Comuni e le competenti conferenze intercantonali;
+- c. realizza progetti in modo autonomo o in collaborazione con terzi;
+- d. esamina i progetti di terzi, li segue, li supervisiona e ne controlla lo svolgimento. Procede alla valutazione dei progetti;
+- e. coordina i progetti di terzi;
+- f. è responsabile del lavoro di pubbliche relazioni correlato ai progetti.
 
-garantire per quanto possibile il coinvolgimento dei diretti interessati;
+###### Art. 4 Ripartizione dei sussidi per progetti di terzi
 
-c.
+Entro i limiti dei crediti a preventivo stanziati annualmente, l’importo a disposizione per i progetti di terzi è ripartito come segue:
 
-proporsi a lungo termine e avere un effetto duraturo;
+- a. circa due terzi per progetti in ambito non scolastico;
+- b. circa un terzo per progetti in ambito scolastico.
 
-d.
+###### Art. 5 Sussidi
 
-permettere una valutazione della loro realizzazione e dei loro effetti.
+<sup>1</sup> Ogni progetto ha diritto a un solo sussidio.
 
-3 Per consentire il raggiungimento degli obiettivi dei progetti possono essere versati
+<sup>2</sup> In casi motivati, possono essere concessi altri sussidi a progetti simili.
 
-sussidi anche per la costituzione e il consolidamento delle strutture necessarie. I
-sussidi non devono tuttavia essere destinati al mantenimento delle strutture.
+<sup>3</sup> I sussidi che si estendono oltre l’anno di preventivo sono concessi con la riserva che le Camere federali stanzino i crediti necessari.
 
-RU 2009 5327
-1
-RS 311.0
-2
-RS 0.104
+###### Art. 6 Presentazione delle domande
 
-1
+<sup>1</sup> Le domande di sussidio devono essere presentate al Servizio.
 
-151.21
-Art. 3
+<sup>2</sup>
 
-Diritti fondamentali
+Le domande di sussidio devono essere corredate dei documenti seguenti:
 
-Compiti del Servizio per la lotta al razzismo
+- a. una descrizione del progetto;
+- b. un budget;
+- c. un piano di finanziamento;
+- d. un piano di valutazione.
 
-Il Servizio per la lotta al razzismo (Servizio), integrato nella Segreteria generale del
-Dipartimento federale dell’interno (DFI), ha i compiti seguenti:
-a.
+<sup>3</sup> Il Servizio può richiedere ulteriori documenti.
 
-promuove e coordina le attività di prevenzione del razzismo, dell’antisemitismo e della xenofobia e di promozione dei diritti umani a livello federale, cantonale e comunale;
+<sup>4</sup> Il Servizio può emanare direttive sulla presentazione delle domande.
 
-b.
+###### Art. 7 Esame delle domande
 
-coordina le sue attività con l’Amministrazione federale, le commissioni
-extraparlamentari, i Cantoni, i Comuni e le competenti conferenze intercantonali;
+<sup>1</sup> Il Servizio esamina se la domanda soddisfa i requisiti di cui all’articolo 2. Trasmette la sua proposta al DFI.
 
-c.
+<sup>2</sup> Se ritiene che la domanda sia incompleta, il Servizio informa il richiedente della possibilità di completarla.
 
-realizza progetti in modo autonomo o in collaborazione con terzi;
+###### Art. 8 Gruppo di lavoro interdipartimentale
 
-d.
+<sup>1</sup> Un gruppo di lavoro interdipartimentale presta sostegno al Servizio e ne segue le attività.
 
-esamina i progetti di terzi, li segue, li supervisiona e ne controlla lo svolgimento. Procede alla valutazione dei progetti;
+<sup>2</sup>
 
-e.
+Il gruppo di lavoro si compone di rappresentanti dei seguenti dipartimenti:
 
-coordina i progetti di terzi;
+- a. DFI;
+- b. Dipartimento federale degli affari esteri;
+- c. Dipartimento federale di giustizia e polizia;
+- d. Dipartimento federale della difesa, della protezione della popolazione e dello sport;
+- e. Dipartimento federale dell’economia, della formazione e della ricerca[^3].
 
-f.
+<sup>3</sup> Il gruppo di lavoro è diretto dal DFI.
 
-è responsabile del lavoro di pubbliche relazioni correlato ai progetti.
+###### Art. 9 Fondazione éducation21
 
-Art. 4
+<sup>1</sup> Il DFI incarica la Fondazione éducation21[^4] di esaminare le domande per progetti nel settore scolastico, nonché di seguire e valutare questi progetti.
 
-Ripartizione dei sussidi per progetti di terzi
+<sup>2</sup> Il DFI disciplina la collaborazione tra la Fondazione éducation21 e il Servizio in una convenzione sulle prestazioni.
 
-Entro i limiti dei crediti a preventivo stanziati annualmente, l’importo a disposizione
-per i progetti di terzi è ripartito come segue:
-a.
+<sup>3</sup> La Fondazione éducation21 trasmette le domande, unitamente alla sua proposta, al DFI.
 
-circa due terzi per progetti in ambito non scolastico;
+###### Art. 10 Decisione
 
-b.
+<sup>1</sup> Il DFI decide in merito alla concessione di sussidi a progetti di terzi.
 
-circa un terzo per progetti in ambito scolastico.
+<sup>2</sup> Il DFI può delegare questa competenza al Servizio.
 
-Art. 5
+###### Art. 11 Presentazione di rapporti e obbligo di informazione
 
-Sussidi
+<sup>1</sup> I terzi che beneficiano di un sostegno devono informare il Servizio sulla realizzazione e sugli effetti dei loro progetti.
 
-1 Ogni progetto ha diritto a un solo sussidio.
-2 In casi motivati, possono essere concessi altri sussidi a progetti simili.
-3 I sussidi che si estendono oltre l’anno di preventivo sono concessi con la riserva
+<sup>2</sup> Su richiesta, i terzi devono consentire la consultazione dei documenti relativi ai progetti e fornire le informazioni necessarie.
 
-che le Camere federali stanzino i crediti necessari.
-Art. 6
+<sup>3</sup> Il Servizio può emanare direttive sulla presentazione di rapporti.
 
-Presentazione delle domande
+###### Art. 12 Tutela giurisdizionale
 
-1 Le domande di sussidio devono essere presentate al Servizio.
-2 Le domande di sussidio devono essere corredate dei documenti seguenti:
+La tutela giurisdizionale è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
 
-a.
+###### Art. 13 Abrogazione e modifica del diritto vigente
 
-una descrizione del progetto;
+<sup>1</sup> L’ordinanza del 27 giugno 2001[^5] su progetti per i diritti umani e l’antirazzismo è abrogata.
 
-b.
+<sup>2</sup> …[^6]
 
-un budget;
-
-c.
-
-un piano di finanziamento;
-
-d.
-
-un piano di valutazione.
-
-3 Il Servizio può richiedere ulteriori documenti.
-4 Il Servizio può emanare direttive sulla presentazione delle domande.
-
-2
-
-Progetti in favore dei diritti umani e contro il razzismo
-
-Art. 7
-
-151.21
-
-Esame delle domande
-
-1 Il Servizio esamina se la domanda soddisfa i requisiti di cui all’articolo 2. Tras-
-
-mette la sua proposta al DFI.
-2 Se ritiene che la domanda sia incompleta, il Servizio informa il richiedente della
-
-possibilità di completarla.
-Art. 8
-
-Gruppo di lavoro interdipartimentale
-
-1 Un gruppo di lavoro interdipartimentale presta sostegno al Servizio e ne segue le
-
-attività.
-2 Il gruppo di lavoro si compone di rappresentanti dei seguenti dipartimenti:
-
-a.
-
-DFI;
-
-b.
-
-Dipartimento federale degli affari esteri;
-
-c.
-
-Dipartimento federale di giustizia e polizia;
-
-d.
-
-Dipartimento federale della difesa, della protezione della popolazione e dello
-sport;
-
-e.
-
-Dipartimento federale dell’economia.
-
-3 Il gruppo di lavoro è diretto dal DFI.
-
-Art. 9
-
-Fondazione Educazione e Sviluppo
-
-1 Il
-
-DFI incarica la Fondazione Educazione e Sviluppo (FES) di esaminare le
-domande per progetti nel settore scolastico, nonché di seguire e valutare questi
-progetti.
-
-2 Il DFI disciplina la collaborazione tra la FES e il Servizio in una convenzione sulle
-
-prestazioni.
-3 La FES trasmette le domande, unitamente alla sua proposta, al DFI.
-
-Art. 10
-
-Decisione
-
-1 Il DFI decide in merito alla concessione di sussidi a progetti di terzi.
-2 Il DFI può delegare questa competenza al Servizio.
-
-Art. 11
-
-Presentazione di rapporti e obbligo di informazione
-
-1 I terzi che beneficiano di un sostegno devono informare il Servizio sulla realizza-
-
-zione e sugli effetti dei loro progetti.
-2 Su richiesta, i terzi devono consentire la consultazione dei documenti relativi ai
-
-progetti e fornire le informazioni necessarie.
-3 Il Servizio può emanare direttive sulla presentazione di rapporti.
-
-3
-
-151.21
-
-Diritti fondamentali
-
-Art. 12
-Tutela giurisdizionale
-La tutela giurisdizionale è retta dalle disposizioni generali sull’amministrazione
-della giustizia federale.
-Art. 13
-
-Abrogazione e modifica del diritto vigente
-
-1 L’ordinanza del 27 giugno 20013 su progetti per i diritti umani e l’antirazzismo è
-
-abrogata.
-2 L’ordinanza del 28 giugno 20004 sull’organizzazione del Dipartimento federale
-
-dell’interno è modificata come segue:
-Art. 3 cpv. 2 lett. c
-…
-Art. 14
-
-Entrata in vigore
+###### Art. 14 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-3
-4
-
-4
-
-[RU 2001 1785, 2005 5675]
-RS 172.212.1. La modifica qui appresso é inserita nell'O menzionata.
+[^1]: RS 311.0
+[^2]: RS 0.104
+[^3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
+[^4]: Originaria: Fondazione Educazione e Sviluppo (FES). La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^5]: [RU 2001 1785, 2005 5675]
+[^6]: La mod. può essere consultata alla RU 2009 5327.
