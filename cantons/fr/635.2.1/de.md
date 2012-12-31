@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.2.1"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/29027/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/29031/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6128"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Gesetz
 vom 14. September 2007
 
 über die Erbschafts- und Schenkungssteuer (ESchG)
-
 Der Grosse Rat des Kantons Freiburg
 gestützt auf den Artikel 81 der Verfassung des Kantons Freiburg vom 16.
 Mai 2004;
@@ -28,23 +27,26 @@ Art. 1
 
 Steuerhoheit
 a) Staat
+
 Der Staat erhebt eine Erbschafts- und eine Schenkungssteuer.
 Art. 2
 
 b) Gemeinden
-
-1
 
 Die Gemeinden können eine Zusatzabgabe auf der Erbschafts- und
 Schenkungssteuer erheben.
 2
 Entscheide über die Erbschafts- und Schenkungssteuer sind
 gleichermassen für die Zusatzabgabe verbindlich.
+1
+
 Art. 3
 
 Geltungsbereich
 a) Steuer
+
 1 Die Steuer wird erhoben, wenn:
+
 a) die Erblasserin oder der Erblasser den letzten steuerrechtlichen
 Wohnsitz im Kanton hatte oder der Erbgang im Kanton eröffnet worden
 ist;
@@ -68,6 +70,7 @@ unentgeltlicher Übertragung von im Kanton gelegenen beweglichen
 Vermögenswerten, die nach Staatsvertrag dem Betriebsstätte- oder
 Belegenheitsstaat zur Besteuerung zugewiesen werden.
 4 In allen Fällen bleiben die Bestimmungen der Staatsverträge vorbehalten.
+
 Art. 4
 
 b) Gemeinde-Zusatzabgabe
@@ -78,7 +81,8 @@ oder der Erblasser den letzten Wohnsitz hatte oder in der der Erbgang
 eröffnet worden ist, bzw. der Gemeinde, in der die Schenkerin oder der
 Schenker zum Zeitpunkt der Zuwendung den steuerrechtlichen Wohnsitz
 oder Sitz hatte.
-2 Handelt es sich um eine unter Vormundschaft stehende Person, wird die
+2 Handelt es sich um eine unter umfassender Beistandschaft stehende oder
+durch eine vorsorgebeauftrage Person vertretene Person, wird die
 Zusatzabgabe der Gemeinde geschuldet, in der sie ihren letzten
 tatsächlichen Wohnsitz hatte, wobei der letzte Aufenthaltsort nicht
 massgebend ist, sofern sich dieser letzte Wohnsitz im Kanton befindet.
@@ -104,20 +108,20 @@ sie eine entsprechende Gegenleistung erbringen, wie die Zuwendung von
 Vermögensgütern zur Errichtung einer Stiftung oder an eine bestehende
 Stiftung, ein Verpfründungs- oder Leibrentenvertrag, der Erwerb gewisser
 beschränkter dinglicher Rechte oder persönlicher Rechte.
-
 2
 
 Erbschafts- und Schenkungssteuer – G
 
 635.2.1
 
-3
-
 Einer Schenkung gleichgestellt sind Erbabfindungen und
 Auskaufsbeträge, Vermögensabtretungen und sonstige Verfügungen unter
 Lebenden im Hinblick auf eine künftige Erbschaft, die erbvertragliche
 Zuwendung unter Lebenden sowie der entgeltliche Erbverzicht
 (Erbauskauf).
+
+3
+
 Art. 6
 
 b) Im Besonderen
@@ -140,9 +144,7 @@ unterliegen;
 f) alle Rechtsgeschäfte, die zur Umgehung der Erhebung der Steuer und
 der Zusatzabgabe durchgeführt werden.
 Art. 7
-
 c) Gemischte Schenkung
-
 Ein entgeltliches Rechtsgeschäft, bei dem ein offensichtliches
 Missverhältnis zwischen Leistung und Gegenleistung besteht, wird für die
 Wertdifferenz zwischen den beiderseitigen Leistungen einer Schenkung
@@ -171,6 +173,7 @@ e) die Ehegattin oder der Ehegatte und die eingetragene Partnerin oder der
 eingetragene Partner;
 f) Verwandte in gerader Linie.
 2 Ebenfalls nicht erbschafts- und schenkungssteuerpflichtig sind:
+
 a) die juristischen Personen, die nach Artikel 97 Abs. 1 Bst. g und h des
 Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern (DStG)
 aufgrund der öffentlichen, gemeinnützigen oder Kultuszwecke, die sie
@@ -228,8 +231,6 @@ Art. 9
 
 Steuererleichterung
 
-1
-
 Die teilweise oder vollständige Übertragung eines Unternehmens, das
 geschäftsmässig betrieben wird, kann auf Gesuch hin ganz oder teilweise
 von der Erbschafts- und Schenkungssteuer befreit werden, wenn der
@@ -242,6 +243,8 @@ widerrufen werden.
 entscheidet endgültig, nachdem sie die Stellungnahmen der Direktion, die
 für die Wirtschaftsförderung zuständig ist 2), und der Gemeinde, der die
 Zusatzabgabe geschuldet wird, eingeholt hat.
+1
+
 4 Das Gesuch hemmt den Lauf der Einsprachefrist nicht.
 1) Heute: Finanzdirektion.
 2) Heute: Volkswirtschaftsdirektion.
@@ -252,15 +255,10 @@ Steuerschuldnerinnen und Steuerschuldner
 
 1 Die Steuer und die Zusatzabgabe schuldet, wer:
 
-a)
-b)
-c)
-d)
-
-eine Zuwendung unter Lebenden erhält;
-eine Zuwendung aus Erbschaft oder Vermächtnis erhält;
-eine Zuwendung aus Vor- oder Nacherbschaft erhält;
-ein beschränktes dingliches Recht oder ein persönliches Recht erhält;
+a) eine Zuwendung unter Lebenden erhält;
+b) eine Zuwendung aus Erbschaft oder Vermächtnis erhält;
+c) eine Zuwendung aus Vor- oder Nacherbschaft erhält;
+d) ein beschränktes dingliches Recht oder ein persönliches Recht erhält;
 
 5
 
@@ -289,12 +287,8 @@ des Grundstücks am Ende der letzten Steuerperiode festgesetzt wurde.
 Vorbehalten bleibt der Mehrwert ab Beginn der laufenden Steuerperiode
 bis zum Zeitpunkt, in dem der Steueranspruch entsteht.
 Art. 13
-
 b) Bewegliche Vermögenswerte
-
-1
-
-Für die beweglichen Vermögenswerte des Geschäftsvermögens ist der
+1 Für die beweglichen Vermögenswerte des Geschäftsvermögens ist der
 Buchwert massgebend.
 2 Der gängige Hausrat, die persönlichen Gebrauchsgegenstände sowie
 Gelegenheitsgeschenke werden nicht besteuert.
@@ -302,12 +296,12 @@ Art. 14
 
 c) Forderungen und Beteiligungen
 
-1
-
 Als Bemessungsgrundlage für kotierte Forderungen und Beteiligungen
 gilt ihr Kurswert zum Zeitpunkt, in dem der Steueranspruch entsteht.
 2 Für die Bemessungsgrundlage der nicht kotierten Forderungen und
 Beteiligungen gilt Artikel 57 Abs. 2 und 3 DStG sinngemäss.
+1
+
 Art. 15
 d) Immaterielle Güter
 Für die Bemessungsgrundlage der immateriellen Güter gilt Artikel 58 DStG
@@ -325,14 +319,11 @@ der
 
 Erbschafts- und Schenkungssteuer – G
 
-Art. 17
-
 635.2.1
 
+Art. 17
 f) Nacherbeneinsetzung
-
 1 Wenn bei einer Vorerbschaft oder einem Vorvermächtnis die Substanz
-
 erhalten werden muss, gilt als Bemessungsgrundlage der kapitalisierte
 Ertragswert des Nachlasses.
 2 Wird die Vorerbschaft oder das Vorvermächtnis endgültig erworben, so
@@ -346,8 +337,11 @@ Nacherbeneinsetzung – ob auf den Überrest beschränkt oder nicht – der
 Wert des an die Nacherbin oder den Nacherben gehenden
 Vermögensanfalls als Bemessungsgrundlage.
 Art. 18
+
 g) Nutzniessung, Wohnrecht und periodische Leistungen
+
 1 Als Bemessungsgrundlage für Nutzniessung, Wohnrecht und periodische
+
 Leistungen gilt der kapitalisierte Wert dieser Leistungen; dabei erfolgt die
 Kapitalisierung nach den üblichen in Gerichtssachen verwendeten Tabellen.
 Werden unbefristete Rechte an eine juristische Person übertragen, so
@@ -356,6 +350,7 @@ erfolgt die Kapitalisierung wie für eine ewige Rente.
 drei Viertel des massgebenden Werts der belasteten Vermögenssubstanz
 nicht übersteigen.
 3 Der Staatsrat setzt die erforderlichen Kapitalisierungssätze fest.
+
 Art. 19
 
 h) Baurecht
@@ -365,9 +360,7 @@ Grundstücks, auf dem ein Baurecht besteht und der nach den üblichen in
 Gerichtssachen verwendeten Tabellen und zu dem vom Staatsrat
 festgesetzten Satz vermindert wurde.
 Art. 20
-
 i) Subsidiäre Bemessungsgrundlage
-
 Ist es nicht möglich, eine Bemessungsgrundlage nach den oben stehenden
 Grundsätzen zu bestimmen, so setzt die Veranlagungsbehörde die Steuer
 nach eigenem Ermessen fest; die Schuldnerin oder der Schuldner wird
@@ -377,12 +370,10 @@ vorher angehört; falls nötig wird eine Expertise durchgeführt.
 
 Erbschafts- und Schenkungssteuer – G
 
-Art. 21
-
 635.2.1
 
+Art. 21
 Gemischte Schenkung
-
 Bei einer gemischten Schenkung dienen folgende Werte als
 Bemessungsgrundlage:
 a) bei der Übertragung von Liegenschaften aus dem Privatvermögen der
@@ -429,16 +420,14 @@ Erbschafts- und Schenkungssteuer – G
 
 635.2.1
 
-4
-
 Wird bei der Übertragung der belasteten Vermögenswerte eine
 Nutzniessung, ein Wohn- oder Baurecht errichtet, so kann der kapitalisierte
 Wert dieser Lasten vom Vermögenswert abgezogen werden.
+4
+
 Art. 23
 
 Steuerausscheidung
-
-1
 
 Vererbt eine Person, die zum Zeitpunkt ihres Todes ausserhalb des
 Kantons wohnhaft war, im Kanton gelegene Grundstücke, so wird die
@@ -449,24 +438,28 @@ auf ihrem Wert ein verhältnismässiger Anteil für die Begleichung der
 Erbgangsschulden abgezogen.
 3 Diese Regel gilt auch, wenn die Zusatzabgabe mehrere Gemeinden des
 Kantons betrifft.
+1
+
 3. KAPITEL
 Steuerberechnung
 Art. 24
 
 Persönlicher Abzug
 
-1
-
 Von den Zuwendungen kann jede Empfängerin und jeder Empfänger
 5000 Franken abziehen.
 2 Erhält jemand von der gleichen Person mehrfach Zuwendungen unter
 Lebenden oder von Todes wegen, so wird der Abzug innert 5 Jahren
 insgesamt nur einmal gewährt.
+1
+
 Art. 25
 
 Steuersätze
 a) Steuer
+
 1 Die Steuer bemisst sich nach den folgenden Sätzen:
+
 a) Begünstigte des zweiten Stammes:
 Geschwister
 
@@ -535,11 +528,13 @@ Art. 26
 b) Gemeinde-Zusatzabgabe
 
 1 Die Zusatzabgabe darf 70 % der Steuer nicht übersteigen.
-2 Anwendbar ist der Satz, der zu dem Zeitpunkt gilt, in dem der
+
+Anwendbar ist der Satz, der zu dem Zeitpunkt gilt, in dem der
 Steueranspruch entsteht.
 3 Die Gemeinden teilen dem für die Erbschafts- und Schenkungssteuern
 zuständigen Amt den Satz ihrer Zusatzabgabe und jede Änderung dieses
 Satzes sowie das jeweilige Datum des Inkrafttretens mit.
+2
 
 4. KAPITEL
 Vollzugsbehörden
@@ -548,7 +543,6 @@ Art. 27
 Behörden
 
 Die Vollzugsbehörden sind:
-
 10
 
 Erbschafts- und Schenkungssteuer – G
@@ -580,20 +574,20 @@ b) Direktion
 erteilt den mit dem Vollzug dieses Gesetzes beauftragten
 Verwaltungsorganen die nötigen Weisungen und kann Kontrollen
 durchführen.
+
 2 Sie entscheidet:
+
 a) über die Einsprachen in den von diesem Gesetz vorgesehenen Fällen;
 b) über die Befreiung von der Steuerpflicht in den Fällen nach Artikel 8
 Abs. 2 Bst. a–c;
 c) über den Erlass der Steuern.
 3 Sie verfügt die in diesem Gesetz für Übertretungen vorgesehenen Bussen
+
 und zeigt der ordentlichen Strafrichterin oder dem ordentlichen Strafrichter
 die Vergehen nach Artikel 68 Abs. 1 an.
 Art. 30
-
 c) Amt
-
 1 Das Amt ist Veranlagungs- und Nachsteuerbehörde für die Steuer und die
-
 Zusatzabgabe.
 2 Das Amt entscheidet von Amtes wegen über die Befreiung von der
 Steuerpflicht, soweit diese nicht in die Kompetenz der Direktion fällt. Es
@@ -603,15 +597,11 @@ entscheidet auch über die Rückerstattungsgesuche.
 
 Erbschafts- und Schenkungssteuer – G
 
-Art. 31
-
 635.2.1
 
+Art. 31
 d) Mit dem Inkasso beauftragter Dienst
-
-1
-
-Der mit dem Inkasso beauftragte Dienst zieht die Steuer, die
+1 Der mit dem Inkasso beauftragte Dienst zieht die Steuer, die
 Zusatzabgabe, die Verzugszinsen und die Bussen ein und führt darüber
 Buch.
 2 Er erhebt für den Staat eine Inkassoprovision, die auf dem Betrag der
@@ -623,8 +613,11 @@ Grundpfands zuständig.
 5. KAPITEL
 Veranlagung
 Art. 32
+
 Recht auf Veranlagung
+
 1 Der Steueranspruch entsteht:
+
 a) bei Vermögensübergängen von Todes wegen im Zeitpunkt, in dem der
 Erbgang eröffnet wird;
 b) bei Vermögensübergängen aus Nacherbschaft im Zeitpunkt, in dem die
@@ -655,14 +648,11 @@ DStG sind anwendbar.
 
 Erbschafts- und Schenkungssteuer – G
 
-Art. 34
-
 635.2.1
 
+Art. 34
 b) Auskunftspflicht
-
 1 Die Empfängerinnen und Empfänger einer Zuwendung von Todes wegen
-
 oder ihre gesetzlichen Vertreterinnen und Vertreter oder die handelnden
 Organe müssen dem Amt über alle Verhältnisse Aufschluss erteilen, die für
 die Feststellung der Steuerpflicht und des Steuerbetrags massgebend sind,
@@ -675,8 +665,10 @@ Art. 35
 
 Schenkungssteuer
 a) Meldung und Information
+
 1 Die Veranlagung erfolgt auf der Grundlage der Meldung an das Amt.
 2 Wer eine Zuwendung unter Lebenden erhält, muss dies innert 30 Tagen
+
 seit der Zuwendung melden. Meldepflichtig ist auch die zuwendende
 Person, wenn die Empfängerin oder der Empfänger ausserhalb des Kantons
 wohnhaft ist.
@@ -721,16 +713,13 @@ oder von sich aus die für die Anwendung dieses Gesetzes erforderlichen
 Elemente mit. Diese Daten können durch ein elektronisches Abrufverfahren
 zugänglich gemacht werden.
 Art. 38
-
 Veranlagung von Amtes wegen
-
-1
-
-Das Amt kann auf der Grundlage der bekannten Steuerfaktoren eine
+1 Das Amt kann auf der Grundlage der bekannten Steuerfaktoren eine
 Veranlagung nach pflichtgemässem Ermessen vornehmen, wenn trotz
 Mahnung keine Auskunft erteilt oder keine Belege vorgewiesen wurden
 oder der Vorladung zu einer Befragung nicht Folge geleistet wurde.
 2 Die Anwendung der Strafbestimmungen bleibt vorbehalten.
+
 Art. 39
 Frist und Form der Veranlagung
 1 Die Veranlagung erfolgt in der Regel innert 30 Tagen nach Eingang aller
@@ -748,9 +737,7 @@ Rechnung vermerkt.
 Zahlungsfrist von 30 Tagen und mit dem Hinweis auf die Folgen nach den
 Artikeln 50 und 51 sowie mit einer Rechtsmittelbelehrung zugestellt.
 Art. 40
-
 Steuerbefreiung
-
 Ist die Direktion für eine Steuerbefreiung zuständig, so stellt das Amt ihr
 das Dossier mit seiner Stellungnahme zu.
 
@@ -790,8 +777,6 @@ Art. 44
 
 d) Instruktion und Entscheid
 
-1
-
 Die Einsprachebehörde verfügt über dieselben Befugnisse wie beim
 Erlass des angefochtenen Entscheids.
 2 Sie überprüft den Entscheid als Ganzes, ohne dabei durch die Anträge der
@@ -805,6 +790,7 @@ können.
 3
 Der Einspracheentscheid muss begründet sein und eine
 Rechtsmittelbelehrung enthalten.
+1
 
 15
 
@@ -851,9 +837,7 @@ können.
 4 Die Behörde ist durch einen allfälligen Rückzug der Beschwerde nicht
 gebunden.
 Art. 49
-
 Revision
-
 Rechtskräftige Entscheide können aus den Gründen und nach dem
 Verfahren nach den Artikeln 188, 189 und 190 DStG, die sinngemäss
 gelten, revidiert werden.
@@ -867,8 +851,11 @@ Erbschafts- und Schenkungssteuer – G
 7. KAPITEL
 Bezug und Sicherung der Steuer
 Art. 50
+
 Zahlungsfrist und Verzugszins
+
 1 Die Steuer und die Zusatzabgabe müssen innert 30 Tagen an den mit dem
+
 Inkasso beauftragten Dienst entrichtet werden.
 2 Auf der nicht fristgemäss bezahlten Steuer und Zusatzabgabe wird vom
 Zeitpunkt der Fälligkeit an ein Verzugszins zu den von der Direktion
@@ -888,6 +875,7 @@ Schweiz oder wurden alle oder ein Teil der Vermögensstücke mit Arrest
 belegt, so kann die Betreibung ohne vorgängige Mahnung eingeleitet
 werden.
 4 Die Inkassokosten gehen zu Lasten der Schuldnerin oder des Schuldners.
+
 Art. 52
 Haftung
 1 Die Erbinnen und Erben haften solidarisch bis zum Betrag ihrer
@@ -905,20 +893,17 @@ Gesetzliches Grundpfandrecht
 Betrifft eine Zuwendung unter Lebenden oder von Todes wegen ein
 Grundstück, dann wird die Bezahlung der Steuer, der Zusatzabgabe und der
 Verzugszinsen durch ein gesetzliches Grundpfandrecht sichergestellt (Art.
-324 EGZGB).
+73 EGZGB).
 
 17
 
 Erbschafts- und Schenkungssteuer – G
 
-Art. 54
-
 635.2.1
 
+Art. 54
 Stundung und Ratenzahlung
-
 1 Ist die fristgerechte Bezahlung der Steuer, der Zusatzabgabe oder der von
-
 der Direktion verfügten Busse für die Schuldnerin oder den Schuldner mit
 einer besonderen Härte verbunden, so kann der mit dem Inkasso
 beauftragte Dienst auf begründetes Gesuch hin eine Stundung oder
@@ -942,6 +927,7 @@ Bezahlung der Steuer mit Immobilien ist ausgeschlossen.
 3 Die vorgeschlagenen Zahlungsmittel brauchen nicht aus der Erbschaft
 oder Schenkung zu stammen, für die die Steuer geschuldet wird.
 4 Der Staatsrat regelt das Verfahren.
+
 Art. 56
 
 Erlass
@@ -958,6 +944,7 @@ notwendigen Beweismitteln eingereicht werden.
 Stellungnahme der Gemeinde eingeholt hat, der die Zusatzabgabe
 geschuldet wird.
 4 Ein Erlassgesuch schiebt die Einsprachefrist nicht auf.
+
 Art. 57
 
 Nachsteuer
@@ -1057,11 +1044,17 @@ hinterzogenen Steuer.
 3 Bei Selbstanzeige wird die Busse in der Regel bis zur Hälfte des
 hinterzogenen Steuerbetrags ermässigt.
 4 Die Steuer und die Zusatzabgabe werden zusätzlich zur Busse geschuldet.
+
 Art. 63
+
 bb) Versuch
+
 1 Wer eine Steuer zu hinterziehen versucht, wird mit Busse bestraft.
-2 Die Busse beträgt bis zu zwei Drittel der Busse, die bei vollendeter
+
+Die Busse beträgt bis zu zwei Drittel der Busse, die bei vollendeter
 Steuerhinterziehung festzusetzen wäre.
+2
+
 Art. 64
 cc) Anstiftung und Gehilfenschaft
 1 Wer jemand anderen vorsätzlich zu einer Hinterziehung anstiftet oder
@@ -1082,7 +1075,9 @@ Art. 65
 
 d) Verheimlichung oder Beiseiteschaffung von Nachlasswerten
 im Inventarverfahren
+
 1 Mit Busse wird bestraft, wer:
+
 a) als
 Erbin
 oder
@@ -1121,12 +1116,8 @@ juristische Person sinngemäss.
 Vertreterinnen und Vertreter der juristischen Person nach Artikel 64 bleibt
 vorbehalten.
 Art. 67
-
 f) Verfahren
-
-1
-
-Die Direktion informiert die des Verstosses gegen dieses Gesetz
+1 Die Direktion informiert die des Verstosses gegen dieses Gesetz
 verdächtigte Person über die Eröffnung des Verfahrens und fordert sie auf,
 ihre Bemerkungen einzureichen.
 2 Sie setzt die Höhe der Busse unter Berücksichtigung der Schwere des
@@ -1138,10 +1129,11 @@ Erbschafts- und Schenkungssteuer – G
 
 635.2.1
 
-3
-
 Sie teilt der zuwiderhandelnden Person ihren Entscheid mit einer
 Rechtsmittelbelehrung mit.
+
+3
+
 Art. 68
 
 Steuervergehen
@@ -1159,7 +1151,9 @@ b) Behörde, anwendbare Vorschriften
 1 Für die strafbare Handlung nach Artikel 68 Abs. 1 ist die ordentliche
 
 Strafrichterin oder der ordentliche Strafrichter zuständig.
+
 2 Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches
+
 und das Justizgesetz gelten unter Vorbehalt der besonderen Bestimmungen
 in den Artikeln 75 und 76.
 9. KAPITEL
@@ -1184,6 +1178,7 @@ c) Forderungen
 1 Steuer- und Zusatzabgabenforderungen verjähren 5 Jahre nach Eintritt der
 
 Fälligkeit.
+
 2 Sie sind 10 Jahre nach Eintritt der Fälligkeit verwirkt.
 
 22
@@ -1222,8 +1217,6 @@ Art. 77
 
 Übergangsrecht
 
-1
-
 Bei Erbgängen, die vor Inkrafttreten dieses Gesetzes eröffnet worden
 sind, sowie Zuwendungen, die vor Inkrafttreten dieses Gesetzes erfolgt
 sind, werden die Steuer und die Zusatzabgabe weiterhin nach dem Gesetz
@@ -1236,6 +1229,7 @@ Zuwendung vor diesem Zeitpunkt erfolgt ist.
 3 Vor Inkrafttreten dieses Gesetzes begangene Steuerwiderhandlungen
 werden nach altem Recht beurteilt, es sei denn, dass sie nach den neuen
 Bestimmungen milder bestraft werden.
+1
 
 23
 
@@ -1255,10 +1249,10 @@ Art. 79
 b) Gesetz über die Handänderungs- und
 Grundpfandrechtssteuern
 Das Gesetz vom 1. Mai 1996 über die HandänderungsGrundpfandrechtssteuern (SGF 635.1.1) wird wie folgt geändert:
-…
 
 und
 
+…
 Art. 80
 
 c) Gesetz über die Steuer zum Ausgleich der Verminderung des
@@ -1278,19 +1272,19 @@ b) der Tarif vom 4. Mai 1934 der Einregistrierungsgebühren (SGF
 c) die Weisung vom 24. Juni 2003 über die Anwendung von Artikel 16
 Bst. b des Tarifs der Einregistrierungsgebühren (SGF 635.2.106).
 Art. 82
+
 Inkrafttreten und Referendum
+
 1 Der Staatsrat setzt das Inkrafttreten dieses Gesetzes fest. 1)
-2 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
+
+Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
 dem Finanzreferendum.
+
+2
+
 1) Datum des Inkrafttretens: 1. Januar 2008 (StRB 6.11.2007).
 
 Genehmigung
 Die Änderung vom 8.9.2011 ist vom Eidgenössischen Justiz- und
 Polizeidepartement am 21.12.2011 genehmigt worden.
 24
-
-Erbschafts- und Schenkungssteuer – G
-
-635.2.1
-
-25
