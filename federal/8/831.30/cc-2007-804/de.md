@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Bundesgesetz vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)"
 short: "ELG"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Hinterlassenen- und Invalidenversicherung
 831.30
 
 (ELG)
-vom 6. Oktober 2006 (Stand am 1. Januar 2012)
+vom 6. Oktober 2006 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 112a und 112c Absatz 2 der Bundesverfassung1,
@@ -263,10 +263,10 @@ Ergänzungsleistungen. BG
 831.30
 
 a.16 als Betrag für den allgemeinen Lebensbedarf pro Jahr:
-1. bei alleinstehenden Personen: 18 140 Franken,
-2. bei Ehepaaren: 27 210 Franken,
+1. bei alleinstehenden Personen: 19 210 Franken,
+2. bei Ehepaaren: 28 815 Franken,
 3. bei rentenberechtigten Waisen und bei Kindern, die einen Anspruch auf
-eine Kinderrente der AHV oder IV begründen: 9480 Franken; dabei
+eine Kinderrente der AHV oder IV begründen: 10 035 Franken; dabei
 gelten für die ersten zwei Kinder der volle Betrag, für zwei weitere
 Kinder je zwei Drittel und für die übrigen Kinder je ein Drittel dieses
 Betrages;
@@ -319,8 +319,8 @@ e.
 
 geleistete familienrechtliche Unterhaltsbeiträge.
 
-Heute: 19 050 Franken, resp. 28 575 Franken, resp. 9945 Franken (siehe Art. 1 der V 11
-vom 24. Sept. 2010 – SR 831.304).
+Beträge angepasst gemäss Art. 1 der V 13 vom 21. Sept. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6343).
 Fassung gemäss Ziff. I 2 des BG vom 13. Juni 2008 über die Neuordnung der Pflegefinanzierung, in Kraft seit 1. Jan. 2011 (AS 2009 3517 6847 Ziff. I; BBl 2005 2033).
 
 5
@@ -882,7 +882,7 @@ c.
 die Schweigepflicht verletzt oder bei der Durchführung dieses Gesetzes seine amtliche oder berufliche Stellung zum Nachteil Dritter oder zum eigenen
 Vorteil missbraucht;
 
-d.39 die ihm obliegende Meldepflicht (Art. 31 Abs. 1 ATSG40)verletzt.
+d.39 die ihm obliegende Meldepflicht (Art. 31 Abs. 1 ATSG40) verletzt.
 2 Falls
 
 nicht ein Tatbestand gemäss Absatz 1 vorliegt, wird mit Busse bis zu
@@ -961,9 +961,8 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 14
 
 Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der
-Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren
-Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils
-gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1), bzw. des revidierten EFTA-Übereinkommens.
+Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1), bzw. des revidierten
+EFTA-Übereinkommens.
 Fassung gemäss Art. 3 Ziff. 3 des BB vom 13. Juni 2008 (Weiterführung und Ausdehnung des Freizügigkeitsabkommens auf Bulgarien und Rumänien), in Kraft seit
 1. Juni 2009 (AS 2009 2411; BBl 2008 2135).
 SR 0.142.112.681
@@ -971,8 +970,7 @@ AS 2006 995
 SR 0.142.112.681.1
 Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
 Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
-Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der
-Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
+Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
 SR 0.632.31
 
 Ergänzungsleistungen. BG
