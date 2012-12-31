@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "351"
 title: "Gewaltschutzgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/131620/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/131622/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23422"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ den Sachverhalt fest und ordnet umgehend die zum Schutz der gefähr- Anordnung;
 Geltung
 deten Personen notwendigen Massnahmen an.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 1
 
@@ -61,7 +61,7 @@ c. ihr verbieten, mit den gefährdeten und diesen nahe stehenden
 Personen in irgendeiner Form Kontakt aufzunehmen.
 3 Die Schutzmassnahmen gelten während 14 Tagen ab Mitteilung
 an die gefährdende Person. Sie ergehen unter der Strafandrohung
-gemäss Art. 292 StGB4.
+gemäss Art. 292 StGB3.
 Mitteilung
 
 § 4. 1 Die Polizei teilt die angeordneten Schutzmassnahmen
@@ -133,9 +133,9 @@ der Schutzmassnahmen ab oder heisst das Gesuch um Verlängerung Entscheid
 der Massnahmen gut, wenn der Fortbestand der Gefährdung glaubhaft
 ist. Es kann eine andere Schutzmassnahme gemäss § 3 Abs. 2 anordnen.
 2 Bei Gesuchen um Verlängerung, Änderung oder Aufhebung von
-Schutzmassnahmen entscheidet das Gericht vorläufig, wenn die Gesuchsgegnerin oder der Gesuchsgegner nicht angehört worden ist.8
+Schutzmassnahmen entscheidet das Gericht vorläufig, wenn die Gesuchsgegnerin oder der Gesuchsgegner nicht angehört worden ist.7
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 3
 
@@ -161,7 +161,7 @@ keine aufschiebende Wirkung zu.
 Beschwerde ans
 Verwaltungsgericht
 
-§ 11 a.7 1 Gegen Entscheide des zuständigen Gerichts kann innert
+§ 11 a.6 1 Gegen Entscheide des zuständigen Gerichts kann innert
 fünf Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
 2 Dem Lauf der Beschwerdefrist und der Einreichung der Beschwerde kommt keine aufschiebende Wirkung zu.
 
@@ -184,7 +184,7 @@ b. dies zur Sicherung des Vollzugs einer Schutzmassnahme notwendig
 ist.
 2 Die Polizei darf eine Person nicht länger als notwendig, längstens
 aber 24 Stunden in Gewahrsam behalten. Die Rechtmässigkeit des
-Gewahrsams wird auf Gesuch der betroffenen Person durch das zuständige Gericht überprüft. Dem Begehren kommt keine aufschiebende Wirkung zu.9
+Gewahrsams wird auf Gesuch der betroffenen Person durch das zuständige Gericht überprüft. Dem Begehren kommt keine aufschiebende Wirkung zu.8
 
 Verlängerung
 
@@ -200,17 +200,18 @@ Gewaltschutzgesetz (GSG)
 351
 
 2 Das Gericht hört die gefährdende Person an und entscheidet innert zweier Arbeitstage ab Antragseingang. Die Verlängerung erfolgt
-für längstens vier Tage. Art. 224 ff. StPO5 sind sinngemäss anzuwenden.9
-3 Der Entscheid ist mit Beschwerde beim Verwaltungsgericht anfechtbar. § 11 a gilt sinngemäss.8
+für längstens vier Tage. Art. 224 ff. StPO4 sind sinngemäss anzuwenden.8
+3 Der Entscheid ist mit Beschwerde beim Verwaltungsgericht anfechtbar. § 11 a gilt sinngemäss.7
 
 E. Flankierende Massnahmen
-§ 15. 1 Leben Unmündige im Haushalt der gefährdeten oder Informationsgefährdenden Person, so teilt die Polizei die angeordneten Schutz- und Mitteilungspflichten
-massnahmen der zuständigen Vormundschaftsbehörde mit.
+§ 15.9 1 Leben Minderjährige im Haushalt der gefährdeten oder Informationsgefährdenden Person, so teilt die Polizei die angeordneten Schutz- und Mitteilungsmassnahmen der zuständigen Kindes- und Erwachsenenschutzbehörde pflichten
+(KESB) mit.
 2 Die Polizei informiert die gefährdete und die gefährdende Person
 über das weitere Verfahren und die spezialisierten Beratungsstellen.
 Sie übermittelt die Verfügung, mit der die Schutzmassnahmen angeordnet worden sind, sowie allenfalls weitere notwendige Unterlagen je
 einer Beratungsstelle für gefährdete und gefährdende Personen.
-3 Die polizeilichen und haftrichterlichen Akten werden den Organen der Vormundschaftsbehörden und der Zivilrechtspflege auf Anfrage zugestellt.
+3 Die polizeilichen und haftrichterlichen Akten werden der KESB
+und den Organen der Zivilrechtspflege auf Anfrage zugestellt.
 § 16. 1 Der Kanton bezeichnet spezialisierte Beratungsstellen für Beratungsgefährdende und gefährdete Personen und unterstützt die Tätigkeit stellen
 dieser Organisationen.
 2 Nach einer Mitteilung gemäss § 15 Abs. 2 nimmt die Beratungsstelle mit den gefährdeten und den gefährdenden Personen umgehend
@@ -224,7 +225,7 @@ der mit häuslicher Gewalt befassten Behörden und Beratungsstellen. Weiterbildu
 2 Er fördert die regelmässige Information der Bevölkerung zu
 Fragen der häuslichen Gewalt.
 3 Er unterstützt die Tätigkeit entsprechender Organisationen, insbesondere für vorbeugende Massnahmen zur Verminderung der Gewalt.
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 5
 
@@ -237,24 +238,25 @@ F. Schlussbestimmung
 geltenden
 Rechts
 
-§ 19. Das Gerichtsverfassungsgesetz vom 13. Juni 19763 wird wie
-folgt geändert: . . .6
+§ 19. Das Gerichtsverfassungsgesetz vom 13. Juni 1976 wird wie
+folgt geändert: . . .5
 
 1
 
 OS 61, 445. Inkrafttreten: 1. April 2007.
 ABl 2005, 762.
-3 LS 211.1.
-4 SR 311.0.
-5 SR 312.0.
-6 Text siehe OS 61, 445.
-7 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+3 SR 311.0.
+4 SR 312.0.
+5 Text siehe OS 61, 445.
+6 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-8 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+7 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-9 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+8 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
 und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 583; ABl 2009, 1489).
 In Kraft seit 1. Januar 2011.
+9 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
+vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 2
 
 6
