@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "258.900"
 title: "Verordnung über das Untersuchungsgefängnis"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/18301/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/18303/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4277"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gefängniswesen: Verordnung
 258.900
 
 Verordnung über das Untersuchungsgefängnis 1) 2)
-Vom 14. November 2000 (Stand 1. Januar 2012)
+Vom 14. November 2000 (Stand 1. Januar 2013)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 372 des Schweizerischen Strafgesetzbuches vom
 21. Dezember 1937 3), §§ 69ff. der Strafprozessordnung des Kantons
@@ -40,14 +40,14 @@ Untersuchungsgefängnis
 
 Das Untersuchungsgefängnis nimmt folgende Personen auf:
 a)
-über 18-jährige weibliche und männliche Untersuchungsinhaftierte aufgrund eines Haftbefehls der Haftrichterin bzw. des
-Haftrichters oder der Gerichtspräsidentin bzw. des Gerichtspräsidenten;
+über 18-jährige weibliche und männliche Untersuchungsinhaftierte aufgrund eines Haftbefehls der Haftrichterin bzw.
+des Haftrichters oder der Gerichtspräsidentin bzw. des Gerichtspräsidenten;
 
 Titel in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 32 (wirksam seit 1. 1. 2009,
 publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende Verordnung an die
 damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1 Abs.
-1, 11, 27 Abs. 5, 39 Abs.1 und 40 Abs. 2).
+1, 11, 27 Abs. 5, 39 Abs. 1 und 40 Abs. 2).
 3)
 SR 311.0.
 4)
@@ -81,8 +81,7 @@ c)
 weibliche und männliche Jugendliche aufgrund einer Anordnung des Vollzugs einer jugendstrafrechtlichen Sanktion
 durch die Vollzugsbehörde;
 d)
-Personen, die sich zu Handen anderer Kantone vorübergehend im Kanton Basel-Stadt in Haft befinden, sowie Personen
-in Polizeigewahrsam;
+Personen, die sich zu Handen anderer Kantone vorübergehend im Kanton Basel-Stadt in Haft befinden, sowie Personen in Polizeigewahrsam;
 e)
 durch die Militärjustiz eingewiesene Untersuchungshäftlinge;
 f)
@@ -221,14 +220,20 @@ b)
 Spazierengehen ohne Kontakt mit anderen Inhaftierten.
 1
 
-§ 10. 18) Austritt
+§ 10. 18)
+
+Austritt
+
 Der Austritt aus der Untersuchungshaft erfolgt nach Anordnung der
 zuständigen Behörde über die Haftleitstelle der Kantonspolizei.
 2
 Die übrigen Austritte erfolgen nach Anordnung der zuständigen Behörde über die Gefängnisleitung.
 1
 
-§ 11. 19) Haftkosten
+§ 11. 19)
+
+Haftkosten
+
 Die Haftkosten gehen zu Lasten des Justiz- und Sicherheitsdepartements, sofern sie nicht anderen Kantonen, dem Bund oder Drittstaaten in Rechnung gestellt werden können.
 1
 
@@ -270,7 +275,10 @@ Für die Inhaftierten besteht eine Einkaufsmöglichkeit.
 
 IV. Abschnitt: Spaziergang, Sport, Arbeit, Entschädigung und
 Unfallversicherung
-§ 14. 20) Spaziergang
+§ 14. 20)
+
+Spaziergang
+
 Die Inhaftierten haben Anspruch darauf, täglich mindestens eine
 Stunde im Rahmen der baulichen Möglichkeiten spazieren zu gehen.
 1
@@ -283,7 +291,10 @@ Im Rahmen der Möglichkeiten ist den Inhaftierten Gelegenheit zur
 sportlichen Betätigung zu geben.
 1
 
-§ 16. 21) Arbeit
+§ 16. 21)
+
+Arbeit
+
 Den Inhaftierten wird im Rahmen des vorhandenen Arbeitsangebots die Möglichkeit zur Arbeitsleistung gegeben.
 2
 Es steht den Inhaftierten frei, das Arbeitsangebot abzulehnen.
@@ -295,7 +306,10 @@ Pflicht zur Arbeit und das Recht, sich selber angemessen Arbeit zu
 beschaffen, nach dem Schweizerischen Strafgesetzbuch.
 1
 
-§ 17. 22) Entschädigung
+§ 17. 22)
+
+Entschädigung
+
 Die Inhaftierten erhalten für ihre Arbeit eine finanzielle Entschädigung. Deren Höhe wird durch die Gefängnisleitung festgelegt.
 2
 Auf die Verwendung und Ausrichtung findet das Schweizerische
@@ -352,7 +366,10 @@ Bibliothek
 
 Den Inhaftierten steht eine Gefängnisbibliothek zur Verfügung.
 
-§ 22. 24) Eigener Lesestoff
+§ 22. 24)
+
+Eigener Lesestoff
+
 Untersuchungsinhaftierte dürfen eigene Bücher nur mit Zustimmung der Verfahrensleitung mitbringen. Letztere ist für die Kontrolle
 der Bücher zuständig.
 2
@@ -417,7 +434,10 @@ Schutzaufseher keiner inhaltlichen Beschränkung.
 Ausgehende Briefe sind mit Ausnahme der Anwalts- und Behördenpost unverschlossen, mit dem Absender versehen der Aufsicht abzugeben.
 1
 
-§ 25. 28) Korrespondenz / übrige Inhaftierte
+§ 25. 28)
+
+Korrespondenz / übrige Inhaftierte
+
 Alle übrigen Inhaftierten haben das Recht auf uneingeschränkten
 Briefverkehr.
 2
@@ -470,7 +490,10 @@ Die Gefängnisleitung regelt die Durchführung der Besuche nach den
 Weisungen des Justiz- und Sicherheitsdepartements. 32)
 1
 
-§ 28. 33) Warenannahme
+§ 28. 33)
+
+Warenannahme
+
 Für Inhaftierte werden nur Waren angenommen, welche die Aufrechterhaltung der Ruhe, Ordnung und Sicherheit im Gefängnis nicht
 gefährden können.
 2
@@ -484,7 +507,8 @@ VIII. Abschnitt: Aufenthalt ausserhalb des
 Untersuchungsgefängnisses, Urlaub und Telefongespräche 34)
 § 29.
 
-Aufenthalt ausserhalb des Untersuchungsgefängnisses, Urlaub 35)
+Aufenthalt ausserhalb des Untersuchungsgefängnisses,
+Urlaub 35)
 
 Bei Untersuchungsinhaftierten entscheidet die Verfahrensleitung
 über einen (begleiteten) Aufenthalt ausserhalb des Untersuchungsgefängnisses. 36)
@@ -551,7 +575,10 @@ solcher, die schon vor der Inhaftierung bestanden haben, werden in
 der Regel den Betroffenen belastet. 38)
 1
 
-§ 31bis. 39) Hungerstreik
+§ 31bis. 39)
+
+Hungerstreik
+
 Das Aufsichtspersonal orientiert die Gefängnisärztin oder den Gefängnisarzt, wenn eine inhaftierte Person aus Protest fastet oder die
 Aufnahme von Essen und Trinken verweigert.
 2
@@ -593,12 +620,12 @@ der Seelsorgerinnen und Seelsorger gewährleistet.
 Psychosoziale Betreuung und Beratung / Bewährungshilfe
 
 Die psychosoziale Betreuung und Beratung ist gewährleistet.
-2
 Mitarbeiterinnen und Mitarbeiter der Kantonalen Bewährungshilfe
 bieten den Inhaftierten persönliche Beratung an. Sie vermitteln Kontakte zu Behörden und Beratungsstellen. Sie helfen im Rahmen ihrer
 Möglichkeiten bei den Austrittsvorbereitungen, insbesondere bei der
 Suche von Unterkunft und Arbeit.
 1
+2
 
 X. Abschnitt: Disziplinarrecht
 § 34.
@@ -638,8 +665,6 @@ c)
 eine Besuchersperre bis zu einem Monat;
 d)
 eine Urlaubssperre bis zu acht Monaten;
-e)
-einen Zelleneinschluss bis zu 15 Tagen;
 1
 
 § 34 Abs. 1 lit. a in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9.
@@ -654,8 +679,11 @@ Gefängniswesen: Verordnung
 
 258.900
 
+e)
+einen Zelleneinschluss bis zu 15 Tagen;
 f)
 einen Arrest bis zu zehn Tagen.
+2
 Bei jugendlichen Inhaftierten nimmt die Gefängnisleitung vor Erlass
 eines Disziplinararrests, eines Zelleneinschlusses sowie einer Besuchersperre mit der Verfahrensleitung Rücksprache. 42)
 3
@@ -663,8 +691,6 @@ Der Disziplinarentscheid ist als Verfügung zu bezeichnen. Er ist zu
 begründen, mit einer Rechtsmittelbelehrung zu versehen und schriftlich mitzuteilen. 43)
 4
 Die Verfahrensleitung wird in allen Fällen informiert.
-2
-
 § 36.
 
 Arrest
@@ -685,16 +711,11 @@ werden, als es der Haftzweck oder die Aufrechterhaltung eines geordneten Gefäng
 Gestützt auf diese Verordnung erlässt die Gefängnisleitung eine
 Hausordnung, welche der Rechtsstellung der einzelnen Insassenkategorien Rechnung trägt. 46)
 3
-Die Gefängnisleitung verfasst für die Inhaftierten Merkblätter, welche diese über ihre Rechte und Pflichten informieren sowie den Betriebs- und Tagesablauf festlegen. 47)
+Die Gefängnisleitung verfasst für die Inhaftierten Merkblätter, welche diese über ihre Rechte und Pflichten informieren sowie den
+Betriebs- und Tagesablauf festlegen. 47)
 4
 Weder in der Hausordnung noch in den Merkblättern dürfen die in
 dieser Verordnung statuierten Rechte der Inhaftierten weiter eingeschränkt werden.
-1
-
-§ 38. 48) Aufsichtsrechtliche Anzeige
-Die Inhaftierten können Umstände und Tatsachen, namentlich eine
-unkorrekte persönliche Behandlung, die ein Einschreiten der Gefängnisleitung erforderlich machen, dieser anzeigen. Sie erhalten innert
-nützlicher Frist Auskunft über die Erledigung der Anzeige.
 1
 
 § 35 Abs. 2 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
@@ -706,8 +727,6 @@ nützlicher Frist Auskunft über die Erledigung der Anzeige.
 § 37 Abs. 2 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 47)
 § 37 Abs. 3 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-48)
-§ 38 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 42)
 43)
 44)
@@ -715,13 +734,20 @@ nützlicher Frist Auskunft über die Erledigung der Anzeige.
 11
 
 258.900
+§ 38. 48)
 
 Strafvollzug / Gefängniswesen
 
+Aufsichtsrechtliche Anzeige
+
+Die Inhaftierten können Umstände und Tatsachen, namentlich eine
+unkorrekte persönliche Behandlung, die ein Einschreiten der Gefängnisleitung erforderlich machen, dieser anzeigen. Sie erhalten innert
+nützlicher Frist Auskunft über die Erledigung der Anzeige.
+2
 Ist die Anzeigestellerin oder der Anzeigesteller mit der Behandlung
 oder mit der Erledigung der Anzeige nicht zufrieden, kann dies mit
 einer kurzen Begründung der Bereichsleitung angezeigt werden.
-2
+1
 
 XII. Abschnitt: Kontrollbesuche / Rekursrecht
 § 39.
@@ -732,8 +758,7 @@ Die Vorsteherin oder der Vorsteher des Justiz- und Sicherheitsdepartements besuc
 Behandlung. Rechtshängige Verfahren werden nicht behandelt. 49)
 2
 Weitere Besuche, namentlich zur Prüfung des Fortgangs der hängigen Verfahren, werden regelmässig durch die Präsidentinnen und die
-Präsidenten des Strafgerichts, des Vormundschafts-, Jugend- und Fürsorgerats (inkl. Jugendstrafgericht) sowie des Appellationsgerichts
-vorgenommen.
+Präsidenten des Strafgerichts, Jugendgerichts sowie des Appellationsgerichts vorgenommen. 50)
 1
 
 § 40.
@@ -741,39 +766,52 @@ vorgenommen.
 Rekursrecht
 
 Verfügungen der Gefängnisleitung können bei der Bereichsleitung
-angefochten werden. 50)
+angefochten werden. 51)
 2
-Entscheide der Bereichsleitung können beim Justiz- und Sicherheitsdepartement angefochten werden. 51)
+Entscheide der Bereichsleitung können beim Justiz- und Sicherheitsdepartement angefochten werden. 52)
 3
-Gegen Urlaubsentscheide gemäss § 29 52) Abs. 2 dieser Verordnung
+Gegen Urlaubsentscheide gemäss § 29 53) Abs. 2 dieser Verordnung
 kann an die zuständige Vollzugsbehörde rekurriert werden.
 4
 Rekurse sind innert zehn Tagen seit der Eröffnung der Verfügung
 bei der Rekursinstanz anzumelden. Innert 30 Tagen, vom gleichen
 Zeitpunkt an gerechnet, ist die Rekursbegründung einzureichen, welche die Anträge der rekurrierenden Person und die Begründung mit
-Angabe der Beweismittel zu enthalten hat. 53)
+Angabe der Beweismittel zu enthalten hat. 54)
 1
+
+§ 38 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+§ 39 Abs. 1 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+50)
+§ 39 Abs. 2 in der Fassung von § 40 Abs. 2 lit. i der Verordnung zum kanto nalen Kindes- und Erwachsenenschutzgesetz (VoKESG) vom 16. 4. 2013
+(wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
+51)
+§ 40 Abs. 1 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+52)
+§ 40 Abs. 2 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+53)
+§ 40 Abs. 3: Verweis redaktionell berichtigt.
+54)
+§ 40 Abs. 4 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+48)
+49)
+
+12
+
+Gefängniswesen: Verordnung
+
+258.900
 
 XIII. Abschnitt
 § 41.
 
 Schlussbestimmung
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 54) Mit
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 55) Mit
 dem Erlass dieser Verordnung wird die Verordnung über das Gefängniswesen vom 19. Dezember 1995 aufgehoben.
 1
 
-§ 39 Abs. 1 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-§ 40 Abs. 1 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-§ 40 Abs. 2 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-52)
-§ 40 Abs. 3: Verweis redaktionell berichtigt.
-53)
-§ 40 Abs. 4 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-54)
-Wirksam seit 23. 11. 2000.
-49)
-50)
-51)
+55)
 
-12
+Wirksam seit 23. 11. 2000.
+
+13
