@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/431"
 title: "Ordonnance du DFJP du 28 mai 2011 sur les instruments de mesure d'alcool dans l'air expiré (OIAA)"
 short: "OIAA"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/431/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-431-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/431/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-431-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,11 @@ format: "pdf"
 Ordonnance du DFJP
 sur les instruments de mesure d’alcool dans l’air expiré
 (OIAA)
-du 28 mai 2011 (Etat le 1er janvier 2012)
+du 28 mai 2011 (Etat le 1er janvier 2013)
 
 Le Département fédéral de justice et police (DFJP),
-vu l’art. 9, al. 2, de la loi fédérale du 9 juin 1977 sur la métrologie1,
-vu les art. 5, al. 2, 7, al. 1, 8, al. 2, 11, al. 2, 24, al. 3, et 33 de l’ordonnance
-du 15 février 2006 sur les instruments de mesure2,
+vu les art. 5, al. 2, 8, al. 2, 11, al. 2, 24, al. 3, et 33 de l’ordonnance du 15 février
+2006 sur les instruments de mesure (ordonnance sur les instruments de mesure)1,2
 arrête:
 
 Section 1
@@ -65,9 +64,10 @@ limites admis en matière de circulation routière4;
 
 RO 2011 3275
 1
-RS 941.20
-2
 RS 941.210
+2
+Nouvelle teneur selon le ch. I 5 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
+en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
 3
 RS 510.710
 4
@@ -77,7 +77,7 @@ RS 741.13
 
 941.210.4
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 c.
 
@@ -192,14 +192,14 @@ a.
 
 vérification ultérieure selon l’annexe 7, ch. 1, de l’ordonnance du 15 février
 2006 sur les instruments de mesure et l’annexe 3, ch. 1, de la présente
-ordonnance, effectuée annuellement par l’Office fédéral de métrologie
-(METAS) ou par un laboratoire de vérification habilité;
+ordonnance, effectuée annuellement par l’Institut fédéral de métrologie
+(METAS)11 ou par un laboratoire de vérification habilité;
 
 b.
 
 entretien selon l’annexe 7, ch. 7, de l’ordonnance sur les instruments de
 mesure et l’annexe 3, ch. 2, de la présente ordonnance effectué au minimum
-une fois par an par une personne compétente, et
+une fois par an par une personne compétente; et
 
 c.
 
@@ -222,11 +222,17 @@ l’ordonnance du 15 février 2006 sur les instruments de mesure ou lors du cont
 officiel d’un instrument de mesure effectué en dehors de la vérification ultérieure,
 les erreurs maximales tolérées applicables sont celles fixées aux annexes 1 et 3.
 
+11
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+
 3
 
 941.210.4
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Section 4
 
@@ -265,7 +271,7 @@ Exigences spécifiques afférentes aux éthylotests
 A
 
 Exigences métrologiques
-Les éthylotests doivent répondre aux exigences de la norme EN 1596411 et
+Les éthylotests doivent répondre aux exigences de la norme EN 1596412 et
 aux exigences métrologiques et de fabrication de cette annexe.
 
 1
@@ -311,16 +317,18 @@ alternatif;
 Pour la pression ambiante:
 – les valeurs minimale et maximale de la pression ambiante sont les suivantes: pmin ≤ 860 hPa, pmax ≥ 1060 hPa.
 
-11
+12
 
 Norme européenne EN 15964: 2011, Ethylotests autres que les dispositifs à usage unique
 – Exigences et méthodes d’essai. La norme peut être obtenue auprès de l’Association
 Suisse de Normalisation (SNV), 8400 Winterthur, ou consultée gratuitement auprès de
-l’Office fédéral de métrologie, 3003 Berne.
+l’Institut fédéral de métrologie, 3003 Berne.
 
 5
 
 941.210.4
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 3
 
@@ -329,9 +337,6 @@ Erreurs maximales tolérées
 3.1
 
 Les erreurs maximales tolérées s’appliquent:
-
-Commerce
-
 Pour chaque mesure de la concentration d’alcool dans l’air expiré, l’écart
 maximal toléré dans les conditions de fonctionnement nominales au sens du
 ch. 2 dans l’étendue ≤ 0,20 mg/l s’élève à 0,02 mg/l et à 10 % de la valeur de
@@ -345,7 +350,7 @@ taux d’alcool dans le sang pour une valeur > 0,4 g/kg ou ‰.
 Instruments de mesure d’alcool dans l’air expiré
 
 941.210.4
-Annexe 2
+Annexe 213
 (art. 6)
 
 Marque de conformité et indications supplémentaires nécessaires
@@ -365,6 +370,7 @@ d’une taille d’au moins 5 mm:
 2.
 
 b.
+
 c.
 
 1.2
@@ -373,14 +379,15 @@ CH
 
 le ou les numéros d’identification du ou des organismes
 d’évaluation de la conformité qui ont effectué le contrôle du produit;
-de la marque métrologique suivante: vignette verte carrée, d’au moins
-12,5 mm de côté, portant la lettre M en caractères majuscules d’imprimerie noirs;
+de la marque métrologique suivante: la marque est constituée per la
+lettre «M» et les deux derniers chiffres de l’année de son apposition,
+entourés d’un rectangle; la hauteur du rectangle est égale à la taille de la
+marque de conformité; la marque métrologique suit immédiatement la
+marque de conformité;
 des inscriptions suivantes:
 1. le nom du fabricant,
-2. le numéro d’attestation de conformité,
-3. le modèle et le numéro de série de l’instrument,
-4. les deux derniers chiffres de l’année d’apposition de la marque de
-conformité.
+2. …
+3. le modèle et le numéro de série de l’instrument.
 
 Aménagement permettant l’apposition de la marque de conformité
 Les éthylotests doivent être pourvus d’aménagements permettant l’apposition de la marque de conformité et des inscriptions. Ceux-ci doivent être
@@ -394,11 +401,16 @@ Utilisation d’une plaque de données
 Si l’on utilise une plaque de données, cette plaque doit pouvoir être scellée, à
 moins qu’il soit impossible de la retirer sans la détruire. Si la plaque de données doit être scellée, on doit pouvoir lui appliquer une marque de contrôle.
 
+13
+
+Mise à jour selon le ch. I 5 de l’O du DFJP du 7 déc. 2012 (nouvelles bases légales en
+métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
+
 7
 
 941.210.4
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Annexe 3
 (art. 7 et 8)
@@ -417,7 +429,7 @@ fonctionnement nominales définies à l’annexe 1, ch. 3. METAS règle les dét
 1.2
 
 La méthode de Dubowski doit être employée pour créer des mélanges
-d’éthanol, telle qu’elle est décrite dans la recommandation OIML R 12612.
+d’éthanol, telle qu’elle est décrite dans la recommandation OIML R 12614.
 
 2
 
@@ -458,14 +470,14 @@ correspondant à un taux d’alcool (calculé) dans le sang de 0,8 g/kg ou ‰:
 Un mélange certifié eau-éthanol avec 1,03 g/l d’éthanol dans l’eau doit être
 utilisé si le mélange d’éthanol est réalisé selon la méthode du ch. 1.2.
 
-12
+14
 
 8
 
 Recommandation Internationale OIML R 126, Éthylomètres, édition 1998. La version
 française ou anglaise des normes mentionnées peut être obtenue contre paiement auprès
-de l’Office fédéral de métrologie, 3003 Berne, consultée gratuitement, ou téléchargée à
-l’adresse suivante: http://www.oiml.org/publications/.
+de l’Institut fédéral de métrologie, 3003 Berne, consultée gratuitement, ou téléchargée à
+l’adresse suivante: www.oiml.org/publications/.
 
 Instruments de mesure d’alcool dans l’air expiré
 
@@ -486,4 +498,4 @@ l’instrument de mesure.
 
 10
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
