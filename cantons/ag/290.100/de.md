@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "290.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/1551/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/1553/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/593"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz über die
 Freizügigkeit der Anwältinnen und Anwälte (EG BGFA)
-Vom 2. November 2004 (Stand 1. Januar 2012)
+Vom 2. November 2004 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 14 und 34 Abs. 1 des Bundesgesetzes über die Freizügigkeit der
@@ -88,27 +88,25 @@ oder eines Anwalts ausserhalb des Stillstands der Fristen zu verfahren ist.
 
 1
 
+2
+
+290.100
 2. Anwaltskommission
 § 6
 Organisation
 1
-Das Obergericht wählt als Aufsichtsbehörde über die Anwältinnen und Anwälte
-auf vier Jahre eine Anwaltskommission und bestimmt eine vorsitzende sowie eine
-sie stellvertretende Person. Die Amtsperiode beginnt 24 Monate nach derjenigen des
-Grossen Rats und des Regierungsrats. *
-
+Aufsichtsbehörde über die Anwältinnen und Anwälte ist die Anwaltskommission.
+Sie untersteht der Aufsicht der Justizleitung und der Disziplinargewalt des Justizgerichts. Das Disziplinarrecht richtet sich sinngemäss nach dem Gerichtsorganisationsgesetz (GOG) vom 6. Dezember 2011 1). *
+1bis
+Die Justizleitung wählt die Mitglieder der Anwaltskommission auf vier Jahre und
+bestimmt eine vorsitzende sowie eine stellvertretende Person. Die Amtsperiode beginnt 24 Monate nach derjenigen des Grossen Rats und des Regierungsrats. *
 2
-
-290.100
-2
-
 Die Anwaltskommission setzt sich zusammen aus zwei Oberrichterinnen oder
 Oberrichtern, zwei in einem kantonalen Anwaltsregister eingetragenen Anwältinnen
 oder Anwälten und einer weiteren Person mit Fähigkeitsausweis als Anwältin oder
 Anwalt sowie einer gleichen Zahl von Ersatzmitgliedern mit entsprechender beruflicher Tätigkeit beziehungsweise Fähigkeitsausweis.
 3
-Für die Wahl der Mitglieder und Ersatzmitglieder aus dem Anwaltsstand holt das
-Obergericht die Vorschläge des aargauischen Anwaltsverbands ein.
+Für die Wahl der Mitglieder und Ersatzmitglieder holt die Justizleitung die Vorschläge des aargauischen Anwaltsverbands sowie des Obergerichts für die jeweiligen Vertretungen ein. *
 4
 In der Regel, vor allem bei wichtigen Entscheiden wie Disziplinarmassnahmen,
 urteilt die Anwaltskommission in voller Besetzung. In dringenden Fällen ist die
@@ -138,11 +136,17 @@ Anwaltskommission den aargauischen Anwaltsverband anhören.
 
 1
 
+1)
+
+SAR 155.200
+
+3
+
+290.100
 § 9*
 Rechtsmittel
-Gegen Entscheide der Anwaltskommission kann Beschwerde beim Verwaltungsgericht geführt werden.
-
 1
+Gegen Entscheide der Anwaltskommission kann Beschwerde beim Verwaltungsgericht geführt werden.
 
 3. Anwaltsregister
 § 10
@@ -152,9 +156,6 @@ Die Anwaltskommission veröffentlicht im Amtsblatt Eintragungen und Löschungen 
 2
 Sie führt eine öffentliche Liste mit Name, Vorname, Geburtsjahr, Datum des Registereintrags und Geschäftsadresse der im kantonalen Anwaltsregister eingetragenen Anwältinnen und Anwälte.
 
-3
-
-290.100
 4. Disziplinarverfahren
 § 11
 Grundsätze
@@ -185,6 +186,9 @@ den übrigen Fällen vom Staat.
 Wo die Umstände es rechtfertigen, kann der oder dem Kostenpflichtigen auch Parteikostenersatz auferlegt werden.
 1
 
+4
+
+290.100
 5. Fähigkeitsausweis
 § 15
 Zulassung zur Prüfung
@@ -199,13 +203,8 @@ c)
 hinreichend praktisch tätig gewesen ist.
 2
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
-
-4
-
-290.100
 § 16
 Prüfung
-1
 Die Prüfung erstreckt sich auf die Hauptgebiete des geltenden eidgenössischen und
 besonders des kantonalen Rechts. Sie ist praxisbezogen zu gestalten.
 2
@@ -216,6 +215,7 @@ Wer die Prüfung dreimal nicht bestanden hat, wird zu keiner weiteren Prüfung
 mehr zugelassen.
 4
 Die Durchführung der Prüfung und der Prüfungsstoff werden durch den Regierungsrat näher geregelt.
+1
 
 6. Strafbestimmungen
 § 17
@@ -234,6 +234,9 @@ bestraft. Vorbehalten bleibt § 2 Abs. 3.
 
 1
 
+5
+
+290.100
 7. Kosten der Anwaltskommission
 § 19
 Gebühren und Entschädigung
@@ -247,9 +250,6 @@ Gebühren von Fr. 300.– bis Fr. 6'000.– erhoben.
 3
 Der Regierungsrat regelt die Entschädigung der Kommissionsmitglieder.
 
-5
-
-290.100
 8. Schluss- und Übergangsbestimmungen
 § 20
 Aufhebung und Änderungen bisherigen Rechts
@@ -272,18 +272,6 @@ Text im betreffenden Erlass eingefügt.
 Das Einführungsgesetz zum Ausländerrecht (EGAR) vom 14. Januar 1997 5) wird
 wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-§ 21
-
-Verlängerung der Amtsperiode der Anwaltskommission; anwendbares
-Recht *
-1
-Die am 1. Oktober 2013 beginnende Amtsperiode der Anwaltskommission wird
-um 15 Monate bis 31. Dezember 2018 verlängert. Die nachfolgende Amtsperiode
-beginnt am 1. Januar 2019. *
-2
-Tatbestände, die vor dem Inkrafttreten dieses Gesetzes eingetreten sind, werden
-nach bisherigem Recht beurteilt, sofern dies für die betroffene Person das mildere
-ist. *
 
 1)
 2)
@@ -306,12 +294,24 @@ Bd. 14 S. 366, 509; 1996 S. 171, 348; 1997 S. 356; 1999 S. 120; 2000 S. 242; 200
 AGS 1997 S. 150
 
 290.100
+§ 21
 
+Verlängerung der Amtsperiode der Anwaltskommission; anwendbares
+Recht *
+1
+Die am 1. Oktober 2013 beginnende Amtsperiode der Anwaltskommission wird
+um 15 Monate bis 31. Dezember 2018 verlängert. Die nachfolgende Amtsperiode
+beginnt am 1. Januar 2019. *
+2
+Tatbestände, die vor dem Inkrafttreten dieses Gesetzes eingetreten sind, werden
+nach bisherigem Recht beurteilt, sofern dies für die betroffene Person das mildere
+ist. *
 § 22
 Inkrafttreten
-1
 Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise
 nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+1
 
 Aarau, 2. November 2004
 
@@ -341,6 +341,9 @@ Beschluss
 03.05.2011
 03.05.2011
 03.05.2011
+06.12.2011
+06.12.2011
+06.12.2011
 
 8
 
@@ -352,6 +355,9 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
 §9
@@ -361,6 +367,9 @@ Element
 § 21
 § 21 Abs. 1
 § 21 Abs. 2
+§ 6 Abs. 1
+§ 6 Abs. 1bis
+§ 6 Abs. 3
 
 Änderung
 totalrevidiert
@@ -369,6 +378,9 @@ geändert
 geändert
 Titel geändert
 geändert
+geändert
+geändert
+eingefügt
 geändert
 
 AGS Fundstelle
@@ -379,6 +391,9 @@ AGS 2011/6-5
 AGS 2011/6-5
 AGS 2011/6-5
 AGS 2011/6-5
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
 
 290.100
 
@@ -386,6 +401,9 @@ AGS 2011/6-5
 Element
 § 5a
 § 6 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 1bis
+§ 6 Abs. 3
 §9
 § 20 Abs. 3
 § 21
@@ -395,6 +413,9 @@ Element
 Beschluss
 23.03.2010
 03.05.2011
+06.12.2011
+06.12.2011
+06.12.2011
 04.12.2007
 23.03.2010
 03.05.2011
@@ -404,6 +425,9 @@ Beschluss
 Inkrafttreten
 01.01.2011
 01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2009
 01.01.2011
 01.01.2012
@@ -411,6 +435,9 @@ Inkrafttreten
 01.01.2012
 
 Änderung
+eingefügt
+geändert
+geändert
 eingefügt
 geändert
 totalrevidiert
@@ -422,6 +449,9 @@ geändert
 AGS Fundstelle
 AGS 2010/5-7
 AGS 2011/6-5
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
 AGS 2008 S. 362
 AGS 2010/5-7
 AGS 2011/6-5
