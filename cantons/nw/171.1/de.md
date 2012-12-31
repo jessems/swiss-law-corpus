@@ -3,14 +3,13 @@ jurisdiction: "NW"
 number: "171.1"
 title: "Gesetz über Organisation und Verwaltung der Gemeinden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/67428/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/67431/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13143"
 format: "pdf"
 ---
 
-171.1 Gesetz über Organisation und Verwaltung der Gemeinden (Gemeindegesetz,
-GemG) 35
+171.1 Gesetz über Organisation und Verwaltung der Gemeinden (Gemeindegesetz, GemG) 35
 vom 28. April 1974 1
 Die Landsgemeinde,
 gestützt auf Art. 52 und in Ausführung der Art. 70 bis 90 der Kantonsverfassung,
@@ -81,8 +80,8 @@ Art. 6
 1 Die römisch-katholische Kirche gliedert sich in folgende Kirch- und Kapellgemeinden:
 
 Stans
-
 Ennetmoos
+
 Dallenwil
 Stansstad
 Obbürgen
@@ -110,7 +109,6 @@ Art. 8
 2. Vereinigung oder Aufteilung
 
 1 Eine politische Gemeinde darf nicht ohne Zustimmung der Stimmberechtigten der Gemeinde und des Kantons
-
 aufgeteilt oder mit einer andern Gemeinde vereinigt werden. 33
 2 Die Schulgemeinde kann aufgehoben und deren Aufgaben und Befugnisse durch die politische Gemeinde
 übernommen werden, sofern die Stimmberechtigten dieser Zusammenlegung zustimmen; die Zusammenlegung kann
@@ -224,8 +222,8 @@ Arten der Organisation
 Art. 19
 
 Organe
-1. bei der ordentlichen Organisation
 
+1. bei der ordentlichen Organisation
 Die Gemeinden mit der ordentlichen Organisation haben folgende Organe:
 1.
 
@@ -285,7 +283,7 @@ ausserordentlichen Gemeindeversammlung oder auf Durchführung einer Urnenabstimm
 1 Der Regierungsrat hat für Referendumsbegehren sowie Begehren auf Einberufung einer ausserordentlichen
 Gemeindeversammlung oder auf Durchführung einer Urnenabstimmung in den Gemeinden das Quorum nach den am
 31. Dezember stimmberechtigten Aktivbürgerinnen und Aktivbürgern mit Gültigkeit für das folgende Kalenderjahr jährlich
-festzustellen und im Amtsblatt zu veröffentlichen; der Landrat ordnet das Verfahren auf dem Verordnungswege. 33
+festzustellen und im Amtsblatt zu veröffentlichen. 36
 2 Massgebend ist das im Zeitpunkt der Einreichung des Begehrens geltende Quorum.
 
 Art. 22
@@ -416,7 +414,6 @@ a) Aufsicht
 
 Die Gemeindeversammlung übt die Aufsicht über sämtliche Zweige der Gemeindeverwaltung sowie über die öffentlichen
 Anstalten aus.
-
 Art. 34
 
 b) Gesetzgebung
@@ -510,7 +507,6 @@ Art. 36
 3. Einberufung
 
 1 Ordentliche Gemeindeversammlungen sind durch den administrativen Rat im Frühjahr bis Ende Juni und im Herbst
-
 bis Mitte Dezember einzuberufen. 17
 2 Ausserordentliche Gemeindeversammlungen sind einzuberufen, wenn es der administrative Rat beschliesst oder
 wenn es ein Zwanzigstel der Aktivbürgerinnen und Aktivbürger unter Nennung der zu behandelnden Gegenstände
@@ -523,6 +519,7 @@ Art. 37
 4. Geschäftsordnung
 
 1 Die Geschäftsordnung wird durch den administrativen Rat aufgestellt.
+
 2 Die Geschäftsordnung ist mindestens 20 Tage vor der Gemeindeversammlung im Amtsblatt zu veröffentlichen; nach
 
 erfolgter Veröffentlichung dürfen keine neuen Geschäfte auf die Geschäftsordnung gesetzt werden. 22
@@ -606,8 +603,8 @@ Art. 46
 2 Mit Zustimmung der Gemeindeversammlung können zur Erläuterung einzelner Geschäfte Sachverständige ohne
 Stimmrecht beigezogen werden.
 3 Die Mitwirkung nicht stimmberechtigter Einsprecher und Grundeigentümer bei der Beratung von Zonenplan sowie
-
 Bau- und Zonenreglement richtet sich nach Art. 82 des Baugesetzes 4 . 18
+
 Art. 47
 
 3. Eintretensfrage
@@ -641,8 +638,8 @@ b) Gegen-, Abänderungs- und Verwerfungsanträge
 
 1 Gegen-, Abänderungs- und Verwerfungsanträge können von jedem Aktivbürger gestellt werden.
 2 Beim Erlass oder bei der Änderung des Zonenplans oder eines Bebauungsplans sowie der zugehörigen Vorschriften
-richtet sich das Verfahren gemäss Art. 82 beziehungsweise Art. 90 des Baugesetzes 4 . 18
 
+richtet sich das Verfahren gemäss Art. 82 beziehungsweise Art. 90 des Baugesetzes 4 . 18
 Art. 51
 
 6. Ordnungsruf, Wortentzug
@@ -677,6 +674,7 @@ Art. 54
 2. Verfahren
 
 1 Liegt kein Antrag auf Verwerfung vor, wird nur über Annahme abgestimmt.
+
 2 Sind mehrere sich ausschliessende Gegen- oder Abänderungsanträge gestellt worden, werden sie einander
 gegenübergestellt, wobei jeweils jener Antrag wegfällt, der weniger Stimmen auf sich vereinigt; der obsiegende Gegenoder Abänderungsantrag ist gegen den Hauptantrag in die Abstimmung zu bringen.
 
@@ -715,8 +713,8 @@ Wahlen
 
 Anwendung 5 .
 2 Bei Wahlen von Beamten finden die Bestimmungen des Beamtengesetzes 6 über die Wahlfähigkeit, die
-
 Wahlerfordernisse und die öffentliche Ausschreibung sinngemäss Anwendung.
+
 Art. 59
 
 2. Wahlvorschläge
@@ -757,7 +755,6 @@ Schriftliche Anträge
 
 Die Anträge zuhanden der Gemeindeversammlung dürfen nichts enthalten, was dem Bundesrecht oder dem kantonalen
 Recht widerspricht.
-
 Art. 63
 
 2. Antragsarten
@@ -849,15 +846,12 @@ Art. 72
 
 1 Das Ergebnis der konsultativen Abstimmung bindet den administrativen Rat bei der Ausarbeitung der Gesetzgebung
 beziehungsweise bei der Vorbereitung des Sachgeschäftes.
-
 2 Die Bindung erstreckt sich nicht auf spätere Erlasse und Beschlüsse, in denen die gleiche Frage aufgegriffen wird.
 
 Art. 73
-
-Weitere Vorschriften
-
-Der Landrat kann auf dem Verordnungswege über die Gemeindeversammlung weitere Vorschriften erlassen.
 b)
+
+… 36
 
 Urnenabstimmung
 
@@ -934,13 +928,14 @@ Art. 80
 
 1 Anträge dürfen nach ihrer Veröffentlichung weder durch Zusatz noch Weglassung geändert werden.
 2 Anträge, die vom Antragsteller nach ihrer Veröffentlichung zurückgezogen werden, können von jedem Aktivbürger
-binnen zehn Tagen nach erfolgter Bekanntgabe des Rückzuges aufrechterhalten werden.
 
+binnen zehn Tagen nach erfolgter Bekanntgabe des Rückzuges aufrechterhalten werden.
 Art. 81
 
 Verfahren
 
 1 Die Gemeindeordnung hat festzulegen, ob die Urnenabstimmungen im Rahmen der Gemeindeversammlung oder
+
 getrennt davon durchzuführen sind; vorbehalten bleibt Art. 18 Ziff. 2 des Bürgerrechtsgesetzes 8 . 27
 2 Wenn Geschäfte auf Begehren von einem Zwanzigstel der Aktivbürgerinnen und Aktivbürger der Urnenabstimmung
 zu unterstellen sind, ist diese binnen dreier Monate seit der Einreichung des Begehrens anzuordnen; das allfällige
@@ -1157,7 +1152,7 @@ Art. 96
 3. Abstimmung
 
 1 Ein dem fakultativen Referendum unterstellter Erlass oder Beschluss ist der Gemeindeversammlung zu unterbreiten,
-wenn es binnen zweier Monate seit der Veröffentlichung von einem Zwanzigstel der Aktivbürge-rinnen und Aktivbürger
+wenn es binnen zweier Monate seit der Veröffentlichung von einem Zwanzigstel der Aktivbürgerinnen und Aktivbürger
 schriftlich verlangt wird; er ist der Urnenabstimmung zu unterbreiten, wenn dies im Begehren ausdrücklich verlangt wird.
 
 33
@@ -1178,12 +1173,9 @@ Behördengesetzgebung
 
 Im übrigen gelten die einschlägigen Bestimmungen der Behördengesetzgebung 5 .
 Art. 99
-
-Weitere Vorschriften
-
-Der Landrat erlässt auf dem Verordnungsweg die erforderlichen Vorschriften über Organisation und Verfahren des
-administrativen Rates.
 3.
+
+… 36
 
 Der Präsident des administrativen Rates
 
@@ -1307,15 +1299,14 @@ Art. 107
 
 1 Die Finanzkommission erstattet der Gemeindeversammlung Bericht.
 2 Sie stellt der Gemeindeversammlung Antrag auf Genehmigung oder Rückweisung der Rechnungen und nimmt zum
-
 Voranschlag und den übrigen von ihr geprüften Geschäften Stellung.
 3 Stellt die Finanzkommission Fehler oder Ordnungswidrigkeiten fest, hat sie der betreffenden Behörde oder
 Verwaltungsstelle unter Kenntnisgabe an den administrativen Rat Gelegenheit zu geben, den Mangel zu beheben, bevor
 sie Bericht an die Gemeindeversammlung oder die Aufsichtsbehörde erstattet.
 4 Stellt die Finanzkommission erhebliche Pflichtverletzungen, Missstände oder strafbare Handlungen fest oder besteht
+
 ein entsprechender Verdacht, erstattet sie dem administrativen Rat unverzüglich Bericht unter Mitteilung an die
 kantonale Aufsichtsbehörde.
-
 Art. 108
 
 Übrige Kommissionen
@@ -1369,7 +1360,7 @@ Leitung der Kanzlei;
 
 Betreuung des Gemeindearchivs, wenn diese Aufgabe nicht vom administrativen Rat einer andern Mitarbeiterin
 oder einem andern Mitarbeiter übertragen wird.
-3 Der Landrat kann über die Wahlvoraussetzungen der Schreiberinnen und Schreiber Vorschriften erlassen.
+3 … 36
 
 Art. 112
 
@@ -1595,7 +1586,6 @@ Art. 125
 
 1 Der Einwohnerrat sowie der Gemeinderat können mit Ausnahme der Fälle von Art. 121 Gegenanträge ausarbeiten
 und diese zusammen mit den Anträgen zur Urnenabstimmung bringen.
-
 2 Gegenanträge haben die Erfordernisse gemäss Art. 65 zu erfüllen.
 3 Für die Zulässigkeit und die Veröffentlichung gelten die Vorschriften der Art. 124 und 68.
 
@@ -1627,8 +1617,8 @@ Wahl
 
 1 Die Mitglieder des Regierungsrates sowie des Gemeinderates dürfen dem Einwohnerrat nicht angehören.
 2 Im übrigen sind die Bestimmungen des Behördengesetzes 5 über die Wahlvoraussetzungen bei der Wahl des
-Einwohnerrates anzuwenden.
 
+Einwohnerrates anzuwenden.
 Art. 130
 
 2. Verhältniswahl
@@ -1793,7 +1783,6 @@ Art. 137
 
 1 Die Sitzungen des Einwohnerrates sind im Rahmen der Gesetzgebung öffentlich.
 2 Der Einwohnerrat kann die Durchführung der geheimen Verhandlung beschliessen, wenn dies im Interesse der
-
 öffentlichen Ordnung oder aus andern wichtigen Gründen als geboten erscheint; über den Antrag auf Durchführung der
 geheimen Verhandlung wird unter Ausschluss der Öffentlichkeit beraten und abgestimmt.
 3 Bild- und Tonaufnahmen dürfen nur gemacht werden, wenn es durch den Einwohnerrat bewilligt wird.
@@ -1803,7 +1792,7 @@ Art. 138
 
 Weitere Vorschriften
 
-1 Der Landrat kann auf dem Verordnungsweg über den Einwohnerrat weitere Vorschriften erlassen.
+1 … 36
 2 Der Einwohnerrat kann im Rahmen der Gesetzgebung durch Verordnung die Organisation und das Verfahren des
 Einwohnerrates ordnen.
 
@@ -1877,14 +1866,14 @@ zustande, entscheidet der Regierungsrat.
 Art. 145
 
 Austritt
-
 1. Grundsatz
+
 1 Der Austritt einer Gemeinde aus einem Gemeindeverband ist zulässig, wenn die Fortführung des Verbandes unter
 den verbleibenden Gemeinden nicht übermässig erschwert wird und die Verbandsaufgaben für die austretende
 Gemeinde hinfällig geworden sind oder ebenso zweckmässig ausserhalb des Verbandes erfüllt werden können.
 2 Der Austritt muss vom zuständigen Gemeindeorgan beschlossen werden und bedarf der Genehmigung des
-Regierungsrates, der vor der Beschlussfassung Gemeindeverband und Gemeinde anzuhören hat.
 
+Regierungsrates, der vor der Beschlussfassung Gemeindeverband und Gemeinde anzuhören hat.
 Art. 146
 
 2. Einschränkungen
@@ -2124,10 +2113,11 @@ müssen;
 die Wahl der Angestellten des Verbandes, sofern nicht durch die Statuten oder Beschluss der
 Delegiertenversammlung der Vorstand dafür zuständig erklärt wird;
 
-6.
+6. 36
 
-die Beschlussfassung über den nachträglichen Beitritt von Gemeinden gemäss Art. 143 und 144, über Änderungen
-der Statuten im Rahmen von Art. 154 sowie über die Auflösung des Gemeindeverbandes im Rahmen von Art. 149;
+die Beschlussfassung über den nachträglichen Beitritt von Gemeinden gemäss Art. 143 und 144, über
+Änderungen der Statuten im Rahmen von Art. 157 sowie über die Auflösung des Gemeindeverbandes im Rahmen
+von Art. 149;
 
 7.
 
@@ -2180,7 +2170,6 @@ wenn es vom Vorstand oder vom administrativen Rat einer Verbandsgemeinde verlang
 3.
 
 wenn es ein Viertel der Mitglieder unter Nennung der zu behandelnden Gegenstände schriftlich verlangt.
-
 3 Der Sitzungstag wird in allen Fällen durch den Präsidenten festgelegt.
 
 Art. 163
@@ -2260,15 +2249,84 @@ D.
 
 Finanzielle Bestimmungen
 
-Art. 168 –174
+Art. 168
+
+Mittelbeschaffung
+1. Grundsatz 36
+
+Die zur Erfüllung des Verbandszweckes erforderlichen Mittel werden aufgebracht durch:
+1.
+
+Leistungen der angeschlossenen Gemeinden gemäss den in den Statuten festgesetzten Grundsätzen;
+
+2.
+
+Gebühren und Beiträge der Begünstigten;
+
+3.
+
+Leistungen des Bundes, des Kantons und Dritter;
+
+4.
+
+Erträge des Verbandsvermögens.
+
+Art. 169
+
+2. Leistungen der Gemeinden
+a) Anlagekosten 36
+
+1 Erfordert der Verbandszweck die Errichtung oder die Erweiterung einer öffentlichen Anstalt, sind die Anteile der
+
+angeschlossenen Gemeinden an den Anlagekosten durch die zuständigen Organe der Gemeinden zu beschliessen.
+2 Verweigert eine Gemeinde die Leistung ihres Kostenanteils, entscheidet der Regierungsrat darüber, ob die
+Gemeinde ihren Anteil zwangsweise zu leisten oder aus dem Gemeindeverband auszutreten hat.
+
+Art. 170
+
+b) Betriebskosten 36
+
+1 Der Vorstand erhebt nach Massgabe der Statuten Betriebsbeiträge von den Verbandsgemeinden, soweit der
+Gemeindeverband seine Ausgaben nicht aus anderen Einnahmen decken kann.
+2 Die Gemeinden sind verpflichtet, die vom Gemeindeverband festgelegten Beiträge zu leisten.
+
+Art. 171
+
+3. Gebühren und Beiträge 36
+
+1 Der Gemeindeverband kann für die beanspruchten Leistungen Gebühren erheben.
+2 Weitere natürliche und juristische Personen, denen die vom Gemeindeverband ausgeübte Tätigkeit wirtschaftliche
+Vorteile bringt, können zu angemessenen Beitragsleistungen herangezogen werden.
+3 Der Gemeindeverband kann im Rahmen der Statuten über die Gebühren und Beiträge der Begünstigten in einem
+Reglement nähere Bestimmungen erlassen.
+
+Art. 172
+
+Liquidation 36
+
+1 Bei der Auflösung des Gemeindeverbandes wird dessen Vermögen liquidiert.
+2 Ein nach erfolgter Tilgung aller Verbindlichkeiten verbleibender Überschuss wird an die angeschlossenen Gemeinden
+nach Massgabe ihrer statutengemässen Kostenanteile verteilt.
+
+Art. 173
+
+Schuldenhaftung 36
+
+1 Für die Verbindlichkeiten eines Gemeindeverbandes haftet in erster Linie dieser selbst.
+2 Die angeschlossenen Gemeinden haften subsidiär nach Massgabe ihrer statutengemässen Kostenanteile; den
+Gläubigern des Gemeindeverbandes gegenüber haften die Verbandsgemeinden solidarisch für die zur Zeit der
+Auflösung bestehenden Verbandsschulden.
+3 Für austretende Gemeinden dauert diese Haftung noch während des ganzen dem Austritt folgenden Kalenderjahres.
+
+Art. 174
 IV.
+
+… 34
 
 FINANZHAUSHALT DER GEMEINDEN
 
 Art. 175 –202
 V.
-
-… 34
 
 … 34
 
@@ -2281,8 +2339,8 @@ Allgemein
 1 Die Gemeinden und Gemeindeverbände stehen im Rahmen der Gesetzgebung unter der Aufsicht des Kantons; sie
 haben den Anordnungen der Aufsichtsbehörde Folge zu leisten.
 2 Aufsichtsbehörde ist der Regierungsrat; dieser kann seine Aufsichtsbefugnisse, mit Ausnahme der Beschränkung
-
 oder Aufhebung der Selbstverwaltung, ganz oder teilweise einzelnen Direktionen übertragen.
+
 Art. 204
 
 Umfang der Aufsicht 21
@@ -2291,6 +2349,8 @@ Umfang der Aufsicht 21
 1 Der Genehmigung des Regierungsrates bedürfen zu ihrer Gültigkeit:
 
 1. 26
+
+2.
 
 Erlass oder Änderung:
 a)
@@ -2304,8 +2364,6 @@ der Statuten und Reglemente der Gemeindeverbände;
 c)
 
 der Verordnungen und Reglemente der Gemeinden;
-
-2.
 
 Beschlüsse über die Änderung der Gemeindegrenzen gemäss Art. 11 Abs. 2;
 
@@ -2372,7 +2430,6 @@ Art. 208
 2. Disziplinarstrafe
 
 Der Regierungsrat kann Behördenmitglieder und Beamte, die Aufforderungen der Aufsichtsbehörde missachten, gemäss
-
 den Bestimmungen des Behördengesetzes 5 beziehungsweise des Beamtengesetzes 6 mit einer Disziplinarstrafe
 belegen.
 Art. 209
@@ -2382,8 +2439,8 @@ Art. 209
 1 Mitglieder von Behörden sowie Beamte können unabhängig von Art. 208 aus wichtigen Gründen, namentlich wegen
 Untauglichkeit zur Amtsausübung, durch den Regierungsrat ihres Amtes enthoben werden.
 2 Die Bestimmungen des Behördengesetzes 5 beziehungsweise des Beamtengesetzes 6 sind sinngemäss
-anzuwenden.
 
+anzuwenden.
 Art. 210
 
 4. Strafverfahren
@@ -2567,6 +2624,7 @@ Beschwerdeschrift
 1 Beschwerden im Sinne der Art. 212 bis 215, Art. 219 und Art. 220 sind schriftlich im Doppel bei der
 Beschwerdeinstanz einzureichen.
 2 Die Beschwerdeschrift muss einen Antrag sowie eine Begründung enthalten; die angefochtenen Verfügungen,
+
 Entscheide oder Beschlüsse sind anzugeben und allfällige Beweismittel sind zu bezeichnen und soweit möglich
 beizulegen.
 3 Genügt die Beschwerdefrist diesen Anforderungen nicht, ist eine angemessene Frist zur Behebung der Mängel
@@ -2651,6 +2709,7 @@ Art. 235
 3. Behördengesetz
 
 Das Behördengesetz vom 25. April 1971 5 wird in Art. 35 wie folgt geändert und ergänzt: …
+
 Art. 236
 
 4. Beamtengesetz
@@ -2658,9 +2717,9 @@ Art. 236
 Das Beamtengesetz vom 26. April 1970 6 lautet in Art. 72 neu, wie folgt: …
 Art. 237
 
-Vollzug
+Vollzug 36
 
-Der Landrat erlässt auf dem Verordnungswege die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen in einer Verordnung.
 Art. 238
 
 Rechtskraft
@@ -2813,3 +2872,7 @@ Fassung gemäss Landratsbeschluss vom 21. Oktober 2009, A 2009, 1853, A 2010, 71
 35
 
 Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
+
+36
+
+Fassung gemäss Landratsbeschluss vom 26. September 2012, A 2012, 1467, 1915; in Kraft seit 1. Januar 2013
