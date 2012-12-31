@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "641.711"
 title: "Ordonnance sur l'imposition à la source"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/49925/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/49927/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9428"
 format: "pdf"
 ---
@@ -25,9 +25,8 @@ d'application
 Article premier 1 La présente ordonnance détermine les modalités de
 perception de l'impôt à la source conformément aux articles 37b et 118 à 128
 LI.
-2
+2 L'impôt à la source se substitue à l'impôt cantonal, à l'impôt communal, à
 
-L'impôt à la source se substitue à l'impôt cantonal, à l'impôt communal, à
 l'impôt ecclésiastique et à l'impôt fédéral direct perçus selon la procédure
 ordinaire, sous réserve de l'article 14.
 Terminologie
@@ -59,9 +58,8 @@ périodiques.
 
 641.711
 
-2
+2 Sont ainsi imposées à la source selon le barème applicable de l'article 8,
 
-Sont ainsi imposées à la source selon le barème applicable de l'article 8,
 alinéa 1 :
 a) les indemnités en capital remplaçant des prestations périodiques, compte
 tenu des revenus de l'activité lucrative, au taux qui serait applicable si une
@@ -70,17 +68,15 @@ b) les allocations journalières et les autres revenus acquis en compensation
 versés par l'employeur, avec les revenus de l'activité lucrative;
 c) les allocations journalières et les autres revenus acquis en compensation
 versés directement par l'assureur à l'assuré, sous réserve de l'alinéa 3.
-3
+3 Les indemnités journalières et les autres revenus acquis en compensation
 
-Les indemnités journalières et les autres revenus acquis en compensation
 versés par l'assureur et qui ne sont pas calculés sur la base du salaire assuré
 ou qui peuvent être attribués en supplément d'un éventuel revenu de l'activité
 lucrative sont imposés à la source au même taux que les revenus découlant
 d'une activité accessoire (art. 8, al. 2).
-
 Autres revenus
 
-Art. 5 Les compléments de salaire, tels que le 13ème mois de salaire, bonus,
+Art. 5 Les compléments de salaire, tels que le 13 ème mois de salaire, bonus,
 actions et options de collaborateurs, sont imposables le mois durant lequel ils
 sont octroyés; le taux de l'impôt est celui correspondant à la totalité de la
 rémunération de la période concernée, y compris les compléments de salaire.
@@ -127,12 +123,10 @@ imposable au taux global de 9 %.
 
 Est déterminante pour la retenue de l'impôt, la situation personnelle et
 professionnelle au moment de son échéance.
-4
+4 Au surplus, les articles 38 et 217i, alinéa 3, LI s'appliquent.
 
 Etablissement
 des barèmes
-
-Au surplus, les articles 38 et 217i, alinéa 3, LI s'appliquent.
 
 Art. 9 1 A l'exception du barème D, les barèmes sont établis sur la base des
 revenus bruts mensuels réalisés par le contribuable.
@@ -193,7 +187,6 @@ de la prestation imposable.
 
 Le prélèvement doit être opéré sans tenir compte d'éventuelles
 contestations ou de saisies de salaire.
-
 SECTION 3 : Passage à l'imposition ordinaire ou à la source
 Principe
 
@@ -209,28 +202,21 @@ Art. 14 1 Les impôts perçus en cas de taxation ordinaire complémentaire (art.
 15), de rémunération étrangère (art. 16), de taxation ordinaire ultérieure (art.
 17 et ss) et d'obtention d'un permis d'établissement ou de mariage (art. 20)
 sont portés au compte ordinaire du contribuable.
-2
+2 Les quotités au sens des articles 2, alinéa 3, et 106 LI sont applicables.
 
 Taxation
 ordinaire
 complémentaire
 
-Les quotités au sens des articles 2, alinéa 3, et 106 LI sont applicables.
-
 Art. 15 1 Les personnes assujetties à l'impôt à la source sont imposables
 selon la procédure de taxation ordinaire sur leur revenu et leur fortune qui ne
 sont pas soumis à l'impôt à la source. L'article 11 LI s'applique par analogie à
 la détermination du taux de l'impôt.
-2
+2 Les gains de loterie sont imposables conformément à l'article 37a LI.
+3 Pour les revenus mentionnés aux alinéas 1 et 2, les personnes assujetties
 
-Les gains de loterie sont imposables conformément à l'article 37a LI.
-
-3
-
-Pour les revenus mentionnés aux alinéas 1 et 2, les personnes assujetties
 ont l'obligation de remettre une déclaration d'impôt dans le délai imparti par le
 Service des contributions.
-
 Taxation
 ordinaire en cas
 de rémunération
@@ -260,9 +246,8 @@ Le Service des contributions peut renoncer à l'imposition à la source et
 assujettir le contribuable au rôle ordinaire d'impôt si l'imposition à la source
 engendre une augmentation notable d'impôt par rapport à la taxation
 ordinaire.
-3
+3 En cas de non paiement de l'impôt ordinaire par le contribuable, le Service
 
-En cas de non paiement de l'impôt ordinaire par le contribuable, le Service
 des contributions peut renoncer à la procédure ordinaire et l'assujettir à
 nouveau à l'impôt à la source.
 4
@@ -276,9 +261,8 @@ revenu et quotité
 
 Art. 18 1 En cas de taxation ultérieure, la loi d'impôt s'applique à l'exclusion
 des dispositions relatives à l'imposition à la source.
-2
+2 En particulier, les quotités cantonale et communale sont celles arrêtées pour
 
-En particulier, les quotités cantonale et communale sont celles arrêtées pour
 l'année fiscale en cours (art. 2, al. 3, et 106, al. 1, LI).
 c) Imputation
 de l'impôt à la
@@ -321,15 +305,12 @@ source sur le revenu de leur activité, conformément aux dispositions
 applicables aux travailleurs étrangers domiciliés ou en séjour dans le canton.
 Les dispositions contraires des conventions de double imposition demeurent
 réservées.
-2
+2 Les travailleurs frontaliers franco-suisses sont soumis à l'Accord du 11 avril
 
-Les travailleurs frontaliers franco-suisses sont soumis à l'Accord du 11 avril
 1983 entre le Conseil fédéral suisse et le Gouvernement de la République
 française relatif à l'imposition des rémunérations des travailleurs frontaliers2).
+3 Les travailleurs domiciliés à l'étranger qui reçoivent un salaire ou d'autres
 
-3
-
-Les travailleurs domiciliés à l'étranger qui reçoivent un salaire ou d'autres
 rémunérations d'un employeur ayant son siège ou un établissement stable
 dans le canton, pour leur activité exercée dans le trafic international à bord
 d'un bateau, d'un aéronef ou d'un véhicule de transport routier, sont soumis à
@@ -344,20 +325,17 @@ exerçant une activité lucrative dans le canton sont égales aux revenus bruts,
 compris l'ensemble des revenus accessoires et des indemnités, déduction
 faite des frais d'acquisition du revenu directement liés à la manifestation,
 divisés par le nombre de jours de représentations ou de répétitions.
-2
+2 Les revenus et les indemnités qui ne sont pas versés aux artistes, sportifs
 
-Les revenus et les indemnités qui ne sont pas versés aux artistes, sportifs
 ou conférenciers exerçant une activité lucrative dans le canton, mais au tiers
 qui a organisé leurs activités sont imposables au même titre que ceux de
 l'alinéa 1. L'organisateur du spectacle est solidairement responsable du
 paiement de l'impôt.
-3
+3 Les prestations en nature sont évaluées selon les normes en vigueur en
 
-Les prestations en nature sont évaluées selon les normes en vigueur en
 matière fiscale.
-4
+4 Pour les groupes, on calcule la recette journalière moyenne par personne
 
-Pour les groupes, on calcule la recette journalière moyenne par personne
 pour fixer le taux de l'impôt si la part de chaque membre n'est pas connue ou
 difficile à déterminer.
 
@@ -365,10 +343,12 @@ difficile à déterminer.
 
 641.711
 
-5
+5 En lieu et place des frais d'acquisition effectifs, le montant forfaitaire de 20 %
 
-En lieu et place des frais d'acquisition effectifs, le montant forfaitaire de 20 %
 des revenus bruts peut être déduit.
+6 L'impôt n'est pas perçu lorsque les revenus bruts n'atteignent pas au total
+
+300 francs par débiteur de la prestation imposable. 3)
 Administrateur
 
 Art. 24 1 Les personnes domiciliées à l'étranger qui sont membres de
@@ -382,14 +362,21 @@ les indemnités fixes et autres rémunérations qui leur sont versés.
 
 Les revenus imposables des administrateurs sont les revenus bruts, y
 compris les allocations et les revenus accessoires.
+3
+
+L'impôt n'est pas perçu lorsque les revenus bruts imposables acquis au
+cours de l'année civile sont inférieurs à 300 francs.3)
 Créanciers
 hypothécaires
 
-Art. 25 Si elles sont domiciliées à l'étranger, les personnes titulaires ou
+Art. 25 1 Si elles sont domiciliées à l'étranger, les personnes titulaires ou
 usufruitières de créances garanties par un gage immobilier ou un
 nantissement sur un immeuble sis dans le canton sont soumises à l'impôt à la
 source sur les intérêts bruts qui leur sont versés.
+2
 
+L'impôt n'est pas perçu lorsque les revenus bruts imposables acquis au
+cours de l'année civile sont inférieurs à 300 francs.3)
 Bénéficiaires de
 rentes domiciliés
 à l'étranger
@@ -397,22 +384,28 @@ rentes domiciliés
 Art. 26 1 Les rentes versées à des personnes domiciliées à l'étranger au
 sens de l'article 122, alinéa 1, lettres f et fbis, LI sont soumises à l'impôt à la
 source.
-2
+2 Lorsque le droit d'imposer appartient à l'autre Etat contractant, l'impôt à la
 
-Lorsque le droit d'imposer appartient à l'autre Etat contractant, l'impôt à la
 source n'est pas prélevé si le débiteur de la prestation imposable fournit au
 Service des contributions une attestation de domicile et une attestation
 d'imposition de l'intégralité de la prestation versée.
-3
+3 Le débiteur de la prestation imposable vérifie que les conditions de la non-
 
-Le débiteur de la prestation imposable vérifie que les conditions de la nonimposition dans le Canton sont toujours réunies.
+imposition dans le Canton sont toujours réunies.
+
+7
+
+641.711
+
+3bis L'impôt n'est pas perçu lorsque les rentes n'atteignent pas 1 000 francs
+
+par année civile.3)
 4
 
 Si l'impôt à la source a été prélevé et qu'il doit être remboursé, le
 remboursement s'effectue sans intérêt.
-5
+5 Les dispositions contraires des conventions de double imposition demeurent
 
-Les dispositions contraires des conventions de double imposition demeurent
 réservées.
 Bénéficiaires de
 prestations en
@@ -421,24 +414,16 @@ capital domiciliés
 
 Art. 27 1 Les prestations en capital visées à l'article 122, alinéa 1, lettres f et
 fbis, LI sont soumises à l'impôt à la source.
-
-7
-
-641.711
-
 2
 
 L'impôt à la source prélevé sera remboursé sans intérêt lorsque le
 bénéficiaire de la prestation en capital :
-
 a) en fait la demande dans les trois ans dès l'échéance de la prestation, et
 b) joint à sa demande une attestation de l'autorité fiscale compétente de
 l'autre Etat contractant, certifiant qu'elle a connaissance du versement.
-3
+3 Les dispositions contraires des conventions de double imposition demeurent
 
-Les dispositions contraires des conventions de double imposition demeurent
 réservées.
-
 Prestations
 versées à un
 tiers
@@ -456,17 +441,6 @@ a) Devoir
 d'information
 
 Art. 29 Le débiteur de la prestation imposable est tenu :
-
-b) Obligation de
-perception et de
-versement de
-l'impôt à la
-source
-
-Art. 30 1 Le débiteur de la prestation imposable a l'obligation de prendre
-toutes les mesures nécessaires à une perception correcte de l'impôt,
-notamment :
-
 a) d'annoncer sur la formule officielle T-503 au Service des contributions et à
 la commune de séjour dans les cinq jours à compter de l'engagement, tout
 travailleur étranger occupé chez lui à titre principal ou accessoire ainsi que
@@ -481,6 +455,19 @@ c) de délivrer à chaque employé la notice pour les travailleurs étrangers;
 d) d'annoncer d'office chaque année au Service des contributions les
 contribuables relevant de la taxation ordinaire ultérieure.
 
+8
+
+641.711
+
+b) Obligation de
+perception et de
+versement de
+l'impôt à la
+source
+
+Art. 30 1 Le débiteur de la prestation imposable a l'obligation de prendre
+toutes les mesures nécessaires à une perception correcte de l'impôt,
+notamment :
 a) de retenir, à l'échéance, l'impôt dû sur les prestations en espèces et sur
 les autres prestations, notamment sur les revenus en nature et sur les
 pourboires;
@@ -488,10 +475,6 @@ b) de retenir l'impôt lorsque le contribuable est assujetti dans un autre
 canton;
 c) de délivrer au contribuable une attestation ou un décompte indiquant le
 montant de l'impôt retenu;
-
-8
-
-641.711
 d) de procéder à un décompte et à un versement périodique des impôts au
 Service des contributions.
 2
@@ -527,9 +510,7 @@ séjour
 Art. 33 1 La commune de domicile ou de séjour d'un travailleur étranger
 imposé à la source annonce sans délai au Service des contributions chaque
 mutation qui le concerne.
-2
-
-L'annonce se fait au moyen du formulaire Avis 119 – IAS.
+2 L'annonce se fait au moyen du formulaire Avis 119 – IAS.
 
 CHAPITRE V : Relations intercantonales
 Contribuables
@@ -539,23 +520,21 @@ canton
 Art. 34 Lorsque le contribuable n'est pas assujetti dans le Canton, le Service
 des contributions verse les impôts encaissés à l'autorité fiscale compétente.
 
+9
+
+641.711
+
 Débiteurs
 domiciliés hors
 canton
 
 Art. 35 1 L'obligation du débiteur de retenir l'impôt à la source est régie par
 l'article 127, alinéa 3, LI.
-2
+2 Le débiteur de la prestation imposable qui a son siège ou son établissement
 
-Le débiteur de la prestation imposable qui a son siège ou son établissement
 stable hors canton peut retenir l'impôt à la source en appliquant les barèmes
 de l'article 8 et verser la retenue directement au Service des contributions, si
 le contribuable est domicilié ou en séjour dans le canton du Jura.
-
-9
-
-641.711
-
 CHAPITRE VI : Procédure
 Autorité
 compétente
@@ -576,22 +555,17 @@ Décompte
 Art. 38 1 Pour permettre au débiteur de la prestation imposable de satisfaire
 à ses obligations, le Service des contributions met à sa disposition un
 formulaire de décompte de l'impôt à la source.
-2
+2 Le formulaire de décompte doit être retourné au Service des contributions
 
-Le formulaire de décompte doit être retourné au Service des contributions
 dans le délai de paiement des retenues d'impôt, au sens de l'article 40.
+Décisions
 
-Caractère
-définitif du
-décompte
+Art. 394) 1 Si le décompte fait l'objet de corrections, le Service des
+contributions rend une décision de taxation.
+2 Si l'impôt dû par le débiteur de la prestation imposable n'est pas versé après
 
-Art. 39 1 Le décompte au sens de l'article 38 validé par le Service des
-contributions constitue une décision de taxation définitive.
-2
-
-En cas de correction du décompte, le Service des contributions rend une
+sommation au Service des contributions, le décompte fait l'objet d'une
 décision de taxation.
-
 Exigibilité et délai
 de paiement
 
@@ -600,22 +574,19 @@ mentionnés aux articles 118 et 122, alinéa 1, lettres a, f, fbis et g, LI pour
 prestations périodiques de prévoyance, sont exigibles trimestriellement aux
 31 mars, 30 juin, 30 septembre et 31 décembre. Lorsque les circonstances le
 justifient, le Service des contributions peut fixer d'autres échéances.
-2
-
-Les retenues d'impôt prélevées auprès des contribuables mentionnés aux
-articles 122, alinéa 1, lettres b, c, d, e, f et fbis, LI pour les prestations de
-prévoyance en capital sont exigibles au jour du versement de la prestation.
-
-3
-
-Le délai de versement au Service des contributions des retenues d'impôt est
-de dix jours après leur exigibilité. Lorsque les circonstances le justifient, le
-Service des contributions peut prolonger le délai de paiement.
 
 10
 
 641.711
 
+2 Les retenues d'impôt prélevées auprès des contribuables mentionnés aux
+
+articles 122, alinéa 1, lettres b, c, d, e, f et fbis, LI pour les prestations de
+prévoyance en capital sont exigibles au jour du versement de la prestation.
+3 Le délai de versement au Service des contributions des retenues d'impôt est
+
+de dix jours après leur exigibilité. Lorsque les circonstances le justifient, le
+Service des contributions peut prolonger le délai de paiement.
 Intérêts
 moratoire et
 rémunératoire
@@ -627,18 +598,14 @@ paiement fixé à l'article 40, portent intérêt dès la fin de ce délai.
 Les impôts perçus en trop, à l'exclusion de l'article 44, bénéficient d'un
 intérêt rémunératoire dès le jour de leur paiement, mais au plus tôt dès
 l'expiration du délai de paiement fixé par l'article 40.
-3
+3 Les taux sont déterminés conformément à l'article 181a LI.
 
 Commission de
 perception
 
-Les taux sont déterminés conformément à l'article 181a LI.
-
 Art. 42 1 Pour sa collaboration, le débiteur de la prestation imposable reçoit
 une commission de perception de 3 %.
-2
-
-Le Service des contributions supprime la commission de perception lorsque :
+2 Le Service des contributions supprime la commission de perception lorsque :
 
 a) après rappel, le débiteur de la prestation imposable ne remet par les
 formulaires de décompte;
@@ -652,9 +619,7 @@ a) le débiteur de la prestation imposable ne remet pas les formulaires de
 décompte;
 b) lorsque les éléments imposables ne peuvent être déterminés avec toute la
 précision voulue faute de données suffisantes.
-2
-
-Au surplus, les articles 139 et 157, alinéa 3, LI s'appliquent.
+2 Au surplus, les articles 139 et 157, alinéa 3, LI s'appliquent.
 
 CHAPITRE VIII : Restitution
 Remboursement
@@ -664,38 +629,30 @@ Art. 44 1 Si le contribuable conteste son imposition à la source ou prouve
 dans le cadre de l'article 156b LI que, par suite de l'application d'un barème
 inadéquat ou d'une application inexacte du barème, le prélèvement à la
 source des impôts est trop élevé, l'excédent lui sera remboursé, sans intérêt.
-2
-
-Le droit au remboursement de l'impôt doit être exercé par écrit et motivé
-auprès de l'autorité fiscale jusqu'au 31 mars de l'année suivante.
-3
-
-La procédure est réglée conformément à l'article 156d LI.
-
 11
 
 641.711
+
+2 Le droit au remboursement de l'impôt doit être exercé par écrit et motivé
+
+auprès de l'autorité fiscale jusqu'au 31 mars de l'année suivante.
+3 La procédure est réglée conformément à l'article 156d LI.
 
 Restitution de
 l'impôt
 
 Art. 45 1 Le contribuable peut demander la restitution d'un impôt qu'il a payé
 par erreur, qu'il ne devait pas ou ne devait qu'en partie.
-2
+2 Les montants
 
-Les montants d'impôts restitués plus de trente jours après leur paiement
+d'impôts restitués plus de trente jours après leur paiement
 portent intérêt au taux fixé par le Gouvernement dès la date de leur paiement.
+3 La demande en restitution doit être adressée au Service des contributions
 
-3
-
-La demande en restitution doit être adressée au Service des contributions
 dans les cinq ans suivant la date du paiement.
+4 Le rejet de la demande en restitution ouvre les mêmes voies de droit qu'une
 
-4
-
-Le rejet de la demande en restitution ouvre les mêmes voies de droit qu'une
 décision de taxation.
-
 CHAPITRE IX : Procédure simplifiée selon l'art. 37b LI
 Droit applicable
 
@@ -717,13 +674,12 @@ l'employeur
 Art. 48 1 Les dispositions du règlement du 31 octobre 1947 sur l'assurancevieillesse et survivants relatives à la procédure simplifiée s'appliquent par
 analogie au décompte et au versement de l'impôt à la source à la caisse de
 compensation AVS.
-2
+2 Si,
 
-Si, après sommation de la caisse de compensation AVS, l'employeur ne
+après sommation de la caisse de compensation AVS, l'employeur ne
 verse pas l'impôt, celle-ci transmet les informations utiles à l'autorité fiscale du
 canton dans lequel l'employeur a son siège ou son domicile. Le Service des
 contributions procède alors à la taxation conformément à la LI.
-
 Versement de
 l'impôt à la
 source aux
@@ -743,17 +699,14 @@ Attribution
 Art. 50 1 Les impôts perçus à la source sont attribués aux communes sur la
 base de la moyenne communale pondérée conformément à l'article 11, lettre
 b.
-2
+2 Les impôts perçus à la source sont attribués aux paroisses sur la base de la
 
-Les impôts perçus à la source sont attribués aux paroisses sur la base de la
 moyenne paroissiale pondérée conformément à l'article 11, lettre c.
-3
+3 Le
 
-Le Service des contributions établit à l'intention de la commune et de la
+Service des contributions établit à l'intention de la commune et de la
 paroisse un décompte de leur part respective.
-4
-
-La part non réclamée de l'impôt paroissial est dévolue à l'Etat.
+4 La part non réclamée de l'impôt paroissial est dévolue à l'Etat.
 
 Répartition
 
@@ -799,8 +752,15 @@ Le chancelier : Sigismond Jacquod
 
 1)
 2)
+3)
+
+4)
 
 RSJU 641.11
 RSJU 649.751
+Introduit par le ch. I de l'ordonnance du 26 février 2013, en vigueur depuis le 1 er janvier
+2013
+Nouvelle teneur selon le ch. I de l'ordonnance du 26 février 2013, en vigueur depuis le
+1er janvier 2013
 
 14
