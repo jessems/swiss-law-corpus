@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "658.51"
 title: "LOI d'application de la législation fédérale sur la taxe d'exemption de l'obligation de servir"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c50c9b54-cc0a-4f4e-8622-712698f411ca/html"
+version: "2013-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/658.51?id=65f840a2-3412-49a2-a059-967c69ca0a2f"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18498"
 format: "portal-html"
 ---
@@ -31,7 +31,7 @@ décrète
 
 ###### Art. 1 Autorité cantonale de surveillance
 
-<sup>1</sup> Le Département de la sécurité et de l'environnement (abrégé DSE) surveille toutes les opérations relatives à la taxe d'exemption de l'obligation de servir.
+<sup>1</sup> Le Département de la sécurité et de l'environnement (abrégé DSE)[^3] surveille toutes les opérations relatives à la taxe d'exemption de l'obligation de servir.
 
 ###### Art. 2 Administration cantonale de la taxe d'exemption de l'obligation de servir
 
@@ -73,13 +73,13 @@ décrète
 
 # Chapitre V Réclamation, recours et sanctions
 
-###### Art. 9 Réclamation[^3]
+###### Art. 9 Réclamation[^4]
 
-<sup>1</sup> La décision de taxation peut faire l'objet d'une réclamation. La loi sur la procédure administrative[^4] est applicable.
+<sup>1</sup> La décision de taxation peut faire l'objet d'une réclamation. La loi sur la procédure administrative[^5] est applicable.
 
-###### Art. 10 Recours[^5]
+###### Art. 10 Recours[^6]
 
-<sup>1</sup> La loi sur la procédure administrative[^4] est applicable aux recours contre les décisions sur réclamation rendues par le Service de la sécurité civile et militaire, bureau de la taxe d'exemption de l'obligation de servir.
+<sup>1</sup> La loi sur la procédure administrative[^5] est applicable aux recours contre les décisions sur réclamation rendues par le Service de la sécurité civile et militaire, bureau de la taxe d'exemption de l'obligation de servir.
 
 <sup>2</sup> …
 
@@ -93,11 +93,11 @@ décrète
 
 <sup>2</sup> Il est également compétent pour prononcer les amendes en cas de soustraction de la taxe (art. 41 LTEO), en cas d'inobservation de prescriptions d'ordre (art. 43 LTEO) et de fraude en matière de taxe et de non-paiement de la taxe lorsqu'il estime que les conditions requises pour prononcer une peine privative de liberté ne sont pas remplies (art. 44, al. 2, LTEO).
 
-###### Art. 12[^6]
+###### Art. 12[^7]
 
-<sup>1</sup> Lorsque les conditions d'une peine privative de liberté paraissent remplies, le Service de la sécurité civile et militaire, par son bureau de la taxe d'exemption de l'obligation de servir, dénonce le cas au juge d'instruction cantonal (art. 44 LTEO[^1] ).
+<sup>1</sup> Lorsque les conditions d'une peine privative de liberté paraissent remplies, le Service de la sécurité civile et militaire, par son bureau de la taxe d'exemption de l'obligation de servir, dénonce le cas au Ministère public central (art. 44 LTEO[^1] ).
 
-<sup>2</sup> Il transmet également le dossier au juge d'instruction cantonal lorsque l'assujetti qui a fait l'objet d'un prononcé administratif demande à être jugé par un tribunal (art. 44 LTEO). Pour les assujettis à la taxe domiciliés dans le canton, le for est au domicile de l'assujetti ; pour les assujettis absents du canton, le for est à Lausanne.
+<sup>2</sup> Il transmet également le dossier au Ministère public central lorsque l'assujetti qui a fait l'objet d'un prononcé administratif demande à être jugé par un tribunal (art. 44 LTEO). Pour les assujettis à la taxe domiciliés dans le canton, le for est au domicile de l'assujetti pour les assujettis absents du canton, le for est à Lausanne.
 
 # Chapitre VI Dispositions finales
 
@@ -111,8 +111,8 @@ décrète
 
 [^1]: Loi fédérale du 12.06.1959 sur la taxe d'exemption de l'obligation de servir (RS 661)
 [^2]: Loi fédérale du 06.10.1995 sur le service civil (RS 824.0)
-[^3]: Historique: Modif. 2 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
-[^4]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^5]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 1,4; entrée en vigueur au 01.01.2008) / Modif. 2 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2-4; entrée en vigueur au 01.01.2009)
-[^6]: Historique: Modif. 3 du 29.01.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2013)
-[^7]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Historique: Modif. 2 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
+[^5]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^6]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 1,4; entrée en vigueur au 01.01.2008) / Modif. 2 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2-4; entrée en vigueur au 01.01.2009)
+[^7]: Historique: Modif. 3 du 29.01.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2013)
