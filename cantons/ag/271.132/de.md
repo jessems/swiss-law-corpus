@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "271.132"
 title: "Verordnung über die Rechtspflege in Unfallversicherungssachen"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/271.132/versions/567/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/271.132/versions/1551/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/82"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Rechtspflege in Unfallversicherungssachen
 
-Vom 14.05.1984 (Stand 01.01.2009)
+Vom 14.05.1984 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1 \*
 
-<sup>1</sup> Das Schiedsgericht nach Art. 57 UVG besteht aus der Präsidentin oder dem Präsidenten des kantonalen Versicherungsgerichts (Vorsitz) und zwei oder vier Mitgliedern, die vom Regierungsrat von Fall zu Fall nach Anhören der Beteiligten paritätisch bestellt werden.
+<sup>1</sup> Das Schiedsgericht nach Art. 57 UVG besteht aus einem Mitglied des kantonalen Versicherungsgerichts (Vorsitz) und zwei oder vier Mitgliedern, die vom Regierungsrat von Fall zu Fall nach Anhören der Beteiligten paritätisch bestellt werden. \*
 
 <sup>2</sup> Eine Obergerichtsschreiberin oder ein Obergerichtsschreiber erledigt die Gerichtsschreiberarbeiten; die Obergerichtskanzlei besorgt die Kanzleigeschäfte.
 
@@ -54,6 +54,7 @@ Bd. 11 S. 212
 | 14.05.1984 | 14.05.1984 | Erlass | Erstfassung | Bd. 11 S. 212 |
 | 21.05.2008 | 01.01.2009 | Ingress | geändert | 2008 S. 455 |
 | 21.05.2008 | 01.01.2009 | § 1 | totalrevidiert | 2008 S. 455 |
+| 27.06.2012 | 01.01.2013 | § 1 Abs. 1 | geändert | 2012/5-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -62,5 +63,6 @@ Bd. 11 S. 212
 | Erlass | 14.05.1984 | 14.05.1984 | Erstfassung | Bd. 11 S. 212 |
 | Ingress | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 455 |
 | § 1 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 455 |
+| § 1 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 
 [^1]: SR 832.20
