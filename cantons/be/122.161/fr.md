@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.161"
 title: "Verordnung über Niederlassung und Aufenthalt der Schweizer"
 lang: "fr"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/129475/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/129481/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23044"
 format: "pdf"
 ---
@@ -32,51 +32,52 @@ Tenue du registre
 Doivent être inscrits dans le registre des habitants:
 a
 
-les données indiquées à l’article 6 de la loi fédérale du 23 juin 2006 sur l’harmonisation des
-registres des habitants et d’autres registres officiels de personnes (loi sur l’harmonisation de
+les données indiquées à l'article 6 de la loi fédérale du 23 juin 2006 sur l'harmonisation des
+registres des habitants et d'autres registres officiels de personnes (loi sur l'harmonisation de
 registres, LHR) [RS 431.02]; [Teneur du 12. 3. 2008]
 
 b
 
-le numéro GCP de la Gestion centrale des personnes de l’administration cantonale, les numéros
+le numéro GCP de la Gestion centrale des personnes de l'administration cantonale, les numéros
 administratif et physique de logement conformément aux articles 14a et 15 de l'ordonnance du
 12 mars 2008 sur l'harmonisation des registres officiels (OReg) [RSB 152.051], la langue de
-correspondance, la date de l’annonce, la nature des pièces d’identité déposées et de l’attestation
+correspondance, la date de l'annonce, la nature des pièces d'identité déposées et de l'attestation
 délivrée; [Teneur du 1. 7. 2009]
 
 c
 
 les éléments de l'état civil des enfants mineurs dont les parents sont mariés ensemble, selon le
-certificat de famille ou le livret de famille des parents; [Anciennes lettres b à d]
+certificat de famille ou le livret de famille des parents; [Ancienne lettre b]
 
 d
 
-s'il s'agit de personnes sous tutelle, sous conseil légal ou sous curatelle, la date et les motifs de
-la décision et de sa mainlevée éventuelle, l'autorité compétente, le nom et l'adresse du tuteur, du
-conseil légal ou du curateur; [Anciennes lettres b à d]
+s'il s'agit de personnes sous curatelle de portée générale ou de mineurs sous tutelle, la date et
+les motifs de la mesure et de sa mainlevée éventuelle, l'autorité de protection de l'enfant et de
+l'adulte compétente, ainsi que le nom et l'adresse de la personne gérant la curatelle ou la tutelle;
+[Teneur du 24. 10. 2012]
 
 e
 
 lors du départ, la date de l'annonce du départ et de la restitution des pièces, le nouveau domicile.
-[Anciennes lettres b à d]
+[Ancienne lettre d]
 
 Art. 2a
 ... [Abrogé le 12. 3. 2008]
 Art. 3
 Communications d'office
-1 La commune [Teneur du 1. 7. 2009] communique à l’Office de l’information géographique de la Direction
+1 La commune [Teneur du 1. 7. 2009] communique à l'Office de l'information géographique de la Direction
 
-des travaux publics, des transports et de l’énergie les adresses qui lui ont été annoncées et qui ne se
+des travaux publics, des transports et de l'énergie les adresses qui lui ont été annoncées et qui ne se
 trouvent pas dans le registre des bâtiments et des logements. [Teneur du 12. 3. 2008]
-2 Dès qu'il a connaissance d'un cas de décès, la commune [Teneur du 1. 7. 2009] en donne
+2 Dès qu'elle a connaissance d'un cas de décès, la commune [Teneur du 1. 7. 2009] en donne
 
 communication immédiate à l'organe responsable des scellés et lui transmet une copie de l'avis de décès
 de l'office de l'état civil qui a enregistré l'événement. [Teneur du 27. 10. 2004]
 3 Le greffier communique au contrôle des habitants les interdictions de disposer des pièces d'identité
 
 ordonnées par le juge.
-Art. 3a
 
+Art. 3a
 ... [Abrogé le 12. 3. 2008]
 Art. 4 [Teneur du 12. 3. 2008]
 Formules
@@ -126,16 +127,15 @@ Personnes suivant une formation
 Les écoliers, personnes fréquentant des cours, volontaires, apprentis, étudiants, qui séjournent dans un
 lieu autre que celui où ils sont établis, s'annoncent quel que soit leur âge en déposant un certificat
 d'origine.
-Art. 7
-Personnes sous tutelle
-Les personnes sous tutelle déposent un certificat d'origine à leur nouveau lieu de domicile, jusqu'à ce que
-la tutelle ait été transférée.
+Art. 7 [Teneur du 24. 10. 2012]
+Personnes sous curatelle de portée générale [Teneur du 24. 10. 2012]
+Les personnes sous curatelle de portée générale déposent un certificat d'origine à leur nouveau lieu de
+domicile, jusqu'à ce que la curatelle de portée générale ait été transférée.
 Art. 8
 Pensionnaires de foyers et d'établissements
 1 Les malades, convalescents et infirmes qui séjournent dans un sanatorium, une clinique, un
 
 établissement analogue ou un foyer, sont dispensés de l'obligation de s'annoncer quelle que soit la durée
-
 de leur séjour, conformément à l'article 2 LES [RSB 122.11].
 2 Celui qui entend faire du foyer ou de l'établissement où il séjourne, le centre de son existence et de ses
 
@@ -208,10 +208,10 @@ d'émoluments) est abrogée.
 
 d'établissement et de séjour.
 Berne, 18 juin 1986
+
 Au nom du Conseil-exécutif,
 le président: Bärtschi
 le chancelier: Nuspliger
-
 Appendice
 18.6.1986 O
 BL 1986/233; en vigueur dès le 1. 7. 1986
@@ -229,3 +229,5 @@ ROB 04–90 (art. 25); O sur le service de l'état civil (O sur l'état civil, O
 ROB 08–40 (art. 36); O sur l'harmonisation des registres officiels (OReg); en vigueur dès le 1. 6. 2008
 1.7.2009 O
 ROB 09–81 (II.); O sur l'harmonisation des registres officiels (OReg); en vigueur dès le 1. 10. 2009
+24.10.2012 O
+ROB 12–97 (art. 15); O sur la protection de l'enfant et de l'adulte (OPEA); en vigueur dès le 1. 1. 2013
