@@ -1,682 +1,317 @@
 ---
 jurisdiction: "UR"
 number: "9.3431"
-title: "VERMESSUNGSVERORDNUNG"
+title: "Verordnung über Geoinformation"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/86662/de"
+version: "2013-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/9.3431/versions/709/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17615"
-format: "pdf"
+format: "lexwork"
 ---
 
 9.3431
-VERMESSUNGSVERORDNUNG
-(vom 27. September 1995 1 ; Stand am 1. Januar 2007)
+
+Verordnung<br>über Geoinformation
+
+(Kantonale Geoinformationsverordnung, kGeoIV)
+
+Vom 21.05.2012 (Stand 01.01.2013)
 
 Der Landrat des Kantons Uri,
-gestützt auf die Verordnung des Bundesrates vom 18. November 1992 über
-die amtliche Vermessung (VAV) 2 und auf Artikel 90 Absatz 2 der Kantonsverfassung 3 ,
+
+gestützt auf Artikel 46 Absatz 4 des Bundesgesetzes vom 5. Oktober 2007 über Geoinformation (GeoIG, SR 510.62) und auf Artikel 90 Absatz 2 der Verfassung des Kantons Uri (RB 1.1101),
+
 beschliesst:
-1. Kapitel:
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Gegenstand
 
-Gegenstand, Zweck und Begriffe (Art. 1 VAV)
+<sup>1</sup> Diese Verordnung vollzieht und ergänzt das Bundesgesetz über Geoinformation.
 
-1 Diese Verordnung schafft die Grundlage für ein umfassendes Landinfor-
+<sup>2</sup> Sie schafft die Grundlage für ein umfassendes Geoinformationssystems des Kantons Uri (GIS Uri).
 
-mationssystem des Kantons Uri (LIS Uri).
-2 Sie vollzieht und ergänzt das Bundesrecht über die amtliche Vermessung.
-3 Wo diese Verordnung Funktionen oder Personen bezeichnet, gilt sie für
+###### Artikel 2 Geltungsbereich
 
-beide Geschlechter.
-Artikel 2
+<sup>1</sup> Diese Verordnung gilt für:
 
-Amtliche Vermessung (Art. 5 und 10 VAV)
+- a) die Geobasisdaten des Bundesrechts, soweit für diese Daten der Kanton oder die Gemeinden zuständig sind
+- b) die Geobasisdaten des Kantons-, Gemeinde- und Korporationsrechts sowie andere Geodaten des Kantons, der Gemeinden und Korporationen
 
-1 Das Bundesrecht bestimmt den Mindestinhalt der amtlichen Vermessung.
-2 Als
+<sup>2</sup> Soweit diese Verordnung keine Bestimmungen enthält, gelten für Geobasisdaten und andere Geodaten des Kantons-, Gemeinde- und Korporationsrechts die Vorschriften der Bundesgesetzgebung über Geoinformation (SR 510.62, SR 510.620, SR 510.622.4) sinngemäss.
 
-kantonale Mehranforderungen werden folgende Informationen bestimmt:
-a) Ebene Raumplanung;
-b) Ebene Bodennutzung;
-c) öffentlichrechtliche Eigentumsbeschränkungen;
-d) Dienstbarkeitsgrenzen, sofern diese lagemässig eindeutig definiert sind.
-3 Der Regierungsrat kann im Rahmen der vom Landrat bewilligten Kredite
-mit einem Reglement weitere kantonale Mehranforderungen festlegen.
-4 Die zuständige Direktion 4 bezeichnet die Daten, die für die kantonalen
-Mehranforderungen erhoben werden müssen, deren Genauigkeit und Zuverlässigkeit sowie die weiteren Anforderungen.
-___________
-1
+# 2 Organisation
 
-AB vom 6. Oktober 1995
-SR 211.432.2
-3
-RB 1.1101
-4
-Justizdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-2
-
-1
-
-9.3431
-Artikel 3
-
-LIS Uri (Art. 1 Abs. 2 VAV)
+###### Artikel 3 Regierungsrat
 
-1 Das LIS Uri umfasst:
+<sup>1</sup> Der Regierungsrat übt die Aufsicht über den Vollzug des Geoinformationsrechts aus.
 
-a) den Grunddatensatz der amtlichen Vermessung nach dem Bundesrecht;
-b) die kantonalen Mehranforderungen;
-c) weitere Daten, wenn der Regierungsrat die Aufnahme ins LIS bewilligt
-und der Auftraggeber dem zustimmt.
-2 Mit der Bewilligung nach Absatz 1 Buchstabe c regelt der Regierungsrat
-die Struktur und die Nachführung der zu erfassenden Daten. Er kann diese
-Aufgabe der zuständigen Direktion 5 übertragen.
-Artikel 4
+###### Artikel 4 Zuständige Direktion
 
-Mittel
+<sup>1</sup> Die zuständige Direktion[^1] vollzieht alle dem Kanton nach dem Geoinformationsrecht zufallenden Aufgaben, soweit sie nicht einer anderen Instanz übertragen sind.
 
-Das LIS Uri wird mit den Mitteln der Informatik geführt.
-2. Kapitel:
+<sup>2</sup> Sie oder eine ihr zugeordnete verwaltungsinterne Kommission stellt die Koordination der GIS-Anwendungen der kantonalen Amtsstellen sicher.
 
-ORGANISATION
+###### Artikel 5 Fachstellen
 
-Artikel 5
+<sup>1</sup> Die Fachstellen des Kantons, der Gemeinden und Korporationen, die für den Sachbereich zuständig sind, gewährleisten die nachhaltige Verfügbarkeit ihrer Geobasisdaten im Rahmen des GIS Uri und des ÖREB-Katasters.
 
-Regierungsrat (Art. 42 und 43 VAV)
+<sup>2</sup> Sie stellen die erhobenen und nachgeführten Geobasisdaten in der vorgeschriebenen Form der Lisag AG zur Verfügung.
 
-1 Der Regierungsrat ist die administrative Aufsichtsbehörde über die amtli-
+###### Artikel 6 Kantonsgeometerin oder Kantonsgeometer
 
-che Vermessung.
-2 Er erfüllt die Aufgaben, die diese Verordnung ihm ausdrücklich überträgt.
+<sup>1</sup> Die Aufsicht über den Bestand des Vermessungswerks sowie über die Nachführung der amtlichen Vermessung obliegt der Kantonsgeometerin oder dem Kantonsgeometer.
 
-Artikel 6
+<sup>2</sup> Im Rahmen ihrer respektive seiner Aufgaben kann die Kantonsgeometerin oder der Kantonsgeometer fachtechnische Weisungen erlassen. Diese gelten für alle Personen und Organisationen, die Arbeiten im Zusammenhang mit der amtlichen Vermessung leisten, insbesondere auch für die Lisag AG.
 
-Zuständige Direktion (Art. 43 VAV)
+<sup>3</sup> Der Regierungsrat bezeichnet die Kantonsgeometerin oder den Kantonsgeometer. Zu diesem Zweck kann er mit dem Bund, mit anderen Kantonen oder mit Privaten entsprechende Vereinbarungen abschliessen und die damit verbundenen Ausgaben beschliessen.
 
-Die zuständige Direktion 6 erfüllt jene Aufgaben, die ihr diese Verordnung
-ausdrücklich überträgt.
-Artikel 7
+###### Artikel 7 Nachführungsgeometerin oder Nachführungsgeometer
 
-Kantonsgeometer (Art. 42 VAV)
+<sup>1</sup> Der Regierungsrat bezeichnet für das ganze Kantonsgebiet eine Nachführungsgeometerin oder einen Nachführungsgeometer.
 
-1 Der
+<sup>2</sup> Die Nachführungsgeometerin oder der Nachführungsgeometer hat die Bestandteile der amtlichen Vermessung laufend nachzuführen und die Ergebnisse der Nachführung der Lisag AG weiterzuleiten.
 
-Regierungsrat bestimmt den Kantonsgeometer. Zu diesem Zweck
-kann er mit dem Bund, mit anderen Kantonen oder mit Privaten entsprechende Vereinbarungen abschliessen.
-2 Der Kantonsgeometer ist die kantonale Fachstelle für das Vermessungswesen. Als kantonale Vermessungsaufsicht leitet, überwacht und verifiziert
-er die Arbeiten der amtlichen Vermessung. Er sorgt für die Koordination mit
-dem LIS Uri und mit anderen Vermessungsvorhaben.
-3 Im Rahmen seiner Aufgaben kann er fachtechnische Weisungen erlassen.
-Diese gelten für alle Personen und Organisationen, die Arbeiten im Zusammenhang mit der amtlichen Vermessung leisten, insbesondere auch für die
-Lisag.
-___________
-5
-6
+<sup>3</sup> Der Regierungsrat schreibt die Vergabe des Nachführungsauftrags öffentlich aus.
 
-Justizdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-Justizdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+<sup>4</sup> Er schliesst den Vertrag mit der Nachführungsgeometerin oder dem Nachführungsgeometer auf die Dauer von fünf Jahren ab. Er kann den Vertrag einmalig für fünf weitere Jahre ohne öffentliche Ausschreibung verlängern.
 
-2
+###### Artikel 8 Nomenklaturkommission
 
-9.3431
-Artikel 8
+<sup>1</sup> Die Nomenklaturkommission ist die Fachstelle des Kantons für geografische Namen der amtlichen Vermessung.
 
-Lisag
-a) Rechtsform, Organisation und Aufgaben
+<sup>2</sup> Der Regierungsrat regelt die Zusammensetzung und Aufgaben der Kommission.
 
-1 Die Lisag ist eine gemischtwirtschaftliche Aktiengesellschaft mit derzeiti-
+###### Artikel 9 Lisag AG
 
-gem Sitz in Altdorf. Der Kanton beteiligt sich mit einem namhaften Anteil an
-der Lisag. Der Landrat beschliesst die damit verbundenen Ausgaben endgültig.
-2 Der Regierungsrat verpflichtet die Lisag mit einem Vertrag:
-a) das LIS Uri im Rahmen dieser Verordnung aufzubauen, zu unterhalten
-und im Rahmen von Artikel 31 nachzuführen;
-b) die amtliche Vermessung gemäss dem Vermessungsprogramm durchzuführen, namentlich die Daten der amtlichen Vermessung nach den Bestimmungen des Bundesrechts und dieser Verordnung erstmalig zu erheben, zu erneuern, zu unterhalten und periodisch nachzuführen;
-c) die im Rahmen der laufenden Nachführung geänderten und ergänzten
-Daten vom Nachführungsgeometer zu übernehmen und in das LIS Uri
-einzugliedern;
-d) Einsicht in die Daten der amtlichen Vermessung und des LIS Uri zu gewähren sowie Auszüge und Auswertungen davon zu erstellen.
-3 Der Vertrag mit der Lisag hat namentlich sicherzustellen, dass die Lisag
-bei der Durchführung der amtlichen Vermessung die Vorschriften des Bundesrechts und dieser Verordnung beachtet. Insbesondere hat die Lisag sicherzustellen:
-a) dass Arbeiten im Bereich der Informationsebenen Fixpunkte, Liegenschaften, Nomenklatur und administrative und technische Einteilung sowie der Unterhalt der amtlichen Vermessung durch patentierte IngenieurGeometer erfolgen (Art. 44 Abs. 2 VAV);
-b) dass Vermarkungsarbeiten, Ersterhebungen, Erneuerungen sowie provisorische Numerisierungen auf dem Submissionsweg vergeben werden,
-wenn nicht wichtige Gründe dagegensprechen (Art. 45 VAV). Dabei ist
-die kantonale Submissionsverordnung 7 sinngemäss anzuwenden;
-c) dass die Urheberrechte und das Verfügungsrecht der Daten des LIS Uri
-dem Kanton zustehen;
-d) dass die fachtechnischen Weisungen des Kantonsgeometers beachtet
-werden;
-e) dass die amtliche Vermessungsschnittstelle sichergestellt ist (Art. 36
-Abs. 1 VAV).
-4 Soweit die übertragenen Aufgaben das erfordern, ist die Lisag befugt, hoheitlich zu handeln. Entsprechende Verfügungen der Lisag können mit Verwaltungsbeschwerde bei der zuständigen Direktion 8 angefochten werden.
-Deren Entscheid unterliegt direkt der Verwaltungsgerichtsbeschwerde an
-das Obergericht.
-___________
-7
-8
+<sup>1</sup> Die Lisag AG ist eine gemischtwirtschaftliche Aktiengesellschaft mit Sitz im Kanton Uri. Der Kanton beteiligt sich mit einem namhaften Anteil an der Lisag AG. Der Landrat beschliesst die mit der Beteiligung verbundenen Ausgaben endgültig.
 
-RB 3.3112
-Justizdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+<sup>2</sup> Der Regierungsrat verpflichtet die Lisag AG mit einer Leistungsvereinbarung:
 
-3
+- a) die amtliche Vermessung auf der Grundlage des Umsetzungsplans sowie der Programm- und Leistungsvereinbarungen des Kantons mit dem Bund durchzuführen
+- b) das GIS Uri zu betreiben und die vom Bundesrecht und dieser Verordnung vorgeschriebenen Geodienste anzubieten
+- c) den ÖREB-Kataster auf der Grundlage der Programm- und Leistungsvereinbarungen des Kantons mit dem Bund zu betreiben
+- d) die von den zuständigen Fachstellen und von der Nachführungsgeometerin oder dem Nachführungsgeometer erhobenen beziehungsweise nachgeführten Geobasisdaten zu übernehmen und ins GIS Uri einzugliedern
+- e) Einsicht in die Daten des GIS Uri und des ÖREB-Katasters zu gewähren sowie Auszüge zu erstellen
 
-9.3431
-5 Der Vertrag stellt sicher, dass die Gebühren, die die Lisag nach Artikel 37
+<sup>3</sup> Soweit die übertragenen Aufgaben das erfordern, ist die Lisag AG befugt, hoheitlich zu handeln. Entsprechende Verfügungen der Lisag AG können mit Verwaltungsbeschwerde bei der zuständigen Direktion5 angefochten werden. Deren Entscheid unterliegt direkt der Verwaltungsgerichtsbeschwerde an das Obergericht.
 
-erhebt, dem Kanton zufliessen oder mit der Entschädigung verrechnet werden, welche der Kanton der Lisag für ihre Leistungen zu bezahlen hat.
-Artikel 9
+<sup>4</sup> Im Übrigen bleibt die marktwirtschaftliche Tätigkeit der Lisag AG gewahrt.
 
-b) weitere Aufträge
+###### Artikel 10 Gemeinderat
 
-1 Der
+<sup>1</sup> Der Gemeinderat erfüllt die Aufgaben, die ihm diese Verordnung überträgt.
 
-Regierungsrat kann der Lisag im Rahmen der verfügbaren Kredite
-weitere Aufgaben übertragen und Aufträge erteilen.
-2 Im übrigen bleibt die marktwirtschaftliche Tätigkeit der Lisag gewahrt.
-Artikel 10
+<sup>2</sup> Er legt die Quartier- und Strassennamen sowie die Ortschaftsnamen innerhalb des Gemeindegebiets fest.
 
-Einwohnergemeinderat
+# 3 Geobasisdatenkatalog, Geoinformationssystem
 
-1 Der Einwohnergemeinderat ist die gemeindliche Vermessungsbehörde.
-2 Er erfüllt jene Aufgaben, die ihm diese Verordnung ausdrücklich überträgt.
+###### Artikel 11 Geobasisdatenkatalog
 
-3. Kapitel:
+<sup>1</sup> Der Regierungsrat bezeichnet in einem Katalog die Geobasisdaten des kantonalen Rechts.
 
-AMTLICHE VERMESSUNG UND LIS URI
+<sup>2</sup> Er bezeichnet auf Antrag der Gemeinden und Korporationen die Geobasisdaten des Gemeinde- und Korporationsrechts.
 
-1. Abschnitt:
+###### Artikel 12 Geoinformationssystem Uri
 
-Allgemeine Bestimmungen
+<sup>1</sup> Die Lisag AG führt zum Vollzug des Geoinformationsrechts das elektronische Geoinformationssystem Uri (GIS Uri).
 
-Artikel 11
+<sup>2</sup> Das GIS Uri umfasst für das Kantonsgebiet:
 
-Duldungspflicht der Grundeigentümer
+- a) die Geobasisdaten des Bundesrechts, bei denen das Bundesrecht die Zuständigkeit des Kantons vorsieht
+- b) die Geobasisdaten des Kantons-, Gemeinde- und Korporationsrechts gemäss Artikel 11
+- c) weitere Geodaten, die der Regierungsrat zum Inhalt des GIS Uri erklärt
 
-1 Die Grundeigentümer haben ihre Grundstücke vermarken und vermessen
+###### Artikel 13 Aufnahme von Geodaten ins GIS Uri
 
-zu lassen.
-2 Sie haben insbesondere:
+<sup>1</sup> Der Regierungsrat regelt:
 
-a) den Personen, die mit der Durchführung der Vermarkung und Vermessung beauftragt sind, nach vorgängiger Orientierung Zutritt zu ihrem
-Grundstück zu gewähren;
-b) durch Vermarkungs- und Vermessungsarbeiten verursachte, nicht vermeidbare Schäden entschädigungslos hinzunehmen;
-c) unentgeltlich zu dulden, dass Fixpunktzeichen und Grenzzeichen auf
-ihrem Grundstück errichtet und unterhalten werden und unverändert bestehen bleiben. Erhebliche dauernde Schädigungen werden nach den
-Grundsätzen des Enteignungsrechts vergütet.
-Artikel 12
+- a) die technischen Anforderungen für Geodaten, die ins GIS Uri aufgenommen werden
+- b) den Datenfluss zwischen den Fachstellen des Kantons, der Gemeinden und der Korporationen zur Lisag AG
 
-Vermessungsprogramm (Art. 3 und 21 VAV)
+###### Artikel 14 Geodatenmodelle
 
-1 Der Regierungsrat vereinbart mit dem Bund ein Jahresprogramm und ein
+<sup>1</sup> Für alle Geobasisdaten im GIS Uri hat die Lisag AG mit der zuständigen Fachstelle Geodatenmodelle zu erarbeiten, die der genauen technischen Beschreibung des Dateninhalts dienen.
 
-langfristiges Programm der Vermessungsvorhaben. Das langfristige Programm gilt als Absichtserklärung, das Jahresprogramm nur unter dem Vorbehalt der vom Landrat bewilligten Kredite.
-2 Diese Programme tragen den Anliegen der amtlichen Vermessung und
-den Bedürfnissen des LIS Uri Rechnung. Sie sind mit der Lisag abzusprechen.
-4
+<sup>2</sup> Für die in Artikel 12 Absatz 2 Buchstabe a bezeichneten Geobasisdaten des Bundesrechts gelten die vom Bund festgelegten Datenmodelle als minimale Modelle.
 
-9.3431
-Artikel 13
+<sup>3</sup> Der Regierungsrat erklärt das von der Lisag AG und der zuständigen Fachstelle erarbeitete Geodatenmodell als für das GIS Uri verbindlich.
 
-Plan für das Grundbuch (Art. 7 VAV)
+###### Artikel 15 Geodienste
 
-1 Der Inhalt des Planes für das Grundbuch ergibt sich aus dem Bundes-
+<sup>1</sup> Die Lisag AG betreibt für die Geobasisdaten und die anderen Geodaten des Kantons, der Gemeinden und Korporationen Geodienste zum Zweck der Nutzbarmachung und des Datenaustauschs zwischen Behörden und Dritten.
 
-recht.
-2 Zusätzlich zum Grunddatensatz sind auch die Dienstbarkeitsgrenzen dar-
+<sup>2</sup> Für die Geodienste gelten die Vorschriften des Bundesrechts sinngemäss auch für den Kanton, die Gemeinden und Korporationen.
 
-zustellen, sofern diese lagemässig eindeutig definiert sind.
-2. Abschnitt:
+###### Artikel 16 Öffentlichkeit
 
-Vermarkung
+<sup>1</sup> Die Geobasisdaten und die anderen Geodaten des Kantons und der Gemeinden sind grundsätzlich öffentlich zugänglich und können von jeder Person genutzt werden.
 
-Artikel 14
+<sup>2</sup> Der Zugang kann beschränkt werden, wenn öffentliche oder private Interessen entgegenstehen oder die öffentliche Sicherheit dies verlangt.
 
-Grundsatz (Art. 11 und 16 VAV)
+# 4 Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
 
-Die Grenzen der Liegenschaften und die Grenzen der selbständigen und
-dauernden Rechte, soweit letztere flächenmässig ausgeschieden werden
-können, sind in der Regel vor der Ersterhebung zu vermarken.
-Artikel 15
+###### Artikel 17 Zuständige Stelle
 
-Mitwirkungspflicht
+<sup>1</sup> Die Lisag AG führt den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREB-Kataster).
 
-Jeder Grundeigentümer und jeder Inhaber eines selbständigen und dauernden Rechts, das zu vermarken ist, ist verpflichtet, bei der Vermarkung mitzuwirken und die erforderlichen Auskünfte zu erteilen.
-Artikel 16
+###### Artikel 18 Anforderungen, Verfahren
 
-Grenzfeststellung (Art. 13 VAV)
+<sup>1</sup> Der Regierungsrat:
 
-1 Die Grenzen werden in Anwesenheit der betroffenen Eigentümer und, auf
+- a) legt fest, welche Geobasisdaten des Kantonsrechts Inhalt des ÖREB-Katasters sind
+- b) legt auf Antrag der Gemeinden und Korporationen fest, welche Geobasisdaten des Gemeinde- und Korporationsrechts Inhalt des ÖREB-Katasters sind
+- c) regelt das Verfahren zur Aufnahme und die Nachführung der Daten im ÖREB-Kataster
+- d) regelt die weiteren Anforderungen an den Datenfluss zwischen den Fachstellen und der Lisag AG
 
-Wunsch einer Partei, der Vertreter der betroffenen Gemeinden, durch den
-beauftragten patentierten Ingenieur-Geometer in der Regel an Ort und Stelle festgestellt. Die Beteiligten sind rechtzeitig und in der Regel schriftlich
-dazu einzuladen.
-2 Die Grenzen werden gestützt auf Pläne, Luftbilder oder andere geeignete
-Grundlagen festgestellt:
-a) in Landwirtschafts- und Forstwirtschaftsgebieten im Berggebiet gemäss
-Viehwirtschaftskataster, in Alp- und Weidegebieten sowie in unproduktiven Gebieten;
-b) bei einer Nachführung, wenn die betroffenen Grundeigentümer damit
-einverstanden sind.
-Artikel 17
+###### Artikel 19 Publikationsorgan
 
-Grenzzeichen (Art. 15 bis 17 VAV)
+<sup>1</sup> Der ÖREB-Kataster ist das amtliche Publikationsorgan für jene öffentlichrechtlichen Eigentumsbeschränkungen, die Inhalt des Katasters sind.
 
-1 Ist der Grenzverlauf bestimmt, werden die Grenzzeichen angebracht. Kei-
+# 5 Amtliche Vermessung
 
-ne Grenzzeichen werden gesetzt:
-a) in Gebieten, in denen Liegenschaften sowie flächenmässig ausgeschiedene selbständige und dauernde Rechte zusammengelegt werden
-müssten;
-b) für Liegenschaften sowie flächenmässig ausgeschiedene selbständige
-und dauernde Rechte, auf denen die Grenzzeichen durch landwirtschaft5
+###### Artikel 20 Inhalt
 
-9.3431
-liche Nutzung oder durch andere Einwirkungen wie Rutschungen dauernd gefährdet sind;
-c) in Landwirtschafts- und Forstwirtschaftsgebieten im Berggebiet gemäss
-Viehwirtschaftskataster, in Alp- und Weidegebieten sowie in unproduktiven Gebieten.
-2 Der Regierungsrat bestimmt in einem Reglement die Art der Grenzzeichen.
-Artikel 18
+<sup>1</sup> Der Mindestinhalt der amtlichen Vermessung ergibt sich aus dem Bundesrecht.
 
-Ersatz von Grenzzeichen
+<sup>2</sup> Der Regierungsrat schliesst mit dem Bund auf der Basis des Umsetzungsplans eine mehrjährige Programmvereinbarung ab.
 
-Der zuständige Nachführungsgeometer hat verschwundene oder beschädigte Grenzzeichen von Amtes wegen zu ersetzen.
-Artikel 19
+<sup>3</sup> Die zuständige Direktion[^2] schliesst mit dem Bund jährliche Leistungsvereinbarungen in Ausführung der Programmvereinbarungen ab.
 
-Abschluss der Vermarkung (Art. 12 VAV)
+<sup>4</sup> Der Regierungsrat kann im Rahmen der vom Landrat bewilligten Kredite den durch das Bundesrecht vorgeschriebenen Inhalt der amtlichen Vermessung im Rahmen der bundesrechtlichen Vorgaben erweitern und weitergehende Anforderungen an die Vermessung vorschreiben.
 
-1 Der ausführende patentierte Ingenieur-Geometer hat die abgeschlossene
+###### Artikel 21 Nachführung der amtlichen Vermessung
 
-Vermarkung im Amtsblatt zu veröffentlichen.
-2 Die Vermarkung ist nicht selbständig anfechtbar. Die Klage beim Zivilrich-
+<sup>1</sup> Sämtliche Bestandteile der amtlichen Vermessung sind nachzuführen.
 
-ter bleibt vorbehalten.
-3. Abschnitt:
+<sup>2</sup> Für die laufende Nachführung ist ein Meldewesen einzurichten, das soweit möglich sämtliche Bestandteile der amtlichen Vermessung umfasst. Die kantonale Vermessungsaufsicht regelt die meldepflichtigen Personen und Stellen, die zu meldenden Objekte, den Inhalt und die Fristen der Meldungen sowie die Fristen der Nachführung.
 
-Ersterhebung und Erneuerung
+<sup>3</sup> Die Daten der amtlichen Vermessung, die nicht laufend nachgeführt werden müssen, sind periodisch nachzuführen. Die kantonale Vermessungsaufsicht bestimmt im Rahmen des Vermessungsprogramms und des Umsetzungsplans Zeitpunkt, Umfang und Gebiet der periodischen Nachführung.
 
-Artikel 20
+<sup>4</sup> Mutationsurkunden, die ein Jahr nach der Erstellung beim Grundbuchamt nicht zur Anmeldung eingereicht wurden, verlieren ihre Gültigkeit. Auf Antrag kann die Nachführungsgeometerin oder der Nachführungsgeometer eine Fristverlängerung um höchstens ein weiteres Jahr gewähren.
 
-Etappenweise Ausführung (Art. 21 VAV)
+###### Artikel 22 Grenzfeststellung
 
-1 Die Ersterhebung und die Erneuerung werden in Etappen ausgeführt.
-2 Im
+<sup>1</sup> Die Grenzen von Liegenschaften und flächenmässig ausgeschiedenen selbstständigen und dauernden Rechten werden in der Regel an Ort und Stelle durch die Nachführungsgeometerin oder den Nachführungsgeometer im Beisein der betroffenen Grundeigentümerinnen und Grundeigentümer festgestellt.
 
-Rahmen des Bundesrechts und der vereinbarten Vermessungsprogramme bestimmt der Regierungsrat den Inhalt der einzelnen Etappen.
+<sup>2</sup> In den Fällen von Artikel 13 Absatz 2 Verordnung über die amtliche Vermessung (SR 211.432.2) können die Grenzen gestützt auf Pläne, Luftbilder oder andere geeignete Grundlagen ohne Feldbegehung festgestellt werden.
 
-Artikel 21
+###### Artikel 23 Grenzzeichen
 
-Verifikation (Art. 26 und 27 VAV)
+<sup>1</sup> Die Nachführungsgeometerin oder der Nachführungsgeometer hat verschwundene oder beschädigte Grenzzeichen von Amtes wegen zu ersetzen.
 
-1 Der Kantonsgeometer prüft das Vermessungswerk.
-2 Allfällige Mängel sind vom ausführenden patentierten Ingenieur-Geometer
+<sup>2</sup> Keine Grenzzeichen werden gesetzt:
 
-zu beheben. Soweit Grundeigentümer in ihren Rechten berührt sind, ist ihr
-Einverständnis erforderlich.
-3 Nach der Mängelbehebung unterbreitet der Kantonsgeometer das Vermessungswerk der eidgenössischen Vermessungsdirektion zur Vorprüfung.
-Artikel 22
+- a) in Gebieten, in denen Liegenschaften sowie flächenmässig ausgeschiedene selbstständige und dauernde Rechte zusammengelegt werden müssen
+- b) für Liegenschaften sowie flächenmässig ausgeschiedene selbstständige und dauernde Rechte, auf denen die Grenzzeichen durch landwirtschaftliche Nutzung oder durch andere Einwirkungen wie Rutschungen dauernd gefährdet sind
+- c) in Landwirtschafts- und Forstwirtschaftsgebieten im Berggebiet gemäss Viehwirtschaftskataster, in Alp- und Weidegebieten sowie in unproduktiven Gebieten
 
-Auflage und Rechtsmittelverfahren (Art. 28 VAV)
-a) öffentliche Auflage
+###### Artikel 24 Genehmigungsverfahren
 
-1 Sind die Ersterhebung oder die Erneuerung, bei denen Grundeigentümer
+<sup>1</sup> Nach Abschluss der Ersterhebung, der Erneuerung der amtlichen Vermessung oder der Behebungen von Widersprüchen im Sinne von Artikel 14a Verordnung über die amtliche Vermessung (SR 211.432.2), bei denen Grundeigentümerinnen und Grundeigentümer in ihren dinglichen Rechten berührt sind, legt die zuständige Direktion[^3] den Plan für das Grundbuch des betreffenden Perimeters und weitere zum Zweck der Grundbuchführung erstellte Auszüge aus den Daten der amtlichen Vermessung während 30 Tagen öffentlich auf.
 
-in ihren Rechten berührt sind, abgeschlossen und verifiziert, legt der Einwohnergemeinderat der betroffenen Gemeinde den Plan für das Grundbuch
-und die weiteren zum Zwecke der Grundbuchführung erstellten Auszüge
-aus dem Grunddatensatz öffentlich auf.
-6
+<sup>2</sup> Die Auflage ist unter Hinweis auf die Einsprachemöglichkeit während der Auflagefrist im Amtsblatt zu publizieren.
 
-9.3431
-2 Die Auflagefrist beträgt dreissig Tage. Beginn, Ort und Dauer der Auflage
+<sup>3</sup> Der Regierungsrat genehmigt nach Abschluss der öffentlichen Auflage und der Erledigung der Einsprachen den Plan für das Grundbuch und die weiteren zum Zweck der Grundbuchführung erstellten Auszüge aus dem Grunddatensatz, ungeachtet der durch den Zivilrichter zu erledigenden Streitfälle.
 
-sind im Amtsblatt zu veröffentlichen.
-Artikel 23
+<sup>4</sup> Gegen den Einspracheentscheid des Regierungsrats steht die Verwaltungsgerichtsbeschwerde ans Obergericht offen.
 
-b) persönliche Zustellung
+<sup>5</sup> Auf die Durchführung der öffentlichen Auflage kann verzichtet werden, wenn alle betroffenen Grundeigentümerinnen und Grundeigentümer sowie weitere an den Grundstücken dinglich berechtigte Personen der Erneuerung oder Behebung von Widersprüchen schriftlich zugestimmt haben.
 
-1 Der Einwohnergemeinderat orientiert die beteiligten Grundeigentümer mit
+###### Artikel 25 Geografische Namen der amtlichen Vermessung
 
-eingeschriebenem Brief über die öffentliche Auflage.
-2 Diese Mitteilung muss mindestens enthalten:
+<sup>1</sup> Die für die amtliche Vermessung zuständige Stelle leitet die von ihr erhobenen, nachgeführten und verwalteten geografischen Namen an die zuständige Direktion[^4] weiter.
 
-a) die Nummern und Flächen der Parzellen;
-b) eine Ausschnittkopie des Plans über die betroffenen Liegenschaften
-oder die flächenmässig ausgeschiedenen selbständigen und dauernden
-Rechte;
-c) den Hinweis auf die öffentliche Planauflage samt der Auflagefrist;
-d) den Eigentümer und die Art des Eigentums;
-e) eine Rechtsmittelbelehrung, verbunden mit dem Hinweis, dass die Vermessung in Rechtskraft erwachse, wenn dagegen während der Auflagefrist nicht Einsprache erhoben wird.
-Artikel 24
+<sup>2</sup> Diese legt die geografischen Namen der amtlichen Vermessung fest, veröffentlicht sie im Amtsblatt unter Hinweis auf die Einsprachemöglichkeit während der Auflagefrist von 30 Tagen und legt die Unterlagen in den Standortgemeinden während der Auflagefrist öffentlich auf.
 
-c) Einsprache und Beschwerde
+# 6 Finanzierung und Gebühren
 
-1 Während der Auflagefrist kann der betroffene Grundeigentümer Einspra-
+###### Artikel 26 Kostentragung
 
-che gegen die Vermessung erheben. Diese ist schriftlich und begründet
-dem Einwohnergemeinderat einzureichen.
-2 Der Einwohnergemeinderat entscheidet die Einsprachen. Er lässt sich
-dabei vom ausführenden patentierten Ingenieur-Geometer beraten.
-3 Der Einspracheentscheid kann mit Verwaltungsbeschwerde bei der zuständigen Direktion 9 angefochten werden. Deren Entscheid ist direkt beim
-Obergericht mit Verwaltungsgerichtsbeschwerde anfechtbar.
-4 Für Streitigkeiten über den Grenzverlauf bleibt die Klage beim Zivilrichter
-vorbehalten.
-Artikel 25
+<sup>1</sup> Der Kanton trägt im Rahmen der Programmvereinbarung mit dem Bund und der vom Landrat bewilligten Kredite die Kosten für:
 
-Genehmigung und Anerkennung (Art. 29 und 30 VAV)
+- a) die Durchführung der amtlichen Vermessung
+- b) den Betrieb des ÖREB-Katasters
 
-1 Sind das öffentliche Auflage und das Rechtsmittelverfahren abgeschlos-
+<sup>2</sup> Die Kosten der Erhebung, der Nachführung und des Transports der Geobasisdaten und der Daten des ÖREB-Katasters zur Lisag AG trägt dasjenige Gemeinwesen oder diejenige Trägerschaft, das bzw. die für die entsprechenden Daten zuständig ist.
 
-sen, genehmigt der Regierungsrat den Plan für das Grundbuch und die weiteren zum Zweck der Grundbuchführung erstellten Auszüge aus dem
-Grunddatensatz, ungeachtet der durch den Zivilrichter zu erledigenden
-Streitfälle.
-2 Anschliessend ersucht er das Eidgenössische Justiz- und Polizeidepartement, das Vermessungswerk anzuerkennen.
+<sup>3</sup> Der Kanton, die Gemeinden, die Korporationen und Werke gelten der Lisag AG die Kosten für das Verwalten ihrer Geobasisdaten im GIS Uri und im ÖREB-Kataster ab. Die damit für den Kanton verbundenen Ausgaben beschliesst der Landrat endgültig.
 
-___________
-9
+###### Artikel 27 Kosten der Vermarkung
 
-Justizdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+<sup>1</sup> Die Kosten der Vermarkung tragen die Grundeigentümerinnen und Grundeigentümer.
 
-7
+<sup>2</sup> Die Kosten des Ersatzes verschwundener oder beschädigter Grenzzeichen gehen zulasten der Verursacherin oder des Verursachers. Können die Verursacherin oder der Verursacher nicht mehr festgestellt werden, sind die Kosten durch die Eigentümer der angrenzenden Grundstücke zu tragen.
 
-9.3431
-4. Abschnitt:
+###### Artikel 28 Nachführung der amtlichen Vermessung
 
-Nachführung der amtlichen Vermessung
+<sup>1</sup> Die Kosten der laufenden Nachführung der amtlichen Vermessung tragen die Verursacherinnen und Verursacher.
 
-1. Unterabschnitt:
-Artikel 26
+<sup>2</sup> Die nicht überwälzbaren Kosten der laufenden und periodischen Nachführung, die nach Abzug der Bundesbeiträge verbleiben, gehen zulasten des Kantons.
 
-Nachführungspflicht
+<sup>3</sup> Die durch fehlende Meldung der nachzuführenden Bestandteile entstehenden Kosten, die nicht mehr auf die Verursacherin oder den Verursacher überwälzbar sind, können von der Nachführungsgeometerin oder dem Nachführungsgeometer der meldepflichtigen Stelle verrechnet werden.
 
-Grundsatz (Art. 22 bis 24 VAV)
+<sup>4</sup> Der Regierungsrat regelt die Gebühren für die laufende Nachführung in einem Reglement.
 
-1 Sämtliche Bestandteile der amtlichen Vermessung unterliegen der Nach-
+###### Artikel 29 Gebühren
 
-führungspflicht.
-2 Sie sind laufend nachzuführen, soweit ein entsprechendes Meldewesen
+<sup>1</sup> Die Gebühren für den Bezug von Daten aus dem GIS Uri und dem ÖREBKataster bemessen sich nach den Grundsätzen von Artikel 15 Absatz 2 und 3 Bundesgesetz über Geoinformation und Artikel 44 bis 47 Verordnung über Geoinformation (SR 510.620).
 
-organisiert werden kann. Andernfalls erfolgt die Nachführung periodisch.
-2. Unterabschnitt:
-Artikel 27
+<sup>2</sup> Der Regierungsrat regelt das Nähere in einem Reglement.
 
-Laufende Nachführung
+# 7 Übergangs- und Schlussbestimmungen
 
-Nachführungsgeometer
+###### Artikel 30 Vollzug
 
-1 Der Regierungsrat beauftragt für jede politische Gemeinde einen paten-
+<sup>1</sup> Der Regierungsrat vollzieht das Bundesrecht und diese Verordnung. Er erlässt die erforderlichen Ausführungsbestimmungen dazu.
 
-tierten Ingenieur-Geometer, sämtliche Bestandteile der amtlichen Vermessung laufend nachzuführen.
-2 Die Aufträge werden aufgrund eines Submissionsverfahrens vergeben.
-Dabei ist die kantonale Submissionsverordnung 10 sinngemäss anzuwenden.
-Die Verträge sind zu befristen. Sie sind jedoch in der Regel mit einer Dauer
-von mindestens fünf Jahren abzuschliessen.
-3 Der Nachführungsgeometer hat:
-a) die Bestandteile der amtlichen Vermessung laufend nachzuführen;
-b) die Ergebnisse der laufenden Nachführung der Lisag weiterzuleiten.
-4 Im übrigen regelt der Regierungsrat die Rechte und Pflichten des Nachführungsgeometers in einem Reglement. Er kann den Nachführungsgeometer im Rahmen des LIS Uri mit weiteren Nachführungsarbeiten beauftragen.
-Artikel 28
-1 Der
+###### Artikel 31 Verwaltungsstrafe
 
-Nachführung und Grundbuch (Art. 25 VAV)
+<sup>1</sup> Mit Busse bis zu 5'000 Franken wird bestraft, wer:
 
-Grundbuchverwalter darf die Teilung oder Vereinigung von Liegenschaften und von flächenmässig ausgeschiedenen selbständigen und dauernden Rechten im Grundbuch nur vornehmen, wenn die vom Nachführungsgeometer unterzeichnete Mutationsurkunde vorgelegt wird.
-2 Die Mutationsurkunde wird in der Regel aufgrund der vorausgegangenen
-Vermarkung und Vermessung der neuen Grenzpunkte erstellt.
-3 Eine Mutationsurkunde oder gleichwertige Planunterlagen sind auch erforderlich, um Dienstbarkeitsgrenzen darzustellen, die lagemässig eindeutig
-definiert sind (Art. 13 Abs. 2), jedoch ohne Vermarkung.
-___________
-10
+- a) sich oder Dritten widerrechtlich Zugang zu Geobasisdaten verschafft
+- b) Geodaten oder Geodienste ohne Berechtigung nutzt
+- c) Geodaten ohne Berechtigung weitergibt
+- d) Vorschriften über die Nutzung, namentlich über den Quellenschutz, missachtet
 
-8
+<sup>2</sup> Die Verfolgungsverjährung beträgt drei Jahre.
 
-RB 3.3112
+###### Artikel 32 Aufhebung bisherigen Rechts
 
-9.3431
-4 Mutationsurkunden, die ein Jahr, nachdem sie erstellt worden sind, beim
+<sup>1</sup> Die Vermessungsverordnung vom 27. September 1995 wird aufgehoben.
 
-Grundbuchamt nicht zur Anmeldung eingereicht wurden, verlieren ihre Gültigkeit.
-5 Im übrigen regelt der Regierungsrat den Geschäftsverkehr zwischen amtlicher Vermessung und Grundbuch in einem Reglement.
-Artikel 29
+###### Artikel 33 Ersatzregelung
 
-Meldewesen (Art. 23 Abs. 2 VAV)
+<sup>1</sup> Falls die Lisag AG nicht oder nicht mehr bereit oder in der Lage ist, die übertragenen Aufgaben zu erfüllen, hat der Regierungsrat in einem Reglement die notwendigen Ersatzvorschriften zu erlassen und möglichst rasch die Änderung dieser Verordnung zu veranlassen.
 
-Der Regierungsrat organisiert das Meldewesen in einem Reglement. Dabei
-kann er auch Privatpersonen der Meldepflicht unterstellen.
-3. Unterabschnitt:
-Artikel 30
+###### Artikel 34 Übergangsbestimmung
 
-Periodische Nachführung
+<sup>1</sup> Der Regierungsrat legt den Zeitplan für die Einführung des Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen fest.
 
-Inhalt und Nachführungszyklus (Art. 24 VAV)
+<sup>2</sup> Bestehende rechtskräftige öffentlich-rechtliche Eigentumsbeschränkungen, die Gegenstand des ÖREB-Katasters sein müssen, unterliegen dem bisherigen Recht, bis sie im Kataster eingetragen sind.
 
-1 Die
+###### Artikel 35 Inkrafttreten
 
-Lisag hat die Daten der amtlichen Vermessung, die nicht laufend
-nachgeführt werden, nach den Weisungen des Kantonsgeometers periodisch nachzuführen.
-2 Der Regierungsrat bestimmt den Zeitpunkt, den Umfang und das Gebiet
-der periodischen Nachführung.
-5. Abschnitt:
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum.
 
-Nachführung des LIS Uri
+<sup>2</sup> Der Regierungsrat bestimmt, wann sie in Kraft tritt[^5].
 
-Artikel 31
-1 Die Daten des LIS Uri unterliegen der Nachführungspflicht.
-2 Der Regierungsrat bestimmt mit der Bewilligung nach Artikel 3 Absatz 2,
+AB 01.06.2012
 
-wer für die Nachführung verantwortlich ist.
-3 In jedem Fall verarbeitet die Lisag die Ergebnisse der Nachführung.
+# Änderungstabelle - Nach Beschluss
 
-6. Abschnitt:
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 21.05.2012 | 01.01.2013 | Erlass | Erstfassung | AB 01.06.2012 |
 
-Unterhalt der amtlichen Vermessung und des LIS Uri
+# Änderungstabelle - Nach Artikel
 
-Artikel 32
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.05.2012 | 01.01.2013 | Erstfassung | AB 01.06.2012 |
 
-Unterhalt der amtlichen Vermessung (Art. 31 VAV)
-
-1 Die Lisag sichert den Bestand und die Qualität der Vermessungsdaten.
-
-Bis diese Daten bei der Lisag eingetroffen sind, ist der mit der Vermarkung,
-Ersterhebung oder Erneuerung beauftragte patentierte Ingenieur-Geometer
-und für Daten der laufenden Nachführung der Nachführungsgeometer hiefür
-verantwortlich.
-2 Der Nachführungsgeometer ist verantwortlich für den Unterhalt:
-a) der Fixpunkt- und Grenzzeichen;
-b) der zu erstellenden technischen Dokumente.
-9
-
-9.3431
-3 Das zuständige Amt 11 ist verantwortlich für den Unterhalt der Bestandteile
-und der Grundlagen der amtlichen Vermessung alter Ordnung.
-
-Artikel 33
-
-Unterhalt des LIS Uri
-
-Die Lisag sichert Bestand und Qualität des LIS Uri.
-7. Abschnitt:
-
-Abgabe von Auszügen und Auswertungen
-
-Artikel 34
-
-Einsichtsrecht (Art. 34 VAV)
-
-1 Die Daten der amtlichen Vermessung und des LIS Uri sind öffentlich.
-2 Jeder Person, die dies verlangt, ist Einsicht in diese Daten zu gewähren.
-
-Vorbehalten bleiben überwiegende öffentliche Interessen, die dem Begehren entgegenstehen.
-Artikel 35
-
-Abgabe von Auszügen und Auswertungen
-(Art. 34 und 36 VAV)
-
-1 Die Lisag erstellt Auszüge und Auswertungen aus den Daten der amtli-
-
-chen Vermessung und des LIS Uri. Diese Auszüge und Auswertungen dürfen nur für den im Gesuch angegebenen Zweck verwendet werden.
-2 Die Lisag bewilligt den direkten Zugriff mit Informatikmitteln auf diese Daten. Artikel 36 Absatz 2 VAV bleibt vorbehalten und gilt auch für die Daten
-des LIS Uri.
-Artikel 36
-
-Gesteigerte Nutzung (Art. 39 VAV)
-
-Die Lisag bewilligt die gesteigerte Nutzung der Daten der amtlichen Vermessung und jener des LIS Uri im Sinne der Verordnung des Bundesrates
-über die gewerbliche Nutzung der Daten der amtlichen Vermessung 12 .
-Artikel 37
-
-Gebühren (Art. 38 VAV)
-
-1 Für die Abgabe von Auszügen und Auswertungen aus den Daten der amt-
-
-lichen Vermessung und des LIS Uri erhebt die Lisag Gebühren.
-2 Die Benützungsgebühr richtet sich nach dem Grundsatz, wonach das LIS
-
-Uri selbsttragend zu gestalten ist.
-Regierungsrat bestimmt die Höhe der Gebühren und die Bezahlungsmodalitäten in einem Reglement.
-
-3 Der
-
-___________
-11
-
-Amt für das Grundbuch; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-Jetzt Verordnung über die Reproduktion von Daten der amtlichen Vermessung
-(SR 510.622)
-12
-
-10
-
-9.3431
-4 Für die gewerbliche Nutzung bleibt die Verordnung des Bundesrates über
-
-die gewerbliche Nutzung der Daten der amtlichen Vermessung 13 vorbehalten.
-8. Abschnitt:
-
-Kosten (Art. 49 VAV)
-
-Artikel 38
-
-Vermarkung, Ersterhebung und Erneuerung
-
-1 Im Rahmen der vom Landrat bewilligten Kredite bevorschusst der Kanton
-
-die Kosten der Vermarkung, der Ersterhebung und der Erneuerung, die
-nach Abzug der Bundessubventionen verbleiben. Wenn Dritte die entsprechenden Kosten vorschiessen, kann der Regierungsrat mit ihnen öffentlichrechtliche Verträge abschliessen, um bestimmte Vermessungsarbeiten zeitlich vorzuziehen.
-2 Die Kostenvorschüsse des Kantons sind durch die Einnahmen aus den
-Gebühren für die Benützung des LIS Uri zurückzuerstatten.
-3 Der Regierungsrat erlässt nähere Vorschriften darüber in einem Reglement.
-Artikel 39
-
-Nachführung
-
-1 Die Kosten der laufenden Nachführung trägt der Verursacher.
-2 Die Kosten der periodischen Nachführung, die nach Abzug der Bundes-
-
-subventionen verbleiben und auf keinen Verursacher überwälzbar sind, bevorschusst der Kanton.
-3 Die Kostenvorschüsse des Kantons sind durch die Einnahmen aus den
-Gebühren für die Benützung des LIS Uri zurückzuerstatten.
-4 Der Regierungsrat erlässt nähere Vorschriften darüber in einem Reglement.
-4. Kapitel:
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-Artikel 40
-
-Vollzug und Ausführungsbestimmungen
-
-1 Der Regierungsrat vollzieht das Bundesrecht und diese Verordnung. Er
-
-erlässt die erforderlichen Ausführungsbestimmungen dazu.
-2 Der Regierungsrat wird ermächtigt, Entschädigungen mit den Bahnunter-
-
-nehmungen zu vereinbaren im Sinne von Artikel 46 VAV.
-
-___________
-13
-
-Jetzt Verordnung über die Reproduktion von Daten der amtlichen Vermessung
-(SR 510.622)
-
-11
-
-9.3431
-Artikel 41
-
-Strafbestimmung
-
-1 Mit Busse 14 wird bestraft wer vorsätzlich:
-
-a) die Duldungspflicht nach Artikel 11 verletzt;
-b) die Mitwirkungspflicht nach Artikel 15 verletzt;
-c) die Meldepflicht nach Artikel 29 verletzt;
-d) Auszüge und Auswertungen nach Artikel 35 zweckwidrig verwendet.
-2 Das Verfahren richtet sich nach den Bestimmungen der Strafprozessordnung 15 .
-Artikel 42
-
-Aufhebung bisherigen Rechts
-
-Mit dieser Verordnung werden folgende Rechtserlasse aufgehoben:
-a) Verordnung vom 29. Oktober 1931 über die Grundbuchvermessung im
-Kanton Uri 16 ;
-b) Verordnung vom 22. Februar 1954 über die Nachführung der Grundbuchvermessung im Kanton Uri.
-Artikel 43
-...
-
-Änderung bisherigen Rechts
-
-17
-
-Artikel 44
-
-Übergangsregelung (Art. 54 VAV)
-
-Die Kostentragung für die Vermarkung und die Erstvermessung in nicht
-vermessenen Gebieten richtet sich nach der Verordnung über die Grundbuchvermessung im Kanton Uri vom 29. Oktober 1931, insbesondere nach
-deren Artikel 29.
-Artikel 45
-
-Übersichtsplan (Art. 55 VAV)
-
-Die zuständige Direktion 18 sorgt im Rahmen von Artikel 55 Absatz 2 VAV
-dafür, dass der Übersichtsplan erhalten und nachgeführt wird.
-Artikel 46
-
-Ersatzregelung
-
-Falls die Lisag nicht oder nicht mehr bereit oder in der Lage ist, die übertragenen Aufgaben zu erfüllen, hat der Regierungsrat in einem Reglement die
-notwendigen Ersatzvorschriften zu erlassen und möglichst rasch die Änderung dieser Verordnung zu veranlassen.
-___________
-14
-
-Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. Januar 2007
-(AB vom 7. Juli 2006).
-15
-RB 3.9222
-16
-RB 9.3431
-17
-Die Änderung wurde in den entsprechenden Erlass eingefügt.
-18
-Justizdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-
-12
-
-9.3431
-Artikel 47
-
-Inkrafttreten
-
-1 Diese Verordnung unterliegt dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt 19 .
-
-Im Namen des Landrates
-Der Präsident: Rinaldo Deplazes
-Der Kanzleidirektor: Dr. Peter Huber
-
-___________
-19
-
-Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 1996 (AB vom 8. März 1996).
-
-13
+[^1]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^3]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^4]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^5]: Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2013 (AB vom 30. November 2012).
