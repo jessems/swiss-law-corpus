@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.1"
 title: "Sozialgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.1/versions/3926/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.1/versions/4149/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16393"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Sozialgesetz
 
 (SG)
 
-Vom 31.01.2007 (Stand 01.01.2012)
+Vom 31.01.2007 (Stand 01.01.2013)
 
 Der Kantonsrat von Solothurn
 
-gestützt auf die Artikel 3, 22, 40, 50, 71, 73, 74, 78, 85, 94, 95, 96, 97, 99, 100 Absatz 2, 101, 113, 121 Absatz 1 und 124 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^1], Artikel 80 des Asylgesetzes (AsylG) vom 26. Juni 1998[^2], Artikel 293 Absatz 2 und Artikel 328 des schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^3], Artikel 3 der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO) vom 19. Oktober 1977[^4], Artikel 274 des Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht, OR)[^5], Artikel 119 Absatz 4 des schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^6], Artikel 3 und 16 des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) vom 4. Oktober 1991[^7], Artikel 34 des Bundesgesetzes über die Betäubungsmittel (Betäubungsmittelgesetz, BetmG) vom 3. Oktober 1951[^8], Artikel 32 und Artikel 41 Absatz 2 des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG) vom 6. Oktober 1989[^9], Artikel 57, 79 und 82 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000[^10], Artikel 61 und 63 Absatz 4 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^11], Artikel 54 des Bundesgesetzes über die Invalidenversicherung (IVG) vom 19. Juni 1959[^12], Artikel 2 und 21 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^13], Artikel 61, 73 und 97 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^14], Artikel 6, 65 und 89 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^15], Artikel 57, 80, 86, und 98 des Bundesgesetzes über die Unfallversicherung (UVG) vom 20. März 1981[^16], Artikel 27 des Bundesgesetzes über die Militärversicherung (MVG) vom 19. Juni 1992[^17], Artikel 16 b ff, 17, 21 Absatz 2, 24 und 33 des Bundesgesetzes über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG)[^18], Artikel 13, 21, und 24 des Bundesgesetzes über die Familienzulagen in der Landwirtschaft (FLG) vom 20. Juni 1952[^19], Artikel 113 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG) vom 25. Juni 1982[^20], Artikel 35 Absatz 2 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG) vom 24. Juni 1977[^21] und Artikel 2 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) vom 6. Oktober 2006
+gestützt auf die Artikel 3, 22, 40, 50, 71, 73, 74, 78, 85, 94, 95, 96, 97, 99, 100 Absatz 2, 101, 113, 121 Absatz 1 und 124 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^1], Artikel 80 des Asylgesetzes (AsylG) vom 26. Juni 1998[^2], Artikel 293 Absatz 2 und Artikel 328 des schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^3], Artikel 3 der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO) vom 19. Oktober 1977[^4], Artikel 274 des Bundesgesetzes vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht, OR)[^5], Artikel 119 Absatz 4 des schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^6], Artikel 3 und 16 des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) vom 4. Oktober 1991[^7], Artikel 34 des Bundesgesetzes über die Betäubungsmittel (Betäubungsmittelgesetz, BetmG) vom 3. Oktober 1951[^8], Artikel 32 und Artikel 41 Absatz 2 des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG) vom 6. Oktober 1989[^9], Artikel 57, 79 und 82 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000[^10], Artikel 61 und 63 Absatz 4 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^11], Artikel 54 des Bundesgesetzes über die Invalidenversicherung (IVG) vom 19. Juni 1959[^12], Artikel 2 und 21 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^13], Artikel 61, 73 und 97 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^14], Artikel 6, 65 und 89 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^15], Artikel 57, 80, 86, und 98 des Bundesgesetzes über die Unfallversicherung (UVG) vom 20. März 1981[^16], Artikel 27 des Bundesgesetzes über die Militärversicherung (MVG) vom 19. Juni 1992[^17], Artikel 16 b ff, 17, 21 Absatz 2, 24 und 33 des Bundesgesetzes über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG)[^18], Artikel 13, 21, und 24 des Bundesgesetzes über die Familienzulagen in der Landwirtschaft (FLG) vom 20. Juni 1952[^19], Artikel 17 Absatz 2, Artikel 21, 26 und 28b des Bundesgesetzes über die Familienzulagen vom 24. März 2006 (Familienzulagengesetz, FamZG)[^20], des Artikel 113 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG) vom 25. Juni 1982[^21], Artikel 35 Absatz 2 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG) vom 24. Juni 1977[^22] und Artikel 2 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) vom 6. Oktober 2006
 
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 12. Juli 2005 (RRB Nr. 2005/1617)
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 12. Juli 2005 (RRB Nr. 2005/1617)\*
 
 beschliesst:
 
@@ -52,9 +52,10 @@ beschliesst:
   -  dem Erwerbsersatz für Dienstleistende und bei Mutterschaft (EOG),
   -  den Familienzulagen in der Landwirtschaft (FLG),
   -  der Unfallversicherung (UVG),
-  -  der Militärversicherung (MVG);
-  -  der Krankenversicherung
-- b) die Ausrichtung von Kinderzulagen als kantonale Sozialversicherung;
+  -  der Militärversicherung (MVG),
+  -  der Krankenversicherung (KVG),
+  -  den Familienzulagen ausserhalb der Landwirtschaft (FamZG);
+- b)\* …
 - c) den Vollzug sozialer Ergänzungshilfen soweit dieser dem Kanton übertragen ist, nämlich in:
   -  den Ergänzungsleistungen (ELG),
   -  der Krankenversicherung (KVG);
@@ -75,16 +76,16 @@ beschliesst:
 
 - a) im Gesundheitswesen;
 - b) im Bereich der Bildung;
-- c) im Vormundschaftsrecht;
+- c)\* im Kindes- und Erwachsenenschutzrecht;
 - d) im Straf- und Massnahmenvollzug.
 
 ###### § 3 Örtliche Geltung
 
 <sup>1</sup> Enthält dieses Gesetz nicht ausdrücklich eine andere Regelung, sind seine Bestimmungen nur auf Personen anwendbar, die ihren zivilrechtlichen Wohnsitz oder gewöhnlichen Aufenthalt in einer Einwohnergemeinde des Kantons haben. Die Bestimmungen des Bundesrechts bleiben vorbehalten.
 
-<sup>2</sup> Der zivilrechtliche Wohnsitz richtet sich nach den Artikeln 23 - 26 des Zivilgesetzbuches[^22]. Den gewöhnlichen Aufenthalt hat eine Person an dem Ort, an dem sie nicht nur vorübergehend verweilt, sondern während längerer Zeit lebt, selbst wenn diese Zeit zum vornherein befristet ist.
+<sup>2</sup> Der zivilrechtliche Wohnsitz richtet sich nach den Artikeln 23 - 26 des Zivilgesetzbuches[^23]. Den gewöhnlichen Aufenthalt hat eine Person an dem Ort, an dem sie nicht nur vorübergehend verweilt, sondern während längerer Zeit lebt, selbst wenn diese Zeit zum vornherein befristet ist.
 
-<sup>3</sup> Der sozialhilferechtliche innerkantonale Unterstützungswohnsitz oder Aufenthaltsort richtet sich analog nach den Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (ZUG)[^23]. Als Aufenthalt gilt dabei die tatsächliche Anwesenheit in einer Einwohnergemeinde.
+<sup>3</sup> Der sozialhilferechtliche innerkantonale Unterstützungswohnsitz oder Aufenthaltsort richtet sich analog nach den Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (ZUG)[^24]. Als Aufenthalt gilt dabei die tatsächliche Anwesenheit in einer Einwohnergemeinde.
 
 ### 1.1.2. Massnahmen und Leistungen
 
@@ -116,7 +117,7 @@ beschliesst:
 
 ###### § 8 Geldleistungen
 
-<sup>1</sup> Geldleistungen sind insbesondere Taggelder, Renten, Erwerbsersatzleistungen, Mutterschaftsentschädigungen, Kinderzulagen, jährliche Ergänzungsleistungen, Hilflosenentschädigungen, Prämienverbilligungen, individuelle finanzielle Unterstützungen in Lebens- und Problemlagen (Unterstützungsleistungen) sowie individuelle finanzielle Leistungen der Sozialhilfe.
+<sup>1</sup> Geldleistungen sind insbesondere Taggelder, Renten, Erwerbsersatzleistungen, Mutterschaftsentschädigungen, Familienzulagen, jährliche Ergänzungsleistungen, Hilflosenentschädigungen, Prämienverbilligungen, individuelle finanzielle Unterstützungen in Lebens- und Problemlagen (Unterstützungsleistungen) sowie individuelle finanzielle Leistungen der Sozialhilfe.\*
 
 <sup>2</sup> Geldleistungen der Sozialversicherungen werden versicherten Personen gewährt, unabhängig ihrer wirtschaftlichen Leistungsfähigkeit oder sozialen Lage.
 
@@ -153,7 +154,7 @@ beschliesst:
 
 - a) als Geldleistung ausbezahlt, bevorschusst oder als Sachleistung gewährt werden;
 - b) von einer Kostengutsprache abhängig gemacht werden;
-- c) zugunsten der anspruchsberechtigten Person direkt derjenigen Institution ausbezahlt werden, welche für die anspruchsberechtigte Person Leistungen erbringt. Vorbehalten bleibt Artikel 20 ATSG[^24].
+- c) zugunsten der anspruchsberechtigten Person direkt derjenigen Institution ausbezahlt werden, welche für die anspruchsberechtigte Person Leistungen erbringt. Vorbehalten bleibt Artikel 20 ATSG[^25].
 
 <sup>3</sup> Es besteht kein Anspruch darauf, dass die erforderliche Leistung in der beantragten Art erbracht wird.
 
@@ -198,7 +199,7 @@ beschliesst:
 
 ###### § 15 Verjährung und Verwirkung
 
-<sup>1</sup> Die Pflicht zur Rückerstattung verwirkt nach zehn Jahren seit der letzten Leistungszahlung. Vorbehalten bleibt Artikel 25 Absatz 2 ATSG[^25]
+<sup>1</sup> Die Pflicht zur Rückerstattung verwirkt nach zehn Jahren seit der letzten Leistungszahlung. Vorbehalten bleibt Artikel 25 Absatz 2 ATSG[^26]
 
 <sup>2</sup> Grundpfandlich sichergestellte Forderungen und Ansprüche auf Rückerstattung verwirken nicht.
 
@@ -236,9 +237,9 @@ beschliesst:
 
 <sup>1</sup> Personen, die sich mit dem Vollzug dieses Gesetzes befassen, sind gegenüber Dritten verpflichtet, über die ihnen in ihrer Stellung zur Kenntnis gelangenden Angelegenheiten Stillschweigen zu bewahren.
 
-<sup>2</sup> Vorbehalten bleiben Mitwirkungs- und Auskunftspflichten unter Behörden und Organen nach Artikel 32 ATSG[^26] sowie anderen an der Durchführung dieses Gesetzes beteiligten Personen sowie wichtige öffentliche Interessen.
+<sup>2</sup> Vorbehalten bleiben Mitwirkungs- und Auskunftspflichten unter Behörden und Organen nach Artikel 32 ATSG[^27] sowie anderen an der Durchführung dieses Gesetzes beteiligten Personen sowie wichtige öffentliche Interessen.
 
-<sup>3</sup> Im übrigen gilt das Bundesgesetz über den Datenschutz (DSG)[^27] und das Informations- und Datenschutzgesetz[^28].
+<sup>3</sup> Im übrigen gilt das Bundesgesetz über den Datenschutz (DSG)[^28] und das Informations- und Datenschutzgesetz[^29].
 
 ## 1.2. Wirkungsorientierte Verwaltungsführung
 
@@ -336,7 +337,7 @@ beschliesst:
 <sup>2</sup> Er sorgt dafür, dass die sozialen Aufgaben in folgenden Leistungsfeldern erfüllt und im Rahmen dieses Gesetzes finanziert werden:
 
 - a) Vollzug der Sozialversicherungen nach Bundesrecht;
-- b) Kinderzulagen nach kantonalem Recht;
+- b)\* Familienzulagen nach Bundesrecht sowie kantonalem Recht;
 - c) Ergänzungsleistungen unter Vorbehalt der Finanzierung als Verbundaufgabe mit den Einwohnergemeinden;
 - d) Prämienverbilligung in der Krankenversicherung;
 - e) Wohnen-Miete;
@@ -364,7 +365,7 @@ beschliesst:
 
 ###### § 27 Sozialregionen
 
-<sup>1</sup> Die Einwohnergemeinden erbringen die ihnen zugewiesenen Aufgaben der Sozialhilfe, der interinstitutionellen Zusammenarbeit und des Vormundschaftsrechtes in Sozialregionen.
+<sup>1</sup> Die Einwohnergemeinden erbringen die ihnen zugewiesenen Aufgaben der Sozialhilfe, der institutionellen Zusammenarbeit sowie des Kindes- und Erwachsenenschutzes in Sozialregionen.\*
 
 <sup>2</sup> Eine Sozialregion muss mindestens 12'000 Einwohner und Einwohnerinnen umfassen. Der Regierungsrat kann mit Rücksicht auf die regionalen Verhältnisse Sozialregionen mit einer geringeren Einwohnerzahl zulassen.
 
@@ -376,15 +377,15 @@ beschliesst:
 
 <sup>1</sup> Die Sozialregion
 
-- a) wählt eine Sozialkommission und Vormundschaftsbehörde, die
+- a)\* wählt eine Sozialkommission, die
   -  grundsätzliche Fragestellungen der sozialen Sicherheit beurteilt,
   -  insbesondere die Sozialhilfe plant, den Bedarf erfasst, die Qualität sichert und darüber entscheidet, ob eine Sozialleistung oder eine Dienstleistung gewährt wird,
-  -  vormundschaftliche Massnahmen anordnet.
+  -  …
 - b) führt einen Sozialdienst, der
-  -  im Einzelfall die Entscheidgrundlagen für die Sozialleistungen und vormundschaftlichen Massnahmen liefert,
+  -  im Einzelfall die Entscheidgrundlagen für die Sozialleistungen sowie die Massnahmen des Kindes- und Erwachsenenschutzes liefert,
   -  mit Klienten und Klientinnen individuelle Ziele vereinbart und die Massnahmen vollzieht und überprüft.
 
-<sup>2</sup> Die Einwohnergemeinden können eigene Sozialkommissionen und Vormundschaftsbehörden bestimmen.
+<sup>2</sup> Die Einwohnergemeinden können eigene Sozialkommissionen bestimmen.\*
 
 ### 1.3.2. Ausgleichskasse und IV-Stelle
 
@@ -394,12 +395,13 @@ beschliesst:
 
 - a) das Bundesrecht über die
   -  Alters- und Hinterlassenenversicherung (AHVG),
-  -  Invalidenversicherung (IVG) nach Artikel 60 IVG[^29],
+  -  Invalidenversicherung (IVG) nach Artikel 60 IVG[^30],
   -  Erwerbsersatzleistungen für Dienstleistende und bei Mutterschaft (EOG),
-  -  Familienzulagen in der Landwirtschaft (FLG);
+  -  Familienzulagen in der Landwirtschaft (FLG),
+  -  Familienzulagen ausserhalb der Landwirtschaft (FamZG);
 - b) das kantonale Recht über die
   -  Ergänzungsleistungen (ELG),
-  -  Kinderzulagen,
+  -  Familienzulagen,
   -  die individuelle Prämienverbilligung (KVG).
 
 <sup>2</sup> Der Regierungsrat kann der Ausgleichskasse mit Zustimmung der Bundesorgane weitere Aufgaben übertragen.
@@ -463,18 +465,18 @@ beschliesst:
 
 <sup>1</sup> Die Haftung des Kantons für den Vollzug der bundesrechtlichen Aufgaben richtet sich ausschliesslich nach der Bundesgesetzgebung.
 
-<sup>2</sup> Bei den vom Kanton der Ausgleichskasse übertragenen Aufgaben gilt das Verantwortlichkeitsgesetz[^30].
+<sup>2</sup> Bei den vom Kanton der Ausgleichskasse übertragenen Aufgaben gilt das Verantwortlichkeitsgesetz[^31].
 
 ### 1.3.3. Familienausgleichskassen
 
 ###### § 37 Durchführung\*
 
-<sup>1</sup> Die Familienausgleichskassen haben die Kinderzulagen nach eidgenössischem und kantonalem Recht festzusetzen und auszuzahlen sowie die Beiträge der Arbeitgebenden und nichterwerbstätigen Personen zu erheben.\*
+<sup>1</sup> Die Familienausgleichskassen haben die Familienzulagen nach eidgenössischem und kantonalem Recht festzusetzen und auszuzahlen sowie die Beiträge der Arbeitgebenden, Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender, Selbständigerwerbenden und nichterwerbstätigen Personen zu erheben.\*
 
 <sup>2</sup> Die Familienausgleichskassen
 
 - a)\* müssen mindestens die im Bundesgesetz vom 24. März 2006 über die Familienzulagen (FamZG) vorgeschriebenen Kinder- und Ausbildungszulagen ausrichten und gewährleisten, dass sie ihre Tätigkeit geordnet und im Einklang mit dem Bundesgesetz, diesem Gesetz und mit ihren eigenen Vorschriften ausüben;
-- b) können die Auszahlung der Kinderzulagen für Arbeitnehmende den Arbeitgebenden übertragen.
+- b)\* können die Auszahlung der Familienzulagen für Arbeitnehmende den Arbeitgebenden übertragen.
 
 <sup>3</sup> Die Familienausgleichskassen sind von kantonalen und kommunalen Steuern befreit.
 
@@ -491,7 +493,7 @@ beschliesst:
 
 <sup>4</sup> Er entzieht die Anerkennung, wenn die Familienausgleichskasse die gesetzlichen Voraussetzungen nicht mehr erfüllt und sie trotz Aufforderung innert angemessener Frist den gesetzmässigen Zustand nicht wieder herstellt.\*
 
-<sup>5</sup> Die Bestimmung der Begriffe Arbeitgebende und Arbeitnehmende richtet sich sinngemäss nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946 (AHVG)[^31].\*
+<sup>5</sup> Die Bestimmung der Begriffe Arbeitgebende und Arbeitnehmende richtet sich sinngemäss nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946 (AHVG)[^32].\*
 
 ###### § 39 Kantonale Familienausgleichskasse
 
@@ -499,10 +501,10 @@ beschliesst:
 
 <sup>2</sup> Die kantonale Familienausgleichskasse
 
-- a)\* kontrolliert die Beitragspflicht der ihr angeschlossenen Arbeitgebenden, Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender und nichterwerbstätigen Personen;
-- b) erhebt die Beiträge für die Kinderzulagen von den beitragspflichtigen Unternehmen und Personen;
+- a)\* kontrolliert die Beitragspflicht der ihr angeschlossenen Arbeitgebenden, Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender, Selbständigerwerbenden und nichterwerbstätigen Personen;
+- b)\* erhebt die Beiträge für die Familienzulagen von den beitragspflichtigen Unternehmen und Personen;
 - c) vergütet der Ausgleichskasse die Verwaltungskosten;
-- d) vollzieht das Bundesgesetz über die Familienzulagen in der Landwirtschaft (FLG) nach § 77ff.
+- d)\* vollzieht das Bundesgesetz über die Familienzulagen in der Landwirtschaft (FLG) sowie das Bundesgesetz über die Familienzulagen (FamZG).
 
 ###### § 40 Kassenzugehörigkeit
 
@@ -512,7 +514,7 @@ beschliesst:
 
 <sup>3</sup> Der kantonalen Familienausgleichskasse haben all diejenigen beizutreten, die keiner privaten Familienausgleichskasse angehören.
 
-<sup>4</sup> Die Bestimmungen des AHVG[^32] über die Kassenzugehörigkeit und den Kassenwechsel sind sinngemäss anwendbar.
+<sup>4</sup> Die Bestimmungen des AHVG[^33] über die Kassenzugehörigkeit und den Kassenwechsel sind sinngemäss anwendbar.
 
 ###### § 41 Kassenrevisionen und Arbeitgeberkontrollen
 
@@ -526,13 +528,13 @@ beschliesst:
 
 <sup>1</sup> Die Familienausgleichskassen haben dem Verwaltungsrat der Ausgleichskasse des Kantons Solothurn (Verwaltungsrat) den Geschäftsbericht einschliesslich des Revisionsberichtes der Kontrollstelle einzureichen.\*
 
-<sup>1<sup>bis</sup></sup> Der Geschäftsbericht oder die zusätzliche besondere Berichterstattung müssen insbesondere je getrennt die Höhe der Beitragssätze und die Summe der Beiträge, das Total der beitragspflichtigen Lohnsummen der diesem Gesetz unterstellten Arbeitgebenden, das Total der Familienzulagen an deren Arbeitnehmende, das Total der Beitragseinnahmen von Seiten der nichterwerbstätigen Person sowie das Total der Familienzulagen an nichterwerbstätige Personen enthalten. Der Verwaltungsrat kann die Einzelheiten der Berichterstattung näher umschreiben.\*
+<sup>1<sup>bis</sup></sup> Der Geschäftsbericht oder die zusätzliche besondere Berichterstattung müssen insbesondere je getrennt die Höhe der Beitragssätze und die Summe der Beiträge, das Total der beitragspflichtigen Lohnsummen der diesem Gesetz unterstellten Arbeitgebenden, das Total der Familienzulagen an deren Arbeitnehmende, das Total der Beitragseinnahmen von Seiten der Selbständigerwerbenden und der nichterwerbstätigen Personen sowie das Total der Familienzulagen an Selbständigerwerbende und an nichterwerbstätige Personen enthalten. Der Verwaltungsrat kann die Einzelheiten der Berichterstattung näher umschreiben.\*
 
 <sup>2</sup> Der Verwaltungsrat der Ausgleichskasse übt die Aufsicht aus. Er
 
 - a) entscheidet über Streitigkeiten zwischen den Familienausgleichskassen;
-- b) genehmigt den Geschäftsbericht;
-- c) berät das Departement.
+- b)\* genehmigt den Geschäftsbericht der kantonalen Familienausgleichskasse;
+- c)\* berät die Familienausgleichskassen und das Departement.
 
 ### 1.3.4. Fachstelle Arbeitslosenversicherung
 
@@ -540,7 +542,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton betreibt eine öffentliche Arbeitslosenkasse. Er bezeichnet eine Amtsstelle und führt regionale Arbeitsvermittlungszentren (RAV) sowie eine Logistik-Stelle (LAM), um arbeitsmarktliche Massnahmen bereitzustellen.
 
-<sup>2</sup> Der Regierungsrat kann Aufgaben der kantonalen Amtsstelle nach Artikel 85 AVIG[^33] an die RAV und das LAM übertragen.
+<sup>2</sup> Der Regierungsrat kann Aufgaben der kantonalen Amtsstelle nach Artikel 85 AVIG[^34] an die RAV und das LAM übertragen.
 
 <sup>3</sup> Für die RAV setzt der Kanton als tripartite Kommission die Kommission für kantonale Arbeitsmarktpolitik (KAP) ein.
 
@@ -687,7 +689,7 @@ beschliesst:
 
 ###### § 57 Gebührentarif
 
-<sup>1</sup> Kantonale Gebühren werden nach dem Gebührentarif[^34] erhoben.
+<sup>1</sup> Kantonale Gebühren werden nach dem Gebührentarif[^35] erhoben.
 
 <sup>2</sup> Kommunale Gebühren sind in rechtsetzenden Reglementen der Einwohnergemeinde festzulegen.
 
@@ -720,11 +722,11 @@ beschliesst:
 
 ###### § 61 Ziel und Zweck
 
-<sup>1</sup> Ziel und Zweck der bundesrechtlichen Sozialversicherungen ergeben sich aus dem Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^35] und der jeweiligen Spezialgesetzgebung des Bundes.
+<sup>1</sup> Ziel und Zweck der bundesrechtlichen Sozialversicherungen ergeben sich aus dem Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^36] und der jeweiligen Spezialgesetzgebung des Bundes.
 
 ###### § 62 Berufliche Vorsorge; Aufsicht
 
-<sup>1</sup> Das Departement führt die Aufsicht über die Vorsorgeeinrichtungen nach Artikel 48 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^36].
+<sup>1</sup> Das Departement führt die Aufsicht über die Vorsorgeeinrichtungen nach Artikel 48 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^37].
 
 ###### § 63 Erlass von Mindestbeiträgen an die AHV, IV und EO
 
@@ -734,7 +736,7 @@ beschliesst:
 
 ###### § 64 Vollzug der obligatorischen Krankenpflegeversicherung durch den Kanton
 
-<sup>1</sup> Die Erstellung der Spitalplanung und der Spitalliste im Sinne des Bundesgesetzes über die Krankenversicherung (KVG)[^37] richtet sich nach den Bestimmungen des Spitalgesetzes[^38]. Der Regierungsrat erstellt die Planung und die Liste der für die obligatorische Krankenpflegeversicherung zugelassenen Pflegeheime.
+<sup>1</sup> Die Erstellung der Spitalplanung und der Spitalliste im Sinne des Bundesgesetzes über die Krankenversicherung (KVG)[^38] richtet sich nach den Bestimmungen des Spitalgesetzes[^39]. Der Regierungsrat erstellt die Planung und die Liste der für die obligatorische Krankenpflegeversicherung zugelassenen Pflegeheime.
 
 <sup>2</sup> Die Prämienverbilligung im Sinne des KVG richtet sich nach den §§ 89 bis 94.
 
@@ -786,7 +788,11 @@ beschliesst:
 
 ###### § 71\* Unterstellung und Beitragspflicht nichterwerbstätiger Personen
 
-<sup>1</sup> Nichterwerbstätige Personen gehören der Familienausgleichskasse derjenigen AHV-Ausgleichskasse an, der sie die AHV-Beiträge entrichten. Wenn diese in ihrem Wohnsitzkanton keine Familienausgleichskasse führt, ist die kantonale Familienausgleichskasse zuständig.
+<sup>1</sup> Nichterwerbstätige Personen gehören der Familienausgleichskasse derjenigen AHV-Ausgleichskasse an, der sie die AHV-Beiträge entrichten. Wenn diese in ihrem Wohnsitzkanton keine Familienausgleichskasse führt, ist die kantonale Familienausgleichskasse zuständig.\*
+
+###### § 71<sup>bis</sup>\* Unterstellung und Beitragspflicht Selbständigerwerbender
+
+<sup>1</sup> Selbständigerwerbende gehören der Familienausgleichskasse derjenigen AHV-Ausgleichskasse an, der sie die AHV-Beiträge entrichten. Wenn diese im Kanton des Sitzes ihres Unternehmens oder, wenn ein solcher fehlt, in ihrem Wohnsitzkanton keine Familienausgleichskasse führt, ist die kantonale Familienausgleichskasse zuständig.
 
 ###### § 72\* Finanzierung der Familienausgleichskassen
 
@@ -794,9 +800,13 @@ beschliesst:
 
 <sup>2</sup> Von nichterwerbstätigen Personen, deren AHV-Beitrag den Mindestbeitrag nach Artikel 10 AHVG übersteigt, werden Beiträge in Prozenten des AHV-Beitrags erhoben. Der Regierungsrat setzt den Prozentsatz einheitlich für alle Familienausgleichskassen, die das vorliegende Gesetz vollziehen, fest.
 
-<sup>3</sup> Die Beiträge an die kantonale Familienausgleichskasse werden vom Verwaltungsrat festgesetzt und sind für die ihr angeschlossenen Beitragspflichtigen der Gruppen Arbeitgebende und Arbeitnehmende nicht beitragspflichtiger Arbeitgebender gleich hoch.
+<sup>2<sup>bis</sup></sup> Von Selbständigerwerbenden werden Beiträge in Prozenten des AHV-pflichtigen Einkommens erhoben. \*
 
-<sup>4</sup> Die Beiträge dienen dazu, die Kinderzulagen zu finanzieren, die Verwaltungskosten der Familienausgleichskassen abzugelten, eine angemessene Schwankungsreserve zu bilden und allfällige Zahlungen an die Lastenausgleiche zu finanzieren.
+<sup>2<sup>ter</sup></sup> Die Familienausgleichskassen legen die Höhe der Beiträge auf den AHV-pflichtigen Lohnsummen und auf den AHV-pflichtigen Einkommen der Selbständigerwerbenden in Prozenten fest.\*
+
+<sup>3</sup> Die Beiträge an die kantonale Familienausgleichskasse werden vom Verwaltungsrat festgesetzt und sind für die ihr angeschlossenen Beitragspflichtigen der Gruppen der Arbeitgebenden und Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender einerseits und der Selbständigerwerbenden andererseits gleich hoch.\*
+
+<sup>4</sup> Die Beiträge dienen dazu, die Familienzulagen zu finanzieren, die Verwaltungskosten der Familienausgleichskassen abzugelten, eine angemessene Schwankungsreserve zu bilden und allfällige Zahlungen an die Lastenausgleiche zu finanzieren.\*
 
 ###### § 73\* Lastenausgleich betreffend Familienzulagen an Arbeitnehmende 1. Durchführung
 
@@ -832,7 +842,7 @@ beschliesst:
 
 ###### § 76<sup>bis</sup>\* Ergänzendes Recht
 
-<sup>1</sup> Die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG)[^39] und des AHVG finden Anwendung, soweit das FamZG, die Verordnung über die Familienzulagen (FamZV)[^40] das Sozialgesetz und die kantonalen Vollzugsvorschriften keine Regelung enthalten.
+<sup>1</sup> Die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG)[^40] und des AHVG finden Anwendung, soweit das FamZG, die Verordnung über die Familienzulagen (FamZV)[^41] das Sozialgesetz und die kantonalen Vollzugsvorschriften keine Regelung enthalten.
 
 <sup>2</sup> Insbesondere sind die Bestimmungen des AHVG und die entsprechenden Ausführungsbestimmungen anwendbar auf
 
@@ -863,9 +873,9 @@ beschliesst:
 
 ###### § 82 Bundesvorgaben und kantonale Bemessungsgrundlagen
 
-<sup>1</sup> Die Leistungen richten sich grundsätzlich nach den Vorgaben des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^41].
+<sup>1</sup> Die Leistungen richten sich grundsätzlich nach den Vorgaben des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^42].
 
-<sup>2</sup> Soweit die Kantone nach ELG[^42] dazu ermächtigt sind, bestimmt der Regierungsrat insbesondere:
+<sup>2</sup> Soweit die Kantone nach ELG[^43] dazu ermächtigt sind, bestimmt der Regierungsrat insbesondere:
 
 - a) die persönlichen Auslagen der Heimbewohner und Heimbewohnerinnen;
 - b) die Begrenzung der Kosten, die wegen eines Aufenthalts in einem Heim berücksichtigt werden, soweit dadurch keine Sozialhilfe beansprucht werden muss;
@@ -880,7 +890,7 @@ beschliesst:
 
 ###### § 84 Durchführung
 
-<sup>1</sup> Die Ausgleichskasse entscheidet über das Begehren nach Artikel 49 Absatz 1 ATSG[^43] in der Regel mit einer Verfügung und zahlt die Ergänzungsleistungen in der Regel monatlich aus.
+<sup>1</sup> Die Ausgleichskasse entscheidet über das Begehren nach Artikel 49 Absatz 1 ATSG[^44] in der Regel mit einer Verfügung und zahlt die Ergänzungsleistungen in der Regel monatlich aus.
 
 <sup>2</sup> Die Ausgleichskasse führt über die Aufwendungen für Ergänzungsleistungen und die ihr erwachsenen Verwaltungskosten je eine besondere Rechnung, macht über das Departement die Bundes-, Kantons- und Gemeindebeiträge geltend und rechnet nach Abschluss des Rechnungsjahres ab.
 
@@ -976,7 +986,7 @@ beschliesst:
 
 ###### § 86 Ziel und Zweck
 
-<sup>1</sup> Die Prämienverbilligung erfolgt in Vollzug des Bundesgesetzes über die Krankenversicherung.[^44]
+<sup>1</sup> Die Prämienverbilligung erfolgt in Vollzug des Bundesgesetzes über die Krankenversicherung.[^45]
 
 ###### § 87 Persönliche Anspruchsvoraussetzungen
 
@@ -995,7 +1005,7 @@ beschliesst:
 
 ###### § 89 Berechnung des Anspruches
 
-<sup>1</sup> Das massgebende Einkommen basiert auf Steuerwerten der letzten rechtskräftigen Steuerveranlagung nach kantonalem Steuergesetz[^45] und besteht aus einem korrigierten satzbestimmenden Einkommen und einem Anteil des satzbestimmenden Vermögens.
+<sup>1</sup> Das massgebende Einkommen basiert auf Steuerwerten der letzten rechtskräftigen Steuerveranlagung nach kantonalem Steuergesetz[^46] und besteht aus einem korrigierten satzbestimmenden Einkommen und einem Anteil des satzbestimmenden Vermögens.
 
 <sup>2</sup> Der Regierungsrat
 
@@ -1071,7 +1081,7 @@ beschliesst:
 
 - a) des anspruchberechtigten Kindes 14'000 Franken nicht übersteigt;
 - b) des Elternteils oder bei Wiederverheiratung seiner Familie, bei der das Kind lebt, nach Abzug der bevorschussten Alimente 44'000 Franken nicht übersteigt;
-- c) des Elternteils, bei dem das Kind lebt, und jenes der Partnerin oder des Partners des Elternteils, nach Abzug der bevorschussten Alimente zusammen 44‘000 Franken nicht übersteigt, und nach dem Steuergesetz[^46] für den Elternteil der Familientarif zur Anwendung gelangt.
+- c) des Elternteils, bei dem das Kind lebt, und jenes der Partnerin oder des Partners des Elternteils, nach Abzug der bevorschussten Alimente zusammen 44‘000 Franken nicht übersteigt, und nach dem Steuergesetz[^47] für den Elternteil der Familientarif zur Anwendung gelangt.
 
 <sup>2</sup> Der Regierungsrat kann die Einkommensgrenzen entsprechend der Entwicklung der steuerbaren, durchschnittlichen Jahreseinkommen um 10 % nach oben oder unten anpassen.
 
@@ -1081,7 +1091,7 @@ beschliesst:
 
 ###### § 97 Umfang des Vorschusses
 
-<sup>1</sup> Der Vorschuss entspricht maximal dem gerichtlich, behördlich oder vertraglich festgelegten individuellen Unterhaltsbeitrag, höchstens aber dem Durchschnitt der minimalen und maximalen einfachen Waisenrente nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG)[^47].
+<sup>1</sup> Der Vorschuss entspricht maximal dem gerichtlich, behördlich oder vertraglich festgelegten individuellen Unterhaltsbeitrag, höchstens aber dem Durchschnitt der minimalen und maximalen einfachen Waisenrente nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG)[^48].
 
 <sup>2</sup> Regelmässige Teilzahlungen der unterhaltspflichtigen Person werden an den Vorschuss angerechnet.
 
@@ -1101,10 +1111,10 @@ beschliesst:
 
 <sup>2</sup> Die Bevorschussungs- und Inkassostelle schöpft alle rechtlichen Möglichkeiten aus und erwirkt Zahlungen, indem sie insbesondere:
 
-- a) Rechtshandlungen nach dem Bundesgesetz über die Schuldbetreibung und den Konkurs[^48] vornimmt;
+- a) Rechtshandlungen nach dem Bundesgesetz über die Schuldbetreibung und den Konkurs[^49] vornimmt;
 - b) Lohnzessionen und Direktzahlungen geltend macht;
 - c) Kinderrenten der Sozialversicherungen direkt zusprechen oder überweisen lässt;
-- d) Arrestforderungen von Vorsorgeguthaben nach dem Bundesgesetz über die berufliche Vorsorge[^49] stellt;
+- d) Arrestforderungen von Vorsorgeguthaben nach dem Bundesgesetz über die berufliche Vorsorge[^50] stellt;
 - e) Sicherheitsleistungen beantragt;
 - f) Strafanträge wegen Vernachlässigung der Unterstützungspflichten stellt.
 
@@ -1176,7 +1186,7 @@ beschliesst:
 
 ###### § 109 Kindesschutz
 
-<sup>1</sup> Die Vormundschaftsbehörden treffen nach dem Zivilgesetzbuch[^50] die geeigneten Massnahmen zum Schutze des Kindes.
+<sup>1</sup> Die Kindesschutzbehörden treffen nach dem Zivilgesetzbuch[^51] die geeigneten Massnahmen zum Schutze des Kindes.\*
 
 <sup>2</sup> Die Einwohnergemeinden können ein ausreichendes Angebot von zusätzlichen Massnahmen zum Schutz der Kinder, insbesondere durch spezialisierte Beratungsstellen organisieren. Der Kanton sorgt für die Koordination der Angebote.
 
@@ -1188,7 +1198,7 @@ beschliesst:
 
 <sup>2</sup> Die Pflegekinderaufsicht erstreckt sich über die Familienpflege, Tagespflege und Heimpflege.
 
-<sup>3</sup> Die Voraussetzungen der Bewilligung und Aufsicht richten sich nach der Verordnung des Bundes über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO)[^51].
+<sup>3</sup> Die Voraussetzungen der Bewilligung und Aufsicht richten sich nach der Verordnung des Bundes über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO)[^52].
 
 <sup>4</sup> Vorbehalten bleiben Bestimmungen für Institutionen, die nach diesem Gesetz oder der Spezialgesetzgebung einer besonderen Bewilligungspflicht und Aufsicht unterstehen.
 
@@ -1318,7 +1328,7 @@ beschliesst:
 
 ###### § 125 Preisgünstiger Wohnraum
 
-<sup>1</sup> Die Förderung von Wohnraum für Haushalte mit geringem Einkommen sowie des Zugangs zu Wohneigentum, insbesondere im Interesse von Familien, allein erziehenden Personen, Menschen mit Behinderungen, bedürftigen älteren Menschen und Personen in Ausbildung, richtet sich nach den Bestimmungen des Bundesgesetzes über die Förderung von preisgünstigem Wohnraum[^52].
+<sup>1</sup> Die Förderung von Wohnraum für Haushalte mit geringem Einkommen sowie des Zugangs zu Wohneigentum, insbesondere im Interesse von Familien, allein erziehenden Personen, Menschen mit Behinderungen, bedürftigen älteren Menschen und Personen in Ausbildung, richtet sich nach den Bestimmungen des Bundesgesetzes über die Förderung von preisgünstigem Wohnraum[^53].
 
 ###### § 126\* …
 
@@ -1346,7 +1356,7 @@ beschliesst:
 
 <sup>2</sup> Die Opferhilfe umfasst Soforthilfe, längerfristige Hilfe, Entschädigung und Genugtuung sowie Schutz des Opfers und Wahrung seiner Rechte im Strafverfahren.
 
-<sup>3</sup> Die Massnahmen und Leistungen der Opferhilfe sowie die Zuständigkeit des Kantons richten sich nach dem Bundesgesetz über die Hilfe an Opfer von Straftaten (Opferhilfegesetz; OHG)[^53].
+<sup>3</sup> Die Massnahmen und Leistungen der Opferhilfe sowie die Zuständigkeit des Kantons richten sich nach dem Bundesgesetz über die Hilfe an Opfer von Straftaten (Opferhilfegesetz; OHG)[^54].
 
 ###### § 130 Beratungsstellen der Opferhilfe
 
@@ -1405,7 +1415,7 @@ beschliesst:
 - b) Institutionen und Aktivitäten der Suchthilfe zu unterstützen;
 - c) Projekte der Suchthilfe fachlich begleiten und zu unterstützen.
 
-<sup>2</sup> Suchtmittelabhängige Personen können nach den Bestimmungen über die fürsorgerische Freiheitsentziehung[^54] zwangshospitalisiert oder in eine geeignete Institution eingewiesen werden.
+<sup>2</sup> Suchtmittelabhängige Personen können nach den Bestimmungen über die fürsorgerische Unterbringung[^55] zwangshospitalisiert oder in eine geeignete Institution eingewiesen werden.\*
 
 ###### § 138 Finanzierung
 
@@ -1418,13 +1428,13 @@ beschliesst:
 
 ###### § 139 Ziel und Zweck
 
-<sup>1</sup> Kanton und Gemeinden sorgen dafür, dass Benachteiligungen von Menschen mit Behinderungen beseitigt oder verringert werden. Sie treffen in ihren Zuständigkeitsbereichen gestützt auf das Behindertengleichstellungsgesetz des Bundes[^55] Massnahmen, um Benachteiligungen von Menschen mit Behinderungen zu verringern oder zu beseitigen.
+<sup>1</sup> Kanton und Gemeinden sorgen dafür, dass Benachteiligungen von Menschen mit Behinderungen beseitigt oder verringert werden. Sie treffen in ihren Zuständigkeitsbereichen gestützt auf das Behindertengleichstellungsgesetz des Bundes[^56] Massnahmen, um Benachteiligungen von Menschen mit Behinderungen zu verringern oder zu beseitigen.
 
 <sup>2</sup> Kanton und Gemeinden ermöglichen, dass erwachsene Menschen mit einer Behinderung in privaten und öffentlich-rechtlichen Institutionen und Heimen diejenigen Leistungen erhalten, die ihrer besonderen Situation angepasst sind.
 
 ###### § 140 Früherfassung und Sonderschulung für Kinder und Jugendliche
 
-<sup>1</sup> Das Volksschulgesetz[^56] regelt die Massnahmen für die Schulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen mit Behinderungen sowie die Früherfassung von vorschulpflichtigen Kindern.
+<sup>1</sup> Das Volksschulgesetz[^57] regelt die Massnahmen für die Schulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen mit Behinderungen sowie die Früherfassung von vorschulpflichtigen Kindern.
 
 ###### § 141 Geschützte Werkstätten, Wohnheime und Tagesstätten für Erwachsene
 
@@ -1432,7 +1442,7 @@ beschliesst:
 
 <sup>2</sup> Die Betreuungszulagen für Menschen mit Behinderungen sind keine Sozialhilfeleistungen.
 
-<sup>3</sup> Als Menschen mit Behinderung gelten Personen, deren Behinderung nach der Invalidenversicherungsgesetzgebung[^57] des Bundes einen Leistungsanspruch begründet sowie Personen im Rentenalter der AHV, die im Zeitpunkt des Heimeintritts einen Anspruch auf eine Rente der Invalidenversicherung gehabt haben.
+<sup>3</sup> Als Menschen mit Behinderung gelten Personen, deren Behinderung nach der Invalidenversicherungsgesetzgebung[^58] des Bundes einen Leistungsanspruch begründet sowie Personen im Rentenalter der AHV, die im Zeitpunkt des Heimeintritts einen Anspruch auf eine Rente der Invalidenversicherung gehabt haben.
 
 ## 4.8. Pflege
 
@@ -1566,9 +1576,9 @@ beschliesst:
 
 <sup>3</sup> Geldleistungen dürfen weder gepfändet noch abgetreten noch mit Gegenforderungen der Gemeinde verrechnet oder zur Bezahlung von Schulden verwendet werden.
 
-###### § 151 Massnahmen aus Strafrecht, Vormundschaftsrecht und Verhaltensauffälligkeit
+###### § 151 Massnahmen aus Strafrecht, Kindes- und Erwachsenenschutzrecht sowie Verhaltensauffälligkeit\*
 
-<sup>1</sup> Vormundschaftliche Massnahmen, einschliesslich Kindesschutzmassnahmen, sowie Betreuungsmassnahmen und Heimaufenthalte von verhaltensauffälligen Menschen ohne IV-Anspruch gelten unter Vorbehalt der Spezialgesetzgebung als Sozialhilfeleistung.
+<sup>1</sup> Massnahmen des Kindes- und Erwachsenenschutzes sowie Betreuungsmassnahmen und Heimaufenthalte von verhaltensauffälligen Menschen ohne IV-Anspruch gelten unter Vorbehalt der Spezialgesetzgebung als Sozialhilfeleistung.\*
 
 <sup>2</sup> Die Kosten für den Strafvollzug und strafrechtliche Massnahmen werden vom Kanton getragen.
 
@@ -1588,7 +1598,9 @@ beschliesst:
 
 <sup>1</sup> Die Einwohnergemeinde prüft das Vorliegen von Ansprüchen aus der Unterhaltspflicht der Eltern und setzt sie durch, indem sie mit pflichtigen Personen eine Vereinbarung über Art und Umfang der Leistung trifft oder die erforderlichen zivilprozessualen Massnahmen ergreift.
 
-<sup>2</sup> Der Kanton prüft Ansprüche aus der Unterstützungspflicht der Verwandten und setzt sie durch, indem er mit pflichtigen Personen eine Vereinbarung trifft oder die erforderlichen zivilprozessualen Massnahmen ergreift.
+<sup>2</sup> Kommen die Einwohnergemeinden für die Kosten von Kindesschutzmassnahmen auf, entscheidet in erster Linie die Kindesschutzbehörde über die Durchsetzung der Unterhaltspflicht gegenüber den Eltern, indem sie namens des betroffenen Gemeinwesens mit den Eltern eine Vereinbarung über Art und Umfang der Leistung trifft oder die erforderlichen zivilprozessualen Massnahmen ergreift.\*
+
+<sup>3</sup> Der Kanton prüft Ansprüche aus der Unterstützungspflicht der Verwandten und setzt sie durch, indem er mit pflichtigen Personen eine Vereinbarung trifft oder die erforderlichen zivilprozessualen Massnahmen ergreift.\*
 
 ## 5.3. Leistungen bei Asyl
 
@@ -1602,7 +1614,7 @@ beschliesst:
 
 ###### § 156 Sozialhilfeleistungen an asyl- und schutzsuchende Personen ohne Aufenthaltsbewilligung
 
-<sup>1</sup> Die Sozialhilfe an asyl- und schutzsuchende Personen ohne Aufenthaltsbewilligung sowie an vorläufig aufgenommene Personen richtet sich im Rahmen der vom Bund gewährten Beiträge nach den Bestimmungen des Bundesrechts[^58]. Der Regierungsrat erlässt Richtlinien über die Leistungen.
+<sup>1</sup> Die Sozialhilfe an asyl- und schutzsuchende Personen ohne Aufenthaltsbewilligung sowie an vorläufig aufgenommene Personen richtet sich im Rahmen der vom Bund gewährten Beiträge nach den Bestimmungen des Bundesrechts[^59]. Der Regierungsrat erlässt Richtlinien über die Leistungen.
 
 <sup>2</sup> Der Kanton vergütet die Aufwendungen der Einwohnergemeinden und entrichtet ihnen einen Pauschalbeitrag an die Verwaltungskosten.
 
@@ -1622,7 +1634,7 @@ beschliesst:
 
 ###### § 159 Rechtsmittel im Allgemeinen
 
-<sup>1</sup> Der Rechtsschutz richtet sich nach dem Gesetz über die Gerichtsorganisation[^59] und dem Verwaltungsrechtspflegegesetz[^60], sofern nicht Bundesrecht anwendbar ist oder dieses Gesetz nichts anderes bestimmt.
+<sup>1</sup> Der Rechtsschutz richtet sich nach dem Gesetz über die Gerichtsorganisation[^60] und dem Verwaltungsrechtspflegegesetz[^61], sofern nicht Bundesrecht anwendbar ist oder dieses Gesetz nichts anderes bestimmt.
 
 <sup>2</sup> Gegen erstinstanzliche Verfügungen der Behörden der Einwohnergemeinden und der Sozialregionen kann innert zehn Tagen beim Departement Beschwerde geführt werden.
 
@@ -1630,15 +1642,15 @@ beschliesst:
 
 ###### § 160 Rechtsmittel bei Sozialversicherungen und Ergänzungsleistungen
 
-<sup>1</sup> Gegen Verfügungen der Sozialversicherungsträger, die gestützt auf das Sozialversicherungsrecht des Bundes und das ELG ergehen, kann nach den Vorschriften des Bundesgesetzes über den allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^61] und der Spezialgesetzgebung des Bundes ein Rechtsmittel erhoben werden; davon ausgenommen sind prozess- und verfahrensleitende Verfügungen.
+<sup>1</sup> Gegen Verfügungen der Sozialversicherungsträger, die gestützt auf das Sozialversicherungsrecht des Bundes und das ELG ergehen, kann nach den Vorschriften des Bundesgesetzes über den allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^62] und der Spezialgesetzgebung des Bundes ein Rechtsmittel erhoben werden; davon ausgenommen sind prozess- und verfahrensleitende Verfügungen.
 
-<sup>2</sup> Auf Verfügungen der Sozialversicherungsträger über die Kinderzulagen nach kantonalem Recht und über die Prämienverbilligungen nach KVG sind die Bestimmungen des ATSG[^62] sinngemäss anwendbar.
+<sup>2</sup> Auf Verfügungen der Sozialversicherungsträger über die Kinderzulagen nach kantonalem Recht und über die Prämienverbilligungen nach KVG sind die Bestimmungen des ATSG[^63] sinngemäss anwendbar.
 
 <sup>3</sup> Gegen Einspracheentscheide und verfahrensleitende Verfügungen der Sozialversicherungsträger kann beim Versicherungsgericht Beschwerde geführt werden.
 
 ###### § 161 Schiedsgerichte
 
-<sup>1</sup> Der Kantonsrat setzt die Schiedsgerichte für Streitigkeiten nach Artikel 26 IVG[^63] Artikel 89 KVG[^64], Artikel 57 UVG[^65] und Artikel 27 MVG[^66] ein. Er bezeichnet für alle Schiedsgerichte einen gemeinsamen Obmann und ein gemeinsames Sekretariat. Er bestimmt das Verfahren und die Organisation.
+<sup>1</sup> Der Kantonsrat setzt die Schiedsgerichte für Streitigkeiten nach Artikel 26 IVG[^64] Artikel 89 KVG[^65], Artikel 57 UVG[^66] und Artikel 27 MVG[^67] ein. Er bezeichnet für alle Schiedsgerichte einen gemeinsamen Obmann und ein gemeinsames Sekretariat. Er bestimmt das Verfahren und die Organisation.
 
 ###### § 162\* …
 
@@ -1650,7 +1662,7 @@ beschliesst:
 
 ###### § 164 Rückerstattung unrechtmässiger Leistungen
 
-<sup>1</sup> Unrechtmässig erwirkte Geldleistungen sind zurückzuerstatten. Für die Kinderzulagen gelten die Bestimmungen des ATSG[^67] sinngemäss.
+<sup>1</sup> Unrechtmässig erwirkte Geldleistungen sind zurückzuerstatten.\*
 
 <sup>2</sup> Geldleistungen, die trotz festgelegter Bedingungen und Auflagen und nach Mahnung zweckwidrig verwendet werden, sind zurückzuerstatten.
 
@@ -1682,7 +1694,7 @@ beschliesst:
 
 ###### § 169 Zuweisung zu einer Sozialregion
 
-<sup>1</sup> Erbringen Einwohnergemeinden fünf Jahre nach Inkrafttreten dieses Gesetzes die zugewiesenen Aufgaben der Sozialhilfe, der interinstitutionellen Zusammenarbeit oder des Vormundschaftsrechtes noch nicht in einer Sozialregion, legt der Regierungsrat die Sozialregion fest oder weist Einwohnergemeinden einer bestehenden Sozialregion zu.
+<sup>1</sup> Erbringen Einwohnergemeinden fünf Jahre nach Inkrafttreten dieses Gesetzes die zugewiesenen Aufgaben der Sozialhilfe, der interinstitutionellen Zusammenarbeit oder des Kindes- und Erwachsenenschutzes noch nicht in einer Sozialregion, legt der Regierungsrat die Sozialregion fest oder weist Einwohnergemeinden einer bestehenden Sozialregion zu.\*
 
 ## 7.2. Strafen
 
@@ -1842,55 +1854,106 @@ GS 102, 14
 | 24.08.2011 | 01.01.2012 | § 22 Abs. 2, f) | geändert | GS 2011, 21 |
 | 24.08.2011 | 01.01.2012 | § 22 Abs. 2, g) | eingefügt | GS 2011, 21 |
 | 09.11.2011 | 01.01.2012 | § 2 Abs. 1, a) | geändert | GS 2011, 30 |
-| 09.11.2011 | 01.01.2012 | § 2 Abs. 1, a) | geändert | GS 2011, 30 |
-| 09.11.2011 | 01.01.2012 | § 2 Abs. 1, a), 9. | eingefügt | GS 2011, 30 |
 | 09.11.2011 | 01.01.2012 | § 2 Abs. 1, a), 9. | eingefügt | GS 2011, 30 |
 | 09.11.2011 | 01.01.2012 | § 55 Abs. 1, f) | geändert | GS 2011, 29 |
 | 09.11.2011 | 01.01.2012 | § 55 Abs. 1, g) | eingefügt | GS 2011, 29 |
 | 09.11.2011 | 01.01.2012 | § 64<sup>bis</sup> | eingefügt | GS 2011, 30 |
-| 09.11.2011 | 01.01.2012 | § 64<sup>bis</sup> | eingefügt | GS 2011, 30 |
-| 09.11.2011 | 01.01.2012 | § 64<sup>ter</sup> | eingefügt | GS 2011, 30 |
 | 09.11.2011 | 01.01.2012 | § 64<sup>ter</sup> | eingefügt | GS 2011, 30 |
 | 09.11.2011 | 01.01.2012 | § 89 Abs. 3 | geändert | GS 2011, 30 |
-| 09.11.2011 | 01.01.2012 | § 89 Abs. 3 | geändert | GS 2011, 30 |
 | 09.11.2011 | 01.01.2012 | § 91 Abs. 1 | geändert | GS 2011, 30 |
-| 09.11.2011 | 01.01.2012 | § 91 Abs. 1 | geändert | GS 2011, 30 |
-| 09.11.2011 | 01.01.2012 | § 91 Abs. 2 | aufgehoben | GS 2011, 30 |
 | 09.11.2011 | 01.01.2012 | § 91 Abs. 2 | aufgehoben | GS 2011, 30 |
 | 09.11.2011 | 01.01.2012 | § 144<sup>bis</sup> | eingefügt | GS 2011, 29 |
 | 09.11.2011 | 01.01.2012 | § 144<sup>ter</sup> | eingefügt | GS 2011, 29 |
 | 09.11.2011 | 01.01.2012 | § 144<sup>quater</sup> | eingefügt | GS 2011, 29 |
 | 09.11.2011 | 01.01.2012 | § 179 | eingefügt | GS 2011, 29 |
+| 25.01.2012 | 01.01.2013 | § 2 Abs. 2, c) | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 27 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 28 Abs. 1, a) | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 28 Abs. 1, a), 3. | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 28 Abs. 1, b), 1. | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 28 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 109 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 137 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 151 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 151 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 154 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 154 Abs. 3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 169 Abs. 1 | geändert | GS 2012, 8 |
+| 30.10.2012 | 01.01.2013 | Ingress | geändert | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 2 Abs. 1, a), 8. | geändert | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 2 Abs. 1, a), 9. | geändert | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 2 Abs. 1, a), 10. | eingefügt | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 2 Abs. 1, b) | aufgehoben | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 8 Abs. 1 | geändert | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 25 Abs. 2, b) | geändert | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 29 Abs. 1, a), 4. | geändert | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 29 Abs. 1, a), 5. | eingefügt | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 29 Abs. 1, b), 2. | geändert | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 37 Abs. 1 | geändert | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 37 Abs. 2, b) | geändert | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 39 Abs. 2, a) | geändert | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 39 Abs. 2, b) | geändert | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 39 Abs. 2, d) | geändert | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 42 Abs. 1<sup>bis</sup> | geändert | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 42 Abs. 2, b) | geändert | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 42 Abs. 2, c) | geändert | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 71 Abs. 1 | geändert | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 71<sup>bis</sup> | eingefügt | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 72 Abs. 2<sup>bis</sup> | eingefügt | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 72 Abs. 2<sup>ter</sup> | eingefügt | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 72 Abs. 3 | geändert | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 72 Abs. 4 | geändert | GS 2012, 75 |
+| 30.10.2012 | 01.01.2013 | § 164 Abs. 1 | geändert | GS 2012, 75 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 31.01.2007 | 01.01.2008 | Erstfassung | GS 102, 14 |
+| Ingress | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
 | § 2 Abs. 1, a) | 09.11.2011 | 01.01.2012 | geändert | GS 2011, 30 |
-| § 2 Abs. 1, a) | 09.11.2011 | 01.01.2012 | geändert | GS 2011, 30 |
+| § 2 Abs. 1, a), 8. | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
 | § 2 Abs. 1, a), 9. | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 30 |
-| § 2 Abs. 1, a), 9. | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 30 |
+| § 2 Abs. 1, a), 9. | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
+| § 2 Abs. 1, a), 10. | 30.10.2012 | 01.01.2013 | eingefügt | GS 2012, 75 |
+| § 2 Abs. 1, b) | 30.10.2012 | 01.01.2013 | aufgehoben | GS 2012, 75 |
+| § 2 Abs. 2, c) | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 8 Abs. 1 | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
 | § 17 Abs. 1, d<sup>bis</sup>) | 17.05.2009 | 01.01.2009 | eingefügt | - |
 | § 22 Abs. 2, f) | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 21 |
 | § 22 Abs. 2, g) | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
+| § 25 Abs. 2, b) | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
+| § 27 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 28 Abs. 1, a) | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 28 Abs. 1, a), 3. | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 28 Abs. 1, b), 1. | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 28 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 29 Abs. 1, a), 4. | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
+| § 29 Abs. 1, a), 5. | 30.10.2012 | 01.01.2013 | eingefügt | GS 2012, 75 |
+| § 29 Abs. 1, b), 2. | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
 | § 37 | 27.08.2008 | 01.01.2009 | Sachüberschrift geändert | - |
 | § 37 Abs. 1 | 27.08.2008 | 01.01.2009 | geändert | - |
+| § 37 Abs. 1 | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
 | § 37 Abs. 2, a) | 27.08.2008 | 01.01.2009 | geändert | - |
+| § 37 Abs. 2, b) | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
 | § 38 Abs. 1, b) | 27.08.2008 | 01.01.2009 | geändert | - |
 | § 38 Abs. 2 | 27.08.2008 | 01.01.2009 | geändert | - |
 | § 38 Abs. 3 | 27.08.2008 | 01.01.2009 | eingefügt | - |
 | § 38 Abs. 4 | 27.08.2008 | 01.01.2009 | eingefügt | - |
 | § 38 Abs. 5 | 27.08.2008 | 01.01.2009 | eingefügt | - |
 | § 39 Abs. 2, a) | 27.08.2008 | 01.01.2009 | geändert | - |
+| § 39 Abs. 2, a) | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
+| § 39 Abs. 2, b) | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
+| § 39 Abs. 2, d) | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
 | § 42 Abs. 1 | 27.08.2008 | 01.01.2009 | geändert | - |
 | § 42 Abs. 1<sup>bis</sup> | 27.08.2008 | 01.01.2009 | eingefügt | - |
+| § 42 Abs. 1<sup>bis</sup> | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
+| § 42 Abs. 2, b) | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
+| § 42 Abs. 2, c) | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
 | § 55 Abs. 1, f) | 09.11.2011 | 01.01.2012 | geändert | GS 2011, 29 |
 | § 55 Abs. 1, g) | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 29 |
 | § 56 Abs. 1, c) | 27.06.2007 | 15.10.2007 | eingefügt | - |
 | § 64<sup>bis</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 30 |
-| § 64<sup>bis</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 30 |
-| § 64<sup>ter</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 30 |
 | § 64<sup>ter</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 30 |
 | Titel 3.2. | 27.08.2008 | 01.01.2009 | geändert | - |
 | § 66 | 27.08.2008 | 01.01.2009 | totalrevidiert | - |
@@ -1900,7 +1963,13 @@ GS 102, 14
 | § 69 | 27.08.2008 | 01.01.2009 | aufgehoben | - |
 | § 70 | 27.08.2008 | 01.01.2009 | aufgehoben | - |
 | § 71 | 27.08.2008 | 01.01.2009 | totalrevidiert | - |
+| § 71 Abs. 1 | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
+| § 71<sup>bis</sup> | 30.10.2012 | 01.01.2013 | eingefügt | GS 2012, 75 |
 | § 72 | 27.08.2008 | 01.01.2009 | totalrevidiert | - |
+| § 72 Abs. 2<sup>bis</sup> | 30.10.2012 | 01.01.2013 | eingefügt | GS 2012, 75 |
+| § 72 Abs. 2<sup>ter</sup> | 30.10.2012 | 01.01.2013 | eingefügt | GS 2012, 75 |
+| § 72 Abs. 3 | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
+| § 72 Abs. 4 | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
 | § 73 | 27.08.2008 | 01.01.2009 | totalrevidiert | - |
 | § 74 | 27.08.2008 | 01.01.2009 | totalrevidiert | - |
 | § 75 | 27.08.2008 | 01.01.2009 | totalrevidiert | - |
@@ -1921,19 +1990,24 @@ GS 102, 14
 | § 85<sup>sexies</sup> | 17.05.2009 | 01.01.2009 | eingefügt | - |
 | § 85<sup>septies</sup> | 17.05.2009 | 01.01.2009 | eingefügt | - |
 | § 89 Abs. 3 | 09.11.2011 | 01.01.2012 | geändert | GS 2011, 30 |
-| § 89 Abs. 3 | 09.11.2011 | 01.01.2012 | geändert | GS 2011, 30 |
 | § 91 Abs. 1 | 09.11.2011 | 01.01.2012 | geändert | GS 2011, 30 |
-| § 91 Abs. 1 | 09.11.2011 | 01.01.2012 | geändert | GS 2011, 30 |
-| § 91 Abs. 2 | 09.11.2011 | 01.01.2012 | aufgehoben | GS 2011, 30 |
 | § 91 Abs. 2 | 09.11.2011 | 01.01.2012 | aufgehoben | GS 2011, 30 |
 | § 93 Abs. 2 | 27.06.2007 | 15.10.2007 | geändert | - |
 | § 93 Abs. 3 | 27.06.2007 | 15.10.2007 | eingefügt | - |
+| § 109 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 126 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
+| § 137 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 144<sup>bis</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 29 |
 | § 144<sup>ter</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 29 |
 | § 144<sup>quater</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 29 |
+| § 151 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 151 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 154 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 154 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
 | § 162 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 163 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
+| § 164 Abs. 1 | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
+| § 169 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 172 Abs. 1, b), 5. | 17.05.2009 | 01.01.2009 | eingefügt | - |
 | § 178 | 27.08.2008 | 01.01.2009 | eingefügt | - |
 | § 179 | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 29 |
@@ -1957,54 +2031,54 @@ GS 102, 14
 [^17]: SR 833.1.
 [^18]: SR 834.1.
 [^19]: SR 836.1.
-[^20]: SR 837.0.
-[^21]: SR 851.1.
-[^22]: SR 210.
-[^23]: SR 851.1.
-[^24]: SR 830.1.
+[^20]: SR 836.2.
+[^21]: SR 837.0.
+[^22]: SR 851.1.
+[^23]: SR 210.
+[^24]: SR 851.1.
 [^25]: SR 830.1.
 [^26]: SR 830.1.
-[^27]: SR 235.1.
-[^28]: BGS 114.1.
-[^29]: SR 831.20.
-[^30]: BGS 124.21.
-[^31]: SR 831.10.
+[^27]: SR 830.1.
+[^28]: SR 235.1.
+[^29]: BGS 114.1.
+[^30]: SR 831.20.
+[^31]: BGS 124.21.
 [^32]: SR 831.10.
-[^33]: SR 837.0.
-[^34]: BGS 615.11.
-[^35]: SR 830.1.
-[^36]: SR 831.40.
-[^37]: SR 832.10.
-[^38]: BGS 817.11.
-[^39]: SR 830.1.
-[^40]: SR 836.21.
-[^41]: SR 831.30.
+[^33]: SR 831.10.
+[^34]: SR 837.0.
+[^35]: BGS 615.11.
+[^36]: SR 830.1.
+[^37]: SR 831.40.
+[^38]: SR 832.10.
+[^39]: BGS 817.11.
+[^40]: SR 830.1.
+[^41]: SR 836.21.
 [^42]: SR 831.30.
-[^43]: SR 830.1.
-[^44]: SR 832.10.
-[^45]: BGS 614.11.
+[^43]: SR 831.30.
+[^44]: SR 830.1.
+[^45]: SR 832.10.
 [^46]: BGS 614.11.
-[^47]: SR 831.10.
-[^48]: SR 281.1.
-[^49]: SR 831.40.
-[^50]: SR 210.
-[^51]: SR 211.222.238.
-[^52]: SR 842.
-[^53]: SR 312.5.
-[^54]: SR 210; BGS 211.1.
-[^55]: SR 151.3.
-[^56]: BGS 413.111.
-[^57]: SR 831.20.
-[^58]: SR 142.31.
-[^59]: BGS 125.12.
-[^60]: BGS 124.11.
-[^61]: SR 830.1.
+[^47]: BGS 614.11.
+[^48]: SR 831.10.
+[^49]: SR 281.1.
+[^50]: SR 831.40.
+[^51]: SR 210.
+[^52]: SR 211.222.238.
+[^53]: SR 842.
+[^54]: SR 312.5.
+[^55]: SR 210; BGS 211.1.
+[^56]: SR 151.3.
+[^57]: BGS 413.111.
+[^58]: SR 831.20.
+[^59]: SR 142.31.
+[^60]: BGS 125.12.
+[^61]: BGS 124.11.
 [^62]: SR 830.1.
-[^63]: SR 831.20.
-[^64]: SR 832.10.
-[^65]: SR 832.20.
-[^66]: SR 833.1.
-[^67]: SR 830.1.
+[^63]: SR 830.1.
+[^64]: SR 831.20.
+[^65]: SR 832.10.
+[^66]: SR 832.20.
+[^67]: SR 833.1.
 [^68]: SR 311.0.
 [^69]: BGS 131.81.
 [^70]: SR 831.10.
