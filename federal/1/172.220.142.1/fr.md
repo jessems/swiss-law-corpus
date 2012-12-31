@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/191"
 title: "Règlement de prévoyance du 3 décembre 2007 de la Caisse de prévoyance du domaine des EPF pour le personnel du domaine des EPF (RP-EPF 1)"
 short: "RP-EPF 1"
 lang: "fr"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/191/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-191-20120701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/191/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-191-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Règlement de prévoyance
 de la Caisse de prévoyance du domaine des EPF
 pour le personnel du domaine des EPF
 (RP-EPF 1)
-du 3 décembre 2007 (Etat le 1er juillet 2012)
+du 3 décembre 2007 (Etat le 1er janvier 2013)
 
 L’organe paritaire de la caisse de prévoyance du domaine des EPF (OP EPF),
 vu l’art. 32c, al. 3, de la loi du 24 mars 2000 sur le personnel de la Confédération1,
@@ -194,8 +194,8 @@ requises.
 Introduit après l’approbation par le CF au sens d’une correction selon l’art. 10, al. 1, de la
 loi du 18 juin 2004 sur les publications officielles (RS 170.512).
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 
 3
 
@@ -327,9 +327,10 @@ moment où il est convenu de prolonger le contrat;
 5
 
 172.220.142.1
-b
 
 Personnel de la Confédération
+
+b
 
 qui exercent une activité accessoire pour le compte d’un employeur affilié à
 la caisse de prévoyance du domaine des EPF et sont déjà assujetties à
@@ -340,6 +341,8 @@ c.
 
 qui sont invalides au sens de la LAI, à raison de 70 % au moins;
 
+cbis.5 qui, au sens de l’art. 26a LPP, restent assurées à titre provisoire auprès de
+l’institution de prévoyance tenue de leur verser des prestations;
 d.
 
 dont le salaire annuel est inférieur au salaire minimum selon art. 7 LPP;
@@ -364,11 +367,11 @@ a.
 avec la résiliation des rapports de travail, pour autant qu’à cette date la personne assurée ne soit pas mise au bénéfice de prestations de vieillesse ou
 d’invalidité;
 
-b.5 lorsque la personne assurée a atteint l’âge de 65 ans, sous réserve de
+b.6 lorsque la personne assurée a atteint l’âge de 65 ans, sous réserve de
 l’art. 18b.
 c.
 
-...6
+…7
 
 2 La personne concernée reste toutefois assurée à PUBLICA contre les risques de
 
@@ -376,7 +379,7 @@ décès et d’invalidité pendant un mois après la résiliation des rapports d
 prestations correspondent aux prestations assurées à la fin des rapports de travail. Si
 une nouvelle relation de prévoyance prend naissance avant la fin de ce délai, la
 nouvelle institution de prévoyance est compétente.
-Art. 18a7
+Art. 18a8
 
 Maintien de la prévoyance en cas de congé non payé
 
@@ -385,27 +388,30 @@ tenu de l’art. 29 et des dispositions relatives au droit du travail, maintenir
 ou partiellement la couverture d’assurance qu’elle avait jusqu’alors.
 
 5
-
 6
 
 7
 
+8
+
 6
 
+Introduit par le ch. I de la D de l’OP EPF du 24 mars 2012, approuvée par le CF le 15
+mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 993).
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 Abrogée par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
-Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, avec effet au 1er juillet
-2012 (RO 2012 2091).
+Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, avec effet au 1er juil. 2012
+(RO 2012 2091).
 Introduit par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
-Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis le 1er
-juillet 2012 (RO 2012 2091).
+Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 
 R de prévoyance de la Caisse de prévoyance du domaine des EPF
 pour le personnel du domaine des EPF
 
-Art. 18b8
+Art. 18b9
 
 172.220.142.1
 
@@ -414,7 +420,7 @@ Maintien de la prévoyance vieillesse après l’âge de 65 ans
 Si les rapports de travail se poursuivent après l’âge de 65 ans, la prévoyance vieillesse de la personne assurée est maintenue jusqu’à la cessation des rapports de
 travail, mais au plus tard jusqu’à l’âge de 70 ans. La personne assurée peut, si elle le
 demande, renoncer au maintien de sa prévoyance vieillesse.
-Art. 18c9
+Art. 18c10
 
 Maintien de la prévoyance en cas de réduction du salaire annuel
 déterminant
@@ -445,7 +451,7 @@ l’employeur pour chaque catégorie de personnes assurées, sur la base de prin
 unifiés tenant compte des dispositions de la LPP et de ses dispositions d’exécution.
 3 Le salaire annuel déterminant ne doit pas dépasser le revenu soumis à la cotisation
 
-de l’AVS de la personne assurée. Les art. 18a et 18c sont réservés.10
+de l’AVS de la personne assurée. Les art. 18a et 18c sont réservés.11
 4 L’employeur peut définir à l’avance le salaire annuel déterminant en se basant sur
 
 le dernier salaire annuel connu. Il doit tenir compte des modifications convenues
@@ -455,21 +461,21 @@ base du salaire moyen du groupe professionnel concerné.
 
 pour l’obligation de cotiser est celui qui figure sur l’attestation des salaires soumis à
 
-8
-
 9
 
 10
 
+11
+
 Introduit par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
-Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis le 1er
-juillet 2012 (RO 2012 2091).
+Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis
+le 1er juil. 2012 (RO 2012 2091).
 Introduit par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
-Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis le 1er
-juillet 2012 (RO 2012 2091).
+Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis
+le 1er juil. 2012 (RO 2012 2091).
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 
 7
 
@@ -498,15 +504,15 @@ au plus au montant-limite inférieur conformément à l’art. 8, al. 1, LPP.
 sens de l’al. 2 est réduit en fonction du droit à la rente partielle.
 4 Le gain assuré maximum maintenu est déterminé sur la base du gain assuré qui
 
-était valable immédiatement avant une réduction.11
-Art. 21
+était valable immédiatement avant une réduction.12
+Art. 2113
 
 Activité à temps partiel
 
-Le salaire annuel déterminant des personnes exerçant une activité à temps partiel
-correspond au salaire qu’elles obtiendraient avec un taux d’occupation de 100 %. Le
-gain assuré correspond au salaire annuel déterminant, déduction faite du montant de
-coordination pondéré en fonction du taux d’occupation effectif.
+Le salaire annuel déterminant des personnes assurées exerçant une activité à temps
+partiel correspond au salaire qu’elles obtiendraient à un taux d’occupation de 100 %.
+Le gain assuré correspond au salaire annuel déterminant, déduction faite du montant
+de coordination, converti au taux d’occupation déterminant pour l’assurance.
 Art. 22
 
 Revenus non assurables
@@ -523,26 +529,31 @@ Cotisations d’épargne et prime de risque
 
 Le gain assuré est déterminant pour le calcul des cotisations d’épargne et de la prime
 de risque.
+
+12
+
+13
+
+8
+
+Introduit par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
+Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
+Nouvelle teneur selon le ch. I de la D de l’OP EPF du 24 mars 2012, approuvée par le CF
+le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 993).
+
+R de prévoyance de la Caisse de prévoyance du domaine des EPF
+pour le personnel du domaine des EPF
+
 Art. 24
+
+172.220.142.1
 
 Cotisations d’épargne
 
 1 Les cotisations d’épargne sont perçues dès le 1er janvier de l’année suivant le
 
 21e anniversaire de la personne salariée et sont échelonnées selon l’âge. La somme
-11
-
-8
-
-Introduit par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
-Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis le 1er
-juillet 2012 (RO 2012 2091).
-
-R de prévoyance de la Caisse de prévoyance du domaine des EPF
-pour le personnel du domaine des EPF
-
-172.220.142.1
-
 des cotisations d’épargne selon l’al. 2 forme les bonifications de vieillesse de chaque
 personne assurée.
 2 Les différents plans de prévoyance fixent les cotisations d’épargne suivantes:
@@ -555,6 +566,8 @@ compris et pour les personnes rémunérées par un forfait:
 b.
 
 c.
+
+14
 
 Classe d’âge
 (Classe de cotisation)
@@ -663,17 +676,13 @@ de vieillesse
 14,30
 17,50
 27,10
-34,00.12
+34,00
 
-3 L’âge pour la définition des cotisations d’épargne et ainsi des bonifications de
-
-vieillesse correspond à la différence entre l’année du calendrier civil en cours et
-l’année de naissance de la personne assurée.
-12
+14
 
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 
 9
 
@@ -681,6 +690,10 @@ le 1er juillet 2012 (RO 2012 2091).
 
 Personnel de la Confédération
 
+3 L’âge pour la définition des cotisations d’épargne et ainsi des bonifications de
+
+vieillesse correspond à la différence entre l’année du calendrier civil en cours et
+l’année de naissance de la personne assurée.
 4 Le changement de classe de cotisation selon l’al. 1 a lieu le 1er janvier de l’année
 qui suit l’anniversaire correspondant à la limite de la classe d’âge.
 
@@ -731,16 +744,12 @@ Cotisation d’épargne volontaire (%)
 
 2.00
 
-4 Avant le 30 novembre de l’année en cours, l’employeur communique à PUBLICA
+4 L’employeur communique à PUBLICA si la personne assurée a opté pour un plan
 
-si la personne assurée a opté pour un plan de prévoyance complémentaire en précisant lequel, si elle change de plan ou y renonce complètement,. La mutation produit
-son effet au 1er janvier suivant.
-5 La
-
-personne assurée peut opter pour un plan de prévoyance complémentaire,
-changer ce plan ou y renoncer une fois par année. L’al. 4 est déterminant pour les
-délais d’annonce et d’application.
-
+de prévoyance complémentaire en précisant lequel, si elle change de plan ou y
+renonce complètement. La mutation prend effet le premier jour du mois qui suit
+l’annonce.15
+5 ...16
 6 Le gain assuré de la personne assurée sert de base pour la définition de la cotisation
 
 d’épargne volontaire.
@@ -751,26 +760,35 @@ logement (art. 92) ou de transferts en cas de divorce (art. 98). Les règles de 
 concernant la gestion de l’avoir de vieillesse sont applicables pour la gestion du
 compte PC. Le taux d’intérêt s’appliquant aux cotisations d’épargne volontaires
 respectivement au compte PC, est fixé à l’annexe 1.
-Art. 26
-1 Une
-
-Prime de risque
-
-prime de risque calculée en pour cent du salaire assuré est perçue pour
-l’assurance des risques décès et invalidité. Le taux de la prime de risque est identique pour toutes les classes d’âge.
+15
+16
 
 10
+
+Nouvelle teneur selon le ch. I de la D de l’OP EPF du 24 mars 2012, approuvée par le CF
+le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 993).
+Abrogé par le ch. I de la D de l’OP EPF du 24 mars 2012, approuvée par le CF le 15 mars
+2013, avec effet au 1er janv. 2013 (RO 2013 993).
 
 R de prévoyance de la Caisse de prévoyance du domaine des EPF
 pour le personnel du domaine des EPF
 
+Art. 26
+
 172.220.142.1
+
+Prime de risque
+
+1 Une
+
+prime de risque calculée en pour cent du salaire assuré est perçue pour
+l’assurance des risques décès et invalidité. Le taux de la prime de risque est identique pour toutes les classes d’âge.
 
 2 La prime de risque est payée par la personne assurée et par l’employeur. La part de
 
 la personne assurée s’élève à 1,1 % du gain assuré, indépendamment du plan dans
 lequel elle est assurée. Le montant de la prime de risque à la charge de l’employeur
-s’élève à 1,1 % au moins du gain assuré.13
+s’élève à 1,1 % au moins du gain assuré.17
 Art. 27
 
 Paiement des cotisations d’épargne et de la prime de risque
@@ -813,26 +831,22 @@ Art. 28
 Obligation de payer les cotisations et la prime en cas d’admission
 ou de sortie en cours de mois, de congé non payé, de maintien
 de la prévoyance lors d’une réduction du salaire annuel déterminant
-et de décès14
+et de décès18
 
 1 Lorsqu’une personne assurée est admise dans l’assurance avant le 15 du mois, la
 cotisation est due pour le mois entier. Si l’admission a lieu le 15 du mois ou après, la
 cotisation est due à partir du 1er du mois suivant.
-2 Lorsque la sortie (dernier jour des rapports de travail) d’une personne assurée est
 
-effective avant le 15 du mois, aucune cotisation n’est due pour le mois en cours. Si
-la sortie a lieu le 15 du mois ou après, la cotisation est due pour le mois entier.
+17
 
-13
-
-14
+18
 
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 
 11
 
@@ -840,10 +854,14 @@ le 1er juillet 2012 (RO 2012 2091).
 
 Personnel de la Confédération
 
+2 Lorsque la sortie (dernier jour des rapports de travail) d’une personne assurée est
+
+effective avant le 15 du mois, aucune cotisation n’est due pour le mois en cours. Si
+la sortie a lieu le 15 du mois ou après, la cotisation est due pour le mois entier.
 3 La règle énoncée aux al. 1 et 2 est applicable par analogie en cas de congé non
 
 payé (art. 29) ou de maintien de la prévoyance lors d’une réduction du salaire annuel
-déterminant (art. 29a).15
+déterminant (art. 29a).19
 4 En cas de décès de la personne assurée, la cotisation est due pour le mois entier.
 
 Art. 29
@@ -860,7 +878,7 @@ ses propres cotisations d’épargne et de sa propre prime de risque. Si elle ma
 l’assurance uniquement pour les risques décès et invalidité, l’avoir de vieillesse
 disponible et le compte PC sont rémunérés d’un intérêt jusqu’à la fin de la période
 de congé (voir annexe 1).
-Art. 29a16
+Art. 29a20
 
 Cotisations d’épargne et prime de risque en cas de maintien de la
 prévoyance lors d’une réduction du salaire annuel déterminant
@@ -887,19 +905,18 @@ Prestations de sortie transférées suite à un divorce
 
 La part de prestation de sortie transférée en faveur d’une personne assurée suite à un
 divorce est intégralement créditée à l’avoir de vieillesse.
+19
 
-15
-
-16
+20
 
 12
 
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 Introduit par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
-Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis le 1er
-juillet 2012 (RO 2012 2091).
+Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 
 R de prévoyance de la Caisse de prévoyance du domaine des EPF
 pour le personnel du domaine des EPF
@@ -908,7 +925,7 @@ Art. 32
 
 172.220.142.1
 
-Rachat – dispositions générales17
+Rachat – dispositions générales21
 
 1 Le rachat des prestations réglementaires est autorisé sous réserve de l’al. 4. Il ne
 
@@ -916,13 +933,14 @@ doit pas dépasser les limites fixées par la LPP (voir annexe 3). L’âge et l
 assuré au moment du rachat sont, sous réserve de l’art. 32b, al. 2, déterminants. Pour
 les personnes dont le salaire annuel déterminant est fixé conformément à l’art. 19,
 al. 4, le montant déterminant est le gain assuré mensuel moyen des 12 derniers mois
-multiplié par 12.18
-2 ...19
+multiplié par 12.22
+2 …23
 3 Pour
 
 les bénéficiaires de prestations de vieillesse, le rachat des prestations
 réglementaires est limité aux prestations de prévoyance dépassant le niveau de
-prévoyance acquis avant la survenance du cas de prévoyance vieillesse.20
+prévoyance acquis avant la survenance du cas de prévoyance vieillesse. Est réservé
+l’art. 32c, al. 2 et 6, let. c.24
 
 4 Les rachats effectués après la survenance d’une incapacité de travail dont la cause
 
@@ -934,7 +952,7 @@ logement. Si le remboursement des prélèvements anticipés conformément à l�
 al. 2, let. a n’est plus autorisé, des rachats peuvent être effectués pour autant que leur
 montant, additionné à celui des prélèvements anticipés, n’excède pas les prestations
 maximales établies par le présent règlement.
-Art. 32a21
+Art. 32a25
 
 Rachat par versement unique jusqu’à l’âge de 65 ans
 
@@ -944,36 +962,37 @@ premier rachat. Passé ce délai, le montant minimum d’un rachat est de 5000 f
 Si la somme de rachat résiduelle possible est inférieure à 5000 francs, la totalité de
 la somme doit être acquittée en une seule fois.
 
-17
-
-18
-
-19
-
-20
-
 21
 
+22
+
+23
+
+24
+
+25
+
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 Abrogé par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
-Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, avec effet au 1er juillet
-2012 (RO 2012 2091).
+Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, avec effet au 1er juil. 2012
+(RO 2012 2091).
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012, sauf la dernière phrase, en vigueur depuis le 1er janv. 2013
+(RO 2012 2091).
 Introduit par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
-Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis le 1er
-juillet 2012 (RO 2012 2091).
+Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 
 13
 
 172.220.142.1
-Art. 32b22
+Art. 32b26
 
 Personnel de la Confédération
 
@@ -1006,6 +1025,87 @@ c.
 
 l’avoir de vieillesse disponible au moment du rachat.
 
+Art. 32c27
+
+Rachat par versement d’acomptes
+
+1 Le rachat peut aussi être effectué, dans les limites fixées à l’art. 32, par le verse-
+
+ment mensuel d’acomptes.
+2 Le versement des acomptes dure, sous réserve de l’al. 6, au plus tard jusqu’à ce
+
+que la personne assurée atteigne l’âge de 60 ans. Si la personne assurée procède à un
+versement unique ou souhaite une augmentation du montant des mensualités, la
+durée du versement des acomptes est réduite en conséquence. Plusieurs rachats par
+versement d’acomptes ne peuvent être en cours simultanément.
+3 Les acomptes se composent:
+
+a.
+
+de l’amortissement de la somme de rachat, à hauteur minimum de 250 francs
+par mois;
+
+b.
+
+de l’intérêt variable (annexe 1) sur le solde encore dû, et
+
+c.
+
+de l’entier de la prime de risque variable (annexe 1a), pour amortir la dette
+en cas d’invalidité ou de décès.
+
+4 A la fin de chaque année, l’organe paritaire fixe le taux d’intérêt et le taux de la
+
+prime de risque de l’année à venir. L’intérêt et la prime de risque sont fixés une fois
+par an sur la base du solde encore dû en début d’année.
+5 Si la personne assurée opte pour le versement d’acomptes, les modalités sont
+
+définies dans une convention conclue entre PUBLICA et la personne assurée.
+6 Le versement des acomptes est stoppé:
+
+a.
+26
+
+27
+
+14
+
+si la personne assurée le souhaite;
+Introduit par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
+Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
+Introduit par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
+Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er janv. 2013 (RO 2012 2119).
+
+R de prévoyance de la Caisse de prévoyance du domaine des EPF
+pour le personnel du domaine des EPF
+
+172.220.142.1
+
+b.
+
+si la personne assurée veut effectuer un versement anticipé;
+
+c.
+
+si la rente de vieillesse est perçue avant l’âge de 60 ans;
+
+d.
+
+dès le début du droit de la personne assurée à des prestations d’invalidité; ou
+
+e.
+
+dès le début du droit à des prestations de survivants suite au décès de la
+personne assurée.
+
+7 PUBLICA
+
+peut percevoir des frais administratifs pour l’établissement de la
+convention et les modifications de celle-ci. Ces frais sont définis dans le règlement
+relatif aux émoluments et, sur demande, communiqués préalablement à la personne
+assurée.
 Art. 33
 
 Augmentation de la rente de vieillesse en cas de retraite avant l’âge
@@ -1042,25 +1142,19 @@ prescriptions légales.
 
 peut, pendant une durée limitée, percevoir une contribution d’assainissement de
 l’employeur, des personnes assurées et, dans le cadre de l’art. 65d, al. 3, let. b, de la
-22
-
-14
-
-Introduit par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
-Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis le 1er
-juillet 2012 (RO 2012 2091).
-
-R de prévoyance de la Caisse de prévoyance du domaine des EPF
-pour le personnel du domaine des EPF
-
-172.220.142.1
-
 LPP, des bénéficiaires de rente. La contribution de l’employeur doit être au moins
 aussi élevée que la somme des contributions des personnes assurées.
 3 Une contribution d’assainissement ne peut être perçue qu’avec le consentement de
 
 l’employeur et que dans la mesure où elles servent au financement des prestations
 surobligatoires.
+
+15
+
+172.220.142.1
+
+Personnel de la Confédération
+
 4 La contribution d’assainissement n’est pas prise en compte dans le calcul de la
 
 prestation de sortie, des prestations de vieillesse, des prestations d’invalidité et des
@@ -1087,7 +1181,8 @@ le mode de paiement.
 
 6 Si la perception de contributions d’assainissement se révèle insuffisante, le taux
 
-d’intérêt minimal peut, tant que dure le découvert, mais au plus durant 5 ans, être réduit de 0,5 % au maximum par rapport au taux minimal LPP applicable à la rémunération de l’avoir de vieillesse.
+d’intérêt minimal peut, tant que dure le découvert, mais au plus durant 5 ans, être
+réduit de 0,5 % au maximum par rapport au taux minimal LPP applicable à la rémunération de l’avoir de vieillesse.
 7 En cas de découvert, l’employeur peut verser des contributions sur un compte
 
 séparé de réserves de cotisations d’employeur, incluant une déclaration de renonciation à leur utilisation ou transférer sur ce compte des avoirs provenant des réserves
@@ -1116,12 +1211,6 @@ b.
 
 déduite mensuellement des rentes des bénéficiaires de rente.
 
-15
-
-172.220.142.1
-
-Personnel de la Confédération
-
 Chapitre 6
 Section 1
 
@@ -1136,8 +1225,14 @@ Avoir de vieillesse
 2 L’avoir de vieillesse se compose des éléments suivants:
 
 a.
+16
 
 les bonifications de vieillesse au sens de l’art. 24;
+
+R de prévoyance de la Caisse de prévoyance du domaine des EPF
+pour le personnel du domaine des EPF
+
+172.220.142.1
 
 b.
 
@@ -1148,11 +1243,13 @@ c.
 les apports en faveur de la personne assurée, versés à la suite d’un divorce
 conformément à l’art. 31;
 
-d.23 les rachats au sens des art. 32a et 32b;
+d.28 les rachats au sens des art. 32a et 32b;
+dbis.29 la somme de rachat selon l’art. 32c; l’al. 3, let. c, est réservé;
 e.
 
 les remboursements de prélèvements anticipés perçus dans le cadre de
-l’encouragement à la propriété du logement ou le versement des revenus acquis suite à la réalisation du gage grevant l’avoir de prévoyance;
+l’encouragement à la propriété du logement ou le versement des revenus
+acquis suite à la réalisation du gage grevant l’avoir de prévoyance;
 
 f.
 
@@ -1177,6 +1274,8 @@ b.
 les parts de la prestation de sortie qui, suite à un divorce, ont été transférées
 à la prévoyance du conjoint divorcé (art. 98);
 
+c.30 le solde dû après l’arrêt du paiement des acomptes selon l’art. 32c, al. 6,
+let. a à c.
 4 Les bonifications de vieillesse sont créditées sans intérêt à l’avoir de vieillesse
 durant l’année en cours.
 5 Les intérêts selon l’annexe 1, calculés sur la base de l’état de l’avoir de vieillesse à
@@ -1192,18 +1291,27 @@ vieillesse est réduit proportionnellement.
 caisse de prévoyance pendant l’année en cours, les intérêts pour l’année en cours
 selon l’annexe 1 sont calculés pro rata temporis sur la base de l’avoir de vieillesse
 accumulé à la fin de l’année précédente.
-23
+28
 
-16
+29
+
+30
 
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
+Introduite par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
+Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er janv. 2013 (RO 2012 2119).
+Introduite par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
+Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er janv. 2013 (RO 2012 2119).
 
-R de prévoyance de la Caisse de prévoyance du domaine des EPF
-pour le personnel du domaine des EPF
+17
 
 172.220.142.1
+
+Personnel de la Confédération
 
 8 A la fin de chaque année, l’organe paritaire fixe le taux d’intérêt applicable l’année
 
@@ -1228,7 +1336,7 @@ rente de vieillesse, exiger le transfert de sa prestation de sortie à l’insti
 prévoyance de son nouvel employeur. Si elle n’a pas encore atteint l’âge de 65 ans et
 qu’elle s’est annoncée à l’assurance-chômage ou qu’elle s’établit à son compte, elle
 peut demander, en lieu et place de la rente de vieillesse, le transfert de sa prestation
-de sortie à une institution de libre passage (art. 84).24
+de sortie à une institution de libre passage (art. 84).31
 4 La personne assurée doit demander par écrit à PUBLICA le transfert de sa presta-
 
 tion de sortie au plus tard 30 jours avant la fin des rapports de travail. Si la demande
@@ -1241,40 +1349,42 @@ Retraite partielle
 
 1 Si une personne assurée âgée de plus de 60 ans réduit son taux d’occupation, elle a
 
-droit à une rente partielle de vieillesse correspondant à la réduction du taux
-d’occupation. Le taux de retraite partielle correspond à la réduction du taux
-d’occupation.
+droit à une rente partielle de vieillesse correspondant à la réduction du taux d’occupation. Le taux de retraite partielle correspond à la réduction du taux d’occupation.
 2 Après avoir atteint l’âge de 60 ans, la personne assurée peut solliciter une ou
 
-plusieurs fois une prestation partielle de vieillesse.25
+plusieurs fois une prestation partielle de vieillesse.32
 3 En cas de retraite partielle, l’avoir de vieillesse et un éventuel avoir sur un compte
 
 PC (art. 25) sont convertis proportionnellement en prestation partielle de vieillesse
-selon l’art. 39. Les parts résiduelles de l’avoir de vieillesse et de l’avoir sur le comp-
+selon l’art. 39. Les parts résiduelles de l’avoir de vieillesse et de l’avoir sur le compte PC continuent à être gérées. Le gain assuré résiduel se calcule conformément aux
+dispositions en vigueur pour les activités à temps partiel (art. 21).33
+31
 
-24
+32
 
-25
+33
+
+18
 
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
+Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 
-17
+R de prévoyance de la Caisse de prévoyance du domaine des EPF
+pour le personnel du domaine des EPF
 
 172.220.142.1
 
-Personnel de la Confédération
-
-te PC continuent à être gérées. Le gain assuré résiduel se calcule conformément aux
-dispositions en vigueur pour les activités à temps partiel (art. 21).26
 4 Si, à la fin des rapports de travail, une personne assurée a droit à une rente de
 
 vieillesse partielle et n’a pas encore atteint l’âge de 70 ans, l’art. 37, al. 3 et 4, est
-applicable par analogie. Est réservé le maintien de la prévoyance selon l’art. 18c.27
+applicable par analogie. Est réservé le maintien de la prévoyance selon l’art. 18c.34
 Art. 39
 
 Rente de vieillesse
@@ -1301,43 +1411,49 @@ facturés à la personne assurée. Le versement de la prestation en capital est 
 après le recouvrement de la contribution aux frais administratifs.
 2 Si, au moment de la retraite, la personne assurée souhaite prélever, sous forme de
 
-prestation en capital, plus de 50 % de la somme visée à l’al. 1, elle doit en faire
-parvenir la communication par écrit à PUBLICA au plus tard trois ans avant la
-retraite. Le montant maximum de la prestation sous forme de capital est de 100 % de
-l’avoir de vieillesse disponible à la retraite. La demande d’un versement de la prestation sous forme de capital est révocable jusqu’à trois ans avant la retraite.
+prestation en capital, plus de 50 % de la somme visée à l’al. 1, l’annonce de retrait
+de cette indemnité en capital doit parvenir à PUBLICA par écrit, au plus tard un an
+avant la retraite. Le montant maximum de la prestation sous forme de capital est de
+100 % de l’avoir visé à l’al. 1 disponible à la retraite. La demande d’un versement
+de la prestation sous forme de capital est révocable jusqu’à un an avant la retraite.35
+2bis Si les rapports de travail d’une personne assurée pouvant prélever une prestation
+en capital sont, sans qu’il y ait faute de celle-ci, résiliés par l’employeur, cette personne peut, jusqu’à la retraite, annoncer un retrait en capital ou modifier une seule
+fois l’annonce déjà effectuée. L’al. 1 s’applique par analogie au paiement des frais
+administratifs.36
 3 Pour les personnes assurées mariées, le retrait sous forme de prestation en capital
 
 nécessite le consentement écrit et authentifié du conjoint. Au lieu de faire authentifier sa signature, le conjoint a la possibilité de se rendre personnellement à
 PUBLICA pour signer la déclaration de consentement sur présentation d’une pièce
 d’identité officielle.
+34
+
+35
+36
+
+Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
+Nouvelle teneur selon le ch. I de la D de l’OP EPF du 24 mars 2012, approuvée par le CF
+le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 993).
+Introduit par le ch. I de la D de l’OP EPF du 24 mars 2012, approuvée par le CF le 15
+mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 993).
+
+19
+
+172.220.142.1
+
+Personnel de la Confédération
+
 4 La
 
 rente de vieillesse et les autres prestations assurées qui en découlent, à
 l’exception de la rente transitoire, sont réduites en fonction du capital prélevé.
 
-5 Si la personne assurée a effectué des rachats (art. 32, 32a, 32b et 33), les presta-
+5 Si la personne assurée a effectué des rachats (art. 32, 32a, 32b, 32c et 33), les
 
-tions en résultant ne peuvent être prélevées sous forme de capital dans les trois
-26
-
-27
-
-18
-
-Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
-Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
-
-R de prévoyance de la Caisse de prévoyance du domaine des EPF
-pour le personnel du domaine des EPF
-
-172.220.142.1
-
+prestations en résultant ne peuvent être prélevées sous forme de capital dans les trois
 années suivant le paiement. Conformément à l’art. 22c LFLP, les rachats suite à un
-divorce ne sont pas touchés par cette restriction.28
+divorce ne sont pas touchés par cette restriction.37
 Art. 41
 
 Droit à la rente pour enfant de bénéficiaire d’une rente de vieillesse
@@ -1367,7 +1483,9 @@ Principes
 
 1 Un droit à des prestations pour survivants existe:
 
-28
+37
+
+20
 
 a.
 
@@ -1390,19 +1508,18 @@ au début de l’activité lucrative et était assurée lorsque l’incapacité 
 dont la cause est à l’origine du décès s’est aggravée pour atteindre 40 % au
 moins (art. 18, let. c, LPP); ou
 
-d.
-
-si la personne défunte recevait, au moment de son décès, une rente de vieillesse ou d’invalidité de PUBLICA (art. 18, let. d, LPP).
-
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 
-19
+R de prévoyance de la Caisse de prévoyance du domaine des EPF
+pour le personnel du domaine des EPF
+
+d.
 
 172.220.142.1
 
-Personnel de la Confédération
+si la personne défunte recevait, au moment de son décès, une rente de vieillesse ou d’invalidité de PUBLICA (art. 18, let. d, LPP).
 
 2 Un éventuel avoir de prévoyance encore disponible issu du compte PC (art. 25) est
 
@@ -1475,22 +1592,19 @@ revenu découlant de son activité ou de sa rente de vieillesse ou d’invalidit
 5 Concernant le droit à la rente selon l’al. 1, le conjoint divorcé est assimilé au veuf
 
 ou à la veuve en cas de décès de son ancien conjoint à la condition:
-
-20
-
 a.
 
 que son mariage ait duré dix ans au moins; et
 
+21
+
+172.220.142.1
 b.
+
+Personnel de la Confédération
 
 qu’il ait bénéficié, en vertu du jugement de divorce, d’une rente ou d’une
 indemnité en capital en lieu et place d’une rente viagère.
-
-R de prévoyance de la Caisse de prévoyance du domaine des EPF
-pour le personnel du domaine des EPF
-
-172.220.142.1
 
 6 Le montant de la rente de viduité pour le conjoint divorcé se fonde sur l’art. 46,
 
@@ -1538,6 +1652,9 @@ partenaires et que ce contrat lui ait été remis du vivant des deux partenaires
 
 la personne assurée. Sur demande de PUBLICA, le partenaire survivant est tenu de
 fournir toutes les informations nécessaires, notamment:
+
+22
+
 a.
 
 l’attestation de la commune du lieu de résidence confirmant l’existence d’un
@@ -1549,15 +1666,16 @@ b.
 
 la confirmation de l’état civil des deux partenaires;
 
+R de prévoyance de la Caisse de prévoyance du domaine des EPF
+pour le personnel du domaine des EPF
+
+172.220.142.1
+
 c.
 
 les informations relatives aux enfants communs;
-21
 
-172.220.142.1
 d.
-
-Personnel de la Confédération
 
 d’autres documents tels que jugement de divorce ou décisions de rente.
 
@@ -1622,17 +1740,16 @@ Droit à la rente d’orphelin
 1 Au décès d’une personne assurée ou d’une personne bénéficiant d’une rente de
 
 vieillesse ou d’invalidité, ses enfants ont droit à une rente d’orphelin.
-2 Le droit à la rente d’orphelin prend naissance le lendemain du jour où cesse le droit
 
-de la personne assurée défunte au salaire ou à la jouissance du salaire ou encore son
-droit à la rente de vieillesse ou d’invalidité.
-22
-
-R de prévoyance de la Caisse de prévoyance du domaine des EPF
-pour le personnel du domaine des EPF
+23
 
 172.220.142.1
 
+Personnel de la Confédération
+
+2 Le droit à la rente d’orphelin prend naissance le lendemain du jour où cesse le droit
+de la personne assurée défunte au salaire ou à la jouissance du salaire ou encore son
+droit à la rente de vieillesse ou d’invalidité.
 3 Le droit à une rente d’orphelin s’éteint au décès de l’orphelin ou dès que celui-ci
 
 atteint l’âge de 18 ans. Il subsiste, jusqu’à l’âge de 25 ans au plus, dans les cas
@@ -1643,7 +1760,8 @@ tant que l’orphelin fait un apprentissage ou des études;
 
 b.
 
-tant que l’orphelin, invalide à raison de 70 % au moins, n’est pas encore capable d’exercer une activité lucrative.
+tant que l’orphelin, invalide à raison de 70 % au moins, n’est pas encore
+capable d’exercer une activité lucrative.
 
 4 Pour les enfants encore en formation et âgés de plus de 18 ans révolus, une attestation de formation doit être fournie spontanément chaque année. En l’absence de
 cette attestation le paiement de la rente d’orphelin est suspendu.
@@ -1669,8 +1787,9 @@ d’invalidité assurée;
 
 c.
 
-lors du décès d’une personne assurée ayant atteint 65 ans révolus: un sixième de la rente de vieillesse acquise par la personne assurée au moment du
-décès et calculée sur la base de l’avoir de vieillesse conformément à
+lors du décès d’une personne assurée ayant atteint 65 ans révolus: un
+sixième de la rente de vieillesse acquise par la personne assurée au moment
+du décès et calculée sur la base de l’avoir de vieillesse conformément à
 l’art. 36.
 
 2 Les orphelins de père et de mère perçoivent la double rente d’orphelin.
@@ -1688,25 +1807,30 @@ a.
 les personnes physiques qui étaient soutenues de manière substantielle par la
 personne assurée;
 
-b.29 la personne qui a formé avec la personne assurée une communauté de vie
+b.38 la personne qui a formé avec la personne assurée une communauté de vie
 ininterrompue d’au moins cinq ans immédiatement avant le décès ou qui doit
 subvenir à l’entretien d’un ou de plusieurs enfants communs, pour autant
+
+38
+
+24
+
+Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
+
+R de prévoyance de la Caisse de prévoyance du domaine des EPF
+pour le personnel du domaine des EPF
+
+172.220.142.1
+
 que soient réunies les conditions du droit aux prestations prévues à l’art. 45,
 al. 2 et 3;
 c.
-29
 
 les enfants de la personne assurée;
-Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
 
-23
-
-172.220.142.1
 d.
-
-Personnel de la Confédération
 
 les parents.
 
@@ -1736,10 +1860,10 @@ Art. 51
 
 Invalidité
 
-1 Le droit à des prestations d’invalidité n’est reconnu que sur présentation d’une
-
-décision exécutoire de l’assurance-invalidité (AI).
+1 ...39
 2 A droit à des prestations d’invalidité la personne assurée qui:
+
+39
 
 a.
 
@@ -1762,64 +1886,104 @@ l’activité lucrative et qui était assurée lorsque l’incapacité de travai
 cause est à l’origine de l’invalidité s’est aggravée pour atteindre 40 % au
 moins (art. 23, let. c, LPP).
 
+Abrogé par le ch. I de la D de l’OP EPF du 24 mars 2012, approuvée par le CF le 15 mars
+2013, avec effet au 1er janv. 2013 (RO 2013 993).
+
+25
+
+172.220.142.1
+
+Personnel de la Confédération
+
 3 Est réputée incapacité de travail toute perte, totale ou partielle, de l’aptitude de
 l’assuré à accomplir dans sa profession ou son domaine d’activité le travail qui peut
 raisonnablement être exigé de lui, si cette perte résulte d’une atteinte à sa santé
 physique, mentale ou psychique. En cas d’incapacité de travail de longue durée,
 l’activité qui peut être exigée de lui peut aussi relever d’une autre profession ou d’un
 autre domaine d’activité (art. 6 LPGA).
+4 En cas de retraite avant l’âge de 65 ans, le droit à la rente d’invalidité n’est reconnu
 
-24
+que lorsque l’incapacité de travail qui est à l’origine de l’invalidité est survenue
+avant la retraite.
+Art. 5240
+
+Début du droit et du paiement des prestations
+
+1 Les dispositions de la LAI s’appliquent par analogie au début du droit aux presta-
+
+tions d’invalidité (art. 26, al. 1, LPP).
+2 Le paiement de prestations d’invalidité suppose une décision définitive de l’AI. Il
+
+commence après l’extinction du droit de la personne invalide au salaire versé par
+l’employeur.
+Art. 52a41
+
+Fin du droit
+
+Le droit de la personne bénéficiaire d’une rente à des prestations d’invalidité
+s’éteint:
+a.
+
+au décès de celle-ci ou
+
+b.
+
+dans la mesure du recouvrement de la capacité de gain, sous réserve de
+l’art. 52b, al. 1 et 2.
+
+Art. 52b42
+
+Droit en cas de réduction ou de suppression de la rente AI
+
+1 Si la rente AI est réduite ou supprimée du fait de l’abaissement du taux d’invali-
+
+dité, la personne bénéficiaire d’une rente reste assurée avec les mêmes droits durant
+trois ans, pour autant qu’elle ait, avant la réduction ou la suppression de sa rente AI,
+participé à des mesures de nouvelle réadaptation, ou que sa rente AI ait été réduite
+ou supprimée du fait de la reprise d’une activité lucrative ou d’une augmentation de
+son taux d’activité (art. 26a, al. 1, LPP).
+2 L’assurance et le droit aux prestations sont maintenus aussi longtemps que la
+
+personne bénéficiaire d’une rente perçoit une prestation transitoire fondée sur
+l’art. 32 LAI, et ce même si le délai de trois ans visé à l’al. 1 a expiré (art. 26a, al. 2,
+LPP).
+3 Pendant la période de maintien de l’assurance et du droit aux prestations, la rente
+
+d’invalidité est réduite jusqu’à concurrence du montant des prestations d’invalidité
+40
+41
+42
+
+26
+
+Nouvelle teneur selon le ch. I de la D de l’OP EPF du 24 mars 2012, approuvée par le CF
+le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 993).
+Introduit par le ch. I de la D de l’OP EPF du 24 mars 2012, approuvée par le CF le 15
+mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 993).
+Introduit par le ch. I de la D de l’OP EPF du 24 mars 2012, approuvée par le CF le 15
+mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 993).
 
 R de prévoyance de la Caisse de prévoyance du domaine des EPF
 pour le personnel du domaine des EPF
 
 172.220.142.1
 
-4 En cas de retraite avant l’âge de 65 ans, le droit à la rente d’invalidité n’est reconnu
+correspondant au taux d’invalidité réduit, pour autant que la réduction des prestations soit compensée par un revenu supplémentaire réalisé par la personne bénéficiaire d’une rente (art. 26a, al. 3, LPP).
+4 Si une rente AI est réduite ou supprimée suite à une procédure de réexamen selon
+la let. a des dispositions finales de la modification du 18 mars 2011 de la LAI, le
+droit aux prestations d’invalidité est réduit ou prend fin au moment où le versement
+de la rente AI est réduit ou supprimé.
 
-que lorsque l’incapacité de travail qui est à l’origine de l’invalidité est survenue
-avant la retraite.
-Art. 52
-
-Naissance et extinction du droit
-
-1 Le droit aux prestations d’invalidité de PUBLICA prend naissance au plus tôt à
-
-l’extinction du droit de la personne assurée au salaire versé par l’employeur.
-2 PUBLICA
-
-diffère le droit aux prestations d’invalidité jusqu’à épuisement des
-indemnités journalières, lorsque:
-a.
-
-la personne assurée reçoit, en lieu et place du salaire entier, des indemnités
-journalières de l’assurance-maladie équivalant à au moins 80 % du salaire
-dont il est privé; et que
-
-b.
-
-les indemnités journalières ont été financées au moins pour moitié par
-l’employeur.
-
-3 Le droit s’éteint:
-
-a.
-
-au décès de la personne bénéficiaire d’une rente;
-
-b.
-
-proportionnellement à la récupération de la capacité de gain.
-
-Art. 53
+Art. 5343
 
 Libération de l’obligation du paiement des cotisations d’épargne et
 de la prime de risque
 
-Avec l’octroi d’une rente d’invalidité, la personne assurée et l’employeur sont
-libérés, à hauteur du droit à la rente, du paiement des cotisations d’épargne selon
-l’art. 24 et de la prime de risque selon l’art. 26. La liberation du paiement des cotisations d’épargne s’entend au sens de l’art. 54.
+Tant que dure le droit aux prestations d’invalidité, la personne invalide et
+l’employeur sont libérés, dans une mesure correspondant au droit à la rente, du
+paiement des cotisations d’épargne selon l’art. 24 et de la prime de risque selon
+l’art. 26. La libération du paiement des cotisations d’épargne s’entend au sens de
+l’art. 54.
 Art. 54
 
 Avoir de vieillesse d’une personne invalide
@@ -1844,26 +2008,33 @@ Destination de l’avoir du compte PC (art. 25) en cas d’invalidité
 
 1 En cas d’invalidité partielle, l’ayant droit peut:
 
-25
-
-172.220.142.1
-
-Personnel de la Confédération
-
 a.
 
 destiner l’avoir accumulé sur le compte PC (art. 25) à une augmentation ultérieure de la rente de vieillesse (art. 39, al. 2); ou
 
 b.
 
-prélever l’avoir accumulé sur le compte PC (art. 25) sous la forme d’une indemnité unique en capital en fonction du droit à la rente partielle.
+prélever l’avoir accumulé sur le compte PC (art. 25) sous la forme d’une
+indemnité unique en capital en fonction du droit à la rente partielle.
 
-2 En cas d’invalidité complète, l’avoir accumulé est versé sous la forme d’une in-
+2 En
 
-demnité unique en capital.
+cas d’invalidité complète, l’avoir accumulé est versé sous la forme d’une
+indemnité unique en capital.
+
 3 En cas de décès, l’avoir accumulé est versé conformément à l’art. 43, al. 2.
 
+43
+
+Nouvelle teneur selon le ch. I de la D de l’OP EPF du 24 mars 2012, approuvée par le CF
+le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 993).
+
+27
+
+172.220.142.1
 Art. 56
+
+Personnel de la Confédération
 
 Ampleur du droit à la rente d’invalidité
 
@@ -1903,7 +2074,8 @@ l’avoir de vieillesse selon l’art. 36 que la personne assurée a accumulé j
 b.
 
 la somme des bonifications de vieillesse selon l’art. 24, s’étalant depuis la
-naissance du droit à la prestation d’invalidité jusqu’à ce que la personne atteigne 65 ans révolus; le gain assuré au moment de la survenance de
+naissance du droit à la prestation d’invalidité jusqu’à ce que la personne
+atteigne 65 ans révolus; le gain assuré au moment de la survenance de
 l’incapacité de travail qui est à l’origine de l’invalidité est déterminant pour
 le montant des bonifications de vieillesse. Il est tenu compte des éventuelles
 compensations du renchérissement octroyées jusqu’à la naissance du droit à
@@ -1922,14 +2094,7 @@ de naissance de la personne assurée. L’art. 36, al. 4 et 5, est applicable.
 3 Ne sont pas pris en compte dans le calcul de l’avoir de vieillesse selon l’al. 1 les
 
 augmentations des cotisations d’épargne, induites par des augmentations salariales,
-des rachats payés ou le transfert d’avoirs provenant de comptes ou polices de libre26
-
-R de prévoyance de la Caisse de prévoyance du domaine des EPF
-pour le personnel du domaine des EPF
-
-172.220.142.1
-
-passage existants. Ces cotisations d’épargne, les rachats, les versements et la prime
+des rachats payés ou le transfert d’avoirs provenant de comptes ou polices de librepassage existants. Ces cotisations d’épargne, les rachats, les versements et la prime
 de risque payées sur l’augmentation salariale sont restitués.
 4 Si le droit à la rente d’invalidité prend naissance lors d’un congé non payé ou
 
@@ -1939,7 +2104,14 @@ partiellement payé, le dernier gain assuré acquis avant le début du congé es
 de l’incapacité de travail dont la cause est à l’origine du décès sont déterminants
 pour le calcul de la rente de survivants visée à l’art. 46, al. 1, let. a et à l’art. 48,
 al. 1, let. a.
+28
+
+R de prévoyance de la Caisse de prévoyance du domaine des EPF
+pour le personnel du domaine des EPF
+
 Art. 58
+
+172.220.142.1
 
 Droit à la rente pour enfant de bénéficiaire d’une rente d’invalidité
 
@@ -1979,19 +2151,17 @@ pleine ou d’une demi-rente ou si elle y renonce.
 
 la naissance du droit à la rente, leur participation respective, définie par le droit du
 travail, pour le financement de la rente transitoire sollicitée.
-4 Au plus tard 3 mois avant la perception de la rente transitoire, la personne assurée
+4 La personne assurée communique à PUBLICA, au plus tard trois mois avant de
 
-communique à PUBLICA si elle entend financer sa part calculée selon les principes
-de calcul de l’annexe 5 ou 6:
+percevoir la rente transitoire, sa décision quant au mode de financement de sa part,
+celui-ci devant s’effectuer selon l’un des principes de calcul suivant:44
+
+44
+
 a.
 
 par une réduction applicable immédiatement et à vie de la rente de vieillesse
 à laquelle elle a droit selon l’art. 39 (annexe 5, tabl. 1); ou
-27
-
-172.220.142.1
-
-Personnel de la Confédération
 
 b.
 
@@ -2003,6 +2173,16 @@ c.
 
 par un rachat de la réduction (annexe 5, tabl. 2).
 
+Nouvelle teneur selon le ch. I de la D de l’OP EPF du 24 mars 2012, approuvée par le CF
+le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 993).
+
+29
+
+172.220.142.1
+
+Personnel de la Confédération
+
+4bis Si la personne assurée communique à PUBLICA sa décision relative au financement moins de trois mois avant la perception de la rente transitoire, les frais administratifs prévus par le règlement relatif aux émoluments lui sont facturés.45
 5 Si la personne bénéficiant de la rente de vieillesse avait opté pour le financement
 
 selon l’al. 4 let. b et décède avant d’atteindre l’âge AVS, les prestations pour survivants seront réduites selon un taux actuariel (annexe 6, ch. II).
@@ -2053,7 +2233,9 @@ lui être raisonnablement proposée et que l’AI lui a refusé un droit à une 
 
 santé, une personne assurée:
 
-28
+45
+
+30
 
 a.
 
@@ -2065,14 +2247,17 @@ b.
 
 ne peut exercer que partiellement son activité actuelle ou une autre pouvant
 lui être raisonnablement proposée et que l’AI lui a refusé l’octroi d’une rente
-AI, ou lui octroie une rente partielle dont le taux est inférieur au taux
-d’invalidité professionnelle au sens de l’art. 63, al. 6.
+
+Introduit par le ch. I de la D de l’OP EPF du 24 mars 2012, approuvée par le CF le 15
+mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 993).
 
 R de prévoyance de la Caisse de prévoyance du domaine des EPF
 pour le personnel du domaine des EPF
 
 172.220.142.1
 
+AI, ou lui octroie une rente partielle dont le taux est inférieur au taux
+d’invalidité professionnelle au sens de l’art. 63, al. 6.
 4 L’existence d’une invalidité professionnelle est constatée par le service médical
 
 conformément à l’art. 47 OPers-EPF à la demande de l’employeur.
@@ -2129,15 +2314,15 @@ taux d’occupation moyen à PUBLICA.
 4 Le montant de la pleine rente d’enfant de personne en invalidité professionnelle
 
 correspond à un sixième du montant de la rente d’invalidité professionnelle entière.
-5 Le droit aux prestations d’invalidité professionnelle est fixé en fonction du taux
-
-d’invalidité professionnelle.
-29
+31
 
 172.220.142.1
 
 Personnel de la Confédération
 
+5 Le droit aux prestations d’invalidité professionnelle est fixé en fonction du taux
+
+d’invalidité professionnelle.
 6 Le taux d’invalidité professionnelle correspond à la différence en pour cent entre le
 
 gain assuré avant et le gain après la survenance du trouble de santé et après la mise
@@ -2180,6 +2365,9 @@ Octroi des prestations sous forme de capital
 1 En lieu et place d’une rente, PUBLICA alloue systématiquement une indemnité en
 
 capital calculée selon ses principes actuariels si:
+
+32
+
 a.
 
 la rente de vieillesse est inférieure à 10 % ou si la rente d’enfant est inférieure à 2 % de la rente minimale de vieillesse en vertu de l’art. 34 LAVS;
@@ -2195,16 +2383,14 @@ c.
 si la rente d’invalidité ou la rente d’invalidité professionnelle est inférieure à
 10 % ou si la rente pour enfant de bénéficiaire d’une rente d’invalidité est inférieure à 2 % de la rente minimale de vieillesse en vertu de l’art. 34 LAVS.
 
-2 Le paiement sous forme de capital annule toute autre prétention de la personne
-
-assurée ou de ses survivants envers PUBLICA, spécialement à d’éventuelles adapta30
-
 R de prévoyance de la Caisse de prévoyance du domaine des EPF
 pour le personnel du domaine des EPF
 
 172.220.142.1
 
-tions à l’évolution des prix, imposées par la loi ou volontaires et aux rentes pour
+2 Le paiement sous forme de capital annule toute autre prétention de la personne
+
+assurée ou de ses survivants envers PUBLICA, spécialement à d’éventuelles adaptations à l’évolution des prix, imposées par la loi ou volontaires et aux rentes pour
 enfant de bénéficiaires de rente de vieillesse ou d’invalidité.
 Art. 67
 
@@ -2241,8 +2427,10 @@ Paiement des prestations
 
 1 Les prestations de PUBLICA sont créditées au compte bancaire ou postal désigné
 
-par l’ayant droit. Les virements sont effectués sur un seul compte. Si des frais découlent du versement de la prestation sur un compte à l’étranger, ils peuvent être mis
-à la charge de la personne assurée. Le virement est toujours effectué en francs suisses.
+par l’ayant droit. Les virements sont effectués sur un seul compte. Si des frais
+découlent du versement de la prestation sur un compte à l’étranger, ils peuvent être
+mis à la charge de la personne assurée. Le virement est toujours effectué en francs
+suisses.
 2 Les prestations récurrentes de PUBLICA sont payées dans les 10 premiers jours de
 
 chaque mois.
@@ -2252,23 +2440,23 @@ naissance du droit à la prestation.
 4 Une prestation mensuelle complète est versée pour le mois au cours duquel le droit
 
 à la prestation prend naissance ou s’éteint.
+
+33
+
+172.220.142.1
 Art. 71
+
+Personnel de la Confédération
 
 Rectification des prestations
 
 1 S’il apparaît subséquemment qu’une erreur a été commise dans le calcul d’une
 
 prestation, PUBLICA corrigera l’erreur.
-31
+2 Si PUBLICA a versé des rentes trop basses, elle effectue sans délai le paiement
 
-172.220.142.1
-
-Personnel de la Confédération
-
-2 S’il apparaît que PUBLICA a versé des rentes trop basses, elle effectuera le paie-
-
-ment compensatoire dû selon le nouveau calcul, intérêts y compris (annexe 1) avec
-effet rétroactif à partir de la naissance du droit à la prestation.
+complémentaire dû suite à la rectification, sans intérêts. Si PUBLICA est mise en
+demeure, elle paie des intérêts moratoires selon l’annexe 1.46
 Art. 72
 
 Remboursement de prestations indûment perçues
@@ -2306,31 +2494,34 @@ Art. 75
 Adaptation des rentes à l’évolution des prix
 
 Les rentes de vieillesse, de survivants et d’invalidité sont adaptées à l’évolution des
-prix dans la mesure des possibilités financières de la Caisse de prévoyance du domaine des EPF. L’organe paritaire décide chaque année si et dans quelle mesure les
-rentes doivent être adaptées. La décision est commentée dans le rapport annuel.
+prix dans la mesure des possibilités financières de la Caisse de prévoyance du
+domaine des EPF. L’organe paritaire décide chaque année si et dans quelle mesure
+les rentes doivent être adaptées. La décision est commentée dans le rapport annuel.
 Art. 76
 
 Réduction, suppression, refus de prestations de risque
 
-1 Si
+1 Si l’AVS/AI réduit, retire ou refuse ses prestations parce que le décès ou l’inva-
 
-l’AVS/AI réduit, retire ou refuse ses prestations parce que le décès ou
-l’invalidité de l’ayant droit a été provoqué par une faute grave ou parce que l’ayant
-droit s’oppose à une mesure de réinsertion de l’AI, PUBLICA peut réduire ses
-prestations dans la même proportion.
+lidité de l’ayant droit a été provoqué par une faute grave ou parce que l’ayant droit
+s’oppose à une mesure de réinsertion de l’AI, PUBLICA peut réduire ses prestations
+dans la même proportion.
+46
 
-2 En présence de cas de rigueur, PUBLICA peut renoncer, entièrement ou partielle-
+34
 
-ment, à la réduction des prestations. La Commission de la caisse définit les modalités dans un règlement sur les cas de rigueur.
-
-32
+Nouvelle teneur selon le ch. I de la D de l’OP EPF du 24 mars 2012, approuvée par le CF
+le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 993).
 
 R de prévoyance de la Caisse de prévoyance du domaine des EPF
 pour le personnel du domaine des EPF
 
-Art. 77
-
 172.220.142.1
+
+2 En présence de cas de rigueur, PUBLICA peut renoncer, entièrement ou partielle-
+
+ment, à la réduction des prestations. La Commission de la caisse définit les modalités dans un règlement sur les cas de rigueur.
+Art. 77
 
 Surindemnisation
 
@@ -2338,7 +2529,7 @@ Surindemnisation
 
 mesure où, ajoutées à d’autres revenus à prendre en compte, de même nature et
 poursuivant le même but, elles dépassent 100 % du gain dont on peut présumer que
-la personne intéressée est privée.30
+la personne intéressée est privée.47
 2 Sont considérés comme revenus à prendre en compte selon l’al. 1:
 
 a.
@@ -2366,11 +2557,10 @@ f.
 les prestations d’assurances privées dont la moitié au moins des primes ont
 été payées par l’employeur;
 
-g.
-
-les revenus provenant d’une activité lucrative ou les revenus de substitution
-continuant à être perçus ou pouvant raisonnablement être réalisés par les bénéficiaires de prestations d’invalidité.
-
+g.48 les revenus provenant d’une activité lucrative ou les revenus de substitution
+continuant à être perçus ou pouvant raisonnablement être réalisés par les
+bénéficiaires de prestations d’invalidité, à l’exception du revenu supplémentaire réalisé pendant l’exécution de mesures de nouvelle réadaptation au sens
+de l’art. 8a LAI.
 3 Après l’âge donnant droit à la rente de l’AVS (âge AVS), les prestations de vieil-
 
 lesse provenant d’assurances sociales et d’institutions de prévoyance suisses ou
@@ -2380,10 +2570,32 @@ prendre en compte, elles dépassent 100 % du gain annuel dont on peut présumer 
 la personne intéressée était privée immédiatement avant l’âge AVS. L’adaptation de
 ce montant au renchérissement intervenu entre l’âge AVS et le moment du calcul est
 régie par analogie par l’ordonnance du 16 septembre 1987 sur l’adaptation des
-rentes de survivants et d’invalidité en cours à l’évolution des prix31.32
+rentes de survivants et d’invalidité en cours à l’évolution des prix49.50
 4 Les prestations d’assurances privées pour lesquelles la personne assurée a assumé
 
 elle-même le paiement des primes, les allocations pour impotents, les indemnités, la
+47
+
+48
+49
+50
+
+Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
+Nouvelle teneur selon le ch. I de la D de l’OP EPF du 24 mars 2012, approuvée par le CF
+le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 993).
+RS 831.426.3
+Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
+
+35
+
+172.220.142.1
+
+Personnel de la Confédération
+
 réparation du tort moral et les prestations similaires ne sont pas considérées comme
 revenus à prendre en compte.
 5 Il
@@ -2391,28 +2603,9 @@ revenus à prendre en compte.
 est tenu compte globalement des prestations pour survivants versées par
 PUBLICA et des revenus supplémentaires à considérer au sens de l’al. 2 ou 3. Les
 éventuelles prestations versées sous forme d’indemnité unique en capital sont
-
-30
-
-31
-32
-
-Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
-RS 831.426.3
-Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
-
-33
-
-172.220.142.1
-
-Personnel de la Confédération
-
 converties en rentes de valeur actuarielle équivalente. La réduction est appliquée
-proportionnellement sur chaque rente.33
+proportionnellement sur chaque rente.51
+
 6 La part non payée des prestations d’assurance en cas de surindemnisation revient à
 
 la caisse de prévoyance du domaine des EPF.
@@ -2445,6 +2638,19 @@ aux fins de prévoyance de PUBLICA.
 2 Les modalités concernant la détermination du cas de rigueur, le montant et la durée
 des prestations sont régis par le règlement sur les cas de rigueur arrêté par la Commission de la caisse.
 
+51
+
+36
+
+Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
+
+R de prévoyance de la Caisse de prévoyance du domaine des EPF
+pour le personnel du domaine des EPF
+
+172.220.142.1
+
 Chapitre 9
 
 Prestations de sortie
@@ -2458,21 +2664,7 @@ Si les rapports de travail cessent avant le 1er janvier de l’année suivant le
 qu’une prestation de sortie n’ait été versée lors de son admission à PUBLICA. Dans
 ce cas, la personne assurée a droit à la prestation de sortie versée y compris les
 intérêts (annexe 1).
-
-33
-
-34
-
-Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
-
-R de prévoyance de la Caisse de prévoyance du domaine des EPF
-pour le personnel du domaine des EPF
-
 Art. 81
-
-172.220.142.1
 
 Droit en cas de résiliation complète du contrat de travail avant l’âge
 de 60 ans
@@ -2492,7 +2684,8 @@ Maintien de la prévoyance sous une autre forme
 
 1 Si, la personne assurée conclut un nouveau rapport de travail avant l’âge de 60 ans,
 
-sa prestation de sortie est versée à l’institution de prévoyance de son nouvel employeur.
+sa prestation de sortie est versée à l’institution de prévoyance de son nouvel
+employeur.
 2 Dès que PUBLICA a pris connaissance de la sortie d’une personne assurée, elle
 
 l’invite à communiquer toutes les informations utiles au transfert de la prestation de
@@ -2514,7 +2707,12 @@ tard après deux ans.
 ne survient, la totalité de l’avoir de vieillesse accumulé jusqu’à la date de la réduction reste à PUBLICA. Toutefois, si la personne assurée conclut un nouveau rapport
 de travail, elle peut dans les trois mois suivant la réduction du taux d’activité, solliciter par écrit le transfert de l’avoir de vieillesse correspondant à cette réduction à
 l’institution de prévoyance du nouvel employeur.
+37
+
+172.220.142.1
 Art. 83
+
+Personnel de la Confédération
 
 Paiement en espèces
 
@@ -2532,11 +2730,6 @@ c.
 
 lorsque le montant de la prestation de sortie est inférieur au montant annuel
 des cotisations qu’elle a versées.
-35
-
-172.220.142.1
-
-Personnel de la Confédération
 
 2 La personne assurée doit fournir les justificatifs autorisant le paiement en espèces.
 
@@ -2576,46 +2769,41 @@ sonne assurée a effectué un rachat pour améliorer sa couverture d’assurance
 Art. 84
 
 Droit lors de la cessation totale ou partielle des rapports de travail
-après l’âge de 60 ans34
+après l’âge de 60 ans52
 
 1 Si les rapports de travail d’une personne assurée âgée de plus de 60 ans révolus et
 
 de moins de 65 ans révolus cessent complètement ou partiellement pour une raison
 autre que le décès ou l’invalidité (art. 37, al. 3 et art. 38, al. 4), elle peut opter pour:
-a.
+52
 
-le transfert de la prestation de sortie à l’institution de prévoyance de son
-nouvel employeur; ou
-
-abis.35 le transfert de la prestation de sortie à une institution de libre passage, si
-elle s’est annoncée à l’assurance-chômage ou s’établit à son compte, ou
-b.
-
-34
-
-35
-
-36
-
-la perception des prestations de vieillesse.
+38
 
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
-Introduite par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
-Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis le 1er
-juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 
 R de prévoyance de la Caisse de prévoyance du domaine des EPF
 pour le personnel du domaine des EPF
 
+a.
+
 172.220.142.1
+
+le transfert de la prestation de sortie à l’institution de prévoyance de son
+nouvel employeur; ou
+
+abis.53 le transfert de la prestation de sortie à une institution de libre passage, si
+elle s’est annoncée à l’assurance-chômage ou s’établit à son compte, ou
+b.
+
+la perception des prestations de vieillesse.
 
 2 Les personnes assurées qui ont atteint l’âge de 65 ans ne peuvent demander le
 
 transfert de la prestation de sortie selon l’al. 1, let. a, que si selon le règlement de
 l’institution de prévoyance de leur nouvel employeur, elles sont admises dans
-l’assurance et maintiennent leur prévoyance conformément à l’art. 33b LPP.36
+l’assurance et maintiennent leur prévoyance conformément à l’art. 33b LPP.54
 Art. 85
 
 Calcul
@@ -2648,48 +2836,44 @@ c.
 éventuels rachats effectués par l’employeur au sens de l’art. 87, intérêts y
 compris.
 
-2bis 37 Si la personne assurée ne s’est pas encore acquittée de l’entier de la somme de
+2bis 55 Si la personne assurée ne s’est pas encore acquittée de l’entier de la somme de
 
 rachat, la somme de rachat encore due est déduite de la prestation de sortie selon
 l’al. 1.
-3 Le taux d’intérêt pour la rémunération selon l’al. 2 se fonde sur la LFLP. Pendant
 
-une période de découvert, il peut être ramené au niveau du taux appliqué aux avoirs
-de vieillesse.38
-4 Les éventuelles contributions servant à résorber un découvert (art. 34) ne sont pas
+53
 
-prises en compte dans la prestation de sortie (art. 17, al. 2, let. f, LFLP).39
-36
+54
 
-37
+55
 
-38
+Introduite par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
+Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis
+le 1er juil. 2012 (RO 2012 2091).
+Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
+Introduit par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
+Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis
+le 1er juil. 2012 (RO 2012 2091).
 
 39
-
-Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
-Introduit par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
-Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis le 1er
-juillet 2012 (RO 2012 2091).
-Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
-Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
-
-37
 
 172.220.142.1
 
 Personnel de la Confédération
 
+3 Le taux d’intérêt pour la rémunération selon l’al. 2 se fonde sur la LFLP. Pendant
+
+une période de découvert, il peut être ramené au niveau du taux appliqué aux avoirs
+de vieillesse.56
+4 Les éventuelles contributions servant à résorber un découvert (art. 34) ne sont pas
+
+prises en compte dans la prestation de sortie (art. 17, al. 2, let. f, LFLP).57
 5 La majoration de 4 % par année d’âge suivant la 20e année, prévue à l’al. 2, let. b,
 ne s’applique pas aux cotisations d’épargne que la personne a versées lors d’un
 congé non payé selon l’art. 18a ou en cas de maintien de la prévoyance selon
-l’art. 18c (art. 17, al. 6, LFLP).40
+l’art. 18c (art. 17, al. 6, LFLP).58
 
 Art. 86
 
@@ -2716,9 +2900,13 @@ Informations en cas de libre passage
 En cas de libre passage, PUBLICA adresse à la personne assurée ainsi qu’à la nouvelle institution de prévoyance, à l’institution de libre passage ou à la fondation
 institution supplétive, les informations ci-après:
 
-40
+56
 
-38
+57
+
+58
+
+40
 
 a.
 
@@ -2734,12 +2922,27 @@ le montant de l’avoir de vieillesse visé à l’art. 15, LPP;
 
 d.
 
-les montants versés dans le cadre de l’encouragement à la propriété du logement visés aux art. 91 ss;
+les montants versés dans le cadre de l’encouragement à la propriété du
+logement visés aux art. 91 ss;
 
 e.
 
 les informations relatives à la mise en gage de prestations de prévoyance au
 sens des art. 91 et 94;
+Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
+Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
+Introduit par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
+Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis
+le 1er juil. 2012 (RO 2012 2091).
+
+R de prévoyance de la Caisse de prévoyance du domaine des EPF
+pour le personnel du domaine des EPF
+
+172.220.142.1
 
 f.
 
@@ -2748,23 +2951,15 @@ révolus respectivement le montant accumulé au 1er janvier 1995;
 
 g.
 
-le cas échéant, le montant de l’avoir de vieillesse accumulé à la date du mariage respectivement le montant accumulé au 1er janvier 1995;
+le cas échéant, le montant de l’avoir de vieillesse accumulé à la date du
+mariage respectivement le montant accumulé au 1er janvier 1995;
 
 h.
 
 le cas échéant, la part de la prestation de sortie transférée dans le cadre du
 divorce.
 
-Introduit par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
-Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis le 1er
-juillet 2012 (RO 2012 2091).
-
-R de prévoyance de la Caisse de prévoyance du domaine des EPF
-pour le personnel du domaine des EPF
-
 Art. 89
-
-172.220.142.1
 
 Maintien de la prévoyance dans des cas particuliers
 
@@ -2811,23 +3006,17 @@ propres besoins sont traitées chronologiquement en fonction de la date de réce
 
 minimum ne s’applique pas à l’acquisition de parts sociales de coopératives
 d’habitation ou d’autres formes similaires de participation.
-3 Un versement anticipé peut être sollicité tous les cinq ans, le dernier au plus tard à
-
-l’âge de 62 ans. Si avant son admission à PUBLICA, la personne assurée a sollicité
-un versement anticipé auprès d’une autre institution de prévoyance, les années
-écoulées doivent être prises en compte dans ce délai.41
 41
-
-Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
-
-39
 
 172.220.142.1
 
 Personnel de la Confédération
 
+3 Un versement anticipé peut être sollicité tous les cinq ans, le dernier au plus tard à
+
+l’âge de 62 ans. Si avant son admission à PUBLICA, la personne assurée a sollicité
+un versement anticipé auprès d’une autre institution de prévoyance, les années
+écoulées doivent être prises en compte dans ce délai.59
 4 Jusqu’à l’âge de 50 ans, la personne assurée peut solliciter une somme pouvant
 
 atteindre au plus le montant de la prestation de sortie.
@@ -2836,7 +3025,8 @@ atteindre au plus le montant de la prestation de sortie.
 des montants ci-après:
 a.
 
-le montant de la prestation de sortie dont elle disposait à l’âge de 50 ans révolus, augmenté des remboursements effectués successivement et diminué
+le montant de la prestation de sortie dont elle disposait à l’âge de 50 ans
+révolus, augmenté des remboursements effectués successivement et diminué
 des versements anticipés ou du produit des gages réalisés pour la propriété
 du logement après l’âge de 50 ans révolus;
 
@@ -2876,7 +3066,14 @@ aucune prestation de prévoyance n’est exigible en cas de décès de la person
 
 2 Le montant perçu de manière anticipée peut être remboursé:
 
-a.42 jusqu’à l’âge de 62 ans;
+a.60 jusqu’à l’âge de 62 ans;
+
+59
+
+60
+
+42
+
 b.
 
 jusqu’à la survenance d’un autre cas de prévoyance; ou
@@ -2884,6 +3081,17 @@ jusqu’à la survenance d’un autre cas de prévoyance; ou
 c.
 
 jusqu’au paiement en espèces de la prestation de libre passage.
+Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
+Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
+
+R de prévoyance de la Caisse de prévoyance du domaine des EPF
+pour le personnel du domaine des EPF
+
+172.220.142.1
 
 3 Si la personne assurée rembourse le versement anticipé, le montant correspondant
 
@@ -2891,21 +3099,7 @@ est crédité, à la date de valeur du remboursement, à l’avoir de vieillesse
 l’art. 36, al. 2, let. e. L’acompte minimum par remboursement est de 20 000 francs.
 Si le versement anticipé dû est inférieur au montant de l’acompte minimum, le
 remboursement doit être acquitté en une seule fois.
-
-42
-
-40
-
-Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
-
-R de prévoyance de la Caisse de prévoyance du domaine des EPF
-pour le personnel du domaine des EPF
-
 Art. 94
-
-172.220.142.1
 
 Mise en gage
 
@@ -2938,8 +3132,7 @@ au créancier gagiste à qui la prestation de sortie est transférée et à conc
 quel montant.
 6 Au demeurant, les dispositions légales relatives à la loi fédérale sur l’encourage-
 
-ment à la propriété du logement au moyen de la prévoyance professionnelle
-s’appliquent.
+ment à la propriété du logement au moyen de la prévoyance professionnelle s’appliquent.
 Art. 95
 
 Documents à fournir
@@ -2959,19 +3152,20 @@ personne assurée a fait valoir son droit au paiement.
 
 catives requises et avec l’accord de la personne assurée, directement au vendeur, à
 l’entrepreneur, au prêteur ou aux ayants droit en vertu de l’art. 1, al. 1, let. b OEPL.
+
+43
+
+172.220.142.1
+
+Personnel de la Confédération
+
 3 L’al. 2 s’applique par analogie en cas de paiement à effectuer en raison de la
 
 réalisation du gage grevant l’avoir de vieillesse.
 4 Si le paiement du montant n’est pas possible ou ne peut pas être exigé dans le délai
 
 de six mois en raison de problèmes de liquidité, PUBLICA établit un ordre de priorité qu’elle communique à l’autorité de surveillance.
-
-41
-
-172.220.142.1
 Art. 97
-
-Personnel de la Confédération
 
 Calcul du droit aux prestations restant
 
@@ -3012,8 +3206,16 @@ Chapitre 12 Voies de droit
 Art. 100
 1 Il appartient aux tribunaux désignés par les cantons, en vertu de l’art. 73 de la LPP,
 
-de statuer sur les litiges entre PUBLICA, l’employeur et les ayants droit. Ces autorités sont également compétentes pour les contestations visées à l’art. 73, al. 1,
+de statuer sur les litiges entre PUBLICA, l’employeur et les ayants droit. Ces
+autorités sont également compétentes pour les contestations visées à l’art. 73, al. 1,
 let. a à d, LPP.
+44
+
+R de prévoyance de la Caisse de prévoyance du domaine des EPF
+pour le personnel du domaine des EPF
+
+172.220.142.1
+
 2 Le for est au siège ou au domicile suisse du défendeur ou au lieu de l’entreprise
 
 dans laquelle la personne assurée a été engagée.
@@ -3021,20 +3223,13 @@ dans laquelle la personne assurée a été engagée.
 
 par la voie du recours (art. 86, al. 1, let. d, LTF).
 
-42
-
-R de prévoyance de la Caisse de prévoyance du domaine des EPF
-pour le personnel du domaine des EPF
-
-172.220.142.1
-
 Chapitre 13 Dispositions finales
 Section 1
 Dispositions transitoires
 Art. 101
 
-Dispositions transitoires relatives aux cotisations d’épargne des
-personnes assurées
+Dispositions transitoires relatives aux cotisations d’épargne
+des personnes assurées
 
 1 Pour les personnes assurées qui, à l’entrée en vigueur du présent règlement,
 
@@ -3059,21 +3254,21 @@ Prestations d’assurance soumises à l’ancien droit
 1 Toutes les rentes, tous les suppléments fixes, ainsi que les rentes transitoires et les
 
 rentes de substitution AI, ayant pris naissance sous l’ancien droit sont transférés à
-hauteur du même montant.43
+hauteur du même montant.61
 2 La réduction de la rente de vieillesse suite à la perception d’une rente transitoire
 
 soumise à l’ancien droit est calculée sur la base de l’ancien droit (annexe 7).
 3 Les rentes octroyées en cas de résiliation administrative des rapports de service au
 
 sens de l’art. 32 des statuts de la CFA et de l’art. 43 des statuts de la CFP sont
-converties en rentes de vieillesse de même montant à l’âge ordinaire de l’AVS.44
+converties en rentes de vieillesse de même montant à l’âge ordinaire de l’AVS.62
 4 Pour les rentes nées sous l’ancien droit et transférées selon l’al. 1, le présent
 
 règlement est applicable:
 
-43
+61
 
-44
+62
 
 a.
 
@@ -3083,6 +3278,19 @@ b.
 
 aux rentes de survivants nées après l’entrée en vigueur du présent règlement,
 mais se rapportant à des prestations soumises à l’ancien droit (art. 43 à 48);
+
+Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
+Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
+
+45
+
+172.220.142.1
+
+Personnel de la Confédération
 
 c.
 
@@ -3097,28 +3305,13 @@ e.
 
 au calcul de surindemnisation (art. 77):
 1. au décès de la personne bénéficiaire d’une rente;
-
-Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
-Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
-
-43
-
-172.220.142.1
-2.
-3.
+2. lorsque la personne bénéficiaire d’une rente atteint l’âge ordinaire de
+l’AVS, ou
+3. lors d’un nouveau calcul du droit aux prestations de l’AM ou de l’AA
+ou d’une autre assurance sociale.63
 
 Art. 103
 
-Personnel de la Confédération
-
-lorsque la personne bénéficiaire d’une rente atteint l’âge ordinaire de
-l’AVS, ou
-lors d’un nouveau calcul du droit aux prestations de l’AM ou de l’AA
-ou d’une autre assurance sociale.45
 Supplément fixe, rente transitoire et rente de substitution AI
 selon l’ancien droit
 
@@ -3127,7 +3320,8 @@ selon l’ancien droit
 l’ancien droit s’éteint:
 a.
 
-au décès, mais au plus tard lorsque la personne bénéficiaire d’une rente atteint l’âge ordinaire de l’AVS;
+au décès, mais au plus tard lorsque la personne bénéficiaire d’une rente
+atteint l’âge ordinaire de l’AVS;
 
 b.
 
@@ -3139,46 +3333,47 @@ CFA ou de l’art. 40, al. 1, let. b, ch. 3, des statuts de la CFP; ou
 c.
 
 lorsqu’un droit à une rente AI est octroyé pour la première fois, ou lorsque le
-droit à une rente AI est modifié, ou encore lorsque le service médical constate que le degré d’invalidité professionnelle a diminué ou augmenté, avec effet après l’entrée en vigueur du présent règlement.
+droit à une rente AI est modifié, ou encore lorsque le service médical constate que le degré d’invalidité professionnelle a diminué ou augmenté, avec
+effet après l’entrée en vigueur du présent règlement.
 
 2 Si le droit au supplément fixe s’éteint selon l’al. 1, let. c, la personne bénéficiaire
 d’une rente d’invalidité ayant pris naissance avant le 1er juin 2003 a droit à une rente
 de substitution AI, calculée selon le présent règlement, en fonction du taux d’invalidité professionnelle encore existant. Il en va de même lorsque la personne n’avait
 pas droit à un supplément fixe et que le droit à une rente AI est diminué pour la
-première fois, avec effet après l’entrée en vigueur du présent règlement.46
+première fois, avec effet après l’entrée en vigueur du présent règlement.64
 3 En cas de réduction du degré d’invalidité professionnelle suite à une décision de
 
 l’assurance-invalidité ou du MedicalService avec effet après l’entrée en vigueur du
 présent règlement, le montant de la rente de substitution AI née sous l’ancien droit
-est réduit proportionnellement à la réduction du degré d’invalidité professionnelle.47
-4 Le droit à la rente de substitution AI ayant pris naissance sous l’ancien droit
-s’éteint au décès, mais au plus tard lorsque la personne bénéficiaire d’une rente
-atteint l’âge ordinaire de l’AVS.
+est réduit proportionnellement à la réduction du degré d’invalidité professionnelle.65
+63
 
-45
+64
+
+65
 
 46
 
-47
-
-44
-
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 
 R de prévoyance de la Caisse de prévoyance du domaine des EPF
 pour le personnel du domaine des EPF
 
-Art. 104
-
 172.220.142.1
+
+4 Le droit à la rente de substitution AI ayant pris naissance sous l’ancien droit
+s’éteint au décès, mais au plus tard lorsque la personne bénéficiaire d’une rente
+atteint l’âge ordinaire de l’AVS.
+
+Art. 104
 
 Rentes d’invalidité transférées
 
@@ -3197,68 +3392,65 @@ présent règlement est applicable aux conditions (art. 62 et 51) et à l’éte
 à la rente (art. 62 et 56). Il est également applicable au début (art. 62 et 52) et au
 calcul (art. 63 et 57) du droit aux prestations résultant d’une augmentation du degré
 d’invalidité ou d’invalidité professionnelle, lorsque cette augmentation prend effet
-après l’entrée en vigueur du présent règlement.48
-4 Pour les rentes d’invalidité professionnelle selon l’al. 1, l’art. 62, al. 6, est applica-
+après l’entrée en vigueur du présent règlement.66
+4 Pour les rentes d’invalidité ou d’invalidité professionnelle selon les al. 1 et 2, le
 
-ble à la fin du droit à la rente; est réservé le cas dans lequel la personne a droit à une
-rente de vieillesse AVS. Pour les rentes d’invalidité selon l’al. 2, l’art. 52, al. 3, let. a
-et b, est applicable à la fin du droit à la rente.49
+présent règlement est applicable à la fin du droit à la rente (art. 62, al. 6, et art.
+52a).67
 5 En cas de diminution du droit à une rente d’invalidité ou d’invalidité profession-
 
 nelle selon les al. 1 et 2 suite à une décision de l’assurance-invalidité ou du MedicalService avec effet après l’entrée en vigueur du présent règlement, le montant de
 la rente est réduit proportionnellement à la réduction du droit. Lorsqu’un droit à une
 rente AI est octroyé pour la première fois ou lorsque le droit à une rente AI est
 modifié pour la première fois avec effet après l’entrée en vigueur du présent règlement, le montant de la rente d’invalidité ayant pris naissance avant le 1er juin 2003
-reste inchangé.50
-Art. 10551
+reste inchangé.68
+Art. 10569
 
 Réinsertion de bénéficiaires d’une rente d’invalidité transférée
 
 En cas de réinsertion avec effet après l’entrée en vigueur du présent règlement d’une
 personne bénéficiaire d’une rente d’invalidité ayant pris naissance avant le 1er juin
-2003 ou d’une rente d’invalidité professionnelle PUBLICA ou d’une rente d’invalidité PUBLICA ayant pris naissance avant le 1er juillet 2008 (art. 104, al. 1 ou 2), une
-prestation de sortie est calculée selon l’art. 46 OCFP 1, ou selon l’art. 27, al. 3,
-48
+66
 
-49
+67
+68
 
-50
-
-51
+69
 
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
+Nouvelle teneur selon le ch. I de la D de l’OP EPF du 24 mars 2012, approuvée par le CF
+le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 993).
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
-Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 
-45
+47
 
 172.220.142.1
 
 Personnel de la Confédération
 
+2003 ou d’une rente d’invalidité professionnelle PUBLICA ou d’une rente d’invalidité PUBLICA ayant pris naissance avant le 1er juillet 2008 (art. 104, al. 1 ou 2), une
+prestation de sortie est calculée selon l’art. 46 OCFP 1, ou selon l’art. 27, al. 3,
 OCFP 2, au jour précédant l’entrée en vigueur du présent règlement. Ce montant est
 pris en compte dans l’avoir de vieillesse accumulé dès l’entrée en vigueur du présent
 règlement, conformément à l’art. 54, al. 2, pour le calcul de la prestation de sortie
 (art. 54, al. 3).
 Art. 106
 
-Réengagement de bénéficiaires d’une rente de vieillesse transférée52
+Réengagement de bénéficiaires d’une rente de vieillesse transférée70
 
 1 Si une personne, qui perçoit une rente de vieillesse fondée sur le droit en vigueur
 
 jusqu’au 30 juin 2008, est réengagée au sein du domaine des EPF (Conseil des EPF,
 EPFZ, EPFL, PSI, WSL, EMPA, EAWAG) et satisfait aux conditions d’admission
 dans l’assurance de PUBLICA, elle est à nouveau assurée à PUBLICA. Dans ce cas,
-son droit à la rente cesse à hauteur de son gain assuré.53
+son droit à la rente cesse à hauteur de son gain assuré.71
 2 La réserve mathématique encore disponible, calculée selon les principes actuariels,
 
 est créditée au moment du réengagement comme prestation d’entrée.
@@ -3290,30 +3482,30 @@ règlement, causent une réduction actuarielle du droit à la garantie.
 5 Si l’avoir de vieillesse de la personne assurée est réduit pour des raisons relevant
 
 de l’al. 4 et si, avant le départ à la retraite, la personne assurée rembourse ou rachète
-intégralement les montants concernés, celle-ci retrouve le droit originel à la garantie.
-Autrement, le droit à la garantie subit une réduction actuarielle de la garantie originelle dans la mesure du remboursement ou du rachat non effectué.
-52
+70
 
-53
+71
 
-46
+48
 
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 Nouvelle teneur selon le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 
 R de prévoyance de la Caisse de prévoyance du domaine des EPF
 pour le personnel du domaine des EPF
 
-Art. 107a54
-
 172.220.142.1
 
-Dispositions transitoires relatives aux modifications des 31 mars et
-10 mai 2011
+intégralement les montants concernés, celle-ci retrouve le droit originel à la garantie.
+Autrement, le droit à la garantie subit une réduction actuarielle de la garantie originelle dans la mesure du remboursement ou du rachat non effectué.
+Art. 107a72
+
+Dispositions transitoires relatives aux modifications des 31 mars
+et 10 mai 2011
 
 1 La réduction à vie dès l’âge AVS, consécutive à la rente transitoire perçue, des
 
@@ -3341,59 +3533,63 @@ Entrée en vigueur
 contrat d’affiliation. Pour être valables, elles nécessitent l’approbation des partenaires du contrat d’affiliation et de l’organe paritaire ainsi que la ratification par le
 Conseil fédéral.
 
-54
+72
 
 Introduit par le ch. I des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le
-Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis le 1er
-juillet 2012 (RO 2012 2091).
+Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis
+le 1er juil. 2012 (RO 2012 2091).
 
-47
+49
 
 172.220.142.1
 
 Personnel de la Confédération
 
-Annexe 1
+Annexe 173
 (art. 8)
 
-Intérêts55
-Etat au
-1er janvier 2012
+Intérêts
+Etat en 2013
 
-Art. 24
-Art. 36
+Art. 24,
+art. 36
 
-Rémunération des bonifications de vieillesse et
-des avoirs de vieillesse
+Rémunération des bonifications de vieillesse
+et des avoirs de vieillesse
 
 1,50 %
 
 Art. 25
 
-Rémunération des cotisations d’épargne volontaires
-(compte PC)
+Rémunération des cotisations d’épargne
+volontaires (compte PC)
 
-1,50 %
+1,50%
 
 Art. 29
 
-Rémunération de l’avoir de vieillesse en cas de congé
-non payé
+Rémunération de l’avoir de vieillesse en cas
+de congé non payé
 
 1,50 %
+
+Art. 32c, al. 3,
+let. b
+
+Intérêt sur solde
+
+4,00 %
 
 Art. 71
 
-Intérêt pour paiement d’arriérés de prestations
-Intérêt moratoire pour paiements d’arriérés de
-prestations
+Intérêt moratoire pour paiement d’arriérés
+de prestations
 
-1,50 %
 2,50 %
 
 Art. 72
 
-Intérêt en cas de remboursement
+Intérêt en cas remboursement
 Intérêt moratoire en cas de remboursement
 
 1,50 %
@@ -3401,21 +3597,30 @@ Intérêt moratoire en cas de remboursement
 
 Art. 80
 
-Rémunération des prestations de sortie apportées en
-cas de résiliation des rapports de travail avant le
-1er janvier et après le 21e anniversaire de la personne
-assurée
+Rémunération des prestations de sortie apportées
+en cas de résiliation des rapports de travail
+avant le 1er janvier et après le 21e anniversaire de
+la personne assurée
 
 1,50 %
 
-Art. 82 et
-Art. 85
+Art. 82,
+art. 85
 
 Rémunération de la prestation de sortie
+
+1,50 %, +1 %
+en cas de
+paiement
+différé
 
 Art. 85
 
 Rémunération selon art. 17 LFLP
+
+1,50 % (sous
+réserve de
+l’art. 85, al. 3)
 
 Art. 86
 
@@ -3429,32 +3634,40 @@ Intérêt en cas de renvoi de prestation de sortie
 
 1,50 %
 
-1,50 %
-paiement
-différé
-+1%
-1,50 %
-(Sous réserve
-de l’art. 85,
-al. 3)
+Le taux minimum LPP pour l’année 2013 est à définir.
 
-Le taux minimum LPP est de 1,50 % pour l’année 2012.
+73
 
-55
+50
 
-48
-
-Mod. des intérêts (de 2,75% à 2%) selon la D de l’OP EPF du 19 déc. 2008, en vigueur
-depuis le 1er janv. 2009 (non publiée).
-Mod. des intérêts (de 2% à 1,5%) selon la D de l’OP EPF du 6 déc. 2011, en vigueur
-depuis le 1er janv. 2012 (non publiée).
-
-172.220.142.1
+Nouvelle teneur selon le ch. II de la D de l’OP EPF du 24 mars 2012, approuvée par le CF
+le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 993).
 
 R de prévoyance de la Caisse de prévoyance du domaine des EPF
 pour le personnel du domaine des EPF
 
-Annexe 256
+172.220.142.1
+
+Annexe 1a74
+(art. 32c, al. 3, let. c)
+
+Prime de risque
+La prime de risque pour amortir la dette en cas d’invalidité ou de décès s’élève à
+3 % (état en 2012).
+
+74
+
+Introduite par le ch. II, al. 3, des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par
+le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er janv. 2013 (RO 2012 2119).
+
+51
+
+172.220.142.1
+
+Personnel de la Confédération
+
+Annexe 275
 (art. 27, al. 2)
 
 Cotisations d’épargne (art. 24) et primes de risques (art. 26)
@@ -3590,22 +3803,25 @@ l’employeur
 
 20,05
 
-56
+c.
+
+75
+
+52
 
 (au moins
 1,1 %)
 
-Nouvelle teneur selon le ch. II, al. 2, des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis le 1er juillet 2012 (RO 2012 2091).
-
-49
-
-172.220.142.1
-c.
-
-Personnel de la Confédération
-
 Plan pour cadres 2 pour l’assurance des personnes des échelons fonctionnels
 13 et plus:
+Nouvelle teneur selon le ch. II, al. 2, des D de l’OP EPF des 31 mars/10 mai 2011,
+approuvées par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011,
+en vigueur depuis le 1er juil. 2012 (RO 2012 2091).
+
+172.220.142.1
+
+R de prévoyance de la Caisse de prévoyance du domaine des EPF
+pour le personnel du domaine des EPF
 
 Classe d’âge(classe de cotisation)
 
@@ -3666,17 +3882,16 @@ l’employeur
 
 21,75
 
-50
-
 (au moins
 1,1 %)
 
+53
+
 172.220.142.1
 
-R de prévoyance de la Caisse de prévoyance du domaine des EPF
-pour le personnel du domaine des EPF
+Personnel de la Confédération
 
-Annexe 357
+Annexe 376
 (art. 32)
 
 Tableau relatif au rachat
@@ -3756,6 +3971,7 @@ Age
 262,60 %
 279,50 %
 296,40 %
+313,30 %
 
 22
 23
@@ -3777,6 +3993,7 @@ Age
 39
 40
 41
+42
 
 11,70 %
 23,40 %
@@ -3798,6 +4015,7 @@ Age
 226,60 %
 241,50 %
 256,40 %
+271,30 %
 
 22
 23
@@ -3819,6 +4037,7 @@ Age
 39
 40
 41
+42
 
 12,70 %
 25,40 %
@@ -3840,6 +4059,7 @@ Age
 244,60 %
 260,50 %
 276,40 %
+292,30 %
 
 14,30 %
 28,60 %
@@ -3861,6 +4081,7 @@ Age
 273,40 %
 290,90 %
 308,40 %
+325,90 %
 
 22
 23
@@ -3882,6 +4103,7 @@ Age
 39
 40
 41
+42
 
 15,30 %
 30,60 %
@@ -3903,6 +4125,7 @@ Age
 291,40 %
 309,90 %
 328,40 %
+346,90 %
 
 22
 23
@@ -3924,6 +4147,7 @@ Age
 39
 40
 41
+42
 
 Avoir vieil.
 max. (en %
@@ -3949,7 +4173,10 @@ Ga)
 39
 40
 41
-57
+42
+76
+
+54
 
 11,70 %
 23,40 %
@@ -3971,6 +4198,7 @@ Ga)
 226,60 %
 241,50 %
 256,40 %
+271,30 %
 
 22
 23
@@ -3992,6 +4220,7 @@ Ga)
 39
 40
 41
+42
 
 Avoir vieil.
 max. (en %
@@ -4017,6 +4246,7 @@ Ga)
 244,60 %
 260,50 %
 276,40 %
+292,30 %
 
 22
 23
@@ -4038,6 +4268,7 @@ Ga)
 39
 40
 41
+42
 
 22
 23
@@ -4059,6 +4290,7 @@ Ga)
 39
 40
 41
+42
 
 Avoir vieil.
 max. (en %
@@ -4084,6 +4316,7 @@ Ga)
 262,60 %
 279,50 %
 296,40 %
+313,30 %
 
 22
 23
@@ -4105,6 +4338,7 @@ Ga)
 39
 40
 41
+42
 
 Avoir vieil.
 max. (en %
@@ -4130,15 +4364,15 @@ Ga)
 309,40 %
 328,90 %
 348,40 %
+367,90 %
 
-Nouvelle teneur selon le ch. II, al. 2, des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct.
-2011, en vigueur depuis le 1er juillet 2012 (RO 2012 2091).
-
-51
+Nouvelle teneur selon le ch. II, al. 2, des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct.
+2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2091).
 
 172.220.142.1
 
-Personnel de la Confédération
+R de prévoyance de la Caisse de prévoyance du domaine des EPF
+pour le personnel du domaine des EPF
 
 Standard (sans PC)
 
@@ -4180,7 +4414,6 @@ Avoir vieil.
 max. (en %
 Ga)
 
-42 271,30 %
 43 286,20 %
 44 301,10 %
 45 322,85 %
@@ -4209,7 +4442,6 @@ Avoir vieil.
 max. (en %
 Ga)
 
-42 292,30 %
 43 308,20 %
 44 324,10 %
 45 347,85 %
@@ -4238,7 +4470,6 @@ Avoir vieil.
 max. (en %
 Ga)
 
-42 313,30 %
 43 330,20 %
 44 347,10 %
 45 372,85 %
@@ -4267,7 +4498,6 @@ Avoir vieil.
 max. (en %
 Ga)
 
-42 271,30 %
 43 286,20 %
 44 301,10 %
 45 325,50 %
@@ -4296,7 +4526,6 @@ Avoir vieil.
 max. (en %
 Ga)
 
-42 292,30 %
 43 308,20 %
 44 324,10 %
 45 350,50 %
@@ -4325,7 +4554,6 @@ Avoir vieil.
 max. (en %
 Ga)
 
-42 313,30 %
 43 330,20 %
 44 347,10 %
 45 375,50 %
@@ -4350,11 +4578,16 @@ Ga)
 64 1184,81 %
 65 1243,80 %
 
+Phrase abrogée.
+Exemple:
+Homme, né le 15 mai 1980, gain assuré = 50 000 francs, assuré dans le plan standard, sans compte PC:
+
+55
+
 Avoir vieil.
 max. (en %
 Ga)
 
-42 325,90 %
 43 343,40 %
 44 360,90 %
 45 388,00 %
@@ -4383,7 +4616,6 @@ Avoir vieil.
 max. (en %
 Ga)
 
-42 346,90 %
 43 365,40 %
 44 383,90 %
 45 412,00 %
@@ -4408,19 +4640,10 @@ Ga)
 64 1224,41 %
 65 1283,90 %
 
-Phrase abrogée.
-Exemple:
-Homme, né le 15 mai 1980, gain assuré = 50 000 francs, assuré dans le plan standard, sans compte PC:
-Date de calcul: 1er janvier 2013
-Avoir de vieillesse acquis 20 000 francs  âge LPP = 33  taux = 140,40 %  rachat max. = 140,40 % × 50 000 – 20 000 = 50 200 francs.
-
-52
-
 Avoir vieil.
 max. (en %
 Ga)
 
-42 367,90 %
 43 387,40 %
 44 406,90 %
 45 436,00 %
@@ -4445,12 +4668,21 @@ Ga)
 64 1277,14 %
 65 1338,68 %
 
+172.220.142.1
+
+Personnel de la Confédération
+
+Date de calcul: 1er janvier 2013
+Avoir de vieillesse acquis 20 000 francs  âge LPP = 33  taux = 140,40 %  rachat max. = 140,40 % × 50 000 – 20 000 = 50 200 francs.
+
+56
+
 R de prévoyance de la Caisse de prévoyance du domaine des EPF
 pour le personnel du domaine des EPF
 
 172.220.142.1
 
-Annexe 458
+Annexe 477
 (art. 39, 46 et 57)
 
 Taux de conversion
@@ -4489,17 +4721,19 @@ Femmes*
 70
 * Art. 41a, al. 2, LPers
 
-58
+77
 
-Nouvelle teneur selon le ch. II, al. 2, des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis le 1er juillet 2012 (RO 2012 2091).
+Nouvelle teneur selon le ch. II, al. 2, des D de l’OP EPF des 31 mars/10 mai 2011,
+approuvées par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011,
+en vigueur depuis le 1er juil. 2012 (RO 2012 2091).
 
-53
+57
 
 172.220.142.1
 
 Personnel de la Confédération
 
-Annexe 559
+Annexe 578
 (art. 60, al. 4, let. a et c)
 
 Rente transitoire
@@ -4579,9 +4813,9 @@ en jouissance
 
 Mois
 
-59
+78
 
-54
+58
 
 60
 61
@@ -4644,7 +4878,9 @@ Mois
 4.85
 0.00
 
-Nouvelle teneur selon le ch. II, al. 2, des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis le 1er juillet 2012 (RO 2012 2091).
+Nouvelle teneur selon le ch. II, al. 2, des D de l’OP EPF des 31 mars/10 mai 2011,
+approuvées par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011,
+en vigueur depuis le 1er juil. 2012 (RO 2012 2091).
 
 172.220.142.1
 
@@ -4788,7 +5024,7 @@ a.
 âge AVS 65:
 249.25 × 0,5 × 2,32 = Fr. 289.15
 
-55
+59
 
 172.220.142.1
 b.
@@ -4838,7 +5074,7 @@ Mode de calcul:
 (facteur selon tableau 2 × réduction mensuelle [selon ex. 1] × 12) = participation de
 la personne salariée = montant du versement unique:
 
-56
+60
 
 a.
 
@@ -4855,7 +5091,7 @@ b.
 R de prévoyance de la Caisse de prévoyance du domaine des EPF
 pour le personnel du domaine des EPF
 
-Annexe 660
+Annexe 679
 (art. 60, al. 4, let. b, et al. 5)
 
 Rente transitoire
@@ -4936,7 +5172,7 @@ en jouissance
 
 Mois
 
-60
+79
 
 60
 61
@@ -4999,9 +5235,11 @@ Mois
 5.20
 0.00
 
-Nouvelle teneur selon le ch. II, al. 2, des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis le 1er juillet 2012 (RO 2012 2091).
+Nouvelle teneur selon le ch. II, al. 2, des D de l’OP EPF des 31 mars/10 mai 2011,
+approuvées par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011,
+en vigueur depuis le 1er juil. 2012 (RO 2012 2091).
 
-57
+61
 
 172.220.142.1
 
@@ -5139,7 +5377,7 @@ Mode de calcul:
 Montant selon tableau a ou b × part. salarié × (RT mensuelle/1000) = réduction
 mensuelle à vie de la rente:
 
-58
+62
 
 a.
 
@@ -5197,13 +5435,13 @@ B. Calcul/réduction de la rente d’orphelin:
 La rente d’orphelin se monte à un sixième de la rente de vieillesse réduite, soit
 Fr. 941.55.
 
-59
+63
 
 172.220.142.1
 
 Personnel de la Confédération
 
-Annexe 761
+Annexe 780
 (art. 102, al. 2, et 107a, al. 1)
 
 Rente transitoire
@@ -5282,9 +5520,9 @@ en jouissance
 
 Mois
 
-61
+80
 
-60
+64
 
 60
 61
@@ -5347,7 +5585,9 @@ Mois
 2.95
 0.00
 
-Nouvelle teneur selon le ch. II, al. 2, des D de l’OP EPF des 31 mars/10 mai 2011, approuvées par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis le 1er juillet 2012 (RO 2012 2091).
+Nouvelle teneur selon le ch. II, al. 2, des D de l’OP EPF des 31 mars/10 mai 2011,
+approuvées par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011,
+en vigueur depuis le 1er juil. 2012 (RO 2012 2091).
 
 172.220.142.1
 
@@ -5501,7 +5741,7 @@ b.
 âge AVS 64:
 149.30 × 2,21 = Fr. 329.95
 
-61
+65
 
 172.220.142.1
 
@@ -5636,6 +5876,9 @@ Age à l’entrée
 en jouissance
 
 Mois
+
+66
+
 60
 61
 62
@@ -5643,13 +5886,12 @@ Mois
 64
 65
 
-b) âge AVS 64
-62
-
 172.220.142.1
 
 R de prévoyance de la Caisse de prévoyance du domaine des EPF
 pour le personnel du domaine des EPF
+
+b) âge AVS 64
 
 Age à l’entrée
 en jouissance
@@ -5709,6 +5951,16 @@ Mois
 38.15
 0.00
 
+Age à l’entrée
+en jouissance
+
+Mois
+60
+61
+62
+63
+64
+
 6
 
 7
@@ -5757,16 +6009,6 @@ Mois
 5.45
 0.00
 
-Age à l’entrée
-en jouissance
-
-Mois
-60
-61
-62
-63
-64
-
 Explication:
 1. Les montants figurant dans les tableaux correspondent à la réduction de la rente
 par millier de francs de rente transitoire perçue, si la personne bénéficiaire d’une
@@ -5789,14 +6031,13 @@ b.
 
 âge AVS 64:
 280.30 × 0,5 × 2,21 = Fr. 309.75
-
-63
+67
 
 172.220.142.1
 
 Personnel de la Confédération
 
-Annexe 862
+Annexe 881
 (art. 5)
 
 Glossaire et liste des abréviations
@@ -5878,25 +6119,25 @@ Ordonnance du 25 avril 2001 relative à l’assurance
 dans le plan de base de la Caisse fédérale de pensions,
 RO 2001 2327
 
-OEPL
+81
 
-Ordonnance du 3 octobre 1994 sur l’encouragement
-
-62
-
-64
+68
 
 Mise à jour par le le ch. II, al. 1, des D de l’OP EPF des 31 mars/10 mai 2011, approuvées
-par le Conseil des EPF les 6/7 juillet 2011 et par le CF le 19 oct. 2011, en vigueur depuis
-le 1er juillet 2012 (RO 2012 2091).
+par le Conseil des EPF les 6/7 juil. 2011 et par le CF le 19 oct. 2011, en vigueur depuis le
+1er juil. 2012 (RO 2012 2091).
 
 R de prévoyance de la Caisse de prévoyance du domaine des EPF
 pour le personnel du domaine des EPF
 
 172.220.142.1
 
+OEPL
+
+Ordonnance du 3 octobre 1994 sur l’encouragement
 à la propriété du logement au moyen de la prévoyance
 professionnelle, RS 831.411
+
 OLP
 
 Ordonnance du 3 octobre 1994 sur le libre passage
@@ -5938,10 +6179,10 @@ Valeur actuelle
 Capital indispensable pour l’octroi d’une rente d’orphelin et
 calculé au moment du décès de la personne assurée. (art.49)
 
-65
+69
 
 172.220.142.1
 
-66
+70
 
 Personnel de la Confédération
