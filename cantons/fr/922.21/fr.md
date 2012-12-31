@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.21"
 title: "Verordnung über die Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die Fischerei"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/26382/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/26386/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5769"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 16 décembre 2003
 
 sur la surveillance de la faune et de la flore, de la chasse et
 de la pêche (OSurv)
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 14 novembre 1996 sur la chasse et la protection des
 mammifères, des oiseaux sauvages et de leurs biotopes (LCha) et son
@@ -32,10 +31,15 @@ Arrête :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
+
 Objet et champ d’application
+
 1 La présente ordonnance a pour objet d’organiser la surveillance de la
+
 faune, de la flore ainsi que de l’exercice de la chasse et de la pêche.
+
 2 Elle décrit en outre les devoirs de service et les tâches des agents du
+
 Service des forêts et de la faune (ci-après : le Service) et du personnel
 auxiliaire chargés d’exercer cette surveillance.
 3 Sont réservées les dispositions particulières de surveillance pour les objets
@@ -45,22 +49,21 @@ spécifiques.
 
 Surveillance de la faune, de la flore, de la chasse et de la pêche – O
 
-Art. 2
-
 922.21
 
+Art. 2
 Compétences
-
 1 La surveillance de la faune et de la flore ainsi que de la chasse et de la
-
 pêche est assurée par le Service. Celui-ci dispose du personnel mentionné à
 l’article 10.
 2 Le Service assure la coordination des missions de surveillance. Il peut
 demander la collaboration, notamment, de la Police cantonale, du Bureau
 de la protection de la nature et du paysage, du Service des ponts et
-chaussées, du Service de l’environnement, du Service vétérinaire ainsi que
+chaussées, du Service de l’environnement, du Service de la sécurité
+alimentaire et des affaires vétérinaires, par le vétérinaire cantonal, ainsi que
 des communes.
 3 Les tâches déléguées à des tiers sont réservées.
+
 Art. 3
 
 Modalités de collaboration
@@ -70,11 +73,8 @@ surveillance de la faune et de la flore ainsi que de la chasse et de la pêche.
 2 Le Service règle le détail des modalités de collaboration avec les autres
 services intéressés.
 Art. 4
-
 b) Enquête préliminaire et mesures
-
 1 Lorsqu’une des entités partenaires mentionnées à l’article 2 constate une
-
 infraction relevant de la législation sur la faune, la flore, la chasse, la pêche
 ou la nature, elle en informe immédiatement le Service.
 2 Le Service est chargé de l’enquête préliminaire en cas d’infractions
@@ -86,33 +86,29 @@ compétentes.
 spécifiques de la faune, de la flore, de la chasse, de la pêche ou de la nature,
 le Service en informe l’autorité compétente.
 Art. 5
-
 c) Collaboration avec la Police cantonale
-
 1 Le Service peut faire appel aux agents de la Police cantonale pour le
-
 seconder dans certaines tâches telles que la constatation d’infractions,
 l’audition de personnes ou l’exécution de mesures particulières de
 surveillance.
 2 Les agents de la Police cantonale informent le Service de la découverte
 d’infractions à la législation sur la faune, la flore, la chasse, la pêche ou la
 nature.
-
 2
 
 Surveillance de la faune, de la flore, de la chasse et de la pêche – O
 
 922.21
 
-3 Les agents de la Police cantonale peuvent requérir le Service de leur
-
+Les agents de la Police cantonale peuvent requérir le Service de leur
 apporter assistance dans certaines tâches particulières telles qu’un appui
 technique ou scientifique.
+
+3
+
 Art. 6
 
 d) Collaboration avec le Service de l’environnement
-
-1
 
 En cas de pollution des eaux superficielles, le Service procède à des
 prélèvements d’échantillons d’eau, au constat d’éventuels dégâts piscicoles
@@ -126,19 +122,17 @@ En l’absence de dégâts piscicoles, cette tâche incombe au Service de
 l’environnement.
 4 Le Service de l’environnement apporte son assistance au Service dans le
 cadre de la procédure judiciaire.
+1
+
 Art. 7
 e) Collaboration avec les communes
 Les communes peuvent requérir l’assistance du Service pour faire constater
 des faits relevant de la législation dont le Service assure le respect.
 Art. 8
-
 Objectifs de surveillance
-
 1 Le Service fixe annuellement les objectifs de surveillance, après avoir
-
 recueilli les souhaits des entités partenaires désignées à l’article 2.
 2 Le rapport fixant les objectifs de surveillance est soumis à l’approbation
-
 de la Direction des institutions, de l’agriculture et des forêts (ci-après : la
 Direction), qui prend l’avis des Directions concernées.
 Art. 9
@@ -174,7 +168,6 @@ Régions de surveillance
 
 le nombre et le périmètre sont définis par la Direction.
 2 Chaque région comprend un centre de région doté, selon les besoins, de
-
 bureaux, d’installations informatiques ainsi que d’un dépôt de matériel.
 3 Chaque garde-faune est rattaché à une région.
 
@@ -203,22 +196,21 @@ dimanche et les jours fériés et chômés.
 2 L’horaire et le programme de travail des gardes-faune sont arrêtés par le
 coordinateur.
 Art. 15
-
 b) Vacances, congés et autres absences
-
 Le coordinateur arrête les dates des vacances et des congés des gardesfaune en fonction des besoins.
 Art. 16
 
 c) Remplacement
 
 1 Le coordinateur organise les remplacements au sein de la région.
-2 Les remplacements ne donnent lieu à aucune indemnité de la part de
+2 Les
 
 l’Etat.
+
+remplacements ne donnent lieu à aucune indemnité de la part de
+
 Art. 17
-
 d) Service de piquet
-
 En cas de besoin, le coordinateur peut, avec l’approbation du Service,
 mettre en place un système de piquet.
 4
@@ -230,7 +222,9 @@ Surveillance de la faune, de la flore, de la chasse et de la pêche – O
 CHAPITRE 3
 Statut et devoirs des coordinateurs et des gardes-faune
 Art. 18
+
 Principe
+
 Les coordinateurs et les gardes-faune sont soumis à la législation sur le
 personnel de l’Etat, sous réserve des dispositions qui suivent.
 Art. 19
@@ -252,12 +246,12 @@ Art. 20
 
 Accomplissement des tâches et relations avec la population
 
-1
-
 Le coordinateur et le garde-faune accomplissent leurs tâches avec
 conscience, courage et discipline.
 2 Dans leurs relations avec la population, ils font preuve de courtoisie et
 d’impartialité.
+1
+
 Art. 21
 Disponibilité hors service
 Le coordinateur et le garde-faune sont tenus d’intervenir en cas de
@@ -275,14 +269,11 @@ de la législation sur le personnel de l’Etat.
 
 Surveillance de la faune, de la flore, de la chasse et de la pêche – O
 
-Art. 24
-
 922.21
 
+Art. 24
 Communication des informations
-
 1 Le coordinateur et le garde-faune donnent spontanément aux autorités et à
-
 leurs supérieurs toutes les informations utiles en relation avec la législation
 dont ils assurent le respect.
 2 Les dispositions du code de procédure pénale sur l’obligation de garder le
@@ -294,7 +285,9 @@ chasse dans le canton de Fribourg.
 CHAPITRE 4
 Attributions et tâches des coordinateurs et des gardes-faune
 Art. 26
+
 Attributions du coordinateur
+
 Le coordinateur a les attributions suivantes :
 a) il organise les missions de surveillance dans sa région ;
 b) il exécute les directives du Service ;
@@ -310,6 +303,7 @@ Art. 27
 
 Tâches du garde-faune
 a) En général
+
 Le garde-faune assume les tâches suivantes :
 a) il veille au respect de la législation sur la chasse, la protection des
 mammifères, des oiseaux sauvages et de leurs biotopes, la pêche et la
@@ -322,28 +316,23 @@ sous la lettre a ; il collabore à l’exécution de la législation sur les for
 
 Surveillance de la faune, de la flore, de la chasse et de la pêche – O
 
-d)
-e)
-f)
-
-g)
-
 922.21
 
 la protection des eaux, les épizooties, la protection des animaux et la
 circulation ;
-il contribue à l’information du public dans ses domaines d’activités ;
-il organise et contrôle l’activité des gardes auxiliaires éventuellement
+d) il contribue à l’information du public dans ses domaines d’activités ;
+e) il organise et contrôle l’activité des gardes auxiliaires éventuellement
 placés sous son autorité ;
-il établit un rapport mensuel sur lequel il mentionne son activité
+f) il établit un rapport mensuel sur lequel il mentionne son activité
 quotidienne, ses observations, ses interventions importantes ainsi que
 d’autres informations ; ce rapport doit être remis au coordinateur
 jusqu’au 10 du mois suivant ;
-il collabore à des travaux scientifiques et de suivi (monitoring)
+g) il collabore à des travaux scientifiques et de suivi (monitoring)
 scientifique.
-
 Art. 28
+
 b) En matière d’animaux sauvages et de chasse
+
 Le garde-faune assume en outre les tâches suivantes :
 a) il observe et surveille les animaux sauvages ;
 b) il veille à assurer à ces animaux les conditions de vie qui leur sont
@@ -384,9 +373,7 @@ g) il intervient lors des pollutions des eaux, constate les dommages causés
 h) il collabore avec le Service des ponts et chaussées pour ce qui tient à la
 constatation de débits résiduels insuffisants.
 Art. 30
-
 d) En matière de protection de la nature
-
 Le garde-faune veille au respect de la protection de la nature dans les
 réserves naturelles.
 CHAPITRE 5
@@ -395,8 +382,6 @@ Art. 31
 
 Locaux
 
-1
-
 En principe, le coordinateur et le garde-faune effectuent leurs tâches
 administratives et entreposent leur matériel dans les locaux mis à la
 disposition de la région de surveillance.
@@ -404,6 +389,8 @@ disposition de la région de surveillance.
 perçoivent une indemnité fixée par le règlement du 9 juillet 1991 relatif aux
 indemnités spéciales versées au personnel du Service des forêts et de la
 faune.
+1
+
 Art. 32
 
 Equipement
@@ -411,12 +398,10 @@ a) Uniforme
 1 Durant leur service, le coordinateur et le garde-faune portent une tenue
 pourvue d’un insigne ainsi qu’une carte de légitimation.
 2 La tenue est définie par le Service.
+
 Art. 33
-
 b) Outil de travail, matériel de bureau
-
 1 Le Service met à la disposition du coordinateur et du garde-faune les
-
 outils de travail et le matériel de bureau nécessaires à l’accomplissement de
 leurs tâches.
 2 Le coordinateur et le garde-faune sont tenus de maintenir leur équipement
@@ -429,14 +414,11 @@ Service des forêts et de la faune.
 
 Surveillance de la faune, de la flore, de la chasse et de la pêche – O
 
-Art. 34
-
 922.21
 
+Art. 34
 c) Véhicule
-
 1 Le coordinateur et le garde-faune doivent disposer d’un véhicule privé
-
 pour effectuer les déplacements nécessaires à l’accomplissement de leur
 travail.
 2 Le coordinateur et le garde-faune touchent une indemnité kilométrique
@@ -446,15 +428,11 @@ juillet 1991 relatif aux indemnités spéciales versées au personnel du
 Service des forêts et de la faune. Les règles prévues par la législation sur le
 personnel de l’Etat sont réservées.
 Art. 35
-
 d) Téléphone
-
 Le coordinateur et le garde-faune sont équipés d’un téléphone portable,
 dont le coût est pris en charge par le Service.
 Art. 36
-
 Chien de service
-
 Avec l’accord du Service, le coordinateur et le garde-faune peuvent
 disposer d’un chien pour l’exécution de leurs tâches. Le Service en fixe les
 modalités dans une directive.
@@ -462,12 +440,12 @@ Art. 37
 
 Armement
 
-1
-
 Le coordinateur et le garde-faune disposent d’une arme de défense
 personnelle ainsi que d’armes de chasse.
 2 Le Service émet une directive sur le port de l’arme de défense
 personnelle.
+1
+
 Art. 38
 
 Subsistance
@@ -491,7 +469,9 @@ CHAPITRE 6
 Personnel auxiliaire
 1. Dispositions générales
 Art. 39
+
 Composition
+
 Le personnel auxiliaire est composé de gardes auxiliaires en matière de
 faune et de gardes auxiliaires en matière de pêche.
 Art. 40
@@ -499,11 +479,13 @@ Art. 40
 Tâches du Service
 
 1 Le Service est chargé de la gestion du personnel auxiliaire.
-2
 
 Il détermine le nombre des gardes auxiliaires et les répartit entre les
 régions de surveillance. Il consulte à cet effet les organisations faîtières de
 défense des chasseurs et des pêcheurs.
+
+2
+
 Art. 41
 
 Liens de subordination
@@ -526,15 +508,14 @@ Art. 43
 
 Conditions de nomination
 a) En général
+
 Pour être nommé, le candidat doit :
 a) être âgé de 18 ans révolus et ne pas être âgé de plus de 70 ans ;
 b) avoir suivi le cours de base avec succès ;
 c) ne pas figurer au casier judiciaire pour une infraction inconciliable avec
 le crédit et la fonction de garde auxiliaire.
 Art. 44
-
 b) En matière de faune
-
 Le candidat à un poste de garde auxiliaire en matière de faune doit en outre
 réunir les conditions posées par l’article 19 al. 1 let. b, c, e et f LCha.
 
@@ -542,18 +523,14 @@ réunir les conditions posées par l’article 19 al. 1 let. b, c, e et f LCha.
 
 Surveillance de la faune, de la flore, de la chasse et de la pêche – O
 
-Art. 45
-
 922.21
 
+Art. 45
 c) En matière de pêche
-
 Le candidat à un poste de garde auxiliaire en matière de pêche ne doit pas
 tomber sous le coup de l’article 10 de la loi du 15 mai 1979 sur la pêche.
 Art. 46
-
 Serment ou promesse solennelle
-
 Le garde auxiliaire prête serment ou fait la promesse solennelle auprès du
 préfet du district de son domicile.
 Art. 47
@@ -562,17 +539,11 @@ Révocation et avertissement
 
 1 La Direction peut en tout temps révoquer un garde auxiliaire qui :
 
-a)
-b)
-c)
-d)
-e)
-
-ne répond plus aux conditions de nomination ;
-a commis une infraction grave en matière de chasse ou de pêche ;
-a fait preuve de négligence dans l’exercice de ses fonctions ;
-ne donne pas satisfaction ou
-ne participe pas, sans motif valable, aux cours de formation continue
+a) ne répond plus aux conditions de nomination ;
+b) a commis une infraction grave en matière de chasse ou de pêche ;
+c) a fait preuve de négligence dans l’exercice de ses fonctions ;
+d) ne donne pas satisfaction ou
+e) ne participe pas, sans motif valable, aux cours de formation continue
 deux ans de suite.
 2 Dans les cas de peu de gravité, la Direction peut prononcer un
 avertissement.
@@ -585,7 +556,6 @@ Démission
 mois, moyennant un préavis de trois mois adressé par écrit à la Direction.
 Le garde auxiliaire qui a atteint l’âge de 70 ans révolus est réputé
 démissionnaire pour la fin de l’année civile en cours.
-
 2
 
 3. Formation
@@ -604,12 +574,10 @@ organisations de défense des chasseurs et des pêcheurs.
 
 Surveillance de la faune, de la flore, de la chasse et de la pêche – O
 
-Art. 50
-
 922.21
 
+Art. 50
 b) Examen en matière de faune
-
 L’examen des gardes auxiliaires en matière de faune porte sur les matières
 suivantes :
 a) législation en matière de chasse ;
@@ -636,7 +604,9 @@ pied des cours de formation continue, en étroite collaboration avec le
 Service.
 4. Devoirs de service
 Art. 53
+
 En général
+
 Le garde auxiliaire assume les missions d’observation de la faune
 sauvage, de la flore et de la faune piscicole qui lui sont confiées.
 2 Exceptionnellement, le garde auxiliaire en matière de pêche peut être
@@ -652,35 +622,28 @@ des champignons, des escargots et des batraciens.
 
 Surveillance de la faune, de la flore, de la chasse et de la pêche – O
 
-Art. 54
-
 922.21
 
+Art. 54
 En matière de faune
-
 Le garde auxiliaire en matière de faune peut en outre être appelé à effectuer
 des tirs de régulation.
 Art. 55
-
 En matière de pêche
-
 1 Lorsqu’il est confronté à un cas de pollution des eaux, le garde auxiliaire
-
 en matière de pêche a pour tâche de constater les faits et de prélever les
 échantillons d’eau requis.
 2 Il avertit sans délai le coordinateur ou, le cas échéant, le garde-faune
 auquel il est subordonné ainsi que la permanence du Service de
 l’environnement ou la Police cantonale.
 Art. 56
-
 Légitimation
-
-1 Dans l’exercice de ses fonctions, le garde auxiliaire porte la carte de
-
+Dans l’exercice de ses fonctions, le garde auxiliaire porte la carte de
 légitimation qui lui est remise par le Service.
 2 Il la présente sur réquisition. Le garde auxiliaire en matière de pêche y
-
 procède d’office s’il assume une tâche de police.
+1
+
 Art. 57
 
 Journal
@@ -713,17 +676,20 @@ Surveillance de la faune, de la flore, de la chasse et de la pêche – O
 
 5. Droits
 Art. 60
+
 Pouvoirs de police
+
 1 S’il est appelé à effectuer des tâches de contrôle de l’exercice de la pêche,
+
 le garde auxiliaire en matière de pêche dispose des pouvoirs de police
 prévus par l’article 43 de la loi du 15 mai 1979 sur la pêche.
 2 Il n’est pas autorisé à porter une arme.
+
 Art. 61
 
 Bénévolat : indemnités
 
 1 Le garde auxiliaire exerce ses fonctions à titre bénévole.
-2
 
 Lorsqu’il est appelé à assumer des tâches spéciales ordonnées par le
 coordinateur ou, le cas échéant, par le garde-faune attitré auquel il est
@@ -731,10 +697,11 @@ subordonné, le garde auxiliaire est indemnisé, pour ses déplacements ainsi
 que pour les repas qu’il doit prendre à l’extérieur de son domicile, selon le
 tarif fixé par le règlement du 9 juillet 1991 relatif aux indemnités spéciales
 versées au personnel du Service des forêts et de la faune.
+
+2
+
 Art. 62
-
 Assurances
-
 Le garde auxiliaire s’assure lui-même contre les accidents et les obligations
 résultant de sa responsabilité civile.
 Art. 63
@@ -745,6 +712,7 @@ Matériel
 2 Le Service peut mettre à la disposition du garde auxiliaire le matériel
 
 nécessaire à son travail.
+
 Art. 64
 
 Protection contre les menaces ou attaques injustifiées
@@ -768,7 +736,9 @@ Surveillance de la faune, de la flore, de la chasse et de la pêche – O
 CHAPITRE 8
 Dispositions finales
 Art. 66
+
 Abrogations
+
 Sont abrogés :
 a) le règlement de service du 25 janvier 1957 des gardes-chasse et gardespêche (non publié au RSF) ;
 b) l’arrêté du 17 août 1999 relatif à l’indemnité de loyer versée aux
@@ -781,30 +751,22 @@ Le règlement du 17 décembre 2002 du personnel de l’Etat (RPers) (RSF
 122.70.11) est modifié comme il suit :
 …
 Art. 68
-
 b) Classification des fonctions du personnel de l’Etat
-
 L’arrêté du 19 novembre 1990 concernant la classification des fonctions du
 personnel de l’Etat (RSF 122.72.21) est modifié comme il suit :
 …
 Art. 69
-
 c) Protection de la faune et de la flore fribourgeoise
-
 L’arrêté du 12 mars 1973 concernant la protection de la faune et de la flore
 fribourgeoise (RSF 721.1.11) est modifié comme il suit :
 …
 Art. 70
-
 d) Protection des escargots
-
 L’arrêté du 24 mars 1981 relatif à la protection des escargots (RSF
 721.1.21) est modifié comme il suit :
 …
 Art. 71
-
 e) Cueillette des champignons
-
 L’arrêté du 9 juin 1998 concernant la cueillette des champignons (RSF
 721.1.51) est modifié comme il suit :
 …
@@ -813,12 +775,10 @@ L’arrêté du 9 juin 1998 concernant la cueillette des champignons (RSF
 
 Surveillance de la faune, de la flore, de la chasse et de la pêche – O
 
-Art. 72
-
 922.21
 
+Art. 72
 f) Réserve mycologique La Chanéaz
-
 L’arrêté du 12 octobre 1999 concernant la réserve mycologique La
 Chanéaz, sur le territoire de la commune de Montagny, forêt domaniale de
 la Chanéaz (RSF 721.1.52), est modifié comme il suit :
@@ -848,9 +808,7 @@ Paradis et de la Fayère, sur le territoire de la commune d’Estavannens (RSF
 721.2.92), est modifié comme il suit :
 …
 Art. 77
-
 k) Exercice de la chasse
-
 Le règlement du 20 juin 2000 sur l’exercice de la chasse (RExCha) (RSF
 922.14) est modifié comme il suit :
 …
@@ -928,8 +886,11 @@ mammifères, des oiseaux sauvages et de leurs biotopes (LCha) (RSF
 …
 d) Loi du 15 mai 1979 sur la pêche (RSF 923.1) :
 …
-2 La présente disposition remplace l’avis mentionné à l’article 24 al. 2
+La présente disposition remplace l’avis mentionné à l’article 24 al. 2
 LPAL.
+
+2
+
 Art. 80
 
 Entrée en vigueur
