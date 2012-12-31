@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316"
 title: "Gesetz über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/121650/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/121657/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21975"
 format: "pdf"
 ---
@@ -1233,7 +1233,7 @@ Folgende Erlasse werden geändert:
 4. Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung
 (Organisationsgesetz, OrG) [BSG 152.01]:
 5. Gesetz vom 28. November 2006 über die Harmonisierung amtlicher Register (RegG) [BSG
-152.04]:
+152.05]:
 6. Personalgesetz vom 16. September 2004 (PG) [BSG 153.01]:
 7. Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21]:
 8. Gesetz vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der
