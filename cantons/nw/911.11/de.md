@@ -3,14 +3,13 @@ jurisdiction: "NW"
 number: "911.11"
 title: "Vollziehungsverordnung zum Gesetz über das Polizeiwesen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63118/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/63120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12010"
 format: "pdf"
 ---
 
-911.11 Vollziehungsverordnung zum Gesetz über das Polizeiwesen
-(Polizeiverordnung, PolV) 21
+911.11 Vollziehungsverordnung zum Gesetz über das Polizeiwesen (Polizeiverordnung, PolV) 21
 vom 28. Oktober 1987 1
 Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 100 des Gesetzes vom 26. April 1987 über das
@@ -1099,9 +1098,9 @@ in Gewahrsam genommenen Personen;
 
 Personen, die heimzuschaffen sind;
 
-4.
+4. 24
 
-Personen, gegen die ein fürsorgerischer Freiheitsentzug verfügt worden ist.
+Personen, gegen die eine fürsorgerische Unterbringung verfügt worden ist.
 
 § 68
 
@@ -1137,8 +1136,8 @@ die auftraggebende Stelle es anordnet.
 Verbindung treten lassen. Aussagen von Bedeutung und Geständnisse sind der auftraggebenden Stelle und dem
 Polizeikommando zu melden.
 3 Der Begleiter hat von der übernehmenden Stelle eine Bescheinigung betreffend die Übergabe des Transportierten
-und der mitgeführten Gegenstände zu verlangen.
 
+und der mitgeführten Gegenstände zu verlangen.
 § 71
 
 Unbegleiteter Transport
@@ -1231,8 +1230,9 @@ nicht selbst verschuldet hat, leistet der Kanton Schadenersatz.
 Haftpflichtversicherung bei Gefahrenabwehr durch Private
 
 Bewilligungsinhaber für die gewerbsmässige Ausübung einer Tätigkeit gemäss Art. 31 Absatz 1 des Polizeigesetzes 2
-haben eine Haftpflichtversicherung nachzuweisen, deren Deckungssumme je Schadenfall mindestens Fr. 2'000’000.–
+haben eine Haftpflichtversicherung nachzuweisen, deren Deckungssumme je Schadenfall mindestens Fr. 2'000'000.–
 beträgt.
+
 V.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
@@ -1349,3 +1349,7 @@ SR 312.0
 23
 
 SR 312.1
+
+24
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
