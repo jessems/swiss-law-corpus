@@ -1,122 +1,134 @@
 ---
 jurisdiction: "TG"
 number: "187.181"
-title: "Reglement der Evangelischen Synode des Kantons Thurgau über den Fonds für diakonische Aufgaben"
+title: "Reglement der Evangelischen Synode des Kantons Thurgau über den Fonds zur Mitfinanzierung von Aufgaben der Diakonie, der kirchlichen Jugendarbeit und des Gemeindebaus"
 lang: "de"
-version: "1999-07-01"
-source: "https://www.lexfind.ch/tolv/85967/de"
+version: "2013-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.181/versions/559/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17488"
-format: "pdf"
+format: "lexwork"
 ---
 
 187.181
 
-Reglement der Evangelischen Synode des Kantons
-Thurgau über den Fonds für diakonische Aufgaben
-vom 14. Juni 1999
+Reglement der Evangelischen Synode des Kantons Thurgau über den Fonds zur Mitfinanzierung von Aufgaben der Diakonie, der kirchlichen Jugendarbeit und des Gemeindebaus
 
-§ 1
-1 Die Evangelische Landeskirche des Kantons Thurgau führt im Rahmen
-des Zentralfonds eine Sonderrechnung «Fonds für diakonische Aufgaben».
-2 Der Fonds wird geäufnet durch:
-– das Fondskapital, das aus der Liquidation der BDG an den Zentralfonds zurückerstattet wurde;
-– den jährlichen Zinsertrag des Fondskapitals;
-– Zuwendungen Dritter;
-– Zuwendungen von Gemeinden oder aus dem Zentralfonds der Landeskirche, insbesondere aus allfälligen Überschüssen der Laufenden
-Rechnung.
-3 Der Fonds wird nach den für Personalfürsorgeeinrichtungen als sicher
-geltenden Grundsätzen angelegt.
-§ 2
-Die Mittel des Fonds sind zur Förderung sozialdiakonischer Tätigkeiten
-einzusetzen, insbesondere für Beiträge an:
-– Kirchgemeinden sowie kirchliche Institutionen und Einrichtungen;
-– die Landeskirche für besondere Aufgaben oder Beiträge im diakonischen Bereich.
-§ 3
-1 Beiträge aus dem Fonds können ausgerichtet werden:
-– als Starthilfe für diakonische Projekte;
-– für Projekte, die Gelegenheit zum Knüpfen sozialer Netze bieten;
-– für Projekte, in denen Professionelle, Freiwillige und Betroffene
-zusammenarbeiten;
-– für Projekte, die etwas bieten, was Staat, Kanton oder Gemeinde
-nicht oder noch nicht leisten können;
-– für Kursangebote im diakonischen Bereich.
+vom 26.11.2012 (Stand 01.01.2013)
 
-2/1999
+# 1. Grundsatz und Ziel
 
-Fonds
+###### § 1 Grundsatz
 
-Zweck
+<sup>1</sup> Die Evangelische Landeskirche des Kantons Thurgau führt eine Sonderrechnung «Fonds zur Mitfinanzierung von Aufgaben der Diakonie, der Jugendarbeit und des Gemeindebaus».
 
-Beitragsleistungen
+###### § 2 Ziel
 
-1
+<sup>1</sup> Die Mittel des Fonds werden zur Förderung von innovativen Projekten mit der Aussicht auf nachhaltige Wirkung in den Bereichen Diakonie, Jugendarbeit und Gemeindebau eingesetzt.
 
-187.181
+###### § 3 Trägerorganisation
 
-Fonds für diakonische Aufgaben – R der Evang. Synode
+<sup>1</sup> Als Trägerorganisationen für zu unterstützende Projekte kommen in Frage: Evangelische Thurgauer Kirchgemeinden, kirchliche oder karitative Vereine und Institutionen sowie die Evangelischen Landeskirche des Kantons Thurgau.
 
-2
+# 2. Verwendungszweck
 
-–
-–
-–
-–
+###### § 4 Projekte
 
-Beitragshöhe
+<sup>1</sup> Beiträge können insbesondere ausgerichtet werden:
 
-Arbeitsausschuss
+- 1. als Starthilfe für neue Projekte;
+- 2. als Anschubfinanzierung von mit Projekten verbundenen neuen Stellen in Kirchgemeinden;
+- 3. als einmalige Beiträge an Projekte;
+- 4. zur Mitfinanzierung von Aus- und Weiterbildungen.
 
-Kirchenrat
+###### § 5 Starthilfe und Anschubfinanzierung
 
-Rechnungsführung
+<sup>1</sup> Als Starthilfe oder Anschubfinanzierung deklarierte Beiträge können während maximal drei Jahren ausgerichtet werden.
 
-2
+<sup>2</sup> Kirchgemeinden, Vereine oder Institutionen, die um Starthilfe oder Anschubfinanzierung nachsuchen, müssen nachweisen, dass sie in der Lage sind, drei Viertel der jährlichen Kosten aus andern Mitteln beizubringen.
 
-Es können keine Beiträge ausgerichtet werden für
-Projekte ohne kirchlichen Hintergrund;
-Einzelpersonen;
-Bauten und Investitionen;
-Publikationen oder Forschungsprojekte.
+###### § 6 Ausschlussgründe
 
-§ 4
-1 Für Beitragsleistungen stehen insgesamt jährlich die Fondszinsen und
-maximal 2 % des jeweiligen Buchwertes des Fondsvermögens zur Verfügung.
-2 Die Höchstgrenze für Unterstützungen pro Projekt liegt bei 50 % der
-zur Verfügung stehenden Mittel pro Jahr.
-§ 5
-1 Beitragsgesuche und Beitragsleistungen werden von einem Arbeitsausschuss beurteilt. Diesem gehören fünf Mitglieder an: Ein Mitglied des
-Kirchenrates, zwei Mitglieder der Kommission für Diakonie und Soziales sowie zwei weitere Mitglieder.
-2 Der Arbeitsausschuss erarbeitet Richtlinien für die Vergabungen.
-3 Er prüft die eingegangenen Beitragsgesuche und stellt dem Kirchenrat
-Antrag über die Beitragsleistungen.
-§ 6
-Der Kirchenrat
-– wählt die Mitglieder des Arbeitsausschusses;
-– genehmigt die vom Arbeitsausschuss erarbeiteten Richtlinien;
-– entscheidet auf Antrag des Arbeitsausschusses über die Beitragsleistungen;
-– informiert jährlich über die Beitragsleistungen im Rahmen des
-Rechenschaftsberichtes.
-§ 7
-Das Quästorat der Evangelischen Landeskirche führt die Fondsrechnung
-und legt darüber im Rahmen der jährlichen Budgetierung und Rechnungsablage gegenüber dem Kirchenrat und der Synode Rechenschaft ab.
+<sup>1</sup> Keine Beiträge werden namentlich ausgerichtet für:
 
-2/1999
+- 1. Projekte ohne kirchlichen Hintergrund;
+- 2. Aufgaben, die gesetzlich vorgeschrieben sind;
+- 3. Hilfe an Einzelpersonen;
+- 4. Bauten;
+- 5. Publikationen und Forschungsprojekte.
 
-Fonds für diakonische Aufgaben – R der Evang. Synode
+# 3. Fondsäufnung und Beitragshöhe
 
-§ 8
-Über eine Auflösung des Fonds entscheidet die Synode. Ein allfälliges
-Restvermögen fällt in den Zentralfonds.
-§ 9
-Dieses Reglement tritt auf den 1. Juli 1999 in Kraft.
+###### § 7 Fondsäufnung
 
-2/1999
+<sup>1</sup> Der Fonds wird geäufnet durch:
 
-187.181
+- 1. das Fondskapital, das die «Sonderrechnung für diakonische Aufgaben» bei Inkrafttreten dieses Reglements aufwies;
+- 2. das Fondskapital, das die «Sonderrechnung Familienentlastungsdienst» bei Inkrafttreten dieses Reglements aufwies;
+- 3. den jährlichen Zinsertrag des Fondskapitals;
+- 4. Zuwendung Dritter;
+- 5. Zuwendungen von Kirchgemeinden oder der Evangelischen Landeskirche.
 
-Auflösung
-des Fonds
+###### § 8 Beitragshöhe
 
-Inkraftsetzung
+<sup>1</sup> Für Beitragsleistungen stehen insgesamt jährlich die Fondszinsen und maximal 6 % des jeweiligen Buchwertes des Fondsvermögens zur Verfügung.
 
-3
+<sup>2</sup> Die Höchstgrenze für Unterstützungen pro Projekt liegt bei 30 % der zur Verfügung stehenden Mittel pro Jahr.
+
+# 4. Verfahren
+
+###### § 9 Gesuch
+
+<sup>1</sup> Die verantwortlichen Organe der Trägerschaft eines Projektes stellen beim Kirchenrat ein Gesuch. Das Gesuch muss mindestens folgende Angaben enthalten:
+
+- 1. Projektkonzept;
+- 2. Informationen über die Trägerschaft und die verantwortlichen Personen;
+- 3. Budget;
+- 4. bei Gesuchen um Anschubfinanzierung oder Starthilfe: Finanzierungsplan über die Startphase hinaus.
+
+<sup>2</sup> Gesuche, die im laufenden Jahr zur Auszahlung kommen sollen, sind bis 31. Mai einzureichen.
+
+<sup>3</sup> Bei Bedarf können zusätzliche Unterlagen eingefordert werden.
+
+###### § 10 Arbeitsausschuss
+
+<sup>1</sup> Der Kirchenrat setzt einen aus mindestens drei Mitgliedern bestehenden Arbeitsausschuss ein, der die eingehenden Gesuche beurteilt und dem Kirchenrat Antrag stellt. Dem Arbeitsausschuss gehört mindestens ein Kirchenratsmitglied an.
+
+<sup>2</sup> Der Kirchenrat kann in den Arbeitsausschuss Vertreter von Institutionen oder Personen aufnehmen, die namhafte Beiträge in den Fonds einbezahlt haben.
+
+###### § 11 Entscheid
+
+<sup>1</sup> Der Kirchenrat entscheidet über die Beiträge.
+
+<sup>2</sup> Bei Gesuchen, die Beiträge über mehrere Jahre beinhalten, entscheidet der Kirchenrat von Anfang an über die gesamte Summe und die Termine der Auszahlung.
+
+<sup>3</sup> Zeigt sich vor Ablauf der vereinbarten Beitragsjahre, dass die Ziele der begünstigten Projekte nicht erreicht werden können, kann der Kirchenrat mit einer Ankündigungszeit von sechs Monaten die noch ausstehenden Beitragszahlungen einstellen.
+
+###### § 12 Bericht
+
+<sup>1</sup> Die verantwortlichen Organe der Trägerschaften, die einen einmaligen Beitrag erhalten haben, sind verpflichtet, spätestens ein Jahr nach Ausrichtung des Beitrags unaufgefordert einen Bericht einzureichen.
+
+<sup>2</sup> Bei über mehrere Jahre hinweg erfolgenden Starthilfen oder Anschubfinanzierungen sind die verantwortlichen Organe verpflichtet, dem Kirchenrat unaufgefordert jährlich einen Kurzbericht und nach Ablauf der Mitfinanzierungsphase einen ausführlichen Bericht einzureichen.
+
+###### § 13 Auflösung
+
+<sup>1</sup> Über eine Auflösung des Fonds entscheidet die Synode. Ein allfälliges Restvermögen fällt in das Vermögen der Evangelischen Landeskirche.
+
+# 5. Übergangs- und Schlussbestimmungen
+
+###### § 14 Aufhebung geltenden Rechts
+
+<sup>1</sup> Mit der Inkraftsetzung dieses Reglements werden das «Reglement der Evangelischen Synode des Kantons Thurgau über den Fonds für diakonische Aufgaben» vom 14. Juni 1999 und die Beschlüsse der Synode vom 26. Juni 2006 betreffend Schaffung einer Sonderrechnung «Familienentlastung der ELK Thurgau» aufgehoben.
+
+###### § 15 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf einen vom Kirchenrat festgelegten Zeitpunkt in Kraft.[^1]
+
+49/2012
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 26.11.2012 | 01.01.2013 | Erstfassung | 49/2012 |
+
+[^1]: In Kraft gesetzt auf den 1. Januar 2013.
