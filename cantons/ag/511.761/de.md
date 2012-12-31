@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "511.761"
 title: "Kantonale Verordnung über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/511.761/versions/1004/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/511.761/versions/1554/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1047"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Verordnung über die Wehrpflichtersatzabgabe
 
 (WPEV-AG)
 
-Vom 05.05.2004 (Stand 01.01.2011)
+Vom 05.05.2004 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -44,15 +44,15 @@ beschliesst:
 
 <sup>1</sup> Die Gemeindesteuerämter stellen der Wehrpflichtersatzverwaltung auf Anfrage von jedem im Kanton wohnhaften Ersatzpflichtigen die für die Veranlagung notwendigen Daten zur Verfügung.
 
-###### § 5 Steuerrekursgericht
+###### § 5 Spezialverwaltungsgericht \*
 
-<sup>1</sup> Kantonale Rekurskommission im Sinne von Art. 31 Abs. 1 WPEG ist das Steuerrekursgericht.
+<sup>1</sup> Kantonale Rekurskommission im Sinne von Art. 31 Abs. 1 WPEG ist das Spezialverwaltungsgericht. \*
 
 ###### § 6 \* …
 
 ###### § 7 \* Erlass
 
-<sup>1</sup> Zuständig für den Erlass von Ersatzabgaben und Kosten ist die Wehrpflichtersatzverwaltung. Deren Entscheid kann mit Beschwerde an das Steuerrekursgericht weitergezogen werden.
+<sup>1</sup> Zuständig für den Erlass von Ersatzabgaben und Kosten ist die Wehrpflichtersatzverwaltung. Deren Entscheid kann mit Beschwerde an das Spezialverwaltungsgericht weitergezogen werden. \*
 
 ###### § 8 Strafverfolgung
 
@@ -91,6 +91,9 @@ i.V. Meier
 | 21.10.2009 | 01.01.2010 | § 6 | aufgehoben | 2009 S. 347 |
 | 21.10.2009 | 01.01.2010 | § 7 | totalrevidiert | 2009 S. 347 |
 | 23.06.2010 | 01.01.2011 | § 8 Abs. 1 | geändert | 2010/5-12 |
+| 27.06.2012 | 01.01.2013 | § 5 | Titel geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 5 Abs. 1 | geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 7 Abs. 1 | geändert | 2012/5-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -100,8 +103,11 @@ i.V. Meier
 | Ingress | 21.10.2009 | 01.01.2010 | geändert | 2009 S. 347 |
 | § 2 | 21.10.2009 | 01.01.2010 | aufgehoben | 2009 S. 347 |
 | § 3 Abs. 2 | 21.10.2009 | 01.01.2010 | geändert | 2009 S. 347 |
+| § 5 | 27.06.2012 | 01.01.2013 | Titel geändert | 2012/5-09 |
+| § 5 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 6 | 21.10.2009 | 01.01.2010 | aufgehoben | 2009 S. 347 |
 | § 7 | 21.10.2009 | 01.01.2010 | totalrevidiert | 2009 S. 347 |
+| § 7 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 8 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 
 [^1]: SR 661
