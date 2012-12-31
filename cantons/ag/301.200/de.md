@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.200"
 title: "Pflegegesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/4770/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/4772/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1319"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 301.200
 
 Pflegegesetz (PflG)
-Vom 26. Juni 2007 (Stand 1. Januar 2008)
+Vom 26. Juni 2007 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 41 der Kantonsverfassung,
@@ -29,10 +29,7 @@ Betreuung und Pflege von pflegebedürftigen Personen aller Altersstufen,
 b)
 Betreuung von betagten Personen mit altersbedingten Einschränkungen.
 2
-Es findet Anwendung auf die Betreuung und Pflege (im Folgenden:
-Langzeitpflege) durch ambulante und stationäre Leistungserbringer im Kanton
-Aargau. Betreuung und Pflege in Spitälern richten sich nach den Bestimmungen des
-Spitalgesetzes (SpiG) vom 25. Februar 2003 1).
+Es findet Anwendung auf die Betreuung und Pflege (im Folgenden: Langzeitpflege) durch ambulante und stationäre Leistungserbringer. *
 3
 Es regelt die Aufgabenteilung zwischen Kanton und Gemeinden in Bezug auf die
 Planung, die Organisation und die Finanzierung der Langzeitpflege.
@@ -51,10 +48,7 @@ den Leistungserbringern der Langzeitpflege,
 
 1
 
-1)
-
-SAR 331.200
-
+* Änderungstabellen am Schluss des Erlasses
 AGS 2007 S. 346
 
 1
@@ -68,28 +62,22 @@ e)
 Koordination zwischen dem Spital- und dem Langzeitpflegebereich,
 f)
 Umsetzung der Vorgaben der Krankenversicherungsgesetzgebung für den
-Bereich der Langzeitpflege, insbesondere in Bezug auf die Planung, die
-Finanzierung, die Erhebung von Daten und die Qualitätssicherung.
+Bereich der Langzeitpflege, insbesondere in Bezug auf die Planung, die Finanzierung, die Erhebung von Daten und die Qualitätssicherung.
 2
 Diesen Zielen dienen folgende Massnahmen:
 a)
-Erarbeitung von Richtwerten durch den Kanton für die Planung der
-Gemeinden im Bereich der stationären Langzeitpflege,
+Erarbeitung von Richtwerten durch den Kanton für die Planung der Gemeinden im Bereich der stationären Langzeitpflege,
 b)
-Planung und Sicherstellung eines bedarfsgerechten Angebots der
-Langzeitpflege durch die Gemeinden mittels verstärkter Vernetzung,
-Koordination und Synergienutzung der Angebote der Langzeitpflege,
+Planung und Sicherstellung eines bedarfsgerechten Angebots der Langzeitpflege durch die Gemeinden mittels verstärkter Vernetzung, Koordination und
+Synergienutzung der Angebote der Langzeitpflege,
 c)
-Erarbeitung von Grundlagen durch den Kanton zur Koordination der
-Leistungen, zum Leistungsangebot und zur Qualität im Bereich der
-ambulanten Langzeitpflege,
+Erarbeitung von Grundlagen durch den Kanton zur Koordination der Leistungen, zum Leistungsangebot und zur Qualität im Bereich der ambulanten
+Langzeitpflege,
 d)
 Einführung eines einheitlichen Finanzierungssystems im stationären Bereich,
-das die Grundsätze der Vollkostendeckung sowie der personenbezogenen,
-bedarfsabhängigen Finanzierung durch die öffentliche Hand berücksichtigt,
+das die Grundsätze der Vollkostendeckung sowie der personenbezogenen, bedarfsabhängigen Finanzierung durch die öffentliche Hand berücksichtigt,
 e)
-Unterstellung der Leistungserbringer der Langzeitpflege unter eine
-gesundheitspolizeiliche Bewilligungspflicht.
+Unterstellung der Leistungserbringer der Langzeitpflege unter eine gesundheitspolizeiliche Bewilligungspflicht.
 
 2. Zuständigkeiten des Kantons
 § 3
@@ -98,34 +86,28 @@ Grosser Rat; gesundheitspolitische
 Gesamtplanung
 1
 Der Grosse Rat genehmigt im Rahmen der gesundheitspolitischen Gesamtplanung
-gemäss § 5 Abs. 1 SpiG auch die strategischen Ziele und Grundsätze für den
-Bereich der ambulanten und stationären Langzeitpflege. Die Gesamtplanung ist
-periodisch zu überprüfen.
+gemäss § 5 Abs. 1 SpiG auch die strategischen Ziele und Grundsätze für den Bereich der ambulanten und stationären Langzeitpflege. Die Gesamtplanung ist periodisch zu überprüfen.
 2
 Die genehmigte gesundheitspolitische Gesamtplanung wirkt als Richtlinie, von der
 nur in begründeten Fällen abgewichen werden kann.
 § 4
-Regierungsrat; Fachkonzepte
-Der Regierungsrat erlässt unter Berücksichtigung der gesundheitspolitischen
-Gesamtplanung die Pflegeheimkonzeption und das Spitex-Leitbild. Diese sind
-periodisch zu überprüfen.
-2
-Die Pflegeheimkonzeption enthält insbesondere
-a)
-die Leistungsaufträge gemäss den Vorgaben der Krankenversicherungsgesetzgebung,
-b)
-Richtwerte, die den Gemeinden für die Planung und Sicherstellung eines
-bedarfsgerechten Angebots im Bereich der stationären Langzeitpflege als
-Hilfestellung dienen (Ist-Zustand und Prognosen),
+Regierungsrat; Fachkonzepte und interkantonale Verträge *
+Der Regierungsrat erlässt unter Berücksichtigung der gesundheitspolitischen Gesamtplanung die Pflegeheimkonzeption und das Spitex-Leitbild. Diese sind periodisch zu überprüfen.
+
 1
 
 2
 
 301.200
-c)
+2
 
-Ausführungen über die Zusammenarbeit zwischen Leistungserbringern,
-namentlich für besondere Angebote sowie zur Nutzung von Synergien.
+Die Pflegeheimkonzeption enthält insbesondere
+a)
+die Leistungsaufträge gemäss den Vorgaben der Krankenversicherungsgesetzgebung,
+b)
+Richtwerte, die den Gemeinden für die Planung und Sicherstellung eines bedarfsgerechten Angebots im Bereich der stationären Langzeitpflege als Hilfestellung dienen (Ist-Zustand und Prognosen),
+c)
+Ausführungen über die Zusammenarbeit zwischen Leistungserbringern, namentlich für besondere Angebote sowie zur Nutzung von Synergien.
 3
 Das Spitex-Leitbild enthält insbesondere
 a)
@@ -135,11 +117,13 @@ b)
 Ausführungen zum Angebot und zur Qualität der Leistungen im Bereich Hilfe
 und Pflege zu Hause.
 4
-Mit der Pflegeheimkonzeption kann der Regierungsrat bestimmten stationären
-Pflegeeinrichtungen einen speziellen Leistungsauftrag, namentlich für Übergangsoder Palliativpflege, erteilen.
+Mit der Pflegeheimkonzeption kann der Regierungsrat geeigneten stationären Leistungserbringern einen speziellen Leistungsauftrag erteilen, wie namentlich für Akutund Übergangspflege, Gerontopsychiatrie, die Pflege von Schwerstpflegebedürftigen, die Pflege von jüngeren Personen oder spezialisierte Palliative Care in dafür
+geeigneten Kompetenzzentren. *
 5
-Die Richtwerte gemäss Absatz 2 lit. b werden nach Anhörung der Gemeinden
-bestimmt.
+Die Richtwerte gemäss Absatz 2 lit. b werden nach Anhörung der Gemeinden bestimmt.
+6
+Der Regierungsrat kann mit anderen Kantonen oder ausserkantonalen stationären
+Pflegeeinrichtungen Verträge über die Koordination und den Vollzug der Finanzierung von Pflegekosten abschliessen. *
 § 5
 Pflegeheimliste
 Der Regierungsrat erlässt die nach Leistungsaufträgen in Kategorien gegliederte
@@ -148,84 +132,92 @@ Pflegeheimliste gemäss den Vorgaben der Krankenversicherungsgesetzgebung.
 Auf die Pflegeheimliste können nur stationäre Pflegeeinrichtungen aufgenommen
 werden, die über eine Bewilligung gemäss § 6 verfügen und bedarfsgerecht sind.
 3
-Gesuche um Aufnahme auf die Pflegeheimliste werden den betroffenen
-Gemeinden im Einzugsgebiet der gesuchstellenden Pflegeeinrichtung hinsichtlich
-des Bedarfs zur Stellungnahme unterbreitet.
+Gesuche um Aufnahme auf die Pflegeheimliste werden den betroffenen Gemeinden im Einzugsgebiet der gesuchstellenden Pflegeeinrichtung hinsichtlich des Bedarfs zur Stellungnahme unterbreitet.
 1
+
+§ 5a * Personal
+1
+Der Kanton kann Massnahmen treffen, damit genügend Fachpersonal für die ambulante und stationäre Pflege zur Verfügung steht.
+2
+Er kann insbesondere
+a)
+sich an den Kosten der nicht betriebsinternen Nachhol- und Weiterbildung für
+Wiedereinsteigende beteiligen,
+b)
+ambulante Leistungserbringer und stationäre Pflegeeinrichtungen auf der
+Pflegeheimliste zur Sicherstellung von genügend Ausbildungsplätzen verpflichten zwecks Vermeidung oder Behebung von Personalmangel.
+3
+
+301.200
+3
+
+Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
 § 6
 Bewilligungspflicht für stationäre Pflegeeinrichtungen
-Eröffnung und Betrieb einer stationären Pflegeeinrichtung einschliesslich
-Erweiterung und Änderung des bisherigen Angebots bedürfen einer Bewilligung der
-zuständigen kantonalen Behörde.
+Eröffnung und Betrieb einer stationären Pflegeeinrichtung einschliesslich Erweiterung und Änderung des bisherigen Angebots bedürfen einer Bewilligung der zuständigen kantonalen Behörde.
 2
 Die Bewilligung wird erteilt, wenn die Pflegeeinrichtung die Voraussetzungen
 gemäss Art. 39 Abs. 3 in Verbindung mit Absatz 1 lit. a–c des Bundesgesetzes über
 die Krankenversicherung (KVG) vom 18. März 1994 1) erfüllt. Die Bewilligung
 kann mit Bedingungen und Auflagen verbunden oder befristet werden.
 3
-Die Bewilligung wird vorübergehend oder dauernd entzogen, wenn die
-Voraussetzungen für die Bewilligungserteilung nicht mehr erfüllt sind. Sie kann
-ebenfalls entzogen werden, wenn Auflagen und Bedingungen nicht eingehalten oder
-gesetzliche Bestimmungen verletzt werden. Vor dem Entzug ergeht eine
-Verwarnung unter Ansetzung einer angemessenen Frist zur Behebung der
-festgestellten Mängel.
+Die Bewilligung wird vorübergehend oder dauernd entzogen, wenn die Voraussetzungen für die Bewilligungserteilung nicht mehr erfüllt sind. Sie kann ebenfalls
+entzogen werden, wenn Auflagen und Bedingungen nicht eingehalten oder gesetzliche Bestimmungen verletzt werden. Vor dem Entzug ergeht eine Verwarnung unter
+Ansetzung einer angemessenen Frist zur Behebung der festgestellten Mängel.
 4
 Die zuständige kantonale Behörde kann die sofortige Schliessung einer stationären
-Pflegeeinrichtung verfügen, wenn für betreute Personen eine ernsthafte Gefahr
-besteht oder unmittelbar droht.
-1
-
-1)
-
-SR 832.10
-
-3
-
-301.200
+Pflegeeinrichtung verfügen, wenn für betreute Personen eine ernsthafte Gefahr besteht oder unmittelbar droht.
 5
-
-Die zuständige kantonale Behörde führt die Aufsicht über die stationären
-Pflegeeinrichtungen. Ihr sind auf Verlangen jederzeit Zutritt zu den Räumlichkeiten
-zu gewähren, die erforderlichen Auskünfte zu erteilen und Unterlagen zur
-Verfügung zu stellen.
+Die zuständige kantonale Behörde führt die Aufsicht über die stationären Pflegeeinrichtungen. Ihr sind auf Verlangen jederzeit Zutritt zu den Räumlichkeiten zu
+gewähren, die erforderlichen Auskünfte zu erteilen und Unterlagen zur Verfügung
+zu stellen.
 6
 Die Bewilligungspflicht für ambulante Leistungserbringer richtet sich nach den
-Bestimmungen der Gesundheitsgesetzgebung.
+Bestimmungen der Gesundheitsgesetzgebung. Absatz 8 bleibt vorbehalten. *
 7
 Bewilligungsverfahren und Verfahren zur Aufnahme auf die Pflegeheimliste sind
 soweit möglich zu koordinieren.
+8
+Die Absätze 1–5 gelten sinngemäss für ambulante und stationäre Tages- oder
+Nachtstrukturen mit Pflegeangebot. Der Regierungsrat regelt die Einzelheiten durch
+Verordnung. *
+1
+
 § 7
 Qualitätssicherung
-Die Leistungserbringer der Langzeitpflege haben der zuständigen kantonalen
-Behörde periodisch den Nachweis der Qualitäts- und Leistungsfähigkeit zu
-erbringen.
+Die Leistungserbringer der Langzeitpflege haben der zuständigen kantonalen Behörde periodisch den Nachweis der Qualitäts- und Leistungsfähigkeit zu erbringen.
 2
-Kann dieser Nachweis nicht oder nur ungenügend erbracht werden, trifft die
-zuständige kantonale Behörde die erforderlichen Anordnungen.
+Kann dieser Nachweis nicht oder nur ungenügend erbracht werden, trifft die zuständige kantonale Behörde die erforderlichen Anordnungen.
 1
 
 § 8
 Forum für Altersfragen
 Das zuständige Departement bildet ein Forum für Altersfragen.
+
+1
+
+1)
+
+4
+
+SR 832.10
+
+301.200
 2
+
 Das Forum für Altersfragen setzt sich zusammen aus Vertreterinnen und Vertretern
-des Kantons und der Gemeinden sowie Leistungserbringern und weiteren
-Fachleuten der Langzeitpflege.
+des Kantons und der Gemeinden sowie Leistungserbringern und weiteren Fachleuten der Langzeitpflege.
 3
 Aufgaben des Forums für Altersfragen sind insbesondere
 a)
-Beratung des zuständigen Departements in strategischen Fragen der
-Langzeitpflege,
-b)
-Beratung der Gemeinden in Altersfragen,
+Beratung des zuständigen Departements in strategischen Fragen der Langzeitpflege,
+b) * …
 c)
 Gegenseitige Information sowie Information Dritter,
 d)
 Erarbeitung von Vorschlägen zur verstärkten Vernetzung, Koordination und
 Synergienutzung der Angebote der Langzeitversorgung.
-1
-
 § 9
 Ombudsstelle
 Der Kanton sorgt für die Errichtung einer Ombudsstelle.
@@ -233,9 +225,7 @@ Der Kanton sorgt für die Errichtung einer Ombudsstelle.
 Der Regierungsrat kann diese Aufgabe im Rahmen einer Leistungsvereinbarung
 einer privaten Organisation übertragen.
 3
-Die Ombudsstelle dient als Anlauf- und Vermittlungsstelle bei Differenzen
-zwischen Leistungsbezügerinnen beziehungsweise Leistungsbezügern und
-Leistungserbringern.
+Die Ombudsstelle dient als Anlauf- und Vermittlungsstelle bei Differenzen zwischen Leistungsbezügerinnen beziehungsweise Leistungsbezügern und Leistungserbringern.
 4
 Die Ombudsstelle wird durch den Kanton finanziert.
 1
@@ -247,26 +237,18 @@ Der Kanton sorgt für die Anerkennung und Förderung der Freiwilligenarbeit.
 Er kann Projekte im Bereich der Freiwilligenarbeit fördern und unterstützen.
 1
 
-4
-
-301.200
 3. Zuständigkeiten der Gemeinden
 § 11
 Grundsatz
 1
-Die Gemeinden sind zuständig für die Planung und Sicherstellung eines
-bedarfsgerechten und qualitativ guten Angebots der ambulanten und stationären
-Langzeitpflege. Sie orientieren sich dabei an der Pflegeheimkonzeption und dem
-Spitex-Leitbild.
+Die Gemeinden sind zuständig für die Planung und Sicherstellung eines bedarfsgerechten und qualitativ guten Angebots der ambulanten und stationären Langzeitpflege. Sie orientieren sich dabei an der Pflegeheimkonzeption und dem Spitex-Leitbild.
 2
-Sie erfüllen diese Aufgabe durch verstärkte Vernetzung, Koordination und
-Synergienutzung der Angebote der Langzeitversorgung.
+Sie erfüllen diese Aufgabe durch verstärkte Vernetzung, Koordination und Synergienutzung der Angebote der Langzeitversorgung.
 3
 Das Angebot umfasst insbesondere
 a)
 Hilfe und Pflege zu Hause,
-b)
-Übergangspflege und Palliativpflege,
+b) * Grundversorgung Palliative Care,
 c)
 stationäre Pflege,
 d)
@@ -274,15 +256,20 @@ Dienstleistungen im Bereich Information, Beratung und Vermittlung.
 4
 Soweit erforderlich schliessen die Gemeinden mit stationären und ambulanten
 Leistungserbringern entsprechende Leistungsvereinbarungen ab.
+
+5
+
+301.200
 § 12
-Hilfe und Pflege zu Hause
+Hilfe und Pflege zu Hause; Leistungserbringer und Angebot *
 1
 Leistungserbringer sind
 a)
 Organisationen der Krankenpflege und Hilfe zu Hause mit Bewilligung des
 Kantons,
 b)
-Organisationen, die im Bereich Hilfe zu Hause tätig sind.
+Organisationen, die im Bereich Hilfe zu Hause tätig sind,
+c) * Pflegefachfrauen und Pflegefachmänner mit Bewilligung des Kantons.
 2
 Das Angebot ist grundsätzlich durchgängig und umfasst die Krankenpflege sowie
 hauswirtschaftliche Leistungen. Es ist so auszugestalten, dass damit stationäre
@@ -292,91 +279,239 @@ Der Regierungsrat regelt auf der Grundlage des Spitex-Leitbilds durch Verordnung
 den inhaltlichen und zeitlichen Umfang des Angebots unter Einbezug spezialisierter
 Pflegeangebote.
 4
-Die Leistungserbringer gemäss Absatz 1 werden finanziert durch Leistungen
-a)
-der Krankenversicherer,
-b)
-der Leistungsbezügerinnen und Leistungsbezüger,
-c)
-der Gemeinden,
-d)
-Dritter.
-§ 13
-Stationäre Pflege; Leistungserbringer
-1
-Leistungserbringer für die stationäre Pflege sind öffentliche und private
-Pflegeeinrichtungen mit Bewilligung des Kantons.
+…*
+§ 12a * Finanzierung der Pflege zu Hause, Grundsatz
+Die Gemeinde am zivilrechtlichen Wohnsitz der anspruchsberechtigten Person
+trägt die nicht von der Krankenversicherung und nicht von der anspruchsberechtigten Person gedeckten Kosten der Pflege zu Hause (Restkosten).
 2
-Als stationäre Pflegeeinrichtungen gelten namentlich Pflegeheime und
-Pflegewohnungen.
+An den Kosten der Pflege zu Hause beteiligt sich die anspruchsberechtigte Person
+im Umfang von 20 % pro rata temporis. Als Maximalbeitrag gilt der Höchstbetrag
+gemäss Art. 25a Abs. 5 KVG.
+3
+Eine Patientenbeteiligung bei Kindern und Jugendlichen bis zum vollendeten
+18. Altersjahr entfällt.
+1
 
-5
+§ 12b * Leistungserbringer mit Leistungsvereinbarungen; Sicherstellung des Mindestangebots
+1
+Zur Sicherstellung des Mindestangebots für die Pflege zu Hause gemäss § 12
+Abs. 2 und 3 schliessen die Gemeinden mit geeigneten Leistungserbringern gemäss
+§ 12 Abs. 1 lit. a und c Leistungsvereinbarungen ab.
+2
+Die Leistungsvereinbarungen beinhalten den Tarif für die Restkosten sowie den
+Umfang und die Abgeltung der gemeinwirtschaftlichen Leistungen.
+3
+Bei fehlender Einigung erlässt der Regierungsrat einen begründeten Entscheid.
+§ 12c * Leistungserbringer ohne Leistungsvereinbarung
+1
+Die Gemeinde am zivilrechtlichen Wohnsitz der anspruchsberechtigten Person
+leistet einen Pauschalbetrag an die Restkosten eines Leistungserbringers gemäss
+§ 12 Abs. 1 lit. a und c ohne Leistungsvereinbarung.
+
+6
 
 301.200
-§ 14
-Finanzierung
+2
+
+Sie trägt zudem
+a)
+auf Antrag des Leistungserbringers mit Leistungsvereinbarung den vertraglich
+oder behördlich festgelegten Tarif gemäss § 12b Abs. 2 und 3, wenn die Pflege zu Hause wegen Kapazitätsmangel vorübergehend nicht von einem Leistungserbringer mit Leistungsvereinbarung erbracht werden kann,
+b)
+nach vorgängiger Kostengutsprache einen Pauschalbetrag an die Restkosten
+eines Leistungserbringers am Aufenthaltsort.
+3
+Der Pauschalbetrag gemäss Absatz 1 und Absatz 2 lit. b bestimmt sich nach den
+vom Regierungsrat im Rahmen einer kantonalen Tarifordnung festgelegten Normkosten, die sich an den Kosten einer wirtschaftlichen Leistungserbringung orientieren.
+§ 12d * Finanzierung der Hilfe zu Hause
+Die Kosten für hauswirtschaftliche Leistungen werden finanziert durch
+a)
+Leistungsbezügerinnen und Leistungsbezüger,
+b)
+Gemeinden,
+c)
+Dritte.
+
 1
+
+§ 13
+Stationäre Pflege; Leistungserbringer
+Leistungserbringer für die stationäre Pflege sind öffentliche und private Pflegeeinrichtungen mit Bewilligung des Kantons.
+2
+Als stationäre Pflegeeinrichtungen gelten namentlich Pflegeheime und Pflegewohnungen.
+3
+Die stationären Pflegeeinrichtungen sind verpflichtet *
+a)
+eine Kosten- und Leistungsrechnung gemäss Branchenverband zu führen,
+b)
+mindestens eine eingeschränkte Revision gemäss Obligationenrecht 1) durchzuführen,
+c)
+unaufgefordert alle für die Tätigkeit der kantonalen Clearingstelle massgebenden Änderungen zu melden.
+4
+Der Regierungsrat kann durch Verordnung ergänzende Vorschriften zu den Anforderungen gemäss Absatz 3 erlassen. *
+1
+
+§ 14
+Finanzierung; Grundsatz *
 Die Finanzierung der stationären Pflegeeinrichtungen erfolgt nach dem Grundsatz
 vollkostendeckender Tarife und Taxen.
 2
-Die Kosten des Aufenthalts in stationären Pflegeeinrichtungen werden soweit
-möglich durch Versicherungsleistungen und durch eigene Mittel der Bewohnerinnen
-und Bewohner finanziert.
+…*
 3
-Bei Personen, die ihren Aufenthalt in stationären Pflegeeinrichtungen nicht gemäss
-Absatz 2 finanzieren können, beteiligt sich der Kanton im Rahmen der
-Ergänzungsleistungen an den Kosten soweit, als damit für diese Personen in der
-Regel keine Sozialhilfebedürftigkeit entsteht.
+…*
+1
+
+1)
+
+SR 220
+
+7
+
+301.200
 4
-Der Kanton kann darüber hinaus finanzielle Mittel für den Aufbau eines speziellen
-Angebots zur Verfügung stellen, soweit dafür ein erhebliches öffentliches Interesse
-besteht.
+
+Der Kanton kann finanzielle Mittel für den Aufbau eines speziellen Angebots gemäss § 4 Abs. 4 zur Verfügung stellen, soweit dafür ein erhebliches öffentliches
+Interesse besteht. *
 5
-Die Gemeinden können weitere finanzielle Beiträge leisten.
+Die Gemeinden können für ihre Einwohnerinnen und Einwohner über das vorliegende Gesetz hinausgehende finanzielle Beiträge leisten. Diese können für die Bewohner der Gemeinde zu Verbilligungen führen, begründen aber keine Verpflichtung für Auswärtigenzuschläge für auswärtige Bewohnerinnen und Bewohner. *
+§ 14a * Pflegekosten
+An den Kosten der Pflege in stationären Pflegeeinrichtungen beteiligen sich die
+Bewohnerinnen und Bewohner in der Höhe des gemäss Bundesrecht maximal zulässigen Pflegebeitrags. Die Restkosten werden dem Leistungserbringer auf Rechnung
+hin direkt von der kantonalen Clearingstelle vergütet.
+2
+Die Restkosten bestimmen sich nach den vom Regierungsrat im Rahmen einer
+kantonalen Tarifordnung festgelegten Normkosten, die sich an den Kosten einer
+wirtschaftlich geführten stationären Pflegeeinrichtung orientieren. Im Rahmen der
+kantonalen Tarifordnung kann der Regierungsrat die bisherigen unterschiedlichen
+Tarifsysteme der stationären Pflegeeinrichtungen sowie spezielle Leistungsangebote
+angemessen berücksichtigen.
+3
+Personen mit zivilrechtlichem Wohnsitz im Kanton Aargau und Aufenthalt in einer
+ausserkantonalen stationären Pflegeeinrichtung benötigen eine Kostengutsprache der
+Wohnsitzgemeinde. Anspruch auf Kostengutsprache besteht nur für Pflegeeinrichtungen, die auf der Pflegeheimliste des Standortkantons sind, und höchstens im Umfang der Normkosten. Die Gemeinden können einen über die Normkosten hinausgehenden Beitrag leisten.
+4
+Personen mit ausserkantonalem zivilrechtlichem Wohnsitz und Aufenthalt in einer
+aargauischen stationären Pflegeeinrichtung benötigen eine Kostengutsprache der im
+betreffenden Kanton zuständigen Behörde, welche die Übernahme der Restkosten
+garantiert. Die Kostengutsprache ist der stationären Pflegeeinrichtung vor dem Eintritt vorzulegen und der kantonalen Clearingstelle bei der Rechnungsstellung beizulegen.
+5
+In den vom Regierungsrat durch Verordnung bezeichneten Fällen von Schwerstpflegebedürftigkeit werden die ungedeckten Pflegekosten dem Leistungserbringer
+auf Rechnung hin direkt von der kantonalen Clearingstelle vergütet.
+1
+
+§ 14b * Übrige Kosten
+Die übrigen Kosten des Aufenthalts in stationären Pflegeeinrichtungen, wie namentlich Pensions- und Betreuungskosten, werden durch eigene Mittel der Bewohnerinnen und Bewohner finanziert.
+2
+Bei Personen, welche diese Kosten sowie die Beteiligung gemäss § 14a Abs. 1
+nicht aus eigenen Mitteln finanzieren können, beteiligt sich der Kanton im Rahmen
+der Ergänzungsleistungen.
+1
+
+8
+
+301.200
+3
+
+Der Regierungsrat trifft bei Bedarf Massnahmen, damit der Aufenthalt in einer
+stationären Pflegeeinrichtung in der Regel keine Sozialhilfeabhängigkeit begründet.
+4
+Bei stationären Pflegeeinrichtungen, deren Taxen für die übrigen Kosten deutlich
+vom branchen- und ortsüblichen Niveau abweichen, ohne dass dafür eine plausible
+Begründung besteht, kann das zuständige Departement nach Anhörung der betroffenen stationären Pflegeeinrichtung geeignete Massnahmen anordnen. Insbesondere
+kann es die Taxen vorübergehend beschränken. Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+§ 14c * Kantonale Clearingstelle
+Der Kanton führt eine Clearingstelle. Sie hat insbesondere folgende Aufgaben:
+a)
+Sicherstellung des Zahlungsverkehrs in den im Gesetz genannten Fällen,
+b)
+Kontrolle der Rechnungen,
+c)
+Weiterverrechnung der Kosten an die zuständigen ausserkantonalen Stellen.
+2
+Die von der Clearingstelle gemäss § 14a Abs. 1 vergüteten Pflegekosten werden
+der Wohnsitzgemeinde verrechnet.
+3
+Folgende von der Clearingstelle vergüteten Kosten werden auf die Gemeinden
+nach Einwohnerzahl verteilt:
+a)
+ungedeckte Pflegekosten bei Schwerstpflegebedürftigen gemäss § 14a Abs. 5,
+b)
+Kosten des administrativen Betriebs der kantonalen Clearingstelle.
+4
+Der Regierungsrat regelt die Modalitäten und das Verfahren der Kostenvergütung
+und Kostenverteilung durch Verordnung.
+5
+Das zuständige Departement setzt zur Beaufsichtigung der Tätigkeit der kantonalen Clearingstelle ein aus Gemeindevertretungen zusammengesetztes Gremium ein.
+Die Gemeinden haben ein Vorschlagsrecht. Dessen Aufgaben und Kompetenzen
+regelt der Regierungsrat durch Verordnung.
+1
+
 § 15
 Tarife und Taxen
-Die stationären Pflegeeinrichtungen legen ihre Tarife und Taxen unter
-Berücksichtigung der Vorgaben der Krankenversicherungsgesetzgebung fest.
+Die stationären Pflegeeinrichtungen legen ihre Tarife und Taxen unter Berücksichtigung der Vorgaben der Krankenversicherungsgesetzgebung fest.
 2
 Das zuständige Departement sorgt für die Veröffentlichung der Tarife und Taxen.
+Diese werden so dargestellt, dass sie einfach verglichen und an einem Benchmark
+gemessen werden können. *
 1
 
 § 16
 Pflegewohnungen
-Die Finanzierung der Pflegewohnungen erfolgt nach den Grundsätzen gemäss
-§ 14, wobei die Pflicht zur Finanzierung durch die öffentliche Hand höchstens im
-Umfang eines wirtschaftlich geführten Pflegeheims besteht.
-
 1
+Die Finanzierung der Pflegewohnungen erfolgt nach den Grundsätzen gemäss den
+§§ 14–14c, wobei die Pflicht zur Finanzierung durch die öffentliche Hand höchstens
+im Umfang eines wirtschaftlich geführten Pflegeheims besteht. *
 
+9
+
+301.200
 § 17
-Übergangspflege
-Übergangspflege wird durch geeignete stationäre Leistungserbringer in enger
-Zusammenarbeit mit den Akutspitälern angeboten.
-2
-Die Übergangspflege beinhaltet im wesentlichen Massnahmen zur Aktivierung der
-geistigen und körperlichen Ressourcen. Sie dient betagten Patientinnen und
-Patienten zur Rückgewinnung der selbständigen Lebensführung in ihren privaten
-Strukturen nach einem Spitalaufenthalt.
-3
-Die Finanzierung der Übergangspflege richtet sich nach den Grundsätzen gemäss
-§ 14.
+Akut- und Übergangspflege *
 1
-
+Leistungserbringer der Akut- und Übergangspflege gemäss Art. 25a Abs. 2 KVG
+benötigen dafür eine Bewilligung der zuständigen kantonalen Behörde. Der Regierungsrat regelt die Voraussetzungen der Bewilligungserteilung durch Verordnung. *
+2
+Im Rahmen eines auf drei Jahre befristeten Pilotprojekts wird die Akut- und Übergangspflege auf einzelne stationäre Leistungserbringer beschränkt. Nach der Evaluation des Pilotprojekts entscheidet der Regierungsrat aufgrund der gewonnenen Erkenntnisse über die Voraussetzungen für die Zulassung weiterer Leistungserbringer. *
+3
+Die Akut- und Übergangspflege gemäss Art. 25a Abs. 2 KVG kann von der Spitalärztin beziehungsweise dem Spitalarzt verordnet werden, wenn folgende Bedingungen kumulativ erfüllt sind: *
+a) * Die akuten gesundheitlichen Probleme sind bekannt und stabilisiert. Diagnostische und therapeutische Leistungen in einem Akutspital sind nicht mehr
+notwendig,
+b) * die Patientin oder der Patient benötigt vorübergehend eine qualifizierte fachliche Betreuung, insbesondere durch Pflegepersonal,
+c) * ein stationärer Rehabilitationsaufenthalt ist nicht indiziert,
+d) * ein Aufenthalt in einer geriatrischen Abteilung eines Spitals ist nicht indiziert,
+e) * die Patientin oder der Patient ist nicht von einer stationären Pflegeeinrichtung
+ins Spital eingetreten,
+f) * die Akut- und Übergangspflege hat die Erhöhung der Selbstpflegekompetenz
+zum Ziel, so dass die Patientin oder der Patient die vor dem Spitalaufenthalt
+vorhandenen Fähigkeiten und Möglichkeiten wieder in der gewohnten Umgebung nutzen kann,
+g) * es wird ein Pflegeplan mit den Massnahmen zur Erreichung der Ziele nach
+Litera f aufgestellt.
+4
+Soweit ebenfalls eine medizinische, therapeutische oder psychosoziale Betreuung
+oder Behandlung notwendig ist, kann diese ambulant oder in einer stationären Pflegeeinrichtung als Einzelleistung erbracht werden. Sie ist nicht Bestandteil der Akutund Übergangspflege. *
+5
+Die Kostenbeteiligung der öffentlichen Hand richtet sich nach den Finanzierungsgrundsätzen der Spitalgesetzgebung im Bereich der Grundversorgung. *
+6
+Die Kosten und Leistungen der Akut- und Übergangspflege sind von den zugelassenen Leistungserbringern separat zu erfassen und auszuweisen. *
+7
+Der Grosse Rat wird ermächtigt, durch Dekret ein die Akut- und Übergangspflege
+ergänzendes spezielles Angebot einzuführen. *
 § 18
 Dienstleistungen im Bereich Information, Beratung und Vermittlung
-1
 Leistungserbringer für Dienstleistungen im Bereich Information, Beratung und
 Vermittlung sind regionale Anlauf- und Beratungsstellen.
+
+1
+
+10
+
+301.200
 2
+
 Die Anlauf- und Beratungsstelle dient betagten Personen und ihren Angehörigen
 zur Information über das Angebot der vorhandenen Dienste, zur Beratung und zur
 Vermittlung der benötigten Dienstleistungen.
-6
-
-301.200
 3
-
 Die Gemeinden bestimmen eine regionale Anlauf- und Beratungsstelle und regeln
 mit einer Leistungsvereinbarung ihre finanzielle Abgeltung.
 4
@@ -384,7 +519,7 @@ Die Gemeinden können vorsehen, dass diejenigen Personen, welche die Dienste
 der Anlauf- und Beratungsstelle in Anspruch nehmen, einen Beitrag an die Kosten
 leisten.
 
-4. Controlling und Auskunftspflicht
+4. Weitere Bestimmungen *
 § 19
 Controlling und Auskunftspflicht
 1
@@ -392,46 +527,53 @@ Die ambulanten und stationären Leistungserbringer in der Langzeitpflege stellen
 ein Controlling insbesondere über Wirkung, Leistung, Qualität und Zielerreichung
 sicher.
 2
-Sie sind verpflichtet, dem Kanton und den Gemeinden die zu deren
-Aufgabenerfüllung erforderlichen Informationen und Daten zur Verfügung zu
-stellen.
+Sie sind verpflichtet, dem Kanton und den Gemeinden die zu deren Aufgabenerfüllung erforderlichen Informationen und Daten zur Verfügung zu stellen.
 3
 Der Regierungsrat regelt die Einzelheiten.
+§ 19a * Verfahren und Rechtsschutz
+Verfahren und Rechtsschutz im Verhältnis zwischen Leistungsbeziehenden und
+dem Träger der Restkosten richten sich nach den Bestimmungen des Bundesgesetzes
+über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober
+2000 1).
+2
+Bei Streitigkeiten zwischen einer stationären Pflegeeinrichtung beziehungsweise
+einer Gemeinde und der kantonalen Clearingstelle erlässt das zuständige Departement einen begründeten Entscheid.
+3
+Entscheide gemäss Absatz 2 können mit Beschwerde beim Regierungsrat angefochten werden. Dessen Entscheide sind mit Beschwerde beim Verwaltungsgericht
+anfechtbar. Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über
+die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 2).
+1
 
+1)
+2)
+
+SR 830.1
+SAR 271.200
+
+11
+
+301.200
 5. Übergangs- und Schlussbestimmungen
 § 20
 Übergangsrecht
 1
-Die vom Kanton gestützt auf die Bestimmungen des Gesetzes über den Bau,
-Ausbau und Betrieb sowie die Finanzierung der Spitäler und Krankenheime
-(Spitalgesetz) vom 19. Oktober 1971 1) für die Krankenheime eingegangenen
-Bauschulden werden durch diesen amortisiert und verzinst.
+Die vom Kanton gestützt auf die Bestimmungen des Gesetzes über den Bau, Ausbau und Betrieb sowie die Finanzierung der Spitäler und Krankenheime (Spitalgesetz) vom 19. Oktober 1971 1) für die Krankenheime eingegangenen Bauschulden
+werden durch diesen amortisiert und verzinst.
 2
-Für die im Zeitpunkt des Inkrafttretens dieses Gesetzes von der zuständigen
-kantonalen Behörde zur Projektierung freigegebenen Bauvorhaben werden die
-Beiträge nach dem Spitalgesetz vom 19. Oktober 1971 ausgerichtet. Der Beitrag
-verfällt, wenn der Baubeginn nicht innert 4 Jahren seit der Freigabe zur
-Projektierung durch die zuständige kantonale Behörde erfolgt ist.
+Für die im Zeitpunkt des Inkrafttretens dieses Gesetzes von der zuständigen kantonalen Behörde zur Projektierung freigegebenen Bauvorhaben werden die Beiträge
+nach dem Spitalgesetz vom 19. Oktober 1971 ausgerichtet. Der Beitrag verfällt,
+wenn der Baubeginn nicht innert 4 Jahren seit der Freigabe zur Projektierung durch
+die zuständige kantonale Behörde erfolgt ist.
 3
 Bestehende stationäre Pflegeeinrichtungen, die der Bewilligungspflicht gemäss § 6
 unterliegen, haben innert 1 Jahr seit Inkrafttreten dieses Gesetzes ein Gesuch um
 Bewilligungserteilung einzureichen.
-
-1)
-
-SAR 331.100
-
-7
-
-301.200
 § 21
 NFA; Beiträge gemäss Art. 101bis AHVG
 1
 Die Gemeinden übernehmen für jene Leistungen, die zum Mindestangebot gemäss
-§ 12 gehören, die bisher vom Bund an Leistungserbringer dieses Gesetzes
-ausgerichteten Beiträge gemäss Art. 101bis des Bundesgesetzes über die Alters- und
-Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 1), soweit sie mit
-diesen eine Leistungsvereinbarung abschliessen.
+§ 12 gehören, die bisher vom Bund an Leistungserbringer dieses Gesetzes ausgerichteten Beiträge gemäss Art. 101bis des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 2), soweit sie mit diesen eine
+Leistungsvereinbarung abschliessen.
 2
 Die Gemeinden übernehmen nach Massgabe ihrer Einwohnerzahl den bisher vom
 Bund gestützt auf Art. 101bis AHVG ausgerichteten Beitrag an den Spitex-Verband
@@ -444,11 +586,23 @@ Art. 101bis AHVG.
 § 22
 Auswirkungen der NFA
 Die finanziellen Auswirkungen der Neugestaltung des Finanzausgleichs und der
-Aufgabenteilung zwischen Bund und Kantonen (NFA) im Anwendungsbereich
-dieses Gesetzes werden in der NFA-Gesamtbilanz für Kanton und Gemeinden
-angerechnet.
+Aufgabenteilung zwischen Bund und Kantonen (NFA) im Anwendungsbereich dieses Gesetzes werden in der NFA-Gesamtbilanz für Kanton und Gemeinden angerechnet.
 1
 
+1)
+2)
+
+12
+
+SAR 331.100
+SR 831.10
+
+301.200
+§ 22a * Übergangsrecht zur Änderung vom 28. Juni 2011; Berechnung der Erträge
+im Übergangsjahr
+1
+Die stationären Pflegeeinrichtungen sind verpflichtet, sich über die Rechtmässigkeit und Wirtschaftlichkeit der von ihnen im Übergangsjahr 2011 verrechneten Tarife und Taxen auszuweisen. Allfällige ungerechtfertigterweise erhobene Beträge
+müssen von den Institutionen zurückerstattet werden.
 § 23
 Änderung bundesrechtlicher Bestimmungen
 1
@@ -459,21 +613,12 @@ ist und dabei keine erhebliche Entscheidungsfreiheit besteht.
 Vollzug
 1
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
-
-1)
-
-8
-
-SR 831.10
-
-301.200
-
 § 25
 Publikation und Inkrafttreten
-1
 Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise
-nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der
-Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+1
 
 Aarau, 26. Juni 2007
 
@@ -490,4 +635,494 @@ Inkrafttreten: 1. Januar 2008 1)
 
 RRB vom 14. November 2007
 
-9
+13
+
+301.200
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+
+14
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+§ 1 Abs. 2
+§4
+§ 4 Abs. 4
+§ 4 Abs. 6
+§ 5a
+§ 6 Abs. 6
+§ 6 Abs. 8
+§ 8 Abs. 3, lit. b)
+§ 11 Abs. 3, lit. b)
+§ 12
+§ 12 Abs. 1, lit. c)
+§ 12 Abs. 4
+§ 12a
+§ 12b
+§ 12c
+§ 12d
+§ 13 Abs. 3
+§ 13 Abs. 4
+§ 14
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 14 Abs. 4
+§ 14 Abs. 5
+§ 14a
+§ 14b
+§ 14c
+§ 15 Abs. 2
+§ 16 Abs. 1
+§ 17
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 17 Abs. 3
+§ 17 Abs. 3, lit. a)
+§ 17 Abs. 3, lit. b)
+§ 17 Abs. 3, lit. c)
+§ 17 Abs. 3, lit. d)
+§ 17 Abs. 3, lit. e)
+§ 17 Abs. 3, lit. f)
+§ 17 Abs. 3, lit. g)
+§ 17 Abs. 4
+§ 17 Abs. 5
+§ 17 Abs. 6
+§ 17 Abs. 7
+Titel 4.
+§ 19a
+§ 22a
+
+Änderung
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+Titel geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+
+AGS Fundstelle
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+
+301.200
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 1 Abs. 2
+§4
+§ 4 Abs. 4
+§ 4 Abs. 6
+§ 5a
+§ 6 Abs. 6
+§ 6 Abs. 8
+§ 8 Abs. 3, lit. b)
+§ 11 Abs. 3, lit. b)
+§ 12
+§ 12 Abs. 1, lit. c)
+§ 12 Abs. 4
+§ 12a
+§ 12b
+§ 12c
+§ 12d
+§ 13 Abs. 3
+§ 13 Abs. 4
+§ 14
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 14 Abs. 4
+§ 14 Abs. 5
+§ 14a
+§ 14b
+§ 14c
+§ 15 Abs. 2
+§ 16 Abs. 1
+§ 17
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 17 Abs. 3
+§ 17 Abs. 3, lit. a)
+§ 17 Abs. 3, lit. b)
+§ 17 Abs. 3, lit. c)
+§ 17 Abs. 3, lit. d)
+§ 17 Abs. 3, lit. e)
+§ 17 Abs. 3, lit. f)
+§ 17 Abs. 3, lit. g)
+§ 17 Abs. 4
+§ 17 Abs. 5
+§ 17 Abs. 6
+§ 17 Abs. 7
+Titel 4.
+§ 19a
+§ 22a
+
+Beschluss
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+28.06.2011
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+Titel geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+
+AGS Fundstelle
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+AGS 2012/7-1
+
+15
