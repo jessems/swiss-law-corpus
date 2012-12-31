@@ -4,20 +4,22 @@ sr: "0.672.915.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1950/564_584_576"
 title: "Schweizerisch-argentinischer Notenaustausch vom 13. Januar 1950 betreffend die Besteuerung von Unternehmen der Schiff- oder Luftfahrt"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/564_584_576/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1950-564_584_576-20010101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/564_584_576/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1950-564_584_576-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.672.915.45
 Schweizerisch-argentinischer Notenaustausch
 vom 13. Januar 1950 betreffend die Besteuerung
-von Unternehmen der Schiff- oder Luftfahrt
-Von der Bundesversammlung genehmigt am 24. März 19501
+von Unternehmen der Schiff- oder Luftfahrt1
+Von der Bundesversammlung genehmigt am 24. März 19502
 In Kraft getreten mit Wirkung ab 1. Januar 1946
 
+(Stand am 1. Januar 2013)
+
 Schweizerische Note
-Übersetzung2
+Übersetzung3
 Buenos Aires, den 13. Januar 1950
 Seiner Exzellenz
 Herr Dr. D. Hipólito Jesús Paz
@@ -34,24 +36,30 @@ Fassung von 1947) übertragenen Befugnisse verpflichtet sich die argentinische R
 Schiff- oder Luftfahrt zwischen der Republik Argentinien und einem
 andern Land erzielt werden, von der Einkommenssteuer und von jeder
 andern Steuer auf Gewinnen zu befreien.
-2. Unter dem Ausdruck «Betrieb der Schiff- oder Luftfahrt» wird die geschäftsmässige Beförderung von Personen oder Sachen durch Eigentümer oder Befrachter von Schiffen oder Luftfahrzeugen verstanden.
+
 AS 1950 564; BBl 1950 I 538
 1
-AS 1950 563
+Während der provisorischen Anwendung des Doppelbesteuerungsabkommens vom
+23. April 1997 [AS 2007 4345 4367 4369. AS 2013 4345] vom 1. Jan. 2001 bis zum
+31. Dez. 2012 war dieser Notenaustausch suspendiert und nicht anwendbar.
 2
+AS 1950 563
+3
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 
 1
 
 0.672.915.45
+2.
 3.
 
 4.
 5.
 6.
 
-Steuern
+Doppelbesteuerung
 
+Unter dem Ausdruck «Betrieb der Schiff- oder Luftfahrt» wird die geschäftsmässige Beförderung von Personen oder Sachen durch Eigentümer oder Befrachter von Schiffen oder Luftfahrzeugen verstanden.
 Unter dem Ausdruck «in der Schweiz errichtete Unternehmen» werden
 verstanden die natürlichen Personen mit Wohnsitz in diesem Lande und
 ohne Wohnsitz in der Republik Argentinien und die nach schweizerischem Recht errichteten Kapital- oder Personengesellschaften, deren
@@ -91,14 +99,14 @@ werden verstanden die natürlichen Personen mit Wohnsitz in diesem Lande
 und ohne Wohnsitz in der Schweiz und die nach argentinischem Recht errichteten Kapital- oder Personengesellschaften, deren Leitung und zentrale
 Verwaltung ihren Sitz in der Republik Argentinien hat. Ferner fallen darunter die vom argentinischen Staat oder von Gesellschaften, an denen er beteiligt ist, unterhaltenen Schiff- oder Lufttransportbetriebe.
 
-4.
-
-Die in Ziffer 1 vorgesehene Befreiung erstreckt sich auf alle seit dem 1. Januar 1946 erzielten Einkünfte.
+Besteuerung von Unternehmen der Schiff- oder Luftfahrt.
+Notenaustausch mit Argentinien
 
 0.672.915.45
 
-Unternehmen der Schiff- oder Luftfahrt –
-Notenaustausch mit Argentinien
+4.
+
+Die in Ziffer 1 vorgesehene Befreiung erstreckt sich auf alle seit dem 1. Januar 1946 erzielten Einkünfte.
 
 5.
 
@@ -123,4 +131,4 @@ Eduard A. Feer
 
 4
 
-Steuern
+Doppelbesteuerung
