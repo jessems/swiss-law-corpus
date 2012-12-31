@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.1.1"
 title: "Gesetz über das freiburgische Bürgerrecht"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/27047/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/27051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5864"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Gesetz
 vom 15. November 1996
 
 über das freiburgische Bürgerrecht (BRG)
-
 Der Grosse Rat des Kantons Freiburg
 gestützt auf den Artikel 38 der Bundesverfassung vom 18. April 1999;
 gestützt auf das Bundesgesetz vom 29. September 1952 über Erwerb und
@@ -28,25 +27,24 @@ beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
-
 Zweck
-
 Dieses Gesetz regelt unter Vorbehalt der bundesrechtlichen Bestimmungen
 die Bedingungen für den Erwerb und Verlust des Kantons-, des Gemeindeund des Ortsbürgerrechts sowie das diesbezügliche Verfahren.
 Art. 2
-
 Arten des Erwerbs und Verlusts der Bürgerrechte
-
 Erwerb
 und
 Verlust
 des
 Kantonsbürgerrechts
 und
-des
 Gemeindebürgerrechts erfolgen je nach Fall:
-a) von Gesetzes wegen, in Anwendung der Bestimmungen des
+a) von Gesetzes wegen, in Anwendung der Bestimmungen
 Schweizerischen Zivilgesetzbuchs und des Bürgerrechtsgesetzes;
+
+des
+des
+
 b) durch Beschluss der Bundesbehörde;
 c) durch Beschluss der Kantonsbehörde;
 d) durch Beschluss der Gemeindebehörde.
@@ -55,14 +53,11 @@ d) durch Beschluss der Gemeindebehörde.
 
 Freiburgisches Bürgerrecht – G
 
-Art. 3
-
 114.1.1
 
+Art. 3
 Begriffe
-
 1 Als Ausländer der zweiten Generation gilt das in der Schweiz geborene
-
 Kind von eingewanderten ausländischen Eltern sowie das Kind, das in die
 Schweiz eingereist ist und hier den grössten Teil seiner obligatorischen
 Schulzeit verbracht hat.
@@ -74,21 +69,40 @@ Erwerb des freiburgischen Bürgerrechts
 1. ABSCHNITT
 Erwerb von Gesetzes wegen
 Art. 4
+
 Grundsatz
+
 Der Erwerb des freiburgischen Bürgerrechts von Gesetzes wegen untersteht
 unter Vorbehalt von Artikel 5 dem Bürgerrechtsgesetz und dem
 Schweizerischen Zivilgesetzbuch.
+Art. 4a
+Nicht mit dem Vater verheiratete Mutter
+1
+Ein Kind, dessen Mutter in einer freiburgischen Gemeinde
+heimatberechtigt und nicht mit dem Vater verheiratet ist, erwirbt das
+freiburgische Bürgerrecht seiner Mutter.
+2 Ist sein Vater Schweizer und erwirbt es dessen Bürgerrecht, so verliert es
+das Bürgerrecht seiner Mutter.
+3 Entscheide über die Änderung des Bürgerrechts im Zusammenhang mit
+einer Änderung des Familiennamens werden nach dem Gesetz über die
+Verwaltungsrechtspflege getroffen. Für den Entscheid zuständig ist das für
+das Zivilstandswesen und die Einbürgerungen zuständige Amt 1) (das Amt).
+1) Heute: Amt für Zivilstandswesen und Einbürgerungen.
+
 Art. 5
-
 Findelkind
-
 1 Das im Kanton gefundene Kind unbekannter Abstammung erwirbt neben
-
 dem Kantonsbürgerrecht das Bürgerrecht der Gemeinde, in der es
 aufgefunden wurde.
 2 Der Staatsrat stellt das freiburgische Bürgerrecht gestützt auf den Bericht
 der für die Einbürgerungen zuständigen Direktion 1) (die Direktion) fest.
 1) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+
+2
+
+Freiburgisches Bürgerrecht – G
+
+114.1.1
 
 2. ABSCHNITT
 Erwerb durch Beschluss der Kantonsbehörde
@@ -100,13 +114,8 @@ a) Allgemeine Bedingungen für ausländische Personen
 1 Das freiburgische Bürgerrecht kann einer ausländischen Person gewährt
 werden, wenn:
 a) sie die Bedingungen des Bundesrechts erfüllt;
-2
-
-Freiburgisches Bürgerrecht – G
-
-114.1.1
-
 b) sie die Anforderungen an den Wohnsitz nach Artikel 8 erfüllt;
+
 c) ihr eine Gemeinde des Kantons das Gemeindebürgerrecht gewährt;
 d) sie ihre öffentlichen Pflichten erfüllt oder sich bereit erklärt, diese zu
 erfüllen;
@@ -126,7 +135,9 @@ b) Integrationsvoraussetzungen
 
 wenn er sich in die schweizerischen und freiburgischen Verhältnisse
 integriert hat.
+
 2 Der Begriff Integration umfasst namentlich die folgenden Elemente:
+
 a) die Teilnahme am wirtschaftlichen, sozialen und kulturellen Leben;
 b) die Beachtung der für das friedliche Zusammenleben in der
 Gesellschaft elementaren Verhaltensregeln;
@@ -135,8 +146,17 @@ und die Beachtung der schweizerischen Lebensgewohnheiten;
 d) die Fähigkeit, sich in einer der im Kanton gesprochenen Amtssprachen
 ausdrücken zu können;
 e) angemessene Kenntnisse des öffentlichen und politischen Lebens.
-3 Bei der Auslegung des Integrationsbegriffs berücksichtigen die
+3
+
+Freiburgisches Bürgerrecht – G
+
+114.1.1
+
+Bei der Auslegung des Integrationsbegriffs berücksichtigen die
 zuständigen Behörden die persönlichen Fähigkeiten des Gesuchstellers.
+
+3
+
 Art. 7
 
 c) Bedingungen für Schweizer
@@ -144,24 +164,14 @@ c) Bedingungen für Schweizer
 1 Ein Schweizer kann um die Aufnahme in das freiburgische Bürgerrecht
 
 ersuchen, wenn er die Bedingungen von Artikel 6 Bst. b–g erfüllt.
-2 Seine unmündigen Kinder werden in die Einbürgerung einbezogen; ab 16
-Jahren ist ihre schriftliche Zustimmung erforderlich. Die Zustimmung des
-gesetzlichen Vertreters ist erforderlich, wenn der Gesuchsteller nicht über
-die elterliche Gewalt verfügt.
-
-3
-
-Freiburgisches Bürgerrecht – G
+2 Seine minderjährigen Kinder werden in die Einbürgerung einbezogen; ab
+16 Jahren ist ihre schriftliche Zustimmung erforderlich. Die Zustimmung
+des gesetzlichen Vertreters ist erforderlich, wenn der Gesuchsteller nicht
+über die elterliche Sorge verfügt.
 
 Art. 8
-
-114.1.1
-
 d) Anforderungen an den Wohnsitz
-
-1
-
-Der Gesuchsteller muss während mindestens drei Jahren im Kanton
+1 Der Gesuchsteller muss während mindestens drei Jahren im Kanton
 wohnhaft gewesen sein, wovon zwei Jahre in den letzten fünf Jahren vor
 der Einreichung des Gesuchs.
 2 Ein Ausländer der zweiten Generation muss insgesamt zwei Jahre, wovon
@@ -190,24 +200,11 @@ muss
 eine
 Niederlassungsbewilligung, eine Aufenthaltsbewilligung oder einen
 Aufenthaltstitel für diplomatisches oder internationales Personal verfügen.
-2 Für unmündige Gesuchsteller oder junge Erwachsene in Ausbildung, die
-vorläufig aufgenommen wurden, können Ausnahmen gemacht werden, um
-sie in ihrer beruflichen Zukunft nicht zu benachteiligen. Ausnahmen
+2 Für minderjährige Gesuchsteller oder junge Erwachsene in Ausbildung,
+die vorläufig aufgenommen wurden, können Ausnahmen gemacht werden,
+um sie in ihrer beruflichen Zukunft nicht zu benachteiligen. Ausnahmen
 können sich auch aus humanitären Gründen rechtfertigen.
 1
-
-Art. 8b
-
-f) Unmündige Kinder
-
-1 Die unmündigen Kinder des Gesuchstellers werden in die Einbürgerung
-
-einbezogen; ab 16 Jahren ist ihre schriftliche Zustimmung erforderlich. Die
-Zustimmung des gesetzlichen Vertreters ist erforderlich, wenn der
-Gesuchsteller nicht über die elterliche Gewalt verfügt.
-2 Eine unmündige Person kann ab dem Alter von 14 Jahren allein ein
-Einbürgerungsgesuch stellen. Die Zustimmung des gesetzlichen Vertreters
-ist jedoch erforderlich.
 
 4
 
@@ -215,19 +212,22 @@ Freiburgisches Bürgerrecht – G
 
 114.1.1
 
+Art. 8b
+f) Minderjährige Kinder
+1 Die minderjährigen Kinder des Gesuchstellers werden in die
+Einbürgerung einbezogen; ab 16 Jahren ist ihre schriftliche Zustimmung
+erforderlich. Die Zustimmung des gesetzlichen Vertreters ist erforderlich,
+wenn der Gesuchsteller nicht über die elterliche Sorge verfügt.
+2 Eine minderjährige Person kann ab dem Alter von 14 Jahren allein ein
+Einbürgerungsgesuch stellen. Die Zustimmung des gesetzlichen Vertreters
+ist jedoch erforderlich.
 Art. 9
 
 Ordentliches Verfahren
 a) Einreichung des Gesuchs
 Wer eingebürgert werden möchte, reicht das Gesuch auf dem Formular für
-die
-eidgenössische
-Einbürgerungsbewilligung
-beim
-Amt
-für
-Zivilstandswesen und Einbürgerungen (das Amt) ein; dem Gesuch sind die
-im Ausführungsreglement aufgeführten Unterlagen beizulegen.
+die eidgenössische Einbürgerungsbewilligung beim Amt ein; dem Gesuch
+sind die im Ausführungsreglement aufgeführten Unterlagen beizulegen.
 Art. 10
 
 b) Erhebung und Überprüfung der Angaben
@@ -256,29 +256,22 @@ c) Entscheid der Gemeinde
 
 Nach Abschluss der administrativen Erhebung und der Überprüfung der
 Zivilstandsdaten leitet das Amt das Einbürgerungsgesuch für den Entscheid
-über die Erteilung des Gemeindebürgerrechts an die Gemeindebehörde
-weiter.
-Art. 11a
-
-d) Eidgenössische Einbürgerungsbewilligung
-
-Wurde das Gemeindebürgerrecht erteilt, so leitet das Amt das
-Einbürgerungsgesuch mit der Stellungnahme des Kantons für die Erteilung
-der eidgenössischen Einbürgerungsbewilligung an die Bundesbehörde
-weiter.
-
 5
 
 Freiburgisches Bürgerrecht – G
 
-Art. 12
-
 114.1.1
 
+über die Erteilung des Gemeindebürgerrechts an die Gemeindebehörde
+weiter.
+Art. 11a d) Eidgenössische Einbürgerungsbewilligung
+Wurde das Gemeindebürgerrecht erteilt, so leitet das Amt das
+Einbürgerungsgesuch mit der Stellungnahme des Kantons für die Erteilung
+der eidgenössischen Einbürgerungsbewilligung an die Bundesbehörde
+weiter.
+Art. 12
 e) Prüfung durch den Staatsrat
-
 1
-
 Wurde dem Gesuchsteller das Gemeindebürgerrecht und die
 eidgenössische Einbürgerungsbewilligung erteilt, so wird das Dossier dem
 Staatsrat zur Überprüfung weitergeleitet.
@@ -286,11 +279,7 @@ Staatsrat zur Überprüfung weitergeleitet.
 Grossen Rat weiter. Er kann eine Stellungnahme zuhanden des Grossen
 Rates abgeben.
 Art. 13
-
 f) Einbürgerungsentscheid des Grossen Rates
-
-1
-
 Die Einbürgerungskommission des Grossen Rates prüft das Dossier
 vorgängig und hört den Gesuchsteller an. Sie verfasst eine Stellungnahme
 zuhanden des Grossen Rates.
@@ -304,11 +293,23 @@ Rat unterbreitet.
 Stellungnahme seiner Kommission ablehnt, verfasst das Sekretariat des
 Grossen Rates einen begründeten Entscheid. Die Beratungen des Grossen
 Rates müssen im Entscheid enthalten sein.
-Art. 13a g) Veröffentlichung des Dekrets
+1
+
+Art. 13a
+
+g) Veröffentlichung des Dekrets
+
 Das Einbürgerungsdekret des Grossen Rates wird im Amtsblatt
 veröffentlicht. Es wird nicht elektronisch veröffentlicht.
-2 Im Übrigen gelten die Regeln über die Veröffentlichung der Erlasse.
 1
+
+2 Im Übrigen gelten die Regeln über die Veröffentlichung der Erlasse.
+
+6
+
+Freiburgisches Bürgerrecht – G
+
+114.1.1
 
 Art. 14
 
@@ -318,20 +319,11 @@ Bei Ausländern der zweiten Generation kommt das ordentliche Verfahren
 zur Anwendung. Die Einbürgerungskommission des Grossen Rates kann
 jedoch darauf verzichten, den Gesuchsteller anzuhören.
 Art. 15
-
 b) für Schweizer
-
 Bei Schweizern kommt, unter Vorbehalt der folgenden Bestimmungen, das
 ordentliche Verfahren zur Anwendung:
 a) Die Einholung der eidgenössischen Einbürgerungsbewilligung ist nicht
 erforderlich.
-
-6
-
-Freiburgisches Bürgerrecht – G
-
-114.1.1
-
 b) Die Einbürgerungskommission des Grossen Rates kann auf die
 Anhörung des Gesuchstellers verzichten.
 c) Das Amt kann auf den Erhebungsbericht verzichten.
@@ -349,15 +341,10 @@ Einbürgerungsdokument
 Sobald der Grosse Rat die Einbürgerung bewilligt hat, stellt der Staatsrat
 dem neuen Bürger ein Einbürgerungsdokument aus, das ihm beim
 offiziellen Empfang übergeben wird.
-Art. 17a
-
-Offizieller Empfang
-
+Art. 17a Offizieller Empfang
 1 Nachdem das Einbürgerungsdekret genehmigt wurde, lädt das Amt die
-
 neuen Bürger zu einem offiziellen Empfang ein.
 2 Der neue Bürger wird aufgefordert, sich vor dem Staatsrat oder seinem
-
 Vertreter mit folgenden Worten zu verpflichten:
 Ich verpflichte mich, der Bundesverfassung und der Kantonsverfassung
 treu zu sein; ich verpflichte mich als loyaler und treuer Schweizer die
@@ -365,12 +352,19 @@ Gesetze, die Freiheiten und die Unabhängigkeit meines neuen
 Heimatlandes zu achten und mich für sie einzusetzen und meiner neuen
 Heimat würdig zu dienen.
 3 Der Staatsrat legt die Einzelheiten des offiziellen Empfangs fest.
+
 Art. 18
 
 Gebühren
 
 …
+7
+
+Freiburgisches Bürgerrecht – G
+
 Art. 19
+
+114.1.1
 
 Verwaltungsgebühren
 
@@ -383,22 +377,14 @@ Art. 20
 
 Zahlungsfristen
 
-1
-
 Die Verwaltungsgebühr muss dem Amt vor Beginn der Session des
 Grossen Rates entrichtet werden.
 2 Werden die Gebühren nicht fristgerecht entrichtet, so wird das
 Einbürgerungsgesuch von der Tagesordnung des Grossen Rates gestrichen.
-7
-
-Freiburgisches Bürgerrecht – G
-
-114.1.1
-
-3
-
-Das Amt kann auf schriftliches und begründetes Gesuch des
+3 Das Amt kann auf schriftliches und begründetes Gesuch des
 Gesuchstellers eine Ausnahme bewilligen.
+1
+
 B. Wiedereinbürgerung von Schweizern
 Art. 21
 
@@ -413,9 +399,9 @@ Zuständige Behörde
 Über die Wiederaufnahme in das freiburgische Bürgerrecht entscheidet der
 Staatsrat.
 Art. 23
-Unmündige Kinder
-Die Wiedereinbürgerung erstreckt sich auf die unmündigen Kinder des
-Gesuchstellers, sofern sie seiner elterlichen Gewalt unterstehen und vorher
+Minderjährige Kinder
+Die Wiedereinbürgerung erstreckt sich auf die minderjährigen Kinder des
+Gesuchstellers, sofern sie seiner elterlichen Sorge unterstehen und vorher
 das freiburgische Bürgerrecht besassen.
 Art. 24
 
@@ -427,24 +413,26 @@ Erwerb durch Beschluss der Bundesbehörde
 Art. 25
 1 Über die Wiedereinbürgerung von Ausländern und die erleichterte
 Einbürgerung entscheidet die Bundesbehörde.
-2 Das Amt kann:
-a) der Bundesbehörde seine Stellungnahme nach den Artikeln 25 und 32
-des Bürgerrechtsgesetzes abgeben;
-b) gegen in Anwendung des Bundesrechts gefällte Entscheide über
-erleichterte Einbürgerungen Beschwerde ergreifen.
-
 8
 
 Freiburgisches Bürgerrecht – G
 
 114.1.1
 
+2 Das Amt kann:
+
+a) der Bundesbehörde seine Stellungnahme nach den Artikeln 25 und 32
+des Bürgerrechtsgesetzes abgeben;
+b) gegen in Anwendung des Bundesrechts gefällte Entscheide über
+erleichterte Einbürgerungen Beschwerde ergreifen.
 3. KAPITEL
 Verlust des freiburgischen Bürgerrechts
 1. ABSCHNITT
 Verlust von Gesetzes wegen
 Art. 26
+
 Gemäss Bundesrecht
+
 Der familienrechtlich begründete Verlust des freiburgischen Bürgerrechts
 wird durch das Bürgerrechtsgesetz des Bundes und das Schweizerische
 Zivilgesetzbuch geregelt.
@@ -459,7 +447,9 @@ und nimmt die nötigen Anpassungen vor.
 Verlust durch behördlichen Beschluss
 A. Entlassung
 Art. 28
+
 Schweizer Bürgerrecht
+
 Die Entlassung aus dem freiburgischen Bürgerrecht, die mit der
 Entlassung aus dem Schweizer Bürgerrecht verbunden ist, wird im
 Bürgerrechtsgesetz geregelt.
@@ -467,82 +457,81 @@ Bürgerrechtsgesetz geregelt.
 Bürgerrecht und dem Schweizer Bürgerrecht.
 1
 
-Art. 29
-
-Freiburgisches Bürgerrecht
-
-1 Ein Freiburger, der über ein weiteres Kantonsbürgerrecht verfügt, kann
-
-um die Entlassung aus dem freiburgischen Bürgerrecht ersuchen.
-2 Die der elterlichen Gewalt des Gesuchstellers unterstellten unmündigen
-Kinder werden in die Entlassung einbezogen; Kinder, die über 16 Jahre alt
-sind, werden jedoch nur mit ihrer schriftlichen Zustimmung in die
-Entlassung einbezogen.
-
 9
 
 Freiburgisches Bürgerrecht – G
 
-Art. 30
-
 114.1.1
 
+Art. 29
+Freiburgisches Bürgerrecht
+1 Ein Freiburger, der über ein weiteres Kantonsbürgerrecht verfügt, kann
+um die Entlassung aus dem freiburgischen Bürgerrecht ersuchen.
+2 Die der elterlichen Sorge des Gesuchstellers unterstellten minderjährigen
+Kinder werden in die Entlassung einbezogen; Kinder, die über 16 Jahre alt
+sind, werden jedoch nur mit ihrer schriftlichen Zustimmung in die
+Entlassung einbezogen.
+Art. 30
 Verfahren
-
-1
-
-Die Verzichterklärung muss an das Amt geschickt werden, das die
+1 Die Verzichterklärung muss an das Amt geschickt werden, das die
 Zivilstandsangaben überprüft.
 2 Der Staatsrat händigt dem Gesuchsteller das Dokument über die
 Entlassung aus dem freiburgischen Bürgerrecht aus, in dem alle aus dem
 Bürgerrecht entlassenen Personen aufgeführt sind.
 3 Die Entlassung wird im Amtsblatt veröffentlicht.
 4 Es kann eine Verwaltungsgebühr erhoben werden.
+
 Art. 31
 Rechtskraft
 Die Entlassung aus dem Bürgerrecht wird mit der Eröffnung des
 Entlassungsdokumentes rechtskräftig.
 B. Aufhebung und Entzug
 Art. 32
-1
 Der Verlust des freiburgischen Bürgerrechts auf Grund der
 Nichtigerklärung oder des Entzugs des Schweizer Bürgerrechts wird durch
 das Bürgerrechtsgesetz geregelt.
 2 Der Grosse Rat ist die zuständige Behörde für die Nichtigerklärung der
 ordentlichen Einbürgerung gemäss Artikel 41 Abs. 2 des
 Bürgerrechtsgesetzes.
+1
+
+10
+
+114.1.1
+
+Freiburgisches Bürgerrecht – G
+
 4. KAPITEL
 Gemeindebürgerrecht
 1. ABSCHNITT
 Erwerb
 A. Erwerb durch Personen ohne freiburgisches Bürgerrecht
 Art. 33
+
 Zuständige Behörde
+
 Der
 Gemeinderat
-entscheidet
-über
-die
-Erteilung
-des
 Gemeindebürgerrechts.
+1
+
+entscheidet
+
+über
+
+die
+
+Erteilung
+
+des
+
 2 Ablehnende Entscheide müssen begründet werden.
 3 Der Staatsrat regelt die Behandlung des Gesuchs und die Begründung des
 Entscheids.
-1
-
-10
-
-Freiburgisches Bürgerrecht – G
 
 Art. 34
-
-114.1.1
-
 Anhörung durch eine Einbürgerungskommission
-
 1 Jede Gemeinde setzt eine Einbürgerungskommission ein, deren Mitglieder
-
 von der Gemeindeversammlung oder vom Generalrat für die Dauer der
 Legislaturperiode gewählt werden. Die Einbürgerungskommission muss
 aus 5 bis 11 Mitgliedern bestehen, die in der Gemeinde wohnhafte
@@ -561,22 +550,22 @@ Entscheid
 
 B. Erwerb durch Personen mit freiburgischem Bürgerrecht
 Art. 36
-
 Grundsatz
-
 1 Der Bürger einer freiburgischen Gemeinde kann um die Aufnahme in das
-
 Bürgerrecht einer anderen Gemeinde des Kantons nachsuchen.
-2 Die unmündigen Kinder werden in die Einbürgerung einbezogen; ab 16
+2 Die minderjährigen Kinder werden in die Einbürgerung einbezogen; ab 16
 Jahre ist ihre schriftliche Zustimmung erforderlich. Die Zustimmung des
+11
+
+Freiburgisches Bürgerrecht – G
+
+114.1.1
+
 gesetzlichen Vertreters ist erforderlich, wenn der Gesuchsteller nicht über
-die elterliche Gewalt verfügt.
+die elterliche Sorge verfügt.
 Art. 37
-
 Einreichung des Gesuchs und Entscheid
-
 1 Das begründete Gesuch ist an den Gemeinderat zu richten, der über die
-
 Erteilung des Gemeindebürgerrechts entscheidet.
 2 Der Erwerb des Gemeindebürgerrechts wird mit der Erteilung durch die
 Gemeindebehörde rechtskräftig.
@@ -585,21 +574,17 @@ Art. 38
 Einbürgerungsgebühr und Mitteilung
 
 …
-
-11
-
-114.1.1
-
-Freiburgisches Bürgerrecht – G
-
 2. ABSCHNITT
 Verlust
 Art. 39
+
 Entlassung aus dem Gemeindebürgerrecht
+
 1 Ein Freiburger, der über mehrere Gemeindebürgerrechte verfügt, kann um
+
 die Entlassung aus seinen Gemeindebürgerrechten ersuchen, sofern er
 mindestens ein Gemeindebürgerrecht beibehält.
-2 Die der elterlichen Gewalt des Gesuchstellers unterstellten unmündigen
+2 Die der elterlichen Sorge des Gesuchstellers unterstellten minderjährigen
 Kinder werden in die Entlassung einbezogen. Sobald sie 16 Jahre alt sind,
 müssen sie jedoch schriftlich ihre Zustimmung geben.
 3 Der Verlust des Gemeindebürgerrechts erfolgt mit der Eröffnung des
@@ -617,9 +602,18 @@ Bürgerrecht entlassenen Personen anführt.
 3 Das Amt stellt das Entlassungsdokument der aus dem Bürgerrecht
 entlassenen Person zu.
 Art. 41
+
 Unentgeltlichkeit
+
 Das Verfahren zur Entlassung aus dem Gemeindebürgerrecht ist
 unentgeltlich.
+
+12
+
+114.1.1
+
+Freiburgisches Bürgerrecht – G
+
 3. ABSCHNITT
 Auswirkungen auf das Ortsbürgerrecht
 Art. 41a
@@ -641,12 +635,6 @@ Ehrenbürgerrecht des Kantons
 1 Der Grosse Rat kann einer Person ohne freiburgisches Bürgerrecht, die
 
 hervorragende Dienste geleistet hat oder sich durch aussergewöhnliche
-12
-
-Freiburgisches Bürgerrecht – G
-
-114.1.1
-
 Verdienste hervorgetan hat, unentgeltlich und ehrenhalber das
 Ehrenbürgerrecht verleihen.
 2 Die Erteilung des Ehrenbürgerrechts hat nur im Rahmen eines
@@ -654,11 +642,7 @@ Einbürgerungsverfahrens die Wirkungen einer Einbürgerung. Andernfalls
 ist es persönlich, nicht übertragbar und wirkt sich nicht auf den Zivilstand
 aus.
 Art. 43
-
 Ehrenbürgerrecht der Gemeinde
-
-1
-
 Die Gemeinde kann einem Auswärtigen, der hervorragende Dienste
 geleistet hat oder sich durch aussergewöhnliche Verdienste hervorgetan hat,
 unentgeltlich und ehrenhalber das Ehrenbürgerrecht verleihen. Die Artikel
@@ -669,6 +653,8 @@ heimatberechtigt ist.
 3 Das einem Schweizer oder einer ausländischen Person verliehene
 Ehrenbürgerrecht wirkt sich nur im Rahmen eines Einbürgerungsverfahrens
 auf den Zivilstand aus. Andernfalls ist es persönlich und nicht übertragbar.
+1
+
 6. KAPITEL
 Feststellungsverfahren und Rechtsmittel
 Art. 44
@@ -678,21 +664,6 @@ Feststellungsverfahren
 1 Die Direktion entscheidet, wenn fraglich ist, ob eine Person das Schweizer
 
 Bürgerrecht besitzt (Art. 49 des Bürgerrechtsgesetzes).
-2 Sie entscheidet zudem, wenn fraglich ist, ob eine Person das freiburgische
-Bürgerrecht besitzt.
-3 Die betroffene Gemeinde wird angehört.
-Art. 44a
-
-Rechtsmittel
-
-1
-
-Die vom Gemeinderat in Anwendung dieses Gesetzes gefällten
-ablehnenden Entscheide können beim Oberamtmann mit Beschwerde
-angefochten werden.
-2 Die vom Grossen Rat in Anwendung dieses Gesetzes gefällten
-ablehnenden Entscheide können beim Kantonsgericht mit Beschwerde
-angefochten werden.
 
 13
 
@@ -700,13 +671,31 @@ Freiburgisches Bürgerrecht – G
 
 114.1.1
 
+2 Sie entscheidet zudem, wenn fraglich ist, ob eine Person das freiburgische
+
+Bürgerrecht besitzt.
+
+3 Die betroffene Gemeinde wird angehört.
+
+Art. 44a Rechtsmittel
+Die vom Gemeinderat in Anwendung dieses Gesetzes gefällten
+ablehnenden Entscheide können beim Oberamtmann mit Beschwerde
+angefochten werden.
+2 Die vom Grossen Rat in Anwendung dieses Gesetzes gefällten
+ablehnenden Entscheide können beim Kantonsgericht mit Beschwerde
+angefochten werden.
+1
+
 7. KAPITEL
 Schlussbestimmungen
 Art. 45
+
 Ausführungsreglement und Gebührentarif
+
 1 Der Staatsrat erlässt das Ausführungsreglement zu diesem Gesetz.
 2 Er erlässt ausserdem den Tarif der Gebühren, die für die in Anwendung
 dieses Gesetzes getroffenen Entscheide zu erheben sind.
+
 Art. 46
 
 Aufhebung bisherigen Rechts
@@ -726,9 +715,17 @@ eingebürgert wird (SGF 114.1.13);
 e) der Artikel 1 Ziff. 11 des Tarifs vom 19. Dezember 1972 betreffend die
 Gebühren des kantonalen Amtes für Zivilstandswesen (SGF 211.2.16).
 Art. 47
+
 Änderung des Gesetzes über die Gemeinden
+
 Das Gesetz vom 25. September 1980 über die Gemeinden (SGF 140.1)
 wird wie folgt geändert:
+14
+
+Freiburgisches Bürgerrecht – G
+
+114.1.1
+
 ...
 Art. 48
 Übergangsbestimmung
@@ -739,11 +736,5 @@ Inkrafttreten
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
 bestimmt den Zeitpunkt des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 1. Juli 1997 (StRB 8.4.1997).
-
-14
-
-Freiburgisches Bürgerrecht – G
-
-114.1.1
 
 15
