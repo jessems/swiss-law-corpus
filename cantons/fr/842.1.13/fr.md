@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Verbilligung der Krankenkassenprämien"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/23899/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/23902/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 8 novembre 2011
 
 concernant la réduction des primes d’assurance-maladie
 (ORP)
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 24 novembre 1995 d’application de la loi fédérale sur
 l’assurance-maladie (LALAMal) ;
@@ -23,24 +22,34 @@ Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête :
 Art. 1
+
 Objet et but
+
 La présente ordonnance a pour but l’exécution des dispositions de la
 LALAMal en matière de réduction des primes d’assurance-maladie.
 Art. 2
+
 Dépôt de la demande (art. 11 LALAMal)
-1 La demande de réduction des primes doit être présentée au conseil
+
+La demande de réduction des primes doit être présentée au conseil
 communal au plus tard le 31 août de l’année en cours. La Caisse cantonale
 de compensation AVS (ci-après : la Caisse AVS) n’entre pas en matière sur
 des demandes présentées après cette échéance.
 2 La demande peut exceptionnellement être présentée ultérieurement si le
 requérant ou la requérante, après cette échéance :
+1
+
 a) devient bénéficiaire de l’aide sociale matérielle ;
 b) arrivant de l’étranger, s’établit dans le canton ;
 c) voit ses prestations complémentaires supprimées.
 Art. 3
+
 Ayants droit (art. 12 LALAMal)
+
 1 Ont droit à la réduction des primes les assuré-e-s ou les familles qui ont
+
 un revenu déterminant annuel inférieur à :
+
 a) 38 500 francs pour les personnes seules sans enfant ;
 b) 45 900 francs pour les personnes seules avec un ou plusieurs enfants à
 charge ;
@@ -73,26 +82,43 @@ Calcul du revenu déterminant (art. 14 LALAMal)
 de taxation (code 4.910) disponible au 1er janvier de l’année en cours,
 auquel sont ajoutés :
 a) pour les personnes salariées ou rentières :
-– les primes et cotisations d’assurance (codes 4.110 à 4.140),
-– les intérêts passifs privés pour la part qui excède 30 000 francs
+–
+–
+–
+–
+
+les primes et cotisations d’assurance (codes 4.110 à 4.140),
+les intérêts passifs privés pour la part qui excède 30 000 francs
 (code 4.210),
-– les frais d’entretien d’immeubles privés pour la part qui excède
+les frais d’entretien d’immeubles privés pour la part qui excède
 15 000 francs (code 4.310),
-– le vingtième (5 %) de la fortune imposable (code 7.910) ;
+le vingtième (5 %) de la fortune imposable (code 7.910) ;
+
 b) pour les personnes ayant une activité indépendante :
-– les primes de caisse-maladie et accidents (code 4.110),
-– les autres primes et cotisations (code 4.120),
-– le rachat d’années d’assurance (2e pilier, caisse de pension) pour la
+–
+
+les primes de caisse-maladie et accidents (code 4.110),
+
+–
+–
+
+les autres primes et cotisations (code 4.120),
+le rachat d’années d’assurance (2e pilier, caisse de pension) pour la
 part qui excède 15 000 francs (code 4.140),
-– les intérêts passifs privés pour la part qui excède 30 000 francs
+les intérêts passifs privés pour la part qui excède 30 000 francs
 (code 4.210),
-– les frais d’entretien d’immeubles privés pour la part qui excède
+les frais d’entretien d’immeubles privés pour la part qui excède
 15 000 francs (code 4.310),
+
+–
+–
+
 – le vingtième (5 %) de la fortune imposable (code 7.910).
-2 Pour les personnes imposées à la source, le revenu déterminant
+Pour les personnes imposées à la source, le revenu déterminant
 correspond à 80 % du revenu brut soumis à l’impôt, augmenté du vingtième
 de la fortune imposable selon les données fiscales disponibles au 1er janvier
 de l’année en cours.
+2
 
 2
 
@@ -102,7 +128,7 @@ Assurance-maladie, réduction des primes – O
 
 3 Les changements d’état civil (mariage, enregistrement d’un partenariat,
 
-séparation, divorce ou décès du conjoint) survenant après le 1er janvier de
+séparation, divorce ou décès du conjoint) survenant dès le 1er janvier de
 l’année en cours ne sont pris en considération qu’à partir du premier jour de
 l’année suivante, sur la base de l’avis de taxation de la nouvelle période
 fiscale correspondante.
@@ -110,27 +136,47 @@ fiscale correspondante.
 partir du premier jour du mois au cours duquel il survient, mais au plus tôt
 dès le 1er janvier de l’année au cours de laquelle il est annoncé à la Caisse
 AVS.
+5 En cas de transfert de la garde d’un enfant à charge chez le père ou chez
+la mère, le droit est examiné selon les données de l’avis de taxation fiscale
+retenu pour la fixation du revenu déterminant.
+6 En cas de garde partagée des enfants à charge pour les parents séparés ou
+divorcés, la prise en charge des enfants est reconnue avec le parent qui a le
+revenu déterminant le plus élevé.
+7 Pour les personnes qui n’ont pas bénéficié de réduction de prime au cours
+des deux années précédentes, la Caisse AVS peut, sur demande motivée de
+la personne intéressée, statuer sur la base de l’avis de taxation de la
+nouvelle période fiscale lorsque la situation financière de l’année qui
+précède l’examen du droit s’écarte d’au moins 30 % du revenu déterminant
+au sens de l’alinéa 1.
 Art. 6
 
 Etendue de la réduction (art. 15 LALAMal)
 
 1 Les taux de la réduction des primes sont fixés comme il suit :
 
-a) 23 % de la prime moyenne régionale pour les assuré-e-s ou les familles
+a) 22 % de la prime moyenne régionale pour les assuré-e-s ou les familles
 qui ont un revenu déterminant de moins de 15 % inférieur à la limite
 légale applicable ;
-b) 40 % de la prime moyenne régionale pour les assuré-e-s ou les familles
+b) 39 % de la prime moyenne régionale pour les assuré-e-s ou les familles
 qui ont un revenu déterminant entre 15 et 29,99 % inférieur à la limite
 légale applicable ;
-c) 63 % de la prime moyenne régionale pour les assuré-e-s ou les familles
+c) 62 % de la prime moyenne régionale pour les assuré-e-s ou les familles
 qui ont un revenu déterminant entre 30 et 59,99 % inférieur à la limite
 légale applicable ;
-d) 73 % de la prime moyenne régionale pour les assuré-e-s ou les familles
+d) 72 % de la prime moyenne régionale pour les assuré-e-s ou les familles
 qui ont un revenu déterminant de 60 % ou plus inférieur à la limite
 légale applicable ;
 e) 100 % de la prime moyenne régionale pour les bénéficiaires de l’aide
 sociale matérielle.
+
+3
+
+Assurance-maladie, réduction des primes – O
+
+842.1.13
+
 2 Pour les enfants et les jeunes adultes en formation jusqu’à 25 ans, le taux
+
 de la réduction s’élève au minimum à 50 % de la prime moyenne régionale.
 3 Le montant de la prime moyenne pris en compte est celui qui est fixé par
 le Département fédéral de l’intérieur pour le calcul des prestations
@@ -143,18 +189,18 @@ Versement de la réduction des primes à l’assureur (art. 16 al. 2
 LALAMal)
 La Caisse AVS est compétente pour fixer les modalités du versement de la
 réduction des primes à l’assureur.
+Art. 7a
 
-3
+Début et fin du droit (art. 17 LALAMal)
 
-Assurance-maladie, réduction des primes – O
-
+Le droit à la réduction naît le premier jour du mois au cours duquel les
+conditions d’octroi sont remplies pour la première fois, mais au plus tôt le
+premier jour du mois du dépôt de la demande auprès du conseil communal.
+Il s’éteint le dernier jour du mois au cours duquel les conditions d’octroi
+cessent d’exister.
 Art. 8
 
-842.1.13
-
 Restitution (art. 20 LALAMal)
-
-1
 
 Les montants indûment versés à l’assureur, parce que notamment la
 personne assurée est décédée, est partie à l’étranger, a fait plus de soixante
@@ -166,6 +212,8 @@ doit être restituée à la Caisse AVS.
 3 La Caisse AVS est compétente pour fixer les modalités de remboursement
 et demander à l’assureur les données personnelles des assuré-e-s
 conformément au droit fédéral.
+1
+
 Art. 9
 
 Abrogations
@@ -176,6 +224,13 @@ au paiement des primes (RSF 842.1.11) ;
 b) l’ordonnance du 5 juillet 2006 fixant les modalités de remboursement
 aux communes des primes arriérées dans l’assurance-maladie (RSF
 842.1.112) ;
+
+4
+
+Assurance-maladie, réduction des primes – O
+
+842.1.13
+
 c) la convention du 4 novembre 1983 d’application de la loi du 11 mai
 1982 sur l’assurance-maladie (RSF 842.1.12) ;
 d) l’avenant I du 18 octobre 1985 à la convention sur l’assurance-maladie
@@ -194,13 +249,6 @@ financière de l’Etat de Fribourg aux coûts de traitement de ses résidants
 en cas d’hospitalisation hors canton (RSF 842.1.61) ;
 i) l’ordonnance du 19 août 2003 fixant le tarif des prestations de
 médecine complémentaire d’acupuncture, de médecine chinoise et de
-
-4
-
-Assurance-maladie, réduction des primes – O
-
-842.1.13
-
 thérapie neurale à la charge de l’assurance obligatoire des soins en cas
 de maladie (RSF 842.1.82).
 Art. 10
