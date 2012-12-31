@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/658/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/1718/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/642"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Steuergesetz
 
 (StGV)
 
-Vom 11.09.2000 (Stand 01.01.2007)
+Vom 11.09.2000 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -43,9 +43,11 @@ beschliesst:
 
 <sup>1</sup> Bei gemeinsamer elterlicher Sorge, aber getrennter Steuerpflicht der Eltern werden, mit Ausnahme des Erwerbseinkommens und der Grundstückgewinne, das Einkommen und Vermögen der Kinder dem Elternteil zugerechnet, dem der Kinderabzug gemäss § 42 Abs. 1 lit. a des Gesetzes zusteht.
 
-###### § 4 Verlängerung des Steueraufschubes (§ 23 Abs. 2 StG)
+###### § 4 Steueraufschub bei Generationenwechsel (§ 23 StG) \*
 
 <sup>1</sup> Ist der Erblasserin oder dem Erblasser ein Steueraufschub bewilligt worden, so wird dieser ohne ausdrückliche gegenteilige Anordnung der Erbberechtigten stillschweigend im Sinne von § 23 Abs. 2 des Gesetzes verlängert.
+
+<sup>2</sup> Beim Ablauf eines Steueraufschubs gemäss § 23 des Gesetzes besteht kein Anspruch auf eine Besteuerung gemäss § 45 Abs. 1 lit. f des Gesetzes. Ausgenommen sind Steueraufschübe, die gestützt auf § 23 des Gesetzes vor dem 1. Januar 2011 gewährt wurden. In diesem Fall richtet sich die Besteuerung nach § 45 Abs. 1 lit. f des Gesetzes, wenn im Zeitpunkt der Gewährung des Steueraufschubs diese Voraussetzungen vorlagen. \*
 
 ###### § 5 Besteuerung nach dem Aufwand (§ 24 StG)
 
@@ -57,11 +59,11 @@ beschliesst:
 
 <sup>1</sup> Die Naturalbezüge der unselbstständig Erwerbenden sowie die Entnahmen von Waren und Dienstleistungen des eigenen Betriebes durch die Betriebsinhaberin oder den Betriebsinhaber werden zum Marktwert bewertet.
 
-###### § 7 Gemischt genutzte Vermögenswerte: Zuteilung, Überführung ins Privatvermögen, Bilanzierung, Geschäftsabtretung (§ 27 StG)
+###### § 7 Gemischt genutzte Vermögenswerte: Zuteilung, Überführung ins Privatvermögen, Bilanzierung (§ 27 StG) \*
 
 <sup>1</sup> Für die Zuteilung von Vermögenswerten, die sowohl privaten als auch geschäftlichen Zwecken dienen, sind in der Regel die Ertrags- oder Nutzungsverhältnisse massgebend.
 
-<sup>2</sup> Die steuerpflichtige Person ist verpflichtet, der Steuerbehörde eine dauerhafte Nutzungsänderung bekannt zu geben. Sie kann gegenüber der Steuerbehörde den Verbleib im Geschäftsvermögen erklären, wenn das Grundstück weiterhin teilweise der selbstständigen Erwerbstätigkeit dient. In diesem Fall wird ein Kapitalgewinn erst bei der Veräusserung der Liegenschaft oder bei der Aufgabe der selbstständigen Erwerbstätigkeit erzielt.
+<sup>2</sup> Die steuerpflichtige Person ist verpflichtet, der Steuerbehörde eine dauerhafte Nutzungsänderung bekannt zu geben. \*
 
 <sup>3</sup> Die Einkommenssteuerwerte (Anlagekosten abzüglich Abschreibungen) von Grundstücken des Geschäftsvermögens sind in der Bilanz bzw. in den Aufstellungen über Aktiven und Passiven auszuweisen.
 
@@ -87,9 +89,13 @@ beschliesst:
 
 <sup>1</sup> Als steuerwirksame Unterhaltsbeiträge gelten nur periodisch in Rentenform fliessende Zahlungen. Einmalig oder in Raten ausbezahlte Kapitalabfindungen sowie güterrechtliche Abfindungen sind nicht steuerwirksam.
 
+###### § 11a \* Steueraufschubtatbestände (§ 32a StG)
+
+<sup>1</sup> Im Verhältnis zu § 45 Abs. 1 lit. f des Gesetzes ist die bundesrätliche Verordnung über die Besteuerung der Liquidationsgewinne bei definitiver Aufgabe der selbständigen Erwerbstätigkeit (LGBV) vom 17. Februar 2010[^4] sinngemäss anwendbar.
+
 ###### § 12 Berufskosten 1. Allgemeines (§ 35 Abs. 1 StG)
 
-<sup>1</sup> Soweit diese Verordnung keine abweichenden Bestimmungen enthält, gelten für die Kantons- und Gemeindesteuern der unselbstständig Erwerbenden dieselben Pauschalabzüge wie bei der direkten Bundessteuer[^4].
+<sup>1</sup> Soweit diese Verordnung keine abweichenden Bestimmungen enthält, gelten für die Kantons- und Gemeindesteuern der unselbstständig Erwerbenden dieselben Pauschalabzüge wie bei der direkten Bundessteuer[^5].
 
 ###### § 13 2. Fahrkosten (§ 35 Abs. 1 lit. a StG)
 
@@ -117,12 +123,12 @@ beschliesst:
 
 <sup>1</sup> Die einbezahlten Mitgliederbeiträge werden, auch bei Mitgliedschaft in mehreren Organisationen, höchstens im Umfang von Fr. 300.– zum Abzug zugelassen.
 
-###### § 18 Löhne an im elterlichen Geschäft mitarbeitende unmündige Kinder (§ 36 Abs. 1 StG)
+###### § 18 Löhne an im elterlichen Geschäft mitarbeitende minderjährige Kinder (§ 36 Abs. 1 StG) \*
 
-<sup>1</sup> Die Löhne an unmündige, im elterlichen Geschäft oder Gewerbe mitarbeitende Kinder können als berufsmässig begründete Kosten abgezogen werden,
+<sup>1</sup> Die Löhne an minderjährige, im elterlichen Geschäft oder Gewerbe mitarbeitende Kinder können als berufsmässig begründete Kosten abgezogen werden, \*
 
 - a) wenn die Kinder die Volksschulpflicht erfüllt haben und
-- b) wenn nach dem Grad der Arbeitsfähigkeit des Betriebsinhabers oder der Betriebsinhaberin oder nach Art und Grösse des Betriebes die Arbeitskraft eines unmündigen Kindes notwendig ist und dadurch Löhne an fremde Arbeitnehmerinnen oder Arbeitnehmer eingespart werden.
+- b) \* wenn nach dem Grad der Arbeitsfähigkeit des Betriebsinhabers oder der Betriebsinhaberin oder nach Art und Grösse des Betriebes die Arbeitskraft eines minderjährigen Kindes notwendig ist und dadurch Löhne an fremde Arbeitnehmerinnen oder Arbeitnehmer eingespart werden.
 
 ###### § 19 Abschreibungen und Rückstellungen 1. Abschreibungen (§ 36 Abs. 2 lit. a bzw. § 69 lit. g StG)
 
@@ -130,7 +136,7 @@ beschliesst:
 
 <sup>2</sup> Soweit keine besonderen Umstände nachgewiesen werden, gelten die Richtlinien der Eidg. Steuerverwaltung für die Abschreibung des Anlagevermögens geschäftlicher Betriebe.
 
-<sup>3</sup> Steuerpflichtigen, welche in früheren Jahren infolge ungünstiger Geschäftsabschlüsse die zulässigen Abschreibungen nicht vornehmen konnten, ist die Nachholung dieser Abschreibungen im Rahmen des Zeitraumes, in dem die Verlustverrechnung möglich ist, gestattet.
+<sup>3</sup> Steuerpflichtigen, die in früheren Jahren infolge von Geschäftsverlusten die zulässigen Abschreibungen nicht vornehmen konnten, ist die Nachholung dieser Abschreibungen im Rahmen des Zeitraums, in dem die Verlustverrechnung möglich ist, gestattet. \*
 
 <sup>4</sup> Abschreibungen sind nur zulässig, soweit sie verbucht oder bei Fehlen einer nach kaufmännischer Art geführten Buchhaltung in besonderen Abschreibungstabellen ausgewiesen sind.
 
@@ -167,9 +173,11 @@ beschliesst:
 
 <sup>1</sup> Als Kosten für den Unterhalt von Liegenschaften gelten bloss die werterhaltenden Aufwendungen.
 
-<sup>2</sup> Als vernachlässigt gilt eine Liegenschaft, wenn die in grösseren Zeitabständen (15 und mehr Jahre) anfallenden Unterhaltsarbeiten unterblieben sind und erst durch die neue Eigentümerin oder den neuen Eigentümer ausgeführt werden.
+<sup>2</sup> … \*
 
-<sup>3</sup> Bei einer vernachlässigten Liegenschaft kann die neue Eigentümerin oder der neue Eigentümer innert 5 Jahren seit dem Erwerb nur die den Unterhaltskosten gleichgestellten Investitionskosten nach Massgabe von § 39 Abs. 2 des Gesetzes abziehen.
+<sup>3</sup> … \*
+
+<sup>4</sup> Die bundesrätliche Verordnung über den Abzug der Kosten von Liegenschaften des Privatvermögens bei der direkten Bundessteuer (Liegenschaftskostenverordnung) vom 24. August 1992[^6] ist mit Ausnahme von deren Art. 4 sinngemäss anwendbar. \*
 
 ###### § 25 Abzug bei Verpfründung (§ 40 lit. b StG)
 
@@ -193,19 +201,19 @@ beschliesst:
 
 <sup>2</sup> Erfüllen bei gemeinsamer elterlicher Sorge, aber getrennter Steuerpflicht beide Elternteile die Voraussetzungen von § 43 Abs. 2 des Gesetzes, wird der Tarif B demjenigen Elternteil gewährt, bei dem sich das Kind überwiegend aufhält.
 
-###### § 30 2. Alters- oder gesundheitsbedingte Geschäftsaufgabe (§ 44a StG; § 45 Abs. 1 lit. f StG) \*
+###### § 30 2. Liquidationsgewinne (§ 45 Abs. 1 lit. f StG) \*
 
-<sup>1</sup> Die Besteuerung eines Kapitalgewinns nach § 45 Abs. 1 lit. f des Gesetzes sowie der wiedereingebrachten Abschreibungen nach § 44a des Gesetzes setzt den lückenlosen Nachweis der Anlagekosten voraus. \*
+<sup>1</sup> Soweit das Steuergesetz und diese Verordnung keine abweichenden Bestimmungen enthalten, gilt wie bei der direkten Bundessteuer die LGBV. \*
 
-<sup>1<sup>bis</sup></sup> Als Anlagekosten im Sinne von Absatz 1 gelten die in der Bilanz oder in den Aufstellungen über Aktiven gemäss § 181 Abs. 2 des Gesetzes ausgewiesenen Anschaffungs- oder Gestehungskosten. \*
+<sup>1<sup>bis</sup></sup> … \*
 
-<sup>1<sup>ter</sup></sup> Gewinne aus der Realisierung von stillen Reserven auf Umlaufvermögen sowie Einkünfte aus der Auflösung von Rückstellungen gelten nicht als wiedereingebrachte Abschreibungen im Sinne von § 44a des Gesetzes. \*
+<sup>1<sup>ter</sup></sup> … \*
 
-<sup>2</sup> Als altersbedingt gilt die Aufgabe eines Unternehmens oder Geschäftsbetriebes, wenn die Betriebsinhaberin oder der Betriebsinhaber das 60. Altersjahr vollendet hat.
+<sup>2</sup> … \*
 
-<sup>3</sup> Als gesundheitsbedingt gilt die Aufgabe eines Unternehmens oder Geschäftsbetriebes, wenn die Betriebsinhaberin oder der Betriebsinhaber wegen erheblicher und dauernder Beeinträchtigung der Gesundheit nicht mehr in der Lage ist, die bisherige selbstständige Erwerbstätigkeit fortzuführen. Dies ist insbesondere dann der Fall, wenn mindestens eine halbe IV-Rente nach Massgabe des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959 (IVG)[^5] ausgerichtet wird.
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Besteuerung eines nach Ablauf eines Steueraufschubes erzielten Kapitalgewinns nach den §§ 44a bzw. 45 Abs. 1 lit. f des Gesetzes setzt voraus, dass im Zeitpunkt der Gewährung des Steueraufschubes eine alters- oder gesundheitsbedingte Geschäftsaufgabe vorlag bzw. eine solche während der Dauer des Steueraufschubes eintrat. \*
+<sup>4</sup> … \*
 
 ###### § 31 3. Jahressteuer bei Tod eines Eheteils (§ 45 Abs. 1 StG)
 
@@ -215,17 +223,15 @@ beschliesst:
 
 ## 1.3. Vermögenssteuer
 
-###### § 32 Bewertung der Fahrnis des Geschäftsvermögens (§ 48 StG)
-
-<sup>1</sup> Maschinen, Einrichtungen, Büromobiliar, Werkzeuge, Instrumente, Handwerks- und Feldgeräte usw. werden zu den Anschaffungskosten abzüglich der steuerlich zulässigen Abschreibungen bewertet. Bei Sofortabschreibungen gilt der Endwert und bei Ersatzbeschaffungen der steuerliche Restbuchwert.
+###### § 32 \* …
 
 ###### § 33 Bewertung der Wertpapiere (§ 50 StG)
 
-<sup>1</sup> Für Wertpapiere mit regelmässiger Kursnotierung oder bei Nachweis regelmässiger Verkäufe ist für den Stichtag 31.12. der durchschnittliche Kurswert im vorangegangenen Monat und für andere Stichtage der jeweils aktuelle Kurswert massgebend. Für andere Wertpapiere wird in der Regel auf die Wegleitung zur Bewertung von Wertpapieren ohne Kurswert für die Vermögenssteuer abgestellt.
+<sup>1</sup> Für Wertpapiere mit regelmässiger Kursnotierung oder bei Nachweis regelmässiger Verkäufe ist der jeweils aktuelle Kurswert massgebend. Für andere Wertpapiere wird in der Regel auf die Wegleitung zur Bewertung von Wertpapieren ohne Kurswert für die Vermögenssteuer abgestellt. \*
 
 ###### § 34 Zweitwohnung (§ 51 Abs. 3 StG)
 
-<sup>1</sup> Als Zweitwohnung gilt eine Wohnung, welche sich die steuerpflichtige Person hält, ohne dass darin eine andere Person Wohnsitz begründet hat.
+<sup>1</sup> Als Zweitwohnung gilt eine Wohnung, welche sich die steuerpflichtige Person ausserhalb ihres Wohnsitzes hält, ohne dass diese dauerhaft vermietet wird. \*
 
 <sup>2</sup> Bei der Bewertung eines als Zweitwohnung genutzten ausserkantonalen Grundstückes bildet der Repartitionswert den Verkehrswert.
 
@@ -323,7 +329,7 @@ beschliesst:
 
 <sup>1</sup> Bei einem Verpfründungsvertrag ist ein steuerbarer Vermögensanfall insoweit anzunehmen, als das der pfrundgebenden Person zugewendete Vermögen denjenigen Betrag übersteigt, mit dem die Leistung der pfrundgebenden Person dem Werte nach bei einer soliden Rentenanstalt in Gestalt einer Leibrente für die pfrundgebende Person erworben werden könnte.
 
-<sup>2</sup> Als «andere Zuwendung» gelten auch eine Kapitalzahlung kraft versicherungsvertraglicher Begünstigung, sofern die Berechtigung nicht aus einem Arbeitsverhältnis fliesst, sowie der Verzicht auf eine Nutzniessung.
+<sup>2</sup> Als «andere Zuwendung» gelten auch eine Kapitalzahlung kraft versicherungsvertraglicher Begünstigung, soweit sie nicht der Einkommenssteuer unterliegt, sowie der unentgeltliche Wegfall einer Nutzniessung oder eines Wohnrechts durch vorzeitige Aufhebung. \*
 
 <sup>3</sup> Beim unentgeltlichen Wegfall einer Nutzniessung bestimmt sich der Steuersatz analog § 148 Abs. 2 des Gesetzes.
 
@@ -371,11 +377,13 @@ beschliesst:
 
 # 5. Die Steuern der Gemeinden
 
-###### § 59 Wirtschaftliche Zugehörigkeit in mehreren aargauischen Gemeinden (§ 157 Abs. 1 StG)
+###### § 59 Zugehörigkeit in mehreren aargauischen Gemeinden (§ 157 Abs. 1 StG) \*
 
 <sup>1</sup> Bei natürlichen Personen mit Wohnsitz oder Sitz ausserhalb des Kantons, die in mehreren aargauischen Gemeinden auf Grund wirtschaftlicher Zugehörigkeit steuerpflichtig sind, wird eine Steuerausscheidung vorgenommen. Die Steuerausscheidung richtet sich sinngemäss nach den Grundsätzen des interkantonalen Doppelbesteuerungsrechts.
 
 <sup>2</sup> Die Hauptveranlagung erfolgt in der Gemeinde, in der sich am Ende der Steuerperiode oder der Steuerpflicht die Hauptteile der steuerbaren Werte befinden. Im Zweifelsfall bezeichnet das Kantonale Steueramt die Hauptveranlagungsgemeinde endgültig.
+
+<sup>3</sup> Eine Steuerpflicht auf Grund wirtschaftlicher Zugehörigkeit besteht für die gesamte Steuerperiode, wenn eine Person im Laufe des Jahres in einen anderen Kanton wegzieht und am Ende der Steuerperiode dort unbeschränkt steuerpflichtig ist. Zieht eine im Kanton Aargau beschränkt steuerpflichtige Person im Laufe des Jahres in eine andere aargauische Gemeinde zu und ist sie am Ende der Steuerperiode dort unbeschränkt steuerpflichtig, gilt § 157 Abs. 1 des Gesetzes. \*
 
 # 6. Vollzug und Verfahren
 
@@ -427,6 +435,10 @@ beschliesst:
 
 <sup>1</sup> Die Vorschriften des Gesetzes über Beginn und Ende des Fristenlaufes finden sinngemäss Anwendung auf die von einer Steuerbehörde angesetzten Fristen.
 
+###### § 66a \* Meldepflicht Dritter (§ 185 Abs. 1 lit. e StG)
+
+<sup>1</sup> Die Bescheinigungspflicht der Arbeitgeberinnen und Arbeitgeber richtet sich nach der bundesrätlichen Verordnung über die Bescheinigungspflichten bei Mitarbeiterbeteiligungen (Mitarbeiterbeteiligungsverordnung, MBV) vom 27. Juni 2012[^7] bei der direkten Bundessteuer.
+
 ###### § 67 Einspracherecht (§ 192 StG)
 
 <sup>1</sup> Wird die Einsprache von einer Vertreterin oder einem Vertreter eingereicht, ist eine Vollmacht beizubringen. Wird sie nicht eingereicht, ist der Vertreterin oder dem Vertreter unter gleichzeitiger Kenntnisgabe an die steuerpflichtige Person eine Frist zu deren Beibringung anzusetzen. \*
@@ -435,7 +447,7 @@ beschliesst:
 
 ###### § 68 Einspracheverfahren und -entscheid (§§ 194 und 195 StG)
 
-<sup>1</sup> Die Präsidentin oder der Präsident der Steuerkommission ordnet die für die sachgemässe Erledigung der Einsprachen erforderlichen Untersuchungen, Vorladungen und Aktenergänzungen an und sorgt für die beförderliche Erledigung der Einsprachen. Das Kantonale Steueramt führt das Einspracheverfahren in den ihm zugewiesenen Bereichen nach denselben Grundsätzen durch.
+<sup>1</sup> Das Gemeindesteueramt ordnet die für die sachgemässe Erledigung der Einsprachen erforderlichen Untersuchungen, Vorladungen und Aktenergänzungen an und sorgt für die beförderliche Erledigung der Einsprachen. Das Kantonale Steueramt führt das Einspracheverfahren in den ihm zugewiesenen Bereichen nach denselben Grundsätzen durch. \*
 
 <sup>2</sup> Die Präsidentin oder der Präsident ist für die Abfassung der von der Steuerkommission gefällten Einspracheentscheide verantwortlich und unterzeichnet zusammen mit der protokollführenden Person die Einspracheentscheide.
 
@@ -512,7 +524,7 @@ beschliesst:
 
 <sup>3</sup> Werden die Steuern bis zum Verfalltag nicht bezahlt, so sind die säumigen Steuerpflichtigen zu mahnen.
 
-<sup>4</sup> Bleibt die Mahnung erfolglos, ist für rechtskräftig veranlagte sowie für provisorische Steuern sofort Betreibung einzuleiten. Die Veranlagungsbehörde kann im Rahmen von Art. 79 Abs. 1 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889[^6] den Rechtsvorschlag beseitigen. \*
+<sup>4</sup> Bleibt die Mahnung erfolglos, ist für rechtskräftig veranlagte sowie für provisorische Steuern sofort Betreibung einzuleiten. Die Veranlagungsbehörde kann im Rahmen von Art. 79 Abs. 1 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889[^8] den Rechtsvorschlag beseitigen. \*
 
 ###### § 78 Provisorische Rechnung 1. Allgemeines (§ 225 StG)
 
@@ -554,21 +566,23 @@ beschliesst:
 
 <sup>2</sup> Eine Stundung darf in der Regel nicht länger als ein Jahr bewilligt werden.
 
-###### § 84 Erlass 1. Allgemeines (§ 230 StG)
+###### § 84 Erlass (§ 230 StG) \*
 
-<sup>1</sup> Der Erlass soll zu einer langfristigen und dauernden Sanierung der wirtschaftlichen Lage der steuerpflichtigen Person beitragen. Er hat dabei bestimmungsgemäss der steuerpflichtigen Person selbst und nicht ihren Gläubigerinnen oder Gläubigern zugute zu kommen.
+<sup>1</sup> … \*
 
-<sup>2</sup> Die Erlassbehörde berücksichtigt bei ihrem Entscheid die gesamten wirtschaftlichen Verhältnisse der steuerpflichtigen Person. Massgebend ist dabei in erster Linie die Situation im Zeitpunkt des Entscheides, daneben auch die Entwicklung seit der Veranlagung, auf die sich das Erlassbegehren bezieht, sowie die Aussichten für die Zukunft.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Behörde prüft überdies, ob für die steuerpflichtige Person Einschränkungen in der Lebenshaltung geboten und zumutbar sind oder gewesen wären. Einschränkungen gelten grundsätzlich als zumutbar, wenn die Auslagen die sich nach den Ansätzen für die Berechnung des betreibungsrechtlichen Existenzminimums (Art. 93 SchKG[^7]) ergebenden Lebenshaltungskosten übersteigen.
+<sup>3</sup> … \*
 
-###### § 85 2. Notlage (§ 230 StG)
+<sup>4</sup> Soweit das Steuergesetz und diese Verordnung keine abweichenden Bestimmungen enthalten, gilt mit Ausnahme der Art. 4–6, 19–22, 24, 25 und 28–30 die Verordnung des EFD über die Behandlung von Erlassgesuchen für die direkte Bundessteuer (Steuererlassverordnung) vom 19. Dezember 1994[^9]. \*
 
-<sup>1</sup> Eine Notlage liegt vor, wenn der ganze geschuldete Betrag in einem Missverhältnis zur finanziellen Leistungsfähigkeit der steuerpflichtigen Person steht, wie namentlich bei Einkommens- und Vermögenslosigkeit einer natürlichen Person. Bei natürlichen Personen ist ein Missverhältnis insbesondere dann gegeben, wenn die Gegenstand des Erlassgesuches bildende Schuld trotz Einschränkung der Lebenshaltungskosten auf das Existenzminimum in absehbarer Zeit nicht vollumfänglich beglichen werden kann.
+###### § 85 \* …
 
-###### § 86 3. Entscheid und Beschwerdeverfahren (§ 231 StG)
+###### § 86 \* …
 
-<sup>1</sup> Auf Erlassgesuche, die nach Zustellung des Zahlungsbefehls (Art. 38 Abs. 2 SchKG[^8]) eingereicht werden, tritt die Erlassbehörde nicht ein.
+###### § 86a \* Verfahren bei Zahlungserleichterungen, Erlass und Anständen im Bezugsverfahren
+
+<sup>1</sup> § 190 Abs. 2 des Gesetzes ist in Bezug auf die Vorladung nicht anwendbar.
 
 ###### § 87 Administrative Abschreibung (§ 230 StG)
 
@@ -586,7 +600,7 @@ beschliesst:
 
 ###### § 89 Verfahrenskosten (§ 246 Abs. 1 lit. f StG)
 
-<sup>1</sup> Die Verfahrenskosten für die Erstellung eines Strafbefehls richten sich nach § 15 Abs. 1 des Dekretes über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987[^9].
+<sup>1</sup> Die Verfahrenskosten für die Erstellung eines Strafbefehls richten sich nach § 15 Abs. 1 des Dekretes über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987[^10].
 
 ###### § 90 Steuerbetrugsverfahren (§ 255 Abs. 1 StG)
 
@@ -608,7 +622,7 @@ beschliesst:
 
 <sup>1</sup> § 263 Abs. 2–5 des Gesetzes sind nur anwendbar auf ausserordentliche Faktoren, die ausschliesslich wegen des Systemwechsels in die Bemessungslücke fallen. Ausserdem muss am 1. Januar 2001 eine Steuerpflicht im Kanton bestehen.
 
-<sup>2</sup> Ausserordentliche Einkünfte unterliegen einer Sonderjahressteuer, sofern in den Jahren 1999 und 2000 keine Jahressteuer gemäss § 34 des Steuergesetzes (Gesetz über die Steuern auf Einkommen, Vermögen, Grundstückgewinnen, Erbschaften und Schenkungen) vom 13. Dezember 1983[^10] vorgenommen wurde.
+<sup>2</sup> Ausserordentliche Einkünfte unterliegen einer Sonderjahressteuer, sofern in den Jahren 1999 und 2000 keine Jahressteuer gemäss § 34 des Steuergesetzes (Gesetz über die Steuern auf Einkommen, Vermögen, Grundstückgewinnen, Erbschaften und Schenkungen) vom 13. Dezember 1983[^11] vorgenommen wurde.
 
 <sup>3</sup> Im Rahmen von ausserordentlichen geschäftlichen Einkünften können, nebst den mit der Erzielung dieser Einkünfte unmittelbar zusammenhängenden Aufwendungen, auch geschäftliche Aufwendungen desselben Geschäftsjahres in Abzug gebracht werden, die ihrer Natur nach aussergewöhnlich sind.
 
@@ -646,10 +660,10 @@ beschliesst:
 
 <sup>2</sup> Mit dem Inkrafttreten dieser Verordnung sind aufgehoben:
 
-- a) die Verordnung zum Steuergesetz (StGV) vom 13. Juli 1984[^11];
-- b) die Verordnung über die steuerrechtliche Behandlung von Beiträgen an die berufliche Vorsorge (VBVSt) vom 10. September 1984[^12];
-- c) die Verordnung über die Pauschalierung der Berufskosten bei unselbstständiger Erwerbstätigkeit vom 17. August 1994[^13];
-- d) die Verordnung zum Aktiensteuergesetz (VAStG) vom 27. März 1972[^14].
+- a) die Verordnung zum Steuergesetz (StGV) vom 13. Juli 1984[^12];
+- b) die Verordnung über die steuerrechtliche Behandlung von Beiträgen an die berufliche Vorsorge (VBVSt) vom 10. September 1984[^13];
+- c) die Verordnung über die Pauschalierung der Berufskosten bei unselbstständiger Erwerbstätigkeit vom 17. August 1994[^14];
+- d) die Verordnung zum Aktiensteuergesetz (VAStG) vom 27. März 1972[^15].
 
 Aarau, 11. September 2000
 
@@ -687,6 +701,41 @@ Pfirter
 | 20.12.2006 | 01.01.2007 | § 77 Abs. 2 | geändert | 2007 S. 5 |
 | 20.12.2006 | 01.01.2007 | § 77 Abs. 4 | geändert | 2007 S. 5 |
 | 20.12.2006 | 01.01.2007 | § 79 Abs. 2 | geändert | 2007 S. 5 |
+| 30.05.2012 | 01.01.2013 | § 18 | Titel geändert | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 18 Abs. 1 | geändert | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 18 Abs. 1, lit. b) | geändert | 2012/6-07 |
+| 21.11.2012 | 01.01.2013 | § 4 | Titel geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 4 Abs. 2 | eingefügt | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 7 | Titel geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 7 Abs. 2 | geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 11a | eingefügt | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 19 Abs. 3 | geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 24 Abs. 2 | aufgehoben | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 24 Abs. 3 | aufgehoben | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 24 Abs. 4 | eingefügt | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 30 | Titel geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 30 Abs. 1 | geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 30 Abs. 1<sup>bis</sup> | aufgehoben | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 30 Abs. 1<sup>ter</sup> | aufgehoben | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 30 Abs. 2 | aufgehoben | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 30 Abs. 3 | aufgehoben | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 30 Abs. 4 | aufgehoben | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 32 | aufgehoben | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 33 Abs. 1 | geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 34 Abs. 1 | geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 50 Abs. 2 | geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 59 | Titel geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 59 Abs. 3 | eingefügt | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 66a | eingefügt | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 68 Abs. 1 | geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 84 | Titel geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 84 Abs. 1 | aufgehoben | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 84 Abs. 2 | aufgehoben | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 84 Abs. 3 | aufgehoben | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 84 Abs. 4 | eingefügt | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 85 | aufgehoben | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 86 | aufgehoben | 2012/7-37 |
+| 21.11.2012 | 01.01.2013 | § 86a | eingefügt | 2012/7-37 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -694,34 +743,70 @@ Pfirter
 |---|---|---|---|---|
 | Erlass | 11.09.2000 | 01.01.2001 | Erstfassung | 2000 S. 162 |
 | § 1 Abs. 2 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
+| § 4 | 21.11.2012 | 01.01.2013 | Titel geändert | 2012/7-37 |
+| § 4 Abs. 2 | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
+| § 7 | 21.11.2012 | 01.01.2013 | Titel geändert | 2012/7-37 |
+| § 7 Abs. 2 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
+| § 11a | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
+| § 18 | 30.05.2012 | 01.01.2013 | Titel geändert | 2012/6-07 |
+| § 18 Abs. 1 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 18 Abs. 1, lit. b) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 19 Abs. 3 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
+| § 24 Abs. 2 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
+| § 24 Abs. 3 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
+| § 24 Abs. 4 | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
 | § 27 | 20.12.2006 | 01.01.2007 | totalrevidiert | 2007 S. 5 |
 | § 30 | 20.12.2006 | 01.01.2007 | Titel geändert | 2007 S. 5 |
+| § 30 | 21.11.2012 | 01.01.2013 | Titel geändert | 2012/7-37 |
 | § 30 Abs. 1 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
+| § 30 Abs. 1 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
 | § 30 Abs. 1<sup>bis</sup> | 20.12.2006 | 01.01.2007 | eingefügt | 2007 S. 5 |
+| § 30 Abs. 1<sup>bis</sup> | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
 | § 30 Abs. 1<sup>ter</sup> | 20.12.2006 | 01.01.2007 | eingefügt | 2007 S. 5 |
+| § 30 Abs. 1<sup>ter</sup> | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
+| § 30 Abs. 2 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
+| § 30 Abs. 3 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
 | § 30 Abs. 4 | 20.12.2006 | 01.01.2007 | eingefügt | 2007 S. 5 |
+| § 30 Abs. 4 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
 | § 31 Abs. 1 | 20.12.2006 | 01.01.2007 | aufgehoben | 2007 S. 5 |
+| § 32 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
+| § 33 Abs. 1 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
+| § 34 Abs. 1 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
 | § 39 | 20.12.2006 | 01.01.2007 | aufgehoben | 2007 S. 5 |
 | § 42 | 20.12.2006 | 01.01.2007 | aufgehoben | 2007 S. 5 |
+| § 50 Abs. 2 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
 | § 51 | 20.12.2006 | 01.01.2007 | totalrevidiert | 2007 S. 5 |
+| § 59 | 21.11.2012 | 01.01.2013 | Titel geändert | 2012/7-37 |
+| § 59 Abs. 3 | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
 | § 61 Abs. 4 | 20.12.2006 | 01.01.2007 | eingefügt | 2007 S. 5 |
 | § 62 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 423 |
+| § 66a | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
 | § 67 Abs. 1 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
+| § 68 Abs. 1 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
 | § 77 Abs. 2 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
 | § 77 Abs. 4 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
 | § 79 Abs. 2 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
+| § 84 | 21.11.2012 | 01.01.2013 | Titel geändert | 2012/7-37 |
+| § 84 Abs. 1 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
+| § 84 Abs. 2 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
+| § 84 Abs. 3 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
+| § 84 Abs. 4 | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
+| § 85 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
+| § 86 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
+| § 86a | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
 
 [^1]: SAR 651.100
 [^2]: SAR 661.110
 [^3]: SR 642.123
-[^4]: Verordnung über den Abzug von Berufskosten der unselbstständigen Erwerbstätigkeit bei der direkten Bundessteuer vom 10. Februar 1993, in der jeweils aktuellen Fassung (SR 642.118.1)
-[^5]: SR 831.20
-[^6]: SR 281.1
-[^7]: SR 281.1
+[^4]: SR 642.114
+[^5]: Verordnung über den Abzug von Berufskosten der unselbstständigen Erwerbstätigkeit bei der direkten Bundessteuer vom 10. Februar 1993, in der jeweils aktuellen Fassung (SR 642.118.1)
+[^6]: SR 642.116
+[^7]: SR 642.115.325.1
 [^8]: SR 281.1
-[^9]: SAR 221.150
-[^10]: AGS Bd. 11 S. 225; Bd. 12 S. 653; Bd. 13 S. 242; Bd. 14 S. 111, 113, 664, 666
-[^11]: AGS Bd. 11 309; Bd. 12 S. 669, 755; Bd. 14 S. 693; AGS 1996 S. 373
-[^12]: AGS Bd. 11 S. 373, 608
-[^13]: AGS Bd. 14 S. 653; 1998 S. 359
-[^14]: AGS Bd. 8 S. 108, 709, 737; Bd. 10 S. 6, 712; Bd. 11 S. 333; Bd. 12 S. 705; Bd. 13 S. 413
+[^9]: SR 642.121
+[^10]: SAR 221.150
+[^11]: AGS Bd. 11 S. 225; Bd. 12 S. 653; Bd. 13 S. 242; Bd. 14 S. 111, 113, 664, 666
+[^12]: AGS Bd. 11 309; Bd. 12 S. 669, 755; Bd. 14 S. 693; AGS 1996 S. 373
+[^13]: AGS Bd. 11 S. 373, 608
+[^14]: AGS Bd. 14 S. 653; 1998 S. 359
+[^15]: AGS Bd. 8 S. 108, 709, 737; Bd. 10 S. 6, 712; Bd. 11 S. 333; Bd. 12 S. 705; Bd. 13 S. 413
