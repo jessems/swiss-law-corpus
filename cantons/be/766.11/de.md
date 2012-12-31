@@ -3,191 +3,198 @@ jurisdiction: "BE"
 number: "766.11"
 title: "Kantonale Rohrleitungsverordnung"
 lang: "de"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/106175/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/106182/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20215"
 format: "pdf"
 ---
 
+1
+
 766.11
-14. Oktober 1998
 
 Kantonale Rohrleitungsverordnung (KRLV)
+vom 24.10.2012 (Stand 01.01.2013)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 52 Absatz 3 des Bundesgesetzes vom 4. Oktober 1963 über Rohrleitungsanlagen zur
-Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe (Rohrleitungsgesetz) [SR 746.1] und
-gestützt auf Artikel 72 Absatz 1 der eidgenössischen Rohrleitungsverordnung vom 11. September 1968
-[SR 746.11],
+gestützt auf Artikel 42 Absatz 1 und Art. 52 Absatz 3 des Bundesgesetzes vom
+4. Oktober 1963 über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe (Rohrleitungsgesetz, RLG)1), auf Artikel 28 der
+eidgenössischen Rohrleitungsverordnung vom 2. Februar 2000 (RLV) 2) und auf
+Artikel 5 Absatz 3 der Verordnung des Bundes vom 4. April 2007 über Sicherheitsvorschriften für Rohrleitungsanlagen (RLSV)3),
 auf Antrag der Bau-, Verkehrs- und Energiedirektion,
 beschliesst:
-I. Allgemeine Bestimmungen
+
+1 Allgemeines
 Art. 1
-Geltungsbereich
-Diese Verordnung regelt die Aufgaben, die vom Bund durch die Rohrleitungsgesetzgebung dem Kanton
-zugewiesen sind, namentlich die Aufsicht und das Bewilligungsverfahren für den Bau und Betrieb von
-Rohrleitungsanlagen, die unter der Aufsicht der Kantone stehen.
+Gegenstand
+1
+Diese Verordnung regelt den Vollzug der Rohrleitungsgesetzgebung des Bundes, soweit er dem Kanton übertragen ist.
 Art. 2
-Ergänzendes Recht
-Sofern diese Verordnung nichts anderes regelt, kommen die Bestimmungen der
-Rohrleitungsgesetzgebung des Bundes zur Anwendung.
+Zuständigkeit
+1
+Das Amt für Umweltkoordination und Energie ist zuständig für sämtliche Aufgaben und hat sämtliche Befugnisse, die nach der Rohrleitungsgesetzgebung
+dem Kanton übertragen sind, sofern nachfolgend nicht eine andere Stelle als
+zuständig bezeichnet wird.
+2
+
+Es nimmt Stellung in den Plangenehmigungsverfahren des Bundes.
+
+3
+
+Es kann für technische Prüfungen und Aufsichtsaufgaben qualifizierte Dritte
+beiziehen.
 Art. 3
-Regeln der Technik
-1 Die Rohrleitungsanlagen sind nach den anerkannten Regeln der Technik auszuführen.
-2 Als Regeln der Technik im Sinne der Rohrleitungsgesetzgebung gelten insbesondere die Anforderungen
+Alarmstelle
+1
+Kantonale Alarmstelle gemäss Artikel 32 Absatz 2 RLG ist die Kantonspolizei.
 
-und Rechenmethoden der gültigen Normen, Richtlinien und Empfehlungen der Fachstellen und der
-Schweizerischen Fachverbände.
-II. Zuständigkeiten
+1)
+
+SR 746.1
+SR 746.11
+3)
+SR 746.12
+* Änderungstabellen am Schluss des Erlasses
+12-98
+2)
+
+766.11
+
+2
+
+2 Baubewilligung
 Art. 4
-Regierungsrat
-Der Regierungsrat ist zuständig für Einwendungen gegen Konzessionsgesuche nach Artikel 2 ff. des
-Rohrleitungsgesetzes [SR 746.1] (Art. 6 Abs. 3 des Rohrleitungsgesetzes).
+Bewilligungsbehörde
+1
+Die Zuständigkeit für die Erteilung von Baubewilligungen für Rohrleitungsanlagen mit einem Betriebsdruck bis und mit 1 bar richtet sich nach der Baugesetzgebung.
+2
+
+Für die Erteilung von Baubewilligungen für alle übrigen Rohrleitungsanlagen,
+die in die Zuständigkeit des Kantons fallen, ist das Amt für Umweltkoordination
+und Energie zuständig.
 Art. 5
-Amt für Umweltkoordination und Energie [Fassung vom 26. 10. 2005]
-1 Das Amt für Umweltkoordination und Energie [Fassung vom 26. 10. 2005]
+Verfahren
+1
+Das Baubewilligungsverfahren richtet sich nach der Baugesetzgebung und
+den nachfolgenden Bestimmungen.
+2
 
--
+Ist das Amt für Umweltkoordination und Energie zuständig, ist das Gesuch direkt diesem Amt einzureichen. Es lädt die Gemeinde zur Stellungnahme ein.
+3
 
-führt das Planauflage- und Einspracheverfahren nach Artikel 22 des Rohrleitungsgesetzes [SR
-746.1] durch,
+Die Bewilligungsbehörde kann die Form und den Inhalt der Gesuchsunterlagen festlegen.
+4
 
--
+Ergänzend zu Artikel 16 des Dekretes vom 22. März 1994 über das Baubewilligungsverfahren (BewD)1) gelten die Vorschriften der RLV über die Aussteckung.
 
-ist zuständige Stelle für das Einreichen von Einsprachen nach Artikel 33 Absatz 1 der
-eidgenössischen Rohrleitungsverordnung [SR 746.11],
-
--
-
-ist Bewilligungsbehörde nach Artikel 42 des Rohrleitungsgesetzes für den Bau und Betrieb von
-Rohrleitungsanlagen, die unter der Aufsicht der Kantone stehen,
-
--
-
-ist bei Bauvorhaben Dritter Bewilligungsbehörde nach Artikel 74 der eidgenössischen
-Rohrleitungsverordnung,
-
--
-
-macht der Aufsichtsbehörde des Bundes Mitteilung nach Artikel 8 der eidgenössischen
-Rohrleitungsverordnung,
-
--
-
-ist Aufsichtsbehörde von Rohrleitungsanlagen, die nach Artikel 72 ff. der eidgenössischen
-Rohrleitungsverordnung unter der Aufsicht des Kantons stehen oder die altrechtlich bewilligt
-worden waren.
-
-2 Artikel 7 bleibt vorbehalten.
-
+3 Betriebsbewilligung
 Art. 6
-Amt für Berner
-Wirtschaft [Fassung vom 26. 2. 2003]
-Das Amt für Berner Wirtschaft [Fassung vom 26. 2. 2003] ist zuständig für die Aufsicht über die vom Gesetz
-ausgenommenen Rohrleitungsanlagen nach Artikel 6 Absatz 1 der eidgenössischen
-Rohrleitungsverordnung [SR 746.11].
+Grundsatz
+1
+Für Gasleitungen bis und mit 1 bar kann den Energieversorgungsunternehmen eine generelle Betriebsbewilligung erteilt werden.
+2
+
+Alle übrigen Rohrleitungsanlagen benötigen eine auf die konkrete Anlage bezogene Betriebsbewilligung.
 Art. 7
-Delegation
-1 Das Amt für Umweltkoordination und Energie [Fassung vom 26. 10. 2005] kann die
+Verfahren
+1
+Das Amt für Umweltkoordination und Energie kann die Form und den Inhalt
+der Gesuchsunterlagen festlegen.
+2
 
-Bewilligungskompetenz für den Bau und den Betrieb sowie die technische Aufsicht von
-Rohrleitungsanlagen mit einem Betriebsdruck von bis zu einem bar an Gaswerkbetriebe übertragen.
-2 Das Amt für Umweltkoordination und Energie [Fassung vom 26. 10. 2005] kann in Anwendung von Artikel
+Vor der Erteilung der Betriebsbewilligung ordnet es eine Abnahmeprüfung der
+Anlage oder eine Sicherheitsbeurteilung beim Energieversorgungsunternehmen an.
+1)
 
-72 Absätze 2 und 3 der eidgenössischen Rohrleitungsverordnung [SR 746.11] mittels Vereinbarung die
-technische Aufsicht übertragen,
-a
+BSG 725.1
 
-für Rohrleitungsanlagen mit einem Betriebsdruck (Berechnungsdruck) über fünf bar an das
-Eidgenössische Rohrleitungsinspektorat,
+3
 
-b
+766.11
 
-für Rohrleitungsanlagen mit einem Betriebsdruck (Berechnungsdruck) bis zu fünf bar an das
-Technische Inspektorat des Schweizerischen Gasfaches (TISG) des Schweizerischen Vereins
-des Gas- und Wasserfaches (SVGW).
+3
 
+Im Übrigen richtet sich das Verfahren nach dem Gesetz vom 23. Mai 1989
+über die Verwaltungsrechtspflege (VRPG)2).
 Art. 8
-Kantonale Alarmstelle
-Kantonale Alarmstelle nach Artikel 32 Absatz 2 des Rohrleitungsgesetzes [SR 746.1] ist der Stützpunkt
-Bern der Kantonspolizei Bern.
-III. Bau und Betrieb von Rohrleitungen unter der Aufsicht der Kantone
+Bedingungen und Auflagen
+1
+Die Betriebsbewilligung kann mit Auflagen und Bedingungen verbunden und
+befristet werden.
+2
+
+Das Amt für Umweltkoordination und Energie kann regelmässige Betriebsinspektionen und Sicherheitsprüfungen anordnen.
 Art. 9
-Allgemeines
-1 Der Bau und der Betrieb von Rohrleitungsanlagen, die unter der Aufsicht der Kantone stehen (Art. 42
+Entzug der Bewilligung
+1
+Fällt eine Bewilligungsvoraussetzung dahin, kann das Amt für Umweltkoordination und Energie die Betriebsbewilligung entziehen und die Einstellung des
+Betriebs anordnen.
 
-des Rohrleitungsgesetzes [SR 746.1]), bedürfen einer Bewilligung.
-2 Die Gesuche sind zu bewilligen, wenn sie den Bestimmungen der bundesrechtlichen
-
-Rohrleitungsgesetzgebung und den andern im Bewilligungsverfahren zu prüfenden Vorschriften
-entsprechen.
-3 Verfügungen betreffend den Bau und den Betrieb von Rohrleitungsanlagen können bei der Bau-,
-
-Verkehrs- und Energiedirektion angefochten werden.
-4 Im Übrigen richtet sich das Bewilligungsverfahren nach den Bestimmungen des Koordinationsgesetzes
-
-[BSG 724.1] und des Verwaltungsrechtspflegegesetzes.
-
+4 Übergangs- und Schlussbestimmungen
 Art. 10
-Bewilligungsverfahren für den Bau
-1 Gesuche für den Bau von Rohrleitungsanlagen sind bei der Bewilligungsbehörde einzureichen. Die
-
-Artikel 24 bis 29 der eidgenössischen Rohrleitungsverordnung [SR 746.11] für die Aussteckung und die
-Gesuchsunterlagen kommen sinngemäss zur Anwendung. Die Bewilligungsbehörde kann die Form der
-Gesuchsunterlagen festlegen.
-2 Gesuche für den Bau von Rohrleitungsanlagen sind einmal im Amtsblatt und im amtlichen Anzeiger
-
-bekannt zu machen. [Fassung vom 25. 8. 2010]
-3 Die öffentliche Bekanntmachung kann durch eine persönliche Anzeige der Bewilligungsbehörde ersetzt
-
-werden, wenn nur wenige Einspracheberechtigte vorhanden sind.
-
-4 Im Übrigen richtet sich das Bewilligungsverfahren sinngemäss nach den Bestimmungen des Dekretes
-
-über das Baubewilligungsverfahren [BSG 725.1].
-Art. 11
-Betriebsbewilligung
-1 Gesuche für den Betrieb von Rohrleitungsanlagen sind bei der Bewilligungsbehörde einzureichen.
-
-Artikel 45 der eidgenössischen Rohrleitungsverordnung [SR 746.11] kommt sinngemäss zur Anwendung.
-2 Betriebsbewilligungen werden höchstens auf 50 Jahre erteilt.
-3 Vor Inbetriebnahme der Anlagen führt das Amt für Umweltkoordination und Energie [Fassung vom 26. 10.
-
-2005] oder eine von ihm bezeichnete Stelle eine Abnahmeprüfung durch.
-
-Art. 12
-Verlängerungsgesuche
-Gesuche um Verlängerung von Betriebsbewilligungen sind mindestens 6 Monate vor deren Ablauf
-einzureichen.
-IV. Übergangs- und Schlussbestimmungen
-Art. 13
 Übergangsbestimmung
-Diese Verordnung ist auf alle hängigen Verfahren anwendbar.
-Art. 14
-Aufhebung bisherigen Rechts
-Der Beschluss des Regierungsrates vom 13. August 1965 betreffend Rohrleitungsanlagen zur
-Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe, Anlagen kantonaler Aufsicht wird
-aufgehoben.
-Art. 15
-Änderung bisherigen Rechts
-Die Gebührenverordnung vom 22. Februar 1995 [BSG 154.21] wird wie folgt geändert:
-Art. 16
-Inkraftsetzung
-Diese Verordnung tritt fünf Tage nach der Veröffentlichung in der Bernischen Amtlichen
-Gesetzessammlung (BAG) in Kraft. [28. 12. 1998]
-Bern, 14. Oktober 1998
-Im Namen des Regierungsrates
-Der Präsident: Annoni
-Der Staatsschreiber: Nuspliger
-Anhang
-14.10.1998 V
-BAG 98–74, in Kraft am 28. 12. 1998
-Änderungen
-26.2.2003 V
-über die Organisation und die Aufgaben der Volkswirtschaftsdirektion, BAG 03–31 (II.), in Kraft am 1. 5.
-2003
-26.10.2005 V
-über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 05–129 (II.), in
-Kraft am 1. 1. 2006
-25.8.2010 V
+1
+Die den Energieversorgungsunternehmen erteilten generellen Baubewilligungen gelten ab Inkrafttreten dieser Verordnung nicht mehr für den Bau von neuen und die Änderung von bestehenden Rohrleitungsanlagen.
+2
 
-Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
+Sie gelten weiter für die bei Inkrafttreten dieser Verordnung bereits erstellten
+oder sich im Bau befindenden Rohrleitungsanlagen.
+Art. 11
+Aufhebung eines Erlasses
+1
+Die kantonale Rohrleitungsverordnung vom 14. Oktober 1998 (KRLV) wird
+aufgehoben (BSG 766.11).
+Art. 12
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Januar 2013 in Kraft.
+
+Bern, 24. Oktober 2012
+
+2)
+
+BSG 155.21
+
+Im Namen des Regierungsrates
+Der Präsident: Rickenbacher
+Der Staatsschreiber: Nuspliger
+
+766.11
+
+4
+
+Änderungstabelle - nach Beschluss
+Beschluss
+24.10.2012
+
+Inkrafttreten
+01.01.2013
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+12-98
+
+5
+
+766.11
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+24.10.2012
+
+Inkrafttreten
+01.01.2013
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+12-98
