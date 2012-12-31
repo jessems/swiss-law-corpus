@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/692"
 title: "Ordinanza 5 del 28 settembre 2007 concernente la legge sul lavoro (Ordinanza sulla protezione dei giovani lavoratori, OLL 5)"
 short: "OLL 5"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/692/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-692-20080101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/692/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-692-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la legge sul lavoro
 822.115
 
 (Ordinanza sulla protezione dei giovani lavoratori, OLL 5)
-del 28 settembre 2007 (Stato 1° gennaio 2008)
+del 28 settembre 2007 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 40 della legge del 13 marzo 19641 sul lavoro (LL),
@@ -73,19 +73,17 @@ Lavori pericolosi
 
 zioni nelle quali vengono eseguiti possono pregiudicare la salute, l’educazione, la
 formazione e la sicurezza dei giovani come anche il loro sviluppo psicofisico.
-3 Il
+3 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)3
 
-Dipartimento federale dell’economia (DFE) stabilisce quali lavori, in base
-all’esperienza e allo stato della tecnica, sono da considerare pericolosi. In quest’ambito tiene conto del fatto che i giovani, a causa della scarsa esperienza o formazione,
-non hanno una consapevolezza dei pericoli e una capacità di proteggersi da essi pari
-a quelle degli adulti.
+stabilisce quali lavori, in base all’esperienza e allo stato della tecnica, sono da considerare pericolosi. In quest’ambito tiene conto del fatto che i giovani, a causa della
+scarsa esperienza o formazione, non hanno una consapevolezza dei pericoli e una
+capacità di proteggersi da essi pari a quelle degli adulti.
+4 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)4 può,
 
-4 L’Ufficio federale della formazione e della tecnologia (UFFT) può, d’intesa con la
-
-Segreteria di Stato dell’economia (SECO), prevedere, segnatamente con ordinanze
-sulla formazione, deroghe per i giovani di età superiore ai 16 anni se ciò è necessario
-al raggiungimento degli obiettivi della formazione professionale di base o alla frequentazione di corsi riconosciuti dall’autorità. Esso stabilisce le misure necessarie in
-materia di sicurezza del lavoro e di protezione della salute.
+d’intesa con la Segreteria di Stato dell’economia (SECO), prevedere, segnatamente
+con ordinanze sulla formazione, deroghe per i giovani di età superiore ai 16 anni se
+ciò è necessario al raggiungimento degli obiettivi della formazione professionale di
+base o alla frequentazione di corsi riconosciuti dall’autorità. Esso stabilisce le misure necessarie in materia di sicurezza del lavoro e di protezione della salute.
 5 La SECO può inoltre accordare autorizzazioni eccezionali (permessi individuali) se
 
 ciò è necessario al raggiungimento degli obiettivi della formazione professionale di
@@ -101,30 +99,41 @@ ristoranti e caffè
 menti quali locali notturni, dancing, discoteche e bar.
 2 È vietato l’impiego di giovani di età inferiore ai 16 anni per il servizio dei clienti in
 
-alberghi, ristoranti e caffé. L’occupazione può tuttavia essere autorizzata nell’ambito
+alberghi, ristoranti e caffè. L’occupazione può tuttavia essere autorizzata nell’ambito
 di una formazione professionale di base o di programmi organizzati, a scopo di
 orientamento professionale, dalle imprese, dalle organizzazioni del mondo del
 lavoro con responsabilità in materia di formazione e di esame, da enti incaricati
-dell’orientamento professionale o da enti responsabili di attività giovanili extrascolastiche, conformemente alla legge federale del 6 ottobre 19893 per la promozione
+dell’orientamento professionale o da enti responsabili di attività giovanili extrascolastiche, conformemente alla legge federale del 6 ottobre 19895 per la promozione
 delle attività giovanili extrascolastiche.
+
+3
+
+4
+
+5
+
+2
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+RS 446.1
+
+O sulla protezione dei giovani lavoratori
+
 Art. 6
+
+822.115
 
 Lavoro nelle sale da cinema, nei circhi e nelle aziende di spettacolo
 (art. 29 cpv. 3 LL)
 
 È vietato l’impiego di giovani di età inferiore ai 16 anni nelle sale da cinema, nei
 circhi e nelle aziende di spettacolo. È fatto salvo l’articolo 7.
-3
-
-2
-
-RS 446.1
-
-O sulla protezione dei giovani lavoratori
-
 Art. 7
-
-822.115
 
 Manifestazioni culturali, artistiche, sportive e pubblicitarie
 (art. 30 cpv. 2 lett. b LL)
@@ -153,7 +162,7 @@ I giovani di età superiore ai 13 anni possono essere impiegati segnatamente nel
 aziende, di organizzazioni del mondo del lavoro con responsabilità in materia di
 formazione e di esame, di enti incaricati dell’orientamento professionale o di enti
 responsabili di attività giovanili extrascolastiche, conformemente alla legge federale
-del 6 ottobre 19894 per la promozione delle attività giovanili extrascolastiche.
+del 6 ottobre 19896 per la promozione delle attività giovanili extrascolastiche.
 
 Sezione 3:
 Occupazione di giovani di età inferiore ai 15 anni prosciolti
@@ -164,9 +173,7 @@ Art. 9
 1 Se il diritto cantonale prevede il proscioglimento dall’obbligo scolastico prima del
 
 quindicesimo anno d’età o l’esclusione provvisoria dalle lezioni, l’autorità cantonale
-può autorizzare nel singolo caso l’occupazione regolare di giovani che hanno compiuto i 14 anni nell’ambito della formazione professionale di base o di un programma di promozione delle attività giovanili extrascolastiche.
-
-4
+può autorizzare nel singolo caso l’occupazione regolare di giovani che hanno com6
 
 RS 446.1
 
@@ -176,6 +183,7 @@ RS 446.1
 
 Tutela dei lavoratori
 
+piuto i 14 anni nell’ambito della formazione professionale di base o di un programma di promozione delle attività giovanili extrascolastiche.
 2 L’autorità cantonale può accordare un’autorizzazione soltanto se un certificato
 
 medico attesta che lo stato di salute del giovane gli consente di esercitare un’occupazione regolare prima del compimento dei 15 anni e che la prevista attività non
@@ -233,7 +241,6 @@ c.
 l’occupazione notturna non pregiudica la frequenza della scuola professionale.
 
 2 Se nell’azienda l’inizio del lavoro diurno è fissato alle ore 05.00, questo orario vale
-
 anche per i giovani come lavoro diurno.
 
 4
@@ -271,14 +278,13 @@ c.
 
 l’occupazione domenicale non pregiudica la frequenza della scuola professionale.
 
-2 Nei rami e per il numero di domeniche fissati dal DFE conformemente all’artico-
+2 Nei rami e per il numero di domeniche fissati dal DEFR conformemente all’artico-
 
 lo 14 l’occupazione domenicale di giovani di età superiore ai 16 anni può essere
 autorizzata anche al di fuori dell’ambito della formazione professionale di base.
-3 Per i rami fissati dal DFE conformemente all’articolo 14 lettera a l’occupazione di
-
-giovani prosciolti dalla scolarità obbligatoria può essere autorizzata una domenica su
-due.
+3 Per i rami fissati dal DEFR conformemente all’articolo 14 lettera a l’occupazione
+di giovani prosciolti dalla scolarità obbligatoria può essere autorizzata una domenica
+su due.
 4 Il
 
 lavoro domenicale regolare o periodico è soggetto all’autorizzazione della
@@ -291,7 +297,7 @@ domenicale nell’ambito della formazione professionale di base
 (art. 31 cpv. 4 LL)
 
 Tenendo conto delle condizioni previste dagli articoli 12 capoverso 1 e 13 capoverso
-1 il DFE stabilisce, dopo aver consultato le parti sociali:
+1 il DEFR stabilisce, dopo aver consultato le parti sociali:
 a.
 
 per quali formazioni professionali di base non è necessario richiedere
@@ -319,7 +325,7 @@ Tutela dei lavoratori
 2 Le
 
 aziende delle regioni turistiche di cui all’articolo 25 dell’ordinanza 2 del
-10 maggio 20005 concernente la legge sul lavoro possono impiegare giovani al di
+10 maggio 20007 concernente la legge sul lavoro possono impiegare giovani al di
 fuori dell’ambito della formazione professionale durante 26 domeniche per anno
 civile. Le domeniche possono essere ripartite in modo irregolare sull’arco dell’anno.
 Art. 16
@@ -350,7 +356,7 @@ Sezione 5: Certificato medico
 (art. 29 cpv. 4 LL)
 
 Art. 18
-1 Il DFE, sentito il parere della Commissione federale del lavoro, può indicare i
+1 Il DEFR, sentito il parere della Commissione federale del lavoro, può indicare i
 
 lavori che possono essere svolti dai giovani soltanto su presentazione di un certificato medico. Tale certificato deve attestare che il giovane è idoneo, con o senza
 riserve, a svolgere il lavoro previsto.
@@ -358,7 +364,7 @@ riserve, a svolgere il lavoro previsto.
 
 esami medici.
 
-5
+7
 
 6
 
@@ -392,16 +398,16 @@ Commissione federale del lavoro
 La Commissione federale del lavoro riesamina ogni 5 anni l’ordinanza dipartimentale di cui all’articolo 4 capoverso 3 ed emana raccomandazioni in proposito.
 Art. 21
 
-Collaborazione tra la SECO, l’UFFT e la SUVA
+Collaborazione tra la SECO, la SEFRI e la SUVA
 
-1 La SECO, l’UFFT e l’Istituto nazionale svizzero di assicurazione contro gli infor-
+1 La SECO, la SEFRI e l’Istituto nazionale svizzero di assicurazione contro gli
 
-tuni (SUVA) collaborano per tutte le questioni relative alla protezione della salute e
-della sicurezza dei giovani in formazione.
-2 L’UFFT consulta la SECO per l’elaborazione di ordinanze sulla formazione e di
+infortuni (SUVA) collaborano per tutte le questioni relative alla protezione della
+salute e della sicurezza dei giovani in formazione.
+2 La SEFRI consulta la SECO per l’elaborazione di ordinanze sulla formazione e di
 
 piani di formazione.
-3 La SECO consulta l’UFFT per l’elaborazione delle ordinanze di cui agli articoli 4
+3 La SECO consulta la SEFRI per l’elaborazione delle ordinanze di cui agli articoli 4
 
 capoverso 3 e 14.
 
@@ -410,22 +416,7 @@ Art. 22
 
 Abrogazione del diritto vigente
 
-L’ordinanza 1 del 10 maggio 20006 concernente la legge sul lavoro è modificata
-come segue:
-Art. 3 e 6 cpv. 2
-Abrogati
-6
-
-RS 822.111
-
-7
-
-822.115
-
-Tutela dei lavoratori
-
-Capitolo 4 (art. 47–59)
-Abrogato
+...8
 Art. 23
 
 Entrata in vigore
@@ -433,3 +424,13 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
 8
+
+Le mod. possono essere consultate alla RU 2007 4959.
+
+7
+
+822.115
+
+8
+
+Tutela dei lavoratori

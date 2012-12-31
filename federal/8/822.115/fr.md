@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/692"
 title: "Ordonnance 5 du 28 septembre 2007 relative à la loi sur le travail (Ordonnance sur la protection des jeunes travailleurs, OLT 5)"
 short: "OLT 5"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/692/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-692-20080101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/692/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-692-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi sur le travail
 822.115
 
 (Ordonnance sur la protection des jeunes travailleurs, OLT 5)
-du 28 septembre 2007 (Etat le 1er janvier 2008)
+du 28 septembre 2007 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 40 de la loi fédérale du 13 mars 1964 sur le travail (LTr)1,
@@ -77,14 +77,14 @@ Travaux dangereux
 
 conditions dans lesquelles ils s’exercent, sont susceptibles de nuire à la santé, à la
 formation, à la sécurité des jeunes ou à leur développement physique et psychique.
-3 Le Département fédéral de l’économie (DFE) fixe les travaux qui, par expérience
+3 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)3
 
-et en l’état actuel de la technique, doivent être considérés comme dangereux. Il tient
-compte pour cela du fait que les jeunes, en raison de leur manque d’expérience ou de
-formation, n’ont pas une conscience des risques aussi développée que les adultes,
-pas plus qu’ils ne disposent des mêmes capacités de s’en prémunir.
-4 L’Office fédéral de la formation professionnelle et de la technologie (OFFT) peut,
-
+fixe les travaux qui, par expérience et en l’état actuel de la technique, doivent être
+considérés comme dangereux. Il tient compte pour cela du fait que les jeunes, en
+raison de leur manque d’expérience ou de formation, n’ont pas une conscience des
+risques aussi développée que les adultes, pas plus qu’ils ne disposent des mêmes
+capacités de s’en prémunir.
+4 Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)4 peut,
 avec l’accord du Secrétariat d’Etat à l’économie (SECO), prévoir, en particulier dans
 les ordonnances sur la formation, des dérogations à cette interdiction pour les jeunes
 âgés de plus de 16 ans lorsque l’exécution de travaux dangereux est requise pour
@@ -109,12 +109,21 @@ les hôtels, restaurants et cafés. Un tel emploi est néanmoins admis dans le c
 la formation professionnelle initiale ou de programmes organisés à des fins d’orientation professionnelle par des entreprises, des organisations du monde du travail
 assumant des responsabilités en matière de formation et d’examens, des organes
 chargés de l’orientation professionnelle ou des organismes responsables d’activités
-de jeunesse extrascolaires, conformément à la loi fédérale du 6 octobre 1989 concernant l’encouragement des activités de jeunesse extrascolaires3.
-
+de jeunesse extrascolaires, conformément à la loi fédérale du 6 octobre 1989 concernant l’encouragement des activités de jeunesse extrascolaires5.
 3
+
+4
+
+5
 
 2
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 RS 446.1
 
 O sur la protection des jeunes travailleurs
@@ -159,9 +168,9 @@ plus qu’ils ne risquent de porter préjudice à leur assiduité scolaire et à
 le cadre de programmes organisés à des fins d’orientation professionnelle par des
 entreprises, des organisations du monde du travail assumant des responsabilités en
 matière de formation et d’examens, des organes chargés de l’orientation professionnelle ou des organismes responsables d’activités de jeunesse extrascolaires, conformément à la loi fédérale du 6 octobre 1989 concernant l’encouragement des
-activités de jeunesse extrascolaires4.
+activités de jeunesse extrascolaires6.
 
-4
+6
 
 RS 446.1
 
@@ -278,17 +287,16 @@ que le travail soit mené sous la responsabilité d’une personne adulte qualif
 
 c.
 
-que cette occupation le dimanche ne porte pas préjudice à l’assiduité du
-jeune à l’école professionnelle.
+que cette occupation le dimanche ne porte pas préjudice à l’assiduité du jeune à l’école professionnelle.
 
 2 En dehors du cadre de la formation professionnelle initiale, l’occupation de jeunes
 
 de plus de 16 ans peut également être autorisée le dimanche pour les branches et le
-nombre de dimanches fixés par le DFE comme le prévoit l’art. 14.
+nombre de dimanches fixés par le DEFR comme le prévoit l’art. 14.
 3 L’occupation d’écoliers ayant achevé leur scolarité obligatoire peut être autorisée
 
 un dimanche sur deux dans les branches dans lesquelles des formations initiales
-bénéficient d’une exemption du DFE en vertu de l’art. 14, let. a.
+bénéficient d’une exemption du DEFR en vertu de l’art. 14, let. a.
 4 Le travail dominical régulier ou périodique est soumis à l’autorisation du SECO, le
 
 travail dominical temporaire ne dépassant pas six dimanches par année civile, à celle
@@ -306,8 +314,8 @@ le travail de nuit ou du dimanche dans le cadre de la formation
 professionnelle initiale
 (art. 31, al. 4, LTr)
 
-Le DFE fixe, sur la base des exigences posées aux art. 12, al. 1, et 13, al. 1, et après
-avoir consulté les partenaires sociaux:
+Le DEFR fixe, sur la base des exigences posées aux art. 12, al. 1, et 13, al. 1, et
+après avoir consulté les partenaires sociaux:
 a.
 
 pour quelles formations initiales il y a exemption de l’obligation de requérir
@@ -328,7 +336,7 @@ Dérogation à l’interdiction du travail du soir et du dimanche
 che lors de manifestations culturelles, artistiques ou sportives qui n’ont lieu que le
 soir ou le dimanche.
 2 Les entreprises situées en région touristique, telles que l’art. 25 de l’ordonnance 2
-du 10 mai 2000 relative à la loi sur le travail5 les définit, peuvent occuper des jeunes
+du 10 mai 2000 relative à la loi sur le travail7 les définit, peuvent occuper des jeunes
 en dehors du cadre de la formation professionnelle pendant 26 dimanches par année
 civile. Ces derniers peuvent être répartis de manière irrégulière sur l’année.
 
@@ -356,7 +364,7 @@ jours ouvrables dans l’intervalle du travail de jour et du travail du soir jus
 
 la formation initiale sauf dans les cas où leur collaboration est nécessaire pour remédier à des perturbations de l’exploitation dues à la force majeure.
 
-5
+7
 
 6
 
@@ -373,11 +381,11 @@ Certificat médical
 (art. 29, al. 4, LTr)
 
 Art. 18
-1 Le DFE peut, après avoir pris l’avis de la Commission fédérale du travail, désigner
+1 Le DEFR peut, après avoir pris l’avis de la Commission fédérale du travail, dési-
 
-les activités auxquelles les jeunes ne peuvent être occupés que sur présentation d’un
-certificat médical. Cette pièce doit attester que l’intéressé est, avec ou sans réserve,
-apte à exercer l’activité mentionnée.
+gner les activités auxquelles les jeunes ne peuvent être occupés que sur présentation
+d’un certificat médical. Cette pièce doit attester que l’intéressé est, avec ou sans
+réserve, apte à exercer l’activité mentionnée.
 2 Sont réservées les prescriptions cantonales plus strictes sur les certificats et exa-
 
 mens médicaux.
@@ -408,13 +416,13 @@ La Commission fédérale du travail réexamine tous les cinq ans l’ordonnance 
 département prévue à l’art. 4, al. 3, et formule ses recommandations à ce sujet.
 Art. 21
 
-Collaboration entre le SECO, l’OFFT et la CNA
+Collaboration entre le SECO, le SEFRI et la CNA
 
-1 Le SECO, l’OFFT et la Caisse nationale d’assurance en cas d’accidents (CNA)
+1 Le SECO, le SEFRI et la Caisse nationale d’assurance en cas d’accidents (CNA)
 
 collaborent pour toutes les questions en relation avec la protection de la santé et de
 la sécurité des jeunes en formation.
-2 L’OFFT consulte le SECO lors de l’élaboration des ordonnances sur la formation
+2 Le SEFRI consulte le SECO lors de l’élaboration des ordonnances sur la formation
 
 et des plans de formation.
 
@@ -424,7 +432,7 @@ et des plans de formation.
 
 Protection des travailleurs
 
-3 Le SECO consulte l’OFFT lors de l’élaboration des ordonnances prévues aux
+3 Le SECO consulte le SEFRI lors de l’élaboration des ordonnances prévues aux
 
 art. 4, al. 3, et 14.
 
@@ -436,20 +444,19 @@ Art. 22
 
 Abrogation du droit en vigueur
 
-L’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail6 est modifiée comme
+L’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail8 est modifiée comme
 suit:
-Art. 3 et 6, al. 2
-Abrogé
-Chapitre 4 (art. 47–59)
-Abrogé
+…9
 Art. 23
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-6
+8
+9
 
 8
 
 RS 822.111
+Les mod. peuvent être consultées au RO 2007 4959.
