@@ -4,8 +4,8 @@ sr: "0.632.316.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/392"
 title: "Accord de libre-échange du 14 juillet 2010 entre la République du Pérou et les États de l'AELE (avec annexes)"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/392/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-392-20110701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/392/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-392-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 14 avril 20112
 Instrument de ratification suisse déposé le 29 avril 2011
 Entré en vigueur pour la Suisse le 1er juillet 2011
 
-(Etat le 1er juillet 2011)
+(Etat le 1er janvier 2013)
 
 Préambule
 La République du Pérou,
@@ -108,7 +108,7 @@ RS 0.632.20
 RS 0.820.1
 RS 0.632.20, annexe 1A.1
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -217,7 +217,7 @@ Il est entendu que les mesures fiscales ne comprennent pas: les droits de douane
 importations ou les mesures énumérées à l’art. 2.2 (Définitions), let. (b) (ii) et (iii).
 RS 0.632.20, annexe 1A.1
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 Art. 1.9
 
@@ -317,7 +317,7 @@ d’origine et les procédures douanières est institué par le présent Accord.
 
 RS 0.632.20, annexe 1A.1
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -417,7 +417,7 @@ et toute modification de leurs procédures de licence d’importation existantes
 RS 0.632.20, annexe 1A.1
 RS 0.632.20, annexe 1A.12
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -524,7 +524,7 @@ l’accès au marché;
 
 10
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 Art. 2.14
 
@@ -624,7 +624,7 @@ RS 0.632.20, annexe 1A.13
 RS 0.632.20, annexe 1A.1
 RS 0.632.20, annexe 1A.8
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 Art. 2.17
 
@@ -717,7 +717,7 @@ consultations. En l’absence d’une telle résolution de la question, la Parti
 Partie dont le produit est visé par la mesure peut prendre des mesures compensatoires. Les mesures de sauvegarde et compensatoires sont immédiatement notifiées aux
 14
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -817,7 +817,7 @@ introduire ou réintroduire de subventions à l’exportation, telles que défin
 RS 0.632.20, annexe 1A.1
 RS 0.632.20, annexe 1A.3
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -915,7 +915,7 @@ Aux fins du présent article et de l’Annexe X (Reconnaissance des qualificatio
 fournisseurs de services), «fournisseur de services» signifie toute personne qui fournit ou
 cherche à fournir un service.
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -1009,7 +1009,7 @@ Relation avec d’autres accords internationaux
 Les dispositions du présent chapitre s’appliquent sans préjudice des droits et obligations des Parties en vertu d’autres accords internationaux sur l’investissement auxquels sont parties le Pérou et un Etat de l’AELE. Il est entendu qu’aucun mécanisme
 20
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -1112,7 +1112,7 @@ certains produits réglementés).
 
 RS 0.632.20, annexe 1.C
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 Art. 6.4
 
@@ -1225,7 +1225,7 @@ RS 0.232.121.4
 RS 0.232.112.4
 RS 0.451.43
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -1322,7 +1322,7 @@ des dispositions en vue de protéger les appellations d’origine, rien dans le 
 n’exigera leur modification.
 RS 0.232.04
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -1421,7 +1421,7 @@ RS 0.632.20, annexe 1.C
 Aux fins du présent alinéa, «nouveau produit chimique agricole» signifie un produit qui
 contient une entité chimique qui n’a pas encore fait l’objet d’une autorisation sur le terri-
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -1526,7 +1526,7 @@ RS 0.632.20, annexe 1.C
 Pour plus de certitude: la présente disposition ne s’applique pas si elle entre en conflit
 avec des garanties constitutionnelles ou légales.
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 Art. 6.17
 
@@ -1551,8 +1551,7 @@ construire et renforcer leurs capacités technologiques; elles chercheront à co
 dans ces domaines en tenant compte de leurs ressources.
 2. La coopération entre le Pérou et la Confédération suisse dans les domaines mentionnés peut se fonder en particulier sur les lettres d’intention respectives du
 28 décembre 2006 entre le Secrétariat d’Etat à l’éducation et à la recherche du
-Département fédéral de l’intérieur de la Confédération suisse et le Consejo Nacional
-de Ciencia, Tecnología e Innovación Tecnológica (CONCYTEC).
+Département fédéral de l’intérieur66 de la Confédération suisse et le Consejo Nacional de Ciencia, Tecnología e Innovación Tecnológica (CONCYTEC).
 3. En conséquence, le Pérou et la Confédération suisse peuvent rechercher et encourager les opportunités de coopérer au sens du présent article pour s’engager, le
 moment venu, dans des projets de recherche scientifique collaborative. Les entités
 mentionnées à l’al. 2, qui assureront le rôle de points de contact pour faciliter le
@@ -1564,6 +1563,18 @@ moyens appropriés.
 5. Toute proposition ou demande concernant la coopération scientifique et technologique entre les Parties sera adressée à chacune d’entre elles par l’entremise des
 points de contact cités à l’Annexe XII (Points de contact pour la collaboration scientifique).
 
+66
+
+Actuellement: Secrétariat d’Etat à la formation, à la recherche et à l’innovation du
+Département fédéral de l’économie, de la formation et de la recherche (voir
+RO 2012 3631).
+
+31
+
+0.632.316.411
+
+Régime tarifaire AELE
+
 Chapitre 7
 Marchés publics
 Art. 7.1
@@ -1571,12 +1582,6 @@ Art. 7.1
 Portée et champ d’application
 
 1. Le présent chapitre s’applique à toute mesure d’une Partie concernant les marchés publics couverts. Aux fins du présent chapitre, «marché public couvert» signifie marchés passés pour les besoins de pouvoirs publics:
-31
-
-0.632.316.411
-
-Régime tarifaire AELE
-
 (a) de biens, de services ou de toute combinaison de biens et de services:
 (i) tels que spécifiés dans les engagements spécifiques de chacune des Parties à l’Annexe XIII (Entités couvertes), et
 (ii) acquis sans intention de les vendre ou de les revendre à titre commercial ou d’être utilisés dans la production ou la fourniture de biens ou de
@@ -1594,18 +1599,13 @@ XIV (Notes générales).
 dons, prêts, subventions, apports de fonds propres, garanties et incitations
 fiscales;
 (b) à l’achat ou à l’acquisition des services d’agences fiscales ou de dépositaires, à la liquidation et à la gestion des services pour les institutions financières réglementées, ou aux services liés à la vente, au rachat et à la distribution
-de la dette publique66, y compris les prêts et obligations d’Etat, les papiersvaleurs et autres titres;
+de la dette publique67, y compris les prêts et obligations d’Etat, les papiersvaleurs et autres titres;
 (c) aux achats fondés sur des contributions internationales, prêts ou autres formes d’aide, si la procédure ou les conditions applicables ne sont pas compatibles avec le présent chapitre;
 (d) aux contrats conclus:
 (i) en vertu d’un accord international et visant à la mise en œuvre ou à
 l’exploitation conjointe d’un projet par les Parties au contrat, ou
 (ii) en vertu d’un accord international lié au stationnement de troupes;
-(e) aux contrats des services publics de l’emploi et aux mesures d’embauche qui
-leur sont liées; ou
-(f) à l’acquisition ou à la location de terrains, de bâtiments existants ou d’autres
-propriétés immobilières ou des droits qui leur sont liés.
-
-66
+67
 
 32
 
@@ -1613,10 +1613,14 @@ Pour plus de certitude: le présent chapitre ne s’applique pas aux acquisition
 bancaires ou financiers, ni aux services spécialisés concernant l’endettement public ou la
 gestion de la dette publique.
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
+(e) aux contrats des services publics de l’emploi et aux mesures d’embauche qui
+leur sont liées; ou
+(f) à l’acquisition ou à la location de terrains, de bâtiments existants ou d’autres
+propriétés immobilières ou des droits qui leur sont liés.
 3. Lors de l’estimation de la valeur d’un marché public en vue de déterminer s’il
 s’agit d’un «marché public couvert», l’entité adjudicatrice:
 (a) ne divise pas un marché public en plusieurs marchés séparés et elle n’utilise
@@ -1650,16 +1654,17 @@ d’adopter ou de maintenir les mesures:
 (c) nécessaires à la protection de la propriété intellectuelle; ou
 (d) concernant les biens ou services de personnes handicapées, d’institutions
 philanthropiques ou de personnes purgeant une peine privative de liberté.
-3. Les Parties entendent que l’al. 2, let. b comprend les mesures environnementales
-nécessaires à la protection de la vie et de la santé des personnes et des animaux ou à
-la préservation des végétaux.
 
 33
 
 0.632.316.411
-Art. 7.3
 
 Régime tarifaire AELE
+
+3. Les Parties entendent que l’al. 2, let. b comprend les mesures environnementales
+nécessaires à la protection de la vie et de la santé des personnes et des animaux ou à
+la préservation des végétaux.
+Art. 7.3
 
 Définitions
 
@@ -1684,6 +1689,9 @@ de l’Annexe XIII (Entités couvertes);
 (g) «fournisseur qualifié» signifie un fournisseur qui a satisfait aux conditions
 de participation selon l’entité adjudicatrice;
 (h) «services» comprend les travaux publics, à moins qu’il ne soit spécifié autrement;
+
+34
+
 (i)
 
 «norme» signifie un document approuvé par un organisme reconnu, qui
@@ -1698,14 +1706,11 @@ production;
 «fournisseur» signifie une personne ou un groupe de personnes qui fournit
 ou est susceptible de fournir des biens ou des services à une entité adjudicatrice; et
 
-(k) «spécification technique» signifie une exigence d’appel d’offres qui:
-
-34
-
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
+(k) «spécification technique» signifie une exigence d’appel d’offres qui:
 (i) établit les caractéristiques de biens ou de services à fournir, y compris
 leur qualité, performance, sécurité et dimensions ou les procédés et méthodes de leur production ou de leur prestation, ou
 (ii) vise des instructions concernant la terminologie, les symboles, l’emballage, le marquage ou l’étiquetage des biens ou des services.
@@ -1804,7 +1809,7 @@ toute la période de soumission des offres prévue pour le marché public visé.
 
 36
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -1898,7 +1903,7 @@ publié dans les médias appropriés énumérés à l’Appendice 2 de l’Annex
 (Notes générales).
 38
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -1978,7 +1983,7 @@ d’avoir un intérêt commercial à ce marché.
 
 40
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -2071,7 +2076,7 @@ participer,
 
 42
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -2148,7 +2153,7 @@ soumettent une offre nouvelle ou modifiée.
 
 44
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 Art. 7.23
 
@@ -2243,7 +2248,7 @@ Procédures de recours internes
 1. En cas de plainte d’un fournisseur d’une Partie concernant une prétendue violation des dispositions du présent chapitre, dans le contexte d’un marché public couvert, chaque Partie encourage le fournisseur à demander des clarifications auprès de
 46
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -2327,7 +2332,7 @@ entre les fournisseurs de chaque Partie, particulièrement les PME.
 
 48
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -2422,7 +2427,7 @@ Partie requérante de sa décision et du résultat de ladite activité.
 
 50
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -2510,7 +2515,7 @@ présent Accord.
 
 52
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -2597,7 +2602,7 @@ différends);
 aux membres du panel;
 54
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -2688,21 +2693,21 @@ Art. 12.3
 Choix du forum
 
 1. Les différends touchant le même objet et qui surviennent tant au titre du présent
-Accord que de l’Accord de l’OMC67 peuvent être réglés dans l’une ou l’autre instance, au choix de la Partie plaignante.
+Accord que de l’Accord de l’OMC68 peuvent être réglés dans l’une ou l’autre instance, au choix de la Partie plaignante.
 2. A moins que les Parties au litige n’en conviennent autrement, lorsque la Partie
 plaignante a requis l’établissement d’un groupe spécial à l’OMC en vertu de l’art. 6
 du Mémorandum d’accord sur les règles et procédures régissant le règlement des
-différends68 ou un panel au sens de l’art. 12.6 (Demande d’un panel), al. 1, du présent Accord, l’enceinte retenue est utilisée à l’exclusion de l’autre pour le sujet en
+différends69 ou un panel au sens de l’art. 12.6 (Demande d’un panel), al. 1, du présent Accord, l’enceinte retenue est utilisée à l’exclusion de l’autre pour le sujet en
 question.
-67
 68
+69
 
 56
 
 RS 0.632.20
 RS 0.632.20, annexe 2
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -2732,7 +2737,7 @@ et requises en conviennent ainsi.
 l’identification de la mesure concernée et une indication des bases légales fondant la
 plainte.
 4. Les consultations se tiennent:
-(a) dans les 30 jours à compter de la date de réception de la demande de consultations en cas d’affaire urgente69;
+(a) dans les 30 jours à compter de la date de réception de la demande de consultations en cas d’affaire urgente70;
 (b) dans les 45 jours à compter de la date de réception de la demande de consultations dans tous les autres cas; ou
 (c) toute autre période fixée d’entente entre les Parties impliquées.
 5. Les consultations peuvent être tenues en personne ou par la voie de tout moyen
@@ -2744,7 +2749,7 @@ vigueur peut affecter le fonctionnement et l’application du présent Accord. L
 Parties aux consultations traitent toute information confidentielle ou classifiée qui
 serait échangée durant les consultations de la même manière que la Partie qui fournit
 cette information.
-69
+70
 
 Les affaires urgentes comprennent les marchandises (produits agricoles et industriels,
 poisson) et les services qui perdent rapidement leur qualité ou leurs propriétés courantes;
@@ -2806,7 +2811,7 @@ qu’elle propose aux fonctions de président, en précisant les antécédents p
 concernant ces personnes.
 58
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -2897,7 +2902,7 @@ protégée;
 
 60
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -2996,7 +3001,7 @@ toutes recommandations du panel en vue de résoudre le différend et de mettre e
 
 62
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -3092,7 +3097,7 @@ celui-ci prend effet le premier jour du troisième mois suivant le dépôt de so
 
 64
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -3183,7 +3188,7 @@ en espagnol:
 
 66
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 Art. 13.8
 
@@ -3277,7 +3282,7 @@ Art. 3.7
 Consultations
 68
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 0.632.316.411
 
@@ -3436,7 +3441,7 @@ Art. 12.3 Choix du forum
 
 Régime tarifaire AELE
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 Art. 12.4
 Art. 12.5
@@ -3486,7 +3491,7 @@ Art. 13.8 Dépositaire
 
 Régime tarifaire AELE
 
-Liste des annexes70
+Liste des annexes71
 Annex I
 Annex II
 Annex III
@@ -3503,7 +3508,7 @@ Annex XI
 
 Annex XII
 
-70
+71
 
 72
 
@@ -3564,9 +3569,9 @@ Referred to in Paragraph 5 of Article 6.18 regarding Contact Points for Scientif
 
 Les annexes et protocoles ne sont disponibles qu’en anglais et peuvent être consultés sur
 le site Internet de l’EFTA, à l’adresse suivante:
-http://www.efta.int/free-trade/free-trade-agreements/peru/
+www.efta.int/free-trade/free-trade-agreements/peru/
 
-Accord de libre-échange entre le Pérou et les Etats de l’AELE
+Ac. de libre-échange entre le Pérou et les Etats de l’AELE
 
 Annex XIII
 
