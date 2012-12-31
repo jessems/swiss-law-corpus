@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/271"
 title: "Ordinanza del 9 aprile 2008 sull'attestazione dell'origine non preferenziale delle merci (OAO)"
 short: "OAO"
 lang: "it"
-version: "2008-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/271/20080501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-271-20080501-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/271/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-271-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’attestazione dell’origine non preferenziale delle merci
 (OAO)
-del 9 aprile 2008 (Stato 1° maggio 2008)
+del 9 aprile 2008 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2, 4 capoverso 1, 5 e 7 capoverso 5 della legge federale
@@ -65,12 +65,11 @@ RU 2008 1833
 1
 RS 946.201
 2
-RS 0.632.20 allegato 1A.11
+RS 0.632.20, All. 1A.11
 3
 RS 0.631.121.1
 4
-Versione del Protocollo del 26 giu. 1999 di emendamento della Convenzione;
-RS 0.631.21
+Versione del Prot. del 26 giu. 1999 di emendamento della Conv.; RS 0.631.21
 
 1
 
@@ -156,7 +155,7 @@ Essa può essere riportata sulla fattura commerciale o su un altro documento com
 
 2
 
-RS 0.632.20 Allegato 1A.9
+RS 0.632.20, All. 1A.9
 RS 0.632.11
 
 Attestazione dell’origine non preferenziale delle merci. O
@@ -167,9 +166,9 @@ Art. 6
 
 Uffici emittenti
 
-1 Il Dipartimento federale dell’economia (DFE) determina gli uffici emittenti e la
+1 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)7
 
-loro giurisdizione.
+determina gli uffici emittenti e la loro giurisdizione.
 2 Gli uffici emittenti rilasciano prove documentali a persone e imprese che:
 
 a.
@@ -200,7 +199,7 @@ Informazioni sull’origine
 
 Su richiesta scritta, l’Amministrazione delle dogane rilascia informazioni per iscritto
 sull’origine non preferenziale delle merci; è applicabile l’articolo 20 capoversi 2–5
-della legge del 18 marzo 20057 sulle dogane (LD).
+della legge del 18 marzo 20058 sulle dogane (LD).
 Art. 8
 
 Emolumenti
@@ -210,25 +209,22 @@ Emolumenti
 per altre prestazioni nell’ambito della presente ordinanza.
 2 L’importo degli emolumenti degli uffici emittenti è soggetto all’approvazione del
 
-DFE.
+DEFR.
 3 L’Amministrazione delle dogane percepisce emolumenti secondo l’ordinanza del
 
-4 aprile 20078 sugli emolumenti dell’Amministrazione federale delle dogane.
+4 aprile 20079 sugli emolumenti dell’Amministrazione federale delle dogane.
 4 Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre
-20049 sugli emolumenti.
-
-Sezione 2: Criteri d’origine
-Art. 9
-
-Origine svizzera
-
-Un prodotto è reputato di origine svizzera se è stato totalmente ottenuto o fabbricato
-sul territorio interno o se ivi è stato oggetto di lavorazioni o trasformazioni sufficienti.
+200410 sugli emolumenti.
 
 7
+
 8
 9
+10
 
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 RS 631.0
 RS 631.035
 RS 172.041.1
@@ -239,6 +235,13 @@ RS 172.041.1
 
 Commercio con l'estero
 
+Sezione 2: Criteri d’origine
+Art. 9
+
+Origine svizzera
+
+Un prodotto è reputato di origine svizzera se è stato totalmente ottenuto o fabbricato
+sul territorio interno o se ivi è stato oggetto di lavorazioni o trasformazioni sufficienti.
 Art. 10
 
 Ottenimento o fabbricazione totale
@@ -295,6 +298,8 @@ Lavorazione o trasformazione sufficienti
 
 1 Un prodotto è considerato sufficientemente lavorato o trasformato se:
 
+4
+
 a.
 
 il valore di tutti i materiali d’origine estera utilizzati per la sua fabbricazione
@@ -310,12 +315,16 @@ c.
 vengono eseguite eventuali lavorazioni o trasformazioni particolari di cui al
 capoverso 2 allo scopo di conferire l’origine.
 
-2 Per determinati prodotti il DFE può stabilire lavorazioni o trasformazioni particola-
+Attestazione dell’origine non preferenziale delle merci. O
 
-ri che conferiscono l’origine. Esso può inoltre escludere, per alcuni di questi prodotti, l’applicabilità del capoverso 1 lettere a e b.
-3 Il Dipartimento può fissare una tolleranza per i prodotti di cui a capoversi 1 lette-
+946.31
 
-ra b e 2.
+2 Per determinati prodotti il DEFR può stabilire lavorazioni o trasformazioni partico-
+
+lari che conferiscono l’origine. Esso può inoltre escludere, per alcuni di questi
+prodotti, l’applicabilità del capoverso 1 lettere a e b.
+3 Il DEFR può fissare una tolleranza per i prodotti di cui a capoversi 1 lettera b e 2.
+
 Art. 12
 
 Materiali del territorio interno
@@ -323,13 +332,6 @@ Materiali del territorio interno
 1 Un prodotto che ha subito una lavorazione o una trasformazione sufficiente sul
 
 territorio interno e che viene impiegato per la fabbricazione di un altro prodotto è
-
-4
-
-Attestazione dell’origine non preferenziale delle merci. O
-
-946.31
-
 considerato materiale di origine svizzera. È irrilevante se il materiale sia stato fabbricato nella stessa impresa o in un’altra.
 2 I materiali di origine estera impiegati per la fabbricazione di materiale del territorio
 interno secondo il capoverso 1 non vengono considerati per la determinazione
@@ -383,7 +385,12 @@ h.
 
 la macellazione di animali e la riduzione in pezzi (sezionamento, sminuzzamento, macinazione) di carne.
 
+5
+
+946.31
 Art. 14
+
+Commercio con l'estero
 
 Unità determinante per la definizione dell’origine
 
@@ -395,12 +402,7 @@ posizione del Sistema armonizzato.
 posizione del Sistema armonizzato è considerato unità determinante nella sua totalità.
 3 Nel caso di un invio composto da prodotti fra loro uguali, classificati nella medesima posizione del Sistema armonizzato, per determinarne l’origine occorre considerare ogni prodotto singolarmente.
 
-5
-
-946.31
 Art. 15
-
-Commercio con l'estero
 
 Elementi neutri
 
@@ -440,6 +442,8 @@ Origine estera
 emittente una prova documentale (certificato di base o certificato di transito) rilasciata da un organo competente del Paese di origine o di transito della merce.
 2 Sul territorio interno l’origine estera della merce è da dimostrare:
 
+6
+
 a.
 
 tramite il certificato di base o il certificato di transito intestato al fornitore
@@ -448,6 +452,10 @@ del territorio interno; oppure
 b.
 
 tramite l’attestazione interna.
+
+Attestazione dell’origine non preferenziale delle merci. O
+
+946.31
 
 Sezione 3:
 Rilascio di prove documentali e istituzione di dichiarazioni d’origine
@@ -472,13 +480,7 @@ cea o elettronica all’ufficio emittente competente.
 richiedente deve fornire all’ufficio emittente e, eventualmente, all’Amministrazione delle dogane le informazioni necessarie, la possibilità di consultare i
 documenti e il libero accesso ai locali aziendali.
 
-6
-
-Attestazione dell’origine non preferenziale delle merci. O
-
-946.31
-
-3 Il DFE stabilisce:
+3 Il DEFR stabilisce:
 
 a.
 
@@ -494,7 +496,7 @@ Accordi sulla semplificazione della procedura
 
 1 Gli uffici emittenti possono concludere, con persone e imprese, accordi sulla sem-
 
-plificazione della procedura per il rilascio di prove documentali. Il DFE disciplina i
+plificazione della procedura per il rilascio di prove documentali. Il DEFR disciplina i
 dettagli.
 2 Gli
 
@@ -522,11 +524,18 @@ nella prova documentale.
 
 presente ordinanza, l’ufficio emittente ne dà comunicazione all’Amministrazione
 delle dogane consegnandole i mezzi di prova.
+7
+
+946.31
+
+Commercio con l'estero
+
 3 Gli
 
 organi, gli impiegati e gli incaricati dell’ufficio emittente sottostanno alle
-disposizioni della legge del 14 marzo 195810 sulla responsabilità e sono tenuti a
-tutelare il segreto d’ufficio secondo l’articolo 320 del Codice penale11.
+disposizioni della legge del 14 marzo 195811 sulla responsabilità e sono tenuti a
+tutelare il segreto d’ufficio secondo l’articolo 320 del Codice penale12.
+
 Art. 23
 
 Controlli a posteriori dell’ufficio emittente e
@@ -540,18 +549,7 @@ merito all’ubicazione e alla spedizione delle merci, nonché esigere campioni.
 da parte dell’ufficio emittente o procedere lei stessa a tali controlli.
 3 I costi dei controlli a posteriori sono a carico del richiedente.
 
-10
-11
-
-RS 170.32
-RS 311.0
-
-7
-
-946.31
 Art. 24
-
-Commercio con l'estero
 
 Certificati d’origine e attestazioni d’origine per offerte nel settore
 degli appalti pubblici
@@ -560,13 +558,13 @@ degli appalti pubblici
 
 costituisce un criterio d’assegnazione, l’ufficio emittente rilascia i certificati d’origine e le attestazioni d’origine necessari. I certificati e le attestazioni sono da contrassegnare con un’apposita annotazione e valgono solo per la presentazione
 dell’offerta.
-2 Il DFE stabilisce la procedura.
+2 Il DEFR stabilisce la procedura.
 
 Art. 25
 
 Istituzione di dichiarazioni d’origine
 
-1 Il DFE stabilisce forma e contenuto delle dichiarazioni d’origine.
+1 Il DEFR stabilisce forma e contenuto delle dichiarazioni d’origine.
 2 Gli articoli 19 capoverso 2, 22 capoversi 2 e 3 nonché 23 si applicano per analogia
 ai fornitori che istituiscono dichiarazioni d’origine.
 
@@ -582,7 +580,21 @@ di attestazione, le copie delle dichiarazioni d’origine e i relativi giustific
 anni.
 3 Per la forma della conservazione e le misure organizzative e di sicurezza valgono
 
-gli articoli 97 e 98 dell’ordinanza del 1° novembre 200612 sulle dogane.
+gli articoli 97 e 98 dell’ordinanza del 1° novembre 200613 sulle dogane.
+
+11
+12
+13
+
+8
+
+RS 170.32
+RS 311.0
+RS 631.01
+
+Attestazione dell’origine non preferenziale delle merci. O
+
+946.31
 
 Sezione 4: Sorveglianza e controllo
 Art. 27
@@ -603,18 +615,7 @@ non si trova più sul territorio interno, essa è revocata per decisione dell’
 3 Se la revoca è passata in giudicato, l’Amministrazione delle dogane può notificarla
 
 anche al destinatario della merce e alle autorità competenti del Paese destinatario.
-
-12
-
-8
-
-RS 631.01
-
-Attestazione dell’origine non preferenziale delle merci. O
-
 Art. 29
-
-946.31
 
 Provvedimenti amministrativi concernenti le dichiarazioni d’origine
 
@@ -636,7 +637,7 @@ sia stato condannato per infrazioni intenzionali alla presente ordinanza.
 
 2 Gli impiegati responsabili delle prove documentali contro i quali è in corso un procedimento penale per infrazione intenzionale alla presente ordinanza sono sollevati
 dai loro incarichi dall’ufficio emittente per tutta la durata del procedimento.
-3 Se un ufficio emittente ha a più riprese rilasciato prove documentali inesatte oppure contravvenuto in altro modo alla presente ordinanza, il DFE può revocare a tale
+3 Se un ufficio emittente ha a più riprese rilasciato prove documentali inesatte oppure contravvenuto in altro modo alla presente ordinanza, il DEFR può revocare a tale
 ufficio la funzione di ufficio emittente.
 
 Sezione 5: Protezione dei dati e assistenza amministrativa
@@ -649,6 +650,12 @@ Sistemi d’informazione degli uffici emittenti
 zione dei dati personali, nella misura in cui risulti necessario per l’applicazione della
 presente ordinanza.
 2 Il sistema d’informazione di un ufficio emittente può contenere i seguenti dati:
+
+9
+
+946.31
+
+Commercio con l'estero
 
 a.
 
@@ -678,12 +685,7 @@ f.
 dati concernenti i movimenti finanziari relativi alla riscossione e alla
 gestione degli emolumenti e delle garanzie offerte in tal senso.
 
-9
-
-946.31
 Art. 32
-
-Commercio con l'estero
 
 Accesso al sistema d’informazione degli uffici emittenti ed
 elaborazione dei dati
@@ -706,19 +708,30 @@ generale delle dogane nonché alla sezione Servizio inquirente di un circondario
 doganale.
 3 La comunicazione di dati ad autorità nazionali o estere da parte dell’Amministra-
 
-zione delle dogane è disciplinata dagli articoli 112 e 113 LD13.
+zione delle dogane è disciplinata dagli articoli 112 e 113 LD14.
 Art. 34
 
 Conservazione e cancellazione di dati nel sistema d’informazione
 degli uffici emittenti
 
 I dati contenuti nei sistemi d’informazione degli uffici emittenti devono essere conservati per cinque anni almeno e cancellati o distrutti al più tardi dopo dieci anni.
+
+14
+
+10
+
+RS 631.0
+
+Attestazione dell’origine non preferenziale delle merci. O
+
 Art. 35
+
+946.31
 
 Protezione dei dati presso l’Amministrazione delle dogane e
 comunicazione di dati agli uffici emittenti
 
-1 Per la protezione dei dati si applicano per analogia gli articoli 110–113 LD14.
+1 Per la protezione dei dati si applicano per analogia gli articoli 110–113 LD15.
 2 Per l’adempimento dei propri compiti l’Amministrazione delle dogane può elabo-
 
 rare dati del sistema d’informazione degli uffici emittenti. Essa può comunicare i
@@ -733,19 +746,6 @@ alle autorità estere nell’adempimento dei compiti concernenti le prove docume
 in particolare per la garanzia della regolare applicazione della legislazione in materia
 di economia esterna e in materia doganale nonché per la prevenzione, la scoperta e il
 perseguimento di infrazioni, sempre che questo sia previsto da un trattato internazionale.
-
-13
-14
-
-10
-
-RS 631.0
-RS 631.0
-
-Attestazione dell’origine non preferenziale delle merci. O
-
-946.31
-
 2 In
 
 mancanza di un trattato internazionale l’Amministrazione federale può, su
@@ -757,7 +757,7 @@ documentali rilasciate sul territorio interno.
 delle dogane può richiedere assistenza amministrativa alle
 autorità estere nell’ambito delle prove documentali.
 
-4 L’articolo 115 capoversi 2–4 LD15 è applicabile per analogia.
+4 L’articolo 115 capoversi 2–4 LD16 è applicabile per analogia.
 5 L’ufficio emittente interessato può far capo all’Amministrazione delle dogane per
 
 un controllo a posteriori. Esso consegna all’Amministrazione delle dogane i mezzi
@@ -772,14 +772,28 @@ petente o dall’Amministrazione delle dogane le dichiarazioni d’origine istit
 persone o imprese con domicilio o sede al di fuori della loro giurisdizione, e che
 servono da documenti di riferimento per il rilascio di un certificato d’origine o di
 un’attestazione d’origine.
-2 L’articolo 115 capoversi 2–4 LD16 è applicabile per analogia.
+2 L’articolo 115 capoversi 2–4 LD17 è applicabile per analogia.
+
+15
+16
+17
+
+RS 631.0
+RS 631.0
+RS 631.0
+
+11
+
+946.31
+
+Commercio con l'estero
 
 Sezione 6: Protezione giuridica
 Art. 38
 1 Le decisioni nel campo d’applicazione della presente ordinanza sono emanate
 
 dall’Amministrazione delle dogane.
-2 La protezione giuridica è disciplinata dall’articolo 116 LD17.
+2 La protezione giuridica è disciplinata dall’articolo 116 LD18.
 
 Sezione 7: Disposizioni penali
 Art. 39
@@ -792,24 +806,11 @@ di nuocere al patrimonio o ad altri diritti di terzi o di procurare per sé o pe
 illecito vantaggio:
 a.
 
-15
-16
-17
-
 agendo in qualità di responsabile delle prove documentali presso un ufficio
 emittente attesti in modo inesatto l’origine, il valore o il prezzo di una merce
 oppure l’identità di un richiedente;
 
-RS 631.0
-RS 631.0
-RS 631.0
-
-11
-
-946.31
 b.
-
-Commercio con l'estero
 
 agendo in qualità di incaricato dei controlli a posteriori presso un ufficio
 emittente oppure di esperto incaricato da un ufficio emittente di svolgere
@@ -842,10 +843,19 @@ Falsificazione di prove documentali e di dichiarazioni d’origine
 
 a.
 
-falsifichi o alteri una prova documentale o una dichiarazione d’origine con
-l’intento di avvalersene, oppure utilizzi la firma autentica di un ufficio emittente o della persona preposta all’istituzione delle dichiarazioni d’origine al
-fine di produrre una prova documentale o una dichiarazione d’origine suppositizia;
+18
 
+12
+
+falsifichi o alteri una prova documentale o una dichiarazione d’origine con
+l’intento di avvalersene, oppure utilizzi la firma autentica di un ufficio emitRS 631.0
+
+Attestazione dell’origine non preferenziale delle merci. O
+
+946.31
+
+tente o della persona preposta all’istituzione delle dichiarazioni d’origine al
+fine di produrre una prova documentale o una dichiarazione d’origine suppositizia;
 b.
 
 falsifichi o alteri la constatazione o la perizia di un incaricato dei controlli a
@@ -864,16 +874,10 @@ d’origine suppositizie; simulazione dell’origine
 
 a.
 
-12
-
 faccia in modo che un incaricato delle prove documentali presso un ufficio
 emittente produca una prova documentale falsa, oppure che un fornitore istituisca una dichiarazione d’origine falsa, o, ancora, che un incaricato dei controlli a posteriori o un esperto incaricato di svolgere verifiche in merito
 all’origine, al valore o al prezzo di una merce rilasci una falsa constatazione
 o una falsa perizia;
-
-Attestazione dell’origine non preferenziale delle merci. O
-
-946.31
 
 b.
 
@@ -912,6 +916,13 @@ Prove documentali estere
 
 bili anche per prove documentali prodotte all’estero se l’autore le utilizza o le lascia
 utilizzare all’interno del Paese.
+
+13
+
+946.31
+
+Commercio con l'estero
+
 Art. 45
 
 Contravvenzioni
@@ -935,24 +946,15 @@ c.
 si procuri in modo illecito una prova documentale presso un ufficio emittente non competente.
 
 2 Se l’autore ha agito per negligenza, la pena è della multa fino a 5000 franchi.
-3 È fatto salvo il rinvio a giudizio secondo gli articoli 285 o 286 del Codice penale18.
+3 È fatto salvo il rinvio a giudizio secondo gli articoli 285 o 286 del Codice penale19.
 
-18
-
-RS 311.0
-
-13
-
-946.31
 Art. 46
-
-Commercio con l'estero
 
 Perseguimento penale
 
 1 Le infrazioni sono perseguite e giudicate conformemente alla presente ordinanza e
 
-alla legge federale del 22 marzo 197419 sul diritto penale amministrativo.
+alla legge federale del 22 marzo 197420 sul diritto penale amministrativo.
 2 L’Amministrazione delle dogane è l’autorità competente per il perseguimento e il
 
 giudizio.
@@ -975,8 +977,24 @@ Art. 49
 
 Abrogazione del diritto previgente
 
-L’ordinanza del 4 luglio 198420 sull’attestazione dell’origine è abrogata.
+L’ordinanza del 4 luglio 198421 sull’attestazione dell’origine è abrogata.
+
+19
+20
+21
+
+14
+
+RS 311.0
+RS 313.0
+[RU 1984 913, 1987 2675, 1993 2429, 1996 208 art. 2 lett. s, 2000 187 art. 21 n. 20, 2006
+2995 all. 4 II n. 16 4705 II n. 110]
+
+Attestazione dell’origine non preferenziale delle merci. O
+
 Art. 50
+
+946.31
 
 Modifica del diritto vigente
 
@@ -985,68 +1003,32 @@ Art. 51
 
 Disposizione transitoria
 
-Gli accordi secondo l’articolo 20, conclusi sulla base dell’articolo 12a dell’ordinanza del 4 luglio 198421 sull’attestazione dell’origine, rimangono validi.
+Gli accordi secondo l’articolo 20, conclusi sulla base dell’articolo 12a dell’ordinanza del 4 luglio 198422 sull’attestazione dell’origine, rimangono validi.
 Art. 52
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2008
 
-19
-20
-21
-
-14
-
-RS 313.0
-[RU 1984 913, 1987 2675, 1993 2429, 1996 208 art. 2 lett. s, 2000 187 art. 21 n. 20, 2006
-2995 all. 4 II n. 16 4705 II n. 110]
-[RU 1984 913, 1987 2675, 1993 2429, 1996 208 art. 2 lett. s, 2000 187 art. 21 n. 20, 2006
-2995 all. 4 II n. 16 4705 II n. 110]
-
-Attestazione dell’origine non preferenziale delle merci. O
-
-946.31
-Allegato
-(art. 50)
-
-Modifica del diritto vigente
-Le seguenti ordinanze sono modificate come segue:
-
-1. Ordinanza del 5 dicembre 198822 sulla statistica del
-commercio esterno
-Art. 10 cpv. 2 lett. a
-...
-
-2. Ordinanza del 28 maggio 199723 sull’approntamento delle
-prove d’origine
-Ingresso
-...
-
-3. Ordinanza del 25 ottobre 200624 concernente l’Assicurazione svizzera
-contro i rischi delle esportazioni
-Art. 3 cpv. 1
-...
-
-4. Ordinanza del 17 aprile 199625 concernente le regole d’origine per
-la concessione di preferenze tariffali ai Paesi in sviluppo
-Ingresso
-...
-
 22
-23
-24
-25
 
-RS 632.14. La modifica qui appresso è inserita nell'O menzionata.
-RS 632.411.3. La modifica qui appresso è inserita nell'O menzionata.
-RS 946.101. La modifica qui appresso è inserita nell'O menzionata.
-RS 946.39. La modifica qui appresso è inserita nell'O menzionata.
+[RU 1984 913, 1987 2675, 1993 2429, 1996 208 art. 2 lett. s, 2000 187 art. 21 n. 20, 2006
+2995 all. 4 II n. 16 4705 II n. 110]
 
 15
 
 946.31
 
+Commercio con l'estero
+
+Allegato
+(art. 50)
+
+Modifica del diritto vigente
+…23
+
+23
+
 16
 
-Commercio con l'estero
+Le mod. possono essere consultate alla RU 2008 1833.
