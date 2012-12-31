@@ -3,386 +3,233 @@ jurisdiction: "SG"
 number: "161.1"
 title: "Gesetz über die Haftung der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden und öffentlichen Angestellten"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/74622/de"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/161.1/versions/1360/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14786"
-format: "pdf"
+format: "lexwork"
 ---
 
 161.1
 
-Gesetz
-über die Haftung der öffentlich-rechtlichen Körperschaften und
-Anstalten und die Verantwortlichkeit der Behörden und öffentlichen
-Angestellten1
-(Verantwortlichkeitsgesetz)
-vom 7. Dezember 1959 2
+Gesetz<br>über die Haftung der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden und öffentlichen Angestellten (Verantwortlichkeitsgesetz)\*
+
+(VG)
+
+vom 07.12.1959 (Stand 01.01.2013)
+
 Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft des Regierungsrates vom 6. Oktober 1958 Kenntnis
-genommen und
+
+hat von der Botschaft des Regierungsrates vom 6. Oktober 1958 Kenntnis genommen und
+
 erlässt
-in Ausführung von Art. 55 Ziff. 12, Art. 108 und Art. 109 Abs. 2 der
-Kantonsverfassung vom 16. November 1890 3, in Anwendung von Art. 61 und
-342 Abs. 1 des Obligationenrechtes vom 30. März 19114
-als Gesetz:
 
-I. Haftung der öffentlich-rechtlichen Körperschaften und Anstalten
-Grundsatz
-Art. 1.5
-1 Der Staat, die Gemeinden, die übrigen öffentlich-rechtlichen Körperschaften
-und die öffentlich-rechtlichen Anstalten des kantonalen Rechtes haften für
-den Schaden, den ihre Behörden und Angestellten in Ausübung dienstlicher
-Verrichtungen Dritten widerrechtlich zufügen.
-2 Als Angestellte gelten auch Personen, die nebenamtlich, provisorisch oder
-privatrechtlich angestellt sind.
-3 Der Geschädigte kann Behördemitglieder und Angestellte nicht unmittelbar
-belangen.
-Ausdehnung
-Art. 2.6
-1 Der Staat und die Gemeinden haften für den Schaden, der durch
-rechtmässige Massnahmen ihrer Polizeikräfte verursacht wird, wenn Einzelne
-schwer betroffen sind und besondere Umstände es rechtfertigen.
-Einschränkung
-Art. 3.
-1 Rechtskräftige Urteile, Entscheide und Verfügungen können nicht auf ihre
-Rechtmässigkeit überprüft werden.
-Verjährung
-Art. 4.7
-1
-Der Schadenersatzanspruch verjährt, wenn der Geschädigte nicht innert
-zwei Jahren, nachdem er von der Schädigung Kenntnis erhalten hat,
-spätestens aber zehn Jahre nach der schädigenden Handlung, das
-Schlichtungsgesuch8 einreicht.
-2 Die Körperschaft oder Anstalt kann auf die Erhebung der
-Verjährungseinrede verzichten.
-Art. 5.9
-Versicherungspflicht
-Art. 6.10
-1
-Die Regierung kann die öffentlich-rechtlichen Körperschaften und Anstalten
-verpflichten, sich gegen die Haftungsfolgen zu versichern.
-2 Die Regierung ist befugt, eine eigene öffentliche Versicherungskasse zu
-errichten.
+in Ausführung von Art. 55 Ziff. 12, Art. 108 und Art. 109 Abs. 2 der Kantonsverfassung vom 16. November 1890[^1], in Anwendung von Art. 61 und 342 Abs. 1 des Obligationenrechtes vom 30. März 1911[^2]
 
-II. Verantwortlichkeit der Behörden und öffentlichen Angestellten11
-Grundsatz
-Art. 7.12
-1
-Behördemitglieder und Angestellte sind für den Schaden verantwortlich,
+als Gesetz:[^3]
 
-den sie der öffentlich-rechtlichen Körperschaft oder Anstalt durch
-vorsätzliche oder grobfahrlässige Verletzung der Dienstpflicht zufügen.
-2 Als Angestellte gelten die Personen, die in einem öffentlich-rechtlichen
-Arbeitsverhältnis stehen, auch wenn sie nebenamtlich oder provisorisch
-angestellt sind.
+# (1.) I. Haftung der öffentlich-rechtlichen Körperschaften und Anstalten
 
-Rückgriff
-Art. 8.13
-1 Hat eine öffentlich-rechtliche Körperschaft oder Anstalt nach diesem Gesetz
-oder nach andern Vorschriften Ersatz geleistet, so steht ihr der Rückgriff auf
-die Behördemitglieder und Angestellten zu, die den Schaden vorsätzlich oder
-grobfahrlässig verursacht haben.
-2 Die Körperschaft oder Anstalt hat den Behördemitgliedern und
-Angestellten, die von einer Rückgriffsklage bedroht sind, von einem
-Schadenersatzbegehren unverzüglich Kenntnis zu geben. Sie kann ihnen im
-Sinn der Schweizerischen Zivilprozessordnung vom 19. Dezember 200814
-den Streit verkünden.
-Verantwortlichkeit mehrerer
-Art. 9.15
-1 Haben mehrere Behördemitglieder oder Angestellte einen Schaden
-gemeinsam verschuldet, so haben sie anteilsmässig, je nach der Grösse des
-Verschuldens, dafür aufzukommen.
-2
-Von den Mitgliedern einer Behörde wird vermutet, dass sie an deren
-Handlungen teilgenommen haben, sofern sie nicht das Gegenteil beweisen.
-3 Soweit Behördemitglieder und Angestellte einen Schaden vorsätzlich
-verursacht haben, kann auf solidarische Verantwortlichkeit erkannt werden.
-Geltendmachung
-Art. 10.16
-1
-Schadenersatz- oder Rückgriffsansprüche des Staates werden von der
-Regierung erhoben.
-2
-Gegenüber Mitgliedern der Regierung und dem Staatssekretär sowie
-gegenüber Mitgliedern des Kassationsgerichtes, des Kantonsgerichtes, der
-Anklagekammer und des Verwaltungsgerichtes bleibt die Geltendmachung
-dem Grossen Rat vorbehalten.
-3 Für die Gemeinden sind die Vorschriften des Gemeindegesetzes
-massgebend.
-Verjährung
-Art. 11.17
-1
-Der Schadenersatzanspruch verjährt innert zwei Jahren, nachdem das
-klageberechtigte Organ von der Schädigung Kenntnis erhalten hat, spätestens
-aber zehn Jahre nach der schädigenden Handlung.
-2 Der Rückgriffsanspruch verjährt innert zwei Jahren, nachdem Bestand und
-Umfang der Schadenersatzpflicht der öffentlich-rechtlichen Körperschaft oder
-Anstalt anerkannt oder gerichtlich festgestellt worden sind.
+###### Art. 1\* Grundsatz
 
-III. Gemeinsame Vorschriften
-Ergänzendes Recht
-Art. 12.
-1 Soweit dieses Gesetz keine eigene Regelung trifft, werden die Vorschriften
-des Obligationenrechtes18 als ergänzendes Recht entsprechend angewendet.
-2
-Anwendbar sind insbesondere die Grundsätze des Obligationenrechtes 19
-über den Ausschluss der Haftung bei Selbstverschulden des Geschädigten, die
-Festsetzung des Schadens und die Bemessung des Schadenersatzes sowie
-über die Leistung von Genugtuung.
-Vorbehalt abweichender Vorschriften
-Art. 13.20
-1 Dieses Gesetz findet keine Anwendung, wenn Bundesrecht anzuwenden ist
-und soweit abweichende kantonale Haftungs- und
-Verantwortlichkeitsvorschriften bestehen.
-2
-Der Staat oder die Gemeinde haftet jedoch nach den Vorschriften dieses
-Gesetzes auch für Schäden, die Dritten zugefügt werden, durch:
-a) ...
-b) die Mitglieder der vormundschaftlichen Behörden,
-c) den Handelsregisterführer und seine Aufsichtsbehörden,
-d) ...
+<sup>1</sup> Der Staat, die Gemeinden, die übrigen öffentlich-rechtlichen Körperschaften und die öffentlich-rechtlichen Anstalten des kantonalen Rechtes haften für den Schaden, den ihre Behörden und Angestellten in Ausübung dienstlicher Verrichtungen Dritten widerrechtlich zufügen.
 
-3 Der katholische und der evangelische Konfessionsteil können im Rahmen
+<sup>2</sup> Als Angestellte gelten auch Personen, die nebenamtlich, provisorisch oder privatrechtlich angestellt sind.
 
-ihrer Autonomie abweichende Vorschriften erlassen.
+<sup>3</sup> Der Geschädigte kann Behördemitglieder und Angestellte nicht unmittelbar belangen.
 
-Klage
-Art. 13bis.21
-1
-Der Zivilrichter beurteilt die öffentlich-rechtliche Klage.
-Unentgeltliche Rechtspflege
-Art. 14.
-1 22
+###### Art. 2\* Ausdehnung
 
-IIIbis. Sicherung von Schadenersatz- und Rückgriffsansprüchen
-gegen Behördemitglieder und Angestellte 23
-Sicherheitsleistung
-a) Grundsatz
-Art. 14bis.24
-1
-Behördemitglieder und Angestellte, die Geld oder Geldeswert verwahren
-oder verwalten, haben zur Deckung von Schadenersatz- und
-Rückgriffsansprüchen aus diesem Gesetz angemessene Sicherheit zu leisten.
-2 Diese Verpflichtung beginnt bei Amtsantritt.
-3
-Sie erlischt zwei Jahre nach dem Ausscheiden aus dem Amt, wenn keine
-Schadenersatz- oder Rückgriffsklage hängig oder kein Schadenersatzbegehren
-eingereicht ist.
-b) Übernahme
-Art. 14ter.25
-1
-Die öffentlich-rechtliche Körperschaft oder Anstalt kann die
-Sicherheitsleistung übernehmen durch:
-a) Beitritt zu einer Selbsthilfeorganisation öffentlich-rechtlicher
-Körperschaften und Anstalten, die vom zuständigen Departement
-anerkannt ist und seiner Aufsicht untersteht,
-b) Abschluss einer Versicherung.
-Ergänzende Vorschriften
-Art. 14quater.26
-1
-Die Regierung regelt durch Verordnung:
-a) die Ausgestaltung der Sicherheitsleistung,
-b) die Voraussetzungen für die Anerkennung von Selbsthilfeorganisationen.
+<sup>1</sup> Der Staat und die Gemeinden haften für den Schaden, der durch rechtmässige Massnahmen ihrer Polizeikräfte verursacht wird, wenn Einzelne schwer betroffen sind und besondere Umstände es rechtfertigen.
 
-IV. Schlussbestimmungen
-Abänderung bisherigen Rechtes
-Art. 15. 27
-Aufhebung bisherigen Rechtes
-Art. 16.
-1
+###### Art. 3 Einschränkung
 
-1. das Gesetz über Verantwortlichkeit der Mitglieder des Regierungsrates
-vom 24. Mai 183328,
-2. das Gesetz über die Verantwortlichkeit der Behörden, Beamten und
-öffentlichen Angestellten vom 4. Januar 188629,
-3. Art. 170 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
-vom 3. Juli 1911/22. Juni 194230.
+<sup>1</sup> Rechtskräftige Urteile, Entscheide und Verfügungen können nicht auf ihre Rechtmässigkeit überprüft werden.
 
-Vollzugsbeginn
-Art. 17.
-1 Der Regierungsrat bestimmt, wann dieses Gesetz in Vollzug tritt. 31
-2 Es findet keine Anwendung auf Schäden, die vor dem Vollzugsbeginn
-verursacht worden sind.
+###### Art. 4\* Verjährung
 
-Schlussbestimmungen des NG vom 4. Dezember 198032
-II.
-1. Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911/22. Juni 194233 wird wie folgt geändert:
+<sup>1</sup> Der Schadenersatzanspruch verjährt, wenn der Geschädigte nicht innert zwei Jahren, nachdem er von der Schädigung Kenntnis erhalten hat, spätestens aber zehn Jahre nach der schädigenden Handlung, das Schlichtungsgesuch[^4] einreicht.
 
-In Art. 74 werden die Worte «oder Mitglieder
-vormundschaftlicher Behörden» gestrichen.
+<sup>2</sup> Die Körperschaft oder Anstalt kann auf die Erhebung der Verjährungseinrede verzichten.
 
-Art. 180 wird aufgehoben.
-2. Das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und
-Konkurs vom 10. April 198034 wird wie folgt geändert:
+###### Art. 5 …
 
-Art. 32 wird aufgehoben.
-3. Das Gesetz betreffend die Amtskautionen vom 19. Juni 1899 35 wird
-aufgehoben.
-III.
-Dieses Nachtragsgesetz wird ab Beginn der Rechtsgültigkeit angewendet. Art.
-13 Abs. 2 findet auch Anwendung auf Schäden, die vor Vollzugsbeginn
-verursacht worden sind, wenn die schädigende Handlung bei Vollzugsbeginn
-noch andauert.
+###### Art. 6\* Versicherungspflicht
 
-Schlussbestimmungen des II. Nachtragsgesetzes vom 26. Mai 200036
-II.
-Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911/22. Juni 194237 wird wie folgt geändert:
-III. Zivilstandswesen
-I. Verordnung
-(ZGB 40, 119)
+<sup>1</sup> Die Regierung kann die öffentlich-rechtlichen Körperschaften und Anstalten verpflichten, sich gegen die Haftungsfolgen zu versichern.
 
-Art. 42.
-1
-Die Umschreibung der Zivilstandskreise, die Bestimmungen
-über die Wahl und die Besoldung der Zivilstandsbeamten und
-ihrer Stellvertreter, die Ordnung der Aufsicht über das
-Zivilstandswesen und die Regelung der im Umfange der
-kantonalen Zuständigkeit liegenden Vorschriften betreffend die
-Verkündigung, die Trauung und die Führung der
-Zivilstandsregister erfolgen auf dem Verordnungswege.38
-2. Haftung
-(ZGB 46)
+<sup>2</sup> Die Regierung ist befugt, eine eigene öffentliche Versicherungskasse zu errichten.
 
-Art. 42bis (neu).
-1
-Der Staat hat für den Schaden, den er wegen Verschuldens von
-Beamten oder Angestellten der Gemeindeverwaltung nach
-Art. 46 ZGB zu ersetzen hat, das Rückgriffsrecht auf die
-betreffende politische Gemeinde und im Fall der Vereinigung
-mehrerer politischer Gemeinden zu einem Zivilstandskreis auf
-diese im Verhältnis ihrer Bevölkerungszahl.
-III.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 39 wird wie
-folgt geändert:
+# (2.) II. Verantwortlichkeit der Behörden und öffentlichen Angestellten\*
 
-Überschrift vor Art. 72. Klage vor dem Zivilrichter
-Klagefälle
+###### Art. 7\* Grundsatz
 
-Art. 72.
-1
-Der Zivilrichter beurteilt:
-a)öffentlich-rechtliche Entschädigungsansprüche gegenüber
-Staat, öffentlich-rechtlichen Körperschaften oder Anstalten;
-b)...
-c)andere öffentlich-rechtliche Streitigkeiten, die durch
-besondere Gesetzesbestimmung dem Zivilrichter zugewiesen
-sind.
-Art. 73 wird aufgehoben.
-Massgebliche Vorschriften
+<sup>1</sup> Behördemitglieder und Angestellte sind für den Schaden verantwortlich, den sie der öffentlich-rechtlichen Körperschaft oder Anstalt durch vorsätzliche oder grobfahrlässige Verletzung der Dienstpflicht zufügen.
 
-Art. 74.
-1
-Die öffentlich-rechtliche Klage vor dem Zivilrichter richtet
+<sup>2</sup> Als Angestellte gelten die Personen, die in einem öffentlich-rechtlichen Arbeitsverhältnis stehen, auch wenn sie nebenamtlich oder provisorisch angestellt sind.
 
-sich nach den Vorschriften des Zivilprozessgesetzes vom
-20. Dezember 199040.
-2
-Richtet sich der Anspruch gegen ein Gemeinwesen, so kann
-die Klage erst erhoben werden, wenn die oberste in der Sache
-zuständige Verwaltungsbehörde des Gemeinwesens den
-Anspruch abgelehnt hat.
+###### Art. 8\* Rückgriff
 
-Art. 75 wird aufgehoben.
-Klage vor dem Zivilrichter
+<sup>1</sup> Hat eine öffentlich-rechtliche Körperschaft oder Anstalt nach diesem Gesetz oder nach andern Vorschriften Ersatz geleistet, so steht ihr der Rückgriff auf die Behördemitglieder und Angestellten zu, die den Schaden vorsätzlich oder grobfahrlässig verursacht haben.
 
-Art. 87.
-1
-Im Verfahren der öffentlich-rechtlichen Klage vor dem
-Zivilrichter richtet sich die Wiederaufnahme des Verfahrens
-nach den Vorschriften des Zivilprozessgesetzes betreffend die
-Revision41.
-IV.
-1. Dieses Nachtragsgesetz wird nicht angewendet auf Schäden, die vor dem
-Vollzugsbeginn dieses Nachtragsgesetzes verursacht worden sind.
-2. Die nach bisherigem Recht zuständige Instanz schliesst Verfahren, die bei
-Vollzugsbeginn dieses Nachtragsgesetzes bei ihr hängig sind, nach
-bisherigem Recht ab. Vor dem Bezirksammann hängige Verfahren werden
-dem Vermittler überwiesen.
-3. Das Bezirksgericht schliesst Verfahren nach dem Zivilprozessgesetz vom
-20. Dezember 199042, die am 1. Juli 1999 hängig waren und im Zeitpunkt
-des Vollzugsbeginns dieses Nachtragsgesetzes noch nicht abgeschlossen
-sind, in der Besetzung von drei Mitgliedern ab.
-4. Die nach Vollzugsbeginn dieses Nachtragsgesetzes gefällten Entscheide
-sind nach diesem Nachtragsgesetz weiterziehbar.
+<sup>2</sup> Die Körperschaft oder Anstalt hat den Behördemitgliedern und Angestellten, die von einer Rückgriffsklage bedroht sind, von einem Schadenersatzbegehren unverzüglich Kenntnis zu geben. Sie kann ihnen im Sinn der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^5] den Streit verkünden.
 
-1 Geändert durch Personalgesetz.
-2 nGS 1, 296; nGS 6, 453; nGS 13-65; nGS 17-59. Vom Grossen Rat
-erlassen am 28. Oktober 1959; nach unbenützter Referendumsfrist
-rechtsgültig geworden am 7. Dezember 1959, in Vollzug ab 1.Juli 1960.
-Geändert durch Art. 111 VRP vom 16. Mai 1965, nGS 16-35 (sGS 951.1);
-Art. 250 des Gemeindegesetzes vom 23. August 1979, nGS 15-59 (sGS
-151.2); Art. 53 PG vom 10. April 1980, nGS 15-69 (sGS 451.1); NG vom 4.
-Dezember 1980, nGS 15-60; Art. 310 ZPG vom 20. Dezember 1990, nGS 2639 (sGS 961.2); Art. 97 StVG vom 16. Juni 1994, nGS 29-68 (sGS 140.1);
-Abschnitt II Ziff. 1 des NG zum EG zum BG über Schuldbetreibung und
-Konkurs vom 7. November 1996, nGS 31-140 (sGS 971.1); Abschnitt II
-Ziff. 2 des NG zum StVG vom 1. Juli 1999, nGS 35-15 (sGS 140.1); Art. 342
-StP vom 1. Juli 1999, nGS 35-34 (sGS 962.1); II. NG zum VG vom 26. Mai
-2000, nGS 35-35; Art. 21. des EG-ZPO vom 15. Juni 2010, nGS 45-99 (sGS
-961.2); Art. 94 des Personalgesetzes vom 25. Januar 2011, nGS 47-31 (sGS
-143.1).
-3 Aufgehoben; nGS 25-61 (sGS 111.1).
-4 SR 220.
-5 Geändert durch Personalgesetz.
-6 Fassung gemäss II. NG.
-7 Geändert durch EG-ZPO, sGS 961.2.
-8 Art. 202 der Schweizerischen Zivilprozessordnung vom 19. Dezember
-2008, SR 272.
-9 Abs. 1 aufgehoben durch NG zum StVG; Abs. 2 aufgehoben durch ZPG.
-10 Fassung gemäss II. NG.
-11 Geändert durch Personalgesetz
-12 Geändert durch Personalgesetz.
-13 Geändert durch Personalgesetz.
-14 SR 272.
-15 Geändert durch Personalgesetz.
-16 Fassung gemäss II. NG.
-17 Fassung gemäss II. NG.
-18 Fassung des Ingresses gemäss NG.
-19 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
-(Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-20 Fassung gemäss II. NG.
-21 Eingefügt durch II. NG.
-22 Aufgehoben durch ZPG.
+###### Art. 9\* Verantwortlichkeit mehrerer
 
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
+<sup>1</sup> Haben mehrere Behördemitglieder oder Angestellte einen Schaden gemeinsam verschuldet, so haben sie anteilsmässig, je nach der Grösse des Verschuldens, dafür aufzukommen.
 
-Geändert durch Personalgesetz.
-Geändert durch Personalgesetz.
-Fassung gemäss II. NG.
-Fassung gemäss II. NG.
-Überholt durch Art. 249 GG.
-bGS 1, 239.
-bGS 1, 243.
-bGS 5, 3 (sGS 911.1).
-In Vollzug ab 1. Juli 1960, ABl 1959, 1119.
-nGS 15-60.
-sGS 911.1.
-sGS 971.1.
-bGS 1, 247 (sGS 161.13).
-nGS 35-35.
-sGS 911.1.
-ZStV, sGS 912.1.
-sGS 951.1.
-sGS 961.2.
-Art. 245 ff. ZPG, sGS 961.2.
-sGS 961.2.
+<sup>2</sup> Von den Mitgliedern einer Behörde wird vermutet, dass sie an deren Handlungen teilgenommen haben, sofern sie nicht das Gegenteil beweisen.
+
+<sup>3</sup> Soweit Behördemitglieder und Angestellte einen Schaden vorsätzlich verursacht haben, kann auf solidarische Verantwortlichkeit erkannt werden.
+
+###### Art. 10\* Geltendmachung
+
+<sup>1</sup> Schadenersatz- oder Rückgriffsansprüche des Staates werden von der Regierung erhoben.
+
+<sup>2</sup> Gegenüber Mitgliedern der Regierung und dem Staatssekretär sowie gegenüber Mitgliedern des Kassationsgerichtes, des Kantonsgerichtes, der Anklagekammer und des Verwaltungsgerichtes bleibt die Geltendmachung dem Grossen Rat vorbehalten.
+
+<sup>3</sup> Für die Gemeinden sind die Vorschriften des Gemeindegesetzes massgebend.
+
+###### Art. 11\* Verjährung
+
+<sup>1</sup> Der Schadenersatzanspruch verjährt innert zwei Jahren, nachdem das klageberechtigte Organ von der Schädigung Kenntnis erhalten hat, spätestens aber zehn Jahre nach der schädigenden Handlung.
+
+<sup>2</sup> Der Rückgriffsanspruch verjährt innert zwei Jahren, nachdem Bestand und Umfang der Schadenersatzpflicht der öffentlich-rechtlichen Körperschaft oder Anstalt anerkannt oder gerichtlich festgestellt worden sind.
+
+# (3.) III. Gemeinsame Vorschriften
+
+###### Art. 12 Ergänzendes Recht
+
+<sup>1</sup> Soweit dieses Gesetz keine eigene Regelung trifft, werden die Vorschriften des Obligationenrechtes als ergänzendes Recht entsprechend angewendet.\*
+
+<sup>2</sup> Anwendbar sind insbesondere die Grundsätze des Obligationenrechtes[^6] über den Ausschluss der Haftung bei Selbstverschulden des Geschädigten, die Festsetzung des Schadens und die Bemessung des Schadenersatzes sowie über die Leistung von Genugtuung.
+
+###### Art. 13\* Vorbehalt abweichender Vorschriften
+
+<sup>1</sup> Dieses Gesetz findet keine Anwendung, wenn Bundesrecht anzuwenden ist und soweit abweichende kantonale Haftungs- und Verantwortlichkeitsvorschriften bestehen.
+
+<sup>2</sup> Der Staat oder die Gemeinde haftet jedoch nach den Vorschriften dieses Gesetzes auch für Schäden, die Dritten zugefügt werden, durch:
+
+- a) …
+- b)\* …
+- c) den Handelsregisterführer und seine Aufsichtsbehörden,
+- d) …
+
+<sup>3</sup> Der katholische und der evangelische Konfessionsteil können im Rahmen ihrer Autonomie abweichende Vorschriften erlassen.
+
+###### Art. 13<sup>bis</sup>\* Klage
+
+<sup>1</sup> Der Zivilrichter beurteilt die öffentlich-rechtliche Klage.
+
+###### Art. 14\* …
+
+# (3<sup>bis</sup>.) IIIbis. Sicherung von Schadenersatz- und Rückgriffsansprüchen gegen Behördemitglieder und Angestellte\*
+
+###### Art. 14<sup>bis</sup>\* Sicherheitsleistung a) Grundsatz
+
+<sup>1</sup> Behördemitglieder und Angestellte, die Geld oder Geldeswert verwahren oder verwalten, haben zur Deckung von Schadenersatz- und Rückgriffsansprüchen aus diesem Gesetz angemessene Sicherheit zu leisten.
+
+<sup>2</sup> Diese Verpflichtung beginnt bei Amtsantritt.
+
+<sup>3</sup> Sie erlischt zwei Jahre nach dem Ausscheiden aus dem Amt, wenn keine Schadenersatz- oder Rückgriffsklage hängig oder kein Schadenersatzbegehren eingereicht ist.
+
+###### Art. 14<sup>ter</sup>\* b) Übernahme
+
+<sup>1</sup> Die öffentlich-rechtliche Körperschaft oder Anstalt kann die Sicherheitsleistung übernehmen durch:
+
+- a) Beitritt zu einer Selbsthilfeorganisation öffentlich-rechtlicher Körperschaften und Anstalten, die vom zuständigen Departement anerkannt ist und seiner Aufsicht untersteht,
+- b) Abschluss einer Versicherung.
+
+###### Art. 14<sup>quater</sup>\* Ergänzende Vorschriften
+
+<sup>1</sup> Die Regierung regelt durch Verordnung:
+
+- a) die Ausgestaltung der Sicherheitsleistung,
+- b) die Voraussetzungen für die Anerkennung von Selbsthilfeorganisationen.
+
+# (4.) IV. Schlussbestimmungen
+
+###### Art. 15 Abänderung bisherigen Rechtes[^7]
+
+###### Art. 16 Aufhebung bisherigen Rechtes
+
+<sup>1</sup>
+
+- 1. das Gesetz über Verantwortlichkeit der Mitglieder des Regierungsrates vom 24. Mai 1833,[^8]
+- 2. das Gesetz über die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten vom 4. Januar 1886,[^9]
+- 3. Art. 170 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 3. Juli 1911/22. Juni 1942.[^10]
+
+###### Art. 17 Vollzugsbeginn
+
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Vollzug tritt.[^11]
+
+<sup>2</sup> Es findet keine Anwendung auf Schäden, die vor dem Vollzugsbeginn verursacht worden sind.
+
+nGS 35–36
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 35–36 | 07.12.1959 | 01.07.1960 |
+| Erlasstitel | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
+| Art. 1 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
+| Art. 2 | geändert | 35–35 | 26.05.2000 | *keine Angabe* |
+| Art. 4 | geändert | 45–99 | 15.06.2010 | *keine Angabe* |
+| Art. 5, Abs. 1 | aufgehoben | 29–68 | 16.06.1994 | *keine Angabe* |
+| Art. 5, Abs. 2 | aufgehoben | 26–39 | 20.12.1990 | *keine Angabe* |
+| Art. 6 | geändert | 35–35 | 26.05.2000 | *keine Angabe* |
+| Gliederungstitel 2. | geändert | 47-31 | 25.01.2011 | *keine Angabe* |
+| Art. 7 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
+| Art. 8 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
+| Art. 9 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
+| Art. 10 | geändert | 35–35 | 26.05.2000 | *keine Angabe* |
+| Art. 11 | geändert | 35–35 | 26.05.2000 | *keine Angabe* |
+| Art. 12, Abs. 1 | geändert | 15-60 | 04.12.1980 | *keine Angabe* |
+| Art. 13 | geändert | 35–35 | 26.05.2000 | *keine Angabe* |
+| Art. 13, Abs. 2, b) | aufgehoben | 47–149 | 24.04.2012 | 01.01.2013 |
+| Art. 13<sup>bis</sup> | eingefügt | 35–35 | 26.05.2000 | *keine Angabe* |
+| Art. 14 | aufgehoben | 26-39 | 20.12.1990 | *keine Angabe* |
+| Gliederungstitel 3<sup>bis</sup>. | geändert | 47-31 | 25.01.2011 | *keine Angabe* |
+| Art. 14<sup>bis</sup> | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
+| Art. 14<sup>ter</sup> | geändert | 35–35 | 26.05.2000 | *keine Angabe* |
+| Art. 14<sup>quater</sup> | geändert | 35–35 | 26.05.2000 | *keine Angabe* |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 07.12.1959 | 01.07.1960 | Erlass | Grunderlass | 35–36 |
+| 04.12.1980 | *keine Angabe* | Art. 12, Abs. 1 | geändert | 15-60 |
+| 20.12.1990 | *keine Angabe* | Art. 5, Abs. 2 | aufgehoben | 26–39 |
+| 20.12.1990 | *keine Angabe* | Art. 14 | aufgehoben | 26-39 |
+| 16.06.1994 | *keine Angabe* | Art. 5, Abs. 1 | aufgehoben | 29–68 |
+| 26.05.2000 | *keine Angabe* | Art. 2 | geändert | 35–35 |
+| 26.05.2000 | *keine Angabe* | Art. 6 | geändert | 35–35 |
+| 26.05.2000 | *keine Angabe* | Art. 10 | geändert | 35–35 |
+| 26.05.2000 | *keine Angabe* | Art. 11 | geändert | 35–35 |
+| 26.05.2000 | *keine Angabe* | Art. 13 | geändert | 35–35 |
+| 26.05.2000 | *keine Angabe* | Art. 13<sup>bis</sup> | eingefügt | 35–35 |
+| 26.05.2000 | *keine Angabe* | Art. 14<sup>ter</sup> | geändert | 35–35 |
+| 26.05.2000 | *keine Angabe* | Art. 14<sup>quater</sup> | geändert | 35–35 |
+| 15.06.2010 | *keine Angabe* | Art. 4 | geändert | 45–99 |
+| 25.01.2011 | *keine Angabe* | Erlasstitel | geändert | 47–31 |
+| 25.01.2011 | *keine Angabe* | Art. 1 | geändert | 47–31 |
+| 25.01.2011 | *keine Angabe* | Gliederungstitel 2. | geändert | 47-31 |
+| 25.01.2011 | *keine Angabe* | Art. 7 | geändert | 47–31 |
+| 25.01.2011 | *keine Angabe* | Art. 8 | geändert | 47–31 |
+| 25.01.2011 | *keine Angabe* | Art. 9 | geändert | 47–31 |
+| 25.01.2011 | *keine Angabe* | Gliederungstitel 3<sup>bis</sup>. | geändert | 47-31 |
+| 25.01.2011 | *keine Angabe* | Art. 14<sup>bis</sup> | geändert | 47–31 |
+| 24.04.2012 | 01.01.2013 | Art. 13, Abs. 2, b) | aufgehoben | 47–149 |
+
+[^1]: Aufgehoben; nGS 25–61 (sGS 111.1).
+[^2]: SR 220.
+[^3]: Abgekürzt VG. nGS 1, 296; nGS 6, 453; nGS 13–65; nGS 17–59. Vom Grossen Rat erlassen am 28. Oktober 1959; nach unbenützter Referendumsfrist rechtsgültig geworden am 7. Dezember 1959, in Vollzug ab 1.Juli 1960.
+[^4]: Art. 202 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
+[^5]: SR 272.
+[^6]: BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
+[^7]: Überholt durch Art. 249 GG.
+[^8]: bGS 1, 239.
+[^9]: bGS 1, 243.
+[^10]: bGS 5, 3 (sGS 911.1).
+[^11]: In Vollzug ab 1. Juli 1960, ABl 1959, 1119.
