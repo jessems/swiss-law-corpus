@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/53926/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/53929/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10137"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 405
 Verordnung
 zum Gesetz über die Volksschulbildung
 (Volksschulbildungsverordnung)
-vom 16. Dezember 2008* (Stand 1. August 2012)
+vom 16. Dezember 2008* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 37 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom
@@ -272,7 +272,6 @@ f. für Stammklassen im integrierten Modell mindestens 15 und höchstens 22 Lern
 g. bei Halbklassenunterricht in den Fächern Technisches Gestalten und Hauswirtschaft
 mindestens 8 und höchstens 16 Lernende, für Klassen des Niveaus C mindestens 6
 und höchstens 12 Lernende. 15
-
 1
 
 12
@@ -349,7 +348,6 @@ Eingefügt durch Änderung vom 29. November 2011, in Kraft seit dem 1. August 20
 Nr. 405
 
 2
-
 Sie plant und koordiniert die gesamte Lehrmittelbeschaffung für die Volksschule und
 hat insbesondere folgende Aufgaben:
 – Beurteilung von neuen Lehrmitteln,
@@ -371,6 +369,7 @@ Lernenden angepasst sein.
 
 Dispensationen vom Unterricht
 Lernende können auf begründetes Gesuch der Erziehungsberechtigten hin vom Unterricht ganz oder teilweise dispensiert werden.
+
 1
 
 2
@@ -460,9 +459,7 @@ Die Zeiten der vier Betreuungselemente können von den Gemeinden an die Stundenp
 –
 
 3
-
 Die Gemeinden erheben den Bedarf an schul- und familienergänzenden Tagesstrukturen einmal pro Jahr und stellen gestützt auf die Bedarfserhebung entsprechende Angebote zur Verfügung.
-
 4
 
 Die Gemeinden können die Angebote selbst oder mit anderen Gemeinden erbringen
@@ -539,7 +536,7 @@ der Lernenden. Die Dienststelle Volksschulbildung erlässt Weisungen.
 
 Der Schulausschluss dauert in der Regel höchstens sechs Schulwochen pro Schuljahr.
 Über einen vollständigen Ausschluss von mehr als zwei Wochen wird die zuständige
-Vormundschaftsbehörde informiert.
+Kindes- und Erwachsenenschutzbehörde informiert. 19
 4
 
 Der oder dem betroffenen Lernenden ist vor Anordnung einer Disziplinarmassnahme
@@ -585,14 +582,17 @@ Straftatbestände
 Erziehungsberechtigte, die für unentschuldigte Schulversäumnisse von Lernenden verantwortlich sind oder die nicht an angeordneten Gesprächen teilnehmen, können von der
 Schulleitung mit einer Ordnungsbusse bis zu 1500 Franken gebüsst werden. Im Wiederholungsfall können die verantwortlichen Erziehungsberechtigten, sofern sie von der
 Schulleitung bereits mit einer Ordnungsbusse bestraft worden sind, von der Schulpflege
-mit einer Busse bis zu 3000 Franken bestraft werden. 19
+mit einer Busse bis zu 3000 Franken bestraft werden. 20
 2
+
 Die Trägerschaft oder die Leitung von Privatschulen sowie Privatunterricht erteilende
 Personen, die gegen die in der Betriebsbewilligung enthaltenen Bedingungen verstossen
 oder Anordnungen der zuständigen Behörden nicht befolgen, können vom Bildungsund Kulturdepartement mit einer Busse bis zu 3000 Franken bestraft werden.
 
 19
+20
 
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
 Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162).
 
 10
@@ -611,7 +611,6 @@ Lehrpersonen verfügen in der Regel über eine stufen- und fachgemässe Ausbildu
 
 Stellen können ausnahmsweise mit Lehrpersonen besetzt werden, welche nicht oder
 noch nicht über eine stufen- und fachgemässe Ausbildung verfügen, falls keine qualifizierten und geeigneten Bewerberinnen oder Bewerber vorhanden sind.
-
 3
 
 Die Dienststelle Volksschulbildung kann die Unterrichtstätigkeit von Lehrpersonen
@@ -630,7 +629,7 @@ Das Bildungs- und Kulturdepartement entscheidet auf Antrag der Schulpflege oder 
 Amtes wegen.
 
 VI. Qualitätsmanagement
-§ 23a 20
+§ 23a 21
 
 Elemente des Qualitätsmanagements
 
@@ -658,7 +657,7 @@ an der Schule beteiligten als auch aussenstehende Personen mit ein.
 
 Die Ergebnisse der internen Evaluation werden zusammen mit einem daraus abgeleiteten Massnahmenplan in einem Bericht an die Schulpflege festgehalten.
 
-20
+21
 
 Eingefügt durch Änderung vom 29. September 2009, in Kraft seit dem 1. Januar 2010 (G 2009 283).
 
@@ -697,10 +696,11 @@ Kantonsbeiträge
 
 Die Kantonsbeiträge werden an die Wohnortsgemeinden der Lernenden, welche eine
 öffentliche Schule besuchen, ausgerichtet.
+
 2
 
 Für Lernende, die auf das zweite Semester des Schuljahres in den Kindergarten oder
-die Basisstufe eintreten, wird den Wohnortsgemeinden die Hälfte des jährlichen Kantonsbeitrages ausgerichtet. 21
+die Basisstufe eintreten, wird den Wohnortsgemeinden die Hälfte des jährlichen Kantonsbeitrages ausgerichtet. 22
 3
 
 Die Beiträge werden monatlich ausgezahlt.
@@ -717,7 +717,7 @@ von Beiträgen an die zur Verfügung stehenden und durchschnittlich belegten Pl�
 und dieser Verordnung sowie die gemeinsam von der Dienststelle Volksschulbildung
 und dem Verband Luzerner Gemeinden erlassenen Richtlinien eingehalten werden.
 
-21
+22
 
 Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162). Der
 bisherige Absatz 2 wurde neu zu Absatz 3.
@@ -742,7 +742,7 @@ wird wie folgt auf die einzelnen Elemente aufgeteilt:
 Sofern Gemeinden schul- und familienergänzende Tagesstrukturen zusammen mit anderen Gemeinden anbieten, haben die Wohnortsgemeinden die Schulgeldkosten zu
 übernehmen.
 
-§ 29 22
+§ 29 23
 
 Regionale Angebote
 
@@ -786,7 +786,7 @@ Spitalschule, welche nicht als Sonderschule anerkannt ist, übernehmen der Kanto
 die Wohnortsgemeinde die Kosten für den Unterricht gemäss der Kostenaufteilung für
 Regelklassen im Volksschulbereich.
 
-22
+23
 
 Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. August 2011 (G 2011 135).
 
@@ -799,11 +799,11 @@ VIII. Schlussbestimmungen
 
 Rechtsmittel
 
-Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung und des Gesetzes über die Verwaltungsrechtspflege 23 schriftlich und begründet Beschwerde geführt werden.
+Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung und des Gesetzes über die Verwaltungsrechtspflege 24 schriftlich und begründet Beschwerde geführt werden.
 
 § 33
 
-Übergangsbestimmungen 24
+Übergangsbestimmungen 25
 
 1
 
@@ -813,17 +813,17 @@ eingeführt haben.
 2
 
 Die Vorgaben gemäss den §§ 3c, 3d und 3e gelten ab Sekundarschuljahrgang
-2012/2013. 25
+2012/2013. 26
 3
 
 Der halbjährliche Eintritt nach § 3a Absatz 3 ist möglich, sobald die Gemeinde den
-zweijährigen Kindergarten eingeführt hat. 26
+zweijährigen Kindergarten eingeführt hat. 27
 
 § 34
 
 Aufhebung eines Erlasses
 
-Die Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordnung) vom 21. Dezember 1999 27 wird aufgehoben.
+Die Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordnung) vom 21. Dezember 1999 28 wird aufgehoben.
 
 § 35
 
@@ -836,14 +836,14 @@ Im Namen des Regierungsrates
 Der Präsident: Markus Dürr
 Der Staatsschreiber: Markus Hodel
 
-23
+24
 
 SRL Nr. 40
 Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162).
 Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162).
-26
-Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162).
 27
+Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162).
+28
 G 1999 369 (SRL Nr. 405)
-24
 25
+26
