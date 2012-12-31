@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.513"
 title: "Einführungsverordnung zum Bundesgesetz über Voraussetzungen und Verfahren bei Sterilisationen"
 lang: "de"
-version: "2006-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.513/versions/584/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.513/versions/1627/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsverordnung zum Bundesgesetz über Voraussetzungen und Verfahren bei 
 
 (V SterG)
 
-Vom 11.05.2005 (Stand 01.01.2006)
+Vom 11.05.2005 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -25,15 +25,15 @@ beschliesst:
 
 ###### § 1 Gerichtliche Beurteilung
 
-<sup>1</sup> Für die gerichtliche Beurteilung des Entscheides der vormundschaftlichen Aufsichtsbehörde (Art. 9 Sterilisationsgesetz) ist die Vormundschaftskammer des Obergerichts zuständig.
+<sup>1</sup> Für die gerichtliche Beurteilung des Entscheides der Erwachsenenschutzbehörde (Art. 9 Sterilisationsgesetz) ist das Obergericht (Zivilgericht) gemäss § 65d des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^2] zuständig. \*
 
 ###### § 2 \* Meldestelle
 
-<sup>1</sup> Die Berichterstattung über die Sterilisation einer entmündigten oder dauernd urteilsunfähigen Person (Art. 10 Abs. 2 Sterilisationsgesetz) erfolgt an den Kantonsärztlichen Dienst des Departements Gesundheit und Soziales.
+<sup>1</sup> Die Berichterstattung über die Sterilisation einer unter umfassender Beistandschaft stehenden oder dauernd urteilsunfähigen Person (Art. 10 Abs. 2 Sterilisationsgesetz) erfolgt an den Kantonsärztlichen Dienst des Departements Gesundheit und Soziales. \*
 
 ###### § 3 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Sterilisation unmündiger und entmündigter Personen vom 7. November 2001[^2] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Sterilisation unmündiger und entmündigter Personen vom 7. November 2001[^3] wird aufgehoben.
 
 ###### § 4 Publikation und Inkrafttreten
 
@@ -59,13 +59,18 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | 11.05.2005 | 01.07.2005 | Erlass | Erstfassung | 2005 S. 187 |
 | 23.11.2005 | 01.01.2006 | § 2 | totalrevidiert | 2005 S. 748 |
+| 30.05.2012 | 01.01.2013 | § 1 Abs. 1 | geändert | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 2 Abs. 1 | geändert | 2012/6-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.05.2005 | 01.07.2005 | Erstfassung | 2005 S. 187 |
+| § 1 Abs. 1 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 2 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 748 |
+| § 2 Abs. 1 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 
 [^1]: SR 211.111.1
-[^2]: AGS 2001 S. 248
+[^2]: SAR 210.100
+[^3]: AGS 2001 S. 248
