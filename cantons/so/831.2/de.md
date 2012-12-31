@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/81013/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/81015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "pdf"
 ---
 
 831.2
 Sozialverordnung (SV)
-Vom 29. Oktober 2007 (Stand 1. Januar 2012)
+Vom 29. Oktober 2007 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 173 des Sozialgesetzes (SG) vom 31. Januar 2007 1)
@@ -226,7 +226,7 @@ darüber in Kenntnis zu setzen.
 sie die gesetzlichen Voraussetzungen nicht mehr, so hat sie die Änderungen dem Regierungsrat zur Kenntnis zu bringen.
 2
 Der Verzicht einer Familienausgleichskasse auf die Anerkennung kann
-nur auf ein Jahresende erfolgen. Er ist dem Regierungsrat bis zum 30. Sep tember anzuzeigen.
+nur auf ein Jahresende erfolgen. Er ist dem Regierungsrat bis zum 30. September anzuzeigen.
 § 17
 3. Begriff der Berufsverbände
 1
@@ -280,7 +280,8 @@ Durchführung des Lastenausgleichs betreffend Finanzierung der Familienzulagen a
 aus den entsprechenden Lastenausgleichszahlungen nicht gedeckt werden
 können.*
 3
-Die Vergütung der Kosten der Kontrollaufgaben der kantonalen Familienausgleichskasse über die nicht ihr angeschlossenen Arbeitgebenden richtet sich nach § 19 Absatz 2.*
+Die Vergütung der Kosten der Kontrollaufgaben der kantonalen Familienausgleichskasse über die nicht ihr angeschlossenen Beitragspflichtigen
+richtet sich nach § 19 Absatz 2.*
 § 22* 4. Berichtsjahr
 1
 Für die Familienausgleichskassen gilt das Kalenderjahr als Berichtsjahr.
@@ -294,7 +295,7 @@ Private Familienausgleichskassen dürfen nur Mitglieder ihrer Gründerverbände 
 5
 
 831.2
-Sie sind verpflichtet, Arbeitgebenden, welche diese Voraussetzung erfüllen, den Beitritt zu gewähren.
+Sie sind verpflichtet, Arbeitgebenden und Selbständigerwerbenden, welche diese Voraussetzung erfüllen, den Beitritt zu gewähren.*
 2
 
 § 24
@@ -351,7 +352,7 @@ Arbeitslosenversicherungsgesetzgebung.
 1
 Das Amt für Wirtschaft und Arbeit regelt die Organisation der öffentlichen Arbeitslosenkasse.
 2
-Das Amt für Wirtschaft und Arbeit handelt für den Kanton, soweit er Trä ger im Sinne von Artikel 79 AVIG1) ist.
+Das Amt für Wirtschaft und Arbeit handelt für den Kanton, soweit er Träger im Sinne von Artikel 79 AVIG1) ist.
 § 31
 Logistik-Stelle (LAM), § 43 SG
 1
@@ -460,7 +461,7 @@ Einwohnergemeinden
 § 37
 Taxgenehmigung, § 52 SG
 1
-Basis für die Festlegung der Taxen in streitigen Fällen, bildet die individu elle Einstufung der Pflege und Betreuungsbedürftigkeit einer Person.
+Basis für die Festlegung der Taxen in streitigen Fällen, bildet die individuelle Einstufung der Pflege und Betreuungsbedürftigkeit einer Person.
 
 8
 
@@ -477,10 +478,8 @@ Rahmen von +/-20% den geänderten Verhältnissen anpassen. Als anerkanntes Dossi
 a)
 im Sozialhilferecht, jedes beim Kanton angemeldetes Dossier, welches im jeweiligen Stichjahr mit Unterstützungsleistungen bebucht
 wurde;
-b)
-im Vormundschaftsrecht, jede geführte Vormundschaft, Beiratschaft
-und Beistandschaft, die im Mündelregister eingetragen ist, unabhängig davon, ob sie von einer Amts- oder Privatperson geführt
-wird.
+b)* im Kindes- und Erwachsenenschutz, jede Beistandschaft und Vormundschaft, die für eine Kindes- und Erwachsenenschutzbehörde
+des Kantons Solothurn geführt wird, unabhängig davon, ob von einer Amts- oder Privatperson geführt.
 3
 Für die Aufwändungen der Anlaufstelle (Intake) haben sich die Einwohnergemeinden mit zwei Franken pro Einwohner oder Einwohnerin zu beteiligen.
 4
@@ -584,8 +583,7 @@ Anmeldung*
 Arbeitnehmende, die Anspruch auf Familienzulagen erheben, haben mit
 den nötigen Unterlagen und Ausweisen beim Arbeitgeber eine Anmeldung einzureichen.*
 2
-Arbeitnehmende nicht beitragspflichtiger Arbeitgebender und nichterwerbstätige Personen haben der zuständigen Familienausgleichskasse eine
-Anmeldung mit den nötigen Unterlagen und Ausweisen einzureichen.*
+Arbeitnehmende nicht beitragspflichtiger Arbeitgebender, Selbständigerwerbende und nichterwerbstätige Personen haben der zuständigen Familienausgleichskasse eine Anmeldung mit den nötigen Unterlagen und Ausweisen einzureichen.*
 § 47
 Lohn, § 68 SG
 1
@@ -647,7 +645,6 @@ Auszahlung an Arbeitnehmende*
 Die Familienzulagen werden jeweils auf Monatsende fällig.*
 2
 Werden sie gleichzeitig mit dem Lohn ausgerichtet, so sind sie ziffernmässig gesondert aufzuführen.
-
 11
 
 831.2
@@ -662,17 +659,17 @@ Absatz 2 SG
 1
 Von nichterwerbstätigen Personen werden Beiträge in Höhe von 15 %
 des persönlichen AHV-Jahresbeitrags erhoben.
-§ 59ter* Ausrichtung an Arbeitnehmende nicht beitragspflichtiger Arbeitgebender und nichterwerbstätige Personen
+§ 59ter* Ausrichtung an Arbeitnehmende nicht beitragspflichtiger Arbeitgebender, Selbständigerwerbende und nichterwerbstätige Personen*
 1
 Die Familienzulagen werden grundsätzlich jeweils auf Monatsende fällig.
 2
 Die Familienzulagen werden grundsätzlich im Rahmen der periodischen
 Abrechnungen über die persönlichen Beiträge der Arbeitnehmenden nicht
-beitragspflichtiger Arbeitgebender und der nichterwerbstätigen Personen
-ausgewiesen.
+beitragspflichtiger Arbeitgebender, der Selbständigerwerbenden und der
+nichterwerbstätigen Personen ausgewiesen.*
 3
 Die fälligen Familienzulagen können verrechnet werden mit Forderungen
-aufgrund des Sozialgesetzes und des FamZG 1) sowie Forderungen nach Artikel 20 Absatz 2 AHVG2). Allfällige Guthaben sind in der Regel auszuzahlen.
+aufgrund des Sozialgesetzes und des FamZG1) sowie Forderungen nach Artikel 20 Absatz 2 AHVG2). Allfällige Guthaben sind in der Regel auszuzahlen.
 § 60*
 
 …
@@ -706,7 +703,7 @@ SR 831.10.
 Familienausgleichskassen, welche die Lastenausgleichszahlung nicht innert 30 Tagen ab Rechnungsstellung leisten, haben Verzugszinsen ab dem
 Tag, der dem Zeitpunkt des Ablaufs der Zahlungsfrist folgt, zu entrichten.
 Wenn die Angaben nach Absatz 1 nicht bis zum genannten Termin eingereicht werden, sind Verzugszinsen ab dem 1. August zu entrichten. Ergänzend gelten sinngemäss die Bestimmungen des Bundesgesetzes über den
-Allgemeinen Teil des Sozialversicherungsrechts (ATSG)3) und des AHVG.
+Allgemeinen Teil des Sozialversicherungsrechts (ATSG) 3) und des AHVG.
 4
 Die Ausgleichszahlungen nach § 75 Absatz 2 SG werden grundsätzlich bis
 zum 31. August ausgerichtet. Wenn die zur Berechnung erforderlichen Angaben der Familienausgleichskassen nicht fristgerecht gemeldet werden,
@@ -1134,7 +1131,7 @@ regelt die Einzelheiten.
 § 92
 Amt für soziale Sicherheit
 1
-Das Amt für soziale Sicherheit nimmt alle Aufgaben namens des Departementes wahr, beaufsichtigt die Sozialkommission in fachlicher und finanzieller Hinsicht, nimmt die Prüfhandlungen vor und erstellt alle für den Vollzug notwendigen Merkblätter und Formulare.
+Das Amt für soziale Sicherheit nimmt alle Aufgaben namens des Departementes wahr, beaufsichtigt die Sozialkommission in fachlicher und finanzieller Hinsicht, nimmt die Prüfhandlungen vor und erstellt alle für den Voll zug notwendigen Merkblätter und Formulare.
 2
 Das Amt für soziale Sicherheit reicht die Forderungen aufgrund des von
 der Amtschreiberei angezeigten Inventars über den Vermögensnachlass
@@ -1174,7 +1171,8 @@ Personen, die mit rechtskräftigem Nichteintretens- oder Abweisungsentscheid weg
 Darlehen
 1
 Bei einer vorübergehenden Notlage nach sozialhilferechtlichen Kriterien
-können die Sozialorgane der hilfesuchenden Person zur Sicherung des Lebensunterhaltes ein Darlehen gewähren.
+können die Sozialorgane der hilfesuchenden Person zur Sicherung des
+Lebensunterhaltes ein Darlehen gewähren.
 § 95
 Mitteilung und Abrechnung mit den Sozialregionen
 1
@@ -1247,7 +1245,7 @@ r)
 
 die Verordnung über die Verwendung des Alkoholzehntels vom
 27. Juni 19391);
-die Pflegekinderverordnung vom 2. Juni 19872);
+die Pflegekinderverordnung vom 2. Juni 1987 2);
 die Verordnung über die vorläufige Einführung des neuen Obligationenrechts über die Miete und die nicht landwirtschaftliche Pacht
 vom 29. Mai 19903);
 die Verordnung über das Bestattungswesen vom 13. Juni 1969 4);
@@ -1309,8 +1307,8 @@ Kraft. Die zuständige Behörde kann diese erneut vollständig überprüfen.
 1
 Bis zum 31. Dezember 2013 können Personen ohne die vorausgesetzten
 Qualifikationen als Fachmitarbeitende eingestellt werden, wenn sie während mindestens dreier Jahre in einer Einwohnergemeinde beruflich in der
-sozialen Arbeit, in der Sozialhilfe oder in der Vormundschaft erwerbstätig
-waren.
+sozialen Arbeit, in der Sozialhilfe oder im Kindes- und Erwachsenenschutz
+erwerbstätig waren.*
 § 100* …
 § 101 Inkrafttreten
 1
@@ -1545,20 +1543,59 @@ GS 2011, 54
 831.2
 Beschluss
 31.10.2011
-
-26
+03.09.2012
+03.09.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
 
 Inkrafttreten
 01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
 § 70 Abs. 2
+§ 38 Abs. 2, b)
+§ 99bis Abs. 1
+§ 21 Abs. 3
+§ 23 Abs. 2
+§ 46 Abs. 2
+§ 59ter
+
+11.12.2012
+
+01.01.2013
+
+§ 59ter Abs. 2
+
+26
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
 geändert
 
 GS Fundstelle
 GS 2011, 54
+GS 2012, 55
+GS 2012, 55
+GS 2012, 81
+GS 2012, 81
+GS 2012, 81
+GS 2012, 81
+GS 2012, 81
 
 831.2
 * Änderungstabelle - Nach Artikel
@@ -1581,9 +1618,12 @@ Inkrafttreten
 § 19 Abs. 3
 § 21 Abs. 2
 § 21 Abs. 3
+§ 21 Abs. 3
 § 22
+§ 23 Abs. 2
 § 28 Abs. 2
 § 38
+§ 38 Abs. 2, b)
 § 39
 Titel 3.2.
 Titel 3.2.1.
@@ -1593,9 +1633,12 @@ Titel 3.2.1.
 25.11.2008
 25.11.2008
 25.11.2008
+11.12.2012
 25.11.2008
+11.12.2012
 25.11.2008
 17.06.2008
+03.09.2012
 17.06.2008
 25.11.2008
 25.11.2008
@@ -1605,15 +1648,19 @@ Titel 3.2.1.
 01.01.2009
 01.01.2009
 01.01.2009
+01.01.2013
+01.01.2009
+01.01.2013
 01.01.2009
 01.01.2009
-01.01.2009
+01.01.2013
 01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
 
 § 46 Abs. 1
+§ 46 Abs. 2
 § 46 Abs. 2
 § 48
 § 49
@@ -1629,6 +1676,7 @@ Titel 3.2.1.
 
 25.11.2008
 25.11.2008
+11.12.2012
 25.11.2008
 25.11.2008
 25.11.2008
@@ -1643,6 +1691,7 @@ Titel 3.2.1.
 
 01.01.2009
 01.01.2009
+01.01.2013
 01.01.2009
 01.01.2009
 01.01.2009
@@ -1667,6 +1716,19 @@ Titel 3.2.1.
 § 59 Abs. 1
 § 59bis
 § 59ter
+§ 59ter
+
+25.11.2008
+25.11.2008
+25.11.2008
+11.12.2012
+
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2013
+
+§ 59ter Abs. 2
 § 60
 § 60bis
 § 60ter
@@ -1674,17 +1736,8 @@ Titel 3.2.1.
 Titel 3.2.2.
 § 63
 § 64
-§ 65 Abs. 4
-§ 70 Abs. 1
-§ 70 Abs. 2
-Titel 4.5.
-§ 91bis
-§ 99
-§ 99bis
 
-25.11.2008
-25.11.2008
-25.11.2008
+11.12.2012
 25.11.2008
 25.11.2008
 25.11.2008
@@ -1692,6 +1745,94 @@ Titel 4.5.
 25.11.2008
 31.03.2009
 07.12.2009
+
+01.01.2013
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2010
+01.01.2010
+
+Änderung
+totalrevidiert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+geändert
+eingefügt
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+totalrevidiert
+
+GS Fundstelle
+GS 2012, 81
+GS 2012, 81
+GS 2012, 55
+GS 2012, 81
+GS 2012, 81
+GS 2012, 81
+-
+
+27
+
+831.2
+Element
+§ 65 Abs. 4
+§ 70 Abs. 1
+§ 70 Abs. 2
+Titel 4.5.
+§ 91bis
+§ 99
+§ 99bis
+§ 99bis Abs. 1
+§ 100
+
+28
+
+Beschluss
 07.12.2009
 31.10.2011
 31.10.2011
@@ -1699,98 +1840,33 @@ Titel 4.5.
 05.01.2010
 25.11.2008
 17.06.2008
-
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2012
-01.01.2012
-01.04.2010
-01.04.2010
-01.01.2009
-01.01.2009
-
-Änderung
-totalrevidiert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Sachüberschrift
-geändert
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-totalrevidiert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-
-GS Fundstelle
-GS 2011, 54
-GS 2011, 54
--
-
-27
-
-831.2
-Element
-§ 100
-
-28
-
-Beschluss
+03.09.2012
 07.12.2009
 
 Inkrafttreten
 01.01.2010
+01.01.2012
+01.01.2012
+01.04.2010
+01.04.2010
+01.01.2009
+01.01.2009
+01.01.2013
+01.01.2010
 
 Änderung
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+eingefügt
+geändert
 aufgehoben
 
 GS Fundstelle
+GS 2011, 54
+GS 2011, 54
+GS 2012, 55
 -
