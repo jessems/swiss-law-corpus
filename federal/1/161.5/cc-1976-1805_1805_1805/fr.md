@@ -4,8 +4,8 @@ sr: "161.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1805_1805_1805"
 title: "Loi fédérale du 19 décembre 1975 sur les droits politiques des Suisses de l'étranger"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1805_1805_1805/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1805_1805_1805-20100101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1805_1805_1805/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1805_1805_1805-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les droits politiques des Suisses de l’étranger
 
 161.5
 
-du 19 décembre 1975 (Etat le 1er janvier 2010)
+du 19 décembre 1975 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 40 de la Constitution1,2
@@ -46,17 +46,17 @@ RS 101
 2
 Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2009 sur la création de bases légales
 pour l’aide financière allouée aux ressortissants suisses à l’étranger, en vigueur depuis le
-1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
+1er janv. 2010 (RO 2009 5685; FF 2008 3165).
 3
 FF 1975 I 1305
 4
 Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le
-1er juillet 1992 (RO 1991 2388 2390; FF 1990 III 429).
+1er juillet 1992 (RO 1991 2388; FF 1990 III 429).
 5
 RS 161.1
 6
 Phrase introduite par le ch. II de la LF du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3193 3199; FF 2001 6051).
+1er janv. 2003 (RO 2002 3193; FF 2001 6051).
 
 1
 
@@ -74,19 +74,22 @@ Etendue
 référendum.7
 2 L’éligibilité est déterminée selon l’art. 143 de la Constitution.8
 
-Art. 4
+Art. 49
 
-Exclusion
+Exclusion du droit de vote
 
-Est exclu du droit de vote en matière fédérale:
+Les interdits exclus du droit de vote au sens de l’art. 136, al. 1, de la Constitution
+sont les personnes qui:
 a.
 
-celui qui, selon le droit suisse, est frappé d’interdiction pour cause de maladie mentale ou de faiblesse d’esprit (art. 369 CC9);
+selon le droit suisse, sont protégées, en raison d’une incapacité durable de
+discernement, par une curatelle de portée générale ou par un mandat pour
+cause d’inaptitude;
 
 b.
 
-celui qui, pour les mêmes motifs, est frappé à l’étranger d’une interdiction
-qui aurait aussi pu être prononcée en vertu du droit suisse.
+selon le droit étranger, font l’objet, en raison d’une incapacité durable de discernement, d’une mesure de protection de l’adulte qui les prive de l’exercice
+des droits civils.
 
 Art. 510
 
@@ -114,6 +117,7 @@ leur inscription.
 8
 
 9
+
 10
 11
 12
@@ -121,17 +125,19 @@ leur inscription.
 2
 
 Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le
-1er juillet 1992 (RO 1991 2388 2390; FF 1990 III 429).
+1er juillet 1992 (RO 1991 2388; FF 1990 III 429).
 Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2009 sur la création de bases légales
 pour l’aide financière allouée aux ressortissants suisses à l’étranger, en vigueur depuis le
-1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
-RS 210
+1er janv. 2010 (RO 2009 5685; FF 2008 3165).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte,
+droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
+(RO 2011 725; FF 2006 6635).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le
-1er juillet 1992 (RO 1991 2388 2390; FF 1990 III 429).
+1er juillet 1992 (RO 1991 2388; FF 1990 III 429).
 Abrogé par le ch. I 2 de la LF du 23 mars 2007 sur la révision de la législation sur les
-droits politiques, avec effet au 1er janv. 2008 (RO 2007 4635 4637; FF 2006 5001).
+droits politiques, avec effet au 1er janv. 2008 (RO 2007 4635; FF 2006 5001).
 Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er juillet 1992
-(RO 1991 2388 2390; FF 1990 III 429).
+(RO 1991 2388; FF 1990 III 429).
 
 Suisses de l’étranger - LF
 
@@ -198,15 +204,13 @@ Suisses de l’étranger des institutions et de la vie politique suisses et à f
 l’exercice de leurs droits politiques.
 
 13
-
 14
 
 Introduit par le ch. I 2 de la LF du 23 mars 2007 sur la révision de la législation sur les
-droits politiques, en vigueur depuis le 1er janv. 2008 (RO 2007 4635 4637;
-FF 2006 5001).
+droits politiques, en vigueur depuis le 1er janv. 2008 (RO 2007 4635; FF 2006 5001).
 Introduit par le ch. I 1 de la LF du 20 mars 2009 sur la création de bases légales pour
 l’aide financière allouée aux ressortissants suisses à l’étranger, en vigueur depuis le
-1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
+1er janv. 2010 (RO 2009 5685; FF 2008 3165).
 
 3
 
@@ -241,5 +245,5 @@ Date de l’entrée en vigueur: 1er janvier 197716
 
 Abrogé par le ch. I de la LF du 9 oct. 1987 (RO 1988 353; FF 1987 II 853, III 89).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le
-1er juillet 1992 (RO 1991 2388 2390; FF 1990 III 429).
-ACF du 25 août 1976 (RO 1976 1808)
+1er juillet 1992 (RO 1991 2388; FF 1990 III 429).
+ACF du 25 août 1976
