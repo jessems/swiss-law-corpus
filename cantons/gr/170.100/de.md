@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/50230/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/50232/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Verteilung aus.
 1) GRP 2005/2006, 818
 2) BR 110.100
 
-01.08.2012
+01.01.2013
 
 1
 
@@ -104,7 +104,7 @@ verlangen.
 
 2
 
-01.08.2012
+01.01.2013
 
 Gesetz über den Grossen Rat
 
@@ -164,7 +164,7 @@ a) seine berufliche Tätigkeit;
 4) Aufgehoben gemäss GRB vom 18. April 2012; B vom 27. Februar 2012, 13;
 
 GRP 2011/2012, 1121; auf den 1. August 2012 in Kraft gesetzt.
-01.08.2012
+01.01.2013
 
 3
 
@@ -224,7 +224,7 @@ Art. 14
 Der Präsidentenkonferenz gehören von Amtes wegen an die Standespräsidentin oder der Standespräsident als Vorsitzende oder Vorsitzender,
 die Standesvizepräsidentin oder der Standesvizepräsident und die Präsidentinnen oder Präsidenten der im Grossen Rat vertretenen Fraktionen beziehungsweise im Verhinderungsfalle deren Stellvertreterinnen oder Stellvertreter.
 
-01.08.2012
+01.01.2013
 
 Gesetz über den Grossen Rat
 
@@ -285,7 +285,7 @@ konstituieren sich selber.
 1) Fassung gemäss GRB vom 18. April 2012; B vom 27. Februar 2012, 13; GRP
 
 2011/2012, 1121; auf den 1. August 2012 in Kraft gesetzt.
-01.08.2012
+01.01.2013
 
 5
 
@@ -334,7 +334,7 @@ Art. 23
 Das Ratssekretariat steht den Ratsorganen sowie einzelnen Ratsmitgliedern für die Verrichtung ihrer parlamentarischen Arbeit zur Verfügung und
 führt das Protokoll.
 
-01.08.2012
+01.01.2013
 
 Gesetz über den Grossen Rat
 
@@ -394,7 +394,7 @@ Die gemäss diesem Abschnitt bestehenden Informations- und Prüfungsrechte gegen
 
 aufsicht des Kantons Graubünden; BR 710.100; am 1. Januar 2008 in Kraft
 getreten.
-01.08.2012
+01.01.2013
 
 7
 
@@ -459,7 +459,7 @@ KA 4571; am 1. Januar 2008 in Kraft getreten.
 
 8
 
-01.08.2012
+01.01.2013
 
 Gesetz über den Grossen Rat
 
@@ -505,7 +505,7 @@ Präsidentin oder des zuständigen Präsidenten Inspektionen
 vornehmen;
 e) in der Regel nach vorgängiger Orientierung der zuständigen
 Präsidentin oder des zuständigen Präsidenten jede Person aus der
-01.08.2012
+01.01.2013
 
 9
 
@@ -568,7 +568,7 @@ Untersuchungskommission.
 
 10
 
-01.08.2012
+01.01.2013
 
 Gesetz über den Grossen Rat
 
@@ -614,7 +614,7 @@ auf die Protokollführerin oder den Protokollführer Anwendung.
 4
 Ausstandsfragen entscheiden der Grosse Rat und die Kommissionen unter Ausschluss der Betroffenen.
 
-01.08.2012
+01.01.2013
 
 11
 
@@ -681,7 +681,7 @@ Januar 2008 in Kraft getreten.
 
 12
 
-01.08.2012
+01.01.2013
 
 170.100
 
@@ -735,7 +735,7 @@ Franken auferlegen.
 (VRG),
 
 AGS 2006, KA 3309, am 1. Januar 2007 in Kraft getreten.
-01.08.2012
+01.01.2013
 
 13
 
@@ -801,7 +801,7 @@ AGS 2006, KA 3309, am 1. Januar 2007 in Kraft getreten.
 
 14
 
-01.08.2012
+01.01.2013
 
 Gesetz über den Grossen Rat
 
@@ -838,38 +838,45 @@ Art. 62
 Regierungsprogramm und Finanzplan legen die Schwerpunkte sowie 2. Regierungsprogramm und
 den finanziellen Rahmen für die Planungsperiode fest.
 Finanzplan
+2)
 2
-Die Regierung beantragt dem Grossen Rat vor jeder Planungsperiode für
-den Finanzplan die Gliederung der Produktegruppen im Globalbudget.
+Der Grosse Rat beschliesst für jede Planungsperiode die
+Produktgruppenstruktur. Er kann auf Antrag der Regierung Änderungen
+innerhalb der Planungsperiode beschliessen.
 3
-Diese Gliederung bleibt für die Planperiode verbindlich.
+... 3)
 4
-Änderungen können nur von der Mehrheit der Ratsmitglieder beschlossen werden.
-Art. 62a 2)
+... 4)
+Art. 62a 5)
 Der Integrierte Aufgaben- und Finanzplan (IAFP) wird gestützt auf das 3. IAFP
 Regierungsprogramm und den Finanzplan erarbeitet. Er verknüpft im
-Sinne einer Gesamtschau Aufgaben und Finanzen und wird als rollende
-Planung jährlich überarbeitet.
-
 1) Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP
 
 2006/2007, 459; mit RB vom 16. April 2007 auf den 1. Mai 2007 in Kraft
 gesetzt.
-2) Einfügung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995;
+2) Fassung gemäss Art. 50 des Gesetzes über den Finanzhaushalt, BR 710.100; am
+1. Januar 2013 in Kraft getreten.
+3) Aufgehoben gemäss Art. 50 des Gesetzes über den Finanzhaushalt, BR
+710.100; am 1. Januar 2013 in Kraft getreten.
+4) Aufgehoben gemäss Art. 50 des Gesetzes über den Finanzhaushalt, BR
+710.100; am 1. Januar 2013 in Kraft getreten.
+5) Einfügung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995;
 GRP 2006/2007, 459; mit RB vom 16. April 2007 auf den 1. Mai 2007 in Kraft
 gesetzt.
-01.08.2012
+01.01.2013
 
 15
 
 170.100
 
+Gesetz über den Grossen Rat
+Sinne einer Gesamtschau Aufgaben und Finanzen und wird als rollende
+Planung jährlich überarbeitet.
+
 4. Wirkung
 
 5. Beschlussfassung und
 Aufträge 2)
-
-Gesetz über den Grossen Rat
 
 Art. 63 1)
 1
@@ -920,7 +927,7 @@ gesetzt.
 
 16
 
-01.08.2012
+01.01.2013
 
 Gesetz über den Grossen Rat
 
@@ -975,7 +982,7 @@ Juni 1972 3) aufgehoben.
 2011/2012, 1121; auf den 1. August 2012 in Kraft gesetzt.
 3) AGS 1972, 141 und AGS 1995, 3426
 
-01.08.2012
+01.01.2013
 
 17
 
@@ -1018,4 +1025,4 @@ Art. 71 tritt am 1. Juni 2006 in Kraft.
 
 18
 
-01.08.2012
+01.01.2013

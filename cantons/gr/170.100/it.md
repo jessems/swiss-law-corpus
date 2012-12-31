@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "it"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/50230/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/50232/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ b) Ripartizione principale:
 1) PGC 2005/2006, 818
 2) CSC 110.100
 
-1.8.2012
+1.1.2013
 
 1
 
@@ -113,7 +113,7 @@ giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 13; PGC
 
 2
 
-1.8.2012
+1.1.2013
 
 Legge sul Gran Consiglio
 
@@ -170,7 +170,7 @@ giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 13; PGC
 2011/2012, 1121; posto in vigore il 1° agosto 2012
 3) Abrogazione giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 13; PGC
 2011/2012, 1121; posta in vigore il 1° agosto 2012
-1.8.2012
+1.1.2013
 
 3
 
@@ -241,7 +241,7 @@ Cinque o più membri del Gran Consiglio possono costituirsi in frazione.
 2
 Le frazioni esaminano in via preliminare gli affari della sessione.
 
-1.8.2012
+1.1.2013
 
 Legge sul Gran Consiglio
 
@@ -294,7 +294,7 @@ formula proposte.
 giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 13; PGC
 2011/2012, 1121; posto in vigore il 1° agosto 2012
 
-1.8.2012
+1.1.2013
 
 5
 
@@ -369,7 +369,7 @@ finanziaria del Cantone dei Grigioni; CSC 710.100; entrata in vigore il 1° gen.
 
 6
 
-1.8.2012
+1.1.2013
 
 Legge sul Gran Consiglio
 
@@ -423,7 +423,7 @@ gestione si limita agli aspetti finanziari. In questo ambito la Commissione
 1) Testo giusta l'appendice alla legge sull'organizzazione giudiziaria n. 1, AGS
 
 2006, FUC 4634; entrato in vigore il 1° gen. 2008
-1.8.2012
+1.1.2013
 
 7
 
@@ -485,7 +485,7 @@ della sua vigilanza sulla gestione e sull'amministrazione della giustizia e
 
 1
 
-1.8.2012
+1.1.2013
 
 Legge sul Gran Consiglio
 
@@ -536,7 +536,7 @@ zioni o della consegna di atti essa può stendere un rapporto speciale.
 
 1) CSC 320.000
 
-1.8.2012
+1.1.2013
 
 9
 
@@ -599,7 +599,7 @@ I membri di commissioni di vigilanza devono inoltre ricusarsi se:
 a) sono parenti ai sensi dell'ordinanza di ricusa generale di una persona,
 il cui atto d'ufficio o attività specifica è oggetto di verifica e di giudizio;
 
-1.8.2012
+1.1.2013
 
 Legge sul Gran Consiglio
 
@@ -658,7 +658,7 @@ Interpellanza
 1) Abrogazione giusta art. 26, n. 1 della legge sulle lingue, CSC 492.100; entrata
 
 in vigore il 1° gen. 2008
-1.8.2012
+1.1.2013
 
 11
 
@@ -731,7 +731,7 @@ rimborso delle spese alle parti.
 
 12
 
-1.8.2012
+1.1.2013
 
 Legge sul Gran Consiglio
 
@@ -782,7 +782,7 @@ occupare.
 2006, FUC 3403; entrato in vigore il 1° gen. 2007
 2) CSC 110.100
 
-1.8.2012
+1.1.2013
 
 13
 
@@ -841,34 +841,36 @@ Art. 62
 1 1)
 Il programma di Governo ed il piano finanziario fissano le priorità e il
 quadro finanziario per il periodo di pianificazione.
-2
-Prima di ogni periodo di pianificazione del piano finanziario il Governo
-chiede al Gran Consiglio l'articolazione dei gruppi di prodotti nel
-preventivo globale.
-3
-Questa articolazione rimane vincolante per il periodo di pianificazione.
-4
-Modifiche possono essere decise soltanto dalla maggioranza dei
-deputati.
+2 2)
+Il Gran Consiglio decide la struttura dei gruppi di prodotti per ogni periodo di pianificazione. Su proposta del Governo può decidere cambiamenti all'interno del periodo di pianificazione.
 
 1) Testo giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995; PGC 2006/2007,
 
 459; posto in vigore il 1° mag. 2007 con DG del 16 apr. 2007
+2) Testo giusta art. 50 della legge sulla gestione finanziaria, CSC 710.100; entrato
+
+in vigore il 1° gennaio 2013.
 
 14
 
-1.8.2012
+1.1.2013
 
 Legge sul Gran Consiglio
 
+3
+4
+
 170.100
 
-Art. 62a 1)
+... 1)
+... 2)
+
+Art. 62a 3)
 Il piano dei compiti e delle finanze integrato (PCFI) viene elaborato sulla 3. PCFI
 base del programma di Governo e del piano finanziario. Esso unisce
 compiti e finanze ai sensi di un quadro globale e quale pianificazione
 continua viene riveduto annualmente.
-Art. 63 2)
+Art. 63 4)
 1
 Il Gran Consiglio definisce regolarmente l'efficacia per ogni gruppo di 4. Efficacia
 prodotti stabilito nel preventivo globale.
@@ -878,7 +880,7 @@ Art. 64
 1
 e
 Il Gran Consiglio prende atto delle pianificazioni politiche del Governo. 5. Decisioni
-incarichi 3)
+incarichi 5)
 2
 Per portare avanti le pianificazioni e per il coordinamento contenutistico,
 il Gran Consiglio può prendere decisioni e assegnare incarichi al Governo.
@@ -899,24 +901,23 @@ Il Governo sottopone al Gran Consiglio tali rapporti speciali per conoscenza.
 I rapporti speciali devono essere approvati dal Gran Consiglio se ciò è
 previsto da una legge o da un'ordinanza. Esso può anche approvarli solo
 parzialmente oppure negare l'approvazione.
-Art. 66
-1
-Il Gran Consiglio può prendere posizione in una propria dichiarazione in Presa di posizione
-merito a rapporti del Governo di cui all'articolo 65 sotto forma di una valutazione generale e su singole parti.
-2
-Il Gran Consiglio prende atto di tali rapporti, approvandoli, rifiutandoli,
-sotto forma di una dichiarazione oppure senza presa di posizione.
 
-1) Introduzione giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995; PGC
+1) Abrogazione giusta art. 50 della legge sulla gestione finanziaria, CSC 710.100;
+
+entrata in vigore il 1° gennaio 2013.
+2) Abrogazione giusta art. 50 della legge sulla gestione finanziaria, CSC 710.100;
+
+entrata in vigore il 1° gennaio 2013.
+3) Introduzione giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995; PGC
 
 2006/2007, 459; posta in vigore il 1° mag. 2007 con DG del 16 apr. 2007
-2) Testo giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995; PGC 2006/2007,
+4) Testo giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995; PGC 2006/2007,
 
 459; posto in vigore il 1° mag. 2007 con DG del 16 apr. 2007
-3) Nuova numerazione giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995;
+5) Nuova numerazione giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995;
 
 PGC 2006/2007, 459; posta in vigore il 1° mag. 2007 con DG del 16 apr. 2007
-1.8.2012
+1.1.2013
 
 15
 
@@ -924,12 +925,17 @@ PGC 2006/2007, 459; posta in vigore il 1° mag. 2007 con DG del 16 apr. 2007
 
 Legge sul Gran Consiglio
 
+Art. 66
+Presa di posizione 1 Il Gran Consiglio può prendere posizione in una propria dichiarazione in
+merito a rapporti del Governo di cui all'articolo 65 sotto forma di una valutazione generale e su singole parti.
+2
+Il Gran Consiglio prende atto di tali rapporti, approvandoli, rifiutandoli,
+sotto forma di una dichiarazione oppure senza presa di posizione.
+
 3.
 Informazione
 
 Cooperazione
-
-RAPPORTI CON L'ESTERNO
 
 Art. 67
 Il Governo informa costantemente ed in modo completo il Gran
@@ -958,9 +964,7 @@ permanenti
 2. Sessione di
 giugno 2006
 
-Abrogazione e
-modifica del
-diritto previgente 2)
+RAPPORTI CON L'ESTERNO
 
 Disposizioni finali
 
@@ -976,34 +980,33 @@ Art. 71
 Quale ultima sessione del periodo di carica 2003-2006, la sessione di
 giugno 2006 comincia il lunedì dopo la seconda domenica del mese di
 giugno.
-2
-L'apertura della sessione di giugno 2006 compete al presidente del Gran
-Consiglio eletto.
-Art. 72
-Con l'entrata in vigore della presente legge viene abrogata la legge sulla
-rappresentanza dei circoli nel Gran Consiglio del Cantone dei Grigioni del
-4 giugno 1972 1).
-
-1
 
 1) CSC 170.140
-2) Testo
-
-giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 13; PGC
-2011/2012, 1121; posto in vigore il 1° agosto 2012
 
 16
 
-1.8.2012
+1.1.2013
 
 Legge sul Gran Consiglio
 
 170.100
 
-2 2)
+L'apertura della sessione di giugno 2006 compete al presidente del Gran
+Consiglio eletto.
+2
+
+Art. 72
+1
+Con l'entrata in vigore della presente legge viene abrogata la legge sulla Abrogazione e
+del
+rappresentanza dei circoli nel Gran Consiglio del Cantone dei Grigioni del modifica
+diritto pre2).
+1)
+4 giugno 1972
+vigente
+2 3)
 La legge sui diritti politici nel Cantone dei Grigioni (LDPC;
 CSC 150.100) del 17 giugno 2005 è modificata come segue:
-
 Art. 16 lett. a
 Il rinnovo delle nomine ha luogo nelle seguenti date:
 a) le elezioni del Governo e di circolo (elezioni del Gran Consiglio
@@ -1022,10 +1025,13 @@ La presente legge entra in vigore il 1° agosto 2006 fatto salvo il sottostante 
 3
 L'articolo 71 entra in vigore il 1° giugno 2006.
 
-1) AGS 1972, 141 e AGS 1995, 3426
-2) Introduzione giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 13; PGC
+1) Testo
 
+giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 13; PGC
+2011/2012, 1121; posto in vigore il 1° agosto 2012
+2) AGS 1972, 141 e AGS 1995, 3426
+3) Introduzione giusta DGC del 18 aprile 2012; M del 27 febbraio 2012, 13; PGC
 2011/2012, 1121; posta in vigore il 1° agosto 2012
-1.8.2012
+1.1.2013
 
 17
