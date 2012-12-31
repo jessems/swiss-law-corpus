@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.11"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/3907/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/4123/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14917"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Staats- und Gemeindesteuern
 
 (Steuergesetz)
 
-Vom 01.12.1985 (Stand 01.01.2012)
+Vom 01.12.1985 (Stand 01.01.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -116,7 +116,7 @@ beschliesst:
 <sup>1</sup> Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz sind aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtig, wenn sie
 
 - a) im Kanton eine Erwerbstätigkeit ausüben;
-- b) als Mitglieder der Verwaltung oder Geschäftsführung von juristischen Personen mit Sitz oder Betriebsstätte im Kanton Tantiemen, Sitzungsgelder, feste Entschädigungen oder ähnliche Vergütungen beziehen;
+- b)\* als Mitglieder der Verwaltung oder Geschäftsführung von juristischen Personen mit Sitz oder Betriebsstätte im Kanton Tantiemen, Sitzungsgelder, feste Entschädigungen, Mitarbeiterbeteiligungen oder ähnliche Vergütungen beziehen;
 - c) Gläubiger oder Nutzniesser von Forderungen sind, die durch Grund- oder Faustpfand auf solothurnischen Grundstücken gesichert sind;
 - d) Pensionen, Ruhegehälter oder andere Vergütungen erhalten, die aufgrund eines früheren öffentlich-rechtlichen Arbeitsverhältnisses von einem Arbeitgeber oder einer Vorsorgekasse mit Sitz im Kanton ausgerichtet werden;
 - e) für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten;
@@ -243,13 +243,38 @@ beschliesst:
 
 <sup>3</sup> Die Kapitalgewinne aus Veräusserung von Privatvermögen sind steuerfrei; vorbehalten bleibt die gesonderte Besteuerung der Grundstückgewinne.
 
-###### § 22 2. Unselbständige Erwerbstätigkeit
+###### § 22 2. Unselbständige Erwerbstätigkeit a) Grundsatz\*
 
-<sup>1</sup> Steuerbar sind alle Einkünfte aus privatrechtlichem oder öffentlich-rechtlichem Arbeitsverhältnis mit Einschluss der Nebeneinkünfte wie Entschädigungen für Sonderleistungen, Tag- und Sitzungsgelder, Provisionen, Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, Tantiemen und andere geldwerte Vorteile, soweit sie nicht Auslagenersatz darstellen.
+<sup>1</sup> Steuerbar sind alle Einkünfte aus privatrechtlichem oder öffentlich-rechtlichem Arbeitsverhältnis mit Einschluss der Nebeneinkünfte wie Entschädigungen für Sonderleistungen, Tag- und Sitzungsgelder, Provisionen, Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, Tantiemen, geldwerte Vorteile aus Mitarbeiterbeteiligungen und andere geldwerte Vorteile, soweit sie nicht Auslagenersatz darstellen.\*
 
 <sup>2</sup> …\*
 
 <sup>3</sup> Kapitalabfindungen bei Beendigung eines Dienstverhältnisses werden nach § 46 besteuert.\*
+
+###### § 22<sup>bis</sup>\* b) Mitarbeiterbeteiligungen
+
+<sup>1</sup> Als echte Mitarbeiterbeteiligungen gelten
+
+- a) Aktien, Genussscheine, Partizipationsscheine, Genossenschaftsanteile oder Beteiligungen anderer Art, die die Arbeitgeberin, deren Muttergesellschaft oder eine andere Konzerngesellschaft den Mitarbeiterinnen und Mitarbeitern abgibt;
+- b) Optionen auf den Erwerb von Beteiligungen nach Buchstabe a.
+
+<sup>2</sup> Als unechte Mitarbeiterbeteiligung gelten Anwartschaften auf blosse Bargeldabfindungen.
+
+###### § 22<sup>ter</sup>\* c) Einkünfte aus echten Mitarbeiterbeteiligungen
+
+<sup>1</sup> Geldwerte Vorteile aus echten Mitarbeiterbeteiligungen, ausser aus gesperrten oder nicht börsenkotierten Optionen, sind im Zeitpunkt des Erwerbs als Einkommen aus unselbstständiger Erwerbstätigkeit steuerbar. Die steuerbare Leistung entspricht deren Verkehrswert vermindert um einen allfälligen Erwerbspreis.
+
+<sup>2</sup> Bei Mitarbeiteraktien sind für die Berechnung der steuerbaren Leistung Sperrfristen mit einem Diskont von 6% pro Sperrjahr auf deren Verkehrswert zu berücksichtigen. Dieser Diskont gilt längstens für zehn Jahre.
+
+<sup>3</sup> Geldwerte Vorteile aus gesperrten oder nicht börsenkotierten Mitarbeiteroptionen werden im Zeitpunkt der Ausübung besteuert. Die steuerbare Leistung entspricht dem Verkehrswert der Aktie bei Ausübung vermindert um den Ausübungspreis.
+
+###### § 22<sup>quater</sup>\* d) Einkünfte aus unechten Mitarbeiterbeteiligungen
+
+<sup>1</sup> Geldwerte Vorteile aus unechten Mitarbeiterbeteiligungen sind im Zeitpunkt ihres Zuflusses steuerbar.
+
+###### § 22<sup>quinquies</sup>\* e) Anteilsmässige Besteuerung
+
+<sup>1</sup> Hatte der Steuerpflichtige nicht während der gesamten Zeitspanne zwischen Erwerb und Entstehen des Ausübungsrechts der gesperrten Mitarbeiteroptionen (§ 22<sup>ter</sup> Absatz 3) steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz, so werden die geldwerten Vorteile daraus anteilsmässig im Verhältnis zwischen der gesamten zu der in der Schweiz verbrachten Zeitspanne besteuert.
 
 ###### § 23 3. Selbständige Erwerbstätigkeit a) Grundsatz
 
@@ -366,7 +391,7 @@ beschliesst:
 - c) Kapitalleistungen, die bei Stellenwechsel vom Arbeitgeber oder von Einrichtungen der beruflichen Vorsorge ausgerichtet werden, soweit sie der Empfänger in der Regel innert Jahresfrist zum Einkauf in eine steuerbefreite Einrichtung der beruflichen Vorsorge in der Schweiz oder zum Erwerb einer Freizügigkeitspolice verwendet;
 - d) Unterstützungen aus öffentlichen oder privaten Mitteln, insbesondere Stipendien zu Studien- oder Ausbildungszwecken;
 - e) Leistungen in Erfüllung familienrechtlicher Verpflichtungen und Ersatzleistungen hiefür, ausgenommen die Unterhaltsbeiträge gemäss § 31 Buchstabe f;
-- f)\* der Sold für Militär-, Schutz- und Feuerwehrdienst sowie das Taschengeld für Zivildienst;
+- f)\* der Sold für Militär- und Schutzdienst, das Taschengeld für Zivildienst sowie der Sold der Milizfeuerwehrleute bis zu 10'000 Franken jährlich für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr, wie Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr und Elementarschadenbewältigung; steuerbar sind jedoch Pauschalzulagen für Kader sowie Funktionszulagen und Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt;
 - g) Genugtuungsleistungen;
 - h) der Erlös aus Bezugsrechten, sofern die Vermögensrechte zum Privatvermögen gehören;
 - i) Einkünfte, die aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung anfallen;
@@ -573,7 +598,7 @@ Für Einkommen ab 310‘000 Franken beträgt die Steuer 10,50% des gesamten Eink
 
 - a)\* Gewinne aus der Veräusserung von Grundstücken des Privatvermögens, soweit sie nicht nach § 24 Absatz 3 Buchstabe b besteuert werden;
 - b) Gewinne aus der Veräusserung von Grundstücken eines land- oder forstwirtschaftlichen Betriebs, soweit sie nicht nach § 24 Absatz 3 Buchstabe a besteuert werden;
-- c) Gewinne aus dem Handel mit Grundstücken, wenn im Kanton lediglich eine Steuerpflicht nach § 9 Buchstabe c besteht;
+- c)\* …
 - d)\* Gewinne aus der Veräusserung von Grundstücken von Anstalten und Stiftungen des Staates und der Gemeinden, die wirtschaftliche Zwecke verfolgen;
 - e)\* Gewinne aus der Veräusserung von Grundstücken der in § 90 Absatz 1 Buchstabe e-ibis genannten juristischen Personen und der kollektiven Kapitalanlagen gemäss § 90 Absatz 1 Buchstabe l.
 
@@ -680,7 +705,7 @@ Für Einkommen ab 310‘000 Franken beträgt die Steuer 10,50% des gesamten Eink
 
 <sup>1</sup> Der steuerbare Gewinn wird nach einer Besitzesdauer von 5 Jahren um je 2% für jedes weitere Jahr reduziert, höchstens um 50% nach einer Besitzesdauer von 30 Jahren.
 
-<sup>2</sup> Absatz 1 ist nicht anwendbar auf Grundstückgewinne im Sinne von § 48 Absatz 1 Buchstaben c und d.
+<sup>2</sup> Absatz 1 ist nicht anwendbar auf Grundstückgewinne im Sinne von § 48 Absatz 1 Buchstabe d.\*
 
 <sup>3</sup> Als Beginn und Ende der Besitzesdauer gelten ﻿
 
@@ -780,6 +805,10 @@ Für Einkommen ab 310‘000 Franken beträgt die Steuer 10,50% des gesamten Eink
 
 <sup>2</sup> Für Wertpapiere, Forderungs- und Beteiligungsrechte ohne Kurswert ist der Verkehrswert zu schätzen, wobei für Beteiligungsrechte der Ertrags- und Substanzwert des Unternehmens angemessen zu berücksichtigen sind.
 
+<sup>2<sup>bis</sup></sup> Bei Mitarbeiterbeteiligungen, die im Zeitpunkt des Erwerbs als Einkommen besteuert werden, wird einer Sperrfrist mit einem angemessenen Einschlag vom Verkehrswert Rechnung getragen.\*
+
+<sup>2<sup>ter</sup></sup> Gesperrte oder nicht börsenkotierte Mitarbeiteroptionen sowie unechte Mitarbeiterbeteiligungen unterliegen nicht der Vermögenssteuer, sind jedoch ab Zuteilung im Wertschriftenverzeichnis aufzuführen.\*
+
 <sup>3</sup> Ist die Summe der Erträge aus Wertpapieren, Forderungs- und Beteiligungsrechten in der Steuerperiode, kapitalisiert zu dem am Ende der Steuerperiode geltenden durchschnittlichen Zinssatz für Spareinlagen, niedriger als der Verkehrswert, so gilt das Mittel beider Werte als Vermögenssteuerwert.\*
 
 <sup>4</sup> Bei Anteilen an kollektiven Kapitalanlagen mit direktem Grundbesitz ist die Wertdifferenz zwischen den Gesamtaktiven der kollektiven Kapitalanlage und ihrem direktem Grundbesitz steuerbar.\*
@@ -808,7 +837,7 @@ Für Einkommen ab 310‘000 Franken beträgt die Steuer 10,50% des gesamten Eink
 
 - a) 100’000 Franken für in ungetrennter Ehe lebende Steuerpflichtige sowie für verwitwete, getrennt lebende, geschiedene und ledige Steuerpflichtige, die allein mit Kindern zusammenleben, für die ein Abzug nach § 43 Absatz 1 Buchstabe a gewährt wird;
 - b) 60'000 Franken für die andern Steuerpflichtigen;
-- c)\* 20'000 Franken für jedes Kind und jede erwerbsunfähige oder beschränkt erwerbsfähige Person, für die ein Abzug nach § 43 Absatz 1 Buchstabe a oder d gewährt wird.
+- c)\* 20'000 Franken für jedes Kind und jede erwerbsunfähige oder beschränkt erwerbsfähige Person, für die ein Abzug nach § 43 Absatz 1 Buchstabe a oder d gewährt wird, die Hälfte, wenn der Abzug nach § 43 Absatz 1 Buchstabe a auf die Eltern aufgeteilt wird.
 
 <sup>2</sup> Für Steuerpflichtige mit ungenügendem Reineinkommen und einem Reinvermögen von nicht mehr als 200’000 Franken, die oder deren Ehegatten erwerbsunfähig oder beschränkt erwerbsfähig sind, werden die Sozialabzüge verdoppelt.
 
@@ -1233,7 +1262,7 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 <sup>2</sup> Steuerbar sind
 
-- a) alle Einkünfte aus Arbeitsverhältnis, mit Einschluss der Nebeneinkünfte wie Entschädigungen für Sonderleistungen, Provisionen, Kinder- und andere Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, Tantiemen und andere geldwerte Vorteile;
+- a)\* alle Einkünfte aus Arbeitsverhältnis, mit Einschluss der Nebeneinkünfte wie Entschädigungen für Sonderleistungen, Provisionen, Kinder- und andere Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, Tantiemen, geldwerte Vorteile aus Mitarbeiterbeteiligungen und andere geldwerte Vorteile;
 - b) alle an die Stelle des Erwerbseinkommens tretenden Ersatzeinkünfte aus Arbeitsverhältnis sowie aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherungen. Insbesondere gehören dazu Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende Kapitalleistungen.
 
 <sup>3</sup> Naturalleistungen und Trinkgelder werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
@@ -1295,9 +1324,9 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 ###### § 115<sup>ter</sup> III. Organe juristischer Personen
 
-<sup>1</sup> Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung von juristischen Personen mit Sitz oder tatsächlicher Verwaltung im Kanton, sind für die ihnen ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen und ähnlichen Vergütungen steuerpflichtig.
+<sup>1</sup> Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung von juristischen Personen mit Sitz oder tatsächlicher Verwaltung im Kanton, sind für die ihnen ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen steuerpflichtig.\*
 
-<sup>2</sup> Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung ausländischer Unternehmungen, welche im Kanton Betriebsstätten unterhalten, sind für die ihnen zu Lasten dieser Betriebsstätten ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen und ähnlichen Vergütungen steuerpflichtig.
+<sup>2</sup> Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung ausländischer Unternehmungen, welche im Kanton Betriebsstätten unterhalten, sind für die ihnen zu Lasten dieser Betriebsstätten ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen steuerpflichtig.\*
 
 <sup>3</sup> Die Steuer beträgt 15% der Bruttoeinkünfte einschliesslich aller Zulagen und Nebenbezüge. Dazu gehören auch die Entschädigungen, die nicht dem Steuerpflichtigen selber, sondern einem Dritten zufliessen.
 
@@ -1323,9 +1352,17 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 <sup>1</sup> Im Ausland wohnhafte Arbeitnehmer, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten, werden für diese Leistungen sowie für die an deren Stelle tretenden Ersatzeinkünfte nach den §§ 114–114<sup>quater</sup> besteuert.
 
+###### § 115<sup>octies</sup>\* VII<sup>bis</sup>. Empfänger von Mitarbeiterbeteiligungen
+
+<sup>1</sup> Im Ausland wohnhafte Personen unterliegen für geldwerte Vorteile aus gesperrten oder nicht börsenkotierten Mitarbeiteroptionen im Zeitpunkt der Ausübung einem Steuerabzug an der Quelle.
+
+<sup>2</sup> Die geldwerten Vorteile sind anteilsmässig steuerbar im Verhältnis zwischen der gesamten Zeit vom Erwerb bis zum Entstehen des Ausübungsrechts zu der in der Schweiz verbrachten Zeitspanne.
+
+<sup>3</sup> Die Steuer beträgt 20% der steuerbaren Einkünfte.
+
 ###### § 116 VIII. Begriffsbestimmung
 
-<sup>1</sup> Als im Ausland wohnhafte Steuerpflichtige nach den §§ 115<sup>bis</sup> -115<sup>septies</sup> gelten natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz und juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz.
+<sup>1</sup> Als im Ausland wohnhafte Steuerpflichtige nach den §§ 115<sup>bis</sup>-115<sup>octies</sup> gelten natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz und juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz.\*
 
 ###### § 117 IX. Abgegoltene Steuer
 
@@ -1525,7 +1562,7 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 ### 2.5.3. Veranlagung im ordentlichen Verfahren
 
-###### § 140 I. Verfahrenspflichten 1. Mitwirkung des Steuer pflichtigen a) Steuererklärung
+###### § 140 I. Verfahrenspflichten 1. Mitwirkung des Steuerpflichtigen a) Steuererklärung
 
 <sup>1</sup> Die Steuerpflichtigen werden alljährlich durch öffentliche Bekanntgabe oder Zustellung des Formulars aufgefordert, die Steuererklärung einzureichen. Die Nichtzustellung eines Formulars entbindet den Steuerpflichtigen nicht von der Steuerpflicht.
 
@@ -1575,12 +1612,14 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 ###### § 145 4. Meldepflicht Dritter
 
-<sup>1</sup> Den Veranlagungsbehörden haben für jede Steuerperiode eine Bescheinigung einzureichen\*
+<sup>1</sup> Dem Steueramt haben für jede Steuerperiode eine Bescheinigung einzureichen\*
 
 - a) juristische Personen über die den Mitgliedern der Verwaltung und anderer Organe ausgerichteten Leistungen: Stiftungen reichen zusätzlich eine Bescheinigung über die ihren Begünstigten erbrachten Leistungen ein;
 - b) einfache Gesellschaften und Personengesellschaften über alle Verhältnisse, die für die Veranlagung der Teilhaber von Bedeutung sind, insbesondere über ihren Anteil am Einkommen und Vermögen der Gesellschaft;
 - c) Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge über die den Vorsorgenehmern oder Begünstigten erbrachten Leistungen;
 - d)\* die kollektiven Kapitalanlagen mit direktem Grundbesitz über die Verhältnisse, die für die Besteuerung des direkten Grundbesitzes und dessen Erträge massgeblich sind.
+- e)\*
+- f)\* Arbeitgeber, die ihren Angestellten Mitarbeiterbeteiligungen einräumen, über alle für deren Veranlagung notwendigen Angaben.
 
 <sup>2</sup> Dem Steuerpflichtigen ist ein Doppel der Bescheinigung zuzustellen.
 
@@ -1656,6 +1695,7 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 - b) dem Steuerpflichtigen eine Aufstellung oder Bestätigung über den Steuerabzug sowie auf Verlangen einen Lohnausweis auszustellen;
 - c) die Steuern periodisch dem Kantonalen Steueramt abzuliefern, mit ihr darüber abzurechnen, ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren und ihr auf Verlangen mündlich oder schriftlich Auskunft zu erteilen;
 - d) Steuerpflichtige, die der nachträglichen Veranlagung (§ 114<sup>sexies</sup> Abs. 2) unterliegen, dem Kantonalen Steueramt alljährlich unaufgefordert zu melden.
+- e)\* die anteilsmässigen Steuern auf im Ausland ausgeübten Mitarbeiteroptionen zu entrichten; der Arbeitgeber schuldet die anteilsmässige Steuer auch dann, wenn der geldwerte Vorteil von einer ausländischen Konzerngesellschaft ausgerichtet wird.
 
 <sup>2</sup> Der Steuerabzug ist auch dann vorzunehmen, wenn der Arbeitnehmer in einem anderen Kanton Wohnsitz oder Aufenthalt hat.
 
@@ -1821,7 +1861,7 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 <sup>1</sup> Eine Nachsteuer ohne Zins wird von natürlichen Personen erhoben, wenn
 
-- a) bei einer interkantonalen Steuerausscheidung Aufwandüberschüsse und Verluste von ausserkantonalen Grundstücken mit Einkünften verrechnet wurden und im Belegenheitskanton in den nachfolgenden sieben Steuerperioden steuerbare Erträge erzielt werden;
+- a)\* …
 - b) bei einer internationalen Steuerausscheidung Verluste aus einer ausländischen Betriebsstätte mit inländischen Einkünften verrechnet wurden und die Betriebsstätte in den sieben folgenden Geschäftsjahren wieder Gewinne erzielt.
 
 ###### § 171 II. Verwirkung
@@ -2228,7 +2268,7 @@ wird mit Busse bestraft.\*
 
 <sup>2</sup> …\*
 
-###### § 208 II. Steuersubjekt 1. Grundsatz
+###### § 208 III. Steuersubjekt 1. Grundsatz
 
 <sup>1</sup> Steuerpflichtig ist der Erwerber.
 
@@ -2264,7 +2304,7 @@ wird mit Busse bestraft.\*
 
 <sup>1</sup> Gegen die Veranlagung können der Steuerpflichtige und das Finanzdepartement beim Kantonalen Steueramt schriftlich Einsprache erheben.
 
-<sup>2</sup> Ist der Verkehrswert streitig, so holt die Veranlagungsbehörde im Einspracheverfahren ein Gutachten ein; die Kosten werden nach dem Ausgang des Verfahrens auferlegt.
+<sup>2</sup> Ist der Verkehrswert streitig, so holt die Veranlagungsbehörde im Einspracheverfahren ein Gutachten ein; die Kosten werden nach dem Ausgang des Verfahrens auferlegt; § 38 Absatz 1 des Verwaltungsrechtspflegegesetzes[^34] ist anwendbar.\*
 
 <sup>3</sup> Gegen den Einspracheentscheid können der Steuerpflichtige und das Finanzdepartement Rekurs beim Kantonalen Steuergericht erheben.
 
@@ -2317,7 +2357,7 @@ wird mit Busse bestraft.\*
 
 <sup>2</sup> Nutzungsrechte und Rechte auf wiederkehrende Leistungen werden zum Barwert angerechnet.
 
-<sup>3</sup> Für landwirtschaftliche Grundstücke und Gewerbe, auf die das Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991[^34] anwendbar ist, sowie für das Betriebsinventar ist der Anrechnungswert, mindestens aber der Ertrags- oder Nutzwert, massgebend.\*
+<sup>3</sup> Für landwirtschaftliche Grundstücke und Gewerbe, auf die das Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991[^35] anwendbar ist, sowie für das Betriebsinventar ist der Anrechnungswert, mindestens aber der Ertrags- oder Nutzwert, massgebend.\*
 
 <sup>4</sup> Fällige Kapitalleistungen aus Versicherungen werden mit der ausbezahlten Summe, nicht fällige mit dem Rückkaufswert bewertet.\*
 
@@ -2327,7 +2367,7 @@ wird mit Busse bestraft.\*
 
 - a) die Schulden des Erblassers;
 - b) die Todesfallkosten sowie die Kosten der Willensvollstreckung und der amtlichen Erbschaftsverwaltung;
-- c) die Ansprüche der Hausgenossen nach Artikel 606 ZGB[^35];
+- c) die Ansprüche der Hausgenossen nach Artikel 606 ZGB[^36];
 - d) Vorausbezüge für noch nicht erzogene und gebrechliche Nachkommen nach Artikel 631 Absatz 2 ZGB;
 - e) Entschädigungen an Kinder und Grosskinder nach Artikel 334 und 334<sup>bis</sup> ZGB (Lidlöhne).
 
@@ -2510,6 +2550,8 @@ Ab 2’000’000 Franken beträgt die Nachlasstaxe 12 Promille.
 
 <sup>1</sup> Gegen die Veranlagungsverfügung können der Steuerpflichtige und das Finanzdepartement beim Kantonalen Steueramt Einsprache, gegen deren Einspracheentscheid Rekurs beim Kantonalen Steuergericht erheben.
 
+<sup>2</sup> Ist die Bewertung gemäss § 220 im Einspracheverfahren streitig und holt die Veranlagungsbehörde ein Gutachten ein, werden die Kosten nach dem Ausgang des Verfahrens auferlegt; § 38 Absatz 1 des Verwaltungsrechtspflegegesetzes[^37] ist anwendbar.\*
+
 ###### § 243 3. Fälligkeit, Bezug und Steuersicherung
 
 <sup>1</sup> Die Nachlasstaxe und die Erbschaftssteuer werden mit der Zustellung der Veranlagungsverfügung fällig. Mit der Eröffnung des Erbganges werden sie fällig, wenn der Steuerpflichtige die Anzeigepflicht nach § 241 Absatz 2 verletzt hat.
@@ -2590,7 +2632,7 @@ Ab 2’000’000 Franken beträgt die Nachlasstaxe 12 Promille.
 
 ###### § 249<sup>bis</sup>\* 5. Beginn und Ende der Steuerpflicht
 
-<sup>1</sup> Für die Folgen des Beginns, der Änderung und des Endes der Steuerpflicht aufgrund persönlicher oder wirtschaftlicher Zugehörigkeit im Verhältnis zwischen den Gemeinden werden das Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und Gemeinden[^36] und die Grundsätze des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung sinngemäss angewendet.
+<sup>1</sup> Für die Folgen des Beginns, der Änderung und des Endes der Steuerpflicht aufgrund persönlicher oder wirtschaftlicher Zugehörigkeit im Verhältnis zwischen den Gemeinden werden das Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und Gemeinden[^38] und die Grundsätze des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung sinngemäss angewendet.
 
 ###### § 250 II. Steuerteilung zwischen den Gemeinden 1. Grundsätze
 
@@ -2673,11 +2715,11 @@ Ab 2’000’000 Franken beträgt die Nachlasstaxe 12 Promille.
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind alle ihm widersprechenden Erlasse aufgehoben, insbesondere
 
-- a) das Gesetz über die direkte Staats- und Gemeindesteuer vom 29. Januar 1961[^37] mit Ausnahme von § 6bis Absatz l, welcher erst 3 Jahre nach Inkrafttreten des Gesetzes über den direkten Finanzausgleich vom 2. Dezember 1984[^38] ausser Kraft tritt; vorbehalten ist § 261;
-- b) das Gesetz über den Bezug von Handänderungsgebühren beim Eigentumsübergang an Liegenschaften vom 23. Februar 1919[^39];
-- c) das Gesetz über Sparmassnahmen des Staates vom 12. Februar 1933[^40];
-- d) das Gesetz über Handänderungsgebühren von Erbschaften und Käufen vom 9. Mai 1835[^41];
-- e) die Abänderung des Gesetzes für den Bezug der Handänderungsgebühren von Erbschaften vom 13. Dezember 1848[^42].
+- a) das Gesetz über die direkte Staats- und Gemeindesteuer vom 29. Januar 1961[^39] mit Ausnahme von § 6bis Absatz l, welcher erst 3 Jahre nach Inkrafttreten des Gesetzes über den direkten Finanzausgleich vom 2. Dezember 1984[^40] ausser Kraft tritt; vorbehalten ist § 261;
+- b) das Gesetz über den Bezug von Handänderungsgebühren beim Eigentumsübergang an Liegenschaften vom 23. Februar 1919[^41];
+- c) das Gesetz über Sparmassnahmen des Staates vom 12. Februar 1933[^42];
+- d) das Gesetz über Handänderungsgebühren von Erbschaften und Käufen vom 9. Mai 1835[^43];
+- e) die Abänderung des Gesetzes für den Bezug der Handänderungsgebühren von Erbschaften vom 13. Dezember 1848[^44].
 
 ###### § 260 II. Änderung bisherigen Rechts
 
@@ -2685,7 +2727,7 @@ Ab 2’000’000 Franken beträgt die Nachlasstaxe 12 Promille.
 
 ###### § 261 III. Übergangsbestimmungen 1. Anwendung alten Rechts
 
-<sup>1</sup> Ausserordentliche, nicht periodisch fliessende Einkünfte, die im letzten Jahr vor Inkrafttreten dieses Gesetzes erzielt werden und nach diesem Gesetz nicht für ein ganzes Steuerjahr der Steuer unterliegen, werden mit einer vollen Jahressteuer für das letzte Jahr vor dem Inkrafttreten dieses Gesetzes erfasst. § 54 des Gesetzes über die direkte Staats- und Gemeindesteuer vom 29. Januar 1961[^43] ist anwendbar. Ausgenommen sind Kapitalgewinne auf beweglichem Privatvermögen.
+<sup>1</sup> Ausserordentliche, nicht periodisch fliessende Einkünfte, die im letzten Jahr vor Inkrafttreten dieses Gesetzes erzielt werden und nach diesem Gesetz nicht für ein ganzes Steuerjahr der Steuer unterliegen, werden mit einer vollen Jahressteuer für das letzte Jahr vor dem Inkrafttreten dieses Gesetzes erfasst. § 54 des Gesetzes über die direkte Staats- und Gemeindesteuer vom 29. Januar 1961[^45] ist anwendbar. Ausgenommen sind Kapitalgewinne auf beweglichem Privatvermögen.
 
 <sup>2</sup> Bürger- und Kirchgemeinden, die bisher auf die im Vorjahr ermittelten Staatssteuerfaktoren abgestellt haben, erfassen die im zweitletzten Jahr vor Inkrafttreten dieses Gesetzes erzielten ausserordentlichen, nicht periodisch fliessenden Einkünfte, unter Berücksichtigung des übrigen Einkommens dieses Jahres, mit einer vollen Jahressteuer für dieses Jahr. Auf die im letzten Jahr vor Inkrafttreten dieses Gesetzes erzielten ausserordentlichen, nicht periodisch fliessenden Einkünfte ist Absatz 1 sinngemäss anwendbar.
 
@@ -2699,13 +2741,13 @@ Ab 2’000’000 Franken beträgt die Nachlasstaxe 12 Promille.
 
 ###### § 264 IV. Inkrafttreten und Vollzug
 
-<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk und Publikation im Amtsblatt, § 260 Absätze 1 und 2 nach Genehmigung durch den Bundesrat[^44], am 1. Januar 1986 in Kraft.
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk und Publikation im Amtsblatt, § 260 Absätze 1 und 2 nach Genehmigung durch den Bundesrat[^46], am 1. Januar 1986 in Kraft.
 
 <sup>2</sup> Der Regierungsrat erlässt die erforderlichen Vollzugsbestimmungen.
 
 <sup>3</sup> Der Kantonsrat bewilligt die zum Vollzug des Gesetzes erforderlichen personellen und technischen Mittel.
 
-<sup>4</sup> Solange Artikel 62 Absatz 3 der Kantonsverfassung vom 23. Oktober 1887 in der Fassung vom 29. Januar 1961[^45] in Kraft steht, werden die Kapitalleistungen, Kapitalzahlungen und Liquidationsgewinne mit Vorsorgecharakter (§ 47) und die Grundstückgewinne (§§ 48-59) zusammen mit den übrigen Einkünften besteuert.
+<sup>4</sup> Solange Artikel 62 Absatz 3 der Kantonsverfassung vom 23. Oktober 1887 in der Fassung vom 29. Januar 1961[^47] in Kraft steht, werden die Kapitalleistungen, Kapitalzahlungen und Liquidationsgewinne mit Vorsorgecharakter (§ 47) und die Grundstückgewinne (§§ 48-59) zusammen mit den übrigen Einkünften besteuert.
 
 # 6. Übergangs- und Schlussbestimmungen zur Teilrevision 1994\*
 
@@ -2713,8 +2755,8 @@ Ab 2’000’000 Franken beträgt die Nachlasstaxe 12 Promille.
 
 <sup>1</sup> Mit dem Inkrafttreten dieser Gesetzesänderung sind alle ihr widersprechenden Bestimmungen aufgehoben, insbesondere
 
-- a) § 7 des Gesetzes über die Solothurner Kantonalbank vom 11. Juni 1922[^46];
-- b) § 303 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^47].
+- a) § 7 des Gesetzes über die Solothurner Kantonalbank vom 11. Juni 1922[^48];
+- b) § 303 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^49].
 
 ###### § 266 II. Übergangsbestimmungen 1. Kapitalleistungen aus Vorsorge
 
@@ -2756,7 +2798,7 @@ Ab 2’000’000 Franken beträgt die Nachlasstaxe 12 Promille.
 
 ###### § 273 I. Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Gesetzesänderung sind alle ihr widersprechenden Bestimmungen aufgehoben, insbesondere § 105 Absatz 1 Buchstabe e des Gemeindegesetzes vom 16. Februar 1992[^48].
+<sup>1</sup> Mit dem Inkrafttreten dieser Gesetzesänderung sind alle ihr widersprechenden Bestimmungen aufgehoben, insbesondere § 105 Absatz 1 Buchstabe e des Gemeindegesetzes vom 16. Februar 1992[^50].
 
 ###### § 274 II. Übergangsbestimmungen 1. Kapitalversicherungen mit Einmalprämie
 
@@ -2818,7 +2860,7 @@ Ab 2’000’000 Franken beträgt die Nachlasstaxe 12 Promille.
 
 # 8. Übergangs- und Schlussbestimmungen zur Teilrevision 2004\*
 
-###### § 281 1. Abzüge für natürliche Personen:
+###### § 281 1. Abzüge für natürliche Personen
 
 <sup>1</sup> In der ersten Steuerperiode nach dem Inkrafttreten dieser Gesetzesänderung betragen
 
@@ -2880,7 +2922,7 @@ Für Einkommen ab 601'898 Franken beträgt die Steuer 11,55% vom gesamten Einkom
 
 <sup>2</sup> Entsprechende Eintragungen im Betreibungsregister werden auf Antrag der betroffenen Person gelöscht.
 
-###### § 286\* Vereinfachte Nachbesteuerung von Erben
+###### § 286\* 3. Vereinfachte Nachbesteuerung von Erben
 
 <sup>1</sup> § 172<sup>bis</sup> ist auf Erbgänge, die vor dem 1. Januar 2010 eröffnet wurden, nicht anwendbar.
 
@@ -3298,6 +3340,31 @@ GS 90, 185
 | 17.03.2010 | 01.01.2011 | § 258 Abs. 2 | geändert | - |
 | 17.03.2010 | 01.01.2011 | § 286 | eingefügt | - |
 | 24.08.2011 | 01.01.2012 | § 59<sup>bis</sup> Abs. 4 | geändert | GS 2011, 19 |
+| 28.08.2012 | 01.01.2013 | § 10 Abs. 1, b) | geändert | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 22 | Sachüberschrift geändert | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 22 Abs. 1 | geändert | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 22<sup>bis</sup> | eingefügt | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 22<sup>ter</sup> | eingefügt | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 22<sup>quater</sup> | eingefügt | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 22<sup>quinquies</sup> | eingefügt | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 32 Abs. 1, f) | geändert | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 48 Abs. 1, c) | aufgehoben | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 57 Abs. 2 | geändert | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 67 Abs. 2<sup>bis</sup> | eingefügt | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 67 Abs. 2<sup>ter</sup> | eingefügt | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 71 Abs. 1, c) | geändert | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 114<sup>bis</sup> Abs. 2, a) | geändert | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 115<sup>ter</sup> Abs. 1 | geändert | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 115<sup>ter</sup> Abs. 2 | geändert | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 115<sup>octies</sup> | eingefügt | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 116 Abs. 1 | geändert | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 145 Abs. 1 | geändert | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 145 Abs. 1, e) | eingefügt | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 145 Abs. 1, f) | eingefügt | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 153 Abs. 1, e) | eingefügt | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 170<sup>bis</sup> Abs. 1, a) | aufgehoben | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 214 Abs. 2 | geändert | GS 2012, 51 |
+| 28.08.2012 | 01.01.2013 | § 242 Abs. 2 | eingefügt | GS 2012, 51 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -3311,6 +3378,7 @@ GS 90, 185
 | § 6 Abs. 2 | 12.06.1994 | 01.01.1995 | geändert | - |
 | § 7 | 22.05.2002 | 01.01.2004 | aufgehoben | - |
 | § 8 Abs. 5 | 17.03.2010 | 01.01.2011 | geändert | - |
+| § 10 Abs. 1, b) | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
 | § 10 Abs. 1, f) | 12.06.1994 | 01.01.1995 | geändert | - |
 | § 10 Abs. 1, g) | 12.06.1994 | 01.01.1995 | aufgehoben | - |
 | § 11 Abs. 2 | 22.05.2002 | 01.01.2004 | geändert | - |
@@ -3334,8 +3402,14 @@ GS 90, 185
 | § 19 Abs. 2, c) | 22.05.2002 | 01.01.2004 | eingefügt | - |
 | § 20 Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 20 Abs. 3, b) | 12.06.1994 | 01.01.1995 | geändert | - |
+| § 22 | 28.08.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 51 |
+| § 22 Abs. 1 | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
 | § 22 Abs. 2 | 30.06.1999 | 01.01.2001 | aufgehoben | - |
 | § 22 Abs. 3 | 30.06.1999 | 01.01.2001 | geändert | - |
+| § 22<sup>bis</sup> | 28.08.2012 | 01.01.2013 | eingefügt | GS 2012, 51 |
+| § 22<sup>ter</sup> | 28.08.2012 | 01.01.2013 | eingefügt | GS 2012, 51 |
+| § 22<sup>quater</sup> | 28.08.2012 | 01.01.2013 | eingefügt | GS 2012, 51 |
+| § 22<sup>quinquies</sup> | 28.08.2012 | 01.01.2013 | eingefügt | GS 2012, 51 |
 | § 24 Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 24 Abs. 2 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 24 Abs. 3, b) | 17.03.2010 | 01.01.2011 | geändert | - |
@@ -3361,6 +3435,7 @@ GS 90, 185
 | § 32 | 12.06.1994 | 01.01.1995 | totalrevidiert | - |
 | § 32 Abs. 1, b) | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 32 Abs. 1, f) | 04.05.2005 | 01.01.2006 | geändert | - |
+| § 32 Abs. 1, f) | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
 | § 32 Abs. 1, l) | 04.05.2005 | 01.01.2006 | geändert | - |
 | § 32 Abs. 1, m) | 13.12.2000 | 01.01.2001 | eingefügt | - |
 | § 33 Abs. 1 | 12.06.1994 | 01.01.1995 | geändert | - |
@@ -3412,6 +3487,7 @@ GS 90, 185
 | § 47<sup>bis</sup> | 21.10.2007 | 01.01.2008 | eingefügt | - |
 | § 47<sup>ter</sup> | 17.03.2010 | 01.01.2011 | eingefügt | - |
 | § 48 Abs. 1, a) | 17.03.2010 | 01.01.2011 | geändert | - |
+| § 48 Abs. 1, c) | 28.08.2012 | 01.01.2013 | aufgehoben | GS 2012, 51 |
 | § 48 Abs. 1, d) | 12.06.1994 | 01.01.1995 | geändert | - |
 | § 48 Abs. 1, e) | 21.10.2007 | 01.01.2008 | geändert | - |
 | § 49 Abs. 2, d) | 04.05.2005 | 01.01.2006 | eingefügt | - |
@@ -3435,6 +3511,7 @@ GS 90, 185
 | § 53 Abs. 4 | 22.05.2002 | 01.01.2004 | eingefügt | - |
 | § 54 Abs. 3 | 22.05.2002 | 01.01.2004 | aufgehoben | - |
 | § 55 Abs. 1 | 22.05.2002 | 01.01.2004 | geändert | - |
+| § 57 Abs. 2 | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
 | § 57 Abs. 3, c) | 22.05.2002 | 01.01.2004 | geändert | - |
 | § 58 Abs. 1 | 21.10.2007 | 01.01.2008 | geändert | - |
 | § 58 Abs. 3 | 22.05.2002 | 01.01.2004 | geändert | - |
@@ -3448,12 +3525,15 @@ GS 90, 185
 | § 66 Abs. 1 | 17.03.2010 | 01.01.2011 | geändert | - |
 | § 66 Abs. 2 | 21.10.2007 | 01.01.2008 | geändert | - |
 | § 67 | 17.03.2010 | 01.01.2011 | Sachüberschrift geändert | - |
+| § 67 Abs. 2<sup>bis</sup> | 28.08.2012 | 01.01.2013 | eingefügt | GS 2012, 51 |
+| § 67 Abs. 2<sup>ter</sup> | 28.08.2012 | 01.01.2013 | eingefügt | GS 2012, 51 |
 | § 67 Abs. 3 | 30.06.1999 | 01.01.2001 | wieder in Kraft | - |
 | § 67 Abs. 4 | 21.10.2007 | 01.01.2008 | geändert | - |
 | § 69 Abs. 1 | 04.05.2005 | 01.01.2006 | geändert | - |
 | § 71 Abs. 1 | 12.06.1994 | 01.01.1995 | geändert | - |
 | § 71 Abs. 1, c) | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 71 Abs. 1, c) | 13.12.2000 | 01.01.2001 | geändert | - |
+| § 71 Abs. 1, c) | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
 | § 71 Abs. 3 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 72 | 21.10.2007 | 01.01.2008 | totalrevidiert | - |
 | § 72 Abs. 1 | 21.10.2007 | 01.01.2012 | geändert | GS 102, 221 |
@@ -3545,12 +3625,17 @@ GS 90, 185
 | § 113 Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 113<sup>bis</sup> | 30.06.1999 | 01.01.2001 | totalrevidiert | - |
 | § 114 Abs. 1 | 21.10.2007 | 01.01.2008 | geändert | - |
+| § 114<sup>bis</sup> Abs. 2, a) | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
 | § 114<sup>quater</sup> Abs. 3 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 115 | 30.06.1999 | 01.01.2001 | totalrevidiert | - |
 | § 115 | 21.10.2007 | 01.01.2008 | totalrevidiert | - |
+| § 115<sup>ter</sup> Abs. 1 | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
+| § 115<sup>ter</sup> Abs. 2 | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
 | § 115<sup>quinquies</sup> Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 115<sup>quinquies</sup> Abs. 2 | 04.05.2005 | 01.01.2006 | geändert | - |
 | § 115<sup>sexies</sup> Abs. 2 | 04.05.2005 | 01.01.2006 | geändert | - |
+| § 115<sup>octies</sup> | 28.08.2012 | 01.01.2013 | eingefügt | GS 2012, 51 |
+| § 116 Abs. 1 | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
 | § 119 Abs. 2 | 12.06.1994 | 01.01.1995 | geändert | - |
 | § 121 Abs. 3 | 08.11.2000 | 01.08.2001 | geändert | - |
 | § 122 | 12.06.1994 | 01.01.1995 | aufgehoben | - |
@@ -3576,7 +3661,10 @@ GS 90, 185
 | § 144 | 12.06.1994 | 01.01.1995 | totalrevidiert | - |
 | § 145 Abs. 1 | 12.06.1994 | 01.01.1995 | geändert | - |
 | § 145 Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
+| § 145 Abs. 1 | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
 | § 145 Abs. 1, d) | 21.10.2007 | 01.01.2008 | geändert | - |
+| § 145 Abs. 1, e) | 28.08.2012 | 01.01.2013 | eingefügt | GS 2012, 51 |
+| § 145 Abs. 1, f) | 28.08.2012 | 01.01.2013 | eingefügt | GS 2012, 51 |
 | § 146 Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 146 Abs. 1<sup>bis</sup> | 28.06.2006 | 01.01.2007 | eingefügt | - |
 | § 146 Abs. 1<sup>ter</sup> | 28.06.2006 | 01.01.2007 | eingefügt | - |
@@ -3587,6 +3675,7 @@ GS 90, 185
 | § 150 Abs. 2 | 12.06.1994 | 01.01.1995 | geändert | - |
 | § 150 Abs. 3 | 12.06.1994 | 01.01.1995 | aufgehoben | - |
 | Titel 2.5.4. | 12.06.1994 | 01.01.1995 | geändert | - |
+| § 153 Abs. 1, e) | 28.08.2012 | 01.01.2013 | eingefügt | GS 2012, 51 |
 | § 153 Abs. 3 | 21.10.2007 | 01.01.2008 | geändert | - |
 | § 159<sup>bis</sup> | 21.10.2007 | 01.01.2008 | eingefügt | - |
 | § 164<sup>bis</sup> | 21.10.2007 | 01.01.2008 | Sachüberschrift geändert | - |
@@ -3601,6 +3690,7 @@ GS 90, 185
 | § 166 Abs. 2 | 17.03.2010 | 01.01.2011 | eingefügt | - |
 | § 170 | 17.03.2010 | 01.01.2011 | Sachüberschrift geändert | - |
 | § 170<sup>bis</sup> | 22.05.2002 | 01.01.2004 | eingefügt | - |
+| § 170<sup>bis</sup> Abs. 1, a) | 28.08.2012 | 01.01.2013 | aufgehoben | GS 2012, 51 |
 | § 171 Abs. 1 | 22.05.2002 | 01.01.2004 | geändert | - |
 | § 171 Abs. 3 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 172 Abs. 2<sup>bis</sup> | 17.03.2010 | 01.01.2011 | eingefügt | - |
@@ -3671,6 +3761,7 @@ GS 90, 185
 | § 209 Abs. 1 | 04.05.2005 | 01.01.2006 | geändert | - |
 | § 211 | 12.06.1994 | 01.01.1995 | totalrevidiert | - |
 | § 212 | 28.06.2006 | 01.01.2007 | totalrevidiert | - |
+| § 214 Abs. 2 | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
 | § 215 Abs. 4 | 21.10.2007 | 01.01.2008 | geändert | - |
 | § 217 Abs. 2 | 17.03.2010 | 01.01.2011 | eingefügt | - |
 | § 220 Abs. 1 | 17.03.2010 | 01.01.2011 | geändert | - |
@@ -3689,6 +3780,7 @@ GS 90, 185
 | § 236 Abs. 1, b) | 17.03.2010 | 01.01.2011 | geändert | - |
 | § 236 Abs. 1, d) | 04.05.2005 | 01.01.2006 | geändert | - |
 | § 239 Abs. 2 | 24.01.2005 | 01.01.2006 | geändert | - |
+| § 242 Abs. 2 | 28.08.2012 | 01.01.2013 | eingefügt | GS 2012, 51 |
 | § 244 Abs. 1 | 12.06.1994 | 01.01.1995 | geändert | - |
 | § 247 Abs. 3 | 13.12.2000 | 01.01.2001 | geändert | - |
 | § 247 Abs. 4 | 29.01.1995 | 01.01.1996 | aufgehoben | - |
@@ -3745,18 +3837,20 @@ GS 90, 185
 [^31]: SR 210.
 [^32]: BGS 211.1.
 [^33]: SR 211.412.11.
-[^34]: SR 211.412.11.
-[^35]: SR 210.
-[^36]: SR 642.14.
-[^37]: GS 82, 9.
-[^38]: GS 89, 584.
-[^39]: GS 67,53.
-[^40]: GS 72, 528.
-[^41]: GS 33, 49.
-[^42]: GS 46,107.
-[^43]: GS 82, 9.
-[^44]: Keine Genehmigung durch Bundesrat nötig.
+[^34]: BGS 124.11.
+[^35]: SR 211.412.11.
+[^36]: SR 210.
+[^37]: BGS 124.11.
+[^38]: SR 642.14.
+[^39]: GS 82, 9.
+[^40]: GS 89, 584.
+[^41]: GS 67,53.
+[^42]: GS 72, 528.
+[^43]: GS 33, 49.
+[^44]: GS 46,107.
 [^45]: GS 82, 9.
-[^46]: GS 68, 359 (BGS 617.1).
-[^47]: GS 79, 269 (BGS 211.1).
-[^48]: GS 92, 325 (BGS 131.1).
+[^46]: Keine Genehmigung durch Bundesrat nötig.
+[^47]: GS 82, 9.
+[^48]: GS 68, 359 (BGS 617.1).
+[^49]: GS 79, 269 (BGS 211.1).
+[^50]: GS 92, 325 (BGS 131.1).
