@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976"
 title: "Bundesgesetz vom 21. März 1973 über Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland (BSDA)"
 short: "BSDA"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20100101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+852.1
 Bundesgesetz
 über Sozialhilfe und Darlehen an
 Schweizer Staatsangehörige im Ausland
-
-852.1
-
 (BSDA)1
-vom 21. März 1973 (Stand am 1. Januar 2010)
+vom 21. März 1973 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 40 und 54 der Bundesverfassung2,3
@@ -38,7 +36,32 @@ Begriff des Auslandschweizers
 
 Auslandschweizer im Sinne dieses Gesetzes sind Schweizer Bürger, die im Ausland
 Wohnsitz haben oder sich seit mehr als drei Monaten dort aufhalten.
+
+AS 1973 1976
+1
+Fassung gemäss Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
+Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685; BBl 2008 3551).
+2
+SR 101
+3
+Fassung gemäss Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
+Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685; BBl 2008 3551).
+4
+BBl 1972 II 548
+5
+Eingefügt durch Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
+Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685; BBl 2008 3551).
+6
+Ausdruck gemäss Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
+Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685; BBl 2008 3551). Diese Änd. wurde im
+ganzen Text vorgenommen.
+
+1
+
+852.1
 Art. 3
+
+Fürsorge
 
 Unterstützung bei Heimkehr
 
@@ -46,31 +69,6 @@ Unterstützung bei Heimkehr
 
 haben, nach ihrer Rückkehr in die Schweiz unterstützt werden, so übernimmt der
 Bund die Kosten längstens für drei Monate, vom Tage der Rückkehr an gerechnet.
-AS 1975 498
-1
-Fassung gemäss Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
-Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685 5687; BBl 2008 3551).
-2
-SR 101
-3
-Fassung gemäss Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
-Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685 5687; BBl 2008 3551).
-4
-BBl 1972 II 548
-5
-Eingefügt durch Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
-Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685 5687; BBl 2008 3551).
-6
-Ausdruck gemäss Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
-Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685 5687; BBl 2008 3551). Diese Änd wurde
-im ganzen Text vorgenommen.
-
-1
-
-852.1
-
-Fürsorge
-
 Die Sozialhilfeleistungen richten sich in diesem Falle nach den Bestimmungen des
 Aufenthaltskantons.
 2 Diese Bestimmung findet keine Anwendung auf Personen, die zur Zeit ihrer Rück-
@@ -126,7 +124,17 @@ c.
 sich weigert, den Sozialhilfeorganen8 über seine persönlichen Verhältnisse
 Auskunft zu erteilen oder sie zur Einholung von Auskünften zu ermächtigen;
 
+Ausdruck gemäss Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
+Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685; BBl 2008 3551). Diese Änd. wurde im
+ganzen Text vorgenommen.
+Ausdruck gemäss Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
+Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685; BBl 2008 3551).
+
+Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland. BG
+
 d.
+
+852.1
 
 die ihm gestellten Bedingungen oder Auflagen nicht erfüllt oder wesentliche
 Änderungen seiner Verhältnisse nicht meldet;
@@ -138,15 +146,6 @@ das ihm Zumutbare, um seine Lage zu verbessern, offensichtlich unterlässt;
 f.
 
 Unterstützungen missbräuchlich verwendet.
-Ausdruck gemäss Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
-Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685 5687; BBl 2008 3551). Diese Änd. wurde
-im ganzen Text vorgenommen.
-Ausdruck gemäss Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
-Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685 5687; BBl 2008 3551).
-
-Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland. BG
-
-852.1
 
 3. Abschnitt: Sozialhilfeleistungen
 Art. 8
@@ -190,6 +189,12 @@ Bestattungskosten
 Der Bund kann die Kosten der schicklichen Bestattung im Ausland verstorbener unbemittelter Auslandschweizer übernehmen, soweit dafür nicht die Angehörigen oder
 der Aufenthaltsstaat aufkommen.
 
+3
+
+852.1
+
+Fürsorge
+
 4. Abschnitt: Verfahrensvorschriften
 Art. 13
 
@@ -199,13 +204,6 @@ Anmeldung
 
 für ihn zuständige schweizerische diplomatische oder konsularische Vertretung zu
 wenden.
-
-3
-
-852.1
-
-Fürsorge
-
 2 Die schweizerische Vertretung prüft und ergänzt das Gesuch und überweist es mit
 
 Bericht und Antrag dem Bundesamt für Justiz9 des Eidgenössischen Justiz- und
@@ -252,11 +250,7 @@ Art. 17a10
 Datenbearbeitung
 
 Zur Prüfung von Gesuchen führen die in Artikel 13 Absatz 2 genannten Behörden
-eine Datensammlung über Personen, die ein Gesuch gestellt haben. Die Datensammlung kann Angaben über die Vermögens- und Einkommensverhältnisse sowie
-besonders schützenswerte Daten über Sozialhilfeleistungen und über die Gesundheit
-enthalten.
-
-9
+eine Datensammlung über Personen, die ein Gesuch gestellt haben. Die Daten9
 
 10
 
@@ -266,11 +260,15 @@ Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Erlass vorgenommen.
 Eingefügt durch Anhang Ziff. 2 des BG vom 24. März 2000 über die Bearbeitung von
-Personendaten im EDA, in Kraft seit 1. Sept. 2000 (SR 235.2).
+Personendaten im EDA, in Kraft seit 1. Sept. 2000 (AS 2000 1915; BBl 1999 9005).
 
 Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland. BG
 
 852.1
+
+sammlung kann Angaben über die Vermögens- und Einkommensverhältnisse sowie
+besonders schützenswerte Daten über Sozialhilfeleistungen und über die Gesundheit
+enthalten.
 
 5. Abschnitt: Unterhalts- und Verwandtenbeiträge; Rückerstattung
 Art. 18
@@ -286,9 +284,9 @@ Rückerstattung
 1 Unterstützungen sind zurückzuerstatten, wenn der Unterstützte keiner Hilfe mehr
 
 bedarf und ein angemessener Lebensunterhalt für ihn und seine Familie gesichert ist.
-2 Unterstützungen, die jemand vor seiner Mündigkeit oder für seine Ausbildung über
+2 Unterstützungen, die jemand vor seiner Volljährigkeit oder für seine Ausbildung
 
-diesen Zeitpunkt hinaus bezogen hat, werden nicht zurückgefordert.11
+über diesen Zeitpunkt hinaus bezogen hat, werden nicht zurückgefordert.11
 3 Wer eine Unterstützung für sich oder einen andern wissentlich durch unwahre oder
 
 unvollständige Angaben erwirkt hat, ist in allen Fällen zur Rückerstattung verpflichtet.
@@ -316,8 +314,7 @@ Schweiz zurückfordern kann, sind durch das zuständige Gemeinwesen des Heimatka
 
 11
 
-Fassung gemäss Ziff. II 7 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996
-(AS 1995 1126 1131; BBl 1993 I 1169).
+Fassung gemäss Anhang Ziff. 34 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 5
 
@@ -363,11 +360,6 @@ für Spital- und Arztkosten.
 
 3. Kapitel: Schlussbestimmungen14
 Art. 2315
-Art. 24
-
-Ausserordentliche Hilfeleistungen
-
-1 ...16
 
 12
 13
@@ -379,24 +371,28 @@ Ausserordentliche Hilfeleistungen
 6
 
 Fassung gemäss Anhang Ziff. 120 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Eingefügt durch Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
-Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685 5687; BBl 2008 3551).
+Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685; BBl 2008 3551).
 Ursprünglich 8. Abschn. Fassung gemäss Ziff. I 2 des BG vom 20. März 2009 über die
 Schaffung gesetzlicher Grundlagen für die finanzielle Unterstützung von Schweizer
-Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685 5687; BBl 2008
-3551).
+Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685; BBl 2008 3551).
 Aufgehoben durch Ziff. II 48 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 
 Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland. BG
 
+Art. 24
+
 852.1
 
-2 Geraten
+Ausserordentliche Hilfeleistungen
 
-grössere Gruppen von Auslandschweizern durch ausserordentliche
-Umstände in Not, so ist der Bundesrat befugt, von den in Artikel 3 Absatz 1 genannten Fristen abzuweichen.
+1 …16
+2 Geraten grössere Gruppen von Auslandschweizern durch ausserordentliche Um-
+
+stände in Not, so ist der Bundesrat befugt, von den in Artikel 3 Absatz 1 genannten
+Fristen abzuweichen.
 Art. 25
 
 Vollzug
@@ -415,8 +411,8 @@ Datum des Inkrafttretens: 1. Januar 197417
 17
 
 Aufgehoben durch Ziff. II 48 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-BRB vom 26. Nov. 1973 (AS 1973 1982).
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+BRB vom 26. Nov. 1973
 
 7
 
