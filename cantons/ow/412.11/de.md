@@ -3,436 +3,231 @@ jurisdiction: "OW"
 number: "412.11"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/68554/de"
+version: "2013-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/412.11/versions/147/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13373"
-format: "pdf"
+format: "lexwork"
 ---
 
 412.11
+
 Volksschulverordnung
-vom 16. März 2006 1
+
+vom 16.03.2006 (Stand 01.01.2012)
 
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 75 und 120 des Bildungsgesetzes vom 16. März 2006 2,
+
+gestützt auf Artikel 75 und 120 des Bildungsgesetzes vom 16. März 2006[^1],
+
 beschliesst:
 
-I. Stufenübergreifende Bestimmungen
-Art. 1
+# 1. Stufenübergreifende Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Diese Verordnung regelt in Ergänzung des Bildungsgesetzes die Ausbildung
-auf der Volksschulstufe.
-Art. 2
+<sup>1</sup> Diese Verordnung regelt in Ergänzung des Bildungsgesetzes die Ausbildung auf der Volksschulstufe.
 
-Unterrichtszeiten und Lektionsdauer
+###### Art. 2 Unterrichtszeiten und Lektionsdauer
 
-1
+<sup>1</sup> Der Schulrat legt die wöchentlichen Unterrichtstage und die unterrichtsfreien Halbtage fest.
 
-Der Schulrat legt die wöchentlichen
-unterrichtsfreien Halbtage fest.
+<sup>2</sup> Die Schulleitung bestimmt unter Beachtung der Blockzeiten die täglichen Unterrichtszeiten und die Pausen für die verschiedenen Stufen und Klassen.
 
-Unterrichtstage
+<sup>3</sup> Die Unterrichtszeit pro Lektion beträgt 45 Minuten.
 
-und
+###### Art. 3 Blockzeiten
 
-die
+<sup>1</sup> Die Blockzeiten umfassen den Zeitrahmen von vier Lektionen an fünf Vormittagen für den obligatorischen Kindergarten und die Primarschule.
 
-2
+<sup>2</sup> Für kurzfristige Schulausfälle und ordentliche unterrichtsfreie Zeiten innerhalb der Blockzeiten ist die Betreuung der Schülerinnen und Schüler sicherzustellen.
 
-Die Schulleitung bestimmt unter Beachtung der Blockzeiten die täglichen
-Unterrichtszeiten und die Pausen für die verschiedenen Stufen und Klassen.
+<sup>3</sup> Das zuständige Departement regelt weitere Ausnahmen und Einzelheiten.
 
-3
+###### Art. 4 Schulergänzende Tagesstrukturen und Angebote
 
-Die Unterrichtszeit pro Lektion beträgt 45 Minuten.
+<sup>1</sup> Die Einwohnergemeinde erhebt mit geeigneten Mitteln den Bedarf an schulergänzenden Tagesstrukturen und entsprechenden Angeboten.
 
-Art. 3
+<sup>2</sup> Der Einwohnergemeinderat legt die Höhe der Beiträge der Erziehungsberechtigten in einem Reglement fest, sofern die Einwohnergemeinde die schulergänzenden Tagesstrukturen selber anbietet.
 
-Blockzeiten
+<sup>3</sup> Für die Führung von schulergänzenden Tagesstrukturen stellt die Einwohnergemeinde ihre vorhandene Infrastruktur unentgeltlich zur Verfügung und trägt die diesbezüglichen Betriebskosten.
 
-1
+<sup>4</sup> Überträgt die Einwohnergemeinde die Führung von schulergänzenden Tagesstrukturen einer privaten Institution, so schliesst sie mit dieser eine Leistungsvereinbarung ab.
 
-Die Blockzeiten umfassen den Zeitrahmen von vier Lektionen an fünf
-Vormittagen für den obligatorischen Kindergarten und die Primarschule.
+###### Art. 5 Stundenplan
 
-2
+<sup>1</sup> Die Lehrpersonen gestalten den Stundenplan im Rahmen der Vorgaben zu den Blockzeiten gemäss Art. 3 dieser Verordnung, der kantonalen Stundentafel und der von der Schulleitung festgelegten täglichen Unterrichtszeiten.
 
-Für kurzfristige Schulausfälle und ordentliche unterrichtsfreie Zeiten
-innerhalb der Blockzeiten ist die Betreuung der Schülerinnen und Schüler
-sicherzustellen.
+<sup>2</sup> Die Schulleitung ist für die Einhaltung der Vorgaben verantwortlich.
 
-3
+<sup>3</sup> In begründeten Fällen kann das zuständige Amt auf Antrag der Schulleitung Abweichungen von den Vorgaben bewilligen.
 
-Das zuständige Departement regelt weitere Ausnahmen und Einzelheiten.
+###### Art. 6 Klassengrössen
 
-Art. 4
+<sup>1</sup> Die Anzahl der Schülerinnen und Schüler einer Klasse beträgt höchstens:
 
-Schulergänzende Tagesstrukturen und Angebote
+- a. Kindergarten
+- b. Primarschule
+- c. Orientierungsschule
+- d. Einführungsklassen, Kleinklassen und Werkklassen:
+  -  Einklassige Abteilung
+  -  Mehrklassige Abteilung
 
-1
+<sup>2</sup> Bei integrativer Förderung gemäss Art. 9 Abs. 1 dieser Verordnung und bei Führung von mehrklassigen Abteilungen vermindert der Schulrat die Anzahl der Schülerinnen und Schüler pro Klasse angemessen.
 
-Die Einwohnergemeinde erhebt mit geeigneten Mitteln den Bedarf an
-schulergänzenden Tagesstrukturen und entsprechenden Angeboten.
+###### Art. 7 Abweichungen in den Klassengrössen
 
-2
+<sup>1</sup> Die Höchstbestände gemäss Art. 6 dieser Verordnung können um höchstens zwei Schülerinnen oder Schüler überschritten werden, sofern diese Abweichung voraussichtlich nicht länger als zwei Jahre dauert. Weitergehende Ausnahmen bedürfen der Genehmigung des zuständigen Departements.
 
-Der Einwohnergemeinderat legt die Höhe der Beiträge der Erziehungsberechtigten in einem Reglement fest, sofern die Einwohnergemeinde die
-schulergänzenden Tagesstrukturen selber anbietet.
+###### Art. 8 Promotion und Übertritt
 
-3
+<sup>1</sup> Ist es auf Grund von Leistung und Entwicklungsstand angezeigt, so wiederholen oder überspringen Schülerinnen und Schüler der Volksschulstufe im Rahmen der Promotionsbestimmungen eine Klasse.
 
-Für die Führung von schulergänzenden Tagesstrukturen stellt die
-Einwohnergemeinde ihre vorhandene Infrastruktur unentgeltlich zur
-Verfügung und trägt die diesbezüglichen Betriebskosten.
+<sup>2</sup> Der Regierungsrat regelt den Übertritt von der Primarschule in die Sekundarstufe I sowie die Promotionsbestimmungen in Ausführungsbestimmungen.
 
-4
+###### Art. 9 Förderangebote a. Integrative Förderung
 
-Überträgt die Einwohnergemeinde die Führung von schulergänzenden
-Tagesstrukturen einer privaten Institution, so schliesst sie mit dieser eine
-Leistungsvereinbarung ab.
+<sup>1</sup> Für die integrative Förderung können eingesetzt werden:
 
-1
+- a. eine schulische Heilpädagogin oder ein schulischer Heilpädagoge;
+- b. Förderlehrpersonen;
+- c. Lehrpersonen für Deutsch für Fremdsprachige.
 
-2
+<sup>2</sup> Individuell festgelegte Lernziele werden im Zeugnis ausgewiesen.
 
-ABl 2006, Anhang (Abstimmungsvorlage vom 21. Mai 2006, S. 87); geändert durch die
-Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege
-(Übergangsrechtliche Anpassung von
-Erlassen)
-vom
-25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1987), das Gesetz über die
-Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (ABl 2010, 1030/1068
-Ziff. III. 17. und 1327), und Nachtrag vom 30. Mai 2012, in Kraft rückwirkend seit
-1. Januar 2012 (ABl 2012, 996)
-GDB 410.1
+###### Art. 10 b. Spezialklassen
 
-Volksschulverordnung
+<sup>1</sup> In Einführungsklassen:
 
-Art. 5
+- a. werden schulpflichtige, aber noch nicht in allen Teilen schulfähige Schülerinnen und Schüler unterrichtet;
+- b. wird der Lehrstoff der ersten Primarklasse auf zwei Schuljahre verteilt;
+- c. gilt der Besuch der beiden Schuljahre als ein Pflichtschuljahr.
 
-412.11
+<sup>2</sup> Kleinklassen (in der Primarschule) und Werkklassen (in der Orientierungsschule) werden von Schülerinnen und Schülern mit besondern pädagogischen Bedürfnissen besucht.
 
-Stundenplan
+###### Art. 11 c. Verfahren
 
-1
+<sup>1</sup> Die Schulleitung entscheidet auf Antrag der Lehrpersonen und der Erziehungsberechtigten über die geeigneten Förderangebote.
 
-Die Lehrpersonen gestalten den Stundenplan im Rahmen der Vorgaben zu
-den Blockzeiten gemäss Art. 3 dieser Verordnung, der kantonalen
-Stundentafel und der von der Schulleitung festgelegten täglichen
-Unterrichtszeiten.
+<sup>2</sup> Sind die Beteiligten mit diesem Entscheid nicht einverstanden, so entscheidet der Schulrat nach Anhörung des Schulpsychologischen Dienstes. \*
 
-2
+# 2. Bestimmungen für einzelne Stufen
 
-Die Schulleitung ist für die Einhaltung der Vorgaben verantwortlich.
+###### Art. 12 Kindergarteneintritt
 
-3
+<sup>1</sup> Kinder, die bis zum 30. Juni das fünfte Altersjahr vollenden, treten auf Beginn des nächsten Schuljahres in das obligatorische Kindergartenjahr ein.
 
-In begründeten Fällen kann das zuständige Amt auf Antrag der
-Schulleitung Abweichungen von den Vorgaben bewilligen.
-Art. 6
+<sup>2</sup> Die Einwohnergemeinde meldet den Schulleitungen die Kinder, die bis zum massgebenden Stichtag das fünfte Altersjahr vollendet haben.
 
-Klassengrössen
+<sup>3</sup> Die Schulleitungen informieren die Erziehungsberechtigten, deren Kinder in das obligatorische Kindergartenjahr aufgenommen werden.
 
-1
+<sup>4</sup> Ein früherer Kindergarteneintritt ist auf Antrag der Erziehungsberechtigten möglich, sofern dies dem Wohl des Kindes entspricht. Die Schulleitung entscheidet über den Antrag.
 
-Die Anzahl der Schülerinnen und Schüler einer Klasse beträgt höchstens:
-a. Kindergarten
-24
-b. Primarschule
-26
-c. Orientierungsschule
-26
-d. Einführungsklassen, Kleinklassen und Werkklassen:
-– Einklassige Abteilung
-12
-– Mehrklassige Abteilung
-10
-2
+###### Art. 13 Übertritt in die Primarschule
 
-Bei integrativer Förderung gemäss Art. 9 Abs. 1 dieser Verordnung und bei
-Führung von mehrklassigen Abteilungen vermindert der Schulrat die Anzahl
-der Schülerinnen und Schüler pro Klasse angemessen.
-Art. 7
+<sup>1</sup> Kinder, welche bis zum 30. Juni das sechste Altersjahr erreicht haben, treten auf Beginn des nächsten Schuljahres in die Primarschule ein.
 
-Abweichungen in den Klassengrössen
+<sup>2</sup> Die Schulleitung kann auf Antrag der Erziehungsberechtigten jüngere Kinder in die Primarschule aufnehmen, sofern sie schulfähig sind.
 
-Die Höchstbestände gemäss Art. 6 dieser Verordnung können um
-höchstens zwei Schülerinnen oder Schüler überschritten werden, sofern
-diese Abweichung voraussichtlich nicht länger als zwei Jahre dauert.
-Weitergehende Ausnahmen bedürfen der Genehmigung des zuständigen
-Departements.
-Art. 8
+<sup>3</sup> Die Schulleitung kann auf Antrag der Erziehungsberechtigten oder der Kindergartenlehrperson noch nicht schulfähige Kinder um höchstens ein Jahr vom Eintritt in die Primarschule zurückstellen. Die Beteiligten sind vor dem Entscheid anzuhören.
 
-Promotion und Übertritt
+###### Art. 14 Organisationsform der Orientierungsschule a. Allgemeines
 
-1
+<sup>1</sup> Der Einwohnergemeinderat hat für die Orientierungsschule eine der beiden in Art. 15 und 16 dieser Verordnung definierten Organisationsformen zu wählen.
 
-Ist es auf Grund von Leistung und Entwicklungsstand angezeigt, so
-wiederholen oder überspringen Schülerinnen und Schüler der
-Volksschulstufe im Rahmen der Promotionsbestimmungen eine Klasse.
+<sup>2</sup> Ausnahmen bewilligt auf Gesuch hin das zuständige Departement.
 
-2
+###### Art. 15 b. Kooperative Orientierungsschule
 
-Der Regierungsrat regelt den Übertritt von der Primarschule in die
-Sekundarstufe I sowie die Promotionsbestimmungen in Ausführungsbestimmungen.
-Art. 9
+<sup>1</sup> Die kooperative Orientierungsschule umfasst die Stammklassen und die Niveaugruppen; beide werden auf einer grundlegenden und einer erweiterten Anforderungsstufe unterrichtet.
 
-Förderangebote
-a. Integrative Förderung
+<sup>2</sup> Das zuständige Departement legt fest, welche Fächer in Niveaugruppen geführt werden. Die übrigen Fächer werden in den Stammklassen unterrichtet.
 
-1
+<sup>3</sup> Der Regierungsrat regelt die Zuteilung der Schülerinnen und Schüler zu den Stammklassen in Ausführungsbestimmungen.
 
-Für die integrative Förderung können eingesetzt werden:
-a. eine schulische Heilpädagogin oder ein schulischer Heilpädagoge,
-b. Förderlehrpersonen,
-c. Lehrpersonen für Deutsch für Fremdsprachige.
-2
+###### Art. 16 c. Integrierte Orientierungsschule
 
-Individuell festgelegte Lernziele werden im Zeugnis ausgewiesen.
+<sup>1</sup> Die integrierte Orientierungsschule umfasst die Stammklassen und die Niveaugruppen. Die Stammklassen bestehen aus Schülerinnen und Schülern verschiedener Anforderungsstufen. Die Niveaugruppen werden auf einer grundlegenden und einer erweiterten Anforderungsstufe unterrichtet.
 
-Art. 10
-1
+<sup>2</sup> Das zuständige Departement legt fest, welche Fächer in Niveaugruppen geführt werden. Die übrigen Fächer werden in Stammklassen unterrichtet.
 
-b. Spezialklassen
+# 3. Kantonsbeiträge
 
-In Einführungsklassen:
-a. werden schulpflichtige, aber noch nicht in allen Teilen schulfähige
-Schülerinnen und Schüler unterrichtet;
-b. wird der Lehrstoff der ersten Primarklasse auf zwei Schuljahre verteilt;
-c. gilt der Besuch der beiden Schuljahre als ein Pflichtschuljahr.
+###### Art. 17 Schulergänzende Tagesstrukturen
 
-Volksschulverordnung
+<sup>1</sup> Für die Führung von schulergänzenden Tagesstrukturen gemäss Art. 12 Abs. 2 des Bildungsgesetzes[^2] werden an die Einwohnergemeinden oder an private Institutionen bis 31. Juli 2014 Beiträge geleistet. \*
 
-412.11
+<sup>2</sup> Die Höhe der Beiträge richtet sich nach der Anzahl der Betreuungseinheiten. Eine Betreuungseinheit entspricht der Betreuung eines Kindes während einer Stunde.
 
-2
+<sup>3</sup> Pro Betreuungseinheit wird Fr. 1.40 entrichtet.
 
-Kleinklassen (in der Primarschule) und Werkklassen (in der Orientierungsschule) werden von Schülerinnen und Schülern mit besondern
-pädagogischen Bedürfnissen besucht.
-Art. 11
+<sup>4</sup> Voraussetzung für die Beiträge ist ein Betriebskonzept, das die vom zuständigen Departement aufgestellten Minimalanforderungen und Qualitätskriterien erfüllt.
 
-c. Verfahren
+<sup>5</sup> Das zuständige Departement regelt die Einzelheiten.
 
-1
+<sup>6</sup> Das zuständige Amt prüft die Gesuche und entscheidet über die Zusicherung der Beiträge.
 
-Die Schulleitung entscheidet auf Antrag der Lehrpersonen und der
-Erziehungsberechtigten über die geeigneten Förderangebote.
+# 4. Schlussbestimmungen
 
-2
+###### Art. 18 Übergangsbestimmungen
 
-Sind die Beteiligten mit diesem Entscheid nicht einverstanden, so
-entscheidet der Schulrat nach Anhörung des Schulpsychologischen
-Dienstes. 3
+<sup>1</sup> Für die Umsetzung der nachfolgenden Artikel gelten folgende Übergangsfristen:
 
-II. Bestimmungen für einzelne Stufen
-Art. 12
+- a. Art. 3 bis zu Beginn des Schuljahres 2007/08;
+- b. Art. 12 gestaffelte Einführung des neuen Stichtags bis Ende April im Hinblick auf das Schuljahr 2006/07, bis Ende Mai im Hinblick auf das Schuljahr 2007/08, bis Ende Juni im Hinblick auf das Schuljahr 2008/09;
+- c. Art. 14 bis 16 Einführung bis zu Beginn des Schuljahres 2009/10.
 
-Kindergarteneintritt
+<sup>2</sup> … \*
 
-1
+###### Art. 19 Aufhebung bisherigen Rechts
 
-Kinder, die bis zum 30. Juni das fünfte Altersjahr vollenden, treten auf
-Beginn des nächsten Schuljahres in das obligatorische Kindergartenjahr ein.
+<sup>1</sup> Es werden aufgehoben:
 
-2
+- a. ...[^3]
+- b. die Richtlinien des Erziehungsdepartements betreffend die Festsetzung von Blockzeiten im Kindergarten und in der Primarschule vom 19. Januar 1994[^4];
+- c. ...[^5]
 
-Die Einwohnergemeinde meldet den Schulleitungen die Kinder, die bis zum
-massgebenden Stichtag das fünfte Altersjahr vollendet haben.
+<sup>2</sup> ...[^6]
 
-3
+###### Art. 20 Inkrafttreten
 
-Die Schulleitungen informieren die Erziehungsberechtigten, deren Kinder in
-das obligatorische Kindergartenjahr aufgenommen werden.
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^7]
 
-4
+**Informationen zum Erlass**
 
-Ein früherer Kindergarteneintritt ist auf Antrag der Erziehungsberechtigten
-möglich, sofern dies dem Wohl des Kindes entspricht. Die Schulleitung
-entscheidet über den Antrag.
-Art. 13
+Ursprüngliche Fundstelle: OGS 2006, 95
 
-Übertritt in die Primarschule
+geändert durch
 
-1
+- Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 98),
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 17., OGS 2010, 41),
+- Nachtrag vom 30. Mai 2012, in Kraft rückwirkend seit 1. Januar 2012 (OGS 2012, 38)
 
-Kinder, welche bis zum 30. Juni das sechste Altersjahr erreicht haben,
-treten auf Beginn des nächsten Schuljahres in die Primarschule ein.
+OGS 2006, 95
 
-2
+# Änderungstabelle - Nach Beschluss
 
-Die Schulleitung kann auf Antrag der Erziehungsberechtigten jüngere
-Kinder in die Primarschule aufnehmen, sofern sie schulfähig sind.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.03.2006 | 01.08.2006 | Erlass | Erstfassung | OGS 2006, 95 |
+| 25.11.2008 | 01.01.2009 | Art. 11 Abs. 2 | geändert | OGS 2008, 98 |
+| 21.05.2010 | 01.01.2011 | Art. 11 Abs. 2 | geändert | OGS 2010, 33 |
+| 30.05.2012 | 01.01.2012 | Art. 17 Abs. 1 | geändert | OGS 2012, 38 |
+| 30.05.2012 | 01.01.2012 | Art. 18 Abs. 2 | aufgehoben | OGS 2012, 38 |
 
-3
+# Änderungstabelle - Nach Artikel
 
-Die Schulleitung kann auf Antrag der Erziehungsberechtigten oder der
-Kindergartenlehrperson noch nicht schulfähige Kinder um höchstens ein
-Jahr vom Eintritt in die Primarschule zurückstellen. Die Beteiligten sind vor
-dem Entscheid anzuhören.
-Art. 14
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.03.2006 | 01.08.2006 | Erstfassung | OGS 2006, 95 |
+| Art. 11 Abs. 2 | 25.11.2008 | 01.01.2009 | geändert | OGS 2008, 98 |
+| Art. 11 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 17 Abs. 1 | 30.05.2012 | 01.01.2012 | geändert | OGS 2012, 38 |
+| Art. 18 Abs. 2 | 30.05.2012 | 01.01.2012 | aufgehoben | OGS 2012, 38 |
 
-Organisationsform der Orientierungsschule
-a. Allgemeines
-
-1
-
-Der Einwohnergemeinderat hat für die Orientierungsschule eine der beiden
-in Art. 15 und 16 dieser Verordnung definierten Organisationsformen zu
-wählen.
-2
-
-Ausnahmen bewilligt auf Gesuch hin das zuständige Departement.
-
-Art. 15
-
-b. Kooperative Orientierungsschule
-
-1
-
-Die kooperative Orientierungsschule umfasst die Stammklassen und die
-Niveaugruppen; beide werden auf einer grundlegenden und einer
-erweiterten Anforderungsstufe unterrichtet.
-2
-
-Das zuständige Departement legt fest, welche Fächer in Niveaugruppen
-geführt werden. Die übrigen Fächer werden in den Stammklassen
-unterrichtet.
-
-3
-
-Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (B. Verordnungen: Ziff. 7.), und das Gesetz über die Justizreform
-(Ziff. III. 17)
-
-Volksschulverordnung
-
-412.11
-
-3
-
-Der Regierungsrat regelt die Zuteilung der Schülerinnen und Schüler zu
-den Stammklassen in Ausführungsbestimmungen.
-Art. 16
-
-c. Integrierte Orientierungsschule
-
-1
-
-Die integrierte Orientierungsschule umfasst die Stammklassen und die
-Niveaugruppen. Die Stammklassen bestehen aus Schülerinnen und
-Schülern verschiedener Anforderungsstufen. Die Niveaugruppen werden auf
-einer grundlegenden und einer erweiterten Anforderungsstufe unterrichtet.
-
-2
-
-Das zuständige Departement legt fest, welche Fächer in Niveaugruppen
-geführt werden. Die übrigen Fächer werden in Stammklassen unterrichtet.
-
-III. Kantonsbeiträge
-Art. 17
-
-Schulergänzende Tagesstrukturen
-
-1
-
-Für die Führung von schulergänzenden Tagesstrukturen gemäss Art. 12
-Abs. 2 des Bildungsgesetzes 4 werden an die Einwohnergemeinden oder an
-private Institutionen bis 31. Juli 2014 Beiträge geleistet. 5
-
-2
-
-Die Höhe der Beiträge richtet sich nach der Anzahl der
-Betreuungseinheiten. Eine Betreuungseinheit entspricht der Betreuung eines
-Kindes während einer Stunde.
-
-3
-
-Pro Betreuungseinheit wird Fr. 1.40 entrichtet.
-
-4
-
-Voraussetzung für die Beiträge ist ein Betriebskonzept, das die vom
-zuständigen Departement aufgestellten Minimalanforderungen und
-Qualitätskriterien erfüllt.
-5
-
-Das zuständige Departement regelt die Einzelheiten.
-
-6
-
-Das zuständige Amt prüft die Gesuche und entscheidet über die
-Zusicherung der Beiträge.
-
-IV. Schlussbestimmungen
-Art. 18
-
-Übergangsbestimmungen
-
-1
-
-Für die Umsetzung der nachfolgenden Artikel gelten folgende
-Übergangsfristen:
-a. Art. 3 bis zu Beginn des Schuljahres 2007/08;
-b. Art. 12 gestaffelte Einführung des neuen Stichtags bis Ende April im
-Hinblick auf das Schuljahr 2006/07, bis Ende Mai im Hinblick auf das
-Schuljahr 2007/08, bis Ende Juni im Hinblick auf das Schuljahr 2008/09;
-c. Art. 14 bis 16 Einführung bis zu Beginn des Schuljahres 2009/10.
-
-2
-
-... 6
-
-Art. 19
-
-Aufhebung bisherigen Rechts
-
-1
-
-Es werden aufgehoben:
-a. die Art. 8, 10, 11, 12, 15, 15a, 16, 19, 20, 21, 23, 33, 49, 52 bis 56, 61 bis
-63 der Verordnung über den Kindergarten und die Volksschule
-(Schulverordnung) vom 30. Juni 1978 7,
-b. die Richtlinien des Erziehungsdepartements betreffend die Festsetzung
-von Blockzeiten im Kindergarten und in der Primarschule vom 19. Januar
-1994 8,
-4
-5
-6
-7
-
-GDB 410.1
-Geändert durch Nachtrag vom 30. Mai 2012
-Aufgehoben durch Nachtrag vom 30. Mai 2012
-LB XVI, 153
-
-Volksschulverordnung
-
-c. Ziff. 5 des Erziehungsratsbeschlusses vom 30. November
-betreffend die Dauer der Unterrichtsstunden für die Volksschule 9.
-2
-
-412.11
-
-1988
-
-Art. 58a der Verordnung über den Kindergarten und die Volksschule
-(Schulverordnung) vom 30. Juni 1978 10 wird auf den 1. August 2006
-aufgehoben.
-Art. 20
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 11
-
-8
-9
-10
-11
-
-Unveröffentlicht
-Unveröffentlicht
-LB XVI, 153
-Vom Regierungsrat auf 1. August 2006 in Kraft gesetzt (ABl 2006, 806)
+[^1]: GDB 410.1
+[^2]: GDB 410.1
+[^3]: Die Änderung bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 2006, 95 konsultiert werden
+[^4]: Unveröffentlicht
+[^5]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2006, 95 konsultiert werden
+[^6]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2006, 95 konsultiert werden
+[^7]: Vom Regierungsrat auf 1. August 2006 in Kraft gesetzt (OGS 2006, 46)
