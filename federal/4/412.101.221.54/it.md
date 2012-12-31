@@ -4,21 +4,21 @@ sr: "412.101.221.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/29"
 title: "Ordinanza della SEFRI del 27 dicembre 2010 sull'abrogazione del regolamento concernente il tirocinio e l'esame finale di tirocinio per conduttori di macchine per buste e del relativo programma d'insegnamento professionale"
 lang: "it"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/29/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-29-20110201-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/29/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-29-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-412.101.221.54
+Ordinanza della SEFRI
 
-Ordinanza
+412.101.221.54
 
 sull’abrogazione del regolamento concernente il tirocinio e l’esame
 finale di tirocinio per conduttori di macchine per buste e del relativo
 programma d’insegnamento professionale
-del 27 dicembre 2010 (Stato 1° febbraio 2011)
+del 27 dicembre 2010 (Stato 1° gennaio 2013)
 
-L’Ufficio federale della formazione professionale e della tecnologia
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)1
 ordina:
 Art. 1
 
@@ -27,12 +27,12 @@ Diritto previgente: abrogazione
 Sono abrogati:
 a.
 
-il regolamento del 14 novembre 19801 concernente il tirocinio e l’esame
+il regolamento del 14 novembre 19802 concernente il tirocinio e l’esame
 finale di tirocinio per conduttori di macchine per buste (33304);
 
 b.
 
-il relativo programma del 14 novembre 19802 d’insegnamento professionale.
+il relativo programma del 14 novembre 19803 d’insegnamento professionale.
 
 Art. 2
 
@@ -53,8 +53,12 @@ La presente ordinanza entra in vigore il 1° febbraio 2011.
 
 RU 2011 187
 1
-FF 1981 II 200
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 2
+FF 1981 II 200
+3
 FF 1981 II 200
 
 1
