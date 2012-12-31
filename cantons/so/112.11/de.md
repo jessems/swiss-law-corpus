@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "112.11"
 title: "Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2010-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/112.11/versions/3297/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/112.11/versions/4068/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15849"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Kantons- und Gemeindebürgerrecht
 
 (Bürgerrechtsgesetz)
 
-Vom 06.06.1993 (Stand 01.03.2010)
+Vom 06.06.1993 (Stand 01.01.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -69,9 +69,9 @@ beschliesst:
 
 <sup>2</sup> Die Einbürgerung erstreckt sich in der Regel auch auf die unmündigen Kinder, die unter der elterlichen Sorge der Gesuchstellerin oder des Gesuchstellers stehen, auf Jugendliche von mehr als 16 Jahren jedoch nur, wenn sie ihrer Einbürgerung schriftlich zustimmen.
 
-###### § 8 Unmündige und entmündigte Personen
+###### § 8 Minderjährige und Personen unter umfassender Beistandschaft\*
 
-<sup>1</sup> Unmündige Personen von mehr als 16 Jahren und entmündigte Personen können, mit Einwilligung der gesetzlichen Vertretung, selbständig ein Gesuch um Einbürgerung stellen. Die Voraussetzungen richten sich nach Artikel 34f. BüG.
+<sup>1</sup> Minderjährige Personen von mehr als 16 Jahren und Personen unter umfassender Beistandschaft können, mit Einwilligung der gesetzlichen Vertretung, selbständig ein Gesuch um Einbürgerung stellen. Die Voraussetzungen richten sich nach Artikel 34 f. des Bürgerrechtsgesetzes[^4].\*
 
 <sup>2</sup> Wenn wichtige Gründe vorliegen, werden Gesuche auch für Unmündige unter 16 Jahren entgegengenommen.
 
@@ -219,7 +219,7 @@ beschliesst:
 
 ###### § 28<sup>ter</sup>\* Schutz der Privatsphäre
 
-<sup>1</sup> Der Schutz der Privatsphäre richtet sich nach dem Informations- und Datenschutzgesetz.[^4]
+<sup>1</sup> Der Schutz der Privatsphäre richtet sich nach dem Informations- und Datenschutzgesetz.[^5]
 
 <sup>2</sup> Den Stimmberechtigten sind die folgenden Daten bekannt zu geben:
 
@@ -247,9 +247,9 @@ beschliesst:
 
 <sup>1</sup> Alle diesem Gesetz widersprechenden Vorschriften sind aufgehoben, insbesondere
 
-- a) das Gesetz über den Erwerb und Verlust des Kantonsbürgerrechts vom 27. September 1959;[^5]
-- b) § 108 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954;[^6]
-- c) der Kantonsratsbeschluss über das Erfordernis der Beibringung einer Bescheinigung über die Entlassung aus dem bisherigen Heimatstaate vom 1. Dezember 1938.[^7]
+- a) das Gesetz über den Erwerb und Verlust des Kantonsbürgerrechts vom 27. September 1959;[^6]
+- b) § 108 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954;[^7]
+- c) der Kantonsratsbeschluss über das Erfordernis der Beibringung einer Bescheinigung über die Entlassung aus dem bisherigen Heimatstaate vom 1. Dezember 1938.[^8]
 
 <sup>2</sup> Die Änderungen wurden im entsprechenden Erlass nachgeführt.
 
@@ -257,7 +257,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz unterliegt dem obligatorischen Referendum. Der Regierungsrat regelt das Inkrafttreten.
 
-<sup>2</sup> Solange Artikel 76 Absatz 1 Buchstabe c der Kantonsverfassung in Kraft steht, tritt § 16 dieses Gesetzes nicht in Kraft.[^8]
+<sup>2</sup> Solange Artikel 76 Absatz 1 Buchstabe c der Kantonsverfassung in Kraft steht, tritt § 16 dieses Gesetzes nicht in Kraft.[^9]
 
 <sup>3</sup> Der Regierungsrat erlässt die erforderlichen Vollzugsbestimmungen. Er regelt insbesondere die Zuständigkeiten für den Vollzug des eidgenössischen Bürgerrechtsgesetzes.
 
@@ -291,6 +291,8 @@ GS 92, 776
 | 04.11.2009 | 01.03.2010 | § 28<sup>ter</sup> | eingefügt | - |
 | 04.11.2009 | 01.03.2010 | § 28<sup>quater</sup> | eingefügt | - |
 | 04.11.2009 | 01.03.2010 | Titel 7. | geändert | - |
+| 25.01.2012 | 01.01.2013 | § 8 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 8 Abs. 1 | geändert | GS 2012, 8 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -299,6 +301,8 @@ GS 92, 776
 | Erlass | 06.06.1993 | 01.01.1994 | Erstfassung | GS 92, 776 |
 | Titel 3. | 24.09.2006 | 01.01.2006 | geändert | - |
 | § 7 | 28.06.2006 | 01.01.2006 | totalrevidiert | - |
+| § 8 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 8 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 14 Abs. 3 | 28.06.2006 | 01.01.2006 | geändert | - |
 | § 15<sup>bis</sup> | 03.09.2008 | 01.01.2009 | totalrevidiert | - |
 | § 23 | 24.09.2006 | 01.01.2006 | aufgehoben | - |
@@ -314,8 +318,9 @@ GS 92, 776
 [^1]: BGS 111.1.
 [^2]: SR 210.
 [^3]: SR 141.0.
-[^4]: BGS 114.1.
-[^5]: GS 81, 195.
-[^6]: GS 79, 186.
-[^7]: GS 74, 393.
-[^8]: Art. 76 Abs. 1 lit. c KV wurde am 18.06.1993 aufgehoben.
+[^4]: BGS 112.11.
+[^5]: BGS 114.1.
+[^6]: GS 81, 195.
+[^7]: GS 79, 186.
+[^8]: GS 74, 393.
+[^9]: Art. 76 Abs. 1 lit. c KV wurde am 18.06.1993 aufgehoben.
