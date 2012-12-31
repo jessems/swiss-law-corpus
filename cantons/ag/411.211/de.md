@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.211"
 title: "Verordnung über die Anstellung und Löhne der Lehrpersonen"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/4593/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/4595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1283"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung und Löhne der Lehrpersonen (VALL)
-Vom 13. Oktober 2004 (Stand 1. August 2012)
+Vom 13. Oktober 2004 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 3 Abs. 3, 4 Abs. 1, 6, 17 Abs. 2, 24 Abs. 2, 26 Abs. 3, 28 Abs. 2,
@@ -31,7 +31,7 @@ beschliesst:
 Geltungsbereich
 1
 Diese Verordnung gilt für alle Lehrpersonen gemäss § 1 des Gesetzes über die
-Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002 1).
+Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002 4).
 2
 Als Lehrperson im Sinne dieser Verordnung gelten auch Schulleiterinnen und
 Schulleiter der Volksschule. *
@@ -42,12 +42,14 @@ Schulleiter der Volksschule. *
 1)
 2)
 3)
+4)
 
 …
 
 SAR 411.200
 SAR 411.210
 SAR 153.100
+SAR 411.200
 
 * Änderungstabellen am Schluss des Erlasses
 AGS 2004 S. 242
@@ -171,10 +173,11 @@ Fällen zulässig, namentlich bei Stellvertretungen, bei der Anstellung von Lehr
 in der betreffenden Schule mit hoher Wahrscheinlichkeit nicht über das Schuljahr
 hinaus gesichert ist. *
 3
-Wird ein befristetes Arbeitsverhältnis in ein unbefristetes überführt, ist ein neuer
-Anstellungsvertrag abzuschliessen.
+Wird ein befristetes Anstellungsverhältnis in ein unbefristetes überführt, ist ein
+neuer Anstellungsvertrag abzuschliessen. *
 § 13
 Rahmenvertrag
+1
 Bei Funktionen, die während des Semesters oder von Semester zu Semester von
 stark schwankenden Unterrichtsverpflichtungen beeinflusst werden und bei denen
 die Festlegung eines durchschnittlichen Beschäftigungsgrads deshalb von vornherein unmöglich ist, kann ein Rahmenvertrag mit einem definierten minimalen und
@@ -183,7 +186,6 @@ maximalen Beschäftigungsgrad abgeschlossen werden.
 Die Differenz zwischen dem vom Arbeitgeber beziehungsweise von der Arbeitgeberin garantierten minimalen Beschäftigungsgrad und dem von der Lehrperson zu
 leistenden maximalen Beschäftigungsrad darf nicht mehr als 500 Arbeitsstunden
 betragen, gemessen an einem vollen Beschäftigungsgrad als obere Grenze des Rahmenvertrags. *
-1
 
 4. Beendigung des Anstellungsverhältnisses
 § 14
@@ -230,7 +232,7 @@ Arbeit wieder aufnimmt.
 
 § 18
 Erreichen der Altersgrenze
-Das Anstellungsverhältnis endet ohne Kündigung am letzten Tag des Schulsemesters, in dem die Lehrperson Anspruch auf eine ordentliche AHV-Altersrente hat.
+Das Anstellungsverhältnis endet ohne Kündigung am letzten Tag des Schulsemesters, in dem die Lehrperson das 65. Altersjahr vollendet. *
 2
 Nach Erreichen der Altersgrenze kann das Anstellungsverhältnis grundsätzlich als
 befristetes Anstellungsverhältnis weitergeführt werden. *
@@ -391,24 +393,23 @@ nicht. *
 …
 
 § 32
-b) Sprachheilfachpersonen
-Logopädinnen und Logopäden behandeln Kinder ab dem 3. Lebensjahr bis zur
-Erfüllung der Schulpflicht, die in der gesprochenen oder geschriebenen Sprache und
-Stimme beeinträchtigt sind. Sie beraten und unterstützen Eltern und Lehrpersonen
-bei fachlichen Fragestellungen, pflegen die interdisziplinäre Zusammenarbeit, leisten Informationsarbeit, führen im Auftrag der Schulpflege Abklärungen und Kontrollen durch und erstellen die notwendigen Berichte.
+
+Besonderer Berufsauftrag
+a) Sprachheilfachpersonen *
+1
+Logopädinnen und Logopäden behandeln grundsätzlich schulpflichtige Kinder, die
+in der gesprochenen oder geschriebenen Sprache beziehungsweise in ihrer Stimmfunktion beeinträchtigt sind. *
 2
-Legasthenietherapeutinnen und -therapeuten behandeln Kinder, die im Umgang
-mit der geschriebenen Sprache besonderer Unterstützung bedürfen. Sie beraten und
-unterstützen Eltern und Lehrpersonen bei fachlichen Fragestellungen, pflegen die
-interdisziplinäre Zusammenarbeit und leisten Informationsarbeit.
+Legasthenietherapeutinnen und -therapeuten behandeln grundsätzlich schulpflichtige Kinder, die in der geschriebenen Sprache beeinträchtigt sind. *
 3
-Die Sprachheilfachpersonen bilden sich regelmässig fachlich und methodisch weiter.
+Die Sprachheilfachpersonen beraten und unterstützen Eltern und Lehrpersonen bei
+fachlichen Fragestellungen, pflegen die interdisziplinäre Zusammenarbeit, leisten
+Informationsarbeit, führen im Auftrag der Schulpflege Abklärungen und Kontrollen
+durch und bilden sich regelmässig fachlich und methodisch weiter. *
 4
 Behandlungen, Abklärungen und Kontrollen erfolgen im Rahmen der im Pensenplan festgelegten Unterrichtslektionen.
-1
-
 § 33
-c) Schulleitung
+b) Schulleitung *
 Der Schulleitung obliegen neben der Führungsverantwortung für die ihr unterstellten Lehrpersonen gemäss § 5 die pädagogische Führung, die Qualitätsentwicklung
 und -sicherung, die Organisation und Administration des Schulbetriebs sowie die
 Information und Kommunikation. Die Mitglieder der Schulleitung bilden sich regelmässig bezüglich Fach-, Methoden-, Sozial- und Führungskompetenz weiter. *
@@ -723,11 +724,12 @@ Lohnfortzahlung bei Krankheit und Unfall
 Arbeitsverhinderungen als Folge derselben oder anderer Krankheiten oder Unfälle
 werden bei der Ermittlung des Anspruchs auf Lohnfortzahlung zusammengerechnet.
 2
-Wird die Arbeit nach der Beendigung der Lohnfortzahlung für mindestens
-3 Monate wieder aufgenommen, wird ein neuer Anspruch begründet.
+Wird die Arbeit nach der Beendigung der Lohnfortzahlung und Lohnersatzleistung
+für mindestens 3 Monate wieder aufgenommen, wird ein neuer Anspruch begründet. *
 3
-Dauert die Arbeitsunfähigkeit länger als drei Tage, ist der Anstellungsbehörde
-unaufgefordert ein Arztzeugnis einzureichen.
+Dauert die Arbeitsunfähigkeit länger als drei Tage, so können die Vorgesetzten ein
+Arztzeugnis verlangen. Bestehen berechtigte Zweifel an der Arbeitsunfähigkeit,
+kann bereits ab dem ersten Tag der Abwesenheit ein Arztzeugnis verlangt werden. *
 1
 
 § 51
@@ -812,7 +814,6 @@ Die Verordnung über die Schweizerischen Bauschule Aarau (SBA) vom
 12. September 2000 2) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 9
-
 Die Verordnung über die Mittelschulen (Mittelschulverordnung) vom 28. Juni
 1995 3) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
@@ -820,12 +821,9 @@ Text im betreffenden Erlass eingefügt.
 Die Verordnung über die Sonderschulung vom 2. Mai 1988 4) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 11
-
 Die Verordnung über die Verteilung der Kosten von Sonderschulung und Heimaufenthalt vom 2. Dezember 1985 5) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-
 12
-
 Die Verordnung über die Aargauische Maturitätsschule für Erwachsene vom
 9. September 1991 6) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
@@ -849,6 +847,14 @@ Text im betreffenden Erlass eingefügt.
 
 …
 
+§ 59 *
+
+…
+
+§ 60 *
+
+…
+
 1)
 2)
 3)
@@ -869,14 +875,6 @@ AGS Bd. 13 S. 600; Bd. 14 S. 696; 1996 S. 385; 1998 S. 47; 2001 S. 109; 2003 S. 
 (SAR 453.111)
 
 411.211
-§ 59 *
-
-…
-
-§ 60 *
-
-…
-
 § 61 *
 
 …
@@ -1240,6 +1238,15 @@ Beschluss
 11.05.2011
 11.05.2011
 11.05.2011
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+24.10.2012
+24.10.2012
+24.10.2012
+24.10.2012
 
 Inkrafttreten
 01.08.2011
@@ -1252,6 +1259,15 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
 § 43 Abs. 2bis
@@ -1264,6 +1280,15 @@ Element
 § 59
 § 60
 § 61
+§ 32
+§ 32 Abs. 1
+§ 32 Abs. 2
+§ 32 Abs. 3
+§ 33
+§ 12 Abs. 3
+§ 18 Abs. 1
+§ 50 Abs. 2
+§ 50 Abs. 3
 
 Änderung
 eingefügt
@@ -1276,6 +1301,15 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2011/3-30
@@ -1288,6 +1322,15 @@ AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
+AGS 2012/7-11
+AGS 2012/7-11
+AGS 2012/7-11
+AGS 2012/7-11
+AGS 2012/7-11
+AGS 2012/7-24
+AGS 2012/7-24
+AGS 2012/7-24
+AGS 2012/7-24
 
 19
 
@@ -1301,12 +1344,19 @@ Element
 §7
 § 9 Abs. 3
 § 12 Abs. 2
+§ 12 Abs. 3
 § 13 Abs. 2
 § 14 Abs. 1, lit. e)
+§ 18 Abs. 1
 § 18 Abs. 2
 § 26
 § 30 Abs. 3
 § 31
+§ 32
+§ 32 Abs. 1
+§ 32 Abs. 2
+§ 32 Abs. 3
+§ 33
 § 33 Abs. 1
 § 34 Abs. 1
 § 34 Abs. 2
@@ -1350,13 +1400,6 @@ Element
 § 38a
 § 38b
 § 38c
-§ 38d
-§ 41 Abs. 1, lit. a)
-§ 41 Abs. 1, lit. b)
-§ 41 Abs. 1, lit. c)
-§ 41 Abs. 1, lit. d)
-§ 41 Abs. 4
-§ 43 Abs. 2
 
 20
 
@@ -1367,12 +1410,19 @@ Beschluss
 11.05.2011
 05.07.2006
 26.03.2008
+24.10.2012
 11.05.2011
 26.03.2008
+24.10.2012
 11.05.2011
 11.05.2011
 11.05.2011
 11.05.2011
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
 11.05.2011
 11.05.2011
 11.05.2011
@@ -1416,13 +1466,6 @@ Beschluss
 11.05.2011
 11.05.2011
 11.05.2011
-11.05.2011
-16.08.2006
-16.08.2006
-16.08.2006
-16.08.2006
-16.08.2006
-11.05.2011
 
 Inkrafttreten
 01.08.2011
@@ -1431,12 +1474,19 @@ Inkrafttreten
 01.08.2011
 01.09.2006
 01.08.2008
+01.01.2013
 01.08.2011
 01.08.2008
+01.01.2013
 01.08.2011
 01.08.2011
 01.08.2011
 01.08.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.08.2011
 01.08.2011
 01.08.2011
@@ -1480,13 +1530,6 @@ Inkrafttreten
 01.08.2011
 01.08.2012
 01.08.2011
-01.08.2011
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.08.2011
 
 Änderung
 geändert
@@ -1496,11 +1539,18 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
 aufgehoben
+geändert
 geändert
 aufgehoben
 geändert
 aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -1544,13 +1594,6 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 AGS Fundstelle
 AGS 2011/3-30
@@ -1559,12 +1602,19 @@ AGS 2011/3-30
 AGS 2011/3-30
 AGS 2006 S. 50
 AGS 2008 S. 112
+AGS 2012/7-24
 AGS 2011/3-30
 AGS 2008 S. 112
+AGS 2012/7-24
 AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
+AGS 2012/7-11
+AGS 2012/7-11
+AGS 2012/7-11
+AGS 2012/7-11
+AGS 2012/7-11
 AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
@@ -1608,18 +1658,20 @@ AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
-AGS 2011/3-30
-AGS 2006 S. 168
-AGS 2006 S. 168
-AGS 2006 S. 168
-AGS 2006 S. 168
-AGS 2006 S. 168
-AGS 2011/3-30
 
 411.211
 Element
+§ 38d
+§ 41 Abs. 1, lit. a)
+§ 41 Abs. 1, lit. b)
+§ 41 Abs. 1, lit. c)
+§ 41 Abs. 1, lit. d)
+§ 41 Abs. 4
+§ 43 Abs. 2
 § 43 Abs. 2bis
 § 48 Abs. 2
+§ 50 Abs. 2
+§ 50 Abs. 3
 § 54
 § 55
 § 56
@@ -1631,7 +1683,16 @@ Element
 
 Beschluss
 11.05.2011
+16.08.2006
+16.08.2006
+16.08.2006
+16.08.2006
+16.08.2006
 11.05.2011
+11.05.2011
+11.05.2011
+24.10.2012
+24.10.2012
 11.05.2011
 11.05.2011
 11.05.2011
@@ -1643,7 +1704,16 @@ Beschluss
 
 Inkrafttreten
 01.08.2011
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
 01.08.2011
+01.08.2011
+01.08.2011
+01.01.2013
+01.01.2013
 01.08.2011
 01.08.2011
 01.08.2011
@@ -1655,7 +1725,16 @@ Inkrafttreten
 
 Änderung
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1667,7 +1746,16 @@ aufgehoben
 
 AGS Fundstelle
 AGS 2011/3-30
+AGS 2006 S. 168
+AGS 2006 S. 168
+AGS 2006 S. 168
+AGS 2006 S. 168
+AGS 2006 S. 168
 AGS 2011/3-30
+AGS 2011/3-30
+AGS 2011/3-30
+AGS 2012/7-24
+AGS 2012/7-24
 AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
