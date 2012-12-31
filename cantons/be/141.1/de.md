@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/129188/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/129195/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -47,10 +47,12 @@ Das Stimmrecht in eidgenössischen Angelegenheiten richtet sich nach dem Bundesr
 Art. 4 [Fassung vom 18. 1. 1994]
 Stimmrecht in kantonalen Angelegenheiten
 Das Stimmrecht in kantonalen Angelegenheiten richtet sich nach der Verfassung [BSG 101.1].
-Art. 5 [Fassung vom 10. 3. 1997]
+Art. 5
 Ausschluss vom Stimmrecht [Fassung vom 10. 3. 1997]
-Personen, die wegen Geisteskrankheit oder Geistesschwäche entmündigt sind, bleiben vom Stimmrecht
-ausgeschlossen.
+Personen, die wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch
+eine vorsorgebeauftragte Person vertreten werden, bleiben vom Stimmrecht ausgeschlossen. [Fassung
+vom 1. 2. 2012]
+
 Art. 6
 Ausübungsort (politischer Wohnsitz)
 1 Das Stimmrecht kann nur am politischen Wohnsitz ausgeübt werden.
@@ -60,7 +62,6 @@ angemeldet ist.
 3 Wer in einer Gemeinde statt des Heimatscheins einen andern Ausweis (Heimatausweis, Interimsschein
 
 usw.) hinterlegt, erwirbt hier politischen Wohnsitz nur, wenn er schriftlich nachweist, dass er am Ort, wo
-
 der Heimatschein liegt, nicht im Stimmregister eingetragen ist.
 4 Die Vorschriften über die politischen Rechte der Auslandschweizer bleiben vorbehalten.
 
@@ -124,7 +125,6 @@ Zweck vorgesehenes Antwortcouvert [Fassung vom 18. 1. 1994] zur Verfügung.
 4 Der Regierungsrat kann die Verwaltungskreise oder Gemeinden bezeichnen, in denen die Unterlagen
 
 schriftlich bei der Gemeinde angefordert werden müssen. [Fassung vom 30. 11. 2008]
-
 5 Der Regierungsrat kann die briefliche Stimmabgabe einschränken, wenn die freie und geheime
 
 Ausübung des Stimmrechts als ernstlich gefährdet erscheint.
@@ -191,6 +191,7 @@ Abstimmungsmaterial
 1 Die Stimmberechtigten erhalten das Abstimmungsmaterial (Art. 77 Abs. 1 Bst. a bis c und f) frühestens
 
 vier Wochen und spätestens drei Wochen vor dem Abstimmungstag.
+
 2 Hohe Festtage und übrige öffentliche Feiertage, die auf Werktage fallen, werden bei der Berechnung der
 
 vierwöchigen Frist nicht mitgezählt.
@@ -261,7 +262,6 @@ ist das entsprechende Feld auf dem Stimmzettel zu kennzeichnen. [Fassung vom 5. 
 3 Das Mehr wird für jede Frage getrennt ermittelt. Leere und ungültige Stimmen fallen ausser Betracht.
 
 [Fassung vom 5. 11. 1990]
-
 4 Werden sowohl die Volksinitiative als auch der Gegenentwurf angenommen, so entscheidet das
 
 Ergebnis der dritten Frage. In Kraft tritt die Vorlage, die bei dieser Frage die Mehrheit der Stimmen erzielt.
@@ -321,6 +321,7 @@ Amtsdauer [Fassung vom 18. 1. 1994]
 1 Die Amtsdauer der Mitglieder des Grossen Rates beginnt jeweils am 1. Juni und endet am 31. Mai des
 
 vierten darauffolgenden Jahres.
+
 2 ... [Aufgehoben am 22. 9. 2002]
 
 Art. 24a
@@ -346,12 +347,12 @@ Einwohnergemeinden gemäss Anhang 2
 Verwaltungskreis Thun
 9. Wahlkreis Oberland:
 Verwaltungskreise Obersimmental-Saanen, Frutigen-Niedersimmental, Interlaken-Oberhasli
-2 Der Grosse Rat passt den Anhang 1 oder den Anhang 2 an, wenn durch seinen Beschluss eine
+2 Der Regierungsrat nimmt die infolge der Bildung, der Aufhebung oder des Zusammenschlusses von
 
-Gemeinde neu gebildet oder aufgehoben wird.
-3 Der Regierungsrat passt den Anhang 1 oder den Anhang 2 an, wenn er die Änderung eines
+Gemeinden nötigen Anpassungen im Anhang 1 oder im Anhang 2 vor. Er passt den Anhang 1 oder den
+Anhang 2 an, wenn er die Änderung eines Gemeindenamens genehmigt. [Fassung vom 23. 9. 2012]
+3 ... [Aufgehoben am 23. 9. 2012]
 
-Gemeindenamens genehmigt.
 Art. 24c
 Zuteilung der Mandate an die Wahlkreise
 1. Verteilungsverfahren [Fassung vom 22. 9. 2002]
@@ -385,8 +386,8 @@ Art. 24d [Fassung vom 5. 11. 1990]
 2. Bekanntgabe der Zuteilung [Fassung vom 5. 11. 1990]
 Der Regierungsrat hält in einem Beschluss fest, wieviele Mandate aufgrund der Einwohnerzahl den
 einzelnen Wahlkreisen zukommen.
-Art. 25
 
+Art. 25
 Wählbarkeit
 1 Als Mitglied des Grossen Rates ist wählbar, wer die verfassungsmässigen Voraussetzungen erfüllt und
 
@@ -447,9 +448,9 @@ eintragen und die Bezeichnung oder Ordnungsnummer einer Liste anbringen.
 2 Wer einen Wahlzettel mit Vordruck benutzt, kann vorgedruckte Kandidatennamen streichen; er kann
 
 Kandidatennamen aus andern Listen eintragen (panaschieren) und die vorgedruckte Ordnungsnummer
+
 und Listenbezeichnung streichen oder durch eine andere ersetzen. Sämtliche Änderungen sind
 handschriftlich vorzunehmen.
-
 3 Er kann den Namen des gleichen Kandidaten auf dem Wahlzettel zweimal aufführen (kumulieren).
 
 Art. 32
@@ -520,7 +521,6 @@ Liste behandelt.
 2 Auf die einzelnen Listen der Gruppe werden die Sitze gemäss Artikel 34 und 35 verteilt.
 
 Art. 37
-
 Ermittlung der Gewählten und der Ersatzleute [Fassung vom 22. 9. 2002]
 1 Von jeder Liste sind nach Massgabe der ihr zukommenden Sitze die Kandidaten gewählt, die am
 
@@ -574,6 +574,7 @@ Nachrücken
 
 Amtsdauer aus, so erklärt der Regierungsrat die erste Ersatzperson der entsprechenden Liste als gewählt.
 [Fassung vom 30. 11. 2008]
+
 2 Kann oder will die Ersatzperson das Amt nicht antreten, so rückt die nachfolgende Person nach.
 3 ... [Aufgehoben am 30. 11. 2008]
 
@@ -630,7 +631,6 @@ einen einzigen Wahlkreis.
 
 sowie den ergänzenden Bestimmungen des Dekretes [BSG 141.11]. [Fassung vom 18. 1. 1994]
 2.2 Wahl der Regierungsstatthalterinnen und Regierungsstatthalter [Fassung vom 11. 6. 2009]
-
 Art. 43
 ... [Aufgehoben am 11. 6. 2009]
 Art. 43a [Fassung vom 11. 6. 2009]
@@ -873,10 +873,10 @@ Stichfrage obsiegt hat.
 5 Werden mehr als zwei Vorlagen in den Hauptfragen angenommen, so tritt die Vorlage in Kraft, die in den
 
 betreffenden Stichfragen am häufigsten obsiegt hat, bei gleicher Häufigkeit diejenige mit der höchsten
+
 Summe befürwortender Stimmen aus allen Stichfragen.
 2.3 Initiative [Titel Fassung vom 18. 1. 1994]
 Art. 60
-
 Gegenstand und Inhalt der Eingabe
 1 Die Verfassung [BSG 101.1] bestimmt den zulässigen Gegenstand von Initiativen. [Fassung vom 18. 1.
 
@@ -950,12 +950,12 @@ Abs. 2).
 3 Das Initiativkomitee muss das von der Staatskanzlei bescheinigte Hinterlegungsdatum auf den
 
 Unterschriftenbogen und -karten angeben.
+
 Art. 64
 Unterzeichnung, Stimmrechtsbescheinigung und Einreichung
 1 Die Artikel 56 und 57 gelten sinngemäss auch für die Unterzeichnung von Initiativbegehren und die
 
 Bescheinigung des Stimmrechts der Unterzeichner.
-
 2 Die Unterschriftenbogen und -karten müssen jedoch spätestens sechs Monate nach der Hinterlegung
 
 (Art. 63) dem Stimmregisterführer eingereicht werden.
@@ -1008,12 +1008,12 @@ Staatskanzlei
 1 Die Staatskanzlei versorgt die Regierungsstatthalterämter zuhanden der Gemeindeorgane und der
 
 Stimmberechtigten rechtzeitig mit den Unterlagen, die für die Ausübung der politischen Rechte und die
+
 Durchführung der eidgenössischen und kantonalen Abstimmungen und Wahlen erforderlich sind.
 2 Sie sorgt für die vorgeschriebenen Bekanntmachungen.
 3 Sie überwacht mit den Regierungsstatthaltern die Durchführung der eidgenössischen und kantonalen
 
 Abstimmungen und Wahlen und erteilt Regierungsstatthalterämtern und Stimmausschüssen
-
 Rechtsauskünfte und Weisungen.
 4 Sie ermittelt oder überprüft die Abstimmungs- und Wahlergebnisse und besorgt die vorgeschriebenen
 
@@ -1085,6 +1085,7 @@ Art. 72
 Die ständigen Mitglieder der Stimmausschüsse haben während ihrer Amtsdauer bei sämtlichen im
 Abstimmungskreis stattfindenden Abstimmungen und Wahlen mitzuwirken oder sich zur Verfügung zu
 halten. Bei der Ausmittlung soll stets mindestens ein Mitglied des ständigen Ausschusses anwesend sein.
+
 Art. 73
 3. Nichtständige Mitglieder
 1 Die nichtständigen Mitglieder der Stimmausschüsse werden für jede Abstimmung oder Wahl aus der
@@ -1158,6 +1159,7 @@ Wahltag erfüllt sein werden.
 
 Art. 76a [Eingefügt am 31. 3. 2009]
 Stimmregister für Auslandschweizerinnen und Auslandschweizer
+
 1 Für die Ausübung der politischen Rechte der Auslandschweizerinnen und Auslandschweizer besteht ein
 
 dezentrales Stimmregister, das kantonsweit harmonisiert ist und elektronisch geführt wird.
@@ -1252,11 +1254,11 @@ Wahl des Bernjurassischen Rats. [Eingefügt am 13. 9. 2004]
 2 Für allfällige Stichwahlen findet kein Versand von Werbematerial statt.
 
 Art. 77c [Entspricht dem bisherigen Artikel 77 b]
+
 2. Verfahren
 1 Die Beteiligten melden den Regierungsstatthalterämtern die Teilnahme am gemeinsamen Versand. Für
 
 die Anmeldefristen gelten die folgenden Regeln: [Fassung vom 10. 3. 1997]
-
 a
 
 Gesamterneuerungswahlen des Nationalrates und des Grossen Rates sowie gleichzeitig
@@ -1342,7 +1344,6 @@ dem auf die Mitteilung folgenden Tage zu laufen.
 2 Bedarf sie nicht der Mitteilung an die Beteiligten, so beginnt sie an dem auf ihre Auslösung folgenden
 
 Tage zu laufen.
-
 3 Fällt der letzte Tag auf einen Samstag, einen Sonntag oder einen vom kantonalen Recht anerkannten
 
 Feiertag, so endigt die Frist am nächsten Werktag.
@@ -1478,6 +1479,7 @@ Handlungen der Staatskanzlei angefochten oder erscheint sie durch anderes Mitwir
 die Beschwerdeinstruktion der Justiz-, Gemeinde- und Kirchendirektion.
 Art. 92
 Entscheid
+
 1. Stimmrechtsbeschwerden
 1 Über Stimmrechtsbeschwerden entscheidet [Absatz 1 Fassung vom 10. 4. 2008]
 
@@ -1548,9 +1550,9 @@ Art. 96
 1 Mitarbeiterinnen und Mitarbeiter von Kanton und Gemeinden sowie Mitglieder von Gemeindebehörden
 
 und von Stimmausschüssen, die vorsätzlich oder grobfahrlässig Amtspflichten verletzen, welche ihnen
+
 gemäss diesem Gesetz oder gemäss den Ausführungsbestimmungen obliegen, werden mit Busse
 bestraft. [Fassung vom 14. 12. 2004]
-
 2 Wer sich ohne Ablehnungsgrund weigert, als nichtständiges Mitglied eines Stimmausschusses zu
 
 amten, wird mit Busse bis 500 Franken bestraft. [Fassung vom 16. 3. 1998]
@@ -1597,8 +1599,8 @@ Bern, 5. Mai 1980
 Im Namen des Grossen Rates
 Der Präsident: Krähenbühl
 Der Vizestaatsschreiber: Maeder
-Anhang 1 [Eingefügt am 30. 11. 2008]
 
+Anhang 1 [Eingefügt am 30. 11. 2008]
 Zu Artikel 24b GPR
 Der in Artikel 24b bezeichnete Wahlkreis Mittelland-Nord besteht aus den folgenden
 Einwohnergemeinden:
@@ -1640,9 +1642,9 @@ Einwohnergemeinden:
 36. Scheunen,
 37. Stettlen,
 38. Urtenen-Schönbühl,
+
 39. Vechigen,
 40. Wiggiswil,
-
 41. Wileroltigen,
 42. Wohlen bei Bern,
 43. Worb,
@@ -1682,9 +1684,9 @@ Der in Artikel 24b bezeichnete Wahlkreis Mittelland-Süd besteht aus den folgend
 28. Mirchel,
 29. Mühledorf (BE),
 30. Mühlethurnen,
+
 31. Münsingen,
 32. Niederhünigen,
-
 33. Niedermuhlern,
 34. Noflen,
 35. Oberbalm,
@@ -1701,7 +1703,7 @@ Der in Artikel 24b bezeichnete Wahlkreis Mittelland-Süd besteht aus den folgend
 46. Schlosswil,
 47. Tägertschi,
 48. Toffen,
-49. Trimstein,
+49. ... [Aufgehoben am 7. 11. 2012]
 50. Schwarzenburg, [Fassung vom 19. 10. 2010]
 51. Wald (BE),
 52. Walkringen,
@@ -1726,9 +1728,9 @@ GS 1993/593, in Kraft am 1. 1. 1994 [RRB Nr. 4292 vom 15. 12. 1993]
 18.1.1994 G
 BAG 94–67, in Kraft am 1. 1. 1995
 24.3.1994 G
+
 BAG 94–90, in Kraft am 1. 11. 1994 [RRB Nr. 2818 vom 7. 9. 1994]
 8.5.1995 G
-
 über das öffentliche Dienstrecht, BAG 95–78 (II.), in Kraft am 1. 1. 1996
 14.3.1995 G
 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen, BAG 95–64 (Art. 111), in Kraft am 1.
@@ -1778,11 +1780,17 @@ Inkrafttretens des GSOG hin.
 3. Der Regierungsrat setzt den Wahltag mindestens zehn Wochen im Voraus an.
 11.6.2009 G
 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
+
 am 1. 1. 2010
 24.3.2010 G
-
 Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
 19.10.2010 GRB
 BAG 10–111, in Kraft am 1. 1. 2011
 14.12.2011 G
 über die Organisation des Regierungsrates und der Verwaltung, BAG 12–7 (II.), in Kraft am 1. 1. 2012
+1.2.2012 G
+über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
+23.9.2012 G
+Gemeindegesetz, BAG 12–83 (II.), in Kraft am 1. 1. 2013
+7.11.2012 G
+über die Organisation des Regierungsrates und der Verwaltung, BAG 12–103 (II.), in Kraft am 1. 1. 2013
