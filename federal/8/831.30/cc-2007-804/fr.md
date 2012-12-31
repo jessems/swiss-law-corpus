@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l'AVS et à l'AI (Loi sur les prestations complémentaires, LPC)"
 short: "LPC"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ l’AVS et à l’AI
 831.30
 
 (Loi sur les prestations complémentaires, LPC)
-du 6 octobre 20061 (Etat le 1er janvier 2012)
+du 6 octobre 20061 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 112a et 112c, al. 2, de la Constitution2,
@@ -295,9 +295,10 @@ Prestations complémentaires. LF
 831.30
 
 a.17 les montants destinés à la couverture des besoins vitaux, soit, par année:
-1. 18 140 francs pour les personnes seules,
-2. 27 210 francs pour les couples,
-3. 9480 francs pour les enfants ayant droit à une rente d’orphelin ou donnant droit à une rente pour enfant de l’AVS ou de l’AI; la totalité du
+1. 19 210 francs pour les personnes seules,
+2. 28 815 francs pour les couples,
+3. 10 035 francs pour les enfants ayant droit à une rente d’orphelin ou
+donnant droit à une rente pour enfant de l’AVS ou de l’AI; la totalité du
 montant déterminant étant prise en compte pour les deux premiers
 enfants, les deux tiers pour deux autres enfants et un tiers pour chacun
 des enfants suivants;
@@ -343,11 +344,11 @@ c.
 les cotisations aux assurances sociales de la Confédération, à l’exclusion des
 primes d’assurance-maladie;
 
-Ces montants sont respectivement fixés à 19 050 fr., 28 575 fr. et 9945 fr. (art. 1 de
-l’O 11 du 24 sept. 2010; RS 831.304).
+Montants adaptés selon l’art. 1 de l’O 13 du 21 sept. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6343).
 Nouvelle teneur selon le ch. I 2 de la LF du 13 juin 2008 sur le nouveau régime de
-financement des soins, en vigueur depuis le 1er janv. 2011 (RO 2009 3517
-6847 ch. I; FF 2005 1911).
+financement des soins, en vigueur depuis le 1er janv. 2011 (RO 2009 3517 6847 ch. I;
+FF 2005 1911).
 
 5
 
@@ -595,12 +596,14 @@ Prestations complémentaires. LF
 
 a.
 
+b.
+
 pour les personnes vivant à domicile
 1. personnes seules ou veuves,
 conjoints de personnes vivant dans un home
 ou un hôpital:
-couples:
-orphelins de père et de mère:
+2. couples:
+3. orphelins de père et de mère:
 
 25 000 francs
 50 000 francs
@@ -609,10 +612,6 @@ orphelins de père et de mère:
 pour les personnes vivant dans un home ou un hôpital
 
 6 000 francs
-
-2.
-3.
-b.
 
 4 Pour les personnes vivant à domicile qui ont droit à une allocation pour impotent
 de l’AI ou de l’assurance-accidents, le montant minimal fixé à l’al. 3, let. a, ch. 1,
@@ -650,6 +649,15 @@ Financement
 
 Les cantons financent les prestations prévues à l’art. 14.
 
+Chapitre 3
+
+Prestations des institutions d’utilité publique
+
+Art. 17
+
+Subventions
+
+1 La Confédération alloue annuellement:
 26
 
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 18 mars 2011 (6e révision de l’AI,
@@ -660,16 +668,6 @@ premier volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647)
 831.30
 
 Assurance-vieillesse et survivants, assurance-invalidité
-
-Chapitre 3
-
-Prestations des institutions d’utilité publique
-
-Art. 17
-
-Subventions
-
-1 La Confédération alloue annuellement:
 
 a.
 
@@ -725,19 +723,13 @@ cier des prestations visées à l’al. 1, let. a et b.
 des subventions.
 4 Le Conseil fédéral peut:
 
-a.
-
 27
 
 10
 
+a.
+
 édicter des dispositions complémentaires sur l’affectation des subventions;
-
-RS 831.10
-
-Prestations complémentaires. LF
-
-831.30
 
 b.
 
@@ -749,6 +741,10 @@ c.
 
 délimiter le champ d’activité des diverses institutions.
 
+RS 831.10
+
+Prestations complémentaires. LF
+
 Chapitre 4
 
 Dispositions communes
@@ -756,6 +752,8 @@ Dispositions communes
 Art. 19
 
 Adaptation des prestations
+
+831.30
 
 Le Conseil fédéral peut, lorsqu’il fixe les nouvelles rentes conformément à
 l’art. 33ter LAVS28, adapter de manière appropriée le montant des dépenses reconnues (art. 10, al. 1), des revenus déterminants (art. 11, al. 1) et des frais de maladie et
@@ -788,6 +786,12 @@ Versement du montant forfaitaire de l’assurance-maladie
 
 En dérogation à l’art. 20 LPGA30, le montant forfaitaire annuel pour l’assurance
 obligatoire des soins visé à l’art. 10, al. 3, let. d, de la présente loi est versé directement à l’assureur-maladie.
+Art. 22
+
+Comptabilité
+
+Le Conseil fédéral édicte les dispositions nécessaires concernant la comptabilité des
+organes visés à l’art. 21, al. 2.
 
 28
 29
@@ -801,15 +805,9 @@ RS 830.1
 11
 
 831.30
-Art. 22
+Art. 23
 
 Assurance-vieillesse et survivants, assurance-invalidité
-
-Comptabilité
-
-Le Conseil fédéral édicte les dispositions nécessaires concernant la comptabilité des
-organes visés à l’art. 21, al. 2.
-Art. 23
 
 Révision
 
@@ -850,6 +848,11 @@ Application de dispositions de la LAVS
 
 Les dispositions de la LAVS34 sur le traitement de données personnelles et la communication de données, y compris celles qui dérogent à la LPGA35, ainsi que les
 dispositions de la LAVS sur le numéro d’assuré sont applicables par analogie.
+Art. 26a36
+
+Registre des prestations complémentaires
+
+La Centrale de compensation tient un registre qui recense les bénéficiaires de prestations complémentaires.
 
 31
 32
@@ -857,6 +860,7 @@ dispositions de la LAVS sur le numéro d’assuré sont applicables par analogie
 
 34
 35
+36
 
 12
 
@@ -867,17 +871,14 @@ financière et de la répartition des tâches entre la Confédération et les ca
 en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 RS 831.10
 RS 830.1
+Introduit par le ch. 3 de l’annexe à la LF du 17 juin 2011 (Amélioration de la mise en
+oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 
 Prestations complémentaires. LF
 
-Art. 26a36
+Art. 27
 
 831.30
-
-Registre des prestations complémentaires
-
-La Centrale de compensation tient un registre qui recense les bénéficiaires de prestations complémentaires.
-Art. 27
 
 Effet suspensif
 
@@ -920,26 +921,9 @@ Dispositions pénales
 élevée par le code pénal39, d’une peine pécuniaire n’excédant pas 180 jours-amende:
 a.
 
-36
-37
-38
-39
-
 celui qui, par des indications fausses ou incomplètes, ou de toute autre
 manière, obtient d’un canton ou d’une institution d’utilité publique, pour luimême ou pour autrui, l’octroi indu d’une prestation au sens de la présente
 loi;
-
-Introduit par le ch. 3 de l’annexe à la LF du 17 juin 2011 (Amélioration de la mise en
-oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-RS 831.10
-RS 830.1
-RS 311.0
-
-13
-
-831.30
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 b.
 
@@ -953,6 +937,21 @@ l’application de la présente loi, de sa fonction ou tire avantage de sa situa
 professionnelle au détriment de tiers ou pour son propre profit;
 
 d.40 celui qui manque à son obligation de communiquer (art. 31, al. 1, LPGA41).
+
+37
+38
+39
+
+RS 831.10
+RS 830.1
+RS 311.0
+
+13
+
+831.30
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 2 Est puni d’une amende de 5000 francs au plus, à moins que les faits ne relèvent de
 
 l’al. 1:
@@ -983,6 +982,9 @@ circulation des personnes (accord sur la libre circulation des personnes)45
 dans la version des protocoles du 26 octobre 200446 et du 27 mai 200847
 relatifs à l’extension de l’accord sur la libre circulation des personnes
 
+aux nouveaux Etats membres de la CE, son annexe II et les règlements
+nos 1408/71 et 574/7248 dans leur version adaptée;
+
 40
 41
 42
@@ -993,6 +995,7 @@ relatifs à l’extension de l’accord sur la libre circulation des personnes
 45
 46
 47
+48
 
 14
 
@@ -1011,14 +1014,16 @@ de l’ac. sur la libre circulation à la Bulgarie et à la Roumanie), en vigueu
 RS 0.142.112.681
 RO 2006 995
 RS 0.142.112.681.1
+R (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du R
+(CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à
+l’intérieur de la Communauté; dans la dernière version en vigueur selon l’Ac. sur la libre
+circulation des personnes (RS 0.831.109.268.11) et la Conv. AELE révisée.
 
 Prestations complémentaires. LF
 
-831.30
-
-aux nouveaux Etats membres de la CE, son annexe II et les règlements
-nos 1408/71 et 574/7248 dans leur version adaptée;
 b.
+
+831.30
 
 la Convention du 4 janvier 1960 instituant l’Association européenne de
 libre-échange (AELE)49 dans la version de l’Accord du 21 juin 2001
@@ -1058,7 +1063,6 @@ Abrogation du droit en vigueur
 
 La loi fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurancevieillesse, survivants et invalidité52 est abrogée.
 Date de l’entrée en vigueur: 1er janvier 200853
-48
 
 49
 50
@@ -1067,10 +1071,6 @@ Date de l’entrée en vigueur: 1er janvier 200853
 
 53
 
-R (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du R
-(CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à
-l’intérieur de la Communauté; dans la dernière version en vigueur selon l’Ac. sur la libre
-circulation des personnes (RS 0.831.109.268.11) et la Conv. AELE révisée.
 RS 0.632.31
 [RO 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RO 2007 5823 ch. II 9]
 RO 2007 5779

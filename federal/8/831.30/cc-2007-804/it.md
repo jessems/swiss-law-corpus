@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Legge federale del 6 ottobre 2006 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (LPC)"
 short: "LPC"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.30
 
 (LPC)
-del 6 ottobre 20061 (Stato 1° gennaio 2012)
+del 6 ottobre 20061 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 112a e 112c capoverso 2 della Costituzione federale2;
@@ -270,8 +270,8 @@ a.17 importo destinato alla copertura del fabbisogno generale vitale, per anno:
 4
 
 RS 832.10
-Ora: fr. 19 050, rispettivamente fr. 28 575 e fr. 9945 (art. 1 dell’O 11 del 24 set. 2010 –
-RS 831.304).
+Importi adattati giusta l’art. 1 dell’O 13 del 21 set. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6343).
 
 Prestazioni complementari . LF
 
@@ -283,10 +283,10 @@ b.
 
 831.30
 
-18 140 franchi per le persone sole,
-27 210 franchi per i coniugi,
-9480 franchi per gli orfani che hanno diritto a una rendita e per i figli
-che danno diritto a una rendita per figli dell’AVS o dell’AI; per i due
+19 210 franchi per le persone sole,
+28 815 franchi per i coniugi,
+10 035 franchi per gli orfani che hanno diritto a una rendita e per i figli
+che danno diritto a una rendita per i figli dell’AVS o dell’AI; per i due
 primi figli si prende in considerazione la totalità dell’importo determinante, per altri due figli due terzi ciascuno e per ogni altro figlio un
 terzo;
 
@@ -1007,7 +1007,7 @@ R (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità d
 applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
 sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
 spostano all’interno della Comunità; nella versione in vigore dell’Acc. sulla libera
-circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
+circolazione delle persone (RS 0.831.109.268.11), risp. dell’Acc. AELS riveduto.
 RS 0.632.31
 [RU 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RU 2007 5823 n. II 9]
 RU 2007 5779
