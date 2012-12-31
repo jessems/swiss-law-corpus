@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.4"
 title: "Jugendgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/95449/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/95454/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18878"
 format: "pdf"
 ---
@@ -667,6 +667,64 @@ Installation und Ausstattung zusprechen.
 Die Bestimmungen zur Beteiligung des Kantons an den Betriebs- und
 Investitionskosten von sonderpädagogischen Einrichtungen werden mittels
 Verordnung des Staatsrates geregelt.
+Art. 47bis 4
+1
+
+Freiheitsbeschränkende Massnahmen für Minderjährige
+
+Jedem Minderjährigen, der vorsätzlich einer Vorschrift, die das
+Zusammenleben in der Einrichtung regelt, oder einer Anordnung der
+einweisenden Behörde oder der Heimleitung sowie des Personals der
+Einrichtung zuwiderhandelt, können disziplinarische Sanktionen auferlegt
+werden.
+2
+Die geltenden Disziplinartatbestände, die disziplinarischen Sanktionen sowie
+die Weisungen und Sicherheitsmassnahmen werden mittels Verordnung des
+Staatsrates geregelt.
+
+850.4
+- 12 Die Anordnung und Ausführung von freiheitsbeschränkenden Massnahmen
+während
+der
+jugendstrafrechtlichen
+oder
+kindesschutzrechtlichen
+Einweisungen in sozialpädagogischen Einrichtungen im Sinne von Artikel 43
+werden mittels Verordnung des Staatsrates geregelt.
+3
+
+Art. 47ter 4
+
+Geschlossene Zimmer
+
+1
+
+Das Departement ist für die Bewilligung von geschlossenen Zimmern in
+sozialpädagogischen Einrichtungen für Minderjährige zuständig.
+2
+Die Modalitäten für die Schaffung von geschlossenen Zimmern sowie die
+Modalitäten für die Platzierung in solchen Räumlichkeiten werden mittels
+Verordnung des Staatsrates geregelt.
+Art. 47quater 4
+
+Beschwerde
+
+1
+
+Gegen Verfügungen über freiheitsbeschränkende Massnahmen kann die
+betroffene Person, ihr gesetzlicher Vertreter oder eine ihr nahestehende
+volljährige Person innert drei Tagen nach Eröffnung des Entscheids beim
+Departement schriftlich Beschwerde einreichen.
+2
+Die Beschwerde hat keine aufschiebende Wirkung, ausser in Fällen, bei
+denen die Untersuchungsbehörde dies aus wichtigen Gründen oder auf Antrag
+der betroffenen Person oder ihres gesetzlichen Vertreters vorsieht.
+3
+Gegen den Entscheid des Departements kann innert 30 Tagen nach seiner
+Eröffnung beim Staatsrat Beschwerde eingereicht werden.
+4
+Die Bestimmungen des Einführungsgesetzes zum Bundesgesetz über das
+Jugendstrafrecht bleiben vorbehalten.
 
 6. Kapitel:
 Art. 48
@@ -684,9 +742,8 @@ Erziehungsberatung, Schulpsychologie, Logopädie, Psychomotorik oder
 Kinder-/Jugendpsychiatrie an. Es kann im Rahmen seiner Finanzkompetenzen
 für gewisse Aufgaben Leistungsverträge mit privaten, halbprivaten oder
 öffentlichen Organisationen oder Leistungsanbietern abschliessen.
-
-850.4
-- 12 Wenn die frühkindliche Entwicklung durch eine Behinderung beeinträchtigt
+2
+Wenn die frühkindliche Entwicklung durch eine Behinderung beeinträchtigt
 ist oder die Gefahr dazu besteht, bietet das Departement heilpädagogische
 Leistungen im Rahmen der Frühberatung an. Es kann im Rahmen seiner
 Finanzkompetenzen für gewisse Aufgaben Leistungsverträge mit privaten,
@@ -701,12 +758,13 @@ nicht durch die Sozialversicherung abgedeckt sind.
 5
 Die spezialisierten Leistungen der Gesundheitsfachleute unterstehen den
 Bestimmungen des Gesundheitsgesetzes, im besonderen was die Beziehungen
-zwischen den Patienten und den Gesundheitsfachleuten anbelangt, sowie
+
+850.4
+- 13 zwischen den Patienten und den Gesundheitsfachleuten anbelangt, sowie
 deren Rechte und Pflichten und die diesbezüglichen Strafbestimmungen des
 Gesundheitsgesetzes.
 6
 Der Vollzug dieser Aufgaben wird den zuständigen Dienststellen übertragen.
-2
 
 1. Abschnitt:
 
@@ -745,9 +803,6 @@ die Anwendung des vorliegenden Gesetzes betrauten Departementes.
 3
 Die Organisation wird durch den Staatsrat festgelegt.
 
-850.4
-- 13 -
-
 2. Abschnitt:
 
 Heilpädagogische Frühberatung
@@ -765,6 +820,9 @@ das Kind anvertraut wurde.
 Art. 52 2 Organisation
 Der Staatsrat legt die Organisation der heilpädagogischen Frühberatung im
 Kanton auf dem Verordnungswege fest.
+
+850.4
+- 14 -
 
 7. Kapitel:
 
@@ -806,9 +864,7 @@ Wenn das Kindeswohl es rechtfertigt und nach Einholung des
 Einverständnisses des Inhabers der elterlichen Sorge, kann jede Person im
 Rahmen ihres Berufs, Auftrags oder ihrer Funktion in Zusammenhang mit
 Kindern, sei es auf hauptberuflicher, nebenberuflicher oder aushilfsweiser
-
-850.4
-- 14 Basis, die notwendigen Informationen an die Behörden oder an andere
+Basis, die notwendigen Informationen an die Behörden oder an andere
 zuständige Dienste weiterleiten.
 2
 Ist das Kindeswohl schwer bedroht, kann von der Einholung des
@@ -824,7 +880,9 @@ Einigung zu finden.
 Die Unabhängigkeit des Mediators muss gewährleistet sein.
 3
 Der Staatsrat legt in einem Reglement die Rolle des Mediators fest.
-Art. 57
+
+850.4
+- 15 Art. 57
 
 Kommission zum Schutz der Kinder im Zusammenhang mit
 kinematographischen
@@ -870,19 +928,20 @@ Bestimmungen über das Verwaltungsstrafverfahren sind anwendbar.
 3
 Vorbehalten bleiben die Bestimmungen von Artikel 48, Absatz 5, des
 vorliegenden Gesetzes.
-
-850.4
-- 15 Art. 60
+Art. 60
 Gebühren
 Das Departement kann für seine Leistungen Gebühren verlangen. Der
 Staatsrat legt in einem Beschluss die Beträge fest.
 
 8. Kapitel:
+Art. 61
+1
+
+2,3
 
 Schlussbestimmungen
 
-Art. 61 2,3 Übergangsbestimmungen
-1
+Übergangsbestimmungen
 
 Die im Zeitpunkt der Inkrafttretung des vorliegenden Gesetzes hängigen
 Verfahren werden nach neuem Recht weitergeführt.
@@ -890,7 +949,9 @@ Verfahren werden nach neuem Recht weitergeführt.
 Auf der Grundlage von Artikel 197 Ziffer 2 der Bundesverfassung
 (Übergangsbestimmungen zur NFA) übernimmt der Kanton ab Inkrafttreten
 des Bundesbeschlusses vom 3. Oktober 2003 über die NFA die bisherigen
-Leistungen der Invalidenversicherung an die Sonderschulung (einschliesslich
+
+850.4
+- 16 Leistungen der Invalidenversicherung an die Sonderschulung (einschliesslich
 der heilpädagogischen Früherziehung gemäss Art. 19 IVG), bis das kantonale
 Sonderschulkonzept genehmigt wird.
 3
@@ -925,7 +986,7 @@ Der Präsident des Grossen Rates: Yves-Gérard Rebord
 Die Schriftführer: Hans-Peter Constantin, Madeleine Mayor
 
 850.4
-- 16 Titel und Änderungen
+- 17 Titel und Änderungen
 1
 
 Fassung gemäss Art. 32 Ziff. 3 des
@@ -944,6 +1005,8 @@ die zweite Etappe der Neugestaltung des
 Finanzausgleichs und der Aufgabenteilung
 zwischen Bund, Kanton und Gemeinden vom
 15.09.2011
+4
+Änderung vom 15.03.2012
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -966,3 +1029,8 @@ und 441
 Abl. Nr. 38/2011
 
 1.01.2012
+
+Abl. Nr. 14/2012;
+Abl. Nr. 7/2013
+
+1.01.2013
