@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/12/2"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/36052/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/36053/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7212"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV B/1/12/2
 Interkantonale Vereinbarung über die Anerkennung von
 Ausbildungsabschlüssen
-Vom 18. Februar 1993 (Stand 1. Januar 2008)
+Vom 18. Februar 1993 (Stand 1. Januar 2013)
 
 (Beschlossen von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren)
 Art. 1
@@ -312,6 +312,11 @@ A1. Anhang gemäss Artikel 12b Absatz 1
 Art. A1-1
 1
 
+…… *
+
+Art. A1-1a *
+1
+
 a.
 b.
 c.
@@ -331,37 +336,35 @@ p.
 q.
 r.
 s.
-t.
-u.
-v.
-w.
 
-Chiropraktorinnen und Chiropraktoren
-Osteopathinnen und Osteopathen
-Pflegefachfrauen und -fachmänner
-Krankenschwestern und -pfleger in allgemeiner Krankenpflege
-Krankenschwestern und -pfleger in psychiatrischer Krankenpflege
-Krankenschwestern und -pfleger in Kinderkrankenpflege, Wochenund Säuglingspflege
-Krankenschwestern und -pfleger in integrierter Krankenpflege
-Pflegefachfrauen und -fachmänner DN I
-Krankenpflegerinnen und -pfleger FA SRK
-Gesundheitsschwestern und -pfleger
-Technische Operationsfachfrauen und -fachmänner
-Rettungssanitäterinnen und Rettungssanitäter
-Hebammen
-Medizinische Laborantinnen und Laboranten
-Podologinnen und Podologen
-Medizinische Masseurinnen und Masseure
-Fachleute in medizinisch-technischer Radiologie
-Orthoptistinnen und Orthoptisten
-Ernährungsberaterinnen und -berater
-Ergotherapeutinnen und Ergotherapeuten
-Physiotherapeutinnen und Physiotherapeuten
-Dentalhygienikerinnen und Dentalhygieniker
-Fachangestellte Gesundheit
-
-Datum des Inkrafttretens: 1. Januar 1995
 6
+
+Osteopathin und Osteopath mit interkantonalem Diplom GDK
+Diplomierte Logopädin und diplomierter Logopäde (EDK)
+Ernährungsberaterin und Ernährungsberater FH*
+Ergotherapeutin und Ergotherapeut FH*
+Hebamme FH*
+Physiotherapeutin und Physiotherapeut FH*
+Pflegefachfrau und Pflegefachmann (HF/FH*)
+Aktivierungsfachfrau und Aktivierungsfachmann HF
+Biomedizinische Analytikerin und biomedizinischer Analytiker HF
+Dentalhygienikerin und Deantalhygieniker HF
+Drogistin und Drogist HF
+Fachfrau und Fachmann für medizinisch-technische Radiologie
+HF/Bachelor of Science HES-SO en Technique en radiologie médicale*
+**
+Fachfrau und Fachmann Operationstechnik HF
+Orthoptistin und Orthoptist HF
+Podologin und Podologe HF
+Rettungssanitäterin und Rettungssanitäter HF
+Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
+Augenoptikerin und Augenoptiker EFZ
+Gesundheitsschwester und Gesundheitspfleger* ***
+
+IV B/1/12/2
+Datum des Inkrafttretens: 1. Januar 1995
+
+7
 
 IV B/1/12/2
 
@@ -375,6 +378,26 @@ Element
 Änderung
 
 SBE Fundstelle
+
+19.05.2005
+
+01.01.2013
+
+Art. A1-1 Abs. 1
+
+aufgehoben
+
+SBE 2013 47
+
+19.05.2005
+
+01.01.2013
+
+Art. A1-1a
+
+eingefügt
+
+SBE 2013 47
 
 19.05.2005
 
@@ -506,7 +529,7 @@ eingefügt
 
 SBE X/4 232
 
-7
+8
 
 IV B/1/12/2
 
@@ -651,4 +674,24 @@ eingefügt
 
 SBE X/4 232
 
-8
+Art. A1-1 Abs. 1
+
+19.05.2005
+
+01.01.2013
+
+aufgehoben
+
+SBE 2013 47
+
+Art. A1-1a
+
+19.05.2005
+
+01.01.2013
+
+eingefügt
+
+SBE 2013 47
+
+9
