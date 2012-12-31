@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/621.111/versions/375/show_as_json"
+version: "2013-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/621.111/versions/775/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2058"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Steuergesetz
 
 (Steuerverordnung)
 
-vom 08.08.2000 (Stand 01.01.2010)
+vom 08.08.2000 (Stand 01.01.2013)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -45,7 +45,7 @@ verordnet:
 
 ###### Art. 3 b) Verluste
 
-<sup>1</sup> Auf Gewinnen, mit denen nach den Grundsätzen des Bundesrechts zum Verbot der interkantonalen Doppelbesteuerung Aufwandüberschüsse und Verluste von ausserkantonalen Grundstücken verrechnet wurden, wird eine Nachsteuer erhoben, soweit in den sieben nachfolgenden Steuerperioden im Belegenheitskanton steuerbare Gewinne anfallen.
+<sup>1</sup> … \*
 
 <sup>2</sup> Erfolgt die Steuerausscheidung nach Art. 7 StG, kann ein schweizerisches Unternehmen Verluste aus einer ausländischen Betriebsstätte mit inländischen Gewinnen verrechnen, soweit diese Verluste im Betriebsstättestaat nicht bereits verrechenbar sind. Erzielt die ausländische Betriebsstätte in den nachfolgenden Jahren Gewinne, erfolgt eine Hinzurechnung zum Gewinn des schweizerischen Unternehmens in dem Geschäftsjahr und Ausmass, in welchem die Betriebsstätte die Verlustverrechnung vornimmt. Gleiches gilt bei der Umwandlung einer Betriebsstätte in eine juristische Person und anschliessender Verlustverrechnung. In allen übrigen Fällen werden Auslandverluste nur satzbestimmend berücksichtigt.
 
@@ -77,11 +77,7 @@ verordnet:
 
 <sup>2</sup> Waren und Dienstleistungen, die eine steuerpflichtige Person aus ihrer Unternehmung für sich, ihre Angehörigen oder ihre Angestellten entnimmt, werden zum Selbstkostenpreis bewertet.
 
-###### Art. 9 Verpachtung des Geschäftsbetriebes (Art. 21 Abs. 2 StG)
-
-<sup>1</sup> Die Verpachtung eines Geschäftsbetriebes gilt, sofern sie nicht bloss vorübergehender Natur ist, als Überführung in das Privatvermögen. Als Veräusserungserlös gilt der Marktwert im Zeitpunkt der Überführung.
-
-<sup>2</sup> Sofern die Kantonale Steuerverwaltung einem Revers aufgrund unklarer Verhältnisse zustimmt, wird auf den Veräusserungserlös zum Zeitpunkt der endgültigen Überführung abgestellt.
+###### Art. 9 \* …
 
 ###### Art. 9a \* Veräusserung infolge Überführung (Art. 21 Abs. 2 StG)
 
@@ -113,9 +109,9 @@ verordnet:
 
 <sup>1</sup> Als steuerfreie Kapitalzahlungen des Arbeitgebers gelten Zahlungen unter den Voraussetzungen von Art. 339b Abs. 1 OR[^5].
 
-###### Art. 14 Steuerfreie Einkünfte (Art. 27 lit. f und g StG)
+###### Art. 14 Steuerfreie Einkünfte (Art. 27 lit. g StG) \*
 
-<sup>1</sup> Steuerfrei ist der Sold für Feuerwehrdienst, soweit er blossen Unkostenersatz darstellt.
+<sup>1</sup> … \*
 
 <sup>2</sup> Steuerfrei sind die Integritätsentschädigungen nach dem Bundesgesetz über die Invalidenversicherung[^6].
 
@@ -167,16 +163,7 @@ verordnet:
 
 <sup>2</sup> Bei der Anschaffung von Personalcomputern, Zubehör und Software mit Bezug zur beruflichen Tätigkeit wird vermutet, dass die Hälfte der Aufwendungen nicht zur Weiterbildung erfolgt.
 
-###### Art. 21 Betreuungskosten (Art. 29 Abs. 1 lit. e StG)
-
-<sup>1</sup> Notwendig ist die Drittbetreuung,
-
-- a) wenn bei ungetrennter Ehe beide Ehegatten gleichzeitig einer Erwerbstätigkeit nachgehen, oder der nicht erwerbstätige Ehegatte aus gesundheitlichen Gründen die Kinder nicht betreuen kann;
-- b) bei verwitweten, getrennt lebenden, geschiedenen und ledigen steuerpflichtigen Personen, die erwerbstätig sind.
-
-<sup>2</sup> Als notwendige Kosten gelten höchstens die Entschädigungen im ortsüblichen Umfang für einen Kinderhort, abzüglich der in der Entschädigung enthaltenen Lebenshaltungskosten.
-
-<sup>3</sup> Abzugsfähig sind ausschliesslich die Aufwendungen für Kinder unter der elterlichen Sorge der steuerpflichtigen Person, für welche diese keine Unterhaltsbeiträge nach Art. 35 lit. c StG in Abzug bringt.
+###### Art. 21 \* …
 
 ###### Art. 22 Wiedereinstiegskosten (Art. 29 Abs. 1 lit. f StG)
 
@@ -214,6 +201,12 @@ verordnet:
 
 <sup>1</sup> Bei unselbständiger Erwerbstätigkeit des andern Ehegatten muss die Mitarbeit vertraglich zwischen dessen Arbeitgeber und dem mitarbeitenden Ehegatten vereinbart sein.
 
+###### Art. 28a \* Drittbetreuungskosten (Art. 35 lit. i StG)
+
+<sup>1</sup> Die in den Drittbetreuungskosten enthaltenen Lebenshaltungskosten sind nicht abzugsfähig.
+
+<sup>2</sup> Abzugsfähig sind ausschliesslich Drittbetreuungskosten für Kinder unter der elterlichen Sorge der steuerpflichtigen Person, für welche diese keine Unterhaltsbeiträge nach Art. 35 lit. c StG in Abzug bringt.
+
 ###### Art. 29 \* d) Krankheitskosten (Art. 36 lit. a StG)
 
 <sup>1</sup> Keine Krankheits- oder Unfallkosten sind insbesondere:
@@ -221,19 +214,17 @@ verordnet:
 - a) Präventivmassnahmen;
 - b) die Kosten der Haushaltsführung durch Dritte.
 
-###### Art. 30 \* e) Parteispenden (Art. 36 lit. b StG)
-
-<sup>1</sup> Abzugsfähig sind insbesondere die freiwilligen Geldleistungen an die politischen Parteien. Keine freiwilligen Geldleistungen sind die Beiträge zur eigenen Wahl oder der Wahl nahestehender Personen.
+###### Art. 30 \* …
 
 ###### Art. 30a \* f) Ausbildungskosten (Art. 38 Abs. 1 StG)
 
 <sup>1</sup> Übersteigen die Ausbildungskosten der Kinder im Jahr der Beendigung der Ausbildung Fr. 2000.–, können die Mehrkosten unabhängig von der Gewährung des Kinderabzuges geltend gemacht werden, sofern die steuerpflichtige Person diese Kosten selber trägt.
 
-###### Art. 30b \* Teilsatzverfahren (Art. 39 Abs. 4 und 5 StG)
+###### Art. 30b \* Teilsatzverfahren (Art. 39 Abs. 4 StG) \*
 
 <sup>1</sup> Das Teilsatzverfahren ist auf verdeckte Gewinnausschüttungen oder Gewinnvorwegnahmen nicht anwendbar.
 
-<sup>2</sup> Die Veranlagungsbehörde entscheidet im Einzelfall über die Anwendbarkeit des Teilsatzverfahrens für ausländische Beteiligungen.
+<sup>2</sup> … \*
 
 ###### Art. 30c \* Vereinfachtes Abrechnungsverfahren (Art. 39a StG)
 
@@ -251,6 +242,10 @@ verordnet:
 
 <sup>7</sup> Die Aufteilung der Steuererträge erfolgt analog der allgemeinen Quellensteuer.
 
+###### Art. 30d \* Liquidationsgewinn mit Vorsorgecharakter (Art. 41a StG)
+
+<sup>1</sup> Für die Besteuerung der Liquidationsgewinne mit Vorsorgecharakter wird die eidgenössische Verordnung über die Besteuerung der Liquidationsgewinne bei definitiver Aufgabe der selbständigen Erwerbstätigkeit (LGBV) sinngemäss angewendet.
+
 ### (1.1.3.) C. Vermögenssteuer
 
 ###### Art. 31 Bewertung von Wertschriften (Art. 46 StG)
@@ -259,7 +254,13 @@ verordnet:
 
 <sup>2</sup> Bei stark personenbezogenen Gesellschaften mit Sitz in Appenzell Ausserrhoden wird der Wert gemäss Abs. 1 um 20 Prozent ermässigt. Der Wert beträgt jedoch mindestens ein Drittel des Substanzwertes. \*
 
-###### Art. 31a \* Amtlicher Verkehrswert (Art. 47 StG)
+###### Art. 31a \* Bewertung von Mitarbeiterbeteiligungen (Art. 46a StG) \*
+
+<sup>1</sup> Bei gesperrten Mitarbeiteraktien ist die Sperrfrist analog der Einkommenssteuer zu berücksichtigen. \*
+
+<sup>2</sup> Mitarbeiteraktien mit Rückgabepflicht sind bis zur Rückgabe bzw. zum Wegfall der Rückgabepflicht zum Rückgabepreis zu versteuern. \*
+
+###### Art. 31b \* Amtlicher Verkehrswert (Art. 47 StG)
 
 <sup>1</sup> Für die Bestimmung des amtlichen Verkehrswertes von Grundstücken ist das Datum der Schätzung massgebend.
 
@@ -438,6 +439,10 @@ verordnet:
 ### (1.6.2.) B. Allgemeine Verfahrensgrundsätze
 
 ###### Art. 57 \* …
+
+###### Art. 57a \* Auskünfte aus Steuerakten (Art. 153 Abs. 3 StG)
+
+<sup>1</sup> Das Departement kann für bestimmte Auskünfte generelle Ermächtigungen erteilen.
 
 ###### Art. 58 Meldepflichten (Art. 154 StG)
 
@@ -629,27 +634,56 @@ Lf. Nr. / Abl. 1125
 | 08.12.2009 | 01.01.2010 | Art. 52a | eingefügt | 1124 / 2009, S. 1638 |
 | 08.12.2009 | 01.01.2010 | Art. 56 Abs. 2 | eingefügt | 1124 / 2009, S. 1638 |
 | 08.12.2009 | 01.01.2010 | Art. 57 | aufgehoben | 1124 / 2009, S. 1638 |
+| 04.12.2012 | 01.01.2013 | Art. 3 Abs. 1 | aufgehoben | 1244 / 2012, S. 1468 |
+| 04.12.2012 | 01.01.2013 | Art. 9 | aufgehoben | 1244 / 2012, S. 1468 |
+| 04.12.2012 | 01.01.2013 | Art. 14 | Titel geändert | 1244 / 2012, S. 1468 |
+| 04.12.2012 | 01.01.2013 | Art. 14 Abs. 1 | aufgehoben | 1244 / 2012, S. 1468 |
+| 04.12.2012 | 01.01.2013 | Art. 21 | aufgehoben | 1244 / 2012, S. 1468 |
+| 04.12.2012 | 01.01.2013 | Art. 28a | eingefügt | 1244 / 2012, S. 1468 |
+| 04.12.2012 | 01.01.2013 | Art. 30 | aufgehoben | 1244 / 2012, S. 1468 |
+| 04.12.2012 | 01.01.2013 | Art. 30b | Titel geändert | 1244 / 2012, S. 1468 |
+| 04.12.2012 | 01.01.2013 | Art. 30b Abs. 2 | aufgehoben | 1244 / 2012, S. 1468 |
+| 04.12.2012 | 01.01.2013 | Art. 30d | eingefügt | 1244 / 2012, S. 1468 |
+| 04.12.2012 | 01.01.2013 | Art. 31a | Titel geändert | 1244 / 2012, S. 1468 |
+| 04.12.2012 | 01.01.2013 | Art. 31a Abs. 1 | geändert | 1244 / 2012, S. 1468 |
+| 04.12.2012 | 01.01.2013 | Art. 31a Abs. 2 | eingefügt | 1244 / 2012, S. 1468 |
+| 04.12.2012 | 01.01.2013 | Art. 31b | eingefügt | 1244 / 2012, S. 1468 |
+| 04.12.2012 | 01.01.2013 | Art. 57a | eingefügt | 1244 / 2012, S. 1468 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 08.08.2000 | 01.01.2001 | Erstfassung | 1125 |
+| Art. 3 Abs. 1 | 04.12.2012 | 01.01.2013 | aufgehoben | 1244 / 2012, S. 1468 |
+| Art. 9 | 04.12.2012 | 01.01.2013 | aufgehoben | 1244 / 2012, S. 1468 |
 | Art. 9a | 08.12.2009 | 01.01.2010 | eingefügt | 1124 / 2009, S. 1638 |
 | Art. 11 Abs. 2 | 04.12.2007 | 01.01.2008 | eingefügt | 1047 / 2007, S. 1305 |
 | Art. 11 Abs. 3 | 04.12.2007 | 01.01.2008 | eingefügt | 1047 / 2007, S. 1305 |
 | Art. 11a | 08.12.2009 | 01.01.2010 | eingefügt | 1124 / 2009, S. 1638 |
+| Art. 14 | 04.12.2012 | 01.01.2013 | Titel geändert | 1244 / 2012, S. 1468 |
+| Art. 14 Abs. 1 | 04.12.2012 | 01.01.2013 | aufgehoben | 1244 / 2012, S. 1468 |
+| Art. 21 | 04.12.2012 | 01.01.2013 | aufgehoben | 1244 / 2012, S. 1468 |
 | Art. 23 | 21.12.2004 | 01.01.2005 | totalrevidiert | 895 / 2004, S. 1144 |
 | Art. 25 Abs. 3 | 03.02.2009 | 01.01.2009 | aufgehoben | 1101 / 2009, S. 157 |
 | Art. 25 Abs. 4 | 03.02.2009 | 01.01.2009 | eingefügt | 1101 / 2009, S. 157 |
 | Art. 25 Abs. 4 | 08.12.2009 | 01.01.2010 | aufgehoben | 1124 / 2009, S. 1638 |
+| Art. 28a | 04.12.2012 | 01.01.2013 | eingefügt | 1244 / 2012, S. 1468 |
 | Art. 29 | 21.12.2004 | 01.01.2005 | totalrevidiert | 895 / 2004, S. 1144 |
 | Art. 30 | 21.12.2004 | 01.01.2005 | totalrevidiert | 895 / 2004, S. 1144 |
+| Art. 30 | 04.12.2012 | 01.01.2013 | aufgehoben | 1244 / 2012, S. 1468 |
 | Art. 30a | 04.12.2007 | 01.01.2008 | eingefügt | 1047 / 2007, S. 1305 |
 | Art. 30b | 04.12.2007 | 01.01.2008 | eingefügt | 1047 / 2007, S. 1305 |
+| Art. 30b | 04.12.2012 | 01.01.2013 | Titel geändert | 1244 / 2012, S. 1468 |
+| Art. 30b Abs. 2 | 04.12.2012 | 01.01.2013 | aufgehoben | 1244 / 2012, S. 1468 |
 | Art. 30c | 04.12.2007 | 01.01.2008 | eingefügt | 1047 / 2007, S. 1305 |
+| Art. 30d | 04.12.2012 | 01.01.2013 | eingefügt | 1244 / 2012, S. 1468 |
 | Art. 31 Abs. 2 | 26.05.2009 | 26.05.2009 | eingefügt | 1113 / 2009, S. 716 |
 | Art. 31a | 04.12.2007 | 01.01.2008 | eingefügt | 1047 / 2007, S. 1305 |
+| Art. 31a | 04.12.2012 | 01.01.2013 | Titel geändert | 1244 / 2012, S. 1468 |
+| Art. 31a Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | 1244 / 2012, S. 1468 |
+| Art. 31a Abs. 2 | 04.12.2012 | 01.01.2013 | eingefügt | 1244 / 2012, S. 1468 |
+| Art. 31b | 04.12.2012 | 01.01.2013 | eingefügt | 1244 / 2012, S. 1468 |
 | Art. 43 Abs. 4 | 21.12.2004 | 01.01.2005 | eingefügt | 895 / 2004, S. 1144 |
 | Art. 44 | 19.12.2000 | 01.01.2001 | totalrevidiert | 744 / 2000, S. 952 |
 | Art. 52 Abs. 1 | 21.12.2004 | 01.01.2005 | geändert | 895 / 2004, S. 1144 |
@@ -658,6 +692,7 @@ Lf. Nr. / Abl. 1125
 | Art. 52a | 08.12.2009 | 01.01.2010 | eingefügt | 1124 / 2009, S. 1638 |
 | Art. 56 Abs. 2 | 08.12.2009 | 01.01.2010 | eingefügt | 1124 / 2009, S. 1638 |
 | Art. 57 | 08.12.2009 | 01.01.2010 | aufgehoben | 1124 / 2009, S. 1638 |
+| Art. 57a | 04.12.2012 | 01.01.2013 | eingefügt | 1244 / 2012, S. 1468 |
 | Art. 62 | 19.12.2000 | 01.01.2001 | totalrevidiert | 744 / 2000, S. 952 |
 | Art. 63 | 21.12.2004 | 01.01.2005 | totalrevidiert | 895 / 2004, S. 1144 |
 | Art. 67a | 04.12.2007 | 01.01.2008 | eingefügt | 1047 / 2007, S. 1305 |
