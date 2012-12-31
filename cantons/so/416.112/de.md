@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.112"
 title: "Verordnung über die Berufsbildung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/78299/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/78302/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15710"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 416.112
 Verordnung über die Berufsbildung
 (VBB)
-Vom 11. November 2008 (Stand 1. Januar 2009)
+Vom 11. November 2008 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 43 Buchstabe a des Gesetzes über die Berufsbildung vom
@@ -102,7 +102,7 @@ Beruf erfüllt.
 § 6
 Beginn der beruflichen Grundbildung (§ 9 GBB)
 1
-Die Lehre beginnt frühestens am 15. Juli und spätestens bei Unterrichtsaufnahme der Berufsfachschulen im Kanton Solothurn.
+Die Lehre beginnt frühestens am 15. Juli und spätestens bei Unterrichts aufnahme der Berufsfachschulen im Kanton Solothurn.
 2
 Über Ausnahmen entscheidet das Amt nach Anhören der zu besuchenden
 Schulen.
@@ -225,8 +225,8 @@ d)
 das Zeitzentrum (Uhrmacherschule) Grenchen;
 e)
 das Erwachsenenbildungszentrum Solothurn-Grenchen;
-f)
-die Höhere Fachschule für Technik Grenchen.
+f)*
+…
 4
 Dem Berufsbildungszentrum BBZ Olten mit Standort in Olten gehören
 folgende Leistungsbereiche an:
@@ -336,7 +336,8 @@ Weiterbildungszentren: Schulleiter oder Schulleiterinnen.
 2
 Die Leitungen der Leistungsbereiche
 a)
-stellen den Betrieb der Leistungsbereiche, insbesondere die pädagogische Führung, sicher;
+stellen den Betrieb der Leistungsbereiche, insbesondere die
+pädagogische Führung, sicher;
 b)
 sorgen dafür, dass der erteilte Unterricht und die erbrachten Leistungen den kantonalen und eidgenössischen Anforderungen sowie
 dem Auftrag der Schulen entsprechen;
@@ -404,7 +405,7 @@ Förderangebote (§ 18 GBB)
 1
 Die Organisation der Förderangebote liegt beim zuständigen Berufsbildungszentrum.
 2
-Stütz- und Freikurse sind nach Möglichkeit so anzusetzen, dass sie die Arbeitszeit im Betrieb nicht beeinträchtigen. Der Umfang der Kurse darf
+Stütz- und Freikurse sind nach Möglichkeit so anzusetzen, dass sie die Ar beitszeit im Betrieb nicht beeinträchtigen. Der Umfang der Kurse darf
 während der Arbeitszeit durchschnittlich einen halben Tag pro Woche
 nicht übersteigen.
 3
@@ -467,7 +468,7 @@ und unterstützen die Durchführung der Kurse durch Information und organisatori
 Kontrollrechte
 1
 Das Amt überwacht die Qualität der überbetrieblichen Kurse. Bestehen
-Zweifel an deren Qualität, kann das Amt bei den Lernenden und den Lehrbetrieben Erhebungen durchführen.
+Zweifel an deren Qualität, kann das Amt bei den Lernenden und den Lehr betrieben Erhebungen durchführen.
 2
 Bei Mängeln ergreift das Amt die notwendigen Verbesserungsmassnahmen. Es kann im Bedarfsfall die Durchführung überbetrieblicher Kurse anderen Organisationen der Arbeitswelt, Berufsfachschulen oder Dritten
 übertragen.
@@ -615,8 +616,8 @@ Breitenbach Beratungs- und Informationszentren.
 § 47
 Zusammenarbeit mit der Schule
 1
-Das Amt arbeitet mit dem Amt für Volksschule und Kindergarten sowie
-den Schulleitungen und Lehrpersonen der Sekundarstufe I und II zusammen.
+Das Amt arbeitet mit dem Volksschulamt sowie den Schulleitungen und
+Lehrpersonen der Sekundarstufe I und II zusammen.*
 2
 Die Berufs-, Studien- und Laufbahnberatung kann im Rahmen der Berufsbzw. Studienwahlvorbereitung im Klassenverband oder an Elternabenden
 beigezogen werden.
@@ -651,6 +652,7 @@ Schulkommissionen der Berufsbildungszentren (§§ 46 und
 Der Regierungsrat setzt für jedes Berufsbildungszentrum eine Schulkommission mit fünf bis neun Mitgliedern ein und bezeichnet das Präsidium.
 2
 Die Direktion und ein Vertreter oder eine Vertreterin der Lehrerschaft gehören ihr mit beratender Stimme an.
+
 11
 
 416.112
@@ -679,24 +681,24 @@ mit drei bis fünf Mitgliedern, darunter eine Vertretung des Departementes, ein 
 Anteiliger Bundesbeitrag an kantonale Bauten (§§ 50 und
 51 GBB)
 1
-Für Neu- und Umbauten sowie nutzungsbedingte Anpassungen an kantonalen Bauten wird ein anteiliger Bundesbeitrag von höchstens 20 Prozent
-der Kosten aus den Pauschalbeiträgen des Bundes eingesetzt.
+Für Neu- und Umbauten sowie nutzungsbedingte Anpassungen an kantonalen Bauten wird ein anteiliger Bundesbeitrag von höchstens 25 Prozent
+der Kosten aus den Pauschalbeiträgen des Bundes eingesetzt.*
 § 54
 
 Bundesbeitrag an die Kosten der Berufsfachschulen (§§ 50 und
 55 GBB)
 1
 Den kantonalen Berufsfachschulen wird ein anteiliger Bundesbeitrag von
-20 Prozent der Nettokosten des Vorjahres exklusive kalkulatorische Kosten
-der Infrastruktur gemäss der Kostenerhebung des Bundes aus den Pauschalbeiträgen des Bundes vergütet.
+25 Prozent der Nettokosten des Vorjahres exklusive kalkulatorische Kosten
+der Infrastruktur gemäss der Kostenerhebung des Bundes aus den Pauschalbeiträgen des Bundes vergütet.*
 2
 Die Kosten des Kantons für den ausserkantonalen Berufsfachschulbesuch
-von Lernenden mit Lehrort im Kanton werden mit einem anteiligen Bundesbeitrag von 20 Prozent der Schulgeldkosten aus den Mitteln der Pauschalbeiträge des Bundes entlastet.
+von Lernenden mit Lehrort im Kanton werden mit einem anteiligen Bundesbeitrag von 25 Prozent der Schulgeldkosten aus den Mitteln der Pauschalbeiträge des Bundes entlastet.*
 § 55
 Interkantonale Fachkurse (§ 55 GBB)
 1
 Die Kosten des Kantons für den Besuch interkantonaler Fachkurse von
-Lernenden mit Lehrort im Kanton werden mit einem anteiligen Bundesbeitrag von 20 Prozent der Schulgeldkosten aus den Mitteln der Pauschalbeiträge des Bundes entlastet.
+Lernenden mit Lehrort im Kanton werden mit einem anteiligen Bundesbeitrag von 25 Prozent der Schulgeldkosten aus den Mitteln der Pauschalbeiträge des Bundes entlastet.*
 § 56
 Beiträge an überbetriebliche Kurse (§ 53 GBB)
 1
@@ -713,7 +715,7 @@ der Pauschale des Bundes entlastet.
 Das Amt wird ermächtigt, in begründeten Fällen höhere Beträge auszurichten, insbesondere wenn die empfohlenen Pauschalbeiträge geringere
 Beiträge als bisher ergeben.
 4
-Werden Lernenden die grundlegenden Fertigkeiten gemäss § 24 des Gesetzes über die Berufsbildung vom 3. September 20081) betriebsintern vermittelt, wird dem Betrieb die entsprechende Pauschale für den überbetrieblichen Kurs vergütet.
+Werden Lernenden die grundlegenden Fertigkeiten gemäss § 24 des Gesetzes über die Berufsbildung vom 3. September 2008 1) betriebsintern vermittelt, wird dem Betrieb die entsprechende Pauschale für den überbetrieblichen Kurs vergütet.
 3
 
 § 57
@@ -721,17 +723,17 @@ Werden Lernenden die grundlegenden Fertigkeiten gemäss § 24 des Gesetzes über
 Beiträge an die Ausbildungen von Berufsbildnerinnen und Berufsbildnern (§ 54 GBB)
 1
 Vom Kanton anerkannte Anbieter von Berufsbildnerkursen werden mit
-250 Franken je teilnehmende Person aus Lehrbetrieben mit Standort im
-Kanton aus der Pauschale des Bundes entlastet.
+300 Franken je teilnehmende Person aus Lehrbetrieben mit Standort im
+Kanton aus der Pauschale des Bundes entlastet.*
 2
-Beim Besuch eines ausserkantonalen Kurses von Teilnehmenden aus Lehrbetrieben mit Standort im Kanton entscheidet das Amt über den Subventionsbeitrag; dieser soll 250 Franken je teilnehmende Person nicht übersteigen.
+Beim Besuch eines ausserkantonalen Kurses von Teilnehmenden aus Lehrbetrieben mit Standort im Kanton entscheidet das Amt über den Subventionsbeitrag; dieser soll 300 Franken je teilnehmende Person nicht übersteigen.*
 § 58
 
 Kosten von Prüfungen und anderen Qualifikationsverfahren
 (§ 56 GBB)
 1
-Die Nettokosten des Kantons der Qualifikationsverfahren werden zu 20
-Prozent aus den Mitteln der Pauschalbeiträge des Bundes subventioniert.
+Die Nettokosten des Kantons der Qualifikationsverfahren werden zu
+25 Prozent aus den Mitteln der Pauschalbeiträge des Bundes subventioniert.*
 2
 Kandidaten und Kandidatinnen ohne Lehrvertrag werden das erforderliche Material sowie allfällige zusätzliche Kosten in Rechnung gestellt. Die
 Bezahlung der Kosten ist Voraussetzung für die Zulassung zum Qualifikationsverfahren.
@@ -749,15 +751,13 @@ werden.
 3
 Die vom Departement geleisteten Schulgeldbeiträge für Angebote der
 höheren Berufsbildung und der berufsorientierten Weiterbildung werden
-zu 20 Prozent aus den Mitteln der Pauschalbeiträge des Bundes gedeckt.
+zu 25 Prozent aus den Mitteln der Pauschalbeiträge des Bundes gedeckt.*
 4
-Den kantonalen höheren Fachschulen werden 20 Prozent der Nettokosten des Vorjahres exklusive kalkulatorische Kosten der Infrastruktur gemäss der Kostenerhebung des Bundes aus den Pauschalbeiträgen des Bundes
-vergütet.
+Den kantonalen höheren Fachschulen werden 25 Prozent der Nettokosten des Vorjahres exklusive kalkulatorische Kosten der Infrastruktur gemäss der Kostenerhebung des Bundes aus den Pauschalbeiträgen des Bundes vergütet.*
 5
 Bereiten berufsorientierte Weiterbildungsangebote der kantonalen Berufsbildungszentren auf Berufs- oder höhere Fachprüfungen vor, werden
 für die Teilnehmenden aus dem Kanton Beiträge nach dem massgebenden
 interkantonalen Abkommen geleistet.
-
 1)
 2)
 
@@ -777,8 +777,8 @@ Grundbildung und der höheren Berufsbildung können Beiträge bis höchstens 50 
 Projekte zur Förderung und Entwicklung der Berufsbildung
 (§ 59 GBB)
 1
-Für Projekte zur Förderung und Entwicklung der Berufsbildung einschliesslich von Veranstaltungen zur Berufsinformation können Beiträge aus
-den Mitteln der Pauschalbeiträge des Bundes geleistet werden.
+Für Projekte zur Förderung und Entwicklung der Berufsbildung einschliesslich von Veranstaltungen zur Berufsinformation können Beiträge
+aus den Mitteln der Pauschalbeiträge des Bundes geleistet werden.
 § 62
 Bildung von Rückstellungen für Investitionen
 1
@@ -841,3 +841,141 @@ Die Einspruchsfrist ist am 22. Januar 2009 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 6. Februar 2009.
 
 15
+
+416.112
+* Änderungstabelle - Nach Beschluss
+Beschluss
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+
+16
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+§ 16 Abs. 3, f)
+§ 47 Abs. 1
+§ 53 Abs. 1
+§ 54 Abs. 1
+§ 54 Abs. 2
+§ 55 Abs. 1
+§ 57 Abs. 1
+§ 57 Abs. 2
+§ 58 Abs. 1
+§ 59 Abs. 3
+§ 59 Abs. 4
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2012, 54
+GS 2012, 54
+GS 2012, 54
+GS 2012, 54
+GS 2012, 54
+GS 2012, 54
+GS 2012, 54
+GS 2012, 54
+GS 2012, 54
+GS 2012, 54
+GS 2012, 54
+
+416.112
+* Änderungstabelle - Nach Artikel
+Element
+§ 16 Abs. 3, f)
+§ 47 Abs. 1
+§ 53 Abs. 1
+§ 54 Abs. 1
+§ 54 Abs. 2
+§ 55 Abs. 1
+§ 57 Abs. 1
+§ 57 Abs. 2
+§ 58 Abs. 1
+§ 59 Abs. 3
+§ 59 Abs. 4
+
+Beschluss
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2012, 54
+GS 2012, 54
+GS 2012, 54
+GS 2012, 54
+GS 2012, 54
+GS 2012, 54
+GS 2012, 54
+GS 2012, 54
+GS 2012, 54
+GS 2012, 54
+GS 2012, 54
+
+17
