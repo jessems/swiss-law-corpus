@@ -4,8 +4,8 @@ sr: "810.213"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/283"
 title: "Ordinanza del 16 marzo 2007 concernente il trapianto di organi, tessuti e cellule animali (Ordinanza sugli xenotrapianti)"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/283/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-283-20070701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/283/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-283-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ cellule animali
 810.213
 
 (Ordinanza sugli xenotrapianti)
-del 16 marzo 2007 (Stato 1° luglio 2007)
+del 16 marzo 2007 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 48, 50 capoverso 2, 59 capoverso 6 e 60 capoverso 1 della legge
@@ -141,7 +141,7 @@ b.
 l’Ufficio federale dell’ambiente (UFAM) ha acconsentito alla sperimentazione in considerazione della protezione dell’ambiente e della protezione
 indiretta degli esseri umani.
 
-RS 810. 211
+RS 810.211
 
 Ordinanza sugli xenotrapianti
 
@@ -523,19 +523,21 @@ c.
 
 agenti infettivi con un alto rischio di mutazione e di ricombinazione;
 
-d.
-
-agenti il cui rischio patogeno non è ancora conosciuto.
-
-RS 916.441.22
+[RU 2004 3079, 2005 4199 all. 3 n. II 9, 2006 5217 all. n. 6, 2007 2711 n. II 2, 2008 1189
+n. II. RU 2011 2699 all. 8 n. I]. Vedi ora l’O del 25 mag. 2011 (RS 916.441.22).
 
 7
 
 810.213
+d.
 
 Medicina e dignità umana
 
-3 Se i test sono eseguiti all’estero, bisogna fornire all’UFSP la prova che sono conformi allo stato della scienza e della tecnica.
+agenti il cui rischio patogeno non è ancora conosciuto.
+
+3 Se i test sono eseguiti all’estero, bisogna fornire all’UFSP la prova che sono con-
+
+formi allo stato della scienza e della tecnica.
 4 L’UFSP può chiedere che i risultati dei test siano confermati da un laboratorio di
 
 riferimento indipendente.
@@ -603,7 +605,6 @@ Conservazione
 1 Il titolare dell’autorizzazione conserva tutte le registrazioni e i campioni biologici
 
 importanti per la protezione della salute della popolazione nel modo seguente:
-
 8
 
 Ordinanza sugli xenotrapianti
@@ -674,7 +675,7 @@ Gli articoli 48 e 49 dell’ordinanza del 16 marzo 20075 sui trapianti si applic
 trattamento dei dati personali e alla sicurezza dei dati.
 5
 
-RS 810. 211
+RS 810.211
 
 9
 
@@ -757,8 +758,9 @@ una prova che, per gli animali dai quali provengono organi, tessuti o cellule
 geneticamente modificati non è stata lesa la dignità della creatura di cui agli
 articoli 8 e 9 della legge del 21 marzo 20038 sull’ingegneria genetica.
 
-RS 810. 211
-RS 814.912
+RS 810.211
+[RU 1999 2783, 2003 4793 n. I 3, 2006 4705 n. II 82, 2007 4477 n. IV 35, 2008 4377
+all. 5 n. 6. RU 2012 2777 art. 33 n. 1]. Vedi ora l’O del 9 mag. 2012 (RS 814.912).
 RS 814.91
 
 Ordinanza sugli xenotrapianti
@@ -809,29 +811,36 @@ Il Dipartimento federale dell’interno può emanare prescrizioni tecniche in ma
 autorizzazioni e documentazione; a tal fine tiene conto delle norme internazionali
 corrispondenti.
 
+9
+
+RS 810.211
+
+11
+
+810.213
+
+Medicina e dignità umana
+
 Sezione 8: Disposizioni finali
 Art. 33
 
 Aggiornamento degli allegati
 
-Il Dipartimento federale dell’interno può aggiornare gli allegati in base all’evoluzione internazionale o tecnica. Esso adotta gli aggiornamenti suscettibili di costituire ostacoli tecnici al commercio, d’intesa con il Dipartimento federale dell’economia.
-
-9
-
-RS 810. 211
-
-11
-
-810.213
+Il Dipartimento federale dell’interno può aggiornare gli allegati in base all’evoluzione internazionale o tecnica. Esso adotta gli aggiornamenti suscettibili di costituire ostacoli tecnici al commercio, d’intesa con il Dipartimento federale
+dell’economia, della formazione e della ricerca10.
 Art. 34
-
-Medicina e dignità umana
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
+10
+
 12
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
 
 Ordinanza sugli xenotrapianti
 
@@ -840,9 +849,9 @@ Allegato 1
 (art. 11)
 
 Direttive della Buona prassi clinica
-Direttive della Buona prassi clinica della Conferenza internazionale di armonizzazione, nella versione del 10 giugno 199610 (Direttive ICH).
+Direttive della Buona prassi clinica della Conferenza internazionale di armonizzazione, nella versione del 10 giugno 199611 (Direttive ICH).
 
-10
+11
 
 Il testo delle direttive può essere ottenuto dietro fattura oppure visionato a titolo gratuito
 presso l’Ufficio federale della sanità pubblica, 3003 Berna o richiamato dal sito Internet
@@ -944,7 +953,7 @@ La documentazione deve contenere i dati seguenti:
 Indicazioni dettagliate sugli animali da espianto, segnatamente:
 a. la loro provenienza;
 b. le condizioni di allevamento, incluse le indicazioni sullo stabile per
-l’allevamento, sulle cure, sull’alimentazione e sulle vaccinazioni11;
+l’allevamento, sulle cure, sull’alimentazione e sulle vaccinazioni12;
 c. le particolarità genetiche e la descrizione delle modifiche genetiche
 dell’animale da espianto;
 d. il protocollo per la sorveglianza dello stato di salute.
@@ -956,7 +965,7 @@ Indicazioni sugli agenti patogeni della specie dell’animale da espianto nonch�
 3.3
 
 Indicazioni sulla presenza di agenti patogeni dell’animale da espianto al
-momento del prelievo degli organi, dei tessuti o delle cellule12. Indicazioni
+momento del prelievo degli organi, dei tessuti o delle cellule13. Indicazioni
 delle modifiche genetiche e caratterizzazione dei tessuti o delle cellule destinati al trapianto.
 
 3.4
@@ -975,8 +984,8 @@ f. indicazioni sugli esami eseguiti nonché sui risultati corrispondenti;
 g. indicazioni concernenti possibili virus conosciuti e esistenti e altri possibili agenti patogeni della linea cellulare, nonché le misure previste per
 escluderne la trasmissione sull’essere umano.
 
-11
 12
+13
 
 Se sono già disponibili; le altre indicazioni sono fornite in seguito.
 Le indicazioni devono essere fornite unitamente agli esami finali che portano
@@ -991,7 +1000,7 @@ della domanda.
 
 Medicina e dignità umana
 
-Cartella clinica dell’animale da espianto13
+Cartella clinica dell’animale da espianto14
 La cartella clinica deve contenere i dati seguenti:
 
 4.1
@@ -1004,7 +1013,7 @@ eseguiti su di esso, incluse indicazioni sulle terapie farmacologiche.
 Su domanda: registrazioni in merito alla salute dell’effettivo d’allevamento e
 risultati dei test eseguiti su di esso.
 
-13
+14
 
 16
 
