@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/495"
 title: "Ordinanza del 30 giugno 2004 sul sistema d'informazione del servizio civile"
 lang: "it"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20090401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20090401-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul sistema d’informazione del servizio civile
 
 824.095
 
-del 30 giugno 2004 (Stato 1° aprile 2009)
+del 30 giugno 2004 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 80 capoverso 4 della legge del 6 ottobre 19951 sul servizio civile
@@ -324,7 +324,8 @@ Sicurezza dei dati
 
 Abrogati dal n. I dell’O del 6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1119).
 RS 235.11
-RS 172.010.58
+[RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2. RU 2011 6093 art. 29
+cpv. 1]. Vedi ora l’O del 9 dic. 2011 (RS 172.010.58).
 
 Sistema d’informazione del servizio civile
 
@@ -449,138 +450,14 @@ Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
 [RU 1996 2461, 1997 2779 II 57, 1998 2530]
 RU 2009 1119
 
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-Diritto degli utenti
-A = consultazione
-B = trattamento (iscrizione iniziale e mutazione)
-
-7
-
-21
-
-2
-3
-4
-5
-6
-
-1
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-
-A
-B
-B
-B
-B
-B
-
-A
-B
-B
-B
-B
-B
-
-A
-B
-B
-B
-B
-B
-
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-
-Nuovo testo giusta il n. II dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1119).
-
-Numero di sistema del richiedente/della persona soggetta
-all’obbligo di prestare servizio civile
-Cognome
-Nome
-Indirizzo
-Data di nascita
-Titolo
-
-A
-A
-A
-A
-A
-
-A
-
-B
-B
-B
-B
-B
-
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-
-10 11
+Sistema d’informazione del servizio civile
 
 824.095
 Allegato21
 (art. 6 cpv. 2)
+
+Dati personali nel sistema ZIVI+: utenti e diritto di consultazione e di trattamento
+Utenti:
 
 1 = Collaboratori delle ammissioni e degli impieghi 7 = Direzione dell’organo d’esecuzione
 8 = Servizio giuridico dell’organo d’esecuzione
@@ -594,183 +471,247 @@ Allegato21
 11 = Assicurazione militare
 6 = Direttore del centro regionale
 
-1. Dati personali del richiedente/della persona soggetta all’obbligo di prestare servizio civile
-
 Dati
-
-Utenti:
-
-Dati personali nel sistema ZIVI+: utenti e diritto di consultazione e di trattamento
-
-Sistema d’informazione del servizio civile
-
-Stato civile
-B
-B
-B
-B
-
-B
-
-1
-
-8
-
-B
-B
-B
-B
-
-A
-A
-A
-
-B
-B
-B
-B
-
-B
-
-3
-
-A
-
-A
-A
-A
-A
-
-A
-
-2
-
-B
-
-B
-B
-
-B
-
-B
-B
-B
-B
-
-B
-
-4
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-6
-
-B
-
-B
-B
-
-B
-
-B
-B
-B
-B
-
-B
-
-5
-
-A
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-7
-
-A
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-8
-
-A
-
-A
-A
-
-B
-
-B
-B
-B
-B
-
-B
-
-9
 
 Diritto degli utenti
 A = consultazione
 B = trattamento (iscrizione iniziale e mutazione)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10 11
+
+1. Dati personali del richiedente/della persona soggetta all’obbligo di prestare servizio civile
+1
+2
+3
+4
+5
+6
+21
+
+7
+
+Numero di sistema del richiedente/della persona soggetta
+all’obbligo di prestare servizio civile
+Cognome
+Nome
+Indirizzo
+Data di nascita
+Titolo
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+Nuovo testo giusta il n. II dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1119).
+
+824.095
+
+Prestazione di lavoro di pubblico interesse
+
+Dati
+
+Diritto degli utenti
+A = consultazione
+B = trattamento (iscrizione iniziale e mutazione)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10 11
+
+B
+
+A
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
 
 12 Competenza del centro regionale o dell’organo centrale per il
 B
@@ -795,55 +736,210 @@ B
 20 Data della ricezione della domanda d’ammissione e della
 documentazione complementare
 
-2. Procedura d’ammissione
+A
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+
+A
+
+A
+
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+7
+
+Stato civile
 
 8 Cantone d’origine
 9 Numero di assicurato AVS
 10 Attività professionali
 11 Campo annotazioni per informazioni e contatti
 
-7
+2. Procedura d’ammissione
+
+8
+
+A
+
+A
+
+Sistema d’informazione del servizio civile
 
 Dati
 
-Prestazione di lavoro di pubblico interesse
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-10 11
-
 824.095
+Diritto degli utenti
+A = consultazione
+B = trattamento (iscrizione iniziale e mutazione)
 
-9
+1
 
-35 Riesame della capacità al lavoro
+5
+
+6
+
+7
+
+8
 
 B
 
+B
+
+A
+
+A
+
+A
+
+22 Osservazioni in merito alla domanda d’ammissione
+B
+23 Osservazioni sulla sospensione della domanda, incluso il periodo B
+di sospensione
+24 Decisione relativa alla domanda d’ammissione
+B
+25 Giorni di servizio civile da prestare
+B
+B
+26 Incartamento del richiedente con la documentazione completa
+della procedura d’ammissione
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+21 Coinvolgimento della giustizia militare
+
+2
+
+3
+
+A
+
+4
+
+9
+
+10 11
+
+A
+A
+A
+
+A
+
+A
+A
+
+3. Impieghi
 27 Istruzione della persona soggetta all’obbligo di prestare servizio B
 civile
 28 Tipo di servizio: persona soggetta all’obbligo di prestare servizio B
@@ -861,190 +957,42 @@ volontariamente
 B
 33 Foto formato passaporto per carta d’identità e biglietti FFS della B
 persona soggetta all’obbligo di prestare servizio civile
-
-3. Impieghi
-
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-B
-
-B
-B
-
-B
-B
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-A
-A
-
-B
-
-A
-
-6
-
-B
-B
-B
-
-A
-
-5
-
-A
-A
-
-4
-
-B
-B
-
-3
-
-22 Osservazioni in merito alla domanda d’ammissione
-B
-23 Osservazioni sulla sospensione della domanda, incluso il periodo B
-di sospensione
-24 Decisione relativa alla domanda d’ammissione
-B
-25 Giorni di servizio civile da prestare
-B
-B
-26 Incartamento del richiedente con la documentazione completa
-della procedura d’ammissione
-
-2
-B
-
-1
-
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-A
-
-A
-
-7
-
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-A
-
-A
-
-8
-
-B
-
-B
-B
-
-B
-B
-B
-
-A
-
-B
-
-A
+35 Riesame della capacità al lavoro
 
 9
 
-Diritto degli utenti
-A = consultazione
-B = trattamento (iscrizione iniziale e mutazione)
+B
+
+A
+
+A
 
 B
 
-21 Coinvolgimento della giustizia militare
-
-Dati
-
-Sistema d’informazione del servizio civile
+B
 
 A
 
 A
 
 A
+
+B
+
 A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
 A
 
 A
@@ -1052,7 +1000,71 @@ A
 A
 
 A
+
 A
+A
+A
+
+A
+
+B
+B
+B
+
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+
+B
 
 A
 
@@ -1063,23 +1075,12 @@ A
 A
 
 A
-
-10 11
 
 824.095
 
-10
+Prestazione di lavoro di pubblico interesse
 
-45 Nome
-46 Indirizzo
-47 Persona di contatto
-48 Numero di sistema
-49 Ambito d’attività dell’istituto d’impiego secondo l’art. 4 LSC
-50 Elenco dei mansionari e delle rispettive attività
-51 Esigenze particolari poste a una persona soggetta all’obbligo di
-prestare servizio civile per quanto concerne la buona reputazione
-
-4. Istituti richiedenti/istituti d’impiego
+Dati
 
 36 Osservazioni sulla capacità al lavoro
 37 Visita effettuata dal medico di fiducia
@@ -1094,43 +1095,11 @@ soggetta all’obbligo di prestare servizio civile
 soggetta all’obbligo di prestare servizio civile, esclusa la
 documentazione per l’ammissione
 
-Dati
+Diritto degli utenti
+A = consultazione
+B = trattamento (iscrizione iniziale e mutazione)
 
-Prestazione di lavoro di pubblico interesse
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-A
-B
-B
-
-B
-B
-B
-A
-B
-B
-B
-
-A
-A
-A
+1
 
 2
 
@@ -1138,154 +1107,185 @@ B
 B
 B
 
-1
-
+A
+A
 A
 
+B
+B
+B
+A
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+A
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
 A
 
 3
 
-B
-B
-B
-A
-B
-B
-B
-
-B
-B
-B
-A
-B
-B
-
-B
-B
 A
 
 4
 
 5
 
-A
-A
-A
-A
-A
-A
-A
-
-A
-B
-A
-A
-A
-A
-
-A
-A
-A
-
 6
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
 
 7
 
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-B
-A
-A
-
-A
-A
-A
-
 8
-
-B
-B
-B
-A
-B
-B
-B
-
-B
-B
-B
-A
-B
-B
-
-B
-B
-B
 
 9
 
-Diritto degli utenti
-A = consultazione
-B = trattamento (iscrizione iniziale e mutazione)
-
-A
-
-A
-A
-
-A
-
-A
-A
-A
-
-A
-
-A
-A
-
 10 11
 
-824.095
+B
+B
+A
 
-11
+A
+A
+A
 
-62 Presentazione e oggetto d’impugnazione del ricorso
-63 Consultazione
-64 Decisione del Tribunale amministrativo federale
+A
+A
+A
 
-5.1 Procedura di ricorso in materia d’ammissione
+A
+A
+A
 
-5. Procedura di ricorso
+B
+B
+B
+
+A
+
+B
+B
+B
+A
+B
+B
+
+A
+B
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+B
+A
+A
+
+B
+B
+B
+A
+B
+B
+
+B
+B
+B
+A
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+A
+B
+B
+B
+
+A
+A
+
+A
+A
+A
+
+A
+
+4. Istituti richiedenti/istituti d’impiego
+45 Nome
+46 Indirizzo
+47 Persona di contatto
+48 Numero di sistema
+49 Ambito d’attività dell’istituto d’impiego secondo l’art. 4 LSC
+50 Elenco dei mansionari e delle rispettive attività
+51 Esigenze particolari poste a una persona soggetta all’obbligo di
+prestare servizio civile per quanto concerne la buona reputazione
+
+10
+
+A
+
+A
+A
+A
+
+Sistema d’informazione del servizio civile
+
+Dati
 
 52 Dati interni: forma giuridica, valutazione finanziaria, aiuto
 finanziario, verifiche, status, descrizione, destinatario della
@@ -1302,147 +1302,178 @@ l’istituto d’impiego
 61 Incartamento con la documentazione completa concernente
 l’istituto d’impiego
 
-Dati
+824.095
+Diritto degli utenti
+A = consultazione
+B = trattamento (iscrizione iniziale e mutazione)
 
-Sistema d’informazione del servizio civile
-
-A
-A
-A
-A
-A
-A
-B
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-
-A
+1
 
 2
 
 B
 
-1
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
 
 3
 
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-B
-
 4
-
-B
-B
-B
 
 5
 
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
 6
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
 
 7
 
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
 8
-
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-B
 
 9
 
-Diritto degli utenti
-A = consultazione
-B = trattamento (iscrizione iniziale e mutazione)
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+B
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+5. Procedura di ricorso
+5.1 Procedura di ricorso in materia d’ammissione
+62 Presentazione e oggetto d’impugnazione del ricorso
+63 Consultazione
+64 Decisione del Tribunale amministrativo federale
+
+11
+
+B
+B
+B
+
+B
+B
+B
 
 10 11
 
 824.095
 
-12
+Prestazione di lavoro di pubblico interesse
 
+Dati
+
+Diritto degli utenti
+A = consultazione
+B = trattamento (iscrizione iniziale e mutazione)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+5.2 Procedura di ricorso in materia d’impiego e di riconoscimento
 65 Ricorrente (persona soggetta all’obbligo di prestare servizio
 civile, istituto d’impiego o autorità cantonale preposta al mercato
 del lavoro)
@@ -1451,62 +1482,19 @@ del lavoro)
 68 Consultazione
 69 Decisione del Tribunale amministrativo federale
 
-5.2 Procedura di ricorso in materia d’impiego e di riconoscimento
-
-Dati
-
-Prestazione di lavoro di pubblico interesse
-
-B
-B
-B
-B
-
-4
-
-B
-B
-B
-B
-
-3
+12
 
 B
 
-2
-
 B
 
-1
-
-5
-
-A
-A
-A
 A
 
 A
 
-6
-
-A
-A
-A
 A
 
-A
-
-7
-
-A
-A
-A
-A
-
-A
-
-8
+B
 
 B
 B
@@ -1514,13 +1502,28 @@ B
 B
 
 B
+B
+B
+B
 
-9
+A
+A
+A
+A
 
-Diritto degli utenti
-A = consultazione
-B = trattamento (iscrizione iniziale e mutazione)
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
 
 10 11
-
-824.095
