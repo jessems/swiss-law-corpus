@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Ordonnance du 28 mai 1997 concernant la protection des appellations d'origine et des indications géographiques des produits agricoles, des produits agricoles transformés, des produits sylvicoles et des produits sylvicoles transformés (Ordonnance sur les AOP et les IGP)"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernant la protection des appellations d’origine
 et des indications géographiques des produits agricoles
 et des produits agricoles transformés
 (Ordonnance sur les AOP et les IGP)
-du 28 mai 1997 (Etat le 1er janvier 2012)
+du 28 mai 1997 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 14, al. 1, let. d, 16 et 177 de la loi du 29 avril 1998 sur l’agriculture
@@ -511,6 +511,14 @@ la date de la publication de l’enregistrement.
 
 3 Toute personne est autorisée à consulter le registre et à en obtenir des extraits.
 
+Art. 14
+
+Modification du cahier des charges
+
+1 Les modifications du cahier des charges font l’objet de la même procédure que
+
+celle prévue pour les enregistrements.
+
 17
 18
 
@@ -525,13 +533,6 @@ Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1e
 
 Agriculture
 
-Art. 14
-
-Modification du cahier des charges
-
-1 Les modifications du cahier des charges font l’objet de la même procédure que
-
-celle prévue pour les enregistrements.
 2 Lorsque le groupement demande de désigner un nouvel organisme de certification
 
 ou d’en supprimer un, l’office décide sans appliquer la procédure d’enregistrement.
@@ -664,7 +665,6 @@ Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 
 9
 
 910.12
-
 b.
 
 Agriculture
@@ -701,21 +701,22 @@ Désignation de l’organisme de certification
 
 fier à un organisme de certification défini dans le cahier des charges le contrôle de la
 production, de la transformation ou de l’élaboration du produit.
-2 Le Département fédéral de l’économie fixe les exigences minimales relatives au
+2 Le Département fédéral de l’économie, de la formation et de la recherche26 fixe les
+exigences minimales relatives au contrôle.27
 
-contrôle.26
 Art. 19
 
 Organismes de certification
 
 1 Les organismes de certification doivent être accrédités conformément à l’ordon-
 
-nance du 17 juin 1996 sur l’accréditation et la désignation27 pour le produit correspondant. Pour chaque dénomination pour laquelle ils exercent le contrôle, les
+nance du 17 juin 1996 sur l’accréditation et la désignation28 pour le produit correspondant. Pour chaque dénomination pour laquelle ils exercent le contrôle, les
 
 24
 25
 26
 27
+28
 
 10
 
@@ -723,7 +724,10 @@ Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1e
 (RO 2007 6109).
 Introduit par le ch. I de l’O du 12 janv. 2000 (RO 2000 379). Nouvelle teneur selon le
 ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
-Introduit par le ch. I 10 de l’O du 10 déc. 1998 (RO 1999 303).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Introduit par le ch. I 10 de l’O du 10 déc. 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 303).
 RS 946.512
 
 Protection des appellations d'origine et des indications géographiques
@@ -731,21 +735,21 @@ Protection des appellations d'origine et des indications géographiques
 910.12
 
 organismes de certification doivent être au bénéfice de l’extension du champ
-d’accréditation pour le produit en question.28
+d’accréditation pour le produit en question.29
 2 L’office reconnaît, après entente avec le Service d’accréditation suisse, les organis-
 
 mes de certification étrangers qui souhaitent exercer leur activité sur le territoire
 suisse lorsqu’ils peuvent démontrer qu’ils répondent à des qualifications équivalentes à celles exigées en Suisse. Ils doivent en particulier démontrer qu’ils connaissent
 la législation suisse utile à leurs tâches.
-3 L’art. 18, al. 3, de la loi fédérale du 6 octobre 199529 sur les entraves techniques au
+3 L’art. 18, al. 3, de la loi fédérale du 6 octobre 199530 sur les entraves techniques au
 commerce est réservé.
 
-Art. 2030
+Art. 2031
 
 Dénonciation des irrégularités
 
 Les organismes de certification signalent à l’office, aux chimistes cantonaux compétents et aux groupements les irrégularités constatées lors des contrôles.
-Art. 2131
+Art. 2132
 
 Exécution
 
@@ -757,18 +761,18 @@ pas de denrées alimentaires, il applique la législation sur l’agriculture.
 de la présente ordonnance selon la législation sur les denrées alimentaires.
 3 Les organes cantonaux de contrôle des denrées alimentaires signalent à l’office,
 
-aux organismes de certification et aux groupements les irrégularités constatées.32
+aux organismes de certification et aux groupements les irrégularités constatées.33
 4 L’office surveille les organismes de certification sous réserve de la surveillance
 
-prévue par l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation33. Il
+prévue par l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation34. Il
 peut édicter des instructions.
 
-28
 29
 30
 31
 32
 33
+34
 
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6109).
@@ -799,12 +803,12 @@ des indications géographiques
 1 Le
 
 Conseil fédéral institue une Commission des appellations d’origine et des
-indications géographiques.34
+indications géographiques.35
 
 2 La commission conseille l’office dans l’exécution de la présente ordonnance.
-3 ...35
+3 ...36
 
-Art. 2336
+Art. 2337
 
 Dispositions transitoires de la modification du 14 novembre 2007
 
@@ -823,20 +827,20 @@ Art. 24
 
 Modification du droit en vigueur
 
-...37
-Art. 2538
-Art. 2639
+...38
+Art. 2539
+Art. 2640
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1997
 
-34
 35
 36
 37
 38
 39
+40
 
 12
 
@@ -846,18 +850,18 @@ Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 
 Abrogé par le ch. III al. 2 ch. 2 de l’O du 27 mars 2002 (RO 2002 573). Nouvelle teneur
 selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
 La mod. peut être consultée au RO 1997 1198.
-Abrogé par le ch. I de l’O du 12 janv. 2000 (RO 2000 379).
+Abrogé par le ch. I de l’O du 12 janv. 2000, avec effet au 1er janv. 2000 (RO 2000 379).
 Nouvelle teneur selon le ch. III al. 2 ch. 2 de l’O du 27 mars 2002, en vigueur depuis le
 1er mai 2002 (RO 2002 573).
 
 Protection des appellations d'origine et des indications géographiques
 
 910.12
-Annexe40
+Annexe41
 
-40
+41
 
-Abrogée par le ch. I 10 de l’O du 7 déc. 1998 (RO 1999 303).
+Abrogée par le ch. I 10 de l’O du 7 déc. 1998, avec effet au 1er janv. 1999 (RO 1999 303).
 
 13
 

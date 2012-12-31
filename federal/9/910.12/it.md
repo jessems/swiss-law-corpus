@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Ordinanza del 28 maggio 1997 sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli, dei prodotti agricoli trasformati, dei prodotti silvicoli e dei prodotti silvicoli trasformati (Ordinanza DOP/IGP)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e dei prodotti agricoli trasformati
 910.12
 
 (Ordinanza DOP/IGP)
-del 28 maggio 1997 (Stato 1° gennaio 2012)
+del 28 maggio 1997 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14 capoverso 1 lettera d, 16 e 177 della legge del 29 aprile 19981
@@ -41,6 +41,14 @@ ogni tappa della trasformazione, ai prodotti agricoli trasformati.4
 3 Le denominazioni dei vini sono disciplinate dall’ordinanza del 14 novembre 20075
 sul vino.6
 
+Art. 27
+
+Denominazione di origine
+
+1 Quale denominazione di origine può essere registrato il nome di una regione, di un
+
+luogo o, eccezionalmente, di un Paese che serve a designare un prodotto agricolo o
+un prodotto agricolo trasformato:
 RU 1997 1198
 1
 RS 910.1
@@ -51,27 +59,22 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6109).
 4
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
 5
 RS 916.140
 6
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6109).
+7
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6109).
 
 1
 
 910.12
-Art. 27
 
 Agricoltura
 
-Denominazione di origine
-
-1 Quale denominazione di origine può essere registrato il nome di una regione, di un
-
-luogo o, eccezionalmente, di un Paese che serve a designare un prodotto agricolo o
-un prodotto agricolo trasformato:
 a.
 
 originario di tale regione, di tale luogo o di tale Paese;
@@ -126,25 +129,7 @@ con il nome del luogo in cui tale prodotto è stato inizialmente ottenuto o comm
 
 fattori determinanti, segnatamente dell’opinione dei produttori e dei consumatori,
 soprattutto di quelli della regione in cui il nome ha la sua origine.9
-
-7
-8
-9
-
-2
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
-
-Protezione delle denominazioni di origine e delle indicazioni geografiche
-
 Art. 4a10
-
-910.12
 
 Denominazioni omonime
 
@@ -154,6 +139,22 @@ strata e la denominazione da registrare induce il pubblico a presumere che i pro
 sono originari di un’altra regione o di un altro luogo, tale denominazione non può
 essere registrata nonostante si tratti della denominazione esatta della regione o della
 località di origine dei prodotti agricoli o dei prodotti agricoli trasformati.
+8
+9
+10
+
+2
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6109).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6109).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4867).
+
+Protezione delle denominazioni di origine e delle indicazioni geografiche
+
+910.12
+
 2 L’utilizzazione
 
 della denominazione omonima registrata successivamente deve
@@ -199,11 +200,6 @@ fornisce la prova di essere organizzato secondo principi democratici.12
 2 Per una denominazione di origine, il raggruppamento deve riunire i produttori di
 
 tutte le fasi di produzione, vale a dire, a seconda del prodotto:
-
-10
-11
-12
-
 a.
 
 quelli che producono la materia prima;
@@ -216,16 +212,7 @@ c.
 
 quelli che lo elaborano.
 
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4867).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-
-3
-
-910.12
 Art. 6
-
-Agricoltura
 
 Contenuto della domanda
 
@@ -236,7 +223,19 @@ ottenere la denominazione di origine o l’indicazione geografica sono soddisfat
 
 a.
 
+11
+12
+
 il nome del raggruppamento richiedente e la prova della sua rappresentatività;
+
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+
+3
+
+910.12
+
+Agricoltura
 
 b.
 
@@ -286,10 +285,6 @@ Elenco degli obblighi
 
 1 L’elenco degli obblighi comprende:
 
-13
-
-4
-
 a.
 
 il nome del prodotto, inclusa la denominazione di origine o l’indicazione geografica;
@@ -297,12 +292,6 @@ il nome del prodotto, inclusa la denominazione di origine o l’indicazione geog
 b.
 
 la delimitazione dell’area geografica;
-
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-
-Protezione delle denominazioni di origine e delle indicazioni geografiche
-
-910.12
 
 c.
 
@@ -313,7 +302,20 @@ d.
 la descrizione del metodo di ottenimento del prodotto;
 
 e.14 la designazione di uno o più organismi di certificazione;
+13
+14
+
+4
+
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+Nuovo testo giusta il n. I 10 dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999
+(RU 1999 303).
+
+Protezione delle denominazioni di origine e delle indicazioni geografiche
+
 f.
+
+910.12
 
 ...15
 
@@ -363,23 +365,7 @@ all’Ufficio sia direttamente sia per il tramite delle autorità del Paese terz
 inoltre esserne fornita una trascrizione in tali caratteri.
 5 L’Ufficio chiede il parere della Commissione e delle autorità federali interessate.
 
-14
-15
-16
-17
-
-Nuovo testo giusta il n. I 10 dell’O del 7 dic. 1998 (RU 1999 303).
-Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6109).
-Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 4867). Nuovo testo giusta il n. I
-dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-
-5
-
-910.12
 Art. 9
-
-Agricoltura
 
 Decisione e pubblicazione
 
@@ -390,6 +376,22 @@ tenendo conto in particolare del parere della Commissione.
 
 accetta la domanda, questa viene pubblicata, con gli elementi principali
 dell’elenco degli obblighi, nel Foglio ufficiale svizzero di commercio.
+
+15
+16
+17
+
+Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6109).
+Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 4867). Nuovo testo giusta il n. I
+dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+
+5
+
+910.12
+
+Agricoltura
+
 Art. 10
 
 Opposizione
@@ -448,21 +450,7 @@ se non sono state presentate opposizioni entro i termini prescritti;
 b.19 se eventuali opposizioni o eventuali ricorsi sono stati respinti.
 2 La registrazione viene pubblicata nel Foglio ufficiale svizzero di commercio.
 
-18
-19
-
-6
-
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4867).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
-
-Protezione delle denominazioni di origine e delle indicazioni geografiche
-
 Art. 13
-
-910.12
 
 Registro
 
@@ -470,6 +458,11 @@ Registro
 
 grafiche.
 2 Il registro contiene:
+
+18
+19
+
+6
 
 a.
 
@@ -483,6 +476,12 @@ il nome del raggruppamento;
 c.
 
 l’elenco degli obblighi;
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4867).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6109).
+
+Protezione delle denominazioni di origine e delle indicazioni geografiche
 
 d.
 
@@ -491,6 +490,8 @@ la data della registrazione;
 e.
 
 la data della pubblicazione della registrazione.
+
+910.12
 
 3 Ogni persona è autorizzata a consultare il registro e a chiederne gli estratti.
 
@@ -527,21 +528,6 @@ Commissione e sente le parti conformemente all’articolo 30a della legge federa
 20 dicembre 196822 sulla procedura amministrativa.
 3 La cancellazione è pubblicata sul Foglio ufficiale svizzero di commercio.
 
-20
-21
-22
-
-Introdotto dal n. I dell’O del 26 nov. 2007, in vigore dal 1° gen. 2004 (RU 2003 4867).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4867).
-RS 172.021
-
-7
-
-910.12
-
-Agricoltura
-
 Sezione 3: Protezione
 Art. 1623
 
@@ -554,6 +540,25 @@ protetta» e «indicazione geografica protetta» e le rispettive abbreviazioni (
 DOP, IGP) non possono essere impiegate per prodotti agricoli o prodotti agricoli
 trasformati la cui denominazione non è stata registrata conformemente alla presente
 ordinanza.
+
+20
+21
+22
+23
+
+Introdotto dal n. I dell’O del 26 nov. 2007, in vigore dal 1° gen. 2004 (RU 2003 4867).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4867).
+RS 172.021
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6109).
+
+7
+
+910.12
+
+Agricoltura
+
 2 È parimenti vietato l’impiego di menzioni simili a quelle di cui al capoverso 1 o di
 
 menzioni che possono indurre in errore.
@@ -593,11 +598,6 @@ della denominazione protetta.
 
 2 Il capoverso 1 è applicabile segnatamente:
 
-23
-24
-
-8
-
 a.
 
 se la denominazione registrata è imitata o evocata;
@@ -614,14 +614,6 @@ d.
 
 se la provenienza del prodotto è indicata.
 
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-
-Protezione delle denominazioni di origine e delle indicazioni geografiche
-
-910.12
-
 3 Sono parimenti vietati:
 
 a.
@@ -635,7 +627,20 @@ qualsiasi impiego di un recipiente o di un imballaggio che può indurre in error
 
 c.25 qualsiasi ricorso alla forma particolare del prodotto ai sensi dell’articolo 7
 capoverso 2 lettera b.
+24
+25
+
+8
+
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6109).
+
+Protezione delle denominazioni di origine e delle indicazioni geografiche
+
 Art. 17a26
+
+910.12
 
 Prodotti non conformi all’elenco degli obblighi
 
@@ -660,36 +665,19 @@ Denominazione dell’organismo di certificazione
 
 fica deve affidare a un organismo di certificazione definito nell’elenco degli obblighi
 il controllo della produzione, della trasformazione o dell’elaborazione del prodotto.
-2 Il Dipartimento federale dell’economia stabilisce le esigenze minime relative al controllo.27
+2 Il Dipartimento federale dell’economia, della formazione e della ricerca27 stabilisce
 
+le esigenze minime relative al controllo.28
 Art. 19
 
 Organismi di certificazione
 
 1 Gli organismi di certificazione devono essere accreditati conformemente all’ordi-
 
-nanza del 17 giugno 199628 sull’accreditamento e sulla designazione per il relativo
+nanza del 17 giugno 199629 sull’accreditamento e sulla designazione per il relativo
 prodotto. Per ogni denominazione per la quale svolgono i controlli, gli organismi di
-25
-26
-27
-28
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
-Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 379). Nuovo testo giusta il n. I
-dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-Introdotto dal n. I 10 dell’O del 7 dic. 1998 (RU 1999 303).
-RS 946.512
-
-9
-
-910.12
-
-Agricoltura
-
 certificazione devono disporre dell’estensione del settore di accreditamento per il
-relativo prodotto.29
+relativo prodotto.30
 2 L’Ufficio
 
 riconosce, dopo aver udito il Servizio d’accreditamento svizzero, gli
@@ -697,15 +685,38 @@ organismi esteri d’accreditamento che desiderano svolgere la loro attività su
 in Svizzera. Essi dovranno in particolare dimostrare di essere a conoscenza della
 pertinente legislazione svizzera.
 
-3 È fatto salvo l’articolo 18 capoverso 3 della legge federale del 6 ottobre 199530
+26
+27
+
+28
+29
+30
+
+Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 379). Nuovo testo giusta il n. I
+dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
+Introdotto dal n. I 10 dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 303).
+RS 946.512
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6109).
+
+9
+
+910.12
+
+Agricoltura
+
+3 È fatto salvo l’articolo 18 capoverso 3 della legge federale del 6 ottobre 199531
 sugli ostacoli tecnici al commercio.
 
-Art. 2031
+Art. 2032
 
 Denuncia di irregolarità
 
 Gli organismi di certificazione notificano all’Ufficio, ai chimici cantonali competenti e ai raggruppamenti le irregolarità constatate in occasione dei loro controlli.
-Art. 2132
+Art. 2133
 
 Autorità esecutiva
 
@@ -718,34 +729,10 @@ sull’agricoltura.
 presente ordinanza spetta agli organi cantonali di controllo delle derrate alimentari.
 3 Gli organi cantonali di controllo delle derrate alimentari notificano all’Ufficio, agli
 
-organismi di certificazione e ai raggruppamenti le irregolarità constatate.33
+organismi di certificazione e ai raggruppamenti le irregolarità constatate.34
 4 L’Ufficio sorveglia gli organismi di certificazione con riserva della sorveglianza
 
-prevista dall’ordinanza del 17 giugno 199634 sull’accreditamento e sulla designazione. Esso può emanare istruzioni.
-
-29
-30
-31
-32
-33
-34
-
-10
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
-RS 946.51
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4867).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
-RS 946.512
-
-Protezione delle denominazioni di origine e delle indicazioni geografiche
-
-910.12
+prevista dall’ordinanza del 17 giugno 199635 sull’accreditamento e sulla designazione. Esso può emanare istruzioni.
 
 Sezione 5: Disposizioni finali
 Art. 22
@@ -755,11 +742,36 @@ geografiche
 
 1 Il Consiglio federale istituisce una Commissione delle denominazioni di origine e
 
-delle indicazioni geografiche.35
+delle indicazioni geografiche.36
 2 La Commissione consiglia l’Ufficio nell’esecuzione della presente ordinanza.
-3 ...36
+3 ...37
 
-Art. 2337
+31
+32
+33
+34
+35
+36
+37
+
+10
+
+RS 946.51
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6109).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4867).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6109).
+RS 946.512
+Nuovo testo giusta il n. I 6.6 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6109).
+
+Protezione delle denominazioni di origine e delle indicazioni geografiche
+
+Art. 2338
+
+910.12
 
 Disposizioni transitorie della modifica del 14 novembre 2007
 
@@ -780,27 +792,23 @@ Art. 24
 
 Modifica del diritto previgente
 
-... 38
-Art. 2539
-Art. 2640
+... 39
+Art. 2540
+Art. 2641
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1997.
 
-35
-36
-37
 38
 39
 40
+41
 
-Nuovo testo giusta il n. I 6.6 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
-Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6109).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6109).
 La mod. può essere consultata alla RU 1997 1198.
-Abrogato dal n. I dell’O del 12 gen. 2000 (RU 2000 379).
+Abrogato dal n. I dell’O del 12 gen. 2000, con effetto dal 1° gen. 2000 (RU 2000 379).
 Nuovo testo giusta il n. III cpv. 2 n. 1 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 
@@ -810,11 +818,11 @@ Nuovo testo giusta il n. III cpv. 2 n. 1 dell’O del 27 mar. 2002, in vigore da
 
 Agricoltura
 
-Allegato41
+Allegato42
 (art. 15)
 
-41
+42
 
 12
 
-Abrogato dal n. I 10 dell’O del 7 dic. 1998 (RU 1999 303).
+Abrogato dal n. I 10 dell’O del 7 dic. 1998, con effetto dal 1° gen. 1999 (RU 1999 303).
