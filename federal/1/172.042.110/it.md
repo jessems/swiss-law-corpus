@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordinanza del 27 ottobre 1999 sugli emolumenti in materia di stato civile (OESC)"
 short: "OESC"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20110101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti in materia di stato civile
 172.042.110
 
 (OESC)
-del 27 ottobre 1999 (Stato 1° gennaio 2011)
+del 27 ottobre 1999 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 48 capoverso 4 del Codice civile1 (CC);2
@@ -109,7 +109,8 @@ Art. 4
 
 Tariffe applicabili
 
-Gli emolumenti sono fissati:
+1 Gli emolumenti sono fissati:
+
 a.
 
 nell’allegato 1 quando si tratta di prestazioni per cui sono in primo luogo
@@ -130,6 +131,9 @@ d.
 nell’allegato 4 quando si tratta di prestazioni dell’Ufficio federale dello stato
 civile.
 
+2 Salvo disposizione contraria, le autorità summenzionate riscuotono gli emolumenti
+
+di cui agli allegati 1–4 indipendentemente dalla loro competenza principale.7
 Art. 5
 
 Calcolo degli emolumenti
@@ -144,45 +148,41 @@ conta come pagina intera.
 
 colato in funzione del tempo impiegato, della complessità e dell’importanza del caso
 nonché dell’interesse e della colpa dell’assoggettato.
-Art. 67
+Art. 68
 
 Supplemento
 
 1 L’emolumento è aumentato:
 
+a.
 4
 5
 6
 7
+8
 
 2
 
-a.
-
 del 50 per cento, se la domanda deve essere trattata d’urgenza; o
-
-b.
-
-del 100 per cento, se:
-1. la prestazione deve essere fornita tra le ore 18 e le ore 7, di domenica o
-nei giorni festivi ordinari,
-
 RS 211.112.2
 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 3037).
 Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3037).
+Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6451).
 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 3037).
 
 In materia di stato civile
 
-2.
-3.
+b.
 
 172.042.110
 
-se la prestazione comporta un onere di lavoro straordinario, o
-se la celebrazione del matrimonio o la costituzione dell’unione domestica registrata avviene il sabato.
+del 100 per cento, se:
+1. la prestazione deve essere fornita tra le ore 18 e le ore 7, di domenica o
+nei giorni festivi ordinari,
+2. se la prestazione comporta un onere di lavoro straordinario, o
+3. se la celebrazione del matrimonio o la costituzione dell’unione domestica registrata avviene il sabato.
 
 2I
 
@@ -198,7 +198,7 @@ Disborsi
 
 1 Sono considerate disborsi le spese supplementari connesse con una determinata
 
-prestazione, segnatamente:8
+prestazione, segnatamente:9
 a.
 
 le spese di porto e di telecomunicazione;
@@ -207,28 +207,33 @@ b.
 
 le spese di viaggio e di trasporto;
 
-c.9 le spese di altre autorità o di terzi, in particolare per autorizzazioni, accertamenti, perizie, informazioni, traduzioni e servizi di interpretariato;
+c.10 le spese di altre autorità o di terzi, in particolare per autorizzazioni, accertamenti, perizie, informazioni, traduzioni e servizi di interpretariato;
 d.
 
 le spese per l’acquisizione delle informazioni e dei documenti necessari;
 
-e.10 le spese per l’uso del locale dove celebrare il matrimonio o costituire
-l’unione domestica registrata, se non si tratta del locale ufficiale dello stato
-civile (art. 1a cpv. 4 OSC11);
-f.12 le spese per la cartellina degli atti di stato civile.
-2 Le autorità e le istituzioni esentate dal pagamento degli emolumenti secondo l’articolo 3 pagano i disborsi. Sono fatti salvi gli importi minimi e le spese di cui al capoverso 1 lettera a causate da una comunicazione diretta tra il fornitore e il beneficiario
-della prestazione.
-3 I disborsi dovuti all’applicazione della legge federale del 13 dicembre 200213
-sull’eliminazione di svantaggi nei confronti dei disabili sono a carico dell’ufficio
-dello stato civile.14
+e.11
 
-8
+le spese per l’uso del locale dove celebrare il matrimonio o costituire
+l’unione domestica registrata, se non si tratta del locale ufficiale dello stato
+civile (art. 1a cpv. 4 OSC12);
+
+f.13 le spese per la cartellina degli atti di stato civile.
+2 Le autorità e le istituzioni esentate dal pagamento degli emolumenti secondo l’arti-
+
+colo 3 pagano i disborsi. Sono fatti salvi gli importi minimi e le spese di cui al capoverso 1 lettera a causate da una comunicazione diretta tra il fornitore e il beneficiario
+della prestazione.
+3 I disborsi dovuti all’applicazione della legge federale del 13 dicembre 200214
+sull’eliminazione di svantaggi nei confronti dei disabili sono a carico dell’ufficio
+dello stato civile.15
+
 9
 10
 11
 12
 13
 14
+15
 
 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 3037).
@@ -248,7 +253,7 @@ Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 20
 
 Tasse e spese riscosse dall'Amministrazione federale
 
-Art. 815
+Art. 816
 Art. 9
 
 Anticipo e fattura intermedia
@@ -262,11 +267,11 @@ Decisione sull’emolumento e rimedi giuridici
 1 L’emolumento è deciso non appena la prestazione è stata fornita.
 2 La decisione può essere impugnata presso l’unità amministrativa superiore. Sono
 
-applicabili gli articoli 89 e 90 OSC16.17
+applicabili gli articoli 89 e 90 OSC17.18
 3 Le decisioni relative agli emolumenti riscossi per il rilascio di informazioni sul
 
 registro dei donatori di sperma sono impugnabili conformemente alla legge del
-18 dicembre 199818 sulla medicina della procreazione.19
+18 dicembre 199819 sulla medicina della procreazione.20
 Art. 11
 
 Termine di pagamento
@@ -285,8 +290,8 @@ sente o le circostanze lo giustificano.
 cambio è fissato dalle rappresentanze in base alle istruzioni del Dipartimento federale degli affari esteri.
 3 Gli emolumenti riscossi per i solleciti sono retti dal diritto cantonale, sempre che
 
-non riguardino un’autorità federale.20
-Art. 1321
+non riguardino un’autorità federale.21
+Art. 1322
 
 Condono o riduzione di emolumenti e disborsi
 
@@ -295,13 +300,13 @@ Condono o riduzione di emolumenti e disborsi
 tanti, segnatamente:
 a.
 
-15
 16
 17
 18
 19
 20
 21
+22
 
 4
 
@@ -312,8 +317,8 @@ RS 211.112.2
 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 3037).
 RS 810.11
-Introdotto dall’art. 27 dell’O del 4 dic. 2000 sulla medicina della procreazione
-(RU 2000 3068).
+Introdotto dall’art. 27 dell’O del 4 dic. 2000 sulla medicina della procreazione, in vigore
+dal 1° gen. 2001 (RU 2000 3068).
 Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3037).
 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 3037).
@@ -345,7 +350,7 @@ Art. 14
 Esecuzione forzata
 
 Le decisioni sugli emolumenti sono assimilate in tutta la Svizzera alle sentenze ai
-sensi dell’articolo 80 della legge federale dell’11 aprile 188922 sull’esecuzione e sul
+sensi dell’articolo 80 della legge federale dell’11 aprile 188923 sull’esecuzione e sul
 fallimento.
 Art. 15
 
@@ -372,18 +377,18 @@ Art. 17
 
 Modifica del diritto vigente
 
-...23
+...24
 Art. 18
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
 
-22
 23
+24
 
 RS 281.1
-Le modifiche possono essere consultate alla RU 1999 3480.
+Le mod. possono essere consultate alla RU 1999 3480.
 
 5
 
@@ -391,12 +396,12 @@ Le modifiche possono essere consultate alla RU 1999 3480.
 
 Tasse e spese riscosse dall'Amministrazione federale
 
-Allegato 124
+Allegato 125
 (art. 4 lett. a)
 
 Prestazioni degli uffici dello stato civile
 Il trasferimento dei dati personali dal registro delle famiglie al registro dello stato
-civile (art. 93 OSC25) e il rilevamento obbligatorio di dati (art. 7 e 8 OSC) e di
+civile (art. 93 OSC26) e il rilevamento obbligatorio di dati (art. 7 e 8 OSC) e di
 persone (art. 15a cpv. 1 e 2 OSC) nel registro dello stato civile non sono soggetti a
 emolumenti.
 Fr.
@@ -459,24 +464,22 @@ dei dati concernenti il titolare e i suoi genitori
 40
 10
 
-Allestimento di una copia o di una fotocopia compresa
-l’autenticazione (art. 47 cpv. 2 lett. b OSC):
-– di un foglio nel registro delle famiglie, se non va allestito
-un atto di famiglia
-
-50
-
 2.2
 
 2.3
 
-24
 25
+
+26
 
 6
 
-Nuovo testo giusta il n. II dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3037).
+Allestimento di una copia o di una fotocopia compresa
+l’autenticazione (art. 47 cpv. 2 lett. b OSC):
+
+Nuovo testo giusta il n. II dell’O del 4 giu. 2010 (RU 2010 3037). Aggiornato dal
+n. II dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013, cifra II n. 4.8 ha effetto fino
+al 31 dic. 2013 (RU 2012 6451).
 RS 211.112.2
 
 In materia di stato civile
@@ -485,11 +488,14 @@ In materia di stato civile
 
 Fr.
 
+– di un foglio nel registro delle famiglie, se non va allestito
+un atto di famiglia
 – di un’iscrizione nel registro delle nascite, delle morti o dei
 matrimoni, se non va allestito un atto di nascita, di morte o di
 matrimonio
 – di un’iscrizione nel registro delle legittimazioni o dei riconoscimenti
 
+50
 40
 30
 
@@ -541,14 +547,17 @@ Cognome
 
 4.1
 
-Dichiarazione concernente il cognome resa prima del matrimonio
-senza aver effettuato la procedura preparatoria al matrimonio
-oppure dopo la chiusura di quest’ultima (art. 12 cpv. 1 OSC)
+Dichiarazione concernente il cognome prima della celebrazione
+del matrimonio (art. 12 OSC), fatta al di fuori della procedura
+preparatoria:
+– se la dichiarazione è fatta congiuntamente
+– se la dichiarazione è fatta singolarmente, per dichiarante
 
 75
+60
 
-Dichiarazione concernente il cognome resa dopo lo scioglimento
-giudiziale del matrimonio (art. 13 cpv. 1 OSC)
+Dichiarazione concernente il cognome dopo lo scioglimento del
+matrimonio (art. 13 OSC)
 
 75
 
@@ -563,6 +572,55 @@ cpv. 1 OSC)
 
 4.2
 4.3
+
+4.4
+
+Dichiarazione concernente il cognome prima della registrazione
+dell’unione domestica (art. 12a OSC), fatta al di fuori della
+procedura preliminare:
+7
+
+172.042.110
+
+Tasse e spese riscosse dall'Amministrazione federale
+
+Fr.
+
+– se la dichiarazione è fatta congiuntamente
+– se la dichiarazione è fatta singolarmente, per dichiarante
+
+75
+60
+
+Dichiarazione concernente il cognome dopo lo scioglimento
+dell’unione domestica registrata (art. 13a OSC)
+
+75
+
+Dichiarazione concernente il cognome del figlio, se non è fatta al
+momento della notificazione della nascita (art. 37, 37a OSC)
+
+75
+
+4.7
+
+Dichiarazione concernente il cognome di cui all’art. 14a OSC
+
+75
+
+4.8
+
+Dichiarazione concernente il cognome di cui all’art. 14b OSC:
+– se fatta ai sensi dell’art. 13d tit. fin. CC oppure dell’art. 37a
+della legge federale del 18 giugno 200427 sull’unione domestica registrata di coppie omosessuali (LUD)
+– se la dichiarazione ai sensi dell’art. 13d tit. fin. CC o
+dell’art. 37a LUD è fatta singolarmente, per dichiarante
+
+4.5
+4.6
+
+75
+60
 
 5.
 
@@ -581,14 +639,6 @@ Consenso del rappresentante legale (art. 11 cpv. 4 OSC)
 
 30
 
-7
-
-172.042.110
-
-Tasse e spese riscosse dall'Amministrazione federale
-
-Fr.
-
 6.
 
 Dichiarazione concernente l’adempimento delle condizioni per la
@@ -600,10 +650,9 @@ OSC)
 
 7.
 
-Dichiarazione concernente l’adempimento delle condizioni per la
-costituzione di un’unione domestica registrata (art. 5 cpv. 3 della
-LF del 18 giu. 200426 sull’unione domestica registrata di coppie
-omosessuali, LUD) resa presso un ufficio dello stato civile chiamato a collaborare (art. 75h cpv. 1 OSC)
+Dichiarazione concernente l’adempimento delle condizioni per
+la costituzione di un’unione domestica registrata (art. 5 cpv. 3
+LUD), fatta presso un ufficio dello stato civile chiamato a collaborare (art. 75h cpv. 1 OSC)
 
 75
 
@@ -622,15 +671,33 @@ dell’unione domestica registrata
 
 9.
 
+27
+
+8
+
 Procedura preparatoria del matrimonio e procedura preliminare
 alla costituzione dell’unione domestica registrata
 
+RS 211.231
+
+In materia di stato civile
+
+172.042.110
+
+Fr.
+
 9.1
+
+9.2
+
+9.3
+
+9.4
 
 Esame della domanda di esecuzione della procedura preparatoria
 del matrimonio (art. 63 cpv. 1 OSC), ricevimento delle dichiarazioni concernenti l’adempimento delle condizioni (art. 98 cpv. 3
-CC; art. 65 cpv. 1 OSC) nonché la dichiarazione concernente il
-cognome (art. 12 cpv. 2 e art. 14 cpv. 1 OSC) e comunicazione
+CC; art. 65 cpv. 1 OSC) e della dichiarazione concernente il
+cognome (art. 12 oppure 14 cpv. 1 OSC), nonché comunicazione
 concernente la chiusura della procedura (art. 67 cpv. 2 OSC):
 – se l’ufficio dello stato civile a cui è stata presentata la domanda, riceve ambedue le dichiarazioni concernenti l’adempimento
 delle condizioni
@@ -639,32 +706,11 @@ OSC)
 – se ambedue le dichiarazioni concernenti l’adempimento delle
 condizioni sono presentate assieme ad una domanda scritta
 (art. 69 cpv. 2 OSC)
-
-9.2
-
-26
-
-8
-
-Esame della domanda per l’esecuzione della procedura preliminare alla costituzione dell’unione domestica registrata (art. 75b cpv.
-1 OSC), ricevimento delle dichiarazioni concernenti
-l’adempimento delle condizioni (art. 5 cpv. 3 LUD; art. 75d cpv.
-1 OSC) nonché ricevimento della dichiarazione concernente
-l’assoggettamento del cognome al diritto nazionale (14 cpv. 1
-OSC) e comunicazione concernente la chiusura della procedura
-(art. 75f cpv. 2 OSC):
-RS 211.231
-
-150
-125
-100
-
-In materia di stato civile
-
-172.042.110
-
-Fr.
-
+Esame della domanda per l’esecuzione della procedura preliminare alla costituzione dell’unione domestica registrata (art. 75b
+cpv. 1 OSC), ricevimento delle dichiarazioni concernenti
+l’adempimento delle condizioni (art. 5 cpv. 3 LUD; art. 75d
+cpv. 1 OSC) e della dichiarazione concernente il cognome
+(art. 12a oppure 14 cpv. 1 OSC), nonché comunicazione concernente la chiusura della procedura (art. 75f cpv. 2 OSC):
 – se l’ufficio dello stato civile a cui è stata presentata la domanda, riceve ambedue le dichiarazioni concernenti l’adempimento
 delle condizioni
 – se è stata presentata una soltanto delle due dichiarazioni concernenti l’adempimento delle condizioni (art. 75h cpv. 1 o 2
@@ -672,9 +718,10 @@ OSC)
 – se ambedue le dichiarazioni concernenti l’adempimento delle
 condizioni sono presentate assieme ad una domanda scritta
 (art. 75h cpv. 2 OSC)
-9.3
 
-9.4
+150
+125
+100
 
 150
 125
@@ -714,17 +761,21 @@ Autorizzazione per la costituzione dell’unione domestica
 registrata (art. 75i cpv. 3 OSC)
 
 30
+9
+
+172.042.110
+
+Tasse e spese riscosse dall'Amministrazione federale
+
+Fr.
 
 10.4
+
+11.
 
 Annullamento della celebrazione del matrimonio o della costituzione dell’unione domestica registrata o rinvio della data da parte
 dei fidanzati o dei partner meno di due giorni lavorativi prima
 della data convenuta
-
-100
-
-11.
-
 Celebrazione del matrimonio o costituzione dell’unione domestica registrata (art. 70 cpv. 1 e art. 75i cpv. 1 OSC):
 – emolumento di base
 – supplemento per l’esecuzione basato sull’autorizzazione
@@ -739,21 +790,6 @@ diverso da quello ufficiale
 – supplemento in caso di assenza dei testimoni scelti dai
 fidanzati, per testimone messo a disposizione
 
-75
-
-50
-50
-50
-50
-
-9
-
-172.042.110
-
-Tasse e spese riscosse dall'Amministrazione federale
-
-Fr.
-
 IV.
 
 Modifica dei dati documentati
@@ -765,6 +801,15 @@ Rettificazione, aggiunta, radiazione e nuova documentazione
 responsabilità dell’ufficiale dello stato civile o su ordine
 dell’autorità di vigilanza o del giudice, se dovuti a colpa
 dell’interessato, per mezz’ora
+
+100
+
+75
+
+50
+50
+50
+50
 
 75
 
@@ -779,14 +824,10 @@ un emolumento, per mezz’ora
 
 50
 
-14.
-
 Esame di casi in cui il cognome è o potrebbe essere retto dal
 diritto estero, per mezz’ora e per dossier
 
 75
-
-15.
 
 Esame di documenti esteri, se l’onere di lavoro è superiore a un
 quarto d’ora, per mezz’ora e per dossier
@@ -806,10 +847,25 @@ ufficiale della Svizzera (art. 3 cpv. 4 OSC)
 
 20
 
+18.
+
 Messa a disposizione di un’interprete comprese le istruzioni
 e il conferimento del mandato
 
 20
+
+14.
+15.
+
+10
+
+In materia di stato civile
+
+172.042.110
+
+Fr.
+
+19.
 
 Audizione di una persona o della coppia al fine di accertare fatti
 che indicano che l’interessato manifestamente non intende costituire l’unione coniugale o una comunione di vita, bensì eludere le
@@ -835,38 +891,48 @@ Allestimento di una copia di un documento su richiesta:
 2
 30
 
-18.
-19.
-
 22.
-
-VI.
 
 Allestimento di una copia di un documento di identità ad uso
 amministrativo (p.es. passaporto, carta d’identità, libretto per
 stranieri)
+
+gratuito
+
+23.
+
+Mandato precauzionale (art. 23a OSC):
+– Iscrizione della costituzione di un mandato precauzionale
+e del luogo in cui lo stesso è depositato
+– modifica dell’iscrizione
+– cancellazione dell’iscrizione
+
+75
+75
+75
+
+VI.
+
 Prestazioni fornite in base a una delega di competenza
 dell’autorità cantonale di vigilanza in materia di stato civile
 Gli emolumenti riscossi per le prestazioni fornite in base a una
 delega di competenza dell’autorità cantonale di vigilanza in
 materia di stato civile sono retti dall’allegato 2
 
-10
-
-gratuito
+11
 
 172.042.110
 
-In materia di stato civile
+Tasse e spese riscosse dall'Amministrazione federale
 
-Allegato 227
+Allegato 228
 (art. 4 lett. b)
 
 Prestazioni delle autorità cantonali di vigilanza in materia
 di stato civile
 Il riconoscimento di una decisione o un atto estero concernenti lo stato civile in
-virtù dell’articolo 32 capoverso 1 della legge federale del 18 dicembre 198728 sul
-diritto internazionale privato (LDIP)(art. 45 cpv. 2 n. 4 CC; art. 23 cpv. 1–2 OSC29)
+virtù dell’articolo 32 capoverso 1 della legge federale del 18 dicembre 198729 sul
+diritto internazionale privato (LDIP)(art. 45 cpv. 2 n. 4 CC; art. 23 cpv. 1–2 OSC30)
 e l’ammissione del ricorso interposto contro la decisione di un ufficiale dello stato
 civile (art. 90 cpv. 1 OSC) non sono soggetti a emolumenti.
 Fr.
@@ -939,20 +1005,20 @@ mezz’ora
 7.
 8.
 
-27
 28
 29
+30
+
+12
 
 Nuovo testo giusta il n. II dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 3037).
 RS 291
 RS 211.112.2
 
-11
+In materia di stato civile
 
 172.042.110
-
-Tasse e spese riscosse dall'Amministrazione federale
 
 Fr.
 
@@ -962,12 +1028,13 @@ Prestazioni fornite in rappresentanza dell’ufficio dello stato
 civile
 Gli emolumenti riscossi per le prestazioni fornite in rappresentanza di un ufficio di stato civile sono retti dall’allegato 1.
 
-12
-
-In materia di stato civile
+13
 
 172.042.110
-Allegato 330
+
+Tasse e spese riscosse dall'Amministrazione federale
+
+Allegato 331
 (art. 4 lett. c)
 
 Prestazioni delle rappresentanze svizzere all’estero
@@ -1012,47 +1079,51 @@ II.
 
 Ricevimento di dichiarazioni
 L’emolumento comprende la consulenza e le informazioni concernenti le condizioni e gli effetti giuridici (art. 5 cpv. 1 lett. a
-OSC31)
+OSC32)
 
 3.
 
 Dichiarazioni concernenti il cognome
 
-3.1.
+3.1
 
-Ricevimento, prima del matrimonio, della dichiarazione concernente il cognome, se è ricevuta indipendentemente dalla domanda
-di esecuzione della procedura preparatoria del matrimonio (art. 63
-cpv. 2 OSC) o dalle dichiarazioni concernenti l’adempimento
+Dichiarazione concernente il cognome prima della celebrazione
+del matrimonio, ricevuta indipendentemente dalla domanda di
+esecuzione della procedura preparatoria del matrimonio (art. 63
+cpv. 2 OSC) o dalla dichiarazione concernente l’adempimento
 delle condizioni per la celebrazione del matrimonio (art. 98 cpv. 3
-CC; art. 69 cpv. 2 OSC)
+CC; art. 69 cpv. 2 OSC):
+– se la dichiarazione è fatta congiuntamente
+– se la dichiarazione è fatta singolarmente, per dichiarante
 
 75
+60
 
-Dichiarazione concernente il cognome resa dopo lo scioglimento
-giudiziale del matrimonio (art. 13 cpv. 2 OSC)
+Dichiarazione concernente il cognome dopo lo scioglimento
+del matrimonio (art. 13 OSC)
 
 75
 
 3.2
 
-30
 31
 
-Nuovo testo giusta il n. II dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3037).
+32
+
+14
+
+Nuovo testo giusta il n. II dell’O del 4 giu. 2010 (RU 2010 3037). Aggiornato dal
+n. II dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013, cifra II n. 3.8 ha effetto fino
+al 31 dic. 2013 (RU 2012 6451).
 RS 211.112.2
 
-13
+In materia di stato civile
 
 172.042.110
-
-Tasse e spese riscosse dall'Amministrazione federale
 
 Fr.
 
 3.3
-
-4.
 
 Dichiarazione concernente l’assoggettamento del cognome al
 diritto nazionale, se essa non è trasmessa contemporaneamente
@@ -1061,14 +1132,57 @@ con la decisione o con l’atto estero concernente lo stato civile
 
 75
 
+Dichiarazione concernente il cognome prima della registrazione
+dell’unione domestica, ricevuta indipendentemente dalla domanda di esecuzione della procedura preliminare (art. 75b cpv. 2
+OSC) o della dichiarazione ai sensi dell’art. 75d cpv. 1 OSC:
+– se la dichiarazione è fatta congiuntamente
+– se la dichiarazione è fatta singolarmente, per dichiarante
+
+75
+60
+
+Dichiarazione concernente il cognome dopo lo scioglimento
+dell’unione domestica registrata (art. 13a OSC)
+
+75
+
+Dichiarazione concernente il cognome del figlio, se non è fatta
+al momento della notificazione della nascita (art. 37, 37a OSC)
+
+75
+
+3.7
+
+Dichiarazione concernente il cognome di cui all’art. 14a OSC
+
+75
+
+3.833
+
+Dichiarazione concernente il cognome di cui all’art. 14b OSC
+– se è fatta ai sensi dell’art. 13d tit. fin. CC oppure dell’art. 37a
+LUD34
+– se la dichiarazione ai sensi dell’art. 13d tit. fin. CC oppure
+dell’art. 37a LUD è fatta singolarmente, per dichiarante
+
+75
+60
+
 Dichiarazione concernente il riconoscimento di un figlio (art. 11
 cpv. 6 OSC)
 
 75
 
+3.4
+
+3.5
+3.6
+
+4.
 III.
 
-Procedura preparatoria del matrimonio e procedura preliminare alla costituzione dell’unione domestica registrata
+Procedura preparatoria del matrimonio e procedura
+preliminare alla costituzione dell’unione domestica registrata
 
 5.
 
@@ -1076,14 +1190,30 @@ Celebrazione del matrimonio o costituzione dell’unione domestica registrata pr
 
 5.1
 
-Ricevimento della domanda di esecuzione della procedura preparatoria del matrimonio presentata singolarmente o congiuntamente dai fidanzati (art. 63 cpv. 2 OSC), ricevimento della dichiarazione concernente l’adempimento delle condizioni per la
-celebrazione del matrimonio (art. 98 cpv. 3 CC; art. 69 cpv. 2
-OSC) nonché ricevimento della dichiarazione concernente il
-cognome resa prima del matrimonio (art. 12 cpv. 2 OSC) oppure
-l’assoggettamento del cognome al diritto nazionale (art. 14 cpv. 2
-OSC)
+Ricevimento della domanda di esecuzione della procedura
+preparatoria del matrimonio presentata singolarmente o congiuntamente dai fidanzati (art. 63 cpv. 2 OSC), ricevimento della
+dichiarazione concernente l’adempimento delle condizioni per
+la celebrazione del matrimonio (art. 98 cpv. 3 CC; art. 69 cpv. 2
+OSC), nonché ricevimento della dichiarazione concernente il
+cognome prima della celebrazione del matrimonio (art. 12 OSC)
+oppure dell’assoggettamento del cognome al diritto nazionale
+(art. 14 cpv. 2 OSC)
+
+33
+34
 
 150
+
+Con effetto fino al 31 dic. 2013.
+RS 211.231
+
+15
+
+172.042.110
+
+Tasse e spese riscosse dall'Amministrazione federale
+
+Fr.
 
 5.2
 
@@ -1091,7 +1221,10 @@ Ricevimento della domanda per la procedura preliminare alla
 costituzione dell’unione domestica registrata presentata singolarmente o congiuntamente dai partner (art. 75b cpv. 2 OSC),
 ricevimento della dichiarazione concernente l’adempimento delle
 condizioni per la costituzione dell’unione domestica registrata
-(art. 5 cpv. 3 LUD32; art. 75h cpv. 2 OSC), nonché l’assoggettamento del cognome al diritto nazionale (art. 14 cpv. 2 OSC)
+(art. 5 cpv. 3 LUD; art. 75h cpv. 2 OSC), nonché ricevimento
+della dichiarazione concernente il cognome prima della registrazione dell’unione domestica (art. 12a OSC) oppure
+dell’assoggettamento del cognome al diritto nazionale (art. 14
+cpv. 2 OSC)
 
 150
 
@@ -1119,18 +1252,6 @@ Traduzione e autenticazione di documenti esteri nonché autenticazione di traduz
 75
 
 6.2
-
-32
-
-14
-
-RS 211.231
-
-In materia di stato civile
-
-172.042.110
-
-Fr.
 
 IV.
 
@@ -1161,21 +1282,20 @@ diritto, per mezz’ora
 
 75
 
-9.
-
 Trasmissione di una domanda di informazioni sulle generalità
 dei genitori biologici (art. 268c CC) nonché cooperazione negli
 accertamenti necessari, per mezz’ora
 
 75
 
-15
+9.
+
+16
+
+In materia di stato civile
 
 172.042.110
-
-Tasse e spese riscosse dall'Amministrazione federale
-
-Allegato 433
+Allegato 435
 (art. 4 lett. d)
 
 Prestazioni dell’Ufficio federale dello stato civile
@@ -1241,7 +1361,7 @@ Disbrigo della domanda d’informazioni
 
 4.1
 
-Informazioni sulle generalità del donatore di sperma conformemente all’articolo 27 della legge federale del 18 dicembre 199834
+Informazioni sulle generalità del donatore di sperma conformemente all’articolo 27 della legge federale del 18 dicembre 199836
 concernente la procreazione con assistenza medica,
 per mezz’ora
 
@@ -1269,11 +1389,17 @@ Diffida scritta all’assoggettato alla scadenza del termine di pagamento (al pi
 
 6.
 
-33
-34
-
-16
+35
+36
 
 Nuovo testo giusta il n. II dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 3037).
 RS 810.11
+
+17
+
+172.042.110
+
+18
+
+Tasse e spese riscosse dall'Amministrazione federale
