@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "251.300"
 title: "Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/5793/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/5794/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1525"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zur Schweizerischen
 Jugendstrafprozessordnung (EG JStPO)
-Vom 16. März 2010 (Stand 1. Januar 2011)
+Vom 16. März 2010 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 78 Abs. 1 der Kantonsverfassung,
@@ -23,23 +23,14 @@ beschliesst:
 § 1
 Gegenstand
 1
-Dieses Gesetz regelt insbesondere Wahl, Zusammensetzung, Organisation,
-Aufsicht und Befugnisse der Jugendstrafbehörden. Vorbehalten sind Bestimmungen
+Dieses Gesetz regelt insbesondere Wahl, Zusammensetzung, Organisation, Aufsicht und Befugnisse der Jugendstrafbehörden. Vorbehalten sind Bestimmungen
 anderer kantonaler Erlasse.
 2
-Die
-Bestimmungen
-des
-Einführungsgesetzes
-zur
-Schweizerischen
-Strafprozessordnung (EG StPO) vom 16. März 2010 1) gelten sinngemäss, wenn
-dieses Gesetz keine abweichenden Bestimmungen enthält.
+Die Bestimmungen des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010 1) gelten sinngemäss, wenn dieses Gesetz keine
+abweichenden Bestimmungen enthält.
 3
 Die Bestimmungen der Schweizerischen Jugendstrafprozessordnung (JStPO) vom
-20. März 2009 2) und dieses Gesetzes gelten auch für die Verfolgung und die
-Beurteilung kantonaler Straftatbestände. Vorbehalten bleiben die besonderen
-Bestimmungen im kantonalen Ordnungsbussenverfahren und Steuerstrafverfahren.
+20. März 2009 2) und dieses Gesetzes gelten auch für die Verfolgung und die Beurteilung kantonaler Straftatbestände. Vorbehalten bleiben die besonderen Bestimmungen im kantonalen Ordnungsbussenverfahren und Steuerstrafverfahren.
 
 1)
 2)
@@ -47,6 +38,7 @@ Bestimmungen im kantonalen Ordnungsbussenverfahren und Steuerstrafverfahren.
 SAR 251.200
 SR 312.1
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2010/5-4
 
 1
@@ -57,8 +49,7 @@ AGS 2010/5-4
 § 2
 Polizei
 1
-Die strafprozessualen Aufgaben der Polizei werden von der Kantonspolizei
-wahrgenommen.
+Die strafprozessualen Aufgaben der Polizei werden von der Kantonspolizei wahrgenommen.
 2
 Sie kann nach den Bestimmungen der Polizeigesetzgebung zur Erfüllung ihrer
 Aufgaben die Polizeikorps der Gemeinden beiziehen.
@@ -70,8 +61,7 @@ Die Jugendanwaltschaft amtet als Untersuchungsbehörde.
 
 § 4
 Leitung
-Der Jugendanwaltschaft steht eine leitende Jugendanwältin oder ein leitender
-Jugendanwalt vor.
+Der Jugendanwaltschaft steht eine leitende Jugendanwältin oder ein leitender Jugendanwalt vor.
 2
 Der Grosse Rat wählt auf Antrag des Regierungsrats die Leitung.
 3
@@ -80,34 +70,25 @@ oder dem Master abgeschlossen hat und mindestens fünf Jahre in Strafverfolgung,
 Verwaltung, Rechtsprechung oder Advokatur tätig gewesen ist.
 4
 Die Leitung beaufsichtigt die Jugendanwaltschaft und sorgt für die einheitliche
-Gesetzesanwendung
-sowie
-die
-sachgerechte
-Aufgabenerfüllung
-der
-Jugendanwaltschaft.
+Gesetzesanwendung sowie die sachgerechte Aufgabenerfüllung der Jugendanwaltschaft.
 5
 Der Leitung obliegen neben den ordentlichen Tätigkeiten einer Jugendanwältin
 oder eines Jugendanwalts die Besorgung der nicht fallbezogenen Geschäfte, die
 Geschäftszuteilung und die Geschäftskontrolle.
 6
-Sie erlässt in Absprache mit der Leitung der Oberstaatsanwaltschaft generelle
-Weisungen für die Zusammenarbeit mit der Polizei.
+Sie erlässt in Absprache mit der Leitung der Oberstaatsanwaltschaft generelle Weisungen für die Zusammenarbeit mit der Polizei.
 7
 Sie ist Meldebehörde gemäss Art. 13 Abs. 3 der interkantonalen Vereinbarung über
-die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von
-Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009 1). Die Meldungen
-erfolgen an die für die Koordination zuständige Person bei der Kantonspolizei.
+die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009 1). Die Meldungen erfolgen
+an die für die Koordination zuständige Person bei der Kantonspolizei.
 1
 
 § 5
 Jugendanwältinnen und Jugendanwälte
+1
 Der Regierungsrat stellt die Jugendanwältinnen und Jugendanwälte an.
 2
-Angestellt werden kann, wer über ein mit dem Lizentiat oder dem Master
-abgeschlossenes juristisches Studium verfügt und stimmberechtigt ist.
-1
+Angestellt werden kann, wer über ein mit dem Lizentiat oder dem Master abgeschlossenes juristisches Studium verfügt und stimmberechtigt ist.
 
 1)
 
@@ -133,74 +114,56 @@ an.
 § 7
 Zwangsmassnahmengericht
 1
-Das Zwangsmassnahmengericht setzt sich aus den Bezirksgerichtspräsidentinnen
-und Bezirksgerichtspräsidenten zusammen. Sie entscheiden als Einzelrichterin und
-Einzelrichter im ganzen Kanton.
+…*
 2
-Das Zwangsmassnahmengericht ist zuständig für die Verlängerung der
-Löschungsfrist gemäss Art. 13 Abs. 1 lit. b des ViCLAS-Konkordats.
+Das Zwangsmassnahmengericht ist zuständig für die Verlängerung der Löschungsfrist gemäss Art. 13 Abs. 1 lit. b des ViCLAS-Konkordats.
 § 8
 Jugendgericht
-1
 Das Jugendgericht entscheidet als erstinstanzliches Gericht.
 2
-Es setzt sich aus der Präsidentin oder dem Präsidenten des Bezirksgerichts als
-Vorsitzende oder Vorsitzender sowie zwei geeigneten Personen als Richterinnen
-oder Richter zusammen.
+…*
 3
-Das Bezirksgericht wählt die Richterinnen und Richter sowie zwei
-Ersatzrichterinnen oder Ersatzrichter für eine ordentliche Amtsperiode.
-§ 9
-Obergericht
-Das
-Obergericht
-ist
-Beschwerdeinstanz
-und
-Berufungsgericht
-Jugendstrafsachen.
-2
-Es bildet dafür eine Beschwerdekammer und eine Berufungskammer.
+…*
 1
 
-in
+§ 9
+Obergericht
+Das Obergericht ist Beschwerdeinstanz und Berufungsgericht in Jugendstrafsachen.
+2
+…*
+1
 
 2.3. Aufsichtsbehörde
 § 10
 Grundsatz
 1
 Der Regierungsrat beaufsichtigt die Jugendstrafverfolgungsbehörden.
-
-3
-
-251.300
 § 11
 Jugendanwaltschaft
-1
-Die Aufsicht des Regierungsrats über die Jugendanwaltschaft umfasst
-insbesondere folgende Aufgaben:
+Die Aufsicht des Regierungsrats über die Jugendanwaltschaft umfasst insbesondere folgende Aufgaben:
 a)
-Erlass administrativer Weisungen betreffend die Amtsführung der
-Jugendanwaltschaft,
+Erlass administrativer Weisungen betreffend die Amtsführung der Jugendanwaltschaft,
 b)
 Vorgaben betreffend Schwerpunkte der Tätigkeiten der Jugendanwaltschaft,
 c)
 Kontrolle des Geschäftsgangs,
+1
+
+3
+
+251.300
 d)
-Entgegennahme des Jahresberichts,
 e)
-Behandeln von Aufsichtsbeschwerden betreffend die Amtsführung,
 f)
+
+Entgegennahme des Jahresberichts,
+Behandeln von Aufsichtsbeschwerden betreffend die Amtsführung,
 Durchführung von Disziplinarverfahren gegen die Jugendanwältinnen und
 Jugendanwälte.
 2
-Für die Behandlung von Aufsichtsbeschwerden und die Durchführung von
-Disziplinarverfahren kann der Regierungsrat Einsicht in die Verfahrensakten
-nehmen.
+Für die Behandlung von Aufsichtsbeschwerden und die Durchführung von Disziplinarverfahren kann der Regierungsrat Einsicht in die Verfahrensakten nehmen.
 3
-Er kann eine in der Strafrechtspflege erfahrene Person mit der Instruktion des
-Aufsichtsbeschwerdeverfahrens oder des Disziplinarverfahrens beauftragen. Diese
-erstattet dem Regierungsrat Bericht und gibt eine Empfehlung ab.
+Er kann eine in der Strafrechtspflege erfahrene Person mit der Instruktion des Aufsichtsbeschwerdeverfahrens oder des Disziplinarverfahrens beauftragen. Diese erstattet dem Regierungsrat Bericht und gibt eine Empfehlung ab.
 4
 Anordnungen oder Weisungen betreffend die Führung einzelner Strafverfahren
 sind unzulässig.
@@ -225,40 +188,29 @@ an sie gerichteten Vorhaltungen informiert werden.
 Information an Zivilbehörden
 1
 Wird gegen eine Jugendliche oder einen Jugendlichen ein Strafverfahren wegen
-Verbrechen oder Vergehen eingeleitet, informiert die Jugendanwaltschaft die
-zuständigen Zivilbehörden, wenn ein hinreichender Tatverdacht vorliegt. Die
-Zivilbehörden sind über Verfahrenseröffnung, ambulante oder stationäre
-Abklärungen, Anordnung vorsorglicher Schutzmassnahmen und sämtliche
-verfahrensabschliessende Entscheide in Kenntnis zu setzen.
+Verbrechen oder Vergehen eingeleitet, informiert die Jugendanwaltschaft die zuständigen Zivilbehörden, wenn ein hinreichender Tatverdacht vorliegt. Die Zivilbehörden sind über Verfahrenseröffnung, ambulante oder stationäre Abklärungen,
+Anordnung vorsorglicher Schutzmassnahmen und sämtliche verfahrensabschliessende Entscheide in Kenntnis zu setzen.
+2
+Erscheinen zivilrechtliche Schutzmassnahmen geboten, beantragen die Untersuchungsbehörden und die Gerichtsbehörden den zuständigen Behörden deren Anordnung beziehungsweise die Änderung oder Aufhebung bestehender Schutzmassnahmen. Aus wichtigen Gründen können die Zivilbehörden auch mit der Anordnung
+strafrechtlicher Schutzmassnahmen beauftragt werden.
+3
+Den Zivilbehörden wird Einsicht in die Akten gewährt, soweit es zu ihrer Aufgabenerfüllung notwendig ist.
 
 4
 
 251.300
-2
-
-Erscheinen zivilrechtliche Schutzmassnahmen geboten, beantragen die
-Untersuchungsbehörden und die Gerichtsbehörden den zuständigen Behörden deren
-Anordnung beziehungsweise die Änderung oder Aufhebung bestehender
-Schutzmassnahmen. Aus wichtigen Gründen können die Zivilbehörden auch mit der
-Anordnung strafrechtlicher Schutzmassnahmen beauftragt werden.
-3
-Den Zivilbehörden wird Einsicht in die Akten gewährt, soweit es zu ihrer
-Aufgabenerfüllung notwendig ist.
 § 15
 Information an Schulbehörden
+1
 Wird gegen eine Schülerin oder einen Schüler ein Jugendstrafverfahren wegen
-Verbrechen oder Vergehen eingeleitet, informiert die Jugendanwaltschaft die
-zuständige Schulleitung, wenn ein hinreichender Tatverdacht vorliegt. Die
-Schulleitung ist über Verfahrenseröffnung, ambulante oder stationäre Abklärungen,
-Anordnung vorsorglicher Schutzmassnahmen und sämtliche verfahrensabschliessende Entscheide in Kenntnis zu setzen.
+Verbrechen oder Vergehen eingeleitet, informiert die Jugendanwaltschaft die zuständige Schulleitung, wenn ein hinreichender Tatverdacht vorliegt. Die Schulleitung ist über Verfahrenseröffnung, ambulante oder stationäre Abklärungen, Anordnung vorsorglicher Schutzmassnahmen und sämtliche verfahrensabschliessende
+Entscheide in Kenntnis zu setzen.
 2
 Die Schulleitung bestimmt aufgrund der Umstände des Einzelfalls, in welchem
 Umfang die ihr bekannt gegebenen Daten an Lehrpersonen weiterzugeben sind.
 3
 Der Regierungsrat regelt die Einzelheiten zu Aufbewahrung und Vernichtung der
 Daten durch Verordnung.
-1
-
 § 16
 Information an weitere Behörden
 Weitere Behörden können auf Verlangen oder von Amtes wegen über das Ergebnis
@@ -278,39 +230,34 @@ Regel sechs Monate und kann auf begründeten Antrag der beauftragten Organisatio
 oder Person hin auf längstens zwei Jahre verlängert werden.
 3
 Die mit der Mediation beauftragte Organisation oder Person erstattet regelmässig
-schriftlich Bericht über ihre Bemühungen. Sie übermittelt der auftraggebenden
-Behörde das Ergebnis der Mediation in einem Protokoll zusammen mit der Kopie
-der allenfalls getroffenen Vereinbarung.
+schriftlich Bericht über ihre Bemühungen. Sie übermittelt der auftraggebenden Behörde das Ergebnis der Mediation in einem Protokoll zusammen mit der Kopie der
+allenfalls getroffenen Vereinbarung.
 4
-Nimmt die oder der Jugendliche unentschuldigt nicht an den Gesprächen teil,
-verweigert sie oder er trotz Mahnung auf andere Weise die Mitarbeit oder begeht sie
+Nimmt die oder der Jugendliche unentschuldigt nicht an den Gesprächen teil, verweigert sie oder er trotz Mahnung auf andere Weise die Mitarbeit oder begeht sie
 oder er während der Dauer der Mediation weitere Straftaten, wird die Mediation
 abgebrochen und das Strafverfahren fortgesetzt. Die mit der Mediation beauftragte
 Organisation oder Person orientiert die auftraggebende Behörde unverzüglich über
 die Verweigerung der Mitarbeit.
 5
-
-251.300
-5
-
-Die Mediation ist gelungen, sobald die zustande gekommene Vereinbarung
-vollständig erfüllt worden ist.
+Die Mediation ist gelungen, sobald die zustande gekommene Vereinbarung vollständig erfüllt worden ist.
 6
 Keine der beteiligten Personen kann sich im späteren Straf- oder Zivilverfahren auf
 Äusserungen berufen, die vor der Mediatorin oder dem Mediator gemacht worden
 sind, wie auch immer die Mediation ausgegangen ist.
 
+5
+
+251.300
 4. Vollzug
 § 18
 
 Disziplinierung in der Unterbringung, Untersuchungs- oder Sicherheitshaft
 und im Freiheitsentzug
 1
-Schuldhafte Pflichtverletzungen von Jugendlichen, die zum Vollzug der
-Unterbringung, der Untersuchungshaft oder der Sicherheitshaft oder des
-Freiheitsentzugs in eine Einrichtung oder Anstalt eingewiesen worden sind, werden
-mit bis zu sieben Tagen Arrest oder anderen durch Verordnung festgelegten
-Disziplinarstrafen oder Disziplinarmassnahmen geahndet.
+Schuldhafte Pflichtverletzungen von Jugendlichen, die zum Vollzug der Unterbringung, der Untersuchungshaft oder der Sicherheitshaft oder des Freiheitsentzugs
+in eine Einrichtung oder Anstalt eingewiesen worden sind, werden mit bis zu sieben
+Tagen Arrest oder anderen durch Verordnung festgelegten Disziplinarstrafen oder
+Disziplinarmassnahmen geahndet.
 2
 Arrest darf nur von der Leitung der Einrichtung oder Anstalt angeordnet werden.
 Die Anordnung anderer Disziplinarstrafen oder Disziplinarmassnahmen kann an
@@ -321,8 +268,7 @@ andere Mitarbeitende der Einrichtung oder Anstalt delegiert werden.
 Publikation und Inkrafttreten
 1
 Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise
-nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der
-Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 Aarau, 16. März 2010
 
@@ -334,8 +280,79 @@ SCHMID
 Datum der Veröffentlichung: 26. April 2010
 Ablauf der Referendumgsfrist: 26. Juli 2010
 Inkrafttreten: 1. Januar 2011 1)
+
 1)
 
 6
 
 RRB vom 23. Juni 2010
+
+251.300
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+§ 7 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 9 Abs. 2
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+AGS Fundstelle
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+
+7
+
+251.300
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 7 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 9 Abs. 2
+
+8
+
+Beschluss
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+AGS Fundstelle
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
