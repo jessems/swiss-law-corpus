@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931"
 title: "Bundesgesetz vom 8. Oktober 1982 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)"
 short: "LVG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/931_931_931/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-931_931_931-20110101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/931_931_931/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-931_931_931-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 531
 
 (Landesversorgungsgesetz, LVG)
-vom 8. Oktober 1982 (Stand am 1. Januar 2011)
+vom 8. Oktober 1982 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 3 Buchstabe e und 32 der Bundesverfassung1,2
@@ -232,13 +232,10 @@ Garantiefonds und ähnliche Einrichtungen
 sich an der Äufnung von Garantiefonds und ähnlichen Einrichtungen ihres Wirtschaftszweiges zur Deckung der Lagerkosten und des Preisverlustes auf den Pflichtlagern beteiligen müssen.
 2 Schaffung, Änderung und Aufhebung solcher Einrichtungen bedürfen der Geneh-
 
-migung des Eidgenössischen Volkswirtschaftsdepartements (EVD). Werden von den
-betreffenden Wirtschaftszweigen zur Durchführung Körperschaften gegründet oder
-herangezogen, so bedürfen auch deren Statuten der Genehmigung des EVD.13
-3 Wenn die öffentlichen Interessen es erfordern, dürfen die Statuten von den Vor-
+migung des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung
+(WBF). Werden von den betreffenden Wirtschaftszweigen zur Durchführung Körperschaften gegründet oder herangezogen, so bedürfen auch deren Statuten der
+Genehmigung des WBF.13
 
-schriften des Privatrechts über Erwerb und Verlust der Mitgliedschaft sowie über die
-Beschaffung und Verwendung der Mittel abweichen.
 8
 9
 10
@@ -258,20 +255,24 @@ Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
 (AS 2001 1439; BBl 1999 9261).
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
 (AS 2001 1439; BBl 1999 9261).
-Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439; BBl 1999 9261).
+Fassung gemäss Ziff. I 15 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
+Kraft seit 1. Jan. 2013 (AS 2012 3655).
 
 Landesversorgungsgesetz
 
-Art. 10a14
-
 531
+
+3 Wenn die öffentlichen Interessen es erfordern, dürfen die Statuten von den Vor-
+
+schriften des Privatrechts über Erwerb und Verlust der Mitgliedschaft sowie über die
+Beschaffung und Verwendung der Mittel abweichen.
+Art. 10a14
 
 Einhaltung internationaler Verpflichtungen
 
 1 Der Bundesrat kann zur Einhaltung internationaler Verpflichtungen die maximal
 
-zulässige Höhe der Beiträge an Garantiefonds und ähnliche Einrichtungen vorschreiben. Er kann diese Kompetenz dem EVD übertragen.
+zulässige Höhe der Beiträge an Garantiefonds und ähnliche Einrichtungen vorschreiben. Er kann diese Kompetenz dem WBF15 übertragen.
 2 Wird die maximal zulässige Höhe der Garantiefondsbeiträge aufgrund internatio-
 
 naler Abkommen reduziert, so erfolgt der Abbau dieser Beiträge im selben Verhältnis wie die Zölle. In begründeten Fällen kann von dieser Regel abgewichen werden.
@@ -285,7 +286,7 @@ Bankdarlehen; er kann auch auf andere Weise die Kreditbeschaffung zu niedrigem
 Zins ermöglichen.
 2 Der Bundesrat regelt die Deckung unversicherbarer Risiken.
 
-Art. 11a15
+Art. 11a16
 
 Übernahme von Kosten der Pflichtlagerhaltung durch den Bund
 
@@ -307,28 +308,20 @@ Pflichtlager und allfällige Ersatzansprüche als Sicherheiten.
 chen Pflichtlagern und Ersatzansprüchen bleiben unwirksam, soweit dem Bund ein
 allfälliges Aussonderungs- oder Pfandrecht (Art. 13 und 14) zusteht. Ausgenommen
 bleibt nur das Retentionsrecht der Besitzer von Lagerräumen für Forderungen nach
-Artikel 485 des Obligationenrechts16.
-Art. 13
+Artikel 485 des Obligationenrechts17.
 
-Aussonderungsrecht des Bundes
-
-1 Wird der Konkurs über den Eigentümer eines Lagers eröffnet oder nach den Arti-
-
-keln 72517, 764, 817 oder 903 des Obligationenrechts18 aufgehoben, oder wird dem
-Eigentümer eine Nachlass- oder Notstundung bewilligt, so gehen das Eigentum am
-Pflichtlager und allfällige Ersatzansprüche des Eigentümers unmittelbar auf den
 14
 15
+
 16
 17
-18
 
 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
 (AS 1995 1794; BBl 1994 IV 950).
+Ausdruck gemäss Ziff. I 15 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
 (AS 2001 1439; BBl 1999 9261).
-SR 220
-Heute: Art. 725a.
 SR 220
 
 5
@@ -337,6 +330,15 @@ SR 220
 
 Wirtschaftliche Verteidigung
 
+Art. 13
+
+Aussonderungsrecht des Bundes
+
+1 Wird der Konkurs über den Eigentümer eines Lagers eröffnet oder nach den Arti-
+
+keln 72518, 764, 817 oder 903 des Obligationenrechts19 aufgehoben, oder wird dem
+Eigentümer eine Nachlass- oder Notstundung bewilligt, so gehen das Eigentum am
+Pflichtlager und allfällige Ersatzansprüche des Eigentümers unmittelbar auf den
 Bund über, sofern dieser die vertraglichen Verpflichtungen des bisherigen Eigentümers aus dem Bankdarlehen übernimmt.
 2 Übersteigt der Wert des Pflichtlagers oder der Ersatzansprüche – im Zeitpunkt der
 
@@ -371,9 +373,24 @@ Anfechtungsklagen
 
 Soweit die Forderungen des Bundes durch das Aussonderungs- und Pfandrecht
 nicht voll gedeckt werden, stehen Ansprüche auf Anfechtung von Verfügungen
-(Art. 285 ff. des BG vom 11. April 188919 über Schuldbetreibung und Konkurs)
+(Art. 285 ff. des BG vom 11. April 188920 über Schuldbetreibung und Konkurs)
 ausschliesslich ihm zu. Diese Anfechtungsklage verjährt nach zehn Jahren.
+
+18
+19
+20
+
+6
+
+Heute: Art. 725a.
+SR 220
+SR 281.1
+
+Landesversorgungsgesetz
+
 Art. 16
+
+531
 
 Steuern und andere öffentliche Abgaben
 
@@ -384,24 +401,12 @@ Einzelheiten und koordiniert diese mit den Kantonen für die direkten Steuern de
 Kantone.
 2 Pflichtlagerverträge unterliegen keinen Stempel- oder ähnlichen Abgaben.
 
-19
-
-6
-
-SR 281.1
-
-Landesversorgungsgesetz
-
 Art. 17
-
-531
 
 Lagerraum
 
 Lassen sich Grundstücke zum Bau von Lagerraum oder Anlagen für Pflichtlagerwaren oder von benötigtem Lagerraum und Anlagen selbst nicht zu angemessenen
-Bedingungen und auf gütlichem Wege beschaffen, so steht dem Eidgenössischen
-Volkswirtschaftsdepartement das Enteignungsrecht nach dem Enteignungsgesetz vom
-20. Juni 193020 zu.
+Bedingungen und auf gütlichem Wege beschaffen, so steht dem WBF das Enteignungsrecht nach dem Enteignungsgesetz vom 20. Juni 193021 zu.
 
 3. Abschnitt: Vorratshaltung des Bundes
 Art. 18
@@ -432,22 +437,22 @@ Art. 20
 Wasserversorgung
 
 Der Bundesrat kann Vorschriften über die Sicherstellung der Versorgung mit Trinkwasser in Notlagen erlassen.
-Art. 21
 
-Studien und Versuche
-
-Der Bundesrat kann durch Finanzhilfen oder andere geeignete Mittel Studien und
-Versuche sowie andere Vorbereitungsmassnahmen im Interesse der Landesversorgung fördern.
-
-20
+21
 
 SR 711
 
 7
 
 531
+Art. 21
 
 Wirtschaftliche Verteidigung
+
+Studien und Versuche
+
+Der Bundesrat kann durch Finanzhilfen oder andere geeignete Mittel Studien und
+Versuche sowie andere Vorbereitungsmassnahmen im Interesse der Landesversorgung fördern.
 
 5. Abschnitt: Transporte und andere Dienstleistungen
 Art. 22
@@ -470,6 +475,9 @@ Massnahmen
 die Versorgung mit lebenswichtigen Gütern oder Dienstleistungen infolge
 zunehmender kriegerischer oder machtpolitischer Bedrohung erheblich gefährdet
 oder gestört, kann der Bundesrat Massnahmen treffen:
+
+8
+
 a.
 
 zur Steigerung und Anpassung der inländischen Produktion in der Landwirtschaft (wie Durchführung von Ausbau- und Nutzungsprogrammen, Einführung der Anbau- und der Ablieferungspflicht) und in der Energiewirtschaft
@@ -502,6 +510,10 @@ g.
 
 zur angemessenen Verteilung von Gütern (wie Zuweisung, Kontingentierung, Rationierung, Sperre, Verhütung des Aufkaufs);
 
+Landesversorgungsgesetz
+
+531
+
 h.
 
 zur Verminderung des Verbrauchs;
@@ -516,13 +528,7 @@ oder die Stilllegung von Transportmitteln).
 
 2 Der Bundesrat regelt insbesondere die Verwendung der Pflichtlager.
 
-8
-
-Landesversorgungsgesetz
-
 Art. 24
-
-531
 
 Preise
 
@@ -560,7 +566,14 @@ Finanzhilfen darf er erst gewähren, wenn sich die Förderung nicht anders verwi
 2 Der Bund kann die wirtschaftliche Selbsthilfe von Organisationen und Wirtschafts-
 
 zweigen unterstützen.
-Art. 2721
+
+9
+
+531
+
+Wirtschaftliche Verteidigung
+
+Art. 2722
 
 Verwendung von Pflichtlagern
 
@@ -573,18 +586,7 @@ Weitere Massnahmen
 
 Förderungsmassnahmen des Bundes nicht aus, kann der Bundesrat wenn nötig und
 bis zur Behebung schwerer Mangellagen für bestimmte lebenswichtige Güter Vorschriften erlassen über:
-21
-
-Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439; BBl 1999 9261).
-
-9
-
-531
-
-Wirtschaftliche Verteidigung
-
-a.22 die Freigabe von Pflichtlagern;
+a.23 die Freigabe von Pflichtlagern;
 b.
 
 die Mengen für die Erzeugung, die Verarbeitung, die Verteilung und den
@@ -620,7 +622,7 @@ für die betreffenden Güter und Dienstleistungen die Überwachung der Preise an
 4 Der Bundesrat kann zur Behebung von Mangellagen vorsorglich bereits im Rah-
 
 men der ständigen Bereitschaft die Kompetenz zur Freigabe von Pflichtlagern dem
-EVD übertragen.23
+WBF übertragen.24
 Art. 29
 
 Massnahmen des Bundes
@@ -633,6 +635,22 @@ Verbot von Preisausgleichsmassnahmen
 
 Massnahmen unter dem 3. Titel dieses Gesetzes dürfen nicht zum Ausgleich von
 Preisschwankungen dienen, solange das Angebot mengenmässig ausreichend ist.
+22
+23
+24
+
+10
+
+Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
+(AS 2001 1439; BBl 1999 9261).
+Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
+(AS 2001 1439; BBl 1999 9261).
+Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
+(AS 2001 1439; BBl 1999 9261).
+
+Landesversorgungsgesetz
+
+531
 
 4. Titel: Verwaltungsmassnahmen und Konventionalstrafen
 Art. 31
@@ -642,22 +660,7 @@ Entzug von nicht vermögensrechtlichen Vorteilen
 Werden Behörden durch unrichtige Angaben oder Unterdrückung von Tatsachen
 irregeführt oder wird eine solche Irreführung versucht, so können nicht vermögensrechtliche Vorteile, die sich aus Massnahmen dieses Gesetzes ergeben, entzogen
 werden.
-
-22
-23
-
-10
-
-Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439; BBl 1999 9261).
-Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439; BBl 1999 9261).
-
-Landesversorgungsgesetz
-
 Art. 32
-
-531
 
 Rückforderung und Verfall unrechtmässig gewährter oder erlangter
 Waren und Vermögensvorteile zugunsten des Bundes
@@ -682,9 +685,9 @@ Besondere Verwaltungsmassnahmen
 
 Die zuständigen Organe des Bundes können vorsorgliche Beschlagnahmen anordnen, Bewilligungen entziehen oder verweigern, Abgabe- und Bezugsbeschränkungen
 und Zuteilungskürzungen auferlegen sowie Ersatzvornahmen treffen, wenn Bestimmungen dieses Gesetzes, der ausführenden Verordnungen oder Verfügungen in den
-folgenden Bereichen verletzt werden:24
+folgenden Bereichen verletzt werden:25
 
-24
+25
 
 a.
 
@@ -705,6 +708,15 @@ Verarbeitung;
 e.
 
 Verteilung;
+
+Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
+(AS 2001 1439; BBl 1999 9261).
+
+11
+
+531
+
+Wirtschaftliche Verteidigung
 
 f.
 
@@ -730,15 +742,6 @@ l.
 
 Dienstleistungen.
 
-Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439; BBl 1999 9261).
-
-11
-
-531
-
-Wirtschaftliche Verteidigung
-
 Art. 34
 
 Konventionalstrafen
@@ -747,7 +750,7 @@ Konventionalstrafen
 2 Die zuständigen Organe des Bundes bestimmen im Einzelfall die Höhe der im ver-
 
 traglich vereinbarten Rahmen einzufordernden Konventionalstrafe. Wird die Konventionalstrafe grundsätzlich nicht anerkannt oder der Höhe nach bestritten, so rufen
-die zuständigen Organe des Bundes das Bundesverwaltungsgericht an.25
+die zuständigen Organe des Bundes das Bundesverwaltungsgericht an.26
 3 Die Verhängung einer Konventionalstrafe entbindet nicht von der Vertragserfül-
 
 lung.
@@ -780,7 +783,19 @@ solange der Pflichtige in der Schweiz rechtlich nicht belangt werden kann.
 
 der Geschädigte von der Einziehung der unrechtmässig erlangten Waren oder Vermögensvorteile durch den Bund Kenntnis erhalten hat, spätestens jedoch fünf Jahre
 nach der Einziehung.
+
+26
+
+12
+
+Fassung des Satzes gemäss Anhang Ziff. 48 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+
+Landesversorgungsgesetz
+
 Art. 37
+
+531
 
 Verhältnis zur Strafverfolgung
 
@@ -792,19 +807,7 @@ Konventionalstrafen bleibt die Strafverfolgung vorbehalten.
 2 In den von den zuständigen Organen zu erstattenden Amtsklagen (Art. 50 Abs. 2)
 
 sind die bereits getroffenen Verwaltungsmassnahmen sowie die verhängten Konventionalstrafen zu erwähnen.
-
-25
-
-12
-
-Fassung des Satzes gemäss Anhang Ziff. 48 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-
-Landesversorgungsgesetz
-
-Art. 37a26
-
-531
+Art. 37a27
 
 Einsprache
 
@@ -812,7 +815,7 @@ Für Verfügungen, die das Bundesamt für wirtschaftliche Landesversorgung (Bund
 kann der Bundesrat ein Einspracheverfahren vorsehen.
 
 5. Titel: Rechtsschutz
-Art. 3827
+Art. 3828
 
 Beschwerde
 
@@ -825,11 +828,11 @@ gericht Beschwerde geführt werden.
 3 Im Übrigen richtet sich das Beschwerdeverfahren nach den allgemeinen Bestim-
 
 mungen über die Bundesrechtspflege.
-Art. 3928
+Art. 3929
 
 Pflichtlagerstreitigkeiten
 
-Das Bundesverwaltungsgericht entscheidet auf Klage Streitigkeiten zwischen:29
+Das Bundesverwaltungsgericht entscheidet auf Klage Streitigkeiten zwischen:30
 a.
 
 Parteien von Pflichtlagerverträgen;
@@ -842,19 +845,13 @@ c.
 
 Bund und Pflichtlagerorganisationen.
 
-Art. 4030
-Art. 41
+Art. 4031
 
-Zivilgerichte
-
-Die Zivilgerichte beurteilen Streitigkeiten über das Aussonderungsrecht, das Pfandrecht des Bundes an Pflichtlagern und allfällige Ersatzansprüche des Bundes sowie
-Anfechtungsklagen (Art. 13–15).
-
-26
 27
 28
 29
 30
+31
 
 Eingefügt durch Anhang Ziff. 48 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
@@ -873,7 +870,14 @@ mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 Wirtschaftliche Verteidigung
 
-6. Titel: Strafbestimmungen31
+Art. 41
+
+Zivilgerichte
+
+Die Zivilgerichte beurteilen Streitigkeiten über das Aussonderungsrecht, das Pfandrecht des Bundes an Pflichtlagern und allfällige Ersatzansprüche des Bundes sowie
+Anfechtungsklagen (Art. 13–15).
+
+6. Titel: Strafbestimmungen32
 Art. 42
 
 Verletzung der Vorratshaltungspflicht
@@ -883,7 +887,7 @@ Verletzung der Vorratshaltungspflicht
 eine Verfügung zum Abschluss eines Pflichtlagervertrags nach Artikel 8 Absatz 5 oder
 zur Zahlung entsprechender finanzieller Leistungen nach Artikel 8 Absatz 6 trotz
 Mahnung nicht erfüllt, wird mit Gefängnis oder mit Busse bis zu 100 000 Franken
-bestraft.32
+bestraft.33
 2 Ebenso wird bestraft, wer vorsätzlich sein vertraglich vereinbartes Pflichtlager für
 
 dessen Finanzierung er einen vom Bund garantierten Kredit in Anspruch genommen
@@ -911,22 +915,9 @@ Angaben macht, wird mit Gefängnis bis zu einem Jahr oder mit Busse bestraft.
 kunftspflicht (Art. 57 Abs. 1) nicht nachkommt, wird mit Haft oder mit Busse bestraft.
 3 Ebenso wird bestraft, wer trotz vertraglicher Pflicht keine Auskunft erteilt.
 
-Art. 44
-
-Verletzung der Geheimhaltungspflicht
-
-1 Für Verletzungen der Geheimhaltungspflicht nach Artikel 5833 gilt Artikel 320 des
-
-Strafgesetzbuches34.
-2 Vorbehalten bleibt die Anwendung weiterer Strafbestimmungen des Strafgesetz-
-
-buches und des Militärstrafgesetzes35.
-31
-
 32
+
 33
-34
-35
 
 14
 
@@ -935,25 +926,32 @@ von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG v
 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
 (AS 2001 1439; BBl 1999 9261).
-Heute: nach Art. 69.
-SR 311.0
-SR 321.0
 
 Landesversorgungsgesetz
 
-Art. 45
+Art. 44
 
 531
+
+Verletzung der Geheimhaltungspflicht
+
+1 Für Verletzungen der Geheimhaltungspflicht nach Artikel 5834 gilt Artikel 320 des
+
+Strafgesetzbuches35.
+2 Vorbehalten bleibt die Anwendung weiterer Strafbestimmungen des Strafgesetz-
+
+buches und des Militärstrafgesetzes36.
+Art. 45
 
 Leistungs- und Abgabebetrug
 
 1 Für Leistungs- und Abgabebetrug, Urkundenfälschung, Erschleichen einer falschen
 
-Beurkundung und Unterdrückung von Urkunden gelten die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 197436.
+Beurkundung und Unterdrückung von Urkunden gelten die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 197437.
 2 Die Strafe ist jedoch Gefängnis bis zu fünf Jahren oder Busse bis zu 100 000 Fran-
 
 ken.
-Art. 45a37
+Art. 45a38
 
 Hehlerei
 
@@ -964,7 +962,7 @@ zum Pfande nimmt, verheimlicht oder veräussern hilft, wird mit Gefängnis bis z
 fünf Jahren oder mit Busse bis zu 100 000 Franken bestraft.
 2 Der Hehler wird nach der Strafandrohung der Vortat bestraft, wenn sie milder ist.
 
-Art. 45b38
+Art. 45b39
 
 Begünstigung
 
@@ -976,23 +974,17 @@ dessen Vollzugsvorschriften widerrechtlich zu verunmöglichen, wird mit Gefängn
 bis zu fünf Jahren oder mit Busse bis zu 100 000 Franken bestraft.
 3. Steht ein Täter in nahen Beziehungen zum Begünstigten, so kann der Richter die
 Strafe nach freiem Ermessen mildern oder von einer Bestrafung Umgang nehmen.
-Art. 46
 
-Gerüchtemacherei
-
-1 Wer in Zeiten erkennbar zunehmender Bedrohung vorsätzlich unwahre oder ent-
-
-stellende Behauptungen über geltende oder bevorstehende Massnahmen auf dem
-Gebiet der wirtschaftlichen Landesversorgung äussert oder verbreitet, wird mit Haft
-oder mit Busse bestraft.
-2 Handelt der Täter in der Absicht, sich oder einem andern einen unrechtmässigen
-
-Vorteil zu verschaffen, so ist die Strafe Gefängnis oder Busse.
-
+34
+35
 36
 37
 38
+39
 
+Heute: nach Art. 69.
+SR 311.0
+SR 321.0
 SR 313.0
 Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
 (AS 1995 1018; BBl 1991 II 969).
@@ -1005,6 +997,18 @@ Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
 
 Wirtschaftliche Verteidigung
 
+Art. 46
+
+Gerüchtemacherei
+
+1 Wer in Zeiten erkennbar zunehmender Bedrohung vorsätzlich unwahre oder ent-
+
+stellende Behauptungen über geltende oder bevorstehende Massnahmen auf dem
+Gebiet der wirtschaftlichen Landesversorgung äussert oder verbreitet, wird mit Haft
+oder mit Busse bestraft.
+2 Handelt der Täter in der Absicht, sich oder einem andern einen unrechtmässigen
+
+Vorteil zu verschaffen, so ist die Strafe Gefängnis oder Busse.
 Art. 47
 
 Übertretungen bei Massnahmen gegen schwere Mangellagen
@@ -1040,7 +1044,7 @@ Vergehen gegen Massnahmen bei zunehmender Bedrohung
 1 Wer vorsätzlich den gestützt auf die Artikel 23–25 erlassenen Vorschriften zuwi-
 
 derhandelt, wird mit Gefängnis bis zu fünf Jahren oder mit Busse bis zu 100 000
-Franken bestraft.39
+Franken bestraft.40
 2 Ebenso wird bestraft, wer vorsätzlich trotz Hinweis auf die Strafdrohung dieses
 Artikels:
 
@@ -1054,37 +1058,34 @@ einen mit ihm abgeschlossenen Vertrag verletzt,
 
 die sich auf die Artikel 23–25 oder auf eine aufgrund dieser Bestimmungen erlassene
 Vorschrift stützen.
-3 Handelt der Täter fahrlässig, so ist die Strafe Haft oder Busse bis zu 50 000 Fran-
 
-ken.40
-4 Die Verfolgung der Übertretungen nach Absatz 3 und die ausgefällten Strafen ver-
-
-jähren in fünf Jahren, bei Ruhen oder Unterbrechung jedoch spätestens, wenn diese
-Frist um die Hälfte überschritten wird.
-
-39
 40
 
 16
 
 Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
 (AS 1995 1018; BBl 1991 II 969).
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
-(AS 1995 1018; BBl 1991 II 969).
 
 Landesversorgungsgesetz
 
-Art. 49
-
 531
+
+3 Handelt der Täter fahrlässig, so ist die Strafe Haft oder Busse bis zu 50 000 Fran-
+
+ken.41
+4 Die Verfolgung der Übertretungen nach Absatz 3 und die ausgefällten Strafen ver-
+
+jähren in fünf Jahren, bei Ruhen oder Unterbrechung jedoch spätestens, wenn diese
+Frist um die Hälfte überschritten wird.
+Art. 49
 
 Anwendbarkeit des Strafgesetzbuches und des
 Verwaltungsstrafrechts
 
-1 Es gelten die allgemeinen Bestimmungen des Strafgesetzbuches41.
+1 Es gelten die allgemeinen Bestimmungen des Strafgesetzbuches42.
 2 Für Widerhandlungen im Geschäftsbetrieb gelten die Artikel 6 und 7 des Verwal-
 
-tungsstrafrechtsgesetzes vom 22. März 197442. Sie gelten auch für Betriebe und
+tungsstrafrechtsgesetzes vom 22. März 197443. Sie gelten auch für Betriebe und
 Verwaltungen der Körperschaften und Anstalten des öffentlichen Rechts.
 Art. 50
 
@@ -1104,7 +1105,7 @@ Art. 51
 
 Anwendbarkeit des Zollgesetzes
 
-Widerhandlungen gegen die Vorschriften dieses Gesetzes über die Einfuhrbewilligungspflicht (Art. 8) und über die Beschränkung der Ausfuhr (Art. 23 und 28) werden nach Massgabe des Zollgesetzes vom 1. Oktober 192543 bestraft.
+Widerhandlungen gegen die Vorschriften dieses Gesetzes über die Einfuhrbewilligungspflicht (Art. 8) und über die Beschränkung der Ausfuhr (Art. 23 und 28) werden nach Massgabe des Zollgesetzes vom 1. Oktober 192544 bestraft.
 
 7. Titel: Vollzugsbestimmungen
 Art. 52
@@ -1113,8 +1114,29 @@ Grundsatz
 
 1 Der Bundesrat vollzieht dieses Gesetz und trifft die erforderlichen Massnahmen. Er
 
-kann den Delegierten (Art. 53) und die Bereiche der wirtschaftlichen Landesversorgung für die Ausführung der Massnahmen bei zunehmender Bedrohung (Art. 23–25)
-ermächtigen, allgemeinverbindliche Vorschriften zu erlassen.44
+kann den Delegierten (Art. 53) und die Bereiche der wirtschaftlichen Landesversor41
+42
+43
+44
+
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
+(AS 1995 1018; BBl 1991 II 969).
+SR 311.0
+SR 313.0
+[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang
+Ziff. 7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816,
+1996 3371 Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92
+1891 Ziff. VI 6, 2002 248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom
+18. März 2005 (SR 631.0).
+
+17
+
+531
+
+Wirtschaftliche Verteidigung
+
+gung für die Ausführung der Massnahmen bei zunehmender Bedrohung (Art. 23–25)
+ermächtigen, allgemeinverbindliche Vorschriften zu erlassen.45
 2 Er zieht die Kantone und Organisationen der Wirtschaft zur Mitarbeit heran.
 3 Die interessierten Kantone und Organisationen der Wirtschaft sind vor Erlass der
 Ausführungsbestimmungen anzuhören. Ausnahmen sind nur zulässig, wo es Gründe
@@ -1123,24 +1145,7 @@ der Geheimhaltung oder der zeitlichen Dringlichkeit erfordern.
 nach den Artikeln 23–25 und 28–29 getroffen worden sind. Die Bundesversammlung
 kann verlangen, dass die Massnahmen aufgehoben, geändert oder ergänzt werden.
 
-41
-42
-43
-44
-
-SR 311.0
-SR 313.0
-SR 631.0
-Fassung des zweiten Satzes gemäss Ziff. I des BG vom 24. März 2000, in Kraft
-seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261).
-
-17
-
-531
-
-Wirtschaftliche Verteidigung
-
-Art. 52a45
+Art. 52a46
 
 Beteiligung an internationalen Massnahmen
 zur Versorgungssicherung
@@ -1153,9 +1158,9 @@ Organe des Bundes
 
 1 Der Bundesrat ernennt einen aus der Wirtschaft stammenden Delegierten für wirt-
 
-schaftliche Landesversorgung, der dem EVD unterstellt ist. Der Delegierte leitet die
+schaftliche Landesversorgung, der dem WBF unterstellt ist. Der Delegierte leitet die
 gesamte Organisation der wirtschaftlichen Landesversorgung. Er ist für die gesamten
-Vorbereitungsmassnahmen nach diesem Gesetz verantwortlich.46
+Vorbereitungsmassnahmen nach diesem Gesetz verantwortlich.47
 2 Der Vollzug des Gesetzes wird dem Delegierten mit dem Bundesamt und folgen-
 
 den Bereichen der wirtschaftlichen Landesversorgung übertragen:
@@ -1173,28 +1178,13 @@ Bereich Transporte;
 
 d.
 
-Bereich Arbeit.47
+Bereich Arbeit.48
 
 3 Die Bereiche bestehen aus im Nebenamt tätigen Fachleuten der Wirtschaft, der
 
-kantonalen und kommunalen Verwaltungen sowie aus Beamten des Bundes.48 Sie
+kantonalen und kommunalen Verwaltungen sowie aus Beamten des Bundes.49 Sie
 können vollamtliche Geschäftsstellen unterhalten.
-4 Der Bundesrat kann wenn nötig weitere Bereiche schaffen.49
-5 Der
-
-Bundesrat kann bestehenden Bundesstellen Aufgaben nach diesem Gesetz
-übertragen; sie sind den Bereichen gleichgestellt.50
-
-6 Der Bundesrat regelt die Einzelheiten.
-
-Art. 54
-
-Kantone
-
-1 Die Kantone erlassen die Vorschriften für den Vollzug der ihnen übertragenen
-
-Aufgaben und bestellen die erforderlichen Organe.
-
+4 Der Bundesrat kann wenn nötig weitere Bereiche schaffen.50
 45
 46
 47
@@ -1204,9 +1194,9 @@ Aufgaben und bestellen die erforderlichen Organe.
 
 18
 
+Fassung des zweiten Satzes gemäss Ziff. I des BG vom 24. März 2000, in Kraft
+seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261).
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439; BBl 1999 9261).
-Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
 (AS 2001 1439; BBl 1999 9261).
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
 (AS 2001 1439; BBl 1999 9261).
@@ -1221,6 +1211,20 @@ Landesversorgungsgesetz
 
 531
 
+5 Der
+
+Bundesrat kann bestehenden Bundesstellen Aufgaben nach diesem Gesetz
+übertragen; sie sind den Bereichen gleichgestellt.51
+
+6 Der Bundesrat regelt die Einzelheiten.
+
+Art. 54
+
+Kantone
+
+1 Die Kantone erlassen die Vorschriften für den Vollzug der ihnen übertragenen
+
+Aufgaben und bestellen die erforderlichen Organe.
 2 Erlässt ein Kanton die notwendigen Ausführungsbestimmungen nicht rechtzeitig,
 
 so trifft der Bundesrat auf dem Verordnungswege die vorläufigen Anordnungen.
@@ -1247,32 +1251,26 @@ Auskunftspflicht
 
 nen der Wirtschaft alle für den Vollzug des Gesetzes erforderlichen Auskünfte erteilen, die notwendigen Unterlagen, insbesondere Bücher, Briefe und Rechnungen, zur
 Verfügung stellen und den Zugang zu den Räumlichkeiten gestatten.
-2 Artikel 169 der Strafprozessordnung vom 5. Oktober 200751 gilt sinngemäss.52
+2 Artikel 169 der Strafprozessordnung vom 5. Oktober 200752 gilt sinngemäss.53
 3 Ungeachtet
 
 der Geheimhaltungspflicht stellt die Eidgenössische Zollverwaltung
 dem Bundesamt und den herangezogenen Organisationen der Wirtschaft Belege und
-Daten zur Verfügung, soweit dies für den Vollzug des Gesetzes unerlässlich ist.53
+Daten zur Verfügung, soweit dies für den Vollzug des Gesetzes unerlässlich ist.54
 
-Art. 5854
+Art. 5855
 
 Geheimhaltungspflicht
 
 Wer beim Vollzug des Gesetzes in einem Bereich oder einer Organisation der Wirtschaft mitwirkt, ist zur Amtsverschwiegenheit verpflichtet.
-
-8. Titel: Schlussbestimmungen
-Art. 59
-
-Änderung bisherigen Rechts
-
-…55
-
 51
 52
 53
 54
 55
 
+Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
+(AS 2001 1439; BBl 1999 9261).
 SR 312.0
 Fassung gemäss Anhang 1 Ziff. II 18 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
 seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
@@ -1280,7 +1278,6 @@ Fassung gemäss Anhang 2 des Mineralölsteuergesetzes vom 21. Juni 1996, in Kraf
 seit 1. Jan. 1997 (AS 1996 3371; BBl 1995 III 137).
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
 (AS 2001 1439; BBl 1999 9261).
-Die Änderungen können unter AS 1983 931 konsultiert werden.
 
 19
 
@@ -1288,22 +1285,28 @@ Die Änderungen können unter AS 1983 931 konsultiert werden.
 
 Wirtschaftliche Verteidigung
 
+8. Titel: Schlussbestimmungen
+Art. 59
+
+Änderung bisherigen Rechts
+
+…56
 Art. 60
 
 Aufhebung bisherigen Rechts
 
 1 Der Bundesrat bestimmt die Aufhebung des Bundesgesetzes vom 30. September
 
-195556 über die wirtschaftliche Kriegsvorsorge; er kann sie zeitlich staffeln.57
+195557 über die wirtschaftliche Kriegsvorsorge; er kann sie zeitlich staffeln.58
 2 Mit dem Inkrafttreten dieses Gesetzes wird der Bundesbeschluss vom 19. Juni
 
-198158 über die Elektrizitätsversorgung aufgehoben.
+198159 über die Elektrizitätsversorgung aufgehoben.
 Art. 61
 
 Schutz von Vermögenswerten
 
-Bis zum Inkrafttreten einer besonderen Gesetzgebung über den Schutz von Vermögenswerten bleiben der Bundesratsbeschluss vom 12. April 195759 betreffend vorsorgliche Schutzmassnahmen für juristische Personen, Personengesellschaften und
-Einzelfirmen sowie der Bundesratsbeschluss vom 12. April 195760 über den Schutz
+Bis zum Inkrafttreten einer besonderen Gesetzgebung über den Schutz von Vermögenswerten bleiben der Bundesratsbeschluss vom 12. April 195760 betreffend vorsorgliche Schutzmassnahmen für juristische Personen, Personengesellschaften und
+Einzelfirmen sowie der Bundesratsbeschluss vom 12. April 195761 über den Schutz
 von Wertpapieren und ähnlichen Urkunden durch vorsorgliche Massnahmen in
 Kraft.
 Art. 62
@@ -1313,8 +1316,8 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten; er kann es zeitlich staffeln.
 
-Datum des Inkrafttretens: 1. September 198361
-Art. 22 Abs. 2: 1. Juni 198662
+Datum des Inkrafttretens: 1. September 198362
+Art. 22 Abs. 2: 1. Juni 198663
 
 56
 57
@@ -1323,11 +1326,13 @@ Art. 22 Abs. 2: 1. Juni 198662
 60
 61
 62
+63
 
 20
 
+Die Änderungen können unter AS 1983 931 konsultiert werden.
 [AS 1956 85. AS 1983 949 Art. 1, 1986 811 Art. 1 Abs. 2]
-Siehe SR 531.02
+Siehe AS 83 949
 [AS 1981 1801]
 SR 531.54
 SR 531.55
