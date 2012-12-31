@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "211.111"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/83047/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/83050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16817"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf Art. 49 und 103 des Schweizerischen Zivilgesetzbuches (ZGB),[^2] Art. 52 Abs. 2 Schlusstitel des Schweizerischen Zivilgesetzbuches (SchlT ZGB),[^3] in Ausführung der eidgenössischen Zivilstandsverordnung (ZStV)[^4] sowie gestützt auf § 17 des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch (EGzZGB),[^5]
+gestützt auf Art. 49 und 103 des Schweizerischen Zivilgesetzbuches (ZGB),[^2] Art. 52 Abs. 2 Schlusstitel des Schweizerischen Zivilgesetzbuches (SchlT ZGB),[^3] in Ausführung der eidgenössischen Zivilstandsverordnung (ZStV)[^4] sowie gestützt auf § 17 des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch (EG-zZGB),[^5]
 
 beschliesst:
 
@@ -76,9 +76,9 @@ beschliesst:
 
 Amtssprache ist deutsch.
 
-###### § 8 Findelkind
+###### § 8[^9] Findelkind
 
-Wer ein Kind unbekannter Abstammung findet, hat sofort die Vormundschaftsbehörde des Fundortes zu benachrichtigen.
+Wer ein Kind unbestimmter Abstammung findet, hat sofort die Kindesschutzbehörde des Fundortes zu benachrichtigen.
 
 ###### § 9 Anzeige von Todesfällen
 
@@ -88,15 +88,15 @@ Wer ein Kind unbekannter Abstammung findet, hat sofort die Vormundschaftsbehörd
 
 <sup>3</sup> Die zuständige Amtsstelle hat den Todesfall unverzüglich dem Zivilstandsamt ihres Zivilstandskreises schriftlich mitzuteilen. Die ärztliche Todesbescheinigung und die hinterlegten Dokumente sind der Meldung beizulegen.
 
-###### § 10[^9] Zivilstandsereignisse mit Auslandbezug
+###### § 10[^10] Zivilstandsereignisse mit Auslandbezug
 
 Ist eine ausländische Person von einem in der Schweiz zu beurkundenden Zivilstandsereignis betroffen, deren Daten im Infostar nicht abrufbar sind, oder ist auf die Namensführung ausländisches Recht anwendbar, kann das Zivilstandsamt die Akten dem Zivilstandsinspektorat zur Prüfung unterbreiten.
 
-###### § 11[^10] Inländische Gerichtsurteile, Verwaltungsverfügungen und Einbürgerungen
+###### § 11[^11] Inländische Gerichtsurteile, Verwaltungsverfügungen und Einbürgerungen
 
 Im Kanton ergangene Gerichtsurteile, Verwaltungsverfügungen und Einbürgerungen oder entsprechende Mitteilungen sind dem zuständigen Zivilstandsamt zur weiteren Veranlassung zuzustellen.
 
-###### § 12[^11] Ausländische Entscheidungen oder Urkunden
+###### § 12[^12] Ausländische Entscheidungen oder Urkunden
 
 Für die Eintragung von ausländischen Entscheidungen und Urkunden über den Zivilstand ist auf Verfügung des Zivilstandsinspektorates zuständig:
 
@@ -107,7 +107,7 @@ Für die Eintragung von ausländischen Entscheidungen und Urkunden über den Ziv
 
 ###### § 13 Verfahren und Rechtsschutz
 
-<sup>1</sup> Das Verfahren richtet sich, soweit das Bundesrecht nicht ausdrücklich etwas anderes regelt, nach der Verordnung über die Verwaltungsrechtspflege.[^12]
+<sup>1</sup> Das Verfahren richtet sich, soweit das Bundesrecht nicht ausdrücklich etwas anderes regelt, nach der Verordnung über die Verwaltungsrechtspflege.[^13]
 
 <sup>2</sup> Der Regierungsrat beurteilt Beschwerden gegen Amtshandlungen der Zivilstandsbeamtinnen und Zivilstandsbeamten sowie des Zivilstandsinspektorates.
 
@@ -117,29 +117,29 @@ Für die Eintragung von ausländischen Entscheidungen und Urkunden über den Ziv
 
 <sup>2</sup> Diese sind für die Zivilstandsämter verbindlich.
 
-###### § 15[^13] Strafverfahren
+###### § 15[^14] Strafverfahren
 
-Die Strafverfolgung von Widerhandlungen gegen Bestimmungen der eidgenössischen Zivilstandsverordnung[^14] richtet sich nach den Vorschriften über die Schweizerische Strafprozessordnung.
+Die Strafverfolgung von Widerhandlungen gegen Bestimmungen der eidgenössischen Zivilstandsverordnung[^15] richtet sich nach den Vorschriften über die Schweizerische Strafprozessordnung.
 
 # V. Übergangs- und Schlussbestimmungen
 
-###### § 16[^15] Rückerfassung Infostar
+###### § 16[^16] Rückerfassung Infostar
 
 Die Zivilstandsämter haben bis 31. Dezember 2010 alle lebenden Personen des Familienregisters im Infostar zu erfassen.
 
 ###### § 17 Aufhebung und Änderung von Erlassen
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die kantonale Zivilstandsverordnung vom 15. Dezember 1987[^16] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die kantonale Zivilstandsverordnung vom 15. Dezember 1987[^17] aufgehoben.
 
 <sup>2</sup> Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Verordnung über die Ausstellung von Ausweisschriften vom 2. November 1959:[^17]
+- a) Verordnung über die Ausstellung von Ausweisschriften vom 2. November 1959:[^18]
 
 § 1 Abs. 1
 
 <sup>1</sup> Der Heimatschein wird von dem für die Heimatgemeinde zuständigen Zivilstandsbeamten ausgestellt und unterzeichnet.
 
-- b) Verordnung über das Bestattungs- und Friedhofwesen vom 16. Januar 1990:[^18]
+- b) Verordnung über das Bestattungs- und Friedhofwesen vom 16. Januar 1990:[^19]
 
 § 21 Abs. 2
 
@@ -149,9 +149,9 @@ Die Zivilstandsämter haben bis 31. Dezember 2010 alle lebenden Personen des Fam
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt unter Vorbehalt der Genehmigung durch den Bund[^19] am 1. Januar 2004[^20] in Kraft.
+<sup>2</sup> Sie tritt unter Vorbehalt der Genehmigung durch den Bund[^20] am 1. Januar 2004[^21] in Kraft.
 
-[^1]: GS 20-434 mit Änderungen vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111a), vom 23. März 2010 (GS 22-106) und vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131j).
+[^1]: GS 20-434 mit Änderungen vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111a), vom 23. März 2010 (GS 22-106), vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131j) und vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63f).
 [^2]: SR 210.
 [^3]: SR 210.
 [^4]: SR 211.112.1.
@@ -159,15 +159,16 @@ Die Zivilstandsämter haben bis 31. Dezember 2010 alle lebenden Personen des Fam
 [^6]: Fassung vom 23. März 2010.
 [^7]: Abs. 1 in der Fassung vom 23. März 2010.
 [^8]: Abs. 2 und 3 (neu) in der Fassung vom 23. März 2010.
-[^9]: Fassung vom 23. März 2010.
+[^9]: Fassung vom 18. Dezember 2012.
 [^10]: Fassung vom 23. März 2010.
 [^11]: Fassung vom 23. März 2010.
-[^12]: SRSZ 234.110.
-[^13]: Fassung vom 7. Dezember 2010.
-[^14]: SR 211.112.2.
-[^15]: Fassung vom 23. März 2010.
-[^16]: GS 17-725.
-[^17]: SRSZ 113.111.
-[^18]: SRSZ 575.111.
-[^19]: Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 8. Dezember 2003 und Änderung vom 23. März 2010 am 17. Mai 2010.
-[^20]: Abl 2003 1838; Änderungen vom 19. Dezember 2006 sind am 1. Januar 2007 (Abl 2007 51), vom 23. März 2010 am 1. Januar 2010 (Abl 2010 1267) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
+[^12]: Fassung vom 23. März 2010.
+[^13]: SRSZ 234.110.
+[^14]: Fassung vom 7. Dezember 2010.
+[^15]: SR 211.112.2.
+[^16]: Fassung vom 23. März 2010.
+[^17]: GS 17-725.
+[^18]: SRSZ 113.111.
+[^19]: SRSZ 575.111.
+[^20]: Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 8. Dezember 2003 und Änderung vom 23. März 2010 am 17. Mai 2010.
+[^21]: Abl 2003 1838; Änderungen vom 19. Dezember 2006 sind am 1. Januar 2007 (Abl 2007 51), vom 23. März 2010 am 1. Januar 2010 (Abl 2010 1267), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) und vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958) in Kraft getreten.
