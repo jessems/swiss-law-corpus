@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "112.12"
 title: "Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/75617/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/75618/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15065"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 Vollzugsverordnung zum Gesetz über
 das Kantons- und Gemeindebürgerrecht
 (Bürgerrechtsverordnung)
-Vom 4. Dezember 2006 (Stand 1. Januar 2006)
+Vom 4. Dezember 2006 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 79 Absatz 2 der Verfassung des Kantons Solothurn
 (KV) vom 8. Juni 1986 1), § 31 Absatz 3 des Gesetzes über das Kantons- und
-Gemeindebürgerrecht (Bürgerrechtsgesetz) vom 6. Juni 1993 2) das eidgenössische Bürgerrechtsgesetz (BüG) vom 29. September 19523) und die eidgenössische Zivilstandsverordnung (ZStV) vom 28. April 20044)
+Gemeindebürgerrecht (Bürgerrechtsgesetz) vom 6. Juni 1993 2) das eidgenössische Bürgerrechtsgesetz (BüG) vom 29. September 1952 3) und die eidgenössische Zivilstandsverordnung (ZStV) vom 28. April 2004 4)
 beschliesst:
 
 1. Zuständigkeiten und Verfahren
@@ -29,9 +29,9 @@ Der Regierungsrat ist zuständig
 a)
 zur Verleihung des Kantonsbürgerrechtes (Art. 82 Abs. 1 Bst. f KV);
 b)
-zur Zuweisung eines Findelkindes (§ 4 Bürgerrechtsgesetz)5);
+zur Zuweisung eines Findelkindes (§ 4 Bürgerrechtsgesetz) 5);
 c)
-zur Nichtigerklärung einer Einbürgerung (Art. 41 BüG)6);
+zur Nichtigerklärung einer Einbürgerung (Art. 41 BüG) 6);
 d)
 zur Erhebung von Beschwerden nach Artikel 51 Absatz 2 BüG.
 2
@@ -137,11 +137,11 @@ verlangen. Sie können bei der Kantonspolizei Informationen über die Gesuchstel
 § 6
 Heimatschein
 1
-Mündige Schweizer Bürger und Bürgerinnen haben Anspruch auf einen
-Heimatschein. Mündige Schweizer Bürger und Bürgerinnen haben Anspruch auf einen Heimatschein.
+Volljährige Schweizer Bürger und Bürgerinnen haben Anspruch auf einen
+Heimatschein.*
 2
-Unmündige, die nicht bei ihren Eltern leben oder nicht das gleiche Bürgerrecht wie die Eltern besitzen, und entmündigte Personen können mit
-Zustimmung des gesetzlichen Vertreters einen Heimatschein beanspruchen.
+Minderjährige, die nicht bei ihren Eltern leben oder nicht das gleiche Bürgerrecht wie die Eltern besitzen, und Personen unter umfassender Beistandschaft können mit Zustimmung der gesetzlichen Vertretung einen
+Heimatschein beanspruchen.*
 § 7
 Ausstellung, Formular
 1
@@ -197,3 +197,51 @@ Publiziert im Amtsblatt vom 2. März 2007.
 4
 
 GS 92,924 (BGS 112.12).
+
+112.12
+* Änderungstabelle - Nach Beschluss
+Beschluss
+03.09.2012
+03.09.2012
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+
+Element
+§ 6 Abs. 1
+§ 6 Abs. 2
+
+Änderung
+geändert
+geändert
+
+GS Fundstelle
+GS 2012, 55
+GS 2012, 55
+
+5
+
+112.12
+* Änderungstabelle - Nach Artikel
+Element
+§ 6 Abs. 1
+§ 6 Abs. 2
+
+6
+
+Beschluss
+03.09.2012
+03.09.2012
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+
+Änderung
+geändert
+geändert
+
+GS Fundstelle
+GS 2012, 55
+GS 2012, 55
