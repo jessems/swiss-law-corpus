@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/122918/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/122929/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -80,19 +80,182 @@ eidgenössische Recht bestimmt.
 Art. 4
 Bestand, Gebiet, Vermögen
 1 Bestand, Gebiet und Vermögen der Gemeinden sind gewährleistet.
-2 Die zuständige Kommission des Grossen Rates kann durch Beschluss eine Gemeinde bilden, aufheben
+2 Der Regierungsrat kann durch Beschluss eine Gemeinde bilden, aufheben oder ihr Gebiet verändern. Er
 
-oder ihr Gebiet verändern. Vorbehalten bleibt das Zugrecht des Grossen Rates. Die betroffenen
-Gemeinden sind anzuhören. [Fassung vom 23. 6. 2004]
-3 Die Aufhebung oder die Gebietsveränderung einer Gemeinde bedarf ihrer Zustimmung.
-4 Der Kanton fördert die Zusammenlegung von Gemeinden. Er kann dazu insbesondere finanzielle Mittel
+hört die betroffenen Gemeinden vorher an. [Fassung vom 23. 9. 2012]
+3 Stimmt der Regierungsrat der Bildung, Aufhebung oder Veränderung des Gebiets einer Gemeinde nicht
+
+zu, entscheidet der Grosse Rat. [Fassung vom 23. 9. 2012]
+4 Die Aufhebung oder die Veränderung des Gebiets einer Gemeinde bedarf ihrer Zustimmung.
+
+Vorbehalten bleibt die Befugnis des Grossen Rates zur Anordnung von Gemeindezusammenschlüssen
+gemäss Artikel 4i. [Fassung vom 23. 9. 2012]
+Art. 4a [Fassung vom 23. 9. 2012]
+Gesetzestechnischer Nachvollzug von Bestandes- und Gebietsveränderungen
+Der Regierungsrat wird ermächtigt, die formalen und redaktionellen Anpassungen in Gesetzen, Dekreten
+und Grossratsbeschlüssen zu beschliessen, die als Folge der Bildung, der Aufhebung, der Veränderung
+des Gebiets oder des Zusammenschlusses von Gemeinden nötig sind. Für weitergehende Anpassungen
+bleibt die Zuständigkeit des Grossen Rates vorbehalten.
+1a. Zusammenschluss von Gemeinden [Eingefügt am 23. 9. 2012]
+Art. 4b [Eingefügt am 23. 9. 2012]
+Förderung von Gemeindezusammenschlüssen
+1 Der Kanton fördert den Zusammenschluss von Gemeinden. Er kann dazu insbesondere finanzielle Mittel
 
 einsetzen.
-Art. 4a [Eingefügt am 24. 3. 2010]
-Gesetzestechnischer Nachvollzug von Gemeindezusammenschlüssen
-Der Regierungsrat wird ermächtigt, die infolge eines Gemeindezusammenschlusses nötigen formalen und
-redaktionellen Anpassungen in Gesetzen, Dekreten und Grossratsbeschlüssen zu beschliessen. Für
-weitergehende Anpassungen bleibt die Zuständigkeit des Grossen Rates vorbehalten.
+2 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion
+
+a
+
+unterstützt und berät zusammenlegungswillige Gemeinden,
+
+b
+
+kann Gemeindezusammenschlüsse vorschlagen,
+
+c
+
+nimmt soweit nötig Abklärungen im Hinblick auf einen Gemeindezusammenschluss vor.
+
+Art. 4c [Eingefügt am 23. 9. 2012]
+Arten von Gemeindezusammenschlüssen
+1 Gleichartige Gemeinden können sich zusammenschliessen, indem
+
+a
+
+eine oder mehrere Gemeinden von einer anderen Gemeinde aufgenommen werden
+(Absorptionsfusion),
+
+b
+
+sich zwei oder mehrere Gemeinden zu einer neuen Gemeinde zusammenschliessen
+(Kombinationsfusion).
+
+2 Zusammenschlüsse von Einwohnergemeinden und gemischten Gemeinden sind zulässig.
+
+Art. 4d [Eingefügt am 23. 9. 2012]
+Wirkung des Zusammenschlusses
+1 Mit dem Zusammenschluss werden die Gemeinden, die von einer anderen aufgenommen werden, und
+
+die Gemeinden, die sich zu einer neuen Gemeinde zusammenschliessen, aufgehoben.
+2 Die durch den Zusammenschluss erweiterte oder neu entstandene Gemeinde (neue Gemeinde) tritt im
+
+Umfang der bisherigen Rechte und Pflichten der aufgehobenen Gemeinden deren Rechtsnachfolge an
+(Universalsukzession). Vorbehalten bleiben anders lautende Vereinbarungen mit Dritten.
+Art. 4e [Eingefügt am 23. 9. 2012]
+Fusionsvertrag
+1 Die Stimmberechtigten der am Zusammenschluss beteiligten Gemeinden entscheiden über den
+
+Zusammenschluss im Rahmen der Abstimmung über den Fusionsvertrag.
+2 Der Fusionsvertrag enthält die für den Vollzug des Zusammenschlusses nötigen Regelungen. Er regelt
+
+insbesondere
+a
+
+den Zeitpunkt des Zusammenschlusses,
+
+b
+
+den Namen und die Grenzen der neuen Gemeinde,
+
+c
+
+die Grundzüge der Organisation der neuen Gemeinde,
+
+d
+
+die Beschlussfassung über den ersten Voranschlag für die neue Gemeinde,
+
+e
+
+die Beschlussfassung über ein allfälliges Fusionsreglement (Art. 4f).
+
+3 Er regelt im Fall eines Zusammenschlusses in Form der Kombinationsfusion überdies
+
+a
+
+die Beschlussfassung über das Organisationsreglement für die neue Gemeinde,
+
+b
+
+die Einsetzung der Organe der neuen Gemeinde.
+
+Art. 4f [Eingefügt am 23. 9. 2012]
+Fusionsreglement
+Die allfällige Weitergeltung von Erlassen, Vorschriften und Plänen der aufgehobenen Gemeinden ist in
+einem Fusionsreglement festzuhalten.
+Art. 4g [Eingefügt am 23. 9. 2012]
+Organisationsreglement
+1 Im Fall eines Zusammenschlusses in Form der Kombinationsfusion ist vor dem Zusammenschluss das
+
+Organisationsreglement für die neue Gemeinde zu erlassen.
+2 Liegt zum Zeitpunkt des Zusammenschlusses kein genehmigtes Organisationsreglement für die neue
+
+Gemeinde vor, wird es ersatzweise durch den Regierungsrat erlassen.
+Art. 4h [Eingefügt am 23. 9. 2012]
+Genehmigung von freiwilligen Gemeindezusammenschlüssen
+1 Der Regierungsrat ist zuständig für die Genehmigung eines Gemeindezusammenschlusses, dem die
+
+beteiligten Gemeinden zugestimmt haben (freiwilliger Zusammenschluss).
+2 Er erteilt die Genehmigung, wenn der Zusammenschluss rechtmässig ist und keine übergeordneten
+
+kantonalen Interessen entgegenstehen. Sein Beschluss ist kantonal letztinstanzlich.
+3 Stimmt der Regierungsrat einem freiwilligen Zusammenschluss nicht zu, entscheidet der Grosse Rat
+
+über die Genehmigung. Die betroffenen Gemeinden sind vorher anzuhören.
+Art. 4i [Eingefügt am 23. 9. 2012]
+Anordnung von Gemeindezusammenschlüssen durch den Grossen Rat
+1. Voraussetzungen
+1 Der Grosse Rat kann auf Antrag des Regierungsrates den Zusammenschluss von Gemeinden gegen
+
+ihren Willen anordnen, wenn eine Gemeinde nicht mehr in der Lage ist, ihre Aufgaben dauerhaft
+selbstständig zu erfüllen, weil sie
+a
+
+wiederholt einen Bilanzfehlbetrag ausweist und keine Aussicht auf eine mittelfristig realisierbare
+Sanierung besteht,
+
+b
+
+ihre Handlungsfähigkeit infolge dauernder Vakanz von wichtigen Ämtern oder Verwaltungsstellen
+nicht sicherstellen kann oder
+
+c
+
+die Vorgaben des Bundes, des Kantons oder der Landeskirche für die Erfüllung wichtiger
+Gemeindeaufgaben über längere Zeit nicht erfüllt.
+
+2 Er berücksichtigt bei der Anordnung eines Gemeindezusammenschlusses nach Absatz 1 insbesondere
+
+die geografischen, historischen, kulturellen, wirtschaftlichen und finanziellen Rahmenbedingungen sowie
+bestehende Zusammenarbeitsverhältnisse der betroffenen Gemeinden.
+3 Er kann auf Antrag des Regierungsrates den Zusammenschluss von mehr als zwei Gemeinden gegen
+
+ihren Willen anordnen, wenn die Mehrheit der betroffenen Gemeinden und der Stimmenden dem
+Zusammenschluss zuvor in einer Abstimmung zugestimmt haben.
+4 Die betroffenen Gemeinden und die in der besonderen Gesetzgebung bezeichneten weiteren Kreise
+
+sind vorher anzuhören.
+Art. 4k [Eingefügt am 23. 9. 2012]
+2. Form
+1 Der Beschluss des Grossen Rats über die Anordnung eines Gemeindezusammenschlusses unterliegt
+
+der fakultativen Volksabstimmung.
+2 Der Regierungsrat erlässt die für die Organisation der neuen Gemeinde nötigen Bestimmungen durch
+
+Verordnung. Die Verordnung ist zu befristen.
+Art. 4l [Eingefügt am 23. 9. 2012]
+
+3. Sonderbeitrag
+1 Der Grosse Rat kann mit der Anordnung eines Gemeindezusammenschlusses nach Artikel 4i einen
+
+Sonderbeitrag zur Milderung der finanziellen Mehrbelastung der neuen Gemeinde bewilligen.
+2 Die Ausgabenbefugnisse des Volks werden für die Bewilligung eines Sonderbeitrags dem Grossen Rat
+
+übertragen.
+3 Ein Sonderbeitrag wird zusätzlich zur Finanzhilfe nach dem Gesetz vom 25. November 2004 zur
+
+Förderung von Gemeindezusammenschlüssen (Gemeindefusionsgesetz, GFG [BSG 170.12]) gewährt und
+der Laufenden Rechnung belastet.
 2. Zusammenarbeit der Gemeinden
 Art. 5
 Grundsatz der Freiwilligkeit
@@ -237,7 +400,6 @@ Organisationsreglement bestimmten kleineren Teil der Stimmberechtigten unterzeic
 3 Sieht das Organisationsreglement keine längere Frist vor, ist das Begehren innert 30 Tagen seit der
 
 Bekanntmachung des Beschlusses des Gemeindeorgans einzureichen.
-
 Art. 15
 Initiative
 1. Voraussetzungen
@@ -290,10 +452,10 @@ gestattet wie für kantonale Abstimmungen.
 
 Art. 22a [Eingefügt am 31. 3. 2009]
 Elektronische Stimmabgabe
+
 1 Die Gemeinden können für Urnenabstimmungen und -wahlen die elektronische Stimmabgabe einführen,
 
 sobald dies kantonal möglich ist und die technischen und organisatorischen Voraussetzungen erfüllt sind.
-
 2 Der Wille der Stimmberechtigten muss korrekt festgestellt werden können, und das Stimmgeheimnis
 
 muss gewahrt bleiben.
@@ -320,13 +482,13 @@ die Änderung der Steueranlage,
 
 e
 
-die Einleitung des Verfahrens über die Bildung, Aufhebung oder Gebietsveränderung von
-Gemeinden und
+die Einleitung des Verfahrens über die Bildung, die Aufhebung, die Veränderung des Gebiets
+oder den Zusammenschluss von Gemeinden und [Fassung vom 23. 9. 2012]
 
 f
 
-die Stellungnahme der Gemeinde im Rahmen von Artikel 4; blosse Grenzbereinigungen fallen in
-die Zuständigkeit des Gemeinderates.
+die Stellungnahme der Gemeinde im Rahmen der Artikel 4 und 4i, wobei blosse
+Grenzbereinigungen in die Zuständigkeit des Gemeinderates fallen. [Fassung vom 23. 9. 2012]
 
 2 In Gemeinden mit einem Parlament wählt dieses die Mitglieder der Rechnungsprüfungsorgane, soweit
 
@@ -362,6 +524,7 @@ Mitgliedern oder Ausschüssen des Gemeinderates für bestimmte Geschäfte oder G
 selbständige Entscheidbefugnisse verleihen kann.
 3.5 Kommissionen
 Art. 28
+
 Ständige Kommissionen
 1 Die Gemeinden bestimmen in einem Erlass die Aufgaben, Zuständigkeiten und die Organisation der
 
@@ -512,6 +675,7 @@ Bei Mehrheitswahlen von Gemeindeorganen ist auf die Vertretung der Minderheiten 
 nehmen.
 Art. 39
 Anwendungsbereich
+
 1 Der Minderheitenschutz gilt für Mehrheitswahlen von Gemeindeparlament, Gemeinderat und
 
 Kommissionen.
@@ -589,7 +753,6 @@ W die Zahl der an der Wahl teilnehmenden Stimmberechtigten.
 3 Ergibt die Rechnung
 
 so hat die Minderheit Anspruch auf
-
 wenigstens 1,40 bis 2,80
 
 1 Sitz
@@ -654,7 +817,9 @@ ausstandspflichtig.
 unmittelbar berührt werden, [Absatz 2 Fassung vom 8. 9. 2005]
 a
 
-im Sinne von Artikel 37 Absatz 1 verbunden ist oder
+in gerader Linie oder in der Seitenlinie bis dem dritten Grade verwandt oder verschwägert oder
+durch Ehe, eingetragene Partnerschaft oder faktische Lebensgemeinschaft verbunden ist oder
+[Fassung vom 28. 3. 2012]
 
 b
 
@@ -677,10 +842,10 @@ im Gemeindeparlament.
 Art. 48
 Interessenbindung, Äusserungsrecht
 1 Ausstandspflichtige müssen von sich aus ihre Interessenbindung offenlegen.
+
 2 Sie dürfen sich vor Verlassen des Raumes zur Sache äussern.
 
 Art. 49
-
 Protokoll
 Über die Verhandlungen der Stimmberechtigten, des Parlamentes, des Gemeinderates und der
 Kommissionen ist Protokoll zu führen.
@@ -742,7 +907,6 @@ Bekanntmachungen der Gemeinden.
 und des Bundes erfolgt entgeltlich. Vorbehalten bleiben abweichende Regelungen der
 Anzeigerträgerschaften.
 Art. 49f [Eingefügt am 24. 3. 2010]
-
 Nichtamtlicher Teil
 1 Die amtlichen Anzeiger dürfen einen nichtamtlichen Teil enthalten, der vom amtlichen Teil klar zu
 
@@ -804,7 +968,6 @@ Stimmberechtigten oder, wo ein solches besteht, das Gemeindeparlament zur Rechts
 dabei kein Regelungsspielraum offen, kann der Gemeinderat die Änderung selber beschliessen.
 Art. 53
 Delegation
-
 1 Die Stimmberechtigten können eigene Rechtsetzungsbefugnisse an das Parlament oder an den
 
 Gemeinderat und Rechtsetzungsbefugnisse des Parlaments an den Gemeinderat delegieren.
@@ -861,10 +1024,11 @@ Art. 59
 2 Erhebt die beschuldigte Person gegen die Bussenverfügung innert zehn Tagen seit der Zustellung
 
 Einspruch, so überweist die zuständige Stelle der Gemeinde die Akten der zuständigen Staatsanwaltschaft
+
 [Fassung vom 11. 6. 2009] .
+
 Art. 60
 3. Strafverfahren
-
 1 Die urteilende Behörde orientiert die Gemeinde über den Ausgang des Strafverfahrens.
 2 Die Bussen fallen in die Gemeindekasse.
 
@@ -932,10 +1096,10 @@ die Finanzierungsgrundsätze.
 3 Das Reglement bestimmt, inwieweit die Unternehmen den Vorschriften über den Finanzhaushalt der
 
 Gemeinden unterstehen.
+
 Art. 67
 Beteiligung an privatrechlichen Institutionen
 Die Gemeinden können sich an privatrechtlichen Institutionen beteiligen.
-
 Art. 68
 Erfüllung durch Dritte
 1 Die Gemeinden ordnen die Zuständigkeit zur Übertragung von Aufgaben an Dritte in einem Reglement.
@@ -965,7 +1129,10 @@ Für die Archivführung gelten die Vorschriften der kantonalen Gesetzgebung übe
 6. Finanzhaushalt
 Art. 70
 Grundsatz
-1 Die Gemeinde sorgt für
+1 Der Regierungsrat erlässt Vorschriften über den Finanzhaushalt der Gemeinden. Er orientiert sich dabei
+
+am Harmonisierten Rechnungslegungsmodell 2 (HRM2). [Fassung vom 28. 3. 2012]
+2 Die Gemeinde sorgt für [Die Absätze 2 bis 4 entsprechen den bisherigen Absätzen 1 bis 3]
 
 a
 
@@ -979,8 +1146,12 @@ c
 
 ein aussagekräftiges und vergleichbares Rechnungswesen.
 
-2 Sie setzt die für ihre Verhältnisse angemessenen Führungsinstrumente ein.
-3 Der Regierungsrat kann dazu Mindestvorschriften erlassen.
+3 Sie setzt die für ihre Verhältnisse angemessenen Führungsinstrumente ein. [Die Absätze 2 bis 4
+
+entsprechen den bisherigen Absätzen 1 bis 3]
+4 Der Regierungsrat kann dazu Mindestvorschriften erlassen. [Die Absätze 2 bis 4 entsprechen den
+
+bisherigen Absätzen 1 bis 3]
 
 Art. 71
 Verantwortlichkeit
@@ -995,40 +1166,45 @@ die zur Prüfung der Gemeinderechnung befähigt sind.
 
 den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen.
 Art. 73
-Finanzhaushaltsgleichgewicht
-1 Der Voranschlag ist so auszugestalten, dass der Finanzhaushalt ausgeglichen ist.
-2 Ein Aufwandüberschuss kann budgetiert werden, wenn er durch Eigenkapital gedeckt ist oder wenn
 
-Aussicht auf Deckung gemäss Artikel 74 besteht.
-3 Der Regierungsrat erlässt Mindestvorschriften über die Abschreibungen.
+Finanzhaushaltsgleichgewicht
+1 Das Budget [Fassung vom 28. 3. 2012] ist so auszugestalten, dass der Finanzhaushalt ausgeglichen ist.
+2 Ein Defizit der Erfolgsrechnung kann budgetiert werden, wenn es durch einen Bilanzüberschuss gedeckt
+
+ist oder wenn Aussicht auf Deckung gemäss Artikel 74 besteht. [Fassung vom 28. 3. 2012]
+3 Der Regierungsrat erlässt Vorschriften [Fassung vom 28. 3. 2012] über die Abschreibungen.
 
 Art. 74
-
 Bilanzfehlbetrag
-1 Der Bilanzfehlbetrag muss innert acht Jahren seit der erstmaligen Bilanzierung abgeschrieben sein.
-2 Der Bilanzfehlbetrag darf einen Drittel des ordentlichen Jahressteuerertrages nicht übersteigen.
-3 Budgetiert die Gemeinde einen Aufwandüberschuss, der nicht durch Eigenkapital gedeckt werden kann,
+1 Der Bilanzfehlbetrag muss innert acht Jahren seit der erstmaligen Bilanzierung abgetragen [Fassung
 
-weist der Gemeinderat im Finanzplan aus, wie der Fehlbetrag auszugleichen ist. Der Finanzplan ist dem
-für die Beschlussfassung über den Voranschlag zuständigen Organ und der zuständigen Stelle der Justiz-,
-Gemeinde- und Kirchendirektion vorgängig zur Kenntnis zu bringen.
+vom 28. 3. 2012] sein.
+2 Der Bilanzfehlbetrag darf einen Drittel des ordentlichen Jahressteuerertrages nicht übersteigen.
+3 Budgetiert die Gemeinde ein Defizit der Erfolgsrechnung, das nicht durch einen Bilanzüberschuss
+
+gedeckt werden kann, weist der Gemeinderat im Finanzplan aus, wie der Bilanzfehlbetrag auszugleichen
+ist. Der Finanzplan ist dem für die Beschlussfassung über das Budget zuständigen Organ und der
+zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion vorgängig zur Kenntnis zu bringen.
+[Fassung vom 28. 3. 2012]
+
 Art. 75
 Sanierungsmassnahmen
 1 Weist die Gemeinde seit drei Jahren einen Bilanzfehlbetrag aus, erarbeitet sie vor dem Beschluss über
 
-den nächsten Voranschlag einen Finanzplan mit Sanierungsmassnahmen.
-2 Der Finanzplan mit Sanierungsmassnahmen legt die Abschreibung des Bilanzfehlbetrages innerhalb der
+das nächste Budget [Fassung vom 28. 3. 2012] einen Finanzplan mit Sanierungsmassnahmen.
+2 Der Finanzplan mit Sanierungsmassnahmen legt die Abtragung [Fassung vom 28. 3. 2012] des
 
-Frist gemäss Artikel 74 Absatz 1 fest. Er ist der zuständigen Stelle der Justiz-, Gemeinde- und
-Kirchendirektion zur Kenntnis zu bringen.
+Bilanzfehlbetrages innerhalb der Frist gemäss Artikel 74 Absatz 1 fest. Er ist der zuständigen Stelle der
+Justiz-, Gemeinde- und Kirchendirektion zur Kenntnis zu bringen.
 Art. 76
 Massnahmen des Regierungsrates
-1 Der Regierungsrat legt kantonal letztinstanzlich den Voranschlag und die Steueranlage der Gemeinde
+1 Der Regierungsrat legt kantonal letztinstanzlich das Budget und die Steueranlage der Gemeinde fest,
 
-fest, wenn [Einleitungssatz Fassung vom 10. 4. 2008]
+wenn [Einleitungssatz Fassung vom 28. 3. 2012]
 a
 
-der Bilanzfehlbetrag gemäss Voranschlag das Mass von Artikel 74 Absatz 2 übersteigt,
+der Bilanzfehlbetrag gemäss Budget [Fassung vom 28. 3. 2012] das Mass von Artikel 74 Absatz 2
+übersteigt,
 
 b
 
@@ -1037,38 +1213,39 @@ gemäss Artikel 75 vorlegt oder
 
 c
 
-die Gemeinde einen Beschluss über den Voranschlag oder die Steueranlage fasst, der dem
-nachgeführten Finanzplan mit Sanierungsmassnahmen widerspricht.
+die Gemeinde einen Beschluss über das Budget [Fassung vom 28. 3. 2012] oder die Steueranlage
+fasst, das dem nachgeführten Finanzplan mit Sanierungsmassnahmen widerspricht.
 
-2 Der Regierungsrat legt im Rahmen von Absatz 1 den Voranschlag so fest, dass er ausgeglichen ist und
+2 Der Regierungsrat legt im Rahmen von Absatz 1 das Budget so fest, dass es ausgeglichen ist und der
 
-der Bilanzfehlbetrag gemäss Artikel 74 Absatz 1 abgeschrieben wird. Er kann dazu die Einnahmen der
-Gemeinde erhöhen oder deren Ausgaben kürzen, soweit sich die Gemeinde nicht gegenüber Dritten
-verbindlich verpflichtet hat.
+Bilanzfehlbetrag gemäss Artikel 74 Absatz 1 abgetragen wird. Er kann dazu die Einnahmen der Gemeinde
+erhöhen oder deren Ausgaben kürzen, soweit sich die Gemeinde nicht gegenüber Dritten verbindlich
+verpflichtet hat. [Fassung vom 28. 3. 2012]
 Art. 77
-Gemeinden ohne Voranschlag
-1 Der Regierungsrat beschliesst den Voranschlag und legt unter Berücksichtigung von Artikel 74 die
+Gemeinden ohne Budget [Fassung vom 28. 3. 2012]
+1 Der Regierungsrat beschliesst das Budget [Fassung vom 28. 3. 2012] und legt unter Berücksichtigung
 
-Steueranlage fest, wenn das zuständige Gemeindeorgan den Voranschlag bis zum 30. Juni des
-Rechnungsjahres nicht beschlossen hat. Sein Beschluss ist kantonal letztinstanzlich. [Fassung vom 10. 4.
-2008]
+von Artikel 74 die Steueranlage fest, wenn das zuständige Gemeindeorgan den Voranschlag bis zum 30.
+Juni des Rechnungsjahres nicht beschlossen hat. Sein Beschluss ist kantonal letztinstanzlich. [Fassung
+vom 10. 4. 2008]
 2 Der Gemeinderat informiert die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion mit Kopie
 
-an das Regierungsstatthalteramt über das weitere Vorgehen, wenn das zuständige Organ den
-Voranschlag bis Ende des Vorjahres nicht beschlossen hat. [Fassung vom 28. 3. 2006]
+an das Regierungsstatthalteramt über das weitere Vorgehen, wenn das zuständige Organ das Budget
+[Fassung vom 28. 3. 2012] bis Ende des Vorjahres nicht beschlossen hat. [Fassung vom 28. 3. 2006]
 Art. 78
 Besondere Befugnisse der kantonalen Fachstelle
 1 Die zuständige kantonale Stelle berät und beaufsichtigt die Gemeinden im Bereich des
 
 Finanzhaushaltes.
-2 Sie erlässt ein Handbuch, das die Grundlagen des kommunalen Finanzhaushaltes darstellt und dessen
 
-Handhabung detailliert beschreibt. [Fassung vom 23. 6. 2004]
+2 Sie erlässt eine Arbeitshilfe, welche [Fassung vom 28. 3. 2012] die Grundlagen des kommunalen
+
+Finanzhaushaltes darstellt und dessen Handhabung detailliert beschreibt. [Fassung vom 23. 6. 2004]
 3 Sie bewilligt
 
 a
 
-Ausnahmen vom Mindestabschreibungssatz,
+... [Aufgehoben am 28. 3. 2012]
 
 b
 
@@ -1080,7 +1257,6 @@ weitere Abweichungen von den Vorschriften über den Finanzhaushalt, soweit die A
 durch neue Formen der Verwaltungsführung begründet sind.
 
 Art. 79 [Fassung vom 24. 3. 2010]
-
 Entwicklung der Finanzlage
 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion betreibt gestützt auf die Finanzplanung
 ein System für die Früherkennung von Fehlentwicklungen bei den Finanzhaushalten der
@@ -1143,6 +1319,7 @@ gefährdet erscheint und das übergeordnete Gemeindeorgan nicht wirksam einschre
 Absatz 3 und das Antragsrecht nach Artikel 81 Absatz 4 bei Behördenmitgliedern zu. Sie oder er ist befugt,
 das Abberufungsverfahren bei Personen im Arbeitsverhältnis mit bestimmter Amtsdauer von Amtes wegen
 einzuleiten. [Fassung vom 24. 3. 2010]
+
 3 Zuständig für die Abberufung gemäss Artikel 81 Absatz 4 ist [Absatz 3 eingefügt am 24. 3. 2010]
 
 a
@@ -1159,7 +1336,6 @@ Art. 83 [Fassung vom 24. 3. 2010]
 1 Vor dem Verhängen einer Disziplinarmassnahme ist der betroffenen Person Gelegenheit zu geben, die
 
 Akten einzusehen, Beweisanträge zu stellen und sich zur Sache zu äussern.
-
 2 Mit der Eröffnung eines Abberufungsverfahrens ist die betroffene Person im Amt eingestellt.
 3 Das der betroffenen Person übergeordnete Gemeindeorgan kann die Auszahlung des Gehalts vorläufig
 
@@ -1282,6 +1458,7 @@ Gebiet und dessen Wohnbevölkerung.
 Art. 109
 Namen und Wappen
 1 Die Gemeinden führen ihre bisherigen Namen und Wappen.
+
 2 Namen und Wappen können mit Genehmigung des Regierungsrates geändert werden.
 
 Art. 110
@@ -1290,7 +1467,6 @@ Den Einwohnergemeinden obliegen alle Gemeindeaufgaben, die nicht aufgrund besond
 von einer anderen gemeinderechtlichen Körperschaft erfüllt werden.
 Art. 111
 Bürgerrecht
-
 Das Gemeindebürgerrecht wird durch die kantonale Bürgerrechtsgesetzgebung geregelt.
 2. Burgergemeinden und burgerliche Korporationen
 Art. 112
@@ -1349,6 +1525,7 @@ Art. 116
 5. Vertretung nicht organisierter Burgerschaften
 1 Wo keine Burgergemeinde besteht, vertritt der Einwohnergemeinderat die Burgerschaft.
 2 Er besorgt die Verwaltung allfälligen Burgervermögens, das keiner burgerlichen Körperschaft gehört.
+
 3 Seine Beschlüsse über die Verwendung des Burgervermögens bedürfen zu ihrer Gültigkeit der
 
 Genehmigung der zuständigen kantonalen Stelle. Deren Verfügung unterliegt der Beschwerde an die
@@ -1358,14 +1535,15 @@ Burgerliche Korporationen
 Als burgerliche Korporationen werden die burgerlichen Gesellschaften oder Zünfte der Burgergemeinde
 Bern und die burgerlichen Nutzungskörperschaften anerkannt.
 3. Gemischte Gemeinden
-
 Art. 118
 Begriff
 1 Die gemischten Gemeinden sind Vereinigungen der Einwohnergemeinden mit einer oder mehreren am
 
 Ort bestehenden Burgergemeinden.
 2 Neugründungen sind unzulässig.
+3 Eine Einwohnergemeinde und eine bestehende gemischte Gemeinde können sich zu einer gemischten
 
+Gemeinde zusammenschliessen. [Eingefügt am 23. 9. 2012]
 Art. 119
 Rechtliche Stellung
 1 Die gemischten Gemeinden treten an die Stelle der Einwohner- und der Burgergemeinde.
@@ -1426,7 +1604,6 @@ bestehende öffentlich-rechtliche [Fassung vom 17. 6. 2007] Gebietskörperschaft
 
 zur Erfüllung. Sie können weitere Aufgaben übernehmen, soweit die Gesamtgemeinden diese nicht selbst
 erfüllen.
-
 Art. 124
 Bildung
 Die Bildung von Unterabteilungen bedarf der Zustimmung des Regierungsrates. Sein Beschluss ist
@@ -1482,6 +1659,7 @@ erfordert deren Zustimmung.
 
 Beachtung einer Frist von mindestens sechs Jahren austreten, wenn dadurch die Erfüllung der Aufgaben
 der Gesamtkirchgemeinde nicht übermässig erschwert wird.
+
 4 Tritt eine Kirchgemeinde aus, hat sie keinen Anspruch auf das Finanzvermögen der
 
 Gesamtkirchgemeinde, sofern das Organisationsreglement der Gesamtkirchgemeinde nichts anderes
@@ -1495,7 +1673,6 @@ Bestimmungen der Kirchengesetzgebung.
 3 Löst sich eine Gesamtkirchgemeinde auf, haften die betroffenen Kirchgemeinden für den
 
 Schuldenüberschuss.
-
 6. Gemeindeverbände
 Art. 130
 Begriff
@@ -1615,6 +1792,7 @@ Grenzüberschreitende Zusammenarbeit und Beizug Dritter
 
 Regionalkonferenzen und die Mitgliedschaft von bernischen Gemeinden in entsprechenden
 ausserkantonalen Organisationen durch Vertrag mit den betreffenden Kantonen.
+
 2 Für die Behandlung von überregionalen Angelegenheiten können die Regionalkonferenzen die
 
 benachbarten Regionalkonferenzen oder einzelne Nachbargemeinden beiziehen oder konsultieren. Die
@@ -1724,7 +1902,6 @@ Regionalkonferenzen unterliegen der Genehmigung durch die zuständige kantonale 
 5 Die amtlichen Bekanntmachungen der Regionalkonferenzen werden in den amtlichen Anzeigern
 
 veröffentlicht. [Eingefügt am 24. 3. 2010]
-
 Art. 145 [Eingefügt am 17. 6. 2007]
 Regionalversammlung
 1. Zusammensetzung, Weisungsrecht
@@ -1793,6 +1970,7 @@ Kommissionen
 2 Sie bestimmt Aufgaben, Zuständigkeit, Organisation und Zusammensetzung der Kommissionen.
 
 Vorbehalten bleiben die Bestimmungen der besonderen Gesetzgebung.
+
 3 Die Mitgliedschaft von Gemeindevertreterinnen und Gemeindevertretern in Kommissionen endet, wenn
 
 die betroffenen Personen aus ihren Funktionen in der vertretenen Gemeinde ausscheiden oder ihren
@@ -1957,7 +2135,8 @@ Art. 154 [Eingefügt am 17. 6. 2007]
 Finanzhaushalt
 1 Die Regionalkonferenzen führen ihren Finanzhaushalt nach den für die Gemeinden geltenden
 
-Bestimmungen. Die Bildung von Eigenkapital ist zulässig. [Fassung vom 24. 3. 2010]
+Bestimmungen. Die Bildung eines Bilanzüberschusses ist zulässig. [Fassung vom 28. 3. 2012]
+
 2 Die Geschäftsleitung ist verantwortlich für die Führung des Finanzhaushalts.
 3 Die Rechnungsprüfung erfolgt durch ein unabhängiges Kontrollorgan. Artikel 37 Absatz 2 gilt
 
@@ -1973,7 +2152,6 @@ werden auf die Gemeinden nach Massgabe ihrer Einwohnerzahl verteilt.
 3 Der Kanton gewährt angemessene Beiträge an die Verwaltungskosten der Regionalkonferenzen in
 
 Form von Grundbeiträgen und zusätzlichen Pro-Kopf-Beiträgen. Die Übersetzungskosten der
-
 Regionalkonferenz Biel/Bienne-Seeland-Jura bernois werden durch erhöhte Beiträge entschädigt.
 4 Die besondere Gesetzgebung regelt die Kostenverteilung und die Ausrichtung von Staatsbeiträgen an
 
@@ -2014,9 +2192,9 @@ Anwendung.
 9. Übergangs- und Schlussbestimmungen [Titel Fassung vom 17. 6. 2007]
 Art. 159 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
 Finanzhaushaltsgleichgewicht
-1 Die Frist zur Abschreibung des Bilanzfehlbetrages gemäss Artikel 74 beginnt mit dem Inkrafttreten
+1 Die Frist zur Abtragung [Fassung vom 28. 3. 2012] des Bilanzfehlbetrages gemäss Artikel 74 beginnt mit
 
-dieses Gesetzes.
+dem Inkrafttreten dieses Gesetzes.
 2 Für Gemeinden, die bei Inkrafttreten dieses Gesetzes bereits einen Bilanzfehlbetrag aufweisen, legt der
 
 Regierungsrat zusammen mit der betroffenen Gemeinde innerhalb eines Jahres einen verbindlichen
@@ -2030,7 +2208,6 @@ Höchstaltersgrenzen (Art. 35 Abs. 4) gilt ab dem Zeitpunkt des Inkrafttretens. 
 im Hauptamt oder im Nebenamt mit einer vergleichbaren Belastung besteht jedoch eine Übergangsfrist
 von drei Jahren zur Anpassung der Vorschriften. [Eingefügt am 23. 6. 2004]
 Art. 161 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
-
 Vorschriften des Regierungsrates
 1 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes nötigen Vorschriften.
 2 Er erlässt namentlich Vorschriften über
@@ -2093,6 +2270,7 @@ Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invali
 Art. 163 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
+
 a
 
 Gemeindegesetz vom 20. Mai 1973,
@@ -2121,7 +2299,6 @@ Dekret vom 9. Januar 1919 über das Busseneröffnungsverfahren in den Gemeinden.
 Art. 164 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-
 Bern, 16. März 1998
 Im Namen des Grossen Rates
 Der Präsident: Seiler
@@ -2159,6 +2336,7 @@ Baugesetz, BAG 09–64 (II.), in Kraft am 1. 9. 2009
 31.3.2009 G
 über die politischen Rechte, BAG 09–111 (II.), in Kraft am 1. 1. 2010
 31.3.2009 G
+
 über die Archivierung, BAG 09–146 (Art. 28), in Kraft am 1. 1. 2010
 11.6.2009 G
 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
@@ -2167,3 +2345,7 @@ am 1. 1. 2011
 BAG 10–75, in Kraft am 1. 11. 2010
 15.5.2011 G
 Kantonales Energiegesetz, BAG 11–91 (Art. 73), in Kraft am 1. 1. 2012
+28.3.2012 G
+BAG 12 –67, in Kraft am 1. 1. 2013
+23.9.2012 G
+BAG 12 –83, in Kraft am 1. 1. 2013
