@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "211.2.1"
 title: "Zivilstandsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/18654/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/18657/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4354"
 format: "pdf"
 ---
@@ -21,8 +21,6 @@ gestützt auf die Zivilstandsverordnung des Bundes vom 1. Juni 1953
 (ZStV);
 gestützt auf Artikel 3 der Bundesverordnung vom 22. Dezember 1980 über
 den Heimatschein;
-gestützt auf Artikel 21 des Einführungsgesetzes vom 22. November 1911
-zum Schweizerischen Zivilgesetzbuch für den Kanton Freiburg;
 gestützt auf die Botschaft des Staatsrats vom 14. Juni 2004;
 auf Antrag dieser Behörde,
 
@@ -36,27 +34,33 @@ Zweck
 1 Dieses Gesetz führt die Gesetzgebung des Bundes über den Zivilstand
 
 aus; es hat daher zum Ziel:
-a) die für das Zivilstandswesen zuständigen Behörden und das
+a) die für das Zivilstandswesen zuständigen
 anwendbare Verfahren zu bezeichnen;
+
+Behörden
+
+und
+
+das
+
 b) die Zivilstandsämter zu organisieren;
 c) das Dienstverhältnis der Zivilstandsbeamtinnen und -beamten zu
 regeln;
 d) die Aufsicht über die Zivilstandsämter zu regeln.
 2 Es enthält ausserdem die kantonalen Bestimmungen über das
 Zivilstandswesen.
-
-1
-
-Zivilstandsgesetz
-
 Art. 2
-
-211.2.1
 
 Grundsatz
 
 Die Tätigkeiten auf dem Gebiet des Zivilstandswesens sind eine Aufgabe
 des Staates.
+1
+
+Zivilstandsgesetz
+
+211.2.1
+
 2. KAPITEL
 Organisation
 1. Behörden
@@ -75,12 +79,8 @@ anderen Behörde übertragen sind.
 1) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
 Art. 4
-
 Amt
-
-1
-
-Das für das Zivilstandswesen zuständige Amt 1) (das Amt) ist das
+1 Das für das Zivilstandswesen zuständige Amt 1) (das Amt) ist das
 Vollzugsorgan der Direktion. Als solches nimmt es vor allem die Aufgaben
 im Bereich der Aufsicht über das Zivilstandswesen wahr, die ihm von der
 Direktion übertragen werden.
@@ -98,24 +98,29 @@ den Zuständigkeitsbereich der kantonalen Zivilstandbeamtin oder des
 kantonalen Zivilstandsbeamten fallen.
 2 Sie sind für das Ausstellen von Heimatscheinen zuständig.
 
-2
-
-Zivilstandsgesetz
-
 Art. 6
 
-211.2.1
-
 Kantonale Zivilstandsbeamtin, kantonaler Zivilstandsbeamter
-
-1
 
 Der Staatsrat kann für besondere Zivilstandshandlungen eine oder
 mehrere Personen als kantonale Zivilstandsbeamtinnen oder -beamte
 bezeichnen.
+
+1
+
 2 Sie sind für den ganzen Kanton zuständig.
-3 Die Bestimmungen, die für Zivilstandsbeamtinnen und -beamte
+
+2
+
+Zivilstandsgesetz
+
+211.2.1
+
+Die Bestimmungen, die für Zivilstandsbeamtinnen und -beamte
 anwendbar sind, gelten im Übrigen auch für sie.
+
+3
+
 Art. 7
 Kompetenzverteilung
 Der Staatsrat regelt die Kompetenzverteilung zwischen den
@@ -132,9 +137,10 @@ Amtskreise
 2 Der Staatsrat legt die Zivilstandskreise fest und bestimmt für jeden Kreis
 
 den Amtssitz des Zivilstandsamtes.
+
 Art. 9
 Ernennung von Zivilstandsbeamtinnen und Zivilstandsbeamten
-Der Staatsrat ernennt für jeden Zivilstandskreis eine oder mehrere
+1 Der Staatsrat ernennt für jeden Zivilstandskreis eine oder mehrere
 Personen als Zivilstandsbeamtinnen oder -beamte sowie eine oder mehrere
 Personen für deren Stellvertretung.
 2 Sobald sie vereidigt sind, können die Zivilstandsbeamtinnen und
@@ -143,18 +149,16 @@ Personen für deren Stellvertretung.
 sowie ihre Stellvertreterinnen und Stellvertreter in der Amtsführung
 verhindert sind, bezeichnet das Amt eine ausserordentliche Stellvertreterin
 oder einen ausserordentlichen Stellvertreter.
-1
-
 Art. 10
-
 Voraussetzungen für die Ernennung
-
-1
-
 Zur Zivilstandsbeamtin oder zum Zivilstandsbeamten kann ernannt
 werden, wer die im Bundesrecht festgelegten Voraussetzungen erfüllt und
 über ein eidgenössisches Fähigkeitszeugnis für kaufmännische Angestellte
 oder eine als gleichwertig anerkannte Ausbildung verfügt.
+2 Die ernannte Person muss sich verpflichten, Kurse zu besuchen und die
+Prüfung für den eidgenössischen Fachausweis für Zivilstandsbeamtinnen
+und -beamte abzulegen.
+1
 
 3
 
@@ -162,25 +166,19 @@ Zivilstandsgesetz
 
 211.2.1
 
-2 Die ernannte Person muss sich verpflichten, Kurse zu besuchen und die
-
-Prüfung für den eidgenössischen Fachausweis für Zivilstandsbeamtinnen
-und -beamte abzulegen.
 3. Zivilstandsämter
 Art. 11
+
 Leitung
+
 Eine Zivilstandsbeamtin oder ein Zivilstandsbeamter des Amtskreises, für
 den sie oder er ernannt wurde, wird mit der administrativen Leitung des
 Zivilstandsamtes beauftragt.
 Art. 12
-
 Lokale für Trauungen und die Eintragung von Partnerschaften
-
 1 Trauungen und Eintragungen von Partnerschaften finden grundsätzlich im
-
 Lokal des gewählten Zivilstandsamtes statt.
 2 Trauungen und Eintragungen von Partnerschaften können auch in anderen
-
 offiziellen Lokalen, die auf den Vorschlag einer Gemeinde hin vom Amt
 zuvor gutgeheissen worden sind, stattfinden. Für die Kosten dieser Lokale
 kommen deren Eigentümer auf. Diese können von den Brautleuten oder den
@@ -204,17 +202,18 @@ Gegen die kantonalen Zivilstandsbeamtinnen und -beamten und die bei den
 Zivilstandsämtern angestellten Personen können die von der
 Bundesgesetzgebung vorgesehenen Disziplinarmassnahmen ergriffen
 werden.
-4
-
-Zivilstandsgesetz
-
 Art. 15
-
-211.2.1
 
 Zuständigkeiten
 
 1 Die Direktion spricht die Verweise und Bussen aus.
+
+4
+
+Zivilstandsgesetz
+
+211.2.1
+
 2 Der Staatsrat entscheidet über Amtsenthebungen.
 
 Art. 16
@@ -226,6 +225,7 @@ Disziplinarmassnahmen können nur nach einer Untersuchung
 ausgesprochen werden, die innerhalb von 6 Monaten nach Entdeckung des
 Vergehens eröffnet worden sein muss.
 2 Die Untersuchung wird von der Direktion eröffnet und geführt.
+
 Art. 17
 
 b) Eröffnung der Untersuchung
@@ -256,28 +256,32 @@ a) Akteneinsicht
 1 Die Direktion informiert die betroffene Person über den Abschluss der
 Untersuchung und teilt ihr mit, wo sie die Akten einsehen kann.
 2 Die betroffene Person hat das Recht, das Dossier einzusehen.
-3 Die Einsichtnahme in gewisse Aktenstücke kann jedoch verweigert
+
+Die Einsichtnahme in gewisse Aktenstücke kann jedoch verweigert
 werden, wenn:
 a) ein überwiegendes öffentliches oder privates Interesse verlangt, dass
 ein Aktenstück der betroffenen Person gegenüber geheim gehalten
 wird;
+
+3
+
+b) es im Interesse einer andern Untersuchung erforderlich ist.
+
 5
 
 Zivilstandsgesetz
 
 211.2.1
 
-b) es im Interesse einer andern Untersuchung erforderlich ist.
-4 Wurde der betroffenen Person die Einsichtnahme in ein Aktenstück
+Wurde der betroffenen Person die Einsichtnahme in ein Aktenstück
 verweigert, so darf dieses zu ihrem Nachteil nur benützt werden, wenn die
 zuständige Behörde ihr den wesentlichen Inhalt mitgeteilt und ihr
 Gelegenheit gegeben hat, sich dazu zu äussern.
+4
+
 Art. 20
-
 b) Rechtfertigungsschrift und zusätzliche Untersuchung
-
 1 Die betroffene Person kann innert 30 Tagen nach Erhalt der Mitteilung
-
 über den Abschluss der Untersuchung eine Rechtfertigungsschrift an die
 Disziplinarbehörde richten oder eine zusätzliche Untersuchung verlangen.
 2 Wenn die Disziplinarbehörde dem Antrag auf eine zusätzliche
@@ -289,7 +293,7 @@ Die Disziplinarverfügung ist schriftlich unter Angabe der Gründe zu
 eröffnen.
 Art. 22
 Verjährung
-Das Recht, eine Disziplinarmassnahme zu verfügen, verjährt nach 18
+1 Das Recht, eine Disziplinarmassnahme zu verfügen, verjährt nach 18
 Monaten seit der Eröffnung der Untersuchung.
 2 Diese Frist steht still während der Dauer eines Strafverfahrens sowie
 während eines Beschwerdeverfahrens gegen die Disziplinarverfügung.
@@ -298,8 +302,6 @@ nach 5 Jahren seit der Begehung der vorgeworfenen Verfehlung.
 4
 Ist vor Ablauf der Verjährungsfrist eine erstinstanzliche
 Disziplinarverfügung ergangen, so tritt die Verjährung nicht mehr ein.
-1
-
 Art. 23
 
 Kosten
@@ -311,25 +313,20 @@ wurden, so können die Kosten der Person auferlegt werden, wenn diese
 durch ihr Verschulden oder durch ihre Leichtfertigkeit die Eröffnung der
 Disziplinaruntersuchung verursacht oder ihren Verlauf erschwert hat.
 Art. 24
-
 b) Begriff
-
 Kosten im Sinne von Artikel 23 sind alle speziell durch die Untersuchung
 verursachten Auslagen, namentlich die Honorare für Drittpersonen, die
+Übersetzungs- und Veröffentlichungskosten sowie die Fahrkosten und
+Mahlzeitenvergütungen.
 6
 
 Zivilstandsgesetz
 
 211.2.1
 
-Übersetzungs- und Veröffentlichungskosten sowie die Fahrkosten und
-Mahlzeitenvergütungen.
 Art. 25
-
 Parteientschädigung
-
 1 Ergibt die Untersuchung keine Verfehlung von Dienstpflichten und gab
-
 die betroffene Person weder durch ihr Verschulden noch durch ihre
 Leichtfertigkeit Anlass zur Untersuchung, so hat sie Anspruch auf eine
 Entschädigung der Kosten, die für die Wahrung ihrer Interessen nötig
@@ -340,9 +337,7 @@ verletzt worden ist.
 3 Das Gesuch um eine Parteientschädigung muss eingereicht werden, bevor
 der Entscheid getroffen wird.
 Art. 26
-
 Ergänzendes Recht
-
 Im Übrigen gilt für das Disziplinarverfahren das Gesetz über die
 Verwaltungsrechtspflege.
 4. KAPITEL
@@ -353,43 +348,65 @@ Weitere Verzeichnisse
 
 Der Staatsrat kann vorschreiben, dass zusätzlich zu den vom Bundesrecht
 vorgesehenen Verzeichnissen weitere Verzeichnisse geführt werden.
+Art. 27a Namensänderung
+Das Amt ist dafür zuständig, einer Person die Änderung ihres Namens zu
+bewilligen.
 Art. 28
-
 Trauungszeiten
-
 1 Der Staatsrat legt die Zeiten für die Trauungen und die Eintragung von
-
 Partnerschaften fest.
 2 Er berücksichtigt dabei die Erwartungen der Bevölkerung.
 
 Art. 29
-
 Fälle mit Auslandbezug
-
 Der Staatsrat kann vorsehen, dass Fälle mit Auslandbezug der Direktion
 oder dem Amt zur Prüfung unterbreitet werden.
-Art. 30
-
-Findelkind
-
-1
-
-Wer ein Kind unbekannter Abstammung findet, muss die Direktion
-benachrichtigen.
-2 Diese Behörde geht nach den Bestimmungen des Bundesrechts vor.
+Art. 29a Umgehung des Ausländerrechts
+Scheint ein Eheschliessungsverfahren darauf ausgerichtet, die
+Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und
 
 7
 
 Zivilstandsgesetz
 
-Art. 31
-
 211.2.1
 
+Ausländern zu umgehen, so organisiert das Amt die Anhörung der
+Brautleute und die Feststellung des Sachverhalts sowie den Entscheid.
+Art. 29b
+
+Ungültigerklärung wegen eines unbefristeten
+Ungültigkeitsgrundes
+1 Die Staatsanwaltschaft ist die zuständige Behörde für die Einreichung
+einer Klage auf Ungültigerklärung der Ehe oder der eingetragenen
+Partnerschaft wegen eines unbefristeten Ungültigkeitsgrundes.
+2 Die Amtsträgerinnen und Amtsträger des Staates und der Gemeinden
+erstatten der Staatsanwaltschaft Mitteilung, wenn ihnen in Ausübung ihres
+Amtes ein Fall von Eheungültigkeit wegen eines unbefristeten
+Ungültigkeitsgrundes zur Kenntnis gelangt.
+
+Art. 29c Adoption
+Die Direktion ist für die Aussprechung der Adoption zuständig; die
+Beschwerde an das Kantonsgericht bleibt vorbehalten.
+2 Das Friedensgericht ist zuständig für die Zustimmung zur Adoption eines
+bevormundeten Kindes.
+3 Der Staatsrat regelt das Verfahren auf dem Verordnungsweg. Er bestimmt
+ausserdem:
+a) die Behörde, die für die Vermittlung von Kindern zur späteren
+Adoption zuständig ist;
+b) die Behörde, die für die Durchführung der Untersuchung nach Artikel
+268a ZGB zuständig ist.
+1
+
+Art. 30
+Findelkind
+1 Wer ein Kind unbekannter Abstammung findet, muss die Direktion
+benachrichtigen.
+2 Diese Behörde geht nach den Bestimmungen des Bundesrechts vor.
+
+Art. 31
 Bestattung, Kremation oder Leichentransport
-
 1 Der Oberamtmann kann ausnahmsweise bewilligen, dass eine Leiche vor
-
 der Anzeige des Todes oder des Leichenfundes bestattet, kremiert oder
 transportiert wird.
 2 Die Staatsanwältin oder der Staatsanwalt verfügt über dieselbe
@@ -398,14 +415,24 @@ Art. 32
 Einordnung und Aufbewahrung von Belegen
 Der Staatsrat erlässt die Vorschriften für die Einordnung und die
 Aufbewahrung von Belegen.
+8
+
+Zivilstandsgesetz
+
+211.2.1
+
 5. KAPITEL
 Haftpflicht
 Art. 33
+
 Zuständige Behörde und Verfahren
+
 Die Beurteilung von Haftpflichtansprüchen nach Artikel 46 ZGB richtet
 sich nach der Zivilprozessordnung und dem Justizgesetz.
 Art. 34
+
 Rückgriff
+
 Der Rückgriff des Staates auf die Person, die den Schaden verschuldet hat,
 richtet sich nach dem Gesetz über die Haftung der Gemeinwesen und ihrer
 Amtsträger.
@@ -413,35 +440,20 @@ Amtsträger.
 Verfahren
 1. Verwaltungsverfahren
 Art. 35
-
 Im Allgemeinen
-
 Das Verfahren vor den Zivilstandsbehörden und den zuständigen
 Beschwerdebehörden richtet sich nach dem Gesetz über die
 Verwaltungsrechtspflege.
 Art. 36
-
 Rechtsmittel
-
-1
-
-Gegen die Entscheide von Zivilstandsbeamtinnen und -beamten,
+1 Gegen die Entscheide von Zivilstandsbeamtinnen und -beamten,
 kantonalen Zivilstandsbeamtinnen und -beamten sowie des Amts kann bei
 der Direktion Beschwerde geführt werden.
 2 Die von der Direktion gefällten Entscheide können beim Kantonsgericht
 mit Beschwerde angefochten werden.
-8
-
-Zivilstandsgesetz
-
 Art. 37
-
-211.2.1
-
 Zusammenarbeit mit anderen Behörden
-
 1 Zusätzlich zu den im Bundesrecht vorgesehenen Mitteilungen melden die
-
 Zivilstandsbeamtinnen oder -beamten:
 a) dem Amt und der kantonalen Behörde für Fremdenpolizei 1): die
 Zivilstandssachen über ausländische Staatsangehörige;
@@ -449,6 +461,13 @@ b) dem für den Wohnsitz der verstorbenen Person zuständigen
 Friedensgericht: die Todesfälle, die sich in dessen Kreis ereignet haben;
 c) der mit der Erhebung der Erbschaftssteuer beauftragten Behörde 2): die
 Eintragungen in das Todesregister;
+
+9
+
+Zivilstandsgesetz
+
+211.2.1
+
 d) dem für Einbürgerungen zuständigen Amt 3): die Zivilstandsachen von
 Personen, die ein Einbürgerungsgesuch eingereicht haben;
 e) der Einwohnerkontrolle der betreffenden Gemeinde: jede ihnen
@@ -463,27 +482,27 @@ der Mitteilung an.
 
 2. Zivilverfahren
 Art. 38
+
 Gerichtliche Klagen
-1 Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident
+
+Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident
 entscheidet über:
 a) die Klage auf Eintragung von streitigen Angaben über den
 Personenstand sowie auf Berichtigung oder auf Löschung einer
 Eintragung (Art. 42 ZGB);
 b) die allgemeine Feststellungsklage in Angelegenheiten des
 Personenstandes.
+1
+
 2 Die Zivilprozessordnung ist anwendbar.
+
 3. Strafverfahren
 Art. 39
+
 Verfolgung und Beurteilung
+
 Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
-
-9
-
-Zivilstandsgesetz
-
 Art. 40
-
-211.2.1
 
 Anzeigepflicht
 
@@ -496,7 +515,14 @@ wenn sie konkrete Verdachtsgründe dafür haben, dass eine solche
 Direktion verpflichtet, für die Einleitung des Strafverfahrens zu sorgen.
 3 Die Anzeigepflicht besteht nicht für Personen, die das Recht haben, das
 Zeugnis zu verweigern.
+10
+
+Zivilstandsgesetz
+
+211.2.1
+
 4…
+
 7. KAPITEL
 Schlussbestimmungen
 Art. 41
@@ -531,14 +557,14 @@ Inkrafttreten
 Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes. 1)
 1) Datum des Inkrafttretens: 1. Januar 2004 (StRB 26.10.2004).
 
-10
-
-Zivilstandsgesetz
-
-211.2.1
-
 Genehmigung
 Dieses Gesetz ist vom Eidgenössischen Justiz- und Polizeidepartement am
 19.10.2004 genehmigt worden.
 
 11
+
+Zivilstandsgesetz
+
+211.2.1
+
+12
