@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "831.300"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung im Kanton Aargau"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.300/versions/752/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.300/versions/1674/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1342"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invaliden
 
 (Ergänzungsleistungsgesetz Aargau, ELG-AG)
 
-Vom 26.06.2007 (Stand 01.01.2008)
+Vom 26.06.2007 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -33,11 +33,13 @@ beschliesst:
 
 - a) als Tagestaxe gemäss Art. 10 Abs. 2 lit. a ELG:
   -  maximal Fr. 200.– bei stationären Pflegeeinrichtungen oder Spitälern; der Regierungsrat legt die effektiv anwendbare Tagestaxe durch Verordnung fest,
-  -  Fr. 102.– bei Behindertenheimen, wenn Bezügerinnen und Bezüger ohne Hilflosenentschädigung oder einer leichten Hilflosenentschädigung betroffen sind,
-  -  Fr. 136.– bei Behindertenheimen, wenn Bezügerinnen und Bezüger einer mittleren oder schweren Hilflosenentschädigung betroffen sind.
-- b) Fr. 4'284.– als persönliche Auslagen gemäss Art. 10 Abs. 2 lit. b ELG.
+  -  Fr. 102.– bei stationären Einrichtungen für erwachsene Menschen mit Behinderungen, wenn Bezügerinnen und Bezüger ohne Hilflosenentschädigung oder einer leichten Hilflosenentschädigung betroffen sind,
+  -  Fr. 136.– bei stationären Einrichtungen für erwachsene Menschen mit Behinderungen, wenn Bezügerinnen und Bezüger einer mittleren oder schweren Hilflosenentschädigung betroffen sind.
+- b) \* als persönliche Auslagen gemäss Art. 10 Abs. 2 lit. b ELG:
+  -  23 % des allgemeinen Lebensbedarfs gemäss Art. 10 Abs. 1 lit. a Ziff. 1 ELG bei Personen in stationären Pflegeeinrichtungen oder Spitälern,
+  -  27 % des allgemeinen Lebensbedarfs gemäss Art. 10 Abs. 1 lit. a Ziff. 1 ELG bei Personen in stationären Einrichtungen für erwachsene Menschen mit Behinderungen.
 
-<sup>2</sup> Der in Abs. 1 lit. a Ziff. 1 genannte Betrag erhöht sich um die Leistungen der Krankenkassen aus der obligatorischen Krankenpflegeversicherung.
+<sup>2</sup> Die Tagestaxe gemäss Absatz 1 lit. a Ziff. 1 umfasst nur die Kosten für Unterkunft, Verpflegung und Betreuung. Sie erhöht sich um die Patientenbeteiligung gemäss § 14a Abs. 1 des Pflegegesetzes (PflG) vom 26. Juni 2007[^2] sowie die jeweiligen Leistungen der Hilflosenentschädigung der AHV, IV, Militär- oder Unfallversicherung. \*
 
 ###### § 3 Krankheits- und Behinderungskosten
 
@@ -83,7 +85,7 @@ i.V. Ommerli
 
 *Ablauf der Referendumsfrist: 26. November 2007*
 
-*Inkrafttreten: 1. Januar 2008*[^2]
+*Inkrafttreten: 1. Januar 2008*[^3]
 
 2007 S. 338
 
@@ -92,12 +94,25 @@ i.V. Ommerli
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 26.06.2007 | 01.01.2008 | Erlass | Erstfassung | 2007 S. 338 |
+| 28.06.2011 | 01.01.2013 | § 2 Abs. 1, lit. a), 2. | geändert | 2012/7-01 |
+| 28.06.2011 | 01.01.2013 | § 2 Abs. 1, lit. a), 3. | geändert | 2012/7-01 |
+| 28.06.2011 | 01.01.2013 | § 2 Abs. 1, lit. b) | geändert | 2012/7-01 |
+| 28.06.2011 | 01.01.2013 | § 2 Abs. 1, lit. b), 1. | eingefügt | 2012/7-01 |
+| 28.06.2011 | 01.01.2013 | § 2 Abs. 1, lit. b), 2. | eingefügt | 2012/7-01 |
+| 28.06.2011 | 01.01.2013 | § 2 Abs. 2 | geändert | 2012/7-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.06.2007 | 01.01.2008 | Erstfassung | 2007 S. 338 |
+| § 2 Abs. 1, lit. a), 2. | 28.06.2011 | 01.01.2013 | geändert | 2012/7-01 |
+| § 2 Abs. 1, lit. a), 3. | 28.06.2011 | 01.01.2013 | geändert | 2012/7-01 |
+| § 2 Abs. 1, lit. b) | 28.06.2011 | 01.01.2013 | geändert | 2012/7-01 |
+| § 2 Abs. 1, lit. b), 1. | 28.06.2011 | 01.01.2013 | eingefügt | 2012/7-01 |
+| § 2 Abs. 1, lit. b), 2. | 28.06.2011 | 01.01.2013 | eingefügt | 2012/7-01 |
+| § 2 Abs. 2 | 28.06.2011 | 01.01.2013 | geändert | 2012/7-01 |
 
 [^1]: SR 831.30
-[^2]: RRB vom 7. November 2007 (AGS 2007 S. 341)
+[^2]: SAR 301.200
+[^3]: RRB vom 7. November 2007 (AGS 2007 S. 341)
