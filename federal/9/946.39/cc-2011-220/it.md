@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/220"
 title: "Ordinanza del 30 marzo 2011 concernente le regole d'origine per la concessione di preferenze tariffali ai Paesi in sviluppo (Ordinanza sulle regole d'origine, OROPS)"
 short: "OROPS"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/220/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-220-20120701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/220/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-220-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di preferenze tariffali ai Paesi in sviluppo
 946.39
 
 (Ordinanza sulle regole d’origine, OROPS)
-del 30 marzo 2011 (Stato 1° luglio 2012)
+del 30 marzo 2011 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 capoverso 1 della legge del 9 ottobre 19811 sulle preferenze
@@ -155,7 +155,7 @@ Cfr. RS 632.911, all. 1
 RS 0.632.20, all. 1A.9
 RS 0.632.11
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 j.
 
@@ -299,7 +299,7 @@ determinare il carattere originario di un prodotto, il valore aggiunto dovuto al
 lavorazione o alla trasformazione è calcolato deducendo dal prezzo franco fabbrica
 4
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 946.39
 
@@ -451,7 +451,7 @@ Nella determinazione del carattere originario di un prodotto non è necessario e
 
 6
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 a.
 
@@ -591,7 +591,7 @@ Paese del gruppo regionale.
 
 8
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 946.39
 
@@ -603,10 +603,12 @@ hanno subito in questo Paese alcuna lavorazione o trasformazione conservano l’
 Sezione 3: Deroghe in favore dei Paesi meno sviluppati
 Art. 16
 1 Se giustificate dallo sviluppo di industrie esistenti o dall’insediamento di nuove
-industrie, il Dipartimento federale dell’economia può, col consenso del Dipartimento
-federale delle finanze, autorizzare deroghe limitate nel tempo alle disposizioni della
-presente ordinanza a favore dei Paesi meno sviluppati secondo l’allegato 1, colonne
-C e D dell’ordinanza del 16 marzo 200711 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo. A tal fine, il Paese beneficiario interessato presenta una domanda alla Svizzera.
+industrie, il Dipartimento federale dell’economia, della formazione e della ricerca11
+può, col consenso del Dipartimento federale delle finanze, autorizzare deroghe
+limitate nel tempo alle disposizioni della presente ordinanza a favore dei Paesi meno
+sviluppati secondo l’allegato 1, colonne C e D dell’ordinanza del 16 marzo 200712
+concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo. A tal
+fine, il Paese beneficiario interessato presenta una domanda alla Svizzera.
 2 Nell’esame delle domande si tiene conto in particolare:
 
 a.
@@ -630,6 +632,8 @@ sul Paese beneficiario e sulla Svizzera, in particolare in materia di occupazion
 una documentazione possibilmente completa. Questa contiene in particolare:
 
 11
+
+12
 
 a.
 
@@ -659,17 +663,19 @@ g.
 
 le altre possibilità di approvvigionamento di materie prime;
 
-h.
-
-la giustificazione della durata richiesta.
-
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
 RS 632.911
 
 9
 
 946.39
+h.
 
 Commercio con l’estero
+
+la giustificazione della durata richiesta.
 
 4 Per le domande di proroga di una deroga presentate da un Paese beneficiario sono
 
@@ -737,7 +743,7 @@ trasbordo o un immagazzinamento provvisorio in questi Paesi, sempre che:
 1. il transito attraverso questi Paesi sia giustificato da motivi geografici o
 da ragioni esclusivamente tecniche,
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 2.
 3.
@@ -874,7 +880,7 @@ tariffali; non deve sussistere alcun dubbio circa la veridicità di tale dichiar
 
 12
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 946.39
 
@@ -1015,7 +1021,7 @@ può essere eccezionalmente rilasciato dopo l’esportazione effettiva dei prodo
 quali si riferisce, sempre che i prodotti non siano stati esportati prima della comunicazione alla Svizzera delle informazioni esigibili secondo l’articolo 44 capoverso 1.
 14
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 946.39
 
@@ -1145,12 +1151,12 @@ Art. 35
 
 16
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 946.39
 
-a.12 da un esportatore autorizzato in Svizzera conformemente alle disposizioni
-dell’ordinanza del 23 maggio 201213 sul rilascio di prove dell’origine;
+a.13 da un esportatore autorizzato in Svizzera conformemente alle disposizioni
+dell’ordinanza del 23 maggio 201214 sul rilascio di prove dell’origine;
 b.
 
 da ciascun esportatore per spedizioni di prodotti d’origine il cui valore complessivo (prezzo franco fabbrica) non superi 10 300 franchi svizzeri.
@@ -1207,8 +1213,8 @@ Esportazioni da un Paese membro di un gruppo regionale in Svizzera
 cumulo regionale da un Paese membro di un gruppo regionale è fornita alle autorità
 doganali svizzere presentando:
 
-12
 13
+14
 
 Nuovo testo giusta il n. 4 dell’all. all’O del 23 mag. 2012 sul rilascio di prove
 dell’origine, in vigore dal 1° lug. 2012 (RU 2012 3477).
@@ -1280,7 +1286,7 @@ to inoltre ogni qual volta le autorità doganali svizzere nutrono dubbi fondati 
 
 18
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 946.39
 
@@ -1335,7 +1341,6 @@ a posteriori di una prova dell’origine, i prodotti possono essere tassati prov
 19
 
 946.39
-
 Art. 42
 
 Commercio con l’estero
@@ -1391,7 +1396,7 @@ infrazioni.
 
 20
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 946.39
 
@@ -1452,10 +1457,10 @@ Art. 48
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 17 aprile 199614 concernente le regole d’origine che disciplinano la
+L’ordinanza del 17 aprile 199615 concernente le regole d’origine che disciplinano la
 concessione di preferenze tariffali ai Paesi in sviluppo è abrogata.
 
-14
+15
 
 [RU 1996 1540, 1998 2035, 2004 1451, 2008 1833 all. n. 4]
 
@@ -1472,7 +1477,7 @@ La presente ordinanza entra in vigore il 1° maggio 2011.
 
 22
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 946.39
 Appendice 1
@@ -1580,7 +1585,7 @@ quindi, conferisce il carattere di prodotto originario, mentre l’esecuzione di
 lavorazioni o trasformazioni inferiori non può conferire tale carattere. Pertanto, se una regola autorizza l’impiego di un materiale non originario a un
 certo stadio di lavorazione, l’impiego di tale materiale negli stadi di lavorazione precedenti è autorizzato, ma l’impiego del materiale in uno stadio successivo non lo è.
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 3.3
 
@@ -1689,7 +1694,7 @@ Per materiali tessili di base si intendono i seguenti:
 
 26
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 –
 –
@@ -1800,7 +1805,7 @@ g. polimerizzazione;
 h. alchilazione;
 i. isomerizzazione.
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 946.39
 
@@ -1951,7 +1956,7 @@ materiali del Capitolo 11.
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -1990,8 +1995,8 @@ ex 2707
 
 2710
 
-15
 16
+17
 
 Fabbricazione a partire da materiali di qualsiasi
 posizione, esclusi quelli della stessa posizione del
@@ -2001,7 +2006,7 @@ fabbricazione in cui il valore di tutti i materiali
 utilizzati non superi il 70 % del prezzo franco
 fabbrica del prodotto
 Oli nei quali i costiOperazioni di raffinazione e/o uno o diversi
-tuenti aromatici supera- trattamenti specifici15
+tuenti aromatici supera- trattamenti specifici16
 no, in peso, i costituenti o
 non aromatici, trattandosi di prodotti analoghi altre operazioni in cui tutti i materiali utilizzati
 agli oli minerali prove- sono classificati in una posizione diversa da quella
@@ -2021,7 +2026,7 @@ utilizzati come carburanti o come combustibili
 Oli di petrolio o di
 Operazioni di raffinazione e/o uno o diversi
 minerali bituminosi,
-trattamenti specifici16
+trattamenti specifici17
 diversi dagli oli greggi; o
 preparazioni non nomialtre operazioni in cui tutti i materiali utilizzati
 nate né comprese
@@ -2085,9 +2090,9 @@ radioattivi, di metalli
 delle terre rare o di
 isotopi, esclusi:
 
-17
 18
 19
+20
 
 32
 
@@ -2096,15 +2101,6 @@ sottoposti i materiali non originari per ottenere il carattere
 di prodotti originari
 (3)
 
-Operazioni di raffinazione e/o uno o diversi
-trattamenti specifici17
-o
-altre operazioni in cui tutti i materiali utilizzati
-sono classificati in una posizione diversa da quella
-del prodotto. Tuttavia, materiali della stessa
-posizione del prodotto possono essere utilizzati a
-condizione che il loro valore totale non superi il
-50 % del prezzo franco fabbrica del prodotto
 Operazioni di raffinazione e/o uno o diversi
 trattamenti specifici18
 o
@@ -2116,6 +2112,15 @@ condizione che il loro valore totale non superi il
 50 % del prezzo franco fabbrica del prodotto
 Operazioni di raffinazione e/o uno o diversi
 trattamenti specifici19
+o
+altre operazioni in cui tutti i materiali utilizzati
+sono classificati in una posizione diversa da quella
+del prodotto. Tuttavia, materiali della stessa
+posizione del prodotto possono essere utilizzati a
+condizione che il loro valore totale non superi il
+50 % del prezzo franco fabbrica del prodotto
+Operazioni di raffinazione e/o uno o diversi
+trattamenti specifici20
 o
 altre operazioni in cui tutti i materiali utilizzati
 sono classificati in una posizione diversa da quella
@@ -2159,7 +2164,7 @@ e 7.3.
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -2390,7 +2395,7 @@ del prodotto
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -2626,7 +2631,7 @@ fabbrica del prodotto
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -2882,7 +2887,7 @@ possono essere utilizzati a condizione che
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -2933,7 +2938,7 @@ modelli; «cere per
 l’odontoiatria» e composizioni per l’odontoiatria a base di gesso;
 esclusi:
 
-20
+21
 
 il loro valore totale
 non superi il 20 % del
@@ -2962,7 +2967,7 @@ posizione. Tuttavia,
 prodotto. Tuttavia,
 materiali dello stesso
 materiali della stessa
-gruppo20 del prodotto
+gruppo21 del prodotto
 posizione del prodotto
 possono essere utilizzati a possono essere utilizcondizione che il loro
 zati a condizione che
@@ -3113,7 +3118,7 @@ di prodotti originari
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -3344,7 +3349,7 @@ del prodotto.
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -3504,9 +3509,9 @@ ex 3907
 da policarbonati e
 copolimeri di acrilonitrile-butadienestirene (ABS)
 
-21
-
 22
+
+23
 
 44
 
@@ -3562,13 +3567,13 @@ stessa posizione del
 superi il 50 % del prezzo prodotto a condizione
 che il loro valore
 franco fabbrica del
-prodotto21
+prodotto22
 totale non superi il
 50 % del prezzo
 o
 franco fabbrica del
 fabbricazione in cui il
-prodotto22
+prodotto23
 valore di tutti i materiali
 o
 utilizzati non superi il
@@ -3586,7 +3591,7 @@ peso, nel prodotto.
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -3694,7 +3699,7 @@ Paesi meno sviluppati
 Fabbricazione a partire da
 fogli di poliestere altamente trasparenti di
 spessore inferiore a
-23 micron23
+23 micron24
 o
 fabbricazione in cui il
 valore di tutti i materiali
@@ -3735,9 +3740,9 @@ fabbricazione in cui il valore di tutti i materiali
 utilizzati non superi il 70 % del prezzo franco
 fabbrica del prodotto
 
-23
-
 24
+
+25
 
 46
 
@@ -3753,7 +3758,7 @@ partire da fogli di
 poliestere altamente
 trasparenti di spessore
 inferiore a
-23 micron24
+23 micron25
 o
 fabbricazione in cui il
 valore di tutti i materiali utilizzati non
@@ -3770,7 +3775,7 @@ l’ASTM-D 1003-16 dal trasmissometro di Gardner (fattore di opacità) – è in
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -3963,7 +3968,7 @@ spessore superiore a
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -4136,14 +4141,14 @@ Filati di seta e filati
 Filatura di fibre naturali o estrusione di fibre
 di cascami di seta
 sintetiche o artificiali accompagnata da filatura o
-torsione25
+torsione26
 Tessuti di seta o di
 a)
 b)
 cascami di seta:
 Paesi meno sviluppati
 Altri Paesi beneficiari
-Tessitura26
+Tessitura27
 Filatura di fibre
 naturali e/o di fibre
 o
@@ -4157,8 +4162,8 @@ accompagnata in
 5004–ex 5006
 5007
 
-25
 26
+27
 
 50
 
@@ -4174,7 +4179,7 @@ cfr. la nota introduttiva 5.
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -4205,9 +4210,9 @@ ex Capitolo 51
 5106–5110
 5111–5113
 
-27
 28
 29
+30
 
 Lana, peli fini o grossolani, filati e tessuti di
 crine; esclusi:
@@ -4238,18 +4243,18 @@ valore dei tessuti non
 stampati utilizzati non
 superi il 47,5 % del
 prezzo franco fabbrica
-del prodotto27
+del prodotto28
 
 Fabbricazione a partire da materiali di qualsiasi
 posizione, esclusi quelli della stessa posizione del
 prodotto
 Filatura di fibre naturali o estrusione di fibre
-sintetiche artificiali accompagnata da filatura28
+sintetiche artificiali accompagnata da filatura29
 a)
 b)
 Paesi meno sviluppati
 Altri Paesi beneficiari
-Tessitura29
+Tessitura30
 Filatura di fibre
 naturali e/o di fibre
 o
@@ -4309,9 +4314,9 @@ Filati di cotone
 
 Tessuti di cotone:
 
-30
 31
 32
+33
 
 52
 
@@ -4337,18 +4342,18 @@ valore dei tessuti non
 stampati utilizzati non
 superi il 47,5 % del
 prezzo franco fabbrica
-del prodotto30
+del prodotto31
 
 Fabbricazione a partire da materiali di qualsiasi
 posizione, esclusi quelli della stessa posizione del
 prodotto
 Filatura di fibre naturali o estrusione di fibre
-sintetiche artificiali accompagnata da filatura31
+sintetiche artificiali accompagnata da filatura32
 a)
 b)
 Paesi meno sviluppati
 Altri Paesi beneficiari
-Tessitura32
+Tessitura33
 Filatura di fibre
 naturali e/o di fibre
 o
@@ -4363,7 +4368,7 @@ cfr. la nota introduttiva 5.
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -4398,8 +4403,8 @@ ex Capitolo 53
 
 5306–5308
 
-33
 34
+35
 
 Altre fibre tessili vegetali; filati di carta e
 tessuti di filati di carta;
@@ -4431,13 +4436,13 @@ valore dei tessuti non
 stampati utilizzati non
 superi il 47,5 % del
 prezzo franco fabbrica
-del prodotto33
+del prodotto34
 
 Fabbricazione a partire da materiali di qualsiasi
 posizione, esclusi quelli della stessa posizione del
 prodotto
 Filatura di fibre naturali o estrusione di fibre
-sintetiche o artificiali accompagnata da filatura34
+sintetiche o artificiali accompagnata da filatura35
 
 Per le condizioni particolari relative a prodotti costituiti da materie tessili miste,
 cfr. la nota introduttiva 5.
@@ -4465,7 +4470,7 @@ Tessuti di altre fibre
 a)
 tessili vegetali; tessuti di Paesi meno sviluppati
 filati di carta
-Tessitura35
+Tessitura36
 o
 stampa, accompagnata da
 almeno due operazioni di
@@ -4482,8 +4487,8 @@ non superi il 47,5 % del
 prezzo franco fabbrica del
 prodotto
 
-35
 36
+37
 
 54
 
@@ -4523,7 +4528,7 @@ valore dei tessuti non
 stampati utilizzati non
 superi il 47,5 % del
 prezzo franco fabbrica
-del prodotto36
+del prodotto37
 
 Per le condizioni particolari relative a prodotti costituiti da materie tessili miste,
 cfr. la nota introduttiva 5.
@@ -4532,7 +4537,7 @@ cfr. la nota introduttiva 5.
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -4553,18 +4558,18 @@ artificiali:
 
 5407 e 5408
 
-37
 38
+39
 
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere
 di prodotti originari
 (3)
 
-Estrusione di fibre artificiali o sintetiche accompagnata da filatura o filatura di fibre naturali37
+Estrusione di fibre artificiali o sintetiche accompagnata da filatura o filatura di fibre naturali38
 a)
 Paesi meno sviluppati
-Tessitura38
+Tessitura39
 o
 stampa, accompagnata da
 almeno due operazioni di
@@ -4644,14 +4649,14 @@ valore dei tessuti non
 stampati utilizzati non
 superi il 47,5 % del
 prezzo franco fabbrica
-del prodotto39
+del prodotto40
 5501–5507
 5508–5511
 5512–5516
 
-39
 40
 41
+42
 
 56
 
@@ -4665,10 +4670,10 @@ fiocco:
 
 Estrusione di fibre sintetiche o artificiali
 Filatura di fibre naturali o estrusione di fibre
-sintetiche o artificiali accompagnata da filatura40
+sintetiche o artificiali accompagnata da filatura41
 a)
 Paesi meno sviluppati
-Tessitura41
+Tessitura42
 o
 stampa, accompagnata da
 almeno due operazioni di
@@ -4720,7 +4725,7 @@ cfr. la nota introduttiva 5.
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -4742,7 +4747,7 @@ valore dei tessuti non
 stampati utilizzati non
 superi il 47,5 % del
 prezzo franco fabbrica
-del prodotto42
+del prodotto43
 ex Capitolo 56
 
 5602
@@ -4759,14 +4764,14 @@ stratificati:
 
 – altri
 
-42
 43
 44
 45
+46
 
 Estrusione di fibre artificiali o sintetiche accompagnata da filatura o filatura di fibre naturali
 o
-floccaggio accompagnato da tintura o stampa43
+floccaggio accompagnato da tintura o stampa44
 
 Estrusione di fibre sintetiche o artificiali accompagnata da fabbricazione di tessuto
 Tuttavia:
@@ -4780,11 +4785,11 @@ che il loro valore totale non superi il 40 % del
 prezzo franco fabbrica del prodotto
 o
 fabbricazione di tessuto unicamente nel caso di
-feltro ottenuto da fibre naturali44
+feltro ottenuto da fibre naturali45
 Estrusione di fibre sintetiche o artificiali accompagnata da fabbricazione di tessuto
 o
 fabbricazione di tessuto unicamente nel caso di
-feltro ottenuto da fibre naturali45
+feltro ottenuto da fibre naturali46
 
 Per le condizioni particolari relative a prodotti costituiti da materie tessili miste,
 cfr. la nota introduttiva 5.
@@ -4832,12 +4837,12 @@ plastica:
 ma, ricoperti di mate- non ricoperti di materie tessili
 rie tessili
 – altri
-Estrusione di fibre artificiali o sintetiche accompagnata da filatura o filatura di fibre naturali46
+Estrusione di fibre artificiali o sintetiche accompagnata da filatura o filatura di fibre naturali47
 Filati metallici e filati
 Estrusione di fibre artificiali o sintetiche accompametallizzati, anche
 gnata da filatura o filatura di fibre naturali e/o
 spiralati, costituiti da
-sintetiche o artificiali in fiocco47
+sintetiche o artificiali in fiocco48
 filati tessili, lamelle o
 forme simili delle voci
 5404 o 5405, combinati
@@ -4856,16 +4861,16 @@ dai filati di crine rivesti- filatura accompagnata da floccaggio
 ti (spiralati); filati di
 o
 ciniglia; filati detti «a
-floccaggio accompagnato da tintura48
+floccaggio accompagnato da tintura49
 catenella»
 
 5605
 
 5606
 
-46
 47
 48
+49
 
 58
 
@@ -4900,7 +4905,7 @@ cfr. la nota introduttiva 5.
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -4929,7 +4934,7 @@ o
 fabbricazione di tessuti «tufted» accompagnata da
 tintura o da stampa.
 Estrusione di fibre sintetiche o artificiali accompagnata da tecniche di fabbricazione di stoffa non
-tessuta, compresa l’agugliatura meccanica.49
+tessuta, compresa l’agugliatura meccanica.50
 Tuttavia:
 – i filamenti di polipropilene della posizione 5402,
 – le fibre di polipropilene in fiocco delle posizioni 5503 e 5506, o
@@ -4949,7 +4954,7 @@ pizzi; arazzi; passamaneria; ricami; esclusi:
 
 a)
 Paesi meno sviluppati
-tessitura50
+tessitura51
 o
 stampa, accompagnata da
 almeno due operazioni di
@@ -4958,8 +4963,8 @@ preparazione o finissaggio
 mercerizzo, termofissaggio, sollevamento del
 pelo, calandratura, trattamento per impartire
 
-49
 50
+51
 
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere
@@ -5015,7 +5020,7 @@ prodotto
 
 5810
 
-51
+52
 
 60
 
@@ -5052,7 +5057,7 @@ valore dei tessuti non
 stampati utilizzati non
 superi il 47,5 % del
 prezzo franco fabbrica
-del prodotto51
+del prodotto52
 Fabbricazione a partire da materiali di qualsiasi
 posizione, esclusi quelli della stessa posizione del
 prodotto
@@ -5066,7 +5071,7 @@ cfr. la nota introduttiva 5.
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -5107,7 +5112,7 @@ materie tessili
 
 5905
 
-52
+53
 
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere
@@ -5139,7 +5144,7 @@ decatissaggio, impregnazione superficiale, rammendo e slappolatura), a condizion
 dei tessuti non stampati utilizzati non superi il
 47,5 % del prezzo franco fabbrica del prodotto
 Linoleum, anche taglia- Tessitura accompagnata da tintura o da
-ti; rivestimenti del suolo spalmatura52
+ti; rivestimenti del suolo spalmatura53
 costituiti da una spalmatura o ricopertura
 applicata su un supporto
 tessile, anche tagliati
@@ -5185,7 +5190,7 @@ del pelo, calandratura, trattamento per impartire
 stabilità dimensionale, finissaggio antipiega,
 decatissaggio, impregnazione superficiale, rammendo e slappolatura), a condizione che il valore
 dei tessuti non stampati utilizzati non superi il
-47,5 % del prezzo franco fabbrica del prodotto53
+47,5 % del prezzo franco fabbrica del prodotto54
 Tessuti gommati, diversi
 da quelli della voce
 5902:
@@ -5199,7 +5204,7 @@ lavorazione a maglia accompagnata da tintura o da
 spalmatura
 o
 tintura di filati di fibre naturali accompagnata da
-lavorazione a maglia54
+lavorazione a maglia55
 – altri tessuti di filati
 Estrusione di fibre sintetiche o artificiali accompasintetici contenenti,
 gnata da tessitura
@@ -5211,8 +5216,8 @@ o
 tintura di filati di fibre naturali accompagnata da
 tessitura
 
-53
 54
+55
 
 62
 
@@ -5228,7 +5233,7 @@ cfr. la nota introduttiva 5.
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -5275,7 +5280,7 @@ b)
 Altri Paesi beneficiari
 dei tipi comunemente Paesi meno sviluppati
 utilizzati nelle macEstrusione di fibre
-Tessitura55
+Tessitura56
 chine per cartiere o
 sintetiche o artificiali
 per altri usi tecnici,
@@ -5292,7 +5297,7 @@ tura piana, a catene
 
 5909–5911
 
-55
+56
 
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere
@@ -5335,9 +5340,9 @@ secondo SA
 e/o a trame multiple
 della voce 5911
 
-56
 57
 58
+59
 
 64
 
@@ -5351,7 +5356,7 @@ spalmatura.
 Possono essere utilizzate soltanto le fibre
 sotto elencate:
 – filati di cocco,
-– filati di politetrafluoroetilene56,
+– filati di politetrafluoroetilene57,
 – filati multipli di
 poliammide, ritorti e spalmati,
 impregnati o ricoperti di resina
@@ -5361,14 +5366,14 @@ ottenuta per policondensazione
 di metafenilendiammina e di
 acido isoftalico,
 – monofilati di
-politetrafluoroetilene57,
+politetrafluoroetilene58,
 – filati di fibre
 tessili sintetiche
 in poli(pfenilentereftalammide),
 – filati di fibre di
 vetro, spalmati
 di resina fenolica e spiralati di
-filati acrilici58,
+filati acrilici59,
 – monofilamenti
 di copoliestere
 di un poliestere,
@@ -5385,7 +5390,7 @@ macchinari per la fabbricazione della carta.
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -5415,9 +5420,9 @@ direttamente nella
 forma voluta
 – altri
 
-59
 60
 61
+62
 
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere
@@ -5428,7 +5433,7 @@ sandietanolo e di
 acido isoftalico
 Estrusione di filati di filamenti sintetici o artificiali
 o filatura di fibre naturali o sintetiche o artificiali
-in fiocco e accompagnate da tessitura59
+in fiocco e accompagnate da tessitura60
 o
 tessitura accompagnata da tintura o da spalmatura
 Filatura di fibre naturali e/o di fibre sintetiche o
@@ -5456,7 +5461,7 @@ tessuti
 b)
 Altri Paesi beneficiari
 Lavorazione a maglia
-e confezione (compreso il taglio)60, 61
+e confezione (compreso il taglio)61, 62
 
 Filatura di fibre naturali e/o di fibre sintetiche o
 artificiali in fiocco o estrusione di filati di filamenti
@@ -5493,7 +5498,7 @@ di prodotti originari
 
 tintura di filati di fibre naturali accompagnata da
 lavorazione a maglia (articoli lavorati a maglia
-nella forma voluta)62
+nella forma voluta)63
 ex Capitolo 62
 
 Indumenti e accessori di
@@ -5522,9 +5527,9 @@ Paesi meno sviluppati
 Applicazione della regola
 relativa al Capitolo
 
-62
 63
 64
+65
 
 66
 
@@ -5549,7 +5554,7 @@ il valore dei tessuti
 non stampati utilizzati
 non superi il 47,5 %
 del prezzo franco
-fabbrica del prodotto63, 64
+fabbrica del prodotto64, 65
 b)
 Altri Paesi beneficiari
 Tessitura accompagnata da confezione
@@ -5568,7 +5573,7 @@ Cfr. la nota introduttiva 6.
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -5591,7 +5596,7 @@ relativa al Capitolo
 
 superi il 40 % del
 prezzo franco fabbrica
-del prodotto65, 66
+del prodotto66, 67
 b)
 Altri Paesi beneficiari
 Tessitura accompagnata da confezione
@@ -5603,7 +5608,7 @@ utilizzati non superi il
 40 % del prezzo
 franco fabbrica del
 prodotto, accompagnata da confezione
-(compreso il taglio)67
+(compreso il taglio)68
 
 ex 6210 ed
 ex 6216
@@ -5627,7 +5632,7 @@ o
 fabbricazione a partire da tessuti non ricamati, a
 condizione che il valore dei tessuti non ricamati
 utilizzati non superi il 40 % del prezzo franco
-fabbrica del prodotto68
+fabbrica del prodotto69
 o
 confezione preceduta da stampa accompagnata da
 almeno due delle operazioni preparatorie o di
@@ -5636,14 +5641,14 @@ termofissaggio, sollevamento del pelo, calandratura, trattamento per impartire s
 finissaggio antipiega, decatissaggio, impregnazione superficiale, rammendo e slappolatura), a
 condizione che il valore dei tessuti non stampati
 utilizzati non superi il 47,5 % del prezzo franco
-fabbrica del prodotto69, 70
+fabbrica del prodotto70, 71
 
-65
 66
 67
 68
 69
 70
+71
 
 Cfr. la nota introduttiva 6.
 Cfr. la nota introduttiva 6.
@@ -5687,7 +5692,7 @@ termofissaggio, sollevamento del pelo, calandratura, trattamento per impartire s
 finissaggio antipiega, decatissaggio, impregnazione superficiale, rammendo e slappolatura), a
 condizione che il valore dei tessuti non stampati
 utilizzati non superi il 47,5 % del prezzo franco
-fabbrica del prodotto71, 72
+fabbrica del prodotto72, 73
 
 Altri accessori di
 abbigliamento, confezionati; parti di indumenti o di accessori di
@@ -5701,7 +5706,7 @@ o
 fabbricazione a partire da tessuti non ricamati, a
 condizione che il valore dei tessuti non ricamati
 utilizzati non superi il 40 % del prezzo franco
-fabbrica del prodotto73
+fabbrica del prodotto74
 – equipaggiamenti
 Tessitura accompagnata dalla confezione (compreignifughi in tessuto
 so il taglio)
@@ -5710,7 +5715,7 @@ di poliestere allumispalmatura, a condizione che il valore dei tessuti
 nizzato
 non spalmati utilizzati non superi il 40 % del
 prezzo franco fabbrica del prodotto, accompagnata
-dalla confezione (compreso il taglio)74
+dalla confezione (compreso il taglio)75
 – tessuti di rinforzo
 Fabbricazione a partire da materiali di qualsiasi
 per colletti e polsini, posizione, esclusi quelli della stessa posizione del
@@ -5719,10 +5724,10 @@ tagliati
 utilizzati non superi il 40 % del prezzo franco
 fabbrica del prodotto
 
-71
 72
 73
 74
+75
 
 68
 
@@ -5734,7 +5739,7 @@ Cfr. la nota introduttiva 6.
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -5774,10 +5779,10 @@ prodotto
 
 – altri
 
-75
 76
 77
 78
+79
 
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere
@@ -5796,7 +5801,7 @@ taglio)
 b)
 Altri Paesi beneficiari
 Tessitura accompagnata da confezione
-(compreso il taglio)75
+(compreso il taglio)76
 
 b)
 Altri Paesi beneficiari
@@ -5809,7 +5814,7 @@ qualsiasi processo di
 fabbricazione di stoffa
 non tessuta, inclusa
 l’agugliatura meccanica, e la confezione
-(compreso il taglio)76
+(compreso il taglio)77
 
 Tessitura o lavorazione a maglia accompagnata
 dalla confezione (compreso il taglio)
@@ -5817,7 +5822,7 @@ o
 fabbricazione a partire da tessuti non ricamati, a
 condizione che il valore dei tessuti non ricamati
 utilizzati non superi il 40 % del prezzo franco
-fabbrica del prodotto77, 78
+fabbrica del prodotto78, 79
 Tessitura o lavorazione a maglia accompagnata
 dalla confezione (compreso il taglio)
 
@@ -5871,10 +5876,10 @@ taglio)
 6307
 6308
 
-79
 80
 81
 82
+83
 
 70
 
@@ -5894,7 +5899,7 @@ a)
 Paesi meno sviluppati
 Tessitura o lavorazione a
 maglia e confezione
-(compreso il taglio)79
+(compreso il taglio)80
 
 b)
 Altri Paesi beneficiari
@@ -5906,7 +5911,7 @@ o artificiali in fiocco
 accompagnata da
 tessitura o lavorazione
 a maglia e confezione
-(compreso il taglio)80
+(compreso il taglio)81
 
 b)
 Altri Paesi beneficiari
@@ -5918,7 +5923,7 @@ fabbricazione di stoffa
 non tessuta, compresa
 l’agugliatura meccanica
 Tessitura accompagnata dalla confezione
-(compreso il taglio)81, 82
+(compreso il taglio)82, 83
 o
 spalmatura, a condizione che il valore dei tessuti
 non spalmati utilizzati non superi il 40 % del
@@ -5946,7 +5951,7 @@ Cfr. la nota introduttiva 6.
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -6161,7 +6166,7 @@ del prodotto
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -6180,7 +6185,7 @@ ex 7019
 
 ex Capitolo 71
 
-83
+84
 
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere
@@ -6193,7 +6198,7 @@ da uno strato di
 metallo dielettrico,
 semiconduttrici
 secondo gli standard
-del SEMII83
+del SEMII84
 – altri
 
 Fabbricazione a partire da lastre di vetro (substrati)
@@ -6364,7 +6369,7 @@ Fabbricazione a partire da materiali delle posizioni
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -6572,7 +6577,7 @@ prodotto e quelli della posizione 7606
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -6804,7 +6809,7 @@ del prodotto
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -7067,7 +7072,7 @@ fabbrica del prodotto
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -7337,7 +7342,7 @@ fabbrica del prodotto
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -7582,7 +7587,7 @@ o
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -7817,7 +7822,7 @@ o
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Posizione SA
 
@@ -7996,7 +8001,7 @@ Fabbricazione a partire da materiali di qualsiasi
 posizione, esclusi quelli della stessa posizione del
 prodotto
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 946.39
 Appendice 2
@@ -8011,7 +8016,7 @@ http://www.unctad.org/Templates/Page.asp?intItemID=4392&lang=1.
 
 Commercio con l’estero
 
-Appendice 384
+Appendice 385
 (art. 35)
 
 Dichiarazione su fattura
@@ -8020,28 +8025,28 @@ essere rilasciata conformemente alle note a piè di pagina. Le note a piè di pa
 devono essere riportate.
 Versione francese:
 L’exportateur des produits couverts par le présent document (autorisation douanière
-no …85) déclare que, sauf indication claire du contraire, ces produits ont l’origine
-préférentielle …86 au sens des règles d’origine du Système généralisé de préférences
+no …86) déclare que, sauf indication claire du contraire, ces produits ont l’origine
+préférentielle …87 au sens des règles d’origine du Système généralisé de préférences
 tarifaires de la Suisse.
 Versione inglese:
 The exporter of the products covered by this document (customs authorization
-No …87) declares that, except where otherwise clearly indicated, these products are
-of preferential …88 origin according to the rules of origin of the Generalized System
+No …88) declares that, except where otherwise clearly indicated, these products are
+of preferential …89 origin according to the rules of origin of the Generalized System
 of Preferences of Switzerland.
 
-(Luogo e data)89
+(Luogo e data)90
 (Firma dell’esportatore e nome
-del firmatario in stampatello)90
+del firmatario in stampatello)91
 
-84
 85
-
 86
-87
 
+87
 88
+
 89
 90
+91
 
 90
 
@@ -8060,7 +8065,7 @@ beneficiario.
 Questi dati possono essere omessi se sono inclusi nella fattura.
 Per gli esportatori autorizzati non è obbligatoria la firma autografa.
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 946.39
 Appendice 4
@@ -8117,7 +8122,7 @@ Altre calzature con suole esterne di cuoio naturale o ricostituito, di gomma o d
 
 946.39
 
-Ordinanza sulle regole d’origine
+O sulle regole d’origine
 
 Appendice 6
 (art. 12 cpv. 3)
