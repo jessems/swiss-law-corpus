@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "172.311"
 title: "Standeskommissionsbeschluss zur Personalverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/4083/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/4087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1188"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 1
 
 172.311
@@ -48,7 +48,7 @@ Teilzeitangestellte sind den Vollzeitangestellten grundsätzlich gleichgestellt.
 Abweichungen von der Gleichstellung ergeben sich bei den zeitgebundenen Rechten und Pflichten, insbesondere bei den Arbeitszeiten, bei Nebenbeschäftigungen,
 bei den Ferien, beim Urlaub oder beim Lohn.
 
-1 Mit Revisionen vom 23. Januar 2001, 17. Dezember 2002, 1. Juli 2003, 11. Oktober 2005, 10. Januar 2006, 2. Februar 2010, 4. Oktober 2010 und 6. September 2011.
+1 Mit Revisionen vom 23. Januar 2001, 17. Dezember 2002, 1. Juli 2003, 11. Oktober 2005, 10. Januar 2006, 2. Februar 2010, 4. Oktober 2010, 6. September 2011 und 25. Juni 2013.
 2 Titel und Ingress abgeändert durch StKB vom 1. Juli 2003.
 3 Abgeändert durch StKB vom 1. Juli 2003.
 4 Aufgehoben durch StKB vom 1. Juli 2003.
@@ -56,7 +56,7 @@ bei den Ferien, beim Urlaub oder beim Lohn.
 
 Teilzeitangestellte
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.311
 
@@ -112,7 +112,7 @@ wenn:
 - Kenntnis der lokalen Verhältnisse
 notwendig ist.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 3
 
 172.311
@@ -164,7 +164,7 @@ Geld, geldwerten Leistungen oder Geschenken im Werte von mehr als Fr. 100.--.
 
 Grenzwert
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.311
 
@@ -228,7 +228,7 @@ Die Stellenbeschreibungen beinhalten
 vorgesetzte Stelle / Stellvertretung für / wird vertreten durch ...
 die Hauptaufgaben
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 5
 
 -
@@ -288,7 +288,7 @@ Leistungen. Der Leistungslohn kann jährlich überprüft werden.
 
 Begriffe
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.311
 
@@ -357,7 +357,7 @@ möglich aufgrund
 der Leistung
 der Erfahrung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 7
 
 -
@@ -426,7 +426,7 @@ einem solchen von 5 Wochen mit 10.64 %, abgegolten.
 
 Stundenlohn
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.311
 
@@ -488,7 +488,7 @@ Abs. 3 angefügt durch StKB vom 4. Oktober 2010 (Inkrafttreten: 1. Januar 2010).
 4 Abschnitt eingefügt durch StKB vom 6. September 2011 (Inkrafttreten: 1. Januar 2012).
 5 Eingefügt durch StKB vom 6. September 2011 (Inkrafttreten: 1. Januar 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 9
 
 172.311
@@ -546,7 +546,7 @@ Die Fachstelle Personalwesen bereitet jährlich die Unterlagen für die Mitarbei
 Vorbereitung der
 Gespräche
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.311
 
@@ -610,7 +610,7 @@ Die Formulare werden nach Beendigung des Gespräches von beiden unterzeichnet un
 
 1 Abgeändert (Abs. 1) durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 11
 
 172.311
@@ -673,7 +673,7 @@ pro rata temporis verpflichtet.
 Beteiligung des
 Kantons
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.311
 
@@ -727,11 +727,12 @@ Nicht bezogene Ferien verfallen, soweit sie nicht übertragen werden können.
 2
 
 Ein Übertrag des Ferienanspruches auf das Folgejahr ist als Ausnahme zu betrachten und ist nur mit schriftlicher Genehmigung des Departementsvorstehers
-möglich. Der Übertrag ist auf maximal zwei Wochen (10 Ferientag) begrenzt. Bestehende grössere Überhänge sind bis Ende 2012 bis auf zwei Wochen (10 Ferientage) abzubauen, ansonsten sie im Umfang, mit dem sie dieses Maximum übersteigen, verfallen.
+möglich. Der Übertrag ist auf maximal zwei Wochen (10 Ferientag) begrenzt. Bestehende grössere Überhänge sind bis Ende 2014 bis auf zwei Wochen (10 Ferientage) abzubauen, ansonsten sie im Umfang, mit dem sie dieses Maximum übersteigen, verfallen.
 1 Neue Fassung durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
-2 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
+2 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010). Abgeändert (Abs. 2)
+durch StKB vom 25. Juni 2013 (Inkrafttreten: 1. Januar 2013).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 13
 
 172.311
@@ -796,7 +797,7 @@ Für Leiterinnen und Leiter von Veranstaltungen mit sozialem Bezug kann die Stan
 
 Bezahlter Urlaub
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.311
 
@@ -858,7 +859,7 @@ Den Mitarbeiterinnen und Mitarbeitern werden pro Kalenderjahr vier Kompensations
 1 Abgeändert durch StKB vom 1. Juli 2003. Neue Fassung durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
 2 Neu gefasst (Abs. 2) und angefügt (Abs. 3) durch StKB vom 11. Oktober 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 15
 
 172.311
@@ -923,7 +924,7 @@ Uhr. Die Standeskommission legt den Schalterschluss vor Feiertagen fest.
 
 Schalteröffnungszeiten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.311
 
@@ -983,7 +984,7 @@ Der Departementsvorsteher visiert die Überstunden.
 1 Neue Fassung durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
 2 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 17
 
 172.311
@@ -1041,7 +1042,7 @@ die entsprechende Überzeit abgegolten.
 
 Sitzungsgeld
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.311
 
@@ -1103,7 +1104,7 @@ Abgeändert (Abs. 2) durch StKB vom 10. Januar 2006 (Inkrafttreten: 1. Januar 20
 durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
 2 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 19
 
 172.311
@@ -1164,7 +1165,7 @@ entstehen, können für sich und die Gäste die effektiven Kosten geltend machen
 
 Verpflegung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.311
 
@@ -1214,7 +1215,7 @@ Weisungen gehen diesem Beschluss vor.
 3 Abgeändert durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
 4 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 21
 
 172.311
@@ -1229,7 +1230,7 @@ Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
 Inkrafttreten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.311
 
