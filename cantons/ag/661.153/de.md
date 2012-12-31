@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.153"
 title: "Verordnung über die Gebühren und die Benutzung von kantonalen Gebäuden und Anlagen"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/98/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/99/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20"
 format: "pdf"
 ---
@@ -14,37 +14,29 @@ format: "pdf"
 Verordnung
 über die Gebühren und die Benutzung von kantonalen
 Gebäuden und Anlagen
-Vom 22. März 2001 (Stand 1. März 2010)
+Vom 22. März 2001 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 45 des Organisationsgesetzes vom 26. März 1985 1) und § 2 des
-Dekretes über die durch den Staat zu beziehenden Gebühren vom 23. November
-1977 2),
+gestützt auf § 45 des Organisationsgesetzes vom 26. März 1985 1) und § 2 des Dekretes über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 2),
 beschliesst:
 § 1
 Grundsatz und Geltungsbereich
 1
-Gebäude und Anlagen der kantonalen Verwaltung, der unselbständigen
-Staatsanstalten und der Gerichte können von Dritten benutzt werden, sofern es der
-Betrieb zulässt.
+Gebäude und Anlagen der kantonalen Verwaltung, der unselbständigen Staatsanstalten und der Gerichte können von Dritten benutzt werden, sofern es der Betrieb
+zulässt.
 2
 Dritte haben keinen Rechtsanspruch auf die Benutzung kantonaler Gebäude und
 Anlagen.
 3
-Gesuche um Benutzung von kantonalen Gebäuden und Anlagen sind der
-zuständigen Amtsstelle schriftlich einzureichen.
+Gesuche um Benutzung von kantonalen Gebäuden und Anlagen sind der zuständigen Amtsstelle schriftlich einzureichen.
 4
-Verträge über die gemeinsame Finanzierung und Nutzung von kantonalen
-Gebäuden und Anlagen werden durch diese Verordnung nicht berührt. Fehlen
-entsprechende vertragliche Regelungen, finden die Bestimmungen dieser
-Verordnung Anwendung.
+Verträge über die gemeinsame Finanzierung und Nutzung von kantonalen Gebäuden und Anlagen werden durch diese Verordnung nicht berührt. Fehlen entsprechende vertragliche Regelungen, finden die Bestimmungen dieser Verordnung Anwendung.
 5
 Für militärische Nutzungen gelten die Weisungen und Entschädigungsansätze des
 Bundesamtes für Betriebe des Heeres (BABHE), Sektion Truppenrechnungswesen.
 6
-Für besondere Gebäude und Anlagen sowie für besondere Anlässe kann der
-Regierungsrat die Benutzungsbestimmungen und -gebühren in Abweichung zu
-dieser Verordnung festlegen.
+Für besondere Gebäude und Anlagen sowie für besondere Anlässe kann der Regierungsrat die Benutzungsbestimmungen und -gebühren in Abweichung zu dieser
+Verordnung festlegen.
 
 1)
 2)
@@ -52,6 +44,7 @@ dieser Verordnung festlegen.
 SAR 153.100
 SAR 661.110
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2001 S. 87
 
 1
@@ -60,8 +53,7 @@ AGS 2001 S. 87
 § 2
 Gebühren und Entschädigungen
 1
-Die Benutzung von kantonalen Gebäuden und Anlagen mit den vorhandenen
-Einrichtungen und Geräten ist gebührenpflichtig.
+Die Benutzung von kantonalen Gebäuden und Anlagen mit den vorhandenen Einrichtungen und Geräten ist gebührenpflichtig.
 2
 Aufwendungen der Hauswartsdienste werden separat verrechnet.
 3
@@ -73,38 +65,30 @@ zugeordnet. Dabei sind insbesondere die Raumgrösse und die Anzahl der Sitzplät
 massgebend.
 5
 Verwaltungsintern werden Benutzungsgebühren und Hauswartsentschädigungen
-nur dann erhoben, wenn dies für den Nachweis der wirtschaftlichen
-Aufgabenerfüllung oder für die Vergleichbarkeit von Rechnungen erforderlich ist.
+nur dann erhoben, wenn dies für den Nachweis der wirtschaftlichen Aufgabenerfüllung oder für die Vergleichbarkeit von Rechnungen erforderlich ist.
 § 3
 Gebührenberechnung
 Die im Anhang unter Ziffer 1–5 aufgeführten Benutzungsgebühren gelten für einen
 Halbtag oder einen Abend. Für eine ganztägige Benutzung (inkl. Abend) werden
 zwei Halbtage verrechnet.
 2
-Die Benutzungsgebühren für Turn- und Sportanlagen werden in den
-Trainingszeiten pro Trainingsblock (maximal 90 Minuten) verrechnet. Ausserhalb
-der Trainingszeiten kommen die Ansätze für Halbtage zur Anwendung. Die zeitliche
-Verfügbarkeit der Anlagen ist in Belegungsplänen festgelegt.
+Die Benutzungsgebühren für Turn- und Sportanlagen werden in den Trainingszeiten pro Trainingsblock (maximal 90 Minuten) verrechnet. Ausserhalb der Trainingszeiten kommen die Ansätze für Halbtage zur Anwendung. Die zeitliche Verfügbarkeit der Anlagen ist in Belegungsplänen festgelegt.
 3
 Die Gebühr für eine semesterweise Benutzung beträgt das Sechsfache des Ansatzes
 für die einmalige Benutzung.
 4
 Sind bei der semesterweisen Benutzung die Gebäude und Anlagen an Feiertagen
-und während der Schulferien nicht benutzbar, entsteht kein Anspruch auf
-Rückerstattung.
+und während der Schulferien nicht benutzbar, entsteht kein Anspruch auf Rückerstattung.
 5
-Die Gebühren beinhalten die Benutzung der Standardeinrichtung. Zusätzlich
-bereitzustellende Geräte und Einrichtungen sind separat zu entschädigen.
+Die Gebühren beinhalten die Benutzung der Standardeinrichtung. Zusätzlich bereitzustellende Geräte und Einrichtungen sind separat zu entschädigen.
 6
 In den Gebühren für die Benutzung von Klavier, Konzertflügel und Orgel ist das
 Stimmen dieser Instrumente nicht enthalten.
 7
 In den Gebühren ist der dem Normalgebrauch entsprechende Bedarf für elektrische
-Energie, Wasser und Heizung inbegriffen. Der über den Normalgebrauch
-hinausgehende Bedarf wird separat verrechnet.
+Energie, Wasser und Heizung inbegriffen. Der über den Normalgebrauch hinausgehende Bedarf wird separat verrechnet.
 8
-Die Mindestgebühr für eine einmalige Nutzung beträgt Fr. 20.–, für eine
-semesterweise Benutzung Fr. 120.–.
+Die Mindestgebühr für eine einmalige Nutzung beträgt Fr. 20.–, für eine semesterweise Benutzung Fr. 120.–.
 9
 Das Inkasso der Gebühren erfolgt in der Regel im Voraus.
 1
@@ -131,23 +115,18 @@ Wird bei Benutzungen, die kulturellen, gemeinnützigen, wohltätigen, sportliche
 oder ideellen Zwecken dienen, kein Entgelt erhoben, werden die im Anhang unter
 Ziffer 1–6 aufgeführten Gebühren um 75 % reduziert.
 2bis
-Für Benutzungen, die ausschliesslich der Jugendarbeit dienen, kommt die
-Mindestgebühr nach § 3 Abs. 8 zur Anwendung, sofern die Leitungstätigkeit
-unentgeltlich erfolgt. 1)
+Für Benutzungen, die ausschliesslich der Jugendarbeit dienen, kommt die Mindestgebühr nach § 3 Abs. 8 zur Anwendung, sofern die Leitungstätigkeit unentgeltlich erfolgt. *
 3
 Verlangen die Gesuchstellenden eine Gebührenreduktion im Sinne von Absatz 1, 2
-oder 2bis, so haben sie den Nachweis zu erbringen, dass sie die Anforderungen
-erfüllen. 2)
+oder 2bis, so haben sie den Nachweis zu erbringen, dass sie die Anforderungen erfüllen. *
 4
 Die Mindestgebühr nach § 3 Abs. 8 sowie der Zuschlag für elektrische Energie,
 Wasser und Heizung werden nicht ermässigt.
 § 6
 Hauswartsentschädigungen
-Die Entschädigung für die Hauswartsdienste sowie die Verrechnung anderer
-personeller Leistungen werden nach Aufwand bemessen. Sie können nicht reduziert
+Die Entschädigung für die Hauswartsdienste sowie die Verrechnung anderer personeller Leistungen werden nach Aufwand bemessen. Sie können nicht reduziert
 werden. Bei regelmässiger Benutzung eines Gebäudes oder einer Anlage kann die
-Hauswartsentschädigung nach Massgabe des durchschnittlichen Aufwands
-pauschaliert werden.
+Hauswartsentschädigung nach Massgabe des durchschnittlichen Aufwands pauschaliert werden.
 2
 Bei Inanspruchnahme der Hauswartsdienste oder anderer personeller Leistungen
 wird im Minimum eine Viertelstunde verrechnet. Angebrochene Viertelstunden
@@ -161,116 +140,89 @@ des Anhangs zu dieser Verordnung erhoben.
 § 7
 Vollzug
 1
-Die Staatskanzlei, die Departemente und das Obergericht (im Folgenden als
-Departemente bezeichnet) sind für den Vollzug dieser Verordnung verantwortlich.
+Die Staatskanzlei, die Departemente und die Justizleitung (im Folgenden als Departemente bezeichnet) sind für den Vollzug dieser Verordnung verantwortlich. *
 2
 Sie bestimmen die für den Vollzug zuständigen Amtsstellen.
 3
 Die Departemente erlassen die notwendigen Benutzungsreglemente und regeln
 deren Vollzug.
-
-1)
-
-2)
-
-Eingefügt durch Verordnung vom 22. Januar 2003, in Kraft seit 1. Februar 2003 (AGS 2003
-S. 27).
-Fassung gemäss Verordnung vom 22. Januar 2003, in Kraft seit 1. Februar 2003 (AGS 2003
-S. 27).
+§ 8
+Zuständigkeiten der Amtsstellen
+1
+Die von den Departementen bezeichneten Amtsstellen erstellen die Belegungspläne, erteilen die Benutzungsbewilligungen und sind für die organisatorischen Anordnungen sowie für das Inkasso der Gebühren und der Hauswartsentschädigungen zuständig.
 
 3
 
 661.153
-§ 8
-Zuständigkeiten der Amtsstellen
-1
-Die von den Departementen bezeichneten Amtsstellen erstellen die Belegungspläne, erteilen die Benutzungsbewilligungen und sind für die organisatorischen Anordnungen sowie für das Inkasso der Gebühren und der
-Hauswartsentschädigungen zuständig.
 § 9
 Rechte und Pflichten der Nutzungsberechtigten
+1
 Die Nutzungsberechtigten haben das Recht, die kantonalen Gebäude und Anlagen
-im bewilligten Umfang zu benutzen. Sie haben dabei die erforderliche Sorgfalt
-aufzubringen.
+im bewilligten Umfang zu benutzen. Sie haben dabei die erforderliche Sorgfalt aufzubringen.
 2
-Hausordnung und weitere schriftliche Weisungen sind einzuhalten. Den
-Anordnungen der Anlagenverantwortlichen ist Folge zu leisten.
+Hausordnung und weitere schriftliche Weisungen sind einzuhalten. Den Anordnungen der Anlagenverantwortlichen ist Folge zu leisten.
 3
-Wer eine Anlage regelmässig nutzt, übernimmt in Absprache mit den
-Anlageverantwortlichen soweit möglich Aufgaben des Hauswartsdienstes, wie
-Aufsicht, Schlüsseldienst, Lichterlöschen, Aufräumen usw.
+Wer eine Anlage regelmässig nutzt, übernimmt in Absprache mit den Anlageverantwortlichen soweit möglich Aufgaben des Hauswartsdienstes, wie Aufsicht,
+Schlüsseldienst, Lichterlöschen, Aufräumen usw.
 4
 Werden die vereinbarten Aufgaben nicht oder nur unzureichend erfüllt oder sind
 weitere Massnahmen erforderlich, so werden die entsprechenden Mehrkosten den
 Nutzungsberechtigten auferlegt.
 5
-Das Nichtbefolgen von Anordnungen kann die Verweigerung von weiteren
-Benutzungsbewilligungen auf unbestimmte Zeit nach sich ziehen.
-1
-
+Das Nichtbefolgen von Anordnungen kann die Verweigerung von weiteren Benutzungsbewilligungen auf unbestimmte Zeit nach sich ziehen.
 § 10
 Haftung
 Die Haftung für Schäden aus der Benutzung richtet sich nach den Bestimmungen
 des Bundeszivilrechts.
 2
-... 1)
+…*
 3
-... 2)
+…*
 4
 Die Benutzungsbewilligung kann vom Vorliegen einer Haftpflichtversicherung
 abhängig gemacht werden.
 1
 
-§ 11 3) Rechtsmittel
+§ 11 * Rechtsmittel
 Gegen Entscheide über die Benutzung von kantonalen Gebäuden und Anlagen
 kann innert 30 Tagen seit Zustellung beim zuständigen Departement Einsprache
 erhoben werden.
 
 1
 
-1)
-
-2)
-
-3)
-
-4
-
-Aufgehoben durch Ziff. II./2. der Haftungsverordnung (HV) vom 13. Januar 2010, in Kraft
-seit 1. März 2010 (AGS 2010 S. 31).
-Aufgehoben durch Ziff. II./2. der Haftungsverordnung (HV) vom 13. Januar 2010, in Kraft
-seit 1. März 2010 (AGS 2010 S. 31).
-Fassung gemäss Ziff. 34. der Verordnung über die Anpassung der kantonalen
-Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in Kraft seit
-1. Januar 2009 (AGS 2008 S. 467).
-
-661.153
 § 12
 Gebührenanpassungen
-1
 Der Regierungsrat passt die Gebühren- und Entschädigungsansätze periodisch der
 Kostenentwicklung an.
 2
 Die Erhöhung erfolgt in der Regel sobald der Landesindex der Konsumentenpreise
 seit der letzten Anpassung um mehr als 5 % angestiegen ist.
+1
+
 § 13
 Aufhebung bisherigen Rechts
 1
 Die Gebühren- und Benutzungsordnung für die kantonalen Schulanlagen vom
 23. Juni 1986 1) ist aufgehoben.
+
+1)
+
+4
+
+AGS Bd. 12 S. 55
+
+661.153
 § 14
 Änderung bisherigen Rechts
 1
 Die Verordnung über die Schweizerische Bauschule Aarau (SBA) vom 12. Juli
-2000 2)wird wie folgt geändert:
+2000 1)wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 15
 Übergangsbestimmung
 1
 Bestehende Vereinbarungen und Verträge mit nutzungsberechtigten Dritten sind
-innert sechs Monaten nach Inkrafttreten dieser Verordnung oder auf den
-nächstmöglichen Kündigungstermin anzupassen. Ausgenommen sind Verträge über
-die gemeinsame Finanzierung und Nutzung von kantonalen Gebäuden und Anlagen
-gemäss § 1 Abs. 4.
+innert sechs Monaten nach Inkrafttreten dieser Verordnung oder auf den nächstmöglichen Kündigungstermin anzupassen. Ausgenommen sind Verträge über die gemeinsame Finanzierung und Nutzung von kantonalen Gebäuden und Anlagen gemäss § 1 Abs. 4.
 § 16
 Publikation und Inkrafttreten
 1
@@ -286,12 +238,100 @@ Staatsschreiber
 PFIRTER
 
 1)
-2)
 
-AGS Bd. 12 S. 55
 AGS 2000 S. 123 (SAR 422.711)
 
 5
+
+661.153
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+22.01.2003
+22.01.2003
+21.05.2008
+13.01.2010
+13.01.2010
+27.06.2012
+
+6
+
+Inkrafttreten
+01.02.2003
+01.02.2003
+01.01.2009
+01.03.2010
+01.03.2010
+01.01.2013
+
+Element
+§ 5 Abs. 2bis
+§ 5 Abs. 3
+§ 11
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 7 Abs. 1
+
+Änderung
+eingefügt
+geändert
+totalrevidiert
+aufgehoben
+aufgehoben
+geändert
+
+AGS Fundstelle
+AGS 2003 S. 27
+AGS 2003 S. 27
+AGS 2008 S. 467
+AGS 2010 S. 31
+AGS 2010 S. 31
+AGS 2012/5-9
+
+661.153
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 5 Abs. 2bis
+§ 5 Abs. 3
+§ 7 Abs. 1
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 11
+
+Beschluss
+22.01.2003
+22.01.2003
+27.06.2012
+13.01.2010
+13.01.2010
+21.05.2008
+
+Inkrafttreten
+01.02.2003
+01.02.2003
+01.01.2013
+01.03.2010
+01.03.2010
+01.01.2009
+
+Änderung
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+totalrevidiert
+
+AGS Fundstelle
+AGS 2003 S. 27
+AGS 2003 S. 27
+AGS 2012/5-9
+AGS 2010 S. 31
+AGS 2010 S. 31
+AGS 2008 S. 467
+
+7
 
 Anhang
 
