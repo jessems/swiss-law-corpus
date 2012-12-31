@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/416"
 title: "Verordnung vom 9. Juni 2006 über die Unterstützung der Absatzförderung für Landwirtschaftsprodukte (Landwirtschaftliche Absatzförderungsverordnung, LAfV)"
 short: "LAfV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/416/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-416-20070101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/416/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-416-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für Landwirtschaftsprodukte
 916.010
 
 (Landwirtschaftliche Absatzförderungsverordnung, LAfV)
-vom 9. Juni 2006 (Stand am 4. Juli 2006)
+vom 9. Juni 2006 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 12 Absatz 4 und 177 Absatz 1 des Landwirtschaftsgesetzes
@@ -216,9 +216,10 @@ Gemeinsames Erscheinungsbild
 
 Ausland werden nur unterstützt, wenn die Kommunikationsinhalte eindeutig Bezug
 auf die schweizerische Herkunft der Erzeugnisse nehmen.
-2 Das Eidgenössische Volkswirtschaftsdepartement (EVD) bestimmt, welche Anfor-
+2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)3
 
-derungen die unterstützten Kommunikationsmassnahmen in Bezug auf ein gemeinsames Erscheinungsbild erfüllen müssen.
+bestimmt, welche Anforderungen die unterstützten Kommunikationsmassnahmen in
+Bezug auf ein gemeinsames Erscheinungsbild erfüllen müssen.
 Art. 8
 
 Höhe und Art der Finanzhilfen
@@ -237,6 +238,17 @@ Anforderungen an die unterstützten Massnahmen
 
 1 Vorhaben müssen die folgenden Anforderungen erfüllen:
 
+3
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+
+3
+
+916.010
+
+Landwirtschaft
+
 a.
 
 Die Massnahmen müssen eine positive Wirkung auf den Absatz landwirtschaftlicher Erzeugnisse oder auf den Produzentenpreis ausüben.
@@ -245,12 +257,6 @@ b.
 
 Die eingesetzten Mittel müssen in einem angemessenen Verhältnis zur
 erzielten Wertschöpfung und zu den Wirkungszielen stehen.
-
-3
-
-916.010
-
-Landwirtschaft
 
 c.
 
@@ -315,17 +321,16 @@ organisierte Vorhaben können für die Bereiche der gemeinsam
 realisierten Marketingkommunikation, der Koordination sowie für die Erbringung
 von Dienstleistungen an regional organisierte Vorhaben unterstützt werden.
 
-2 Die Finanzhilfe kann höchstens 50 Prozent der anrechenbaren Kosten betragen.
-3 Bei regionalen Teilprojekten von überregional organisierten Vorhaben kann die
-
-Finanzhilfe höchstens 25 Prozent der anrechenbaren Kosten betragen.
-
 4
 
 Landwirtschaftliche Absatzförderungsverordnung
 
 916.010
 
+2 Die Finanzhilfe kann höchstens 50 Prozent der anrechenbaren Kosten betragen.
+3 Bei regionalen Teilprojekten von überregional organisierten Vorhaben kann die
+
+Finanzhilfe höchstens 25 Prozent der anrechenbaren Kosten betragen.
 4 Die eigenen finanziellen Mittel, ohne Beiträge der Kantone, müssen mindestens
 
 25 Prozent der anrechenbaren Kosten betragen.
@@ -377,6 +382,12 @@ a.
 
 5 Prozent für regional und überregional organisierte Vorhaben;
 
+5
+
+916.010
+
+Landwirtschaft
+
 b.
 
 5 Prozent für national organisierte Informationsmassnahmen über die
@@ -387,12 +398,7 @@ c.
 5 Prozent für gemeinsame Dachkampagnen im Zusammenhang mit Artikel 7
 Absatz 1;
 
-5
-
-916.010
 d.
-
-Landwirtschaft
 
 5 Prozent für Basiskommunikation betreffend schweizerische Bio-Produkte
 nach Artikel 15 LwG sowie Erzeugnisse mit GUB oder GGA nach Artikel 16 LwG.
@@ -401,9 +407,9 @@ nach Artikel 15 LwG sowie Erzeugnisse mit GUB oder GGA nach Artikel 16 LwG.
 
 tionsattraktivität der landwirtschaftlichen Erzeugnisse und aufgrund der verfügbaren
 Eigenmittel den Produkten bzw. den Produktegruppen nach Anhang zugeordnet.
-3 Zur Abschätzung der Investitionsattraktivität der einzelnen Produkte bzw. Produk-
+3 Zur Abschätzung der Investitionsattraktivität der einzelnen Produkte bzw. Pro-
 
-tegruppen erstellt das Bundesamt mindestens alle vier Jahre eine Portfolio-Analyse.
+duktegruppen erstellt das Bundesamt mindestens alle vier Jahre eine PortfolioAnalyse.
 4 Grundlagen der Portfolio-Analyse bilden:
 
 a.
@@ -443,19 +449,19 @@ Beschreibung des Vorhabens, einen Businessplan, ein Budget, einen Finanzierungsp
 2 Bei Vorhaben, die eine wesentliche nicht-landwirtschaftliche Beteiligung aufwei-
 
 sen, entscheidet das Bundesamt nach Rücksprache mit den mitinteressierten Bundesbehörden.
+6
+
+Landwirtschaftliche Absatzförderungsverordnung
+
+916.010
+
 3 Das Bundesamt und die Kantone regeln die Informations- und Aufsichtspflichten
 
 bezüglich der im Rahmen dieser Verordnung unterstützten Vorhaben in einer Vereinbarung.
 4 Das Bundesamt erlässt Weisungen über die Form und den weiteren Inhalt der
 
 Gesuche.
-6
-
-Landwirtschaftliche Absatzförderungsverordnung
-
 Art. 16
-
-916.010
 
 Entscheid über die Finanzhilfe und Festlegung des endgültigen
 Betrages
@@ -476,9 +482,9 @@ Wirkungskontrolle und Berichterstattung
 
 Die Ergebnisse der Massnahmen sind im Rahmen einer jährlichen Berichterstattung
 dem Bundesamt zu unterbreiten, spätestens vor der Schlusszahlung.
-2 Das Bundesamt legt in einer Weisung Mindestanforderungen an die Wirkungskon-
+2 Das Bundesamt legt in einer Weisung Mindestanforderungen an die Wirkungs-
 
-trolle und die Berichterstattung fest.
+kontrolle und die Berichterstattung fest.
 
 7. Abschnitt: Schlussbestimmungen
 Art. 18
@@ -490,7 +496,7 @@ Art. 19
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 19983 über die Unterstützung der Absatzförderung für Landwirtschaftsprodukte wird aufgehoben.
+Die Verordnung vom 7. Dezember 19984 über die Unterstützung der Absatzförderung für Landwirtschaftsprodukte wird aufgehoben.
 Art. 20
 
 Übergangsbestimmungen
@@ -498,25 +504,30 @@ Art. 20
 1 Für Gesuche national und überregional organisierter Vorhaben mit Realisierungs-
 
 jahr 2007 gilt altes Recht.
-2 Das EVD hat die Anforderungen nach Artikel 7 Absatz 2 bis spätestens Ende
+2 Das WBF hat die Anforderungen nach Artikel 7 Absatz 2 bis spätestens Ende
 
 August 2007 zu erlassen.
-Art. 21
 
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2007 in Kraft.
-
-3
+4
 
 [AS 1998 3205, 2000 187 Art. 22 Abs. 1 Ziff. 23, 2002 4311, 2003 5415]
 
 7
 
 916.010
+Art. 21
 
 Landwirtschaft
 
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2007 in Kraft.
+
+8
+
+Landwirtschaftliche Absatzförderungsverordnung
+
+916.010
 Anhang
 (Art. 6 und 13)
 
@@ -573,8 +584,6 @@ Eier;
 m. Zucht- und Nutztiere;
 n.
 
-8
-
 Fische;
 
 o.
@@ -584,3 +593,11 @@ Honig;
 p.
 
 Pilze.
+
+9
+
+916.010
+
+10
+
+Landwirtschaft
