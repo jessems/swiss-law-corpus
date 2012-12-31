@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.100"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2012-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.100/versions/1436/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.100/versions/1951/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/860"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gebäudeversicherung
 
 (Gebäudeversicherungsgesetz, GebVG)
 
-Vom 19.09.2006 (Stand 01.07.2012)
+Vom 19.09.2006 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -92,7 +92,7 @@ beschliesst:
 
 ###### § 10 Ausschluss aus der Versicherung
 
-<sup>1</sup> der Versicherung können Gebäude ausgeschlossen werden, wenn
+<sup>1</sup> Von der Versicherung können Gebäude ausgeschlossen werden, wenn
 
 - a) ihre Feuerungsanlagen oder elektrischen Einrichtungen mangelhaft sind,
 - b) sie nicht über die vorgeschriebenen Schutz- oder Löscheinrichtungen verfügen,
@@ -472,13 +472,13 @@ beschliesst:
 
 ###### § 51 Beschwerde
 
-<sup>1</sup> Gegen den Einspracheentscheid kann innert 30 Tagen nach Zustellung Beschwerde bei der Schätzungskommission nach Baugesetz geführt werden. \*
+<sup>1</sup> Gegen den Einspracheentscheid kann innert 30 Tagen nach Zustellung Beschwerde beim Spezialverwaltungsgericht geführt werden. \*
 
 <sup>2</sup> Für das Verfahren sind die für das Verwaltungsgericht geltenden Vorschriften anwendbar.
 
 <sup>3</sup> Ist die Höhe der Versicherungsprämie streitig, hat die Beschwerde keine aufschiebende Wirkung.
 
-<sup>4</sup> Die Schätzungskommission entscheidet als letzte kantonale Instanz.
+<sup>4</sup> … \*
 
 ###### § 52 Strafbestimmung
 
@@ -506,7 +506,7 @@ beschliesst:
 
 <sup>4</sup> Im Zeitpunkt des Inkrafttretens dieses Gesetzes hängige erstinstanzliche Verfahren werden nach neuem Recht beurteilt.
 
-<sup>5</sup> Rechtsmittel und zivilrechtliche Streitigkeiten, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, werden nach bisherigem Recht beurteilt. Anstelle der Oberschätzungsbehörde entscheidet die Schätzungskommission nach Baugesetz.
+<sup>5</sup> Rechtsmittel und zivilrechtliche Streitigkeiten, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, werden nach bisherigem Recht beurteilt. Anstelle der Oberschätzungsbehörde entscheidet das Spezialverwaltungsgericht. \*
 
 Aarau, 19. September 2006
 
@@ -557,6 +557,9 @@ Schmid
 | 15.11.2011 | 01.07.2012 | § 37 Abs. 2 | geändert | 2012/3-06 |
 | 15.11.2011 | 01.07.2012 | § 40 Abs. 2 | eingefügt | 2012/3-06 |
 | 15.11.2011 | 01.07.2012 | § 45 Abs. 1 | geändert | 2012/3-06 |
+| 06.12.2011 | 01.01.2013 | § 51 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 51 Abs. 4 | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 55 Abs. 5 | geändert | 2012/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -589,6 +592,9 @@ Schmid
 | § 45 Abs. 1 | 15.11.2011 | 01.07.2012 | geändert | 2012/3-06 |
 | § 50 Abs. 1 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 368 |
 | § 51 Abs. 1 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 368 |
+| § 51 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 51 Abs. 4 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 55 Abs. 5 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 
 [^1]: AGS Bd. 2 S. 509; Bd. 13 S. 251, 437; 1996 S. 327; 1998 S. 202; 2000 S. 246; 2006 S. 330
 [^2]: RRB vom 2. Mai 2007
