@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.10"
 title: "Loi sur les établissements publics"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/58109/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/58111/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10995"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur les établissements publics (LEP)
 
 Etat au
-er
-1 janvier 2011
+1er janvier 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 2 mai 1990, et d'une commission
@@ -33,8 +32,8 @@ But
 Article premier La présente loi a pour but de régler les conditions
 d'exploitation des établissements publics et l'organisation des danses
 publiques afin de garantir la qualité des prestations offertes dans les limites
-nécessaires là la préservation de la tranquillité, de la sécurité, de la santé et
-de la moralité publiques.
+nécessaires là la préservation de la tranquillité, de la sécurité, de la santé et de
+la moralité publiques.
 
 Définitions
 1. Établissements
@@ -125,7 +124,7 @@ Terminologie
 
 Art. 9 Dans la présente loi, on entend par:
 – "alcool" et "boissons alcooliques", l'ensemble des boissons distillées au
-sens de la loi fédérale sur l'alcool, du 21 juin 19322) et des boissons
+sens de la loi fédérale sur l'alcool, du 21 juin 1932 2) et des boissons
 fermentées ou autres boissons alcooliques au sens de l'ordonnance
 fédérale sur les denrées alimentaires et les objets usuels (ordonnance sur
 les denrées alimentaires), du 26 mai 19363);
@@ -143,6 +142,7 @@ des établissements et des danses publics.
 
 Il désigne le département compétent qui exerce les attributions que lui
 confèrent la présente loi et ses dispositions d'exécution.
+
 2)
 3)
 
@@ -179,7 +179,7 @@ E .............................................................................
 F .............................................................................
 G .............................................................................
 H .............................................................................
-I ..............................................................................
+I ...............................................................................
 J ..............................................................................
 K .............................................................................
 
@@ -226,20 +226,16 @@ des installations de cuisine.
 
 Café-restaurant
 
-Art. 16 La patente C de café-restaurant permet de servir des mets ou de la
+Art. 16 1La patente C de café-restaurant permet de servir des mets ou de la
 petite restauration et des boissons à consommer sur place.
-
-1
-
 2
 
 Elle peut être accordée pour la journée, jusqu'à l'heure de fermeture
 réglementaire ou pour la nuit uniquement.
+
 4)
 
-er
-
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 er septembre 2007
 
 3
 
@@ -257,7 +253,7 @@ boissons à consommer sur place.
 
 Cabaret-dancing
 
-Art. 18 La patente E de cabaret-dancing permet de servir de la petite
+Art. 185) La patente E de cabaret-dancing permet de servir de la petite
 restauration et des boissons à consommer sur place, avec l'obligation
 d'organiser des danses publiques et de présenter, tous les jours d'ouverture,
 des attractions de cabaret, telles que strip-tease ou autres spectacles de
@@ -278,8 +274,8 @@ manifestations liées à son exploitation.
 Cercle
 
 Art. 21 La patente H de cercle permet de servir des mets ou de la petite
-restauration et des boissons à consommer sur place aux membres du cercle
-et à leurs invités.
+restauration et des boissons à consommer sur place aux membres du cercle et
+à leurs invités.
 
 Débit ambulant
 
@@ -306,10 +302,8 @@ délivrées exceptionnellement à la même personne plusieurs patentes de
 catégories différentes, lorsque les établissements sont situés dans le même
 immeuble ou constituent par leur proximité immédiate une unité touristique ou
 commerciale.
-
-5)
-
 Section 2: Redevance annuelle
+
 Calcul
 
 Art. 26 La redevance annuelle pour l'exploitation d'un établissement public
@@ -330,8 +324,8 @@ Art. 27 1La redevance annuelle, d'un montant minimum de 200 francs pour la
 patente G (buvette) et de 400 francs pour les autres catégories, est perçue au
 taux de:
 a) 0,7% jusqu'à un montant maximum de 5000 francs, puis de 0,35% au-delà,
-pour les patentes A (hôtel), B (hébergement), C (café-restaurant), D (bar),
-G (buvette), H (cercle), I (débit ambulant) et J (camping);
+pour les patentes A (hôtel), B (hébergement), C (café-restaurant), D (bar), G
+(buvette), H (cercle), I (débit ambulant) et J (camping);
 b) 1% jusqu'à un montant maximum de 10.000 francs, puis de 0,5% au-delà,
 pour les patentes E (cabaret-dancing), F (discothèque) et K (salon de jeux).
 2
@@ -343,7 +337,7 @@ si la patente ne donne pas le droit de débiter des boissons alcooliques.
 
 Les montants minimums et maximums prévus à l'alinéa 1 sont indexés à
 l'indice suisse des prix à la consommation établi par le Département fédéral de
-l'économie publique. Ils seront réadaptés par le Conseil d'Etat, le 1er janvier de
+l'économie publique. Ils seront réadaptés par le Conseil d'Etat, le 1 er janvier de
 chaque année, sur la base de cet indice au 30 novembre précédent, à
 condition que l'adaptation soit égale ou supérieure à 5% depuis le moment où
 les montants minimums et maximums ont été fixés pour la dernière fois. Les
@@ -351,21 +345,19 @@ montants obtenus sont arrondis à la dizaine de francs supérieure pour les
 minimums et à la centaine de francs supérieure pour les maximums.
 4
 
-Le Conseil d'Etat fixe le prix de patentes occasionnelles entre 50 et 200
-francs par jour, selon la nature et l'importance de la manifestation.
-Renseignements à Art. 28
+Le Conseil d'Etat fixe le prix de patentes occasionnelles entre 50 et 200 francs
+par jour, selon la nature et l'importance de la manifestation.
+Renseignements à Art. 28 Le titulaire de la patente est tenu de fournir à l'autorité compétente
 fournir
-
-Le titulaire de la patente est tenu de fournir à l'autorité compétente
 tous les renseignements et documents nécessaires au calcul de la redevance
-annuelle; il peut être convoqué, au besoin, par cette autorité.
 
+annuelle; il peut être convoqué, au besoin, par cette autorité.
 Taxation d'office
 
 Art. 29 Si les faits déterminants pour la fixation de la redevance annuelle ne
 peuvent être obtenus d'une manière certaine à l'aide des renseignements et
-documents fournis par le titulaire de la patente, l'autorité compétente procède
-à une taxation d'office sur la base des données de l'expérience.
+documents fournis par le titulaire de la patente, l'autorité compétente procède à
+une taxation d'office sur la base des données de l'expérience.
 
 Paiement
 
@@ -424,13 +416,13 @@ déterminé.
 Conditions
 personnelles
 
-Art. 33
+Art. 338)
 
 1
 
 Ne peuvent obtenir une patente, les personnes:
 
-a) mineures ou interdites;
+a) mineures ou sous curatelle de portée générale;
 b) à qui une autorité judiciaire ou administrative suisse a retiré, en vertu du
 droit fédéral ou du droit neuchâtelois, le droit d'exercer la profession pour
 laquelle la patente est nécessaire, cela pendant le laps de temps fixé par
@@ -458,7 +450,7 @@ les conditions requises à cet effet.
 Connaissances
 professionnelles
 
-Art. 348) 1Une patente ne peut être accordée qu'aux personnes qui ont subi
+Art. 349) 1Une patente ne peut être accordée qu'aux personnes qui ont subi
 avec succès l'examen pour l'obtention du certificat de cafetier, restaurateur et
 hôtelier.
 2
@@ -466,23 +458,29 @@ hôtelier.
 Le Conseil d'Etat fixe les conditions d'obtention de ce certificat de capacité,
 notamment les connaissances et la formation requises du candidat en fonction
 de la nature et de l'importance de l'établissement qu'il se propose d'exploiter. Il
-fixe également à quelles conditions les personnes peuvent être dispensées,
-totalement ou partiellement, de passer cet examen.
+
 8)
+
+9)
 
 6
 
+er
+
+Teneur selon L du 6 novembre 2012 (RSN 231.32; FO 2012 N° 46) avec effet au 1 janvier
+2013
 Teneur selon L du 26 mars 2001 (FO 2001 N° 26)
 
 933.10
+fixe également à quelles conditions les personnes peuvent être dispensées,
+totalement ou partiellement, de passer cet examen.
 Locaux,
 emplacements et
 installations
 
 Art. 35 1La patente est refusée si les locaux, emplacements et installations
-prévus pour l'établissement ne sont pas conformes aux dispositions en
-matière de police des constructions, du feu sanitaire et des denrées
-alimentaires.
+prévus pour l'établissement ne sont pas conformes aux dispositions en matière
+de police des constructions, du feu sanitaire et des denrées alimentaires.
 2
 
 En outre, ils doivent être aisément accessibles et contrôlables et être
@@ -534,9 +532,9 @@ Elle fixe la durée de validité de la patente.
 Emolument
 
 Art. 40 1Le Conseil d'Etat fixe, selon la nature et l'importance de
-l'établissement, l'émolument que le requérant versera à l'Etat avant d'utiliser
-sa patente, en cas d'ouverture, de transformation, d'extension ou de reprise
-d'un établissement, ainsi qu'en cas de changement de catégorie de patente.
+l'établissement, l'émolument que le requérant versera à l'Etat avant d'utiliser sa
+patente, en cas d'ouverture, de transformation, d'extension ou de reprise d'un
+établissement, ainsi qu'en cas de changement de catégorie de patente.
 2
 
 Le montant de l'émolument ne peut toutefois pas excéder 6000 francs.
@@ -547,15 +545,15 @@ Obligation
 Art. 41 1Le titulaire de la patente ne doit pas exercer une autre activité à titre
 principal, sauf exception prévue par le règlement ou autorisation de l'autorité
 compétente.
+
+7
+
+933.10
 2
 
 Il est tenu de diriger personnellement et en fait son établissement,
 conformément aux obligations liées à la catégorie de patente qui lui est
 octroyée.
-
-7
-
-933.10
 3
 
 Le Conseil d'Etat fixe les règles et critères concernant la présence du titulaire
@@ -570,8 +568,8 @@ présente loi.
 2
 
 Le titulaire de la patente peut toutefois, avec l'autorisation de l'autorité
-compétente, se faire remplacer provisoirement pendant un an au maximum
-par un tiers remplissant les conditions prévues à l'article 33 de la présente loi.
+compétente, se faire remplacer provisoirement pendant un an au maximum par
+un tiers remplissant les conditions prévues à l'article 33 de la présente loi.
 3
 
 Dans l'éventualité prévue à l'alinéa 2 du présent article, le remplaçant doit se
@@ -601,9 +599,9 @@ l'établissement qu'elle a tenu, sauf autorisation délivrée par l'autorité
 compétente.
 Nom et enseigne
 
-Art. 45 1Chaque établissement doit porter un nom et peut avoir une
-enseigne, qui ne devront pas induire le public en erreur, ni prêter à confusion
-avec d'autres établissements de la commune.
+Art. 45 1Chaque établissement doit porter un nom et peut avoir une enseigne,
+qui ne devront pas induire le public en erreur, ni prêter à confusion avec
+d'autres établissements de la commune.
 2
 
 Le nom de la catégorie de l'établissement, ainsi que le nom du titulaire de la
@@ -619,20 +617,19 @@ Modifications:
 1. Du genre
 d'exploitation
 
+8
+
 Art. 46 Aucune modification du genre d'exploitation ne peut intervenir sans
 l'autorisation préalable de l'autorité compétente qui aura consulté le Conseil
 communal.
 
+933.10
 2. Aux locaux et
 emplacements
 
 Art. 47 1Les locaux et emplacements prévus pour un établissement ne
 peuvent être transférés, transformés ou agrandis qu'avec l'autorisation
 préalable de l'autorité compétente.
-
-8
-
-933.10
 2
 
 Tant que l'autorité compétente n'a pas donné son accord, le Conseil
@@ -693,18 +690,17 @@ entendu
 
 Art. 51 1Le titulaire de la patente, le cas échéant le propriétaire de l'immeuble
 ou du fonds de commerce, seront entendus au préalable.
-2
-
-Le Conseil communal sera consulté.
 
 9
 
 933.10
+2
+
+Le Conseil communal sera consulté.
+
 Conséquences
 
-1
-
-Art. 52 En cas de retrait de la patente, l'Etat n'est tenu ni de verser une
+Art. 52 1En cas de retrait de la patente, l'Etat n'est tenu ni de verser une
 indemnité au titulaire, au propriétaire du fonds de commerce ou de l'immeuble,
 ni de rembourser tout ou partie de la redevance annuelle de la patente, des
 droits ou émoluments perçus.
@@ -773,20 +769,22 @@ d'exploiter tenant lieu de patente.
 
 Cette autorisation provisoire sera valable jusqu'à la prochaine session
 d'examens pour l'obtention du certificat neuchâtelois de cafetier, restaurateur
-et hôtelier, à laquelle les personnes bénéficiaires d'une telle autorisation
-auront l'obligation de se présenter.
 
 10
 
 933.10
+et hôtelier, à laquelle les personnes bénéficiaires d'une telle autorisation auront
+l'obligation de se présenter.
 3
 
 Au surplus, l'autorisation provisoire est accordée, utilisée, renouvelée, retirée
 ou annulée aux conditions prévues pour la patente.
-Cas du retrait de
-la patente
+Cas du retrait de la Art. 58
+patente
 
-Art. 58 1Lorsque la patente a été retirée et que l'ordre public ne s'y oppose
+1
+
+Lorsque la patente a été retirée et que l'ordre public ne s'y oppose
 pas, l'ancien titulaire peut être autorisé par l'autorité compétente à continuer
 l'exploitation de l'établissement public jusqu'à ce qu'un successeur ait été
 trouvé, mais pendant six mois au maximum.
@@ -830,11 +828,11 @@ En outre, elles peuvent, exceptionnellement et de cas en cas, autoriser le
 titulaire d'une patente à ouvrir avant l'heure réglementaire ou à fermer après
 cette heure; elles peuvent percevoir un émolument n'excédant pas 30 francs
 l'heure.
-Cabarets dancing et
-discothèques
-
-Art. 61 Pour les cabarets-dancing et les discothèques, les communes
+Cabarets - dancing Art. 61 Pour les cabarets-dancing et les discothèques, les
+et discothèques
 peuvent reporter l'heure de fermeture jusqu'à 4 heures du matin.
+
+communes
 
 Cafés restaurants
 de nuit
@@ -848,14 +846,15 @@ Art. 63 Les cercles sont autorisés à accueillir leurs membres et leurs invité
 en dehors des heures d'ouverture et de fermeture des autres établissements
 publics.
 
-Buvettes
-
 11
 
 933.10
+Buvettes
+
 Art. 64 Le titulaire d'une patente G de buvette n'est autorisé à ouvrir sa
 buvette que durant les jours et les heures pendant lesquels se déroulent les
 activités et manifestations liées à son exploitation.
+
 Établissements à
 caractère
 accessoire
@@ -885,8 +884,8 @@ Ouverture
 
 Art. 67 1Dans le cadre des heures d'ouverture et de fermeture prévues par
 les communes, le titulaire d'une patente A d'hôtel, B d'hébergement ou C de
-café-restaurant, est tenu, sauf cas de force majeure, d'ouvrir son
-établissement tous les jours au minimum pendant huit heures.
+café-restaurant, est tenu, sauf cas de force majeure, d'ouvrir son établissement
+tous les jours au minimum pendant huit heures.
 2
 
 Lorsque la patente a été accordée pour la nuit uniquement, le titulaire d'une
@@ -901,9 +900,7 @@ patente à fermer son établissement certains jours ou à certaines époques de
 l'année.
 Logement
 
-1
-
-Art. 68 Le titulaire d'une patente A d'hôtel ou B d'hébergement ne peut, s'il a
+Art. 68 1Le titulaire d'une patente A d'hôtel ou B d'hébergement ne peut, s'il a
 la place nécessaire, refuser à une personne qui offre de payer sa dépense de
 la loger.
 2
@@ -943,9 +940,7 @@ Interdictions:
 1. Boissons
 alcooliques
 
-1
-
-Art. 70 Il est interdit au titulaire d'une patente de servir dans son
+Art. 70 1Il est interdit au titulaire d'une patente de servir dans son
 établissement, même indirectement, des boissons alcooliques:
 a) aux personnes qui se trouvent en état d'ébriété;
 b) aux personnes auxquelles l'accès à des débits de boissons alcooliques a
@@ -975,8 +970,8 @@ dans
 3
 
 Le Conseil d'Etat détermine la publicité qui doit être donnée aux décisions
-judiciaires et administratives interdisant à une personne l'accès à des débits
-de boissons alcooliques.
+judiciaires et administratives interdisant à une personne l'accès à des débits de
+boissons alcooliques.
 4
 
 Il est interdit au titulaire d'une patente d'autoriser ses hôtes à consommer
@@ -991,16 +986,13 @@ d'ouverture d'un établissement jusqu'à 9 heures du matin.
 
 Vente à l'emporter
 
-Art. 72 Le titulaire d'une patente ne peut vendre à l'emporter que les mets et
+Art. 72 1Le titulaire d'une patente ne peut vendre à l'emporter que les mets et
 les boissons qu'il a le droit de servir sur place.
-
-1
-
 2
 
-La vente à l'emporter de boissons distillées dans des bouteilles ou des
-flacons non fermés et cachetés à l'avance ou vente dite "à pot renversé" est
-toutefois interdite.
+La vente à l'emporter de boissons distillées dans des bouteilles ou des flacons
+non fermés et cachetés à l'avance ou vente dite "à pot renversé" est toutefois
+interdite.
 Prix des mets et
 des boissons
 1. Affichage
@@ -1027,35 +1019,30 @@ action civile en justice.
 13
 
 933.10
-Jeux et spectacles Art. 769)
+Jeux et spectacles Art. 7610)
 
 1
 
-Sont interdits dans les établissements publics les jeux d'adresse qui
-offrent la chance de réaliser un gain en argent ou d'obtenir tout autre avantage
-matériel.
+Sont interdits dans les établissements publics les jeux d'adresse
+qui offrent la chance de réaliser un gain en argent ou d'obtenir tout autre
+avantage matériel.
 2
 
-Le Conseil d'Etat peut subordonner à l'octroi d'une autorisation et au
-paiement d'un émolument, l'organisation de jeux et de spectacles dans
-l'établissement ou à proximité immédiate par le titulaire de la patente ou par
-une personne ou une société autorisée par ce dernier.
+Le Conseil d'Etat peut subordonner à l'octroi d'une autorisation et au paiement
+d'un émolument, l'organisation de jeux et de spectacles dans l'établissement
+ou à proximité immédiate par le titulaire de la patente ou par une personne ou
+une société autorisée par ce dernier.
 3
 
 Sont également considérés comme spectacles la visualisation sur une
 installation vidéo de films, de clips ou de cassettes vidéo.
-Tenue et éclairage Art. 77
+Tenue et éclairage Art. 77 1Les locaux des établissements publics doivent être propres, salubres
 des locaux
-
-1
-
-Les locaux des établissements publics doivent être propres, salubres
-
 et aérés.
 2
 
-Les locaux où le public a accès doivent être en outre convenablement
-éclairés pendant les heures d'ouverture.
+Les locaux où le public a accès doivent être en outre convenablement éclairés
+pendant les heures d'ouverture.
 Tranquillité
 
 Art. 78 1Le titulaire d'une patente a l'obligation de prendre toutes les mesures
@@ -1063,14 +1050,12 @@ utiles pour que l'exploitation de son établissement n'incommode pas le
 voisinage.
 2
 
-A la sortie, il invite ses hôtes, s'il y a lieu, au respect de la tranquillité
-publique.
+A la sortie, il invite ses hôtes, s'il y a lieu, au respect de la tranquillité publique.
+
 Bruit, faisceau
 laser
 
-1
-
-Art. 79 L'installation et l'utilisation d'appareils à faisceau laser, de
+Art. 79 1L'installation et l'utilisation d'appareils à faisceau laser, de
 sonorisation et d'amplification du son dans les établissements publics sont
 soumises à autorisation. Elles ne doivent pas être dommageables pour la
 santé.
@@ -1085,7 +1070,7 @@ certains jours et à certaines heures, les jeux et les divertissements bruyants,
 l'utilisation d'appareils de reproduction.
 Ordre
 
-Art. 8010) 1Le titulaire d'une patente a l'obligation de rappeler à l'ordre toute
+Art. 8011) 1Le titulaire d'une patente a l'obligation de rappeler à l'ordre toute
 personne qui fait du tapage dans son établissement, en trouble la paix ou le
 bon ordre ou y exerce une activité visiblement illicite.
 2
@@ -1098,31 +1083,30 @@ l'expulser.
 En cas de résistance ou d'incident grave survenant à l'intérieur de
 l'établissement ou se prolongeant au dehors, le titulaire de la patente est tenu
 d'aviser immédiatement la police neuchâteloise.
-Contrôle des hôtes Art. 8111)
+Contrôle des hôtes Art. 8112)
 
 1
 
-Le titulaire d'une patente permettant de loger des hôtes est tenu
-de fournir aux agents de la police neuchâteloise, sur leur réquisition, tous les
+Le titulaire d'une patente permettant de loger des hôtes est tenu de
+fournir aux agents de la police neuchâteloise, sur leur réquisition, tous les
 renseignements qu'il possède sur les personnes qu'il loge.
-
-9)
-
-Teneur selon L du 24 octobre 2000 (FO 2000 N° 84)
-er
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007
-11)
-er
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007
-10)
-
-14
-
-933.10
 2
 
 Il doit tenir un contrôle e ces personnes conformément aux prescriptions
 édictées par le Conseil d'Etat.
+
+10)
+
+Teneur selon L du 24 octobre 2000 (FO 2000 N° 84)
+er
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007
+12)
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
+11)
+
+14
+
+933.10
 3
 
 A leur arrivée, les hôtes sont tenus de remplir et de signer personnellement,
@@ -1130,10 +1114,10 @@ d'une manière consciencieuse et lisible, le bulletin qui leur est présenté.
 Section 3: Surveillance
 1. En général
 
-Art. 8212) 1Les agents et personnes chargés de la surveillance des
-établissements publics, au sens de l'article 12 de la présente loi, ont le droit,
-en tout temps et à toute heure, d'inspecter ou de contrôler ceux-ci, ainsi que
-leurs dépendances.
+Art. 8213) 1Les agents et personnes chargés de la surveillance des
+établissements publics, au sens de l'article 12 de la présente loi, ont le droit, en
+tout temps et à toute heure, d'inspecter ou de contrôler ceux-ci, ainsi que leurs
+dépendances.
 2
 
 A cet effet, le titulaire de la patente doit prendre toutes mesures utiles pour
@@ -1147,7 +1131,7 @@ personnes qui sont dans leur ménage ou qui se trouvent là leur service.
 2. Par la police
 judiciaire
 
-Art. 8313)
+Art. 8314)
 
 1
 
@@ -1166,13 +1150,11 @@ relatives à la visite domiciliaire.
 3
 
 Abrogé.
-14)
 
 3. Évacuation et
 fermeture
 
-Art. 84
-En cas de désordre grave, les agents de la police neuchâteloise
+Art. 8415) En cas de désordre grave, les agents de la police neuchâteloise
 peuvent faire évacuer un établissement public et l'autorité compétente peut
 ordonner sa fermeture immédiate et temporaire jusqu'à ce qu'une décision soit
 prise.
@@ -1187,19 +1169,16 @@ a) une cause de fermeture d'un établissement public;
 b) une cause de retrait ou d'annulation d'une patente délivrée en application
 de la présente loi.
 
-12)
+13)
 
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 er
 Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007 et L du 2
 er
 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+15)
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
 14)
-er
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007
-13)
 
 15
 
@@ -1212,9 +1191,8 @@ base
 
 Art. 86 La formation professionnelle de base et le perfectionnement des
 connaissances professionnelles dans l'hôtellerie et la restauration sont régis
-par la loi fédérale sur la formation professionnelle, du 19 avril 197815), la loi
-16)
-cantonale sur la formation professionnelle, du 23 juin 1981 , et leurs
+par la loi fédérale sur la formation professionnelle, du 19 avril 1978 16), la loi
+cantonale sur la formation professionnelle, du 23 juin 1981 17), et leurs
 dispositions d'exécution.
 
 Connaissances
@@ -1241,12 +1219,12 @@ préparant à l'examen pour l'obtention du certificat neuchâtelois de cafetier,
 restaurateur et hôtelier.
 
 CHAPITRE 6
-Procédure –voies de droit17)
+Procédure –voies de droit18)
 Procédure – voies
 de droit
 
-Art. 8918) 1La procédure et les voies de droit sont régies par la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 197919).
+Art. 8919) 1La procédure et les voies de droit sont régies par la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 197920).
 2
 
 Les décisions prises en application de la présente loi peuvent faire l'objet d'un
@@ -1265,43 +1243,40 @@ CHAPITRE 7
 Dispositions pénales
 Contraventions
 
-Art. 9020) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
+Art. 9021) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
 la présente loi ou à ses dispositions d'exécution, sera puni de l'amende jusqu'à
 40.000 francs.
 2
 
 La tentative et la complicité sont punissables.
 
-15)
-
-RS 412.10
-RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
-17)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-18)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-19)
-RSN 152.130
-20)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
-er
-45) avec effet au 1 janvier 2011
-16)
-
-16
-
-933.10
 Personnes
 punissables
 
 Art. 91
+16)
 
 1
 
 Sont punissables au même titre que le titulaire de la patente:
 
+RS 412.10
+RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
+18)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+19)
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+20)
+RSN 152.130
+21)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
+45) avec effet au 1er janvier 2011
+17)
+
+16
+
+933.10
 a) en cas d'infraction aux articles 60 à 74, 76 à 80 et 81, alinéas 1 et 2: les
 personnes qui vivent dans son ménage ou sont à son service;
 b) en cas d'infraction aux articles 60 à 66, 70, alinéa 4, 71, 78: le
@@ -1315,11 +1290,11 @@ au même titre que l'hôte.
 Tapage ou trouble
 nocturne
 
-Art. 9221) Quiconque fait du tapage dans un établissement public ou un
-cercle ou trouble gravement de toute autre manière la paix et le bon ordre est
+Art. 9222) Quiconque fait du tapage dans un établissement public ou un cercle
+ou trouble gravement de toute autre manière la paix et le bon ordre est
 punissable de l'amende, pour autant qu'il ne tombe pas sous le coup des
 articles 35 (scandale) ou 37 (ivresse publique) du code pénal neuchâtelois, du
-20 novembre 194022).
+20 novembre 194023).
 
 CHAPITRE 8
 Dispositions transitoires et finales
@@ -1328,9 +1303,7 @@ patentes avant
 l'entrée en vigueur
 de la loi
 
-1
-
-Art. 93 Les personnes qui, le jour de l'entrée en vigueur de la loi, sont
+Art. 93 1Les personnes qui, le jour de l'entrée en vigueur de la loi, sont
 titulaires d'une patente pour l'exploitation d'un établissement public et qui
 entendent poursuivre celle-ci, doivent demander à l'autorité compétente, dans
 les trois mois dès cette date, l'octroi d'une nouvelle patente au moyen du
@@ -1347,15 +1320,14 @@ transitoire
 Art. 94 L'article 31, alinéa 1, lettre a, n'entrera en vigueur que lorsque les
 structures nécessaires à la formation professionnelle, au sens des articles 87
 et 88 de la présente loi, auront été réalisées.
-Art. 9523)
+Art. 9524)
 
 Dispositions
 abrogées
 
 Art. 96 Dès l'entrée en vigueur de la présente loi, la loi sur les établissements
 publics, les cercles, les débits de boissons alcooliques et autres
-24)
-établissements analogues, du 2 juillet 1962 , est abrogée.
+établissements analogues, du 2 juillet 196225), est abrogée.
 
 Promulgation
 
@@ -1369,22 +1341,17 @@ La présente loi est soumise au référendum facultatif.
 
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il
 fixe la date de son entrée en vigueur.
-
-21)
+Loi promulguée par le Conseil d'Etat le 23 juin 1993.
+L'entrée en vigueur est fixée avec effet au 1 er juillet 1993.
+22)
 
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 RSN 312.0
-23)
+24)
 er
 Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-24)
+25)
 RLN III 146
-22)
+23)
 
 17
-
-933.10
-Loi promulguée par le Conseil d'Etat le 23 juin 1993.
-L'entrée en vigueur est fixée avec effet au 1er juillet 1993.
-
-18
