@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.11"
 title: "Verordnung über den Zivilstandsdienst"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/78685/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/78687/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15802"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 212.11
 Verordnung über den Zivilstandsdienst
 (VZD)
-Vom 12. Dezember 2006 (Stand 1. Januar 2007)
+Vom 12. Dezember 2006 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 39 - 49 des Schweizerischen Zivilgesetzbuches (ZGB)
@@ -39,7 +39,8 @@ Zivilstandsämter
 1
 Im Kanton Solothurn bestehen die im Anhang umschriebenen Zivilstandskreise mit den dort festgelegten Namen und Amtssitzen.
 2
-Es kann ein Sonderzivilstandsamt eingerichtet werden, welches die Aufgaben gemäss Artikel 2 ZStV erfüllt und als Zivilstandskreis das ganze Kantonsgebiet hat.
+Es kann ein Sonderzivilstandsamt eingerichtet werden, welches die Aufgaben gemäss Artikel 2 ZStV erfüllt und als Zivilstandskreis das ganze
+Kantonsgebiet hat.
 
 1)
 2)
@@ -227,8 +228,7 @@ Die Bürgergemeinde meldet Gemeindebürgerrechtserteilungen an Bürger und Bürg
 sie legt der Meldung den Einbürgerungsbeschluss und eine Urkunde über
 den Personenstand bei.
 3
-Das Oberamt meldet Vormundschaften, die in seinem Amtskreis über
-volljährige Personen errichtet werden, sowie ihre Aufhebung dem Zivilstandsamt des Heimatortes.
+Die Erwachsenenschutzbehörde meldet dem Zivilstandsamt des Heimatortes die Errichtung und Aufhebung von umfassenden Beistandschaften wegen dauernder Urteilsunfähigkeit.*
 
 8. Rechtsschutz
 § 18
@@ -236,7 +236,7 @@ Verfahrensgrundsätze
 1
 Das Verfahren vor den Zivilstandsämtern und den Aufsichtsbehörden
 richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen
-(Verwaltungsrechtspflegegesetz, VRG) vom 15. November 19701), soweit
+(Verwaltungsrechtspflegegesetz, VRG) vom 15. November 1970 1), soweit
 Bundesrecht nichts Anderes vorschreibt.
 § 19
 Beschwerde
@@ -274,6 +274,44 @@ BGS 125.12.
 GS 95, 144 (BGS 212.11).
 
 5
+
+212.11
+* Änderungstabelle - Nach Beschluss
+Beschluss
+03.09.2012
+
+6
+
+Inkrafttreten
+01.01.2013
+
+Element
+§ 17 Abs. 3
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2012, 55
+
+212.11
+* Änderungstabelle - Nach Artikel
+Element
+§ 17 Abs. 3
+
+Beschluss
+03.09.2012
+
+Inkrafttreten
+01.01.2013
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2012, 55
+
+7
 
 212.11
 Anhang 1
