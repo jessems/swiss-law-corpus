@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "215"
 title: "Gesetz über das Handänderungs- und Hypothekarwesen"
 lang: "de"
-version: "1910-08-24"
-source: "https://www.lexfind.ch/tolv/55981/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/55984/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10542"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 215
 Gesetz
 über das Handänderungs- und Hypothekarwesen
-vom 6. Juni 1861* (Stand 24. August 1910)
+vom 6. Juni 1861* (Stand 1. Januar 2013)
 
 Wir Präsident und Grosser Rat des Kantons Luzern,
 in Revision der Gesetze über Kauf- und Tauschfertigungen und die Hypothekarinstrumente vom Jahr 1831 1,
@@ -26,9 +26,10 @@ Soll eine Liegenschaft in Folge eines Kaufs- oder andern Vertrages aus einer Han
 die andere übergehen, so hat eine Verschreibung und Zufertigung, beziehungsweise Zuschreibung, nach Vorschrift des gegenwärtigen Gesetzes zu erfolgen. (§§ 286, 292, 293,
 294 und 295 des bürgerl. Gesetzb. 3)
 
-* G III 539 und Z IV 187. Dieses Gesetz gilt bis zur Einführung des Grundbuches für die alten kantonalen Pfandrechte und für die Formen des Grundstückverkehrs, soweit seine Bestimmungen durch das Zivilgesetzbuch und kantonale Erlasse (wie das EGzGB, Grundbuchverordnung) vorbehalten sind. Das vorliegende Gesetz wurde am 8. März 1871, 1. Juni 1886, 29. Mai 1901 und am 5. Juli 1910 geändert.
-Da die jeweiligen Änderungen in vielen Fällen mehrere Paragraphen betreffen, jedoch nicht angegeben
-wurde, welche spezifischen Paragraphen dadurch erfasst werden, sind die Änderungen im Anhang vollumfänglich wiedergegeben.
+* G III 539 und Z IV 187. Dieses Gesetz gilt bis zur Einführung des Grundbuches für die alten kantonalen Pfandrechte und für die Formen des Grundstückverkehrs, soweit seine Bestimmungen durch das Zivilgesetzbuch und kantonale Erlasse (wie das EGZGB, Grundbuchverordnung) vorbehalten sind. Das
+vorliegende Gesetz wurde am 8. März 1871, 1. Juni 1886, 29. Mai 1901 und am 5. Juli 1910 geändert. Da die jeweiligen Änderungen in vielen Fällen mehrere Paragrafen betreffen, jedoch nicht angegeben wurde, welche spezifischen Paragrafen dadurch erfasst werden, sind die Änderungen im Anhang
+vollumfänglich wiedergegeben. Die fünfte Änderung vom 13. Dezember 2011, in Kraft seit dem
+1. Januar 2013 (G 2012 45), wurde vollumfänglich in den Erlass integriert.
 1
 Nullband S. 169
 2
@@ -54,12 +55,10 @@ erforderlich.
 
 §3
 1
-
 Beim Abschluss des Vertrages müssen, wenn der Käufer darauf nicht ausdrücklich
 Verzicht leistet, entweder alle auf einer Liegenschaft haftenden Rechtsamen und Beschwerden dem Käufer namentlich angezeigt werden, oder es müssen bei demselben die
 bezüglichen Erwerbs- oder Belastungstitel vorliegen, was im Kaufsvertrage bemerkt
 sein soll.
-
 2
 
 Wenn diese Vorschrift nicht beobachtet wird, so ist der Käufer, wenn der Verkäufer
@@ -292,7 +291,6 @@ so ist die diesfällige Erklärung durch die Verwaltung der Einzinserkasse in de
 
 Wenn durch die neuen Gülten alles ältere Verschriebene abgelöst wird, so ist auch eine
 besondere Vormerkung desselben in den Protokollen nicht mehr nötig.
-
 4
 
 Gehen die Unterpfande eines Einzinsers, der die Umwandlung angelobt hat, in andere
@@ -348,7 +346,6 @@ b. sodann alle jene Werke, welche der Liegenschaft den Charakter einer bestimmte
 mechanischen Einrichtung verleihen und durch jene Triebwerke in Bewegung gesetzt werden. (So z. B. gehören zur Liegenschaft einer Mühle die Mahlwerke; zur
 Liegenschaft einer Spinnerei die Spinnstühle und die Spindeln; zur Liegenschaft einer Säge die Sägeeinrichtung; zur Liegenschaft einer Stampfe die Stampfwerke; zur
 Liegenschaft einer Parkettfabrik die Hobel-, Nut- und Sägemaschinen, die Drehbänke u. dgl.; zur Liegenschaft einer Hammerschmiede die Hammerwerke; zur Liegenschaft einer Bleicherei mit Appreturen der Dampfkessel, die Walke usw.)
-
 3
 
 Wenn liegendes Gut von vorbezeichneter Art verpfändet wird, so sind die einzelnen
@@ -448,11 +445,11 @@ a. Gewöhnliche Gülten
 Inhalt
 
 Eine Gült muss enthalten:
-a. den oder die Pfandgeber; falls sie bevormundet sind, müssen die Vormünder (Vögte
-oder Beistände) mitbenannt werden;
+a. den oder die Pfandgeber; falls sie unter umfassender Beistandschaft stehen, müssen
+die Beistände mitbenannt werden; 16
 b. den Kapitalwert der Verschreibung in Schweizerfranken, in Zahlen und Worten ausgeschrieben;
 die Verschreibungen sind in runden Summen auszustellen;
-c. den Zinsfuss, der jedoch fünf vom Hundert nicht übersteigen darf; 16
+c. den Zinsfuss, der jedoch fünf vom Hundert nicht übersteigen darf; 17
 d. das Datum der Anstellung der Gült und die jährliche Verfallzeit der Zinsen. Dieses
 Datum darf nicht auf bewegliche Feste, sondern muss auf einen bestimmten Monatstag gestellt werden;
 e. die Art der Aufkündung und Abzahlung;
@@ -465,7 +462,9 @@ Art mit Angabe der Gattung, des Kapitalbetrages und des Anstellungsdatums, jedoc
 i. die spezifizierte Würdigung oder Schatzung der verschriebenen Güter in Geldwert
 und der Ertragenheit unter Angabe der Würdiger und des Datums, wann die Würdigung erfolgt (§ 30);
 16
+17
 
+Fassung gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
 Die Änderung vom 1. Juni 1886 (G VII 59) ist im Anhang wiedergegeben.
 
 10
@@ -485,9 +484,8 @@ a. sein Begehren stellen, mit Angabe der Liegenschaft, auf welche, und der Summe
 für welche die Gült errichtet werden soll;
 b. sich erforderlichenfalls über das Eigentum der Liegenschaft sowie über die persönliche Berechtigung zur Verpfändung durch Zeugnis des heimatlichen Gemeinderates
 ausweisen.
-Wenn ein Vogt oder Beistand für seinen Klienten eine Gült errichten lassen will, so
-muss hiezu die Bewilligung des Gemeinderates vom Heimatsorte des Eigentümers
-schriftlich vorliegen.
+Wenn ein Beistand für seinen Klienten eine Gült errichten lassen will, so muss hiezu die
+Bewilligung des Gemeinderates vom Heimatort des Eigentümers schriftlich vorliegen 18.
 2
 
 Der Gemeinderatspräsident hat diese Begehren in ein Register mit fortlaufenden
@@ -504,16 +502,17 @@ Die Verpfändung ist an dem Gültenprotokolle jeder Gemeinde vorzumerken.
 § 30
 
 Würdigung
+
+1
+
 Ist sowohl das Eigentum als die persönliche Berechtigung nachgewiesen, so würdigt
 der Gemeinderatspräsident mit zwei andern Mitgliedern des Gemeinderates, nötigenfalls
 unter Zuzug von Sachkundigen, die zu verpfändenden liegenden Güter und schätzt dieselben, jedes einzeln, bei Eidespflicht nach ihrem derzeitigen wahren Geldeswerte so
 genau als möglich.
-1
-
 2
 
 Dieser Geldwürdigung soll auch die revidierte Katasterschatzung und bei landwirtschaftlichen Grundstücken die Würdigung der jährlichen Ertragenheit für Vieh und an
-Früchten beigesetzt werden. 17
+Früchten beigesetzt werden. 19
 
 3
 
@@ -522,11 +521,13 @@ eingeholt werden, innert dessen Kreis sie liegen.
 
 § 31
 1
+
 Die gemeinderätlichen Würdiger stehen nebenbei dem rechtmässigen Ansprecher eines
 Instrumentes auf sechs Jahre lang für ihre Summe der Würdigung gut.
+18
+19
 
-17
-
+Fassung gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
 Fassung gemäss Änderung vom 1. Juni 1886, in Kraft seit dem 1. September 1886 (G VII 59).
 
 Nr. 215
@@ -590,7 +591,7 @@ an den Gemeinderat zurückgesendet werden. Die Vergleichung und Ausfertigung sol
 innert vierzehn Tagen geschehen.
 3
 Die Ausfertigung erfolgt erst auf den richtigen Gültaufsatz nach einheitlicher Form
-(Formular A 18). Dieselbe darf weder unleserliche Durchstreichungen noch Raduren enthalten.
+(Formular A 20). Dieselbe darf weder unleserliche Durchstreichungen noch Raduren enthalten.
 4
 
 Die Ausfertigung ist nach Aufnahme ins gerichtliche Hypothekarprotokoll vom Gerichtspräsidenten mit dem Gültensiegel zu versehen und von ihm und dem Gerichtsschreiber zu unterzeichnen.
@@ -600,7 +601,7 @@ Das Gerichtsoffizium übersendet sodann den Gültaufsatz und die ausgefertigte G
 den Gemeinderat. Der Gültaufsatz ist im Gültenprotokoll der Gemeinde einzutragen und
 innert vierzehn Tagen dem Gerichtsoffizium zurückzusenden.
 
-§ 38 19
+§ 38 21
 § 39
 Wenn jemand, der betrieben ist, ein Unterpfand erwirbt, so ist die Betreibung kein Hindernis, um das neu erworbene Unterpfand zu Gunsten des Verkäufers zu verpfänden.
 
@@ -624,8 +625,8 @@ her, so ist diese dem Inhaber des Pfandtitels für den daraus entstehenden Schad
 Das Mass dieser Verantwortlichkeit ist folgendermassen bestimmt:
 die Errichter des Gültaufsatzes, die Mitglieder des Gemeinderates nebst Gemeinderatsschreiber, haften solidarisch für zwei Dritteile;
 
-18
-19
+20
+21
 
 Dieses Gültformular wurde in der vorliegenden Ausgabe nicht mitgedruckt.
 Aufgehoben durch Änderung vom 29. Mai 1901, in Kraft seit dem 24. Juli 1901 (G VIII 259).
@@ -649,9 +650,11 @@ Gült bei dem Botenweibel, in dessen Kreis das Unterpfand liegt, eingegeben werd
 
 2
 
-Der Botenweibel hat alle Aufkündungen in eine Kontrolle zu tragen und dem Betreffenden oder, wenn er eine bevormundete Person ist, dem Vormund, und wenn der Vormund nicht bekannt ist, dem Gemeindeverwalter seines Heimatortes rechtlich zuzustellen. Wohnt derjenige, an den die Zustellung zu verrichten ist, nicht in der Gemeinde, wo
-das Unterpfand liegt, so hat der Botenweibel des Unterpfandortes sie dem Botenweibel
-des Wohnortes desselben zur Verrichtung mitzuteilen.
+Der Botenweibel hat alle Aufkündungen in eine Kontrolle einzutragen und dem Betreffenden oder, wenn er eine Person unter umfassender Beistandschaft ist, dem Beistand,
+und wenn der Beistand nicht bekannt ist, dem Gemeindeverwalter seines Heimatortes
+rechtlich zuzustellen. Wohnt derjenige, an den die Zustellung zu verrichten ist, nicht in
+der Gemeinde, wo das Unterpfand liegt, so hat der Botenweibel des Unterpfandortes sie
+dem Botenweibel des Wohnortes desselben zur Verrichtung mitzuteilen. 22
 
 § 43
 In der Regel werden die Gülten nach erfolgter Aufkündung wie folgt abbezahlt:
@@ -659,7 +662,7 @@ bis auf Fr. 500 auf ein Mal;
 bis auf Fr. 2000 in jährlichen Zahlungen von 500 Fr.;
 grössere Summen in vier gleichen jährlichen Zahlungen.
 
-§ 44 20
+§ 44 23
 1
 
 Wenn der Gültschuldner eine Gült aufkündet, und mit der Aufkündung dem Ansprecher anzeigt, dass er den ganzen Betrag der Gült auf einmal erlegen wolle, so ist er hiezu
@@ -673,9 +676,12 @@ Wenn der Ansprecher aufkündet, so ist der Schuldner berechtigt, die Gült auf d
 muss aber drei Monate vor der Verfallzeit einer Zahlung dem Ansprecher anzeigen, dass
 er die Gült auf einmal zahlen wolle.
 
-20
+22
 
+Fassung gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
 Die Änderungen vom 1. Juni 1886 (G VII 59) sowie vom 5. Juli 1910 (G IX 101) sind im Anhang wiedergegeben.
+
+23
 
 14
 
@@ -688,9 +694,9 @@ Gült für den noch nicht bezahlten Inhalt wieder angestellt.
 
 § 46
 Wenn eine terminweise Abbezahlung wirklich erfolgt, so gelten die Vorschriften des § 7
-des Gesetzes über die Einzinserei 21.
+des Gesetzes über die Einzinserei 24.
 
-§§ 47–54 22
+§§ 47–54 25
 § 55
 
 Gültauszug
@@ -707,7 +713,7 @@ Hypothekarprotokollen vorgemerkt werden.
 
 Ein Gültauszug muss, wie die Gült selbst, eine Beschreibung der darin verpfändeten
 Unterpfande, ein spezielles Verzeichnis der darauf haftenden Beschwerden und Schulden, den Betrag der Forderung, den Anstellungstag und die Würdigungssumme der Unterpfande, die Assekuranzsumme der auf letztern befindlichen Gebäude enthalten, und
-mit dem Gültensiegel versehen sein. (Formular B. 23)
+mit dem Gültensiegel versehen sein. (Formular B. 26)
 2
 
 Er hat die gleichen Pfandrechte auf die darin verschriebenen Unterpfande, wie die ursprüngliche Gült und kann nach Belieben in Umlauf gesetzt werden.
@@ -721,14 +727,14 @@ gelten die gleichen Fristen und Summen, wie für unverteilte Gülten.
 
 Bei eintretender Teilung der darin verschriebenen Unterpfande sind die für ganze Gülten gegebenen Vorschriften anzuwenden.
 
-21
+24
 
 G III 265 und Z IV 170 (SRL Nr. 695)
 Aufgehoben und ersetzt durch die §§ 1–5 der Änderung vom 8. März 1871, in Kraft seit dem
 23. April 1871 (G V 327). Diese Änderung ist im Anhang wiedergegeben.
-23
+26
 Das Gültauszug-Formular wurde in dieser vorliegenden Ausgabe nicht mitgedruckt.
-22
+25
 
 Nr. 215
 
@@ -756,9 +762,9 @@ wie die gewöhnlichen Gülten.
 § 61
 Die Prioritätsgülten sind bei allen Verhandlungen um liegende Güter (Käufe, Verschreibungen usw.) an die Stelle des losgekündeten Zehntens unter die Beschwerden, nicht
 aber unter die gewöhnlichen Verschreibungen zu stellen. (Gesetz vom 20. Dezember
-1839 24.)
+1839 27.)
 
-§ 62 25
+§ 62 28
 Eine Prioritätsgült, die aufgekündet und abbezahlt wird, muss zernichtet, und es darf an
 deren Stelle eine neue nicht errichtet werden.
 
@@ -772,8 +778,8 @@ Begriff
 
 Zahlungsbriefe werden errichtet für das ganze oder teilweise Guthaben, welches:
 a. beim Verkaufe einer Liegenschaft dem Verkäufer, oder
-24
-25
+27
+28
 
 Nullband S. 192
 Die Änderung vom 1. Juni 1886 (G VII 59) ist im Anhang wiedergegeben.
@@ -840,7 +846,6 @@ Nr. 215
 Der Teil der Kaufsrestanz, welcher als Kaufsbarschaft ausbedungen wird, ist, wenn die
 Kontrahenten nicht etwas anderes festsetzen, auf Nutzens- und Schadensanfang fällig
 und von da an verzinslich.
-
 2
 
 Kann die Kaufsbarschaft wegen einem allfälligen Prozesse nicht eingefordert werden,
@@ -877,12 +882,12 @@ Wenn nach erfolgter Aufkündung innert der Frist, während welcher die nächstve
 
 § 70
 1
-2
 
 Abtretung
 
 Ein Zahlungsbrief kann ohne weitere Förmlichkeiten versetzt oder verkauft werden.
 
+2
 Bei jeder Handänderung muss die Abtretung in dem Forderungstitel selbst eingetragen
 und amtlich beglaubigt sein.
 
@@ -930,14 +935,14 @@ bei Zehntgülten und Zahlungsbriefen eines zweiten Zinses die Betreibung für ei
 § 74
 
 Verlust des Pfandrechts
-Würde die Zahlung einer aufgekündeten Gült nicht geleistet und nicht bezogen, so finden die §§ 45 und 54 26 ihre Anwendung.
+Würde die Zahlung einer aufgekündeten Gült nicht geleistet und nicht bezogen, so finden die §§ 45 und 54 29 ihre Anwendung.
 1
 
 2
 
 Wird eine verfallene Zahlung eines Zahlungsbriefes von ihrer Verfallzeit an innert Jahresfrist nicht bezogen, oder dafür in gleicher Frist die Betreibung bis zum gelösten Aufrechnungsbot nicht geführt und fortgesetzt, so geht für diese Zahlung das Pfandrecht auf
 
-26
+29
 (§ 54 wurde durch Änderung vom 8. März 1871 aufgehoben, in Kraft seit dem 23. April 1871
 (G V 327).
 
@@ -985,10 +990,10 @@ Nr. 215
 Von einer teilweisen Entkräftigung (Transfix) ist erst dann in den Protokollen Vormerkung zu machen, wenn solches zugleich auch in den betreffenden Verschreibungen
 selbst ist eingetragen worden.
 
-§ 80 27
+§ 80 30
 Für die in Folge Abzahlung zernichteten Verschreibungen dürfen an die gleiche Stelle,
 wenn seit deren Errichtung neuere Verschreibungen auf das Unterpfand errichtet worden
-sind, keine andere Verschreibungen errichtet werden, ausgenommen die neuerliche Errichtung trete an die Stelle einer Verschreibung, welche tot gerufen wurde, oder aus anderen Gründen sonst umschrieben oder in Anwendung des § 9 des Einzinsergesetzes 28
+sind, keine andere Verschreibungen errichtet werden, ausgenommen die neuerliche Errichtung trete an die Stelle einer Verschreibung, welche tot gerufen wurde, oder aus anderen Gründen sonst umschrieben oder in Anwendung des § 9 des Einzinsergesetzes 31
 abgelöst werden musste.
 
 Schlussbestimmungen
@@ -996,7 +1001,8 @@ Schlussbestimmungen
 1
 
 Verschreibungen oder Verpfändungen von beweglichem Gut, sei es einzeln oder verbunden mit unbeweglichem Gute, sind unzulässig und ungültig. Dabei sind jedoch die
-Bestimmungen des bürgerl. Gesetzb. über das Faustpfand (§§ 364 und 712) 29 vorbehalten.
+Bestimmungen des bürgerl. Gesetzb. über das Faustpfand (§§ 364 und 712) 32 vorbehalten.
+
 2
 
 Schon bestehende Verschreibungen von beweglichem Gute (Fahrhabseinsatzungen)
@@ -1010,9 +1016,9 @@ mit denen des Gerichtsoffiziums verglichen und dabei allfällige Mängel bericht
 Ein Hypothekarinstrument, dessen Errichtung in den öffentlichen Büchern nicht eingetragen sich findet, verjährt nach einem Zeitraume von zwanzig Jahren, wenn während
 dieser Zeit niemand dasselbe gegen den oder die Schuldner geltend macht.
 
-27
-28
-29
+30
+31
+32
 
 Die Änderung vom 1. Juni 1886 (G VII 59) ist im Anhang wiedergegeben.
 G III 265 und Z IV 170 (SRL Nr. 695)
@@ -1031,37 +1037,37 @@ Das Obergericht, dem die Aufsicht über das Handänderungs- und Hypothekarwesen 
 
 § 86
 Durch gegenwärtiges Gesetz sind alle mit demselben im Widerspruch stehenden Vorschriften aufgehoben, und es treten namentlich ausser Kraft:
-1. das Gesetz über Kauf- und Tauschfertigungen vom 3. September 1831 30;
-2. das Gesetz über Erbs- und Güterteilungen vom 5. September 1831 31;
+1. das Gesetz über Kauf- und Tauschfertigungen vom 3. September 1831 33;
+2. das Gesetz über Erbs- und Güterteilungen vom 5. September 1831 34;
 3. das Gesetz über Hypothekar-Instrumente vom 6. September 1831, vorbehältlich der
-Bestimmung im § 17 des gegenwärtigen Gesetzes 32;
-4. der Nachtrag zum Gesetz über Hypothekar-Instrumente vom 6. Februar 1859 33;
-5. die §§ 364 lit. b und 713 des bürgerlichen Gesetzbuches über Einsatzungen 34;
+Bestimmung im § 17 des gegenwärtigen Gesetzes 35;
+4. der Nachtrag zum Gesetz über Hypothekar-Instrumente vom 6. Februar 1859 36;
+5. die §§ 364 lit. b und 713 des bürgerlichen Gesetzbuches über Einsatzungen 37;
 6. die Gesetze über Errichtung von Zehntgülten, so weit sie den §§ 57 bis 61 widersprechen.
 
 § 87
-Gegenwärtiges Gesetz, welches am 1. Herbstmonat 1861 in Kraft tritt, ist dem Regierungsrate zur Bekanntmachung 35 und Vollziehung zuzustellen und in Urschrift in's
+Gegenwärtiges Gesetz, welches am 1. Herbstmonat 1861 in Kraft tritt, ist dem Regierungsrate zur Bekanntmachung 38 und Vollziehung zuzustellen und in Urschrift in's
 Staatsarchiv niederzulegen.
 
 So beschlossen, Luzern, 6. Brachmonat 1861
 Der Präsident: Kasimir Pfyffer, D. J. U.
 Namens des Grossen Rates
 Die Sekretäre, Mitglieder desselben: A. Vonwyl, A. Willimann
-30
+33
 
 Nullband S. 169
 Sammlung der Gesetze und Regierungs-Verordnungen für den Kanton Luzern. Band 1, S. 219. Luzern,
 1831.
-32
-Nullband S. 171
-33
-Nullband S. 200
-34
-Bürgerliches Gesetzbuch des Kantons Luzern. Luzern, 1840.
 35
+Nullband S. 171
+36
+Nullband S. 200
+37
+Bürgerliches Gesetzbuch des Kantons Luzern. Luzern, 1840.
+38
 Die Referendumsfrist lief am 11. August 1861 unbenützt ab; dieses Gesetz trat am 1. September 1861
 in Kraft (K 1861 509).
-31
+34
 
 22
 
