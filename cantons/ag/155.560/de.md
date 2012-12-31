@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.560"
 title: "Dekret über die Entschädigung der nebenamtlichen Richterinnen und Richter"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.560/versions/896/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.560/versions/1610/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1513"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>über die Entschädigung der nebenamtlichen Richterinnen und Richter
 
-Vom 21.09.2010 (Stand 01.01.2011)
+Vom 21.09.2010 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Dieses Dekret gilt für alle nebenamtlichen Richterinnen und Richter sowie Ersatzrichterinnen und Ersatzrichter.
+<sup>1</sup> Dieses Dekret gilt für alle nebenamtlichen Richterinnen und Richter. \*
 
 ###### § 2 Ausschluss weitergehender Ansprüche
 
@@ -43,11 +43,11 @@ beschliesst:
 
 ###### § 4 Schlichterinnen und Schlichter der Schlichtungsbehörden für Miete und Pacht und der Schlichtungsstelle für Gleichstellungsfragen
 
-<sup>1</sup> Die Schlichterinnen und Schlichter der Schlichtungsbehörden für Miete und Pacht und der Schlichtungsstelle für Gleichstellungsfragen haben Anspruch auf die gleiche Entschädigung wie die Richterinnen und Richter der Bezirksgerichte gemäss den §§ 5 und 7.
+<sup>1</sup> Die Schlichterinnen und Schlichter der Schlichtungsbehörden für Miete und Pacht und der Schlichtungsstelle für Gleichstellungsfragen haben Anspruch auf die gleiche Entschädigung wie die Richterinnen und Richter der Bezirksgerichte gemäss den §§ 5–7. \*
 
-###### § 5 Richterinnen und Richter der Bezirksgerichte und Jugendgerichte 1. Sitzungsentschädigung
+###### § 5 Richterinnen und Richter der Bezirksgerichte 1. Sitzungsentschädigung \*
 
-<sup>1</sup> Die Entschädigung für die Richterinnen und Richter sowie Ersatzrichterinnen und Ersatzrichter der Bezirksgerichte und Jugendgerichte beträgt Fr. 110.– pro Sitzungsstunde.
+<sup>1</sup> Die Entschädigung für die Richterinnen und Richter der Bezirksgerichte beträgt Fr. 110.– pro Sitzungsstunde. \*
 
 <sup>2</sup> Die Sitzungsdauer wird gerechnet ab traktandiertem Sitzungsbeginn bis zum effektiven Sitzungsende eines Tages, abzüglich der effektiven Mittagspause, aufgerundet auf die nächste volle Stunde.
 
@@ -59,33 +59,23 @@ beschliesst:
 
 ###### § 7 3. Ausserordentliche Aufwendungen und Entschädigungen für ausgefallene Verhandlungen
 
-<sup>1</sup> Für ausserordentliche Aufwendungen kann das Obergericht im Ausnahmefall die Ausrichtung einer Zusatzentschädigung von Fr. 55.– bis Fr. 110.– pro Stunde bewilligen.
+<sup>1</sup> Für ausserordentliche Aufwendungen kann die Justizleitung im Ausnahmefall die Ausrichtung einer Zusatzentschädigung von Fr. 55.– bis Fr. 110.– pro Stunde bewilligen. \*
 
 <sup>2</sup> Bei kurzfristig ausgefallenen Verhandlungen, nach erfolgter Aktenzirkulation bei den Richterinnen und Richtern, wird für die geleistete Vorbereitung gestützt auf die vorgesehene Verhandlungsdauer eine Entschädigung von einem Drittel der Sitzungsentschädigung gemäss § 5 ausbezahlt, sofern die Verhandlung später nicht nachgeholt wird oder nicht bereits gemäss § 5 Abs. 2 entschädigt worden ist.
 
-###### § 8 Arbeitsgerichte 1. Präsidium
+###### § 7a \* Nebenamtliche Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes am Bezirksgericht
 
-<sup>1</sup> Die Entschädigung für die Präsidentinnen und Präsidenten der Arbeitsgerichte beträgt pro Sitzungsstunde Fr. 165.–.
+<sup>1</sup> Für die Entschädigung der nebenamtlichen Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes am Bezirksgericht gelten die §§ 11 und 12 sinngemäss.
 
-<sup>2</sup> Die Sitzungsdauer wird gerechnet ab traktandiertem Sitzungsbeginn bis zum effektiven Sitzungsende eines Tages, abzüglich der effektiven Mittagspause, aufgerundet auf die nächste volle Stunde.
+###### § 8 \* …
 
-<sup>3</sup> Die Vorbereitung der Sitzungen ist mit dieser Entschädigung abgegolten.
+###### § 9 \* …
 
-<sup>4</sup> Die schriftliche Ausfertigung der Urteilsbegründung wird mit Fr. 110.– pro Stunde entschädigt.
+###### § 10 \* …
 
-<sup>5</sup> Keine Entschädigung erhalten Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten im Vollamt, welche als Präsidentinnen und Präsidenten des Arbeitsgerichts im Einsatz stehen.
+###### § 11 Richterinnen und Richter von kantonalen Gerichten 1. Sitzungsentschädigung \*
 
-###### § 9 2. Arbeitsrichterinnen und Arbeitsrichter
-
-<sup>1</sup> Die Entschädigung der Arbeitsrichterinnen und Arbeitsrichter erfolgt gemäss § 5.
-
-###### § 10 3. Ausserordentliche Aufwendungen und Entschädigungen für ausgefallene Verhandlungen
-
-<sup>1</sup> Die Entschädigung für ausserordentliche Aufwendungen und für ausgefallene Verhandlungen erfolgt gemäss § 7.
-
-###### § 11 Richterinnen und Richter sowie Ersatzrichterinnen und Ersatzrichter von kantonalen Gerichten 1. Sitzungsentschädigung
-
-<sup>1</sup> Die Entschädigung für Richterinnen und Richter sowie Ersatzrichterinnen und Ersatzrichter der kantonalen Gerichte beträgt für eine Sitzung von
+<sup>1</sup> Die Entschädigung für Richterinnen und Richter der kantonalen Gerichte beträgt für eine Sitzung von \*
 
 - a) einem halben Tag (zwei bis vier Stunden)
 - b) weniger als zwei Stunden
@@ -109,7 +99,7 @@ beschliesst:
 
 ###### § 15 Spesen
 
-<sup>1</sup> Die Spesenentschädigung für die gemäss den §§ 5, 8, 9 und 11 entschädigten Personen bemisst sich nach dem Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000[^1].
+<sup>1</sup> Die Spesenentschädigung für die gemäss den §§ 5, 7a und 11 entschädigten Personen bemisst sich nach dem Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000[^1]. \*
 
 <sup>2</sup> Die Reise vom Wohnort zum Sitzungsort und zurück gilt als Dienstreise. Nimmt die Dienstreise ihren Anfang am Arbeitsort oder führt sie dorthin zurück, tritt dieser, wenn er näher am Reiseziel liegt, für die Bemessung an die Stelle des Wohnorts.
 
@@ -125,7 +115,7 @@ beschliesst:
 
 ###### § 18 Verfahren
 
-<sup>1</sup> Die Entschädigungen werden von der Präsidentin beziehungsweise vom Präsidenten des jeweiligen Gerichts, der Abteilung, Kammer oder Kommission beziehungsweise von der oder dem Vorsitzenden der Schlichtungsbehörden für Miete und Pacht oder der Schlichtungsstelle für Gleichstellungsfragen festgesetzt. Die Friedensrichterinnen und Friedensrichter sowie die Statthalterinnen und Statthalter rechnen ihre Entschädigungen selber ab.
+<sup>1</sup> Die Entschädigungen werden von der Präsidentin beziehungsweise vom Präsidenten des jeweiligen Gerichts, der Abteilung, Kammer oder Kommission beziehungsweise von der oder dem Vorsitzenden der Schlichtungsbehörden für Miete und Pacht oder der Schlichtungsstelle für Gleichstellungsfragen festgesetzt. Die Friedensrichterinnen und Friedensrichter rechnen ihre Entschädigungen selber ab. \*
 
 <sup>2</sup> Die kantonale Verwaltung besorgt die Auszahlung aufgrund der periodischen Meldungen der Gerichte.
 
@@ -135,9 +125,9 @@ beschliesst:
 
 ###### § 20 2. Anwendbares Recht
 
-<sup>1</sup> Die Friedensrichterinnen und Friedensrichter sowie Statthalterinnen und Statthalter werden für diejenigen Fälle, die vor Inkrafttreten dieses Dekrets hängig werden, gemäss bisherigem Recht entschädigt.
+<sup>1</sup> Die Friedensrichterinnen und Friedensrichter werden für diejenigen Fälle, die vor Inkrafttreten dieses Dekrets hängig werden, gemäss bisherigem Recht entschädigt. \*
 
-<sup>2</sup> Bezüglich der nach den §§ 5, 8, 9 und 11 entschädigten Personen ist für die Bestimmung des anwendbaren Rechts auf den Zeitpunkt der Durchführung der Sitzung abzustellen.
+<sup>2</sup> Bezüglich der gemäss den §§ 5 und 11 entschädigten Personen ist für die Bestimmung des anwendbaren Rechts auf den Zeitpunkt der Durchführung der Sitzung abzustellen. \*
 
 ###### § 21 3. Inkrafttreten
 
@@ -160,12 +150,42 @@ i.V. Ommerli
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 21.09.2010 | 01.01.2011 | Erlass | Erstfassung | 2010/5-20 |
+| 06.12.2011 | 01.01.2013 | § 1 Abs. 1 | geändert | 2012/6-05 |
+| 06.12.2011 | 01.01.2013 | § 4 Abs. 1 | geändert | 2012/6-05 |
+| 06.12.2011 | 01.01.2013 | § 5 | Titel geändert | 2012/6-05 |
+| 06.12.2011 | 01.01.2013 | § 5 Abs. 1 | geändert | 2012/6-05 |
+| 06.12.2011 | 01.01.2013 | § 7 Abs. 1 | geändert | 2012/6-05 |
+| 06.12.2011 | 01.01.2013 | § 7a | eingefügt | 2012/6-05 |
+| 06.12.2011 | 01.01.2013 | § 8 | aufgehoben | 2012/6-05 |
+| 06.12.2011 | 01.01.2013 | § 9 | aufgehoben | 2012/6-05 |
+| 06.12.2011 | 01.01.2013 | § 10 | aufgehoben | 2012/6-05 |
+| 06.12.2011 | 01.01.2013 | § 11 | Titel geändert | 2012/6-05 |
+| 06.12.2011 | 01.01.2013 | § 11 Abs. 1 | geändert | 2012/6-05 |
+| 06.12.2011 | 01.01.2013 | § 15 Abs. 1 | geändert | 2012/6-05 |
+| 06.12.2011 | 01.01.2013 | § 18 Abs. 1 | geändert | 2012/6-05 |
+| 06.12.2011 | 01.01.2013 | § 20 Abs. 1 | geändert | 2012/6-05 |
+| 06.12.2011 | 01.01.2013 | § 20 Abs. 2 | geändert | 2012/6-05 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.09.2010 | 01.01.2011 | Erstfassung | 2010/5-20 |
+| § 1 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
+| § 4 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
+| § 5 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-05 |
+| § 5 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
+| § 7 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
+| § 7a | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-05 |
+| § 8 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-05 |
+| § 9 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-05 |
+| § 10 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-05 |
+| § 11 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-05 |
+| § 11 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
+| § 15 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
+| § 18 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
+| § 20 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
+| § 20 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
 
 [^1]: SAR 165.170
 [^2]: SAR 165.130
