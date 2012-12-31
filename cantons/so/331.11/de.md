@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "331.11"
 title: "Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/76910/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/76911/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15424"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz über den Vollzug von
 Freiheitsstrafen, Ersatzfreiheitsstrafen,
 gemeinnütziger Arbeit, therapeutischen
 Massnahmen und Verwahrung*
-Vom 3. März 1991 (Stand 1. Januar 2011)
+Vom 3. März 1991 (Stand 1. Januar 2013)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 21, 72 Absatz 1 und 97 der Kantonsverfassung vom 8.
@@ -32,15 +32,15 @@ Dieses Gesetz regelt den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, g
 19374).*
 2
 Andere Bestimmungen, insbesondere diejenigen der Schweizerischen
-Strafprozessordnung5) über den Vollzug der Untersuchungs- und Sicherheitshaft und diejenigen des Sozialgesetzes6) über die fürsorgerische Freiheitsentziehung bleiben vorbehalten.*
+Strafprozessordnung5) über den Vollzug der Untersuchungs- und Sicherheitshaft und diejenigen des Sozialgesetzes 6) sowie des Gesetzes über die
+Einführung des Schweizerischen Zivilgesetzbuches 7) über die fürsorgerische
+Unterbringung bleiben vorbehalten.*
 § 2
 2. Konkordat
 1
 Die Bestimmungen des Konkordates über den Vollzug von Strafen und
 Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem Recht
-der Kantone der Nordwest- und Innerschweiz vom 4. März 19597) (nachfolgend Konkordat genannt) bleiben vorbehalten.
-2
-Der Kanton Solothurn kann mit Kantonen der andern Strafvollzugskonkordate zusammenarbeiten.
+der Kantone der Nordwest- und Innerschweiz vom 4. März 1959 8) (nachfolgend Konkordat genannt) bleiben vorbehalten.
 1)
 2)
 3)
@@ -48,6 +48,7 @@ Der Kanton Solothurn kann mit Kantonen der andern Strafvollzugskonkordate zusamm
 5)
 6)
 7)
+8)
 
 SR 311.01.
 SR 311.01.
@@ -55,6 +56,7 @@ SR 311.03.
 SR 311.0 (in der Fassung vom 13. Dezember 2002, BBl 2002, 8240).
 SR 312.0.
 BGS 831.1.
+BGS 211.1.
 BGS 333.111.
 
 GS 92, 49
@@ -62,9 +64,10 @@ GS 92, 49
 1
 
 331.11
+Der Kanton Solothurn kann mit Kantonen der andern Strafvollzugskonkordate zusammenarbeiten.
 3
-
 Der Regierungsrat ist zum Abschluss von Konkordaten ermächtigt.
+2
 
 § 2bis* Ausbildung des Personals
 1
@@ -114,7 +117,6 @@ Die Halbgefangenschaft kann in privaten Institutionen vollzogen werden.*
 b) Anforderungen
 1
 Die Vollzugseinrichtungen sind baulich, betrieblich und personell so auszugestalten, dass sie die ihnen zugewiesenen Aufgaben erfüllen können.
-
 2
 
 331.11
@@ -295,22 +297,21 @@ g) Aus- und Weiterbildung
 1
 Die Strafanstalt Oberschöngrün fördert die Aus- und Weiterbildung der
 Insassen.
-§ 24
-1)
 
-h) Verpflegung
+1)
 
 Bezeichnung im ganzen Erlass Fassung vom 13. Dezember 2006.
 
 5
 
 331.11
+§ 24
+h) Verpflegung
+1
 Die Verpflegung ist für alle Insassen einer Anstalt gleich.
+2
 Besondere Verpflegung erhält, wem sie ärztlich verordnet ist. Auf Speisevorschriften nach der Religion der Insassen ist angemessen Rücksicht zu
 nehmen.
-1
-2
-
 § 25
 i) Rechtsberatung
 1
@@ -362,7 +363,8 @@ Die Insassen können unbeschränkt Briefe absenden und empfangen.
 Die Insassen können Pakete und Geschenke empfangen. Sie können sie
 behalten, soweit dies die Hausordnung zulässt.
 3
-Die Verwaltung kann Kontrollen vornehmen und bei Missbräuchen Einschränkungen anordnen.
+Die Verwaltung kann Kontrollen vornehmen und bei Missbräuchen
+Einschränkungen anordnen.
 
 6
 
@@ -419,7 +421,7 @@ ausgesprochen werden.*
 Von einer Disziplinarstrafe kann abgesehen werden, wenn eine Rüge
 oder eine intensivere Betreuung des Insassen genügt.
 4
-Halbgefangene können disziplinarisch in den Normalvollzug1) versetzt
+Halbgefangene können disziplinarisch in den Normalvollzug 1) versetzt
 werden.
 § 37
 5. Kontrollen
@@ -495,9 +497,9 @@ Bezeichnung Fassung vom 13. Dezember 2006.
 331.11
 Insbesondere sind aufgehoben:
 a)
-§ 39 Ziffern 1, 3, 4, 6, 8, 9, 10 und 11, § 40 Absatz 4 und § 43 des Gesetzes über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches vom 14. September 19411);
+§ 39 Ziffern 1, 3, 4, 6, 8, 9, 10 und 11, § 40 Absatz 4 und § 43 des Gesetzes über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches vom 14. September 1941 1);
 b)
-§ 164 der Strafprozessordnung vom 7. Juni 19702).
+§ 164 der Strafprozessordnung vom 7. Juni 1970 2).
 2
 
 § 46
@@ -518,7 +520,7 @@ GS 85, 73 (BGS 321.1).
 9
 
 331.11
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 13.12.2006
 13.12.2006
@@ -539,6 +541,7 @@ Beschluss
 03.11.2009
 10.03.2010
 10.03.2010
+25.01.2012
 
 10
 
@@ -562,6 +565,7 @@ Inkrafttreten
 01.05.2010
 01.01.2011
 01.01.2011
+01.01.2013
 
 Element
 Erlasstitel
@@ -583,6 +587,7 @@ Erlasstitel
 § 9bis
 § 1 Abs. 2
 § 8 Abs. 3
+§ 1 Abs. 2
 
 Änderung
 geändert
@@ -604,15 +609,17 @@ aufgehoben
 eingefügt
 geändert
 geändert
+geändert
 
 GS Fundstelle
--
+GS 2012, 8
 
 331.11
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 Erlasstitel
 § 1 Abs. 1
+§ 1 Abs. 2
 § 1 Abs. 2
 § 2bis
 §3
@@ -635,6 +642,7 @@ Beschluss
 13.12.2006
 13.12.2006
 10.03.2010
+25.01.2012
 13.12.2006
 13.12.2006
 13.12.2006
@@ -656,6 +664,7 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2011
+01.01.2013
 01.01.2007
 01.01.2007
 01.01.2007
@@ -677,6 +686,7 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
 eingefügt
 totalrevidiert
 geändert
@@ -695,6 +705,7 @@ aufgehoben
 aufgehoben
 
 GS Fundstelle
+GS 2012, 8
 -
 
 11
