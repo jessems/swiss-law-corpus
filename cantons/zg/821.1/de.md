@@ -3,18 +3,20 @@ jurisdiction: "ZG"
 number: "821.1"
 title: "Gesetz über das Gesundheitswesen im Kanton Zug"
 lang: "de"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/110636/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/110648/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20655"
 format: "pdf"
 ---
+
+Kanton Zug
 
 821.1
 
 Gesetz
 über das Gesundheitswesen im Kanton Zug
 (Gesundheitsgesetz; GesG)
-Vom 30. Oktober 2008 (Stand 1. März 2009)
+Vom 30. Oktober 2008 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1),
@@ -188,7 +190,9 @@ Beendigung und Erlöschen der Bewilligung, Unterbrechung
 1
 Die Bewilligung endet mit dem rechtskräftig verfügten Entzug.
 2
-Sie erlischt ohne Weiteres mit dem Erreichen der Altersgrenze von 70 Jahren. Die Bewilligung wird auf Gesuch um jeweils höchstens zwei Jahre verlängert, sofern die Voraussetzungen für die Erteilung gegeben sind.
+Sie erlischt ohne Weiteres mit dem Erreichen der Altersgrenze von 70
+Jahren. Die Bewilligung wird auf Gesuch um jeweils höchstens zwei Jahre
+verlängert, sofern die Voraussetzungen für die Erteilung gegeben sind.
 3
 Bewilligungsinhaberinnen und -inhaber haben der Gesundheitsdirektion
 das vorübergehende Einstellen sowie die Wiederaufnahme der Tätigkeit
@@ -255,7 +259,8 @@ Wahrnehmungen, die auf ein Verbrechen oder Vergehen gegen die öffentliche Gesun
 lassen.
 Wahrnehmungen, die auf ein Verbrechen oder Vergehen gegen Leib
 und Leben von Kindern und Jugendlichen unter 18 Jahren oder gegen
-deren sexuelle Integrität schliessen lassen. Bei Personen über 18 Jahren besteht ein Melderecht.
+deren sexuelle Integrität schliessen lassen. Bei Personen über 18
+Jahren besteht ein Melderecht.
 
 § 18
 Berufshaftpflichtversicherung und Infrastruktur
@@ -465,24 +470,21 @@ den Grundsätzen der palliativen Medizin, Pflege und Begleitung.
 Selbstbestimmung
 1
 Medizinische oder pflegerische Massnahmen dürfen nur mit Zustimmung
-der aufgeklärten, urteilsfähigen Patientin oder des aufgeklärten, urteilsfähigen Patienten durchgeführt werden. Für Massnahmen ohne Eingriffscharakter und einfache Eingriffe genügt die stillschweigende Zustimmung.
+der aufgeklärten, urteilsfähigen Patientin oder des aufgeklärten, urteilsfähigen Patienten durchgeführt werden. *
 2
-Eine urteilsfähige Person kann im Voraus ihren Willen in einer schriftlichen Patientenverfügung kundtun. Sie kann auch eine natürliche Person bezeichnen, die im Fall ihrer Urteilsunfähigkeit in ihrem Namen entscheiden
-soll.
+Für Massnahmen ohne Eingriffscharakter und einfache Eingriffe genügt
+die stillschweigende Zustimmung. *
 3
-Der Patientenverfügung wird entsprochen, sofern sie weder gegen gesetzliche Vorschriften verstösst noch begründete Zweifel bestehen, dass sie den
-mutmasslichen Willen der Patientin oder des Patienten wiedergibt.
+Für Äusserungen in Patientenverfügungen und Vertretungen bei medizinischen Massnahmen gelten die Bestimmungen des Schweizerischen Zivilgesetzbuches1). *
 § 33
 Behandlung urteilsunfähiger Personen
 1
-Hat eine urteilsunfähige Person sich nicht im Voraus in einer Patientenverfügung zur Behandlung oder zur Vertretung bei medizinischen Massnahmen
-geäussert, bedarf es der Zustimmung der gesetzlichen Vertretung.
+Die Behandlung von urteilsunfähigen Patientinnen und Patienten richtet
+sich nach den Bestimmungen des Schweizerischen Zivilgesetzbuches2). *
 2
-Verweigert die berechtigte Vertreterin oder der berechtigte Vertreter die
-Zustimmung, kann sich die behandelnde Person ungeachtet der Schweigepflicht an die Vormundschaftsbehörde wenden.
+…*
 3
-Im Notfall oder bis zur Bezeichnung einer gesetzlichen Vertreterin oder eines gesetzlichen Vertreters sind die dringlichen und notwendigen medizinischen Massnahmen nach dem mutmasslichen Willen und den Interessen der
-urteilsunfähigen Person zu ergreifen.
+…*
 § 34
 Mitwirkungspflicht
 1
@@ -491,10 +493,6 @@ Rahmen der erforderlichen Behandlung.
 2
 Sie haben Auskünfte über ihren Gesundheitszustand, ihre Person und ihr
 Umfeld zu erteilen, soweit dies für die Behandlung und Administration erforderlich ist.
-
-12
-
-821.1
 § 35
 Aufklärungspflicht
 1
@@ -502,8 +500,21 @@ Die behandelnden Personen haben die Patientinnen und Patienten unaufgefordert mi
 aufzuklären über
 a) die Untersuchungen und die Diagnosen;
 b) die vorgeschlagene sowie andere mögliche Behandlungen;
-c) die Risiken und die Nebenwirkungen;
-d) die voraussichtliche Entwicklung des Gesundheitszustandes mit oder
+1)
+
+2)
+
+12
+
+ZGB; SR 201, insb. Art. 370 ff. (Patientenverfügung) und Art. 377 ff. (Vertretung bei medizinischen Massnahmen)
+Art. 360 ff. ZGB
+
+821.1
+c)
+d)
+
+die Risiken und die Nebenwirkungen;
+die voraussichtliche Entwicklung des Gesundheitszustandes mit oder
 ohne vorgeschlagene Behandlung;
 e) die Kostenfolgen.
 2
@@ -527,6 +538,11 @@ damit nur Berechtigte Zugang zu den Aufzeichnungen haben.
 Die Dokumentation ist während mindestens zehn Jahren nach Abschluss
 der letzten Behandlung aufzubewahren, sofern sie nicht vorzeitig der Patientin oder dem Patienten übergeben wird. Vorbehalten bleiben längere Fristen nach Bundesrecht1). Spätestens zwanzig Jahre nach der letzten Behandlung ist sie unaufgefordert zu vernichten. Das Archivgesetz 2) kommt zur
 Anwendung, soweit dieser Paragraph nicht besondere Bestimmungen enthält.
+5
+Die Patientinnen und Patienten können die Dokumentation kostenlos einsehen oder eine Kopie verlangen. Nach Ablauf der Mindestaufbewahrungsfrist von zehn Jahren haben sie Anspruch auf kostenlose Herausgabe der
+Dokumentation und weiterer Unterlagen im Original (ohne Rückbehaltung
+von Kopien). Das Einsichts- und Herausgaberecht kann aus überwiegenden
+schützenswerten Interessen Dritter eingeschränkt werden.
 
 1)
 2)
@@ -537,13 +553,8 @@ BGS 152.4
 13
 
 821.1
-5
-
-Die Patientinnen und Patienten können die Dokumentation kostenlos einsehen oder eine Kopie verlangen. Nach Ablauf der Mindestaufbewahrungsfrist von zehn Jahren haben sie Anspruch auf kostenlose Herausgabe der
-Dokumentation und weiterer Unterlagen im Original (ohne Rückbehaltung
-von Kopien). Das Einsichts- und Herausgaberecht kann aus überwiegenden
-schützenswerten Interessen Dritter eingeschränkt werden.
 6
+
 Die Bewilligungsinhabenden sorgen dafür, dass die Dokumentationen
 auch im Falle einer Betriebsaufgabe für die Patientinnen und Patienten unter
 Wahrung des Berufsgeheimnisses zugänglich bleiben. Dies gilt sinngemäss
@@ -572,6 +583,7 @@ b) medizinisch notwendige Auskünfte an Personen des Gesundheitswesens, die zuwe
 Personen und Betriebe, welche der Geheimhaltung unterstehen, sind zur
 Durchsetzung von strittigen Forderungen aus dem Behandlungsverhältnis
 gegenüber der beauftragten Rechtsvertretung, der Inkassostelle und den zuständigen Behörden im erforderlichen Umfang vom Berufsgeheimnis befreit.
+
 1)
 
 14
@@ -582,17 +594,13 @@ SR 311.0
 § 38
 Berechtigte Personen
 1
-Berechtigte Personen im Sinne von § 37 Abs. 3 Bst. a sind
-a) die in einer Patientenverfügung zur Vertretung bei medizinischen
-Massnahmen bezeichneten Personen;
-b) die gesetzliche Vertreterin oder der gesetzliche Vertreter;
-c) die Ehegattin oder der Ehegatte, die Partnerin oder der Partner bei einer eingetragenen Partnerschaft beziehungsweise die Lebenspartnerin
-oder der Lebenspartner;
-d) die Nachkommen;
-e) die Eltern;
-f)
-die Geschwister, sofern berechtigte Personen im Sinne von § 38 Bst. a
-bis e fehlen.
+Berechtigte Personen im Sinne von § 37 Abs. 3 Bst. a sind die vertretungsberechtigten Personen nach Schweizerischem Zivilgesetzbuch 1). *
+a) * …
+b) * …
+c) * …
+d) * …
+e) * …
+f) * …
 
 5.2. Medizinische und pflegerische Zwangsmassnahmen
 § 39
@@ -600,42 +608,38 @@ bis e fehlen.
 Anordnung von medizinischen und pflegerischen
 Zwangsmassnahmen
 1
-Jede Zwangsmassnahme wie Zwangsmedikation, physischer Zwang, Fixation oder Isolation bedarf der Anordnung durch eine Arztperson. Pflegerische Zwangsmassnahmen wie Fixation oder Isolation dürfen auch durch diplomierte Pflegepersonen angeordnet werden.
+Die Anordnung von Einschränkungen in der Bewegungsfreiheit und von
+medizinischen Zwangsmassnahmen richtet sich nach den Bestimmungen
+des Schweizerischen Zivilgesetzbuches2). Diese gelten für Zwangsmassnahmen in somatischen Akutspitälern sinngemäss. *
 2
-Die Zwangsmassnahme ist nur zulässig bei Patientinnen und Patienten, die
-urteilsunfähig sind oder die gemäss den Bestimmungen des Schweizerischen Zivilgesetzbuches1) über die fürsorgerische Freiheitsentziehung in
-eine Behandlungseinrichtung eingewiesen wurden.
+Einschränkungen in der Bewegungsfreiheit müssen durch Arztpersonen
+oder diplomierte Pflegepersonen angeordnet werden. *
 3
-Die Massnahme muss notwendig sein, um eine unmittelbare und schwere
-Gefährdung des Lebens oder der Gesundheit der Patientin oder des Patienten oder Dritter abzuwenden bzw. um eine akute schwerwiegende Störung
-des Zusammenlebens zu beseitigen.
+…*
 § 40
-Aufzeichnungen und Mitteilungen
+Mitteilung an die Kantonsärztin bzw. den Kantonsarzt *
 1
-Die Arzt- oder diplomierte Pflegeperson hat die Zulässigkeit und die
-Gründe für die Anordnung der Zwangsmassnahme, die Art und Weise ihrer
-Durchführung und ihre voraussichtliche Dauer schriftlich festzuhalten. Veränderungen sind laufend nachzutragen.
+Eine Kopie des Anordnungsprotokolls ist der Kantonsärztin bzw. dem
+Kantonsarzt unverzüglich zuzustellen. *
+2
+…*
+3
+…*
+§ 41
+Vorprüfung der Anordnung
+1
+Die Kantonsärztin oder der Kantonsarzt prüft anhand des Anordnungsprotokolls unverzüglich, ob die Massnahme zulässig und notwendig erscheint
+und die Aufzeichnungen und Mitteilungen erfolgt sind. *
 
 1)
+2)
 
-SR 210
+Art. 378 ZGB
+Art. 360 ff. ZGB
 
 15
 
 821.1
-2
-
-Das Anordnungsdokument hat den Hinweis zu enthalten, dass die Patientin oder der Patient oder eine von ihr bzw. ihm bezeichnete Vertrauensperson das Gericht anrufen kann und dass die Anordnung von der Kantonsärztin oder vom Kantonsarzt überprüft wird.
-3
-Je eine Ausfertigung des Dokuments über die Anordnung der Zwangsmassnahme ist der Patientin oder dem Patienten und der Vertrauensperson
-sowie der Kantonsärztin bzw. dem Kantonsarzt unverzüglich auszuhändigen
-bzw. zuzustellen.
-§ 41
-Vorprüfung der Anordnung
-1
-Die Kantonsärztin oder der Kantonsarzt prüft anhand der Aufzeichnungen
-des Anordnungsdokuments unverzüglich, ob die Massnahme nach
-§ 39 Abs. 2 und 3 zulässig und notwendig erscheint und die Aufzeichnungen und Mitteilungen nach § 40 erfolgt sind.
 § 42
 Nähere Überprüfung der Anordnung
 1
@@ -658,15 +662,7 @@ Entnahme von Organen, Geweben oder Zellen
 1
 Die Entnahme von Organen, Geweben oder Zellen menschlichen oder tierischen Ursprungs sowie daraus hergestellten Produkten (Transplantatprodukte), die zur Transplantation auf den Menschen bestimmt sind, richtet
 sich nach den Bestimmungen des Transplantationsgesetzes1).
-1)
-
-16
-
-SR 810.21
-
-821.1
 2
-
 Der Regierungsrat regelt die Zuständigkeiten sowie die Organisation und
 Koordination im Zusammenhang mit Transplantationen.
 § 44
@@ -680,7 +676,13 @@ auf eine übertragbare Krankheit.
 3
 Die Personen gemäss § 38 können Einsicht in den Obduktionsbefund verlangen, sofern sich die verstorbene Person nicht dagegen verwahrt hat oder
 anderweitige gesetzliche Gründe entgegenstehen.
+1)
 
+16
+
+SR 810.21
+
+821.1
 6. Gesundheitsförderung, Prävention und weitere Aufgaben
 6.1. Gesundheitsförderung und Prävention
 § 45
@@ -698,10 +700,6 @@ Suchtprävention und Suchtberatung
 Der Kanton stellt die Suchtprävention und Suchtberatung sicher mit dem
 Ziel, Suchtmittelmissbrauch und Suchtentwicklungen vorzubeugen und für
 eine adäquate Beratung und Behandlung betroffener Menschen zu sorgen.
-
-17
-
-821.1
 § 47
 Schwangerschafts- und Elternberatung
 1
@@ -722,7 +720,12 @@ proportionale Verhältnis von Nichtraucher- zu Raucherräumen.
 Der zuständige Gemeinderat bewilligt auf Gesuch hin Restaurationsbetriebe als Raucherlokale, wenn der Betrieb
 a) eine dem Publikum zugängliche Gesamtfläche von höchstens 80 Quadratmetern hat;
 b) gut belüftet und nach aussen leicht erkennbar als Raucherlokal bezeichnet ist und
-c) nur Arbeitnehmerinnen und Arbeitnehmer beschäftigt, die einer Tätigkeit im Raucherlokal im Arbeitsvertrag zugestimmt haben.
+17
+
+821.1
+c)
+
+nur Arbeitnehmerinnen und Arbeitnehmer beschäftigt, die einer Tätigkeit im Raucherlokal im Arbeitsvertrag zugestimmt haben.
 
 6.2. Jugendschutz
 § 49
@@ -738,9 +741,6 @@ ist verboten.
 2
 Automatenbetreiber haben dafür zu sorgen, dass der Bezug von Tabakwaren durch Kinder und Jugendliche unter 18 Jahren verunmöglicht wird.
 
-18
-
-821.1
 6.3. Weitere Aufgaben
 § 51
 Ambulante psychiatrische Dienste
@@ -765,6 +765,10 @@ Der Regierungsrat legt die Höhe des Wartegeldes je für die Sonderbeanspruchung
 3
 Die Gemeinde, in welcher die Schwangere oder Wöchnerin zur Zeit der
 Geburt Wohnsitz hat, richtet das Wartegeld aus.
+
+18
+
+821.1
 § 54
 Palliative Medizin, Pflege und Begleitung
 1
@@ -778,10 +782,6 @@ Allgemeine Hygiene
 1
 Die Gemeinden wachen über die Erhaltung der Hygiene auf ihrem Gemeindegebiet. Sie führen Kontrollen durch und treffen die notwendigen
 Massnahmen. Die Kosten gehen zu Lasten der Verursacherinnen und Verursacher.
-
-19
-
-821.1
 § 56
 Massnahmen gegen übertragbare Krankheiten – Zuständigkeit
 1
@@ -800,6 +800,14 @@ Organisationen damit beauftragen. Der Kanton leistet Beiträge an die Kosten, di
 4
 Der Regierungsrat kann Institutionen unterstützen, die sich der Verhütung
 und Bekämpfung übertragbarer und anderer Krankheiten widmen.
+
+1)
+
+SR 818.101
+
+19
+
+821.1
 § 57
 Massnahmen gegen übertragbare Krankheiten – Massnahmen
 1
@@ -818,14 +826,6 @@ b) die Schliessung von Schulen, anderen öffentlichen Anstalten und privaten Unt
 c) das Verbot, bestimmte Gebiete oder Ortsteile zu betreten.
 3
 Diese Massnahmen dürfen nur angeordnet werden, wenn sich die Ausbreitung einer übertragbaren Krankheit auf andere Weise nicht wirksam bekämpfen lässt.
-
-1)
-
-20
-
-SR 818.101
-
-821.1
 § 58
 
 Massnahmen gegen übertragbare Krankheiten – Übernahme der
@@ -844,7 +844,12 @@ Sofern die Situation dies erfordert, kann er die Impfungen für obligatorisch er
 Bewilligungspflicht
 1
 Neu- und Umbauten sowie der Betrieb von öffentlichen See- und Flussbädern und von öffentlichen Bädern mit künstlichen Schwimmbecken bedürfen einer Bewilligung der Gesundheitsdirektion.
+
+20
+
+821.1
 2
+
 Der Regierungsrat regelt die Anforderungen an die Qualität des Badewassers sowie an die Bäder in baulicher und betrieblicher Hinsicht.
 
 7.3. Bestattungen
@@ -860,15 +865,7 @@ Die Gemeinden erlassen ein Friedhofreglement, das von der Gesundheitsdirektion z
 Ausführungsrecht
 1
 Der Regierungsrat erlässt die Vorschriften zum Vollzug der Bundesgesetzgebung über die Arzneimittel und Medizinprodukte (HMG)1).
-1)
-
-SR 812.21
-
-21
-
-821.1
 2
-
 Er bestimmt durch Verordnung insbesondere
 a) welche Berufskategorien neben Ärztinnen und Ärzten, Zahnärztinnen
 und Zahnärzten sowie Tierärztinnen und Tierärzten verschreibungspflichtige Arzneimittel anwenden dürfen;
@@ -883,6 +880,13 @@ Der Regierungsrat wählt die Ethikkommission für klinische Versuche. Er
 kann ihr weitere Aufgaben zuweisen. Er kann eine Ethikkommission eines
 anderen Kantons für zuständig erklären.
 
+1)
+
+SR 812.21
+
+21
+
+821.1
 9. Lebensmittel und Chemikalien
 § 64
 Vollzug der Bundesgesetzgebung
@@ -897,15 +901,6 @@ Form die lebensmittelrechtliche Qualitätssituation ihres Betriebes wieder.
 Der Regierungsrat kann Ausnahmen vorsehen. Er regelt das Nähere durch
 Verordnung.
 
-1)
-2)
-
-22
-
-SR 817.0
-SR 813.1
-
-821.1
 10. Rechtsschutz und Strafbestimmung
 10.1. Rechtsmittel
 § 66
@@ -919,7 +914,19 @@ Notfalldienst-Ersatzabgaben sowie Verfügungen von Amtsstellen und
 Amtspersonen, die der Gesundheitsdirektion unterstellt sind, können mit
 Beschwerde an den Regierungsrat weitergezogen werden.
 3
-Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)1).
+Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)3).
+
+1)
+2)
+3)
+
+22
+
+SR 817.0
+SR 813.1
+BGS 162.1
+
+821.1
 § 67
 Beschwerderecht bei Zwangsmassnahmen
 1
@@ -930,25 +937,17 @@ Ein aktuelles Rechtsschutzinteresse ist nicht erforderlich.
 Der Beschwerde kommt keine aufschiebende Wirkung zu. Die Präsidentin
 bzw. der Präsident des Verwaltungsgerichts kann der Beschwerde auf Gesuch hin aufschiebende Wirkung erteilen.
 3
-Im Übrigen sind die Verfahrensvorschriften über die fürsorgerische Freiheitsentziehung sinngemäss anzuwenden.
+Im Übrigen sind die Verfahrensvorschriften über die fürsorgerische
+Freiheitsentziehung sinngemäss anzuwenden.
 4
-Wird eine Zwangsmassnahme im Rahmen einer fürsorgerischen Freiheitsentziehung gemäss den Bestimmungen des Schweizerischen Zivilgesetzbuches2) angeordnet und ist gegen diese bereits eine Beschwerde beim Verwaltungsgericht hängig, so entscheidet das Verwaltungsgericht über beide Beschwerden in der Regel gleichzeitig.
+Wird eine Zwangsmassnahme im Rahmen einer fürsorgerischen Freiheitsentziehung gemäss den Bestimmungen des Schweizerischen Zivilgesetzbuches1) angeordnet und ist gegen diese bereits eine Beschwerde beim Verwaltungsgericht hängig, so entscheidet das Verwaltungsgericht über beide Beschwerden in der Regel gleichzeitig.
 
-1)
-2)
-
-BGS 162.1
-SR 210
-
-23
-
-821.1
 10.2. Strafbestimmung
 § 68
 Massgebendes Recht
 1
 Sofern nicht bundesrechtliche Tatbestände oder Tatbestände der §§ 17, 29
-oder 30 des Polizeistrafgesetzes erfüllt sind, werden Widerhandlungen gegen dieses Gesetz und dessen Ausführungserlasse gemäss § 8 des Polizeistrafgesetzes1) geahndet.
+oder 30 des Polizeistrafgesetzes erfüllt sind, werden Widerhandlungen gegen dieses Gesetz und dessen Ausführungserlasse gemäss § 8 des Polizeistrafgesetzes2) geahndet.
 2
 Bei Widerhandlungen gegen §§ 48 bis 50 dieses Gesetzes ist auch die
 fahrlässige Tat strafbar.
@@ -960,7 +959,18 @@ fahrlässige Tat strafbar.
 Personen, die beim Inkrafttreten dieses Gesetzes einen bewilligungspflichtigen Beruf des Gesundheitswesens ausüben und über 70 Jahre alt sind,
 müssen binnen drei Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch
 um Verlängerung der Bewilligung einreichen.
+
+1)
+2)
+
+SR 210
+BGS 311.1
+
+23
+
+821.1
 2
+
 Personen und Betriebe, die beim Inkrafttreten dieses Gesetzes über eine
 Berufsausübungsbewilligung bzw. über eine Betriebsbewilligung verfügen,
 müssen binnen drei Monaten nach Inkrafttreten dieses Gesetzes eine nach
@@ -982,13 +992,6 @@ nach Inkrafttreten dieses Gesetzes gewährt.
 6
 Bis zur Schaffung eidgenössisch anerkannter Diplome der Komplementärund Alternativmedizin kann der Regierungsrat die Bewilligungspflicht nach
 diesem Gesetz auf Personen ausdehnen, die unter einem kantonal anerkannten Diplom der Komplementär- und Alternativmedizin tätig werden.
-1)
-
-24
-
-BGS 311.1
-
-821.1
 § 70
 
 Änderung bisherigen Rechts1)
@@ -1011,9 +1014,259 @@ Der Regierungsrat beschliesst das Inkrafttreten4).
 3)
 4)
 
+24
+
 Die Änderungen sind in den entsprechenden Erlassen publiziert.
 GS 19, 749
 BGS 111.1
 Inkrafttreten am 1. März 2009
 
+821.1
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+30.10.2008
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+
+Inkrafttreten
+01.03.2009
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+Erlass
+§ 32 Abs. 1
+§ 32 Abs. 2
+§ 32 Abs. 3
+§ 33 Abs. 1
+§ 33 Abs. 2
+§ 33 Abs. 3
+§ 38 Abs. 1
+§ 38 Abs. 1, a)
+§ 38 Abs. 1, b)
+§ 38 Abs. 1, c)
+§ 38 Abs. 1, d)
+§ 38 Abs. 1, e)
+§ 38 Abs. 1, f)
+§ 39 Abs. 1
+§ 39 Abs. 2
+§ 39 Abs. 3
+§ 40
+§ 40 Abs. 1
+§ 40 Abs. 2
+§ 40 Abs. 3
+§ 41 Abs. 1
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+
+GS Fundstelle
+GS 30, 1
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+
 25
+
+821.1
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+§ 32 Abs. 1
+§ 32 Abs. 2
+§ 32 Abs. 3
+§ 33 Abs. 1
+§ 33 Abs. 2
+§ 33 Abs. 3
+§ 38 Abs. 1
+§ 38 Abs. 1, a)
+§ 38 Abs. 1, b)
+§ 38 Abs. 1, c)
+§ 38 Abs. 1, d)
+§ 38 Abs. 1, e)
+§ 38 Abs. 1, f)
+§ 39 Abs. 1
+§ 39 Abs. 2
+§ 39 Abs. 3
+§ 40
+§ 40 Abs. 1
+§ 40 Abs. 2
+§ 40 Abs. 3
+§ 41 Abs. 1
+
+26
+
+Beschluss
+30.10.2008
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+
+Inkrafttreten
+01.03.2009
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+
+GS Fundstelle
+GS 30, 1
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
