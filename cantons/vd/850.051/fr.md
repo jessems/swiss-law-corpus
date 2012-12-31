@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.051"
 title: "LOI sur l'action sociale vaudoise"
 lang: "fr"
-version: "2012-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a711e19f-fd14-4ef7-aa09-84ca779d6b14/html"
+version: "2013-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ef92fb0d-f884-4d3a-b536-df599e11d030/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21037"
 format: "portal-html"
 ---
@@ -104,9 +104,9 @@ décrète
 - h. exerce l'action alimentaire conformément à l'article 329, alinéa 3 du Code civil ;
 - i. engage la poursuite en vue de l'exécution forcée des décisions entrées en force au sens de l'article 43 de la présente loi ;
 - j. avalise la dénonciation ou, le cas échéant, dénonce aux autorités pénales compétentes les infractions à la présente loi ;
-- k. signale à la justice de paix les cas où une tutelle devrait être instituée (art. 369, al. 2 du Code civil ; art. 379 du Code de procédure civile) ;
+- k. signale à la justice de paix les cas où une curatelle de portée générale devrait être instituée (art.398 du Code civil) ;
 - l. cautionne, sur demande des autorités d'application, l'allocation par celles-ci d'aides financières exceptionnelles ;
-- m. signale à l'autorité tutélaire les cas où les tuteurs ou curateurs négligent leurs devoirs envers leurs pupilles relevant de la présente loi ;
+- m. signale à l'autorité de protection les cas où les curateurs négligent leurs devoirs envers les personnes concernées relevant de la présente loi ;
 - n. traite avec le Département fédéral de justice et police ou avec les représentants diplomatiques intéressés, en cas d'aide financière allouée à des étrangers ;
 - o. traite avec les gouvernements cantonaux s'agissant de l'octroi du RI aux Confédérés.
 
@@ -115,7 +115,7 @@ décrète
 <sup>1</sup> Le département applique l'action sociale dans certains domaines ou pour certaines catégories de personnes, notamment :
 
 - a. l'aide aux personnes sous mandat suivies par la Fondation vaudoise de probation ;
-- b. l'aide aux personnes suivies par l'Office du tuteur général ;
+- b. l'aide aux personnes suivies par l'Office des curatelles et tutelles professionnelles ;
 - c. l'aide aux victimes d'infractions.
 
 <sup>2</sup> Le département, par le Service des assurances sociales et de l'hébergement (ci- après : SASH), applique l'aide aux personnes hospitalisées, ainsi qu'aux personnes hébergées dans des établissements médico-sociaux non reconnus d'intérêt public au sens de l'article 68 de la présente loi.
@@ -194,7 +194,7 @@ décrète
 - h. élaborer, négocier et signer avec le bénéficiaire le contrat d'insertion sociale lorsqu'une mesure est accordée ;
 - i. assurer le suivi de l'insertion en collaboration avec les ORP et les autres services concernés ;
 - j. transmettre au département les formulaires de notification s'agissant des dossiers relevant des lois fédérales et des conventions internationales ;
-- k. signaler à la justice de paix les cas où les tuteurs ou les curateurs négligent leurs devoirs envers leurs pupilles relevant de la présente loi ;
+- k. signaler à la justice de paix les cas où les curateurs négligent leurs devoirs envers les personnes concernées relevant de la présente loi ;
 - l. signaler au Département de la formation et de la jeunesse, Service de protection de la jeunesse, les situations touchant des personnes mineures nécessitant des mesures de protection de la jeunesse ;
 - m. solliciter la collaboration des services sociaux cantonaux, des organismes publics ou privés et des organes délégataires qui poursuivent, sur le plan local et régional, des buts proches ou similaires à ceux qui sont fixés par la présente loi ;
 - n. signaler au département les infractions à la présente loi.
