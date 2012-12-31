@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "132.2"
 title: "Gesetz über die politischen Rechte im Kanton"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/68230/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/68232/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13308"
 format: "pdf"
 ---
 
-132.2 Gesetz über die politischen Rechte im Kanton (Wahl- und Abstimmungsgesetz)
+132.2 Gesetz über die politischen Rechte im Kanton (Wahl- und Abstimmungsgesetz, WAG) 17
 vom 26. März 1997 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung,
@@ -24,7 +24,15 @@ Stimm- und Wahlrecht
 
 1 Stimm- und wahlberechtigt ist, wer gemäss der Kantonsverfassung das Aktivbürgerrecht besitzt und im
 Stimmregister eingetragen ist.
-2 Wer wegen Geisteskrankheit oder Geistesschwäche entmündigt ist, hat kein Stimm- und Wahlrecht.
+2 Vom Stimm- und Wahlrecht ausgeschlossen ist, wer wegen dauernder Urteilsunfähigkeit:
+
+1.
+
+unter umfassender Beistandschaft steht; oder
+
+2.
+
+durch eine vorsorgebeauftragte Person vertreten ist. 17
 
 Art. 2
 
@@ -175,7 +183,6 @@ Art. 14
 
 1 Gegenvorschläge der Stimmberechtigten müssen spätestens binnen 60 Tagen nach erfolgter Veröffentlichung der
 Anträge des Landrates bei der Staatskanzlei hinterlegt werden.
-
 2 Die Staatskanzlei hat den Titel und den Text unverzüglich im Amtsblatt zu veröffentlichen.
 3 Die bescheinigten Unterschriften sind binnen 60 Tagen nach der Hinterlegung der Unterlagen gemäss Art. 10 Abs. 1
 Ziffer 2 und 3 einzureichen.
@@ -254,6 +261,7 @@ Art. 24
 Inkrafttreten
 
 1 Erlasse oder Beschlüsse treten am Tage der Annahme durch die Aktivbürgerschaft oder nach dem unbenützten
+
 Ablauf der Referendumsfrist in Kraft; vorbehalten bleibt die Inkraftsetzung auf einen bestimmten Tag. Der Regierungsrat
 kann ermächtigt werden, den Zeitpunkt des Inkrafttretens festzulegen.
 2 Der Regierungsrat stellt fest, ob ein Referendumserlass oder Referendumsbeschluss rechtsgültig geworden ist; er
@@ -357,8 +365,8 @@ die Unterschriften auf Bogen, die verspätet eingereicht worden sind;
 4.
 
 die überzähligen Unterschriften von Personen, die ein Begehren mehr als einmal unterzeichnet haben.
-
 2 Der Grund der Ungültigkeit ist auf dem Unterschriftenbogen zu vermerken.
+
 3 Nach Ausscheidung der ungültigen Unterschriften entscheidet der Regierungsrat, ob das Begehren
 zustandegekommen ist; dieser Entscheid ist im Amtsblatt zu veröffentlichen.
 
@@ -443,6 +451,7 @@ Art. 38a
 Abstimmungszeit 16
 
 Der Regierungsrat legt in seinen Weisungen die Abstimmungszeit der Urnen in den Haupt- und Nebenlokalen fest.
+
 Art. 39
 
 Stimmrechtsausweis
@@ -541,12 +550,13 @@ c) Auswertung der Zusatzfragen
 
 1 Das kommunale Abstimmungsbüro hat die Rangordnung derart umzusetzen, dass zum Ausdruck kommt, welche
 Vorlage die stimmberechtigte Person der anderen vorzieht. Die jeweils vorgezogene Vorlage erhält eine Stimme.
+
 2 Für die Ermittlung des Mehrs der Zusatzfragen werden nur die gültigen Rangordnungen berücksichtigt. Ist aufgrund
 der Rangordnung eine der Zusatzfragen nicht beantwortet, gilt dies als Stimmenthaltung.
 3 Werden aufgrund der Auswertung der Hauptfragen mehrere Vorlagen angenommen, entscheidet das Ergebnis der
-
 Zusatzfragen; bei gleicher Anzahl Siege entscheidet der höhere Ja-Überschuss aus den entsprechenden Hauptfragen,
 welche Vorlage in Kraft tritt.
+
 Art. 45
 
 3. bei einer konsultativen Abstimmung
@@ -634,8 +644,8 @@ Art. 50
 1 Das Abstimmungsergebnis der Wahlen in den Landrat ist gemäss den Bestimmungen über die Verhältniswahl des
 Landrates und jenes der Wahlen in den Regierungsrat gemäss Art. 71–73 zu ermitteln.
 2 Das Abstimmungsergebnis für die Wahl der Abordnung in den Ständerat ist sinngemäss nach Art. 71–73 zu
-ermitteln. 13
 
+ermitteln. 13
 Art. 51
 
 Abstimmungsprotokoll
@@ -759,6 +769,7 @@ Art. 62
 3. Einreichung
 
 1 Wahlvorschläge müssen bis zum 48. Tag (7. Montag) vor dem Wahltag bis 12.00 Uhr beim kantonalen
+
 Abstimmungsbüro eingetroffen sein. 16
 2 Nach diesem Zeitpunkt eingereichte Wahlvorschläge fallen ausser Betracht.
 3 Wahlvorschläge können nach ihrer Veröffentlichung nicht mehr zurückgezogen werden.
@@ -768,7 +779,6 @@ Art. 63
 4. Wahlablehnung
 
 1 Untersteht eine vorgeschlagene Person nicht dem Amtszwang, kann sie die Wahlablehnung binnen fünf Tagen seit
-
 Erhalt der amtlichen Mitteilung schriftlich bekanntgeben. 16
 2 Das kantonale Abstimmungsbüro hat in diesem Fall den Namen zu streichen.
 
@@ -794,7 +804,6 @@ Art. 66
 Kandidatinnen- und Kandidatenliste
 
 1 Das kantonale Abstimmungsbüro erstellt unmittelbar nach der Bereinigung der Wahlvorschläge den Wahlzettel mit
-
 den vorgedruckten Kandidaturen. 16
 2 Werden bei Erneuerungswahlen bisherige Mitglieder in Vorschlag gebracht, sind diese in der Reihenfolge ihres
 Wahlalters an die Spitze des Wahlzettels zu setzen; im Übrigen sind die Namen der vorgeschlagenen Personen in
@@ -809,6 +818,7 @@ Wahlakt 16
 1. Grundsatz
 
 1 Es können nur Personen gewählt werden, die auf dem Wahlzettel vorgedruckt sind.
+
 2 Für die Stimmabgabe kreuzt die Wählerin oder der Wähler eigenhändig das Feld neben dem Namenszug der
 Kandidaturen an.
 
@@ -843,8 +853,8 @@ den zweiten Wahlgang; auf diesen hat es auch alle vorgeschlagenen Personen zu se
 gewählt worden sind und deren Wahlvorschlag nicht binnen dreier Tage nach dem ersten Wahlgang durch die
 Antragstellerin oder den Antragsteller schriftlich zurückgezogen wird. 16
 5 Der Wahlzettel für den zweiten Wahlgang ist zusammen mit dem übrigen Stimmmaterial den Stimmberechtigten
-
 spätestens sieben Tage vor dem Abstimmungstag zuzustellen. 16
+
 Art. 71
 
 Ermittlung des Wahlergebnisses
@@ -852,8 +862,8 @@ Ermittlung des Wahlergebnisses
 
 1 Für die Ermittlung des Wahlergebnisses fallen die ungültigen Wahlzettel ausser Betracht.
 2 Auf den gültigen Wahlzetteln sind Stimmen, die auf nicht vorgedruckte Kandidaturen lauten, vom Abstimmungsbüro
-
 zu streichen. 16
+
 Art. 72
 
 2. massgebendes Mehr
@@ -886,12 +896,12 @@ Art. 75
 Amtsperiode
 
 Die Amtsperiode der Abordnung in den Ständerat entspricht jener des Nationalrates.
+
 Art. 76
 
 Wahl
 
 1 Die Wahl der Abordnung in den Ständerat erfolgt zusammen mit der Nationalratswahl.
-
 2 Ersatzwahlen können jederzeit vorgenommen werden.
 3 Im übrigen gelten die Bestimmungen von Art. 60–73 sinngemäss.
 
@@ -978,8 +988,8 @@ Art. 86
 Amtsdauer des Regierungsrates und der Abordnung in den Ständerat
 
 1 Die amtierenden Mitglieder des Regierungsrates bleiben bis zum 30. Juni 1998 im Amt.
-2 Der amtierende Landammann und der amtierende Landesstatthalter bleiben bis zum 30. Juni 1997 im Amt.
 
+2 Der amtierende Landammann und der amtierende Landesstatthalter bleiben bis zum 30. Juni 1997 im Amt.
 3 Das amtierende Mitglied des Ständerates bleibt bis zum 26. April 1998 im Amt.
 
 Art. 87
@@ -1009,7 +1019,7 @@ A 1997, 509, 859; vom Bund genehmigt am 30. April 1997; in Kraft seit 15. Juni 1
 
 2
 
-NG 921.1
+NG 933.1
 
 3
 
@@ -1067,3 +1077,7 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5;
 16
 
 Fassung gemäss Landratsbeschluss vom 27. Mai 2009, A 2009, 919, 1524; in Kraft seit 1. September 2009
+
+17
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
