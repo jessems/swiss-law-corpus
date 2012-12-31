@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "270.11.5"
 title: "TARIF des frais judiciaires civils"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8661e62c-a24f-4eec-bd24-56618fb164f3/html"
+version: "2013-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/bb49d6b5-2d59-439b-bc11-fd6ce1bd77a0/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20131"
 format: "portal-html"
 ---
@@ -150,6 +150,8 @@ arrête
 
 <sup>1</sup> Si la procédure prend fin avant l'audience de conciliation, l'émolument forfaitaire est réduit d'un tiers.
 
+<sup>2</sup> Pour les litiges portant sur un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service de l'emploi et la location de services[^7] lorsque la valeur litigieuse se situe entre 30'001 et 100'000 francs, l'émolument est réduit de moitié.
+
 ## Titre II Procédure ordinaire
 
 ###### Art. 18 Litiges patrimoniaux
@@ -284,7 +286,7 @@ arrête
 | - de 250'001 à 500'000 francs : | 3'000 francs |
 | - 500'001 francs et plus : | 3'000 francs, plus 0,75% de la valeur litigieuse dépassant 500'000 francs, mais au maximum 75'000 francs. |
 
-<sup>3</sup> Dans les contestations relevant des chapitres II et III du Titre huitième du Code des obligations[^7] , l'émolument est réduit d'un cinquième, sauf à l'égard de la partie téméraire.
+<sup>3</sup> Dans les contestations relevant des chapitres II et III du Titre huitième du Code des obligations[^8] , l'émolument est réduit d'un cinquième, sauf à l'égard de la partie téméraire.
 
 <sup>4</sup> Lorsque la ou les audiences sont tenues par le président du Tribunal des baux siégeant seul en application de l'article 6 alinéa 3 LJB[^3] , l'émolument est réduit d'un tiers.
 
@@ -388,7 +390,7 @@ arrête
 
 <sup>3</sup> L'article 33 alinéa 5 est applicable.
 
-###### Art. 36 Procès en partage[^8]
+###### Art. 36 Procès en partage[^9]
 
 <sup>1</sup> L'émolument forfaitaire de décision pour un procès en partage est celui qui est dû pour une contestation en procédure simplifiée, mais au maximum 25'000 francs.
 
@@ -463,7 +465,7 @@ arrête
 
 <sup>1</sup> Pour l'examen et l'approbation des comptes d'une administration d'office, la succession paie 1 franc par tranche ou fraction de 1'000 francs, mais 200 francs au moins et 2'000 francs au plus.
 
-###### Art. 45 Certificat d'héritier[^9]
+###### Art. 45 Certificat d'héritier[^10]
 
 <sup>1</sup> Pour la délivrance d'un certificat d'héritier, il est dû un émolument de base de 100 francs augmenté de 1 o/oo de l'actif net inventorié de la succession, mais 10'000 francs au maximum. Si le défunt était marié, le taux est fixé à 0,5 o/oo.
 
@@ -500,6 +502,110 @@ arrête
 <sup>1</sup> Pour l'ensemble des opérations relatives à une liquidation officielle, il est dû un émolument de 180 à 700 francs, qui est réduit à 100 francs si la liquidation officielle a lieu après bénéfice d'inventaire ou si le président du tribunal d'arrondissement ordonne la liquidation par l'office des faillites selon l'article 158 CDPJ[^2] .
 
 <sup>2</sup> Le juge de paix dont dépend le liquidateur officiel fixe le montant des honoraires et des frais de celui-ci.
+
+### Chapitre IV Protection de l'adulte et de l'enfant
+
+###### Art. 50a Adoption[^11]
+
+<sup>1</sup> Pour l'enregistrement d'un consentement à l'adoption ou pour une décision faisant abstraction de ce consentement (art. 265a, 265c et 265d CC ) : 50 francs.
+
+###### Art. 50b Protection des mineurs et autorité parentale[^12] – a) Décisions
+
+<sup>1</sup> Pour les mesures provisionnelles (art. 445 al. 1 CC ; art. 35 al. 1 let. b LVPAE ), y compris les mesures d'urgence (art. 445 al. 2 CC ; art. 33 al. 1 LVPAE) : 100 à 500 francs.
+
+<sup>2</sup> Pour un prononcé en matière de protection de l'enfant, y compris l'enquête, (art. 307, 308, 310 al. 1 et 3, 313 et 325 CC) ou en retrait de l'autorité parentale (art. 311 al. 1 CC) : 200 à 1'000 francs.
+
+<sup>3</sup> Pour un prononcé selon les articles 309, 310, alinéa 2, 311, alinéa 2, 312, 318, 320 à 322 et 324 CC, y compris l'enquête : 200 à 1'000 francs.
+
+<sup>4</sup> Pour la fixation, la modification ou la suppression d'un droit aux relations personnelles, à l'information et aux renseignements, y compris l'enquête, (art. 134 al. 4, 179 al. 1, 274, 274a et 275a CC) : 200 à 1'000 francs.
+
+<sup>5</sup> Pour un prononcé relatif à l'approbation d'une convention conférant l'autorité parentale conjointe, y compris le cas échéant la fixation de la contribution d'entretien envers un enfant (art. 134 al. 3, 287 et 298a al. 1 CC), ainsi que pour un prononcé transférant l'autorité parentale (art. 134 al. 3 et 298 al. 2 CC), y compris l'enquête : 200 à 500 francs.
+
+<sup>6</sup> Pour la désignation d'un représentant de l'enfant (art. 314a bis CC) ou d'un curateur (art. 306 al. 2 et 544 al. 1bis CC ; art. 17 LF-CLaH[^13] ), y compris l'enquête : 300 francs
+
+<sup>7</sup> Pour un prononcé nommant un tuteur lorsque l'enfant n'est pas soumis à l'autorité parentale (art. 327a CC ; art. 18 LF-CLaH), y compris l'enquête : 200 à 500 francs.
+
+<sup>8</sup> Pour le consentement à l'adoption d'un mineur sous tutelle (art. 265 al. 3 CC) : 100 à 500 francs.
+
+###### Art. 50c b) Conventions relatives aux contributions d'entretien[^14]
+
+<sup>1</sup> Pour l'approbation d'une convention concernant la contribution d'entretien en faveur d'un enfant (art. 287 et 288 al. 2 ch. 1 CC ) : 150 francs.
+
+###### Art. 50d c) Biens des mineurs[^15]
+
+<sup>1</sup> Pour l'examen et l'approbation des états de biens de mineurs par le détenteur de l'autorité parentale (art. 318 al. 2 et 3 CC ) ou pour l'examen des comptes et rapports fournis en application de l'article 325 CC : 50 francs.
+
+###### Art. 50e d) Frais en matière de protection de l'enfant[^16]
+
+<sup>1</sup> Les réductions prévues à l'article 29 du tarif ne s'appliquent pas aux procédures relatives à la protection de l'enfant.
+
+<sup>2</sup> Les articles 19 et 38 LVPAE règlent la répartition des frais.
+
+###### Art. 50f Protection de l'adulte[^17] – a) Mesures provisionnelles
+
+<sup>1</sup> Pour les mesures provisionnelles au sens de l'article 445, alinéa 1 CC , y compris les mesures d'urgences selon l'article 445, alinéa 2 CC : 100 à 500 francs.
+
+<sup>2</sup> Pour les mesures provisionnelles y compris les mesures d'urgence rendues en matière de placement à des fins d'assistance ou de protection, de traitement sans consentement ou de mesures limitant la liberté de mouvement (art. 426 à 439 CC ; art. 22 LVPAE) : 150 francs.
+
+###### Art. 50g b) Mesures personnelles anticipées[^18]
+
+<sup>1</sup> Pour tout prononcé en matière de mesures personnelles anticipées, y compris l'enquête (363 al. 2 et 3, 364, 365 al. 2, 366, 368 al. 1 et 2 et 373 CC ) : 100 à 1'000 francs.
+
+###### Art. 50h c) Mesures appliquées de plein droit[^19]
+
+<sup>1</sup> Pour tout prononcé en matière de mesures appliquées de plein droit, y compris l'enquête (374 al. 3, 376 al. 1 et 2, 381 al. 2 et 385 CC ) : 100 à 1'000 francs.
+
+###### Art. 50i d) Curatelle[^20] – 1) Décisions
+
+<sup>1</sup> Pour tout prononcé en matière de curatelle, y compris l'enquête et la renonciation à instituer une curatelle (art. 390 à 399, 403 et 419 CC ) : 300 à 3'000 francs.
+
+<sup>2</sup> Il n'est pas perçu d'émolument pour l'autorisation donnée au curateur de prendre connaissance de la correspondance et de pénétrer dans le logement (art. 391 CC).
+
+<sup>3</sup> Pour la désignation d'un curateur de représentation dans la procédure, y compris l'enquête (art. 449a CC) : 300 francs.
+
+###### Art. 50j 2) Inventaire public[^21]
+
+<sup>1</sup> Pour une décision ordonnant un inventaire public (art. 405 al. 3 CC ) : 300 francs.
+
+###### Art. 50k 3) Changement de curateur[^22]
+
+<sup>1</sup> Pour le changement d'un curateur : 150 francs.
+
+<sup>2</sup> Il n'est pas perçu d'émolument en cas de changement de curateur au sein des entités des curateurs et tuteurs professionnels.
+
+###### Art. 50l 4) Consentements de l'autorité de protection[^23]
+
+<sup>1</sup> Sous réserve des alinéas qui suivent, pour statuer sur une demande de consentement au sens des articles 416 et 417 CC : 100 à 500 francs.
+
+<sup>2</sup> La décision de consentement à la répudiation d'une succession (art. 416 al. 1 ch. 3 in initio CC) ne donne pas lieu à la perception d'un émolument.
+
+<sup>3</sup> Pour statuer sur une demande de consentement à la conclusion d'un contrat de partage successoral en fonction de la part nette de l'intéressé aux biens partagés (art. 416 al. 1 ch. 3 CC in fine) : 1 franc par tranche ou fraction de 1'000 francs, mais 100 francs au moins et 1'500 francs au plus.
+
+<sup>4</sup> Pour statuer sur une demande de vente de biens de la personne concernée (art. 416 al. 1 ch. 4 et 5 CC), y compris la fixation des conditions de la vente et de la publicité des enchères, ainsi que la ratification éventuelle, suivant le capital intéressé : 1 fr. par tranche ou fraction de 1'000 francs, mais 100 fr. au moins et 1'500 francs au plus.
+
+<sup>5</sup> Pour statuer sur une demande de consentement à la conclusion ou à la résiliation de contrats dont l'objet est une rente viagère, un entretien viager ou une assurance sur la vie, sauf s'ils sont conclus dans le cadre de la prévoyance professionnelle liée à un contrat de travail (art. 416 al. 1 ch. 7 CC) : 1,5 ‰ du capital intéressé mais 25 francs au moins et 1'000 francs au plus.
+
+<sup>6</sup> Pour statuer sur une demande de consentement à l'acquisition ou la liquidation d'une entreprise ou à l'entrée dans une société engageant une responsabilité personnelle ou un capital important (art. 416 al. 1 ch. 8 CC) : 1,5 ‰ du capital intéressé mais 25 francs au moins et 1'000 francs au plus.
+
+###### Art. 50m 5) Contrôle[^24]
+
+<sup>1</sup> Pour le contrôle de la curatelle, y compris le rapport, ainsi que pour l'examen et l'approbation des comptes de la curatelle (art. 415 al. 1 et 2 CC ) : 1 franc par tranche ou fraction de 1'000 francs, mais 100 francs au moins et 1'500 francs au plus.
+
+<sup>2</sup> Pour une mesure de sauvegarde (art. 415 al. 3 CC) : 100 à 300 francs.
+
+###### Art. 50n[^25] – e) Placement à des fins d'assistance ou de protection ; traitement sans consentement ; mesures limitant la liberté de mouvement
+
+<sup>1</sup> Pour une décision de l'autorité de protection en matière de placement à des fins d'assistance ou de protection, y compris l'enquête (art. 426, 427 al. 2 et 429 al. 2 CC ; art. 24 et 29 LVPAE ) : 150 à 500 francs.
+
+<sup>2</sup> Pour l'examen périodique de la mesure (art. 431 CC) : 100 à 500 francs.
+
+<sup>3</sup> Pour une décision en cas d'appel au juge (art. 439 CC ; art. 10 LVPAE) : 150 à 300 francs.
+
+###### Art. 50o f) Frais en matière de protection de l'adulte[^26]
+
+<sup>1</sup> Les réductions prévues à l'article 29 du tarif ne s'appliquent pas aux procédures relatives à la protection de l'adulte.
+
+<sup>2</sup> Les articles 19 et 27 LVPAE règlent la répartition des frais.
 
 ## Titre VI Décisions incidentes sur la recevabilité ou la compétence ; décisions sur incident
 
@@ -603,25 +709,27 @@ arrête
 
 <sup>2</sup> En dérogation à l'article 6, lorsque la cause impose un travail particulièrement important ou lorsque l'opération autorisée ou empêchée par la décision attaquée a une valeur économique importante, l'émolument peut être augmenté jusqu'à concurrence de 30'000 francs au maximum.
 
-###### Art. 65 Mesures provisionnelles et mesures protectrices de l'union conjugale[^10]
+###### Art. 65 Mesures provisionnelles et mesures protectrices de l'union conjugale[^27]
 
 <sup>1</sup> Pour un appel ou un appel joint contre une ordonnance de mesures provisionnelles, l'émolument est fixé à 800 francs.
 
 <sup>2</sup> Dans les causes de l'article 63, l'émolument est de 600 francs. Il en va de même en cas d'appel d'un prononcé de mesures protectrices de l'union conjugale.
 
-<sup>3</sup> En dérogation à l'article 6, lorsque la cause impose un travail particulièrement important, le tribunal peut augmenter l'émolument jusqu'à concurrence de 30'000 francs dans les causes de l'alinéa 1 et jusqu'à concurrence de 10'000 francs dans les causes de l'alinéa 2.
+<sup>3</sup> Dans les causes de l'alinéa 1, lorsque la cause impose un travail particulièrement important, le tribunal peut augmenter l'émolument en dérogation à l'article 6 jusqu'à concurrence de 30'000 francs.
 
-###### Art. 66 Décisions incidentes[^11]
+<sup>4</sup> Dans les causes de l'alinéa 2, l'émolument est porté à 1'200 francs lorsque l'appel porte sur une contribution d'entretien de la famille dépassant 3'600 francs et augmenté librement jusqu'à 10'000 francs lorsque l'appel porte sur une contribution d'entretien de la famille dépassant 7'200 francs ou, en dérogation à l'article 6, lorsque la cause impose un travail particulièrement important.
+
+###### Art. 66 Décisions incidentes[^28]
 
 <sup>1</sup> L'émolument pour un appel contre une décision incidente est fixé conformément aux articles 61 à 63. La valeur litigieuse est celle des conclusions au fond.
 
-###### Art. 67 Réduction de l'émolument[^12]
+###### Art. 67 Réduction de l'émolument[^29]
 
 <sup>1</sup> En cas de retrait de l'appel ou de l'appel joint, ou de transaction sur l'objet de l'appel avant que le dossier ait circulé auprès des membres de la cour, l'émolument de décision est réduit des deux tiers.
 
 <sup>2</sup> En cas de retrait de l'appel ou de l'appel joint ou en cas de transaction sur l'objet de l'appel lorsque le dossier a circulé auprès des membres de la cour, l'émolument de décision est réduit d'un tiers.
 
-<sup>3</sup> Pour les litiges portant sur un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service de l'emploi et la location de services[^13] lorsque la valeur litigieuse n'excède pas 100'000 francs, l'émolument est réduit de moitié.
+<sup>3</sup> Pour les litiges portant sur un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service de l'emploi et la location de services[^7] lorsque la valeur litigieuse n'excède pas 100'000 francs, l'émolument est réduit de moitié.
 
 ###### Art. 68 Appel privé d'objet
 
@@ -631,7 +739,7 @@ arrête
 
 ### Chapitre II Recours
 
-###### Art. 69 Affaires patrimoniales (recours des art. 319 let. a et b CPC)[^14]
+###### Art. 69 Affaires patrimoniales (recours des art. 319 let. a et b CPC)[^30]
 
 <sup>1</sup> L'émolument forfaitaire de décision pour un recours contre les décisions finales, incidentes et provisionnelles qui ne peuvent faire l'objet d'un appel (art. 319 let. a CPC[^1] ) et contre les autres décisions et ordonnances d'instruction de première instance (art. 319 let. b CPC) est fixé en principe comme il suit :
 
@@ -644,13 +752,17 @@ arrête
 
 <sup>2</sup> Pour un recours contre une décision sanctionnant le refus injustifié du tiers de collaborer (art. 167 CPC), l'émolument forfaitaire de décision est fixé entre 100 et 300 francs.
 
-###### Art. 70 Valeur litigieuse déterminante pour le calcul de l'émolument[^15]
+<sup>3</sup> Pour un recours contre une décision en matière d'assistance judiciaire, l'émolument forfaitaire de décision correspond à 1% de la valeur litigieuse, mais au minimum 100 francs et au maximum 1'000 francs.
+
+###### Art. 70 Valeur litigieuse déterminante pour le calcul de l'émolument[^31]
 
 <sup>1</sup> La valeur litigieuse déterminante pour le calcul de l'émolument du recours selon l'article 319 lettre a CPC[^1] est celle des prétentions qui demeurent litigieuses.
 
 <sup>2</sup> La valeur litigieuse déterminante pour le calcul de l'émolument du recours selon l'article 319 lettre b CPC est celle du litige au fond. Le principe d'équivalence est réservé.
 
 <sup>3</sup> La valeur litigieuse déterminante pour le calcul de l'émolument pour les recours en matière de frais et d'assistance judiciaire est celle du montant des frais litigieux en deuxième instance.
+
+<sup>4</sup> En matière d'expulsion de l'ancien locataire ou fermier dont le bail a été résilié faute de paiement du loyer ou du fermage, la valeur litigieuse déterminante pour la fixation de l'émolument est celle de l'arriéré réclamé.
 
 ###### Art. 71 Procédures en droit matrimonial, procédures indépendantes concernant les enfants, partenariat enregistré (recours des art. 319 let. a et b CPC)
 
@@ -678,11 +790,21 @@ arrête
 
 <sup>2</sup> Lorsque l'opération autorisée ou empêchée par la décision attaquée a une valeur économique importante, l'émolument peut être porté à 20'000 francs au maximum.
 
+###### Art. 74a Protection de l'adulte et de l'enfant[^32]
+
+<sup>1</sup> L'émolument forfaitaire de décision pour un recours ou un recours joint contre les décisions rendues par l'autorité de protection de l'adulte et de l'enfant est fixé entre 100 et 2'400 francs.
+
+<sup>2</sup> Lorsque le curateur recourt contre sa nomination, l'émolument ne peut dépasser 300 francs.
+
+<sup>3</sup> Pour la désignation d'un curateur de représentation durant la procédure (art. 450e al. 4 CC) : 300 francs.
+
+<sup>4</sup> Pour des motifs d'équité ou en cas de circonstances particulières, notamment le manque de ressources de la partie touchée par la mesure, il peut être renoncé à l'émolument.
+
 ###### Art. 75 Modération
 
 <sup>1</sup> L'émolument forfaitaire pour un recours en matière de modération d'une note d'honoraires est de 1% du montant des honoraires contesté, mais de 150 francs au moins et de 1'000 francs au plus.
 
-###### Art. 76 Réduction de l'émolument[^16]
+###### Art. 76 Réduction de l'émolument[^33]
 
 <sup>1</sup> En cas de retrait du recours ou de transaction sur l'objet de celui-ci avant que le dossier ait circulé auprès des membres de la cour, l'émolument est réduit des deux tiers.
 
@@ -692,7 +814,7 @@ arrête
 
 <sup>4</sup> L'article 107 alinéa 2 CPC[^1] est réservé.
 
-<sup>5</sup> Pour les litiges portant sur un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service de l'emploi et la location de services[^13] lorsque la valeur litigieuse n'excède pas 100'000 francs, l'émolument est réduit de moitié.
+<sup>5</sup> Pour les litiges portant sur un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service de l'emploi et la location de services[^7] lorsque la valeur litigieuse n'excède pas 100'000 francs, l'émolument est réduit de moitié.
 
 ###### Art. 77 Recours privé d'objet
 
@@ -700,11 +822,13 @@ arrête
 
 ### Chapitre III Mesures provisionnelles devant l'instance d'appel ou de recours
 
-###### Art. 78 Fixation de l'émolument[^17]
+###### Art. 78 Fixation de l'émolument[^34]
 
 <sup>1</sup> L'émolument forfaitaire de décision pour des mesures provisionnelles requises devant l'instance d'appel ou de recours, y compris les mesures préprovisionnelles, est fixé en principe à 750 francs. La majoration de l'article 31 du tarif est applicable.
 
 <sup>2</sup> Dans les procédures en droit matrimonial, les procédures indépendantes concernant les enfants et en matière de partenariat enregistré, l'émolument est fixé en principe à 600 francs. La majoration de l'article 61 alinéa 2 du tarif est applicable.
+
+<sup>3</sup> Dans les procédures en protection de l'adulte ou de l'enfant, l'émolument est fixé en principe à 600 francs. La majoration de l'article 61, alinéa 2 du tarif est applicable. Il peut être renoncé à l'émolument aux conditions de l'article 74a, alinéa 4 du tarif.
 
 ###### Art. 79 Réduction de l'émolument
 
@@ -823,7 +947,7 @@ arrête
 
 <sup>4</sup> La garde des titres produits comme moyens de preuve dans une procédure n'est pas facturée.
 
-###### Art. 94 Attestations, copies certifiées conformes[^18]
+###### Art. 94 Attestations, copies certifiées conformes[^35]
 
 <sup>1</sup> Pour toutes les opérations relatives à une déclaration d'exécuter ou à la rédaction d'une attestation ou déclaration qui n'est pas remise d'office, un émolument de 20 à 300 francs peut être perçu.
 
@@ -868,24 +992,40 @@ arrête
 [^3]: Loi du 16.12.2009 sur la juridiction en matière de bail ( BLV 173.655)
 [^4]: Historique: Modif. 5 du 25.06.2019 (Modification Al. 2; entrée en vigueur au 01.09.2019; Introduction Art. 87a; entrée en vigueur au 01.09.2019; Introduction Art. 97a; entrée en vigueur au 01.09.2019)
 [^5]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^6]: Historique: Modif. 1 du 11.09.2012 (Introduction Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 50a; entrée en vigueur au 01.01.2013; Introduction Art. 50b; entrée en vigueur au 01.01.2013; Introduction Art. 50c; entrée en vigueur au 01.01.2013; Introduction Art. 50d; entrée en vigueur au 01.01.2013; Introduction Art. 50e; entrée en vigueur au 01.01.2013; Introduction Art. 50f; entrée en vigueur au 01.01.2013; Introduction Art. 50g; entrée en vigueur au 01.01.2013; Introduction Art. 50h; entrée en vigueur au 01.01.2013; Introduction Art. 50i; entrée en vigueur au 01.01.2013; Introduction Art. 50j; entrée en vigueur au 01.01.2013; Introduction Art. 50k; entrée en vigueur au 01.01.2013; Introduction Art. 50l; entrée en vigueur au 01.01.2013; Introduction Art. 50m; entrée en vigueur au 01.01.2013; Introduction Art. 50n; entrée en vigueur au 01.01.2013; Introduction Art. 50o; entrée en vigueur au 01.01.2013; Introduction Art. 65, Al. 4; entrée en vigueur au 01.01.2013; Introduction Art. 69, Al. 3; entrée en vigueur au 01.01.2013; Introduction Art. 70, Al. 4; entrée en vigueur au 01.01.2013; Introduction Art. 74a; entrée en vigueur au 01.01.2013; Introduction Art. 78, Al. 3; entrée en vigueur au 01.01.2013)
-[^7]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^8]: Historique: Modif. 3 du 09.12.2014 (Abrogation Art. 36; entrée en vigueur au 01.01.2015)
-[^9]: Historique: Modif. 6 du 25.04.2022 (Introduction Art. 39a; entrée en vigueur au 01.05.2022; Modification Al. 1-2; entrée en vigueur au 01.05.2022)
-[^10]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 17, Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 50a; entrée en vigueur au 01.01.2013; Introduction Art. 50b; entrée en vigueur au 01.01.2013; Introduction Art. 50c; entrée en vigueur au 01.01.2013; Introduction Art. 50d; entrée en vigueur au 01.01.2013; Introduction Art. 50e; entrée en vigueur au 01.01.2013; Introduction Art. 50f; entrée en vigueur au 01.01.2013; Introduction Art. 50g; entrée en vigueur au 01.01.2013; Introduction Art. 50h; entrée en vigueur au 01.01.2013; Introduction Art. 50i; entrée en vigueur au 01.01.2013; Introduction Art. 50j; entrée en vigueur au 01.01.2013; Introduction Art. 50k; entrée en vigueur au 01.01.2013; Introduction Art. 50l; entrée en vigueur au 01.01.2013; Introduction Art. 50m; entrée en vigueur au 01.01.2013; Introduction Art. 50n; entrée en vigueur au 01.01.2013; Introduction Art. 50o; entrée en vigueur au 01.01.2013; Modification Al. 3; entrée en vigueur au 01.01.2013; Introduction Al. 4; entrée en vigueur au 01.01.2013; Introduction Art. 69, Al. 3; entrée en vigueur au 01.01.2013; Introduction Art. 70, Al. 4; entrée en vigueur au 01.01.2013; Introduction Art. 74a; entrée en vigueur au 01.01.2013; Introduction Art. 78, Al. 3; entrée en vigueur au 01.01.2013)
-[^11]: Historique: Modif. 3 du 09.12.2014 (Modification Al. 1; entrée en vigueur au 01.01.2015)
-[^12]: Historique: Modif. 8 du 11.10.2024 (Introduction Al. 4; entrée en vigueur au 01.01.2025; Introduction Art. 76, Al. 6; entrée en vigueur au 01.01.2025)
-[^13]: Loi fédérale du 06.10.1989 sur le service de l'emploi et la location de services (RS 823.11)
-[^14]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 17, Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 50a; entrée en vigueur au 01.01.2013; Introduction Art. 50b; entrée en vigueur au 01.01.2013; Introduction Art. 50c; entrée en vigueur au 01.01.2013; Introduction Art. 50d; entrée en vigueur au 01.01.2013; Introduction Art. 50e; entrée en vigueur au 01.01.2013; Introduction Art. 50f; entrée en vigueur au 01.01.2013; Introduction Art. 50g; entrée en vigueur au 01.01.2013; Introduction Art. 50h; entrée en vigueur au 01.01.2013; Introduction Art. 50i; entrée en vigueur au 01.01.2013; Introduction Art. 50j; entrée en vigueur au 01.01.2013; Introduction Art. 50k; entrée en vigueur au 01.01.2013; Introduction Art. 50l; entrée en vigueur au 01.01.2013; Introduction Art. 50m; entrée en vigueur au 01.01.2013; Introduction Art. 50n; entrée en vigueur au 01.01.2013; Introduction Art. 50o; entrée en vigueur au 01.01.2013; Introduction Art. 65, Al. 4; entrée en vigueur au 01.01.2013; Introduction Al. 3; entrée en vigueur au 01.01.2013; Introduction Art. 70, Al. 4; entrée en vigueur au 01.01.2013; Introduction Art. 74a; entrée en vigueur au 01.01.2013; Introduction Art. 78, Al. 3; entrée en vigueur au 01.01.2013)
-[^15]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 17, Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 50a; entrée en vigueur au 01.01.2013; Introduction Art. 50b; entrée en vigueur au 01.01.2013; Introduction Art. 50c; entrée en vigueur au 01.01.2013; Introduction Art. 50d; entrée en vigueur au 01.01.2013; Introduction Art. 50e; entrée en vigueur au 01.01.2013; Introduction Art. 50f; entrée en vigueur au 01.01.2013; Introduction Art. 50g; entrée en vigueur au 01.01.2013; Introduction Art. 50h; entrée en vigueur au 01.01.2013; Introduction Art. 50i; entrée en vigueur au 01.01.2013; Introduction Art. 50j; entrée en vigueur au 01.01.2013; Introduction Art. 50k; entrée en vigueur au 01.01.2013; Introduction Art. 50l; entrée en vigueur au 01.01.2013; Introduction Art. 50m; entrée en vigueur au 01.01.2013; Introduction Art. 50n; entrée en vigueur au 01.01.2013; Introduction Art. 50o; entrée en vigueur au 01.01.2013; Introduction Art. 65, Al. 4; entrée en vigueur au 01.01.2013; Introduction Art. 69, Al. 3; entrée en vigueur au 01.01.2013; Introduction Al. 4; entrée en vigueur au 01.01.2013; Introduction Art. 74a; entrée en vigueur au 01.01.2013; Introduction Art. 78, Al. 3; entrée en vigueur au 01.01.2013)
-[^16]: Historique: Modif. 8 du 11.10.2024 (Introduction Art. 67, Al. 4; entrée en vigueur au 01.01.2025; Introduction Al. 6; entrée en vigueur au 01.01.2025)
-[^17]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 17, Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 50a; entrée en vigueur au 01.01.2013; Introduction Art. 50b; entrée en vigueur au 01.01.2013; Introduction Art. 50c; entrée en vigueur au 01.01.2013; Introduction Art. 50d; entrée en vigueur au 01.01.2013; Introduction Art. 50e; entrée en vigueur au 01.01.2013; Introduction Art. 50f; entrée en vigueur au 01.01.2013; Introduction Art. 50g; entrée en vigueur au 01.01.2013; Introduction Art. 50h; entrée en vigueur au 01.01.2013; Introduction Art. 50i; entrée en vigueur au 01.01.2013; Introduction Art. 50j; entrée en vigueur au 01.01.2013; Introduction Art. 50k; entrée en vigueur au 01.01.2013; Introduction Art. 50l; entrée en vigueur au 01.01.2013; Introduction Art. 50m; entrée en vigueur au 01.01.2013; Introduction Art. 50n; entrée en vigueur au 01.01.2013; Introduction Art. 50o; entrée en vigueur au 01.01.2013; Introduction Art. 65, Al. 4; entrée en vigueur au 01.01.2013; Introduction Art. 69, Al. 3; entrée en vigueur au 01.01.2013; Introduction Art. 70, Al. 4; entrée en vigueur au 01.01.2013; Introduction Art. 74a; entrée en vigueur au 01.01.2013; Introduction Al. 3; entrée en vigueur au 01.01.2013)
-[^18]: Historique: Modif. 4 du 19.03.2019 (Modification Al. 1-2; entrée en vigueur au 01.09.2019; Abrogation Al. 3; entrée en vigueur au 01.09.2019)
-[^19]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^20]: Loi fédérale du 22.06.2001 relative à la Convention de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale (RS 211.221.31)
-[^21]: Règlement du 31.10.1947 sur l’assurance vieillesse et survivants (RS 831.101)
-[^22]: Loi du 16.12.2009 sur la juridiction en matière de bail (BLV 173.655)
-[^23]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^24]: Code des obligations du 30 mars 1911, RS 220
-[^25]: Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV 211.255)
-[^26]: Code civil suisse du 10 décembre 1907, RS 210
+[^6]: Historique: Modif. 1 du 11.09.2012 (Introduction Al. 2; entrée en vigueur au 01.01.2013)
+[^7]: Loi fédérale du 06.10.1989 sur le service de l'emploi et la location de services (RS 823.11)
+[^8]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^9]: Historique: Modif. 3 du 09.12.2014 (Abrogation Art. 36; entrée en vigueur au 01.01.2015)
+[^10]: Historique: Modif. 6 du 25.04.2022 (Introduction Art. 39a; entrée en vigueur au 01.05.2022; Modification Al. 1-2; entrée en vigueur au 01.05.2022)
+[^11]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 50a; entrée en vigueur au 01.01.2013)
+[^12]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 50b; entrée en vigueur au 01.01.2013) / Modif. 2 du 01.07.2014 (Modification Al. 3-8; entrée en vigueur au 01.07.2014; Introduction Al. 4bis,9; entrée en vigueur au 01.07.2014) / Modif. 3 du 09.12.2014 (Modification Al. 4bis; entrée en vigueur au 01.01.2015)
+[^13]: Loi fédérale du 22.06.2001 relative à la Convention de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale (RS 211.221.31)
+[^14]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 50c; entrée en vigueur au 01.01.2013)
+[^15]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 50d; entrée en vigueur au 01.01.2013)
+[^16]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 50e; entrée en vigueur au 01.01.2013)
+[^17]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 50f; entrée en vigueur au 01.01.2013)
+[^18]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 50g; entrée en vigueur au 01.01.2013)
+[^19]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 50h; entrée en vigueur au 01.01.2013)
+[^20]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 50i; entrée en vigueur au 01.01.2013)
+[^21]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 50j; entrée en vigueur au 01.01.2013)
+[^22]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 50k; entrée en vigueur au 01.01.2013)
+[^23]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 50l; entrée en vigueur au 01.01.2013)
+[^24]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 50m; entrée en vigueur au 01.01.2013)
+[^25]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 50n; entrée en vigueur au 01.01.2013)
+[^26]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 50o; entrée en vigueur au 01.01.2013)
+[^27]: Historique: Modif. 1 du 11.09.2012 (Modification Al. 3; entrée en vigueur au 01.01.2013; Introduction Al. 4; entrée en vigueur au 01.01.2013)
+[^28]: Historique: Modif. 3 du 09.12.2014 (Modification Al. 1; entrée en vigueur au 01.01.2015)
+[^29]: Historique: Modif. 8 du 11.10.2024 (Introduction Al. 4; entrée en vigueur au 01.01.2025; Introduction Art. 76, Al. 6; entrée en vigueur au 01.01.2025)
+[^30]: Historique: Modif. 1 du 11.09.2012 (Introduction Al. 3; entrée en vigueur au 01.01.2013)
+[^31]: Historique: Modif. 1 du 11.09.2012 (Introduction Al. 4; entrée en vigueur au 01.01.2013)
+[^32]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 74a; entrée en vigueur au 01.01.2013)
+[^33]: Historique: Modif. 8 du 11.10.2024 (Introduction Art. 67, Al. 4; entrée en vigueur au 01.01.2025; Introduction Al. 6; entrée en vigueur au 01.01.2025)
+[^34]: Historique: Modif. 1 du 11.09.2012 (Introduction Al. 3; entrée en vigueur au 01.01.2013)
+[^35]: Historique: Modif. 4 du 19.03.2019 (Modification Al. 1-2; entrée en vigueur au 01.09.2019; Abrogation Al. 3; entrée en vigueur au 01.09.2019)
+[^36]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^37]: Règlement du 31.10.1947 sur l’assurance vieillesse et survivants (RS 831.101)
+[^38]: Loi du 16.12.2009 sur la juridiction en matière de bail (BLV 173.655)
+[^39]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^40]: Code des obligations du 30 mars 1911, RS 220
+[^41]: Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV 211.255)
+[^42]: Code civil suisse du 10 décembre 1907, RS 210
