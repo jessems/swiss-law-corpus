@@ -4,1024 +4,459 @@ sr: "413.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/210"
 title: "Ordonnance du 7 décembre 1998 sur l'examen suisse de maturité"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/210/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-210-20120101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/210/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-210-20130101-fr-xml-6.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur l’examen suisse de maturité
-
 413.12
 
-du 7 décembre 1998 (Etat le 1er janvier 2012)
+Ordonnance<br>sur l’examen suisse de maturité
+
+du 7 décembre 1998 (État le 1<sup>er</sup> janvier 2013)
 
 Le Conseil fédéral suisse,
-vu l’art. 39, al. 2, de la loi fédérale du 4 octobre 1991 sur les écoles polytechniques
-fédérales 1;
-vu l’art. 6, let. b, de la loi fédérale du 19 décembre 1877 concernant l’exercice des
-professions de médecin, de pharmacien et de vétérinaire dans la Confédération
-suisse2;
-vu les art. 6 et 7 de la Convention administrative passée les 16 janvier et
-15 février 1995 entre le Conseil fédéral et la Conférence des directeurs cantonaux de
-l’instruction publique concernant la reconnaissance de certificats de maturité 3,
+
+vu l’art. 39, al. 2, de la loi fédérale du 4 octobre 1991 sur les écoles polytechniques fédérales [^1]; <br>vu l’art. 6, let. b, de la loi fédérale du 19 décembre 1877 concernant l’exercice des professions de médecin, de pharmacien et de vétérinaire dans la Confédération suisse[^2]; <br>vu les art. 6 et 7 de la Convention administrative passée les 16 janvier et 15 février 1995 entre le Conseil fédéral et la Conférence des directeurs cantonaux de l’instruction publique concernant la reconnaissance de certificats de maturité [^3],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Principe
 
-Art. 1
+<sup>1</sup> Cette ordonnance régit l’examen suisse de maturité qui confère le certificat de maturité gymnasiale s’il est réussi.
 
-Principe
+<sup>2</sup> Ce certificat est équivalent aux certificats cantonaux reconnus en vertu de l’ordonnance du 15 février 1995 sur la reconnaissance des certificats de maturité gymnasiale[^4] (ORM) et le règlement de la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP) du 16 janvier 1995 sur la reconnaissance des certificats de maturité gymnasiale.
 
-1 Cette ordonnance régit l’examen suisse de maturité qui confère le certificat de
+###### Art. 2 Autorité compétente
 
-maturité gymnasiale s’il est réussi.
-2 Ce certificat est équivalent aux certificats cantonaux reconnus en vertu de l’ordon-
+<sup>1</sup> La Commission suisse de maturité (commission) est responsable du déroulement de l’examen suisse de maturité.
 
-nance du 15 février 1995 sur la reconnaissance des certificats de maturité gymnasiale4 (ORM) et le règlement de la Conférence suisse des directeurs cantonaux de
-l’instruction publique (CDIP) du 16 janvier 1995 sur la reconnaissance des certificats de maturité gymnasiale.
-Art. 2
+<sup>2</sup> Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)[^5] est responsable du secrétariat et de la direction administrative de cet examen.
 
-Autorité compétente
+# Chapitre 2 Dispositions spéciales
 
-1 La Commission suisse de maturité (commission) est responsable du déroulement
+## Section 1 Sessions, inscription et conditions d’admission
 
-de l’examen suisse de maturité.
-2 Le Secrétariat d’Etat à l’éducation et à la recherche (Secrétariat d’Etat)5 est respon-
+###### Art. 3[^6] Sessions
 
-sable du secrétariat et de la direction administrative de cet examen.
+<sup>1</sup> Les sessions d’examen ont lieu deux fois par an en Suisse romande, en Suisse alémanique et en Suisse italienne.
 
-RO 1999 1414
-1
-RS 414.110
-2
-[RS 4 303; RO 2000 1891 ch. III 1, 2002 701 ch. I 3, 2006 2197 annexe ch. 88.
-RO 2007 4031 art. 61]. Voir actuellement la loi du 23 juin 2006 sur les professions
-médicales (RS 811.11).
-3
-FF 1995 II 316
-4
-RS 413.11
-5
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette mod. dans tout le texte.
+<sup>2</sup> Les lieux, les dates et les délais d’inscription sont publiés sur le site web du SEFRI[^7].
 
-1
+###### Art. 4[^8] Inscription
 
-413.12
+<sup>1</sup>
 
-Ecole moyenne
+La demande d’inscription doit être adressée au SEFRI accompagnée des documents suivants:
 
-Chapitre 2
-Section 1
+- a. formulaire d’inscription;
+- b. formulaire indiquant l’identité du candidat;
+- c. formulaire renseignant sur les domaines d’études spéciaux;
+- d. travail de maturité visé à l’art. 15.
 
-Dispositions spéciales
-Sessions, inscription et conditions d’admission
+<sup>2</sup> Les formulaires établis par le SEFRI doivent être utilisés pour la demande d’inscription et les renseignements visés à l’al. 1, let. a, b et c.
 
-Art. 36
+###### Art. 5[^9] Accès à l’examen
 
-Sessions
+Si les documents d’inscription attestent que les conditions d’admission sont remplies, le SEFRI en informe le candidat par écrit en lui indiquant la date et le lieu de la session, le délai de paiement des taxes d’inscription et d’examen ainsi que le délai de retrait de la candidature.
 
-1 Les sessions d’examen ont lieu deux fois par an en Suisse romande, en Suisse
+###### Art. 6 Motif d’empêchement
 
-alémanique et en Suisse italienne.
-2 Les lieux, les dates et les délais d’inscription sont publiés sur le site web du Secré-
+Seuls sont admis à l’examen complet ou au second examen partiel (art. 20) les candidats qui ont 18 ans révolus avant la fin de l’année. Si des raisons particulières le justifient (fréquentation préalable d’un autre système scolaire, par exemple), un candidat plus jeune peut être admis sur autorisation du SEFRI.
 
-tariat d’Etat7.
-Art. 48
+###### Art. 7[^10] Taxes d’inscription et d’examen
 
-Inscription
+La taxe d’inscription et les taxes d’examen sont fixées par l’ordonnance du 3 novembre 2010 sur les taxes et les indemnités pour l’examen suisse de maturité et les examens complémentaires[^11].
 
-1 La demande d’inscription doit être adressée au Secrétariat d’Etat accompagnée des
+## Section 2 Examen et certificat de maturité
 
-documents suivants:
-a.
+###### Art. 8 But de l’examen
 
-formulaire d’inscription;
+<sup>1</sup> L’examen doit permettre de juger si le candidat possède la maturité nécessaire aux études supérieures.
 
-b.
+<sup>2</sup>
 
-formulaire indiquant l’identité du candidat;
+La maturité nécessaire aux études supérieures, visée à l’al. 1, suppose:
 
-c.
+- a. de solides connaissances fondamentales adaptées au niveau secondaire selon l’art. 9;
+- b. la maîtrise d’une langue nationale et de bonnes connaissances dans d’autres langues nationales ou étrangères, l’aptitude à s’exprimer avec clarté, précision et sensibilité et à apprécier les richesses et les particularités des cultures véhiculées par ces langues;
+- c. une ouverture d’esprit, un jugement indépendant et une sensibilité éthique et esthétique;
+- d. une familiarisation avec la méthodologie scientifique, le raisonnement logique et l’abstraction, ainsi qu’avec une pensée intuitive, analogique et contextuelle;
+- e. l’aptitude à se situer dans son environnement naturel, technique, social et culturel, dans ses dimensions suisses et internationales, actuelles et historiques;
+- f. l’aptitude à dialoguer, plus particulièrement la capacité à motiver et à défendre ses opinions.[^12]
 
-formulaire renseignant sur les domaines d’études spéciaux;
+###### Art. 9 Objectifs et programmes
 
-d.
+<sup>1</sup> Les objectifs et les programmes des diverses disciplines se fondent sur le Plan d’études cadre de la CDIP.
 
-travail de maturité visé à l’art. 15.
+<sup>2</sup> Ils sont publiés dans les directives (art. 10).
 
-2 Les
+###### Art. 10 Directives
 
-formulaires établis par le Secrétariat d’Etat doivent être utilisés pour la
-demande d’inscription et les renseignements visés à l’al. 1, let. a, b et c.
-Art. 59
+<sup>1</sup>
 
-Accès à l’examen
+La commission édicte des directives pour la Suisse alémanique, pour la Suisse romande et pour la Suisse italienne. Les directives fixent:[^13]
 
-Si les documents d’inscription attestent que les conditions d’admission sont remplies, le Secrétariat d’Etat en informe le candidat par écrit en lui indiquant la date et
-le lieu de la session, le délai de paiement des taxes d’inscription et d’examen ainsi
-que le délai de retrait de la candidature.
-Art. 6
+- a.[^14] les précisions relatives aux conditions d’admission et aux délais d’inscription;
+- b. les objectifs et les programmes détaillés des disciplines;
+- c. les procédures et les critères d’évaluation;
+- d. les objectifs, les critères et les procédures d’évaluation du travail de maturité;
+- e.[^15] la liste des œuvres littéraires à choisir;
+- f.[^16] la liste des instruments de travail autorisés aux épreuves;
+- g.[^17] l’ordre dans lequel les examens peuvent avoir lieu s’il y a répétition de l’examen complet ou des examens partiels (art. 20).
 
-Motif d’empêchement
+<sup>2</sup> Les directives sont soumises à l’approbation du Département fédéral de l’économie, de la formation et de la recherche[^18].
 
-Seuls sont admis à l’examen complet ou au second examen partiel (art. 20) les candidats qui ont 18 ans révolus avant la fin de l’année. Si des raisons particulières le
-justifient (fréquentation préalable d’un autre système scolaire, par exemple), un candidat plus jeune peut être admis sur autorisation du Secrétariat d’Etat.
+###### Art. 11 Présidence des sessions
 
-6
-7
-8
-9
+<sup>1</sup> Les sessions d’examens sont présidées par un membre de la commission (président de la session).
 
-2
+<sup>2</sup> Le président de la session représente la commission au cours de la session d’examens et prend toutes les dispositions nécessaires à son déroulement, à moins qu’elles ne soient réservées à d’autres organes. Il désigne les experts et les examinateurs ainsi que les rédacteurs des épreuves écrites. Il veille à ce que les prestations des candidats soient appréciées selon une procédure uniforme.
 
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-www.sbf.admin.ch Thèmes > Education générale > Maturité
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 363).
+<sup>3</sup> Les présidents de session se réunissent périodiquement entre eux et avec les milieux concernés par l’examen. Avec l’aide des responsables de discipline (chefs de file), ils veillent à l’harmonisation des épreuves et des exigences. Ils proposent à la commission les modifications et les adaptations des directives.
 
-Examen suisse de maturité
+###### Art. 12 Examinateurs et Experts
 
-Art. 710
+<sup>1</sup> Les examinateurs corrigent les épreuves écrites. Ils préparent, conduisent et évaluent les épreuves orales.
 
-413.12
+<sup>2</sup> Les experts prennent connaissance des prestations écrites du deuxième examen partiel (art. 20) et assistent aux épreuves orales des différentes disciplines. Ils participent à l’évaluation des candidats.[^19]
 
-Taxes d’inscription et d’examen
-
-La taxe d’inscription et les taxes d’examen sont fixées par l’ordonnance du
-3 novembre 2010 sur les taxes et les indemnités pour l’examen suisse de maturité et
-les examens complémentaires11.
-
-Section 2
-
-Examen et certificat de maturité
-
-Art. 8
-
-But de l’examen
-
-1 L’examen doit permettre de juger si le candidat possède la maturité nécessaire aux
-
-études supérieures.
-2 La maturité nécessaire aux études supérieures, visée à l’al. 1, suppose:
-
-a.
-
-de solides connaissances fondamentales adaptées au niveau secondaire selon
-l’art. 9;
-
-b.
-
-la maîtrise d’une langue nationale et de bonnes connaissances dans d’autres
-langues nationales ou étrangères, l’aptitude à s’exprimer avec clarté, précision et sensibilité et à apprécier les richesses et les particularités des cultures
-véhiculées par ces langues;
-
-c.
-
-une ouverture d’esprit, un jugement indépendant et une sensibilité éthique et
-esthétique;
-
-d.
-
-une familiarisation avec la méthodologie scientifique, le raisonnement logique et l’abstraction, ainsi qu’avec une pensée intuitive, analogique et contextuelle;
-
-e.
-
-l’aptitude à se situer dans son environnement naturel, technique, social et
-culturel, dans ses dimensions suisses et internationales, actuelles et historiques;
-
-f.
-
-l’aptitude à dialoguer, plus particulièrement la capacité à motiver et à défendre ses opinions.12
-
-Art. 9
-
-Objectifs et programmes
-
-1 Les objectifs et les programmes des diverses disciplines se fondent sur le Plan
-
-d’études cadre de la CDIP.
-2 Ils sont publiés dans les directives (art. 10).
-
-10
-
-11
-12
-
-Nouvelle teneur selon l’art. 11 al. 2 ch. 1 de l’O du 3 nov. 2010 sur les taxes et les
-indemnités pour l’examen suisse de maturité et les examens complémentaires,
-en vigueur depuis le 1er nov. 2011 (RO 2010 5787).
-RS 172.044.13
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-
-3
-
-413.12
-
-Ecole moyenne
-
-Art. 10
-
-Directives
-
-1 La commission édicte des directives pour la Suisse alémanique, pour la Suisse
-
-romande et pour la Suisse italienne. Les directives fixent:13
-a.14 les précisions relatives aux conditions d’admission et aux délais d’inscription;
-b.
-
-les objectifs et les programmes détaillés des disciplines;
-
-c.
-
-les procédures et les critères d’évaluation;
-
-d.
-
-les objectifs, les critères et les procédures d’évaluation du travail de maturité;
-
-e.15 la liste des œuvres littéraires à choisir;
-f.16 la liste des instruments de travail autorisés aux épreuves;
-g.17 l’ordre dans lequel les examens peuvent avoir lieu s’il y a répétition de
-l’examen complet ou des examens partiels (art. 20).
-2 Les directives sont soumises à l’approbation du Département fédéral de l’intérieur.
-
-Art. 11
-
-Présidence des sessions
-
-1 Les sessions d’examens sont présidées par un membre de la commission (président
-
-de la session).
-2 Le
-
-président de la session représente la commission au cours de la session
-d’examens et prend toutes les dispositions nécessaires à son déroulement, à moins
-qu’elles ne soient réservées à d’autres organes. Il désigne les experts et les examinateurs ainsi que les rédacteurs des épreuves écrites. Il veille à ce que les prestations
-des candidats soient appréciées selon une procédure uniforme.
-
-3 Les
-
-présidents de session se réunissent périodiquement entre eux et avec les
-milieux concernés par l’examen. Avec l’aide des responsables de discipline (chefs
-de file), ils veillent à l’harmonisation des épreuves et des exigences. Ils proposent à
-la commission les modifications et les adaptations des directives.
-Art. 12
-
-Examinateurs et Experts
-
-1 Les examinateurs corrigent les épreuves écrites. Ils préparent, conduisent et éva-
-
-luent les épreuves orales.
-
-13
-14
-15
-16
-17
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Introduite par le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-
-Examen suisse de maturité
-
-413.12
-
-2 Les experts prennent connaissance des prestations écrites du deuxième examen
-
-partiel (art. 20) et assistent aux épreuves orales des différentes disciplines. Ils participent à l’évaluation des candidats.18
-Art. 13
-
-Accès aux épreuves
+###### Art. 13 Accès aux épreuves
 
 L’accès de tiers est subordonné à l’autorisation de la direction de la session.
-Art. 14
 
-Disciplines et profil de maturité
+###### Art. 14 Disciplines et profil de maturité
 
-1 Conformément à l’art. 9, al. 1, ORM19, l’examen comporte douze disciplines de
+<sup>1</sup>
 
-maturité qui s’organisent:
-a.
+Conformément à l’art. 9, al. 1, ORM[^20], l’examen comporte douze disciplines de maturité qui s’organisent:
 
-en dix disciplines fondamentales,
+- a. en dix disciplines fondamentales;
+- b. en une option spécifique; et
+- c. en une option complémentaire.[^21]
 
-b.
+<sup>2</sup>
 
-en une option spécifique, et
+Les dix disciplines fondamentales sont:
 
-c.
+- a. la langue première (français, allemand ou italien);
+- b. une deuxième langue nationale (français, allemand ou italien);
+- c. une troisième langue (français, allemand, italien, anglais, grec ou latin);
+- d. les mathématiques;
+- e. la biologie;
+- f. la chimie;
+- g. la physique;
+- h. l’histoire;
+- i. la géographie;
+- j. les arts visuels ou la musique.[^22]
 
-en une option complémentaire.20
+<sup>3</sup>
 
-2 Les dix disciplines fondamentales sont:
+L’option spécifique est choisie parmi les disciplines suivantes:
 
-a.
+- a. langues anciennes (latin ou grec);
+- b. une langue moderne (une troisième langue nationale, l’anglais, l’espagnol ou le russe);
+- c. physique et applications des mathématiques;
+- d. biologie et chimie;
+- e. économie et droit;
+- f. philosophie/pédagogie/psychologie;
+- g. arts visuels;
+- h. musique.
 
-la langue première (français, allemand ou italien);
+<sup>4</sup>
 
-b.
+L’option complémentaire est choisie parmi les disciplines suivantes:
 
-une deuxième langue nationale (français, allemand ou italien);
+- a. physique;
+- b. chimie;
+- c. biologie;
+- d. applications des mathématiques;
+- e. histoire;
+- f. géographie;
+- g. philosophie;
+- h. économie et droit;
+- i. psychologie/pédagogie;
+- j. arts visuels;
+- k. musique;
+- l. sport;
+- m. informatique.[^23]
 
-c.
+<sup>5</sup>
 
-une troisième langue (français, allemand, italien, anglais, grec ou latin);
+Les combinaisons de disciplines doivent répondre aux règles suivantes:
 
-d.
+- a. une même langue ne peut être choisie à la fois comme discipline fondamentale et comme option spécifique;
+- b.
+  une même discipline ne peut être choisie à la fois comme option spécifique et comme option complémentaire; cela vaut aussi pour les options spécifiques regroupant plusieurs disciplines:
+  - 1. la physique ou les applications des mathématiques ne peuvent être choisies comme option complémentaire si la discipline «physique et applications des mathématiques» est choisie comme option spécifique,
+  - 2. la biologie ou la chimie ne peuvent être choisies comme option complémentaire si elles sont choisies comme option spécifique,
+  - 3. la philosophie ou la psychologie/pédagogie ne peuvent être choisies comme option complémentaire si la discipline «philosophie/pédagogie/psychologie» est choisie comme option spécifique;
+- c. les arts visuels, la musique ou le sport ne peuvent être choisis comme option complémentaire si les arts visuels ou la musique sont choisis comme option spécifique;
+- d. une des disciplines «arts visuels ou musique» ne peut être choisie à la fois comme discipline fondamentale et comme option complémentaire.[^24]
 
-les mathématiques;
+<sup>6</sup> Le candidat doit présenter une discipline fondamentale à un niveau de compétence supérieur. Il la choisit entre la deuxième langue nationale, la troisième langue et les mathématiques.
 
-e.
+<sup>7</sup> Le candidat compose le profil de sa maturité en respectant les conditions ci-dessus et en tenant compte des disciplines offertes par la commission. Les listes de disciplines offertes sont décrites dans les directives.
 
-la biologie;
+###### Art. 15 Travail de maturité
 
-f.
+<sup>1</sup> Avant de s’inscrire à l’examen, le candidat doit avoir effectué personnellement un travail autonome d’une certaine importance.
 
-la chimie;
+<sup>2</sup> Ce travail est évalué dans le cadre de l’examen par l’examinateur et par l’expert. La note attribuée est prise en compte dans le total de points (art. 21) et dans les critères de réussite (art. 22).[^25]
 
-g.
+<sup>3</sup> Les objectifs, les critères et les procédures d’évaluation sont précisés dans les directives.
 
-la physique;
+###### Art. 16 Romanche
 
-h.
+<sup>1</sup> Le candidat peut demander à ce que le romanche et la langue d’examen soient considérés, ensemble, comme langue première.
 
-l’histoire;
+<sup>2</sup> Les deux disciplines font l’objet d’une épreuve écrite et d’une épreuve orale et déterminent à parts égales la note de la langue première.
 
-i.
+###### Art. 17[^26] Maturité bilingue
 
-la géographie;
+<sup>1</sup> Le candidat a la possibilité d’obtenir un certificat portant la mention «maturité bilingue» s’il présente dans une deuxième langue les épreuves de trois disciplines.
 
-j.
+<sup>2</sup>
 
-les arts visuels ou la musique.21
+Ces trois disciplines sont:
 
-3 L’option spécifique est choisie parmi les disciplines suivantes:
+- a. la discipline fondamentale histoire;
+- b. la discipline fondamentale géographie;
+- c. une des options complémentaires suivantes, au choix du candidat: biologie, philosophie ou économie et droit.[^27]
 
-18
-19
-20
-21
+<sup>3</sup> *...*[^28]
 
-a.
+<sup>4</sup> La deuxième langue peut être choisie parmi les langues nationales suivantes: allemand, français et italien. Le SEFRI peut autoriser le choix de l’anglais.
 
-langues anciennes (latin ou grec);
+<sup>5</sup> La commission peut adapter la forme des épreuves aux exigences de la mention bilingue.
 
-b.
+<sup>6</sup> Elle peut introduire progressivement les disciplines proposées au choix des candidats.
 
-une langue moderne (une troisième langue nationale, l’anglais, l’espagnol ou
-le russe);
+<sup>7</sup> Elle définit les disciplines proposées et réglemente la procédure d’examen dans les directives.
 
-c.
+###### Art. 18 Genres d’épreuves
 
-physique et applications des mathématiques;
+<sup>1</sup> Les épreuves de langue première, de deuxième langue nationale, de troisième langue, de mathématiques et celles de l’option spécifique sont écrites et orales.
 
-d.
+<sup>2</sup> Dans les disciplines fondamentales, les épreuves de biologie, de chimie, de physique, d’histoire et de géographie sont écrites.[^29]
 
-biologie et chimie;
+<sup>3</sup> L’épreuve de l’option complémentaire est orale.
 
-e.
+<sup>4</sup> Les épreuves des arts visuels sont écrites et pratiques; elles se doublent d’un oral si cette discipline est choisie comme option spécifique. Les épreuves de musique comportent une interprétation et un oral; elles se doublent d’un écrit si la musique est choisie comme option spécifique.
 
-économie et droit;
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-RS 413.11
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
+<sup>5</sup> ...[^30]
 
-5
+###### Art. 19 Durée des épreuves, procédures et critères d’évaluation, instruments de travail
 
-413.12
+La durée des épreuves écrites et orales, les procédures et les critères d’évaluation ainsi que les instruments de travail et les ouvrages autorisés sont précisés dans les directives.
 
-Ecole moyenne
+###### Art. 20 Examen complet et examen partiel
 
-f.
+<sup>1</sup> L’examen peut, au choix du candidat, être présenté en une seule session (examen complet) ou réparti sur deux sessions (examens partiels).
 
-philosophie/pédagogie/psychologie;
+<sup>2</sup> Dans ce dernier cas, le candidat commence en se présentant au premier examen partiel.
 
-g.
+<sup>3</sup>
 
-arts visuels;
+Le premier examen partiel porte sur les disciplines fondamentales suivantes:
 
-h.
+- a. biologie;
+- b. chimie;
+- c. physique;
+- d. histoire;
+- e. géographie;
+- f. arts visuels ou musique.[^31]
 
-musique.
+<sup>4</sup>
 
-4 L’option complémentaire est choisie parmi les disciplines suivantes:
+Le deuxième examen partiel porte sur:
 
-a.
+- a.
+  les disciplines fondamentales suivantes:
+  - 1. langue première,
+  - 2. deuxième langue nationale,
+  - 3. troisième langue,
+  - 4. mathématiques;
+- b. l’option spécifique;
+- c. l’option complémentaire;
+- d. la présentation du travail de maturité.[^32]
 
-physique;
+<sup>5</sup> Les directives précisent l’ordre dans lequel les examens peuvent avoir lieu s’il y a répétition de l’examen complet ou des examens partiels (art. 10, al. 1, let. g).[^33]
 
-b.
+###### Art. 21 Notes, pondération des notes et total des points[^34]
 
-chimie;
+<sup>1</sup> Les prestations dans chacune des douze disciplines de maturité et dans le travail de maturité sont exprimées en notes entières et en demi-notes. La meilleure note est 6; la plus mauvaise est 1. Les notes en dessous de 4 sanctionnent des prestations insuffisantes.[^35]
 
-c.
+<sup>2</sup> Les notes des épreuves orales sont attribuées conjointement par l’expert et par l’examinateur. Dans les disciplines soumises à plusieurs types d’épreuves, la note finale est la moyenne, arrondie si nécessaire.
 
-biologie;
+<sup>3</sup>
 
-d.
+Le total des points est la somme des notes obtenues dans les douze disciplines et le travail de maturité. La pondération des notes est la suivante:
 
-applications des mathématiques;
+- a. les notes comptent simple dans les disciplines suivantes: biologie, chimie physique, histoire, géographie, arts visuels ou musique, option complémentaire et travail de maturité;
+- b. les notes comptent triple dans les disciplines suivantes: langue première et option spécifique;
+- c. la note compte triple dans la discipline fondamentale présentée à un niveau de compétence supérieur qui est choisie dans le groupe de disciplines défini à l’art. 14, al. 6; elle compte double dans les deux autres disciplines de ce groupe.[^36]
 
-e.
+###### Art. 22 Critères de réussite
 
-histoire;
+<sup>1</sup>
 
-f.
+L’examen est réussi si le candidat:
 
-géographie;
+- a. a obtenu un total de 105 points au moins; ou
+- b. a obtenu entre 84 et 104,5 points, pour autant qu’il n’ait pas de notes insuffisantes dans plus de quatre disciplines et que la somme des écarts de points par rapport à 4 dans ces disciplines soit inférieure ou égale à 7.[^37]
 
-g.
+<sup>2</sup>
 
-philosophie;
+L’examen n’est pas réussi si le candidat:
 
-h.
+- a. ne satisfait pas aux conditions fixées à l’al. 1 ci-dessus;
+- b. ne se présente pas aux examens sans donner à temps de raisons fondées;
+- c. s’est servi d’instruments de travail ou d’ouvrages non autorisés ou a commis une autre fraude;
+- d. laisse passer plus d’un an avant de poursuivre un examen commencé, à moins d’avoir obtenu une autorisation de la commission.
 
-économie et droit;
+###### Art. 23[^38] Sanctions
 
-i.
+<sup>1</sup> Dans le cas visé à l’art. 22, al. 2, let. c, le candidat est immédiatement exclu de la session.
 
-psychologie/pédagogie;
+<sup>2</sup> Dans les cas visés à l’art. 22, al. 2, let. b et c, l’examen est considéré comme non réussi et toutes les notes obtenues dans le cadre de cette session sont annulées.
 
-j.
+<sup>3</sup> Les mêmes sanctions sont appliquées immédiatement ou rétroactivement s’il y a plagiat dans la rédaction du travail de maturité.
 
-arts visuels;
+<sup>4</sup> Dans les cas particulièrement graves au sens de l’art. 22, al. 2, let. c, y compris les cas de plagiats, la commission peut prononcer l’exclusion du candidat pour une période limitée.
 
-k.
+<sup>5</sup> Les sanctions sont notifiées au candidat par le président de la session.
 
-musique;
+<sup>6</sup> Les dispositions du présent article sont expressément communiquées aux candidats avant le début des épreuves.
 
-l.
+###### Art. 24 Attribution du certificat
 
-sport;
+<sup>1</sup> L’examinateur et l’expert attestent chaque note par écrit.
 
-m. informatique.22
-5 Les combinaisons de disciplines doivent répondre aux règles suivantes:
+<sup>2</sup> Au terme du second examen partiel ou de l’examen complet, l’expert et le président de la session se réunissent pour ratifier les notes et déclarer si l’examen est réussi ou non.
 
-22
+<sup>3</sup> ...[^39]
 
-6
+###### Art. 25 Certificat de maturité et communication des notes
 
-a.
+<sup>1</sup>
 
-une même langue ne peut être choisie à la fois comme discipline fondamentale et comme option spécifique;
+Le candidat qui a réussi l’examen reçoit un certificat de maturité. Ce certificat comprend:
 
-b.
+- a. les nom, prénom, lieu d’origine (pour les étrangers, le pays) et date de naissance du titulaire;
+- b. les dates et le lieu de la session;
+- c.[^40] les notes obtenues dans les douze disciplines de maturité;
+- d.[^41] le titre et la note du travail de maturité;
+- e. la cas échéant, la mention «maturité bilingue» et la deuxième langue choisie;
+- f. les signatures des présidents de la commission et de la session;
+- g. la référence à la présente ordonnance.
 
-une même discipline ne peut être choisie à la fois comme option spécifique
-et comme option complémentaire; cela vaut aussi pour les options spécifiques regroupant plusieurs disciplines:
-1. la physique ou les applications des mathématiques ne peuvent être
-choisies comme option complémentaire si la discipline «physique et
-applications des mathématiques» est choisie comme option spécifique,
-2. la biologie ou la chimie ne peuvent être choisies comme option complémentaire si elles sont choisies comme option spécifique,
-3. la philosophie ou la psychologie/pédagogie ne peuvent être choisies
-comme option complémentaire si la discipline «philosophie/pédagogie/psychologie» est choisie comme option spécifique;
+<sup>2</sup> Les notes du premier examen partiel et celles des examens non réussis sont communiquées par écrit au candidat par le président de la commission.
 
-c.
+###### Art. 26[^42] Répétition de l’examen
 
-les arts visuels, la musique ou le sport ne peuvent être choisis comme option
-complémentaire si les arts visuels ou la musique sont choisis comme option
-spécifique;
+<sup>1</sup> Le candidat qui, après avoir présenté l’examen complet ou les deux examens partiels, a échoué à l’examen a droit à se présenter une seconde fois.[^43]
 
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
+<sup>2</sup>
 
-Examen suisse de maturité
+Le candidat qui se représente à l’examen peut changer:
 
-d.
+- a. d’option spécifique;
+- b. d’option complémentaire;
+- c. de discipline fondamentale dans la discipline «arts visuels ou musique»;
+- d. de discipline fondamentale présentée à un niveau de compétence supérieur.
 
-413.12
+<sup>3</sup> Le candidat qui se représente à l’examen doit repasser les épreuves de toutes les disciplines dans lesquelles il a obtenu une note inférieure à 4. Il doit également rédiger et présenter un nouveau travail de maturité s’il a obtenu une note inférieure à 4 la première fois qu’il s’est présenté. Les notes supérieures ou égales à 4 restent acquises pendant deux ans à compter de la clôture de l’examen auquel il s’est présenté la première fois; au-delà de ce délai, le candidat est tenu de repasser aussi les épreuves des disciplines dans lesquelles il avait obtenu ces notes et de présenter un nouveau travail de maturité.
 
-une des disciplines «arts visuels ou musique» ne peut être choisie à la fois
-comme discipline fondamentale et comme option complémentaire.23
+<sup>4</sup> Le candidat peut choisir de repasser l’examen dans les disciplines où il a obtenu une note de 4 ou de 4,5 et de présenter un nouveau travail de maturité s’il a obtenu une de ces deux notes.
 
-6 Le candidat doit présenter une discipline fondamentale à un niveau de compétence
+<sup>5</sup> S’il repasse un examen ou présente un nouveau travail de maturité, c’est la note obtenue au deuxième examen qui compte.
 
-supérieur. Il la choisit entre la deuxième langue nationale, la troisième langue et les
-mathématiques.
-7 Le candidat compose le profil de sa maturité en respectant les conditions ci-dessus
+<sup>6</sup> Le candidat doit acquitter les taxes d’inscription et les taxes d’examen dues pour les examens auxquels il se représente (art. 7).
 
-et en tenant compte des disciplines offertes par la commission. Les listes de disciplines offertes sont décrites dans les directives.
-Art. 15
+###### Art. 27 Dispositions d’exception
 
-Travail de maturité
+Si des circonstances particulières l’exigent (candidat souffrant d’un handicap, par exemple), la commission peut, sur demande dûment motivée, accorder des dérogations, pour autant que les objectifs définis à l’art. 8 soient respectés.
 
-1 Avant de s’inscrire à l’examen, le candidat doit avoir effectué personnellement un
+# Chapitre 3 Examens complémentaires
 
-travail autonome d’une certaine importance.
-2 Ce travail est évalué dans le cadre de l’examen par l’examinateur et par l’expert.
+###### Art. 28
 
-La note attribuée est prise en compte dans le total de points (art. 21) et dans les
-critères de réussite (art. 22).24
-3 Les objectifs, les critères et les procédures d’évaluation sont précisés dans les
+<sup>1</sup> La commission peut, dans le cadre de l’examen suisse de maturité, organiser des examens complémentaires à l’intention entre autres des détenteurs de maturités étrangères.[^44]
 
-directives.
-Art. 16
+<sup>2</sup> Le type et le nombre de disciplines à examiner sont déterminés par les organes compétents.
 
-Romanche
+# Chapitre 4 Procédure de recours
 
-1 Le candidat peut demander à ce que le romanche et la langue d’examen soient con-
+###### Art. 29[^45]
 
-sidérés, ensemble, comme langue première.
-2 Les deux disciplines font l’objet d’une épreuve écrite et d’une épreuve orale et
+La procédure de recours contre les décisions de la commission est régie par les dispositions générales de la procédure fédérale.
 
-déterminent à parts égales la note de la langue première.
-Art. 1725
+# Chapitre 5 Dispositions finales
 
-Maturité bilingue
+###### Art. 30 Abrogation du droit en vigueur
 
-1 Le candidat a la possibilité d’obtenir un certificat portant la mention «maturité
+L’ordonnance du 17 décembre 1973 sur les examens fédéraux de maturité[^46] est abrogée.
 
-bilingue» s’il présente dans une deuxième langue les épreuves de trois disciplines.
-2 Ces trois disciplines sont:
+###### Art. 31 Dispositions transitoires
 
-a.
+<sup>1</sup> Le droit en vigueur régit les examens de maturité jusqu’au 31 décembre 2011.[^47]
 
-la discipline fondamentale histoire;
+<sup>2</sup> Tout examen commencé dans les conditions définies par l’ancien droit peut être terminé aux conditions de ce droit au plus tard jusqu’à la fin de 2014.[^48]
 
-b.
+<sup>3</sup> La commission peut introduire progressivement les options spécifiques et les options complémentaires définies à l’art. 14, al. 3 et 4. Les directives fixent les disciplines qui peuvent être choisies.
 
-la discipline fondamentale géographie;
+###### Art. 32 Entrée en vigueur
 
-c.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2003.
 
-une des options complémentaires suivantes, au choix du candidat: biologie,
-philosophie ou économie et droit.26
-
-3 ...27
-23
-24
-25
-26
-27
-
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 363).
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Abrogé par le ch. I de l’O du 22 avril 2009, avec effet au 1er janv. 2012 (RO 2009 1749).
-
-7
-
-413.12
-
-Ecole moyenne
-
-4 La deuxième langue peut être choisie parmi les langues nationales suivantes: allemand, français et italien. Le Secrétariat d’Etat peut autoriser le choix de l’anglais.
-5 La commission peut adapter la forme des épreuves aux exigences de la mention
-
-bilingue.
-6 Elle peut introduire progressivement les disciplines proposées au choix des candi-
-
-dats.
-7 Elle définit les disciplines proposées et réglemente la procédure d’examen dans les
-
-directives.
-Art. 18
-
-Genres d’épreuves
-
-1 Les épreuves de langue première, de deuxième langue nationale, de troisième lan-
-
-gue, de mathématiques et celles de l’option spécifique sont écrites et orales.
-2 Dans les disciplines fondamentales, les épreuves de biologie, de chimie, de physi-
-
-que, d’histoire et de géographie sont écrites.28
-3 L’épreuve de l’option complémentaire est orale.
-4 Les épreuves des arts visuels sont écrites et pratiques; elles se doublent d’un oral si
-
-cette discipline est choisie comme option spécifique. Les épreuves de musique comportent une interprétation et un oral; elles se doublent d’un écrit si la musique est
-choisie comme option spécifique.
-5 ...29
-
-Art. 19
-
-Durée des épreuves, procédures et critères d’évaluation,
-instruments de travail
-
-La durée des épreuves écrites et orales, les procédures et les critères d’évaluation
-ainsi que les instruments de travail et les ouvrages autorisés sont précisés dans les
-directives.
-Art. 20
-
-Examen complet et examen partiel
-
-1 L’examen peut, au choix du candidat, être présenté en une seule session (examen
-
-complet) ou réparti sur deux sessions (examens partiels).
-2 Dans ce dernier cas, le candidat commence en se présentant au premier examen
-
-partiel.
-3 Le premier examen partiel porte sur les disciplines fondamentales suivantes:
-
-28
-29
-
-8
-
-a.
-
-biologie;
-
-b.
-
-chimie;
-
-c.
-
-physique;
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Abrogé par le ch. I de l’O du 22 avril 2009, avec effet au 1er janv. 2012 (RO 2009 1749).
-
-Examen suisse de maturité
-
-d.
-
-histoire;
-
-e.
-
-géographie;
-
-f.
-
-arts visuels ou musique.30
-
-413.12
-
-4 Le deuxième examen partiel porte sur:
-
-a.
-
-les disciplines fondamentales suivantes:
-1. langue première,
-2. deuxième langue nationale,
-3. troisième langue,
-4. mathématiques;
-
-b.
-
-l’option spécifique;
-
-c.
-
-l’option complémentaire;
-
-d.
-
-la présentation du travail de maturité.31
-
-5 Les directives précisent l’ordre dans lequel les examens peuvent avoir lieu s’il y a
-
-répétition de l’examen complet ou des examens partiels (art. 10, al. 1, let. g).32
-Art. 21
-
-Notes, pondération des notes et total des points33
-
-1 Les prestations dans chacune des douze disciplines de maturité et dans le travail de
-
-maturité sont exprimées en notes entières et en demi-notes. La meilleure note est 6;
-la plus mauvaise est 1. Les notes en dessous de 4 sanctionnent des prestations insuffisantes.34
-2 Les notes des épreuves orales sont attribuées conjointement par l’expert et par
-
-l’examinateur. Dans les disciplines soumises à plusieurs types d’épreuves, la note
-finale est la moyenne, arrondie si nécessaire.
-3 Le total des points est la somme des notes obtenues dans les douze disciplines et le
-
-travail de maturité. La pondération des notes est la suivante:
-
-30
-31
-32
-33
-34
-
-a.
-
-les notes comptent simple dans les disciplines suivantes: biologie, chimie
-physique, histoire, géographie, arts visuels ou musique, option complémentaire et travail de maturité;
-
-b.
-
-les notes comptent triple dans les disciplines suivantes: langue première et
-option spécifique;
-
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 363).
-Introduit par le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-
-9
-
-413.12
-c.
-
-Ecole moyenne
-
-la note compte triple dans la discipline fondamentale présentée à un niveau
-de compétence supérieur qui est choisie dans le groupe de disciplines défini
-à l’art. 14, al. 6; elle compte double dans les deux autres disciplines de ce
-groupe.35
-
-Art. 22
-
-Critères de réussite
-
-1 L’examen est réussi si le candidat:
-
-a.
-
-a obtenu un total de 105 points au moins; ou
-
-b.
-
-a obtenu entre 84 et 104,5 points, pour autant qu’il n’ait pas de notes insuffisantes dans plus de quatre disciplines et que la somme des écarts de points
-par rapport à 4 dans ces disciplines soit inférieure ou égale à 7.36
-
-2 L’examen n’est pas réussi si le candidat:
-
-a.
-
-ne satisfait pas aux conditions fixées à l’al. 1 ci-dessus;
-
-b.
-
-ne se présente pas aux examens sans donner à temps de raisons fondées;
-
-c.
-
-s’est servi d’instruments de travail ou d’ouvrages non autorisés ou a commis
-une autre fraude;
-
-d.
-
-laisse passer plus d’un an avant de poursuivre un examen commencé, à
-moins d’avoir obtenu une autorisation de la commission.
-
-Art. 2337
-
-Sanctions
-
-1 Dans le cas visé à l’art. 22, al. 2, let. c, le candidat est immédiatement exclu de la
-
-session.
-2 Dans les cas visés à l’art. 22, al. 2, let. b et c, l’examen est considéré comme non
-
-réussi et toutes les notes obtenues dans le cadre de cette session sont annulées.
-3 Les mêmes sanctions sont appliquées immédiatement ou rétroactivement s’il y a
-
-plagiat dans la rédaction du travail de maturité.
-4 Dans les cas particulièrement graves au sens de l’art. 22, al. 2, let. c, y compris les
-
-cas de plagiats, la commission peut prononcer l’exclusion du candidat pour une
-période limitée.
-5 Les sanctions sont notifiées au candidat par le président de la session.
-6 Les dispositions du présent article sont expressément communiquées aux candidats
-
-avant le début des épreuves.
-
-35
-36
-37
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6125).
-
-Examen suisse de maturité
-
-Art. 24
-
-413.12
-
-Attribution du certificat
-
-1 L’examinateur et l’expert attestent chaque note par écrit.
-2 Au terme du second examen partiel ou de l’examen complet, l’expert et le prési-
-
-dent de la session se réunissent pour ratifier les notes et déclarer si l’examen est
-réussi ou non.
-3 ...38
-
-Art. 25
-
-Certificat de maturité et communication des notes
-
-1 Le candidat qui a réussi l’examen reçoit un certificat de maturité. Ce certificat
-
-comprend:
-a.
-
-les nom, prénom, lieu d’origine (pour les étrangers, le pays) et date de naissance du titulaire;
-
-b.
-
-les dates et le lieu de la session;
-
-c.39 les notes obtenues dans les douze disciplines de maturité;
-d.40 le titre et la note du travail de maturité;
-e.
-
-la cas échéant, la mention «maturité bilingue» et la deuxième langue choisie;
-
-f.
-
-les signatures des présidents de la commission et de la session;
-
-g.
-
-la référence à la présente ordonnance.
-
-2 Les notes du premier examen partiel et celles des examens non réussis sont com-
-
-muniquées par écrit au candidat par le président de la commission.
-Art. 2641
-
-Répétition de l’examen
-
-1 Le candidat qui, après avoir présenté l’examen complet ou les deux examens
-
-partiels, a échoué à l’examen a droit à se présenter une seconde fois.42
-2 Le candidat qui se représente à l’examen peut changer:
-
-a.
-
-38
-39
-40
-41
-42
-
-d’option spécifique;
-
-b.
-
-d’option complémentaire;
-
-c.
-
-de discipline fondamentale dans la discipline «arts visuels ou musique»;
-
-d.
-
-de discipline fondamentale présentée à un niveau de compétence supérieur.
-
-Abrogé par le ch. I de l’O du 22 avril 2009, avec effet au 1er janv. 2012 (RO 2009 1749).
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6125).
-
-11
-
-413.12
-
-Ecole moyenne
-
-3 Le candidat qui se représente à l’examen doit repasser les épreuves de toutes les
-
-disciplines dans lesquelles il a obtenu une note inférieure à 4. Il doit également
-rédiger et présenter un nouveau travail de maturité s’il a obtenu une note inférieure à
-4 la première fois qu’il s’est présenté. Les notes supérieures ou égales à 4 restent
-acquises pendant deux ans à compter de la clôture de l’examen auquel il s’est présenté la première fois; au-delà de ce délai, le candidat est tenu de repasser aussi les
-épreuves des disciplines dans lesquelles il avait obtenu ces notes et de présenter un
-nouveau travail de maturité.
-4 Le candidat peut choisir de repasser l’examen dans les disciplines où il a obtenu
-
-une note de 4 ou de 4,5 et de présenter un nouveau travail de maturité s’il a obtenu
-une de ces deux notes.
-5 S’il repasse un examen ou présente un nouveau travail de maturité, c’est la note
-
-obtenue au deuxième examen qui compte.
-6 Le candidat doit acquitter les taxes d’inscription et les taxes d’examen dues pour
-
-les examens auxquels il se représente (art. 7).
-Art. 27
-
-Dispositions d’exception
-
-Si des circonstances particulières l’exigent (candidat souffrant d’un handicap, par
-exemple), la commission peut, sur demande dûment motivée, accorder des dérogations, pour autant que les objectifs définis à l’art. 8 soient respectés.
-
-Chapitre 3
-
-Examens complémentaires
-
-Art. 28
-1 La commission peut, dans le cadre de l’examen suisse de maturité, organiser des
-
-examens complémentaires à l’intention entre autres des détenteurs de maturités
-étrangères.43
-2 Le type et le nombre de disciplines à examiner sont déterminés par les organes
-
-compétents.
-
-Chapitre 4
-
-Procédure de recours
-
-Art. 2944
-La procédure de recours contre les décisions de la commission est régie par les
-dispositions générales de la procédure fédérale.
-
-43
-44
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Nouvelle teneur selon le ch. II 27 de l’O du 8 nov. 2006 (Révision totale de la procédure
-fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-
-Examen suisse de maturité
-
-Chapitre 5
-
-Dispositions finales
-
-Art. 30
-
-Abrogation du droit en vigueur
-
-413.12
-
-L’ordonnance du 17 décembre 1973 sur les examens fédéraux de maturité45 est
-abrogée.
-Art. 31
-
-Dispositions transitoires
-
-1 Le droit en vigueur régit les examens de maturité jusqu’au 31 décembre 2011.46
-2 Tout examen commencé dans les conditions définies par l’ancien droit peut être
-
-terminé aux conditions de ce droit au plus tard jusqu’à la fin de 2014.47
-3 La
-
-commission peut introduire progressivement les options spécifiques et les
-options complémentaires définies à l’art. 14, al. 3 et 4. Les directives fixent les disciplines qui peuvent être choisies.
-Art. 32
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2003.
-
-45
-46
-47
-
-[RO 1974 196 1050, 1982 2274, 1986 949, 1990 691]
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er janv. 2012
-(RO 2009 1749).
-
-13
-
-413.12
-
-14
-
-Ecole moyenne
+[^1]: RS 414.110
+[^2]: [RS 4 303; RO 2000 1891 ch. III 1, 2002 701 ch. I 3, 2006 2197 annexe ch. 88. RO 2007 4031 art. 61]. Voir actuellement la L du 23 juin 2006 sur les professions médicales (RS 811.11).
+[^3]: FF 1995 II 316
+[^4]: RS 413.11
+[^5]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^6]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^7]: www.sbfi.admin.ch Thèmes > Education générale > Maturité
+[^8]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 363).
+[^10]: Nouvelle teneur selon l’art. 11 al. 2 ch. 1 de l’O du 3 nov. 2010 sur les taxes et les indemnités pour l’examen suisse de maturité et les examens complémentaires, en vigueur depuis le 1er nov. 2011 (RO 2010 5787).
+[^11]: RS 172.044.13
+[^12]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^17]: Introduite par le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^18]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^20]: RS 413.11
+[^21]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 363).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^28]: Abrogé par le ch. I de l’O du 22 avr. 2009, avec effet au 1er janv. 2012 (RO 2009 1749).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^30]: Abrogé par le ch. I de l’O du 22 avr. 2009, avec effet au 1er janv. 2012 (RO 2009 1749).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 363).
+[^33]: Introduit par le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6125).
+[^39]: Abrogé par le ch. I de l’O du 22 avr. 2009, avec effet au 1er janv. 2012 (RO 2009 1749).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6125).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^45]: Nouvelle teneur selon le ch. II 27 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^46]: [RO 1974 196 1050, 1982 2274, 1986 949, 1990 691]
+[^47]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er janv. 2012 (RO 2009 1749).
