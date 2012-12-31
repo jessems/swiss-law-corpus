@@ -5,19 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/71"
 title: "Loi fédérale du 17 juin 2005 concernant des mesures en matière de lutte contre le travail au noir (Loi sur le travail au noir, LTN)"
 short: "LTN"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/71/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-71-20080101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/71/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-71-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
 concernant des mesures en matière de lutte
-contre le travail au noir∗
+contre le travail au noir
 
 822.41
 
 (Loi sur le travail au noir, LTN)
-du 17 juin 2005 (Etat le 1er janvier 2008)
+du 17 juin 2005 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 110, al. 1, let. a, b et d, de la Constitution1,
@@ -59,7 +59,7 @@ le décompte des salaires est effectué selon la procédure simplifiée pour
 l’ensemble du personnel.
 
 RO 2007 359
-∗
+
 Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 1
 RS 101
@@ -261,19 +261,21 @@ doivent être annoncés.
 
 ainsi que les autorités cantonales ou fédérales et les organisations privées chargées
 de l’application de la législation relative aux assurances sociales communiquent les
-résultats de leurs contrôles aux autorités compétentes en matière d’asile et de droit
-des étrangers aux conditions suivantes:
-
 6
 
 4
 
-RS 641.20
+[RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545
+annexe ch. 2, 2006 2197 annexe ch. 52 2673 3243 5379 annexe ch. II 5,
+2007 1411 annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110].
+Voir actuellement: la LF du 12 juin 2009 (RS 641.20).
 
 Loi sur le travail au noir
 
 822.41
 
+résultats de leurs contrôles aux autorités compétentes en matière d’asile et de droit
+des étrangers aux conditions suivantes:
 a.
 
 la personne concernée a perçu un revenu provenant d’une activité lucrative
@@ -334,10 +336,9 @@ de manière appropriée, pour cinq ans au plus, les aides financières qui sont 
 
 force d’exclusion des marchés publics ou de diminution des aides financières. Cette
 liste est accessible au public.
-
 7
 
-Introduite par le ch. 7 de l'annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur
+Introduite par le ch. 7 de l’annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur
 depuis le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
 
 5
@@ -401,22 +402,25 @@ cantons.
 
 vieillesse et survivants, au fonds de l’assurance-chômage, à la Caisse nationale
 suisse d’assurance en cas d’accidents et à la caisse supplétive au sens de la loi fédérale du 20 mars 1981 sur l’assurance-accidents10 une partie des frais qu’elle est
-appelée à prendre en charge. Le Conseil fédéral règle la part qui peut faire l’objet de
-cette répercussion. La contribution du fonds de compensation de l’assurance8
+8
 9
+
 10
 
 6
 
 RS 220
-RS 272
+[RO 2000 2355, 2004 2617 annexe ch. 3, 2005 5685 annexe ch. 14, 2006 5379 annexe ch.
+II 2. RO 2010 1739 annexe 1 ch. I]. Voir actuellement le code de procédure civile du
+19 déc. 2008 (RS 272).
 RS 832.20
 
 Loi sur le travail au noir
 
 822.41
 
-vieillesse et survivants est financée au moyen des suppléments perçus en vertu de
+appelée à prendre en charge. Le Conseil fédéral règle la part qui peut faire l’objet de
+cette répercussion. La contribution du fonds de compensation de l’assurancevieillesse et survivants est financée au moyen des suppléments perçus en vertu de
 l’art. 14bis de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants11.
 
 Section 11
@@ -502,10 +506,10 @@ Evaluation
 Art. 20
 1 Le Conseil fédéral veille à ce que les mesures fondées sur la présente loi fassent
 l’objet d’une évaluation.
-2 Le Département fédéral de l’économie présente un rapport au Conseil fédéral
+2 Le Département fédéral de l’économie, de la formation et de la recherche14 présen-
 
-lorsque l’évaluation est terminée, mais au plus tard cinq ans après l’entrée en
-vigueur de la présente loi, et lui soumet des propositions.
+te un rapport au Conseil fédéral lorsque l’évaluation est terminée, mais au plus tard
+cinq ans après l’entrée en vigueur de la présente loi, et lui soumet des propositions.
 
 Section 13
 
@@ -523,15 +527,18 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200814
+Date de l’entrée en vigueur: 1er janvier 200815
 
 13
 14
+15
 
 8
 
 RS 311.0
-ACF du 6 sept. 2006 (RO 2007 367).
+Nouvelle expression selon le ch. I 19 de l’O du 15 juin 2012 (Réorganisation des
+départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
+ACF du 6 sept. 2006
 
 Loi sur le travail au noir
 
@@ -540,102 +547,16 @@ Annexe
 (art. 21)
 
 Modification du droit en vigueur
-Les lois mentionnées ci-après sont modifiées comme suit:
+...16
 
-1. Loi fédérale du 26 mars 1931 sur le séjour et l’établissement
-des étrangers15
-Art. 22c, al. 4
-...
-
-2. Loi du 26 juin 1998 sur l’asile16
-Art. 96, al. 2
-...
-
-3. Loi fédérale du 11 avril 1889 sur la poursuite pour dettes
-et la faillite17
-Art. 80, al. 2, ch. 4
-...
-
-4. Loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct18
-Art. 37a
-...
-Art. 83, al. 1, 2e phrase
-...
-
-15
 16
-17
-18
 
-RS 142.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 142.31. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 281.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 642.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+Les mod. peuvent être consultées au RO 2007 359.
 
 9
 
 822.41
 
-Protection des travailleurs
-
-5. Loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts
-directs des cantons et des communes19
-Art. 11, al. 4
-...
-Art. 32, al. 1
-...
-
-6. Loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et
-survivants20
-Art. 5, al. 5
-Abrogé
-Art. 14, al. 5
-...
-Art. 14bis
-...
-Art. 50a, al. 2
-...
-Art. 69, al. 2bis
-...
-Art. 93
-...
-
-19
-20
-
 10
-
-RS 642.14. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 831.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Loi sur le travail au noir
-
-822.41
-
-7. Loi fédérale du 20 mars 1981 sur l’assurance-accidents21
-Art. 73, al. 2bis
-...
-Art. 95, al. 1bis
-...
-Art 97, al. 1bis
-...
-
-8. Loi du 25 juin 1982 sur l’assurance-chômage22
-Art. 6
-...
-Art. 97a, al. 2
-...
-
-21
-22
-
-RS 832.20. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 837.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-11
-
-822.41
-
-12
 
 Protection des travailleurs
