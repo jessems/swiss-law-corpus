@@ -4,27 +4,27 @@ sr: "824.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/239"
 title: "Ordinanza del DEFR del 15 aprile 2004 sulle prestazioni in denaro a favore delle persone che prestano servizio civile"
 lang: "it"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20110201-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza del DFE
+Ordinanza del DEFR
 sulle prestazioni in denaro a favore
 delle persone che prestano servizio civile
 
 824.11
 
-del 15 aprile 2004 (Stato 1° febbraio 2011)
+del 15 aprile 2004 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’economia,
-visto l’articolo 65 capoverso 1 dell’ordinanza dell’11 settembre 19961 sul servizio
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
+visto l’articolo 65 capoverso 1 dell’ordinanza dell’11 settembre 19962 sul servizio
 civile (OSCi),
 ordina:
 Art. 1
 
 Importo per le piccole spese personali
-(art. 29 cpv. 1 lett. a LSC2)
+(art. 29 cpv. 1 lett. a LSC3)
 
 L’istituto d’impiego versa per ogni giorno computabile un importo di 5 franchi per
 le piccole spese alla persona che presta servizio.
@@ -36,7 +36,7 @@ Abiti e scarpe da lavoro speciali necessari
 Se l’impiego richiede abiti e scarpe da lavoro speciali, l’istituto d’impiego versa alla
 persona che presta servizio un’indennità di 60 franchi per 26 giorni di servizio
 computabili, ma al massimo 240 franchi per impiego.
-Art. 33
+Art. 34
 
 Vitto
 (art. 29 cpv. 1 lett. c e 2 LSC)
@@ -63,20 +63,23 @@ per la colazione del primo giorno e per la cena dell’ultimo giorno di servizio
 
 servizio civile, i costi del pranzo sono a carico di quest’ultimo. Per questi giorni esso
 non versa alla persona che presta servizio civile altre indennità per il vitto.
-
 RU 2004 2083
 1
-RS 824.01
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 2
-LF del 6 ott. 1995 sul servizio civile (RS 824.0).
+RS 824.01
 3
-Nuovo testo giusta il n. I dell’O del DFE del 14 dic. 2010, in vigore dal 1° feb. 2011
+LF del 6 ott. 1995 sul servizio civile, in vigore dal 1° ott. 1996 (RS 824.0).
+4
+Nuovo testo giusta il n. I dell’O del DEFR del 14 dic. 2010, in vigore dal 1° feb. 2011
 (RU 2011 159).
 
 1
 
 824.11
-Art. 44
+Art. 45
 
 Prestazione di lavoro di pubblico interesse
 
@@ -97,8 +100,8 @@ d’impiego rimborsa le spese in proporzione al costo dell’abbonamento (costo 
 2 Se la persona che presta servizio civile deve assolutamente utilizzare il proprio
 
 veicolo privato per spostarsi, l’istituto d’impiego le versa un’indennità chilometrica
-di 65 centesimi.5
-Art. 66
+di 65 centesimi.6
+Art. 67
 
 Importi relativi agli impieghi all’estero
 (art. 29 cpv. 1 lett. f LSC, art. 65 e 68 OSCi)
@@ -125,26 +128,27 @@ Art. 7
 
 Diritto vigente: abrogazione
 
-L’ordinanza del DFE del 15 luglio 19927 sull’esecuzione della prestazione di lavoro
-degli obiettori di coscienza (OPL-DFE) è abrogata.
+L’ordinanza del DEFR del 15 luglio 19928 sull’esecuzione della prestazione di
+lavoro degli obiettori di coscienza è abrogata.
 
-4
 5
 6
 7
+8
 
 2
 
-Nuovo testo giusta il n. I dell’O del DFE del 14 dic. 2010, in vigore dal 1° feb. 2011
+Nuovo testo giusta il n. I dell’O del DEFR del 14 dic. 2010, in vigore dal 1° feb. 2011
 (RU 2011 159).
-Nuovo testo giusta il n. I dell’O del DFE del 6 mar. 2009, in vigore dal 1° apr. 2010
+Nuovo testo giusta il n. I dell’O del DEFR del 6 mar. 2009, in vigore dal 1° apr. 2010
 (RU 2009 1127).
-Nuovo testo giusta il n. I dell’O del DFE del 2 ago. 2007 (RU 2007 3783).
+Nuovo testo giusta il n. I dell’O del DEFR del 2 ago. 2007, in vigore dal 1° set. 2007
+(RU 2007 3783).
 [RU 1992 1537]
 
 Prestazioni in denaro a favore delle persone che prestano servizio civile
 
-Art. 7a8
+Art. 7a9
 
 824.11
 
@@ -159,9 +163,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2004.
 
-8
+9
 
-Introdotto dal n. I dell’O del DFE del 14 dic. 2010, in vigore dal 1° feb. 2011
+Introdotto dal n. I dell’O del DEFR del 14 dic. 2010, in vigore dal 1° feb. 2011
 (RU 2011 159).
 
 3
