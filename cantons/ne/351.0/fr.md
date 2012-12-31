@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "351.0"
 title: "Loi sur l’exécution des peines privatives de liberté et des mesures pour les personnes adultes"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63303/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/63304/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12064"
 format: "pdf"
 ---
@@ -19,12 +19,11 @@ sur l’exécution des peines privatives de liberté
 et des mesures pour les personnes adultes (LPMPA)
 
 Etat au
-er
-1 janvier 2011
+1er janvier 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le code pénal (CP), du 21 décembre 19371);
-vu le code de procédure pénale suisse (CPP), du 5 octobre 20072);
+vu le code de procédure pénale suisse (CPP), du 5 octobre 2007 2);
 sur la proposition du Conseil d'Etat, du 31 août 2009,
 décrète:
 
@@ -1468,12 +1467,7 @@ L’établissement doit respecter les directives anticipées qui lui ont été r
 
 Traitement forcé
 
-Art. 92 1Le traitement forcé est autorisé uniquement si la personne détenue a
-refusé des mesures volontaires ou que ces dernières font défaut.
-2
-
-Les dispositions concernant le traitement forcé de la loi cantonale de santé
-(LS), du 6 février 19955), s’appliquent à la personne détenue.
+Art. 925)
 
 CHAPITRE 10
 Discipline
@@ -1521,14 +1515,6 @@ frauduleuses d’objets interdits tels que des armes, des documents, des
 appareils de communication ou de l’argent liquide;
 i) l’introduction, la possession, la consommation et le commerce d’alcool ou
 de stupéfiants et de produits semblables ainsi que l’abus de médicaments.
-
-5)
-
-RSN 800.1
-
-19
-
-351.0
 3
 
 La tentative, la complicité et l’instigation à commettre des infractions
@@ -1537,6 +1523,16 @@ disciplinaires sont également sanctionnées.
 
 La poursuite pénale est réservée.
 
+5)
+
+er
+
+Abrogé par L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier
+2013
+
+19
+
+351.0
 Sanctions
 disciplinaires
 
@@ -1617,14 +1613,15 @@ condamné aux frais d’exécution au sens de l’article 380 CP.
 
 Les frais d’exécution sont compensables avec la rémunération de la personne
 détenue.
-20
-
-351.0
 Prise en charge
 par la commune
 
+20
+
 Art. 99 Sous réserve de dispositions contraires d’un concordat, le paiement
 des frais d’internement, de traitement ou d’hospitalisation des irresponsables
+
+351.0
 ou des délinquants à responsabilité restreinte, d’exécution de mesures de
 sûreté, des mesures curatives ou éducatives prononcées contre les enfants et
 des adolescents, incombe à la commune chargée de l’assistance, lorsque ni
@@ -1673,7 +1670,7 @@ Tribunal cantonal, conformément à la LPJA.
 
 En matière d’exécution des jugements, les décisions des autorités judiciaires
 peuvent faire l’objet d’un recours devant le Tribunal cantonal. Les articles 393,
-alinéa 2, 396 et 397 CPP sont applicables par analogie.
+alinéa 2; 396 et 397 CPP sont applicables par analogie.
 3
 
 Le Ministère public a qualité pour recourir.
@@ -1694,10 +1691,6 @@ peuvent être portées, dans un délai de trois jours, devant le département.
 
 Les décisions du département peuvent faire l'objet d'un recours au Tribunal
 cantonal, le président de la cour concernée statuant seul.
-
-21
-
-351.0
 3
 
 Le recours disciplinaire n’a pas d’effet suspensif.
@@ -1706,6 +1699,9 @@ Le recours disciplinaire n’a pas d’effet suspensif.
 
 Au surplus, la LPJA est applicable.
 
+21
+
+351.0
 Frais
 
 Art. 105 1Lorsque la décision administrative est prise dans le cours ordinaire
@@ -1717,11 +1713,9 @@ Dans tous les autres cas, les frais sont mis à la charge du condamné.
 
 CHAPITRE 13
 Disposition finale
-La loi sur l’exécution des peines privatives de liberté et des mesures
-pour les personnes adultes (LPMA)6), du 3 octobre 2007, est abrogée.
-
-Abrogation du droit Art. 106
+Abrogation du droit Art. 106 La loi sur l’exécution des peines privatives de liberté et des mesures
 en vigueur
+pour les personnes adultes (LPMA)6), du 3 octobre 2007, est abrogée.
 
 Entrée en vigueur: 1er janvier 20117).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
