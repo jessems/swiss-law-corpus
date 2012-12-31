@@ -4,23 +4,23 @@ sr: "916.151.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/789"
 title: "Ordonnance du DEFR du 2 novembre 2006 sur la production et la mise en circulation de matériel de multiplication de la vigne (Ordonnance du DEFR sur les plants de vigne)"
 lang: "fr"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/789/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-789-20120701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/789/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-789-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance du DFE
+Ordonnance du DEFR
 sur la production et la mise en circulation
 de matériel de multiplication de la vigne
 
 916.151.3
 
-(Ordonnance du DFE sur les plants de vigne)
-du 2 novembre 2006 (Etat le 1er juillet 2012)
+(Ordonnance du DEFR sur les plants de vigne)
+du 2 novembre 2006 (Etat le 1er janvier 2013)
 
-Le Département fédéral de l’économie,
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
 vu les art. 9, al. 1 et 2, 11, al. 2, 12, al. 3, 13, 14, al. 2, 15, 17, al. 6, 20 et 21, al. 1,
-de l’ordonnance du 7 décembre 1998 sur le matériel de multiplication1,2
+de l’ordonnance du 7 décembre 1998 sur le matériel de multiplication2,3
 arrête:
 
 Section 1
@@ -53,6 +53,24 @@ Matériel de multiplication
 1 Par matériel de multiplication, on entend des parties de plants de vigne et des
 
 plants.
+
+RO 2006 5193
+1
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+2
+RS 916.151
+3
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3441).
+
+1
+
+916.151.3
+
+Agriculture
+
 2 Par partie de vigne, on entend:
 
 a.
@@ -62,19 +80,6 @@ les sarments: rameaux d’un an;
 b.
 
 les rameaux herbacés: rameaux non aoûtés;
-
-RO 2006 5193
-1
-RS 916.151
-2
-Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3441).
-
-1
-
-916.151.3
-
-Agriculture
 
 c.
 
@@ -106,15 +111,15 @@ assemblées entre elles par le greffage, dont la partie souterraine est racinée
 
 Art. 4
 
-Culture, vigne-mère, pépinière3
+Culture, vigne-mère, pépinière4
 
 1 Par culture, on entend une parcelle de multiplication, y compris le matériel de
 
 multiplication qui y croît.
 2 Par vigne-mère, on entend une culture de vignes destinée à la production de parties
 
-de vigne.4
-3 Par pépinière, on entend une culture de vignes destinée à la production de plants.5
+de vigne.5
+3 Par pépinière, on entend une culture de vignes destinée à la production de plants.6
 
 Art. 5
 
@@ -129,13 +134,25 @@ Matériel de multiplication certifié au sens large (s.l.)
 1 Par matériel de multiplication certifié (s.l.), on entend le matériel initial, le matériel
 
 de base et le matériel certifié.
-2 Par matériel initial, on entend le matériel de multiplication:
 
-3
 4
 5
+6
 
 2
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3441).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3441).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3441).
+
+916.151.3
+
+Plants de vigne
+
+2 Par matériel initial, on entend le matériel de multiplication:
 
 a.
 
@@ -145,17 +162,6 @@ conservatoire;
 b.
 
 produit par un organisme officiel selon des méthodes généralement reconnues en vue du maintien de l’identité de la variété et, le cas échéant, du clone, ainsi qu’en vue de la prévention des maladies;
-
-Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3441).
-Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3441).
-Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3441).
-
-916.151.3
-
-Plants de vigne
 
 c.
 
@@ -186,7 +192,7 @@ destiné à la production de matériel certifié;
 
 d.
 
-répondant aux conditions fixées aux annexes 1 et 2 pour le matériel de base,
+répondant aux conditions fixées aux annexes 1 et 2 pour le matériel de base;
 et
 
 e.
@@ -231,13 +237,11 @@ destiné:
 
 c.
 
-répondant aux conditions fixées aux annexes 1 et 2 pour le matériel standard,
-et
+répondant aux conditions fixées aux annexes 1 et 2 pour le matériel standard; et
 
 d.
 
 produit selon les règles de la présente ordonnance.
-
 3
 
 916.151.3
@@ -255,9 +259,9 @@ Principe
 1 L’Office fédéral de l’agriculture (OFAG) publie la liste des variétés dont le maté-
 
 riel est admis à la certification et de celles dont le matériel est admis à la production
-de matériel standard (liste des variétés).6
+de matériel standard (liste des variétés).7
 2 Les clones admis à la certification figurent dans la liste sous la variété concernée.
-3 L’OFAG7 tient, pour toutes les variétés mentionnées dans la liste des variétés, une
+3 L’OFAG8 tient, pour toutes les variétés mentionnées dans la liste des variétés, une
 
 liste des principales caractéristiques morphologiques et physiologiques distinctives.
 4 S’il est connu que le matériel de multiplication d’une variété est en circulation dans
@@ -265,8 +269,8 @@ liste des principales caractéristiques morphologiques et physiologiques distinc
 un autre pays sous une autre dénomination, celle-ci est ajoutée à la liste des variétés.
 5 La dénomination utilisée pour une variété doit répondre aux conditions fixées à
 
-l’art. 12 de la loi du 20 mars 1975 sur la protection des obtentions végétales8. Les
-variétés non protégées à l’entrée en vigueur de la présente ordonnance sont désignées par la dénomination indiquée dans la liste des variétés.9
+l’art. 12 de la loi du 20 mars 1975 sur la protection des obtentions végétales9. Les
+variétés non protégées à l’entrée en vigueur de la présente ordonnance sont désignées par la dénomination indiquée dans la liste des variétés.10
 Art. 9
 
 Conditions d’enregistrement
@@ -281,7 +285,7 @@ et si une description officielle existe à son sujet;
 b.
 
 si la sélection conservatrice a lieu sous la responsabilité du sélectionneur ou
-de son représentant, et
+de son représentant; et
 
 c.
 
@@ -299,20 +303,20 @@ sont reconnues comme équivalentes.
 
 production de matériel standard:
 
-6
 7
 8
 9
+10
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3441).
-Nouvelle expression selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3441). Il est tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3441).
+Nouvelle expression selon le ch. I de l’O du DEFR du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3441). Il est tenu compte de cette mod. dans tout le texte.
 RS 232.16
-Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3441).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3441).
 
 916.151.3
 
@@ -330,7 +334,7 @@ de son représentant.
 
 5 L’examen des variétés quant à leur distinction, leur stabilité et leur homogénéité
 
-est effectué selon les dispositions de la directive 2004/29/CE de la Commission10.
+est effectué selon les dispositions de la directive 2004/29/CE de la Commission11.
 Pour les variétés déjà mises en circulation avant le 31 décembre 1971, la description
 officielle est celle qui figure dans les publications ampélographiques officielles.
 6 Une variété dont la description officielle est en préparation peut être enregistrée
@@ -355,23 +359,23 @@ Demande d’enregistrement
 1 Les demandes d’enregistrement dans la liste des variétés doivent être envoyées à
 
 l’OFAG par l’obtenteur ou son représentant. Les requérants qui n’ont ni domicile ni
-siège social en Suisse doivent avoir un mandataire établi en Suisse.11
+siège social en Suisse doivent avoir un mandataire établi en Suisse.12
 2 Les requérants doivent fournir un dossier conforme aux instructions de l’OFAG.
 3 A la demande d’un groupe de producteurs ou d’une association professionnelle,
 
 l’OFAG peut enregistrer une variété dans la liste, si celle-ci comporte un intérêt
 particulier pour la viticulture et n’est pas protégée par la loi du 20 mars 1975 sur la
-protection des variétés12.
+protection des variétés13.
 Art. 12
 
 Radiation de la liste
 
 Une variété ou un clone peuvent être radiés de la liste:
 
-10
-
 11
+
 12
+13
 
 a.
 
@@ -385,8 +389,8 @@ d’enregistrement ou de la procédure d’enregistrement;
 Directive 2004/29/CE de la Commission du 4 mars 2004 concernant la fixation des
 caractères et des conditions minimales pour l’examen des variétés de vigne, JO de
 l’Union européenne, L 71 du 10.3.2004, p. 22.
-Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3441).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3441).
 RS 232.16
 
 5
@@ -408,7 +412,7 @@ ou l’environnement;
 e.
 
 si les conditions sont réunies pour que les mesures de précaution prévues à
-l’art. 148a, al. 1, de la loi du 29 avril 1998 sur l'agriculture13 soient appliquées.
+l’art. 148a, al. 1, de la loi du 29 avril 1998 sur l'agriculture14 soient appliquées.
 
 Section 4
 
@@ -418,9 +422,9 @@ Art. 13
 
 Certification de lots de matériel
 
-1 Un lot de matériel est certifié (s.l.) par l’OFAG14:
+1 Un lot de matériel est certifié (s.l.) par l’OFAG15:
 
-a.15 si la variété concernée et, le cas échéant, son clone figurent dans la liste des
+a.16 si la variété concernée et, le cas échéant, son clone figurent dans la liste des
 variétés ou dans une autre liste officielle reconnue et qu’ ils y sont reconnus
 certifiables;
 b.
@@ -456,9 +460,9 @@ agréé.
 
 qui:
 
-13
 14
 15
+16
 
 6
 
@@ -472,10 +476,10 @@ b.
 garantissent le maintien de la variété ou du clone par sélection conservatrice.
 
 RS 910.1
-Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3441).
-Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3441).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3441).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3441).
 
 916.151.3
 
@@ -504,7 +508,7 @@ Production de matériel standard
 
 Art. 16
 Ne peut être produit comme matériel standard que du matériel de multiplication:
-a.16 issu d’une variété qui figure dans la liste des variétés ou dans une autre liste
+a.17 issu d’une variété qui figure dans la liste des variétés ou dans une autre liste
 officielle reconnue;
 b.
 
@@ -534,20 +538,20 @@ ci délivre l’agrément et attribue un numéro à chaque producteur.
 dard, un agrément spécifique est requis. Les producteurs qui, au moment de l’entrée
 en vigueur de la présente ordonnance, sont déjà agréés dans le cadre du passeport
 phytosanitaire sont considérés comme des producteurs de matériel standard agréés.
-Art. 1817
+Art. 1818
 
 Obligations des producteurs
 
 1 Les producteurs agréés doivent s’assurer que le matériel de multiplication qu’ils
 
 mettent en circulation réponde aux prescriptions de la présente ordonnance.
-16
 17
+18
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3441).
-Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3441).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3441).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3441).
 
 7
 
@@ -565,7 +569,7 @@ Annulation de l’agrément
 
 L’OFAG peut annuler, partiellement ou totalement, l’agrément d’un producteur s’il
 constate que:
-a.18 les cultures et la documentation qui s’y rapporte ne répondent pas aux prescriptions de la présente ordonnance;
+a.19 les cultures et la documentation qui s’y rapporte ne répondent pas aux prescriptions de la présente ordonnance;
 b.
 
 la qualité du matériel de multiplication mis en circulation ne satisfait pas aux
@@ -612,13 +616,13 @@ exigences définies à l’annexe 4.
 7 La couleur des étiquettes est:
 
 a.
-18
+19
 
 8
 
 blanche avec une bande diagonale violette pour le matériel initial;
-Nouvelle teneur selon le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3441).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3441).
 
 916.151.3
 
@@ -669,7 +673,7 @@ matériel standard, pour autant qu’il ne soit pas destiné à servir de porteg
 
 1bis Le matériel de multiplication comportant une indication de clone ne peut être
 mis en circulation que s’il est reconnu comme matériel initial, matériel de base ou
-matériel certifié.19
+matériel certifié.20
 2 Lorsque la qualité phytosanitaire du matériel de multiplication l’exige, l’OFAG
 
 peut ordonner qu’il soit traité au moyen de produits phytosanitaires ou d’un autre
@@ -697,9 +701,9 @@ de multiplication produit par multiplication in vitro.
 5 L’OFAG peut autoriser, en dérogation de l’art. 21, la mise en circulation de petites
 
 quantités destinées à des utilisateurs finaux; il fixe les exigences requises.
-19
+20
 
-Introduit par le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le 1er juillet 2012
+Introduit par le ch. I de l’O du DEFR du 23 mai 2012, en vigueur depuis le 1er juil. 2012
 (RO 2012 3441).
 
 9
@@ -708,9 +712,9 @@ Introduit par le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le 1er 
 
 Agriculture
 
-Art. 2320
+Art. 2321
 
-Section 8a21 Procédure d’opposition
+Section 8a22 Procédure d’opposition
 Art. 23a
 Toute décision prise en vertu de la présente ordonnance peut faire l’objet d’un
 recours dans les dix jours auprès de l’OFAG.
@@ -724,32 +728,31 @@ Art. 24
 Exécution
 
 L’OFAG est chargé de l’exécution de la présente ordonnance.
-Art. 2522
-
+Art. 2523
 Art. 26
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
-20
 21
 22
+23
 
 10
 
-Abrogé par le ch. I de l’O du DFE du 23 mai 2012, avec effet au 1er juillet 2012
+Abrogé par le ch. I de l’O du DEFR du 23 mai 2012, avec effet au 1er juil. 2012
 (RO 2012 3441).
-Introduite par le ch. I de l’O du DFE du 23 mai 2012, en vigueur depuis le 1er juillet 2012
+Introduite par le ch. I de l’O du DEFR du 23 mai 2012, en vigueur depuis le 1er juil. 2012
 (RO 2012 3441).
-Abrogé par le ch. I de l’O du DFE du 23 mai 2012, avec effet au 1er juillet 2012
+Abrogé par le ch. I de l’O du DEFR du 23 mai 2012, avec effet au 1er juil. 2012
 (RO 2012 3441).
 
 916.151.3
 
 Plants de vigne
 
-Annexe 123
+Annexe 124
 (art. 6, 7, 14, 16 et 18)
 
 Exigences relatives à la culture
@@ -802,10 +805,10 @@ l’état de développement de la culture doivent permettre des contrôles suffi
 l’identité et de la pureté variétales et, le cas échéant, clonales, ainsi que de l’état
 sanitaire.
 
-23
+24
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du DFE du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3441).
+Nouvelle teneur selon le ch. II al. 1 de l’O du DEFR du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3441).
 
 11
 
@@ -853,14 +856,14 @@ leafroll-associated virus 3 (GLRaV-3);
 Grapevine fleck virus (GFkV, seulement pour les porte-greffes).
 
 Le régime des contrôles destiné à apporter la preuve de l’absence de contamination
-par la jaunisse de la vigne, est fixé lors de l’établissement du passeport phytosanitaire visé à l’art. 34 de l’ordonnance du 27 octobre 2010 sur la protection des végétaux24. Pour les autres organismes nuisibles, les contrôles sont effectués aux intervalles indiqués ci-dessous et selon la procédure établie par l’OFAG. Les plantes
+par la jaunisse de la vigne, est fixé lors de l’établissement du passeport phytosanitaire visé à l’art. 34 de l’ordonnance du 27 octobre 2010 sur la protection des végétaux25. Pour les autres organismes nuisibles, les contrôles sont effectués aux intervalles indiqués ci-dessous et selon la procédure établie par l’OFAG. Les plantes
 contaminées par les organismes nuisibles indiqués ci-dessus doivent être éliminées
 de la multiplication. Les causes des pieds manquants doivent être consignées dans le
 dossier où sont enregistrées les données concernant les vignes-mères, qu’elles soient
 imputables à la présence des organismes nuisibles indiqués ci-dessus ou à d’autres
 facteurs.
 
-24
+25
 
 12
 
@@ -1003,7 +1006,7 @@ court-noué et de la maladie de l’enroulement de la vigne.
 
 Plants de vigne
 
-Annexe 225
+Annexe 226
 (art. 6, 7, 15, 16 et 25)
 
 Exigences relatives au matériel de multiplication
@@ -1048,10 +1051,10 @@ multiplication sont classés dans cette catégorie. Les greffés-soudés issus d
 combinaison de différentes catégories de matériel de multiplication sont classés dans
 la catégorie inférieure des éléments qui la composent.
 
-25
+26
 
-Mise à jour selon le ch. II al. 2 de l’O du DFE du 23 mai 2012, en vigueur depuis le 1er
-juillet 2012 (RO 2012 3441).
+Mise à jour selon le ch. II al. 2 de l’O du DEFR du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3441).
 
 15
 
@@ -1209,7 +1212,7 @@ Plants de vigne
 
 916.151.3
 Annexe 4
-(art. 21)26
+(art. 21)27
 
 Exigences relatives à l’étiquetage
 A. L’étiquette doit comporter les indications suivantes:
@@ -1286,10 +1289,10 @@ b.
 une seule unité:
 les indications suivantes mentionnées à la partie A ne sont pas requises:
 
-26
+27
 
-Mise à jour selon le ch. II al. 2 de l’O du DFE du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3441).
+Mise à jour selon le ch. II al. 2 de l’O du DEFR du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3441).
 
 19
 
