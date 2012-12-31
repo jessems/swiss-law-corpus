@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/441"
 title: "Loi fédérale du 22 juin 2001 sur les documents d'identité des ressortissants suisses (Loi sur les documents d'identité, LDI)"
 short: "LDI"
 lang: "fr"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20120301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-441-20120301-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-441-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les documents d’identité des ressortissants suisses
 143.1
 
 (Loi sur les documents d’identité, LDI)
-du 22 juin 2001 (Etat le 1er mars 2012)
+du 22 juin 2001 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 38, al. 1, de la Constitution1,
@@ -125,11 +125,12 @@ al. 1, 3, 4 et 5, peuvent également être enregistrées dans la puce.6
 les données qui doivent y être enregistrées.7 Il garantit la possibilité au requérant de
 demander une carte d’identité sans puce.8
 2quater Ces documents peuvent en outre contenir une identité électronique utilisable à
-des fins d’authentification, de signature et de cryptage.9
+des fins d’authentification, de signature et de cryptage. 9
 3 La validité du document peut être restreinte.
 4 Sur demande du requérant, le document d’identité peut en outre comporter le nom
 
-d’alliance, le nom reçu dans un ordre religieux, le nom d’artiste ou le nom de partenariat, et la mention de signes particuliers tels que handicaps, prothèses ou implants.10
+d’alliance, le nom reçu dans un ordre religieux, le nom d’artiste ou le nom de partenariat, et la mention de signes particuliers tels que handicaps, prothèses ou
+implants.10
 
 6
 
@@ -261,7 +262,8 @@ Demande d’établissement
 
 1 Le requérant se présente en personne au service désigné par son canton de domicile
 
-ou à une représentation suisse à l’étranger pour y déposer une demande d’établissement d’un document d’identité. Les mineurs et les interdits doivent produire l’autorisation de leur représentant légal.
+ou à une représentation suisse à l’étranger pour y déposer une demande d’établissement d’un document d’identité. Les mineurs et les personnes sous curatelle de portée
+générale16 doivent produire l’autorisation de leur représentant légal.
 2 Le Conseil fédéral édicte des dispositions relatives à la procédure de demande et à la
 procédure d’établissement des documents d’identité, notamment en ce qui concerne:
 
@@ -269,7 +271,7 @@ a.
 
 les données utilisées et leur source;
 
-b.16
+b.17
 
 les exigences auxquelles sont soumises les autorités d’établissement ainsi
 que, pour ce qui est des demandes de cartes d’identité, les communes de
@@ -279,7 +281,7 @@ c.
 
 l’infrastructure technique.
 
-d.17
+d.18
 
 la manière dont les communes de domicile réceptionnent, traitent et transmettent les demandes de cartes d’identité qui leur sont adressées.
 
@@ -296,6 +298,8 @@ présenter en personne.
 
 17
 
+18
+
 4
 
 Introduit par le ch. I de la LF du 17 juin 2011 (Demande de cartes d’identité non
@@ -306,6 +310,10 @@ en œuvre de l’échange de notes entre la Suisse et la Communauté européenne
 la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
 et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521;
 FF 2007 4893).
+Nouvelle expression selon le ch. 2 de l’annexe à la LF du 19 déc. 2008 (Protection de
+l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le
+1er janv. 2013 (RO 2011 725; FF 2006 6635). Il a été tenu compte de cette modification
+dans tout le présent texte.
 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Demande de cartes d’identité non
 biométriques auprès de la commune de domicile), en vigueur depuis le 1er mars 2012
 (RO 2011 5003; FF 2011 2137 2151).
@@ -324,14 +332,14 @@ Décision
 1 Les communes de domicile examinent les demandes de cartes d’identité qui leur
 
 sont adressées, y compris l’identité du requérant, et les transmettent à l’autorité
-cantonale d’établissement des documents d’identité.18
+cantonale d’établissement des documents d’identité.19
 1bis L’autorité d’établissement examine si les données figurant sur les demandes qui
 lui ont été transmises et sur celles qui ont été déposées auprès d’elle sont exactes et
-complètes et contrôle l’identité du requérant.19
+complètes et contrôle l’identité du requérant.20
 2 Elle statue sur la demande. Si elle accepte d’établir le document d’identité, elle
 
 charge le centre désigné à cet effet de le produire. Elle lui transmet les données
-nécessaires.20
+nécessaires.21
 3 L’établissement d’un document d’identité est refusé:
 
 a.
@@ -355,15 +363,15 @@ demande dans un Etat étranger et qu’il est poursuivi ou a été condamné dan
 qu’il y a lieu de craindre qu’il veuille se soustraire à la poursuite pénale ou à
 l’exécution de la peine. L’établissement du document d’identité n’est pas refusé
 lorsque les conséquences de la peine prévue sont incompatibles avec l’ordre public
-suisse.21
-
-18
+suisse.22
 
 19
 
 20
 
 21
+
+22
 
 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Demande de cartes d’identité non
 biométriques auprès de la commune de domicile), en vigueur depuis le 1er mars 2012
@@ -388,7 +396,7 @@ FF 2007 4893).
 
 Droit de cité. Etablissement. Séjour
 
-Art. 6a22
+Art. 6a23
 
 Centres chargés de produire les documents d’identité,
 entreprises générales, prestataires de services et fournisseurs
@@ -419,7 +427,7 @@ ou de la direction, ainsi que les autres personnes exerçant ou pouvant exercer 
 influence déterminante sur l’entreprise ou sur la production des documents d’identité
 doivent jouir d’une bonne réputation. Elles peuvent être soumises à des contrôles de
 sécurité conformément à l’art. 6 de l’ordonnance du 19 décembre 2001 sur les
-contrôles de sécurité relatifs aux personnes23.
+contrôles de sécurité relatifs aux personnes24.
 3 L’Office fédéral de la police peut exiger en tout temps les documents nécessaires à
 
 la vérification des conditions mentionnées aux al. 1 et 2. Si le centre chargé de
@@ -431,23 +439,22 @@ et aux fournisseurs lorsque les prestations fournies revêtent une importance d�
 de produire les documents d’identité, aux entreprises générales, aux prestataires de
 services et aux fournisseurs.
 
-Art. 6b24
+Art. 6b25
 
 Tâches de l’Office fédéral de la police
 
 1 Outre les tâches figurant dans la présente loi et dans les dispositions d’exécution,
 
 l’Office fédéral de la police assume les tâches suivantes:
-a.
-22
 
 23
 
 24
 
+25
+
 6
 
-veiller au respect de l’art. 6a;
 Introduit par l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre
 de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise
 du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
@@ -465,6 +472,10 @@ FF 2007 4893).
 Documents d’identité des ressortissants suisses. LF
 
 143.1
+
+a.
+
+veiller au respect de l’art. 6a;
 
 b.
 
@@ -518,7 +529,7 @@ c.
 lorsqu’il contient des inscriptions inexactes ou non officielles ou qu’il a été
 modifié d’une autre façon.
 
-2 Le service compétent de la Confédération25 peut, après avoir consulté l’autorité de
+2 Le service compétent de la Confédération26 peut, après avoir consulté l’autorité de
 
 poursuite ou d’exécution pénale compétente, retirer ou invalider un document
 d’identité lorsque son titulaire est à l’étranger et:
@@ -538,7 +549,7 @@ Perte
 Toute perte d’un document d’identité doit être signalée à la police. Celle-ci enregistre la perte dans le RIPOL. Le RIPOL transmet automatiquement l’avis de perte au
 système d’information selon l’art. 11.
 
-25
+26
 
 Office fédéral de la police
 
@@ -553,7 +564,7 @@ Art. 9
 Emoluments
 
 1 Le Conseil fédéral règle l’assujettissement et fixe le montant des émoluments.
-2 Le montant des émoluments doit être favorable aux familles avec enfants.26
+2 Le montant des émoluments doit être favorable aux familles avec enfants.27
 
 Section 3
 
@@ -564,7 +575,7 @@ Art. 10
 Principe
 
 Le traitement des données est régi dans le cadre de la présente loi par la loi fédérale
-du 19 juin 1992 sur la protection des données27.
+du 19 juin 1992 sur la protection des données28.
 Art. 11
 
 Système d’information
@@ -573,16 +584,16 @@ Système d’information
 
 fédéral de la police exploite un système d’information. Ce système
 contient les données personnelles qui figurent sur le document d’identité et celles
-qui y sont enregistrées ainsi que:28
-a.29 la mention de l’autorité qui a établi le document et du centre qui l’a produit;
+qui y sont enregistrées ainsi que:29
+a.30 la mention de l’autorité qui a établi le document et du centre qui l’a produit;
 b.
 
-26
-
 27
-28
 
+28
 29
+
+30
 
 8
 
@@ -609,7 +620,8 @@ ou la perte du document d’identité;
 g.
 
 les inscriptions concernant les mesures de protection des mineurs ou des
-interdits relatives à l’établissement de documents d’identité;
+personnes sous curatelle de portée générale relatives à l’établissement de
+documents d’identité;
 
 h.
 
@@ -645,13 +657,13 @@ j.
 
 les particularités des documents d’identité des personnes qui jouissent de
 privilèges et d’immunités en vertu de la Convention de Vienne du 18 avril
-1961 sur les relations diplomatiques30 et de la Convention de Vienne du
-24 avril 1963 sur les relations consulaires31.
+1961 sur les relations diplomatiques31 et de la Convention de Vienne du
+24 avril 1963 sur les relations consulaires32.
 
 2 Le traitement des données sert à établir les documents d’identité; il vise à éviter
 
-l’établissement non autorisé de documents ainsi que tout usage abusif.32
-Art. 1233
+l’établissement non autorisé de documents ainsi que tout usage abusif.33
+Art. 1234
 
 Traitement et communication des données
 
@@ -674,11 +686,11 @@ les centres chargés de produire les documents d’identité.
 
 suivants sont habilités à consulter en ligne les données du système d’information:
 
-30
 31
 32
-
 33
+
+34
 
 a.
 
@@ -735,7 +747,7 @@ autorités se fonde sur les principes de l’assistance administrative.
 
 les données du système d’information sur la base du nom et des données biométriques de la personne concernée lorsque celle-ci ne peut présenter de document
 d’identité.
-Art. 1334
+Art. 1335
 
 Obligation d’annoncer
 
@@ -752,7 +764,9 @@ le dépôt de documents d’identité et la fin du dépôt;
 
 c.
 
-les mesures de protection des mineurs ou des interdits relatives à l’établissement d’un document d’identité, ainsi que la levée de celles-ci;
+les mesures de protection des mineurs ou des personnes sous curatelle de
+portée générale relatives à l’établissement d’un document d’identité, ainsi
+que la levée de celles-ci;
 
 d.
 
@@ -774,7 +788,7 @@ Dispositions d’exécution
 
 Le Conseil fédéral édicte des dispositions d’exécution concernant:
 
-34
+35
 
 10
 
@@ -806,7 +820,7 @@ Section 4
 
 Dispositions finales
 
-Art. 1635
+Art. 1636
 
 Exécution
 
@@ -821,19 +835,19 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 200236
+Date de l’entrée en vigueur: 1er octobre 200237
 
-Disposition transitoire de la modification du 13 juin 200837
+Disposition transitoire de la modification du 13 juin 200838
 Les cartes d’identité sans puce peuvent encore être commandées en Suisse selon
 l’ancienne procédure auprès de la commune de domicile dans un délai de deux ans
 au plus à compter de l’entrée en vigueur de la présente modification; les cantons
 fixent la date à partir de laquelle elles ne pourront plus être commandées qu’aux
 autorités d’établissement des documents d’identité.
 
-35
-
 36
+
 37
+38
 
 Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise
 en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant
