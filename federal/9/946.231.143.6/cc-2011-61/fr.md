@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Ordonnance du 19 janvier 2011 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2012-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20120831/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20120831-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de la République islamique d’Iran
 
 946.231.143.6
 
-du 19 janvier 2011 (Etat le 31 août 2012)
+du 19 janvier 2011 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -55,7 +55,7 @@ RO 2011 383
 1
 RS 946.231
 2
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 
 1
@@ -262,8 +262,8 @@ des dérogations aux interdictions prévues aux al. 1 et 2, dans la mesure où
 
 4
 
-Introduit par le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012 (RO 2012
-3869).
+Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -326,12 +326,12 @@ l’opération, son objet et sa valeur.
 7
 8
 
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
-Introduit par le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012 (RO 2012
-3869).
+Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
 
 5
 
@@ -389,10 +389,10 @@ au soutien financier des échanges commerciaux citées aux al. 1 et 2.
 
 6
 
-Introduit par le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012 (RO 2012
-3869).
-Introduit par le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012 (RO 2012
-3869).
+Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
+Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -469,11 +469,11 @@ développe ou fabrique les biens, technologies ou logiciels suivants:
 2004 sur l’énergie nucléaire14,
 2. biens, technologies ou logiciels cités à l’annexe 2, partie 1, OCB15,
 
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 RS 732.11
 
@@ -554,9 +554,9 @@ RS 946.202.1. L’annexe 2 peut être consultée sur le site du SECO à l’adre
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à
 l’exportation > Produits industriels > Bases légales/Liste des biens.
 RS 514.511
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 
 Mesures à l’encontre de la République islamique d’Iran
@@ -622,7 +622,7 @@ al. 6, ou 10, al. 3.
 20
 21
 
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 RS 946.202
 RS 514.51
@@ -710,7 +710,7 @@ a.
 
 l’Iran ou son gouvernement, et ses organismes, entreprises et agences
 publics;
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 
 Mesures à l’encontre de la République islamique d’Iran
@@ -783,11 +783,11 @@ vent être honorés.25
 24
 25
 
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 
 11
@@ -868,7 +868,7 @@ b.27
 les personnes physiques, entreprises et entités citées aux annexes 5, 6 et 7;
 
 [RO 2007 403, 2008 1821 4101, 2010 2879 3569]
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 
 Mesures à l’encontre de la République islamique d’Iran
@@ -933,9 +933,9 @@ La présente ordonnance entre en vigueur le 20 janvier 2011.
 29
 30
 
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 [RO 2007 403, 2008 1821 4101, 2010 2879 3569]
 
@@ -993,8 +993,8 @@ n’excédant pas 2 mm.
 
 14
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet
-2012 (RO 2012 3869).
+Nouvelle teneur selon le ch. II al. 1 de l’O du 4 juil. 2012, en vigueur depuis le
+6 juil. 2012 (RO 2012 3869).
 RS 946.202.1. L’annexe 2 peut être consultée sur le site du SECO à l’adresse:
 www.seco.admin.ch >Thèmes > Politique économique extérieure > Contrôles à
 l’exportation > Produits industriels > Bases légales/Liste des biens.
@@ -2028,8 +2028,8 @@ Kel-F ®;
 
 32
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet
-2012 (RO 2012 3869).
+Nouvelle teneur selon le ch. II al. 1 de l’O du 4 juil. 2012, en vigueur depuis le
+6 juil. 2012 (RO 2012 3869).
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -2661,8 +2661,8 @@ Equipements d’infection à distance.
 
 Equipements de reconnaissance et de traitement de la voix.
 
-Introduite par le ch. II al. 3 de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
-(RO 2012 3869).
+Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012 (RO
+2012 3869).
 
 43
 
@@ -2831,7 +2831,7 @@ de l’Organisation internationale de normalisation concernant les blocs
 
 46
 
-Mise à jour par le ch. II al. 2 de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Mise à jour par le ch. II al. 2 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 
 Mesures à l’encontre de la République islamique d’Iran
@@ -3334,8 +3334,8 @@ minéral (mastics bitumineux, cut-backs, p. ex.)
 
 54
 
-Introduite par le ch. II al. 3 de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
-(RO 2012 3869).
+Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012 (RO
+2012 3869).
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -3445,7 +3445,7 @@ Ethers, éthers-alcools, éthers-phénols, éthers-alcools-phénols, peroxydes d
 
 54
 
-Introduite par le ch. II al. 3 de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 
 55
@@ -3629,8 +3629,8 @@ utilisés principalement pour la récupération des métaux précieux
 
 58
 
-Introduite par le ch. II al. 3 de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
-(RO 2012 3869).
+Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012 (RO
+2012 3869).
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -3703,8 +3703,8 @@ Location: Sepah Islam Road, Karaj
 
 56
 
-Mise à jour selon le ch. I de l’O du DFE du 29 août 2012, en vigueur depuis le 31 août
-2012 (RO 2012 4559).
+Mise à jour selon le ch. I de l’O du DEFR du 29 août 2012, en vigueur depuis
+le 31 août 2012 (RO 2012 4559).
 
 59
 
@@ -5027,8 +5027,9 @@ materials, including goods from the EU,
 which have applications in the Iranian
 nuclear programme.
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 4 avril 2012 (RO 2012 1945). Mise à jour
-selon le ch. I des O du DFE du 14 mai 2012 (RO 2012 2883) et du 29 août 2012, en vigueur depuis le 31 août 2012 (RO 2012 4559).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 4 avril 2012 (RO 2012 1945). Mise à
+jour selon le ch. I des O du DEFR du 14 mai 2012 (RO 2012 2883) et du 29 août 2012, en
+vigueur depuis le 31 août 2012 (RO 2012 4559).
 
 Mesures à l’encontre de la République islamique d’Iran
 
@@ -5125,19 +5126,24 @@ Bank Melli Iran
 (including all branches)
 and subsidiaries
 
+Ferdowsi Avenue, PO Box 11365-171,
+Tehran, Iran
+
+Arian Bank
+
+House 2, Street Number 13, Wazir Akbar
+Khan, Kabul, Afghanistan
+
 60 % owned by Bank Mellat.
 
 10.a
 
-Arian Bank
 a.k.a.
 
 10.b
 
 76
 
-Ferdowsi Avenue, PO Box 11365-171,
-Tehran, Iran
 Providing or attempting to provide financial support for companies which are
 involved in or procure goods for Iran’s
 nuclear and missile programmes (AIO,
@@ -5164,8 +5170,6 @@ behalf of, and at the direction of such
 entities, including Bank Sepah, often
 operating through their subsidiaries and
 associates.
-House 2, Street Number 13, Wazir Akbar
-Khan, Kabul, Afghanistan
 
 Aryan Bank
 
@@ -11274,7 +11278,7 @@ a.k.a.
 
 General Commander of the IRGC. IRGC
 
-Introduite par le ch. II al. 3 de l’O du 4 juillet 2012, en vigueur depuis le 6 juillet 2012
+Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 
 Mesures à l’encontre de la République islamique d’Iran

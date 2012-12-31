@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2012-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20120831/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20120831-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-del 19 gennaio 2011 (Stato 31 agosto 2012)
+del 19 gennaio 2011 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -125,12 +125,11 @@ c.
 i beni che, sulla base degli impegni della Svizzera nell’ambito della Convenzione del 13 gennaio 19933 sulle armi chimiche (CAC), sono destinati a un
 uso in Iran.
 
-5 La Segreteria di Stato dell’economia (SECO) può autorizzare, procedendo secondo
-
-l’articolo 16 dell’ordinanza del 25 giugno 19974 sul controllo dei beni a duplice
+5 La Segreteria di Stato dell’economia (SECO)4 può autorizzare, procedendo secondo l’articolo 16 dell’ordinanza del 25 giugno 19975 sul controllo dei beni a duplice
 impiego (OBDI), nonché in conformità alle decisioni del Consiglio di sicurezza
 dell’ONU o del suo comitato competente in materia di sanzioni, eventuali deroghe ai
 divieti di cui ai capoversi 1–3.
+
 Art. 3
 
 Divieto di acquisire beni a duplice impiego
@@ -183,13 +182,16 @@ potrebbero essere utilizzati per la repressione interna
 
 vietati la vendita, la fornitura, l’esportazione e il transito di materiale
 d’armamento d’ogni genere, compresi armi e munizioni, veicoli ed equipaggiamento
-militari, attrezzature paramilitari, nonché i relativi accessori e pezzi di ricambio a
-persone od organizzazioni iraniane o per un uso in Iran.
 
 3
 4
 
+5
+
 RS 0.515.08
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
+è tenuto conto in tutto il presente testo.
 RS 946.202.1
 
 3
@@ -198,6 +200,8 @@ RS 946.202.1
 
 Commercio con l'estero
 
+militari, attrezzature paramilitari, nonché i relativi accessori e pezzi di ricambio a
+persone od organizzazioni iraniane o per un uso in Iran.
 2 Sono vietati la vendita, la fornitura, l’esportazione e il transito a destinazione
 
 dell’Iran di beni di cui all’allegato 3 che potrebbero essere utilizzati per la repressione interna.
@@ -226,7 +230,7 @@ b.
 armi da caccia e per il tiro sportivo, nonché i relativi accessori, munizioni e
 pezzi di ricambio.
 
-Art. 5a5
+Art. 5a6
 
 Divieti concernenti le apparecchiature, la tecnologia e i software a
 fine di ispezione
@@ -244,11 +248,8 @@ concernenti la vendita, la fornitura, l’esportazione, il transito, la messa a 
 municazioni o di comunicazioni Internet al governo dell’Iran, ai suoi enti, imprese e
 agenzie pubblici nonché a qualsiasi persona od organizzazione che agisca per loro
 conto o sotto la loro direzione.
-4 D’intesa con gli uffici competenti del DFAE, la SECO può autorizzare deroghe ai
 
-divieti di cui ai capoversi 1 e 2, purché i beni e i servizi interessati non siano utilizzati per il controllo e l’intercettazione di Internet e del traffico telefonico.
-
-5
+6
 
 4
 
@@ -256,12 +257,15 @@ Introdotto dal n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012 (RU 2012
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
-Art. 6
-
 946.231.143.6
 
+4 D’intesa con gli uffici competenti del DFAE, la SECO può autorizzare deroghe ai
+
+divieti di cui ai capoversi 1 e 2, purché i beni e i servizi interessati non siano utilizzati per il controllo e l’intercettazione di Internet e del traffico telefonico.
+Art. 6
+
 Divieto di fornire beni all’industria petrolifera, petrolchimica e del
-gas6
+gas7
 
 1 Sono vietati la vendita, la fornitura, l’esportazione e il transito di beni di cui
 
@@ -281,9 +285,9 @@ di cui all’allegato 4, parti A e B, per contratti conclusi prima del 20 gennai
 
 b.
 
-di cui all’allegato 4, parte C, per contratti conclusi prima del 6 luglio 2012.7
+di cui all’allegato 4, parte C, per contratti conclusi prima del 6 luglio 2012.8
 
-Art. 6a8
+Art. 6a9
 
 Obbligo di notifica concernente il petrolio, i prodotti petroliferi e
 petrolchimici
@@ -305,7 +309,7 @@ finanziarie o di altri sostegni finanziari, inclusi i derivati, nonché di assic
 2 Le notifiche devono contenere dati dettagliati sulle parti coinvolte nell’affare, non-
 
 ché sull’oggetto e sul valore dello stesso.
-Art. 6b9
+Art. 6b10
 
 Divieto concernente i metalli preziosi e i diamanti
 
@@ -313,16 +317,13 @@ Divieto concernente i metalli preziosi e i diamanti
 
 a.
 
-6
 7
 8
 9
+10
 
 vendere, fornire, trasferire o esportare, direttamente o indirettamente, metalli
 preziosi e diamanti di cui all’allegato 4c al governo dell’Iran, ai suoi enti,
-imprese e agenzie pubbliche nonché a qualsiasi persona od organizzazione
-che agisca per loro conto o sotto la loro direzione o che sia da essi controllata;
-
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
@@ -336,6 +337,8 @@ Introdotto dal n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012 (RU 2012
 
 Commercio con l'estero
 
+imprese e agenzie pubbliche nonché a qualsiasi persona od organizzazione
+che agisca per loro conto o sotto la loro direzione o che sia da essi controllata;
 b.
 
 acquistare, importare o trasportare, direttamente o indirettamente, metalli
@@ -348,7 +351,7 @@ c.
 
 mettere a disposizione servizi di intermediazione o mezzi finanziari alle attività di cui alle lettere a e b.
 
-Art. 6c10
+Art. 6c11
 
 Obbligo di notifica concernente le banconote e le monete
 
@@ -374,28 +377,22 @@ Sezione 3: Restrizioni al finanziamento e alle partecipazioni
 Art. 8
 
 Restrizioni al finanziamento nel settore petrolifero, petrolchimico e
-del gas11
+del gas12
 
 1 È vietato concedere prestiti o crediti a persone od organizzazioni iraniane che par-
 
 tecipano alla prospezione o all’estrazione di petrolio e gas naturale, alla raffinazione
-di combustibili, alla liquefazione di gas naturale o all’industria petrolchimica.12
+di combustibili, alla liquefazione di gas naturale o all’industria petrolchimica.13
 2 È vietato acquisire partecipazioni in persone od organizzazioni iraniane che svol-
 
 gono attività di cui al capoverso 1 e costituire joint venture con esse.
 3 È vietato, con persone od organizzazioni iraniane:
 
-a.
-
-10
 11
 12
+13
 
 6
-
-condividere le spese d’investimento in una catena di approvvigionamento
-integrata o gestita per la ricezione o fornitura di gas naturale direttamente da
-o verso l’Iran;
 
 Introdotto dal n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012 (RU 2012 3869).
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
@@ -405,9 +402,15 @@ Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
-b.
-
 946.231.143.6
+
+a.
+
+condividere le spese d’investimento in una catena di approvvigionamento
+integrata o gestita per la ricezione o fornitura di gas naturale direttamente da
+o verso l’Iran;
+
+b.
 
 cooperare direttamente a fini di investimento in impianti per il gas naturale
 liquefatto in Iran o in impianti per il gas naturale liquefatto connessi direttamente con l’Iran.
@@ -422,7 +425,7 @@ prima del 20 gennaio 2011;
 b.
 
 i contratti concernenti l’industria petrolchimica che sono stati conclusi prima
-del 6 luglio 2012.13
+del 6 luglio 2012.14
 
 Art. 9
 
@@ -443,10 +446,10 @@ c.
 
 sviluppano o fabbricano i beni, le tecnologie o i software seguenti:
 1. materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre
-200414 sull’energia nucleare,
-2. beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI15,
+200415 sull’energia nucleare,
+2. beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI16,
 3. sistemi completi di razzi e aeromobili senza pilota, compresi sottosistemi completi nonché beni, tecnologie e software che possono essere
-impiegati in relazione con i beni citati e sono contemplati dall’allegato 2, parte 2 OBDI, dall’allegato 3 OBDI o dall’allegato 1 dell’ordinanza del 25 febbraio 199816 concernente il materiale bellico (OMB),
+impiegati in relazione con i beni citati e sono contemplati dall’allegato 2, parte 2 OBDI, dall’allegato 3 OBDI o dall’allegato 1 dell’ordinanza del 25 febbraio 199817 concernente il materiale bellico (OMB),
 4. i beni di cui all’allegato 2, parte 2 OBDI dal numero di controllo delle
 esportazioni codice 101−299.
 
@@ -454,11 +457,11 @@ esportazioni codice 101−299.
 
 crediti a imprese di cui al capoverso 1.
 
-13
 14
 15
-
 16
+
+17
 
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
@@ -482,7 +485,7 @@ Blocco degli averi e delle risorse economiche
 
 1 Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo delle
 
-persone fisiche, delle imprese e delle organizzazioni di cui agli allegati 5, 6 e 7.17
+persone fisiche, delle imprese e delle organizzazioni di cui agli allegati 5, 6 e 7.18
 2 È vietato:
 
 a.
@@ -493,7 +496,7 @@ b.
 
 prestare servizi specializzati di messaggistica finanziaria utilizzati per
 scambiare dati finanziari alle persone fisiche, imprese e organizzazioni di cui
-al capoverso 1.18
+al capoverso 1.19
 
 3 La SECO può in via eccezionale autorizzare prelievi da conti bloccati, trasfe-
 
@@ -519,7 +522,7 @@ oppure
 
 e.
 
-tutelare interessi svizzeri.19
+tutelare interessi svizzeri.20
 
 4 La SECO autorizza le deroghe di cui al capoverso 3 d’intesa con gli uffici compe-
 
@@ -538,9 +541,9 @@ indugio alla SECO.
 
 delle risorse economiche.
 
-17
 18
 19
+20
 
 8
 
@@ -568,7 +571,7 @@ entro cinque giorni lavorativi dalla data in cui sono stati effettuati o ricevut
 
 persona o un’organizzazione iraniana devono essere oggetto di una richiesta scritta
 di autorizzazione alla SECO. La SECO rilascia l’autorizzazione se il trasferimento
-di averi non viola la presente ordinanza, la legge del 13 dicembre 199620 sul controllo dei beni a duplice impiego (LBDI) e la legge del 13 dicembre 199621 sul materiale
+di averi non viola la presente ordinanza, la legge del 13 dicembre 199621 sul controllo dei beni a duplice impiego (LBDI) e la legge del 13 dicembre 199622 sul materiale
 bellico (LMB).
 3 I capoversi 1 e 2 si applicano anche se il trasferimento di averi è effettuato in più
 
@@ -618,8 +621,8 @@ banca.
 vigilanza sui mercati finanziari (FINMA), la SECO può autorizzare deroghe ai
 divieti di cui ai capoversi 1 e 2.
 
-20
 21
+22
 
 RS 946.202
 RS 514.51
@@ -637,7 +640,7 @@ iraniane
 Nell’ambito delle loro attività con banche e uffici di cambio iraniani e per evitare
 che tali attività sostengano operazioni nucleari sensibili in termini di proliferazione o
 sviluppo di sistemi di lancio di armi nucleari, le banche osservano gli obblighi di
-diligenza seguenti:22
+diligenza seguenti:23
 a.
 
 esercitano una vigilanza costante sull’attività contabile, in particolare mediante i propri programmi di adeguata verifica della clientela e conformemente ai propri obblighi relativi al riciclaggio dei proventi di reato e al
@@ -691,7 +694,7 @@ vietato assistere una persona o un’organizzazione di cui al capoverso 1
 nell’emissione di obbligazioni pubbliche o garantite dalle autorità pubbliche prestando servizi di intermediazione, pubblicità o qualsiasi altro servizio relativo a dette
 obbligazioni.
 
-22
+23
 
 10
 
@@ -708,7 +711,7 @@ Divieti concernenti assicurazioni e riassicurazioni
 
 1 È vietato intermediare, stipulare, prorogare o rinnovare accordi di assicurazione o
 
-riassicurazione con:23
+riassicurazione con:24
 a.
 
 l’Iran o il suo governo e i suoi enti, imprese e agenzie pubblici;
@@ -724,7 +727,7 @@ la direzione di una persona giuridica o di un’organizzazione di cui alla lette
 
 Le lettere a e b del capoverso 1 non si applicano alle assicurazioni obbligatorie e
 alle assicurazioni di responsabilità civile per le persone o le organizzazioni iraniane
-in Svizzera nonché alle missioni diplomatiche o consolari iraniane in Svizzera.24
+in Svizzera nonché alle missioni diplomatiche o consolari iraniane in Svizzera.25
 
 2
 
@@ -736,7 +739,7 @@ riassicurazioni.
 proprietari di navi, aeromobili, o veicoli noleggiati da una persona o da un’organizzazione di cui al capoverso 1 lettere a e b.
 5 Gli accordi di assicurazione e riassicurazione conclusi prima del 20 gennaio 2011
 
-possono essere rispettati.25
+possono essere rispettati.26
 
 Sezione 6: Ulteriori restrizioni
 Art. 17
@@ -759,9 +762,9 @@ umanitari o per motivi di sicurezza.
 di qualunque altra persona od organizzazione responsabile del tentativo di fornitura,
 vendita, esportazione o transito illeciti.
 
-23
 24
 25
+26
 
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
@@ -807,13 +810,13 @@ Divieto di soddisfare determinati crediti
 
 È vietato soddisfare crediti delle seguenti persone fisiche, imprese e organizzazioni
 se vi è correlazione tra tali crediti e un contratto o un’attività la cui esecuzione viene
-direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza o dall’ordinanza del 14 febbraio 200726 che istituisce provvedimenti nei
+direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza o dall’ordinanza del 14 febbraio 200727 che istituisce provvedimenti nei
 confronti della Repubblica Islamica dell’Iran:
 a.
 
 persone od organizzazioni iraniane;
 
-b.27 persone fisiche, imprese e organizzazioni di cui agli allegati 5, 6 e 7;
+b.28 persone fisiche, imprese e organizzazioni di cui agli allegati 5, 6 e 7;
 c.
 
 persone fisiche, imprese e organizzazioni che operano su incarico o a favore
@@ -835,8 +838,8 @@ ne.
 3 L’UFM è responsabile dell’esecuzione dell’articolo 18.
 4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondia-
 
-26
 27
+28
 
 12
 
@@ -856,10 +859,10 @@ Disposizioni penali
 
 1 Chiunque violi gli articoli 2−6, 6b, 7−10, 12 capoverso 2 o 13−19 della presente
 
-ordinanza è punito conformemente all’articolo 9 LEmb.28
+ordinanza è punito conformemente all’articolo 9 LEmb.29
 2 Chiunque violi gli articoli 6a, 6c, 11 o 12 capoverso 1 della presente ordinanza è
 
-punito conformemente all’articolo 10 LEmb.29
+punito conformemente all’articolo 10 LEmb.30
 3 Le infrazioni agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO;
 
 essa può disporre sequestri o confische.
@@ -869,7 +872,7 @@ Art. 22
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 14 febbraio 200730 che istituisce provvedimenti nei confronti della
+L’ordinanza del 14 febbraio 200731 che istituisce provvedimenti nei confronti della
 Repubblica islamica dell’Iran è abrogata.
 Art. 23
 
@@ -877,9 +880,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 20 gennaio 2011.
 
-28
 29
 30
+31
 
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
@@ -893,7 +896,7 @@ Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 
 Commercio con l'estero
 
-Allegato 131
+Allegato 132
 (art. 2 cpv. 1 e 2, art. 3)
 
 Beni, tecnologia e software che rientrano nell’ambito
@@ -901,13 +904,13 @@ d’applicazione dei divieti di cui agli articoli 2 e 3
 A. Beni, tecnologie e software
 1.
 
-Beni, tecnologie e software di cui all’allegato 2 OBDI32. Sono fatti salvi i
+Beni, tecnologie e software di cui all’allegato 2 OBDI33. Sono fatti salvi i
 beni, la tecnologia e i software della categoria 5 con i numeri di controllo
 delle esportazioni 5A002, 5D002, 5E002.
 
 2.
 
-Materiali nucleari di cui all’articolo 1 dell’ordinanza 10 dicembre 200433
+Materiali nucleari di cui all’articolo 1 dell’ordinanza 10 dicembre 200434
 sull’energia nucleare.
 
 B. Altri beni
@@ -936,18 +939,18 @@ nell’intervallo di lunghezze d’onda 500 nm–650 nm e con
 un diametro dell’anima superiore a 0,4 mm ma non
 superiore a 2 mm.
 
-31
 32
-
 33
+
+34
 
 14
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
-RS 946.202.1. L’allegato 2 OBDI può essere consultato sul seguente sito Internet
-(SECO): www.seco.admin.ch (>Temi > Politica economica esterna > Controlli delle
-esportazioni > Prodotti industriali > Leggi ed elenchi dei beni).
+RS 946.202.1. L’all. 2 OBDI può essere consultato sul seguente sito Internet (SECO):
+www.seco.admin.ch (>Temi > Politica economica esterna > Controlli delle esportazioni >
+Prodotti industriali > Leggi ed elenchi dei beni).
 RS 732.11
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
@@ -1997,7 +2000,7 @@ OBDI
 
 Commercio con l'estero
 
-Allegato 234
+Allegato 235
 (art. 4 cpv. 1)
 
 Beni, tecnologie e software che rientrano nell’ambito
@@ -2045,7 +2048,7 @@ fluoro combinato;
 c) elastomeri di fosfazene fluorurato, contenenti in peso
 30 % o più di fluoro combinato;
 d) policlorotrifluoroetilene (PCTFE, es. Kel-F ®);
-34
+35
 
 32
 
@@ -2459,8 +2462,8 @@ Allegato 3
 Beni che possono essere utilizzati per la repressione interna
 1
 
-Bombe e bombe a mano non menzionate nell’allegato 1 OMB35 e
-nell’allegato 3 OBDI36.
+Bombe e bombe a mano non menzionate nell’allegato 1 OMB36 e
+nell’allegato 3 OBDI37.
 
 2
 
@@ -2502,8 +2505,8 @@ d. tetranitrato di pentaeritrite (PETN);
 e. cloruro di picrile;
 f. 2,4,6 trinitrotoluene (TNT).
 
-35
 36
+37
 
 RS 514.511
 RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente sito Internet (SECO):
@@ -2618,7 +2621,7 @@ degli articoli di cui al presente elenco.
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
 946.231.143.6
-Allegato 3a37
+Allegato 3a38
 (art. 5a cpv. 1)
 
 Attrezzature, tecnologie e software impiegati a scopo
@@ -2643,7 +2646,7 @@ secondo l’articolo 5a si intende quanto segue:
 
 A. Elenco delle apparecchiature
 
-37
+38
 
 –
 
@@ -2678,13 +2681,12 @@ Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 
 946.231.143.6
 
-38
-
 39
 
 40
 
 41
+
 42
 43
 44
@@ -2695,6 +2697,7 @@ Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 49
 50
 51
+52
 
 44
 
@@ -2702,18 +2705,18 @@ Commercio con l'estero
 
 –
 
-apparecchiature per intercettazione e controllo IMSI38, MSISDN39, IMEI40
-und TMSI41;
+apparecchiature per intercettazione e controllo IMSI39, MSISDN40, IMEI41
+und TMSI42;
 
 –
 
-apparecchiature per intercettazione e controllo tattici SMS42/GSM43/GPS44/
-GPRS45/UMTS46/CDMA47/PSTN48;
+apparecchiature per intercettazione e controllo tattici SMS43/GSM44/GPS45/
+GPRS46/UMTS47/CDMA48/PSTN49;
 
 –
 
-apparecchiature per intercettazione e controllo di informazioni DHCP49/
-SMTP50 und GTP51;
+apparecchiature per intercettazione e controllo di informazioni DHCP50/
+SMTP51 und GTP52;
 
 –
 
@@ -2791,7 +2794,7 @@ contenuto di una chiamata o dei dati della rete.
 
 Commercio con l'estero
 
-Allegato 452
+Allegato 453
 (art. 6 cpv. 1 e 2)
 
 Beni, tecnologia e software nel settore del petrolio e
@@ -2834,7 +2837,7 @@ b. L’«albero di Natale, o croce di produzione», è un dispositivo utilizzato
 di norma per controllare il flusso di fluidi dal pozzo dopo il completamento e quando comincia la produzione di petrolio e/o di gas naturale.
 IT 27.10.2010 Gazzetta ufficiale dell’Unione europea L 281/47.
 
-52
+53
 
 46
 
@@ -3316,7 +3319,7 @@ possono rivestire la forma sia di dati tecnici che di assistenza tecnica.
 
 Commercio con l'estero
 
-Allegato 4a53
+Allegato 4a54
 (art. 6a cpv. 1)
 
 Petrolio e prodotti petroliferi
@@ -3357,7 +3360,7 @@ rocce asfaltiche
 Miscele bituminose a base di asfalto o di bitume naturali, di
 bitume di petrolio, di catrame minerale o di pece di catrame minerale (ad esempio: mastici bituminosi, «cut-backs»)
 
-53
+54
 
 54
 
@@ -3367,7 +3370,7 @@ Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
 946.231.143.6
-Allegato 4b54
+Allegato 4b55
 (art. 6a cpv. 1)
 
 Prodotti petrolchimici
@@ -3475,7 +3478,7 @@ definita o no), e loro derivati alogenati, solfonati, nitrati o nitrosi
 
 Ossidietanolo (dietilenglicole)
 
-54
+55
 
 Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
@@ -3606,7 +3609,7 @@ Etilene, propilene, butilene e butadilene
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
 946.231.143.6
-Allegato 4c55
+Allegato 4c56
 (art. 6b cpv 1)
 
 Metalli preziosi e diamanti
@@ -3648,7 +3651,7 @@ ricoperti di metalli preziosi; altri cascami ed avanzi contenenti
 metalli preziosi o composti di metalli preziosi dei tipi utilizzati
 principalmente per il recupero dei metalli preziosi
 
-55
+56
 
 Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
@@ -3659,7 +3662,7 @@ Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 
 Commercio con l'estero
 
-Allegato 556
+Allegato 557
 (art. 10 cpv. 1, 18 cpv. 1 e 2, 19 lett. b)
 
 Persone fisiche, imprese e organizzazioni alle quali si applicano i
@@ -3714,7 +3717,7 @@ Ammunition Industries Group (E.37.A.6.)
 
 E.29.I.2.
 
-56
+57
 
 58
 
@@ -3727,7 +3730,7 @@ medium-calibre guns and related technology. AIG conducts the majority of its
 procurement activity through Hadid
 Industries Complex.
 
-Aggiornato dal n. I dell’O del DFE del 29 ago. 2012, in vigore dal 31 ago. 2012
+Aggiornato dal n. I dell’O del DEFR del 29 ago. 2012, in vigore dal 31 ago. 2012
 (RU 2012 4559).
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
@@ -4975,7 +4978,7 @@ Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
 946.231.143.6
 
-Allegato 657
+Allegato 658
 (art. 10 cpv. 1, 18 cpv. 1 e 3 nonché 19 lett. b)
 
 Persone fisiche, imprese e organizzazioni alle quali si applicano
@@ -5020,7 +5023,7 @@ Iran Centrifuge Technology Company.
 
 5.
 
-57
+58
 
 Aria Nikan
 a.k.a.
@@ -5044,9 +5047,9 @@ Organisation
 Assessed to provide geospatial data for
 the Ballistic Missile programme.
 
-Nuovo testo giusta il n. I dell’O del DFE del 4 apr. 2012 (RU 2012 1945). Aggiornato dal
-n. I delle O del DFE del 14 mag. 2012 (RU 2012 2883) e del 29 ago. 2012, in vigore dal
-31 ago. 2012 (RU 2012 4559).
+Nuovo testo giusta il n. I dell’O del DEFR del 4 apr. 2012 (RU 2012 1945). Aggiornato
+dal n. I delle O del DEFR del 14 mag. 2012 (RU 2012 2883) e del 29 ago. 2012, in vigore
+dal 31 ago. 2012 (RU 2012 4559).
 
 73
 
@@ -6906,48 +6909,42 @@ Acting on behalf of Yasa Part.
 285.
 
 Taleghani Br. 130, Taleghani Ave.
-P.O.Box: 11365 - 5416, Tehran Tel.:
-88826690 Tlx.: 226641 TJTA IR. Fax:
-88893641 Website:
-http://www.tejaratbank.ir
+P.O.Box: 11365 - 5416, Tehran,
+Tel.: 88826690, Tlx.: 226641 TJTA IR.,
+Fax: 88893641, Website:
+www.tejaratbank.ir
 
 Bank Tejarat
 
-Bank Tejarat is a State owned bank. It
-has directly facilitated Iran’s nuclear
-efforts. For example, in 2011, Bank
-Tejarat facilitated the movement of tens
-of millions of dollars in an effort to assist
-the UN designated Atomic Energy
-Organisation of Iran’s ongoing effort to
-acquire yellowcake uranium. The AEOI
-is the main Iranian organisation for
-research and development of nuclear
-technology, and manages fissile material
-production programs.
-Bank Tejarat also has a history of assisting designated Iranian banks in circumventing international sanctions, for
-example acting in business involving UN
-designated Shahid
-Hemmat Industrial Group cover companies. Through its financial services to EU
+Bank Tejarat is a partly State owned bank.
+It has directly facilitated Iran’s nuclear
+efforts. For example, in 2011, Bank Tejarat
+facilitated the movement of tens of millions
+of dollars in an effort to assist the UN
+designated Atomic Energy Organisation of
+Iran’s ongoing effort to acquire yellowcake
+uranium. The AEOI is the main Iranian
+organisation for research and development
+of nuclear technology, and manages fissile
+material production programs.
+Bank Tejarat also has a history of assisting
+designated Iranian banks in circumventing
+international sanctions, for example acting
+in business involving UN designated
+Shahid Hemmat Industrial Group cover
+companies.
+
 97
 
 946.231.143.6
 
-Nome
-
-Commercio con l'estero
-
-Informazione per l’identificazione
-
-designated Bank Mellat and Export
-Development Bank of Iran (EDBI) in the
-past few years, Bank Tejarat has also
-supported the activities of subsidiaries
-and subordinates of the Iran Revolutionary Guard Corps, UN designated Defense
-Industries Organisation and UN designated MODAFL.
 286.
 
 287.
+
+Nome
+
+Informazione per l’identificazione
 
 Tidewater
 a.k.a.
@@ -6973,6 +6970,8 @@ SAD Import & Export Company
 
 289.
 
+Commercio con l'estero
+
 Rosmachin
 
 Used as a front company by designated
@@ -6996,25 +6995,12 @@ Company. Involved in illicit arms transfer aboard M/V Monchgorsk.
 Islamic Revolutionary Guard Corps (IRGC)
 104.
 
-98
+105.
 
 Islamic Revolutionary Guard
 Corps (IRGC)
 
 Tehran, Iran
-Responsible for Iran’s nuclear programme. Has operational control for
-Iran’s ballistic missile programme. Has
-undertaken procurement attempts to
-support Iran’s ballistic missiles and
-nuclear programmes.
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
-105.
-
-Nome
-
-Informazione per l’identificazione
 
 Ansar Bank
 
@@ -7027,6 +7013,24 @@ Ansar Finance and Credit Fund
 a.k.a.
 Ansar Financial and Credit
 Institute
+98
+
+Responsible for Iran’s nuclear programme. Has operational control for
+Iran’s ballistic missile programme. Has
+undertaken procurement attempts to
+support Iran’s ballistic missiles and
+nuclear programmes.
+
+Bonyad Taavon Sepah created Ansar
+Bank to provide financial and credit
+services to IRGC personnel. Initially,
+Ansar Bank operated as a credit union
+and transitioned into a fully fledged bank
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
+Nome
+
 a.k.a.
 Ansae Institute
 a.k.a.
@@ -7045,17 +7049,10 @@ Bonyad-e Ta’avon-Sepah
 a.k.a.
 Sepah Cooperative Foundation
 
-107.
-
 946.231.143.6
 
-IRGC Air Force
+Informazione per l’identificazione
 
-Bonyad Taavon Sepah created Ansar
-Bank to provide financial and credit
-services to IRGC personnel. Initially,
-Ansar Bank operated as a credit union
-and transitioned into a fully fledged bank
 in mid 2009, upon receiving a licence
 from Iran’s Central bank. Ansar Bank,
 formerly known as Ansar al Mojahedin,
@@ -7087,19 +7084,14 @@ Information Security Organization, a
 senior IRGC officer from the Armed
 Forces General Staff, and a senior IRGC
 officer from MODAFL.
+
+107.
+
+IRGC Air Force
+
 Operates Iran’s inventory of short and
 medium range ballistic missiles. The
 head of the IRGC air force was designated by UNSCR 1737 (2006).
-
-99
-
-946.231.143.6
-
-Commercio con l'estero
-
-Nome
-
-Informazione per l’identificazione
 
 108.
 
@@ -7114,8 +7106,17 @@ short range ballistic missile as well as the
 Ashura medium range ballistic missile.
 This command appears to be the entity
 that actually has the operational control
-of the missiles.
+99
 
+946.231.143.6
+
+Nome
+
+Commercio con l'estero
+
+Informazione per l’identificazione
+
+of the missiles.
 109.
 
 IRGC Qods Force
@@ -7153,11 +7154,30 @@ According to an open source interview
 with the head of Bonyad Taavon Sepah,
 Parviz Fattah (born 1961), Bonyad
 Taavon Sepah created Mehr Bank to
+serve the Basij (paramilitary arm of the
+IRGC).
 
 Mehr Finance and Credit
 Institute
 a.k.a.
 Mehr Interest-Free Bank
+
+111.
+
+Naserin Vahid
+
+Naserin Vahid produces weapons parts
+on behalf of the IRGC. An IRGC front
+company.
+
+112.
+
+Yas Air
+
+Mehrabad Airport, Tehran
+New name for UN sanctioned IRGC Pars
+Aviation Service Company. In 2011 a
+
 100
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
@@ -7168,26 +7188,9 @@ Nome
 
 Informazione per l’identificazione
 
-serve the Basij (paramilitary arm of the
-IRGC).
-111.
-
-Naserin Vahid
-
-112.
-
-Yas Air
-
-Naserin Vahid produces weapons parts
-on behalf of the IRGC. An IRGC front
-company.
-Mehrabad Airport, Tehran
-New name for UN sanctioned IRGC Pars
-Aviation Service Company. In 2011 a
 Yas Air Cargo Airlines aircraft, travelling from Iran to Syria, inspected in
 Turkey, was inspected and found to
 contain conventional arms.
-
 290.
 
 Behnam Sahriyari Trading Company
@@ -7226,19 +7229,10 @@ were reported to the UN Security Council Iran Sanctions Committee. IRISL’s
 connection to proliferation was such that
 the UNSC called on states to conduct
 inspections of IRISL vessels, provided
-101
-
-946.231.143.6
-
-Nome
-
-Commercio con l'estero
-
-Informazione per l’identificazione
-
 there are reasonable grounds to believe
 that the vessel is transporting proscribed
 goods, in UNSCRs 1803 and 1929.
+
 114.
 
 Acena Shipping Company
@@ -7249,10 +7243,19 @@ Fortuna Court, 3105 Limassol; IMO
 numbers.: 9213399; 9193185
 Acena Shipping Company Limited is a
 front company owned or controlled by
+101
+
+946.231.143.6
+
+Nome
+
+Commercio con l'estero
+
+Informazione per l’identificazione
+
 IRISL. It is the registered owner of
 several vessels owned by IRISL or an
 IRISL affiliate.
-
 115.
 
 Alpha Kara Navigation Limited
@@ -7291,17 +7294,7 @@ affiliate.
 Ahmad Sarkandi is a director of the
 company.
 
-102
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
 118.
-
-946.231.143.6
-
-Nome
-
-Informazione per l’identificazione
 
 Aspasis Marine Corporation
 
@@ -7315,11 +7308,21 @@ affiliate.
 
 119.
 
+102
+
 Atlantic Intermodal
 
 Owned by IRISL agent Pacific Shipping.
 Rendered financial assistance for impounded IRISL vessels and acquisition of
 new shipping containers.
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
+946.231.143.6
+
+Nome
+
+Informazione per l’identificazione
 
 120.
 
@@ -7368,17 +7371,7 @@ controlled by IRISL or an IRISL affiliate.
 Gholam Hossein Golparvar is a company
 director.
 
-103
-
-946.231.143.6
-
 124.
-
-Commercio con l'estero
-
-Nome
-
-Informazione per l’identificazione
 
 Boustead Shipping Agencies
 Sdn Bhd
@@ -7407,9 +7400,18 @@ IRISL affiliate.
 Bright Jyoti Shipping
 
 IRISL front company. It is the registered
+103
+
+946.231.143.6
+
+Nome
+
+Commercio con l'estero
+
+Informazione per l’identificazione
+
 owner of a vessel owned by IRISL or an
 IRISL affiliate.
-
 127.
 
 Bright-Nord GmbH und
@@ -7451,19 +7453,9 @@ of Man. It is 100 percent owned by
 IRISL and is the registered owner of a
 vessel owned by IRISL or an IRISL
 affiliate.
-
-104
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
-Nome
-
-946.231.143.6
-
-Informazione per l’identificazione
-
 Ahmad Sarkandi is a director of the
 company.
+
 131.
 
 CF Sharp Shipping Agencies
@@ -7485,10 +7477,21 @@ IRISL affiliate.
 
 133.
 
+104
+
 Cobham Shipping Company Ltd
 
 Business Registration #108118C, Manning House, 21 Bucks Road, Douglas,
 IM1 3DA, Isle of Man
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
+Nome
+
+946.231.143.6
+
+Informazione per l’identificazione
+
 Cobham Shipping Company Ltd is an
 IRISL front company located in the Isle
 of Man. It is 100 percent owned by
@@ -7497,7 +7500,6 @@ vessel owned by IRISL or an IRISL
 affiliate.
 Ahmad Sarkandi is a director of the
 company.
-
 134.
 
 Cosy-East GmbH und Co. KG
@@ -7526,17 +7528,7 @@ IRISL front company. It is the registered
 owner of a vessel owned by IRISL or an
 IRISL affiliate.
 
-105
-
-946.231.143.6
-
 137.
-
-Commercio con l'estero
-
-Nome
-
-Informazione per l’identificazione
 
 Darya Capital Administration
 GmbH
@@ -7567,10 +7559,20 @@ Delta Nari Navigation Ltd
 
 143 Tower Road – 1604 Sliema, Malta
 Registration number C 38077
+
+105
+
+946.231.143.6
+
+Nome
+
+Commercio con l'estero
+
+Informazione per l’identificazione
+
 IRISL front company. It is the registered
 owner of a vessel owned by IRISL or an
 IRISL affiliate.
-
 140.
 
 Diamond Shipping Services (DSS) 5 Saint Catharine Sq., El Mansheya El
@@ -7603,17 +7605,6 @@ Ltd
 Manning House, 21 Bucks Road, Douglas, IM1 3DA, Isle of Man; Business
 Registration #108120C
 Effingham Shipping Company Ltd is an
-
-106
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
-Nome
-
-946.231.143.6
-
-Informazione per l’identificazione
-
 IRISL front company located in the Isle
 of Man. It is 100 percent owned by
 IRISL and is the registered owner of a
@@ -7621,6 +7612,7 @@ vessel owned by IRISL or an IRISL
 affiliate.
 Ahmad Sarkandi is a director of the
 company.
+
 143.
 
 Elbrus Ltd
@@ -7640,8 +7632,18 @@ Registered in the Marshall Islands in
 August 2011 under number 46041.
 IRISL front company registered in the
 Marshall Islands, owned or controlled by
-IRISL or an IRISL affiliate.
 
+106
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
+Nome
+
+946.231.143.6
+
+Informazione per l’identificazione
+
+IRISL or an IRISL affiliate.
 145.
 
 Elegant Target Development
@@ -7672,6 +7674,10 @@ E-Sail Shipping Company
 a.k.a.
 Rice Shipping
 
+148.
+
+Eta Nari Navigation Ltd
+
 Suite 1501, Shanghai Zhong Rong Plaza,
 1088 Pudong South Road, Shanghai,
 China
@@ -7680,21 +7686,6 @@ alias IRISL China Shipping Company
 Limited. Acts on behalf of IRISL. Acts
 on behalf of designated SAPID in China,
 chartering IRISL vessels to other firms.
-
-107
-
-946.231.143.6
-
-148.
-
-Commercio con l'estero
-
-Nome
-
-Informazione per l’identificazione
-
-Eta Nari Navigation Ltd
-
 171, Old Bakery Street, Valetta Registration number C 38067
 IRISL front company owned or controlled by IRISL or an IRISL affiliate.
 
@@ -7726,6 +7717,16 @@ Company Ltd
 Manning House, 21 Bucks Road, Douglas, IM1 3DA, Isle of Man; Business
 Registration #108146C
 Farnham Shipping Company Ltd is an
+107
+
+946.231.143.6
+
+Nome
+
+Commercio con l'estero
+
+Informazione per l’identificazione
+
 IRISL front company located in the Isle
 of Man. It is 100 percent owned by
 IRISL and is the registered owner of a
@@ -7733,7 +7734,6 @@ vessel owned by IRISL or an IRISL
 affiliate.
 Ahmad Sarkandi is a director of the
 company.
-
 152.
 
 Fasirus Marine Corporation
@@ -7759,17 +7759,7 @@ IRISL front company, owned or controlled by IRISL or an IRISL affiliate. It
 is the registered owner of a vessel owned
 by IRISL or an IRISL affiliate.
 
-108
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
 155.
-
-946.231.143.6
-
-Nome
-
-Informazione per l’identificazione
 
 Giant King Limited
 
@@ -7807,9 +7797,19 @@ Kong; IMO number of the vessel:
 8309622
 Owned or controlled by or acting on
 behalf of IRISL IRISL front company. It
+
+108
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
+Nome
+
+946.231.143.6
+
+Informazione per l’identificazione
+
 is the registered owner of a vessel owned
 by IRISL or an IRISL affiliate.
-
 158.
 
 Golden Wagon Development
@@ -7836,19 +7836,9 @@ of Man. It is 100 percent owned by
 IRISL and is the registered owner of a
 vessel owned by IRISL or an IRISL
 affiliate.
-
-109
-
-946.231.143.6
-
-Nome
-
-Commercio con l'estero
-
-Informazione per l’identificazione
-
 Ahmad Sarkandi is a director of the
 company.
+
 160.
 
 Good Luck Shipping Company
@@ -7879,8 +7869,17 @@ Kong; IMO number of the vessel:
 Owned or controlled by or acting on
 behalf of IRISL IRISL front company. It
 is the registered owner of a vessel owned
-by IRISL or an IRISL affiliate.
+109
 
+946.231.143.6
+
+Nome
+
+Commercio con l'estero
+
+Informazione per l’identificazione
+
+by IRISL or an IRISL affiliate.
 162.
 
 Great Equity Investments Ltd
@@ -7906,17 +7905,7 @@ This firm was used to set up cover companies for IRISL in the UAE, including
 Good Luck Shipping. Its managing
 director is Moghddami Fard.
 
-110
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
 164.
-
-946.231.143.6
-
-Nome
-
-Informazione per l’identificazione
 
 Great Prospect International
 Ltd
@@ -7957,19 +7946,29 @@ by IRISL.
 
 167.
 
+110
+
 Hanseatic Trade Trust &
 Shipping (HTTS) GmbH
 
 Schottweg 7, 22087 Hamburg, Germany;
 Opp 7th Alley, Zarafshan St, Eivanak St,
 Qods Township; HTTS GmbH
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
+Nome
+
+946.231.143.6
+
+Informazione per l’identificazione
+
 Controlled by and/or acting on behalf of
 IRISL. HTTS is registered under the
 same address as IRISL Europe GmbH in
 Hamburg, and its principal Dr. Naser
 Baseni was previously employed with
 IRISL.
-
 168.
 
 Happy-Süd GmbH und Co. KG
@@ -7989,18 +7988,9 @@ Kong; IMO number of the vessel:
 8320183
 Owned or controlled by or acting on
 behalf of IRISL IRISL front company. It
-111
-
-946.231.143.6
-
-Nome
-
-Commercio con l'estero
-
-Informazione per l’identificazione
-
 is the registered owner of a vessel owned
 by IRISL or an IRISL affiliate.
+
 170.
 
 Harzaru Shipping
@@ -8042,8 +8032,17 @@ Limited
 149 Rochor Road 01 – 26 Fu Lu Shou
 Complex, Singapore 188425
 IRISL front company. Owned or controlled by IRISL or an IRISL affiliate.
+111
+
+946.231.143.6
 
 174.
+
+Commercio con l'estero
+
+Nome
+
+Informazione per l’identificazione
 
 Horsham Shipping Company Ltd
 
@@ -8069,18 +8068,8 @@ Qormi, 19635-1114 Malta – Registration
 number C 38190 IMO number: 9386500
 IRISL front company. It is the registered
 owner of a vessel owned by IRISL or an
-
-112
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
-Nome
-
-946.231.143.6
-
-Informazione per l’identificazione
-
 IRISL affiliate.
+
 176.
 
 Indus Maritime Incorporation
@@ -8119,7 +8108,17 @@ Acts on behalf of IRISL, along the Suez
 Canal and in Alexandria and Port Said.
 51 %-owned by IRISL.
 
+112
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
 179.
+
+946.231.143.6
+
+Nome
+
+Informazione per l’identificazione
 
 Irinvestship Ltd
 
@@ -8144,17 +8143,7 @@ route since 2004 and uses Freeport as a
 trans-shipment hub between the Persian
 Gulf and Europe.
 
-113
-
-946.231.143.6
-
 181.
-
-Commercio con l'estero
-
-Nome
-
-Informazione per l’identificazione
 
 IRISL Club
 
@@ -8195,10 +8184,19 @@ supervision of ships as well as facilities
 and services for the crew members.
 IRISL subsidiaries have used US dollardenominated bank accounts registered
 under cover-names in Europe and the
+113
+
+946.231.143.6
+
+Nome
+
+Commercio con l'estero
+
+Informazione per l’identificazione
+
 Middle East to facilitate routine fund
 transfers. IRISL has facilitated repeated
 violations of provisions of UNSCR 1747.
-
 184.
 
 IRISL Maritime Training
@@ -8222,22 +8220,11 @@ transporting of cargo by rail. It is a
 wholly controlled subsidiary of IRISL.
 186.
 
-114
-
 IRITAL Shipping SRL
 
 Commercial Registry Number: GE
 426505 (Italy); Italian Fiscal Code:
 03329300101 (Italy); V.A.T. Number:
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
-Nome
-
-946.231.143.6
-
-Informazione per l’identificazione
-
 12869140157 (Italy) Ponte Francesco
 Morosini 59, 16126 Genova (GE), Italy
 Point of contact for ECL and PCL services. Used by the DIO subsidiary Marine Industries Group (MIG; now known
@@ -8246,6 +8233,7 @@ which is responsible for the design and
 construction of various marine structures
 and both military and non-military vessels. DIO was designated under UNSCR
 1737.
+
 187.
 
 ISIM Amin Limited
@@ -8273,9 +8261,19 @@ Isim Olive Limited
 147/1 Ste Lucia Street, 1185, Valetta –
 Registration number C 34479
 IRISL front company, owned or controlled by IRISL or an IRISL affiliate. It
+
+114
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
+Nome
+
+946.231.143.6
+
+Informazione per l’identificazione
+
 is the registered owner of a vessel owned
 by IRISL or an IRISL affiliate.
-
 190.
 
 Isim Sat Limited
@@ -8295,17 +8293,8 @@ Registration number C 45153
 IRISL front company, owned or controlled by IRISL or an IRISL affiliate. It
 is the registered owner of a vessel owned
 by IRISL or an IRISL affiliate.
-115
-
-946.231.143.6
 
 192.
-
-Commercio con l'estero
-
-Nome
-
-Informazione per l’identificazione
 
 ISIM Sea Crescent Ltd
 
@@ -8347,7 +8336,17 @@ IRISL front company, owned or controlled by IRISL or an IRISL affiliate. It
 is the registered owner of a vessel owned
 by IRISL or an IRISL affiliate.
 
+115
+
+946.231.143.6
+
 196.
+
+Commercio con l'estero
+
+Nome
+
+Informazione per l’identificazione
 
 ISI Maritime Limited (Malta)
 
@@ -8367,16 +8366,6 @@ IMO number of the vessel; 9387786
 IRISL front company, owned or controlled by IRISL or an IRISL affiliate. It
 is the registered owner of a vessel owned
 by IRISL or an IRISL affiliate.
-
-116
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
-946.231.143.6
-
-Nome
-
-Informazione per l’identificazione
 
 198.
 
@@ -8437,7 +8426,17 @@ Located at the same address in Malta as
 Woking Shipping Investments Ltd and
 the companies it owns.
 
+116
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
 204.
+
+946.231.143.6
+
+Nome
+
+Informazione per l’identificazione
 
 Key Charter Development
 Ltd
@@ -8465,16 +8464,6 @@ Khazer Shipping Lines
 No. 1, End of Shahid Mostafa
 Khomeini St., Tohid Square,
 P.O. Box 43145, Bandar Anzali
-117
-
-946.231.143.6
-
-Nome
-
-Commercio con l'estero
-
-Informazione per l’identificazione
-
 1711- 324, Iran; M. Khomeini St.,
 Ghazian, Bandar Anzali, Gilan, Iran
 100 % owned subsidiary of IRISL. Total
@@ -8482,6 +8471,7 @@ fleet of six vessels. Operates in the
 Caspian Sea. Has facilitated shipments
 involving UN- and US-designated entities, such as Bank Mellli, by shipping
 cargo of proliferation concern from countries like Russia and Kazakhstan to Iran.
+
 207.
 
 King Prosper Investments
@@ -8525,6 +8515,16 @@ Registration number C 38064
 IRISL subsidiary in charge of crew
 recruitment and personnel management.
 
+117
+
+946.231.143.6
+
+Nome
+
+Commercio con l'estero
+
+Informazione per l’identificazione
+
 IRISL front company, owned or controlled by IRISL or an IRISL affiliate. It
 is the registered owner of a vessel owned
 by IRISL or an IRISL affiliate.
@@ -8540,17 +8540,7 @@ Registration #C133993 (Cyprus), issued
 Lancelin Shipping Company Ltd is
 wholly-owned by IRISL. Ahmad Sarkandi is the manager of Lancelin Shipping.
 
-118
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
 212.
-
-946.231.143.6
-
-Nome
-
-Informazione per l’identificazione
 
 Lancing Shipping Company
 Limited
@@ -8595,13 +8585,23 @@ Lines (SAPID) that took over IRISL’s
 bulk services and routes and uses vessels
 previously owned by IRISL.
 The Hong Kong companies are: Insight
+
+118
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
+Nome
+
+946.231.143.6
+
+Informazione per l’identificazione
+
 World Ltd, Kingdom New Ltd, Logistic
 Smart Ltd, Neuman Ltd and New Desire
 Ltd.
 Technical management of the vessels is
 carried out by sanctioned Soroush
 Saramin Asatir (SSA).
-
 214.a Insight World Ltd
 
 15th Floor, Tower One, Lippo Centre, 89
@@ -8611,19 +8611,10 @@ Insight World Ltd is a Hong Kong based
 company, owned by Loweswater Ltd,
 whose ships are operated by Safiran
 Payam Darya Shipping Lines (SAPID)
-119
-
-946.231.143.6
-
-Nome
-
-Commercio con l'estero
-
-Informazione per l’identificazione
-
 that took over IRISL’s bulk services and
 routes and uses vessels previously owned
 and operated by IRISL.
+
 214.b Kingdom New Ltd
 
 15th Floor, Tower One, Lippo Centre, 89
@@ -8658,12 +8649,21 @@ IRISL.
 numbers: 8309646; 9167253
 Neuman Ltd is a Hong Kong based
 company, owned by Loweswater Ltd,
+119
+
+946.231.143.6
+
+Nome
+
+Commercio con l'estero
+
+Informazione per l’identificazione
+
 whose ships are operated by Safiran
 Payam Darya Shipping Lines (SAPID)
 that took over IRISL’s bulk services and
 routes and uses vessels previously owned
 and operated by IRISL.
-
 214.e New Desire LTD
 
 15th Floor, Tower One, Lippo Centre, 89
@@ -8674,29 +8674,18 @@ company, owned by Loweswater Ltd,
 whose ships are operated by Safiran
 Payam Darya Shipping Lines (SAPID)
 that took over IRISL’s bulk services and
-
-120
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
-Nome
-
-946.231.143.6
-
-Informazione per l’identificazione
-
 routes and uses vessels previously owned
 and operated by IRISL.
+
 215.
 
 Magna Carta Limited
-
-IRISL front company, owned or controlled by IRISL or an IRISL affiliate.
 
 216.
 
 Malship Shipping Agency
 
+IRISL front company, owned or controlled by IRISL or an IRISL affiliate.
 Registration number C 43447.
 IRISL front company, owned or controlled by IRISL or an IRISL affiliate.
 
@@ -8707,6 +8696,7 @@ Marble Shipping Limited
 
 143/1 Tower Road, Sliema, Slm 1604,
 Malta
+Owned or controlled by IRISL.
 
 218.
 
@@ -8717,15 +8707,13 @@ Room 1601, Workington Tower, 78
 Bonham Strand, Sheung Wan, Hong
 Kong; IMO number of the vessel:
 8320133
-
-Owned or controlled by IRISL.
-
 Owned or controlled by or acting on
 behalf of IRISL IRISL front company,
 owned or controlled by IRISL or an
 IRISL affiliate. It is the registered owner
 of a vessel owned by IRISL or an IRISL
 affiliate.
+
 219.
 
 Melodious Maritime
@@ -8740,18 +8728,28 @@ IRISL affiliate.
 
 220.
 
+120
+
 Metro Supreme International
 Ltd
 
 Room 1601, Workington Tower, 78
 Bonham Strand, Sheung Wan, Hong
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
+Nome
+
+946.231.143.6
+
+Informazione per l’identificazione
+
 Kong; IMO number of the vessel:
 8309672
 Owned or controlled by or acting on
 behalf of IRISL IRISL front company,
 owned or controlled by IRISL or an
 IRISL affiliate.
-
 221.
 
 Midhurst Shipping Company
@@ -8763,17 +8761,8 @@ number of the vessel: 9387815
 IRISL front company. It is the registered
 owner of a vessel owned by IRISL or an
 IRISL affiliate.
-121
-
-946.231.143.6
 
 222.
-
-Commercio con l'estero
-
-Nome
-
-Informazione per l’identificazione
 
 Mill Dene Ltd
 
@@ -8807,7 +8796,17 @@ that took over IRISL’s bulk services and
 routes and uses vessels previously owned
 and operated by IRISL.
 
+121
+
+946.231.143.6
+
+Nome
+
 222.b Alpha Effort Ltd
+
+Commercio con l'estero
+
+Informazione per l’identificazione
 
 15th Floor, Tower One, Lippo Centre, 89
 Queensway, Hong Kong; IMO number
@@ -8822,20 +8821,9 @@ and operated by IRISL.
 
 222.c Best Precise Ltd
 
-122
-
 15th Floor, Tower One, Lippo Centre, 89
 Queensway, Hong Kong; IMO numbers:
 8309593; 9051650
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
-Nome
-
-946.231.143.6
-
-Informazione per l’identificazione
-
 Best Precise Ltd is a Hong Kong based
 company, owned by Mill Dene Ltd,
 whose ships are operated by Safiran
@@ -8843,6 +8831,7 @@ Payam Darya Shipping Lines (SAPID)
 that took over IRISL’s bulk services and
 routes and uses vessels previously owned
 and operated by IRISL.
+
 222.d Concept Giant Ltd
 
 15th Floor, Tower One, Lippo Centre, 89
@@ -8874,8 +8863,19 @@ and operated by IRISL.
 Modality Ltd
 
 No: C 49549
-IRISL front company, owned or controlled by IRISL or an IRISL affiliate.
+IRISL front company, owned or con-
 
+122
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
+Nome
+
+946.231.143.6
+
+Informazione per l’identificazione
+
+trolled by IRISL or an IRISL affiliate.
 224.
 
 Modern Elegant Development
@@ -8890,12 +8890,6 @@ behalf of IRISL IRISL front company. It
 is the registered owner of a vessel owned
 by IRISL or an IRISL affiliate.
 
-123
-
-946.231.143.6
-
-Nome
-
 225.
 
 ...
@@ -8904,10 +8898,6 @@ Nome
 
 Mount Everest Maritime
 Incorporation
-
-Commercio con l'estero
-
-Informazione per l’identificazione
 
 Registration number 5586846; IMO
 number: 9283019
@@ -8963,13 +8953,20 @@ NHL Nordland GmbH
 Kattrepelsbrücke 1, 20095 Hamburg,
 Germany
 Owned or controlled by or acting on
+123
+
+946.231.143.6
+
+Nome
+
+Commercio con l'estero
+
+Informazione per l’identificazione
+
 behalf of IRISL IRISL front company,
 owned or controlled by IRISL or an
 IRISL affiliate.
-
 232.
-
-124
 
 Oasis Freight Agency
 
@@ -8979,15 +8976,6 @@ Dubai UAE; Sharaf Building, 1st Floor,
 Al Mankhool St., Bur Dubai, P.O. Box
 5562, Dubai, United Arab Emirates;
 Sharaf Building, No. 4, 2nd Floor, Al
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
-Nome
-
-946.231.143.6
-
-Informazione per l’identificazione
-
 Meena Road, Opposite Customs, Dubai,
 United Arab Emirates, Kayed Ahli
 Building, Jamal Abdul Nasser Road
@@ -8996,6 +8984,7 @@ Building, Jamal Abdul Nasser Road
 Acted on behalf of IRISL in the UAE.
 Has been replaced by Good Luck Shipping Company which is also designated
 for acting on behalf of IRISL
+
 233.
 
 Ocean Capital Administration
@@ -9024,6 +9013,8 @@ Owned or controlled by IRISL
 
 234.a First Ocean GMBH & Co. KG
 
+124
+
 Schottweg 5, Hamburg 22087, Germany;
 c/o Islamic Republic of Iran Shipping
 Lines (IRISL), No. 37, Aseman Tower,
@@ -9032,22 +9023,20 @@ P.O. Box 19395-1311, Tehran, Iran;
 Business Registration Document #
 HRA102601 (Germany) issued 19 September 2005 Email Address
 smd@irisl.net; Website www.irisl. net;
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
+Nome
+
+946.231.143.6
+
+Informazione per l’identificazione
+
 Telephone: 00982120100488; Fax:
 00982120100486; IMO number:
 9349576
 Owned or controlled by IRISL
-
-125
-
-946.231.143.6
-
 235.
-
-Commercio con l'estero
-
-Nome
-
-Informazione per l’identificazione
 
 Second Ocean Administration
 GMBH
@@ -9104,25 +9093,24 @@ Website www.irisl. net; Telephone:
 
 Schottweg 5, Hamburg 22087, Germany;
 Business Registration Document #
-HRB94314 (Germany) issued 21 July
-2005
 
 Owned or controlled by IRISL
 Fourth Ocean Administration
 GmbH
 
-Owned or controlled by IRISL.
-
-126
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
-Nome
+125
 
 946.231.143.6
 
+Nome
+
+Commercio con l'estero
+
 Informazione per l’identificazione
 
+HRB94314 (Germany) issued 21 July
+2005
+Owned or controlled by IRISL.
 237.a Fourth Ocean GmbH & Co.
 KG
 
@@ -9136,19 +9124,19 @@ HRA102600 (Germany) issued 19 September 2005; Email Address smd@irisl.
 net; Website www.irisl. net; Telephone:
 00494070383392; Telephone:
 00982120100488; Fax: 00982120100486
+Owned or controlled by IRISL.
 
 238.
+
+Fifth Ocean Administration
+GMBH
 
 Schottweg 5, Hamburg 22087, Germany;
 Business Registration Document #
 HRB94315 (Germany) issued 21 July
 2005
-
-Owned or controlled by IRISL.
-Fifth Ocean Administration
-GMBH
-
 Owned or controlled by IRISL
+
 238.a Fifth Ocean GMBH & CO.
 KG
 
@@ -9163,39 +9151,40 @@ hdslines.com; Telephone:
 00494070383392; Telephone:
 00982126100733; Fax:
 00982120100734; IMO number 9349667
+Owned or controlled by IRISL
 
 239.
+
+Sixth Ocean Administration
+GMBH
 
 Schottweg 5, Hamburg 22087, Germany;
 Business Registration Document #
 HRB94316 (Germany) issued 21 July
 2005
-
 Owned or controlled by IRISL
-Sixth Ocean Administration
-GMBH
 
-Owned or controlled by IRISL
 239.a Sixth Ocean GMBH & CO.
 KG
+
+126
 
 Schottweg 5, Hamburg 22087, Germany;
 c/o Hafiz Darya Shipping Co, No 60,
 Ehteshamiyeh Square, 7th Neyestan
 Street, Pasdaran Avenue, Tehran, Iran;
-Business Registration Document #
-HRA102501 (Germany) issued
-24 August 2005; Email Address
-127
 
-946.231.143.6
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
 Nome
 
-Commercio con l'estero
+946.231.143.6
 
 Informazione per l’identificazione
 
+Business Registration Document #
+HRA102501 (Germany) issued
+24 August 2005; Email Address
 info@hdslines.com; Website www.
 hdslines.com; Telephone:
 00982126100733; Fax:
@@ -9237,7 +9226,6 @@ Schottweg 5, Hamburg 22087, Germany;
 Business Registration Document #
 HRB94633 (Germany) issued 24 August
 2005
-Owned or controlled by IRISL
 
 241.a Eighth Ocean GmbH & CO.
 KG
@@ -9252,21 +9240,23 @@ HRA102533 (Germany) issued 1 Sep
 2005; Email Address smd@irisl.net;
 Website www.irisl. net; Telephone:
 00982120100488; Fax:
-00982120100486; IMO number:
-9165803
+
 Owned or controlled by IRISL
 
-128
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
-242.
+127
 
 946.231.143.6
 
 Nome
 
+Commercio con l'estero
+
 Informazione per l’identificazione
+
+00982120100486; IMO number:
+9165803
+Owned or controlled by IRISL
+242.
 
 Ninth Ocean Administration
 GmbH
@@ -9291,19 +9281,17 @@ smd@irisl.net; Website www.irisl. net;
 Telephone: 00982120100488; Fax:
 00982120100486; IMO number:
 9165798
+Owned or controlled by IRISL
 
 243.
 
-Schottweg 5, Hamburg 22087, Germany
-
-Owned or controlled by IRISL
 Tenth Ocean Administration
 GmbH
 
-Owned or controlled by IRISL
-
 243.a Tenth Ocean GmbH & CO. KG
 
+Schottweg 5, Hamburg 22087, Germany
+Owned or controlled by IRISL
 c/o Islamic Republic of Iran Shipping
 Lines (IRISL), No. 37, Aseman Tower,
 Sayyade Shirazee Square, Pasdaran Ave.,
@@ -9314,19 +9302,29 @@ HRA102679 (Germany) issued 27 September 2005; Email Address
 smd@irisl.net; Website www.irisl. net;
 Telephone: 00982120100488; Fax:
 00982120100486 IMO number: 9165815
+Owned or controlled by IRISL
 
 244.
+
+Eleventh Ocean Administration
+GmbH
 
 Schottweg 5, Hamburg 22087, Germany;
 Business Registration Document #
 HRB94632 (Germany) issued 24 August
 2005
-
 Owned or controlled by IRISL
-Eleventh Ocean Administration
-GmbH
 
-Owned or controlled by IRISL
+128
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
+Nome
+
+946.231.143.6
+
+Informazione per l’identificazione
+
 244.a Eleventh Ocean GmbH &
 CO. KG
 
@@ -9334,16 +9332,6 @@ c/o Islamic Republic of Iran Shipping
 Lines (IRISL), No. 37, Aseman Tower,
 Sayyade Shirazee Square, Pasdaran Ave.,
 P.O. Box 19395-1311, Tehran, Iran;
-129
-
-946.231.143.6
-
-Nome
-
-Commercio con l'estero
-
-Informazione per l’identificazione
-
 Schottweg 5, Hamburg 22087, Germany;
 Business Registration Document #
 HRA102544 (Germany) issued 9 September 2005; Email Address
@@ -9352,18 +9340,19 @@ Telephone: 004940302930; Telephone:
 00982120100488; Fax:
 00982120100486; IMO number:
 9209324
-Owned or controlled by IRISL
-245.
 
-Twelfth Ocean Administration
-GmbH
+245.
 
 Schottweg 5, Hamburg 22087, Germany;
 Business Registration Document #
 HRB94573 (Germany) issued 18 August
 2005
-Owned or controlled by IRISL.
 
+Owned or controlled by IRISL
+Twelfth Ocean Administration
+GmbH
+
+Owned or controlled by IRISL.
 245.a Twelfth Ocean GmbH & Co.
 KG
 
@@ -9376,7 +9365,6 @@ HRA102506 (Germany) issued 25 August 2005; Email Address info@
 hdslines.com; Website
 www.hdslines.com; Telephone:
 00982126100733; Fax: 00982120100734
-Owned or controlled by IRISL.
 
 246.
 
@@ -9398,23 +9386,23 @@ HRA104149 (Germany) issued 10 July
 2006; Email Address smd@irisl.net;
 Website www.irisl. net; Telephone:
 00982120100488; Fax:
-00982120100486; IMO number:
-9328900
 
+Owned or controlled by IRISL.
 Owned or controlled by IRISL
 
-Owned or controlled by IRISL
-
-130
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
-Nome
+129
 
 946.231.143.6
 
+Nome
+
+Commercio con l'estero
+
 Informazione per l’identificazione
 
+00982120100486; IMO number:
+9328900
+Owned or controlled by IRISL
 246.b Fourteenth Ocean Administration Schottweg 5, Hamburg 22087, Germany
 GmbH
 Owned or controlled by IRISL.
@@ -9432,15 +9420,14 @@ HRA104174 (Germany) issued
 smd@irisl.net; Website www.irisl.net;
 Telephone: 00982120100488;
 Fax: 00982120100486
+Owned or controlled by IRISL.
 
 247.
 
-Schottweg 5, Hamburg 22087, Germany
-
-Owned or controlled by IRISL.
 Fifteenth Ocean Administration
 GmbH
 
+Schottweg 5, Hamburg 22087, Germany
 Owned or controlled by IRISL
 
 247.a Fifteenth Ocean GmbH & CO. KG Schottweg 5, Hamburg 22087, Germany;
@@ -9473,20 +9460,20 @@ P.O. Box 19395-1311, Tehran, Iran;
 Email Address smd@ irisl.net; Website
 www. irisl.net;
 Telephone: 00982120100488; Fax:
-00982120100486
-Owned or controlled by IRISL.
 
-131
+130
 
-946.231.143.6
-
-249.
-
-Commercio con l'estero
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
 Nome
 
+946.231.143.6
+
 Informazione per l’identificazione
+
+00982120100486
+Owned or controlled by IRISL.
+249.
 
 Ocean Express Agencies Private
 Limited
@@ -9541,13 +9528,13 @@ used on bills of lading in order to circumvent sanctions. It continues to be
 involved in the scheduling of IRISL
 ships.
 
-132
+131
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+946.231.143.6
 
 253.
 
-946.231.143.6
+Commercio con l'estero
 
 Nome
 
@@ -9618,14 +9605,15 @@ Safiran Payam Darya
 Shipping Lines
 a.k.a.
 
+132
+
 No 1 Eighth Narengestan, Artesh Street,
 Farmanieh, PO Box 19635- 1116,
 Tehran, Iran; Alternative address: 33
 Eighth Narenjestan, Artesh Street, PO
 Box 19635-1116, Tehran, Iran; Alternative Address: Third Floor of IRISL’s
-133
 
-946.231.143.6
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
 Nome
 
@@ -9660,7 +9648,7 @@ a.k.a.
 
 260.
 
-Commercio con l'estero
+946.231.143.6
 
 Shallon Ltd
 
@@ -9699,14 +9687,13 @@ Queensway, Hong Kong; IMO number:
 8309701
 Smart Day Holdings Ltd is a Hong Kong
 based company, owned by Shallon Ltd,
+133
 
-134
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+946.231.143.6
 
 Nome
 
-946.231.143.6
+Commercio con l'estero
 
 Informazione per l’identificazione
 
@@ -9772,13 +9759,14 @@ sq., Pasdaran ave., P.O. Box 1587553
 1351, Tehran, Iran; No 13, 1st Floor,
 Abgan Alley, Aban ave., Karimkhan
 Zand Blvd, Tehran 15976, Iran.
-135
 
-946.231.143.6
+134
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
 Nome
 
-Commercio con l'estero
+946.231.143.6
 
 Informazione per l’identificazione
 
@@ -9858,13 +9846,13 @@ loading and unloading.
 
 Hoopad Darya Shipping Agent
 
-136
+135
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+946.231.143.6
 
 269.
 
-946.231.143.6
+Commercio con l'estero
 
 Nome
 
@@ -9922,13 +9910,14 @@ and operated by IRISL.
 Queensway, Hong Kong; IMO number:
 8309684
 Partner Century Ltd is a Hong Kong
-137
 
-946.231.143.6
+136
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
 Nome
 
-Commercio con l'estero
+946.231.143.6
 
 Informazione per l’identificazione
 
@@ -9980,15 +9969,15 @@ IRISL.
 
 271.
 
-138
-
 Statira Maritime Incorporation
 
 IRISL front company, owned or controlled by IRISL or an IRISL affiliate. It
 is the registered owner of a vessel owned
 by IRISL or an IRISL affiliate.
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+137
+
+946.231.143.6
 
 Nome
 
@@ -10000,7 +9989,7 @@ Nome
 
 Tamalaris Consolidated Ltd
 
-946.231.143.6
+Commercio con l'estero
 
 Informazione per l’identificazione
 
@@ -10063,6 +10052,8 @@ Valfajr 8th Shipping Line Co.
 a.k.a.
 Valfajr
 
+138
+
 No 119, Corner Shabnam Ally, Shoaa
 Square Ghaem-Magam Farahani, Tehran,
 Iran, P.O. Box 15875/4155; Alt. Loc.:
@@ -10072,13 +10063,11 @@ Shahid Azodi St. Karim Khan Zand Zand
 Ave., Abiar Alley. PO Box 4155, Tehran,
 Iran
 
-139
-
-946.231.143.6
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
 Nome
 
-Commercio con l'estero
+946.231.143.6
 
 Informazione per l’identificazione
 
@@ -10133,16 +10122,16 @@ Company Limited, Vobster Shipping
 Company which are all located at the
 same address in Malta.
 
-140
+139
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+946.231.143.6
 
 Nome
 
 283.a Shere Shipping Company
 Limited
 
-946.231.143.6
+Commercio con l'estero
 
 Informazione per l’identificazione
 
@@ -10187,37 +10176,6 @@ Zeta Neri Navigation
 Registration number C 38069
 IRISL front company, owned or controlled by IRISL or an IRISL affiliate.
 
-285.
-
-Bank Tejarat
-
-Taleghani Br. 130, Taleghani Ave.
-P.O.Box: 11365 - 5416, Tehran
-Tel.: 88826690, Tlx.: 226641 TJTA IR.,
-Fax: 88893641, Website
-www.tejaratbank.ir
-Bank Tejarat is a partly State owned
-bank. It has directly facilitated Iran’s
-nuclear efforts. For example, in 2011,
-Bank Tejarat facilitated the movement of
-tens of millions of dollars in an effort to
-assist the UN designated Atomic Energy
-Organisation of Iran’s ongoing effort to
-acquire yellowcake uranium. The AEOI
-is the main Iranian organisation for
-research and development of nuclear
-141
-
-946.231.143.6
-
-Commercio con l'estero
-
-Nome
-
-Informazione per l’identificazione
-
-technology, and manages fissile material
-production programs.
 291.
 
 BIIS Maritime Limited
@@ -10229,8 +10187,8 @@ Hind
 292.
 
 Darya Delalan Sefid Khazar Ship- M. Khomeini St., Ghazian, Bandar Anzil,
-ping Company (Iran)
 Gilan, Iran No. 1, End of Shahid Mostafa
+ping Company (Iran)
 Khomeini St., Tohid Square, Bandar
 a.k.a.
 Anzali, 1711-324, Iran
@@ -10240,6 +10198,17 @@ pany
 a.k.a.
 Khazar Shipping Co.
 a.k.a.
+
+140
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
+Nome
+
+946.231.143.6
+
+Informazione per l’identificazione
+
 KSSL
 a.k.a.
 Daryaye Khazar (Caspian Sea) Co.
@@ -10275,18 +10244,6 @@ Former Head of the Atomic Energy
 Organisation of Iran (AEOI). The AEOI
 oversees Iran’s nuclear programme and is
 designated under UNSCR 1737 (2006).
-
-142
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
-946.231.143.6
-
-Cognome
-
-Nome
-
-Informazione per l’identificazione
 
 3.
 
@@ -10325,6 +10282,17 @@ METFAZ
 6.
 
 ...
+141
+
+946.231.143.6
+
+Commercio con l'estero
+
+Cognome
+
+Nome
+
+Informazione per l’identificazione
 
 7.
 
@@ -10379,22 +10347,11 @@ subordinate to UN designated Feridun
 Abbasi Davani. Has been involved in the
 Iranian nuclear programme since at least
 2002, including as the former head of
-143
-
-946.231.143.6
-
-Cognome
-
-Commercio con l'estero
-
-Nome
-
-Informazione per l’identificazione
-
 procurement and logistics at AMAD,
 where he was responsible for using front
 companies such as Kimia Madan to procure equipment and material for Iran’s
 nuclear weapons programme.
+
 11.
 
 Brojerdi
@@ -10420,7 +10377,19 @@ Sarzamin Asatir Ship Management Co.
 (SAPID), and Hafiz Darya Shipping Co.
 (HDS), known IRISL affiliates.
 
+142
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
 13.
+
+946.231.143.6
+
+Cognome
+
+Nome
+
+Informazione per l’identificazione
 
 Daneshjoo
 
@@ -10469,8 +10438,6 @@ Malta Limited, alias Royal Med Shipping
 Company.
 17.
 
-144
-
 Fadavi
 
 Ali
@@ -10478,17 +10445,7 @@ Ali
 Rear Admiral; Commander of IRGC
 Navy.
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
 18.
-
-946.231.143.6
-
-Cognome
-
-Nome
-
-Informazione per l’identificazione
 
 Faqihian
 
@@ -10498,6 +10455,11 @@ Address of NFPC: AEOI-NFPD,
 P.O.Box: 11365-8486, Tehran/Iran
 
 or
+
+19.
+
+Farahi
+
 Hossein
 
 Dr.; Deputy and Director-General of the
@@ -10509,17 +10471,25 @@ and is designated under UNSCR 1737
 by the IAEA Board and Security Council
 to suspend.
 
-19.
-
-Farahi
-
 Seyyed Mahdi
 
 IRGC Brigadier-General; Managing
 Director of the Defence Industries Organisation (DIO) which is designated under
 UNSCR 1737 (2006).
 
+143
+
+946.231.143.6
+
 20.
+
+Commercio con l'estero
+
+Cognome
+
+Nome
+
+Informazione per l’identificazione
 
 Fard
 
@@ -10543,7 +10513,6 @@ Fatah
 Parviz
 
 Born 1961
-Khatam al Anbiya’s number two
 
 22.
 
@@ -10561,24 +10530,15 @@ which is IRISL’s regional office in Singapore.
 Golparvar
 
 Gholam Hossein Born on 23 January 1957, Iranian.
+
+Khatam al Anbiya’s number two
+
 Fomer commercial manager of IRISL,
 deputy Managing Director and shareholder of the Rahbaran Omid Darya
 Shipmanagement Company, Executive
 Director and shareholder of the Sapid
 Shipping Company, a subsidiary of sanctioned IRISL, deputy Managing Director
 and shareholder of HDSL, member of the
-145
-
-946.231.143.6
-
-Cognome
-
-Commercio con l'estero
-
-Nome
-
-Informazione per l’identificazione
-
 board of directors of the sanctioned IranoHind Shipping Company.
 24.
 
@@ -10613,11 +10573,23 @@ Milad
 Date of birth 20.9.74; An Iranian national
 supplying goods, mostly metals, to UNdesignated SHIG front companies. Delivered goods to SHIG between January and
 November 2010. Payments for some of
+
+144
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
+Cognome
+
+Nome
+
+946.231.143.6
+
+Informazione per l’identificazione
+
 the goods were made at the central branch
 of EU- designated Export Development
 Bank of Iran (EDBI) in Tehran after
 November 2010.
-
 28.
 
 Jafari
@@ -10648,11 +10620,11 @@ Deputy Head of the Atomic Energy Organisation of Iran
 
 31.
 
-32.
-
 Karimian
 
 Ali
+
+32.
 
 Khalilipour
 
@@ -10682,19 +10654,6 @@ Head of AEOI’s Tehran Nuclear Research
 Centre. The IAEA is continuing to seek
 clarification from Iran about plutonium
 separation experiments carried out at the
-
-146
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
-Cognome
-
-Nome
-
-946.231.143.6
-
-Informazione per l’identificazione
-
 TNRC, including about the presence of
 HEU particles in environmental samples
 taken at the Karaj Waste Storage Facility
@@ -10703,6 +10662,7 @@ uranium targets used in those experiments
 are located. The AEOI oversees Iran’s
 nuclear programme and is designated
 under UNSCR 1737 (2006).
+
 34.
 
 Khansari
@@ -10730,19 +10690,30 @@ Fereydoun
 Born on 7/11/1943 in Iran. Passport no
 05HK31387 issued on 1/1/2002 in Iran,
 valid until 7/8/2010. Acquired French
+145
+
+946.231.143.6
+
+Cognome
+
+Commercio con l'estero
+
+Nome
+
+Informazione per l’identificazione
+
 nationality on 7/5/2008.
 Director of Fulmen
-
 37.
 
 Mahmudzadeh Ebrahim
 
-Managing Director of Iran Electronic
-Industries
-
 38.
 
 ...
+
+Managing Director of Iran Electronic
+Industries
 
 39.
 
@@ -10786,6 +10757,10 @@ Management Board of Sina Bank.
 
 Movasaghnia
 
+44.
+
+Nabipour
+
 Mohammad
 Reza
 
@@ -10794,10 +10769,6 @@ Group (SAIG), also known as the Cruise
 Missile Industry Group. This organisation
 was designated under UNSCR 1747
 (2007).
-
-44.
-
-Nabipour
 
 Ghasem
 
@@ -10808,26 +10779,16 @@ a.k.a.
 Managing Director and shareholder of
 Rahbaran Omid Darya Shipmanagement
 Company, the new name for the Soroush
-
-M T Khabbazi
-
-147
-
-946.231.143.6
-
-Cognome
-
-Commercio con l'estero
-
-Nome
-
-Informazione per l’identificazione
-
 Sarzamin Asatir Ship Management Company (a.k.a. Soroush Saramin Asatir Ship
 Management Company) (SSA SMC)
 designated on the European Union lists, in
+
+M T Khabbazi
+
 charge of IRISL’s technical ship management. NABIPOUR is shipping manager for IRISL.
 45.
+
+146
 
 Naccache
 
@@ -10836,6 +10797,16 @@ Anis
 Administrator of Barzagani Tejarat
 Tavanmad Saccal companies; his company has attempted to procure sensitive
 goods for entities designated under Resolution 1737 (2006).
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
+946.231.143.6
+
+Cognome
+
+Nome
+
+Informazione per l’identificazione
 
 46.
 
@@ -10897,8 +10868,6 @@ Acena Shipping Company.
 
 51.
 
-148
-
 Pakpur
 
 Mohammad
@@ -10906,15 +10875,7 @@ Mohammad
 Brigadier General; Commander of IRGC
 Ground Forces.
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
 52.
-
-Cognome
-
-Nome
-
-Informazione per l’identificazione
 
 Qasemi
 
@@ -10924,18 +10885,9 @@ Born in 1961.
 
 or
 
-946.231.143.6
-
 Commander of Khatam al-Anbiya.
 
 Ghasemi
-Naser
-
-Engineer; Deputy Head of the AEOI. The
-AEOI oversees Iran’s nuclear programme
-and is designated under UNSCR 1737
-(2006).
-
 53.
 
 Rastkhah
@@ -10948,8 +10900,27 @@ Nuclear Reactors Fuel Company
 oversees and issues tenders to procurement companies for sensitive procurement
 work required at the Fuel Manufacturing
 Plant (FMP), the Zirconium Powder Plant
-(ZPP) and the Uranium Conversion Facility (UCF).
 
+Naser
+
+Engineer; Deputy Head of the AEOI. The
+AEOI oversees Iran’s nuclear programme
+and is designated under UNSCR 1737
+(2006).
+
+147
+
+946.231.143.6
+
+Cognome
+
+Commercio con l'estero
+
+Nome
+
+Informazione per l’identificazione
+
+(ZPP) and the Uranium Conversion Facility (UCF).
 55.
 
 Sadat Rasool
@@ -10972,7 +10943,7 @@ IRGC.
 
 57.
 
-Salehi58
+Salehi59
 
 Ali Akbar
 
@@ -11003,24 +10974,8 @@ shareholder.
 
 Shafi’i Rudsari Mohammad
 
-58
-
-Il divieto di ingresso e di transito di cui all’art. 18 cpv. 1 non si applica.
-
 Rear Admiral; former MODAFL Deputy
 for Coordination.
-
-149
-
-946.231.143.6
-
-Commercio con l'estero
-
-Cognome
-
-Nome
-
-Informazione per l’identificazione
 
 61.
 
@@ -11054,6 +11009,22 @@ the facility that produces the feed material
 Natanz. On 27 August 2006, Solat Sana
 received a special award from President
 Ahmadinejad for his role.
+
+59
+
+Il divieto di ingresso e di transito di cui all’art. 18 cpv. 1 non si applica.
+
+148
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
+946.231.143.6
+
+Cognome
+
+Nome
+
+Informazione per l’identificazione
 
 64.
 
@@ -11111,8 +11082,6 @@ IRISL or its affiliates.
 
 69.
 
-150
-
 Vahidi
 
 Ahmad
@@ -11120,16 +11089,6 @@ Ahmad
 IRGC Brigadier-General; Minister of the
 MODAFL and former Deputy Head of
 MODAFL.
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
-
-946.231.143.6
-
-Cognome
-
-Nome
-
-Informazione per l’identificazione
 
 70.
 
@@ -11161,17 +11120,29 @@ Nouri
 
 Ali Ashraf
 
+IRGC Deputy Commander, IRGC Political Bureau Chief
+
+149
+
+946.231.143.6
+
+74.
+
+Cognome
+
+Nome
+
 Saidi
 
 Hojatoleslam Ali Representative of the Supreme Leader to
 the IRGC
 a.k.a.
 
-74.
-
 a.k.a.
 
 75.
+
+Commercio con l'estero
 
 Saeedi
 
@@ -11190,7 +11161,7 @@ Hajizadeh
 
 Amir Ali
 
-IRGC Deputy Commander, IRGC Political Bureau Chief
+Informazione per l’identificazione
 
 IRGC Air Force Commander, Brigadier
 General
@@ -11225,27 +11196,21 @@ Pilot Fuel Enrichment Plant
 Physics Research Centre
 Shahid Bagheri Industrial Group
 
-151
-
-946.231.143.6
-
 SHIG
 UCF
 UNSCR
-
-152
 
 Shahid Hemmat Industrial Group
 Uranium Conversion Facility
 United Nations Security Council Resolution
 
-Commercio con l'estero
+150
 
 946.231.143.6
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
-Allegato 759
+Allegato 760
 (art. 10 cpv. 1 e 19 lett. b)
 
 Persone fisiche, imprese e organizzazioni alle quali si applicano i
@@ -11318,12 +11283,12 @@ and played a key role in violent suppression of protesters in 2009. Responsible 
 the crackdown of protests through Ashura
 events (December 2009) and since.
 
-59
+60
 
 Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
 
-153
+151
 
 946.231.143.6
 
@@ -11405,7 +11370,7 @@ As Deputy Chief of National Police since
 2008, Radan was responsible for beatings,
 murder, and arbitrary arrests and detentions against protestors that were committed by the police forces.
 
-154
+152
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
@@ -11485,7 +11450,7 @@ accused were denied their rights, an
 attorney. He also carries responsibility for
 the Kahrizak abuses.
 
-155
+153
 
 946.231.143.6
 
@@ -11564,7 +11529,7 @@ reformists, human rights activists, and
 members of the media, as part of a broad
 crackdown on the political opposition.
 
-156
+154
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
@@ -11639,7 +11604,7 @@ during unfair trials against human rights
 activists and has issued several death
 sentences for protesters.
 
-157
+155
 
 946.231.143.6
 
@@ -11733,7 +11698,7 @@ massive detention of political protesters
 and covering up abuses performed in the
 jailing system.
 
-158
+156
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
@@ -11810,7 +11775,7 @@ university dorms in June 2009, when
 according to an Iranian Majlis commission, more than 100 students were injured
 by the police and Basiji.
 
-159
+157
 
 946.231.143.6
 
@@ -11881,7 +11846,7 @@ a.k.a.
 Maj- Gen Dr
 Seyed Hassan
 
-160
+158
 
 Chief of Staff of Iran’s Joined Armed
 Forces. Also member of the Supreme
@@ -11959,7 +11924,7 @@ who were trying to leave the country after
 the crackdown started – including inside
 the international zone.
 
-161
+159
 
 946.231.143.6
 
@@ -12034,7 +11999,7 @@ Command posted still images of the faces
 of people, allegedly taken during postelection demonstrations. Attached was an
 appeal to Iranians to «identify the rioters».
 
-162
+160
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
@@ -12109,7 +12074,7 @@ thousands of investigations and indictments of reformists and political opponent
 violations in the repression of persons
 who speak up in defence of their legitimate rights, including freedom of expression.
 
-163
+161
 
 946.231.143.6
 
@@ -12179,7 +12144,7 @@ Tamaddon
 a.k.a.
 Tamadon
 
-164
+162
 
 Morteza
 
@@ -12259,7 +12224,7 @@ contributing to the excessive and increasing use of the death penalty.
 
 MohammadBagher
 
-165
+163
 
 946.231.143.6
 
@@ -12318,7 +12283,7 @@ Heidar
 a.k.a.
 Haidar
 
-166
+164
 
 Minister of Intelligence. Under his leadership, the Ministry of Intelligence has
 continued the practices of widespread
@@ -12388,7 +12353,7 @@ campaign for the recruitment of government hackers in order to achieve better
 control of information on the internet and
 attack «dangerous» sites.
 
-167
+165
 
 946.231.143.6
 
@@ -12456,7 +12421,7 @@ makes him the key figure in the transmission of orders emanating from the Office
 of the Guide to the Pasdaran’s repression
 apparatus.
 
-168
+166
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
@@ -12560,7 +12525,7 @@ Mohamed
 Colonel and Deputy of IRGC technical
 and cyber intelligence. Responsible for
 the arrests and torture of bloggers/journalists.
-169
+167
 
 946.231.143.6
 
@@ -12612,4 +12577,4 @@ POB
 
 Place of Birth
 
-170
+168
