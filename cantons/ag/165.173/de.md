@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.173"
 title: "Verordnung über Prüfungsentschädigungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/2196/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/2197/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/776"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über Prüfungsentschädigungen
-Vom 20. Dezember 2000 (Stand 1. Januar 2008)
+Vom 20. Dezember 2000 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 4 Abs. 3 und § 6 des Dekretes über Spesen, Sitzungsgelder und übrige
@@ -23,10 +23,7 @@ beschliesst:
 Entschädigungen für Prüfungsabnahmen
 1
 Die Entschädigung der Prüfungskommissionsmitglieder sowie der Prüfungsexpertinnen und -experten beträgt
-a)
-für die Notariatsprüfung:
-1.
-Fr. 110.– pro aufgewendete Stunde;
+a) * …
 b) * für Prüfungen an kantonalen Schulen:
 1.
 pauschal Fr. 320.– für den ganzen Tag,
@@ -45,6 +42,13 @@ Fr. 45.– beziehungsweise Fr. 34.– pro Stunde ausgerichtet.
 
 1
 
+§ 3
+…*
+
+Änderung geltenden Rechts
+
+1
+
 1)
 
 SAR 165.170
@@ -55,16 +59,13 @@ AGS 2001 S. 5
 1
 
 165.173
-§ 3
-Änderung geltenden Rechts
-1
-Die Verordnung über die Prüfungen für Notare und urkundsberechtigte Gemeindeschreiber vom 14. Juni 1982 1) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
 2
+
 Die Verordnung über die Entschädigung der Expertentätigkeit an Prüfungen im
-Rahmen der Berufsbildungsgesetzgebung vom 14. Januar 1991 2) wird wie folgt
+Rahmen der Berufsbildungsgesetzgebung vom 14. Januar 1991 1) wird wie folgt
 geändert:
 Text im betreffenden Erlass eingefügt.
+
 § 4
 Publikation und Inkrafttreten
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. April
@@ -80,11 +81,9 @@ Staatsschreiber
 PFIRTER
 
 1)
-2)
 
 2
 
-AGS Bd. 10 S. 673; Bd. 14 S. 81 (SAR 295.133)
 AGS Bd. 13 S. 417; aufgehoben (AGS 2007 S. 420)
 
 165.173
@@ -94,26 +93,36 @@ Beschluss
 05.11.2003
 05.11.2003
 07.11.2007
+04.07.2012
+04.07.2012
 
 Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2008
+01.01.2013
+01.01.2013
 
 Element
 § 1 Abs. 1, lit. b)
 §2
 § 1 Abs. 1, lit. c)
+§ 1 Abs. 1, lit. a)
+§ 3 Abs. 1
 
 Änderung
 geändert
 totalrevidiert
+aufgehoben
+aufgehoben
 aufgehoben
 
 AGS Fundstelle
 AGS 2003 S. 319
 AGS 2003 S. 319
 AGS 2007 S. 419
+AGS 2012/4-12
+AGS 2012/4-12
 
 3
 
@@ -121,28 +130,38 @@ AGS 2007 S. 419
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 1 Abs. 1, lit. a)
 § 1 Abs. 1, lit. b)
 § 1 Abs. 1, lit. c)
 §2
+§ 3 Abs. 1
 
 4
 
 Beschluss
+04.07.2012
 05.11.2003
 07.11.2007
 05.11.2003
+04.07.2012
 
 Inkrafttreten
+01.01.2013
 01.01.2004
 01.01.2008
 01.01.2004
+01.01.2013
 
 Änderung
+aufgehoben
 geändert
 aufgehoben
 totalrevidiert
+aufgehoben
 
 AGS Fundstelle
+AGS 2012/4-12
 AGS 2003 S. 319
 AGS 2007 S. 419
 AGS 2003 S. 319
+AGS 2012/4-12
