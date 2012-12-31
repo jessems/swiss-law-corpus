@@ -1,25 +1,25 @@
 ---
 jurisdiction: "GE"
 number: "J 3 05.20"
-title: "Règlement fixant le tarif-cadre des prestations fournies par la Fondation des services d'aide et de soins à domicile et Sitex SA en matière de soins aigus et de transition"
+title: "Règlement fixant le tarif-cadre des prestations fournies par l’Institution de maintien, d'aide et de soins à domicile et Sitex SA en matière de soins aigus et de transition"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/172305/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/190630/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31133"
 format: "pdf"
 ---
 
 Règlement fixant le tarif-cadre des prestations
-fournies par la Fondation des services d'aide et
-de soins à domicile et Sitex SA en matière de
-soins aigus et de transition
+fournies par l’Institution de maintien, d'aide et de
+soins à domicile(1) et Sitex SA en matière de soins
+aigus et de transition
 (RTCADom)
 
 J 3 05.20
 
 Tableau historique
 du 20 avril 2011
-(Entrée en vigueur : 1 er janvier 2011)
+(Entrée en vigueur : 1er janvier 2011)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 25a et 47 de la loi fédérale sur l'assurance-maladie, du 18 mars 1994;
@@ -35,8 +35,8 @@ vu la consultation menée auprès de la Fondation des services d'aide et de soin
 vu l'avis du surveillant des prix du 25 février 2011,
 arrête :
 Art. 1 Objet
-Le présent règlement a pour objet de fixer, en cas de régime sans convention, le tarif des prestations de soins aigus et de transition fournies par la Fondation des services d'aide et de
-soins à domicile et Sitex SA.
+Le présent règlement a pour objet de fixer, en cas de régime sans convention, le tarif des prestations de soins aigus et de transition fournies par l’Institution de maintien, d'aide et de
+soins à domicile(1) et Sitex SA.
 Art. 2 Soins aigus et de transition
 Des soins aigus et de transition conformément à l'article 25a, alinéa 2, de la loi fédérale sur l'assurance-maladie, du 18 mars 1994, peuvent être prescrits par des médecins d'hôpitaux
 si les conditions suivantes sont remplies de manière cumulative :
@@ -48,7 +48,7 @@ e) les soins aigus et de transition ont pour objectif l'augmentation de la comp�
 exploiter dans son environnement habituel les aptitudes et les possibilités disponibles avant le séjour hospitalier;
 f) un plan de soins avec les mesures en vue d'atteindre les objectifs conformes à la lettre e est établi.
 Art. 3 Tarif
-1 Le tarif des prestations prévues à l'article 7, alinéa 3, de l’ordonnance fédérale, fixé selon un forfait en unité de temps, est de 185 F par heure.
+1 Le tarif des prestations prévues à l'article 7, alinéa 3, de l’ordonnance fédérale, fixé selon un forfait en unité de temps, est de 185 francs par heure.
 2 Le temps consacré aux prestations est déterminé par référence à des temps standards, sur la base de l'évaluation des soins aigus et de transition requis effectuée par l'infirmière et
 validée par le médecin prescripteur.
 Art. 4 Recours
@@ -66,15 +66,22 @@ Intitulé
 
 J 3 05.20
 
-R fixant le tarif-cadre des prestations fournies par la Fondation des services d'aide et de soins à domicile
-et Sitex SA en matière de soins aigus et de transition
-
-Modification : néant
+R fixant le tarif-cadre des prestations fournies par l’Institution de maintien, d'aide et de soins à domicile et
+Sitex SA en matière de soins aigus et de transition
 
 Date
 d'adoption
-20.04.2011
 
 Entrée en
 vigueur
+
+20.04.2011
+
 01.01.2011
+
+01.01.2013
+
+01.01.2013
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1)
