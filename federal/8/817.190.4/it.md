@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1739_1739_1739"
 title: "Ordinanza del DFI del 3 marzo 1995 sulla pesatura degli animali macellati (OPeA)"
 short: "OPeA"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1739_1739_1739/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1739_1739_1739-20110101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1739_1739_1739/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1739_1739_1739-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza del DFE
+Ordinanza del DFI
 sulla pesatura degli animali macellati
 
 817.190.4
 
 (OPeA) 1
-del 3 marzo 1995 (Stato 1° gennaio 2011)
+del 3 marzo 1995 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’economia (DFE)2,
+Il Dipartimento federale dell’interno (DFI)2,
 visto l’articolo 43 dell’ordinanza del 23 novembre 20053 concernente
 la macellazione e il controllo delle carni,4
 ordina:
@@ -54,8 +54,9 @@ RU 1995 1739
 Nuovo testo giusta il n. I dell’O del 23 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5511).
 2
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art.
-16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2013.
 3
 RS 817.190
 4
