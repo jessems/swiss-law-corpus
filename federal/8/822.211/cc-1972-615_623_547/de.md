@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/615_623_547"
 title: "Verordnung vom 26. Januar 1972 über die Arbeit in Unternehmen des öffentlichen Verkehrs (Verordnung zum Arbeitszeitgesetz, AZGV)"
 short: "AZGV"
 lang: "de"
-version: "2011-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20111201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20111201-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des öffentlichen Verkehrs
 822.211
 
 (Verordnung zum Arbeitszeitgesetz, AZGV)1
-vom 26. Januar 1972 (Stand am 1. Dezember 2011)
+vom 26. Januar 1972 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21 und 23 des Bundesgesetzes vom 8. Oktober 19712
@@ -63,7 +63,7 @@ AS 1995 1328 Anhang Ziff. 1]. Siehe heute Art. 83 des BG vom 20. März 1981 übe
 die Unfallversicherung (SR 832.20).
 6
 Fassung gemäss Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
-n Kraft seit 1. Jan. 2010 (AS 2009 5959).
+in Kraft seit 1. Jan. 2010 (AS 2009 5959).
 
 1
 
@@ -334,7 +334,6 @@ Durchschnittliche tägliche Arbeitszeit
 
 wird errechnet, indem die in einem Abschnitt von 365 Tagen geleistete Arbeitszeit
 zusammengezählt und durch die Zahl der Arbeitstage geteilt wird. Werden zur
-
 21
 22
 23
@@ -349,7 +348,8 @@ Eingefügt durch Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6077).
 Eingefügt durch Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
 (AS 1987 738).
-Eingefügt durch Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
+Eingefügt durch Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. Dez. 2005
+(AS 2005 5039).
 Eingefügt durch Ziff. I der V vom 1. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4545).
 Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
@@ -604,6 +604,7 @@ dem Unternehmen und den Arbeitnehmervertretern vorliegt.42
 3 In den nachstehenden Fällen kann die Dienstschicht mit Zustimmung der beteilig-
 
 ten Arbeitnehmer oder ihrer Vertreter ausgedehnt werden, sofern sie im Durchschnitt von 28 Tagen 13 Stunden nicht überschreitet und an einzelnen Tagen höchstens 14 Stunden beträgt:43
+a.
 
 37
 38
@@ -613,13 +614,7 @@ ten Arbeitnehmer oder ihrer Vertreter ausgedehnt werden, sofern sie im Durchschn
 42
 43
 
-a.
-
 auf einzelnen Linien von Unternehmen, deren ordentliche tägliche Betriebsdauer mehr als 12, aber höchstens 14 Stunden beträgt;
-
-b.
-
-bei Nah- und Vorortsverkehrsbetrieben für die Bewältigung des Morgenund Abendspitzenverkehrs mit dem gleichen Personal;
 
 Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
 (AS 1987 738).
@@ -627,18 +622,26 @@ Fassung gemäss Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
 in Kraft seit 1. Jan. 2010 (AS 2009 5959).
 Fassung gemäss Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
 in Kraft seit 1. Jan. 2010 (AS 2009 5959).
-Fassung gemäss Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
-Aufgehoben durch Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
-Eingefügt durch Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
+Fassung gemäss Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. Dez. 2005
+(AS 2005 5039).
+Aufgehoben durch Ziff. I der V vom 2. Nov. 2005, mit Wirkung seit 1. Dez. 2005
+(AS 2005 5039).
+Eingefügt durch Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. Dez. 2005
+(AS 2005 5039).
 Fassung gemäss Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
 in Kraft seit 1. Jan. 2010 (AS 2009 5959).
 
 9
 
 822.211
-c.
 
 Arbeitnehmerschutz
+
+b.
+
+bei Nah- und Vorortsverkehrsbetrieben für die Bewältigung des Morgenund Abendspitzenverkehrs mit dem gleichen Personal;
+
+c.
 
 bei Kleinbetrieben für die Aufrechterhaltung unentbehrlicher Morgen und
 Abendverbindungen. Als Kleinbetriebe gelten Unternehmen, die im öffentlichen Linienverkehr nicht mehr als drei Jahresarbeitskräfte für den Fahrdienst
@@ -824,7 +827,8 @@ mehr als zehn Minuten, so ist ein Ausgleich innerhalb der nächsten drei Ruhesch
 
 Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 5093 5403).
-Eingefügt durch Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
+Eingefügt durch Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. Dez. 2005
+(AS 2005 5039).
 Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 5093 5403).
 
@@ -933,7 +937,6 @@ auch dann zulässig, wenn die Voraussetzungen von Absatz 5 nicht erfüllt sind.
 tätigen Arbeitnehmer der in Artikel 10 Absatz 2 AZG genannten Unternehmen
 sowie für Arbeitnehmer der Nebenbetriebe die Zahl der Ruhesonntage bis auf 16, in
 ganz besonderen Fällen bis auf 12 herabgesetzt werden.
-
 56
 57
 58
@@ -947,7 +950,8 @@ Eingefügt durch Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6077).
 Fassung des zweiten Satzes gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit
 1. Okt. 2004 (AS 2004 4175).
-Fassung gemäss Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
+Fassung gemäss Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. Dez. 2005
+(AS 2005 5039).
 
 822.211
 
@@ -1008,10 +1012,8 @@ Orte, wo auswärtige Ruhezeiten zu verbringen sind, enthalten.
 2 Vor Beginn eines Kalenderjahres oder Fahrplanjahres ist bei jeder Dienststelle eine
 
 Diensteinteilung für alle Arbeitnehmer nach Beilage B (Jahreseinteilung) aufzulegen. Daraus sollen ersichtlich sein:
-a.
-60
 
-Name und dienstliche Stellung des Arbeitnehmers;
+60
 
 Aufgehoben durch Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
 mit Wirkung seit 1. Jan. 2010 (AS 2009 5959).
@@ -1021,6 +1023,10 @@ mit Wirkung seit 1. Jan. 2010 (AS 2009 5959).
 822.211
 
 Arbeitnehmerschutz
+
+a.
+
+Name und dienstliche Stellung des Arbeitnehmers;
 
 b.
 
@@ -1035,7 +1041,6 @@ d.
 wenn möglich der zu leistende Dienst.
 
 3 Wo aus dienstlichen Gründen eine Jahreseinteilung nach Absatz 2 nicht möglich
-
 ist, kann eine Einteilung nach Beilage C (Monatseinteilung) erstellt werden. In diesem Fall sind jedem Arbeitnehmer vor Beginn des Kalenderjahres das Datum der
 Ferien und die Zahl der Ruhetage und Ruhesonntage für das ganze Jahr bekanntzugeben.
 4 Das Datum der Ferien ist dem Arbeitnehmer wenn möglich früher bekanntzuge-
@@ -1071,23 +1076,23 @@ Absatz 2 hiernach vorgeschriebenen Ferien nach der durchschnittlichen täglichen
 Arbeitszeit.
 2 Der Arbeitnehmer hat je Kalenderjahr Anspruch auf bezahlte Ferien von:
 
+a.
+
 61
 
 16
 
-a.
-
 5 Wochen bis und mit dem Kalenderjahr, in dem er das 20. Altersjahr vollendet;
-
-b.
-
-5 Wochen vom Beginn des Kalenderjahres, in dem er das 50. Altersjahr vollendet;
 
 SR 822.11
 
 822.211
 
 Arbeitszeit. V
+
+b.
+
+5 Wochen vom Beginn des Kalenderjahres, in dem er das 50. Altersjahr vollendet;
 
 c.
 
@@ -1135,14 +1140,13 @@ Berufskrankheiten
 1 Auf die dem AZG unterstellten Unternehmen und ihre Arbeitnehmer sind unter
 
 Vorbehalt von Absatz 2 anwendbar:
-
 62
 63
 
 Fassung gemäss Ziff. I der V vom 24. Sept. 1984, in Kraft seit 1. Juli 1984
 (AS 1984 1045).
-Fassung gemäss Anhang 3 Ziff. 6 der Zivildienstverordnung vom 11. Sept. 1996
-(AS 1996 2685).
+Fassung gemäss Anhang 3 Ziff. 6 der Zivildienstverordnung vom 11. Sept. 1996, in Kraft
+seit 1. Okt. 1996 (AS 1996 2685).
 
 17
 
@@ -1195,8 +1199,8 @@ tion73 ist ermächtigt, unter Mitwirkung der Schweizerischen Unfallversicherungs
 
 18
 
-Fassung gemäss Art. 106 Abs. 2 der V vom 19. Dez. 1983 über die Unfallverhütung
-(AS 1983 1968).
+Fassung gemäss Art. 106 Abs. 2 der V vom 19. Dez. 1983 über die Unfallverhütung, in
+Kraft seit 1. Jan. 1984 (AS 1983 1968).
 SR 832.20
 Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4228).
@@ -1215,24 +1219,25 @@ Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 
 Arbeitszeit. V
 
-dem Eidgenössischen Volkswirtschaftsdepartement und nach Anhören der beteiligten Unternehmen und Arbeitnehmer oder deren Vertreter Ausführungsbestimmungen zu diesem Artikel zu erlassen.
+dem Eidgenössische Departement für Wirtschaft, Bildung und Forschung74 und nach
+Anhören der beteiligten Unternehmen und Arbeitnehmer oder deren Vertreter Ausführungsbestimmungen zu diesem Artikel zu erlassen.
 
-V. Sonderschutz74
+V. Sonderschutz75
 Art. 25
 
 Sonderschutz der Jugendlichen
 
-1 …75
+1 …76
 2 Jugendliche dürfen erst nach dem vollendeten 17. Altersjahr zu selbständigem
 
 Zugsabfertigungsdienst herangezogen werden.
 3 Im Rangierdienst und im Zugsbegleitungsdienst dürfen Jugendliche erst nach dem
 
 vollendeten 18. Altersjahr selbständig eingesetzt werden.
-Art. 2676
+Art. 2677
 
 VI. Durchführung des AZG
-Art. 2777
+Art. 2778
 
 Aufsicht
 
@@ -1247,18 +1252,16 @@ Nebenbetrieben die richtige Einhaltung der Vorschriften des AZG und der Verordnu
 Gewerbe und Handel sowie über die Arbeits- und Ruhezeit der berufsmässigen
 Motorfahrzeugführer zuständigen eidgenössischen und kantonalen Amtsstellen zu
 den Kontrollen beiziehen.
-Art. 28
-
-Abweichungen von den gesetzlichen Vorschriften
-
-Die Unternehmen haben die von den Aufsichtsbehörden bewilligten Ausnahmen von
-den gesetzlichen Vorschriften den Arbeitnehmern zur Kenntnis zu bringen.
 
 74
+
 75
 76
 77
+78
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
 (AS 1987 738).
 Aufgehoben durch Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
@@ -1271,15 +1274,21 @@ Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 19
 
 822.211
+Art. 28
 
 Arbeitnehmerschutz
 
+Abweichungen von den gesetzlichen Vorschriften
+
+Die Unternehmen haben die von den Aufsichtsbehörden bewilligten Ausnahmen von
+den gesetzlichen Vorschriften den Arbeitnehmern zur Kenntnis zu bringen.
+
 VII. Ausnahmebestimmungen
-Art. 2978
+Art. 2979
 
 Sicherheitsorgane der Transportunternehmen
 
-Für die Sicherheitsorgane nach Artikel 2 des Bundesgesetzes vom 18. Juni 201079
+Für die Sicherheitsorgane nach Artikel 2 des Bundesgesetzes vom 18. Juni 201080
 über die Sicherheitsorgane der Transportunternehmen im öffentlichen Verkehr, die
 zur Begleitung von Fussballfanextrazügen eingesetzt werden, können die Unternehmen und die Arbeitnehmervertreter schriftlich vereinbaren, dass überschritten
 werden darf:
@@ -1308,7 +1317,7 @@ Für Arbeitnehmer der Standseilbahnen und Luftseilbahnen sind zur Berücksichtig
 Zuteilung von Ruhesonntagen (Art. 15 Abs. 1 und 5) zulässig. Diese Ausnahmen
 bedürfen der Zustimmung der beteiligten Arbeitnehmer oder ihrer Vertreter; sie sind
 von der Aufsichtsbehörde im voraus zu genehmigen.
-Art. 3180
+Art. 3181
 
 Schifffahrtsunternehmen
 
@@ -1316,6 +1325,23 @@ Zur Berücksichtigung aussergewöhnlicher Verhältnisse sind an höchstens acht
 Arbeitstagen pro Jahr Ausnahmen von den Vorschriften des AZG und dieser Verordnung über die Arbeitszeit, die Dienstschicht, die Ruheschicht und die Zuteilung
 von Ruhesonntagen zulässig. Die Ausnahmen bedürfen der Zustimmung der Arbeitnehmervertreter; sie sind von der Aufsichtsbehörde im Voraus zu genehmigen. Die
 Höchstarbeitszeit darf in keinem Fall 15 Stunden pro Tag überschreiten.
+
+79
+80
+81
+
+20
+
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Dez. 2011
+(AS 2011 4743).
+SR 745.2
+Fassung gemäss Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. Dez. 2005
+(AS 2005 5039).
+
+822.211
+
+Arbeitszeit. V
+
 Art. 32
 
 Schlafwagenbetriebe
@@ -1325,22 +1351,7 @@ Schlafwagenbetriebe
 die Höchstarbeitszeit (Art. 4 Abs. 3) und die Dienstschicht (Art. 6) ausgenommen.
 2 Die Dienstpläne der Wagenbegleiter haben sich nach dem Lauf der Wagenkurse zu
 
-richten und werden vom Unternehmen mit der Zustimmung der Mehrheit der betei78
-79
-80
-
-20
-
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Dez. 2011
-(AS 2011 4743).
-SR 745.2
-Fassung gemäss Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
-
-822.211
-
-Arbeitszeit. V
-
-ligten Arbeitnehmer erstellt. Die durchschnittliche tägliche Arbeitszeit (Art. 4 Abs. 1
+richten und werden vom Unternehmen mit der Zustimmung der Mehrheit der beteiligten Arbeitnehmer erstellt. Die durchschnittliche tägliche Arbeitszeit (Art. 4 Abs. 1
 und 2 AZG) ist im Jahresdurchschnitt einzuhalten.
 3 Dienstunterbrechungen auf der Endstation des Wagenkurses von neun Stunden und
 
@@ -1358,13 +1369,13 @@ Speisewagenbetriebe und ambulanter Verpflegungsdienst in Zügen
 
 1 Für das fahrende Personal (Koch-, Servier- und Hilfspersonal) kann die tägliche
 
-Höchstarbeitszeit bis auf 13 Stunden verlängert werden, doch ist die durchschnittliche Arbeitszeit gemäss Artikel 4 AZG im Jahresdurchschnitt einzuhalten.81
+Höchstarbeitszeit bis auf 13 Stunden verlängert werden, doch ist die durchschnittliche Arbeitszeit gemäss Artikel 4 AZG im Jahresdurchschnitt einzuhalten.82
 2 Für das fahrende Personal kann die Dienstschicht bis auf 17 Stunden ausgedehnt
 
 werden, doch darf sie 12 Stunden im Jahresdurchschnitt nicht überschreiten. Artikel 10 Absatz 1 ist anwendbar.
 
 VIII. Arbeitszeitgesetzkommission
-Art. 3482
+Art. 3483
 
 Arbeitszeitgesetzkommission
 
@@ -1378,13 +1389,8 @@ sowie sechs Vertretern der Arbeitnehmer.
 2 Der Präsident und die 12 Mitglieder werden vom Bundesrat gewählt. Gleichzeitig
 
 bestimmt der Bundesrat für jedes Mitglied ein Ersatzmitglied. Die Amtsdauer richtet
-sich nach Artikel 14 der Kommissionenverordnung vom 3. Juni 199683.
-3 Die Arbeitszeitgesetzkommission wird vom Präsidenten nach Bedarf einberufen.
+sich nach Artikel 14 der Kommissionenverordnung vom 3. Juni 199684.
 
-Sie muss einberufen werden, falls mindestens drei Mitglieder es verlangen. Den
-Mitgliedern ist von einem solchen Begehren Kenntnis zu geben. Das Bundesamt für
-Verkehr unterbreitet der Kommission einen schriftlichen Bericht, wenn die Bundesbehörden die Begutachtung eines Geschäftes verlangen.84
-81
 82
 83
 84
@@ -1395,8 +1401,6 @@ Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4228).
 [AS 1996 1651, 2000 1157, 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1]. Siehe heute: die
 Art. 8a ff. RVOV (SR 172.010.1).
-Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4175).
 
 21
 
@@ -1404,23 +1408,28 @@ Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 
 Arbeitnehmerschutz
 
+3 Die Arbeitszeitgesetzkommission wird vom Präsidenten nach Bedarf einberufen.
+
+Sie muss einberufen werden, falls mindestens drei Mitglieder es verlangen. Den
+Mitgliedern ist von einem solchen Begehren Kenntnis zu geben. Das Bundesamt für
+Verkehr unterbreitet der Kommission einen schriftlichen Bericht, wenn die Bundesbehörden die Begutachtung eines Geschäftes verlangen.85
 4 Die Arbeitszeitgesetzkommission erlässt für ihre Geschäftsführung eine Geschäfts-
 
-ordnung.85
+ordnung.86
 
 IX. Schluss- und Übergangsbestimmungen
-Art. 3586
+Art. 3587
 Art. 36
 
 Aufhebung früherer Bestimmungen
 
 1 Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Be-
 
-stimmungen aufgehoben, insbesondere die Vollziehungsverordnungen I87 und II88
+stimmungen aufgehoben, insbesondere die Vollziehungsverordnungen I88 und II89
 vom 12. August 1921 zum Bundesgesetz betreffend die Arbeitszeit beim Betriebe
 der Eisenbahnen und anderer Verkehrsanstalten und die Verordnung vom 5. Juli
-192389 betreffend die Beschäftigung jugendlicher Personen bei den Transportanstalten.
-2 Artikel 13 der Verordnung II vom 3. Dezember 191790 über die Unfallversicherung
+192390 betreffend die Beschäftigung jugendlicher Personen bei den Transportanstalten.
+2 Artikel 13 der Verordnung II vom 3. Dezember 191791 über die Unfallversicherung
 
 wird mit dem Inkrafttreten dieser Verordnung für die dem AZG unterstellten Unternehmen aufgehoben.
 Art. 37
@@ -1428,7 +1437,7 @@ Art. 37
 Inkrafttreten
 
 1 Diese Verordnung tritt am 28. Mai 1972 in Kraft.
-2–3 …91
+2–3 …92
 
 85
 86
@@ -1437,9 +1446,12 @@ Inkrafttreten
 89
 90
 91
+92
 
 22
 
+Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
+(AS 2004 4175).
 Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 4175).
 Aufgehoben durch Ziff. I der V vom 27. Okt. 1993, in Kraft seit 1. Jan. 1994
@@ -1448,7 +1460,8 @@ Aufgehoben durch Ziff. I der V vom 27. Okt. 1993, in Kraft seit 1. Jan. 1994
 [BS 8 181; AS 1951 1049, 1956 1251]
 [BS 8 213]
 [BS 8 367; AS 1974 273, 1975 1456. AS 1983 38 Art. 141 Bst. b]
-Aufgehoben durch Ziff. I der V vom 12. Aug. 1981 (AS 1981 1122).
+Aufgehoben durch Ziff. I der V vom 12. Aug. 1981, mit Wirkung seit 1. Jan. 1983
+(AS 1981 1122).
 
 Arbeitszeit. V
 
