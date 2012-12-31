@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/301"
 title: "Loi fédérale du 20 juin 2003 sur le système d'information commun aux domaines des étrangers et de l'asile (LDEA)"
 short: "LDEA"
 lang: "fr"
-version: "2011-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20111011/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-301-20111011-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-301-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des étrangers et de l’asile
 142.51
 
 (LDEA)
-du 20 juin 2003 (Etat le 11 octobre 2011)
+du 20 juin 2003 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 121, al. 1, de la Constitution1,
@@ -506,6 +506,8 @@ d’information: 48
 a.49 les autorités cantonales et communales chargées des questions relatives aux
 étrangers ainsi que les autorités cantonales et communales de police, les autorités cantonales d’aide sociale et les autorités cantonales compétentes en
 matière d’emploi et de nationalité, pour qu’elles puissent accomplir les tâches qui leur incombent dans le domaine des étrangers; les autorités cantonales et communales de police, pour qu’elles puissent procéder à l’identification de personnes;
+b.50 …
+c.
 
 47
 
@@ -514,12 +516,6 @@ matière d’emploi et de nationalité, pour qu’elles puissent accomplir les t
 49
 
 50
-
-b.
-
-…50
-
-c.
 
 les autorités fédérales compétentes dans les domaines de la sûreté intérieure
 et de la police:
@@ -591,7 +587,7 @@ j.53 les offices de l’état civil et leurs autorités de surveillance, à des 
 d’identification des personnes en relation avec des événements d’état civil,
 en vue de la célébration d’un mariage ou de l’enregistrement d’un partenariat ainsi que pour empêcher le contournement du droit des étrangers visé
 aux art. 97a, al. 1, du code civil54 et 6, al. 2, de la loi du 18 juin 2004 sur le
-partenariat55.
+partenariat55;
 
 51
 
@@ -617,24 +613,26 @@ Système d’information commun aux domaines des étrangers et de l’asile
 
 142.51
 
+k.56 le Service de protection des témoins, en vertu de la loi fédérale du
+23 décembre 2011 sur la protection extraprocédurale des témoins57, pour
+l’exécution de ses tâches.
 2 L’ODM peut permettre aux autorités ci-après d’accéder en ligne aux données
 
 relevant du domaine de l’asile qu’il a traitées ou fait traiter dans le système
-d’information: 56
-a.57 les autorités cantonales et communales chargées des questions relatives aux
+d’information: 58
+a.59 les autorités cantonales et communales chargées des questions relatives aux
 étrangers ainsi que les autorités cantonales et communales de police, les autorités cantonales d’aide sociale et les autorités cantonales compétentes en
 matière d’emploi, pour qu’elles puissent accomplir les tâches qui leur incombent dans le domaine de l’asile; les autorités cantonales et communales
 de police, pour qu’elles puissent procéder à l’identification de personnes;
+b.60 …
 
 56
-
 57
-
 58
 
-b.
+59
 
-… 58
+60
 
 c.
 
@@ -660,16 +658,8 @@ le Corps des gardes-frontière et les postes frontière des polices cantonales,
 pour qu’ils puissent procéder aux contrôles d’identité et à l’établissement de
 visas exceptionnels;
 
-f.
-
-le Contrôle fédéral des finances, pour qu’il puisse garantir la surveillance
-financière;
-
-g.
-
-la Centrale de compensation, pour qu’elle puisse procéder à l’examen des
-demandes de prestations ainsi qu’à l’attribution et à la vérification des numéros d’assurés AVS;
-
+Introduite par le ch. 2 de l’annexe à la LF du 23 déc. 2011 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6715; FF 2011 1).
+RS 312.2
 Nouvelle teneur selon le ch. II 1 de la LF du 12 juin 2009 (Empêcher les mariages en cas
 de séjour irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247
 2261).
@@ -683,25 +673,39 @@ de la réunion des offices fédéraux IMES et ODR, avec effet au 29 mai 2006
 9
 
 142.51
-h.
 
 Droit de cité. Etablissement. Séjour
+
+f.
+
+le Contrôle fédéral des finances, pour qu’il puisse garantir la surveillance
+financière;
+
+g.
+
+la Centrale de compensation, pour qu’elle puisse procéder à l’examen des
+demandes de prestations ainsi qu’à l’attribution et à la vérification des numéros d’assurés AVS;
+
+h.
 
 les autorités fiscales cantonales, pour qu’elles puissent accomplir les tâches
 liées au prélèvement de l’impôt à la source;
 
-i.59 les offices de l’état civil et leurs autorités de surveillance, à des fins
+i.61 les offices de l’état civil et leurs autorités de surveillance, à des fins
 d’identification des personnes en relation avec des événements d’état civil,
 en vue de la célébration d’un mariage ou de l’enregistrement d’un partenariat ainsi que pour empêcher le contournement du droit des étrangers visé
 aux art. 97a, al. 1, du code civil et 6, al. 2, de la loi du 18 juin 2004 sur le
-partenariat.
+partenariat;
+j.62 le Service de protection des témoins, en vertu de la loi fédérale du
+23 décembre 2011 sur la protection extraprocédurale des témoins, pour
+l’exécution de ses tâches.
 Art. 10
 
 Octroi de l’accès aux autorités
 
 1 La décision d’autoriser les autorités mentionnées à l’art. 9 à accéder au système
 
-d’information appartient à l’ODM.60
+d’information appartient à l’ODM.63
 2 Les agents d’une autorité autorisée à accéder au système d’information obtiennent,
 
 sur demande, l’accès aux seules données dont ils ont besoin pour accomplir les
@@ -712,30 +716,99 @@ Octroi de l’accès à des tiers mandatés
 
 1 Si l’ODM ou l’une des autorités visées à l’art. 7, al. 1, délèguent l’accomplisse-
 
-ment de certaines tâches prévues par la LEtr61, la LAsi62 ou la LN63 à un tiers, sur la
+ment de certaines tâches prévues par la LEtr64, la LAsi65 ou la LN66 à un tiers, sur la
 base d’une habilitation légale, l’office compétent en vertu de l’art. 3, al. 2 ou 3, peut
 accorder à ce tiers l’accès en ligne aux données personnelles traitées dans le système
-d’information dont il a besoin pour accomplir ces tâches.64
-2 L’ODM s’assure que les tiers mandatés respectent les prescriptions applicables en
-
-matière de protection des données et de sécurité informatique.65
-3 Le Conseil fédéral règle les modalités.
-
-59
-
-60
+d’information dont il a besoin pour accomplir ces tâches.67
 
 61
+
 62
 63
+
 64
 65
+66
+67
 
 10
 
 Introduite par le ch. II 1 de la LF du 12 juin 2009 (Empêcher les mariages en cas de
 séjour irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247
 2261).
+Introduite par le ch. 2 de l’annexe à la LF du 23 déc. 2011 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6715; FF 2011 1).
+Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
+à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
+29 mai 2006 (RO 2006 1941).
+RS 142.20
+RS 142.31
+RS 141.0
+Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 16 déc. 2005 sur les étrangers,
+en vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
+
+Système d’information commun aux domaines des étrangers et de l’asile
+
+142.51
+
+2 L’ODM s’assure que les tiers mandatés respectent les prescriptions applicables en
+
+matière de protection des données et de sécurité informatique.68
+3 Le Conseil fédéral règle les modalités.
+
+Section 4
+
+Communication de données
+
+Art. 12
+
+Transfert des données
+
+1 A des fins de rationalisation, le Département fédéral de justice et police peut auto-
+
+riser les autorités cantonales compétentes à transférer dans leur système d’information les données de personnes qui relèvent de leur compétence en vertu de la LEtr69,
+de la LAsi70 ou de la LN71.72
+2 La demande doit être adressée à l’ODM.73
+
+Art. 13
+
+Communication de listes ou de fichiers électroniques
+
+1 L’ODM peut communiquer, sous forme de fichiers électroniques ou de listes, les
+
+données personnelles relevant du domaine des étrangers qu’il a traitées ou fait traiter
+dans le système d’information aux autorités ou aux organisations ci-après pour
+qu’elles puissent accomplir les tâches qui leur incombent en vertu de la loi:74
+a.
+
+les autorités visées à l’art. 9, al. 1;
+
+b.
+
+l’autorité fédérale chargée des statistiques en vertu de la loi du 9 octobre
+1992 sur la statistique75;
+
+c.
+
+les tiers mandatés visés à l’art. 11.
+
+2 Il peut communiquer, sous forme de fichiers électroniques ou de listes, les données
+
+personnelles relevant du domaine de l’asile qu’il a traitées ou fait traiter dans le
+système d’information aux autorités ou organisations ci-après pour qu’elles puissent
+accomplir les tâches qui leur incombent en vertu de la loi:76
+68
+
+69
+70
+71
+72
+73
+
+74
+
+75
+76
+
 Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
 à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
 29 mai 2006 (RO 2006 1941).
@@ -747,65 +820,19 @@ en vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
 Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
 à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
 29 mai 2006 (RO 2006 1941).
+Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
+à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
+29 mai 2006 (RO 2006 1941).
+RS 431.01
+Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
+à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
+29 mai 2006 (RO 2006 1941).
 
-Système d’information commun aux domaines des étrangers et de l’asile
-
-Section 4
-
-Communication de données
-
-Art. 12
-
-Transfert des données
+11
 
 142.51
 
-1 A des fins de rationalisation, le Département fédéral de justice et police peut auto-
-
-riser les autorités cantonales compétentes à transférer dans leur système d’information les données de personnes qui relèvent de leur compétence en vertu de la LEtr66,
-de la LAsi67 ou de la LN68.69
-2 La demande doit être adressée à l’ODM.70
-
-Art. 13
-
-Communication de listes ou de fichiers électroniques
-
-1 L’ODM peut communiquer, sous forme de fichiers électroniques ou de listes, les
-
-données personnelles relevant du domaine des étrangers qu’il a traitées ou fait traiter
-dans le système d’information aux autorités ou aux organisations ci-après pour
-qu’elles puissent accomplir les tâches qui leur incombent en vertu de la loi:71
-a.
-
-les autorités visées à l’art. 9, al. 1;
-
-b.
-
-l’autorité fédérale chargée des statistiques en vertu de la loi du 9 octobre
-1992 sur la statistique72;
-
-c.
-
-les tiers mandatés visés à l’art. 11.
-
-2 Il peut communiquer, sous forme de fichiers électroniques ou de listes, les données
-
-personnelles relevant du domaine de l’asile qu’il a traitées ou fait traiter dans le
-système d’information aux autorités ou organisations ci-après pour qu’elles puissent
-accomplir les tâches qui leur incombent en vertu de la loi:73
-
-66
-67
-68
-69
-70
-
-71
-
-72
-73
-
-74
+Droit de cité. Etablissement. Séjour
 
 a.
 
@@ -823,30 +850,7 @@ les tiers mandatés visés à l’art. 11;
 d.
 
 l’Organisation suisse d’aide aux réfugiés, pour qu’elle puisse coordonner les
-tâches confiées en vertu de LAsi74 aux œuvres d’entraide autorisées;
-
-RS 142.20
-RS 142.31
-RS 141.0
-Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 16 déc. 2005 sur les étrangers,
-en vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
-Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
-à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
-29 mai 2006 (RO 2006 1941).
-Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
-à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
-29 mai 2006 (RO 2006 1941).
-RS 431.01
-Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
-à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
-29 mai 2006 (RO 2006 1941).
-RS 142.31
-
-11
-
-142.51
-
-Droit de cité. Etablissement. Séjour
+tâches confiées en vertu de LAsi77 aux œuvres d’entraide autorisées;
 
 e.
 
@@ -859,7 +863,7 @@ la Caisse suisse de compensation et les caisses cantonales de compensation,
 pour qu’elles puissent accomplir leurs tâches en matière de financement des
 cotisations AVS minimales pour les requérants d’asile n’exerçant pas d’activité lucrative.
 
-Art. 1475
+Art. 1478
 
 Communication de données personnelles
 
@@ -867,13 +871,13 @@ L’ODM peut, au cas par cas et sur demande écrite dûment motivée, communique
 des données personnelles enregistrées dans le système d’information à d’autres
 autorités qui en ont besoin pour accomplir les tâches qui leur incombent en vertu de
 la loi.
-Art. 1576
+Art. 1579
 
 Communication à des destinataires à l’étranger
 
 La communication de données à des destinataires à l’étranger est régie par les art. 6
-LPD77, les art. 105 à 107, 111a à 111d et 111i LEtr78 et par les art. 97, 98, 102abis 79,
-102b et 102c80 LAsi81.
+LPD80, les art. 105 à 107, 111a à 111d et 111i LEtr81 et par les art. 97, 98, 102abis 82,
+102b et 102c83 LAsi84.
 
 Section 5
 
@@ -884,30 +888,22 @@ Art. 16
 Devoir de surveillance de l’organe cantonal de contrôle
 
 Dans le cadre de son domaine de compétences, l’organe cantonal de contrôle
-(art. 37, al. 2, LPD82) veille au respect de la protection des données.
-Art. 17
-
-Dispositions d’exécution
-
-Le Conseil fédéral édicte des dispositions d’exécution. Il définit, en particulier:
-a.
-
-75
-
-76
-
+(art. 37, al. 2, LPD85) veille au respect de la protection des données.
 77
 78
+
 79
+
 80
 81
 82
+83
+84
+85
 
 12
 
-les catégories des données personnelles traitées et les droits d’accès (droit de
-les consulter et droit de les traiter);
-
+RS 142.31
 Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
 à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
 29 mai 2006 (RO 2006 1941).
@@ -918,16 +914,26 @@ FF 2007 7449).
 RS 235.1
 RS 142.20; voir l’art. 127 LEtr
 Voir RS 362, art. 3, ch. 2, et ch. V de la mod. du 16 déc. 2005 de la LAsi
-(RO 2006 4745)
+(RO 2006 4745).
 Voir RS 362, art. 3, ch. 2
 RS 142.31
 RS 235.1
 
 Système d’information commun aux domaines des étrangers et de l’asile
 
-b.
+Art. 17
 
 142.51
+
+Dispositions d’exécution
+
+Le Conseil fédéral édicte des dispositions d’exécution. Il définit, en particulier:
+a.
+
+les catégories des données personnelles traitées et les droits d’accès (droit de
+les consulter et droit de les traiter);
+
+b.
 
 les mesures de protection techniques et organisationnelles destinées à empêcher le traitement de données par un tiers non autorisé;
 
@@ -949,14 +955,14 @@ Art. 18
 Modification du droit en vigueur
 
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
-…83
-Art. 18a84
+…86
+Art. 18a87
 
 Dispositions transitoires relatives à la modification
 du 11 décembre 2009
 
 Jusqu’à leur abrogation lors de l’introduction du nouveau système national d’information sur les visas, les art. 4, al. 1, let. c, et 8a ont la teneur suivante:
-...85
+...88
 Art. 19
 
 Référendum et entrée en vigueur
@@ -964,20 +970,20 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 29 mai 200686
+Date de l’entrée en vigueur: 29 mai 200689
 
-83
-84
-
-85
 86
+87
 
-Les modifications peuvent être consultées au RO 2006 1931.
+88
+89
+
+Les mod. peuvent être consultées au RO 2006 1931.
 Introduit par l’art. 2 ch. 2 de l’AF du 11 déc. 2009 portant approbation et mise en œuvre
 des échanges de notes entre la Suisse et l’UE concernant la reprise du règlement et de la
 décision relatifs au système d’information sur les visas (VIS), en vigueur depuis le
 11 oct. 2011 (RO 2010 2063, 2011 4449; FF 2009 3769).
-Les modifications peuvent être consultées au RO 2010 2063.
+Les mod. peuvent être consultées au RO 2010 2063.
 ACF du 12 avril 2006
 
 13
@@ -986,32 +992,32 @@ ACF du 12 avril 2006
 
 Droit de cité. Etablissement. Séjour
 
-Annexe87
+Annexe90
 (art. 3, al. 2, let. c)
 
 1. Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-87
-
-88
-89
 90
+
 91
 92
+93
+94
+95
 
 14
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen (AAS)88;
+Schengen (AAS)91;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs89;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs92;
 
 c.
 
@@ -1019,19 +1025,19 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège90;
+d’asile introduite en Suisse, en Islande ou en Norvège93;
 
 d.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties
-de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne91;
+de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne94;
 
 e.
 
 Protocole du 28 février 2008 entre l’Union européenne, la Communauté européenne, la Suisse et la Principauté de Liechtenstein relatif à l’adhésion de
 la Principauté du Liechtenstein à l’accord entre la Confédération suisse,
 l’Union européenne et la Communauté européenne sur l’association de la
-Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen92.
+Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen95.
 
 Introduite par le ch. 2 de l’annexe à la LF du 13 juin 2008 (Compléments apportés dans le
 cadre de la mise en oeuvre des accords d’association à Schengen et à Dublin), en vigueur
@@ -1049,17 +1055,17 @@ Système d’information commun aux domaines des étrangers et de l’asile
 2. Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-93
-94
-95
 96
+97
+98
+99
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)93;
+Etat membre ou en Suisse (AAD)96;
 
 b.
 
@@ -1067,21 +1073,21 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège94;
+d’asile introduite en Suisse, en Islande ou en Norvège97;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse95;
+présentée dans un Etat membre ou en Suisse98;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
 responsable de l’examen d’une demande d’asile présentée dans un Etat
-Membre ou en Suisse96.
+Membre ou en Suisse99.
 
 RS 0.142.392.68
 RS 0.362.32
