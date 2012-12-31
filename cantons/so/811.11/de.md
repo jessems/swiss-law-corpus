@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.11"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2012-04-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/811.11/versions/3935/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/811.11/versions/4094/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16161"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesundheitsgesetz
 
-Vom 27.01.1999 (Stand 01.04.2012)
+Vom 27.01.1999 (Stand 01.01.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -215,13 +215,13 @@ beschliesst:
 - a) bei Einwilligung des oder der Berechtigten;
 - b) bei schriftlicher Bewilligung des Departementes als Aufsichtsbehörde im Sinne von Art. 321 Ziffer 2 StGB;
 - c) wenn eine gesetzliche Anzeigepflicht oder ein gesetzliches Anzeigerecht besteht (§ 19);
-- d) zur Durchsetzung von Honorarforderungen in Betreibungs- und Gerichtsverfahren gegenüber den Geheimnisberechtigten oder zur Verteidigung in zivil- und strafrechtlichen Verfahren. Die Befreiung vom Berufsgeheimnis erstreckt sich nur auf Daten, die prozessual von Bedeutung sind;
+- d)\* zur Durchsetzung von Honorarforderungen in Betreibungs- und Gerichtsverfahren gegenüber den Geheimnisberechtigten oder zur Verteidigung in zivil- und strafrechtlichen Verfahren sowie in Verfahren medizinischer Staatshaftung. Die Befreiung vom Berufsgeheimnis erstreckt sich nur auf Daten, die prozessual von Bedeutung sind;
 
 <sup>3</sup> Die Aussageverweigerungsrechte des Bundesrechts bleiben vorbehalten.\*
 
 ###### § 19 10. Anzeigepflicht und Anzeigerecht
 
-<sup>1</sup> Die Inhaber und Inhaberinnen einer Bewilligung haben aussergewöhnliche Todesfälle unverzüglich den zuständigen Behörden zu melden. Sie sind ermächtigt, die Vormundschaftsbehörde zu benachrichtigen, wenn ihnen Missstände zur Kenntnis gelangen, die ein Einschreiten zum Zwecke des Kinderschutzes und der Jugendfürsorge erfordern.
+<sup>1</sup> Die Inhaber und Inhaberinnen einer Bewilligung haben aussergewöhnliche Todesfälle unverzüglich den zuständigen Behörden zu melden. Sie sind ermächtigt, die Kindes- und Erwachsenenschutzbehörde zu benachrichtigen, wenn eine Person hilfsbedürftig erscheint.\*
 
 <sup>2</sup> Sie sind ohne Rücksicht auf die Bindung an das Berufsgeheimnis ermächtigt, den zuständigen Behörden Wahrnehmungen zu melden, die auf ein Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit oder die sexuelle Integrität schliessen lassen.
 
@@ -259,7 +259,15 @@ beschliesst:
 
 <sup>1</sup> Die Medizinalpersonen sind verpflichtet, in dringenden Fällen Beistand zu leisten.
 
-<sup>2</sup> Sie haben für eine zweckmässige Organisation der Notfalldienste zu sorgen. Das zuständige Departement kann Weisungen erlassen, insbesondere die Inhaber und Inhaberinnen einer Bewilligung zur Teilnahme verpflichten.
+<sup>2</sup> Ärzte und Ärztinnen sowie Zahnärzte und Zahnärztinnen sind verpflichtet, sich an einem regionalen Notfalldienst zu beteiligen. Das Departement kann Weisungen erlassen, insbesondere weitere Medizinalpersonen zur Teilnahme an einem regionalen Notfalldienst verpflichten.\*
+
+<sup>3</sup> Die vom Regierungsrat bezeichneten Berufsverbände sind ermächtigt, bei allen notfalldienstpflichtigen Angehörigen ihrer Berufsgruppe, welche keinen Notfalldienst leisten, eine zweckgebundene Ersatzabgabe zu erheben.\*
+
+<sup>4</sup> Die Ersatzabgabe beträgt 300 Franken bis 1'000 Franken pro Notfalldienst und maximal 15'000 Franken pro Jahr. Die Höhe richtet sich nach dem Umfang der von den Angehörigen der Berufsgruppe jährlich zu leistenden Notfalldienste.\*
+
+<sup>5</sup> Der Regierungsrat regelt die Einzelheiten der Ersatzabgabe, insbesondere Bemessung und Verwendung, in einer Verordnung.\*
+
+<sup>6</sup> Verfügungen der Berufsverbände über die Ersatzabgabe können innert 10 Tagen mit Beschwerde beim Departement angefochten werden.\*
 
 ###### § 25 2. Tarifanwendung für unterstützungsbedürftige Patienten und Patientinnen
 
@@ -336,25 +344,25 @@ beschliesst:
 
 <sup>1</sup> Sämtliche medizinischen und pflegerischen Massnahmen (insbesondere körperliche Eingriffe, Untersuchungen und Behandlungen) bedürfen der Zustimmung der Patienten und Patientinnen.
 
-###### § 35 b) Nicht urteilsfähige Patienten und Patientinnen
+###### § 35 Urteilsfähige Patienten und Patientinnen unter Beistandschaft\*
 
-<sup>1</sup> Sind Patienten oder Patientinnen nicht urteilsfähig, hat deren gesetzlicher Vertreter oder gesetzliche Vertreterin die Einwilligung für medizinische Massnahmen zu erteilen. Verweigern diese die Zustimmung, kann die behandelnde Heilperson an die Vormundschaftsbehörde gelangen, die über die Zustimmung entscheidet.
+<sup>1</sup> Sind urteilsfähige Patienten oder Patientinnen verbeiständet, ist bei grösseren oder mit erheblichem Risiko verbundenen medizinischen Eingriffen ihr Beistand oder ihre Beiständin zu informieren.\*
 
-<sup>2</sup> Auf die Zustimmung des gesetzlichen Vertreters oder der gesetzlichen Vertreterin kann verzichtet werden, wenn Gefahr droht und die Zustimmungsberechtigten nicht rechtzeitig erreichbar sind oder deren Entscheid nicht rechtzeitig eintrifft.
+<sup>2</sup> Wenn der Patient oder die Patientin es aus wichtigen Gründen verlangt, können Informationen unterbleiben, soweit diese nicht für die Mandatsführung zwingend notwendig sind. Der Arzt oder die Ärztin hält im Patientendossier fest, aus welchen Gründen eine Information unterblieben ist.\*
 
-<sup>3</sup> Fehlt ein gesetzlicher Vertreter oder eine gesetzliche Vertreterin, ist das Interesse des Patienten oder der Patientin und deren mutmasslicher Wille massgebend. Die Meinung der nächsten Angehörigen und des Lebenspartners oder der Lebenspartnerin ist zu berücksichtigen.
+<sup>3</sup> Bei Personen unter umfassender Beistandschaft ist der Beistand oder die Beiständin in jedem Falle über wesentliche medizinische Eingriffe zu informieren.\*
 
-<sup>4</sup> Ein in urteilsfähigem Zustand zum Voraus geäusserter Wille ist zu respektieren.
+<sup>4</sup> …\*
 
-###### § 36 c) Urteilsfähige, nicht handlungsfähige Patienten und Patientinnen
+###### § 36 Urteilsfähige, minderjährige Patienten und Patientinnen\*
 
-<sup>1</sup> Sind Patienten oder Patientinnen urteilsfähig, aber unmündig oder entmündigt, ist bei grösseren oder mit erheblichem Risiko verbundenen Eingriffen auch ihr gesetzlicher Vertreter oder ihre gesetzliche Vertreterin zu informieren.
+<sup>1</sup> Sind urteilsfähige Patienten oder Patientinnen minderjährig, ist bei grösseren oder mit erheblichem Risiko verbundenen medizinischen Eingriffen die gesetzliche Vertretung zu informieren.\*
 
-<sup>2</sup> Diese Information kann unterbleiben, wenn der Patient oder die Patientin dies aus wichtigen Gründen verlangt oder der Entmündigungsgrund in keinem Zusammenhang mit dem medizinischen Eingriff steht.
+<sup>2</sup> Wenn der Patient oder die Patientin es aus wichtigen Gründen verlangt, können Informationen unterbleiben. Der Arzt oder die Ärztin hält im Patientendossier fest, aus welchen Gründen eine Information unterblieben ist.\*
 
-###### § 36<sup>bis</sup>\* d) Besonderer Schutz urteilsunfähiger oder unmündiger Personen
+###### § 36<sup>bis</sup>\* Besonderer Schutz urteilsunfähiger oder minderjähriger Personen\*
 
-<sup>1</sup> Urteilsunfähigen oder unmündigen Personen dürfen keine Organe, Gewebe und Zellen entnommen werden.
+<sup>1</sup> Urteilsunfähigen oder minderjährigen Personen dürfen keine Organe, Gewebe und Zellen entnommen werden.\*
 
 <sup>2</sup> Ausnahmen gemäss Artikel 13 Absatz 2 Buchstabe I des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen[^4] werden durch das Departement des Innern erteilt. Der Regierungsrat regelt das Verfahren auf dem Verordnungsweg.
 
@@ -362,12 +370,9 @@ beschliesst:
 
 <sup>1</sup> Lehnt der Patient oder die Patientin bzw. der Vertreter oder die Vertreterin eine medizinische Massnahme ab, haben sie dies auf Verlangen der behandelnden Heilperson unterschriftlich zu bestätigen und sie bzw. den Spitalträger von der Haftung zu entbinden.
 
-<sup>2</sup> Eine vom Patienten oder der Patientin verfasste Verfügung, in der er oder sie lebensverlängernde Massnahmen ablehnt, ist verbindlich.
+<sup>2</sup> Für die Patientenverfügung gelten die Bestimmungen des Schweizerischen Zivilgesetzbuches[^5].\*
 
-<sup>3</sup> Die Patientenverfügung ist unbeachtlich,
-
-- a) soweit eine gewünschte Massnahme gegen eine gesetzliche Vorschrift verstösst;
-- b) wenn konkrete Anhaltspunkte dafür bestehen, dass der Patient oder die Patientin in der Zwischenzeit den Willen geändert hat.
+<sup>3</sup> …\*
 
 ###### § 38 8. Ablehnung durch die Heilperson
 
@@ -455,21 +460,33 @@ beschliesst:
 
 ###### § 53 b) Zwangsweise Einweisung
 
-<sup>1</sup> Für die zwangsweise Einweisung in eine psychiatrische Klinik oder eine andere ärztlich geleitete Institution und die Verweigerung der Entlassung gelten die Artikel 397 a-f, 314 a und 405 a des Schweizerischen Zivilgesetzbuches sowie die kantonalen Einführungsbestimmungen.
+<sup>1</sup> Für die zwangsweise Unterbringung in eine psychiatrische Klinik oder eine andere ärztlich geleitete Institution und die Verweigerung der Entlassung gelten die Bestimmungen des Schweizerischen Zivilgesetzbuches[^6] sowie die kantonalen Einführungsbestimmungen.\*
 
-###### § 54 c) Beschränkungen
+###### § 54 c) Einschränkung der Bewegungsfreiheit\*
 
-<sup>1</sup> Die Freiheit der Patienten und Patientinnen darf nur eingeschränkt werden, sofern dies zum Schutz der Gesundheit oder Sicherheit des Betroffenen oder von Dritten erforderlich ist.
+<sup>1</sup> Für Einschränkungen der Bewegungsfreiheit von urteilsunfähigen Patienten und Patientinnen gelten sinngemäss die Bestimmungen des Schweizerischen Zivilgesetzbuches[^7] über Wohn- und Pflegeeinrichtungen.\*
 
-<sup>2</sup> Die Anwendung von Zwangsmassnahmen wie physischer Zwang, Fixation, Isolation und Zwangsmedikation ist auf Notfälle zu beschränken. Diese Massnahmen dürfen nur angewendet werden, um eine unmittelbare Gefahr für Leib und Leben des Patienten oder der Patientin sowie Dritter abzuwenden oder eine schwerwiegende akute Störung des Zusammenlebens zu beseitigen.
+<sup>2</sup> Zuständig zur Anordnung von bewegungseinschränkenden Massnahmen gemäss Artikel 438 des Schweizerischen Zivilgesetzbuches[^8] sind in Einrichtungen mit ärztlicher Leitung die diensthabenden Kaderärzte und Kaderärztinnen sowie die Heimärzte und Heimärztinnen.\*
 
-<sup>3</sup> Zwangsmassnahmen dürfen nur so lange angewendet werden, als die Notsituation andauert. Sie sind in den Krankenunterlagen festzuhalten, insbesondere Art und Dauer der Massnahme, Gründe und verantwortliche Person.
+<sup>3</sup> In Einrichtungen ohne ärztliche Leitung sind Massnahmen zur Einschränkung der Bewegungsfreiheit von Kaderpersonen aus dem pflegerischen Bereich anzuordnen. Die Einrichtungen bezeichnen die dafür zuständigen Funktionen und melden dies der Kindes- und Erwachsenenschutzbehörde am Sitz der Einrichtung. Der behandelnde Arzt oder die behandelnde Ärztin ist vor der Anordnung der Massnahme zwingend miteinzubeziehen.\*
 
-<sup>4</sup> Der mündliche und schriftliche Verkehr des Patienten oder der Patientin mit ihren Angehörigen und Dritten kann ärztlicher Kontrolle unterstellt und eingeschränkt werden, sofern es zum Schutz des Patienten oder der Patientin sowie von Drittpersonen notwendig ist. Davon ausgenommen ist der Verkehr mit Behörden und Rechtsvertretern oder Rechtsvertreterinnen.
+<sup>4</sup> …\*
 
-###### § 55 d) Rechtsschutz
+###### § 54<sup>bis</sup>\* d) Anordnungen von Behandlungen
 
-<sup>1</sup> Die Anordnung einer Massnahme gemäss § 54 kann mittels Beschwerde an die für die gerichtliche Beurteilung von fürsorgerischen Freiheitsentziehungen zuständige Instanz weitergezogen werden. Bei Zwangsmassnahmen in Notfällen kann der Patient oder die Patientin eine nachträgliche gerichtliche Überprüfung verlangen.
+<sup>1</sup> Für Behandlungen von Patienten und Patientinnen ohne deren Zustimmung gelten die Bestimmungen des Schweizerischen Zivilgesetzbuches[^9] über die fürsorgerische Unterbringung.
+
+<sup>2</sup> In Einrichtungen mit ärztlicher Leitung gelten als Chefärzte und Chefärztinnen der Abteilung gemäss Artikel 434 des Schweizerischen Zivilgesetzbuches[^10] die diensthabenden Kaderärzte und Kaderärztinnen und die Heimärzte und Heimärztinnen.
+
+<sup>3</sup> In Einrichtungen ohne ärztliche Leitung sind Behandlungen ohne Zustimmung des Patienten oder der Patientin ausgeschlossen.
+
+###### § 55 e) Beschränkung der Kontakte\*
+
+<sup>1</sup> Der mündliche oder schriftliche Verkehr des Patienten oder der Patientin mit ihren Angehörigen und Dritten kann ärztlicher Kontrolle unterstellt und eingeschränkt werden, sofern es zum Schutz des Patienten oder der Patientin sowie Drittpersonen notwendig ist. Davon ausgenommen ist der Verkehr mit Behörden und Rechtsvertreterinnen oder Rechtsvertretern.\*
+
+<sup>2</sup> Die betroffene Person oder eine ihr nahestehende Person kann gegen eine solche Massnahme jederzeit die Kindes- und Erwachsenenschutzbehörde am Sitz der Einrichtung anrufen.\*
+
+<sup>3</sup> Erachtet die Kindes- und Erwachsenenschutzbehörde die Massnahme als unangemessen, so hebt sie diese unverzüglich auf oder passt sie an.\*
 
 ## 6.2. Ausbildungsstätten für Gesundheitsberufe, Laboratorien und andere Einrichtungen der Gesundheitspflege
 
@@ -571,24 +588,24 @@ beschliesst:
 
 <sup>2</sup> Insbesondere werden aufgehoben:
 
-- a) das Gesetz über die Organisation des Sanitätswesens vom 30. Mai 1857;[^5]
-- b) das Gesetz über die öffentliche Gesundheitspflege und Lebensmittelpolizei vom 30. April 1882;[^6]
-- c) das Gesetz über die Tuberkulosebekämpfung vom 8. Juli 1951;[^7]
-- d) das Gesetz über das Hebammenwesen vom 13. Juni 1976;[^8]
-- e) der Volksbeschluss über die Gründung des Kantonsspitals Olten vom 16. Juni 1878 mit den seitherigen Änderungen;[^9]
-- f) der Kantonsratsbeschluss über die Festsetzung der Anzahl Direktionsmitglieder des Kantonsspitals Olten vom 11. September 1956;[^10]
-- g) der Kantonsratsbeschluss über die Vertretung der Frau in den Aufsichtskommissionen der kantonalen Anstalten vom 29. November 1949;[^11]
-- h) der Volksbeschluss über die Durchführung des klinischen Unterrichts an den Spitälern Olten und Solothurn vom 4. März 1973;[^12]
-- i) das Gesetz über die Errichtung einer kantonalen psychiatrischen Klinik vom 17. Juni 1855;[^13]
-- j) das Reglement über die Aufsichtskommission der Kantonalen Psychiatrischen Klinik, Kantonsratsbeschluss vom 30. Mai 1876 mit den seitherigen Änderungen;[^14]
-- k) der Kantonsratsbeschluss über die Organisation, Landwirtschaft, finanzielle Verhältnisse usw. der Heil- und Pflegeanstalt Rosegg vom 4. Dezember 1875;[^15]
-- l) der Kantonsratsbeschluss über die Beteiligung des Kantons an der Stiftung Solothurnische Heilstätte Allerheiligenberg vom 3. Dezember 1908;[^16]
-- m) der Kantonsratsbeschluss über die Errichtung eines kantonalen Pflegeheims im ehemaligen Kurhaus Fridau bei Egerkingen vom 29. März 1921;[^17]
-- n) der Volksbeschluss über Staatsbeiträge an den Betrieb von Schulen für Krankenpflege vom 7. Dezember 1969;[^18]
-- o) der Volksbeschluss über den Neubau einer Pflegerinnenschule mit Pflegestation in Olten vom 7. Juni 1970;[^19]
-- p) der Volksbeschluss über die Beteiligung des Kantons an der Errichtung einer Schwesternschule an der Kinderklinik des Kantonsspitals Luzern vom 7. Juni 1970;[^20]
-- q) der Volksbeschluss über den Beitrag an die Stiftung Schwesternschule Sarnen vom 6. Juni 1971;[^21]
-- r) der Volksbeschluss über den Beitrag an die Mehrkosten des Ausbaus der neuen Schwesternschule in Wilen/Sarnen vom 7. Dezember 1975.[^22]
+- a) das Gesetz über die Organisation des Sanitätswesens vom 30. Mai 1857;[^11]
+- b) das Gesetz über die öffentliche Gesundheitspflege und Lebensmittelpolizei vom 30. April 1882;[^12]
+- c) das Gesetz über die Tuberkulosebekämpfung vom 8. Juli 1951;[^13]
+- d) das Gesetz über das Hebammenwesen vom 13. Juni 1976;[^14]
+- e) der Volksbeschluss über die Gründung des Kantonsspitals Olten vom 16. Juni 1878 mit den seitherigen Änderungen;[^15]
+- f) der Kantonsratsbeschluss über die Festsetzung der Anzahl Direktionsmitglieder des Kantonsspitals Olten vom 11. September 1956;[^16]
+- g) der Kantonsratsbeschluss über die Vertretung der Frau in den Aufsichtskommissionen der kantonalen Anstalten vom 29. November 1949;[^17]
+- h) der Volksbeschluss über die Durchführung des klinischen Unterrichts an den Spitälern Olten und Solothurn vom 4. März 1973;[^18]
+- i) das Gesetz über die Errichtung einer kantonalen psychiatrischen Klinik vom 17. Juni 1855;[^19]
+- j) das Reglement über die Aufsichtskommission der Kantonalen Psychiatrischen Klinik, Kantonsratsbeschluss vom 30. Mai 1876 mit den seitherigen Änderungen;[^20]
+- k) der Kantonsratsbeschluss über die Organisation, Landwirtschaft, finanzielle Verhältnisse usw. der Heil- und Pflegeanstalt Rosegg vom 4. Dezember 1875;[^21]
+- l) der Kantonsratsbeschluss über die Beteiligung des Kantons an der Stiftung Solothurnische Heilstätte Allerheiligenberg vom 3. Dezember 1908;[^22]
+- m) der Kantonsratsbeschluss über die Errichtung eines kantonalen Pflegeheims im ehemaligen Kurhaus Fridau bei Egerkingen vom 29. März 1921;[^23]
+- n) der Volksbeschluss über Staatsbeiträge an den Betrieb von Schulen für Krankenpflege vom 7. Dezember 1969;[^24]
+- o) der Volksbeschluss über den Neubau einer Pflegerinnenschule mit Pflegestation in Olten vom 7. Juni 1970;[^25]
+- p) der Volksbeschluss über die Beteiligung des Kantons an der Errichtung einer Schwesternschule an der Kinderklinik des Kantonsspitals Luzern vom 7. Juni 1970;[^26]
+- q) der Volksbeschluss über den Beitrag an die Stiftung Schwesternschule Sarnen vom 6. Juni 1971;[^27]
+- r) der Volksbeschluss über den Beitrag an die Mehrkosten des Ausbaus der neuen Schwesternschule in Wilen/Sarnen vom 7. Dezember 1975.[^28]
 
 ###### § 67 5. Änderung bisherigen Rechts
 
@@ -602,7 +619,7 @@ beschliesst:
 
 ###### § 69 7. Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.[^23]
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.[^29]
 
 Die Referendumsfrist ist am 14. Mai 1999 unbenutzt abgelaufen.
 
@@ -654,6 +671,36 @@ GS 94, 739
 | 09.11.2011 | 01.04.2012 | § 63 Abs. 1, f) | eingefügt | GS 2011, 31 |
 | 09.11.2011 | 01.04.2012 | § 63 Abs. 1, g) | eingefügt | GS 2011, 31 |
 | 09.11.2011 | 01.04.2012 | § 63 Abs. 2 | eingefügt | GS 2011, 31 |
+| 25.01.2012 | 01.01.2013 | § 19 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 35 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 35 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 35 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 35 Abs. 3 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 35 Abs. 4 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 36 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 36 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 36 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 36<sup>bis</sup> | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 36<sup>bis</sup> Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 37 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 37 Abs. 3 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 53 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 54 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 54 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 54 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 54 Abs. 3 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 54 Abs. 4 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 54<sup>bis</sup> | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 55 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 55 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 55 Abs. 2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 55 Abs. 3 | eingefügt | GS 2012, 8 |
+| 29.08.2012 | 01.01.2013 | § 18 Abs. 2, d) | geändert | GS 2012, 52 |
+| 29.08.2012 | 01.01.2013 | § 24 Abs. 2 | geändert | GS 2012, 56 |
+| 29.08.2012 | 01.01.2013 | § 24 Abs. 3 | eingefügt | GS 2012, 56 |
+| 29.08.2012 | 01.01.2013 | § 24 Abs. 4 | eingefügt | GS 2012, 56 |
+| 29.08.2012 | 01.01.2013 | § 24 Abs. 5 | eingefügt | GS 2012, 56 |
+| 29.08.2012 | 01.01.2013 | § 24 Abs. 6 | eingefügt | GS 2012, 56 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -673,11 +720,30 @@ GS 94, 739
 | § 16 | 23.08.2005 | 01.04.2006 | aufgehoben | - |
 | § 18 | 23.08.2005 | 01.01.2006 | Sachüberschrift geändert | - |
 | § 18 Abs. 2 | 23.08.2005 | 01.01.2006 | geändert | - |
+| § 18 Abs. 2, d) | 29.08.2012 | 01.01.2013 | geändert | GS 2012, 52 |
 | § 18 Abs. 3 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 19 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 19 Abs. 2<sup>bis</sup> | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
 | § 23 Abs. 1 | 23.08.2005 | 01.01.2006 | geändert | - |
+| § 24 Abs. 2 | 29.08.2012 | 01.01.2013 | geändert | GS 2012, 56 |
+| § 24 Abs. 3 | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 56 |
+| § 24 Abs. 4 | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 56 |
+| § 24 Abs. 5 | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 56 |
+| § 24 Abs. 6 | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 56 |
 | § 26 Abs. 3 | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
+| § 35 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 35 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 35 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 35 Abs. 3 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 35 Abs. 4 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 36 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 36 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 36 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 36<sup>bis</sup> | 26.11.2006 | 01.01.2007 | eingefügt | - |
+| § 36<sup>bis</sup> | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 36<sup>bis</sup> Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 37 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 37 Abs. 3 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 41 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 42 Abs. 1, b) | 26.11.2006 | 01.01.2007 | geändert | - |
 | § 44 | 12.05.2004 | 01.01.2006 | aufgehoben | - |
@@ -686,6 +752,17 @@ GS 94, 739
 | § 47 | 12.05.2004 | 01.01.2006 | aufgehoben | - |
 | § 51<sup>bis</sup> | 26.11.2006 | 01.01.2007 | eingefügt | - |
 | § 51<sup>ter</sup> | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
+| § 53 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 54 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 54 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 54 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 54 Abs. 3 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 54 Abs. 4 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 54<sup>bis</sup> | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 55 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 55 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 55 Abs. 2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 55 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
 | § 63 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 63 Abs. 1, a) | 09.11.2011 | 01.04.2012 | geändert | GS 2011, 31 |
 | § 63 Abs. 1, b) | 09.11.2011 | 01.04.2012 | geändert | GS 2011, 31 |
@@ -702,22 +779,28 @@ GS 94, 739
 [^2]: BGS 811.11.
 [^3]: BGS 831.1.
 [^4]: SR 810.21.
-[^5]: BGS 811.11.
-[^6]: BGS 815.111.
-[^7]: BGS 816.121.
-[^8]: BGS 811.31.
-[^9]: BGS 817.311.
-[^10]: GS 80, 115.
-[^11]: GS 78, 60.
-[^12]: BGS 811.212.
-[^13]: BGS 817.321.
-[^14]: GS 58, 36.
-[^15]: GS 57, 406.
-[^16]: GS 64, 379.
-[^17]: BGS 817.331.
-[^18]: BGS 811.412.
-[^19]: GS 85, 153.
-[^20]: GS 85, 154.
-[^21]: GS 85, 571.
-[^22]: GS 86, 736.
-[^23]: Aufgrund der geänderten Bestimmungen über das obligatorische Gesetzesrefendum (Art. 35 und 36 der Kantonsverfassung in der Fassung vom 29. November 1998) unterliegt das Gesetz lediglich dem fakultativen Referendum.
+[^5]: SR 210.
+[^6]: SR 210.
+[^7]: SR 210.
+[^8]: SR 210.
+[^9]: SR 210.
+[^10]: SR 210.
+[^11]: BGS 811.11.
+[^12]: BGS 815.111.
+[^13]: BGS 816.121.
+[^14]: BGS 811.31.
+[^15]: BGS 817.311.
+[^16]: GS 80, 115.
+[^17]: GS 78, 60.
+[^18]: BGS 811.212.
+[^19]: BGS 817.321.
+[^20]: GS 58, 36.
+[^21]: GS 57, 406.
+[^22]: GS 64, 379.
+[^23]: BGS 817.331.
+[^24]: BGS 811.412.
+[^25]: GS 85, 153.
+[^26]: GS 85, 154.
+[^27]: GS 85, 571.
+[^28]: GS 86, 736.
+[^29]: Aufgrund der geänderten Bestimmungen über das obligatorische Gesetzesrefendum (Art. 35 und 36 der Kantonsverfassung in der Fassung vom 29. November 1998) unterliegt das Gesetz lediglich dem fakultativen Referendum.
