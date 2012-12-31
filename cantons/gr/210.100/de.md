@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/49359/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/49374/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ GRP 1993/94, 286 (1. Lesung), 560 (2. Lesung)
 5) SR 272
 6) BR 320.100
 
-1.07.2011
+01.01.2013
 
 1
 
@@ -114,7 +114,7 @@ AGS 2006, KA 4885; am 1. April 2007 in Kraft getreten.
 
 2
 
-1.07.2011
+01.01.2013
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
@@ -124,7 +124,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 Der Gemeindevorstand oder die von ihm bestimmte Amtsstelle am
 Wohnsitz der anspruchsberechtigten Person ist für die Inkassohilfe gemäss
-Artikel 131 Absatz 1 zuständig.
+Artikel 131 Absatz 1 und Artikel 290 zuständig.
 5 2)
 Der Gemeindevorstand oder die von ihm bestimmte Amtsstelle ist für
 die Aufbewahrung von letztwilligen Verfügungen und Erbverträgen (Art.
@@ -144,11 +144,12 @@ Art. 15
 Die Regierung ist in folgenden Fällen zuständig:
 1. Art. 30 Abs. 1, Bewilligung von Namensänderungen; 7)
 2. Art. 57 Abs. 3, 78 und 89 Abs. 1, Klage auf Aufhebung einer juristischen Person;
-3. 8)Art. 106 Abs. 1, Klage auf Ungültigerklärung der Ehe; 9)
-1) Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 3
-2)
 
-Einfügung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1.
+1) Fassung gemäss GRB vom 7. Dezember 2011, B vom 20. September 2011,
+
+1009; GRP 2011/2012, 463; mit RB vom 11. Dezember 2012 auf den 1. Januar
+2013 in Kraft gesetzt.
+2) Einfügung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1.
 Januar 2011 in Kraft getreten
 3) Vgl. Art. 69 ff. dieses Gesetzes.
 4) Einfügung gemäss GRB vom 20. Oktober 2004, B vom 29. Juni 2004, 1027;
@@ -162,88 +163,92 @@ Absatz 5
 7) Mit Art. 3 der Verordnung betreffend die Übertragung von Befugnissen der
 Regierung auf die Departemente und Dienststellen, BR 170.340 wird die Befugnis zur Bewilligung von Namensänderungen an das Amt für Polizeiwesen und
 Zivilrecht delegiert; am 1. Januar 2009 in Kraft getreten.
-8) Fassung gemäss Gesetz über die Anpassung von Gesetzen an das Bundesgesetz
-über die eingetragene Partnerschaft gleichgeschlechtlicher Paare Art. 1, Ziff. 4,
-AGS 2006, KA 4885; am 1. April 2007 in Kraft getreten.
-9) Mit Art. 3 der Verordnung betreffend die Übertragung von Befugnissen der
-Regierung auf die Departemente und Dienststellen, BR 170.340 wird die Befugnis zur Klage auf Ungültigerklärung der Ehe an das Amt für Polizeiwesen und
-Zivilrecht delegiert; am 1. Januar 2009 in Kraft getreten.
-1.07.2011
+01.01.2013
 
 3
 
 210.100
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-1)Art. 9 Abs. 2 PartG, Klage auf Ungültigkeit der eingetragenen PartPartnerschaft; 2)
-5. Art. 882, Überwachung der Auslösung von Gülten;
-6. Art. 885, Ermächtigung zur Annahme von Viehverpfändungen;
-7. Art. 907, Bewilligung zum Betrieb des Pfandleihgewerbes;
-8. Art. 43 Abs. 2 und 3 IPRG 3), Bewilligung zur Eheschliessung von
-Ausländern. 4)
-2 5)
-Die Regierung ist berechtigt, Geschäfte der erwähnten Art einzelnen
-Departementen oder Ämtern zur Erledigung zuzuweisen. 6)
-3 7)
-Gegen Entscheide der Regierung gemäss Absatz 1 Ziffern 1 und 5–8
-kann die Berufung gemäss Zivilprozessordnung 8) an das Kantonsgericht
-erhoben werden. Dasselbe gilt für Entscheide der Departemente, soweit
-das Bundesrecht nicht eine andere Instanz vorsieht.
 
+3.
 4.
 
-4. Die kantonale
-Verwaltung
+1)Art. 106 Abs. 1, Klage auf Ungültigerklärung der Ehe; 2)
+3)Art. 9 Abs. 2 PartG, Klage auf Ungültigkeit der eingetragenen Part-
 
-Art. 15a 9)
-1
-Für die sofortige Ausweisung gemäss Artikel 28b Absatz 4 ist die Kantonspolizei zuständig. Das Verfahren richtet sich nach dem Polizeigesetz 10).
-2
-Die Regierung kann eine Beratungsstelle für Gewalt ausübende Personen
-schaffen und bezeichnet die zuständige Stelle.
+Partnerschaft; 4)
+Art. 882, Überwachung der Auslösung von Gülten;
+Art. 885, Ermächtigung zur Annahme von Viehverpfändungen;
+Art. 907, Bewilligung zum Betrieb des Pfandleihgewerbes;
+Art. 43 Abs. 2 und 3 IPRG 5), Bewilligung zur Eheschliessung von
+Ausländern. 6)
+2 7)
+Die Regierung ist berechtigt, Geschäfte der erwähnten Art einzelnen
+Departementen oder Ämtern zur Erledigung zuzuweisen. 8)
+3 9)
+Gegen Entscheide der Regierung gemäss Absatz 1 Ziffern 1 und 5–8
+kann die Berufung gemäss Zivilprozessordnung 10) an das Kantonsgericht
+erhoben werden. Dasselbe gilt für Entscheide der Departemente, soweit
+das Bundesrecht nicht eine andere Instanz vorsieht.
+5.
+6.
+7.
+8.
 
 1) Fassung gemäss Gesetz über die Anpassung von Gesetzen an das Bundesgesetz
 
 über die eingetragene Partnerschaft gleichgeschlechtlicher Paare Art. 1, Ziff. 4,
 AGS 2006, KA 4885; am 1. April 2007 in Kraft getreten.
-2) Mit Art. 3 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente und Dienststellen, BR 170.340 wird die Befugnis
-zur Klage auf Ungültigkeit der eingetragenen Partnerschaft an das Amt für Polizeiwesen und Zivilrecht delegiert; am 1. Januar 2009 in Kraft getreten.
-3) SR 291
+2) Mit Art. 3 der Verordnung betreffend die Übertragung von Befugnissen der
+Regierung auf die Departemente und Dienststellen, BR 170.340 wird die Befugnis zur Klage auf Ungültigerklärung der Ehe an das Amt für Polizeiwesen und
+Zivilrecht delegiert; am 1. Januar 2009 in Kraft getreten.
+3) Fassung gemäss Gesetz über die Anpassung von Gesetzen an das Bundesgesetz
+über die eingetragene Partnerschaft gleichgeschlechtlicher Paare Art. 1, Ziff. 4,
+AGS 2006, KA 4885; am 1. April 2007 in Kraft getreten.
 4) Mit Art. 3 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente und Dienststellen, BR 170.340 wird die Befugnis
+zur Klage auf Ungültigkeit der eingetragenen Partnerschaft an das Amt für Polizeiwesen und Zivilrecht delegiert; am 1. Januar 2009 in Kraft getreten.
+5) SR 291
+6) Mit Art. 3 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente und Dienststellen, BR 170.340 wird die Befugnis
 zur Bewilligung zur Eheschliessung von Ausländern an das Amt für Polizeiwesen und Zivilrecht delegiert; am 1. Januar 2009 in Kraft getreten.
-5) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
-2011 in Kraft getreten
-6) Vgl. Verordnung, BR 170.340
 7) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
 2011 in Kraft getreten
-8) SR 272
-9) Einfügung gemäss Artikel 49 Ziffer 1 Justizvollzugsgesetz; BR 350.500; am 1.
-Januar 2010 in Kraft getreten.
-10) BR 613.000
+8) Vgl. Verordnung, BR 170.340
+9) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
+2011 in Kraft getreten
+10) SR 272
 
 4
 
-1.07.2011
+01.01.2013
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
-Art. 16
-1)Das Verfahren richtet sich nach den Bestimmungen des Verwaltungs- II. Verfahren
-rechtspflegegesetzes 2).
+Art. 15a 1)
+1
+Für die sofortige Ausweisung gemäss Artikel 28b Absatz 4 ist die Kan- 4. Die kantonale
+tonspolizei zuständig. Das Verfahren richtet sich nach dem Polizeige- Verwaltung
+setz 2).
 2
-… 3)
-3 4)
+Die Regierung kann eine Beratungsstelle für Gewalt ausübende Personen
+schaffen und bezeichnet die zuständige Stelle.
+Art. 16
+1 3)
+Das Verfahren richtet sich nach den Bestimmungen des Verwaltungs- II. Verfahren
+rechtspflegegesetzes 4).
+2
+… 5)
+3 6)
 Entscheide der Regierung, der kantonalen Departemente und anderer
-kantonaler Instanzen auf dem Gebiete des Zivilrechtes können mit Berufung gemäss Zivilprozessordnung 5) an das Kantonsgericht weitergezogen
+kantonaler Instanzen auf dem Gebiete des Zivilrechtes können mit Berufung gemäss Zivilprozessordnung 7) an das Kantonsgericht weitergezogen
 weitergezogen werden, wenn nach übergeordnetem Recht eine
 letztinstanzliche Beurteilung durch ein kantonales Gericht erforderlich ist.
-1
 
 2.
 
-6)
+8)
 
 VERÖFFENTLICHUNGEN
 
@@ -251,9 +256,38 @@ A.
 
 Öffentliche Beurkundung
 
+1) Einfügung gemäss Artikel 49 Ziffer 1 Justizvollzugsgesetz; BR 350.500; am 1.
+
+Januar 2010 in Kraft getreten.
+2) BR 613.000
+3) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
+
+(VRG),
+AGS 2006, KA 3311, am 1. Januar 2007 in Kraft getreten.
+4) BR 370.100
+5) Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
+(VRG), AGS 2006, KA 3311, am 1. Januar 2007 in Kraft getreten.
+6) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
+2011 in Kraft getreten
+7) SR 272
+8) Fassung gemäss Art. 51 Notariatsgesetz, BR 210.300; am 1. Mai 2005 in Kraft
+getreten
+01.01.2013
+
+5
+
+210.100
+
+I. Publikationsmittel
+
+II. Wiederholte
+Publikation
+
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+
 Art.
 
-17 7)
+17 1)
 
 B.
 
@@ -261,43 +295,13 @@ Veröffentlichungen
 
 Art. 18
 1
-Die durch das ZGB 8) und dieses Gesetz vorgeschriebenen Veröffentli- I. Publikationschungen, öffentlichen Bekanntmachungen, Aufforderungen und Auskün- mittel
-dungen erfolgen, wo durch Gesetz oder grossrätliche Verordnung nichts
+Die durch das ZGB 2) und dieses Gesetz vorgeschriebenen Veröffentlichungen, öffentlichen Bekanntmachungen, Aufforderungen und Auskündungen erfolgen, wo durch Gesetz oder grossrätliche Verordnung nichts
 anderes vorgeschrieben ist, im Kantonsamtsblatt.
 2
 Die Auskündung eines Fundes von offensichtlich geringem Wert (Art.
 720) kann in anderer angemessener Weise erfolgen.
-
-1) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
-
-(VRG),
-AGS 2006, KA 3311, am 1. Januar 2007 in Kraft getreten.
-2) BR 370.100
-3) Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
-(VRG), AGS 2006, KA 3311, am 1. Januar 2007 in Kraft getreten.
-4) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
-2011 in Kraft getreten
-5) SR 272
-6) Fassung gemäss Art. 51 Notariatsgesetz, BR 210.300; am 1. Mai 2005 in Kraft
-getreten
-7) Aufgehoben gemäss Art. 51 Notariatsgesetz, BR 210.300; am 1. Mai 2005 in
-Kraft getreten
-8) SR 210
-1.07.2011
-
-5
-
-210.100
-
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-Die Befugnis der zuständigen Behörde zu weiteren angemessenen Publikationen bleibt vorbehalten, ebenso die im ZGB 1) vorgeschriebene Publikation im Schweizerischen Handelsamtsblatt.
 3
-
-II. Wiederholte
-Publikation
-
-I. Zivilstandskreise, -ämter
-
+Die Befugnis der zuständigen Behörde zu weiteren angemessenen Publikationen bleibt vorbehalten, ebenso die im ZGB 3) vorgeschriebene PubliPublikation im Schweizerischen Handelsamtsblatt.
 Art. 19
 In den nachfolgenden Fällen muss die Bekanntmachung im Kantonsamtsblatt zweimal nacheinander erfolgen:
 1. Art. 36, Aufforderung zu Meldungen im Verschollenheitsverfahren;
@@ -307,6 +311,18 @@ In den nachfolgenden Fällen muss die Bekanntmachung im Kantonsamtsblatt zweimal
 5. Art. 595, Rechnungsruf bei der amtlichen Liquidation;
 6. Art. 662, Auskündung bei der ausserordentlichen Ersitzung;
 7. Art. 43 SchlT, öffentliche Aufforderung zur Anmeldung und Eintragung dinglicher Rechte.
+
+1) Aufgehoben gemäss Art. 51 Notariatsgesetz, BR 210.300; am 1. Mai 2005 in
+
+Kraft getreten
+2) SR 210
+3) SR 210
+
+6
+
+01.01.2013
+
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 II.
 
@@ -320,35 +336,20 @@ A.
 
 Zivilstandswesen
 
-Art. 20 2)
-1 3)
-Die Zivilstandskreise umfassen das Gebiet eines oder mehrerer Kreise
-oder Teile davon und werden von der Regierung im Rahmen des Bundesrechts und nach Anhörung der beteiligten Kreise endgültig festgelegt.
-2 4)
+210.100
+
+Art. 20 1)
+1 2)
+Die Zivilstandskreise umfassen das Gebiet eines oder mehrerer Kreise I. Zivilstandsoder Teile davon und werden von der Regierung im Rahmen des Bundes- kreise, -ämter
+rechts und nach Anhörung der beteiligten Kreise endgültig festgelegt.
+2 3)
 Die Regierung bezeichnet nach Anhörung der beteiligten Kreise Sitz
 und Name der Zivilstandsämter endgültig.
 3
 Wählbar sind Personen, welche die Voraussetzungen des Bundesrechts
 erfüllen und zur selbstständigen Amtsausübung befähigt erscheinen.
-
-1) SR 210
-2) Fassung der Absätze 1 und 2 sowie Einfügung von Absatz 3 gemäss GRB vom
-
-20. Oktober 2004, B vom 29. Juni 2004, 1027; GRP 2004/2005, 606; Die Referendumsfrist ist am 26. Januar 2005 unbenutzt abgelaufen. Mit RB vom 1. Februar 2005 rückwirkend auf den 1. Januar 2005 in Kraft gesetzt.
-3) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
-AGS 2006, KA 3311, am 1. Januar 2007 in Kraft getreten.
-4) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
-AGS 2006, KA 3311, am 1. Januar 2007 in Kraft getreten.
-
-6
-
-1.07.2011
-
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-
-210.100
-
-Art. 20a 1)
+Art. 20a 4)
+1
 Der Kreisrat ernennt nach vorgängiger Genehmigung durch die kanto- II. Zivilstandsnale Aufsichtsbehörde die nötige Anzahl Zivilstandsbeamte, bezeichnet beamte
 den Leiter des Amtes und regelt die Stellvertretung.
 2
@@ -357,143 +358,159 @@ Kreise, einigen sich diese über das Wahlorgan und das Wahlverfahren.
 3
 Wählbar sind Personen, welche die Voraussetzungen des Bundesrechts
 erfüllen und zur selbstständigen Amtsausübung befähigt erscheinen.
-1
-
-Art. 20b 2)
+Art. 20b 5)
 Die Gemeinden tragen die Kosten für die Einrichtung und den Betrieb III. Kosten
 des Zivilstandsamtes im Verhältnis zur Einwohnerzahl, sofern sie keine
+1
+
+1) Fassung der Absätze 1 und 2 sowie Einfügung von Absatz 3 gemäss GRB vom
+
+20. Oktober 2004, B vom 29. Juni 2004, 1027; GRP 2004/2005, 606; Die Referendumsfrist ist am 26. Januar 2005 unbenutzt abgelaufen. Mit RB vom 1. Februar 2005 rückwirkend auf den 1. Januar 2005 in Kraft gesetzt.
+2) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
+AGS 2006, KA 3311, am 1. Januar 2007 in Kraft getreten.
+3) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
+AGS 2006, KA 3311, am 1. Januar 2007 in Kraft getreten.
+4) Einfügung gemäss GRB vom 20. Oktober 2004, B vom 29. Juni 2004, 1027;
+GRP 2004/2005, 606; Die Referendumsfrist ist am 26. Januar 2005 unbenutzt
+abgelaufen. Mit RB vom 1. Februar 2005 rückwirkend auf den 1. Januar 2005
+in Kraft gesetzt.
+5) Einfügung gemäss GRB vom 20. Oktober 2004, B vom 29. Juni 2004, 1027;
+GRP 2004/2005, 606; Die Referendumsfrist ist am 26. Januar 2005 unbenutzt
+abgelaufen. Mit RB vom 1. Februar 2005 rückwirkend auf den 1. Januar 2005
+in Kraft gesetzt.
+01.01.2013
+
+7
+
+210.100
+
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 andere Regelung treffen. Als Betriebskosten gelten auch die Kosten für
 die Benützung der eidgenössischen Zivilstandsdatenbank.
 2
 Der Zeitaufwand für die Überführung grob fehlerhafter Registereintragungen in das informatisierte Standesregister ist von der Gemeinde des
 früheren Zivilstandsamtes zu entschädigen.
-1
 
-Art. 20c 3)
+IV. Aufsichtsbehörde
+
+V. Rechtsmittel
+
+Art. 20c 1)
 1
-IV. AufsichtsDas Departement entscheidet als Aufsichtsbehörde über:
-behörde
+Das Departement entscheidet als Aufsichtsbehörde über:
 1. Art. 47, Disziplinarmassnahmen;
-4)
-2. Art. 85 Abs. 1 ZStV , Anordnung von Inspektionen;
+2. Art. 85 Abs. 1 ZStV 2), Anordnung von Inspektionen;
 3. Art. 86 Abs. 1 ZStV, Einschreiten gegen vorschriftswidrige Amtsführung;
 4. Art. 87 ZStV, Entlassung oder Nichtwiederwahl eines Zivilstandsbeamten;
 5. Art. 90 Abs. 1 ZStV, Beschwerden gegen Verfügungen der Zivilstandsbeamten;
 6. Art. 91 ZStV, Bestrafung von Verstössen gegen die Meldepflicht.
 2
 Die übrigen aufsichtsrechtlichen Befugnisse obliegen dem Amt.
+Art. 20d 3)
+Gegen Entscheide und Verfügungen des Amtes kann beim Departement
+Beschwerde geführt werden.
+2 4)
+Entscheide und Verfügungen des Departementes können mit Berufung
+gemäss Zivilprozessordnung 5) an das Kantonsgericht weitergezogen werwerden.
+1
+
 1) Einfügung gemäss GRB vom 20. Oktober 2004, B vom 29. Juni 2004, 1027;
 
 GRP 2004/2005, 606; Die Referendumsfrist ist am 26. Januar 2005 unbenutzt
 abgelaufen. Mit RB vom 1. Februar 2005 rückwirkend auf den 1. Januar 2005
 in Kraft gesetzt.
-2) Einfügung gemäss GRB vom 20. Oktober 2004, B vom 29. Juni 2004, 1027;
-GRP 2004/2005, 606; Die Referendumsfrist ist am 26. Januar 2005 unbenutzt
-abgelaufen. Mit RB vom 1. Februar 2005 rückwirkend auf den 1. Januar 2005
-in Kraft gesetzt.
+2) SR 211.112.2
 3) Einfügung gemäss GRB vom 20. Oktober 2004, B vom 29. Juni 2004, 1027;
 GRP 2004/2005, 606; Die Referendumsfrist ist am 26. Januar 2005 unbenutzt
 abgelaufen. Mit RB vom 1. Februar 2005 rückwirkend auf den 1. Januar 2005
 in Kraft gesetzt.
-4) SR 211.112.2
-1.07.2011
+4) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
+2011 in Kraft getreten
+5) SR 272
 
-7
+8
 
-210.100
-
-V. Rechtsmittel
+01.01.2013
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
-Art. 20d 1)
-1
-Gegen Entscheide und Verfügungen des Amtes kann beim Departement
-Beschwerde geführt werden.
-2 2)
-Entscheide und Verfügungen des Departementes können mit Berufung
-gemäss Zivilprozessordnung 3) an das Kantonsgericht weitergezogen werden.
-
 B.
-I. Aufsichts- und
-Umwandlungsbehörde 4)
+
+210.100
 
 Stiftungen
 
 Art. 21
-1 5)
-Das von der Regierung bezeichnete Amt ist Aufsichts- und Umwandlungsbehörde für die Stiftungen mit Sitz im Kanton Graubünden, mit Ausnahme der Familienstiftungen und der kirchlichen Stiftungen.
-2 6)
+1 2)
+Das von der Regierung bezeichnete Amt ist Aufsichts- und Umwand- I. Aufsichts- und
+lungsbehörde für die Stiftungen mit Sitz im Kanton Graubünden, mit Aus- Umwandlungsbehörde 1)
+nahme der Familienstiftungen und der kirchlichen Stiftungen.
+2 3)
 Dieses Amt:
 a) beaufsichtigt die Stiftungen;
 b) ändert auf Antrag Organisation und Zweck einer Stiftung;
 c) hebt eine Stiftung auf, wenn deren Zweck unerreichbar geworden ist;
 d) klagt auf Aufhebung einer Stiftung, wenn der Zweck der Stiftung widerrechtlich oder unsittlich geworden ist.
-3 7)
+3 4)
 Die Regierung erlässt eine Verordnung betreffend die Aufsicht über die
-die Stiftungen des privaten und des öffentlichen Rechts 8).
+Stiftungen des privaten und des öffentlichen Rechts 5).
 
-1) Einfügung gemäss GRB vom 20. Oktober 2004, B vom 29. Juni 2004, 1027;
+1) Fassung gemäss GRB vom 22. Oktober 2007; B vom 26. Juni 2007, 355; GRP
 
-GRP 2004/2005, 606; Die Referendumsfrist ist am 26. Januar 2005 unbenutzt
-abgelaufen. Mit RB vom 1. Februar 2005 rückwirkend auf den 1. Januar 2005
-in Kraft gesetzt.
-2) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
-2011 in Kraft getreten
-3) SR 272
-4) Fassung gemäss GRB vom 22. Oktober 2007; B vom 26. Juni 2007, 355; GRP
 2007/2008, 225; mit RB vom 5. Februar 2008 rückwirkend auf den 1. Januar
 2008 in Kraft gesetzt.
-5) Fassung gemäss GRB vom 22. Oktober 2007; B vom 26. Juni 2007, 355; GRP
+2) Fassung gemäss GRB vom 22. Oktober 2007; B vom 26. Juni 2007, 355; GRP
 2007/2008, 225; mit RB vom 5. Februar 2008 rückwirkend auf den 1. Januar
 2008 in Kraft gesetzt.
-6) Fassung gemäss GRB vom 22. Oktober 2007; B vom 26. Juni 2007, 355; GRP
+3) Fassung gemäss GRB vom 22. Oktober 2007; B vom 26. Juni 2007, 355; GRP
 2007/2008, 225; mit RB vom 5. Februar 2008 rückwirkend auf den 1. Januar
 2008 in Kraft gesetzt.
-7) Fassung gemäss GRB vom 31. August 2006; B vom 24. April 2006, 5; GRP
+4) Fassung gemäss GRB vom 31. August 2006; B vom 24. April 2006, 5; GRP
 2006/2007, 205; Die Referendumsfrist ist am 6. Dezember 2006 unbenutzt
 abgelaufen. Mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in Kraft gesetzt.
-8) BR 219.100
+5) BR 219.100
+01.01.2013
 
-8
+9
 
-1.07.2011
+210.100
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 4
 
-210.100
+II. Aufsicht über
+Personalfürsorgestiftungen
+
+5)III. Aufsicht
+
+über die
+landeskirchlichen
+Stiftungen
 
 ... 1)
 
 Art. 21a 2)
-Für Personalfürsorgestiftungen gelten die Interkantonale Vereinbarung II. Aufsicht über
-über die Ostschweizer BVG- und Stiftungsaufsicht 3) und das Bundesge- Personalfürsorgestiftungen
-setz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+Für Personalfürsorgestiftungen gelten die Interkantonale Vereinbarung
+über die Ostschweizer BVG- und Stiftungsaufsicht 3) und das Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 (BVG) 4).
 Art. 22
-Die Aufsicht über die kirchlichen Stiftungen der Landeskirchen wird 5)III. Aufsicht
-über die
+1
+Die Aufsicht über die kirchlichen Stiftungen der Landeskirchen wird
 durch die landeskirchlichen Organe ausgeübt.
-landeskirchlichen
 2
 Der Regierung steht die Oberaufsicht zu.
-1
-
-Stiftungen
-
 Art.
 
-23
+2. Disziplinarmassnahmen und
+Kuratel
 
-6)
+23 6)
 
 Art. 24
 1
-Die Aufsichtsbehörde kann nach Durchführung einer Untersuchung und 2. Disziplinarund
-Anhörung der Betroffenen je nach der Schwere des Verschuldens folgende massnahmen
-Kuratel
+Die Aufsichtsbehörde kann nach Durchführung einer Untersuchung und
+Anhörung der Betroffenen je nach der Schwere des Verschuldens folgende
 Disziplinarmassnahmen verhängen:
 1. Verweis;
 2. Busse bis 5 000 Franken;
@@ -515,28 +532,27 @@ abgelaufen. Mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in Kraft gesetzt.
 5; GRP 2006/2007, 205; Die Referendumsfrist ist am 6. Dezember 2006 unbenutzt abgelaufen. Mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in Kraft gesetzt.
 6) Aufgehoben gemäss GRB vom 22. Oktober 2007; B vom 26. Juni 2007, 355;
 GRP 2007/2008, 225; mit RB vom 5. Februar 2008 rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
-1.07.2011
 
-9
+10
+
+01.01.2013
+
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 3 1)
 Das von der Regierung bezeichnete Amt setzt in schwerwiegenden
 Fällen einen Regierungskommissär ein.
 
 Art.
 
-4)VI. Rechts-
-
-mittel
-
 25 2)
 
 Art. 25a 3)
 1 5)
-Verfügungen der Aufsichts- und Umwandlungsbehörde können gestützt auf das Gesetz über die Verwaltungsrechtspflege 6) an das vorgesetzte Departement weitergezogen werden.
+Verfügungen der Aufsichts- und Umwandlungsbehörde können ge- 4)VI. Rechtsstützt auf das Gesetz über die Verwaltungsrechtspflege 6) an das vorge- mittel
+setzte Departement weitergezogen werden.
 2 7)
 Entscheide des Departements können mit Berufung gemäss Zivilprozessordnung an das Kantonsgericht weitergezogen werden.
 
@@ -544,19 +560,15 @@ C.
 
 Allmendgenossenschaften und ähnliche Körperschaften
 
-I. Juristische
-Persönlichkeit
-
 Art. 26
-Juristische Persönlichkeit ohne Eintragung in das Handelsregister besitzen: Allmend-, Alp-, Flur-, Wald-, Brunnen-, Wässerungsgenossenschaften und dergleichen (Art. 59 Abs. 3).
-
-II. Zwingendes
-und nachgiebiges
-Recht
-
+Juristische Persönlichkeit ohne Eintragung in das Handelsregister besit- I. Juristische
+zen: Allmend-, Alp-, Flur-, Wald-, Brunnen-, Wässerungsgenossenschaf- Persönlichkeit
+ten und dergleichen (Art. 59 Abs. 3).
 Art. 27
-Alle Rechtsverhältnisse der Genossenschaft werden unter Vorbehalt der
-Bestimmungen, deren Anwendung von Gesetzes wegen vorgeschrieben
+Alle Rechtsverhältnisse der Genossenschaft werden unter Vorbehalt der II. Zwingendes
+nachgiebiges
+Bestimmungen, deren Anwendung von Gesetzes wegen vorgeschrieben und
+Recht
 ist, durch die Statuten geregelt. Soweit diese keine Vorschriften enthalten,
 gelten die nachfolgenden Bestimmungen.
 
@@ -577,18 +589,30 @@ GRP 2007/2008, 225; mit RB vom 5. Februar 2008 rückwirkend auf den 1. Januar 20
 6) BR 370.100
 7) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
 2011 in Kraft getreten
+01.01.2013
 
-10
-
-1.07.2011
-
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+11
 
 210.100
 
+III. Organisation
+
+IV. Abstimmungen
+
+V. Anfechtung
+von Beschlüssen
+
+VI. Verfügung
+über das Genossenschaftsgut und
+über die Teilrechte
+
+12
+
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+
 Art. 28
-Die Genossenschaftsversammlung, in der jedes Mitglied stimmberech- III. Organisation
-tigt ist, bildet das oberste Organ. Sie wird vom Vorstand einberufen. Die
+1
+Die Genossenschaftsversammlung, in der jedes Mitglied stimmberechtigt ist, bildet das oberste Organ. Sie wird vom Vorstand einberufen. Die
 Einberufung erfolgt nach Vorschrift der Statuten, jedenfalls sooft das Interesse der Genossenschaft es erfordert, überdies von Gesetzes wegen, wenn
 ein Fünftel der Mitglieder es verlangt.
 2
@@ -596,25 +620,22 @@ Die Genossenschaftsversammlung hat von Gesetzes wegen das Recht,
 den Vorstand jederzeit abzuberufen, wenn ein wichtiger Grund vorliegt.
 3
 Der Vorstand hat nach den ihm zustehenden Befugnissen die Angelegenheiten der Genossenschaft zu besorgen und zu vertreten.
-1
-
 Art. 29
-1
-Zur Gültigkeit von Beschlüssen der Genossenschaftsversammlung und IV. Abstimdes Vorstandes ist von Gesetzes wegen erforderlich, dass soweit möglich mungen
+Zur Gültigkeit von Beschlüssen der Genossenschaftsversammlung und
+des Vorstandes ist von Gesetzes wegen erforderlich, dass soweit möglich
 sämtliche Mitglieder zur betreffenden Sitzung geladen wurden. Die Beschlüsse werden, soweit das Gesetz oder die Statuten nichts anderes bestimmen, mit absoluter Mehrheit der Stimmenden gefasst.
 2
 Bei Genossenschaften mit Teilrechten ist für die Beschlüsse der Genossenschaftsversammlung die Mehrheit der vertretenen Teilrechte erforderlich. Jedem vollen Teilrecht steht eine ganze Stimme zu. Bruchteile eines
 Teilrechtes haben ein dem Bruchteil entsprechendes Stimmrecht.
+1
+
 Art. 30
-Jedem Genossenschafter steht von Gesetzes wegen ein Klagerecht gegen V. Anfechtung
-Beschlüsse der Genossenschaft zu, durch die er sich in seinen wohlerwor- von Beschlüssen
-benen Rechten verletzt glaubt.
+Jedem Genossenschafter steht von Gesetzes wegen ein Klagerecht gegen
+Beschlüsse der Genossenschaft zu, durch die er sich in seinen wohlerworbenen Rechten verletzt glaubt.
 Art. 31
 1
-Wenn die Mitglieder der Genossenschaft am Genossenschaftsgute Teil- VI. Verfügung
-das Genosrechte haben, steht ihnen das Recht zu, über diese frei zu verfügen. Die über
-senschaftsgut und
-Statuten haben zu bestimmen, inwieweit Teilrechte in Bruchteile zerlegt über die Teilrechte
+Wenn die Mitglieder der Genossenschaft am Genossenschaftsgute Teilrechte haben, steht ihnen das Recht zu, über diese frei zu verfügen. Die
+Statuten haben zu bestimmen, inwieweit Teilrechte in Bruchteile zerlegt
 werden können.
 2
 Die Mitglieder können keine Teilung des Genossenschaftsgutes verlangen.
@@ -624,27 +645,18 @@ und Benutzung sowie über die Veränderung, Verpfändung und Veräusserung des G
 Gesetzes wegen Zweidrittelmehrheit der Mitglieder beziehungsweise der
 Teilrechte erforderlich.
 
-1.07.2011
-
-11
-
-210.100
-
-VII. Grundbuchliche Behandlung
-der Teilrechte
-
-VIII. Auflösung
-der Genossenschaft
-
-IX. Subsidiäres
-Recht
+01.01.2013
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
+210.100
+
 Art. 32
 1
-Die Teilrechte sind von Gesetzes wegen den Grundstücken im Sinne von
-Artikel 655 Absatz 2 Ziffer 2 gleichgestellt. Sie dürfen von Gesetzes wegen nicht in kleinere Bruchteile als einen Viertel geteilt werden.
+Die Teilrechte sind von Gesetzes wegen den Grundstücken im Sinne von VII. GrundbuchBehandlung
+Artikel 655 Absatz 2 Ziffer 2 gleichgestellt. Sie dürfen von Gesetzes we- liche
+der Teilrechte
+gen nicht in kleinere Bruchteile als einen Viertel geteilt werden.
 2
 Die Veräusserung von Teilrechten und die Begründung von dinglichen
 Rechten an ihnen bedürfen zu ihrer Gültigkeit der Eintragung ins Grundbuch. Die öffentliche Beurkundung ist nicht erforderlich.
@@ -661,11 +673,15 @@ Ob eine Genossenschaft unter diesen Artikel fällt, entscheidet im
 Streitfall das Departement als Aufsichtsbehörde über das Grundbuchwesen.
 Art. 33
 1
-Zur Auflösung der Genossenschaft ist von Gesetzes wegen Zweidrittelmehrheit aller Genossenschafter beziehungsweise aller Teilrechte erforderlich. Das Genossenschaftsvermögen wird an die Genossenschafter verteilt.
+Zur Auflösung der Genossenschaft ist von Gesetzes wegen Zweidrittel- VIII. Auflösung
+Genossenmehrheit aller Genossenschafter beziehungsweise aller Teilrechte erfor- der
+schaft
+derlich. Das Genossenschaftsvermögen wird an die Genossenschafter verteilt.
 2
 Bei Genossenschaften mit Teilrechten erfolgt diese Teilung nach Teilrechten.
 Art. 34
-Die Bestimmungen des ZGB 4) und OR 5) sind auf die Genossenschaften
+Die Bestimmungen des ZGB 4) und OR 5) sind auf die Genossenschaften IX. Subsidiäres
+Recht
 des kantonalen Rechtes subsidiär anwendbar.
 
 1) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
@@ -678,567 +694,717 @@ AGS 2006, KA 3311, am 1. Januar 2007 in Kraft getreten.
 4) SR 210
 5) SR 220
 
-12
-
-1.07.2011
-
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-
-210.100
-
-Art. 35
-Für Genossenschaften, die öffentlichen Zwecken dienen, bleiben das öf- X. Vorbehalt des
-öffentlichen
-fentliche Recht und die Aufsicht des Staates vorbehalten.
-Rechts
-
-2.
-
-FAMILIENRECHT
-
-A.
-
-Kindesrecht
-
-Art. 36
-1
-I. Adoption
-... 1)
-1. Aufgabe der
-2 2)
-Das kantonale Sozialamt oder der regionale Sozialdienst beziehungs- Sozialdienste
-weise, wo ein solcher besteht, der kommunale Sozialdienst erstatten der
-zuständigen Vormundschaftsbehörde und dem Bezirksgericht als vormundschaftlicher Aufsichtsbehörde die für die Adoption erforderlichen
-Berichte.
-3
-... 3)
-Art. 37 4)
-Das Bezirksgericht ist zuständig für den Entscheid über die Adoption 2. Zuständigkeit,
-Verfahren
-(Art. 268).
-2
-Für das Verfahren gelten die Vorschriften über das Verfahren vor den
-vormundschaftlichen Behörden sinngemäss.
-1
-
-Art. 38 5)
-Der Entscheid kann durch Berufung gemäss Zivilprozessordnung an das 3. Rechtsmittel
-Kantonsgericht weitergezogen werden.
-Art. 39
-Erfüllt der Vater oder die Mutter die Unterhaltspflicht nicht, hat die zu- II. Unterhaltsständige Behörde oder Amtsstelle der Wohnsitzgemeinde des anspruchs- anspruch
-1. Inkassohilfe
-berechtigten Kindes auf Gesuch bei der Vollstreckung des Unterhaltsanspruches in geeigneter Weise und unentgeltlich zu helfen (Art. 290).
-1) Aufgehoben gemäss Art. 22 Pflegekindergesetz, BR 219.050; am 1. Juli 2007 in
-
-Kraft getreten
-2) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
-
-2011 in Kraft getreten
-3) Aufgehoben gemäss Art. 22 Pflegekindergesetz, BR 219.050; am 1. Juli 2007 in
-
-Kraft getreten
-4) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
-
-2011 in Kraft getreten
-5) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
-
-2011 in Kraft getreten
-1.07.2011
+01.01.2013
 
 13
 
 210.100
 
-2. Bevorschussung
+X. Vorbehalt des
+öffentlichen
+Rechts
 
-III. Kindesschutz
+1. Zuständigkeit,
+Verfahren
+
+2. Kenntnis der
+Abstammung
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
-Art. 40
+Art. 35
+Für Genossenschaften, die öffentlichen Zwecken dienen, bleiben das öffentliche Recht und die Aufsicht des Staates vorbehalten.
+
+2.
+
+FAMILIENRECHT 1)
+
+A.
+
+Adoption
+
+Art. 36
 1
-Die Wohnsitzgemeinde des unterhaltsberechtigten Kindes richtet Vorschüsse für dessen Unterhalt aus, wenn die Eltern ihrer Unterhaltspflicht
-nicht nachkommen (Art. 293 Abs. 2).
+Die Kindes- und Erwachsenenschutzbehörde entscheidet über die
+Adoption.
 2
-Der Grosse Rat erlässt darüber eine Verordnung. 1)
-Art. 41
-Für das Verfahren zur Anordnung, Änderung oder Aufhebung von Kindesschutzmassnahmen (Art. 307 bis 310 und 312 bis 313) gelten die Bestimmungen über das Verfahren vor den vormundschaftlichen Behörden
-sinngemäss (Art. 52 ff. dieses Gesetzes).
-2
-Wer von einem Fall Kenntnis erhält, der zu Kindesschutzmassnahmen
-Anlass geben kann, ist verpflichtet, ihn anzuzeigen.
+Sie kann geeignete Stellen mit Abklärungen beauftragen.
 3
-Die Vormundschaftsbehörde, die Sozialdienste, die Gemeindevorstände
-und die Kantonspolizei sind verpflichtet, solche Anzeigen entgegenzunehmen und sie an die zuständige Behörde weiterzuleiten.
-4 2)
-Die Regierung erlässt eine Verordnung über die Zusammenarbeit in
-der Jugendhilfe (Art. 317).
+Kommunale, regionale und kantonale Behörden sowie Dritte sind
+verpflichtet, die für den Adoptionsentscheid erforderlichen Auskünfte zu
+erteilen. Das Berufsgeheimnis bleibt vorbehalten.
+4
+Das Verfahren und der Weiterzug richten sich nach den allgemeinen
+Bestimmungen dieses Gesetzes.
+Art. 36a
 1
+Die Regierung bezeichnet die Behörde, welche das Auskunftsverfahren
+über die Personalien der leiblichen Eltern koordiniert und das Kind auf
+Wunsch beratend unterstützt (Art. 268c).
+2
+Diese kann geeignete Stellen insbesondere mit weiteren Abklärungen,
+der Beratung sowie der Kontaktaufnahme und -vermittlung beauftragen.
 
 B.
-I. Aufsichtsbehörden
+Vorschüsse
 
-II. Vormundschaftsbehörde
-1. Wahl
+Unterhaltsanspruch
 
-Vormundschaftliche Behörden und Organe
+Art. 37
+Die Wohnsitzgemeinde des unterhaltsberechtigten Kindes richtet Vorschüsse für dessen Unterhalt aus, wenn die Eltern ihrer Unterhaltspflicht
+nicht nachkommen (Art. 293 Abs. 2).
 
-Art. 42
-1 3)
-Das Bezirksgericht ist als erstinstanzliche Aufsichtsbehörde in den
-Fällen zuständig, in denen das Bundesrecht die Zustimmung der
-vormundschaftlichen Aufsichtsbehörde vorsieht oder ihr die Entscheidung
-überträgt.
-2
-Das Kantonsgericht ist die zweitinstanzliche Aufsichtsbehörde. Es übt
-die Aufsicht über das gesamte Vormundschaftswesen aus.
-Art. 43
-Der Kreisrat wählt für jeden Kreis auf eine Amtsdauer von vier Jahren
-eine Vormundschaftsbehörde, bestehend aus dem Präsidenten, dem Vizepräsidenten, einem oder drei Beisitzern und zwei oder vier Stellvertretern. Als
-Präsident ist nur wählbar, wer das 70. Altersjahr noch nicht erreicht hat.
-1 4)
+1) Fassung gemäss GRB vom 7. Dezember 2011, B vom 20. September 2011,
 
-1) GrV über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte
-
-Kinder, BR 215.050
-2) Fassung gemäss Art. 22 Pflegekindergesetz, BR 219.050; am 1. Juli 2007 in
-
-Kraft getreten
-3) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
-
-2011 in Kraft getreten
-4) Fassung gemäss Volksbeschluss vom 12. März 2000; B vom 23. Februar 1999,
-
-57; GRP 1999/2000, 179 (1. Lesung), 417 (2. Lesung)
+1009; GRP 2011/2012, 463; mit RB vom 11. Dezember 2012 auf den 1. Januar
+2013 in Kraft gesetzt.
 
 14
 
-1.07.2011
+01.01.2013
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
+C.
+
 210.100
 
-2 1)
-Die Kreisräte von zwei oder mehreren Kreisen können die Einsetzung
-einer gemeinsamen Vormundschaftsbehörde beschliessen. Diese Vereinbarung bedarf der Genehmigung des Kantonsgerichtes.
+Kindes- und Erwachsenenschutz
+
+Art. 38
+1
+I. Kindes- und
+Es bestehen folgende Kindes- und Erwachsenenschutzbehörden:
+Erwachsenena) Engadin/Südtäler (Bezirke Bernina, Inn und Maloja);
+schutzbehörde
+1. Organisation
+b) Mittelbünden/Moesa (Bezirke Albula, Hinterrhein und Moesa);
+und geografische
+c) Nordbünden (Bezirke Landquart, Plessur und Imboden);
+Zuständigkeit
+d) Prättigau/Davos (Bezirk Prättigau/Davos);
+e) Surselva (Bezirk Surselva).
+2
+Die Behördenmitglieder sind zur Stellvertretung in anderen Kindes- und
+Erwachsenenschutzbehörden berechtigt und verpflichtet.
 3
-Die Vormundschaftsbehörde wählt einen Aktuar und einen Kassier, die
-nicht Mitglieder dieser Behörde zu sein brauchen.
+Die Kindes- und Erwachsenenschutzbehörden sind dem von der
+Regierung bezeichneten Departement administrativ unterstellt.
+Art. 39
+1
+Die Kindes- und Erwachsenenschutzbehörden sind kantonale, in der 2. Stellung und
+Aufgaben
+Rechtsanwendung unabhängige Behörden.
+2
+Sie nehmen die ihnen im Zivilgesetzbuch und im übrigen Bundesrecht
+zugewiesenen Aufgaben im Kindes- und Erwachsenenschutz wahr, sofern
+das kantonale Recht diese Zuständigkeiten nicht an eine andere Behörde
+delegiert.
+Art. 40
+Die Leiter der Kindes- und Erwachsenenschutzbehörden bilden die 3. Geschäftsleitung
+Geschäftsleitung.
+2
+Der Geschäftsleitung obliegen unter Vorbehalt der Zuständigkeiten der
+Aufsichtsbehörde insbesondere folgende Aufgaben:
+a) Koordination und Zusammenarbeit;
+b) Entwicklung einer einheitlichen Praxis;
+c) Regelung der behördenübergreifenden Stellvertretung;
+d) Informations- und Erfahrungsaustausch;
+e) Abschluss der Leistungsvereinbarung mit dem Departement und
+deren Umsetzung;
+f) Budgetkontrolle;
+g) Gewährleistung einer fachgerechten Aus- und Weiterbildung der
+Behördenmitglieder, Berufsbeistände und privaten Beistände.
+3
+Sie erstellt das Budget zuhanden der Regierung und unterbreitet dem
+Departement Vorschläge zur Festlegung von Standards sowie zur
+Qualitätsentwicklung und -sicherung.
+4
+Die Geschäftsleitung konstituiert sich selbst. Der Vorsitzende vertritt sie
+gegenüber dem Departement.
+1
 
-Art. 44
-1
-Die Vormundschaftsbehörde ist für die ihr vom Schweizerischen Zivil- 2. Sachliche
-gesetzbuch zugewiesenen Aufgaben sowie insbesondere für die Anord- Zuständigkeit
-nung und Aufhebung folgender Massnahmen zuständig:
-1. Entmündigung (Art. 373, 433);
-2. Beiratschaft (Art. 396, 439);
-3. Beistandschaft (Art. 396, 439);
-4. Fürsorgerische Freiheitsentziehung (Art. 397b).
-2
-Die Vormundschaftsbehörde ist befugt, geeignete Massnahmen zu ergreifen, um die betroffene Person vor der fürsorgerischen Freiheitsentziehung
-(Art. 397a ff.) zu bewahren oder nach deren Entlassung die erneute Einweisung in eine Anstalt zu vermeiden.
-Art. 45
-1
-Umfasst der Zuständigkeitsbereich der Vormundschaftsbehörde mehrere 3. Örtliche
-Gemeinden, gilt als Sitz der Vormundschaftsbehörde und damit als Wohn- Zuständigkeit
-sitz der bevormundeten Person im Sinne von Artikel 25 Absatz 2 die Gemeinde,
-1. in welcher das Mündel bei Errichtung der Vormundschaft seinen
-Wohnsitz gehabt hat oder
-2. in welcher es mit Zustimmung der Vormundschaftsbehörde innerhalb
-deren Zuständigkeitsbereich seinen gewöhnlichen Aufenthalt verlegt
-oder
-3. in welcher es bei Übertragung der Vormundschaft von einer anderen
-Vormundschaftsbehörde seinen gewöhnlichen Aufenthalt hat.
-2
-Das Kantonsgericht kann die Übertragung der Vormundschaft an die heimatliche Vormundschaftsbehörde verfügen, wenn ein im Kanton wohnender
-Kantonsbürger ausserhalb des Zuständigkeitsbereiches der heimatlichen
-Vormundschaftsbehörde zu bevormunden oder bereits bevormundet ist.
-Art. 46
-1
-Die Vormundschaftsbehörden erheben von den Personen, für welche sie 4. Deckung der
-Kosten
-in Anspruch genommen werden, Gebühren.
-2
-Bedürftigen Personen können die Gebühren ganz oder teilweise erlassen
-werden. Die Gebühren können dem Gesuchsteller überbunden werden,
-1) Fassung gemäss Volksbeschluss vom 12. März 2000; B vom 23. Februar 1999,
-
-57; GRP 1999/2000, 179 (1. Lesung), 417 (2. Lesung)
-1.07.2011
+01.01.2013
 
 15
 
 210.100
 
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-wenn er in offensichtlich missbräuchlicher Weise Antrag gestellt oder Anzeige erstattet hat.
-3
-Die Kosten des Vollzuges vormundschaftlicher Massnahmen sind von
-den Personen, auf welche sich die Verfügung bezieht, zu tragen. Sind sie
-oder ihre Eltern und Angehörigen ausserstande, die Kosten zu bezahlen,
-ohne sich und ihre Familie in Not zu bringen, sind die Kosten nach den
-gesetzlichen Vorschriften über die öffentliche Unterstützung und Verwandtenunterstützungspflicht zu tragen.
+4. Aufsicht
 
-5. Berichterstattung und Rechnungsablage
+5. Sitz
 
-6. Zuschüsse
+6. Bestand
 
-7. Verantwortlichkeit
+7. Anstellung und
+berufliche
+Vorsorge
 
-III. Familienvormundschaft
-
-Art. 47
-Die Vormundschaftsbehörde hat der Wahlbehörde die Jahresrechnung
-des abgelaufenen Geschäftsjahres mit einem Bericht über die Geschäftsführung vorzulegen.
-2
-Die Wahlbehörde leitet Bericht und Rechnung nach deren Prüfung und
-Genehmigung zusammen mit allfälligen Bemerkungen an die Regierung
-und an das Kantonsgericht weiter.
-1
-
-Art. 48
-Die Kreise haben die Kosten der Vormundschaftsbehörde zu bevorschussen und soweit zu tragen, als sie nicht durch Gebühren gedeckt werden.
-2
-Die Regierung kann den Kreisen Beiträge des Kantons von zehn bis
-dreissig Prozent ihrer Aufwendungen für das Vormundschaftswesen und
-zusätzlich von zehn bis fünfzig Prozent ihrer Aufwendungen für die Amtsvormundschaft bewilligen. Damit kann die Auflage des Zusammenschlusses zu einer Amtsvormundschaft verbunden werden. Die Voraussetzungen
-und das Mass der Beitragsleistungen werden durch eine Verordnung 1) der
-Regierung bestimmt.
-3 2)
-Über die Zusicherung von Beiträgen, auf die kein gesetzlicher Anspruch besteht, entscheidet die Regierung endgültig.
-1
-
-Art. 49
-Wird der Schaden, für den der Vormund oder die Mitglieder der Vormundschaftsbehörde verantwortlich sind, nicht gedeckt, haftet für den Ausfall
-in erster Linie der Kreis und in zweiter Linie der Kanton (Art. 427 Abs. 2).
-Art. 50
-Die Vorschriften dieses Gesetzes finden auf die Familienvormundschaft
-sinngemäss Anwendung.
-
-1) BR 215.200
-2) Einfügung
-
-gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
-(VRG), AGS 2006, KA 3311, am 1. Januar 2007 in Kraft getreten.
+8. Geschäftsführung
 
 16
 
-1.07.2011
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+
+Art. 41
+1
+Die Regierung übt die Aufsicht über die Kindes- und Erwachsenenschutzbehörden aus.
+2
+Sie kann den Kindes- und Erwachsenenschutzbehörden im Rahmen der
+aufsichtsrechtlichen Befugnisse Weisungen erteilen.
+Art. 42
+Als Sitz der Kindes- und Erwachsenenschutzbehörde und damit als
+Wohnsitz des bevormundeten Kindes (Art. 25 Abs. 2) und der unter
+umfassender Beistandschaft stehenden volljährigen Person (Art. 26) gilt
+die Gemeinde:
+a) in welcher die betroffene Person bei Errichtung der Vormundschaft
+oder umfassenden Beistandschaft ihren Wohnsitz hat oder
+b) in welche sie nach der Errichtung der Vormundschaft oder
+umfassenden Beistandschaft den Wohnsitz verlegt.
+Art. 43
+1
+Die Kindes- und Erwachsenenschutzbehörden bestehen je aus:
+a) einem vollamtlichen Leiter;
+b) mindestens zwei weiteren voll- oder hauptamtlichen Behördenmitgliedern;
+c) qualifizierten Sachbearbeitern und weiteren Mitarbeitern des
+Sekretariates.
+2
+Die Behördenmitglieder verfügen über die erforderliche persönliche und
+fachliche Eignung.
+3
+Wenn es die Verhältnisse erfordern, können Personen mit besonderen
+Kenntnissen als Behördenmitglied im Nebenamt angestellt werden.
+Art. 44
+Die Regierung wählt jeweils den Leiter sowie die weiteren Behördenmitglieder.
+2
+Die Zuständigkeit für Anstellung und Entlassung der übrigen Mitarbeitenden richtet sich nach dem Personalgesetz.
+3
+Die Anstellungsverhältnisse und die berufliche Vorsorge der Behördenmitglieder, der qualifizierten Sachbearbeiter und der übrigen
+Mitarbeiter richten sich nach dem kantonalen Personal- beziehungsweise
+Vorsorgerecht.
+1
+
+Art. 45
+Der Leiter führt die Kindes- und Erwachsenenschutzbehörde in
+personeller, betrieblicher und fachlicher Hinsicht. Er überwacht die
+gesamte Geschäftstätigkeit und vertritt die Behörde nach aussen.
+
+01.01.2013
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
-Art. 51
-Der Kreisrat ist zuständig, die Stelle eines Amtsvormundes zu schaffen IV. Amtsvorund dessen Besoldung festzulegen. Er wählt auf Antrag der Vormund- mundschaft
-schaftsbehörde den Amtsvormund.
-2
-Zwei oder mehrere Kreise können eine Amtsvormundschaft gemeinsam
-führen. Näheres regeln die beteiligten Kreise.
-1 1)
-
-C.
-
-Verfahren vor den vormundschaftlichen Behörden
-
-Art. 52
+Art. 45a
 1
-Die Vormundschaftsbehörde ist von Amtes wegen verpflichtet zu han- I. Verfahren vor
-der Vormunddeln, sobald ihr ein Grund zum Einschreiten bekannt wird.
-schaftsbehörde
+Die Regierung bezeichnet die zentrale Behörde für die internationalen 9. Internationale
+Übereinkommen in den Bereichen des Kindes- und Erwachsenenschutzes Übereinkommen
+sowie die Vollstreckungsbehörde bei Kindesrückführungen.
 2
-Die nachfolgenden Vorschriften über das Verfahren gelten für die Anord- 1. Allgemeines
-nung, die Änderung oder die Aufhebung vormundschaftlicher Massnahmen durch die Vormundschaftsbehörde.
-Art. 53
+Diese Behörde kann geeignete Stellen mit der Erfüllung von Aufgaben
+beauftragen, insbesondere der Abklärung der Situation des Kindes und der
+Familie im Ausland, der Durchführung von Vermittlungs- und Mediationsverfahren im Ausland sowie der Rückführung eines Kindes ins
+Ausland.
+Art. 46
 1
-Wenn Gefahr in Verzug liegt, kann in den Fällen, in denen die Vormund- 2. Vorläufige
-des
-schaftsbehörde zum Einschreiten befugt ist, der Präsident von sich aus die Massnahmen
-Vormundschaftserforderlichen vorläufigen Massnahmen treffen.
-präsidenten
+Das Betreiben der Berufsbeistandschaft ist eine regionale Aufgabe. Die II. Berufsbeistandschaften
+Regionen können die Aufgabe alleine oder gemeinsam erfüllen.
+1. Stellung und
 2
-Die betroffene Person ist vorgängig durch den Präsidenten zu Protokoll
-zu vernehmen, und es sind ihr die Gründe der beabsichtigten vorläufigen
-Massnahme darzutun. Ist dies aus besonderen Gründen nicht möglich,
-muss die Einvernahme in der Regel spätestens innert 5 Tagen seit dem
-Vollzug nachgeholt werden.
+Die Berufsbeistandschaften führen im Auftrag der Kindes- und Er- Aufgaben
+wachsenenschutzbehörden die angeordneten Massnahmen im Kindes- und
+Erwachsenenschutz.
 3
-Handelt es sich bei der Massnahme um eine fürsorgerische Freiheitsentziehung, so findet ausserdem Artikel 55 dieses Gesetzes sinngemässe Anwendung.
-4
-In den anderen Fällen erlässt der Präsident eine schriftliche, begründete
-Verfügung, die er auch den Mitgliedern der Vormundschaftsbehörde zur
-Kenntnis bringt. Wird dagegen Einsprache erhoben, entscheidet die Vormundschaftsbehörde unverzüglich darüber und teilt dies den Betroffenen
-in einem begründeten, anfechtbaren Entscheid mit.
+Sie sind zuständig für die Beratung und Unterstützung der privaten
+Vormünder und Beistände.
+Art. 47
+1
+Die Berufsbeistandschaften bestehen in der Regel jeweils aus einem 2. Bestand
+Leiter, den Berufsbeiständen und den Mitarbeitern des Sekretariates.
+2
+Die Regionen haben sicherzustellen, dass die für die sach- und
+zeitgerechte Aufgabenerfüllung notwendigen Stellen geschaffen und
+besetzt werden.
+3
+Die Aufsichtsbehörde kann auf Antrag der Kindes- und Erwachsenenschutzbehörde bei Säumnis der Region auf deren Kosten einen
+Berufsbeistand ernennen.
+Art. 48
+1
+Als Berufsbeistand kann angestellt werden, wer über die erforderliche 3. Anstellungspersönliche Eignung und einen anerkannten Abschluss in der Regel in den voraussetzung
+Bereichen Sozialarbeit, Pädagogik/Psychologie oder Recht verfügt.
+2
+In begründeten Ausnahmefällen kann mit Zustimmung der zuständigen
+Kindes- und Erwachsenenschutzbehörde vom Erfordernis eines
+anerkannten Abschlusses abgesehen werden.
+3
+Die Kindes- und Erwachsenenschutzbehörde kann bei der Anstellung
+von Berufsbeiständen mit beratender Stimme zur Unterstützung
+beigezogen werden.
 
-1) Fassung gemäss Volksbeschluss vom 12. März 2000; B vom 23. Februar 1999,
-
-57; GRP 1999/2000, 179 (1. Lesung), 417 (2. Lesung)
-1.07.2011
+01.01.2013
 
 17
 
 210.100
 
-3. Besondere Bestimmungen betreffend die fürsorgerische Freiheitsentziehung
-a) Ärztliche
-Einweisung
-b) Verfahren
-
-c) Prüfungs- und
-Orientierungspflicht der Anstalt
-
-4. Entscheid der
-Vormundschaftsbehörde
-a) Untersuchung
-
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
-Art. 54
-Für Fälle, in denen Gefahr im Verzuge liegt, oder wenn die Person psychisch krank ist, können die im Kanton praxisberechtigten Ärzte auch
-ohne Zustimmung der Vormundschaftsbehörde die Einweisung in eine geeignete Anstalt anordnen.
-Art. 55
-1 1)
-Jede Einweisungsinstanz hat der betroffenen Person, wenn ihr Zustand
-es erlaubt, die Gründe der Massnahme zu erläutern und ihr in jedem Fall
-schriftlich mitzuteilen, dass dagegen innert 10 Tagen Beschwerde an das
-Bezirksgericht erhoben werden kann.
-2
-Wird die Einweisung durch den Vormund verfügt (Art. 405a Abs. 1 und
-406 Abs. 2), so ist ausserdem die zuständige Vormundschaftsbehörde unmittelbar nach der Einweisung zu informieren.
-3
-Für den Vollzug kann nötigenfalls polizeiliche Hilfe beansprucht werden.
-Art. 56
-2)Die Anstalts- bzw. Klinikleitung unterrichtet jeden Eintretenden sofort
-und schriftlich darüber, dass er bei Zurückbehaltung oder bei Abweisung
-eines Entlassungsgesuches den Richter anrufen kann. Ist die Orientierung
-des Betroffenen nicht möglich, erfolgt sie gegenüber dem Vormund, dem
-Inhaber der elterlichen Sorge oder gegenüber der in der Einweisungsverfügung genannten Person.
-2
-Die Klinikleitung prüft bei jeder Einweisung umgehend, ob die Voraussetzungen der fürsorgerischen Freiheitsentziehung oder einer vorläufigen
-Einweisung gegeben sind. Trifft dies nicht zu, entlässt sie den Betroffenen
-nach Rücksprache mit der Einweisungsinstanz.
-3
-Fällt der Grund für eine fürsorgerische Freiheitsentziehung erst später
-weg, beantragt die Klinik bei behördlicher Einweisung der Vormundschaftsbehörde die Entlassung. In den übrigen Fällen verfügt sie die Entlassung selbst.
+4. Geschäftsführung
+
+Art. 49
+Der Leiter führt die Berufsbeistandschaft in personeller, betrieblicher und
+fachlicher Hinsicht. Er überwacht die gesamte Geschäftstätigkeit und
+vertritt die Berufsbeistandschaft nach aussen.
+
+III. Führung der
+Beistandschaften
+1. Allgemein
+
+Art. 50
 1
+Die Berufsbeistände führen die Beistandschaften, welche die Kindesund Erwachsenenschutzbehörde nicht einer Drittperson überträgt.
+2
+Die Bestimmungen über die Führung der Beistandschaften gelten für den
+Bereich des Kindesschutzes sinngemäss.
 
-Art. 57
-Der Vormundschaftspräsident trifft alle zur Abklärung des Falles sachdienlichen Erhebungen. Im Falle der Bevormundung wegen Geisteskrankheit oder Geistesschwäche sowie der fürsorgerischen Freiheitsentziehung
-holt er die von Gesetzes wegen notwendigen Gutachten der Sachverständigen ein (Art. 374, 397e Ziff. 5).
+2. Aufsicht
 
-1
+Art. 50a
+Die Beistände unterstehen der fachlichen Aufsicht der Kindes- und
+Erwachsenenschutzbehörde, welche ihnen Weisungen erteilen kann.
 
-1) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
+3. Ersatzvornahme
 
-2011 in Kraft getreten
-2) Fassung gemäss Art. 163 Ziff. 9 Lit. b EG zum ZGB, BR 210.100
+Art. 50b
+Die Kindes- und Erwachsenenschutzbehörde kann Beiständen, die ihren
+gesetzlichen Pflichten schuldhaft nicht nachkommen, die Kosten der
+Ersatzvornahme überbinden.
+
+IV. Fürsorgerische Unterbringung
+1. Ärztliche
+Unterbringung
+a) Anordnung
+
+b) Verlängerung
 
 18
 
-1.07.2011
+Art. 51
+1
+Befugt zur Anordnung der fürsorgerischen Unterbringung ist:
+a) jeder im Kanton zur selbstständigen Berufsausübung zugelassene
+Arzt:
+1. der Grundversorgung;
+2. mit einem Facharzttitel der Psychiatrie und Psychotherapie;
+3. mit einem Facharzttitel der Kinder- und Jugendpsychiatrie und
+-psychotherapie;
+b) jeder Bezirksarzt;
+c) der behandelnde Arzt der überweisenden Einrichtung.
+2
+Für den Vollzug kann polizeiliche Hilfe beigezogen werden.
+3
+Der ärztliche Unterbringungsentscheid ist der Kindes- und Erwachsenenschutzbehörde und dem gesetzlichen Vertreter unverzüglich
+mitzuteilen.
+Art. 51a
+Dauert die ärztliche Unterbringung länger als sechs Wochen, hat die
+Einrichtung spätestens zehn Arbeitstage vor Ablauf dieser Frist bei der
+Kindes- und Erwachsenenschutzbehörde einen begründeten Antrag auf
+Weiterführung der Massnahme einzureichen.
+
+01.01.2013
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
-2
-Der betroffenen Person ist Gelegenheit zu geben, sich zum Untersuchungsergebnis schriftlich oder mündlich zu äussern.
-3
-Dem Betroffenen und seinem Vertreter stehen die Akten offen, soweit
-dadurch nicht schutzwürdige Interessen des Betroffenen oder Dritter gefährdet werden.
-
-Art. 58
+Art. 52
 1
-Der Betroffene kann sich durch eine handlungsfähige Person eigener b) Rechtsvertretung und
-Wahl mit gutem Leumund vertreten lassen.
-Parteikosten
+Für die Verlegung in eine andere Einrichtung bedarf es eines neuen
+Unterbringungsentscheides.
 2
-Nötigenfalls kann ein unentgeltlicher Rechtsbeistand ernannt werden.
-Voraussetzung, Bestellung und Kostenfolge richten sich nach den Bestimmungen der Zivilprozessordnung. 1)
-3
-Vormundschaftsbehörden können den Betroffenen eine Parteientschädigung zusprechen für Kosten und Auslagen, die in unmittelbarem Zusammenhang mit dem Verfahren entstanden sind.
-4
-Die Bestimmungen dieses Artikels gelten für die Verfahren vor allen Instanzen. Die Rechtsmittelinstanzen können Kosten und Parteientschädigung den Vorinstanzen überbinden.
-Art. 59
+Die Zuständigkeit richtet sich nach jener für die Entlassung.
+Art. 53
 1
-Nach Schluss der Untersuchung lädt der Vormundschaftspräsident die c) Verhandlung
-und Entscheid
-Beteiligten zu einer mündlichen Verhandlung.
+Die Einrichtung entscheidet über die Entlassung bei der ärztlichen 3. Entlassung
+Unterbringung bis sechs Wochen sowie in Einzelfällen, wenn die Kindesund Erwachsenenschutzbehörde ihr die Entlassungskompetenz übertragen
+hat.
 2
-Mit schriftlichem Einverständnis des Betroffenen oder bei erwiesener
-Urteilsunfähigkeit kann auf eine Vorladung vor die Gesamtbehörde verzichtet werden.
+Ist die Kindes- und Erwachsenenschutzbehörde für die Entlassung
+zuständig, hat die Einrichtung einen begründeten Antrag zu stellen, sobald
+die Voraussetzungen für die Unterbringung nicht mehr erfüllt sind.
+Art. 54
+Bei Bedarf kann der behandelnde Arzt mit der untergebrachten Person 4. Nachbetreuung
+a) Anordnung
+vor der Entlassung eine geeignete Nachbetreuung vereinbaren.
+2
+Kommt eine solche Vereinbarung nicht zustande, kann die Kindes- und
+Erwachsenenschutzbehörde bei Rückfallgefahr auf Antrag des
+behandelnden Arztes eine geeignete Nachbetreuung für höchstens zwölf
+Monate anordnen.
+1
+
+Art. 54a
+1
+Die Kindes- und Erwachsenenschutzbehörde überwacht die angeordnete b) Überwachung
+Nachbetreuung.
+2
+Die mit der Durchführung der angeordneten Nachbetreuung beauftragte
+Person oder Stelle ist verpflichtet, der Kindes- und Erwachsenenschutzbehörde spätestens nach zwölf Monaten oder gemäss Anweisung
+Bericht zu erstatten.
 3
-Die Vormundschaftsbehörde kann weitere Erhebungen anordnen und den
-Entscheid auf Grund einer zweiten Verhandlung treffen.
-4
-Der schriftlich begründete Entscheid der Vormundschaftsbehörde ist mit
-der erforderlichen Rechtsmittelbelehrung zu versehen und innert 20 Tagen
-seit der Verhandlung den Beteiligten zuzustellen. Er hat die Unterschrift
-des Präsidenten und des Aktuars zu tragen.
+Liegen die Voraussetzungen für die angeordnete Nachbetreuung nicht
+mehr vor, ist dies der Kindes- und Erwachsenenschutzbehörde
+unverzüglich mitzuteilen.
+Art. 54b
+1
+Die Kindes- und Erwachsenenschutzbehörde hebt die angeordnete c) Aufhebung
+Nachbetreuung von Amtes wegen oder auf Antrag auf, wenn ihr Zweck
+erreicht ist oder nicht erreicht werden kann und eine fürsorgerische
+Unterbringung notwendig ist.
+2
+Die Nachbetreuung fällt spätestens mit Ablauf der festgelegten Dauer
+dahin, sofern keine neue Anordnung der Kindes- und Erwachsenenschutzbehörde vorliegt.
 
-1) SR 272
-
-1.07.2011
+01.01.2013
 
 19
 
 210.100
 
-II. Verfahren vor
-dem Bezirksgericht
-1. Das Bezirksgericht als erste
-Instanz 1)
-
-2. Das Bezirksgericht als Beschwerdeinstanz
-a) Beschwerde 4)
+5. Ambulante
+Massnahmen
+a) Anordnung
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
-Art. 60
-1 2)
-Wo das Bundesrecht die Zustimmung der vormundschaftlichen Aufsichtsbehörde vorsieht oder ihr die Entscheidung überträgt, gelten für das
-Verfahren vor Bezirksgericht die Vorschriften für das Verfahren vor der
-Vormundschaftsbehörde sinngemäss.
-2 3)
-Das Bezirksgericht entscheidet, nachdem der Vormundschaftspräsident
-oder die Vormundschaftsbehörde die erforderlichen Abklärungen getroffen haben und diese einen entsprechenden Antrag gestellt hat.
+Art. 55
+1
+Die Kindes- und Erwachsenenschutzbehörde kann ambulante
+Massnahmen anordnen, die geeignet erscheinen, eine fürsorgerische
+Unterbringung zu verhindern oder einen Rückfall zu vermeiden.
+2
+Sie kann die betroffene Person insbesondere verpflichten:
+a) regelmässig eine fachliche Beratung oder Begleitung in Anspruch zu
+nehmen und sich an die damit verbundenen Anweisungen zu halten;
+b) sich einer medizinisch indizierten Behandlung oder Therapie zu
+unterziehen;
+c) sich alkoholischer und anderer Suchtmittel zu enthalten und sich den
+damit verbundenen Alkohol- und anderen Suchtmitteltests zu
+unterziehen;
+d) weitere Verhaltensanweisungen zu befolgen.
 3
-Wird dem Antrag der Vormundschaftsbehörde entsprochen, sind die Kosten in der Regel dem Betroffenen aufzuerlegen; wird er abgelehnt, gehen
-sie zu Lasten der Gerichtskasse.
-Art. 61
-5)Gegen Entscheide der Vormundschaftsbehörde kann innert zehn Tagen
-seit schriftlicher Mitteilung Beschwerde beim Bezirksgericht erhoben
-werden.
+Ambulante Massnahmen können Teil der Nachbetreuung sein.
+Art. 55a
+Die Kindes- und Erwachsenenschutzbehörde überwacht die Einhaltung
+der ambulanten Massnahmen und überprüft jährlich, ob die Voraussetzungen noch erfüllt sind.
 2
-Die Beschwerde ist schriftlich einzureichen, und es ist mit kurzer Begründung anzugeben, welche Punkte angefochten und welche Abänderungen beantragt werden. Neue Tatsachen und neue Beweismittel sind zulässig.
-3 6)
-Es ist kein Kostenvorschuss zu leisten.
-4
-Der Bezirksgerichtspräsident kann der Beschwerde auf Gesuch oder von
-Amtes wegen aufschiebende Wirkung erteilen.
+Sie hebt sie von Amtes wegen oder auf Antrag auf, wenn ihr Zweck
+erreicht ist oder nicht erreicht werden kann und eine fürsorgerische
+Unterbringung notwendig ist.
+3
+Im Übrigen sind die Bestimmungen über die angeordnete Nachbetreuung
+anwendbar.
+
+b) Überwachung
+und Aufhebung
+
 1
 
-Art. 62
-b) Instruktion und
-Der Bezirksgerichtspräsident teilt die Beschwerde sofort der Vorinstanz
-Verhandlung
-und dem Beschwerdegegner mit und setzt ihnen eine kurze Frist zur Vernehmlassung an. Auf begründetes Gesuch kann er diese Frist einmal erstrecken.
-2
-Im Übrigen gelten die Bestimmungen für das Verfahren vor der Vormundschaftsbehörde sinngemäss.
+V. Verfahren
+1. Anwendbares
+Recht
+
 1
 
-1) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
-
-2011 in Kraft getreten
-2) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
-
-2011 in Kraft getreten
-3) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
-
-2011 in Kraft getreten
-4) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
-
-2011 in Kraft getreten
-5) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
-
-2011 in Kraft getreten
-6) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
-
-2011 in Kraft getreten
+2. Rechtshängigkeit
 
 20
 
-1.07.2011
+Art. 56
+Unter Vorbehalt abweichender Bestimmungen dieses Gesetzes und des
+Zivilgesetzbuches richtet sich das Verfahren vor der Kindes- und
+Erwachsenenschutzbehörde nach der Zivilprozessordnung und der
+kantonalen Einführungsgesetzgebung.
+2
+Die Verfahren im Bereich des Kindes- und Erwachsenenschutzes sind
+nicht öffentlich.
+Art. 57
+1
+Das Verfahren vor der Kindes- und Erwachsenenschutzbehörde wird mit
+Einreichung eines Gesuchs oder durch Eröffnung von Amtes wegen
+rechtshängig.
+2
+Das Verfahren wird von Amtes wegen eröffnet, wenn:
+a) eine nicht offensichtlich unbegründete Gefährdungsmeldung eingeht;
+b) konkrete Hinweise auf die Hilfs- und Schutzbedürftigkeit eines
+Kindes oder einer volljährigen Person vorliegen; oder
+c) die Behörde in den vom Zivilgesetzbuch bestimmten Fällen
+angerufen wird.
+01.01.2013
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
-Art. 63
-1)Der Entscheid ist schriftlich zu begründen und mit einer Rechtsmittel- c) Entscheid
-belehrung zu versehen. Wenn das Bezirksgericht die Erwägungen der Vormundschaftsbehörde teilt, genügt es, auf diese zu verweisen.
-2
-Wird die Beschwerde abgewiesen, sind die Kosten des Verfahrens in der
-Regel dem Beschwerdeführer aufzuerlegen. Wird die Beschwerde gutgeheissen, gehen die Kosten zu Lasten der Gerichtskasse. Dem Beschwerdeführer können die Kosten ganz oder teilweise auferlegt werden, wenn er
-durch grobfahrlässiges Verhalten unnötige Kosten verursacht hat.
 3
-Bedürftigen Personen können die Kosten ganz oder teilweise erlassen
+Die Eröffnung eines Verfahrens ist der betroffenen Person und deren
+gesetzlichen Vertretern mitzuteilen.
+
+Art. 58
+1
+Der Leiter der Kindes- und Erwachsenenschutzbehörde oder ein von ihm 3. Verfahrensleitung und
+bezeichnetes Behördenmitglied leitet und instruiert das Verfahren.
+Instruktion
+2
+a) Allgemein
+In die Zuständigkeit der Verfahrensleitung fallen insbesondere:
+a) Anordnung von vorsorglichen Massnahmen bei besonderer
+Dringlichkeit (Art. 445 Abs. 2);
+b) Anordnung einer Vertretung für das Kindes- oder Erwachsenenschutzverfahren (Art. 314abis und Art. 449a);
+c) Gewährung der unentgeltlichen Rechtspflege;
+d) Erlass von Abschreibungs- und Nichteintretensverfügungen.
+Art. 58a
+Die persönliche Anhörung der betroffenen Person erfolgt in der Regel b) Anhörung
+durch ein Behördenmitglied. Bei Vorliegen besonderer Verhältnisse kann
+eine geeignete Fachperson damit beauftragt werden.
+2
+Auf Verlangen der betroffenen Person oder bei einem schweren Eingriff
+in die Persönlichkeitsrechte erfolgt die Anhörung durch die
+Kollegialbehörde, sofern dies nicht als unverhältnismässig erscheint.
+3
+Der für den Entscheid wesentliche Inhalt ist in einem Protokoll
+festzuhalten.
+1
+
+Art. 58b
+1
+Verweigern die am Verfahren Beteiligten oder Dritte unberechtigterweise c) Vollstreckung
+Mitwirkungsdie Mitwirkung, kann das instruierende Behördenmitglied die der
+pflicht
+zwangsweise Durchsetzung der Mitwirkungspflicht anordnen. Zulässig
+sind insbesondere:
+a) die persönliche Vorführung;
+b) die Untersuchung durch einen Arzt;
+c) die Herausgabe oder Sicherstellung von Dokumenten, Gegenständen
+und Vermögenswerten.
+2
+Für die zwangsweise Durchsetzung kann polizeiliche Hilfe beigezogen
 werden.
-1
-
-Art. 64
-1 2)
-Gegen Entscheide des Bezirksgerichts kann die Berufung gemäss Zi- III. Weiterzug an
-das Kantonsvilprozessordnung an das Kantonsgericht erhoben werden.
-gericht
-3)
-2
-...
 3
-... 4)
-4
-... 5)
-Art. 65
-1
-Die Vormundschaftsbehörde sorgt für den Vollzug der vormundschaftli- IV. Vollzug
-chen Massnahmen. Sie kann damit den Vormund, einen Delegierten der vormundschaftlicher Massnahmen
-Vormundschaftsbehörde, die Sozialdienste oder andere geeignete Personen beauftragen.
-2
-Erweist sich der Vollzug als unmöglich, darf die Vormundschaftsbehörde
-oder ihr Präsident in den folgenden Fällen die Polizei zu Hilfe rufen:
-1. für die Beibringung vermisster Unmündiger;
-2. für die Vorführung und Wegnahme von Unmündigen;
-3. für die Vorführung, die Wegnahme und den Transport von verwahrlosten, gefährdeten und gefährlichen Jugendlichen und Minderjährigen;
-4. für die Vorführung vorgeladener Erwachsener;
-1) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
+Personen, die unberechtigterweise die Mitwirkungspflicht verletzen,
+haben die durch die zwangsweise Durchsetzung verursachten Kosten zu
+tragen.
+Art. 59
+Soweit keine Einzelzuständigkeit vorgesehen ist, entscheidet die Kindes- 4. Entscheid
+a) Kollegialund Erwachsenenschutzbehörde in Dreierbesetzung.
+behörde
 
-2011 in Kraft getreten
-2) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
-
-2011 in Kraft getreten
-3) Aufgehoben gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1.
-
-Januar 2011 in Kraft getreten
-4) Aufgehoben gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1.
-
-Januar 2011 in Kraft getreten
-5) Aufgehoben gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1.
-
-Januar 2011 in Kraft getreten
-1.07.2011
+01.01.2013
 
 21
 
 210.100
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-5.
-6.
 
-V. Ausführungsbestimmungen
+b) Einzelzuständigkeit des
+Leiters
 
-I. Erbrecht des
-Gemeinwesens
-1. Erbanspruch
+Art. 59a
+In die Einzelzuständigkeit des Leiters oder seines Stellvertreters fallen:
+a) die Anordnung oder der Entzug der aufschiebenden Wirkung im
+Rechtsmittelverfahren (Art. 450c und Art. 450e);
+b) der Erlass von Vollstreckungsverfügungen (Art. 450g).
 
-2. Rechnungsruf
+c) Einzelzuständigkeit im
+Kindesschutz
 
-II. Hinterlegung
-und Eröffnung
-von letztwilligen
-Verfügungen und
-Erbverträgen
-1. Hinterlegung
+d) Einzelzuständigkeit im
+Erwachsenenschutz
 
-für den Vollzug rechtskräftiger Entscheide der Vormundschaftsbehörde;
-für den Vollzug vorsorglicher Entscheide der Vormundschaftsbehörde
-und des Vormundschaftspräsidenten.
+22
+
+Art. 59b
+Im Kindesschutzverfahren fallen in die Einzelzuständigkeit des
+instruierenden Behördenmitgliedes:
+a) Antragstellung auf Neuregelung der elterlichen Sorge beim
+zuständigen Gericht (Art. 134 Abs. 1);
+b) Neuregelung der elterlichen Sorge bei Einigkeit der Eltern oder dem
+Tod eines Elternteils sowie die Genehmigung von Unterhaltsverträgen (Art. 134 Abs. 3, Art. 287);
+c) Neuregelung des persönlichen Verkehrs bei Einigkeit der Eltern ohne
+Änderung der elterlichen Sorge oder des Unterhaltsbeitrages (Art.
+134 Abs. 4);
+d) Antragstellung zur Anordnung einer Kindesvertretung im
+Scheidungs- oder Trennungsverfahren (Art. 146 Abs. 2 Ziff. 2, Art.
+299 Abs. 2 lit. b ZPO);
+e) Zustimmung zur Adoption des bevormundeten Kindes (Art. 265 Abs.
+3);
+f) Übertragung der elterlichen Sorge von einem Elternteil auf den
+anderen auf gemeinsamen Antrag der Eltern (Art. 298 Abs. 3);
+g) Übertragung der gemeinsamen elterlichen Sorge auf gemeinsamen
+Antrag (Art. 298a Abs. 1);
+h) Ernennung des Beistandes zur Vaterschaftsabklärung und Regelung
+des Unterhaltes (Art. 309, Art. 308 Abs. 2);
+i) Anordnung der Inventaraufnahme oder der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen (Art.
+318 Abs. 3, Art. 322 Abs. 2);
+j) Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2);
+k) Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind
+zur Wahrnehmung erbrechtlicher Ansprüche (Art. 544 Abs. 1bis).
+Art. 59c
+Im Erwachsenenschutzverfahren fallen in die Einzelzuständigkeit des
+instruierenden Behördenmitgliedes:
+a) Überprüfung, Auslegung und Ergänzung des Vorsorgeauftrages sowie
+Einweisung der beauftragten Person in ihre Pflichten und
+Aushändigung der Urkunde (Art. 363, 364);
+b) Festlegung der Entschädigung bei fehlender Regelung im Vorsorgeauftrag (Art. 366);
+
+01.01.2013
+
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+c)
+d)
+e)
+f)
+
+210.100
+
+Zustimmung zu Rechtshandlungen im Rahmen der ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3);
+Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (Art. 381, Art. 382 Abs. 3);
+Aufnahme eines Inventars sowie Anordnung zur Aufnahme eines
+öffentlichen Inventars (Art. 405 Abs. 2 und 3);
+Einleitung und Übertragung der bestehenden Massnahme an die
+Kindes- und Erwachsenenschutzbehörde des neuen Wohnsitzes (Art.
+442, 444).
+
+Art. 60
+1
+5. Gerichtliche
+Das Kantonsgericht ist die gerichtliche Beschwerdeinstanz.
+Beschwerde2
+Unter Vorbehalt abweichender Bestimmungen dieses Gesetzes und des instanz
+Zivilgesetzbuches richtet sich das Verfahren nach der Zivilprozessordnung
+und der kantonalen Einführungsgesetzgebung.
+3
+Die Bestimmungen über den Fristenstillstand sowie über neue Tatsachen
+und Beweismittel finden keine Anwendung.
+Art. 61
+Fachpersonen aus den Bereichen Medizin, Pflege, Bildung, Erziehung, VI. Gemeinsame
+Betreuung, Sozialberatung und Religion, die in Ausübung ihres Berufes Bestimmungen
+1. Kantonale
+von einer akuten Fremd- oder Eigengefährdung eines Kindes oder einer Meldepflichten
+erwachsenen Person Kenntnis erhalten, sind zur Meldung dieser
+Gefährdung verpflichtet.
+2
+Wer im Besitz einer Patientenverfügung ist, hat diese dem behandelnden
+Arzt zu melden, sofern er von der Urteilsunfähigkeit der verfügenden
+Person Kenntnis erhält.
+1
+
+Art. 62
+1
+Die Kindes- und Erwachsenenschutzbehörde teilt Entscheide den 2. Mitteilungen
+Behörden mit, die zur Erfüllung ihrer gesetzlichen Aufgaben Kenntnis
+von der Anordnung und Aufhebung einer Beistandschaft oder
+Vormundschaft sowie der Regelung der elterlichen Sorge haben müssen.
+2
+Entscheide in Kinderbelangen sind dem Kind nach den Bestimmungen
+der Zivilprozessordnung über Kinderbelange in familienrechtlichen
+Angelegenheiten mitzuteilen.
+Art. 63
+1
+Für das Verfahren vor der Kindes- und Erwachsenenschutzbehörde 3. Kosten
+a) Verfahren
+werden Kosten erhoben.
+2
+In Kindesschutzverfahren und in Verfahren betreffend den persönlichen
+Verkehr, die elterliche Sorge oder den Unterhalt sind die Verfahrenskosten
+
+01.01.2013
+
+23
+
+210.100
+
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+von den Eltern, dem sorgeberechtigten oder dem unterhaltspflichtigen
+Elternteil zu tragen.
+3
+Bei Vorliegen besonderer Umstände kann auf die Erhebung von
+Verfahrenskosten verzichtet werden, sofern das Verfahren nicht mutwillig
+oder trölerisch eingeleitet worden ist.
+4
+In Verfahren vor der Kindes- und Erwachsenenschutzbehörde wird in der
+Regel keine Parteientschädigung zugesprochen.
+5
+Im Übrigen richtet sich die Erhebung von Verfahrenskosten nach der
+Gesetzgebung über die Zivilrechtspflege.
+
+b) Massnahmen
+
+4. Archivierung
+a) Zuständigkeit
+
+Art. 63a
+1
+Die Kosten für Massnahmen sind von der betroffenen Person oder den
+Inhabern der elterlichen Sorge zu tragen, soweit nicht Dritte
+zahlungspflichtig sind.
+2
+Subsidiär sind sie vom Gemeinwesen zu tragen, welches für die
+öffentlich-rechtliche Unterstützung zuständig ist. Die entsprechenden
+Bestimmungen sind anwendbar.
+Art. 64
+1
+Die Akten werden von der Kindes- und Erwachsenenschutzbehörde
+beziehungsweise bei Gerichtsverfahren vom Gericht archiviert.
+2
+Die Beistände sind verpflichtet, sämtliche Akten nach Ende der
+Vormundschaft oder Beistandschaft der Kindes- und Erwachsenenschutzbehörde geordnet zu übergeben.
+Art. 64a
+Über die Akteneinsicht bei abgeschlossenen Verfahren entscheidet die
+Instanz, welche die Akten aufbewahrt.
+2
+Die Akteneinsicht wird gewährt, wenn ein schutzwürdiges Interesse
+geltend gemacht werden kann.
+3
+Entscheide über die Akteneinsicht können schriftlich innert 30 Tagen mit
+Beschwerde bei der Aufsichtsbehörde angefochten werden.
+
+b) Akteneinsicht
+
+1
+
+5. Verantwortlichkeit
+
+Art. 65
+Der Rückgriff auf die Person, die den Schaden vorsätzlich oder
+grobfahrlässig verursacht hat, erfolgt nach dem Gesetz über die
+Staatshaftung.
+
+6. Ausführungsbestimmungen
 
 Art. 66
-Die Regierung erlässt die für die Aufsicht über das Vormundschaftswesen
-notwendigen Ausführungsbestimmungen und setzt durch Verordnung 1)
-die Entschädigungen und Gebühren fest.
+Die Regierung regelt in einer Verordnung die Einzelheiten insbesondere
+über:
+a) Organisation der Kindes- und Erwachsenenschutzbehörden;
+
+24
+
+01.01.2013
+
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+b)
+c)
+d)
+e)
+
+210.100
+
+Führung der Beistandschaften;
+fürsorgerische Unterbringung;
+Verfahrens- und Massnahmekosten, namentlich Gebühren sowie
+Entschädigung und Spesenersatz der Beistände;
+Entschädigung nebenamtlicher Behördenmitglieder.
 
 3.
 
@@ -1250,8 +1416,10 @@ Gesetzliches Erbrecht und Verfügungen von Todes wegen
 
 Art. 67
 1
+I. Erbrecht des
 Hinterlässt der Erblasser keine Erben (Art. 466), fällt die Erbschaft:
-1. je zur Hälfte an die Wohn- und an die Heimatgemeinde, wenn der
+Gemeinwesens
+1. je zur Hälfte an die Wohn- und an die Heimatgemeinde, wenn der 1. Erbanspruch
 Erblasser im Kanton heimatberechtigt und wohnhaft war;
 2. ganz an die Heimatgemeinde, wenn der Erblasser im Kanton heimatberechtigt, aber im Ausland wohnhaft war;
 3. zur Hälfte an die Wohngemeinde und zur Hälfte an den Kanton, wenn
@@ -1262,35 +1430,49 @@ Anteil, der auf die Heimatgemeinde entfällt, zwischen ihnen zu teilen.
 3
 Die Erbschaft ist zu gemeinnützigen Zwecken zu verwenden.
 Art. 68
-Fällt eine Erbschaft an das Gemeinwesen, finden die Bestimmungen dieses Gesetzes über das öffentliche Inventar auf den Rechnungsruf (Art.
+Fällt eine Erbschaft an das Gemeinwesen, finden die Bestimmungen die- 2. Rechnungsruf
+ses Gesetzes über das öffentliche Inventar auf den Rechnungsruf (Art.
 592) sinngemässe Anwendung.
-Art. 69 2)
+Art. 69 1)
 1
-Die Gemeinden sind verpflichtet, letztwillige Verfügungen und Erbverträge zur Aufbewahrung entgegenzunehmen, wenn der Erblasser in der
-Gemeinde wohnt oder bei fehlendem schweizerischem Wohnsitz dort
+Die Gemeinden sind verpflichtet, letztwillige Verfügungen und Erb- II. Hinterlegung
+Eröffnung
+verträge zur Aufbewahrung entgegenzunehmen, wenn der Erblasser in der und
+von letztwilligen
+Gemeinde wohnt oder bei fehlendem schweizerischem Wohnsitz dort Verfügungen und
+Erbverträgen
 seine Heimatangehörigkeit gemäss Artikel 22 Absatz 3 hat.
+1. Hinterlegung
+2
+Dem Hinterleger ist eine Empfangsbescheinigung auszustellen, worin
+darauf hinzuweisen ist, dass er bei Wegzug aus der Gemeinde die Hinterlegung bei der neuen zuständigen Stelle zu veranlassen hat
 
-1) BR 215.100
-2) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
+1) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
 
 2011 in Kraft getreten
+01.01.2013
 
-22
-
-1.07.2011
-
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+25
 
 210.100
 
-Dem Hinterleger ist eine Empfangsbescheinigung auszustellen, worin
-darauf hinzuweisen ist, dass er bei Wegzug aus der Gemeinde die Hinterlegung bei der neuen zuständigen Stelle zu veranlassen hat
-2
+2. Aufbewahrung
+
+3. Aushändigung
+
+4. Eröffnung
+
+III. Örtliche
+Zuständigkeit zur
+Entgegennahme
+mündlicher
+Verfügungen
+
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 Art. 70
 1 1)
-Die Gemeinden haben die für die sichere Aufbewahrung von letztwilli- 2. Aufbewahrung
-gen Verfügungen und Erbverträgen erforderlichen Vorkehren zu treffen.
+Die Gemeinden haben die für die sichere Aufbewahrung von letztwilligen Verfügungen und Erbverträgen erforderlichen Vorkehren zu treffen.
 2
 Über Ein- und Ausgänge ist ein besonderes Verzeichnis zu führen.
 3
@@ -1298,8 +1480,7 @@ Die letztwilligen Verfügungen und Erbverträge sind zu registrieren sowie
 in gut verschlossenem Umschlag an einem sicheren und für Unbefugte
 nicht zugänglichen Orte aufzubewahren.
 Art. 71
-1
-Hinterlegte letztwillige Verfügungen dürfen, solange der Testator lebt, 3. Aushändigung
+Hinterlegte letztwillige Verfügungen dürfen, solange der Testator lebt,
 nur an ihn oder an eine von ihm bevollmächtigte Person herausgegeben
 werden. Die Herausgabe richtet sich im weiteren nach Artikel 509 und
 510.
@@ -1307,9 +1488,11 @@ werden. Die Herausgabe richtet sich im weiteren nach Artikel 509 und
 Erbverträge werden den Vertragsparteien nur ausgehändigt, wenn eine
 schriftliche Übereinkunft gemäss Artikel 513 Absatz 1 hinterlegt wird
 oder sämtliche Vertragsparteien es verlangen.
+1
+
 Art. 72 2)
 1
-Wer Kenntnis von einer letztwilligen Verfügung oder einem Erbvertrag 4. Eröffnung
+Wer Kenntnis von einer letztwilligen Verfügung oder einem Erbvertrag
 hat, ist verpflichtet, diese an den zuständigen Bezirksgerichtspräsidenten
 zur Eröffnung weiterzuleiten, sobald er vom Tod des Erblassers Kenntnis
 erhalten hat.
@@ -1317,17 +1500,15 @@ erhalten hat.
 Ist der Erblasser gestorben, sind die bekannten Erben zur Eröffnung der
 letztwilligen Verfügung oder des Erbvertrages vor das Bezirksamt zu laden. Die Eröffnung ist im Register vorzumerken.
 Art. 73
-1 3)
-Die mündliche letztwillige Verfügung gemäss Artikel 506 und 507 III. Örtliche
-zur
-können die Zeugen bei jedem Bezirksgerichtspräsidenten niederlegen oder Zuständigkeit
-Entgegennahme
+3)Die mündliche letztwillige Verfügung gemäss Artikel 506 und 507
+können die Zeugen bei jedem Bezirksgerichtspräsidenten niederlegen oder
 zu Protokoll geben.
-mündlicher
-Verfügungen
 2
 Dieser hat die von den Zeugen verfasste Urkunde oder bei mündlicher
-Erklärung das darüber aufgenommene Protokoll der für die Aufbewah1) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
+Erklärung das darüber aufgenommene Protokoll der für die Aufbewahrung oder Eröffnung zuständigen Instanz der Wohnsitzgemeinde des Erblassers zur Aufbewahrung oder zur Eröffnung zu übergeben.
+1
+
+1) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
 
 2011 in Kraft getreten
 2) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
@@ -1336,29 +1517,27 @@ Erklärung das darüber aufgenommene Protokoll der für die Aufbewah1) Fassung g
 3) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
 
 2011 in Kraft getreten
-1.07.2011
 
-23
+26
 
-210.100
+01.01.2013
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-rung oder Eröffnung zuständigen Instanz der Wohnsitzgemeinde des Erblassers zur Aufbewahrung oder zur Eröffnung zu übergeben.
 
 B.
-I. Sicherungsmassregeln
-1. Siegelung der
-Erbschaft
 
-2. Sicherungsinventar
+210.100
 
 Erbgang
 
 Art. 74
 1
-Die Erbschaft ist ohne Verzug unter Siegel zu legen:
+I. SicherungsDie Erbschaft ist ohne Verzug unter Siegel zu legen:
+massregeln
 1. wenn nicht alle Erben bekannt sind;
-2. wenn die bekannten Erben nicht alle anwesend, vertreten oder handlungsfähig sind und die Siegelung nach den Umständen als gerechtfertigt erscheint;
+1. Siegelung der
+2. wenn die bekannten Erben nicht alle anwesend, vertreten oder hand- Erbschaft
+lungsfähig sind und die Siegelung nach den Umständen als gerechtfertigt erscheint;
 3. wenn ein Erbe ein öffentliches Inventar verlangt;
 4. wenn ein Erbe die Siegelung der Erbschaft ausdrücklich verlangt.
 2 1)
@@ -1368,7 +1547,8 @@ Die Siegelung erfolgt durch den Bezirksgerichtspräsidenten oder einen
 anderen Angestellten des Bezirksgerichts.
 Art. 75
 1 3)
-Das Sicherungsinventar (Art. 553) wird vom Bezirksgerichtspräsidenten, einem Aktuar des Bezirksgerichts oder einem durch den Bezirksgerichtspräsidenten bezeichneten Notar aufgenommen.
+Das Sicherungsinventar (Art. 553) wird vom Bezirksgerichtspräsiden- 2. Sicherungsten, einem Aktuar des Bezirksgerichts oder einem durch den Bezirksge- inventar
+richtspräsidenten bezeichneten Notar aufgenommen.
 2
 Das Inventar soll in einem möglichst vollständigen Verzeichnis die Vermögenswerte und die Schulden des Erblassers enthalten sowie die Bücher
 und Urkunden aufführen, die Aufschluss über die Erbschaft geben können.
@@ -1387,30 +1567,29 @@ nicht endgültig.
 3) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
 
 2011 in Kraft getreten
+01.01.2013
 
-24
-
-1.07.2011
-
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+27
 
 210.100
 
-Art. 76
-1)Der Bezirksgerichtspräsident ernennt einen Erbschaftsverwalter, der II. Öffentliches
+II. Öffentliches
 Inventar
-die Rechte und Pflichten eines Beistandes hat (Art. 419 Abs. 1).
 1. Ernennung und
-2
-Der Erbschaftsverwalter hat die Erbschaft bis zur Abgabe der Erklärung Aufgabe des Erbschaftsverwalters
-nach Artikel 588 zu verwalten.
-1
+Aufgabe des Erbschaftsverwalters
 
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+
+Art. 76
+1 1)
+Der Bezirksgerichtspräsident ernennt einen Erbschaftsverwalter, der
+die Rechte und Pflichten eines Beistandes hat (Art. 408 Abs. 1 und 2).
+2
+Der Erbschaftsverwalter hat die Erbschaft bis zur Abgabe der Erklärung
+nach Artikel 588 zu verwalten.
 Art. 77
-1 2)
-Der vom Bezirksgerichtspräsidenten beauftragte Notar entsiegelt die 2. Aufnahme des
-Erbschaft und errichtet möglichst rasch zusammen mit dem Erbschafts- Inventars
-verwalter das Inventar.
+2)Der vom Bezirksgerichtspräsidenten beauftragte Notar entsiegelt die
+Erbschaft und errichtet möglichst rasch zusammen mit dem Erbschaftsverwalter das Inventar.
 2
 Grundstücke können durch die amtliche Schätzungskommission, andere
 Vermögenswerte, soweit nötig, durch Sachverständige geschätzt werden.
@@ -1418,10 +1597,23 @@ Vermögenswerte, soweit nötig, durch Sachverständige geschätzt werden.
 Bestehen Zweifel, ob Vermögenswerte zum Nachlass gehören, werden
 sie gleichwohl geschätzt und mit einem entsprechenden Hinweis in das
 Inventar aufgenommen.
-Art. 78
+
+2. Aufnahme des
+Inventars
+
 1
-Fahrnisgegenstände, die leicht entwendet werden könnten, Bargeld und 3. Verwaltung der
-Wertpapiere sind nach ihrer Aufnahme ins Inventar in sichere Verwahrung Erbschaft
+
+3. Verwaltung der
+Erbschaft
+
+1
+
+4. Fortführung
+des Geschäftes
+
+Art. 78
+Fahrnisgegenstände, die leicht entwendet werden könnten, Bargeld und
+Wertpapiere sind nach ihrer Aufnahme ins Inventar in sichere Verwahrung
 zu nehmen.
 2
 Fahrnisgegenstände, deren Aufbewahrung unverhältnismässige Kosten
@@ -1430,38 +1622,36 @@ verursacht oder mit wesentlichen Nachteilen verbunden ist, kann der Erbschaftsve
 Grundstücke können nur mit Einwilligung sämtlicher Erben veräussert
 werden.
 Art. 79
-1
-Der Erbschaftsverwalter hat dafür zu sorgen, dass das Geschäft des Erb- 4. Fortführung
-lassers im Interesse der Erben und der Gläubiger fortgeführt wird, wenn des Geschäftes
+Der Erbschaftsverwalter hat dafür zu sorgen, dass das Geschäft des Erblassers im Interesse der Erben und der Gläubiger fortgeführt wird, wenn
 eine Unterbrechung des Geschäftes der Erbschaft zum Nachteil gereichen
 könnte.
 2 3)
 Bewilligt der Bezirksgerichtspräsident die Fortsetzung des Geschäftes
 des Erblassers durch einen Miterben, so entscheidet er auch über allfällige
 Sicherstellungsbegehren der Miterben.
+1
 
-1) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
+1) Fassung gemäss GRB vom 7. Dezember 2011, B vom 20. September 2011,
 
-2011 in Kraft getreten
+1009; GRP 2011/2012, 463; mit RB vom 11. Dezember 2012 auf den 1. Januar
+2013 in Kraft gesetzt.
 2) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
-
 2011 in Kraft getreten
 3) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
-
 2011 in Kraft getreten
-1.07.2011
 
-25
+28
 
-210.100
-
-5. Rechnungsruf
+01.01.2013
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
+210.100
+
 Art. 80
 1 1)
-Der Rechnungsruf (Art. 582) ist vom Bezirksgerichtspräsidenten zweimal im Kantonsamtsblatt, am letzten Wohnsitz des Erblassers und, sofern
+Der Rechnungsruf (Art. 582) ist vom Bezirksgerichtspräsidenten zwei- 5. Rechnungsruf
+mal im Kantonsamtsblatt, am letzten Wohnsitz des Erblassers und, sofern
 es notwendig erscheint, in weiteren Publikationsorganen zu veröffentlichen.
 2
 Die Frist zur Anmeldung der Forderungen ist auf mindestens einen Monat, vom Tage der ersten Publikation im Kantonsamtsblatt an gerechnet,
@@ -1470,47 +1660,36 @@ Nichtanmeldung aufmerksam zu machen.
 3
 Jedem Gläubiger ist auf Verlangen und auf Kosten der Erbschaft eine
 Bescheinigung über die erfolgte Anmeldung auszuhändigen.
-
-6. Abschluss des
-Inventars und
-Frist für die
-Erklärung der
-Erben
-
 Art. 81 2)
 1
-Der Bezirksgerichtspräsident stellt den Abschluss der Inventaraufnahme
-fest und teilt diese Verfügung den Erben schriftlich mit. Mit dieser Mitteilung beginnt die Frist für die Erklärung nach Artikel 588.
+Der Bezirksgerichtspräsident stellt den Abschluss der Inventaraufnahme 6. Abschluss des
+und
+fest und teilt diese Verfügung den Erben schriftlich mit. Mit dieser Mit- Inventars
+Frist für die
+teilung beginnt die Frist für die Erklärung nach Artikel 588.
+Erklärung der
 2
-Fristverlängerungen des Bezirksgerichtspräsidenten nach Artikel 587
+Fristverlängerungen des Bezirksgerichtspräsidenten nach Artikel 587 Erben
 kommen den säumigen Gläubigern nicht zugute.
-
-III. Gebührentarif
-
 Art. 82
-Die Regierung regelt durch Verordnung 3) die Gebühren für amtliche Mitwirkungen in Erbschaftssachen.
-
-IV. Erbschaftsverwalter und
-Willensvollstrecker
-
+Die Regierung regelt durch Verordnung 3) die Gebühren für amtliche Mit- III. Gebührentarif
+wirkungen in Erbschaftssachen.
 Art. 83 4)
-Erbschaftsverwalter und Willensvollstrecker unterstehen der Aufsicht
-des Bezirksgerichtspräsidenten.
-2
-Der Erbschaftsverwalter ist verpflichtet, die Beendigung seiner Tätigkeit
-dem Bezirksgerichtspräsidenten mitzuteilen.
 1
+Erbschaftsverwalter und Willensvollstrecker unterstehen der Aufsicht IV. Erbschaftsverwalter und
+des Bezirksgerichtspräsidenten.
+Willens2
+Der Erbschaftsverwalter ist verpflichtet, die Beendigung seiner Tätigkeit vollstrecker
+dem Bezirksgerichtspräsidenten mitzuteilen.
 
 C.
-I. Anrechnungswert von Grundstücken
 
 Teilung der Erbschaft
 
 Art. 84
 1
-Können sich die Erben über den Anrechnungswert von Grundstücken in
-Sinne von Artikel 618 nicht einigen, ist der Bezirksgerichtspräsident für
-
+Können sich die Erben über den Anrechnungswert von Grundstücken in I. Anrechnungsvon GrundSinne von Artikel 618 nicht einigen, ist der Bezirksgerichtspräsident für wert
+stücken
 1) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
 
 2011 in Kraft getreten
@@ -1521,22 +1700,25 @@ Sinne von Artikel 618 nicht einigen, ist der Bezirksgerichtspräsident für
 4) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
 
 2011 in Kraft getreten
+01.01.2013
 
-26
-
-1.07.2011
-
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+29
 
 210.100
 
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 die Ernennung der Sachverständigen zuständig; er beauftragt in der Regel
 die amtliche Schätzungskommission.
 2 1)
 Der Weiterzug richtet sich nach der Zivilprozessordnung 2).
+
+II. Erbteilungsklage
+
+I. Bestandteil
+
 Art. 85
 1
-Nach Abschluss des Schriftenwechsels trifft der Gerichtspräsident die II. Erbteilungsklage
+Nach Abschluss des Schriftenwechsels trifft der Gerichtspräsident die
 notwendigen Anordnungen, um den Sachverhalt abzuklären.
 2
 Er kann insbesondere die Parteien zu weiteren schriftlichen oder mündlichen Vernehmlassungen über bestimmte Fragen anhalten und einer Partei den Beweis für bestimmte, von ihr aufgestellte Behauptungen auferlegen, soweit das Zivilgesetzbuch 3) nicht abweichende Vorschriften über
@@ -1555,8 +1737,7 @@ A.
 Bestandteil und Zugehör
 
 Art. 86
-Bestandteile einer Liegenschaft sind nach Ortsgebrauch im Sinne von Ar- I. Bestandteil
-tikel 642, solange eine andere Übung nicht nachgewiesen ist, insbesondere:
+Bestandteile einer Liegenschaft sind nach Ortsgebrauch im Sinne von Artikel 642, solange eine andere Übung nicht nachgewiesen ist, insbesondere:
 1. die im Boden stehenden Mauern und Einfriedungen;
 2. alles, was in einem Gebäude niet- und nagelfest ist;
 3. die in Wand eingelassenen Schränke und Spiegel;
@@ -1571,18 +1752,16 @@ und dergleichen.
 2) SR 272
 3) SR 210
 
-1.07.2011
+30
 
-27
-
-210.100
-
-II. Zugehör
+01.01.2013
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
+210.100
+
 Art. 87
-Zugehör einer Liegenschaft sind nach Ortsgebrauch im Sinne von Artikel
+Zugehör einer Liegenschaft sind nach Ortsgebrauch im Sinne von Artikel II. Zugehör
 644, solange eine andere Übung nicht nachgewiesen ist, insbesondere:
 1. die zu einem Gebäude gehörenden Schlüssel;
 2. die Vorfenster;
@@ -1593,18 +1772,14 @@ Einrichtungen vorhanden sind;
 4. Fasslager, Gestelle und dergleichen sowie die Löschgeräte.
 
 B.
-I. Grösse der
-Parzelle
-
-VIII. Pflanzen
-1. Grenzabstand
 
 Zerstückelungsverbot
 
 Art. 88
 1
-Die Zerstückelung von Waldgrundstücken in kleinere Parzellen als 50
-Aren und von anderen Grundstücken, soweit das Bundesrecht keine andere Regelung vorsieht, in kleinere Parzellen als 12 Aren ist unzulässig.
+Die Zerstückelung von Waldgrundstücken in kleinere Parzellen als 50 I. Grösse der
+Aren und von anderen Grundstücken, soweit das Bundesrecht keine an- Parzelle
+dere Regelung vorsieht, in kleinere Parzellen als 12 Aren ist unzulässig.
 2
 Hof- und Bauplätze, Gärten, Baum- und Pflanzgärten sowie Weinberge
 fallen, soweit das Bundesrecht keine anderen Regelungen vorsieht, nicht
@@ -1628,22 +1803,21 @@ Art.
 
 Art. 96
 1
-Beim Pflanzen von Bäumen und Sträuchern sind, ausser gegenüber
+Beim Pflanzen von Bäumen und Sträuchern sind, ausser gegenüber VIII. Pflanzen
+1. Grenzabstand
 Waldgrundstücken, folgende Abstände von der Grenze einzuhalten:
 
 1) Nunmehr Departement für Volkswirtschaft und Soziales
 2) Aufgehoben gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden
 
 vom 6. Dezember 2004; BR 801.100; am 1. November 2005 in Kraft getreten
+01.01.2013
 
-28
-
-1.07.2011
-
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+31
 
 210.100
 
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 1.
 
 6 m für hochstämmige Bäume, die nicht zu den Obstbäumen gehören, sowie Nussbäume;
@@ -1661,14 +1835,21 @@ ausgenommen für Reben, um die Hälfte ihres Masses.
 Das Recht auf Einsprache gegen Verletzung der Abstandsvorschriften
 verjährt nach fünf Jahren, von der Pflanzung an gerechnet. Die Bestimmungen dieses Artikels gelten sinngemäss für wildwachsende Bäume und
 Sträucher.
+
+2. Schadenersatz
+wegen Entzug
+von Licht und
+Sonne
+
+IX. Brandmauern
+1. Erstellung
+
+32
+
 Art. 97
 1
-Entziehen hochstämmige Bäume, die nicht zu den Obstbäumen mit Ein- 2. Schadenersatz
-Entzug
-schluss der Nussbäume gehören, einem Gebäude in dem Masse Licht oder wegen
-von Licht und
-Sonne, dass sein Gebrauchswert bedeutend vermindert wird, hat der Ge- Sonne
-bäudeeigentümer das Recht, jederzeit ihre Entfernung zu verlangen. Dies
+Entziehen hochstämmige Bäume, die nicht zu den Obstbäumen mit Einschluss der Nussbäume gehören, einem Gebäude in dem Masse Licht oder
+Sonne, dass sein Gebrauchswert bedeutend vermindert wird, hat der Gebäudeeigentümer das Recht, jederzeit ihre Entfernung zu verlangen. Dies
 auch dann, wenn der gesetzliche Grenzabstand gemäss Artikel 96 dieses
 Gesetzes gewahrt ist, sofern das Interesse des Eigentümers der Bäume an
 deren Erhaltung von ungleich geringerer Bedeutung ist als der entstandene
@@ -1678,8 +1859,7 @@ Kein solches Recht besteht, wenn die Bäume einen Abstand von der Umfassungswand
 oder wenn ihre Erhaltung im öffentlichen Interesse liegt.
 Art. 98
 1
-Bei geschlossener Bauweise sind bei der Erstellung von Hochbauten IX. Brandmauern
-1. Erstellung
+Bei geschlossener Bauweise sind bei der Erstellung von Hochbauten
 Brandmauern zu errichten.
 2
 Sie können in der Weise auf die Grenze gestellt werden, dass sie zur
@@ -1691,24 +1871,17 @@ ins Miteigentum der beiden Nachbarn über.
 4
 Schon bestehende Brandmauern kann der Nachbar für seinen Bau mitbenutzen, wenn sie an der Grenze stehen. Ausser dem Beitrag an die Erstellungskosten hat er die Hälfte des Wertes des Bodenstreifens, auf dem
 die Mauer steht, zu bezahlen, wodurch er Miteigentümer der Mauer wird.
-1.07.2011
-
-29
-
-210.100
-
-2. Bauliche
-Veränderungen
-und Unterhalt
-
-X. Stützmauern
+01.01.2013
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
+210.100
+
 Art. 99
 1
-Jeder der beiden Miteigentümer hat das Recht, die Brandmauer in den
-Schranken des Gesetzes auf eigene Kosten zu erhöhen oder tiefer in den
+Jeder der beiden Miteigentümer hat das Recht, die Brandmauer in den 2. Bauliche
+Schranken des Gesetzes auf eigene Kosten zu erhöhen oder tiefer in den Veränderungen
+und Unterhalt
 Boden hinunterzuführen. Baut der Nachbar an das neue erstellte Mauerwerk an, hat er den entsprechenden Kostenbeitrag gemäss Artikel 98 Absatz 3 dieses Gesetzes zu bezahlen.
 2
 Wenn ein Neu- oder Umbau dies verlangt, ist der Bauende berechtigt, die
@@ -1727,7 +1900,7 @@ Im übrigen ist für die Unterhaltspflicht gemeinschaftlicher Brandmauern
 Artikel 698 massgebend.
 Art. 100
 1 1)
-Stützmauern zur Erhaltung des gewachsenen Bodens gehören dem
+Stützmauern zur Erhaltung des gewachsenen Bodens gehören dem X. Stützmauern
 Eigentümer des Grundstücks, auf welchem sie errichtet worden sind, und
 sind von ihm zu unterhalten.
 2
@@ -1743,22 +1916,30 @@ Absätze 3 bzw. 4 dieses Gesetzes ist sinngemäss anwendbar.
 1) Fassung gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden
 
 vom 6. Dezember 2004; BR 801.100; am 1. November 2005 in Kraft getreten
+01.01.2013
 
-30
-
-1.07.2011
-
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+33
 
 210.100
 
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 Für gemeinschaftliche Stützmauern gelten mit Bezug auf die Unterhaltspflicht und bauliche Veränderungen die gleichen Grundsätze wie für die
 Brandmauern (Art. 99 dieses Gesetzes).
+
 4
 
-Art. 101
-1
 XI. Einfriedung
+
+XII. Rain und
+Graben
+
+XIII. Benützung
+fremden Bodens
+
+XIV. Tret- und
+Streckrecht
+
+Art. 101
 … 1)
 2
 … 2)
@@ -1772,28 +1953,26 @@ ein Einfang ist.
 Von Einfriedungen, welche Grundstücke gegen Strassen, öffentliche
 Plätze, Wälder und Allmenden abschliessen, wird vermutet, dass sie dem
 eingeschlossenen Grundstück gehören.
+1
+
 Art. 102
-Wenn ein Rain oder ein Graben zwei Grundstücke trennt, wird die Mitte XII. Rain und
-Graben
+Wenn ein Rain oder ein Graben zwei Grundstücke trennt, wird die Mitte
 des Rains oder Grabens als Grenze vermutet.
 Art. 103
 1
-Der Nachbar hat das Betreten oder die vorübergehende Benützung seines XIII. Benützung
-Grundstückes zu dulden, wenn dies unumgänglich ist, um eine Einfrie- fremden Bodens
-dung, ein Gebäude oder andere bauliche Anlagen an der Grenze zu errichten, auszubessern oder wiederherzustellen.
+Der Nachbar hat das Betreten oder die vorübergehende Benützung seines
+Grundstückes zu dulden, wenn dies unumgänglich ist, um eine Einfriedung, ein Gebäude oder andere bauliche Anlagen an der Grenze zu errichten, auszubessern oder wiederherzustellen.
 2
 Er ist rechtzeitig zu benachrichtigen und hat Anspruch auf vollen Schadenersatz.
 Art. 104
-1
-XIV. Tret- und
 Wer Boden als Ackerland bewirtschaftet, hat das Tret- und Streckrecht.
-Streckrecht
 2
 Das Tretrecht gestattet dem Berechtigten, beim Pflügen auf der Längsseite seines Ackers mit der Hälfte des Gespannes und des Fahrzeuges auf
 dem anstossenden Grundstück zu fahren.
 3
 Das Streckrecht gestattet dem Berechtigten, an der Stirnseite seines Akkers mit dem Gespann bis 4 m weit auf das anstossende Grundstück zu
 fahren und dort den Pflug zu wenden.
+1
 
 1) Aufgehoben gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden
 
@@ -1801,13 +1980,15 @@ vom 6. Dezember 2004; BR 801.100; am 1. November 2005 in Kraft getreten
 2) Aufgehoben gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden
 
 vom 6. Dezember 2004; BR 801.100; am 1. November 2005 in Kraft getreten
-1.07.2011
 
-31
+34
+
+01.01.2013
+
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 Zur Ausübung des Tret- und Streckrechtes dürfen Weidzäune entfernt
 werden, müssen aber nach dem Pflügen wieder gleichwertig hergestellt
 werden.
@@ -1822,18 +2003,9 @@ Wer das Tret- und Streckrecht unter Verletzung der Bestimmungen dieses
 Artikels ausübt, hat den verursachten Schaden zu ersetzen.
 4
 
-XV. Riesen
-
-XVI. Feld- und
-Waldwege
-
-XVII. Winterweg
-
-32
-
 Art. 105
 1
-Der Eigentümer eines Waldes sowie derjenige des dort geschlagenen
+Der Eigentümer eines Waldes sowie derjenige des dort geschlagenen XV. Riesen
 Holzes ist gegen volle Entschädigung berechtigt, von den Eigentümern
 der tiefer gelegenen Grundstücke an geeigneter Stelle den Durchlass des
 Holzes nötigenfalls durch Riesen zu verlangen.
@@ -1842,7 +2014,8 @@ Das Riesen soll, wenn tunlich, im Winter und unter grösster Schonung
 der tiefer gelegenen Grundstücke geschehen.
 Art. 106
 1
-Wenn die beteiligten Grundeigentümer die Anlage eines Feld- und Waldweges mit Mehrheit nach Personen und nach der am Unternehmen
+Wenn die beteiligten Grundeigentümer die Anlage eines Feld- und Wald- XVI. Feld- und
+weges mit Mehrheit nach Personen und nach der am Unternehmen Waldwege
 beteiligten Bodenfläche beschliessen, ist jeder von ihnen verpflichtet, den
 dafür benötigten Boden gegen Entschädigung zur Verfügung zu stellen.
 Dies kann durch Abtretung des Eigentums zur Bildung eines besonderen,
@@ -1855,35 +2028,41 @@ nachträglich durch Einkauf erwerben.
 3
 Vorbehalten bleiben die Bestimmungen über Bodenverbesserungen.
 Art. 107
-Die üblichen Winterwege sollen, entgegenstehende Übungen oder Verträge vorbehalten, in der Regel nur bei Schlittbahn oder gefrorenem Boden benutzt werden. Wenn Dringlichkeit vorliegt und ein anderer geeigneter Weg nicht vorhanden ist, kann ausnahmsweise von Mitte Februar bis
+Die üblichen Winterwege sollen, entgegenstehende Übungen oder Ver- XVII. Winterweg
+träge vorbehalten, in der Regel nur bei Schlittbahn oder gefrorenem Boden benutzt werden. Wenn Dringlichkeit vorliegt und ein anderer geeigneter Weg nicht vorhanden ist, kann ausnahmsweise von Mitte Februar bis
 1. März auch über schneefreien und nicht gefrorenen Boden gefahren wer-
 
-1.07.2011
+01.01.2013
 
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+35
 
 210.100
 
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 den. Entsteht dadurch dem Grundeigentümer ein wesentlicher Schaden,
 muss er ersetzt werden.
 
 D.
+I. Öffentliche
+Vermessungszeichen
+
+II. Privatrechtliches Vermarchungsverfahren
+
+III. Vermarchung
+bei der Grundbuchvermessung
 
 Öffentlich-rechtliche Bestimmungen
 
 Art. 108
 1
-Die Grundeigentümer sind verpflichtet, auf ihren Grundstücken oder an I. Öffentliche
-Vermessungsderen Grenzen öffentliche Vermessungszeichen zuzulassen.
-zeichen
+Die Grundeigentümer sind verpflichtet, auf ihren Grundstücken oder an
+deren Grenzen öffentliche Vermessungszeichen zuzulassen.
 2
 Allfällige Anstände betreffend Kulturschaden werden endgültig durch
 die amtlichen Schätzer beurteilt.
 Art. 109
-1
-Jeder Grundeigentümer ist verpflichtet, auf das Begehren seines Nach- II. PrivatrechtVerbarn zur Festsetzung einer ungewissen Grenze oder bei der Anbringung liches
-marchungsvon Grenzzeichen mitzuwirken (Art. 669).
-verfahren
+Jeder Grundeigentümer ist verpflichtet, auf das Begehren seines Nachbarn zur Festsetzung einer ungewissen Grenze oder bei der Anbringung
+von Grenzzeichen mitzuwirken (Art. 669).
 2 1)
 Zur Erwahrung bestehender Grenzzeichen und Grenzlinien sowie zur
 Neuvermarchung kann von jedem Grundeigentümer die Mitwirkung des
@@ -1894,10 +2073,11 @@ in dieser Weise festgelegte Grenzbestimmung ist für alle gehörig geladenen Bet
 Folge geleistet haben.
 3 2)
 Der Weiterzug richtet sich nach der Zivilprozessordnung 3).
+1
+
 Art. 110
-Für die Vermarchung und Grenzbereinigung in der Grundbuchvermessung III. Vermarchung
-bei der Grundsind die eidgenössischen und kantonalen Vorschriften massgebend.
-buchvermessung
+Für die Vermarchung und Grenzbereinigung in der Grundbuchvermessung
+sind die eidgenössischen und kantonalen Vorschriften massgebend.
 
 1) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
 
@@ -1907,20 +2087,19 @@ buchvermessung
 2011 in Kraft getreten
 3) SR 272
 
-1.07.2011
+36
 
-33
-
-210.100
-
-IV. Öffentliche
-Archive 1)
+01.01.2013
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
+210.100
+
 Art. 111
 1
+IV. Öffentliche
 ... 2)
+Archive 1)
 2
 ... 3)
 3
@@ -1930,19 +2109,13 @@ Archive von Gemeinden, Korporationen und öffentlich-rechtlichen Institutionen d
 ... 5)
 
 E.
-I. Benutzung
-fremder Brunnen
-
-II. Ableitung von
-Quellen, anderen
-privaten Gewässern und Grundwasser
 
 Brunnen, Quellen und Grundwasser
 
 Art. 112
 1
-Wenn im Winter oder bei sehr trockener Witterung die öffentlichen oder
-Privatbrunnen an Wassermangel leiden, ist jedermann berechtigt, den
+Wenn im Winter oder bei sehr trockener Witterung die öffentlichen oder I. Benutzung
+Privatbrunnen an Wassermangel leiden, ist jedermann berechtigt, den fremder Brunnen
 nächsten Brunnen für die Haushaltungsbedürfnisse und die Viehtränke zu
 benutzen, soweit dies ohne erhebliche Benachteiligung geschehen kann.
 2
@@ -1950,10 +2123,11 @@ Der Benutzende ist in diesem Falle verpflichtet, sich an der Reinigung
 und bei längerer Mitbenutzung auch am Unterhalt des Brunnens in billigem Masse zu beteiligen.
 Art. 113
 1
-Die Ableitung oder Veränderung des Abflusses einer Quelle oder eines
-anderen privaten Gewässers sowie von Grundwasser bedarf in folgenden
-Fällen der Bewilligung der Regierung:
-1. wenn und soweit das Wasser für den landwirtschaftlichen, häuslichen
+Die Ableitung oder Veränderung des Abflusses einer Quelle oder eines II. Ableitung von
+anderen
+anderen privaten Gewässers sowie von Grundwasser bedarf in folgenden Quellen,
+privaten GewäsFällen der Bewilligung der Regierung:
+sern und Grund1. wenn und soweit das Wasser für den landwirtschaftlichen, häuslichen wasser
 oder gewerblichen Bedarf der Einwohner einer Stadt, eines Dorfes
 oder Weilers oder eines grösseren Kreises von Anliegern bisher benutzt wurde und notwendig ist;
 2. wenn das Wasser für die Erhaltung der Fruchtbarkeit des Bodens in
@@ -1973,70 +2147,78 @@ treten
 5) Aufgehoben gemäss Art. 49 KNHG, BR 496.000; am 1. Mai 2011 in Kraft ge-
 
 treten
+01.01.2013
 
-34
-
-1.07.2011
-
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+37
 
 210.100
 
-2
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 Aus Gründen des öffentlichen Wohles kann die Regierung die Bewilligung verweigern oder an sichernde Bedingungen knüpfen.
 3
 Dieser Artikel findet vorbehältlich abweichender Bestimmungen des öffentlichen Rechts auch auf die öffentlichen Gewässer Anwendung.
+2
+
+III. Private Bäche
+
+IV. Heilquellen
 
 Art. 114
 1
-Bäche, die nachweislich im Privateigentum stehen, gehören den Eigen- III. Private Bäche
-tümern der Grundstücke, welche sie berühren. Kein Eigentümer darf ihren
+Bäche, die nachweislich im Privateigentum stehen, gehören den Eigentümern der Grundstücke, welche sie berühren. Kein Eigentümer darf ihren
 Lauf zum Nachteil eines anderen Mitberechtigten verändern. Die Eigentümer sind verpflichtet, überschüssiges Wasser an Eigentümer anderer
 Grundstücke abzugeben, soweit es zu deren Bewirtschaftung, insbesondere auch Bewässerung, notwendig ist.
 2
 Bestehende, davon abweichende Rechtsverhältnisse bleiben vorbehalten.
 Art. 115
-1
-Die Eigentümer von Heilquellen dürfen diese weder willkürlich verder- IV. Heilquellen
-ben noch ihre Benutzung übermässig erschweren.
+Die Eigentümer von Heilquellen dürfen diese weder willkürlich verderben noch ihre Benutzung übermässig erschweren.
 2
 Im Streitfalle entscheidet die Regierung.
+1
 
 F.
+I. Durch Korrektion gewonnener
+Boden
+
+II. Herrenlose
+Naturkörper und
+Altertümer
+
+III. Herrenloser
+Boden
+
+IV. Öffentliche
+Sachen
+1. Eigentum
 
 Herrenlose und öffentliche Sachen
 
 Art. 116
-Der Boden, der durch eine Gewässerkorrektion gewonnen worden ist, fällt I. Durch Korrekgewonnener
-in das Eigentum desjenigen Gemeinwesens, das die Korrektion durchge- tion
-Boden
-führt hat (Art. 659).
+Der Boden, der durch eine Gewässerkorrektion gewonnen worden ist, fällt
+in das Eigentum desjenigen Gemeinwesens, das die Korrektion durchgeführt hat (Art. 659).
 Art. 117 1)
-Die Zuweisung herrenloser Naturkörper oder Altertümer von erheblichem II. Herrenlose
-und
-wissenschaftlichem Wert richtet sich nach den Bestimmungen des Naturkörper
-Altertümer
+Die Zuweisung herrenloser Naturkörper oder Altertümer von erheblichem
+wissenschaftlichem Wert richtet sich nach den Bestimmungen des
 Kantonalen Natur- und Heimatschutzgesetzes (Artikel 724).
 Art. 118
-Boden, der keinen anderen Eigentümer hat, gehört der politischen Ge- III. Herrenloser
-Boden
-meinde (Art. 664).
+Boden, der keinen anderen Eigentümer hat, gehört der politischen Gemeinde (Art. 664).
 Art. 119
 1
-Die nicht nachweislich im Privateigentum stehenden Gewässer (Flüsse, IV. Öffentliche
-Seen, Bäche), Strassen und Plätze sind zum Gemeingebrauch bestimmte Sachen
-1. Eigentum
+Die nicht nachweislich im Privateigentum stehenden Gewässer (Flüsse,
+Seen, Bäche), Strassen und Plätze sind zum Gemeingebrauch bestimmte
 Sachen.
 
 1) Fassung gemäss Art. 49 KNHG, BR 496.000; am 1. Mai 2011 in Kraft getreten
 
-1.07.2011
+38
 
-35
+01.01.2013
+
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+2
 Sie sind als Eigentum der politischen Gemeinde anzusehen, vorbehalten
 die dem Staate gehörenden Strassen.
 3
@@ -2047,43 +2229,33 @@ gleichgestellt.
 Wenn Gewässer oder Strassen das Gebiet von zwei Gemeinden trennen,
 wird vermutet, ihre Mitte bilde die Grenze zwischen dem Gebiet und dem
 Eigentum der beiden Gemeinden.
-2
-
-2. Gemeingebrauch und Sondernutzung
-
-V. Grundwasser
 
 Art. 120
 1
-Sachen zum Gemeingebrauch kann jedermann im Rahmen bestehender
-Vorschriften frei benutzen.
+Sachen zum Gemeingebrauch kann jedermann im Rahmen bestehender 2. Gemeingebrauch und SonVorschriften frei benutzen.
+dernutzung
 2
 Solange diese Sachen dem Gemeingebrauch dienen, können an ihnen
 Sondernutzungsrechte gegenüber dem Gemeinwesen nur durch Konzession erworben wenden. Aneignung oder Ersitzung ist ausgeschlossen.
 Art. 121
-Die Grundwasservorkommen sind öffentliche Gewässer, wenn sie aufgrund ihrer räumlichen Ausdehnung, der Mächtigkeit, der Bedeutung für
+1
+Die Grundwasservorkommen sind öffentliche Gewässer, wenn sie auf- V. Grundwasser
+grund ihrer räumlichen Ausdehnung, der Mächtigkeit, der Bedeutung für
 den Wasserhaushalt und der fehlenden Beziehung zu einem Grundstück
 oder Grundstückskomplex gleich wie die oberirdischen Gewässer ausserhalb der Privatrechtssphäre stehen.
 2
 Die Entnahme von Wasser aus solchen Gewässern ist für den landwirtschaftlichen Bedarf bis zu 100 Minutenlitern, für den häuslichen und gewerblichen Bedarf bis zu 50 Minutenlitern ohne Konzession gestattet.
 3
 Vorbehalten bleiben die Vorschriften über den Gewässerschutz.
-1
 
 G.
-I. Weidrechte
-1. Ausübung
-
-2. Anspruch auf
-Ablösung
-
-36
 
 Dienstbarkeiten an Grundstücken und Gemeinatzung
 
 Art. 122
 1
-Das Weidrecht kann im Zweifel nur mit dem Vieh, das mit dem Futter
+Das Weidrecht kann im Zweifel nur mit dem Vieh, das mit dem Futter I. Weidrechte
+1. Ausübung
 des herrschenden Grundstückes gewintert worden ist, ausgeübt werden.
 2
 Der Belastete ist trotz Bestehens der Dienstbarkeit berechtigt, die zur
@@ -2091,55 +2263,63 @@ Bewirtschaftung seines Grundstückes nötigen Vorkehrungen zu treffen.
 Wird der Berechtigte dadurch in namhafter Weise geschädigt, kann er
 Schadenersatz verlangen.
 Art. 123
-Der Belastete ist berechtigt, das Weidrecht gegen volle Entschädigung
+1
+Der Belastete ist berechtigt, das Weidrecht gegen volle Entschädigung 2. Anspruch auf
+Ablösung
 abzulösen.
 
-1
+01.01.2013
 
-1.07.2011
-
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+39
 
 210.100
 
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 Vorbehalten bleiben die Bestimmungen der Forstgesetzgebung betreffend Ablösung aus forstpolizeilichen Gründen. 1)
 
 2
 
+3. Ablösung
+gegen
+Bodenabtretung
+
+II. Beholzungsrecht
+1. Ausübung
+
+2. Ablösung
+
+III. Waldstreuerecht
+
 Art. 124
 1
-Wenn eine Gemeinde oder Genossenschaft auf Boden einer anderen Ge- 3. Ablösung
-meinde oder Genossenschaft ein Weidrecht hat, ist die berechtigte Korpo- gegen
-Bodenabtretung
-ration nur dann verpflichtet, die Ablösung zu dulden, wenn ihr ein dem
+Wenn eine Gemeinde oder Genossenschaft auf Boden einer anderen Gemeinde oder Genossenschaft ein Weidrecht hat, ist die berechtigte Korporation nur dann verpflichtet, die Ablösung zu dulden, wenn ihr ein dem
 Weidrecht entsprechender Teil der belasteten Liegenschaft zu Eigentum
 abgetreten wird.
 2
 Denselben Anspruch haben auch private Alpeigentümer, welche für ihr
 Vieh einer Schneeflucht bedürfen.
 Art. 125
-Das Beholzungsrecht darf nur innert den von der Forstwirtschaft gebote- II. Beholzungsnen Schranken ausgeübt werden. Wird es infolge Misswirtschaft nötig, die recht
-1. Ausübung
+Das Beholzungsrecht darf nur innert den von der Forstwirtschaft gebotenen Schranken ausgeübt werden. Wird es infolge Misswirtschaft nötig, die
 Holznutzung erheblich zu beschränken, hat der schuldige Teil dem Benachteiligten je nach Sachlage entweder in der Holznutzung so lange
 nachzustehen, bis dieser sein Recht ungeschmälert ausüben kann, oder ihn
 zu entschädigen.
 Art. 126
 1
-Der Belastete ist berechtigt, Beholzungsrechte abzulösen, indem er nach 2. Ablösung
+Der Belastete ist berechtigt, Beholzungsrechte abzulösen, indem er nach
 Wahl des Berechtigten diesem den entsprechenden Wertbetrag zahlt oder
 ihm einen Teil des belasteten Waldes zu Eigentum abtritt.
 2
 Die Bestimmungen der Forstgesetzgebung sind vorbehalten. 2)
 Art. 127
 1
-Waldstreueberechtigungen dürfen nur im Rahmen der forstpolizeilichen III. Waldstreuerecht
+Waldstreueberechtigungen dürfen nur im Rahmen der forstpolizeilichen
 Vorschriften ausgeübt werden. 3)
 2
 Für die Ablösung dieser Berechtigung ist Artikel 126 dieses Gesetzes
 sinngemäss anwendbar.
+
 Art. 128
-1
-Die Gemeinatzung soll, wo sie besteht, so ausgeübt werden, dass die ihr IV. Gemeinatzung
+IV. Gemeinatzung 1 Die Gemeinatzung soll, wo sie besteht, so ausgeübt werden, dass die ihr
 unterliegenden Grundstückskomplexe möglichst gleichmässig belastet
 werden. Durch Umstellung der Betriebsart darf die Beanspruchung der
 Gemeinatzung durch den einzelnen nicht unbillig ausgedehnt werden.
@@ -2149,13 +2329,15 @@ Bestimmungen ist die Gemeinde zuständig.
 2) Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
 3) Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
 
-1.07.2011
+40
 
-37
+01.01.2013
+
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+2
 Die Ablösung der Gemeinatzung auf privaten Grundstücken ist gewährleistet.
 3
 Jede Gemeinde kann den Loskauf der Gemeinatzung für ihr Gebiet oder,
@@ -2173,27 +2355,20 @@ dient, kann sie mit Bewilligung der Regierung eingeführt werden, wenn
 und soweit sie nicht durch Loskauf aufgehoben oder abgelöst worden ist.
 Der Entscheid der Regierung ist endgültig. Die Einführung kann nur mit
 Zustimmung von zwei Dritteln sämtlicher Grundeigentümer, welche mindestens zwei Drittel des der Atzung unterliegenden Bodens gehört, beschlossen werden.
-2
 
 H.
-I. Einseitige
-Ablösung
-
-II. Gesetzliches
-Pfandrecht
-1. Allgemeines
-
-2. Die einzelnen
-Pfandrechte
 
 Grundpfandrecht
 
 Art. 129
-Die Vorschriften des ZGB 2) betreffend die einseitige Ablösung von
+Die Vorschriften des ZGB 2) betreffend die einseitige Ablösung von I. Einseitige
+Ablösung
 Grundpfandrechten (Art. 828 und 829) sind anwendbar.
 Art. 130
 1
-Für öffentlich-rechtliche Forderungen besteht ein gesetzliches Pfandrecht zu Lasten des betroffenen Grundstückes nur, wenn das kantonale
+Für öffentlich-rechtliche Forderungen besteht ein gesetzliches Pfand- II. Gesetzliches
+recht zu Lasten des betroffenen Grundstückes nur, wenn das kantonale Pfandrecht
+1. Allgemeines
 Recht es vorsieht. Das Pfandrecht geht nur in den im Gesetz genannten
 Fällen den anderen Pfandrechten vor.
 2 3)
@@ -2204,20 +2379,22 @@ Art. 131
 1
 Ein gesetzliches Pfandrecht besteht:
 
+2. Die einzelnen
+Pfandrechte
+
 1) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
 
 AGS 2006, KA 3311, am 1. Januar 2007 in Kraft getreten.
 2) SR 210
 3) Fassung gemäss Art. 184 Abs. 5 Steuergesetz, BR 720.000
 
-38
+01.01.2013
 
-1.07.2011
-
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+41
 
 210.100
 
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 1.
 
 für die auf die Grundstücke entfallenden Wertzuwachs-, Handänderungs- und Liegenschaftssteuern von Kanton, Gemeinden und übrigen öffentlich-rechtlichen Körperschaften;
@@ -2232,10 +2409,13 @@ elektrische Anlagen, Quartierplanungen, Baulandumlegungen und
 dergleichen), unter Ausschluss der wiederkehrenden Benutzungsgebühren;
 3. für die vom Grundeigentümer geschuldeten Beiträge gemäss Artikel
 33 des Meliorationsgesetzes. 5)
+
+3. Entstehung und
+Dauer
+
 Art. 132
 1 6)
-Das gesetzliche Pfandrecht entsteht mit der öffentlich-rechtlichen For- 3. Entstehung und
-derung, geht aber unter, wenn es nicht innert zwei Jahren seit Eintritt der Dauer
+Das gesetzliche Pfandrecht entsteht mit der öffentlich-rechtlichen Forderung, geht aber unter, wenn es nicht innert zwei Jahren seit Eintritt der
 Fälligkeit in das Grundbuch eingetragen wird. Für den mit der Einkommens-, der Gewinn- oder Zuschlagssteuer erfassten Wertzuwachs sowie
 für die Liegenschaftssteuer beträgt die Frist zwei Jahre.
 2
@@ -2262,22 +2442,18 @@ vom 6. Dezember 2004; BR 801.100; am 1. November 2005 in Kraft getreten
 6) Fassung gemäss Artikel 48 Ziffer 1 Gebäudeversicherungsgesetz; BR 830.100
 
 am 1. Januar 2011 in Kraft getreten.
-1.07.2011
 
-39
+42
 
-210.100
-
-4. Verfahren
-
-5. Löschung im
-Grundbuch
+01.01.2013
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
+210.100
+
 Art. 133
 1
-Wer ein gesetzliches Pfandrecht geltend macht oder dessen Erlöschen
+Wer ein gesetzliches Pfandrecht geltend macht oder dessen Erlöschen 4. Verfahren
 durch Eintragung in das Grundbuch hindern will, hat eine anfechtbare
 Pfandrechtsverfügung zu erlassen.
 2
@@ -2294,11 +2470,12 @@ vorläufigen Eintragung zu erlassen.
 Die Pfandrechtsverfügung unterliegt den gleichen Einsprache- und Anfechtungsmöglichkeiten wie die gesicherte Forderung. Dem mit dem
 Schuldner nicht identischen Pfandeigentümer ist, soweit erforderlich, Akteneinsicht zu gewähren.
 Art. 134
-Die Vormerkung und die Eintragung des Pfandrechtes werden mit Bewilligung des Berechtigten oder auf Anordnung des Richters gelöscht.
+1
+Die Vormerkung und die Eintragung des Pfandrechtes werden mit Be- 5. Löschung im
+Grundbuch
+willigung des Berechtigten oder auf Anordnung des Richters gelöscht.
 2
 Wer ein rechtlich schützenswertes Interesse geltend macht, kann die Löschung des Pfandrechtes verlangen. Weigert sich der Berechtigte, die Löschung ganz oder teilweise zu bewilligen, so hat er darüber innert 30 Tagen eine rekursfähige Verfügung zu erlassen.
-1
-
 Art.
 
 135 1)
@@ -2309,7 +2486,7 @@ Fahrnispfand
 
 Art. 136
 1
-I. VollziehungsDer Grosse Rat ist zuständig zum Erlass einer Verordnung über die Viehund Ausführungsverpfändung, 2) in der die Kreise und Beamten bezeichnet werden.
+Der Grosse Rat ist zuständig zum Erlass einer Verordnung über die Vieh- I. Vollziehungsund Ausführungsverpfändung, 2) in der die Kreise und Beamten bezeichnet werden.
 verordnung
 2
 Die Regierung ist zuständig zum Erlass einer Verordnung über die Ausübung des Pfandleihe- und Trödlergewerbes. 3)
@@ -2320,22 +2497,29 @@ Die Regierung ist zuständig zum Erlass einer Verordnung über die Ausübung des
 2) BR 219.400
 3) Noch nicht erlassen
 
-40
+01.01.2013
 
-1.07.2011
+43
+
+210.100
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 K.
+I. Grundbuchkreise
 
-210.100
+II. Grundbuchverwalter
+
+III. Aufsicht
+
+IV. Grundbuchbeschwerde
 
 Grundbuch
 
 Art. 137
 1
-Jede Gemeinde bildet einen Grundbuchkreis, doch können sich zwei I. Grundbuchoder mehrere Gemeinden mit Zustimmung der Regierung zur Bildung ei- kreise
-nes Grundbuchkreises zusammenschliessen.
+Jede Gemeinde bildet einen Grundbuchkreis, doch können sich zwei
+oder mehrere Gemeinden mit Zustimmung der Regierung zur Bildung eines Grundbuchkreises zusammenschliessen.
 2
 Die Regierung ist befugt, nach den Bedürfnissen der Grundbuchführung
 mehrere Gemeinden zu einem Grundbuchkreis zu vereinigen.
@@ -2343,22 +2527,23 @@ mehrere Gemeinden zu einem Grundbuchkreis zu vereinigen.
 Die Entscheide der Regierung gemäss den Absätzen 1 und 2 sind endgültig.
 Art. 138
 1
-Der Grundbuchverwalter und die erforderlichen Stellvertreter werden II. Grundbuchverdurch den Grundbuchkreis auf eine Amtsdauer von sechs Jahren gewählt. walter
+Der Grundbuchverwalter und die erforderlichen Stellvertreter werden
+durch den Grundbuchkreis auf eine Amtsdauer von sechs Jahren gewählt.
 2 2)
 Wählbar als Grundbuchverwalter sind nur Personen, welche im Besitze eines von der Regierung ausgestellten oder anerkannten
 Fähigkeitsausweises sind. In begründeten Fällen kann sie Ausnahmen
 bewilligen. Der Entscheid der Regierung ist endgültig.
 Art. 139 3)
 1
-Die Aufsicht über das Grundbuchwesen steht dem von der Regierung be- III. Aufsicht
-zeichneten Departement zu. 4)
+Die Aufsicht über das Grundbuchwesen steht dem von der Regierung bezeichneten Departement zu. 4)
 2
 Die Aufsichtsbehörde unterstellt die Geschäftsführung der Grundbuchämter einer regelmässigen Inspektion, trifft die geeigneten Massnahmen
 zur Verhinderung und Beseitigung von unzweckmässigen oder ordnungswidrigen Zuständen und ahndet Amtspflichtsverletzungen der Beamten
 und Angestellten des Grundbuchamtes.
 Art. 139a 5)
 1
-Gegen Verfügungen des Grundbuchverwalters und seine Amtsführung ist IV. Grundbuchdie Grundbuchbeschwerde gemäss Artikel 956 Absatz 2 ZGB 6) an die beschwerde
+Gegen Verfügungen des Grundbuchverwalters und seine Amtsführung ist
+die Grundbuchbeschwerde gemäss Artikel 956 Absatz 2 ZGB 6) an die
 Aufsichtsbehörde gegeben.
 1) Einfügung
 
@@ -2373,41 +2558,38 @@ und Soziales zuständig
 5) Einfügung gemäss Volksbeschluss vom 25. Juni 1995; B vom 15. November
 1994, 559; GRP 1994/95, 883
 6) SR 210
-1.07.2011
 
-41
+44
+
+01.01.2013
+
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 2 1)
 Der Entscheid der Aufsichtsbehörde kann mit Grundbuchbeschwerde
 innert 30 Tagen an das Kantonsgericht weitergezogen werden. Das Verfahren richtet sich nach der Zivilprozessordnung 2).
 
-V. Gebühren
-
-VI. Grundbuchanlage
-
-VII. Verantwortlichkeit
-
-VIII.
-Ausführungsbestimmungen
-
 Art. 140
-Die Regierung ist befugt, auf dem Verordnungswege die Gebühren für die
+Die Regierung ist befugt, auf dem Verordnungswege die Gebühren für die V. Gebühren
 Eintragungen in das Grundbuch und für die damit verbundenen Vermessungsarbeiten festzusetzen. 3) Die Grundbuchgebühren fallen dem Grundbuchkreis zu.
 Art. 141
-Die Grundbuchanlage erfolgt nach politischen Gemeinden, auch wenn
+1
+Die Grundbuchanlage erfolgt nach politischen Gemeinden, auch wenn VI. Grundbuchanlage
 der Grundbuchkreis mehrere Gemeinden umfasst.
 2 4)
 Die Regierung ist befugt anzuordnen, in welcher Reihenfolge und innert welcher Frist die einzelnen Gemeinden die Vermessung durchzuführen und das Grundbuch einzurichten haben. Entscheide der Regierung
 sind endgültig.
-1
-
 Art. 142
 Die zivilrechtliche Haftung richtet sich nach Artikel 955 Absätze 1 und 2. 5)
+
+VII. Verantwortlichkeit
+
 Art. 143
-Der Grosse Rat erlässt eine Vollziehungsverordnung über das Grundbuchwesen 6).
+Der Grosse Rat erlässt eine Vollziehungsverordnung über das Grundbuch- VIII.
+Ausführungswesen 6).
+bestimmungen
 
 5.
 
@@ -2433,10 +2615,13 @@ Januar 2011 in Kraft getreten
 8) Aufgehoben gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1.
 
 Januar 2011 in Kraft getreten
+01.01.2013
 
-42
+45
 
-1.07.2011
+210.100
+
+I. Familienfideikommisse
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
@@ -2456,12 +2641,9 @@ A.
 
 Personenrecht
 
-210.100
-
 Art. 149
 1
-I. FamilienfideiDas Familienfideikommiss erlischt:
-kommisse
+Das Familienfideikommiss erlischt:
 1. durch das Aussterben des berechtigten Stammes;
 2. durch Vertrag beziehungsweise Verzicht der Beteiligten;
 3. durch unverschuldeten Untergang der für das Fideikommiss angewiesenen Gegenstände;
@@ -2473,71 +2655,89 @@ fällt es, abweichende Bestimmungen der Stiftungsurkunde vorbehalten,
 den Intestaterben des Stifters nach den Grundsätzen der gesetzlichen Erbfolge anheim.
 
 B.
+I. Eheliches
+Güterrecht
+1. Güterrechtsregister
+
+2. Gütertrennung
+auf Antrag der
+Gläubiger
 
 Familienrecht
 
 Art. 150
-Das Güterrechtsregister wird beim Handelsregisteramt aufbewahrt. Es I. Eheliches
-führt die Verzeichnisse betreffend die Beibehaltung der Güterverbindung Güterrecht
-1. Güterrechtsgemäss Artikel 9e Absatz 1 SchlT und die Unterstellung unter das neue register
+Das Güterrechtsregister wird beim Handelsregisteramt aufbewahrt. Es
+führt die Verzeichnisse betreffend die Beibehaltung der Güterverbindung
+gemäss Artikel 9e Absatz 1 SchlT und die Unterstellung unter das neue
 Recht gemäss Artikel 10b Absatz 1 SchlT.
 Art. 151
-Die neuen Gläubiger eines Ehegatten, der nach Inkrafttreten des neuen 2. Gütertrennung
-Antrag der
-Eherechtes vom 5. Oktober 1984 unter dem Güterstand der Güterverbin- auf
-Gläubiger
-dung lebt, können beim Bezirksgerichtspräsidenten die Anordnung der
+Die neuen Gläubiger eines Ehegatten, der nach Inkrafttreten des neuen
+Eherechtes vom 5. Oktober 1984 unter dem Güterstand der Güterverbindung lebt, können beim Bezirksgerichtspräsidenten die Anordnung der
 Gütertrennung verlangen, wenn sie bei der gegen den Ehegatten durchgeführten Betreibung auf Pfändung zu Verlust gekommen sind (Art. 115 und
 149 SchKG).
 
 1) Aufgehoben gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1.
 
 Januar 2011 in Kraft getreten
-1.07.2011
 
-43
+46
 
-210.100
+01.01.2013
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
+210.100
+
 Art. 152
-3. Sicherstellung 1 Die Ehefrau, die nach Inkrafttreten des neuen Eherechtes vom 5. Oktodes eingebrachten ber 1984 unter dem Güterstand der Güterverbindung lebt, kann beim BeFrauengutes bei
-Güterverbindung zirksgerichtspräsidenten die Anordnung der Sicherstellung ihres eingebrachten Gutes verlangen, wenn der Ehemann eine solche verweigert.
+1
+Die Ehefrau, die nach Inkrafttreten des neuen Eherechtes vom 5. Okto- 3. Sicherstellung
+eingebrachten
+ber 1984 unter dem Güterstand der Güterverbindung lebt, kann beim Be- des
+Frauengutes bei
+zirksgerichtspräsidenten die Anordnung der Sicherstellung ihres einge- Güterverbindung
+brachten Gutes verlangen, wenn der Ehemann eine solche verweigert.
 2
 Es gelten die Bestimmungen über das Eheschutzverfahren.
-
-4. Aufhebung der
-fortgesetzten Gütergemeinschaft
-auf Begehren der
-Gläubiger
-
 Art. 153
-Lebt ein überlebender Ehegatte mit den gemeinsamen Kindern nach Inkrafttreten des neuen Eherechtes vom 5. Oktober 1984 unter einer fortgesetzten Gütergemeinschaft, können die Gläubiger, die bei der Betreibung
-auf Pfändung gegen den Ehegatten oder gegen eines der Kinder zu Verlust
+Lebt ein überlebender Ehegatte mit den gemeinsamen Kindern nach In- 4. Aufhebung der
+Gükrafttreten des neuen Eherechtes vom 5. Oktober 1984 unter einer fortge- fortgesetzten
+tergemeinschaft
+setzten Gütergemeinschaft, können die Gläubiger, die bei der Betreibung auf Begehren der
+auf Pfändung gegen den Ehegatten oder gegen eines der Kinder zu Verlust Gläubiger
 gekommen sind, beim Bezirksgerichtspräsidenten die Aufhebung der Gütergemeinschaft verlangen. Wird diese Aufhebung von den Gläubigern
 eines Kindes gefordert, können die übrigen Beteiligten verlangen, dass es
 ausscheide.
+Art. 153a 1)
+Die Berufsbeistandschaften können von der bisherigen Trägerschaft oder II. Berufseinem Regionalverband bis zwei Jahre nach Inkrafttreten der Einteilung beistandschaften
+des Kantons in Regionen betrieben werden.
 
 C.
-I. Gesetzliches
-Pfandrecht
-
-II. Grundbuchrecht
-1. Ergänzung
-bisheriger Einrichtungen
 
 Sachenrecht
 
 Art. 154
-Ein nach altem Recht entstandenes gesetzliches Pfandrecht geht unter,
-wenn es nach neuem Recht nicht mehr zulässig ist. Ist die öffentlich-rechtliche Forderung bei Inkrafttreten dieses Gesetzes fällig und ist das Pfandrecht auch nach neuem Recht zulässig, geht es unter, wenn es nicht innert
+Ein nach altem Recht entstandenes gesetzliches Pfandrecht geht unter, I. Gesetzliches
+wenn es nach neuem Recht nicht mehr zulässig ist. Ist die öffentlich-recht- Pfandrecht
+liche Forderung bei Inkrafttreten dieses Gesetzes fällig und ist das Pfandrecht auch nach neuem Recht zulässig, geht es unter, wenn es nicht innert
 den Fristen gemäss Artikel 132 dieses Gesetzes seit Inkrafttreten dieses
 Gesetzes in das Grundbuch eingetragen wird.
 Art. 155
-Gemeinden, welche bereits vom Kanton genehmigte und subventionierte
-Katastervermessungen mit Güterverzeichnis und Partienbuch besitzen, haben ihre Vermessung wie auch das Güterverzeichnis und Partienbuch so
-weit zu ergänzen und zu vervollständigen, als dies für die neue Grundbuchanlage erforderlich ist.
+Gemeinden, welche bereits vom Kanton genehmigte und subventionierte II. GrundbuchKatastervermessungen mit Güterverzeichnis und Partienbuch besitzen, ha- recht
+1. Ergänzung
+ben ihre Vermessung wie auch das Güterverzeichnis und Partienbuch so bisheriger Einweit zu ergänzen und zu vervollständigen, als dies für die neue Grund- richtungen
+buchanlage erforderlich ist.
+
+1) Einfügung gemäss GRB vom 7. Dezember 2011, B vom 20. September 2011,
+
+1009; GRP 2011/2012, 463; mit RB vom 11. Dezember 2012 auf den 1. Januar
+2013 in Kraft gesetzt.
+01.01.2013
+
+47
+
+210.100
+
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 2. Erstellung von
 Liegenschaftsund Servitutenverzeichnissen
@@ -2553,18 +2753,14 @@ Art. 46 SchlT
 Art. 157
 In Gemeinden, deren bisherige Formvorschriften mit oder ohne Ergänzung durch den Bundesrat im Sinne von Artikel 46 SchlT als genügend erklärt werden, kommt diesen Formen volle Grundbuchwirkung zu.
 
-44
+b) gemäss
+Art. 48 SchlT
 
-1.07.2011
-
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-
-210.100
+4. Ausführungsbestimmungen
 
 Art. 158
-Solange in einer Gemeinde weder das Grundbuch gemäss Artikel 155 b) gemäss
-oder 156 dieses Gesetzes eingerichtet noch ein Ersatz im Sinne des Arti- Art. 48 SchlT
-kels 157 dieses Gesetzes geschaffen ist, kommt ihren Liegenschafts- und
+Solange in einer Gemeinde weder das Grundbuch gemäss Artikel 155
+oder 156 dieses Gesetzes eingerichtet noch ein Ersatz im Sinne des Artikels 157 dieses Gesetzes geschaffen ist, kommt ihren Liegenschafts- und
 Servitutenregistern oder Kauf- und Pfandprotokollen Grundbuchwirkung
 zu, jedoch nicht zugunsten des gutgläubigen Dritten (Art. 48 Abs. 3
 SchlT).
@@ -2572,16 +2768,16 @@ Art. 159
 Die Regierung erlässt die notwendigen Ausführungsbestimmungen.
 
 D.
+I. Anwendbares
+Recht
 
-4. Ausführungsbestimmungen
+48
 
 Verfahrensrecht
 
 Art. 160
 1
-Die Bestimmungen dieses Gesetzes finden auch auf Verfahren Anwen- I. Anwendbares
-Recht
-dung, die im Zeitpunkt des Inkrafttretens rechtshängig sind.
+Die Bestimmungen dieses Gesetzes finden auch auf Verfahren Anwendung, die im Zeitpunkt des Inkrafttretens rechtshängig sind.
 2
 Dabei gelten folgende Ausnahmen und Einschränkungen:
 1. die Zuständigkeit der Instanz, bei welcher ein Verfahren im Zeitpunkt
@@ -2590,7 +2786,13 @@ Recht;
 2. für alle nach Inkrafttreten mitgeteilten Entscheide beurteilt sich die
 Zulässigkeit eines Rechtsmittels nach neuem Recht.
 
+01.01.2013
+
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+
 E.
+
+210.100
 
 Erbrecht 1)
 
@@ -2607,157 +2809,45 @@ bleibt der Kreis für die Aufbewahrung zuständig.
 Ist die Person verstorben, sorgt der Kreispräsident für die Weiterleitung
 der letztwilligen Verfügung oder des Erbvertrages an den für die Eröffnung zuständigen Richter.
 
+2.
+
+SCHLUSSBESTIMMUNGEN
+
+Art. 161
+Nach der Annahme dieses Gesetzes durch das Volk bestimmt die Regie- I. Inkraftsetzung
+rung das Datum der Inkraftsetzung. 3)
+Art. 162
+1
+Auf diesen Zeitpunkt sind diesem Gesetz widersprechende Erlasse, ins- II. Aufhebung
+bisherigen Rechts
+besondere das EGzZGB vom 5. März 1944 4), aufgehoben.
+2
+Verweisen geltende Erlasse auf Bestimmungen, welche durch dieses Gesetz aufgehoben werden, finden die entsprechenden Bestimmungen dieses
+Gesetzes oder der mit ihm erlassenen Verordnungen Anwendung.
+Art. 163 5)
+1
+III. Änderung von
+Die Änderung von Gesetzen wird im Anhang 6) geregelt.
+Erlassen
+2
+Soweit grossrätliche Verordnungen, die den Vorgaben von Artikel 32
+Absatz 1 Kantonsverfassung nicht entsprechen, nicht im Einklang mit der
+Teilrevision des Schweizerischen Zivilgesetzbuches vom 19. Dezember
+2008 (Erwachsenenschutz, Personenrecht, Kindesrecht) stehen, kann der
+Grosse Rat sie durch Verordnung anpassen.
 1) Einfügung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1.
 
 Januar 2011 in Kraft getreten
 2) Einfügung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1.
 
 Januar 2011 in Kraft getreten
-1.07.2011
+3) Mit RB vom 27. Juni 1994 auf den 1. Oktober 1994 in Kraft gesetzt
+4) aRB 222; Änderungen (AGS) gemäss Sachwortregister BR
+5) Fassung gemäss GRB vom 7. Dezember 2011, B vom 20. September 2011,
 
-45
+1009; GRP 2011/2012, 463; mit RB vom 11. Dezember 2012 auf den 1. Januar
+2013 in Kraft gesetzt.
+6) Der Anhang ist nicht im BR enthalten, siehe KA 2011, S. 4295 ff.
+01.01.2013
 
-210.100
-
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-
-2.
-I. Inkraftsetzung
-
-II. Aufhebung
-bisherigen Rechts
-
-III. Änderung von
-Erlassen
-
-SCHLUSSBESTIMMUNGEN
-
-Art. 161
-Nach der Annahme dieses Gesetzes durch das Volk bestimmt die Regierung das Datum der Inkraftsetzung. 1)
-Art. 162
-1
-Auf diesen Zeitpunkt sind diesem Gesetz widersprechende Erlasse, insbesondere das EGzZGB vom 5. März 1944 2), aufgehoben.
-2
-Verweisen geltende Erlasse auf Bestimmungen, welche durch dieses Gesetz aufgehoben werden, finden die entsprechenden Bestimmungen dieses
-Gesetzes oder der mit ihm erlassenen Verordnungen Anwendung.
-Art. 163
-Die nachstehenden Gesetze werden dem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch angepasst und wie folgt abgeändert:
-1. ... 3)
-2. Zivilprozessordnung des Kantons Graubünden vom 1. Dezember
-1985 4) (ZPO)
-Art. 139
-Titel: IV. Verfahren bei freiwilliger Gerichtsbarkeit.
-Satz 2 gestrichen.
-3. Steuergesetz des Kantons Graubünden vom 8. Juni 1986 5)
-Art. 160 Abs. 1
-Für die Steuern auf dem Wertzuwachs von Grundstücken besteht
-ein gesetzliches Pfandrecht gemäss Artikel 130 ff. EGzZGB.
-Art. 160 Abs. 2
-Der Käufer kann von der Steuerverwaltung Auskunft über die
-anfallenden Steuern und vom Verkäufer hiefür Sicherstellung
-verlangen. Kommt der Verkäufer dieser Aufforderung nicht
-nach, kann der Käufer die mutmassliche Steuer aus dem Kaufpreis sicherstellen.
-Art. 160 Abs. 3
-Die Parteien sind nach den Bestimmungen der Vollziehungsverordnung auf das Pfandrecht aufmerksam zu machen.
-Art. 160 Abs. 4 sowie Art. 161 und 162 aufgehoben.
-
-1) Mit RB vom 27. Juni 1994 auf den 1. Oktober 1994 in Kraft gesetzt
-2) aRB 222; Änderungen (AGS) gemäss Sachwortregister BR
-3) Aufgehoben gemäss Art. 17, Ziff. 1 des Gesetzes über die Staatshaftung, BR
-
-170.050; am 1. Mai 2007 in Kraft getreten.
-4) BR 320.000
-5) BR 720.000
-
-46
-
-1.07.2011
-
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-4.
-
-5.
-
-6.
-
-7.
-
-8.
-
-9.
-
-210.100
-
-Raumplanungsgesetz des Kantons Graubünden in der Fassung vom 6.
-Dezember 1987 1)
-Art. 60 Abs. 3
-Für die Kosten der Ersatzmassnahmen steht der Gemeinde und
-dem Kanton ein gesetzliches Pfandrecht gemäss Artikel 130 ff.
-EGzZGB gegenüber dem Grundeigentümer zu.
-Perimetergesetz des Kantons Graubünden vom 28. September 1980 2)
-Art. 8 Abs. 1
-Für die Beiträge besteht ein gesetzliches, allen anderen Pfandrechten vorgehendes Pfandrecht gemäss Artikel 130 ff.
-EGzZGB.
-Art. 9
-Verfügungen gemäss Artikel 7 Absatz 3 können innert 20 Tagen
-mit Rekurs beim Verwaltungsgericht angefochten werden.
-Gesetz über die Gebäudeversicherung im Kanton Graubünden vom
-12. April 1970 3)
-Art. 23
-Für die Prämien besteht am versicherten Gebäude ein gesetzliches, allen anderen Pfandrechten vorgehendes Pfandrecht gemäss Artikel 130 ff. EGzZGB.
-Gesetz über die Vergütung nicht versicherbarer Elementarschäden
-(GVE) vom 23. September 1984 4)
-Art. 21
-gestrichen.
-Einführungsgesetz zum Bundesgesetz vom 12. Juni 1951 über die
-Einführung des bäuerlichen Grundbesitzes 5)
-Art. 17
-aufgehoben.
-6)In den folgenden Bestimmungen wird der Ausdruck «Gewalt»
-durch den Ausdruck «Sorge» ersetzt:
-a) Art. 13 Abs. 1 und 2, Art. 32 Abs. 1 Gesetz über Erwerb und
-Verlust des Kantons- und Gemeindebürgerrechtes 7);
-b) Art. 56 Abs. 1 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 8);
-
-1) BR 801.100
-2) BR 803.200
-3) BR 830.100
-4) BR 835.100
-5) BR 910.100
-6) Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 3
-7) BR 130.100
-8) BR 210.100
-
-1.07.2011
-
-47
-
-210.100
-
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-Art. 24 Ziff. 2 Zivilprozessordnung des Kantons Graubünden 1);
-Art. 35 Abs. 3 Gesetz über die Strafrechtspflege 2);
-Art. 17 Abs. 1 Gesetz für die Volksschule des Kantons Graubünden 3)
-4)
-10. Steuergesetz des Kantons Graubünden vom 8. Juni 1986
-Art. 123 Abs. 3
-Der Gemeindevorstand oder die von ihm bestimmte Amtsstelle
-am letzten Wohnsitz einer Person bringt die ihr mitgeteilten
-Todesfälle unverzüglich der kantonalen Steuerverwaltung zur
-Kenntnis.
-c)
-d)
-e)
-
-1) BR 320.000
-2) BR 350.000
-3) BR 421.000
-4) Einfügung gemäss GRB vom 20. Oktober 2004, B vom 29. Juni 2004, 1027;
-
-GRP 2004/2005, 606; Die Referendumsfrist ist am 26. Januar 2005 unbenutzt
-abgelaufen. Mit RB vom 1. Februar 2005 rückwirkend auf den 1. Januar 2005
-in Kraft gesetzt.
-
-48
-
-1.07.2011
+49
