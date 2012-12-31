@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/1412/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/1847/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Regierungsrates und der kantonalen Verwaltu
 
 (Organisationsgesetz)
 
-Vom 26.03.1985 (Stand 01.01.2012)
+Vom 26.03.1985 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -103,7 +103,7 @@ beschliesst:
 
 ###### § 7 \* Verhältnis zum Grossen Rat und zu den Gerichten
 
-<sup>1</sup> Der Regierungsrat spricht die administrative Zusammenarbeit mit dem Büro des Grossen Rates und dem Leitungsorgan der Gerichte ab.
+<sup>1</sup> Der Regierungsrat spricht die administrative Zusammenarbeit mit dem Büro des Grossen Rates und der Justizleitung ab. \*
 
 ###### § 8 Selbstständige Staatsanstalten
 
@@ -305,29 +305,19 @@ beschliesst:
 
 <sup>2</sup> Die Zuteilung der Gemeinden zu Kreisen erfolgt nach Anhörung der betroffenen Gemeinden durch Dekret. \*
 
-###### § 38 Bezirksverwaltung
+###### § 38 Grundbuchämter und Nachführungsgeometerinnen und Nachführungsgeometer \*
 
 <sup>1</sup> Der Grosse Rat legt die Anzahl der Grundbuchämter fest. \*
 
-<sup>2</sup> Die Bezirksverwaltungsstellen erfüllen die ihnen durch die Rechtsetzung übertragenen Aufgaben.
+<sup>2</sup> … \*
 
-###### § 39 Organisation der Bezirksverwaltungsstellen
+###### § 39 \* …
 
-<sup>1</sup> Jeder Bezirk hat einen Bezirksamtmann, der das Bezirksamt führt, und einen Stellvertreter.
-
-<sup>2</sup> Der Bezirksamtmann sorgt als Vertreter des Regierungsrates insbesondere für die Wahrung der öffentlichen Ordnung und Sicherheit. Er kann dafür die Kantonspolizei in Anspruch nehmen und bei den zuständigen Gemeindebehörden Gemeindepolizei anfordern.
-
-<sup>3</sup> Im Übrigen regelt der Regierungsrat die Organisation der Bezirksverwaltungsstellen.
-
-###### § 40 Sitz der Bezirksverwaltungsstellen
-
-<sup>1</sup> Das Bezirksamt hat seinen Sitz am Bezirkshauptort.
-
-<sup>2</sup> Der Regierungsrat kann die übrigen Bezirksverwaltungsstellen an andere Orte verlegen.
+###### § 40 \* …
 
 ###### § 40a \* Stellvertretung Bezirksämter
 
-<sup>1</sup> Die Bezirksamtmänner sowie ihre Stellvertreterinnen und Stellvertreter können sich bei der Erfüllung ihrer Aufgaben bezirksübergreifend vertreten.
+<sup>1</sup> Die Bezirksamtmänner sowie ihre Stellvertreterinnen und Stellvertreter können sich bei der Erfüllung ihrer Aufgaben bezirksübergreifend vertreten[^4]. \*
 
 # 5. Zusammenarbeit in der Verwaltung
 
@@ -353,7 +343,7 @@ beschliesst:
 
 ###### § 44 Verwaltungsrechtspflegegesetz
 
-<sup>1</sup> Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968[^4] wird wie folgt ergänzt:
+<sup>1</sup> Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968[^5] wird wie folgt ergänzt:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -365,13 +355,13 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854[^5] ist aufgehoben.
+<sup>2</sup> Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854[^6] ist aufgehoben.
 
-<sup>3</sup> Das Dekret über die Zugehörigkeit eines Mitgliedes des Regierungsrates zur Bundesversammlung vom 25. Februar 1969[^6] ist aufgehoben.
+<sup>3</sup> Das Dekret über die Zugehörigkeit eines Mitgliedes des Regierungsrates zur Bundesversammlung vom 25. Februar 1969[^7] ist aufgehoben.
 
-<sup>4</sup> Die Bestimmungen des Dekretes über die Organisation und Geschäftsführung des Regierungsrates und seiner Departemente vom 17. März 1969[^7] sind mit Ausnahme von § 23[^8] aufgehoben.
+<sup>4</sup> Die Bestimmungen des Dekretes über die Organisation und Geschäftsführung des Regierungsrates und seiner Departemente vom 17. März 1969[^8] sind mit Ausnahme von § 23[^9] aufgehoben.
 
-<sup>5</sup> Die Verordnung über die Finanzverwaltung der Landeskirchen und der Kirchgemeinden vom 9. Januar 1929[^9] ist aufgehoben.
+<sup>5</sup> Die Verordnung über die Finanzverwaltung der Landeskirchen und der Kirchgemeinden vom 9. Januar 1929[^10] ist aufgehoben.
 
 ###### § 47 \* …
 
@@ -387,7 +377,7 @@ i.V. Salm
 
 *Angenommen in der Volksabstimmung vom 22. September 1985.*
 
-*Inkrafttreten: 1. Januar 1986*[^10]
+*Inkrafttreten: 1. Januar 1986*[^11]
 
 Bd. 11 S. 565
 
@@ -418,7 +408,12 @@ Bd. 11 S. 565
 | 24.10.2006 | 01.07.2008 | § 12 | totalrevidiert | 2008 S. 66 |
 | 24.10.2006 | 01.07.2008 | § 13 Abs. 4 | geändert | 2008 S. 66 |
 | 04.12.2007 | 01.01.2009 | § 23 Abs. 3 | eingefügt | 2008 S. 355 |
+| 16.03.2010 | 01.01.2013 | § 38 | Titel geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2013 | § 38 Abs. 2 | aufgehoben | 2010/5-03 |
+| 16.03.2010 | 01.01.2013 | § 39 | aufgehoben | 2010/5-03 |
+| 16.03.2010 | 01.01.2013 | § 40 | aufgehoben | 2010/5-03 |
 | 16.03.2010 | 01.01.2011 | § 40a | eingefügt | 2010/5-03 |
+| 16.03.2010 | 01.01.2013 | § 40a Abs. 1 | geändert | 2010/5-03 |
 | 21.09.2010 | 01.07.2011 | § 36 Abs. 1 | aufgehoben | 2011/3-04 |
 | 21.09.2010 | 01.07.2011 | § 36 Abs. 2, Tabelle, "Zurzach" / "Gemeinde" | geändert | 2011/3-04 |
 | 21.09.2010 | 01.07.2011 | § 37 Abs. 1 | aufgehoben | 2011/3-04 |
@@ -427,6 +422,7 @@ Bd. 11 S. 565
 | 03.05.2011 | 01.01.2012 | § 34 Abs. 4 | eingefügt | 2011/6-05 |
 | 24.05.2011 | 01.01.2012 | § 38 Abs. 1 | geändert | 2011/6-08 |
 | 07.06.2011 | 01.01.2012 | § 2a | eingefügt | 2011/6-11 |
+| 06.12.2011 | 01.01.2013 | § 7 Abs. 1 | geändert | 2012/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -441,6 +437,7 @@ Bd. 11 S. 565
 | § 5c | 26.02.2002 | 01.01.2003 | eingefügt | 2002 S. 351 |
 | § 5d | 19.09.2006 | 01.01.2008 | eingefügt | 2007 S. 174 |
 | § 7 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 226 |
+| § 7 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 9 | 16.09.1997 | 01.01.1998 | totalrevidiert | 1997 S. 346 |
 | § 11 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 226 |
 | § 12 | 24.10.2006 | 01.07.2008 | totalrevidiert | 2008 S. 66 |
@@ -459,19 +456,25 @@ Bd. 11 S. 565
 | § 36 Abs. 2, Tabelle, "Zurzach" / "Gemeinde" | 21.09.2010 | 01.07.2011 | geändert | 2011/3-04 |
 | § 37 Abs. 1 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-04 |
 | § 37 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-04 |
+| § 38 | 16.03.2010 | 01.01.2013 | Titel geändert | 2010/5-03 |
 | § 38 Abs. 1 | 09.03.1999 | 01.08.1999 | geändert | 1999 S. 115 |
 | § 38 Abs. 1 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-08 |
+| § 38 Abs. 2 | 16.03.2010 | 01.01.2013 | aufgehoben | 2010/5-03 |
+| § 39 | 16.03.2010 | 01.01.2013 | aufgehoben | 2010/5-03 |
+| § 40 | 16.03.2010 | 01.01.2013 | aufgehoben | 2010/5-03 |
 | § 40a | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-03 |
+| § 40a Abs. 1 | 16.03.2010 | 01.01.2013 | geändert | 2010/5-03 |
 | § 46 Abs. 1 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-04 |
 | § 47 | 26.02.2002 | 01.01.2003 | aufgehoben | 2002 S. 351 |
 
 [^1]: Submissionsdekret (SubmD) vom 26. November 1996 (SAR 150.910)
 [^2]: SAR 150.700
 [^3]: SAR 271.200
-[^4]: AGS Bd. 7 S. 199
-[^5]: AGS Bd. 1 S. 121
-[^6]: AGS Bd. 7 S. 171
-[^7]: AGS Bd. 7 S. 229, 795
-[^8]: § 23 wurde gemäss § 50 lit. c des Dekrets über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsdekret, FHD) vom 19. März 1991, in Kraft seit 1. September 1993, aufgehoben. (AGS Bd. 14 S. 421)
-[^9]: AGS Bd. 2 S. 407
-[^10]: RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
+[^4]: Materiell überholt aufgrund der mit § 102 der Verfassung des Kantons Aargau (Fassung vom 16. März 2010) aufgehobenen Bezirksämter.
+[^5]: AGS Bd. 7 S. 199
+[^6]: AGS Bd. 1 S. 121
+[^7]: AGS Bd. 7 S. 171
+[^8]: AGS Bd. 7 S. 229, 795
+[^9]: § 23 wurde gemäss § 50 lit. c des Dekrets über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsdekret, FHD) vom 19. März 1991, in Kraft seit 1. September 1993, aufgehoben. (AGS Bd. 14 S. 421)
+[^10]: AGS Bd. 2 S. 407
+[^11]: RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
