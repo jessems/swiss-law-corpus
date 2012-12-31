@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "273.4"
 title: "Gesetz über das kantonale Gefängnis"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/68561/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/68563/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13375"
 format: "pdf"
 ---
@@ -172,7 +172,6 @@ Art. 10
 Strafgefangene
 
 1 Zur Aufnahme von Strafgefangenen bedarf es eines rechtskräftigen Urteils oder der Anordnung des vorzeitigen
-
 Strafantrittes nach Art. 236 der Schweizerischen Strafprozessordnung (StPO 11 ). 10
 2 Die Gefängnisverwaltung erstattet der Strafvollzugsbehörde auf Verlangen Bericht über das Verhalten von
 Strafgefangenen und bescheinigt ihr die von den Strafgefangenen verbüsste Zeit.
@@ -394,8 +393,9 @@ Art. 29
 
 2. Im Besonderen
 
-1 Die Gefängnisverwaltung kann den freien Briefverkehr mit Geistlichen, Ärztinnen oder Ärzten, Rechtsanwältinnen
-oder Rechtsanwälten, Urkundspersonen, Vormündern sowie Personen mit vergleichbaren Aufgaben gestatten.
+1 Die Gefängnisverwaltung kann den freien Briefverkehr mit Geistlichen, Ärztinnen oder Ärzten, Anwältinnen oder
+Anwälten, Urkundspersonen, Beiständinnen und Beiständen, Vormundinnen und Vormündern sowie Personen mit
+vergleichbaren Aufgaben gestatten. 12
 2 Der Briefverkehr mit der Strafverteidigung und den Aufsichtsbehörden darf nicht kontrolliert werden. Art. 235 StPO
 
 11 bleibt vorbehalten. 10
@@ -454,9 +454,9 @@ Art. 36
 
 b) Im Besonderen
 
-1 Die Gefängnisverwaltung kann Geistlichen, Ärztinnen oder Ärzten, Rechtsanwältinnen oder Rechtsanwälten,
-Urkundspersonen, Vormündern sowie Personen mit vergleichbaren Aufgaben innerhalb der Anstaltsordnung den freien
-Verkehr mit den Eingewiesenen gestatten.
+1 Die Gefängnisverwaltung kann Geistlichen, Ärztinnen oder Ärzten, Anwältinnen oder Anwälten, Urkundspersonen,
+Beiständinnen und Beiständen, Vormundinnen und Vormündern sowie Personen mit vergleichbaren Aufgaben innerhalb
+der Anstaltsordnung den freien Verkehr mit den Eingewiesenen gestatten. 12
 2 Der Kontakt mit der Strafverteidigung ist zu gestatten. Ihre Besuche dürfen beaufsichtigt, die Gespräche aber nicht
 mitgehört werden. Eine inhaltliche Überprüfung der Korrespondenz und anwaltlicher Schriftstücke ist nicht gestattet. Der
 anwaltliche Kontakt kann bei Missbrauch von der Gefängnisverwaltung beziehungsweise der Verfahrensleitung
@@ -593,7 +593,7 @@ Schriftstücken und Bargeld unter Umgehung der Kontrolle;
 
 11.
 
-Anstiftung oder Gehilfenschaft zu Disziplinartatbeständen anderer Eingewiesener gemäss Ziff. 1 – 10.
+Anstiftung oder Gehilfenschaft zu Disziplinartatbeständen anderer Eingewiesener gemäss Ziff. 1–10.
 
 2 Für Anstiftung und Gehilfenschaft finden die Vorschriften des Allgemeinen Teils des Schweizerischen
 
@@ -646,7 +646,6 @@ Art. 47
 
 1 Disziplinarsanktionen können, wenn es das bisherige Verhalten der eingewiesenen Person rechtfertigt, unter
 Ansetzung einer Probezeit von einem bis drei Monaten bedingt ausgesprochen werden.
-
 2 Bewähren sich Eingewiesene während der Probezeit nicht und begehen sie neue Disziplinarverstösse, ist die bedingt
 verhängte Disziplinarsanktion zu vollziehen.
 
@@ -729,6 +728,7 @@ Inkrafttreten
 2 Es tritt auf den 1. Januar 2007 in Kraft.
 
 Endnoten
+
 1
 
 A 2006, 1745, A 2007, 5
@@ -772,3 +772,7 @@ Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft
 11
 
 SR 312.0
+
+12
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
