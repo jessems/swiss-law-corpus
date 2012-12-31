@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "511.11"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2012-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/511.11/versions/3974/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/511.11/versions/4076/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15502"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Kantonspolizei
 
-Vom 23.09.1990 (Stand 01.07.2012)
+Vom 23.09.1990 (Stand 01.01.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -241,7 +241,7 @@ beschliesst:
 
 <sup>2</sup> Der in Gewahrsam genommenen Person ist der Grund des Gewahrsams anzugeben. Nach Wegfall dieses Grundes, spätestens nach 24 Stunden, ist die Person zu entlassen oder der erforderlichen Obhut zuzuführen. Ist bei Fremdgefährdung (Abs. 1 lit. a) anzunehmen, dass der Gewahrsam für die Sicherheit Dritter länger als 24 Stunden notwendig ist, beantragt die Polizei dem Haftrichter spätestens innert 24 Stunden nach dem Freiheitsentzug die Verlängerung des Gewahrsams.\*
 
-<sup>3</sup> Der Haftrichter entscheidet so bald als möglich, spätestens innert 72 Stunden nach dem Freiheitsentzug in sinngemässer Anwendung von Artikel 225 und 226 der Schweizerischen Strafprozessordnung über den Antrag auf Verlängerung des Gewahrsams. Er kann den Gewahrsam auf längstens zehn Tage verlängern. Die Polizei entlässt die Person nach Wegfall der Gefährdung oder mit dem Ablauf der vom Haftrichter angesetzten Dauer. Vorbehalten bleiben vormundschaftliche Massnahmen.\*
+<sup>3</sup> Der Haftrichter entscheidet so bald als möglich, spätestens innert 72 Stunden nach dem Freiheitsentzug in sinngemässer Anwendung von Artikel 225 und 226 der Schweizerischen Strafprozessordnung[^5] über den Antrag auf Verlängerung des Gewahrsams. Er kann den Gewahrsam auf längstens zehn Tage verlängern. Die Polizei entlässt die Person nach Wegfall der Gefährdung oder mit dem Ablauf der vom Haftrichter angesetzten Dauer. Vorbehalten bleiben Massnahmen des Kindes- und Erwachsenenschutzrechts.\*
 
 <sup>4</sup> Für die Benachrichtigung der Angehörigen der in Gewahrsam genommenen Person sowie der Sozialbehörden ist Artikel 214 der Schweizerischen Strafprozessordnung sinngemäss anzuwenden.\*
 
@@ -263,9 +263,9 @@ beschliesst:
 
 <sup>3</sup> Fesselungen im Rahmen von Verfahrenshandlungen von Strafbehörden erfolgen in Absprache mit der zuständigen Verfahrensleitung.
 
-###### § 32 2. Zuführung Unmündiger und Entmündigter
+###### § 32 Zuführung Minderjähriger und Personen unter umfassender Beistandschaft\*
 
-<sup>1</sup> Die Kantonspolizei führt Unmündige oder Entmündigte, die sich der elterlichen oder der behördlichen Aufsicht entziehen, oder von einem ihnen zugewiesenen Pflegeplatz entweichen, auf Begehren Berechtigter dem Inhaber der elterlichen Gewalt oder der zuständigen Behörde zu.
+<sup>1</sup> Die Kantonspolizei führt Minderjährige oder Personen unter umfassender Beistandschaft auf Begehren berechtigter Personen dem Inhaber der elterlichen Sorge oder der zuständigen Behörde zu, wenn sie sich der elterlichen oder der behördlichen Aufsicht entziehen oder von einem ihnen zugewiesenen Pflegeplatz entweichen.\*
 
 ###### § 33 3. Erkennungsdienstliche Behandlung
 
@@ -322,7 +322,7 @@ beschliesst:
 
 ###### § 36<sup>bis</sup>\* Überwachung des Fernmeldeverkehrs
 
-<sup>1</sup> Die Kantonspolizei ist zur Anordnung der Überwachung des Fernmeldeverkehrs im Rahmen der Suche und Rettung vermisster Personen gemäss der Bundesgesetzgebung[^5] zuständig.
+<sup>1</sup> Die Kantonspolizei ist zur Anordnung der Überwachung des Fernmeldeverkehrs im Rahmen der Suche und Rettung vermisster Personen gemäss der Bundesgesetzgebung[^6] zuständig.
 
 ###### § 37 7. Wegweisung und Fernhaltung
 
@@ -364,7 +364,7 @@ beschliesst:
 - c) dass sie den Zivilrichter anrufen können;
 - d) dass sie Strafantrag stellen können.
 
-<sup>4</sup> Die Kantonspolizei kann Wegweisung und Rückkehrverbot der Vormundschaftsbehörde des Wohnorts und des Aufenthaltsortes der weggewiesenen Person melden. Die Vormundschaftsbehörde prüft vormundschaftliche Massnahmen.
+<sup>4</sup> Die Kantonspolizei meldet Wegweisung und Rückkehrverbot der Kindes- und Erwachsenenschutzbehörde am Wohnort und am Aufenthaltsort der weggewiesenen Person. Die Kindes- und Erwachsenenschutzbehörde prüft die nötigen Massnahmen.\*
 
 ###### § 37<sup>quater</sup>\* c) Vollzug
 
@@ -442,7 +442,7 @@ beschliesst:
 
 ###### § 45 Bewilligungspflicht
 
-<sup>1</sup> Die gewerbsmässige Ausübung folgender Tätigkeiten bedarf einer Bewilligung des Departementes des Innern[^6]:
+<sup>1</sup> Die gewerbsmässige Ausübung folgender Tätigkeiten bedarf einer Bewilligung des Departementes des Innern[^7]:
 
 - a) der Schutz und die Überwachung von Personen;
 - b) die Bewachung von Grundstücken, Gebäuden, gefährlichen Gütern, Werttransporten und dergleichen;
@@ -494,7 +494,7 @@ beschliesst:
 
 ###### § 52 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Kantonspolizei vom 26. März 1961[^7] ist aufgehoben.
+<sup>1</sup> Das Gesetz über die Kantonspolizei vom 26. März 1961[^8] ist aufgehoben.
 
 ###### § 53 Inkrafttreten
 
@@ -555,6 +555,10 @@ GS 91, 746
 | 10.03.2010 | 01.01.2011 | § 35 Abs. 2 | geändert | - |
 | 10.03.2010 | 01.01.2011 | § 40 Abs. 2 | eingefügt | - |
 | 10.03.2010 | 01.01.2011 | § 49 | totalrevidiert | - |
+| 25.01.2012 | 01.01.2013 | § 31 Abs. 3 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 32 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 32 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 37<sup>ter</sup> Abs. 4 | geändert | GS 2012, 8 |
 | 11.03.2012 | 01.07.2012 | § 29 Abs. 1<sup>bis</sup> | eingefügt | GS 2012, 16 |
 | 11.03.2012 | 01.07.2012 | § 29 Abs. 2 | geändert | GS 2012, 16 |
 
@@ -588,9 +592,12 @@ GS 91, 746
 | § 31 Abs. 1, d) | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 31 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 31 Abs. 3 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 31 Abs. 3 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 31 Abs. 4 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 31<sup>bis</sup> | 15.05.2007 | 01.10.2007 | eingefügt | - |
 | § 31<sup>ter</sup> | 15.05.2007 | 01.10.2007 | eingefügt | - |
+| § 32 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 32 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 33 Abs. 1<sup>bis</sup> | 10.03.2010 | 01.01.2011 | eingefügt | - |
 | § 33 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 33<sup>bis</sup> | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
@@ -603,6 +610,7 @@ GS 91, 746
 | § 37 Abs. 3 | 15.05.2007 | 01.10.2007 | eingefügt | - |
 | § 37<sup>bis</sup> | 15.05.2007 | 01.10.2007 | Sachüberschrift geändert | - |
 | § 37<sup>ter</sup> | 05.11.2003 | 01.08.2005 | eingefügt | - |
+| § 37<sup>ter</sup> Abs. 4 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 37<sup>quater</sup> | 05.11.2003 | 01.08.2005 | eingefügt | - |
 | § 37<sup>quinquies</sup> | 05.11.2003 | 01.08.2005 | eingefügt | - |
 | § 37<sup>sexies</sup> | 05.11.2003 | 01.08.2005 | eingefügt | - |
@@ -614,6 +622,7 @@ GS 91, 746
 [^2]: SR 312.0.
 [^3]: BGS 511.513.
 [^4]: BGS 321.3.
-[^5]: Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 2000 (BÜPF; SR 780.1).
-[^6]: Im ganzen Erlass infolge der Departementszusammenlegung von 1995 anderes Departement.
-[^7]: GS 82, 52.
+[^5]: SR 272.
+[^6]: Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 2000 (BÜPF; SR 780.1).
+[^7]: Im ganzen Erlass infolge der Departementszusammenlegung von 1995 anderes Departement.
+[^8]: GS 82, 52.
