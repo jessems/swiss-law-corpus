@@ -4,8 +4,8 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Ordinanza del 7 agosto 1990 che istituisce misure economiche nei confronti della Repubblica dell'Iraq"
 lang: "it"
-version: "2012-05-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20120514/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20120514-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Repubblica dell’Iraq1
 
 946.206
 
-del 7 agosto 1990 (Stato 14 maggio 2012)
+del 7 agosto 1990 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -49,7 +49,7 @@ provato che esso si trovava nella Repubblica dell’Iraq dopo il 2 agosto 1990.
 
 RU 1990 1316
 1
-Nuovo tit. giusta il n. I dell’O dell’11 mar. 1991, in vigore dal 12 mar. 2091
+Nuovo testo giusta il n. I dell’O dell’11 mar. 1991, in vigore dal 12 mar. 2091
 (RU 1991 784).
 2
 RS 946.231
@@ -100,27 +100,28 @@ persone di cui alla lettera b o gestiti da persone che agiscono in nome o second
 
 2 Le persone fisiche, imprese o enti interessati dalle misure menzionate nel capo-
 
-verso 1 sono elencati nell’allegato. Il Dipartimento federale dell’economia allestisce
-l’allegato in base alle direttive dell’Organizzazione delle Nazioni Unite.12
+verso 1 sono elencati nell’allegato. Il Dipartimento federale dell’economia, della
+formazione e della ricerca12 allestisce l’allegato in base alle direttive
+dell’Organizzazione delle Nazioni Unite.13
 3 D’intesa con gli uffici competenti del Dipartimento federale degli affari esteri e del
 
-Dipartimento delle finanze, il Segretariato di Stato dell’economia (Seco) può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati nonché la liberazione delle risorse economiche bloccate se servono a
-tutelare interessi svizzeri o a prevenire casi di rigore.13
-Art. 2a14
+Dipartimento delle finanze, il Segretariato di Stato dell’economia (SECO) può
+eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati nonché la liberazione delle risorse economiche bloccate se servono
+a tutelare interessi svizzeri o a prevenire casi di rigore.14
+Art. 2a15
 
-Dichiarazioni obbligatorie15
+Dichiarazioni obbligatorie16
 
 1 Le persone e le istituzioni che detengono o amministrano averi presumibilmente
 
 rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1
-devono dichiararli senza indugio al Seco.16
-1bis Le persone e le istituzioni che sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2
-capoverso 1 devono dichiararli senza indugio al Seco.17
+devono dichiararli senza indugio al SECO.17
 
 9
 10
 11
 12
+
 13
 14
 15
@@ -135,6 +136,9 @@ Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004
 (RU 2004 2581).
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004
 (RU 2004 2581).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
 Nuovo testo giusta il n. I dell’O del 12 mag. 2004, in vigore dal 13 mag. 2004
 (RU 2004 2455).
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004
@@ -144,19 +148,20 @@ Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003
 (RU 2003 1887).
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003
 (RU 2003 1887).
-Introdotto dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
 
 Misure economiche nei confronti dell’Iraq
 
 946.206
 
+1bis Le persone e le istituzioni che sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2
+capoverso 1 devono dichiararli senza indugio al SECO.18
 2 La dichiarazione deve indicare il nome del beneficiario, l’oggetto e l’importo degli
 
-averi e delle risorse economiche bloccati.18
+averi e delle risorse economiche bloccati.19
 3 Le persone e le istituzioni in possesso di beni culturali secondo l’articolo 1a
 
-devono dichiararli senza indugio all’Ufficio federale della cultura.19
-Art. 2b20
+devono dichiararli senza indugio all’Ufficio federale della cultura.20
+Art. 2b21
 
 Definizioni
 
@@ -176,24 +181,19 @@ blocco degli averi: impedimento di ogni atto che permetta la gestione o
 l’utilizzazione degli averi, fatte salve le normali operazioni effettuate dagli
 istituti finanziari;
 
-c.21 risorse economiche: i valori patrimoniali di ogni genere, indipendentemente
+c.22 risorse economiche: i valori patrimoniali di ogni genere, indipendentemente
 dal fatto che siano, materiali o immateriali, mobili o immobili, in particolare
 gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera a;
-d.22 blocco delle risorse economiche: l’impedimento del loro impiego per acquisire averi, merci o servizi, ivi comprese la vendita, la locazione o la costituzione in pegno di tali risorse.
-Art. 2c23
+d.23 blocco delle risorse economiche: l’impedimento del loro impiego per acquisire averi, merci o servizi, ivi comprese la vendita, la locazione o la costituzione in pegno di tali risorse.
+Art. 2c24
 
 Esecuzione del blocco delle risorse economiche
 
-Su indicazione del Seco, le autorità competenti adottano i provvedimenti necessari al
-blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un
-divieto di disporre dei beni oppure il pignoramento o il suggellamento di beni di
+Su indicazione del SECO, le autorità competenti adottano i provvedimenti necessari
+al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di
+un divieto di disporre dei beni oppure il pignoramento o il suggellamento di beni di
 lusso.
-Art. 324
 
-Prestazioni di garanzia
-
-È vietato soddisfare prestazioni di garanzia nei confronti delle persone menzionate
-qui di seguito, se riconducibili a un contratto o a un affare la cui esecuzione è stata
 18
 19
 20
@@ -202,6 +202,7 @@ qui di seguito, se riconducibili a un contratto o a un affare la cui esecuzione 
 23
 24
 
+Introdotto dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004
 (RU 2004 2581).
 Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
@@ -209,15 +210,18 @@ Introdotto dal n. I dell’O del 9 apr. 2003, in vigore dal 10 apr. 2003 (RU 200
 Introdotta dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
 Introdotta dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
 Introdotto dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003
-(RU 2003 1887).
 
 3
 
 946.206
+Art. 325
 
 Commercio con l'estero
 
+Prestazioni di garanzia
+
+È vietato soddisfare prestazioni di garanzia nei confronti delle persone menzionate
+qui di seguito, se riconducibili a un contratto o a un affare la cui esecuzione è stata
 pregiudicata direttamente o indirettamente da misure decise dal Consiglio di
 sicurezza delle Nazioni Unite nell’ambito della risoluzione 661 (1990) e delle
 risoluzioni ad essa correlate:
@@ -234,8 +238,8 @@ c.
 persone fisiche o giuridiche che agiscono direttamente o indirettamente per
 conto o a favore di una delle persone menzionate nelle lettere a e b.
 
-Art. 425
-Art. 4a26
+Art. 426
+Art. 4a27
 
 Immunità
 
@@ -255,33 +259,28 @@ c.
 il ricavato della vendita di petrolio e di prodotti petroliferi secondo la
 lettera a.
 
-Art. 4b27
-Art. 4c28
+Art. 4b28
+Art. 4c29
 
 Controllo
 
-1 Il Seco effettua i controlli.
+1 Il SECO effettua i controlli.
 2 Il controllo al confine compete all’Amministrazione federale delle dogane.
 3 Il controllo delle misure in materia di beni culturali spetta all’Ufficio federale della
 
-cultura.29
-Art. 530
+cultura.30
 
-Disposizioni penali
-
-1 Chiunque viola gli articoli 1, 1a, 2 o 3 della presente ordinanza è punito confor-
-
-memente all’articolo 9 della legge sugli embarghi.31
 25
 26
 27
 28
 29
 30
-31
 
 4
 
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003
+(RU 2003 1887).
 Abrogato dal n. I dell’O del 28 mag. 2003, con effetto dal 25 giu. 2003 (RU 2003 1887).
 Introdotto dal n. I dell’O del 26 giu. 1996 (RU 1996 1995). Nuovo testo giusta
 il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
@@ -290,27 +289,30 @@ del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3959).
 Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3959).
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003
 (RU 2003 1887).
-Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3959).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003
-(RU 2003 1887).
 
 Misure economiche nei confronti dell’Iraq
 
+Art. 531
+
 946.206
 
+Disposizioni penali
+
+1 Chiunque viola gli articoli 1, 1a, 2 o 3 della presente ordinanza è punito confor-
+
+memente all’articolo 9 della legge sugli embarghi.32
 1bis Chiunque viola l’articolo 2a della presente ordinanza è punito conformemente
-all’articolo 10 della legge sugli embarghi.32
+all’articolo 10 della legge sugli embarghi.33
 2 Le
 
 infrazioni punibili conformemente agli articoli 9 e 10 della legge sugli
-embarghi sono perseguite e giudicate dal Seco; esso può ordinare sequestri o
+embarghi sono perseguite e giudicate dal SECO; esso può ordinare sequestri o
 confische.
 
 3 Sono fatti salvi gli articoli 11 e 14 capoverso 2 della legge sugli embarghi.
 
-Art. 5a33
-Art. 634
+Art. 5a34
+Art. 635
 Art. 7
 
 Disposizioni transitorie e entrata in vigore
@@ -320,10 +322,16 @@ Disposizioni transitorie e entrata in vigore
 adempimento bilaterale al momento dell’entrata in vigore.
 2 Essa entra in vigore il 7 agosto 1990 alle ore 11.
 
+31
 32
 33
 34
+35
 
+Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3959).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003
+(RU 2003 1887).
 Introdotto dal n. I dell’O del 9 apr. 2003, in vigore dal 10 apr. 2003 (RU 2003 864).
 Introdotto dal n. I dell’O del 26 giu. 1996 (RU 1996 1995). Abrogato dal n. I dell’O
 del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3959).
@@ -335,7 +343,7 @@ Abrogato dal n. I dell’O del 28 mag. 2003, con effetto dal 25 giu. 2003 (RU 20
 
 Commercio con l'estero
 
-Allegato35
+Allegato36
 (art. 2 cpv. 2)
 
 Persone fisiche, imprese o enti interessati dalle misure previste
@@ -396,7 +404,7 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-35
+36
 
 6
 
@@ -404,7 +412,7 @@ Saddam’s second son; Oversaw Special Republican Guard,
 Special Security Organization, and Republican Guard
 
 Introdotto dal n. II dell’O del 28 mag. 2003 (RU 2003 1887). Nuovo testo giusta il n. I
-dell’O del DFE del 15 giu. 2006 (RU 2006 2545). Aggiornato dal n. I dell'O del DFE
+dell’O del DEFR del 15 giu. 2006 (RU 2006 2545). Aggiornato dal n. I dell’O del DEFR
 del 27 apr. 2012, in vigore dal 14 mag. 2012 (RU 2012 2423).
 
 Misure economiche nei confronti dell’Iraq
