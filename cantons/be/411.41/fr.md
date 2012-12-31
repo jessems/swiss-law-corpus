@@ -3,74 +3,93 @@ jurisdiction: "BE"
 number: "411.41"
 title: "Grossratsbeschluss betreffend die Umschreibung der christkatholischen Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/118289/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/118298/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21483"
 format: "pdf"
 ---
 
 411.41
-16 janvier 1996
+6 juin 2012
 
 Arrêté du Grand Conseil
-fixant la circonscription des paroisses catholiques chrétiennes du
-canton de Berne
+concernant la circonscription des paroisses catholiques chrétiennes
+du canton de Berne
 Le Grand Conseil du canton de Berne,
-vu les articles 108 et 123, 2e alinéa de la Constitution cantonale [RSB 101.1] et l'article 8, 1er et 2e alinéas
-de la loi du 6 mai 1945 sur l'organisation des cultes [RSB 410.11],
+vu l'article 108 de la Constitution cantonale [RSB 101.1] et l'article 8 de la loi du 6 mai 1945 sur les Eglises
+nationales bernoises (loi sur les Eglises, LEgl) [RSB 410.11],
 sur proposition du Conseil-exécutif,
 arrête:
-Art. 1
-L'Eglise nationale catholique chrétienne comprend, dans le canton de Berne, les paroisses de Berne,
-Bienne, St-Imier et Thoune qui couvrent les territoires suivants:
-Paroisse de Berne [Teneur du 14. 12. 2011]
-Les districts de Berne, Aarwangen, Berthoud, Fraubrunnen, Laupen, Schwarzenburg, Signau,
-Trachselwald, Wangen ainsi que les communes de Allmendingen b. Bern, Arni, Biglen, Bowil,
-Freimettigen, Grosshöchstetten, Häutligen, Konolfingen, Landiswil, Mirchel, Münsingen, Niederhünigen,
-Oberhünigen, Oberthal, Rubigen, Schlosswil, Tägertschi, Trimstein, Walkringen, Worb, Zäziwil du district
-de Konolfingen et Belp, Gelterfingen, Gerzensee, Kaufdorf, Kehrsatz, Kirchenthurnen, Lohnstorf,
-Mühledorf, Mühlethurnen, Niedermuhlern, Riggisberg, Rüeggisberg, Rümligen, Toffen et Wald (BE) du
-district de Seftigen.
-Paroisse de Bienne
-Les districts de Bienne, Aarberg, Büren, Cerlier, La Neuveville et Nidau.
-Paroisse de St-Imier
-Les districts de Courtelary et Moutier.
-Paroisse de Thoune [Teneur du 5. 8. 2008]
-Les districts de Thoune, du Bas-Simmental, de Frutigen, de Gessenay, du Haut-Simmental, d'Interlaken,
-de l'Oberhasli, ainsi que les communes de Bleiken, Brenzikofen, Herbligen, Kiesen, Linden,
-Oberdiessbach, Oppligen et Wichtrach du district de Konolfingen et Burgistein, Gurzelen, Jaberg,
-Kienersrüti, Kirchdorf, Noflen, Seftigen, Uttigen et Wattenwil du district de Seftigen.
-Art. 2
-Sont membres de l'Eglise catholique chrétienne tous les habitants des paroisses circonscrites ci-dessus
-qui remplissent les exigences statutaires ecclésiastiques de cette Eglise.
-Art. 3
-La desserte pastorale de la paroisse de Thoune est assurée par la paroisse de Berne. Elle est
-réglementée dans un contrat de desserte.
-Art. 4
-Les modifications de la composition des paroisses actuelles et la création de nouvelles paroisses
-nécessitent l'approbation du Grand Conseil.
-Art. 5
-Le présent arrêté remplace le décret du 10 mai 1949 fixant la circonscription des paroisses catholiques
-chrétiennes du canton de Berne qui est abrogé dans le cadre de la modification de la loi du 6 mai 1945 sur
-l'organisation des cultes.
-Art. 6
-Le présent arrêté entre en vigueur [1. 7. 1996] en même temps que la modification du 12 septembre 1995
-de la loi du 6 mai 1945 sur les Eglises nationales bernoises. [RSB 410.11]
-Berne, 16 janvier 1996
 
+Art. 1
+Paroisses
+Les limites des paroisses de l'Eglise nationale catholique chrétienne du canton de Berne sont définies en
+annexe.
+Art. 2
+Nom des paroisses
+Chaque paroisse est tenue de porter le nom qui lui est donné dans le présent arrêté. Un nom différent est
+admis s'il est inscrit dans le règlement d'organisation de la paroisse et qu'il a été approuvé par la Direction
+de la justice, des affaires communales et des affaires ecclésiastiques.
+Art. 3
+Coïncidence des limites paroissiales avec les limites communales
+1 Les limites des paroisses correspondent à celles des communes municipales et des communes mixtes,
+
+pour autant que le présent arrêté et des actes législatifs complémentaires n'en disposent pas autrement.
+La rectification des limites d'une commune vaut également pour celles de la paroisse.
+2 Si les limites d'une paroisse ne correspondent pas à celles d'une commune, les dispositions suivantes
+
+s'appliquent:
+a
+
+Toute limite de paroisse qui traverse un immeuble doit être rectifiée. La limite rectifiée
+correspondra soit à celle d'un immeuble, soit à une limite naturelle (lit d'un cours d'eau, chemin,
+route, voie ferrée);
+
+b
+
+Les limites tombant sous le coup de la lettre a peuvent être rectifiées par une décision du service
+compétent de la Direction de la justice, des affaires communales et des affaires ecclésiastiques
+si
+1. les paroisses concernées et leurs membres jouissant du droit de vote et directement
+touchés par la rectification y consentent expressément;
+2. les paroisses concernées renoncent à tout partage des impôts paroissiaux et
+3. le déplacement des limites ne modifie pas réellement la circonscription de paroisses au
+sens de l'article 1.
+
+Art. 4
+Abrogation d'un acte législatif
+L'arrêté du Grand Conseil du 16 janvier 1996 fixant la circonscription des paroisses catholiques
+chrétiennes du canton de Berne (RSB 411.41) est abrogé.
+Art. 5
+
+Entrée en vigueur
+Le Conseil-exécutif fixe la date d'entrée en vigueur du présent arrêté.
+Berne, le 6 juin 2012
 Au nom du Grand Conseil,
-le président: Emmenegger
-le vice-chancelier: Krähenbühl
+la présidente: Rufer-Wüthrich
+la vice-chancelière: Aeschmann
+ACE no 1642 du 21 novembre 2012:
+entrée en vigueur le 1er janvier 2013
+Annexe
+à l'article 1
+Circonscription des paroisses catholiques chrétiennes
+Paroisse de Berne
+Arrondissements administratifs de Berne-Mittelland (sans les communes de Bleiken bei Oberdiessbach,
+de Brenzikofen, de Herbligen, de Jaberg, de Kiesen, de Kirchdorf, de Linden, de Meikirch, de Noflen,
+d'Oberdiessbach, d'Oppligen et de Wichtrach), de la Haute-Argovie et de l'Emmental, ainsi que les
+communes de Bangerten et de Ruppoldsried (arrondissement administratif du Seeland).
+Paroisse de Bienne
+Arrondissements administratifs de Biel/Bienne et du Seeland (sans Bangerten et Ruppoldsried), les
+communes de l'arrondissement administratif du Jura bernois de Diesse, de Lamboing, de La Neuveville,
+de Nods et de Prêles, ainsi que la commune de l'arrondissement administratif de Berne-Mittelland de
+Meikirch.
+Paroisse de Saint-Imier
+Arrondissement administratif du Jura bernois, sans les communes de Diesse, de Lamboing, de La
+Neuveville, de Nods et de Prêles.
+Paroisse de Thoune
+Arrondissements administratifs de Thoune, du Haut-Simmental et de Gessenay, de Frutigen et du BasSimmental ainsi que d'Interlaken- Oberhasli, de même que les communes de l'arrondissement
+administratif de Berne-Mittelland de Bleiken bei Oberdiessbach, de Brenzikofen, de Herbligen, de Jaberg,
+de Kiesen, de Kirchdorf, de Linden, de Noflen, d'Oberdiessbach, d'Oppligen et de Wichtrach.
 Appendice
-16.1.1996 AGC
-ROB 96-27; en vigueur dès le 1. 7. 1996
-Modifications
-5.8.2008 AGC
-ROB 08–105 (ch. 4); AGC concernant la fusion des communes municipales de Riggisberg et de Rüti bei
-Riggisberg en une commune municipale du nom de Riggisberg; en vigueur dès le 1. 1. 2009
-5.8.2008 AGC
-ROB 08–104 (ch. 5); AGC concernant la fusion des communes municipales de Aeschlen et de
-Oberdiessbach en une commune municipale du nom de Oberdiessbach; en vigueur dès le 1. 1. 2010
-14.12.2011 L
-ROB 12–7 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (L d'organisation, LOCA); en
-vigueur dès le 1. 1. 2012
+6.6.2012 AGC
+ROB 12–90; en vigueur dès le 1. 1. 2013
