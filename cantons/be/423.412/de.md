@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.412"
 title: "Verordnung über die Teilkonferenz Kulturförderung Bern-Mittelland"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/117611/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/117613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21385"
 format: "pdf"
 ---
@@ -146,7 +146,7 @@ Bäriswil
 
 5.
 
-Bätterkinden
+... [Aufgehoben am 28. 3. 2012]
 
 6.
 
@@ -177,7 +177,7 @@ Bolligen
 20. Grafenried
 21. Grossaffoltern
 22. Grosshöchstetten
-23. Hindelbank
+23. ... [Aufgehoben am 28. 3. 2012]
 24. Iffwil
 25. Ittigen
 26. Jaberg
@@ -190,7 +190,7 @@ Bolligen
 33. Kirchlindach
 34. Köniz
 35. Konolfingen
-36. Krauchthal
+36. ... [Aufgehoben am 28. 3. 2012]
 37. Laupen
 38. Limpach
 39. Lohnstorf
@@ -226,7 +226,7 @@ Bolligen
 67. Stettlen
 68. Tägertschi
 69. Toffen
-70. Trimstein
+70. ... [Aufgehoben am 7. 11. 2012]
 71. Urtenen-Schönbühl
 72. Vechigen
 73. ... [Aufgehoben am 1. 12. 2010]
@@ -255,3 +255,7 @@ abgeschlossen.
 Symphonieorchester bleiben bestehen bis am 30. Juni 2011.
 14.12.2011 V
 über die Regionalkonferenzen, BAG 12–8 (II.), in Kraft am 1. 1. 2012
+28.3.2012 V
+über die Regionalkonferenz Kulturförderung Emmental, BAG 12–26 (Art. 10), in Kraft am 1. 1. 2013
+7.11.2012 V
+über die Regionalkonferenzen, BAG 12–104 (II.), in Kraft am 1. 1. 2013
