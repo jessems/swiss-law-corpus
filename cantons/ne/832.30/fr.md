@@ -1,363 +1,521 @@
 ---
 jurisdiction: "NE"
 number: "832.30"
-title: "Loi sur les établissements spécialisés pour personnes âgées"
+title: "Loi sur le financement des établissements médico-sociaux"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/57319/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/57321/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10845"
 format: "pdf"
 ---
 
 832.30
-21
-mars
-1972
+28
+septembre
+2010
 
 Loi
-sur les établissements spécialisés
-pour personnes âgées (LESPA)
-
-Etat au
-er
-1 janvier 2005
+sur le financement des établissements médico-sociaux
+(LFinEMS)
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-sur la proposition du Conseil d'Etat,
+sur la proposition du Conseil d'Etat, du 21 mai 2010,
 décrète:
 
-I. Dispositions générales
-But
+CHAPITRE PREMIER
+Dispositions générales
+But de la loi
 
-Article premier La présente loi a pour but:
-1. d'assurer l'équipement du canton en établissements spécialisés pour
-personnes âgées;
-2. de procurer aux établissements spécialisés pour personnes âgées,
-déployant une activité sur le territoire neuchâtelois ou s'occupant de
-personnes âgées domiciliées dans le canton, les moyens financiers et les
-installations techniques indispensables à l'accomplissement de leurs tâches
-médico-sociales;
-3. de contribuer, si besoin est, à l'équipement hors du canton en
-établissements spécialisés pour personnes âgées domiciliées dans le
-canton.
-
-Adultes
-handicapés ou
-dépendants
-
-Art. 2 La présente loi s'applique par analogie aux établissements spécialisés
-pour adultes handicapés ou dépendants domiciliés dans le canton.
-
-Mesures
-générales
-
-Art. 3 1L'Etat est chargé, en collaboration avec les communes, d'étudier et de
-promouvoir les mesures propres à compléter l'équipement du canton en
-établissements spécialisés pour personnes âgées.
+Article premier 1La présente loi a pour but de régler le financement des
+établissements médico-sociaux (EMS) du canton.
 2
 
-Ces mesures sont fonction:
+Elle vise également à assurer l'accès à des soins de qualité au meilleur coût
+et à encourager la formation professionnelle et continue dans les EMS.
+Champ
+d'application
 
-a) des buts à atteindre;
-b) des besoins;
-c) des circonstances cantonales, régionales ou particulières.
-Intervention
-financière
+Art. 2 La présente loi s'applique aux EMS au sens de l'article 94 de la loi de
+santé (LS), du 6 février 1995.
 
-Art. 41) L'intervention financière de l'Etat revêt la forme de subsides
-d'exploitation (indemnités).
+Planification
 
-RLN IV 835
-1)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49) et L du 1er septembre 2004 (FO 2004 N° 70)
-avec effet au 1er janvier 2005
+Art. 3 L'équipement du canton en EMS intervient conformément à la
+planification cantonale selon les critères fixés à l'article 83 LS.
+CHAPITRE 2
+Autorités
+
+Conseil d'Etat
+
+Art. 4 1Le Conseil d'Etat définit la politique en matière de prise en charge des
+personnes nécessitant un hébergement en EMS.
+2
+
+Il est notamment chargé de:
+
+a) l'établissement de la planification des EMS;
+b) l'établissement de la liste des EMS admis à fournir des soins à charge de
+l'assurance obligatoire des soins, au sens de l'article 39 de la loi fédérale
+sur l'assurance-maladie (LAMal), du 18 mars 1994;
+c) la fixation de la taxe pour l'hébergement au sens de l'article 7, alinéa 2;
+d) l’établissement des listes de prestations pouvant être offertes par les EMS
+au bénéfice d'un contrat de prestations ainsi que la fixation des tarifs pour la
+rémunération de ces prestations.
+3
+
+Il est autorisé à conclure des conventions avec d'autres cantons en vue de
+régler réciproquement les séjours de leurs habitants dans les EMS.
+
+FO 2010 No 41
 
 1
 
 832.30
-Bénéficiaires
+Département
 
-Art. 52) Le Conseil d'Etat désigne, parmi les établissements mentionnés à
-l'article 91 de la loi de santé, du 6 février 19953), ceux qui bénéficient de
-présente loi.
+Art. 5 1Le département désigné par le Conseil d'Etat (ci-après: le
+département) planifie, coordonne et met en œuvre la politique définie par le
+Conseil d'Etat.
+2
 
-Conditions
+Il est notamment chargé de:
 
-Art. 64) Pour bénéficier de la présente loi, les établissements doivent être
-reconnus d'utilité publique et satisfaire aux conditions fixées par la loi de la
-santé.
+a) la conclusion des contrats de prestations avec les EMS (art. 11);
+b) l'approbation de la planification quinquennale de l'infrastructure immobilière
+des EMS conformément à l'article 13, alinéa 1, lettre i.
+3
 
-II. Subventions à la construction
-Art. 75)
-Art. 86)
-Art. 97)
-Art. 108)
+Il est compétent pour accorder les dérogations au sens de l'article 13, alinéa
+1, lettre d et de l'article 94, alinéa 2 LS.
+Service cantonal
+de la santé
+publique
 
-III. Subsides d'exploitation
+Art. 6 1Le service cantonal de la santé publique (SCSP) est l'organe
+d'exécution du département.
+2
+
+Il est notamment chargé de la surveillance financière et du contrôle des
+comptes des EMS.
+CHAPITRE 3
+Autorisation d'exploiter et reconnaissance LAMal
+Autorisation
+d'exploiter
+
+Art. 7 1Les conditions d'octroi de l'autorisation d'exploiter sont régies par la loi
+de santé.
+2
+
+L'autorisation d'exploiter permet de tenir compte, dans le cadre des dépenses
+reconnues pour les résidants au bénéfice des prestations complémentaires au
+sens de la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI (loi
+sur les prestations complémentaires, LPC), du 6 octobre 2006, de la taxe pour
+l'hébergement fixée par le Conseil d'Etat.
+3
+
+Elle n'ouvre pas le droit pour un EMS de conclure un contrat de prestations.
+
+Reconnaissance
+LAMal
+a) en général
+
+Art. 8 1L'admission d'un EMS à pratiquer à charge de l'assurance obligatoire
+des soins, au sens de l'article 39 LAMal (reconnaissance LAMal), est régie par
+la loi de santé.
+2
+
+Le financement des soins dispensés en EMS est réglé par l'article 25a LAMal.
+
+3
+
+La part du coût des soins de longue durée incombant au résident correspond
+au maximum à 20% de la contribution maximale fixée par le Conseil fédéral
+(part du résident). Le résident en est le débiteur.
+4
+
+La part des coûts de soins qui ne sont pas pris en charge par les assurances
+sociales ou par le résident incombe à l'Etat (part cantonale) selon les articles 9
+et 10.
+5
+
+La reconnaissance LAMal n'ouvre pas le droit pour un EMS à conclure un
+contrat de prestations.
+b) Hébergement
+dans le canton
+
+Art. 9 Pour la personne domiciliée et résidant en EMS dans le canton, le
+Conseil d'Etat fixe les montants des prestations journalières LAMal ainsi que
+les modalités de versement de la part cantonale.
+
+c) Hébergement
+hors canton
+
+Art. 10 Pour la personne domiciliée dans le canton mais résidant en EMS
+hors canton, la part cantonale se calcule conformément à la législation du
+canton d'hébergement, mais à concurrence maximale de la part cantonale
+
+2
+
+832.30
+fixée conformément à l'article 9. Le Conseil d'Etat en fixe les modalités de
+versement.
+CHAPITRE 4
+Contrats de prestations
+Section 1 : Généralités
+Contrat de
+prestations
+1. Définition
+
+Art. 11 1Le contrat de prestations règle les relations entre l'Etat et l'EMS,
+dans le respect de la politique définie par le Conseil d'Etat en matière de prise
+en charge des personnes nécessitant un hébergement en EMS.
+2
+
+Il définit notamment les missions de l'EMS, les prestations à fournir et leur
+mode de financement.
+2. Conditions
+
+Art. 12 1L'Etat peut conclure un contrat de prestations avec l'EMS qui est au
+bénéfice:
+a) d'une autorisation d'exploiter, et;
+b) de la reconnaissance LAMal.
+2
+
+L'Etat planifie les besoins et conclut des contrats de prestations en
+conséquence.
+3. Contenu
+
+Art. 13 1La conclusion d'un contrat de prestations implique notamment pour
+l'EMS l'acceptation des obligations générales suivantes:
+a) l'application à l’ensemble des résidants des tarifs fixés par le Conseil d’Etat;
+b) le respect des tarifs fixés par le Conseil d'Etat et la renonciation à toute
+autre rémunération pour les prestations fournies en application de la
+présente loi (protection tarifaire);
+c) la renonciation à toute capacité d'hébergement différente de celle fixée
+dans le contrat de prestations;
+d) l'engagement de réserver l'hébergement aux personnes dont l’état de santé
+ou la situation nécessite une prise en charge entrant dans la mission de
+l’établissement, sous réserve de dérogations autorisées par le département,
+notamment pour des souhaits particuliers de regroupement de famille ou de
+couples;
+e) le respect des critères d’attribution des chambres individuelles définis par
+les associations professionnelles d'EMS;
+f) la renonciation à exiger une garantie des résidants, hormis la facturation
+d’un acompte en début de mois;
+g) l'engagement de maintenir l'infrastructure mobilière et immobilière dans un
+état d'entretien approprié;
+h) l'engagement de soumettre au département pour approbation la
+planification quinquennale des travaux de transformation et d'entretien de
+son infrastructure immobilière entraînant une plus-value au sens de l’article
+27;
+i) la remise des données financières et statistiques définies par le Conseil
+d'Etat.
+
+3
+
+832.30
+2
+
+Pour le reste, le contrat de prestations énonce les obligations particulières
+assumées par l'EMS.
+4. Effets
+
+Art. 14 1La conclusion d'un contrat de prestations entraîne la reconnaissance
+d'utilité publique.
+2
+
+Elle permet l'obtention de subventions au sens des articles 16 et suivants.
+
+Limitation des
+revenus et
+bénéfices
+
+Art. 15 1Le Conseil d'Etat peut définir des règles sur la limitation des revenus
+du travail et du capital des propriétaires et exploitants d'EMS reconnus d'utilité
+publique.
+2
+
+Il définit les principes régissant l'utilisation des bénéfices.
+
+Section 2 : Financement
 Principe
 
-Art. 119) 1Le Conseil d'Etat fixe le montant des subsides d'exploitation,
-conformément aux articles 13 et suivants.
+Art. 16 L'EMS fournit des prestations individuelles et des prestations d'intérêt
+public, conformément au contrat de prestations.
+
+Prestations
+individuelles
+
+Art. 17 1Les prestations individuelles
+personnellement chaque résident.
+
+sont
+
+celles
+
+dont
+
+bénéficie
+
 2
 
-Il peut en subordonner l'octroi à certaines obligations et conditions
-particulières.
+Elles se composent des prestations socio-hôtelières, des prestations
+journalières LAMal et des prestations spécifiques.
+1. Prestations
+Art. 18 1Les prestations socio-hôtelières comprennent toutes les prestations
+socio-hôtelières découlant de l'hébergement dans l'EMS, selon la liste dressée par le Conseil
+a) En général
+
+d'Etat.
+2
+
+Elles sont rémunérées sur la base d'un tarif cantonal unique établi sur la base
+de la dotation requise en personnel socio-hôtelier, mais au minimum entre 0,33
+et 0,36 EPT par résidant, sous réserve de la prestation journalière loyer.
 3
 
-Les subsides d'exploitation relatifs aux personnes domiciliées dans le canton
-sont à la charge de l'Etat. Ils sont payés au cours de l'exercice qui suit celui
-auquel ils se rapportent.
+Le résident est débiteur du montant des prestations socio-hôtelières.
+
+b) Prestation
+Art. 19 1La prestation journalière loyer représente la mise à disposition par
+journalière loyer l'EMS de son infrastructure mobilière et immobilière.
+2
+
+Elle est rémunérée sur la base du tarif fixé pour chaque EMS en fonction des
+valeurs de ses infrastructures mobilière et immobilière, conformément au
+chapitre 5.
+2. Prestations
+journalières
+LAMal
+
+Art. 20 1Les prestations journalières LAMal représentent les soins dispensés
+au sens de l'article 25a LAMal.
+2
+
+Leur rémunération est effectuée conformément à l'article 8, alinéas 3 et 4.
+
+3
+
+La part cantonale est versée à l'EMS sous forme d'indemnités établies sur la
+base de la dotation requise DELICES/PLAISIR, mais au minimum entre 90 et
+95% du requis DELICES/PLAISIR en personnel soignant.
+3. Prestations
+spécifiques
+
+Art. 21 1Les prestations spécifiques sont celles dont bénéficie le résident en
+supplément des prestations socio-hôtelières et des prestations journalières
+LAMal au sens des articles 18 à 20.
+2
+
+Elles sont rémunérées à l'acte.
+
 4
 
-Demeurent réservées les dispositions relatives aux établissements
-spécialisés reconnus en vertu de la législation fédérale, notamment en matière
-de prévoyance-vieillesse, survivants et invalidité.
-Répartition
-intercommunale
-
-Art. 1210)
-
-Montant
-
-Art. 1311) 1Les subsides d'exploitation pris en charge par l'Etat représentent la
-différence entre:
-– le prix de pension ou de prise en charge, auquel s'ajoutent les frais
-spéciaux éventuels, facturés aux pensionnaires ou usagers de
-l'établissement, compte tenu de leurs possibilités financières,
-et
-
-2)
-
-Teneur selon L du 6 février 1995 (RSN 800.1)
-Teneur selon L du 6 février 1995 (RSN 800.1)
-4)
-Teneur selon L du 6 février 1995 (RSN 800.1)
-5)
-Abrogé par L du 23 juin 1999 (FO 1999 N° 50) avec effet au 1er janvier 2000
-6)
-Abrogé par L du 23 juin 1999 (FO 1999 N° 50) avec effet au 1er janvier 2000
-7)
-Abrogé par L du 23 juin 1999 (FO 1999 N° 50) avec effet au 1er janvier 2000
-8)
-Abrogé par L du 23 juin 1999 (FO 1999 N° 50) avec effet au 1er janvier 2000
-9)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49) et L du 1er septembre 2004 (FO 2004 N° 70)
-avec effet au 1er janvier 2005
-10)
-Abrogé par L du 1er septembre 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-11)
-Teneur selon L du 6 février 1995 (RSN 800.1) et L du 1er septembre 2004
-(FO 2004 N° 70) avec effet au 1er janvier 2005
-3)
-
-2
-
 832.30
-– les frais d'exploitation de l'établissement calculés conformément aux articles
-14 à 17.
-2
-
-Ils sont calculés à la journée d'occupation.
-
 3
 
-Les tarifs et prix de pension applicables aux diverses catégories de
-pensionnaires doivent être approuvés par le Conseil d'Etat.
-4
+Le résident est débiteur du montant des prestations spécifiques.
 
-Le Conseil d'Etat peut adapter les tarifs et prix de pension à l'évolution de
-l'indice suisse des prix à la consommation établi par le Département fédéral de
-l'économie publique.
-5
+Prestations
+d'intérêt public
 
-Si une personne ou une corporation de droit public exploite plusieurs
-établissements, la participation de l'Etat fera l'objet d'un calcul spécial pour
-chacun d'eux.
-Contribution de
-tiers en cas de
-libéralités
-
-Art. 13a12) 1Lorsque, pendant son séjour ou dans les cinq ans qui ont précédé
-son admission, le pensionnaire ou l'usager d'un établissement s'est dessaisi
-de tout ou partie de ses biens et qu'en raison de la situation ainsi créée, le prix
-qui lui est facturé ne couvre pas le coût effectif de sa pension ou de sa prise
-en charge, les bénéficiaires de ses libéralités peuvent être astreints au
-paiement d'une contribution.
+Art. 22 1Les prestations d'intérêt public sont les autres prestations assumées
+par l'EMS dans le cadre du contrat de prestations et qui sont en relation avec
+l'exploitation de l'EMS sans être destinées spécifiquement aux résidants.
 2
 
-Cette contribution ne peut excéder le montant de l'enrichissement reçu.
+Leur rémunération est versée par l'Etat à l'EMS sous la forme d'indemnités.
 
-Charges prises en
-considération
-
-Art. 14 Sont prises en considération les charges réelles occasionnées par
-une gestion judicieuse et économique et dûment comptabilisées, qu'elles
-soient couvertes par l'établissement lui-même ou par un fonds qui en dépend.
-
-Recettes prises en Art. 15
-considération
-
-En principe, toutes les recettes sont prises en considération, qu'elles
-soient réalisées par l'établissement lui-même ou par un fonds qui en dépend.
-
-Application
-
-Art. 1613) Le règlement d'exécution fixe les charges et les recettes prises en
-considération, ainsi que la manière de calculer les prix de pension et de prise
-en charge.
-
-Exploitations
-agricoles
-
-Art. 17 Les charges et les recettes des exploitations agricoles annexes ne
-sont prises en considération dans la mesure prévue aux articles 14 à 16, que
-si ces exploitations servent principalement à l'approvisionnement de
-l'établissement ou si elles revêtent une grande importance pour l'application de
-mesures médico-sociales.
-
-Personnes
-domiciliées hors
-du canton
-
-Art. 18 1Les frais d'exploitation causés par le placement dans le canton de
-personnes domiciliées hors du canton sont facturés à la collectivité de droit
-public compétente du lieu de domicile.
-2
-
-Les articles 11, alinéa 4, et 13, alinéa 2, sont applicables.
-
-Etablissements sis Art. 19
-hors du canton
-
-Les conditions financières du placement de personnes domiciliées
-dans le canton mais placées dans un établissement sis hors du canton, sont
-arrêtées par le Conseil d'Etat, d'entente avec les autorités compétentes du lieu
-
-12)
-13)
-
-Introduit par L du 6 février 1995 (RSN 800.1)
-Teneur selon L du 6 février 1995 (RSN 800.1)
-
-3
-
-832.30
-de l'établissement, en s'inspirant dans la mesure du possible des dispositions
-de la présente loi.
-Subsides spéciaux Art. 19a14)
-
-Lorsque les établissements reconnus d'utilité publique n'offrent
-pas assez de possibilités d'accueil ou de prise en charge, des subsides
-spéciaux peuvent être accordés aux pensionnaires ou aux usagers d'autres
-établissements, à condition que ces derniers:
-a) offrent des garanties suffisantes pour la qualité de leurs prestations;
-b) appliquent les principes de gestion définis dans la présente loi et ses
-dispositions d'exécution;
-c) acceptent de soumettre leur gestion au contrôle de l'autorité désignée par le
-Conseil d'Etat.
-
-IV. Dispositions spéciales
-Comptabilité
-
-Art. 20 Les établissements qui bénéficient de l'aide prévue par la présente loi
-sont tenus d'appliquer le plan comptable élaboré par le Conseil d'Etat à
-l'intention des établissements spécialisés pour personnes âgées.
-
-Documents
-
-Art. 21
+Aides individuelles Art. 23
 
 1
 
-Les établissements doivent établir chaque année:
-
-a) un budget et des comptes, selon le plan comptable élaboré par le Conseil
-d'Etat;
-b) la liste des journées de pension de chaque pensionnaire qu'ils hébergent;
-c) un rapport d'activité.
+Pour le résidant qui n'a pas les ressources financières nécessaires
+pour assumer les frais des prestations qui lui incombent selon les articles 18 à
+20, l'EMS facture au moins la taxe pour l'hébergement (art. 7) et au plus un
+montant journalier équivalent à la taxe pour l’hébergement majorée du revenu
+excédentaire du résident déterminé par le calcul de prestations
+complémentaires selon la loi sur les prestations complémentaires.
 2
 
-Un exemplaire de ces documents doit être adressé au département
-compétent.
+L'EMS reçoit de l'Etat, à titre d'indemnité, la différence entre les frais des
+prestations qui incombent au résident et le montant qui lui est facturé selon
+l'alinéa 1.
 3
 
-La comptabilité doit être tenue régulièrement à jour et adaptée à la nature et à
-l'importance de l'établissement.
-Obligation de
-renseigner
+Le Conseil d'Etat règle les modalités.
 
-Art. 22 1Les établissements sont tenus de fournir en tout temps au Conseil
-d'Etat et aux personnes qu'il désigne, tous renseignements et documents sur
-leur activité, leur personnel et leurs pensionnaires.
+Conditions de
+travail
+
+Art. 24 1L'application par les EMS des CCT Santé 21 donne droit à une
+majoration de tarifs.
 2
 
-Ils doivent informer le département compétent de tout changement apporté à
-leurs statuts, à leur organisation ou à leur activité.
+Le département peut reconnaître des conditions générales de travail émises
+par des associations professionnelles d'EMS qui, lorsqu'elles sont appliquées
+par leurs membres, donnent également droit à une majoration de tarifs; cette
+majoration est inférieure à celle mentionnée à l'alinéa 1.
+CHAPITRE 5
+Infrastructures mobilières et immobilières
+Généralités
 
-V. Dispositions financières
-Art. 2315)
-Art. 2416)
-Exploitation
+Art. 25 La valeur de l'infrastructure mobilière et immobilière reconnue sert de
+base au tarif fixé pour chaque EMS en vue de la rémunération de la prestation
+journalière loyer.
 
-Art. 2517) Les subsides d'exploitation dont le paiement incombe à l'Etat sont
-pris en charge par le budget.
+Infrastructure
+mobilière
 
-14)
+Art. 26
+lit.
 
-Introduit par L du 6 février 1995 (RSN 800.1)
-Abrogé par L du 26 juin 1995 (FO 1995 N° 51) avec effet au 1er janvier 1996
-16)
-Abrogé par L du 23 juin 1999 (FO 1999 N° 50) avec effet au 1er janvier 2000
-17)
-Teneur selon L du 1er septembre 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-15)
+1
 
-4
+Le Conseil d'Etat fixe la valeur forfaitaire d'équipement mobilier par
+
+2
+
+Dans le cadre du contrat de prestations, le département peut s'écarter de
+cette valeur pour tenir compte des infrastructures particulières en lien avec la
+mission de l'EMS.
+Infrastructure
+immobilière
+
+Art. 27 1La valeur de l'infrastructure immobilière est fonction de l'utilité que
+l'infrastructure représente pour la mission de l'EMS et de son degré d'entretien.
+2
+
+Le Conseil d'Etat fixe et définit, après consultation des associations
+professionnelles d'EMS, les critères à prendre en considération pour
+déterminer la valeur de l'infrastructure immobilière.
+3
+
+La valeur de l'infrastructure immobilière de chaque EMS est déterminée par
+expertise, selon la procédure définie par le Conseil d'Etat.
+Critères de
+rémunération
+
+Art. 28 Le Conseil d'Etat fixe les critères permettant de rémunérer les valeurs
+des infrastructures mobilière et immobilière.
+5
 
 832.30
-VI. Organisation
-Autorité de
-surveillance
+CHAPITRE 6
+Procédure
+Application de la
+LPJA
 
-Art. 26 Le Conseil d'Etat:
-1. exerce la haute surveillance sur les établissements spécialisés pour
-personnes âgées qui bénéficient de la présente loi;
-2. collabore avec les institutions privées s'occupant de personnes âgées et les
-soutient dans l'accomplissement de leurs tâches;
-3. prend, en faveur des personnes âgées domiciliées dans le canton, toutes
-mesures de prévoyance, d'information, de coordination, de planification
-ainsi que de formation et perfectionnement du personnel;
-4. propose de telles mesures aux autorités et institutions compétentes;
-5. encourage les initiatives qui tendent au même but;
-6. prend les arrêtés et décisions découlant de la présente loi.
-Art. 2718)
-Art. 2819)
+Art. 29 Sous réserve des dispositions particulières de la présente loi, la
+procédure est régie par la loi sur la procédure et la juridiction administratives
+(LPJA), du 27 juin 19791).
+CHAPITRE 7
+Dispositions pénales et disciplinaires
 
-VII. Dispositions finales
-Entrée en vigueur
+Renvoi
 
-Art. 29 1La présente loi n'entrera en vigueur que si la loi portant modification
-de la loi sur l'aide hospitalière, du 22 mars 1972, est promulguée après les
-formalités du référendum.
+Art. 30 Les dispositions pénales et disciplinaires de la loi de santé sont
+applicables aux EMS et à leurs responsables.
+CHAPITRE 8
+Dispositions finales et transitoires
+
+Abrogation du droit Art. 31 La loi sur les établissements spécialisés
+en vigueur
+(LESPA), du 21 mars 19722), est abrogée.
+
+pour personnes âgées
+
+Modification du
+droit en vigueur
+
+Art. 32 La modification du droit en vigueur est réglée dans l'annexe.
+
+Disposition
+transitoire
+
+Art. 33 1Pendant une période de trois ans dès l'entrée en vigueur de la
+présente loi, le Conseil d'Etat peut tenir compte de la situation financière
+particulière d'un EMS dans la fixation des tarifs pour la rémunération des
+prestations.
 2
 
-Elle portera effet, dans ce cas, dès 23 juin 1972.
+Lorsque des circonstances exceptionnelles le justifient, il peut prolonger cette
+période de deux années supplémentaires.
+Référendum
+facultatif
 
-Votation
+Art. 34 La présente loi est soumise au référendum facultatif.
 
-Art. 30 La présente loi sera soumise au vote du peuple.
+Promulgation et
+entrée en vigueur
 
-Promulgation
+Art. 35 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
+l'exécution de la présente loi.
+2
 
-Art. 31 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, à la
-promulgation et à l'exécution de la présente loi.
+Il fixe la date de son entrée en vigueur.
 
-Loi promulguée par le Conseil d'Etat le 23 juin 1972, avec effet immédiat.
+Loi promulguée par le Conseil d'Etat le 13 octobre 2010.
+L'entrée en vigueur est fixée au 1 er janvier 2013.
 
-18)
-19)
+1)
+2)
 
-Abrogé par L du 6 février 1995 (RSN 800.1)
-Abrogé par L du 6 février 1995 (RSN 800.1)
+6
 
-5
+RSN 152.130
+FO 2010 N°41
+
+832.30
+ANNEXE 1
+(Art. 32)
+Le droit en vigueur est modifié comme suit:
+1. Loi sur le contrôle des habitants (LCdH), du 3 février 19983)
+Art. 14, al. 4, lettre b
+2. Loi de santé (LS), du 6 février 19954)
+Art. 73a (nouveau)5)
+Art. 78, lettre c6)
+Art. 83, al. 1bis (nouveau)7)
+Art. 84, al. 1, 2e phrase (nouvelle)8)
+Art. 919)
+Art. 94, note marginale, texte actuel, al. 2 (nouveau) 10)
+Art. 9511)
+Abrogé
+Art. 105, al. 112)
+Art. 105a (nouveau)13)
+Art. 111, al. 314)
+3. Loi d'introduction de la loi fédérale sur les prestations
+complémentaires à l'AVS et à l'AI (LCPC), du 6 novembre 200715)
+Art. 4, al. 216)
+Abrogé
+3)
+
+RSN 132.0
+RSN 800.1
+5)
+Texte inséré dans ladite L
+6)
+Texte inséré dans ladite L
+7)
+Texte inséré dans ladite L
+8)
+Texte inséré dans ladite L
+9)
+Texte inséré dans ladite L
+10)
+Texte inséré dans ladite L
+11)
+Texte inséré dans ladite L
+12)
+Texte inséré dans ladite L
+13)
+Texte inséré dans ladite L
+14)
+Texte inséré dans ladite L
+15)
+RSN 820.30
+16)
+Texte inséré dans ladite L
+4)
+
+7
