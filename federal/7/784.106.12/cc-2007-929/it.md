@@ -4,8 +4,8 @@ sr: "784.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/929"
 title: "Ordinanza del DATEC del 7 dicembre 2007 sulle tariffe per le tasse amministrative nel settore delle telecomunicazioni"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/929/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-929-20100101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/929/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-929-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nel settore delle telecomunicazioni
 
 784.106.12
 
-del 7 dicembre 2007 (Stato 1° gennaio 2010)
+del 7 dicembre 2007 (Stato 1° gennaio 2013)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni,
@@ -284,11 +284,12 @@ Per le radiocomunicazioni aeronautiche la tassa annua per la gestione e il contr
 tecnico dello spettro delle frequenze ammonta a 96 franchi per ogni concessione.
 Art. 1713
 
-Radiocomunicazioni marittime e renane, radar a bordo
-di imbarcazioni della navigazione interna
+Radiocomunicazioni marittime e renane e impianti
+di radiocomunicazione marittima portatili con DSC
 
-Per le radiocomunicazioni marittime e renane nonché per i radar a bordo di imbarcazioni della navigazione interna la tassa annua per la gestione e il controllo tecnico
-dello spettro delle frequenze ammonta a 144 franchi per ogni concessione.
+Per le radiocomunicazioni marittime e renane e gli impianti di radiocomunicazione
+marittima portatili con DSC (chiamata selettiva digitale [digital selective calling]), la
+tassa annua per la gestione e il controllo tecnico dello spettro delle frequenze ammonta a 144 franchi per ogni concessione.
 Art. 1814
 
 Radiocomunicazioni amatoriali
@@ -299,10 +300,6 @@ tecnico dello spettro delle frequenze ammonta a 96 franchi per ogni concessione.
 2 La tassa per l’allestimento di un duplicato della concessione ammonta a 50 franchi.
 
 Art. 1915
-
-Radiocomunicazioni ad uso generale
-
-Per le radiocomunicazioni ad uso generale la tassa annua per la gestione e il controllo tecnico dello spettro delle frequenze ammonta a 60 franchi per ogni concessione.
 Art. 20
 
 Prove di radiocomunicazione
@@ -310,6 +307,7 @@ Prove di radiocomunicazione
 La tassa amministrativa annua per la gestione e il controllo tecnico dello spettro
 delle frequenze utilizzato per le prove di radiocomunicazione ammonta a 312 franchi
 per ogni concessione.
+
 12
 13
 14
@@ -317,12 +315,12 @@ per ogni concessione.
 
 Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5851).
+Nuovo testo giusta il n. I dell’O del DATEC del 1° nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6585).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5851).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5851).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5851).
+Abrogato dal n. I dell’O del DATEC del 1° nov. 2012, con effetto dal 1° gen. 2013
+(RU 2012 6585).
 
 5
 
@@ -331,11 +329,11 @@ Art. 2116
 
 Telecomunicazioni
 
-Dimostrazioni e controlli delle funzioni di radiocomunicazione
+Dimostrazioni d’impianti di radiocomunicazione
 
-Per le dimostrazioni e i controlli delle funzioni di radiocomunicazione la tassa annua
-per la gestione e il controllo tecnico dello spettro delle frequenze ammonta a
-72 franchi per ogni concessione.
+Per le dimostrazioni d’impianti di radiocomunicazione, la tassa annua per la gestione
+e il controllo tecnico dello spettro delle frequenze ammonta a 312 franchi per ogni
+concessione.
 Art. 2217
 
 Sistemi di localizzazione e di sorveglianza nonché impianti di
@@ -362,6 +360,34 @@ diffondere programmi con diritto d’accesso.
 
 emittenti di cui all’articolo 79 capoverso 2 dell’ordinanza del 9 marzo 200719 sulla
 radiotelevisione.
+Art. 23a20
+
+Localizzazione di interferenze
+
+La tassa amministrativa per la localizzazione di interferenze ammonta a 180 franchi.
+Se la localizzazione presenta difficoltà particolari o è urgente, l’importo può essere
+aumentato fino ad un massimo di 1000 franchi.
+
+16
+17
+18
+19
+20
+
+6
+
+Nuovo testo giusta il n. I dell’O del DATEC del 1° nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6585).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5851).
+RS 784.40
+RS 784.401
+Introdotto dal n. I dell’O del DATEC del 1° nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6585).
+
+Tariffe per le tasse amministrative
+
+784.106.12
 
 Sezione 3: Esami e duplicati dei certificati
 Art. 24
@@ -370,23 +396,6 @@ Esame per l’ottenimento del certificato limitato per la
 navigazione da diporto (Short Range Certificate)
 
 Le tasse relative all’esame per l’ottenimento del Short Range Certificate ammontano a:
-
-16
-17
-18
-19
-
-6
-
-Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5851).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5851).
-RS 784.40
-RS 784.401
-
-Tariffe per le tasse amministrative
-
 a.
 
 tassa di base: 90 franchi;
@@ -401,8 +410,6 @@ per ogni materia teorica: 40 franchi.
 
 Art. 25
 
-784.106.12
-
 Esame per l’ottenimento del certificato generale
 per la navigazione da diporto (Long Range Certificate)
 
@@ -411,7 +418,7 @@ a.
 
 tassa di base: 90 franchi;
 
-b.20 esame pratico: 75 franchi;
+b.21 esame pratico: 75 franchi;
 c.
 
 per ogni materia teorica: 40 franchi.
@@ -452,16 +459,7 @@ Duplicato del certificato
 La tassa amministrativa per l’allestimento di un duplicato del certificato ammonta a
 50 franchi.
 
-Sezione 4: Elementi d’indirizzo
-Art. 29
-
-Attribuzione di elementi d’indirizzo
-
-1 La tassa amministrativa per l’attribuzione di un elemento d’indirizzo ammonta a
-
-420 franchi.21
-
-20
+21
 
 Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5851).
@@ -472,6 +470,14 @@ Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1°
 
 Telecomunicazioni
 
+Sezione 4: Elementi d’indirizzo
+Art. 29
+
+Attribuzione di elementi d’indirizzo
+
+1 La tassa amministrativa per l’attribuzione di un elemento d’indirizzo ammonta a
+
+420 franchi.22
 2 La tassa amministrativa per l’attribuzione di un numero attribuito individualmente
 
 ammonta a 60 franchi.
@@ -481,17 +487,21 @@ codici per la libera scelta del fornitore di servizio per i collegamenti naziona
 internazionali, è calcolata in base al tempo impiegato.
 4 Per la riattribuzione immediata di elementi d’indirizzo ai sensi dell’articolo 7
 
-capoverso 2 dell’ordinanza del 6 ottobre 199722 concernente gli elementi d’indirizzo
+capoverso 2 dell’ordinanza del 6 ottobre 199723 concernente gli elementi d’indirizzo
 nel settore delle telecomunicazioni, la tassa amministrativa è calcolata in base al
 tempo impiegato, se le tasse amministrative calcolate in base ai capoversi 1 o 2 si
 rivelano eccessive.
+5 La tassa amministrativa per l’attribuzione di un indicativo di chiamata per la tra-
+
+smissione dati a pacchetto (packet radio) sulle frequenze di radiocomunicazione ad
+uso generale ammonta a 35 franchi.24
 Art. 30
 
-Gestione degli elementi d’indirizzo23
+Gestione degli elementi d’indirizzo25
 
 1 La tassa amministrativa annua per la gestione di un indicativo, di una serie di
 
-numeri o di un decimo di DNIC ammonta a 200 franchi.24
+numeri o di un decimo di DNIC ammonta a 200 franchi.26
 2 La tassa amministrativa per la gestione di un numero attribuito individualmente
 
 ammonta a:
@@ -511,23 +521,20 @@ b.
 
 eccezione di ISPC e ICD, ammonta a 100 franchi per ogni parametro di comunicazione. La tassa amministrativa annua per un ISPC ammonta a 750 franchi. Non è
 riscossa alcuna tassa amministrativa per un ICD.
-Art. 31
 
-Delega dei compiti di gestione degli elementi d’indirizzo
-
-Se i compiti di gestione degli elementi d’indirizzo sono delegati a terzi mediante
-messa a concorso, si applica per analogia l’articolo 4 capoversi 1 e 2.
-
-21
 22
 23
 24
+25
+26
 
 8
 
 Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5851).
 RS 784.104
+Introdotto dal n. I dell’O del DATEC del 1° nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6585).
 Le abbreviazioni utilizzate in questo art. sono esplicitate nell’all. all’O del 6 ott. 1997
 concernente gli elementi d’indirizzo nel settore delle telecomunicazioni (RS 784.104).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
@@ -537,6 +544,17 @@ Tariffe per le tasse amministrative
 
 784.106.12
 
+5 La tassa amministrativa per la gestione di un indicativo di chiamata per la trasmis-
+
+sione dati a pacchetto (packet radio) sulle frequenze di radiocomunicazione ad uso
+generale ammonta a 25 franchi per 5 anni.27
+Art. 31
+
+Delega dei compiti di gestione degli elementi d’indirizzo
+
+Se i compiti di gestione degli elementi d’indirizzo sono delegati a terzi mediante
+messa a concorso, si applica per analogia l’articolo 4 capoversi 1 e 2.
+
 Capitolo 3: Disposizioni finali
 Art. 32
 
@@ -545,21 +563,24 @@ Abrogazione del diritto vigente
 Sono abrogate le seguenti ordinanze:
 a.
 
-Ordinanza del DATEC del 22 dicembre 199725 sulle tasse amministrative
+Ordinanza del DATEC del 22 dicembre 199728 sulle tasse amministrative
 nel settore delle telecomunicazioni;
 
 b.
 
-Ordinanza dell’Ufficio federale delle comunicazioni del 22 dicembre 199726
+Ordinanza dell’Ufficio federale delle comunicazioni del 22 dicembre 199729
 sulle tasse nel settore delle telecomunicazioni.
 
 Art. 33
 Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-25
-26
+27
+28
+29
 
+Introdotto dal n. I dell’O del DATEC del 1° nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6585).
 [RU 1998 517, 1999 386, 2000 1100 3036, 2001 2885, 2002 211, 2003 475 4781,
 2004 4273, 2005 5037, 2007 1053 3459]
 [RU 1998 514, 1999 385, 2000 1099 3034, 2002 2128, 2003 4779, 2005 5147,

@@ -4,8 +4,8 @@ sr: "784.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/929"
 title: "Verordnung des UVEK vom 7. Dezember 2007 über die Verwaltungsgebührenansätze im Fernmeldebereich (Fernmeldegebührenverordnung UVEK)"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/929/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-929-20100101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/929/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-929-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ im Fernmeldebereich
 784.106.12
 
 (Fernmeldegebührenverordnung UVEK)
-vom 7. Dezember 2007 (Stand am 1. Januar 2010)
+vom 7. Dezember 2007 (Stand am 1. Januar 2013)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation,
@@ -242,8 +242,9 @@ Versorgung einer geografisch fest definierten Region10 jährlich 12 000 Franken.
 
 len Einweg-Datenübermittlung im DAB-Verfahren11 beträgt die Gebühr für die
 Verwaltung und technische Kontrolle des Frequenzspektrums für jeden Frequenzkanal zur Versorgung einer geografisch fest definierten Region jährlich 2250 Franken.
+3 Für die Verwaltung und technische Kontrolle der digitalen Nutzung des UKW-
 
-8
+Frequenzspektrums ist zusätzlich zur Gebühr nach Artikel 12 Buchstabe a eine jähr8
 9
 10
 11
@@ -261,9 +262,7 @@ Fernmeldegebührenverordnung UVEK
 
 784.106.12
 
-3 Für die Verwaltung und technische Kontrolle der digitalen Nutzung des UKW-
-
-Frequenzspektrums ist zusätzlich zur Gebühr nach Artikel 12 Buchstabe a eine jährliche Gebühr von 15 Franken pro Kanal und 1000 Personen im Versorgungsgebiet
+liche Gebühr von 15 Franken pro Kanal und 1000 Personen im Versorgungsgebiet
 zu entrichten.
 Art. 15
 
@@ -279,11 +278,11 @@ Beim Flugfunk beträgt die Gebühr für die Verwaltung und technische Kontrolle 
 Frequenzspektrums jährlich 96 Franken pro Konzession.
 Art. 1713
 
-See- und Rheinfunk, Radar auf Binnenschiffen
+See- und Rheinfunk sowie Handsprechseefunkgeräte mit DSC
 
-Beim See- und Rheinfunk sowie beim Radar auf Binnenschiffen beträgt die Gebühr
-für die Verwaltung und technische Kontrolle des Frequenzspektrums jährlich
-144 Franken pro Konzession.
+Beim See- und Rheinfunk sowie bei Handsprechseefunkgeräten mit DSC (digital
+selective calling [digitaler Selektivruf]) beträgt die Gebühr für die Verwaltung und
+technische Kontrolle des Frequenzspektrums jährlich 144 Franken pro Konzession.
 Art. 1814
 
 Amateurfunk
@@ -294,43 +293,42 @@ trolle des Frequenzspektrums jährlich 96 Franken pro Konzession.
 2 Für die Erstellung eines Doppels einer Konzession beträgt die Gebühr 50 Franken.
 
 Art. 1915
-
-Jedermannsfunk
-
-Beim Jedermannsfunk beträgt die Gebühr für die Verwaltung und technische Kontrolle des Frequenzspektrums jährlich 60 Franken pro Konzession.
 Art. 20
 
 Funkversuche
 
 Bei Funkversuchen beträgt die Gebühr für die Verwaltung und technische Kontrolle
 des Frequenzspektrums jährlich 312 Franken pro Konzession.
+Art. 2116
+
+Vorführungen von Funkanlagen
+
+Bei Vorführungen von Funkanlagen beträgt die Gebühr für die Verwaltung und
+technische Kontrolle des Frequenzspektrums jährlich 312 Franken pro Konzession.
 
 12
 13
 14
 15
+16
 
 Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5851).
+Fassung gemäss Ziff. I der V des UVEK vom 1. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6585).
 Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5851).
-Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5851).
-Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5851).
+Aufgehoben durch Ziff. 1 der V des UVEK vom 1. Nov. 2012, mit Wirkung seit
+1. Jan. 2013 (AS 2012 6585).
+Fassung gemäss Ziff. I der V des UVEK vom 1. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6585).
 
 5
 
 784.106.12
-Art. 2116
+Art. 2217
 
 Fernmeldeverkehr
-
-Vorführungen und Funktionskontrollen von Funkanlagen
-
-Bei Vorführungen und Funktionskontrollen von Funkanlagen beträgt die Gebühr für
-die Verwaltung und technische Kontrolle des Frequenzspektrums jährlich 72 Franken pro Konzession.
-Art. 2217
 
 Störende Fernmeldeanlagen, Ortungs- und Überwachungssysteme
 
@@ -355,6 +353,13 @@ Zugangsrecht beansprucht wird.
 3 Die
 
 Verwaltungsgebühr kann weiter reduziert werden, wenn es sich um Programme von Veranstaltern nach Artikel 79 Absatz 2 der Radio- und Fernsehverordnung vom 9. März 200719 handelt.
+Art. 23a20
+
+Störungsermittlung
+
+Für die Ermittlung von Störungen beträgt die Verwaltungsgebühr 180 Franken. Bei
+besonderen Schwierigkeiten oder Dringlichkeit kann dieser Betrag bis maximal
+1000 Franken erhöht werden.
 
 3. Abschnitt: Prüfungen und Ausweisdoppel
 Art. 24
@@ -364,10 +369,10 @@ für die Sportschifffahrt (Short Range Certificate)
 
 Die Gebühren für die Prüfung zum Erwerb des Short Range Certificate betragen:
 
-16
 17
 18
 19
+20
 
 6
 
@@ -385,10 +390,10 @@ pro theoretisches Fach: 40 Franken.
 
 Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5851).
-Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5851).
 SR 784.40
 SR 784.401
+Eingefügt durch Ziff. I der V des UVEK vom 1. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6585).
 
 Fernmeldegebührenverordnung UVEK
 
@@ -404,7 +409,7 @@ a.
 
 Grundgebühr: 90 Franken;
 
-b.20
+b.21
 
 praktische Prüfung: 75 Franken;
 
@@ -455,14 +460,14 @@ Zuteilung von Adressierungselementen
 
 1 Die Verwaltungsgebühr für die Zuteilung eines Adressierungselementes beträgt
 
-420 Franken.21
+420 Franken.22
 2 Für die Zuteilung einer Einzelnummer beträgt die Verwaltungsgebühr 60 Franken.
 3 Für die Zuteilung einer Kurznummer, mit Ausnahme der Codes für die freie Wahl
 
 der Dienstanbieterin für nationale und internationale Verbindungen, berechnet sich
 die Verwaltungsgebühr nach Zeitaufwand.
-20
 21
+22
 
 Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5851).
@@ -477,15 +482,18 @@ Fernmeldeverkehr
 
 4 Erscheinen die Pauschalen nach den Absätzen 1 und 2 für eine sofortige Neuzu-
 
-teilung von Adressierungselementen im Sinne von Artikel 7 Absatz 2 der Verordnung vom 6. Oktober 199722 über die Adressierungselemente im Fernmeldebereich
-unangemessen hoch, so wird die Verwaltungsgebühr stattdessen nach dem Zeitaufwand berechnet.23
+teilung von Adressierungselementen im Sinne von Artikel 7 Absatz 2 der Verordnung vom 6. Oktober 199723 über die Adressierungselemente im Fernmeldebereich
+unangemessen hoch, so wird die Verwaltungsgebühr stattdessen nach dem Zeitaufwand berechnet.24
+5 Für die Zuteilung eines Rufzeichens für die Übertragung von Daten (Packet Radio)
+auf den Frequenzen des Jedermannsfunks Rufzeichens beträgt die Verwaltungsgebühr 35 Franken.25
+
 Art. 30
 
-Verwaltung von Adressierungselementen24
+Verwaltung von Adressierungselementen26
 
 1 Für die Verwaltung einer Kennzahl, eines Nummernblocks oder eines Zehntel-
 
-DNIC beträgt die Verwaltungsgebühr jährlich 200 Franken.25
+DNIC beträgt die Verwaltungsgebühr jährlich 200 Franken.27
 2 Für die Verwaltung von Einzelnummern beträgt die Verwaltungsgebühr:
 
 a.
@@ -504,6 +512,9 @@ jährlich 9 Franken pro Einzelnummer.
 
 ICD, beträgt die Verwaltungsgebühr jährlich 100 Franken pro Kommunikationsparameter. Für einen ISPC beträgt die Verwaltungsgebühr jährlich 750 Franken. Für
 einen ICD wird keine Verwaltungsgebühr erhoben.
+5 Für die Verwaltung eines Rufzeichens für die Übertragung von Daten (Packet
+
+Radio) auf Frequenzen des Jedermannsfunks-Rufzeichens beträgt die Verwaltungsgebühr für fünf Jahre 25 Franken.28
 Art. 31
 
 Übertragung von Aufgaben der Verwaltung
@@ -511,20 +522,26 @@ von Adressierungselementen
 
 Werden Aufgaben der Verwaltung von Adressierungselementen mittels einer Ausschreibung Dritten übertragen, so gilt Artikel 4 Absätze 1 und 2 sinngemäss.
 
-22
 23
 24
 25
+26
+27
+28
 
 8
 
 SR 784.104
 Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5851).
-Die in diesem Artikel verwendeten Abkürzungen werden im Anhang der V vom
-6. Okt. 1997 über die Adressierungselemente im Fernmeldebereich (SR 784.104) erklärt.
+Eingefügt durch Ziff. I der V des UVEK vom 1. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6585).
+Für Abkürzungen in diesem Artikel siehe Anhang der V vom 6. Okt. 1997 über die
+Adressierungselemente im Fernmeldebereich (SR 784.104).
 Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5851).
+Eingefügt durch Ziff. I der V des UVEK vom 1. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6585).
 
 Fernmeldegebührenverordnung UVEK
 
@@ -538,12 +555,12 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 a.
 
-Verordnung des UVEK vom 22. Dezember 199726 über Verwaltungsgebühren im Fernmeldebereich;
+Verordnung des UVEK vom 22. Dezember 199729 über Verwaltungsgebühren im Fernmeldebereich;
 
 b.
 
 Verordnung des Bundesamtes für Kommunikation vom 22. Dezember
-199727 über Gebühren im Fernmeldebereich.
+199730 über Gebühren im Fernmeldebereich.
 
 Art. 33
 
@@ -551,8 +568,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-26
-27
+29
+30
 
 [AS 1998 517, 1999 386, 2000 1100 3036, 2001 2885, 2002 211, 2003 475 4781,
 2004 4273, 2005 5037, 2007 1053 3459]
