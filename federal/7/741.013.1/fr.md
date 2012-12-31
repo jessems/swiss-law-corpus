@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/352"
 title: "Ordonnance de l'OFROU du 22 mai 2008 concernant l'ordonnance sur le contrôle de la circulation routière (OOCCR-OFROU)"
 short: "OOCCR-OFROU"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,14 +17,14 @@ la circulation routière
 741.013.1
 
 (OOCCR-OFROU)
-du 22 mai 2008 (Etat le 1er janvier 2012)
+du 22 mai 2008 (Etat le 1er janvier 2013)
 
 L’Office fédéral des routes (OFROU),
-en accord avec la Direction générale des douanes, l’Office fédéral de métrologie et
-l’Office fédéral des transports,
+en accord avec la Direction générale des douanes, l’Institut fédéral de métrologie1
+et l’Office fédéral des transports,
 vu les art. 4, al. 5, 9, al. 2 et 3, 11, al. 3, 13, al. 3, 15, al. 1, 18, 24, al. 4, 26, al. 5,
 44, al. 2, et 45, al. 3, de l’ordonnance du 28 mars 2007 sur le contrôle de
-la circulation routière (OCCR)1,
+la circulation routière (OCCR)2,
 arrête:
 
 Chapitre 1
@@ -61,6 +61,10 @@ b.
 
 RO 2008 2447
 1
+Nouvelle désignation selon le ch. I de l’O de l’OFROU du 26 nov. 2012, en vigueur
+depuis le 1er janv. 2013 (RO 2012 6801). Il a été tenu compte de cette mod. dans tout le
+texte.
+2
 RS 741.013
 
 1
@@ -77,7 +81,7 @@ Méthodes et systèmes de mesure
 appareils complémentaires utilisés dans le cadre des contrôles de la circulation
 routière pour la constatation officielle de faits matériels, la mise sur le marché de tels
 systèmes et appareils ainsi que le contrôle subséquent sont régis par l’ordonnance du
-15 février 2006 sur les instruments de mesure2 ainsi que, le cas échéant, les ordonnances spécifiques sur les instruments de mesure.
+15 février 2006 sur les instruments de mesure3 ainsi que, le cas échéant, les ordonnances spécifiques sur les instruments de mesure.
 2 La personne qui utilise un système de mesure doit faire en sorte que ce dernier
 
 réponde aux exigences légales et que les procédures de maintien de la stabilité de
@@ -87,7 +91,7 @@ relatives à l’approbation, à la vérification et au marquage des systèmes d
 
 restrictions imposées dans le cadre de l’approbation ainsi que la notice d’emploi du
 fabricant.
-4 ...3
+4 …4
 
 Art. 4
 
@@ -99,7 +103,7 @@ ce que les valeurs mesurées puissent être affectées sans le moindre doute à 
 2 Est considérée comme constatation d’une contravention au moyen d’installations
 
 automatiques de surveillance au sens de l’art. 2, let. b, de la loi du 24 juin 1970 sur
-les amendes d’ordre4 celle qui est fondée sur un cliché ou un film pris par un système de mesure automatique.
+les amendes d’ordre5 celle qui est fondée sur un cliché ou un film pris par un système de mesure automatique.
 Art. 5
 
 Transmission de données
@@ -118,9 +122,9 @@ Types de mesure
 Lors de la réalisation de contrôles de vitesse, il convient de choisir en premier lieu
 les types de mesure suivants:
 
-2
 3
 4
+5
 
 2
 
@@ -229,7 +233,7 @@ en cas de contrôles par véhicule-suiveur, les valeurs indiquées au tableau de
 l’annexe 1 et en cas de mesures de vitesse effectuées au moyen d’un véhicule-suiveur sans système calibré:
 1. 15 km/h pour une valeur mesurée inférieure ou égale à 100 km/h,
 2. 15 % pour une valeur mesurée à partir de 101 km/h,
-3. ou une marge fixée par l’Office fédéral de métrologie dans des cas particuliers.
+3. ou une marge fixée par l’Institut fédéral de métrologie dans des cas particuliers.
 
 2 Pour les enregistrements de tachygraphes et d’enregistreurs de fin de parcours ainsi
 
@@ -237,7 +241,7 @@ que d’enregistreurs de données, il convient de déduire de la vitesse enregis
 a.
 
 10 km/h, s’il s’agit de tachygraphes analogiques (art. 100, al. 1, let. b, de l’O
-du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, OETV5) et d’enregistreurs de fin de parcours analogiques;
+du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, OETV6) et d’enregistreurs de fin de parcours analogiques;
 
 b.
 
@@ -253,7 +257,7 @@ c.
 combinaison avec des détecteurs à boucle à induction non homologué, il convient de
 déduire de la vitesse mesurée:
 
-5
+6
 
 4
 
@@ -450,18 +454,18 @@ Section 1
 Contrôle de la capacité de conduire
 Mesures du taux d’alcool dans l’haleine
 
-Art. 17 et 186
+Art. 17 et 187
 Art. 19
 
 Notice d’emploi
 
-Les éthylotests7 doivent être utilisés conformément à la notice d’emploi du fabricant.
+Les éthylotests8 doivent être utilisés conformément à la notice d’emploi du fabricant.
 Art. 20
 
 Marge de sécurité
 
-Aucune déduction ne sera faite aux valeurs mesurées à l’aide de l’éthylomètre.
-Art. 218
+Aucune déduction ne sera faite aux valeurs mesurées à l’aide de l’éthylotest.
+Art. 219
 
 Dysfonctionnement de l’appareil
 
@@ -469,10 +473,10 @@ En cas de dysfonctionnement de l’appareil ou de doutes quant à la précision 
 mesures, l’appareil ne peut être utilisé à nouveau qu’après avoir fait l’objet d’un
 entretien au sens de l’art. 7, al. 1, let. b, de l’ordonnance du DFJP du 28 mai 2011
 
-6
 7
-
 8
+
+9
 
 Abrogés par le ch. I de l’O de l’OFROU du 7 nov. 2011, avec effet au 1er janv. 2012
 (RO 2011 5645).
@@ -488,7 +492,7 @@ Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur 
 
 Circulation routière
 
-sur les instruments de mesure d’alcool dans l’air expiré (OIAA)9 et d’un ajustage au
+sur les instruments de mesure d’alcool dans l’air expiré (OIAA)10 et d’un ajustage au
 sens de l’art. 7, al. 1, let. c, OIAA.
 
 Section 2
@@ -545,7 +549,7 @@ Conservation d’échantillons et d’enregistrements
 
 a.
 
-9
+10
 
 8
 
@@ -573,7 +577,8 @@ longs.
 Section 3
 Rapport, consommation d’alcool postérieure à l’événement critique
 Art. 26
-1 Le déroulement du contrôle au moyen de l’éthylomètre, la récolte des urines, les
+1 Le déroulement du contrôle au moyen de l’éthylotest, la récolte des urines, les
+
 constatations de l’autorité de contrôle, la reconnaissance du résultat dudit contrôle
 ainsi que le mandat de procéder à un prélèvement de sang et à la récolte des urines,
 ou la confirmation du mandat (art. 13, al. 3, OCCR) doivent être consignés dans le
@@ -669,13 +674,13 @@ Reconnaissance de la direction d’un laboratoire
 1 L’OFROU reconnaît comme directeur d’un laboratoire ou comme suppléant du
 
 directeur les personnes qui possèdent une formation de haute école complète sanctionnée par un diplôme, de préférence en chimie, en biochimie ou en pharmacie, et
-une solide expérience dans leur domaine de spécialité (analyses d’alcoolémie, toxicologie médico-légale).10
+une solide expérience dans leur domaine de spécialité (analyses d’alcoolémie, toxicologie médico-légale).11
 2 La demande de reconnaissance doit être accompagnée d’un curriculum vitae et des
 
 références sur le parcours professionnel de l’intéressé.
 3 L’OFROU peut autoriser des dérogations aux exigences de l’al. 1.
 
-10
+11
 
 10
 
@@ -719,7 +724,7 @@ locaux, aux appareils, aux dossiers et aux journaux et leur fournir des renseign
 qualité.
 4 Si un laboratoire est accrédité par le service d’accréditation suisse prévu à l’art. 5
 
-de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation11, il n’est pas
+de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation12, il n’est pas
 procédé aux audits au sens de l’al. 1. Le laboratoire doit cependant déposer après
 chaque audit une liste de vérification conforme aux instructions de l’OFROU. Les
 audits organisés par l’OFROU en cas d’indices d’irrégularités demeurent réservés.
@@ -730,11 +735,11 @@ Preuve de la présence de stupéfiants dans le sang
 
 Art. 34
 La présence de stupéfiants au sens de l’art. 2, al. 2, de l’ordonnance du 13 novembre
-1962 sur les règles de la circulation routière12 est considérée comme prouvée lorsque
+1962 sur les règles de la circulation routière13 est considérée comme prouvée lorsque
 leur quantité dans le sang atteint ou dépasse les valeurs suivantes:
 
-11
 12
+13
 
 a.
 
@@ -772,6 +777,12 @@ MDEA
 
 15 µg/L
 
+g.
+
+MDMA
+
+15 µg/L
+
 RS 946.512
 RS 741.11
 
@@ -779,13 +790,7 @@ RS 741.11
 
 741.013.1
 
-g.
-
 Circulation routière
-
-MDMA
-
-15 µg/L
 
 Chapitre 7
 
@@ -849,32 +854,33 @@ licence des entreprises de transport, les communications doivent être transmise
 moyen des formulaires mis à disposition par l’Office fédéral des transports. Dans les
 autres cas, il convient de remettre à cet office une copie du rapport de dénonciation
 destiné à l’autorité d’enquête.
+
 12
 
 Contrôle de la circulation routière. O de l’OFROU
 
 741.013.1
 
-Chapitre 913 Dispositions finales14
-Art. 38a15
+Chapitre 914 Dispositions finales15
+Art. 38a16
 
 Disposition transitoire de la modification du 7 novembre 2011
 
 Les éthylotests qui peuvent être mis sur le marché selon l’ancien droit jusqu’au
-31 décembre 2012 conformément à l’OIAA16 doivent satisfaire aux exigences de
-l’art. 17, al. 2 et 3, de l’ancien droit17.
+31 décembre 2012 conformément à l’OIAA17 doivent satisfaire aux exigences de
+l’art. 17, al. 2 et 3, de l’ancien droit18.
 Art. 39
 
-Entrée en vigueur18
+Entrée en vigueur19
 
 La présente ordonnance entre en vigueur le 1er octobre 2008.
 
-13
 14
 15
 16
 17
 18
+19
 
 Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5645).
@@ -893,7 +899,7 @@ Introduit par le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis l
 
 Circulation routière
 
-Annexe 119
+Annexe 120
 (art. 8, al. 1, let. g)
 
 Marge de sécurité lors de contrôles par véhicule-suiveur
@@ -996,7 +1002,7 @@ du tronçon. Distance variable.
 La marge de sécurité est définie en km/h pour les vitesses inférieures ou égales
 à 100 km/h et en pour cent pour les vitesses supérieures à 100 km/h.
 
-19
+20
 
 RO 2008 2733
 
@@ -1006,7 +1012,7 @@ RO 2008 2733
 
 Contrôle de la circulation routière. O de l’OFROU
 
-Annexe 220
+Annexe 221
 (art. 22, al. 1, et 26, al. 1)
 
 Rapport lorsqu’une personne est suspectée d’incapacité
@@ -1085,15 +1091,13 @@ d’alcool
 Après l’événement
 Quoi/quantité?
 
-43
-20
+21
 
 de
 
 Fin de la consommation
 d’alcool
 
-Déclarations de l’intéressé(e) quant à une éventuelle consommation
 Mise à jour selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5645).
 
@@ -1103,7 +1107,11 @@ Mise à jour selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur dep
 
 Circulation routière
 
+43
+
+Déclarations de l’intéressé(e) quant à une éventuelle consommation
 ultérieure d’alcool
+
 5
 
 Déclarations de l’intéressé(e) quant au sommeil
@@ -1183,7 +1191,6 @@ comme moniteur de conduite;
 d. de 0,10 ‰ ou plus, mais de moins de 0,80 ‰, si l’intéressé conduisait un
 véhicule automobile pour effectuer un transport transfrontalier de
 personnes soumis à concession ou à autorisation.
-
 16
 
 741.013.1
@@ -1938,32 +1945,24 @@ Heure:
 Signe distinctif de nationalité et plaque de contrôle du véhicule:
 Signe distinctif de nationalité et plaque de contrôle de la remorque/semi-remorque:
 Entreprise de transport/adresse:
- oui
- non
 Conducteur/conductrice:
 permis officiel:
+ oui
+ non
 Passager/passagère:
 permis officiel:
  oui
  non
-
-8.
-9.
-10.
-11.
-12.
-
-Expéditeur, adresse, lieu du chargement:1, 2
-Destinataire, adresse, lieu du déchargement:1, 2
-Quantité totale de marchandises dangereuses par unité de transport (en tonnes):
-Limite de quantité ADR 1.1.3.6 dépassée
+8. Expéditeur, adresse, lieu du chargement:1, 2
+9. Destinataire, adresse, lieu du déchargement:1, 2
+10. Quantité totale de marchandises dangereuses par unité de transport (en tonnes):
  oui
  non
-Mode de transport
+11. Limite de quantité ADR 1.1.3.6 dépassée
+12. Mode de transport
  en vrac
  colis
  citerne
-
 Documents de bord
 13. Document de transport:
 14. Consignes écrites:
@@ -2026,11 +2025,15 @@ conducteur:
 
  sans objet
 
+ dénonciation
+
+ sans objet
+
 Opération de transport
 18. Marchandise autorisée pour le  contrôlé
 transport:
- contrôlé
 19. Véhicule autorisé pour les
+ contrôlé
 marchandises transportées:
 20. Marchandises autorisées en vrac,  contrôlé
 en colis, en citerne:
@@ -2039,11 +2042,14 @@ commun:
 22. Chargement/arrimage de la
  contrôlé
 charge3:
-23. Fuite de marchandises ou
  contrôlé
+23. Fuite de marchandises ou
 endommagement de colis3:
 24. Vérification/codage du colis ou  contrôlé
 de la citerne2, 3:
+25. Numéro ONU et étiquette de
+ contrôlé
+danger sur le colis:
 
 25
 
@@ -2051,19 +2057,12 @@ de la citerne2, 3:
 
 Circulation routière
 
-25. Numéro ONU et étiquette de
- contrôlé
-danger sur le colis:
 26. Placardage des citernes/
  contrôlé
 véhicules
 27. Marquage de l’unité de transport  contrôlé
 (panneau orange/température
 élevée):
-
- dénonciation
-
- sans objet
 
  dénonciation
 
@@ -2129,8 +2128,8 @@ Indications supplémentaires
 l’infraction relevée:
 36. Sanction infligée pour les
  avertissement  amende
-(OAO)
 infractions constatées:
+(OAO)
 37. Mise à l’arrêt:
  oui
 38. Remarques:
