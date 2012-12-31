@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "821.11"
 title: "Vollzugsverordnung zum Landwirtschaftsgesetz"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/180870/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/180872/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32106"
 format: "pdf"
 ---
 
-821.11 Vollzugsverordnung zum Landwirtschaftsgesetz (Kantonale
-Landwirtschaftsverordnung, kLwV) 27
+821.11 Vollzugsverordnung zum Landwirtschaftsgesetz (Kantonale Landwirtschaftsverordnung,
+kLwV) 27
 vom 19. Februar 2002 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 3, 3a 5, 7, 13, 17, 18 und 30 des
@@ -28,20 +28,21 @@ Bewirtschaftungsmethoden
 1.
 
 Hochstammbäume 21
+Grundsatz 30
 
 § 1
-
-Grundsatz 30
 
 Der Kanton entrichtet für die Neu- oder Ersatzpflanzungen eines Hochstammbaumes einen Beitrag von Fr. 200.–, sofern
 mindestens drei Hochstammbäume im Zeitraum eines Beitragsjahres gepflanzt werden. Je Beitragsjahr und
 Gesuchstellerin oder Gesuchsteller werden Neu- oder Ersatzpflanzungen von höchstens 15 Hochstammbäumen
 unterstützt.
-§ 2
-
 Beitragsberechtigte Bäume 21
 
-1 Beitragsberechtigt ist die Pflanzung von Kern- und Steinobstbäumen sowie von Kastanien- und Nussbäumen.
+§ 2
+
+1 Beitragsberechtigt ist die Pflanzung von Steinobst-, Kastanien- und Nussbäumen. Die Pflanzung von
+Kernobstbäumen ist beitragsberechtigt, wenn diese durch die Forschungsanstalt Agroscope in Bezug auf Feuerbrand als
+robuste Sorten eingestuft sind. Massgebend ist die im jeweiligen Gesuchsjahr gültige Sortenliste. 31
 2 Die Stammhöhe muss bei Steinobstbäumen mindestens 1.2 m und bei den übrigen Bäumen mindestens 1.6 m
 betragen.
 3 Die einzelnen Bäume müssen in einer Distanz angepflanzt sein, die eine normale Entwicklung und Ertragsfähigkeit
@@ -55,28 +56,26 @@ Pflanzungen in Obstanlagen gemäss der Landwirtschaftlichen Begriffsverordnung (
 2.
 
 Spindelhochstamm-Feldobstbäume.
+Auflagen 21
 
 § 3
-
-Auflagen 21
 
 1 Es dürfen keine Herbizide eingesetzt werden, um den Stamm frei zu halten, ausgenommen in den ersten fünf Jahren
 nach der Pflanzung.
 2 Die Bäume sind fachgerecht zu schneiden. Absterbende Bäume sind zu ersetzen.
 3 Die Bäume müssen während mindestens sechs Jahren bestehen bleiben.
 
-§ 4
-
 Verfahren 21
+
+§ 4
 
 1 Die Gesuche sind jeweils bis spätestens 30. Juni einzureichen.
 2 Dem Gesuch sind insbesondere beizulegen:
 
-1.
-
-die Kaufbelege für das Pflanzgut;
-
+1. 31
 2.
+
+die Kaufbelege für das Pflanzgut mit dem Nachweis der Sorte;
 
 ein Situationsplan, auf dem die Pflanzstandorte eingetragen sind.
 3 Das Amt für Landwirtschaft kontrolliert die Einhaltung der Bedingungen und Auflagen.
@@ -84,10 +83,12 @@ ein Situationsplan, auf dem die Pflanzstandorte eingetragen sind.
 
 § 5
 2.
-§ 6
 
 … 21
 Schutz von Fliessgewässern und Seen
+
+§ 6
+
 Grundsatz
 
 1 Der Kanton fördert zum Schutz von Fliessgewässern und Seen die Bewirtschaftung von ungedüngten Pufferstreifen
@@ -186,8 +187,8 @@ im Stall und Laufhof entsprechend dem Beratungskonzept zum Ressourcenprojekt zu 
 3.
 
 sich verpflichtet, die Ammoniakverluste aus der Tierhaltung mit einem dafür anerkannten Berechnungsmodell auf
-seinem Betrieb abzuschätzen.
 
+seinem Betrieb abzuschätzen.
 Förderung von Schleppschlauchverteilern 27
 1. Beiträge
 
@@ -247,7 +248,7 @@ Empfehlungen der überkantonalen Begleitgruppe zum Ressourcenprojekt 28 fest.
 2. Beiträge
 
 1 Beiträge werden im Umfang von höchstens 60 Prozent der anrechenbaren Kosten ausgerichtet.
-1 Beiträge unter Fr. 1‘000.– werden nicht ausbezahlt. Für die gleiche bauliche Massnahme wird nur einmal ein Beitrag
+1 Beiträge unter Fr. 1'000.– werden nicht ausbezahlt. Für die gleiche bauliche Massnahme wird nur einmal ein Beitrag
 ausgerichtet.
 
 § 9h
@@ -264,6 +265,7 @@ Ressourcenprojekt 28 die anrechenbaren Kosten fest.
 Kontrollen
 
 1 Das Einhalten dieser Ausführungsbestimmungen wird, soweit möglich, zusammen mit den öffentlich-rechtlichen
+
 Kontrollen zum Bezuge der Direktzahlungen gemäss Direktzahlungsverordnung 3 kontrolliert.
 2 Zusätzlich werden stichprobenweise weitere Betriebe überprüft.
 
@@ -273,8 +275,8 @@ Beitragsgesuche
 1. Fristen
 
 1 Das Gesuch für Beiträge gemäss § 9c ist bis spätestens 15. März des ersten Beitragsjahrs beim Amt für
-Landwirtschaft einzureichen.
 
+Landwirtschaft einzureichen.
 2 Das Gesuch für Beiträge gemäss § 9g kann in Abhängigkeit der baulichen Massnahmen laufend beim Amt für
 Landwirtschaft eingereicht werden.
 
@@ -360,7 +362,6 @@ Direktzahlungsverordnung 3 erfüllen und von einem direktzahlungsberechtigten Be
 Beitragshöhe
 
 Der Beitrag für die standortgerechte Bewirtschaftung von Mäh- und Streuwiesen in Steillagen gemäss Art. 7
-
 Landwirtschaftsgesetz 2 beträgt Fr. 160.– je Hektare landwirtschaftlicher Nutzfläche und Jahr.
 § 18
 
@@ -439,15 +440,18 @@ Qualität 20
 Sicherung der Milchqualität 20
 
 1 Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrolle der Tierhaltungen und der Tiere gemäss
-Art. 12 der Milchqualitätsverordnung (MQV) 16 und verfügt die Milchliefersperre gemäss Art. 14 MQV 16 .
-2 Das Landwirtschaftsamt ist zuständig für die Durchführung der Kontrollen insbesondere gemäss Art. 2–5 und Art. 11–
-25 der Verordnung des EVD über die Hygiene bei der Milchproduktion (VhyMP) 17 .
 
+Art. 12 der Milchqualitätsverordnung (MQV) 16 und verfügt die Milchliefersperre gemäss Art. 14 MQV 16 .
+
+2 Das Landwirtschaftsamt ist zuständig für die Durchführung der Kontrollen insbesondere gemäss Art. 2–5 und Art. 11–
+
+25 der Verordnung des EVD über die Hygiene bei der Milchproduktion (VhyMP) 17 .
 Primärproduktion 23
 
 § 23b
 
 1 Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrollen in der Primärproduktion gemäss Art. 7
+
 und 8 der Verordnung über die Primärproduktion (VPrP) 24 .
 2 Das Landwirtschaftsamt ist zuständig für die Durchführung der Kontrollen insbesondere gemäss Art. 1, 2 und 4–6 der
 
@@ -518,9 +522,9 @@ Tragbarkeit gegeben wäre.
 1 Bei der Gewährung von Investitionshilfen für einzelbetriebliche Massnahmen ist spätestens ab dem der Gewährung
 folgenden Kalenderjahr eine Buchhaltung nach betriebswirtschaftlichen Grundsätzen zu führen.
 2 Die Buchhaltung hat mindestens Auskunft zu geben über den Betriebserfolg (Erfolgsrechnung und Bilanz), die
+
 Resultate der Betriebszweige, die Strukturkosten, den Privatverbrauch sowie den Geldfluss.
 3 … 21
-
 4 Diese Auflagen gelten auch für allfällige Rechtsnachfolgerinnen oder Rechtsnachfolger und sind während maximal 20
 Jahren bei der Gewährung von Beiträgen oder für die Dauer der Rückzahlung bei der Gewährung von
 Investitionskrediten einzuhalten.
@@ -616,10 +620,9 @@ Verwaltungskosten, Sitzungsgelder, Zinsen, Versicherungsprämien, Gebühren und 
 6.
 
 Kosten für Betrieb und Unterhalt.
-
 3 Für die Beitragsbemessung bei Umbauten und Sanierungen gemäss Art. 20b Abs. 2 des kantonalen
-Landwirtschaftsgesetzes 2 werden die zu vergleichenden Kosten eines Neubaus wie folgt festgelegt:
 
+Landwirtschaftsgesetzes 2 werden die zu vergleichenden Kosten eines Neubaus wie folgt festgelegt:
 1.
 
 Fr. 200'000.– in der Hügelzone und in den Bergzonen I und II;
@@ -853,3 +856,7 @@ http://www.nw.ch/de/verwaltung/aemter/welcome.php?amt_id=224&page=5&action=downl
 30
 
 Fassung gemäss Regierungsratsbeschluss vom 20. September 2011, A 2011, 1251; in Kraft seit 1. Juli 2011
+
+31
+
+Fassung gemäss Regierungsratsbeschluss vom 20. November 2012, A 2012, 1806; in Kraft seit 1. Januar 2013
