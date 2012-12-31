@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "411.222"
 title: "Verordnung des Erziehungsrates über die Sonderschulung"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/73111/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/73112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14460"
 format: "pdf"
 ---
@@ -23,13 +23,37 @@ I.
 
 Allgemeine Bestimmungen
 
-§ 1
+§1
 1 Die Sonderschulung dient der Schulung, Therapie, Förderung und Zweck und
 Betreuung von Kindern und Jugendlichen, die infolge einer Behin- Inhalt
-derung in ihrer Bildungsfähigkeit erheblich benachteiligt oder in ihrer Entwicklung erheblich gefährdet sind und dem Unterricht in Regel- oder Sonderklassen nicht zu folgen vermögen.
+derung in ihrer Bildungsfähigkeit erheblich benachteiligt oder in ihrer Entwicklung erheblich gefährdet sind und dem Unterricht in Regel- oder Sonderklassen nicht zu folgen vermögen, insbesondere
+9)
+aufgrund einer
+a) gesundheitlichen oder körperlichen Beeinträchtigung in Form
+von umschriebenen Entwicklungsstörungen der motorischen
+Funktionen und weiteren bleibenden Störungen von Organen,
+b) sensorischen Beeinträchtigung des Sehens, des Hörens oder
+der Selbstwahrnehmung in Raum und Zeit,
+c) tiefgreifenden Entwicklungsstörung,
+d) verminderten intellektuellen Leistungsfähigkeit mit IQ tiefer als
+70,
+e) schweren Störung des Sprechens und der Sprache,
+f) schweren Verhaltensstörung.
 2 Die Richtlinien für den sonderpädagogischen Bereich im Kanton
 Schaffhausen regeln die Umsetzung und das Verfahren der Son3)
 derschulung.
+
+Amtsblatt 2004, S. 1791.
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+1
+
+411.222
+
+Sonderschulverordnung
+
 3 Die Sonderschulung erfolgt entweder durch regelmässigen
 Schulunterricht in einer Sonderschulinstitution oder unterstützt
 durch heilpädagogische Zusatzangebote integrativ in einer Regel3)
@@ -42,214 +66,192 @@ a) vom Erziehungsdepartement genehmigte:
 3. spezielle Fördermassnahmen;
 4. sonderpädagogische Massnahmen im Frühbereich;
 b) die notwendige Betreuung;
+c) die durch den Schulbesuch bedingte Verpflegung und Unterbringung;
+d) die notwendigen Transporte.
 
-Amtsblatt 2004, S. 1791.
-Schaffhauser Rechtsbuch 1997
-
-1/2012
-
-1
-
-411.222
-
-Sonderschulverordnung
-
-c)
-d)
-
+§2
 Arten von
 Sonder3)
 schulungen
 
-die durch den Schulbesuch bedingte Verpflegung und Unterbringung;
-die notwendigen Transporte.
-
-§ 2
-Es bestehen folgende Arten von Sonderschulungen:
-3)
-a) Unterricht für geistig behinderte Kinder und Jugendliche;
-b) Unterricht für körperbehinderte Kinder und Jugendliche;
-c)
-Unterricht für verhaltensauffällige Kinder und Jugendliche;
-d) Unterricht für sprachbehinderte Kinder und Jugendliche;
-e) Unterricht für sinnesbehinderte Kinder und Jugendliche;
-f)
-Unterricht für mehrfachbehinderte Kinder und Jugendliche;
-g) Unterricht für Kinder und Jugendliche mit weiteren Behinde6)
-rungen;
-7)
-h) Integrative Sonderschulung.
-
-II.
-
-Verfahren 3)
-
-§ 3
-Abklärung,
-Antrag und
-3)
-Anordnung
-
 2
 
-1
-Die Anordnung einer Sonderschulung setzt eine Abklärung voraus.
-2 Die Abklärung der Sonderschulbedürftigkeit kann mittels begründetem Gesuch veranlasst werden durch die Erziehungsberechtigten, die Klassenlehrerin bzw. den Klassenlehrer, die Kindergärtnerin bzw. den Kindergärtner, die Ärztin bzw. den Arzt oder die Früherzieherin bzw. den Früherzieher. Die Erziehungsberechtigten sind
-in jedem Fall zur Mitsprache berechtigt.
-3
-Die Abklärung erfolgt in der Regel durch die kantonalen Unterstützungsdienste. Im Frühbereich erfolgt die Zuweisung in der Re3)
-gel durch die Ärztin bzw. den Arzt.
-4
-Die kantonalen Unterstützungsdienste beantragen den Status und
-den Rahmenvorschlag eines Massnahmenpakets bei der Schulbe3)
-hörde.
-5 Die Schulbehörde beantragt den Status und den Rahmenvorschlag eines Massnahmenpakets bei der Abteilung Sonderpäda3)
-gogik, die für die formale und fachliche Überprüfung zuständig ist.
-6 Gestützt auf den Entscheid der Abteilung Sonderpädagogik ver3)
-fügt die Schulbehörde die Massnahme.
-7 Die Abteilung Sonderpädagogik erteilt die Kostengutsprache. 4)
+9)
+
+Für Kinder und Jugendliche, die eine Behinderung gemäss § 1
+Abs. 1 haben, bestehen folgende Arten von Sonderschulungen:
+a) Integrative Sonderschulung für Kinder und Jugendliche mit einer Behinderung;
+b) Unterricht für Kinder und Jugendliche mit einer geistigen Behinderung;
+c) Unterricht für Kinder und Jugendliche mit einer Körperbehinderung oder mit einer tiefgreifenden Entwicklungsstörung;
+d) Unterricht für Kinder und Jugendliche mit einer schweren Verhaltensauffälligkeit;
+e) Unterricht für Kinder und Jugendliche mit einer Sprachbehinderung;
+f) Unterricht für Kinder und Jugendliche mit einer Sinnesbehinderung;
+g) Unterricht für Kinder und Jugendliche mit einer Mehrfachbehinderung;
+h) Unterricht für Kinder und Jugendliche mit weiteren Behinderungen.
 
 Schaffhauser Rechtsbuch 1997
 
-411.222
-
 Sonderschulverordnung
 
-8 In speziellen Fällen steht bei der Abklärung und Umsetzung von
-Sonderschulmassnahmen der Sozialdienst des Erziehungsdepar4)
+II.
+
+411.222
+
+Verfahren 3)
+
+§3
+1
+Die Anordnung einer Sonderschulung setzt eine Abklärung vor- Abklärung,
+Antrag und
+aus.
+3)
+Anordnung
+2 Die Abklärung der Sonderschulbedürftigkeit kann mittels begründetem Gesuch veranlasst werden durch die Erziehungsberechtigten, die Klassenlehrerin bzw. den Klassenlehrer, die Kindergärtnerin bzw. den Kindergärtner, die Ärztin bzw. den Arzt oder die Früherzieherin bzw. den Früherzieher. Die Erziehungsberechtigten sind
+in jedem Fall zur Mitsprache berechtigt.
+3 Die Abklärung erfolgt in der Regel durch die kantonalen Unterstützungsdienste. Im Frühbereich erfolgt die Zuweisung in der Re3)
+gel durch die Ärztin bzw. den Arzt.
+4 Das Abklärungsverfahren bezieht sowohl die Funktionseinschränkungen als auch die Bedingungen im familiären und schulischen
+Umfeld mit ein und beschreibt die anzustrebenden Entwicklungs9)
+und Bildungsziele.
+5 Die im Abklärungsverfahren erhobenen Informationen dienen zur
+Entscheidung, ob eine Massnahme der Sonderschulung angezeigt
+ist. Die Entscheidungsfindung erfolgt nach dem Grundsatz der Verhältnismässigkeit und unter Berücksichtigung der vom Kanton vor9)
+gesehenen Angebote.
+6 Die kantonalen Unterstützungsdienste beantragen den Status und
+den Rahmenvorschlag eines Massnahmenpakets bei der Schulbe9)
+hörde.
+7 Die Schulbehörde beantragt den Status und den Rahmenvorschlag eines Massnahmenpakets bei der Abteilung Sonderpäda9)
+gogik, die für die formale und fachliche Überprüfung zuständig ist.
+8 Gestützt auf den Entscheid der Abteilung Sonderpädagogik ver9)
+fügt die Schulbehörde die Massnahme.
+9)
+9
+Die Abteilung Sonderpädagogik erteilt die Kostengutsprache.
+10 In speziellen Fällen steht bei der Abklärung und Umsetzung von
+Sonderschulmassnahmen der Sozialdienst des Erziehungsdepar9)
 tements beratend, vermittelnd und ausführend zur Verfügung.
 
-§ 4
+§4
 
 3)
 
-1 Der schriftlich begründete und mit einer Rechtsmittelbelehrung Rekurs3)
+1
+Der schriftlich begründete und mit einer Rechtsmittelbelehrung Rekurs- 3)
 versehene Entscheid der Schulbehörde kann mit Rekurs beim Er- möglichkeit
 ziehungsrat angefochten werden. Die Rekursfrist beträgt 20 Tage.
 2 Das Verfahren richtet sich nach den Vorschriften des Gesetzes
 über den Rechtsschutz in Verwaltungssachen.
 
-§ 5
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+3
+
+411.222
+
+Sonderschulverordnung
+
+§5
+Privatschulung
 
 3)
 
-Sonderschulung, die nicht basierend auf von den kantonalen Un- Privatschulung
-terstützungsdiensten vorgenommene oder vom Erziehungsdepartement bewilligte Abklärungen bzw. ohne Kostengutsprache der
+Sonderschulung, die nicht basierend auf von den kantonalen Unterstützungsdiensten vorgenommene oder vom Erziehungsdepartement bewilligte Abklärungen bzw. ohne Kostengutsprache der
 Abteilung Sonderpädagogik angeordnet wurde, gilt als Privatschulung. Es entfällt jede Leistungspflicht von Kanton und Gemeinden.
 
-III.
-
-Sonderschulung im Kanton Schaffhausen 3)
-
+III. Sonderschulung im Kanton Schaffhausen 3)
 1.
 
 Öffentliche und private Sonderschulung
 
 3)
 
-§ 6
-1
-Die öffentlichen Sonderschuleinrichtungen im Kanton werden un- Öffentliche
-ter dem Namen „Schaffhauser Sonderschulen“ als eine selbststän- Sonderschu3)
-dige öffentlich-rechtliche Anstalt des Kantons mit eigener Rechts- lung
-persönlichkeit und Sitz in Schaffhausen geführt.
-2 … 8)
-8)
-3
-…
+§6
+Öffentliche
+Sonderschulung 3)
 
-§ 7
-Die Eröffnung und der Betrieb von privaten Sonderschulen bedür- Private Sonderschulung 3)
-fen der Bewilligung des Erziehungsrates.
+Die öffentlichen Sonderschuleinrichtungen im Kanton werden unter dem Namen „Schaffhauser Sonderschulen“ als eine selbstständige öffentlich-rechtliche Anstalt des Kantons mit eigener Rechtspersönlichkeit und Sitz in Schaffhausen geführt.
+2 … 8)
+3 … 8)
+
+Private Sonderschulung 3)
+
+Die Eröffnung und der Betrieb von privaten Sonderschulen bedürfen der Bewilligung des Erziehungsrates.
 2 Über die Bewilligung hinaus kann der Erziehungsrat einer privaten
 Sonderschule die Berechtigung zuerkennen, Gelder der öffentlichen Hand zu beanspruchen, wenn:
 a) ihr Angebot einem ausgewiesenen öffentlichen Bedürfnis entspricht und nicht einen unverhältnismässig hohen Aufwand
 erfordert;
 b) sie grundsätzlich allen Bevölkerungskreisen offen steht.
-3 Voraussetzungen und Umfang der Unterstützung richten sich
+3
+Voraussetzungen und Umfang der Unterstützung richten sich
 sinngemäss nach den für die öffentlichen Sonderschulen geltenden
 Regelungen.
+
 1
 
-Schaffhauser Rechtsbuch 1997
+§7
+1
 
-1/2012
-
-3
-
-411.222
-
-Sonderschulverordnung
-
-§ 8
+§8
 Pflicht zur
 Aufnahme
+
+4
 
 Sonderschulen, die Gelder der öffentlichen Hand beanspruchen,
 sind grundsätzlich zur Aufnahme von Kindern und Jugendlichen
 aus dem Kanton Schaffhausen, für welche eine Sonderschulung
 angeordnet wurde, verpflichtet.
 
-2.
-§ 9
-
-Betrieb und Organisation
-3)
-
-Sonderpädagogische
-Kompetenz3)
-zentren
-
-In folgenden Bereichen bestehen sonderpädagogische Kompetenzzentren im Kanton Schaffhausen:
-a) Kompetenzzentrum im Frühbereich;
-b) Kompetenzzentrum im Bereich Sprach- und Hörbehinderung;
-c) Kompetenzzentrum im Bereich schwere Verhaltensauffälligkeit;
-d) Kompetenzzentrum im Bereich geistige und körperliche Behinderung.
-
-Klassengrösse
-
-Die Klassengrösse richtet sich nach Art und Grad der Behinderungen der Kinder und Jugendlichen. Sie soll in der Regel vier Kinder bzw. Jugendliche nicht unter- und zehn Kinder bzw. Jugendliche nicht überschreiten.
-2
-In Sprachheilkindergärten und in der Sprachheilschule soll in der
-Regel die Zahl von acht Kindern nicht unter- und jene von zwölf
-Kindern nicht überschritten werden.
-3
-Therapien sind mit dem einzelnen Kind bzw. Jugendlichen oder in
-Kleingruppen durchzuführen.
-
-§ 10
-1
-
-§ 11
-Teilstationäre
-und stationäre
-Unterbringung
-sowie
-Tagesbetreuung
-
-3)
-
-Die sonderpädagogischen Kompetenzzentren im Kanton Schaffhausen bieten teilstationäre und stationäre Unterbringung sowie
-Tagesbetreuung im Rahmen der Leistungsvereinbarung an.
-
-3)
-
-§ 12
-Schülerpensen
-und Schulung
-
-4
-
-1 Die Schülerpensen richten sich nach den Pensenrichtlinien der
-Regelschule. Aufgrund geographischer oder behindertenspezifischer Gegebenheiten können diese unterschritten werden, in der
-Regel jedoch nicht um mehr als 20 Prozent.
-
 Schaffhauser Rechtsbuch 1997
 
 411.222
 
 Sonderschulverordnung
 
+2.
+§9
+
+Betrieb und Organisation
+3)
+
+In folgenden Bereichen bestehen sonderpädagogische Kompe- Sonderpädagogische
+tenzzentren im Kanton Schaffhausen:
+Kompetenz3)
+zentren
+a) Kompetenzzentrum im Frühbereich;
+b) Kompetenzzentrum im Bereich Sprach- und Hörbehinderung;
+c) Kompetenzzentrum im Bereich schwere Verhaltensauffälligkeit;
+d) Kompetenzzentrum im Bereich geistige und körperliche Behinderung.
+§ 10
+Die Klassengrösse richtet sich nach Art und Grad der Behinde- Klassengrösse
+rungen der Kinder und Jugendlichen. Sie soll in der Regel vier Kinder bzw. Jugendliche nicht unter- und zehn Kinder bzw. Jugendliche nicht überschreiten.
+2 In Sprachheilkindergärten und in der Sprachheilschule soll in der
+Regel die Zahl von acht Kindern nicht unter- und jene von zwölf
+Kindern nicht überschritten werden.
+3 Therapien sind mit dem einzelnen Kind bzw. Jugendlichen oder in
+Kleingruppen durchzuführen.
+1
+
+§ 11
+
+3)
+
+Die sonderpädagogischen Kompetenzzentren im Kanton Schaff- Teilstationäre
+stationäre
+hausen bieten teilstationäre und stationäre Unterbringung sowie und
+Unterbringung
+Tagesbetreuung im Rahmen der Leistungsvereinbarung an.
+sowie
+Tagesbetreuung
+3)
+
+§ 12
+1 Die Schülerpensen richten sich nach den Pensenrichtlinien der Schülerpensen
+Regelschule. Aufgrund geographischer oder behindertenspezifi- und Schulung
+scher Gegebenheiten können diese unterschritten werden, in der
+Regel jedoch nicht um mehr als 20 Prozent.
 2 Die Schulung orientiert sich an den rechtlichen Grundlagen des
 Kantons Schaffhausen für die Sonderschulung und soweit möglich
 am kantonalen Lehrplan.
@@ -258,26 +260,36 @@ am kantonalen Lehrplan.
 Pro Klasse sind die Stellen einer verantwortlichen Lehrperson so- Lehrstellen pro
 Klasse
 wie der notwendigen Fach- und Hilfskräfte zu besetzen.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+5
+
+411.222
+
+Sonderschulverordnung
+
 § 14
 
 3)
 
-Die Anzahl der Stellen und der Anteil des ausgebildeten Fachper- Stellen im
-der
-sonals in den Kompetenzzentren im Kanton Schaffhausen werden Bereich
+Stellen im
+Bereich der
 teilstationären
-in der Leistungsvereinbarung geregelt.
 und stationären
-§ 15
-
 Unterbringung
 sowie bei der
 Tagesbetreuung
-3)
+
+Die Anzahl der Stellen und der Anteil des ausgebildeten Fachpersonals in den Kompetenzzentren im Kanton Schaffhausen werden
+in der Leistungsvereinbarung geregelt.
 
 Ausbildung des
-Ausbildungsmässige Voraussetzungen sind:
 Personals
+
+Ausbildungsmässige Voraussetzungen sind:
 a) für die Leiterin bzw. den Leiter einer Sonderschule oder eines
 Sonderschulheims kumulativ:
 1. sonderpädagogische Ausbildung;
@@ -286,100 +298,98 @@ Sonderschulheims kumulativ:
 b) für Lehrpersonen mit Klassenverantwortung ein von der EDK
 anerkannter pädagogischer Grundberuf sowie eine sonderpädagogische Ausbildung;
 c)
-für Sozialpädagoginnen bzw. Sozialpädagogen sowie für Pflegeeltern das Diplom einer Fach- bzw. Fachhochschule für
+für Sozialpädagoginnen bzw. Sozialpädagogen sowie für
+Pflegeeltern das Diplom einer Fach- bzw. Fachhochschule für
 Sozialpädagogik oder einer gleichwertigen Ausbildung;
 d) für Betreuerinnen bzw. Betreuer im Behindertenbereich ein
 entsprechendes Diplom einer Fachschule;
 e) für die Tätigkeit als Therapeutin oder Therapeut eine anerkannte Ausbildung im Fachgebiet.
 
-§ 16
-Die Weiterbildung des Personals aller Sonderschulinstitutionen ist Weiterbildung
+Weiterbildung
 des Personals
+
+Die Weiterbildung des Personals aller Sonderschulinstitutionen ist
 auf geeignete Weise zu fördern, insbesondere durch:
 a) die Ermöglichung des Besuches von Veranstaltungen, Seminarien, Kursen und Konferenzen, die der Vertiefung der Berufskenntnisse dienen;
 b) die Veranstaltung von kantonalen Kursen und Tagungen.
-2 Für die Anrechnung der Weiterbildungskosten bleibt § 8 der regierungsrätlichen Verordnung über die Beiträge des Kantons an die
+2
+Für die Anrechnung der Weiterbildungskosten bleibt § 8 der regierungsrätlichen Verordnung über die Beiträge des Kantons an die
 Sonderschulung vorbehalten.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2012
-
-5
-
-411.222
-
-Sonderschulverordnung
-
 3 Weiterbildungskurse und schulinterne Konferenzen finden in der
 Regel ausserhalb der Unterrichtszeit statt. Bei ausfallenden Unterrichts- und Therapiestunden sind in Bezug auf die Stellvertretung
 schulinterne Lösungen anzustreben.
 
+3)
+
+§ 15
+
+§ 16
+
+6
+
+1
+
+Schaffhauser Rechtsbuch 1997
+
+Sonderschulverordnung
+
+411.222
+
 § 17
-Entscheidungsbefugnis für
+Über die Gleichwertigkeit von Ausbildungen und Ausnahmen zu Entscheidungsfür
+den vorstehenden Bestimmungen entscheidet das Erziehungsde- befugnis
 Ausnahmefälle
-
-Über die Gleichwertigkeit von Ausbildungen und Ausnahmen zu
-den vorstehenden Bestimmungen entscheidet das Erziehungsdepartement.
+partement.
 § 18
-
-Regelung der
-Einzelheiten
-
-Die Einzelheiten von Betrieb und Organisation werden in der zwischen dem Kanton und den Sonderschulen abzuschliessenden
+Die Einzelheiten von Betrieb und Organisation werden in der zwi- Regelung der
+schen dem Kanton und den Sonderschulen abzuschliessenden Einzelheiten
 Leistungsvereinbarung geregelt.
 § 19
 
-Aufsicht
-
 3)
 
-1
-Im schulischen Bereich unterstehen die Sonderschulen im Kanton
+1 Im schulischen Bereich unterstehen die Sonderschulen im Kanton Aufsicht
 Schaffhausen gemäss Schulgesetz der Aufsicht des Erziehungsrates und des Erziehungsdepartementes.
 2 Die Aufsichtsfunktion übt die Abteilung Sonderpädagogik aus.
 
 3.
 
+Unterstellung von Einrichtungen der Sonderschulung
+5)
+unter die IVSE
+
 § 19a
-Verfahren und
-5)
-Zuständigkeit
 
-6
-
-Unterstellung von Einrichtungen der
-5)
-Sonderschulung unter die IVSE
 5)
 
-1 Auf Antrag einer Einrichtung der Sonderschulung veranlasst die
-Abteilung Sonderpädagogik die Unterstellung der Einrichtung oder
+1
+Auf Antrag einer Einrichtung der Sonderschulung veranlasst die Verfahren und5)
+Abteilung Sonderpädagogik die Unterstellung der Einrichtung oder Zuständigkeit
 einzelner Abteilungen unter die Interkantonale Vereinbarung für
 soziale Einrichtungen (IVSE) vom 13. Dezember 2002, wenn die
 Voraussetzungen der IVSE erfüllt sind.
 2 Die Abteilung Sonderpädagogik prüft die Erfüllung der Voraussetzungen regelmässig. Sind diese nicht mehr erfüllt, kann sie die Unterstellung einer Einrichtung einer Sonderschulung oder einzelner
 Abteilungen unter die IVSE widerrufen.
 
-Schaffhauser Rechtsbuch 1997
-
-Sonderschulverordnung
-
-IV.
-
-411.222
-
-Übergangs- und Schlussbestimmungen
-
+IV. Übergangs- und Schlussbestimmungen
 § 20
-1
-Diese Verordnung findet Anwendung auf alle zur Zeit ihres In- ÜbergangsKraft-Tretens noch nicht rechtskräftig abgeschlossenen Fälle. Vor- bestimmung,
+1 Diese Verordnung findet Anwendung auf alle zur Zeit ihres InÜbergangsKraft-Tretens noch nicht rechtskräftig abgeschlossenen Fälle. Vor- bestimmung,
 In-Kraft-Treten
 behalten bleibt Abs. 3.
 2 Diese Verordnung tritt nach der Genehmigung durch den Regierungsrat am 1. Januar 2005 in Kraft und ersetzt, unter dem Vorbehalt von Abs. 3, die Verordnung des Erziehungsrates über das
 Sonderschulwesen (Sonderschulverordnung) vom 19. August
+
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+7
+
+411.222
+
+Sonderschulverordnung
 1)
+
 1993. Sie ist im Amtsblatt zu veröffentlichen und in die kantonale
 Gesetzessammlung aufzunehmen.
 3 Die Verordnung des Erziehungsrates über das Sonderschulwesen
@@ -393,27 +403,13 @@ Fussnoten:
 1) Amtsblatt 2004, S. 1791.
 3) Fassung gemäss ERB vom 12. Dezember 2007, in Kraft getreten am
 1. Januar 2008 (Amtsblatt 2008, S. 25).
-4) Eingefügt durch ERB vom 12. Dezember 2007, in Kraft getreten am
-1. Januar 2008 (Amtsblatt 2008, S. 25).
 5) Eingefügt durch ERB vom 11. Februar 2009, in Kraft getreten am
 1. Januar 2009 (Amtsblatt 2009, S. 291).
-6) Fassung gemäss ERB vom 13. April 2011, in Kraft getreten am
-1. Mai 2011 (Amtsblatt 2011, S. 554).
-7) Eingefügt durch ERB vom 13. April 2011, in Kraft getreten am 1. Mai
-2011 (Amtsblatt 2011, S. 554).
 8) Aufgehoben durch ERB vom 13. April 2011, in Kraft getreten am
 1. Mai 2011 (Amtsblatt 2011, S. 554).
-
-Schaffhauser Rechtsbuch 1997
-
-1/2012
-
-7
-
-411.222
+9) Fassung gemäss ERB vom 26. September 2012, in Kraft getreten
+am 1. Januar 2013 (Amtsblatt 2012, S. 1449).
 
 8
-
-Sonderschulverordnung
 
 Schaffhauser Rechtsbuch 1997
