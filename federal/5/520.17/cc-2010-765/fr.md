@@ -4,8 +4,8 @@ sr: "520.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/765"
 title: "Ordonnance du 20 octobre 2010 sur l'organisation des interventions en cas d'événement ABC et d'événement naturel (Ordonnance sur les interventions ABCN)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/765/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-765-20110101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/765/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-765-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en cas d’événement ABC et d’événement naturel
 520.17
 
 (Ordonnance sur les interventions ABCN)
-du 20 octobre 2010 (Etat le 1er janvier 2011)
+du 20 octobre 2010 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection
@@ -501,30 +501,34 @@ Art. 13
 Intervention
 
 En cas d’événement, l’EMF ABCN peut se charger de la coordination à la demande
-du Département fédéral de l'intérieur, du Département fédéral de l'économie ou du
-Département fédéral de l'environnement, des transports, de l'énergie et de la communication.
+du Département fédéral de l'intérieur, du Département fédéral de l'économie, de la
+formation et de la recherche7 ou du Département fédéral de l'environnement, des
+transports, de l'énergie et de la communication.
 Art. 14
 
 Tâches
 
 Les offices fédéraux suivants gèrent un centre national d’assistance et d’information
 et une ligne d’information d’urgence destinée à la population du pays:
+a.
+
+7
 
 6
 
-a.
-
 l’OFSP, en cas d’événement impliquant des organismes pathogènes pour
 l’être humain;
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+Ordonnance sur les interventions ABCN
+
+520.17
 
 b.
 
 l’OVF, en cas d’événement impliquant des organismes pathogènes pour les
 animaux;
-
-Ordonnance sur les interventions ABCN
-
-520.17
 
 c.
 
@@ -595,7 +599,6 @@ l’OFPP, en cas d’événement impliquant des toxiques chimiques de combat
 b.
 
 les éléments d’intervention du DDPS.
-
 7
 
 520.17
@@ -798,16 +801,16 @@ Annexe 2
 Abrogation et modification du droit en vigueur
 I
 L’ordonnance du 17 octobre 2007 relative à l’organisation d’intervention en cas
-d’augmentation de la radioactivité7 est abrogée.
+d’augmentation de la radioactivité8 est abrogée.
 II
 Les ordonnances ci-après sont modifiées comme suit:
-...8
+...9
 
-7
 8
+9
 
 [RO 2007 4943, 2008 5747 annexe ch. 11].
-Les modifications peuvent être consultées au RO 2010 5395.
+Les mod. peuvent être consultées au RO 2010 5395.
 
 11
 
