@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "123.21"
 title: "Verordnung über die Geschäftsführung der Amtschreibereien"
 lang: "de"
-version: "2012-05-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/123.21/versions/3949/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/123.21/versions/4040/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15643"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Geschäftsführung der Amtschreibereien
 
 (Amtschreibereiverordnung)
 
-Vom 17.02.1958 (Stand 01.05.2012)
+Vom 17.02.1958 (Stand 01.01.2013)
 
 Das Obergericht des Kantons Solothurn
 
@@ -78,6 +78,7 @@ verordnet:
   -  die Verfügungen von Todes wegen;
   -  alle übrigen öffentlichen Urkunden, wie Eheverträge, Verpfründungsverträge, soweit es sich nicht um Erbeinsetzungen handelt und Beurkundungen aus dem Gesellschaftsrecht.
 - f) Kontrolle der freiwilligen Steigerungen.
+- g)\* Kontrolle der Vorsorgeaufträge: In ihr sind alle Vorsorgeaufträge zu verzeichnen.
 
 ###### § 9 2. Register
 
@@ -88,7 +89,7 @@ verordnet:
 - c)\* Register der güterrechtlichen Erklärungen.
 - d) Register der Wechselproteste.
 - e) Register der Landverkäufe nach Bodenrecht.
-- f)\* Register der Bevormundeten, Verbeirateten und Verbeiständeten.
+- f)\* Register der bevormundeten und verbeiständeten Personen.
 
 ###### § 10\* V. Akteneinsicht 1. anwendbares Recht
 
@@ -292,7 +293,7 @@ verordnet:
 
 ###### § 38<sup>bis</sup>\* 5. Einbinden
 
-<sup>1</sup> Das Einbinden von Urkunden (§§ 54, 60, 66, 98, 116, 137) hat in einfacher und zweckmässiger Weise zu erfolgen.
+<sup>1</sup> Das Einbinden von Urkunden (§§ 54, 60, 66, 98, 116, 129<sup>bis</sup>, 137) hat in einfacher und zweckmässiger Weise zu erfolgen.\*
 
 ###### § 38<sup>ter</sup>\* …
 
@@ -376,11 +377,11 @@ verordnet:
 
 ###### § 52 10. Verschiedene Bestimmungen
 
-<sup>1</sup> Veräussert der Inhaber der elterlichen Gewalt Liegenschaften der Kinder, kann der Amtschreiber die zuständige Vormundschaftsbehörde benachrichtigen.
+<sup>1</sup> Beim Erwerb und der Veräusserung von Grundstücken von verbeiständeten oder minderjährigen Personen ist die Stellungnahme der Kindes- und Erwachsenenschutzbehörde einzuholen, ob das Geschäft ihre Zustimmung oder die Mitwirkung eines Beistands benötigt.\*
 
-<sup>2</sup> Bei der freihändigen Veräusserung von Grundstücken durch Personen, die unter Verwaltungsbeiratschaft stehen, ist die Ermächtigung der Vormundschaftsbehörde und der vormundschaftlichen Aufsichtsbehörde einzuholen. Das gleiche gilt bei Verwaltungsbeistandschaft, wenn der Verbeiständete dem Beistand die Ermächtigung nicht selber erteilen kann.\*
+<sup>2</sup> …\*
 
-<sup>3</sup> Bei der Veräusserung von Grundstücken von unter Mitwirkungsbeiratschaft stehenden Personen genügt die Mitwirkung des Beirates.\*
+<sup>3</sup> …\*
 
 ###### § 53 11. Veröffentlichung
 
@@ -655,7 +656,7 @@ verordnet:
 
 <sup>1</sup> Das Begehren um Bewilligung eines öffentlichen Inventars ist innert der bundesrechtlichen Monatsfrist beim zuständigen Amtschreiber einzureichen.\*
 
-<sup>2</sup> Der Amtschreiber teilt seinen Entscheid den Erben und der Vormundschaftsbehörde des Wohnsitzes des Erblassers mit (§ 205 EG ZGB).
+<sup>2</sup> Der Amtschreiber teilt seinen Entscheid den Erben sowie der Kindes- und Erwachsenenschutzbehörde des Wohnsitzes des Erblassers mit (§ 205 EG ZGB).\*
 
 ###### § 100 2. Rechnungsruf
 
@@ -753,9 +754,9 @@ verordnet:
 
 ###### § 118\* …
 
-###### § 119 4. Vormundschaftsinventar
+###### § 119 4. Inventar im Kindes- und Erwachsenenschutz\*
 
-<sup>1</sup> Die Aufnahme eines öffentlichen Inventars über das Vermögen eines Bevormundeten erfolgt auf Anordnung des Vorstehers des Oberamtes[^4] durch den Amtschreiber.
+<sup>1</sup> Die Aufnahme eines öffentlichen Inventars über das Vermögen einer bevormundeten oder verbeiständeten Person erfolgt auf Anordnung der Kindes- und Erwachsenenschutzbehörde durch den Amtschreiber.\*
 
 ###### § 120 5. Schenkung auf den Todesfall
 
@@ -809,6 +810,10 @@ verordnet:
 <sup>1</sup> Abschriften von Wechselprotesten im Sinne von Artikel 1040 des Schweizerischen Obligationenrechts sind mit einer besonderen Ordnungsnummer zu versehen.
 
 <sup>2</sup> Die Abschrift kann in einem Schreibmaschinen-Durchschlag bestehen.\*
+
+###### § 129<sup>bis</sup>\* 9. Vorsorgeaufträge
+
+<sup>1</sup> Die Vorsorgeaufträge sind fortlaufend zu nummerieren, in periodischen Abständen einzubinden und in geeigneter Form aufzubewahren.
 
 ###### § 130\* XIV. Öffentliche Versteigerung 1. Bewilligung
 
@@ -963,11 +968,11 @@ verordnet:
 
 ###### § 153\* Führung der Amtschreibereien
 
-<sup>1</sup> Die Führung der Amtschreibereien richtet sich nach § 18<sup>bis</sup> und § 18<sup>ter</sup> der Verordnung über die Organisation des Regierungsrates und der Verwaltung[^5].
+<sup>1</sup> Die Führung der Amtschreibereien richtet sich nach § 18<sup>bis</sup> und § 18<sup>ter</sup> der Verordnung über die Organisation des Regierungsrates und der Verwaltung[^4].
 
 ###### § 154\* 2. Formulargestaltung
 
-<sup>1</sup> Der Amtschreiberei-Inspektor erstellt Vorlagen für öffentliche Urkunden. Die Fach-Amtschreiberkonferenz[^6] (§ 18<sup>ter</sup> Absatz 2 der Verordnung über die Organisation des Regierungsrates und der Verwaltung[^7]) nimmt zu den Entwürfen Stellung.
+<sup>1</sup> Der Amtschreiberei-Inspektor erstellt Vorlagen für öffentliche Urkunden. Die Fach-Amtschreiberkonferenz[^5] (§ 18<sup>ter</sup> Absatz 2 der Verordnung über die Organisation des Regierungsrates und der Verwaltung[^6]) nimmt zu den Entwürfen Stellung.
 
 # 7. Übergangsbestimmungen
 
@@ -1097,6 +1102,16 @@ GS 81, 13
 | 24.02.2009 | 01.05.2009 | § 38<sup>ter</sup> | aufgehoben | - |
 | 23.01.2012 | 01.05.2012 | § 25 Abs. 2, a) | geändert | GS 2012, 3 |
 | 23.01.2012 | 01.05.2012 | § 25 Abs. 2, b) | geändert | GS 2012, 3 |
+| 03.09.2012 | 01.01.2013 | § 8 Abs. 1, g) | eingefügt | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 9 Abs. 1, f) | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 38<sup>bis</sup> Abs. 1 | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 52 Abs. 1 | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 52 Abs. 2 | aufgehoben | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 52 Abs. 3 | aufgehoben | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 99 Abs. 2 | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 119 | Sachüberschrift geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 119 Abs. 1 | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 129<sup>bis</sup> | eingefügt | GS 2012, 55 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1107,8 +1122,10 @@ GS 81, 13
 | § 1 Abs. 1<sup>bis</sup> | 14.11.2006 | 01.01.2007 | aufgehoben | - |
 | § 7 | 27.08.1986 | 01.01.1987 | aufgehoben | - |
 | § 8 Abs. 1, e), 2. | 27.08.1986 | 01.01.1987 | geändert | - |
+| § 8 Abs. 1, g) | 03.09.2012 | 01.01.2013 | eingefügt | GS 2012, 55 |
 | § 9 Abs. 1, c) | 27.08.1986 | 01.01.1987 | geändert | - |
 | § 9 Abs. 1, f) | 27.08.1986 | 01.01.1987 | geändert | - |
+| § 9 Abs. 1, f) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 10 | 27.08.1986 | 01.01.1987 | totalrevidiert | - |
 | § 11 | 27.08.1986 | 01.01.1987 | totalrevidiert | - |
 | § 12 | 27.08.1986 | 01.01.1987 | totalrevidiert | - |
@@ -1137,6 +1154,7 @@ GS 81, 13
 | § 34 Abs. 3 | 22.12.1987 | 01.01.1988 | eingefügt | - |
 | § 36 Abs. 1 | 22.12.1987 | 01.01.1988 | geändert | - |
 | § 38<sup>bis</sup> | 27.08.1986 | 01.01.1987 | eingefügt | - |
+| § 38<sup>bis</sup> Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 38<sup>ter</sup> | 24.02.2009 | 01.05.2009 | aufgehoben | - |
 | § 41 | 22.12.1987 | 01.01.1988 | totalrevidiert | - |
 | § 42 | 22.12.1987 | 01.01.1988 | totalrevidiert | - |
@@ -1144,8 +1162,11 @@ GS 81, 13
 | § 48 | 27.08.1986 | 01.01.1987 | totalrevidiert | - |
 | § 50 Abs. 2 | 27.08.1986 | 01.01.1987 | geändert | - |
 | § 50 Abs. 6 | 27.08.1986 | 01.01.1987 | geändert | - |
+| § 52 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 52 Abs. 2 | 27.08.1986 | 01.01.1987 | geändert | - |
+| § 52 Abs. 2 | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 55 |
 | § 52 Abs. 3 | 27.08.1986 | 01.01.1987 | geändert | - |
+| § 52 Abs. 3 | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 55 |
 | § 54 | 27.08.1986 | 01.01.1987 | totalrevidiert | - |
 | § 55 Abs. 2 | 27.08.1986 | 01.01.1987 | aufgehoben | - |
 | § 60 | 27.08.1986 | 01.01.1987 | totalrevidiert | - |
@@ -1181,17 +1202,21 @@ GS 81, 13
 | § 97 | 27.08.1986 | 01.01.1987 | totalrevidiert | - |
 | § 98 | 27.08.1986 | 01.01.1987 | totalrevidiert | - |
 | § 99 Abs. 1 | 27.08.1986 | 01.01.1987 | geändert | - |
+| § 99 Abs. 2 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 113 Abs. 1 | 27.08.1986 | 01.01.1987 | geändert | - |
 | § 114 Abs. 1 | 22.12.1987 | 01.01.1988 | geändert | - |
 | § 114 Abs. 3 | 27.08.1986 | 01.01.1987 | geändert | - |
 | § 115 Abs. 3 | 27.08.1986 | 01.01.1987 | eingefügt | - |
 | § 117 Abs. 1 | 22.12.1987 | 01.01.1988 | geändert | - |
 | § 118 | 27.08.1986 | 01.01.1987 | aufgehoben | - |
+| § 119 | 03.09.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 55 |
+| § 119 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 121 Abs. 2 | 23.10.2006 | 01.01.2007 | geändert | - |
 | § 122 | 27.08.1986 | 01.01.1987 | totalrevidiert | - |
 | § 123 Abs. 1 | 27.08.1986 | 01.01.1987 | geändert | - |
 | § 124 Abs. 1, f) | 23.10.2006 | 01.01.2007 | geändert | - |
 | § 129 Abs. 2 | 27.08.1986 | 01.01.1987 | geändert | - |
+| § 129<sup>bis</sup> | 03.09.2012 | 01.01.2013 | eingefügt | GS 2012, 55 |
 | § 130 | 27.08.1986 | 01.01.1987 | totalrevidiert | - |
 | § 130<sup>bis</sup> | 27.08.1986 | 01.01.1987 | eingefügt | - |
 | § 131 | 27.08.1986 | 01.01.1987 | totalrevidiert | - |
@@ -1210,7 +1235,6 @@ GS 81, 13
 [^1]: BGS 211.1.
 [^2]: Die Aufzählungen wurden im ganzen Erlass gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
 [^3]: Bezeichnung im ganzen Erlass gemäss § 126 des Gemeindegesetzes vom 16. Februar 1992.
-[^4]: Bezeichnung gemäss § 126 des Gemeindegesetzes vom 16. Februar 1992.
-[^5]: BGS 122.112.
-[^6]: Bezeichnung vom 14.11.06.
-[^7]: BGS 122.112.
+[^4]: BGS 122.112.
+[^5]: Bezeichnung vom 14.11.06.
+[^6]: BGS 122.112.
