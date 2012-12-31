@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/131126/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/131128/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -141,7 +141,7 @@ Communes de la CRT 1/ Conférence régionale de Biel/Bienne- Seeland-Jura bernoi
 
 6. Bellmund
 
-64. Niederried bei Kallnach
+64. ... [Abrogé le 7. 11. 2012]
 
 7. Belprahon
 
@@ -218,7 +218,7 @@ Rapperswil (BE) (au plus tard dès le 1.1.2010)
 
 25. Diessbach bei Büren
 
-83. Ruppoldsried
+83. ... [Abrogé le 7. 11. 2012]
 
 26. Diesse
 
@@ -773,7 +773,7 @@ le 1.1.2010) [auparavant: CRT Emmental]
 
 40. Jegenstorf
 
-94. Trimstein
+94. ... [Abrogé le 7. 11. 2012]
 
 41. Kaufdorf
 
@@ -1017,3 +1017,5 @@ ROB 10–105 (II.); O sur les conférences régionales (OCR); en vigueur dès le
 ROB 11–6 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
 14.12.2011 O
 ROB 12–8 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2012
+7.11.2012 O
+ROB 12–104 (II.) O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2013
