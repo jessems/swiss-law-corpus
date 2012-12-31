@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Zolltarifgesetz vom 9. Oktober 1986 (ZTG)"
 short: "ZTG"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zolltarifgesetz
 632.10
 
 (ZTG)
-vom 9. Oktober 1986 (Stand am 1. Januar 2012)
+vom 9. Oktober 1986 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 28 und 29 der Bundesverfassung1,
@@ -216,18 +216,20 @@ festsetzen; er nimmt dabei Rücksicht auf die anderen Wirtschaftszweige.
 scheidungsgrundlage für die Festsetzung der Zollansätze notwendigen Daten bezüglich Importmengen und -preise landwirtschaftlicher Erzeugnisse.
 3 Erfordern die Marktverhältnisse häufige Anpassungen, so kann der Bundesrat diese
 
-Kompetenz dem Eidgenössischen Volkswirtschaftsdepartement übertragen.17
+Kompetenz dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF)17 übertragen.18
 4 Unter Vorbehalt von Artikel 13 Absatz 1 Buchstaben c und d dieses Gesetzes wer-
 
-den in den Artikeln 20–22 des Landwirtschaftsgesetzes vom 29. April 199818 folgende Grundsätze und Zuständigkeiten geregelt:
+den in den Artikeln 20–22 des Landwirtschaftsgesetzes vom 29. April 199819 folgende Grundsätze und Zuständigkeiten geregelt:
 
 14
 15
 
 16
 17
+
 18
 19
+20
 
 4
 
@@ -242,22 +244,20 @@ Zollkontingente;
 
 c.
 
-die Festlegung, Änderung und Verteilung von Zollkontingenten nach Artikel 4 Absatz 3 Buchstabe c für landwirtschaftliche Erzeugnisse.19
-
+die Festlegung, Änderung und Verteilung von Zollkontingenten nach Artikel 4 Absatz 3 Buchstabe c für landwirtschaftliche Erzeugnisse.20
 Eingefügt durch Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
 (AS 1997 2236; BBl 1997 II 1).
-Die Liste LIX-Schweiz-Liechtenstein wurde nicht in der Amtlichen Sammlung
-veröffentlicht. Ein Separatdruck kann bei der Eidgenössischen
-Zollverwaltung (Oberzolldirektion, Hauptabteilung Zolltarif, 3003 Bern,
-Telefax: 031/322 78 72) bezogen oder eingesehen werden (nur in französischer Sprache
-erhältlich).
-Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
-(AS 1995 1826; BBl 1994 IV 950).
+Die Liste LIX-Schweiz-Liechtenstein wird weder in der AS, noch in der SR veröffentlicht.
+Sie kann bei der Oberzolldirektion, Abteilung Zolltarif, 3003 Bern eingesehen oder bezogen werden (Tel. 031/322 67 11).
+Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995 (AS 1995
+1826; BBl 1994 IV 950).
+Ausdruck gemäss Ziff. I 16 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 Fassung gemäss Anhang Ziff. 3 des Landwirtschaftsgesetzes vom 29. April 1998,
 in Kraft seit 1. Jan. 1999 (AS 1998 3033; BBl 1996 IV 1).
 SR 910.1
-Fassung gemäss Anhang Ziff. 3 des Landwirtschaftsgesetzes vom 29. April 1998,
-in Kraft seit 1. Jan. 1999 (AS 1998 3033; BBl 1996 IV 1).
+Fassung gemäss Anhang Ziff. 3 des Landwirtschaftsgesetzes vom 29. April 1998, in Kraft
+seit 1. Jan. 1999 (AS 1998 3033; BBl 1996 IV 1).
 
 632.10
 
@@ -271,13 +271,12 @@ Schutzklauseln
 
 kann der Bundesrat die Ansätze des Generaltarifs für landwirtschaftliche Erzeugnisse
 vorübergehend erhöhen.
-2 In dringenden Fällen entscheidet das Eidgenössische Volkswirtschaftsdepartement.
-3 Das
+2 In dringenden Fällen entscheidet das WBF.
+3 Das WBF kann für die Anwendung der preislichen und mengenmässigen Schutz-
 
-Eidgenössische Volkswirtschaftsdepartement kann für die Anwendung der
-preislichen und mengenmässigen Schutzklauseln eine beratende Kommission einsetzen.
+klauseln eine beratende Kommission einsetzen.
 
-7. Abschnitt:20
+7. Abschnitt:21
 Berichterstattung, Genehmigung und Änderung des Zolltarifs
 Art. 12
 
@@ -289,20 +288,17 @@ er gleichzeitig Antrag auf entsprechende Änderung des Gesetzes.
 2 Die entsprechenden Verordnungen gelten längstens bis zum Inkrafttreten der sie
 
 ablösenden Gesetzesänderung oder bis zum Tage, an dem die Vorlage von der Bundesversammlung oder vom Volk abgelehnt wird.
-Art. 1321 22
+Art. 1322 23
 
 Vorläufige Anwendung von Abkommen und übrige Massnahmen
 
-1 Der Bundesrat erstattet der Bundesversammlung jährlich Bericht, wenn:23
+1 Der Bundesrat erstattet der Bundesversammlung jährlich Bericht, wenn:24
 
 a.
 
 er Abkommen vorläufig anwendet (Art. 4 Abs. 1);
 
-b.24
-
-Massnahmen nach den Artikeln 4–7 und 9a oder nach dem 6. Abschnitt getroffen werden;
-
+b.25 Massnahmen nach den Artikeln 4–7 und 9a oder nach dem 6. Abschnitt getroffen werden;
 c.
 
 Schwellenpreise neu festgesetzt werden;
@@ -316,23 +312,22 @@ Zollkontingentsmengen oder die zeitlichen Aufteilungen neu festgesetzt werden.
 nahmen, soweit diese nicht bereits aufgehoben worden sind, in Kraft bleiben, ergänzt
 oder geändert werden sollen.
 
-20
 21
 22
 23
-
 24
+
+25
 
 Ursprünglich 4. Abschn. Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit
 1. Juli 1995 (AS 1995 1826; BBl 1994 IV 950).
 Ursprünglich Art. 9.
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
-(AS 1995 1826; BBl 1994 IV 950).
-Fassung gemäss Ziff. I 1 des BG vom 24. März 2006 über die Neuregelung der
-Berichterstattung auf dem Gebiet der Aussenwirtschaftspolitik, in Kraft seit 1. Jan. 2007
-(AS 2006 4097; BBl 2006 1831).
-Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2236; BBl 1997 II 1).
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995 (AS 1995
+1826; BBl 1994 IV 950).
+Fassung gemäss Ziff. I 1 des BG vom 24. März 2006 über die Neuregelung der Berichterstattung auf dem Gebiet der Aussenwirtschaftspolitik, in Kraft seit 1. Jan. 2007 (AS 2006
+4097; BBl 2006 1831).
+Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997 (AS 1997
+2236; BBl 1997 II 1).
 
 5
 
@@ -340,7 +335,7 @@ Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
 
 Schweizerischer Zolltarif
 
-8. Abschnitt:25 Schlussbestimmungen
+8. Abschnitt:26 Schlussbestimmungen
 Art. 14
 
 Zollexpertenkommission
@@ -363,7 +358,7 @@ Art. 16
 
 nummern nennen, dem Generaltarif dieses Gesetzes an und setzt die geänderten
 Bestimmungen gleichzeitig mit diesem Gesetz in Kraft.
-2 Das Zolltarifgesetz vom 19. Juni 195926 wird aufgehoben.
+2 Das Zolltarifgesetz vom 19. Juni 195927 wird aufgehoben.
 
 Art. 17
 
@@ -372,33 +367,33 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 198827
+Datum des Inkrafttretens: 1. Januar 198828
 
-Schlussbestimmung28
+Schlussbestimmung29
 Der Bundesrat wird ermächtigt, im Generaltarif die Anpassungen vorzunehmen, welche aus dem Wegfall der Denaturierung von Brotgetreide im Zusammenhang mit der
 Aufhebung des Getreidegesetzes notwendig werden.
 
-25
 26
 27
 28
+29
 
 6
 
 Ursprünglich 7. Abschn. Die ursprünglichen Art. 12–15 wurden zu Art. 14–17.
 [AS 1959 1343]
 Art. 1 der V vom 4. Nov. 1987 (AS 1987 2309).
-Ziff. IV des BG vom 24. März 2000 über die Aufhebung des Getreidegesetzes,
-in Kraft seit 1. Juli 2001 (AS 2001 1539; BBl 1999 9261).
+Ziff. IV des BG vom 24. März 2000 über die Aufhebung des Getreidegesetzes, in Kraft
+seit 1. Juli 2001 (AS 2001 1539; BBl 1999 9261).
 
 Zolltarifgesetz
 
 632.10
 Anhänge 1 und 2
 
-Generaltarif29
+Generaltarif30
 
-29
+30
 
 Der Generaltarif und seine Änd. werden nach Art. 15 der Publikationsverordnung vom
 17. Nov. 2004 (SR 170.512.1) nicht in der Systematischen Sammlung veröffentlicht
