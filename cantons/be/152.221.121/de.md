@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/127511/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/127520/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -149,7 +149,7 @@ Kommission Rettungswesen,
 
 l
 
-Konsultationskommission SHG,
+Kommission für Sozial- und Existenzsicherungspolitik, [Fassung vom 24. 10. 2012]
 
 m Sanitätskollegium,
 n
@@ -324,9 +324,7 @@ Art. 9
 Das Generalsekretariat
 a
 
-koordiniert die dem Kanton gemäss Artikel 52 des Gesetzes vom 22. November 1989 über die fürsorgerische
-Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG [BSG 213.316]) übertragenen Aufgaben,
-[Fassung vom 22. 11. 2006]
+… [Aufgehoben am 24. 10. 2012]
 
 b
 
@@ -441,8 +439,10 @@ Personalwesens.
 
 l
 
-die Beratung und Information der Institutionen im Alters- und Behindertenbereich in Fachfragen sowie in Fragen des
-Finanz-, Rechnungs- und Personalwesens. [Entspricht dem bisherigen Buchstaben m]
+... [Aufgehoben am 1. 6. 2011]
+
+m die Bereitstellung der erforderlichen Plätze in geeigneten Einrichtungen und Heimen zum Vollzug der fürsorgerischen
+Unterbringung. [Eingefügt am 24. 10. 2012]
 
 3 Das Alters- und Behindertenamt betreut die kantonalen pädagogischen und sozialpädagogischen Institutionen der Gesundheits
 
@@ -508,8 +508,9 @@ e bis k]
 l
 
 die Prüfung der Sozialhilfeaufwendungen der Gemeinden im Hinblick auf die Zulassung zum Lastenausgleich, die
-Durchführung des Lastenausgleichs und die Festsetzung der Burgergutsbeiträge, [Die Buchstaben f bis l entsprechen den
-bisherigen Buchstaben e bis k]
+Durchführung des Lastenausgleichs und der mit dem Gesetz vom 1. Februar 2012 über den Kindes- und
+Erwachsenenschutz (KESG) [BSG 213.316] verbundenen Ausgleichszahlungen sowie die Festsetzung der
+Burgergutsbeiträge, [Fassung vom 24. 10. 2012]
 
 m Bewilligungen und die Aufsicht über die Leistungserbringer der institutionellen Sozialhilfe, [Fassung vom 1. 6. 2011]
 n
@@ -895,3 +896,5 @@ BAG 10–19, in Kraft am 1. 1. 2010
 BAG 11–56, in Kraft am 1. 7. 2011
 21.9.2011 V
 Kantonale Verordnung über die Tierarzneimittel, BAG 11–111 (Art. 17), in Kraft am 1. 1. 2012
+24.10.2012 V
+über den Kindes- und Erwachsenenschutz , BAG 12–97 (Art. 15), in Kraft am 1. 1. 2013
