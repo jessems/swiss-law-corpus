@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.175"
 title: "Verordnung über die Löhne besonderer Personalkategorien"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/418/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/420/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/87"
 format: "pdf"
 ---
@@ -13,13 +13,12 @@ format: "pdf"
 
 Verordnung
 über die Löhne besonderer Personalkategorien
-Vom 19. September 2001 (Stand 1. August 2011)
+Vom 19. September 2001 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 25 Abs. 1 des Gesetzes über die Grundzüge des Personalrechts
-(Personalgesetz, PersG) vom 16. Mai 2000 1) und § 2 Abs. 1 lit. a und b sowie
-Anhang II Ziffer 2 Abs. 1 des Dekrets über die Löhne des kantonalen Personals
-(Lohndekret) vom 30. November 1999 2),
+gestützt auf § 25 Abs. 1 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000 1) und § 2 Abs. 1 lit. a und b sowie Anhang II
+Ziffer 2 Abs. 1 des Dekrets über die Löhne des kantonalen Personals (Lohndekret)
+vom 30. November 1999 2),
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -31,13 +30,12 @@ a)
 Personen in Ausbildung;
 b)
 Praktikantinnen und Praktikanten;
-c) 3) Jugendliche bis zum vollendeten 18. Altersjahr in einem befristeten
-Anstellungsverhältnis ohne Ausbildungszweck;
+c) * Jugendliche bis zum vollendeten 18. Altersjahr in einem befristeten Anstellungsverhältnis ohne Ausbildungszweck;
 d)
 Personen in einem Anstellungsverhältnis mit sozialem Zweck.
 2
 Soweit nichts anderes bestimmt ist, gelten die Vorschriften des Dekrets über die
-Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999 2) sowie die
+Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999 3) sowie die
 entsprechenden Ausführungsbestimmungen sinngemäss.
 
 1)
@@ -46,154 +44,111 @@ entsprechenden Ausführungsbestimmungen sinngemäss.
 
 SAR 165.100
 SAR 165.130
-Fassung vom 23. Februar 2011, in Kraft seit 1. August 2011 (AGS 2011/3-16)
+SAR 165.130
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2001 S. 221
 
 1
 
 165.175
-§ 2 1) Lohnanpassungen
+§ 2*
+Lohnanpassungen
 1
-Das Departement Finanzen und Ressourcen überprüft periodisch die in dieser
-Verordnung festgelegten Löhne und unterbreitet dem Regierungsrat nach Massgabe
-der Kriterien von § 10 des Dekrets über die Löhne des kantonalen Personals
-(Lohndekret) vom 30. November 1999 2) Antrag auf deren Anpassung.
+Das Departement Finanzen und Ressourcen überprüft periodisch die in dieser Verordnung festgelegten Löhne und unterbreitet dem Regierungsrat nach Massgabe der
+Kriterien von § 10 des Dekrets über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999 1) Antrag auf deren Anpassung.
 
 2. Personen in Ausbildung
 § 3
 Festlegung des Lohns
 1
 Die Monatslöhne der Mitarbeiterinnen und Mitarbeiter in Ausbildung werden in
-den Anhängen 1–4 dieser Verordnung festgelegt. Es besteht Anspruch auf einen
-13. Monatslohn.
-§ 4 3) Zulagen
-Die Anstellungsbehörde kann Berufslernenden Beiträge an Kosten von
-berufsspezifischen Ausbildungen wie Projektunterricht, Fremdsprachenaufenthalte
-und schulbegleitendes Erlangen von berufsrelevanten Diplomen leisten, soweit diese
-im direkten Zusammenhang mit der Ausbildung stehen. Die Kostenbeteiligung darf
-über alle Lehrjahre gerechnet Fr. 2500.– bei 3 Lehrjahren und Fr. 3000.– bei
-4 Lehrjahren nicht übersteigen.
+den Anhängen 1–4 dieser Verordnung festgelegt. Es besteht Anspruch auf einen 13.
+Monatslohn.
+§ 4*
+Zulagen
+1
+Die Anstellungsbehörde kann Berufslernenden Beiträge an Kosten von berufsspezifischen Ausbildungen wie Projektunterricht, Fremdsprachenaufenthalte und schulbegleitendes Erlangen von berufsrelevanten Diplomen leisten, soweit diese im direkten Zusammenhang mit der Ausbildung stehen. Die Kostenbeteiligung darf über alle
+Lehrjahre gerechnet Fr. 2500.– bei 3 Lehrjahren und Fr. 3000.– bei 4 Lehrjahren
+nicht übersteigen.
 2
 Der Kanton beteiligt sich ausserdem an den Kosten für Schul- und Lehrmaterial.
-Die Kostenbeteiligung beträgt im 1. Lehrjahr Fr. 600.– und in den weiteren
-Lehrjahren je Fr. 150.–.
-1
-
-§ 5 4)
+Die Kostenbeteiligung beträgt im 1. Lehrjahr Fr. 600.– und in den weiteren Lehrjahren je Fr. 150.–.
+§ 5*
 
 …
 
-§ 6 3) Berufspraktika
+§ 6*
+Berufspraktika
 1
 Für Lehrabgängerinnen und Lehrabgänger der Kantonalen Verwaltung Aargau, die
-nach dem Abschluss der Lehre keine Arbeitsstelle finden, können vom Kanton
-Berufspraktika angeboten werden.
-
+nach dem Abschluss der Lehre keine Arbeitsstelle finden, können vom Kanton Berufspraktika angeboten werden.
+2
+Bei Berufspraktika gemäss Art. 64a Abs. 1 lit. b und 64b Abs. 2 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG) vom 25. Juni 1982 2) und Art. 97a der
+Verordnung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV) vom 31. August 1983 3)
+beteiligt sich der Kanton mit 25 %, mindestens aber mit Fr. 500.– pro Monat, am
+Bruttotaggeld der Berufspraktikantin beziehungsweise des Berufspraktikanten.
 1)
-
 2)
 3)
 
-4)
-
 2
 
-Fassung gemäss Ziff. 12 der Verordnung 1 über die Umsetzung der Regierungsreform vom
-10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 357).
 SAR165.130
-Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 169).
-Aufgehoben durch Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 169).
+SR 837.0
+SR 837.02
 
 165.175
-2
-
-Bei Berufspraktika gemäss Art. 64a Abs. 1 lit. b und 64b Abs. 2 des
-Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die
-Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG) vom 25. Juni
-1982 1) und Art. 97a der Verordnung über die obligatorische
-Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV) vom 31. August 1983 2) beteiligt sich der Kanton
-mit 25 %, mindestens aber mit Fr. 500.– pro Monat, am Bruttotaggeld der
-Berufspraktikantin beziehungsweise des Berufspraktikanten.
 3
+
 Der Lohn von anderen Berufspraktikantinnen und Berufspraktikanten, welche
 durch Institutionen oder Organisationen vermittelt werden, die den Arbeitslosen bei
-der Eingliederung in den Arbeitsmarkt behilflich sind, wird von der
-Anstellungsbehörde mit Zustimmung der Abteilung Personal und Organisation
-festgelegt.
+der Eingliederung in den Arbeitsmarkt behilflich sind, wird von der Anstellungsbehörde mit Zustimmung der Abteilung Personal und Organisation festgelegt.
 § 7
 Urlaub
 1
-Die Anstellungsbehörde kann bezahlte Freistellungen für die im direkten
-Zusammenhang mit der Ausbildung stehenden Veranstaltungen gewähren.
+Die Anstellungsbehörde kann bezahlte Freistellungen für die im direkten Zusammenhang mit der Ausbildung stehenden Veranstaltungen gewähren.
 2
-Für zusätzlich beanspruchte, durch Ausbildungsreglemente definierte
-Ausbildungszeit wie Fremdsprachenaufenthalte und Projekttage wird über alle
-Lehrjahre ein bezahlter Urlaub von maximal 20 Tagen gewährt. 3)
+Für zusätzlich beanspruchte, durch Ausbildungsreglemente definierte Ausbildungszeit wie Fremdsprachenaufenthalte und Projekttage wird über alle Lehrjahre ein bezahlter Urlaub von maximal 20 Tagen gewährt. *
 3
 Zur Vorbereitung auf die Lehrabschlussprüfung kann die Anstellungsbehörde den
-Berufslernenden einen bezahlten Urlaub bis maximal 5 Arbeitstage gewähren. 3)
+Berufslernenden einen bezahlten Urlaub bis maximal 5 Arbeitstage gewähren. *
 
 3. Jugendliche bis zum vollendeten 18. Lebensjahr in einem
-befristeten Anstellungsverhältnis ohne Ausbildungszweck 4)
+befristeten Anstellungsverhältnis ohne Ausbildungszweck *
 § 8
 Festlegung des Lohns
 1
-Der Stundenlohn von Jugendlichen in einem befristeten Anstellungsverhältnis ist
-in Anhang 5 geregelt.
+Der Stundenlohn von Jugendlichen in einem befristeten Anstellungsverhältnis ist in
+Anhang 5 geregelt.
 2
 Er setzt sich zusammen aus dem Basislohn inklusive 13. Monatslohn sowie der
 Entschädigung für Ferien und Feiertage.
 
-1)
-2)
-3)
-
-4)
-
-SR 837.0
-SR 837.02
-Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 169).
-Fassung vom 23. Februar 2011, in Kraft seit 1. August 2011 (AGS 2011/3-16)
-
-3
-
-165.175
 4. Personen in einem Anstellungsverhältnis mit sozialem Zweck
 § 9
 Sozialstellen
 1
-Die
-Steuerungsgruppe
-Sozialstellenplan
-legt
-gemeinsam
-mit
-den
-Anstellungsbehörden die Löhne von Mitarbeiterinnen und Mitarbeitern fest, welche
-im Rahmen des Sozialstellenplans beschäftigt werden.
+Die Steuerungsgruppe Sozialstellenplan legt gemeinsam mit den Anstellungsbehörden die Löhne von Mitarbeiterinnen und Mitarbeitern fest, welche im Rahmen des
+Sozialstellenplans beschäftigt werden.
 2
 Massgebend für die Festlegung des Lohns ist der ABAKABA-Wert der Funktion,
 der Leistungsgrad sowie die Höhe der ausgerichteten Invalidenrenten.
 3
-Der Lohn wird als Monatslohn ausgerichtet und beinhaltet den 13. Monatslohn
-anteilsmässig.
+Der Lohn wird als Monatslohn ausgerichtet und beinhaltet den 13. Monatslohn anteilsmässig.
 § 10
 Beschützende Arbeitsplätze
-Die Abteilung Sonderschulung, Heime und Werkstätten legt die Löhne von
-Mitarbeitenden fest, welche im Rahmen des Projekts «Beschützende Arbeitsplätze»
-beschäftigt werden. Massgebend für die Festlegung des Lohns ist der ABAKABAWert der Funktion, der Leistungsgrad sowie die Höhe der ausgerichteten
-Invalidenrenten. 1)
-2
-Der Lohn wird als Monatslohn ausgerichtet und beinhaltet den 13. Monatslohn
-anteilsmässig.
-3
-Beschützende Arbeitsverhältnisse dauern zwischen 6 Monaten und maximal
-2 Jahren.
 1
+Die Abteilung Sonderschulung, Heime und Werkstätten legt die Löhne von Mitarbeitenden fest, welche im Rahmen des Projekts «Beschützende Arbeitsplätze» beschäftigt werden. Massgebend für die Festlegung des Lohns ist der ABAKABA-Wert der Funktion, der Leistungsgrad sowie die Höhe der ausgerichteten Invalidenrenten. *
+3
+
+165.175
+2
+
+Der Lohn wird als Monatslohn ausgerichtet und beinhaltet den 13. Monatslohn anteilsmässig.
+3
+Beschützende Arbeitsverhältnisse dauern zwischen 6 Monaten und maximal 2
+Jahren.
 
 5. Schluss- und Übergangsbestimmungen
 § 11
@@ -202,50 +157,42 @@ Aufhebung geltenden Rechts
 Es werden aufgehoben:
 a)
 Verordnung über die Entschädigung des Lehr-, Lern- und Praktikumpersonals
-an den Kantonsspitälern vom 4. September 1972 2);
+an den Kantonsspitälern vom 4. September 1972 1);
 b)
 Verordnung über die Entschädigung der Verwaltungs-, Laboranten- und
-Zeichnerlehrlinge der Staatsverwaltung vom 12. März 1979 3);
+Zeichnerlehrlinge der Staatsverwaltung vom 12. März 1979 2);
 c)
-Verordnung über die Grundbuchpraktikanten vom 18. März 1985 4);
+Verordnung über die Grundbuchpraktikanten vom 18. März 1985 3);
 d)
 Verordnung über die Entschädigung der Forstpraktikanten vom 18. Juli
-1968 5).
-
-1)
-
-2)
-3)
-4)
-5)
-
-4
-
-Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 169).
-AGS Bd. 8 S. 309; Bd. 9 S. 111; Bd. 10 S. 37; Bd. 12 S. 197; 1995 S. 60; 2001 S. 197
-AGS Bd. 10 S. 45; Bd. 12 S. 195
-AGS Bd. 11 S. 470; Bd. 12 S. 189
-AGS Bd. 7 S. 96
-
-165.175
-§ 12 1) Übergangsbestimmungen
+1968 4).
+§ 12 * Übergangsbestimmungen
 1
 Vor dem 1. September 2006 begründete Anstellungsverhältnisse werden den ab
 diesem Zeitpunkt geltenden Bestimmungen angepasst.
 2
 Bei Mitarbeiterinnen und Mitarbeitern, deren Lohn bei Inkrafttreten dieser Verordnung höher ist als nach neuem Recht, gilt weiterhin der bisher vereinbarte Lohn.
 3
-Bei Absolventinnen und Absolventen der Höheren Fachschule Gesundheit und
-Soziales, die ihre Ausbildung zur technischen Operationsfachfrau beziehungsweise
-zum technischen Operationsfachmann vor dem Jahr 2009 begonnen haben, gilt
-weiterhin der bisher vereinbarte Lohn. 2)
+Bei Absolventinnen und Absolventen der Höheren Fachschule Gesundheit und Soziales, die ihre Ausbildung zur technischen Operationsfachfrau beziehungsweise
+zum technischen Operationsfachmann vor dem Jahr 2009 begonnen haben, gilt weiterhin der bisher vereinbarte Lohn. *
 § 13
 Publikation und Inkrafttreten
 1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
-1. November 2001 in Kraft.
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. November 2001 in Kraft.
 
+1)
+2)
+3)
+4)
+
+4
+
+AGS Bd. 8 S. 309; Bd. 9 S. 111; Bd. 10 S. 37; Bd. 12 S. 197; 1995 S. 60; 2001 S. 197
+AGS Bd. 10 S. 45; Bd. 12 S. 195
+AGS Bd. 11 S. 470; Bd. 12 S. 189
+AGS Bd. 7 S. 96
+
+165.175
 Aarau, 19. September 2001
 
 Regierungsrat Aargau
@@ -254,17 +201,157 @@ WERNLI
 Staatsschreiber
 PFIRTER
 
-1)
-
-2)
-
-Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 169).
-Eingefügt durch Ziff. II. der Verordnung über die Berufsfachschule Gesundheit und
-Soziales Brugg und die Höhere Fachschule Gesundheit und Soziales Aarau vom 3. Juni
-2009, in Kraft seit 1. September 2009 (AGS 2009 S. 168).
-
 5
+
+165.175
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+10.08.2005
+16.08.2006
+16.08.2006
+16.08.2006
+16.08.2006
+16.08.2006
+16.08.2006
+16.08.2006
+03.06.2009
+23.02.2011
+23.02.2011
+27.06.2012
+
+6
+
+Inkrafttreten
+01.09.2005
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.09.2009
+01.08.2011
+01.08.2011
+01.01.2013
+
+Element
+§2
+§4
+§5
+§6
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 10 Abs. 1
+§ 12
+§ 12 Abs. 3
+§ 1 Abs. 1, lit. c)
+Titel 3.
+Anhang III
+
+Änderung
+totalrevidiert
+totalrevidiert
+aufgehoben
+totalrevidiert
+geändert
+geändert
+geändert
+totalrevidiert
+eingefügt
+geändert
+geändert
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2005 S. 357
+AGS 2006 S. 169
+AGS 2006 S. 169
+AGS 2006 S. 169
+AGS 2006 S. 169
+AGS 2006 S. 169
+AGS 2006 S. 169
+AGS 2006 S. 169
+AGS 2009 S. 168
+AGS 2011/3-16
+AGS 2011/3-16
+AGS 2012/5-9
+
+165.175
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 1 Abs. 1, lit. c)
+§2
+§4
+§5
+§6
+§ 7 Abs. 2
+§ 7 Abs. 3
+Titel 3.
+§ 10 Abs. 1
+§ 12
+§ 12 Abs. 3
+Anhang III
+
+Beschluss
+23.02.2011
+10.08.2005
+16.08.2006
+16.08.2006
+16.08.2006
+16.08.2006
+16.08.2006
+23.02.2011
+16.08.2006
+16.08.2006
+03.06.2009
+27.06.2012
+
+Inkrafttreten
+01.08.2011
+01.09.2005
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.08.2011
+01.01.2007
+01.01.2007
+01.09.2009
+01.01.2013
+
+Änderung
+geändert
+totalrevidiert
+totalrevidiert
+aufgehoben
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+eingefügt
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2011/3-16
+AGS 2005 S. 357
+AGS 2006 S. 169
+AGS 2006 S. 169
+AGS 2006 S. 169
+AGS 2006 S. 169
+AGS 2006 S. 169
+AGS 2011/3-16
+AGS 2006 S. 169
+AGS 2006 S. 169
+AGS 2009 S. 168
+AGS 2012/5-9
+
+7
 
 Anhang I
 
@@ -585,14 +672,8 @@ Sozialarbeiterinnen und Sozialarbeiter berufsbegleitend ab vollendetem
 
 165.175
 
-Anhang III
-
-Anhang III
-Lohnansätze für Praktikantinnen und Praktikanten (mit Ausnahme
-Berufspraktikantinnen und Berufspraktikanten gemäss § 6 Abs. 1)
-
-der
-
+Anhang III 1 (Stand 1. Januar 2013)
+Lohnansätze für Praktikantinnen und Praktikanten (mit Ausnahme der Berufspraktikantinnen und Berufspraktikanten gemäss § 6 Abs. 1)
 Ziff. 1
 Praktikum vor Aufnahme der Ausbildung
 Nutzen Arbeitgeber
@@ -639,9 +720,11 @@ vor Abschluss des Bachelor-Diploms.
 
 1
 
-165.175
+Anhang III zur Verordnung über die Löhne besonderer Personalkategorien vom 19. September 2001 (SAR 165.175)
 
-Anhang III
+1
+
+165.175
 
 Ziff. 3
 Praktikum nach Abschluss einer höheren Fachschule respektive nach Abschluss des Bachelor-Studiums oder während des Master-Studiums an einer
@@ -680,7 +763,7 @@ Wochen). Anspruchsvoller Aufgabenbereich.
 3'000.– bis 4'500.–
 
 Ziff. 5
-Rechtspraktika in der Verwaltung
+Rechtspraktika
 1
 
 Nach Abschluss des Bachelor-Studiums oder während des Master-Studiums
@@ -696,8 +779,6 @@ Lohnrahmen
 2'200.– bis 2'800.–
 
 165.175
-
-Anhang III
 
 2
 
