@@ -5,19 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/243"
 title: "Verordnung vom 14. April 1999 über das Informationssystem ARAMIS betreffend Forschungs- und Entwicklungsprojekte des Bundes (ARAMIS-Verordnung)"
 short: "ARAMIS"
 lang: "de"
-version: "1999-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/243/19990501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-243-19990501-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/243/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-243-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung
 über das Informationssystem ARAMIS
-betreffend Forschungs- und Entwicklungsprojekte des Bundes
+betreffend Forschungs- und Entwicklungsprojekte
+des Bundes
 
 420.31
 
 (ARAMIS-Verordnung)
-vom 14. April 1999 (Stand am 15. Juni 1999)
+vom 14. April 1999 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19 Absatz 2 und 32 Absatz 1 des Forschungsgesetzes
@@ -32,8 +33,7 @@ Zweck
 
 1 Der Bund errichtet unter der Bezeichnung ARAMIS (Administration Research
 
-Actions Management Information System) ein computergestütztes Informationssystem betreffend die Forschungs- und Entwicklungsprojekte, die ganz oder teilweise
-vom Bund finanziert oder durchgeführt werden.
+Actions Management Information System) ein computergestütztes Informationssystem betreffend die Forschungs- und Entwicklungsprojekte, die ganz oder teilweise vom Bund finanziert oder durchgeführt werden.
 2 ARAMIS ist eine Datenbank, die folgenden Zwecken dient:
 
 a.
@@ -65,10 +65,6 @@ Struktur des Informationssystems
 1 ARAMIS ist eine Client-Server-Applikation, die aus folgenden fünf Datenbanken
 
 besteht:
-a.
-
-Produktivdatenbank. Sie ist der Kern des Systems, auf dem die Informationen
-gespeichert werden. Die Abfragen werden online auf dieser Datenbank
 
 AS 1999 1621
 1
@@ -82,8 +78,12 @@ SR 431.01
 
 Wissenschaft und Forschung
 
+a.
+
+Produktivdatenbank. Sie ist der Kern des Systems, auf dem die Informationen gespeichert werden. Die Abfragen werden online auf dieser Datenbank
 vorgenommen. Die Einträge können laufend von den Berechtigten mutiert
 werden.
+
 b.
 
 Testdatenbank. Damit der Nutzbetrieb nicht durch Fehlmanipulationen
@@ -99,27 +99,35 @@ d.
 Auswertungsdatenbank. Die Daten der Produktivdatenbank werden jeweils
 nach Abschluss des Rechnungsjahres des Bundes auf die Auswertungsdatenbank übertragen. Dieses Vorgehen stellt sicher, dass für Auswertungen
 immer die gleiche Datenbasis zur Verfügung steht und Ergebnisse überprüft
-werden können. Aus ihr werden die Daten für die F+E-Statistik generiert und
-dem Bundesamt für Statistik übermittelt.
+werden können. Aus ihr werden die Daten für die F+E-Statistik generiert
+und dem Bundesamt für Statistik übermittelt.
 
 e.
 
 Internetdatenbank. Eine Teilmenge der Produktivdatenbank wird von der
-Fachstelle (Competence Center ARAMIS) im Bundesamt für Bildung und
-Wissenschaft (Bundesamt) auf einer physisch getrennten Datenbank abgelegt.
-Diese Daten sind öffentlich zugänglich und können nicht mutiert werden.
+Fachstelle (Competence Center ARAMIS) im Staatssekretariats für Bildung,
+Forschung und Innovation (SBFI)3 auf einer physisch getrennten Datenbank
+abgelegt. Diese Daten sind öffentlich zugänglich und können nicht mutiert
+werden.
 
 2 Für die Sicherheit des Informationssystems gelten die Grundsätze der Verordnung
 
-vom 10. Juni 19913 über den Schutz der Informatiksysteme und -anwendungen in der
-Bundesverwaltung.
+vom 10. Juni 19914 über den Schutz der Informatiksysteme und -anwendungen in
+der Bundesverwaltung.
 
 2. Abschnitt: Verantwortungsbereiche
 Art. 3
 
-Aufgaben, Kompetenzen und Verantwortlichkeiten des Bundesamtes
+Aufgaben, Kompetenzen und Verantwortlichkeiten des
+SBFI
 
-1 Das Bundesamt hat namentlich folgende Aufgaben und Kompetenzen:
+1 Das SBFI hat namentlich folgende Aufgaben und Kompetenzen:
+
+3
+
+4
+
+2
 
 a.
 
@@ -141,6 +149,15 @@ e.
 
 Grundlagenbeschaffung zur Planung und Steuerung im F+E-Bereich.
 
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[AS 1991 1288, 1993 1962 Art. 36 Ziff. 2, 1999 704 Ziff. II 1. AS 2000 1227
+Anhang Ziff. I 2]. Siehe heute: die Bundesinformatikverordnung vom 9. Dez. 2011
+(SR 172.010.58).
+
+ARAMIS-Verordnung
+
+420.31
+
 2 Es trägt die Verantwortung für die Langzeit-Datenpflege:
 
 a.
@@ -158,24 +175,11 @@ Löschen der nicht mehr benötigten Archivdateien.
 3 Es kann in Ausführung dieser Verordnung ein Benutzerreglement und Weisungen
 
 erlassen.
-
-3
-
-2
-
-SR 172.010.59
-
-ARAMIS-Verordnung
-
 Art. 4
-
-420.31
 
 Aufgaben und Kompetenzen des Competence Center ARAMIS
 
 1 Das Competence Center ARAMIS hat namentlich folgende Aufgaben:
-
-2
 
 a.
 
@@ -211,11 +215,12 @@ h.
 
 Projektleitung bei Teil- oder Folgeprojekten.
 
-Es hat namentlich folgende Kompetenzen:
+2 Es hat namentlich folgende Kompetenzen:
+
 a.
 
-treuhänderische Funktion bezüglich Qualitätskontrolle, Benützeradministration, Kontrolle der Betriebssicherheit und Erzeugung von anonymisierten und
-aggregierten Auswertungen;
+treuhänderische Funktion bezüglich Qualitätskontrolle, Benützeradministration, Kontrolle der Betriebssicherheit und Erzeugung von anonymisierten
+und aggregierten Auswertungen;
 
 b.
 
@@ -241,6 +246,13 @@ ARAMIS-Benützergruppe
 
 beteiligten Bundesstellen und des ETH-Bereichs zusammen. Es können in ihr auch
 andere Daten liefernde Stellen vertreten sein.
+
+3
+
+420.31
+
+Wissenschaft und Forschung
+
 2 Sie bildet eine Plattform für den Erfahrungs- und Informationsaustausch und berät
 
 das Competence Center ARAMIS bezüglich der Ausgestaltung und Benützung von
@@ -254,13 +266,6 @@ Datenumfang und Datenkategorien
 1 In ARAMIS müssen die Daten von Forschungs- und Entwicklungsprojekten abge-
 
 bildet werden, die der Bund ganz oder teilweise finanziert oder durchführt.
-
-3
-
-420.31
-
-Wissenschaft und Forschung
-
 2 Die in ARAMIS enthaltenen Daten sind organisatorischer, finanzieller und wissen-
 
 schaftlicher Natur:
@@ -271,20 +276,15 @@ Berechtigungssteuerung, Projektbeteiligte, Ansprechperson;
 
 b.
 
-finanzielle Daten: insbesondere Projektkosten, Forschungsanteil, Finanzierungsart, Verträge, Aufteilung nach Personalkosten, Sachmittel, Investitionen,
-Zahlungen, Freibeträge;
+finanzielle Daten: insbesondere Projektkosten, Forschungsanteil, Finanzierungsart, Verträge, Aufteilung nach Personalkosten, Sachmittel, Investitionen, Zahlungen, Freibeträge;
 
 c.
 
-wissenschaftliche Daten: insbesondere Stichwörter zum Projekt, Projektziele,
-Programmbezug,
-Forschungsbereiche,
-NABS-Kategorien,
-Kurzbeschreibung, Ergebnisse, Publikationen, Umsetzung.
+wissenschaftliche Daten: insbesondere Stichwörter zum Projekt, Projektziele, Programmbezug, Forschungsbereiche, NABS-Kategorien, Kurzbeschreibung, Ergebnisse, Publikationen, Umsetzung.
 
 3 Es werden keine besonders schützenswerten Personendaten nach Artikel 3 des
 
-Bundesgesetzes vom 19. Juni 19924 über den Datenschutz sowie keine als geheim
+Bundesgesetzes vom 19. Juni 19925 über den Datenschutz sowie keine als geheim
 oder vertraulich klassifizierten Daten geführt.
 4 In der Bundesverwaltung oder mit Bundesmitteln dürfen keine neuen Datenbanken
 
@@ -294,6 +294,10 @@ Art. 7
 Daten liefernde Stellen und Datenlieferung
 
 1 Daten liefernde Stellen sind:
+
+5
+
+4
 
 a.
 
@@ -307,6 +311,12 @@ c.
 
 der Schweizerische Nationalfonds sowie weitere öffentliche Institutionen,
 welche F+E-Daten der Öffentlichkeit zugänglich machen wollen.
+
+SR 235.1
+
+ARAMIS-Verordnung
+
+420.31
 
 2 Die Datenlieferung an ARAMIS erfolgt auf zwei Wegen:
 
@@ -326,34 +336,19 @@ Datenherrschaft
 1 Die Daten liefernden Stellen haben die Herrschaft über die von ihnen gelieferten
 
 Daten. Die Zuständigkeit liegt beim jeweiligen Forschungsverantwortlichen. Das
-Bundesamt betreut lediglich das Gesamtsystem, damit die Daten den Nutzenden zur
-Verfügung stehen.
-2 Die Daten liefernden Stellen bearbeiten die von ihnen gelieferten Daten gemäss den
+SBFI betreut lediglich das Gesamtsystem, damit die Daten den Nutzenden zur Verfügung stehen.
+2 Die Daten liefernden Stellen bearbeiten die von ihnen gelieferten Daten gemäss
 
-allgemeinen Systemanforderungen sowie nach den spezifischen Vorgaben ihrer
+den allgemeinen Systemanforderungen sowie nach den spezifischen Vorgaben ihrer
 Forschungsverantwortlichen.
+3 Die Daten liefernde Stelle bezeichnet die Personen, die Daten eingeben oder mutie-
 
-4
-
-4
-
-SR 235.1
-
-ARAMIS-Verordnung
-
-420.31
-
-Die Daten liefernde Stelle bezeichnet die Personen, die Daten eingeben oder
-mutieren, und sie vergibt diesen die dafür notwendigen Kompetenzen hinsichtlich
-Benützerfunktionen und Zugriffsart.
-3
-
+ren, und sie vergibt diesen die dafür notwendigen Kompetenzen hinsichtlich Benützerfunktionen und Zugriffsart.
 Art. 9
 
 Datenqualität
 
-Die Daten liefernden Stellen sind verantwortlich für die Vollständigkeit, die
-Korrektheit und die Aktualität ihrer Daten.
+Die Daten liefernden Stellen sind verantwortlich für die Vollständigkeit, die Korrektheit und die Aktualität ihrer Daten.
 Art. 10
 
 Qualitätskontrolle
@@ -387,7 +382,12 @@ welche vom System als öffentlich zugänglich freigegeben wird.
 2 Auf der Internetdatenbank befindet sich nur die wissenschaftlich relevante Teil-
 
 menge derjenigen Daten, welche die Daten liefernde Stelle als öffentlich deklariert.
+5
+
+420.31
 Art. 12
+
+Wissenschaft und Forschung
 
 Zugriffsberechtigung
 
@@ -403,54 +403,55 @@ Finanzierung des Systembetriebs
 1 Die Betriebs- und Wartungskosten werden anteilsmässig auf die nutzenden Ämter
 
 und Stellen des ETH-Bereichs aufgeteilt.
-
-5
-
-420.31
-
-Wissenschaft und Forschung
-
 2 Diese Kosten werden innerhalb der Bundesverwaltung direkt dem Globalkredit
 
-Informatik belastet (Kredit Rubrik 620.4010.001). Für den Fall einer Dezentralisierung dieses Kredits bleibt ein allfälliger Entscheid zur Belastung der Informatikkredite
-der Departemente vorbehalten.
-3 Das Bundesamt verwaltet diese Beiträge.
+Informatik belastet (Kredit Rubrik 620.4010.001). Für den Fall einer Dezentralisierung dieses Kredits bleibt ein allfälliger Entscheid zur Belastung der Informatikkredite der Departemente vorbehalten.
+3 Das SBFI verwaltet diese Beiträge.
 
 Art. 14
 
 Funktionserweiterungen
 
-1 Für Funktionserweiterungen werden soweit möglich bundesweite Lösungen gesucht.
+1 Für
 
-Departements- und amtsspezifische Erweiterungen sind möglich; sie werden
-ARAMIS als optionale Module beigefügt.
+Funktionserweiterungen werden soweit möglich bundesweite Lösungen
+gesucht. Departements- und amtsspezifische Erweiterungen sind möglich; sie werden ARAMIS als optionale Module beigefügt.
+
 2 Das Competence Center ARAMIS stellt in Zusammenarbeit mit dem Produzenten
 
 sicher, dass durch die Erweiterung keine bereits bestehenden Funktionalitäten von
 ARAMIS beeinträchtigt werden.
 3 Optionale Module werden von den Auftraggebern finanziert.
-4 Die Kosten für Erweiterungen, welche allen Nutzenden zugute kommen, werden im
+4 Die Kosten für Erweiterungen, welche allen Nutzenden zugute kommen, werden
 
-Rahmen der Projektfinanzierung gedeckt, sofern das Bundesamt entsprechende
-Anträge der ARAMIS-Benützergruppe, der Projektoberleitung oder des Competence
+im Rahmen der Projektfinanzierung gedeckt, sofern das SBFI entsprechende Anträge der ARAMIS-Benützergruppe, der Projektoberleitung oder des Competence
 Center ARAMIS genehmigt.
-5
+5 Nach Auflösung der Projektorganisation hat das Competence Center ARAMIS
 
-Nach Auflösung der Projektorganisation hat das Competence Center ARAMIS
-einen Antrag an das Bundesamt und an den Departementsinformatiker des Eidgenössischen Departements des Innern zu richten.
+einen Antrag an das SBFI und an den Departementsinformatiker des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung6 zu richten.
+
+6
+
+6
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+
+ARAMIS-Verordnung
+
+420.31
 
 6. Abschnitt: Statistik
 Art. 15
 
 Erhebung
 
-Die statistischen Erhebungen über F+E nach dem Bundesstatistikgesetz vom
-9. Oktober 19925 werden mittels der Daten aus ARAMIS durchgeführt. Dazu werden
-die Fragebögen für die Bundesverwaltung, die ETH und die Annexanstalten der ETH
-in ARAMIS in elektronischer Form abgebildet. ARAMIS generiert nach Abschluss
-des Rechnungsjahres Vorschlagswerte, welche von den Forschungsverantwortlichen
-akzeptiert oder modifiziert werden können (effektive Werte).
-1
+1 Die
+
+statistischen Erhebungen über F+E nach dem Bundesstatistikgesetz vom
+9. Oktober 19927 werden mittels der Daten aus ARAMIS durchgeführt. Dazu werden die Fragebögen für die Bundesverwaltung, die ETH und die Annexanstalten der
+ETH in ARAMIS in elektronischer Form abgebildet. ARAMIS generiert nach
+Abschluss des Rechnungsjahres Vorschlagswerte, welche von den Forschungsverantwortlichen akzeptiert oder modifiziert werden können (effektive Werte).
 
 2 Die Vorschlagswerte für die F+E-Statistik können von den Forschungsverantwort-
 
@@ -460,19 +461,7 @@ Art. 16
 Zeitpunkt
 
 Die Vorschlagswerte und die von den Forschungsverantwortlichen autorisierten
-effektiven Werte werden von der Auswertungsdatenbank in aggregierter und
-anonymisierter Form nach Abschluss des Rechnungsjahres, spätestens am 31. März,
-
-5
-
-6
-
-SR 431.01
-
-ARAMIS-Verordnung
-
-420.31
-
+effektiven Werte werden von der Auswertungsdatenbank in aggregierter und anonymisierter Form nach Abschluss des Rechnungsjahres, spätestens am 31. März,
 dem Bundesamt für Statistik übermittelt. Diese Daten können nicht mehr geändert
 werden.
 Art. 17
@@ -480,13 +469,15 @@ Art. 17
 Auswertungen
 
 1 Das Bundesamt für Statistik macht die Grundauswertung und veröffentlicht sie.
-2 Das Bundesamt kann in Erfüllung seiner Aufgaben Spezialauswertungen durchfüh-
-
-ren.
+2 Das SBFI kann in Erfüllung seiner Aufgaben Spezialauswertungen durchführen.
 
 7. Abschnitt: Inkrafttreten
 Art. 18
 Diese Verordnung tritt am 1. Mai 1999 in Kraft.
+
+7
+
+SR 431.01
 
 7
 
