@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.32.1"
 title: "Gesetz über das Trinkwasser"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/18598/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/18602/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4340"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Gesetz
 vom 6. Oktober 2011
 
 über das Trinkwasser (TWG)
-
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Artikel 58, 75 und 77 der Verfassung des Kantons Freiburg
 vom 16. Mai 2004;
@@ -55,6 +54,7 @@ Trinkwasser – G
 der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände
 entsprechen.
 3 In diesem Rahmen bezweckt dieses Gesetz namentlich:
+
 a) die Qualitätskontrolle von Trinkwasser, das an Dritte verteilt wird, zu
 gewährleisten;
 b) die Organisation zu regeln, mit der die verschiedenen Aufgaben im
@@ -76,10 +76,12 @@ Bedarf von zukünftigen Generationen aufzukommen;
 f) die Nutzung lokaler Wasserressourcen soweit wie möglich zu
 begünstigen;
 g) die rationelle Nutzung der Wasserressourcen zu fördern.
-
 Art. 2
+
 Geltungsbereich
+
 1 Dieses Gesetz gilt für:
+
 a) Trinkwasser, das an Dritte verteilt wird;
 b) Anlagen zur Fassung oder Aufbereitung, zum Transport, zur
 Speicherung
@@ -90,8 +92,8 @@ des
 Trinkwassers
 (Trinkwasserinfrastrukturen);
 c) Apparate, Einrichtungen und Verfahren zur Behandlung oder
-Aufbereitung von Trinkwasser im Innern von Häusern
-(Hausinstallationen).
+Aufbereitung von Trinkwasser im Innern von Häusern (technische
+Installationen).
 2 Die Spezialgesetzgebung, insbesondere im Bereich des Gewässerschutzes
 und des Wasserbaus, der Raumplanung und des Baus sowie der
 Feuerpolizei und des Schutzes gegen Elementarschäden, bleibt vorbehalten.
@@ -99,19 +101,19 @@ Art. 3
 
 Aufgabenteilung
 
-1
-
 Für die Aufgaben im Zusammenhang mit dem Trinkwasser sind die
 Gemeinden zuständig.
+1
+
 2
 
 821.32.1
 
 Trinkwasser – G
-2
 
 Der Staat nimmt Aufsichts-,
 Sensibilisierungsaufgaben war.
+2
 
 Kontroll-,
 
@@ -125,14 +127,14 @@ Art. 4
 
 Nutzung öffentlicher Gewässer für die Trinkwasserversorgung
 
-1
-
 Wasserentnahmen aus öffentlichen Gewässern im Sinne der
 Gesetzgebung über die öffentlichen Sachen müssen in erster Linie für den
 menschlichen Nahrungsmittelbedarf erfolgen.
 2 Konzessionen für die Nutzung öffentlicher Gewässer für die
 Trinkwasserversorgung können nur Gemeinwesen oder juristischen
 Personen, die vollständig im Besitz von Gemeinwesen sind, erteilt werden.
+1
+
 Art. 5
 
 Trinkwasserinfrastrukturen
@@ -149,11 +151,15 @@ Infrastrukturen
 Gewässern gespeist werden, können entweder Eigentum eines
 Gemeinwesens oder Privateigentum sein.
 2 Artikel 19 bleibt vorbehalten.
+
 3. ABSCHNITT
 Planung
 Art. 7
+
 Kantonalplanung
+
 1 Um eine koordinierte Steuerung der Aufgaben im Zusammenhang mit
+
 dem Trinkwasser zu gewährleisten, erstellt der Staat gemäss dem
 Raumplanungsund
 Baugesetz
@@ -178,14 +184,12 @@ diesbezüglichen Verfahren.
 3 Er wird überprüft, wenn sich die Umstände wesentlich verändert haben,
 jedoch mindestens alle 10 Jahre.
 Art. 8
-
 Gemeindeplanung
-
-1
-
 Jede Gemeinde erstellt für ihr Gebiet einen Plan der
 Trinkwasserinfrastrukturen (PTWI) gemäss dem STWI. Dabei beachtet sie
 namentlich, dass:
+1
+
 a) er auf die Ortsplanung abgestimmt ist;
 b) die Koordination der Trinkwasserinfrastrukturen auf lokaler und
 regionaler Ebene gewährleistet wird;
@@ -195,6 +199,7 @@ berücksichtigt.
 und welche von ihnen Priorität haben. Die Gemeinde berücksichtigt sie in
 ihrem Erschliessungsprogramm gemäss RPBG.
 3 Der PTWI enthält:
+
 a) einen generellen Plan der bestehenden Infrastrukturen;
 b) den Ersatzwert dieser Infrastrukturen und ihre geschätzte Lebensdauer;
 c) eine
@@ -227,7 +232,9 @@ Vollzugsorgane und Zuständigkeiten
 1. ABSCHNITT
 Staat
 Art. 9
+
 Staatsrat
+
 Der Staatsrat hat folgende Zuständigkeiten:
 a) Er hat die Oberaufsicht im Bereich Trinkwasser.
 b) Er erlässt das Ausführungsreglement.
@@ -329,6 +336,7 @@ a) Grundsatz
 selbst. Bei Bedarf arbeiten sie nach den Formen, die im Gesetz über die
 Gemeinden vorgesehen sind, zusammen.
 2 Ausnahmen von dieser Regel bestimmt Artikel 16.
+
 Art. 16
 b) Ausnahmen
 1 Die Gemeinden können die Trinkwasserverteilung zu den Bedingungen,
@@ -352,9 +360,11 @@ Wasserversorgung
 grundsätzlich in Form von:
 a) Wasser aus öffentlichen Gewässern, deren Nutzung ihnen gewährt
 wurde, oder
+
 b) Wasserressourcen in ihrem Eigentum.
 2 Soweit möglich und wirtschaftlich tragbar, erwerben und nutzen sie nichtöffentliche Trinkwasserressourcen auf ihrem Gebiet.
 3 Die übrigen Versorgungsarten müssen subsidiär bleiben.
+
 Art. 18
 
 Vorübergehende Verpflichtung Dritter zur
@@ -383,12 +393,8 @@ Verteilung des angeforderten Wassers notwendig sind, so kann die
 Eigentümerin oder der Eigentümer dieser Infrastrukturen zu den gleichen
 Bedingungen vorübergehend verpflichtet werden, Wasser zu verteilen.
 Art. 19
-
 Enteignung
-
-1
-
-Die nicht-öffentlichen Gewässer, die zur Trinkwasserversorgung
+1 Die nicht-öffentlichen Gewässer, die zur Trinkwasserversorgung
 verwendet werden, und die privaten Trinkwasserinfrastrukturen, die
 gegebenenfalls von diesen Gewässern gespeist werden (Art. 6), können von
 den Gemeinden enteignet werden, wenn:
@@ -402,7 +408,9 @@ fordern, die die Kosten weit überschreitet, und
 c) für die Gemeinde keine andere Möglichkeit besteht, ihre gesetzliche
 Pflicht der Trinkwasserverteilung ständig wahrzunehmen.
 2 Im Übrigen gilt die Gesetzgebung über die Enteignung.
-B. Infrastrukturen, Hausinstallationen und Qualität des verteilten Wassers
+
+B. Infrastrukturen, technische Installationen und Qualität des verteilten
+Wassers
 Art. 20
 Infrastrukturen
 Die
@@ -414,10 +422,8 @@ des
 Erschliessungsprogramms und den anerkannten Regeln der Technik
 entsprechen.
 Art. 21
-
-Hausinstallationen
-
-Die Hausinstallationen müssen den anerkannten Regeln der Technik
+Technische Installationen
+Die technische Installationen müssen den anerkannten Regeln der Technik
 entsprechen.
 
 8
@@ -443,9 +449,12 @@ b) Ergebnisse der Analysen und Kosten
 1 Die Ergebnisse der Analysen werden den betreffenden Verteilern vom
 
 Amt mitgeteilt.
+
 2 Falls notwendig ordnet das Amt Massnahmen an.
 3 Das Amt stellt seine Leistungen nach einem vom Staatsrat beschlossenen
+
 Tarif in Rechnung.
+
 Art. 24
 c) Trinkwasserverschmutzung
 1 Wird eine Verschmutzung oder eine anormale Beschaffenheit des
@@ -456,14 +465,19 @@ einzuleiten.
 betroffenen Verteiler.
 Art. 25
 Notfälle
-1 Das Amt kann ausnahmsweise die vorübergehende Verteilung von
+Das Amt kann ausnahmsweise die vorübergehende Verteilung von
 Notwasser bewilligen, das den Anforderungen der Bundesgesetzgebung
 über Lebensmittel nicht entspricht.
+
+1
+
 2 Dazu müssen folgende Voraussetzungen erfüllt sein:
+
 a) Es herrscht ein solcher Trinkwassermangel, dass Artikel 18 nicht
 angewendet werden kann.
 b) Die betroffenen Gemeinden haben ein Gesuch gestellt.
 3 Das Amt legt die Bedingungen für die Verwendung dieses Wassers fest.
+
 Art. 26
 
 Trinkwasserdossier
@@ -497,6 +511,7 @@ Die Gemeindebeiträge decken die gesamten Kosten der
 Trinkwasserinfrastrukturen; die interkommunalen Kosten sind darin
 inbegriffen.
 3 Es werden folgende Beiträge erhoben:
+
 a) Anschlussgebühr;
 b) Vorzugslast;
 c) jährliche Grundgebühr;
@@ -509,12 +524,8 @@ Die Anschlussgebühr wird für Grundstücke erhoben, die an die
 Trinkwasserinfrastrukturen angeschlossen werden. Sie dient dazu, die
 Baukosten für Trinkwasserinfrastrukturen zu decken.
 Art. 29
-
 2. In der Bauzone
-
-1
-
-Bei Grundstücken in der Bauzone wird die Anschlussgebühr
+1 Bei Grundstücken in der Bauzone wird die Anschlussgebühr
 grundsätzlich nach der anrechenbaren Grundstücksfläche (aGSF) und der
 Geschossflächenziffer (GFZ) oder der Baumassenziffer (BMZ) oder der in
 der Ortsplanung (OP) festgelegten Überbauungsziffer (ÜZ) berechnet.
@@ -527,20 +538,15 @@ gesamten Grundstücks zu einer untragbaren Belastung führen würde.
 
 Trinkwasser – G
 
-Art. 30
-
 821.32.1
 
+Art. 30
 3. Ausserhalb der Bauzone
-
 Bei Grundstücken ausserhalb der Bauzone wird die Anschlussgebühr
 aufgrund einer theoretischen Fläche und Ziffer berechnet.
 Art. 31
-
 c) Vorzugslast
-
 1 Bei nicht angeschlossenen, aber anschliessbaren Grundstücken in einer
-
 Bauzone wird eine Vorzugslast von höchstens 70 % der Anschlussgebühr
 erhoben.
 Ihr
@@ -586,21 +592,16 @@ aber höchstens zu 100 % gedeckt sein.
 
 Trinkwasser – G
 
-Art. 33
-
 821.32.1
 
+Art. 33
 e) Betriebsgebühr
-
-1
-
-Die Betriebsgebühr dient dazu, die Kosten, die vom Umfang des
+1 Die Betriebsgebühr dient dazu, die Kosten, die vom Umfang des
 Konsums abhängen, zu decken.
 2 Sie wird pro m3 verbrauchtes Wasser berechnet.
+
 Art. 34
-
 Fälligkeiten, Schuldnerinnen oder Schuldner
-
 Die Fälligkeiten der Beiträge sowie die Schuldnerinnen oder Schuldner
 werden in sinngemässer Anwendung von Artikel 103 Abs. 1–4 des
 Raumplanungs- und Baugesetzes vom 2. Dezember 2008 bestimmt.
@@ -609,10 +610,13 @@ Art. 35
 Pfandrecht
 
 Die in diesem Gesetz oder in einem Gemeindereglement vorgesehenen
-Beiträge werden durch ein gesetzliches Pfandrecht sichergestellt.
+Beiträge werden durch ein gesetzliches Pfandrecht sichergestellt (Art. 73
+EGZGB).
 D. Gemeindeplanung und -reglement
 Art. 36
+
 Gemeindeplanung
+
 Die Gemeindeplanung wird in Artikel 8 geregelt.
 Art. 37
 
@@ -621,14 +625,22 @@ Gemeindereglement
 1 Die Modalitäten der Trinkwasserverteilung, insbesondere die Berechnung
 
 und die Erhebung der Anschlussgebühr, der jährlichen Grundgebühr und
-der Betriebsgebühr, werden in einem allgemeinverbindlichen
+der Betriebsgebühr,
+werden
+in
+einem allgemeinverbindlichen
 Gemeindereglement geregelt.
+
 2 Dieses Reglement wird der Direktion zur Genehmigung vorgelegt.
+
 3. KAPITEL
 Strafbestimmungen und Rechtsmittel
 Art. 38
+
 Einsprache
+
 1 Verfügungen über Massnahmen, die aufgrund der Artikel 28–30 LMG
+
 ergriffen werden, können gemäss Bundesrecht innert fünf Tagen nach ihrer
 Eröffnung bei der verfügenden Behörde mit Einsprache angefochten
 werden (Art. 55 Abs. 1 LMG).
@@ -639,17 +651,15 @@ Begehren des Einsprechers.
 
 Trinkwasser – G
 
-Art. 39
-
 821.32.1
 
+Art. 39
 Beschwerde
-
 1 Für Beschwerden gegen Verfügungen über Massnahmen im Rahmen der
-
 Lebensmittelkontrolle beträgt die Beschwerdefrist gemäss Bundesrecht
 zehn Tage (Art. 55 Abs. 2 LMG).
 2 Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
+
 Art. 40
 
 Strafrechtliche Verfolgung
@@ -704,7 +714,6 @@ Trinkwasser – G
 
 Verteilungsaufgabe müssen bei
 Anforderungen angepasst werden.
-Art. 44
 
 ihrem
 
@@ -716,11 +725,9 @@ den
 
 neuen
 
+Art. 44
 d) Ausarbeitung der STWI und der PTWI
-
-1
-
-Die Gemeinden verfügen über eine Frist von vier Jahren nach
+1 Die Gemeinden verfügen über eine Frist von vier Jahren nach
 Inkrafttreten dieses Gesetzes, um einen Entwurf des PTWI auszuarbeiten
 und ihn dem Amt zu übermitteln.
 2 Der Staat erstellt die STWI innerhalb von sechs Jahren nach Inkrafttreten
