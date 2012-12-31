@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.12"
 title: "Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/126030/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/126031/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22555"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Kantone oder Gemeinden, einem besonderen NAV oder einem
 Gesamtarbeitsvertrag unterstellt sind.
 4 Für Arbeitsverhältnisse zwischen nicht vollbeschäftigten Arbeitnehmern und ihren Arbeitgebern gelten die Bestimmungen des Abschnittes B.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 1
 
@@ -144,7 +144,7 @@ der Arbeitnehmer Anspruch auf eine Verpflegungsentschädigung, die
 den Ansätzen der AHV entspricht.
 6 Nach erfolgter Kündigung hat der Arbeitgeber dem Arbeitnehmer Zeit für das Suchen einer anderen Stelle einzuräumen. Dem Arbeitnehmer ist zu diesem Zweck neben der ordentlichen Freizeit wenn
 nötig bis zu drei Stunden in der Woche an einem oder zwei Nachmittagen freizugeben.
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 3
 
@@ -242,7 +242,7 @@ Monate, gerechnet vom Todestag an, zu entrichten, sofern der Arbeitnehmer den Eh
 Kinder oder bei Fehlen dieser Erben andere Personen hinterlässt,
 denen gegenüber er eine Unterstützungspflicht erfüllt hat.11
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 5
 
@@ -276,7 +276,7 @@ Hälfte der Prämien der Krankenpflegeversicherung bezahlt hat.
 
 Krankentaggeldversicherung
 
-Art. 12.8 1 Der Arbeitgeber hat zu Gunsten des Arbeitnehmers
+Art. 12.8 1 Der Arbeitgeber hat zugunsten des Arbeitnehmers
 eine Krankentaggeldversicherung im Sinne von Art. 67 ff. des Bundesgesetzes über die Krankenversicherung (KVG)5 abzuschliessen.
 2 Zu versichern ist ein pro Arbeitsjahr einmal aufgeschobenes
 Krankentaggeld in der Höhe von 80% des bei Versicherungsbeginn
@@ -334,7 +334,7 @@ Arbeitsfähigkeit. Vorbehalten bleibt Art. 339 c OR.
 3 Die sich aus Arbeitgeberbeiträgen ergebenden Leistungen einer
 Personalfürsorgeeinrichtung können auf die Abgangsentschädigung
 angerechnet werden.
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 7
 
@@ -350,7 +350,7 @@ Sozialversicherungsbeiträge
 
 Art. 16. Der Arbeitgeber hat vom Bruttolohn (Barlohn und
 Naturallohn) des Arbeitnehmers die vorgeschriebenen AHV-, IV-,
-EO- und ALV-Beiträge an die Ausgleichskasse abzuliefern. Die Prämien gehen je zur Hälfte zu Lasten des Arbeitgebers und des Arbeitnehmers. Die Beiträge an die Familienausgleichskassen und die Verwaltungskosten trägt der Arbeitgeber. Die Beitragspflicht beginnt am
+EO- und ALV-Beiträge an die Ausgleichskasse abzuliefern. Die Prämien gehen je zur Hälfte zulasten des Arbeitgebers und des Arbeitnehmers. Die Beiträge an die Familienausgleichskassen und die Verwaltungskosten trägt der Arbeitgeber. Die Beitragspflicht beginnt am
 1. Januar des Kalenderjahres, das der Vollendung des 17. Altersjahres
 folgt.
 
@@ -374,7 +374,8 @@ einem Monat auf ein Monatsende gekündigt werden.
 2 Der Arbeitnehmer verlässt die Stelle am letzten Tag der Kündigungsfrist; fällt dieser auf einen Sonntag oder Feiertag, so ist der
 Austritt auf den vorangehenden Werktag vorzuverlegen.
 3 Die fristlose Auflösung des Arbeitsverhältnisses nach Art. 337
-und 337 a OR bleibt vorbehalten. Die fristlose Entlassung eines minderjährigen oder bevormundeten Arbeitnehmers ist seinem gesetzlichen Vertreter vorgängig anzuzeigen.
+und 337 a OR bleibt vorbehalten. Die fristlose Entlassung eines minderjährigen oder vollumfänglich verbeiständeten13 Arbeitnehmers ist
+seinem gesetzlichen Vertreter vorgängig anzuzeigen.
 4 Der Kündigende muss die Kündigung schriftlich begründen, wenn
 die andere Partei dies verlangt.
 5 Die Kündigung darf nicht missbräuchlich sein nach Art. 336 OR.
@@ -432,7 +433,7 @@ Ersatz für weiteren Schaden.
 erwachsen als der Entschädigung gemäss dem vorstehenden Absatz
 entspricht, so kann der Richter diese nach seinem Ermessen herabsetzen.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 9
 
@@ -530,7 +531,7 @@ sich auf Wunsch einer Partei einmal pro Jahr zur Besprechung der Fra- der
 gen, welche die durch diesen Normalarbeitsvertrag geregelten Arbeits- Sozialpartner
 verhältnisse betreffen.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 11
 
@@ -562,6 +563,8 @@ In Kraft seit 1. Januar 2007.
 In Kraft seit 1. Januar 2007.
 12 Fassung gemäss RRB vom 3. November 2010 (OS 65, 819; ABl 2010, 2429). In
 Kraft seit 1. Januar 2011.
+13 Fassung gemäss RRB vom 7. November 2012 (OS 67, 618; ABl 2012-11-16).
+In Kraft seit 1. Januar 2013.
 2
 
 12
@@ -608,6 +611,6 @@ ___________________________
 Bezugsstellen des Normalarbeitsvertrages:
 Kantonale Drucksachen- und Materialzentrale KDMZ, 8090 Zürich
 Hauswirtschaft Zürich, Florastrasse 48, 8008 Zürich
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 13
