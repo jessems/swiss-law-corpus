@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2012-03-15"
-source: "https://www.lexfind.ch/tolv/29488/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/29491/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 9. Juli 2002
 
 zur Bezeichnung der Verwaltungseinheiten der Direktionen
 des Staatsrats und der Staatskanzlei
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 71 Abs. 1 Bst. b und c und 51 Abs. 3 des Gesetzes
 vom 16. Oktober 2001 über die Organisation des Staatsrates und der
@@ -23,12 +22,8 @@ Verwaltung (SVOG),
 
 beschliesst:
 Art. 1
-
 Direktion für Erziehung, Kultur und Sport (EKSD)
-
-1
-
-Der Direktion für Erziehung, Kultur und Sport sind folgende
+1 Der Direktion für Erziehung, Kultur und Sport sind folgende
 Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-EKSD);
 b) das Amt für französischsprachigen obligatorischen Unterricht (FOA);
@@ -44,6 +39,7 @@ k) das Amt für Archäologie (AAFR);
 l) das Amt für Kulturgüter (KGA);
 m) das Amt für Ressourcen (RA).
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
+
 a) die Universität (Uni);
 b) die Pädagogische Hochschule (PH);
 1
@@ -72,6 +68,7 @@ h) …
 i) …
 j) …
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
+
 a) das Amt für Strassenverkehr und Schifffahrt (ASS);
 b) die Kantonale Gebäudeversicherung (KGV);
 c) …
@@ -84,6 +81,7 @@ Direktion der Institutionen und der Land- und Forstwirtschaft
 1 Der Direktion der Institutionen und der Land- und Forstwirtschaft sind
 folgende Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-ILFD);
+
 b) das Amt für Zivilstandswesen und Einbürgerungen (ZEA);
 c) das Amt für Gemeinden (GemA);
 d) das Amt für Landwirtschaft (LwA);
@@ -93,10 +91,11 @@ d) das Amt für Landwirtschaft (LwA);
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-e) das Kantonale Laboratorium (KL);
-f) das Veterinäramt (VetA);
+e) das Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW);
+f) …
 g) das Amt für Wald, Wild und Fischerei (WaldA).
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
+
 a) die Oberämter;
 b) …
 c) das Landwirtschaftliche Institut des Kantons Freiburg (LIG);
@@ -115,24 +114,26 @@ f) das Amt für Energie (AfE);
 g) das Amt für Statistik (StatA);
 h) das Wohnungsamt (WA).
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
+
 a) die Öffentliche Arbeitslosenkasse (ÖALK);
 b) die Fachhochschule Freiburg für Technik und Wirtschaft (FHF-TW).
 Art. 5
 Direktion für Gesundheit und Soziales (GSD)
-1
 Der Direktion für Gesundheit und Soziales
 Verwaltungseinheiten unterstellt:
+
+1
+
+sind
+
+folgende
+
 a) das Generalsekretariat (GS-GSD);
 b) das Amt für Gesundheit (GesA);
 c) das Kantonsarztamt (KAA);
 d) der Schulzahnpflegedienst (SZPD);
 e) …
 f) …
-
-sind
-
-folgende
-
 3
 
 122.0.13
@@ -146,6 +147,7 @@ j) das Kantonale Sozialamt (KSA);
 k) das Jugendamt (JA);
 l) …
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
+
 a) das Freiburger Spitalnetz (FSN);
 b) das Freiburger Netz für die Pflege im Bereich psychische Gesundheit
 (FPN);
@@ -158,40 +160,36 @@ Finanzdirektion (FIND)
 
 1 Der Finanzdirektion sind folgende Verwaltungseinheiten unterstellt:
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-
-das Generalsekretariat (GS-FIND);
-die Finanzverwaltung (FinV);
-die Kantonale Steuerverwaltung (KSTV);
-das Amt für Erbschafts- und Schenkungssteuern (ESSA);
-das Amt für Personal und Organisation (POA);
-das Amt für Informatik und Telekommunikation (ITA);
-das Amt für Vermessung und Geomatik (VGA);
-die Grundbuchämter (nach Bezirk: GBSa, GBSense, GBGr, GBSee,
+a) das Generalsekretariat (GS-FIND);
+b) die Finanzverwaltung (FinV);
+c) die Kantonale Steuerverwaltung (KSTV);
+d) das Amt für Erbschafts- und Schenkungssteuern (ESSA);
+e) das Amt für Personal und Organisation (POA);
+f) das Amt für Informatik und Telekommunikation (ITA);
+g) das Amt für Vermessung und Geomatik (VGA);
+h) die Grundbuchämter (nach Bezirk: GBSa, GBSense, GBGr, GBSee,
 GBGl, GBBr, GBVi).
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
+
 a) das Finanzinspektorat (FI);
 b) die Pensionskasse des Staatspersonals (PKSPF).
 Art. 7
 
 Raumplanungs-, Umwelt- und Baudirektion (RUBD)
 
-Der Raumplanungs-, Umwelt und Baudirektion
+Der Raumplanungs-, Umwelt
 Verwaltungseinheiten unterstellt:
-a) das Generalsekretariat (GS-RUBD);
-b) das Bau- und Raumplanungsamt (BRPA);
+
+und
+
+Baudirektion
 
 sind
 
 folgende
 
+a) das Generalsekretariat (GS-RUBD);
+b) das Bau- und Raumplanungsamt (BRPA);
 4
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
@@ -225,7 +223,7 @@ e) das Hochbauamt;
 f) das Amt für Drucksachen und Material.
 Art. 10
 Organigramme
-Die offiziellen Organigramme der Direktionen und der Staatskanzlei
+1 Die offiziellen Organigramme der Direktionen und der Staatskanzlei
 werden im Anhang zu dieser Verordnung aufgeführt.
 2 Das Amt für Personal und Organisation erlässt Richtlinien zu diesen
 Organigrammen, die vom Staatsrat genehmigt werden müssen und sich auf
@@ -236,7 +234,6 @@ Publikationen verbreitet werden können;
 b) Darstellung der Organigramme der Verwaltungseinheiten nach den
 Regeln des Corporate Design des Staates;
 c) Erstellungs- und Nachführungsprozess der Organigramme;
-1
 
 5
 
@@ -247,9 +244,7 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 d) Grundsätze der Veröffentlichung der Organigramme auf den Websites
 des Staates und in anderen Publikationen.
 Art. 11
-
 Vollzug und Inkrafttreten
-
 Die Finanzdirektion wird mit dem Vollzug dieser Verordnung beauftragt,
 die am 1. Januar 2003 in Kraft tritt.
 
@@ -260,6 +255,88 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 122.0.13
 
 Direktion für Erziehung, Kultur und Sport (EKSD)
+
+Direktion
+
+Direktion für Erziehung,
+Kultur und Sport
+(EKSD)
+
+Generalsekretariat
+
+Generalsekretariat
+(GS-EKSD)
+
+Unterstellte
+Verwaltungseinheit
+
+Amt für
+französischsprachigen
+obligatorischen Unterricht
+(FOA)
+
+Amt für
+deutschsprachigen
+obligatorischen Unterricht
+(DOA)
+
+Amt für
+Sonderpädagogik
+(SoA)
+
+Amt für Unterricht der
+Sekundarstufe 2
+(S2)
+
+Amt für
+Universitätsfragen
+(UFA)
+
+Amt für Berufsberatung
+und
+Erwachsenenbildung
+(BEA)
+
+Amt für
+Ausbildungsbeiträge
+(ABBA)
+
+Amt für Sport
+(SpA)
+
+Amt für Kultur
+(KA)
+
+Amt für Archäologie
+(AAFR)
+
+Amt für Kulturgüter
+(KGA)
+
+Amt für Ressourcen
+(RA)
+
+Universität
+(Uni)
+
+Pädagogische
+Hochschule
+(PH)
+
+Hochschule für
+Gesundheit Freiburg
+(HfG-FR)
+
+Hochschule
+Freiburg für Soziale Arbeit
+(HFSA)
+
+Kantonale
+Lehrmittelverwaltung
+(KLV)
+
+Administrativ
+zugewiesene Einheit
 
 7
 
