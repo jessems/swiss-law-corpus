@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/124226/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/124231/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -1193,7 +1193,7 @@ sur la circulation routière;
 
 d
 
-de la Commission de recours en matière de privation de liberté à des fins d'assistance;
+... [Abrogée le 1. 2. 2012]
 
 e
 
@@ -2015,3 +2015,5 @@ vigueur dès le 1. 1. 2011 [ [ACE no 591 du 21. 4. 2010; ROB 10–44]]
 ROB 10–75 (II.); L sur les communes (LCo); en vigueur dès le 1. 11. 2010
 9.6.2010 L
 ROB 10–115 (II.); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2011
+1.2.2012 L
+ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en vigueur dès le 1. 1. 2013
