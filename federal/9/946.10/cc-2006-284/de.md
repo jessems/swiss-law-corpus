@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/284"
 title: "Bundesgesetz vom 16. Dezember 2005 über die Schweizerische Exportrisikoversicherung (Exportrisikoversicherungsgesetz, SERVG)"
 short: "SERVG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/284/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-284-20070101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/284/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-284-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 946.10
 
 (Exportrisikoversicherungsgesetz, SERVG)
-vom 16. Dezember 2005 (Stand am 1. Januar 2007)
+vom 16. Dezember 2005 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 100 Absatz 1 und 101 Absatz 1 der Bundesverfassung1,
@@ -330,8 +330,7 @@ vertreten hat;
 
 c.
 
-die Versicherungsnehmerin Verluste wegen nachträglich getroffenen Vereinbarungen mit der Schuldnerin, die ihre Rechte beschränken oder die
-Bezahlung der Schuld verhindern oder verzögern, zu vertreten hat.
+die Versicherungsnehmerin Verluste wegen nachträglich getroffenen Vereinbarungen mit der Schuldnerin, die ihre Rechte beschränken oder die Bezahlung der Schuld verhindern oder verzögern, zu vertreten hat.
 
 Art. 19
 
@@ -504,8 +503,7 @@ stellt das Personal der SERV an;
 
 d.
 
-vertritt die SERV nach aussen und in den Organisationen nach Artikel 7
-Absatz 2.
+vertritt die SERV nach aussen und in den Organisationen nach Artikel 7 Absatz 2.
 
 Art. 26
 
@@ -532,21 +530,12 @@ Personal
 2 Die SERV berücksichtigt bei ihrer Personalpolitik die Artikel 4 und 5 des Bundes-
 
 personalgesetzes vom 24. März 20008.
-3 Für
+3 Für den Lohn der Direktorin oder des Direktors sowie der Angehörigen des ge-
 
-den Lohn der Direktorin oder des Direktors sowie der Angehörigen des
-geschäftsleitenden Kaders und des weiteren Personals, das in vergleichbarer Weise
+schäftsleitenden Kaders und des weiteren Personals, das in vergleichbarer Weise
 entlöhnt wird, sowie für die weiteren mit diesen Personen vereinbarten Vertragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März
 2000 sinngemäss.
 
-4. Abschnitt: Finanzen
-Art. 28
-
-Tresorerie
-
-1 Der Bund gewährt der SERV zur Sicherstellung ihrer Zahlungsbereitschaft im
-
-Rahmen ihrer Aufgabenerfüllung nach den Artikeln 4 und 11 Darlehen zu Marktzinsen.
 6
 7
 8
@@ -561,6 +550,14 @@ SR 172.220.1
 
 Aussenhandel
 
+4. Abschnitt: Finanzen
+Art. 28
+
+Tresorerie
+
+1 Der Bund gewährt der SERV zur Sicherstellung ihrer Zahlungsbereitschaft im
+
+Rahmen ihrer Aufgabenerfüllung nach den Artikeln 4 und 11 Darlehen zu Marktzinsen.
 2 Die SERV legt überschüssige Gelder beim Bund zu Marktzinsen an.
 3 Die Einzelheiten werden in einer Vereinbarung zwischen der SERV und der Eid-
 
@@ -579,11 +576,9 @@ rinnen abdecken, wird das Ergebnis separat ausgewiesen.
 
 der Stetigkeit und der Bruttodarstellung und orientiert sich an allgemein anerkannten
 Standards.
-4 Die
+4 Die aus den Rechnungslegungsgrundsätzen abgeleiteten Bilanzierungs- und Be-
 
-aus den Rechnungslegungsgrundsätzen abgeleiteten Bilanzierungs- und
-Bewertungsregeln sind offen zu legen.
-
+wertungsregeln sind offen zu legen.
 5 Der Bundesrat kann für die SERV Vorschriften zur Rechnungslegung erlassen.
 
 Art. 30
@@ -609,9 +604,9 @@ Umschuldungen und Restrukturierungen
 Gesamtforderung in Umschuldungen mit staatlichen und in Restrukturierungen mit
 privaten Schuldnerinnen einbezogen werden.
 2 Der Anspruch auf Versicherungsleistungen geht dadurch nicht verloren.
-3 Nach einer Umschuldung oder einer Restrukturierung kann die SERV den nicht
+3 Nach einer Umschuldung oder einer Restrukturierung kann die SERV den nicht ver-
 
-versicherten Anteil der Versicherungsnehmerinnen gegen Entschädigung übernehmen.
+sicherten Anteil der Versicherungsnehmerinnen gegen Entschädigung übernehmen.
 4 Verfolgt der Bund im Rahmen von Umschuldungen und Restrukturierungen Ziel-
 
 setzungen und Aufgaben, die nicht auf dieses Gesetz abgestützt sind, so sind die
@@ -646,13 +641,14 @@ Art. 34
 
 Versicherungen von besonderer Tragweite
 
-Der Bundesrat kann der SERV auf Antrag des Eidgenössischen Volkswirtschaftsdepartements (EVD) Anweisungen über die Versicherung eines Exportgeschäfts von
-besonderer Tragweite erteilen.
+Der Bundesrat kann der SERV auf Antrag des Eidgenössischen Departements für
+Wirtschaft, Bildung und Forschung (WBF)9 Anweisungen über die Versicherung
+eines Exportgeschäfts von besonderer Tragweite erteilen.
 Art. 35
 
 Evaluation
 
-Die SERV und das EVD sorgen dafür, dass die Erreichung der in diesem Gesetz
+Die SERV und das WBF sorgen dafür, dass die Erreichung der in diesem Gesetz
 formulierten Ziele und die Einhaltung der Grundsätze der Geschäftspolitik nach
 Artikel 6 periodisch evaluiert werden.
 
@@ -660,14 +656,15 @@ Artikel 6 periodisch evaluiert werden.
 Art. 36
 1 Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer vorsätz-
 
-lich:9
+lich:10
 
 9
 
+10
+
 a.
 
-durch unrichtige oder unvollständige Angaben für sich oder eine andere Person den Abschluss einer Versicherung oder die Leistungen einer solchen
-erwirkt;
+durch unrichtige oder unvollständige Angaben für sich oder eine andere Person den Abschluss einer Versicherung oder die Leistungen einer solchen erwirkt;
 
 b.
 
@@ -675,20 +672,23 @@ sich durch unrichtige oder unvollständige Angaben der Ablieferungs- oder
 Rückerstattungspflicht nach den Artikeln 19 Absatz 2 zweiter Satz und 20
 entzieht;
 
+Ausdruck gemäss Ziff. I 35 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+
+9
+
+946.10
+
+Aussenhandel
+
 c.
 
 seinen Pflichten zur Vermeidung von Verlusten nach Artikel 16 Absatz 2
 nicht nachkommt;
 
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-
-9
-
-946.10
 d.
-
-Aussenhandel
 
 seinen Pflichten zur Unterstützung der SERV bei der Eintreibung oder zur
 Verwertung von nicht ausgeliefertem Exportgut nach Artikel 19 Absatz 2
@@ -697,7 +697,7 @@ erster Satz nicht nachkommt.
 2 Strafbar ist auch die im Ausland begangene Tat.
 3 Die Strafverfolgung auf Grund der besonderen Bestimmungen des Strafgesetz-
 
-buches10 bleibt in allen Fällen vorbehalten.
+buches11 bleibt in allen Fällen vorbehalten.
 4 Die Strafverfolgung obliegt den Kantonen. Sämtliche Urteile und Einstellungs-
 
 beschlüsse sind vollständig und unverzüglich der Bundesanwaltschaft mitzuteilen.
@@ -707,21 +707,18 @@ Art. 37
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Das Bundesgesetz vom 26. September 195811 über die Exportrisikogarantie wird
+1 Das Bundesgesetz vom 26. September 195812 über die Exportrisikogarantie wird
 
 aufgehoben.
-2 Das Bundesgesetz vom 24. März 200012 über den Abschluss von Schuldenkonso-
+2 …13
 
-lidierungsabkommen wird wie folgt geändert:
-Art. 1 Abs. 1
-...
 Art. 38
 
 Übergangsbestimmungen
 
 1 Garantien, die vor dem Inkrafttreten dieses Gesetzes erteilt wurden, werden wei-
 
-terhin auf Grund des Bundesgesetzes vom 26. September 195813 über die Exportrisikogarantie behandelt.
+terhin auf Grund des Bundesgesetzes vom 26. September 195814 über die Exportrisikogarantie behandelt.
 2 Absatz 1 gilt auch für Zusicherungen von Garantien, sofern bei der Zusicherung
 
 kein Vorbehalt neuen Rechts aufgenommen wurde.
@@ -734,32 +731,30 @@ Errichtung der SERV
 zes. Sie tritt an die Stelle des Fonds für die Exportrisikogarantie.
 2 Sie übernimmt die Aktiven und Passiven des Fonds sowie die Rechte und Pflichten
 
-der heutigen Exportrisikogarantie (ERG) nach dem Bundesgesetz vom 26. September 195814 über die Exportrisikogarantie.
+der heutigen Exportrisikogarantie (ERG) nach dem Bundesgesetz vom 26. September 195815 über die Exportrisikogarantie.
+3 Der Bundesrat trifft folgende Vorkehren:
 
-10
+a.
+
 11
 12
 13
 14
+15
 
 10
 
+Er bestimmt den Zeitpunkt der Übertragung der Aktiven und Passiven sowie
+der Rechte und Pflichten. Die Übertragung und notwendige Einträge erfolgen steuer- und gebührenfrei.
 SR 311.0
 [AS 1959 391, 1973 1024, 1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444]
-SR 973.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änderung kann unter AS 2006 1801 konsultiert werden.
 [AS 1959 391, 1973 1024, 1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444]
 [AS 1959 391, 1973 1024, 1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444]
 
 Exportrisikoversicherungsgesetz
 
 946.10
-
-3 Der Bundesrat trifft folgende Vorkehren:
-
-a.
-
-Er bestimmt den Zeitpunkt der Übertragung der Aktiven und Passiven sowie
-der Rechte und Pflichten. Die Übertragung und notwendige Einträge erfolgen steuer- und gebührenfrei.
 
 b.
 
@@ -780,12 +775,12 @@ Art. 40
 
 Die Arbeitsverhältnisse der Angestellten der bisherigen Geschäftsstelle der ERG
 gehen auf den Zeitpunkt des Inkrafttretens dieses Gesetzes auf die SERV über.
-Vorbehalten bleiben die Ernennung der Direktorin oder des Direktors nach Artikel 24 Absatz 3 Buchstabe a dieses Gesetzes und Artikel 333 des Obligationenrechts15.
+Vorbehalten bleiben die Ernennung der Direktorin oder des Direktors nach Artikel 24 Absatz 3 Buchstabe a dieses Gesetzes und Artikel 333 des Obligationenrechts16.
 Art. 41
 
 Übergangsbestimmung zum Rechtsschutz
 
-Bis zum Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 200516 wird der
+Bis zum Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 200517 wird der
 Rechtsschutz in Ergänzung zu den allgemeinen Bestimmungen über die Bundesrechtspflege wie folgt geregelt:
 Die Rekurskommission EVD beurteilt:
 1. als Schiedskommission Streitigkeiten aus Versicherungsverträgen;
@@ -797,16 +792,16 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:17 1. Januar 2007
-Art. 3 und 22−27: 1. Juni 2006
+Datum des Inkrafttretens:18 1. Januar 2007
+Art. 3 und 2227: 1. Juni 2006
 
-15
 16
 17
+18
 
 SR 220
 SR 173.32
-BRB vom 12. April 2006 (2006 1812).
+BRB vom 12. April 2006
 
 11
 
