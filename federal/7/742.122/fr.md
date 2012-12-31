@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/142"
 title: "Ordonnance du 25 novembre 1998 sur l'accès au réseau ferroviaire (OARF)"
 short: "OARF"
 lang: "fr"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-142-20111001-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-142-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’accès au réseau ferroviaire
 742.122
 
 (OARF)
-du 25 novembre 1998 (Etat le 1er octobre 2011)
+du 25 novembre 1998 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 9, 9a, 9b et 97 de la loi fédérale du 20 décembre 1957 sur les chemins
@@ -80,7 +80,8 @@ utilisateur du réseau: l’entreprise qui sollicite l’accès au réseau;
 RO 1999 1070
 1
 Nouvelle abréviation selon le ch. I de l’O du 31 août 2011, en vigueur depuis le
-1er oct. 2011 (RO 2011 4331). Il a été tenu compte de cette modification dans tout le présent texte.
+1er oct. 2011 (RO 2011 4331). Il a été tenu compte de cette mod. dans tout le présent
+texte.
 2
 RS 742.101
 
@@ -110,7 +111,7 @@ Autorisation d’accès au réseau
 
 1 L’Office fédéral des transports (OFT) accorde l’autorisation d’accès au réseau,
 
-pour dix ans au maximum, aux entreprises: 3
+pour dix ans au maximum, aux entreprises:3
 a.
 
 qui ont leur siège en Suisse et sont inscrites au registre suisse du commerce;
@@ -305,9 +306,9 @@ Accès au réseau ferroviaire
 
 742.122
 
-c. 11 s’il n’impose aucune condition technique qui ne soit pas prévue dans une loi
+c.11 s’il n’impose aucune condition technique qui ne soit pas prévue dans une loi
 ou une ordonnance;
-d. 12 s’il publie les conditions fondamentales de l’accès au réseau, dans la mesure
+d.12 s’il publie les conditions fondamentales de l’accès au réseau, dans la mesure
 où elles ne sont pas mentionnées dans la présente ordonnance, ainsi que les
 caractéristiques techniques essentielles de la ligne telles que le profil (déclivité), les rayons des courbes, la longueur des voies d’évitement et des quais,
 la classe de la ligne et l’équipement de sécurité.
@@ -460,10 +461,10 @@ de remettre cette analyse des capacités à l’OFT dans un délai de trois mois
 la ligne a été déclarée surchargée.
 5 Le gestionnaire de l’infrastructure soumet à l’OFT un plan d’augmentation des
 
-capacités dans les six mois qui suivent l’achèvement de l’analyse des capacités. 19
+capacités dans les six mois qui suivent l’achèvement de l’analyse des capacités.19
 6 L’OFT soumet ce plan aux utilisateurs de la ligne surchargée. Il l’approuve ou
 
-demande des modifications. 20
+demande des modifications.20
 Art. 12b21
 
 Convention-cadre
@@ -471,7 +472,7 @@ Convention-cadre
 1 Le gestionnaire de l’infrastructure et l’utilisateur du réseau peuvent conclure une
 
 convention-cadre sur l’accès au réseau. Cette convention fixe les caractéristiques des
-sillons à attribuer. 22
+sillons à attribuer.22
 2 La convention-cadre est conclue en général pour deux périodes d’horaire, mais au
 
 maximum pour dix ans.
@@ -566,7 +567,7 @@ i.
 
 la (les) langue(s) officielle(s) à utiliser par le personnel;
 
-j. 24
+j.24
 
 les droits et les obligations inhérents à la surveillance des trains par les dispositifs de contrôle des trains.
 
@@ -612,65 +613,275 @@ Chapitre 6
 
 Prix des sillons
 
-Art. 18
+Art. 1825
 
 Principe
 
-1 Le prix du sillon selon l’art. 9b LCdF se compose du prix de base et du prix des
+1 La redevance visée à l’art. 9b LCdF (prix du sillon) se compose du prix des presta-
 
-prestations complémentaires.
-2 Le prix de base comprend le prix minimal et une contribution de couverture.
-3 Le prix du sillon pour un tronçon doit toujours être fixé sans discrimination selon
+tions de base et des prix des prestations complémentaires.
+2 Le prix des prestations de base se compose:
 
-les mêmes barèmes.
-4 Les différenciations et les rabais autres que ceux prévus aux art. 19, 20 et 22 ne
-
-sont pas autorisés. Il est possible de conclure des conventions simplifiant les
-décomptes, mais il faut pouvoir prouver à tout moment que les tiers ne s’en trouvent
-pas désavantagés.
-Art. 19
-
-Prix minimal
-
-Le prix minimal pour toutes catégories de trafic est constitué par les coûts marginaux standards. L’OFT les fixe sur la base des indications des gestionnaires de
-l’infrastructure et en vertu des principes suivants:25
 a.
 
-consommation d’énergie mesurée à partir du fil de contact; un prix minimum
-est aussi facturé pour les véhicules moteurs thermiques;
+du prix de base;
 
 b.
 
-entretien lié aux prestations;
+de la contribution de couverture;
 
 c.
 
-parts du personnel affecté à la circulation par train-km, étant admis que les
-installations de sécurité sont modernes et automatisées;
+du prix de l’électricité.
 
-d.
+3 Le prix du sillon pour un tronçon doit toujours être fixé sans discrimination et
 
-personnel et frais d’entretien supplémentaires des gares de jonction, mais
-uniquement dans la mesure où, sur demande de l’utilisateur du réseau, un
-train s’y arrête, commence ou termine son trajet;
+selon les mêmes barèmes.
+4 Les différenciations et les rabais autres que ceux prévus aux art. 19 à 22 ne sont
 
-e.26 frais supplémentaires de logistique pour les trains à grand gabarit sur les
-tronçons dont le profil d’espace libre n’est que partiellement approprié.
+pas autorisés. Il est possible de conclure des conventions simplifiant les décomptes,
+mais il faut pouvoir prouver à tout moment que des tiers ne s’en trouvent pas désavantagés.
+Art. 1926
+
+Prix de base
+
+1 Le prix de base pour tous les types de transport couvre les coûts marginaux norma-
+
+tifs et tient compte des différents coûts infrastructurels sur le réseau, de la demande
+et de l’impact environnemental des véhicules.
+2 L’OFT fixe le prix de base par catégorie de tronçon d’après les indications des
+
+gestionnaires de l’infrastructure et le structure en fonction des coûts générés:
+a.
+
+par train-kilomètre;
+
+b.
+
+par tonne brute-kilomètre.
+
+3 Le prix de base est conditionné par:
 
 25
 26
 
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5813).
-Introduite par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5813).
+a.
+
+un coefficient lié à la demande par sillon;
+
+b.
+
+un coefficient lié à la qualité de chaque sillon;
+
+Nouvelle teneur selon le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er janv. 2013
+(RO 2011 4331).
+Nouvelle teneur selon le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er janv. 2013
+(RO 2011 4331).
 
 9
 
 742.122
-Art. 2027
 
 Chemins de fer
+
+c.
+
+un supplément pour arrêt lié à la demande;
+
+d.
+
+des suppléments et des rabais liés à l’impact environnemental en fonction de
+la qualité des véhicules;
+
+e.
+
+un rabais pour les courses sur des tronçons équipés du dispositif d’arrêt
+automatique ETCS.
+
+Art. 19a27
+
+Coefficients, suppléments et rabais
+
+1 Le coefficient lié à la demande par sillon double le prix de base par train-kilomètre
+
+sur les lignes à voie normale hautement sollicitées du lundi au vendredi de 6 h à 9 h
+et de 16 h à 19 h (heures de pointe). Une ligne est considérée comme hautement
+sollicitée lorsqu’aux heures de pointe, six trains au moins y circulent par kilomètre
+de voie principale et par heure. L’OFT publie une liste de ces lignes.
+2 Le coefficient lié à la qualité de chaque sillon multiplie le prix de base par:
+
+a.
+
+1,25 pour les sillons du transport concessionnaire de voyageurs longues
+distances (catégorie A);
+
+b.
+
+1 pour les sillons du reste du transport concessionnaire de voyageurs (catégorie B);
+
+c.
+
+0,7 pour les sillons du transport non concessionnaire (catégorie C);
+
+d.
+
+0,6 pour les sillons impliquant un temps d’attente d’au moins 15 minutes et
+pour les sillons avec arrêt à une ou plusieurs gares intermédiaires (catégorie D).
+
+3 Pour les sillons des lignes de base du Loetschberg et du Saint-Gothard, les coef-
+
+ficients applicables aux catégories C et D sont respectivement 1 et 0,7.
+4 Le supplément pour arrêt lié à la demande est de 2 francs par arrêt sur les tronçons
+
+sur lesquels circule un trafic mixte formé de transport régional et d’au moins douze
+trains par jour du transport de voyageurs longues distances ou du trafic marchandises
+suprarégional. L’OFT publie une liste de ces tronçons.
+5 Les suppléments et les rabais liés à l’impact environnemental en fonction de la
+
+qualité des véhicules sont les suivants:
+
+27
+
+10
+
+a.
+
+un supplément de 0,3 centime par tonne brute-kilomètre pour les trains à
+traction thermique qui circulent sur des tronçons électrifiés, à l’exception des
+courses d’essai, des courses de véhicules historiques et des trains de service
+des gestionnaires de l’infrastructure;
+
+b.
+
+un supplément de 2 centimes par essieu-kilomètre pour les transports de
+marchandises dangereuses;
+
+c.
+
+un bonus-bruit.
+
+Introduit par le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er janv. 2013
+(RO 2011 4331).
+
+Accès au réseau ferroviaire
+
+Art. 19b28
+
+742.122
+
+Bonus-bruit
+
+1 A condition d’en faire la demande, l’utilisateur du réseau a droit, pour les courses
+
+du trafic marchandises avec des véhicules équipés de freins à disques, de freins à
+tambour ou de sabots de frein en matériau composite, à un bonus-bruit de:
+a.
+
+1 centime par essieu-kilomètre pour les courses avec des véhicules dont les
+roues ont un diamètre inférieur à 50 centimètres;
+
+b.
+
+2 centimes par essieu-kilomètre pour les courses avec des véhicules équipés
+de sabots de frein en matériau composite ou de freins à tambour et dont les
+roues ont un diamètre supérieur ou égal à 50 centimètres;
+
+c.
+
+3 centimes par essieu-kilomètre pour les courses avec des véhicules équipés
+de freins à disques et dont les roues ont un diamètre supérieur ou égal à
+50 centimètres.
+
+2 L’OFT définit au cas par cas à quelle catégorie appartiennent les véhicules équipés
+
+d’autres systèmes de freinage ou de systèmes de freinage combinés. Cela étant, il
+tient compte de la valeur admise et des valeurs d’exploitation.
+3 Les demandes de bonus-bruit doivent être présentées à l’OFT pour une année civile
+
+et au plus tard fin juin de l’année suivante. Elles comprennent:
+a.
+
+une liste des véhicules pour lesquels le bonus-bruit est demandé;
+
+b.
+
+des indications sur les freins et sur le diamètre des roues desdits véhicules;
+
+c.
+
+la prestation kilométrique en essieux-kilomètres desdits véhicules.
+
+d.
+
+d’autres indications que l’OFT exige et qui sont nécessaires pour évaluer la
+demande.
+
+4 Les demandes approuvées par l’OFT sont présentées aux gestionnaires de l’infras-
+
+tructure concernés.
+5 Le bonus-bruit est restitué par les gestionnaires de l’infrastructure.
+
+Art. 19c29
+
+Dispositif d’arrêt automatique ETCS
+
+1 Sur demande, un rabais de 25 000 francs par année et par équipement de véhicule
+
+est accordé sur le prix du sillon pour les courses sur les tronçons équipés du dispositif d’arrêt automatique ETCS.
+2 Le rabais est accordé jusqu’au 31 décembre 2024 pour les véhicules mis en service
+
+avant le 1er janvier 2013 qui ne circulent ni sur le tronçon Mattstetten – Rothrist ni
+sur les lignes de base du Loetschberg, du Saint-Gothard ou du Ceneri.
+3 Les véhicules dont l’équipement ETCS a été subventionné par la Confédération ne
+
+peuvent pas bénéficier du rabais.
+
+28
+29
+
+Introduit par le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er janv. 2013
+(RO 2011 4331).
+Introduit par le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er janv. 2013
+(RO 2011 4331).
+
+11
+
+742.122
+Art. 19d30
+
+Chemins de fer
+
+Redevance d’annulation
+
+1 Si un utilisateur du réseau renonce, certains jours isolés, à utiliser un sillon réservé,
+
+une redevance d’annulation est perçue au lieu du prix du sillon. Cette redevance
+couvre notamment les frais d’administration occasionnés et contribue à couvrir les
+frais de mise à disposition.
+2 La redevance d’annulation se monte à:
+
+a.
+
+10 centimes par kilomètre en cas de renonciation jusqu’à 61 jours à l’avance;
+
+b.
+
+50 centimes par kilomètre en cas de renonciation jusqu’à 31 jours à l’avance;
+
+c.
+
+80 centimes par kilomètre en cas de renonciation avant 17 heures le jour précédent;
+
+d.
+
+1 fr. 20 par kilomètre en cas de renonciation après 17 heures le jour précédent;
+
+e.
+
+10 centimes par kilomètre pour les sillons de la catégorie D pour le transport
+avec arrêt à une ou plusieurs gares intermédiaires.
+
+Art. 2031
 
 Contribution de couverture
 
@@ -681,7 +892,7 @@ s’élève à 0,0027 franc par kilomètre de l’offre, à l’exception des co
 
 calcule en fonction du produit du transport. Ce produit comprend les recettes de la
 vente de titres de transport, de réservations, de suppléments et du transport de
-bagages. 28
+bagages.32
 2 L’autorité concédante fixe de la manière suivante la contribution de couverture du
 
 transport des voyageurs soumis à concession:
@@ -702,132 +913,113 @@ périodique et une nouvelle fixation de la contribution de couverture doivent
 3 Les contributions de couverture du transport des voyageurs soumis à concession
 
 doivent être publiées (art. 10).
-4 Sous réserve de l’al. 5, aucune contribution de couverture n’est perçue dans le
 
-trafic marchandises. 29
-5 Si la contribution de couverture est fixée dans le cadre d’une mise aux enchères
-
-conformément à l’art. 12, al. 1, c’est ce montant qui est dû. 30
-Art. 20a31
-
-Bonus-bruit
-
-1 Sur demande, l’utilisateur du réseau a droit, pour des courses effectuées à l’aide de
-
-véhicules dotés de freins à disques, de freins à tambour ou de sabots de frein en
-matériau composite, à un bonus-bruit de:
-a.
-
-0,5 centime par essieu-kilomètre pour les courses du transport des voyageurs;
-
-b.
-
-1 centime par essieu-kilomètre pour les autres courses.
-
-2 La requête porte sur une année civile et est adressée à l’OFT au cours de l’année
-
-suivante.
-27
-28
-29
 30
 31
+32
 
-10
+12
 
+Introduit par le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er janv. 2013
+(RO 2011 4331).
 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5813).
 Introduit par le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er oct. 2011
 (RO 2011 4331).
-Nouvelle teneur selon le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er oct. 2011
-(RO 2011 4331).
-Introduit par le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er oct. 2011
-(RO 2011 4331).
-Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5813).
 
 Accès au réseau ferroviaire
 
 742.122
 
-3 Elle contient:
+4 Sous réserve de l’al. 5, aucune contribution de couverture n’est perçue dans le
+
+trafic marchandises.33
+5 Si la contribution de couverture est fixée dans le cadre d’une mise aux enchères
+
+conformément à l’art. 12, al. 1, c’est ce montant qui est dû.34
+Art. 20a35
+
+Prix de l’électricité
+
+1 L’OFT fixe le prix de l’électricité sur la base des indications des gestionnaires de
+
+l’infrastructure de sorte qu’il n’en résulte pas de coûts non couverts dans l’ensemble.
+2 Le prix de l’électricité est augmenté de 20 % aux heures de pointe et diminué de
+
+40 % de 22 h à 6 h.
+3 Si les utilisateurs du réseau renoncent à équiper les véhicules de dispositifs de
+
+mesure de la consommation d’électricité et à calibrer ceux-ci, les gestionnaires de
+l’infrastructure peuvent fixer des barèmes pour chaque catégorie de train en se
+basant sur des mesures-type. Cela étant, ils tiennent compte de la consommation
+d’électricité des dispositifs destinés au confort et du rendement énergétique des
+véhicules.
+Art. 2136
+
+Prestations de base
+
+1 Les prestations de base comprennent:
 
 a.
 
-une liste des véhicules pour lesquels le bonus-bruit est demandé;
-
-b.
-
-des indications sur l’équipement de freins desdits véhicules;
-
-c.
-
-la prestation kilométrique en essieux-kilomètres desdits véhicules.
-
-4 La requête accordée par l’OFT est présentée au gestionnaire de l’infrastructure
-
-concerné.
-5 Le bonus-bruit est restitué par le gestionnaire de l’infrastructure.
-
-Art. 21
-
-Prestations comprises dans le prix de base
-
-1 Le prix de base couvre les prestations suivantes:
-
-a.
-
-l’utilisation du sillon (selon la qualité définie), y compris la régulation de la
+l’utilisation du sillon selon la qualité définie, y compris la régulation de la
 circulation;
 
 b.
 
-le captage d’énergie à partir du fil de contact;
+la prise de courant à partir du fil de contact;
 
 c.
 
-la sécurité et la ponctualité du déroulement de l’exploitation sur la ligne,
+la sécurité et la ponctualité du déroulement de l’exploitation sur le tronçon,
 dans les gares et dans les nœuds traversés, y compris les prestations
-d’informatique et de télécommunications nécessaires à cet effet;
+d’informatique et de télécommunication nécessaires à cet effet;
 
 d.
 
-pour les trains voyageurs, la mise à disposition d’une voie au bord d’un quai
-dans les gares de départ et d’arrivée ainsi que dans les gares intermédiaires,
-compte tenu des exigences du trafic lié à l’horaire et de l’accès des voyageurs aux installations d’accueil de ces gares;
+pour les trains voyageurs, l’utilisation d’une voie au bord d’un quai dans les
+gares de départ et d’arrivée ainsi que dans les gares intermédiaires, compte
+tenu des exigences du trafic cadencé, et l’accès des voyageurs aux installations d’accueil de ces gares;
 
 e.
 
 dans le trafic marchandises, l’utilisation de la voie par un train dont la composition reste inchangée entre les points d’arrivée et de départ convenus.
 
-2 Le prix de base est complété par un système de bonus/malus qui sert de mesure
+2 Le prix des prestations de base est complété par un système de bonus/malus qui
 
-incitative à la réduction au minimum des perturbations et à l’augmentation du rendement du réseau ferré. Ce système peut prévoir des peines conventionnelles pour la
-perturbation de l’exploitation du réseau, une indemnité pour les entreprises touchées
-par la perturbation et un barème de bonus pour des prestations qui dépassent le
-niveau de rendement prévu. L’OFT règle les détails.32
+sert de mesure d’incitation à réduire les perturbations au minimum et à accroître le
+rendement du réseau ferré. Ce système peut prévoir des peines conventionnelles
+33
+34
+35
+
+36
+
+Nouvelle teneur selon le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4331).
+Introduit par le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4331).
+Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5813). Nouvelle teneur selon le ch. I de l’O du 31 août 2011, en vigueur depuis
+le 1er janv. 2013 (RO 2011 4331).
+Nouvelle teneur selon le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er janv. 2013
+(RO 2011 4331).
+
+13
+
+742.122
+
+Chemins de fer
+
+pour les perturbations de l’exploitation du réseau, une indemnité pour les entreprises
+touchées par les perturbations et un barème de bonus pour les prestations qui dépassent le niveau de rendement prévu. L’OFT règle les détails dans une directive.
 Art. 22
 
 Prestations complémentaires
 
 1 Les gestionnaires de l’infrastructure définissent et publient de manière non discri-
 
-minatoire les prix des prestations supplémentaires suivantes, dans la mesure où celles-ci peuvent être proposées avec l’infrastructure existante et avec le personnel disponible (art. 10):33
-
-32
-33
-
-Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 2479).
-Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 2479).
-
-11
-
-742.122
-
-Chemins de fer
-
+minatoire les prix des prestations supplémentaires suivantes, dans la mesure où celles-ci peuvent être proposées avec l’infrastructure existante et avec le personnel disponible (art. 10):37
 a.
 
 réservation de sillons pour les trains facultatifs;
@@ -862,35 +1054,55 @@ h.
 
 mise à disposition d’un tronçon en dehors des heures d’exploitation habituelles;
 
-i.34 prestations de service des manœuvres, pour autant qu’elles ne sont pas effectuées dans les gares de triage.
+i.38 prestations de service des manœuvres, pour autant qu’elles ne sont pas effectuées dans les gares de triage;
+j.39 information additionnelle de la clientèle;
+k.40 auxiliaires de travail pour les agents de train du trafic longues distances afin
+d’améliorer le déroulement de l’exploitation, notamment vidéosurveillance
+des bords du quai.
 2 Les prix visés à l’al. 1, let. a à c et f doivent être fixés en fonction de la rareté, de la
 
 demande et de la valeur des immobilisations (liée au site). Les autres prix seront
 fixés par analogie selon les principes de l’art. 19. Par ailleurs, il est possible de faire
 valoir au prorata les coûts financiers et d’amortissement d’installations qui servent
-principalement aux prestations complémentaires.35
+principalement aux prestations complémentaires.41
+
+37
+38
+39
+40
+41
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 2479).
+Introduite par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 2479).
+Introduite par le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er janv. 2013
+(RO 2011 4331).
+Introduite par le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er janv. 2013
+(RO 2011 4331).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5813).
+
+Accès au réseau ferroviaire
+
+742.122
+
 3 Les utilisateurs du réseau peuvent acheter des prestations telles qu’elles sont défi-
 
 nies à l’al. 1, let. i, auprès d’autres entreprises que les gestionnaires d’infrastructure,
 à des prix librement négociables. Dans ce cas, ces prestations sont considérées
-comme des prestations de service (art. 23).36
+comme des prestations de service (art. 23).42
 Art. 23
 
 Prestations de service
 
 Les prestations de service peuvent aussi être achetées à des prix librement négociables auprès d’autres entreprises que les gestionnaires de l’infrastructure. Elles ne
 font pas partie de l’accès au réseau et comprennent notamment:
-
-34
-35
-36
-37
-
-12
-
 a.
 
-…37
+…43
 
 b.
 
@@ -908,25 +1120,14 @@ petit et le grand entretien, le nettoyage des véhicules;
 e.
 
 les prestations d’informatique et de télécommunication non liées à la circulation des trains proprement dite.
-Introduite par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 2479).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5813).
-Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 2479).
-Abrogée par le ch. I de l’O du 16 juin 2003 (RO 2003 2479).
-
-Accès au réseau ferroviaire
 
 Chapitre 7
 
 Surveillance de l’accès au réseau
 
-Art. 2438
+Art. 2444
 
 Droit de contrôle du gestionnaire de l’infrastructure
-
-742.122
 
 1 Le gestionnaire de l’infrastructure a le droit de vérifier par des contrôles l’applica-
 
@@ -944,7 +1145,27 @@ Commission d’arbitrage
 1 L’organisation et le mode de fonctionnement de la commission d’arbitrage selon
 
 l’art. 40a LCdF sont réglés par le Département fédéral de l’environnement, des
-transports, de l’énergie et de la communication.39
+transports, de l’énergie et de la communication.45
+42
+43
+44
+45
+
+Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 2479).
+Abrogée par le ch. I de l’O du 16 juin 2003 (RO 2003 2479).
+Nouvelle teneur selon le ch. I 4 de l’O du 4 nov. 2009 (première phase de la réforme des
+chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
+Nouvelle teneur selon le ch. II 67 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+
+15
+
+742.122
+
+Chemins de fer
+
 2 Les membres de la commission ne doivent pas être nécessairement des ressortis-
 
 sants suisses.
@@ -954,7 +1175,7 @@ sants suisses.
 et de la notifier aux parties.
 5 Lorsque la commission doit apprécier des questions de principe qui touchent la loi
 
-du 6 octobre 1995 sur les cartels40, elle consulte la commission des cartels. Dans sa
+du 6 octobre 1995 sur les cartels46, elle consulte la commission des cartels. Dans sa
 décision, elle mentionne l’avis de la commission.
 Art. 26
 
@@ -970,25 +1191,7 @@ un tronçon ou envisage de l’utiliser, peut demander qu’on lui communique le
 des sillons. La commission d’arbitrage statue sur les litiges concernant le droit de
 consultation.
 
-38
-39
-
-40
-
-Nouvelle teneur selon le ch. I 4 de l’O du 4 nov. 2009 (première phase de la réforme des
-chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
-Nouvelle teneur selon le ch. II 67 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
-du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
-1er janv. 2007 (RO 2006 4705).
-RS 251
-
-13
-
-742.122
-
 Chapitre 8
-
-Chemins de fer
 
 Retrait de l’autorisation d’accès au réseau
 
@@ -1008,7 +1211,7 @@ Dispositions finales
 
 Art. 28
 
-Modification du droit en vigueur41
+Modification du droit en vigueur47
 
 Art. 29
 
@@ -1016,9 +1219,23 @@ Dispositions transitoires
 
 1 Pour les services de transport commandés en vertu de l’ordonnance du 18 décem-
 
-bre 1995 sur les indemnités42, les prix des sillons valables lors de l’entrée en vigueur
+bre 1995 sur les indemnités48, les prix des sillons valables lors de l’entrée en vigueur
 de la présente ordonnance et les indemnités pour les gares et tronçons communs
-actuels resteront en vigueur jusqu’au changement d’horaire de 1999. Le délai mentionné à l’art. 20, al. 1, let. a, s’appliquera la première fois à l’année de l’horaire
+actuels resteront en vigueur jusqu’au changement d’horaire de 1999. Le délai men46
+47
+48
+
+16
+
+RS 251
+Les mod. peuvent être consultées au RO 1999 1070.
+RS 742.101.1
+
+Accès au réseau ferroviaire
+
+742.122
+
+tionné à l’art. 20, al. 1, let. a, s’appliquera la première fois à l’année de l’horaire
 2001/2002.
 2 Les entreprises de transport concessionnaires dont les véhicules circulaient sur des
 
@@ -1032,17 +1249,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-41
-42
-
-14
-
-Les modifications peuvent être consultées au RO 1999 1070.
-RS 742.101.1
-
-Accès au réseau ferroviaire
+17
 
 742.122
+
+Chemins de fer
+
 Annexe 1
 (art. 5)
 
@@ -1080,22 +1292,20 @@ documents appropriés établis par une banque, un commissaire aux comptes ou un
 expert comptable. Ces documents doivent comporter des informations relatives aux
 points visés au ch. 1.
 
-15
+18
 
 742.122
 
-Chemins de fer
+Accès au réseau ferroviaire
 
-Annexe 243
+Annexe 249
 (art. 8, al. 1)
 
 Preuves à fournir pour l’obtention du certificat de sécurité
 Afin que le certificat de sécurité puisse être délivré dans les délais, les documents
 suivants doivent être joints à la demande:
 
-43
-
-16
+49
 
 a.
 
@@ -1146,3 +1356,11 @@ seront déclarés.
 
 Nouvelle teneur selon le ch. I 4 de l’O du 4 nov. 2009 (première phase de la réforme des
 chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
+
+19
+
+742.122
+
+20
+
+Chemins de fer
