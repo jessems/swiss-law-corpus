@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/245"
 title: "Ordonnance du 15 février 2006 sur les instruments de mesure (OIMes)"
 short: "OIMes"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-245-20120601-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-245-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,16 +15,16 @@ sur les instruments de mesure
 
 941.210
 
-du 15 février 2006 (Etat le 1er juin 2012)
+(OIMes1)
+du 15 février 2006 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
-vu les art. 9, 10, 15, 16, al. 2, et 20 de la loi fédérale du 9 juin 1977
-sur la métrologie1,
-vu la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce
-(LETC)2,
-vu l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté
-européenne relatif à la reconnaissance mutuelle en matière d’évaluation
-de la conformité3,
+vu les art. 5, 7, al. 2, 8, al. 2, 9, al. 2 et 3, 11 et 13, al. 3, de la loi fédérale
+du 17 juin 2011 sur la métrologie (LMétr)2,
+en exécution de la loi fédérale du 6 octobre 1995 sur les entraves techniques au
+commerce (LETC)3,
+en exécution de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif à la reconnaissance mutuelle en matière d’évaluation
+de la conformité4,5
 arrête:
 
 Chapitre 1
@@ -47,10 +47,7 @@ b.
 à créer les conditions nécessaires pour obtenir la reconnaissance internationale des évaluations de la conformité d’instruments de mesure et pour éviter
 des contrôles multiples;
 
-c.
-
-à coordonner les actions des autorités fédérales dans le domaine de responsabilité desquelles des instruments de mesure visés à l’art. 3 sont utilisés.
-
+c.6 …
 Art. 2
 
 Objet
@@ -59,6 +56,28 @@ La présente ordonnance régit:
 a.
 
 les exigences afférentes aux instruments et aux méthodes de mesure;
+
+RO 2006 1453
+1
+Introduite par le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+2
+RS 941.20
+3
+RS 946.51
+4
+RS 0.946.526.81
+5
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+6
+Abrogée par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7207).
+
+1
+
+941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 b.
 
@@ -72,20 +91,7 @@ d.
 
 les tâches et les compétences des organes d’exécution.
 
-RO 2006 1453
-1
-RS 941.20
-2
-RS 946.51
-3
-RS 0.946.526.81
-
-1
-
-941.210
 Art. 3
-
-Commerce
 
 Champ d’application
 
@@ -101,28 +107,24 @@ services,
 4. la sécurité publique,
 5. la détermination officielle de faits matériels; et
 
-b.
+b.7 si le Département fédéral de justice et police a édicté dans une ordonnance
+les prescriptions nécessaires spécifiques à l’instrument de mesure.
+2 …8
 
-si l’autorité fédérale compétente a édicté les prescriptions métrologiques
-nécessaires spécifiques à l’instrument de mesure, après consultation de l’organe de coordination commun.
-
-2 L’Office fédéral de métrologie (METAS) tient à jour une liste de ces instruments
-
-de mesure.
 Art. 4
 
 Définitions
 
 Dans la présente ordonnance, on entend par:
+a.9 instrument de mesure: toute mesure matérialisée, tout matériel de référence,
+tout appareil de mesure et tout système destiné à déterminer les valeurs
+d’une grandeur physique ou chimique, ainsi que la méthode de mesure utilisée;
+
+7
+8
+9
 
 2
-
-a.
-
-instrument de mesure: une mesure matérialisée, un appareil ou un système
-destiné à déterminer les valeurs d’une grandeur physique ou chimique.
-Quand un instrument de mesure est mentionné dans la présente ordonnance,
-on entend également la méthode de mesure;
 
 b.
 
@@ -150,6 +152,16 @@ f.
 erreurs maximales tolérées: les écarts maximums tolérés entre le résultat des
 mesures et la valeur de référence;
 
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7207).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+
+Instruments de mesure
+
+941.210
+
 g.
 
 utilisateur: la personne physique ou morale qui décide de l’emploi d’un instrument de mesure indépendamment du titre de propriété;
@@ -159,12 +171,8 @@ h.
 mise sur le marché: le transfert ou la remise d’un instrument de mesure, à
 titre onéreux ou non.
 
-Instruments de mesure
-
 Chapitre 2
 Section 1
-
-941.210
 
 Mise sur le marché d’instruments de mesure
 Principe
@@ -216,24 +224,25 @@ normatifs visés à l’art. 7 bénéficie de la présomption de conformité ave
 
 techniques ou aux documents normatifs, il y a présomption de conformité uniquement avec les exigences essentielles qui correspondent aux éléments des normes et
 des documents normatifs auxquels l’instrument de mesure est conforme.
-5 Quiconque met sur le marché un instrument de mesure qui ne répond pas aux
-
-normes techniques et aux documents normatifs visés à l’art. 7 doit pouvoir prouver
-autrement que l’instrument de mesure satisfait aux exigences essentielles.
 
 3
 
 941.210
-Art. 7
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+5 Quiconque met sur le marché un instrument de mesure qui ne répond pas aux
+
+normes techniques et aux documents normatifs visés à l’art. 7 doit pouvoir prouver
+autrement que l’instrument de mesure satisfait aux exigences essentielles.
+Art. 7
 
 Normes techniques et documents normatifs
 
 1 Après consultation des autorités fédérales concernées et en accord avec le Secréta-
 
-riat d’Etat à l’économie, l’autorité fédérale compétente désigne les normes techniques et les documents normatifs adéquats pour concrétiser les exigences afférentes à
-une catégorie déterminée d’instruments de mesure.
+riat d’Etat à l’économie, l’Institut fédéral de métrologie (METAS) désigne les normes techniques et les documents normatifs adéquats pour concrétiser les exigences
+afférentes à une catégorie déterminée d’instruments de mesure.10
 2 Le titre et la référence des normes techniques et des documents normatifs sont
 
 publiés dans la Feuille fédérale.
@@ -262,10 +271,22 @@ Art. 10
 
 Information sur l’instrument de mesure
 
-Les informations destinées à l’utilisateur qui sont visées à l’annexe 1, ch. 9.3, doivent être disponibles dans les langues officielles des régions de Suisse où les instruments de mesure seront probablement utilisés. Dans des cas particuliers, le METAS
+Les informations destinées à l’utilisateur qui sont visées à l’annexe 1, ch. 9.3, doivent être disponibles dans les langues officielles des régions de Suisse où les instruments de mesure seront probablement utilisés. Dans des cas particuliers, METAS11
 peut accorder des exceptions lorsque cette exigence est disproportionnée et que
 l’utilisation correcte de l’instrument de mesure est évidente et peut être garantie sans
 traduction dans les langues officielles.
+
+10
+11
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+Nouvelle expression selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 7207). Il a été tenu compte de cette mod. dans tout le texte.
+
+Instruments de mesure
 
 Section 3
 
@@ -275,6 +296,8 @@ Art. 11
 
 Procédures d’évaluation de la conformité
 
+941.210
+
 1 La conformité d’un instrument de mesure avec les exigences essentielles est éva-
 
 luée conformément aux procédures d’évaluation de la conformité fixées à
@@ -283,14 +306,7 @@ l’annexe 2.
 
 type d’instrument de mesure, les procédures d’évaluation de la conformité prévues à
 l’annexe 2.
-
-4
-
-Instruments de mesure
-
 Art. 12
-
-941.210
 
 Organismes d’évaluation de la conformité
 
@@ -339,7 +355,13 @@ le cas échéant, le nom et l’adresse de l’organisme d’évaluation de la c
 
 de la fabrication de l’instrument de mesure. Lorsque celui-ci est fabriqué en série, le
 délai court à partir de la date de fabrication du dernier exemplaire.
+
+5
+
+941.210
 Art. 14
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Documentation technique
 
@@ -353,13 +375,6 @@ de dix ans court à partir de la date de fabrication du dernier exemplaire.
 la Suisse ou en anglais. Elle peut être formulée dans une autre langue dans la mesure
 où les renseignements nécessaires à l’évaluation sont donnés dans une des langues
 officielles de la Suisse ou en anglais.
-
-5
-
-941.210
-
-Commerce
-
 3 Elle doit comprendre au moins:
 
 a.
@@ -412,10 +427,17 @@ approbation individuelle.
 2 Les ordonnances sur les instruments de mesure spécifiques fixent quelles procédu-
 
 res énumérées à l’al. 1 doivent être employées.
-3 Le METAS peut délivrer une approbation de validité limitée pour tester le bon
+3 METAS peut délivrer une approbation de validité limitée pour tester le bon fonc-
 
-fonctionnement ou lorsque des conditions particulières d’utilisation l’exigent.
+tionnement ou lorsque des conditions particulières d’utilisation l’exigent.
+
+6
+
+Instruments de mesure
+
 Art. 17
+
+941.210
 
 Vérification initiale
 
@@ -434,13 +456,6 @@ Marques d’approbation et de vérification
 1 L’approbation et la vérification initiale d’un instrument de mesure sont attestées
 
 par l’apposition des marques définies à l’annexe 6.
-
-6
-
-Instruments de mesure
-
-941.210
-
 2 A la place des marques prévues à l’al. 1, on peut aussi apposer les marques
 
 d’approbation et de vérification étrangères reconnues en Suisse dans le cadre d’un
@@ -450,16 +465,19 @@ Section 5
 Reconnaissance d’évaluations de la conformité, d’approbations
 et de vérifications initiales étrangères
 Art. 19
-1 Le METAS peut reconnaître des évaluations de la conformité, des approbations et
+1 METAS peut reconnaître des évaluations de la conformité, des approbations et des
 
-des vérifications initiales étrangères dans la mesure où elles répondent aux exigences
+vérifications initiales étrangères dans la mesure où elles répondent aux exigences
 suisses. En règle générale, la réciprocité de la reconnaissance doit être assurée.
 2 Quiconque met sur le marché des instruments de mesure conformément à l’al. 1 ou
 
-sur la base d’accords internationaux doit pouvoir présenter au METAS, sur demande, la documentation technique définie à l’annexe 2, ch. II.
+sur la base d’accords internationaux doit pouvoir présenter à METAS, sur demande,
+la documentation technique définie à l’annexe 2, ch. II.
 
 Chapitre 3
-Contrôle des instruments de mesure après la mise sur le marché
+
+Contrôle ultérieur12
+
 Art. 20
 
 Principe
@@ -474,6 +492,18 @@ Obligations de l’utilisateur
 
 exigences légales et que les procédures de maintien de la stabilité de mesure prévues
 à l’art. 24 soient effectuées.
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+
+7
+
+941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
 2 Il
 
 doit annoncer l’utilisation d’un nouvel instrument de mesure à l’organe
@@ -485,29 +515,21 @@ Obligation d’annoncer et d’informer
 Quiconque met des instruments de mesure sur le marché à titre professionnel doit:
 a.
 
-indiquer au METAS son nom, son adresse et la catégorie d’instruments de
+indiquer à METAS son nom, son adresse et la catégorie d’instruments de
 mesure concernée, au plus tard lors de la mise sur le marché;
 
 b.
 
 informer l’utilisateur des obligations fixées à l’art. 21.
 
-7
-
-941.210
 Art. 23
 
-Commerce
+Surveillance du marché13
 
-Contrôle ultérieur (surveillance du marché)
+1 Dans le cadre de la surveillance du marché, les organes d’exécution contrôlent si
 
-1 Dans
-
-le cadre du contrôle ultérieur (surveillance du marché), les organes
-d’exécution contrôlent si les instruments de mesure qui ont été mis sur le marché et
-mis en service conformément à la procédure définie au chap. 2, section 3, répondent
-aux prescriptions de la présente ordonnance.
-
+les instruments de mesure qui ont été mis sur le marché et mis en service conformément à la procédure définie au chap. 2, section 3, répondent aux prescriptions de la
+présente ordonnance.14
 2 La surveillance du marché se fait par sondage ou sur la base de la présomption
 
 fondée qu’un instrument de mesure ne répond pas aux prescriptions.
@@ -526,9 +548,9 @@ mesure doivent être présentés en parfait état au contrôle.
 3 Les ordonnances sur les instruments de mesure spécifiques fixent les procédures
 
 applicables à chaque instrument de mesure ainsi que la fréquence des contrôles.
-4 Le METAS peut reconnaître des contrôles de maintien de la stabilité de mesure
+4 METAS peut reconnaître des contrôles de maintien de la stabilité de mesure effec-
 
-effectués à l’étranger.
+tués à l’étranger.
 Art. 25
 
 Inspection générale
@@ -537,8 +559,21 @@ Les organes d’exécution contrôlent à intervalles irréguliers, pendant tout
 d’utilisation de l’instrument de mesure:
 a.
 
+13
+14
+
+8
+
 si l’instrument de mesure se prête à l’utilisation prévue et s’il est utilisé
 conformément aux prescriptions légales;
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+
+Instruments de mesure
+
+941.210
 
 b.
 
@@ -561,56 +596,36 @@ l’inspection générale.
 2 Les cantons exécutent les contrôles des instruments de mesure mis sur le marché
 
 dans la mesure où le droit fédéral leur confère cette compétence.
+3 METAS exécute les contrôles des instruments de mesure mis sur le marché pour
 
-8
-
-Instruments de mesure
-
-941.210
-
-3 L’autorité fédérale compétente exécute les contrôles des instruments de mesure
-
-mis sur le marché pour autant que ces contrôles ne soient pas effectués par les cantons. Elle peut faire appel à des organes tiers pour l’exécution, sous sa responsabilité, des différentes activités de contrôle.
+autant que ces contrôles ne soient pas effectués par les cantons. Il peut faire appel à
+des organes tiers pour l’exécution, sous sa responsabilité, des différentes activités de
+contrôle.15
 
 Chapitre 4
 
-Emoluments et mesures administratives
+Mesures16
 
-Art. 27
-
-Emoluments
-
-1 Le METAS perçoit des émoluments selon l’ordonnance du 6 novembre 2002 sur
-
-les émoluments de l’Office fédéral de métrologie4.
-2 Les offices de vérification et les laboratoires de vérification perçoivent des émolu-
-
-ments selon l’ordonnance du 23 novembre 2005 sur les émoluments de vérification5.
-3 Les frais découlant de l’encadrement ordinaire des offices de vérification par le
-
-METAS sont à la charge de la Confédération pour autant qu’ils ne soient pas inclus
-dans les émoluments de vérification facturés aux clients des offices de vérification
-en vertu de l’ordonnance sur les émoluments de vérification.
-4 Les laboratoires de vérification rétrocèdent au METAS, pour l’encadrement ordi-
-
-naire qu’il leur assure, la partie des émoluments de vérification perçue conformément à l’ordonnance sur les émoluments de vérification pour toutes les vérifications
-exécutées, y compris celles de leurs propres instruments de mesure.
+Art. 2717
 Art. 28
 
 Mesures administratives
 
 1 Lorsque la surveillance du marché révèle qu’un instrument de mesure ne répond
 
-pas aux prescriptions légales, l’autorité fédérale compétente notifie à la personne
-responsable de la mise sur le marché le résultat de la procédure de contrôle et lui
-offre l’occasion de prendre position. L’autorité fédérale ordonne ensuite les mesures
-appropriées et accorde un délai convenable pour leurs mises en œuvre. Elle peut en
-particulier interdire tout autre mise sur le marché, ordonner le rappel, la confiscation
-ou la saisie ou encore publier les mesures qu’elle a arrêtées.
-2 L’autorité fédérale informe:
+pas aux prescriptions légales, METAS notifie à la personne responsable de la mise
+sur le marché le résultat de la procédure de contrôle et lui donne l’occasion de
+prendre position. METAS ordonne ensuite des mesures appropriées et accorde un
+délai convenable pour leur mise en œuvre. Il peut notamment interdire toute autre
+mise sur le marché, ordonner le rappel, la confiscation ou la saisie d’instruments de
+mesure et publier les mesures qu’il a arrêtées.18
+2 METAS informe:19
 
-4
-5
+15
+16
+17
+18
+19
 
 a.
 
@@ -620,174 +635,109 @@ national et international;
 b.
 
 les organes compétents des partenaires commerciaux les plus importants de
-la Suisse au sujet des mesures qui touchent la poursuite de la commercialisation, la mise sur le marché, la mise en service ou le rappel d’instruments de
-mesure mis sur le marché ou mis en service.
+la Suisse au sujet des mesures qui touchent la poursuite de la commercialisa-
 
-[RO 2002 4342, 2006 1089 ch. III 5. RO 2006 3439 art. 8]. Voir actuellement l’O du
-5 juillet 2006 (RS 941.298.2).
-RS 941.298.1
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7207).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
 
 9
 
 941.210
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
+tion, la mise sur le marché, la mise en service ou le rappel d’instruments de
+mesure mis sur le marché ou mis en service.
 3 Lorsque l’inspection générale révèle qu’un instrument de mesure ou son utilisation
 
 ne répond pas aux prescriptions légales, l’organe d’exécution compétent prend les
 mesures appropriées pour restaurer la conformité avec la loi.
-4 Lorsque les contrôles effectués dans le cadre de la surveillance du marché et de
+4 Lorsque les contrôles exécutés dans le cadre de la surveillance du marché et de
 
 l’inspection générale révèlent qu’un instrument de mesure ne répond pas aux prescriptions légales, les infractions sont sanctionnées conformément aux dispositions
-pénales prévues aux l’art. 21 à 24 de la loi fédérale du 9 juin 1977 sur la métrologie,
-aux art. 23 à 30 LETC et à l’art 248 du code pénal6. L’autorité de contrôle perçoit un
-émolument calculé d’après la durée du travail.
+pénales prévues aux art. 20 à 24 LMétr, aux art. 23 à 30 LETC et à l’art. 248 du code
+pénal20. L’autorité de contrôle perçoit un émolument calculé d’après la durée du
+travail.21
 Art. 29
 
 Procédure en cas de contestation de résultats de mesures
 
-1 Lorsqu’une personne conteste le résultat d’une mesure qui la concerne, un organe
+1 Lorsqu’une personne conteste le résultat d’une mesure qui la concerne, l’organe
 
-neutre (un office de vérification, un laboratoire de vérification ou une autorité fédérale) doit examiner si les prescriptions légales ont été respectées. Les frais sont
-supportés par la partie qui est dans son tort.
+compétent pour le contrôle de la stabilité de mesure doit examiner si les prescriptions légales ont été respectées. Les frais sont supportés par la partie qui est dans son
+tort.22
 2 Cet examen ne prolonge pas la durée de validité de la procédure de maintien de la
 stabilité de mesure.
 
 Chapitre 5
 
-Coordination et information
+Information23
 
-Art. 30
-
-Organe de coordination
-
-1 Un organe de coordination conseille les autorités fédérales compétentes en ce qui
-
-concerne:
-a.
-
-les catégories d’instruments de mesure qui doivent être réglementés;
-
-b.
-
-les exigences applicables aux instruments de mesure;
-
-c.
-
-les procédures de mise sur le marché d’instruments de mesure;
-
-d.
-
-la manière de contrôler les instruments de mesure après leur mise sur le marché.
-
-2 Il élabore des projets et des schémas d’exécution à l’intention de l’organisme
-
-compétent.
-3 Dans l’organe de coordination sont représentés les autorités fédérales et une délé-
-
-gation des autorités cantonales de surveillance qui assument des tâches d’exécution
-et de surveillance dans le domaine des instruments de mesure.
-4 Le METAS en assure la présidence.
-
+Art. 3024
 Art. 31
 
-Information par le METAS
+Information par METAS
 
-Le METAS recueille des informations sur les catégories et sur les types
-d’instruments de mesure et il informe les organes compétents.
-6
+METAS recueille des informations sur les catégories et sur les types d’instruments
+de mesure et il informe les organes compétents.
+Art. 3225
+
+20
+21
+22
+23
+24
+25
 
 10
 
 RS 311.0
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7207).
+Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7207).
 
 Instruments de mesure
-
-Art. 32
-
-941.210
-
-Rapports des organes d’exécution
-
-Les organes d’exécution informent au moins une fois par an l’autorité fédérale
-compétente au sujet de leurs activités, des résultats des contrôles et des incidents
-particuliers détectés dans le cadre des contrôles des instruments de mesure.
 
 Chapitre 6
 
 Dispositions d’exécution et dispositions finales
 
-Art. 33
+Art. 3326
 
 Département
 
-Après consultation de l’organe de coordination, le Département fédéral de justice et
-police fixe les exigences spécifiques afférentes à la mise sur le marché et à
-l’utilisation d’instruments de mesure.
-Art. 34
+941.210
 
-METAS
-
-Le METAS remplit notamment les tâches suivantes:
-a. et b. …7
-c.
-
-il est compétent pour l’entraide administrative internationale dans le cadre
-de l’art. 22 LETC;
-
-d.
-
-il évalue la conformité selon le chap. 2, section 3;
-
-e.
-
-il exécute l’examen de type et décide de l’approbation selon le chap. 2, section 4;
-
-f.
-
-il fixe les modalités de la vérification;
-
-g.8 il est compétent en matière de vérification des instruments de mesure appartenant à des catégories ne relevant pas de la compétence des offices de vérification;
-h.
-
-il encadre et surveille les offices de vérification et les laboratoires de vérification;
-
-i.
-
-il est compétent pour la collaboration internationale et la reconnaissance de
-résultats d’examens et de certificats.
-
+Le Département fédéral de justice et police fixe les exigences spécifiques afférentes
+à la mise sur le marché et à l’utilisation d’instruments de mesure.
+Art. 34 et 3527
 Art. 35
 
 Entraide administrative
 
 L’autorité fédérale compétente peut exiger de l’administration des douanes l’annonce de l’importation d’instruments de mesure déterminés pour une durée définie.
-
-7
-8
-
-Abrogées par le ch. IV 2 de l’O du 9 mai 2012, avec effet au 1er juin 2012
-(RO 2012 2887).
-Nouvelle teneur selon le ch. I 3 de l’O du 8 sept. 2010 portant mod. de certaines disp.
-concernant les instruments de mesure des émissions sonores, en vigueur depuis
-le 1er janv. 2011 (RO 2010 4489).
-
-11
-
-941.210
 Art. 36
-
-Commerce
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 17 décembre 1984 sur les vérifications9 est abrogée.
+L’ordonnance du 17 décembre 1984 sur les vérifications28 est abrogée.
 Art. 37
 
 Dispositions transitoires
 
-Les approbations accordées selon l’ordonnance du 17 décembre 1984 sur les vérifications10 demeurent valables. En vertu de telles approbations, des instruments de
+Les approbations accordées selon l’ordonnance du 17 décembre 1984 sur les vérifications29 demeurent valables. En vertu de telles approbations, des instruments de
 mesure neufs peuvent être mis sur le marché et être soumis à la vérification initiale
 encore pendant dix ans.
 Art. 38
@@ -796,17 +746,23 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 30 octobre 2006.
 
-9
-10
+26
+27
+28
+29
 
-12
-
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+Abrogés par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7207).
 [RO 1985 56, 1996 987 art. 20 al. 2, 1997 2761 ch. II let. b, 1999 133 ch. III 1]
 [RO 1985 56, 1996 987 art. 20 al. 2, 1997 2761 ch. II let. b, 1999 133 ch. III 1]
 
-Instruments de mesure
+11
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
 Annexe 1
 (art. 5, al. 1)
 
@@ -837,11 +793,11 @@ Mesure matérialisée
 Instrument de mesure qui est destiné à reproduire ou à fournir de façon permanente,
 pendant son utilisation, une ou plusieurs valeurs connues d’une grandeur donnée.
 
-13
+12
+
+Instruments de mesure
 
 941.210
-
-Commerce
 
 Vente directe
 Transaction commerciale dans laquelle:
@@ -891,18 +847,17 @@ doit être dans les limites de l’EMT.
 
 1.3
 
-14
-
 Le fabricant doit préciser les environnements climatiques, mécaniques et
 électromagnétiques dans lesquels l’instrument de mesure est destiné à être
 utilisé, l’alimentation électrique et les autres grandeurs d’influence susceptibles d’en affecter l’exactitude, en tenant compte des exigences définies dans
 les ordonnances sur les instruments de mesure spécifiques.
 
+13
+
 941.210
-
-Instruments de mesure
-
 1.3.1
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Environnements climatiques
 Le fabricant doit préciser les températures maximale et minimale choisies
@@ -940,6 +895,8 @@ b.
 
 1.3.3
 
+14
+
 a.
 
 Les environnements mécaniques sont répartis entre les classes M1 à M3
@@ -966,13 +923,11 @@ E1, E2 et E3 définies ci-dessous, sauf disposition contraire des ordonnances su
 E1 Cette classe s’applique aux instruments de mesure utilisés dans des
 lieux où les perturbations électromagnétiques correspondent à celles que l’on peut trouver dans les bâtiments résidentiels et commerciaux et dans ceux de l’industrie légère.
 
-15
-
-941.210
+Instruments de mesure
 
 b.
 
-Commerce
+941.210
 
 E2 Cette classe s’applique aux instruments de mesure utilisés dans des
 lieux où les perturbations électromagnétiques correspondent à celles que l’on peut trouver dans d’autres bâtiments industriels.
@@ -1018,11 +973,11 @@ ces exigences essentielles s’appliquent lorsque chaque grandeur d’influence
 est appliquée et son effet évalué séparément, toutes les autres grandeurs
 d’influence étant maintenues relativement constantes à leur valeur de référence.
 
-16
-
-Instruments de mesure
+15
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 L’essai métrologique doit être effectué pendant ou après l’application de la
 grandeur d’influence, selon la situation qui correspond à l’état normal de
@@ -1075,11 +1030,11 @@ L’instrument de mesure doit être conçu de telle sorte qu’il réduise au mi
 l’effet d’un défaut qui conduirait à un résultat de mesurage inexact, sauf si la
 présence d’un tel défaut est évidente.
 
-17
+16
+
+Instruments de mesure
 
 941.210
-
-Commerce
 
 7
 
@@ -1149,11 +1104,11 @@ L’identification du logiciel doit être aisément délivrée par l’instrumen
 mesure.
 La preuve d’une intervention doit être disponible pendant une période raisonnable.
 
-18
-
-Instruments de mesure
+17
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 8.4
 
@@ -1209,19 +1164,19 @@ d’un lieu ouvert ou fermé;
 – les instructions relatives à l’installation, à l’entretien, aux réparations,
 aux ajustages admissibles;
 
-19
+18
 
-941.210
-
-Commerce
+Instruments de mesure
 
 –
+–
+
+941.210
 
 les instructions relatives à l’utilisation correcte et aux conditions d’utilisation particulières;
 les conditions de compatibilité avec des interfaces, des sous-ensembles
 ou des instruments de mesure.
 
-–
 9.4
 
 Dans le cas de groupes d’instruments de mesure identiques utilisés dans un
@@ -1244,7 +1199,7 @@ accompagnée d’une unité de mesure.
 9.7
 
 Les unités de mesure utilisées et leurs symboles doivent être conformes aux
-dispositions de l’ordonnance du 23 novembre 1994 sur les unités11.
+dispositions de l’ordonnance du 23 novembre 1994 sur les unités30.
 
 9.8
 
@@ -1286,15 +1241,15 @@ au mesurage dans le domaine des services d’utilité publique, celui-ci doit en
 tout état de cause être équipé d’un système d’affichage contrôlé métrologiquement accessible au consommateur sans outils. Les résultats délivrés par
 cet affichage servent de base pour la détermination du prix à payer.
 
-11
-
-20
+30
 
 RS 941.202
 
-Instruments de mesure
+19
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 11
 
@@ -1321,11 +1276,11 @@ Evaluation de la conformité
 L’instrument de mesure doit être conçu de telle manière qu’il permette une
 évaluation aisée de sa conformité avec les exigences de la présente ordonnance.
 
-21
+20
 
 941.210
 
-Commerce
+Instruments de mesure
 
 Annexe 2
 (art. 11, al. 1, et 19, al. 2)
@@ -1369,16 +1324,16 @@ correspondantes définies dans la présente ordonnance.
 Déclaration écrite de conformité
 6
 
-22
-
 Une déclaration de conformité est établie pour chaque modèle d’instrument
 de mesure et est tenue à la disposition des autorités compétentes pendant une
 durée de dix ans à partir de la fabrication du dernier instrument de mesure.
 Elle identifie le modèle de l’instrument de mesure pour lequel elle est établie.
 
-Instruments de mesure
+21
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Une copie de la déclaration accompagne chaque instrument de mesure mis
 sur le marché. Toutefois, cette exigence peut être interprétée comme
@@ -1425,14 +1380,15 @@ définies dans la présente ordonnance.
 Contrôles du produit par échantillonnage
 5
 
+22
+
 Un organisme d’évaluation de la conformité choisi par le fabricant effectue
 ou fait effectuer des contrôles du produit à des intervalles appropriés qu’il
 détermine, afin de vérifier la qualité des contrôles internes du produit, compte tenu notamment de la complexité technologique des instruments de
-23
+
+Instruments de mesure
 
 941.210
-
-Commerce
 
 mesure et du volume de production. Un échantillon approprié de produits
 finis, prélevé par l’organisme d’évaluation de la conformité avant la mise sur
@@ -1475,14 +1431,13 @@ Module B
 Examen de type
 1
 
-24
-
 L’examen de type est la partie de la procédure d’évaluation de la conformité
 par laquelle un organisme d’évaluation de la conformité examine la conception technique d’un instrument de mesure, mais aussi assure et déclare que la
-
-Instruments de mesure
+23
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 conception technique satisfait aux exigences essentielles définies dans la
 présente ordonnance qui sont applicables à l’instrument de mesure concerné.
@@ -1528,11 +1483,13 @@ L’organisme d’évaluation de la conformité doit accomplir les tâches suiva
 En rapport avec les échantillons:
 4.1
 
-L’organisme d’évaluation de la conformité examine la documentation technique, vérifie que les échantillons ont été fabriqués en conformité avec celle-ci et relève les éléments qui ont été conçus conformément aux disposi25
+24
+
+L’organisme d’évaluation de la conformité examine la documentation technique, vérifie que les échantillons ont été fabriqués en conformité avec celle-ci et relève les éléments qui ont été conçus conformément aux disposi-
+
+Instruments de mesure
 
 941.210
-
-Commerce
 
 tions applicables des documents pertinents visés à l’art. 7 ainsi que les éléments dont la conception ne s’appuie pas sur les dispositions desdits documents;
 4.2
@@ -1586,17 +1543,14 @@ fabriqués avec le type examiné en ce qui concerne la reproductibilité de
 leurs performances métrologiques lorsqu’ils sont correctement ajustés à
 l’aide des moyens appropriés, ils doivent comporter notamment:
 
-26
-
-Instruments de mesure
-
-–
-–
-–
-–
-–
+25
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+–
+–
 
 les caractéristiques métrologiques du type d’instrument de mesure;
 les mesures qui permettent d’assurer l’intégrité de l’instrument de
@@ -1606,6 +1560,10 @@ visuelle externe avec le type;
 le cas échéant, toutes les informations spécifiques nécessaires pour vérifier les caractéristiques des instruments de mesure fabriqués;
 dans le cas d’un sous-ensemble, toutes les informations nécessaires
 pour garantir la compatibilité avec d’autres sous-ensembles ou instruments de mesure.
+
+–
+–
+–
 
 Le certificat a une validité de dix ans à compter de la date de sa délivrance et
 peut être renouvelé pour de nouvelles périodes de dix ans.
@@ -1649,11 +1607,11 @@ Lorsque le fabricant n’est pas établi en Suisse et qu’il n’a pas de manda
 en Suisse, l’obligation de fournir la documentation technique sur demande
 incombe à la personne désignée par le fabricant.
 
-27
+26
+
+Instruments de mesure
 
 941.210
-
-Commerce
 
 Module C
 Déclaration de conformité au type sur la base d’un contrôle interne
@@ -1703,11 +1661,11 @@ Lorsque le fabricant n’est pas établi en Suisse et n’a pas de mandataire en
 Suisse, l’obligation visée au ch. 4 incombe à l’importateur ou à toute autre
 personne mettant l’instrument de mesure sur le marché suisse.
 
-28
-
-Instruments de mesure
+27
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Module C1
 Déclaration de conformité au type sur la base d’un contrôle interne
@@ -1747,6 +1705,8 @@ la conformité prend les mesures appropriées.
 Marques
 4
 
+28
+
 Le fabricant appose la marque de conformité, le marquage métrologique
 supplémentaire et, sous la responsabilité de l’organisme d’évaluation de la
 conformité visé au ch. 3, le numéro d’identification de ce dernier sur chaque
@@ -1754,11 +1714,9 @@ instrument de mesure qui est conforme au type décrit dans le certificat
 d’examen de type et qui satisfait aux exigences correspondantes définies
 dans la présente ordonnance.
 
-29
+Instruments de mesure
 
 941.210
-
-Commerce
 
 Déclaration écrite de conformité
 5
@@ -1810,19 +1768,20 @@ La demande doit comprendre:
 – toutes les informations pertinentes sur la catégorie d’instruments de
 mesure considérée;
 
-30
-
-Instruments de mesure
-
-–
-–
-3.2
+29
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+–
+–
 
 la documentation relative au système de gestion de la qualité;
 la documentation technique relative au type approuvé et une copie du
 certificat d’examen de ce type.
+
+3.2
 
 Le système de gestion de la qualité doit assurer la conformité des instruments de mesure avec le type décrit dans le certificat d’examen de ce type et
 avec les exigences correspondantes définies dans la présente ordonnance.
@@ -1860,14 +1819,16 @@ décision d’évaluation motivée.
 
 3.4
 
+30
+
 Le fabricant s’engage à remplir les obligations découlant du système de
 gestion de la qualité tel qu’il est reconnu et à faire en sorte qu’il reste adéquat et efficace.
-31
 
-941.210
+Instruments de mesure
+
 3.5
 
-Commerce
+941.210
 
 Le fabricant informe l’organisme d’évaluation de la conformité ayant reconnu le système de gestion de la qualité de tout projet de modifications de celui-ci.
 L’organisme d’évaluation de la conformité évalue les modifications proposées et décide si le système de gestion de la qualité modifié satisfera encore
@@ -1917,16 +1878,15 @@ présente ordonnance.
 Déclaration écrite de conformité
 6
 
-32
-
 Une déclaration de conformité est établie pour chaque modèle d’instrument
 de mesure et est tenue à la disposition des autorités compétentes pendant une
 durée de dix ans à partir de la fabrication du dernier instrument de mesure.
 Elle identifie le modèle de l’instrument de mesure pour lequel elle est établie.
-
-Instruments de mesure
+31
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Une copie de la déclaration doit être fournie avec chaque instrument de
 mesure mis sur le marché. Toutefois, cette exigence peut être interprétée
@@ -1979,11 +1939,11 @@ conception et le fonctionnement de l’instrument de mesure.
 
 Le fabricant tient cette documentation à la disposition des autorités compétentes pendant une durée de dix ans à partir de la fabrication du dernier instrument de mesure.
 
-33
+32
+
+Instruments de mesure
 
 941.210
-
-Commerce
 
 Fabrication
 4
@@ -2026,8 +1986,6 @@ qualité.
 
 5.3
 
-34
-
 L’organisme d’évaluation de la conformité évalue le système de gestion de
 la qualité pour déterminer s’il satisfait aux exigences visées au ch. 5.2. Il
 présume la conformité avec ces exigences lorsqu’un système de gestion de la
@@ -2035,9 +1993,11 @@ qualité est conforme aux spécifications correspondantes de la norme suisse
 qui transpose la norme harmonisée pertinente, à partir de la date à laquelle
 ses références ont été publiées.
 
-Instruments de mesure
+33
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Outre l’expérience dans les systèmes de gestion de la qualité, l’équipe
 d’auditeurs doit posséder une expérience suffisante dans le domaine pertinent de la métrologie et de la technologie instrumentale ainsi qu’une
@@ -2090,11 +2050,11 @@ nécessaire, effectuer ou faire effectuer des essais de produits destinés à v�
 fabricant un rapport sur la visite et, si un essai est effectué, un rapport
 d’essai.
 
-35
+34
+
+Instruments de mesure
 
 941.210
-
-Commerce
 
 Marques
 7
@@ -2144,15 +2104,13 @@ Déclaration de conformité au type sur la base d’une assurance de la qualité
 de l’inspection et de l’essai du produit fini
 1
 
-36
-
 La déclaration de conformité au type sur la base d’une assurance de la qualité de l’inspection et de l’essai du produit fini est la partie de la procédure
 d’évaluation de la conformité par laquelle le fabricant remplit les obligations
-définies dans le présent module, mais aussi assure et déclare que les instru-
-
-Instruments de mesure
+définies dans le présent module, mais aussi assure et déclare que les instru35
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 ments de mesure concernés sont conformes au type décrit dans le certificat
 d’examen de type et satisfont aux exigences correspondantes définies dans la
@@ -2196,6 +2154,8 @@ de gestion de la qualité.
 
 3.3
 
+36
+
 L’organisme d’évaluation de la conformité évalue le système de gestion de
 la qualité pour déterminer s’il satisfait aux exigences visées au ch. 3.2. Il
 présume la conformité avec ces exigences lorsqu’un système de gestion de la
@@ -2203,11 +2163,9 @@ qualité est conforme aux spécifications correspondantes de la norme suisse
 qui transpose la norme harmonisée pertinente, à partir de la date à laquelle
 ses références ont été publiées.
 
-37
+Instruments de mesure
 
 941.210
-
-Commerce
 
 Outre l’expérience dans les systèmes de gestion de la qualité, l’équipe
 d’auditeurs doit posséder une expérience suffisante dans le domaine pertinent de la métrologie et de la technologie instrumentale ainsi qu’une
@@ -2258,11 +2216,11 @@ nécessaire, effectuer ou faire effectuer des essais de produits destinés à v�
 fabricant un rapport sur la visite et, si un essai est effectué, un rapport
 d’essai.
 
-38
-
-Instruments de mesure
+37
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Marques
 5
@@ -2314,15 +2272,16 @@ Déclaration de conformité sur la base d’une assurance de la qualité
 de l’inspection et de l’essai du produit fini
 1
 
+38
+
 La déclaration de conformité sur la base d’une assurance de la qualité de
 l’inspection et de l’essai du produit fini est la procédure d’évaluation de la
 conformité par laquelle le fabricant remplit les obligations définies dans le
 présent module, mais aussi assure et déclare que les instruments de mesure
-39
+
+Instruments de mesure
 
 941.210
-
-Commerce
 
 concernés satisfont aux exigences correspondantes définies dans la présente
 ordonnance.
@@ -2370,17 +2329,18 @@ et des pouvoirs de la direction en matière de qualité du produit;
 – des examens et essais qui seront effectués après la fabrication;
 – des procès-verbaux relatifs à la qualité tels que les rapports d’inspection, les données d’essais et d’étalonnage et les rapports sur la qualification du personnel concerné;
 
-40
-
-Instruments de mesure
-
-–
-5.3
+39
 
 941.210
 
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+–
+
 des moyens permettant de surveiller le bon fonctionnement du système
 de gestion de la qualité.
+
+5.3
 
 L’organisme d’évaluation de la conformité évalue le système de gestion de
 la qualité pour déterminer s’il satisfait aux exigences visées au ch. 5.2. Il
@@ -2425,11 +2385,11 @@ fournit toutes les informations nécessaires, notamment:
 les données d’essais et d’étalonnage et les rapports sur la qualification
 du personnel concerné.
 
-41
+40
+
+Instruments de mesure
 
 941.210
-
-Commerce
 
 6.3
 
@@ -2484,15 +2444,15 @@ d’un système de gestion de la qualité.
 Mandataire du fabricant
 11
 
-42
-
 Les obligations du fabricant visées aux ch. 3, 5.1, 5.5, 8 et 9 peuvent être
 remplies, en son nom et sous sa responsabilité, par son mandataire établi en
 Suisse.
 
-Instruments de mesure
+41
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Module F
 Déclaration de conformité au type sur la base d’une vérification du produit
@@ -2545,11 +2505,11 @@ de mesure approuvé.
 Le fabricant tient les certificats de conformité à la disposition des autorités
 compétentes à des fins d’inspection pendant une période de dix ans à compter de la certification de l’instrument de mesure.
 
-43
+42
+
+Instruments de mesure
 
 941.210
-
-Commerce
 
 5
 
@@ -2605,15 +2565,14 @@ ordonnance.
 Déclaration écrite de conformité
 7
 
-44
-
 Une déclaration de conformité est établie pour chaque modèle d’instrument
 de mesure et est tenue à la disposition des autorités compétentes pendant une
 durée de dix ans à partir de la fabrication du dernier instrument de mesure.
-
-Instruments de mesure
+43
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Elle identifie le modèle de l’instrument de mesure pour lequel elle est établie.
 Une copie de la déclaration doit être fournie avec chaque instrument de
@@ -2660,15 +2619,15 @@ Le fabricant tient cette documentation à la disposition des autorités compéte
 Fabrication
 4
 
+44
+
 Le fabricant prend toutes les mesures nécessaires pour que les instruments
 fabriqués soient conformes aux exigences correspondantes définies dans la
 présente ordonnance.
 
-45
+Instruments de mesure
 
 941.210
-
-Commerce
 
 Vérification
 5
@@ -2730,14 +2689,12 @@ Le contrôle statistique est effectué par attributs. Le système d’échantill
 – un niveau de qualité normal correspondant à une probabilité d’acceptation de 95 %, avec une non-conformité de moins de 1 %;
 – une niveau de qualité correspondant à une probabilité d’acceptation de
 5 %, avec une non-conformité de plus de 7 %.
-
-46
-
-Instruments de mesure
-
-7.4
+45
 
 941.210
+7.4
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Lorsqu’un lot est accepté, tous les instruments de mesure de ce lot sont
 acceptés, à l’exception des instruments de mesure de l’échantillon qui se
@@ -2785,14 +2742,14 @@ peut apposer, sous la responsabilité dudit organisme, le numéro d’identifica
 Mandataire du fabricant
 11
 
+46
+
 Les obligations du fabricant peuvent être remplies, en son nom et sous sa
 responsabilité, par son mandataire établi en Suisse, à l’exception des obligations visées aux ch. 4 et 7.1.
 
-47
+Instruments de mesure
 
 941.210
-
-Commerce
 
 Module G
 Déclaration de conformité sur la base d’une vérification à l’unité
@@ -2840,14 +2797,13 @@ compétentes à des fins d’inspection pendant une période de dix ans à compt
 Marques
 5
 
-48
-
 Le fabricant appose la marque de conformité, le marquage métrologique
 supplémentaire et, sous la responsabilité de l’organisme d’évaluation de la
-
-Instruments de mesure
+47
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 conformité visé au ch. 4, le numéro d’identification de ce dernier sur chaque
 instrument de mesure qui satisfait aux exigences correspondantes définies
@@ -2898,11 +2854,12 @@ Le système de gestion de la qualité assure la conformité des instruments de
 mesure avec les exigences correspondantes définies dans la présente ordonnance.
 Tous les éléments, exigences et dispositions adoptés par le fabricant doivent
 faire l’objet d’une documentation systématique et réglementaire prenant la
-49
+
+48
+
+Instruments de mesure
 
 941.210
-
-Commerce
 
 forme de principes, procédures et instructions écrits. Cette documentation
 sur le système de gestion de la qualité doit permettre une interprétation uniforme des programmes, des plans, des manuels et des rapports relatifs à la
@@ -2940,16 +2897,15 @@ décision d’évaluation motivée.
 
 3.4
 
-50
-
 Le fabricant s’engage à remplir les obligations découlant du système de
 gestion de la qualité tel qu’il est reconnu et à faire en sorte qu’il reste adéquat et efficace.
 
-Instruments de mesure
-
-3.5
+49
 
 941.210
+3.5
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Le fabricant informe l’organisme d’évaluation de la conformité ayant reconnu le système de gestion de la qualité de tout projet de modifications de celui-ci.
 L’organisme d’évaluation de la conformité évalue les modifications proposées et décide si le système de gestion de la qualité modifié satisfera encore
@@ -3002,13 +2958,14 @@ conformité visé au ch. 3.1, le numéro d’identification de ce dernier sur ch
 Déclaration écrite de conformité
 6
 
+50
+
 Une déclaration de conformité est établie pour chaque modèle d’instrument
 de mesure et est tenue à la disposition des autorités compétentes pendant une
-51
+
+Instruments de mesure
 
 941.210
-
-Commerce
 
 période de dix ans à partir de la fabrication du dernier instrument de mesure.
 Elle identifie le modèle de l’instrument de mesure pour lequel elle est établie.
@@ -3056,15 +3013,15 @@ ordonnance.
 Fabrication
 2
 
-52
-
 Le fabricant met en œuvre, pour la conception, la fabrication, l’inspection
 finale et les essais de l’instrument de mesure concerné, un système de gestion de la qualité reconnu, comme spécifié au ch. 3, et est soumis à la surveillance visée au ch. 5. L’adéquation de la conception de l’instrument de
 mesure doit avoir été contrôlée conformément aux dispositions du ch. 4.
 
-Instruments de mesure
+51
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Système de gestion de la qualité
 3.1
@@ -3104,6 +3061,8 @@ pour la conception et pour le produit et le bon fonctionnement du système de ge
 
 3.3
 
+52
+
 L’organisme d’évaluation de la conformité évalue le système de gestion de
 la qualité pour déterminer s’il satisfait aux exigences visées au ch. 3.2. Il
 présume la conformité avec ces exigences lorsqu’un système de gestion de la
@@ -3111,11 +3070,9 @@ qualité est conforme aux spécifications correspondantes de la norme suisse
 qui transpose la norme harmonisée pertinente, à partir de la date à laquelle
 ses références ont été publiées.
 
-53
+Instruments de mesure
 
 941.210
-
-Commerce
 
 Outre l’expérience dans les systèmes de gestion de la qualité, l’équipe
 d’auditeurs doit posséder une expérience suffisante dans le domaine pertinent de la métrologie et de la technologie instrumentale ainsi qu’une
@@ -3163,12 +3120,11 @@ les exigences correspondantes définies dans la présente ordonnance. Elle doit 
 – les preuves supplémentaires à l’appui de l’adéquation de la conception
 technique. Ces preuves mentionnent tous les documents qui ont été
 appliqués, en particulier lorsque les documents pertinents visés à l’art. 7
-
-54
-
-Instruments de mesure
+53
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 n’ont pas été entièrement appliqués, et comprennent, si nécessaire, les
 résultats d’essais effectués par le laboratoire approprié du fabricant ou
@@ -3217,13 +3173,15 @@ Si un certificat d’examen de la conception est refusé au fabricant, l’organ
 
 4.4
 
+54
+
 Le fabricant informe l’organisme d’évaluation de la conformité qui a délivré
 le certificat d’examen de la conception de toutes les modifications fondamentales de la conception approuvée. Ces modifications doivent faire l’objet
-d’une approbation complémentaire par l’organisme d’évaluation de la con55
+d’une approbation complémentaire par l’organisme d’évaluation de la con-
+
+Instruments de mesure
 
 941.210
-
-Commerce
 
 formité qui a délivré le certificat d’examen de la conception lorsque de telles
 modifications peuvent remettre en cause la conformité de l’instrument de
@@ -3278,13 +3236,11 @@ gestion de la qualité et fournit un rapport d’audit au fabricant.
 5.4
 
 En outre, l’organisme d’évaluation de la conformité peut effectuer des
-visites à l’improviste chez le fabricant. A l’occasion de telles visites, l’orga-
-
-56
-
-Instruments de mesure
+visites à l’improviste chez le fabricant. A l’occasion de telles visites, l’orga55
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 nisme d’évaluation de la conformité peut, si nécessaire, effectuer ou faire
 effectuer, sous sa responsabilité, des essais de produits destinés à vérifier le
@@ -3329,16 +3285,16 @@ Suisse.
 II. Documentation technique pour l’évaluation de la conformité
 1
 
+56
+
 La documentation technique doit décrire de façon intelligible la conception,
 la fabrication et le fonctionnement de l’instrument de mesure et permettre
 l’évaluation de la conformité de celui-ci avec les exigences correspondantes
 définies dans la présente ordonnance.
 
-57
+Instruments de mesure
 
 941.210
-
-Commerce
 
 2
 
@@ -3413,11 +3369,12 @@ Le fabricant précise les scellements et les marquages qu’il a opérés.
 Le fabricant indique, le cas échéant, les conditions de compatibilité relatives
 aux interfaces et aux sous-ensembles.
 
-58
-
-Instruments de mesure
+57
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
 Annexe 3
 (art. 12)
 
@@ -3467,20 +3424,20 @@ Le personnel de l’organisme d’évaluation de la conformité doit posséder:
 tâches d’évaluation de la conformité pour lesquelles l’organisme a été
 désigné;
 
-59
+58
 
-941.210
-
-Commerce
+Instruments de mesure
 
 –
+–
+
+941.210
 
 une connaissance satisfaisante des règles applicables aux tâches qu’il
 effectue et une expérience suffisante de ces tâches;
 l’aptitude requise pour rédiger les certificats, procès-verbaux et rapports
 qui représentent la matérialisation des tâches effectuées.
 
-–
 6
 
 L’impartialité de l’organisme d’évaluation de la conformité, de son directeur
@@ -3502,11 +3459,12 @@ sont tenus au secret professionnel pour toute information obtenue dans
 l’exécution de leurs tâches en vertu de la présente ordonnance, sauf vis-à-vis
 de l’autorité de l’Etat contractant qui a désigné l’organisme.
 
-60
-
-Instruments de mesure
+59
 
 941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
 Annexe 4
 (art. 15)
 
@@ -3562,11 +3520,12 @@ accessibles.
 Il est interdit d’apposer sur un instrument de mesure des marques qui puissent être confondues avec les marques de conformité prescrites en raison de
 leur signification ou de leur forme ou qui puissent en restreindre la visibilité
 ou la lisibilité et par conséquent induire en erreur.
-61
+
+60
 
 941.210
 
-Commerce
+Instruments de mesure
 
 Annexe 5
 (art. 16, al. 1, et 17, al. 1)
@@ -3582,12 +3541,11 @@ Approbation ordinaire
 
 1.1.1
 
-La demande d’approbation doit être déposée au METAS. L’approbation
-d’un instrument de mesure est précédée en règle générale d’un examen de
-type conformément à l’annexe 2, module B. L’examen de type est effectué
-dans un des laboratoires du METAS spécialisé pour la catégorie
-d’instruments de mesure ou dans un laboratoire d’essais mandaté par le
-METAS.
+La demande d’approbation doit être déposée à METAS. L’approbation d’un
+instrument de mesure est précédée en règle générale d’un examen de type
+conformément à l’annexe 2, module B. L’examen de type est effectué dans
+un des laboratoires de METAS spécialisé pour la catégorie d’instruments de
+mesure ou dans un laboratoire d’essais mandaté par METAS.
 
 1.1.2
 
@@ -3597,45 +3555,45 @@ ch. 3, et, sur demande, les moyens nécessaires aux essais ainsi que le personne
 
 1.1.3
 
-La documentation technique reste déposée au METAS. Ce dernier peut
-exiger un échantillon du type ou une partie de celui-ci.
+La documentation technique reste déposée à METAS. Ce dernier peut exiger
+un échantillon du type ou une partie de celui-ci.
 
 1.1.4
 
 Le laboratoire d’essais rédige un rapport sur les essais effectués et leur
-évaluation. Le METAS décide de l’approbation sur la base du rapport
-d’essai.
+évaluation. METAS décide de l’approbation sur la base du rapport d’essai.
 
 1.1.5
 
-Pour contrôler le bon fonctionnement, le METAS peut faire dépendre
+Pour contrôler le bon fonctionnement, METAS peut faire dépendre
 l’approbation d’expériences recueillies lors de l’utilisation normale, et délivrer une approbation à validité limitée.
 
 1.1.5.1 L’approbation à validité limitée est délivrée pour un nombre limité d’instruments de mesure et, en règle générale, pour une durée d’expérimentation
 limitée.
-1.1.5.2 Le requérant doit communiquer au METAS et à l’autorité cantonale compétente l’emplacement des instruments au bénéfice d’une approbation à validité limitée. Le METAS peut ordonner des examens complémentaires aux
-frais du requérant.
+1.1.5.2 Le requérant doit communiquer à METAS et à l’autorité cantonale compétente l’emplacement des instruments au bénéfice d’une approbation à validité limitée. METAS peut ordonner des examens complémentaires aux frais du
+requérant.
 1.1.5.3 Une approbation à validité limitée ne donne pas droit à une approbation
 ordinaire. Si cette dernière est refusée, les instruments de mesure sont retirés
 du commerce. Le requérant a l’obligation d’informer les utilisateurs de cette
 restriction.
 1.1.6
 
-62
-
-Si le projet technique répond aux dispositions légales applicables à la catégorie d’instruments de mesure, le METAS délivre un certificat d’approbation au requérant. Il y inscrit d’éventuelles conditions ou restrictions de
-validité et, si nécessaire, les exigences afférentes à l’utilisation de l’instrument de mesure. Tous les éléments importants de la documentation technique sont joints au certificat d’approbation, et le METAS en conserve une
-copie.
-
-Instruments de mesure
-
-941.210
+Si le projet technique répond aux dispositions légales applicables à la catégorie d’instruments de mesure, METAS délivre un certificat d’approbation
+au requérant. Il y inscrit d’éventuelles conditions ou restrictions de validité
+et, si nécessaire, les exigences afférentes à l’utilisation de l’instrument de
+mesure. Tous les éléments importants de la documentation technique sont
+joints au certificat d’approbation, et METAS en conserve une copie.
 
 1.1.7
 
 Le certificat comprend la marque d’approbation décrite à l’annexe 6, le
 numéro d’ordre, le nom et l’adresse du fabricant ainsi que les données
 nécessaires à l’identification de l’instrument de mesure.
+61
+
+941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 1.1.8
 
@@ -3643,21 +3601,18 @@ Le certificat d’approbation est valable dix ans à partir de la date de sa dé
 
 1.1.9
 
-Pour certains types d’instruments de mesure, le METAS peut faire dépendre
+Pour certains types d’instruments de mesure, METAS peut faire dépendre
 l’approbation de l’entretien et, le cas échéant, de la réparation de
 l’instrument de mesure dans des délais raisonnables.
 
-1.1.10 Le requérant informe le METAS de toutes les modifications opérées sur
-l’instrument de mesure qui pourraient influencer sa conformité avec les exigences essentielles ou les conditions de validité du certificat. Le METAS
-décide si une modification implique un examen complémentaire. Il délivre
-une nouvelle approbation sous forme d’un complément au certificat
-d’approbation original.
+1.1.10 Le requérant informe de toutes les modifications opérées sur l’instrument de
+mesure qui pourraient influencer sa conformité avec les exigences essentielles ou les conditions de validité du certificat. METAS décide si une modification implique un examen complémentaire. Il délivre une nouvelle approbation sous forme d’un complément au certificat d’approbation original.
 1.1.11 L’approbation est retirée si son détenteur ne respecte pas les prescriptions et
-les directives malgré une mise en garde écrite du METAS ou s’il met sur le
+les directives malgré une mise en garde écrite de METAS ou s’il met sur le
 marché des instruments de mesure non conformes à l’approbation ou métrologiquement insatisfaisants. En règle générale, le retrait de l’approbation n’a
 pas d’effet sur les instruments de mesure mis sur le marché avant le retrait.
-1.1.12 Le METAS publie les indications relatives à l’octroi, au retrait et à
-l’expiration des approbations.
+1.1.12 METAS publie les indications relatives à l’octroi, au retrait et à l’expiration
+des approbations.
 1.2
 
 Approbation générale
@@ -3674,8 +3629,8 @@ porter une marque.
 
 1.2.3
 
-Cette marque doit être approuvée par le METAS, qui détermine notamment
-si elle ne risque pas d’être confondue avec des marques déjà approuvées.
+Cette marque doit être approuvée par METAS, qui détermine notamment si
+elle ne risque pas d’être confondue avec des marques déjà approuvées.
 
 1.2.4
 
@@ -3689,8 +3644,8 @@ e. la marque apposée sur l’instrument de mesure.
 
 1.2.5
 
-Le METAS décide qu’un instrument de mesure d’un type déterminé ne
-bénéficie pas ou plus de l’approbation générale si les conditions d’approbation ne sont plus remplies.
+METAS décide qu’un instrument de mesure d’un type déterminé ne bénéficie pas ou plus de l’approbation générale si les conditions d’appro-bation ne
+sont plus remplies.
 
 1.2.6
 
@@ -3698,17 +3653,18 @@ L’approbation générale a une validité illimitée.
 
 1.2.7
 
-Le METAS publie un registre des marques approuvées.
-63
-
-941.210
-
-Commerce
+METAS publie un registre des marques approuvées.
 
 1.2.8
 
 Les dispositions des ch. 1.1.2 à 1.1.4 et 1.1.9 à 1.1.11 s’appliquent par
 analogie.
+
+62
+
+Instruments de mesure
+
+941.210
 
 1.3
 
@@ -3719,7 +3675,7 @@ Approbation individuelle
 Si des conditions particulières d’exploitation sur les lieux d’utilisation
 requièrent une réglementation différente des prescriptions, l’utilisateur,
 l’installateur ou, le cas échéant, le fabricant doit demander une approbation
-individuelle au METAS.
+individuelle à METAS.
 
 1.3.2
 
@@ -3758,15 +3714,15 @@ entre le certificat et l’instrument de mesure examiné doit être assurée.
 
 2.4
 
-Le METAS peut reconnaître des vérifications initiales étrangères si elles
-satisfont aux exigences suisses.
+METAS peut reconnaître des vérifications initiales étrangères si elles satisfont aux exigences suisses.
 
-64
-
-Instruments de mesure
+63
 
 941.210
-Annexe 6
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+Annexe 631
 (art. 18, al. 1)
 
 Répertoire des marques
@@ -3793,7 +3749,7 @@ triangle équilatéral.
 1.4
 
 Marques de scellage privées
-Le METAS tient un registre des marques de scellage privées.
+METAS tient un registre des marques de scellage privées.
 
 2
 
@@ -3822,29 +3778,15 @@ qui sont énumérés sous ch. 2.1 et 2.2
 
 Marques de particuliers
 La marque servant à identifier des particuliers par un numéro d’ordre peut
-être combinée avec la marque de scellage privée. Les marques d’identification doivent être choisies de façon à exclure tout risque de confusion. Le
+être combinée avec la marque de scellage privée. Les marques d’identification doivent être choisies de façon à exclure tout risque de confusion.
 METAS tient un registre.
 
-65
+31
 
-941.210
-3
+64
 
-Sceau utilisé pour les certificats et les
-attestations
-
-3.1
-
-Office fédéral de métrologie (METAS)
-Le sceau du METAS apposé sur les documents
-se compose des armoiries de la Confédération
-entourées d’un cercle. A l’intérieur du cercle
-figure le nom du METAS suivi du nom abrégé
-dans les trois langues officielles.
-
-66
-
-Commerce
+Mise à jour selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
 
 941.210
 
@@ -3907,11 +3849,11 @@ Saisie périodique de données d’exploitation à intervalles réguliers selon 
 plan fixé par l’exploitant et approuvé par l’organisme compétent, et comparaison des valeurs mesurées avec des valeurs comparables relevées dans le
 passé.
 
-67
+65
 
 941.210
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 3.1
 
@@ -3974,7 +3916,7 @@ respect des erreurs maximales tolérées.
 
 6.1
 
-68
+66
 
 La procédure détaillée est fixée dans l’ordonnance sur les instruments de
 mesure spécifiques ou, dans des cas particuliers, par l’organisme compétent,
@@ -4045,11 +3987,11 @@ sceller un instrument de mesure au moyen de sceaux privés pour permettre
 son utilisation après réparation ou remise en état jusqu’au prochain contrôle
 périodique de la stabilité de mesure fixé à l’art. 24, al. 1.
 
-69
+67
 
 941.210
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 9.2
 
@@ -4062,4 +4004,4 @@ d’un office cantonal de vérification.
 Le responsable de la remise en état ou de l’ajustage d’un instrument de
 mesure, le cas échéant l’utilisateur, annonce l’instrument de mesure à l’organisme compétent pour la procédure de maintien de la stabilité de mesure.
 
-70
+68

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/245"
 title: "Messmittelverordnung vom 15. Februar 2006 (MessMV)"
 short: "MessMV"
 lang: "de"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-245-20120601-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-245-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,16 +14,17 @@ Messmittelverordnung
 
 941.210
 
-vom 15. Februar 2006 (Stand am 1. Juni 2012)
+(MessMV)1
+vom 15. Februar 2006 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 9, 10, 15, 16 Absatz 2 und 20 des Bundesgesetzes
-vom 9. Juni 19771 über das Messwesen
-sowie in Ausführung des Bundesgesetzes vom 6. Oktober 19952
+gestützt auf die Artikel 5, 7 Absatz 2, 8 Absatz 2, 9 Absätze 2 und 3, 11 sowie
+13 Absatz 3 des Messgesetzes vom 17. Juni 20112 (MessG)
+sowie in Ausführung des Bundesgesetzes vom 6. Oktober 19953
 über die technischen Handelshemmnisse (THG)
-und des Abkommens vom 21. Juni 19993 zwischen der Schweizerischen
+und des Abkommens vom 21. Juni 19994 zwischen der Schweizerischen
 Eidgenossenschaft und der Europäischen Gemeinschaft über die gegenseitige
-Anerkennung von Konformitätsbewertungen,
+Anerkennung von Konformitätsbewertungen,5
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -45,7 +46,7 @@ die Voraussetzungen schaffen für die internationale Anerkennung der Konformitä
 
 c.
 
-die Koordination regeln zwischen den Bundesbehörden, in deren Zuständigkeitsbereich Messmittel nach Artikel 3 verwendet werden.
+…6
 
 Art. 2
 
@@ -60,6 +61,28 @@ b.
 
 die Verfahren für das Inverkehrbringen von Messmitteln;
 
+AS 2006 1453
+1
+Abkürzung eingefügt durch Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 7207).
+2
+SR 941.20
+3
+SR 946.51
+4
+SR 0.946.526.81
+5
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
+6
+Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013
+(AS 2012 7207).
+
+1
+
+941.210
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 c.
 
 die Kontrolle von Messmitteln nach dem Inverkehrbringen;
@@ -68,20 +91,7 @@ d.
 
 die Aufgaben und Befugnisse der Vollzugsorgane.
 
-AS 2006 1453
-1
-SR 941.20
-2
-SR 946.51
-3
-SR 0.946.526.81
-
-1
-
-941.210
 Art. 3
-
-Handel
 
 Geltungsbereich
 
@@ -97,27 +107,24 @@ und Dienstleistungen,
 4. öffentliche Sicherheit,
 5. amtliche Feststellung von Sachverhalten; und
 
-b.
-
-wenn die zuständige Bundesstelle nach Konsultation des gemeinsamen
-Koordinationsorgans die notwendigen Bestimmungen, welche die messmittelspezifischen Anforderungen enthalten, erlassen hat.
-
-2 Das Bundesamt für Metrologie (METAS) führt eine Liste dieser Messmittel.
+b.7 wenn das Eidgenössische Justiz- und Polizeidepartement in einer Verordnung
+die notwendigen Bestimmungen, welche die messmittelspezifischen Anforderungen enthalten, erlassen hat.
+2 …8
 
 Art. 4
 
 Begriffe
 
 In dieser Verordnung bedeuten:
+a.9 Messmittel: Massverkörperungen, Referenzmaterialien, Messgeräte und
+Systeme zur Bestimmung der Werte einer physikalischen oder chemischen
+Messgrösse sowie die verwendeten Messverfahren;
+
+7
+8
+9
 
 2
-
-a.
-
-Messmittel: Massverkörperung, Messgerät oder System zur Bestimmung der
-Werte einer physikalischen oder chemischen Messgrösse. Wenn in dieser
-Verordnung das Messmittel erwähnt wird, ist auch das Messverfahren
-gemeint;
 
 b.
 
@@ -152,6 +159,11 @@ des Messmittels bestimmt, ungeachtet der Eigentumsverhältnisse;
 h.
 
 Inverkehrbringen: entgeltliche oder unentgeltliche Übertragung oder Überlassung eines Messmittels.
+
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
+Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013
+(AS 2012 7207).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
 
 Messmittelverordnung
 
@@ -211,18 +223,17 @@ Art. 7
 
 Technische Normen und normative Dokumente
 
-1 Die zuständige Bundesstelle bezeichnet nach Anhörung der mitbetroffenen Bun-
+1 Das Eidgenössische Institut für Metrologie (METAS) bezeichnet nach Anhörung
 
-desstellen und im Einvernehmen mit dem Staatssekretariat für Wirtschaft die tech-
-
+der mitbetroffenen Bundesstellen und im Einvernehmen mit dem Staatssekretariat für
 3
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-nischen Normen und normativen Dokumente, die geeignet sind, die Anforderungen
-für eine bestimmte Messmittelkategorie zu konkretisieren.
+Wirtschaft die technischen Normen und normativen Dokumente, die geeignet sind,
+die Anforderungen für eine bestimmte Messmittelkategorie zu konkretisieren.10
 2 Titel und Fundstelle der technischen Normen und normativen Dokumente werden
 im Bundesblatt veröffentlicht.
 
@@ -237,25 +248,25 @@ nicht systematisch ausgenutzt werden.
 
 sondere Temperatur, Druck oder Dichte, fest, auf welche die Messergebnisse zu
 beziehen sind.
-Art. 9
+Art. 911
 
-Rückverfolgbarkeit
+Rückführbarkeit
 
 1 Für die Überprüfung des Messmittels müssen Referenznormale verwendet werden,
 
-die auf das internationale Einheitensystem (SI) rückverfolgbar sind.
+die auf das internationale Einheitensystem (SI) rückführbar sind.
 2 Falls keine SI-Einheiten vorhanden sind, müssen die Messmittel auf nationale und
 
-internationale Referenznormale rückverfolgbar sein.
+internationale Referenznormale rückführbar sein.
 Art. 10
 
 Messmittelinformation
 
 Die für die Verwenderin bestimmten Messmittelinformationen nach Anhang 1
 Ziffer 9.3 müssen in den Amtssprachen der Landesteile abgefasst sein, in denen das
-Messmittel voraussichtlich zum Einsatz kommt. METAS kann im Einzelfall Ausnahmen gewähren, wenn diese Anforderung mit einem unverhältnismässigen Aufwand verbunden wäre und die richtige Verwendung des Messmittels offensichtlich ist
-und auch ohne eine entsprechende Übersetzung in die Amtssprachen gewährleistet
-werden kann.
+Messmittel voraussichtlich zum Einsatz kommt. Das METAS12 kann im Einzelfall
+Ausnahmen gewähren, wenn diese Anforderung mit einem unverhältnismässigen
+Aufwand verbunden wäre und die richtige Verwendung des Messmittels offensichtlich ist und auch ohne eine entsprechende Übersetzung in die Amtssprachen gewährleistet werden kann.
 
 3. Abschnitt: Konformitätsbewertung
 Art. 11
@@ -268,20 +279,29 @@ derungen erfolgt nach den Konformitätsbewertungsverfahren nach Anhang 2.
 2 Die
 
 messmittelspezifischen Verordnungen bestimmen, welche Konformitätsbewertungsverfahren nach Anhang 2 für das jeweilige Messmittel anwendbar sind.
+
+10
+11
+12
+
+4
+
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
+Ausdruck gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
+Die Änd. wurde im ganzen Erlass berücksichtigt.
+
+Messmittelverordnung
+
 Art. 12
+
+941.210
 
 Konformitätsbewertungsstellen
 
 Die Konformitätsbewertungsstellen müssen nachweisen, dass sie die Kriterien nach
 Anhang 3 erfüllen.
-
-4
-
-Messmittelverordnung
-
 Art. 13
-
-941.210
 
 Konformitätserklärung
 
@@ -349,18 +369,16 @@ b.
 
 eine Darlegung der Massnahmen, welche die Konformität des Messmittels
 mit den grundlegenden Anforderungen gewährleisten;
-
-c.
-
-die für das jeweilige Konformitätsbewertungsverfahren notwendige Dokumentation.
-
 5
 
 941.210
+c.
+
 Art. 15
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
+die für das jeweilige Konformitätsbewertungsverfahren notwendige Dokumentation.
 Konformitätskennzeichen
 
 Die Messmittel, die in der Schweiz in Verkehr gebracht werden, müssen ein im
@@ -395,7 +413,7 @@ Absatz 1 zur Anwendung kommen.
 
 3 Zur Erprobung der Betriebstauglichkeit oder wenn besondere Betriebsverhältnisse
 
-es verlangen, kann METAS eine begrenzte Zulassung erteilen.
+es verlangen, kann das METAS eine begrenzte Zulassung erteilen.
 Art. 17
 
 Ersteichung
@@ -427,16 +445,17 @@ Messmittelverordnung
 Anerkennung ausländischer Konformitätsbewertungen, Zulassungen
 und Ersteichungen
 Art. 19
-1 METAS kann ausländische Konformitätsbewertungen, Zulassungen und Erstei-
+1 Das
 
-chungen anerkennen, sofern diese den schweizerischen Anforderungen entsprechen.
-In der Regel muss die Gegenseitigkeit der Anerkennung gewährleistet sein.
+METAS kann ausländische Konformitätsbewertungen, Zulassungen und
+Ersteichungen anerkennen, sofern diese den schweizerischen Anforderungen entsprechen. In der Regel muss die Gegenseitigkeit der Anerkennung gewährleistet sein.
+
 2 Wer auf Grund von Absatz 1 oder auf Grund von internationalen Abkommen
 
 Messmittel in Verkehr bringt, muss dem METAS die technischen Unterlagen nach
 Anhang 2 Ziffer II auf Anfrage vorlegen können.
 
-3. Kapitel: Kontrollen der Messmittel nach dem Inverkehrbringen
+3. Kapitel: Nachträgliche Kontrolle13
 Art. 20
 
 Grundsatz
@@ -471,23 +490,31 @@ die Verwenderin über die Pflichten nach Artikel 21 informieren.
 
 Art. 23
 
-Nachträgliche Kontrolle (Marktüberwachung)
+Marktüberwachung14
 
-1 Im Rahmen der nachträglichen Kontrolle (Marktüberwachung) kontrollieren die
+1 Im Rahmen der Marktüberwachung kontrollieren die Vollzugsorgane, ob die nach
 
-Vollzugsorgane, ob die nach den Verfahren nach dem 2. Kapitel 3. Abschnitt in
-Verkehr gebrachten und in Betrieb genommenen Messmittel den Vorschriften dieser
-Verordnung entsprechen.
-2 Die Marktüberwachung erfolgt in Form von Stichproben oder auf Grund begründe-
+den Verfahren nach dem 2. Kapitel 3. Abschnitt in Verkehr gebrachten und in Betrieb
+genommenen Messmittel den Vorschriften dieser Verordnung entsprechen.15
 
-ter Hinweise, dass ein Messmittel den Vorschriften nicht entspricht.
+13
+14
+15
+
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
 
 7
 
 941.210
-Art. 24
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+2 Die Marktüberwachung erfolgt in Form von Stichproben oder auf Grund begründe-
+
+ter Hinweise, dass ein Messmittel den Vorschriften nicht entspricht.
+Art. 24
 
 Prüfung der Messbeständigkeit
 
@@ -500,9 +527,9 @@ repariert wurden. Die Messmittel müssen in einem einwandfreien Zustand zur Prü
 3 Die messmittelspezifischen Verordnungen legen fest, welche Verfahren für welche
 
 Messmittel anwendbar sind und regeln die Häufigkeit der Prüfung.
-4 METAS kann ausländische Prüfungen zur Erhaltung der Messbeständigkeit aner-
+4 Das METAS kann ausländische Prüfungen zur Erhaltung der Messbeständigkeit
 
-kennen.
+anerkennen.
 Art. 25
 
 Nachschau
@@ -535,49 +562,34 @@ die Nachschau verantwortlich.
 2 Die Kantone vollziehen die Kontrollen der in Verkehr gebrachten Messmittel,
 
 sofern sie nach Bundesrecht zuständig sind.
-3 Die zuständige Bundesstelle vollzieht die Kontrollen der in Verkehr gebrachten
+3 Das METAS vollzieht die Kontrollen der in Verkehr gebrachten Messmittel, soweit
 
-Messmittel, soweit die Kontrollen nicht von den Kantonen wahrgenommen werden.
-Sie kann für die Durchführung der einzelnen Kontrolltätigkeiten unter ihrer Verantwortung dritte Stellen hinzuziehen.
+die Kontrollen nicht von den Kantonen wahrgenommen werden. Es kann für die
+Durchführung der einzelnen Kontrolltätigkeiten unter seiner Verantwortung dritte
+Stellen hinzuziehen.16
+
+16
 
 8
+
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
 
 Messmittelverordnung
 
 941.210
 
-4. Kapitel: Gebühren und Massnahmen
-Art. 27
-
-Gebühren
-
-1 METAS erhebt Gebühren nach der Gebührenverordnung vom 6. November 20024
-
-des Bundesamtes für Metrologie (GebV-METAS).
-2 Die Eichämter und Eichstellen erheben Gebühren nach der Eichgebührenverord-
-
-nung vom 23. November 20055.
-3 Die Kosten für die ordentliche Betreuung der Eichämter durch METAS trägt der
-
-Bund, soweit sie nicht im Rahmen der Gebühren nach der Eichgebührenverordnung
-den Kunden der Eichämter weiterverrechnet werden.
-4 Die Eichstellen überweisen dem METAS für dessen ordentliche Betreuung die
-
-Gebührenanteile gemäss der Eichgebührenverordnung für alle durchgeführten
-Eichungen, einschliesslich derjenigen an eigenen Messmitteln.
+4. Kapitel: Massnahmen17
+Art. 2718
 Art. 28
 
 Massnahmen
 
 1 Wird im Rahmen der Marktüberwachung festgestellt, dass ein Messmittel den
 
-Vorschriften nicht entspricht, so informiert die zuständige Bundesstelle die für das
-Inverkehrbringen verantwortliche Person über das Ergebnis und gibt ihr Gelegenheit
-zur Stellungnahme. Hierauf ordnet die Bundesstelle geeignete Massnahmen an und
-räumt für deren Befolgung eine angemessene Frist ein. Sie kann insbesondere das
-weitere Inverkehrbringen verbieten, den Rückruf, die Beschlagnahme oder die
-Einziehung verfügen sowie die von ihr getroffenen Massnahmen veröffentlichen.
-2 Die Bundesstelle informiert:
+Vorschriften nicht entspricht, so informiert das METAS die für das Inverkehrbringen
+verantwortliche Person über das Ergebnis und gibt ihr Gelegenheit zur Stellungnahme. Hierauf ordnet das METAS geeignete Massnahmen an und räumt für deren
+Befolgung eine angemessene Frist ein. Es kann insbesondere das weitere Inverkehrbringen verbieten, den Rückruf, die Beschlagnahme oder die Einziehung verfügen sowie die von ihm getroffenen Massnahmen veröffentlichen.19
+2 Das METAS informiert:20
 
 a.
 
@@ -595,172 +607,98 @@ Massnahmen, um den rechtmässigen Zustand wieder herzustellen.
 4 Für die im Rahmen der Marktüberwachung und der Nachschau durchgeführten
 
 Kontrollen, bei denen sich herausstellt, dass ein Messmittel nicht den Vorschriften
-entspricht, werden Verstösse gemäss den Strafbestimmungen der Artikel 21–24 des
-Bundesgesetzes vom 9. Juni 1977 über das Messwesen, der Artikel 23–30 THG und
-von Artikel 248 des Strafgesetzbuches6 sanktioniert. Die Kontrollbehörde erhebt eine
-Gebühr nach Zeitaufwand.
-4
-5
-6
-
-[AS 2002 4342, 2006 1089 Ziff. III 5. AS 2006 3439 Art. 8]. Siehe heute: die V vom 5. Juli
-2006 (SR 941.298.2).
-SR 941.298.1
-SR 311.0
-
-9
-
-941.210
+entspricht, werden Verstösse gemäss den Strafbestimmungen der Artikel 20–24
+MessG, der Artikel 23–30 THG und von Artikel 248 des Strafgesetzbuches21 sanktioniert. Die Kontrollbehörde erhebt eine Gebühr nach Zeitaufwand.22
 Art. 29
-
-Handel
 
 Vorgehen bei Beanstandung von Messergebnissen
 
 1 Wird ein Messergebnis von jemandem, der von der Messung betroffen ist, bestritten,
 
-hat eine unbeteiligte Stelle (Eichamt, Eichstelle oder Bundesstelle) nachzuprüfen, ob
-die Vorschriften eingehalten wurden. Die Kosten gehen zu Lasten der Partei, die im
-Unrecht ist.
+hat die für die Prüfung der Messbeständigkeit zuständige Stelle nachzuprüfen, ob die
+Vorschriften eingehalten wurden. Die Kosten gehen zulasten der Partei, die im
+Unrecht ist.23
 2 Die Nachprüfung beeinflusst die Frist für die Durchführung des Verfahrens zur
 
 Erhaltung der Messbeständigkeit nicht.
+17
+18
+19
+20
+21
+22
+23
 
-5. Kapitel: Koordination und Information
-Art. 30
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
+Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013
+(AS 2012 7207).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
+SR 311.0
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
 
-Koordinationsorgan
-
-1 Ein Koordinationsorgan berät die zuständigen Bundesbehörden darin:
-
-a.
-
-welche Messmittelkategorien geregelt werden sollen;
-
-b.
-
-welche Anforderungen die Messmittel erfüllen müssen;
-
-c.
-
-nach welchen Verfahren die Messmittel in Verkehr zu bringen sind;
-
-d.
-
-wie die Messmittel nach dem Inverkehrbringen zu kontrollieren sind.
-
-2 Es erarbeitet zuhanden der zuständigen Stelle Vorschläge für die Ausgestaltung des
-
-Vollzugs.
-3 Im Koordinationsorgan sind die Bundesstellen und eine Delegation der kantonalen
-
-Aufsichtsbehörden vertreten, die Vollzugs- und Aufsichtsaufgaben im Bereich der
-Messmittel wahrnehmen.
-4 METAS führt den Vorsitz.
-
-Art. 31
-
-Information durch METAS
-
-METAS sammelt Informationen über die Messmittelkategorien und Bauarten und
-informiert die zuständigen Stellen.
-Art. 32
-
-Berichterstattung der Vollzugsorgane
-
-Die Vollzugsorgane berichten mindestens einmal jährlich der zuständigen Bundesstelle über ihre Tätigkeit und deren Ergebnisse sowie über besondere Vorkommnisse
-im Rahmen der Kontrollen der Messmittel.
-
-10
-
-Messmittelverordnung
+9
 
 941.210
 
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+5. Kapitel: Information24
+Art. 3025
+Art. 31
+
+Information durch das METAS
+
+Das METAS sammelt Informationen über die Messmittelkategorien und Bauarten
+und informiert die zuständigen Stellen.
+Art. 3226
+
 6. Kapitel: Vollzugs- und Schlussbestimmungen
-Art. 33
+Art. 3327
 
 Departement
 
-Das Eidgenössische Justiz- und Polizeidepartement regelt nach Anhören des Koordinationsorgans die spezifischen Anforderungen an das Inverkehrbringen und die
-Verwendung von Messmitteln.
-Art. 34
-
-METAS
-
-METAS erfüllt insbesondere folgende Aufgaben:
-a. und b. …7
-c.
-
-Es ist zuständig für die internationale Amtshilfe im Rahmen von Artikel 22
-THG.
-
-d.
-
-Es führt Konformitätsbewertungsverfahren nach dem 2. Kapitel 3. Abschnitt
-durch.
-
-e.
-
-Es führt die Bauartprüfung durch und entscheidet über die Zulassung nach
-dem 2. Kapitel 4. Abschnitt.
-
-f.
-
-Es bestimmt, wie die Eichung durchzuführen ist.
-
-g.8 Es ist zuständig für die Eichung von Messmitteln derjenigen Kategorien, für
-die die Eichämter nicht zuständig sind.
-h.
-
-Es betreut und überwacht die Eichämter und Eichstellen.
-
-i.
-
-Es ist zuständig für die internationale Zusammenarbeit und für die Anerkennung von Prüfergebnissen und Zertifikaten.
-
-Art. 35
-
-Amtshilfe
-
-Die zuständige Bundesstelle kann von der Zollverwaltung verlangen, dass diese ihr
-für eine festgesetzte Dauer die Einfuhr bestimmter Messmittel meldet.
+Das Eidgenössische Justiz- und Polizeidepartement regelt die spezifischen Anforderungen an das Inverkehrbringen und die Verwendung von Messmitteln.
+Art. 34 und 3528
 Art. 36
 
 Aufhebung bisherigen Rechts
 
-Die Eichverordnung vom 17. Dezember 19849 wird aufgehoben.
+Die Eichverordnung vom 17. Dezember 198429 wird aufgehoben.
 Art. 37
 
 Übergangsbestimmungen
 
-Die auf Grund der Eichverordnung vom 17. Dezember 198410 erteilten Zulassungen
+Die auf Grund der Eichverordnung vom 17. Dezember 198430 erteilten Zulassungen
 behalten ihre Gültigkeit. Gestützt auf diese Zulassungen dürfen neue Messmittel noch
 während zehn Jahren in Verkehr gebracht und erstgeeicht werden.
-7
-8
-9
-10
-
-Aufgehoben durch Ziff. IV 2 der V vom 9. Mai 2012, mit Wirkung seit 1. Juni 2012
-(AS 2012 2887).
-Fassung gemäss Ziff. I 3 der V vom 8. Sept. 2010 über die Änderung von Bestimmungen
-über Messmittel für die Schallmessung, in Kraft seit 1. Jan. 2011 (AS 2010 4489).
-[AS 1985 56, 1996 987 Art. 20 Abs. 2, 1997 2761 Ziff. II Bst. b, 1999 133 Ziff. III 1]
-[AS 1985 56, 1996 987 Art. 20 Abs. 2, 1997 2761 Ziff. II Bst. b, 1999 133 Ziff. III 1]
-
-11
-
-941.210
 Art. 38
-
-Handel
 
 Inkrafttreten
 
 Diese Verordnung tritt am 30. Oktober 2006 in Kraft.
 
-12
+24
+25
+26
+27
+28
+29
+30
+
+10
+
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
+Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013
+(AS 2012 7207).
+Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013
+(AS 2012 7207).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
+Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013
+(AS 2012 7207).
+[AS 1985 56, 1996 987 Art. 20 Abs. 2, 1997 2761 Ziff. II Bst. b, 1999 133 Ziff. III 1]
+[AS 1985 56, 1996 987 Art. 20 Abs. 2, 1997 2761 Ziff. II Bst. b, 1999 133 Ziff. III 1]
 
 941.210
 
@@ -802,11 +740,11 @@ das Messergebnis als Grundlage für den zu zahlenden Preis dient;
 
 es sich mindestens bei einer der Parteien, die von dem mit einer Messung
 
-13
+11
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 verbundenen Vorgang betroffen sind, um eine Konsumentin oder einen
 Konsumenten oder eine andere Partei handelt, die eines vergleichbaren Schutzes bedarf; und
@@ -860,7 +798,7 @@ Die Herstellerin muss unter Verwendung der in Tabelle 1 ausgewiesenen
 Werte die obere und die untere Temperaturgrenze festlegen, sofern in den
 messmittelspezifischen Verordnungen nichts anderes bestimmt ist, und an
 
-14
+12
 
 941.210
 
@@ -929,11 +867,11 @@ Industriegebäuden auftreten können.
 E3 Diese Klasse gilt für Messmittel mit Stromversorgung durch die
 Fahrzeugbatterie. Diese Messmittel müssen den Anforderungen der
 Klasse E2 und folgenden zusätzlichen Anforderungen entsprechen:
-15
+13
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 –
 
@@ -978,7 +916,7 @@ Die messtechnische Prüfung ist während oder nach dem Anlegen der Einflussgrös
 
 1.4.2
 
-16
+14
 
 Umgebungsfeuchte
 – In Abhängigkeit von der klimatischen Umgebung, in der das Messmittel
@@ -1050,11 +988,11 @@ um ein korrektes Messergebnis zu erhalten.
 
 Bei Durchflüssen oder Strömen ausserhalb des zulässigen Bereichs darf der
 Fehler eines Messmittels für Versorgungsleistungen keine übermässige einseitige Abweichung aufweisen.
-17
+15
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 7.4
 
@@ -1114,7 +1052,7 @@ Sichtanzeigen, aus denen die Gesamtliefermenge abgeleitet werden kann und
 die ganz oder teilweise als Grundlage für die Abrechnung dienen, während
 des Betriebs nicht zurücksetzen lassen.
 
-18
+16
 
 Messmittelverordnung
 
@@ -1170,11 +1108,11 @@ ist, beträgt der Teilstrichabstand für einen Messwert 110n, 210n oder 5�
 wobei n eine ganze Zahl oder Null ist. Die Masseinheit oder ihr Symbol wird
 in unmittelbarer Nähe des Zahlenwertes angezeigt.
 
-19
+17
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 9.6
 
@@ -1183,7 +1121,7 @@ Masseinheit markiert.
 
 9.7
 
-Die verwendeten Masseinheiten und ihre Symbole müssen den Bestimmungen der Einheitenverordnung vom 23. November 199411 genügen.
+Die verwendeten Masseinheiten und ihre Symbole müssen den Bestimmungen der Einheitenverordnung vom 23. November 199431 genügen.
 
 9.8
 
@@ -1239,9 +1177,9 @@ muss ein Messergebnis und die zur Bestimmung eines bestimmten Geschäftsvorgangs
 – das Messmittel normalerweise in Abwesenheit einer der Parteien benutzt
 wird.
 
-11
+31
 
-20
+18
 
 SR 941.202
 
@@ -1260,11 +1198,11 @@ Konformitätsbewertung
 Ein Messmittel ist so auszulegen, dass eine problemlose Bewertung seiner
 Konformität mit den Anforderungen dieser Verordnung möglich ist.
 
-21
+19
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 2
 (Art. 11 Abs. 1 und 19 Abs. 2)
@@ -1317,7 +1255,7 @@ ein und denselben Benutzer geliefert wird, kann diese Anforderung in der
 Weise ausgelegt werden, dass sie nicht für Einzelgeräte gilt, sondern für ein
 Los oder eine Sendung.
 
-22
+20
 
 Messmittelverordnung
 
@@ -1373,11 +1311,11 @@ zu überprüfen, wobei sie unter anderem der technischen Komplexität der
 Messmittel und der Produktionsmenge Rechnung trägt. Eine von der Konformitätsbewertungsstelle vor dem Inverkehrbringen entnommene geeignete
 Probe der Endprodukte wird untersucht; ferner werden geeignete Prüfungen
 nach den in Artikel 7 genannten einschlägigen Dokumenten oder gleichwertige Prüfungen durchgeführt, um die Konformität des Messmittels mit den
-23
+21
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 entsprechenden Anforderungen dieser Verordnung zu prüfen. In Ermangelung eines einschlägigen Dokuments entscheidet die Konformitätsbewertungsstelle darüber, welche Prüfungen durchgeführt werden.
 Entspricht eine erhebliche Zahl der als Probe entnommenen Messmittel nicht
@@ -1426,7 +1364,7 @@ Bauartprüfungen können in einer der folgenden Formen durchgeführt werden.
 Die Konformitätsbewertungsstelle entscheidet über die entsprechende Form
 der Prüfung und die erforderlichen Muster:
 
-24
+22
 
 Messmittelverordnung
 
@@ -1484,11 +1422,11 @@ entworfen wurden.
 Sie führt die entsprechenden Untersuchungen und erforderlichen Prüfungen
 durch oder lässt sie durchführen, um festzustellen, ob die Lösungen in den
 
-25
+23
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 einschlägigen Dokumenten nach Artikel 7 richtig angewandt wurden, sofern
 die Herstellerin sich dafür entschieden hat, diese anzuwenden.
@@ -1544,7 +1482,7 @@ Identifizierung der Software usw.) notwendigen Massnahmen;
 Sichtkontrolle in Bezug auf seine äussere Übereinstimmung mit dem
 Baumuster erforderlich sind;
 
-26
+24
 
 Messmittelverordnung
 
@@ -1600,11 +1538,11 @@ Fertigungskontrolle
 1
 
 Die Erklärung der Konformität mit der Bauart auf der Grundlage einer
-internen Fertigungskontrolle ist der Teil eines Konformitätsbewertungsver27
+internen Fertigungskontrolle ist der Teil eines Konformitätsbewertungsver25
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 fahrens, bei dem die Herstellerin die in diesem Modul festgelegten Verpflichtungen erfüllt sowie sicherstellt und erklärt, dass die betreffenden
 Messmittel der im Bauartprüfzertifikat beschriebenen Bauart entsprechen und
@@ -1649,7 +1587,7 @@ Erklärung der Konformität mit der Bauart auf der Grundlage einer internen
 Fertigungskontrolle, ergänzt durch Produktprüfungen durch eine Konformitätsbewertungsstelle
 1
 
-28
+26
 
 Die Erklärung der Konformität mit der Bauart auf der Grundlage einer
 internen Fertigungskontrolle, ergänzt durch Produktprüfungen durch eine
@@ -1697,11 +1635,11 @@ Eine Kopie der Erklärung wird jedem Messmittel beigefügt, das in Verkehr
 gebracht wird. In den Fällen, in denen eine grosse Zahl von Messmitteln an
 ein und denselben Benutzer geliefert wird, kann diese Anforderung in der
 
-29
+27
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Weise ausgelegt werden, dass sie nicht für Einzelgeräte gilt, sondern für ein
 Los oder eine Sendung.
@@ -1749,7 +1687,7 @@ Alle von der Herstellerin berücksichtigten Grundlagen, Anforderungen und
 Vorschriften sind systematisch und ordnungsgemäss in Form schriftlicher
 Grundsätze, Verfahren und Anweisungen zusammenzustellen. Diese Unterlagen über das Qualitätsmanagementsystem müssen eine einheitliche Aus-
 
-30
+28
 
 Messmittelverordnung
 
@@ -1798,11 +1736,11 @@ entscheidet, ob das geänderte Qualitätsmanagementsystem noch den in Ziffer
 erforderlich ist.
 Sie teilt ihre Entscheidung der Herstellerin mit. Die Mitteilung enthält die
 Ergebnisse der Prüfung und eine Begründung der Entscheidung.
-31
+29
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Überwachung unter der Verantwortlichkeit der Konformitätsbewertungsstelle
 4.1
@@ -1849,7 +1787,7 @@ Los oder eine Sendung.
 
 7
 
-32
+30
 
 Die Herstellerin hält zehn Jahre lang nach Herstellung des letzten Messmittels
 folgende Unterlagen für die zuständigen Behörden zur Verfügung:
@@ -1911,13 +1849,13 @@ Das Gesuch muss Folgendes enthalten:
 – alle einschlägigen Angaben über die vorgesehene Messmittelkategorie;
 – die Unterlagen über das Qualitätsmanagementsystem;
 
-33
+31
 
 941.210
 –
 5.2
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 die technischen Unterlagen gemäss Ziffer 2.
 
@@ -1957,7 +1895,7 @@ und eine Begründung der Entscheidung.
 
 5.4
 
-34
+32
 
 Die Herstellerin verpflichtet sich, die Verpflichtungen aus dem Qualitätsmanagementsystem in seiner anerkannten Form zu erfüllen und dafür zu sorgen, dass es stets sachgemäss und effizient funktioniert.
 
@@ -2015,11 +1953,11 @@ Schriftliche Konformitätserklärung
 Für jedes Messmittelmodell wird eine Konformitätserklärung ausgestellt, die
 zehn Jahre nach Herstellung des letzten Messmittels für die zuständigen
 Behörden bereitzuhalten ist. In ihr ist anzugeben, für welches Messmittelmodell sie ausgestellt wurde.
-35
+33
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Eine Kopie der Erklärung wird jedem Messmittel beigefügt, das in Verkehr
 gebracht wird. In den Fällen, in denen eine grosse Zahl von Messmitteln an
@@ -2069,7 +2007,7 @@ die Bewertung ihres Qualitätsmanagementsystems.
 Das Gesuch muss Folgendes enthalten:
 – alle einschlägigen Angaben über die vorgesehene Messmittelkategorie;
 
-36
+34
 
 Messmittelverordnung
 
@@ -2124,11 +2062,11 @@ Die Herstellerin verpflichtet sich, die Verpflichtungen aus dem Qualitätsmanage
 Die Herstellerin unterrichtet die Konformitätsbewertungsstelle, die das
 Qualitätsmanagementsystem anerkannt hat, über alle geplanten Änderungen
 des Qualitätsmanagementsystems.
-37
+35
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Die Konformitätsbewertungsstelle prüft die geplanten Änderungen und
 entscheidet, ob das geänderte Qualitätsmanagementsystem noch den in Ziffer 3.2 genannten Anforderungen entspricht oder ob eine erneute Bewertung
@@ -2176,7 +2114,7 @@ Eine Kopie der Erklärung wird jedem Messmittel beigefügt, das in Verkehr
 gebracht wird. In den Fällen, in denen eine grosse Zahl von Messmitteln an
 ein und denselben Benutzer geliefert wird, kann diese Anforderung in der
 
-38
+36
 
 Messmittelverordnung
 
@@ -2233,11 +2171,11 @@ Die Herstellerin unterhält ein anerkanntes Qualitätsmanagementsystem für
 die Herstellung, Endabnahme und Prüfung der betreffenden Messmittel
 gemäss Ziffer 5 und unterliegt der Überwachung gemäss Ziffer 6.
 
-39
+37
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Qualitätsmanagementsystem
 5.1
@@ -2283,7 +2221,7 @@ Die Entscheidung über die Bewertung des Qualitätsmanagementsystems wird
 der Herstellerin mitgeteilt. Die Mitteilung enthält die Ergebnisse der Prüfung
 und eine Begründung der Entscheidung.
 
-40
+38
 
 Messmittelverordnung
 
@@ -2337,11 +2275,11 @@ Die Herstellerin bringt an jedem Messmittel, das die entsprechenden Anforderunge
 zusätzliche Metrologie-Kennzeichen sowie – unter der Verantwortung der in
 Ziffer 5.1 genannten Konformitätsbewertungsstelle – deren Kennnummer an.
 
-41
+39
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Schriftliche Konformitätserklärung
 8
@@ -2390,7 +2328,7 @@ erfüllen.
 Herstellung
 2
 
-42
+40
 
 Die Herstellerin trifft alle erforderlichen Massnahmen, um die Konformität
 der hergestellten Messmittel mit der im Bauartprüfzertifikat beschriebenen
@@ -2450,11 +2388,11 @@ einschlägigen Dokuments entscheidet die Konformitätsbewertungsstelle darüber,
 5.3
 
 Bei dem statistischen Verfahren sind folgende Punkte zu berücksichtigen:
-43
+41
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Die statistische Kontrolle erfolgt auf der Grundlage von Funktionsmerkmalen. Der Probenahmeplan muss Folgendes gewährleisten:
 – ein normales Qualitätsniveau entsprechend einer Annahmewahrscheinlichkeit von 95 % und einer Nichtübereinstimmungsquote von weniger
@@ -2497,7 +2435,7 @@ deren Kennnummer auf den Messmitteln an.
 
 8
 
-44
+42
 
 Wenn die Konformitätsbewertungsstelle ihre Zustimmung gibt, kann die
 Herstellerin unter der Verantwortung dieser Stelle während des Herstellungsprozesses die Kennnummer der Konformitätsbewertungsstelle auf den
@@ -2561,11 +2499,11 @@ Untersuchung und Prüfung jedes einzelnen Messmittels
 
 6.1
 
-Alle Messmittel werden einzeln untersucht und dabei entsprechenden Untersuchungen und Prüfungen, wie sie in den in Artikel 7 genannten einschlägi45
+Alle Messmittel werden einzeln untersucht und dabei entsprechenden Untersuchungen und Prüfungen, wie sie in den in Artikel 7 genannten einschlägi43
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 gen Dokumenten oder gleichwertigen Prüfungen unterzogen, um ihre Konformität mit den entsprechenden Anforderungen dieser Verordnung zu überprüfen. In Ermangelung eines einschlägigen Dokuments entscheidet die
 Konformitätsbewertungsstelle darüber, welche Prüfungen durchgeführt werden.
@@ -2609,7 +2547,7 @@ Die Konformitätsbewertungsstelle stellt auf der Grundlage der Untersuchungen un
 Die Herstellerin hält die Konformitätszertifikate zehn Jahre lang nach Zertifizierung des Messmittels für eventuelle Prüfungen durch die zuständigen
 Behörden zur Verfügung.
 
-46
+44
 
 Messmittelverordnung
 
@@ -2665,11 +2603,11 @@ Konformitätsbewertungsverfahren, bei dem die Herstellerin die in diesem
 Modul festgelegten Verpflichtungen erfüllt sowie sicherstellt und erklärt, dass
 die dem Verfahren gemäss Ziffer 4 unterzogenen Messmittel die entsprechenden Anforderungen dieser Verordnung erfüllen.
 
-47
+45
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Technische Unterlagen
 2
@@ -2713,7 +2651,7 @@ Es wird eine Konformitätserklärung ausgestellt, die zehn Jahre nach Herstellun
 ist anzugeben, für welches Messmittel sie ausgestellt wurde.
 Eine Kopie der Erklärung wird dem Messmittel beigefügt.
 
-48
+46
 
 Messmittelverordnung
 
@@ -2767,11 +2705,11 @@ Befugnisse der Geschäftsleitung in Bezug auf die Produktqualität;
 Normen, sowie – wenn die in Artikel 7 genannten einschlägigen
 Dokumenten nicht vollständig angewandt werden – die Mittel, mit denen
 gewährleistet werden soll, dass die für die Messmittel geltenden grundlegenden Anforderungen dieser Verordnung erfüllt werden;
-49
+47
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 –
 
@@ -2823,7 +2761,7 @@ erforderlich ist.
 Sie teilt ihre Entscheidung der Herstellerin mit. Die Mitteilung enthält die
 Ergebnisse der Prüfung und eine Begründung der Entscheidung.
 
-50
+48
 
 Messmittelverordnung
 
@@ -2880,11 +2818,11 @@ Los oder eine Sendung.
 
 Die Herstellerin hält zehn Jahre lang nach Herstellung des letzten Messmittels
 folgende Unterlagen für die zuständigen Behörden zur Verfügung:
-51
+49
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 –
 
@@ -2941,7 +2879,7 @@ den entsprechenden Anforderungen dieser Verordnung gewährleisten.
 Alle von der Herstellerin berücksichtigten Grundlagen, Anforderungen und
 Vorschriften sind systematisch und ordnungsgemäss in Form schriftlicher
 
-52
+50
 
 Messmittelverordnung
 
@@ -2983,11 +2921,11 @@ Die Entscheidung über die Bewertung des Qualitätsmanagementsystems wird
 der Herstellerin mitgeteilt. Die Mitteilung enthält die Ergebnisse der Prüfung
 und eine Begründung der Entscheidung.
 
-53
+51
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 3.4
 
@@ -3041,7 +2979,7 @@ Die Konformitätsbewertungsstelle prüft das Gesuch und stellt der Herstellerin
 ein Entwurfsprüfzertifikat aus, wenn der Entwurf die für das Messmittel
 geltenden Vorschriften dieser Verordnung erfüllt. Das Zertifikat enthält
 
-54
+52
 
 Messmittelverordnung
 
@@ -3092,13 +3030,13 @@ Zulassung wird in Form einer Ergänzung des ursprünglichen Entwurfsprüfzertifi
 4.5
 
 Jede Konformitätsbewertungsstelle stellt dem Vertragsstaat, der sie bezeichnet hat, regelmässig folgende Unterlagen zur Verfügung:
-55
+53
 
 941.210
 –
 –
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 ausgestellte Entwurfprüfzertifikate und dazugehörige Anhänge;
 Ergänzungen und Änderungen früherer Zertifikate.
@@ -3144,7 +3082,7 @@ ordnungsgemässen Funktionierens des Qualitätsmanagementsystems durchführen od
 Kennzeichen
 6
 
-56
+54
 
 Die Herstellerin bringt an jedem Messmittel, das die entsprechenden Anforderungen dieser Verordnung erfüllt, das Konformitätskennzeichen, das zusätzliche Metrologie-Kennzeichen sowie – unter der Verantwortung der in
 Ziffer 3.1 genannten Konformitätsbewertungsstelle – deren Kennnummer an.
@@ -3207,11 +3145,11 @@ eine allgemeine Beschreibung des Messmittels;
 
 Entwürfe, Fertigungszeichnungen und -pläne von Bauteilen, Baugruppen,
 Schaltkreisen usw.;
-57
+55
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 3.3
 
@@ -3263,7 +3201,7 @@ Kennzeichnungen vorgenommen wurden.
 Die Herstellerin hat gegebenenfalls anzugeben, welche Bedingungen für die
 Kompatibilität mit Schnittstellen und Teilgeräten gelten.
 
-58
+56
 
 Messmittelverordnung
 
@@ -3317,11 +3255,11 @@ verbundenen technischen und administrativen Aufgaben erforderlich sind.
 Das Personal der Konformitätsbewertungsstelle muss Folgendes besitzen:
 – eine solide technische und berufliche Ausbildung, die alle Konformitätsbewertungsaufgaben abdeckt, für die die Stelle bezeichnet wurde;
 – ausreichende Kenntnisse der Vorschriften für die von ihm durchgeführten Aufgaben sowie ausreichende Erfahrungen mit diesen Aufgaben;
-59
+57
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 –
 
@@ -3350,7 +3288,7 @@ bezeichnet hat, durch das Berufsgeheimnis in Bezug auf alle Informationen
 gebunden, von denen sie bei der Durchführung ihrer Aufgaben im Rahmen
 dieser Verordnung Kenntnis erhalten.
 
-60
+58
 
 Messmittelverordnung
 
@@ -3408,11 +3346,11 @@ müssen deutlich sichtbar und leicht zugänglich sein.
 Es ist untersagt, auf einem Messmittel Kennzeichen anzubringen, die auf
 Grund ihrer Bedeutung oder Form mit den vorgeschriebenen Konformitätskennzeichen verwechselt werden oder ihre Sichtbarkeit und Lesbarkeit beeinträchtigen und somit zur Irreführung Dritter führen können.
 
-61
+59
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 5
 (Art. 16 Abs. 1 und 17 Abs. 1)
@@ -3444,32 +3382,31 @@ ausserdem Prüfmuster oder Teile davon verlangen.
 
 1.1.4
 
-Das Prüflaboratorium verfasst einen Bericht über die durchgeführten Prüfungen und Bewertungen. Auf Grund des Prüfberichtes entscheidet METAS über
-die Zulassung.
+Das Prüflaboratorium verfasst einen Bericht über die durchgeführten Prüfungen und Bewertungen. Auf Grund des Prüfberichtes entscheidet das METAS
+über die Zulassung.
 
 1.1.5
 
-METAS kann zur Erprobung der Betriebstauglichkeit die Zulassung von
+Das METAS kann zur Erprobung der Betriebstauglichkeit die Zulassung von
 Erfahrungen abhängig machen, die im normalen Betrieb gemacht werden,
 und eine begrenzte Zulassung erteilen.
 
 1.1.5.1 Die begrenzte Zulassung wird für eine beschränkte Zahl von Messmitteln und
 in der Regel für eine begrenzte Versuchsdauer erteilt.
 1.1.5.2 Die Gesuchstellerin muss den Standort begrenzt zugelassener Messmittel
-dem METAS und der zuständigen kantonalen Behörde bekannt geben.
+dem METAS und der zuständigen kantonalen Behörde bekannt geben. Das
 METAS kann auf Kosten der Gesuchstellerin zusätzlich Nachprüfungen anordnen.
 1.1.5.3 Eine begrenzte Zulassung gibt keinen Anspruch auf eine ordentliche Zulassung. Wird diese verweigert, müssen die Messmittel aus dem Verkehr gezogen werden. Die Gesuchstellerin hat die Verwenderin über diese Auflage zu
 orientieren.
 1.1.6
 
-62
+60
 
 Entspricht der technische Entwurf den für das Messmittel massgebenden
-rechtlichen Bestimmungen für die Messmittelkategorie, so stellt METAS der
-Gesuchstellerin ein Zulassungszertifikat aus. Es legt darin etwaige Bedingungen oder Einschränkungen hinsichtlich seiner Gültigkeit oder wenn nötig
-die Anforderungen für den Einsatz des Messmittels fest. Alle einschlägigen
-Teile der technischen Unterlagen werden dem Zulassungszertifikat beigefügt
-und in einer Kopie vom METAS aufbewahrt.
+rechtlichen Bestimmungen für die Messmittelkategorie, so stellt das METAS
+der Gesuchstellerin ein Zulassungszertifikat aus. Es legt darin etwaige Bedingungen oder Einschränkungen hinsichtlich seiner Gültigkeit oder wenn
+nötig die Anforderungen für den Einsatz des Messmittels fest. Alle einschlägigen Teile der technischen Unterlagen werden dem Zulassungszertifikat
+beigefügt und in einer Kopie vom METAS aufbewahrt.
 
 Messmittelverordnung
 
@@ -3488,19 +3425,20 @@ und kann danach jeweils für weitere zehn Jahre verlängert werden.
 
 1.1.9
 
-METAS kann für bestimmte Messmittelbauarten die Zulassung davon
+Das METAS kann für bestimmte Messmittelbauarten die Zulassung davon
 abhängig machen, dass die Messmittel gewartet und gegebenenfalls innert
 nützlicher Frist instand gestellt werden können.
 
-1.1.10 Die Gesuchstellerin unterrichtet METAS über alle Änderungen am Messmittel, die die Konformität mit den grundlegenden Anforderungen oder den Bedingungen für die Gültigkeit des Zertifikats beeinträchtigen können. METAS
-entscheidet, ob die Änderung eine Ergänzungsprüfung erfordert. Es stellt eine
-neue Zulassung in Form einer Ergänzung des ursprünglichen
+1.1.10 Die Gesuchstellerin unterrichtet das METAS über alle Änderungen am
+Messmittel, die die Konformität mit den grundlegenden Anforderungen oder
+den Bedingungen für die Gültigkeit des Zertifikats beeinträchtigen können.
+Das METAS entscheidet, ob die Änderung eine Ergänzungsprüfung erfordert.
+Es stellt eine neue Zulassung in Form einer Ergänzung des ursprünglichen
 Zulassungszertifikats aus.
 1.1.11 Die Zulassung wird entzogen, wenn sich die Zulassungsträgerin trotz
-schriftlicher Mahnung durch METAS nicht an die Vorschriften und Anordnungen hält oder Messmittel in Verkehr bringt, die nicht der Zulassung entsprechen oder sich messtechnisch nicht bewähren. Der Entzug der Zulassung
-hat in der Regel keine Wirkung auf die bis zum Entzug in Verkehr gebrachten
-Messmittel.
-1.1.12 METAS veröffentlicht die Erteilung, den Entzug oder das Erlöschen der
+schriftlicher Mahnung durch das METAS nicht an die Vorschriften und Anordnungen hält oder Messmittel in Verkehr bringt, die nicht der Zulassung
+entsprechen oder sich messtechnisch nicht bewähren. Der Entzug der Zulassung hat in der Regel keine Wirkung auf die bis zum Entzug in Verkehr gebrachten Messmittel.
+1.1.12 Das METAS veröffentlicht die Erteilung, den Entzug oder das Erlöschen der
 Zulassungen.
 1.2
 
@@ -3530,7 +3468,7 @@ e. das auf den Messmitteln angebrachte Kennzeichen.
 
 1.2.5
 
-METAS verfügt, dass ein Messmittel einer bestimmten Bauart nicht oder
+Das METAS verfügt, dass ein Messmittel einer bestimmten Bauart nicht oder
 nicht mehr unter der allgemeinen Zulassung fällt, wenn die Voraussetzungen
 der Zulassung nicht mehr gegeben sind.
 
@@ -3538,15 +3476,15 @@ der Zulassung nicht mehr gegeben sind.
 
 Die allgemeine Zulassung hat eine unbegrenzte Gültigkeitsdauer.
 
-63
+61
 
 941.210
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 1.2.7
 
-METAS veröffentlicht ein Verzeichnis der zugelassenen Kennzeichen.
+Das METAS veröffentlicht ein Verzeichnis der zugelassenen Kennzeichen.
 
 1.2.8
 
@@ -3596,15 +3534,16 @@ Messmittel muss gewährleistet sein.
 
 2.4
 
-METAS kann ausländische Ersteichungen anerkennen, sofern diesen den
+Das METAS kann ausländische Ersteichungen anerkennen, sofern diesen den
 schweizerischen Anforderungen entsprechen.
 
-64
+62
+
+941.210
 
 Messmittelverordnung
 
-941.210
-Anhang 6
+Anhang 632
 (Art. 18 Abs. 1)
 
 Verzeichnis der Zeichen
@@ -3631,7 +3570,7 @@ einer Eichung ist ein gleichseitiges Dreieck.
 1.4
 
 Privates Sicherungszeichen
-METAS führt ein Register der privaten Sicherungszeichen.
+Das METAS führt ein Register der privaten Sicherungszeichen.
 
 2
 
@@ -3639,9 +3578,9 @@ Identifikation der zuständigen Stelle
 
 2.1
 
-Bundesamt für Metrologie
- METAS oder
- MET
+Eidgenössisches Institut für Metrologie
+– METAS oder
+– MET
 
 2.2
 
@@ -3661,30 +3600,19 @@ unter 2.1 und 2.2 genannten.
 Privatpersonen
 Die Identifikation der Privatperson mit einer Ordnungsnummer kann mit dem
 privaten Sicherungszeichen kombiniert werden. Die Identifikation ist so zu
-wählen, dass Verwechslungen ausgeschlossen sind. METAS führt ein Verzeichnis.
+wählen, dass Verwechslungen ausgeschlossen sind. Das METAS führt ein
+Verzeichnis.
 
-65
+32
 
-941.210
-3
+Bereinigt gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
 
-Zeichen für Zertifikate und Zeugnisse
-
-3.1
-
-Bundesamt für Metrologie (METAS)
-Das Prägezeichen des Bundesamtes auf
-Dokumenten ist das eidgenössische Wappen,
-umgeben von einem Kreis. Innerhalb des Kreises
-steht der Name des Bundesamtes und die Kurzbezeichnung in den drei Amtssprachen.
-
-66
-
-Handel
-
-Messmittelverordnung
+63
 
 941.210
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 Anhang 7
 (Art. 24 Abs. 2)
 
@@ -3741,14 +3669,14 @@ gleichwertigen früheren Erfahrungswerten.
 
 3.1
 
+64
+
 Durch Anwendung von definierten Prüfkriterien können Messmittel festgestellt werden, die mutmasslich den rechtlichen Anforderungen nicht mehr entsprechen, so dass sie einzeln einem Verfahren nach diesem Anhang
 unterzogen werden müssen.
 
-67
+Messmittelverordnung
 
 941.210
-
-Handel
 
 3.2
 
@@ -3818,14 +3746,12 @@ den Kalibrierzertifikaten zuhanden der zuständigen Stelle bereitzuhalten.
 
 Wird anhand der Kalibrierergebnisse festgestellt, dass die Anforderungen der
 messmittelspezifischen Verordnung nicht mehr erfüllt sind, so hat die Verwenderin die erforderlichen Instandsetzungsarbeiten und die vorgeschriebenen Verfahren zur Erhaltung der Messbeständigkeit einzuleiten.
-
-68
-
-Messmittelverordnung
-
-7
+65
 
 941.210
+7
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Instandhaltung
 Periodische Durchführung von genau umschriebenen Instandhaltungsarbeiten
@@ -3884,10 +3810,4 @@ Person oder gegebenenfalls die Verwenderin muss das Messmittel bei der für
 die Durchführung des Verfahrens zur Erhaltung der Messbeständigkeit
 zuständigen Stelle anmelden.
 
-69
-
-941.210
-
-70
-
-Handel
+66
