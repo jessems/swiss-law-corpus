@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "826.25"
 title: "Gesetz über die Ausrichtung kantonaler Mutterschaftsbeiträge"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/826.25/versions/824/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/826.25/versions/1120/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20615"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Ausrichtung kantonaler Mutterschaftsbeiträge
 
-Vom 1. September 1988 (Stand 1. Januar 2011)
+Vom 1. September 1988 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -55,13 +55,13 @@ beschliesst:
 
 <sup>1</sup> Der Lebensbedarf wird wie folgt ermittelt:
 
-- a) \* Der Grundbetrag für eine alleinstehende Frau beträgt pro Monat Fr. 1588.– sowie für ein Ehepaar pro Monat Fr. 2381.–.
-- b) \* Für jedes im gleichen Haushalt lebende Kind wird ein Zuschlag von Fr. 339.– berechnet.
+- a) \* Der Grundbetrag für eine alleinstehende Frau beträgt pro Monat Fr. 1600.– sowie für ein Ehepaar pro Monat Fr. 2401.–.[^2]
+- b) \* Für jedes im gleichen Haushalt lebende Kind wird ein Zuschlag von Fr. 342.– berechnet.[^3]
 
 <sup>2</sup> Zusätzlich werden folgende ausgewiesene Kosten im Zeitpunkt der Antragstellung aufgerechnet:
 
 - a) die Miete inkl. Nebenkosten gemäss Mietvertrag, soweit sie angemessen erscheint. Die Situation auf dem Wohnungsmarkt ist gebührend zu berücksichtigen.
-- b) \* Prämien für Kranken- und Unfallversicherungen, höchstens jedoch Fr. 313.– pro Monat für eine erwachsene Person, für junge Erwachsene Fr. 269.– und Fr. 76.– pro Monat und Kind;
+- b) \* Prämien für Kranken- und Unfallversicherungen, höchstens jedoch Fr. 317.– pro Monat für eine erwachsene Person, für junge Erwachsene Fr. 280.– und Fr. 78.– pro Monat und Kind;[^4]
 - c) ambulante Krankheits- und Hilfsmittelkosten während der Bezugszeit der Beiträge.
 
 ###### § 6 Anrechenbares Einkommen
@@ -74,11 +74,11 @@ beschliesst:
 
 ###### § 7 Vermögensgrenze
 
-<sup>1</sup> Bei einem Vermögen von mehr als Fr. 86 363.– besteht kein Anspruch auf Mutterschaftsbeiträge. \*
+<sup>1</sup> Die Vermögensgrenze, bei der kein Anspruch auf Mutterschaftsbeiträge besteht, beträgt Fr. 87'140.[^5] \*
 
 ###### § 8 Anpassung an die Preisentwicklung
 
-<sup>1</sup> Die Volkswirtschaftsdirektion passt die in den §§ 4, 5 und 7 festgesetzten Beiträge in der Regel alle zwei Jahre analog der vom Bundesrat vorgenommenen Anpassung der Renten an die Preisentwicklung im Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (AHVG)[^2] an. \*
+<sup>1</sup> Die Volkswirtschaftsdirektion passt die in den §§ 4, 5 und 7 festgesetzten Beiträge in der Regel alle zwei Jahre analog der vom Bundesrat vorgenommenen Anpassung der Renten an die Preisentwicklung im Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (AHVG)[^6] an. \*
 
 # 3. Organisation und Verfahren
 
@@ -133,6 +133,10 @@ GS 23, 179
 | 20.11.2010 | 01.01.2011 | § 5 Abs. 1, b) | geändert | GS 30, 827 |
 | 20.11.2010 | 01.01.2011 | § 5 Abs. 2, b) | geändert | GS 30, 827 |
 | 20.11.2010 | 01.01.2011 | § 7 Abs. 1 | geändert | GS 30, 827 |
+| 21.12.2012 | 01.01.2013 | § 5 Abs. 1, a) | geändert | GS 2013/004 |
+| 21.12.2012 | 01.01.2013 | § 5 Abs. 1, b) | geändert | GS 2013/004 |
+| 21.12.2012 | 01.01.2013 | § 5 Abs. 2, b) | geändert | GS 2013/004 |
+| 21.12.2012 | 01.01.2013 | § 7 Abs. 1 | geändert | GS 2013/004 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -144,11 +148,19 @@ GS 23, 179
 | § 4 Abs. 1 | 29.03.2007 | 01.01.2007 | geändert | GS 29, 203 |
 | § 4 Abs. 3 | 17.02.1998 | 01.03.1998 | geändert | GS 26, 9 |
 | § 5 Abs. 1, a) | 20.11.2010 | 01.01.2011 | geändert | GS 30, 827 |
+| § 5 Abs. 1, a) | 21.12.2012 | 01.01.2013 | geändert | GS 2013/004 |
 | § 5 Abs. 1, b) | 20.11.2010 | 01.01.2011 | geändert | GS 30, 827 |
+| § 5 Abs. 1, b) | 21.12.2012 | 01.01.2013 | geändert | GS 2013/004 |
 | § 5 Abs. 2, b) | 20.11.2010 | 01.01.2011 | geändert | GS 30, 827 |
+| § 5 Abs. 2, b) | 21.12.2012 | 01.01.2013 | geändert | GS 2013/004 |
 | § 6 Abs. 3 | 29.03.2007 | 01.01.2007 | geändert | GS 29, 203 |
 | § 7 Abs. 1 | 20.11.2010 | 01.01.2011 | geändert | GS 30, 827 |
+| § 7 Abs. 1 | 21.12.2012 | 01.01.2013 | geändert | GS 2013/004 |
 | § 8 Abs. 1 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
 
 [^1]: BGS 111.1
-[^2]: SR 831.10
+[^2]: Angepasst durch die Volkswirtschaftsdirektion am 21. Dezember 2012.
+[^3]: Angepasst durch die Volkswirtschaftsdirektion am 21. Dezember 2012.
+[^4]: Angepasst durch die Volkswirtschaftsdirektion am 21. Dezember 2012.
+[^5]: Angepasst durch die Volkswirtschaftsdirektion am 21. Dezember 2012.
+[^6]: SR 831.10
