@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.710"
 title: "Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/13296/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/13299/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3239"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Ergänzungsleistungen zur AHV/ IV: Verordnung
 Verordnung betreffend Ergänzungsleistungen und kantonale
 Beihilfen zur Alters-, Hinterlassenen- und
 Invalidenversicherung 1) (VELG)
-Vom 12. Dezember 1989 (Stand 1. Januar 2012)
+Vom 12. Dezember 1989 (Stand 1. Januar 2013)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Einführung des Bundesgesetzes
 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 11. November 1987 2),
@@ -217,33 +217,33 @@ a)
 Alleinstehende
 aa)
 ohne Kinder
-CHF 20'190
+CHF 20'210
 ab)
 1. und 2. Kind je
-CHF 9'945
+CHF 10'035
 ac)
 3. und 4. Kind je
-CHF 6'630
+CHF 6'690
 ad)
 5. und weitere Kinder je
-CHF 3'315
+CHF 3'345
 b)
 Ehepaare und eingetragene Partnerschaften
 ba)
 ohne Kinder
-CHF 30'270
+CHF 30'315
 bb)
 1. und 2. Kind je
-CHF 9'945
+CHF 10'035
 bc)
 3. und 4. Kind je
-CHF 6'630
+CHF 6'690
 bd)
 5. und weitere Kinder je
-CHF 3'315
+CHF 3'345
 c)
 Waisen
-CHF 10'540
+CHF 10'535
 1
 
 (I.)IX. Pflegebeihilfe
@@ -260,12 +260,13 @@ Härtefälle können insbesondere sein:
 a)
 Der Eintritt in ein Pflegeheim oder in ein Wohnheim für Behinderte.
 b) 24)
-c) 25) Der Eintritt des Todes einer im gemeinsamen Haushalt lebenden Ehegattin oder eingetragenen Partnerin oder eines im gemeinsamen Haushalt lebenden Ehegatten oder eingetragenen
-Partners.
+c) 25) Der Eintritt des Todes einer im gemeinsamen Haushalt
+lebenden Ehegattin oder eingetragenen Partnerin oder eines
+im gemeinsamen Haushalt lebenden Ehegatten oder eingetragenen Partners.
 1
 
 Titel VIII in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-§ 12 in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
+§ 12 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 1. 1. 2013).
 § 13 aufgehoben durch RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
 24)
 § 14 Abs. 2 lit. b aufgehoben durch RRB vom 4. 5. 1993 (wirksam seit 1. 1.
