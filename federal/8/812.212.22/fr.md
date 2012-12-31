@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 sur les exigences relatives à l'autorisation de mise sur le marché des médicaments (Ordonnance sur les exigences relatives aux médicaments, OEMéd)"
 short: "OEMéd"
 lang: "fr"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20061001-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ de l’Institut suisse des produits thérapeutiques
 sur les exigences relatives à l’autorisation de mise
 sur le marché des médicaments
 (Ordonnance sur les exigences relatives aux médicaments, OEMéd)
-du 9 novembre 2001 (Etat le 12 septembre 2006)
+du 9 novembre 2001 (Etat le 1er janvier 2013)
 
-L’Institut suisse des produits thérapeutiques (institut),
+Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’institut),
 vu les art. 11, al. 3, 17, al. 2, et 60 de la loi du 15 décembre 2000 sur les produits
 thérapeutiques (LPTh)1,
 vu l’art. 6 de l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut
@@ -57,13 +57,13 @@ RS 812.216
 3
 RS 946.51
 4
-Nouvelle teneur selon le ch. I de l’O de l’institut du 22 juin 2006, en vigueur depuis le
-1er oct. 2006 (RO 2006 3587).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 22 juin 2006, en vigueur
+depuis le 1er oct. 2006 (RO 2006 3587).
 5
 RS 812.212.24
 6
-Introduit par le ch. I de l’O de l’institut du 22 juin 2006, en vigueur depuis le 1er oct. 2006
-(RO 2006 3587).
+Introduit par le ch. I de l’O du Conseil de l’Institut du 22 juin 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3587).
 
 1
 
@@ -396,8 +396,8 @@ dans les listes a et b de l’annexe 2 de l’ordonnance du 18 août 2004 sur le
 7
 8
 
-Nouvelle teneur selon le ch. I de l’O de l’institut du 22 juin 2006, en vigueur depuis le
-1er oct. 2006 (RO 2006 3587).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 22 juin 2006, en vigueur
+depuis le 1er oct. 2006 (RO 2006 3587).
 RS 812.212.27
 
 5
@@ -473,11 +473,11 @@ indication qui sont autorisés au sens des chap. 2 et 3 OAMédcophy10, des dispo
 
 6
 
-Nouvelle teneur selon le ch. I de l’O de l’institut du 22 juin 2006, en vigueur depuis le
-1er oct. 2006 (RO 2006 3587).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 22 juin 2006, en vigueur
+depuis le 1er oct. 2006 (RO 2006 3587).
 RS 812.212.24
-Introduit par le ch. I de l’O de l’institut du 22 juin 2006, en vigueur depuis le 1er oct. 2006
-(RO 2006 3587).
+Introduit par le ch. I de l’O du Conseil de l’Institut du 22 juin 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3587).
 
 Exigences relatives aux médicaments
 
@@ -488,6 +488,14 @@ Exigences relatives aux médicaments
 particulières définies à l’annexe 2.
 3 La déclaration des excipients doit être conforme à l’annexe 3.
 
+Art. 12a12
+
+Dénomination et présentation en cas de risque de confusion
+
+S’il existe un risque de confusion entre des médicaments ayant des dénominations
+semblables ou une présentation semblable et que cette confusion pourrait avoir des
+conséquences graves, l’institut prend les mesures nécessaires, notamment en imposant l’usage de majuscules pour une partie de la dénomination (Tall Man Letters), ou
+une modification de la dénomination ou du graphisme.
 Art. 13
 
 Information destinée aux professionnels
@@ -524,7 +532,18 @@ sens de l’art. 13.
 
 requises par la présente ordonnance figurent sur le récipient destiné à être remis aux
 patients.
+
+12
+
+Introduit par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 5651).
+
+7
+
+812.212.22
 Art. 15
+
+Substances thérapeutiques
 
 Information sur les médicaments à usage vétérinaire
 
@@ -541,13 +560,7 @@ Dérogations
 
 En cas d’exception justifiée, l’institut peut fixer des exigences spéciales concernant
 l’information sur le médicament.
-
-7
-
-812.212.22
 Art. 17
-
-Substances thérapeutiques
 
 Transmission des textes à l’institut
 
@@ -596,7 +609,14 @@ Condition
 
 L’institut libère les lots dans la mesure où ils satisfont aux spécifications de qualité
 autorisées.
+
+8
+
+Exigences relatives aux médicaments
+
 Art. 21
+
+812.212.22
 
 Certificat de libération de lot
 
@@ -619,23 +639,18 @@ lots libérés par l’institut.
 3 Par ailleurs, il doit annoncer chaque année à l’institut la quantité de médicaments
 
 immunologiques à usage humain distribués par ses soins en Suisse.
-8
 
-Exigences relatives aux médicaments
-
-812.212.22
-
-Section 5a12 Modifications au sens des art. 10 à 12 OMéd
+Section 5a13 Modifications au sens des art. 10 à 12 OMéd
 Art. 22a
 Les modifications soumises à approbation au sens de l’art. 10, al. 3, de l’ordonnance
-du 17 octobre 2001 sur les médicaments (Oméd)13, les modifications soumises à
+du 17 octobre 2001 sur les médicaments (Oméd)14, les modifications soumises à
 l’obligation d’annoncer au sens de l’art. 11, al. 3, Oméd, ainsi que les modifications
 essentielles nécessitant une nouvelle procédure d’autorisation, sont précisées aux
 annexes 7 à 9.
 
 Section 6
 
-Disposition transitoire et dispositions finales14
+Disposition transitoire et dispositions finales15
 
 Art. 23
 
@@ -647,55 +662,19 @@ juge nécessaire.
 2 Les inspections à l’étranger et les attributions des inspecteurs sont définies aux
 
 art. 42, al. 2 et 3, et 43 de l’ordonnance du 17 octobre 2001 sur les autorisations dans
-le domaine des médicaments15.
-Art. 23a16
+le domaine des médicaments16.
 
-Disposition transitoire
-
-1 Quiconque sollicite, durant le délai transitoire prévu par l’art. 95, al. 1, LPTh, une
-
-autorisation initiale pour un médicament enregistré auprès de l’Office intercantonal
-de contrôle des médicaments ou auprès de l’Office fédéral de la santé publique, doit,
-avant l’échéance de l’enregistrement, avancer les preuves que son médicament
-répond non seulement aux conditions de prolongation au sens de l’art. 9, al. 2, de
-l’Oméd17, mais aussi aux nouvelles conditions instaurées par la LPTh et les ordonnances d’application afférentes.
-2 L’institut perçoit les émoluments suivants pour les médicaments à usage humain:
-
-12
 13
 14
 15
 16
-17
 
-a.
-
-500 francs pour l’examen des documents requis par l’art. 9, al. 2, de l’Oméd;
-
-b.
-
-200 francs pour l’examen des éléments d’emballage;
-
-c.
-
-300 francs pour l’examen de l’information destinée aux patients;
-
-d.
-
-500 francs pour l’examen de l’information professionnelle de génériques;
-
-e.
-
-800 francs pour l’examen de l’information professionnelle de préparations
-originales.
-
-Introduite par le ch. I de l’O de l’institut du 12 sept. 2002, en vigueur depuis le
+Introduite par le ch. I de l’O du Conseil de l’Institut du 12 sept. 2002, en vigueur depuis le
 1er nov. 2002 (RO 2002 3660).
 RS 812.212.21
-Nouvelle teneur selon le ch. I de l’O de l’institut du 3 juin 2002 (RO 2002 2502).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 3 juin 2002, en vigueur
+depuis le 1er juil. 2002 (RO 2002 2502).
 RS 812.212.1
-Introduit par le ch. I de l’O de l’institut du 3 juin 2002 (RO 2002 2502).
-RS 812.212.21
 
 9
 
@@ -703,43 +682,37 @@ RS 812.212.21
 
 Substances thérapeutiques
 
-3 L’institut perçoit les émoluments suivants pour les médicaments à usage vétéri-
+Art. 23a17
+Art. 23b18
 
-naire:
-a.
+Disposition transitoire relative à la modification
+du 7 septembre 2012
 
-250 francs pour l’examen des documents requis par l’art. 9, al. 2, de l’Oméd;
+1 Lorsque cela se justifie, l’Institut peut accorder sur demande un délai transitoire
+raisonnable pour l’application des nouvelles exigences introduites par modification
+du 7 septembre 2012, si la demande d’autorisation se réfère à la documentation d’un
+autre médicament autorisé par l’institut.
+2 Les demandes de modification concernant les nouvelles exigences du 7 septembre
 
-b.
-
-100 francs pour l’examen des éléments d’emballage;
-
-c.
-
-250 francs pour l’examen de l’information professionnelle de génériques;
-
-d.
-
-400 francs pour l’examen de l’information professionnelle de préparations
-originales.
-
-4 Les nouvelles exigences relatives aux textes à apposer sur les récipients et le maté-
-
-riel d’emballage,ainsi qu’à l’information professionnelle et l’information destinée
-aux patients, doivent être appliquées dans un délai d’un an à compter de la date
-d’entrée en vigueur de la modification du 22 juin 2006.18
+2012 doivent être adressées à l’Institut d’ici au 31 décembre 2013, pour les médicaments parentéraux à usage humain, et d’ici au 31 décembre 2014 pour les autres
+médicaments.
 Art. 24
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002
 
+17
+
 18
 
 10
 
-Introduit par le ch. I de l’O de l’institut du 22 juin 2006, en vigueur depuis le 1er oct. 2006
-(RO 2006 3587).
+Introduit par le ch. I de l’O du Conseil de l’Institut du 3 juin 2002 (RO 2002 2502).
+Abrogé par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2012, avec effet au 1er janv.
+2013 (RO 2012 5651).
+Introduit par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 5651).
 
 Exigences relatives aux médicaments
 
@@ -753,65 +726,69 @@ le matériel d’emballage
 
 Exigences générales
 
-1 Sur le récipient destiné à être remis (boîte, flacon, ampoule, injecteur, tube pour
+1 Sur le récipient destiné à être remis (boîte, flacon, tube pour pommade et compri-
 
-pommade et comprimés, conditionnement sous bande, etc.) doivent figurer:
+més, etc.) doivent figurer:
 a.
 
-la désignation, le cas échéant avec indication du dosage; la forme galénique
-et l’indication quantitative du contenu de chaque conditionnement; pour les
-médicaments à usage vétérinaire, l’espèce animale à traiter ou l’indication
-«ad us. vet.» à titre distinctif par rapport aux médicaments à usage humain,
-ainsi que, le cas échéant, le délai d’attente;
+pour les médicaments à usage humain, la dénomination, le cas échéant avec
+indication du dosage; la forme galénique et l’indication de la quantité contenue dans chaque conditionnement;
 
 b.
 
-l’indication qualitative et quantitative des principes actifs; de plus, l’institut
-peut exiger qu’une substance soit déclarée sous une désignation donnée;
+pour les médicaments à usage vétérinaire, en sus des indications selon la
+let. a, l’espèce animale à traiter et l’indication «ad us. vet.» ainsi que, le cas
+échéant, le délai d’attente;
 
 c.
 
-le titulaire de l’autorisation (raison sociale et siège selon l’extrait du registre
-du commerce);
+l’indication qualitative et quantitative des principes actifs; la concentration
+est indiquée en unités de mesure uniformisées sur le plan international, par
+exemple en milligrammes par millilitre; on renonce à indiquer la concentration en pour-cent, sauf lorsque cela est nécessaire, par exemple pour les
+médicaments complémentaires; l’Institut peut exiger qu’un principe actif
+soit déclaré sous une dénomination donnée;
 
 d.
 
-le signe distinctif de chaque lot de fabrication (numéro du lot);
+le titulaire de l’autorisation (raison sociale et siège, conformément à l’extrait
+du registre du commerce);
 
 e.
 
-les informations médicales indispensables pour l’utilisation (mode d’emploi,
-mises en garde, délai de carence, etc.);
+le signe distinctif de chaque lot de fabrication (numéro du lot);
 
 f.
 
-la date de péremption en clair, les indications de conservation (instructions
-de stockage) et, en cas de besoin, le délai d’utilisation après la première
-ouverture du récipient;
+les informations médicales indispensables à l’utilisation du produit (mode
+d’emploi, mises en garde, délai de carence, etc.);
 
 g.
 
-le numéro d’autorisation;
+la date de péremption en clair;
 
 h.
+
+les indications de conservation (instructions de stockage) et, en cas de
+besoin, le délai d’utilisation après la première ouverture du récipient;
+
+i.
+
+le numéro d’autorisation;
+
+j.
 
 la mise en garde à propos des enfants et la mention invitant à observer les
 instructions de la notice jointe à l’emballage.
 
-2 Sur autorisation de l’institut, on peut exceptionnellement renoncer aux informa-
-
-tions exigées sous let. b, c, e, f, g et h lorsque toutes les indications précitées ne
-peuvent pas être mentionnées pour des motifs d’ordre technique (p. ex. s’il s’agit de
-petites ampoules); cette règle s’applique également à l’indication du délai d’attente
-selon let. a.
-3 Si le médicament est mis sur le marché avec un emballage extérieur (p. ex. carton-
-
-nage), celui-ci sera muni des informations exigées à l’al. 1; dans ce cas, il est possible de renoncer à indiquer le numéro d’autorisation sur le récipient.
-
+2 Sur autorisation de l’Institut, on peut exceptionnellement renoncer aux indications
+selon l’al. 1, let. c, d, f, h, i et j, lorsque toutes les indications précitées ne peuvent
+pas être mentionnées pour des motifs d’ordre technique (p. ex. s’il s’agit de petits
+récipients); cette règle s’applique également à l’indication du délai d’attente selon la
+let. b.
 19
 
-Mise à jour selon le ch. II al. 3 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
-1er oct. 2006 (RO 2006 3587).
+Mise à jour selon le ch. II al. 3 de l’O du Conseil de l’Institut du 22 juin 2006
+(RO 2006 3587) et le ch. II al. 2 de l’O du Conseil de l’Institut du 7 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5651).
 
 11
 
@@ -819,40 +796,152 @@ Mise à jour selon le ch. II al. 3 de l’O de l’institut du 22 juin 2006, en 
 
 Substances thérapeutiques
 
-4 Toute autre indication ou illustration n’est autorisée qu’à condition qu’elle soit en
+3 Si le médicament est mis sur le marché avec un emballage extérieur (p. ex. carton-
+
+nage), celui-ci doit être muni des informations exigées à l’al. 1, quel que soit le
+récipient; dans ce cas, il est possible de renoncer à indiquer le numéro d’autorisation
+sur le récipient.
+4 Sur l’emballage extérieur de médicaments à usage humain contenant jusqu'à trois
+
+principes actifs, le nom des principes actifs selon les dénominations internationales
+usuelles (INN) doit figurer directement sous le nom commercial; dans le cas des
+médicaments génériques, il doit être mentionné avant le nom commercial ou la
+raison sociale de l’entreprise. L’Institut peut autoriser des exceptions pour les médicaments génériques si les circonstances le justifient. Sont réservées en outre les
+exceptions déterminées par l’Institut pour les médicaments complémentaires et les
+phytomédicaments, et pour les médicaments qui contiennent une combinaison de
+principes actifs de la médecine complémentaire ou phytothérapeutiques et d’autres
+principes actifs.
+5 Les caractères utilisés pour l’indication des principes actifs doivent avoir au moins
+
+la moitié de la grandeur de ceux utilisés pour le nom commercial ou la raison sociale
+de l’entreprise.
+6 Sur l’emballage extérieur des médicaments à usage humain, les caractères utilisés
+
+pour l’indication du dosage doivent être au moins deux fois plus grands que ceux
+utilisés pour l’indication de la quantité contenue dans chaque conditionnement; leur
+grandeur doit correspondre au moins à la grandeur des caractères utilisés pour
+l’indication des principes actifs. En outre, l’indication du dosage et celle de la quantité contenue dans chaque conditionnement doivent être éloignées l’une de l’autre.
+7 Sur la plaquette alvéolaire (blister) doivent figurer au moins la dénomination, la
+
+date de péremption, le numéro du lot et, lorsque plusieurs dosages sont autorisés, le
+dosage.
+8 Toute autre indication ou illustration n’est autorisée qu’à condition qu’elle soit en
 
 rapport direct avec l’utilisation du médicament, qu’elle soit essentielle pour la santé
-du patient et qu’elle ne soit pas en contradiction avec les dispositions fixées dans les
-annexes 4, 5.1, 5.2, 5.3 et 6 qui suivent.
+du patient et qu’elle ne soit pas en contradiction avec les dispositions des annexes 4,
+5.1, 5.2, 5.3 et 6.
 
 2
 
 Exigences particulières
 
-1 Le titulaire de l’autorisation doit être désigné par la mention «titulaire de l’auto-
+1 Le titulaire de l’autorisation doit être désigné par la mention «titulaire de l’autorisation:». Si, par manque de place, il est impossible d’apposer cette mention, il y a
+lieu d’utiliser l’abréviation «tit. de l’AMM:».
+2 La mention du fabricant n’est pas obligatoire. Toutefois, si le titulaire de l’autori-
 
-risation:», «distribué par:» ou «distribution:». La mention supplémentaire du fabricant n’est pas obligatoire. Toutefois, si le titulaire de l’autorisation souhaite que le
-nom du fabricant soit mentionné, il convient alors de le désigner clairement comme
-tel («fabricant:», «fabriqué par:» ou «fabrication:»). Si une entreprise exécute toutes
-les étapes de la fabrication (y compris les contrôles de qualité), elle peut être mentionnée comme fabricant. Si les différentes étapes de la fabrication sont réalisées par
-plusieurs entreprises, seule l’entreprise qui établit le certificat de lot peut être mentionnée comme fabricant.
-2 Si le titulaire de l’autorisation et le fabricant sont identiques, et si le titulaire de
+sation souhaite que le nom du fabricant soit mentionné, il convient alors de le désigner clairement comme tel («fabricant:», «fabriqué par:» ou «fabrication:»). Si une
+entreprise exécute toutes les étapes de la fabrication (y compris les contrôles de
+qualité), elle peut être mentionnée comme fabricant. Si les différentes étapes de la
+fabrication sont réalisées par plusieurs entreprises, seule l’entreprise qui établit le
+certificat de lot peut être mentionnée comme fabricant.
+
+12
+
+Exigences relatives aux médicaments
+
+812.212.22
+
+3 Si le titulaire de l’autorisation et le fabricant sont identiques, et si le titulaire de
 l’autorisation souhaite mentionner le nom du fabricant, ce dernier doit alors être
-désigné comme tel («titulaire de l’autorisation et fabricant:», «fabriqué et distribué
-par:» ou «fabrication et distribution:»).
-3 Lorsque les informations devant figurer sur les récipients destinés à être remis au
+désigné comme tel («titulaire de l’autorisation et fabricant:»).
+4 Lorsque les informations devant figurer sur les récipients destinés à être remis au
 
-patient ne peuvent pas figurer in extenso pour des motifs d’ordre technique, il y a
+patient ne peuvent pas y figurer in extenso pour des motifs d’ordre technique, il y a
 lieu de prévoir un emballage extérieur (p. ex. cartonnage) muni de toutes les informations exigées au ch. 1, al. 1.
-4 Ne sont pas admises les étiquettes facilement détachables ou les étiquettes perfo-
+5 Les étiquettes facilement détachables ou les étiquettes perforées dont la partie
 
-rées dont la partie détachable comporte des informations exigées au ch. 1, al. 1.
-5 Les emballages dont le contenu est destiné à plusieurs patients doivent être sub-
+détachable comporte des informations exigées au ch. 1, al. 1, sont interdites.
+6 Les emballages dont le contenu est destiné à plusieurs patients doivent être subdi-
 
-divisés en emballages individuels. Font exception les emballages destinés exclusivement aux hôpitaux et aux pharmacies privées à usage vétérinaire. Les emballages individuels doivent répondre aux exigences stipulées aux ch. 1 et 2, al. 4. Les
-médicaments à usage vétérinaire dont la plus petite unité de conditionnement autorisée est trop grande pour le traitement d’un seul animal doivent répondre aux exigences stipulées aux ch. 1, let. a, c, e et f, et 2, al. 4.
+visés en emballages individuels. Font exception les emballages destinés exclusivement aux hôpitaux et aux pharmacies privées à usage vétérinaire. Les emballages
+individuels doivent répondre aux exigences fixées aux ch. 1 et 2, al. 5. Les médicaments à usage vétérinaire dont la plus petite unité de conditionnement autorisée est
+trop grande pour le traitement d’un seul animal doivent répondre aux exigences
+prévues aux ch. 1, let. a, b, d, f, g, et 2, al. 5.
+
+2bis
+
+Exigences particulières pour les médicaments parentéraux
+à usage humain
+
+1 Sur l’étiquette des médicaments parentéraux à usage humain doivent figurer au
+
+moins:
+a.
+
+la dénomination;
+
+b.
+
+la voie d’administration (en abrégé i.v., s.c., etc.);
+
+c.
+
+le volume total;
+
+d.
+
+la date de péremption;
+
+e.
+
+le numéro du lot.
+
+2 Pour les médicaments ne contenant pas plus de deux principes actifs, en sus des
+
+données selon l’al. 1, il faut indiquer au moins:
+a.
+
+l’INN des principes actifs;
+
+b.
+
+la quantité totale du ou des principes actifs; et
+
+c.
+
+la concentration.
+
+3 Le nom du titulaire de l’autorisation et les indications de conservation, pour autant
+
+que celle-ci ne s’écarte pas des normes (15–25 °C), ne doivent être mentionnés que
+si la lisibilité des données et, le cas échéant, du code d’identification, n’est pas
+affectée. Pour les médicaments parentéraux destinés au milieu hospitalier, on renonce en principe à la mention invitant à observer les instructions de la notice
+d’emballage.
+4 La lisibilité des données figurant sur l’étiquette doit être garantie. Notamment, les
+
+caractères des données doivent être d’une grandeur minimale de 1,4 mm, et la police
+de caractères ne doit pas comporter d’empattement. On ne doit pas être obligé de
+13
+
+812.212.22
+
+Substances thérapeutiques
+
+tourner le récipient pour lire aisément les données figurant sur une ligne. Les données ne doivent pas être imprimées directement sur le récipient.
+5 L’Institut peut admettre des exceptions aux dispositions des al. 1 à 4:
+
+c.
 
 3
+
+a.
+
+s’il s’agit de médicaments complémentaires et de phytomédicaments;
+
+b.
+
+si l’approvisionnement en médicaments importants est menacé; ou
+si cela s’impose pour des motifs de lisibilité.
 
 Etiquetage de la catégorie de remise
 
@@ -861,7 +950,7 @@ Etiquetage de la catégorie de remise
 ou, à défaut, sur le récipient.
 2 La catégorie de remise doit figurer sur chaque emballage individuel.
 
-12
+14
 
 Exigences relatives aux médicaments
 
@@ -874,18 +963,18 @@ et le matériel d’emballage des médicaments homéopathiques
 et anthroposophiques sans indication
 1
 
-Exigences
+Exigences générales
 
-1 Sur le récipient destiné à être remis (boîte, flacon, ampoule, tube pour pommade,
-
+Sur le récipient destiné à être remis (boîte, flacon, ampoule, tube pour pommade,
 etc.) et sur le matériel d’emballage (cartonnage, etc.) doivent figurer:
 
 20
+
 21
 
 a.
 
-la désignation, pour laquelle on respectera les critères suivants:
+la dénomination, pour laquelle on respectera les critères suivants:
 1. pour les unitaires, on utilisera exclusivement le nom usuel du principe
 actif dans le secteur concerné (nomenclature selon les publications
 homéopathiques ou anthroposophiques spécialisées reconnues avec, en
@@ -895,12 +984,15 @@ HAB, la Ph. F. ou la pharmacopée) et la dilution correspondante,
 secteur concerné d’au moins un composant principal, suivi d’un complément tel que «comp.» ou «complexe»; il est interdit d’utiliser une
 désignation identique à celle d’un autre complexe de même thérapeutique (homéopathie ou médecine anthroposophique) mais de composition différente,
 3. pour les sels de Schüssler (sels biochimiques), on utilisera exclusivement le nom latin de la matière première, y compris le numéro du sel
-concerné selon la liste des sels de Schüssler (liste SC, annexe 5 OAMédcophy21) pouvant faire l’objet d’une annonce, et la dilution correspondante;
+concerné selon la liste des sels de Schüssler (liste SC, annexe 5
+OAMédcophy21) pouvant faire l’objet d’une annonce, et la dilution correspondante;
 
 b.
 
 la mention «médicament homéopathique» ou «médicament homéopathiquespagyrique/spagyrique», «médicament anthroposophique» ou «médicament
-basé sur les connaissances anthroposophiques», «sel biochimique», «sel biochimique selon le Dr Schüssler» ou «sel minéral biochimique du Dr Schüssler», ou encore «préparation à base de Fleurs de Bach»;
+basé sur les connaissances anthroposophiques», «sel biochimique», «sel
+biochimique selon le Dr Schüssler» ou «sel minéral biochimique du
+Dr Schüssler»;
 
 c.
 
@@ -915,29 +1007,37 @@ que, le cas échéant, le délai d’attente;
 e.
 
 la composition du médicament: déclaration aussi bien qualitative que quantitative de tous les composants actifs; la concentration des principes actifs
-homéopathiques doit être exprimée par la dilution correspondante (ou comIntroduite par le ch. II al. 1 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
-1er oct. 2006 (RO 2006 3587).
+Introduite par le ch. II al. 1 de l’O du Conseil de l’Institut du 22 juin 2006
+(RO 2006 3587). Nouvelle teneur selon le ch. II al. 1 de l’O du Conseil de l’Institut
+du 7 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5651).
 RS 812.212.24
 
-13
+15
 
 812.212.22
 
 Substances thérapeutiques
 
-me teinture-mère) et il faut indiquer les quantités de chaque dilution finale
-présente dans le produit fini; il convient en outre de mentionner systématiquement la pharmacopée de référence, le procédé de fabrication suivi et, le
-cas échéant, une spécification plus détaillée de la matière première (p. ex.
-partie de la plante) en complément (p. ex. Aralia racemosa e radice 3CH
-Ph. F, Anthoxantum odoratum e planta tota D4 HAB 3a); si, pour les unitaires, ces données sont déjà contenues dans le nom de la préparation, il n’est
-pas nécessaire de les rappeler dans la rubrique «Composition»; si le composant actif repose sur une monographie de substance de la HAB ou de la
-Ph. F., il suffit de préciser le nom de la Pharmacopée; pour les médicaments
-homéopathiques-spagyriques ou spagyriques, il faut indiquer en plus le procédé de fabrication spagyrique selon la HAB ou selon un procédé de fabrication reconnu par l’institut (p. ex. spagyrique selon Zimpel, spagyrique selon
-Krauss, spagyrique selon Pekana); la déclaration des excipients selon
+homéopathiques doit être exprimée par la dilution correspondante (ou
+comme teinture-mère) et il faut indiquer les quantités de chaque dilution
+finale présente dans le produit fini; il convient en outre de mentionner systématiquement la pharmacopée de référence, le procédé de fabrication suivi
+et, le cas échéant, une spécification plus détaillée de la matière première
+(p. ex. partie de la plante) en complément (p. ex. Aralia racemosa e radice
+3CH Ph. F, Anthoxantum odoratum e planta tota D4 HAB 3a); si, pour les
+unitaires, ces données sont déjà contenues dans le nom de la préparation, il
+n’est pas nécessaire de les rappeler dans la rubrique «Composition»; si le
+composant actif repose sur une monographie de substance de la HAB ou de
+la Ph. F., il suffit de préciser le nom de la Pharmacopée; pour les médicaments homéopathiques-spagyriques ou spagyriques, il faut indiquer en plus
+le procédé de fabrication spagyrique selon la HAB ou selon un procédé de
+fabrication reconnu par l’Institut (p. ex. spagyrique selon Zimpel, spagyrique
+selon Krauss, spagyrique selon Pekana); la déclaration des excipients selon
 l’annexe 3 OEMéd ou comme déclaration complète de tous les excipients,
 compte tenu des dispositions mentionnées à l’annexe 3 OEMéd; pour les
 médicaments contenant de l’alcool et administrés par voie orale, il y a lieu
 de respecter les dispositions fixées dans l’annexe 2, ch. 2 OEMéd;
+
+2
+
 f.
 
 le titulaire de l’autorisation (raison sociale et siège selon l’extrait du registre
@@ -959,7 +1059,8 @@ les informations médicales indispensables à une utilisation correcte (p. ex.
 j.
 
 les substances figurant dans la liste des substances homéopathiques et
-anthroposophiques susceptibles d’être annoncées (liste SHA, annexe 4 OAMédcophy) ainsi que toute autre limitation d’emploi connue ou mise en
+anthroposophiques susceptibles d’être annoncées (liste SHA, annexe 4
+OAMédcophy) ainsi que toute autre limitation d’emploi connue ou mise en
 garde éventuelle; à l’exclusion de données sur le champ d’application ou les
 posologies recommandées;
 
@@ -972,60 +1073,64 @@ l.
 
 le numéro d’autorisation.
 
-2 Le titulaire de l’autorisation doit être désigné par la mention «titulaire de l’auto-
+Exigences particulières
 
-risation:», «distribué par:» ou «distribution:». La mention supplémentaire du fabricant n’est pas obligatoire. Toutefois, si le titulaire de l’autorisation souhaite que le
-nom du fabricant soit mentionné, il convient alors de le désigner clairement comme
-tel («fabricant:», «fabriqué par:» ou «fabrication:»). Si une entreprise exécute toutes
-les étapes de la fabrication (y compris les contrôles de qualité), elle peut être mentionnée comme fabricant. Si les différentes étapes de la fabrication sont réalisées par
-plusieurs entreprises, seule l’entreprise qui établit le certificat de lot peut être mentionnée comme fabricant.
+1 Le titulaire de l’autorisation doit être désigné par la mention «titulaire de l’autorisation:». Si, par manque de place, il est impossible d’apposer cette mention, il y a
+lieu d’utiliser l’abréviation «tit. de l’AMM:».
+2 La mention du fabricant n’est pas obligatoire. Toutefois, si le titulaire de l’autori-
 
-14
+sation souhaite que le nom du fabricant soit mentionné, il convient alors de le dési16
 
 Exigences relatives aux médicaments
 
 812.212.22
 
+gner clairement comme tel («fabricant:», «fabriqué par:» ou «fabrication:»). Si une
+entreprise exécute toutes les étapes de la fabrication (y compris les contrôles de
+qualité), elle peut être mentionnée comme fabricant. Si les différentes étapes de la
+fabrication sont réalisées par plusieurs entreprises, seule l’entreprise qui établit le
+certificat de lot peut être mentionnée comme fabricant.
 3 Si le titulaire de l’autorisation et le fabricant sont identiques, et si le titulaire de
 l’autorisation souhaite mentionner le nom du fabricant, ce dernier doit alors être
-désigné comme tel («titulaire de l’autorisation et fabricant:», «fabriqué et distribué
-par:» ou «fabrication et distribution:»).
-4 Lorsque les informations devant figurer sur le récipient destiné à être remis au
+désigné comme tel («titulaire de l’autorisation et fabricant:»).
+4 Lorsque les informations mentionnées au ch. 1 ne peuvent pas figurer in extenso
 
-patient et telles que mentionnées dans l’al. 1 ne peuvent pas figurer in extenso pour
-des motifs d’ordre technique, il est possible de renoncer aux indications énoncées
-aux let. c à e, h à j et l, dans ce cas, il convient toutefois d’indiquer toutes les informations selon let. a à l sur un emballage extérieur (p. ex. un cartonnage).
-5 Si toutes les informations telles que mentionnées aux let. a à l peuvent figurer sur
+sur le récipient destiné à être remis au patient pour des motifs d’ordre technique, il
+est possible de renoncer aux indications énoncées aux let. c à e, h à j et l; dans ce
+cas, il convient toutefois d’indiquer toutes les informations selon les let. a à l sur un
+emballage extérieur (p. ex. un cartonnage).
+5 Si toutes les informations mentionnées au ch. 1, let. a à l peuvent figurer sur les
 
-les récipients destinés à être remis, il est possible de renoncer à un emballage extérieur.
-6 Les étiquettes faciles à enlever, ou perforées de telle sorte que des parties d’infor-
+récipients destinés à être remis, il est possible de renoncer à un emballage extérieur.
+6 Les étiquettes facilement détachables ou les étiquettes perforées dont la partie
 
-mations exigées à l’al. 1 peuvent s’en détacher, sont interdites.
-7 Les emballages dont le contenu est destiné à plusieurs patients doivent être sub-
+détachable comporte des informations exigées au ch. 1 sont interdites.
+7 Les emballages dont le contenu est destiné à plusieurs patients doivent être subdi-
 
-divisés en emballages individuels. Sont exceptés les emballages conçus exclusivement pour une livraison aux hôpitaux. Les emballages individuels doivent satisfaire
-aux exigences des al. 1 à 6.
+visés en emballages individuels. Font exception les emballages destinés exclusivement aux hôpitaux. Les emballages individuels doivent satisfaire aux exigences
+fixées aux ch. 1 et 2, al. 1 à 6.
 8 Si plusieurs médicaments homéopathiques ou anthroposophiques destinés à une
 
 thérapie individuelle sans indication sont autorisés et emballés ensemble en vue de
 leur remise (p. ex. comme pharmacie homéopathique de voyage), l’emballage
 secondaire ne doit comporter aucune mention pouvant fournir une indication ou un
-champ d’application. La mention doit alors contenir les données telles que fixées à
-l’al. 1, let. b, et l’étiquetage de tous les médicaments répondre aux exigences posées
-aux al. 1, let. a, d à g, i à l, 2, 3 et 6. Si l’indication mentionnée à l’al. 1, let. h, ne
-peut pas être apposée sur tous les médicaments contenus dans l’emballage, elle doit
-alors figurer de manière permanente sur l’emballage secondaire (p. ex. sur l’étui).
+champ d’application. La mention doit alors contenir les données fixées au ch. 1,
+let. b, et l’étiquetage de tous les médicaments doit répondre aux exigences prévues
+aux ch. 1, let. a, d à g et i à l et 2, al. 1 à 3 et 6. Si l’indication mentionnée au ch. 1,
+let. h, ne peut pas être apposée sur tous les médicaments contenus dans l’emballage,
+elle doit alors figurer de manière permanente sur l’emballage secondaire (p. ex. sur
+l’étui).
 
-2
+3
 
 Etiquetage de la catégorie de remise
 
-1 La catégorie de remise attribuée par l’institut doit dûment figurer sur l’emballage
+1 La catégorie de remise attribuée par l’Institut doit dûment figurer sur l’emballage
 
 extérieur ou, à défaut, sur le récipient.
 2 La catégorie de remise doit figurer sur chaque emballage individuel.
 
-15
+17
 
 812.212.22
 
@@ -1039,20 +1144,20 @@ et le matériel d’emballage des médicaments asiatiques
 sans indication
 1
 
-Exigences
+Exigences générales
 
-1 Sur le récipient destiné à être remis (boîte, flacon, sachet, etc.) et sur le matériel
-
+Sur le récipient destiné à être remis (boîte, flacon, sachet, etc.) et sur le matériel
 d’emballage (cartonnage, etc.) doivent figurer:
 
 22
+
 23
 
-16
+18
 
 a.
 
-la désignation, pour laquelle on respectera les critères suivants:
+la dénomination, pour laquelle on respectera les critères suivants:
 1. pour les préparations contenant un seul principe actif, le nom de la préparation devra correspondre à sa désignation pharmaceutique et au nom
 usuel dans le domaine concerné du principe actif (p. ex. nom en pinyin
 pour les médicaments chinois),
@@ -1084,17 +1189,21 @@ e.
 
 la forme galénique et la quantité contenue dans l’emballage unitaire;
 
-f.
-
-le titulaire de l’autorisation (raison sociale et siège selon l’extrait du registre
-du commerce);
-Introduite par le ch. II al. 1 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
-1er oct. 2006 (RO 2006 3587).
+Introduite par le ch. II al. 1 de l’O du Conseil de l’Institut du 22 juin 2006
+(RO 2006 3587). Nouvelle teneur selon le ch. II al. 1 de l’O du Conseil de l’Institut
+du 7 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5651).
 RS 812.212.24
 
 Exigences relatives aux médicaments
 
+2
+
 812.212.22
+
+f.
+
+le titulaire de l’autorisation (raison sociale et siège selon l’extrait du registre
+du commerce);
 
 g.
 
@@ -1119,51 +1228,54 @@ j.
 
 le numéro d’autorisation.
 
-2 Le titulaire de l’autorisation doit être désigné par la mention «titulaire de l’auto-
+Exigences particulières
 
-risation:», «distribué par:» ou «distribution:». La mention supplémentaire du fabricant n’est pas obligatoire. Toutefois, si le titulaire de l’autorisation souhaite que le
-nom du fabricant soit mentionné, il convient alors de le désigner clairement comme
-tel («fabricant:», «fabriqué par:» ou «fabrication:»). Si une entreprise exécute toutes
-les étapes de la fabrication (y compris les contrôles de qualité), elle peut être mentionnée comme fabricant. Si les différentes étapes de la fabrication sont réalisées par
-plusieurs entreprises, seule l’entreprise qui établit le certificat de lot peut être mentionnée comme fabricant.
+1 Le titulaire de l’autorisation doit être désigné par la mention «titulaire de l’autorisation:». Si, par manque de place, il est impossible d’apposer cette mention, il y a
+lieu d’utiliser l’abréviation «tit. de l’AMM:».
+2 La mention du fabricant n’est pas obligatoire. Toutefois, si le titulaire de l’autori-
+
+sation souhaite que le nom du fabricant soit mentionné, il convient alors de le désigner clairement comme tel («fabricant:», «fabriqué par:» ou «fabrication:»). Si une
+entreprise exécute toutes les étapes de la fabrication (y compris les contrôles de
+qualité), elle peut être mentionnée comme fabricant. Si les différentes étapes de la
+fabrication sont réalisées par plusieurs entreprises, seule l’entreprise qui établit le
+certificat de lot peut être mentionnée comme fabricant.
 3 Si le titulaire de l’autorisation et le fabricant sont identiques, et si le titulaire de
 l’autorisation souhaite mentionner le nom du fabricant, ce dernier doit alors être
-désigné comme tel («titulaire de l’autorisation et fabricant:», «fabriqué et distribué
-par:» ou «fabrication et distribution:»).
-4 Lorsque les informations devant figurer sur le récipient destiné à être remis et telles
+désigné comme tel («titulaire de l’autorisation et fabricant:»).
+4 Lorsque les informations mentionnées au ch. 1 ne peuvent pas figurer in extenso
 
-que mentionnées à l’al. 1 ne peuvent pas figurer in extenso par manque de place, il
-est exceptionnellement possible de renoncer aux indications énoncées aux let. b, d,
-e, h et j; dans ce cas, il convient toutefois d’indiquer toutes les informations selon
-let. a à j sur un emballage extérieur.
-5 Si toutes les informations telles que mentionnées aux let. a à j peuvent figurer dans
+sur le récipient destiné à être remis au patient par manque de place, il est exceptionnellement possible de renoncer aux indications énoncées aux let. b, d, e, h et j; dans
+ce cas, il convient toutefois d’indiquer toutes les informations sur un emballage
+extérieur.
+5 Si toutes les informations mentionnées au ch. 1 peuvent figurer dans une police de
 
-une police de caractères aisément lisible sur le récipient destiné à être remis, il est
-alors possible de renoncer à un emballage extérieur.
-6 Les étiquettes faciles à enlever, ou perforées de telle sorte que des parties d’infor-
+caractères aisément lisible sur le récipient destiné à être remis, il est alors possible de
+renoncer à un emballage extérieur.
+6 Les étiquettes facilement détachables ou les étiquettes perforées dont la partie
 
-mations exigées à l’al. 1 peuvent s’en détacher, sont interdites.
-7 Les emballages dont le contenu est destiné à plusieurs patients doivent être sub-
+détachable comporte des informations exigées au ch. 1 sont interdites.
 
-divisés en emballages individuels. Sont exceptés les emballages conçus exclusivement pour une livraison aux hôpitaux. Les emballages individuels doivent satisfaire
-aux exigences des al. 1 à 6.
-
-17
+19
 
 812.212.22
 
-2
-
 Substances thérapeutiques
+
+7 Les emballages dont le contenu est destiné à plusieurs patients doivent être subdi-
+
+visés en emballages individuels. Font exception les emballages destinés exclusivement aux hôpitaux. Les emballages individuels doivent satisfaire aux exigences
+fixées aux ch. 1 et 2.
+
+3
 
 Etiquetage de la catégorie de remise
 
-1 La catégorie de remise attribuée par l’institut doit dûment figurer sur l’emballage
+1 La catégorie de remise attribuée par l’Institut doit dûment figurer sur l’emballage
 
 extérieur ou, à défaut, sur le récipient.
 2 La catégorie de remise doit figurer sur chaque emballage individuel.
 
-18
+20
 
 812.212.22
 
@@ -1242,10 +1354,10 @@ posologie: en ml.
 duée:
 24
 
-Mise à jour selon le ch. I de l’O de l’institut du 22 juin 2006, en vigueur depuis le
-1er oct. 2006 (RO 2006 3587).
+Mise à jour selon le ch. I de l’O du Conseil de l’Institut du 22 juin 2006, en vigueur
+depuis le 1er oct. 2006 (RO 2006 3587).
 
-19
+21
 
 812.212.22
 
@@ -1321,7 +1433,7 @@ Par ailleurs, les mises en garde suivantes doivent être apposées:
 
 entre 0,5 et 3,0 g d’éthanol:
 
-20
+22
 
 a.
 
@@ -1394,7 +1506,7 @@ Déclaration de la composition
 
 La teneur en alcool doit figurer dans la déclaration de la composition; elle sera indiquée en g ou mg par rapport au contenu total du récipient.
 
-21
+23
 
 812.212.22
 
@@ -1407,7 +1519,7 @@ Remarque dans l’information professionnelle
 Pour les préparations parentérales, la quantité d’alcool administrée par dose sera
 indiquée en g sous la rubrique «Remarques particulières».
 
-22
+24
 
 812.212.22
 
@@ -1529,10 +1641,11 @@ autres:
 globalement
 «arômes»
 
-Nouvelle teneur selon le ch. II al. 2 de l’O de l’institut du 22 juin 2006, en vigueur depuis
-le 1er oct. 2006 (RO 2006 3587).
+Nouvelle teneur selon le ch. II al. 2 de l’O du Conseil de l’Institut du 22 juin 2006
+(RO 2006 3587). Mise à jour selon le ch. II al. 2 de l’O du Conseil de l’Institut du 7 sept.
+2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5651).
 
-23
+25
 
 812.212.22
 
@@ -1626,7 +1739,7 @@ E 150 b
 E 150 c
 E 150 d
 
-24
+26
 
 Ophtalmiques et médicaments Peroralia
 appliqués sur la peau et les
@@ -1663,15 +1776,15 @@ caramel au sulfite d’ammonium
 
 Classe
 
-monoasoïque
+monoazoïque
 quinophtalone
-monoasoïque
+monoazoïque
 anthraquinone
-monoasoïque
-monoasoïque
-monoasoïque
+monoazoïque
+monoazoïque
+monoazoïque
 xanthène
-monoasoïque
+monoazoïque
 triarylméthane
 indigoïde
 triarylméthane
@@ -1760,7 +1873,7 @@ Macrogols de poids moléculaire jusqu’à 900
 
 Propylèneglycol
 
-25
+27
 
 812.212.22
 
@@ -1806,10 +1919,11 @@ mention du lieu et de la date.
 
 26
 
-26
+28
 
-Mise à jour selon le ch. II al. 3 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
-1er oct. 2006 (RO 2006 3587).
+Mise à jour selon le ch. II al. 3 de l’O du Conseil de l’Institut du 22 juin 2006
+(RO 2006 3587) et le ch. II al. 2 de l’O du Conseil de l’Institut du 7 sept. 2012, en
+vigueur depuis le 1er janv. 2013 (RO 2012 5651).
 
 Exigences relatives aux médicaments
 
@@ -1817,7 +1931,7 @@ Exigences relatives aux médicaments
 
 812.212.22
 
-Exigences
+Exigence
 
 Ordre
 Rubrique/titre/contenu
@@ -1847,13 +1961,11 @@ Posologie/mode d’emploi
 
 6.
 
-Contre-indications (contre-indications absolues)
+Contre-indications
 
 7.
 
 Mises en garde et précautions
-– contre-indications relatives
-– mises en garde et précautions
 
 8.
 
@@ -1893,16 +2005,6 @@ Pharmacocinétique
 
 Données précliniques
 
-27
-
-812.212.22
-
-Substances thérapeutiques
-
-Ordre
-Rubrique/titre/contenu
-d’énumération
-
 16.
 
 Remarques particulières
@@ -1911,6 +2013,16 @@ Remarques particulières
 – stabilité
 – remarques concernant le stockage
 – remarques concernant la manipulation
+
+29
+
+812.212.22
+
+Substances thérapeutiques
+
+Ordre
+Rubrique/titre/contenu
+d’énumération
 
 17.
 
@@ -1929,7 +2041,7 @@ du commerce)
 
 Mise à jour de l’information
 
-28
+30
 
 812.212.22
 
@@ -1977,10 +2089,11 @@ l’institut avec mention du lieu et de la date.
 
 27
 
-Mise à jour selon le ch. II al. 3 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
-1er oct. 2006 (RO 2006 3587).
+Mise à jour selon le ch. II al. 3 de l’O du Conseil de l’Institut du 22 juin 2006
+(RO 2006 3587) et le ch. II al. 2 de l’O du Conseil de l’Institut du 7 sept. 2012, en
+vigueur depuis le 1er janv. 2013 (RO 2012 5651).
 
-29
+31
 
 812.212.22
 
@@ -2031,8 +2144,8 @@ Médicaments soumis à ordonnance:
 4.
 
 «De quoi faut-il tenir compte en dehors du traitement?»
-Mise en garde pour les diabétiques pour autant que la teneur en sucre
-par dose simple l’exige: «… équivalents pain/équivalents farineux»
+Mise en garde pour les diabétiques: «Ce médicament contient … g
+d’hydrates de carbone digestibles par dose simple.»
 
 5.
 
@@ -2041,7 +2154,7 @@ Si aucune contre-indication n’est connue, introduire la formule
 suivante:
 «Aucune limitation d’emploi n’est connue à ce jour.»
 
-30
+32
 
 Exigences relatives aux médicaments
 
@@ -2098,7 +2211,7 @@ Médicaments soumis à ordonnance:
 à votre médecin ou à votre pharmacien si vous estimez que l’efficacité
 du médicament est trop faible ou au contraire trop forte.»
 
-31
+33
 
 812.212.22
 
@@ -2157,7 +2270,7 @@ détaillée destinée aux professionnels.»
 
 Médicaments contenant de l’alcool: remarques selon annexe 2, ch. 23
 
-32
+34
 
 Exigences relatives aux médicaments
 
@@ -2209,7 +2322,7 @@ aux patients dans les trois langues
 (mois/année) par l’autorité de contrôle des médicaments
 (Swissmedic).»
 
-33
+35
 
 812.212.22
 
@@ -2269,10 +2382,11 @@ d’utiliser ce médicament.
 
 28
 
-34
+36
 
-Mise à jour selon le ch. II al. 3 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
-1er oct. 2006 (RO 2006 3587).
+Mise à jour selon le ch. II al. 3 de l’O du Conseil de l’Institut du 22 juin 2006
+(RO 2006 3587) et le ch. II al. 2 de l’O du Conseil de l’Institut du 7 sept. 2012, en
+vigueur depuis le 1er janv. 2013 (RO 2012 5651).
 
 Exigences relatives aux médicaments
 
@@ -2326,7 +2440,7 @@ peut être utilisé en cas de …»
 Médicaments autorisés en vertu de l’art. 17, al. 2, de l’ordonnance sur
 l’autorisation des médicaments complémentaires et des phytomédicaments (OAMédcophy):
 
-35
+37
 
 812.212.22
 
@@ -2344,10 +2458,9 @@ de ce médicament est donc impossible.»
 
 «De quoi faut-il tenir compte en dehors du traitement?»
 «Si votre médecin vous a prescrit d’autres médicaments, demandez à
-votre médecin ou à votre pharmacien si … peut être pris/utilisé
-simultanément.»
-Mise en garde pour les diabétiques pour autant que la teneur en sucre
-par dose simple l’exige: «… équivalents pain/équivalents farineux»
+votre médecin ou à votre pharmacien si … peut être pris/utilisé simultanément.»
+Mise en garde pour les diabétiques: «Ce médicament contient … g
+d’hydrates de carbone digestibles par dose simple.»
 
 5./6.
 
@@ -2378,7 +2491,7 @@ externe!»
 * seulement pour les préparations de la catégorie de remise D
 2 pour les préparations à usage externe et dans des cas spécifiques
 
-36
+38
 
 Exigences relatives aux médicaments
 
@@ -2434,7 +2547,7 @@ traitement avec … et informez-en votre médecin ou votre pharmacien
 (ou votre droguiste*).»
 * seulement pour les préparations de la catégorie de remise D
 
-37
+39
 
 812.212.22
 
@@ -2490,7 +2603,7 @@ classés en rubriques faciles à comprendre avec mention des numéros E
 et autres excipients que ceux qui sont prévus dans la HAB ou dans la
 pharmacopée)
 
-38
+40
 
 Exigences relatives aux médicaments
 
@@ -2535,7 +2648,7 @@ aux patients dans les trois langues
 (mois/année) par l’autorité de contrôle des médicaments
 (Swissmedic).»
 
-39
+41
 
 812.212.22
 
@@ -2588,10 +2701,11 @@ l’institut avec mention du lieu et de la date.
 
 29
 
-40
+42
 
-Mise à jour selon le ch. II al. 3 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
-1er oct. 2006 (RO 2006 3587).
+Mise à jour selon le ch. II al. 3 de l’O du Conseil de l’Institut du 22 juin 2006
+(RO 2006 3587) et le ch. II al. 2 de l’O du Conseil de l’Institut du 7 sept. 2012, en
+vigueur depuis le 1er janv. 2013 (RO 2012 5651).
 
 Exigences relatives aux médicaments
 
@@ -2630,11 +2744,9 @@ nécessaire.»
 * seulement pour les préparations de la catégorie de remise D
 
 2a.
-
-… (nom de la préparation), forme galénique
-
 2b.
 
+… (nom de la préparation), forme galénique
 «Médicament phytothérapeutique»
 La mention au 2b est facultative si elle figure déjà au 2a
 
@@ -2652,7 +2764,7 @@ comme suit:
 – «(Les plantes contenues dans …) agissent en cas de …»
 «(La préparation XY) agit en cas de …»
 
-41
+43
 
 812.212.22
 
@@ -2667,8 +2779,8 @@ Médicaments soumis à ordonnance:
 4.
 
 «De quoi faut-il tenir compte en dehors du traitement?»
-Mise en garde pour les diabétiques pour autant que la teneur en sucre
-par dose simple l’exige: «… équivalents pain/équivalents farineux»
+Mise en garde pour les diabétiques: «Ce médicament contient … g
+d’hydrates de carbone digestibles par dose simple.»
 
 5./6.
 
@@ -2709,7 +2821,7 @@ il est destiné. Toutefois, aucune étude scientifique systématique n’a été
 effectuée. Par mesure de précaution, vous devriez renoncer si possible à
 prendre des médicaments durant la grossesse et l’allaitement,
 
-42
+44
 
 Exigences relatives aux médicaments
 
@@ -2743,16 +2855,13 @@ adresser à votre médecin ou à votre pharmacien (ou à votre droguiste*).»
 
 «Quels effets secondaires … peut-il provoquer?»
 «Si vous remarquez des effets secondaires qui ne sont pas mentionnés
-dans cette notice, veuillez en informer votre médecin ou votre
-pharmacien.»
+dans cette notice, veuillez en informer votre médecin ou votre pharmacien (ou votre droguiste*).»
 Médicaments contenant un colorant azoïque1:
 «Peut déclencher des réactions d’hypersensibilité au niveau des organes
 cutanés et des organes respiratoires, en particulier chez les patients
 souffrant d’asthme, d’urticaire (chronique) ou d’hypersensibilité à
-l’acide acétylsalicylique ou à d’autres antirhumatismaux et
-analgésiques.»
-1 Cette mention peut généralement être supprimée pour les produits
-dermatologiques
+l’acide acétylsalicylique ou à d’autres antirhumatismaux et analgésiques.»
+1 Cette mention est généralement supprimée pour les produits dermatologiques.
 
 Si aucun effet secondaire n’est connu:
 «Aucun effet secondaire de … n’a été constaté à ce jour en cas d’usage
@@ -2761,7 +2870,7 @@ conforme à celui auquel le médicament est destiné.»
 votre médecin ou votre pharmacien (ou votre droguiste*).»
 * seulement pour les préparations de la catégorie de remise D
 
-43
+45
 
 812.212.22
 
@@ -2817,7 +2926,7 @@ renouvelable.»
 – «En pharmacie, sans ordonnance médicale.»
 – «En pharmacie et en droguerie, sans ordonnance médicale.»
 
-44
+46
 
 Exigences relatives aux médicaments
 
@@ -2844,7 +2953,7 @@ aux patients dans les trois langues
 (mois/année) par l’autorité de contrôle des médicaments
 (Swissmedic).»
 
-45
+47
 
 812.212.22
 
@@ -2888,10 +2997,10 @@ prenez ou utilisez d’autres médicaments, que ce soit sur ordonnance ou en aut
 30
 31
 
-46
+48
 
-Introduite par le ch. II al. 1 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
-1er oct. 2006 (RO 2006 3587).
+Introduite par le ch. II al. 1 de l’O du Conseil de l’Institut du 22 juin 2006, en vigueur
+depuis le 1er oct. 2006 (RO 2006 3587).
 RS 812.212.24
 
 Exigences relatives aux médicaments
@@ -2937,7 +3046,7 @@ Quels sont les effets secondaires possibles de ce médicament?
 L’utilisation de médicaments, même issus de la médecine chinoise [ou tibétaine ou
 ayurvédique], peut entraîner des effets secondaires. A ce jour, en cas d’usage
 conforme à celui auquel ils sont destinés, on a pu constater que certains médicaments avaient les effets secondaires suivants: nausée, perte d’appétit, lourdeurs
-47
+49
 
 812.212.22
 
@@ -2961,7 +3070,7 @@ vous a remis le médicament.
 Titulaire de l’autorisation
 [raison sociale et siège du titulaire de l’autorisation]
 
-48
+50
 
 Exigences relatives aux médicaments
 
@@ -3000,6 +3109,9 @@ destinés à des animaux servant à la production de denrées alimentaires.
 
 ci s’avèrent superflues (5. Pharmacocinétique, 8. Limitations d’emploi, 9. Effets
 indésirables et 11. Interactions).
+5 Si une autorisation de mise sur le marché a été délivrée dans un Etat membre de
+
+l’UE ou de l’AELE, l’Institut peut approuver la forme d’information valable également pour la mise sur le marché du médicament à usage vétérinaire en Suisse.
 
 2
 
@@ -3018,19 +3130,13 @@ Nom de la préparation (marque commerciale déposée)
 Désignation thérapeutique abrégée
 (avec mention de l’espèce animale à traiter)
 
-3.
-
-Composition:
-– principes actifs
-– excipients
-– forme galénique
-
 32
 
-Mise à jour selon le ch. II al. 3 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
-1er oct. 2006 (RO 2006 3587).
+Mise à jour selon le ch. II al. 3 de l’O du Conseil de l’Institut du 22 juin 2006
+(RO 2006 3587) et le ch. II al. 2 de l’O du Conseil de l’Institut du 7 sept. 2012, en
+vigueur depuis le 1er janv. 2013 (RO 2012 5651).
 
-49
+51
 
 812.212.22
 
@@ -3039,6 +3145,13 @@ Substances thérapeutiques
 Ordre
 Rubrique/titre/contenu
 d’énumération
+
+3.
+
+Composition:
+– principes actifs
+– excipients
+– forme galénique
 
 4.
 
@@ -3100,7 +3213,7 @@ du commerce)
 
 Mise à jour de l’information
 
-50
+52
 
 Exigences relatives aux médicaments
 
@@ -3115,23 +3228,25 @@ Définitions
 
 1 Par demande groupée, on entend une demande portant sur une seule modification
 
-concernant plusieurs médicaments simultanément.
+concernant simultanément plusieurs médicaments et étayée par une documentation
+identique pour tous les médicaments concernés.
 2 Par demande multiple, on entend une demande portant sur différentes modifica-
 
 tions concernant un ou plusieurs médicaments simultanément.
-3 Par
+3 Par textes communs, on entend les textes d’information professionnelle, ou, à
 
-textes communs, on entend les textes d’information professionnelle et
-d’information aux patients qui sont établis par le titulaire d’une autorisation et qui
-sont communs à plusieurs formes galéniques du même principe actif.
+défaut, d’information aux patients ou d’information sur le médicament à usage
+vétérinaire, qui sont établis par le titulaire d’une autorisation et qui sont communs à
+plusieurs formes galéniques du même principe actif.
 
 2
 
 Modifications soumises à approbation avec
 expertise scientifique
 
-1 Sont réputées modifications soumises à approbation avec expertise scientifique:
+1 Sont réputées modifications soumises à approbation qui nécessitent une expertise
 
+scientifique:
 1.
 
 toute modification portant sur la qualité d’un médicament, pour autant qu’il
@@ -3140,16 +3255,19 @@ l’annexe 8;
 
 2.
 
-toute modification de l’information professionnelle ou de l’information destinée aux patients étayée par une documentation;
+toute modification de l’information professionnelle ou de l’information destinée aux patients, ou de l’information sur le médicament à usage vétérinaire,
+pour laquelle une documentation doit être soumise;
 
 3.
 
-toute modification de l’information professionnelle ou de l’information destinée aux patients ayant trait à la sécurité du médicament;
+toute modification de l’information professionnelle ou de l’information destinée aux patients, ou de l’information sur le médicament à usage vétérinaire,
+ayant trait à la sécurité du médicament;
 
-4. et 5 ...
-6.
+4. à 6. ...
 
-tout changement relatif aux espèces animales à traiter ou adjonction de données;
+33
+
+34
 
 7.
 
@@ -3160,45 +3278,46 @@ toute modification du délai d’attente;
 toute prolongation de la protection complémentaire du premier requérant de
 3 à 5 ans.
 
+Introduite par le ch. II de l’O du Conseil de l’Institut du 12 sept. 2002 (RO 2002 3660).
+Mise à jour selon le ch. II al. 3 de l’O du Conseil de l’Institut du 22 juin 2006
+(RO 2006 3587) et le ch. II al. 2 de l’O du Conseil de l’Institut du 7 sept. 2012, en
+vigueur depuis le 1er janv. 2013 (RO 2012 5651).
+RS 812.212.21
+
+53
+
+812.212.22
+
+Substances thérapeutiques
+
 2 Il est admis de déposer une demande groupée pour les modifications visées aux
 
 points 1, 2 et 3; toutefois, les demandes collectives pour les modifications visées aux
 points 2 et 3 ne sont admises que si elles portent sur des textes communs.
 
-33
-
-34
-
-Introduite par le ch. II de l’O de l’institut du 12 sept. 2002 (RO 2002 3660). Mise à jour
-selon le ch. II al. 3 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
-1er oct. 2006 (RO 2006 3587).
-RS 812.212.21
-
-51
-
-812.212.22
-
 3
-
-Substances thérapeutiques
 
 Modifications soumises à approbation sans
 expertise scientifique
 
-1 Sont réputées modifications soumises à approbation sans expertise scientifique:
+1 Sont
 
+réputées modifications soumises à approbation qui ne nécessitent pas
+d’expertise scientifique:
 1.
 
 toute modification de l’information professionnelle ou de l’information aux
-patients non étayée par une documentation, pour autant qu’il ne s’agisse pas
-d’une modification soumise à l’obligation d’annoncer selon l’annexe 8;
+patients, ou de l’information sur le médicament à usage vétérinaire, pour
+laquelle aucune documentation ne doit être soumise, pour autant qu’il ne
+s’agisse pas d’une modification soumise à l’obligation d’annoncer selon
+l’annexe 8;
 
 2.
 
 toute adaptation de l’information professionnelle ou de l’information aux
-patients accompagnant un générique à celle accompagnant la préparation
-originale, pour autant qu’il ne s’agisse pas d’une modification soumise à
-l’obligation d’annoncer selon l’annexe 8;
+patients, ou de l’information sur le médicament à usage vétérinaire, accompagnant un générique à celle qui accompagne la préparation originale, pour
+autant qu’il ne s’agisse pas d’une modification soumise à l’obligation
+d’annoncer selon l’annexe 8;
 
 3.
 
@@ -3220,13 +3339,13 @@ toute modification d’une taille d’emballage sans documentation sur la qualit
 
 7.
 
-toute conversion d’une autorisation de mise sur le marché d’un médicament
-en Suisse en autorisation de mise sur le marché exclusivement à l’étranger;
+toute autorisation de mise sur le marché uniquement pour l’exportation d’un
+médicament auparavant autorisé pour la distribution en Suisse;
 
 8.
 
-toute extension d’une autorisation de mise sur le marché d’un médicament
-exclusivement à l’étranger à la mise sur le marché en Suisse;
+toute autorisation de mise sur le marché pour la distribution en Suisse d’un
+médicament auparavant autorisé uniquement pour l’exportation;
 
 9.
 
@@ -3242,7 +3361,7 @@ substances.
 points 1 et 2, les demandes collectives ne sont admises que si elles portent sur des
 textes communs.
 
-52
+54
 
 Exigences relatives aux médicaments
 
@@ -3258,15 +3377,16 @@ Définitions
 
 1 Par annonce groupée, on entend une annonce portant sur une seule modification
 
-concernant plusieurs médicaments simultanément.
+concernant simultanément plusieurs médicaments et étayée par une documentation
+identique pour tous les médicaments concernés.
 2 Par annonce multiple, on entend une annonce portant sur différentes modifications
 
 concernant un ou plusieurs médicaments simultanément.
-3 Par
+3 Par textes communs, on entend les textes d’information professionnelle, ou, à
 
-textes communs, on entend les textes d’information professionnelle et
-d’information aux patients qui sont établis par le titulaire d’une autorisation et sont
-communs à plusieurs formes galéniques du même principe actif.
+défaut, d’information aux patients ou d’information sur le médicament à usage
+vétérinaire, qui sont établis par le titulaire d’une autorisation et qui sont communs à
+plusieurs formes galéniques du même principe actif.
 
 2
 
@@ -3284,123 +3404,29 @@ Modification concernant les exigences réglementaires
 1.
 
 modification du texte obligatoire de la durée de conservation figurant sur les
-éléments d’emballage («EXP» au lieu de «à utiliser jusqu’au» ou viceversa),
+éléments d’emballage («EXP» au lieu de «à utiliser jusqu’au» ou viceversa);
 
 2.
 
-nouveau graphisme, par ex. pour tous les emballages des autres préparations
-du même titulaire d’autorisation (Corporate Identity), après que le premier
-emballage a été approuvé sur la base d’une demande correspondante,
+nouveau graphisme, par exemple pour tous les emballages d’autres préparations du même titulaire d’autorisation (Corporate Identity) après que le premier emballage a été approuvé sur la base d’une demande soumise à approbation;
 
 3.
 
-suppression d’une taille d’emballage à la condition qu’il n’y ait pas élimination d’une séquence entière,
+suppression d’un conditionnement à la condition qu’il n’y ait pas élimination
+d’une séquence entière;
 
 4.
 
 adaptation de l’information professionnelle et de l’information aux patients
 d’un médicament générique à l’information accompagnant la préparation
-originale sauf en cas de modifications touchant à la protection du premier
-requérant pour la préparation originale,
+originale avec texte identique, sauf en cas de modifications touchant à la
+protection du premier requérant pour la préparation originale;
 
-5.
-
-adaptation de l’information professionnelle et de l’information aux patients
-d’un médicament importé au sens de l’art. 14, al. 2, LPTh, à l’information
-accompagnant la préparation originale,
-
-Introduite par le ch. II de l’O de l’institut du 12 sept. 2002 (RO 2002 3660). Nouvelle
-teneur selon le ch. I de l’O de l’institut du 31 mars 2005, en vigueur depuis le
-1er juin 2005 (RO 2005 2129).
+Introduite par le ch. II de l’O du Conseil de l’Institut du 12 sept. 2002 (RO 2002 3660).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 31 mars 2005
+(RO 2005 2129). Mise à jour selon le ch. II al. 2 de l’O du Conseil de l’Institut du 7 sept.
+2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5651).
 RS 812.212.21
-
-53
-
-812.212.22
-
-Substances thérapeutiques
-
-6.
-
-adaptation de l’information professionnelle et de l’information aux patients
-d’un médicament en co-marketing à l’information accompagnant la préparation de base,
-
-7.
-
-suppression, inscription ou modification du nom du répartiteur sur les éléments d’emballage,
-
-8.
-
-changement de code ATC,
-
-Changement de nom/raison sociale
-9.
-
-changement de nom d’un principe actif,
-
-10. changement de raison sociale ou de domicile du fabricant d’un principe
-actif,
-11. changement de raison sociale ou de domicile du fabricant d’un médicament
-prêt à l’emploi,
-12. changement de raison sociale ou de domicile d’un laboratoire d’analyse
-chargé du contrôle de qualité ou d’un fabricant responsable de la libération
-des lots du médicament prêt à l’emploi,
-Changement de fabricant/laboratoire d’analyse
-13. site, nouveau ou supplémentaire, de production de l’emballage primaire ou
-de reconditionnement du médicament prêt à l’emploi; sont exclus les emballages primaires de produits prêts à l’emploi stériles, les vaccins, sérums,
-allergènes, produits sanguins, produits à base de plasma, les médicaments
-immunologiques, les médicaments produits par génie génétique, hybridomes
-et anticorps monoclonaux ainsi que les médicaments destinés à des thérapies
-innovatrices fondées sur les méthodes de transfert de gènes (médicaments de
-thérapie génique),
-14. laboratoire d’analyse, nouveau ou supplémentaire, chargé du contrôle de
-qualité ou fabricant, nouveau ou supplémentaire, responsable de la libération
-des lots du médicament prêt à l’emploi; l’al. 5 reste réservé,
-15. suppression d’un site de production,
-Modification d’un principe actif
-16. fabricant, nouveau ou supplémentaire, d’un principe actif si ce fabricant peut
-présenter un certificat de conformité à la Pharmacopée européenne; l’al. 5
-reste réservé,
-17. fabricant, nouveau ou supplémentaire, d’un produit intermédiaire nécessaire
-à la fabrication d’un principe actif; l’al. 5 reste réservé,
-18. modification mineure du procédé de fabrication du principe actif, à
-l’exception de modifications de la dernière étape de fabrication; l’al. 5 reste
-réservé,
-19. modification de la taille des lots d’un principe actif ou d’un produit intermédiaire nécessaire à la fabrication d’un principe actif; l’al. 5 reste réservé,
-
-54
-
-Exigences relatives aux médicaments
-
-812.212.22
-
-20. modification des spécifications ou adjonction d’une analyse dans les spécifications d’une matière première ou d’un produit intermédiaire nécessaire à la
-fabrication d’un principe actif; l’al. 5 reste réservé,
-21. restriction des spécifications ou adjonction d’une analyse dans les spécifications d’un principe actif. En cas d’adjonction d’une analyse, l’al. 5 reste
-réservé,
-22. modification mineure du procédé d’analyse d’un principe actif ou d’un procédé d’analyse approuvé pour une matière première, un produit intermédiaire ou un réactif nécessaires à la fabrication du principe actif; l’al. 5
-reste réservé,
-23. présentation d’un certificat de conformité, nouveau ou actualisé, à la Pharmacopée européenne pour un principe actif d’un fabricant agréé au moment
-de la présentation du certificat,
-24. présentation d’un certificat de conformité, nouveau ou actualisé, à la Pharmacopée européenne relatif aux risques de transmission d’EST pour un principe actif ou une matière première/un produit intermédiaire/un réactif nécessaires à la fabrication d’un principe actif, pour un fabricant ou un procédé de
-fabrication agréé au moment de la présentation du certificat,
-25. modification de la période de contre-essais ou des conditions d’entreposage
-d’un principe actif; l’al. 5 reste réservé,
-Modification d’un excipient
-26. restriction des spécifications ou adjonction d’une analyse dans les spécifications d’un excipient du médicament,
-27. modification mineure de la procédure d’analyse d’excipients qui ne correspondent à aucune pharmacopée,
-28. présentation d’un certificat de conformité, nouveau ou actualisé, à la Pharmacopée européenne relatif aux risques de transmission d’EST pour un
-excipient,
-29. modification de la provenance d’un excipient ou d’un réactif: abandon de
-matières présentant des risques d’EST en faveur de substances végétales ou
-de synthèse,
-30. modification mineure intervenant dans la fabrication d’excipients qui ne correspondent à aucune pharmacopée et qui ont été décrits dans la documentation originale,
-Modification de la Pharmacopée
-31. modification de principes actifs de manière à se conformer à la Pharmacopée
-européenne, à la Pharmacopée helvétique ou à une autre pharmacopée reconnue, en cas d’utilisation de nouveaux principes actifs ou d’actualisations,
-32. modification d’excipients de manière à se conformer à la Pharmacopée
-européenne, à la Pharmacopée helvétique ou à une autre pharmacopée
-reconnue en cas d’utilisation de nouveaux excipients,
 
 55
 
@@ -3408,37 +3434,58 @@ reconnue en cas d’utilisation de nouveaux excipients,
 
 Substances thérapeutiques
 
-Modification d’un médicament prêt à l’emploi
-33. restriction des spécifications ou adjonction d’une analyse dans les spécifications de l’emballage primaire d’un médicament prêt à l’emploi,
-34. modification de la procédure d’analyse de l’emballage primaire,
-35. modification d’un composant du matériel d’emballage qui n’entre pas en
-contact avec le produit prêt à l’emploi (p.ex. couleur du bouchon amovible,
-anneaux de code couleur sur les ampoules ou protecteur d’aiguille [matière
-synthétique différente]),
-36. modification de la composition qualitative ou quantitative du matériel de
-l’emballage primaire, pour autant qu’il ne s’agisse pas d’un produit stérile
-ou d’une forme galénique semi-solide ou liquide, que le matériel soumis soit
-équivalent au matériel autorisé pour ce qui est au moins de ses propriétés
-significatives et que la modification se rapporte uniquement au même type
-d’emballage et au même matériel d’emballage; l’al. 5 reste réservé,
-37. restriction des spécifications ou adjonction d’une analyse dans les spécifications du médicament,
-38. restriction des spécifications ou adjonction d’une analyse dans les spécifications relatives au contrôle en cours de fabrication du médicament,
-39. modification de la taille des lots du médicament; l’al. 5 reste réservé,
-40. changement du poids, de l’enrobage des comprimés ou du poids des enveloppes des capsules pour des formes galéniques orales à libération rapide,
-41. modification de la forme ou de la dimension du récipient primaire ou du système de fermeture,
-42. modification mineure de la procédure d’analyse d’un médicament prêt à
-l’emploi; l’al. 5 reste réservé,
-43. modification ou adjonction de l’impression ou d’autres marquages (à
-l’exception de sillons) de comprimés ou de capsules, y compris changement
-ou modification des encres utilisées pour les marquages,
-44. modification des dimensions de comprimés, capsules, suppositoires ou pessaires sans changement de la composition quantitative ni de la teneur moyenne; sont exclues les formes galéniques à libération modifiée/retardée ou
-gastro-résistantes,
-45. modification de la procédure d’analyse de dispositifs d’administration de
-médicaments,
-46. adjonction ou remplacement d’un dispositif de mesure ou d’application d’un
-médicament qui ne compte pas parmi les composants de l’emballage primaire (à l’exception des embouts des dispositifs d’inhalation),
-Modification d’un médicament vétérinaire
-47. modification des spécifications d’un dispositif de mesure ou d’administration d’un médicament vétérinaire,
+5.
+
+adaptation de l’information professionnelle et de l’information aux patients
+d’un médicament importé au sens de l’art. 14, al. 2, LPTh, à l’information
+accompagnant la préparation originale avec texte identique;
+
+6.
+
+adaptation d’un médicament en co-marketing à sa préparation de base (p. ex.
+suite à une modification des textes sur le médicament ou de la qualité);
+
+7.
+
+suppression, inscription ou modification du nom du répartiteur sur les éléments d’emballage;
+
+8.
+
+changement de code ATC / changement de code ATCvet;
+
+Changement de nom/raison sociale
+9.
+
+changement de nom du principe actif;
+
+10. changement de raison sociale ou de domicile du fabricant du principe actif;
+11. changement de raison sociale ou de domicile du fabricant de médicaments
+prêts à l’emploi;
+12. changement de raison sociale ou de domicile d’un laboratoire d’analyses
+chargé du contrôle de qualité ou d'un fabricant responsable de la libération
+des lots de médicaments prêts à l’emploi;
+Changement de fabricant/laboratoire d’analyses
+13. site, nouveau ou supplémentaire, de conditionnement primaire ou secondaire
+ou de reconditionnement d’un médicament prêt à l’emploi; sont exclus les
+conditionnements primaires de médicaments stériles prêts à l’emploi, de
+vaccins, de sérums, d’allergènes, de produits sanguins, de produits à base de
+plasma, de médicaments immunologiques, de médicaments produits à l’aide
+de technologies recombinantes, d’hybridomes et d’anticorps monoclonaux
+ainsi que de médicaments destinés à des thérapies novatrices fondées sur les
+méthodes de transfert de gènes (médicaments de thérapie génique);
+14. laboratoire d’analyses, nouveau ou supplémentaire, chargé du contrôle de
+qualité ou fabricant, nouveau ou supplémentaire, responsable de la libération
+des lots du médicament prêt à l’emploi; l’al. 5 est réservé;
+15. suppression d’un site de production;
+Modification apportée aux principes actifs
+16. fabricant, nouveau ou supplémentaire, d’un principe actif si ce fabricant peut
+présenter un certificat de conformité à la Pharmacopée européenne; l’al. 5
+est réservé;
+17. fabricant, nouveau ou supplémentaire, d’un produit intermédiaire nécessaire
+à la fabrication d’un principe actif; l’al. 5 est réservé;
+18. modification mineure du procédé de fabrication du principe actif, à
+l’exception de modifications de la dernière étape de la fabrication; l’al. 5 est
+réservé;
 
 56
 
@@ -3446,6 +3493,77 @@ Exigences relatives aux médicaments
 
 812.212.22
 
+19. modification de la taille des lots d’un principe actif ou d’un produit intermédiaire nécessaire à la fabrication d’un principe actif; l’al. 5 est réservé;
+20. modification des spécifications ou adjonction d’une analyse dans les spécifications d’une matière première ou d’un produit intermédiaire nécessaire à la
+fabrication d’un principe actif; l’al. 5 est réservé;
+21. restriction des spécifications ou adjonction d’une analyse dans les spécifications d’un principe actif; en cas d’adjonction d’une analyse, l’al. 5 est
+réservé;
+22. modification mineure du procédé d’analyse d’un principe actif ou d’un procédé d’analyse approuvé pour une matière première, un produit intermédiaire ou un réactif nécessaire à la fabrication d’un principe actif; l’al. 5 est
+réservé;
+23. présentation d’un certificat de conformité, nouveau ou actualisé, à la Pharmacopée européenne pour un principe actif d’un fabricant agréé au moment
+de la présentation du certificat;
+24. présentation d’un certificat de conformité, nouveau ou actualisé, à la Pharmacopée européenne relatif aux risques de transmission d’EST pour un principe actif ou une matière première/un produit intermédiaire/un réactif nécessaire à la fabrication d’un principe actif, pour un fabricant ou un procédé de
+fabrication agréé au moment de la présentation du certificat;
+25. modification de la période de contre-essais ou des conditions d’entreposage
+d’un principe actif; l’al. 5 est réservé;
+Modification apportée aux excipients
+26. restriction des spécifications ou adjonction d’une analyse dans les spécifications d’un excipient du médicament;
+27. modification mineure de la procédure d’analyse d’excipients qui ne correspondent à aucune pharmacopée;
+28. présentation d’un certificat de conformité, nouveau ou actualisé, à la Pharmacopée européenne relatif aux risques de transmission d’EST pour un
+excipient;
+29. modification de la provenance d’un excipient ou d’un réactif: abandon de
+matières présentant des risques d’EST en faveur de substances végétales ou
+de synthèse;
+30. modification mineure intervenant dans la fabrication d’excipients qui ne correspondent à aucune pharmacopée et qui ont été décrits dans la documentation originale;
+Modification de la Pharmacopée
+31. modification de principes actifs de manière à se conformer à la Pharmacopée
+européenne, à la Pharmacopée helvétique ou à une autre pharmacopée
+reconnue, en cas d’utilisation de nouveaux principes actifs ou d’actualisations;
+
+57
+
+812.212.22
+
+Substances thérapeutiques
+
+32. modification d’excipients de manière à se conformer à la Pharmacopée
+européenne, à la Pharmacopée helvétique ou à une autre pharmacopée
+reconnue, en cas d’utilisation de nouveaux excipients;
+Modification apportée à un médicament prêt à l’emploi
+33. restriction des spécifications ou adjonction d’une analyse dans les spécifications de l’emballage primaire d’un médicament;
+34. modification de la procédure d’analyse de l’emballage primaire;
+35. modification d’un composant du matériel d’emballage qui n’entre pas en
+contact avec le médicament (p. ex. couleur du bouchon amovible, anneaux
+de code couleur sur les ampoules ou protecteur d’aiguille [matière synthétique différente]);
+36. modification de la composition qualitative ou quantitative du matériel de
+l’emballage primaire, pour autant qu’il ne s’agisse pas d’un produit stérile
+ou d’une forme galénique semi-solide ou liquide, que le matériel soit équivalent au matériel autorisé pour ce qui est au moins de ses propriétés significatives et que la modification se rapporte uniquement au même type d’emballage et au même matériel d’emballage; l’al. 5 est réservé;
+37. restriction des spécifications ou adjonction d’une analyse dans les spécifications du médicament;
+38. restriction des spécifications ou adjonction d’une analyse dans les spécifications relatives au contrôle en cours de fabrication du médicament;
+39. modification de la taille des lots du médicament; l’al. 5 est réservé;
+40. changement du poids de l’enrobage des comprimés ou du poids des enveloppes des capsules pour des formes galéniques orales à libération rapide;
+41. modification de la forme ou de la dimension du récipient primaire ou du système de fermeture;
+42. modification mineure de la procédure d’analyse d’un médicament; l’al. 5 est
+réservé;
+43. modification ou adjonction de l’impression ou d’autres marquages (à
+l’exception de sillons) de comprimés ou de capsules, y compris changement
+ou modification des encres utilisées pour les marquages;
+44. modification des dimensions de comprimés, capsules, suppositoires ou pessaires sans changement de la composition quantitative ni de la teneur
+moyenne; sont exclues les formes galéniques à libération modifiée/retardée
+ou gastro-résistantes;
+45. modification de la procédure d’analyse de dispositifs d’administration de
+médicaments;
+46. adjonction ou remplacement d’un dispositif de mesure ou d’application d’un
+médicament qui ne compte pas parmi les composants de l’emballage primaire (à l’exception des embouts des dispositifs d’inhalation);
+
+58
+
+Exigences relatives aux médicaments
+
+812.212.22
+
+Modification apportée à un médicament vétérinaire
+47. modification des spécifications d’un dispositif de mesure ou d’administration d’un médicament vétérinaire;
 48. modification de la procédure d’analyse d’un dispositif de mesure ou
 d’administration d’un médicament vétérinaire.
 2 Lorsqu’est présentée une modification soumise à l’obligation d’annoncer qui a
@@ -3468,7 +3586,7 @@ sérums, allergènes, produits sanguins, produits à base de plasma, les médica
 immunologiques, les médicaments produits par génie génétique, hybridomes et
 anticorps monoclonaux ainsi que les médicaments destinés à des thérapies innovatrices fondées sur les méthodes de transfert de gènes (médicaments de thérapie génique).
 
-57
+59
 
 812.212.22
 
@@ -3479,14 +3597,13 @@ Annexe 937
 
 Modifications essentielles selon l’art. 12 OMéd38
 Sont réputées modifications essentielles nécessitant une nouvelle procédure d’autorisation du médicament:
+1.
 
 37
 
 38
 
-58
-
-1.
+60
 
 tout changement de principe actif;
 
@@ -3496,7 +3613,7 @@ tout changement de forme galénique;
 
 3.
 
-toute modification d’un organisme génétiquement modifié dans un médicament;
+toute modification d’un organisme génétiquement modifié dans un médicament ou de principes actifs fabriqués à l’aide d’une technologie ou d’un procédé recombinants;
 
 4.
 
@@ -3508,13 +3625,19 @@ toute modification du mode d’administration ou adjonction de données.
 
 6.
 
-toute modification et toute adjonction d’une indication;
+toute modification ou toute adjonction d’une indication;
 
 7.
 
-toute modification et toute adjonction d’une recommandation posologique.
+toute modification ou toute adjonction d’une recommandation posologique;
 
-Introduite par le ch. II de l’O de l’institut du 12 sept. 2002 (RO 2002 3660).
-Mise à jour selon le ch. II al. 3 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
-1er oct. 2006 (RO 2006 3587).
+8.
+
+tout changement relatif à l’espèce animale à traiter ou toute adjonction de
+données concernant l’espèce animale.
+
+Introduite par le ch. II de l’O du Conseil de l’Institut du 12 sept. 2002 (RO 2002 3660).
+Mise à jour selon le ch. II al. 3 de l’O du Conseil de l’Institut du 22 juin 2006
+(RO 2006 3587) et le ch. II al. 2 de l’O du Conseil de l’Institut du 7 sept. 2012, en
+vigueur depuis le 1er janv. 2013 (RO 2012 5651).
 RS 812.212.21
