@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "764.100"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.100/versions/1421/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.100/versions/1522/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1379"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wassernutzungsgesetz
 
 (WnG)
 
-Vom 11.03.2008 (Stand 01.01.2012)
+Vom 11.03.2008 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -39,7 +39,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann für Gewässernutzungen im öffentlichen Interesse die Enteignung der dafür notwendigen Rechte anordnen. Er kann Konzessionen im Verfahren der formellen Enteignung widerrufen.
 
-<sup>3</sup> Die Schätzungskommission entscheidet über Ansprüche aus Enteignung sowie Entschädigungs- und Ausgleichsansprüche.
+<sup>3</sup> Das Spezialverwaltungsgericht entscheidet über Ansprüche aus Enteignung sowie Entschädigungs- und Ausgleichsansprüche. \*
 
 <sup>4</sup> Das Verwaltungsgericht beurteilt als einzige Instanz Streitigkeiten über bestehende Konzessionen, mit Ausnahme des Entzugs oder der Beschränkung derselben, sowie über wohlerworbene Rechte an einem öffentlichen Gewässer.
 
@@ -387,12 +387,14 @@ i.V. Ommerli
 | 11.03.2008 | 01.09.2008 | Erlass | Erstfassung | 2008 S. 208 |
 | 24.05.2011 | 01.01.2012 | § 13 Abs. 1 | geändert | 2011/6-07 |
 | 24.05.2011 | 01.01.2012 | § 13 Abs. 2 | eingefügt | 2011/6-07 |
+| 06.12.2011 | 01.01.2013 | § 2 Abs. 3 | geändert | 2012/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.03.2008 | 01.09.2008 | Erstfassung | 2008 S. 208 |
+| § 2 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 13 Abs. 1 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
 | § 13 Abs. 2 | 24.05.2011 | 01.01.2012 | eingefügt | 2011/6-07 |
 
