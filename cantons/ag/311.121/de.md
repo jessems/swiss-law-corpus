@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.121"
 title: "Verordnung über die Berufe, Organisationen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.121/versions/586/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.121/versions/1629/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1461"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Berufe, Organisationen und Betriebe im Gesundheitswesen
 
 (VBOB)
 
-Vom 11.11.2009 (Stand 01.01.2010)
+Vom 11.11.2009 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -559,9 +559,9 @@ dass sie
 
 <sup>1</sup> Zuständige Behörden gemäss § 21 Abs. 3 GesG sind für
 
-- a) den Schutz des Kindeswohls die Vormundschaftsbehörden, die Anlaufstelle gegen häusliche Gewalt oder die Kinderschutzgruppen an den Kantonsspitälern Aarau und Baden,
-- b) den Erwachsenenschutz die Vormundschaftsbehörden oder die Anlaufstelle gegen häusliche Gewalt,
-- c) die Prüfung einer Fürsorgerischen Freiheitsentziehung die im Rahmen der Gesetzgebung über die Fürsorgerische Freiheitsentziehung zur Unterbringung Berechtigten,
+- a) \* den Schutz des Kindeswohls die Kindes- und Erwachsenenschutzbehörde, die Abklärungsstellen gemäss § 63 Abs. 1 und 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^7], die Anlaufstelle gegen häusliche Gewalt oder die Kinderschutzgruppen an den Kantonsspitälern Aarau und Baden,
+- b) \* den Erwachsenenschutz die Kindes- und Erwachsenenschutzbehörde, die Abklärungsstellen gemäss § 63 Abs. 1 und 2 EG ZGB oder die Anlaufstelle gegen häusliche Gewalt,
+- c) \* die Prüfung einer fürsorgerischen Unterbringung die im Rahmen der Gesetzgebung über die fürsorgerische Unterbringung zur Unterbringung Berechtigten,
 - d) die Anzeigeerstattung für Wahrnehmungen, die auf Verbrechen oder Vergehen schliessen lassen, die Strafverfolgungsbehörden,
 - e) das Inkasso von Forderungen aus dem Behandlungsverhältnis die Organe des Schuldbetreibungsrechts,
 - f) die Wahrung der Verfahrensrechte die Behörde, bei der die Patientin oder der Patient bzw. deren gesetzlichen Vertretung das Verfahren gegen die schweigepflichtige Person anhängig gemacht hat,
@@ -612,12 +612,18 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 11.11.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 421 |
+| 30.05.2012 | 01.01.2013 | § 61 Abs. 1, lit. a) | geändert | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 61 Abs. 1, lit. b) | geändert | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 61 Abs. 1, lit. c) | geändert | 2012/6-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.11.2009 | 01.01.2010 | Erstfassung | 2009 S. 421 |
+| § 61 Abs. 1, lit. a) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 61 Abs. 1, lit. b) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 61 Abs. 1, lit. c) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 
 [^1]: SAR 301.100
 [^2]: SR 811.11
@@ -625,3 +631,4 @@ Dr. Grünenfelder
 [^4]: SR 811.117.3
 [^5]: SR 832.10
 [^6]: SR 832.112.31
+[^7]: SAR 210.100
