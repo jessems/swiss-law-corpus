@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.23"
 title: "Verordnung über die Vermittlung von Pflegeplätzen und die Bewilligung von Kinder- und Jugendheimen, Kinderkrippen und Kinderhorten"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/128777/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/128779/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22942"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ b. die Zusammenarbeit mit den Beteiligten.
 § 4. Die organisatorischen Grundlagen umfassen
 a. die Organisationsform,
 b. die personellen Mittel,
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 c. Organisatorische
 Grundlagen
@@ -97,11 +97,11 @@ als fünf Kinder bis zum vollendeten 12. Lebensjahr in der Regel tagsüber aufne
 pro Woche geöffnet sind.
 
 Bewilligungspflicht und
--voraussetzungen für Kinderhorte und
-Kinderkrippen
+-voraussetzungen
 
-§ 10.7 1 Die Vormundschaftsbehörde der Standortgemeinde bewilligt den Betrieb von Kinderhorten und Kinderkrippen. Die Städte Zürich
-und Winterthur können eine andere Stelle als zuständig bezeichnen.
+§ 10. 1 Die Fürsorgebehörde der Standortgemeinde bewilligt den
+Betrieb von Kinderhorten und Kinderkrippen. Die Standortgemeinde
+kann eine andere Behörde als zuständig bezeichnen.9
 2 Von Schul- oder Einheitsgemeinden geführte Kinderhorte sind
 nicht bewilligungspflichtig.
 3 Die Bewilligung wird erteilt, wenn die Kinderkrippe oder der
@@ -125,8 +125,14 @@ Bewilligungsvoraussetzungen.
 § 11. 1 Die Aufsicht über die Kinder- und Jugendheime richtet sich Aufsicht
 nach den §§ 4 ff. der Verordnung über die Jugendheime vom 4. Oktober 19624.
 2 Kinderhorte und Kinderkrippen unterstehen der Aufsicht der
-Vormundschaftsbehörde der Standortgemeinde. Die Vormundschaftsbehörden können die Aufsicht einer anderen Stelle übertragen.
+Fürsorgebehörde der Standortgemeinde. Die Standortgemeinde kann
+eine andere Behörde als zuständig bezeichnen.9
 3 Von Schul- oder Einheitsgemeinden geführte Kinderhorte unterstehen der Aufsicht der Schulpflegen.
+§ 11 a.8 1 Die Standortgemeinden können die Erteilung der Bewil- Übertragung
+ligung gemäss § 10 Abs. 1 zusammen mit der Aufsicht gemäss § 11 Abs. 2 der Aufgaben
+auf das Amt
+dem Amt übertragen.
+2 Die Standortgemeinde erstattet dem Amt die Kosten.
 
 C. Übergangsbestimmung
 § 12. 1 Private Organisationen und Einzelpersonen dürfen ihre
@@ -142,12 +148,25 @@ Inkrafttreten: 1. April 2012.
 3 LS 852.2.
 4 LS 852.21.
 5 SR 211.222.338.
-6 Eingefügt durch RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05).
+2
+
+1. 1. 13 - 79
+
+3
+
+852.23
+
+6
+
+Vermittlung Pflegeplätze, Bewilligung Kinder- und Jugendheime
+
+Eingefügt durch RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05).
 In Kraft seit 1. Januar 2012.
 7 Fassung gemäss RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05).
 In Kraft seit 1. Januar 2012.
-2
+8 Eingefügt durch RRB vom 7. November 2012 (OS 67, 627; ABl 2012-11-16).
+In Kraft seit 1. Januar 2013.
+9 Fassung gemäss RRB vom 7. November 2012 (OS 67, 627; ABl 2012-11-16).
+In Kraft seit 1. Januar 2013.
 
-1. 10. 12 - 78
-
-3
+4
