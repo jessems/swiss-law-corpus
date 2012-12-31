@@ -3,344 +3,505 @@ jurisdiction: "SG"
 number: "121.1"
 title: "Gesetz über das St.Galler Bürgerrecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/71516/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/71524/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14149"
 format: "pdf"
 ---
+
+Gesetzessammlung des Kantons St.Gallen
 
 121.1
 
 Gesetz
 über das St.Galler Bürgerrecht
-vom 3. August 2010 1
+vom 3. August 2010 (Stand 1. Januar 2013)
+
 Der Kantonsrat des Kantons St.Gallen
-hat von der Botschaft der Regierung vom 8. Dezember 2009 2 Kenntnis
-genommen und
+hat von der Botschaft der Regierung vom 8. Dezember 20091 Kenntnis genommen
+und
 erlässt
-in Ausführung von Art. 101 ff. der Kantonsverfassung vom 10. Juni 2001 3
-als Gesetz:
+in Ausführung von Art. 101 ff. der Kantonsverfassung vom 10. Juni 20012
+als Gesetz:3
 
 I. Allgemeine Bestimmungen
+Art. 1
+
+(1.)
+
 St.Galler Bürgerrecht
-Art. 1.
-1 Das St.Galler Bürgerrecht umfasst nach Massgabe der Kantonsverfassung
-vom 10. Juni 20014:
+
+Das St.Galler Bürgerrecht umfasst nach Massgabe der Kantonsverfassung vom 10.
+Juni 20014:
 a) das Kantonsbürgerrecht;
 b) das Gemeindebürgerrecht;
 c) das Ortsbürgerrecht.
+1
+
+Art. 2
+
 Zuständige Behörden
-Art. 2.
-1 Der Vollzug der eidgenössischen und der kantonalen
-Bürgerrechtsgesetzgebung obliegt unter Vorbehalt besonderer gesetzlicher
-Bestimmungen:
+
+Der Vollzug der eidgenössischen und der kantonalen Bürgerrechtsgesetzgebung
+obliegt unter Vorbehalt besonderer gesetzlicher Bestimmungen:
 a) in den politischen Gemeinden dem Einbürgerungsrat;
 b) im Kanton dem zuständigen Departement.
+1
+
+1
+2
+3
+4
+
+ABl 2010, 11 ff.
+sGS 111.1.
+Abgekürzt BRG. Vom Kantonsrat erlassen am 8. Juni 2010; nach unbenützter Referendumsfrist rechtsgültig geworden am 3. August 2010; in Vollzug ab 1. Januar 2011.
+sGS 111.1.
+
+nGS 27–76
+
+121.1
+Art. 3
+1
+
 Einbürgerungsrat
 a) Zusammensetzung
-Art. 3.
-1 Der Einbürgerungsrat besteht aus wenigstens vier Mitgliedern.
-2 Der Rat der politischen Gemeinde bestimmt nach Anhörung des Rates der
-Ortsgemeinde die Zahl.
+
+Der Einbürgerungsrat besteht aus wenigstens vier Mitgliedern.
+
+Der Rat der politischen Gemeinde bestimmt nach Anhörung des Rates der Ortsgemeinde die Zahl.
+2
+
+Art. 4
+
 b) Aufgaben
-Art. 4.
-1 Der Einbürgerungsrat erfüllt die ihm mit diesem Erlass und durch
-Verordnung übertragenen Aufgaben.
-2 Politische Gemeinde und Ortsgemeinde schliessen eine
-Verwaltungsvereinbarung ab, wenn sie:
-a) Aufgaben auf politische Gemeinde und Ortsgemeinde aufteilen oder der
-Ortsgemeinde übertragen;
-b) die Aufteilung der Verwaltungskosten auf politische Gemeinde und
-Ortsgemeinde regeln.
-Bearbeitung von Personendaten
-Art. 5.
+
+Der Einbürgerungsrat erfüllt die ihm mit diesem Erlass und durch Verordnung
+übertragenen Aufgaben.
 1
-Einbürgerungsrat und zuständiges Departement sowie die von diesen
-beauftragten Stellen können für die Erfüllung ihrer Aufgaben nach diesem
-Erlass Personendaten bearbeiten.
-2 Sie holen bei den zuständigen Stellen von Kanton und Gemeinde sowie bei
-Dritten die für die Erstellung des Persönlichkeitsprofils notwendigen
-Auskünfte ein und dürfen folgende besonders geschützte Personendaten
-bearbeiten:
+
+Politische Gemeinde und Ortsgemeinde schliessen eine Verwaltungsvereinbarung ab, wenn sie:
+a) Aufgaben auf politische Gemeinde und Ortsgemeinde aufteilen oder der Ortsgemeinde übertragen;
+b) die Aufteilung der Verwaltungskosten auf politische Gemeinde und Ortsgemeinde regeln.
+2
+
+Art. 5
+
+Bearbeitung von Personendaten
+
+Einbürgerungsrat und zuständiges Departement sowie die von diesen beauftragten Stellen können für die Erfüllung ihrer Aufgaben nach diesem Erlass Personendaten bearbeiten.
+1
+
+Sie holen bei den zuständigen Stellen von Kanton und Gemeinde sowie bei Dritten die für die Erstellung des Persönlichkeitsprofils notwendigen Auskünfte ein
+und dürfen folgende besonders geschützte Personendaten bearbeiten:
 a) Religion und weltanschauliche Ansichten;
 b) politische Tätigkeiten;
-c) Vorkommnisse in der Schule und Hinweise zum Verhalten von
-Schülerinnen und Schülern;
+c) Vorkommnisse in der Schule und Hinweise zum Verhalten von Schülerinnen
+und Schülern;
 d) Vorkommnisse am Arbeitsplatz;
 e) Erfüllung von familienrechtlichen Unterhaltspflichten;
 f) Massnahmen der Sozialhilfe und der Arbeitslosenversicherung;
 g) Betreibungs- und Konkursverfahren;
 h) Steuerausstände und Steuerstrafen;
-
 i) strafrechtliche sowie administrative Verfahren und Massnahmen;
 j) Polizeidaten.
+2
+
+Art. 6
 
 Gebühr
-Art. 6.
-1 Das Einbürgerungsverfahren ist gebührenpflichtig.
-2 Die Regierung regelt die Gebühr durch Verordnung.
+
+1
+
+Das Einbürgerungsverfahren ist gebührenpflichtig.
+
+2
+
+Die Regierung regelt die Gebühr durch Verordnung.
+
+2
+
+121.1
 
 II. Einbürgerung im Allgemeinen
+
+(2.)
+
 1. Schweizerinnen und Schweizer
+Art. 7
+
+(2.1.)
+
 Wohnsitz
-Art. 7.
-1 Schweizerinnen und Schweizer, welche die Voraussetzungen für das
-Verfahren der Besonderen Einbürgerung nicht erfüllen, können nach Art.
-104 Abs. 1 und 2 der Kantonsverfassung vom 10. Juni 2001 5 eingebürgert
-werden.
-Unmündige
-Art. 8.
-1 Unmündige werden in die Einbürgerung der gesuchstellenden Person
-einbezogen, wenn diese die elterliche Sorge ausübt.
+
+Schweizerinnen und Schweizer, welche die Voraussetzungen für das Verfahren
+der Besonderen Einbürgerung nicht erfüllen, können nach Art. 104 Abs. 1 und 2
+der Kantonsverfassung vom 10. Juni 20015 eingebürgert werden.
+1
+
+Art. 8*
+
+Minderjährige
+
+Minderjährige werden in die Einbürgerung der gesuchstellenden Person einbezogen, wenn diese die elterliche Sorge ausübt.
+1
 
 2. Ausländerinnen und Ausländer
 a) Wohnsitz
+Art. 9
+
+(2.2.)
+(2.2.1.)
 
 Grundsatz
-Art. 9.
-1 Ausländerinnen und Ausländer, die über eine Niederlassungsbewilligung 6
-verfügen, können um die Erteilung des Gemeinde- und Kantonsbürgerrechts
-nachsuchen, wenn sie acht Jahre im Kanton und davon die letzten vier Jahre
-ununterbrochen in der politischen Gemeinde wohnen.
-Verheiratete und in eingetragener Partnerschaft lebende Personen
-Art. 10.
+
+Ausländerinnen und Ausländer, die über eine Niederlassungsbewilligung 6 verfügen, können um die Erteilung des Gemeinde- und Kantonsbürgerrechts nachsuchen, wenn sie acht Jahre im Kanton und davon die letzten vier Jahre ununterbrochen in der politischen Gemeinde wohnen.
 1
-Die Wohnsitzdauer nach Art. 9 dieses Erlasses wird auf vier Jahre im
-Kanton und vier Jahre in der politischen Gemeinde festgesetzt, wenn die
-Ausländerin oder der Ausländer mit Niederlassungsbewilligung in einer seit
-wenigstens drei Jahren bestehenden ehelichen Gemeinschaft oder
-eingetragenen Partnerschaft mit einer Person lebt, die:
+
+Art. 10
+
+Verheiratete und in eingetragener Partnerschaft lebende Personen
+
+Die Wohnsitzdauer nach Art. 9 dieses Erlasses wird auf vier Jahre im Kanton und
+vier Jahre in der politischen Gemeinde festgesetzt, wenn die Ausländerin oder der
+Ausländer mit Niederlassungsbewilligung in einer seit wenigstens drei Jahren bestehenden ehelichen Gemeinschaft oder eingetragenen Partnerschaft mit einer
+Person lebt, die:
 a) bereits Bürgerin oder Bürger ist;
 b) Ausländerin oder Ausländer ist und:
 1. gleichzeitig um die Erteilung des Gemeinde- und Kantonsbürgerrechts
 nachsucht;
 2. die Voraussetzungen nach Art. 9 dieses Erlasses erfüllt.
-Unmündige
-Art. 11.
-1 Unmündige mit Wohnsitz im Kanton werden in der Regel in die
-Einbürgerung der gesuchstellenden Person einbezogen, wenn diese die
-elterliche Sorge ausübt.
-2
+1
+
+5
+6
+
+sGS 111.1.
+Art. 34 des Bundesgesetzes über die Ausländerinnen und Ausländer, SR 142.20.
+
+3
+
+121.1
+Art. 11*
+
+Minderjährige
+
+Minderjährige mit Wohnsitz im Kanton werden in der Regel in die Einbürgerung
+der gesuchstellenden Person einbezogen, wenn diese die elterliche Sorge ausübt.
+1
+
 Kinder, die das 10. Altersjahr vollendet haben, müssen seit wenigstens zwei
 Jahren in der politischen Gemeinde wohnen.
+2
+
 b) Eignung
+Art. 12
+
+(2.2.2.)
 
 Grundsatz
-Art. 12.
-1 Ausländerinnen und Ausländer können eingebürgert werden, wenn sie zur
-Einbürgerung geeignet sind. Geeignet ist, wer integriert und mit den
-schweizerischen und örtlichen Lebensverhältnissen vertraut ist.
-2
-Gesuchstellende Personen, die aus unverschuldetem Unvermögen die
-Anforderungen der Eignung aus körperlichen, geistigen oder psychischen
-Gründen nicht erreichen, werden unter Berücksichtigung ihrer Fähigkeiten
-beurteilt.
-Integration
-Art. 13.
-1
-Ausländerinnen und Ausländer sind integriert, wenn sie:
-a) die rechtsstaatliche Ordnung sowie die Werte der Bundesverfassung
-respektieren und dies in einer schriftlichen Erklärung bekunden;
 
-b) den Willen zur Teilnahme am Wirtschaftsleben und zum Erwerb von
-Bildung bekunden;
+Ausländerinnen und Ausländer können eingebürgert werden, wenn sie zur Einbürgerung geeignet sind. Geeignet ist, wer integriert und mit den schweizerischen
+und örtlichen Lebensverhältnissen vertraut ist.
+1
+
+Gesuchstellende Personen, die aus unverschuldetem Unvermögen die Anforderungen der Eignung aus körperlichen, geistigen oder psychischen Gründen nicht
+erreichen, werden unter Berücksichtigung ihrer Fähigkeiten beurteilt.
+2
+
+Art. 13*
+
+Integration
+
+Ausländerinnen und Ausländer sind integriert, wenn sie:
+a) die rechtsstaatliche Ordnung sowie die Werte der Bundesverfassung respektieren und dies in einer schriftlichen Erklärung bekunden;
+b) den Willen zur Teilnahme am Wirtschaftsleben und zum Erwerb von Bildung
+bekunden;
 c) in geordneten finanziellen Verhältnissen leben;
-d) soziale Beziehungen am Arbeitsplatz, in Nachbarschaft, Gemeinde,
-Ortsteil, Quartier, Kirche oder anderen Institutionen pflegen;
-e) die Integration der Ehegattin beziehungsweise des Ehegatten oder der
-eingetragenen Partnerin beziehungsweise des eingetragenen Partners
-fördern und unterstützen;
-f) ihre Erziehungsverantwortung gegenüber ihren unmündigen Kindern
+d) soziale Beziehungen am Arbeitsplatz, in Nachbarschaft, Gemeinde, Ortsteil,
+Quartier, Kirche oder anderen Institutionen pflegen;
+e) die Integration der Ehegattin beziehungsweise des Ehegatten oder der eingetragenen Partnerin beziehungsweise des eingetragenen Partners fördern und
+unterstützen;
+f) ihre Erziehungsverantwortung gegenüber ihren minderjährigen Kindern
 wahrnehmen;
 g) über gute Deutschkenntnisse zur Verständigung mit den Behörden und der
-einheimischen Bevölkerung verfügen. Die Deutschkenntnisse werden
-durch einen Test nachgewiesen, wenn sie nicht offenkundig vorhanden
-sind.
+einheimischen Bevölkerung verfügen. Die Deutschkenntnisse werden durch
+einen Test nachgewiesen, wenn sie nicht offenkundig vorhanden sind.
+1
+
+Die Regierung erlässt durch Verordnung nähere Bestimmungen über die Anforderungen an die Kommunikationsfähigkeit in deutscher Sprache.
 2
-Die Regierung erlässt durch Verordnung nähere Bestimmungen über die
-Anforderungen an die Kommunikationsfähigkeit in deutscher Sprache.
+
+4
+
+121.1
+Art. 14
 
 Vertrautheit
-Art. 14.
-1 Mit den schweizerischen und örtlichen Verhältnissen ist insbesondere
-vertraut, wer:
-a) am öffentlichen Geschehen interessiert ist, darüber Bescheid weiss und
-sich daran beteiligt;
+
+Mit den schweizerischen und örtlichen Verhältnissen ist insbesondere vertraut,
+wer:
+a) am öffentlichen Geschehen interessiert ist, darüber Bescheid weiss und sich
+daran beteiligt;
 b) die Grundsätze von Staatsaufbau und Geschichte kennt.
+1
 
 3. Verfahren
+
+(2.3.)
+
 a) Allgemeine Bestimmungen
+Art. 15*
+
+(2.3.1.)
 
 Einbürgerungsgesuch
 a) Einreichung
-Art. 15.
-1 Wer um Einbürgerung nachsucht, reicht das Gesuch dem Einbürgerungsrat
-oder der von diesem bezeichneten Stelle ein.
+
+Wer um Einbürgerung nachsucht, reicht das Gesuch dem Einbürgerungsrat oder
+der von diesem bezeichneten Stelle ein.
+1
+
+Die gesetzliche Vertreterin oder der gesetzliche Vertreter reicht das Gesuch von
+Minderjährigen oder Personen unter umfassender Beistandschaft auf selbständige
+Einbürgerung ein.
 2
-Die gesetzliche Vertreterin oder der gesetzliche Vertreter reicht das Gesuch
-von Unmündigen oder Bevormundeten auf selbständige Einbürgerung ein.
-Die Mitwirkung der nach Vormundschaftsrecht zuständigen Behörden bleibt
-vorbehalten.
+
+Art. 16
+
 b) Unterlagen
-Art. 16.
+
+Das Einbürgerungsgesuch enthält das Bewerbungsschreiben, in dem die Beweggründe für den Erwerb des Bürgerrechts festgehalten sind, eine Fotografie sowie
+die weiteren vom Einbürgerungsrat verlangten Unterlagen.
 1
-Das Einbürgerungsgesuch enthält das Bewerbungsschreiben, in dem die
-Beweggründe für den Erwerb des Bürgerrechts festgehalten sind, eine
-Fotografie sowie die weiteren vom Einbürgerungsrat verlangten Unterlagen.
+
 2
-Die Regierung bezeichnet in der Verordnung die einzureichenden
-Unterlagen.
+
+Die Regierung bezeichnet in der Verordnung die einzureichenden Unterlagen.
+
+Art. 17
+
 c) Behandlung
-Art. 17.
+
+Der Einbürgerungsrat stellt die für die Einbürgerung massgebenden Sachverhalte
+fest.
 1
-Der Einbürgerungsrat stellt die für die Einbürgerung massgebenden
-Sachverhalte fest.
-2 Er führt mit der gesuchstellenden Person das Einbürgerungsgespräch.
+
+2
+
+Er führt mit der gesuchstellenden Person das Einbürgerungsgespräch.
+
+Art. 18
+
 d) Gegenstandslosigkeit
-Art. 18.
-1 Der Einbürgerungsrat erklärt das Einbürgerungsgesuch einer Ausländerin
-oder eines Ausländers als gegenstandslos, wenn die gesuchstellende Person
-im Zeitpunkt der Beschlussfassung nicht mehr in der politischen Gemeinde
-wohnt.
+
+Der Einbürgerungsrat erklärt das Einbürgerungsgesuch einer Ausländerin oder
+eines Ausländers als gegenstandslos, wenn die gesuchstellende Person im Zeitpunkt der Beschlussfassung nicht mehr in der politischen Gemeinde wohnt.
+1
+
+5
+
+121.1
 b) Einbürgerungsbeschluss
+Art. 19
+1
+
+(2.3.2.)
 
 Grundsatz
-Art. 19.
-1 Der Einbürgerungsrat beschliesst über das Einbürgerungsgesuch.
+
+Der Einbürgerungsrat beschliesst über das Einbürgerungsgesuch.
+
+Er gibt der gesuchstellenden Person Gelegenheit zur Stellungnahme und zum
+Rückzug des Einbürgerungsgesuchs, wenn er beabsichtigt, dieses abzulehnen.
 2
-Er gibt der gesuchstellenden Person Gelegenheit zur Stellungnahme und
-zum Rückzug des Einbürgerungsgesuchs, wenn er beabsichtigt, dieses
-abzulehnen.
+
+Stimmt der Einbürgerungsrat der Einbürgerung zu, führt er das Verfahren der
+öffentlichen Auflage und der amtlichen Bekanntmachung durch.
 3
-Stimmt der Einbürgerungsrat der Einbürgerung zu, führt er das Verfahren
-der öffentlichen Auflage und der amtlichen Bekanntmachung durch.
+
+Art. 20
+1
+
 Öffentliche Auflage
 a) Auflagedossier
 
-Art. 20.
-1
 Der Einbürgerungsrat erstellt das Auflagedossier.
-2 Das Auflagedossier enthält:
+
+Das Auflagedossier enthält:
 a) Einbürgerungsgesuch mit Bewerbungsschreiben und Fotografie;
-b) Angaben über die Wohnsitzdauer in der Schweiz, im Kanton und in der
-politischen Gemeinde;
+b) Angaben über die Wohnsitzdauer in der Schweiz, im Kanton und in der politischen Gemeinde;
 c) Zusammenfassung der Ergebnisse des Einbürgerungsgesprächs;
 d) Verfügung des Einbürgerungsrates über die Erteilung des Gemeinde- und
 Ortsbürgerrechts mit summarischer Begründung.
-b) Gegenstand und Frist
-Art. 21.
-1
-Der Einbürgerungsrat legt das Auflagedossier am Tag nach der amtlichen
-Bekanntmachung während dreissig Tagen öffentlich auf.
 2
-Öffentliche Auflage und amtliche Bekanntmachung unterbleiben während
-der Dauer des Stillstands der Fristen nach Art. 145 Abs. 1 der
-Schweizerischen Zivilprozessordnung vom 19. Dezember 20087.
+
+Art. 21
+
+b) Gegenstand und Frist
+
+Der Einbürgerungsrat legt das Auflagedossier am Tag nach der amtlichen Bekanntmachung während dreissig Tagen öffentlich auf.
+1
+
+Öffentliche Auflage und amtliche Bekanntmachung unterbleiben während der
+Dauer des Stillstands der Fristen nach Art. 145 Abs. 1 der Schweizerischen Zivilprozessordnung vom 19. Dezember 20087.
+2
+
+Art. 22
+
 c) Einsichtnahme
-Art. 22.
-1
+
 Wer in der politischen Gemeinde, um deren Bürgerrecht nachgesucht wird,
-stimmberechtigt ist, kann während der Auflagefrist Einsicht in das
-Auflagedossier nehmen.
-Amtliche Bekanntmachung
-Art. 23.
+stimmberechtigt ist, kann während der Auflagefrist Einsicht in das Auflagedossier
+nehmen.
 1
+
+7
+
+6
+
+SR 272.
+
+121.1
+Art. 23
+
+Amtliche Bekanntmachung
+
 Der Einbürgerungsrat veröffentlicht seinen Beschluss über die Erteilung des
-Gemeinde- und Ortsbürgerrechts im amtlichen Publikationsorgan der
-politischen Gemeinde.
-2 Er gibt über die gesuchstellende und über die in die Einbürgerung
-einbezogenen Personen bekannt:
+Gemeinde- und Ortsbürgerrechts im amtlichen Publikationsorgan der politischen
+Gemeinde.
+1
+
+Er gibt über die gesuchstellende und über die in die Einbürgerung einbezogenen
+Personen bekannt:
 a) Familien- und Vorname;
 b) Geburtsdatum;
 c) Staatsangehörigkeit;
 d) Wohnadresse.
-3
+2
+
 Der Einbürgerungsrat:
-1. informiert, dass in das Auflagedossier Einsicht genommen und gegen den
-Einbürgerungsbeschluss schriftlich und begründet Einsprache erhoben
-werden kann;
+1. informiert, dass in das Auflagedossier Einsicht genommen und gegen den Einbürgerungsbeschluss schriftlich und begründet Einsprache erhoben werden
+kann;
 2. teilt Ort und Dauer der Auflage sowie Einsprachefrist mit.
+3
+
 c) Einsprache
+Art. 24
+
+(2.3.3.)
 
 Grundsatz
-Art. 24.
-1
+
 Wer in der politischen Gemeinde, um deren Bürgerrecht nachgesucht wird,
-stimmberechtigt ist, kann gegen den Einbürgerungsbeschluss des
-Einbürgerungsrates schriftlich und begründet Einsprache erheben.
+stimmberechtigt ist, kann gegen den Einbürgerungsbeschluss des Einbürgerungsrates schriftlich und begründet Einsprache erheben.
+1
+
 2
-Die Einsprache ist innert der Auflagefrist beim Einbürgerungsrat
-einzureichen.
-3 Die Bürgerversammlung oder das Gemeindeparlament der politischen
-Gemeinde beschliesst über die Erteilung des Gemeinde- und
-Ortsbürgerrechts, wenn gegen den Beschluss des Einbürgerungsrates, das
-Gemeinde- und Ortsbürgerrecht zu erteilen, gültig Einsprache erhoben wurde.
+
+Die Einsprache ist innert der Auflagefrist beim Einbürgerungsrat einzureichen.
+
+Die Bürgerversammlung oder das Gemeindeparlament der politischen Gemeinde
+beschliesst über die Erteilung des Gemeinde- und Ortsbürgerrechts, wenn gegen
+den Beschluss des Einbürgerungsrates, das Gemeinde- und Ortsbürgerrecht zu erteilen, gültig Einsprache erhoben wurde.
+3
+
+Art. 25
+
 Gültigkeit
 a) Voraussetzungen
-Art. 25.
-1
+
 Die Einsprache ist gültig:
-a) wenn sie innert der Auflagefrist eingereicht wurde und hinreichend
-begründet ist;
-b) soweit sie keine Ausführungen enthält, die gegen das Verbot der
-Diskriminierung verstossen.
-b) Begründung
-Art. 26.
+a) wenn sie innert der Auflagefrist eingereicht wurde und hinreichend begründet
+ist;
+b) soweit sie keine Ausführungen enthält, die gegen das Verbot der Diskriminierung verstossen.
 1
-Die Einsprache gilt als hinreichend begründet, wenn bezogen auf den
-Beschluss des Einbürgerungsrates dargelegt wird, dass:
+
+7
+
+121.1
+Art. 26
+
+b) Begründung
+
+Die Einsprache gilt als hinreichend begründet, wenn bezogen auf den Beschluss
+des Einbürgerungsrates dargelegt wird, dass:
 a) Angaben in den Unterlagen des Auflagedossiers:
 1. unvollständig oder unrichtig sind;
-2. wegen neu eingetretener Tatsachen, die mit der gesuchstellenden Person in
-Zusammenhang stehen, zu ergänzen sind;
+2. wegen neu eingetretener Tatsachen, die mit der gesuchstellenden Person
+in Zusammenhang stehen, zu ergänzen sind;
+b) die Feststellung des Einbürgerungsrates, dass die Voraussetzungen an die Eignung erfüllt sind, unzutreffend ist.
+1
 
-b) die Feststellung des Einbürgerungsrates, dass die Voraussetzungen an die Eignung
-erfüllt sind, unzutreffend ist.
+Art. 27
 
 Einspracheentscheid
-Art. 27.
+
 1
+
 Der Einbürgerungsrat entscheidet über die Gültigkeit der Einsprache.
+
 2
+
 Der Einspracheentscheid ist kostenlos.
+
+Art. 28
+
 Verfahren
 a) bei ungültiger Einsprache
-Art. 28.
+
+Ist die Einsprache ungültig, teilt der Einbürgerungsrat den Entscheid der Einsprecherin oder dem Einsprecher durch Verfügung mit.
 1
-Ist die Einsprache ungültig, teilt der Einbürgerungsrat den Entscheid der
-Einsprecherin oder dem Einsprecher durch Verfügung mit.
-2 Die Verfügung kann nach den Bestimmungen des Gesetzes über die
-Verwaltungsrechtspflege vom 16. Mai 19658 mit Rekurs beim zuständigen
-Departement angefochten werden.
+
+Die Verfügung kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 19658 mit Rekurs beim zuständigen Departement
+angefochten werden.
+2
+
+Art. 29
+
 b) bei gültiger Einsprache
 1. Rechtliches Gehör
-Art. 29.
+
+Ist die Einsprache gültig, gibt der Einbürgerungsrat der gesuchstellenden Person
+Gelegenheit zur Stellungnahme.
 1
-Ist die Einsprache gültig, gibt der Einbürgerungsrat der gesuchstellenden
-Person Gelegenheit zur Stellungnahme.
+
+Art. 30
+
 2. Beurteilung des Einbürgerungsgesuchs
-Art. 30.
-1 Der Einbürgerungsrat beurteilt das Einbürgerungsgesuch unter Einbezug
-von Einsprache und Stellungnahme.
-2
-Er informiert gesuchstellende Person sowie Einsprecherin oder Einsprecher
-über das Ergebnis.
-3
-Er gibt der gesuchstellenden Person Gelegenheit zum Rückzug des
-Einbürgerungsgesuchs, wenn er beabsichtigt, der Bürgerversammlung oder
-dem Gemeindeparlament Ablehnung der Einbürgerung zu beantragen.
-c) Rückzug der Einsprache
-Art. 31.
+
+Der Einbürgerungsrat beurteilt das Einbürgerungsgesuch unter Einbezug von
+Einsprache und Stellungnahme.
 1
-Die Einsprecherin oder der Einsprecher kann die Einsprache innert vierzehn
-Tagen nach erfolgter Information über das Ergebnis der Beurteilung des
-Einbürgerungsgesuchs zurückziehen.
+
+Er informiert gesuchstellende Person sowie Einsprecherin oder Einsprecher über
+das Ergebnis.
+2
+
+Er gibt der gesuchstellenden Person Gelegenheit zum Rückzug des Einbürgerungsgesuchs, wenn er beabsichtigt, der Bürgerversammlung oder dem Gemeindeparlament Ablehnung der Einbürgerung zu beantragen.
+3
+
+8
+
+8
+
+sGS 951.1.
+
+121.1
+Art. 31
+
+c) Rückzug der Einsprache
+
+Die Einsprecherin oder der Einsprecher kann die Einsprache innert vierzehn Tagen nach erfolgter Information über das Ergebnis der Beurteilung des Einbürgerungsgesuchs zurückziehen.
+1
+
+Art. 32
+
 Behandlung in Bürgerversammlung oder Gemeindeparlament
 a) Gutachten und Antrag
-Art. 32.
-1 Das Gutachten des Einbürgerungsrates enthält:
-a) Name und Vorname sowie Geburtsdatum und Geburtsort der gesuchstellenden
-Person und der in die Einbürgerung einbezogenen Personen;
+
+Das Gutachten des Einbürgerungsrates enthält:
+a) Name und Vorname sowie Geburtsdatum und Geburtsort der gesuchstellenden Person und der in die Einbürgerung einbezogenen Personen;
 b) Ausführungen zu Zivilstand und familiären Verhältnissen;
 c) Staatsangehörigkeit;
 d) Wohnadresse;
@@ -349,297 +510,483 @@ f) zusammenfassende Wiedergabe:
 1. der in der Einsprache enthaltenen Begründung;
 2. der Stellungnahme der gesuchstellenden Person;
 g) die Beurteilung von Einsprache und Stellungnahme durch den Einbürgerungsrat.
+1
+
+Der Einbürgerungsrat kann im Gutachten Ausführungen zu besuchten Schulen
+und absolvierten Ausbildungen sowie zur Berufstätigkeit und zum beruflichen
+Lebenslauf machen oder der Bürgerversammlung oder dem Gemeindeparlament
+darüber Auskunft erteilen.
 2
 
-Der Einbürgerungsrat kann im Gutachten Ausführungen zu besuchten
-Schulen und absolvierten Ausbildungen sowie zur Berufstätigkeit und zum
-beruflichen Lebenslauf machen oder der Bürgerversammlung oder dem
-Gemeindeparlament darüber Auskunft erteilen.
+Der Einbürgerungsrat beantragt Zustimmung oder Ablehnung zum Einbürgerungsgesuch.
 3
-Der Einbürgerungsrat beantragt Zustimmung oder Ablehnung zum
-Einbürgerungsgesuch.
 
-b) Beschlussfassung
-Art. 33.
-1 Die Stimmberechtigten oder die Mitglieder des Gemeindeparlamentes
-können sich zum Einbürgerungsgesuch äussern.
+Art. 33
+
+Beschlussfassung
+
+Die Stimmberechtigten oder die Mitglieder des Gemeindeparlamentes können
+sich zum Einbürgerungsgesuch äussern.
+1
+
 2
+
 Sie stimmen über den Antrag des Einbürgerungsrates ab.
+
+Anträge auf Nichteintreten, Rückweisung oder Verschiebung sowie Änderungsanträge sind nicht zulässig.
 3
-Anträge auf Nichteintreten, Rückweisung oder Verschiebung sowie
-Änderungsanträge sind nicht zulässig.
+
 d) Rechtsschutz
+Art. 34
+
+(2.3.4.)
 
 Grundsatz und Verfahren
 
-Art. 34.
+Der Einbürgerungsrat eröffnet der gesuchstellenden Person den Einbürgerungsbeschluss.
 1
-Der Einbürgerungsrat eröffnet der gesuchstellenden Person den
-Einbürgerungsbeschluss.
-2
-Die gesuchstellende Person kann den Einbürgerungsbeschluss innert
-vierzehn Tagen seit Eröffnung mit Rekurs beim zuständigen Departement
-anfechten. Das Verfahren richtet sich sachgemäss nach den Bestimmungen
-des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965 9. Als
-Rekursgründe können geltend gemacht werden:
+
+9
+
+121.1
+Die gesuchstellende Person kann den Einbürgerungsbeschluss innert vierzehn
+Tagen seit Eröffnung mit Rekurs beim zuständigen Departement anfechten. Das
+Verfahren richtet sich sachgemäss nach den Bestimmungen des Gesetzes über die
+Verwaltungsrechtspflege vom 16. Mai 19659. Als Rekursgründe können geltend gemacht werden:
 a) unrichtige oder unvollständige Feststellung des Sachverhalts;
 b) Rechtswidrigkeit.
+2
+
+Das zuständige Departement weist die Sache zur Durchführung des Auflage- und
+Einspracheverfahrens nach diesem Erlass an den Einbürgerungsrat zurück, wenn
+es in Gutheissung des Rekurses einem vom Einbürgerungsrat abgelehnten und
+nicht dem Einspracheverfahren unterstellten Einbürgerungsgesuch zustimmt.
 3
-Das zuständige Departement weist die Sache zur Durchführung des
-Auflage- und Einspracheverfahrens nach diesem Erlass an den
-Einbürgerungsrat zurück, wenn es in Gutheissung des Rekurses einem vom
-Einbürgerungsrat abgelehnten und nicht dem Einspracheverfahren
-unterstellten Einbürgerungsgesuch zustimmt.
+
 e) Weiterleitung an den Kanton
+Art. 35
+
+(2.3.5.)
 
 Überweisung
-Art. 35.
-1 Der Einbürgerungsrat oder die von diesem bezeichnete Stelle leitet das
-Gesuch mit den erforderlichen Unterlagen um Erteilung des
-Kantonsbürgerrechts dem zuständigen Departement weiter, nachdem das
-Gemeindebürgerrecht erteilt worden ist.
+
+Der Einbürgerungsrat oder die von diesem bezeichnete Stelle leitet das Gesuch
+mit den erforderlichen Unterlagen um Erteilung des Kantonsbürgerrechts dem zuständigen Departement weiter, nachdem das Gemeindebürgerrecht erteilt worden
+ist.
+1
 
 III. Besondere Einbürgerung
 1. Voraussetzungen
-Schweizerinnen und Schweizer
-Art. 36.
-1
-Schweizerinnen und Schweizer werden nach Art. 105 der
-Kantonsverfassung vom 10. Juni 200110 eingebürgert.
-Ausländische und staatenlose Jugendliche
-Art. 37.
-1
-Ausländische und staatenlose Jugendliche, welche die Voraussetzungen für
-die Eignung nach Art. 12 bis 14 dieses Erlasses erfüllen, werden nach Art.
-106 Abs. 1 der Kantonsverfassung vom 10. Juni 2001 11 selbständig
-eingebürgert.
+Art. 36
 
+(3.)
+(3.1.)
+
+Schweizerinnen und Schweizer
+
+Schweizerinnen und Schweizer werden nach Art. 105 der Kantonsverfassung vom
+10. Juni 200110 eingebürgert.
+1
+
+Art. 37
+
+Ausländische und staatenlose Jugendliche
+
+Ausländische und staatenlose Jugendliche, welche die Voraussetzungen für die
+Eignung nach Art. 12 bis 14 dieses Erlasses erfüllen, werden nach Art. 106 Abs. 1
+der Kantonsverfassung vom 10. Juni 200111 selbständig eingebürgert.
+1
+
+9
+10
+11
+
+10
+
+sGS 951.1.
+sGS 111.1.
+sGS 111.1.
+
+121.1
 2. Verfahren
+Art. 38*
+
+(3.2.)
+
 Einbürgerungsgesuch
 a) Einreichung
-Art. 38.
-1
-Wer um Einbürgerung nachsucht, reicht das Gesuch dem Einbürgerungsrat
-oder der von ihm bezeichneten Stelle ein.
-2 Die gesetzliche Vertreterin oder der gesetzliche Vertreter reicht das Gesuch
-von Unmündigen oder Bevormundeten auf selbständige Einbürgerung ein.
-Die Mitwirkung der nach Vormundschaftsrecht zuständigen Behörden bleibt
-vorbehalten.
-b) Unterlagen
-Art. 39.
-1
-Das Einbürgerungsgesuch enthält die vom Einbürgerungsrat verlangten
-Unterlagen.
-2 Die Regierung bezeichnet in der Verordnung die einzureichenden
-Unterlagen.
-c) Behandlung
-Art. 40.
-1
-Der Einbürgerungsrat stellt die für die Einbürgerung massgebenden
-Sachverhalte fest.
-2
-Er gibt der gesuchstellenden Person Gelegenheit zur Stellungnahme und
-zum Rückzug des Einbürgerungsgesuchs, wenn er beabsichtigt, die
-Einbürgerung abzulehnen.
-d) Gegenstandslosigkeit
-Art. 41.
-1 Der Einbürgerungsrat erklärt das Einbürgerungsgesuch einer oder eines
-ausländischen oder staatenlosen Jugendlichen als gegenstandslos, wenn sie
 
-oder er im Zeitpunkt der Beschlussfassung nicht mehr in der politischen
-Gemeinde wohnt.
+Wer um Einbürgerung nachsucht, reicht das Gesuch dem Einbürgerungsrat oder
+der von ihm bezeichneten Stelle ein.
+1
+
+Die gesetzliche Vertreterin oder der gesetzliche Vertreter reicht das Gesuch von
+Minderjährigen oder Personen unter umfassender Beistandschaft auf selbständige
+Einbürgerung ein.
+2
+
+Art. 39
+
+b) Unterlagen
+
+Das Einbürgerungsgesuch enthält die vom Einbürgerungsrat verlangten Unterlagen.
+1
+
+2
+
+Die Regierung bezeichnet in der Verordnung die einzureichenden Unterlagen.
+
+Art. 40
+
+c) Behandlung
+
+Der Einbürgerungsrat stellt die für die Einbürgerung massgebenden Sachverhalte
+fest.
+1
+
+Er gibt der gesuchstellenden Person Gelegenheit zur Stellungnahme und zum
+Rückzug des Einbürgerungsgesuchs, wenn er beabsichtigt, die Einbürgerung abzulehnen.
+2
+
+Art. 41
+
+d) Gegenstandslosigkeit
+
+Der Einbürgerungsrat erklärt das Einbürgerungsgesuch einer oder eines ausländischen oder staatenlosen Jugendlichen als gegenstandslos, wenn sie oder er im
+Zeitpunkt der Beschlussfassung nicht mehr in der politischen Gemeinde wohnt.
+1
+
+Art. 42
 
 Beschluss
-Art. 42.
-1 Der Einbürgerungsrat beschliesst über die Erteilung des Gemeinde- und
-Ortsbürgerrechts.
-2
-Der Einbürgerungsrat oder die von diesem bezeichnete Stelle leitet das
-Gesuch um Erteilung des Kantonsbürgerrechts dem zuständigen Departement
-weiter, nachdem das Gemeindebürgerrecht erteilt worden ist.
-Rechtsschutz
-Art. 43.
+
+Der Einbürgerungsrat beschliesst über die Erteilung des Gemeinde- und Ortsbürgerrechts.
 1
-Der Einbürgerungsbeschluss des Einbürgerungsrates kann nach den
-Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai
-196512 mit Rekurs beim zuständigen Departement angefochten werden.
+
+Der Einbürgerungsrat oder die von diesem bezeichnete Stelle leitet das Gesuch
+um Erteilung des Kantonsbürgerrechts dem zuständigen Departement weiter,
+nachdem das Gemeindebürgerrecht erteilt worden ist.
+2
+
+11
+
+121.1
+Art. 43
+
+Rechtsschutz
+
+Der Einbürgerungsbeschluss des Einbürgerungsrates kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196512 mit Rekurs
+beim zuständigen Departement angefochten werden.
+1
 
 IV. Rechtswirksamkeit von Einbürgerungsbeschlüssen
+Art. 44
+
+(4.)
+
 Einbürgerung von Nichtkantonsbürgerinnen und -bürgern
-Art. 44.
+
+Die Erteilung des Kantons- und Gemeindebürgerrechts an Nichtkantonsbürgerinnen und Nichtkantonsbürger wird mit dem Beschluss der Regierung rechtswirksam.
 1
-Die Erteilung des Kantons- und Gemeindebürgerrechts an
-Nichtkantonsbürgerinnen und Nichtkantonsbürger wird mit dem Beschluss
-der Regierung rechtswirksam.
+
+Der Beschluss über die Erteilung des Gemeindebürgerrechts an Ausländerinnen
+und Ausländer wird hinfällig, wenn das Kantonsbürgerrecht aus Gründen, die in
+der Verantwortung der um Einbürgerung ersuchenden Person liegen, nicht innert
+fünf Jahren erteilt wird.
 2
-Der Beschluss über die Erteilung des Gemeindebürgerrechts an
-Ausländerinnen und Ausländer wird hinfällig, wenn das Kantonsbürgerrecht
-aus Gründen, die in der Verantwortung der um Einbürgerung ersuchenden
-Person liegen, nicht innert fünf Jahren erteilt wird.
+
+Art. 45
+
 Einbürgerung von Kantonsbürgerinnen und Kantonsbürgern
-Art. 45.
+
+Die Erteilung eines weiteren Gemeindebürgerrechts an eine Kantonsbürgerin
+oder an einen Kantonsbürger wird mit dem Beschluss der politischen Gemeinde
+rechtswirksam.
 1
-Die Erteilung eines weiteren Gemeindebürgerrechts an eine
-Kantonsbürgerin oder an einen Kantonsbürger wird mit dem Beschluss der
-politischen Gemeinde rechtswirksam.
 
 V. Entlassung aus dem Kantons- und Gemeindebürgerrecht
 1. auf Begehren
-Mündige
-Art. 46.
-1 Wer unter Beibehaltung eines anderen Kantonsbürgerrechts auf das
-st.gallische Kantons- und Gemeindebürgerrecht verzichten will, ersucht das
-zuständige Departement schriftlich um Entlassung.
-2
-Wer unter Beibehaltung eines anderen Gemeindebürgerrechts auf ein
-st.gallisches Gemeindebürgerrecht verzichten will, ersucht den
-Einbürgerungsrat schriftlich um Entlassung.
-3
-Das zuständige Departement oder der Einbürgerungsrat spricht die
-Entlassung aus.
-Unmündige
-Art. 47.
+Art. 46*
+
+(5.)
+(5.1.)
+
+Erwachsene
+
+Wer unter Beibehaltung eines anderen Kantonsbürgerrechts auf das st.gallische
+Kantons- und Gemeindebürgerrecht verzichten will, ersucht das zuständige Departement schriftlich um Entlassung.
 1
-In die Entlassung aus dem Kantons- und Gemeindebürgerrecht werden
-Unmündige, die unter elterlicher Sorge der verzichtenden Person stehen,
-einbezogen. Der Einbezug von Unmündigen, die das 16. Altersjahr vollendet
-haben, setzt ihr schriftliches Einverständnis voraus.
+
+Wer unter Beibehaltung eines anderen Gemeindebürgerrechts auf ein st.gallisches
+Gemeindebürgerrecht verzichten will, ersucht den Einbürgerungsrat schriftlich um
+Entlassung.
 2
-Unmündige, die unter elterlicher Sorge beider Elternteile stehen, behalten
-das Kantons- und Gemeindebürgerrecht, solange ein Elternteil dieses besitzt.
-3 Unmündige können selbständig aus dem Kantons- und
-Gemeindebürgerrecht entlassen werden, wenn die gesetzliche Vertreterin oder
-der gesetzliche Vertreter zustimmt.
-Bevormundete
-Art. 48.
-1 Bevormundete können mit Zustimmung des Vormundes sowie unter
-Mitwirkung der nach Vormundschaftsrecht zuständigen Behörden aus dem
-Kantons- und Gemeindebürgerrecht entlassen werden.
+
+Das zuständige Departement oder der Einbürgerungsrat spricht die Entlassung
+aus.
+3
+
+12
+
+12
+
+sGS 951.1.
+
+121.1
+Art. 47*
+
+Minderjährige
+
+In die Entlassung aus dem Kantons- und Gemeindebürgerrecht werden Minderjährige, die unter elterlicher Sorge der verzichtenden Person stehen, einbezogen.
+Der Einbezug von Minderjährigen, die das 16. Altersjahr vollendet haben, setzt ihr
+schriftliches Einverständnis voraus.
+1
+
+Minderjährige, die unter elterlicher Sorge beider Elternteile stehen, behalten das
+Kantons- und Gemeindebürgerrecht, solange ein Elternteil dieses besitzt.
+2
+
+Minderjährige können selbständig aus dem Kantons- und Gemeindebürgerrecht
+entlassen werden, wenn die gesetzliche Vertreterin oder der gesetzliche Vertreter
+zustimmt.
+3
+
+Art. 48*
+
+Volljährige Personen unter umfassender Beistandschaft
+
+Volljährige Personen unter umfassender Beistandschaft können mit Zustimmung
+des Beistandes aus dem Kantons- und Gemeindebürgerrecht entlassen werden.
+1
 
 2. von Amtes wegen
+Art. 49
+
+(5.2.)
+
 Verlust des Schweizer Bürgerrechts
 
-Art. 49.
-1 Das zuständige Departement spricht die mit dem Verlust des Schweizer
-Bürgerrechts verbundene Entlassung aus dem Kantons- und
-Gemeindebürgerrecht aus.
+Das zuständige Departement spricht die mit dem Verlust des Schweizer Bürgerrechts verbundene Entlassung aus dem Kantons- und Gemeindebürgerrecht aus.
+1
+
+Art. 50
+
 Nichtigerklärung
-Art. 50.
-1 Das zuständige Departement erklärt eine Einbürgerung als nichtig, wenn sie
-durch falsche Angaben oder Verheimlichung erheblicher Tatsachen
-erschlichen wurde.
+
+Das zuständige Departement erklärt eine Einbürgerung als nichtig, wenn sie
+durch falsche Angaben oder Verheimlichung erheblicher Tatsachen erschlichen
+wurde.
+1
 
 VI. Feststellung des Kantons- und Gemeindebürgerrechts
+Art. 51
+
+(6.)
+
 Entscheid
-Art. 51.
-1 Das zuständige Departement:
-a) entscheidet im Zweifels- oder Streitfall über den Bestand des Kantonsoder eines Gemeindebürgerrechts;
-b) bestimmt das Gemeindebürgerrecht einer Ausländerin oder eines
-Ausländers, die oder der von den Behörden irrtümlich als Schweizer
-Bürgerin oder Schweizer Bürger behandelt worden ist.
-Findelkind
-Art. 52.
+
+Das zuständige Departement:
+a) entscheidet im Zweifels- oder Streitfall über den Bestand des Kantons- oder
+eines Gemeindebürgerrechts;
+b) bestimmt das Gemeindebürgerrecht einer Ausländerin oder eines Ausländers,
+die oder der von den Behörden irrtümlich als Schweizer Bürgerin oder
+Schweizer Bürger behandelt worden ist.
 1
-Das auf dem Kantonsgebiet gefundene Kind unbekannter Abstammung
-erhält das Bürgerrecht der politischen Gemeinde, in der es gefunden wurde.
-2 Das zuständige Departement:
+
+13
+
+121.1
+Art. 52
+
+Findelkind
+
+Das auf dem Kantonsgebiet gefundene Kind unbekannter Abstammung erhält
+das Bürgerrecht der politischen Gemeinde, in der es gefunden wurde.
+1
+
+Das zuständige Departement:
 a) stellt das Gemeinde- und das Kantonsbürgerrecht fest;
 b) bezeichnet die Ortsgemeinde, deren Bürgerrecht das Kind erhält, wenn im
 Gebiet der politischen Gemeinde mehrere Ortsgemeinden bestehen.
+2
 
 VII. Mitwirkung im Bund
+Art. 53
+
+(7.)
+
 Verfahren vor Bundesbehörden
-Art. 53.
-1 Das zuständige Departement vertritt den Kanton in den Verfahren bei den
-zuständigen Bundesbehörden. Der Einbürgerungsrat trifft die für die
-zuständigen Bundesbehörden erforderlichen Abklärungen für
-Einbürgerungsentscheide des Bundes.
-Beschwerdeverfahren
-Art. 54.
+
+Das zuständige Departement vertritt den Kanton in den Verfahren bei den zuständigen Bundesbehörden. Der Einbürgerungsrat trifft die für die zuständigen
+Bundesbehörden erforderlichen Abklärungen für Einbürgerungsentscheide des
+Bundes.
 1
-Das zuständige Departement erhebt im Namen des Kantons Beschwerde
-gegen Entscheide des zuständigen eidgenössischen Departementes in
-Bürgerrechtsangelegenheiten.
+
+Art. 54
+
+Beschwerdeverfahren
+
+Das zuständige Departement erhebt im Namen des Kantons Beschwerde gegen
+Entscheide des zuständigen eidgenössischen Departementes in Bürgerrechtsangelegenheiten.
+1
 
 VIII. Schlussbestimmungen
-Änderung geltenden Rechts
-Art. 55.
-Das Gemeindegesetz vom 21. April 2009 13 wird wie folgt geändert:
-Abstimmungsbeschwerde
-a) wegen Rechtswidrigkeit
+Art. 55
 
-Art. 163.14
-1 Beschlüsse der Bürgerschaft, ausgenommen Beschlüsse über
-Einbürgerungsgesuche, sowie referendumspflichtige Beschlüsse
-können von Stimmberechtigten und von anderen Personen, die
-an der Änderung oder Aufhebung des Beschlusses ein eigenes
-schutzwürdiges Interesse dartun, wegen Rechtswidrigkeit mit
-Abstimmungsbeschwerde beim zuständigen Departement
-angefochten werden.
-2
-Die Beschwerde ist innert vierzehn Tagen seit Annahme des
-angefochtenen Beschlusses oder seit unbenutztem Ablauf der
-Referendumsfrist einzureichen.
-3
-Das zuständige Departement kann:
-a)den Beschluss der Bürgerschaft oder den
-referendumspflichtigen Beschluss aufheben;
+13
 
-b)angemessene Massnahmen treffen. Art. 159 dieses Erlasses
-wird sachgemäss angewendet.
+Art. 56
 
 Aufhebung bisherigen Rechts
-Art. 56.
-1 Das Bürgerrechtsgesetz vom 5. Dezember 1955 15 wird aufgehoben.
-Übergangsbestimmung
-Art. 57.
-1
-Für Einbürgerungsgesuche, die bei Vollzugsbeginn dieses Erlasses beim
-Einbürgerungsrat hängig sind, werden angewendet:
-a) für die Voraussetzungen zur Erteilung des Kantons- und
-Gemeindebürgerrechts die Bestimmungen des Bürgerrechtsgesetzes vom
-5. Dezember 195516 und des Einbürgerungsreglementes der politischen
-Gemeinde;
-b) für das Verfahren die Bestimmungen dieses Erlasses.
-Vollzugsbeginn
-Art. 58.
-1
-Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
-Der Präsident des Kantonsrates:
-Walter Locher
-Der Staatssekretär:
-Canisius Braun
-Die Regierung des Kantons St.Gallen
-erklärt:17
-Das Gesetz über das St.Galler Bürgerrecht wurde am 3. August 2010
-rechtsgültig, nachdem innerhalb der Referendumsfrist vom 21. Juni bis
-2. August 2010 kein Begehren um Anordnung einer Volksabstimmung
-gestellt worden ist.18
-Der Erlass wird ab 1. Januar 2011 angewendet.
-St.Gallen, 10. August 2010
-Der Präsident der Regierung:
-Willi Haag
-Der Staatssekretär:
-Canisius Braun
 
-1 Vom Kantonsrat erlassen am 8. Juni 2010; nach unbenützter
-Referendumsfrist rechtsgültig geworden am 3. August 2010; in Vollzug ab
-1. Januar 2011.
-2 ABl 2010, 11 ff.
-3 sGS 111.1.
-4 sGS 111.1.
-5 sGS 111.1.
-6 Art. 34 des Bundesgesetzes über die Ausländerinnen und Ausländer, SR
-142.20.
-7 SR 272.
-8 sGS 951.1.
-9 sGS 951.1.
-10 sGS 111.1.
-11 sGS 111.1.
-12 sGS 951.1.
-13 sGS 151.2.
-14 Geändert durch BRG, sGS 121.1.
-15 nGS 27-76 (sGS 121.1).
-16 nGS 27-76 (sGS 121.1).
-17 Siehe ABl 2010, 2635
-18 Referendumsvorlage siehe ABl 2010, 1916 f.
+1
+
+(8.)
+
+Das Bürgerrechtsgesetz vom 5. Dezember 195514 wird aufgehoben.
+
+Art. 57
+
+Übergangsbestimmung
+
+Für Einbürgerungsgesuche, die bei Vollzugsbeginn dieses Erlasses beim Einbürgerungsrat hängig sind, werden angewendet:
+a) für die Voraussetzungen zur Erteilung des Kantons- und Gemeindebürgerrechts die Bestimmungen des Bürgerrechtsgesetzes vom 5. Dezember 195515
+und des Einbürgerungsreglementes der politischen Gemeinde;
+1
+
+13
+14
+15
+
+14
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 27–76 (sGS 121.1).
+nGS 27–76 (sGS 121.1).
+
+121.1
+b) für das Verfahren die Bestimmungen dieses Erlasses.
+Art. 58
+1
+
+Vollzugsbeginn
+
+Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
+
+15
+
+121.1
+
+* Änderungstabelle - Nach Bestimmung
+Bestimmung
+Erlass
+Art. 8
+Art. 11
+Art. 13
+Art. 15
+Art. 38
+Art. 46
+Art. 47
+Art. 48
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+27–76
+47–149
+47–149
+47–149
+47–149
+47–149
+47–149
+47–149
+47–149
+
+Erlassdatum
+03.08.2010
+24.04.2012
+24.04.2012
+24.04.2012
+24.04.2012
+24.04.2012
+24.04.2012
+24.04.2012
+24.04.2012
+
+Vollzugsbeginn
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+27–76
+47–149
+47–149
+47–149
+47–149
+47–149
+47–149
+47–149
+47–149
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum
+03.08.2010
+24.04.2012
+24.04.2012
+24.04.2012
+24.04.2012
+24.04.2012
+24.04.2012
+24.04.2012
+24.04.2012
+
+16
+
+Vollzugsbeginn
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Bestimmung
+Erlass
+Art. 8
+Art. 11
+Art. 13
+Art. 15
+Art. 38
+Art. 46
+Art. 47
+Art. 48
