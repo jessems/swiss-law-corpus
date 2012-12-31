@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.221"
 title: "Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für Kinder"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/121769/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/121772/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21996"
 format: "pdf"
 ---
@@ -22,22 +22,21 @@ enfants [RSB 213.22],
 sur proposition de la Direction de la justice,
 arrête:
 I. Aide au recouvrement
-Article premier
+Art. 1
 Droit aux contributions d'entretien
 a De l'enfant
-1 Lorsque le père ou la mère néglige son obligation d'entretien envers l'enfant mineur et l'enfant majeur
+1 La demande d'aide au recouvrement des contributions d'entretien dues à un enfant mineur ou à un
 
-qui n'a pas encore, dans les délais normaux, terminé sa formation, l'autorité tutélaire du domicile civil de
-l'enfant aide gratuitement celui qui le demande à obtenir le paiement des contributions d'entretien.
-2 La demande doit être déposée par écrit; les demandes présentées oralement doivent être enregistrées
-
-par écrit et signées.
+enfant majeur en cours de formation doit être déposée par écrit auprès de l'autorité communale
+compétente du domicile de l'ayant droit; les demandes présentées oralement doivent être enregistrées par
+écrit et signées. [Teneur du 24. 10. 2012]
+2 ... [Abrogé le 24. 10. 2012]
 3 La demande doit être accompagnée de tous les documents prouvant le droit de l'enfant aux
 
 contributions d'entretien, d'une procuration pour le recouvrement ainsi que du décompte des contributions
 d'entretien échues.
 Art. 2
-b Du père ou de la mère ayant la garde de l'enfant
+b Du père ou de la mère ayant la garde de l'enfant ou de la personne divorcée [Teneur du 24. 10. 2012]
 1 Le père ou la mère qui a la garde de l'enfant peut, en même temps qu'il dépose une demande d'aide au
 
 recouvrement pour les contributions d'entretien dues à son enfant, demander une aide au recouvrement
@@ -50,112 +49,92 @@ décompte des contributions d'entretien échues.
 3 En cas de nécessité, le père ou la mère qui a la garde de l'enfant devra présenter sa déclaration
 
 d'impôts.
+4 Les alinéas 2 et 3 s'appliquent également aux demandes d'aide au recouvrement des contributions
+
+d'entretien dues après le divorce au sens de l'article 131, alinéa 1 CCS. [Introduit le 24. 10. 2012]
 Art. 3
 Délégation de l'aide au recouvrement
-1 Le Conseil communal peut déléguer l'aide au recouvrement à une autre autorité, à un service social
+1 Le conseil communal peut déléguer l'aide au recouvrement à un service social régional, à une autre
 
-régional ou à une institution d'utilité publique. Cette délégation doit faire l'objet d'une décision motivée; elle
-ne prend effet qu'une fois entérinée par l'Office cantonal des mineurs.
-2 Le Conseil communal ne peut confier l'aide au recouvrement à un service social régional ou à une
+autorité appropriée ou à un service d'utilité publique. Cette délégation doit faire l'objet d'une décision
+motivée; elle ne prend effet qu'une fois entérinée par l'Office des mineurs (OM). [Teneur du 24. 10. 2012]
+2 La délégation n'est possible que si l'exécution en bonne et due forme des tâches administratives est
 
-institution d'utilité publique que si l'organisme en question est en mesure d'exécuter convenablement
-toutes les démarches administratives qu'implique cette tâche. Le service social régional ou l'institution
-d'utilité publique désigné doit être situé dans la région de domicile du requérant. Il doit accorder son aide
-gratuitement.
+garantie. Le service mandaté doit fournir l'aide au recouvrement gratuitement, sous réserve de l'article 1a,
+alinéa 4 de la loi, et être situé dans la région de domicile du requérant. [Teneur du 24. 10. 2012]
 3 La commune de domicile de l'ayant droit rembourse chaque trimestre les frais de recouvrement
 
 engagés par le service social régional ou l'institution d'utilité publique, pour autant que le paiement n'ait pu
 être obtenu du débiteur.
-4 Les communes peuvent conclure avec le service social régional ou l'institution d'utilité publique un
+4 Les communes peuvent conclure avec le service mandaté un accord financier relatif à la prise en charge
 
-accord financier relatif à la prise en charge de l'aide au recouvrement et leur avancer les fonds
-nécessaires pour couvrir les frais courants. Ces accords ne sont valables que s'ils sont entérinés par
-l'Office cantonal des mineurs. Les frais couverts par ces accords ne sont pas compris dans le système de
-répartition des charges prévu par la loi sur les œuvres sociales [Abrogée par L du 11. 6. 2001 sur l'aide
-sociale (LASoc); RSB 860.1].
-Art. 4
+de l'aide au recouvrement et lui avancer les fonds nécessaires pour couvrir les frais courants. Un tel
+accord n'est valable que s'il est entériné par l'OM. [Teneur du 24. 10. 2012]
+Art. 4 [Teneur du 24. 10. 2012]
 Réserve
-L'aide au recouvrement est accordée par l'autorité des œuvres sociales lorsque l'ayant droit bénéficie du
-soutien financier d'un service public des œuvres sociales ou qu'il remplit les conditions pour l'obtention
-d'un tel soutien, mais qu'une décision à ce sujet n'a pas encore été prise.
+L'aide au recouvrement est accordée par le service social lorsque l'ayant droit bénéficie d'un soutien au
+sens de la législation sur l'aide sociale ou qu'il remplit les conditions pour l'obtention d'un tel soutien, mais
+qu'une décision à ce sujet n'a pas encore été rendue.
 II. Avances de contributions d'entretien
-Art. 5
+Art. 5 [Teneur du 24. 10. 2012]
 Principe
-1 L'enfant mineur ainsi que l'enfant majeur qui n'a pas encore, dans les délais normaux, terminé sa
-
-formation, ont droit à une avance pour les contributions d'entretien courantes dues par les parents.
-2 La demande d'avance peut être déposée en même temps que la demande d'aide au recouvrement. Elle
-
-doit être accompagnée des documents cités à l'article premier, 3e alinéa, de l'ordonnance, notamment des
-conventions ou décisions judiciaires fixant le montant des contributions d'entretien ainsi que d'une
-déclaration de cession de la créance et d'une déclaration par laquelle l'ayant droit accepte que les
-avances fournies soient compensées par le versement des contributions d'entretien.
+La demande d'avance des contributions d'entretien dues à un enfant peut être déposée en même temps
+que la demande d'aide au recouvrement. Elle doit être accompagnée des documents cités à l'article 1,
+alinéa 2, notamment des conventions ou décisions judiciaires fixant le montant des contributions
+d'entretien ainsi que d'une déclaration de cession de la créance et d'une déclaration par laquelle l'ayant
+droit accepte que les avances fournies soient compensées par le versement des contributions d'entretien.
 Art. 6
-Débiteur sans domicile connu
-Filiation non établie
-1 Des avances sont également accordées lorsque le montant de la contribution d'entretien n'a pas encore
-
-été fixé par voie judiciaire ou conventionnelle et lorsque le débiteur de l'obligation d'entretien est absent et
-sans domicile connu depuis trois mois au moins, ou que la filiation n'a pas pu être établie, le rejet de
-l'action en paternité ayant acquis force de chose jugée.
-2 Le débiteur de l'obligation d'entretien est considéré comme absent et sans domicile connu lorsque ni
-
-l'enfant bénéficiaire des contributions d'entretien, ni le père ou la mère qui en a la garde, ni l'office
-compétent pour l'aide au recouvrement et le versement d'avances ne connaissent son adresse et que
-toutes les recherches qui ont pu être effectuées compte tenu des circonstances sont restées vaines.
+... [Abrogé le 24. 10. 2012]
 Art. 7
-Aide transitoire
-Des aides transitoires au sens de l'article 3, 3e alinéa, de la loi [RSB 213.22] ne peuvent être accordées
-qu'après qu'une demande en paiement provisoire au sens des articles 281 ou 283 CCS [RS 210] a été
-rejetée par décision judiciaire ayant acquis force de chose jugée. Le droit à l'aide transitoire existe
-indépendamment d'une éventuelle consignation au sens des articles 281 ou 282 CCS [RS 210].
-Art. 8
+... [Abrogé le 24. 10. 2012]
+Art. 8 [Teneur du 24. 10. 2012]
 Compétence
-1 L'autorité tutélaire du domicile de l'enfant bénéficiaire est compétente pour fixer et verser le montant des
+1 La commune de domicile de l'enfant ayant droit désigne l'autorité ou le service dont relèvent la fixation
 
-avances. D'autres tâches, telles que consultations, examens des cas, présentation des demandes avec
-proposition à l'autorité tutélaire peuvent, dans les conditions prévues à l'article 3 de l'ordonnance et en
-respectant la même procédure, être déléguées à une autre autorité, à un service social régional ou à une
-institution d'utilité publique.
-2 Dans l'exercice de ses responsabilités, l'autorité tutélaire a un droit de regard sur la comptabilité du
+et le versement du montant des avances.
+2 La délégation de l'avance des contributions à un service social régional, à une autre autorité appropriée
 
-service régional ou de l'institution d'utilité publique auquel a été déléguée l'aide au recouvrement. Elle a
-également un droit de regard étendu sur les dossiers. Les services chargés de l'aide au recouvrement sont
-tenus de rédiger un rapport annuel ainsi que de conserver correctement les dossiers.
-Art. 9
-Propositions
+ou à un service d'utilité publique est soumise aux conditions et aux exigences formelles énoncées à
+l'article 3.
+3 Dans l'exercice de ses responsabilités, la commune a un droit de regard sur la comptabilité du service
 
-Une proposition de versement d'avances doit être présentée à l'autorité tutélaire dûment motivée et
-accompagnée des indications et documents nécessaires.
+mandaté ainsi qu'un droit de regard étendu sur les dossiers. Le service mandaté est tenu de rédiger un
+rapport annuel ainsi que de conserver les dossiers en bonne et due forme.
+Art. 9 [Teneur du 24. 10. 2012]
+Proposition [Teneur du 24. 10. 2012]
+Une proposition de versement d'avances dûment motivée et accompagnée des indications et documents
+nécessaires doit être présentée à l'autorité de protection de l'enfant et de l'adulte.
 Art. 10
 Examen
-1 L'autorité tutélaire examine la proposition qui lui est soumise ainsi que les pièces à l'appui; elle doit, si
+1 L'autorité communale compétente [Teneur du 24. 10. 2012] examine la proposition qui lui est soumise
 
-nécessaire, procéder à une enquête complémentaire. Elle n'est pas tenue de suivre la proposition du
-service qui a préparé le dossier.
+ainsi que les pièces à l'appui; elle doit, si nécessaire, procéder à une enquête complémentaire. Elle n'est
+pas tenue de suivre la proposition du service qui a préparé le dossier.
 2 Le débiteur des contributions d'entretien doit, si possible, être entendu et rendu attentif à l'obligation de
 
 rembourser les avances.
-3 L'autorité tutélaire doit prendre sa décision rapidement.
+3 L'autorité communale compétente [Teneur du 24. 10. 2012] doit prendre sa décision rapidement.
 4 Le versement d'avances ne peut être effectué qu'une fois cette décision prise, avec effet rétroactif à la
 
 date du dépôt de la demande.
-Art. 11
+Art. 11 [Teneur du 24. 10. 2012]
 Changement de la situation
-Si la situation change, l'octroi d'avances et d'aides transitoires doit faire l'objet d'un nouvel examen. Il faut
-notamment établir si l'ayant droit réunit toujours les conditions requises pour l'octroi d'avances. L'autorité
-communale compétente doit, en outre, procéder d'office, tous les deux ans, à un examen de tous les cas
-de versements d'avances.
-Art. 12
+Si la situation change, l'octroi d'avances doit faire l'objet d'un nouvel examen. Il faut notamment établir si
+l'ayant droit réunit toujours les conditions requises. L'autorité communale compétente doit en outre
+
+procéder d'office, chaque année, à un examen de tous les cas de versement d'avances.
+Art. 12 [Teneur du 24. 10. 2012]
 Contributions d'entretien fixées par voie conventionnelle
-1 Les contributions d'entretien pour un enfant mineur, fixées par voie conventionnelle, ne peuvent servir à
+1 Les contributions d'entretien pour un enfant mineur fixées par voie conventionnelle ne peuvent servir à
 
-fonder le versement d'avances que si elles ont été approuvées par l'autorité tutélaire conformément à
-l'article 287, 1er alinéa, CCS [RS 210].
-2 L'obligation d'entretien concernant un enfant majeur ou celle qui est fixée par une convention relative à
+fonder le versement d'avances que si elles ont été approuvées par l'autorité de protection de l'enfant et de
+l'adulte conformément à l'article 287, alinéa 1 CCS.
+2 Les conventions d'entretien passées entre un enfant majeur et ses parents ne peuvent servir à fonder le
 
-la suspension de la vie commune, non approuvée judiciairement, ne peut servir à fonder le versement
-d'avances que si elle a été approuvée par l'autorité tutélaire.
+versement d'avances que dans la mesure où elles ne sont pas abusives.
+3 L'obligation d'entretien fixée par une convention relative à la suspension de la vie commune ne peut
+
+servir à fonder le versement d'avances qui si elle a été approuvée judiciairement.
 Art. 13
 Montant des avances
 a Contributions fixées par voie conventionnelle
@@ -167,23 +146,9 @@ vieillesse et survivants [RS 831.10].
 
 obligation d'entretien au sens de l'article 276, 3e alinéa, CCS [RS 210].
 Art. 14
-b Autres cas de versement d'avances
-1 Les avances et les aides transitoires au sens de l'article 3, 2e et 3e alinéas, de la loi [RSB 213.22] ne
-
-peuvent dépasser le montant maximum de la rente d'orphelin simple selon la loi fédérale sur l'assurancevieillesse et survivants [RS 831.10].
-2 Lorsque le père ou la mère qui a la garde de l'enfant dispose de moyens financiers suffisants, en
-
-comptant les moyens financiers de l'enfant, aucune avance n'est versée.
-3 Les moyens financiers du père ou de la mère qui a la garde de l’enfant doivent être considérés comme
-
-suffisants lorsque le revenu imposable en vertu de la législation sur les impôts atteint le double de la limite
-supérieure prévue par l’article 10, alinéa 1, lettre a, chiffre 1 de la loi fédérale du 6 octobre 2006 sur les
-prestations complémentaires à l'assurance-vieillesse et survivants et à l’assurance-invalidité (LPC) [RS
-831.30]. Pour chaque autre enfant, le revenu calculé ci-dessus sera majoré du montant maximum prévu
-pour un orphelin par l’article 10, alinéa 1, lettre a, chiffre 3 LPC. [Teneur du 16. 9. 2009]
+... [Abrogé le 24. 10. 2012]
 Art. 15
 Allocations familiales [Teneur du 17. 9. 2008]
-
 Les allocations familiales [Teneur du 17. 9. 2008] ne peuvent faire l'objet d'avances.
 Art. 16
 Remboursement
@@ -211,6 +176,7 @@ III. Dispositions finales
 Art. 19
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 1981.
+
 Berne, 10 septembre 1980
 Au nom du Conseil-exécutif,
 le président: Favre
@@ -224,5 +190,7 @@ BL 1993/725; en vigueur dès le 1. 1. 1994
 17.9.2008 O
 ROB 08–107 (art. 20); O cantonale sur les allocations familiales (OCAFam); en vigueur dès le 1. 1. 2009
 16.9.2009 Oi
-ROB 09–108 (art. 35); O portant introduction de la loi fédérale sur les prestations complémentaires à l’AVS
-et à l’AI (Oi LPC); en vigueur dès le 1. 1. 2010
+ROB 09–108 (art. 35); O portant introduction de la loi fédérale sur les prestations complémentaires à l'AVS
+et à l'AI (Oi LPC); en vigueur dès le 1. 1. 2010
+24.10.2012 O
+ROB 12–97 (art. 15); O sur la protection de l'enfant et de l'adulte (OPEA); en vigueur dès le 1. 1. 2013
