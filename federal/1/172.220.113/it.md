@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/279"
 title: "Ordinanza del Consiglio dei PF del 15 marzo 2001 sul personale del settore dei politecnici federali (Ordinanza sul personale del settore dei PF, OPers PF)"
 short: "OPers PF"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-279-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-279-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dei politecnici federali
 172.220.113
 
 (Ordinanza sul personale del settore dei PF, OPers PF)1
-del 15 marzo 2001 (Stato 1° gennaio 2012)
+del 15 marzo 2001 (Stato 1° gennaio 2013)
 Approvata dal Consiglio federale il 25 aprile 2001
 
 Il Consiglio dei PF,
@@ -135,9 +135,9 @@ il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
 Abrogato dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF
 il 23 giu. 2004, con effetto dal 1° lug. 2004 (RU 2004 3301).
 
-172.220.113
+Ordinanza sul personale del settore dei PF
 
-OPers PF
+172.220.113
 
 Capitolo 2: Politica del personale
 Sezione 1: Principio
@@ -270,11 +270,11 @@ il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 Abrogato dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
 il 23 set. 2005, con effetto dal 1° gen. 2006 (RU 2005 4795).
 
-172.220.113
-
-OPers PF
+Ordinanza sul personale del settore dei PF
 
 Art. 10
+
+172.220.113
 
 Parità di trattamento
 (art. 4 cpv. 2 lett. d LPers)
@@ -319,9 +319,7 @@ fornire un’informazione esaustiva e tempestiva ai collaboratori.
 
 Sezione 3: Coordinamento e rapporti
 Art. 12
-
 (art. 5 LPers)
-
 1 Il Consiglio dei PF coordina, nel quadro dei principi formulati nell’articolo 4, la
 
 politica del personale elaborata dai due PF e dagli istituti di ricerca.
@@ -347,7 +345,6 @@ d.
 l’esito dei colloqui di valutazione;
 
 e.15 l’applicazione del sistema salariale.
-
 15
 
 Introdotta dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
@@ -361,13 +358,11 @@ Personale federale
 
 4 Il Consiglio dei PF valuta i rapporti e ne rende conto al Dipartimento federale
 
-dell’interno.
+dell’economia, della formazione e della ricerca16.
 
 Sezione 4: Partecipazione e collaborazione con le parti sociali
 Art. 13
-
 (art. 33 LPers)
-
 1 Il Consiglio dei PF, i due PF e gli istituti di ricerca prendono tutte le misure atte a
 
 garantire la piena collaborazione con le parti sociali.
@@ -411,9 +406,19 @@ Contratto di lavoro
 1 Il rapporto di lavoro nasce al momento della firma del contratto di lavoro da parte
 
 del servizio competente e della persona che si intende assumere.
-2 Il contratto di lavoro disciplina almeno i seguenti punti:
+16
 
 6
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2013.
+
+Ordinanza sul personale del settore dei PF
+
+172.220.113
+
+2 Il contratto di lavoro disciplina almeno i seguenti punti:
 
 a.
 
@@ -426,10 +431,6 @@ il settore lavorativo;
 c.
 
 il periodo di prova;
-
-172.220.113
-
-OPers PF
 
 d.
 
@@ -503,7 +504,13 @@ i collaboratori impiegati per compiti infrastrutturali di durata limitata.
 
 eludere le disposizioni relative alla protezione contro la disdetta di cui all’articolo 14
 LPers.
+
+7
+
+172.220.113
 Art. 20
+
+Personale federale
 
 Durata dei rapporti di lavoro a tempo determinato
 (art. 9 LPers)
@@ -512,20 +519,13 @@ Durata dei rapporti di lavoro a tempo determinato
 
 durata indeterminata conformemente alle disposizioni dell’articolo 9 capoverso 2
 LPers.
-
-7
-
-172.220.113
-
-Personale federale
-
 2 Gli assistenti sono impiegati per un periodo di sei anni al massimo.
 3 Gli assistenti in capo sono impiegati per un periodo di sei anni al massimo.
 4 I collaboratori scientifici impegnati nell’insegnamento, in progetti di ricerca e in
 
 progetti scientifici di ampia portata possono essere impiegati nel complesso per un
-periodo di nove anni al massimo.16
-5 …17
+periodo di nove anni al massimo.17
+5 …18
 6 I rapporti di lavoro di durata determinata che contemplano unicamente compiti
 
 infrastrutturali non possono superare nel complesso una durata di cinque anni.
@@ -552,8 +552,7 @@ il mantenimento in servizio dei collaboratori mediante misure di riorganizzazion
 
 b.
 
-la mutazione dei collaboratori a un altro posto adeguato all’interno del
-settore dei PF;
+la mutazione dei collaboratori a un altro posto adeguato all’interno del settore dei PF;
 
 c.
 
@@ -570,12 +569,9 @@ il pensionamento anticipato.
 3 I due PF e gli istituti di ricerca informano i loro collaboratori e le parti sociali in
 
 modo trasparente, esaustivo e tempestivo.
-4 Il Consiglio dei PF è competente per l’elaborazione e la firma del piano sociale con
 
-le associazioni del personale.
-
-16
 17
+18
 
 8
 
@@ -584,10 +580,13 @@ il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
 Abrogato dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF
 il 23 giu. 2004, con effetto dal 1° lug. 2004 (RU 2004 3301).
 
+Ordinanza sul personale del settore dei PF
+
 172.220.113
 
-OPers PF
+4 Il Consiglio dei PF è competente per l’elaborazione e la firma del piano sociale con
 
+le associazioni del personale.
 Art. 22
 
 Prestazioni in caso di pensionamento anticipato
@@ -596,7 +595,7 @@ Prestazioni in caso di pensionamento anticipato
 1 Nel quadro di ristrutturazioni, i collaboratori possono essere pensionati anticipata-
 
 mente al più presto a 58 anni compiuti, a condizione che non abbiano rifiutato un
-altro posto di lavoro adeguato.18
+altro posto di lavoro adeguato.19
 2 È condizione indispensabile al pensionamento anticipato che:
 
 a.
@@ -615,10 +614,10 @@ il posto sia soppresso nel quadro di un’azione di solidarietà a favore di col
 3 Al collaboratore pensionato anticipatamente vengono corrisposte una pensione di
 
 vecchiaia da PUBLICA e una pensione transitoria che non deve essere rimborsata
-conformemente all’articolo 64 del regolamento di previdenza del 9 novembre 200719
+conformemente all’articolo 64 del regolamento di previdenza del 9 novembre 200720
 della Cassa di previdenza del settore dei PF per i collaboratori del settore dei PF
 (RP-PF 1). Questa rendita di vecchiaia è calcolata come una rendita d’invalidità
-secondo l’articolo 57 RP-PF 1.20
+secondo l’articolo 57 RP-PF 1.21
 4 I due PF e gli istituti di ricerca versano alla Cassa pensioni della Confederazione le
 
 lacune di copertura derivanti dal pensionamento anticipato.
@@ -630,13 +629,13 @@ Prestazioni supplementari del datore di lavoro
 Per evitare situazioni difficili, i due PF e gli istituti di ricerca possono fornire altre
 prestazioni.
 
-18
 19
 20
+21
 
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-Non pubblicato nella RU ( vedi FF 2008 5254).
+Non pubblicato nella RU (vedi FF 2008 5254).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF
 il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2293).
 
@@ -648,8 +647,8 @@ Personale federale
 
 Capitolo 4: Prestazioni
 Sezione 1: Stipendio e supplementi
-Art. 2421
-Art. 2522
+Art. 2422
+Art. 2523
 
 Classificazione della funzione
 (art. 15 LPers)
@@ -663,7 +662,7 @@ della funzione.
 2 I collaboratori che non sono d’accordo con la classificazione possono adire la
 commissione paritetica di riesame delle valutazioni delle funzioni nel settore dei PF.
 
-Art. 2623
+Art. 2624
 
 Stipendio iniziale
 (art. 15 LPers)
@@ -689,7 +688,7 @@ concedere in singoli casi stipendi fino al 10 per cento superiori all’importo
 massimo del relativo livello di funzione per reclutare o mantenere al proprio
 servizio collaboratori particolarmente qualificati.
 
-Art. 2724
+Art. 2725
 
 Evoluzione dello stipendio
 (art. 4 cpv. 3 e art. 15 LPers)
@@ -697,10 +696,10 @@ Evoluzione dello stipendio
 1 L’evoluzione dello stipendio poggia, nei limiti consentiti dalle risorse disponibili,
 
 su una valutazione annuale delle prestazioni e sull’esperienza.
-21
 22
 23
 24
+25
 
 10
 
@@ -713,9 +712,9 @@ il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
 il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 
-172.220.113
+Ordinanza sul personale del settore dei PF
 
-OPers PF
+172.220.113
 
 2 Le prestazioni dei collaboratori sono valutate nel modo seguente:
 
@@ -741,7 +740,7 @@ adempie parte delle esigenze;
 
 f.
 
-non adempie le esigenze.25
+non adempie le esigenze.26
 
 3 Se è inferiore allo stipendio corrispondente alla prestazione attuale del collaborato-
 
@@ -749,7 +748,7 @@ re, lo stipendio individuale è aumentato nei limiti consentiti dalle risorse di
 Se è superiore, rimane invariato.
 4 Se un collaboratore non adempie le esigenze, il superiore avvia misure appropriate
 
-concernenti la funzione o il rapporto di lavoro.26
+concernenti la funzione o il rapporto di lavoro.27
 5 Su proposta del PF o dell’istituto di ricerca competente, il Consiglio dei PF può:
 
 a.
@@ -766,7 +765,7 @@ capoversi 1–3 se uno degli obiettivi principali dell’assunzione è la formaz
 6 I due PF e gli istituti di ricerca designano un organo interno che i dipendenti pos-
 
 sono adire in caso di divergenze sulla valutazione delle prestazioni.
-Art. 2827
+Art. 2828
 
 Adeguamento della scala salariale
 (art. 16 LPers)
@@ -778,9 +777,9 @@ consentiti dalle risorse disponibili.
 2 Per l’adeguamento della scala salariale si tiene conto, in particolare, del mercato
 del lavoro e del rincaro.
 
-25
 26
 27
+28
 
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
@@ -792,7 +791,7 @@ il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 11
 
 172.220.113
-Art. 2928
+Art. 2929
 
 Personale federale
 
@@ -805,7 +804,7 @@ che non giustificano tuttavia il passaggio a un livello di funzione superiore, �
 2 L’importo dell’indennità si conforma al livello di funzione cui corrisponde la
 particolare esigenza o sollecitazione richiesta.
 
-Art. 3029
+Art. 3030
 
 Premi speciali
 (art. 15 LPers)
@@ -817,7 +816,7 @@ possono essere versati premi speciali.
 3 Il valore dei premi speciali non può essere superiore al 10 per cento dell’importo
 
 massimo del livello di funzione di cui all’allegato 2.
-Art. 3130
+Art. 3131
 
 Indennità temporanea in funzione del mercato del lavoro
 
@@ -825,7 +824,7 @@ Per tenere conto di condizioni speciali sul mercato del lavoro, il Consiglio dei
 può fissare, per determinate funzioni, un’indennità temporanea in funzione del
 mercato del lavoro non superiore al 10 per cento dell’importo massimo previsto per
 il relativo livello di funzione.
-Art. 3231
+Art. 3232
 Art. 33
 
 Indennità
@@ -833,10 +832,10 @@ Indennità
 
 Possono essere versate indennità per:
 
-28
 29
 30
 31
+32
 
 12
 
@@ -857,11 +856,11 @@ il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 Abrogato dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
 il 23 set. 2005, con effetto dal 1° gen. 2006 (RU 2005 4795).
 
+Ordinanza sul personale del settore dei PF
+
+Art. 3433
+
 172.220.113
-
-OPers PF
-
-Art. 3432
 
 Occupazione a tempo parziale
 (art. 15 LPers)
@@ -875,7 +874,7 @@ Disposizioni speciali
 1 Qualora non fosse possibile definire il livello di una funzione conformemente
 
 all’articolo 25, è consentito versare uno stipendio forfetario. L’ammontare dello
-stipendio forfetario deve essere conforme alle norme dei finanziatori e alla percentuale del tempo di lavoro effettivamente dedicato all’istituto.33
+stipendio forfetario deve essere conforme alle norme dei finanziatori e alla percentuale del tempo di lavoro effettivamente dedicato all’istituto.34
 2 In caso di occupazione irregolare è possibile stabilire stipendi giornalieri o orari.
 
 Sezione 2: Prestazioni sociali
@@ -886,8 +885,8 @@ Diritto allo stipendio in caso di malattia o infortunio
 
 1 I collaboratori, che in seguito a malattia o infortunio non possono lavorare, hanno
 
-diritto a percepire l’intero stipendio. Le prestazioni delle assicurazioni sono corrisposte al datore di lavoro e compensate con il diritto allo stipendio.34
-1bis Il diritto si rinnova in caso di una nuova malattia o di un nuovo infortunio.35
+diritto a percepire l’intero stipendio. Le prestazioni delle assicurazioni sono corrisposte al datore di lavoro e compensate con il diritto allo stipendio.35
+1bis Il diritto si rinnova in caso di una nuova malattia o di un nuovo infortunio.36
 2 Il diritto allo stipendio può essere ridotto qualora un collaboratore abbia contratto
 
 una malattia o sia incorso in un infortunio intenzionalmente o per grave negligenza,
@@ -902,10 +901,10 @@ privati.
 
 un medico di fiducia.
 
-32
 33
 34
 35
+36
 
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
@@ -919,7 +918,7 @@ il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 13
 
 172.220.113
-Art. 36a36
+Art. 36a37
 
 Personale federale
 
@@ -972,16 +971,16 @@ diritto alla totalità dello stipendio.
 caso di servizio volontario lo stipendio può essere pagato per al massimo
 10 giorni di lavoro all’anno.
 
-36
+37
 
 14
 
 Introdotto dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 
-172.220.113
+Ordinanza sul personale del settore dei PF
 
-OPers PF
+172.220.113
 
 3 Le indennità per perdita di guadagno previste dalla legge in caso di servizi di cui ai
 
@@ -995,7 +994,7 @@ Prestazioni in caso di infortunio professionale
 
 1 In caso di invalidità dovuta a infortunio professionale o ad altra malattia professio-
 
-nale equivalente si ha diritto:37
+nale equivalente si ha diritto:38
 a.
 
 al 100 per cento dello stipendio determinante in caso di incapacità lavorativa
@@ -1004,23 +1003,23 @@ totale fino al decesso;
 b.
 
 alla quota corrispondente al grado di invalidità ai sensi della legge federale
-del 20 marzo 198138 sull’assicurazione contro gli infortuni in caso di incapacità lavorativa parziale.
+del 20 marzo 198139 sull’assicurazione contro gli infortuni in caso di incapacità lavorativa parziale.
 
-2 …39
+2 …40
 3 Sono computate le prestazioni assicurative.
 
-Art. 39a40
+Art. 39a41
 
 Invalidità professionale
 (art. 32j cpv. 2 LPers)
 
-Il collaboratore ha diritto a una prestazione di invalidità professionale conformemente al RP-PF 141 se:
+Il collaboratore ha diritto a una prestazione di invalidità professionale conformemente al RP-PF 142 se:
 
-37
 38
 39
 40
 41
+42
 
 a.
 
@@ -1052,7 +1051,7 @@ Non pubblicato nella RU ( vedi FF 2008 5254).
 15
 
 172.220.113
-Art. 4042
+Art. 4043
 
 Personale federale
 
@@ -1068,7 +1067,7 @@ defunto nei cinque anni prima del decesso.
 3 L’assegno per il sostegno a congiunti previsto dall’articolo 41b è versato nella
 
 stessa misura.
-Art. 4143
+Art. 4144
 
 Diritto all’assegno familiare
 (art. 31 cpv. 1–3 LPers)
@@ -1081,42 +1080,42 @@ Diritto all’assegno familiare
 piono il 25° anno d’età.
 3 Per i figli che presentano un’incapacità al guadagno (art. 7 della LF del 6 ott.
 
-200044 sulla parte generale del diritto delle assicurazioni sociali) è versato al massimo fino alla fine del mese in cui compiono il 20° anno d’età.
+200045 sulla parte generale del diritto delle assicurazioni sociali) è versato al massimo fino alla fine del mese in cui compiono il 20° anno d’età.
 4 L’assegno familiare è adeguato al rincaro.
 
-Art. 41a45
+Art. 41a46
 
 Prestazioni che integrano l’assegno familiare
 (art. 31 cpv. 1–3 LPers)
 
 1 L’autorità competente secondo l’articolo 2 versa al collaboratore prestazioni che
 
-integrano l’assegno familiare, nella misura in cui questo è inferiore a:
+integrano l’assegno familiare, sempre che questo sia inferiore a:
 a.
 
-4383 franchi all’anno per il primo figlio che ha diritto all’assegno;
+4409 franchi all’anno per il primo figlio che ha diritto all’assegno;
 
 b.
 
-2830 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno;
+2847 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno;
 
 c.
 
-3199 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno, ha
+3218 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno, ha
 compiuto il 16° anno d’età e segue una formazione o presenta un’incapacità
-al guadagno.46
+al guadagno.47
 
 2 L’importo delle prestazioni integrative corrisponde alla differenza tra l’importo di
 
-cui al capoverso 1 e gli importi minimi stabiliti nella legge del 24 marzo 200647
+cui al capoverso 1 e gli importi minimi stabiliti nella legge del 24 marzo 200648
 sugli assegni familiari (LAFam). Nel calcolo sono aggiunti all’assegno familiare:
 
-42
 43
 44
 45
 46
 47
+48
 
 16
 
@@ -1127,13 +1126,13 @@ il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 RS 830.1
 Introdotto dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 1° dic. 2011, approvata dal CF il
-15 feb. 2012, in vigore dal 1° gen. 2012 (RU 2012 917).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 dic. 2012, approvata dal CF il
+15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 931).
 RS 836.2
 
-172.220.113
+Ordinanza sul personale del settore dei PF
 
-OPers PF
+172.220.113
 
 a.
 
@@ -1151,7 +1150,7 @@ non conseguono lo stipendio minimo previsto per gli assegni per i figli (art. 13
 cpv. 3 LAFam) non ricevono le prestazioni integrative.
 4 Le prestazioni che integrano l’assegno familiare sono adeguate al rincaro.
 
-Art. 41b48
+Art. 41b49
 
 Assegno per il sostegno a congiunti
 (art. 31 cpv. 1–3 LPers)
@@ -1163,7 +1162,7 @@ dell’assegno di cui all’articolo 41a capoverso 1 lettera a ai collaboratori 
 
 2 L’assegno per il sostegno a congiunti è adeguato al rincaro.
 
-Art. 4249
+Art. 4250
 
 Previdenza professionale
 (art. 32g cpv. 5 LPers)
@@ -1171,7 +1170,7 @@ Previdenza professionale
 1 I collaboratori del settore dei PF sono assicurati presso PUBLICA conformemente
 
 alle disposizioni sulla previdenza professionale della LPers e della legge del
-20 dicembre 200650 su PUBLICA.
+20 dicembre 200651 su PUBLICA.
 2 Sono considerati stipendio determinante e assicurati presso PUBLICA, nel quadro
 
 delle disposizioni regolamentari, lo stipendio e le componenti dello stipendio di cui
@@ -1180,12 +1179,12 @@ agli articoli 26, 27, 29, 31 e 35.
 
 se, in occasione di una nuova assunzione, la previdenza sembra inadeguata rispetto
 all’importanza della funzione e delle qualifiche della persona da assumere.
-4 Per il resto si applicano le disposizioni del RP-PF 151.
+4 Per il resto si applicano le disposizioni del RP-PF 152.
 
-48
 49
 50
 51
+52
 
 Introdotto dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
@@ -1197,7 +1196,7 @@ Non pubblicato nella RU (vedi FF 2008 5254).
 17
 
 172.220.113
-Art. 42a52
+Art. 42a53
 
 Personale federale
 
@@ -1206,7 +1205,7 @@ Pensione transitoria
 
 1 Se una persona percepisce una pensione transitoria intera o una mezza pensione
 
-transitoria conformemente al RP-PF 153, il datore di lavoro assume una parte dei
+transitoria conformemente al RP-PF 154, il datore di lavoro assume una parte dei
 costi per il finanziamento della pensione transitoria effettivamente percepita.
 L’importo della partecipazione del datore di lavoro è disciplinato nell’allegato 5.
 2 Il diritto alla partecipazione del datore di lavoro non si applica se la durata del rap-
@@ -1254,8 +1253,8 @@ in metà mese di congedo pagato o in metà mese di stipendio. Dopo il 20° anno 
 impiego è corrisposto un premio di fedeltà consistente in un mese di congedo pagato
 o in un mese di stipendio.
 
-52
 53
+54
 
 18
 
@@ -1263,15 +1262,15 @@ Introdotto dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal
 il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2293).
 Non pubblicato nella RU (vedi FF 2008 5254).
 
-172.220.113
+Ordinanza sul personale del settore dei PF
 
-OPers PF
+172.220.113
 
 2 In caso di rapporti di lavoro di durata indeterminata, dopo il 5° anno di impiego è
 corrisposto un premio di fedeltà consistente in una settimana di congedo pagato.
 3 Il congedo pagato deve essere preso entro cinque anni, in seguito il diritto deca-
 
-de.54
+de.55
 Art. 46
 
 Servizi particolari
@@ -1297,7 +1296,7 @@ Servizio medico
 
 I due PF e gli istituti di ricerca si avvalgono delle prestazioni di un servizio medico
 per chiarimenti d’ordine medico e misure di medicina del lavoro.
-Art. 47a55
+Art. 47a56
 
 Provvedimenti d’integrazione
 (art. 4 cpv. 2 lett. g LPers)
@@ -1317,8 +1316,8 @@ e le spese ripetibili ai collaboratori che in virtù della loro attività profes
 coinvolti o intentano legittimamente un procedimento civile, amministrativo o
 penale se:
 
-54
 55
+56
 
 a.
 
@@ -1360,7 +1359,7 @@ b.
 
 il collaboratore ha compiuto il 50° anno di età;
 
-c.56
+c.57
 
 il collaboratore esercita una professione per la quale non vi è alcuna o soltanto una debole richiesta;
 
@@ -1370,7 +1369,7 @@ la risoluzione del contratto di lavoro si rivela nulla.
 
 2 L’indennità di uscita è pari almeno a uno stipendio mensile e al massimo a uno
 
-stipendio annuo.57
+stipendio annuo.58
 3 Non è corrisposta alcuna indennità di uscita:
 
 a.
@@ -1381,7 +1380,7 @@ in caso di reimpiego presso un datore di lavoro ai sensi dell’articolo 3 LPers
 b.
 
 se la persona interessata riceve una rendita di invalidità o di vecchiaia ai
-sensi della legge sulla CPC58;
+sensi della legge sulla CPC59;
 
 c.
 
@@ -1399,9 +1398,9 @@ Giorni festivi
 
 Durante i giorni festivi abituali nel luogo di servizio non si lavora.
 
-56
 57
 58
+59
 
 20
 
@@ -1412,11 +1411,11 @@ il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 [RU 2001 707, 2004 5265, 2006 2197 all. n. 13, 2007 2181. RU 2008 2239 art. 27].
 Vedi ora la L del 20 dic. 2006 su PUBLICA (RS 172.222.1).
 
-172.220.113
-
-OPers PF
+Ordinanza sul personale del settore dei PF
 
 Art. 51
+
+172.220.113
 
 Vacanze
 (art. 17 LPers)
@@ -1440,7 +1439,7 @@ civile, infortunio o malattia di durata superiore a tre mesi entro uno stesso an
 civile, il diritto annuale alle vacanze è ridotto di 1/12 per ogni mese di assenza supplementare. In caso di assenza prolungata a causa di malattia o infortunio, il diritto
 annuale alle vacanze è ridotto di 1/12 per ogni mese di assenza a partire dal secondo
 anno civile. In caso di congedo non pagato, il diritto alle vacanze è ridotto a partire
-dal secondo mese.59
+dal secondo mese.60
 8 Per gli impiegati a tempo parziale, il diritto alle vacanze è commisurato al grado
 
 d’occupazione.
@@ -1467,11 +1466,11 @@ per il matrimonio di parenti
 
 1 giorno
 
-c.60 per la nascita di un figlio proprio (congedo paternità)
+c.61 per la nascita di un figlio proprio (congedo paternità)
 d.
 
-59
 60
+61
 
 per la cura di malati all’interno della propria economia
 domestica, a condizione che non vi siano altre possibilità di custodia
@@ -1507,13 +1506,13 @@ per trasloco
 1 giorno
 per anno civile
 
-g.61 per la conduzione e l’accompagnamento di corsi di
+g.62 per la conduzione e l’accompagnamento di corsi di
 Gioventù e Sport o corsi di sport per disabili
 
 fino a 5 giorni per
 anno civile
 
-h.62 per il reclutamento, l’ispezione e la consegna
+h.63 per il reclutamento, l’ispezione e la consegna
 dell’equipaggiamento
 
 il tempo necessario
@@ -1528,18 +1527,18 @@ per interventi ed esercitazioni del corpo pompieri
 il tempo
 necessario
 
-j.63 per il decesso di un familiare stretto o di una persona
+j.64 per il decesso di un familiare stretto o di una persona
 appartenente alla propria economia domestica
 
 5 giorni
 
-k.64 per il decesso di un familiare o di un parente non
+k.65 per il decesso di un familiare o di un parente non
 appartenente alla propria economia domestica
 
 1–3 giorni secondo
 l’impegno
 
-l.65 per la partecipazione alle esequie di una persona vicina il tempo necessao di un collega di lavoro
+l.66 per la partecipazione alle esequie di una persona vicina il tempo necessao di un collega di lavoro
 rio, ma al massimo
 ½ giornata
 m. per la partecipazione a manifestazioni culturali
@@ -1548,7 +1547,7 @@ organizzate da sindacati
 6 giorni
 su 2 anni civili
 
-n.66 per attività in associazioni del personale
+n.67 per attività in associazioni del personale
 
 fino a 30 giorni
 previa intesa con le
@@ -1566,12 +1565,12 @@ per l’esercizio di incarichi pubblici
 stione non può essere svolta nel tempo non lavorativo o nel quadro del tempo flessibile. Fra queste rientrano le visite mediche, le terapie, la citazione da parte di
 un’autorità per faccende non private.
 
-61
 62
 63
 64
 65
 66
+67
 
 22
 
@@ -1588,14 +1587,14 @@ il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 
+Ordinanza sul personale del settore dei PF
+
 172.220.113
 
-OPers PF
-
 4 Per il disbrigo di faccende private non è accordato alcun congedo pagato.
-5 …67
+5 …68
 
-Art. 52a68
+Art. 52a69
 
 Congedo non pagato o parzialmente pagato
 (art. 17 e 31 cpv. 5 LPers)
@@ -1640,8 +1639,8 @@ tempo pieno. Per i collaboratori impiegati a tempo parziale è pari al grado d�
 2 I servizi responsabili possono concordare con i collaboratori o i rappresentanti del
 
 personale una specifica organizzazione del tempo di lavoro.
-67
 68
+69
 
 Abrogato dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF
 il 14 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2293).
@@ -1695,7 +1694,7 @@ riportate all’anno civile seguente al massimo 100 ore.
 6 Il pagamento delle ore supplementari e del lavoro straordinario può essere escluso
 
 nel contratto di lavoro dei quadri.
-Art. 5669
+Art. 5670
 
 Occupazioni al di fuori del rapporto di lavoro
 (art. 23 LPers)
@@ -1705,16 +1704,16 @@ Occupazioni al di fuori del rapporto di lavoro
 istituto di ricerca in particolare gli obblighi d’insegnamento esterni, le attività di
 consulenza, i mandati in consigli d’amministrazione, l’esercizio di incarichi pubblici
 
-69
+70
 
 24
 
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 
-172.220.113
+Ordinanza sul personale del settore dei PF
 
-OPers PF
+172.220.113
 
 e altri servizi o prestazioni che i collaboratori di un PF o di un istituto di ricerca
 svolgono gratuitamente o a pagamento a titolo personale o a nome di terzi.
@@ -1761,7 +1760,7 @@ d.
 
 la durata del mandato nel consiglio d’amministrazione.
 
-Art. 56a70
+Art. 56a71
 
 Accettazione di vantaggi
 (art. 21 cpv. 3 LPers)
@@ -1787,7 +1786,7 @@ procedimenti giudiziari su constatazioni fatte nell’esercizio del loro mandato
 nell’adempimento della propria funzione e che si riferiscono a compiti lavorativi, i
 collaboratori possono esprimersi solo se ne hanno ricevuto l’autorizzazione del servizio competente.
 
-70
+71
 
 Introdotto dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
@@ -1798,18 +1797,17 @@ il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 
 Personale federale
 
-Capitolo 5a: Violazione degli obblighi professionali71
-Art. 5872
+Capitolo 5a: Violazione degli obblighi professionali72
+Art. 5873
 
 Inchiesta amministrativa
 (art. 25 LPers)
 
-Un’inchiesta amministrativa è avviata dall’autorità competente ai sensi
-dell’articolo 2 quando occorre accertare se sussiste un fatto che esige un intervento
-d’ufficio per salvaguardare l’interesse pubblico. Gli articoli 27a–27j dell’ordinanza
-del 25 novembre 199873 sull’organizzazione del Governo e dell’Amministrazione si
+Un’inchiesta amministrativa è avviata dall’autorità competente ai sensi dell’articolo 2 quando occorre accertare se sussiste un fatto che esige un intervento d’ufficio
+per salvaguardare l’interesse pubblico. Gli articoli 27a–27j dell’ordinanza del
+25 novembre 199874 sull’organizzazione del Governo e dell’Amministrazione si
 applicano per analogia.
-Art. 58a74
+Art. 58a75
 
 Inchiesta disciplinare
 (Art. 25 LPers)
@@ -1823,7 +1821,7 @@ esterne al settore dei PF.
 
 competente ai sensi dell’articolo 2 può, sulla base dell’esito dell’inchiesta, disporre
 le seguenti misure:
-a.75 in caso di violazione degli obblighi per negligenza: ammonizione o modifica
+a.76 in caso di violazione degli obblighi per negligenza: ammonizione o modifica
 dell’ambito d’attività;
 b.
 
@@ -1842,11 +1840,11 @@ massimo tre anni dopo l’ultima violazione degli obblighi, non è più consenti
 ordinare alcuna misura. La prescrizione è sospesa finché dura il procedimento penale promosso per il medesimo fatto oppure finché non è stato deciso su rimedi di
 diritto esercitati in un’inchiesta disciplinare.
 
-71
 72
 73
 74
 75
+76
 
 26
 
@@ -1860,11 +1858,11 @@ il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 
+Ordinanza sul personale del settore dei PF
+
+Art. 58b77
+
 172.220.113
-
-OPers PF
-
-Art. 58b76
 
 Trasmissione degli atti al Ministero pubblico della Confederazione
 (Art. 25 LPers)
@@ -1883,7 +1881,7 @@ Competenze
 
 1 I due PF e gli istituti di ricerca provvedono affinché siano osservate le disposizioni
 
-della legge federale del 19 giugno 199277 sulla protezione dei dati (LPD) e dell’ordinanza del 14 giugno 199378 relativa alla legge federale sulla protezione dei dati
+della legge federale del 19 giugno 199278 sulla protezione dei dati (LPD) e dell’ordinanza del 14 giugno 199379 relativa alla legge federale sulla protezione dei dati
 (OLPD).
 2 I due PF e gli istituti di ricerca designano per il proprio settore i servizi competenti
 
@@ -1917,7 +1915,7 @@ dei dati relativi a procedimenti amministrativi.
 sono consultati gli impiegati o le associazioni del personale che li rappresentano.
 4 I due PF e gli istituti di ricerca notificano autonomamente per registrazione all’In-
 
-caricato federale della protezione dei dati e della trasparenza79 tutte le collezioni di
+caricato federale della protezione dei dati e della trasparenza80 tutte le collezioni di
 dati prima che queste ultime siano rese operative (art. 11 LPD, art. 3 OLPD).
 Art. 60
 
@@ -1927,10 +1925,10 @@ Principi in materia di trattamento
 
 misura in cui ve ne sia una necessità.
 
-76
 77
 78
 79
+80
 
 Introdotto dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF
 il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
@@ -1976,7 +1974,7 @@ persona interessata non ha acconsentito per scritto a una durata di conservazion
 
 6 Decorso il termine di conservazione si procede conformemente agli articoli 21 e 22
 
-LPD80. In singoli casi motivati il Consiglio dei PF può prolungare, dietro richiesta
+LPD81. In singoli casi motivati il Consiglio dei PF può prolungare, dietro richiesta
 del servizio competente, i termini di cui al capoverso 3.
 7 I due PF e gli istituti di ricerca disciplinano le questioni di dettaglio relative al
 
@@ -1990,7 +1988,7 @@ superstiti: dati necessari all’aggiornamento dei conti individuali;
 
 b.
 
-...81
+…82
 
 c.
 
@@ -2010,8 +2008,8 @@ Dati relativi alla salute
 cati medici, nonché le valutazioni del servizio medico necessarie per valutare le
 attitudini dell’impiegato al momento dell’assunzione e durante il rapporto di lavoro.
 
-80
 81
+82
 
 28
 
@@ -2019,9 +2017,9 @@ RS 235.1
 Abrogata dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, con effetto dal 1° gen. 2009 (RU 2009 809).
 
-172.220.113
+Ordinanza sul personale del settore dei PF
 
-OPers PF
+172.220.113
 
 I documenti medici sono conservati presso il servizio medico conformemente
 all’articolo 47.
@@ -2038,7 +2036,7 @@ medico. Il contenuto dei documenti medici è comunicato al servizio del personal
 a terzi soltanto se l’impiegato interessato vi ha previamente acconsentito. Se l’impiegato non dà il suo consenso, il Consiglio dei PF può dare l’autorizzazione a comunicare dati relativi alla salute.
 
 Sezione 2: Ricorsi
-Art. 6282
+Art. 6283
 
 Autorità interna di ricorso e procedura
 (Art. 35 cpv. 1 LPers)
@@ -2048,14 +2046,14 @@ Autorità interna di ricorso e procedura
 istituti di ricerca è la Commissione di ricorso dei PF.
 2 Contro le decisioni del Consiglio dei PF e della Commissione di ricorso dei PF può
 
-essere interposto ricorso al Tribunale amministrativo federale.83
+essere interposto ricorso al Tribunale amministrativo federale.84
 Art. 63
 
 Prescrizione
 (art. 34 LPers)
 
 I termini di prescrizione per pretese derivanti dal rapporto di lavoro si conformano
-agli articoli 127 e 128 del Codice delle obbligazioni (CO)84.
+agli articoli 127 e 128 del Codice delle obbligazioni (CO)85.
 
 Sezione 3: Modifica e abrogazione di testi normativi
 Art. 64
@@ -2065,12 +2063,12 @@ Abrogazione del diritto vigente
 Sono abrogati:
 1.
 
-82
 83
 84
 85
+86
 
-l’ordinanza del 25 febbraio 198785 sui rapporti di servizio speciali nei Politecnici federali e negli istituti annessi;
+l’ordinanza del 25 febbraio 198786 sui rapporti di servizio speciali nei Politecnici federali e negli istituti annessi;
 
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF
 il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
@@ -2087,27 +2085,27 @@ Personale federale
 
 2.
 
-l’ordinanza sugli assistenti dei PF del 23 gennaio 199186 sui rapporti di servizio degli assistenti dei Politecnici federali;
+l’ordinanza sugli assistenti dei PF del 23 gennaio 199187 sui rapporti di servizio degli assistenti dei Politecnici federali;
 
 3.
 
-il regolamento del 14 novembre 196987 sull’assunzione di assistenti ausiliari
+il regolamento del 14 novembre 196988 sull’assunzione di assistenti ausiliari
 presso i politecnici federali;
 
 4.
 
-l’ordinanza del 31 marzo 199388 sulla nomina degli agenti nel settore dei PF;
+l’ordinanza del 31 marzo 199389 sulla nomina degli agenti nel settore dei PF;
 
-5.89 l’ordinanza del 19 settembre 200290 sull’assicurazione del personale del settore dei politecnici federali nella Cassa pensioni della Confederazione
+5.90 l’ordinanza del 19 settembre 200291 sull’assicurazione del personale del settore dei politecnici federali nella Cassa pensioni della Confederazione
 PUBLICA.
 Art. 65
 
 Modifica del diritto vigente
 
 Sono modificate le seguenti ordinanze:
-...91
+…92
 
-Sezione 3a:92
+Sezione 3a:93
 Disposizione transitoria relativa alla modifica del 29 giugno 2005
 Art. 65a
 1 Gli stipendi attuali, compresa l’indennità di residenza, sono mantenuti e trasferiti
@@ -2125,13 +2123,13 @@ capoverso 2, il nuovo stipendio è adeguato al limite inferiore di tale fascia.
 
 partire dal 1° gennaio 2009. Fino all’entrata in vigore della nuova norma, la valutazione C funge da base per l’evoluzione dello stipendio.
 
-86
 87
 88
 89
 90
 91
 92
+93
 
 30
 
@@ -2145,7 +2143,7 @@ Le mod. possono essere consultate alla RU 2001 1789.
 Introdotta dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
 il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 
-OPers PF
+Ordinanza sul personale del settore dei PF
 
 172.220.113
 
@@ -2159,7 +2157,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2002.
 
 Personale federale
 
-Allegato 193
+Allegato 194
 (art. 25 cpv. 1)
 
 Griglia delle funzioni del settore dei PF
@@ -2255,7 +2253,7 @@ Profilo dei requisiti II
 Profilo dei requisiti III
 Profilo dei requisiti IV
 
-93
+94
 
 32
 
@@ -2473,10 +2471,10 @@ Livello
 
 Personale federale
 
-Allegato 294
+Allegato 295
 (art. 26 cpv. 1, 28 cpv. 1, 30 cpv. 3)
 
-Scala salariale del settore dei PF 2012
+Scala salariale del settore dei PF 2013
 Linea di valutazione «a.»
 Anni di
 esperienza
@@ -2495,9 +2493,8 @@ esperienza
 11
 12
 13
-14
-15
-94
+
+95
 
 34
 
@@ -2508,79 +2505,71 @@ Livello di funzione
 
 3
 
-60 366
-61 573
-62 780
-63 988
-65 195
-66 402
-67 308
-68 213
-69 119
-70 024
-70 930
-71 534
-72 137
-72 741
-73 344
-73 948
+60 728
+61 943
+63 157
+64 372
+65 586
+66 801
+67 712
+68 623
+69 534
+70 445
+71 355
+71 963
+72 570
+73 177
 
-65 345
-66 652
-67 959
-69 265
-70 572
-71 879
-72 859
-73 840
-74 820
-75 800
-76 780
-77 434
-78 087
-78 740
-79 394
-80 047
+65 737
+67 052
+68 366
+69 681
+70 996
+72 311
+73 297
+74 283
+75 269
+76 255
+77 241
+77 898
+78 556
+79 213
 
-70 770
-72 185
-73 600
-75 016
-76 431
-77 847
-78 908
-79 970
-81 031
-82 093
-83 154
-83 862
-84 570
-85 277
-85 985
-86 693
+71 194
+72 618
+74 042
+75 466
+76 890
+78 314
+79 382
+80 449
+81 517
+82 585
+83 653
+84 365
+85 077
+85 789
 
 4
 
 5
 
-6
+77 138 83 618
+78 681 85 290
+80 224 86 962
+81 767 88 635
+83 309 90 307
+84 852 91 979
+86 009 93 234
+87 166 94 488
+88 323 95 742
+89 480 96 996
+90 638 98 251
+91 409 99 087
+92 180 99 923
+92 952 100 759
 
-76 678 83 119 90 309
-78 212 84 781 92 116
-79 745 86 444 93 922
-81 279 88 106 95 728
-82 813 89 768 97 534
-84 346 91 431 99 340
-85 496 92 678 100 695
-86 646 93 924 102 050
-87 797 95 171 103 404
-88 947 96 418 104 759
-90 097 97 665 106 113
-90 864 98 496 107 017
-91 631 99 327 107 920
-92 397 100 158 108 823
-93 164 100 989 109 726
-93 931 101 821 110 629
+6
 
 7
 
@@ -2596,157 +2585,205 @@ Livello di funzione
 
 13
 
-98 527
-100 498
-102 468
-104 439
-106 409
-108 380
-109 858
-111 336
-112 813
-114 291
-115 769
-116 755
-117 740
-118 725
-119 710
-120 696
+90 851
+92 668
+94 485
+96 302
+98 119
+99 936
+101 299
+102 662
+104 025
+105 387
+106 750
+107 659
+108 567
+109 476
 
-108 134
-110 297
-112 459
-114 622
-116 785
-118 948
-120 570
-122 192
-123 814
-125 436
-127 058
-128 139
-129 220
-130 302
-131 383
-132 464
+99 118
+101 101
+103 083
+105 065
+107 048
+109 030
+110 517
+112 004
+113 490
+114 977
+116 464
+117 455
+118 446
+119 437
 
-119 596
-121 987
-124 379
-126 771
-129 163
-131 555
-133 349
-135 143
-136 937
-138 731
-140 525
-141 721
-142 917
-144 113
-145 309
-146 505
+108 783
+110 959
+113 134
+115 310
+117 486
+119 661
+121 293
+122 925
+124 556
+126 188
+127 820
+128 908
+129 996
+131 083
 
-133 888
-136 566
-139 243
-141 921
-144 599
-147 277
-149 285
-151 293
-153 301
-155 310
-157 318
-158 657
-159 996
-161 335
-162 674
-164 012
+120 313
+122 719
+125 126
+127 532
+129 938
+132 344
+134 149
+135 954
+137 758
+139 563
+141 368
+142 571
+143 774
+144 977
 
-152 364
-155 411
-158 458
-161 505
-164 553
-167 600
-169 885
-172 171
-174 456
-176 742
-179 027
-180 551
-182 074
-183 598
-185 122
-186 645
+134 691
+137 385
+140 079
+142 773
+145 466
+148 160
+150 181
+152 201
+154 221
+156 242
+158 262
+159 609
+160 956
+162 303
 
-176 971
-180 510
-184 050
-187 589
-191 129
-194 668
-197 323
-199 977
-202 632
-205 286
-207 941
-209 711
-211 480
-213 250
-215 020
-216 789
+153 278
+156 343
+159 409
+162 474
+165 540
+168 605
+170 905
+173 204
+175 503
+177 802
+180 101
+181 634
+183 167
+184 700
 
-210 595
-214 807
-219 019
-223 231
-227 443
-231 655
-234 814
-237 973
-241 131
-244 290
-247 449
-249 555
-251 661
-253 767
-255 873
-257 979
+178 033
+181 593
+185 154
+188 715
+192 275
+195 836
+198 507
+201 177
+203 847
+206 518
+209 188
+210 969
+212 749
+214 529
+
+211 859
+216 096
+220 333
+224 570
+228 807
+233 045
+236 222
+239 400
+242 578
+245 756
+248 934
+251 053
+253 171
+255 290
 
 14
 
 15
 
-257 663
-262 816
-267 970
-273 123
-278 276
+259 209
+264 393
+269 577
+274 762
+279 946
 Gli
-283 429 stipendi
+285 130 stipendi
 di questo
-287 294 livello
+289 018 livello
 sono
-291 159
+292 906
 fissati
-295 024
+296 794
 dal
-298 889 Consiglio
+300 682 Consiglio
 federale
-302 754
-305 331
-307 907
-310 484
-313 061
-315 637
+304 571
+307 163
+309 755
+312 347
 
-Nuovo testo giusta il n. II dell’O del Consiglio dei PF del 1° dic. 2011, approvata dal CF il 15 feb. 2012, in vigore dal 1° gen. 2012 (RU 2012 917).
+Nuovo testo giusta il n. II dell’O del Consiglio dei PF del 6 dic. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 931).
 
 172.220.113
 
 OPers PF
+
+Anni di
+esperienza
+
+14
+15
+
+Livello di funzione
+1
+
+2
+
+3
+
+73 785
+74 392
+
+79 870
+80 528
+
+86 501
+87 213
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+14
+
+15
+
+93 723 101 595 110 384 120 429 132 171 146 180 163 650 186 232 216 310 257 408 314 939
+94 494 102 432 111 293 121 420 133 259 147 384 164 997 187 765 218 090 259 527 317 531
 
 Linea di valutazione «b.»
 Anni di
@@ -2767,7 +2804,6 @@ esperienza
 12
 13
 14
-15
 
 35
 
@@ -2798,257 +2834,289 @@ Livello di funzione
 
 13
 
-56 429
-57 558
-58 686
-59 815
-60 943
-62 072
-62 918
-63 765
-64 611
-65 458
-66 304
-66 868
-67 433
-67 997
-68 561
-69 125
+56 767
+57 903
+59 038
+60 174
+61 309
+62 444
+63 296
+64 147
+64 999
+65 850
+66 702
+67 269
+67 837
+68 405
+68 973
 
-61 083
-62 305
-63 527
-64 748
-65 970
-67 192
-68 108
-69 024
-69 940
-70 856
-71 773
-72 384
-72 994
-73 605
-74 216
-74 827
+61 450
+62 679
+63 908
+65 137
+66 366
+67 595
+68 516
+69 438
+70 360
+71 282
+72 203
+72 818
+73 432
+74 047
+74 661
 
-66 154
-67 477
-68 800
-70 123
-71 447
-72 770
-73 762
-74 754
-75 747
-76 739
-77 731
-78 393
-79 054
-79 716
-80 377
-81 039
+66 551
+67 882
+69 213
+70 544
+71 875
+73 206
+74 205
+75 203
+76 201
+77 199
+78 198
+78 863
+79 529
+80 194
+80 860
 
-71 678
-73 111
-74 545
-75 978
-77 412
-78 845
-79 920
-80 996
-82 071
-83 146
-84 221
-84 938
-85 655
-86 371
-87 088
-87 805
+72 108
+73 550
+74 992
+76 434
+77 876
+79 318
+80 400
+81 482
+82 563
+83 645
+84 726
+85 447
+86 169
+86 890
+87 611
 
-77 698
-79 252
-80 806
-82 360
-83 914
-85 468
-86 633
-87 799
-88 964
-90 130
-91 295
-92 072
-92 849
-93 626
-94 403
-95 180
+78 164
+79 728
+81 291
+82 854
+84 417
+85 981
+87 153
+88 326
+89 498
+90 671
+91 843
+92 625
+93 406
+94 188
+94 970
 
-84 420
-86 108
-87 796
-89 485
-91 173
-92 862
-94 128
-95 394
-96 660
-97 927
-99 193
-100 037
-100 881
-101 726
-102 570
-103 414
+84 926
+86 625
+88 323
+90 022
+91 720
+93 419
+94 693
+95 967
+97 240
+98 514
+99 788
+100 637
+101 487
+102 336
+103 185
 
-92 101
-93 943
-95 785
-97 627
-99 469
-101 311
-102 693
-104 075
-105 456
-106 838
-108 219
-109 140
-110 061
-110 982
-111 903
-112 824
+92 654
+94 507
+96 360
+98 213
+100 066
+101 919
+103 309
+104 699
+106 089
+107 479
+108 868
+109 795
+110 721
+111 648
+112 575
 
-101 082
-103 104
-105 125
-107 147
-109 168
-111 190
-112 706
-114 223
-115 739
-117 255
-118 771
-119 782
-120 793
-121 804
-122 814
-123 825
+101 688
+103 722
+105 756
+107 790
+109 823
+111 857
+113 383
+114 908
+116 433
+117 959
+119 484
+120 501
+121 518
+122 534
+123 551
 
-111 796
-114 032
-116 268
-118 504
-120 739
-122 975
-124 652
-126 329
-128 006
-129 683
-131 360
-132 478
-133 596
-134 714
-135 832
-136 950
+112 467
+114 716
+116 965
+119 215
+121 464
+123 713
+125 400
+127 087
+128 774
+130 461
+132 148
+133 273
+134 398
+135 522
+136 647
 
-125 156
-127 659
-130 162
-132 665
-135 168
-137 672
-139 549
-141 426
-143 304
-145 181
-147 058
-148 310
-149 561
-150 813
-152 064
-153 316
+125 907
+128 425
+130 943
+133 461
+135 979
+138 498
+140 386
+142 275
+144 163
+146 052
+147 941
+149 200
+150 459
+151 718
+152 977
 
-142 427
-145 275
-148 124
-150 972
-153 821
-156 669
-158 806
-160 942
-163 079
-165 215
-167 351
-168 776
-170 200
-171 624
-173 049
-174 473
+143 281
+146 147
+149 013
+151 878
+154 744
+157 609
+159 759
+161 908
+164 057
+166 206
+168 356
+169 788
+171 221
+172 654
+174 087
 
-165 429
-168 738
-172 047
-175 355
-178 664
-181 972
-184 454
-186 935
-189 417
-191 898
-194 379
-196 034
-197 688
-199 342
-200 997
-202 651
+166 422
+169 750
+173 079
+176 407
+179 736
+183 064
+185 560
+188 057
+190 553
+193 049
+195 546
+197 210
+198 874
+200 538
+202 203
 
-196 861
-200 798
-204 735
-208 672
-212 610
-216 547
-219 500
-222 453
-225 405
-228 358
-231 311
-233 280
-235 249
-237 217
-239 186
-241 154
+198 042
+202 003
+205 964
+209 924
+213 885
+217 846
+220 817
+223 787
+226 758
+229 729
+232 699
+234 680
+236 660
+238 640
+240 621
 
 14
 
 15
 
-240 859
-245 676
-250 493
-255 310
-260 128
+242 304
+247 150
+251 996
+256 842
+261 688
 Gli
-264 945 stipendi
+266 534 stipendi
 di questo
-268 558 livello
+270 169 livello
 sono
-272 171
+273 804
 fissati
-275 783
+277 438
 dal
-279 396 Consiglio
+281 073 Consiglio
 federale
-283 009
-285 418
-287 826
-290 235
-292 644
-295 052
+284 707
+287 130
+289 553
+291 976
+294 399
 
 172.220.113
 
 Personale federale
+
+Anni di
+esperienza
+
+15
+
+Livello di funzione
+1
+
+2
+
+3
+
+4
+
+69 540
+
+75 276
+
+81 525
+
+88 332
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+14
+
+15
+
+95 751 104 035 113 501 124 568 137 772 154 236 175 520 203 867 242 601 296 822
 
 Linea di valutazione «c.»
 Anni di
@@ -3100,253 +3168,253 @@ Livello di funzione
 
 13
 
-52 492
-53 542
-54 592
-55 642
-56 691
-57 741
-58 529
-59 316
-60 103
-60 891
-61 678
-62 203
-62 728
-63 253
-63 778
-64 303
+52 807
+53 863
+54 919
+55 975
+57 032
+58 088
+58 880
+59 672
+60 464
+61 256
+62 048
+62 576
+63 104
+63 632
+64 160
+64 689
 
-56 822
-57 958
-59 094
-60 231
-61 367
-62 504
-63 356
-64 208
-65 061
-65 913
-66 765
-67 334
-67 902
-68 470
-69 038
-69 606
+57 162
+58 306
+59 449
+60 592
+61 735
+62 879
+63 736
+64 594
+65 451
+66 308
+67 166
+67 738
+68 309
+68 881
+69 452
+70 024
 
-61 539
-62 770
-64 000
-65 231
-66 462
-67 693
-68 616
-69 539
-70 462
-71 385
-72 308
-72 923
-73 539
-74 154
-74 770
-75 385
+61 908
+63 146
+64 384
+65 623
+66 861
+68 099
+69 027
+69 956
+70 885
+71 813
+72 742
+73 361
+73 980
+74 599
+75 218
+75 837
 
-66 677
-68 010
-69 344
-70 677
-72 011
-73 344
-74 345
-75 345
-76 345
-77 345
-78 345
-79 012
-79 679
-80 345
-81 012
-81 679
+67 077
+68 418
+69 760
+71 101
+72 443
+73 785
+74 791
+75 797
+76 803
+77 809
+78 815
+79 486
+80 157
+80 828
+81 498
+82 169
 
-72 277
-73 723
-75 168
-76 614
-78 059
-79 505
-80 589
-81 673
-82 758
-83 842
-84 926
-85 649
-86 371
-87 094
-87 817
-88 540
+72 711
+74 165
+75 619
+77 074
+78 528
+79 982
+81 073
+82 163
+83 254
+84 345
+85 435
+86 162
+86 890
+87 617
+88 344
+89 071
 
-78 530
-80 100
-81 671
-83 242
-84 812
-86 383
-87 561
-88 739
-89 917
-91 095
-92 273
-93 058
-93 843
-94 628
-95 414
-96 199
+79 001
+80 581
+82 161
+83 741
+85 321
+86 901
+88 086
+89 271
+90 456
+91 641
+92 826
+93 616
+94 406
+95 196
+95 986
+96 776
 
-85 676
-87 389
-89 103
-90 816
-92 530
-94 243
-95 528
-96 813
-98 099
-99 384
-100 669
-101 526
-102 382
-103 239
-104 096
-104 953
+86 190
+87 914
+89 637
+91 361
+93 085
+94 809
+96 102
+97 394
+98 687
+99 980
+101 273
+102 135
+102 997
+103 859
+104 720
+105 582
 
-94 030
-95 910
-97 791
-99 671
-101 552
-103 433
-104 843
-106 254
-107 664
-109 074
-110 485
-111 425
-112 365
-113 306
-114 246
-115 186
+94 594
+96 486
+98 378
+100 269
+102 161
+104 053
+105 472
+106 891
+108 310
+109 729
+111 148
+112 094
+113 040
+113 986
+114 932
+115 877
 
-103 996
-106 076
-108 156
-110 236
-112 316
-114 396
-115 956
-117 516
-119 076
-120 635
-122 195
-123 235
-124 275
-125 315
-126 355
-127 395
+104 620
+106 712
+108 805
+110 897
+112 990
+115 082
+116 651
+118 221
+119 790
+121 359
+122 929
+123 975
+125 021
+126 067
+127 113
+128 160
 
-116 424
-118 753
-121 081
-123 410
-125 738
-128 067
-129 813
-131 559
-133 306
-135 052
-136 798
-137 963
-139 127
-140 291
-141 455
-142 620
+117 123
+119 465
+121 808
+124 150
+126 492
+128 835
+130 592
+132 349
+134 105
+135 862
+137 619
+138 790
+139 962
+141 133
+142 304
+143 475
 
-132 490
-135 140
-137 790
-140 439
-143 089
-145 739
-147 726
-149 714
-151 701
-153 688
-155 676
-157 001
-158 326
-159 650
-160 975
-162 300
+133 285
+135 951
+138 616
+141 282
+143 948
+146 613
+148 613
+150 612
+152 611
+154 611
+156 610
+157 943
+159 276
+160 608
+161 941
+163 274
 
-153 888
-156 966
-160 043
-163 121
-166 199
-169 277
-171 585
-173 893
-176 201
-178 510
-180 818
-182 357
-183 896
-185 435
-186 974
-188 512
+154 811
+157 907
+161 004
+164 100
+167 196
+170 292
+172 614
+174 937
+177 259
+179 581
+181 903
+183 451
+184 999
+186 547
+188 095
+189 644
 
-183 126
-186 789
-190 451
-194 114
-197 776
-201 439
-204 186
-206 933
-209 680
-212 426
-215 173
-217 005
-218 836
-220 667
-222 498
-224 330
+184 225
+187 909
+191 594
+195 278
+198 963
+202 647
+205 411
+208 174
+210 938
+213 701
+216 464
+218 307
+220 149
+221 991
+223 833
+225 676
 
 14
 
 15
 
-224 055
-228 536
-233 017
-237 498
-241 979
+225 399
+229 907
+234 415
+238 923
+243 431
 Gli
-246 460 stipendi
+247 939 stipendi
 di questo
-249 821 livello
+251 320 livello
 sono
-253 182
+254 701
 fissati
-256 543
+258 082
 dal
-259 904 Consiglio
+261 463 Consiglio
 federale
-263 264
-265 505
-267 745
-269 986
-272 227
-274 467
+264 844
+267 098
+269 352
+271 606
+273 860
+276 114
 
 172.220.113
 
@@ -3402,253 +3470,253 @@ Livello di funzione
 
 13
 
-48 555
-49 526
-50 497
-51 468
-52 440
-53 411
-54 139
-54 867
-55 596
-56 324
-57 052
-57 538
-58 023
-58 509
-58 994
-59 480
+48 846
+49 823
+50 800
+51 777
+52 754
+53 731
+54 464
+55 196
+55 929
+56 662
+57 395
+57 883
+58 372
+58 860
+59 348
+59 837
 
-52 560
-53 611
-54 662
-55 714
-56 765
-57 816
-58 604
-59 393
-60 181
-60 970
-61 758
-62 284
-62 809
-63 335
-63 860
-64 386
+52 875
+53 933
+54 990
+56 048
+57 105
+58 163
+58 956
+59 749
+60 542
+61 335
+62 128
+62 657
+63 186
+63 715
+64 243
+64 772
 
-56 923
-58 062
-59 200
-60 339
-61 477
-62 616
-63 470
-64 323
-65 177
-66 031
-66 885
-67 454
-68 023
-68 593
-69 162
-69 731
+57 265
+58 410
+59 556
+60 701
+61 846
+62 991
+63 850
+64 709
+65 568
+66 427
+67 286
+67 859
+68 432
+69 004
+69 577
+70 150
 
-61 676
-62 910
-64 143
-65 377
-66 610
-67 844
-68 769
-69 694
-70 619
-71 544
-72 469
-73 086
-73 703
-74 320
-74 936
-75 553
+62 046
+63 287
+64 528
+65 769
+67 010
+68 251
+69 181
+70 112
+71 043
+71 973
+72 904
+73 525
+74 145
+74 766
+75 386
+76 006
 
-66 857
-68 194
-69 531
-70 868
-72 205
-73 542
-74 545
-75 548
-76 551
-77 554
-78 556
-79 225
-79 894
-80 562
-81 231
-81 899
+67 258
+68 603
+69 948
+71 293
+72 638
+73 983
+74 992
+76 001
+77 010
+78 019
+79 028
+79 700
+80 373
+81 045
+81 718
+82 391
 
-72 640
-74 093
-75 546
-76 999
-78 451
-79 904
-80 994
-82 083
-83 173
-84 263
-85 352
-86 079
-86 805
-87 531
-88 258
-88 984
+73 076
+74 537
+75 999
+77 461
+78 922
+80 384
+81 480
+82 576
+83 672
+84 768
+85 864
+86 595
+87 326
+88 057
+88 787
+89 518
 
-79 250
-80 835
-82 420
-84 005
-85 590
-87 175
-88 364
-89 552
-90 741
-91 930
-93 119
-93 911
-94 704
-95 496
-96 289
-97 081
+79 725
+81 320
+82 915
+84 509
+86 104
+87 698
+88 894
+90 090
+91 286
+92 482
+93 677
+94 475
+95 272
+96 069
+96 866
+97 664
 
-86 977
-88 717
-90 457
-92 196
-93 936
-95 675
-96 980
-98 285
-99 589
-100 894
-102 198
-103 068
-103 938
-104 808
-105 678
-106 547
+87 499
+89 249
+90 999
+92 749
+94 499
+96 249
+97 562
+98 874
+100 187
+101 499
+102 812
+103 687
+104 562
+105 437
+106 312
+107 187
 
-96 196
-98 120
-100 044
-101 968
-103 892
-105 816
-107 259
-108 702
-110 145
-111 588
-113 031
-113 993
-114 955
-115 917
-116 879
-117 841
+96 774
+98 709
+100 645
+102 580
+104 515
+106 451
+107 903
+109 354
+110 806
+112 257
+113 709
+114 677
+115 644
+116 612
+117 580
+118 548
 
-107 692
-109 846
-112 000
-114 154
-116 308
-118 462
-120 077
-121 692
-123 308
-124 923
-126 538
-127 615
-128 692
-129 769
-130 846
-131 923
+108 338
+110 505
+112 672
+114 839
+117 006
+119 172
+120 797
+122 422
+124 048
+125 673
+127 298
+128 381
+129 464
+130 548
+131 631
+132 715
 
-122 553
-125 004
-127 455
-129 906
-132 358
-134 809
-136 647
-138 485
-140 324
-142 162
-144 000
-145 226
-146 451
-147 677
-148 902
-150 128
+123 289
+125 754
+128 220
+130 686
+133 152
+135 617
+137 467
+139 316
+141 165
+143 015
+144 864
+146 097
+147 330
+148 563
+149 796
+151 029
 
-142 346
-145 193
-148 040
-150 887
-153 734
-156 581
-158 716
-160 851
-162 986
-165 122
-167 257
-168 680
-170 104
-171 527
-172 951
-174 374
+143 200
+146 064
+148 928
+151 792
+154 656
+157 520
+159 668
+161 816
+163 964
+166 112
+168 260
+169 692
+171 124
+172 556
+173 988
+175 420
 
-169 392
-172 780
-176 167
-179 555
-182 943
-186 331
-188 872
-191 413
-193 954
-196 494
-199 035
-200 729
-202 423
-204 117
-205 811
-207 505
+170 408
+173 816
+177 224
+180 633
+184 041
+187 449
+190 005
+192 561
+195 117
+197 673
+200 230
+201 934
+203 638
+205 342
+207 046
+208 750
 
 14
 
 15
 
-207 251
-211 396
-215 541
-219 686
-223 831
+208 494
+212 664
+216 834
+221 004
+225 174
 Gli
-227 976 stipendi
+229 344 stipendi
 di questo
-231 085 livello
+232 471 livello
 sono
-234 193
+235 598
 fissati
-237 302
+238 726
 dal
-240 411 Consiglio
+241 853 Consiglio
 federale
-243 520
-245 592
-247 665
-249 737
-251 810
-253 882
+244 981
+247 066
+249 151
+251 236
+253 320
+255 405
 
 172.220.113
 
@@ -3707,224 +3775,224 @@ Livello di funzione
 
 *
 *
-46 403
-47 295
-48 188
-49 080
-49 749
-50 419
-51 088
-51 757
-52 426
-52 873
-53 319
-53 765
-54 211
-54 657
+46 681
+47 579
+48 477
+49 375
+50 048
+50 721
+51 394
+52 068
+52 741
+53 190
+53 639
+54 088
+54 536
+54 985
 
-48 298
-49 264
-50 230
-51 196
-52 162
-53 128
-53 853
-54 577
-55 302
-56 026
-56 751
-57 234
-57 717
-58 199
-58 682
-59 165
+48 588
+49 560
+50 532
+51 503
+52 475
+53 447
+54 176
+54 905
+55 633
+56 362
+57 091
+57 577
+58 063
+58 549
+59 035
+59 520
 
-52 308
-53 354
-54 400
-55 446
-56 493
-57 539
-58 323
-59 108
-59 893
-60 677
-61 462
-61 985
-62 508
-63 031
-63 554
-64 077
+52 622
+53 674
+54 727
+55 779
+56 832
+57 884
+58 673
+59 463
+60 252
+61 041
+61 831
+62 357
+62 883
+63 409
+63 936
+64 462
 
-56 675
-57 809
-58 942
-60 076
-61 209
-62 343
-63 193
-64 043
-64 893
-65 743
-66 593
-67 160
-67 727
-68 294
-68 860
-69 427
+57 015
+58 156
+59 296
+60 436
+61 577
+62 717
+63 572
+64 427
+65 283
+66 138
+66 993
+67 563
+68 133
+68 703
+69 274
+69 844
 
-61 436
-62 664
-63 893
-65 122
-66 351
-67 579
-68 501
-69 422
-70 344
-71 265
-72 187
-72 801
-73 416
-74 030
-74 644
-75 259
+61 804
+63 040
+64 276
+65 513
+66 749
+67 985
+68 912
+69 839
+70 766
+71 693
+72 620
+73 238
+73 856
+74 474
+75 092
+75 710
 
-66 750
-68 085
-69 420
-70 755
-72 090
-73 425
-74 427
-75 428
-76 429
-77 430
-78 432
-79 099
-79 767
-80 434
-81 102
-81 769
+67 151
+68 494
+69 837
+71 180
+72 523
+73 866
+74 873
+75 881
+76 888
+77 895
+78 902
+79 574
+80 245
+80 917
+81 588
+82 260
 
-72 824
-74 281
-75 737
-77 194
-78 650
-80 107
-81 199
-82 291
-83 384
-84 476
-85 569
-86 297
-87 025
-87 753
-88 482
-89 210
+73 261
+74 726
+76 192
+77 657
+79 122
+80 587
+81 686
+82 785
+83 884
+84 983
+86 082
+86 815
+87 547
+88 280
+89 012
+89 745
 
-79 925
-81 524
-83 122
-84 721
-86 319
-87 918
-89 117
-90 315
-91 514
-92 713
-93 912
-94 711
-95 511
-96 310
-97 109
-97 908
+80 405
+82 013
+83 621
+85 229
+86 837
+88 445
+89 651
+90 857
+92 063
+93 270
+94 476
+95 280
+96 084
+96 888
+97 692
+98 496
 
-88 397
-90 165
-91 933
-93 700
-95 468
-97 236
-98 562
-99 888
-101 214
-102 540
-103 866
-104 750
-105 634
-106 518
-107 402
-108 286
+88 927
+90 706
+92 484
+94 263
+96 041
+97 820
+99 154
+100 488
+101 821
+103 155
+104 489
+105 379
+106 268
+107 157
+108 046
+108 936
 
-98 961
-100 940
-102 919
-104 898
-106 877
-108 857
-110 341
-111 825
-113 310
-114 794
-116 279
-117 268
-118 258
-119 247
-120 237
-121 227
+99 554
+101 545
+103 536
+105 528
+107 519
+109 510
+111 003
+112 496
+113 990
+115 483
+116 976
+117 972
+118 967
+119 963
+120 958
+121 954
 
-112 617
-114 869
-117 121
-119 374
-121 626
-123 878
-125 567
-127 257
-128 946
-130 635
-132 324
-133 451
-134 577
-135 703
-136 829
-137 955
+113 292
+115 558
+117 824
+120 090
+122 356
+124 621
+126 321
+128 020
+129 720
+131 419
+133 118
+134 251
+135 384
+136 517
+137 650
+138 783
 
-130 805
-133 421
-136 037
-138 653
-141 269
-143 885
-145 847
-147 809
-149 771
-151 733
-153 695
-155 003
-156 311
-157 620
-158 928
-160 236
+131 589
+134 221
+136 853
+139 485
+142 117
+144 748
+146 722
+148 696
+150 670
+152 644
+154 618
+155 933
+157 249
+158 565
+159 881
+161 197
 
-155 657
-158 770
-161 884
-164 997
-168 110
-171 223
-173 558
-175 893
-178 228
-180 562
-182 897
-184 454
-186 010
-187 567
-189 124
-190 680
+156 591
+159 723
+162 855
+165 987
+169 119
+172 250
+174 599
+176 948
+179 297
+181 646
+183 995
+185 561
+187 127
+188 692
+190 258
+191 824
 
 Stipendi che non trovano applicazione nel settore dei PF.
 
@@ -3932,33 +4000,33 @@ Stipendi che non trovano applicazione nel settore dei PF.
 
 15
 
-190 447
-194 256
-198 064
-201 873
-205 682
+191 589
+195 421
+199 253
+203 085
+206 916
 Gli
-209 491 stipendi
+210 748 stipendi
 di questo
-212 348 livello
+213 622 livello
 sono
-215 205
+216 496
 fissati
-218 061
+219 370
 dal
-220 918 Consiglio
+222 244 Consiglio
 federale
-223 775
-225 679
-227 584
-229 488
-231 393
-233 297
+225 117
+227 033
+228 949
+230 865
+232 781
+234 697
 
 OPers PF
 
 172.220.113
-Allegato 395
+Allegato 396
 (art. 65a cpv. 2)
 
 Calcolo dell’esperienza utile
@@ -4043,7 +4111,7 @@ griglia
 6032-14
 6033-15
 
-95
+96
 
 Assistente scientifico
 Collaboratore scientifico e collaboratore scientifico superiore
@@ -4361,9 +4429,9 @@ età attuale meno età minima tabellare
 OPers PF
 
 172.220.113
-Allegato 496
+Allegato 497
 
-96
+97
 
 Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
 23 set. 2005 (RU 2005 4795). Abrogato dal n. II cpv. 2 dell’O del Consiglio dei PF
@@ -4376,7 +4444,7 @@ dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, con effetto dal 1° gen. 
 
 Personale federale
 
-Allegato 597
+Allegato 598
 (art. 42a)
 
 Partecipazione del datore di lavoro al finanziamento
@@ -4390,7 +4458,7 @@ pensionamento
 63
 64
 
-97
+98
 
 42
 
