@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "411.011"
 title: "Standeskommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2011-09-20"
-source: "https://www.lexfind.ch/tolv/2382/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/2384/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/809"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 1
 
 411.011
@@ -19,17 +19,16 @@ zum Schulgesetz
 vom 16. August 20051
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
-gestützt auf Art. 38 und 39 des Schulgesetzes vom 25. April 2004 (SchG) sowie Art.
-11 der Schulverordnung vom 21. Juni 2004 (SchV),2
+gestützt auf Art. 39 des Schulgesetzes vom 25. April 2004 (SchG) sowie Art. 11 und
+Art. 11a der Schulverordnung vom 21. Juni 2004 (SchV),2
 beschliesst:
 
 A. Besoldung der Lehrkräfte
 
-Art.1
+Art.13
 1
 
-Dieser Beschluss gilt für die Besoldung der Lehrkräfte des Kindergartens, des textilen Werkens und der Hauswirtschaft, des Deutschunterrichts für Fremdsprachige,
-der Primarschule, der Sekundarstufe l, der Kleinklassen, der schulischen Heilpädagogik, des Sports sowie der Teilzeitlehrkräfte im Auftragsverhältnis.
+Dieser Beschluss gilt für die Besoldung der Lehrkräfte des Kindergartens, der Vorschulklassen, der Einführungsklassen, des textilen Werkens und der Hauswirtschaft, des Deutschunterrichts als Zweitsprache, der Primarschule, der Sekundarstufe l, der Kleinklassen, der schulischen Heilpädagogik und des Sports.
 
 Geltungsbereich
 
@@ -50,55 +49,41 @@ berücksichtigt.
 2
 
 Für die Turn- und Sportlehrkräfte mit Fachdiplom ETH, Universität oder Fachhochschule gilt die Besoldung der Sekundarstufe l.
-3
-
-Fachlehrkräfte, welche die nötige Qualifikation zum Unterrichten der entsprechenden Stufe vorweisen, erhalten das Gehalt der Stufe, in welcher sie unterrichten. Das
 
 1 Mit Revisionen vom 16. Mai 2006, 14. August 2006, 21. November 2006, 26. Mai 2008, 17. März
-2009 und 20. September 2011.
-2 Ingress abgeändert durch StKB vom 14. August 2006.
+2009, 20. September 2011 und 26. Juni 2012.
+2 Ingress abgeändert durch StKB vom 14. August 2006 und 26. Juni 2012 (Inkrafttreten: 1. Januar
+2013).
+3 Abgeändert (Abs. 1) durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013).
 
 Besoldung
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 411.011
 
 2
 
+3
+
+Fachlehrkräfte, welche die nötige Qualifikation zum Unterrichten der entsprechenden Stufe vorweisen, erhalten das Gehalt der Stufe, in welcher sie unterrichten. Das
 Schulamt stellt die Qualifikation in der Regel anhand der Ausbildungsabschlüsse
 bzw. der Diplome fest.
 4
 
 Die Hausaufgabenhilfen sowie die Lehrkräfte für den Deutschunterricht für Fremdsprachige werden nach den Ansätzen gemäss Tabelle entschädigt. Die Schulgemeinden können weitere Punkte mittels Arbeitsvertrag regeln. Die Ansätze für Förderlehrkräfte und die Legasthenietherapeuten* werden im Arbeitsvertrag geregelt.
-Art. 3
-Zuständigkeit
+Art. 31
+Besoldungstabelle
 
-1
-
-Die Festsetzung der Besoldung ist im Rahmen dieses Beschlusses Sache der
-Schulgemeinden.
-2
-
-Zur Vorbereitung der Lohnfestsetzung kann die Schulpräsidentenkonferenz unter
-dem Vorsitz des Vorstehers des Erziehungsdepartementes Empfehlungen zu Handen der Schulgemeinden ausarbeiten. Die Schulpräsidentenkonferenz bestimmt
-diesfalls einen Ausschuss, der die Verhandlungen mit der Lehrerschaft führt.
-3
-
-Gehaltserhöhungen erfolgen auf Beginn des Schuljahres.
-Art. 41
+Die Besoldungstabelle der Lehrkräfte gemäss Beschluss der Schulrätekonferenz
+wird diesem Beschluss als Anhang beigefügt.
+Art. 42
 
 Zulagen
 
-1
-
-Für die Kinderzulagen gilt die kantonale Verordnung über die Kinderzulagen.
-
-2
-
-Eine ausbezahlte Kinderzulage durch den Arbeitgeber oder eine AHVAusgleichskasse berechtigt zum Bezug einer Familienzulage. Die Höhe der Familienzulage ist dem jeweiligen Arbeitspensum angepasst. Die volle Zulage beträgt bei
-Inkrafttreten dieses Beschlusses Fr. 2'907.--.
+Es gilt das Gesetz über die Familienzulagen vom 27. April 2008 (FZG).
 Art. 5
+
 Entschädigung
 bei drei Klassen
 
@@ -111,7 +96,7 @@ grossen Schülerzahlen
 
 Lehrkräfte, die vorübergehend Klassen mit Beständen über den Normen von Art. 12
 SchV führen, erhalten für diese Zeit eine Zulage in der Höhe von Fr. 1'920.--.
-Art. 72
+Art. 73
 
 Anrechnung der
 Dienstjahre
@@ -120,15 +105,6 @@ Dienstjahre
 
 Für die Einstufung in die Gehaltsskalen zählen die Jahre der Lehrtätigkeit. Bei
 Dienstantritt im ersten Schulsemester wird das betreffende Schuljahr voll als Dienstjahr angerechnet. Bei Dienstantritt während des 2. Schulsemesters wird der Rest
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-1 Abgeändert (Abs. 2) durch StKB vom 17. März 2009 (Inkrafttreten: 1. Januar 2009).
-2 Abgeändert (Abs. 2) durch StKB vom 26. Mai 2008 (Inkrafttreten: 1. August 2008).
-
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
-3
-
-411.011
-
 dieses Schuljahres nicht mehr als Dienstjahr angerechnet. Erst das nachfolgende
 Schuljahr gilt als 1. Dienstjahr.
 2
@@ -137,6 +113,17 @@ Die Stufenerhöhung wird gewährt:
 a) bei einem Pflichtpensum von 31 Lektionen ab 15 Lektionen
 b) bei einem Pflichtpensum von 29 Lektionen ab 14 Lektionen
 Bei tieferen Pensen wird die Stufenerhöhung jedes zweite Jahr gewährt.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+1 Neue Fassung durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013).
+2 Abgeändert (Abs. 2) durch StKB vom 17. März 2009 (Inkrafttreten: 1. Januar 2009). Neue Fassung
+durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013).
+3 Abgeändert (Abs. 2) durch StKB vom 26. Mai 2008 (Inkrafttreten: 1. August 2008).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+3
+
+411.011
+
 3
 
 Bei Neuanstellungen werden in der Regel nur Tätigkeiten im Schulbereich voll als
@@ -146,56 +133,74 @@ an den Dienstjahren anrechnen.
 4
 
 Sind die Leistungen einer Lehrkraft ungenügend, kann der Schulrat nach Rücksprache mit dem Schulamt bzw. auf dessen Antrag eine Stufenerhöhung verweigern.
-Art. 8
+Art. 81
 1
 
-Die Lehrkräfte erhalten nach 10, 20, 30 und 40 Dienstjahren eine Treueprämie im
-Betrage eines 14. Monatslohnes, der gleich berechnet wird wie der 13. Monatslohn.
+Die Lehrkräfte erhalten nach 10, 20, 30 und 40 Dienstjahren als Treueprämie ein
+zusätzliches Monatsgehalt, nach 15, 25, 35 Dienstjahren ein halbes zusätzliches
+Monatsgehalt.
 
 Treueprämie
 
 2
 
-Nach 15, 25, 35 Dienstjahren beträgt die Treueprämie die Hälfte des 14. Monatslohnes.
+Für die Bemessung der Treueprämie wird auf den durchschnittlichen Beschäftigungsgrad während den letzten fünf anrechenbaren Dienstjahren vor Ausrichtung
+der Treueprämie abgestellt. Massgeblich ist das Lohnniveau zum Zeitpunkt der
+Ausrichtung der Treueprämie.
 3
 
-Die Treueprämien werden an Lehrkräfte ausbezahlt, sofern sie seit mindestens
-zehn Jahren von einer Schulgemeinde im Kanton angestellt sind.
-4
+Für die Berechnung der Dienstzeit gilt:
 
-Bei unterschiedlichen Jahrespensen wird der 14. Monatslohn nach den Pensen der
-letzten drei Jahre berechnet.
-5
+1.
 
-Die Auszahlung erfolgt in der Regel mit dem Juligehalt.
+Unbezahlte oder bezahlte Urlaube von je mehr als einem Monat werden nicht
+an die Dienstzeit angerechnet.
 
-6
+2.
 
-Der Schulrat kann den Bezug der vollen Treueprämie in Form eines Urlaubes von
-vier Wochen oder eines Urlaubes von zwei Wochen verbunden mit der Auszahlung
-des halben Monatsgehaltes nach Abs. 1 dieses Artikels bewilligen.
-7
+Dienstzeiten in verschiedenen Schulgemeinden im Kanton werden zusammengezählt.
 
-Ein Urlaub muss ein halbes Jahr im Voraus beim Schulrat anbegehrt werden.
-Art. 91
-Art. 10
+3.
+
+Die früher in einer Schulgemeinde im Kanton geleistete Dienstzeit wird an die
+laufende Dienstzeit angerechnet, sofern sie insgesamt mindestens ein halbes
+Jahr ausmacht.
+Art. 92
 
 1
 
-Lehrkräfte mit stufenentsprechender Ausbildung erhalten für Stellvertretungen den
-ihren Dienstjahren entsprechenden Lohn der unterrichteten Stufe inkl. 13. Monatsgehalt.
+Die Treueprämie kann mit Einwilligung des Schulrats statt in Geld ganz oder teilweise in Ferien bezogen werden, wobei ein volles Monatsgehalt vier Ferienwochen
+entspricht. Ein gemischter Bezug ist nur mit ganzen Ferienwochen möglich.
+2
 
-1 Aufgehoben durch StKB vom 16. Mai 2006.
+Ein Gesuch um Bezug in Ferien ist dem Schulrat ein halbes Jahr im Voraus einzureichen.
+3
 
-Vergütungen bei
-Stellvertretungen
+Die Auszahlung erfolgt in der Regel mit dem Juli-Gehalt.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+4
+
+Die Treueprämie ist nicht pensionskassenversichert.
+
+1 Neue Fassung durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013).
+2 Eingefügt durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013).
+
+Bezug der Treueprämie
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 411.011
 
 4
 
+Art. 10
+Vergütungen bei
+Stellvertretungen
+
+1
+
+Lehrkräfte mit stufenentsprechender Ausbildung erhalten für Stellvertretungen den
+ihren Dienstjahren entsprechenden Lohn der unterrichteten Stufe inkl. 13. Monatsgehalt.
 2
 
 Lehrkräfte ohne entsprechende Ausbildung erhalten für Stellvertretungen das Gehalt der 1. Stufe der entsprechenden Klasse ohne 13. Monatsgehalt; der Schulrat
@@ -250,19 +255,19 @@ ab 20. Dienstjahr.
 2
 
 Allfällige Taggelder oder Renten sind vom Gehalt abzuziehen.
-Art. 14
-
-Mutterschaftsentschädigung
-
-Für die Entschädigung der Lehrerin bei Mutterschaft gelten Art. 16b ff. des Bundesgesetzes über Erwerbsersatz für Dienstleistende und bei Mutterschaft vom 3. Oktober 2003 (Erwerbsersatzgesetz, EOG).
 
 1 Abgeändert (Abs. 5) durch StKB vom 14. August 2006.
 2 Abgeändert und in zwei Absätze aufgeteilt durch StKB vom 14. August 2006.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 5
 
 411.011
+
+Art. 14
+Für die Entschädigung der Lehrerin bei Mutterschaft gelten Art. 16b ff. des Bundesgesetzes über Erwerbsersatz für Dienstleistende und bei Mutterschaft vom 3. Oktober 2003 (Erwerbsersatzgesetz, EOG).
+
+Mutterschaftsentschädigung
 
 Art. 15
 Während des Besuchs der Intensivfortbildungskurse wird der Lohn ausbezahlt, der
@@ -307,34 +312,34 @@ Art. 171
 
 Bezahlter Urlaub wird in folgenden Fällen gewährt:
  Eigene Heirat
-2 Tage
  Teilnahme an der Hochzeit von Kindern, Geschwistern, Eltern
 und Patenkindern, sofern die Hochzeit auf einen Arbeitstag fällt
-1 Tag
  Niederkunft der Ehefrau
-2 Tage
  Todesfälle von Ehepartnern, Lebenspartnern, Kindern und Eltern
-3 Tage
  Todesfälle von näheren Verwandten und Bekannten, für die Teilnahme an der Beerdigung, sofern diese auf einen Arbeitstag fällt
-bis 1 Tag
  bei Wohnungswechsel, sofern das Anstellungsverhältnis nicht
 gekündigt ist
-1 Tag
 – Entlassung aus der Militärdienstpflicht
-½ Tag
-2
-Es besteht kein Anspruch auf bezahlten Urlaub, wenn einer der angeführten Gründe während der Schulferien oder während der unterrichtsfreien Zeit anfällt.
-
 1 Bisheriger Artikel in zwei Absätze aufgeteilt durch StKB vom 14. August 2006.
 
 Bezahlter Urlaub
+2 Tage
+1 Tag
+2 Tage
+3 Tage
+bis 1 Tag
+1 Tag
+½ Tag
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 411.011
 
 6
 
+2
+
+Es besteht kein Anspruch auf bezahlten Urlaub, wenn einer der angeführten Gründe während der Schulferien oder während der unterrichtsfreien Zeit anfällt.
 Art. 18
 Lohnfortzahlung
 im Todesfall
@@ -373,7 +378,7 @@ Die berufliche Vorsorge richtet sich nach den Bestimmungen über die Kantonale
 Versicherungskasse. Überpensen können nicht versichert werden.
 B. Arbeitszeit der Lehrkräfte
 
-Art. 21
+Art. 211
 Gesamtarbeitszeit
 
 Die jährliche Gesamtarbeitszeit für Lehrkräfte aller Schulstufen umfasst die vergleichbare Arbeitszeit der öffentlichen Verwaltung, nämlich:
@@ -383,11 +388,11 @@ c)
 
 42 Stunden pro Woche;
 vier Wochen Ferien;
-fünf Wochen ab dem 50. Altersjahr. Die Abgeltung der 5. Ferienwoche ab dem
-50. Altersjahr erfolgt mit Altersentlastung ab dem 57. Altersjahr in Form von
-zwei Wochenlektionen.
+der Anspruch auf eine zusätzliche Ferienwoche, wie sie das Staatspersonal erhält, richtet sich nach Art. 10 der Schulverordnung.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+1 Abgeändert (lit. c) durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 7
 
 411.011
@@ -445,6 +450,7 @@ c)
 
 d)
 e)
+f)
 
 Unterrichtsplanung: Jahresplanung, Semester- und/oder Quartalsplanung sowie Lektionsplanung;
 Vor- und Nachbereitung des Unterrichts mit Korrekturen, Bereitstellung von Materialien, Vorbereitung und Organisation von Projekten, Schulreisen, Sporttagen usw.;
@@ -452,23 +458,22 @@ Betreuung und Beratung von Schülern, Zusammenarbeit mit den Eltern, Schülerges
 Schulbehörden und den schulischen Diensten;
 Fort- und Weiterbildung: Besuch von Kursen, Studium von Fachliteratur, persönliche Standortbestimmung;
 Administrative Aufgaben, Erstellen von Zeugnissen und Schulberichten etc.;
+Gemeinschaftsaufgaben: Stufenkonferenzen, Teamsitzungen, Mitarbeit in Arbeitsgruppen;
 
 1 Abgeändert (Abs. 1) durch StKB vom 26. Mai 2008 (Inkrafttreten: 1. August 2008).
 
 Unterrichtsfreie
 Zeit
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 411.011
 
-f)
 g)
 h)
 
 8
 
-Gemeinschaftsaufgaben: Stufenkonferenzen, Teamsitzungen, Mitarbeit in Arbeitsgruppen;
 Die für die jeweilige Stufe notwendige Präsenz in den Pausen, vor und nach
 der Unterrichtszeit;
 Die durch das Schulamt organisierte, obligatorische Weiterbildung.
@@ -519,7 +524,7 @@ vorgängigen Erlaubnis des Schulamtes. Der Kanton übernimmt keine Entschädigun
 
 1 Eingefügt durch StKB vom 16. Mai 2006.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 9
 
 411.011
@@ -568,13 +573,14 @@ Art 19 Abs. 2 und 3 dieses Beschlusses treten am 1. Januar 2006 in Kraft.
 Übergangsbestimmungen
 Inkrafttreten
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 411.011
 
 10
 
-Besoldung für Lehrkräfte für das Schuljahr 2012/2013
+Besoldung der Lehrkräfte für das Schuljahr 2013/2014
+(Entscheid der Schulrätekonferenz vom 19. Juni 2013)
 Stufe
 
 Kindergarten
@@ -582,8 +588,8 @@ Kindergarten
 Primar
 
 Sek I
-
 Schulische Heilpädagogen
+
 1
 2
 3
