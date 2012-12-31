@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "161.115"
 title: "Arbeitszeitverordnung"
 lang: "de"
-version: "2005-11-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/161.115/versions/599/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/161.115/versions/1542/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1151"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Arbeitszeitverordnung
 
 (AZV)
 
-Vom 01.09.1999 (Stand 01.11.2005)
+Vom 01.09.1999 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -33,9 +33,9 @@ beschliesst:
 
 ###### § 2 Zuständigkeiten
 
-<sup>1</sup> Der Vollzug dieser Verordnung obliegt den Departementen, dem Obergericht sowie der Staatskanzlei. Sie bezeichnen innerhalb ihrer Organisation die zuständigen Stellen und Personen.
+<sup>1</sup> Der Vollzug dieser Verordnung obliegt den Departementen, der Justizleitung sowie der Staatskanzlei. Sie bezeichnen innerhalb ihrer Organisation die zuständigen Stellen und Personen. \*
 
-<sup>2</sup> Die Abteilung Personal und Organisation berät und unterstützt die Departemente, das Obergericht sowie die Staatskanzlei bei der Umsetzung. Sie überprüft den vorschriftsgemässen Vollzug.
+<sup>2</sup> Die Abteilung Personal und Organisation berät und unterstützt die Departemente, die Justizleitung sowie die Staatskanzlei bei der Umsetzung. Sie überprüft den vorschriftsgemässen Vollzug. \*
 
 ## 1.2. Betriebszeit
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>2</sup> Im Interesse der Öffentlichkeit und der Kunden oder aus betrieblichen Gründen legen die Departemente, die Gerichte sowie die Staatskanzlei für einzelne Dienststellen nötigenfalls zusätzliche Betriebszeiten fest.
 
-<sup>3</sup> Reduktionen der Betriebszeiten gemäss Absatz 1 bedürfen der Genehmigung des Regierungsrates bzw. des Obergerichts.
+<sup>3</sup> Reduktionen der Betriebszeiten gemäss Absatz 1 bedürfen der Genehmigung des Regierungsrates bzw. der Justizleitung. \*
 
 ###### § 4 Weihnachten / Neujahr
 
@@ -102,9 +102,9 @@ beschliesst:
 
 <sup>3</sup> Kurze dienstliche Arbeiten ausserhalb der Büroräumlichkeiten mit Rückkehr zum Arbeitsplatz am gleichen Vor- oder Nachmittag sind nicht festzuhalten.
 
-<sup>4</sup> Die Departemente, das Obergericht und die Staatskanzlei können Weisungen für die in ihrem Bereich geltende Erfassung der Arbeitszeit erlassen.
+<sup>4</sup> Die Departemente, die Justizleitung und die Staatskanzlei können Weisungen für die in ihrem Bereich geltende Erfassung der Arbeitszeit erlassen. \*
 
-<sup>5</sup> Der Regierungsrat und die Verwaltungskommission des Obergerichts können Ausnahmen von der Pflicht zur Arbeitszeiterfassung beschliessen. \*
+<sup>5</sup> Der Regierungsrat und die Justizleitung können Ausnahmen von der Pflicht zur Arbeitszeiterfassung beschliessen. \*
 
 ###### § 11 Monatsabrechnung
 
@@ -293,6 +293,11 @@ Pfirter
 | 21.09.2005 | 01.11.2005 | § 26 Abs. 2 | aufgehoben | 2005 S. 478 |
 | 21.09.2005 | 01.11.2005 | § 26 Abs. 3 | aufgehoben | 2005 S. 478 |
 | 21.09.2005 | 01.11.2005 | § 26 Abs. 4 | aufgehoben | 2005 S. 478 |
+| 27.06.2012 | 01.01.2013 | § 2 Abs. 1 | geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 2 Abs. 2 | geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 3 Abs. 3 | geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 10 Abs. 4 | geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 10 Abs. 5 | geändert | 2012/5-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -300,8 +305,13 @@ Pfirter
 |---|---|---|---|---|
 | Erlass | 01.09.1999 | 01.01.2000 | Erstfassung | 1999 S. 219 |
 | Ingress | 21.09.2005 | 01.11.2005 | geändert | 2005 S. 478 |
+| § 2 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 2 Abs. 2 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 3 Abs. 3 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 4 Abs. 1 | 25.08.2004 | 01.11.2004 | geändert | 2004 S. 115 |
+| § 10 Abs. 4 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 10 Abs. 5 | 20.10.2004 | 01.11.2004 | eingefügt | 2004 S. 289 |
+| § 10 Abs. 5 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 24 Abs. 1 | 21.09.2005 | 01.11.2005 | geändert | 2005 S. 478 |
 | § 24 Abs. 2 | 21.09.2005 | 01.11.2005 | geändert | 2005 S. 478 |
 | § 24 Abs. 3 | 21.09.2005 | 01.11.2005 | geändert | 2005 S. 478 |
