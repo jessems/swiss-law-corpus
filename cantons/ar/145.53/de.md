@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "145.53"
 title: "Verordnung über den Anwaltstarif"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/8403/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/8407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2312"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über den Anwaltstarif
-vom 14. März 1995 (Stand 1. Januar 2011)
+vom 14. März 1995 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 66 und 90 Abs. 3 der Zivilprozessordnung vom 27. April
@@ -47,12 +47,12 @@ Von den Entschädigungen gemäss dieser Verordnung kann abgewichen
 werden, wenn sie in einem krassen Missverhältnis zu den geleisteten Bemühungen stehen.
 
 1)
-2)
 
 ZPO (bGS 231.1)
 Art. 18 f.
-
-555
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 555
+2)
 
 1
 
@@ -143,7 +143,7 @@ a) Anwendungsbereich
 
 1
 
-Die Bemessung nach Streitwert kommt in Zivilprozessen und bei Verwaltungsgerichtsklagen mit bestimmtem oder bestimmbarem Streitwert1) zur Anwendung.
+Die Bemessung nach Streitwert kommt in Zivilprozessen und bei Verwaltungsgerichtsklagen mit bestimmtem oder bestimmbarem Streitwert 1) zur Anwendung.
 Art. 9
 
 b) mittleres Honorar
@@ -188,7 +188,17 @@ Fr. 37 600.– + 1,2%
 
 Das Honorar schliesst die vorprozessualen Bemühungen und ein allfälliges
 Vermittlungsverfahren ein.
+
+1)
+
+vgl. Art. 115 ZPO (bGS 231.1)
+
+3
+
+145.53
 Art. 10
+
+Ausserrhodische Gesetzessammlung
 
 2. im summarischen Verfahren
 
@@ -198,20 +208,8 @@ Im summarischen Verfahren ermässigt sich das mittlere Honorar auf 10 bis
 50 Prozent.
 2
 
-Vorbehalten bleibt Art. 68 Abs. 1 der Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs2).
-
-1)
-2)
-
-vgl. Art. 115 ZPO (bGS 231.1)
-SR 281.35
-
-3
-
-145.53
+Vorbehalten bleibt Art. 68 Abs. 1 der Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs1).
 Art. 11
-
-Ausserrhodische Gesetzessammlung
 
 c) Grundhonorar
 
@@ -258,40 +256,43 @@ aufwendige Vergleichsverhandlungen.
 
 Der einzelne Zuschlag beträgt 10 bis 40 Prozent des Grundhonorars. Die
 Zuschläge dürfen insgesamt das Grundhonorar in der Regel nicht überschreiten.
+
+1)
+
+4
+
+SR 281.35
+
+Ausserrhodische Gesetzessammlung
+
 Art. 13
 1
 
-Die pauschale Bemessung kommt zur Anwendung:
-
-a)
-b)
-c)
-2
+145.53
 
 Honorarpauschale
 a) Anwendungsbereich
 
-in Ehe-, Verwandtschafts- und Vormundschaftssachen,
+Die pauschale Bemessung kommt zur Anwendung:
+
+a) * in Ehe- und Verwandtschaftssachen und im Bereich des Kindes- und
+Erwachsenenschutzes,
+b)
 im Strafverfahren,
-vor Verwaltungsgericht.
+c)
+vor Obergericht in Verwaltungssachen.
+2
 
-In Ehe-, Verwandtschafts- und Vormundschaftssachen sowie im Strafverfahren kann der Rechtsanwalt oder die Rechtsanwältin das Honorar nach
-Zeitaufwand bemessen.
-
-4
-
-Ausserrhodische Gesetzessammlung
-
+In Ehe- und Verwandtschaftssachen und im Bereich des Kindes- und Erwachsenenschutzes sowie im Strafverfahren kann der Rechtsanwalt oder
+die Rechtsanwältin das Honorar nach Zeitaufwand bemessen. *
 Art. 14
-
-145.53
 
 b) Ehe-, Verwandtschafts- und Vormundschaftssachen
 
 1
 
-In Ehe-, Verwandtschafts- und Vormundschaftssachen beträgt das Honorar
-pauschal Fr. 1 200.– bis Fr. 6 500.–.
+In Ehe- und Verwandtschaftssachen und im Bereich des Kindes- und Erwachsenenschutzes beträgt das Honorar pauschal Fr. 1 200.– bis Fr. 6
+500.–. *
 2
 
 Für vorsorgliche Massnahmen kann ein Zuschlag von 10 bis 40 Prozent erhoben werden.
@@ -321,12 +322,18 @@ d) Verfahren vor dem Obergericht in Verwaltungssachen *
 
 1
 
-Im Verfahren vor dem Obergericht in Verwaltungssachen beträgt das Honorar pauschal Fr. 1 000.– bis Fr. 10 000.–. *
+Im Verfahren vor dem Obergericht in Verwaltungssachen beträgt das
+Honorar pauschal Fr. 1 000.– bis Fr. 10 000.–. *
 2
 
 In aussergewöhnlich aufwendigen Verfahren kann das Honorar um die
 Hälfte erhöht werden.
+5
+
+145.53
 3
+
+Ausserrhodische Gesetzessammlung
 
 Vorbehalten bleibt Art. 8.
 
@@ -336,7 +343,8 @@ e) Bemessungskriterien
 
 1
 
-Innerhalb des für eine Pauschale gesetzten Rahmens richtet sich das Honorar nach den besonderen Umständen des Falles.
+Innerhalb des für eine Pauschale gesetzten Rahmens richtet sich das
+Honorar nach den besonderen Umständen des Falles.
 2
 
 In Betracht fallen namentlich:
@@ -349,13 +357,8 @@ Art und Umfang der Bemühungen,
 die Schwierigkeit des Falles,
 die wirtschaftlichen Verhältnisse der Beteiligten.
 
-5
-
-145.53
 Art. 18
 1
-
-Ausserrhodische Gesetzessammlung
 
 Bemessung nach Zeitaufwand
 a) Anwendungsbereich
@@ -390,11 +393,23 @@ a)
 b)
 c)
 
+1)
+2)
+
+6
+
 über Fr. 250 000.– auf Fr. 300.–
 über Fr. 500 000.– auf Fr. 350.–
 über Fr. 1 000 000.– auf Fr. 400.–
 
+Vgl. Art. 18 und Art. 20 Strafprozessordnung (StPO; SR 312.0)
+vgl. Art. 11
+
+Ausserrhodische Gesetzessammlung
+
 Art. 20
+
+145.53
 
 Rechtsmittelverfahren
 
@@ -416,25 +431,12 @@ Unvollständige Verfahren
 
 Im ordentlichen Zivilverfahren beträgt das Honorar für einen Verfahrensabschnitt:
 a)
-1)
-2)
-
-6
-
-für das Vermittlungsverfahren bis zu 20 Prozent,
-
-Vgl. Art. 18 und Art. 20 Strafprozessordnung (StPO; SR 312.0)
-vgl. Art. 11
-
-Ausserrhodische Gesetzessammlung
-
 b)
 c)
 d)
 2
 
-145.53
-
+für das Vermittlungsverfahren bis zu 20 Prozent,
 für den Schriftenwechsel bis zu 75 Prozent,
 für die mündliche Verhandlung bis zu 50 Prozent,
 für das Rechtsmittelverfahren mit mündlicher Verhandlung bis zu 90
@@ -471,6 +473,12 @@ Fr. –.70 je Kilometer für die Benützung eines Personenwagens.
 Die Kosten für Kopien eigener Eingaben, die Anschaffung von Fachliteratur
 und die Benützung juristischer Datenbanken sind durch das Honorar abgegolten.
 
+7
+
+145.53
+
+Ausserrhodische Gesetzessammlung
+
 IV. Unentgeltliche Rechtsverbeiständung und amtliche
 Verteidigung
 Art. 23
@@ -487,20 +495,8 @@ amtliche Verteidigung nach dem notwendigen Zeitaufwand1).
 
 Er erstattet die Barauslagen2).
 
-1)
-
-vgl. Art. 18
-vgl. Art. 23
-
-2)
-
-7
-
-145.53
 Art. 24
 1
-
-Ausserrhodische Gesetzessammlung
 
 Stundenansatz
 
@@ -508,7 +504,7 @@ Das Honorar beträgt Fr. 170.– je Stunde plus Mehrwertsteuer. *
 
 2
 
-Es ist insgesamt nicht höher als das nach Streitwert oder pauschal zu bemessende Honorar1).
+Es ist insgesamt nicht höher als das nach Streitwert oder pauschal zu bemessende Honorar3).
 Art. 25
 
 Rückwirkung der Bewilligung
@@ -537,9 +533,22 @@ aufzuführen und summarisch zu begründen.
 
 In sehr aufwendigen Verfahren können auf besonderes Gesuch hin Teilzahlungen erfolgen.
 
+1)
+2)
+3)
+
+8
+
+vgl. Art. 18
+vgl. Art. 23
+vgl. Art. 8 bis 17
+
+Ausserrhodische Gesetzessammlung
+
 V. Schlussbestimmungen
 Art. 27
 
+145.53
 (5.)
 
 Anwendbares Recht
@@ -556,22 +565,11 @@ Recht abgerechnet werden.
 
 Die Entschädigung für die unentgeltliche Rechtsverbeiständung und amtliche Verteidigung richtet sich nach dem im Zeitpunkt ihrer Bewilligung geltenden Recht.
 Art. 28
+1
 
 Inkrafttreten
 
-1
-
 Diese Verordnung tritt am 1. Juli 1995 in Kraft.
-
-1)
-
-vgl. Art. 8 bis 17
-
-8
-
-Ausserrhodische Gesetzessammlung
-
-145.53
 
 2
 
@@ -595,52 +593,50 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 19.12.2006
-
-Inkrafttreten
-01.01.2007
-
-Element
-Art. 24 Abs. 1
-
-Änderung
-geändert
-
 07.12.2010
-
-01.01.2011
-
-Art. 16
-
-Titel geändert
-
 07.12.2010
-
-01.01.2011
-
-Art. 16 Abs. 1
-
-geändert
-
 07.12.2010
-
-01.01.2011
-
-Art. 18 Abs. 1,
-b)
-
-geändert
+11.12.2012
+11.12.2012
+11.12.2012
 
 10
 
-Fundstelle
-973 / Abl.
-2006, S. 1125
-1180 / Abl.
-2010, S. 1505
-1180 / Abl.
-2010, S. 1505
-1180 / Abl.
-2010, S. 1505
+Inkrafttreten
+01.01.2007
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+Art. 24 Abs. 1
+Art. 16
+Art. 16 Abs. 1
+Art. 18 Abs. 1, b)
+Art. 13 Abs. 1, a)
+Art. 13 Abs. 2
+Art. 14 Abs. 1
+
+Änderung
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+973 / 2006, S. 1125
+1180 / 2010, S. 1505
+1180 / 2010, S. 1505
+1180 / 2010, S. 1505
+1241 / 2012, S. 1504
+1241 / 2012, S. 1504
+1241 / 2012, S. 1504
 
 Ausserrhodische Gesetzessammlung
 
@@ -648,49 +644,48 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 13 Abs. 1, a)
+Art. 13 Abs. 2
+Art. 14 Abs. 1
 Art. 16
-
-Beschluss
-07.12.2010
-
-Inkrafttreten
-01.01.2011
-
-Änderung
-Titel geändert
-
 Art. 16 Abs. 1
-
-07.12.2010
-
-01.01.2011
-
-geändert
-
-Art. 18 Abs. 1,
-b)
+Art. 18 Abs. 1, b)
 Art. 24 Abs. 1
 
+Beschluss
+11.12.2012
+11.12.2012
+11.12.2012
 07.12.2010
-
-01.01.2011
-
-geändert
-
+07.12.2010
+07.12.2010
 19.12.2006
 
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2011
 01.01.2007
 
+Änderung
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
 geändert
 
-Fundstelle
-1180 / Abl.
-2010, S. 1505
-1180 / Abl.
-2010, S. 1505
-1180 / Abl.
-2010, S. 1505
-973 / Abl.
-2006, S. 1125
+Lf. Nr. / Abl.
+1241 / 2012, S. 1504
+1241 / 2012, S. 1504
+1241 / 2012, S. 1504
+1180 / 2010, S. 1505
+1180 / 2010, S. 1505
+1180 / 2010, S. 1505
+973 / 2006, S. 1125
 
 11
