@@ -3,500 +3,338 @@ jurisdiction: "TG"
 number: "641.8"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/92114/de"
+version: "2013-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/641.8/versions/2190/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18443"
-format: "pdf"
+format: "lexwork"
 ---
 
 641.8
 
 Gesetz über die Erbschafts- und Schenkungssteuer
-vom 15. Juni 1989 1)
-
-§ 1
-Der Kanton erhebt eine Erbschafts- und Schenkungssteuer.
-
-Gegenstand
-
-I. Steuerpflicht
-§ 2
-1
-Die Steuerpflicht besteht, wenn
-a. der Erblasser seinen letzten Wohnsitz im Kanton hatte oder der Erbgang im Kanton eröffnet wurde;
-b. der Schenker im Zeitpunkt der Zuwendung seinen Wohnsitz im
-Kanton hat;
-c. im Kanton gelegene Grundstücke oder Rechte an solchen übergehen.
-2
-Im internationalen Verhältnis besteht die Steuerpflicht ferner, wenn im
-Kanton gelegenes bewegliches Vermögen übergeht.
-3
-Bei interkantonalen und internationalen Beziehungen bleiben Bundesrecht und Staatsverträge vorbehalten.
-§ 3
-1
-Der Erbschaftssteuer unterliegen alle Vermögensübergänge aufgrund
-gesetzlichen Erbrechtes oder einer Verfügung von Todes wegen.
-2
-Steuerbar sind insbesondere Vermögensübergänge aufgrund von Erbvertrag oder letztwilliger Verfügung, namentlich durch Erbeinsetzung
-oder Vermächtnis, Schenkung auf den Todesfall, Errichtung einer Stiftung
-auf den Todesfall oder Nacherbeneinsetzung.
-§ 4
-1
-Der Schenkungssteuer unterliegen Zuwendungen unter Lebenden, soweit
-der Empfänger aus dem Vermögen eines anderen ohne entsprechende
-Gegenleistung bereichert wird.
-
-Anwendungsbereich
-
-Erbschaftssteuer
-
-Schenkungssteuer
-
-1) In Kraft gesetzt auf den 1. Januar 1990.
-
-1/2008
-
-1
-
-641.8
-
-Erbschafts- und Schenkungssteuer - G
-
-Steuerbar sind insbesondere Schenkungen an Erben oder Nichterben,
-Zuwendungen in Anrechnung auf die künftige Erbschaft, zur Errichtung
-einer Stiftung oder an eine bestehende Stiftung.
-2
-
-Ansprüche aus
-Versicherungen
-
-Steuerbefreiung
-juristischer
-Personen
-
-Steuerbefreiung
-bei natürlichen
-Personen
-
-§ 5
-1
-Versicherungsansprüche, die zufolge Todes übergehen oder zu Lebzeiten
-des Schenkers fällig werden, sind steuerbar, soweit sie nicht beim Empfänger der Einkommenssteuer unterliegen.
-2
-Kapitalleistungen aus Unfallversicherung oder aus Haftpflicht, die durch
-den Tod des Erblassers ausgelöst werden, unterliegen der Erbschaftssteuer
-nicht.
-§ 6
-1
-Von der Steuerpflicht sind juristische Personen des öffentlichen und
-privaten Rechtes mit Sitz im Kanton befreit, sofern sie auch gemäss dem
-Gesetz über die Staats- und Gemeindesteuern 1) nicht steuerpflichtig sind.
-2
-Vermögensübergänge an steuerbefreite ausserkantonale juristische Personen sind steuerfrei, sofern Gegenrecht gehalten wird.
-3
-Der Regierungsrat ist zum Abschluss von Gegenrechtsvereinbarungen
-ermächtigt.
-§ 7
-2)1 Der überlebende Ehegatte, bei eingetragener Partnerschaft die überlebende Partnerin oder der überlebende Partner sowie die Nachkommen
-des Erblassers oder Schenkers sind nicht steuerpflichtig.
-2
-Steuerbefreit sind ferner:
-a. 3) ...;
-b. 3) ...;
-c. der Übergang von Hausrat, der nicht der Vermögenssteuer unterliegt;
-d. 4) übliche Gelegenheitsgeschenke, Vermögensübergänge aufgrund gesetzlichen Erbrechtes oder einer Verfügung von Todes wegen bis zum
-Betrag von Fr. 5 000.–.
-
-1) 640.1
-2) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
-
-2008.
-
-3) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
-4) Fassung gemäss G vom 6. Juli 2005, in Kraft gesetzt auf den 1. Januar 2006.
-
-2
-
-1/2008
-
-Erbschafts- und Schenkungssteuer - G
-
-§ 8
-1
-Steuerpflichtig ist der Empfänger des übergehenden Vermögens (Erbe,
-Vermächtnisnehmer, Beschenkter, Begünstigter oder sonstiger Berechtigter).
-2
-Beim Übergang von Nutzniessungen oder wiederkehrenden Leistungen
-ist der Nutzniesser oder Leistungsempfänger steuerpflichtig.
-3
-Bei einer Nacherbeneinsetzung sind sowohl der Vor- als auch der Nacherbe steuerpflichtig.
-§ 9
-Der Steueranspruch entsteht
-a. bei Vermögensübergängen auf den Todesfall im Zeitpunkt, in dem
-der Erbgang eröffnet wird,
-b. bei Vermögensübergängen aus Nacherbschaft im Zeitpunkt, in dem
-die Vorerbschaft endigt,
-c. bei Schenkung im Zeitpunkt des Vollzugs,
-d. bei Vermögensübergängen mit aufschiebender Bedingung im Zeitpunkt, in dem die Bedingung eintritt.
-
-641.8
-
-Steuersubjekt
-
-Entstehung des
-Steueranspruches
-
-II. Steuerbemessung
-§ 10
-1
-Die Steuer wird vom Wert des übergehenden Vermögens im Zeitpunkt
-der Entstehung des Steueranspruches berechnet.
-2
-Die Bewertung erfolgt unter Vorbehalt der nachstehenden Bestimmungen nach den Vorschriften des Gesetzes über die Staats- und Gemeindesteuern 1).
-§ 11
-Für Nutzniessungen, Renten oder andere wiederkehrende Leistungen ist
-der Kapitalwert massgebend.
-2
-Ist das übergehende Vermögen mit einer Nutzniessung oder einer Verpflichtung zu einer wiederkehrenden Leistung belastet, wird der Kapitalwert der Belastung abgezogen. Dieser Abzug entfällt zur Hälfte, wenn der
-Nutzniesser oder Leistungsempfänger steuerfrei ist.
-1
-
-Bewertung
-
-Nutzniessung,
-wiederkehrende
-Leistungen
-
-1) 640.1
-
-1/2008
-
-3
-
-641.8
-
-Erbschafts- und Schenkungssteuer - G
-
-Nacherbeneinsetzung
-
-§ 12
-Bei einer Nacherbeneinsetzung, die sich nicht auf den Überrest beschränkt, ist beim Vermögensübergang auf den Vorerben der Kapitalwert
-der Vorerbschaft massgebend.
-
-Versicherungsleistungen
-
-§ 13
-Bei Vermögensübergängen aus Versicherungsvertrag ist für die Bewertung
-der Rückkaufswert oder die ausbezahlte Versicherungssumme massgebend.
-
-Abzüge
-
-Steuerfreie
-Beträge
-
-Steuersätze
-
-§ 14
-Für die Steuerbemessung werden abgezogen:
-a. die mit der Erbschaft oder der lebzeitigen Zuwendung übergehenden
-Schulden;
-b. die Kosten für Begräbnis und Grabunterhalt;
-c. Ansprüche der Hausgenossen gemäss Artikel 606 ZGB 1);
-d. 2) ...;
-e. Aufwendungen, die ein Steuerpflichtiger zu Lebzeiten des Erblassers
-oder Schenkers für den ihm zukommenden Vermögensanfall gemacht
-hat;
-f. die Auslagen für die Abwicklung des Erbganges und die Kosten der
-Testamentsvollstreckung;
-g. Gerichts- und Anwaltskosten für Ungültigkeits-, Herabsetzungs- oder
-Erbschaftsklagen.
-§ 15
-Von den steuerbaren Vermögensübergängen sind abzuziehen
-a. 2) ...,
-b. für jeden Elternteil
-Fr. 020 000.–,
-c. für dauernd pflege- und unterstützungsbedürftige
-Personen
-Fr. 100 000.–.
-§ 16
-1
-Die einfache Steuer beträgt
-a. 2) ...,
-b. für Eltern
-
-2 %,
-
-1) SR 210
-2) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
-
-4
-
-1/2008
-
-Erbschafts- und Schenkungssteuer - G
-
-641.8
-
-c.
-
-für Grosseltern, Geschwister, Stiefkinder, Schwiegerkinder
-sowie Pflegekinder, die mindestens zwei Jahre in einem
-Pflegeverhältnis zum Erblasser oder Schenker gestanden
-haben,
-4 %,
-d. für Onkel, Tanten und Nachkommen von Geschwistern
-6 %,
-e. für übrige erbberechtigte Personen und Nichtverwandte
-8 %.
-2
-Für Nacherben ist das Verwandtschaftsverhältnis zum ersten Erblasser
-massgebend.
-1)3 Der Steuersatz reduziert sich auf die Hälfte für Steuerpflichtige, die
-zum Zwecke der Weiterführung des Unternehmens mindestens 40 Prozent
-Anteile an einer Personenunternehmung oder am Grund- oder Stammkapital einer juristischen Person durch Schenkung, Erbvorbezug oder
-Erbteilung übernehmen. Die Reduktion gilt nur mit Bezug auf die unternehmerischen Vermögenswerte. Sie fällt nachträglich dahin und die
-Differenz wird nachbesteuert, wenn die Vermögenswerte innert zehn
-Jahren seit der Übernahme veräussert werden. Der Regierungsrat kann
-Anteile an Finanzgesellschaften ausnehmen.
-§ 17
-Auf der einfachen Steuer wird ein Zuschlag erhoben. Dieser beträgt
-a. 0,5 % je Fr. 1000.– bis zu einem steuerbaren Vermögensanfall von
-Fr. 500 000.–,
-b. einheitlich 250 % bei einem steuerbaren Vermögensanfall von über
-Fr. 500 000.–.
-§ 18
-1
-Bei mehreren Vermögensübergängen vom gleichen Erblasser oder
-Schenker an denselben Empfänger richtet sich der Steuersatz nach dem
-Gesamtbetrag. Der steuerfreie Betrag wird insgesamt nur einmal abgezogen.
-2
-Ist ein Empfänger nur für einen Teil des übergehenden Vermögens im
-Kanton steuerpflichtig, bestimmt sich die Steuer nach dem Ansatz für den
-gesamten Vermögensanfall.
-3
-Wird ein Steuerpflichtiger durch den Erblasser oder Schenker von der
-Bezahlung der Steuer entlastet, erhöht sich der steuerpflichtige Betrag um
-das Steuerbetreffnis.
-
-Zuschlag
-
-Berechnungsregeln
-
-1) Eingefügt
-
-durch G betreffend die Änderung des G über die Staats- und
-Gemeindesteuern vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-
-1/2008
-
-5
-
-641.8
-
-Adoptivverwandtschaft
-
-Erbschafts- und Schenkungssteuer - G
-
-§ 19
-Die durch Adoption begründete Verwandtschaft ist der auf Abstammung
-beruhenden gleichgestellt.
-
-III. Verfahren
-Allgemeines
-
-Meldepflicht
-
-Deklarationspflicht
-
-Erbschaftssteuerinventar
-
-§ 20
-Auf das Veranlagungsverfahren, das Rechtsmittelverfahren, das Revisions- und Berichtigungsverfahren sowie das Nachsteuer- und Steuerstrafverfahren werden unter Vorbehalt der nachstehenden Bestimmungen die
-Vorschriften des Gesetzes über die Staats- und Gemeindesteuern 1) sinngemäss angewendet.
-§ 21
-Die Zivilstandsämter geben der Steuerverwaltung und dem zuständigen
-Notariat von jedem Todesfall sofort Kenntnis.
-2
-Die Grundbuchämter teilen alle Handänderungen von Liegenschaften
-infolge Erbvorbezugs, Erbgangs oder Schenkung der Steuerverwaltung
-mit.
-1
-
-§ 22
-Der Empfänger einer Zuwendung unter Lebenden hat diese in der nächsten Hauptveranlagung der Staats- und Gemeindesteuern zu deklarieren.
-§ 23
-1
-Hat ein Todesfall voraussichtlich eine Erbschaftssteuer zur Folge, nimmt
-die Inventarbehörde ein Inventar auf.
-2
-In das Inventar aufzunehmen oder darin vorzumerken sind der Nachlass
-sowie alle Tatsachen, die für die Veranlagung der Erbschaftssteuer von
-Bedeutung sind.
-3
-Die Bestimmungen des Gesetzes über die Staats- und Gemeindesteuern 1)
-über das Nachlassinventar gelten sinngemäss auch für das Erbschaftssteuerinventar.
-4
-Wird bereits aufgrund anderer gesetzlicher Bestimmungen ein Inventar
-aufgenommen, bildet dieses die Grundlage für das Erbschaftssteuerinventar.
-1) 640.1
-
-6
-
-1/2008
-
-641.8
-
-Erbschafts- und Schenkungssteuer - G
-
-5
-
-Die Steuerverwaltung überprüft das Inventar.
-
-§ 24
-Das Erbschaftssteuerinventar ist Grundlage für die Berechnung der Erbschaftssteuer.
-§ 25
-Die Veranlagung der Erbschaftssteuer erfolgt unter Vorbehalt der Genehmigung der Steuerverwaltung durch das zuständige Notariat, jene der
-Schenkungssteuer durch die Steuerverwaltung.
-§ 26
-Die Geheimhaltung richtet sich sinngemäss nach den Bestimmungen des
-Gesetzes über die Staats- und Gemeindesteuern 1).
-§ 27
-1
-Das Recht, eine Steuer zu veranlagen, verjährt zehn Jahre nach Entstehung des Steueranspruchs.
-2
-Die Verjährung beginnt nicht oder steht still während der Dauer eines
-Prozesses, dessen Ausgang für die Steuerveranlagung von Bedeutung sein
-kann.
-
-Veranlagungsgrundlagen
-
-Zuständigkeit
-
-Geheimhaltung
-
-Veranlagungsverjährung
-
-§ 28 2)
-Gegen die Steuerveranlagung kann der Steuerpflichtige innert 30 Tagen
-bei der Steuerverwaltung schriftlich Einsprache erheben.
-
-Einsprache
-
-§ 29 2)
-Gegen den Entscheid der Steuerverwaltung kann der Steuerpflichtige
-innert 30 Tagen bei der Steuerrekurskommission Rekurs erheben.
-
-Rekurs
-
-§ 30
-Gegen den Entscheid der Steuerrekurskommission können sowohl der
-Steuerpflichtige als auch die Steuerverwaltung innert 20 Tagen beim
-Verwaltungsgericht Beschwerde führen.
-
-Beschwerde
-
-1) 640.1
-2) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
-
-1/2008
-
-7
-
-641.8
-
-Erbschafts- und Schenkungssteuer - G
-
-Revision,
-Berichtigung
-
-§ 31
-Für Revision oder Berichtigung rechtskräftiger Veranlagungen ist die
-Behörde zuständig, die den Entscheid gefällt hat, bei Veranlagungen der
-Notariate die Steuerverwaltung.
-
-IV. Steuerbezug
-Bezug
-
-Haftung
-
-Sicherstellung
-
-Zahlungsfrist,
-Verzugszins
-
-Bezugsverjährung
-
-§ 32
-1
-Die Erbschafts- und Schenkungssteuern werden durch das Departement
-für Finanzen und Soziales 1) bezogen.
-2
-Die Erbschaftssteuer wird für jeden Erben oder Vermächtnisnehmer
-einzeln berechnet, jedoch gesamthaft von der Erbmasse bezogen.
-§ 33
-1
-Für die Erbschaftssteuern haften Erben oder Vermächtnisnehmer
-solidarisch bis zum Betrag ihrer Bereicherung.
-2
-Für die Schenkungssteuer haftet der Schenker solidarisch mit dem
-Steuerpflichtigen.
-§ 34
-1
-Die Sicherstellung richtet sich nach den Bestimmungen des Gesetzes
-über die Staats- und Gemeindesteuern 2).
-2
-Zuständig ist die Steuerverwaltung, bei Erbschaftssteuern ausserdem das
-Notariat.
-§ 35
-1
-Die Steuer ist innert 30 Tagen nach Rechtskraft der Veranlagung zu
-entrichten.
-2
-Nach diesem Zeitpunkt sind ohne Mahnung Verzugszinsen nach Massgabe des Gesetzes über die Staats- und Gemeindesteuern 2) geschuldet.
-§ 36
-Für die Bezugsverjährung gelten die Bestimmungen des Gesetzes über die
-Staats- und Gemeindesteuern 2) sinngemäss.
-
-1) Fassung gemäss RRB vom 18. November 1997.
-2) 640.1
-
-8
-
-1/2008
-
-Erbschafts- und Schenkungssteuer - G
-
-§ 37 1)
-1
-Über Gesuche um Stundung und Erlass entscheidet die Kantonale
-Steuerverwaltung.
-2
-Im Übrigen gelten die Bestimmungen des Gesetzes über die Staats- und
-Gemeindesteuern 2).
-
-641.8
-
-Erlass, Stundung
-
-V. Übergangs- und Schlussbestimmungen
-§ 38 3)
-§ 39
-Für Steuerfälle, in denen der Steueranspruch vor Inkrafttreten dieses Gesetzes entstanden ist, sowie für die bei Inkrafttreten hängigen Verfahren
-gelten die Bestimmungen des bisherigen Rechtes.
-§ 40
-Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
-
-Übergangsrecht
-
-Inkrafttreten
-
-1) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
-
-2008.
-
-2) 640.1
-3) Aufhebung bisherigen Rechtes, ABl. 1989, Seite 944.
-
-1/2008
-
-9
+
+(ESchG)
+
+vom 15.06.1989 (Stand 01.01.2013)
+
+###### § 1 Gegenstand
+
+<sup>1</sup> Der Kanton erhebt eine Erbschafts- und Schenkungssteuer.
+
+# 1. Steuerpflicht
+
+###### § 2 Anwendungsbereich
+
+<sup>1</sup> Die Steuerpflicht besteht, wenn
+
+- 1. der Erblasser seinen letzten Wohnsitz im Kanton hatte oder der Erbgang im Kanton eröffnet wurde;
+- 2. der Schenker im Zeitpunkt der Zuwendung seinen Wohnsitz im Kanton hat;
+- 3. im Kanton gelegene Grundstücke oder Rechte an solchen übergehen.
+
+<sup>2</sup> Im internationalen Verhältnis besteht die Steuerpflicht ferner, wenn im Kanton gelegenes bewegliches Vermögen übergeht, das nach Staatsvertrag dem Betriebsstätte- oder dem Belegenheitsstaat zur Besteuerung zugewiesen wird. \*
+
+<sup>3</sup> Bei interkantonalen und internationalen Beziehungen bleiben Bundesrecht und Staatsverträge vorbehalten.
+
+###### § 3 Erbschaftssteuer
+
+<sup>1</sup> Der Erbschaftssteuer unterliegen alle Vermögensübergänge aufgrund gesetzlichen Erbrechtes oder einer Verfügung von Todes wegen.
+
+<sup>2</sup> Steuerbar sind insbesondere Vermögensübergänge aufgrund von Erbvertrag oder letztwilliger Verfügung, namentlich durch Erbeinsetzung oder Vermächtnis, Schenkung auf den Todesfall, Errichtung einer Stiftung auf den Todesfall oder Nacherbeneinsetzung.
+
+###### § 4 Schenkungssteuer
+
+<sup>1</sup> Der Schenkungssteuer unterliegen Zuwendungen unter Lebenden, soweit der Empfänger aus dem Vermögen eines anderen ohne entsprechende Gegenleistung bereichert wird.
+
+<sup>2</sup> Steuerbar sind insbesondere Schenkungen an Erben oder Nichterben, Zuwendungen in Anrechnung auf die künftige Erbschaft, zur Errichtung einer Stiftung oder an eine bestehende Stiftung.
+
+###### § 5 Ansprüche aus Versicherungen
+
+<sup>1</sup> Versicherungsansprüche, die zufolge Todes übergehen oder zu Lebzeiten des Schenkers fällig werden, sind steuerbar, soweit sie nicht beim Empfänger der Einkommenssteuer unterliegen.
+
+<sup>2</sup> Kapitalleistungen aus Unfallversicherung oder aus Haftpflicht, die durch den Tod des Erblassers ausgelöst werden, unterliegen der Erbschaftssteuer nicht.
+
+###### § 6 Steuerbefreiung juristischer Personen
+
+<sup>1</sup> Von der Steuerpflicht sind juristische Personen des öffentlichen und privaten Rechtes mit Sitz im Kanton befreit, sofern sie auch gemäss dem Gesetz über die Staats- und Gemeindesteuern (Steuergesetz, StG)[^1] nicht steuerpflichtig sind.
+
+<sup>2</sup> Vermögensübergänge an steuerbefreite ausserkantonale juristische Personen sind steuerfrei, sofern Gegenrecht gehalten wird.
+
+<sup>3</sup> Der Regierungsrat ist zum Abschluss von Gegenrechtsvereinbarungen ermächtigt.
+
+###### § 7 Steuerbefreiung bei natürlichen Personen
+
+<sup>1</sup> Der überlebende Ehegatte, bei eingetragener Partnerschaft die überlebende Partnerin oder der überlebende Partner sowie die Nachkommen des Erblassers oder Schenkers sind nicht steuerpflichtig. \*
+
+<sup>1<sup>bis</sup></sup> Den Nachkommen gleichgestellt sind Stiefkinder sowie Pflegekinder, die mindestens sieben Jahre in einem nach Massgabe des Bundesrechts begründeten Familienpflegeverhältnis zum Erblasser oder Schenker gestanden haben. Deren Nachkommen unterliegen der Steuerpflicht. Der Regierungsrat regelt die Ausführungsbestimmungen. \*
+
+<sup>2</sup> Steuerbefreit sind ferner:
+
+- 1.–2. \* …
+- 3. der Übergang von Hausrat, der nicht der Vermögenssteuer unterliegt;
+- 4. \* übliche Gelegenheitsgeschenke, Vermögensübergänge aufgrund gesetzlichen Erbrechtes oder einer Verfügung von Todes wegen bis zum Betrag von Fr. 5'000.
+
+###### § 8 Steuersubjekt
+
+<sup>1</sup> Steuerpflichtig ist der Empfänger des übergehenden Vermögens (Erbe, Vermächtnisnehmer, Beschenkter, Begünstigter oder sonstiger Berechtigter).
+
+<sup>2</sup> Beim Übergang von Nutzniessungen oder wiederkehrenden Leistungen ist der Nutzniesser oder Leistungsempfänger steuerpflichtig.
+
+<sup>3</sup> Bei einer Nacherbeneinsetzung sind sowohl der Vor- als auch der Nacherbe steuerpflichtig.
+
+###### § 9 Entstehung des Steueranspruches
+
+<sup>1</sup> Der Steueranspruch entsteht
+
+- 1. bei Vermögensübergängen auf den Todesfall im Zeitpunkt, in dem der Erbgang eröffnet wird,
+- 2. bei Vermögensübergängen aus Nacherbschaft im Zeitpunkt, in dem die Vorerbschaft endigt,
+- 3. bei Schenkung im Zeitpunkt des Vollzugs,
+- 4. bei Vermögensübergängen mit aufschiebender Bedingung im Zeitpunkt, in dem die Bedingung eintritt.
+
+# 2. Steuerbemessung
+
+###### § 10 Bewertung
+
+<sup>1</sup> Die Steuer wird vom Wert des übergehenden Vermögens im Zeitpunkt der Entstehung des Steueranspruches berechnet.
+
+<sup>2</sup> Die Bewertung erfolgt unter Vorbehalt der nachstehenden Bestimmungen nach den Vorschriften des Steuergesetzes.
+
+###### § 11 Nutzniessung, wiederkehrende Leistungen
+
+<sup>1</sup> Für Nutzniessungen, Renten oder andere wiederkehrende Leistungen ist der Kapitalwert massgebend.
+
+<sup>2</sup> Ist das übergehende Vermögen mit einer Nutzniessung oder einer Verpflichtung zu einer wiederkehrenden Leistung belastet, wird der Kapitalwert der Belastung abgezogen. Dieser Abzug entfällt zur Hälfte, wenn der Nutzniesser oder Leistungsempfänger steuerfrei ist.
+
+###### § 12 Nacherbeneinsetzung
+
+<sup>1</sup> Bei einer Nacherbeneinsetzung, die sich nicht auf den Überrest beschränkt, ist beim Vermögensübergang auf den Vorerben der Kapitalwert der Vorerbschaft massgebend.
+
+###### § 13 Versicherungsleistungen
+
+<sup>1</sup> Bei Vermögensübergängen aus Versicherungsvertrag ist für die Bewertung der Rückkaufswert oder die ausbezahlte Versicherungssumme massgebend.
+
+###### § 14 Abzüge
+
+<sup>1</sup> Für die Steuerbemessung werden abgezogen:
+
+- 1. die mit der Erbschaft oder der lebzeitigen Zuwendung übergehenden Schulden;
+- 2. die Kosten für Begräbnis und Grabunterhalt;
+- 3. Ansprüche der Hausgenossen gemäss Art. 606 ZGB[^2];
+- 4. \* …
+- 5. Aufwendungen, die ein Steuerpflichtiger zu Lebzeiten des Erblassers oder Schenkers für den ihm zukommenden Vermögensanfall gemacht hat;
+- 6. die Auslagen für die Abwicklung des Erbganges und die Kosten der Testamentsvollstreckung;
+- 7. Gerichts- und Anwaltskosten für Ungültigkeits-, Herabsetzungs- oder Erbschaftsklagen.
+
+###### § 15 Steuerfreie Beträge
+
+<sup>1</sup> Von den steuerbaren Vermögensübergängen sind abzuziehen
+
+- 1. \* …
+- 2. für jeden Elternteil
+- 3. für dauernd pflege- und unterstützungsbedürftige Personen
+
+###### § 16 Steuersätze
+
+<sup>1</sup> Die einfache Steuer beträgt
+
+- 1. \* …
+- 2. für Eltern
+- 3. \* für Grosseltern, Geschwister, Schwiegerkinder sowie Pflegekinder, die mindestens zwei Jahre in einem Pflegeverhältnis zum Erblasser oder Schenker gestanden haben und nicht nach § 7 Abs. 1<sup>bis</sup> von der Steuer befreit sind
+- 4. für Onkel, Tanten und Nachkommen von Geschwistern
+- 5. für übrige erbberechtigte Personen und Nichtverwandte
+
+<sup>2</sup> Für Nacherben ist das Verwandtschaftsverhältnis zum ersten Erblasser massgebend.
+
+<sup>3</sup> Der Steuersatz reduziert sich auf die Hälfte für Steuerpflichtige, die zum Zwecke der Weiterführung des Unternehmens mindestens 40 Prozent Anteile an einer Personenunternehmung oder am Grund- oder Stammkapital einer juristischen Person durch Schenkung, Erbvorbezug oder Erbteilung übernehmen. Die Reduktion gilt nur mit Bezug auf die unternehmerischen Vermögenswerte. Sie fällt nachträglich dahin und die Differenz wird nachbesteuert, wenn die Vermögenswerte innert zehn Jahren seit der Übernahme veräussert werden. Der Regierungsrat kann Anteile an Finanzgesellschaften ausnehmen. \*
+
+###### § 17 Zuschlag
+
+<sup>1</sup> Auf der einfachen Steuer wird ein Zuschlag erhoben. Dieser beträgt
+
+- 1. 0,5 % je Fr. 1'000 bis zu einem steuerbaren Vermögensanfall von Fr. 500'000,
+- 2. einheitlich 250 % bei einem steuerbaren Vermögensanfall von über Fr. 500'000.
+
+###### § 18 Berechnungsregeln
+
+<sup>1</sup> Bei mehreren Vermögensübergängen vom gleichen Erblasser oder Schenker an denselben Empfänger richtet sich der Steuersatz nach dem Gesamtbetrag. Der steuerfreie Betrag wird insgesamt nur einmal abgezogen.
+
+<sup>2</sup> Ist ein Empfänger nur für einen Teil des übergehenden Vermögens im Kanton steuerpflichtig, bestimmt sich die Steuer nach dem Ansatz für den gesamten Vermögensanfall.
+
+<sup>3</sup> Wird ein Steuerpflichtiger durch den Erblasser oder Schenker von der Bezahlung der Steuer entlastet, erhöht sich der steuerpflichtige Betrag um das Steuerbetreffnis.
+
+###### § 19 \* ...
+
+# 3. Verfahren
+
+###### § 20 Allgemeines
+
+<sup>1</sup> Auf das Veranlagungsverfahren, das Rechtsmittelverfahren, das Revisions- und Berichtigungsverfahren sowie das Nachsteuer- und Steuerstrafverfahren werden unter Vorbehalt der nachstehenden Bestimmungen die Vorschriften des Steuergesetzes sinngemäss angewendet.
+
+###### § 21 Meldepflicht
+
+<sup>1</sup> Die Zivilstandsämter geben der Steuerverwaltung und dem zuständigen Notariat von jedem Todesfall sofort Kenntnis.
+
+<sup>2</sup> Die Grundbuchämter teilen alle Handänderungen von Liegenschaften infolge Erbvorbezugs, Erbgangs oder Schenkung der Steuerverwaltung mit.
+
+###### § 22 Deklarationspflicht
+
+<sup>1</sup> Der Empfänger einer Zuwendung unter Lebenden hat diese in der nächsten Hauptveranlagung der Staats- und Gemeindesteuern zu deklarieren.
+
+###### § 23 \* Nachlassinventar
+
+<sup>1</sup> Im Todesfall wird vom zuständigen Notariat ein Nachlassinventar aufgenommen.
+
+<sup>2</sup> In das Inventar sind alle Tatsachen aufzunehmen, die für die Ermittlung des Nachlassvermögens massgebend sind.
+
+<sup>3</sup> Im Übrigen gelten die Bestimmungen des Steuergesetzes betreffend das Inventar sinngemäss.
+
+<sup>4</sup> Die Steuerverwaltung überprüft das Inventar.
+
+###### § 24 \* Veranlagungsgrundlage
+
+<sup>1</sup> Das Nachlassinventar bildet die Grundlage für die Berechnung der Erbschaftssteuer.
+
+###### § 25 \* Zuständigkeit
+
+<sup>1</sup> Veranlagungsbehörde ist die Steuerverwaltung. Das für das Nachlassinventar zuständige Notariat erstellt in Bezug auf die Erbschaftsteuer einen Veranlagungsentwurf zu Handen der Steuerverwaltung.
+
+<sup>2</sup> Die Steuerverwaltung eröffnet die Veranlagung.
+
+###### § 25a \* Eröffnung und Zustellung der Veranlagung
+
+<sup>1</sup> Die Veranlagung wird dem Steuerpflichtigen unter Bekanntgabe der Steuerfaktoren und deren Berechnung sowie unter Angabe des Rechtsmittels eröffnet.
+
+<sup>2</sup> Betrifft eine Verfügung gleichzeitig mehrere Steuerpflichtige, genügt die Zustellung an den Willensvollstrecker oder an die von den Steuerpflichtigen als Vertreter bezeichnete Person.
+
+<sup>3</sup> Die Vermächtnisnehmer und Versicherungsbegünstigten erhalten von der Verfügung durch einen sie betreffenden Auszug Kenntnis.
+
+###### § 26 Geheimhaltung
+
+<sup>1</sup> Die Geheimhaltung richtet sich sinngemäss nach den Bestimmungen des Steuergesetzes.
+
+###### § 27 Veranlagungsverjährung
+
+<sup>1</sup> Das Recht, eine Steuer zu veranlagen, verjährt zehn Jahre nach Entstehung des Steueranspruchs.
+
+<sup>2</sup> Die Verjährung beginnt nicht oder steht still während der Dauer eines Prozesses, dessen Ausgang für die Steuerveranlagung von Bedeutung sein kann.
+
+###### § 28 \* Einsprache
+
+<sup>1</sup> Gegen die Steuerveranlagung kann der Steuerpflichtige innert 30 Tagen nach Zustellung bei der Steuerverwaltung schriftlich Einsprache erheben.
+
+<sup>2</sup> § 164 Abs. 3 StG gilt sinngemäss.
+
+###### § 29 \* Rekurs
+
+<sup>1</sup> Gegen Einspracheentscheide der Steuerverwaltung kann der Steuerpflichtige innert 30 Tagen nach Zustellung Rekurs bei der Steuerrekurskommission erheben.
+
+<sup>2</sup> § 164 Abs. 3 StG gilt sinngemäss.
+
+###### § 30 \* Beschwerde
+
+<sup>1</sup> Gegen Entscheide der Steuerrekurskommission kann innert 30 Tagen nach Zustellung Beschwerde beim Verwaltungsgericht erhoben werden. Zur Beschwerde berechtigt ist auch die Steuerverwaltung.
+
+<sup>2</sup> Die Gerichtsferien gemäss § 63 des Gesetzes über die Verwaltungsrechtspflege (VRG)[^3] haben im Steuerverfahren keine Geltung.
+
+<sup>3</sup> § 164 Abs. 3 StG gilt sinngemäss.
+
+###### § 31 \* Revision, Berichtigung
+
+<sup>1</sup> Für die Revision oder Berichtigung rechtskräftiger Veranlagungen oder Entscheide ist die Behörde zuständig, die den Entscheid gefällt hat.
+
+# 4. Steuerbezug
+
+###### § 32 Bezug
+
+<sup>1</sup> Die Erbschafts- und Schenkungssteuern werden durch die Steuerverwaltung bezogen. \*
+
+<sup>2</sup> Die Erbschaftssteuer wird für jeden Erben oder Vermächtnisnehmer einzeln berechnet, jedoch gesamthaft von der Erbmasse bezogen.
+
+###### § 33 Haftung
+
+<sup>1</sup> Für die Erbschaftssteuern haften die Erben solidarisch bis zum Betrag ihrer Bereicherung. Mit ihrem ganzen Vermögen haften Erben, Erbschaftsverwalter, Willensvollstrecker, Vermächtnisnehmer und andere mit der Teilung des Nachlasses betraute Personen, die Erbanteile oder Vermächtnisse ausrichten, bevor die hiefür geschuldeten Erbschaftssteuern entrichtet sind. \*
+
+<sup>2</sup> Für die Schenkungssteuer haftet der Schenker solidarisch mit dem Steuerpflichtigen.
+
+###### § 34 Sicherstellung
+
+<sup>1</sup> Die Sicherstellung richtet sich nach den Bestimmungen des Steuergesetzes.
+
+<sup>2</sup> Zuständig ist die Steuerverwaltung, bei Erbschaftssteuern ausserdem das Notariat.
+
+###### § 35 \* Zahlungsfrist, Verzugszins
+
+<sup>1</sup> Die Steuer ist innert 60 Tagen nach Eröffnung der Veranlagung zu entrichten.
+
+<sup>2</sup> Nach diesem Zeitpunkt sind ohne Mahnung Verzugszinsen nach Massgabe des Gesetzes über die Staats- und Gemeindesteuern geschuldet. Die Zahlungsfrist wird durch Einreichung von Rechtsmitteln oder Stundungs- und Erlassgesuchen nicht unterbrochen.
+
+###### § 35a \* Rückerstattung
+
+<sup>1</sup> Zuviel bezahlte Steuern, die auf eine nachträglich herabgesetzte Veranlagung zurückzuführen sind, werden unter Berücksichtigung von Rückerstattungszinsen gemäss § 190a StG zurückerstattet.
+
+###### § 36 Bezugsverjährung
+
+<sup>1</sup> Für die Bezugsverjährung gelten die Bestimmungen des Steuergesetzes sinngemäss.
+
+###### § 37 \* Erlass, Stundung
+
+<sup>1</sup> Über Gesuche um Stundung und Erlass entscheidet die Kantonale Steuerverwaltung.
+
+<sup>2</sup> Im Übrigen gelten die Bestimmungen des Steuergesetzes.
+
+# 5. Übergangs- und Schlussbestimmungen
+
+###### § 38 \* Ausführungsbestimmungen
+
+<sup>1</sup> Der Regierungsrat kann Ausführungsbestimmungen zu diesem Gesetz erlassen.
+
+###### § 39 Übergangsrecht
+
+<sup>1</sup> Für Steuerfälle, in denen der Steueranspruch vor Inkrafttreten dieses Gesetzes entstanden ist, sowie für die bei Inkrafttreten hängigen Verfahren gelten die Bestimmungen des bisherigen Rechtes.
+
+###### § 39a \* Übergangsrecht, hängige Verfahren
+
+<sup>1</sup> Für Verfahren, die im Zeitpunkt des Inkrafttretens des Gesetzes betreffend die Änderung des Gesetzes über die Erbschafts- und Schenkungssteuern vom 9. Mai 2012 noch hängig sind, gelten bereits die neuen Verfahrensbestimmungen.
+
+###### § 40 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
+
+ABl. 30/1989
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 15.06.1989 | 01.01.1990 | Erstfassung | ABl. 30/1989 |
+| § 2 Abs. 2 | 09.05.2012 | 01.01.2013 | geändert | 20/2012 |
+| § 7 Abs. 1 | 24.05.2000 | 01.01.2001 | geändert | 22/2000 |
+| § 7 Abs. 1 | 15.08.2007 | 01.01.2008 | geändert | 34/2007 |
+| § 7 Abs. 1<sup>bis</sup> | 09.05.2012 | 01.01.2013 | eingefügt | 20/2012 |
+| § 7 Abs. 2, 1. | 24.05.2000 | 01.01.2001 | aufgehoben | 22/2000 |
+| § 7 Abs. 2, 2. | 24.05.2000 | 01.01.2001 | aufgehoben | 22/2000 |
+| § 7 Abs. 2, 4. | 06.07.2005 | 01.01.2006 | geändert | 28/2005 |
+| § 14 Abs. 1, 4. | 24.05.2000 | 01.01.2001 | aufgehoben | 22/2000 |
+| § 15 Abs. 1, 1. | 24.05.2000 | 01.01.2001 | aufgehoben | 22/2000 |
+| § 16 Abs. 1, 1. | 24.05.2000 | 01.01.2001 | aufgehoben | 22/2000 |
+| § 16 Abs. 1, 3. | 09.05.2012 | 01.01.2013 | geändert | 20/2012 |
+| § 16 Abs. 3 | 06.05.1998 | 01.01.1999 | eingefügt | 19/1998 |
+| § 19 | 09.05.2012 | 01.01.2013 | aufgehoben | 20/2012 |
+| § 23 | 09.05.2012 | 01.01.2013 | geändert | 20/2012 |
+| § 24 | 09.05.2012 | 01.01.2013 | geändert | 20/2012 |
+| § 25 | 09.05.2012 | 01.01.2013 | geändert | 20/2012 |
+| § 25a | 09.05.2012 | 01.01.2013 | eingefügt | 20/2012 |
+| § 28 | 09.05.2012 | 01.01.2013 | geändert | 20/2012 |
+| § 29 | 09.05.2012 | 01.01.2013 | geändert | 20/2012 |
+| § 30 | 09.05.2012 | 01.01.2013 | geändert | 20/2012 |
+| § 31 | 09.05.2012 | 01.01.2013 | geändert | 20/2012 |
+| § 32 Abs. 1 | 09.05.2012 | 01.01.2013 | geändert | 20/2012 |
+| § 33 Abs. 1 | 09.05.2012 | 01.01.2013 | geändert | 20/2012 |
+| § 35 | 09.05.2012 | 01.01.2013 | geändert | 20/2012 |
+| § 35a | 09.05.2012 | 01.01.2013 | eingefügt | 20/2012 |
+| § 37 | 15.08.2007 | 01.01.2008 | geändert | 34/2007 |
+| § 38 | 09.05.2012 | 01.01.2013 | geändert | 20/2012 |
+| § 39a | 09.05.2012 | 01.01.2013 | eingefügt | 20/2012 |
+
+[^1]: RB 640.1
+[^2]: SR 210
+[^3]: RB 170.1
