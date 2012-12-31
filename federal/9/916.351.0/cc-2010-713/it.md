@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Ordinanza del 20 ottobre 2010 sul controllo del latte (OCL)"
 short: "OCL"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul controllo del latte
 916.351.0
 
 (OCL)
-del 20 ottobre 2010 (Stato 1° gennaio 2012)
+del 20 ottobre 2010 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 capoverso 3 e 37 capoverso 1 della legge del 9 ottobre 19921
@@ -42,13 +42,13 @@ Art. 2
 
 Prescrizioni tecniche
 
-1 Il Dipartimento federale dell’economia (DFE) emana prescrizioni tecniche riguar-
+1 Il Dipartimento federale dell'interno (DFI)3 emana prescrizioni tecniche riguardanti
 
-danti l’igiene nella produzione lattiera, in particolare il foraggiamento, la detenzione
-e la salute degli animali, le esigenze concernenti il latte, la produzione, il trattamento
-e l’immagazzinamento del latte, la pulizia e la disinfezione nonché gli edifici, gli
+l’igiene nella produzione lattiera, in particolare il foraggiamento, la detenzione e la
+salute degli animali, le esigenze concernenti il latte, la produzione, il trattamento e
+l’immagazzinamento del latte, la pulizia e la disinfezione nonché gli edifici, gli
 impianti e le attrezzature.
-2 Il DFE tiene conto a tal fine delle direttive e delle norme riconosciute internazio-
+2 Il DFI tiene conto a tal fine delle direttive e delle norme riconosciute internazio-
 
 nalmente nonché delle esigenze da soddisfare per preservare la capacità d’esportazione del latte e dei latticini.
 Art. 3
@@ -59,12 +59,15 @@ Responsabilità
 
 latte. Essi assicurano l’osservanza delle prescrizioni riguardanti l’igiene secondo
 l’articolo 2 capoverso 1 e l’impiego dei mezzi e delle materie ausiliarie conformemente all’uso previsto.
-
 RU 2010 5019
 1
 RS 817.0
 2
 RS 910.1
+3
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è
+tenuto conto in tutto il presente testo.
 
 1
 
@@ -109,7 +112,39 @@ organizzazioni dei produttori e dei valorizzatori (servizio di amministrazione).
 
 condizioni per una sospensione della fornitura di latte di cui all’articolo 15 sono
 soddisfatte.
+3 Essi
+
+registrano regolarmente i seguenti dati nella banca dati dei laboratori
+dell’UFV secondo l’articolo 312 capoverso 4 dell’ordinanza del 27 giugno 19954
+sulle epizoozie:
+
+4
+5
+
+2
+
+a.
+
+la provenienza dei campioni;
+
+b.
+
+i numeri di identificazione delle aziende detentrici di animali da cui provengono i campioni;
+
+c.
+
+i risultati delle analisi effettuate nell’ambito della presente ordinanza e delle
+disposizioni emanate dal DFI in virtù dell’articolo 2 della presente ordinanza
+concernenti l’igiene nella produzione lattiera.5
+
+RS 916.401
+Introdotto dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6857).
+
+Controllo del latte
+
 Art. 7
+
+916.351.0
 
 Accesso ai dati relativi al controllo del latte
 
@@ -127,14 +162,7 @@ Riduzioni e aumenti di prezzo
 Le organizzazioni dei produttori e dei valorizzatori possono stabilire riduzioni o
 aumenti di prezzo vincolanti e uniformi per il latte che non soddisfa o supera i
 requisiti igienici.
-
-2
-
-Controllo del latte
-
 Art. 9
-
-916.351.0
 
 Assunzione dei costi del controllo del latte
 
@@ -163,7 +191,7 @@ Art. 11
 
 Laboratori di prova
 
-1 a 3 ...3
+1 a 3 ...6
 4 L’UFV emana direttive sugli standard tecnici minimi per i laboratori di prova.
 
 Art. 12
@@ -172,7 +200,17 @@ Vigilanza
 
 I laboratori di prova devono presentare ogni anno all’UFV un rapporto sulla propria
 attività, in particolare sull’utilizzo dei fondi federali.
+
+6
+
+I cpv. 1 a 3 entrano in vigore il 1° gen. 2015 (vedi art. 20 cpv. 2).
+
+3
+
+916.351.0
 Art. 13
+
+Agricoltura
 
 Laboratorio nazionale di riferimento
 
@@ -180,8 +218,6 @@ Laboratorio nazionale di riferimento
 
 zione federale di ricerche Agroscope.
 2 Il laboratorio nazionale di riferimento ha i seguenti compiti:
-
-3
 
 a.
 
@@ -195,18 +231,10 @@ c.
 
 assicura il coordinamento tra i laboratori di prova e il laboratorio di riferimento dell'Unione europea.
 
-I cpv. 1 a 3 entrano in vigore il 1° gen. 2015 (vedi art. 20 cpv. 2).
-
-3
-
-916.351.0
-
-Agricoltura
-
 3 Per lo svolgimento dei test di idoneità, il laboratorio nazionale di riferimento è
 
 accreditato dal Servizio di accreditamento svizzero, conformemente all’ordinanza
-del 17 giugno 19964 sull’accreditamento e sulla designazione.
+del 17 giugno 19967 sull’accreditamento e sulla designazione.
 
 Sezione 4:
 Controllo delle aziende detentrici di animali e degli animali
@@ -230,38 +258,22 @@ riguardanti i medicamenti, esso deve essere sottoposto ad una visita veterinaria
 4 Per
 
 i controlli i Cantoni possono avvalersi di organi di controllo accreditati
-secondo la norma europea ISO/IEC 170205 «Criteri generali per il funzionamento
+secondo la norma europea ISO/IEC 170208 «Criteri generali per il funzionamento
 dei vari tipi di organismi che effettuano attività di ispezione» e secondo l’ordinanza
-del 17 giugno 19966 sull’accreditamento e sulla designazione.7
+del 17 giugno 19969 sull’accreditamento e sulla designazione.10
 
 5 La frequenza e il coordinamento dei controlli e la registrazione dei dati di controllo
 
-sono retti dall’ordinanza del 26 ottobre 20118 sul coordinamento dei controlli.9
+sono retti dall’ordinanza del 26 ottobre 201111 sul coordinamento dei controlli.12
 
-Sezione 5: Provvedimenti amministrativi
-Art. 15
-1 L’autorità cantonale di esecuzione competente dispone la sospensione della forni-
-
-tura di latte contro un produttore:
-
-4
-5
-6
 7
 8
 9
+10
+11
+12
 
 4
-
-a.
-
-alla terza contestazione del numero di germi nel latte vaccino nel risultato
-medio mensile nell’arco di quattro mesi di analisi;
-
-b.
-
-alla quarta contestazione di cellule somatiche nel latte vaccino nel risultato
-medio mensile nell’arco di cinque mesi di analisi;
 
 RS 946.512
 Il testo di questa norma è ottenibile presso l’Associazione svizzera di normalizzazione,
@@ -275,9 +287,24 @@ in vigore dal 1° gen. 2012 (RU 2011 5297).
 
 Controllo del latte
 
-c.
-
 916.351.0
+
+Sezione 5: Provvedimenti amministrativi
+Art. 15
+1 L’autorità cantonale di esecuzione competente dispone la sospensione della forni-
+
+tura di latte contro un produttore:
+a.
+
+alla terza contestazione del numero di germi nel latte vaccino nel risultato
+medio mensile nell’arco di quattro mesi di analisi;
+
+b.
+
+alla quarta contestazione di cellule somatiche nel latte vaccino nel risultato
+medio mensile nell’arco di cinque mesi di analisi;
+
+c.
 
 ad ogni accertamento della presenza di sostanze inibitrici.
 
@@ -295,13 +322,13 @@ Art. 17
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 23 novembre 200510 concernente la qualità del latte è abrogata.
+L’ordinanza del 23 novembre 200513 concernente la qualità del latte è abrogata.
 Art. 18
 
 Modifica del diritto vigente
 
 Le seguenti ordinanze sono modificate come segue:
-…11
+…14
 Art. 19
 
 Disposizione transitoria
@@ -315,11 +342,11 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2011.
 2 L’articolo 11 capoversi 1–3 entra in vigore il 1° gennaio 2015.
 
-10
-11
+13
+14
 
 [RU 2005 5567, 2006 4863 5217 all n. 5, 2007 6167 all. n. 2, 2008 565, 2009 559]
-Le mod. possono essere consultate alla RU 2010 5019.]
+Le mod. possono essere consultate alla RU 2010 5019.
 
 5
 
