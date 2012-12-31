@@ -3,197 +3,159 @@ jurisdiction: "SO"
 number: "112.12"
 title: "Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/75617/de"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/112.12/versions/4037/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15065"
-format: "pdf"
+format: "lexwork"
 ---
 
 112.12
-Vollzugsverordnung zum Gesetz über
-das Kantons- und Gemeindebürgerrecht
+
+Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht
+
 (Bürgerrechtsverordnung)
-Vom 4. Dezember 2006 (Stand 1. Januar 2006)
+
+Vom 04.12.2006 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf Artikel 79 Absatz 2 der Verfassung des Kantons Solothurn
-(KV) vom 8. Juni 1986 1), § 31 Absatz 3 des Gesetzes über das Kantons- und
-Gemeindebürgerrecht (Bürgerrechtsgesetz) vom 6. Juni 1993 2) das eidgenössische Bürgerrechtsgesetz (BüG) vom 29. September 19523) und die eidgenössische Zivilstandsverordnung (ZStV) vom 28. April 20044)
+
+gestützt auf Artikel 79 Absatz 2 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^1], § 31 Absatz 3 des Gesetzes über das Kantons- und Gemeindebürgerrecht (Bürgerrechtsgesetz) vom 6. Juni 1993[^2] das eidgenössische Bürgerrechtsgesetz (BüG) vom 29. September 1952[^3] und die eidgenössische Zivilstandsverordnung (ZStV) vom 28. April 2004[^4]
+
 beschliesst:
 
-1. Zuständigkeiten und Verfahren
-§ 1
-Zuständigkeiten
-1
-Der Regierungsrat ist zuständig
-a)
-zur Verleihung des Kantonsbürgerrechtes (Art. 82 Abs. 1 Bst. f KV);
-b)
-zur Zuweisung eines Findelkindes (§ 4 Bürgerrechtsgesetz)5);
-c)
-zur Nichtigerklärung einer Einbürgerung (Art. 41 BüG)6);
-d)
-zur Erhebung von Beschwerden nach Artikel 51 Absatz 2 BüG.
-2
-Das Departement ist zuständig
-a)
-zur Verleihung des Kantonsbürgerrechtes an Schweizer Bürger und
-Bürgerinnen (§ 13 Bürgerrechtsgesetz);
-b)
-zur Antragstellung an die Einbürgerungskommission (§ 16 Bürgerrechtsgesetz);
-c)
-für Meinungsäusserungen nach Artikel 25 und 32 BüG;
-d)
-für die Entlassung aus dem Kantonsbürgerrecht (§ 24 Bürgerrechtsgesetz);
-e)
-für die Entlassung aus dem Schweizer Bürgerrecht nach Artikel 42
-Absatz 2 BüG.
-3
-Das kantonale Amt ist zuständig, wenn im Gesetz oder in einer Verordnung nichts anderes bestimmt ist.
+# 1. Zuständigkeiten und Verfahren
 
-1)
-2)
-3)
-4)
-5)
-6)
+###### § 1 Zuständigkeiten
 
-BGS 111.1.
-BGS 112.11.
-SR 141.0.
-SR 211.112.2.
-BGS 112.11.
-SR 141.0.
+<sup>1</sup> Der Regierungsrat ist zuständig
+
+- a) zur Verleihung des Kantonsbürgerrechtes (Art. 82 Abs. 1 Bst. f KV);
+- b) zur Zuweisung eines Findelkindes (§ 4 Bürgerrechtsgesetz)[^5];
+- c) zur Nichtigerklärung einer Einbürgerung (Art. 41 BüG)[^6];
+- d) zur Erhebung von Beschwerden nach Artikel 51 Absatz 2 BüG.
+
+<sup>2</sup> Das Departement ist zuständig
+
+- a) zur Verleihung des Kantonsbürgerrechtes an Schweizer Bürger und Bürgerinnen (§ 13 Bürgerrechtsgesetz);
+- b) zur Antragstellung an die Einbürgerungskommission (§ 16 Bürgerrechtsgesetz);
+- c) für Meinungsäusserungen nach Artikel 25 und 32 BüG;
+- d) für die Entlassung aus dem Kantonsbürgerrecht (§ 24 Bürgerrechtsgesetz);
+- e) für die Entlassung aus dem Schweizer Bürgerrecht nach Artikel 42 Absatz 2 BüG.
+
+<sup>3</sup> Das kantonale Amt ist zuständig, wenn im Gesetz oder in einer Verordnung nichts anderes bestimmt ist.
+
+###### § 2 Gesuch und Entscheid a) Ausländische Staatsangehörige
+
+<sup>1</sup> Ausländische Staatsangehörige reichen das Gesuch um Einbürgerung beim Gemeindepräsidenten oder bei der Gemeindepräsidentin der Bürgergemeinde ein.
+
+<sup>2</sup> Der Gemeindepräsident oder die Gemeindepräsidentin der Bürgergemeinde sorgt für die notwendigen Erhebungen und reicht die Akten dem kantonalen Amt zur Vorprüfung ein.
+
+<sup>3</sup> Nach Vorprüfung der Akten durch das kantonale Amt beschliesst das zuständige Organ der Bürgergemeinde über die Zusicherung des Gemeindebürgerrechts.
+
+<sup>4</sup> Nach Rechtskraft der Bürgerrechtszusicherung übermittelt der Gemeinderat die Akten dem kantonalen Amt.
+
+<sup>5</sup> Das kantonale Amt holt die eidgenössische Einbürgerungsbewilligung ein.
+
+<sup>6</sup> Es leitet die Akten mit Bericht und Antrag an die kantonale Einbürgerungskommission weiter.
+
+###### § 3 b) Schweizer Bürger und Bürgerinnen
+
+<sup>1</sup> Das Verfahren nach § 2 Absätze 1–4 gilt auch für Schweizer Bürger und Bürgerinnen, die um Aufnahme in das Kantonsbürgerrecht ersuchen.
+
+###### § 4 c) Kantonsbürger und Kantonsbürgerinnen
+
+<sup>1</sup> Die Bürgergemeinde teilt dem kantonalen Amt mit Protokollauszug Einbürgerungen sowie Entlassungen aus dem Gemeindebürgerrecht zuhanden des schweizerischen Zivilstandsregisters (INFOSTAR) mit.
+
+###### § 5 Gesuchsunterlagen
+
+<sup>1</sup> Dem Einbürgerungsgesuch müssen folgende Ausweise beigelegt werden:
+
+- a) Zivilstandsdokumente im Original (Familienausweis bzw. Ausweis über den registrierten Familienstand oder Personenstandsausweis), nicht älter als 6 Monate, sowie sofern vorhanden, das Familienbüchlein und den Familienschein;
+- b) Bescheinigung über die Dauer des Wohnsitzes in der Einbürgerungsgemeinde, Auszug aus dem Zentralstrafregister sowie aus dem Betreibungs- und Konkursregister, alle nicht älter als 2 Monate;
+- c) Bescheinigung über frühere Wohnsitze im Kanton;
+- d) Ausweise über Einkommen und Vermögen.
+
+<sup>2</sup> Ausländische Staatsangehörige müssen überdies vorlegen:
+
+- a) Zivilstandsdokumente im Original (Geburtsurkunde, gegebenenfalls Eheurkunde, Todesurkunde, Scheidungsurteil mit Rechtskraftbescheinigung), nicht älter als 6 Monate, sowie sofern vorhanden, das ausländische Familienbüchlein; sind die Dokumente nicht in einer schweizerischen Amtssprache (deutsch, französisch, italienisch) ausgestellt, sind sie mit einer beglaubigten Übersetzung zu versehen;
+- b) einen handgeschriebenen Lebenslauf;
+- c) Bestätigung über den Besuch eines staatsbürgerlichen Unterrichtes oder eines Neubürgerkurses;
+- d) sofern die Gesuchsteller anerkannte Flüchtlinge sind: den Asylentscheid der zuständigen Bundesbehörde und den Reiseausweis.
+
+<sup>3</sup> Die Bürgergemeinde und das kantonale Amt können weitere Unterlagen verlangen. Sie können bei der Kantonspolizei Informationen über die Gesuchsteller einholen.
+
+# 2. Heimatschein
+
+###### § 6 Heimatschein
+
+<sup>1</sup> Volljährige Schweizer Bürger und Bürgerinnen haben Anspruch auf einen Heimatschein.\*
+
+<sup>2</sup> Minderjährige, die nicht bei ihren Eltern leben oder nicht das gleiche Bürgerrecht wie die Eltern besitzen, und Personen unter umfassender Beistandschaft können mit Zustimmung der gesetzlichen Vertretung einen Heimatschein beanspruchen.\*
+
+###### § 7 Ausstellung, Formular
+
+<sup>1</sup> Der Heimatschein wird beim zuständigen Zivilstandsamt beantragt.
+
+<sup>2</sup> Der Zivilstandsbeamte oder die Zivilstandsbeamtin erstellt den Heimatschein aufgrund des schweizerischen Zivilstandsregisters (INFOSTAR).
+
+###### § 8 Unterschriften
+
+<sup>1</sup> Der Heimatschein wird vom Zivilstandsbeamten oder der Zivilstandsbeamtin unterzeichnet.
+
+###### § 9 Aufsicht
+
+<sup>1</sup> Das kantonale Amt beaufsichtigt die Ausstellung der Heimatscheine im Rahmen der Zivilstandsaufsicht.
+
+###### § 10 Hinterlegung, Änderungen
+
+<sup>1</sup> Der Heimatschein ist bei der Einwohnergemeinde des Wohnsitzes zu hinterlegen.
+
+<sup>2</sup> Ändern Zivilstand, Bürgerrecht oder der Name des Inhabers oder der Inhaberin, so veranlasst die den Heimatschein aufbewahrende Behörde, dass ein neuer Heimatschein ausgestellt wird.
+
+###### § 11 Rückgabe, Annullation
+
+<sup>1</sup> Bei der Abmeldung aus der Wohnsitzgemeinde ist dem Inhaber oder der Inhaberin der Heimatschein zurückzugeben. Verlässt eine Person die Wohnsitzgemeinde ohne sich abzumelden, ist der Heimatschein von der betreffenden Wohnsitzgemeinde aufzubewahren.
+
+<sup>2</sup> Gegenstandslos gewordene Heimatscheine sind von der Einwohnerkontrolle der betreffenden Einwohnergemeinde zu vernichten.
+
+# 3. Schlussbestimmungen
+
+###### § 12 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht (Bürgerrechtsverordnung) vom 28. September 1993[^7] wird rückwirkend per 31. Dezember 2005 aufgehoben.
+
+###### § 13 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. Januar 2006 in Kraft.
+
+<sup>2</sup> Vorbehalten bleibt das Einspruchsrecht des Kantonsrats.
+
+Die Einspruchsfrist ist am 23. Februar 2007 unbenutzt abgelaufen.
+
+Publiziert im Amtsblatt vom 2. März 2007.
 
 GS 101, 233
 
-1
+# \* Änderungstabelle - Nach Beschluss
 
-112.12
-§ 2
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 04.12.2006 | 01.01.2006 | Erlass | Erstfassung | GS 101, 233 |
+| 03.09.2012 | 01.01.2013 | § 6 Abs. 1 | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 6 Abs. 2 | geändert | GS 2012, 55 |
 
-Gesuch und Entscheid
-a) Ausländische Staatsangehörige
-1
-Ausländische Staatsangehörige reichen das Gesuch um Einbürgerung
-beim Gemeindepräsidenten oder bei der Gemeindepräsidentin der Bürgergemeinde ein.
-2
-Der Gemeindepräsident oder die Gemeindepräsidentin der Bürgergemeinde sorgt für die notwendigen Erhebungen und reicht die Akten dem
-kantonalen Amt zur Vorprüfung ein.
-3
-Nach Vorprüfung der Akten durch das kantonale Amt beschliesst das zuständige Organ der Bürgergemeinde über die Zusicherung des Gemeindebürgerrechts.
-4
-Nach Rechtskraft der Bürgerrechtszusicherung übermittelt der Gemeinderat die Akten dem kantonalen Amt.
-5
-Das kantonale Amt holt die eidgenössische Einbürgerungsbewilligung
-ein.
-6
-Es leitet die Akten mit Bericht und Antrag an die kantonale Einbürgerungskommission weiter.
-§ 3
-b) Schweizer Bürger und Bürgerinnen
-1
-Das Verfahren nach § 2 Absätze 1–4 gilt auch für Schweizer Bürger und
-Bürgerinnen, die um Aufnahme in das Kantonsbürgerrecht ersuchen.
-§ 4
-c) Kantonsbürger und Kantonsbürgerinnen
-1
-Die Bürgergemeinde teilt dem kantonalen Amt mit Protokollauszug Einbürgerungen sowie Entlassungen aus dem Gemeindebürgerrecht zuhanden des schweizerischen Zivilstandsregisters (INFOSTAR) mit.
-§ 5
-Gesuchsunterlagen
-1
-Dem Einbürgerungsgesuch müssen folgende Ausweise beigelegt werden:
-a)
-Zivilstandsdokumente im Original (Familienausweis bzw. Ausweis
-über den registrierten Familienstand oder Personenstandsausweis),
-nicht älter als 6 Monate, sowie sofern vorhanden, das Familienbüchlein und den Familienschein;
-b)
-Bescheinigung über die Dauer des Wohnsitzes in der Einbürgerungsgemeinde, Auszug aus dem Zentralstrafregister sowie aus dem Betreibungs- und Konkursregister, alle nicht älter als 2 Monate;
-c)
-Bescheinigung über frühere Wohnsitze im Kanton;
-d)
-Ausweise über Einkommen und Vermögen.
-2
-Ausländische Staatsangehörige müssen überdies vorlegen:
-a)
-Zivilstandsdokumente im Original (Geburtsurkunde, gegebenenfalls
-Eheurkunde, Todesurkunde, Scheidungsurteil mit Rechtskraftbescheinigung), nicht älter als 6 Monate, sowie sofern vorhanden, das
-ausländische Familienbüchlein; sind die Dokumente nicht in einer
-schweizerischen Amtssprache (deutsch, französisch, italienisch) ausgestellt, sind sie mit einer beglaubigten Übersetzung zu versehen;
-b)
-einen handgeschriebenen Lebenslauf;
-c)
-Bestätigung über den Besuch eines staatsbürgerlichen Unterrichtes
-oder eines Neubürgerkurses;
-d)
-sofern die Gesuchsteller anerkannte Flüchtlinge sind: den Asylentscheid der zuständigen Bundesbehörde und den Reiseausweis.
-2
+# \* Änderungstabelle - Nach Artikel
 
-112.12
-Die Bürgergemeinde und das kantonale Amt können weitere Unterlagen
-verlangen. Sie können bei der Kantonspolizei Informationen über die Gesuchsteller einholen.
-3
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.12.2006 | 01.01.2006 | Erstfassung | GS 101, 233 |
+| § 6 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
+| § 6 Abs. 2 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 
-2. Heimatschein
-§ 6
-Heimatschein
-1
-Mündige Schweizer Bürger und Bürgerinnen haben Anspruch auf einen
-Heimatschein. Mündige Schweizer Bürger und Bürgerinnen haben Anspruch auf einen Heimatschein.
-2
-Unmündige, die nicht bei ihren Eltern leben oder nicht das gleiche Bürgerrecht wie die Eltern besitzen, und entmündigte Personen können mit
-Zustimmung des gesetzlichen Vertreters einen Heimatschein beanspruchen.
-§ 7
-Ausstellung, Formular
-1
-Der Heimatschein wird beim zuständigen Zivilstandsamt beantragt.
-2
-Der Zivilstandsbeamte oder die Zivilstandsbeamtin erstellt den Heimatschein aufgrund des schweizerischen Zivilstandsregisters (INFOSTAR).
-§ 8
-Unterschriften
-1
-Der Heimatschein wird vom Zivilstandsbeamten oder der Zivilstandsbeamtin unterzeichnet.
-§ 9
-Aufsicht
-1
-Das kantonale Amt beaufsichtigt die Ausstellung der Heimatscheine im
-Rahmen der Zivilstandsaufsicht.
-§ 10
-Hinterlegung, Änderungen
-1
-Der Heimatschein ist bei der Einwohnergemeinde des Wohnsitzes zu hinterlegen.
-2
-Ändern Zivilstand, Bürgerrecht oder der Name des Inhabers oder der Inhaberin, so veranlasst die den Heimatschein aufbewahrende Behörde, dass
-ein neuer Heimatschein ausgestellt wird.
-§ 11
-Rückgabe, Annullation
-1
-Bei der Abmeldung aus der Wohnsitzgemeinde ist dem Inhaber oder der
-Inhaberin der Heimatschein zurückzugeben. Verlässt eine Person die
-Wohnsitzgemeinde ohne sich abzumelden, ist der Heimatschein von der
-betreffenden Wohnsitzgemeinde aufzubewahren.
-2
-Gegenstandslos gewordene Heimatscheine sind von der Einwohnerkontrolle der betreffenden Einwohnergemeinde zu vernichten.
-
-3
-
-112.12
-3. Schlussbestimmungen
-§ 12
-Aufhebung bisherigen Rechts
-1
-Die Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht (Bürgerrechtsverordnung) vom 28. September 1993 1) wird
-rückwirkend per 31. Dezember 2005 aufgehoben.
-§ 13
-Inkrafttreten
-1
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2006 in Kraft.
-2
-Vorbehalten bleibt das Einspruchsrecht des Kantonsrats.
-Die Einspruchsfrist ist am 23. Februar 2007 unbenutzt abgelaufen.
-Publiziert im Amtsblatt vom 2. März 2007.
-
-1)
-
-4
-
-GS 92,924 (BGS 112.12).
+[^1]: BGS 111.1.
+[^2]: BGS 112.11.
+[^3]: SR 141.0.
+[^4]: SR 211.112.2.
+[^5]: BGS 112.11.
+[^6]: SR 141.0.
+[^7]: GS 92,924 (BGS 112.12).
