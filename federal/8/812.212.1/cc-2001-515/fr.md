@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/515"
 title: "Ordonnance du 17 octobre 2001 sur les autorisations dans le domaine des médicaments (OAMéd)"
 short: "OAMéd"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/515/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-515-20110701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/515/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-515-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les autorisations dans le domaine des médicaments
 (OAMéd)
-du 17 octobre 2001 (Etat le 1er juillet 2011)
+du 17 octobre 2001 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 2, 5, al. 2, 7, al. 2, 18, al. 3, let. a, al. 5, 20, al. 2 et 3, 29, al. 2,
@@ -71,7 +71,7 @@ RS 812.21
 RS 946.51
 3
 Nouvelle teneur selon le ch. 1 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation,
-en vigueur depuis le 1er juillet 2007 (RO 2007 1961).
+en vigueur depuis le 1er juil. 2007 (RO 2007 1961).
 4
 RS 810.21
 
@@ -145,9 +145,10 @@ système d’assurance-qualité pharmaceutique: ensemble des mesures visant
 à garantir que les médicaments présentent la qualité requise pour l’emploi
 auquel ils sont destinés;
 
-Introduite par le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037).
+Introduite par le ch. I 2 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004 (RO
+2004 4037).
 Nouvelle teneur selon l’art. 87 ch. 1 de l’O du 25 mai 2011 sur le contrôle des stupéfiants,
-en vigueur depuis le 1er juillet 2011 (RO 2011 2561).
+en vigueur depuis le 1er juil. 2011 (RO 2011 2561).
 
 Autorisations dans le domaine des médicaments
 
@@ -647,7 +648,8 @@ les doit désigner une personne responsable de l’hémovigilance.
 
 13
 
-Nouvelle teneur selon le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037).
+Nouvelle teneur selon le ch. I 2 de l’O du 18 août 2004, en vigueur depuis le 1er sept.
+2004 (RO 2004 4037).
 
 9
 
@@ -788,30 +790,32 @@ et procédures de test.
 
 1996 sur les laboratoires de microbiologie et de sérologie19 doivent être respectées
 lors des tests effectués sur du sang ou des produits sanguins destinés aux transfusions ou à la fabrication de médicaments.
+
+16
+17
+18
+19
+
+Nouvelle teneur selon le ch. I 2 de l’O du 18 août 2004, en vigueur depuis le 1er sept.
+2004 (RO 2004 4037).
+Abrogée par le ch. I de l’O du 8 sept. 2010, avec effet au 1er oct. 2010
+(RO 2010 4031).
+Abrogé par le ch. I 2 de l’O du 18 août 2004, avec effet au 1er sept. 2004 (RO 2004
+4037).
+RS 818.123.1
+
+11
+
+812.212.1
 Art. 20
+
+Substances thérapeutiques
 
 Marche à suivre en cas de test positif
 
 1 Si le résultat du test est réactif de manière répétée, le sang prélevé ne doit en aucun
 
 cas être utilisé ni pour une transfusion, ni pour la fabrication de produits sanguins.
-16
-17
-18
-19
-
-Nouvelle teneur selon le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037).
-Abrogée par le ch. I de l’O du 8 sept. 2010, avec effet au 1er oct. 2010
-(RO 2010 4031).
-Abrogé par le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037).
-RS 818.123.1
-
-11
-
-812.212.1
-
-Substances thérapeutiques
-
 2 Si, en cas de transfusion autologue, les tests de confirmation supplémentaires don-
 
 nent un résultat négatif ou que les résultats des tests visés à l’art. 18, al. 3, let. d et e,
@@ -860,6 +864,11 @@ tous les documents concernant ces produits.
 3 Tout prélèvement de sang doit faire l’objet d’un procès-verbal consignant les don-
 
 nées suivantes:
+
+20
+
+12
+
 a.
 
 la date et l’identification du don et du donneur;
@@ -869,23 +878,19 @@ b.
 les informations relatives à la décision concernant l’aptitude à donner du
 sang et, le cas échéant, le motif justifiant l’exclusion d’un donneur;
 
+RS 818.123.1
+
+Autorisations dans le domaine des médicaments
+
 c.
+
+812.212.1
 
 les résultats des tests et leur interprétation.
 
 4 Chaque procès-verbal doit être signé par une personne autorisée.
 
-20
-
-12
-
-RS 818.123.1
-
-Autorisations dans le domaine des médicaments
-
 Art. 24
-
-812.212.1
 
 Archivage et transmission des données
 
@@ -953,17 +958,15 @@ négatifs (plasma en quarantaine);
 b.
 
 il a subi un traitement d’inactivation ou d’élimination des virus, ou
-
-c.
-
-il est transfusé exclusivement sur une personne ayant déjà reçu d’autres produits sanguins labiles fabriqués à partir du même prélèvement de sang
-(transfusion appariée).
-
 13
 
 812.212.1
+c.
 
 Substances thérapeutiques
+
+il est transfusé exclusivement sur une personne ayant déjà reçu d’autres produits sanguins labiles fabriqués à partir du même prélèvement de sang
+(transfusion appariée).
 
 3 Les prélèvements autologues non utilisés ne doivent en aucun cas servir à des
 
@@ -1026,16 +1029,17 @@ est susceptible d’influer sur la qualité.
 3 Dans un délai de 30 jours, l’institut statue sur les demandes au sens de l’al. 1 et
 
 formule ses objections éventuelles au sujet des modifications au sens de l’al. 2.
-Art. 31
-
-Modalités
-
-L’institut peut préciser les modalités de la procédure d’autorisation.
 14
 
 Autorisations dans le domaine des médicaments
 
+Art. 31
+
 812.212.1
+
+Modalités
+
+L’institut peut préciser les modalités de la procédure d’autorisation.
 
 Chapitre 4
 
@@ -1066,6 +1070,9 @@ Art. 33
 Conditions d’octroi
 
 Quiconque demande une autorisation en vertu de l’art. 32, al. 1, doit démontrer:
+
+21
+
 a.
 
 qu’il dispose d’une autorisation pour l’importation de médicaments prêts à
@@ -1098,25 +1105,21 @@ conformes à l’état des connaissances techniques et scientifiques,
 l’institut n’ait exceptionnellement accordé une autorisation d’importation sous forme mélangée,
 4. que les exigences stipulées à l’art. 15, al. 1, let. c, ainsi qu’aux art. 22,
 23 et 25 sont respectées.
+Nouvelle teneur selon le ch. I 2 de l’O du 18 août 2004, en vigueur depuis le 1er sept.
+2004 (RO 2004 4037).
 
+15
+
+812.212.1
 Art. 34
+
+Substances thérapeutiques
 
 Procédure
 
 1 La demande d’autorisation d’importer à l’unité doit être adressée à l’institut avec
 
 les documents nécessaires.
-
-21
-
-Nouvelle teneur selon le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037).
-
-15
-
-812.212.1
-
-Substances thérapeutiques
-
 2 L’autorisation est valable un mois.
 3 Le requérant doit veiller à ce que l’autorisation soit présentée au bureau de douane
 
@@ -1167,9 +1170,6 @@ les médicaments immunologiques à usage vétérinaire.
 2 Toute personne exerçant une profession médicale qui entend importer un médica-
 
 ment prêt à l’emploi à usage humain doit être au bénéfice d’une autorisation
-octroyée par l’institut pour les importations à l’unité. Ce médicament doit servir au
-traitement d’un patient donné.
-
 22
 23
 
@@ -1183,16 +1183,19 @@ Nouvelle teneur selon le ch. 40 de l’annexe 4 à l’O du 1er nov. 2006 sur le
 en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. 2 de l’annexe 3 à l’O du 18 avril 2007 concernant
 l’importation, le transit et l’exportation d’animaux et de produits animaux, en vigueur
-depuis le 1er juillet 2007 (RO 2007 1847).
+depuis le 1er juil. 2007 (RO 2007 1847).
 Introduit par le ch. 2 de l’annexe 3 à l’O du 18 avril 2007 concernant l’importation, le
 transit et l’exportation d’animaux et de produits animaux, en vigueur depuis le
-1er juillet 2007 (RO 2007 1847).
-Nouvelle teneur selon le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037).
+1er juil. 2007 (RO 2007 1847).
+Nouvelle teneur selon le ch. I 2 de l’O du 18 août 2004, en vigueur depuis le 1er sept.
+2004 (RO 2004 4037).
 
 Autorisations dans le domaine des médicaments
 
 812.212.1
 
+octroyée par l’institut pour les importations à l’unité. Ce médicament doit servir au
+traitement d’un patient donné.
 3 Toute personne exerçant une profession médicale peut importer sans autorisation
 
 de tels médicaments à usage humain en petites quantités, à condition qu’elle soit au
@@ -1400,11 +1403,11 @@ l’importation, l’exportation et le transit des médicaments.
 3 L’institut peut confier aux autorités douanières le soin de retenir des médicaments
 
 à des fins d’investigation et de prélever des échantillons.
-
 31
 32
 
-Introduite par le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037).
+Introduite par le ch. I 2 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004 (RO
+2004 4037).
 Nouvelle teneur selon le ch. 40 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
@@ -1475,9 +1478,26 @@ Modification des annexes
 
 ordonnance à l’évolution des normes internationales ou des connaissances techniques.
 2 Lorsque ces adaptations peuvent constituer des entraves techniques au commerce,
-il procède d’accord avec le Département fédéral de l’économie.
+il procède d’accord avec le Département fédéral de l’économie, de la formation et de
+la recherche35.
+
+33
+34
+35
+
+20
+
+Introduite par le ch. I 2 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004 (RO
+2004 4037).
+RS 235.1
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+Autorisations dans le domaine des médicaments
 
 Art. 48
+
+812.212.1
 
 Dispositions transitoires
 
@@ -1485,19 +1505,6 @@ Dispositions transitoires
 
 vertu de l’art. 95, al. 5, LPTh relève de la compétence de l’institut dès l’entrée en
 vigueur de la présente ordonnance.
-
-33
-34
-
-20
-
-Introduite par le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037).
-RS 235.1
-
-Autorisations dans le domaine des médicaments
-
-812.212.1
-
 2 L’institut et les autorités cantonales règlent le transfert réciproque des documents
 
 résultant de la nouvelle répartition des compétences.
@@ -1512,7 +1519,7 @@ l’institut les reconnaisse officiellement.
 5 L’institut peut accorder aux services d’inspection un délai de cinq ans au maxi-
 
 mum pour remplir les exigences stipulées aux art. 38 et 39.
-Art. 48a35
+Art. 48a36
 
 Disposition transitoire pour les transplants standardisés
 
@@ -1520,7 +1527,7 @@ Quiconque a déjà commencé une activité impliquant des transplants standardis
 soumise à autorisation adresse à l’institut une demande d’octroi de l’autorisation
 jusqu’au 31 décembre 2007. L’activité peut être poursuivie jusqu’à ce que l’institut
 rende sa décision.
-Art. 48b36
+Art. 48b37
 
 Disposition transitoire de la modification du 8 septembre 2010
 
@@ -1536,11 +1543,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-35
 36
+37
 
 Introduit par le ch. 1 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation,
-en vigueur depuis le 1er juillet 2007 (RO 2007 1961).
+en vigueur depuis le 1er juil. 2007 (RO 2007 1961).
 Introduit par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2010
 (RO 2010 4031).
 
@@ -1550,20 +1557,20 @@ Introduit par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2
 
 Substances thérapeutiques
 
-Annexe 137
+Annexe 138
 (art. 4, al. 2, 15, al. 1, let. c)
 
 Règles internationales des Bonnes pratiques de fabrication
 1.
 
-37
 38
 39
 40
-
 41
 
 42
+
+43
 
 22
 
@@ -1571,15 +1578,15 @@ Sont applicables au titre de règles des bonnes pratiques de fabrication (BPF)
 les dispositions suivantes:
 a. Directive 2003/94/CE de la Commission du 8 octobre 2003 établissant
 les principes et lignes directrices de bonnes pratiques de fabrication
-concernant les médicaments à usage humain et les médicaments expérimentaux à usage humain38;
+concernant les médicaments à usage humain et les médicaments expérimentaux à usage humain39;
 b. Directive 91/412/CEE de la Commission, du 23 juillet 1991, établissant
 les principes et lignes directrices de bonnes pratiques de fabrication
-pour les médicaments vétérinaires39;
+pour les médicaments vétérinaires40;
 c. Guide des bonnes pratiques de fabrication pour les médicaments à usage humain et les médicaments à usage vétérinaire (EudraLex, volume
-4)40;
+4)41;
 d. Principes et lignes directrices des bonnes pratiques de fabrication selon
 la Convention du 8 octobre 1970 pour la reconnaissance mutuelle des
-inspections concernant la fabrication des produits pharmaceutiques41.
+inspections concernant la fabrication des produits pharmaceutiques42.
 
 2.
 
@@ -1589,25 +1596,25 @@ inspections concernant la fabrication des produits pharmaceutiques41.
 
 Dispositions particulières pour les aliments médicamenteux pour animaux:
 Directive 90/167/CEE du Conseil, du 26 mars 1990, établissant les conditions de préparation, de mise sur le marché et d’utilisation des aliments
-médicamenteux pour animaux dans la Communauté42.
+médicamenteux pour animaux dans la Communauté43.
 
 Mise à jour par le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037) et le ch. I de l’O du DFI
-du 7 juillet 2006 (RO 2006 2945).
+du 7 juil. 2006 (RO 2006 2945).
 JO L 262 du 14.10.2003, p. 22. Cette directive peut être téléchargée à l’adresse:
-http://europa.eu/documentation/legislation/index_fr.htm
+http://ec.europa.eu/health/documents/eudralex/vol-4/index_en.htm
 JO L 228 du 17.8.1991, p. 70.
 Ce guide peut être obtenu auprès de l’Association suisse de normalisation, Bürglistr. 29,
 8400 Winterthour (www.snv.ch) ou téléchargé à l’adresse:
 http://ec.europa.eu/health/documents/eudralex/vol-4/index_en.htm
 RS 0.812.101. Ces principes et lignes directrices peuvent être obtenus auprès du
 Secrétariat PIC/S, case postale 5695, CH-1211 Genève 11, ou téléchargés à l’adresse:
-http://www.picscheme.org
+www.picscheme.org
 JO L 092 du 7.4.1990, p. 42.
 
 Autorisations dans le domaine des médicaments
 
 812.212.1
-Annexe 1a43
+Annexe 1a44
 (art. 6, al. 3)
 
 Règles de bonnes pratiques de fabrication de médicaments
@@ -1615,7 +1622,7 @@ en petites quantités
 Les chapitres 20.1 et 20.2 de la Pharmacopée suisse sont applicables au titre de
 Règles de bonnes pratiques de fabrication de médicaments en petites quantités.
 
-43
+44
 
 Introduite par le ch. II de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2010
 (RO 2010 4031).
@@ -1626,7 +1633,7 @@ Introduite par le ch. II de l’O du 8 sept. 2010, en vigueur depuis le 1er oct.
 
 Substances thérapeutiques
 
-Annexe 1b44
+Annexe 1b45
 (art. 6, al. 1)
 
 Evaluation du risque lors de la fabrication des médicaments
@@ -1665,7 +1672,7 @@ b. Médicaments sous forme solide, nombre de pièces
 2. 60 000 à 120 000
 3. 30 000 à 59 999
 
-44
+45
 
 24
 
@@ -1796,44 +1803,44 @@ e. Fabrication exclusivement destinée à la clientèle de l’établissement
 Autorisations dans le domaine des médicaments
 
 812.212.1
-Annexe 245
+Annexe 246
 (art. 9, al. 2)
 
 Règles internationales des Bonnes pratiques de distribution
 Sont applicables au titre de règles de bonnes pratiques de distribution (BPD) les dispositions suivantes:
 
-45
 46
 47
 48
 49
+50
 
 a.
 
 art. 76 à 84 de la Directive 2001/83/CE du Parlement européen et du
 Conseil, du 6 novembre 2001, instituant un code communautaire relatif aux
-médicaments à usage humain46;
+médicaments à usage humain47;
 
 b.
 
-Lignes directrices 94/C 63/03 de la Commission relatives aux bonnes pratiques de distribution des médicaments à usage humain47;
+Lignes directrices 94/C 63/03 de la Commission relatives aux bonnes pratiques de distribution des médicaments à usage humain48;
 
 c.
 
 Dispositions particulières pour les principes actifs: EudraLex, volume 4,
-Part II48;
+Part II49;
 
 d.
 
 Dispositions particulières pour les aliments médicamenteux pour animaux:
 Directive 90/167/CEE du Conseil, du 26 mars 1990, établissant les conditions de préparation, de mise sur le marché et d’utilisation des aliments
-médicamenteux pour animaux dans la Communauté49.
+médicamenteux pour animaux dans la Communauté50.
 
 Mise à jour par le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037) et le ch. I de l’O du DFI
-du 7 juillet 2006 (RO 2006 2945).
+du 7 juil. 2006, en vigueur depuis le 1er août 2006 (RO 2006 2945).
 JO L 311 du 28.11.2001, p. 90.
 JO C 63 du 1.3.1994, p. 4.
-http://ec.europa.eu/enterprise/pharmaceuticals/eudralex/homev4.htm
+http://ec.europa.eu/health/documents/eudralex/vol-4/index_en.htm
 JO L 092 du 7.4.1990, p. 42.
 
 27
@@ -1847,9 +1854,9 @@ Annexe 3
 
 Appréciation de l’aptitude à donner son sang
 Recommandation du Conseil de l’Europe du 12 octobre 1995 (avec appendices)
-pour la fabrication, l’utilisation et l’assurance de la qualité des composants sanguins50.
+pour la fabrication, l’utilisation et l’assurance de la qualité des composants sanguins51.
 
-50
+51
 
 28
 
