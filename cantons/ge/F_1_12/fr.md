@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 12"
 title: "Accord (concordat) intercantonal du 2 avril 2009 sur la coopération assistée par ordinateur des cantons lors de l'élucidation des délits de violence"
 lang: "fr"
-version: "2011-08-05"
-source: "https://www.lexfind.ch/tolv/180035/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/180036/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31896"
 format: "pdf"
 ---
@@ -209,6 +209,9 @@ vigueur
 —
 —
 —
+—
+—
+—
 
 01.05.2010
 01.05.2010
@@ -233,6 +236,9 @@ vigueur
 05.08.2011
 01.09.2011
 01.10.2011
+20.01.2012
+01.11.2012
+01.01.2013
 
 Modification : néant
 1. Appenzell Rhodes-Intérieures
@@ -258,3 +264,6 @@ Modification : néant
 21. Genève
 22. Principauté du Liechtenstein
 23. Appenzell Rhodes-Extérieures
+24. Tessin
+25. Schaffhouse
+26. Jura
