@@ -4,8 +4,8 @@ sr: "0.973.241.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/378"
 title: "Accordo quadro del 20 dicembre 2007 tra il Consiglio federale svizzero e il Governo dell'Ungheria concernente l'attuazione del programma di cooperazione tra la Svizzera e l'Ungheria destinato a ridurre le disparità economiche e sociali all'interno dell'Unione europea allargata (con Appendici)"
 lang: "it"
-version: "2008-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/378/20080522/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-378-20080522-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/378/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-378-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ e sociali all’interno dell’Unione europea allargata
 Concluso il 20 dicembre 2007
 Entrato in vigore mediante scambio di note il 22 maggio 2008
 
-(Stato 22 maggio 2008)
+(Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero
 (in seguito denominato «Svizzera»)
@@ -60,7 +60,8 @@ Aiuto finanziario a singoli paesi
 
 Definizioni
 
-Ai fini del presente Accordo valgono, sempreché il contesto non richieda un’interpretazione diversa, le seguenti definizioni:
+Ai fini del presente Accordo valgono, sempreché il contesto non richieda
+un’interpretazione diversa, le seguenti definizioni:
 –
 
 «contributo»: contributo finanziario non rimborsabile concesso dalla Svizzera in virtù dell’Accordo;
@@ -305,10 +306,10 @@ Aiuto finanziario a singoli paesi
 il Dipartimento federale degli affari esteri, rappresentato dalla Direzione
 svizzera dello sviluppo e della cooperazione (DSC);
 e
+il Dipartimento federale dell’economia6, rappresentato dalla Segreteria di
+Stato dell’economia (SECO),
 
 –
-
-il Dipartimento federale dell’economia, rappresentato dalla Segreteria di Stato dell’economia (SECO),
 
 ad agire per suo conto ai fini dell’attuazione del Programma di cooperazione tra la
 Svizzera e l’Ungheria.
@@ -343,8 +344,12 @@ modifiche alle Appendici 1, 2 e 3 devono rivestire la forma scritta ed essere ad
 di reciproco accordo tra le autorità competenti ai sensi dell’articolo 9.
 4. Il presente Accordo può essere denunciato in ogni momento per scritto da una
 delle Parti con preavviso di sei mesi. In tal caso, le disposizioni dell’Accordo continueranno a essere applicabili agli accordi di progetto conclusi prima della denuncia
-dell’Accordo. Le Parti decideranno di reciproco accordo in merito alle altre conseguenze della denuncia.
 6
+
+6
+
+Ora: Dipartimento federale dell’economia, della formazione e della ricerca
+(vedi RU 2012 3631).
 
 Attuazione del programma di cooperazione destinato
 a ridurre le disparità economiche e sociali all’interno dell’UE.
@@ -352,6 +357,7 @@ Acc. quadro con l'Ungheria
 
 0.973.241.81
 
+dell’Accordo. Le Parti decideranno di reciproco accordo in merito alle altre conseguenze della denuncia.
 5. Il presente Accordo entra in vigore alla data della notifica, da parte di ambedue le
 Parti, dell’avvenuto completamento delle rispettive procedure di approvazione.
 L’Accordo copre un periodo di stanziamento di cinque anni e un periodo di erogazione di dieci anni. Si applica fino alla presentazione da parte dell’Ungheria del
