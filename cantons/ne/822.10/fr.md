@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "822.10"
 title: "Loi d'introduction de la loi fédérale sur les allocations familiales"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/58583/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/58587/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11078"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ familiales (LILAFam)
 
 Etat au
 er
-1 janvier 2011
+1 janvier 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 20061);
@@ -115,8 +115,8 @@ les cotisations avec les allocations familiales.
 Affiliation
 a) contrôle
 
-Art. 8 1La Caisse cantonale de compensation pour allocations familiales
-contrôle l'affiliation de tous les employeurs assujettis à la loi.
+Art. 84) 1La Caisse cantonale de compensation pour allocations familiales
+contrôle l'affiliation de tous les employeurs et indépendants assujettis à la loi.
 2
 
 Elle procède d'office à l'affiliation des assujettis qui ne sont membres
@@ -160,25 +160,38 @@ Elle prend les mesures propres à remédier aux insuffisances constatées, si la
 caisse concernée ne l'a pas fait dans le délai qui lui a été imparti.
 
 3)
+4)
 
 2
 
 RS 221.302
+er
+Teneur selon L du 4 septembre 2012 (FO 2012 N°37) avec effet au 1 janvier 2013
 
 822.10
 Section 2: Caisses de compensation pour allocations familiales
 reconnues par les cantons et caisses de compensation pour allocations
 familiales gérées par des caisses de compensation AVS
+c) émoluments
+
+Art. 12a5) 1L'autorité de surveillance perçoit un émolument pour couvrir
+partiellement les frais engendrés par l'accomplissement de ses tâches.
+2
+
+Le Conseil d'Etat fixe le tarif.
+
 Statuts
 
-Art. 13 1Les caisses de compensation pour allocations familiales au sens de
+Art. 136) 1Les caisses de compensation pour allocations familiales au sens de
 l'article 14, lettres a et c, LAFam adoptent des statuts ou un texte similaire
 dans lesquels elles règlent notamment les questions ayant trait à l'octroi des
 prestations, au prélèvement des cotisations et à leur organisation.
 2
 
-Les caisses doivent soumettre ces textes et leur modification à l'approbation
-de l'autorité de surveillance.
+Les caisses, à l'exception des caisses de compensation pour allocations
+familiales au sens de l'article 14, lettre c, LAFam n'ayant pas leur siège dans le
+canton, doivent soumettre ces textes et leur modification à l'approbation de
+l'autorité de surveillance.
 Gestion
 
 Art. 14 L'administration de chaque caisse doit être séparée de celle des
@@ -222,6 +235,19 @@ groupant au moins un nombre minimal d'employeurs occupant au moins un
 nombre minimal de salariés peuvent être reconnues. Les nombres minimaux
 d'employeurs assujettis et de salariés concernés sont arrêtés par le Conseil
 d'Etat.
+
+5)
+6)
+
+er
+
+Introduit par L du 4 septembre 2012 (FO 2012 N°37) avec effet au 1 janvier 2013
+er
+Teneur selon L du 4 septembre 2012 (FO 2012 N°37) avec effet au 1 janvier 2013
+
+3
+
+822.10
 2
 
 Pour déterminer si une caisse a la taille minimale, il est tenu compte du
@@ -240,9 +266,6 @@ L'autorité de surveillance peut, en tout temps, interdire à une caisse d'être
 active sur le territoire du canton si celle-ci ne remplit pas ses obligations. Sauf
 dans les cas graves, elle prononce préalablement un avertissement.
 
-3
-
-822.10
 Section 3: Caisse cantonale de compensation pour allocations familiales
 Caisse cantonale
 a) organisation
@@ -268,15 +291,17 @@ prestations
 Art. 21 L'Etat garantit les prestations dues par la caisse en vertu de la LAFam
 et de la présente loi.
 
-CHAPITRE 3
-Financement des allocations familiales versées aux salariés
-exerçant une activité lucrative non agricole
+CHAPITRE 37)
+Financement des allocations familiales versées aux salariés et aux
+personnes indépendantes exerçant une activité lucrative non
+agricole
 Cotisations
 a) principe
 
-Art. 22 Les employeurs et les salariés assujettis conformément à l'article 11,
-alinéa 1, LAFam doivent verser des cotisations à la caisse de compensation
-pour allocations familiales à laquelle ils sont affiliés.
+Art. 228) Les employeurs, les salariés et les personnes exerçant une activité
+lucrative indépendante, assujettis conformément à l'article 11, alinéa 1,
+LAFam, doivent verser des cotisations à la caisse de compensation pour
+allocations familiales à laquelle ils sont affiliés.
 
 b) taux de
 cotisation
@@ -293,8 +318,21 @@ CHAPITRE 4
 Personnes exerçant une activité lucrative agricole
 Art. 24 Les personnes exerçant une activité lucrative agricole sont soumises
 à la loi fédérale sur les allocations familiales dans l'agriculture, du 20 juin
-19524).
+19529).
+7)
+8)
+9)
 
+4
+
+er
+
+Teneur selon L du 4 septembre 2012 (FO 2012 N°37) avec effet au 1 janvier 2013
+er
+Teneur selon L du 4 septembre 2012 (FO 2012 N°37) avec effet au 1 janvier 2013
+RS 836.1
+
+822.10
 CHAPITRE 5
 Personnes sans activité lucrative
 Section 1: Assujettissement et organe compétent
@@ -312,14 +350,6 @@ Organe compétent Art. 26
 Sous réserve de l'alinéa 3, la Caisse cantonale de compensation
 pour allocations familiales est l'organe compétent en matière d'allocations
 familiales versées aux personnes sans activité lucrative.
-
-4)
-
-4
-
-RS 836.1
-
-822.10
 2
 
 Elle reçoit les demandes, les traite, verse les prestations, calcule les
@@ -337,13 +367,13 @@ et des communes.
 2
 
 La répartition s'effectue en application des modalités instituées par la loi sur
-l'action sociale, du 25 juin 19965).
+l'action sociale, du 25 juin 199610).
 
 CHAPITRE 6
 Dispositions d'exécution et finales
 Voies de droit
 
-Art. 286) 1Les décisions des caisses de compensation pour allocations
+Art. 2811) 1Les décisions des caisses de compensation pour allocations
 familiales peuvent faire l'objet d'une opposition auprès de celles-ci.
 2
 
@@ -354,7 +384,7 @@ familiales peuvent faire l'objet d'un recours auprès du Tribunal cantonal.
 Les décisions de l'autorité de surveillance peuvent faire l'objet d'un recours,
 dans un délai de 30 jours, auprès du département désigné par le Conseil
 d'Etat, puis, dans le même délai, auprès du Tribunal cantonal. La loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 19797), est
+procédure et la juridiction administratives (LPJA), du 27 juin 197912), est
 applicable.
 Dispositions
 d'exécution
@@ -364,14 +394,24 @@ Il consulte préalablement les caisses de compensation pour allocations
 familiales.
 
 Droit supplétif
+10)
 
+RSN 831.0
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+12)
+RSN 152.130
+11)
+
+5
+
+822.10
 Art. 30 A défaut d'une prescription suffisante dans la LAFam et ses
 dispositions d'exécution, de la loi fédérale sur la partie générale du droit des
-assurances sociales (LPGA), du 6 octobre 20008), et ses dispositions
+assurances sociales (LPGA), du 6 octobre 200013), et ses dispositions
 d'exécution et dans la présente loi et ses dispositions d'exécution, la législation
 en matière d'AVS est applicable par analogie.
-Art. 31 à 339)
-
+Art. 31 à 3314)
 Disposition
 transitoire
 
@@ -382,23 +422,6 @@ valables durant une année à compter de l'entrée en vigueur de la présente lo
 
 Si elles souhaitent continuer à déployer une activité dans le canton, les
 caisses doivent déposer une demande en vue de leur reconnaissance et
-5)
-6)
-7)
-8)
-9)
-
-RSN 831.0
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-RSN 152.130
-RS 830.1
-er
-Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-
-5
-
-822.10
 remplir toutes les conditions prévues par les législations fédérale et cantonale
 en matière d'allocations familiales, à l'exception de celle ayant trait aux
 nombres minimaux d'employeurs assujettis et de salariés concernés prévue
@@ -411,7 +434,7 @@ surveillance dans un délai de trois mois à compter de l'entrée en vigueur de 
 présente loi.
 Abrogation
 
-Art. 35 La loi sur les allocations familiales (LAF), du 24 mars 199710), est
+Art. 35 La loi sur les allocations familiales (LAF), du 24 mars 199715), est
 abrogée.
 
 Référendum
@@ -429,8 +452,13 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 15 octobre 2008.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2009.
 
-10)
+13)
+
+RS 830.1
+er
+Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+15)
+FO 1997 N° 26
+14)
 
 6
-
-FO 1997 N° 26
