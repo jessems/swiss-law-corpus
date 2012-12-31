@@ -4,8 +4,8 @@ sr: "0.672.915.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1950/564_584_576"
 title: "Scambio di note del 13 gennaio 1950 tra la Svizzera e l'Argentina concernente l'imposizione delle imprese di navigazione marittima o aerea"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/564_584_576/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1950-564_584_576-20010101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/564_584_576/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1950-564_584_576-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,14 @@ format: "pdf"
 Scambio di note
 del 13 gennaio 1950 tra la Svizzera e l’Argentina
 concernente l’imposizione delle imprese di navigazione
-marittima o aerea
-Approvato dall’Assemblea federale il 24 marzo 19501
+marittima o aerea1
+Approvato dall’Assemblea federale il 24 marzo 19502
 Entrato in vigore con effetto dal 1° gennaio 1946
 
+(Stato 1° gennaio 2013)
+
 Nota svizzera
-Traduzione2
+Traduzione3
 Buenos Aires, 13 gennaio 1950
 A Sua Eccellenza
 il Ministro delle relazioni
@@ -37,27 +39,32 @@ l’onore di rivolgermi a Vostra Eccellenza per comunicarLe quanto segue:
 condizione di reciprocità, ad esentare dall’imposta sul reddito e da qualsiasi altra imposta sugli utili, le entrate provenienti dall’esercizio della
 navigazione marittima o aerea tra la Repubblica Argentina e un altro
 paese e che sono conseguite da imprese costituite nella Svizzera.
-2. Per «esercizio della navigazione marittima o aerea» s’intendono le operazioni di trasporto di persone o di cose eseguite dai proprietari o dai
-noleggiatori di navi o di aeromobili.
+
 RU 1950 576; FF 1950 1538 ediz. ted. 493 ediz. franc.
+Durante l’applicazione provvisoria della Conv. sulla doppia imposizione del 23 apr. 1997
+[RU 2007 4345 4367 4369. RU 2013 4345] dal 1° gen. 2001 al 31 dic. 2012 il presente
+documento era sospeso e non applicabile.
+2
 RU 1950 575
+3
 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
-
 1
-2
 
 1
 
 0.672.915.45
+2.
 3.
 
 4.
 5.
 6.
 
-Imposte
+Doppia imposizione
 
+Per «esercizio della navigazione marittima o aerea» s’intendono le operazioni di trasporto di persone o di cose eseguite dai proprietari o dai
+noleggiatori di navi o di aeromobili.
 Per «imprese costituite nella Svizzera» s’intendono le persone fisiche
 domiciliate in questo paese, che non abbiano domicilio nella Repubblica Argentina, come pure le società di capitali o di persone costituite
 conformemente alla legislazione svizzera, la cui sede della direzione e
@@ -97,15 +104,15 @@ dell’amministrazione centrale si trova in Argentina. Con tale espressione
 s’intende parimente l’esercizio del trasporto marittimo o aereo da parte dello
 Stato Argentino o di società alle quali esso partecipa.
 
+Imposizione delle imprese di navigazione marittima o aerea.
+Scambio di note con l’Argentina
+
+0.672.915.45
+
 4.
 
 L’esenzione prevista al numero 1 comprenderà tutte le entrate conseguite dal
 1° gennaio 1946.
-
-0.672.915.45
-
-Imprese di navigazione marittima o aerea –
-Scambio di note con l’Argentina
 
 5.
 
@@ -127,4 +134,4 @@ Eduard A. Feer
 
 4
 
-Imposte
+Doppia imposizione
