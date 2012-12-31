@@ -3,107 +3,160 @@ jurisdiction: "BL"
 number: "784.22"
 title: "Verordnung über Preise für die Entsorgung von Abfällen und speziellen Abwässern"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/15034/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/252566/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3565"
 format: "pdf"
 ---
 
 1
-Erlasstitel
-
-Verordnung
-über Preise für die Entsorgung von Abfällen und speziellen Abwässern
-
-SGS-Nr.
-
-784.22
-
-GS-Nr.
-
-36.0027
-
-Erlass-Datum
-
-6. März 2007
-
-In Kraft seit
-
-1. Januar 2007
-
-Inkrafttreten der
-letzten Änderung
-
-1. Januar 2009
-
-Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
 
 784.22
 
 Verordnung
 über Preise für die Entsorgung von Abfällen und
 speziellen Abwässern
-Vom 6. März 2007
-GS 36.0027
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Kantonsverfassung vom 17. Mai 1984 1 und § 5 des Finanzhaushaltsgesetzes
-vom 18. Juni 1987 2 beschliesst:
-§ 13
+Vom 6. März 2007 (Stand 1. Januar 2013)
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2
+der Kantonsverfassung vom 17. Mai 19841) und § 5 des Finanzhaushaltsgesetzes vom 18. Juni 19872) beschliesst:
+§ 1*
 Geltungsbereich
-Diese Verordnung regelt die Preise für die Entgegennahme, die Entsorgung und
-die Verwertung von Abfällen durch das Amt für Industrielle Betriebe sowie von
-speziellen Abwässern in den Abwasserreinigungsanlagen des Amtes für Industrielle Betriebe, soweit das Gesetz nichts anderes vorschreibt.
-§2
+1
+Diese Verordnung regelt die Preise für die Entgegennahme, die Entsorgung
+und die Verwertung von Abfällen durch das Amt für Industrielle Betriebe sowie
+von speziellen Abwässern in den Abwasserreinigungsanlagen des Amtes für
+Industrielle Betriebe, soweit das Gesetz nichts anderes vorschreibt.
+§ 2
 Grundsatz
 1
 Für die Deponierung von Abfällen und die Behandlung von speziellen Abwässern werden verursachergerechte und kostendeckende Preise verlangt.
 2
 Die Preise richten sich nach der Art und der Menge der Abfälle bzw. Abwässer.
-§3
+§ 3
 Zuständigkeit
+1
 Der Regierungsrat erlässt die Tarife für die einzelnen Abfall- und Abwasserarten gemäss § 2.
 2
 Die Tarife sind im Anhang zu dieser Verordnung aufgeführt.
-1
-
-§4
+§ 4
 Fälligkeit, Mahngebühren und Verzugszinsen
 1
 Die Zahlungsfrist beträgt 30 Tage ab Rechnungsstellung.
 2
-Ab der zweiten und für jede weitere Mahnung werden CHF 40 in Rechnung
-gestellt.
+Ab der zweiten und für jede weitere Mahnung werden 40 Fr. in Rechnung gestellt.
 3
 Nach Ablauf der Zahlungsfrist wird ein Verzugszins von 5% erhoben.
+§ 5
+Schlussbestimmungen
+1
+Die Verordnung vom 20. Dezember 19943) über die Gebühren für die Abfallentsorgung wird aufgehoben.
+1) GS 29.276, SGS 100
+2) GS 29.492, SGS 310
+3) GS 31.859, SGS 310
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0027
+
+2
+
+784.22
+
+§ 6
+Inkrafttreten
+1
+Diese Verordnung tritt rückwirkend per 1. Januar 2007 in Kraft.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0027
+
+784.22
+
+3
+
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+06.03.2007
+
+01.01.2007
+
+Erlass
+
+Erstfassung
+
+GS 36.0027
+
+16.12.2008
+
+01.01.2009
+
+§1
+
+totalrevidiert
+
+GS 36.876
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0027
+
+784.22
+
+4
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+06.03.2007
+
+01.01.2007
+
+Erstfassung
+
+GS 36.0027
+
+§1
+
+16.12.2008
+
+01.01.2009
+
+totalrevidiert
+
+GS 36.876
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0027
 
 1
-2
-3
 
-GS 29.276, SGS 100
-GS 29.492, SGS 310
-Fassung vom 16. Dezember 2008 (GS 36.876), in Kraft seit 1. Januar 2009.
-
-83 - 1.9.2009
-
-2
-
-784.22
-
-3
-
-784.22
-
-§5
-Schlussbestimmungen
-Die Verordnung vom 20. Dezember 1994 1 über die Gebühren für die Abfallentsorgung wird aufgehoben.
+Anhang zu SGS 784.22, Stand 01.01.2013
 
 Anhang (zu § 2):1
+A.
 
-§6
-Inkrafttreten
-Diese Verordnung tritt rückwirkend per 1. Januar 2007 in Kraft.
+Tarif für deponierbare Abfälle
 
 1.
 Grundpreise (exklusive VASA-Abgabe und Mehrwertsteuer)
@@ -116,11 +169,6 @@ b. für nicht brennbare Abfälle
 110 Fr. je gelieferte
 Tonne Abfall
 Elbisgraben
-
-A.
-
-Tarif für deponierbare Abfälle
-
 2. Ablagerungen im Reststoff-Kompartiment
 Elbisgraben
 3. Ablagerungen im Schlacke-Kompartiment
@@ -132,6 +180,28 @@ Tonne Abfall
 75 Fr. je gelieferte
 Tonne Abfall
 
+2
+
+Anhang zu SGS 784.22, Stand 01.01.2013
+
+c.2 für homogene Abfälle, die in grösseren Mengen anfal- Maximal CHF 60.00
+len, unter Langzeitaspekten ein günstiges Deponiever- je gelieferte Tonne
+halten aufweisen und deren Qualität durch den AbfalAbfall
+lerzeuger oder Abfalllieferant regelmässig dokumentiert
+wird, kann das Amt für Industrielle Betriebe Mehrjahresverträge mit gegenüber den Grundpreisen reduzierten Preisen abschliessen. Die Preisreduktion beträgt
+4.
+Abrechnung
+Die von einem Abfalllieferanten in einem Kalendermonat einzeln gelieferten
+Abfallmengen der gleichen Art werden zusammengezählt und gemeinsam in
+Rechnung gestellt. Für angebrochene Tonnen wird der anteilmässige Betrag
+berechnet.
+5.2
+
+B.
+
+Tarif für die Annahme und Behandlung von Abfällen und
+speziellen Abwässern in Abwasseranlagen.
+
 2.
 Erhöhte Preise (exklusive VASA-Abgabe und Mehrwertsteuer)
 Für Abfälle, die auf der Deponieanlage Elbisgraben eimaximal 200 Fr. je
@@ -140,7 +210,11 @@ tige Abfälle, wird zum ordentlichen Preis des vorgeseAbfall
 henen Kompartimentes ein Zuschlag verrechnet. Der
 Zuschlag beträgt
 
+1.3
+
 3.
+
+2.4
 
 Reduzierte Preise (exklusive VASA-Abgabe und
 Mehrwertsteuer)
@@ -157,51 +231,25 @@ Aufwand zur Folge haben, beträgt der Preis
 
 1
 
-GS 31.859, SGS 310
-
-1
-
 Fassung vom 16. Dezember 2008 (GS 36.876), in Kraft seit 1. Januar 2009.
 
-83 - 1.9.2009
+Fäkalschlämme, Baustellen-WC, Fette und Öle, weitere
+verwertbare Abfälle
+Die Preise für die Annahme und Verwertung dieser Abwässer und Abfälle betragen je nach Zusammensetzung des Materials und nach Aufwand für Annahme
+und Behandlung bis CHF 70.00 /m 3 .
 
-4
-
-784.22
-
-c. für homogene Abfälle, die in grösseren Mengen anfallen, unter Langzeitaspekten ein günstiges Deponieverhalten aufweisen und deren Qualität durch den Abfallerzeuger oder Abfalllieferant regelmässig dokumentiert
-wird, kann das Amt für Industrielle Betriebe Mehrjahresverträge mit gegenüber den Grundpreisen reduzierten Preisen abschliessen. Die Preisreduktion beträgt
-
-maximal 20 Fr. je
-gelieferte Tonne
-Abfall
-
-4.
-Abrechnung
-Die von einem Abfalllieferanten in einem Kalendermonat einzeln gelieferten
-Abfallmengen der gleichen Art werden zusammengezählt und gemeinsam in
-Rechnung gestellt. Für angebrochene Tonnen wird der anteilmässige Betrag
-berechnet.
-5.
-Pauschalbetrag
-Für Kleinlieferungen wird – unabhängig vom benutzten Kompartiment – eine
-Pauschale von 50 Fr. pro Monat exklusive Mehrwertsteuer in Rechnung gestellt.
-
-B.
-
-Tarif für die Annahme und Behandlung von Abfällen und
-speziellen Abwässern in Abwasseranlagen.
-
-1.
-Fäkalschlämme
-Fäkalschlämme aus Gruben, Baustellen-W C etc. werden in der Regel gratis
-angenommen.
-2.
-Fette und Oele, weitere verwertbare Abfälle
-Die Preise für die Annahme und Verwertung betragen je nach Zusammensetzung des Materials und nach Aufwand für Annahme und Behandlung bis
-70 Fr./m 3 .
 3.
 Spezielle Abwässer aus Gewerbe und Industrie
 Die Preise/m 3 sind unter Berücksichtigung der Zusammensetzung des Materials
 und des Aufwandes für Annahme und Behandlung jeweils pro Abwasserart
 einzeln vom Amt für Industrielle Betriebe festzulegen.
+
+1
+2
+3
+4
+
+Fassung vom 18. Dezember 2012 (GS 37.1247), in Kraft seit 1. Januar 2013.
+Aufgehoben am 18. Dezember 2012 (GS 37.1247), mit Wirkung ab 1. Januar 2013.
+Fassung vom 18. Dezember 2012 (GS 37.1247), in Kraft seit 1. Januar 2013.
+Aufgehoben am 18. Dezember 2012 (GS 37.1247), mit Wirkung ab 1. Januar 2013.
