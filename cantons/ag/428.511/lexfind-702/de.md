@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/921/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/1702/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbed
 
 (Betreuungsverordnung)
 
-Vom 08.11.2006 (Stand 01.01.2011)
+Vom 08.11.2006 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 17 Abs. 2, 19 Abs. 5, 21 Abs. 2, 23 Abs. 2, 25 Abs. 1, 2 und 4, 27 Abs. 1 und 2, 29 Abs. 4 und 33 Abs. 2 des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006[^1], § 55e des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. März 1911[^2], § 91 des Schulgesetzes vom 17. März 1981[^3], § 3 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG) vom 15. März 1994[^4] sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^5],
+gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 17 Abs. 2, 19 Abs. 5, 21 Abs. 2, 23 Abs. 2, 25 Abs. 1, 2 und 4, 27 Abs. 1 und 2, 29 Abs. 4 und 33 Abs. 2 des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006[^1], § 55e Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^2], § 91 des Schulgesetzes vom 17. März 1981[^3], § 3 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG) vom 15. März 1994[^4] sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^5], \*
 
 beschliesst:
 
@@ -47,9 +47,9 @@ beschliesst:
 
 ###### § 3 Stationäre Kinder- und Jugendeinrichtungen
 
-<sup>1</sup> Als stationäre Einrichtungen, die Kinder, Jugendliche und junge Erwachsene beherbergen, gelten alle Wohnangebote, die vier oder mehr Personen, die aufgrund familiärer oder sozialer Problemsituationen oder aufgrund einer Behinderung einer stationären Betreuung bedürfen, Unterkunft, Verpflegung und Betreuung anbieten. Zusätzlich können Pflege und berufliche Grundbildung angeboten werden. \*
+<sup>1</sup> Als stationäre Einrichtungen, die Kinder, Jugendliche und junge Erwachsene beherbergen, gelten alle Wohnangebote, die vier oder mehr Personen, die aufgrund familiärer oder sozialer Problemsituationen oder aufgrund einer Behinderung einer stationären sozialpädagogischen Betreuung bedürfen, Unterkunft, Verpflegung und Betreuung anbieten. Zusätzlich können Pflege und berufliche Grundbildung angeboten werden. \*
 
-<sup>2</sup> Zu diesen Einrichtungen gehören namentlich auch die Einrichtungen der Heimpflege gemäss Art. 13 Abs. 1 lit. a der bundesrätlichen Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO) vom 19. Oktober 1977[^7].
+<sup>2</sup> Diese Einrichtungen fallen unter den Begriff der Heimpflege gemäss Art. 13 Abs. 1 lit. a der bundesrätlichen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^7]. \*
 
 <sup>3</sup> Als junge Erwachsene gelten volljährige Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis zum Abschluss der Erstausbildung, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten sind. Bei jugendstrafrechtlichen Massnahmen liegt die Altergrenze unabhängig vom Eintrittsalter beim vollendeten 22. Altersjahr. \*
 
@@ -178,7 +178,7 @@ beschliesst:
 - g) Vorsichtsprinzip,
 - h) die Jahresrechnung umfasst Bilanz, Betriebsrechnung und Anhang sowie den Bericht der Revisionsstelle.
 
-<sup>1<sup>bis</sup></sup> Bei den Einrichtungen mit privater Trägerschaft ist eine ordentliche Revision gemäss den Art. 728–728c des Obligationenrechts[^10] durchzuführen. \*
+<sup>1<sup>bis</sup></sup> … \*
 
 <sup>2</sup> Bei Sonderschulen und Ambulatorien für besondere Förder- und Stützmassnahmen von Gemeinden und Gemeindeverbänden erfolgt die Rechnungslegung entsprechend den Vorgaben des kantonalen Finanzrechts für Gemeinden sowie dem Handbuch des Rechnungswesens der Gemeinden.
 
@@ -314,7 +314,7 @@ beschliesst:
 - b) \* 20 % auf Mobilien, Maschinen und Fahrzeugen,
 - c) 33 ⅓ % auf Informatik- und Kommunikationssystemen.
 
-<sup>3</sup> Objekte mit einem Anschaffungswert von Fr. 3'000.– oder mehr sind zu aktivieren.
+<sup>3</sup> Objekte mit einem Anschaffungswert von Fr. 3'000.– oder mehr beziehungsweise immobile Sachanlagen mit einem Anschaffungswert von Fr. 50'000.– oder mehr sind zu aktivieren. Bei Anschaffungen von mehreren gleichen Objekten ist der gesamte Anschaffungswert für die Aktivierung massgebend. \*
 
 <sup>4</sup> Für die Verzinsung von Eigenkapital ohne den Rücklagenfonds gemäss § 39 Abs. 1, das für den Betrieb der Einrichtung eingesetzt wird, kann maximal der Zinssatz für öffentlichrechtliche Kredite der Aargauischen Kantonalbank angerechnet werden. Zinsen für Darlehen der Gemeinden und Gemeindeverbände als Trägerschaften von Tagessonderschulen und Ambulatorien werden nach dem durchschnittlichen Zinssatz aller langfristigen Schulden der betreffenden Körperschaft angerechnet. Massgebend ist der Zinssatz am 1. Januar desjenigen Kalenderjahres, welches dem Kalenderjahr bei Beginn des Leistungsvertrags vorangeht. \*
 
@@ -339,13 +339,13 @@ beschliesst:
 
 ###### § 36a \* Spenden
 
-<sup>1</sup> Die Verbuchung von Spendengeldern erfolgt nach den jeweils aktuellen IVSE-Richtlinien zur Leistungsabgeltung und zur Kostenrechnung[^11].
+<sup>1</sup> Die Verbuchung von Spendengeldern erfolgt nach den jeweils aktuellen IVSE-Richtlinien zur Leistungsabgeltung und zur Kostenrechnung[^10].
 
-<sup>2</sup> Spendengelder ohne einschränkende Zweckbestimmung können zur Kostentragung grösserer Vorhaben der Einrichtungen einbezogen werden. Ob beziehungsweise in welchem Umfang ein Einbezug stattfindet, wird zwischen der Trägerschaft der Einrichtung und dem Departement Bildung, Kultur und Sport ausgehandelt. Kommt keine Einigung zustande, legt das Departement den zur Leistungsabgeltung anrechenbaren Betrag des Kantons an die Kosten des Vorhabens der Einrichtung fest.
+<sup>2</sup> Spendengelder ohne einschränkende Zweckbestimmung können unter Berücksichtigung der Grundsätze gemäss § 20 zur Kostentragung von Vorhaben der Einrichtungen einbezogen werden. Ob beziehungsweise in welchem Umfang ein Einbezug stattfindet, wird zwischen der Trägerschaft der Einrichtung und dem Departement Bildung, Kultur und Sport ausgehandelt. Kommt keine Einigung zustande, legt das Departement den zur Leistungsabgeltung anrechenbaren Betrag des Kantons an die Kosten des Vorhabens der Einrichtung fest. \*
 
 ###### § 37 Rechnungsstellung und Abzüge
 
-<sup>1</sup> Die Einrichtungen stellen dem Departement Bildung, Kultur und Sport quartalsweise eine Sammelrechnung für die von ihnen betreuten Menschen mit zivilrechtlichem Wohnsitz im Kanton Aargau beziehungsweise mit Aufenthalt im Kanton Aargau bei Ambulatorien für besondere Förder- und Stützmassnahmen und bei Tagessonderschulen.
+<sup>1</sup> Die Einrichtungen stellen dem Departement Bildung, Kultur und Sport mindestens quartalsweise eine Sammelrechnung zu für die von ihnen betreuten Menschen mit zivilrechtlichem Wohnsitz im Kanton Aargau beziehungsweise mit Aufenthalt im Kanton Aargau bei Ambulatorien für besondere Förder- und Stützmassnahmen und bei Tagessonderschulen. \*
 
 <sup>2</sup> Individuelle Leistungen wie Einzelbeiträge der IV oder Krankenversicherung, die nicht als anrechenbarer Ertrag gemäss § 36 lit. f gelten, sowie die Beiträge der Gemeinden, Eltern und erwachsenen Menschen gemäss den §§ 25, 27, 29 und 30 des Betreuungsgesetzes werden von der vereinbarten Leistungsabgeltung abgezogen. \*
 
@@ -369,48 +369,58 @@ beschliesst:
 
 <sup>3</sup> Die Resultate der Überprüfung beziehungsweise das Ergebnis der Besprechung bilden die Grundlage für die Festlegung von Menge und Kosten im nächsten Leistungsvertrag sowie für allfällige Anpassungen bei den Qualitätszielen und Entwicklungsschwerpunkten. \*
 
-###### § 39 Überschuss und Fehlbetrag
+###### § 39 Rücklagenfonds \*
 
-<sup>1</sup> Die Einrichtungen sind verpflichtet, Überschüsse einem Rücklagenfonds zuzuweisen. Dieser ist in der Bilanz als zweckgebundenes Kapital auszuweisen.
+<sup>1</sup> Die Einrichtungen sind verpflichtet, Überschüsse und Fehlbeträge einem Rücklagenfonds zuzuweisen. Dieser ist in der Bilanz als zweckgebundenes Kapital auszuweisen. \*
 
 <sup>2</sup> Der Rücklagenfonds darf einen Saldo von höchstens 30 % der für die Leistungsabgeltung gesamthaft berücksichtigten Kosten nicht überschreiten. Ein darüber hinaus gehender Betrag ist dem Departement Bildung, Kultur und Sport zu erstatten.
 
-<sup>3</sup> Der Rücklagenfonds dient dem Ausgleich von Schwankungen im Betriebsergebnis und zur Verwendung für Angebote im Rahmen des Vertragszwecks. Zudem kann er für die Finanzierung grösserer Vorhaben, insbesondere von Bauvorhaben, verwendet werden. \*
+<sup>3</sup> Der Rücklagenfonds dient dem Ausgleich von Schwankungen im Betriebsergebnis. \*
 
-<sup>4</sup> Das zuständige Organ der Trägerschaft kann dem Rücklagenfonds pro Jahr bis zu 30 % des zugewiesenen Überschusses des Vorjahres entnehmen und für Angebote im Rahmen des Vertragszwecks verwenden. Für darüber hinausgehende Entnahmen ist die Zustimmung des Departements erforderlich.
+<sup>4</sup> Ausserdem kann das zuständige Organ der Trägerschaft dem Rücklagenfonds, unter Berücksichtigung der Grundsätze gemäss § 20 und wenn kein Negativsaldo besteht, pro Jahr bis 30 % des zugewiesenen Überschusses des Vorjahres entnehmen und für Angebote oder Vorhaben im Rahmen des Vertragszwecks verwenden. Für darüber hinausgehende Entnahmen ist die Zustimmung des Departements erforderlich. \*
 
-<sup>5</sup> Ob und in welcher Höhe dem Rücklagenfonds ein Betrag für die Finanzierung eines grösseren Vorhabens entnommen werden kann, wird aufgrund des aktuellen Saldos des Rücklagenfonds zwischen dem Departement und der Trägerschaft ausgehandelt. Kommt keine Einigung zustande, erlässt das Departement eine Verfügung. \*
+<sup>5</sup> … \*
 
-<sup>6</sup> Fehlbeträge sind entweder aus dem Rücklagenfonds zu tragen oder als Negativsaldo vorzutragen.
+<sup>6</sup> … \*
 
 ## 4.2. Bauvorhaben der anerkannten Einrichtungen
 
 ###### § 40 Definition
 
-<sup>1</sup> Genehmigungspflichtige Bauvorhaben sind Neu-, Umbau- und Erweiterungsbauten sowie Instandsetzungen nach der Norm 469[^12] des Schweizerischen Ingenieur- und Architektenvereins (SIA).
+<sup>1</sup> Genehmigungspflichtige Bauvorhaben sind Neu-, Um- und Erweiterungsbauten sowie Instandsetzungen gemäss der Norm SIA 469 «Erhaltung von Bauwerken» des Schweizerischen Ingenieur- und Architektenvereins (SIA)[^11]. \*
 
 ###### § 41 Phasen des Genehmigungsverfahrens
 
 <sup>1</sup> Das Genehmigungsverfahren eines Bauvorhabens umfasst folgende Phasen:
 
-- a) Raumprogramm sowie Erwerb von Grundstücken und Liegenschaften,
-- b) Vorprojekt,
-- c) Bauprojekt,
-- d) Bauabrechnung.
+- a) \* Anmeldung des Bauvorhabens mit Bedarfsnachweis sowie betrieblichen und finanziellen Auswirkungen,
+- b) \* Raumprogramm sowie Erwerb von Grundstücken und Liegenschaften,
+- c) \* Wettbewerbsprojekt für ein Verfahren gemäss Submissionsdekret (SubmD) vom 26. November 1996[^12],
+- d) \* Vorprojekt,
+- e) \* Bauprojekt,
+- f) \* Bauabrechnung.
 
-<sup>2</sup> Bei Bauvorhaben, für deren Planung gemäss Submissionsdekret (SubmD) vom 26. November 1996[^13] ein Wettbewerb durchzuführen ist, sind das Wettbewerbsprogramm und das Wettbewerbsprojekt ebenfalls zu genehmigen.
+<sup>2</sup> … \*
+
+<sup>3</sup> Das Departement Bildung, Kultur und Sport kann in begründeten Fällen das Genehmigungsverfahren verkürzen. \*
 
 ###### § 42 Ablauf des Genehmigungsverfahrens
 
-<sup>1</sup> Das Genehmigungsverfahren richtet sich im Einzelnen nach der Checkliste über die Eingabe von Bauvorhaben des Departements Bildung, Kultur und Sport. Für das Raumprogramm ist das Richtraumprogramm des Departements massgebend.
+<sup>1</sup> Das Genehmigungsverfahren richtet sich im Einzelnen nach den Richtlinien des Departements Bildung, Kultur und Sport für Bauvorhaben anerkannter Einrichtungen. Für das Raumprogramm ist das Richtraumprogramm des Departements massgebend. \*
 
-<sup>2</sup> Das Departement Bildung, Kultur und Sport überprüft in Zusammenarbeit mit dem Departement Finanzen und Ressourcen die ihm eingereichten Angaben und Unterlagen und entscheidet gestützt auf das bauliche Gutachten des Departements Finanzen und Ressourcen über die Genehmigung der einzelnen Phasen.
+<sup>2</sup> Das Departement Bildung, Kultur und Sport überprüft die ihm eingereichten Angaben und Unterlagen und entscheidet über die Genehmigung der einzelnen Phasen. \*
 
-<sup>3</sup> Die Zusicherung der Finanzierung genehmigter Bauprojekte setzt voraus, dass die dazu erforderlichen Mittel im kantonalen Aufgaben- und Finanzplan eingestellt worden sind. \*
+<sup>3</sup> Die Genehmigung eines Bauprojekts setzt voraus, dass die dazu erforderlichen Mittel im kantonalen Aufgaben- und Finanzplan eingestellt worden sind. \*
 
 ###### § 43 \* Anrechenbare Anlagekosten
 
-<sup>1</sup> Mit der Genehmigung des Bauprojekts legt das Departement Bildung, Kultur und Sport die anrechenbaren Anlagekosten unter Berücksichtigung eines allfälligen Betrags aus dem Rücklagenfonds gemäss § 39 sowie allfälliger Spendengelder gemäss § 36a fest. Nicht anrechenbar sind Anlagekosten, die den anerkannten flächenmässigen Bedarf übersteigen.
+<sup>1</sup> Mit der Genehmigung des angemeldeten Bauvorhabens legt das Departement Bildung, Kultur und Sport einen Kostenrahmen für die anrechenbaren Anlagekosten fest. Die definitiv anrechenbaren Anlagekosten werden mit der Genehmigung des Bauprojekts festgelegt. \*
+
+<sup>2</sup> Wird bei Projektänderungen vorgängig keine Genehmigung eingeholt oder wird sie abgelehnt, kann das Departement die anrechenbaren Anlagekosten kürzen. \*
+
+###### § 43a \* Eigenmittel und Fremdnutzung
+
+<sup>1</sup> Wenn die Trägerschaft ein Bauvorhaben über die festgelegten anrechenbaren Anlagekosten hinaus mit Eigenmitteln oder mit einer Fremdnutzung realisieren will, wird mit der Genehmigung des angemeldeten Bauvorhabens ein Kostendach für die gesamten Anlagekosten mit der Trägerschaft vereinbart. Kommt keine Einigung zustande, erlässt das Departement Bildung, Kultur und Sport eine Verfügung.
 
 ###### § 44 Planung und Ausführung
 
@@ -440,11 +450,11 @@ beschliesst:
 
 ###### § 49 Sonderschulen, stationäre Kinder- und Jugendeinrichtungen
 
-<sup>1</sup> Leistungen, die ausserkantonale Sonderschulen und stationäre Kinder- und Jugendeinrichtungen für Kinder, Jugendliche und junge Erwachsene mit Wohnsitz und bei Tagessonderschulen mit Aufenthalt im Kanton Aargau erbringen, werden vorbehältlich Absatz 3 bewilligt, wenn
+<sup>1</sup> Leistungen ausserkantonaler Sonderschulen und stationärer Kinder- und Jugendeinrichtungen werden bewilligt, wenn \*
 
-- a) \* ein entsprechender Antrag der zuständigen Zuweisungs- oder Unterbringungsbehörde und der Abklärungsbericht der zuständigen Fachstelle gemäss § 17 V Sonderschulung beziehungsweise des zuständigen Sozialdiensts vorliegt,
+- a) \* ein begründetes Gesuch der zuständigen Zuweisungs- oder Unterbringungsbehörde mit einem Fachbericht des Schulpsychologischen Dienstes beziehungsweise mit einem Sozialbericht der Gemeinde vorliegt,
 - b) im Kanton Aargau kein geeigneter Platz in einer anerkannten Einrichtung zur Verfügung steht und
-- c) \* die ausserkantonale Einrichtung vom Standortkanton der IVSE unterstellt worden ist.
+- c) \* die ausserkantonale Einrichtung die Kriterien der §§ 2 Abs. 1 beziehungsweise 3 Abs. 1 erfüllt und vom Standortkanton der IVSE unterstellt worden ist.
 
 <sup>2</sup> Auf die Erfüllung der Voraussetzung gemäss Absatz 1 lit. b kann aus wichtigen Gründen verzichtet werden.
 
@@ -460,11 +470,11 @@ beschliesst:
 
 ###### § 50 Einrichtungen für erwachsene Menschen mit Behinderungen
 
-<sup>1</sup> Leistungen, die ausserkantonale Einrichtungen im Sinne des § 4 Abs. 1 und der §§ 5–7 für erwachsene Menschen mit Behinderungen mit zivilrechtlichem Wohnsitz im Kanton Aargau erbringen, werden vorbehältlich Absatz 2 bewilligt, wenn
+<sup>1</sup> Leistungen ausserkantonaler Einrichtungen für erwachsene Menschen mit Behinderungen werden bewilligt, wenn \*
 
-- a) ein begründetes Gesuch der betroffenen Person beziehungsweise ihrer gesetzlichen Vertretung und bei fürsorgerischem Freiheitsentzug ein Antrag der zuständigen Behörde vorliegt,
+- a) \* ein begründetes Gesuch der Person mit Behinderung beziehungsweise ihrer gesetzlichen Vertretung und bei fürsorgerischer Unterbringung ein Antrag der zuständigen Behörde vorliegt,
 - b) \* eine Kopie der Anmeldung bei der Sozialversicherung Aargau (SVA) um Berechnung der individuellen Beiträge oder eine schriftliche Bestätigung der Person mit Behinderung beziehungsweise deren gesetzlichen Vertretung, dass die Beiträge gemäss § 56 Abs. 1 selber bezahlt werden, vorliegt und
-- c) \* die ausserkantonale Einrichtung vom Standortkanton der IVSE unterstellt worden ist.
+- c) \* die ausserkantonale Einrichtung die entsprechenden Kriterien der §§ 4–7 erfüllt und vom Standortkanton der IVSE unterstellt worden ist.
 
 <sup>2</sup> Leistungen werden nicht bewilligt, wenn das Preis-/Leistungsverhältnis im Vergleich mit gleichartigen Einrichtungen ungenügend ist und eine andere der IVSE unterstellte Einrichtung mit einem wesentlich besseren Preis-/Leistungsverhältnis zur Verfügung steht, welche den Bedürfnissen der betreffenden Person ebenfalls in angemessener Weise entspricht und bezüglich Standort zumutbar ist. \*
 
@@ -488,7 +498,7 @@ beschliesst:
 
 ###### § 53 Beiträge der Gemeinden
 
-<sup>1</sup> Die Gemeindepauschalen betragen für Tagessonderschulen Fr. 600.–, für stationäre Sonderschulen und für stationäre Kinder- und Jugendeinrichtungen Fr. 1'200.– pro Person und Kalendermonat.
+<sup>1</sup> Die Gemeindepauschalen betragen für Tagessonderschulen Fr. 620.–, für stationäre Sonderschulen und für stationäre Kinder- und Jugendeinrichtungen Fr. 1'240.– pro Person und Kalendermonat. \*
 
 <sup>2</sup> Bei Ein- und Austritten während des Monats hat die Gemeinde der Einrichtung den vollen Monatsbeitrag zu leisten. Vorbehalten ist Absatz 3.
 
@@ -504,7 +514,7 @@ beschliesst:
 
 <sup>1</sup> Die Elternbeiträge betragen für Tagessonderschulen Fr. 10.– pro Kind und Mittag, für stationäre Sonderschulen und für stationäre Kinder- und Jugendeinrichtungen Fr. 25.– pro Kind und Übernachtung.
 
-<sup>2</sup> Die stationären Einrichtungen stellen den Eltern beziehungsweise bei Vorliegen eines Abtretungsvertrags der zuständigen IV-Stelle die Hilflosenentschädigungen der IV pro Kind und Übernachtung in Rechnung. \*
+<sup>2</sup> … \*
 
 ###### § 55 Beiträge bei Tagesaufenthalt in stationären Jugendeinrichtungen
 
@@ -521,7 +531,7 @@ beschliesst:
 
 <sup>3</sup> Der individuelle Beitrag pro Kalendertag reduziert sich um Fr. 20.–, wenn die Person an diesem Tag in der Einrichtung nicht übernachtet. Hilflosenentschädigungen werden für diesen Tag nicht verrechnet. \*
 
-<sup>4</sup> Betreffend Meldepflicht und Änderung des individuellen Beitrags gelten sinngemäss die Art. 24 und 25 der bundesrätlichen Verordnung über die Ergänzungsleistungen zur Alters- Hinterlassenen- und Invalidenversicherung (ELV) vom 15. Januar 1971[^14].
+<sup>4</sup> Betreffend Meldepflicht und Änderung des individuellen Beitrags gelten sinngemäss die Art. 24 und 25 der bundesrätlichen Verordnung über die Ergänzungsleistungen zur Alters- Hinterlassenen- und Invalidenversicherung (ELV) vom 15. Januar 1971[^13].
 
 ###### § 57 Anmeldung bei der SVA
 
@@ -654,13 +664,53 @@ Dr. Grünenfelder
 | 15.09.2010 | 01.01.2011 | § 61 Abs. 1, lit. b) | eingefügt | 2010/5-18 |
 | 15.09.2010 | 01.01.2011 | § 62 | aufgehoben | 2010/5-18 |
 | 15.09.2010 | 01.01.2011 | § 63 | aufgehoben | 2010/5-18 |
+| 30.05.2012 | 01.01.2013 | Ingress | geändert | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 50 Abs. 1, lit. a) | geändert | 2012/6-07 |
+| 07.11.2012 | 01.01.2013 | § 3 Abs. 1 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 3 Abs. 2 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 20 Abs. 1<sup>bis</sup> | aufgehoben | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 35 Abs. 3 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 36a Abs. 2 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 37 Abs. 1 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 39 | Titel geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 39 Abs. 1 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 39 Abs. 3 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 39 Abs. 4 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 39 Abs. 5 | aufgehoben | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 39 Abs. 6 | aufgehoben | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 40 Abs. 1 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 41 Abs. 1, lit. a) | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 41 Abs. 1, lit. b) | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 41 Abs. 1, lit. c) | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 41 Abs. 1, lit. d) | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 41 Abs. 1, lit. e) | eingefügt | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 41 Abs. 1, lit. f) | eingefügt | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 41 Abs. 2 | aufgehoben | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 41 Abs. 3 | eingefügt | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 42 Abs. 1 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 42 Abs. 2 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 42 Abs. 3 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 43 Abs. 1 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 43 Abs. 2 | eingefügt | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 43a | eingefügt | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 49 Abs. 1 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 49 Abs. 1, lit. a) | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 49 Abs. 1, lit. c) | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 50 Abs. 1 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 50 Abs. 1, lit. a) | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 50 Abs. 1, lit. c) | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 53 Abs. 1 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 54 Abs. 2 | aufgehoben | 2012/7-30 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.11.2006 | 01.01.2007 | Erstfassung | 2006 S. 193 |
+| Ingress | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 3 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 3 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 3 Abs. 2 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 3 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 4 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 4 Abs. 2 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
@@ -669,6 +719,7 @@ Dr. Grünenfelder
 | § 14 Abs. 2 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 18 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 20 Abs. 1<sup>bis</sup> | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
+| § 20 Abs. 1<sup>bis</sup> | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
 | § 21 Abs. 1, lit. a), 2. | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 21 Abs. 1, lit. a), 2. | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 21 Abs. 1, lit. c) | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
@@ -679,6 +730,7 @@ Dr. Grünenfelder
 | § 33 Abs. 4 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
 | § 34 | 07.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 519 |
 | § 35 Abs. 2, lit. b) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 35 Abs. 3 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 35 Abs. 4 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 35 Abs. 5, lit. a) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 35 Abs. 5, lit. c) | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
@@ -687,29 +739,61 @@ Dr. Grünenfelder
 | § 36 Abs. 1, lit. e) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 36 Abs. 1, lit. f) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 36a | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
+| § 36a Abs. 2 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 37 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 37 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 37 Abs. 5 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 38 Abs. 1, lit. d) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 38 Abs. 1, lit. e) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 38 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 38 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 39 | 07.11.2012 | 01.01.2013 | Titel geändert | 2012/7-30 |
+| § 39 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 39 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 39 Abs. 3 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 39 Abs. 4 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 39 Abs. 5 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 39 Abs. 5 | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
+| § 39 Abs. 6 | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
+| § 40 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 41 Abs. 1, lit. a) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 41 Abs. 1, lit. b) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 41 Abs. 1, lit. c) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 41 Abs. 1, lit. d) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 41 Abs. 1, lit. e) | 07.11.2012 | 01.01.2013 | eingefügt | 2012/7-30 |
+| § 41 Abs. 1, lit. f) | 07.11.2012 | 01.01.2013 | eingefügt | 2012/7-30 |
+| § 41 Abs. 2 | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
+| § 41 Abs. 3 | 07.11.2012 | 01.01.2013 | eingefügt | 2012/7-30 |
+| § 42 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 42 Abs. 2 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 42 Abs. 3 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
+| § 42 Abs. 3 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 43 | 07.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 519 |
+| § 43 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 43 Abs. 2 | 07.11.2012 | 01.01.2013 | eingefügt | 2012/7-30 |
+| § 43a | 07.11.2012 | 01.01.2013 | eingefügt | 2012/7-30 |
 | § 47 | 07.11.2007 | 01.01.2008 | aufgehoben | 2007 S. 519 |
 | § 48 | 07.11.2007 | 01.01.2008 | aufgehoben | 2007 S. 519 |
+| § 49 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 49 Abs. 1, lit. a) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 49 Abs. 1, lit. a) | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 49 Abs. 1, lit. a) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 49 Abs. 1, lit. c) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 49 Abs. 1, lit. c) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 49 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 49a | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
+| § 50 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 50 Abs. 1, lit. a) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 50 Abs. 1, lit. a) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 50 Abs. 1, lit. b) | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 50 Abs. 1, lit. c) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 50 Abs. 1, lit. c) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 50 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 53 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 53 Abs. 4<sup>bis</sup> | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
 | § 53 Abs. 5 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 54 Abs. 2 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 54 Abs. 2 | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
 | § 56 | 15.09.2010 | 01.01.2011 | Titel geändert | 2010/5-18 |
 | § 56 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 56 Abs. 1, lit. a) | 15.09.2010 | 01.01.2011 | eingefügt | 2010/5-18 |
@@ -734,8 +818,7 @@ Dr. Grünenfelder
 [^7]: SR 211.222.338
 [^8]: Interkantonale Vereinbarung für Soziale Einrichtungen IVSE vom 13. Dezember 2002 (SAR 428.030)
 [^9]: Verband Heime und Institutionen Schweiz
-[^10]: SR 220
-[^11]: Diese Richtlinie kann bei der Sozialdirektorenkonferenz bezogen werden.
-[^12]: Norm 469 SIA Erhaltung von Bauwerken
-[^13]: SAR 150.910
-[^14]: SR 831.301
+[^10]: Diese Richtlinie kann bei der Sozialdirektorenkonferenz bezogen werden.
+[^11]: Die SIA-Norm kann bezogen werden unter www.webnorm.ch und ist einsehbar beim Departement Bildung, Kultur und Sport
+[^12]: SAR 150.910
+[^13]: SR 831.301
