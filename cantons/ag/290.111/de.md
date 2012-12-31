@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "290.111"
 title: "Anwaltsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/290.111/versions/935/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/290.111/versions/1553/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/112"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Anwaltsverordnung
 
 (AnwV)
 
-Vom 18.05.2005 (Stand 01.01.2011)
+Vom 18.05.2005 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### § 2 \* 2. Hinreichende rechtspraktische Tätigkeit
 
-<sup>1</sup> Eine hinreichende rechtspraktische Tätigkeit liegt vor, wenn sich die Kandidatin oder der Kandidat über eine mindestens einjährige praktische juristische Tätigkeit nach Abschluss des Studiums ausweist. Davon müssen sechs Monate bei einer oder einem im Kanton registrierten Anwältin oder Anwalt, bei einem aargauischen Bezirksgericht, bei einem Spezialverwaltungsgericht oder beim Obergericht absolviert werden.
+<sup>1</sup> Eine hinreichende rechtspraktische Tätigkeit liegt vor, wenn sich die Kandidatin oder der Kandidat über eine mindestens einjährige praktische juristische Tätigkeit nach Abschluss des Studiums ausweist. Davon müssen sechs Monate bei einer oder einem im Kanton registrierten Anwältin oder Anwalt, bei einem aargauischen Bezirksgericht, beim Spezialverwaltungsgericht oder beim Obergericht absolviert werden. \*
 
 <sup>2</sup> Als zusätzliche praktische Ausbildung werden angerechnet: Das Rechtspraktikum bei einer oder einem ausserkantonal registrierten Anwältin oder Anwalt, in der aargauischen Verwaltung oder bei einer vergleichbaren ausserkantonalen Behörde. Die Tätigkeit bei einer aargauischen Gemeindeverwaltung kann auf Gesuch hin angerechnet werden, wenn gewährleistet ist, dass die Kandidatin oder der Kandidat eine praktische juristische Ausbildung erhält.
 
@@ -240,6 +240,7 @@ Dr. Grünenfelder
 | 23.06.2010 | 01.01.2011 | Titel 3<sup>bis</sup>. | eingefügt | 2010/5-11 |
 | 23.06.2010 | 01.01.2011 | § 17a | eingefügt | 2010/5-11 |
 | 23.06.2010 | 01.01.2011 | § 17b | eingefügt | 2010/5-11 |
+| 27.06.2012 | 01.01.2013 | § 2 Abs. 1 | geändert | 2012/5-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -248,6 +249,7 @@ Dr. Grünenfelder
 | Erlass | 18.05.2005 | 01.07.2005 | Erstfassung | 2005 S. 177 |
 | Ingress | 23.06.2010 | 01.01.2011 | geändert | 2010/5-11 |
 | § 2 | 05.05.2009 | 01.07.2009 | totalrevidiert | 2009 S. 140 |
+| § 2 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 4 Abs. 1 | 05.05.2009 | 01.07.2009 | geändert | 2009 S. 140 |
 | § 6 | 05.05.2009 | 01.07.2009 | totalrevidiert | 2009 S. 140 |
 | § 7 Abs. 1 | 05.05.2009 | 01.07.2009 | geändert | 2009 S. 140 |
