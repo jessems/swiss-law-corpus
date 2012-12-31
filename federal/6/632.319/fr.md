@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordonnance du 27 juin 1995 sur les droits de douane applicables aux marchandises dans le trafic avec les États partenaires de libre-échange (excepté les États membres de l'UE et de l'AELE) (Ordonnance sur le libre-échange 2)"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20121001-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur les droits de douane applicables aux marchandises
 dans le trafic avec les Etats partenaires de libre-échange
 (excepté les Etats membres de l’UE et de l’AELE)
 (Ordonnance sur le libre-échange 2)1
-du 27 juin 1995 (Etat le 1er octobre 2012)
+du 27 juin 1995 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques
@@ -155,46 +155,47 @@ Mesures de protection à l’exportation
 
 1 En accord avec le Département fédéral des finances, le Département fédéral de
 
-l’économie peut suspendre l’application des taux des droits de douane figurant à
-l’annexe 4 ou subordonner l’exportation de marchandises à certaines conditions ou
-charges, afin d’empêcher que l’on élude, par la réexportation vers des Etats nonmembres de l’UE ou de l’AELE ou vers des Etats non-partenaires de libre-échange,
-les droits de douane du tarif suisse d’exportation applicables à ces Etats.17
+l’économie, de la formation et de la recherche17 peut suspendre l’application des
+taux des droits de douane figurant à l’annexe 4 ou subordonner l’exportation de
+marchandises à certaines conditions ou charges, afin d’empêcher que l’on élude, par
+la réexportation vers des Etats non-membres de l’UE ou de l’AELE ou vers des
+Etats non-partenaires de libre-échange, les droits de douane du tarif suisse
+d’exportation applicables à ces Etats.18
 2 La suspension des taux des droits de douane ou les autres mesures prises en vertu
 
 de l’al. 1 sont levées dès que les circonstances le permettent.
-Art. 418
+Art. 419
 
 Dispositions relatives à l’origine
 
 Les taux des droits de douane figurant dans les annexes de la présente ordonnance
 ne s’appliquent qu’aux marchandises qui satisfont aux conditions d’origine fixées
 dans les accords et les arrangements mentionnés à l’annexe 1.
-Art. 4a19
+Art. 4a20
 
 Préférences tarifaires selon l’emploi
 
 Si l’octroi d’une préférence tarifaire dépend de l’emploi auquel les marchandises
 sont destinées, les dispositions des art. 50 à 54 de l’ordonnance du 1er novembre
-2006 sur les douanes20 sont applicables.
-Art. 5
-
-Modification de la présente ordonnance
-
-Le Département fédéral de l’économie est habilité à modifier les annexes dans la
-mesure où cette compétence ressort d’une loi ou d’une ordonnance.
+2006 sur les douanes21 sont applicables.
 
 15
 16
 17
+
 18
 19
-
 20
+
+21
 
 Nouvelle teneur selon le ch. I de l’O du 11 juin 2010, en vigueur depuis le 1er juil. 2010
 (RO 2010 2669).
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er août 2007
 (RO 2007 3483).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon l’art. 8 de l’O du 18 juin 2008 sur le libre-échange 1, en vigueur
 depuis le 1er août 2008 (RO 2008 3519).
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er août 2007
@@ -207,55 +208,61 @@ RS 631.01
 3
 
 632.319
-
-Art. 6
+Art. 5
 
 Régime tarifaire AELE
+
+Modification de la présente ordonnance
+
+Le Département fédéral de l’économie, de la formation et de la recherche est habilité
+à modifier les annexes dans la mesure où cette compétence ressort d’une loi ou
+d’une ordonnance.
+Art. 6
 
 Abrogation du droit en vigueur
 
 Sont abrogées:
 a.
 
-l’ordonnance du 25 mars 199221 sur les droits de douane applicables aux
+l’ordonnance du 25 mars 199222 sur les droits de douane applicables aux
 marchandises dans le trafic avec la Turquie;
 
 b.
 
-l’ordonnance du 24 juin 199222 sur les droits de douane applicables aux marchandises dans le trafic avec la République fédérative tchèque et slovaque;
+l’ordonnance du 24 juin 199223 sur les droits de douane applicables aux marchandises dans le trafic avec la République fédérative tchèque et slovaque;
 
 c.
 
-l’ordonnance du 14 décembre 199223 sur les droits de douane applicables
+l’ordonnance du 14 décembre 199224 sur les droits de douane applicables
 aux marchandises dans le trafic avec Israël;
 
 d.
 
-l’ordonnance du 31 mars 199324 sur les droits de douane applicables aux
+l’ordonnance du 31 mars 199325 sur les droits de douane applicables aux
 marchandises dans le trafic avec les Etats Baltes (Estonie, Lettonie, Lituanie);
 
 e.
 
-l’ordonnance du 26 avril 199325 sur les droits de douane applicables aux
+l’ordonnance du 26 avril 199326 sur les droits de douane applicables aux
 marchandises dans le trafic avec la Roumanie;
 
 f.
 
-l’ordonnance du 14 juin 199326 sur les droits de douane applicables aux marchandises dans le trafic avec la Bulgarie;
+l’ordonnance du 14 juin 199327 sur les droits de douane applicables aux marchandises dans le trafic avec la Bulgarie;
 
 g.
 
-l’ordonnance du 30 septembre 199327 sur les droits de douane applicables
+l’ordonnance du 30 septembre 199328 sur les droits de douane applicables
 aux marchandises dans le trafic avec la Hongrie;
 
 h.
 
-l’ordonnance du 12 novembre 199328 sur les droits de douane applicables
+l’ordonnance du 12 novembre 199329 sur les droits de douane applicables
 aux marchandises dans le trafic avec la Pologne;
 
 i.
 
-l’ordonnance du 14 mars 199429 sur les droits de douane applicables aux
+l’ordonnance du 14 mars 199430 sur les droits de douane applicables aux
 marchandises provenant des Iles Féroé.
 
 Art. 7
@@ -264,7 +271,6 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1995.
 
-21
 22
 23
 24
@@ -273,6 +279,7 @@ La présente ordonnance entre en vigueur le 1er juillet 1995.
 27
 28
 29
+30
 
 4
 
@@ -289,50 +296,50 @@ La présente ordonnance entre en vigueur le 1er juillet 1995.
 Ordonnance sur le libre-échange 2
 
 632.319
-Annexe 130
+Annexe 131
 (art. 1)
 
 Liste des accords et des arrangements sous forme
 d’un échange de lettres
 1.
 
-Accord du 10 décembre 1991 entre les pays de l’AELE et la Turquie31 (art. 3
-à 6), et arrangement du 10 décembre 1991 sous forme d’un échange de lettres entre la Confédération suisse et la Turquie relatif au commerce des produits agricoles32,
+Accord du 10 décembre 1991 entre les pays de l’AELE et la Turquie32 (art. 3
+à 6), et arrangement du 10 décembre 1991 sous forme d’un échange de lettres entre la Confédération suisse et la Turquie relatif au commerce des produits agricoles33,
 
 2.
 
-accord du 17 septembre 1992 entre les Etats de l’AELE et Israël33 (art. 3 à
+accord du 17 septembre 1992 entre les Etats de l’AELE et Israël34 (art. 3 à
 6), et arrangement du 17 septembre 1992 sous forme d’un échange de lettres
-relatif au commerce de produits agricoles34,
+relatif au commerce de produits agricoles35,
 
 3.
 
 accord du 12 janvier 1994 entre le Gouvernement suisse, d’une part, et le
 Gouvernement du Danemark et le Gouvernement autonome des Iles Féroé,
-d’autre part, sur le libre-échange entre la Suisse et les Iles Féroé35 (art. 3
+d’autre part, sur le libre-échange entre la Suisse et les Iles Féroé36 (art. 3
 et 4),
 
 4.
 
-accord du 19 juin 1997 entre les Etats de l’AELE et le Royaume du Maroc36
+accord du 19 juin 1997 entre les Etats de l’AELE et le Royaume du Maroc37
 (art. 3 à 7), et arrangement du 19 juin 1997 sous la forme d’un échange de
 lettres entre la Confédération suisse et le Royaume du Maroc relatif au
-commerce des produits agricoles37,
+commerce des produits agricoles38,
 
 5.
 
 accord intérimaire du 30 novembre 1998 entre les Etats de l’AELE et l’OLP
-agissant pour le compte de l’Autorité palestinienne38 (art. 3 à 7), et arrangement du 30 novembre 1998 sous la forme d’un échange de lettres entre la
+agissant pour le compte de l’Autorité palestinienne39 (art. 3 à 7), et arrangement du 30 novembre 1998 sous la forme d’un échange de lettres entre la
 Confédération suisse et l’Autorité palestinienne relatif au commerce des
-produits agricoles39,
+produits agricoles40,
 
 6.
 
 accord du 19 juin 2000 entre les Etats membres de l’AELE et la République
-de Macédoine40 (art. 3 à 7), et arrangement du 19 juin 2000 sous forme d’un
-échange de lettres entre la Confédération suisse et la République de Macédoine relatif au commerce des produits agricoles41,
+de Macédoine41 (art. 3 à 7), et arrangement du 19 juin 2000 sous forme d’un
+échange de lettres entre la Confédération suisse et la République de Macédoine relatif au commerce des produits agricoles42,
 
-30
+31
 
 Nouvelle teneur selon le ch. II de l’O du 10 juin 2011 (RO 2011 2455). Mise à jour selon
 le ch. II al. 1 de l’O du 15 août 2012 (RO 2012 4247) et le ch. II al. 1 de l’O du 14 sept.
@@ -349,7 +356,6 @@ RS 0.632.316.251.1
 RS 0.632.315.201.1
 RS 0.632.315.201.11
 
-31
 32
 33
 34
@@ -360,6 +366,7 @@ RS 0.632.315.201.11
 39
 40
 41
+42
 
 5
 
@@ -370,54 +377,53 @@ Régime tarifaire AELE
 7.
 
 accord de libre-échange du 27 novembre 2000 entre les Etats de l’AELE et
-les Etats-Unis du Mexique42 (art. 3 à 7), et accord agricole du 27 novembre
-2000 entre la Confédération suisse et les Etats-Unis du Mexique43,
+les Etats-Unis du Mexique43 (art. 3 à 7), et accord agricole du 27 novembre
+2000 entre la Confédération suisse et les Etats-Unis du Mexique44,
 
 8.
 
 accord de libre-échange du 21 juin 2001 entre les Etats de l’AELE et la
-République de Croatie44 (art. 3 à 7), et arrangement du 21 juin 2001 sous
+République de Croatie45 (art. 3 à 7), et arrangement du 21 juin 2001 sous
 forme d’un échange de lettres entre la Confédération suisse et la République
-de Croatie relatif au commerce des produits agricoles45,
+de Croatie relatif au commerce des produits agricoles46,
 
 9.
 
 accord de libre-échange du 21 juin 2001 entre les Etats de l’AELE et le
-Royaume hachémite de Jordanie46 (art. 4 à 8), et arrangement du 21 juin
+Royaume hachémite de Jordanie47 (art. 4 à 8), et arrangement du 21 juin
 2001 sous forme d’un échange de lettres entre la Confédération suisse et le
-Royaume hachémite de Jordanie relatif au commerce des produits agricoles47,
+Royaume hachémite de Jordanie relatif au commerce des produits agricoles48,
 
 10.
 
 accord de libre-échange du 26 juin 2002 entre les Etats de l’AELE et la
-République de Singapour48 (art. 3 à 11), et accord agricole du 26 juin 2002
-entre la Confédération suisse et la République de Singapour49,
+République de Singapour49 (art. 3 à 11), et accord agricole du 26 juin 2002
+entre la Confédération suisse et la République de Singapour50,
 
 11.
 
 accord de libre-échange du 26 juin 2003 entre les Etats de l’AELE et la
-République du Chili50 (art. 4 à 15), et accord complémentaire du 26 juin
+République du Chili51 (art. 4 à 15), et accord complémentaire du 26 juin
 2003 sur le commerce des produits agricoles entre la Confédération suisse et
-la République du Chili51,
+la République du Chili52,
 
 12.
 
 accord de libre-échange du 17 décembre 2004 entre les Etats de l’AELE et la
-République Tunisienne52 (art. 2 à 10), et accord du 17 décembre 2004 sous
-forme d’un échange de lettres entre la République Tunisienne et la Confédération suisse relatif au commerce des produits agricoles53,
+République Tunisienne53 (art. 2 à 10), et accord du 17 décembre 2004 sous
+forme d’un échange de lettres entre la République Tunisienne et la Confédération suisse relatif au commerce des produits agricoles54,
 
 13.
 
 accord de libre-échange du 24 juin 2004 entre les Etats de l’AELE et la
-République du Liban54 (art. 2 à 10), et accord agricole du 24 juin 2004 entre
-la Suisse et le Liban55,
+République du Liban55 (art. 2 à 10), et accord agricole du 24 juin 2004 entre
+la Suisse et le Liban56,
 
 14.
 
 accord de libre-échange du 15 décembre 2005 entre les Etats de l’AELE et la
-République de Corée56 (art. 1.3 et 1.5 à 2.6), et accord agricole du 15 décembre 2005 entre la Confédération suisse et la République de Corée57,
+République de Corée57 (art. 1.3 et 1.5 à 2.6), et accord agricole du 15 décembre 2005 entre la Confédération suisse et la République de Corée58,
 
-42
 43
 44
 45
@@ -433,6 +439,7 @@ République de Corée56 (art. 1.3 et 1.5 à 2.6), et accord agricole du 15 déce
 55
 56
 57
+58
 
 6
 
@@ -460,58 +467,57 @@ Ordonnance sur le libre-échange 2
 15.
 
 accord de libre-échange du 7 août 2006 entre les Etats de l’AELE et les Etats
-de la SACU58 (art. 2 à 10), et accord agricole du 7 août 2006 entre la Suisse
-et les Etats de la SACU59,
+de la SACU59 (art. 2 à 10), et accord agricole du 7 août 2006 entre la Suisse
+et les Etats de la SACU60,
 
 16.
 
 accord de libre-échange du 27 janvier 2007 entre les Etats de l’AELE et la
-République arabe d’Egypte60 (art. 2 à 10), et arrangement du 27 janvier 2007
-sur le commerce de produits agricoles entre la Suisse et l’Egypte61,
+République arabe d’Egypte61 (art. 2 à 10), et arrangement du 27 janvier 2007
+sur le commerce de produits agricoles entre la Suisse et l’Egypte62,
 
 17.
 
 accord de libre-échange du 26 janvier 2008 entre les Etats de l’AELE et le
-Canada62 (art. 2 à 11), et accord sur l’agriculture du 26 janvier 2008 entre la
-Confédération suisse et le Canada63,
+Canada63 (art. 2 à 11), et accord sur l’agriculture du 26 janvier 2008 entre la
+Confédération suisse et le Canada64,
 
 18.
 
 accord de libre-échange et de partenariat économique du 19 février 2009
-entre la Confédération suisse et le Japon64 (art. 2 à 23),
+entre la Confédération suisse et le Japon65 (art. 2 à 23),
 
 19.
 
 accord de libre-échange du 22 juin 2009 entre les Etats de l’AELE et les
-Etats membres du Conseil de coopération des Etats arabes du Golfe65
+Etats membres du Conseil de coopération des Etats arabes du Golfe66
 (art. 1.2 à 2.3), et accord agricole du 22 juin 2009 entre la Suisse et les Etats
-membres du CCG66,
+membres du CCG67,
 
 20.
 
 accord de libre-échange du 25 novembre 2008 entre la République de
-Colombie et les Etats de l’AELE67 (art. 1.3 à 2.10), et accord agricole du
-25 novembre 2008 entre la Confédération suisse et la République de Colombie68,
+Colombie et les Etats de l’AELE68 (art. 1.3 à 2.10), et accord agricole du
+25 novembre 2008 entre la Confédération suisse et la République de Colombie69,
 
 21.
 
 accord de libre-échange du 17 décembre 2009 entre les Etats de l’AELE et la
-République d’Albanie69 (art. 2 à 9), et accord agricole du 17 décembre 2009
-entre la Confédération suisse et la République d’Albanie70,
+République d’Albanie70 (art. 2 à 9), et accord agricole du 17 décembre 2009
+entre la Confédération suisse et la République d’Albanie71,
 
 22.
 
 accord de libre-échange du 17 décembre 2009 entre les Etats de l’AELE et la
-République de Serbie71 (art. 2 à 10), et accord agricole du 17 décembre 2009
-entre la Confédération suisse et la République de Serbie72,
+République de Serbie72 (art. 2 à 10), et accord agricole du 17 décembre 2009
+entre la Confédération suisse et la République de Serbie73,
 
 23.
 
 accord de libre-échange du 14 juillet 2010 entre les Etats de l’AELE et la
-République du Pérou73 (art. 2.1 à 2.12), et accord agricole du 14 juillet 2010
-entre la Confédération suisse et la République du Pérou74,
+République du Pérou74 (art. 2.1 à 2.12), et accord agricole du 14 juillet 2010
+entre la Confédération suisse et la République du Pérou75,
 
-58
 59
 60
 61
@@ -528,6 +534,7 @@ entre la Confédération suisse et la République du Pérou74,
 72
 73
 74
+75
 
 RS 0.632.311.181
 RS 0.632.311.181.1
@@ -556,26 +563,26 @@ Régime tarifaire AELE
 24.
 
 accord de libre-échange du 24 juin 2010 entre les Etats de l’AELE et la
-République d’Ukraine75 (art. 2.1 à 2.7, 2.10 et 2.11), et accord agricole du
-24 juin 2010 entre la Confédération suisse et la République d’Ukraine76.
+République d’Ukraine76 (art. 2.1 à 2.7, 2.10 et 2.11), et accord agricole du
+24 juin 2010 entre la Confédération suisse et la République d’Ukraine77.
 
 25.
 
 accord de libre-échange du 14 novembre 2011 entre les Etats de l’AELE et
-le Monténégro77 (art. 2 à 10), et accord agricole du 14 novembre 2011 entre
-la Confédération suisse et le Monténégro78.
+le Monténégro78 (art. 2 à 10), et accord agricole du 14 novembre 2011 entre
+la Confédération suisse et le Monténégro79.
 
 26.
 
-accord de libre-échange du 21 juin 2011 entre les Etats de l’AELE et Hongkong, Chine79 (art. 1.2 à 2.4), et accord agricole du 21 juin 2011 entre la
-Confédération suisse et Hongkong, Chine80.
+accord de libre-échange du 21 juin 2011 entre les Etats de l’AELE et Hongkong, Chine80 (art. 1.2 à 2.4), et accord agricole du 21 juin 2011 entre la
+Confédération suisse et Hongkong, Chine81.
 
-75
 76
 77
 78
 79
 80
+81
 
 8
 
@@ -590,7 +597,7 @@ RS 0.632.314.161.1
 
 Ordonnance sur le libre-échange 2
 
-Annexe 281
+Annexe 282
 (art. 1, let. a)
 
 Droits de douane à l’importation: marchandises, taux et pays bénéficiaires
@@ -616,7 +623,7 @@ applicable
 10 20
 20 10
 20 20
-81
+82
 
 9
 
@@ -4090,8 +4097,8 @@ MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
 PE, HK, ME
 MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
 PE, HK, ME
-8.— TR, IL
 fruits tropicaux
+8.— TR, IL
 8.— TR, IL, MK
 fruits tropicaux
 KR, JP
@@ -8614,7 +8621,7 @@ Contingents tarifaires; dispositions particulières
 
 Régime tarifaire AELE
 
-Annexe 382
+Annexe 383
 (art. 1, let. b)
 
 Droits de douane à l’importation additionnels: marchandises, taux et pays bénéficiaires
@@ -8643,7 +8650,7 @@ anwend- Normalanbarer satz minus
 0705. 11 11
 11 18
 0802. 21 90
-82
+83
 
 88
 
@@ -8933,7 +8940,7 @@ pas à base de fruits à pépins
 
 Régime tarifaire AELE
 
-Annexe 483
+Annexe 484
 (art. 1, let. c)
 
 Droits de douane à l’importation pour le Lesotho:
@@ -9000,7 +9007,7 @@ exempt
 1602.90 89
 ex1603.00 00
 
-83
+84
 
 Dispositions particulières
 
@@ -9072,7 +9079,7 @@ défaut, les taux des droits de douane figurant à l’annexe 2 sont applicables
 
 Régime tarifaire AELE
 
-Annexe 584
+Annexe 585
 (art. 2)
 
 Droits de douane à l’exportation
@@ -9120,7 +9127,7 @@ exempt
 exempt
 exempt
 
-84
+85
 
 94
 
