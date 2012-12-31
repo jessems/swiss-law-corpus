@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Verordnung vom 19. Juni 1995 über die Typengenehmigung von Strassenfahrzeugen (TGV)"
 short: "TGV"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20100701-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Strassenfahrzeugen
 741.511
 
 (TGV)
-vom 19. Juni 1995 (Stand am 1. Juli 2010)
+vom 19. Juni 1995 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 12, 103, 104d Absatz 5 und 106 des
@@ -1240,8 +1240,8 @@ von einer anderen Stelle geprüft werden,
 sowie Rauchmessungen und Prüfungen nach
 Artikel 41 Absätze 4 und 5 VTS90
 
-Bundesamt für Metrologie
-(METAS)
+Eidgenössisches Institut
+für Metrologie (METAS)
 Lindenweg 50
 3084 Wabern
 
@@ -1278,12 +1278,14 @@ Notbestecke für Fahrzeuge, die in Tanks
 gefährliche Flüssigkeiten transportieren
 
 89
+
 90
 
 20
 
-Fassung gemäss Ziff. II Abs. 2 der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
-(AS 2009 5805).
+Fassung gemäss Ziff. II Abs. 2 der V vom 14. Okt. 2009 (AS 2009 5805). Bereinigt
+gemäss Ziff. I 4 der V vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen),
+in Kraft seit 1. Jan. 2013 (AS 2012 7065).
 SR 741.41
 
 Typengenehmigung von Strassenfahrzeugen

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT)"
 short: "ORT"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20100701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la réception par type des véhicules routiers
 741.511
 
 (ORT)
-du 19 juin 1995 (Etat le 1er juillet 2010)
+du 19 juin 1995 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 12, 103, 104d, al. 5, et 106 de la loi fédérale du 19 décembre 1958
@@ -37,7 +37,7 @@ châssis, systèmes et composants de véhicules, objets d’équipement et dispo
 protection pour les utilisateurs de véhicules, qui sont soumis à la LCR.
 2 Dans la mesure où la présente ordonnance n’en dispose pas autrement, les prescrip-
 
-tions de la loi du 12 juin 2009 sur la sécurité des produits3 s’appliquent à titre complémentaire. 4
+tions de la loi du 12 juin 2009 sur la sécurité des produits3 s’appliquent à titre complémentaire.4
 Art. 2
 
 Définitions
@@ -65,11 +65,12 @@ Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1e
 3
 RS 930.11
 4
-Nouvelle teneur selon le ch. I 4 de l'O du 11 juin 2010 portant adaptation d’ordonnances
-sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
-1er juillet 2010 (RO 2010 2749).
+Nouvelle teneur selon le ch. I 4 de l'O du 11 juin 2010 portant adaptation d’O sectorielles
+dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
+(RO 2010 2749).
 5
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2501).
 
 1
 
@@ -130,9 +131,12 @@ un des organes d’expertise énumérés à l’annexe 2, précisant qu’un obj
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
-Introduite par le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2501).
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2501).
+Introduite par le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2501).
 Introduite par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
 Introduite par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
@@ -197,7 +201,8 @@ d’immatriculation.15
 
 Introduite par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
-Introduit par le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
+Introduit par le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2501).
 Introduit par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
 Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
@@ -415,7 +420,6 @@ des réceptions étrangères ou internationales selon l’art. 15.
 2 Si aucun des documents visés à l’al. 1 n’est présenté, la réception par type est déli-
 
 vrée sur la base des expertises techniques de l’objet prévues à la section 3.33
-
 29
 30
 31
@@ -426,11 +430,14 @@ vrée sur la base des expertises techniques de l’objet prévues à la section 
 
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
+(RO 2000 2291).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-Introduit par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
+(RO 2000 2291).
+Introduit par le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
+(RO 2000 2291).
 
 Réception par type des véhicules routiers
 
@@ -486,7 +493,8 @@ requérant ou lui renvoie le dossier.41
 
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2501).
 OETV du 19 juin 1995 (RS 741.41), OETV 1 du 19 juin 1995 (RS 741.412), OETV 2 du
 19 juin 1995 (RS 741.413), OETV 3 du 2 sept. 1998 (RS 741.414) (voir RO 1998 2501).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
@@ -565,17 +573,20 @@ qui y sont mentionnés.
 
 Introduit par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291). Nouvelle teneur selon le ch.
 I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
+(RO 2000 2291).
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
+(RO 2000 2291).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
 Introduit par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-Abrogé par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291). Nouvelle teneur selon le
-ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
+(RO 2000 2291).
+Abrogé par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291). Nouvelle teneur selon le ch. I
+de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
 RS 741.41
 
 Réception par type des véhicules routiers
@@ -635,9 +646,11 @@ sur tous les objets réceptionnés qui vont être mis sur le marché.
 52
 53
 
-Phrase abrogée par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-Abrogé par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
+Phrase abrogée par le ch. I de l’O du 6 sept. 2000, avec effet au 1er oct. 2000
+(RO 2000 2291).
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
+(RO 2000 2291).
+Abrogé par le ch. I de l’O du 6 sept. 2000, avec effet au 1er oct. 2000 (RO 2000 2291).
 
 9
 
@@ -658,10 +671,10 @@ Art. 26
 
 Principes
 
-1 L’office fédéral peut ordonner en tout temps des vérifications de conformité. 55
+1 L’office fédéral peut ordonner en tout temps des vérifications de conformité.55
 2 La vérification de conformité est effectuée par l’office fédéral sur la base des
 
-documents ou en collaboration avec l’organe d’expertise compétent. 56
+documents ou en collaboration avec l’organe d’expertise compétent.56
 3 Les frais résultant de la vérification de conformité et des mesures y relatives sont à
 
 la charge du titulaire de la réception par type. Lorsqu’il existe une réception par type
@@ -675,7 +688,7 @@ Procédure pour le premier contrôle par sondage
 
 1 L’office fédéral choisit au hasard l’échantillon test parmi un lot d’échantillons du
 
-type concerné ou charge l’organe d’expertise d’effectuer ce choix. 59
+type concerné ou charge l’organe d’expertise d’effectuer ce choix.59
 2 La vérification de conformité est effectuée selon les prescriptions d’expertise qui
 
 ont servi de base à la délivrance de la réception par type.
@@ -691,7 +704,6 @@ Résultat négatif du contrôle
 pas conforme à l’objet réceptionné, le titulaire de la réception par type est tenu de
 communiquer dans les 30 jours à l’office fédéral s’il:
 a.
-
 54
 55
 56
@@ -701,14 +713,15 @@ a.
 
 10
 
-reconnaît le résultat du contrôle et s’il s’engage à lancer une action de rappel, de contrôle et de remise en état au sens de l’art. 31b, ou s’il
-
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
+reconnaît le résultat du contrôle et s’il s’engage à lancer une action de rappel, de contrôle et de remise en état au sens de l’art. 31b; ou s’il
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2501).
 Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5805).
 Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5805).
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2501).
 Introduit par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
 Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
@@ -720,7 +733,7 @@ b.
 
 741.511
 
-demande qu’un contrôle définitif par sondage au sens de l’art. 30 soit effectué. 60
+demande qu’un contrôle définitif par sondage au sens de l’art. 30 soit effectué.60
 
 2 La procédure est identique lorsque le résultat négatif du contrôle relève d’une véri-
 
@@ -760,7 +773,7 @@ sont prêts à être vendus.
 2 Dans des cas graves, l’office fédéral peut retirer la réception sans délai.
 3 Si la réception par type est retirée à un titulaire, les objets de ce type ne pourront
 
-plus être remis sur le marché. L’office fédéral en informera les autorités d’immatriculation par écrit. 65
+plus être remis sur le marché. L’office fédéral en informera les autorités d’immatriculation par écrit.65
 60
 61
 62
@@ -787,7 +800,7 @@ Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er 
 Circulation routière
 
 3bis Dans des cas graves, l’office fédéral peut ordonner que les objets concernés
-soient retirés du marché. 66
+soient retirés du marché.66
 4 Une réception par type délivrée à partir d’une réception étrangère (p. ex. une
 
 réception générale-CE) peut être retirée à tous les titulaires sans tenir compte de la
@@ -802,11 +815,11 @@ Interdiction de vente68
 
 1 L’office fédéral peut interdire la mise sur le marché de véhicules, de composants
 
-de véhicules, d’objets d’équipement et de dispositifs de protection, lorsque: 69
+de véhicules, d’objets d’équipement et de dispositifs de protection, lorsque:69
 a.
 
 les preuves, informations ou objets requis ne sont pas mis à disposition dans
-les délais impartis, ou
+les délais impartis; ou
 
 b.
 
@@ -845,7 +858,8 @@ rent du type réceptionné, satisfait aux prescriptions suisses.
 
 Introduit par le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5805).
-Introduit par le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
+Introduit par le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2501).
 Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5805).
 Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
@@ -914,7 +928,8 @@ a.74 à la demande dûment motivée du requérant, les actes sont traités excep
 
 Introduit par le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5805).
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
+(RO 2000 2291).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
 Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er janv. 2003
@@ -1006,31 +1021,36 @@ Art. 42
 Prescription
 
 1 La créance en paiement de l’émolument se prescrit par cinq ans dès son échéance.
-2 La prescription est interrompue par tout acte de procédure par lequel l’office fédé-
 
-ral fait valoir sa créance à l’égard de l’assujetti.
 75
 76
 77
 
 14
 
-Abrogée par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-Abrogée par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
+Abrogée par le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
+(RO 2000 2291).
+Abrogée par le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
+(RO 2000 2291).
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
+(RO 2000 2291).
 
 Réception par type des véhicules routiers
 
-Chapitre 5
-
 741.511
+
+2 La prescription est interrompue par tout acte de procédure par lequel l’office fédé-
+
+ral fait valoir sa créance à l’égard de l’assujetti.
+
+Chapitre 5
 
 Dispositions pénales78
 
 Art. 4379
 Art. 44
 
-… 80
+…80
 
 Est punie de l’amende, pour autant qu’aucune autre disposition pénale plus sévère ne
 soit applicable, toute personne qui:81
@@ -1066,33 +1086,27 @@ Art. 46
 Abrogation du droit en vigueur
 
 Les art. 98 à 104 de l’ordonnance du 27 octobre 1976 réglant l’admission des personnes et des véhicules à la circulation routière (OAC)84 sont abrogés.
-
 78
 
 79
-
 80
-
 81
 82
 83
-84
 
-Nouvelle teneur selon le ch. II 65 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
-du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
-1er janv. 2007 (RO 2006 4705).
-Abrogé par le ch. II 65 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+Nouvelle teneur selon le ch. II 65 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la
+révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007
 (RO 2006 4705).
-Abrogé par le ch. II 65 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
-Nouvelle teneur selon l'art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002,
-en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+Abrogé par le ch. II 65 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision
+totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
+Abrogé par le ch. II 65 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision
+totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
+Nouvelle teneur selon l'art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en
+vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-RS 741.51
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
+(RO 2000 2291).
 
 15
 
@@ -1115,7 +1129,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1995.
 
+84
+
 16
+
+RS 741.51
 
 Réception par type des véhicules routiers
 
@@ -1170,13 +1188,13 @@ base d’un règlement CEE ratifié par la Suisse.
 Feux
 – les dispositifs d’éclairage et avertisseurs optiques, tant les obligatoires
 que les facultatifs;
+
 Mise à jour selon le ch. II al. 1 de l’O du 2 sept. 1998 (RO 1998 2501), le ch. II al. 2 de
-l’O du 6 sept. 2000 (RO 2000 2291), le ch. I de l’O du 3 juillet 2002, en vigueur depuis le
-1er avril 2003 (RO 2002 3309), le ch. II de l’O du 21 août 2002 (RO 2002 3310),
-l’art. 29 al. 2 ch. 5 de l’O du 29 nov. 2002 relative au transport des marchandises
-dangereuses par route (SDR) (RO 2002 4212), le ch. I de l’O du 29 mars 2006
-(RO 2006 1681), le ch. II al. 1 des O du 29 nov. 2006 (RO 2007 95) et du 14 oct. 2009, en
-vigueur depuis le 1er avril 2010 (RO 2009 5805).
+l’O du 6 sept. 2000 (RO 2000 2291), le ch. I de l’O du 3 juil. 2002 (RO 2002 3309), le ch.
+II de l’O du 21 août 2002 (RO 2002 3310), l’art. 29 al. 2 ch. 5 de l’O du 29 nov. 2002
+relative au transport des marchandises dangereuses par route (RO 2002 4212), le ch. I de
+l’O du 29 mars 2006 (RO 2006 1681), le ch. II al. 1 des O du 29 nov. 2006 (RO 2007 95)
+et du 14 oct. 2009, en vigueur depuis le 1er avril 2010 (RO 2009 5805).
 RS 510.710
 RS 741.41
 
@@ -1284,17 +1302,17 @@ pas expertisés par un autre organe mentionné
 ci-après, expertises des émissions de fumées et
 expertises selon l’art. 41, al. 4 et 5, OETV90
 
-Office fédéral de métrologie
+Institut fédéral de métrologie
 (METAS)
 Lindenweg 50
 3084 Wabern
 
-Feux, catadioptres et dispositifs de signalisation, limiteurs de vitesse, tachygraphes,
-enregistreurs de fin de parcours et contrôles de
-fonctionnement des cartes d’enregistrement et
-des disques d’enregistrement pour tachygraphes, papier d’imprimante du tachygraphe
-numérique, vitres des véhicules (transparence et
-réflexion
+Feux, catadioptres et dispositifs de signalisation; limitateurs de vitesse, tachygraphes,
+enregistreurs de fins de parcours, contrôle des
+cartes d’enregistrement et des disques
+d’enregistrement pour tachygraphes ainsi que
+du papier d’imprimante du tachygraphe numérique; vitres du véhicule (transparence et
+réflexion).
 
 Inspection fédérale des matières
 dangereuses (EGI) ou Association
@@ -1335,8 +1353,8 @@ citernes
 
 20
 
-Nouvelle teneur selon le ch. II al. 2 de l'O du 14 oct. 2009, en vigueur depuis le 1er avril
-2010 (RO 2009 5805).
+Nouvelle teneur selon le ch. II al. 2 de l'O du 14 oct. 2009, en vigueur depuis le
+1er avril 2010 (RO 2009 5805).
 RS 741.41
 
 741.511
@@ -1663,4 +1681,5 @@ Annexe 594
 
 26
 
-Abrogée par le ch. II al. 3 de l’O du 6 sept. 2000 (RO 2000 2291).
+Abrogée par le ch. II al. 3 de l’O du 6 sept. 2000, avec effet au 1er oct. 2000
+(RO 2000 2291).
