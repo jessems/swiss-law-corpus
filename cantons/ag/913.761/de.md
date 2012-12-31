@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "913.761"
 title: "Verordnung über die Strukturverbesserungen"
 lang: "de"
-version: "2012-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/913.761/versions/1488/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/913.761/versions/2686/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1588"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Strukturverbesserungen
 
 (VSV)
 
-Vom 23.05.2012 (Stand 01.08.2012)
+Vom 23.05.2012 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -62,7 +62,7 @@ beschliesst:
 
 <sup>1</sup> Nach Rechtskraft des Einleitungsbeschlusses und Konstituierung des durchführenden Organs meldet dieses dem Grundbuchamt die Bodenverbesserung zur Anmerkung an. Das Grundbuchamt informiert das durchführende Organ über sämtliche Handänderungen im Beizugsgebiet.
 
-<sup>2</sup> Mit der vorzeitigen Grundbuchanmeldung oder der Generalanmeldung sind die aufgrund der durchgeführten Struktuverbesserungsmassnahmen anzumerkenden Tatbestände durch das durchführende Organ dem Grundbuchamt zur Eintragung anzumelden.
+<sup>2</sup> Mit der vorzeitigen Grundbuchanmeldung oder der Generalanmeldung sind die aufgrund der durchgeführten Strukturverbesserungsmassnahmen anzumerkenden Tatbestände durch das durchführende Organ dem Grundbuchamt zur Eintragung anzumelden.
 
 <sup>3</sup> Fehlt das durchführende Organ, meldet das DFR die Anmerkungen im Grundbuch an.
 
@@ -88,7 +88,7 @@ beschliesst:
 
 ###### § 10 Zahlungspflicht
 
-<sup>1</sup> Die Eingentümerbeiträge sind von denjenigen Personen zu bezahlen, die im Zeitpunkt der Zustellung der Verfügung beziehungsweise der öffentlichen Auflage des Kostenverteilplans Grundeigentümerinnen und -eigentümer sind.
+<sup>1</sup> Die Eigentümerbeiträge sind von denjenigen Personen zu bezahlen, die im Zeitpunkt der Zustellung der Verfügung beziehungsweise der öffentlichen Auflage des Kostenverteilplans Grundeigentümerinnen und -eigentümer sind.
 
 <sup>2</sup> Allfällige Verrechnungsabreden mit vorgängig kostenpflichtigen Grundeigentümerinnen und -eigentümern über geleistete Akontozahlungen werden berücksichtigt, sofern diese Abmachungen dem durchführenden Organ vor der Rechtskraft des Kostenverteilers gemeldet werden.
 
@@ -100,7 +100,7 @@ beschliesst:
 
 <sup>1</sup> Soweit diese Verordnung nichts anderes bestimmt, gelten für den Vollzug von landwirtschaftlichen Landumlegungen die Bestimmungen der Verordnung über Landumlegung, Grenzbereinigung und Enteignung (LEV) vom 23. Februar 1994[^2].
 
-<sup>2</sup> Anstelle der in der LEV genannten Schätzungskommission ist die Landwirtschaftliche Rekurskommission zuständig.
+<sup>2</sup> Anstelle der in der LEV genannten Schätzungskommission ist das Verwaltungsgericht zuständig. \*
 
 ###### § 12 Einleitung durch Gemeinderat oder Grundeigentümerschaft
 
@@ -266,7 +266,7 @@ beschliesst:
 
 - a) Festsetzung und Änderung der Statuten,
 - b) Wahl der Ausführungs- und der Rechnungsprüfungskommission,
-- c) Wahl der Präsidentin beziehungweise des Präsidenten der Ausführungskommission,
+- c) Wahl der Präsidentin beziehungsweise des Präsidenten der Ausführungskommission,
 - d) Festlegen der Ansätze und der Pauschalen zur Abgeltung des Aufwands der Mitglieder von Ausführungs- und Rechnungsprüfungskommission,
 - e) Festlegen der finanziellen Kompetenzen der Ausführungskommission,
 - f) Genehmigung des Jahresberichts, der Jahresrechnung und der Schlussrechnung,
@@ -389,12 +389,14 @@ Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 23.05.2012 | 01.08.2012 | Erlass | Erstfassung | 2012/4-09 |
+| 27.06.2012 | 01.01.2013 | § 11 Abs. 2 | geändert | 2012/5-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.05.2012 | 01.08.2012 | Erstfassung | 2012/4-09 |
+| § 11 Abs. 2 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 
 [^1]: SAR 910.200
 [^2]: SAR 713.112
