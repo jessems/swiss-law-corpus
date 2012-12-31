@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.22"
 title: "Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/121854/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/121858/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22009"
 format: "pdf"
 ---
@@ -22,49 +22,53 @@ sur proposition du Conseil-exécutif,
 décrète:
 I. Recouvrement
 Art. 1
-Aide au recouvrement pour les prestations d’entretien de l’enfant [Teneur du 19. 2. 2004]
-1 Lorsque le père ou la mère néglige son obligation d’entretien envers un enfant mineur, l’enfant qui le
+Aide au recouvrement pour les prestations d'entretien de l'enfant ainsi que du père ou de la mère qui en a
+la garde [Teneur du 1. 2. 2012]
+1 Lorsque le père ou la mère néglige son obligation d'entretien envers un enfant mineur, l'enfant qui le
 
-demande a le droit d’être aidé gratuitement à obtenir l’exécution des prestations d'entretien. Si l'enfant n'a
+demande a le droit d'être aidé gratuitement à obtenir l'exécution des prestations d'entretien. Si l'enfant n'a
 pas terminé sa formation à sa majorité, il conserve le droit à cette aide jusqu'à la fin de cette formation
-pour autant qu'elle soit achevée dans des délais normaux. [Teneur du 19. 2. 2004]
-2 L'autorité tutélaire du domicile civil de l’ayant droit est compétente. Le conseil communal peut, avec
+pour autant qu'elle puisse être achevée dans les délais ordinaires. Le père ou la mère qui a la garde de
+l'enfant peut simultanément bénéficier d'une aide au recouvrement pour les prestations d'entretien qui lui
+sont dues. [Teneur du 1. 2. 2012]
+2 La compétence appartient à la commune dans laquelle l'ayant droit a son domicile civil. Le conseil
 
-l'autorisation du service compétent de la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques, confier l'aide au recouvrement à une autre autorité, à un service social régional ou à un
-service d'utilité publique. [Teneur du 19. 2. 2004]
+communal peut, avec l'autorisation du service compétent de la Direction de la justice, des affaires
+communales et des affaires ecclésiastiques, déléguer l'aide au recouvrement à un service social régional
+ou à un service d'utilité publique. [Teneur du 1. 2. 2012]
 3 Si le Conseil communal charge un service social régional ou une institution d'utilité publique de l'aide au
 
 recouvrement, il règle avec ceux-ci la question des frais.
-4 Les communes et corporations bourgeoises responsables de la tutelle (art. 28 de la loi du 28 mai 1911
-
-sur l’introduction du Code civil suisse; LiCCS [RSB 211.1]) sont compétentes en matière d'aide au
-recouvrement en faveur de leurs ressortissants domiciliés dans le canton de Berne. [Introduit le 19. 2. 2004]
-Art. 1a [Teneur du 19. 2. 2004]
-Aide au recouvrement pour l'entretien après le divorce
-1 Si le débiteur néglige son devoir d'entretien, l’ayant droit qui le demande a le droit d'être aidé à obtenir le
-
-versement de la contribution d'entretien à laquelle il peut prétendre (art. 131, al. 1 CCS [RS 210]).
-2 L'autorité tutélaire du domicile civil de l’ayant droit est compétente. Le conseil communal peut, avec
-
-l'autorisation du service compétent de la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques, confier l'aide au recouvrement à une autre autorité, à un service social régional ou à un
-service d'utilité publique.
-3 Les communes et corporations bourgeoises responsables de la tutelle (art. 28 LiCCS [RSB 211.1] ) sont
+4 Les communes et corporations bourgeoises responsables de l'aide sociale bourgeoise sont
 
 compétentes en matière d'aide au recouvrement en faveur de leurs ressortissants domiciliés dans le
-canton de Berne.
-4 Les frais de poursuite et les frais judiciaires sont déduits du versement. Si l’ayant droit dispose de
+canton de Berne. [Teneur du 1. 2. 2012]
+Art. 1a [Teneur du 19. 2. 2004]
+Aide au recouvrement pour l'entretien après le divorce
+1 Si le débiteur néglige son devoir d'entretien, l'ayant droit qui le demande a le droit d'être aidé à obtenir le
+
+versement de la contribution d'entretien à laquelle il peut prétendre (art. 131, al. 1 CCS [RS 210]).
+2 La compétence appartient à la commune dans laquelle l'ayant droit a son domicile civil. Le conseil
+
+communal peut, avec l'autorisation du service compétent de la Direction de la justice, des affaires
+communales et des affaires ecclésiastiques, déléguer l'aide au recouvrement à un service social régional
+ou à un service d'utilité publique. [Teneur du 1. 2. 2012]
+3 Les communes et corporations bourgeoises responsables de l'aide sociale bourgeoise sont
+
+compétentes en matière d'aide au recouvrement en faveur de leurs ressortissants domiciliés dans le
+canton de Berne. [Teneur du 1. 2. 2012]
+4 Les frais de poursuite et les frais judiciaires sont déduits du versement. Si l'ayant droit dispose de
 
 moyens financiers suffisants, le service compétent peut percevoir un émolument de quatre pour cent du
-montant recouvré. Les moyens financiers de l’ayant droit sont considérés comme suffisants lorsque son
+montant recouvré. Les moyens financiers de l'ayant droit sont considérés comme suffisants lorsque son
 revenu imposable au sens de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11] excède le double du
 montant supérieur destiné à la couverture des besoins vitaux pour les personnes non pensionnaires de
-home prévu à l’article 10, alinéa 1, lettre a de la loi fédérale du 6 octobre 2006 sur les prestations
-complémentaires à l’AVS et à l’AI (LPC) [RS 831.30]. [Teneur du 27. 11. 2008]
+home prévu à l'article 10, alinéa 1, lettre a de la loi fédérale du 6 octobre 2006 sur les prestations
+complémentaires à l'AVS et à l'AI (LPC) [RS 831.30]. [Teneur du 27. 11. 2008]
 Art. 2
 Réserve
 Dans la mesure où un soutien financier est accordé par l'aide sociale ou si une telle aide s'impose, les
+
 autorités sociales sont compétentes dans les limites de la législation sur l'aide sociale. [Teneur du 11. 6.
 2001]
 
@@ -78,17 +82,10 @@ Prétention
 
 parents. Si l'enfant n'a pas terminé sa formation à sa majorité, il conserve le droit à des avances jusqu'à la
 fin de cette formation pour autant qu'elle soit achevée dans les délais normaux.
-2 Des avances sont également accordées lorsque le montant de la contribution d'entretien n'a pas encore
+2 Le droit à des avances présuppose l'existence d'un titre d'entretien valable et exécutoire. [Teneur du 1. 2.
 
-été fixé par voie judiciaire ou conventionnelle et lorsque le débiteur de l'obligation d'entretien est absent et
-sans domicile connu depuis trois mois au moins ou que l'action en paternité n'a pas abouti.
-3 Pour les enfants de parents non mariés, une aide transitoire pour les contributions d'entretien est versée
-
-lorsque l'action en paternité a été introduite, au cas où des paiements provisoires prévus par les articles
-281 ou 283 CCS [RS 210] auraient été refusés par décision judiciaire. Cette aide transitoire peut
-également être demandée lorsque la consignation des montants a été ordonnée ou refusée en vertu des
-articles 281 ou 282 CCS. Les dispositions qui suivent concernant les avances sont applicables par
-analogie pour l'aide transitoire.
+2012]
+3 L'enfant qui séjourne plus de trois mois à l'étranger n'a pas droit à des avances. [Teneur du 1. 2. 2012]
 4 Les avances sont versées après que l'ayant droit a signé la procuration pour le recouvrement ainsi que
 
 la déclaration de cession et qu'il aura accepté que les avances fournies soient compensées par le
@@ -99,7 +96,9 @@ du 11. 6. 2001]
 
 Art. 4 [Teneur du 11. 6. 2001]
 Exclusion
-1 L'enfant qui a besoin d'être soutenu de façon permanente par l'aide sociale n'a pas droit à des avances.
+1 L'enfant qui a besoin d'être soutenu de façon permanente par les pouvoirs publics [Teneur du 1. 2. 2012]
+
+n'a pas droit à des avances.
 2 Aucune avance n'est due, et, partant, la législation sur l'aide sociale s'applique, lorsque le montant
 
 admissible de l'avance de la contribution d'entretien, ajouté aux autres moyens disponibles, ne suffit pas à
@@ -111,34 +110,29 @@ L'article 10 est réservé.
 Art. 5
 Compétence
 1 Le versement des avances incombe à la commune de domicile de l'enfant bénéficiaire des prestations.
-2 Les communes et corporations bourgeoises responsables de la tutelle versent les avances pour leurs
+2 Les communes et corporations bourgeoises responsables de l'aide sociale bourgeoise [Teneur du 1. 2.
 
-ressortissants. [Teneur du 19. 2. 2004]
-3 L'autorité tutélaire est compétente pour fixer et verser le montant des avances. Avec l'autorisation du
+2012] versent les avances pour leurs ressortissants. [Teneur du 19. 2. 2004]
+3 L'autorité désignée par la commune est compétente pour fixer et verser le montant des avances. Avec
 
-service compétent de la Direction de la justice, des affaires communales et des affaires ecclésiastiques
-[Teneur du 29. 10. 1997] , le Conseil communal peut également charger l'un des services mentionnés à
-l'article premier, 2e alinéa d'autres tâches telles que consultations, examen des cas et présentation des
-demandes aux autorités tutélaires. [Ancien alinéa 2]
-Art. 6
+l'autorisation du service compétent de la Direction de la justice, des affaires communales et des affaires
+ecclésiastiques, le conseil communal peut également déléguer à l'un des services mentionnés à l'article 1,
+alinéa 2 d'autres tâches telles que consultations, examen des cas et présentation des demandes. [Teneur
+du 1. 2. 2012]
+
+Art. 6 [Teneur du 1. 2. 2012]
 Montant des avances
-1 Le montant des avances est fonction de la somme qui a été fixée par voie judiciaire ou conventionnelle;
-
-il ne peut cependant pas dépasser le montant de la rente maximale d'orphelin simple fixée par la loi
-fédérale sur l'assurance-vieillesse et survivants [RS 831.10].
-2 Dans les cas prévus par l'article 3, 2e et 3e alinéas, les avances correspondent au plus à la rente
-
-maximale d'orphelin simple conformément à la loi fédérale sur l'assurance-vieillesse et survivants [RS
-831.10]. La fortune de l'enfant et ses ressources, ainsi que celles du père ou de la mère qui a la garde de
-
-l'enfant, de même que les éventuelles prestations sociales et d'autres allocations doivent être prises en
-considération.
+Le montant des avances est fonction de la somme qui a été fixée par voie judiciaire ou conventionnelle; il
+ne peut cependant dépasser le montant de la rente maximale d'orphelin simple fixée par la législation
+fédérale sur l'assurance-vieillesse et survivants.
 Art. 7
 Action en prétention
 1 L'ayant droit fait valoir sa prétention à une avance auprès de l'autorité communale compétente de son
 
-domicile civil. Lorsque la responsabilité de la tutelle incombe aux communes et corporations bourgeoises,
-leurs ressortissants font valoir leur prétention auprès de leur commune d’origine. [Teneur du 19. 2. 2004]
+domicile civil. Lorsque l'aide sociale bourgeoise [Teneur du 1. 2. 2012] incombe aux communes et
+
+corporations bourgeoises, leurs ressortissants font valoir leur prétention auprès de leur commune
+d'origine. [Teneur du 19. 2. 2004]
 2 L'autorité établit d'office les faits; dans la mesure du possible, elle invite le débiteur de la prestations
 
 d'entretien à se prononcer sur la demande et prend sa décision rapidement; elle la communique par écrit à
@@ -148,9 +142,9 @@ Voies de droit [Teneur du 17. 9. 1992]
 1 L'ayant droit peut, dans les 30 jours, former recours auprès du préfet contre la décision de l'autorité de
 
 la commune ou de la corporation.
-2 La Chambre des orphelins connaît des recours contre les décisions rendues par les autorités tutélaires
+2 La Chambre des orphelins connaît des recours contre les décisions rendues par l'autorité sociale
 
-de la commune bourgeoise de Berne.
+[Teneur du 1. 2. 2012] de la commune bourgeoise de Berne.
 3 Le préfet ou la Chambre des orphelins examinent aussi l'opportunité de la décision attaquée. Au
 
 surplus, les dispositions de la loi sur la procédure et la juridiction administratives (LPJA) [RSB 155.21] sont
@@ -165,10 +159,10 @@ la cour du Tribunal administratif compétente n'en disposent autrement.
 Art. 9
 Paiement Changement de la situation
 1 Les avances seront versées au début de chaque mois.
-2 Si la situation change, l'octroi d'avances fera l'objet d'un nouvel examen. En outre, l'autorité compétente
+2 Si la situation change, l'octroi d'avances fera l'objet d'un nouvel examen. L'autorité compétente de la
 
-de la commune ou de la corporation [Teneur du 19. 2. 2004] procède d'office tous les deux ans à un
-examen de tous les cas de versement d'avances.
+commune ou de la corporation procède d'office chaque année à un examen de tous les cas de versement
+d'avances. [Teneur du 1. 2. 2012]
 Art. 10
 Remboursement
 1 L'autorité communale compétente demande au débiteur de la prestation d'entretien le remboursement
@@ -185,28 +179,30 @@ libérés.
 III. Frais et contributions de l'Etat
 Art. 11
 Règlement des frais Compensation
-1 La commune compétente en matière d’aide au recouvrement supporte tous les frais de recouvrement
+1 La commune compétente en matière d'aide au recouvrement supporte tous les frais de recouvrement
 
-(frais de poursuite et frais judiciaires), dans la mesure où il n’a pas été possible de les recouvrer auprès du
+(frais de poursuite et frais judiciaires), dans la mesure où il n'a pas été possible de les recouvrer auprès du
 débiteur poursuivi. [Teneur du 19. 2. 2004]
-2 L'autorité compétente de la commune ou de la corporation [Teneur du 19. 2. 2004] compense le montant
+2 L'autorité compétente de la commune ou de la corporation utilise en premier lieu les paiements reçus
 
-des avances versées par les paiements reçus de ceux à qui incombent l'entretien et le remboursement
-des avances. Les montants versés au titre de l'aide transitoire sont compensés par les montants
-
-consignés en vertu des articles 281 ou 282 CCS [RS 210], libérés en faveur du bénéficiaire des
-contributions d'entretien. D'éventuels excédents sont à verser à l'ayant droit.
+des personnes à qui incombent l'entretien et le remboursement des avances pour compenser le montant
+des avances qu'elle a versées. D'éventuels excédents reviennent à l'ayant droit. [Teneur du 1. 2. 2012]
 Art. 12 [Teneur du 11. 6. 2001]
 Contributions de l'Etat, répartition des charges Surveillance de l'Etat
 1 Les avances de contributions d'entretien qui ne peuvent être recouvrées ainsi que les frais de
 
 recouvrement sont compris dans le système de compensation des charges prévu par la législation sur
 l'aide sociale.
-2 Le service compétent de la Direction de la justice, des affaires communales et des affaires
 
-ecclésiastiques est compétent pour exercer la surveillance sur l'aide au recouvrement et sur le versement
-d'avances, à moins que les organes de la compensation des charges ne soient compétents conformément
-à la législation sur l'aide sociale.
+2 Le Conseil-exécutif peut prévoir par voie d'ordonnance que les frais administratifs sont admis à la
+
+compensation des charges au sens de la législation sur l'aide sociale conformément aux consignes de la
+Direction de la santé publique et de la prévoyance sociale. [Teneur du 1. 2. 2012]
+3 Le service compétent de la Direction de la justice, des affaires communales et des affaires
+
+ecclésiastiques exerce la surveillance sur l'aide au recouvrement et sur le versement d'avances, à moins
+que les organes de la compensation des charges ne soient compétents conformément à la législation sur
+l'aide sociale. [Introduit le 1. 2. 2012]
 IV. Dispositions finales
 Art. 13
 Les lois suivantes sont modifiées:
@@ -240,3 +236,5 @@ ROB 04–70 (II.); Code de procédure civile du canton de Berne (CPC); en vigueu
 27.11.2008 Li
 ROB 09–62 (art. 16); L portant introduction de la loi fédérale sur les prestations complémentaires à l'AVS
 et à l'AI (LiLPC); en vigueur dès le 1. 1. 2010
+1.2.2012 L
+ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en vigueur dès le 1. 1. 2013
