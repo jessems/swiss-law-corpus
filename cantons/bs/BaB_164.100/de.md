@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 164.100"
 title: "Ordnung betreffend Entlöhnung der Mitarbeiterinnen und Mitarbeiter der Bürgergemeinde der Stadt Basel"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/22117/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/22119/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5048"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Lohnordnung
 Ordnung betreffend Entlöhnung der Mitarbeiterinnen und
 Mitarbeiter der Bürgergemeinde der Stadt Basel
 (Lohnordnung)
-Vom 2. April 1996 (Stand 1. Januar 2012)
+Vom 2. April 1996 (Stand 1. Januar 2013)
 Der Bürgergemeinderat der Stadt Basel
 erlässt, gestützt auf § 9 Abs. 1 Ziff. 6 des Gemeindegesetzes vom
 17. Oktober 1984 1) und § 11 Abs. 1 Ziff. 7 der Gemeindeordnung der
@@ -358,11 +358,11 @@ Anhang
 
 BaB 164.100
 
-Anhang 1
+Anhang 1 )
 
 Aktuelle Lohnbereiche:
-Jahreslöhne 2008
-(inkl. 13. Monatslohn) 2
+Jahreslöhne 2013
+(inkl. 13. Monatslohn)
 Lohnbereich 1
 Lohnbereich 2
 Lohnbereich 3
@@ -371,43 +371,41 @@ Lohnbereich 5
 Lohnbereich 6
 Lohnbereich 7
 
-1
-2
+1)
 
 a
-37 528 –
-47 739 –
-56 725 –
-69 418 –
-87 921 –
-109 634 –
-137 511 –
+41’200 –
+47’739 –
+58’500 –
+69’418 –
+87’921 –
+109’634 –
+145’000 –
 
 b
-62 036
-73 268
-87 409
-109 123
-138 851
-173 697
-224 091
+62’036
+75’000
+91’000
+115’000
+150’000
+185’000
+250’000
 
-47 485 –
-57 951 –
-68 844 –
-85 195 –
-108 293 –
-135 367 –
-172 089 –
+47’485 –
+57’951 –
+68’844 –
+85’195 –
+108’293 –
+135’367 –
+185’000 –
 
-71 992
-83 224
-99 785
-124 900
-159 223
-199 430
-258 669
+71’992
+83’224
+105’000
+130’000
+159’223
+210’000
+280’000
 
-Anhang in der Fassung des BGB vom 16. 9. 2008 (wirksam seit 1. 1. 2009).
-Stand 1. 1. 2008.
+Anhang in der Fassung des BGB vom 11. 12. 2012 (wirksam seit 1. 1. 2013).
 1
