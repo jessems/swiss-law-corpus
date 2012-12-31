@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1001_1001_1001"
 title: "Verordnung vom 15. Februar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV)"
 short: "MAV"
 lang: "de"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1001_1001_1001/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1001_1001_1001-20070801-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1001_1001_1001/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1001_1001_1001-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von gymnasialen Maturitätsausweisen
 413.11
 
 (Maturitäts-Anerkennungsverordnung, MAV)
-vom 15. Februar 1995 (Stand am 1. August 2007)
+vom 15. Februar 1995 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 39 Absatz 2 des ETH-Gesetzes vom 4. Oktober 19911
@@ -58,9 +58,11 @@ AS 1995 1001
 1
 SR 414.110
 2
-SR 811.11
+[BS 4 291; AS 2000 1891 Ziff. III 1, 2002 701 Ziff. I 3, 2006 2197 Anhang Ziff. 88. AS
+2007 4031 Art. 61]. Siehe heute: das BG vom 23. Juni 2006 über die universitären Medizinalberufe (SR 811.11).
 3
-SR 811.112.1
+[AS 1982 563, 1995 4367, 1999 2643 Ziff. I. AS 2008 6007 Anhang 1 Ziff. 1]. Siehe
+heute: die Prüfungsverordnung MedBG vom 26. Nov. 2008 (SR 811.113.3).
 4
 SR 817.0
 
@@ -570,11 +572,13 @@ a.
 für Schulversuche: von der Schweizerischen Maturitätskommission;
 
 b.
-für Schweizerschulen im Ausland: vom Eidgenössischen Departement des
-Innern und vom Vorstand der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren gemeinsam.
+
+für Schweizerschulen im Ausland: vom Eidgenössischen Departement für
+Wirtschaft, Bildung und Forschung (WBF)25 und vom Vorstand der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren gemeinsam.
+
 Art. 20
 
-Maturitätsausweis25
+Maturitätsausweis26
 
 1 Der Maturitätsausweis enthält:
 
@@ -584,7 +588,7 @@ die Aufschrift «Schweizerische Eidgenossenschaft» sowie die Kantonsbezeichnung
 
 b.
 
-den Vermerk «Maturitätsausweis, ausgestellt nach ...»;
+den Vermerk «Maturitätsausweis, ausgestellt nach …»;
 
 c.
 
@@ -601,22 +605,21 @@ e.
 die Angaben der Zeit, während der die Inhaberin oder der Inhaber die Schule
 besucht hat;
 
-f.26 die Noten der Maturitätsfächer;
-g.27 das Thema der Maturaarbeit;
-h.
-
+f.27 die Noten der Maturitätsfächer;
+g.28 das Thema der Maturaarbeit;
 24
 25
+
 26
 27
+28
 
 8
 
-gegebenenfalls einen Hinweis auf die Zweisprachigkeit der Maturität mit
-Angabe der zweiten Sprache;
-
 Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
 (AS 2007 3477).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
 (AS 2007 3477).
 Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
@@ -626,9 +629,14 @@ Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
 
 Maturitäts-Anerkennungsverordnung
 
-i.
-
 413.11
+
+h.
+
+gegebenenfalls einen Hinweis auf die Zweisprachigkeit der Maturität mit
+Angabe der zweiten Sprache;
+
+i.
 
 die Unterschrift der zuständigen kantonalen Behörde und der Rektorin oder
 des Rektors der Schule.
@@ -639,7 +647,7 @@ Maturitätsausweis ebenfalls aufgeführt werden.
 
 4. Abschnitt: Schweizerische Maturitätskommission
 Art. 21
-Aufgaben und Zusammensetzung der Schweizerischen Maturitätskommission richten sich nach der Verwaltungsvereinbarung vom 16. Januar 1995/15. Februar 199528
+Aufgaben und Zusammensetzung der Schweizerischen Maturitätskommission richten sich nach der Verwaltungsvereinbarung vom 16. Januar 1995/15. Februar 199529
 zwischen dem Schweizerischen Bundesrat und der Schweizerischen Konferenz der
 kantonalen Erziehungsdirektoren.
 
@@ -649,31 +657,30 @@ Art. 22
 Zuständigkeit
 
 1 Der Kanton richtet sein Gesuch an die Schweizerische Maturitätskommission.
-2 Über Gesuche entscheidet das Eidgenössische Departement des Innern auf Antrag
+2 Über Gesuche entscheidet das WBF auf Antrag der Schweizerischen Maturitäts-
 
-der Schweizerischen Maturitätskommission.
+kommission.
 Art. 23
 
 Rechtsschutz
 
-Gegen Verfügungen des Eidgenössischen Departementes des Innern kann der
-gesuchstellende Kanton Beschwerde führen. Das Verfahren richtet sich nach den allgemeinen Bestimmungen über die Bundesverwaltungsrechtspflege.
+Gegen Verfügungen des WBF kann der gesuchstellende Kanton Beschwerde führen.
+Das Verfahren richtet sich nach den allgemeinen Bestimmungen über die Bundesverwaltungsrechtspflege.
 
 6. Abschnitt: Schlussbestimmungen
 Art. 24
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 22. Mai 196829 über die Anerkennung von Maturitätsausweisen wird aufgehoben.
+Die Verordnung vom 22. Mai 196830 über die Anerkennung von Maturitätsausweisen wird aufgehoben.
 Art. 25
 
 Übergangsbestimmung
 
 Nach bisherigem Recht erteilte Anerkennungen sind noch acht Jahre ab Inkrafttreten
 dieser Verordnung gültig.
-
-28
 29
+30
 
 BBl 1995 II 318
 [AS 1968 693, 1972 2847, 1973 91, 1982 2273, 1986 944; SR 413.12 Art. 24 Abs. 2]
@@ -681,7 +688,7 @@ BBl 1995 II 318
 9
 
 413.11
-Art. 25a30
+Art. 25a31
 
 Mittelschule
 
@@ -702,7 +709,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 1995 in Kraft.
 
-30
+31
 
 10
 
