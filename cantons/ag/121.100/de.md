@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "121.100"
 title: "Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2007-11-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.100/versions/1424/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.100/versions/1590/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1208"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Kantons- und Gemeindebürgerrecht
 
 (KBüG)
 
-Vom 22.12.1992 (Stand 01.11.2007)
+Vom 22.12.1992 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -81,7 +81,7 @@ beschliesst:
 
 ###### § 10 Kinder
 
-<sup>1</sup> Einbürgerung und Bürgerrechtsentlassung erstrecken sich in der Regel auf die unmündigen Kinder des Gesuchstellers, nach dem zurückgelegten 16. Altersjahr jedoch nur, wenn sie schriftlich zustimmen.
+<sup>1</sup> Einbürgerung und Bürgerrechtsentlassung erstrecken sich in der Regel auf die minderjährigen Kinder des Gesuchstellers, nach dem zurückgelegten 16. Altersjahr jedoch nur, wenn sie schriftlich zustimmen. \*
 
 <sup>2</sup> Nach dem zurückgelegten 16. Altersjahr können Kinder nur mit ihrer schriftlichen Zustimmung selbstständig eingebürgert oder aus dem Bürgerrecht entlassen werden.
 
@@ -197,12 +197,14 @@ Bd. 14 S. 503
 | 22.12.1992 | 01.01.1994 | Erlass | Erstfassung | Bd. 14 S. 503 |
 | 12.12.2006 | 01.11.2007 | § 15 | totalrevidiert | 2007 S. 143 |
 | 12.12.2006 | 01.11.2007 | § 20 Abs. 2 | aufgehoben | 2007 S. 143 |
+| 06.12.2011 | 01.01.2013 | § 10 Abs. 1 | geändert | 2012/6-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.12.1992 | 01.01.1994 | Erstfassung | Bd. 14 S. 503 |
+| § 10 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 15 | 12.12.2006 | 01.11.2007 | totalrevidiert | 2007 S. 143 |
 | § 20 Abs. 2 | 12.12.2006 | 01.11.2007 | aufgehoben | 2007 S. 143 |
 
