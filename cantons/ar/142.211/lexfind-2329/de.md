@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211"
 title: "Besoldungsverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/8458/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/8460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2329"
 format: "pdf"
 ---
@@ -751,10 +751,8 @@ Lf. Nr. / Abl.
 1178 / Abl.
 2010, S. 1501
 
-142.211
-
-Lohntabelle 2012 – BVO Anhang 1
-(Löhne 2012; inkl. 0,6% generelle Erhöhung)
+Lohntabelle 2013 – BVO Anhang 1
+(Löhne 2013; ohne generelle Erhöhung)
 
 Jahresgehalt
 Gehaltsklasse
@@ -1163,24 +1161,25 @@ Differenz
 
 ab 748
 
-208’697
+209'179
 
-177'394
+177'801
 
-240'000
+240'556
 
-62'606
+62'755
 
-16'054
+16'091
 
-13'646
+13'677
 
-18'462
+18'504
 
-4'816
+4'827
 
-Gemäss RRB-2011-525 vom 15. November 2011 sind die Werte 2011 (Anhang 1 BVO) um 0,6% bzw. bis zum Maximum von Fr. 240'000.00 per 1. Januar 2012 generell
-erhöht worden.
+Gemäss RRB-2012-641 vom 13. November 2012 werden die Werte 2012 (Anhang 1 BVO) per 1. Januar 2013 generell nicht erhöht.
+Gemäss RRB-2012-245 vom 8. Mai 2012 beschliesst der Regierungsrat die Anpassung des Höchstlohnes (Jahreslohn) per 1. Januar 2013 auf Fr. 254'400 und die
+Anpassung des Mindestlohnes (Jahreslohn) per 1. Januar 2013 auf Fr. 42'400.
 
 "OIBOH
 
