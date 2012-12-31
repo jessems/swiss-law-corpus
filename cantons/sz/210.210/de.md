@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "210.210"
 title: "Verordnung über die Beurkundung und Beglaubigung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/82723/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/82725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16767"
 format: "pdf-layout"
 ---
@@ -55,7 +55,7 @@ beschliesst:
 
 <sup>1</sup> Beurkundungen sind mit aller Sorgfalt vorzubereiten und auszuführen.
 
-<sup>2</sup> Die mit der öffentlichen Beurkundung individueller Erklärungen betraute Urkundsperson hat namentlich dafür zu sorgen, dass der Wille der Parteien klar und vollständig zum Ausdruck kommt. Die Parteien sind über die Form und die rechtliche Tragweite eines Geschäftes zu belehren, und es ist auf die Beseitigung von Widersprüchen und Unklarheiten zu dringen. Eine Beratungspflicht der Urkundsperson besteht nur im Hinblick auf die vorgesehene öffentliche Beurkundung.
+<sup>2</sup> Die mit der öffentlichen Beurkundung individueller Erklärungen betraute Urkundsperson hat namentlich dafür zu sorgen, dass der Wille der Parteien klar und vollständig zum Ausdruck kommt. Die Parteien sind über die Form und die rechtliche Tragweite eines Geschäftes zu belehren, und es ist auf die Beseitigung von Widersprüchen und Unklarheiten zu dringen. Eine Beratungspflicht der Urkundsperson besteht nur im Hinblick auf die vorgesehene öffent-liche Beurkundung.
 
 ###### § 5 4. Wahrheitspflicht
 
@@ -169,6 +169,12 @@ Die Urkunde über die Beurkundung bestehender Tatsachen hat zu enthalten:
 - b) die genaue Beschreibung der festgestellten Tatsachen;
 - c) die Beurkundungserklärung, das Datum sowie Unterschrift und Siegel oder Stempel der Urkundsperson.
 
+###### § 16a[^5] Vorsorgeauftrag
+
+<sup>1</sup> Die Beurkundung des Vorsorgeauftrages richtet sich nach § 10 Abs. 1 und 3 dieser Verordnung.
+
+<sup>2</sup> Die Urkunde muss insbesondere die Aufgaben umschreiben, die der beauftragten Person übertragen werden. Sie kann Weisungen für die Erfüllung der Aufgaben und Ersatzverfügungen enthalten (Art. 360 ZGB).
+
 # III. Amtliche Beglaubigung
 
 ###### § 17 1. Beglaubigungspflicht
@@ -195,7 +201,7 @@ Die Urkunde über die Beurkundung bestehender Tatsachen hat zu enthalten:
 
 <sup>2</sup> Zur Beglaubigung einer Übersetzung hat die Beglaubigungsperson einen Sachverständigen beizuziehen, wenn sie die Fremdsprache nicht zureichend kennt.
 
-###### § 21[^5] 5. Form
+###### § 21[^6] 5. Form
 
 <sup>1</sup> Die Beglaubigung wird durch einen entsprechenden Vermerk vorgenommen, der von der Beglaubigungsperson unter Angabe von Ort und Datum zu unterzeichnen und mit dem Siegel oder Stempel zu versehen ist.
 
@@ -209,7 +215,7 @@ Die Urkunde über die Beurkundung bestehender Tatsachen hat zu enthalten:
 
 ###### § 22 1. Aufhebung geltenden Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Beurkundung und Beglaubigung vom 28. Juni 1979[^6] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Beurkundung und Beglaubigung vom 28. Juni 1979[^7] aufgehoben.
 
 ###### § 23 2. Fakultatives Referendum, Inkrafttreten
 
@@ -217,17 +223,18 @@ Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Beurkundun
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat holt die Genehmigung des Bundes[^7] ein und bestimmt den Zeitpunkt des Inkrafttretens.[^8]
+<sup>3</sup> Der Regierungsrat holt die Genehmigung des Bundes[^8] ein und bestimmt den Zeitpunkt des Inkrafttretens.[^9]
 
 ## Übergangsbestimmung zur Änderung vom 24. Mai 2000
 
 Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete Urkunde oder vorgenommene Beglaubigung ist gültig, wenn sie die Voraussetzungen des bisherigen oder des neuen Rechts erfüllt.
 
-[^1]: GS 19-597 mit Änderungen vom 18. November 2009 (Justizverordnung, GS 22-82r) und vom 23. November 2011 (Umsetzung Teilrevision ZGB, GS 23-18b).
+[^1]: GS 19-597 mit Änderungen vom 18. November 2009 (Justizverordnung, GS 22-82r), vom 23. November 2011 (Umsetzung Teilrevision ZGB, GS 23-18b) und vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14d).
 [^2]: Abs. 1 Bst. c in der Fassung vom 18. November 2009.
 [^3]: Abs. 2 neu eingefügt am 23. November 2011.
 [^4]: Abs. 5 in der Fassung vom 18. November 2009.
-[^5]: Abs. 3 neu eingefügt am 23. November 2011; bisheriger Abs. 3 wird zu Abs. 4.
-[^6]: GS 17-133.
-[^7]: Vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 genehmigt.
-[^8]: In Kraft getreten am 1. Januar 2001 (Abl 2000 1684); Änderungen vom 18. November 2009 am 1. Januar 2010 (Abl 2010 1508) und vom 23. November 2011 am 1. Januar 2012 (Abl 2012 238).
+[^5]: Neu eingefügt am 14. September 2011.
+[^6]: Abs. 3 neu eingefügt am 23. November 2011; bisheriger Abs. 3 wird zu Abs. 4.
+[^7]: GS 17-133.
+[^8]: Vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 genehmigt.
+[^9]: In Kraft getreten am 1. Januar 2001 (Abl 2000 1684); Änderungen vom 18. November 2009 am 1. Januar 2010 (Abl 2010 1508), vom 23. November 2011 am 1. Januar 2012 (Abl 2012 238) und vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962).
