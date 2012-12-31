@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20110101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul diritto internazionale privato
 291
 
 (LDIP)
-del 18 dicembre 1987 (Stato 1° gennaio 2011)
+del 18 dicembre 1987 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 data la competenza della Confederazione in materia di politica estera1,
@@ -1523,19 +1523,21 @@ convenuto.
 nome (art. 39), la protezione dei minori (art. 85) e il diritto successorio
 (art. 96).
 
-Capitolo 5: Tutela e altri provvedimenti protettivi
-Art. 8529
+Capitolo 5:
+Tutela, protezione degli adulti e altri provvedimenti
+protettivi29
+Art. 8530
 1 In materia di protezione dei minori, la competenza dei tribunali o
 
 delle autorità svizzeri, il diritto applicabile, il riconoscimento e
 l’esecuzione di decisioni o provvedimenti stranieri sono regolati dalla
-Convenzione dell’Aia del 19 ottobre 199630 sulla competenza, la legge
+Convenzione dell’Aia del 19 ottobre 199631 sulla competenza, la legge
 applicabile, il riconoscimento, l’esecuzione e la cooperazione in materia di responsabilità genitoriale e di misure di protezione dei minori.
 2 In materia di protezione degli adulti, la competenza dei tribunali o
 
 delle autorità svizzeri, il diritto applicabile, il riconoscimento e
 l’esecuzione di decisioni o provvedimenti stranieri sono regolati dalla
-Convenzione dell’Aia del 13 gennaio 200031 sulla protezione internazionale degli adulti.
+Convenzione dell’Aia del 13 gennaio 200032 sulla protezione internazionale degli adulti.
 3 I tribunali o le autorità svizzeri sono inoltre competenti se lo esige la
 
 protezione di una persona o dei suoi beni.
@@ -1543,12 +1545,16 @@ protezione di una persona o dei suoi beni.
 
 ni menzionate nei capoversi 1 e 2 sono riconosciuti se sono stati adottati o riconosciuti nello Stato di dimora abituale del minore o
 dell’adulto.
-
 29
 
 30
-31
 
+31
+32
+
+Nuovo testo giusta il n. 13 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti,
+diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
 Nuovo testo giusta l’art. 15 della LF del 21 dic. 2007 sul rapimento internazionale dei
 minori e sulle Conv. dell’Aia sulla protezione dei minori e degli adulti, in vigore dal
 1° lug. 2009 (RU 2009 3078; FF 2007 2369).
@@ -1668,7 +1674,7 @@ Art. 93
 
 1 La forma del testamento è regolata dalla convenzione dell’Aia del
 
-5 ottobre 196132 sui conflitti di leggi relativi alla forma delle disposizioni testamentarie.
+5 ottobre 196133 sui conflitti di leggi relativi alla forma delle disposizioni testamentarie.
 2 La convenzione si applica per analogia anche alla forma di altre
 
 disposizioni a causa di morte.
@@ -1696,7 +1702,7 @@ suo diritto nazionale, quest’ultimo surroga quello domiciliare.
 
 diritto del domicilio di ciascun disponente ovvero al diritto nazionale
 comune da loro scelto.
-32
+33
 
 RS 0.211.312.1
 
@@ -1754,18 +1760,18 @@ tribunali svizzeri del domicilio o, in mancanza di domicilio, della
 dimora abituale del convenuto.
 2 Sono inoltre competenti i tribunali svizzeri del luogo di situazione
 
-della cosa.33
-Art. 98a34
+della cosa.34
+Art. 98a35
 3. Beni culturali
 
-33
 34
 35
+36
 
 26
 
 Per le azioni di rimpatrio di beni culturali secondo l’articolo 9 della
-legge del 20 giugno 200335 sul trasferimento dei beni culturali è com-
+legge del 20 giugno 200336 sul trasferimento dei beni culturali è com-
 
 Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione
 della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
@@ -1899,7 +1905,7 @@ nello Stato di situazione dei fondi.
 
 riconosciute in Svizzera se pronunciate:
 
-36
+37
 
 28
 
@@ -1914,7 +1920,7 @@ dimori abitualmente.
 
 c.
 
-…36
+…37
 
 Abrogata dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la
 Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso
@@ -1924,14 +1930,14 @@ un intermediario, con effetto dal 1° gen. 2010 (RU 2009 6579; FF 2006 8533).
 
 LF
 
-Capitolo 7a:37
+Capitolo 7a:38
 Strumenti finanziari detenuti presso un intermediario
 Art. 108a
 I. Definizione
 
 Per strumenti finanziari detenuti presso un intermediario finanziario si
 intendono quelli ai sensi della Convenzione dell’Aia del 5 luglio
-200638 sulla legge applicabile ad alcuni diritti su strumenti finanziari
+200639 sulla legge applicabile ad alcuni diritti su strumenti finanziari
 detenuti presso un intermediario.
 Art. 108b
 
@@ -1950,7 +1956,7 @@ III. Diritto
 applicabile
 
 Agli strumenti finanziari detenuti presso un intermediario finanziario
-si applica la Convenzione dell’Aia del 5 luglio 200639 sulla legge
+si applica la Convenzione dell’Aia del 5 luglio 200640 sulla legge
 applicabile ad alcuni diritti su strumenti finanziari detenuti presso un
 intermediario.
 Art. 108d
@@ -1958,10 +1964,10 @@ Art. 108d
 IV. Decisioni
 straniere
 
-37
-
 38
+
 39
+40
 
 Le decisioni straniere in materia di strumenti finanziari detenuti presso
 un intermediario finanziario sono riconosciute in Svizzera se pronunciate:
@@ -1978,8 +1984,8 @@ organizzazione.
 Introdotto dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la
 Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso
 un intermediario, in vigore dal 1° gen. 2010 (RU 2009 6579; FF 2006 8533).
-RS 0.957.1; FF 2006 8655
-RS 0.957.1; FF 2006 8655
+All. 2 qui appresso
+All. 2 qui appresso
 
 29
 
@@ -1988,7 +1994,7 @@ RS 0.957.1; FF 2006 8655
 Diritto internazionale privato
 
 Capitolo 8: Diritti immateriali
-Art. 10940
+Art. 10941
 I. Competenza
 
 1 Per le azioni concernenti la validità o l’iscrizione di diritti immateria-
@@ -2002,7 +2008,7 @@ sede dell’autorità svizzera del registro.
 competenti i tribunali svizzeri del domicilio del convenuto o, in mancanza di domicilio, quelli del luogo di dimora abituale del convenuto.
 Inoltre sono competenti i tribunali svizzeri del luogo dell’atto o
 dell’evento e, per le azioni concernenti l’attività di una stabile organizzazione in Svizzera, i tribunali della sede di tale organizzazione.
-3 …41
+3 …42
 
 Art. 110
 II. Diritto
@@ -2032,16 +2038,16 @@ nello Stato di domicilio del convenuto; o
 b.
 
 nel luogo dell’atto o dell’evento, sempre che il convenuto non
-fosse domiciliato in Svizzera.42
+fosse domiciliato in Svizzera.43
 
 2 Le decisioni straniere concernenti la validità o l’iscrizione di diritti
 
 immateriali sono riconosciute soltanto se sono state pronunciate o
 vengano riconosciute nello Stato per il quale è chiesta la protezione.
 
-40
 41
 42
+43
 
 30
 
@@ -2061,14 +2067,14 @@ Sezione 1: Contratti
 Art. 112
 I. Competenza
 1. Domicilio e
-stabile organizzazione43
+stabile organizzazione44
 
 1 Per le azioni derivanti da contratto sono competenti i tribunali svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale
 del convenuto.
 2 Per le azioni fondate sull’attività di una stabile organizzazione in
 
 Svizzera sono inoltre competenti i tribunali del luogo dell’organizzazione medesima.
-Art. 11344
+Art. 11345
 2. Luogo di
 adempimento
 
@@ -2108,8 +2114,8 @@ bunali svizzeri del domicilio del convenuto o del luogo in cui il lavoratore com
 bili alla prestazione lavorativa sono inoltre competenti i tribunali
 svizzeri del luogo in cui il lavoratore è stato distaccato per un periodo
 
-43
 44
+45
 
 Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione
 della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
@@ -2123,7 +2129,7 @@ della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435)
 Diritto internazionale privato
 
 di tempo limitato e per svolgere tutta o una parte del suo lavoro
-all’estero.45
+all’estero.46
 Art. 116
 II. Diritto
 applicabile
@@ -2183,13 +2189,13 @@ mobili corporee
 
 1 La compravendita di cose mobili corporee è regolata dalla conven-
 
-zione dell’Aia del 15 giugno 195546 concernente la legge applicabile ai
+zione dell’Aia del 15 giugno 195547 concernente la legge applicabile ai
 contratti di compravendita a carattere internazionale di cose mobili
 corporee.
 2 È fatto salvo l’articolo 120.
 
-45
 46
+47
 
 32
 
@@ -2324,10 +2330,10 @@ stabile organizzazione è quello di sede del rappresentato.
 tra il rappresentante non autorizzato ed il terzo.
 
 Sezione 2: Indebito arricchimento
-Art. 12747
+Art. 12748
 I. Competenza
 
-47
+48
 
 34
 
@@ -2367,8 +2373,8 @@ I. Competenza
 svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto. Inoltre sono competenti i tribunali svizzeri del
 luogo dell’atto o dell’evento e, per le azioni concernenti l’attività di
 una stabile organizzazione in Svizzera, i tribunali della sede di tale
-organizzazione.48
-2 …49
+organizzazione.49
+2 …50
 
 Art. 130
 2. In particolare
@@ -2393,8 +2399,8 @@ tribunali svizzeri del domicilio, anche elettivo, di costui.
 
 titolare di una collezione di dati sono competenti i tribunali menzionati
 
-48
 49
+50
 
 Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
@@ -2407,7 +2413,7 @@ di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
 
 Diritto internazionale privato
 
-nell’articolo 129 oppure i tribunali svizzeri del luogo nel quale la collezione di dati è gestita o utilizzata.50
+nell’articolo 129 oppure i tribunali svizzeri del luogo nel quale la collezione di dati è gestita o utilizzata.51
 Art. 131
 3. Diritto di
 credito diretto
@@ -2451,14 +2457,14 @@ a. Incidenti della
 circolazione
 stradale
 
-Le pretese derivanti da incidenti della circolazione stradale sono regolate dalla convenzione dell’Aia del 4 maggio 197151 sulla legge applicabile in materia di incidenti della circolazione stradale.
+Le pretese derivanti da incidenti della circolazione stradale sono regolate dalla convenzione dell’Aia del 4 maggio 197152 sulla legge applicabile in materia di incidenti della circolazione stradale.
 Art. 135
 
 b. Vizi di un
 prodotto
 
-50
 51
+52
 
 36
 
@@ -2552,7 +2558,7 @@ apparsa la pubblicazione o è stata diffusa l’emissione radiofonica o
 televisiva.
 3 Il capoverso 1 si applica anche alle pretese per lesione della persona-
 
-lità risultante da un trattamento di dati personali come pure per pregiudizio arrecato al diritto d’accesso ai dati personali.52
+lità risultante da un trattamento di dati personali come pure per pregiudizio arrecato al diritto d’accesso ai dati personali.53
 Art. 140
 3. Disposizioni
 speciali
@@ -2589,7 +2595,7 @@ debitori
 1. Pretese contro
 più debitori
 
-52
+53
 
 38
 
@@ -2701,10 +2707,10 @@ nello Stato in cui il convenuto dimorava abitualmente, sempreché le pretese sia
 
 2 La decisione straniera è inoltre riconosciuta se:
 
-a.53 concerne una prestazione contrattuale, è stata pronunciata nello
+a.54 concerne una prestazione contrattuale, è stata pronunciata nello
 Stato di adempimento della prestazione caratteristica e il convenuto non era domiciliato in Svizzera;
 
-53
+54
 
 40
 
@@ -2742,12 +2748,12 @@ della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435)
 
 LF
 
-Capitolo 9a:54 Trust
+Capitolo 9a:55 Trust
 Art. 149a
 I. Definizione
 
 Per trust s’intendono i trust istituiti con atto giuridico ai sensi della
-Convenzione dell’Aia del 1° luglio 198555 relativa alla legge applicabile ai trust e al loro riconoscimento, indipendentemente dal fatto che
+Convenzione dell’Aia del 1° luglio 198556 relativa alla legge applicabile ai trust e al loro riconoscimento, indipendentemente dal fatto che
 siano stati provati per scritto conformemente all’articolo 3 della Convenzione.
 Art. 149b
 
@@ -2791,9 +2797,9 @@ sione pubblica di titoli di partecipazione e di prestiti è inoltre possibile
 proporre azione presso i tribunali svizzeri del luogo di emissione.
 Questa competenza non può essere esclusa mediante proroga di foro.
 
-54
-
 55
+
+56
 
 Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero
 la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore
@@ -2812,7 +2818,7 @@ applicabile
 
 1 Il diritto applicabile ai trust è regolato dalla Convenzione dell’Aia del
 
-1° luglio 198556 relativa alla legge applicabile ai trust ed al loro riconoscimento.
+1° luglio 198557 relativa alla legge applicabile ai trust ed al loro riconoscimento.
 2 Il
 
 diritto applicabile designato dalla Convenzione è determinante
@@ -2870,7 +2876,7 @@ niere concernenti pretese derivanti dall’emissione pubblica di titoli di
 partecipazione e di prestiti per mezzo di prospetti, circolari o analoghe
 pubblicazioni.
 
-56
+57
 
 42
 
@@ -2912,8 +2918,8 @@ svizzeri del luogo di emissione. Questa competenza non può essere
 esclusa con una proroga di foro.
 4 Per le azioni di sospensione dell’esercizio del diritto di voto secondo
 
-la legge del 24 marzo 199557 sulle borse sono competenti i tribunali
-svizzeri della sede della società mirata.58
+la legge del 24 marzo 199558 sulle borse sono competenti i tribunali
+svizzeri della sede della società mirata.59
 Art. 152
 2. Responsabilità
 per società estere
@@ -2933,8 +2939,8 @@ Art. 153
 3. Misure
 protettive
 
-57
 58
+59
 
 Per misure a tutela di beni situati in Svizzera di società con sede
 all’estero sono competenti i tribunali o le autorità svizzeri del luogo di
@@ -3086,12 +3092,12 @@ di patrimonio
 della società
 dall’estero in
 Svizzera
-a. Principio59
+a. Principio60
 
 1 La società straniera può, senza liquidazione né nuova costituzione,
 
 b. Momento
-determinante60
+determinante61
 
 1 La società tenuta a farsi iscrivere nel registro di commercio giusta il
 
@@ -3103,8 +3109,8 @@ zero anche senza tener conto del diritto straniero, segnatamente se
 interessi svizzeri rilevanti lo richiedano.
 Art. 162
 
-59
 60
+61
 
 diritto svizzero è regolata da quest’ultimo appena provi che il suo centro di attività è stato trasferito in Svizzera e ch’essa si è adattata al
 diritto svizzero.
@@ -3125,10 +3131,10 @@ Diritto internazionale privato
 sta il diritto svizzero è regolata da quest’ultimo appena sia chiaramente
 riconoscibile ch’essa intende sottoporvisi, sussista una sufficiente connessione con la Svizzera ed essa si sia adattata al diritto svizzero.
 3 Prima di farsi iscrivere nel registro di commercio, la società di capitali deve provare, mediante una relazione di un perito revisore abilitato
-ai sensi della legge del 16 dicembre 200561 sui revisori, che il capitale
-sociale è coperto secondo il diritto svizzero.62
+ai sensi della legge del 16 dicembre 200562 sui revisori, che il capitale
+sociale è coperto secondo il diritto svizzero.63
 
-Art. 16363
+Art. 16364
 2. Trasferimento
 della società
 dalla Svizzera
@@ -3141,14 +3147,14 @@ diritto svizzero e se continua a sussistere giusta il diritto straniero.
 2 I creditori devono essere pubblicamente diffidati a far valere i loro
 
 crediti, facendo loro presente l’imminente modifica dello statuto
-societario. L’articolo 46 della legge del 3 ottobre 200364 sulla fusione
+societario. L’articolo 46 della legge del 3 ottobre 200365 sulla fusione
 si applica per analogia.
 3 Sono fatte salve le disposizioni sulle misure preventive di protezione
 
 in caso di conflitti internazionali ai sensi dell’articolo 61 della legge
-federale dell’8 ottobre 198265 sull’approvvigionamento economico del
+federale dell’8 ottobre 198266 sull’approvvigionamento economico del
 Paese.
-Art. 163a 66
+Art. 163a 67
 3. Fusione
 a. Fusione con
 una società
@@ -3160,13 +3166,13 @@ zioni poste da tale diritto sono adempiute, una società svizzera può
 assumere una società straniera (incorporazione mediante immigrazione) o unirsi a essa in una nuova società svizzera (combinazione mediante immigrazione).
 2 Per il rimanente la fusione soggiace al diritto svizzero.
 
-61
 62
-
 63
+
 64
 65
 66
+67
 
 46
 
@@ -3186,7 +3192,7 @@ Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore
 
 LF
 
-Art. 163b 67
+Art. 163b 68
 b. Fusione con
 una società
 straniera
@@ -3211,13 +3217,13 @@ svizzero applicabili alla società trasferente.
 
 Svizzera, i creditori devono essere pubblicamente diffidati a
 notificare i loro crediti, facendo loro presente l’imminente fusione.
-L’articolo 46 della legge del 3 ottobre 200368 sulla fusione si applica
+L’articolo 46 della legge del 3 ottobre 200369 sulla fusione si applica
 per analogia.
 
 4 Per il rimanente la fusione soggiace al diritto della società assuntrice
 
 straniera.
-Art. 163c69
+Art. 163c70
 c. Contratto di
 fusione
 
@@ -3231,7 +3237,7 @@ parti. In caso di omessa scelta del diritto applicabile, il contratto di
 fusione è regolato dal diritto dello Stato con il quale è più strettamente
 connesso. Si presume che la connessione più stretta sia quella con lo
 Stato il cui ordinamento giuridico disciplina la società assuntrice.
-Art. 163d70
+Art. 163d71
 4. Scissione e
 trasferimento
 di patrimonio
@@ -3244,10 +3250,10 @@ capoverso 3 non si applica al trasferimento di patrimonio.
 
 regolati dal diritto applicabile alla società che opera la scissione o che
 trasferisce il suo patrimonio a un altro soggetto giuridico.
-67
 68
 69
 70
+71
 
 Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
 (RU 2004 2617; FF 2000 3765).
@@ -3268,7 +3274,7 @@ Diritto internazionale privato
 all’articolo 163c capoverso 2 sono soddisfatte, si presume che esso sia
 disciplinato dal diritto applicabile alla società che opera la scissione.
 Tali norme si applicano per analogia al contratto di trasferimento.
-Art. 16471
+Art. 16472
 5. Disposizioni
 comuni
 a. Cancellazione
@@ -3278,8 +3284,8 @@ commercio
 1 Una società iscritta nel registro di commercio svizzero può essere
 
 cancellata soltanto se la relazione di un perito revisore abilitato attesta
-che i creditori hanno ottenuto garanzie, sono stati soddisfatti conformemente all’articolo 46 della legge del 3 ottobre 200372 sulla fusione
-o consentono alla cancellazione.73
+che i creditori hanno ottenuto garanzie, sono stati soddisfatti conformemente all’articolo 46 della legge del 3 ottobre 200373 sulla fusione
+o consentono alla cancellazione.74
 2 Se una società straniera assume una società svizzera, se si unisce a
 
 quest’ultima in una nuova società straniera o se una società svizzera
@@ -3288,11 +3294,11 @@ a.
 
 provare che la fusione o la scissione ha acquisito validità giuridica secondo il diritto applicabile alla società straniera; e
 
-b.74 che un perito revisore abilitato attesti che la società straniera
+b.75 che un perito revisore abilitato attesti che la società straniera
 ha attribuito ai soci della società svizzera le quote sociali o i
 diritti societari cui hanno diritto oppure ha versato o garantito
 un conguaglio o un’indennità eventuali.
-Art. 164a75
+Art. 164a76
 b. Luogo
 dell’esecuzione
 e foro
@@ -3302,20 +3308,20 @@ e foro
 quest’ultima in una nuova società straniera o se una società svizzera
 opera una scissione in società straniere, l’azione tendente al controllo
 delle quote sociali e dei diritti societari di cui all’articolo 105 della
-legge del 3 ottobre 200376 sulla fusione può essere promossa anche
+legge del 3 ottobre 200377 sulla fusione può essere promossa anche
 presso la sede svizzera del soggetto giuridico trasferente.
 2 Il luogo dell’esecuzione e il foro svizzeri sussistono dopo la cancel-
 
 lazione fino a quando i creditori o i titolari di quote siano stati soddisfatti o i loro crediti garantiti.
 
-71
 72
 73
-
 74
 
 75
+
 76
+77
 
 48
 
@@ -3338,7 +3344,7 @@ RS 221.301
 
 LF
 
-Art. 164b77
+Art. 164b78
 c. Trasferimento,
 fusione,
 scissione
@@ -3353,7 +3359,7 @@ riconosciuta in Svizzera se tali operazioni sono valide secondo i rispettivi ord
 Art. 165
 
 VII. Decisioni
-straniere78
+straniere79
 
 1 Le decisioni straniere concernenti pretese inerenti al diritto societario
 
@@ -3397,11 +3403,11 @@ lo Stato in cui è stato pronunciato concede la reciprocità.
 2 Se il debitore ha una succursale in Svizzera, sono ammissibili, fino
 
 all’efficacia giuridica della graduatoria di cui all’articolo 172, i procedimenti previsti dall’articolo 50 capoverso 1 della legge federale
-dell’11 aprile 188979 sull’esecuzione e sul fallimento.
+dell’11 aprile 188980 sull’esecuzione e sul fallimento.
 
-77
 78
 79
+80
 
 Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
 (RU 2004 2617; FF 2000 3765).
@@ -3435,7 +3441,7 @@ Art. 168
 2. Provvedimenti
 conservativi
 
-Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il tribunale può, su richiesta dell’instante, ordinare i provvedimenti conservativi di cui agli articoli 162 a 165 e 170 della legge federale dell’11 aprile 188980 sull’esecuzione e sul fallimento.
+Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il tribunale può, su richiesta dell’instante, ordinare i provvedimenti conservativi di cui agli articoli 162 a 165 e 170 della legge federale dell’11 aprile 188981 sull’esecuzione e sul fallimento.
 
 3. Pubblicazione
 
@@ -3447,7 +3453,7 @@ pubblicata.
 
 all’ufficio del registro fondiario e al registro di commercio del luogo di
 situazione dei beni, come anche, se è il caso, all’Istituto federale della
-proprietà intellettuale81. La stessa norma vale per la chiusura e la
+proprietà intellettuale82. La stessa norma vale per la chiusura e la
 sospensione della procedura fallimentare e per la revoca del fallimento.
 Art. 170
 III. Conseguenze
@@ -3468,14 +3474,14 @@ Art. 171
 2. Azione
 revocatoria
 
-80
 81
 82
+83
 
 50
 
 L’azione revocatoria è regolata dagli articoli 285 a 292 della legge
-federale dell’11 aprile 188982 sull’esecuzione e sul fallimento. Può
+federale dell’11 aprile 188983 sull’esecuzione e sul fallimento. Può
 
 RS 281.1
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
@@ -3494,9 +3500,9 @@ Art. 172
 
 a.
 
-i crediti garantiti da pegno giusta l’articolo 219 della legge federale dell’11 aprile 188983 sull’esecuzione e sul fallimento; e
+i crediti garantiti da pegno giusta l’articolo 219 della legge federale dell’11 aprile 188984 sull’esecuzione e sul fallimento; e
 
-b.84 i crediti non garantiti da pegno, ma privilegiati, di creditori
+b.85 i crediti non garantiti da pegno, ma privilegiati, di creditori
 domiciliati in Svizzera.
 2 L’azione
 
@@ -3531,16 +3537,16 @@ straniera
 1 Se la graduatoria straniera non viene riconosciuta, il saldo è ripartito
 
 fra i creditori della terza classe giusta l’articolo 219 capoverso 4 della
-legge federale dell’11 aprile 188985 sull’esecuzione e sul fallimento,
-domiciliati in Svizzera.86
+legge federale dell’11 aprile 188986 sull’esecuzione e sul fallimento,
+domiciliati in Svizzera.87
 2 La stessa norma vale se la graduatoria non è esibita per la delibazione
 
 entro il termine fissato dal giudice.
 
-83
 84
 85
 86
+87
 
 RS 281.1
 Nuovo testo giusta il n. 22 dall’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
@@ -3578,7 +3584,7 @@ abitualmente in Svizzera.
 2 Le parti possono escludere l’applicabilità del presente capitolo me-
 
 diante una dichiarazione esplicita nel patto d’arbitrato o in un accordo
-successivo e convenire di applicare la parte terza del CPC87.88
+successivo e convenire di applicare la parte terza del CPC88.89
 3 La sede del tribunale arbitrale è designata dalle parti o dall’istitu-
 
 zione arbitrale da loro indicata, altrimenti dagli arbitri medesimi.
@@ -3608,8 +3614,8 @@ applicabile al contratto principale, o al diritto svizzero.
 tratto principale od il fatto ch’esso si riferisca a una lite non ancora
 sorta.
 
-87
 88
+89
 
 52
 
@@ -3633,8 +3639,8 @@ fra le parti.
 2 Se tale pattuizione manca, può essere adito il giudice del luogo di
 
 sede del tribunale arbitrale; questi applica per analogia le disposizioni
-del CPC89 concernenti la designazione, la destituzione o la sostituzione
-degli arbitri.90
+del CPC90 concernenti la designazione, la destituzione o la sostituzione
+degli arbitri.91
 3 Il giudice cui è stata affidata la nomina di un arbitro soddisfa tale
 richiesta eccetto che, da un esame sommario, risulti che le parti non
 sono legate da un patto d’arbitrato.
@@ -3678,8 +3684,8 @@ VI. Procedura
 
 Art. 182
 
-89
 90
+91
 
 diante richiamo di un ordinamento procedurale arbitrale; possono anche dichiarare applicabile un diritto procedurale di loro scelta.
 
@@ -3736,14 +3742,14 @@ VII. Competenza 1 Il tribunale arbitrale decide da sé sulla propria competenza.
 1bis Il tribunale arbitrale decide sulla propria competenza anche quando
 un’azione concernente lo stesso oggetto è già pendente tra le stesse
 parti dinanzi a un tribunale statale o a un altro tribunale arbitrale, salvo
-che seri motivi richiedano una sospensione della procedura.91
+che seri motivi richiedano una sospensione della procedura.92
 2 L’eccezione d’incompetenza dev’essere proposta prima di qualsiasi
 
 atto difensivo nel merito.
 3 Sulla propria competenza il tribunale arbitrale decide di regola in via
 
 pregiudiziale.
-91
+92
 
 54
 
@@ -3825,12 +3831,12 @@ del capoverso 2 lettere a e b; il termine di ricorso decorre dalla notificazione
 
 Diritto internazionale privato
 
-Art. 19192
+Art. 19193
 2. Autorità
 di ricorso
 
 L’unica autorità di ricorso è il Tribunale federale. La procedura è retta
-dall’articolo 77 della legge del 17 giugno 200593 sul Tribunale federale.
+dall’articolo 77 della legge del 17 giugno 200594 sul Tribunale federale.
 Art. 192
 
 X. Rinuncia
@@ -3846,7 +3852,7 @@ capoverso 2.
 
 le parti hanno escluso completamente l’impugnabilità di una
 decisione e questa dev’essere eseguita in Svizzera, si applica per
-analogia la convenzione di Nuova York del 10 giugno 195894 concernente il riconoscimento e l’esecuzione delle sentenze arbitrali estere.
+analogia la convenzione di Nuova York del 10 giugno 195895 concernente il riconoscimento e l’esecuzione delle sentenze arbitrali estere.
 Art. 193
 XI. Deposito e
 attestazione
@@ -3863,15 +3869,15 @@ Art. 194
 XII. Lodi
 stranieri
 
-92
 93
 94
 95
+96
 
 56
 
 Il riconoscimento e l’esecuzione di lodi stranieri sono regolati dalla
-convenzione di Nuova York del 10 giugno 195895 concernente il
+convenzione di Nuova York del 10 giugno 195896 concernente il
 riconoscimento e l’esecuzione delle sentenze arbitrali estere.
 
 Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale federale,
@@ -3946,9 +3952,9 @@ Art. 200
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 198996
+Data dell’entrata in vigore: 1° gennaio 198997
 
-96
+97
 
 58
 
@@ -3958,18 +3964,18 @@ DCF del 27 ott. 1988.
 
 LF
 
-Allegato
+Allegato 1
 
 Abrogazione e modifica di atti legislativi
 I. Abrogazioni
 Sono abrogati:
 a.
 
-la legge federale del 25 giugno 189197 sui rapporti di diritto civile dei domiciliati e dei dimoranti;
+la legge federale del 25 giugno 189198 sui rapporti di diritto civile dei domiciliati e dei dimoranti;
 
 b.
 
-l’articolo 418b capoverso 2 del Codice delle obbligazioni98;
+l’articolo 418b capoverso 2 del Codice delle obbligazioni99;
 
 c.
 
@@ -3978,29 +3984,32 @@ del Codice delle obbligazioni;
 
 d.
 
-l’articolo 85 della legge federale del 19 dicembre 195899 sulla circolazione
+l’articolo 85 della legge federale del 19 dicembre 1958100 sulla circolazione
 stradale;
 
 e.
 
-l’articolo 30 della legge federale 26 settembre 1890100 sulla protezione delle
+l’articolo 30 della legge federale 26 settembre 1890101 sulla protezione delle
 marche di fabbrica e di commercio, delle indicazioni di provenienza di merci
 e delle distinzioni industriali;
 
 f.
 
-l’articolo 14 capoverso 3 della legge federale del 30 marzo 1900101 sui disegni e modelli industriali;
+l’articolo 14 capoverso 3 della legge federale del 30 marzo 1900102 sui disegni e modelli industriali;
 
 g.
 
-l’articolo 41 capoverso 2 della legge federale del 20 marzo 1975102 sulla
+l’articolo 41 capoverso 2 della legge federale del 20 marzo 1975103 sulla
 protezione delle nuove piante.
 
-97
+II. Modifiche
+…104
+
 98
 99
 100
 101
+102
 
 [CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1]
 RS 220
@@ -4008,7 +4017,8 @@ RS 741.01
 [CS 2 829; RU 1951 931 art. 1, 1971 1617, 1992 288 all. n. 8. RS 232.11 art. 74]
 [CS 2 857; RU 1962 479, 1988 1776 all. n. I lett. f, 1992 288 all. n. 9, 1995 1784 5050
 all. n. 3. RU 2002 1456 all. n. 1].
-102 RS 232.16
+103 RS 232.16
+104 Le modifiche possono essere consultate alla RU 1988 1776.
 
 59
 
@@ -4016,11 +4026,830 @@ all. n. 3. RU 2002 1456 all. n. 1].
 
 Diritto internazionale privato
 
-II. Modifiche
-…103
+Allegato 2105
+(108a‒108d)
+Traduzione106
 
-103
+Convenzione
+dell’Aia sulla legge applicabile ad alcuni diritti su strumenti
+finanziari detenuti presso un intermediario
+Conclusa all’Aia il 5 luglio 2006
+Approvata dall’Assemblea federale il 3 ottobre 2008107
+Ratificata con strumenti depositati dalla Svizzera il 14 settembre 2009
+Applicata unilateralmente dalla Svizzera dal 1° gennaio 2010
+
+Gli Stati firmatari della presente convenzione,
+coscienti della necessità urgente, in un mercato finanziario mondiale sempre più
+esteso, di garantire certezza e prevedibilità alla determinazione della legge applicabile agli strumenti finanziari che oggi sono detenuti comunemente tramite sistemi di
+compensazione e regolamento o altri intermediari,
+consapevoli dell’importanza di ridurre il rischio giuridico, il rischio sistemico e i
+costi corrispondenti connessi alle operazioni transfrontaliere riguardanti strumenti
+finanziari detenuti presso un intermediario in modo da agevolare i flussi internazionali di capitali e l’accesso ai mercati dei capitali,
+desiderosi di adottare disposizioni comuni sulla legge applicabile agli strumenti
+finanziari detenuti presso un intermediario che siano vantaggiose per tutti gli Stati,
+indipendentemente dal loro livello di sviluppo economico,
+riconoscendo che l’«approccio del paese dell’intermediario di pertinenza» (PRIMA)
+come determinato dagli accordi sui conti con gli intermediari assicura la necessaria
+certezza e prevedibilità del diritto,
+hanno deciso di stipulare una convenzione a tal fine e hanno convenuto
+le disposizioni seguenti:
+
+105
+106
+
+RU 2011 1771; FF 2006 8655
+Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
+Raccolta.
+107 Art. 1 cpv. 1 del DF del 3 ott. 2008 (RU 2009 6579)
 
 60
 
-Le modifiche possono essere consultate alla RU 1988 1776.
+291
+
+LF
+
+Capo I: Definizioni e campo di applicazione
+Art. 1
+
+Definizioni e interpretazione
+
+1 Nella presente convenzione si intende per:
+
+a)
+
+«strumenti finanziari»: ogni azione, obbligazione o altro strumento finanziario o attività finanziaria (diversa dal contante) o qualsiasi diritto su tali strumenti finanziari;
+
+b)
+
+«conto titoli»: un conto tenuto da un intermediario sul quale possono essere
+accreditati o addebitati strumenti finanziari;
+
+c)
+
+«intermediario»: una persona che nel quadro della sua attività professionale
+o di altra regolare attività tiene conti titoli per altri o sia per altri che per
+conto proprio e agisce in tale qualità;
+
+d
+
+«titolare del conto»: una persona nel cui nome un intermediario tiene un
+conto titoli;
+
+e)
+
+«accordo sul conto»: in relazione a un conto titoli, l’accordo con l’intermediario di pertinenza che disciplina tale conto titoli;
+
+f)
+
+«strumenti finanziari detenuti presso un intermediario»: diritti del titolare del
+conto derivanti dall’accreditamento di strumenti finanziari sul conto titoli;
+
+g)
+
+«intermediario di pertinenza»: l’intermediario che tiene il conto titoli per il
+titolare del conto;
+
+h)
+
+«trasferimento»: un trasferimento di proprietà, puro e semplice o a scopo di
+garanzia, e qualunque costituzione di garanzia, con o senza spossessamento;
+
+i)
+
+«opponibilità»: il completamento di tutte le formalità necessarie per assicurare l’efficacia di un trasferimento nei confronti di chiunque non sia parte del
+trasferimento;
+
+j)
+
+«ufficio»: rispetto ad un intermediario, un luogo di attività professionale
+dove l’intermediario esercita una qualunque delle sue attività, esclusi i luoghi destinati all’esercizio puramente temporaneo di attività professionali ed i
+luoghi di attività di qualunque persona diversa dall’intermediario;
+
+k)
+
+«procedura d’insolvenza»: una procedura collettiva giudiziaria o amministrativa, comprese le procedure provvisorie, nella quale le attività e gli attivi
+del debitore sono soggetti al controllo o alla vigilanza di un tribunale o di
+un’altra autorità competente a fini di risanamento o liquidazione;
+
+l)
+
+«curatore dell’insolvenza»: una persona autorizzata ad amministrare una
+procedura di risanamento o di liquidazione, anche a titolo provvisorio, compreso un debitore non spossessato se la legge applicabile all’insolvenza lo
+consente;
+
+m) «Stato a più unità»: uno Stato nel quale due o più unità territoriali di tale
+Stato o tale Stato ed una o più delle sue unità territoriali hanno le proprie
+norme rispetto alle questioni indicate dall’articolo 2 paragrafo 1;
+
+61
+
+291
+
+Diritto internazionale privato
+
+n)
+
+«scritto»: un’informazione (anche teletrasmessa) che si presenta su un supporto materiale o di altro tipo e che può essere successivamente riprodotta su
+un supporto materiale.
+
+2 Nella presente convenzione, ogni riferimento ad un trasferimento di strumenti
+
+finanziari detenuti presso un intermediario comprende:
+a)
+
+un trasferimento di un conto titoli;
+
+b)
+
+un trasferimento a favore dell’intermediario del titolare del conto;
+
+c)
+
+un privilegio legale a favore dell’intermediario del titolare del conto relativo
+ad ogni credito derivante dalla tenuta e dalla gestione di un conto titoli.
+
+3 Una persona non è considerata come intermediario ai fini della presente conven-
+
+zione solo perché:
+a)
+
+agisce in qualità di conservatore di registro o agente di trasferimento per un
+emittente strumenti finanziari; o
+
+b)
+
+tiene nei propri libri scritture riguardanti strumenti finanziari iscritti in conti
+titoli tenuti da un intermediario a nome di altre persone per le quali opera
+come gestore, agente o altrimenti in qualità puramente amministrativa.
+
+4 Fatto salvo il paragrafo 5, una persona è considerata, ai sensi della presente con-
+
+venzione, come intermediario per gli strumenti finanziari accreditati in conti titoli
+che essa tiene in qualità di depositario centrale di strumenti finanziari o che sono
+altrimenti trasferibili tramite iscrizione tra i conti titoli che essa tiene.
+5 Per gli strumenti finanziari accreditati in conti titoli tenuti da una persona in qualità
+
+di gestore di un sistema per la tenuta e il trasferimento di tali strumenti finanziari sui
+libri dell’emittente o su altri libri che costituiscono l’iscrizione primaria dei diritti su
+tali strumenti finanziari nei confronti dell’emittente, lo Stato contraente la cui legge
+disciplina l’emissione di tali strumenti finanziari può in qualunque momento fare
+una dichiarazione affinché la persona che gestisce tale sistema non sia considerata
+come intermediario ai sensi della presente convenzione.
+Art. 2
+
+Campo di applicazione della convenzione e della legge applicabile
+
+1 La presente convenzione determina la legge applicabile alle questioni seguenti
+
+riguardanti strumenti finanziari detenuti presso un intermediario:
+
+62
+
+a)
+
+la natura giuridica e gli effetti nei confronti dell’intermediario e dei terzi dei
+diritti derivanti dall’accreditamento di strumenti finanziari su un conto titoli;
+
+b)
+
+la natura giuridica e gli effetti nei confronti dell’intermediario e dei terzi di
+un trasferimento di strumenti finanziari detenuti presso un intermediario;
+
+c)
+
+le eventuali condizioni di opponibilità di un trasferimento di strumenti
+finanziari detenuti presso un intermediario;
+
+d)
+
+se il diritto di una persona su strumenti finanziari detenuti presso un intermediario pone nel nulla o prevale sul diritto di un’altra persona;
+
+291
+
+LF
+
+e)
+
+gli eventuali obblighi di un intermediario nei confronti di una persona diversa dal titolare del conto che vanti un diritto su strumenti finanziari detenuti
+presso tale intermediario in concorrenza con il titolare del conto o un’altra
+persona;
+
+f)
+
+le eventuali condizioni di realizzo di un diritto su strumenti finanziari detenuti presso un intermediario;
+
+g)
+
+se il trasferimento di strumenti finanziari detenuti presso un intermediario si
+estende ai diritti a dividendi, redditi o altre distribuzioni o a rimborsi, proventi di cessioni o qualsiasi altro provento.
+
+2 La presente convenzione determina la legge applicabile alle questioni indicate dal
+
+paragrafo 1 riguardanti un trasferimento di strumenti finanziari o di un diritto su tali
+strumenti finanziari detenuti presso un intermediario anche se i diritti derivanti
+dall’accreditamento di tali strumenti finanziari su un conto titoli sono considerati,
+conformemente al paragrafo 1 lettera a), di natura contrattuale.
+3 Fatto salvo il paragrafo 2, la presente convenzione non determina la legge applica-
+
+bile:
+a)
+
+ai diritti e agli obblighi derivanti dall’accreditamento di strumenti finanziari
+su un conto titoli, nella misura in cui tali diritti e obblighi sono di natura
+puramente contrattuale o altrimenti puramente personale;
+
+b)
+
+ai diritti e agli obblighi contrattuali o personali delle parti del trasferimento
+di strumenti finanziari detenuti presso un intermediario; e
+
+c)
+
+ai diritti e agli obblighi di un emittente strumenti finanziari o di un conservatore di registro o di un agente di trasferimento di tale emittente, nei confronti
+sia del titolare degli strumenti finanziari che di qualunque altra persona.
+
+Art. 3
+
+Carattere internazionale di una situazione
+
+La presente convenzione si applica a tutte le situazioni che comportano un conflitto
+tra le leggi di diversi Stati.
+
+Capo II: Legge applicabile
+Art. 4
+
+Criterio di collegamento principale
+
+1 La legge applicabile a tutte le questioni indicate dall’articolo 2 paragrafo 1 è la
+
+legge in vigore nello Stato indicato espressamente nell’accordo sul conto come lo
+Stato la cui legge disciplina tale accordo o, se l’accordo sul conto designa espressamente un’altra legge applicabile a tutte queste questioni, quest’altra legge. La legge
+designata conformemente alla presente disposizione si applica soltanto se l’intermediario di pertinenza, al momento della conclusione dell’accordo, dispone in tale
+Stato di un ufficio che:
+a)
+
+da solo o con altri uffici dell’intermediario di pertinenza o altre persone che
+agiscono per l’intermediario di pertinenza in tale Stato o in un altro Stato:
+
+63
+
+291
+
+Diritto internazionale privato
+
+i)
+ii)
+
+effettua o controlla le iscrizioni in conti titoli,
+gestisce i pagamenti o le operazioni su strumenti finanziari detenuti
+presso l’intermediario, o
+iii) esercita altrimenti a titolo professionale o abituale un’attività di tenuta
+conti titoli; o
+b)
+
+è identificato come ufficio che tiene conti titoli in tale Stato tramite un
+numero di conto, un codice bancario o un altro mezzo di identificazione specifico.
+
+2 Ai fini del paragrafo 1 lettera a), un ufficio non esercita, a titolo professionale o di
+
+altra regolare attività, un’attività di tenuta di conti titoli:
+a)
+
+solo perché vi sono situate le apparecchiature per la contabilità o il trattamento dei dati relativi ai conti titoli;
+
+b)
+
+solo perché vi sono situati o gestiti call centre per comunicare con i titolari
+di conti;
+
+c)
+
+solo perché la corrispondenza relativa ai conti titoli vi è organizzata o vi si
+trovano dossier o archivi; o
+
+d)
+
+quando tale ufficio svolge esclusivamente funzioni di rappresentanza o
+amministrative diverse da quelle che si riferiscono all’apertura o alla tenuta
+di conti titoli e non ha il potere di prendere alcuna decisione vincolante sulla
+conclusione di accordi sui conti.
+
+3 In caso di trasferimento di strumenti finanziari detenuti presso un intermediario da
+parte del titolare di un conto a favore di tale intermediario, indipendentemente dal
+fatto che tale intermediario tenga o meno nei suoi libri un conto titoli in nome proprio, ai fini della presente convenzione:
+
+a)
+
+tale intermediario è l’intermediario di pertinenza;
+
+b)
+
+l’accordo sul conto tra il titolare del conto e tale intermediario costituisce
+l’accordo sul conto di pertinenza;
+
+c)
+
+il conto titoli di cui all’articolo 5 paragrafi 2 e 3 è il conto sul quale gli strumenti finanziari sono accreditati immediatamente prima del trasferimento.
+
+Art. 5
+
+Criteri di collegamento sussidiari
+
+1 Se la legge applicabile non può essere determinata a norma dell’articolo 4, ma se
+
+da un accordo scritto sul conto risulta espressamente e senza ambiguità che tale
+accordo è stato concluso dall’intermediario di pertinenza tramite un determinato
+ufficio, la legge applicabile a tutte le questioni indicate dall’articolo 2 paragrafo 1 è
+la legge in vigore nello Stato o nell’unità territoriale dello Stato a più unità nel quale
+tale ufficio era allora situato purché quest’ultimo soddisfi la condizione prevista dal
+secondo periodo dell’articolo 4 paragrafo 1. Per determinare se risulti espressamente
+e senza ambiguità dall’accordo sul conto che tale accordo è stato concluso tramite un
+determinato ufficio dell’intermediario di pertinenza, non possono essere presi in
+considerazione gli elementi seguenti:
+
+64
+
+291
+
+LF
+
+a)
+
+una clausola che stabilisce che un atto o qualsiasi altro documento può o
+deve essere notificato all’intermediario di pertinenza in tale ufficio;
+
+b)
+
+una clausola che stabilisce che una domanda giudiziale può o deve essere
+proposta contro l’intermediario di pertinenza in un determinato Stato o in
+una determinata unità territoriale di uno Stato a più unità;
+
+c)
+
+una clausola che stabilisce che un atto o qualsiasi altro documento può o
+deve essere fornito dall’intermediario di pertinenza da tale ufficio;
+
+d)
+
+una clausola che stabilisce che un servizio può o deve essere fornito dall’intermediario di pertinenza da tale ufficio;
+
+e)
+
+una clausola che stabilisce che un’operazione o funzione può o deve essere
+realizzata dall’intermediario di pertinenza presso tale ufficio.
+
+2 Se la legge applicabile non può essere determinata a norma del paragrafo 1, tale
+
+legge è la legge in vigore nello Stato o nell’unità territoriale di uno Stato a più unità
+la cui legge regolamenta la costituzione o, in mancanza, l’organizzazione dell’intermediario di pertinenza al momento della conclusione dell’accordo scritto sul
+conto, o, in mancanza di tale accordo, al momento dell’apertura del conto titoli;
+tuttavia se l’intermediario di pertinenza è costituito o organizzato in base alla legge
+di uno Stato a più unità ma non alla legge di un’unità territoriale di tale Stato, la
+legge applicabile è la legge in vigore nell’unità territoriale di tale Stato a più unità
+nella quale esercita la sua attività e, in mancanza di un luogo unico, la legge
+dell’unità territoriale nella quale è situato il suo luogo principale di attività, al
+momento della conclusione dell’accordo scritto sul conto o, in mancanza di tale
+accordo, al momento dell’apertura del conto titoli.
+3 Se la legge applicabile non può essere determinata né a norma del paragrafo 1 né a
+
+norma del paragrafo 2, tale legge è la legge in vigore nello Stato o nell’unità territoriale di uno Stato a più unità nel quale l’intermediario di pertinenza esercita la sua
+attività e, in mancanza di un luogo unico, lo Stato o l’unità territoriale di uno Stato a
+più unità nel quale è situato il suo principale luogo di attività al momento della
+conclusione dell’accordo scritto sul conto o, in mancanza di tale accordo, al
+momento dell’apertura del conto titoli.
+Art. 6
+
+Circostanze escluse
+
+Per determinare la legge applicabile a norma della presente convenzione, non si
+possono prendere in considerazione le seguenti circostanze:
+a)
+
+il luogo di costituzione o, in mancanza, dell’organizzazione o della sede
+sociale, dell’amministrazione centrale o del luogo di attività o luogo principale di attività dell’emittente strumenti finanziari;
+
+b)
+
+i luoghi in cui sono situati i certificati rappresentativi degli strumenti finanziari o che costituiscono la prova dell’esistenza di strumenti finanziari;
+
+c)
+
+il luogo in cui è tenuto, ad opera o per conto dell’emittente strumenti finanziari, un registro dei titolari di strumenti finanziari; o
+
+d)
+
+il luogo in cui è situato qualunque intermediario diverso dall’intermediario
+di pertinenza.
+65
+
+291
+Art. 7
+
+Diritto internazionale privato
+
+Protezione dei diritti in caso di cambiamento della legge applicabile
+
+1 Il presente articolo si applica se l’accordo sul conto è modificato in modo da cam-
+
+biare la legge applicabile a norma della presente convenzione.
+2 Nel presente articolo si intende per:
+
+a)
+
+«nuova legge»: la legge applicabile a norma della presente convenzione
+dopo il cambiamento;
+
+b)
+
+«vecchia legge»: la legge applicabile a norma della presente convenzione
+prima del cambiamento.
+
+3 Fatto salvo il paragrafo 4, la nuova legge disciplina tutte le questioni indicate
+
+dall’articolo 2 paragrafo 1.
+4 Salvo nei confronti di una persona che abbia acconsentito al cambiamento della
+
+legge, la vecchia legge resta applicabile:
+a)
+
+all’esistenza di un diritto su strumenti finanziari detenuti presso un intermediario sorto prima del cambiamento della legge nonché all’opponibilità di un
+trasferimento di tali strumenti finanziari realizzato prima del cambiamento
+della legge;
+
+b)
+
+per quanto riguarda un diritto su strumenti finanziari detenuti presso un
+intermediario sorto prima del cambiamento della legge:
+i) alla natura giuridica e agli effetti di tale diritto nei confronti dell’intermediario di pertinenza e di qualunque persona che sia parte nel trasferimento di tali strumenti finanziari effettuato prima del cambiamento
+della legge,
+ii) alla natura giuridica e agli effetti di tale diritto nei confronti di una persona che dopo il cambiamento della legge proceda ad un sequestro di
+tali strumenti finanziari,
+iii) alla determinazione di tutte le questioni indicate dall’articolo 2 paragrafo 1 nei confronti del curatore dell’insolvenza in una procedura di
+insolvenza avviata dopo il cambiamento della legge;
+
+c)
+
+alla priorità tra i soggetti i cui diritti sono sorti prima del cambiamento della
+legge.
+
+5 Il paragrafo 4 lettera c) non impedisce l’applicazione della nuova legge alla priorità
+
+di un diritto sorto secondo la vecchia legge ma reso opponibile secondo la nuova
+legge.
+Art. 8
+
+Insolvenza
+
+1 Nonostante l’apertura di una procedura di insolvenza la legge applicabile a norma
+
+della presente convenzione disciplina tutte le questioni indicate dall’articolo 2 paragrafo 1 rispetto a qualunque evento verificatosi prima dell’apertura di tale procedura.
+2 La presente convenzione non pregiudica l’applicazione delle norme sostanziali o
+
+procedurali sull’insolvenza, incluse quelle relative:
+
+66
+
+291
+
+LF
+
+a)
+
+al rango delle categorie di crediti o alla nullità di un trasferimento effettuato
+in violazione delle norme sul periodo sospetto o effettuato in frode ai creditori; o
+
+b)
+
+all’esecuzione di diritti dopo l’apertura di una procedura di insolvenza.
+
+Capo III: Disposizioni generali
+Art. 9
+
+Carattere universale della convenzione
+
+La presente convenzione si applica anche se la legge indicata è quella di uno Stato
+non contraente.
+Art. 10
+
+Esclusione del rinvio
+
+Ai sensi della presente convenzione, il termine «legge» designa le norme in vigore
+in uno Stato ad eccezione delle norme di diritto internazionale privato.
+Art. 11
+
+Ordine pubblico e norme di applicazione necessaria
+
+1 L’applicazione della legge designata dalla presente convenzione può essere esclusa
+
+solo se essa porta ad un risultato manifestamente incompatibile con l’ordine pubblico del foro.
+2 La presente convenzione non pregiudica l’applicazione delle disposizioni della
+
+legge del foro che devono essere applicate anche alle situazioni internazionali indipendentemente dalla legge designata dalle norme di diritto internazionale privato.
+3 Il presente articolo non consente l’applicazione delle disposizioni della legge del
+
+foro che impongono condizioni relative all’opponibilità o alle priorità tra diritti
+concorrenti, salvo se la legge del foro è la legge applicabile a norma della presente
+convenzione.
+Art. 12
+
+Determinazione della legge applicabile per Stati a più unità
+
+1 Se il titolare del conto e l’intermediario di pertinenza hanno convenuto che la legge
+
+applicabile è la legge di una determinata unità territoriale di uno Stato a più unità:
+a)
+
+i riferimenti allo «Stato» nel primo periodo dell’articolo 4 paragrafo 1 vanno
+intesi come riferimenti a tale unità territoriale;
+
+b)
+
+i riferimenti a «tale Stato» nel secondo periodo dell’articolo 4 paragrafo 1
+vanno intesi come riferimenti allo Stato a più unità.
+
+2 Per l’applicazione della presente convenzione:
+
+a)
+
+la legge in vigore in un’unità territoriale di uno Stato a più unità include sia
+la legge di tale unità territoriale sia, nella misura in cui essa è applicabile in
+tale unità territoriale, la legge dello Stato a più unità interessato;
+
+67
+
+291
+
+Diritto internazionale privato
+
+b)
+
+se la legge in vigore in un’unità territoriale di uno Stato a più unità designa
+la legge di un’altra unità territoriale dello stesso Stato come la legge che
+disciplina l’opponibilità tramite deposito pubblico, registrazione pubblica o
+iscrizione pubblica, la legge che disciplina tale questione è la legge di
+quest’altra unità territoriale.
+
+3 Uno Stato a più unità può, al momento della firma, della ratifica, dell’accettazione,
+
+dell’approvazione o dell’adesione, fare una dichiarazione secondo cui se a norma
+dell’articolo 5 la legge applicabile è la legge di tale Stato a più unità o di una delle
+sue unità territoriali, le norme sui conflitti interni di leggi in vigore in tale Stato a più
+unità determinano se si applicano le norme materiali di tale Stato a più unità o di
+un’unità territoriale specifica di tale Stato a più unità. Uno Stato a più unità che fa
+una siffatta dichiarazione deve comunicare le informazioni relative al contenuto di
+queste norme sui conflitti interni di leggi al Bureau permanente della conferenza
+dell’Aia di diritto internazionale privato.
+4 Uno Stato a più unità può in qualunque momento fare una dichiarazione preci-
+
+sando che se la legge applicabile a norma dell’articolo 4 è la legge di una delle sue
+unità territoriali, la legge di tale unità territoriale si applica unicamente se
+l’intermediario di pertinenza ha un ufficio in tale unità territoriale che soddisfi la
+condizione prevista nel secondo periodo dell’articolo 4 paragrafo 1. Tale dichiarazione non ha alcun effetto su un trasferimento effettuato prima che la dichiarazione
+diventi efficace.
+Art. 13
+
+Interpretazione uniforme
+
+Nell’interpretazione della presente convenzione si tiene conto del suo carattere
+internazionale e della necessità di promuovere la sua applicazione uniforme.
+Art. 14
+
+Esame del funzionamento pratico della convenzione
+
+Il segretario generale della conferenza dell’Aia di diritto internazionale privato
+convoca periodicamente una commissione speciale per esaminare il funzionamento
+pratico della presente convenzione e l’opportunità di apportarvi modifiche.
+
+Capo IV: Disposizioni transitorie
+Art. 15
+
+Priorità tra i diritti sorti prima e dopo l’entrata in vigore
+della convenzione
+
+In uno Stato contraente la legge applicabile a norma della presente convenzione
+determina se il diritto di una persona su strumenti finanziari detenuti presso un
+intermediario acquisito dopo l’entrata in vigore della presente convenzione per tale
+Stato pone nel nulla o prevale sul diritto di un’altra persona acquisito prima
+dell’entrata in vigore della presente convenzione per tale Stato.
+
+68
+
+291
+
+LF
+
+Art. 16
+
+Accordi sui conti conclusi e conti titoli aperti prima dell’entrata
+in vigore della convenzione
+
+1 Ogni riferimento nella presente convenzione a un accordo sul conto include un
+
+accordo sul conto concluso prima dell’entrata in vigore della presente convenzione
+conformemente all’articolo 19 paragrafo 1. Ogni riferimento nella presente convenzione a un conto titoli include un conto titoli aperto prima dell’entrata in vigore della
+presente convenzione conformemente all’articolo 19 paragrafo 1.
+2 Salvo che l’accordo sul conto contenga un riferimento esplicito alla presente con-
+
+venzione, i tribunali di uno Stato contraente devono applicare i paragrafi 3 e 4 ai fini
+dell’applicazione dell’articolo 4 paragrafo 1 agli accordi sui conti conclusi prima
+dell’entrata in vigore della presente convenzione per tale Stato conformemente
+all’articolo 19. Uno Stato contraente può, al momento della firma, della ratifica, dell’accettazione, dell’approvazione o dell’adesione fare una dichiarazione secondo la
+quale i suoi tribunali non applicheranno i predetti paragrafi agli accordi sui conti
+conclusi dopo l’entrata in vigore della presente convenzione conformemente
+all’articolo 19 paragrafo 1, ma prima dell’entrata in vigore della presente convenzione per tale Stato conformemente all’articolo 19 paragrafo 2. Se lo Stato contraente è uno Stato a più unità territoriali, può fare tale dichiarazione per una qualsiasi
+delle sue unità territoriali.
+3 Ogni clausola espressa dell’accordo sul conto che porterebbe, secondo le norme
+
+dello Stato la cui legge disciplina tale accordo, ad applicare la legge in vigore in uno
+Stato, o in una unità territoriale di uno Stato a più unità, a tutte le questioni indicate
+dall’articolo 2 paragrafo 1 ha per effetto che tale legge disciplina tutte le questioni
+indicate dall’articolo 2 paragrafo 1, purché l’intermediario di pertinenza abbia avuto,
+al momento della conclusione dell’accordo, un ufficio in tale Stato che soddisfaceva
+la condizione prevista nel secondo periodo dell’articolo 4 paragrafo 1. Uno Stato
+contraente può al momento della firma, della ratifica, dell’accettazione, dell’approvazione o dell’adesione fare una dichiarazione secondo la quale i suoi tribunali non
+applicheranno il presente paragrafo agli accordi sui conti di cui al presente paragrafo
+nei quali le parti abbiano convenuto espressamente che il conto titoli è tenuto in un
+altro Stato. Se lo Stato contraente è uno Stato a più unità territoriali, può fare tale
+dichiarazione per una qualsiasi delle sue unità territoriali.
+4 Se le parti dell’accordo sul conto, diverso dall’accordo cui al paragrafo 3, hanno
+
+convenuto che il conto titoli è tenuto in un determinato Stato, o in un’unità territoriale di uno Stato a più unità, la legge in vigore in tale Stato o in tale unità territoriale
+è la legge applicabile a tutte le questioni indicate dall’articolo 2 paragrafo 1 purché
+l’intermediario di pertinenza avesse, al momento della conclusione dell’accordo, un
+ufficio in tale Stato che soddisfaceva la condizione prevista nel secondo periodo
+dell’articolo 4 paragrafo 1. Tale accordo può essere espresso o risultare implicitamente dalle disposizioni del contratto nel suo insieme o dalle circostanze del caso.
+
+69
+
+291
+
+Diritto internazionale privato
+
+Capo V: Clausole finali
+Art. 17
+
+Firma, ratifica, accettazione, approvazione o adesione
+
+1 La presente convenzione è aperta alla firma di tutti gli Stati.
+2 La presente convenzione sarà ratificata, accettata o approvata dagli Stati firmatari.
+3 Uno Stato che non abbia firmato la presente convenzione può aderirvi in qualunque momento.
+4 Gli strumenti di ratifica, accettazione, approvazione o adesione saranno depositati
+
+presso il Ministero degli Affari esteri del Regno dei Paesi Bassi, depositario della
+presente convenzione.
+Art. 18
+
+Organizzazioni regionali di integrazione economica
+
+1 Un’organizzazione regionale d’integrazione economica costituita da Stati sovrani e
+
+avente competenza su talune materie disciplinate dalla presente convenzione può
+anch’essa firmare, accettare e approvare la presente convenzione o aderirvi. In tal
+caso l’organizzazione regionale di integrazione economica avrà gli stessi diritti e
+obblighi di uno Stato contraente nella misura in cui tale organizzazione ha competenza su materie disciplinate dalla presente convenzione. Quando il numero di Stati
+contraenti è rilevante nella presente convenzione, l’organizzazione regionale di
+integrazione economica non è computata come Stato contraente in aggiunta ai suoi
+Stati membri che siano Stati contraenti.
+2 Al
+
+momento della firma, dell’accettazione, dell’approvazione o dell’adesione,
+l’organizzazione regionale di integrazione economica notifica per iscritto al depositario le materie disciplinate dalla presente convenzione per le quali i suoi Stati
+membri le hanno delegato la loro competenza. L’organizzazione regionale di integrazione economica notifica per iscritto senza indugio al depositario qualunque
+modifica intervenuta nella delega di competenza precisata nella notifica fatta in virtù
+del presente paragrafo, nonché qualunque nuova delega di competenza.
+
+3 Ogni riferimento a «Stato contraente» o «Stati contraenti» nella presente conven-
+
+zione si applica altresì ad un’organizzazione regionale di integrazione economica
+quando il contesto lo richieda.
+Art. 19
+
+Entrata in vigore
+
+1 La presente convenzione entra in vigore il primo giorno del quarto mese succes-
+
+sivo al deposito del terzo strumento di ratifica, di accettazione, di approvazione o di
+adesione di cui all’articolo 17.
+2 Successivamente la presente convenzione entra in vigore:
+
+a)
+
+70
+
+per ciascuno Stato o organizzazione regionale di integrazione economica ai
+sensi dell’articolo 18 che ratifica, accetta, approva o aderisce successivamente, il primo giorno del quarto mese successivo al deposito del suo strumento di ratifica, di accettazione, di approvazione o di adesione;
+
+291
+
+LF
+
+b)
+
+Art. 20
+
+per le unità territoriali alle quali la presente convenzione è stata estesa conformemente all’articolo 20 paragrafo 1, il primo giorno del quarto mese successivo alla notifica della dichiarazione di cui al predetto articolo.
+Stati a più unità
+
+1 Uno Stato a più unità può, al momento della firma, della ratifica, dell’accettazione,
+
+dell’approvazione o dell’adesione fare una dichiarazione secondo la quale la presente convenzione si applica a tutte le sue unità territoriali o unicamente ad una o alcune
+di loro.
+2 Le predette dichiarazioni indicano espressamente le unità territoriali alle quali la
+presente convenzione si applica.
+3 Se uno Stato non fa alcuna dichiarazione a norma del paragrafo 1, la presente
+
+convenzione si applicherà a tutte le unità territoriali di tale Stato.
+Art. 21
+
+Riserve
+
+Alla presente convenzione non è ammessa alcuna riserva.
+Art. 22
+
+Dichiarazioni
+
+Ai fini dell’articolo 1 paragrafo 5, dell’articolo 12 paragrafi 3 e 4, dell’articolo 16
+paragrafi 2 e 3 e dell’articolo 20:
+a)
+
+ogni dichiarazione sarà notificata per iscritto al depositario;
+
+b)
+
+ogni Stato contraente può modificare in qualsiasi momento una dichiarazione facendo una nuova dichiarazione;
+
+c)
+
+ogni Stato contraente può ritirare in qualsiasi momento una dichiarazione;
+
+d)
+
+ogni dichiarazione fatta al momento della firma, della ratifica, dell’accettazione, dell’approvazione o dell’adesione ha efficacia simultaneamente
+all’entrata in vigore della presente convenzione per lo Stato in questione;
+ogni dichiarazione effettuata in un momento successivo e ogni nuova dichiarazione ha efficacia il primo giorno del quarto mese successivo alla notifica
+fatta dal depositario conformemente all’articolo 24;
+
+e)
+
+il ritiro di una dichiarazione ha efficacia il primo giorno del settimo mese
+successivo alla notifica fatta dal depositario conformemente all’articolo 24.
+
+Art. 23
+
+Denuncia
+
+1 Ogni Stato contraente può denunciare la presente convenzione mediante una noti-
+
+fica scritta al depositario. La denuncia può limitarsi a alcune unità territoriali di uno
+Stato a più unità alle quali si applica la convenzione.
+
+71
+
+291
+
+Diritto internazionale privato
+
+2 La denuncia ha efficacia il primo giorno del tredicesimo mese successivo alla data
+
+di ricezione della notifica da parte del depositario. Quando nella notifica è indicato
+un periodo più lungo per l’entrata in vigore della denuncia, quest’ultima ha efficacia
+alla scadenza del predetto periodo a decorrere dalla data di ricezione della notifica
+da parte del depositario.
+Art. 24
+
+Notifiche da parte del depositario
+
+Il depositario notifica ai membri della conferenza dell’Aia di diritto internazionale
+privato nonché agli altri Stati e alle organizzazioni regionali di integrazione economica che hanno firmato, ratificato, accettato, approvato o aderito conformemente
+agli articoli 17 e 18 le seguenti informazioni:
+a)
+
+le firme e le ratifiche, le accettazioni, le approvazioni e le adesioni previste
+agli articoli 17 e 18;
+
+b)
+
+la data di entrata in vigore della presente convenzione conformemente
+all’articolo 19;
+
+c)
+
+le dichiarazioni e i ritiri di dichiarazioni previsti dall’articolo 22;
+
+d)
+
+le notifiche previste dall’articolo 18 paragrafo 2;
+
+e)
+
+le denunce previste dall’articolo 23.
+
+In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente convenzione.
+Fatto all’Aia, il 5 luglio 2006, in francese e in inglese, entrambi i testi facenti
+ugualmente fede, in un solo esemplare che sarà depositato negli archivi del governo
+del Regno dei Paesi Bassi e di cui verrà inviata una copia certificata conforme, per
+via diplomatica, a ciascuno degli Stati membri della conferenza dell’Aia di diritto
+internazionale privato alla data della sua diciannovesima sessione e a ciascuno Stato
+che ha partecipato a tale sessione.
+
+72
