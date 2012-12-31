@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)"
 short: "LCD"
 lang: "fr"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20120701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contre la concurrence déloyale
 241
 
 (LCD)
-du 19 décembre 1986 (Etat le 1er juillet 2012)
+du 19 décembre 1986 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, 96, 97, al. 1 et 2, et 122, al. 1, de la Constitution1,2
@@ -235,7 +235,7 @@ incite un client à rompre un contrat en vue d’en conclure un autre avec lui;
 
 b.
 
-...17
+…17
 
 Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012
 (RO 2011 4909; FF 2009 5539).
@@ -248,8 +248,8 @@ Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril
 Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012
 (RO 2011 4909; FF 2009 5539).
 Abrogée l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la
-conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite conv.,
-avec effet au 1er juillet 2006 (RO 2006 2371; FF 2004 6549).
+Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., avec effet au
+1er juil. 2006 (RO 2006 2371; FF 2004 6549).
 
 241
 
@@ -313,8 +313,8 @@ l’exploite comme tel.
 Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la
 consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
 Introduit par l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de
-la conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite conv.,
-en vigueur depuis le 1er juillet 2006 (RO 2006 2371; FF 2004 6549).
+la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., en vigueur
+depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
 
 5
 
@@ -382,12 +382,12 @@ selon les dispositions sur la gestion d’affaires.
 
 6
 
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er juillet 2012 (RO 2011 4909; FF 2009 5539).
-Nouvelle teneur selon le ch. II 15 de l’annexe 1 au code de procédure civile du
-19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-Nouvelle teneur selon le ch. II 15 de l’annexe 1 au code de procédure civile du
-19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er juil. 2012
+(RO 2011 4909; FF 2009 5539).
+Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur
+depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+Nouvelle teneur selon le ch. II 15 de l’annexe 1 CPC du 19 déc. 2008, en vigueur depuis
+le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 RS 220
 
 241
@@ -456,11 +456,11 @@ al. 1 et 2, peuvent également être intentées contre l’employeur.
 28
 29
 
-Nouvelle teneur selon le ch. II 15 de l’annexe 1 au code de procédure civile du
-19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-Introduite par le ch. I de la LF du 20 mars 1992 (RO 1992 1514; FF 1992 I 339). Abrogée
-par le ch. I de la LF du 17 juin 2011, avec effet au 1er avril 2012 (RO 2011 4909;
-FF 2009 5539).
+Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur
+depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+Introduite par le ch. I de la LF du 20 mars 1992 (RO 1992 1514; FF 1992 I 339).
+Abrogée par le ch. I de la LF du 17 juin 2011, avec effet au 1er avril 2012
+(RO 2011 4909; FF 2009 5539).
 Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012
 (RO 2011 4909; FF 2009 5539).
 Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012
@@ -475,42 +475,45 @@ Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 
 
 Concurrence déloyale
 
-...30
-Art. 12 et 1331
-Art. 13a32
+Art. 12 et 1330
+Art. 13a31
 
 Renversement du fardeau de la preuve
 
 1 Le juge peut exiger que l’annonceur apporte des preuves concernant l’exactitude
 
 matérielle des données de fait contenues dans la publicité si, compte tenu des intérêts légitimes de l’annonceur et de toute autre partie à la procédure, une telle exigence paraît appropriée en l’espèce.
-2 ...33
+2 ...32
 
-Art. 14 et 1534
+Art. 14 et 1533
 
 Chapitre 3
 
-Dispositions de droit administratif35
+Dispositions de droit administratif34
 
 Art. 16
 
 Obligation d’indiquer les prix
 
-1 Sauf exceptions prévues par le Conseil fédéral, le prix à payer effectivement pour
+1 Sauf exception prévue par le Conseil fédéral, le prix à payer effectivement pour les
 
-les marchandises offertes au consommateur doit être indiqué. Des exceptions sont
+marchandises offertes au consommateur doit être indiqué.35 Des exceptions sont
 notamment admissibles pour des raisons techniques ou de sécurité. La même obligation s’applique aux prestations de services désignées par le Conseil fédéral.
 2 Le Conseil fédéral règle l’indication des prix et des pourboires.
-3 En outre, les dispositions de l’art. 11 de la loi fédérale du 9 juin 1977 sur la métro-
+3 ...36
 
-logie36 s’appliquent aux biens et services mesurables.
-Art. 17
+Art. 16a37
 
-Indication des prix dans la publicité
+Indication du prix unitaire pour les marchandises et les services
+mesurables
 
-Lorsque des prix ou des réductions de prix sont mentionnés dans la publicité, leur
-indication doit être conforme aux règles édictées par le Conseil fédéral.
+1 La quantité et le prix doivent être indiqués pour les marchandises et les services
 
+mesurables offerts au consommateur, ainsi que le prix unitaire afin de permettre la
+comparaison.
+2 Le Conseil fédéral peut édicter des prescriptions qui, si elles sont appliquées,
+
+dispensent d’indiquer le prix unitaire.
 30
 31
 32
@@ -518,27 +521,37 @@ indication doit être conforme aux règles édictées par le Conseil fédéral.
 34
 35
 36
+37
 
 8
 
-Abrogé par le ch. II 15 de l’annexe 1 au code de procédure civile du 19 déc. 2008,
-avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-Abrogés par le ch. II 15 de l’annexe 1 au code de procédure civile du 19 déc. 2008,
-avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+Abrogés par le ch. II 15 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au
+1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er avril 1994
 (RO 1994 375; FF 1993 I 757).
-Abrogé par le ch. II 15 de l’annexe 1 au code de procédure civile du 19 déc. 2008,
-avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-Abrogés par le ch. II 15 de l’annexe 1 au code de procédure civile du 19 déc. 2008,
-avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+Abrogé par le ch. II 15 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au
+1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+Abrogés par le ch. II 15 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au
+1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
 1er avril 2012 (RO 2011 4909; FF 2009 5539).
-RS 941.20
+Nouvelle teneur selon l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur
+depuis le 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
+Abrogé par l’art. 26 de la LF du 17 juin 2011 sur la métrologie, avec effet au
+1er janv. 2013 (RO 2012 6235; FF 2010 7305).
+Introduit par l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur depuis le
+1er janv. 2013 (RO 2012 6235; FF 2010 7305).
 
 241
 
 LF
 
+Art. 17
+
+Indication des prix dans la publicité
+
+Lorsque des prix ou des réductions de prix sont mentionnés dans la publicité, leur
+indication doit être conforme aux règles édictées par le Conseil fédéral.
 Art. 18
 
 Indication de prix fallacieuse
@@ -585,10 +598,10 @@ les organisations d’importance nationale ou régionale qui se consacrent statu
 3 L’obligation de renseigner est levée si les déclarations peuvent être refusées en
 
 vertu de l’art. 42 de la loi fédérale de procédure civile fédérale du 4 décembre
-194737.
-4 Les dispositions du code de procédure pénale du 5 octobre 200738 ainsi que les
+194738.
+4 Les dispositions du code de procédure pénale du 5 octobre 200739 ainsi que les
 
-dispositions cantonales sur la procédure administrative sont réservées.39
+dispositions cantonales sur la procédure administrative sont réservées.40
 Art. 20
 
 Exécution
@@ -596,14 +609,14 @@ Exécution
 1 L’exécution incombe aux cantons, la haute surveillance à la Confédération.
 2 Le Conseil fédéral édicte les dispositions d’exécution.
 
-37
 38
 39
+40
 
 RS 273
 RS 312.0
-Nouvelle teneur selon le ch. II 7 de l’annexe 1 au code de procédure pénale
-du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+Nouvelle teneur selon le ch. II 7 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
+le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
 9
 
@@ -612,8 +625,8 @@ du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057)
 Concurrence déloyale
 
 Chapitre 3a
-Collaboration avec les autorités de surveillance étrangères40
-Art. 2141
+Collaboration avec les autorités de surveillance étrangères41
+Art. 2142
 
 Collaboration
 
@@ -633,7 +646,7 @@ l’autorité étrangère, l’organisation internationale ou l’organisme inte
 2 Le Conseil fédéral peut conclure des traités internationaux de collaboration avec
 
 les autorités de surveillance étrangères afin de lutter contre les pratiques commerciales déloyales.
-Art. 2242
+Art. 2243
 
 Communication de données
 
@@ -660,20 +673,20 @@ la fermeture de cases postales.
 
 2 Elles peuvent communiquer les données si les destinataires garantissent qu’ils
 
-accordent la réciprocité et ne traiteront les données que pour lutter contre les pratiques commerciales déloyales. L’art. 6 de la loi fédérale du 19 juin 1992 sur la protection des données43 est réservé.
+accordent la réciprocité et ne traiteront les données que pour lutter contre les pratiques commerciales déloyales. L’art. 6 de la loi fédérale du 19 juin 1992 sur la protection des données44 est réservé.
 3 Lorsque le destinataire des données est une organisation ou un organisme interna-
 
 tional, les données peuvent lui être communiquées même s’il n’accorde pas la réciprocité.
 
-40
 41
 42
 43
+44
 
 10
 
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril
-2012 (RO 2011 4909; FF 2009 5539).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er avril 2012 (RO 2011 4909; FF 2009 5539).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
 1er avril 2012 (RO 2011 4909; FF 2009 5539).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
@@ -688,18 +701,18 @@ Chapitre 4
 
 Dispositions pénales
 
-Art. 2344
+Art. 2345
 
 Concurrence déloyale
 
 1 Quiconque, intentionnellement, se rend coupable de concurrence déloyale au sens
 
 des art. 3, 4, 4a, 5 ou 6 est, sur plainte, puni d’une peine privative de liberté de trois
-ans au plus ou d’une peine pécuniaire.45
+ans au plus ou d’une peine pécuniaire.46
 2 Peut porter plainte celui qui a qualité pour intenter une action civile selon les art. 9
 
 et 10.
-3 Dans la procédure, la Confédération a les mêmes droits qu’une partie plaignante.46
+3 Dans la procédure, la Confédération a les mêmes droits qu’une partie plaignante.47
 
 Art. 24
 
@@ -707,10 +720,7 @@ Violation de l’obligation d’indiquer les prix au consommateur
 
 1 Quiconque, intentionnellement:
 
-a.
-
-viole l’obligation d’indiquer les prix (art. 16);
-
+a.48 viole l’obligation d’indiquer les prix (art. 16) et le prix unitaire (art. 16a);
 b.
 
 contrevient aux prescriptions sur l’indication des prix dans la publicité
@@ -725,41 +735,37 @@ d.
 ne satisfait pas à l’obligation de renseigner en vue de l’établissement des
 faits (art. 19);
 
-e.
-
-contrevient aux dispositions d’exécution édictées par le Conseil fédéral au
-sujet de l’indication des prix (art. 16 et 20),
-
-est puni de l’amende jusqu’à 20 000 francs.47
+e.49 contrevient aux dispositions d’exécution du Conseil fédéral relatives à
+l’indication du prix et à l’indication du prix unitaire (art. 16, 16a et 20);
+est puni de l’amende jusqu’à 20 000 francs.50
 2 Si l’auteur a agi par négligence, la peine sera l’amende.
 
-Art. 2548
-Art. 26
-
-Infractions commises dans une entreprise
-
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif49
-s’appliquent aux infractions commises dans une entreprise, par un mandataire, etc.
-
-44
+Art. 2551
 
 45
+
 46
 47
 48
 49
+50
+51
 
 Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en
-oeuvre de la conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite
-conv., en vigueur depuis le 1er juillet 2006 (RO 2006 2371; FF 2004 6549).
-Nouvelle teneur selon l'art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002,
-en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+œuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., en
+vigueur depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
+Nouvelle teneur selon l’art. 333 du CP, dans la teneur de la LF du 13 déc. 2002, en
+vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012
 (RO 2011 4909; FF 2009 5539).
-Nouvelle teneur selon l'art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002,
+Nouvelle teneur selon l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur
+depuis le 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
+Nouvelle teneur selon l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur
+depuis le 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
+Nouvelle teneur selon l’art. 333 du CP, dans la teneur de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-Abrogé par le ch. I de la LF du 24 mars 1995 (RO 1995 4086; FF 1994 III 449).
-RS 313.0
+Abrogé par le ch. I de la LF du 24 mars 1995, avec effet au 1er nov. 1995 (RO 1995 4086;
+FF 1994 III 449).
 
 11
 
@@ -767,6 +773,12 @@ RS 313.0
 
 Concurrence déloyale
 
+Art. 26
+
+Infractions commises dans une entreprise
+
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif52
+s’appliquent aux infractions commises dans une entreprise, par un mandataire, etc.
 Art. 27
 
 Poursuite pénale
@@ -775,7 +787,8 @@ Poursuite pénale
 2 Les autorités cantonales communiquent en expédition intégrale, immédiatement et
 
 sans frais, les jugements, les prononcés administratifs et les ordonnances de non-lieu
-au Ministère public de la Confédération et au Département fédéral de l’économie.50
+au Ministère public de la Confédération et au Département fédéral de l’économie, de
+la formation et de la recherche53.54
 
 Chapitre 5
 
@@ -785,7 +798,7 @@ Art. 28
 
 Abrogation du droit fédéral
 
-La loi fédérale du 30 septembre 194351 sur la concurrence déloyale est abrogée.
+La loi fédérale du 30 septembre 194355 sur la concurrence déloyale est abrogée.
 Art. 29
 
 Référendum et entrée en vigueur
@@ -793,14 +806,19 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er mars 198852
+Date de l’entrée en vigueur: 1er mars 198856
 
-50
-51
 52
+53
+54
+55
+56
 
 12
 
+RS 313.0
+Nouvelle expression selon le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des
+départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
 1er avril 2012 (RO 2011 4909; FF 2009 5539).
 [RS 2 945; RO 1962 1082 art. 2, 1970 308, 1978 2057]
