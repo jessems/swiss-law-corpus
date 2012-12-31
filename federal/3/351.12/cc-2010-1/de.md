@@ -4,8 +4,8 @@ sr: "351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/1"
 title: "Verordnung vom 16. Dezember 2009 über das Personen-, Akten- und Geschäftsverwaltungssystem PAGIRUS des Bundesamtes für Justiz (PAGIRUS-Verordnung)"
 lang: "de"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/1/20100201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-1-20100201-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/1/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-1-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Bundesamtes für Justiz
 351.12
 
 (PAGIRUS-Verordnung)
-vom 16. Dezember 2009 (Stand am 1. Februar 2010)
+vom 16. Dezember 2009 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 57h des Regierungs- und Verwaltungsorganisationsgesetzes
@@ -261,7 +261,11 @@ Hauptabteilung Dienste: Fachbereich RIPOL Personenfahndung;
 e.
 
 Abteilung Stab: Sektion Rechtsdienst/Datenschutz und Sektion Meldestelle
-für Geldwäscherei MROS.
+für Geldwäscherei MROS;
+
+f.3
+
+Zeugenschutzstelle des Bundes.
 
 2 Sofern
 
@@ -289,6 +293,8 @@ Dossiers erforderlich sind.
 die Abteilung Einsatzzentrale der Hauptabteilung internationale Polizeikooperation
 dann, wenn sie Aufgaben des BJ im Sinne von Artikel 11a Absatz 3 IRSG wahrnimmt, mittels Abrufverfahren auch Zugriff auf die Daten:
 
+3
+
 4
 
 a.
@@ -302,6 +308,9 @@ b.
 des Anwendungsbereichs Amtshilfe gemäss Artikel 3 Buchstabe c, die für
 die Lokalisierung der Dossiers erforderlich sind.
 
+Eingefügt durch Anhang Ziff. 5 der V vom 7. Nov. 2012 über den ausserprozessualen
+Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
+
 PAGIRUS-Verordnung
 
 Art. 8
@@ -310,7 +319,7 @@ Art. 8
 
 Zugriffe des Nachrichtendienstes des Bundes
 
-1 Die für den Vollzug des Bundesgesetzes vom 21. März 19973 über Massnahmen
+1 Die für den Vollzug des Bundesgesetzes vom 21. März 19974 über Massnahmen
 
 zur Wahrung der inneren Sicherheit zuständigen Einheiten des Nachrichtendienstes
 des Bundes haben mittels Abrufverfahren Zugriff auf die Personalien derjenigen
@@ -355,7 +364,7 @@ Bearbeitungsrechte der Dienststellen des BJ
 und Mitarbeiter des Direktionsbereichs Internationale Rechtshilfe die für die Anwendungsbereiche gemäss Artikel 3 Buchstaben a‒c erfassten Daten direkt im
 System bearbeiten; ausgenommen davon sind die Gebiete der internationalen Alimentensachen, der internationalen Kindsentführungen, der internationalen Adoptionen und des internationalen Minderjährigenschutzes.
 
-3
+4
 
 SR 120
 
@@ -425,12 +434,12 @@ Informatiksicherheit
 
 a.
 
-der Verordnung vom 14. Juni 19934 zum Bundesgesetz über den Datenschutz;
+der Verordnung vom 14. Juni 19935 zum Bundesgesetz über den Datenschutz;
 
 b.
 
 dem Abschnitt über die Informatiksicherheit in der Verordnung vom
-26. September 20035 über die Informatik und Telekommunikation in der
+26. September 20036 über die Informatik und Telekommunikation in der
 Bundesverwaltung;
 
 c.
@@ -471,19 +480,22 @@ Statistik
 
 1 Die Verwendung von im PAGIRUS erfassten Personendaten für statistische Zwe-
 
-cke richtet sich nach Artikel 22 des Bundesgesetzes vom 19. Juni 19926 über den
+cke richtet sich nach Artikel 22 des Bundesgesetzes vom 19. Juni 19927 über den
 Datenschutz.
 2 Die für statistische Zwecke verwendeten und veröffentlichten Daten müssen so
 
 aufbereitet werden, dass jegliche Rückschlüsse auf konkrete Personen vermieden
 werden.
 
-4
 5
 6
 
+7
+
 SR 235.11
-SR 172.010.58
+[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491.
+AS 2011 6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom
+9. Dez. 2011 (SR 172.010.58).
 SR 235.1
 
 7
