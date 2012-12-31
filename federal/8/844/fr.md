@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176"
 title: "Loi fédérale du 20 mars 1970 concernant l'amélioration du logement dans les régions de montagne"
 short: "LALM"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/172_176_176/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-172_176_176-20070101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/172_176_176/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-172_176_176-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dans les régions de montagne
 
 844
 
-du 20 mars 1970 (Etat le 13 juin 2006)
+du 20 mars 1970 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34sexies, al. 2, let. b, de la constitution1,2
@@ -53,19 +53,19 @@ loi.5
 
 RO 1971 176
 1
-[RS 1 3; RO 1972 1509]. A la disposition mentionnée correspond actuellement l’art. 108
-de la Constitution du 18 avril 1999 (RS 101).
+[RS 1 3; RO 1972 1509]. A la disp. mentionnée correspond actuellement l’art. 108 de la
+Cst. du 18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 15 mai 2001
-(RO 2001 1406 1407; FF 2000 4589).
+(RO 2001 1406; FF 2000 4589).
 3
 FF 1969 I 1118
 4
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991
-(RO 1991 202 204; FF 1989 III 405).
+(RO 1991 202; FF 1989 III 405).
 5
 Nouvelle teneur selon le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981
-(RO 1981 96 98; FF 1980 II 225).
+(RO 1981 96; FF 1980 II 225).
 
 1
 
@@ -114,9 +114,9 @@ plus judicieuse que la construction nouvelle ou complémentaire.
 2 Ne bénéficient pas d’aides financières:
 
 6
-
 7
 8
+9
 
 2
 
@@ -130,21 +130,23 @@ l’amélioration de logements bénéficiant déjà d’une aide financière sel
 faveur des améliorations foncières et des bâtiments ruraux,
 dans la mesure où cette aide est accordée; sont exceptés les
 crédits d’investissements accordés selon la loi fédérale du
+23 mars 1962 sur les crédits d’investissements dans l’agriculture et l’aide aux exploitations paysannes9;
 
 Nouveaux termes selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991
-(RO 1991 202 204; FF 1989 III 405). Il a été tenu compte de cette modification dans tout
-le présent texte.
+(RO 1991 202; FF 1989 III 405). Il a été tenu compte de cette mod. dans tout le texte.
 Introduite par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991
-(RO 1991 202 204; FF 1989 III 405).
+(RO 1991 202; FF 1989 III 405).
 Introduite par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991
-(RO 1991 202 204; FF 1989 III 405).
+(RO 1991 202; FF 1989 III 405).
+[RO 1962 1315, 1967 812, 1972 2749, 1977 2249 ch. I 961, 1991 362 ch. II 52 857
+appendice ch. 27, 1992 288 annexe ch. 47 2104. RO 1998 3033 annexe let. f].
+Voir actuellement la loi du 29 avril 1998 sur l’agriculture (RS 910.1).
 
-Amélioration du logement dans les régions de montagne – LF
+Amélioration du logement dans les régions de montagne. LF
+
+c.
 
 844
-
-23 mars 1962 sur les crédits d’investissements dans l’agriculture et l’aide aux exploitations paysannes9;
-c.
 
 les nouvelles constructions où la surface habitable par logement n’est pas suffisante ou dans lesquelles l’aménagement
 n’atteint pas un certain degré;
@@ -184,9 +186,12 @@ fédérale
 particuliers, ces pourcentages peuvent être réduits.14
 2 Sont pris en considération les frais globaux de construction y com-
 
-pris les taxes; en revanche, les intérêts, les frais d’acquisition du terrain et les indemnités qui seraient dues à des tiers sont exclus. Les tra-
+pris les taxes; en revanche, les intérêts, les frais d’acquisition du terrain et les indemnités qui seraient dues à des tiers sont exclus. Les travaux exécutés par le maître de l’ouvrage et ses fournitures sont
+comptés d’après les tarifs locaux.
+3 L’octroi de l’aide financière peut être subordonné à la preuve que le
 
-9
+financement des frais non couverts par cette aide est assuré, compte
+tenu des propres prestations du maître de l’ouvrage.
 
 10
 11
@@ -194,19 +199,16 @@ pris les taxes; en revanche, les intérêts, les frais d’acquisition du terrai
 13
 14
 
-[RO 1962 1315, 1967 812, 1972 2749, 1977 2249 ch. I 961, 1991 362 ch. II 52 857
-appendice ch. 27, 1992 288 annexe ch. 47 2104. RO 1998 3033 annexe let. f].
-Voir actuellement la loi du 29 avril 1998 sur l’agriculture (RS 910.1).
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991
-(RO 1991 202 204; FF 1989 III 405).
+(RO 1991 202; FF 1989 III 405).
 Introduite par le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981
-(RO 1981 96 98; FF 1980 II 225).
+(RO 1981 96; FF 1980 II 225).
 Introduit par le ch. 23 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur
-depuis le 1er avril 1991 (RS 616.1).
+depuis le 1er avril 1991 (RO 1991 857; FF 1987 I 369).
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991
-(RO 1991 202 204; FF 1989 III 405).
+(RO 1991 202; FF 1989 III 405).
 Nouvelle teneur selon le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981
-(RO 1981 96 98; FF 1980 II 225).
+(RO 1981 96; FF 1980 II 225).
 
 3
 
@@ -214,11 +216,6 @@ Nouvelle teneur selon le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15
 
 Habitat
 
-vaux exécutés par le maître de l’ouvrage et ses fournitures sont comptés d’après les tarifs locaux.
-3 L’octroi de l’aide financière peut être subordonné à la preuve que le
-
-financement des frais non couverts par cette aide est assuré, compte
-tenu des propres prestations du maître de l’ouvrage.
 Art. 615
 Aide financière
 majorée
@@ -262,6 +259,7 @@ de tiers
 15
 16
 17
+18
 
 4
 
@@ -271,20 +269,22 @@ mêmes les maîtres de l’ouvrage, les prestations d’autres cantons, de
 collectivités de droit public, d’employeurs, de fondation ou d’institutions d’utilité publique peuvent être imputées sur le montant de la
 contribution cantonale prévue à l’art. 7; elles ne peuvent toutefois
 remplacer la contribution du canton que jusqu’à concurrence de quatre
+cinquièmes. Le canton répond envers la Confédération et le maître de
+l’ouvrage de l’apport des prestations de tiers devant être imputées.18
 
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991
-(RO 1991 202 204; FF 1989 III 405).
+(RO 1991 202; FF 1989 III 405).
 Nouvelle teneur selon le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981
-(RO 1981 96 98; FF 1980 II 225).
+(RO 1981 96; FF 1980 II 225).
 Nouvelle teneur selon le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981
-(RO 1981 96 98; FF 1980 II 225).
+(RO 1981 96; FF 1980 II 225).
+Nouvelle teneur selon le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981
+(RO 1981 96; FF 1980 II 225).
 
-Amélioration du logement dans les régions de montagne – LF
+Amélioration du logement dans les régions de montagne. LF
 
 844
 
-cinquièmes. Le canton répond envers la Confédération et le maître de
-l’ouvrage de l’apport des prestations de tiers devant être imputées.18
 2 Les prestations de tiers, au sens de l’al. 1, ne seront imputées sur le
 
 montant de la prestation cantonale que si le tiers permet en tout temps
@@ -325,16 +325,11 @@ d’une nouvelle construction.
 Art. 12
 Transfert
 
-18
-
 L’aide financière promise ou déjà allouée en vertu de la présente loi ne
 peut être reportée sur d’autres logements. Toutefois, l’aide financière
 promise ou allouée en faveur de logements détruits par le feu ou par
 des éléments naturels peut être reportée sur de nouvelles constructions
 destinées à remplacer ces logements, pourvu que les conditions auxquelles est subordonnée l’aide financière soient encore remplies.
-
-Nouvelle teneur selon le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981
-(RO 1981 96 98; FF 1980 II 225).
 
 5
 
@@ -379,10 +374,6 @@ produit une déclaration écrite de l’autorité cantonale et fédérale compé
 par une hypothèque ou s’il crée à cet effet une hypothèque légale au
 sens de l’art. 836 du code civil suisse21, cette garantie doit s’étendre au
 remboursement auquel la Confédération a droit.
-6 L’autorité fédérale compétente statue sur les contestations relatives à
-
-la restitution de subventions fédérales. Est réservée l’action de droit
-administratif prévue à l’art. 116, let. a, de la loi fédérale d’organisation
 
 19
 20
@@ -391,15 +382,19 @@ administratif prévue à l’art. 116, let. a, de la loi fédérale d’organisa
 6
 
 Nouvelle teneur selon le ch. I de la LF du 9 mars 1978, en vigueur depuis le 1er fév. 1979
-(RO 1979 149 151; FF 1977 III 73).
+(RO 1979 149; FF 1977 III 73).
 Nouvelle teneur selon le ch. I de la LF du 9 mars 1978, en vigueur depuis le 1er fév. 1979
-(RO 1979 149 151; FF 1977 III 73).
+(RO 1979 149; FF 1977 III 73).
 RS 210
 
-Amélioration du logement dans les régions de montagne – LF
+Amélioration du logement dans les régions de montagne. LF
 
 844
 
+6 L’autorité fédérale compétente statue sur les contestations relatives à
+
+la restitution de subventions fédérales. Est réservée l’action de droit
+administratif prévue à l’art. 116, let. a, de la loi fédérale d’organisation
 judiciaire, du 16 décembre 194322 pour les contestations opposant la
 Confédération et des cantons.23
 Art. 14
@@ -431,10 +426,6 @@ l’ouvrage.
 
 laquelle le maître de l’ouvrage peut prétendre selon l’état d’avancement des travaux et qui n’a pas encore été payée. Cette part est fixée
 définitivement par l’autorité cantonale.
-3 Le droit de gage prend naissance au moment où la subvention est
-
-promise; il s’éteint lorsqu’elle est payée au maître de l’ouvrage, à son
-représentant ou à un cessionnaire.
 22
 
 23
@@ -451,12 +442,12 @@ ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch.
 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
-ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la loi du 17 juin 2005 sur le
-Tribunal fédéral (RS 173.110).
+ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la loi du 17 juin 2005 sur le TF
+(RS 173.110).
 Introduit par le ch. I de la LF du 9 mars 1978 (RO 1979 149; FF 1977 III 73). Nouvelle
 teneur selon le ch. 23 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
-peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
-en vigueur depuis le 1er janv. 1994 (RS 173.51).
+peuvent être déférées au TF ou au Tribunal fédéral des assurances, en vigueur depuis le
+1er janv. 1994 (RO 1993 901).
 
 7
 
@@ -464,6 +455,10 @@ en vigueur depuis le 1er janv. 1994 (RS 173.51).
 
 Habitat
 
+3 Le droit de gage prend naissance au moment où la subvention est
+
+promise; il s’éteint lorsqu’elle est payée au maître de l’ouvrage, à son
+représentant ou à un cessionnaire.
 4 Lorsque le maître de l’ouvrage a cédé à titre de garantie sur des
 
 avances de droit à des subventions en espèces né de la promesse d’une
@@ -502,22 +497,20 @@ produites, la promesse ou le versement de l’aide financière peuvent
 artisans, entrepreneurs, fournisseurs, architectes et autres personnes
 ayant participé aux travaux ou à des livraisons de matériaux pourront
 être exclus de toute participation à d’autres travaux ou livraisons bénéficiant de l’aide de la Confédération ou de l’adjudication de commandes.
-3 L’art. 292 du code pénal suisse26 est réservé.
-
 24
 25
-26
 
 8
 
 RS 210
 Nouvelle teneur selon le ch. 42 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-RS 311.0
+1er janv. 1994 (RO 1992 288, 1993 877 art. 2 al. 1; FF 1991 II 461).
 
-Amélioration du logement dans les régions de montagne – LF
+Amélioration du logement dans les régions de montagne. LF
 
 844
+
+3 L’art. 292 du code pénal suisse26 est réservé.
 
 Art. 1827
 Faux
@@ -551,17 +544,20 @@ financière soient observées.
 
 vé.
 
+26
 27
 28
 
 29
 
+RS 311.0
 Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
-en vigueur depuis le 1er avril 1991 (RS 616.1).
+en vigueur depuis le 1er avril 1991 (RO 1991 857; FF 1987 I 369).
 Introduit par le ch. 42 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
-Abrogé par le ch. 118 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-Abrogé par le ch. I de la LF du 10 oct. 1980 (RO 1981 96; FF 1980 II 225).
+Abrogé par le ch. 118 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Abrogé par le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981
+(RO 1981 96; FF 1980 II 225).
 
 9
 
@@ -584,34 +580,39 @@ Exécution
 1 Le Conseil fédéral est chargé de l’exécution et édicte les dispositions
 
 nécessaires à cet effet. Il peut déléguer ses attributions au Département
-fédéral de l’économie et aux services subordonnés à ce département.
+fédéral de l’économie, de la formation et de la recherche (DEFR)32.
 2 Les cantons édictent les prescriptions d’application dans les limites
 
-du droit fédéral. Ils les communiquent au Département fédéral de
-l’économie.32
-3 à 5 33
+du droit fédéral. Ils les communiquent au DEFR.33
+3 à 5 34
 
 Art. 23
 Entrée
 en vigueur
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
-Date de l’entrée en vigueur, 1er janvier 1971.34
+Date de l’entrée en vigueur: 1er janvier 1971.35
 
 30
 31
 32
 
 33
+
 34
+35
 
 10
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 18 avril 2006
-(RO 2006 1259 1260; FF 2005 4973).
+(RO 2006 1259; FF 2005 4973).
 FF 2003 6035
+Nouvelle expression selon le ch. I 25 de l’O du 15 juin 2012 (Réorganisation des
+départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte
+de cette mod. dans tout le texte.
 Nouvelle teneur de la 2e phrase selon le ch. II 417 de la LF du 15 déc. 1989 relative à
 l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le
-1er fév. 1991 (RO 1991 362 369; FF 1988 II 1293).
-Abrogés par le ch. I de la LF du 9 mars 1978 (RO 1979 149; FF 1977 III 73).
-ACF du 13 janv. 1971 (RO 1971 185).
+1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
+Abrogés par le ch. I de la LF du 9 mars 1978, avec effet au 1er fév. 1979 (RO 1979 149;
+FF 1977 III 73).
+ACF du 13 janv. 1971

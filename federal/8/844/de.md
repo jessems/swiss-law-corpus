@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176"
 title: "Bundesgesetz vom 20. März 1970 über die Verbesserung der Wohnverhältnisse in Berggebieten"
 short: "VWBG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/172_176_176/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-172_176_176-20070101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/172_176_176/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-172_176_176-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ in Berggebieten
 
 844
 
-vom 20. März 1970 (Stand am 13. Juni 2006)
+vom 20. März 1970 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34sexies Absatz 2 Buchstabe b der Bundesverfassung1,2
@@ -54,15 +54,15 @@ AS 1971 172
 18. April 1999 (SR 101).
 2
 Fassung gemäss Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 15. Mai 2001
-(AS 2001 1406 1407; BBl 2000 4969).
+(AS 2001 1406; BBl 2000 4969).
 3
 BBl 1969 I 1102
 4
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991
-(AS 1991 202 204; BBl 1989 III 412).
+(AS 1991 202; BBl 1989 III 412).
 5
 Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981
-(AS 1981 96 98; BBl 1980 II 229).
+(AS 1981 96; BBl 1980 II 229).
 
 1
 
@@ -105,8 +105,7 @@ räumlichen Verhältnisse oder Kostengründe eine Erweiterung
 des bestehenden Wohnraumes nicht zulassen;
 f.9
 
-den Erwerb von Gebäuden oder Teilen davon, wenn der
-Erwerb sinnvoller ist als ein Neu- oder ein Ergänzungsbau.
+den Erwerb von Gebäuden oder Teilen davon, wenn der Erwerb sinnvoller ist als ein Neu- oder ein Ergänzungsbau.
 
 2 Finanzhilfen werden nicht gewährt für:10
 
@@ -125,28 +124,25 @@ laufende Unterhalts- und Reparaturarbeiten;
 
 b.
 
-die Verbesserung von Wohnverhältnissen, an die bereits
-gemäss den bundesrechtlichen Vorschriften über die Unterstützung von Bodenverbesserungen und landwirtschaftlichen
-Hochbauten Finanzhilfe gewährt wird, im Ausmass dieser
-Finanzhilfe; ausgenommen sind Investitionskredite gemäss
-Bundesgesetz vom 23. März 196211 über Investitionskredite
-und Betriebshilfe in der Landwirtschaft;
+die Verbesserung von Wohnverhältnissen, an die bereits gemäss den bundesrechtlichen Vorschriften über die Unterstützung von Bodenverbesserungen und landwirtschaftlichen
+Hochbauten Finanzhilfe gewährt wird, im Ausmass dieser Finanzhilfe; ausgenommen sind Investitionskredite gemäss Bundesgesetz vom 23. März 196211 über Investitionskredite und
+Betriebshilfe in der Landwirtschaft;
 
 Ausdruck gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991
-(AS 1991 202 204; BBl 1989 III 412). Diese Änd. ist im ganzen Erlass berücksichtigt.
+(AS 1991 202; BBl 1989 III 412). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991
-(AS 1991 202 204; BBl 1989 III 412).
+(AS 1991 202; BBl 1989 III 412).
 Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991
-(AS 1991 202 204; BBl 1989 III 412).
+(AS 1991 202; BBl 1989 III 412).
 Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991
-(AS 1991 202 204; BBl 1989 III 412).
+(AS 1991 202; BBl 1989 III 412).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991
-(AS 1991 202 204; BBl 1989 III 412).
+(AS 1991 202; BBl 1989 III 412).
 [AS 1962 1273, 1972 2699, 1977 2249 Ziff. I 961, 1991 362 Ziff. II 52 857 Anhang
 Ziff. 27, 1992 288 Anhang Ziff. 47 2104. AS 1998 3033 Anhang Bst. f]. Siehe heute das
 Landwirtschaftsgesetz vom 29 April 1998 (SR 910.1).
 
-Verbesserung in Berggebieten – BG
+Verbesserung in Berggebieten. BG
 
 c.
 
@@ -155,8 +151,7 @@ c.
 Neubauten, bei denen die Wohnfläche je Wohnung oder die
 Ausstattung ein bestimmtes Mass nicht erreicht;
 
-d.12 Vorhaben, bei denen die Eigentümerlasten oder Mietzinse
-unter Berücksichtigung der vorgesehenen Hilfe nicht in einem
+d.12 Vorhaben, bei denen die Eigentümerlasten oder Mietzinse unter Berücksichtigung der vorgesehenen Hilfe nicht in einem
 angemessenen Verhältnis zum Einkommen und Vermögen der
 Bewohner stehen;
 e.
@@ -176,9 +171,8 @@ Art. 415
 Bauliche
 Anforderungen
 
-Der Bund gewährt seine Finanzhilfe nur, wenn die Arbeiten die
-Anforderungen der Raumplanung, des Natur- und Heimatschutzes
-sowie des Umweltschutzes erfüllen.
+Der Bund gewährt seine Finanzhilfe nur, wenn die Arbeiten die Anforderungen der Raumplanung, des Natur- und Heimatschutzes sowie
+des Umweltschutzes erfüllen.
 Art. 5
 
 Bemessung des
@@ -195,29 +189,24 @@ Gebühren, dagegen nicht die Bauzinsen, die Kosten für den Landerwerb und allf�
 selber ausgeführten Arbeiten und Lieferungen werden zu ortsüblichen
 Ansätzen angerechnet.
 
-3 Die
-
-Gewährung der Finanzhilfe kann vom Nachweis abhängig
-gemacht werden, dass die Finanzierung der durch die Finanzhilfe nicht
-gedeckten Kosten unter Berücksichtigung der eigenen Leistungen des
-Bauherrn gesichert ist.
-
 12
 13
 14
+
 15
 16
 
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991
-(AS 1991 202 204; BBl 1989 III 412).
+(AS 1991 202; BBl 1989 III 412).
 Eingefügt durch Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981
-(AS 1981 96 98; BBl 1980 II 229).
+(AS 1981 96; BBl 1980 II 229).
 Eingefügt durch Anhang Ziff. 23 des BG vom 5. Okt. 1990 über Finanzhilfen und
-Abgeltungen (Subventionsgesetz), in Kraft seit 1. April 1991 (SR 616.1).
+Abgeltungen (Subventionsgesetz), in Kraft seit 1. April 1991 (AS 1991 857;
+BBl 1987 I 369).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991
-(AS 1991 202 204; BBl 1989 III 412).
+(AS 1991 202; BBl 1989 III 412).
 Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981
-(AS 1981 96 98; BBl 1980 II 229).
+(AS 1981 96; BBl 1980 II 229).
 
 3
 
@@ -225,7 +214,14 @@ Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981
 
 Wohnverhältnisse
 
+3 Die
+
+Gewährung der Finanzhilfe kann vom Nachweis abhängig
+gemacht werden, dass die Finanzierung der durch die Finanzhilfe nicht
+gedeckten Kosten unter Berücksichtigung der eigenen Leistungen des
+Bauherrn gesichert ist.
 Art. 617
+
 Erhöhte Finanzhilfe
 
 Die Finanzhilfe kann, je nach der Finanzkraft des Kantons, um 5–15
@@ -264,15 +260,6 @@ Anrechnung von
 Leistungen
 Dritter
 
-1 Leistungen der Gemeinden und – sofern sie nicht selber Bauherren
-
-sind – von andern Kantonen sowie von öffentlich-rechtlichen Körperschaften, Arbeitgebern, Stiftungen und gemeinnützigen Organisationen können an die Kantonsleistung nach Artikel 7 angerechnet werden; sie dürfen diese aber höchstens zu vier Fünfteln ersetzen. Der
-Kanton haftet gegenüber dem Bund und dem Bauherrn für die Einbringung der zur Anrechnung bestimmten Leistungen Dritter.20
-2 Leistungen Dritter gemäss Absatz 1 werden auf die Kantonsleistung
-
-nur angerechnet, sofern der Dritte den Kontrollorganen des Bundes
-und des Kantons jederzeit in ihnen gutscheinender Weise zu prüfen
-ermöglicht, ob eine Drittleistung tatsächlich erbracht und nicht nachträglich wieder zurückerstattet worden ist.
 17
 18
 19
@@ -280,19 +267,29 @@ ermöglicht, ob eine Drittleistung tatsächlich erbracht und nicht nachträglich
 
 4
 
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991
-(AS 1991 202 204; BBl 1989 III 412).
-Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981
-(AS 1981 96 98; BBl 1980 II 229).
-Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981
-(AS 1981 96 98; BBl 1980 II 229).
-Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981
-(AS 1981 96 98; BBl 1980 II 229).
+1 Leistungen der Gemeinden und – sofern sie nicht selber Bauherren
 
-Verbesserung in Berggebieten – BG
+sind – von andern Kantonen sowie von öffentlich-rechtlichen Körperschaften, Arbeitgebern, Stiftungen und gemeinnützigen Organisationen können an die Kantonsleistung nach Artikel 7 angerechnet werden; sie dürfen diese aber höchstens zu vier Fünfteln ersetzen. Der
+Kanton haftet gegenüber dem Bund und dem Bauherrn für die Einbringung der zur Anrechnung bestimmten Leistungen Dritter.20
+
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991
+(AS 1991 202; BBl 1989 III 412).
+Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981
+(AS 1981 96; BBl 1980 II 229).
+Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981
+(AS 1981 96; BBl 1980 II 229).
+Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981
+(AS 1981 96; BBl 1980 II 229).
+
+Verbesserung in Berggebieten. BG
 
 844
 
+2 Leistungen Dritter gemäss Absatz 1 werden auf die Kantonsleistung
+
+nur angerechnet, sofern der Dritte den Kontrollorganen des Bundes
+und des Kantons jederzeit in ihnen gutscheinender Weise zu prüfen
+ermöglicht, ob eine Drittleistung tatsächlich erbracht und nicht nachträglich wieder zurückerstattet worden ist.
 Art. 10
 Form der
 kantonalen
@@ -330,6 +327,12 @@ Die Übertragung von auf Grund dieses Gesetzes zugesicherter oder
 bereits geleisteter Finanzhilfe auf andere Objekte ist ausgeschlossen.
 Vorbehalten bleibt die Übertragung zugesicherter oder bereits geleisteter Finanzhilfe für Wohnbauten, die durch Brand- oder Elementarschaden zerstört worden sind, auf Ersatzneubauten, sofern die Voraussetzungen für die Finanzhilfe erfüllt bleiben.
 
+5
+
+844
+
+Wohnverhältnisse
+
 III. Besondere Bestimmungen
 Art. 13
 Zweckerhaltung;
@@ -340,13 +343,6 @@ Rückerstattungspflicht
 aussetzungen oder die daran geknüpften Bedingungen nicht oder
 unvollständig erfüllt, so kann der zugesicherte Beitrag gekürzt oder
 die Zusicherung rückgängig gemacht werden. Bereits bezogene Leistungen sind ganz oder teilweise zurückzuerstatten.
-
-5
-
-844
-
-Wohnverhältnisse
-
 2 Wird ein Objekt, für das Finanzhilfe gewährt wurde, innerhalb von
 
 20 Jahren nach der Auszahlung der Beiträge (bei Akontozahlungen
@@ -382,12 +378,12 @@ auf den Rückerstattungsanspruch des Bundes zu erstrecken.
 6
 
 Fassung gemäss Ziff. I des BG vom 9. März 1978, in Kraft seit 1. Febr. 1979
-(AS 1979 149 151; BBl 1977 III 69).
+(AS 1979 149; BBl 1977 III 69).
 Fassung gemäss Ziff. I des BG vom 9. März 1978, in Kraft seit 1. Febr. 1979
-(AS 1979 149 151; BBl 1977 III 69).
+(AS 1979 149; BBl 1977 III 69).
 SR 210
 
-Verbesserung in Berggebieten – BG
+Verbesserung in Berggebieten. BG
 
 844
 
@@ -447,7 +443,7 @@ AS 2006 1205 Art. 131 Abs. 1]. Siehe heute das Bundesgerichtsgesetz vom 17. Juni
 Eingefügt durch Ziff. I des BG vom 9. März 1978 (AS 1979 149; BBl 1977 III 69).
 Fassung gemäss Anhang Ziff. 23 der V vom 3. Febr. 1993 über Vorinstanzen des
 Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
-(SR 173.51).
+(AS 1993 901).
 
 7
 
@@ -462,8 +458,7 @@ oder Zessionar unter.
 4 Hat der Bauherr den aus der Beitragszusicherung hervorgegangenen
 
 Anspruch auf Barbeiträge als Sicherheit für deren Bevorschussung
-abgetreten, so kann das Pfandrecht auch vom Zessionar geltend
-gemacht werden, soweit aus dem Vorschuss Forderungen aus beitragsberechtigter Arbeit oder Lieferung von Material für die Verbesserung
+abgetreten, so kann das Pfandrecht auch vom Zessionar geltend gemacht werden, soweit aus dem Vorschuss Forderungen aus beitragsberechtigter Arbeit oder Lieferung von Material für die Verbesserung
 oder den Neubau bezahlt worden sind.
 5 Der Anspruch auf Errichtung eines gesetzlichen Grundpfandes im
 
@@ -499,9 +494,9 @@ betreffenden Wohnhaus Beteiligten.
 
 SR 210
 Fassung gemäss Ziff. 42 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
+(AS 1992 288, 1993 877 Art. 2 Abs. 1; BBl 1991 II 465).
 
-Verbesserung in Berggebieten – BG
+Verbesserung in Berggebieten. BG
 
 844
 
@@ -553,10 +548,10 @@ und die Einhaltung der an die Finanzhilfe geknüpften Bedingungen zu
 
 SR 311.0
 Fassung gemäss Anhang Ziff. 23 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit
-1. April 1991 (SR 616.1).
-Eingefügt durch Anhang Ziff. 42 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II
-465). Aufgehoben durch Anhang Ziff. 118 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+1. April 1991 (AS 1991 857; BBl 1987 I 369).
+Eingefügt durch Anhang Ziff. 42 des BG vom 4. Okt. 1991 (AS 1992 288;
+BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 118 des Verwaltungsgerichtsgesetzes
+vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Aufgehoben durch Ziff. I des BG vom 10. Okt. 1980 (AS 1981 96; BBl 1980 II 229).
 
 9
@@ -579,31 +574,37 @@ Vollzug
 
 Art. 22
 führungsbestimmungen; er kann die ihm zustehenden Befugnisse dem
-Eidgenössischen Volkswirtschaftsdepartement und diesem nachgeordneten Stellen übertragen.
+Eidgenössischen Departement für Wirtschaft, Bildung und Forschung
+(WBF)34 und diesem nachgeordneten Stellen übertragen.
 2 Die Kantone erlassen im Rahmen des Bundesrechtes die Ausfüh-
 
-rungsvorschriften für ihren Bereich. Sie bringen sie dem Eidgenössischen Volkswirtschaftsdepartement zur Kenntnis.34
-3–5 ...35
+rungsvorschriften für ihren Bereich. Sie bringen sie dem WBF zur
+Kenntnis.35
+3–5 …36
 
 Art. 23
-Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses
-Gesetzes.
-Datum des Inkrafttretens: 1. Januar 197136
+Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
+Datum des Inkrafttretens: 1. Januar 197137
 
 32
 33
 34
 
 35
+
 36
+37
 
 10
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 18. April 2006
-(AS 2006 1259 1260; BBl 2005 5277).
+(AS 2006 1259; BBl 2005 5277).
 BBl 2003 6591
+Ausdruck gemäss Ziff. I 25 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass
+berücksichtigt.
 Fassung des zweiten Satzes gemäss Ziff. II 417 des BG vom 15. Dez. 1989 über die
 Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991
-(AS 1991 362 369; BBl 1988 II 1333).
+(AS 1991 362; BBl 1988 II 1333).
 Aufgehoben durch Ziff. I des BG vom 9. März 1978 (AS 1979 149; BBl 1977 III 69).
-BRB vom 13. Jan. 1971 (AS 1971 181).
+BRB vom 13. Jan. 1971
