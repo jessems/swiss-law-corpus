@@ -4,8 +4,8 @@ sr: "251.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2870_2870_2870"
 title: "Geschäftsreglement der Wettbewerbskommission vom 1. Juli 1996"
 lang: "de"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2870_2870_2870/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2870_2870_2870-20090201-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2870_2870_2870/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2870_2870_2870-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ der Wettbewerbskommission
 
 251.1
 
-vom 1. Juli 1996 (Stand am 1. Februar 2009)
+vom 1. Juli 1996 (Stand am 1. Januar 2013)
 vom Bundesrat genehmigt am 30. September 1996
 
 Die Wettbewerbskommission,
@@ -101,7 +101,7 @@ Kommission
 
 drücklich einem andern Organ zugewiesen sind.
 2 …8
-3 Im weiteren ist sie zuständig für:
+3 Im Weiteren ist sie zuständig für:
 
 a.
 
@@ -113,15 +113,6 @@ die Behandlung des Jahresberichts (Art. 49 Abs. 2 KG) und die Verabschiedung des
 
 c.9 die Festlegung der allgemeinen Ziele ihrer Tätigkeit sowie der Tätigkeit des
 Sekretariats;
-
-5
-6
-7
-8
-9
-
-2
-
 d.
 
 den Erlass von Bekanntmachungen und die Antragstellung an den Bundesrat
@@ -136,6 +127,17 @@ f.
 die Wahl des übrigen Personals des Sekretariates ab der Lohnklasse 18
 (Art. 24 Abs. 1 KG);
 
+g.10 die Stellungnahme in Verfahren nach den Artikeln 8 und 11 KG sowie in
+Verfahren vor dem Bundesverwaltungsgericht oder dem Bundesgericht;
+5
+6
+7
+8
+9
+10
+
+2
+
 Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
 1. Febr. 2009 (AS 2009 355).
 Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
@@ -146,14 +148,14 @@ Aufgehoben durch Ziff. I der V der Kommission vom 15. Dez. 2008, mit Wirkung sei
 1. Febr. 2009 (AS 2009 355).
 Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
 1. Febr. 2009 (AS 2009 355).
+Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
+1. Febr. 2009 (AS 2009 355).
 
 Geschäftsreglement der Wettbewerbskommission
 
-251.1
-
-g.10 die Stellungnahme in Verfahren nach den Artikeln 8 und 11 KG sowie in
-Verfahren vor dem Bundesverwaltungsgericht oder dem Bundesgericht;
 h.
+
+251.1
 
 den Entscheid über Sanktionen nach den Artikeln 53 und 57 KG.
 
@@ -185,24 +187,24 @@ hang mit einem Verfahren stehen oder unabhängig von einem solchen sind. Es kann
 zu dieser Besprechung ein oder mehrere Kommissionsmitglieder einladen.
 2bis Das Präsidium bereitet mit dem Direktor oder der Direktorin sowie den von
 diesem oder dieser bestimmten Mitarbeitern und Mitarbeiterinnen die Kommissionssitzungen vor.
-3 Die
+3 Die Kommission kann im Einzelfall ihren Präsidenten oder ihre Präsidentin er-
 
-Kommission kann im Einzelfall ihren Präsidenten oder ihre Präsidentin
-ermächtigen, dringliche Fälle oder Fälle untergeordneter Bedeutung direkt zu erledigen (Art. 19 Abs. 1 KG). Bei besonderer Dringlichkeit kann das zuständige Mitglied
+mächtigen, dringliche Fälle oder Fälle untergeordneter Bedeutung direkt zu erledigen (Art. 19 Abs. 1 KG). Bei besonderer Dringlichkeit kann das zuständige Mitglied
 des Präsidiums das Nötige anordnen; es orientiert die Kommission sofort.
-
 4 Das Präsidium begründet, verändert und beendet auf Vorschlag des Direktors oder
 
 der Direktorin das Dienstverhältnis der Angestellten des Sekretariates ab der Lohnklasse 18; vorbehalten bleibt Artikel 4 Absatz 3 Buchstabe f.
-10
+Art. 8
+
+Präsident oder Präsidentin
+
+Der Präsident oder die Präsidentin
 11
 12
 13
 14
 15
 
-Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
-1. Febr. 2009 (AS 2009 355).
 Aufgehoben durch Ziff. I der V der Kommission vom 15. Dez. 2008, mit Wirkung seit
 1. Febr. 2009 (AS 2009 355).
 Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
@@ -217,27 +219,20 @@ Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
 3
 
 251.1
-Art. 8
+a.
 
 Kartelle
 
-Präsident oder Präsidentin
-
-Der Präsident oder die Präsidentin
-a.
-
 leitet die Verhandlungen der Kommission;
 
-abis.16 informiert die Kommission und gegebenenfalls den Direktor oder die
-Direktorin über seine oder ihre Tätigkeiten sowie über die Tätigkeiten des
-Präsidiums;
+abis.16 informiert die Kommission und gegebenenfalls den Direktor oder die Direktorin über seine oder ihre Tätigkeiten sowie über die Tätigkeiten des Präsidiums;
 ater.17 sorgt für die sachgerechte und rechtzeitige Information der Kommission
 über die Tätigkeiten des Sekretariats;
 b.
 
 beaufsichtigt die Geschäftsführung des Sekretariates;
 
-c.18 für die Koordination zwischen der Kommission und dem Sekretariat;
+c.18 sorgt für die Koordination zwischen der Kommission und dem Sekretariat;
 d.
 Art. 9
 
@@ -261,6 +256,10 @@ sind.20
 1ter Die Kommission fasst ihre Beschlüsse mit dem einfachen Mehr der anwesenden
 
 Mitglieder; bei Stimmengleichheit gibt der Präsident oder die Präsidentin den Stichentscheid.21
+2 Die Kommission kann auf dem Zirkulationsweg beschliessen, es sei denn, drei
+
+Mitglieder verlangen unter Angabe von Gründen eine Beratung.22
+3 Die Verhandlungen sind nicht öffentlich.
 
 16
 17
@@ -268,6 +267,7 @@ Mitglieder; bei Stimmengleichheit gibt der Präsident oder die Präsidentin den 
 19
 20
 21
+22
 
 4
 
@@ -283,17 +283,14 @@ Eingefügt durch Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
 1. Febr. 2009 (AS 2009 355).
 Eingefügt durch Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
 1. Febr. 2009 (AS 2009 355).
+Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
+1. Febr. 2009 (AS 2009 355).
 
 Geschäftsreglement der Wettbewerbskommission
 
-251.1
-
-2 Die Kommission kann auf dem Zirkulationsweg beschliessen, es sei denn, drei
-
-Mitglieder verlangen unter Angabe von Gründen eine Beratung.22
-3 Die Verhandlungen sind nicht öffentlich.
-
 Art. 1123
+
+251.1
 
 Teilnahme des Preisüberwachers oder der Preisüberwacherin
 
@@ -317,12 +314,11 @@ b.
 
 leitet es die Untersuchungshandlungen;
 
-c.25 legt es die Dossiers der Kommission oder, in den Fällen nach Artikel 7
-Absatz 3, dem Präsidium mit einem begründeten Antrag zum Entscheid vor;
+c.25 legt es die Dossiers der Kommission oder, in den Fällen nach Artikel 7 Absatz 3, dem Präsidium mit einem begründeten Antrag zum Entscheid vor;
 d.
 
-berät es Amtsstellen und Unternehmen, informiert in Fragen zu diesem
-Gesetz (Art. 23 Abs. 2 KG) und gibt Stellungnahmen nach Artikel 46 Absatz 1 KG ab.
+berät es Amtsstellen und Unternehmen, informiert in Fragen zu diesem Gesetz (Art. 23 Abs. 2 KG) und gibt Stellungnahmen nach Artikel 46 Absatz 1
+KG ab.
 
 2 Es kann Fragen schon vor einer Antragstellung oder unabhängig von einer solchen
 
@@ -330,34 +326,16 @@ mit der Kommission oder dem Präsidium diskutieren.26
 3 Es gibt der Kommission an, wenn der Antrag nach Absatz 1 Buchstabe c ein Prä-
 
 judiz oder eine Praxisänderung beinhaltet.
-
-22
-23
-24
-25
-26
-
-Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
-1. Febr. 2009 (AS 2009 355).
-Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
-1. Febr. 2009 (AS 2009 355).
-Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
-1. Febr. 2009 (AS 2009 355).
-Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
-1. Febr. 2009 (AS 2009 355).
-Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
-1. Febr. 2009 (AS 2009 355).
-
-5
-
-251.1
 Art. 13
-
-Kartelle
 
 Aufgaben des Direktors oder der Direktorin
 
 1 Der Direktor oder die Direktorin:
+
+23
+24
+25
+26
 
 a.
 
@@ -372,12 +350,24 @@ Beamtinnen und der Angestellten bis zu Lohnklasse 17;
 c.
 
 organisiert die Arbeiten im Rahmen der von der Kommission gesetzten Prioritäten;
+Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
+1. Febr. 2009 (AS 2009 355).
+Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
+1. Febr. 2009 (AS 2009 355).
+Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
+1. Febr. 2009 (AS 2009 355).
+Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
+1. Febr. 2009 (AS 2009 355).
+
+5
+
+251.1
+
+Kartelle
 
 d.27 nimmt ohne gegenteiligen Beschluss der Kommission zusammen mit den
-von ihm oder ihr bestimmten Mitarbeitern und Mitarbeiterinnen an den
-Beratungen über den Antrag teil;
-dbis.28 informiert mit den von ihm oder ihr bestimmten Mitarbeitern und Mitarbeiterinnen die Kommission und das Präsidium über alle Geschäfte, die in
-deren Zuständigkeit liegen, und über die Tätigkeiten des Sekretariats im Allgemeinen;
+von ihm oder ihr bestimmten Mitarbeitern und Mitarbeiterinnen an den Beratungen über den Antrag teil;
+dbis.28 informiert mit den von ihm oder ihr bestimmten Mitarbeitern und Mitarbeiterinnen die Kommission und das Präsidium über alle Geschäfte, die in deren Zuständigkeit liegen, und über die Tätigkeiten des Sekretariats im Allgemeinen;
 e.
 
 regelt die Unterschriftsbefugnis und bezeichnet die Mitarbeiterinnen und
@@ -401,30 +391,11 @@ nehmen können.
 3 Es erteilt den Kommissionsmitgliedern auf Verlangen jederzeit Auskünfte über
 
 laufende Geschäfte, die in die Entscheidkompetenz der Kommission oder des Präsidiums fallen.29
-
-27
-28
-29
-
-6
-
-Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
-1. Febr. 2009 (AS 2009 355).
-Eingefügt durch Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
-1. Febr. 2009 (AS 2009 355).
-Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
-1. Febr. 2009 (AS 2009 355).
-
-Geschäftsreglement der Wettbewerbskommission
-
 Art. 15
-
-251.1
 
 Beziehungen des Sekretariates nach aussen
 
-Der Direktor oder die Direktorin pflegt, in Absprache mit dem Präsidium, die
-Beziehungen mit der Wirtschaft, den Verwaltungen und mit ausländischen Wettbewerbsbehörden sowie, nach den Weisungen des Präsidenten oder der Präsidentin,
+Der Direktor oder die Direktorin pflegt, in Absprache mit dem Präsidium, die Beziehungen mit der Wirtschaft, den Verwaltungen und mit ausländischen Wettbewerbsbehörden sowie, nach den Weisungen des Präsidenten oder der Präsidentin,
 mit den Medien.
 
 Zweiter Abschnitt: Tätigkeit der Kommission und des Präsidiums30
@@ -435,6 +406,26 @@ Verfügungen
 1 Verfügungen tragen die Unterschrift des zuständigen Präsidiumsmitgliedes und des
 
 Direktors oder der Direktorin.
+27
+28
+29
+30
+
+6
+
+Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
+1. Febr. 2009 (AS 2009 355).
+Eingefügt durch Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
+1. Febr. 2009 (AS 2009 355).
+Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
+1. Febr. 2009 (AS 2009 355).
+Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
+1. Febr. 2009 (AS 2009 355).
+
+Geschäftsreglement der Wettbewerbskommission
+
+251.1
+
 2 Das zuständige Präsidiumsmitglied genehmigt die redaktionelle Ausfertigung aller
 
 Beschlüsse.
@@ -468,11 +459,23 @@ In dringlichen Fällen eröffnet es das Verfahren selbst.
 3 Die Kommission kann ein Prüfungsverfahren auch ohne Vorschlag des Präsidiums
 
 einleiten.
-30
+Art. 1935
+
+Expertinnen und Experten
+
+Die Kommission und das Sekretariat können in allen Verfahren Expertinnen und
+Experten beiziehen.
+Art. 20
+
+Informationskonzept
+
+Die Kommission erarbeitet ein Konzept über die internen Informationsabläufe.
+
 31
 32
 33
 34
+35
 
 Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
 1. Febr. 2009 (AS 2009 355).
@@ -488,19 +491,8 @@ Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
 7
 
 251.1
-Art. 1935
 
 Kartelle
-
-Expertinnen und Experten
-
-Die Kommission und das Sekretariat können in allen Verfahren Expertinnen und
-Experten beiziehen.
-Art. 20
-
-Informationskonzept
-
-Die Kommission erarbeitet ein Konzept über die internen Informationsabläufe.
 
 3. Kapitel: Informationspolitik, Publikationen, Rechnungswesen
 Art. 21
@@ -536,46 +528,32 @@ Art. 24
 
 Rechnungswesen
 
-Die Kommission gilt für die Rechnungsführung als Verwaltungseinheit des Eidgenössischen Volkswirtschaftsdepartementes; dieses stellt Personal- und Sachkosten
-in den Voranschlag ein.
+Die Kommission gilt für die Rechnungsführung als Verwaltungseinheit des Eidgenössischen Departementes für Wirtschaft, Bildung und Forschung37; dieses stellt
+Personal- und Sachkosten in den Voranschlag ein.
 
 4. Kapitel: Schlussbestimmungen
 Art. 25
 
 Aufhebung bisherigen Rechts
 
-Das Reglement der Kartellkommission vom 24. Februar 198637 wird aufgehoben.
-35
-36
-37
-
-8
-
-Fassung gemäss Ziff. I der V der Kommission vom 15. Dez. 2008, in Kraft seit
-1. Febr. 2009 (AS 2009 355).
-SR 943.02
-[AS 1986 977]
-
-Geschäftsreglement der Wettbewerbskommission
-
-251.1
-
-Art. 2638
+Das Reglement der Kartellkommission vom 24. Februar 198638 wird aufgehoben.
+Art. 2639
 Art. 27
 
 Inkrafttreten
 
 Dieses Reglement tritt am 1. November 1996 in Kraft.
+36
+37
 
 38
+39
 
+8
+
+SR 943.02
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+[AS 1986 977]
 Aufgehoben durch Ziff. I der V der Kommission vom 15. Dez. 2008, mit Wirkung seit
 1. Febr. 2009 (AS 2009 355).
-
-9
-
-251.1
-
-10
-
-Kartelle
