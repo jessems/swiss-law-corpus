@@ -3,17 +3,19 @@ jurisdiction: "ZG"
 number: "722.111"
 title: "Vollziehungsverordnung zum Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/110280/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/110290/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20626"
 format: "pdf"
 ---
+
+Kanton Zug
 
 722.111
 
 Verordnung
 zum Gesetz über die Gebäudeversicherung
-Vom 29. Januar 1980 (Stand 1. Januar 2012)
+Vom 29. Januar 1980 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Gesetzes über die Gebäudeversicherung vom 20. Dezember 19791),
@@ -50,10 +52,10 @@ GS 21, 393
 Mit dem Gebäude versicherte Einrichtungen
 1
 Mit dem Gebäude sind, sofern dem Gebäudeeigentümer gehörend, versichert:
-a) in Wohnhäusern und Wohnungen: alle Einrichtungen, die mit dem
-Gebäude fest verbunden oder so eingepasst sind, dass sie ohne erhebliche Einbusse ihres Wertes oder ohne Beschädigung des Gebäudes
-nicht entfernt werden können, sowie die zur Grundausstattung gehörenden Einrichtungsgegenstände, selbst wenn sie ohne wesentliche
-Beeinträchtigung des Gebäudes entfernt werden können.
+a) in Wohnhäusern und Wohnungen: alle Einrichtungen, die mit dem Gebäude fest verbunden oder so eingepasst sind, dass sie ohne erhebliche
+Einbusse ihres Wertes oder ohne Beschädigung des Gebäudes nicht
+entfernt werden können, sowie die zur Grundausstattung gehörenden
+Einrichtungsgegenstände, selbst wenn sie ohne wesentliche Beeinträchtigung des Gebäudes entfernt werden können.
 b) in allen anderen Gebäuden: die gebäudevollendenden, ortsgebundenen
 und alle mit dem Gebäude festverbundenen Einrichtungen, mit Ausnahme ausschliesslich betrieblichen Zwecken dienender Anlagen.
 Für Wohnungen in derartigen Gebäuden gilt Bst. a sinngemäss.
@@ -101,7 +103,9 @@ stattfinden. Die Schätzungskosten gehen zu Lasten der Gebäudeversicherung.
 4
 Der Eigentümer ist zur Schätzung einzuladen. Die Schätzer sind berechtigt, soweit dies für die Bewertung erforderlich ist, alle Räume des Gebäudes zu begehen.
 5
-Für den Ausstand und die Ablehnung der Schätzer gelten die einschlägigen Bestimmungen der Personalverordnung für die hauptamtlichen Beamten und Angestellten des Kantons1).
+Für den Ausstand und die Ablehnung der Schätzer gelten die einschlägigen
+Bestimmungen der Personalverordnung für die hauptamtlichen Beamten
+und Angestellten des Kantons1).
 6
 Das Vorgehen zur Ermittlung der Versicherungswerte wird in einem Reglement2) festgelegt.
 7
@@ -142,11 +146,11 @@ Grundprämie, der Bauversicherungsprämie und in der Prämie für die Zusatzvers
 § 8*
 Grundprämie mit Feuerschutzabgabe
 1
-Die einheitliche Grundprämie beträgt 0,55 Promille des jeweiligen auf tausend Franken aufgerundeten Versicherungswertes, im Minimum jedoch 10
-Franken. Der Prämienbetrag wird auf 5 Rappen auf- oder abgerundet.
+Die einheitliche Grundprämie beträgt 0,6 Promille des jeweiligen auf tausend Franken aufgerundeten Versicherungswertes, im Minimum jedoch 10
+Franken. Der Prämienbetrag wird auf 5 Rappen auf- oder abgerundet. *
 2
-Zehn Rappen der Grundprämie der Gebäudeversicherung sind für die
-Schadensverhütung und -bekämpfung bestimmt. *
+Von der Grundprämie sind 0.1 Promille des jeweiligen auf tausend Franken aufgerundeten Versicherungswertes für die Schadensverhütung und
+-bekämpfung bestimmt. *
 § 9*
 Bauversicherungsprämie mit Feuerschutzabgabe
 1
@@ -157,10 +161,11 @@ Fünf Rappen der Prämie für die Bauversicherung sind für die Schadensverhütu
 § 10 *
 Prämie für die Zusatzversicherung mit Feuerschutzabgabe
 1
-Die Prämie für die Zusatzversicherung gemäss § 4 Abs. 2 dieser Verordnung beträgt 0,55 Promille des jeweiligen auf tausend Franken aufgerundeten Zusatzversicherungswertes, im Minimum jedoch 10 Franken. Der Prämienbetrag wird auf 5 Rappen auf- oder abgerundet.
+Die Prämie für die Zusatzversicherung gemäss § 4 Abs. 2 dieser Verordnung beträgt 0,6 Promille des jeweiligen auf tausend Franken aufgerundeten
+Zusatzversicherungswertes, im Minimum jedoch 10 Franken. Der Prämienbetrag wird auf 5 Rappen auf- oder abgerundet. *
 2
-Zehn Rappen für die Prämie der Zusatzversicherung sind für die Schadensverhütung und -bekämpfung bestimmt. *
-
+Von der Prämie für die Zusatzversicherung sind 0.1 Promille des jeweiligen auf tausend Franken aufgerundeten Zusatzversicherungswertes für die
+Schadensverhütung und -bekämpfung bestimmt. *
 4
 
 722.111
@@ -258,45 +263,48 @@ Diese Verordnung tritt am 1. Januar 1980 in Kraft.
 722.111
 
 Änderungstabelle - Nach Beschluss
+Beschluss
+29.01.1980
+22.12.1998
+18.12.2001
+22.06.2004
+22.06.2004
+19.09.2007
+19.09.2007
+19.09.2007
+19.09.2007
+25.10.2011
+25.10.2011
+25.10.2011
+18.12.2012
+18.12.2012
+18.12.2012
+18.12.2012
 
 8
 
-Beschluss
-22.12.1998
-18.12.2001
-
 Inkrafttreten
+01.01.1980
 keine Angabe
 01.01.2002
+01.01.2005
+01.01.2005
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
+Erlass
 § 2 Abs. 2
 § 5 Abs. 1
-
-Änderung
-geändert
-geändert
-
-22.06.2004
-22.06.2004
-19.09.2007
-19.09.2007
-19.09.2007
-19.09.2007
-25.10.2011
-25.10.2011
-25.10.2011
-
-01.01.2005
-01.01.2005
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2012
-01.01.2012
-01.01.2012
-
 § 13 Abs. 1
 § 14 Abs. 1
 § 7 Abs. 3
@@ -306,7 +314,15 @@ geändert
 § 8 Abs. 2
 § 9 Abs. 2
 § 10 Abs. 2
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 10 Abs. 1
+§ 10 Abs. 2
 
+Änderung
+Erstfassung
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -316,11 +332,15 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
+GS 21, 393
 GS 26, 191
-GS 27, 293, Ziff.
-II
+GS 27, 293, Ziff. II
 GS 28, 117
 GS 28, 117
 GS 29, 339
@@ -330,77 +350,101 @@ GS 29, 339
 GS 31, 273
 GS 31, 273
 GS 31, 273
+GS 31, 705
+GS 31, 705
+GS 31, 705
+GS 31, 705
 
 722.111
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
 § 2 Abs. 2
 § 5 Abs. 1
-
-Beschluss
-22.12.1998
-18.12.2001
-
-Inkrafttreten
-keine Angabe
-01.01.2002
-
-Änderung
-geändert
-geändert
-
 § 7 Abs. 3
 §8
+§ 8 Abs. 1
+§ 8 Abs. 2
 § 8 Abs. 2
 §9
 § 9 Abs. 2
 § 10
+§ 10 Abs. 1
+§ 10 Abs. 2
 § 10 Abs. 2
 § 13 Abs. 1
 § 14 Abs. 1
 
+Beschluss
+29.01.1980
+22.12.1998
+18.12.2001
 19.09.2007
+19.09.2007
+18.12.2012
+25.10.2011
+18.12.2012
 19.09.2007
 25.10.2011
 19.09.2007
+18.12.2012
 25.10.2011
-19.09.2007
-25.10.2011
+18.12.2012
 22.06.2004
 22.06.2004
 
+Inkrafttreten
+01.01.1980
+keine Angabe
+01.01.2002
 01.01.2008
+01.01.2008
+01.01.2013
+01.01.2012
+01.01.2013
 01.01.2008
 01.01.2012
 01.01.2008
+01.01.2013
 01.01.2012
-01.01.2008
-01.01.2012
+01.01.2013
 01.01.2005
 01.01.2005
 
+Änderung
+Erstfassung
+geändert
+geändert
 eingefügt
 totalrevidiert
 geändert
+geändert
+geändert
 totalrevidiert
 geändert
 totalrevidiert
+geändert
+geändert
 geändert
 geändert
 geändert
 
 GS Fundstelle
+GS 21, 393
 GS 26, 191
-GS 27, 293, Ziff.
-II
+GS 27, 293, Ziff. II
 GS 29, 339
+GS 29, 339
+GS 31, 705
+GS 31, 273
+GS 31, 705
 GS 29, 339
 GS 31, 273
 GS 29, 339
+GS 31, 705
 GS 31, 273
-GS 29, 339
-GS 31, 273
+GS 31, 705
 GS 28, 117
 GS 28, 117
 
