@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/71"
 title: "Legge federale del 17 giugno 2005 concernente i provvedimenti in materia di lotta contro il lavoro nero (Legge contro il lavoro nero, LLN)"
 short: "LLN"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/71/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-71-20080101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/71/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-71-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ contro il lavoro nero
 822.41
 
 (Legge contro il lavoro nero, LLN)
-del 17 giugno 2005 (Stato 1° gennaio 2008)
+del 17 giugno 2005 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 110 capoverso 1 lettere a, b e d della Costituzione federale1;
@@ -112,7 +112,7 @@ RS 642.11
 RS 642.14
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo
+mod. è tenuto conto in tutto il presente testo
 
 Legge contro il lavoro nero
 
@@ -241,19 +241,21 @@ dev’essere annunciato.
 2 Le autorità cantonali e federali competenti in materia d’assicurazione contro la
 
 disoccupazione o per l’esecuzione della legislazione in materia di assicurazioni
-sociali e le organizzazioni private competenti in tali materie comunicano i risultati
-dei loro controlli alle autorità competenti in materia d’asilo e di stranieri se:
 
 7
 
 4
 
-RS 641.20
+[RU 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 all. n. II 5, 2005 4545 all. n. 2,
+2006 2197 all. n. 52 2673 5379 all. n. II 5, 2007 1411 all. n. 7 3425 all. n. 1 6637 all. n. II
+5. RU 2009 5203 art. 110]. Vedi ora: la LF del 12 giu. 2009 (RS 641.20).
 
 Legge contro il lavoro nero
 
 822.41
 
+sociali e le organizzazioni private competenti in tali materie comunicano i risultati
+dei loro controlli alle autorità competenti in materia d’asilo e di stranieri se:
 a.
 
 la persona scoperta nell’ambito dei controlli ha ottenuto un reddito da
@@ -311,10 +313,6 @@ essere adeguatamente ridotti gli aiuti finanziari.
 2 L’autorità cantonale competente comunica alla SECO una copia della sua decisio-
 
 ne.
-3 La SECO allestisce una lista dei datori di lavoro che, per decisione passata in
-
-giudicato, sono stati esclusi dagli appalti pubblici o cui gli aiuti finanziari sono stati
-ridotti. Tale lista è accessibile al pubblico.
 
 8
 
@@ -326,6 +324,11 @@ Introdotta dal n. 7 dell'all. alla LF del 6 ott. 2006 (5a revisione dell’AI), 
 822.41
 
 Tutela dei lavoratori
+
+3 La SECO allestisce una lista dei datori di lavoro che, per decisione passata in
+
+giudicato, sono stati esclusi dagli appalti pubblici o cui gli aiuti finanziari sono stati
+ridotti. Tale lista è accessibile al pubblico.
 
 Sezione 9:
 Pretese dei lavoratori in virtù di un’attività lucrativa non autorizzata
@@ -371,6 +374,20 @@ disciplina i particolari e stabilisce la tariffa degli emolumenti.
 
 compensate dalle multe sono a carico per metà della Confederazione e per metà dei
 Cantoni.
+9
+10
+
+6
+
+RS 220
+[RU 2000 2355, 2004 2617 all. n. 3, 2005 5685 all. n. 14, 2006 5379 all. n. II 2. RU 2010
+1739 all. 1 n. I]. Vedi ora il Codice di diritto processuale civile svizzero del 19 dic. 2008
+(RS 272).
+
+Legge contro il lavoro nero
+
+822.41
+
 3 La Confederazione può porre a carico del fondo di compensazione dell’AVS, del
 
 fondo dell’assicurazione contro la disoccupazione, dell’Istituto nazionale svizzero di
@@ -378,20 +395,6 @@ assicurazione contro gli infortuni e della cassa suppletiva secondo la legge del
 20 marzo 198111 sull’assicurazione contro gli infortuni una parte delle spese che
 deve assumere. Il Consiglio federale disciplina l’importo di tale onere. Il relativo
 contributo del fondo di compensazione dell’AVS è finanziato mediante supplementi
-9
-10
-11
-
-6
-
-RS 220
-RS 272
-RS 832.20
-
-Legge contro il lavoro nero
-
-822.41
-
 prelevati in virtù dell’articolo 14bis della legge federale del 20 dicembre 194612
 sull’assicurazione per la vecchiaia e per i superstiti.
 
@@ -447,36 +450,37 @@ Contravvenzioni
 Chiunque, intenzionalmente, ostacola o vanifica un controllo secondo gli articoli 6 e
 7 oppure viola il suo obbligo di collaborazione secondo l’articolo 8 è punito con la
 multa. L’azione penale compete ai Cantoni.
+
+11
+12
+13
+
+RS 832.20
+RS 831.10
+RS 235.1
+
+7
+
+822.41
 Art. 19
+
+Tutela dei lavoratori
 
 Reati contro i doveri d’ufficio
 
 Agli organi cantonali di controllo si applicano le disposizioni degli articoli 312 segg.
 del Codice penale14 concernenti i reati contro i doveri d’ufficio.
 
-12
-13
-14
-
-RS 831.10
-RS 235.1
-RS 311.0
-
-7
-
-822.41
-
-Tutela dei lavoratori
-
 Sezione 12: Valutazione
 Art. 20
 1 Il Consiglio federale provvede a valutare l’efficacia dei provvedimenti adottati in
 
 virtù della presente legge.
-2 Il Dipartimento federale dell’economia presenta un rapporto al Consiglio federale
+2 Il Dipartimento federale dell’economia, della formazione e della ricerca15 presenta
 
-al termine della valutazione, ma al più tardi cinque anni dopo l’entrata in vigore
-della presente legge, e gli sottopone proposte per il seguito.
+un rapporto al Consiglio federale al termine della valutazione, ma al più tardi cinque
+anni dopo l’entrata in vigore della presente legge, e gli sottopone proposte per il
+seguito.
 
 Sezione 13: Disposizioni finali
 Art. 21
@@ -491,13 +495,18 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200815
+Data dell’entrata in vigore: 1° gennaio 200816
 
+14
 15
+16
 
 8
 
-DCF del 6 set. 2006 (RU 2007 367).
+RS 311.0
+Nuova espr. giusta il n. I 19 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
+in vigore dal 1° gen. 2013 (RU 2012 3655).
+DCF del 6 set. 2006
 
 Legge contro il lavoro nero
 
@@ -506,103 +515,16 @@ Allegato
 (art. 21)
 
 Modifica del diritto vigente
-Le leggi federali qui appresso sono modificate come segue:
+...17
 
-1. Legge federale del 26 marzo 193116 concernente la dimora
-e il domicilio degli stranieri
-Art. 22c cpv. 4
-...
-
-2. Legge del 26 giugno 199817 sull’asilo
-Art. 96 cpv. 2
-...
-
-3. Legge federale dell’11 aprile 188918 sulla esecuzione e sul fallimento
-Art. 80 cpv. 2 n. 4
-...
-
-4. Legge federale del 14 dicembre 199019 sull’imposta federale diretta
-Art. 37a
-...
-Art. 83 cpv. 1 secondo periodo
-...
-
-16
 17
-18
-19
 
-RS 142.20. La modifica qui appresso é inserita nella L menzionata.
-RS 142.31. La modifica qui appresso é inserita nella L menzionata.
-RS 281.1. La modifica qui appresso é inserita nella L menzionata.
-RS 642.11. Le modifiche qui appresso sono inserite nella L menzionata.
+Le mod. possono essere consultate alla RU 2007 359.
 
 9
 
 822.41
 
-Tutela dei lavoratori
-
-5. Legge federale del 14 dicembre 199020 sull’armonizzazione
-delle imposte dirette dei Cantoni e dei Comuni
-Art. 11 cpv. 4
-...
-Art. 32 cpv. 1
-...
-
-6. Legge federale del 20 dicembre 194621 sull’assicurazione
-per la vecchiaia e per i superstiti
-Art. 5 cpv. 5
-Abrogato
-Art. 14 cpv. 5
-...
-Art. 14bis
-...
-Art. 50a cpv. 2
-...
-Art. 69 cpv. 2bis
-...
-Art. 93
-...
-
-20
-21
-
 10
-
-RS 642.14. Le modifiche qui appresso sono inserite nella L menzionata.
-RS 831.10. Le modifiche qui appresso sono inserite nella L menzionata.
-
-Legge contro il lavoro nero
-
-822.41
-
-7. Legge federale del 20 marzo 198122 sull’assicurazione
-contro gli infortuni
-Art. 73 cpv. 2bis
-...
-Art. 95 cpv. 1bis
-...
-Art. 97 cpv. 1bis
-...
-
-8. Legge federale del 25 giugno 198223 sull’assicurazione
-contro la disoccupazione
-Art. 6
-...
-Art. 97a cpv. 2
-...
-
-22
-23
-
-RS 832.20. Le modifiche qui appresso sono inserite nella L menzionata.
-RS 837.0. Le modifiche qui appresso sono inserite nella L menzionata.
-
-11
-
-822.41
-
-12
 
 Tutela dei lavoratori
