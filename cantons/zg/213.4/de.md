@@ -3,18 +3,20 @@ jurisdiction: "ZG"
 number: "213.4"
 title: "Gesetz über die familienergänzende Kinderbetreuung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/114822/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/243646/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21089"
 format: "pdf"
 ---
+
+Kanton Zug
 
 213.4
 
 Gesetz
 über die familienergänzende Kinderbetreuung
 (Kinderbetreuungsgesetz)
-Vom 29. September 2005 (Stand 1. Januar 2007)
+Vom 29. September 2005 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1),
@@ -30,14 +32,14 @@ a) die Vereinbarkeit von Familie und Arbeit oder Ausbildung zu erleichtern;
 b) die Integration sowie Chancengleichheit der Kinder zu verbessern;
 c) die Kinder in ihrer Entwicklung zu fördern.
 § 2
-Angebote in den Einwohnergemeinden
+Angebote der Tagesbetreuung *
 1
 Die nachstehenden Angebote in den Einwohnergemeinden unterstützen
 die Erziehungsberechtigten tagsüber in der Betreuung von Kindern im Vorschulalter und von schulpflichtigen Kindern ausserhalb der obligatorischen
 Unterrichtszeit.
 2
 Angebote sind insbesondere:
-a) Tages- und Halbtagesstätten,
+a) * Kindertagesstätten,
 b) Mittagstische,
 c) Tagesfamilien,
 d) Randzeitenbetreuung für Schulkinder.
@@ -66,13 +68,14 @@ und gemeindlichen Angebote fest, welche die unterschiedlichen Anforderungen an d
 § 4
 Betriebsbewilligung für private Angebote und Aufsicht
 1
-Die Einwohnergemeinde erteilt eine Betriebsbewilligung für private Angebote, sofern nicht bereits eine Bewilligung aufgrund der eidgenössischen 1)
-und der kantonalen Pflege- und Adoptionskinderverordnung2) vorliegt.
+Der Gemeinderat erteilt eine Betriebsbewilligung für private Angebote,
+sofern nicht bereits eine Bewilligung aufgrund der eidgenössischen 2) und
+der kantonalen Pflege- und Adoptionskinderverordnung3) vorliegt. *
 2
 Die Bewilligung wird erteilt, sofern die Qualitätsanforderungen gemäss
 § 3 Abs. 2 erfüllt sind.
 3
-Die Einwohnergemeinde führt die Aufsicht über private Angebote.
+Der Gemeinderat führt die Aufsicht über private Angebote. *
 § 5
 Gemeindliche Beiträge an private Institutionen
 1
@@ -83,11 +86,12 @@ c) das Angebot der Bedarfsplanung entspricht.
 § 6
 Beiträge der Erziehungsberechtigten
 1
-Bei der Festlegung der Kosten für die Betreuung der Kinder ist auf die
-Leistungsfähigkeit der Erziehungsberechtigten (und deren Konkubinatspartnerinnen und -partner) Rücksicht zu nehmen.
-
-1)
+Bei der Festlegung der Beiträge der Erziehungsberechtigten für die
+Betreuung der Kinder in Angeboten von Gemeinden und subventionierten
+privaten Institutionen ist sicherzustellen, dass der Zugang zu den Angeboten
+auch für einkommensschwache Familien gewährleistet ist. *
 2)
+3)
 
 2
 
@@ -95,20 +99,130 @@ SR 211.222.338
 BGS 213.41
 
 213.4
-§ 7
-Übergangsbestimmung
-1
-Familienergänzende Einrichtungen, welche den obigen Vorgaben nicht genügen, müssen diese innert drei Jahren seit Inkrafttreten dieses Gesetzes erfüllen.
+§ 7*
+
+…
+
 § 8
 Inkrafttreten
 1
 Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
-Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten 1).
+Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten4).
 2
-Dieses Gesetz ist auf sechs Jahre befristet.
+…*
 
-1)
+4)
 
 Inkrafttreten am 1. Jan. 2007
 
 3
+
+213.4
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+29.09.2005
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+
+4
+
+Inkrafttreten
+01.01.2007
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+Erlass
+§2
+§ 2 Abs. 2, a)
+§ 4 Abs. 1
+§ 4 Abs. 3
+§ 6 Abs. 1
+§7
+§ 8 Abs. 2
+
+Änderung
+Erstfassung
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+
+GS Fundstelle
+GS 28, 565
+GS 31, 633
+GS 31, 633
+GS 31, 633
+GS 31, 633
+GS 31, 633
+GS 31, 633
+GS 31, 633
+
+213.4
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+§2
+§ 2 Abs. 2, a)
+§ 4 Abs. 1
+§ 4 Abs. 3
+§ 6 Abs. 1
+§7
+§ 8 Abs. 2
+
+Beschluss
+29.09.2005
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+30.08.2012
+
+Inkrafttreten
+01.01.2007
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+Erstfassung
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+
+GS Fundstelle
+GS 28, 565
+GS 31, 633
+GS 31, 633
+GS 31, 633
+GS 31, 633
+GS 31, 633
+GS 31, 633
+GS 31, 633
+
+5
