@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.61"
 title: "LOI sur les mesures d'aide et d'intégration pour personnes handicapées"
 lang: "fr"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/134825/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/134827/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24160"
 format: "pdf"
 ---
@@ -89,7 +89,7 @@ SECTION I
 DROITS 4
 
 Art. 6a
-Régime juridique 4
+Régime juridique 4, 6
 1
 Le présent chapitre définit les relations entre personnes handicapées ou en grandes difficultés sociales et les
 établissements socio-éducatifs, tels que définis par l’article 3.
@@ -98,6 +98,11 @@ Le présent chapitre définit les relations entre personnes handicapées ou en g
 
 L. mesures personnes handicapées
 
+2
+
+Si la personne handicapée ou en grandes difficultés est incapable de discernement et se trouve dans les établissements
+socio-éducatifs, tels que définis par l'article 3, elle est soumise aux règles du Code civil sur la protection de l'adulte et de
+l'enfant et de sa législation d'application A.
 Art. 6b
 Choix de l'établissement 4
 1
@@ -141,16 +146,15 @@ ses devoirs, ainsi que sur les conditions de son séjour et les prestations four
 Le bénéficiaire, son représentant légal et sa personne de confiance ont le droit d’être informés de manière claire et
 appropriée sur les prestations fournies par l’établissement socio-éducatif. Les proches peuvent être informés.
 Art. 6e
-Protection 4
+Protection 4, 6
 1
 La personne handicapée ou en grandes difficultés sociales peut personnellement, par son représentant légal, sa personne
 de confiance, son accompagnant ou l’un de ses proches notamment :
-a.
-b.
-
-s’adresser en tout temps au Bureau cantonal de la médiation des patients et des résidents ;
-déposer une plainte auprès de la Commission d’examen des plaintes des résidents.
-
+a. s’adresser en tout temps au Bureau cantonal de la médiation des patients et des résidents ;
+b. déposer une plainte auprès de la Commission d’examen des plaintes des résidents.
+2
+Si la personne handicapée ou en grandes difficultés sociale est incapable de discernement, les règles du Code civil sur la
+protection de l'adulte et de l'enfant et de sa législation d'application sont applicables A.
 Art. 6f
 Accès au dossier 4
 1
@@ -173,27 +177,30 @@ SECTION II
 MESURES DE CONTRAINTE 4
 
 Art. 6g
-Mesures de contrainte 4
+Mesures de contrainte 4, 6
 1
-Par principe, toute mesure de contrainte à l’égard d’une personne handicapée ou en grandes difficultés sociales hébergée
-en établissement socio-éducatif est interdite. Le droit pénal et civil en matière de mesures de sûreté et de privation de
-liberté à des fins d’assistance est réservé.
+Par principe, toute mesure de contrainte à l'égard d'une personne handicapée ou en grandes difficultés sociales hébergée
+en établissement socio-éducatif est interdite. Le droit pénal et civil en matière de mesures de sûreté et de placement à des
+fins d'assistance est réservé.
 2
 
-A titre exceptionnel et, dans la mesure du possible, après en avoir discuté avec la personne handicapée ou en grandes
-difficultés sociales hébergée, son représentant légal ou ses proches, le médecin responsable, ou après aval de celui-ci,
-l’éducateur travaillant dans l’institution peut, suite à la consultation de l’équipe socio-éducative, imposer pour une durée
-limitée des mesures de contrainte strictement nécessaires à sa prise en charge :
-a.
+A titre exceptionnel et, dans la mesure du possible, après avoir discuté avec la personne handicapée ou en grandes
+difficultés sociale hébergées, son représentant légal ou ses proches et les avoir informés de leurs droits, le médecin
+responsable, ou après aval de celui-ci, l'éducateur travaillant dans l'institution peut, suite à la consultation de l'équipe
+socio-éducative, imposer pour une durée limitée des mesures de containte strictement nécessaires à sa prise en charge:
 
-si d’autres mesures moins restrictives de la liberté personnelle ont échoué ou n’existent pas ;
-et
-b. si le comportement de la personne handicapée ou en grandes difficultés sociales présente un danger grave pour
+Formation des handicapés
+
+850.61
+
+–
+–
+
+si d'autres mesures moins restrictives de la liberté personnelle ont échoué ou n'existent pas ;
+si le comportement de la personne handicapée ou en grandes difficultés sociales présente un danger grave pour
 sa sécurité ou sa santé ou pour celle des autres personnes.
 3
 Le comité de révision doit être informé de toute mesure de contrainte prise.
-
-Formation des handicapés
 4
 
 Les directives du département fixent les cas où l’accord du Médecin cantonal est requis.
@@ -201,8 +208,6 @@ Les directives du département fixent les cas où l’accord du Médecin cantona
 5
 
 Le département définit les mesures de contrainte et fixe les modalités pratiques y relatives.
-
-850.61
 
 Art. 6h
 Modalités et protection 4
@@ -276,6 +281,11 @@ h. aviser immédiatement le département lorsque des événements graves, pouvan
 provisionnelle, sont dénoncés, (art. 24 c LAIH).
 2
 Les autres règles sont fixées aux articles 15a et suivants LSP A, et s’appliquent par analogie.
+
+850.61
+
+L. mesures personnes handicapées
+
 Art. 7
 Structures d'accueil
 1
@@ -283,11 +293,6 @@ Sont considérées comme structures d'accueil au sens de la présente loi :
 a. les institutions spécialisées;
 b. les petites institutions;
 c. les autres milieux d'accueil.
-
-850.61
-
-L. mesures personnes handicapées
-
 Art. 8
 Bénéficiaires
 1
@@ -375,17 +380,17 @@ Organisme en milieu ouvert
 1
 L'organisme en milieu ouvert est destiné à des personnes handicapées ou en grandes difficultés sociales et offre des
 prestations de nature à favoriser leur insertion sociale et professionnelle.
+
+Formation des handicapés
+
+850.61
+
 Art. 19
 Mesures d'insertion en entreprise
 1
 Le département peut prendre des dispositions pour faciliter l'insertion dans une entreprise publique ou privée d'une
 personne handicapée qui n'a pas fait usage de son droit à la rente anticipée, conformément à la loi sur l'assurance vieillesse
 et survivants (LAVS) A, ou qui n'a pas atteint l'âge de la retraite.
-
-Formation des handicapés
-
-850.61
-
 Art. 20
 Mesures dans le domaine du personnel
 1
@@ -473,6 +478,11 @@ Autorisation de diriger 4
 1
 Les institutions spécialisées, les petites institutions et les ateliers protégés sont dirigés par un directeur au bénéfice d’une
 autorisation de diriger.
+
+850.61
+
+L. mesures personnes handicapées
+
 2
 
 Le département délivre une autorisation de diriger après avoir contrôlé que le candidat au poste de directeur proposé par
@@ -488,14 +498,7 @@ jouir d’une bonne réputation ;
 ne pas avoir été condamné à raison d’infractions intentionnelles contraire à la probité ou à l’honneur ;
 bénéficier d’un état de santé physique et psychique qui lui permet d’assumer les charges liées à la direction de
 l’établissement ;
-
-850.61
-
-L. mesures personnes handicapées
-
-e.
-
-ne pas avoir fait, en principe, l’objet d'une faillite et n’être débiteur d’aucun acte de défaut de biens suite à
+e. ne pas avoir fait, en principe, l’objet d'une faillite et n’être débiteur d’aucun acte de défaut de biens suite à
 saisie infructueuse.
 3
 Le département fixe les qualifications nécessaires et peut déterminer les exigences en matière de formation continue,
@@ -575,6 +578,10 @@ d’elles-mêmes, d’avoir une vie privée, de bénéficier d’un encouragemen
 sociales en dehors de l’institution et d’être protégées contre les abus et les mauvais traitements, ainsi que leur
 droit de participation et celui de leurs proches.
 
+Formation des handicapés
+
+850.61
+
 Art. 25a
 Conditions d’engagement et de travail 4
 1
@@ -586,16 +593,11 @@ socio-éducatifs reconnus.
 Dans tous les cas, après consultation des associations faîtières, il fixe un barème de rémunération pour les fonctions
 directoriales et administratives de ces établissements, qui tient compte de leurs spécificités, en particulier de leur taille, de
 leurs missions et des responsabilités dévolues à ces fonctions.
-
-Formation des handicapés
-
-850.61
-
 Art. 26
-Signalement à l'autorité tutélaire
+Signalement à l'autorité de protection 6
 1
-Le département signale à l'autorité tutélaire les cas où les tuteurs ou les curateurs négligent leurs devoirs envers leurs
-pupilles bénéficiant de prestations prévues par la présente loi.
+Le département signale à l'autorité de protection les cas où curateurs négligent leurs devoirs envers les personnes
+concernées bénéficiant de prestations prévues par la présente loi.
 
 Chapitre II
 
@@ -670,6 +672,11 @@ l'exploitation aux fournisseurs de prestations au sens de la présente loi.
 
 Ces mesures sont subsidiaires aux autres prestations sociales et professionnelles (fédérales ou cantonales) et à celles des
 assurances sociales.
+
+850.61
+
+L. mesures personnes handicapées
+
 Art. 33
 Institutions spécialisées, ateliers protégés et organismes en milieu ouvert
 1
@@ -682,11 +689,6 @@ d. garantir une exploitation rationnelle et économique;
 e. remplir les exigences du département en matière de rémunération du personnel;
 f. percevoir auprès des personnes handicapées ou de leurs représentants une contribution dont le département fixe
 le montant. Les organismes en milieu ouvert et les ateliers protégés peuvent être dispensés de cette condition.
-
-850.61
-
-L. mesures personnes handicapées
-
 Art. 34
 Hébergement dans une petite institution ou dans un autre milieu d'accueil
 1
@@ -769,6 +771,10 @@ Le règlement Aprécise les modalités de calcul.
 
 Le département peut également convenir d'un financement par montants forfaitaires avec les institutions.
 
+Formation des handicapés
+
+850.61
+
 Art. 41
 Accord tarifaire
 1
@@ -788,11 +794,7 @@ Principe
 1
 L'Etat peut subventionner l'achat, la construction, l'agrandissement, la rénovation, l'adaptation, la transformation et
 l'équipement d'institutions spécialisées et d'ateliers protégés.
-
-Formation des handicapés
 2
-
-850.61
 
 L'Etat peut également subventionner l'équipement des organismes en milieu ouvert.
 
@@ -814,9 +816,14 @@ SECTION II
 AIDE INDIVIDUELLE ET SUBVENTION À L'EXPLOITATION
 
 Art. 45
-Aide individuelle
+Aide individuelle 5
 1
 Le département octroie l'aide individuelle, au sens de l'article 32 et suivants.
+2
+
+La loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement
+cantonales vaudoises A est applicable en ce qui concerne le calcul du revenu déterminant et la composition de l'unité
+économique de référence.
 Art. 46
 Subvention à l'exploitation
 1
@@ -860,6 +867,11 @@ Subrogation
 Le bénéficiaire qui a déposé ou qui dépose une demande de prestations d'assurances sociales en informe sans délai le
 département. Si ces prestations d'assurance sont octroyées rétroactivement, le bénéficiaire est tenu de restituer les montants
 reçus en vertu de la loi.
+
+850.61
+
+L. mesures personnes handicapées
+
 2
 
 L'Etat est subrogé dans les droits du bénéficiaire à concurrence des montants versés par lui.
@@ -887,11 +899,6 @@ Art. 53
 Organismes en milieu ouvert
 1
 L'Etat peut prendre en charge au maximum la couverture du déficit d'exploitation des organismes en milieu ouvert.
-
-850.61
-
-L. mesures personnes handicapées
-
 2
 
 Le règlement Aet, le cas échéant, des conventions en fixent les modalités.
@@ -971,6 +978,10 @@ les rembourser.
 
 Le département réclame, par voie de décision, le remboursement des prestations.
 
+Formation des handicapés
+
+850.61
+
 3
 
 La décision entrée en force est assimilée à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite
@@ -991,11 +1002,6 @@ Autres mesures 4
 Le département peut en tout temps prendre les mesures propres à prévenir ou faire cesser un état de fait contraire à la
 présente loi, ou menaçant la sécurité des bénéficiaires de la loi et le respect de leurs droits fondamentaux. Il peut
 notamment décider :
-
-Formation des handicapés
-
-850.61
-
 a.
 
 du retrait temporaire ou définitif de la reconnaissance ou de l'autorisation d'exploiter ou de la fermeture de la
@@ -1340,7 +1346,7 @@ historique
 historique
 historique
 
-ev le 01.01.2013
+ev le 31.12.2012
 
 (RA/FAO 19.06.2012)
 
@@ -1349,17 +1355,18 @@ Actes liés
 Art.
 45
 
+850.61-06
+
 Alinéa(s)
 2
 
-850.61-06
-
 En vigueur le
-
-modif. en
+01.01.2013
 
 Etat
-Modification
+Introduction
+
+modif. en
 
 (RA/FAO 26.06.2012)
 
@@ -1371,29 +1378,27 @@ ev le 01.01.2013
 
 bloc le 29.05.2012
 Actes liés
+Les modiﬁcations 5 et 6 entrent en vigueur au 1er janvier 2013. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
+sont mentionnées.
 Art.
-6a
-6e
-6g
-26
-
 Alinéa(s)
-2
-2
-1,2
-
 En vigueur le
-
 Etat
+2
 Introduction
+historique
+6a
+2
 Introduction
+historique
+6e
+1,2
 Modification
+historique
+6g
 Modification
-
 historique
-historique
-historique
-historique
+26
 
 850.61
 
@@ -1409,13 +1414,13 @@ Art. 3
 
 lien vers article
 
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 
 Art. 4
 
 lien vers article
 
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 
 Art. 6a lien vers article
 Comm. A : Voir art. 360 et ss modification du 19.12.2008, en vigueur au 01.01.2013 - RO 2011, 725
@@ -1427,10 +1432,10 @@ Art. 6j
 
 lien vers article
 
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
 
 Art. 6k lien vers article
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
 
 Art. 8
 
@@ -1486,7 +1491,7 @@ d'intégration des personnes handicapées ( RSV 850.61.1)
 
 Art. 45 lien vers article
 Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-d'aide à la formation et au logement cantonales vaudoises ( RSV 850.03)
+d'aide à la formation et au logement cantonales vaudoises (RSV 850.03)
 
 Art. 48 lien vers article
 Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
@@ -1500,10 +1505,10 @@ Art. 54 lien vers article
 Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
 
 Art. 55a lien vers article
-Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
 
 Art. 55b lien vers article
-Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
 
 Art. 55c lien vers article
 Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
