@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Legge federale del 24 marzo 2006 sugli assegni familiari e sugli aiuti finanziari a organizzazioni familiari (Legge sugli assegni familiari, LAFam)"
 short: "LAFam"
 lang: "it"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20110901-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli assegni familiari
 836.2
 
 (Legge sugli assegni familiari, LAFam)
-del 24 marzo 2006 (Stato 1° settembre 2011)
+del 24 marzo 2006 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 116 capoversi 2 e 4 della Costituzione federale1;
@@ -173,15 +173,12 @@ d.
 
 la persona cui è applicabile l’ordinamento degli assegni familiari nel Cantone di domicilio del figlio;
 
-e.
-
-la persona con il reddito più elevato sottoposto all’AVS.
-
+e.9 la persona esercitante un’attività lucrativa dipendente con il reddito più elevato sottoposto all’AVS;
+f.10 la persona esercitante un’attività lucrativa indipendente con il reddito più
+elevato sottoposto all’AVS.
 2 Se i diritti agli assegni familiari del primo e del secondo avente diritto sono retti da
-
 ordinamenti di due diversi Cantoni, il secondo avente diritto ha diritto all’importo
-calcolato secondo l’aliquota legale minima applicabile nel suo Cantone, se maggiore
-di quella dell’altro.
+per il quale il minimo legale previsto nel suo Cantone supera quello dell’altro Cantone.11
 Art. 8
 
 Assegni familiari e contributi di mantenimento
@@ -194,29 +191,38 @@ Versamento a terzi
 
 1 Qualora gli assegni familiari non siano impiegati per provvedere alle necessità
 
-della persona cui sono destinati, quest’ultima o il suo rappresentante legale può esigere che gli assegni le siano versati, in deroga all’articolo 20 capoverso 1 LPGA9,
+della persona cui sono destinati, quest’ultima o il suo rappresentante legale può esigere che gli assegni le siano versati, in deroga all’articolo 20 capoverso 1 LPGA12,
 anche se essa non dipende dall’assistenza pubblica o privata.
 2 Su richiesta motivata, l’assegno di formazione può essere versato direttamente al
 
 figlio maggiorenne, in deroga all’articolo 20 capoverso 1 LPGA.
-Art. 10
-
-Esclusione dell’esecuzione forzata
-
-Gli assegni familiari non sottostanno all’esecuzione forzata.
 
 9
+10
+11
+12
 
+Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013
+(RU 2011 3973 4949; FF 2009 5193 5211).
+Introdotta dal n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973
+4949; FF 2009 5193 5211).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013
+(RU 2011 3973 4949; FF 2009 5193 5211).
 RS 830.1
 
 3
 
 836.2
+Art. 10
 
 Assegni familiari
 
+Esclusione dell’esecuzione forzata
+
+Gli assegni familiari non sottostanno all’esecuzione forzata.
+
 Capitolo 3: Ordinamenti sugli assegni familiari
-Sezione 1: Salariati di professioni non agricole
+Sezione 1: Persone esercitanti un’attività lucrativa non agricola13
 Art. 11
 
 Assoggettamento
@@ -225,13 +231,14 @@ Assoggettamento
 
 a.
 
-i datori di lavoro tenuti al pagamento dei contributi conformemente all’articolo 12 della legge federale del 20 dicembre 194610 sull’assicurazione per
+i datori di lavoro tenuti al pagamento dei contributi conformemente all’articolo 12 della legge federale del 20 dicembre 194614 sull’assicurazione per
 la vecchiaia e per i superstiti (LAVS); e
 
 b.
 
-i salariati il cui datore di lavoro non sottostà all’obbligo contributivo conformemente all’articolo 6 LAVS.
+i salariati il cui datore di lavoro non sottostà all’obbligo contributivo conformemente all’articolo 6 LAVS;
 
+c.15 le persone obbligatoriamente assicurate all’AVS in quanto esercitanti un’attività lucrativa indipendente.
 2 È considerato salariato chi è definito tale dalla legislazione AVS.
 
 Art. 12
@@ -240,15 +247,39 @@ Ordinamento applicabile
 
 1 Le persone assoggettate alla presente legge sono tenute ad affiliarsi a una cassa di
 
-compensazione per assegni familiari nel Cantone al cui ordinamento sugli assegni
-familiari sottostanno.
-2 I datori di lavoro sottostanno all’ordinamento sugli assegni familiari del Cantone in
+compensazione per assegni familiari nel Cantone il cui ordinamento sugli assegni
+familiari è loro applicabile. Alle persone che esercitano un’attività lucrativa indipendente si applicano in materia di affiliazione alla cassa secondo l’articolo 17 capoverso 2 lettera b le stesse norme previste per i datori di lavoro.16
+2 I datori di lavoro e le persone che esercitano un’attività lucrativa indipendente
 
-cui l’impresa ha la sua sede legale oppure, ove questa manchi, del loro Cantone di
-domicilio. Le succursali sottostanno all’ordinamento sugli assegni familiari del Cantone in cui sono situate. I Cantoni possono pattuire regolamentazioni diverse.
+sottostanno all’ordinamento sugli assegni familiari del Cantone in cui l’impresa ha la
+sua sede legale oppure, ove questa manchi, del loro Cantone di domicilio. Le succursali dei datori di lavoro sottostanno all’ordinamento sugli assegni familiari del
+Cantone in cui sono situate. I Cantoni possono pattuire regolamentazioni diverse.17
 3 I salariati il cui datore di lavoro non sottostà all’obbligo contributivo sottostanno
 
 all’ordinamento sugli assegni familiari del Cantone in cui sono registrati ai fini dell’AVS.
+
+13
+14
+15
+16
+17
+
+4
+
+Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013
+(RU 2011 3973 4949; FF 2009 5193 5211).
+RS 831.10
+Introdotta dal n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973
+4949; FF 2009 5193 5211).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013
+(RU 2011 3973 4949; FF 2009 5193 5211).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013
+(RU 2011 3973 4949; FF 2009 5193 5211).
+
+836.2
+
+Legge federale
+
 Art. 13
 
 Diritto agli assegni familiari
@@ -264,34 +295,23 @@ sottostà all’obbligo contributivo. Le prestazioni sono disciplinate dall’or
 sugli assegni familiari del Cantone di cui all’articolo 12 capoverso 3. Il diritto agli
 assegni nasce e si estingue con il diritto allo stipendio. Per il periodo successivo
 all’estinzione del diritto allo stipendio, il diritto agli assegni è disciplinato dal Consiglio federale.
+2bis Hanno diritto agli assegni familiari le persone obbligatoriamente assicurate
+all’AVS in quanto esercitanti un’attività lucrativa indipendente. Le prestazioni sono
+disciplinate dall’ordinamento sugli assegni familiari del Cantone di cui all’articolo 12 capoverso 2. Il Consiglio federale disciplina i dettagli concernenti la nascita
+e l’estinzione del diritto.18
 3 Sono versati soltanto assegni interi. Ha diritto agli assegni chi paga i contributi
 
 AVS su un reddito annuo da attività lucrativa pari almeno alla metà dell’importo
 annuo della rendita completa minima di vecchiaia dell’AVS.
-10
-
-4
-
-RS 831.10
-
-836.2
-
-Legge federale
-
 4 Il Consiglio federale disciplina:
 
 a.
 
 il diritto agli assegni e il coordinamento con altre prestazioni in caso di incapacità o impedimento al lavoro;
 
-b.
-
-la procedura e la competenza delle casse di compensazione per assegni familiari per le persone che hanno più datori di lavoro.
-
-Art. 14
-
-Casse di compensazione per assegni familiari autorizzate
-
+b.19 la procedura e la competenza delle casse di compensazione per assegni familiari per le persone che hanno più datori di lavoro e per le persone che esercitano contemporaneamente un’attività lucrativa indipendente e un’attività
+lucrativa dipendente.Art. 14 Casse di compensazione per assegni familiari
+autorizzate
 Sono organi d’esecuzione le casse di compensazione per assegni familiari:
 a.
 
@@ -312,8 +332,20 @@ Compiti delle casse di compensazione per assegni familiari
 1 Le casse di compensazione per assegni familiari sono in particolare incaricate di:
 
 a.
+18
+19
 
 fissare e versare gli assegni familiari;
+Introdotto dal n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973
+4949; FF 2009 5193 5211).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013
+(RU 2011 3973 4949; FF 2009 5193 5211).
+
+5
+
+836.2
+
+Assegni familiari
 
 b.
 
@@ -337,7 +369,13 @@ Finanziamento
 
 nistrative.
 2 I contributi sono calcolati in percentuale del reddito sottoposto all’AVS.
+3 I Cantoni decidono se all’interno della stessa cassa di compensazione per assegni
 
+familiari si applica la stessa aliquota di contribuzione ai redditi dei salariati sottoposti all’AVS e a quelli delle persone esercitanti un’attività lucrativa indipendente.20
+4 I contributi delle persone esercitanti un’attività lucrativa indipendente sono prele-
+
+vati solo sulla parte di reddito che corrisponde all’importo massimo del guadagno
+assicurato nell’assicurazione infortuni obbligatoria.21
 Art. 17
 
 Competenze dei Cantoni
@@ -349,6 +387,12 @@ ne affidano la gestione alla cassa di compensazione cantonale AVS.
 
 toni. Fatta salva la presente legge e a suo complemento, nonché tenuto conto delle
 strutture organizzative e della procedura dell’AVS, i Cantoni emanano le disposizioni necessarie. Disciplinano in particolare:
+
+20
+21
+
+6
+
 a.
 
 l’istituzione obbligatoria di una cassa cantonale di compensazione per assegni familiari;
@@ -357,12 +401,6 @@ b.
 
 l’affiliazione alla cassa e l’accertamento delle persone di cui all’articolo 11
 capoverso 1;
-
-5
-
-836.2
-
-Assegni familiari
 
 c.
 
@@ -383,6 +421,15 @@ i compiti e gli obblighi delle casse e dei datori di lavoro;
 g.
 
 le condizioni per il cambiamento di cassa;
+
+Introdotto dal n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973
+4949; FF 2009 5193 5211).
+Introdotto dal n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973
+4949; FF 2009 5193 5211).
+
+836.2
+
+Legge federale
 
 h.
 
@@ -408,7 +455,7 @@ di protezione della famiglia.
 
 Sezione 2: Persone che esercitano un’attività agricola
 Art. 18
-I salariati agricoli e i contadini indipendenti hanno diritto agli assegni familiari conformemente alla legge federale del 20 giugno 195211 sugli assegni familiari nell’agricoltura.
+I salariati agricoli e i contadini indipendenti hanno diritto agli assegni familiari conformemente alla legge federale del 20 giugno 195222 sugli assegni familiari nell’agricoltura.
 
 Sezione 3: Persone prive di attività lucrativa
 Art. 19
@@ -418,10 +465,13 @@ Diritto agli assegni familiari
 1 Le persone obbligatoriamente assicurate all’AVS che, nell’AVS, figurano come
 
 persone senza attività lucrativa sono considerate prive di attività lucrativa. Esse hanno diritto agli assegni familiari conformemente agli articoli 3 e 5. L’articolo 7 capoverso 2 non è applicabile. È competente il Cantone di domicilio.
+1bis Le persone obbligatoriamente assicurate all’AVS, in quanto salariati o esercitanti
+un’attività lucrativa indipendente e che non raggiungono il reddito minimo di cui
+all’articolo 13 capoverso 3 sono altresì considerate prive di attività lucrativa.23
 2 Il diritto agli assegni familiari è vincolato alla condizione che il reddito imponibile
-
 non ecceda il 150 per cento di una rendita massima completa di vecchiaia dell’AVS
 e che non vengano riscosse prestazioni complementari all’AVS/AI.
+
 Art. 20
 
 Finanziamento
@@ -429,19 +479,23 @@ Finanziamento
 1 Gli assegni familiari per le persone prive di attività lucrativa sono finanziati dai
 
 Cantoni.
-11
 
-6
+22
+23
 
 RS 836.1
+Introdotto dal n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973
+4949; FF 2009 5193 5211).
+
+7
 
 836.2
 
-Legge federale
+Assegni familiari
 
 2 I Cantoni possono disporre che le persone prive di un’attività lucrativa paghino un
 
-contributo in percentuale dei loro contributi AVS, nella misura in cui questi eccedono il contributo minimo di cui all’articolo 10 LAVS12.
+contributo in percentuale dei loro contributi AVS, nella misura in cui questi eccedono il contributo minimo di cui all’articolo 10 LAVS24.
 Art. 21
 
 Competenze dei Cantoni
@@ -449,7 +503,7 @@ Competenze dei Cantoni
 Fatta salva la presente legge e a suo complemento, i Cantoni emanano le disposizioni necessarie riguardo alle rimanenti condizioni per la concessione degli assegni
 familiari, all’organizzazione e al finanziamento.
 
-Capitolo 3a:13 Registro degli assegni familiari
+Capitolo 3a:25 Registro degli assegni familiari
 Art. 21a
 
 Scopo
@@ -491,9 +545,11 @@ Obbligo di notifica
 I seguenti servizi notificano immediatamente all’Ufficio centrale di compensazione i
 dati necessari alla gestione del registro degli assegni familiari:
 
-12
-13
-14
+24
+25
+26
+
+8
 
 a.
 
@@ -502,25 +558,23 @@ le casse di compensazione, per assegni familiari ai sensi dell’articolo 14;
 b.
 
 le casse di disoccupazione ai sensi degli articoli 77 e 78 della legge del
-25 giugno 198214 sull’assicurazione contro la disoccupazione;
+25 giugno 198226 sull’assicurazione contro la disoccupazione;
 
 RS 831.10
 Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 15 ott. 2010 (RU 2010 4491;
 FF 2009 5289).
 RS 837.0
 
-7
-
 836.2
 
-Assegni familiari
+Legge federale
 
 c.
 
 le casse di compensazione AVS, per l’adempimento dei loro compiti
-secondo l’articolo 13 della legge federale del 20 giugno 195215 sugli assegni
+secondo l’articolo 13 della legge federale del 20 giugno 195227 sugli assegni
 familiari nell’agricoltura e l’articolo 60 capoverso 1 della legge federale del
-19 giugno 195916 su l’assicurazione per l’invalidità;
+19 giugno 195928 su l’assicurazione per l’invalidità;
 
 d.
 
@@ -559,47 +613,47 @@ Art. 22
 
 Particolarità del contenzioso
 
-In deroga all’articolo 58 capoversi 1 e 2 LPGA17, i ricorsi contro le decisioni delle
+In deroga all’articolo 58 capoversi 1 e 2 LPGA29, i ricorsi contro le decisioni delle
 casse di compensazione per assegni familiari sono giudicati dal tribunale delle assicurazioni del Cantone il cui ordinamento sugli assegni familiari è applicabile.
 Art. 23
 
 Disposizioni penali
 
-Gli articoli 87–91 LAVS18 sono applicabili alle persone che violano le prescrizioni
+Gli articoli 87–91 LAVS30 sono applicabili alle persone che violano le prescrizioni
 della presente legge in uno dei modi specificati in dette disposizioni.
 
-15
-16
-17
-18
-
-8
+27
+28
+29
+30
 
 RS 836.1
 RS 831.20
 RS 830.1
 RS 831.10
 
+9
+
 836.2
 
-Legge federale
+Assegni familiari
 
 Capitolo 5: Rapporto con il diritto europeo
 Art. 24
-1 Alle persone designate nell’articolo 2 del Regolamento CEE n. 1408/7119 e per
+1 Alle persone designate nell’articolo 2 del Regolamento CEE n. 1408/7131 e per
 quanto concerne le prestazioni previste nell’articolo 4 di tale regolamento, nella
 misura in cui rientrino nel campo d’applicazione della presente legge, sono pure
 applicabili:
 
-a.20 l’Accordo del 21 giugno 199921 tra la Confederazione Svizzera, da una
+a.32 l’Accordo del 21 giugno 199933 tra la Confederazione Svizzera, da una
 parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera
 circolazione delle persone, nella versione dei Protocolli del 26 ottobre
-200422 e del 27 maggio 200823 relativi all’estensione dell’Accordo ai nuovi
+200434 e del 27 maggio 200835 relativi all’estensione dell’Accordo ai nuovi
 Stati membri della Comunità europea, il suo Allegato II e i regolamenti n.
-1408/71 e n. 574/7224 nelle loro versioni rivedute;
+1408/71 e n. 574/7236 nelle loro versioni rivedute;
 b.
 
-la Convenzione del 4 gennaio 196025 istitutiva dell’Associazione europea di
+la Convenzione del 4 gennaio 196037 istitutiva dell’Associazione europea di
 libero scambio, nella versione dell’Accordo di emendamento del 21 giugno
 2001, il suo Allegato K con la rispettiva appendice 2, nonché i regolamenti
 CEE n. 1408/71 e n. CE 574/72 nelle loro versioni rivedute.
@@ -614,48 +668,47 @@ Art. 25
 Applicabilità della legislazione sull’AVS
 
 Le disposizioni della legislazione sull’AVS, con le loro eventuali deroghe alla
-LPGA26, si applicano per analogia:
+LPGA38, si applicano per analogia:
 a.
-19
+31
 
-20
+32
 
-21
-22
-23
-24
+33
+34
+35
+36
 
-25
-26
-27
+37
+38
+39
 
-al trattamento di dati personali (art. 49a LAVS27);
+10
 
-Regolamento (CEE) n. 1408/71 del Consiglio del 14 giu. 1971 relativo
-all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori
-autonomi e ai loro familiari che si spostano all’interno della Comunità; nell’ultima
-versione vigente dell’Acc. sulla libera circolazione delle persone (RS 0.831.109.268.1),
-rispettivamente della Conv. AELS riveduta (RS 0.632.31).
+al trattamento di dati personali (art. 49a LAVS39);
+
+R (CEE) n. 1408/71 del Consiglio del 14 giu. 1971 relativo all’applicazione dei regimi di
+sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
+spostano all’interno della Comunità; nell’ultima versione vigente dell’Acc. sulla libera
+circolazione delle persone (RS 0.831.109.268.1), rispettivamente della Conv. AELS
+riveduta (RS 0.632.31).
 Nuovo testo giusta l’art. 3 n. 10 del DF del 13 giu. 2008 (rinnovo dell’Acc. sulla libera
 circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal
 1° giu. 2009 (RU 2009 2411; FF 2008 1823).
 RS 0.142.112.681
 RU 2006 995
 RS 0.142.112.681.1
-Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
-di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
-sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
-spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
-circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
+R (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza
+sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano
+all’interno della Comunità; nella versione in vigore dell’Acc. sulla libera circolazione
+delle persone (RS 0.831.109.268.11), risp. dell’Acc. AELS riveduto.
 RS 0.632.31
 RS 830.1
 RS 831.10
 
-9
-
 836.2
 
-Assegni familiari
+Legge federale
 
 b.
 
@@ -673,11 +726,11 @@ e.
 
 al tasso degli interessi di mora e degli interessi rimunerativi;
 
-f.28
+f.40
 
 al numero d’assicurato AVS (art. 50c LAVS);
 
-g.29 all’utilizzazione sistematica del numero d’assicurato AVS (art. 50d LAVS).
+g.41 all’utilizzazione sistematica del numero d’assicurato AVS (art. 50d LAVS).
 Art. 26
 
 Prescrizioni dei Cantoni
@@ -698,7 +751,7 @@ Disposizioni d’esecuzione
 1 Il Consiglio federale è incaricato dell’esecuzione. Emana le disposizioni d’esecu-
 
 zione necessarie per un’applicazione uniforme.
-2 Per espletare la sua funzione di vigilanza secondo l’articolo 76 LPGA30, il Consi-
+2 Per espletare la sua funzione di vigilanza secondo l’articolo 76 LPGA42, il Consi-
 
 glio federale può incaricare l’Ufficio federale delle assicurazioni sociali di impartire
 istruzioni agli organi cui sono affidati compiti d’attuazione della presente legge e di
@@ -708,7 +761,7 @@ Art. 28
 Modifica del diritto vigente
 
 Le modifiche del diritto vigente sono disciplinate nell’allegato.
-Art. 28a31
+Art. 28a43
 
 Disposizioni transitorie della modifica del 18 giugno 2010
 
@@ -720,12 +773,10 @@ presente modifica.
 2 Il Consiglio federale definisce i dettagli della prima notifica di dati all’Ufficio cen-
 
 trale di compensazione.
-28
-29
-30
-31
-
-10
+40
+41
+42
+43
 
 Introdotta dal n. I della LF del 18 giu. 2010, in vigore dal 15 ott. 2010 (RU 2010 4491;
 FF 2009 5289).
@@ -735,11 +786,12 @@ RS 830.1
 Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 15 ott. 2010 (RU 2010 4491;
 FF 2009 5289).
 
+11
+
 836.2
+Art. 28b44
 
-Legge federale
-
-Art. 28b32
+Assegni familiari
 
 Disposizione transitoria della modifica del 18 marzo 2011
 
@@ -755,31 +807,36 @@ Referendum ed entrata in vigore
 
 alla scadenza inutilizzata del termine di referendum o il primo giorno del quarto
 mese dopo l’accettazione della legge in votazione popolare.
-Data dell’entrata in vigore: 1° gennaio 200933
+Data dell’entrata in vigore: 1° gennaio 200945
 Art. 17 e 26 cpv. 3: 1° marzo 2007
 
-32
-33
+44
+45
+
+12
 
 Introdotto dal n. I della LF del 18 mar. 2011, in vigore dal 1° set. 2011 (RU 2011 3973;
 FF 2009 5193 5211).
 DCF del 31 ott. 2007.
 
-11
+Legge federale
 
 836.2
-
-Assegni familiari
-
 Allegato
 (art. 28)
 
 Modifica del diritto vigente
 Le leggi federali qui appresso sono modificate come segue:
-...34
+...46
 
-34
-
-12
+46
 
 Le mod. possono essere consultate alla RU 2008 131.
+
+13
+
+836.2
+
+14
+
+Assegni familiari
