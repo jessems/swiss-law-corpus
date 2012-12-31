@@ -1,21 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "923.52"
-title: "Reglement über die Ausübung der Fischerei im Neuenburgersee in den Jahren 2010, 2011 und 2012"
+title: "Reglement über die Ausübung der Fischerei im Neuenburgersee in den Jahren 2013, 2014 und 2015"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/27680/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/27684/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5933"
 format: "pdf"
 ---
 
 923.52
 Reglement
-vom 24. April 2009
+vom 30. August 2012
 
 über die Ausübung der Fischerei im Neuenburgersee in den
-Jahren 2010, 2011 und 2012
-
+Jahren 2013, 2014 und 2015
 Die Interkantonale
 Neuenburgersee
 
@@ -30,8 +29,8 @@ Fischerei
 im
 
 gestützt auf das Bundesgesetz vom 21. Juni 1991 über die Fischerei;
-gestützt auf die eidgenössische Verordnung vom 24. November 1993 zum
-Bundesgesetz über die Fischerei;
+gestützt auf die Verordnung vom 24. November 1993 zum Bundesgesetz
+über die Fischerei;
 gestützt auf die eidgenössische Tierschutzverordnung vom 23. April 2008;
 gestützt auf das Konkordat vom 19. Mai 2003 über die Fischerei im
 Neuenburgersee;
@@ -42,11 +41,17 @@ erlässt folgende Bestimmungen:
 1. KAPITEL
 Fanggeräte für die Berufsfischerei
 Art. 1
+
 Spezialberufspatent
-1 Die Inhaber eines Patents B dürfen höchstens die Hälfte der in den
-Artikeln 4–10 und 12–14 bewilligten Fischereigeräte verwenden.
+
+1 Die
+
+Inhaber eines Patents B dürfen höchstens die Hälfte der in den
+Artikeln 4–10, 12 und 13 bewilligten Fischereigeräte verwenden.
+
 2 Sie dürfen keine Zugnetze verwenden.
 3 Sie dürfen höchstens die Hälfte der Netze verwenden, die höher als 2 m
+
 sind. Ist die Anzahl der Geräte ungerade, so wird sie aufgerundet. Sie
 dürfen jedoch die ganze Zahl der frei treibenden Schwebnetze verwenden,
 die den Inhabern eines Patents A bewilligt werden.
@@ -58,7 +63,7 @@ Zugnetz
 
 1
 
-Ausübung der Fischerei im Neuenburgersee – Interkantonales R
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
 
 923.52
 
@@ -70,6 +75,7 @@ Teil.
 3 Das Zugnetz muss unmittelbar nach dem Setzen gehoben werden; es darf
 nicht geschleppt werden.
 4 Die Verwendung des Zugnetzes ist verboten:
+
 a) vom 1. Oktober bis 31. Dezember sowie an Sonntagen;
 b) in den Teilen des Sees, die weniger als 40 m tief sind;
 c) von einem verankerten Wasserfahrzeug oder von zwei oder mehreren
@@ -78,8 +84,10 @@ Art. 3
 
 Andere Netze
 a) Allgemeines
+
 1 Nur die Netze nach den Artikeln 4–10 dürfen verwendet werden.
 2 Ihre Merkmale und ihre Verwendung werden wie folgt festgesetzt:
+
 a) Das einfache Netz darf nicht länger als 100 m und nicht höher als 10 m
 sein. Es kann als Bodennetz oder als Schwebnetz verwendet werden.
 b) Das Spiegelnetz darf nicht länger als 100 m und nicht höher als 2 m
@@ -96,17 +104,14 @@ a) 25 Einheiten mit einer Maschenweite von 50 mm oder mehr;
 b) 60 Einheiten mit einer Maschenweite unter 40 mm.
 Art. 4
 b) Bodennetze für den Fang von Barschen (Egli)
-Der Gebrauch des Bodennetzes für den Fang von Barschen (Egli)
+1 Der Gebrauch des Bodennetzes für den Fang von Barschen (Egli)
 unterliegt folgenden Einschränkungen:
 a) Die Maschenweite muss mindestens 23 mm und darf höchstens 29,9
 mm betragen.
 b) Es darf nicht mehr als 2 m hoch sein.
-
-1
-
 2
 
-Ausübung der Fischerei im Neuenburgersee – Interkantonales R
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
 
 923.52
 
@@ -135,28 +140,27 @@ Sees;
 5. vom 15. bis 31. Oktober: 30 m;
 6. vom 1. bis 30. November: 60 m.
 2 Wenn die Beifänge, namentlich von Felchen, zu zahlreich werden, kann
+
 die Technische Kommission andere Wassertiefen festlegen.
 3 Artikel 6 bleibt vorbehalten.
+
 Art. 5
-
 c) Bodennetz mit 33–39,9 mm Maschenweite
-
 1 Der Gebrauch des Bodennetzes mit 33–39,9 mm Maschenweite unterliegt
-
 folgenden Einschränkungen:
 a) Es dürfen höchstens 40 dieser Netze mit einer Maximalhöhe von 2 m
 und höchstens 6, die höher als 2 m sind, gesetzt werden. Wenn die 2
-über 2 m hohen Schwebnetze, die in Artikel 9 vorgesehen sind, nicht
-verwendet werden, können sie durch 2 über 2 m hohe Bodennetze
-ersetzt werden, die im Kontingent der 40 Bodennetze enthalten sein
-müssen.
+über 2 m hohen Schwebnetze nach Artikel 9 nicht verwendet werden,
+können sie durch 2 über 2 m hohe Bodennetze ersetzt werden, die im
+Kontingent der 40 Bodennetze enthalten sein müssen.
 b) Dieses Netz darf während der Schonzeit der Bondelle nicht verwendet
 werden.
 c) Wenn die Maximalhöhe dieses Netzes 2 m beträgt, muss es in
 mindestens 40 m Tiefe gesetzt werden.
+
 3
 
-Ausübung der Fischerei im Neuenburgersee – Interkantonales R
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
 
 923.52
 
@@ -164,11 +168,10 @@ d) Wenn dieses Netz über 2 m hoch ist, muss es in mindestens 25 m Tiefe
 gesetzt werden. Vom 1. Oktober bis 30. November muss es in einer
 Mindesttiefe von 40 m gesetzt werden.
 2 Artikel 6 bleibt vorbehalten.
+
 Art. 6
 
 d) Bodennetz für den Fang von Cypriniden (Weissfischen)
-
-1
 
 Nebst den Netzen nach den Artikeln 4 und 5 dürfen höchstens 10
 Bodennetze mit einer Maximalhöhe von 2 m und einer Maschenweite
@@ -178,20 +181,23 @@ September bis 31. Oktober in höchstens 5 m Tiefe gestattet.
 3 Wenn die Fischereibedingungen es erlauben, kann die Technische
 Kommission die Verwendung dieser Netze vom 1. September bis 31.
 Oktober bis in einer Tiefe von höchstens 10 m erlauben.
+1
+
 Art. 7
 e) Bodennetz mit 40–49,9 mm Maschenweite
 Der Gebrauch des Bodennetzes mit 40–49,9 mm Maschenweite unterliegt
 folgenden Einschränkungen:
 a) Das Netz darf nicht höher als 2 m sein.
 b) Es dürfen nicht mehr als 10 dieser Netze gesetzt werden.
-c) Die Verwendung dieses Netzes ist vom 15. Oktober bis zum Ende der
-Schonzeit der Bondelle nicht gestattet.
-d) Ab der Eröffnung der Fischerei der Bondelle bis zum 31. Mai muss
+c) Dieses Netz darf vom 15. Oktober bis 31. Dezember nicht verwendet
+werden.
+d) Vom 1. Januar bis Ende Februar ist der Gebrauch von höchstens 10
+Netzen mit einer Mindestmaschenweite von 45 mm erlaubt. Diese
+Netze dürfen in höchstens 40 m Tiefe gesetzt werden.
+e) Ab der Eröffnung der Fischerei der Bondelle bis zum 31. Mai muss
 dieses Netz in mindestens 10 m Tiefe gesetzt werden.
 Art. 8
-
 f) Bodennetz mit 50 mm Maschenweite und mehr
-
 Der Gebrauch des Bodennetzes mit einer Mindestmaschenweite von 50 mm
 unterliegt folgenden Einschränkungen:
 a) Es dürfen nicht mehr als 20 dieser Netze gesetzt werden.
@@ -200,23 +206,18 @@ Oktober dürfen 5 dieser Netze jedoch eine Maximalhöhe von 5 m
 aufweisen.
 c) Dieses Netz darf vom 15. Oktober bis 31. Dezember nicht verwendet
 werden.
-d) Vom 1. Januar bis zum Ende der Schonzeit der Bondelle dürfen diese
-Netze in höchstens 40 m Tiefe gesetzt werden.
-e) Vom 15. März bis 15. April ist die Anzahl der Netze überall auf 10
-beschränkt.
+
 4
 
-Ausübung der Fischerei im Neuenburgersee – Interkantonales R
-
-Art. 9
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
 
 923.52
 
+d) Vom 15. März bis 15. April ist die Anzahl der Netze überall auf 10
+beschränkt.
+Art. 9
 g) Verankertes Schwebnetz
-
-1
-
-Die Verwendung des verankerten Schwebnetzes unterliegt folgenden
+1 Die Verwendung des verankerten Schwebnetzes unterliegt folgenden
 Einschränkungen:
 a) Die Maschenweite dieses Netzes muss zwischen 33 und 39,9 mm
 betragen.
@@ -226,7 +227,7 @@ Bojen gekennzeichnet sein; die Anker dürfen ohne Netz während
 höchstens 48 Stunden im Wasser gelassen werden.
 d) Es darf während der Schonzeit der Bondelle nicht verwendet werden.
 e) Ab der Eröffnung der Fischerei der Bondelle bis zum 30. April dürfen
-höchstens 4 solcher Netze gesetzt werden und zwar nur in Teilen des
+höchstens 4 solcher Netze gesetzt werden, und zwar nur in Teilen des
 Sees mit einer Wassertiefe von mindestens 50 m. Das obere Ende des
 Netzes muss mehr als 20 m unter der Wasseroberfläche liegen.
 f) Vom 1. Mai bis 30. September dürfen 2 dieser Netze gesetzt werden,
@@ -239,28 +240,26 @@ Wassertiefe von mindestens 50 m. Das obere Ende des Netzes muss
 mehr als 20 m unter der Wasseroberfläche liegen.
 h) Bei zu starkem Fischereidruck kann die Technische Kommission die
 Anzahl dieser Netze beschränken.
-2 Was das Setzen der Netze betrifft, so sind die in diesem Artikel
-festgelegten Daten für die Eröffnung der Fischerei ab dem Mittag des
-Vortags zu verstehen.
+2 Die in diesem Artikel festgelegten Daten für die Eröffnung der Fischerei
+sind für das Setzen der Netze ab dem Mittag des Vortags zu verstehen.
+
 Art. 10
-
 h) Frei treibendes Schwebnetz
-
 Der Gebrauch des frei treibenden Schwebnetzes unterliegt folgenden
 Einschränkungen:
 a) Die Maschenweite dieses Netzes muss mindestens 50 mm betragen,
 abgesehen von 5 hohen Netzen des Kontingents, deren
 Mindestmaschenweite 45 mm betragen darf.
 b) Es darf nicht verankert sein.
-c) Die Sätze müssen in gerader Linie und senkrecht zur grossen Achse des
-Sees gesetzt werden.
 
 5
 
-Ausübung der Fischerei im Neuenburgersee – Interkantonales R
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
 
 923.52
 
+c) Die Sätze müssen in gerader Linie und senkrecht zur grossen Achse des
+Sees gesetzt werden.
 d) Die Verwendung dieses Netzes ist vom 1. Januar bis 30. April und vom
 1. Oktober bis 31. Dezember nicht gestattet.
 e) Dieses Netz darf nur in den Teilen des Sees mit einer Wassertiefe von
@@ -280,56 +279,41 @@ a) Allgemeines
 Durchmesser dürfen 1,25 m nicht überschreiten.
 2 Sie kann einen oder zwei Eingänge haben.
 3 Die Maschenweite muss mindestens 23 mm betragen.
+
 Art. 12
 
-b) Reusen mit 23–39,9 mm Maschenweite
+b) Gebrauch der Reusen
 
-Der Gebrauch der Reuse mit 23–39,9 mm Maschenweite unterliegt
-folgenden Einschränkungen:
-a) Vom 15. April bis 31. Mai dürfen höchstens 4 dieser Reusen gesetzt
-werden.
+Der Gebrauch der Reusen unterliegt folgenden Einschränkungen:
+a) Vom 15. April bis 31. Mai dürfen höchstens 4 Reusen gesetzt werden.
 b) Ausserhalb dieses Zeitraums dürfen höchstens 10 Reusen gesetzt
 werden, und zwar in einer Tiefe von höchstens 39 m.
 c) Jeweils 2 Reusen müssen mit einem Nylonseil mit einem Durchmesser
 von mindestens 5 mm verbunden werden.
+d) Der Gebrauch von Reusen von mindestens 40 mm ist vom 15. März bis
+15. April untersagt.
 Art. 13
-
-c) Reusen mit einer Mindestmaschenweite von 40 mm
-
-Der Gebrauch von Reusen mit einer Mindestmaschenweite von 40 mm ist
-vom 15. März bis 15. April untersagt. Ausserhalb dieses Zeitraums dürfen
-nicht mehr als 10 solcher Reusen gesetzt werden.
-Art. 14
-
-d) Krebsreusen
-
+c) Krebsreusen
 Die Inhaber eines Patents A dürfen höchstens 6 Krebsreusen mit einem
 einheitlichen Volumen von höchstens 100 l und zwei Eingängen benützen.
-
+Art. 14
+Pflicht, die Geräte zu heben
+1 Die Patentinhaber müssen ihre Fischereigeräte innert 48 Stunden heben.
+Diese Frist beträgt 24 Stunden für Geräte, die Reuse ausgenommen, die
 6
 
-Ausübung der Fischerei im Neuenburgersee – Interkantonales R
-
-Art. 15
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
 
 923.52
 
-Pflicht, die Geräte zu heben
-
-1 Die Patentinhaber müssen ihre Fischereigeräte innert 48 Stunden heben.
-
-Diese Frist beträgt 24 Stunden für Geräte, die Reuse ausgenommen, die
 innerhalb des Zeitraums vom 1. Mai bis 30. September in weniger als 20 m
 Tiefe gesetzt wurden.
-2 Wenn sie diese Frist aus den in Artikel 29 des Konkordats vom 19. Mai
-2003 über die Fischerei im Neuenburgersee (das Konkordat) genannten
-Gründen nicht einhalten können, melden sie dies dem Fischereiaufseher.
-Art. 16
-
+2 Wenn sie diese Frist aus den Gründen nach Artikel 29 des Konkordats
+vom 19. Mai 2003 über die Fischerei im Neuenburgersee (das Konkordat)
+nicht einhalten können, melden sie dies dem Fischereiaufseher.
+Art. 15
 Kennzeichnung der Fischereigeräte
-
 1 Jedes Kennzeichen muss mit dem Namen und Vornamen des Eigentümers
-
 der Fischereigeräte versehen sein, unabhängig davon, ob die Netze gesetzt
 sind oder nicht.
 2 Isoliert gesetzte Bodennetze müssen mit einer Boje von mindestens 5 l
@@ -353,45 +337,52 @@ ragt und mit dem Grossbuchstaben «N» versehen ist.
 8 Die Bojen oder Kennzeichen dürfen nur mit einer Kette oder einem
 Metallkabel befestigt werden, wenn die ersten 2 m der Kette bzw. des
 Kabels unter der Wasseroberfläche durch eine steife Hülle geschützt sind.
-
-7
-
-Ausübung der Fischerei im Neuenburgersee – Interkantonales R
-
-923.52
-
 2. KAPITEL
 Fanggeräte für die Berufs- und Sportfischerei
-Art. 17
+Art. 16
 Angelhaken
 Angeln und Schnüre dürfen nur mit einfachen, doppelten oder dreifachen
 Angelhaken versehen sein.
-Art. 18
+
+7
+
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
+
+Art. 17
+
+923.52
 
 Angeln mit Widerhaken
 
 1 Angeln mit Widerhaken dürfen nicht verwendet werden.
 2 Berufsfischer und Sportfischer, die Inhaber eines Sachkundenachweises
-
 sind, dürfen Angeln mit Widerhaken jedoch verwenden für:
-a) die Gamben- (Hegenen-) Fischerei;
-b) die Senkangelfischerei für den Fang von Felchen;
-c) die Schleppangelfischerei;
-d) die Fischerei mit lebenden Köderfischen;
-e) die Fischerei mit dem Schäubli, unter der Bedingung, dass der Fischer
-das Gerät aus der Nähe überwacht und die erlaubten Gewässerteile
-nicht verlässt.
+
+–
+
+die Gamben- (Hegenen-) Fischerei;
+
+–
+
+die Schleppangelfischerei;
+
+–
+
+die Fischerei mit lebenden Köderfischen.
+
 3 Berufsfischer, die Inhaber eines Patents A oder B sind, dürfen Angeln mit
+
 Widerhaken zudem für die Fischerei mit der Setzschnur und der
 Schwebschnur verwenden.
-Art. 19
+Art. 18
+
 Schnur
-Die Inhaber eines Berufspatents dürfen beliebig viele Schäubli,
-Setzschnüre und Schwebschnüre verwenden, wobei letztere höchstens 500
-Angelhaken aufweisen dürfen.
-2 Die Inhaber eines Sportfischereipatents dürfen höchstens 8 Schäubli
-verwenden.
-3 Die Inhaber eines Sportfischereipatents dürfen nur eine Setzschnur
+
+1 Die Inhaber eines Berufspatents dürfen beliebig viele Setzschnüre und
+
+Schwebschnüre verwenden, wobei letztere höchstens 500 Angelhaken
+aufweisen dürfen.
+2 Die Inhaber eines Sportfischereipatents dürfen nur eine Setzschnur
 verwenden, wobei folgende Vorschriften zu beachten sind:
 a) Die Schnur darf nicht länger als 30 m sein und die Anzahl Angelhaken
 ist auf 20 beschränkt.
@@ -401,31 +392,38 @@ verwendet werden.
 c) Sie muss spätestens um 6 Uhr (Sommerzeit) und um 8 Uhr (Winterzeit)
 gehoben werden; am Abend muss sie spätestens um 20 Uhr
 (Sommerzeit) und um 17 Uhr (Winterzeit) gesetzt werden.
-1
-
-8
-
-Ausübung der Fischerei im Neuenburgersee – Interkantonales R
-
-923.52
-
 d) Sie muss in einer Wassertiefe von mindestens 15 m und höchstens 30 m
 auf dem Grund gesetzt werden.
 e) Die Verwendung der Setzschnur ist nur gestattet im Teil des Sees
 östlich der Geraden, die die Einmündung des Arnon (Koord.
-542.325/186.250) mit dem Hafen von Yvonand verbindet (Koord.
-545.850/184.175), und westlich der Geraden, die den Hafen von
-Neuenburg (Koord. 561.625/204.425) mit der Panzerabwehrüberbauung
-zwischen Cudrefin und Champmartin (Koord. 566.400/200.100)
-verbindet. Die Schnur darf ausserdem innerhalb des von den
-Koordinaten 559.000/196.000, 562.000/199.000, 560.000/201.000 und
-557.000/198.000 gebildeten Quadrats (einschliesslich der Untiefen von
-«La Motte») nicht gesetzt werden.
+542.325/186.250) mit dem Hafen von Yvonand (Koord.
+545.850/184.175) verbindet, und westlich der Geraden, die den Hafen
+von
+Neuenburg
+(Koord.
+561.625/204.425)
+mit
+der
+Panzerabwehrüberbauung zwischen Cudrefin und Champmartin
+(Koord. 566.400/200.100) verbindet. Die Schnur darf ausserdem
+innerhalb des von den Koordinaten 559.000/196.000, 562.000/199.000,
+560.000/201.000
+und
+557.000/198.000
+gebildeten
+Quadrats
+(einschliesslich der Untiefen von «La Motte») nicht gesetzt werden.
 f) Sie muss senkrecht zum Ufer gesetzt werden.
+8
+
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
+
+923.52
+
 g) Sie muss verankert und an jedem Ende mit einer Boje von mindestens 5
 l, die mit dem Namen des Eigentümers versehen ist, gekennzeichnet
 sein.
-Art. 20
+Art. 19
 
 Angeln
 a) Allgemeines
@@ -438,29 +436,17 @@ Fischer entfernt sein.
 Angeln gefischt werden.
 4 Nur die Schleppangel darf von einem absichtlich getriebenen
 Wasserfahrzeug aus verwendet werden.
-Art. 21
+Art. 20
 
 b) Senkangel
 
-1 Es darf nur eine Senkangel verwendet werden.
-2 Eine Gambe, die dem Fang von Felchen dient, gilt als Senkangel. Die
-
-Köder müssen jedoch mehr als 20 m unter der Wasseroberfläche liegen.
-Art. 22
-
-c) Gambe für den Fang von Barschen
-
+Es darf nur eine Senkangel verwendet werden.
+Art. 21
+c) Gambe für den Fang von Barschen (Egli) und Felchen
 Es darf nur eine Gambe verwendet werden, und zwar unter folgenden
 Bedingungen:
-a) Sie darf vom 15. April bis 30. Juni und vom 31. Oktober bis zum
+a) Sie darf vom 15. April bis 31. Mai und vom 1. November bis zum
 letzten Tag im Februar nicht verwendet werden.
-
-9
-
-Ausübung der Fischerei im Neuenburgersee – Interkantonales R
-
-923.52
-
 b) Sie darf mit höchstens 6 einfachen Angelhaken verwendet werden.
 c) Ihre Verwendung von einem verankerten oder absichtlich getriebenen
 Wasserfahrzeug aus ist nicht gestattet, und es ist verboten, das
@@ -470,12 +456,18 @@ d) Das Werfen mit der Gambe von einem Wasserfahrzeug aus ist
 verboten.
 e) Die Beschwerung der Gambe darf nur am Ende der Angel oder
 oberhalb des letzten Hakens angebracht werden.
-Art. 23
+f) Bei der Gambe, die dem Fang von Felchen dient, müssen die Köder
+mehr als 20 m unter der Wasseroberfläche liegen.
 
+9
+
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
+
+923.52
+
+Art. 22
 d) Schleppangel
-
 1 Die Schleppangel darf vom 1. November bis zum Ende der Schonzeit der
-
 Forelle und des Seesaiblings sowie am ersten Sonntag nach dem Ende
 dieser Schonzeit nicht verwendet werden.
 2 Jeder Köder darf mit höchstens 5 Angelhaken versehen sein. Die
@@ -484,22 +476,24 @@ Angelhaken müssen direkt am Köder befestigt werden.
 Wasserfahrzeug Ersatzangeln mitführen, an denen kein Köder befestigt ist.
 4 In Anwendung von Artikel 53 Abs. 2 der Bundesverordnung vom 8.
 November 1978 über die Schifffahrt auf schweizerischen Gewässern haben
-die Inhaber eines Patentes C das Recht, ausschliesslich im Rahmen der
+die Inhaber eines Patents C das Recht, ausschliesslich im Rahmen der
 Ausübung der Schleppangelfischerei innerhalb der inneren Uferzone
 parallel zum Ufer zu fahren, vorausgesetzt, dass das Wasserfahrzeug die
 vorgeschriebene Kennzeichnung trägt. Die Höchstgeschwindigkeit ist auf
 10 km/h beschränkt.
 5 Die Bestimmungen über Schongebiete oder die Wasser- und
 Zugvogelreservate von internationaler Bedeutung bleiben vorbehalten.
-Art. 24
+Art. 23
+
 e) Andere Angeln
+
 Es dürfen höchstens 3 Schwebangeln, 1 Setzangel und 1 Wurfangel
 verwendet werden.
 2 Die Wurfangel darf mit nur einem Köder mit höchstens 3 Angelhaken
 versehen sein, unter der Bedingung, dass diese am Köder befestigt sind.
 1
 
-Art. 25
+Art. 24
 
 Köderflasche
 
@@ -508,21 +502,20 @@ Köderflasche
 
 die der Fischer für den persönlichen Gebrauch benötigt.
 
+Art. 25
+Kescher oder Feumer
+Der Kescher oder Feumer darf nur dazu verwendet werden, um den mit
+einem anderen Gerät gefangenen Fisch aus dem Wasser zu ziehen.
+
 10
-
-Ausübung der Fischerei im Neuenburgersee – Interkantonales R
-
-Art. 26
 
 923.52
 
-Kescher oder Feumer
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
 
-Der Kescher oder Feumer darf nur dazu verwendet werden, um den mit
-einem anderen Gerät gefangenen Fisch aus dem Wasser zu ziehen.
 3. KAPITEL
 Schutz von Fischen und Krebsen
-Art. 27
+Art. 26
 
 Fangmindestmasse und Schonzeit
 
@@ -530,6 +523,8 @@ Fangmindestmasse und Schonzeit
 
 oder wenn er das folgende, von der Kopfspitze zum normal ausgebreiteten
 Schwanzende gemessene Mindestmass nicht erreicht, gefangen werden:
+Art
+
 Schonzeit
 
 Fangmindestmass
@@ -544,37 +539,27 @@ Seesaibling
 
 nach Absatz 2 dieses Artikels
 
-25 cm
-
-Äsche
-
-vom 1. März bis 15. Mai
-
-28 cm
+30 cm
 
 Bondelle
 
-Für die Ausübung der
-Berufsfischerei:
+Für die Ausübung der Berufsfischerei:
 vom 1. Dezember bis zum von der
-Technischen Kommission
-festgelegten Datum, jedoch
-mindestens bis 15. Januar
+Technischen Kommission festgelegten
+Datum, jedoch mindestens bis 15. Januar
 
 25 cm
 
 Palée
 
-Für die Ausübung der
-Berufsfischerei:
+Für die Ausübung der Berufsfischerei:
 vom 15. Oktober bis 31. Dezember
 
 30 cm
 
 Felchen
 
-Für die Ausübung der
-Sportfischerei:
+Für die Ausübung der Sportfischerei:
 vom 15. Oktober bis Ende Februar
 
 25 cm
@@ -593,34 +578,21 @@ vom 15. Mai bis 15. Juni
 
 Barsch (Egli)
 
-Für die Ausübung der
-Berufsfischerei:
-–
-Für die Ausübung der
+vom 15. April bis 31. Mai
 
 15 cm
-kein
-
-11
-
-923.52
-
-Ausübung der Fischerei im Neuenburgersee – Interkantonales R
-
-Schonzeit
-
-Fangmindestmass
-
-Sportfischerei:
-–
-
-Mindestmass
 
 Aal
 
 –
 
 50 cm
+
+Äsche
+
+das ganze Jahr
+
+–
 
 Bitterling
 
@@ -634,10 +606,10 @@ das ganze Jahr
 
 –
 
-2
-
 Die Schonzeit für die Forelle und den Seesaibling wird wie folgt
 festgesetzt:
+2
+
 Erster Tag
 der Schonzeit
 
@@ -647,27 +619,42 @@ der Schonzeit
 Zusätzliches
 Fischereiverbot
 
-1. Januar 2010
+1. Januar 2013
 
-15. Januar 2010
+11. Januar 2013
 
-17. Januar 2010
+13. Januar 2013
 
-18. Oktober 2010
+21. Oktober 2013
 
-14. Januar 2011
+17. Januar 2014
 
-16. Januar 2011
+–
 
-17. Oktober 2011
+11
 
-13. Januar 2012
+923.52
 
-15. Januar 2012
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
 
-22. Oktober 2012
+Erster Tag
+der Schonzeit
 
-31. Dezember 2012
+Letzter Tag
+der Schonzeit
+
+Zusätzliches
+Fischereiverbot
+
+20. Oktober 2014
+
+16. Januar 2015
+
+18. Januar 2015
+
+19. Oktober 2015
+
+31. Dezember 2015
 
 –
 
@@ -689,40 +676,50 @@ gefangen wurden.
 (Palée und Bondellen) 25 cm.
 7 Krebse, die im Neuenburgersee gefangen werden, dürfen ausserhalb des
 Sees nicht lebendig transportiert werden.
-
-12
-
-Ausübung der Fischerei im Neuenburgersee – Interkantonales R
-
-923.52
-
-8
-
-Alle Netze müssen am Tag vor Beginn der Schonzeit spätestens bei
+8 Alle Netze müssen am Tag vor Beginn der Schonzeit spätestens bei
 Fischereischluss gehoben werden; sie dürfen nach Ende der Schonzeit nicht
 vor der Eröffnung der Fischerei gesetzt werden.
-Art. 28
+Art. 27
 
 Fangzeiten
 
 1 Vom Ufer aus oder im Wasser stehend kann jederzeit gefischt werden.
-2
-
-Von einem Wasserfahrzeug aus darf während den folgenden Zeiten
+2 Von einem Wasserfahrzeug aus darf während den folgenden Zeiten
 gefischt werden:
-a) während der Sommerzeit: von 4 bis 22 Uhr;
-b) während der Winterzeit: von 6 bis 19 Uhr.
-3 Für Sportfischer ist morgens eine Stunde später Fischereibeginn.
-4 Eine Stunde vor Fischereibeginn ist es erlaubt, auf dem See mit trockenen
+
+a) Berufsfischer:
+–
+
+während des ganzen Jahres von 4 bis 22 Uhr;
+
+b) Sportfischer:
+–
+
+während der Sommerzeit: von 5 bis 22 Uhr;
+
+–
+
+während der Winterzeit: von 7 bis 19 Uhr.
+
+3 Eine Stunde vor Fischereibeginn ist es erlaubt, auf dem See mit trockenen
+
 Fischereigeräten zu fahren.
-5 Es ist verboten, sich eine Stunde nach Fischereischluss mit
+
+12
+
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
+
+923.52
+
+Es ist verboten, sich eine Stunde nach Fischereischluss
 Fischereigeräten oder Fischen auf dem See aufzuhalten.
-Art. 29
 
+4
+
+mit
+
+Art. 28
 Köder
-
-1
-
 Das Verwenden von lebenden Köderfischen für den Fang von
 Raubfischen
 ist
@@ -732,33 +729,27 @@ und
 Inhabern
 eines
 Sachkundenachweises erlaubt.
+1
+
 2 Lebende Köderfische dürfen für die Fischerei nur verwendet werden mit:
+
 a) der von einem Berufspatentinhaber verwendeten Schnur;
-b) dem von einem Sportfischereipatentinhaber verwendeten Schäubli in
-verkrauteten Gewässerteilen;
-c) der Schwebangel, Senkangel (abgesehen von der Senkangel für den
-Fang von Felchen und abgesehen von der Gambe) oder Setzangel, die
-von einem nicht absichtlich getriebenen Wasserfahrzeug aus in
-verkrauteten Gewässerteilen oder Gewässerteilen mit Hindernissen wie
-z. B. Bojenfeldern verwendet werden.
+b) der Schwebangel, Senkangel (abgesehen von der Gambe) oder
+Setzangel, die von einem nicht absichtlich getriebenen Wasserfahrzeug
+aus in verkrauteten Gewässerteilen oder Gewässerteilen mit
+Hindernissen wie z. B. Bojenfeldern verwendet werden.
 3 Lebende Köderfische dürfen nur am Maul am Angelhaken befestigt
 werden.
 4 Als Köderfische dürfen nicht verwendet werden:
+
 a) Fische, die nicht im Neuenburgersee gefangen wurden;
 b) Fische, die zu einer im Neuenburgersee standortfremden Art gehören;
-c) gemäss Artikel 27 Abs. 1 ganz oder teilweise geschützte Fische;
+c) Fische mit Gefährdungsstatus 1, 2, 3 oder 4 gemäss Anhang;
 d) Fisch- oder Amphibieneier;
 e) Krebse.
-13
-
-Ausübung der Fischerei im Neuenburgersee – Interkantonales R
-
-923.52
-
 5 Lebende Köderfische müssen spätestens bei Fischereischluss wieder ins
-
 Wasser zurückgesetzt werden.
-Art. 30
+Art. 29
 
 Kontrolle und Hälterung der gefangenen Fische
 
@@ -766,47 +757,47 @@ Kontrolle und Hälterung der gefangenen Fische
 2 Zum Verzehr bestimmte Fische sind unverzüglich zu töten. Berufsfischer
 
 und Fischer, die über einen Sachkundenachweis gemäss Artikel 5a der
-eidgenössischen Verordnung vom 24. November 1993 zum Bundesgesetz
-über die Fischerei (VBGF) verfügen, dürfen lebende Fische kurzfristig
-hältern; die Fische dürfen durch die Hälterung nicht leiden.
+Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei
+(VBGF) verfügen, dürfen lebende Fische kurzfristig hältern; die Fische
+dürfen durch die Hälterung nicht leiden.
 3 Als kurzfristig gilt grundsätzlich bis am Ende des Fangtags. Ausnahmen
-können bei Fischen gemacht werden, die möseln (Karpfen und andere
-Weissfische im Sommer).
+können bei Fischen gemacht werden, die möseln (Wels, Karpfen und
+andere Weissfische im Sommer).
 4 Verletzte Fische dürfen nicht lebend gehältert werden.
-5 Fische, die von Berufsfischern gefangen worden sind und die wegen
+5 Fische,
+
+die von Berufsfischern gefangen worden sind und die wegen
 widriger Witterungsverhältnisse oder Massenfang nicht unverzüglich
-getötet werden können, dürfen auf Eis oder in Eiswasser transportiert
-werden und sind zum frühestmöglichen Zeitpunkt, jedoch spätestens bei
-Ankunft im Betrieb zu töten.
-6 Die von einem Wasserfahrzeug aus gefangenen Fische dürfen, solange sie
-sich darauf befinden, nicht so verstümmelt werden, dass ihre Grösse und
-Anzahl nicht mehr ermittelt werden kann.
-7 Gehälterte Fische dürfen nicht wieder ins Wasser ausgesetzt werden.
-8 Die Bestimmungen der Absätze 2 – 4 gelten nicht für lebende
-Köderfische.
-9
-Fische und Krebse müssen gemäss den Anforderungen der
-eidgenössischen Tierschutzverordnung vom 23. April 2008 (TSchV) (Art.
-177 ff) getötet werden.
-Art. 31
-Höchstfangzahl
-Inhaber von Sportfischereipatenten sowie Personen, die keine
-patentpflichtige Fischerei ausüben, dürfen nicht mehr als 80 Barsche (Egli)
-pro Tag und 1800 Barsche (Egli) pro Kalenderjahr fangen. Jeder Barsch
-(Egli), der von einem Sportfischer oder einer Person, die die Fischerei ohne
-Patent ausübt, gefangen wird, muss behalten und darf auf keinen Fall ins
-Wasser zurück versetzt werden.
-2 Inhaber von Sportfischereipatenten sowie Personen, die keine
-patentpflichtige Fischerei ausüben, dürfen pro Tag höchstens 10 Felchen
-(Palée und Bondellen), 5 Forellen, 10 Seesaiblinge und 10 Hechte fangen.
-1
+13
 
-14
-
-Ausübung der Fischerei im Neuenburgersee – Interkantonales R
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
 
 923.52
 
+getötet werden können, dürfen auf Eis oder in Eiswasser transportiert
+werden und sind zum frühestmöglichen Zeitpunkt, jedoch spätestens bei
+Ankunft im Betrieb zu töten.
+6 Die gefangenen Fische dürfen vor dem Ende des Fischereiausflugs nicht
+so verstümmelt werden, dass ihre Grösse und Anzahl nicht mehr ermittelt
+werden kann.
+7 Gehälterte Fische dürfen nicht wieder ins Wasser ausgesetzt werden.
+8 Die Bestimmungen der Absätze 2–4 gelten nicht für lebende Köderfische.
+
+Fische und Krebse müssen gemäss den Anforderungen der
+eidgenössischen Tierschutzverordnung vom 23. April 2008 (Art. 177 ff.
+TSchV) getötet werden.
+9
+
+Art. 30
+Höchstfangzahl
+1 Inhaber von Sportfischereipatenten sowie
+Personen, die keine
+patentpflichtige Fischerei ausüben, dürfen nicht mehr als 80 Barsche (Egli)
+pro Tag und 1800 Barsche (Egli) pro Kalenderjahr fangen.
+2 Inhaber von Sportfischereipatenten sowie
+Personen, die keine
+patentpflichtige Fischerei ausüben, dürfen pro Tag höchstens 10 Felchen
+(Palée und Bondellen), 5 Forellen, 2 Seesaiblinge und 10 Hechte fangen.
 Pro Kalenderjahr dürfen alle Arten zusammengenommen insgesamt
 höchstens 250 Forellen, Seesaiblinge und Hechte gefangen werden.
 3 Wird ein Inhaber eines Sportfischereipatents von einer Person, die keine
@@ -817,7 +808,7 @@ diesem Artikel festgesetzten Höchstmengen nicht überschreiten.
 vorbehalten.
 4. KAPITEL
 Örtliches Fischereiverbot
-Art. 32
+Art. 31
 
 Fischschongebiete
 
@@ -829,6 +820,12 @@ Ostende und in den angrenzenden Gräben sowie im Vogelschutzgebiet
 der Broye, dessen Grenzen wie folgt gezogen werden: in einer Geraden
 vom äussersten Ende der rechten Mole der Broye bis zur Schranke von
 Witzwil (Koord. 570.350/204.400); von da an dem Seeufer entlang bis
+14
+
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
+
+923.52
+
 zur Grenze der Kantone Bern, Freiburg und Neuenburg (Koord. ca.
 569.700/203.250); dann vom rechten Broye-Ufer bis zum Ende der
 rechten Mole (Nord-Mole) dieses Flusses;
@@ -842,37 +839,37 @@ der Zihl in Yverdon, des Buron, des Ruz-des-Vua (gegen Estavayer-leLac), des Bac
 Saint-Blaise und des Baches von Saint-Aubin;
 d) vom 1. Februar bis 30. September mit der Schleppangel, mit dem Netz
 und mit Hilfe der Reuse in einem Umkreis von 100 m von der
-Einmündung der Wasserläufe nach Buchstabe c.
+Einmündung der Wasserläufe nach Buchstabe c dieses Artikels.
 2 Es ist verboten, während der Schiesszeiten und in den in der
 Schiessanzeige des Bundes festgelegten Zonen Fischereigeräte zu setzen
 oder zu heben.
-
-15
-
-Ausübung der Fischerei im Neuenburgersee – Interkantonales R
-
-923.52
-
-Art. 33
+Art. 32
 
 Wasser- und Zugvogelreservate von internationaler Bedeutung
 und Naturschutzgebiete
 1 Inhaber eines Sportfischereipatents, ihre Gäste sowie Personen, die keine
 patentpflichtige Fischerei ausüben, dürfen in den folgenden Wasser- und
-Zugvogelreservaten von internationaler Bedeutung (WZVV) weder vom
-Ufer noch von einem Wasserfahrzeug aus fischen:
-a) in den mit «Schifffahrt verboten» singnalisierten Gebieten der
-Reservate Fanel–Chablais-de-Cudrefin, Pointe-de-Marin, Chevroux–
-Portalban, Yvonand–Cheyres und Grandson–Champ-Pittet;
+Zugvogelreservaten von internationaler Bedeutung (WZVV) nicht vom
+Ufer oder von einem Wasserfahrzeug aus fischen:
+a) in den mit «Schifffahrt verboten» signalisierten Gebieten der Reservate
+Fanel–Chablais-de-Cudrefin, Pointe-de-Marin, Chevroux–Portalban,
+Yvonand–Cheyres und Grandson–Champ-Pittet;
 b) zwischen dem Broye- und dem Zihlkanal (im Reservat Fanel–Chablaisde-Cudrefin, Pointe-de-Marin):
-1. das ganze Jahr über in Gebieten, die mit «für die Schifffahrt
-verboten» gekennzeichnet sind;
+1. das ganze Jahr in Gebieten, die mit «für die Schifffahrt verboten»
+gekennzeichnet sind;
 2. vom 1. Oktober bis 31. März östlich der Geraden, die die
 Molenenden dieser beiden Kanäle verbindet.
 2 In den übrigen Naturschutzgebieten ist die Fischerei nur in den öffentlich
 zugänglichen Teilen gestattet, d.h. in den für die Schifffahrt offenen
 Gebieten und am Ufer von gekennzeichneten Wegen aus.
-Art. 34
+
+15
+
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
+
+Art. 33
+
+923.52
 
 Weitere Einschränkungen
 
@@ -880,14 +877,15 @@ Weitere Einschränkungen
 
 a) von Molen und Landestegen aus bei der Aus- oder Einfahrt eines
 Kursschiffes;
-b) näher als 30 m von den offenen, öffentlichen Badeanstalten.
+b) weniger als 30 m von den offenen, öffentlichen Badeanstalten entfernt.
 2 Am Eingang und innerhalb von Häfen ist es nicht gestattet:
+
 a) Angeln auszuwerfen oder mit einer Wurfangel zu fischen;
 b) Netze und Reusen so zu setzen, dass sie die Schifffahrt behindern oder
 Schiffe und ihre Insassen gefährden.
 5. KAPITEL
 Fischfang für die Fischzucht
-Art. 35
+Art. 34
 
 Allgemeines
 
@@ -895,92 +893,474 @@ Allgemeines
 
 bezeichnen die Fischer, die berechtigt sind, während der Schonzeit Hechte,
 Saiblinge und Felchen für die Fischzucht zu fangen.
-
-16
-
-Ausübung der Fischerei im Neuenburgersee – Interkantonales R
-
-923.52
-
-2 Unter Vorbehalt der Artikel 36–38 dieses Reglements legt die Technische
-
-Kommission die Bedingungen für die für die Fischzucht bestimmten
-Fischfänge, insbesondere den Beginn und das Ende, fest.
+2 Die Technische Kommission legt die Bedingungen für die für die
+Fischzucht bestimmten Fischfänge, insbesondere den Beginn und das Ende,
+fest; die Artikel 35–37 dieses Reglements bleiben vorbehalten.
 3 Die mit der Fischereiaufsicht beauftragten Personen verfügen gemäss den
 Weisungen des Kantons, dem sie unterstellt sind, über die bei Fischfängen
-für die Fischzucht erhaltenen Eier, dies unabhängig von der Reife der Eier.
+für die Fischzucht erhaltenen Eier; deren Reife spielt dabei keine Rolle.
 Diese Bestimmung gilt auch für nicht lebensfähige Forelleneier, die
 während der Schonzeit der Forelle irrtümlich gefangen wurden.
-4 Ausser unter den in Artikel 30 des Konkordats vorgesehenen Umständen
-dürfen die Netze nur am Tag, nachdem sie gesetzt worden sind, gehoben
-werden.
+4 Die Netze dürfen nur am Tag, nachdem sie gesetzt worden sind, gehoben
+werden; die Umstände nach Artikel 30 des Konkordats bleiben vorbehalten.
 5 Fische, die für die Fischzucht gefangen werden, müssen vor dem
 Anstechen betäubt werden.
-Art. 36
+Art. 35
 
 Kategorien
 a) Allgemeines
 Die mit der Fischereiaufsicht beauftragten Beamten sind ausserdem
 zuständig für die:
+
 a) Festlegung der Anlegestellen der Boote;
 b) Festlegung des Zeitpunkts für das Heben der Netze und die Rückkehr
 der Schiffe;
+16
+
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
+
+923.52
+
 c) Festlegung der Freitage, an denen die Netze gesetzt werden können;
 d) Begrenzung der Wassertiefen, in denen die Netze gesetzt werden
 können.
-Art. 37
+Art. 36
 b) Palée
-Für den Fang des Palée für die Fischzucht dürfen höchstens 10
+1 Für den Fang des Palée für die Fischzucht dürfen höchstens 10
 Bodennetze mit einer Maschenweite von 45 mm verwendet werden.
 2 Der Palée-Fang für die Fischzucht wird folgendermassen unterteilt:
-a) Der Palée-Fang in der Uferzone, dessen Eröffnung alljährlich von der
+
+a) der Palée-Fang in der Uferzone, dessen Eröffnung alljährlich von der
 Technischen Kommission festgelegt wird und für den die Netze in einer
-Tiefe von höchstens 10 m gesetzt werden dürfen.
-b) Der Palée-Fang an der Halde, dessen Eröffnung alljährlich von der
+Tiefe von höchstens 10 m gesetzt werden dürfen;
+b) der Palée-Fang an der Halde, dessen Eröffnung alljährlich von der
 Technischen Kommission festgelegt wird und für den die Netze in einer
 Tiefe von höchstens 40 m gesetzt werden dürfen.
 3 Diese Fischerei unterliegt folgenden Einschränkungen:
-1
-
-17
-
-Ausübung der Fischerei im Neuenburgersee – Interkantonales R
-
-923.52
 
 a) Es dürfen keine Netze südwestlich der Geraden, die Grandsonnet mit
 dem südwestlichen Rand des Waldes von Montélaz verbindet, gesetzt
 werden.
 b) Es ist verboten, die Netze am Weihnachtstag zu heben.
-Art. 38
-
+Art. 37
 c) Bondellen
-
 Für den Fang der Bondelle für die Fischzucht dürfen höchstens 10 Netze
-von einer Höhe von 2 m mit einer Mindestmaschenweite von 35 mm oder 2
-Netze von einer Höhe von mehr als 2 m mit einer Mindestmaschenweite
+mit einer Höhe von 2 m und einer Mindestmaschenweite von 35 mm oder 2
+Netze mit einer Höhe von mehr als 2 m und einer Mindestmaschenweite
 von 35 mm verwendet werden. Die Fische müssen auf dem Schiff sofort,
 nachdem das Netz gehoben wurde, aus dem Netz gelöst werden. Die reifen
 Zuchttiere müssen lebend in mit Wasser gefüllten Behältern aufbewahrt
 werden.
 6. KAPITEL
 Schlussbestimmungen
-Art. 39
-
+Art. 38
 Aufhebung bisherigen Rechts
-
-Das Reglement vom 28. April 2006 über die Ausübung der Fischerei im
-Neuenburgersee in den Jahren 2007, 2008 und 2009 (SGF 923.52) wird
+Das Reglement vom 24. April 2009 über die Ausübung der Fischerei im
+Neuenburgersee in den Jahren 2010, 2011 und 2012 (SGF 923.52) wird
 aufgehoben.
-Art. 40
+Art. 39
 
 Inkrafttreten
 
-Dieses Reglement tritt am 1. Januar 2010 in Kraft.
+Dieses Reglement tritt am 1. Januar 2013 in Kraft.
+17
 
-Genehmigung
-Die Artikel 1 bis 15 und 17 bis 38 dieses Reglements sind vom
-Eidgenössischen Departement für Umwelt, Verkehr, Energie und
-Kommunikation am 7.10.2009 genehmigt worden.
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
+
+923.52
+
+ANHANG
+Gefährdungsstatus der Fische im Neuenburgersee (Art. 28)
+Nom vernaculaire/
+local
+
+Name deutsch/
+lokal
+
+Name
+wissenschaftlich
+
+Gefährdungsstatus 1)
+
+Aal
+
+Anguilla anguilla
+
+3
+
+Dorngrundel
+
+Cobitis taenia
+
+3, E
+
+Felchen
+
+Coregonus spp.
+
+4, E
+
+Groppe
+
+Cottus gobio
+
+4
+
+Brème
+
+Brachsmen
+
+Abramis brama
+
+NG
+
+Spirlin
+
+Schneider
+
+Alburnoides
+bipunctatus
+
+3, E
+
+Ablette
+
+Laube
+
+Alburnus alburnus
+
+NG
+
+Barbeau
+
+Barbe
+
+Barbus barbus
+
+4
+
+Brème bordelière
+
+Blicke
+
+Blicca bjoerkna
+
+4
+
+Nase
+
+Nase
+
+Chondrostoma
+nasus
+
+1, E
+
+Carpe
+
+Karpfen
+
+Cyprinus carpio
+
+3
+
+Goujon
+
+Gründling
+
+Gobio gobio
+
+NG
+
+Able de Stymphale Moderlieschen
+
+Leucaspius
+delineatus
+
+4, E
+
+Vandoise
+
+Hasel
+
+Leuciscus leuciscus
+
+NG
+
+Vairon
+
+Elritze
+
+Phoxinus phoxinus
+
+NG
+
+Anguillidae:
+Anguille
+Cobitidae:
+Loche de rivière
+Coregonidae:
+Corégones
+Cottidae:
+Chabot
+Cyprinidae:
 
 18
+
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
+
+923.52
+
+Nom vernaculaire/
+local
+
+Name deutsch/
+lokal
+
+Name
+wissenschaftlich
+
+Gefährdungsstatus 1)
+
+Bouvière
+
+Bitterling
+
+Rhodeus amarus
+
+2, E
+
+Gardon, Vengeron Rotauge
+
+Rutilus rutilus
+
+NG
+
+Rotengle
+
+Rotfeder
+
+Scardinius
+erythrophthalmus
+
+NG
+
+Chevaine
+
+Alet
+
+Squalius cephalus
+
+NG
+
+Blageon
+
+Strömer
+
+Telestes souffia
+
+3, E
+
+Tanche
+
+Schleie
+
+Tinca tinca
+
+NG
+
+Hecht
+
+Esox lucius
+
+NG
+
+Trüsche
+
+Lota lota
+
+NG
+
+Stichling
+
+Gasterosteus
+gymnurus
+
+4
+
+Schmerle,
+Bartgrundel
+
+Barbatula barbatula
+
+NG
+
+Grémille
+
+Kaulbarsch
+
+Gymnocephalus
+cernua
+
+NG
+
+Perche
+
+Flussbarsch, Egli
+
+Perca fluviatilis
+
+NG
+
+Truite de rivière
+
+Bachforelle
+
+Salmo trutta fario
+
+4
+
+Truite lacustre
+
+Seeforelle
+
+Salmo trutta
+lacustris
+
+2
+
+Omble-chevalier
+
+Seesaibling
+
+Salvelinus alpinus
+
+3
+
+Esocidae:
+Brochet
+Gadidae:
+Lotte
+Gasterosteidae:
+Epinoche
+Nemacheilidae:
+Loche franche
+Percidae:
+
+Salmonidae:
+
+19
+
+923.52
+
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
+
+Nom vernaculaire/
+local
+
+Name deutsch/
+lokal
+
+Name
+wissenschaftlich
+
+Gefährdungsstatus 1)
+
+Ombre de rivière
+
+Äsche
+
+Thymallus
+thymallus
+
+3, E
+
+Wels
+
+Silurus glanis
+
+4, E
+
+Siluridae:
+Silure glâne
+1)
+
+Gefährdungsstatus der Art:
+1 = vom Aussterben bedroht
+2 = stark gefährdet
+3 = gefährdet
+4 = potenziell gefährdet
+NG = nicht gefährdet
+E = europäisch geschützt nach Berner Konvention.
+Nach Anhang 1 der Verordnung vom 24. November 1993 zum Bundesgesetz
+über die Fischerei.
+
+Nicht zur Fauna des Neuenburgersees gehörende Fischund Krebsarten
+Nom vernaculaire/
+local
+
+Name deutsch/lokal
+
+Name wissenschaftlich
+
+Sonnenbarsch
+
+Lepomis gibbosus
+
+Poisson rouge
+
+Goldfisch
+
+Carassius auratus auratus
+
+Carpe prussienne
+
+Giebel
+
+Carassius auratus gibelio
+
+Carassin
+
+Karausche
+
+Carassius carassius
+
+Zander
+
+Sander lucioperca
+
+Regenbogenforelle
+
+Oncorhynchus mykiss
+
+Centrarchidae:
+Perche soleil
+Cyprinidae:
+
+Percidae:
+Sandre
+Salmonidae:
+Truite arc-en-ciel
+
+20
+
+Ausübung der Fischerei im Neuenburgersee - Interkantonales R
+
+923.52
+
+Astacidae:
+Ecrevisse
+américaine
+
+Kamberkrebs
+(amerikanischer Krebs)
+
+Orconectes limosus
+
+Ecrevisse signal
+
+Signalkrebs
+
+Pacifastacus leniusculus
+
+21
