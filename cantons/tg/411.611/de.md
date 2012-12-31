@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.611/versions/492/show_as_json"
+version: "2013-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.611/versions/578/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulg
 
 (Beitragsverordnung)
 
-vom 28.09.2010 (Stand 01.01.2012)
+vom 28.09.2010 (Stand 01.01.2013)
 
 # 1. Beiträge an den Besoldungsaufwand
 
@@ -49,7 +49,7 @@ vom 28.09.2010 (Stand 01.01.2012)
 
 <sup>2</sup> Die anrechenbare Besoldung der Schulleitung pro Schülerin oder Schüler ergibt sich aus der Berechnung des Minimalpensums gemäss § 19 Absatz 1 der Verordnung des Regierungsrates über die Volksschule[^1].
 
-<sup>3</sup> Die anrechenbare Besoldung der Schulleitung erhöht sich um 18 % zur Deckung der Besoldungsnebenkosten.
+<sup>3</sup> Die anrechenbare Besoldung der Schulleitung erhöht sich um den in § 1 Absatz 3 festgelegten Satz zur Deckung der Besoldungsnebenkosten. \*
 
 ###### § 4 Besoldungspauschale
 
@@ -204,6 +204,7 @@ ABl. 39/2010
 | Erlass | 28.09.2010 | 01.01.2011 | Erstfassung | ABl. 39/2010 |
 | § 1 Abs. 3 | 20.12.2011 | 01.01.2012 | geändert | 51/2011 |
 | § 2 Abs. 2 | 20.12.2011 | 01.01.2012 | geändert | 51/2011 |
+| § 3 Abs. 3 | 18.12.2012 | 01.01.2013 | geändert | 51/2012 |
 | § 21a | 20.12.2011 | 01.01.2012 | eingefügt | 51/2011 |
 
 [^1]: 411.111
