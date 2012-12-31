@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.5"
 title: "Verordnung über das Grundstückdateninformationssystem"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/121101/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/121115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21888"
 format: "pdf"
 ---
@@ -237,20 +237,20 @@ ausgedehnt werden.
 gestellt. Sofern eine Gemeinde nicht Benutzerin von GRUDIS gemäss Anhang 2 ist, wird ihr unentgeltlich
 ein eingeschränktes Zugriffsrecht (Benutzerprofil 18) eingeräumt, welches ihr die Abfrage der
 Grundbuchmeldung ermöglicht. Das Zugriffsrecht ist auf das jeweilige Gemeindegebiet zu beschränken.
-Art. 14 [Fassung vom 20. 6. 2007]
+Art. 14 [Fassung vom 17. 10. 2012]
 
-Verwaltung von Zugriffsrechten von Mitarbeiterinnen und Mitarbeitern kantonaler Behörden [Fassung vom
-27. 10. 2004]
-1 Mitarbeiterinnen und Mitarbeiter von Behörden nach Artikel 2 Absatz 2 Buchstabe a beantragen
+Erteilung und Verwaltung der Zugriffsrechte der Mitarbeiterinnen und Mitarbeiter
+1 Behörden nach Artikel 2 Absatz 2 sowie Dritte nach Artikel 11a und 11b beantragen für ihre
 
-Zugriffsrechte auf GRUDIS beim Amt für Betriebswirtschaft und Aufsicht, beim Amt für Informatik und
-Organisation oder beim Amt für Geoinformation. Der Antrag ist von der Gesuchstellerin oder vom
-Gesuchsteller sowie von der vorgesetzten Stelle zu unterzeichnen. [Fassung vom 25. 1. 2012]
+Mitarbeiterinnen und Mitarbeiter Zugriffsrechte auf GRUDIS beim Amt für Betriebswirtschaft und Aufsicht,
+beim Amt für Informatik und Organisation oder beim Amt für Geoinformation. Der Antrag ist von den
+gesuchstellenden Behörden oder Dritten sowie von der Mitarbeiterin oder dem Mitarbeiter zu
+unterzeichnen.
 2 Das gemäss Absatz 1 zuständige Amt prüft das Gesuch und erteilt das Benutzerprofil. Es kann die
 
-Erteilung des Zugriffsrechtes an Auflagen und Bedingungen knüpfen und zeitlich befristen [Fassung vom
-14. 10. 2009].
-3 Sie können Löschungsaufträge erteilen. [Fassung vom 27. 10. 2004]
+Erteilung des Zugriffsrechtes an Auflagen und Bedingungen knüpfen sowie zeitlich befristen und
+gebietsbezogen einschränken.
+3 Das gemäss Absatz 1 zuständige Amt kann Löschungsaufträge erteilen.
 4 Die technische Freigabe des erteilten Benutzerprofils oder die Löschung in der Benutzerverwaltung
 
 erfolgt durch das Amt für Informatik und Organisation.
@@ -258,26 +258,21 @@ erfolgt durch das Amt für Informatik und Organisation.
 
 Benutzer über welches Profil verfügen. Die Angaben über ausgeschiedene Benutzer sind während
 mindestens zwei Jahren aufzubewahren.
-Art. 15 [Fassung vom 27. 10. 2004]
-Verwaltung von Zugriffsrechten übriger Berechtigter
-1 Das Amt für Betriebswirtschaft und Aufsicht erteilt Zugriffsrechte an Mitarbeiterinnen und Mitarbeiter von
+Art. 15 [Fassung vom 17. 10. 2012]
+Verfügung
+1 Stellen Behörden nach Artikel 2 Absatz 2 Buchstaben b bis d oder Dritte nach Artikel 11a und 11b
 
-Behörden nach Artikel 2 Absatz 2 Buchstaben b, c und d [Fassung vom 14. 10. 2009] sowie an Dritte mit
-Verfügung.
-2 Es prüft das Gesuch und kann die Erteilung der Zugriffsrechte an Auflagen und Bedingungen knüpfen.
+erstmalig einen Antrag zur Erteilung eines Zugriffsrechts für ihre Mitarbeiterinnen und Mitarbeiter, erlässt
+das Amt für Betriebswirtschaft und Aufsicht eine Verfügung.
+2 Die Verfügung enthält in jedem Fall die Angabe der Rechtsgrundlage, die Umschreibung des
 
-Insbesondere kann es das Zugriffsrecht nach territorialen Gesichtspunkten einschränken und zeitlich
-befristen [Fassung vom 14. 10. 2009] . [Fassung vom 20. 6. 2007]
-3 Die Verfügung enthält in jedem Fall die Angabe der Rechtsgrundlage, die Umschreibung des
-
-Verwendungszwecks der Daten, der Objekte und Datenfelder sowie die Festsetzung der Gebühr.
-Verfahren und Rechtsschutz richten sich im Übrigen nach dem Gesetz vom 23. Mai 1989 über die
-Verwaltungsrechtspflege (VRPG [BSG 155.21]).
-4 Das Amt für Informatik und Organisation führt ein Verzeichnis, aus dem jederzeit ersichtlich ist, welche
-
-Benutzerinnen und Benutzer über welches Profil verfügen. Die Angaben über ausgeschiedene
-Benutzerinnen und Benutzer sind während mindestens zwei Jahren aufzubewahren. [Fassung vom 20. 6.
-2007]
+Verwendungszwecks der Daten, die Benutzerprofile, die den Mitarbeiterinnen und Mitarbeitern der
+antragstellenden Behörde erteilt werden, sowie die Gebühr gemäss Artikel 18. Sie verweist zudem auf die
+organisatorischen Pflichten und die Folgen der missbräuchlichen Datenbearbeitung. Verfahren und
+Rechtsschutz richten sich im Übrigen nach dem Gesetz vom 23. Mai 1989 über die
+Verwaltungsrechtspflege (VRPG) [BSG 155.21].
+3 ... [Aufgehoben am 17. 10. 2012]
+4 ... [Aufgehoben am 17. 10. 2012]
 
 Art. 15a
 ... [Aufgehoben am 25. 1. 2012]
@@ -286,26 +281,20 @@ Aufzeichnung der Zugriffe
 Jede Abfrage wird automatisch aufgezeichnet. Nach Ablauf von zwei Jahren [Fassung vom 20. 6. 2007]
 sind die Aufzeichnungen zu vernichten.
 3a. Überprüfung und Sanktionen [Eingefügt am 27. 10. 2004]
-Art. 16a [Eingefügt am 27. 10. 2004]
-1 Die Dateninhaberinnen gemäss Artikel 4 können die Einhaltung der Zugriffsregeln überprüfen. Sie
-
-können von den Benutzerinnen und Benutzern nachträglich einen Nachweis über die Notwendigkeit eines
-Datenzugriffs verlangen.
-2 Erfolgt während sechs Monaten kein Zugriff durch eine Benutzerin oder einen Benutzer, wird das
-
-Zugriffsrecht gelöscht.
-3 Die missbräuchliche Verwendung führt zum Entzug der Zugriffsrechte.
-
+Art. 16a [Fassung vom 17. 10. 2012]
+Die Verantwortung für den Datenschutz, die Überprüfung der Datenbearbeitung sowie die Sanktionen bei
+missbräuchlicher Datenbearbeitung richten sich nach den Bestimmungen der kantonalen
+Datenschutzgesetzgebung.
 4. Datensicherheit
 Art. 17
 Soweit für die Datensicherheit einlässliche kantonale Vorschriften oder Weisungen fehlen, sind die für die
 Sicherheit der Informatiksysteme und -anwendungen des Bundes massgeblichen Vorschriften und
 Weisungen sinngemäss anwendbar.
-
 5. Gebühren
 Art. 18
 Für Zugriffe auf GRUDIS wird nach Massgabe der Verordnung vom 22. Februar 1995 über die Gebühren
 der Kantonsverwaltung (Gebührenverordnung; GebV) [BSG 154.21] eine Gebühr erhoben, soweit die
+
 Gesetzgebung nicht etwas anderes bestimmt.
 6. Inkrafttreten
 Art. 19
@@ -545,36 +534,25 @@ Anzeige Daten der
 amtlichen
 Vermessung
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
 2.1
 
 Daten der amtlichen
 Vermessung
+
+3.
+
+Anzeige Daten der
+amtlichen Bewertung
+
+X
+
+X
+
+X
+
+X
+
+X
 
 X X X X X X X X X X
 
@@ -590,10 +568,23 @@ X
 
 X
 
-3.
+X
 
-Anzeige Daten der
-amtlichen Bewertung
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
 
 3.1
 
@@ -642,13 +633,30 @@ X
 3.3
 
 Details zum amtlichen
-Wert pro Objekt
 
 X X X X X X
 
 X
 
 X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+[Fassung Wert pro Objekt
+vom 17.
+10. 2012]
 
 3.4
 
@@ -657,10 +665,6 @@ X X X X X X X X
 Ertragswertkomponente
 [in der Übersicht und
 Detailanzeige]
-
-X
-
-X
 
 3.5
 
@@ -714,8 +718,9 @@ X
 
 3.8
 
-Anteile oder Wertquoten X X X X
-an dominierenden
+Anteile oder
+Wertquoten an
+dominierenden
 Grundstücken
 
 X
@@ -807,15 +812,10 @@ Eigentümerregister
 
 X X X X X X X X X X
 
-X
+X X X X
 
 X
 
-X
-
-X
-
-X
 X
 
 X
@@ -835,8 +835,6 @@ X
 X
 
 X
-X
-
 X
 
 X
@@ -893,17 +891,32 @@ dauernde Rechte)
 
 X X X X
 
-X
-
-X
-
 5.6.1
 
 Suche nach
-Grundpfandrechten im
-Rechteregister
 
 X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+[Fassung Grundpfandrechten im
+vom 17.
+Rechteregister
+10. 2012]
 
 5.7
 
@@ -915,6 +928,8 @@ Vormerkungen,
 Anmerkungen)
 
 X X X X
+
+X X X
 
 5.8
 
@@ -951,40 +966,9 @@ Grundbuchgeschäften
 
 X X X X X X X X
 
-X
+5.12.1
 
-X
-
-X
-
-X
-
-X
-
-X X X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-5.12.1 Suche nach hängigen
+Suche nach hängigen
 Grundbuchgeschäften
 
 X X X X
@@ -1001,6 +985,27 @@ Spezialrechte der
 X X X X X X X X
 amtlichen Bewertung im
 Grundstückregister
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
 
 X
 
@@ -1231,13 +1236,13 @@ Geschäftsbereich Produktion
 
 X
 
-Geschäftsbereich Recht +
-Koordination
-
-X
-
 [Fassung
 vom 25. 1.
+2012]
+
+4.1.1.1
+[Eingefügt
+am 17. 10.
 2012]
 
 4.1.2
@@ -1246,6 +1251,15 @@ vom 25. 1.
 2012]
 
 4.1.3
+
+Steuerverwalterin/Steuerverwalter und X
+Assistentin/Assistent der
+Steuerverwalterin/des
+Steuerverwalters
+Geschäftsbereich Recht +
+Koordination
+
+X
 
 Geschäftsbereich Support
 
@@ -1263,12 +1277,30 @@ X
 am 25. 1.
 2012]
 
-4.1.4
+4.1.3.2
 
-GÃ¼ltschÃ¤tzungskommission
+Abteilung Daten und Information
 
 X
 
+Abteilung Infrastruktur und Support
+
+X
+
+Gültschätzungskommission
+
+X
+
+[Eingefügt
+am 17. 10.
+2012]
+
+4.1.3.3
+[Eingefügt
+am 17. 10.
+2012]
+
+4.1.4
 [Eingefügt
 am 25. 1.
 2012]
@@ -1364,14 +1396,14 @@ Bodenschutzlabor
 vom 25. 1.
 2012]
 
-X
-
 6.3.1.1
 [Eingefügt
 am 25. 1.
 2012]
 
 6.3.2
+
+X
 
 Unterabteilungen Tank- und
 Schadendienst, Grundwasser und
@@ -1400,22 +1432,14 @@ am 25. 1.
 Amt für Umweltkoordination und
 Energie (AUE)
 
-X
-
 6.5
 
 Tiefbauamt (TBA)
 
 X
 
-Oberingenieurkreise I–IV, Abteilung
-Nationalstrassen Bau, Abteilung
-Nationalstrassen Betrieb
-
-X
-
 [Fassung
-vom 25. 1.
+vom 17. 10.
 2012]
 
 6.5.1
@@ -1425,7 +1449,12 @@ am 25. 1.
 
 6.5.1.1
 
+Oberingenieurkreise I–IV, Abteilung
+Nationalstrassen Bau, Abteilung
+Nationalstrassen Betrieb
 Unterabteilung Landerwerb
+
+X
 
 X
 
@@ -1457,15 +1486,6 @@ vom 25. 1.
 2012]
 
 6.6.2
-
-Facilitymanagement
-
-X
-
-X
-
-X
-
 [Fassung
 vom 25. 1.
 2012]
@@ -1475,10 +1495,20 @@ vom 25. 1.
 am 25. 1.
 2012]
 
+Facilitymanagement
+
+X
+
+X
+
+X
+
 8.
 
 Ausgleichskasse des Kantons Bern
 (AKB)
+
+X
 
 X
 
@@ -1506,10 +1536,6 @@ Einwohnergemeinden
 10.1.1
 
 Einwohnergemeinden, Bauverwaltung
-
-X
-
-X
 
 10.1.2
 
@@ -1566,6 +1592,7 @@ Entsorgungswerke
 vom 25. 1.
 2012]
 
+X
 X
 X
 
@@ -1719,3 +1746,7 @@ BAG 10–108, in Kraft am 1. 1. 2011
 25.1.2012 V
 BAG 12–22, in Kraft am 1. 4. 2012 [Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 21.
 März 2012; BAG 12–25]
+
+17.10.2012 V
+BAG 12–86, in Kraft am 1. 1. 2013 [Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 10.
+Dezember 2012; BAG 13–4]
