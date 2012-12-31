@@ -4,8 +4,8 @@ sr: "814.501.261"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/64"
 title: "Ordinanza del 15 settembre 1998 concernente le formazioni e le attività permesse in materia di radioprotezione (Ordinanza sulla formazione in radioprotezione)"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/64/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-64-20090101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/64/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-64-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente le formazioni e le attività permesse in materia
 di radioprotezione
 (Ordinanza sulla formazione in radioprotezione)
-del 15 settembre 1998 (Stato 1° gennaio 2009)
+del 15 settembre 1998 (Stato 1° gennaio 2013)
 
 Il Dipartimento federale dell’interno (DFI)
 e il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
@@ -42,6 +42,13 @@ Protezione personale
 
 La formazione di base in radioprotezione secondo l’articolo 10 ORaP deve permettere di acquisire le necessarie conoscenze al fine di garantire la propria protezione
 nella manipolazione di radiazioni ionizzanti.
+Art. 3
+
+Competenza in radioprotezione
+
+1 Alle persone che utilizzano radiazioni ionizzanti a scopi medici (art. 11–15 ORaP)
+
+o che assolvono compiti di radioprotezione nei confronti di altre persone (art. 16
 
 RU 1999 476
 1
@@ -55,15 +62,9 @@ Introdotto dal n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal 
 1
 
 814.501.261
-Art. 3
 
 Radioprotezione
 
-Competenza in radioprotezione
-
-1 Alle persone che utilizzano radiazioni ionizzanti a scopi medici (art. 11–15 ORaP)
-
-o che assolvono compiti di radioprotezione nei confronti di altre persone (art. 16
 ORaP) si richiede la competenza che permetta loro di assumere responsabilità di
 protezione nei confronti di terze persone.
 2 La persona competente deve dimostrare:
@@ -111,10 +112,6 @@ Riconoscimento
 noscimento.
 2 Non necessitano di riconoscimento:
 
-4
-
-2
-
 a.
 
 le formazioni secondo l’articolo 2 della presente ordinanza;
@@ -123,18 +120,23 @@ b.
 
 le formazioni per persone appartenenti ad organizzazioni di pronto soccorso.
 
-RS 814.50
-
-O sulla formazione in radioprotezione
-
 Art. 7
-
-814.501.261
 
 Durata di validità
 
 La durata di validità del riconoscimento di una formazione è di dieci anni al massimo.
+
+4
+
+2
+
+RS 814.50
+
+O sulla formazione in radioprotezione
+
 Art. 8
+
+814.501.261
 
 Competenza
 
@@ -186,14 +188,20 @@ b.
 
 allegato 2: per i settori impianti nucleari e Istituto Paul Scherrer;
 
+c.
+
+allegato 3: per i settori industria, artigianato, insegnamento e ricerca, per i
+fisici con specializzazione in fisica medica, i tecnici in medicina, nonché i
+laboratoristi medici.
+
 Nuovo testo giusta il n. 24 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal
 1° gen. 2008 (RU 2007 5673).
 Nuovo testo giusta il n. 24 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Nuovo testo giusta il n. 24 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal
 1° gen. 2008 (RU 2007 5673).
 Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal
@@ -202,15 +210,9 @@ Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigo
 3
 
 814.501.261
-c.
+Art. 10
 
 Radioprotezione
-
-allegato 3: per i settori industria, artigianato, insegnamento e ricerca, per i
-fisici con specializzazione in fisica medica, i tecnici in medicina, nonché i
-laboratoristi medici.
-
-Art. 10
 
 Procedura di riconoscimento
 
@@ -271,10 +273,13 @@ a.
 14
 15
 
+16
+
 4
 
-l’Ufficio federale della formazione professionale e della tecnologia (UFFT),
-per quanto concerne le formazioni secondo la LFPr15;
+la Segreteria di Stato per la formazione, la ricerca e l’innovazione15, per
+quanto concerne le formazioni secondo la LFPr16;
+
 Introdotta dal n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5673).
 RS 412.10
@@ -282,6 +287,9 @@ Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigo
 1° gen. 2008 (RU 2007 5673).
 Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal
 1° gen. 2008 (RU 2007 5673).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
+dal 1° gen. 2013.
 RS 412.10
 
 O sulla formazione in radioprotezione
@@ -314,7 +322,7 @@ b.
 
 è scaduta la durata di validità.
 
-Art. 1416
+Art. 1417
 
 Sezione 4: Attività permesse
 Art. 15
@@ -341,7 +349,7 @@ Obbligo di notifica degli istituti di formazione
 
 L’istituto di formazione comunica all’autorità di sorveglianza competente:
 
-16
+17
 
 a.
 
@@ -409,12 +417,12 @@ La presente ordinanza entra in vigore il 1° gennaio 1999.
 
 O sulla formazione in radioprotezione
 
-Allegato 117
+Allegato 118
 (art. 9 lett. a e 10 cpv. 2 e 3)
 
 Condizioni per il riconoscimento di formazioni nei settori
-medicina nonché insegnamento e ricerca medici, ad eccezione
-dei laboratoristi medici
+medicina nonché insegnamento e ricerca medici, ad eccezione dei
+laboratoristi medici
 1. Alla domanda di riconoscimento di un istituto di formazione deve essere allegata
 la prova che:
 a.
@@ -451,19 +459,16 @@ Requisiti minimi
 Medici
 Competenza per applicazioni terapeutiche:
 
-diploma federale in medicina o
-diploma estero in medicina
-riconosciuto come equivalente
-Competenza per applicazione diagnostica e diploma federale in medicina o
-terapeutica di sorgenti non sigillate:
-diploma estero in medicina
-riconosciuto come equivalente
-Perizia per applicazioni giusta l’articolo 11 diploma federale in medicina o
-ORaP:
-diploma estero in medicina
-riconosciuto come equivalente
+diploma federale in medicina o diploma estero in medicina riconosciuto
+come equivalente
+Competenza per applicazione diagnostica e diploma federale in medicina o diploterapeutica di sorgenti non sigillate:
+ma estero in medicina riconosciuto
+come equivalente
+Perizia per applicazioni giusta l’articolo 11 diploma federale in medicina o diploORaP:
+ma estero in medicina riconosciuto
+come equivalente
 
-17
+18
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del DFI e del DATEC del 7 nov. 2007, in vigore
 dal 1° gen. 2008 (RU 2007 5673).
@@ -485,32 +490,28 @@ diagnostiche:
 diploma di un istituto di formazione
 riconosciuto dal Consiglio federale
 conformemente all’articolo 40
-dell’ordinanza del 29 settembre 199518
+dell’ordinanza del 29 settembre 199519
 sulle prestazioni
 
 Assistenti di studio medico
-Competenza in tecniche radiografiche
-convenzionali estese:
+Competenza in tecniche radiografiche convenzionali estese:
 
 formazione completa come assistente
 di studio medico. Prova di disporre di
-un posto come praticante per la
-formazione clinica nella tecnica radiografica convenzionale estesa
+un posto come praticante per la formazione clinica nella tecnica radiografica
+convenzionale estesa
 
 Altro personale medico
 (art. 15 lett. e ORaP)
-Competenza nelle tecniche radiografiche
-del torace e delle estremità:
-
-formazione professionale completa
+Competenza nelle tecniche radiografiche del formazione professionale completa
+torace e delle estremità:
 nel campo della medicina ad es. come
 infermiere o laboratorista medico
-
 Assistenti dentali
 Competenza in tecniche radiografiche
 convenzionali estese:
 
-18
+19
 
 8
 
@@ -519,72 +520,171 @@ RS 832.112.31
 formazione professionale completa
 come assistente dentale
 
-Medici
-Applicazioni diagnostiche a raggi X convenzionali giusta
-l’articolo 11 cpv. 2 ORaP
-Applicazioni terapeutiche
-Applicazioni diagnostiche e terapeutiche con sorgenti radioattive non sigillate
-Applicazioni radioscopiche e interventistiche giusta l’art. 11
-cpv. 2 ORaP
-Chiropratici
-Tecnici di radiologia medica (TRM)
-Professioni tecnico-sanitarie
-Assistenti di studio medico
-Assistenti di studio veterinario
+O sulla formazione in radioprotezione
 
-9
+814.501.261
 
-**
+Tabella 1A
 
-**
-
+Legenda della tabella
+Valevole per le categorie professionali:
+1
+1.1
+1.2
+1.3
+1.4
+4
+6
+7
+7.1
+7.2
 7.3
 7.4
 8
 8.1
 8.2
 
+Medici
+Applicazioni diagnostiche a raggi X convenzionali giusta l’articolo 11 cpv. 2 ORaP
+Applicazioni terapeutiche
+Applicazioni diagnostiche e terapeutiche con sorgenti radioattive non sigillate
+Applicazioni radioscopiche e interventistiche giusta l’art. 11 cpv. 2 ORaP
+Chiropratici
+Tecnici di radiologia medica (TRM)
+Professioni tecnico-sanitarie
+Assistenti di studio medico
+Assistenti di studio veterinario
 Altro personale medico per esami seriali al torace
 Altro personale medico
 Professioni odontotecniche
 Igienisti dentali
 Assistenti dentali
 
-Tabella 1A
+Le cifre 1–3 indicano l’estensione dei programmi e significano:
+1:
+panoramica della materia
+2:
+conoscenze approfondite
+3:
+padronanza della materia
+Il confronto ponderale è possibile solo verticalmente.
+**
+**
 
-814.501.261
+9
 
 La formazione avviene di regola nell’ambito della formazione per l’ottenimento del titolo di medico specialista; sono fatte salve le conoscenze per il
 riconoscimento della perizia.
 Una parte della formazione, per un totale di almeno 100 lezioni, è costituita dalla pratica (come ad es. tecnica di regolazione dell’impianto e posizionamento
 del corpo, garanzia della qualità, pratica in fisica radiologica).
 
-Il confronto ponderale è possibile solo verticalmente.
+814.501.261
 
-Le cifre 1–3 indicano l’estensione dei programmi e significano:
-1: panoramica della materia
-2: conoscenze approfondite
-3: padronanza della materia
+Radioprotezione
 
-4
-6
-7
-7.1
-7.2
+Programmi di formazione per acquisire la competenza giusta gli articoli 11–13 e 15 ORaP
+Categorie professionali
+
+1.1
+
+1.2
+
+1.3
 
 1.4
 
-1.2
-1.3
+4
+
+6
+
+7.1
+
+7.2
+
+7.3
+
+7.4
+
+8.1
+
+8.2
+
+Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
+
+*
+
+*
+
+80
+
+*
+
+200
+
+550
+
+160
+
+70
+
+16
+
+120** 120
+
+60
+
+Basi legali
+Legge/ordinanza sulla radioprotezione
+Ordinanze tecniche nel settore specifico
+Prescrizioni di trasporto (SDR/ADR)
+Autorizzazioni
+Direttive, regolamenti, raccomandazioni, norme e schede tecniche
+Raccomandazioni internazionali (CIPR, IAEA)
+
+2
+x
+x
+
+2
+x
+x
+
+2
+x
+x
+
+2
+x
+x
+
+3
+x
+x
+x
+
+2
+x
+x
+
+2
+x
+x
 
 1
-1.1
+x
+x
 
-Valevole per le categorie professionali:
+2
+x
+x
 
-Legenda della tabella
+2
+x
+x
 
-O sulla formazione in radioprotezione
+2
+x
+x
 
 x
 x
@@ -594,7 +694,28 @@ x
 x
 x
 
-10
+2
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+
+x
+
+x
 
 Interazioni delle radiazioni
 Costituzione dell’atomo/carta dei nuclidi
@@ -606,93 +727,30 @@ Produzione di sostanze radioattive
 Formazione di raggi X
 
 2
-x
-x
-
-2
-x
-x
-
-Basi legali
-Legge/ordinanza sulla radioprotezione
-Ordinanze tecniche nel settore specifico
-Prescrizioni di trasporto (SDR/ADR)
-Autorizzazioni
-Direttive, regolamenti, raccomandazioni, norme e schede tecniche
-Raccomandazioni internazionali (CIPR, IAEA)
-
-1.2
-
-Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
 
 2
 x
 
 2
 
-*
-
-1.1
-*
-
-Categorie professionali
-
 2
-x
-x
-x
-x
-x
-x
 x
 
 2
 x
-x
-x
-x
-x
-x
-
-80
-
-1.3
-
-x
-
-x
-x
-x
 
 2
-
-x
-x
 x
 
 2
 x
+
+1
+
+2
 x
 
-*
-
-1.4
-
-x
-
-x
-x
+2
 x
 
 2
@@ -702,20 +760,58 @@ x
 x
 x
 
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+
+x
+
+x
+x
+x
+x
+x
+
 2
 x
 x
-
-200
-
-4
-
-Programmi di formazione per acquisire la competenza giusta gli articoli 11–13 e 15 ORaP
-
-Radioprotezione
-
-6
-
 x
 x
 x
@@ -724,9 +820,23 @@ x
 
 x
 
-2
 x
 
+x
+
+x
+
+x
+
+x
+
+Pericolosità delle radiazioni/radiobiologia
+Effetti biologici delle radiazioni ionizzanti
+Sensibilità degli organi a radiazioni ionizzanti
+Danni causati dalle radiazioni in un primo e in un secondo tempo
+
+3
+x
 x
 x
 
@@ -735,124 +845,152 @@ x
 x
 x
 
-550
+3
+x
+x
+x
+
+3
+x
+x
+x
+
+3
+x
+x
+x
+
+3
+x
+x
+x
+
+2
+x
+x
+x
+
+2
+x
+x
+x
+
+1
+x
+
+2
+x
+x
+x
+
+2
+x
+x
+x
+
+2
+x
+x
+x
+
+10
+
+x
+
+x
+
+x
+
+814.501.261
+
+O sulla formazione in radioprotezione
+
+Categorie professionali
+
+1.1
+
+1.2
+
+1.3
+
+1.4
+
+4
+
+6
 
 7.1
-
-x
-
-x
-x
-x
-
-2
-x
-
-x
-
-2
-x
-x
-
-160
-
-x
-
-x
-x
-x
-
-2
-x
-
-x
-
-2
-x
-x
-
-70
 
 7.2
 
 7.3
 
-x
-
-x
-
-x
-
-1
-
-1
-x
-x
-
-16
+7.4
 
 8.1
 
-x
+8.2
 
-x
-x
-x
+Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
 
-2
-x
+*
 
-x
+*
 
-2
-x
-x
+80
 
-x
+*
 
-x
-x
-x
+200
 
-2
-x
+550
 
-2
-x
-x
+160
+
+70
+
+16
 
 120** 120
 
-7.4
-
-x
-
-x
-x
-x
-
-2
-x
-
-2
-x
-x
-
 60
 
-8.2
+Conseguenze e rischi dell’esposizione a radiazioni (dosi)
+Esposizione della persona a radiazioni
 
-814.501.261
-
-x
 x
 x
 
-3
 x
 x
+
 x
 x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
 x
 x
 
@@ -867,44 +1005,142 @@ Determinazione della dose effettiva
 Pratica: manipolazione degli apparecchi: tecnica di misurazione, controllo del
 funzionamento, possibilità di errore, contaminazioni, ecc.
 
-11
+3
+x
+x
+x
+
+3
+x
+x
+x
+
+3
+x
+x
+x
+
+1
+x
+
+1
+x
+
+1
+x
+
+1
+x
+
+1
+x
+
+1
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+x
+
+2
+x
+x
+x
+x
+x
+x
+x
+x
+
+2
+x
+
+x
+
+3
+x
+x
+x
+x
+x
+x
+x
+x
+
+3
+
+3
+
+3
+
+3
+
+2
+
+3
+
+3
+
+3
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
 
 Radioprotezione nella pratica
 Zone/aree di lavoro
 Pianificazione del lavoro/metodi di lavoro
 Posizionamento
 Ottimizzazione e metodi non radioattivi
-
-3
-x
-x
-x
-
-3
-x
-x
-x
-x
-x
-
-Pericolosità delle radiazioni/radiobiologia
-Effetti biologici delle radiazioni ionizzanti
-Sensibilità degli organi a radiazioni ionizzanti
-Danni causati dalle radiazioni in un primo e in un secondo tempo
-Conseguenze e rischi dell’esposizione a radiazioni (dosi)
-Esposizione della persona a radiazioni
-
-1.2
-
-Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
-
-3
-
-x
-
-3
-
-x
+Equipaggiamento personale di protezione/protezione dei pazienti
+Misure di protezione individuale
+Misure tecniche di protezione
+Decontaminazione di materiale e posti di lavoro
+11
 
 3
 x
@@ -912,280 +1148,158 @@ x
 x
 x
 x
+x
+x
+x
 
-*
+x
+x
 
-1.1
-*
+3
+
+3
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+3
+x
+x
+x
+x
+x
+x
+x
+x
+
+814.501.261
+
+Radioprotezione
 
 Categorie professionali
 
-O sulla formazione in radioprotezione
+1.1
+
+1.2
 
 1.3
 
-3
-x
-x
-x
-x
-
-3
-x
-x
-x
-x
-x
-x
-x
-x
-
-3
-x
-x
-x
-x
-x
-
-80
-
 1.4
-
-x
-
-3
-
-x
-x
-
-x
-
-3
-x
-x
-x
-
-3
-x
-x
-x
-x
-x
-
-*
 
 4
 
-x
-
-3
-
-x
-
-1
-x
-
-3
-x
-x
-x
-x
-x
-
-200
-
 6
 
-3
-x
-x
-x
-x
-
-2
-x
-x
-x
-x
-x
-x
-x
-x
-
-3
-x
-x
-x
-x
-x
-
-550
-
 7.1
-
-3
-
-x
-
-2
-x
-
-2
-x
-x
-x
-x
-x
-
-160
-
-3
-
-x
-
-1
-x
-
-2
-x
-x
-x
-x
-x
-
-70
 
 7.2
 
 7.3
 
-2
-
-x
-
-1
-x
-
-x
-x
-x
-
-1
-x
-
-16
+7.4
 
 8.1
 
-3
+8.2
 
-x
+Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
 
-1
-x
+*
 
-2
-x
-x
-x
-x
-x
+*
 
-3
+80
 
-x
+*
 
-1
-x
+200
 
-2
-x
-x
-x
-x
-x
+550
+
+160
+
+70
+
+16
 
 120** 120
 
-7.4
-
-3
-
-x
-
-1
-x
-
-2
-x
-x
-x
-x
-x
-
 60
 
-8.2
-
-814.501.261
-
 x
 x
 x
-
 x
-
+x
 x
 x
 x
 
 x
 
-Equipaggiamento personale di protezione/protezione dei pazienti
-Misure di protezione individuale
-Misure tecniche di protezione
-Decontaminazione di materiale e posti di lavoro
+x
+
+x
+
+x
+
+x
+
+x
+
+3
+x
+x
+x
+
+3
+x
+
+3
+x
+
+3
+x
+x
+x
+
+3
+x
+
+3
+x
+
 Decontaminazione delle persone
 Trattamento delle scorie
 Immissione di sostanze radioattive nell’ambiente
 Pianificazione dell’allarme, comportamento in caso di incidenti
 Imballaggio e trasporto di sostanze radioattive
-Pratica:
-allestimento di zone controllate
+Pratica: allestimento di zone controllate
 lavoro nelle aree di lavoro del tipo C
 Pratica: impiego di mezzi di protezione
 
-1.2
-
-Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
-
-3
 x
 x
 x
-
-Tecnica radiografica e visite mediche
-Apparecchi radiologici: aspetti specifici alla professione
-Radiografia delle estremità: tecnica usuale
-Tecniche di radiografie al torace p.a./lat.
-
-12
+x
+x
 
 x
 
 x
 
-3
-x
-x
-x
-
-3
 x
 x
 
-3
 x
+
 x
 
 Aspetti medico-sanitari
@@ -1194,101 +1308,79 @@ Esame critico per l’indicazione dell’uso dei raggi X
 ed ev. alternative
 Sorveglianza degli esami medici
 
-*
-
-1.1
-*
-
-Categorie professionali
-
-Radioprotezione
-
-1.3
-
 3
 x
-x
-x
-
 x
 
 3
 x
 x
 
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-80
-
-1.4
-
 3
 x
-x
-x
-
 x
 
 3
 x
 x
 
-x
-
-x
-x
-x
-
-*
-
-4
-
 3
 x
-x
-x
-
-x
-
-3
-x
-x
-
-x
-
-x
-x
-x
-
-200
-
-6
-
-3
-x
-x
-x
-
 x
 
 2
 
 x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Tecnica radiografica e visite mediche
+Apparecchi radiologici: aspetti specifici alla professione
+Radiografia delle estremità: tecnica usuale
+Tecniche di radiografie al torace p.a./lat.
+Altre tecniche convenzionali di radiologia diagnostica
+Esami e interventi diagnostici speciali
+Impianti radiologici ad uso terapeutico
+Acceleratori di particelle ad uso medico, unità di irradiazione
+
+3
 x
 x
 x
 x
+
+3
+x
+x
+x
+
+3
+x
+x
+x
+
+3
+x
+x
+x
+x
+x
+
+3
+x
+x
+x
+x
+
+3
 x
 x
 x
@@ -1297,98 +1389,67 @@ x
 x
 x
 
-550
+12
+
+x
+x
+
+x
+
+814.501.261
+
+O sulla formazione in radioprotezione
+
+Categorie professionali
+
+1.1
+
+1.2
+
+1.3
+
+1.4
+
+4
+
+6
 
 7.1
-
-3
-x
-x
-x
-
-x
-
-x
-x
-
-160
-
-3
-x
-
-x
-
-x
-x
-
-70
 
 7.2
 
 7.3
 
-x
-
-3
-x
-
-x
-
-x
-x
-
-16
+7.4
 
 8.1
 
-3
-x
-x
-x
+8.2
 
-x
+Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
 
-x
-x
+*
 
-3
-x
+*
 
-x
+80
 
-x
-x
+*
+
+200
+
+550
+
+160
+
+70
+
+16
 
 120** 120
 
-7.4
-
-3
-x
-
-x
-
-x
-x
-
 60
 
-8.2
-
-814.501.261
-
-13
-
-1
-x
-
-Lavori alla camera oscura/trattamento dell’immagine
-Impianto della camera oscura
-
-Altre tecniche convenzionali di radiologia diagnostica
-Esami e interventi diagnostici speciali
-Impianti radiologici ad uso terapeutico
-Acceleratori di particelle ad uso medico, unità di irradiazione
 Radioterapia: controllo della regolazione con radioscopia
 Sorgenti radioattive non sigillate in medicina nucleare
 Sistemi di schermografia in medicina nucleare
@@ -1396,17 +1457,8 @@ Tutte le tecniche usuali di radiografia diagnostica utilizzate in medicina
 veterinaria
 
 x
-x
-x
-x
-x
-x
-x
-x
 
 x
-
-Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
 
 Tutte le tecniche intraorali usuali di regolazione
 Immagini radiologiche intraorali
@@ -1420,49 +1472,6 @@ Protezione del paziente
 Protezione del personale
 Stima della dose assorbita dal paziente
 
-1.1
-*
-
-Categorie professionali
-
-O sulla formazione in radioprotezione
-
-1.2
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-
-*
-
-1.3
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-
-80
-
-1.4
-
-1
-x
-
 x
 x
 x
@@ -1472,344 +1481,360 @@ x
 x
 x
 
-x
-x
-
-*
-
-4
-
-3
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-
-200
-
-6
-
-3
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-550
-
-7.1
-
-3
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-160
-
-3
-x
-
-x
-
-x
-x
-x
-x
-
-x
-
-70
-
-7.2
-
-7.3
-
-3
-x
-
-x
-x
-x
-
-16
-
-8.1
-
-3
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-3
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-120** 120
-
-7.4
-
-3
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-
-60
-
-8.2
-
-814.501.261
-
-x
-x
-x
-x
-x
-x
-
-Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
-
+Lavori alla camera oscura/trattamento dell’immagine
+Impianto della camera oscura
 Tecnica di trattamento dell’immagine
 Archiviazione e immagazzinamento delle pellicole
 Struttura delle pellicole e imballaggio/scatole portapellicole
 Principi di fotochimica
-Ricerca di diagnosi errate
-Controlli di qualità, esame di stabilità
 
-14
+1
+x
+x
+x
+x
+x
 
-1.1
-*
+13
 
-Categorie professionali
+x
+x
+x
+
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+1
+x
+x
+x
+x
+x
+
+3
+x
+x
+x
+x
+x
+
+3
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+
+3
+x
+x
+x
+x
+x
+
+3
+x
+x
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+3
+x
+x
+x
+x
+x
+
+3
+x
+x
+x
+x
+x
+
+3
+x
+x
+x
+x
+x
+
+3
+x
+x
+x
+x
+x
+
+814.501.261
 
 Radioprotezione
 
+Categorie professionali
+
+1.1
+
 1.2
-*
 
 1.3
-80
 
 1.4
 
-x
-x
-x
-x
-x
-x
-
-*
-
 4
-
-x
-x
-x
-x
-x
-x
-
-200
 
 6
 
-x
-x
-x
-x
-x
-x
-
-550
-
 7.1
-
-x
-x
-x
-x
-x
-x
-
-160
-
-x
-x
-x
-x
-x
-x
-
-70
 
 7.2
 
 7.3
 
-x
-x
-x
-x
-x
-x
-
-16
+7.4
 
 8.1
 
-x
-x
-x
-x
-x
-x
+8.2
 
-x
-x
-x
-x
-x
-x
+Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
+
+*
+
+*
+
+80
+
+*
+
+200
+
+550
+
+160
+
+70
+
+16
 
 120** 120
 
-7.4
-
-x
-x
-x
-x
-x
-x
-
 60
 
-8.2
+Ricerca di diagnosi errate
+Controlli di qualità, esame di stabilità
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+14
+
+x
+x
+
+O sulla formazione in radioprotezione
 
 814.501.261
 
-Medici
-Applicazioni diagnostiche a raggi X convenzionali giusta
-l’art. 11 cpv. 2 ORaP
-Applicazioni terapeutiche
-Applicazioni diagnostiche e terapeutiche con sorgenti
-radioattive non sigillate
-Applicazioni radioscopiche e interventistiche giusta l’art. 11
-cpv. 2 ORaP
+Tabella 1B
 
-15
-
-**
-**
-
+Legenda della tabella
+Valevole per le categorie professionali:
+1
+1.1
+1.2
+1.3
+1.4
 2
 4
 6
 
+Medici
+Applicazioni diagnostiche a raggi X convenzionali giusta l’art. 11 cpv. 2 ORaP
+Applicazioni terapeutiche
+Applicazioni diagnostiche e terapeutiche con sorgenti radioattive non sigillate
+Applicazioni radioscopiche e interventistiche giusta l’art. 11 cpv. 2 ORaP
 Veterinari; applicazioni in medicina veterinaria
 Chiropratici
 TRM: nel settore tecnico di radiologia diagnostica
 
-Tabella 1B
+Le cifre 1–3 indicano l’estensione dei programmi e significano:
+1:
+2:
+3:
 
-814.501.261
+panoramica della materia
+conoscenze approfondite
+padronanza della materia
+
+Il confronto ponderale è possibile solo verticalmente.
+
+**
+**
+
+15
 
 In più della competenza deve essere apportata la prova delle conoscenze nel settore dei «compiti e obblighi del perito».
 La formazione per l’acquisizione della perizia nel settore tecnico della radioprotezione è valida per la radiologia diagnostica. In più della competenza deve
 essere apportata la prova delle conoscenze nel settore dei «compiti e obblighi del perito».
 
-Il confronto ponderale è possibile solo verticalmente.
+814.501.261
 
-Le cifre 1–3 indicano l’estensione dei programmi e significano:
-1: panoramica della materia
-2: conoscenze approfondite
-3: padronanza della materia
+Radioprotezione
+
+Programmi di formazione per acquisire la perizia giusta l’articolo 18 ORaP
+Categorie professionali
+
+1.1
+
+1.2
+
+1.3
 
 1.4
 
-1.2
-1.3
+2
 
-1
-1.1
+4
 
-Valevole per le categorie professionali:
+6
 
-Legenda della tabella
+Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
 
-O sulla formazione in radioprotezione
+32
 
-3
-x
-x
-x
-x
-x
-3
-x
-x
-x
-x
+*
+
+*
+
+32
+
+8
+
+*
+
+**
 
 Basi legali
 Legge/ordinanza sulla radioprotezione
@@ -1817,6 +1842,27 @@ Ordinanze tecniche nel settore specifico
 Autorizzazioni
 Direttive, regolamenti, raccomandazioni, norme e schede tecniche
 Raccomandazioni internazionali (CIPR, IAEA)
+
+3
+x
+x
+x
+x
+x
+
+3
+x
+x
+x
+x
+x
+
+3
+x
+x
+x
+x
+x
 
 Compiti e obblighi del perito
 Statuto giuridico
@@ -1826,46 +1872,16 @@ Controllo delle persone esposte professionalmente a radiazioni
 Condotta in caso di incidenti
 Registrazioni, contabilità, notifiche
 
-16
-
-32
-
-Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
-
-x
-
-1.1
-
-Categorie professionali
-
-Programmi di formazione per acquisire la perizia giusta l’articolo 18 ORaP
-
-Radioprotezione
-
 3
 x
 x
 x
 x
-x
-x
-
-*
-
-1.2
 
 3
 x
 x
 x
-x
-x
-x
-
-*
-
-1.3
-
 x
 
 3
@@ -1879,30 +1895,10 @@ x
 x
 x
 x
-x
-
-32
-
-1.4
 
 x
 
-3
 x
-x
-x
-x
-
-3
-x
-x
-x
-x
-x
-
-8
-
-2
 
 x
 
@@ -1911,57 +1907,94 @@ x
 x
 x
 x
-
-*
-
-4
-
-3
 x
 x
-x
-x
-x
-x
-
-**
-
-6
-
-814.501.261
-
-32
-
-2
-x
-x
-x
-x
-x
-x
-x
-2
-x
-x
-x
-x
-x
-2
-x
-x
-x
-x
-
-Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
 
 Interazioni delle radiazioni
 Costituzione dell’atomo/carta dei nuclidi
 Decadimenti radioattivi e tipi di radiazioni
 Interazioni tra radiazioni e materia
 Dosimetria e definizione di dose
+
+2
+x
+x
+x
+x
+
+16
+
+x
+
+3
+x
+x
+x
+x
+x
+x
+
+3
+x
+x
+x
+x
+x
+x
+
+2
+x
+x
+x
+x
+
+814.501.261
+
+O sulla formazione in radioprotezione
+
+Categorie professionali
+
+1.1
+
+1.2
+
+1.3
+
+1.4
+
+2
+
+4
+
+6
+
+Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
+
+32
+
+*
+
+*
+
+32
+
+8
+
+*
+
+**
+
 Protezione tramite schermatura totale e parziale
 Produzione di sostanze radioattive
 Formazione di raggi X
+
+x
+x
+x
+
+x
+x
+x
 
 Pericolosità delle radiazioni/radiobiologia
 Effetti biologici delle radiazioni ionizzanti
@@ -1970,69 +2003,128 @@ Danni causati dalle radiazioni in un primo e in un secondo tempo
 Conseguenze e rischi dell’esposizione a radiazioni (dosi)
 Esposizione della persona a radiazioni
 
+2
+x
+x
+x
+x
+x
+
+2
+x
+x
+x
+x
+x
+
 Misurazione delle radiazioni
 Principi della tecnica di misurazione della radioprotezione
 Conoscenza degli apparecchi
 Misura di contaminazione radioattiva
 Determinazione della dose effettiva
 
+2
+x
+x
+x
+x
+
+2
+x
+x
+x
+x
+
+Pratica: manipolazione degli apparecchi: tecnica di misurazione, controllo del
+funzionamento, possibilità di errore, contaminazioni, ecc.
+
+x
+
+x
+
+Radioprotezione nella pratica
+Ottimizzazione e metodi non radioattivi
+Equipaggiamento personale di protezione/protezione dei pazienti
+Misure di protezione individuale
+
+3
+x
+x
+x
+
+3
+x
+x
+x
+
 17
 
-1.1
-
-Categorie professionali
-
-O sulla formazione in radioprotezione
-
-*
-
-1.2
-*
-
-1.3
-
-2
+3
 x
 x
 x
-x
-
-2
-x
-x
-x
-x
-x
-
-2
-x
-x
-x
-x
-x
-x
-x
-
-32
-
-1.4
-8
-
-2
-*
-
-4
-**
-
-6
 
 814.501.261
 
-18
+Radioprotezione
 
-Tutte le tecniche intraorali usuali di regolazione
+Categorie professionali
+
+1.1
+
+1.2
+
+1.3
+
+1.4
+
+2
+
+4
+
+6
+
+Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
+
+32
+
+*
+
+*
+
+32
+
+8
+
+*
+
+**
+
+Misure tecniche di protezione
+Pratica: impiego di mezzi di protezione
+
+x
+x
+
+x
+x
+
+x
+x
+
+Aspetti medico-sanitari
+Considerazioni relative al rapporto rischi-benefici
+Esame critico per l’indicazione dell’uso dei raggi X ed ev. alternative
+Sorveglianza degli esami medici
 
 3
+x
+x
+x
+
+3
+x
+x
 x
 
 Tecnica radiografica e visite mediche
@@ -2048,118 +2140,10 @@ x
 Esami e interventi diagnostici speciali
 Tutte le tecniche usuali di radiografia diagnostica utilizzate in medicina veterinaria
 
-x
-
-3
-x
-x
-x
-
-3
-x
-x
-x
-
-3
-x
-x
-x
-x
-x
-
-x
-
-32
-
-1.4
-
-Aspetti medico-sanitari
-Considerazioni relative al rapporto rischi-benefici
-Esame critico per l’indicazione dell’uso dei raggi X ed ev. alternative
-Sorveglianza degli esami medici
-
-*
-
-1.3
-
-3
-x
-x
-x
-x
-x
-
-*
-
-1.2
-
-Radioprotezione nella pratica
-Ottimizzazione e metodi non radioattivi
-Equipaggiamento personale di protezione/protezione dei pazienti
-Misure di protezione individuale
-Misure tecniche di protezione
-Pratica: impiego di mezzi di protezione
-
-manipolazione degli apparecchi: tecnica di misurazione, controllo del x
-funzionamento, possibilità di errore, contaminazioni, ecc.
-
-32
-
-Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
-
-Pratica:
-
-1.1
-
-Categorie professionali
-
-Radioprotezione
-
-x
-
 3
 x
 
-3
-x
-x
-x
-x
-x
-
-8
-
-2
-*
-
-4
-**
-
-6
-
-814.501.261
-
-32
-
-x
-x
-x
-x
-x
-x
-x
-x
-3
-x
-x
-x
-x
-x
-x
-x
-
-Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
-
+Tutte le tecniche intraorali usuali di regolazione
 Immagini radiologiche intraorali, incluse le tecniche digitali
 Tecnica extraorale come OPT/teleradiografia/cranio semiassiale/articolazione
 temporo-mandibolare
@@ -2167,10 +2151,78 @@ Cognizioni di geometria dell’immagine
 Mezzi ausiliari di regolazione e posizionamento
 Controllo dei dati di regolazione e correzioni
 Parametri per la qualità dell’immagine
+18
+
+x
+x
+x
+x
+
+3
+x
+
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+
+814.501.261
+
+O sulla formazione in radioprotezione
+
+Categorie professionali
+
+1.1
+
+1.2
+
+1.3
+
+1.4
+
+2
+
+4
+
+6
+
+Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
+
+32
+
+*
+
+*
+
+32
+
+8
+
+*
+
+**
+
 Controlli di qualità, esame di stabilità
 Protezione del paziente
 Protezione del personale
 Stima della dose assorbita dal paziente
+
+x
+x
+x
+x
+
+x
+x
+x
+x
 
 Lavori alla camera oscura/trattamento dell’immagine
 Impianto della camera oscura
@@ -2181,20 +2233,20 @@ Principi di fotochimica
 Ricerca di diagnosi errate
 Controlli di qualità, esame di stabilità
 
+3
+x
+x
+x
+x
+x
+x
+x
+
+3
+
 19
 
-1.1
-
-Categorie professionali
-
-O sulla formazione in radioprotezione
-
-*
-
-1.2
-*
-
-1.3
+x
 
 x
 x
@@ -2202,21 +2254,6 @@ x
 x
 
 3
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-32
-
-1.4
-
-3
 x
 x
 x
@@ -2225,85 +2262,80 @@ x
 x
 x
 
-x
-
-x
-x
-x
-
-8
-
-2
-*
-
-4
-**
-
-6
+Radioprotezione
 
 814.501.261
+
+Tabella 1C
+
+Legenda della tabella
+Valevole per le categorie professionali:
+7
+7.1.
+8
+8.2
 
 Professioni tecnico-sanitarie
 Assistenti di studio medico; cranio, scheletro assiale
 Professioni odontotecniche
 Assistenti dentali; tecniche radiografiche extraorali e OPT
 
-Tabella 1C
+Le cifre 1–3 indicano l’estensione dei programmi e significano:
+1:
+2:
+3:
 
-814.501.261
+panoramica della materia
+conoscenze approfondite
+padronanza della materia
+
+Il confronto ponderale è possibile solo verticalmente.
+Nei programmi deve essere insegnata quella materia che, per quanto attiene al settore in questione, va oltre alla formazione di base in radioprotezione e alla tecnica radiografica.
 
 20
 
-Nei programmi deve essere insegnata quella materia che, per quanto attiene al settore in questione, va oltre alla formazione di base in radioprotezione e alla tecnica radiografica.
+814.501.261
 
-Il confronto ponderale è possibile solo verticalmente.
+O sulla formazione in radioprotezione
 
-Le cifre 1–3 indicano l’estensione dei programmi e significano:
-1: panoramica della materia
-2: conoscenze approfondite
-3: padronanza della materia
+Programmi di formazione per tecniche radiografiche convenzionali estese (competenza)
+Categorie professionali
 
-7
-7.1.
-8
+7.1
+
 8.2
 
-Valevole per le categorie professionali:
-
-Legenda della tabella
-
-Radioprotezione
+Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
 
 40
 
-2
-x
-x
-2
-x
-x
-x
-2
-x
-x
-x
-x
-3
-x
-x
-3
-x
-
-Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
+40
 
 Basi legali
 Ordinanze tecniche nel settore specifico
 Direttive, regolamenti, raccomandazioni, norme e schede tecniche
 
+2
+x
+x
+
+2
+x
+x
+
 Interazioni delle radiazioni
 Dosimetria (unità)
 Protezione tramite schermatura totale e parziale
 Radiazione diffusa su grandi volumi (settore specifico)
+
+2
+x
+x
+x
+
+2
+x
+x
 
 Pericolosità delle radiazioni/radiobiologia (settore specifico)
 Effetti biologici delle radiazioni ionizzanti
@@ -2311,51 +2343,56 @@ Radiosensibilità degli organi nel settore specifico
 Valutazione delle dosi al paziente
 Danni causati dalle radiazioni in un primo e in un secondo tempo
 
+2
+x
+x
+x
+x
+
+2
+x
+x
+x
+x
+
 Radioprotezione nella pratica
 Aspetti specifici della protezione dei pazienti
 Pratica: impiego di mezzi di protezione (integrato nella tecnica radiografica)
 
+3
+x
+x
+
+3
+x
+x
+
 Tecnica radiografica e visite mediche
 Anatomia specifica
 
+3
+x
+
+3
+x
+
 21
-
-7.1
-
-Categorie professionali
-
-Programmi di formazione per tecniche radiografiche convenzionali estese (competenza)
-
-O sulla formazione in radioprotezione
-
-3
-x
-
-3
-x
-x
-
-2
-x
-x
-x
-x
-
-2
-x
-x
-
-2
-x
-x
-
-40
-
-8.2
 
 814.501.261
 
-x
+Radioprotezione
+
+Categorie professionali
+
+7.1
+
+8.2
+
+Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
+
+40
+
+40
 
 Cranio: a.p.; laterale; semiassiale
 Tecniche extraorali: ortopantomografia (OPT), teleradiografia
@@ -2369,11 +2406,12 @@ Protezione del paziente
 Misurazioni di fisica delle radiazioni su fantasma (colonna discale lombare a.p.)
 Formazione clinica: numero di visite mediche testate nell’ambito dello scheletro assiale nell’arco di 18 mesi
 
+x
+
+x
+x
+
 22
-
-40
-
-Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
 
 x
 x
@@ -2385,46 +2423,30 @@ x
 x
 50
 
-7.1
-
-Categorie professionali
-
-Radioprotezione
-
-x
-
 x
 x
-
 x
-x
-
-40
-
-8.2
-
-814.501.261
 
 814.501.261
 
 O sulla formazione in radioprotezione
 
-Allegato 219
+Allegato 220
 (art. 9 lett. b e 10 cpv. 2 e 3)
 
-Condizioni per il riconoscimento di formazioni nei settori
-degli impianti nucleari e dell’Istituto Paul Scherrer
+Condizioni per il riconoscimento di formazioni nei settori degli
+impianti nucleari e dell’Istituto Paul Scherrer
 1. Per essere ammessi ai corsi di formazione, i partecipanti devono adempire le
 seguenti condizioni per quanto concerne le esperienze professionali:
 Formazione
 
 Requisiti minimi
 
-Addetti alla radioprotezione20:
+Addetti alla radioprotezione21:
 
 tirocinio completo in una professione tecnica
 
-Tecnico in radioprotezione21:
+Tecnico in radioprotezione22:
 
 formazione completa di addetto alla radioprotezione e esperienza professionale di tre anni
 in questa funzione
@@ -2444,9 +2466,9 @@ un’esperienza professionale nella materia.
 2. Alla domanda di riconoscimento di un istituto di formazione deve essere allegata
 la prova che:
 
-19
 20
 21
+22
 
 a.
 
@@ -2472,7 +2494,7 @@ e.
 
 i membri della commissione d’esame dispongono delle qualifiche necessarie.
 Aggiornato n. 24 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza
-nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Designazione finora utilizzata: controllore in radioprotezione
 Designazione finora utilizzata: controllore capo in radioprotezione
 
@@ -2490,77 +2512,58 @@ Per trasporti nel settore dell’IFSN è richiesta la formazione giusta l’alle
 
 24
 
-Professioni facenti parte dei settori centrali nucleari e Istituto Paul Scherrer
-Addetti alla radioprotezione nel settore dell’IFSN (competenza secondo l’art. 16 ORaP)
-Tecnico in radioprotezione nel settore dell’IFSN (competenza secondo l’art. 16 ORaP)
-Perito in radioprotezione nel settore dell’IFSN (perizia secondo l’art. 18 ORaP)
+O sulla formazione in radioprotezione
 
-25
-
-Il confronto ponderale è possibile solo verticalmente.
-
-Le cifre da 1 a 3 indicano l’estensione dei programmi e significano:
-1
-panoramica della materia
-2
-conoscenze approfondite
-3
-padronanza della materia
-
+Legenda della tabella 2:
+Valevole per le categorie professionali:
 9
 9.1
 9.2
 9.3
 
-Valevole per le categorie professionali:
+Professioni facenti parte dei settori centrali nucleari e Istituto Paul Scherrer
+Addetti alla radioprotezione nel settore dell’IFSN (competenza secondo l’art. 16 ORaP)
+Tecnico in radioprotezione nel settore dell’IFSN (competenza secondo l’art. 16 ORaP)
+Perito in radioprotezione nel settore dell’IFSN (perizia secondo l’art. 18 ORaP)
 
-Legenda della tabella 2:
+Le cifre da 1 a 3 indicano l’estensione dei programmi e significano:
+1
+2
+3
 
-O sulla formazione in radioprotezione
+panoramica della materia
+conoscenze approfondite
+padronanza della materia
+
+Il confronto ponderale è possibile solo verticalmente.
+
+25
 
 814.501.261
 
-26
+814.501.261
 
-2
-x
-x
-x
+Radioprotezione
 
-3
-x
-x
-x
-x
+Tabella 2
 
-3
-x
-x
-x
+Contenuto dei programmi per acquisire la competenza giusta l’articolo 16 ORaP o la perizia giusta l’articolo 18 ORaP per
+persone attive nei settori degli impianti nucleari e dell’Istituto Paul Scherrer
+Categorie professionali
 
-1
-x
-x
-x
+9.1
 
-2
-x
-x
-x
-x
+9.2
+
+9.3
+
+Totale delle ore raccomandate, senza contare le ore di formazione al posto di lavoro/tirocinio
+
+550
+
+350
 
 150
-
-Interazioni delle radiazioni
-Costituzione dell’atomo /carta dei nuclidi
-Decadimenti radioattivi e tipi di radiazioni
-Interazione tra radiazioni e materia
-
-1
-x
-x
-x
-x
 
 Basi legali
 Legge/ordinanza sull’energia nucleare
@@ -2568,22 +2571,23 @@ Legge/ordinanza sulla radioprotezione
 Prescrizioni di trasporto (SDR/ADR)
 Direttive, regolamenti, raccomandazioni, norme e schede tecniche; raccomandazioni internazionali (CIPR/IAEA)
 
-350
+1
+x
+x
+x
+x
+
+2
+x
+x
+x
+x
 
 3
 x
 x
 x
 x
-x
-x
-x
-
-550
-
-Totale delle ore raccomandate, senza contare le ore di formazione al posto di lavoro/tirocinio
-
-9.2
 
 Compiti e doveri del perito
 Stato giuridico
@@ -2593,22 +2597,16 @@ Controllo delle persone esposte professionalmente alle radiazioni
 Condotta in caso di incidenti
 Registrazioni, contabilità, notifiche
 Manutenzione
+Interazioni delle radiazioni
+Costituzione dell’atomo /carta dei nuclidi
+Decadimenti radioattivi e tipi di radiazioni
 
-9.1
+26
 
-Categorie professionali
-
-9.3
-
-Tabella 2
-
-814.501.261
-
-Contenuto dei programmi per acquisire la competenza giusta l’articolo 16 ORaP o la perizia giusta l’articolo 18 ORaP
-per persone attive nei settori degli impianti nucleari e dell’Istituto Paul Scherrer
-
-Radioprotezione
-
+3
+x
+x
+x
 x
 x
 x
@@ -2616,24 +2614,50 @@ x
 1
 x
 x
-x
-x
-x
-x
+
 2
 x
 x
+
+3
 x
+x
+
+814.501.261
+
+O sulla formazione in radioprotezione
+
+Categorie professionali
+
+9.1
+
+9.2
+
+9.3
+
+Interazione tra radiazioni e materia
+Dosimetria e definizione di dose
+Grandezze, unità di misura, calcoli
+Schermatura e attenuazione
+Produzione di sostanze radioattive
+
 x
 x
 x
 x
 x
 
-Dosimetria e definizione di dose
-Grandezze, unità di misura, calcoli
-Schermatura e attenuazione
-Produzione di sostanze radioattive
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
 
 Pericolosità delle radiazioni/radiobiologia
 Effetti biologici delle radiazioni ionizzanti
@@ -2643,6 +2667,30 @@ Danni causati dalle radiazioni in un primo e in un secondo tempo
 Conseguenze e rischi dell’esposizione a radiazioni (dosi)
 Esposizione della persona alle radiazioni
 
+1
+x
+x
+x
+x
+x
+x
+
+2
+x
+x
+x
+x
+x
+x
+
+3
+x
+x
+x
+x
+x
+x
+
 Misurazione delle radiazioni
 Principi della tecnica di misurazione della radioprotezione
 Conoscenza degli apparecchi
@@ -2651,104 +2699,63 @@ Misura della contaminazione
 Misura della dose individuale (irradiazione esterna)
 Misura e controllo dell’incorporazione
 Determinazione della dose effettiva
-Sorveglianza dell’ambiente circostante
+
+2
+x
+x
+x
+x
+x
+x
+x
+
+3
+x
+x
+x
+x
+x
+x
+x
+
+3
+x
+x
+x
+x
+x
+x
+x
 
 27
 
-9.1
+814.501.261
+
+Radioprotezione
 
 Categorie professionali
 
-O sulla formazione in radioprotezione
-
-3
-x
-x
-x
-x
-x
-x
-x
-x
-
-2
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
+9.1
 
 9.2
 
-3
-x
-x
-x
-x
-x
-x
-x
-x
-
-3
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-
 9.3
 
-814.501.261
+Sorveglianza dell’ambiente circostante
+Identificazione dei nuclidi
+errore, disposizioni circa la contaminazione, identificazione delle sorgenti
+Pratica: manipolazione degli apparecchi: tecnica di misurazione, controllo del funzionamento, possibilità di errore,
+disposizioni circa la contaminazione, identificazione delle sorgenti
 
-28
-
-3
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
 x
 x
 
-2
 x
 x
+
 x
 x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
+
 x
 
 x
@@ -2772,32 +2779,13 @@ Garanzia della qualità
 Comportamento dei materiali sotto l’azione delle radiazioni
 Sorveglianza dei locali e del posto di lavoro
 Emissioni radioattive e loro limiti
-Trattamento delle scorie
 
+2
+x
+x
 x
 
-x
-
-Identificazione dei nuclidi
-errore, disposizioni circa la contaminazione, identificazione delle sorgenti
-Pratica: manipolazione degli apparecchi: tecnica di misurazione, controllo del funzionamento, possibilità di errore,
-disposizioni
-circa la contaminazione, identificazione delle sorgenti
-
-9.2
-
-9.1
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
+3
 x
 x
 x
@@ -2808,36 +2796,65 @@ x
 x
 
 x
-
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
 x
 
-9.3
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+28
 
 814.501.261
 
+O sulla formazione in radioprotezione
+
 Categorie professionali
 
-Radioprotezione
+9.1
 
-x
-x
+9.2
 
-x
-x
-1
-x
-x
-x
+9.3
 
-Conoscenza degli impianti
-Costituenti nucleari degli impianti
-Costituenti non nucleari degli impianti
-Generatori di radiazioni e orientamento
+Trattamento delle scorie
+Decontaminazione di materiali e del posto di lavoro
+Controllo della ermeticità delle sorgenti sigillate
+Imballaggio e trasporto di sostanze radioattive
+Pianificazione dell’allarme
+Pratica: determinazione delle zone controllate, mezzi di protezione
 
-29
-
-2
-x
 x
 x
 x
@@ -2845,8 +2862,13 @@ x
 x
 x
 
-1
 x
+x
+x
+x
+x
+x
+
 x
 x
 x
@@ -2866,38 +2888,21 @@ Pericoli delle radiazioni:
 Prodotti della corrosione, della fissione e dell’attivazione
 Irradiazione diretta, irradiazione diffusa, attivazione
 
+1
+x
+x
+x
+x
+x
+x
+x
+
 2
 x
 x
 x
-
 x
 x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-Decontaminazione di materiali e del posto di lavoro
-Controllo della ermeticità delle sorgenti sigillate
-Imballaggio e trasporto di sostanze radioattive
-Pianificazione dell’allarme
-Pratica: determinazione delle zone controllate, mezzi di protezione
-
-9.2
-
-9.1
-
-3
-x
-x
-x
-
 x
 x
 
@@ -2912,38 +2917,58 @@ x
 
 x
 x
-x
+
 x
 x
 
-9.3
+x
+x
+
+Conoscenza degli impianti
+Costituenti nucleari degli impianti
+Costituenti non nucleari degli impianti
+
+1
+x
+x
+
+2
+x
+x
+
+3
+x
+x
+
+29
 
 814.501.261
 
+Radioprotezione
+
 Categorie professionali
 
-O sulla formazione in radioprotezione
+9.1
 
-x
-x
-1
-x
-x
-x
-x
-x
-x
-x
-1
-x
-x
-x
-x
-x
-x
+9.2
 
+9.3
+
+Generatori di radiazioni e orientamento
 Esercizio, incidenti
 Criticità
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
 
 Conoscenza dei sistemi
 Contenimento
@@ -2954,6 +2979,33 @@ Trattamento delle scorie radioattive
 Impianti di decontaminazione
 Captatore di fasci
 
+1
+x
+x
+x
+x
+x
+x
+x
+
+2
+x
+x
+x
+x
+x
+x
+x
+
+3
+x
+x
+x
+x
+x
+x
+x
+
 Incidenti
 Accesso all’impianto dopo un incidente
 Comportamento da adottare in caso di eventi
@@ -2962,70 +3014,42 @@ Misure di carattere sanitario
 Misure di sicurezza contro il sabotaggio
 Organizzazione d’allarme
 
-30
+1
+x
+x
+x
+x
+x
+x
+
+2
+x
+x
+x
+x
+x
+x
+
+3
+x
+x
+x
+x
+x
+x
+
+x
+
+x
 
 Direzione del personale e gruppi di lavoro
 
-9.1
-
-Categorie professionali
-
-Radioprotezione
-
-x
-
-2
-x
-x
-x
-x
-x
-x
-
-2
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-
-9.2
-
-x
-
-3
-x
-x
-x
-x
-x
-x
-
-3
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-
-9.3
-
-814.501.261
+30
 
 O sulla formazione in radioprotezione
 
 814.501.261
-Allegato 322
+Allegato 323
 (art. 9 lett. c e 10 cpv. 2 e 3)
 
 Condizioni per il riconoscimento di una formazione nei settori
@@ -3062,64 +3086,62 @@ all’interno dell’istituto di formazione.
 casi eccezionali permettere la partecipazione alla formazione purché si disponga di
 una idonea esperienza.
 
-22
+23
 
 Aggiornato dal n. II cpv. 1 dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal
 1° gen. 2008 (RU 2007 5673).
 
 31
 
+Radioprotezione
+
 814.501.261
-
-Personale di laboratorio
-Personale di laboratorio (inclusi i laboratoristi medici)
-Capo laboratorio, personale accademico di laboratorio, personale di laboratorio con esperienza pluriennale
-Trasporto
-Trasportatore
-
-32
-
-Il confronto ponderale è possibile solo verticalmente.
-
-Le cifre da 1 a 3 indicano l’estensione dei programmi e significano:
-1 panoramica della materia
-2 conoscenze approfondite
-3 padronanza della materia
-
-10
-10.1
-10.2
-11
-11.1
-
-Valevole per le categorie professionali:
-
-Legenda della tabella 3A:
 
 Condizioni per il riconoscimento di una formazione per le persone attive nei settori dell’industria, delle arti e dei mestieri,
 dell’insegnamento e della ricerca nonché per i laboratoristi medici
-
-Radioprotezione
-
+Legenda della tabella 3A:
+Valevole per le categorie professionali:
+10 Personale di laboratorio
+10.1 Personale di laboratorio (inclusi i laboratoristi medici)
+10.2 Capo laboratorio, personale accademico di laboratorio, personale di laboratorio con esperienza pluriennale
+11
+Trasporto
+11.1 Trasportatore
+Le cifre da 1 a 3 indicano l’estensione dei programmi e significano:
 1
-x
-x
-x
-x
-x
-x
 2
-x
-x
-x
-x
-x
-2
-x
-x
-x
+3
+
+panoramica della materia
+conoscenze approfondite
+padronanza della materia
+
+Il confronto ponderale è possibile solo verticalmente.
+
+32
+
+814.501.261
+
+O sulla formazione in radioprotezione
+
+Tabella 3A
+
+Programmi di formazione per acquisire la competenza giusta l’articolo 16 ORaP
+Categorie professionali
+
+10.1
+
+10.2
+
+11.1
 
 Totale delle ore raccomandate, senza contare le ore di formazione al posto di lavoro/tirocinio
+
+550
+
+350
+
+150
 
 Basi legali
 Legge/ordinanza sulla radioprotezione
@@ -3129,6 +3151,25 @@ Autorizzazioni
 Direttive, regolamenti, raccomandazioni, norme e schede tecniche
 Raccomandazioni internazionali (CIPR/IAEA)
 
+1
+x
+x
+x
+x
+x
+x
+
+1
+x
+x
+x
+x
+x
+x
+
+2
+x
+
 Interazioni delle radiazioni
 Costituzione dell’atomo/carta dei nuclidi
 Decadimenti radioattivi e tipi di radiazioni
@@ -3136,47 +3177,44 @@ Interazione tra radiazioni e materia
 Dosimetria e definizione di dose
 Schermatura e attenuazione
 
+2
+x
+x
+x
+x
+x
+
+2
+x
+x
+x
+x
+x
+
+1
+
 Pericolosità delle radiazioni/radiobiologia
 Effetti biologici delle radiazioni ionizzanti
 Danni causati dalle radiazioni in un primo e in un secondo tempo
 Esposizione della persona alle radiazioni
 
+2
+x
+x
+x
+
+2
+x
+x
+x
+
+1
+x
+x
+x
+
 33
 
-10.1
-550
-
-Categorie professionali
-
-Programmi di formazione per acquisire la competenza giusta l’articolo 16 ORaP
-
-O sulla formazione in radioprotezione
-
-2
-x
-x
-x
-
-2
-x
-x
-x
-x
-x
-
-1
-x
-x
-x
-x
-x
-x
-
-350
-
-10.2
-
-1
 x
 x
 x
@@ -3185,46 +3223,18 @@ x
 x
 x
 x
-
-1
-
-x
-x
-
-x
-
-2
-x
-
-150
-
-11.1
-
-Tabella 3A
 
 814.501.261
 
-2
-x
-x
-x
-x
-x
-x
-x
-2
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
+Radioprotezione
+
+Categorie professionali
+
+10.1
+
+10.2
+
+11.1
 
 Misurazione delle radiazioni
 Principi di tecnica di misurazione della radioprotezione
@@ -3234,6 +3244,26 @@ Misura della contaminazione
 Misura della dose individuale (irradiazione esterna)
 Misura e controllo dell’incorporazione
 Pratica: uso degli strumenti: tecnica di misurazione, controllo del funzionamento, possibilità di errore, contaminazioni ecc.
+
+2
+x
+x
+x
+x
+x
+x
+x
+
+2
+x
+x
+x
+x
+x
+x
+x
+
+1
 
 Radioprotezione nella pratica
 Zone/aree di lavoro
@@ -3249,137 +3279,169 @@ Trattamento delle scorie
 Immissione nell’ambiente di sostanze radioattive
 Pianificazione dell’allarme, comportamento in caso di incidenti
 
+2
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+2
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+2
+
 34
 
-10.1
-
-Categorie professionali
-
-Radioprotezione
-
-2
-x
-x
-x
-x
-x
-x
-x
-x
-x
 x
 x
 x
 
-2
-x
-x
-x
-x
-x
-x
-x
-
-10.2
-
 x
 
 x
-
-2
-
-x
-
-x
-x
-
-1
-
-11.1
 
 814.501.261
 
-x
-x
+O sulla formazione in radioprotezione
+
+Categorie professionali
+
+10.1
+
+10.2
+
+11.1
 
 Imballaggio e trasporto delle sostanze radioattive
 Pratica: lavoro all’interno delle aree B/C
 
+x
+x
+
+x
+x
+
+x
+
 35
-
-10.1
-
-Categorie professionali
-
-O sulla formazione in radioprotezione
-
-x
-x
-
-10.2
-
-x
-
-11.1
-
-814.501.261
-
-814.501.261
-
-Trasporto
-Trasporto di sostanze radioattive
-Area di lavoro B/C
-Laboratorio di radioimmunologica
-Luminescenza
-Tecnica di misurazione e servomeccanismi
-Esame di materiali
-
-36
-
-Il confronto ponderale è possibile solo verticalmente.
-
-Le cifre da 1 a 3 indicano l’estensione dei programmi e significano:
-1 panoramica della materia
-2 conoscenze approfondite
-3 padronanza della materia
-
-11
-11.2
-12
-13
-14
-15
-16
-
-Valevole per le categorie professionali:
-
-Legenda della tabella 3B
-17
-18
-19
-29
-21
-22
-23
-
-Manipolazione degli impianti radiologici analitici
-Mediazione di personale estero
-Commercio di sostanze radioattive (compreso il deposito)
-Commercio/installazione di impianti radiologici ad uso medico
-Fisica medica
-Tecnica medica
-Impiego senza manipolazione di sorgenti di radiazioni di debole attività
-
-Condizioni per il riconoscimento di una formazione per le persone attive nei settori dell’industria, delle arti e dei mestieri,
-dell’insegnamento e della ricerca nonché per i fisici che dispongono di una formazione in fisica medica e per i tecnici medici
 
 Radioprotezione
 
+814.501.261
+
+Condizioni per il riconoscimento di una formazione per le persone attive nei settori dell’industria, delle arti e dei mestieri,
+dell’insegnamento e della ricerca nonché per i fisici che dispongono di una formazione in fisica medica e per i tecnici medici
+Legenda della tabella 3B
+Valevole per le categorie professionali:
+11 Trasporto
+11.2 Trasporto di sostanze radioattive
+12 Area di lavoro B/C
+13 Laboratorio di radioimmunologica
+14 Luminescenza
+15 Tecnica di misurazione e servomeccanismi
+16 Esame di materiali
+17 Manipolazione degli impianti radiologici analitici
+18 Mediazione di personale estero
+19 Commercio di sostanze radioattive (compreso il deposito)
+29 Commercio/installazione di impianti radiologici ad uso medico
+21 Fisica medica
+22 Tecnica medica
+23 Impiego senza manipolazione di sorgenti di radiazioni di debole attività
+Le cifre da 1 a 3 indicano l’estensione dei programmi e significano:
+1
 2
-x
+3
+
+panoramica della materia
+conoscenze approfondite
+padronanza della materia
+
+Il confronto ponderale è possibile solo verticalmente.
+
+36
+
+814.501.261
+
+O sulla formazione in radioprotezione
+
+Tabella 3B
+
+Programmi di formazione per acquisire la perizia giusta l’articolo 18 ORaP
+Categorie professionali
+
+11.2
+
+12
+
+13
+
+14
+
+15
+
+16
+
+17
+
+18
+
+19
+
+20
+
+21
+
+22
+
+23
 
 Totale delle ore raccomandate, senza contare le ore di formazione
 al posto di lavoro/tirocinio
+
+30
+
+80
+
+8
+
+24
+
+24
+
+40
+
+16
+
+8
+
+16
+
+40
+
+120
+
+80
+
+8
 
 Basi legali
 Legge/ordinanza sulla radioprotezione
@@ -3390,7 +3452,96 @@ Direttive, regolamenti, raccomandazioni, norme e
 schede tecniche
 Raccomandazioni internazionali (CIPR/IAEA)
 
-37
+2
+x
+
+2
+x
+x
+x
+x
+x
+
+2
+x
+
+2
+x
+x
+x
+x
+x
+
+2
+x
+
+2
+x
+x
+x
+x
+x
+
+2
+x
+x
+
+2
+x
+
+2
+x
+x
+
+2
+x
+
+x
+x
+
+2
+x
+x
+x
+x
+x
+
+2
+x
+
+x
+
+2
+x
+x
+x
+x
+
+x
+x
+
+x
+
+3
+x
+x
+x
+
+3
+x
+x
+
+2
+x
+x
+
+x
+
+x
+
+x
+x
+x
 
 Compiti e doveri del perito
 3
@@ -3408,123 +3559,142 @@ x
 Registrazioni, contabilità, notifiche
 x
 
+37
+
+x
+x
+
+x
+
 x
 x
 x
 
-11.2
-30
+x
+x
+
+x
+
+x
+
+3
+x
+x
+x
+
+3
+x
+x
+x
+
+3
+x
+x
+x
+
+3
+x
+x
+x
+
+3
+x
+x
+x
+
+3
+x
+x
+x
+
+3
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+
+x
+
+3
+x
+x
+
+x
+x
+
+3
+x
+x
+
+x
+
+x
+x
+
+x
+x
+
+814.501.261
+
+Radioprotezione
 
 Categorie professionali
 
-13
+11.2
 
-3
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-
-2
-x
-
-8
-
-3
-x
-x
-x
-
-x
-
-2
-x
-x
-x
-x
-x
-
-80
+Manutenzione, supervisione dei dispositivi di
+sicurezza
 
 12
 
-x
-x
+13
 
 x
 
-3
-x
-x
-x
+Interazioni delle radiazioni
+Costituzione dell’atomo/arta dei nuclidi
+Decadimenti radioattivi e tipi di radiazioni
+Interazione tra radiazioni e materia
+Dosimetria e definizione di dose
+Schermatura e attenuazione
 
-2
-x
-x
-x
-x
-x
-
-24
+1
 
 14
 
-x
-x
-
-x
-
-3
-x
-x
-x
-
-x
-
-x
-x
-x
-
-2
-x
-
-24
-
 15
 
-Programmi di formazione per acquisire la perizia giusta l’articolo 18 ORaP
-
-O sulla formazione in radioprotezione
-
 16
-
-x
-x
-
-x
-
-3
-x
-x
-x
-
-2
-x
-x
-x
-x
-x
-
-40
 
 17
 
@@ -3532,133 +3702,190 @@ x
 
 x
 
-3
-x
-x
 x
 
 x
-
-2
-x
-x
-
-16
 
 18
 
-x
-
-x
-
-3
-x
-x
-x
-
-x
-x
-
-2
-x
-
-8
-
 19
-
-x
-x
-
-3
-x
-x
-
-2
-x
-x
-x
-x
-
-16
 
 20
 
-x
-
-3
-x
-x
-
-x
-x
-
-2
-x
-x
-
-40
-
 21
-
-x
-x
-
-x
-
-3
-x
-x
-x
-
-x
-
-2
-x
-x
-x
-x
-x
-
-120
-
-x
-
-x
-
-3
-x
-x
-
-x
-x
-
-2
-x
-
-80
 
 22
 
-x
-
-2
-x
-x
-
-x
-
-2
-x
-
-8
-
 23
 
-Tabella 3B
+x
 
-814.501.261
+x
 
-38
+x
+3
+x
+x
+x
+x
+x
+
+1
+
+1
+
+2
+x
+x
+x
+x
+x
+
+2
+x
+x
+x
+x
+
+2
+x
+x
+x
+x
+x
+
+2
+x
+x
+x
+x
+x
+
+2
+x
+x
+x
+x
+x
+
+2
+x
+x
+x
+x
+x
+
+2
+x
+x
+x
+x
+x
+
+2
+
+x
+x
+
+3
+x
+x
+x
+x
+x
+
+x
+x
+x
+
+3
+x
+x
+x
+x
+x
+
+Pericolosità delle radiazioni/radiobiologia
+Effetti biologici delle radiazioni ionizzanti
+Danni causati dalle radiazioni in un primo e in un
+secondo tempo
+Esposizione della persona alle radiazioni
+
+2
+x
+x
+
+3
+x
+x
+
+2
+x
+x
+
+2
+x
+x
+
+2
+x
+x
+
+2
+x
+x
+
+2
+x
+x
+
+2
+x
+x
+
+2
+x
+x
+
+2
+x
+x
+
+3
+x
+x
+
+2
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
 
 Misurazione delle radiazioni
 Elementi di tecnica di misurazione della radioprotezione
@@ -3669,259 +3896,44 @@ Misura della dose individuale (irradiazione esterna)
 Misura e controllo dell’incorporazione
 Identificazione dei nuclidi
 
-Pericolosità delle radiazioni/radiobiologia
-Effetti biologici delle radiazioni ionizzanti
-Danni causati dalle radiazioni in un primo e in un
-secondo tempo
-Esposizione della persona alle radiazioni
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-
-3
-x
-
-x
-
-x
 2
 x
 
 3
 x
+
+2
 x
 
 2
 x
+
+2
 x
 
-x
-x
-
+2
 x
 
-3
-x
-x
-x
-x
+2
 x
 
 1
-
-Interazioni delle radiazioni
-Costituzione dell’atomo/arta dei nuclidi
-Decadimenti radioattivi e tipi di radiazioni
-Interazione tra radiazioni e materia
-Dosimetria e definizione di dose
-Schermatura e attenuazione
-
-12
-
 x
 
-11.2
-
-Manutenzione, supervisione dei dispositivi di
-sicurezza
-
-Categorie professionali
-
-Radioprotezione
-
+1
 x
 
-x
-
-x
-x
-
+3
 x
 
 2
-x
-
-x
-
-2
-x
-x
-
-2
-x
-x
-x
-x
-
-x
-
-14
-
-x
-
-2
-x
-
-x
-
-2
-x
-x
-
-2
-x
-x
-x
-x
-x
-
-13
-
-x
-
-x
-x
-
-2
-x
-
-x
-
-2
-x
-x
-
-2
-x
-x
-x
-x
-x
-
-x
-
-15
-
-x
-
-x
-x
-
-2
-x
-
-x
-
-2
-x
-x
-
-2
-x
-x
-x
-x
-x
-
-x
-
-16
-
-x
-
-x
-x
-
-2
-x
-
-x
-
-2
-x
-x
-
-2
-x
-x
-x
-x
-x
-
-x
-
-17
-
-x
-
-2
-x
-x
-
-2
-x
-x
-x
-x
-x
-
-18
-
-x
-x
-x
-x
 x
 
 1
 x
 
 x
-
-2
 x
-x
-
-2
-x
-x
-x
-x
-x
-
-19
-
-x
-
-x
-x
-
-1
-x
-
-x
-
-2
-x
-x
-
-x
-x
-x
-
-2
-
-x
-
-20
 
 x
 x
@@ -3930,41 +3942,27 @@ x
 x
 x
 
-3
 x
-
-x
-
-3
-x
-x
-
-3
-x
-x
-x
-x
-x
-
-x
-
-21
 
 x
 
 x
 x
 
-2
+x
+x
+
+x
+x
+
+x
 x
 
 x
 
-2
-x
 x
 
-3
+x
 x
 x
 x
@@ -3972,32 +3970,49 @@ x
 x
 
 x
-
-22
-
-x
-x
-
-1
 x
 
 x
 
 x
+x
+x
+x
+x
 
-1
+38
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
 
 x
 x
 
-1
-
-23
+x
+x
 
 814.501.261
 
-39
+O sulla formazione in radioprotezione
 
+Categorie professionali
+
+Determinazione della dose effettiva
+Pratica: Manipolazione degli apparecchi: tecnica di
+misurazione, controllo del funzionamento, possibilità di errore, contaminazioni ecc.
 Radioprotezione nella pratica
 Zone/aree di lavoro
 Pianificazione/metodi di lavoro, impiego dei mezzi
@@ -4006,8 +4021,7 @@ Deposito
 Dispositivi tecnici di sicurezza; controlli periodici
 Ottimizzazione e metodologie non radioattive
 Misure di protezione individuali; equipaggiamento
-personale
-di protezione
+personale di protezione
 Misure tecniche di protezione
 Decontaminazione dei materiali e del posto di lavoro
 Decontaminazione delle persone
@@ -4016,168 +4030,30 @@ Immissione nell’ambiente di sostanze radioattive
 Controllo dell’ermeticità delle sorgenti sigillate
 Pianificazione dell’allarme, comportamento in caso
 di incidenti
-
-Determinazione della dose effettiva
-Pratica: Manipolazione degli apparecchi: tecnica di
-misurazione,
-controllo del funzionamento, possibilità di errore,
-contaminazioni ecc.
-
-Categorie professionali
-
-O sulla formazione in radioprotezione
-
-x
-
-x
-
-x
-
-2
-
-x
+Imballaggio e trasporto delle sostanze radioattive
+Pratica: lavoro all’interno delle aree B/C
+39
 
 11.2
 
-x
-x
-x
-x
-x
-x
-x
-
-x
-
-x
-x
-x
-x
-
-x
-
-x
-x
-
-x
-
-x
-
-2
-x
-x
-
-x
+12
 
 13
 
-3
-x
-x
-
-x
-x
-
-12
-
-x
-
-x
-x
-x
-x
-x
-
-x
-
-x
-x
-
-2
-x
-x
-
-x
-
 14
-
-x
-x
-x
-
-x
-x
-
-x
-
-x
-
-x
-x
-
-2
-x
-x
-
-x
-
-16
-
-x
-
-x
-x
-
-x
-
-x
-
-2
-x
-x
-
-x
 
 15
 
-x
-
-x
-
-x
-
-2
-x
-x
-
-x
+16
 
 17
 
 x
 
-1
-x
-x
-
-18
-
-x
-
 x
 x
 
 x
-
-x
-
-1
-x
-x
-
-x
-
-19
 
 x
 
@@ -4188,41 +4064,22 @@ x
 x
 
 3
-
-x
-
-20
-
-x
-x
-x
-x
-x
 x
 x
 
-x
-x
-x
-x
-
-3
+2
 x
 x
 
+2
 x
 x
 
-21
-
+2
+x
 x
 
-x
-
-x
-
-x
-
+2
 x
 x
 
@@ -4231,6 +4088,69 @@ x
 x
 
 x
+x
+x
+x
+
+x
+
+x
+x
+
+x
+
+x
+x
+
+x
+
+2
+
+x
+x
+
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+18
+
+1
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+20
+
+21
 
 22
 
@@ -4238,75 +4158,110 @@ x
 
 x
 
-1
-
-23
-
-814.501.261
+x
+x
 
 x
 
-Imballaggio e trasporto delle sostanze radioattive
-Pratica: lavoro all’interno delle aree B/C
+1
+x
+x
 
-40
+3
 
-11.2
+3
+x
+x
 
-Categorie professionali
+2
+x
+x
+
+1
+
+x
+x
+x
+x
+
+x
+x
+
+x
+
+x
+
+x
+x
+
+x
+x
+
+19
+
+x
+x
+
+x
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+x
+
+x
+
+x
+
+x
+x
+
+x
+
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+23
+
+x
+x
+
+x
+x
+x
+
+814.501.261
 
 Radioprotezione
 
-x
-x
-
-12
-
-x
-
-13
-
-x
-x
-
-14
-
-x
-
-15
-
-x
-
-16
-
-17
-
-x
-
-18
-
-x
-
-19
-
-20
-
-x
-x
-
-21
-
-22
-
-23
-
-814.501.261
-
-814.501.261
-
-O sulla formazione in radioprotezione
-
-Allegato 423
+Allegato 424
 (art. 11 cpv. 1 lett. c e 15)
 
 Attività consentite alle persone competenti in radioprotezione
@@ -4316,33 +4271,24 @@ Attività consentite
 
 Riconoscimento da parte dell’IFSN
 Incaricati della radioprotezione nel
-settore dell’IFSN
-
 Compiti di routine in radioprotezione in
-un’area di lavoro stabilita e delimitata
-
-Addetti alla radioprotezione nel
 settore dell’IFSN
-
-Radioprotezione operazionale sul posto
-
-Tecnici in radioprotezione nel settore
+un’area di lavoro stabilita e delimitata
+Addetti alla radioprotezione nel settore Radioprotezione operazionale sul posto
 dell’IFSN
-
-Pianificazione e direzione di diversi compiti
+Tecnici in radioprotezione nel settore Pianificazione e direzione di diversi compiti
+dell’IFSN
 di radioprotezione
-
 Riconoscimento da parte dell’UFSP
-Medici competenti per esami con
-Impiego di impianti per l’esecuzione di
-dosi elevate o di tipo interventistico
+Medici competenti per esami con dosi Impiego di impianti per l’esecuzione di
+elevate o di tipo interventistico
 esami con dosi elevate o di tipo interventistico giusta l’art. 11 ORaP
 Medici competenti per applicazioni
 Impiego di impianti a scopo terapeutico
 terapeutiche
 giusta l’art. 12 ORaP
 Medici competenti per applicazioni
-Applicazioni su persone con sorgenti radiodiagnostiche o terapeutiche mediante attive non sigillate giusta l’art. 13 ORaP
+Applicazioni su persone con sorgenti radiagnostiche o terapeutiche mediante dioattive non sigillate giusta l’art. 13 ORaP
 sorgenti non sigillate
 Chiropratici
 Impiego di impianti a scopo chiropratico
@@ -4365,51 +4311,28 @@ garanzia di qualità.
 Impiego di impianti radiologici a scopo
 terapeutico, di acceleratori di particelle e
 unità di radiazione ad uso medico sotto la
-23
+24
+
+40
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del DFI e del DATEC del 7 nov. 2007
 (RU 2007 5673). Aggiornato n. 24 dell’all. all’O del 12 nov. 2008 sull’Ispettorato
-federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-
-41
+federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
 814.501.261
 
-Competenza
+O sulla formazione in radioprotezione
 
-Radioprotezione
+Competenza
 
 Attività consentite
 
 responsabilità di un medico perito o di un
 fisico specializzato in fisica medica.
-
-Assistenti di studio medico
-
-Assistenti di studio medico con
-competenza in tecniche radiografiche
-convenzionali estese
-Assistenti di studio veterinario
-Altro personale medico che effettua
-radiografie a scopo medico
-a. esami in serie del torace
-b.
-
-medicina umana
-
-Igienisti dentali
-
-Assistenti dentali
-
-Assistenti dentali con competenza in
-tecniche radiografiche convenzionali
-estese
-
-42
-
 Lavori con sorgenti radioattive non sigillate
 all’interno delle aree B sotto la direzione e
 la responsabilità di un perito.
+Assistenti di studio medico
 Impiego di impianti radiologici per diagnosi
 di medicina umana sotto la guida e la
 responsabilità di un medico perito. È escluso
@@ -4418,17 +4341,30 @@ radioscopia e la tomografia computerizzata.
 Sono ammesse radiografie del torace e delle
 estremità. Esecuzione dell’esame di
 stabilità.
-Impiego di impianti radiologici per diagnosi
-di medicina umana sotto la guida e la
+Assistenti di studio medico con compe- Impiego di impianti radiologici per diagnosi
+tenza in tecniche radiografiche conven- di medicina umana sotto la guida e la
+zionali estese
 responsabilità di un medico perito. È escluso
 l’impiego di impianti radiologici per la
 radioscopia e la tomografia computerizzata.
+Assistenti di studio veterinario
 Impiego di impianti radiologici per diagnosi
 su animali sotto la guida e la responsabilità
 di un veterinario perito.
+Altro personale medico che effettua
+radiografie a scopo medico
+a.
+
+esami in serie del torace
+
 Impiego di impianti per esami radiologici su
 vasta scala al torace sotto la guida e la
 responsabilità di un medico perito.
+
+b.
+
+medicina umana
+
 Impiego di impianti radiologici a scopo
 diagnostico sotto la guida e la responsabilità
 di un medico perito. Sono ammesse radiografie del torace e delle estremità.
@@ -4444,37 +4380,43 @@ Impiego di impianti radiologici ad uso
 odontoiatrico sotto la guida e la
 responsabilità di un dentista perito. Sono
 ammesse solo radiografie della struttura
-ossea del viso.
+
+Igienisti dentali
+
+Assistenti dentali
+
+Assistenti dentali con competenza in
+tecniche radiografiche convenzionali
+estese
+
+41
 
 814.501.261
 
-O sulla formazione in radioprotezione
-
 Competenza
+
+Radioprotezione
 
 Attività consentite
 
+ossea del viso.
 Riconoscimento da parte dell’UFSP o dell’INSAI
 Trasportatori di sostanze radioattive
-Personale accademico di laboratorio,
-direttori di laboratorio nonché
-personale di laboratorio con
-esperienza pluriennale
-
-Laboratoristi medici o laboratoristi
-con formazione equivalente nonché
-personale di laboratorio
 
 Trasporto di sostanze radioattive
 conformemente alla classe 7 ADR
-Diritto di assumere mansioni di radioprotezione nei confronti di altre persone e
-istruzione di altre persone sulla manipolazione di sorgenti radioattive non
+Personale accademico di laboratorio, Diritto di assumere mansioni di radiodirettori di laboratorio nonché
+protezione nei confronti di altre persone e
+istruzione di altre persone sulla manipersonale di laboratorio con
+esperienza pluriennale
+polazione di sorgenti radioattive non
 sigillate o sigillate, salvo:
 – la manipolazione di sorgenti radioattive
 non sigillate corrispondenti al settore di
 lavoro del tipo A,
 – le applicazioni alle persone.
-Diritto di assumere mansioni di radioprotezione nei confronti di altre persone e
+Laboratoristi medici o laboratoristi con Diritto di assumere mansioni di radioformazione equivalente nonché perso- protezione nei confronti di altre persone e
+nale di laboratorio
 istruzione di altre persone sulla
 manipolazione di sorgenti radioattive non
 sigillate o sigillate, salvo:
@@ -4483,13 +4425,12 @@ non sigillate corrispondenti al settore di
 lavoro del tipo A,
 – le applicazioni alle persone.
 
-43
+42
+
+O sulla formazione in radioprotezione
 
 814.501.261
-
-Radioprotezione
-
-Allegato 524
+Allegato 525
 (art. 18 cpv. 1 e 19 cpv. 3)
 
 Formazioni per persone appartenenti alle organizzazioni
@@ -4500,59 +4441,40 @@ del livello di formazione. Tale verifica può avvenire nell’ambito di esercita
 comuni con le organizzazioni di intervento in caso di radioattività elevata (EOR) o
 mediante speciali test e esercizi.
 
-24
-
-44
+25
 
 Aggiornato dal n. II cpv. 1 dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal
 1° gen. 2008 (RU 2007 5673).
 
+43
+
 814.501.261
 
-O sulla formazione in radioprotezione
+Radioprotezione
 
 Tabella 5A
 
 Organi responsabili delle persone in formazione appartenenti alle
 organizzazioni di soccorso con compiti di radioprotezione
-Settori di intervento, rispettivamente provenienza delle
-persone con compiti di radioprotezione
-
-Organi o persone responsabili
+Settori di intervento, rispettivamente provenienza delle persone Organi o persone responsabili
+con compiti di radioprotezione
 
 Pompieri
+Polizia
 
 Esperti cantonali in radioprotezione
 del corpo pompieri
 Comando del corpo di polizia in
 questione
 
-Polizia
-Ospedali acuti, organizzazioni sanitarie per
-il soccorso ed il trasporto dei malati
+Ospedali acuti, organizzazioni sanitarie per il
+soccorso ed il trasporto dei malati
 Organizzazione cantonale di misura e di
-prelievo di campioni
-Stato maggiore del servizio civile a livello
-di Cantone, circondario, regione, comune
-Organizzazioni della protezione civile
-
-Organi dello stato maggiore del CF e dei
-Dipartimenti federali
-Stato maggiore Consiglio federale/CENAL
-Organizzazione di misura e di prelievo di
-campioni dell’organizzazione di intervento
-in caso di aumento della radioattività
-FFS e imprese di trasporto in concessione
-Swisscom
-Azienda delle poste
-Amministrazione delle dogane/Corpo delle
-guardie di confine
-Stati maggiori e truppe dell’esercito per
-interventi ad hoc
-Altre persone mobilitate
-(funzioni di comando)
-
 Organi designati dal Cantone
+prelievo di campioni
+Stato maggiore del servizio civile a livello di
+Cantone, circondario, regione, comune
+Organizzazioni della protezione civile
 
 Ufficio federale della protezione
 civile per quanto concerne la
@@ -4560,27 +4482,42 @@ formazione di base sul piano
 nazionale
 Segreteria generale del DDPS
 
+Organi dello stato maggiore del CF e dei
+Dipartimenti federali
+Stato maggiore Consiglio federale/CENAL
+Organizzazione di misura e di prelievo di
 Capo CENAL
+campioni dell’organizzazione di intervento in
+caso di aumento della radioattività
+FFS e imprese di trasporto in concessione
 Direzione generale FFS
+Swisscom
 Direzione generale Swisscom
+Azienda delle poste
 Direzione generale della Posta
+Amministrazione delle dogane/Corpo delle
 Direzione generale delle dogane
+guardie di confine
+Stati maggiori e truppe dell’esercito per
 Comando delle forze terrestri
+interventi ad hoc
+Altre persone mobilitate
 Stato maggiore di intervento
+(funzioni di comando)
 
 2. La formazione nell’ambito della radioprotezione per persone appartenenti a organizzazioni di soccorso è disciplinata nella tabella 5B.
 
-45
+44
 
 814.501.261
 
-Radioprotezione
+O sulla formazione in radioprotezione
 
 Tabella 5B
 
-Categorie di persone e settori di formazione per acquisire
-la competenza nell’ambito della radioprotezione nelle
-organizzazioni di soccorso
+Categorie di persone e settori di formazione per acquisire la
+competenza nell’ambito della radioprotezione nelle organizzazioni di
+soccorso
 Categorie di persone
 
 Settori di formazione
@@ -4605,30 +4542,47 @@ Servizio di sanità
 
 Medico cantonale
 Medico di pronto soccorso
-Ospedale con pronto
-soccorso (resp.)
+Ospedale con pronto soccorso
+(resp.)
 Soccorritore samaritano
-Istruttore soccorritore
-sanitario, incl. REGA
+Istruttore soccorritore sanita- – Basi legali
+rio, incl. REGA
 
 Protezione civile
+
+– Principi di fisica delle
+Persone competenti in
+radioprotezione nelle organiz- radiazioni
+zazioni di soccorso
 
 Stati maggiori di
 condotta civili
 Cantone/Distretto/
 Regione
 
-Persone competenti in
-radioprotezione nelle
-organizzazioni di soccorso
-
+– Principi di
+radiobiologia
 Capo protezione ABC
+Chimico cantonale
+
+Esercito
+spec lab AC ter rgt
+acc rgt; uff
+acc rgt; mil
+
+Dogane
 
 caposez sez spec lab AC
 uff prot AC
 Consulente specializzato A
 
-Dogane
+– Tecnica di misurazione
+delle radiazioni
+– Radioprotezione:
+applicazioni pratiche
+– Compiti e doveri nel
+campo della
+radioprotezione
 
 Coordinatore radioprotezione
 di circondario
@@ -4645,40 +4599,22 @@ Poste
 
 Addetto alla sicurezza DG
 
-46
-
-– Principi di fisica delle
-radiazioni
-– Principi di
-radiobiologia
-
-Chimico cantonale
-Esercito
-spec lab AC ter rgt
-acc rgt; uff
-acc rgt; mil
-
-– Basi legali
-
-– Tecnica di misurazione
-delle radiazioni
-– Radioprotezione: applicazioni pratiche
-– Compiti e doveri nel
-campo della radioprotezione
-
-814.501.261
-
-O sulla formazione in radioprotezione
-
-Categorie di persone
-Settori
-
-Settori di formazione
-Funzioni
-
 Swisscom
 
 Addetto alla sicurezza DG
+45
+
+814.501.261
+
+Radioprotezione
+
+Categorie di persone
+
+Settori di formazione
+
+Settori
+
+Funzioni
 
 Stato maggiore
 CF/CENAL
@@ -4689,16 +4625,16 @@ Tutti i quadri e uff spec
 radioattività elevata, è l’esistenza di un’istruzione secondo la tabella 5C. Tale istruzione deve essere impartita prima dello svolgimento dei compiti, di regola immediatamente prima dell’impiego delle forze d’intervento, rispettivamente delle persone
 mobilitate e deve tener conto soprattutto della situazione e della pericolosità radiologiche attuali.
 
-47
+46
 
 814.501.261
 
-Radioprotezione
+O sulla formazione in radioprotezione
 
 Tabella 5C
 
-Istruzione nell’ambito della radioprotezione per le forze
-di intervento delle organizzazioni di soccorso
+Istruzione nell’ambito della radioprotezione per le forze di intervento
+delle organizzazioni di soccorso
 Categorie di persone
 
 Settori di formazione
@@ -4766,10 +4702,10 @@ Tutto il personale doganale
 
 FFS/ITC
 
-– Metodi di lavoro e di
 Organizzazioni di difesa
-misura
+– Metodi di lavoro e di
 dell’impresa
+misura
 (Sezione di spegnimento e di – Decontaminazione
 salvataggio)
 Personale dell’impresa per
@@ -4785,8 +4721,6 @@ Swisscom
 Personale dell’impresa per
 impieghi ad hoc
 
-48
-
 – Radioprotezione nella
 pratica
 – Pericolo radiologico
@@ -4794,9 +4728,11 @@ pratica
 – Scheda tecnica per la
 radioprotezione
 
+47
+
 814.501.261
 
-O sulla formazione in radioprotezione
+Radioprotezione
 
 Categorie di persone
 Settori
@@ -4821,12 +4757,11 @@ all’interno delle organizzazioni di soccorso assumono compiti di radioprotezio
 (persone competenti). L’istruzione è completata da un promemoria di radioprotezione (autoprotezione) che viene consegnato alle forze di intervento e alle persone
 mobilitate.
 
-49
+48
+
+O sulla formazione in radioprotezione
 
 814.501.261
-
-Radioprotezione
-
 Allegato 6
 
 Diritto previgente: abrogazione
@@ -4836,52 +4771,51 @@ Sono abrogate le seguenti ordinanze e decisioni:
 Decisione del DFI del 25 febbraio 1974 concernente il riconoscimento dei
 corsi di radioprotezione di tipo A e B per i laboratoristi di radiochimica che
 frequentano la scuola di radioprotezione dell’Istituto federale di ricerca
-nucleare a Würenlingen25
+nucleare a Würenlingen26
 
 2.
 
 Ordinanza del DFI del 15 luglio 1974 sul riconoscimento della formazione
-delle infermiere odontoiatriche diplomate SSO in materia di radioprotezione26
+delle infermiere odontoiatriche diplomate SSO in materia di radioprotezione27
 
 3.
 
-Ordinanza del DFI del 18 dicembre 1975 sul riconoscimento della formazione delle igieniste odontoiatriche diplomate in materia di radioprotezione27
+Ordinanza del DFI del 18 dicembre 1975 sul riconoscimento della formazione delle igieniste odontoiatriche diplomate in materia di radioprotezione28
 
 4.
 
 Ordinanza del DFI del 26 gennaio 1976 sul riconoscimento della formazione
-delle aiuto-medico diplomate DFMS in materia di radioprotezione28
+delle aiuto-medico diplomate DFMS in materia di radioprotezione29
 
 5.
 
 Decisione del DFI del 2 ottobre 1978 concernente il riconoscimento della
 formazione degli assistenti tecnici in radiologia medica, per quanto attiene
-alla radioprotezione29
+alla radioprotezione30
 
 6.
 
 Decisione del DFI del 10 agosto 1979 relativa al riconoscimento del corso di
 radioprotezione per la manipolazione di sostanze radioattive, destinato ai
-periti in radioprotezione30
+periti in radioprotezione31
 
 7.
 
 Risoluzione del DFI del 20 marzo 1980 concernente il riconoscimento del
-corso di radioprotezione destinato ai laboratoristi medici31
+corso di radioprotezione destinato ai laboratoristi medici32
 
 8.
 
 Decisione del DFI del 22 settembre 1980 sul riconoscimento del corso di
-radiochimica e radioprotezione del Politecnico federale di Zurigo (PFZ)32
+radiochimica e radioprotezione del Politecnico federale di Zurigo (PFZ)33
 
 9.
 
-Decisione dell’UFSP del 26 giugno 1981 sul riconoscimento della formazione in radioprotezione per l’impiego di impianti analitici a raggi X33
+Decisione dell’UFSP del 26 giugno 1981 sul riconoscimento della formazione in radioprotezione per l’impiego di impianti analitici a raggi X34
 
 10. Decisione dell’UFSP del 26 giugno 1981 sul riconoscimento della formazione in radioprotezione per l’impiego di scandagli di misurazione del
-suolo34
+suolo35
 
-25
 26
 27
 28
@@ -4891,8 +4825,7 @@ suolo34
 32
 33
 34
-
-50
+35
 
 Non pubblicata nella RU
 [RU 1974 1427]
@@ -4902,34 +4835,38 @@ Non pubblicata nella RU
 [FF 1979 II 663]
 [FF 1980 I 1119]
 [FF 1980 III 421]
-FF 1981 II 919]
+[FF 1981 II 919]
 [FF 1981 II 921]
 
-O sulla formazione in radioprotezione
+49
 
 814.501.261
 
+Radioprotezione
+
 11. Decisione del DFI del 3 luglio 1981 sul riconoscimento del corso di radioprotezione dell’Istituto di radiofisica applicata del Cantone di Vaud destinato
-ai periti in radioprotezione35
-12. Decisione dell’UFSP del 14 marzo 1984 circa il riconoscimento della formazione in radioprotezione del personale che effettua radiografie36
+ai periti in radioprotezione36
+12. Decisione dell’UFSP del 14 marzo 1984 circa il riconoscimento della formazione in radioprotezione del personale che effettua radiografie37
 13. Decisione del DFI del 3 febbraio 1986 sul riconoscimento della formazione
 in radioprotezione impartita alle assistenti ed agli assistenti tecnici in radiologia medica (ATRM) dalle scuole riconosciute dalla Croce-Rossa Svizzera
-(CRS)37
+(CRS)38
 14. Decisione del DFI del 12 maggio 1987 sul riconoscimento della formazione
-in radioprotezione dei laboratoristi medici della CRS38
+in radioprotezione dei laboratoristi medici della CRS39
 15. Decisione dell’UFSP dell’8 luglio 1988 concernente il riconoscimento della
 formazione in radioprotezione degli aiuto-veterinari diplomati dalla Società
-dei veterinari svizzeri (SVS)39
+dei veterinari svizzeri (SVS)40
 16. Decisione dell’UFSP del 20 agosto 1991 sul riconoscimento del corso in
 radioprotezione per il personale tecnico e di servizio operante in medicina
-impartito dall’Istituto di radiofisica applicata del Cantone di Vaud (IRA)40
+impartito dall’Istituto di radiofisica applicata del Cantone di Vaud (IRA)41
 
-35
 36
 37
 38
 39
 40
+41
+
+50
 
 [FF 1981 II 923]
 [FF 1984 I 601]
@@ -4937,11 +4874,3 @@ impartito dall’Istituto di radiofisica applicata del Cantone di Vaud (IRA)40
 [FF 1987 II 597]
 [FF 1988 III 18]
 Non pubblicata nella RU
-
-51
-
-814.501.261
-
-52
-
-Radioprotezione
