@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.112"
 title: "Verordnung über die Berufsbildung"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/416.112/versions/3545/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/416.112/versions/4029/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15710"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Berufsbildung
 
 (VBB)
 
-Vom 11.11.2008 (Stand 01.01.2009)
+Vom 11.11.2008 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -159,7 +159,7 @@ beschliesst:
 - c) die Kaufmännische Berufsfachschule Solothurn-Grenchen;
 - d) das Zeitzentrum (Uhrmacherschule) Grenchen;
 - e) das Erwachsenenbildungszentrum Solothurn-Grenchen;
-- f) die Höhere Fachschule für Technik Grenchen.
+- f)\* …
 
 <sup>4</sup> Dem Berufsbildungszentrum BBZ Olten mit Standort in Olten gehören folgende Leistungsbereiche an:
 
@@ -428,7 +428,7 @@ beschliesst:
 
 ###### § 47 Zusammenarbeit mit der Schule
 
-<sup>1</sup> Das Amt arbeitet mit dem Amt für Volksschule und Kindergarten sowie den Schulleitungen und Lehrpersonen der Sekundarstufe I und II zusammen.
+<sup>1</sup> Das Amt arbeitet mit dem Volksschulamt sowie den Schulleitungen und Lehrpersonen der Sekundarstufe I und II zusammen.\*
 
 <sup>2</sup> Die Berufs-, Studien- und Laufbahnberatung kann im Rahmen der Berufs- bzw. Studienwahlvorbereitung im Klassenverband oder an Elternabenden beigezogen werden.
 
@@ -472,17 +472,17 @@ beschliesst:
 
 ###### § 53 Anteiliger Bundesbeitrag an kantonale Bauten (§§ 50 und 51 GBB)
 
-<sup>1</sup> Für Neu- und Umbauten sowie nutzungsbedingte Anpassungen an kantonalen Bauten wird ein anteiliger Bundesbeitrag von höchstens 20 Prozent der Kosten aus den Pauschalbeiträgen des Bundes eingesetzt.
+<sup>1</sup> Für Neu- und Umbauten sowie nutzungsbedingte Anpassungen an kantonalen Bauten wird ein anteiliger Bundesbeitrag von höchstens 25 Prozent der Kosten aus den Pauschalbeiträgen des Bundes eingesetzt.\*
 
 ###### § 54 Bundesbeitrag an die Kosten der Berufsfachschulen (§§ 50 und 55 GBB)
 
-<sup>1</sup> Den kantonalen Berufsfachschulen wird ein anteiliger Bundesbeitrag von 20 Prozent der Nettokosten des Vorjahres exklusive kalkulatorische Kosten der Infrastruktur gemäss der Kostenerhebung des Bundes aus den Pauschalbeiträgen des Bundes vergütet.
+<sup>1</sup> Den kantonalen Berufsfachschulen wird ein anteiliger Bundesbeitrag von 25 Prozent der Nettokosten des Vorjahres exklusive kalkulatorische Kosten der Infrastruktur gemäss der Kostenerhebung des Bundes aus den Pauschalbeiträgen des Bundes vergütet.\*
 
-<sup>2</sup> Die Kosten des Kantons für den ausserkantonalen Berufsfachschulbesuch von Lernenden mit Lehrort im Kanton werden mit einem anteiligen Bundesbeitrag von 20 Prozent der Schulgeldkosten aus den Mitteln der Pauschalbeiträge des Bundes entlastet.
+<sup>2</sup> Die Kosten des Kantons für den ausserkantonalen Berufsfachschulbesuch von Lernenden mit Lehrort im Kanton werden mit einem anteiligen Bundesbeitrag von 25 Prozent der Schulgeldkosten aus den Mitteln der Pauschalbeiträge des Bundes entlastet.\*
 
 ###### § 55 Interkantonale Fachkurse (§ 55 GBB)
 
-<sup>1</sup> Die Kosten des Kantons für den Besuch interkantonaler Fachkurse von Lernenden mit Lehrort im Kanton werden mit einem anteiligen Bundesbeitrag von 20 Prozent der Schulgeldkosten aus den Mitteln der Pauschalbeiträge des Bundes entlastet.
+<sup>1</sup> Die Kosten des Kantons für den Besuch interkantonaler Fachkurse von Lernenden mit Lehrort im Kanton werden mit einem anteiligen Bundesbeitrag von 25 Prozent der Schulgeldkosten aus den Mitteln der Pauschalbeiträge des Bundes entlastet.\*
 
 ###### § 56 Beiträge an überbetriebliche Kurse (§ 53 GBB)
 
@@ -496,13 +496,13 @@ beschliesst:
 
 ###### § 57 Beiträge an die Ausbildungen von Berufsbildnerinnen und Berufsbildnern (§ 54 GBB)
 
-<sup>1</sup> Vom Kanton anerkannte Anbieter von Berufsbildnerkursen werden mit 250 Franken je teilnehmende Person aus Lehrbetrieben mit Standort im Kanton aus der Pauschale des Bundes entlastet.
+<sup>1</sup> Vom Kanton anerkannte Anbieter von Berufsbildnerkursen werden mit 300 Franken je teilnehmende Person aus Lehrbetrieben mit Standort im Kanton aus der Pauschale des Bundes entlastet.\*
 
-<sup>2</sup> Beim Besuch eines ausserkantonalen Kurses von Teilnehmenden aus Lehrbetrieben mit Standort im Kanton entscheidet das Amt über den Subventionsbeitrag; dieser soll 250 Franken je teilnehmende Person nicht übersteigen.
+<sup>2</sup> Beim Besuch eines ausserkantonalen Kurses von Teilnehmenden aus Lehrbetrieben mit Standort im Kanton entscheidet das Amt über den Subventionsbeitrag; dieser soll 300 Franken je teilnehmende Person nicht übersteigen.\*
 
 ###### § 58 Kosten von Prüfungen und anderen Qualifikationsverfahren (§ 56 GBB)
 
-<sup>1</sup> Die Nettokosten des Kantons der Qualifikationsverfahren werden zu 20 Prozent aus den Mitteln der Pauschalbeiträge des Bundes subventioniert.
+<sup>1</sup> Die Nettokosten des Kantons der Qualifikationsverfahren werden zu 25 Prozent aus den Mitteln der Pauschalbeiträge des Bundes subventioniert.\*
 
 <sup>2</sup> Kandidaten und Kandidatinnen ohne Lehrvertrag werden das erforderliche Material sowie allfällige zusätzliche Kosten in Rechnung gestellt. Die Bezahlung der Kosten ist Voraussetzung für die Zulassung zum Qualifikationsverfahren.
 
@@ -514,9 +514,9 @@ beschliesst:
 
 <sup>2</sup> Das Departement entscheidet, für welche Angebote Beiträge geleistet werden.
 
-<sup>3</sup> Die vom Departement geleisteten Schulgeldbeiträge für Angebote der höheren Berufsbildung und der berufsorientierten Weiterbildung werden zu 20 Prozent aus den Mitteln der Pauschalbeiträge des Bundes gedeckt.
+<sup>3</sup> Die vom Departement geleisteten Schulgeldbeiträge für Angebote der höheren Berufsbildung und der berufsorientierten Weiterbildung werden zu 25 Prozent aus den Mitteln der Pauschalbeiträge des Bundes gedeckt.\*
 
-<sup>4</sup> Den kantonalen höheren Fachschulen werden 20 Prozent der Nettokosten des Vorjahres exklusive kalkulatorische Kosten der Infrastruktur gemäss der Kostenerhebung des Bundes aus den Pauschalbeiträgen des Bundes vergütet.
+<sup>4</sup> Den kantonalen höheren Fachschulen werden 25 Prozent der Nettokosten des Vorjahres exklusive kalkulatorische Kosten der Infrastruktur gemäss der Kostenerhebung des Bundes aus den Pauschalbeiträgen des Bundes vergütet.\*
 
 <sup>5</sup> Bereiten berufsorientierte Weiterbildungsangebote der kantonalen Berufsbildungszentren auf Berufs- oder höhere Fachprüfungen vor, werden für die Teilnehmenden aus dem Kanton Beiträge nach dem massgebenden interkantonalen Abkommen geleistet.
 
@@ -565,12 +565,34 @@ GS 103, 136
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 11.11.2008 | 01.01.2009 | Erlass | Erstfassung | GS 103, 136 |
+| 03.09.2012 | 01.01.2013 | § 16 Abs. 3, f) | aufgehoben | GS 2012, 54 |
+| 03.09.2012 | 01.01.2013 | § 47 Abs. 1 | geändert | GS 2012, 54 |
+| 03.09.2012 | 01.01.2013 | § 53 Abs. 1 | geändert | GS 2012, 54 |
+| 03.09.2012 | 01.01.2013 | § 54 Abs. 1 | geändert | GS 2012, 54 |
+| 03.09.2012 | 01.01.2013 | § 54 Abs. 2 | geändert | GS 2012, 54 |
+| 03.09.2012 | 01.01.2013 | § 55 Abs. 1 | geändert | GS 2012, 54 |
+| 03.09.2012 | 01.01.2013 | § 57 Abs. 1 | geändert | GS 2012, 54 |
+| 03.09.2012 | 01.01.2013 | § 57 Abs. 2 | geändert | GS 2012, 54 |
+| 03.09.2012 | 01.01.2013 | § 58 Abs. 1 | geändert | GS 2012, 54 |
+| 03.09.2012 | 01.01.2013 | § 59 Abs. 3 | geändert | GS 2012, 54 |
+| 03.09.2012 | 01.01.2013 | § 59 Abs. 4 | geändert | GS 2012, 54 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.11.2008 | 01.01.2009 | Erstfassung | GS 103, 136 |
+| § 16 Abs. 3, f) | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 54 |
+| § 47 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
+| § 53 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
+| § 54 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
+| § 54 Abs. 2 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
+| § 55 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
+| § 57 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
+| § 57 Abs. 2 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
+| § 58 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
+| § 59 Abs. 3 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
+| § 59 Abs. 4 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
 
 [^1]: BGS 416.111.
 [^2]: BGS 416.111.
