@@ -5,23 +5,23 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/821"
 title: "Verordnung des WBF vom 23. November 2005 über die Hygiene bei der Primärproduktion (VHyPrP)"
 short: "VHyPrP"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/821/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-821-20060101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/821/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-821-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung des EVD
+Verordnung des WBF
 über die Hygiene bei der Primärproduktion
 
 916.020.1
 
 (VHyPrP)
-vom 23. November 2005 (Stand am 27. Dezember 2005)
+vom 23. November 2005 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Volkswirtschaftsdepartement,
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf die Artikel 4 Absatz 4 und 5 Absatz 1 der Verordnung vom 23. November
-20051 über die Primärproduktion
-sowie auf Artikel 23b der Futtermittel-Verordnung vom 26. Mai 19992,
+20052 über die Primärproduktion
+sowie auf Artikel 23b der Futtermittel-Verordnung vom 26. Mai 19993,
 verordnet:
 Art. 1
 
@@ -60,6 +60,26 @@ werden.
 3 Einstreumaterial ist in einem Zustand zu halten, der die Gesundheit der Tiere und die
 
 Sicherheit der Nahrungsmittel nicht gefährdet.
+
+AS 2005 6651
+1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Die Anpassung wurde im ganzen Text vorgenommen.
+2
+SR 916.020
+3
+[AS 1999 1780 2748 Anhang 5 Ziff. 6, 2001 3294 Ziff. II 14, 2002 4065, 2003 4927, 2005
+973 2695 Ziff. II 19 5555, 2007 4477 Ziff. IV 70, 2008 3655 4377 Anhang 5 Ziff. 14, 2009
+2599, 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011 (SR
+916.307).
+
+1
+
+916.020.1
+
+Landwirtschaft
+
 4 Chemikalien für Reinigungs- und Desinfizierungszwecke müssen den Anweisungen
 
 entsprechend verwendet werden.
@@ -67,18 +87,6 @@ entsprechend verwendet werden.
 
 und gefährliche Stoffe müssen getrennt gelagert werden, sodass eine
 Kontamination der Lebensmittel und Futtermittel verhindert wird.
-
-AS 2005 6651
-1
-SR 916.020
-2
-SR 916.307
-
-1
-
-916.020.1
-
-Landwirtschaft
 
 6 Futtermittelzusatzstoffe und Tierarzneimittel sind nach den Anwendungsvorschrif-
 
@@ -95,8 +103,8 @@ Art. 3
 
 Milchproduktion
 
-Für die Milchproduktion gelten die Vorschriften der Verordnung des EVD vom
-23. November 20053 über die Hygiene in der Milchproduktion.
+Für die Milchproduktion gelten die Vorschriften der Verordnung des WBF vom
+23. November 20054 über die Hygiene in der Milchproduktion.
 Art. 4
 
 Eierproduktion
@@ -135,15 +143,12 @@ von schriftlichen Dokumenten die Art und Herkunft der an die Tiere verfütterten
 Futtermittel darlegen zu können.
 2 Für die Anwendung von Tierarzneimitteln gelten die Bestimmungen der Verord-
 
-nung vom 18. August 20044 über die Tierarzneimittel.
-
-3
+nung vom 18. August 20045 über die Tierarzneimittel.
 4
 
 2
 
 SR 916.351.021.1
-SR 812.212.27
 
 Hygiene bei der Primärproduktion
 
@@ -159,6 +164,10 @@ Art. 7
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
+
+5
+
+SR 812.212.27
 
 3
 
