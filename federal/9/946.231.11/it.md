@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti)"
 lang: "it"
-version: "2012-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20121112/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20121112-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul commercio internazionale di diamanti grezzi
 946.231.11
 
 (Ordinanza sui diamanti)
-del 29 novembre 2002 (Stato 12 novembre 2012)
+del 29 novembre 2002 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi;
@@ -81,7 +81,7 @@ FF 2003 3214
 Nuovo testo giusta il n. 66 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RU 2007 1469).
 4
-RS 632.10 all.
+RS 632.10, all.
 
 1
 
@@ -156,8 +156,8 @@ di gran consumo e da depositi franchi doganali.
 2
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto
-conto in tutto il presente testo.
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è stato
+tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. 66 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RU 2007 1469).
 Nuovo testo giusta il n. 66 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
@@ -297,12 +297,12 @@ Il commercio di diamanti grezzi è anche permesso con il Taipei cinese.
 
 4
 
-Nuovo testo giusta il n. 1 dell’O del DFE del 20 mag. 2003 (RU 2003 1200).
-Aggiornato dai n. I delle O del DFE del 28 ago. 2003 (RU 2003 3260), del 22 set. 2003
+Nuovo testo giusta il n. 1 dell’O del DEFR del 20 mag. 2003 (RU 2003 1200).
+Aggiornato dai n. I delle O del DEFR del 28 ago. 2003 (RU 2003 3260), del 22 set. 2003
 (RU 2003 3493), del 20 ott. 2003 (RU 2003 3771), del 13 nov. 2003 (RU 2003 4075),
 del 4 mag. 2004 (RU 2004 2415), del 30 giu. 2004 (RU 2004 3387), del 13 lug. 2004
 (RU 2004 3449), del 15 ago. 2005 (RU 2005 4389), del 28 set. 2005 (RU 2005 4699),
 del 28 nov. 2006 (RU 2006 4865), del 19 feb. 2007 (RU 2007 509), del 24 mag. 2007
 (RU 2007 2423), del 28 ago. 2007 (RU 2007 4155), dell’11 dic. 2007 (RU 2007 6877)
 e del 27 gen. 2009 (RU 2009 489), del 30 gen. 2012 (RU 2012 613) e del 26 ott. 2012, in
-vigore dal 12 nov. 2012 (RU 2012 5835).
+vigore dal 12 nov. 2012 (RU 2012 5853).
