@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "134.112"
 title: "Geschäftsreglement für das Kantonsgericht"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/134.112/versions/185/show_as_json"
+version: "2013-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/134.112/versions/624/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13822"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement<br>für das Kantonsgericht
 
 (GRK)
 
-vom 18.08.2010 (Stand 01.01.2011)
+vom 18.08.2010 (Stand 01.01.2013)
 
 Die Kantonsgerichtspräsidien,
 
@@ -193,7 +193,7 @@ beschliessen:
 - d. Eheungültigkeits- und Ehetrennungsklagen gemäss Art. 294 ZPO;
 - e. Massnahmen zum Schutze der ehelichen Gemeinschaft gemäss Art. 271 ZPO (Hälfte der Fälle);
 - f. Vorsorgliche Massnahmen während des Scheidungsverfahrenes gemäss Art. 276 ZPO (Hälfte der Fälle);
-- g. Summarisches Verfahren gemäss Art. 248 bis Art. 270 ZPO, ausgenommen Verfahren gemäss Art. 251 ZPO (Schuldbetreibungs- und Konkurs-Angelegenheiten). Insbesondere:
+- g. \* Summarisches Verfahren gemäss Art. 248 bis Art. 270 ZPO (ausgenommen Verfahren, die explizit einem anderen Präsidium zugewiesen sind), insbesondere:
   -  Angelegenheiten des Zivilgesetzbuches gemäss Art. 249 ZPO,
   -  Angelegenheiten des Obligationenrechts gemäss Art. 250 ZPO,
   -  Rechtsschutz in klaren Fällen (Art. 257 ZPO),
@@ -221,18 +221,20 @@ beschliessen:
   -  Aufhebung oder Einstellung der Betreibung (Art. 85 SchKG),
   -  Vorliegen neuen Vermögens (Art. 265a SchKG),
   -  Anordnung der Gütertrennung (Art. 68b SchKG);
-- c. Anordnung der amtlichen Liquidation einer Erbschaft gemäss Art. 595 ZGB (Art. 90 Einführungsgesetz zum ZGB)[^7];
-- d. Eröffnung der konkursamtlichen Liquidation einer ausgeschlagenen Verlassenschaft (Art. 193 Abs. 2 SchKG);
-- e. Entscheide gemäss den Ausführungsbestimmungen zum Lugano-Übereinkommen und zum Bundesgesetz über das Internationale Privatrecht[^8];
-- f. Entscheide gemäss Art. 1 bis 3 der Ausführungsbestimmungen zum Bundesgesetz über die Banken und Sparkassen[^9];
-- g. Vereinfachtes Verfahren gemäss Art. 243 ZPO, insbesondere:
+- c. \* Aufsicht über die Willensvollstrecker und Erbschaftsverwalter (Art. 34 Bst. h GOG);
+- d. \* Entscheide betreffend öffentliches Inventar (Art. 89 Einführungsgesetz zum ZGB[^7])
+- e. \* Anordnung der amtlichen Liquidation einer Erbschaft gemäss Art. 595 ZGB (Art. 90 Einführungsgesetz zum ZGB);
+- f. \* Eröffnung der konkursamtlichen Liquidation einer ausgeschlagenen Verlassenschaft (Art. 193 Abs. 2 SchKG);
+- g. \* Entscheide gemäss den Ausführungsbestimmungen zum Lugano-Übereinkommen und zum Bundesgesetz über das Internationale Privatrecht[^8];
+- h. \* Entscheide gemäss Art. 1 bis 3 der Ausführungsbestimmungen zum Bundesgesetz über die Banken und Sparkassen[^9];
+- i. \* Vereinfachtes Verfahren gemäss Art. 243 ZPO, insbesondere:
   -  Vermögensrechtliche Streitigkeiten bis zu einem Streitwert von Fr. 30 000.– (Art. 243 Abs. 1 ZPO),
   -  Streitigkeiten nach dem Gleichstellungsgesetz[^10] (Art. 243 Abs. 2 Bst. a ZPO),
-  -  Streitigkeiten zur Durchsetzung des Auskunftsrechts nach dem Bundesgesetz über den Datenschutz[^11] (Art. 243 Abs. 2 Bst. d ZPO),
+  -  Streitigkeiten zur Durchsetzung des Auskunftsrechts nach dem Bundesgesetz über den Datenschutz[^11] (Art. 243 Abs. 2 Bst. d ZPO)
   -  Streitigkeiten nach dem Mitwirkungsgesetz[^12] (Art. 243 Abs. 2 Bst. e ZPO),
   -  Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz über die Krankenversicherung[^13] (Art. 243 Abs. 2 Bst. f ZPO);
-- h. Arbeitsrechtliche Streitigkeiten mit einem Streitwert von über Fr. 30 000.–;
-- i. Entscheide über vorsorgliche Massnahmen, unentgeltliche Rechtspflege und amtliche Verteidigung in den Fällen seines Aufgabenbereichs.
+- k. \* Arbeitsrechtliche Streitigkeiten mit einem Streitwert von über Fr. 30 000.–;
+- l. \* Entscheide über vorsorgliche Massnahmen, unentgeltliche Rechtspflege und amtliche Verteidigung in den Fällen seines Aufgabenbereichs.
 
 ###### Art. 16 Aufgaben des Kantonsgerichtspräsidiums III
 
@@ -241,7 +243,7 @@ beschliessen:
 - a. Zwangsmassnahmen im Erwachsenenstrafverfahren (Art. 48 GOG);
 - b. Zwangsmassnahmen im Jugendstrafverfahren (Art. 57a GOG);
 - c. Zwangsmassnahmen im Ausländerrecht (Art. 10 ff. Vollziehungsverordnung zum Ausländerrecht[^14]);
-- d. Fürsorgerische Freiheitsentziehung (Art. 74a GOG);
+- d. \* Fürsorgerische Unterbringung (Art. 74a GOG);
 - e. Ordentliches Zivilprozessverfahren gemäss Art. 219 ff. ZPO (Hälfte der Fälle);
 - f. Scheidungen gemäss Art. 112, 114 und 115 ZGB (Hälfte der Fälle);
 - g. Massnahmen zum Schutze der ehelichen Gemeinschaft gemäss Art. 271 ZPO (Hälfte der Fälle);
@@ -298,6 +300,14 @@ beschliessen:
 
 <sup>1</sup> Dieses Geschäftsreglement tritt unter Vorbehalt der Genehmigung durch das Obergericht auf den 1. Januar 2011 in Kraft.[^17]
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2010, 98
+
+geändert durch:
+
+- Nachtrag vom 10. Januar 2013, vom Obergericht genehmigt am 28. Februar 2013, in Kraft rückwirkend seit 1. Januar 2013 (OGS 2013, 21)
+
 OGS 2010, 98
 
 # Änderungstabelle - Nach Beschluss
@@ -305,12 +315,54 @@ OGS 2010, 98
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 18.08.2010 | 01.01.2011 | Erlass | Erstfassung | OGS 2010, 98 |
+| 10.01.2013 | 01.01.2013 | Art. 14 Abs. 1, g. | geändert | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, c. | geändert | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, d. | geändert | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, e. | geändert | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, f. | geändert | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, g. | geändert | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, g., 1. | aufgehoben | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, g., 2. | aufgehoben | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, g., 3. | aufgehoben | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, g., 4. | aufgehoben | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, g., 5. | aufgehoben | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, h. | geändert | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, i. | geändert | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, i., 1. | eingefügt | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, i., 2. | eingefügt | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, i., 3. | eingefügt | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, i., 4. | eingefügt | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, i., 5. | eingefügt | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, k. | eingefügt | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, l. | eingefügt | OGS 2013, 21 |
+| 10.01.2013 | 01.01.2013 | Art. 16 Abs. 1, d. | geändert | OGS 2013, 21 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.08.2010 | 01.01.2011 | Erstfassung | OGS 2010, 98 |
+| Art. 14 Abs. 1, g. | 10.01.2013 | 01.01.2013 | geändert | OGS 2013, 21 |
+| Art. 15 Abs. 1, c. | 10.01.2013 | 01.01.2013 | geändert | OGS 2013, 21 |
+| Art. 15 Abs. 1, d. | 10.01.2013 | 01.01.2013 | geändert | OGS 2013, 21 |
+| Art. 15 Abs. 1, e. | 10.01.2013 | 01.01.2013 | geändert | OGS 2013, 21 |
+| Art. 15 Abs. 1, f. | 10.01.2013 | 01.01.2013 | geändert | OGS 2013, 21 |
+| Art. 15 Abs. 1, g. | 10.01.2013 | 01.01.2013 | geändert | OGS 2013, 21 |
+| Art. 15 Abs. 1, g., 1. | 10.01.2013 | 01.01.2013 | aufgehoben | OGS 2013, 21 |
+| Art. 15 Abs. 1, g., 2. | 10.01.2013 | 01.01.2013 | aufgehoben | OGS 2013, 21 |
+| Art. 15 Abs. 1, g., 3. | 10.01.2013 | 01.01.2013 | aufgehoben | OGS 2013, 21 |
+| Art. 15 Abs. 1, g., 4. | 10.01.2013 | 01.01.2013 | aufgehoben | OGS 2013, 21 |
+| Art. 15 Abs. 1, g., 5. | 10.01.2013 | 01.01.2013 | aufgehoben | OGS 2013, 21 |
+| Art. 15 Abs. 1, h. | 10.01.2013 | 01.01.2013 | geändert | OGS 2013, 21 |
+| Art. 15 Abs. 1, i. | 10.01.2013 | 01.01.2013 | geändert | OGS 2013, 21 |
+| Art. 15 Abs. 1, i., 1. | 10.01.2013 | 01.01.2013 | eingefügt | OGS 2013, 21 |
+| Art. 15 Abs. 1, i., 2. | 10.01.2013 | 01.01.2013 | eingefügt | OGS 2013, 21 |
+| Art. 15 Abs. 1, i., 3. | 10.01.2013 | 01.01.2013 | eingefügt | OGS 2013, 21 |
+| Art. 15 Abs. 1, i., 4. | 10.01.2013 | 01.01.2013 | eingefügt | OGS 2013, 21 |
+| Art. 15 Abs. 1, i., 5. | 10.01.2013 | 01.01.2013 | eingefügt | OGS 2013, 21 |
+| Art. 15 Abs. 1, k. | 10.01.2013 | 01.01.2013 | eingefügt | OGS 2013, 21 |
+| Art. 15 Abs. 1, l. | 10.01.2013 | 01.01.2013 | eingefügt | OGS 2013, 21 |
+| Art. 16 Abs. 1, d. | 10.01.2013 | 01.01.2013 | geändert | OGS 2013, 21 |
 
 [^1]: GDB 134.1
 [^2]: GDB 134.1
@@ -318,7 +370,7 @@ OGS 2010, 98
 [^4]: SR 272
 [^5]: SR 210
 [^6]: SR 281.1
-[^7]: GDB 210.1
+[^7]: GDB 201.1
 [^8]: GDB 240.511
 [^9]: GDB 134.311
 [^10]: SR 151.1
