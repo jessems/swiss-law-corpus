@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "416.211"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2012-03-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/416.211/versions/648/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/416.211/versions/1104/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19824"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über Ausbildungsbeiträge
 
-Vom 7. August 1984 (Stand 1. März 2012)
+Vom 7. August 1984 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -155,7 +155,7 @@ Von dieser Regelung ausgenommen sind:
   -  Elternvermögen: 15 % nach Abzug des Freibetrages gemäss § 13 Ziff. 2
   -  Bewerbervermögen: 100 %. War der Bewerber bis zu Beginn der Ausbildung, für die er ein Stipendium beantragt, während mindestens 4 Jahren erwerbstätig, so kann die Direktion für Bildung und Kultur unter Berücksichtigung des erzielten Erwerbseinkommens sowie der persönlichen und familiären Verhältnisse von einem fiktiven höheren Vermögen ausgehen.
   -  Vermögen des Ehegatten: 80 %
-- 4. Sofern die Eltern geschieden sind oder getrennt leben, sind in der Regel die finanziellen Verhältnisse des Inhabers der elterlichen Sorge bzw. des Elternteils, in dessen Obhut sich das Kind befindet, zuzüglich des Unterhaltsbeitrages des anderen Elternteils massgebend. Bei Mündigkeit des Bewerbers sind die finanziellen Verhältnisse beider Elternteile massgebend und zwar zu 100 % nach Abzug des Freibetrages von Fr. 20 000.–.
+- 4. \* Sofern die Eltern geschieden sind oder getrennt leben, sind in der Regel die finanziellen Verhältnisse des Inhabers der elterlichen Sorge bzw. des Elternteils, in dessen Obhut sich das Kind befindet, zuzüglich des Unterhaltsbeitrages des anderen Elternteils massgebend. Bei Volljährigkeit des Bewerbers sind die finanziellen Verhältnisse beider Elternteile massgebend und zwar zu 100 % nach Abzug des Freibetrages von Fr. 20 000.–.
 - 5. Verzichtet ein Bewerber auf ein Stipendium und beantragt nur ein Darlehen, so werden die finanziellen Verhältnisse der Eltern nicht berücksichtigt, sofern er eine Erstausbildung abgeschlossen und danach durch eine regelmässige Erwerbstätigkeit während mindestens zwei Jahren finanziell elternunabhängig war.
 - 6. \* Die Zahl der Geschwister und Kinder des Bewerbers.
 - 7. \* Die Ausbildungskosten:
@@ -260,6 +260,7 @@ GS 22, 501
 | 07.07.2009 | 01.08.2009 | § 13 Abs. 1, 4b., a) | geändert | GS 30, 223 |
 | 24.01.2012 | 01.03.2012 | § 9 Abs. 2 | geändert | GS 31, 395 |
 | 24.01.2012 | 01.03.2012 | § 9 Abs. 3 | eingefügt | GS 31, 395 |
+| 27.11.2012 | 01.01.2013 | § 12 Abs. 1, 4. | geändert | GS 31, 687 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -284,6 +285,7 @@ GS 22, 501
 | § 10 Abs. 1, b) | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
 | § 10 Abs. 3 | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
 | § 12 | 24.09.2002 | 01.08.2002 | totalrevidiert | GS 27, 511 |
+| § 12 Abs. 1, 4. | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 12 Abs. 1, 6. | 27.08.1991 | 27.08.1991 | geändert | GS 23, 777 |
 | § 12 Abs. 1, 7. | 27.08.1991 | 27.08.1991 | geändert | GS 23, 777 |
 | § 12 Abs. 1, 8. | 27.08.1991 | 27.08.1991 | geändert | GS 23, 777 |
