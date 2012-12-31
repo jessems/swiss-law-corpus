@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "831.301"
 title: "Verordnung über Ergänzungsleistungen zur AHV und IV"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/72978/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/72979/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14435"
 format: "pdf"
 ---
@@ -28,10 +28,10 @@ Leistungen
 11)
 
 1 Für Heimbewohnerinnen und -bewohner, die nicht unter die BeBegrenzung der
-11)
-stimmungen von Abs. 2 fallen, werden die anrechenbaren Tages- Heimtaxen
-taxen auf maximal 240 Prozent des allgemeinen Lebensbedarfes
-für Alleinstehende festgelegt (Fr. 125.- pro Tag).
+stimmungen von Abs. 2 fallen, werden die anrechenbaren Tages- Heim- und 15)
+taxen auf maximal 240 Prozent des allgemeinen Lebensbedarfes Spitaltaxen
+15)
+für Alleinstehende festgelegt (Fr. 126.-- pro Tag).
 2 Bei Personen, die in anerkannten Pflegeheimen nach KVG wohnen und betreut werden, gelten unter Einschluss allfälliger Zuschläge für erweitere Hauswirtschafts- und Betreuungsleistungen
 13)
 folgende Obergrenzen:
@@ -50,7 +50,7 @@ der Heimtaxen Leistungen der Sozialhilfe beanspruchen müssten,
 Amtsblatt 2007, S. 1773
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 1
 
@@ -64,15 +64,14 @@ Ergänzungsleistungen vergütet werden.
 Persönliche
 Auslagen
 
-Beim Aufenthalt in einem Heim oder Spital werden für persönliche
-Auslagen 32 Prozent des allgemeinen Lebensbedarfs für Alleinste11)
-hende angerechnet (Fr. 508.- pro Monat).
+15)
+
+1 Beim Aufenthalt in einem Heim oder Spital werden für persönliche
+Auslagen 32 Prozent des allgemeinen Lebensbedarfs für Alleinstehende angerechnet (Fr. 512.-- pro Monat).
 2 Bei Personen in Pflegeheimen mit einem Pflegebedarf von mehr
-als 80 Minuten pro Tag (Pflegestufen e - l gemäss Art. 7a Abs. 2
+als 80 Minuten pro Tag (Pflegestufen e – l gemäss Art. 7a Abs. 2
 KLV) bleiben die anrechenbaren persönlichen Auslagen in Abweichung von Abs. 1 auf 25 Prozent des allgemeinen Lebensbedarfs
-12)
-für Alleinstehende begrenzt (Fr. 397.- pro Monat).
-1
+für Alleinstehende begrenzt (Fr. 400.-- pro Monat).
 
 II. Krankheits- und Behinderungskosten
 §3
@@ -441,16 +440,16 @@ getreten am 1. Januar 2010 (Amtsblatt 2009, S. 1772); genehmigt vom Eidgenössis
 22. Dezember 2009.
 11) Fassung gemäss RRB vom 19. Oktober 2010, in Kraft getreten am 1. Januar 2011 (Amtsblatt 2010, S. 1527); genehmigt
 vom Eidgenössischen Departement des Innern am 13. Dezember 2010.
-12) Fassung gemäss RRB vom 9. November 2010, in Kraft getreten am 1. Januar 2011 (Amtsblatt 2010, S. 1611); genehmigt vom Eidgenössischen Departement des Innern am
-13. Dezember 2010.
 13) Fassung gemäss RRB vom 15. November 2011, in Kraft getreten am 1. Januar 2012 (Amtsblatt 2011, S. 1561); genehmigt vom Eidgenössischen Departement des Innern am 28.
 November 2011.
-14) Eingefügt durch RRB vom 15. November 2011, in Kraft getreten am 1. Januar 2012 (Amstblatt 2011, S. 1561); genehmigt vom Eidgenössischen Departement des Innern am 28.
-November 2011.
+14) Eingefügt durch RRB vom 15. November 2011, in Kraft getreten am 1. Januar 2012 (Amstblatt 2011, S. 1561); genehmigt vom Eidgenössischen Departement des Innern am
+28. November 2011.
+15) Fassung gemäss RRB vom 27. November 2012, in Kraft getreten am 1. Januar 2013 (Amtsblatt 2012, S. 1777); genehmigt vom Eidgenössischen Departement des Innern am
+20. Dezember 2012.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 9
 
