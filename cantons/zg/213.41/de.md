@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "213.41"
 title: "Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/213.41/versions/894/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/213.41/versions/1109/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20419"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Aufnahme von Kindern zur Pflege und zur Adoption \*
 
 (Pflege- und Adoptionskinderverordnung, PAKV)
 
-Vom 7. Mai 1985 (Stand 1. Januar 2011)
+Vom 7. Mai 1985 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf Art. 316 Abs. 1<sup>bis</sup> des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)[^1], Art. 26 des Bundesgesetzes vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ)[^2], die eidgenössische Verordnung vom 19. Oktober 1977 über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO)[^3], § 37<sup>bis</sup> des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 1911 (EG ZGB)[^4] und § 41 des Sozialhilfegesetzes vom 16. Dezember 1982 (SHG)[^5], \*
+gestützt auf Art. 316 des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907 (ZGB)[^1], Art. 26 des Bundesgesetzes vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ)[^2], die eidgenössische Verordnung vom 29. Juni 2011 über die Adoption (Adoptionsverordnung, AdoV)[^3], die eidgenössische Verordnung vom 19. Oktober 1977 über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO)[^4], §§ 5 Abs. 1 Ziff. 5, 8 Abs. 1 Ziff. 4 und 40 Abs. 1 und 2 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 1911 (EG ZGB)[^5] und §§ 5 Abs. 2 und 3, 6 Abs. 1 und 2 sowie 8 des Gesetzes über soziale Einrichtungen vom 26. August 2010 (SEG)[^6], \*
 
 beschliesst:
 
@@ -27,70 +27,43 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Soweit diese Verordnung nichts Abweichendes bestimmt, gilt für die Aufnahme von Unmündigen ausserhalb des Elternhauses die eidgenössische Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption. \*
+<sup>1</sup> Soweit diese Verordnung nichts Abweichendes bestimmt, gilt für die Aufnahme von Minderjährigen ausserhalb des Elternhauses die AdoV[^7] und die PAVO[^8]. \*
 
 ###### § 2 Organe
 
-<sup>1</sup> Der Vollzug der Pflegekinderaufsicht obliegt folgenden Organen:
+<sup>1</sup> Der Vollzug der Pflegekinderaufsicht gemäss Art. 316 ZGB[^9] obliegt folgenden Organen: \*
 
-- a) der Vormundschaftsbehörde der Einwohnergemeinde (§ 3);
-- b) der Direktion des Innern (§ 4).
+- a) \* Der Direktion des Innern betreffend Adoptionen und stationäre Einrichtungen für Minderjährige (§§ 3 Abs. 1 Bst. a und 5 Abs. 2 SEG[^10]);
+- b) \* Der Direktion für Bildung und Kultur betreffend Bewilligung des Wohnbereichs von Sonder- und Privatschulen (§ 5 Abs. 3 SEG[^11]);
+- c) \* Der Kindes- und Erwachsenenschutzbehörde (KESB) betreffend Familienpflege (§ 40 Abs. 1 EG ZGB[^12]) und Dienstleistungsangebote in der Familienpflege sowie
+- d) \* Dem Gemeinderat betreffend die Tagesbetreuung (§ 8 Abs. 1 Ziff. 4 EG ZGB und §§ 2 und 4 des Gesetzes über die familienergänzende Kinderbetreuung, Kinderbetreuungsgesetz[^13]).
 
-###### § 3 Vormundschaftsbehörde
-
-<sup>1</sup> Die Vormundschaftsbehörde am Orte der Unterbringung des Unmündigen ist zuständig für:
-
-- a) \* die Erteilung und den Widerruf der Bewilligung für Familienpflege, sofern die Aufnahme des Pflegekindes ohne die Absicht einer späteren Adoption erfolgt (Art. 2 Abs. 1 Bst. a, Art. 4 Abs. 1 und Art. 11 PAVO);
-- b) \* die Aufsicht über die Tagespflege (Art. 12 PAVO);
-- c) \* die Erteilung und den Widerruf der Bewilligung zur Führung von Kinderkrippen und Kinderhorten (Art. 13 Abs. 1 Bst. b und Art. 20 PAVO).
+###### § 3 \* …
 
 ###### § 4 Direktion des Innern
 
-<sup>1</sup> Zuständige kantonale Stelle für den Vollzug der eidgenössischen Verordnung über die Aufnahme von Kindern zur Pflege und Adoption ist die Direktion des Innern. \*
+<sup>1</sup> Die Direktion des Innern ist: \*
 
-<sup>2</sup> Sie hat insbesondere folgende Aufgaben:
+- a) \* Die zuständige kantonale Stelle für den Vollzug der AdoV[^14];
+- b) \* Mit der Erfüllung der Aufgaben betraut, die der gemäss Art. 316 Abs. 1<sup>bis</sup> ZGB[^15] bezeichneten Behörde zugewiesen sind;
+- c) \* Die Verbindungsstelle zur kantonalen Migrationsbehörde (Art. 8 AdoV[^16]) und
+- d) \* Im Bereich der Aufnahme eines Kindes nach dem Haager Adoptionsübereinkommen die kantonale zentrale Behörde (Art. 3 Abs. 1 BG-HAÜ[^17]).
 
-- a) Sie überwacht die Aufsicht und Beratung durch die vormundschaftlichen Vollzugsorgane;
-- b) \* sie bewilligt die Aufnahme eines Pflegekindes zum Zweck der späteren Adoption (Art. 316 Abs. 1<sup>bis</sup> ZGB; Art. 2 Abs. 1 Bst. b PAVO);
-- c) \* sie wirkt als Verbindungsstelle zur kantonalen Ausländerbehörde (Art. 11h PAVO);
-- d) \* …
-- e) \* …
-- f) \* …
-- g) \* sie ist im Bereich der Aufnahme eines Kindes nach dem Haager Adoptionsübereinkommen die kantonale Zentrale Behörde (Art. 316 Abs. 1<sup>bis</sup> ZGB; Art. 3 Abs. 1 BG-HAÜ).
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Direktion des Innern kann Muster für Pflegeverträge und Formulare für Gesuche und Meldungen erstellen, Richtlinien für die Festsetzung von Pflegegeldern erlassen und Merkblätter über die Rechte und Pflichten von Eltern und Pflegeeltern herausgeben.
 
 # 2. Familienpflege
 
-###### § 5 \* Unterbringung bei Verwandten
+###### § 5 \* …
 
-<sup>1</sup> Wird ein Kind bei Verwandten zur Pflege untergebracht, ist keine Pflegeplatzbewilligung einzuholen, sofern ein Elternteil des Kindes im gleichen Haushalt wohnt.
+###### § 6 \* …
 
-###### § 6 Abklärung und Aufsicht
-
-<sup>1</sup> Die Vormundschaftsbehörde hat die Verhältnisse abklären zu lassen, bevor sie die Bewilligung zur Aufnahme eines Pflegekindes erteilt.
-
-<sup>2</sup> Sie bezeichnet eine oder mehrere geeignete Personen für die Aufsicht über die Pflegeverhältnisse (Art. 10 Abs. 1 PAVO). Vor der Bezeichnung ist die Stellungnahme der Direktion des Innern einzuholen. \*
-
-<sup>3</sup> Die Aufsichtsperson muss in der Lage sein, die Pflegeeltern in geeigneter Weise zu beraten.
-
-<sup>4</sup> Die Vormundschaftsbehörde kann ihre Kontrollorgane von Besuchen dispensieren, wenn Gewähr dafür besteht, dass das Pflegeverhältnis durch den gesetzlichen Vertreter oder den Versorger genügend überwacht wird (Art. 10 Abs. 3 PAVO). \*
-
-<sup>5</sup> Die Vormundschaftsbehörde hat die Pflegebewilligung mit Kontrollkarte und jeweils bis zum 15. Februar des folgenden Jahres die Jahresstatistik sowie die Besuchsberichte der Direktion des Innern einzureichen.
-
-###### § 6a \* Kantonale Behörde
-
-<sup>1</sup> Innerhalb der Direktion des Innern ist das kantonale Sozialamt mit der Erfüllung der Aufgaben betraut, die der nach Art. 316 Abs. 1<sup>bis</sup> ZGB bezeichneten Behörde zugewiesen sind.
+###### § 6a \* …
 
 # 3. Kinderkrippen und Kinderhorte
 
-###### § 7 Bewilligungspflicht und Aufsicht
-
-<sup>1</sup> Wer mehr als drei Kinder unter zwölf Jahren regelmässig tagsüber zur Betreuung aufnimmt, bedarf einer Bewilligung der Vormundschaftsbehörde (Art.13 Abs.1 Bst. b PAVO). \*
-
-<sup>2</sup> Die Aufsicht richtet sich nach den Vorschriften über die Heimpflege.
-
-<sup>3</sup> Die Vormundschaftsbehörde hat die erteilten Bewilligungen und jährlich einen Bericht über die Kontrollbesuche der Direktion des Innern einzureichen (§ 6 Abs. 5).
+###### § 7 \* …
 
 # 4. Heimpflege
 
@@ -106,8 +79,8 @@ beschliesst:
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieser Verordnung sind aufgehoben:
 
-- a) die Verordnung über das Pflegekinderwesen vom 16. November 1951[^6];
-- b) die Verordnung betreffend die Aufsicht über die Kinderheime vom 31. Dezember 1970[^7].
+- a) die Verordnung über das Pflegekinderwesen vom 16. November 1951[^18];
+- b) die Verordnung betreffend die Aufsicht über die Kinderheime vom 31. Dezember 1970[^19].
 
 ###### § 11 \* ...
 
@@ -143,6 +116,24 @@ GS 22, 675
 | 16.11.2010 | 01.01.2011 | § 4 Abs. 2, f) | aufgehoben | GS 30, 691 |
 | 16.11.2010 | 01.01.2011 | § 8 | aufgehoben | GS 30, 691 |
 | 16.11.2010 | 01.01.2011 | § 11 | aufgehoben | GS 30, 691 |
+| 27.11.2012 | 01.01.2013 | Ingress | geändert | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 1 Abs. 1 | geändert | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 2 Abs. 1 | geändert | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 2 Abs. 1, a) | geändert | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 2 Abs. 1, b) | geändert | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 2 Abs. 1, c) | eingefügt | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 2 Abs. 1, d) | eingefügt | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 3 | aufgehoben | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 4 Abs. 1 | geändert | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 4 Abs. 1, a) | eingefügt | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 4 Abs. 1, b) | eingefügt | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 4 Abs. 1, c) | eingefügt | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 4 Abs. 1, d) | eingefügt | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 4 Abs. 2 | aufgehoben | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 5 | aufgehoben | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 6 | aufgehoben | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 6a | aufgehoben | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 7 | aufgehoben | GS 31, 687 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -151,11 +142,25 @@ GS 22, 675
 | Erlass | 07.05.1985 | 01.07.1985 | Erstfassung | GS 22, 675 |
 | Erlasstitel | 13.05.2003 | 01.01.2003 | geändert | GS 27, 767 |
 | Ingress | 13.05.2003 | 01.01.2003 | geändert | GS 27, 767 |
+| Ingress | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 1 Abs. 1 | 13.05.2003 | 01.01.2003 | geändert | GS 27, 767 |
+| § 1 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 2 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 2 Abs. 1, a) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 2 Abs. 1, b) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 2 Abs. 1, c) | 27.11.2012 | 01.01.2013 | eingefügt | GS 31, 687 |
+| § 2 Abs. 1, d) | 27.11.2012 | 01.01.2013 | eingefügt | GS 31, 687 |
+| § 3 | 27.11.2012 | 01.01.2013 | aufgehoben | GS 31, 687 |
 | § 3 Abs. 1, a) | 13.05.2003 | 01.01.2003 | geändert | GS 27, 767 |
 | § 3 Abs. 1, b) | 13.05.2003 | 01.01.2003 | geändert | GS 27, 767 |
 | § 3 Abs. 1, c) | 13.05.2003 | 01.01.2003 | geändert | GS 27, 767 |
 | § 4 Abs. 1 | 13.05.2003 | 01.01.2003 | geändert | GS 27, 767 |
+| § 4 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 4 Abs. 1, a) | 27.11.2012 | 01.01.2013 | eingefügt | GS 31, 687 |
+| § 4 Abs. 1, b) | 27.11.2012 | 01.01.2013 | eingefügt | GS 31, 687 |
+| § 4 Abs. 1, c) | 27.11.2012 | 01.01.2013 | eingefügt | GS 31, 687 |
+| § 4 Abs. 1, d) | 27.11.2012 | 01.01.2013 | eingefügt | GS 31, 687 |
+| § 4 Abs. 2 | 27.11.2012 | 01.01.2013 | aufgehoben | GS 31, 687 |
 | § 4 Abs. 2, b) | 13.05.2003 | 01.01.2003 | geändert | GS 27, 767 |
 | § 4 Abs. 2, c) | 13.05.2003 | 01.01.2003 | geändert | GS 27, 767 |
 | § 4 Abs. 2, d) | 16.11.2010 | 01.01.2011 | aufgehoben | GS 30, 691 |
@@ -163,9 +168,13 @@ GS 22, 675
 | § 4 Abs. 2, f) | 16.11.2010 | 01.01.2011 | aufgehoben | GS 30, 691 |
 | § 4 Abs. 2, g) | 13.05.2003 | 01.01.2003 | eingefügt | GS 27, 767 |
 | § 5 | 13.05.2003 | 01.01.2003 | totalrevidiert | GS 27, 767 |
+| § 5 | 27.11.2012 | 01.01.2013 | aufgehoben | GS 31, 687 |
+| § 6 | 27.11.2012 | 01.01.2013 | aufgehoben | GS 31, 687 |
 | § 6 Abs. 2 | 13.05.2003 | 01.01.2003 | geändert | GS 27, 767 |
 | § 6 Abs. 4 | 13.05.2003 | 01.01.2003 | geändert | GS 27, 767 |
 | § 6a | 13.05.2003 | 01.01.2003 | eingefügt | GS 27, 767 |
+| § 6a | 27.11.2012 | 01.01.2013 | aufgehoben | GS 31, 687 |
+| § 7 | 27.11.2012 | 01.01.2013 | aufgehoben | GS 31, 687 |
 | § 7 Abs. 1 | 13.05.2003 | 01.01.2003 | geändert | GS 27, 767 |
 | § 8 | 16.11.2010 | 01.01.2011 | aufgehoben | GS 30, 691 |
 | § 9 | 13.05.2003 | 01.01.2003 | aufgehoben | GS 27, 767 |
@@ -173,8 +182,20 @@ GS 22, 675
 
 [^1]: SR 210
 [^2]: SR 211.221.31
-[^3]: SR 211.222.338
-[^4]: BGS 211.1
-[^5]: BGS 861.4
-[^6]: GS 16, 547
-[^7]: GS 19, 819
+[^3]: SR 211.221.36
+[^4]: SR 211.222.338
+[^5]: BGS 211.1
+[^6]: BGS 861.5
+[^7]: SR 211.221.36
+[^8]: SR 211.222.338
+[^9]: SR 210
+[^10]: BGS 861.5
+[^11]: BGS 861.5
+[^12]: BGS 211.1
+[^13]: BGS 213.4
+[^14]: SR 211.221.36
+[^15]: SR 210
+[^16]: SR 211.221.36
+[^17]: SR 211.221.31
+[^18]: GS 16, 547
+[^19]: GS 19, 819
