@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.21"
 title: "Verordnung über die Jugendheime"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/120944/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/120947/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21884"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ der Schulgesetzgebung, insbesondere den Bestimmungen über die Bewilligung, die 
 B. Aufsicht
 § 4. 1 Vor Eröffnung eines Jugendheimes und vor dem Eintritt
 wesentlicher Änderungen sind dem Amt für Jugend und Berufsberatung7 schriftlich zu melden:
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 1
 
@@ -81,7 +81,7 @@ Verordnung über die Jugendheime
 852.21
 
 2 Die Jugendheime haben den Aufsichtsorganen auf Verlangen Auskunft über die Zöglinge, das Personal und den Betrieb zu geben. Sie
-führen ein Verzeichnis der Zöglinge, das deren Personalien, die Adressen der Inhaber der elterlichen oder vormundschaftlichen Gewalt und
+führen ein Verzeichnis der Zöglinge, das deren Personalien, die Adressen der Inhaber der elterlichen oder vormundschaftlichen Sorge11 und
 die Angabe der einweisenden Personen oder Behörden enthält.
 
 § 9. 1 Sind Einrichtungen oder Betrieb eines Jugendheimes mangelhaft, so suchen die Aufsichtsorgane durch Beratung oder durch
@@ -112,7 +112,7 @@ Heim und Schule eingereicht.
 § 12.7 Die Baudirektion kann nach Anhörung der Bildungsdirektion die Sicherstellung und bei Zweckentfremdung oder bei Wegfall
 der Voraussetzungen von § 7 des Gesetzes2 die volle oder teilweise
 Rückerstattung der Staatsbeiträge verlangen.
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 3
 
@@ -187,7 +187,7 @@ die von einem Jugendheim budgetierten Kosten, senkt das Amt für
 Jugend und Berufsberatung die Mindestversorgertaxe.
 2 Die Bildungsdirektion legt für den Aufenthalt von Kindern,
 Jugendlichen und jungen Erwachsenen mit ausserkantonalem Wohnsitz eine durch die Jugendheime zu erhebende angebotsbezogene Vollkostentaxe fest.
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 5
 
@@ -255,8 +255,10 @@ In Kraft seit 1. Januar 2012.
 9 Fassung gemäss RRB vom 26. September 2012 (OS 67, 436; ABl 2012-10-05).
 In Kraft seit 1. Januar 2012.
 10 Aufgehoben durch RRB vom 26. September 2012 (OS 67, 436; ABl 2012-1005). In Kraft seit 1. Januar 2012.
+11 Fassung gemäss RRB vom 7. November 2012 (OS 67, 623; ABl 2012-11-16).
+In Kraft seit 1. Januar 2013.
 2
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 7
