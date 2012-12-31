@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.111"
 title: "Verordnung zum Gesetz über die politischen Rechte"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/1502/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/1503/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/564"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Gesetz über die politischen Rechte (VGPR)
-Vom 25. November 1992 (Stand 1. Januar 2012)
+Vom 25. November 1992 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 74 des Gesetzes über die politischen Rechte (GPR) vom 10. März
@@ -21,57 +21,47 @@ gestützt auf § 74 des Gesetzes über die politischen Rechte (GPR) vom 10. Mär
 beschliesst:
 
 1. Ausübung des Stimmrechts
-§ 1 2) Politischer Wohnsitz, Ausnahmen, Wechsel 3)
+§ 1*
+Politischer Wohnsitz, Ausnahmen, Wechsel *
+1
 Einen politischen Wohnsitz im Sinne von § 4 des Gesetzes über die politischen
 Rechte, der nicht dem zivilrechtlichen entspricht, können insbesondere haben:
-a)
-Bevormundete;
+a) * unter umfassender Beistandschaft stehende Personen;
 b)
 Wochenaufenthalter, namentlich Studenten;
-c) 4) Ehegatten oder Personen in eingetragener Partnerschaft, die sich mit dem
+c) * Ehegatten oder Personen in eingetragener Partnerschaft, die sich mit dem
 Einverständnis ihres Partners, auf richterliche Anordnung hin oder auf Grund
 unmittelbar gesetzlicher Befugnis mit der Absicht dauernden Verbleibens ausserhalb des gemeinsamen Haushaltes aufhalten.
 2
 Fahrende üben das Stimmrecht in ihrer Heimatgemeinde aus.
+3
+Wer während der letzten 4 Wochen vor einem Urnengang den politischen Wohnsitz wechselt, erhält am neuen Wohnsitz das Stimmmaterial für diesen Urnengang
+nur gegen den Nachweis, dass er das Stimmrecht nicht bereits am bisherigen politischen Wohnsitz ausgeübt hat. *
+§ 1a * Personenbezeichnungen
+Personenbezeichnungen in dieser Verordnung beziehen sich auf beide Geschlechter.
+
 1
 
 1)
-2)
-
-3)
-
-4)
 
 SAR 131.100
-Fassung gemäss Verordnung vom 12. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 378).
-Fassung gemäss Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS 2000
-S. 91).
-Fassung gemäss Verordnung vom 19. November 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 520).
 
+* Änderungstabellen am Schluss des Erlasses
 AGS Bd. 14 S. 191
 
 1
 
 131.111
-3
-
-Wer während der letzten 4 Wochen vor einem Urnengang den politischen Wohnsitz wechselt, erhält am neuen Wohnsitz das Stimmmaterial für diesen Urnengang
-nur gegen den Nachweis, dass er das Stimmrecht nicht bereits am bisherigen politischen Wohnsitz ausgeübt hat. 1)
-
-§ 1a 2) Personenbezeichnungen
+§ 1b * Zuständigkeiten
 1
-Personenbezeichnungen in dieser Verordnung beziehen sich auf beide Geschlechter.
-§ 1b 3) Zuständigkeiten
 Das Departement Volkswirtschaft und Inneres ist das zuständige Departement
 gemäss dem Gesetz über die politischen Rechte.
 2
 Die Staatskanzlei ist die zuständige Stelle gemäss § 20 Abs. 3 GPR.
-1
 
 2. Stimmregister
-§ 2 4) Stimmregisterführer
+§ 2*
+Stimmregisterführer
 1
 Die Gemeinderäte haben eine Person zu bestimmen, welche das Stimmregister
 führt, die Wahlfähigkeitsausweise ausstellt und die Stimmrechtsbescheinigungen
@@ -88,36 +78,13 @@ gesichert sind und jederzeit ausgedruckt werden können.
 Funktion, Inhalt
 Das Stimmregister bildet die ausschliessliche Grundlage der Stimmabgabe. Das
 Stimmrecht kann nur von den im Register eingetragenen Personen ausgeübt werden.
-1
-
-1)
-
-2)
-
-3)
-
-4)
-
 2
-
-Eingefügt durch Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS 2000
-S. 91).
-Eingefügt durch Verordnung vom 12. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 378).
-Eingefügt durch Verordnung vom 19. November 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 520).
-Fassung gemäss Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS 2000
-S. 91).
-
-131.111
-2
-
 In das Register einzutragen sind alle in der Gemeinde wohnhaften und angemeldeten, in eidgenössischen, kantonalen und in Angelegenheiten der Einwohner- und
-Ortsbürgergemeinden Stimmberechtigten. 1)
+Ortsbürgergemeinden Stimmberechtigten. *
+1
 
 § 5
 Registerdaten
-1
 Von jedem Stimmberechtigten sind im Register folgende Angaben einzutragen:
 a)
 Familienname, Familienname vor der ersten oder letzten Heirat, Vorname
@@ -126,6 +93,9 @@ b)
 Geburtsdatum;
 c)
 Wohnadresse.
+
+1
+
 § 6
 Rückfragen
 Der Registerführer des Zuzugsortes erkundigt sich bei der zuständigen Behörde
@@ -133,6 +103,9 @@ des früheren Wohnsitzes, wenn am Stimmrecht eines Zuzügers Unklarheiten oder
 Zweifel bestehen.
 1
 
+2
+
+131.111
 § 7
 Abschluss des Registers
 1
@@ -155,21 +128,11 @@ Registerauszüge
 Politischen Parteien und Gruppierungen können auf Ersuchen hin Auszüge aus
 dem Stimmregister ausgehändigt werden, einzelnen Stimmberechtigten nur, sofern
 sie ein berechtigtes Interesse nachweisen.
-
-1
-
-1)
-
-Fassung gemäss Verordnung vom 24. Juni 2009, in Kraft seit 1. Januar 2010 (AGS 2009
-S. 316).
-
-3
-
-131.111
 2
-
 Unter Beachtung der rechtsgleichen Behandlung regelt der Gemeinderat gegebenenfalls das Verfahren und entscheidet im Einzelfall über die Herausgabe. Für die
 Erstellung der Auszüge kann ein Entgelt verlangt werden.
+1
+
 § 11
 Beschwerden
 Anordnungen betreffend Eintragungen, Streichungen und Einsichtnahme hat der
@@ -186,7 +149,15 @@ Mitglieder des Wahlbüros dürfen miteinander nicht in ausschliessendem Grade
 verwandt oder verschwägert sein. 1)
 2
 Mitglieder, die an einer Wahl als Kandidaten beteiligt sind, dürfen bei der Ermittlung des Ergebnisses dieser Wahl nicht mitwirken.
-§ 13 2) Präsenz
+
+1)
+
+§ 1 Abs. 1 des Unvereinbarkeitsgesetzes vom 29. November 1983 (SAR 150.300).
+
+3
+
+131.111
+§ 13 * Präsenz
 1
 Während den Öffnungszeiten haben in jedem Wahllokal mindestens zwei Mitglieder des Wahlbüros anwesend zu sein.
 § 14
@@ -208,24 +179,14 @@ e)
 ein Wahl- oder Abstimmungsprotokoll zu erstellen.
 1
 
-1)
-2)
-
-4
-
-§ 1 Abs. 1 des Unvereinbarkeitsgesetzes vom 29. November 1983 (SAR 150.300).
-Fassung gemäss Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS 2000
-S. 91).
-
-131.111
 3bis. Stimmregister, Wahlbüro und Stimmabgabe der
-Auslandschweizer 1)
-§ 14a 1) Auslandschweizerstimmregister
+Auslandschweizer *
+§ 14a * Auslandschweizerstimmregister
 1
 Die Staatskanzlei führt das Stimmregister für die Auslandschweizer.
 2
 Sie stellt den Stimmregisterführer sowie einen Stellvertreter für die Registerführung an.
-§ 14b 1) Wahlbüro
+§ 14b * Wahlbüro
 Für die Auszählung der Stimmen der Auslandschweizer wird ein Wahlbüro eingesetzt.
 2
 Der Regierungsrat wählt den Leiter sowie den stellvertretenden Leiter des Wahlbüros.
@@ -236,7 +197,7 @@ Die Staatskanzlei wählt die übrigen drei Mitglieder des Wahlbüros. Sie kann d
 nötigenfalls durch den Beizug von Hilfskräften erweitern.
 1
 
-§ 14c 1) Briefliche Stimmabgabe
+§ 14c * Briefliche Stimmabgabe
 Die Auslandschweizer geben ihre Stimme auf dem Korrespondenzweg oder durch
 Einwurf in den von der Staatskanzlei bezeichneten Briefkasten ab.
 2
@@ -244,7 +205,11 @@ Brieflich abgegebene Stimmen müssen am Hauptwahl- oder Hauptabstimmungstag
 bis spätestens 10 Uhr bei der Staatskanzlei eintreffen.
 1
 
-§ 14d 1) Elektronische Stimmabgabe
+4
+
+131.111
+§ 14d * Elektronische Stimmabgabe
+1
 Die Stimmabgabe der Auslandschweizer kann nach Massgabe des Bundesrechts
 auf elektronischem Weg erfolgen.
 2
@@ -255,21 +220,11 @@ b)
 nicht bis zu dem von der Staatskanzlei festgelegten Zeitpunkt in der elektronischen Urne eintrifft,
 c)
 missbräuchlich erfolgt.
-1
-
-§ 14e 1) Anwendbares Recht
+§ 14e * Anwendbares Recht
 Im Übrigen gelten die Bestimmungen der Gesetzgebung über die politischen Rechte sinngemäss.
 
 1
 
-1)
-
-Eingefügt durch Verordnung vom 24. Juni 2009, in Kraft seit 1. Januar 2010 (AGS 2009
-S. 316).
-
-5
-
-131.111
 4. Wahllokal, Urnen
 § 15
 Wahllokal, Beschaffenheit
@@ -293,13 +248,16 @@ Die Urnen müssen verschliessbar sein und versiegelt oder plombiert werden könn
 § 18
 Urnenöffnungszeiten
 Die Urnenöffnungszeit hat am Hauptwahl- oder Hauptabstimmungstag mindestens
-eine halbe Stunde zu betragen. 1)
+eine halbe Stunde zu betragen. *
 2
 Spätestens um 11 Uhr am Hauptwahl- oder Hauptabstimmungstag sind die Urnen
-zu schliessen. 2)
+zu schliessen. *
 1
 
-5. Wahl- und Abstimmungsunterlagen, Anmeldeverfahren 1)
+5
+
+131.111
+5. Wahl- und Abstimmungsunterlagen, Anmeldeverfahren *
 § 19
 Stimmrechtsausweis
 1
@@ -312,20 +270,7 @@ c)
 eine Unterschrift-Rubrik für die briefliche oder stellvertretende Stimmabgabe.
 2
 In der Gestaltung des Stimmrechtsausweises sind die Gemeinden frei.
-
-1)
-
-2)
-
-6
-
-Fassung gemäss Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS 2000
-S. 91).
-Fassung vom 28. September 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-14)
-
-131.111
 3
-
 Bei einer Urnenaufstellung gemäss § 12 Abs. 2 des Gesetzes über die politischen
 Rechte sind für Gemeindeversammlung und Urnenabstimmung getrennte Stimmrechtsausweise zu verwenden.
 4
@@ -340,66 +285,53 @@ Bei gleichzeitiger Abstimmung über mehrere Vorlagen oder Wahlgeschäfte können
 3
 Die Staatskanzlei stellt den Gemeinden die amtlichen Stimm- und Wahlzettel bei
 allen nicht kommunalen Wahlen und Abstimmungen rechtzeitig und unentgeltlich
-zur Verfügung. 1)
+zur Verfügung. *
 1
 
-§ 20a 2) Argumente für Abstimmungserläuterungen 3)
+§ 20a * Argumente für Abstimmungserläuterungen *
 Die Urheberkomitees von Volksinitiativen oder fakultativen Referenden sowie die
 Vertreterinnen und Vertreter von Behördenreferenden haben ihre Argumente bei
 kantonalen Vorlagen der Staatskanzlei beziehungsweise bei kommunalen Vorlagen
 der Gemeindekanzlei bis spätestens zu dem von diesen jeweils bestimmten Termin
-in schriftlichen Stellungnahmen abzugeben. 3)
+in schriftlichen Stellungnahmen abzugeben. *
 2
 Die Argumente dürfen den Umfang einer normal beschriebenen A4-Seite nicht
 übersteigen.
 3
 Kann der Regierungsrat beziehungsweise der Gemeinderat die Argumente nicht
 oder nur teilweise übernehmen, teilt er dies dem Urheberkomitee unter Angabe der
-Gründe mit. 1)
-
+Gründe mit. *
 1
 
 § 21
-Vorlagen 3)
-1
+Vorlagen *
 Die Staatskanzlei liefert den Gemeinden rechtzeitig und kostenlos die Vorlagen für
 die kantonalen Abstimmungen.
-2
-… 4)
 
-1)
-2)
+1
 
-3)
-
-4)
-
-Fassung vom 28. September 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-14)
-Eingefügt durch Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS 2000
-S. 91).
-Fassung gemäss Verordnung vom 19. November 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 520).
-Aufgehoben durch Verordnung vom 19. November 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 520).
-
-7
+6
 
 131.111
-§ 21a 1) Bekanntmachung
-1
+2
+
+…*
+
+§ 21a * Bekanntmachung
 Gleichzeitig mit der Publikation des Wahltermins sind die Stimmberechtigten auf
 die Möglichkeit der Anmeldung von Kandidaten und den Termin für die Abgabe der
 Anmeldung aufmerksam zu machen.
-§ 21b 1) Zuständige Behörde, Inhalt der Anmeldung
-Die Anmeldungen der Kandidaturen sind bei Wahlen in Gemeinden und Gemeindeverbänden der zuständigen Gemeindekanzlei, bei den übrigen Wahlen der Staatskanzlei einzureichen. 2)
+
+1
+
+§ 21b * Zuständige Behörde, Inhalt der Anmeldung
+Die Anmeldungen der Kandidaturen sind bei Wahlen in Gemeinden und Gemeindeverbänden der zuständigen Gemeindekanzlei, bei den übrigen Wahlen der Staatskanzlei einzureichen. *
 2
 Die Anmeldung muss den Familien- und Vornamen, das Geburtsjahr, den Heimatort und bei Gemeindewahlen die Strasse und Hausnummer, bei den übrigen Wahlen
 den Wohnort der Vorgeschlagenen enthalten. Ferner ist die Partei oder die Gruppierung, welche einen Kandidaten vorschlägt, anzugeben.
-
 1
 
-§ 21c 3) Gestaltung
-1
+§ 21c * Gestaltung
 Die Namen der angemeldeten Kandidaten sind mit den weiteren Angaben gemäss
 § 21b Abs. 2 und gegebenenfalls dem Vermerk «bisher» nach Anzahl Amtsjahren
 absteigend auf einem neutralen Informationsblatt aufzuführen. Bei gleicher Anzahl
@@ -410,42 +342,32 @@ Das Informationsblatt ist den Stimmberechtigten zusammen mit dem Wahlzettel
 abzugeben. Es hat im ersten Wahlgang den Hinweis zu enthalten, dass nicht nur die
 angemeldeten, sondern alle Stimmbürger im Rahmen der gesetzlichen Bedingungen
 wählbar sind. Im zweiten Wahlgang ist der Vermerk anzubringen, dass nur die angemeldeten Stimmbürger wählbar sind.
-§ 21d 3) Bescheinigung, Einsichtnahme
 1
+
+§ 21d * Bescheinigung, Einsichtnahme
 Die Unterschriften der Unterzeichner der Wahlvorschläge sind vom Stimmregisterführer zu bescheinigen.
 2
 Die Stimmberechtigten des Wahlkreises können die eingereichten Wahlvorschläge
 und die Namen der Unterzeichner bei der Einreichungsstelle einsehen.
-§ 21e 4) …
+1
 
-1)
-
-2)
-3)
-
-4)
-
-8
-
-Eingefügt durch Verordnung vom 12. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 378).
-Fassung vom 28. September 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-14)
-Fassung gemäss Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS 2000
-S. 91).
-Aufgehoben durch Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS 2000
-S. 91).
-
-131.111
+§ 21e * …
 § 22
 Werbematerial
-1
 Die als Werbematerial dienenden Flugblätter dürfen höchstens ein Papiergewicht
 von 80 gm² haben, maximal Format A3 aufweisen und sind auf Format A5 gefaltet
 der Verpackungsstelle anzuliefern.
+
+1
+
+7
+
+131.111
 2
+
 Die Parteien und politischen Gruppierungen, die sich am Versand der Flugblätter
 im betreffenden Wahlkreis beteiligen wollen, haben dies mit der Einreichung der
-Wahlvorschläge der zuständigen Einreichungsstelle gemäss Absatz 4 und 5 verbindlich zu melden. 1)
+Wahlvorschläge der zuständigen Einreichungsstelle gemäss Absatz 4 und 5 verbindlich zu melden. *
 3
 Im jeweiligen Wahlkreis sind Verpackung und Versand an die Gemeinden für alle
 Beteiligten zu gleichen Bedingungen durchzuführen. Mit der Anmeldung verpflichten sich die Beteiligten zur Übernahme der anteilsmässig anfallenden Kosten.
@@ -458,7 +380,7 @@ die Ansetzung und Bekanntgabe der für die Anlieferung der Flugblätter an die
 Verpackungsstelle einzuhaltenden Fristen;
 b)
 die Auftragserteilung an private Unternehmen für die Durchführung von Verpackung und Versand;
-c) 2) die Kostenabrechnung mit den Beteiligten.
+c) * die Kostenabrechnung mit den Beteiligten.
 5
 Bei den Einwohnerratswahlen regelt der Gemeinderat die Vorbereitung und Abwicklung des Versandes von Werbematerial.
 
@@ -468,39 +390,32 @@ Bei den Einwohnerratswahlen regelt der Gemeinderat die Vorbereitung und Abwicklu
 1
 Die persönliche und stellvertretende Stimmabgabe unter Ehegatten bzw. unter
 eingetragenen Partnern erfolgt im Wahllokal während den festgelegten Urnenöffnungszeiten. Die Stimmberechtigten haben die Stimmrechtsausweise abzugeben und
-die Stimm- und Wahlzettel in die Urne zu legen. 3)
+die Stimm- und Wahlzettel in die Urne zu legen. *
 2
 Nach Ablauf der Urnenöffnungszeiten dürfen nur noch jene Stimmberechtigten die
 Stimme abgeben, die sich rechtzeitig im oder vor dem Wahllokal eingefunden haben.
 3
 Den Mitgliedern des Wahlbüros ist es untersagt, ausserhalb des Wahllokals und
 der Urnenöffnungszeiten Stimmrechtsausweise und Stimm- und Wahlzettel entgegenzunehmen.
-1)
-2)
+§ 24 *
 
-3)
-
-Fassung vom 28. September 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-14)
-Fassung gemäss Verordnung vom 12. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 378).
-Fassung gemäss Ziff. 3 der Verordnung über die Anpassungen der kantonalen Verordnungen an das Partnerschaftsgesetz vom 13. September 2006, in Kraft seit 1. Januar 2007
-(AGS 2006 S. 178).
-
-9
-
-131.111
-§ 24 1) 2. Briefliche Stimmabgabe
+2. Briefliche Stimmabgabe
 a) Grundsatz
 1
 Die briefliche Stimmabgabe kann per Post oder durch Einwurf in einen vom Gemeinderat bezeichneten Briefkasten der Gemeindeverwaltung erfolgen.
 2
 Die brieflich abgegebenen Stimmen müssen spätestens bis zum Ende der gemäss
-§ 18 Abs. 1 festgelegten Urnenöffnungszeit am Hauptwahl- oder Hauptabstimmungstag bei der Gemeindeverwaltung eintreffen. 2)
+§ 18 Abs. 1 festgelegten Urnenöffnungszeit am Hauptwahl- oder Hauptabstimmungstag bei der Gemeindeverwaltung eintreffen. *
+
+8
+
+131.111
 § 25
-b) Antwort- und Stimmzettelkuvert 1)
+b) Antwort- und Stimmzettelkuvert *
+1
 Für die briefliche Stimmabgabe erhalten die Stimmberechtigten von der Gemeinde
 ein für diesen Zweck vorgesehenes Antwort- und ein vom Kanton zur Verfügung
-gestelltes Stimmzettelkuvert. 1)
+gestelltes Stimmzettelkuvert. *
 2
 Das Zustellkuvert für die Stimm- und Wahlunterlagen kann zugleich als Antwortkuvert und dieses zudem als Stimmrechtsausweis sowie als Geschäftsantwortsendung gestaltet sein.
 3
@@ -509,10 +424,7 @@ erkennbar ist.
 4
 Antwortkuvert oder Stimmrechtsausweis haben die notwendigen Hinweise über
 das Vorgehen bei der brieflichen Stimmabgabe zu enthalten.
-1
-
-§ 26 1) c) Vorgehen
-1
+§ 26 * c) Vorgehen
 Wer brieflich stimmen will:
 a)
 legt die Stimm- oder Wahlzettel in das amtliche Stimmzettelkuvert und klebt
@@ -523,6 +435,9 @@ c)
 verschliesst das Stimmzettelkuvert und gegebenenfalls den Stimmrechtsausweis im Antwortkuvert;
 d)
 leitet das Antwortkuvert rechtzeitig der Gemeindeverwaltung zu.
+
+1
+
 § 27
 d) Ungültigkeit
 Die briefliche Stimmabgabe ist ungültig, wenn:
@@ -533,50 +448,42 @@ das Antwortkuvert nicht in einen vom Gemeinderat bezeichneten Briefkasten
 der Gemeindeverwaltung eingeworfen wird oder verspätet eintrifft;
 c)
 der Stimmrechtsausweis fehlt oder nicht unterzeichnet ist;
-
-1
-
-1)
-
-2)
-
-10
-
-Fassung gemäss Verordnung vom 12. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 378).
-Fassung gemäss Verordnung vom 19. November 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 520).
-
-131.111
-d) 1) die Stimm- oder Wahlzettel sich nicht im amtlichen Stimmzettelkuvert befinden.
+d) * die Stimm- oder Wahlzettel sich nicht im amtlichen Stimmzettelkuvert befinden.
 2
 Die Ungültigkeitsgründe gemäss § 21 des Gesetzes über die politischen Rechte
 bleiben vorbehalten.
+1
+
 § 28
 e) Behandlung
-Das Wahlbüro öffnet die gültig eingegangenen Antwortkuverts, legt die Stimmzettelkuverts in die Urne und bewahrt die Stimmrechtsausweise auf. 1)
+Das Wahlbüro öffnet die gültig eingegangenen Antwortkuverts, legt die Stimmzettelkuverts in die Urne und bewahrt die Stimmrechtsausweise auf. *
 2
 Die ungültigen brieflichen Stimmabgaben sind auszusondern. Sie werden nicht in
 die Ermittlung der Ergebnisse einbezogen.
+1
+
+9
+
+131.111
 3
+
 Die Stimmzettelkuverts dürfen erst nach Beginn der ordentlichen Stimmenauszählung geöffnet und die Wahlzettel anschliessend gegebenenfalls mit dem
 amtlichen Stempelaufdruck versehen werden. Enthält das Kuvert für die gleiche
 Abstimmung oder Wahl mehrere Stimm- oder Wahlzettel, sind diese ungültig, werden aber in die Ermittlung der Ergebnisse einbezogen.
-1
 
 7. Ermittlung der Wahl- und Abstimmungsergebnisse
-§ 29 2) Öffnung der Urnen
+§ 29 * Öffnung der Urnen
 1
 Sind die Urnenöffnung und die Auszählung der Stimmen schon am Vortag möglich, hat das Wahlbüro alle für die Geheimhaltung der Ergebnisse notwendigen Vorkehren zu treffen.
 2
 Bei einer vorzeitigen Urnenöffnung gemäss § 20 Abs. 4 GPR werden mit der Bewilligung die allenfalls erforderlichen Auflagen festgelegt.
-§ 30 1) Hilfsmittel
+§ 30 * Hilfsmittel
 Für die Ermittlung von Wahl- und Abstimmungsergebnissen können maschinelle
 oder elektronische Hilfsmittel verwendet werden, sofern diese Verfahren zuverlässig
 und von der Staatskanzlei bewilligt sind.
 1
 
-§ 31 1) Protokoll
+§ 31 * Protokoll
 1
 Das Protokoll hat Angaben zu enthalten über:
 a)
@@ -587,82 +494,66 @@ c)
 die Anzahl der ungültigen brieflichen Stimmabgaben;
 d)
 die Anzahl der gültig abgegebenen Stimmrechtsausweise;
-1)
-
-2)
-
-Fassung gemäss Verordnung vom 12. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 378).
-Fassung gemäss Verordnung vom 19. November 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 520).
-
-11
-
-131.111
 e)
-f)
-g)
-h)
-
 die Anzahl der Stimmenden (total eingelegte Stimm- oder Wahlzettel);
+f)
 die Anzahl der leeren Stimm- oder Wahlzettel;
+g)
 die Anzahl der ungültigen Stimm- oder Wahlzettel;
+h)
 das Ergebnis der Wahl oder Abstimmung.
-
 § 32
 Meldung
-1
 Die Ergebnisse eidgenössischer und kantonaler Wahlen und Abstimmungen sowie
-der Bezirks- und Kreiswahlen sind durch das Wahlbüro unverzüglich der Staatskanzlei zu melden. Diese ermittelt das jeweilige Gesamtergebnis. 1)
-§ 33
-Weiterleitung, Mitteilung 2)
+der Bezirks- und Kreiswahlen sind durch das Wahlbüro unverzüglich der Staatskanzlei zu melden. Diese ermittelt das jeweilige Gesamtergebnis. *
 1
-Bei eidgenössichen und kantonalen Wahlen und Abstimmungen übermittelt das
-Wahlbüro das Protokoll nach dessen Erstellung umgehend an die Staatskanzlei. 1)
+
+§ 33
+Weiterleitung, Mitteilung *
+1
+Bei eidgenössischen und kantonalen Wahlen und Abstimmungen übermittelt das
+Wahlbüro das Protokoll nach dessen Erstellung umgehend an die Staatskanzlei. *
+
+10
+
+131.111
 2
+
 Die Staatskanzlei teilt anderen Verwaltungsstellen diejenigen Daten zu den gewählten Personen mit, welche von diesen zur Erfüllung ihrer Aufgaben benötigt
-werden. 1)
-a) 3) …
-b) 3) …
+werden. *
+a) * …
+b) * …
 3
 Das Wahlbüro teilt dem Departement Volkswirtschaft und Inneres die Namen aller
-auf kommunaler Ebene vom Volk gewählten Mitglieder von Behörden und Kommissionen mit. 1)
+auf kommunaler Ebene vom Volk gewählten Mitglieder von Behörden und Kommissionen mit. *
 § 34
 Stimm- und Wahlzettel; Stimmrechtsausweise
-1
 Die Stimm- und Wahlzettel, die Stimmrechtsausweise sowie die ausgesonderten
 ungültigen brieflichen Stimmabgaben sind von den Gemeinden mindestens während
 eines Monats ab Hauptwahl- oder Hauptabstimmungstag beziehungsweise bis nach
-rechtskräftiger Erledigung allfälliger Beschwerdeverfahren versiegelt, gegebenenfalls nach den einzelnen Abstimmungen und Wahlgängen getrennt, an einem sicheren Ort aufzubewahren. Danach sind sie auf geeignete Weise zu vernichten. 1)
+rechtskräftiger Erledigung allfälliger Beschwerdeverfahren versiegelt, gegebenenfalls nach den einzelnen Abstimmungen und Wahlgängen getrennt, an einem sicheren Ort aufzubewahren. Danach sind sie auf geeignete Weise zu vernichten. *
 2
-… 3)
+…*
 3
-… 3)
+…*
 4
-… 3)
-
-1)
-2)
-
-3)
-
-12
-
-Fassung vom 28. September 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-14)
-Fassung gemäss Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS 2000
-S. 91).
-Aufgehoben am 28. September 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-14)
-
-131.111
+…*
+1
 
 8. Wahlen
-§ 35 1) …
-§ 36 2) …
+§ 35 *
+
+…
+
+§ 36 *
+
+…
+
 § 37
 Wahlfähigkeitsausweis, Wahlannahmeerklärung
 1
 Die Wahlannahmeerklärung ist zusammen mit dem Wählbarkeitsausweis der
-Staatskanzlei einzureichen. 3)
+Staatskanzlei einzureichen. *
 2
 Die Beibringung eines Wählbarkeitsausweises ist nicht erforderlich bei Wiederwahlen oder wenn der Gewählte ein anderes öffentliches Amt bekleidet.
 § 38
@@ -671,6 +562,9 @@ Scheidet ein Gewählter während der Amtsperiode aus, wird für den Rest der lau
 
 1
 
+11
+
+131.111
 9. Referendum und Initiative
 § 39
 Stimmrechtsbescheinigung
@@ -693,31 +587,16 @@ d)
 von gleicher Hand;
 e)
 nicht handschriftlich;
-1)
-
-2)
-
-3)
-
-Aufgehoben durch Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS 2000
-S. 91).
-Aufgehoben durch Verordnung vom 19. November 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 520).
-Fassung vom 28. September 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-14)
-
-13
-
-131.111
 f)
 nicht im Stimmregister;
-g) 1) eigenhändige Unterschrift fehlt.
+g) * eigenhändige Unterschrift fehlt.
 4
 Auf jeder Liste oder in der Gesamtbescheinigung ist die Anzahl der gültigen und
 der ungültigen Unterschriften zu vermerken.
 5
 Ist der Stimmregisterführer nicht in der Lage, die Unterschriften fristgemäss zu
 bescheinigen, so hat er dies auf der Liste unter Angabe des Eingangsdatums anzugeben.
-§ 40 2) Mängel der Bescheinigung
+§ 40 * Mängel der Bescheinigung
 Die Staatskanzlei lässt die Mängel der Bescheinigung insbesondere beheben, wenn
 a)
 das Stimmrecht nicht ordnungsgemäss bescheinigt ist;
@@ -729,52 +608,33 @@ identifizieren ist.
 
 1
 
-§ 41 3) Initiative, Fristablauf
+§ 41 * Initiative, Fristablauf
 Ist die Initiative innert der gesetzlichen Sammelfrist nicht eingereicht worden, so
 gibt dies die Staatskanzlei im Amtsblatt bekannt.
 
 1
 
-§ 41a 4) Veröffentlichung
+§ 41a * Veröffentlichung
 Der Urnenabstimmung unterstehende Beschlüsse hat der Gemeinderat unverzüglich unter Angabe des Ablaufs der Referendumsfrist zu veröffentlichen.
 2
 Vor Beginn der Frist für ein Referendumsbegehren dürfen keine Unterschriftenlisten unterzeichnet werden.
 1
 
-§ 41b 4) Durchführung der Urnenabstimmung
+12
+
+131.111
+§ 41b * Durchführung der Urnenabstimmung
+1
 Die Urnenabstimmung ist innert sechs Monaten nach Ablauf der Referendumsfrist
 durchzuführen. In begründeten Fällen kann beim Departement Volkswirtschaft und
 Inneres um eine Fristverlängerung nachgesucht werden.
-
-1
-
-1)
-
-2)
-
-3)
-
-4)
-
-14
-
-Eingefügt durch Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS 2000
-S. 91).
-Fassung gemäss Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS 2000
-S. 91).
-Fassung gemäss Verordnung vom 12. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 378).
-Eingefügt durch Verordnung vom 19. November 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 520).
-
-131.111
-§ 41c 1) Rechtsgültigkeit von Beschlüssen
-1
+§ 41c * Rechtsgültigkeit von Beschlüssen
 Der Gemeinderat gibt den Zeitpunkt des Eintritts der Rechtsgültigkeit von der
 Urnenabstimmung unterstellten Beschlüssen der Gemeindeversammlung beziehungsweise des Einwohnerrats öffentlich bekannt.
+1
 
-9bis. Verfahren zur Einführung des Einwohnerrats 1)
-§ 41d 1) Obligatorische Urnenabstimmungen; Grundsatzentscheid, Gemeindeordnung
+9bis. Verfahren zur Einführung des Einwohnerrats *
+§ 41d * Obligatorische Urnenabstimmungen; Grundsatzentscheid, Gemeindeordnung
 1
 Die Urnenabstimmung über den Grundsatzentscheid betreffend die Einführung des
 Einwohnerrats ist spätestens sechs Monate nach dem Beschluss der Gemeindeversammlung oder der Einreichung des schriftlichen Begehrens der Stimmberechtigten
@@ -784,7 +644,7 @@ Die Gemeindeordnung ist vom Gemeinderat innert sechs Monaten nach der Urnenabsti
 danach innert sechs Monaten den Stimmberechtigten an der Urne zu unterbreiten.
 
 10. Schlussbestimmungen
-§ 42 2) Berechnung der Fristen
+§ 42 * Berechnung der Fristen
 1
 Für die Berechnung der Fristen gelten sinngemäss die Vorschriften der Gesetzgebung über die Verwaltungsrechtspflege; die Rechtsstillstandsfristen kommen nicht
 zur Anwendung.
@@ -798,22 +658,12 @@ Nach Ablauf von 12 Monaten seit Inkrafttreten werden bei Referenden und Initiati
 Gesetzes entsprechen.
 1
 
-1)
-
-2)
-
-Eingefügt durch Verordnung vom 19. November 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 520).
-Fassung gemäss Ziff. 1. der Verordnung über die Anpassung der kantonalen Verordnungen
-an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 447).
-
-15
+13
 
 131.111
-§ 43a 1)
+§ 43a *
 1
-Die Verordnung über die Initiative und das Referendum in Gemeindeangelegenheiten vom 29. Juni 1981 2) wird wie folgt geändert:
+Die Verordnung über die Initiative und das Referendum in Gemeindeangelegenheiten vom 29. Juni 1981 1) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 44
 Inkrafttreten
@@ -831,10 +681,812 @@ SIEBER
 
 1)
 
-2)
+14
+
+AGS Bd. 10 S. 401 (SAR 131.711)
+
+131.111
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+12.11.1997
+12.11.1997
+12.11.1997
+12.11.1997
+12.11.1997
+12.11.1997
+12.11.1997
+12.11.1997
+12.11.1997
+12.11.1997
+12.11.1997
+12.11.1997
+12.11.1997
+12.11.1997
+12.11.1997
+17.05.2000
+17.05.2000
+17.05.2000
+17.05.2000
+17.05.2000
+17.05.2000
+17.05.2000
+17.05.2000
+17.05.2000
+17.05.2000
+17.05.2000
+17.05.2000
+17.05.2000
+17.05.2000
+17.05.2000
+17.05.2000
+15.09.2004
+10.08.2005
+10.08.2005
+10.08.2005
+13.09.2006
+21.05.2008
+19.11.2008
+19.11.2008
+19.11.2008
+19.11.2008
+19.11.2008
+19.11.2008
+19.11.2008
+19.11.2008
+19.11.2008
+19.11.2008
+19.11.2008
+19.11.2008
+19.11.2008
+19.11.2008
+24.06.2009
+24.06.2009
+24.06.2009
+24.06.2009
+24.06.2009
+24.06.2009
+24.06.2009
+28.09.2011
+28.09.2011
+28.09.2011
+28.09.2011
+
+Inkrafttreten
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.07.2000
+01.07.2000
+01.07.2000
+01.07.2000
+01.07.2000
+01.07.2000
+01.07.2000
+01.07.2000
+01.07.2000
+01.07.2000
+01.07.2000
+01.07.2000
+01.07.2000
+01.07.2000
+01.07.2000
+01.07.2000
+01.11.2004
+01.09.2005
+01.09.2005
+01.09.2005
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+
+Element
+§1
+§ 1a
+§ 21a
+§ 21b
+§ 22 Abs. 2
+§ 22 Abs. 4, lit. c)
+§ 24
+§ 25
+§ 25 Abs. 1
+§ 26
+§ 27 Abs. 1, lit. d)
+§ 28 Abs. 1
+§ 30
+§ 31
+§ 41
+§1
+§ 1 Abs. 3
+§2
+§ 13
+§ 18 Abs. 1
+Titel 5.
+§ 20a
+§ 21b Abs. 1
+§ 21c
+§ 21d
+§ 21e
+§ 33
+§ 35
+§ 39 Abs. 3, lit. g)
+§ 40
+§ 43a
+§ 20 Abs. 3
+§ 33 Abs. 2
+§ 33 Abs. 2, lit. b)
+§ 33 Abs. 3
+§ 23 Abs. 1
+§ 42
+§ 1 Abs. 1, lit. c)
+§ 1b
+§ 20a
+§ 20a Abs. 1
+§ 21
+§ 21 Abs. 2
+§ 24 Abs. 2
+§ 29
+§ 36
+§ 41a
+§ 41b
+§ 41c
+Titel 9bis.
+§ 41d
+§ 4 Abs. 2
+Titel 3bis.
+§ 14a
+§ 14b
+§ 14c
+§ 14d
+§ 14e
+§ 18 Abs. 2
+§ 20 Abs. 3
+§ 20a Abs. 3
+§ 21b Abs. 1
+
+Änderung
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+totalrevidiert
+Titel geändert
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+Titel geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+eingefügt
+geändert
+totalrevidiert
+totalrevidiert
+aufgehoben
+Titel geändert
+aufgehoben
+eingefügt
+totalrevidiert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+totalrevidiert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 2000 S. 91
+AGS 2000 S. 91
+AGS 2000 S. 91
+AGS 2000 S. 91
+AGS 2000 S. 91
+AGS 2000 S. 91
+AGS 2000 S. 91
+AGS 2000 S. 91
+AGS 2000 S. 91
+AGS 2000 S. 91
+AGS 2000 S. 91
+AGS 2000 S. 91
+AGS 2000 S. 91
+AGS 2000 S. 91
+AGS 2000 S. 91
+AGS 2000 S. 91
+AGS 2004 S. 119
+AGS 2005 S. 349
+AGS 2005 S. 349
+AGS 2005 S. 349
+AGS 2006 S. 178
+AGS 2008 S. 447
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 2009 S. 316
+AGS 2009 S. 316
+AGS 2009 S. 316
+AGS 2009 S. 316
+AGS 2009 S. 316
+AGS 2009 S. 316
+AGS 2009 S. 316
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2011/6-14
+
+15
+
+131.111
+Beschluss
+28.09.2011
+28.09.2011
+28.09.2011
+28.09.2011
+28.09.2011
+28.09.2011
+28.09.2011
+28.09.2011
+28.09.2011
+28.09.2011
+28.09.2011
+28.09.2011
+30.05.2012
 
 16
 
-Eingefügt durch Verordnung vom 17. Mai 2000, in Kraft seit 1. Juli 2000 (AGS 2000
-S. 91).
-AGS Bd. 10 S. 401 (SAR 131.711)
+Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2013
+
+Element
+§ 22 Abs. 2
+§ 32 Abs. 1
+§ 33 Abs. 1
+§ 33 Abs. 2
+§ 33 Abs. 2, lit. a)
+§ 33 Abs. 2, lit. b)
+§ 33 Abs. 3
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 34 Abs. 3
+§ 34 Abs. 4
+§ 37 Abs. 1
+§ 1 Abs. 1, lit. a)
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2012/6-7
+
+131.111
+
+Änderungstabelle - Nach Paragraph
+Element
+§1
+§1
+§ 1 Abs. 1, lit. a)
+§ 1 Abs. 1, lit. c)
+§ 1 Abs. 3
+§ 1a
+§ 1b
+§2
+§ 4 Abs. 2
+§ 13
+Titel 3bis.
+§ 14a
+§ 14b
+§ 14c
+§ 14d
+§ 14e
+§ 18 Abs. 1
+§ 18 Abs. 2
+Titel 5.
+§ 20 Abs. 3
+§ 20 Abs. 3
+§ 20a
+§ 20a
+§ 20a Abs. 1
+§ 20a Abs. 3
+§ 21
+§ 21 Abs. 2
+§ 21a
+§ 21b
+§ 21b Abs. 1
+§ 21b Abs. 1
+§ 21c
+§ 21d
+§ 21e
+§ 22 Abs. 2
+§ 22 Abs. 2
+§ 22 Abs. 4, lit. c)
+§ 23 Abs. 1
+§ 24
+§ 24 Abs. 2
+§ 25
+§ 25 Abs. 1
+§ 26
+§ 27 Abs. 1, lit. d)
+§ 28 Abs. 1
+§ 29
+§ 30
+§ 31
+§ 32 Abs. 1
+§ 33
+§ 33 Abs. 1
+§ 33 Abs. 2
+§ 33 Abs. 2
+§ 33 Abs. 2, lit. a)
+§ 33 Abs. 2, lit. b)
+§ 33 Abs. 2, lit. b)
+§ 33 Abs. 3
+§ 33 Abs. 3
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 34 Abs. 3
+§ 34 Abs. 4
+
+Beschluss
+12.11.1997
+17.05.2000
+30.05.2012
+19.11.2008
+17.05.2000
+12.11.1997
+19.11.2008
+17.05.2000
+24.06.2009
+17.05.2000
+24.06.2009
+24.06.2009
+24.06.2009
+24.06.2009
+24.06.2009
+24.06.2009
+17.05.2000
+28.09.2011
+17.05.2000
+15.09.2004
+28.09.2011
+17.05.2000
+19.11.2008
+19.11.2008
+28.09.2011
+19.11.2008
+19.11.2008
+12.11.1997
+12.11.1997
+17.05.2000
+28.09.2011
+17.05.2000
+17.05.2000
+17.05.2000
+12.11.1997
+28.09.2011
+12.11.1997
+13.09.2006
+12.11.1997
+19.11.2008
+12.11.1997
+12.11.1997
+12.11.1997
+12.11.1997
+12.11.1997
+19.11.2008
+12.11.1997
+12.11.1997
+28.09.2011
+17.05.2000
+28.09.2011
+10.08.2005
+28.09.2011
+28.09.2011
+10.08.2005
+28.09.2011
+10.08.2005
+28.09.2011
+28.09.2011
+28.09.2011
+28.09.2011
+28.09.2011
+
+Inkrafttreten
+01.01.1998
+01.07.2000
+01.01.2013
+01.01.2009
+01.07.2000
+01.01.1998
+01.01.2009
+01.07.2000
+01.01.2010
+01.07.2000
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.07.2000
+01.01.2012
+01.07.2000
+01.11.2004
+01.01.2012
+01.07.2000
+01.01.2009
+01.01.2009
+01.01.2012
+01.01.2009
+01.01.2009
+01.01.1998
+01.01.1998
+01.07.2000
+01.01.2012
+01.07.2000
+01.07.2000
+01.07.2000
+01.01.1998
+01.01.2012
+01.01.1998
+01.01.2007
+01.01.1998
+01.01.2009
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.2009
+01.01.1998
+01.01.1998
+01.01.2012
+01.07.2000
+01.01.2012
+01.09.2005
+01.01.2012
+01.01.2012
+01.09.2005
+01.01.2012
+01.09.2005
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+
+Änderung
+totalrevidiert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+Titel geändert
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+
+AGS Fundstelle
+AGS 1997 S. 378
+AGS 2000 S. 91
+AGS 2012/6-7
+AGS 2008 S. 520
+AGS 2000 S. 91
+AGS 1997 S. 378
+AGS 2008 S. 520
+AGS 2000 S. 91
+AGS 2009 S. 316
+AGS 2000 S. 91
+AGS 2009 S. 316
+AGS 2009 S. 316
+AGS 2009 S. 316
+AGS 2009 S. 316
+AGS 2009 S. 316
+AGS 2009 S. 316
+AGS 2000 S. 91
+AGS 2011/6-14
+AGS 2000 S. 91
+AGS 2004 S. 119
+AGS 2011/6-14
+AGS 2000 S. 91
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 2011/6-14
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 2000 S. 91
+AGS 2011/6-14
+AGS 2000 S. 91
+AGS 2000 S. 91
+AGS 2000 S. 91
+AGS 1997 S. 378
+AGS 2011/6-14
+AGS 1997 S. 378
+AGS 2006 S. 178
+AGS 1997 S. 378
+AGS 2008 S. 520
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 2008 S. 520
+AGS 1997 S. 378
+AGS 1997 S. 378
+AGS 2011/6-14
+AGS 2000 S. 91
+AGS 2011/6-14
+AGS 2005 S. 349
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2005 S. 349
+AGS 2011/6-14
+AGS 2005 S. 349
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2011/6-14
+
+17
+
+131.111
+Element
+§ 35
+§ 36
+§ 37 Abs. 1
+§ 39 Abs. 3, lit. g)
+§ 40
+§ 41
+§ 41a
+§ 41b
+§ 41c
+Titel 9bis.
+§ 41d
+§ 42
+§ 43a
+
+18
+
+Beschluss
+17.05.2000
+19.11.2008
+28.09.2011
+17.05.2000
+17.05.2000
+12.11.1997
+19.11.2008
+19.11.2008
+19.11.2008
+19.11.2008
+19.11.2008
+21.05.2008
+17.05.2000
+
+Inkrafttreten
+01.07.2000
+01.01.2009
+01.01.2012
+01.07.2000
+01.07.2000
+01.01.1998
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.07.2000
+
+Änderung
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+eingefügt
+
+AGS Fundstelle
+AGS 2000 S. 91
+AGS 2008 S. 520
+AGS 2011/6-14
+AGS 2000 S. 91
+AGS 2000 S. 91
+AGS 1997 S. 378
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 2008 S. 520
+AGS 2008 S. 447
+AGS 2000 S. 91
