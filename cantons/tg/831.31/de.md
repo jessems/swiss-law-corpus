@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "831.31"
 title: "Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.31/versions/231/show_as_json"
+version: "2013-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.31/versions/531/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18482"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 
-vom 11.12.2007 (Stand 01.01.2011)
+vom 11.12.2007 (Stand 01.01.2013)
 
 # 1. Allgemeine Bestimmungen
 
@@ -43,7 +43,11 @@ vom 11.12.2007 (Stand 01.01.2011)
 
 - 1. für einen Notfalltransport in der Schweiz;
 - 2. für eine notwendige Verlegung;
-- 3. für den Transport zum nächstgelegenen medizinischen Behandlungsort oder zu Tagesstrukturen. Es werden nur die Kosten vergütet, die dem günstigsten Tarif der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen, sofern die versicherte Person wegen ihrer Behinderung nicht auf die Benützung eines anderen Transportmittels angewiesen ist.
+- 3. \* für den Transport zum nächstgelegenen medizinischen Behandlungsort oder zu Tagesstrukturen.
+
+<sup>2</sup> Für den Transport zum nächstgelegenen medizinischen Behandlungsort oder zu Tagesstrukturen werden nur die Kosten vergütet, die dem günstigsten Tarif der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen, sofern die versicherte Person wegen ihrer Behinderung nicht auf die Benützung eines anderen Transportmittels angewiesen ist. \*
+
+<sup>3</sup> Für Personenwagen werden pauschal höchstens 70 Rp./km vergütet. Erfolgen Abgabe und Amortisation durch die IV, beträgt der Ansatz höchstens 25 Rp./km. Ist ein Rollstuhltaxi nötig, werden neben den Ansätzen für Personenwagen zusätzlich pauschal 10 Franken pro Tag für das Ein- und Ausladen eines Rollstuhls vergütet. \*
 
 ###### § 5 Vergütung nach dem Tod
 
@@ -59,21 +63,23 @@ vom 11.12.2007 (Stand 01.01.2011)
 
 ###### § 6 Heim, Spital
 
-<sup>1</sup> Bei Aufenthalt in einer inner- oder ausserkantonalen Institution werden höchstens folgende Tagestaxen vergütet:
+<sup>1</sup> Bei Aufenthalt in einer inner- oder ausserkantonalen Institution werden höchstens folgende Tagestaxen für Hotellerie und Betreuung vergütet: \*
 
 - 1. \* Kinderheim oder heimähnliche Institution wie Pflegefamilie, die eine professionelle Betreuung von Kindern garantiert:
 - 2. \* andere Pflegefamilie:
-- 3. \* Alters- und Pflegeheim ohne BESA- oder RAI/RUG-Einstufung:
+- 3. \* Alters- und Pflegeheim ohne Pflegeeinstufung:
 - 4. \* von der Politischen Gemeinde bewilligtes Betreuungs- und Pflegeangebot:
 - 5. \* Wohnheim für Invalide (Menschen mit Behinderung), exklusive Hilflosenentschädigung:
-- 6. \* Heim oder Spital bei Pflegebedürftigkeit nach
-  -  BESA- oder RAI/RUG-Stufe 1:
-  -  BESA-Stufe 2 oder RAI/RUG-Stufe 2-3:
-  -  BESA-Stufe 3 oder RAI/RUG-Stufe 4-5:
-  -  BESA-Stufe 4 oder RAI/RUG-Stufe 6-12:
+- 6. \* Heim oder Spital bei Pflegebedürftigkeit nach Artikel 7a Absatz 3 Buchstaben a bis l Krankenpflege-Leistungsverordnung (KLV), die den Pflegestufen 1 bis 12 entsprechen:
+  -  Pflegestufen 1-2:
+  -  Pflegestufen 3-4:
+  -  Pflegestufen 5-6:
+  -  Pflegestufen 7-12:
 - 7. \* Frauen-/Männerhaus
   -  volljährige Person:
   -  zusätzlich pro minderjähriges Kind:
+
+<sup>2</sup> Bestandteil der maximalen Tagestaxe gemäss Absatz 1 Ziffer 6 bilden die Leistungen der Hotellerie und Betreuung sowie der Eigenanteil der versicherten Person an die Pflege. Beiträge der Versicherer aus der obligatorischen Krankenpflegeversicherung an die Pflegeleistungen werden bei den Ergänzungsleistungen einnahmeseitig nicht angerechnet. \*
 
 ###### § 7 Kuraufenthalte
 
@@ -93,11 +99,17 @@ vom 11.12.2007 (Stand 01.01.2011)
 
 <sup>1</sup> Kosten von nach Artikel 51 KVV[^4] anerkannten Spitexorganisationen für die Behandlungs- und Grundpflege werden zum Tarif vergütet, welcher zwischen den Versicherern und den Leistungserbringern vereinbart wurde.
 
+###### § 9a \* Eigenanteil an ambulante Pflegeleistungen
+
+<sup>1</sup> An die Kosten der ambulanten Pflegeleistungen werden maximal 10 % des Beitrags des Krankenversicherers vergütet, höchstens aber die nach Abzug des Beitrags des Krankenversicherers verbleibenden Kosten.
+
 ###### § 10 Direkt angestelltes Personal
 
 <sup>1</sup> Kosten für direkt angestelltes Pflegepersonal werden zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder schwere Hilflosigkeit nur für den Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitexorganisation erbracht werden kann.
 
-<sup>2</sup> Das Gesundheitsamt legt die Pflege und Betreuung, die im konkreten Fall nicht von einer anerkannten Spitexorganisation erbracht werden kann, sowie das Anforderungsprofil und den maximalen Stundenansatz der anzustellenden Person fest. Wird das Gesundheitsamt nicht beigezogen oder werden dessen Vorgaben nicht eingehalten, so werden die Kosten nicht vergütet.
+<sup>2</sup> Das Gesundheitsamt legt die Pflege und Betreuung, die im konkreten Fall nicht von einer anerkannten Spitexorganisation erbracht werden kann, sowie das Anforderungsprofil und den maximalen Stundenansatz (einschliesslich der Sozialversicherungsabgaben) der anzustellenden Person fest. Wird das Gesundheitsamt nicht beigezogen oder werden dessen Vorgaben nicht eingehalten, so werden die Kosten nicht vergütet. \*
+
+<sup>3</sup> Bezügerinnen und Bezüger einer Hilflosenentschädigung der IV haben vorgängig den Anspruch auf einen Assistenzbeitrag bei der IV zu prüfen. Dem Gesuch um Kostenübernahme durch die Ergänzungsleistung ist die Verfügung der IV-Stelle über die Ablehnung des Assistenzbeitrages beizulegen. \*
 
 ###### § 11 Familienangehörige
 
@@ -204,26 +216,39 @@ ABl. 50/2007
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | ABl. 50/2007 |
-| § 5a | 14.12.2010 | 01.01.2011 | eingefügt | ABl. 50/2010 |
-| § 6 Abs. 1, 1. | 14.12.2010 | 01.01.2011 | geändert | ABl. 50/2010 |
-| § 6 Abs. 1, 2. | 14.12.2010 | 01.01.2011 | geändert | ABl. 50/2010 |
-| § 6 Abs. 1, 3. | 14.12.2010 | 01.01.2011 | geändert | ABl. 50/2010 |
-| § 6 Abs. 1, 4. | 14.12.2010 | 01.01.2011 | geändert | ABl. 50/2010 |
-| § 6 Abs. 1, 5. | 14.12.2010 | 01.01.2011 | geändert | ABl. 50/2010 |
-| § 6 Abs. 1, 6. | 14.12.2010 | 01.01.2011 | eingefügt | ABl. 50/2010 |
-| § 6 Abs. 1, 6., 6.1. | 14.12.2010 | 01.01.2011 | eingefügt | ABl. 50/2010 |
-| § 6 Abs. 1, 6., 6.2. | 14.12.2010 | 01.01.2011 | eingefügt | ABl. 50/2010 |
-| § 6 Abs. 1, 6., 6.3. | 14.12.2010 | 01.01.2011 | eingefügt | ABl. 50/2010 |
-| § 6 Abs. 1, 6., 6.4. | 14.12.2010 | 01.01.2011 | eingefügt | ABl. 50/2010 |
-| § 6 Abs. 1, 7. | 14.12.2010 | 01.01.2011 | eingefügt | ABl. 50/2010 |
-| § 6 Abs. 1, 7., 7.1. | 14.12.2010 | 01.01.2011 | eingefügt | ABl. 50/2010 |
-| § 6 Abs. 1, 7., 7.2. | 14.12.2010 | 01.01.2011 | eingefügt | ABl. 50/2010 |
-| § 7 Abs. 3 | 14.12.2010 | 01.01.2011 | geändert | ABl. 50/2010 |
-| § 11 Abs. 3 | 14.12.2010 | 01.01.2011 | eingefügt | ABl. 50/2010 |
-| § 11 Abs. 4 | 14.12.2010 | 01.01.2011 | eingefügt | ABl. 50/2010 |
-| § 13 Abs. 1 | 14.12.2010 | 01.01.2011 | geändert | ABl. 50/2010 |
-| § 13 Abs. 2 | 14.12.2010 | 01.01.2011 | geändert | ABl. 50/2010 |
-| § 14 Abs. 2 | 14.12.2010 | 01.01.2011 | geändert | ABl. 50/2010 |
+| § 4 Abs. 1, 3. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 4 Abs. 2 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
+| § 4 Abs. 3 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
+| § 5a | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 6 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 6 Abs. 1, 1. | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 6 Abs. 1, 2. | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 6 Abs. 1, 3. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 6 Abs. 1, 4. | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 6 Abs. 1, 5. | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 6 Abs. 1, 6. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
+| § 6 Abs. 1, 6. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 6 Abs. 1, 6., 6.1. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
+| § 6 Abs. 1, 6., 6.1. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 6 Abs. 1, 6., 6.2. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
+| § 6 Abs. 1, 6., 6.2. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 6 Abs. 1, 6., 6.3. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
+| § 6 Abs. 1, 6., 6.3. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 6 Abs. 1, 6., 6.4. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
+| § 6 Abs. 1, 6., 6.4. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 6 Abs. 1, 7. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
+| § 6 Abs. 1, 7., 7.1. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
+| § 6 Abs. 1, 7., 7.2. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
+| § 6 Abs. 2 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
+| § 7 Abs. 3 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 9a | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
+| § 10 Abs. 2 | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 10 Abs. 3 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
+| § 11 Abs. 3 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 11 Abs. 4 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 13 Abs. 1 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 13 Abs. 2 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 14 Abs. 2 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
 
 [^1]: SR 832.102
 [^2]: SR 832.10
