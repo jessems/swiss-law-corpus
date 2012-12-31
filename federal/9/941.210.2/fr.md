@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/664"
 title: "Ordonnance du DFJP du 5 octobre 2010 sur les instruments de mesure utilisés pour déterminer la teneur en alcool et la quantité d'alcool (Ordonnance sur la détermination d'alcool, OdA)"
 short: "OdA"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/664/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-664-20110101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/664/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-664-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ Ordonnance du DFJP
 sur les instruments de mesure utilisés pour déterminer
 la teneur en alcool et la quantité d’alcool
 (Ordonnance sur la détermination d’alcool, OdA)
-du 5 octobre 2010 (Etat le 1er janvier 2011)
+du 5 octobre 2010 (Etat le 1er janvier 2013)
 
 Le Département fédéral de justice et police (DFJP),
-vu l’art. 9, al. 2, de la loi fédérale du 9 juin 1977 sur la métrologie1,
 vu les art. 5, al. 2, 8, al. 2, 11, al. 2, 16, al. 2, 24, al. 3, et 33 de l’ordonnance
-du 15 février 2006 sur les instruments de mesure
-(ordonnance sur les instruments de mesure)2,
+du 15 février 2006 sur les instruments de mesure (ordonnance sur les instruments
+de mesure)1,2
 arrête:
 
 Section 1
@@ -71,15 +70,16 @@ mélange;
 
 RO 2010 4595
 1
-RS 941.20
-2
 RS 941.210
+2
+Nouvelle teneur selon le ch. I 3 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
+en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
 
 1
 
 941.210.2
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 c.
 
@@ -134,19 +134,23 @@ teneur en alcool à la température de référence.
 2 Sont applicables pour la conversion les tables alcoométriques internationales selon
 
 la Norme OIML R 22, édition 19753.
-3 L’Office fédéral de métrologie (METAS) publie les tables alcoométriques sous
+3 L’Institut fédéral de métrologie (METAS)4 publie les tables alcoométriques sous
 
 forme électronique.
 
 3
 
+4
+
 2
 
 Recommandation Internationale OIML R 22, Tables alcoométriques internationales,
 Edition 1975. La version française ou anglaise des normes mentionnées peut être obtenue
-contre paiement auprès de l’Office fédéral de métrologie 3003 Berne, consultée gratuitement ou téléchargée depuis l’adresse suivante: http://www.oiml.org/publications/.
+contre paiement auprès de l’Institut fédéral de métrologie 3003 Berne, consultée gratuitement ou téléchargée depuis l’adresse suivante: www.oiml.org/publications.
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
-Ordonnance sur la détermination d'alcool
+Ordonnance sur la détermination d’alcool
 
 Art. 7
 
@@ -163,7 +167,7 @@ la quantité d’alcool.
 3 Pour déterminer la masse totale et le volume total, il convient d’utiliser des instruments de mesure soumis à l’ordonnance sur les instruments de mesure.
 4 Les distilleries agricoles au sens de l’art. 3, al. 1, let. c, de l’ordonnance du 12 mai
 
-1999 sur l’alcool (OLalc)4 peuvent également utiliser des instruments de mesure non
+1999 sur l’alcool (OLalc)5 peuvent également utiliser des instruments de mesure non
 soumis à l’ordonnance sur les instruments de mesure pour déterminer la masse totale
 ou le volume total.
 
@@ -201,7 +205,7 @@ Les instruments de mesure électroniques doivent répondre aux exigences essenti
 fixées à l’annexe 1 de l’ordonnance sur les instruments de mesure et à l’annexe 2 de
 la présente ordonnance.
 
-4
+5
 
 RS 680.11
 
@@ -210,7 +214,7 @@ RS 680.11
 941.210.2
 Art. 11
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Procédures de mise sur le marché
 
@@ -258,7 +262,7 @@ Art. 14
 
 Modification du droit en vigueur
 
-…5
+…6
 Art. 15
 
 Dispositions transitoires
@@ -271,13 +275,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2011.
 
-5
+6
 
 4
 
-La modification peut être consultée au RO 2010 4595.
+La mod. peut être consultée au RO 2010 4595.
 
-Ordonnance sur la détermination d'alcool
+Ordonnance sur la détermination d’alcool
 
 941.210.2
 Annexe 1
@@ -288,7 +292,7 @@ non électroniques
 1
 
 Classes d’exactitude I à III
-Sont applicables les exigences de la Norme OIML R 44, édition 19856.
+Sont applicables les exigences de la Norme OIML R 44, édition 19857.
 
 2
 
@@ -321,7 +325,7 @@ Champ d’application
 
 Classe d’exactitude
 
-OLalc7
+OLalc8
 
 Classe II
 
@@ -333,7 +337,7 @@ d’alcool pur par an (art. 13 OLalc)
 Classe IV
 
 Ordonnance du DFI du 23 novembre 2005
-sur les boissons alcooliques8
+sur les boissons alcooliques9
 
 Classe IV
 
@@ -341,15 +345,15 @@ Classe IV
 
 La méthode de mesure applicable est fixée dans le Manuel suisse des denrées alimentaires (MSDA).
 
-6
-
 7
+
 8
+9
 
 Recommandation Internationale OIML R 44, Alcoomètres et aéromètres pour alcool et
 thermomètres utilisés en alcoométrie, Edition 1985. Le texte français ou anglais de la
-Norme peut être commandé auprès de l’Office fédéral de métrologie, 3003 Berne,
-consulté gratuitement ou téléchargé sur l’adresse http://www.oiml.org/publications.
+Norme peut être commandé auprès de l’Institut fédéral de métrologie, 3003 Berne,
+consulté gratuitement ou téléchargé sur l’adresse www.oiml.org/publications.
 RS 680.11
 RS 817.022.110
 
@@ -357,7 +361,7 @@ RS 817.022.110
 
 941.210.2
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Annexe 2
 (art. 10)
@@ -367,7 +371,7 @@ de mesure électroniques
 1
 
 Normes
-Sont applicables aux instruments de mesure électroniques les normes internationales suivantes9:
+Sont applicables aux instruments de mesure électroniques les normes internationales suivantes10:
 – EN ISO 15212-1: 1999, densimètres à oscillations, Partie 1: Instruments de laboratoire;
 – EN ISO 15121-2: 2002, densimètres à oscillations, Partie 2: Instruments industriels pour liquides homogènes.
 
@@ -384,15 +388,15 @@ Les instruments de mesure électroniques peuvent être utilisés dans les
 champs d’application pour lesquels sont autorisés les instruments de mesure
 non-électroniques de la classe d’exactitude IV (annexe 1, ch. 3).
 
-9
+10
 
 6
 
 Les normes mentionnées peuvent être obtenues auprès de l’Association suisse
 de normalisation (SNV), 8400 Winterthur, ou consultées gratuitement auprès
-de l’Office fédéral de métrologie, 3003 Berne.
+de l’Institut fédéral de métrologie, 3003 Berne.
 
-Ordonnance sur la détermination d'alcool
+Ordonnance sur la détermination d’alcool
 
 941.210.2
 Annexe 3
@@ -445,9 +449,9 @@ L’écart maximum autorisé est de 0,1 % vol ou 0,1 % mass.
 
 941.210.2
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Annexe 4
+Annexe 411
 (art. 13)
 
 Marque de conformité et indications supplémentaires nécessaires
@@ -468,12 +472,14 @@ taille d’au moins 5 mm:
 CH
 2. le ou les numéros d’identification du ou des organismes d’évaluation
 de la conformité qui ont effectué le contrôle;
-b. de la marque métrologique suivante: vignette verte carrée, d’au moins
-12,5 mm de côté, portant la lettre M en caractères majuscules
-d’imprimerie noirs;
+b. de la marque métrologique suivante: la marque est constituée par la lettre
+«M» et les deux derniers chiffres de l’année de son apposition, entourés
+d’un rectangle; la hauteur du rectangle est égale à la taille de la marque
+de conformité; la marque métrologique suit immédiatement la marque de
+conformité;
 c. des inscriptions suivantes:
 1. nom du fabricant,
-2. le cas échéant, le numéro de l’attestation de conformité,
+2. le numéro du certificat d’examen de type,
 3. le cas échéant, les limites particulières de température sous la forme:
 «… °C / … °C».
 1.2
@@ -484,7 +490,18 @@ tels qu’il soit impossible de les enlever sans les endommager et doivent être
 visibles lorsque l’instrument de mesure se trouve en position de fonctionnement normal. La marque et les inscriptions indiquées doivent être apposées
 ensemble sur l’instrument de manière distincte.
 
+11
+
+8
+
+Mise à jour selon le ch. I 3 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales en
+métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
+
+Ordonnance sur la détermination d’alcool
+
 1.3
+
+941.210.2
 
 Utilisation d’une plaque de données
 Si l’on utilise une plaque de données, cette plaque doit pouvoir être scellée, à
@@ -492,4 +509,10 @@ moins qu’il soit impossible de la retirer sans la détruire. Si la plaque de
 données doit être scellée, on doit pouvoir lui appliquer une marque de
 contrôle.
 
-8
+9
+
+941.210.2
+
+10
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles

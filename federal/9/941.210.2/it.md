@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/664"
 title: "Ordinanza del DFGP del 5 ottobre 2010 sugli strumenti di misurazione utilizzati per determinare il tenore alcolico e la quantità di alcol (Ordinanza sulla determinazione del tenore alcolico, OTAl)"
 short: "OTAl"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/664/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-664-20110101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/664/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-664-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,12 @@ Ordinanza del DFGP
 sugli strumenti di misurazione utilizzati per determinare
 il tenore alcolico e la quantità di alcol
 (Ordinanza sulla determinazione del tenore alcolico, OTAl)
-del 5 ottobre 2010 (Stato 1° gennaio 2011)
+del 5 ottobre 2010 (Stato 1° gennaio 2013)
 
 Il Dipartimento federale di giustizia e polizia (DFGP) ,
-visto l’articolo 9 capoverso 2 della legge federale del 9 giugno 19771
-sulla metrologia;
 visti gli articoli 5 capoverso 2, 8 capoverso 2, 11 capoverso 2, 16 capoverso 2,
-24 capoverso 3 e 33 dell’ordinanza del 15 febbraio 20062 sugli strumenti
-di misurazione (Ordinanza sugli strumenti di misurazione),
+24 capoverso 3 e 33 dell’ordinanza del 15 febbraio 20061 sugli strumenti
+di misurazione (ordinanza sugli strumenti di misurazione),2
 ordina:
 
 Capitolo 1: Condizioni generali
@@ -68,15 +66,16 @@ di alcol puro e la massa totale della miscela idroalcolica;
 
 RU 2010 4595
 1
-RS 941.20
-2
 RS 941.210
+2
+Nuovo testo giusta il n. I 3 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
 
 1
 
 941.210.2
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 c.
 
@@ -129,17 +128,21 @@ alle condizioni di riferimento.
 2 Per la conversione vanno applicate le tavole alcolometriche internazionali della
 
 Raccomandazione R 22 (edizione 1975) dell’OIML3.
-3 L’Ufficio federale di metrologia (METAS) pubblica le tavole alcolometriche in
+3 L’Istituto federale di metrologia4 (METAS) pubblica le tavole alcolometriche in
 forma elettronica.
 
 3
+
+4
 
 2
 
 Recommandation Internationale OIML R 22, Tables alcoométriques internationales,
 Edition 1975. Il testo francese o inglese della norma può essere ottenuto presso l’Ufficio
 federale di metrologia 3003 Berna, contro pagamento, consultato gratuitamente o
-scaricato sull’indirizzo internet http://www.oiml.org/publications/
+scaricato sull’indirizzo internet www.oiml.org/publications/
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 Ordinanza sulla determinazione del tenore alcolico
 
@@ -160,7 +163,7 @@ quantità di alcol.
 menti di misurazione sottoposti all’ordinanza sugli strumenti di misurazione.
 4 Le distillerie agricole secondo l’articolo 3 capoverso 1 lettera c dell’ordinanza del
 
-12 maggio 19994 sull’alcool (OLalc) possono anche utilizzare strumenti di misurazione per determinare la massa totale o il volume totale che non sono sottoposti
+12 maggio 19995 sull’alcool (OLalc) possono anche utilizzare strumenti di misurazione per determinare la massa totale o il volume totale che non sono sottoposti
 all’ordinanza sugli strumenti di misurazione.
 
 Capitolo 3: Strumenti di misurazione non elettronici
@@ -191,7 +194,7 @@ Requisiti essenziali
 Gli strumenti di misurazione elettronici devono soddisfare i requisiti essenziali di cui
 all’allegato 1 dell’ordinanza sugli strumenti di misurazione e all’allegato 2 della presente ordinanza.
 
-4
+5
 
 RS 680.11
 
@@ -200,7 +203,7 @@ RS 680.11
 941.210.2
 Art. 11
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Procedure per l’immissione sul mercato
 
@@ -244,7 +247,6 @@ Art. 14
 
 Modifica del diritto vigente
 
-L’allegato 2 dell’ordinanza del DFGP del 19 marzo 20065 sugli impianti di misurazione di liquidi diversi dall’acqua è modificato come segue:
 ...6
 Art. 15
 
@@ -253,31 +255,21 @@ Disposizioni transitorie
 Se soddisfano i requisiti della presente ordinanza, gli strumenti di misurazione
 immessi sul mercato conformemente al diritto previgente possono essere utilizzati
 anche senza la marcatura di cui all’articolo 13.
-
-5
-6
-
-4
-
-RS 941.212
-La modifica può essere consultata alla RU 2010 4595.
-
-Ordinanza sulla determinazione del tenore alcolico
-
 Art. 16
-
-941.210.2
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2011.
 
-5
+6
+
+4
+
+La modifica può essere consultata alla RU 2010 4595.
+
+Ordinanza sulla determinazione del tenore alcolico
 
 941.210.2
-
-Commercio
-
 Allegato 1
 (art. 8)
 
@@ -344,19 +336,20 @@ derrate alimentari (MSDA).
 8
 9
 
-6
-
 Recommandation Internationale OIML R 44, Alcoomètres et aéromètres pour alcool
 et thermomètres utilisés en alcoométrie, Edition 1985. Il testo francese o inglese della
-norma può essere ordinato contro pagamento presso l’Ufficio federale di metrologia,
+norma può essere ordinato contro pagamento presso l’Istituto federale di metrologia,
 3003 Berna, consultato gratuitamente oppure scaricato sul seguente indirizzo
-http://www.oiml.org/publications/
+www.oiml.org/publications/
 RS 680.11
 RS 817.022.110
 
-Ordinanza sulla determinazione del tenore alcolico
+5
 
 941.210.2
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
 Allegato 2
 (art. 10)
 
@@ -386,16 +379,15 @@ di accuratezza IV possono essere utilizzati (all. 1 n. 3).
 
 10
 
+6
+
 Le norme possono essere ottenute presso l’Associazione svizzera di normalizzazione
-(SNV), 8400 Winterthur, o consultate gratuitamente presso l’Ufficio federale di
+(SNV), 8400 Winterthur, o consultate gratuitamente presso l’Istituto federale di
 metrologia, 3003 Berna.
 
-7
+Ordinanza sulla determinazione del tenore alcolico
 
 941.210.2
-
-Commercio
-
 Allegato 3
 (art. 12)
 
@@ -436,14 +428,15 @@ strumento di misurazione elettronico.
 
 2.3
 
-8
-
 Lo scarto massimo ammesso è dello 0,1 % vol o dello 0,1 % mass.
 
-Ordinanza sulla determinazione del tenore alcolico
+7
 
 941.210.2
-Allegato 4
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+Allegato 411
 (art. 13)
 
 Marchi di conformità e necessarie indicazioni supplementari
@@ -462,11 +455,13 @@ essere inferiore a 5 mm:
 
 CH
 2. numeri d’identificazione degli organismi di valutazione della conformità che hanno eseguito le operazioni di verifica;
-b. di un contrassegno quadrato di almeno 12,5 mm di lato, verde, recante la
-lettera M in carattere di stampa maiuscolo, nero (marchio metrologico);
+b. della seguente marcatura metrologica: lettera «M» e ultime due cifre
+dell’anno di apposizione della marcatura, iscritti in un rettangolo dove
+l’altezza del rettangolo corrisponde all’altezza della marcatura di conformità; la marcatura metrologica è posta immediatamente dopo la
+marcatura di conformità;
 c. delle seguenti iscrizioni:
 1. nome del fabbricante,
-2. se del caso, numero dell’organismo di valutazione della conformità,
+2. il numero del certificato di esame del tipo,
 3. se del caso, valori limite particolari di temperatura nella forma
 «… °C / … °C».
 1.2
@@ -478,7 +473,18 @@ apposti sullo strumento in modo che sia impossibile rimuoverli senza danneggiare
 conformità e le iscrizioni devono essere apposti insieme sullo strumento ma
 in maniera distinta.
 
+11
+
+8
+
+Aggiornato dal n. I 3 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia di
+metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
+
+Ordinanza sulla determinazione del tenore alcolico
+
 1.3
+
+941.210.2
 
 Utilizzazione di una targhetta di supporto
 Se si utilizza una targhetta di supporto, questa deve poter essere assicurata
@@ -491,4 +497,4 @@ sigillo di garanzia.
 
 10
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
