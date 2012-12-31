@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.10"
 title: "Loi d'introduction de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/56627/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/56629/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10693"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi d'introduction
 de la loi fédérale sur l'assurance-maladie (LILAMal)
 
 Etat au
-er
-1 janvier 2012
+1er janvier 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941), et ses
@@ -82,9 +81,8 @@ soient affiliées auprès d'un assureur.
 2
 
 Il ne peut y avoir ni double affiliation, ni interruption de l'affiliation.
-o
 
-FO 1995 N 77
+FO 1995 No 77
 1)
 RS 832.10
 2)
@@ -170,14 +168,12 @@ RS 832.102
 Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 décembre 2011 (FO 2011
 er
 N° 50) avec effet au 1 janvier 2012
+Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
 er
 Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
 er
 Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-er
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-er
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
 
 821.10
 2
@@ -290,8 +286,8 @@ Les assurés dont la classification se modifie en sont informés par décision
 b) date d'effet de
 la classification
 
-Art. 17a13) 1En général, la classification annuelle prend effet au 1er janvier de
-l'année courante si elle est en faveur de l'assuré, sinon au 1er du mois suivant
+Art. 17a13) 1En général, la classification annuelle prend effet au 1 er janvier de
+l'année courante si elle est en faveur de l'assuré, sinon au 1 er du mois suivant
 la notification de la décision à l'assuré.
 2
 
@@ -357,8 +353,7 @@ Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
 Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
 15)
 Teneur selon L du 2 septembre 2003 (FO 2003 N° 69), L du 21 février 2006 (FO 2006 N° 18)
-er
-avec effet rétroactif au 1 janvier 2006 et L du 31 octobre 2006 (FO 2006 N° 85)
+avec effet rétroactif au 1er janvier 2006 et L du 31 octobre 2006 (FO 2006 N° 85)
 
 4
 
@@ -443,8 +438,7 @@ Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
 Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
 18)
 Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 21 février 2006 (FO 2006 N°
-er
-18) avec effet rétroactif au 1 janvier 2006
+18) avec effet rétroactif au 1er janvier 2006
 17)
 
 5
@@ -535,9 +529,7 @@ Art. 3025) L'office est l'autorité cantonale compétente au sens de l'article 6
 de la loi fédérale sur l'assurance-maladie, du 18 mars 1994, et de l'article
 19)
 
-er
-
-Introduit par L du 21 février 2006 (FO 2006 N° 18) avec effet rétroactif au 1 janvier 2006
+Introduit par L du 21 février 2006 (FO 2006 N° 18) avec effet rétroactif au 1 er janvier 2006
 er
 Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
 21)
@@ -545,8 +537,7 @@ Introduit par L du 2 septembre 2003 (FO 2003 N° 69) et modifié par L du 7 déc
 er
 (FO 2011 N° 50) avec effet au 1 janvier 2012
 22)
-er
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
 23)
 er
 Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
@@ -554,8 +545,7 @@ Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
 er
 Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
 25)
-er
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
 20)
 
 6
@@ -620,19 +610,15 @@ er
 
 Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
 Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 décembre 2011 (FO 2011
-er
-N° 50) avec effet au 1 janvier 2012
+N° 50) avec effet au 1er janvier 2012
 28)
 Teneur selon L du 2 décembre 2008 (FO 2008 N° 56)
 29)
 Teneur selon L du 2 septembre 2003 (FO 2003 N° 69), L du 7 novembre 2007 (FO 2007 N°
-er
-86) et L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+86) et L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
 30)
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86), L du 2 novembre 2010 (FO 2010 N°
-er
-er
-45) avec effet au 1 janvier 2011 et L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1
+45) avec effet au 1er janvier 2011 et L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er
 janvier 2012
 31)
 RS 830.1
@@ -729,8 +715,7 @@ Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
 36)
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
 37)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 
 8
 
@@ -765,10 +750,23 @@ Art. 46 La présente loi est soumise au référendum facultatif.
 Promulgation
 
 Art. 47 Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
-l'exécution de la présente loi, laquelle entre en vigueur le 1er janvier 1996.
+l'exécution de la présente loi, laquelle entre en vigueur le 1 er janvier 1996.
+Modification temporaire du 4 décembre 201242)
+1
+
+Pour l'année 2013, et en dérogation à l'article 15, alinéa 2, de la loi, les primes
+des personnes bénéficiaires de l'aide sociale matérielle sont subsidiées à
+hauteur de la catégorie ordinaire la plus élevée, le solde étant reporté pour
+moitié conformément à l'article 65 de la loi sur l'action sociale (LASoc)43), du 25
+juin 1996, l'autre moitié étant prise en charge par l'Etat.
+2
+
+Pour l'année 2014, les primes des personnes bénéficiaires de l'aide sociale
+matérielle sont subsidiées à hauteur de la catégorie ordinaire la plus élevée, le
+solde étant entièrement reporté conformément à l'article 65 LASoc.
 
 Loi promulguée par le Conseil d'Etat le 29 novembre 1995.
-L'entrée en vigueur est fixée avec effet au 1er janvier 1996.
+L'entrée en vigueur est fixée avec effet au 1 er janvier 1996.
 
 38)
 
@@ -778,6 +776,11 @@ RLN VII 318
 RLN XI 386
 41)
 RLN VII 835
+42)
+er
+Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 1 janvier 2013
+43)
+RSN 831.0
 39)
 
 9
