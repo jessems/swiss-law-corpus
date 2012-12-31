@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "495.200"
 title: "Kulturgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/5332/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/5334/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1425"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 495.200
 
 Kulturgesetz (KG)
-Vom 31. März 2009 (Stand 1. Januar 2010)
+Vom 31. März 2009 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 36 und 82 Abs. 1 lit. f der Kantonsverfassung,
@@ -52,11 +52,11 @@ Zusammenarbeit
 Der Kanton kann mit öffentlichen und privaten Kulturakteuren im Kanton, in der
 Schweiz und im Ausland zusammenarbeiten.
 2
-Er kann dazu Verträge abschliessen und privatrechtlichen Körperschaften
-beitreten. Der Regierungsrat ist im Rahmen der bewilligten Mittel und
-beschlossenen Ziele endgültig zuständig für die Vornahme solcher Rechtsgeschäfte.
+Er kann dazu Verträge abschliessen und privatrechtlichen Körperschaften beitreten. Der Regierungsrat ist im Rahmen der bewilligten Mittel und beschlossenen
+Ziele endgültig zuständig für die Vornahme solcher Rechtsgeschäfte.
 1
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2009 S. 288
 
 1
@@ -66,11 +66,9 @@ AGS 2009 S. 288
 Kommission für Kulturfragen
 1
 Der Regierungsrat wählt auf eine Amtsdauer von vier Jahren eine Kommission für
-Kulturfragen von sieben bis elf Mitgliedern einschliesslich Präsidentin oder
-Präsident.
+Kulturfragen von sieben bis elf Mitgliedern einschliesslich Präsidentin oder Präsident.
 2
-Die Kommission berät den Regierungsrat in wichtigen kulturellen und
-kulturpolitischen Fragen.
+Die Kommission berät den Regierungsrat in wichtigen kulturellen und kulturpolitischen Fragen.
 
 2. Kulturförderung
 2.1. Einleitung
@@ -140,8 +138,7 @@ Der Kanton zeichnet künstlerische Leistungen und kulturelle Verdienste aus.
 
 § 10
 Beiträge an Betriebskosten
-Der Kanton leistet Beiträge an die Betriebskosten von Kulturinstitutionen im
-Kanton, die mindestens von kantonaler Bedeutung sind.
+Der Kanton leistet Beiträge an die Betriebskosten von Kulturinstitutionen im Kanton, die mindestens von kantonaler Bedeutung sind.
 2
 Der Regierungsrat legt Kriterien zur Feststellung der kantonalen Bedeutung durch
 Verordnung fest.
@@ -150,11 +147,9 @@ Verordnung fest.
 § 11
 Kulturvermittlung und Zugang zu Kultur
 1
-Der Kanton kann Initiativen und Projekte im Bereich Kulturvermittlung
-unterstützen, insbesondere durch Koordination und Information.
+Der Kanton kann Initiativen und Projekte im Bereich Kulturvermittlung unterstützen, insbesondere durch Koordination und Information.
 2
-Er kann Massnahmen treffen, um der Bevölkerung den Zugang zu Kultur zu
-erleichtern.
+Er kann Massnahmen treffen, um der Bevölkerung den Zugang zu Kultur zu erleichtern.
 § 12
 Kulturelle Anlässe
 Der Kanton kann kulturelle Anlässe durchführen.
@@ -163,28 +158,19 @@ Der Kanton kann kulturelle Anlässe durchführen.
 
 § 13
 Formen der Unterstützung
-Die Unterstützung erfolgt in der Regel mittels Beiträgen. Diese werden
-insbesondere als nicht rückzahlbare Geldleistungen oder Defizitgarantien gewährt.
+Die Unterstützung erfolgt in der Regel mittels Beiträgen. Diese werden insbesondere als nicht rückzahlbare Geldleistungen oder Defizitgarantien gewährt.
 2
-Die Unterstützung kann auch durch Sachleistungen, Beratung oder andere
-Dienstleistungen und die Übernahme von Patronaten erfolgen.
+Die Unterstützung kann auch durch Sachleistungen, Beratung oder andere Dienstleistungen und die Übernahme von Patronaten erfolgen.
 1
 
 § 14
 Auflagen und Bedingungen; Leistungsvereinbarungen
-1
-Beiträge und andere Formen der Unterstützung können mit Auflagen und
-Bedingungen versehen werden.
+Beiträge und andere Formen der Unterstützung können mit Auflagen und Bedingungen versehen werden.
 2
-Sie
-können insbesondere
-von
-angemessenen
-Eigenleistungen der
-Gesuchstellenden, von Leistungen Dritter sowie vom Zustandekommen einer
-Leistungsvereinbarung mit dem Kanton abhängig gemacht werden.
+Sie können insbesondere von angemessenen Eigenleistungen der Gesuchstellenden, von Leistungen Dritter sowie vom Zustandekommen einer Leistungsvereinbarung mit dem Kanton abhängig gemacht werden.
 3
 Mehrjährige und jährlich wiederkehrende Beiträge werden mittels Leistungsvereinbarungen gewährt.
+1
 
 3
 
@@ -193,8 +179,7 @@ Mehrjährige und jährlich wiederkehrende Beiträge werden mittels Leistungsvere
 § 15
 Aargauer Kuratorium
 1
-Das Aargauer Kuratorium entscheidet als Fachgremium im Rahmen der
-bewilligten Mittel abschliessend über
+Das Aargauer Kuratorium entscheidet als Fachgremium im Rahmen der bewilligten Mittel abschliessend über
 a)
 Fördermassnahmen gemäss § 8 Abs. 1,
 b)
@@ -209,22 +194,19 @@ Der Grosse Rat wählt sechs Mitglieder des Kuratoriums. Der Regierungsrat wählt
 anschliessend die übrigen fünf Mitglieder und bestimmt die Präsidentin oder den
 Präsidenten. Die Wahl erfolgt auf eine Amtsdauer von vier Jahren.
 4
-Ein Mitglied kann dem Kuratorium während höchstens drei Amtsperioden
-angehören.
+Ein Mitglied kann dem Kuratorium während höchstens drei Amtsperioden angehören.
 5
 Das Kuratorium legt dem Regierungsrat jährlich Budget und Jahresbericht mit
 Jahresrechnung vor.
 6
-Das Kuratorium organisiert und konstituiert sich im Rahmen von Gesetz und
-Verordnung selbst.
+Das Kuratorium organisiert und konstituiert sich im Rahmen von Gesetz und Verordnung selbst.
 § 16
 Regierungsrat
-1
 Der Regierungsrat ist für sämtliche Fördermassnahmen zuständig, die nicht in die
 Zuständigkeit des Kuratoriums fallen.
 2
-Er kann seine Entscheidkompetenzen durch Verordnung an das zuständige
-Departement delegieren.
+Er kann seine Entscheidkompetenzen durch Verordnung an das zuständige Departement delegieren.
+1
 
 3. Kantonale Kulturinstitutionen und Sammlungen
 § 17
@@ -241,8 +223,7 @@ d)
 die archäologische Sammlung,
 e)
 das Staatsarchiv Aargau gemäss § 44 des Gesetzes über die Information der
-Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom
-24. Oktober 2006 1).
+Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006 1).
 2
 Mit Beschluss des Grossen Rats kann der Kanton weitere Sammlungen führen.
 
@@ -255,23 +236,22 @@ SAR 150.700
 495.200
 3
 
-Die kantonalen Kulturinstitutionen sind unselbständige öffentlich-rechtliche
-Anstalten. Sie sorgen im Rahmen der rechtlichen Bestimmungen für eine
-zweckmässige Organisation und erlassen ein Gebührenreglement für ihre Benutzung
-und Dienstleistungen. Dieses ist vom Regierungsrat zu genehmigen.
+Die kantonalen Kulturinstitutionen sind unselbständige öffentlich-rechtliche Anstalten. Sie sorgen im Rahmen der rechtlichen Bestimmungen für eine zweckmässige Organisation und erlassen ein Gebührenreglement für ihre Benutzung und Dienstleistungen. Dieses ist vom Regierungsrat zu genehmigen.
+
 § 18
 Aargauer Kunsthaus
-1
 Das Aargauer Kunsthaus
 a)
 unterhält eine Kunstsammlung mit Schwerpunkt Schweizer Kunst,
 b)
 erschliesst und erforscht die Sammlungsobjekte,
 c)
-vermittelt der Bevölkerung die Sammlung durch Ausstellungen,
-Veranstaltungen und Publikationen,
+vermittelt der Bevölkerung die Sammlung durch Ausstellungen, Veranstaltungen und Publikationen,
 d)
 kann weitere Aktivitäten wie Wechselausstellungen durchführen.
+
+1
+
 § 19
 Museum Aargau
 Das Museum Aargau
@@ -280,8 +260,7 @@ unterhält eine historische Sammlung,
 b)
 erschliesst und erforscht die Sammlungsobjekte,
 c)
-vermittelt der Bevölkerung die Sammlung durch Ausstellungen,
-Veranstaltungen und Publikationen,
+vermittelt der Bevölkerung die Sammlung durch Ausstellungen, Veranstaltungen und Publikationen,
 d)
 kann weitere Ausstellungen und Veranstaltungen insbesondere zur Geschichte
 des Aargaus durchführen und Publikationen veröffentlichen.
@@ -290,8 +269,7 @@ des Aargaus durchführen und Publikationen veröffentlichen.
 
 § 20
 Aargauer Kantonsbibliothek
-Die Aargauer Kantonsbibliothek ist eine öffentliche Bibliothek mit
-wissenschaftlicher Ausrichtung und kantonalem Sammelauftrag.
+Die Aargauer Kantonsbibliothek ist eine öffentliche Bibliothek mit wissenschaftlicher Ausrichtung und kantonalem Sammelauftrag.
 2
 Die Kantonsbibliothek sammelt, erschliesst, bewahrt und vermittelt gedruckte oder
 auf anderen Informationsträgern gespeicherte Informationen. Sie koordiniert die
@@ -304,8 +282,7 @@ dem Kanton Aargau,
 b)
 Bereitstellen von Dokumentensammlungen und anderen Informationsquellen,
 c)
-Zugänglichmachen von Wissen und Informationen durch verschiedene
-Medien und Dienstleistungen,
+Zugänglichmachen von Wissen und Informationen durch verschiedene Medien und Dienstleistungen,
 d)
 Präsentation und Vermittlung der Sammlung.
 1
@@ -318,14 +295,9 @@ unterhält eine archäologische Sammlung,
 b)
 erschliesst und erforscht die Sammlungsobjekte,
 c)
-vermittelt der Bevölkerung die Sammlung
-Veranstaltungen und Publikationen.
+vermittelt der Bevölkerung die Sammlung durch Ausstellungen, Veranstaltungen und Publikationen.
 
 1
-
-durch
-
-Ausstellungen,
 
 5
 
@@ -333,9 +305,7 @@ Ausstellungen,
 § 22
 Erwerb und Veräusserung von Objekten; Leihgaben
 1
-Die kantonalen Kulturinstitutionen und Sammlungen können im Rahmen der
-rechtlichen Bestimmungen Sammlungsobjekte erwerben, veräussern und Dritten
-vorübergehend zur Verfügung stellen sowie Leihgaben beherbergen.
+Die kantonalen Kulturinstitutionen und Sammlungen können im Rahmen der rechtlichen Bestimmungen Sammlungsobjekte erwerben, veräussern und Dritten vorübergehend zur Verfügung stellen sowie Leihgaben beherbergen.
 
 4. Erhaltung und Pflege der Kulturgüter
 4.1. Einleitung
@@ -354,11 +324,9 @@ Schutzobjekte
 Als Schutzobjekte gemäss diesem Gesetz kommen in Frage:
 a)
 Baudenkmäler und bewegliche Kulturgüter, wenn ihre Erhaltung als Zeugnis
-und Ausdruck einer historischen, gesellschaftlichen, politischen,
-wirtschaftlichen, wissenschaftlichen, baukünstlerischen, handwerklichen oder
-technischen Situation im Interesse der Öffentlichkeit liegt oder wenn
-Baudenkmäler zusammen mit Landschaft oder Siedlung eine Einheit bilden
-und dadurch ihre Erhaltung im Interesse der Öffentlichkeit liegt, oder
+und Ausdruck einer historischen, gesellschaftlichen, politischen, wirtschaftlichen, wissenschaftlichen, baukünstlerischen, handwerklichen oder technischen Situation im Interesse der Öffentlichkeit liegt oder wenn Baudenkmäler
+zusammen mit Landschaft oder Siedlung eine Einheit bilden und dadurch ihre
+Erhaltung im Interesse der Öffentlichkeit liegt, oder
 b)
 archäologische Hinterlassenschaften, wenn ihre Erhaltung aus historischen
 oder wissenschaftlichen Gründen im Interesse der Öffentlichkeit liegt.
@@ -368,8 +336,7 @@ oder wissenschaftlichen Gründen im Interesse der Öffentlichkeit liegt.
 Bindung des Gemeinwesens
 1
 Kanton und Gemeinden sorgen im Rahmen ihrer Zuständigkeiten für die Erhaltung
-und Pflege der Kulturgüter und nehmen auf diese bei der Wahrnehmung ihrer
-Aufgaben Rücksicht, insbesondere bei
+und Pflege der Kulturgüter und nehmen auf diese bei der Wahrnehmung ihrer Aufgaben Rücksicht, insbesondere bei
 a)
 raumwirksamen Tätigkeiten,
 b)
@@ -398,12 +365,10 @@ ein Schutzobjekt gemäss § 24 lit. a vorliegt,
 b)
 das Baudenkmal von kantonaler Bedeutung ist und
 c)
-der Unterschutzstellung keine überwiegenden privaten oder öffentlichen
-Interessen entgegenstehen.
+der Unterschutzstellung keine überwiegenden privaten oder öffentlichen Interessen entgegenstehen.
 2
 Das zuständige Departement entscheidet über die Unterschutzstellung und legt den
-sachlichen und örtlichen Schutzumfang, die Schutzvorkehrungen und allfällige
-Nutzungsbeschränkungen fest.
+sachlichen und örtlichen Schutzumfang, die Schutzvorkehrungen und allfällige Nutzungsbeschränkungen fest.
 3
 Der Regierungsrat regelt das Verfahren.
 § 28
@@ -416,17 +381,14 @@ Solche Verbote sind im Grundbuch anzumerken.
 Beschwerden gegen Anordnungen gemäss Absatz 1 haben keine aufschiebende
 Wirkung.
 3
-Anordnungen gemäss Absatz 1 fallen dahin, wenn nicht innerhalb von drei
-Monaten ab Rechtskraft der Anordnung ein Unterschutzstellungsverfahren eröffnet
-wird.
+Anordnungen gemäss Absatz 1 fallen dahin, wenn nicht innerhalb von drei Monaten ab Rechtskraft der Anordnung ein Unterschutzstellungsverfahren eröffnet wird.
 1
 
 § 29
 Besichtigung und Untersuchung; Duldungspflicht
 Eigentümerinnen und Eigentümer von Liegenschaften, die geschützt sind oder
-deren Schutzwürdigkeit zu prüfen ist, haben Besichtigungen und notwendige
-Untersuchungen der Liegenschaft durch das zuständige Departement oder von
-diesem beauftragte Fachleute zu dulden.
+deren Schutzwürdigkeit zu prüfen ist, haben Besichtigungen und notwendige Untersuchungen der Liegenschaft durch das zuständige Departement oder von diesem
+beauftragte Fachleute zu dulden.
 2
 Durch Untersuchungen verursachte Schäden sind den Betroffenen zu ersetzen.
 1
@@ -443,8 +405,7 @@ durch den Kanton auf allen betroffenen Grundstücken im Grundbuch als öffentlic
 495.200
 2
 
-Das Grundbuchamt teilt Änderungen an Eintragungen und Anmerkungen bei
-diesen Grundstücken dem Departement mit.
+Das Grundbuchamt teilt Änderungen an Eintragungen und Anmerkungen bei diesen Grundstücken dem Departement mit.
 
 § 31
 Wirkungen der Unterschutzstellung
@@ -454,22 +415,17 @@ und Eigentümern so zu unterhalten, dass deren Bestand dauerhaft gesichert ist.
 Sie dürfen ohne vorgängige Zustimmung des zuständigen Departements weder
 beseitigt, verändert, renoviert noch in ihrer Wirkung beeinträchtigt werden.
 3
-Die Ausführung der bewilligten Arbeiten und Renovationen wird vom
-Departement begleitet und ist mit diesem abzusprechen.
+Die Ausführung der bewilligten Arbeiten und Renovationen wird vom Departement begleitet und ist mit diesem abzusprechen.
 1
 
 § 32
 Umgebungsschutz
-Bauten, Anlagen und sonstige Vorkehrungen in der Umgebung von kantonal
-geschützten Baudenkmälern, die deren Wirkung beeinträchtigen können, brauchen
-eine Zustimmung des zuständigen Departements.
-
 1
-
+Bauten, Anlagen und sonstige Vorkehrungen in der Umgebung von kantonal geschützten Baudenkmälern, die deren Wirkung beeinträchtigen können, brauchen
+eine Zustimmung des zuständigen Departements.
 § 33
 Wiederherstellungspflicht
-Wer ein vom Kanton unter Schutz gestelltes oder ein mit einer vorsorglichen
-Verfügung belegtes Baudenkmal von kantonaler Bedeutung rechtswidrig verändert,
+Wer ein vom Kanton unter Schutz gestelltes oder ein mit einer vorsorglichen Verfügung belegtes Baudenkmal von kantonaler Bedeutung rechtswidrig verändert,
 beeinträchtigt, versetzt, beseitigt oder zerstört, hat diesen Eingriff auf eigene Kosten
 nach Weisung des zuständigen Departements zu beheben.
 
@@ -479,13 +435,10 @@ nach Weisung des zuständigen Departements zu beheben.
 § 34
 Inventar
 1
-Das zuständige Departement führt ein öffentliches Inventar der beweglichen
-Kulturgüter, die Eigentum des Kantons sind.
+Das zuständige Departement führt ein öffentliches Inventar der beweglichen Kulturgüter, die Eigentum des Kantons sind.
 § 35
 Verzeichnis des beweglichen Kulturerbes
-Das zuständige Departement bezeichnet in einem öffentlichen Verzeichnis
-bewegliche Kulturgüter, die für das kulturelle Erbe des Kantons von herausragender
-Bedeutung sind. Der Regierungsrat genehmigt das Verzeichnis.
+Das zuständige Departement bezeichnet in einem öffentlichen Verzeichnis bewegliche Kulturgüter, die für das kulturelle Erbe des Kantons von herausragender Bedeutung sind. Der Regierungsrat genehmigt das Verzeichnis.
 2
 Der Eintrag bewirkt, dass
 a)
@@ -496,8 +449,7 @@ c)
 das Kulturgut nur mit Zustimmung des Regierungsrats veräussert oder auf
 längere Dauer aus dem Kantonsgebiet gebracht werden darf.
 3
-Der Eintrag kann gelöscht werden, wenn das Kulturgut seine herausragende
-Bedeutung für das kulturelle Erbe eingebüsst hat.
+Der Eintrag kann gelöscht werden, wenn das Kulturgut seine herausragende Bedeutung für das kulturelle Erbe eingebüsst hat.
 1
 
 8
@@ -523,12 +475,9 @@ antragstellender Person vertraglich geregelt.
 § 38
 Grundsatz
 1
-Archäologische Hinterlassenschaften sind grundsätzlich zu erhalten und zu
-schützen.
+Archäologische Hinterlassenschaften sind grundsätzlich zu erhalten und zu schützen.
 2
-Sie dürfen ohne Bewilligung des zuständigen Departements weder verändert,
-zerstört, in ihrem Bestand gefährdet noch in ihrem Wert oder in ihrer Wirkung
-beeinträchtigt werden.
+Sie dürfen ohne Bewilligung des zuständigen Departements weder verändert, zerstört, in ihrem Bestand gefährdet noch in ihrem Wert oder in ihrer Wirkung beeinträchtigt werden.
 § 39
 Eigentum
 Die archäologischen Stätten sind grundsätzlich Eigentum der Eigentümerin oder
@@ -550,10 +499,8 @@ Meldepflicht
 Wer archäologische Hinterlassenschaften findet, hat dies der Gemeinde oder dem
 zuständigen Departement unverzüglich zu melden.
 2
-Die Gemeinden sind verpflichtet, alle Wahrnehmungen über archäologische
-Hinterlassenschaften unverzüglich dem Departement zu melden. Sie haben vor
-Beginn von Aushubarbeiten, bei denen mit archäologischen Funden zu rechnen ist,
-das Departement zu benachrichtigen.
+Die Gemeinden sind verpflichtet, alle Wahrnehmungen über archäologische Hinterlassenschaften unverzüglich dem Departement zu melden. Sie haben vor Beginn
+von Aushubarbeiten, bei denen mit archäologischen Funden zu rechnen ist, das Departement zu benachrichtigen.
 1
 
 9
@@ -561,13 +508,12 @@ das Departement zu benachrichtigen.
 495.200
 3
 
-Werden bei Bau- und Grabungsarbeiten archäologische Hinterlassenschaften
-entdeckt, müssen die Arbeiten an der betreffenden Stelle sofort unterbrochen
-werden. Bauherrschaft, Bauleitung und Unternehmen sind verpflichtet, das
-Departement unverzüglich zu benachrichtigen.
-
+Werden bei Bau- und Grabungsarbeiten archäologische Hinterlassenschaften entdeckt, müssen die Arbeiten an der betreffenden Stelle sofort unterbrochen werden.
+Bauherrschaft, Bauleitung und Unternehmen sind verpflichtet, das Departement
+unverzüglich zu benachrichtigen.
 § 42
 Archäologische Untersuchungen
+1
 Archäologische Untersuchungen dürfen nur vom zuständigen Departement oder
 mit dessen Bewilligung vorgenommen werden.
 2
@@ -576,8 +522,6 @@ archäologischen Objekten ist bewilligungspflichtig.
 3
 In Fällen gemäss § 41 Abs. 3 sind die notwendigen Untersuchungen unverzüglich
 durchzuführen.
-1
-
 § 43
 Unterschutzstellung
 Die Unterschutzstellung von archäologischen Stätten oder Teilen davon sowie von
@@ -585,20 +529,17 @@ archäologischen Objekten, die am Ort belassen werden, setzt voraus, dass
 a)
 ein Schutzobjekt gemäss § 24 lit. b vorliegt und
 b)
-der Unterschutzstellung keine überwiegenden privaten oder öffentlichen
-Interessen entgegenstehen.
+der Unterschutzstellung keine überwiegenden privaten oder öffentlichen Interessen entgegenstehen.
 2
 Das zuständige Departement entscheidet über die Unterschutzstellung und legt den
-sachlichen und örtlichen Schutzumfang, die Schutzvorkehrungen und allfällige
-Nutzungsbeschränkungen fest.
+sachlichen und örtlichen Schutzumfang, die Schutzvorkehrungen und allfällige Nutzungsbeschränkungen fest.
 3
 Der Regierungsrat regelt das Verfahren.
 1
 
 § 44
 Verlegung; Zerstörung
-Ist die Unterschutzstellung einer zu schützenden archäologischen Hinterlassenschaft am Fundort nicht möglich oder nicht sinnvoll, entscheidet das
-zuständige Departement über eine allfällige Verlegung und Aufbewahrung.
+Ist die Unterschutzstellung einer zu schützenden archäologischen Hinterlassenschaft am Fundort nicht möglich oder nicht sinnvoll, entscheidet das zuständige Departement über eine allfällige Verlegung und Aufbewahrung.
 2
 Können archäologische Stätten oder Teile davon nicht erhalten werden, sind sie
 vor der Zerstörung wissenschaftlich zu untersuchen und zu dokumentieren.
@@ -619,18 +560,14 @@ Anwendung.
 Entschädigung bei Nutzungsbeschränkungen
 1
 Eigentümerinnen und Eigentümer von land- und forstwirtschaftlichen Flächen über
-archäologischen Fundstellen werden vom Kanton finanziell entschädigt für
-Ertragsminderungen beziehungsweise Ertragsausfälle, die sich aus den vereinbarten
-oder vom zuständigen Departement verfügten Nutzungsbeschränkungen ergeben.
+archäologischen Fundstellen werden vom Kanton finanziell entschädigt für Ertragsminderungen beziehungsweise Ertragsausfälle, die sich aus den vereinbarten oder
+vom zuständigen Departement verfügten Nutzungsbeschränkungen ergeben.
 2
-Über streitige Ansprüche entscheidet die Schätzungskommission nach Baugesetz
-abschliessend.
+Über streitige Ansprüche entscheidet das Spezialverwaltungsgericht. *
 § 47
 Beiträge des Kantons
-1
 Der Kanton leistet Beiträge an Erhaltung und Pflege von kantonal geschützten
-Baudenkmälern. Er kann auch deren Erforschung, Dokumentation und Erwerb
-sowie Planungen mit Beiträgen unterstützen.
+Baudenkmälern. Er kann auch deren Erforschung, Dokumentation und Erwerb sowie Planungen mit Beiträgen unterstützen.
 2
 Der Kanton leistet Beiträge an Erforschung, Dokumentation, Erhaltung und Pflege
 von unter Schutz gestellten archäologischen Hinterlassenschaften, die am Fundort
@@ -642,6 +579,8 @@ Pflege ausrichten.
 4
 Der Regierungsrat legt die Kriterien für Ausrichtung und Bemessung der Beiträge
 durch Verordnung fest und regelt das Beitragsverfahren.
+1
+
 § 48
 Unentgeltliche Beratung
 Das zuständige Departement steht für die denkmalpflegerische und archäologische
@@ -653,37 +592,29 @@ Beratung unentgeltlich zur Verfügung.
 § 49
 Vertragliche Regelung von Schutzmassnahmen
 1
-Schutzmassnahmen können zwischen dem durch das zuständige Departement
-vertretenen Kanton und Eigentümerinnen und Eigentümern auch vertraglich geregelt
+Schutzmassnahmen können zwischen dem durch das zuständige Departement vertretenen Kanton und Eigentümerinnen und Eigentümern auch vertraglich geregelt
 werden. Davon ausgenommen sind Unterschutzstellungen gemäss den §§ 27 und 43.
 § 50
 Kostenbeteiligung an archäologischen Untersuchungen
-1
 Die Gemeinden und Kirchgemeinden beteiligen sich im Rahmen von 0–50 % an
 den Kosten von archäologischen Untersuchungen aktenkundiger archäologischer
 Fundstellen, die sie durch Erdarbeiten ausgelöst haben.
+2
+Die Bauherrschaften von nicht realisierten Bauvorhaben beteiligen sich im Rahmen von 10–50 % an den Kosten von Rettungsgrabungen aktenkundiger archäologischer Fundstellen, die sie mit dem Bauvorhaben ausgelöst haben.
+1
 
 11
 
 495.200
-2
-
-Die Bauherrschaften von nicht realisierten Bauvorhaben beteiligen sich im
-Rahmen von 10–50 % an den Kosten von Rettungsgrabungen aktenkundiger
-archäologischer Fundstellen, die sie mit dem Bauvorhaben ausgelöst haben.
 3
+
 Die Bauherrschaften von Bauten und Anlagen ausserhalb der Bauzonen beteiligen
 sich im Rahmen von 30–50 % an den Kosten von
 a)
 archäologischen Untersuchungen aktenkundiger Fundstellen, die sie durch
 Erdarbeiten ausgelöst haben,
 b)
-archäologischen
-Prospektionen
-im
-Rahmen
-von
-Umweltverträglichkeitsprüfungen.
+archäologischen Prospektionen im Rahmen von Umweltverträglichkeitsprüfungen.
 4
 Die Höhe der Kostenbeteiligung bestimmt sich nach deren Zumutbarkeit (Absatz
 1–3) und nach der Vermeidbarkeit des Bauvorhabens (Absatz 1 und 3 lit. a). Können
@@ -722,8 +653,10 @@ die Verwaltungsstrafe zur Anwendung.
 § 54
 Wirkungskontrolle
 1
-Der Kanton überprüft periodisch, jedoch mindestens alle sechs Jahre, die
-Wirksamkeit der getroffenen Massnahmen.
+Der Kanton überprüft periodisch, jedoch mindestens alle sechs Jahre, die Wirksamkeit der getroffenen Massnahmen.
+2
+Der Regierungsrat erstattet dem Grossen Rat darüber Bericht.
+
 1)
 
 12
@@ -731,22 +664,14 @@ Wirksamkeit der getroffenen Massnahmen.
 SR 451
 
 495.200
-2
-
-Der Regierungsrat erstattet dem Grossen Rat darüber Bericht.
-
 § 55
 Ausführungsbestimmungen
-Der Regierungsrat erlässt die für den Vollzug dieses Gesetzes nötigen
-Ausführungsbestimmungen.
-
 1
-
+Der Regierungsrat erlässt die für den Vollzug dieses Gesetzes nötigen Ausführungsbestimmungen.
 § 56
 Publikation und Inkrafttreten
 Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise
-nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der
-Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 1
 
@@ -767,3 +692,43 @@ Inkrafttreten: 1. Januar 2010 1)
 RRB vom 4. November 2009
 
 13
+
+495.200
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+06.12.2011
+
+14
+
+Inkrafttreten
+01.01.2013
+
+Element
+§ 46 Abs. 2
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2012/5-2
+
+495.200
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 46 Abs. 2
+
+Beschluss
+06.12.2011
+
+Inkrafttreten
+01.01.2013
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2012/5-2
+
+15
