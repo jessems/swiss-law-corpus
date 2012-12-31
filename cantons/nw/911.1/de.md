@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "911.1"
 title: "Gesetz über das Polizeiwesen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63140/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/63141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12016"
 format: "pdf"
 ---
@@ -657,17 +657,17 @@ Art. 54
 2. für besondere Massnahmen
 
 1 Für die Vornahme erkennungsdienstlicher Massnahmen ist die Kantonspolizei zuständig.
-2 Für den Erlass von Vorführungs- und Festnahmebefehlen sowie den Befehl, Räume zu durchsuchen, sind in den in
-diesem Gesetz vorgesehenen Fällen zuständig:
+2 Für den Erlass von Vorführungs- und Festnahmebefehlen sowie den Befehl, Räume zu durchsuchen, sind zuständig:
 
 1.
 
-der Gemeinderat als Vormundschaftsbehörde und im Rahmen der fürsorgerischen Freiheitsentziehung (Art. 397a
-und folgende ZGB 8 );
+die Kindes- und Erwachsenenschutzbehörde in ihrem Fachbereich;
 
-2.
+2. 23
 
-der Kommandant der Kantonspolizei, sein Stellvertreter oder der Pikettoffizier.
+die Kommandantin oder der Kommandant der Kantonspolizei, deren Stellvertretung oder die Pikettoffizierin
+beziehungsweise der Pikettoffizier in den in diesem Gesetz vorgesehenen Fällen.
+
 3 Vorführungen und Zuführungen sind Sache der Kantonspolizei.
 4 Für die Ausschreibung von Personen mit unbekanntem Aufenthaltsort ist die Kantonspolizei zuständig.
 
@@ -729,15 +729,15 @@ Befragung, Auskunftspflicht
 1 Die Polizei kann eine Person über Sachverhalte befragen, deren Kenntnis zur Erfüllung einer polizeilichen Aufgabe
 von Bedeutung ist.
 2 Jedermann muss der Polizei jene Auskünfte erteilen, die zur Abwendung einer Gefahr notwendig sind; die
-Bestimmungen der StPO 21 über die Zeugnisverweigerungsrechte sind anwendbar. 20
 
+Bestimmungen der StPO 21 über die Zeugnisverweigerungsrechte sind anwendbar. 20
 Art. 58
 
 Vorladung
 
 1 Die Polizei kann eine Person unter Angabe des Zwecks vorladen, wenn dies zur Durchführung
-
 erkennungsdienstlicher Massnahmen oder einer Befragung notwendig ist.
+
 2 Der Vorgeladene ist auf die Folgen des Nichtbeachtens der Vorladung hinzuweisen.
 
 Art. 59
@@ -752,10 +752,11 @@ in einem solchen Fall durch die zuständige Instanz nachgebracht werden.
 
 Art. 60
 
-Zuführung von Unmündigen und Entmündigten
+Zuführung von Minderjährigen und umfassend verbeiständeten Personen 23
 
-Die Polizei führt Unmündige und Entmündigte, die sich der elterlichen oder vormundschaftlichen Aufsicht entziehen, auf
-Begehren Berechtigter dem Inhaber der elterlichen Gewalt, dem Vormund oder der Vormundschaftsbehörde zu.
+Die Polizei führt Minderjährige und umfassend verbeiständete Personen, die sich der elterlichen oder fürsorgerischen
+Aufsicht entziehen, auf Begehren Berechtigter der Inhaberin oder dem Inhaber der elterlichen Sorge, der Beiständin oder
+dem Beistand oder der Kindes- und Erwachsenenschutzbehörde zu.
 Art. 61
 
 Ausschreibung
@@ -766,9 +767,10 @@ Ausschreibung
 
 die Gründe für eine Festnahme gegeben sind;
 
-2.
+2. 23
 
-die Gründe für eine Vorführung oder für eine Zuführung von Unmündigen oder Entmündigten gegeben sind;
+die Gründe für eine Vorführung oder für eine Zuführung von Minderjährigen oder umfassend verbeiständete
+Personen gegeben sind;
 
 3.
 
@@ -861,11 +863,11 @@ Art. 66
 1 Jede Person, die aufgrund dieses Gesetzes in Gewahrsam genommen oder festgenommen worden ist, muss sobald
 als möglich über die Gründe der Massnahme unterrichtet werden; ihre Stellungnahme wird in einem Protokoll
 festgehalten.
-2 Die festgenommene Person erhält sobald als möglich Gelegenheit, einen Angehörigen oder eine Person ihres
-Vertrauens zu benachrichtigen, soweit dadurch der Zweck der Massnahme nicht gefährdet wird. Die Polizei veranlasst
-die Benachrichtigung, wenn die festgenommene Person dazu nicht in der Lage ist und die Benachrichtigung ihrem
-mutmasslichen Willen nicht widerspricht. Ist die festgenommene Person minderjährig oder entmündigt, wird derjenige
-benachrichtigt, dem die Sorge für sie obliegt.
+2 Die festgenommene Person erhält sobald als möglich Gelegenheit, eine Angehörige oder einen Angehörigen oder
+eine Person ihres Vertrauens zu benachrichtigen, soweit dadurch der Zweck der Massnahme nicht gefährdet wird. Die
+Polizei veranlasst die Benachrichtigung, wenn die festgenommene Person dazu nicht in der Lage ist und die
+Benachrichtigung ihrem mutmasslichen Willen nicht widerspricht. Ist die festgenommene Person minderjährig oder
+umfassend verbeiständet, wird diejenige Person benachrichtigt, der die Sorge für sie obliegt. 23
 3 Die festgenommene Person darf in ihrer Freiheit nicht stärker eingeschränkt werden, als es der Zweck der
 Massnahme erfordert.
 4 Soweit es ihr Gesundheitszustand erfordert, muss sie ärztlich betreut werden.
@@ -921,8 +923,8 @@ Verdacht besteht, dass sich in ihnen ein Gegenstand befindet, der sichergestellt
 Art. 69
 
 Durchsuchung von Räumen
-
 1. Voraussetzungen
+
 Die Polizei kann Räume ohne Einwilligung des Berechtigten nur durchsuchen:
 1.
 
@@ -939,17 +941,19 @@ sichergestellt werden darf.
 
 Art. 70
 
-2. Verfahren
+2. Verfahren 23
 
 1 Die Durchsuchung ist unter möglichster Schonung von Räumen, Einrichtungen und Sachen vorzunehmen.
-2 Die Durchsuchung von Räumen wird durch die zuständige Instanz angeordnet; in dringenden Fällen kann jeder
-Polizeibeamte von sich aus eine Durchsuchung vornehmen.
-3 Der Inhaber des zu durchsuchenden Raumes soll bei der Durchsuchung anwesend sein; ist er abwesend, soll ein
-Verwandter, ein mündiger Hausbewohner oder eine Urkundsperson beigezogen werden.
-4 Dem Inhaber oder seinem Vertreter wird der Grund der Durchsuchung unverzüglich bekanntgegeben, soweit dadurch
-der Zweck der Massnahme nicht gefährdet wird.
-5 Der Grund der Durchsuchung wird dem Betroffenen schriftlich mitgeteilt; über die Durchsuchung wird ein Protokoll
-geführt.
+2 Die Durchsuchung von Räumen wird durch die zuständige Instanz angeordnet; in dringenden Fällen kann jede
+Polizistin oder jeder Polizist von sich aus eine Durchsuchung vornehmen.
+3 Die Inhaberin oder der Inhaber des zu durchsuchenden Raumes soll bei der Durchsuchung anwesend sein; ist diese
+beziehungsweise dieser abwesend, soll eine Verwandte oder ein Verwandter, eine volljährige, nicht umfassend
+verbeiständete Hausbewohnerin oder ein volljähriger, nicht umfassend verbeiständeter Hausbewohner oder eine
+Urkundsperson beigezogen werden.
+4 Der Inhaberin beziehungsweise dem Inhaber oder ihrer beziehungsweise seiner Vertretung wird der Grund der
+Durchsuchung unverzüglich bekanntgegeben, soweit dadurch der Zweck der Massnahme nicht gefährdet wird.
+5 Der Grund der Durchsuchung wird der oder dem Betroffenen schriftlich mitgeteilt; über die Durchsuchung wird ein
+Protokoll geführt.
 
 Art. 71
 
@@ -1003,9 +1007,9 @@ Art. 74
 2 Im Falle von Art. 72 Ziffer 3 erfolgt die Rückgabe an denjenigen, der sich über seine Berechtigung ausweist. Erheben
 mehrere Personen Anspruch auf eine zurückzugebende Sache oder ist die Berechtigung sonst zweifelhaft, wird den
 Ansprechern eine Frist zur Erwirkung eines richterlichen Herausgabebefehls angesetzt. Nach unbenutztem Ablauf dieser
+
 Frist wird die Verwahrung aufgehoben und die Sache der Person zurückgegeben, bei welcher sie sichergestellt worden
 ist.
-
 Art. 75
 
 4. Verwertung
@@ -1098,6 +1102,7 @@ Art. 80
 Beschwerdegründe
 
 Mit der Beschwerde können alle Mängel des Verfahrens und der angefochtenen Verfügung geltend gemacht werden.
+
 Art. 81
 
 Frist, Wirkung der Beschwerdeerhebung
@@ -1122,7 +1127,6 @@ Art. 83
 Polizeiliche Daten 16
 
 1 Die Polizei führt im Rahmen der Datenschutzgesetzgebung 17 die zur Erfüllung ihrer Aufgaben notwendigen
-
 Datensammlungen; sie kann dazu insbesondere auch besonders schützenswerte Daten und Persönlichkeitsprofile
 bearbeiten, soweit es zur Erfüllung ihrer Aufgaben unentbehrlich ist.
 2 Sie kann anderen Polizeiorganen zu deren Aufgabenerfüllung Auskünfte erteilen und Daten weitergeben.
@@ -1401,3 +1405,7 @@ SR 312.0
 22
 
 SR 312.1
+
+23
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
