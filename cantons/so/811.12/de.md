@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.12"
 title: "Vollzugsverordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/80677/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/80679/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16333"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 811.12
 Vollzugsverordnung zum
 Gesundheitsgesetz
-Vom 28. Juni 1999 (Stand 1. Juli 2007)
+Vom 28. Juni 1999 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 26, 27, 28, 47, 50 und 68 des Gesundheitsgesetzes vom
@@ -94,7 +94,7 @@ Die Gesuchsteller müssen sich zudem in der deutschen Sprache verständigen kön
 c) Bewilligung anderer Kantone
 1
 Bei Personen, die über eine Berufsausübungsbewilligung eines anderen
-Kantons verfügen, wird im Sinne von Artikel 4 Absatz 2 des Bundesgesetzes über den Binnenmarkt vom 6. Oktober 19951) in einem vereinfachten
+Kantons verfügen, wird im Sinne von Artikel 4 Absatz 2 des Bundesgesetzes über den Binnenmarkt vom 6. Oktober 1995 1) in einem vereinfachten
 Verfahren geprüft, ob ihnen aufgrund des vorgelegten Fähigkeitsausweises eine Bewilligung erteilt werden kann.
 § 7
 
@@ -106,12 +106,13 @@ diese auf Vollzeitausbildungen bzw. -anstellungen. Bei Teilzeitverhältnissen ve
 § 8
 b) Berufshaftpflichtversicherung
 1
-Um eine Bewilligung zur Berufsausübung zu erhalten, ist der Nachweis einer Berufshaftpflichtversicherung zu erbringen.
+Um eine Bewilligung zur Berufsausübung zu erhalten, ist der Nachweis ei ner Berufshaftpflichtversicherung zu erbringen.
+2
+Eine Versicherungsdeckung muss während der gesamten Dauer der Berufstätigkeit gewährleistet sein.*
 § 9
 c) Hygienebestimmungen
 1
 Die Hygienebestimmungen für das Material und den Unterhalt der Räume für die Berufsausübung sind einzuhalten.
-
 1)
 
 2
@@ -131,7 +132,29 @@ von Belang ist, wie Verlegung der Praxis, Änderung von Räumlichkeiten
 für die Berufsausübung und Aufgabe der Berufstätigkeit.
 § 11* Erlöschen der Bewilligung
 1
-Eine erteilte Bewilligung erlischt mit der Aufgabe der Berufstätigkeit.
+Eine erteilte Berufsausübungsbewilligung erlischt*
+a)*
+mit der Aufgabe der Berufstätigkeit;
+b)* wenn die Berufstätigkeit nicht innert 12 Monaten seit der Bewilligungserteilung aufgenommen wird;
+c)*
+mit dem Tod der Bewilligungsinhaberin oder des Bewilligungsinhabers;
+d)* mit dem Ablauf einer Befristung.
+2
+Eine erteilte Betriebsbewilligung erlischt*
+a)
+mit der Aufgabe des Betriebs;
+b)
+wenn der Betrieb nicht innert 12 Monaten seit der Bewilligungserteilung aufgenommen wird;
+c)
+bei einem Wechsel der fachlich verantwortlichen Person;
+d)
+mit dem Tod der fachlich verantwortlichen Person;
+e)
+im Zeitpunkt des Untergangs der juristischen Person;
+f)
+mit der Konkurseröffnung;
+g)
+mit dem Ablauf einer Befristung.
 § 12
 Übergangsrecht (§ 65 Gesundheitsgesetz)
 1
@@ -161,10 +184,15 @@ a)
 Gesundheits- und Sportmassage;
 b)
 Gymnastik mit Gesunden;
+3
+
+811.12
 c)
-äussere, ungefährliche Anwendungen zu kosmetischen Zwecken;
 d)
+
+äussere, ungefährliche Anwendungen zu kosmetischen Zwecken;
 psychologische Beratung und psychotechnische Beurteilung gesunder Personen.
+
 § 14
 Bekanntmachungen (§ 21 Gesundheitsgesetz)
 14
@@ -176,14 +204,10 @@ Das Departement kann einer Person, welche die Voraussetzungen für die
 selbständige Berufsausübung erfüllt, für die Vertretung bei Krankheit und
 anderer Abwesenheiten sowie zur Führung einer verwaisten Praxis bei Tod
 eine befristete Bewilligung erteilen.
-3
-
-811.12
+2
 Für regelmässige Stellvertretungen kann das Departement den Vertreterinnen und Vertretern generelle Bewilligungen, befristet auf fünf Jahre,
 erteilen. Die Inhaber und Inhaberinnen der Berufsausübungsbewilligung
 melden dem Gesundheitsamt Beginn und Ende der Stellvertretungen.
-2
-
 § 16*
 
 Angestellte Mitarbeiter und Mitarbeiterinnen der gleichen Berufsgattung
@@ -200,8 +224,8 @@ Maximalzahlen aufweisen, gelten diese als Höchstgrenze. Die Inhaber und
 Inhaberinnen haben dem Gesundheitsamt die angestellten Mitarbeiter
 und Mitarbeiterinnen inklusive deren Beschäftigungsgrad zu melden.
 4
-Die Stellvertretung durch einen angestellten Mitarbeiter oder eine angestellte Mitarbeiterin der gleichen Berufsgattung ist während einer Abwesenheit bis zu höchstens 75 Arbeitstagen pro Jahr ohne Bewilligung zulässig, sofern jene die Voraussetzungen für die selbständige Berufsausübung
-erfüllen.*
+Die Stellvertretung durch einen angestellten Mitarbeiter oder eine angestellte Mitarbeiterin der gleichen Berufsgattung ist während einer Abwesenheit bis zu höchstens 90 Arbeitstagen pro Jahr ohne Bewilligung zulässig, sofern der Mitarbeiter oder die Mitarbeiterin die Voraussetzungen für
+die selbständige Berufsausübung erfüllt.*
 § 17
 Unselbständige Mitarbeiter und Mitarbeiterinnen*
 1
@@ -214,10 +238,22 @@ auf unselbständige Mitarbeiter und Mitarbeiterinnen übertragen, die nicht
 ihre persönliche Berufsausübung erfordern. Sie sind verpflichtet zu prüfen,
 ob die Mitarbeiter und Mitarbeiterinnen hinreichend qualifiziert sind und
 die allfällig erforderlichen Fähigkeitsausweise besitzen.
+4
+
+811.12
 § 17bis* Unselbständige Mitarbeiter und Mitarbeiterinnen
 1
 Die §§ 16 bis 17 gelten sinngemäss auch für die Tätigkeit von angestellten
 Fachpersonen in Spitälern und anderen Institutionen der Gesundheitspflege mit Ausnahme von § 16 Abs. 3 und 4.
+§ 17ter* Notfalldienst (§ 24 Gesundheitsgesetz)
+1
+Die einzelnen Notfalldienste können in Einheiten eingeteilt und nach
+Dauer, Tages- oder Nachtzeit, Wochentag und weiteren Kriterien angemessen gewichtet werden.
+2
+Die Einnahmen aus der Ersatzabgabe sind zweckgebunden und müssen
+für die Sicherstellung des Notfalldienstes verwendet werden. Dies beinhaltet auch die Kosten für den administrativen Aufwand bzw. die Organisation des Notfalldienstes.
+3
+Beschwerden gegen Verfügungen der Berufsverbände über die Ersatzabgabe werden vom Departement entschieden. Gegen Entscheide des Departements kann innert 10 Tagen beim Verwaltungsgericht Beschwerde eingereicht werden.
 
 2.2. Psychotherapeuten und Psychotherapeutinnen
 (§ 26 Gesundheitsgesetz)
@@ -225,10 +261,6 @@ Fachpersonen in Spitälern und anderen Institutionen der Gesundheitspflege mit A
 1. Begriff
 1
 Psychotherapie im Sinne dieser Verordnung ist die selbständige psychotherapeutische Berufsausübung durch Personen ohne medizinische Grundausbildung.
-
-4
-
-811.12
 § 19
 2. Berufsausübung
 1
@@ -252,11 +284,17 @@ belegt wurden;
 b)
 eine praxisorientierte Weiterbildung von mindestens einem Jahr in
 einer Einrichtung der psychosozialen Grundversorgung, in der Personen mit psychischen Leiden und Krankheiten behandelt werden;
+
+5
+
+811.12
 c)
+
 eine Spezialausbildung zum Psychotherapeuten oder zur Psychotherapeutin in einer oder mehreren wissenschaftlich anerkannten Psychotherapiemethode(n), deren Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt. Dabei muss ein Schwergewicht in einer
 der gewählten Methoden vorliegen. Die Ausbildung umfasst folgende Teilbereiche: Wissen/Können, Selbsterfahrung, Supervision und
 eigene therapeutische Tätigkeit. Das Departement verfügt Richtlinien für die Beurteilung dieser Spezialausbildung in qualitativer und
 quantitativer Hinsicht (Ausbildungsstätten und Mindeststundenzahlen).
+
 § 21
 4. Sonderbewilligung während der Ausbildung
 1
@@ -271,10 +309,6 @@ a) Gesuchseinreichung
 1
 Wer bei Inkrafttreten dieser Verordnung bereits im Kantonsgebiet als
 Psychotherapeut oder Psychotherapeutin selbständig tätig ist, hat innerhalb von 6 Monaten nach Inkrafttreten dieser Verordnung um eine Bewilligung nachzusuchen.
-
-5
-
-811.12
 § 23
 b) Provisorische Bewilligungen
 1
@@ -292,7 +326,12 @@ für den Teilbereich Wissen/Können entsprechend der beruflichen Erfahrung Erlei
 Wird der geforderte Nachweis innert der genannten Frist nicht erbracht,
 erlischt die provisorische Bewilligung.
 
+6
+
+811.12
+
 2.3. Heilpraktiker und Heilpraktikerinnen (§ 27 Gesundheitsgesetz)
+
 § 24
 Berufsausübung
 1
@@ -330,21 +369,19 @@ Fachliche Voraussetzungen für die Bewilligung
 Die Bewilligung wird erteilt, wenn sich der Bewerber oder die Bewerberin
 über eine Ausbildung ausweist, die die Bereiche medizinisches Grundwissen, Techniken und Verfahren zur Diagnosenstellung, naturheilkundliches
 Grundwissen und Fachwissen umfasst.
-
-6
-
-811.12
+2
 Die praktische Ausbildung in der gewählten Therapie beträgt mindestens
 einen Viertel und höchstens die Hälfte der Ausbildungszeit. Sie kann während der Ausbildung in der Schule als integriertes Praktikum oder ausserhalb der Ausbildung als separates Praktikum absolviert werden.
 3
 Das Departement verfügt Richtlinien für die Beurteilung der Ausbildung
 in qualitativer und quantitativer Hinsicht (Ausbildungsstätten und Mindeststundenzahlen).
-2
-
 § 26bis* Tierheilpraktiker- und -heilpraktikerinnen
 1
 Die §§ 24-26 gelten sinngemäss auch für Tierheilpraktiker- und -heilpraktikerinnen.
 
+7
+
+811.12
 2.4. Andere Berufe der Gesundheitspflege (§ 28 Gesundheitsgesetz)
 2.4.1. Augenoptiker und Augenoptikerinnen
 § 27
@@ -375,9 +412,6 @@ Berufsausübung
 Die Berufsausübung umfasst die im Rahmen des erlernten Berufes erworbenen dentalhygienischen Behandlungen der Zähne.
 2
 Verboten sind Behandlungen medizinischer Risikopatienten und -patientinnen sowie Leitungs-, Lokal- und Oberflächenanästhesien.
-7
-
-811.12
 § 31
 Fachliche Voraussetzungen für die Bewilligung
 1
@@ -387,6 +421,10 @@ a)
 das Diplom einer anerkannten Ausbildungsstätte für Dentalhygiene;
 b)
 eine einjährige praktische unselbständige Tätigkeit nach Diplomabschluss.
+
+8
+
+811.12
 § 32
 Besondere Berufspflichten
 1
@@ -424,12 +462,12 @@ Berufsausübung
 1
 Die Ernährungsberatung umfasst auf ärztliche Anordnung hin oder in
 ärztlichem Auftrag die Beratung und Betreuung von Patienten und Patientinnen, bei denen Ernährungsberatung fachlich angezeigt ist.
-8
+2
+Im Bereich der Gesundheitsvorsorge darf die Ernährungsberatung in eigener Kompetenz ausgeübt werden.
+
+9
 
 811.12
-Im Bereich der Gesundheitsvorsorge darf die Ernährungsberatung in eigener Kompetenz ausgeübt werden.
-2
-
 § 38
 Fachliche Voraussetzungen für die Bewilligung
 1
@@ -476,10 +514,6 @@ Berufsausübung
 1
 Die Bewilligung berechtigt zu Hörprüfungen und zur Anfertigung von
 Hörhilfen.
-
-9
-
-811.12
 § 43
 Fachliche Voraussetzungen für die Bewilligung
 1
@@ -487,9 +521,15 @@ Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin
 nachweist:
 a)
 den eidgenössischen Fähigkeitsausweis als gelernter Hörgeräteakustiker oder als gelernte Hörgeräteakustikerin;
+
+10
+
+811.12
 b)
+
 eine mindestens einjährige unselbständige praktische Tätigkeit nach
 abgeschlossener Lehre.
+
 § 44
 Besondere Berufspflichten
 1
@@ -514,8 +554,7 @@ Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin
 nachweist:
 a)
 das Diplom einer anerkannten Ausbildungsstätte für Gesundheitsund Krankenpflege;
-b)*
-eine mindestens zweijährige unselbständige praktische Tätigkeit.
+b)* eine mindestens zweijährige unselbständige praktische Tätigkeit.
 2.4.9. Leiter und Leiterinnen eines medizinischen Labors
 § 47
 Berufsausübung
@@ -525,15 +564,19 @@ von medizinischen Analysen.
 2
 Verboten sind diagnostische und therapeutische Tätigkeiten an Patienten
 und Patientinnen.
-
-10
-
-811.12
 § 48
 Fachliche Voraussetzungen für die Bewilligung
 1
 Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin die
 Voraussetzungen, die das Bundesrecht für die Betätigung für die Krankenversicherung verlangt, erfüllt1).
+
+1)
+
+SR 832.102.
+
+11
+
+811.12
 2.4.10. Klinische Logopäden und klinische Logopädinnen
 § 49
 Berufsausübung
@@ -575,14 +618,6 @@ Diplomabschluss.
 Berufsausübung
 1
 Die Bewilligung berechtigt zur Anfertigung orthopädischer Hilfsmittel.
-
-1)
-
-SR 832.102.
-
-11
-
-811.12
 § 54
 Fachliche Voraussetzungen für die Bewilligung
 1
@@ -593,6 +628,9 @@ das eidgenössische Fähigkeitszeugnis als Orthopädist oder Orthopädistin;
 b)
 eine mindestens einjährige unselbständige praktische Tätigkeit nach
 der Lehrabschlussprüfung.
+12
+
+811.12
 2.4.13. Osteopathen und Osteopathinnen
 § 55
 Berufsausübung
@@ -619,8 +657,7 @@ Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin
 nachweist:
 a)
 das Diplom einer anerkannten Ausbildungsstätte für Physiotherapie;
-b)*
-eine mindestens zweijährige unselbständige praktische Tätigkeit
+b)* eine mindestens zweijährige unselbständige praktische Tätigkeit
 nach Diplomabschluss.
 2.4.15. Podologen und Podologinnen
 § 59
@@ -629,10 +666,6 @@ Berufsausübung
 Die Podologie umfasst die berufsspezifischen Behandlungen der Füsse.
 2
 Verboten sind orthopädische Eingriffe über das erlernte Berufsziel hinaus.
-
-12
-
-811.12
 § 60
 Fachliche Voraussetzungen für die Bewilligung
 1
@@ -642,6 +675,10 @@ a)
 das Diplom einer anerkannten Ausbildungsstätte für Podologie;
 b)
 eine mindestens einjährige unselbständige praktische Tätigkeit.
+
+13
+
+811.12
 2.4.16. Stillberaterinnen und Stillberater
 § 61
 Berufsausübung
@@ -669,9 +706,8 @@ den Ausweis über eine anerkannte abgeschlossene Spezialausbildung.
 
 2.4.18. Zahntechniker und Zahntechnikerinnen
 § 65
-
 Berufsausübung
-
+1
 Die Bewilligung berechtigt zum Betrieb eines zahntechnischen Labors
 und zum Ausführen zahntechnischer Arbeiten auf Zuweisung eines Zahnarztes oder einer Zahnärztin.
 2
@@ -681,19 +717,20 @@ am Patienten oder an der Patientin. Darunter fallen insbesondere das Beschleifen
 Zahntechnische Arbeiten direkt am Patienten oder an der Patientin sind
 nur auf ausdrückliche Zuweisung des behandelnden Zahnarztes oder der
 behandelnden Zahnärztin erlaubt.
-1
-
 § 66
 Fachliche Voraussetzungen für die Bewilligung
 1
 Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin das
 eidgenössische Fähigkeitszeugnis als Zahntechniker oder Zahntechnikerin
 nachweist.
-13
 
-811.12
+14
+
 3. Spitäler und andere Einrichtungen der
 Gesundheitspflege
+
+811.12
+
 3.1. Allgemeine Bestimmungen*
 § 67* Transplantation
 1
@@ -748,13 +785,11 @@ Die Ethikkommission erstellt jährlich einen Bericht zuhanden des Departementes.
 
 …
 
-14
+15
 
 811.12
-
 3.3. Private Spitäler und andere Einrichtungen der
 Gesundheitspflege (§§ 48 und 57 Gesundheitsgesetz)
-
 § 78
 1. Private Spitäler
 1
@@ -787,18 +822,40 @@ l)
 Hygienekonzept;
 m)
 Organisation des Heilmittelwesens;
-n)
-Umgang mit labilen Blutprodukten.
+n)*
+Umgang mit labilen Blutprodukten;
+o)*
+Auszug aus dem Handelsregister;
+p)*
+Nachweis über den Abschluss einer Haftpflichtversicherung.
 § 79
 2. Andere Einrichtungen der Gesundheitspflege
 1
 Das Bewilligungsgesuch ist schriftlich beim Gesundheitsamt einzureichen.
 2
 § 78 dieser Verordnung findet sinngemäss Anwendung.
+§ 79bis* 2. Fachlich verantwortliche Person
+1
+Die Einrichtungen der Gesundheitspflege werden von einer fachlich verantwortlichen Person geleitet. Die fachlich verantwortliche Person muss
+über eine Bewilligung für die selbständige Tätigkeit im entsprechenden
+Fachgebiet verfügen.
+2
+Die fachlich verantwortliche Person ist für eine einwandfreie Betriebsführung sowie für die Einhaltung der gesetzlichen Vorschriften verantwortlich.
+3
+Die fachlich verantwortliche Person muss die fachgerechte Lagerung,
+Überwachung und Abgabe von Heilmitteln gewährleisten.
+4
+Bei Abwesenheit hat die fachlich verantwortliche Person für eine Stellvertretung zu sorgen. Eine Stellvertretung ist nur durch Personen zulässig,
+welche die Voraussetzungen für eine selbständige Berufsausübung erfüllen.
+
+16
+
+811.12
 
 3.4. Besondere Patientenrechte und -pflichten für
 Spitäler und andere stationäre und teilstationäre
 Einrichtungen (§ 50 Gesundheitsgesetz)
+
 § 80
 1. Besuche
 1
@@ -814,10 +871,6 @@ Der Patient und die Patientin kann sich Besuche verbitten.
 Jeder Patient und jede Patientin kann im Rahmen der Hausordnung seelsorgerische Betreuung beanspruchen.
 2
 Die Fürsorge für Sozial- und Härtefälle ist in Zusammenarbeit mit den bestehenden Fürsorgeeinrichtungen zu gewährleisten.
-
-15
-
-811.12
 § 82
 3. Pflichten
 1
@@ -845,56 +898,44 @@ Insbesondere werden aufgehoben:
 a)
 Verordnung über die Organisation des Sanitätswesens vom 19. Dezember 19381);
 b)
-Verordnung über die Autopsie von Leichen vom 28. Juli 19452);
+Verordnung über die Autopsie von Leichen vom 28. Juli 1945 2);
 c)
-Verordnung über die Chiropraktik vom 2. September 19583);
+Verordnung über die Chiropraktik vom 2. September 1958 3);
 d)
 Verordnung über die Gesundheitskommissionen der Gemeinden
 vom 16. Februar 18834);
-e)
-Regierungsratsbeschluss vom 7. September 1934 betreffend Schularztmusterreglement für die Gemeinden des Kantons Solothurn5);
-f)
-Regierungsratsbeschluss vom 8. Mai 1973 betreffend Verbot von Seriendurchleuchtungen bei Kindern und Jugendlichen6);
-g)
-Verordnung über die Bekämpfung von ansteckenden Krankheiten
-vom 31. Dezember 19367);
-h)
-Vollzugsverordnung zum Gesetz über die Tuberkulosebekämpfung
-vom 31. Juli 19518);
-i)
-Vollzugsverordnung zum Bundesgesetz über Massnahmen gegen
-die Tuberkulose vom 15. April 19399);
-j)
-Verordnung über die Organisation der Spitäler vom 14. November
-199510);
 1)
 2)
 3)
 4)
-5)
-6)
-7)
-8)
-9)
-10)
-
-16
 
 GS 74, 417 (BGS 811.12).
 GS 76, 361 (BGS 811.153).
 GS 81, 73 (BGS 811.262).
 GS 59, 223 (BGS 815.112).
-GS 73, 155 (BGS 815.122)
-GS 86, 142 (BGS 815.123).
-GS 73, 661 (BGS 816.112).
-GS 78, 206 (BGS 816.122).
-GS 74, 505 (BGS 816.123).
-GS 93, 676 (BGS 817.30).
+
+17
 
 811.12
+e)
+f)
+g)
+h)
+i)
+j)
 k)
 
-Verordnung über den Psychiatrischen Dienst für Kinder und Jugendliche (PDKJ) des Kantons Solothurn vom 3. November 198111).
+Regierungsratsbeschluss vom 7. September 1934 betreffend Schularztmusterreglement für die Gemeinden des Kantons Solothurn 1);
+Regierungsratsbeschluss vom 8. Mai 1973 betreffend Verbot von Seriendurchleuchtungen bei Kindern und Jugendlichen 2);
+Verordnung über die Bekämpfung von ansteckenden Krankheiten
+vom 31. Dezember 19363);
+Vollzugsverordnung zum Gesetz über die Tuberkulosebekämpfung
+vom 31. Juli 19514);
+Vollzugsverordnung zum Bundesgesetz über Massnahmen gegen
+die Tuberkulose vom 15. April 19395);
+Verordnung über die Organisation der Spitäler vom 14. November
+19956);
+Verordnung über den Psychiatrischen Dienst für Kinder und Jugendliche (PDKJ) des Kantons Solothurn vom 3. November 1981 7).
 
 § 85
 2. Inkrafttreten
@@ -904,115 +945,164 @@ bleibt das Einspruchsrecht des Kantonsrates.
 Die Einspruchsfrist ist am 16. September 1999 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 24. September 1999.
 
-11)
-
-GS 88, 785 (BGS 815.152).
-
-17
-
-811.12
-Änderungstabelle - Nach Beschluss
-Beschluss
-12.12.2005
-12.12.2005
-12.12.2005
-
-Inkrafttreten
-01.04.2006
-01.04.2006
-01.04.2006
-
-Element
-§ 15
-§ 16
-§ 17
-
-12.12.2005
-12.12.2005
-12.12.2005
-12.12.2005
-12.12.2005
-12.12.2005
-12.12.2005
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-
-§ 17bis
-§ 26bis
-Titel 2.4.8.
-§ 46 Abs. 1, b)
-Titel 2.4.11.
-§ 52 Abs. 1, a)
-§ 58 Abs. 1, b)
-§ 3 Abs. 2, f)
-§ 11
-§ 16 Abs. 4
-§ 24 Abs. 2
-§ 33
-§ 63
-§ 64
-Titel 3.1.
-§ 67
-§ 68
-§ 69
-§ 70
-Titel 3.2.
-§ 71
-§ 72
-§ 73
-§ 74
-§ 75
-§ 76
-§ 77
+1)
+2)
+3)
+4)
+5)
+6)
+7)
 
 18
 
+GS 73, 155 (BGS 815.122)
+GS 86, 142 (BGS 815.123).
+GS 73, 661 (BGS 816.112).
+GS 78, 206 (BGS 816.122).
+GS 74, 505 (BGS 816.123).
+GS 93, 676 (BGS 817.30).
+GS 88, 785 (BGS 815.152).
+
+811.12
+* Änderungstabelle - Nach Beschluss
+Beschluss
+12.12.2005
+12.12.2005
+12.12.2005
+
+Inkrafttreten
+01.04.2006
+01.04.2006
+01.04.2006
+
+Element
+§ 15
+§ 16
+§ 17
+
+12.12.2005
+12.12.2005
+12.12.2005
+12.12.2005
+12.12.2005
+12.12.2005
+12.12.2005
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+
+01.04.2006
+01.04.2006
+01.04.2006
+01.04.2006
+01.04.2006
+01.04.2006
+01.04.2006
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+§ 17bis
+§ 26bis
+Titel 2.4.8.
+§ 46 Abs. 1, b)
+Titel 2.4.11.
+§ 52 Abs. 1, a)
+§ 58 Abs. 1, b)
+§ 3 Abs. 2, f)
+§ 11
+§ 16 Abs. 4
+§ 24 Abs. 2
+§ 33
+§ 63
+§ 64
+Titel 3.1.
+§ 67
+§ 68
+§ 69
+§ 70
+Titel 3.2.
+§ 71
+§ 72
+§ 73
+§ 74
+§ 75
+§ 76
+§ 77
+§ 8 Abs. 2
+§ 11 Abs. 1
+§ 11 Abs. 1, a)
+§ 11 Abs. 1, b)
+§ 11 Abs. 1, c)
+§ 11 Abs. 1, d)
+§ 11 Abs. 2
+§ 16 Abs. 4
+§ 17ter
+§ 78 Abs. 2, n)
+§ 78 Abs. 2, o)
+§ 78 Abs. 2, p)
+§ 79bis
+
 Änderung
 totalrevidiert
 totalrevidiert
@@ -1045,37 +1135,89 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
--
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+
+19
 
 811.12
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 3 Abs. 2, f)
+§ 8 Abs. 2
 § 11
+§ 11 Abs. 1
+§ 11 Abs. 1, a)
+§ 11 Abs. 1, b)
+§ 11 Abs. 1, c)
+§ 11 Abs. 1, d)
+§ 11 Abs. 2
 § 15
 § 16
+§ 16 Abs. 4
 § 16 Abs. 4
 § 17
 
 Beschluss
 27.03.2007
+18.09.2012
 27.03.2007
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
 12.12.2005
 12.12.2005
 27.03.2007
+18.09.2012
 12.12.2005
 
 Inkrafttreten
 01.07.2007
+01.01.2013
 01.07.2007
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.04.2006
 01.04.2006
 01.07.2007
+01.01.2013
 01.04.2006
 
 § 17bis
+§ 17ter
 § 24 Abs. 2
 § 26bis
 § 33
@@ -1099,8 +1241,13 @@ Titel 3.2.
 § 75
 § 76
 § 77
+§ 78 Abs. 2, n)
+§ 78 Abs. 2, o)
+§ 78 Abs. 2, p)
+§ 79bis
 
 12.12.2005
+18.09.2012
 27.03.2007
 12.12.2005
 27.03.2007
@@ -1124,8 +1271,13 @@ Titel 3.2.
 27.03.2007
 27.03.2007
 27.03.2007
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
 
 01.04.2006
+01.01.2013
 01.07.2007
 01.04.2006
 01.07.2007
@@ -1149,16 +1301,31 @@ Titel 3.2.
 01.07.2007
 01.07.2007
 01.07.2007
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+20
 
 Änderung
 geändert
+eingefügt
+totalrevidiert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 totalrevidiert
 totalrevidiert
-totalrevidiert
+geändert
 geändert
 Sachüberschrift
 geändert
 eingefügt
+eingefügt
 geändert
 eingefügt
 totalrevidiert
@@ -1182,8 +1349,22 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
--
-
-19
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
