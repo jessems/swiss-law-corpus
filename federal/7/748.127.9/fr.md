@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/657"
 title: "Ordonnance du DETEC du 14 octobre 2008 relative à l'exploitation d'hélicoptères pour le transport commercial de personnes ou de marchandises (OJAR-OPS 3)"
 short: "OJAR-OPS 3"
 lang: "fr"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/657/20081101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-657-20081101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/657/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-657-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DETEC
 relative à l’exploitation d’hélicoptères pour le transport
 commercial de personnes ou de marchandises
 (OJAR-OPS 3)
-du 14 octobre 2008 (Etat le 1er novembre 2008)
+du 14 octobre 2008 (Etat le 1er janvier 2013)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication (DETEC),
@@ -306,7 +306,7 @@ initiale (Initial Training) doit être décrite dans l’OM.
 
 Sont réputées comme telles en particulier les directives de l’ABC des assistants de
 vol9 et, le cas échéant, les directives complémentaires des autorités (p. ex. Suva,
-Office fédéral de la formation professionnelle et de la technologie).
+Secrétariat d’Etat à la formation, à la recherche et à l’innovation10).
 Art. 14
 
 Manuels registres et relevés (JAR-OPS 3, sous-partie P)
@@ -318,7 +318,7 @@ JAROPS 3, sous-partie P, 3.1040 peuvent se baser sur les manuels standard. Les
 manuels doivent être adaptés aux besoins des opérations de vol.
 
 2 Les manuels sont rédigés dans une langue officielle ou en anglais. Le ch. 3.1.4
-ORE I10 est applicable.
+ORE I11 est applicable.
 
 Art. 15
 
@@ -331,10 +331,7 @@ Art. 16
 
 Modification du droit en vigueur
 
-L’ordonnance du DETEC du 23 novembre 1973 sur les règles d’exploitation dans le
-trafic aérien commercial11 est modifiée comme suit:
-Ch. 2.1.1.2
-…
+…12
 Art. 17
 
 Entrée en vigueur
@@ -345,11 +342,14 @@ La présente ordonnance entre en vigueur le 1er novembre 2008.
 9
 10
 11
+12
 
 RS 748.127.1
 Les directives de l’«ABC des assistants de vol» peuvent être obtenues auprès de l’OFAC.
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 RS 748.127.1
-RS 748.127.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+La mod. peut être consultée au RO 2008 4699.
 
 5
 
@@ -444,8 +444,9 @@ le maintien du vol en cas de panne de moteur n’est pas garanti;
 10. Petit hélicoptère (small helicopter): hélicoptère monomoteur dont la masse
 maximale au décollage est inférieure ou égale à 3175 kg, dirigé par un pilote
 et dont la configuration maximale approuvée en sièges passagers est inférieure ou égale à neuf;
-11. Place d’atterrissage d’intérêt public (public interest site): place d’atterrissage, en particulier les places d’atterrissages d’hôpitaux, utilisée en priorité
-pour des opérations d’intérêt public;
+11. Place d’atterrissage d’intérêt public (public interest site): place
+d’atterrissage, en particulier les places d’atterrissages d’hôpitaux, utilisée en
+priorité pour des opérations d’intérêt public;
 12. Travail aérien (aerial work): activité aérienne au cours de laquelle un aéronef est utilisé pour des services spécialisés, notamment:
 a. vol assuré à des fins agricoles ou de construction, à des fins de largage
 de parachutistes, de lutte contre le feu, de déclenchement artificiel
@@ -454,9 +455,9 @@ d’évacuation ainsi que les vols assurés au service de la sécurité publique
 b. vol effectué avant, pendant et après des activités de travail aérien lorsqu’ils sont directement liés à ces dernières, étant entendu que six personnes au maximum sont transportées, en plus des membres de
 l’équipage de conduite et des assistants de vol;
 13. Manuel d’exploitation (Operating Manual, OM): manuel d’exploitation au
-sens de l’ORE I12.
+sens de l’ORE I13.
 
-12
+13
 
 RS 748.127.1
 
@@ -494,9 +495,9 @@ entreprises de transport aérien tiennent une statistique des opérations.
 et (2) ne s’appliquent pas aux opérations SMUH.
 2.5 En dérogation à l’appendice 1 au règlement JAR-OPS 3, sous-partie B,
 3.005(d), sous-paragraphe (c)(4)(i), les minimums de plafond ou de visibilité
-applicables aux opérations SMUH sont régis par l’art. 38, al. 1, ORA13.
+applicables aux opérations SMUH sont régis par l’art. 38, al. 1, ORA14.
 
-13
+14
 
 8
 
@@ -508,7 +509,8 @@ ou de marchandises
 748.127.9
 
 2.6 En dérogation aux dispositions de l’appendice 1 au règlement JAR-OPS 3,
-sous-partie B, 3.005(d), sous-par. (c)(3)(ii) et (iii), un programme de formation SMUH peut être décrit dans l’OM. Ce programme requiert l’approbation de l’OFAC.
+sous-partie B, 3.005(d), sous-par. (c)(3)(ii) et (iii), un programme de formation SMUH peut être décrit dans l’OM. Ce programme requiert
+l’approbation de l’OFAC.
 2.7 En dérogation à l’appendice 1 au règlement JAR-OPS 3, sous-partie B,
 3.005(d), sous-paragraphe (d)(2), les équipements de communication usuels
 pourront continuer à être utilisés dans le cadre des opérations SMUH.

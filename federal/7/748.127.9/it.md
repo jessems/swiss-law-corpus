@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/657"
 title: "Ordinanza del DATEC del 14 ottobre 2008 concernente l'esercizio di elicotteri per il trasporto commerciale di persone o merci (OJAR-OPS 3)"
 short: "OJAR-OPS 3"
 lang: "it"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/657/20081101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-657-20081101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/657/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-657-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DATEC
 concernente l’esercizio di elicotteri per il trasporto
 commerciale di persone o merci
 (OJAR-OPS 3)
-del 14 ottobre 2008 (Stato 1° novembre 2008)
+del 14 ottobre 2008 (Stato 1° gennaio 2013)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni (DATEC),
@@ -295,7 +295,7 @@ per il traffico aereo commerciale (ONE I).
 iniziale (Initial Training) deve essere descritta nei manuali operativi (OM).
 3 La formazione degli assistenti di volo è disciplinata dal «Manuale dell’assistente
 di volo»9, nonché da eventuali direttive supplementari delle autorità (ad es. INSAI,
-Ufficio federale della formazione professionale e della tecnologia).
+Segreteria di Stato per la formazione, la ricerca e l’innovazione10).
 Art. 14
 
 Manuali operativi, libri di bordo e registrazioni
@@ -306,7 +306,7 @@ Manuali operativi, libri di bordo e registrazioni
 sottoparte P, 3.1040 possono basarsi sui manuali standard. Essi devono essere adattati alle esigenze delle imprese di volo.
 2 I manuali devono essere redatti in una lingua ufficiale o in inglese. È applicabile il
 
-numero 3.1.4 ONE I10.
+numero 3.1.4 ONE I11.
 Art. 15
 
 Disposizioni transitorie
@@ -317,10 +317,7 @@ Art. 16
 
 Modifica del diritto vigente
 
-L’ordinanza del DATEC del 23 novembre 197311 concernente le norme d’esercizio
-per il traffico aereo commerciale è modificata come segue:
-N. 2.1.1.2
-…
+…12
 Art. 17
 Entrata in vigore
 La presente ordinanza entra in vigore il 1° novembre 2008.
@@ -328,12 +325,17 @@ La presente ordinanza entra in vigore il 1° novembre 2008.
 8
 9
 10
+
 11
+12
 
 RS 748.127.1
 Il «Manuale dell’assistente di volo» può essere ordinato presso l’UFAC.
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
 RS 748.127.1
-RS 748.127.1. La modifica qui appresso è inserita nel testo menzionato.
+La mod. può essere consultata alla RU 2008 4699.
 
 5
 
@@ -432,9 +434,9 @@ a. i voli per scopi agricoli o edili, per trasportare paracadutisti e carichi
 esterni (merci), per spegnere incendi, distaccare artificialmente valanghe ed evacuare, per la polverizzazione/spargimento, per servizi fotografici e riprese aeree, per garantire la sorveglianza e la sicurezza pubblica,
 b. i voli effettuati prima, durante e dopo le attività di lavoro aereo, in relazione a queste ultime, durante i quali sono trasportati al massimo 6 passeggeri oltre ai membri dell’equipaggio e agli assistenti di volo;
 13. manuale d’esercizio (Operating Manual, OM): manuale d’esercizio ai sensi
-dell’ONE I12.
+dell’ONE I13.
 
-12
+13
 
 RS 748.127.1
 
@@ -471,9 +473,9 @@ approvati dall’UFAC. Le imprese di trasporto aereo devono stilare una statisti
 virtù dell’art. 10 l’UFAC può decretare che le sezioni (c)(1) e (2) non vengono applicate alle operazioni HEMS.
 2.5 In deroga all’appendice 1 al paragrafo JAR-OPS 3, sottoparte B, 3.005(d),
 sezione (c)(4)(i), i valori minimi di visibilità e di distanza dalle nuvole
-applicabili alle operazioni HEMS sono disciplinati dall’articolo 38 capoverso 1 ONCA13.
+applicabili alle operazioni HEMS sono disciplinati dall’articolo 38 capoverso 1 ONCA14.
 
-13
+14
 
 8
 
@@ -547,7 +549,8 @@ vengono applicate alle operazioni HEMS.
 
 6. Operazioni con il verricello (HHO),
 appendice 1 al paragrafo JAR-OPS 3, sottoparte B, 3.005(h)
-Per le operazioni con il verricello (HHO) si applicano le seguenti deroghe all’appendice 1 al paragrafo JAR-OPS 3, sottoparte B, 3.005(h):
+Per le operazioni con il verricello (HHO) si applicano le seguenti deroghe
+all’appendice 1 al paragrafo JAR-OPS 3, sottoparte B, 3.005(h):
 6.1 In deroga all’appendice 1 al paragrafo JAR-OPS 3, sottoparte B, 3.005(h),
 sezione (d), le operazioni con il verricello devono essere effettuate con
 elicotteri della categoria A o con certificazione equivalente. L’UFAC può
