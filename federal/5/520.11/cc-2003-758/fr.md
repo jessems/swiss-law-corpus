@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/758"
 title: "Ordonnance du 5 décembre 2003 sur la protection civile (OPCi)"
 short: "OPCi"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection civile
 520.11
 
 (OPCi)
-du 5 décembre 2003 (Etat le 1er janvier 2012)
+du 5 décembre 2003 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 75, al. 1, de la loi du 4 octobre 2002 sur la protection de la population
@@ -38,13 +38,16 @@ parvenir une demande écrite à l’autorité3 cantonale responsable de la prote
 civile.
 2 Les personnes dont la demande d’admission au service volontaire de la protection
 
-civile est acceptée sont des conscrits aux termes de l’ordonnance du 10 avril 2002
-sur le recrutement4. Les personnes qui ont déjà participé à un recrutement ne doivent
-pas répéter la procédure.
+civile a été acceptée sont des conscrits aux termes de l’ordonnance du 10 avril 2002
+sur le recrutement4. Elles sont convoquées à une journée d’examen médical et
+d’appréciation médicale si elles ont déjà participé au recrutement.5
 3 Le service volontaire dans la protection civile est valable uniquement dans le can-
 
 ton qui a statué sur l’admission.
 4 Le canton peut inviter les volontaires à une journée d’information.
+5 La personne déclarée inapte au service de protection civile ne peut pas effectuer de
+
+service volontaire dans la protection civile.6
 
 RO 2003 5147
 1
@@ -57,6 +60,12 @@ Nouvelle expression selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis l
 1er janv. 2012 (RO 2011 5903). Il a été tenu compte de cette mod. dans tout le texte.
 4
 RS 511.11
+5
+Nouvelle teneur selon le ch. 3 de l’annexe 2 à l’O du 14 nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6493).
+6
+Introduit par le ch. 3 de l’annexe 2 à l’O du 14 nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6493).
 
 1
 
@@ -88,7 +97,7 @@ précisent quelles sont les professions pouvant user de ce droit. Il convient d�
 3 Les personnes qui ne sont plus nécessaires aux organisations partenaires sont réin-
 
 tégrées dans la protection civile.
-Art. 35
+Art. 37
 
 Exclusion
 (art. 21 LPPCi)
@@ -118,7 +127,7 @@ civile si sa conduite a été irréprochable. En vue de la réintégration de la
 concernée, l’autorité cantonale responsable de la protection civile peut demander des
 rapports de police à son sujet.
 
-5
+7
 
 2
 
@@ -131,22 +140,21 @@ Ordonnance
 
 Section 2
 
-Solde6
-
+Solde8
 (art. 22 LPPCi)
 
 Art. 4
 
-…7
+…9
 
 1 Donnent droit à la solde:
 
-a.8 les services accomplis dans le cadre de la protection civile suite à une
+a.10 les services accomplis dans le cadre de la protection civile suite à une
 convocation aux termes des art. 27 et 27a LPPCi;
 b.
 
 les services accomplis dans le cadre de la protection civile aux termes des
-art. 33 à 37 LPPCi9;
+art. 33 à 37 LPPCi11;
 
 c.
 
@@ -156,7 +164,7 @@ les services d’instruction selon l’art. 39, al. 2 LPPCi.
 
 tes de la solde militaire. Le Département fédéral de la défense, de la protection de la
 population et des sports (département) fixe les fonctions, les grades et les montants
-de la solde.10
+de la solde.12
 3 La personne astreinte a droit à la solde pour un jour si elle effectue au moins huit
 heures de service. La personne libérée du service à titre anticipé a droit à la solde
 jusqu’au jour de sa libération inclus.
@@ -164,7 +172,7 @@ jusqu’au jour de sa libération inclus.
 
 vertu d’une seule et même disposition de la LPPCi et dont la durée est d’au moins
 deux heures consécutives chacun est versée à la fin de l’année civile; huit heures ou
-un reste d’au moins deux heures donnent droit à une solde journalière.11
+un reste d’au moins deux heures donnent droit à une solde journalière.13
 5 Toute personne bénéficiant d’un congé au sens de l’art. 10 ou d’un congé durant le
 
 week-end a droit à la solde.
@@ -173,12 +181,12 @@ week-end a droit à la solde.
 en congé inclus.
 7 Le droit à la solde s’éteint une année après la fin du service concerné.
 
-6
-7
 8
 9
 10
 11
+12
+13
 
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5903).
@@ -216,7 +224,7 @@ Accomplissement de services d’instruction
 
 Le service d’instruction est considéré comme accompli lorsque la personne astreinte
 a effectué 90 % de la période d’instruction prévue au programme d’instruction.
-Art. 6a12
+Art. 6a14
 
 Ajournement de services d’instruction
 (art. 38, al. 4, LPPCi)
@@ -231,7 +239,7 @@ l’ajournement de son service.
 2 L’autorité chargée de la convocation statue sur les demandes.
 3 Tant que l’ajournement n’a pas été accordé, l’obligation d’entrer en service subsiste.
 
-Art. 6b13
+Art. 6b15
 
 Convocation en vue d’interventions
 (art. 27 et 27a LPPCi)
@@ -240,7 +248,7 @@ Seules peuvent être convoquées en vue d’interventions les personnes astreint
 ont suivi au moins l’instruction de base au sens de l’art. 33 LPPCi.
 Art. 7
 
-Obligation d’entrer en service14
+Obligation d’entrer en service16
 (art. 27, 27a et 38 LPPCi)
 
 En cas de convocation, la personne astreinte doit entrer en service conformément
@@ -253,9 +261,9 @@ Toute personne qui ne peut entrer en service pour des raisons de santé doit ave
 dans les plus brefs délais, l’autorité chargée de la convocation et lui envoyer son
 livret de service et un certificat médical sous pli fermé.
 
-12
-13
 14
+15
+16
 
 4
 
@@ -270,7 +278,7 @@ Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
 
 Ordonnance
 
-Art. 915
+Art. 917
 Art. 10
 
 Congé
@@ -283,7 +291,7 @@ demande doit être motivée. Nul ne peut exiger un congé.
 3 Le responsable du service de protection civile statue sur les demandes écrites qui
 
 parviennent en cours de service.
-Art. 1116
+Art. 1118
 
 Prestations de service en faveur de l’employeur
 
@@ -306,23 +314,23 @@ techniques particulières.
 2 En cas de service effectué au sein de l’administration fédérale de la protection
 
 civile, la Confédération supporte la totalité des coûts.
-Art. 1317
+Art. 1319
 
 Communication des données
 
 L’office fédéral met à la disposition de l’autorité cantonale responsable de la protection civile les données du recrutement saisies dans le Système d’information central
 de la protection civile (SICEP).
 
-15
-16
-
 17
+18
+
+19
 
 Abrogé par le ch. I de l’O du 30 nov. 2011, avec effet au le 1er janv. 2012
 (RO 2011 5903).
 Nouvelle teneur selon l’art. 15 de l’O du 6 juin 2008 sur les interventions de la protection
-civile en faveur de la collectivité, en vigueur depuis le 1er juillet 2008 (RO 2008 2887,
-2010 3265).
+civile en faveur de la collectivité, en vigueur depuis le 1er juil. 2008 (RO 2008 2887, 2010
+3265).
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5903).
 
@@ -332,7 +340,7 @@ Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
 
 Protection de la population et protection civile
 
-Chapitre 2a18
+Chapitre 2a20
 Art. 13a
 
 Instruction
@@ -358,7 +366,7 @@ Chapitre 3
 
 Matériel
 
-Art. 1419
+Art. 1421
 
 Matériel relevant de la compétence de la Confédération
 (art. 43 LPPCi)
@@ -381,7 +389,7 @@ b.
 
 du matériel additionnel requis pour le cas d’un conflit armé.
 
-Art. 14a20
+Art. 14a22
 
 Matériel relevant de la compétence des cantons
 (art. 43a LPPCi)
@@ -390,9 +398,9 @@ L’office fédéral peut conclure des accords avec tous les cantons ou avec cer
 d’entre eux concernant la fourniture de prestations en rapport avec le matériel
 d’intervention et l’équipement personnel des personnes astreintes.
 
-18
-19
 20
+21
+22
 
 6
 
@@ -407,7 +415,7 @@ Introduit par le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 
 
 Ordonnance
 
-Art. 15 et 1621
+Art. 15 et 1623
 
 Chapitre 4
 Section 1
@@ -415,13 +423,13 @@ Art. 17
 
 Ouvrages de protection
 Abris
-Nombre de places protégées22
+Nombre de places protégées24
 (art. 46 LPPCi)
 
 1 Le nombre de places protégées à réaliser obligatoirement dans les nouveaux im-
 
 meubles est déterminé comme suit:
-a.23 pour les maisons d’habitation comptant au moins 38 pièces: deux places protégées pour trois pièces;
+a.25 pour les maisons d’habitation comptant au moins 38 pièces: deux places protégées pour trois pièces;
 b.
 
 pour les hôpitaux, les homes pour personnes âgées et les établissements médico-sociaux: une place protégée par lit de patient.
@@ -451,14 +459,14 @@ les places protégées pour lesquelles des contributions de remplacement ont
 
 5 % des coûts de construction de l’immeuble, le nombre de places protégées est
 réduit proportionnellement. S’il reste alors moins de 25 places protégées, le propriétaire doit verser une contribution de remplacement conformément à l’art. 46, al. 1,
-LPPCi.24
+LPPCi.26
 
-21
-22
 23
 24
+25
+26
 
-Abrogé selon le ch. I de l’O du 30 nov. 2011, avec effet au le 1er janv. 2012
+Abrogés selon le ch. I de l’O du 30 nov. 2011, avec effet au le 1er janv. 2012
 (RO 2011 5903).
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5903).
@@ -476,7 +484,7 @@ Protection de la population et protection civile
 6 Dans les communes ou les zones d’appréciation de moins de 1000 habitants, les
 
 cantons peuvent ordonner la réalisation d’abris également lorsque le nombre de
-pièces est inférieur à 38.25
+pièces est inférieur à 38.27
 Art. 18
 
 Exceptions
@@ -485,7 +493,7 @@ Exceptions
 
 truit. Cela s’applique en particulier aux bâtiments situés dans des zones spécialement
 menacées, par exemple dans des régions à forte densité de constructions ou très
-exposées aux incendies.26
+exposées aux incendies.28
 2 Les cantons peuvent en outre ordonner qu’aucun abri ne soit construit dans les
 
 bâtiments isolés dans lesquels des personnes ne séjournent que temporairement. Les
@@ -503,7 +511,7 @@ travaux du premier projet de construction concerné.
 3 Une sûreté équivalant à la contribution de remplacement doit être versée avant le
 
 début de la construction de chaque bâtiment.
-Art. 2027
+Art. 2029
 
 Gestion de la construction d’abris et attribution à la population
 (art. 47, al. 1, LPPCi)
@@ -521,9 +529,9 @@ est considéré comme couvert lorsqu’il existe, pour l’ensemble de la popula
 résidante permanente de cette zone, des places protégées dans des abris qui répondent aux exigences minimales définies à l’art. 37. Les places protégées au sens de
 l’art. 17, al. 1, let. b, ne sont pas prises en compte dans le calcul.
 
-25
-26
 27
+28
+29
 
 8
 
@@ -538,7 +546,7 @@ Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
 
 Ordonnance
 
-Art. 2128
+Art. 2130
 
 Contributions de remplacement
 (art. 46 LPPCi)
@@ -571,7 +579,7 @@ b.
 c.
 
 à d’autres mesures de protection civile, en particulier au contrôle périodique
-des abris ou à l’acquisition de matériel de protection civile.29
+des abris ou à l’acquisition de matériel de protection civile.31
 
 2 Les cantons contrôlent la perception et l’utilisation des contributions de remplace-
 
@@ -593,8 +601,8 @@ au paiement n’est domiciliée en Suisse.
 
 a.
 
-28
-29
+30
+31
 
 à chaque fois qu’un acte officiel visant à fixer ou à recouvrer la contribution
 de remplacement est porté à la connaissance d’une personne tenue au paiement;
@@ -636,7 +644,7 @@ Approbation des projets
 2 L’approbation des projets d’abris à réaliser dans des immeubles appartenant à la
 
 Confédération et des abris pour biens culturels incombe à l’office fédéral.
-Art. 2630
+Art. 2632
 
 Equipement des abris
 (art. 46 LPPCi)
@@ -666,7 +674,7 @@ l’office fédéral qui décrivent les caractéristiques des abris.
 
 biens culturels situés dans des immeubles appartenant à la Confédération.
 
-30
+32
 
 10
 
@@ -714,7 +722,7 @@ il y a un excédent de places protégées, ou si
 
 d.
 
-la modernisation occasionne des coûts excessifs.31
+la modernisation occasionne des coûts excessifs.33
 
 3 Si
 
@@ -733,7 +741,7 @@ Section 2
 
 Constructions protégées
 
-Art. 3032
+Art. 3034
 
 Planification des besoins, type, volume et affectation
 des constructions protégées
@@ -742,8 +750,8 @@ des constructions protégées
 L’office fédéral définit les orientations générales de la planification cantonale des
 besoins et édicte les instructions requises concernant le type, le volume et l’affectation des constructions protégées.
 
-31
-32
+33
+34
 
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5903).
@@ -756,7 +764,7 @@ Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
 
 Protection de la population et protection civile
 
-Art. 3133
+Art. 3135
 
 Unités d’hôpital protégées et centres sanitaires protégés
 (art. 53 LPPCi)
@@ -802,7 +810,7 @@ protégées.
 
 rement la demande de prise en charge:
 
-33
+35
 
 12
 
@@ -831,7 +839,7 @@ d.
 si les conditions et les charges n’ont pas été respectées; le non-respect doit
 être établi par une décision exécutoire.
 
-4 et 5 …34
+4 et 5 …36
 6 Le droit à la prise en charge des frais supplémentaires par la Confédération s’éteint
 
 lorsque la réalisation du projet de construction ne commence pas dans les deux ans
@@ -875,7 +883,7 @@ assurer que les constructions protégées sont opérationnelles en cas de confli
 le versement de la contribution forfaitaire peut être suspendu jusqu’à leur élimination.
 3 L’office fédéral peut refuser le versement de la contribution forfaitaire:
 
-34
+36
 
 a.
 
@@ -899,7 +907,7 @@ Protection de la population et protection civile
 si les conditions et les charges ne sont pas respectées; le non-respect doit être
 établi par une décision exécutoire.
 
-4 et 5 …35
+4 et 5 …37
 
 Section 3
 
@@ -936,7 +944,7 @@ l’al. 1, let. a, peuvent être réduites.
 concernant l’équipement des ouvrages de protection.
 Art. 38
 
-Entretien36
+Entretien38
 (art. 48a LPPCi)
 
 Les propriétaires des ouvrages de protection veillent à l’entretien de ces derniers
@@ -949,9 +957,9 @@ Les ouvrages de protection peuvent être utilisés à des fins étrangères à l
 civile à la condition qu’ils puissent être rendus opérationnels au plus tard immédiatement après la décision de renforcer la protection de la population pour cause de
 conflit armé.
 
-35
+37
 
-36
+38
 
 14
 
@@ -965,7 +973,7 @@ Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
 
 Ordonnance
 
-Art. 39a37
+Art. 39a39
 
 Désaffectation d’abris publics ou de constructions protégées
 (art. 49 et 55 LPPCi)
@@ -985,10 +993,10 @@ Répartition des coûts
 ges conformément à l’art. 60, al. 2, LPPCi.
 2 Les cantons règlent la répartition des coûts entre eux et les communes.
 
-Chapitre 638 Systèmes d’information et protection des données39
+Chapitre 640 Systèmes d’information et protection des données41
 Section 1
-Système d’information central de la protection civile40
-(Art. 72, al. 1, LPPCi)
+Système d’information central de la protection civile42
+(art. 72, al. 1, LPPCi)
 
 Art. 40a
 
@@ -996,7 +1004,7 @@ Organe responsable
 
 L’office fédéral exploite le Système d’information central de la protection civile
 (SICEP).
-Art. 40b41
+Art. 40b43
 
 Données saisies dans le SICEP
 
@@ -1008,16 +1016,16 @@ Collecte des données
 L’office fédéral collecte les données destinées à être versées au SICEP auprès du
 commandement du recrutement et des personnes astreintes.
 
-37
-38
 39
 40
 41
+42
+43
 
 Introduit par le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5903).
-Introduit par le ch. 7 de l'annexe 36 à l'O du 16 déc. 2009 sur les systèmes d'information
-de l'armée, en vigueur depuis le 1er janv. 2010 (RO 2009 6667).
+Introduit par le ch. 7 de l’annexe 36 à l’O du 16 déc. 2009 sur les systèmes d’information
+de l’armée, en vigueur depuis le 1er janv. 2010 (RO 2009 6667).
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5903).
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le
@@ -1042,11 +1050,10 @@ Conservation des données
 Les données personnelles du SICEP sont conservées pendant dix ans à compter de la
 libération de l’obligation de servir dans la protection civile.
 
-Section 242
+Section 244
 
 Système de gestion des cours
-
-(Art. 72, al. 1bis, LPPCi)
+(art. 72, al. 1bis, LPPCi)
 
 Art. 40f
 
@@ -1072,7 +1079,7 @@ Conservation des données
 Les données personnelles du système de gestion des cours sont conservées pendant
 dix ans à compter de la fin d’un cours.
 
-Section 343
+Section 345
 
 Communication des évaluations relatives à l’instruction
 
@@ -1084,8 +1091,8 @@ Les personnes participant à un cours d’instruction de la Confédération d’
 cinq jours seront, à la fin du cours, évaluées quant à leur aptitude à servir comme
 cadres ou comme spécialistes.
 
-42
-43
+44
+45
 
 16
 
@@ -1105,7 +1112,7 @@ Communication du résultat de l’évaluation
 L’office fédéral met les évaluations visées à l’art. 40j à la disposition des autorités
 cantonales responsables de l’instruction.
 
-Chapitre 744 Dispositions finales
+Chapitre 746 Dispositions finales
 Art. 41
 
 Exécution, prescriptions et contrôles
@@ -1127,44 +1134,44 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-44
-45
 46
 47
 48
 49
 50
 51
+52
+53
 
 a.
 
-l’ordonnance du 19 octobre 1994 sur la protection civile45;
+l’ordonnance du 19 octobre 1994 sur la protection civile47;
 
 b.
 
 l’ordonnance du 29 novembre 1996 concernant le personnel de réserve de la
-protection civile46;
+protection civile48;
 
 c.
 
-l’ordonnance du 19 octobre 1994 sur le calcul forfaitaire des subventions fédérales en matière de protection civile47;
+l’ordonnance du 19 octobre 1994 sur le calcul forfaitaire des subventions fédérales en matière de protection civile49;
 
 d.
 
-l’ordonnance du 27 novembre 1978 sur les constructions de protection civile48;
+l’ordonnance du 27 novembre 1978 sur les constructions de protection civile50;
 
 e.
 
-l’ordonnance du 19 octobre 1994 sur les normes d’efficacité des constructions de protection civile49;
+l’ordonnance du 19 octobre 1994 sur les normes d’efficacité des constructions de protection civile51;
 
 f.
 
 l’ordonnance du 19 octobre 1994 concernant les degrés de fonction et les
-montants de la solde dans la protection civile50;
+montants de la solde dans la protection civile52;
 
 g.
 
-l’ordonnance du 19 octobre 1994 sur les contrôles de la protection civile51;
+l’ordonnance du 19 octobre 1994 sur les contrôles de la protection civile53;
 
 Anciennement chap. 6.
 [RO 1994 2646, 1997 2779 ch. II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 al.1,
@@ -1184,11 +1191,11 @@ Protection de la population et protection civile
 
 h.
 
-l’ordonnance du 19 octobre 1994 concernant l’exemption du service de protection civile52;
+l’ordonnance du 19 octobre 1994 concernant l’exemption du service de protection civile54;
 
 i.
 
-l’ordonnance du 19 octobre 1994 concernant la liste du matériel de la protection civile53.
+l’ordonnance du 19 octobre 1994 concernant la liste du matériel de la protection civile55.
 
 Art. 43
 
@@ -1196,8 +1203,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-52
-53
+54
+55
 
 18
 
@@ -1207,7 +1214,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2004.
 Ordonnance
 
 520.11
-Annexe 154
+Annexe 156
 (art. 40b)
 
 Données figurant dans le SICEP
@@ -1265,7 +1272,7 @@ Incorporation, grade, fonction, instruction et prestations
 21. Ecole
 22. Date d’entrée au cours
 23. Date de libération du cours
-54
+56
 
 Anciennement annexe unique. Introduite par le ch. 7 de l’annexe 36 à l’O du 16 déc. 2009
 sur les systèmes d’information de l’armée (RO 2009 6667). Nouvelle teneur selon le
@@ -1295,7 +1302,7 @@ Données médicales
 Ordonnance
 
 520.11
-Annexe 255
+Annexe 257
 (art. 40g)
 
 Données figurant dans le système de gestion des cours
@@ -1353,7 +1360,7 @@ Données concernant le cours
 21. Adresse de correspondance
 22. Adresse de facturation
 23. Catégorie de logement
-55
+57
 
 Introduite par le ch. II al. 2 de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5903).

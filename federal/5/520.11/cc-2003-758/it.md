@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/758"
 title: "Ordinanza del 5 dicembre 2003 sulla protezione civile (OPCi)"
 short: "OPCi"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione civile
 520.11
 
 (OPCi)
-del 5 dicembre 2003 (Stato 1° gennaio 2012)
+del 5 dicembre 2003 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20021
@@ -35,13 +35,16 @@ Servizio volontario nella protezione civile
 trare una domanda scritta all’ufficio cantonale responsabile della protezione civile.
 2 Le persone la cui domanda di servizio volontario è stata accolta sono di regola
 
-reclutate conformemente all’ordinanza del 10 aprile 20023 sul reclutamento. Chi ha
-già partecipato ad un reclutamento non deve ripetere la procedura.
+reclutate conformemente all’ordinanza del 10 aprile 20023 sul reclutamento. Se
+hanno già partecipato al reclutamento, vengono convocate a una giornata di visita e
+di apprezzamento medici.4
 3 Il servizio volontario nella protezione civile vale solo nel Cantone che ha deciso in
 
 merito all’ammissione.
 4 Il Cantone può invitare i volontari ad una giornata informativa.
+5 Chi è stato dichiarato inabile al servizio di protezione civile non può prestare
 
+servizio a titolo volontario nella protezione civile.5
 Art. 2
 
 Proscioglimento anticipato
@@ -50,6 +53,27 @@ Proscioglimento anticipato
 1 Su richiesta di un’organizzazione partner e fatto salvo il capoverso 3, possono
 
 essere prosciolti anzitempo dall’obbligo di prestare servizio nella protezione civile:
+RU 2003 5147
+1
+RS 520.1
+2
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+3
+RS 511.11
+4
+Nuovo testo giusta il n. 3 dell’all. 2 all’O del 14 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6493).
+5
+Introdotto dal n. 3 dell’all. 2 all’O del 14 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6493).
+
+1
+
+520.11
+
+Protezione della popolazione e protezione civile
+
 a.
 
 i membri professionisti delle organizzazioni partner;
@@ -59,21 +83,6 @@ b.
 altri membri delle organizzazioni partner indispensabili per gli interventi in
 caso di catastrofe ed altre situazioni d’emergenza.
 
-RU 2003 5147
-1
-RS 520.1
-2
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-3
-RS 511.11
-
-1
-
-520.11
-
-Protezione della popolazione e protezione civile
-
 2 L’organizzazione partner deve inoltrare la domanda di proscioglimento anticipato
 
 all’ufficio cantonale responsabile della protezione civile secondo le istruzioni
@@ -82,7 +91,7 @@ del milite.
 3 Chi non serve più alle organizzazioni partner viene nuovamente incorporato nella
 protezione civile.
 
-Art. 34
+Art. 36
 
 Esclusione
 (art. 21 LPPC)
@@ -108,30 +117,10 @@ l’esecuzione della pena; in caso di sospensione condizionale parziale o totale
 pena, al più presto alla scadenza del periodo di prova. L’ufficio cantonale responsabile della protezione civile può consultare i rapporti di polizia sulla condotta della
 persona interessata al fine di decidere in merito alla riammissione.
 
-Sezione 2: Soldo5
-(art. 22 LPPC)
-
-Art. 4
-
-...6
-
-1 Danno diritto al soldo:
-
-a.7 i servizi di protezione civile prestati in seguito a una convocazione giusta gli
-articoli 27 e 27a LPPC;
-
-4
-5
 6
-7
 
 2
 
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Abrogata dal n. I dell’O del 30 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5903).
 Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5903).
 
@@ -139,9 +128,20 @@ Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 201
 
 Ordinanza
 
+Sezione 2: Soldo7
+(art. 22 LPPC)
+
+Art. 4
+
+...8
+
+1 Danno diritto al soldo:
+
+a.9 i servizi di protezione civile prestati in seguito a una convocazione giusta gli
+articoli 27 e 27a LPPC;
 b.
 
-i servizi di protezione civile prestati giusta gli articoli 33–37 LPPC8;
+i servizi di protezione civile prestati giusta gli articoli 33–37 LPPC10;
 
 c.
 
@@ -151,13 +151,13 @@ i corsi d’istruzione giusta l’articolo 39 capoverso 2 LPPC.
 
 nabile agli importi fissati nell’esercito. Il Dipartimento federale della difesa, della
 protezione della popolazione e dello sport (Dipartimento) determina le funzioni, i
-gradi e il soldo.9
+gradi e il soldo.11
 3 Un periodo di servizio di almeno otto ore dà diritto al soldo. I militi prosciolti
 anticipatamente dal servizio hanno diritto al soldo fino al giorno del proscioglimento.
 4 Il soldo per i servizi di protezione civile prestati in virtù di un’unica e medesima
 disposizione della LPPC e che durano almeno due ore è versato alla fine dell’anno
 civile; ogni periodo di otto ore o una rimanenza di almeno due ore danno diritto a un
-soldo giornaliero completo.10
+soldo giornaliero completo.12
 5 I militi che beneficiano del congedo secondo l’articolo 10 e quelli congedati per il
 
 fine settimana hanno diritto al soldo.
@@ -167,6 +167,31 @@ partenza in congedo compreso.
 7 Il diritto al soldo si prescrive ad un anno dalla fine della relativa prestazione di
 
 servizio.
+
+7
+8
+9
+10
+11
+12
+
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Abrogata dal n. I dell’O del 30 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Nuova espr. giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903). Di detta mod. é tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+
+3
+
+520.11
+
+Protezione della popolazione e protezione civile
 
 Capitolo 2: Convocazione e controlli
 Art. 5
@@ -182,24 +207,7 @@ Adempimento dei servizi d’istruzione
 
 Un servizio d’istruzione è considerato adempiuto quando è stato seguito per almeno
 il 90 % del tempo indicato nel programma d’istruzione.
-
-8
-9
-10
-
-Nuova espr. giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903). Di detta mod. é tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-
-3
-
-520.11
-Art. 6a11
-
-Protezione della popolazione e protezione civile
+Art. 6a13
 
 Differimento dei servizi d’istruzione
 (art. 38 cpv. 4 LPPC)
@@ -213,7 +221,7 @@ Non vi è diritto al differimento.
 3 Fintanto che il differimento non è stato accordato, permane l’obbligo di entrare in
 
 servizio.
-Art. 6b12
+Art. 6b14
 
 Chiamata in caso d’intervento
 (art. 27 e 27a LPPC)
@@ -222,7 +230,7 @@ Per gli interventi possono essere convocati solo i militi della protezione civil
 hanno assolto almeno l’istruzione di base secondo l’articolo 33 LPPC.
 Art. 7
 
-Obbligo di entrare in servizio13
+Obbligo di entrare in servizio15
 (art. 27, 27a e 38 LPPC)
 
 In caso di convocazione, i militi della protezione civile sono tenuti ad entrare in
@@ -234,7 +242,23 @@ Malattia o infortunio prima dell’entrata in servizio
 Chi, per motivi di salute, non può entrare in servizio, deve informare senza indugio
 l’ufficio responsabile della convocazione e inviare allo stesso il libretto di servizio e
 un certificato medico in busta chiusa.
-Art. 914
+
+13
+14
+15
+
+4
+
+Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
+Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+
+520.11
+
+Ordinanza
+
+Art. 916
 Art. 10
 
 Congedo
@@ -247,25 +271,7 @@ convocazione. La domanda deve essere motivata. Non vi è diritto al congedo.
 3 Il responsabile del servizio decide in merito alle domande di congedo inoltrate per
 
 iscritto durante il servizio.
-
-11
-12
-13
-14
-
-4
-
-Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
-Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Abrogato dal n. I dell’O del 30 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5903).
-
-520.11
-
-Ordinanza
-
-Art. 1115
+Art. 1117
 
 Prestazioni di servizio a favore del datore di lavoro
 
@@ -289,14 +295,30 @@ da svolgere richiedono conoscenze tecniche particolari.
 2 La Confederazione si assume interamente i costi legati al servizio presso l’ammi-
 
 nistrazione federale della protezione civile.
-Art. 1316
+Art. 1318
 
 Comunicazione dei dati
 
 L’Ufficio federale mette a disposizione degli uffici cantonali responsabili della
 protezione civile i dati sul reclutamento contenuti nel Sistema informatico centralizzato della protezione civile (ZEZIS).
 
-Capitolo 2a:17 Istruzione
+16
+17
+18
+
+Abrogato dal n. I dell’O del 30 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5903).
+Nuovo testo giusta l’art. 15 del’O del 6 giu. 2008 sugli interventi di pubblica utilità della
+protezione civile, in vigore dal 1° lug. 2008 (RU 2008 2887).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+
+5
+
+520.11
+
+Protezione della popolazione e protezione civile
+
+Capitolo 2a:19 Istruzione
 Art. 13a
 
 Istruzione di base per le persone naturalizzate
@@ -310,27 +332,12 @@ Soppressione di centri d’istruzione della protezione civile
 (art. 42 LPPC)
 
 1 Il calcolo dell’importo da restituire dei sussidi federali concessi per la costruzione
+
 degli edifici tiene debitamente conto degli ammortamenti degli immobili.
 2 I sussidi versati per l’acquisto di terreni devono essere restituiti integralmente.
 
-15
-16
-17
-
-Nuovo testo giusta l’art. 15 del’O del 6 giu. 2008 sugli interventi di pubblica utilità della
-protezione civile, in vigore dal 1° lug. 2008 (RU 2008 2887).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
-
-5
-
-520.11
-
-Protezione della popolazione e protezione civile
-
 Capitolo 3: Materiale
-Art. 1418
+Art. 1420
 
 Materiale di competenza della Confederazione
 (art. 43 LPPC)
@@ -358,50 +365,46 @@ b.
 
 il materiale supplementare necessario in caso di conflitto armato..
 
-Art. 14a19
+Art. 14a21
 
 Materiale di competenza dei Cantoni
 (art. 43a LPPC)
 
 L’Ufficio federale può concludere accordi con tutti o con alcuni Cantoni in merito
 alla fornitura di prestazioni in relazione al materiale d’intervento e all’equipaggiamento personale dei militi della protezione civile.
-Art. 15 e 1620
+
+19
+20
+21
+
+6
+
+Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
+
+520.11
+
+Ordinanza
+
+Art. 15 e 1622
 
 Capitolo 4: Costruzioni di protezione
 Sezione 1: Rifugi
 Art. 17
 
-Numero di posti protetti21
+Numero di posti protetti23
 (art. 46 LPPC)
 
 1 Il numero di posti protetti da realizzare in caso di nuove costruzioni è definito
 
 come segue:
-a.22 per abitazioni a partire da 38 locali: due posti protetti ogni tre locali;
+a.24 per abitazioni a partire da 38 locali: due posti protetti ogni tre locali;
 b.
-18
-19
-20
-21
-22
-
-6
 
 per ospedali, case per anziani e di cura: un posto protetto per letto di
 paziente.
-
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
-Abrogati dal n. I dell’O del 30 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-
-520.11
-
-Ordinanza
 
 2 I mezzi locali non sono presi in considerazione nel calcolo. Non si tiene conto delle
 frazioni risultanti dal calcolo dei posti protetti.
@@ -424,19 +427,40 @@ il numero di posti protetti per i quali sono stati versati contributi sostitutiv
 
 5 per cento il costo totale della costruzione, il numero dei posti protetti va proporzionalmente ridotto. Se, di conseguenza, il loro numero scende al di sotto di 25, il
 proprietario dell’immobile deve versare contributi sostitutivi secondo l’articolo 46
-capoverso 1 LPPC.23
+capoverso 1 LPPC.25
 6 Nei Comuni o nelle zone di valutazione con meno di mille abitanti, i Cantoni
 
 possono ordinare la realizzazione di rifugi anche se il numero dei locali è inferiore
-a 38.24
+a 38.26
+
+22
+23
+24
+25
+26
+
+Abrogati dal n. I dell’O del 30 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
+
+7
+
+520.11
 Art. 18
+
+Protezione della popolazione e protezione civile
 
 Eccezioni
 
 1 I Cantoni possono decidere che in casi particolari non sia costruito alcun rifugio.
 
 Ciò vale in particolare per edifici ubicati in zone particolarmente minacciate, per
-esempio in regioni densamente edificate o ad elevato rischio d’incendio.25
+esempio in regioni densamente edificate o ad elevato rischio d’incendio.27
 2 I Cantoni possono inoltre disporre che in edifici isolati, abitati solo saltuariamente,
 
 non siano realizzati rifugi. I Cantoni possono esentare i proprietari di questi edifici
@@ -456,24 +480,7 @@ lavori di costruzione del primo edificio interessato.
 3 Prima dell’inizio dei lavori di costruzione si deve versare, per ogni edificio, una
 
 garanzia equivalente all’ammontare dei contributi sostitutivi.
-
-23
-24
-25
-
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-
-7
-
-520.11
-
-Protezione della popolazione e protezione civile
-
-Art. 2026
+Art. 2028
 
 Gestione della costruzione di rifugi e attribuzione della popolazione
 (art. 47 cpv. 1 LPPC)
@@ -491,7 +498,7 @@ di una zona di valutazione sono disponibili, per tutta la popolazione con dimora
 fissa, posti protetti in rifugi conformi alle esigenze minime definite nell’articolo 37.
 I posti protetti secondo l’articolo 17 capoverso 1 lettera b non vengono dedotti dal
 numero di posti protetti da realizzare.
-Art. 2127
+Art. 2129
 
 Contributi sostitutivi
 (art. 46 LPPC)
@@ -504,6 +511,23 @@ I contributi sostitutivi vanno versati prima dell’inizio dei lavori di costruz
 
 protetto non realizzato. I Cantoni stabiliscono l’ammontare dei contributi sostitutivi
 all’interno di questa fascia. I contributi sostitutivi vigenti sono pubblicati periodicamente.
+27
+28
+29
+
+8
+
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+
+520.11
+
+Ordinanza
+
 3 Se un edificio abitativo, un istituto di cura o un ospedale viene alienato, l’eventuale
 
 debito da pagare sul contributo sostitutivo è trasferito all’acquirente.
@@ -527,26 +551,9 @@ l’obbligo di diligenza;
 c.
 
 ad altre misure di protezione civile, in particolare per il controllo periodico
-dei rifugi o l’acquisizione di materiale di protezione civile.28
+dei rifugi o l’acquisizione di materiale di protezione civile.30
 
 2 I Cantoni tengono un controllo dei contributi sostitutivi percepiti e di quelli utilizzati. Essi disciplinano l’amministrazione dei contributi sostitutivi. Su relativa richiesta autorizzano l’impiego dei mezzi disponibili.
-
-26
-27
-28
-
-8
-
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-
-520.11
-
-Ordinanza
 
 Art. 23
 
@@ -585,7 +592,18 @@ anni dall’entrata in vigore della rispettiva decisione di riscossione.
 3 Le richieste di versamento relative a contributi sostitutivi si prescrivono in ogni
 
 caso a quindici anni dall’entrata in vigore della rispettiva decisione di riscossione.
+
+30
+
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+
+9
+
+520.11
 Art. 25
+
+Protezione della popolazione e protezione civile
 
 Approvazione dei progetti
 
@@ -594,7 +612,7 @@ Approvazione dei progetti
 
 dei progetti di rifugi da realizzare in edifici appartenenti alla
 Confederazione e di rifugi per beni culturali incombe all’Ufficio federale.
-Art. 2629
+Art. 2631
 
 Equipaggiamento dei rifugi
 (art. 46 LPPC)
@@ -610,18 +628,7 @@ rifugi secondo le disposizioni dell’Ufficio federale.
 3 Il materiale necessario per un soggiorno prolungato nel rifugio deve essere deposi-
 
 tato nell’edificio o sul terreno dove si trova il rifugio.
-
-29
-
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-
-9
-
-520.11
 Art. 27
-
-Protezione della popolazione e protezione civile
 
 Controllo finale di rifugi nuovi e rimodernati e di rifugi
 per beni culturali
@@ -656,6 +663,18 @@ esigenze minime.
 2 I Cantoni possono autorizzare, tenendo conto delle disposizioni dell’Ufficio fede-
 
 rale, la soppressione di rifugi che soddisfano le esigenze minime se:
+
+31
+
+10
+
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+
+520.11
+
+Ordinanza
+
 a.
 
 ostacolano eccessivamente o impediscono la ristrutturazione di edifici esistenti;
@@ -670,7 +689,7 @@ vi è un esubero di posti protetti; oppure
 
 d.
 
-il rinnovamento di un rifugio genera costi eccessivi.30
+il rinnovamento di un rifugio genera costi eccessivi.32
 
 3 Se vengono soppressi rifugi pubblici che soddisfano le esigenze minime, i sussidi
 
@@ -684,19 +703,8 @@ ragionevole entro il quale il proprietario deve risistemarlo. Se il tempo messo 
 disposizione non viene sfruttato, il Cantone dispone la risistemazione a spese del
 proprietario.
 
-30
-
-10
-
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-
-520.11
-
-Ordinanza
-
 Sezione 2: Impianti di protezione
-Art. 3031
+Art. 3033
 
 Fabbisogno, tipo, dimensioni e utilizzazione degli impianti
 di protezione
@@ -705,7 +713,7 @@ di protezione
 L’Ufficio federale definisce le condizioni quadro per la pianificazione cantonale del
 fabbisogno ed emana le istruzioni necessarie concernenti il tipo, le dimensioni, e
 l’utilizzazione degli impianti di protezione.
-Art. 3132
+Art. 3134
 
 Ospedali protetti e centri sanitari protetti
 (art. 53 LPPC)
@@ -721,6 +729,24 @@ popolazione con dimora fissa.
 
 suddivisione amministrativa del Cantone oppure della situazione topografica o
 logistica dell’oggetto, la Confederazione può erogare sussidi per un tasso di copertura superiore allo 0,8 per cento della popolazione con dimora fissa.
+
+32
+33
+34
+
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+
+11
+
+520.11
+
+Protezione della popolazione e protezione civile
+
 4 Se nell’ambito di un progetto di costruzione viene soppresso un ospedale protetto o
 
 un impianto di protezione del servizio sanitario e il tasso di copertura dei posti letti
@@ -745,20 +771,6 @@ federale decide in merito ai progetti concernenti nuove costruzioni,
 rimodernamenti, modifiche, cambi di destinazione e soppressioni di impianti di
 protezione.
 
-31
-32
-
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-
-11
-
-520.11
-
-Protezione della popolazione e protezione civile
-
 3 Esso può rifiutare di assumere una parte o la totalità delle spese suppletive se:
 
 a.
@@ -779,7 +791,7 @@ d.
 le condizioni non sono state rispettate; l’inosservanza dev’essere constatata
 mediante decisione passata in giudicato.
 
-4 e 5 …33
+4 e 5 …35
 6 Il diritto all’assunzione delle spese suppletive da parte della Confederazione deca-
 
 de se i lavori di costruzione non sono iniziati entro due anni dall’accettazione della
@@ -796,6 +808,17 @@ Controllo finale di impianti di protezione nuovi e rimodernati
 
 rimodernati.
 2 Esso può delegare parzialmente o completamente questo controllo ai Cantoni.
+
+35
+
+12
+
+Abrogati dal n. II 41 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione
+giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
+
+520.11
+
+Ordinanza
 
 Art. 35
 
@@ -823,17 +846,8 @@ forfettario può essere tenuto in sospeso fintanto che non sono stati eliminati.
 3 L’Ufficio federale può rifiutare di versare i sussidi forfettari se:
 
 a.
-33
-
-12
 
 il Cantone non adempie i suoi doveri secondo l’articolo 35;
-Abrogati dal n. II 41 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione
-giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
-
-520.11
-
-Ordinanza
 
 b.
 
@@ -844,7 +858,7 @@ c.
 le condizioni non vengono rispettate; l’inosservanza dev’essere constatata
 mediante decisione passata in giudicato.
 
-4 e 5 …34
+4 e 5 …36
 
 Sezione 3: Disposizioni comuni
 Art. 37
@@ -874,9 +888,20 @@ applicate norme meno severe di quelle statuite al capoverso 1 lettera a.
 3 L’Ufficio federale fissa nelle istruzioni tecniche le esigenze minime per l’equipag-
 
 giamento delle costruzioni di protezione.
+
+36
+
+Abrogati dal n. II 41 dell’O dell’8 nov. 2006 ( revisione totale dell’organizzazione
+giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
+
+13
+
+520.11
 Art. 38
 
-Manutenzione35
+Protezione della popolazione e protezione civile
+
+Manutenzione37
 (art. 48a LPPC)
 
 I proprietari provvedono alla manutenzione delle costruzioni di protezione conformemente alle disposizioni dell’Ufficio federale.
@@ -887,21 +912,7 @@ Utilizzazione estranea alla protezione civile
 Le costruzioni di protezione possono essere utilizzate per scopi estranei alla protezione civile soltanto a condizione che sia possibile renderle operative al più tardi
 immediatamente dopo la decisione di potenziare la protezione della popolazione in
 vista di un conflitto armato.
-
-34
-35
-
-Abrogati dal n. II 41 dell’O dell’8 nov. 2006 ( revisione totale dell’organizzazione
-giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-
-13
-
-520.11
-Art. 39a36
-
-Protezione della popolazione e protezione civile
+Art. 39a38
 
 Soppressione di rifugi pubblici o impianti di protezione
 (art. 49 e 55 LPPC)
@@ -920,8 +931,8 @@ Ripartizione dei costi
 lo 60 capoverso 2 LPPC.
 2 I Cantoni regolano la ripartizione dei costi tra loro e i Comuni.
 
-Capitolo 6:37 Sistemi d’informazione e protezione dei dati38
-Sezione 1: Sistema informatico centralizzato della protezione civile39
+Capitolo 6:39 Sistemi d’informazione e protezione dei dati40
+Sezione 1: Sistema informatico centralizzato della protezione civile41
 (art. 72 cpv. 1 LPPC)
 
 Art. 40a
@@ -930,7 +941,30 @@ Organo responsabile
 
 L’Ufficio federale gestisce il Sistema informatico centralizzato della protezione
 civile (ZEZIS).
-Art. 40b40
+
+37
+38
+39
+40
+41
+
+14
+
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
+Introdotto dal n. 7 dell’all. 36 dell’O del 16 dic. 2009 sui sistemi d’informazione militari,
+in vigore dal 1° gen. 2010 (RU 2009 6667).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+
+520.11
+
+Ordinanza
+
+Art. 40b42
 
 Dati registrati nel sistema ZEZIS
 
@@ -942,29 +976,6 @@ Raccolta dei dati
 L’Ufficio federale raccoglie i dati per il sistema ZEZIS presso il Comando del
 reclutamento e le persone soggette all’obbligo di prestare servizio di protezione
 civile.
-
-36
-37
-38
-39
-40
-
-14
-
-Introdotto dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
-Introdotto dal n. 7 dell’all. 36 dell’O del 16 dic. 2009 sui sistemi d’informazione militari,
-in vigore dal 1° gen. 2010 (RU 2009 6667).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-
-520.11
-
-Ordinanza
-
 Art. 40d
 
 Comunicazione dei dati
@@ -979,7 +990,7 @@ Conservazione dei dati
 I dati personali del sistema ZEZIS sono conservati per dieci anni a decorrere dal
 proscioglimento dall’obbligo di prestare servizio di protezione civile.
 
-Sezione 2: 41 Sistema di amministrazione dei corsi
+Sezione 2: 43 Sistema di amministrazione dei corsi
 (art. 72 cpv. 1bis LPPC)
 
 Art. 40f
@@ -1005,21 +1016,13 @@ Conservazione dei dati
 I dati personali del sistema di amministrazione dei corsi sono conservati per dieci
 anni a partire dalla fine del corso.
 
-Sezione 3:42 Comunicazione delle valutazioni relative all’istruzione
-Art. 40j
-
-Valutazione
-
-Al termine dell’istruzione, le persone che partecipano a corsi d’istruzione della
-Confederazione della durata di almeno cinque giorni, sono valutate relativamente
-alla loro idoneità per funzioni di quadro o di specialista.
-
-41
 42
+43
 
 Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5903).
-Introdotta dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
 
 15
 
@@ -1027,6 +1030,14 @@ Introdotta dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2
 
 Protezione della popolazione e protezione civile
 
+Sezione 3:44 Comunicazione delle valutazioni relative all’istruzione
+Art. 40j
+
+Valutazione
+
+Al termine dell’istruzione, le persone che partecipano a corsi d’istruzione della
+Confederazione della durata di almeno cinque giorni, sono valutate relativamente
+alla loro idoneità per funzioni di quadro o di specialista.
 Art. 40k
 
 Comunicazione dei risultati della valutazione
@@ -1034,7 +1045,7 @@ Comunicazione dei risultati della valutazione
 L’Ufficio federale mette a disposizione degli organi cantonali competenti per
 l’istruzione le valutazioni di cui all’articolo 40j.
 
-Capitolo 7:43 Disposizioni finali
+Capitolo 7:45 Disposizioni finali
 Art. 41
 
 Esecuzione, emanazione di prescrizioni, controlli
@@ -1056,7 +1067,6 @@ Diritto previgente: abrogazione
 
 Sono abrogate:
 
-43
 44
 45
 46
@@ -1064,44 +1074,30 @@ Sono abrogate:
 48
 49
 50
-51
 
 16
 
 a.
 
-l’ordinanza del 19 ottobre 199444 sulla protezione civile;
+l’ordinanza del 19 ottobre 199446 sulla protezione civile;
 
 b.
 
-l’ordinanza del 29 novembre 199645 concernente il personale di riserva della
+l’ordinanza del 29 novembre 199647 concernente il personale di riserva della
 protezione civile;
 
 c.
 
-l’ordinanza del 19 ottobre 199446 concernente il calcolo forfettario dei sussidi federali per la protezione civile;
+l’ordinanza del 19 ottobre 199448 concernente il calcolo forfettario dei sussidi federali per la protezione civile;
 
 d.
 
-l’ordinanza del 27 novembre 197847 sull’edilizia di protezione civile;
+l’ordinanza del 27 novembre 197849 sull’edilizia di protezione civile;
 
 e.
 
-l’ordinanza del 19 ottobre 199448 concernente il campo e il grado di protezione delle costruzioni di protezione civile;
-
-f.
-
-l’ordinanza del 19 ottobre 199449 concernente le classi di funzione e il soldo
-nella protezione civile;
-
-g.
-
-l’ordinanza del 19 ottobre 199450 sui controlli nella protezione civile;
-
-h.
-
-l’ordinanza del 19 ottobre 199451 concernente l’esonero dal servizio di protezione civile;
-
+l’ordinanza del 19 ottobre 199450 concernente il campo e il grado di protezione delle costruzioni di protezione civile;
+Introdotta dal n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
 Originario Cap. 6.
 [RU 1994 2646, 1997 2779 n. II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 cpv. 1,
 2002 723 all. 2 n. 6]
@@ -1109,18 +1105,28 @@ Originario Cap. 6.
 [RU 1994 2739, 1996 208 art. 3 lett. a, 1998 2831]
 [RU 1978 1896, 1985 1672, 1992 1198, 1994 2671]
 [RU 1994 2676]
-[RU 1994 2683, 1998 2624, 1999 1235]
-[RU 1994 2688, 1998 2678]
-[RU 1994 2741, 1995 787, 1998 220]
 
 520.11
 
 Ordinanza
 
-l’ordinanza del 19 ottobre 199452 sull’elenco del materiale della protezione
-civile.
+f.
+
+l’ordinanza del 19 ottobre 199451 concernente le classi di funzione e il soldo
+nella protezione civile;
+
+g.
+
+l’ordinanza del 19 ottobre 199452 sui controlli nella protezione civile;
+
+h.
+
+l’ordinanza del 19 ottobre 199453 concernente l’esonero dal servizio di protezione civile;
 
 i.
+
+l’ordinanza del 19 ottobre 199454 sull’elenco del materiale della protezione
+civile.
 
 Art. 43
 
@@ -1128,8 +1134,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
+51
 52
+53
+54
 
+[RU 1994 2683, 1998 2624, 1999 1235]
+[RU 1994 2688, 1998 2678]
+[RU 1994 2741, 1995 787, 1998 220]
 [RU 1994 2763, 1998 2832, 2001 1899]
 
 17
@@ -1138,7 +1150,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2004.
 
 Protezione della popolazione e protezione civile
 
-Allegato 153
+Allegato 155
 (art. 40b)
 
 Dati contenuti nel sistema ZEZIS
@@ -1196,7 +1208,7 @@ Incorporazione, grado, funzione, istruzione e servizi
 21. Scuola
 22. Corso: data d’entrata in servizio
 23. Corso: data di licenziamento
-53
+55
 
 18
 
@@ -1227,7 +1239,7 @@ Dati medici
 
 Protezione della popolazione e protezione civile
 
-Allegato 254
+Allegato 256
 (art. 40g)
 
 Dati contenuti nel sistema di amministrazione dei corsi
@@ -1285,7 +1297,7 @@ Dati relativi ai corsi
 21. Indirizzo di corrispondenza
 22. Indirizzo di fatturazione
 23. Categoria di alloggio
-54
+56
 
 20
 
