@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/123536/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/123540/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 1
 
@@ -138,7 +138,7 @@ laufenden Jahres erforderlichen Korrekturmassnahmen.
 4 Die Staatskanzlei stellt die Berichtsentwürfe der Finanzdirektion
 zur Besonderen Stellungnahme zu.
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 3
 
@@ -234,7 +234,7 @@ c. Beziehungspflege mit Regierungen des In- und Auslands,
 d. Mitwirkung bei aussenpolitischen Entscheiden des Bundes im
 Rahmen des Bundesrechts.
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 5
 
@@ -324,7 +324,7 @@ des Regierungsrates die Öffentlichkeit.
 Regierungsrates teil.
 3 Sie oder er leitet die Kommunikationsabteilung des Regierungsrates und ist der Staatsschreiberin oder dem Staatsschreiber unterstellt.
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 7
 
@@ -414,7 +414,7 @@ Vorstössen, zu Initiativen und zu Ergebnissen von Kommissionsberatungen, ausgen
 d. Erlass, Änderung und Aufhebung von Verordnungen,
 e. Vernehmlassungen an die Bundesversammlung sowie den Bundesrat und seine Departemente,
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 9
 
@@ -502,7 +502,7 @@ Verwaltungseinheit delegiert, gilt deren Eingabe als solche der Direktion.
 2 Die Eingaben werden den Akten beigelegt.
 3 Die Konferenz der Generalsekretärinnen und -sekretäre regelt
 die Einzelheiten.
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 11
 
@@ -597,7 +597,7 @@ oder des Staatsschreibers und werden unterzeichnet, soweit sie verwaltungsextern
 4 Für die Unterzeichnung von Verträgen kann der Regierungsrat
 besondere Vollmachten erteilen.
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 13
 
@@ -637,7 +637,8 @@ d. Unterstützung des Regierungsrates bei dessen Repräsentationsaufgaben, insbe
 e. Postdienst und Weibeldienst,
 f.
 Beglaubigungen,
-g. weitere Aufgaben gemäss dieser Verordnung.
+g.21 Entgegennahme von Betreibungsurkunden, insbesondere Zahlungsbefehlen, und Erhebung des Rechtsvorschlags,
+h. weitere Aufgaben gemäss dieser Verordnung.
 
 Ausserordentliche
 Stellvertretung
@@ -697,7 +698,7 @@ Einheiten aus.
 4 Sie gewährleisten die Aufgabenerfüllung der in ihrem Zuständigkeitsbereich liegenden Anstalten und die zweckmässige Verwendung
 der Mittel von Fonds.
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 15
 
@@ -783,7 +784,7 @@ b. in den Aufgabenbereichen gemäss Anhang 3 dieser Verordnung.
 2 Die Direktionsvorsteherin oder der Direktionsvorsteher kann Verwaltungseinheiten und Mitarbeitende ermächtigen, in bestimmten
 Aufgabenbereichen namens der Direktion zu entscheiden.
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 17
 
@@ -869,7 +870,7 @@ Regierungsrates und der Staatskanzlei.
 2 Die Mitglieder bezeichnen ihre Stellvertretung.
 3 Vertretungen der obersten kantonalen Gerichte und der Finanzkontrolle werden zu den Sitzungen des Forums eingeladen.
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 19
 
@@ -963,9 +964,15 @@ seit 1. Januar 2012.
 In Kraft seit 1. Januar 2012.
 18 Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 392; ABl 2012-07-20). In
 Kraft seit 1. November 2012.
+19 Eingefügt durch RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft
+seit 1. Januar 2013.
+20 Fassung gemäss RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft
+seit 1. Januar 2013.
+21 Eingefügt durch RRB vom 24. Oktober 2012 (OS 67, 588; ABl 2012-11-02). In
+Kraft seit 1. Januar 2013.
 2
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 21
 
@@ -1092,7 +1099,7 @@ Personalvorsorge
 Zentrale Beschaffung von Drucksachen und Material
 Querschnittdienstleistungen in den Bereichen Personalwesen und Personalentwicklung, Rechnungswesen, Informatik
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 23
 
@@ -1213,7 +1220,7 @@ und Unterhalt)
 6. Formelle und materielle Enteignungsrechte (einschliesslich Prozessvertretung bei Fluglärmentschädigungsforderungen) und Landerwerbsgeschäfte
 7. Öffentliches Baurecht
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 25
 
@@ -1254,7 +1261,8 @@ Anhang 2: Gliederung der Direktionen
 1. Justiz und Inneres
 1.1 Verwaltungseinheiten mit Amtsstruktur
 a. Amt für Justizvollzug
-b.9 Oberstaatsanwaltschaft und Staatsanwaltschaften (Strafverfolgung Erwachsene)
+b.9 Oberstaatsanwaltschaft und Staatsanwaltschaften (Strafverfolgung
+Erwachsene)
 c.12 Oberjugendanwaltschaft und Jugendanwaltschaften (Jugendstrafrechtspflege)
 d. Gemeindeamt
 e. Handelsregisteramt
@@ -1276,18 +1284,18 @@ b. Strassenverkehrsamt
 c. Migrationsamt
 d. Amt für Militär und Zivilschutz
 e. Sozialamt
+f.19 Sportamt
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 27
 
 172.11
-2.2 Weitere Verwaltungseinheiten
+2.2 Weitere Verwaltungseinheiten 20
 a. Passbüro
-b. Fachstelle Sport
-c.9 Eichämter
-d. Gewerbebewilligungen und Beglaubigungen
-e.11 Rekursabteilung
+b.9 Eichämter
+c. Gewerbebewilligungen und Beglaubigungen
+d.11 Rekursabteilung
 3. Finanzdirektion
 3.1 Verwaltungseinheiten mit Amtsstruktur
 a. Finanzverwaltung
@@ -1345,7 +1353,7 @@ f. Amt für Landschaft und Natur
 7.2 Weitere Verwaltungseinheiten
 a. Bauverfahren und Koordination Umweltschutz
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 29
 
@@ -1379,18 +1387,17 @@ gestützt auf das Finanzausgleichsgesetz,
 e. Aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den Gemeinden.
 Ordnungsbussen gemäss Art. 943 OR.
 
-2. Sicherheitsdirektion8
+2. Sicherheitsdirektion20
 2.1 Kantonspolizei, Strassenverkehrsamt, Migrationsamt, Amt für Militär
-und Zivilschutz, Sozialamt
-2.2 Passbüro, Fachstelle Sport,
-Eichämter
+und Zivilschutz, Sozialamt, Sportamt
+2.2 Passbüro, Eichämter
 
 Gesamter Aufgabenbereich, unter Vorbehalt
 abweichender Regelungen in anderen
-Verordnungen.
+Verordnungen
 Gesamter Aufgabenbereich, unter Vorbehalt
 abweichender Regelungen in anderen
-Verordnungen.
+Verordnungen
 
 4. Volkswirtschaftsdirektion9
 4.1 Amt für Wirtschaft und Arbeit
@@ -1454,7 +1461,7 @@ Gesamter Aufgabenbereich.
 
 6.3 Volksschulamt
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 Anordnungen im Vollzug des Fachhochschulgesetzes.
 Gesamter Aufgabenbereich der Mittelschulen
