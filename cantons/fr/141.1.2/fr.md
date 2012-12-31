@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "141.1.2"
 title: "Chronologisches Verzeichnis der Gemeindezusammenschlüsse, -aufteilungen und -namensänderungen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/31341/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/31346/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6467"
 format: "pdf"
 ---
@@ -613,6 +613,13 @@ d’Estavayer-le-Lac et Font
 2011
 
 121
+
+80. L du 11 septembre 2012 relative à la fusion des communes
+de Büchslen et Morat
+
+2012
+
+082
 
 1922
 
