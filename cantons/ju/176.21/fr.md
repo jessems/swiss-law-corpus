@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "176.21"
 title: "Décret fixant les émoluments de l’administration cantonale"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/46962/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/46963/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8828"
 format: "pdf"
 ---
@@ -4339,15 +4339,22 @@ Réserve
 
 Art. 28 Sont réservés les émoluments fixés dans la législation spéciale,
 notamment :
-a) les émoluments du registre foncier2);
-b) les émoluments en matière de contrôles des habitants3);
-c) les émoluments des autorités de tutelle4);
+a)
+les émoluments du registre foncier2);
+b)
+les émoluments en matière de contrôles des habitants3);
+c)23) les émoluments en matière de protection de l'enfant et de l'adulte4);
 35
 
 176.21
-d) les émoluments judiciaires5);
-e) les émoluments des notaires6);
-f) les émoluments en matière de documents cadastraux7).
+d)
+e)
+f)
+
+les émoluments judiciaires5);
+les émoluments des notaires6);
+les émoluments en matière de documents cadastraux7).
+
 Disposition
 transitoire
 
@@ -4499,6 +4506,10 @@ vigueur depuis le 1er mai 2012 (RSJU 170.42)
 22)
 Abrogé par le ch. III de la loi du 29 février 2012 portant adaptation du droit cantonal à la
 modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le 1er juin 2012
+23)
+Nouvelle teneur selon le ch. VI de la loi du 23 mai 2012 portant modification des actes
+législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
+l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 
 39
 
