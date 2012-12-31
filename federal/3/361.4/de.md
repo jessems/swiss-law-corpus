@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Verordnung vom 15. Oktober 2008 über den Nationalen Polizeiindex (Polizeiindex-Verordnung)"
 lang: "de"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20110401-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 361.4
 
 (Polizeiindex-Verordnung)
-vom 15. Oktober 2008 (Stand am 1. April 2011)
+vom 15. Oktober 2008 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 17 Absatz 8 Buchstabe a und 19 des Bundesgesetzes
@@ -72,10 +72,9 @@ SR 361.2
 1
 
 361.4
+Art. 3
 
 Polizeikoordination und Dienstleistungen
-
-Art. 3
 
 Zweck des Indexes
 
@@ -108,8 +107,7 @@ Grund des Eintrags, wenn eine Person erkennungsdienstlich behandelt worden ist;
 
 d.
 
-die Angabe der Behörde, bei der rechts- und amtshilfeweise um weitere
-Informationen über die Person ersucht werden kann;
+die Angabe der Behörde, bei der rechts- und amtshilfeweise um weitere Informationen über die Person ersucht werden kann;
 
 e.
 
@@ -132,10 +130,9 @@ Art. 5
 
 Zugriffsberechtigungen
 
-1 Zugriff
+1 Zugriff auf die in Artikel 4 aufgeführten Daten mittels eines automatisierten Ab-
 
-auf die in Artikel 4 aufgeführten Daten mittels eines automatisierten
-Abrufverfahrens haben die folgenden Organisationseinheiten des Bundes:
+rufverfahrens haben die folgenden Organisationseinheiten des Bundes:
 a.
 
 die Bundeskriminalpolizei;
@@ -198,10 +195,9 @@ m
 die Projektleiterin, bzw. der Projektleiter und die Systemadministratoren des
 vom Eidgenössischen Justiz- und Polizeidepartement beauftragten Informatik-Leistungserbringers für den technischen Unterhalt des Systems.
 
-2 Zugriff
+2 Zugriff auf die in Artikel 4 aufgeführten Daten mittels eines automatisierten Ab-
 
-auf die in Artikel 4 aufgeführten Daten mittels eines automatisierten
-Abrufverfahrens haben ausserdem:
+rufverfahrens haben ausserdem:
 a.
 
 die kantonalen Strafverfolgungsbehörden der mitwirkenden Kantone;
@@ -451,21 +447,49 @@ Zugriff
 kein Zugriff
 
 Stab fedpol
-Personenidentifizierung
 
-Eintragungsdatum
-
-X
-X
-X
-
-X
-X
-X
+Datenschutzberater/-in
+Rechtsdienst
+Meldestelle für Geldwäscherei
 
 Personenidentifizierung
 
 Eintragungsdatum
+
+X
+X
+X
+
+X
+X
+X
+
+EintraZuständige
+gungsgrund Behörde
+
+X
+X
+X
+
+X
+X
+X
+
+Informationsquelle
+
+X
+X
+X
+
+Bundeskriminalpolizei
+Personenidentifizierung
+
+Eintragungsdatum
+
+EintraZuständige
+gungsgrund Behörde
+
+Informationsquelle
 
 Einsatzzentrale Kom I
 
@@ -517,6 +541,18 @@ X
 
 X
 
+Zeugenschutzstelle
+
+X
+
+X
+
+X
+
+X
+
+X
+
 Personenidentifizierung
 
 Eintragungsdatum
@@ -545,6 +581,36 @@ X
 
 X
 
+Bundesanwaltschaft
+
+21
+
+EintraZuständige
+gungsgrund Behörde
+
+Informationsquelle
+
+Fassung gemäss Anhang 4 Ziff. II 17 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes (AS 2009 6937). Bereinigt gemäss Anhang 3 Ziff. 5 der V vom 4. März 2011
+über die Personensicherheitsprüfungen (AS 2011 1031) und Anhang Ziff. 9 der V über
+den ausserprozessualen Zeugenschutz vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6731).
+
+7
+
+361.4
+
+Polizeikoordination und Dienstleistungen
+
+Personenidentifizierung
+
+Eintragungsdatum
+
+EintraZuständige
+gungsgrund Behörde
+
+Informationsquelle
+
 Bern Wirtschaftskriminalität
 
 X
@@ -568,61 +634,6 @@ X
 X
 
 X
-
-Datenschutzberater/-in
-Rechtsdienst
-Meldestelle für Geldwäscherei
-
-EintraZuständige
-gungsgrund Behörde
-
-X
-X
-X
-
-X
-X
-X
-
-Informationsquelle
-
-X
-X
-X
-
-Bundeskriminalpolizei
-EintraZuständige
-gungsgrund Behörde
-
-Informationsquelle
-
-Bundesanwaltschaft
-
-21
-
-EintraZuständige
-gungsgrund Behörde
-
-Informationsquelle
-
-Fassung gemäss Anhang 4 Ziff. II 17 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes (AS 2009 6937). Bereinigt gemäss Anhang 3 Ziff. 5 der V vom 4. März 2011
-über die Personensicherheitsprüfungen, in Kraft seit 1. April 2011 (AS 2011 1031).
-
-7
-
-361.4
-
-Polizeikoordination und Dienstleistungen
-
-Personenidentifizierung
-
-Eintragungsdatum
-
-EintraZuständige
-gungsgrund Behörde
-
-Informationsquelle
 
 Zweigstelle Zürich
 
