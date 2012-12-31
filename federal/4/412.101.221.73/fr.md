@@ -4,25 +4,28 @@ sr: "412.101.221.73"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/811"
 title: "Ordonnance du SEFRI du 26 septembre 2011 sur la formation professionnelle initiale d'employée de commerce/employé de commerce avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/811/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-811-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/811/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-811-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 412.101.221.73
-Ordonnance de l’OFFT
+Ordonnance du SEFRI1
 sur la formation professionnelle initiale
 d’employée de commerce/employé de commerce
-avec certificat fédéral de capacité (CFC)1
-du 26 septembre 2011 (Etat le 1er janvier 2012)
+avec certificat fédéral de capacité (CFC)2
+du 26 septembre 2011 (Etat le 1er janvier 2013)
 
 Entrée en vigueur le 1er janvier 2012
 
-RO 2011 5869
 1
-La présente ordonnance n’est publiée ni au RO, ni au RS. Elle peut être obtenue auprès de
-l’OFCL, Vente des publications fédérales, 3003 Berne, www.bundespublikationen.ch ou
-sur Internet: www.bbt.admin.ch/themen/grundbildung/00470/index.html?lang=fr
+2
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Cette O n’est publiée ni au RO ni au RS (RO 2011 5869). Commande du texte actuel:
+Office fédéral des constructions et de la logistique, Vente des publications fédérales,
+3003 Berne, www.publicationsfederales.ch. Téléchargement: www.sbfi.admin.ch.
 
 1
 
