@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.11"
 title: "Kinder- und Jugendhilfeverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/852.11-075.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/852.11-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22679"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -90,18 +90,17 @@ Das Amt entscheidet im Rahmen seiner Ausgabenkompetenzen über die Ausrichtung v
 
 ###### § 11 Revision
 
-<sup>1</sup> Die Kontrolle des Zahlungsverkehrs und der Rechnungslegung für vormundschaftliche Aufträge ist Aufgabe der zuständigen vormundschaftlichen Behörden.
+<sup>1</sup> Die Kontrolle des Zahlungsverkehrs und der Rechnungslegung für Aufträge aus dem Bereich des Kindesschutzes ist Aufgabe der zuständigen Kindes- und Erwachsenenschutzbehörde.[^4]
 
 <sup>2</sup> Verwaltet eine Jugendhilfestelle treuhänderisch Mittel von Dritten, bestimmen diese, wer die Prüfung ihrer Rechnungen vorzunehmen hat.
 
 # D. Gebühren
 
-*a. Gebührenrahmen*
+*Gebührenrahmen*
 
-| § 12. <sup>1</sup>Die Gebühren betragen für: |  |
+| § 12. <sup>1</sup>Die Gebühren betragen für: a.<sup>[^4]</sup> Gutachten und Berichte im Auftrag von Gerichten oder Kindes- und Erwachsenenschutzbehörden, pro Stunde Aufwand | Fr. 100 bis 200 |
 |---|---|
-| a. Gutachten und Berichte im Auftrag von Gerichten oder anderen Behörden, pro Stunde Aufwand | Fr. 100 bis 200 |
-| b. Anhörung von Kindern im Auftrag von Gerichten oder anderen Behörden: |  |
+| b.<sup>[^4]</sup> Anhörung von Kindern im Auftrag von Gerichten oder Kindes- und Erwachsenenschutzbehörden: |  |
 | 1. bis zu einem Aufwand von drei Stunden, pauschal | Fr. 300 bis 600 |
 | 2. pro zusätzliche Stunde Aufwand | Fr. 100 bis 200 |
 | c. Konflikt- und Scheidungsberatungen bei Paaren mit Kindern, pro Stunde Aufwand | Fr. 100 bis 200 |
@@ -115,14 +114,14 @@ Das Amt entscheidet im Rahmen seiner Ausgabenkompetenzen über die Ausrichtung v
 | i. Abklärungen und Berichte in Adoptionsverfahren bei Stiefkinderadoptionen: |  |
 | 1. bis zu einem Aufwand von zehn Stunden | Fr. 1000 bis 2000 |
 | 2. pro zusätzliche Stunde Aufwand | Fr. 100 bis 200 |
-| j. Eignungsbescheinigungen und Bewilligungen in Adoptionsverfahren, pauschal | Fr. 300 bis 700 |
 
+- j. Eignungsbescheinigungen und Bewilligungen in Adoptionsverfahren, pauschal Fr. 300 bis <sup>700</sup>
 - k. Nachlassregelungen in Erbschaftsfällen bei Nachlässen von über Fr. 50 000, pro Stunde Aufwand Fr. 100 bis 300
 - l. Erteilung und Erneuerung von Bewilligungen gemäss § 32 KJHG, pauschal Fr. 200 bis 800
 
 <sup>2</sup> Das Amt legt den Gebührentarif fest.
 
-###### § 13 b. Einkommens- und vermögensabhängige Gebühren
+###### § 13 Einkommens- und vermögensabhängige Gebühren
 
 <sup>1</sup> Die Gebühren gemäss § 12 Abs. 1 lit. c–f werden gegenüber Eltern, deren steuerbares Vermögen Fr. 100 000 nicht übersteigt, wie folgt ermässigt:
 
@@ -138,7 +137,7 @@ Das Amt entscheidet im Rahmen seiner Ausgabenkompetenzen über die Ausrichtung v
 
 <sup>4</sup> Bei erheblichen Veränderungen der finanziellen Verhältnisse kann von der Berücksichtigung der Einkommens- und Vermögensverhältnisse gemäss Abs. 1 abgewichen werden.
 
-###### § 14 c. Weitere Bestimmungen
+###### § 14 Weitere Bestimmungen
 
 <sup>1</sup> Gebührenpflichtige Stellen und Personen werden vor dem Leistungsbezug auf die Gebührenpflicht aufmerksam gemacht.
 
@@ -153,3 +152,4 @@ Das Amt entscheidet im Rahmen seiner Ausgabenkompetenzen über die Ausrichtung v
 [^1]: OS 66, 1003; Begründung siehe ABl 2011, 3592.
 [^2]: Inkrafttreten: 1. Januar 2012 (ABl 2011, 3592).
 [^3]: LS 852.1.
+[^4]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 621; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
