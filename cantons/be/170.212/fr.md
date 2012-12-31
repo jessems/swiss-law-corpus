@@ -3,956 +3,1401 @@ jurisdiction: "BE"
 number: "170.212"
 title: "Verordnung über das Geschäftsreglement für die Regionalkonferenzen"
 lang: "fr"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/130926/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/130943/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23276"
 format: "pdf"
 ---
 
+1
+
 170.212
-24 octobre 2007
 
 Ordonnance
 sur le règlement d'organisation des conférences régionales (OROCR)
+du 24.10.2007 (état au 01.01.2013)
+
 Le Conseil-exécutif du canton de Berne,
-vu l'article 144, alinéa 4 de la loi du 16 mars 1998 sur les communes (LCo) [RSB 170.11],
-sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
+vu l’article 144, alinéa 4 de la loi du 16 mars 1998 sur les communes (LCo) 1),
+sur proposition de la Direction de la justice, des affaires communales et des
+affaires ecclésiastiques,
 arrête:
-1. Champ d'application
+
+1 Champ d’application
 Art. 1
-1 La présente ordonnance contient le règlement d’organisation des conférences régionales qui n’édictent
+1
+La présente ordonnance contient le règlement d’organisation des conférences
+régionales qui n’édictent pas leur propre règlement d’organisation.
+2
 
-pas leur propre règlement d’organisation.
-2 Les conférences régionales peuvent, dans le cadre des dispositions légales, adopter une réglementation
+Les conférences régionales peuvent, dans le cadre des dispositions légales,
+adopter une réglementation qui déroge au présent règlement d’organisation ou
+qui le complète. Une telle réglementation est soumise à l’examen préalable et
+à l’approbation de l’Office des affaires communales et de l’organisation du
+territoire.
 
-qui déroge au présent règlement d’organisation ou qui le complète. Une telle réglementation est soumise à
-l’examen préalable et à l’approbation de l’Office des affaires communales et de l’organisation du territoire.
-2. Règlement d'organisation des conférences régionales
+2 Règlement d’organisation des conférences régionales
 Art. 2
-1 Le présent règlement d’organisation fixe, dans le cadre des dispositions légales, les tâches,
+1
+Le présent règlement d’organisation fixe, dans le cadre des dispositions
+légales, les tâches, l’organisation, la gestion financière et la dissolution de la
+conférence régionale, la procédure au sein de cette dernière ainsi que la
+création et l’organisation de sous-conférences.
+2
 
-l’organisation, la gestion financière et la dissolution de la conférence régionale, la procédure au sein de
-cette dernière ainsi que la création et l’organisation de sous-conférences.
-2 Il vise une définition claire des compétences et des processus décisionnels.
+1)
+
+Il vise une définition claire des compétences et des processus décisionnels.
+
+RSB 170.11
+* Tableaux des modifications à la fin du document
+07-120
+
+170.212
+
+2
 
 2.1 Tâches
 Art. 3
 Généralités
-1 La conférence régionale est destinée à favoriser l’accomplissement efficace des tâches incombant aux
+1
+La conférence régionale est destinée à favoriser l’accomplissement efficace
+des tâches incombant aux communes concernées et à permettre la prise de
+décisions concertées et contraignantes dans les affaires régionales que le
+canton ou les communes lui attribuent.
+2
 
-communes concernées et à permettre la prise de décisions concertées et contraignantes dans les affaires
-régionales que le canton ou les communes lui attribuent.
-2 Elle peut mettre sur pied, coordonner et soutenir la coopération intercommunale dans d’autres domaines
-
-et proposer aux communes des structures appropriées, en son sein ou à l’extérieur.
+Elle peut mettre sur pied, coordonner et soutenir la coopération
+intercommunale dans d’autres domaines et proposer aux communes des
+structures appropriées, en son sein ou à l’extérieur.
 Art. 4
 Tâches obligatoires
-1 La conférence régionale accomplit les tâches suivantes conformément à la législation spéciale:
-
+1
+La conférence régionale accomplit les tâches suivantes conformément à la
+législation spéciale:
 a
 
-l’élaboration des plans directeurs régionaux, la planification coordonnée des transports et
-l’urbanisation, ainsi que leur harmonisation mutuelle,
-
+l’élaboration des plans directeurs régionaux, la planification coordonnée
+des transports et l’urbanisation, ainsi que leur harmonisation mutuelle,
 b
-
 l’encouragement des activités culturelles à l’échelle régionale,
-
 c
-
-les tâches régionales découlant de la législation sur la politique régionale, et
-
+les tâches régionales découlant de la législation sur la politique régionale,
+et
 d
-
 les autres tâches que la loi cantonale lui attribue.
-
-2 Dans ces domaines, elle arrête des décisions de portée contraignante en lieu et place des communes.
-
+2
+Dans ces domaines, elle arrête des décisions de portée contraignante en lieu
+et place des communes.
 Art. 5
 Autres tâches
-1 Les communes peuvent déléguer d'autres tâches relevant de leur domaine de compétence à la
+1
+Les communes peuvent déléguer d’autres tâches relevant de leur domaine de
+compétence à la conférence régionale.
+2
 
-conférence régionale.
-
-2 L'assemblée régionale édicte un règlement sur la délégation des tâches qui est soumis aux communes
-
-pour décision. La délégation n'engage que les communes qui approuvent le règlement.
-3 Le règlement précise au moins
+L’assemblée régionale édicte un règlement sur la délégation des tâches qui
+est soumis aux communes pour décision. La délégation n’engage que les
+communes qui approuvent le règlement.
+3
 
 a
-
-les conditions de l'aboutissement de la délégation des tâches, et en particulier le nombre de
-communes devant approuver le règlement pour qu'il entre en vigueur,
-
 b
-
-la nature et l'étendue des tâches déléguées, ainsi que les compétences y afférentes,
-
 c
 
-la pondération des voix des communes au sein de l'assemblée de la sous-conférence,
+Le règlement précise au moins
+les conditions de l’aboutissement de la délégation des tâches, et en
+particulier le nombre de communes devant approuver le règlement pour
+qu’il entre en vigueur,
+la nature et l’étendue des tâches déléguées, ainsi que les compétences y
+afférentes,
+la pondération des voix des communes au sein de l’assemblée de la
+sous-conférence,
+
+3
+
+170.212
 
 d
-
-l'affiliation ultérieure de communes et ses conséquences,
-
 e
+f*
 
+l’affiliation ultérieure de communes et ses conséquences,
 la sortie de communes,
-
-f
-
-le financement, et en particulier la répartition des coûts entre les communes, [Teneur du 25. 8.
-2010]
+le financement, et en particulier la répartition des coûts entre les
+communes,
+les objets soumis à la votation populaire obligatoire ou facultative.
 
 g
 
-les objets soumis à la votation populaire obligatoire ou facultative.
-
 Art. 6
 Délégation de tâches à des tiers
-1 Si la conférence régionale n’accomplit pas elle-même ses tâches, elle octroie des mandats de
-
-prestations portant sur une durée limitée ou illimitée à des organisations ou à des personnes adéquates.
-2 Elle fixe par voie de règlement la nature et l’étendue du mandat si ce dernier
+1
+Si la conférence régionale n’accomplit pas elle-même ses tâches, elle octroie
+des mandats de prestations portant sur une durée limitée ou illimitée à des
+organisations ou à des personnes adéquates.
+2
 
 a
-
-peut impliquer une restriction des droits fondamentaux,
-
 b
-
-porte sur une prestation importante ou
-
 c
 
+Elle fixe par voie de règlement la nature et l’étendue du mandat si ce dernier
+peut impliquer une restriction des droits fondamentaux,
+porte sur une prestation importante ou
 autorise la perception de contributions publiques.
 
 2.2 Organisation et procédure
 2.2.1 Généralités
 Art. 7
 Organes
+1
 Les organes de la conférence régionale sont
 a
-
-le corps électoral,
-
 b
-
-les communes,
-
 c
-
-l’assemblée régionale,
-
 d
-
-le directoire,
-
 e
-
-les commissions, dans la mesure où elles ont un pouvoir décisionnel,
-
 f
-
-le secrétariat et
-
 g
 
+le corps électoral,
+les communes,
+l’assemblée régionale,
+le directoire,
+les commissions, dans la mesure où elles ont un pouvoir décisionnel,
+le secrétariat et
 l’organe de contrôle.
 
 Art. 8
-Disposition spéciale concernant la conférence régionale bilingue de Biel/Bienne-Seeland-Jura bernois
-1 Au sein des organes de la conférence régionale bilingue de Biel/Bienne-Seeland-Jura bernois, les
 
-débats ont lieu en allemand (ou en dialecte) et en français; ils sont traduits simultanément dans l’autre
-langue.
-2 Les documents faisant l’objet des délibérations doivent être disponibles dans les deux langues.
-3 Le directoire, les commissions, le secrétariat et l’organe de contrôle peuvent prévoir pour eux-mêmes
+Disposition spéciale concernant la conférence régionale bilingue
+de Biel/Bienne-Seeland-Jura bernois
+1
+Au sein des organes de la conférence régionale bilingue de Biel/BienneSeeland-Jura bernois, les débats ont lieu en allemand (ou en dialecte) et en
+français; ils sont traduits simultanément dans l’autre langue.
+2
 
-une réglementation simplifiée.
+Les documents faisant l’objet des délibérations doivent être disponibles dans
+les deux langues.
+3
+
+Le directoire, les commissions, le secrétariat et l’organe de contrôle peuvent
+prévoir pour eux-mêmes une réglementation simplifiée.
+
+170.212
+
+4
+
 Art. 9
 Procès-verbal
+1
+Les délibérations de l’assemblée régionale, du directoire et des commissions
+sont consignées dans un procès-verbal.
+2
 
-1 Les délibérations de l’assemblée régionale, du directoire et des commissions sont consignées dans un
-
-procès-verbal.
-2 Le procès-verbal mentionne au moins
+Le procès-verbal mentionne au moins
 
 a
-
-le lieu, la date, l’heure et la durée des délibérations,
-
 b
-
-le nom des personnes présentes,
-
 c
-
-les propositions et leur motivation, ainsi que
-
 d
 
+le lieu, la date, l’heure et la durée des délibérations,
+le nom des personnes présentes,
+les propositions et leur motivation, ainsi que
 les décisions arrêtées.
+3
+Indépendamment de son approbation au sens de l’alinéa 4, le procès-verbal
+de l’assemblée régionale est adressé aux communes un mois au plus tard
+après l’assemblée.
+4
 
-3 Indépendamment de son approbation au sens de l’alinéa 4, le procès-verbal de l’assemblée régionale
-
-est adressé aux communes un mois au plus tard après l’assemblée.
-4 Le procès-verbal est approuvé lors de l’assemblée ou de la séance suivante, et signé par le président
-
-ou la présidente ainsi que par son rédacteur ou sa rédactrice.
+Le procès-verbal est approuvé lors de l’assemblée ou de la séance suivante,
+et signé par le président ou la présidente ainsi que par son rédacteur ou sa
+rédactrice.
 Art. 10
 Publicité
-1 Les délibérations de l’assemblée régionale sont publiques.
-2 Les délibérations et les autres activités du directoire, des commissions, du secrétariat et de l’organe de
+1
+Les délibérations de l’assemblée régionale sont publiques.
+2
 
-contrôle ainsi que les procès-verbaux qui en sont dressés ne sont pas publics.
+Les délibérations et les autres activités du directoire, des commissions, du
+secrétariat et de l’organe de contrôle ainsi que les procès-verbaux qui en sont
+dressés ne sont pas publics.
 Art. 11
 Récusation
-1 Quiconque possède un intérêt personnel direct dans une affaire a l’obligation de se récuser lorsqu’elle
+1
+Quiconque possède un intérêt personnel direct dans une affaire a l’obligation
+de se récuser lorsqu’elle est traitée par l’assemblée régionale, le directoire, une
+commission, le secrétariat ou l’organe de contrôle.
+2
 
-est traitée par l’assemblée régionale, le directoire, une commission, le secrétariat ou l’organe de contrôle.
-2 A également l’obligation de se récuser quiconque
+A également l’obligation de se récuser quiconque est lié à une personne dont
+l’intérêt personnel direct dans une affaire est touché *
+a*
 
-a
-
-est parent, allié en ligne directe ou époux au sens de l’article 37, alinéa 1, lettres a à c LCo d’une
-personne dont l’intérêt personnel direct dans une affaire est touché,
-
-b
-
-est lié à une telle personne par un partenariat enregistré ou mène de fait une vie de couple avec
-elle, ou
-
+du fait qu’il est son parent ou allié en ligne directe, ou jusqu’au troisième
+degré en ligne collatérale, qu’il lui est uni par mariage ou partenariat
+enregistré, ou qu’il mène de fait une vie de couple avec elle;
+b* …
 c
+par son mandat de représentant légal, statutaire ou contractuel.
+3
+Les personnes obligées de se récuser doivent signaler d’elles-mêmes leurs
+intérêts. Avant de quitter la salle, elles peuvent s’exprimer sur l’affaire.
 
-représente légalement, statutairement ou contractuellement une telle personne.
+5
 
-3 Les personnes obligées de se récuser doivent signaler d’elles-mêmes leurs intérêts. Avant de quitter la
+170.212
 
-salle, elles peuvent s’exprimer sur l’affaire.
-4 La représentation d’intérêts des communes au sein d’un organe de la conférence régionale n’est pas
+4
 
-assimilée à la défense d’intérêts personnels directs et n’entraîne aucune obligation de se récuser.
+La représentation d’intérêts des communes au sein d’un organe de la
+conférence régionale n’est pas assimilée à la défense d’intérêts personnels
+directs et n’entraîne aucune obligation de se récuser.
+
 2.2.2 Assemblée régionale
 Art. 12
 Composition, arrêtés et pondération des voix
-1 La composition de l’assemblée régionale, le quorum, la prise de décisions et la pondération des voix des
+1
+La composition de l’assemblée régionale, le quorum, la prise de décisions et
+la pondération des voix des communes sont régis par les articles 145 et 148
+LCo.
+2
 
-communes sont régis par les articles 145 et 148 LCo.
-2 L’importance démographique dont dépend la pondération des voix est déterminée en application de
-
-l’article 7 de la loi du 27 novembre 2000 sur la péréquation financière et la compensation des charges
-(LPFC) [RSB 631.1].
+L’importance démographique dont dépend la pondération des voix est
+déterminée en application de l’article 7 de la loi du 27 novembre 2000 sur la
+péréquation financière et la compensation des charges (LPFC) 1).
 Art. 13
 Présidence
-1 L’assemblée régionale désigne un président ou une présidente. Il peut s’agir d’une tierce personne.
-2 Elle désigne en son sein un vice-président ou une vice-présidente qui remplace le président ou la
+1
+L’assemblée régionale désigne un président ou une présidente. Il peut s’agir
+d’une tierce personne.
+2
 
-présidente en cas d’empêchement.
-3 Le président ou la présidente vote. Sa voix est prépondérante lors de la confrontation des propositions.
-4 Si le président ou la présidente fait partie de l’assemblée, la pondération des voix est régie par l’article
+Elle désigne en son sein un vice-président ou une vice-présidente qui
+remplace le président ou la présidente en cas d’empêchement.
+3
 
-148 LCo. Dans le cas contraire, il ou elle dispose d’une voix.
+Le président ou la présidente vote. Sa voix est prépondérante lors de la
+confrontation des propositions.
+4
 
-5 Le mandat est de quatre ans. Il peut être reconduit.
-6 Le président ou la présidente dirige l’assemblée régionale et veille au respect des dispositions du
+Si le président ou la présidente fait partie de l’assemblée, la pondération des
+voix est régie par l’article 148 LCo. Dans le cas contraire, il ou elle dispose
+d’une voix.
+5
 
-présent règlement.
+Le mandat est de quatre ans. Il peut être reconduit.
+
+6
+
+Le président ou la présidente dirige l’assemblée régionale et veille au respect
+des dispositions du présent règlement.
 Art. 14
 Séances
-1 L’assemblée régionale siège chaque fois que les affaires l’exigent, mais au moins deux fois par an.
-2 Un dixième des communes ou une commission peuvent demander la convocation d’une assemblée
+1
+L’assemblée régionale siège chaque fois que les affaires l’exigent, mais au
+moins deux fois par an.
+2
 
-régionale dans un délai de deux mois ainsi que l’inscription d’un objet précis à l’ordre du jour de cette
-dernière.
+Un dixième des communes ou une commission peuvent demander la
+convocation d’une assemblée régionale dans un délai de deux mois ainsi que
+l’inscription d’un objet précis à l’ordre du jour de cette dernière.
+
+1)
+
+RSB 631.1
+
+170.212
+
+6
+
 Art. 15
 Préparation et convocation
-1 Le directoire convoque l’assemblée régionale et en prépare les séances. Les compétences des
+1
+Le directoire convoque l’assemblée régionale et en prépare les séances. Les
+compétences des commissions sont réservées.
+2
 
-commissions sont réservées.
-2 Le directoire envoie la convocation aux communes 30 jours à l’avance au moins en précisant le lieu,
+Le directoire envoie la convocation aux communes 30 jours à l’avance au
+moins en précisant le lieu, l’heure et l’ordre du jour ainsi que les documents
+nécessaires.
+3
 
-l’heure et l’ordre du jour ainsi que les documents nécessaires.
-3 Il publie la convocation dans les organes légaux de publication des communes au moins dix jours avant
-
-la séance.
+Il publie la convocation dans les organes légaux de publication des
+communes au moins dix jours avant la séance.
 Art. 16
 Ordre du jour
-1 L’assemblée régionale n’arrête de décisions définitives que sur des objets inscrits à l’ordre du jour.
-2 Elle peut décider que des objets ne figurant pas à l’ordre du jour soient inscrits à l’ordre du jour d’une
+1
+L’assemblée régionale n’arrête de décisions définitives que sur des objets
+inscrits à l’ordre du jour.
+2
 
-prochaine séance ou d’une séance spécialement convoquée à cet effet.
+Elle peut décider que des objets ne figurant pas à l’ordre du jour soient
+inscrits à l’ordre du jour d’une prochaine séance ou d’une séance spécialement
+convoquée à cet effet.
 Art. 17
 Entrée en matière, renvoi
-1 L’assemblée régionale entre en matière sur chaque objet sans délibération ni vote.
-2 Elle peut renvoyer un objet au directoire ou à la commission compétente afin qu’il soit remanié.
+1
+L’assemblée régionale entre en matière sur chaque objet sans délibération ni
+vote.
+2
 
+Elle peut renvoyer un objet au directoire ou à la commission compétente afin
+qu’il soit remanié.
 Art. 18
 Délibérations
-1 Les commissions défendent les affaires qu’elles ont préparées devant l’assemblée régionale.
-2 Le directoire défend les autres affaires. Il peut prendre position au sujet des affaires préparées par les
+1
+Les commissions défendent les affaires qu’elles ont préparées devant
+l’assemblée régionale.
+2
 
-commissions.
-3 Les membres de l’assemblée régionale peuvent s’exprimer sur chaque objet et présenter des
+Le directoire défend les autres affaires. Il peut prendre position au sujet des
+affaires préparées par les commissions.
+3
 
-propositions.
-4 Le président ou la présidente leur accorde et le cas échéant leur retire la parole.
+Les membres de l’assemblée régionale peuvent s’exprimer sur chaque objet
+et présenter des propositions.
+4
 
+Le président ou la présidente leur accorde et le cas échéant leur retire la
+parole.
 Art. 19
 Motions d’ordre
-1 Chaque membre de l’assemblée régionale peut demander la limitation du temps de parole ou la clôture
+1
+Chaque membre de l’assemblée régionale peut demander la limitation du
+temps de parole ou la clôture des délibérations.
 
-des délibérations.
-2 Le président ou la présidente soumet immédiatement cette motion d’ordre au vote.
-3 Si l’assemblée régionale accepte la motion demandant la clôture des délibérations, seuls peuvent
+7
 
-encore prendre la parole
+170.212
+
+2
+
+Le président ou la présidente soumet immédiatement cette motion d’ordre au
+vote.
+3
+
+Si l’assemblée régionale accepte la motion demandant la clôture des
+délibérations, seuls peuvent encore prendre la parole
 a
-
-ceux de ses membres qui l’avaient demandée auparavant,
-
 b
 
-le ou la porte-parole du directoire et de la commission qui a préparé l’affaire.
+ceux de ses membres qui l’avaient demandée auparavant,
+le ou la porte-parole du directoire et de la commission qui a préparé
+l’affaire.
 
 Art. 20
 
-Votations sur des objets ne portant pas sur une question de procédure
-1 L’assemblée régionale vote au scrutin ouvert sur les objets ne portant pas sur une question de
+Votations sur des objets ne portant pas sur une question de
+procédure
+1
+L’assemblée régionale vote au scrutin ouvert sur les objets ne portant pas sur
+une question de procédure.
+2
 
-procédure.
-2 Les bulletins de vote des représentants et représentantes des communes sont caractérisés en fonction
+Les bulletins de vote des représentants et représentantes des communes
+sont caractérisés en fonction de la pondération des voix (art. 12).
+3
 
-de la pondération des voix (art. 12).
-3 Le président ou la présidente fixe la procédure de vote de manière à ce que la libre volonté des ayants
+Le président ou la présidente fixe la procédure de vote de manière à ce que
+la libre volonté des ayants droit au vote s’exprime. Au besoin, il ou elle donne à
+l’assemblée la possibilité de prendre position au sujet de cette procédure.
+4
 
-droit au vote s’exprime. Au besoin, il ou elle donne à l’assemblée la possibilité de prendre position au sujet
-de cette procédure.
-4 Les votations ont lieu à la majorité des suffrages exprimés. En cas d’égalité des suffrages, l’objet est
+Les votations ont lieu à la majorité des suffrages exprimés. En cas d’égalité
+des suffrages, l’objet est réputé refusé.
+5
 
-réputé refusé.
-5 Le président ou la présidente a voix prépondérante lors de la confrontation des propositions qui
-
-s’excluent mutuellement.
+Le président ou la présidente a voix prépondérante lors de la confrontation
+des propositions qui s’excluent mutuellement.
 Art. 21
 Elections
-1 L’assemblée régionale procède aux élections au scrutin ouvert. Des membres totalisant le tiers des voix
+1
+L’assemblée régionale procède aux élections au scrutin ouvert. Des membres
+totalisant le tiers des voix représentées au moins peuvent demander le scrutin
+secret.
+2
 
-représentées au moins peuvent demander le scrutin secret.
-2 Les bulletins de vote des représentants et représentantes des communes sont caractérisés en fonction
+Les bulletins de vote des représentants et représentantes des communes
+sont caractérisés en fonction de la pondération des voix (art. 12).
+3
 
-de la pondération des voix (art. 12).
-3 Sont déterminants
+Sont déterminants
 
 a
+b
 
 la majorité absolue des suffrages exprimés au premier tour,
+la majorité relative des suffrages exprimés au second tour et, en cas
+d’égalité des suffrages, le tirage au sort.
+4
+Pour le second tour de scrutin restent en lice au maximum le double de
+personnes qu’il y a de sièges à pourvoir.
+5
 
-b
+Le président ou la présidente peut déclarer tacitement élues des personnes
+lorsqu’il n’y a pas plus de candidatures que de sièges à pourvoir.
 
-la majorité relative des suffrages exprimés au second tour et, en cas d’égalité des suffrages, le
-tirage au sort.
+170.212
 
-4 Pour le second tour de scrutin restent en lice au maximum le double de personnes qu’il y a de sièges à
+8
 
-pourvoir.
-5 Le président ou la présidente peut déclarer tacitement élues des personnes lorsqu’il n’y a pas plus de
-
-candidatures que de sièges à pourvoir.
 Art. 22
 Compétences
-1 L'assemblée régionale élit
-
-a
-
-son président ou sa présidente (art. 13, al. 1), [Teneur du 25. 8. 2010]
-
-b
-
-le vice-président ou la vice-présidente (art. 13, al. 2), [Teneur du 25. 8. 2010]
-
+1
+L’assemblée régionale élit
+a * son président ou sa présidente (art. 13, al. 1),
+b * le vice-président ou la vice-présidente (art. 13, al. 2),
 c
-
-les membres du directoire, [Anciennes lettres b à d]
-
+les membres du directoire,
 d
-
 les membres des commissions,
-
 e
+l’organe de contrôle.
+2
+Elle traite les référendums et les initiatives ayant abouti en vue de la votation
+populaire régionale. Elle peut émettre des recommandations et opposer un
+contreprojet à une initiative.
+3
 
-l'organe de contrôle.
+Elle adopte les règlements sur la délégation de tâches (art. 5) à l’intention des
+communes.
+4
 
-2 Elle traite les référendums et les initiatives ayant abouti en vue de la votation populaire régionale. Elle
+Elle prend connaissance du plan financier.
 
-peut émettre des recommandations et opposer un contreprojet à une initiative.
-3 Elle adopte les règlements sur la délégation de tâches (art. 5) à l'intention des communes.
-4 Elle prend connaissance du plan financier.
-5 Elle est seule compétente pour
+5
+
+Elle est seule compétente pour
 
 a
+b*
 
 les objets mentionnés dans la législation spéciale,
-
-b
-
-l'adoption du budget, du compte annuel et des crédits d'engagement ainsi que, sous réserve de
-l'article 29, alinéa 1, lettre g, des crédits additionnels, sauf dans le cas de dépenses liées,
-[Teneur du 25. 8. 2010]
-
+l’adoption du budget, des comptes annuels et des crédits d’engagement
+ainsi que, sous réserve de l’article 29, alinéa 1, lettre g, des crédits
+supplémentaires, sauf dans le cas de dépenses liées,
 c
-
 la constitution de commissions,
-
-d
-
-l'organisation du secrétariat (art. 36), [Teneur du 25. 8. 2010]
-
+d * l’organisation du secrétariat (art. 36),
 e
-
-la délégation de tâches à des tiers conformément à l'article 6, dans la mesure où aucun
-règlement n'est nécessaire à cet égard, ainsi que
-
+la délégation de tâches à des tiers conformément à l’article 6, dans la
+mesure où aucun règlement n’est nécessaire à cet égard, ainsi que
 f
-
-l'adoption du rapport de gestion à l'intention des communes.
-
-6 Elle est compétente, sous réserve de la votation populaire facultative, pour
-
+l’adoption du rapport de gestion à l’intention des communes.
+6
+Elle est compétente, sous réserve de la votation populaire facultative, pour
 a
-
-les objets mentionnés dans la législation spéciale,
-
 b
 
-la modification ou l'abrogation des règlements qui confient l'accomplissement de tâches à la
-conférence régionale (art. 5), pour autant qu'ils ne soumettent pas de telles décisions à la
-votation obligatoire,
-
 c
-
-l'édiction, la modification ou l'abrogation de règlements concernant la délégation de tâches de la
-conférence régionale à des tiers,
-
-d
-
-l'édiction, le cas échéant, d'un règlement du personnel pour le secrétariat ainsi que [Teneur du
-25. 8. 2010]
-
+d*
 e
 
-l'édiction, la modification ou l'abrogation du règlement d'organisation.
+les objets mentionnés dans la législation spéciale,
+la modification ou l’abrogation des règlements qui confient
+l’accomplissement de tâches à la conférence régionale (art. 5), pour
+autant qu’ils ne soumettent pas de telles décisions à la votation
+obligatoire,
+l’édiction, la modification ou l’abrogation de règlements concernant la
+délégation de tâches de la conférence régionale à des tiers,
+l’édiction, le cas échéant, d’un règlement du personnel pour le secrétariat
+ainsi que
+l’édiction, la modification ou l’abrogation du règlement d’organisation.
+
+9
+
+170.212
 
 Art. 23
 Arrêtés susceptibles de référendum
-1 Les arrêtés soumis à la votation populaire facultative sont officiellement publiés dans les organes légaux
-
-de publication des communes.
-2 La publication contient
+1
+Les arrêtés soumis à la votation populaire facultative sont officiellement
+publiés dans les organes légaux de publication des communes.
+2
 
 a
-
-l’arrêté,
-
 b
-
-l’indication de la possibilité de référendum,
-
 c
-
-le délai référendaire,
-
 d
-
-le pourcentage du corps électoral ou des communes pouvant demander une votation populaire
-régionale,
-
 e
-
-le lieu de dépôt de la demande de votation,
-
 f
 
-la mention de l’endroit où sont déposés les documents, le cas échéant, et les horaires de
-consultation.
+La publication contient
+l’arrêté,
+l’indication de la possibilité de référendum,
+le délai référendaire,
+le pourcentage du corps électoral ou des communes pouvant demander
+une votation populaire régionale,
+le lieu de dépôt de la demande de votation,
+la mention de l’endroit où sont déposés les documents, le cas échéant, et
+les horaires de consultation.
 
 2.2.3 Directoire
 Art. 24
 Composition
-1 Le directoire se compose de neuf personnes.
-2 Le président ou la présidente de l’assemblée régionale ainsi que le représentant ou la représentante du
+1
+Le directoire se compose de neuf personnes.
+2
 
-centre urbain de la région sont membres d’office du directoire.
-3 Les autres membres sont élus pour un mandat de quatre ans parmi les personnes siégeant à
+Le président ou la présidente de l’assemblée régionale ainsi que le
+représentant ou la représentante du centre urbain de la région sont membres
+d’office du directoire.
+3
 
-l’assemblée régionale.
-4 Les petites et moyennes communes doivent être représentées de manière appropriée dans le directoire.
+Les autres membres sont élus pour un mandat de quatre ans parmi les
+personnes siégeant à l’assemblée régionale.
+4
 
+Les petites et moyennes communes doivent être représentées de manière
+appropriée dans le directoire.
 Art. 25
-Disposition particulière concernant la conférence régionale bilingue de Biel/Bienne- Seeland-Jura bernois
-1 Le directoire de la conférence régionale bilingue de Biel/Bienne-Seeland-Jura bernois se compose de
 
-neuf personnes.
-2 Le président ou la présidente de l’assemblée régionale ainsi que le représentant ou la représentante de
+Disposition particulière concernant la conférence régionale
+bilingue de Biel/Bienne- Seeland-Jura bernois
+1
+Le directoire de la conférence régionale bilingue de Biel/Bienne-Seeland-Jura
+bernois se compose de neuf personnes.
+2
 
-la ville de Biel/Bienne sont membres d’office du directoire.
-3 Les autres membres sont élus parmi les personnes siégeant à l’assemblée régionale pour un mandat de
+Le président ou la présidente de l’assemblée régionale ainsi que le
+représentant ou la représentante de la ville de Biel/Bienne sont membres
+d’office du directoire.
+3
 
-quatre ans.
-4 Les communes francophones et les communes germanophones doivent être représentées de manière
+Les autres membres sont élus parmi les personnes siégeant à l’assemblée
+régionale pour un mandat de quatre ans.
+4
 
-appropriée.
+Les communes francophones et les communes germanophones doivent être
+représentées de manière appropriée.
+
+170.212
+
+10
+
 Art. 26
 Constitution
+1
+Le directoire se constitue lui-même dans les limites de l’article 24.
+2
 
-1 Le directoire se constitue lui-même dans les limites de l’article 24.
-2 Il peut créer des cellules de réflexion ou des groupes de travail pour la préparation de ses affaires.
-3 Le ou la responsable du secrétariat participe aux séances avec droit de proposition et voix consultative,
+Il peut créer des cellules de réflexion ou des groupes de travail pour la
+préparation de ses affaires.
+3
 
-sauf décision contraire du directoire.
+Le ou la responsable du secrétariat participe aux séances avec droit de
+proposition et voix consultative, sauf décision contraire du directoire.
 Art. 27
 Quorum, arrêtés
-1 Le directoire décide valablement lorsque cinq de ses membres au moins sont présents.
-2 Il peut arrêter des décisions par voie de circulation si tous ses membres approuvent cette procédure.
-3 Chaque membre du directoire dispose d’une voix.
-4 Le président ou la présidente vote. Il ou elle tranche en cas d’égalité des voix.
+1
+Le directoire décide valablement lorsque cinq de ses membres au moins sont
+présents.
+2
+
+Il peut arrêter des décisions par voie de circulation si tous ses membres
+approuvent cette procédure.
+3
+
+Chaque membre du directoire dispose d’une voix.
+
+4
+
+Le président ou la présidente vote. Il ou elle tranche en cas d’égalité des voix.
 
 Art. 28
 Procédure
-1 Le président ou la présidente convoque le directoire sept jours à l’avance au moins.
-2 Chaque membre peut demander la convocation du directoire.
-3 Au surplus, le directoire détermine lui-même la procédure. S’il n’arrête aucune décision à cet égard, les
+1
+Le président ou la présidente convoque le directoire sept jours à l’avance au
+moins.
+2
 
-dispositions relatives à l’assemblée régionale sont applicables par analogie.
-Art. 29
+Chaque membre peut demander la convocation du directoire.
+
+3
+
+Au surplus, le directoire détermine lui-même la procédure. S’il n’arrête aucune
+décision à cet égard, les dispositions relatives à l’assemblée régionale sont
+applicables par analogie.
+Art. 29 *
 Compétences
-1 Le directoire [Alinéa 1 selon tenur du 25. 8. 2010]
-
+1
+Le directoire
 a
-
-prépare les séances de l'assemblée régionale sous réserve des compétences des commissions
-et exécute les arrêtés de cette dernière;
-
 b
-
-édicte des ordonnances en se fondant sur l'habilitation de l'assemblée régionale (art. 146, al. 4
-LCo [RSB 170.11]);
-
 c
-
-adapte les actes législatifs de la conférence régionale lorsque le droit supérieur l'exige et que la
-conférence régionale ne dispose d'aucune latitude pour le faire;
-
 d
 
-établit le plan financier et le soumet à l'assemblée régionale afin qu'elle en prenne connaissance;
+1)
+
+prépare les séances de l’assemblée régionale sous réserve des
+compétences des commissions et exécute les arrêtés de cette dernière;
+édicte des ordonnances en se fondant sur l’habilitation de l’assemblée
+régionale (art. 146, al. 4 LCo1));
+adapte les actes législatifs de la conférence régionale lorsque le droit
+supérieur l’exige et que la conférence régionale ne dispose d’aucune
+latitude pour le faire;
+établit le plan financier et le soumet à l’assemblée régionale afin qu’elle
+en prenne connaissance;
+RSB 170.11
+
+11
+
+170.212
 
 e
 
-est responsable de la gestion financière conformément aux prescriptions de la législation sur les
-communes, veille à ce qu'elle soit organisée de manière adéquate et à ce qu'un système de
-contrôle interne efficace soit mis en place;
-
+est responsable de la gestion financière conformément aux prescriptions
+de la législation sur les communes, veille à ce qu’elle soit organisée de
+manière adéquate et à ce qu’un système de contrôle interne efficace soit
+mis en place;
 f
-
 arrête les dépenses liées indépendamment de leur montant;
-
-g
-
-arrête les crédits additionnels jusqu'à concurrence de 5000 francs ainsi que les crédits
-additionnels concernant des crédits budgétaires autorisés, pour autant que ceux-ci ne
-représentent pas plus de dix pour cent du crédit d'origine et n'excèdent pas 100 000 francs;
-
+g * arrête les crédits supplémentaires jusqu’à concurrence de 5000 francs
+ainsi que les crédits supplémentaires concernant des crédits budgétaires
+autorisés, pour autant que ceux-ci ne représentent pas plus de dix pour
+cent du crédit d’origine et n’excèdent pas 100 000 francs;
 h
-
 dispose des ressources attribuées;
-
 i
-
-veille à la publication des arrêtés soumis à la votation populaire facultative;
-
+veille à la publication des arrêtés soumis à la votation populaire
+facultative;
 k
-
 atteste le début de la collecte de signatures soutenant une initiative;
-
 l
-
-examine la légalité des initiatives déposées et invalide celles dont les défauts le requièrent;
-
-m prend position à l'intention de l'assemblée régionale au sujet des initiatives et des référendums
-déposés;
+examine la légalité des initiatives déposées et invalide celles dont les
+défauts le requièrent;
+m prend position à l’intention de l’assemblée régionale au sujet des
+initiatives et des référendums déposés;
 n
-
-ordonne les votations régionales sur les initiatives, sur les référendums ou sur la dissolution de la
-conférence régionale;
-
+ordonne les votations régionales sur les initiatives, sur les référendums ou
+sur la dissolution de la conférence régionale;
 o
-
-présente à l'assemblée régionale, à l'intention des communes, les règlements qui confient
-l'accomplissement d'autres tâches à la conférence régionale (art. 5);
-
+présente à l’assemblée régionale, à l’intention des communes, les
+règlements qui confient l’accomplissement d’autres tâches à la
+conférence régionale (art. 5);
 p
-
-représente la conférence régionale vis-à-vis des tiers, en particulier du canton, des communes,
-des autres conférences régionales et de la Confédération;
-
+représente la conférence régionale vis-à-vis des tiers, en particulier du
+canton, des communes, des autres conférences régionales et de la
+Confédération;
 q
-
-veille à l'information du public et organise les consultations en application de l'article 153, alinéas
-2 et 3 LCo;
-
+veille à l’information du public et organise les consultations en application
+de l’article 153, alinéas 2 et 3 LCo;
 r
-
-défend les intérêts de la conférence régionale en cas de recours, pour autant que l'assemblée
-régionale n'en ait pas décidé autrement;
-
+défend les intérêts de la conférence régionale en cas de recours, pour
+autant que l’assemblée régionale n’en ait pas décidé autrement;
 s
-
-informe régulièrement l'assemblée régionale sur ses activités et sur celles du secrétariat;
-
+informe régulièrement l’assemblée régionale sur ses activités et sur celles
+du secrétariat;
 t
-
 arrête les changements mineurs des plans directeurs régionaux.
+2
+Il est compétent pour engager le secrétaire général ou la secrétaire générale
+ainsi que les autres membres du personnel ou pour octroyer le mandat du
+secrétariat général à une personne physique ou morale. Il peut autoriser le
+secrétaire général ou la secrétaire générale à engager les autres membres du
+personnel du secrétariat. *
+3
 
-2 Il est compétent pour engager le secrétaire général ou la secrétaire générale ainsi que les autres
+Il peut autoriser le secrétariat à disposer de ressources attribuées ou à
+représenter la conférence régionale vis-à-vis de certains tiers.
 
-membres du personnel ou pour octroyer le mandat du secrétariat général à une personne physique ou
-morale. Il peut autoriser le secrétaire général ou la secrétaire générale à engager les autres membres du
-personnel du secrétariat. [Teneur du 25. 8. 2010]
-3 Il peut autoriser le secrétariat à disposer de ressources attribuées ou à représenter la conférence
+170.212
 
-régionale vis-à-vis de certains tiers. [Anciens alinéas 2 et 3]
-4 L'assemblée régionale peut donner au directoire des mandats ou des instructions sur la manière
+12
 
-d'accomplir ses tâches. [Anciens alinéas 2 et 3]
+4
+
+L’assemblée régionale peut donner au directoire des mandats ou des
+instructions sur la manière d’accomplir ses tâches.
 Art. 30
 Affaires des commissions
-1 Le directoire soumet à l’assemblée régionale les affaires préparées par les commissions, pour autant
+1
+Le directoire soumet à l’assemblée régionale les affaires préparées par les
+commissions, pour autant qu’elles aient été annoncées conformément aux
+prescriptions.
+2
 
-qu’elles aient été annoncées conformément aux prescriptions.
-2 Il lui soumet les affaires sans y apporter de modification. Il peut les commenter et formuler des
+Il lui soumet les affaires sans y apporter de modification. Il peut les
+commenter et formuler des propositions.
 
-propositions.
 2.2.4 Commissions
 Art. 31
 Principe
-1 L’assemblée régionale institue des commissions pour la préparation de ses affaires.
-2 Elle en élit le président ou la présidente ainsi que les autres membres.
-3 Les prescriptions de la législation spéciale sur l’organisation et les compétences des commissions sont
+1
+L’assemblée régionale institue des commissions pour la préparation de ses
+affaires.
+2
 
-réservées.
+Elle en élit le président ou la présidente ainsi que les autres membres.
+
+3
+
+Les prescriptions de la législation spéciale sur l’organisation et les
+compétences des commissions sont réservées.
 Art. 32
 Institution, éligibilité des membres
-1 Les commissions sont instituées par un arrêté de l’assemblée régionale.
-2 L’arrêté précise
+1
+Les commissions sont instituées par un arrêté de l’assemblée régionale.
+2
+
+L’arrêté précise
 
 a
+b
+c
+d
+e
 
 la composition,
-
-b
-
 l’organisation si nécessaire,
-
-c
-
 les tâches et les compétences,
-
-d
-
 la durée du mandat des membres des commissions permanentes,
-
-e
-
 la durée du mandat des commissions non permanentes.
-
-3 Des représentants et représentantes des communes siègent en tant que membres au sein des
-
-commissions. Sont éligibles toutes les personnes capables de discernement domiciliées dans le périmètre
-de la conférence régionale.
+3
+Des représentants et représentantes des communes siègent en tant que
+membres au sein des commissions. Sont éligibles toutes les personnes
+capables de discernement domiciliées dans le périmètre de la conférence
+régionale.
 Art. 33
 Constitution, procédure
-1 Les commissions se constituent elles-mêmes dans les limites de l’arrêté qui les institue.
-2 Chaque membre d’une commission dispose d’une voix.
-3 Au surplus, les commissions déterminent elles-mêmes la procédure. Si elles n’arrêtent aucune décision
+1
+Les commissions se constituent elles-mêmes dans les limites de l’arrêté qui
+les institue.
+2
 
-à cet égard, les dispositions relatives à l’assemblée régionale sont applicables par analogie.
+Chaque membre d’une commission dispose d’une voix.
 
+13
+
+170.212
+
+3
+
+Au surplus, les commissions déterminent elles-mêmes la procédure. Si elles
+n’arrêtent aucune décision à cet égard, les dispositions relatives à l’assemblée
+régionale sont applicables par analogie.
 Art. 34
 Compétences
-1 Les commissions
-
+1
+Les commissions
 a
-
-préparent les affaires de l'assemblée régionale sur le fond;
-
 b
 
-garantissent la coopération avec les services cantonaux compétents à raison de la matière;
+préparent les affaires de l’assemblée régionale sur le fond;
+garantissent la coopération avec les services cantonaux compétents à
+raison de la matière;
+c * prennent position à l’intention de l’assemblée régionale au sujet
+notamment des initiatives et des référendums déposés qui relèvent de
+leur domaine d’activité;
+d * adressent les propositions nécessaires à l’assemblée régionale;
+e * édictent des ordonnances en se fondant sur l’habilitation de l’assemblée
+régionale.
+2
+Sous réserve de l’alinéa 1, lettre e, elles n’arrêtent aucune décision définitive
+sur le fond. *
+3
 
-c
-
-prennent position à l'intention de l'assemblée régionale au sujet notamment des initiatives et des
-référendums déposés qui relèvent de leur domaine d'activité; [Teneur du 25. 8. 2010]
-
-d
-
-adressent les propositions nécessaires à l'assemblée régionale; [Teneur du 25. 8. 2010]
-
-e
-
-édictent des ordonnances en se fondant sur l'habilitation de l'assemblée régionale. [Introduite le
-25. 8. 2010]
-
-2 Sous réserve de l'alinéa 1, lettre e, elles n'arrêtent aucune décision définitive sur le fond. [Teneur du 25.
-
-8. 2010]
-3 Elles peuvent
+Elles peuvent
 
 a
-
-faire appel à des tiers ayant un droit de proposition et une voix consultative pour le traitement de
-leurs affaires;
-
 b
+c*
 
+faire appel à des tiers ayant un droit de proposition et une voix
+consultative pour le traitement de leurs affaires;
 instituer des sous-commissions pour la préparation de leurs affaires, et
-
-c
-
-octroyer des mandats à des tiers dans les limites des crédits budgétaires qui leur ont été
-accordés.
+octroyer des mandats à des tiers dans les limites des crédits budgétaires
+qui leur ont été accordés.
 
 Art. 35
 Présentation des affaires
-1 Les commissions soumettent les affaires au directoire à l’intention de l’assemblée régionale en temps
+1
+Les commissions soumettent les affaires au directoire à l’intention de
+l’assemblée régionale en temps opportun et avec tous les documents
+nécessaires.
+2
 
-opportun et avec tous les documents nécessaires.
-2 Elles défendent leurs affaires au sein de l’assemblée régionale.
+Elles défendent leurs affaires au sein de l’assemblée régionale.
 
 2.2.5 Secrétariat
 Art. 36
 Organisation
-1 L’assemblée régionale fixe l’organisation du secrétariat. Elle décide en particulier si le personnel du
+1
+L’assemblée régionale fixe l’organisation du secrétariat. Elle décide en
+particulier si le personnel du secrétariat doit être placé sous la direction d’un
+secrétaire général ou d’une secrétaire générale et engagé conformément au
+droit public ou au droit privé, ou alors si un mandat doit être confié à une
+personne physique ou à une personne morale.
 
-secrétariat doit être placé sous la direction d’un secrétaire général ou d’une secrétaire générale et engagé
-conformément au droit public ou au droit privé, ou alors si un mandat doit être confié à une personne
-physique ou à une personne morale.
-2 L’assemblée régionale
+170.212
+2
 
 a
-
-édicte un règlement du personnel si un secrétaire général ou une secrétaire générale ainsi que
-d’autres personnes doivent être engagés conformément au droit public;
-
 b
-
-arrête l’octroi d’un mandat à des tiers;
-
 c
 
-peut attribuer à des tiers certaines des compétences prévues à l’article 38.
+14
+
+L’assemblée régionale
+édicte un règlement du personnel si un secrétaire général ou une
+secrétaire générale ainsi que d’autres personnes doivent être engagés
+conformément au droit public;
+arrête l’octroi d’un mandat à des tiers;
+peut attribuer à des tiers certaines des compétences prévues à l’article
+38.
 
 Art. 37
 Surveillance
-1 Le secrétariat est placé sous la surveillance du directoire.
-2 Le directoire peut donner au secrétariat des instructions sur la manière d’accomplir ses tâches.
+1
+Le secrétariat est placé sous la surveillance du directoire.
+2
 
+Le directoire peut donner au secrétariat des instructions sur la manière
+d’accomplir ses tâches.
 Art. 38
 Compétences
-1 Le secrétariat accomplit les tâches administratives de l’assemblée régionale, du directoire et des
+1
+Le secrétariat accomplit les tâches administratives de l’assemblée régionale,
+du directoire et des commissions, et coordonne les activités de la conférence
+régionale.
+2
 
-commissions, et coordonne les activités de la conférence régionale.
-2 Il entretient des contacts suivis avec les communes, le canton, les autres conférences régionales, la
+Il entretient des contacts suivis avec les communes, le canton, les autres
+conférences régionales, la Confédération ainsi que d’autres tiers,
+conformément aux consignes de l’assemblée régionale et du directoire.
+3
 
-Confédération ainsi que d’autres tiers, conformément aux consignes de l’assemblée régionale et du
-directoire.
-3 Il examine avec le directoire et les commissions les autres tâches dont la conférence régionale devra se
+Il examine avec le directoire et les commissions les autres tâches dont la
+conférence régionale devra se charger à l’avenir.
+4
 
-charger à l’avenir.
-4 Il accomplit les autres tâches que le directoire lui attribue (art. 29, al. 2).
+Il accomplit les autres tâches que le directoire lui attribue (art. 29, al. 2).
 
 2.2.6 Organe de contrôle
 Art. 39
 Composition
-1 L’assemblée régionale élit un service au bénéfice d’une habilitation en qualité d’organe de contrôle.
-2 Les exigences et les conditions d’éligibilité sont régies par la législation sur les communes.
-3 La durée du mandat de l’organe de contrôle est d’un an.
+1
+L’assemblée régionale élit un service au bénéfice d’une habilitation en qualité
+d’organe de contrôle.
+2
+
+Les exigences et les conditions d’éligibilité sont régies par la législation sur
+les communes.
+3
+
+La durée du mandat de l’organe de contrôle est d’un an.
+
+15
+
+170.212
 
 Art. 40
 Compétences
-1 L’organe de contrôle vérifie la tenue et la reddition des comptes de la conférence régionale
+1
+L’organe de contrôle vérifie la tenue et la reddition des comptes de la
+conférence régionale conformément à la législation sur les communes et à
+l’ordonnance du 24 octobre 2007 sur les conférences régionales (OCR) 1).
+2
 
-conformément à la législation sur les communes et à l’ordonnance du 24 octobre 2007 sur les conférences
-régionales (OCR) [RSB 170.211].
-2 Il communique le résultat de ses vérifications au directoire et à l’assemblée régionale, et propose à cette
+Il communique le résultat de ses vérifications au directoire et à l’assemblée
+régionale, et propose à cette dernière d’accepter ou de ne pas accepter les
+comptes.
+3
 
-dernière d’accepter ou de ne pas accepter les comptes.
-3 L’organe de contrôle ne vérifie pas la gestion.
+L’organe de contrôle ne vérifie pas la gestion.
 
 2.3 Sous-conférences
 Art. 41
 Principe
-1 Les sous-conférences accomplissent les tâches
-
+1
+Les sous-conférences accomplissent les tâches
 a
 
-dont la législation spéciale n’impose l’exécution conjointe qu’à une partie des communes du
-périmètre de la conférence régionale, ou
-
+dont la législation spéciale n’impose l’exécution conjointe qu’à une partie
+des communes du périmètre de la conférence régionale, ou
 b
-
-qu’une partie des communes seulement ont déléguées à la conférence régionale en approuvant
-le règlement ad hoc (art. 5).
-
-2 La conférence régionale peut instituer des sous-conférences pour préparer des affaires qui lui
-
-ressortissent. Elle en fixe les tâches et le périmètre dans le règlement d’organisation.
+qu’une partie des communes seulement ont déléguées à la conférence
+régionale en approuvant le règlement ad hoc (art. 5).
+2
+La conférence régionale peut instituer des sous-conférences pour préparer
+des affaires qui lui ressortissent. Elle en fixe les tâches et le périmètre dans le
+règlement d’organisation.
 Art. 42
 Composition; répertoires
-1 Font partie d’une sous-conférence les communes qui sont légalement tenues d’exécuter conjointement
+1
+Font partie d’une sous-conférence les communes qui sont légalement tenues
+d’exécuter conjointement les tâches visées, celles qui ont approuvé la
+délégation volontaire des tâches concernées ou encore celles qui sont
+rattachées à cette sous-conférence par le règlement d’organisation en vue de
+la préparation d’affaires de la conférence régionale.
+2
 
-les tâches visées, celles qui ont approuvé la délégation volontaire des tâches concernées ou encore celles
-qui sont rattachées à cette sous-conférence par le règlement d’organisation en vue de la préparation
-d’affaires de la conférence régionale.
-2 Les dispositions de la législation spéciale sur l’appartenance d’autres communes (sous-conférence
+Les dispositions de la législation spéciale sur l’appartenance d’autres
+communes (sous-conférence élargie) sont réservées.
+3
 
-élargie) sont réservées.
-3 La conférence régionale tient à jour des répertoires des sous-conférences et des communes qui en font
-
-partie.
+La conférence régionale tient à jour des répertoires des sous-conférences et
+des communes qui en font partie.
 Art. 43
 Prise de décisions au sein de l’assemblée régionale
-1 Les représentants et représentantes des communes affiliées à une sous-conférence délibèrent et
+1
+Les représentants et représentantes des communes affiliées à une sousconférence délibèrent et arrêtent les décisions sur les affaires de cette dernière
+au sein de l’assemblée régionale.
+1)
 
-arrêtent les décisions sur les affaires de cette dernière au sein de l’assemblée régionale.
-2 Chaque sous-conférence désigne son président ou sa présidente. Elle peut décider que le président ou
+RSB 170.211
 
-la présidente de l’assemblée régionale dirige les débats.
-3 Au surplus, les dispositions générales concernant l’assemblée régionale sont applicables par analogie.
+170.212
 
+16
+
+2
+
+Chaque sous-conférence désigne son président ou sa présidente. Elle peut
+décider que le président ou la présidente de l’assemblée régionale dirige les
+débats.
+3
+
+Au surplus, les dispositions générales concernant l’assemblée régionale sont
+applicables par analogie.
 Art. 44
 Directoire, secrétariat, organe de contrôle
-1 Les sous-conférences instituent un directoire et un secrétariat particuliers. Elles déterminent la
+1
+Les sous-conférences instituent un directoire et un secrétariat particuliers.
+Elles déterminent la composition du directoire et la durée du mandat de ses
+membres. Les dispositions générales concernant le directoire et le secrétariat
+sont applicables par analogie, exception faite de l’article 24, alinéa 2.
+2
 
-composition du directoire et la durée du mandat de ses membres. Les dispositions générales concernant
-le directoire et le secrétariat sont applicables par analogie, exception faite de l’article 24, alinéa 2.
-2 L’organe de contrôle de la conférence régionale accomplit ses tâches également pour les sous-
-
-conférences, sauf prescription contraire de celles-ci.
+L’organe de contrôle de la conférence régionale accomplit ses tâches
+également pour les sous-conférences, sauf prescription contraire de celles-ci.
 Art. 45
 Commissions
-1 Les sous-conférences peuvent instituer des commissions.
-2 Les dispositions générales concernant les commissions (art. 31 à 35) leur sont applicables par analogie.
-3 Les commissions instituées par la conférence régionale peuvent accomplir des tâches pour les sous-
+1
+Les sous-conférences peuvent instituer des commissions.
+2
 
-conférences.
+Les dispositions générales concernant les commissions (art. 31 à 35) leur
+sont applicables par analogie.
+3
+
+Les commissions instituées par la conférence régionale peuvent accomplir
+des tâches pour les sous-conférences.
 Art. 46
 Dissolution
-1 Les sous-conférences sont dissoutes en même temps que la conférence régionale.
-2 Les sous-conférences chargées d’accomplir des tâches volontairement déléguées par les communes
+1
+Les sous-conférences sont dissoutes en même temps que la conférence
+régionale.
+2
 
-sont en outre dissoutes par un arrêté des communes affiliées ou par le départ de toutes les communes
-sauf une.
+Les sous-conférences chargées d’accomplir des tâches volontairement
+déléguées par les communes sont en outre dissoutes par un arrêté des
+communes affiliées ou par le départ de toutes les communes sauf une.
+
 2.4 Gestion financière
 Art. 47
 Principe
-1 La conférence régionale planifie et gère ses finances conformément aux prescriptions applicables aux
+1
+La conférence régionale planifie et gère ses finances conformément aux
+prescriptions applicables aux communes.
+2
 
-communes.
-2 Son plan comptable se fonde sur les dispositions de l’ordonnance sur les conférences régionales.
+Son plan comptable se fonde sur les dispositions de l’ordonnance de la
+Direction de la justice, des affaires communales et des affaires
+ecclésiastiques. *
+
+17
+
+170.212
 
 Art. 48
 Comptabilité
-1 La comptabilité englobe tous les faits et opérations ayant des répercussions financières pour la
+1
+La comptabilité englobe tous les faits et opérations ayant des répercussions
+financières pour la conférence régionale (principe de l’universalité).
+2
 
-conférence régionale (principe de l’universalité).
-2 Les contributions que les communes versent directement à des tiers sur la base d’arrêtés de la
-
-conférence régionale en sont exclues.
+Les contributions que les communes versent directement à des tiers sur la
+base d’arrêtés de la conférence régionale en sont exclues.
 Art. 49
 Plan financier
-1 Le plan financier indique les ressources dont la conférence régionale aura probablement besoin au
+1
+Le plan financier indique les ressources dont la conférence régionale aura
+probablement besoin au cours des quatre à huit prochaines années.
+2
 
-cours des quatre à huit prochaines années.
-2 Le directoire met à jour le plan financier chaque année au moment de l’élaboration du budget et le porte
-
-à la connaissance de l’assemblée régionale.
+Le directoire met à jour le plan financier chaque année au moment de
+l’élaboration du budget et le porte à la connaissance de l’assemblée
+régionale. *
 Art. 50
 Sous-conférences
-La conférence régionale fait figurer à part les charges et les revenus qui peuvent être mis en relation avec
-les différentes sous-conférences ou avec les tâches que ces dernières accomplissent.
+1
+La conférence régionale fait figurer à part les charges et les revenus qui
+peuvent être mis en relation avec les différentes sous-conférences ou avec les
+tâches que ces dernières accomplissent.
 Art. 51
 Répartition des coûts
-1 Les communes versent à la conférence régionale des contributions aux frais administratifs
+1
+Les communes versent à la conférence régionale des contributions aux frais
+administratifs conformément à l’article 155 LCo ainsi qu’à d’autres frais en
+application de la législation spéciale.
+2
 
-conformément à l'article 155 LCo ainsi qu'à d'autres frais en application de la législation spéciale.
+La répartition des coûts afférents aux autres tâches transférées (art. 5) est
+régie par les dispositions du règlement ad hoc. *
+3
 
-2 La répartition des coûts afférents aux autres tâches transférées (art. 5) est régie par les dispositions du
-
-règlement ad hoc. [Teneur du 25. 8. 2010]
-3 La répartition des coûts au sens des alinéas 1 et 2 s'applique par analogie aux sous-conférences.
-
-[Teneur du 25. 8. 2010]
-
-Art. 52 [Teneur du 25. 8. 2010]
+La répartition des coûts au sens des alinéas 1 et 2 s’applique par analogie
+aux sous-conférences. *
+Art. 52 *
 Paiement des contributions communales
-Les contributions des communes au sens de l'article 155 LCo sont échues au 1er janvier de l'exercice.
-Les communes s'en acquittent jusqu'au 31 mars du même exercice.
+1
+Les contributions des communes au sens de l’article 155 LCo sont échues au
+1er janvier de l’exercice. Les communes s’en acquittent jusqu’au 31 mars du
+même exercice.
+
+170.212
+
+18
+
 2.5 Dissolution
 Art. 53
 Principes
-1 Si l’assemblée régionale soumet une proposition de dissolution de la conférence régionale aux
+1
+Si l’assemblée régionale soumet une proposition de dissolution de la
+conférence régionale aux communes et à leurs corps électoraux, de son propre
+chef ou suite à l’aboutissement d’une initiative, elle expose dans cette
+proposition la manière dont pourront être accomplies après la dissolution les
+tâches qui, en vertu du droit supérieur, doivent être assumées conjointement.
+2
 
-communes et à leurs corps électoraux, de son propre chef ou suite à l’aboutissement d’une initiative, elle
-expose dans cette proposition la manière dont pourront être accomplies après la dissolution les tâches qui,
-en vertu du droit supérieur, doivent être assumées conjointement.
-2 La conférence régionale apporte son soutien aux communes pour la mise sur pied d’organismes
+La conférence régionale apporte son soutien aux communes pour la mise sur
+pied d’organismes responsables de ces tâches.
+3
 
-responsables de ces tâches.
-3 L’arrêté concernant la dissolution de la conférence régionale est mis en œuvre une fois que l’exécution
-
-des tâches devant être accomplies conjointement est garantie.
+L’arrêté concernant la dissolution de la conférence régionale est mis en
+œuvre une fois que l’exécution des tâches devant être accomplies
+conjointement est garantie.
 Art. 54
 Procédure
-1 Une fois que les communes et leurs corps électoraux se sont prononcés en faveur de la dissolution de
+1
+Une fois que les communes et leurs corps électoraux se sont prononcés en
+faveur de la dissolution de la conférence régionale et que l’exécution des
+tâches devant être accomplies conjointement est garantie, l’assemblée
+régionale arrête la date de cessation des activités de la conférence régionale.
+2
 
-la conférence régionale et que l'exécution des tâches devant être accomplies conjointement est garantie,
-l'assemblée régionale arrête la date de cessation des activités de la conférence régionale.
-2 Le directoire
+Le directoire
 
 a
-
-liquide la fortune de la conférence régionale;
-
 b
 
-clôt le compte à la date de cessation des activités après avoir constitué une provision pour les
-travaux devant encore être effectués;
-
+liquide la fortune de la conférence régionale;
+clôt les comptes à la date de cessation des activités après avoir constitué
+une provision pour les travaux devant encore être effectués;
 c
+fait vérifier les comptes par l’organe de contrôle puis le soumet à
+l’assemblée régionale pour approbation.
+3
+L’assemblée régionale approuve les comptes et arrête la répartition des parts
+résultant de la liquidation entre les communes de la conférence régionale. Avec
+l’adoption de cet arrêté, la conférence régionale est réputée dissoute. *
+4
 
-fait vérifier le compte par l'organe de contrôle puis le soumet à l'assemblée régionale pour
-approbation.
+Le directoire accomplit les derniers travaux administratifs.
 
-3 L'assemblée régionale approuve le compte et arrête la répartition des parts résultant de la liquidation
-
-entre les communes de la conférence régionale. [Teneur du 25. 8. 2010] Avec l'adoption de cet arrêté, la
-conférence régionale est réputée dissoute.
-4 Le directoire accomplit les derniers travaux administratifs.
-
-3. Entrée en vigueur
+3 Entrée en vigueur
 Art. 55
+1
 La présente ordonnance entre en vigueur le 1er janvier 2008.
+
+19
 Berne, le 24 octobre 2007
+
+170.212
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
-Appendice
-24.10.2007 O
-ROB 07–120; en vigueur dès le 1. 1. 2008
+
+170.212
+
+20
+
+Tableau des modifications par date de décision
+Décision
+24.10.2007
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+
+Entrée en
+vigueur
+01.01.2008
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Elément
+
 Modification
 
-25.8.2010 O
-ROB 10–68 (II.); O sur les communes (OCo); en vigueur dès le 1. 11. 2010
+Référence ROB
+
+Texte législatif
+Art. 5 al. 3, f
+Art. 22 al. 1, a
+Art. 22 al. 1, b
+Art. 22 al. 5, b
+Art. 22 al. 5, d
+Art. 22 al. 6, d
+Art. 29
+Art. 29 al. 2
+Art. 34 al. 1, c
+Art. 34 al. 1, d
+Art. 34 al. 1, e
+Art. 34 al. 2
+Art. 51 al. 2
+Art. 51 al. 3
+Art. 52
+Art. 54 al. 3
+Art. 11 al. 2
+Art. 11 al. 2, a
+Art. 11 al. 2, b
+Art. 29 al. 1, g
+Art. 34 al. 3, c
+Art. 47 al. 2
+Art. 49 al. 2
+
+première version
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+
+07-120
+10-68
+10-68
+10-68
+10-68
+10-68
+10-68
+10-68
+10-68
+10-68
+10-68
+10-68
+10-68
+10-68
+10-68
+10-68
+10-68
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+
+21
+
+170.212
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+Art. 5 al. 3, f
+Art. 11 al. 2
+Art. 11 al. 2, a
+Art. 11 al. 2, b
+Art. 22 al. 1, a
+Art. 22 al. 1, b
+Art. 22 al. 5, b
+Art. 22 al. 5, d
+Art. 22 al. 6, d
+Art. 29
+Art. 29 al. 1, g
+Art. 29 al. 2
+Art. 34 al. 1, c
+Art. 34 al. 1, d
+Art. 34 al. 1, e
+Art. 34 al. 2
+Art. 34 al. 3, c
+Art. 47 al. 2
+Art. 49 al. 2
+Art. 51 al. 2
+Art. 51 al. 3
+Art. 52
+Art. 54 al. 3
+
+24.10.2007
+25.08.2010
+17.10.2012
+17.10.2012
+17.10.2012
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+17.10.2012
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+17.10.2012
+17.10.2012
+17.10.2012
+25.08.2010
+25.08.2010
+25.08.2010
+25.08.2010
+
+Entrée en
+vigueur
+01.01.2008
+01.11.2010
+01.01.2013
+01.01.2013
+01.01.2013
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.01.2013
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.01.2013
+01.01.2013
+01.01.2013
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+
+Modification
+
+Référence ROB
+
+première version
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+07-120
+10-68
+12-94
+12-94
+12-94
+10-68
+10-68
+10-68
+10-68
+10-68
+10-68
+12-94
+10-68
+10-68
+10-68
+10-68
+10-68
+12-94
+12-94
+12-94
+10-68
+10-68
+10-68
+10-68
