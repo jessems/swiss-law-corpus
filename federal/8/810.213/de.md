@@ -4,8 +4,8 @@ sr: "810.213"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/283"
 title: "Verordnung vom 16. März 2007 über die Transplantation von tierischen Organen, Geweben und Zellen (Xenotransplantationsverordnung)"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/283/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-283-20070701-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/283/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-283-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ tierischen Organen, Geweben und Zellen
 810.213
 
 (Xenotransplantationsverordnung)
-vom 16. März 2007 (Stand am 1. Juli 2007)
+vom 16. März 2007 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 48, 50 Absatz 2, 59 Absatz 6 und 60 Absatz 1
@@ -497,18 +497,18 @@ Testpflicht
 oder das Tier, dem sie entnommen wurden, müssen nach dem Stand von Wissenschaft und Technik mit den verfügbaren Tests untersucht werden, damit allfällige
 Zoonosen und Prionenerkrankungen, die beim Menschen zu Infektionen führen
 können, entdeckt werden.
-
+2 Sie müssen namentlich getestet werden auf:
 4
 
-SR 916.441.22
+[AS 2004 3079, 2005 4199 Anhang 3 Ziff. II 9, 2006 5217 Anhang Ziff. 6, 2007 2711
+Ziff. II 2, 2008 1189. AS 2011 2699 Anhang 8 Ziff. I]. Siehe heute: die V vom
+25. Mai 2011 (SR 916.441.22).
 
 7
 
 810.213
 
 Medizin und Menschenwürde
-
-2 Sie müssen namentlich getestet werden auf:
 
 a.
 
@@ -580,10 +580,6 @@ c.
 
 der diagnostischen und epidemiologischen Untersuchungen nach Artikel 8;
 
-Xenotransplantationsverordnung
-
-810.213
-
 d.
 
 der Untersuchungen der tierischen Zelllinien nach Artikel 17;
@@ -596,7 +592,11 @@ f.
 
 der Tests nach Artikel 19.
 
+Xenotransplantationsverordnung
+
 Art. 24
+
+810.213
 
 Aufbewahrung
 
@@ -657,14 +657,15 @@ pflichtversicherung oder durch die Leistung gleichwertiger Sicherheiten. Die Haf
 3 Der Bund sowie seine öffentlich-rechtlichen Körperschaften und Anstalten sind
 
 von der Sicherstellungspflicht befreit.
+4 Die Person, welche die Haftpflicht sicherstellt, muss Beginn, Aussetzen und Ende
+
+der Sicherstellung dem BAG melden.
+
 9
 
 810.213
 
 Medizin und Menschenwürde
-
-4 Die Person, welche die Haftpflicht sicherstellt, muss Beginn, Aussetzen und Ende
-der Sicherstellung dem BAG melden.
 
 6. Abschnitt: Datenschutz
 Art. 27
@@ -717,24 +718,27 @@ der Nachweis, dass die Aufzeichnungen und biologischen Proben nach Artikel 24 au
 für die Xenotransplantation gentechnisch veränderte tierische Organe,
 Gewebe oder Zellen oder daraus hergestellte Transplantatprodukte verwendet, so
 sind zusätzlich vorzulegen:
+a.
 
 5
 6
+7
 
 10
-
-SR 810.211
-SR 810.211
-
-Xenotransplantationsverordnung
-
-810.213
-
-a.
 
 Angaben zu deren Risiken für Mensch, Tier und Umwelt einschliesslich der
 im Rahmen der Einschliessungsverordnung vom 25. August 19997 oder in
 einem ausländischen Verfahren für geschlossene Systeme erstellten Risikoermittlungen;
+
+SR 810.211
+SR 810.211
+[AS 1999 2783, 2003 4793 Ziff. I 3, 2006 4705 Ziff. II 82, 2007 4477 Ziff. IV 35,
+2008 4377 Anhang 5 Ziff. 6. AS 2012 2777 Art. 33 Ziff. 1]. Siehe heute: die V vom 9.
+Mai 2012 (SR 814.912).
+
+Xenotransplantationsverordnung
+
+810.213
 
 b.
 
@@ -778,19 +782,7 @@ lung einer Bewilligung erfüllt sind.
 2 Das BAG kann jederzeit weitere Inspektionen durchführen. Es kann die Kantone
 
 oder Dritte mit der Durchführung von Inspektionen beauftragen.
-
-7
-8
-
-SR 814.912
-SR 814.91
-
-11
-
-810.213
 Art. 31
-
-Medizin und Menschenwürde
 
 Beurteilung von Gesuchen, Geltung, Sistierung, Entzug und
 Veröffentlichung von Bewilligungen
@@ -798,7 +790,19 @@ Veröffentlichung von Bewilligungen
 Für die wissenschaftliche Beurteilung von Bewilligungsgesuchen sowie den sachlichen und zeitlichen Umfang, die Sistierung, den Entzug und die Veröffentlichung
 von Bewilligungen gelten die Artikel 38 und 41–43 der Transplantationsverordnung
 vom 16. März 20079.
+
+8
+9
+
+SR 814.91
+SR 810.211
+
+11
+
+810.213
 Art. 32
+
+Medizin und Menschenwürde
 
 Technische Vorschriften
 
@@ -812,18 +816,19 @@ Art. 33
 Nachführung der Anhänge
 
 Das Eidgenössische Departement des Innern kann die Anhänge entsprechend der
-internationalen oder der technischen Entwicklung nachführen. Es nimmt Nachführungen, die sich als technische Handelshemmnisse auswirken können, im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement vor.
+internationalen oder der technischen Entwicklung nachführen. Es nimmt Nachführungen, die sich als technische Handelshemmnisse auswirken können, im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung10 vor.
 Art. 34
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
-9
+10
 
 12
 
-SR 810.211
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 
 Xenotransplantationsverordnung
 
@@ -833,9 +838,9 @@ Anhang 1
 
 Leitlinie der Guten Klinischen Praxis
 Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz
-in der Fassung vom 10. Juni 199610 (ICH-Leitlinie).
+in der Fassung vom 10. Juni 199611 (ICH-Leitlinie).
 
-10
+11
 
 Der Text der Leitlinie kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
@@ -935,7 +940,7 @@ Die Dokumentation muss folgende Angaben enthalten:
 
 Detaillierte Angaben zum Spendertier oder zu den Spendertieren, namentlich:
 a. Herkunft;
-b. Aufzuchtsbedingungen, einschliesslich Angaben hinsichtlich der Tierbehausung, der Tierpflege, der Ernährung und der Impfungen11;
+b. Aufzuchtsbedingungen, einschliesslich Angaben hinsichtlich der Tierbehausung, der Tierpflege, der Ernährung und der Impfungen12;
 c. gentechnische Besonderheiten sowie Beschreibung der gentechnischen
 Veränderung des Spendertiers;
 d. Plan zur Überwachung der Gesundheit.
@@ -948,7 +953,7 @@ Massnahmen, um ihre Übertragung auf den Menschen auszuschliessen.
 3.3
 
 Angaben zum Erregerstatus des Spendertiers im Zeitpunkt der Entnahme der
-Organe, Gewebe oder Zellen12 sowie Angabe der gentechnischen Veränderung und Charakterisierung der zu transplantierenden Gewebe oder Zellen.
+Organe, Gewebe oder Zellen13 sowie Angabe der gentechnischen Veränderung und Charakterisierung der zu transplantierenden Gewebe oder Zellen.
 
 3.4
 
@@ -964,8 +969,8 @@ f. Angaben zu den durchgeführten Untersuchungen sowie den entsprechenden Result
 g. Angaben zu bekannten und möglichen vorhandenen Viren und zu anderen möglichen Krankheitserregern der Zelllinie sowie vorgesehene
 Massnahmen, um ihre Übertragung auf den Menschen auszuschliessen.
 
-11
 12
+13
 
 Soweit im Voraus verfügbar; restliche Aufzeichnungen sind nachzureichen.
 Die Angaben zu den Enduntersuchungen, die zur Freigabe zur Transplantation führen,
@@ -980,7 +985,7 @@ sind.
 
 Medizin und Menschenwürde
 
-Gesundheitsjournal zum Spendertier13
+Gesundheitsjournal zum Spendertier14
 Das Gesundheitsjournal muss folgende Einträge enthalten:
 
 4.1
@@ -991,7 +996,7 @@ Gesundheitsaufzeichnungen und Testresultate zum Spendertier, einschliesslich med
 
 auf Verlangen: Gesundheitsaufzeichnungen und Testresultate zur Herde.
 
-13
+14
 
 Die Angaben zu den Enduntersuchungen, die zur Freigabe zur Transplantation führen,
 sind nachzureichen, falls sie im Zeitpunkt der Gesuchseinreichung noch nicht verfügbar

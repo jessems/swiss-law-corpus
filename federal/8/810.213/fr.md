@@ -4,8 +4,8 @@ sr: "810.213"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/283"
 title: "Ordonnance du 16 mars 2007 sur la transplantation d'organes, de tissus et de cellules d'origine animale (Ordonnance sur la xénotransplantation)"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/283/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-283-20070701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/283/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-283-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de tissus et de cellules d’origine animale
 810.213
 
 (Ordonnance sur la xénotransplantation)
-du 16 mars 2007 (Etat le 1er juillet 2007)
+du 16 mars 2007 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 48, 50, al. 2, 59, al. 6, et 60, al. 1, de la loi du 8 octobre 2004
@@ -104,8 +104,7 @@ les spécialistes ci-après participent à l’essai clinique avec les médecins
 1. un infectiologue, un microbiologiste et un virologue, chacun devant justifier d’une expérience et d’une formation continue dans le domaine des
 zoonoses,
 2. un épidémiologiste,
-3. un vétérinaire justifiant d’une expérience dans les domaines de l’infectiologie des espèces ressources et de l’élevage d’animaux de laboratoire, et disposant de connaissances spécifiques sur la protection des
-animaux, sur les caractéristiques, les besoins et les maladies des espèces
+3. un vétérinaire justifiant d’une expérience dans les domaines de l’infectiologie des espèces ressources et de l’élevage d’animaux de laboratoire, et disposant de connaissances spécifiques sur la protection des animaux, sur les caractéristiques, les besoins et les maladies des espèces
 ressources et sur l’utilisation de ces dernières dans la xénotransplantation;
 
 c.
@@ -446,9 +445,8 @@ dont la provenance est documentée;
 
 b.
 
-pour lesquelles il est établi, selon une procédure adaptée à l’état de la
-science et de la technique, qu’elles sont exemptes d’organismes pathogènes
-pour l’espèce ressource et pour l’être humain.
+pour lesquelles il est établi, selon une procédure adaptée à l’état de la science et de la technique, qu’elles sont exemptes d’organismes pathogènes pour
+l’espèce ressource et pour l’être humain.
 
 Ordonnance sur la xénotransplantation
 
@@ -518,11 +516,11 @@ Obligation d’effectuer des analyses
 1 Les organes, tissus ou cellules d’origine animale, les transplants standardisés qui
 
 en sont issus, ou l’animal sur lequel ils ont été prélevés doivent être analysés
-conformément à l’état de la science et de la technique, au moyen des tests disponibles; ces analyses viseront à détecter les zoonoses ou les maladies à prions pouvant
-provoquer une infection chez l’être humain.
-4
+conformément à l’état de la science et de la technique, au moyen des tests disponi4
 
-RS 916.441.22
+[RO 2004 3079, 2005 4199 annexe 3 ch. II 9, 2006 5217 annexe ch. 6, 2007 2711
+ch. II 2, 2008 1189. RO 2011 2699 annexe 8 ch. I]. Voir actuellement l’O du 25 mai 2011
+(RS 916.441.22).
 
 7
 
@@ -530,6 +528,8 @@ RS 916.441.22
 
 Médecine et dignité humaine
 
+bles; ces analyses viseront à détecter les zoonoses ou les maladies à prions pouvant
+provoquer une infection chez l’être humain.
 2 Ces analyses visent notamment à détecter la présence:
 
 a.
@@ -682,17 +682,18 @@ d’une compagnie d’assurance autorisée à exercer dans ce domaine d’activi
 3 La Confédération et ses corporations et établissements de droit public ne sont pas
 
 soumis à l’obligation de fournir des garanties.
-4 La personne qui couvre la responsabilité civile communique à l’OFSP les dates
-
-auxquelles la garantie prend effet et prend fin, de même que toute suspension.
 
 9
 
 810.213
 
-Section 6
-
 Médecine et dignité humaine
+
+4 La personne qui couvre la responsabilité civile communique à l’OFSP les dates
+
+auxquelles la garantie prend effet et prend fin, de même que toute suspension.
+
+Section 6
 
 Protection des données
 
@@ -748,31 +749,28 @@ peuvent être conservés conformément à l’art. 24.
 4 Si des organes, des tissus ou des cellules d’origine animale génétiquement modi-
 
 fiés, ou des transplants standardisés qui en sont issus, sont utilisés pour une xénotransplantation, la demande d’autorisation doit en outre comprendre:
+a.
 
 5
 6
-7
 
 10
 
-a.
-
 les données concernant les risques pour l’être humain, les animaux et l’environnement; ces données doivent aussi comprendre les résultats de l’évaluation des risques effectuée en application de l’ordonnance du 25 août 1999
-sur l’utilisation confinée7 ou menée dans le cadre d’une procédure étrangère
-applicable à l’utilisation d’organismes en milieu confiné;
-
-b.
-
-l’évaluation des risques liés à la xénotransplantation pour l’être humain, les
-animaux et l’environnement;
 
 RS 810.211
 RS 810.211
-RS 814.912
 
 Ordonnance sur la xénotransplantation
 
 810.213
+
+sur l’utilisation confinée7 ou menée dans le cadre d’une procédure étrangère
+applicable à l’utilisation d’organismes en milieu confiné;
+b.
+
+l’évaluation des risques liés à la xénotransplantation pour l’être humain, les
+animaux et l’environnement;
 
 c.
 
@@ -816,7 +814,22 @@ l’autorisation sont remplies.
 2 Il peut, en tout temps, procéder à des inspections complémentaires. Il peut charger
 
 les cantons ou des tiers de procéder à des inspections.
+
+7
+
+8
+
+[RO 1999 2783, 2003 4793 ch. I 3, 2006 4705 ch. II 82, 2007 4477 ch. IV 35,
+2008 4377 annexe 5 ch. 6. RO 2012 2777 art. 33 ch. 1]. Voir actuellement l’O du 9 mai
+2012 (RS 814.912).
+RS 814.91
+
+11
+
+810.213
 Art. 31
+
+Médecine et dignité humaine
 
 Appréciation des demandes, validité, suspension,
 retrait et publication des autorisations
@@ -831,17 +844,6 @@ Prescriptions techniques
 Le Département fédéral de l’intérieur peut édicter des prescriptions techniques
 relatives au régime d’autorisation et aux dossiers; il tient compte à cet effet des
 normes internationales pertinentes.
-8
-9
-
-RS 814.91
-RS 810.211
-
-11
-
-810.213
-
-Médecine et dignité humaine
 
 Section 8
 
@@ -854,14 +856,21 @@ Mise à jour des annexes
 Le Département fédéral de l’intérieur peut mettre à jour les annexes afin de les
 adapter aux évolutions internationales ou aux progrès techniques. Il procède aux
 mises à jour qui pourraient constituer des entraves techniques au commerce en
-accord avec le Département fédéral de l’économie.
+accord avec le Département fédéral de l’économie, de la formation et de la recherche10.
 Art. 34
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2007.
 
+9
+10
+
 12
+
+RS 810.211
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 Ordonnance sur la xénotransplantation
 
@@ -871,9 +880,9 @@ Annexe 1
 
 Directives des bonnes pratiques cliniques
 Directives des bonnes pratiques cliniques de la Conférence internationale sur
-l’harmonisation (Directives ICH), dans leur version du 10 juin 199610.
+l’harmonisation (Directives ICH), dans leur version du 10 juin 199611.
 
-10
+11
 
 Le texte de ces directives peut être commandé contre paiement ou consulté gratuitement
 auprès de l’Office fédéral de la santé publique, division Biomédecine, 3003 Berne; il peut
@@ -977,8 +986,7 @@ La documentation doit comprendre:
 
 les indications détaillées sur les animaux ressources, notamment:
 a. leur provenance;
-b. leurs conditions d’élevage, y compris les indications concernant leur
-gîte, les soins qui leur ont été prodigués, leur alimentation et leurs vaccinations11;
+b. leurs conditions d’élevage, y compris les indications concernant leur gîte, les soins qui leur ont été prodigués, leur alimentation et leurs vaccinations12;
 c. leurs particularités génétiques ainsi que la description de leurs modifications génétiques;
 d. le protocole de surveillance de leur état de santé;
 
@@ -989,7 +997,7 @@ mesures prévues pour exclure leur transmission à l’homme;
 
 3.3
 
-l’indication du statut pathogène de l’animal ressource au moment du prélèvement des organes, des tissus ou des cellules12 ainsi que l’indication des
+l’indication du statut pathogène de l’animal ressource au moment du prélèvement des organes, des tissus ou des cellules13 ainsi que l’indication des
 modifications génétiques et la caractérisation des tissus ou cellules qui doivent être transplantés;
 
 3.4
@@ -1007,8 +1015,8 @@ de la lignée cellulaire;
 f. les indications sur les examens effectués ainsi que sur les résultats de
 ces derniers;
 
-11
 12
+13
 
 Pour autant qu’elles soient disponibles à l’avance; les autres indications sont fournies
 ultérieurement.
@@ -1028,7 +1036,7 @@ Médecine et dignité humaine
 l’indication des virus connus ou potentiels et des autres agents pathogènes éventuels de la lignée cellulaire, ainsi que des mesures prévues pour
 exclure leur transmission à l’homme.
 
-Journal de santé de l’animal ressource13
+Journal de santé de l’animal ressource14
 Le journal de santé de l’animal ressource doit indiquer:
 
 4.1
@@ -1041,7 +1049,7 @@ pratiqués sur lui, y compris les traitements médicamenteux;
 sur demande: les enregistrements sur la santé du troupeau et les résultats des
 tests pratiqués sur ce dernier.
 
-13
+14
 
 16
 
