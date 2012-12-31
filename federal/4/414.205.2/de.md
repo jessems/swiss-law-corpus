@@ -4,8 +4,8 @@ sr: "414.205.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/147"
 title: "Richtlinien der Schweizerischen Universitätskonferenz vom 7. Dezember 2006 für die Qualitätssicherung an den schweizerischen universitären Hochschulen (Qualitätssicherungsrichtlinien)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/147/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-147-20070101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/147/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-147-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ schweizerischen universitären Hochschulen
 414.205.2
 
 (Qualitätssicherungsrichtlinien)
-vom 7. Dezember 2006 (Stand am 1. Januar 2007)
+vom 7. Dezember 2006 (Stand am 1. Januar 2013)
 
 Präambel
 Die Schweizerische Universitätskonferenz (SUK),
@@ -119,7 +119,9 @@ Qualitätssicherungsrichtlinien
 
 Personalentwicklung
 
-Die universitäre Hochschule unterstützt und fördert die Weiterbildung und Entwicklung ihres in Lehre und Forschung tätigen Personals. Dies beinhaltet auch die Laufbahnplanung des wissenschaftlichen Nachwuchses und die Förderung der Gleichstellung der Geschlechter.
+Die universitäre Hochschule unterstützt und fördert die Weiterbildung und Entwicklung ihres in Lehre und Forschung tätigen Personals. Dies beinhaltet auch die
+Laufbahnplanung des wissenschaftlichen Nachwuchses und die Förderung der
+Gleichstellung der Geschlechter.
 3.6
 
 Verwendung von Informationen und Entscheidfindung
@@ -143,9 +145,10 @@ Art. 4
 Periodische Überprüfung nach Artikel 6 der Richtlinien zum
 beitragsrechtlichen Anerkennungsverfahren nach dem UFG
 
-Das OAQ überprüft im Auftrag des Staatssekretariats für Bildung und Forschung
-(SBF) periodisch im Rahmen institutioneller Verfahren, ob die universitären Hochschulen die Standards erfüllen. In diesen Verfahren werden auch einige Anwendungsbeispiele auf Studiengangebene geprüft, um zu gewährleisten, dass die Ziele
-dieser Richtlinien erreicht werden.
+Das OAQ überprüft im Auftrag des Staatssekretariats für Bildung, Forschung und
+Innovation (SBFI)3 periodisch im Rahmen institutioneller Verfahren, ob die universitären Hochschulen die Standards erfüllen. In diesen Verfahren werden auch einige
+Anwendungsbeispiele auf Studiengangebene geprüft, um zu gewährleisten, dass die
+Ziele dieser Richtlinien erreicht werden.
 Art. 5
 
 Empfehlungen des OAQ für die Umsetzung und Anwendung
@@ -158,6 +161,11 @@ durchgeführten institutionellen Qualitätsprüfungen.
 
 3
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+
+3
+
 414.205.2
 Art. 6
 
@@ -166,7 +174,7 @@ Hochschule
 Publikation der Berichte über die Qualitätsprüfungen
 
 Das OAQ stellt den an den jeweiligen Qualitätsprüfungen Beteiligten, namentlich
-der universitären Hochschule, dem Trägerkanton, dem SBF sowie der SUK, den
+der universitären Hochschule, dem Trägerkanton, dem SBFI sowie der SUK, den
 Expertenbericht und seinen Schlussbericht zu. Das OAQ publiziert seine Schlussberichte in Absprache mit der SUK.
 Art. 7
 
