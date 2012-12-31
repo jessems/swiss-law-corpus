@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "113.112"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2010-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/113.112/versions/3704/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/113.112/versions/4038/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16302"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die politischen Rechte
 
 (VpR)
 
-Vom 28.10.1996 (Stand 01.07.2010)
+Vom 28.10.1996 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>2</sup> Einen politischen Wohnsitz, der nicht dem zivilrechtlichen entspricht, können insbesondere haben:
 
-- a) Bevormundete;
+- a)\* Personen, die unter umfassender Beistandschaft stehen;
 - b) Wochenaufenthalter, namentlich Studenten und Studentinnen;
 - c) Verheiratete, die sich mit dem Einverständnis des Ehepartners oder der Ehepartnerin, auf richterliche Anordnung hin oder aufgrund unmittelbarer gesetzlicher Befugnis mit der Absicht dauernden Verbleibens ausserhalb des gemeinsamen Haushaltes aufhalten.
 
@@ -79,7 +79,7 @@ beschliesst:
 
 <sup>4</sup> Diese Meldungen haben auch an die Stimmregisterführer oder -führerinnen der Bürger- oder Kirchgemeinden zu erfolgen, wenn es sich um Ortsbürger oder -bürgerinnen beziehungsweise um Konfessionsangehörige handelt.
 
-<sup>5</sup> Die Gerichte haben Entmündigungen wegen Geisteskrankheit oder Geistesschwäche (Art. 369 ZGB) oder deren Aufhebungen nach Eintritt der Rechtskraft den Stimmregisterführern oder -führerinnen der zuständigen Gemeinden (Einwohner-, Bürger- und Kirchgemeinde) zu melden.
+<sup>5</sup> Die Erwachsenenschutzbehörden melden den Stimmregisterführern oder -führerinnen der zuständigen Gemeinden (Einwohner-, Bürger- und Kirchgemeinde), wenn sie für Personen, die dauernd urteilsunfähig sind, rechtskräftig eine umfassende Beistandschaft errichtet oder aufgehoben haben. \*
 
 <sup>6</sup> Der Stimmregisterführer oder die -führerin hat eine Person, die vom Stimmrecht ausgeschlossen ist und aus der Gemeinde wegzieht, der zuständigen ausserkantonalen Behörde oder Amtsstelle zu melden.
 
@@ -91,7 +91,7 @@ beschliesst:
 
 <sup>1</sup> Niemand darf in zwei gleichartigen Gemeinden zugleich im Stimmregister eingetragen sein.
 
-<sup>2</sup> Der Stimmregisterführer oder die Stimmregisterführerin hat die Stimmberechtigung nötigenfalls bei den Behörden der Heimatgemeinden, bei weiteren Wohngemeinden oder Behörden (Gerichte, Vormundschaftsbehörden usw.) abzuklären.
+<sup>2</sup> Der Stimmregisterführer oder die Stimmregisterführerin hat die Stimmberechtigung nötigenfalls bei den Behörden der Heimatgemeinden, bei weiteren Wohngemeinden oder Behörden (Gerichte, Erwachsenenschutzbehörden usw.) abzuklären.\*
 
 ###### § 10 Rechtliches Gehör G § 10
 
@@ -402,13 +402,19 @@ GS 93, 1205
 | 02.03.2010 | 01.07.2010 | § 6 | totalrevidiert | - |
 | 02.03.2010 | 01.07.2010 | Titel 14<sup>bis</sup> | eingefügt | - |
 | 02.03.2010 | 01.07.2010 | § 39<sup>bis</sup> | eingefügt | - |
+| 03.09.2012 | 01.01.2013 | § 4 Abs. 2, a) | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 7 Abs. 5 | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 9 Abs. 2 | geändert | GS 2012, 55 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.10.1996 | 01.01.1997 | Erstfassung | GS 93, 1205 |
+| § 4 Abs. 2, a) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 6 | 02.03.2010 | 01.07.2010 | totalrevidiert | - |
+| § 7 Abs. 5 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
+| § 9 Abs. 2 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 23 | 06.04.2004 | 01.08.2004 | totalrevidiert | - |
 | § 26 | 06.04.2004 | 01.08.2004 | totalrevidiert | - |
 | Titel 14<sup>bis</sup> | 02.03.2010 | 01.07.2010 | eingefügt | - |
