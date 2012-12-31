@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "393.111"
 title: "Verordnung über den Vollzug der eidgenössischen Tierschutzgesetzgebung"
 lang: "de"
-version: "2012-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/393.111/versions/1278/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/393.111/versions/1699/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1004"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Vollzug der eidgenössischen Tierschutzgesetzgebung
 
-Vom 07.06.1982 (Stand 01.05.2012)
+Vom 07.06.1982 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -57,7 +57,9 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Das Departement Gesundheit und Soziales kann mit dem Aargauischen Tierschutzverein bezüglich dessen Beratung von Privaten in Tierschutzfragen eine Leistungsvereinbarung abschliessen. \*
+<sup>3</sup> Das Departement Gesundheit und Soziales (DGS) betreibt die Meldestelle für Tierfunde gemäss Art. 720a Abs. 2 des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^5]. \*
+
+<sup>4</sup> Das DGS kann mit dem Aargauischen Tierschutzverein oder anderen geeigneten Dritten für Leistungen zugunsten des Tierschutzes Leistungsvereinbarungen abschliessen. Die Leistungsvereinbarungen regeln insbesondere Aufnahme, Pflege und Betreuung von vom Kanton beschlagnahmten Tieren, das Führen der Meldestelle für Tierfunde gemäss Art. 720a Abs. 2 ZGB, die Beratung von Privaten in Tierschutzfragen, die Aktion «Katzen kastrieren statt töten» und die Finanzierung. \*
 
 ###### § 4 \* Koordination des Verfahrens
 
@@ -158,7 +160,7 @@ beschliesst:
 
 - a) die Wildtiere, deren Haltung nach den Art. 39 und 40 TSchV einer Bewilligung bedarf;
 - b) Hunde und Katzen;
-- c) \* Papageien und Sittiche (Art. 9 Abs. 1 Tierseuchenverordnung vom 27. Juni 1995[^5]).
+- c) \* Papageien und Sittiche (Art. 9 Abs. 1 Tierseuchenverordnung vom 27. Juni 1995[^6]).
 
 <sup>2</sup> Für die Führung der Tierbestandeskontrolle in Tierhandlungen gelten die Bestimmungen von § 12 dieser Verordnung (Art. 49 Abs. 2 TSchV).
 
@@ -261,13 +263,13 @@ beschliesst:
 
 <sup>1</sup> Die Vollzugsorgane haben den erforderlichen Zutritt zu den Räumen, Einrichtungen, Fahrzeugen, Gegenständen und Tieren (Art. 39 TSchG). \*
 
-<sup>2</sup> Wird der Zutritt nicht gewährt, finden die Bestimmungen der Schweizerischen Strafprozessordnung[^6] über die Hausdurchsuchung Anwendung. \*
+<sup>2</sup> Wird der Zutritt nicht gewährt, finden die Bestimmungen der Schweizerischen Strafprozessordnung[^7] über die Hausdurchsuchung Anwendung. \*
 
 # 10. Übergangs- und Schlussbestimmungen
 
 ###### § 24a \* Übergangsrecht zur Änderung vom 5. Juli 2006
 
-<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieser Änderung gestützt auf die Vollziehungsverordnung zum Gesetz über das Halten und Besteuern der Hunde vom 19. März 1915[^7] bei den Gemeinden hängigen Verfahren werden dem kantonalen Veterinärdienst zur weiteren Bearbeitung nach neuem Recht überwiesen.
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieser Änderung gestützt auf die Vollziehungsverordnung zum Gesetz über das Halten und Besteuern der Hunde vom 19. März 1915[^8] bei den Gemeinden hängigen Verfahren werden dem kantonalen Veterinärdienst zur weiteren Bearbeitung nach neuem Recht überwiesen.
 
 <sup>2</sup> Zuständig für die Vollstreckung von Verfügungen, die gestützt auf die Vollziehungsverordnung zum Gesetz über das Halten und Besteuern der Hunde vom 19. März 1915 erlassen wurden, ist die nach bisherigem Recht zuständige Behörde.
 
@@ -376,6 +378,8 @@ Bd. 10 S. 703
 | 23.06.2010 | 01.01.2011 | § 24 Abs. 2 | geändert | 2010/5-12 |
 | 07.03.2012 | 01.05.2012 | § 8a | aufgehoben | 2012/2-06 |
 | 07.03.2012 | 01.05.2012 | § 22 Abs. 2, lit. i) | aufgehoben | 2012/2-06 |
+| 07.11.2012 | 01.01.2013 | § 3a Abs. 3 | geändert | 2012/7-28 |
+| 07.11.2012 | 01.01.2013 | § 3a Abs. 4 | eingefügt | 2012/7-28 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -397,6 +401,8 @@ Bd. 10 S. 703
 | § 3a Abs. 1 | 26.02.2003 | 27.04.2003 | aufgehoben | 2003 S. 98 |
 | § 3a Abs. 2 | 26.02.2003 | 27.04.2003 | aufgehoben | 2003 S. 98 |
 | § 3a Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 404 |
+| § 3a Abs. 3 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-28 |
+| § 3a Abs. 4 | 07.11.2012 | 01.01.2013 | eingefügt | 2012/7-28 |
 | § 4 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 755 |
 | § 4a | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 755 |
 | § 5 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 755 |
@@ -458,6 +464,7 @@ Bd. 10 S. 703
 [^2]: SAR 661.110
 [^3]: AS 1981 562; aufgehoben (AS 2008 2965)
 [^4]: AS 1981 572; aufgehoben (AS 2008 2985)
-[^5]: SR 916.401
-[^6]: SR 312.0
-[^7]: SAR 393.311
+[^5]: SR 210
+[^6]: SR 916.401
+[^7]: SR 312.0
+[^8]: SAR 393.311
