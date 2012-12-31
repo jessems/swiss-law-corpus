@@ -1,20 +1,18 @@
 ---
 jurisdiction: "TI"
 number: "213.100"
-title: "Legge sull’organizzazione e la procedura in materia di tutele e curatele"
+title: "Legge sull’organizzazione e la procedura in materia di protezione del minore e dell’adulto"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/119017/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/119027/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21571"
 format: "pdf"
 ---
 
-4.1.2.2: L sull'organizzazione e la procedura in materia di tutele e curatele - 8 marzo 1999
-
 4.1.2.2
 Legge
 sull’organizzazione e la procedura in materia
-di tutele e curatele
+di protezione del minore e dell’adulto1
 (dell’8 marzo 1999)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -23,408 +21,494 @@ DELLA REPUBBLICA E CANTONE TICINO
 visto il messaggio 1° luglio 1998 no. 4775 del Consiglio di Stato,
 visto il rapporto 12 febbraio 1999 no. 4775 R della Commissione della legislazione,
 richiamato l’art. 361 CCS e la legge di applicazione e complemento del CCS;
-d e c r e t a :
+decreta:
 CAPITOLO I
 Disposizioni generali
 
 Oggetto
+2
 Art. 1
 
-La presente legge disciplina l’organizzazione delle autorità di tutela e la procedura.
+La presente legge disciplina l’organizzazione delle autorità di protezione e la procedura.
 
 Autorità
-1
+3
+1L’autorità di protezione dei minori e degli adulti è esercitata dall’autorità regionale di
 Art. 2
-L’autorità tutoria è esercitata dalla commissione tutoria regionale.
-2
-Il Consiglio di Stato designa l’autorità di vigilanza sulle tutele.
+protezione.
+2L’autorità giudiziaria di reclamo è la Camera di protezione del Tribunale di appello, che funge
+pure, in sede unica cantonale, da autorità di vigilanza.
 Competenze
-Art. 3
-Le competenze delle autorità di tutela sono quelle stabilite dal Codice civile svizzero e dal
-regolamento di applicazione di questa legge.
-Ufficio del tutore ufficiale
-Art. 4
-Il Consiglio di Stato organizza l’ufficio del tutore ufficiale e ne definisce le competenze.
-Informazione e segnalazioni
-1
-Art. 5
-Ogni autorità giudiziaria o amministrativa, gli organi di polizia, i funzionari ed i pubblici
-dipendenti, sono tenuti a comunicare alla commissione tutoria o all’autorità di vigilanza i casi che richiedono
-un loro intervento ed a trasmettere le informazioni rilevanti per l’adozione di eventuali misure di protezione.
-2
-Sono riservati eventuali interessi pubblici preponderanti.
-CAPITOLO II
-Organizzazione delle Commissioni tutorie
-Commissioni tutorie regionali
-a) Costituzione
-1
-Art. 6
-Sono costituite commissioni tutorie regionali. Il regolamento ne deﬁnisce i comprensori
-giurisdizionali e le sedi. Il Consiglio di Stato raccoglie il parere dei Municipi interessati.
-2
-La commissione tutoria rappresenta i comuni dei comprensori giurisdizionali nei rapporti con i terzi per
-quanto riguarda l’applicazione della presente legge e del diritto tutorio in genere.
-b) Composizione
-1
-Art. 7
-La commissione è composta di due membri permanenti e di un delegato del comune di
-domicilio o di dimora abituale della persona di cui si discute il caso o, se assente o domiciliata fuori cantone,
-del comune di situazione dei suoi beni.
-2
-Per ogni membro è designato un supplente.
-3
-Ogni commissione dispone di un segretario.
-c) Nomine
-1
-Art. 8
-Il presidente, il membro permanente, i loro supplenti ed il segretario sono nominati dal Municipio
-del comune sede (art. 15). Di regola essi devono avere il domicilio nel comprensorio.
-2
-La nomina dei membri può essere contestata dai comuni del circondario entro dieci giorni al Consiglio di
-Stato.
-3
-
-3
-
-Il Municipio di ogni comune del circondario designa un delegato quale membro della commissione ed un
-supplente.
 4
-Il periodo di nomina è di quattro anni e scade il 30 settembre seguente le elezioni comunali.
-La commissione uscente rimane in carica fino alla costituzione di quella nuova.
+Art. 3
+Le competenze delle autorità di protezione sono quelle stabilite dal Codice civile
+svizzero (CC) e dal regolamento di applicazione di questa legge.
 5
-I membri ed il segretario sono rieleggibili.
-Requisiti dei membri della commissione
+
+Ufficio delle curatele
+6
+Art. 4
+Il Consiglio di Stato organizza l’Ufficio delle curatele e ne definisce le competenze.
+Informazione e segnalazioni
+1Ogni autorità giudiziaria o amministrativa, gli organi di polizia, i funzionari ed i pubblici
+Art. 5
+dipendenti, anche se vincolati dal segreto d’ufficio, sono tenuti a comunicare all’autorità di
+protezione i casi che richiedono un suo intervento ed a trasmettere le informazioni rilevanti per
+7
+l’adozione di eventuali misure di protezione.
+2Sono riservati eventuali interessi pubblici preponderanti.
+CAPITOLO II
+8
+Organizzazione delle Autorità regionali di protezione
+Autorità regionali di protezione
+9
+a) Costituzione
+1Sono costituite autorità regionali di protezione. Il regolamento ne definisce i
+Art. 6
+comprensori giurisdizionali e le sedi. Il Consiglio di Stato raccoglie il parere dei municipi interessati.
+
 1
-Art. 9
-Il presidente della commissione deve essere licenziato in diritto; il membro permanente deve
-avere una formazione, definita dal regolamento, quale operatore sociale, sanitario o pedagogico.
-2
-I membri della commissione tutoria devono inoltre soddisfare i requisiti di eleggibilità validi per i tutori.
+
+Titolo modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 3
-I membri della commissione ed i segretari sono tenuti a partecipare ai corsi di formazione ed
-aggiornamento organizzati dall’autorità di vigilanza.
-Funzionamento della commissione
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+4
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+5
+Nota marginale modificata dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+6
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+7
+Cpv. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+8
+Titolo modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+9
+Nota marginale modificata dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+2
+
 1
+
+2L’autorità regionale di protezione rappresenta i comuni dei comprensori giurisdizionali nei rapporti
+
+con i terzi per quanto riguarda l’applicazione della presente legge e del diritto di protezione del
+10
+minore e dell’adulto in genere.
+b) Composizione
+11
+1L’autorità regionale di protezione è composta di due membri permanenti e di un
+Art. 7
+delegato del Comune di domicilio o di dimora abituale della persona di cui si discute il caso o, se
+assente o domiciliata fuori cantone, del comune di situazione dei suoi beni.
+2Per ogni membro è designato un supplente.
+3Ogni autorità regionale di protezione dispone di un segretario. Per il controllo dei rendiconti
+finanziari deve far capo a persona con specifiche conoscenze finanziarie e contabili.
+c) Nomine
+12
+1Il presidente, il membro permanente, i loro supplenti ed il segretario sono nominati dal
+Art. 8
+Municipio del comune sede (art. 15).
+2La nomina dei membri può essere contestata dai comuni del circondario entro dieci giorni al
+Consiglio di Stato.
+3Il Municipio di ogni Comune del circondario designa un delegato quale membro dell’autorità
+regionale di protezione ed un supplente.
+4
+5Il periodo di nomina è di quattro anni e scade il 30 settembre seguente le elezioni comunali.
+
+L’autorità regionale di protezione uscente rimane in carica fino alla costituzione di quella nuova.
+6I membri e il segretario sono rieleggibili.
+Requisiti dei membri dell’autorità regionale
+13
+di protezione
+14
+1Il presidente dell’autorità regionale di protezione deve essere licenziato in diritto; il
+Art. 9
+membro permanente deve avere una formazione, definita dal regolamento, quale operatore
+sociale, sanitario o pedagogico.
+2I membri dell’autorità regionale di protezione devono inoltre soddisfare i requisiti di eleggibilità
+validi per i curatori.
+3I membri dell’autorità regionale di protezione ed i segretari sono tenuti a partecipare ai corsi di
+formazione ed aggiornamento organizzati dall’autorità di vigilanza.
+Funzionamento dell’autorità regionale
+15
+di protezione
+1L’autorità regionale di protezione delibera a numero completo, riservate le misure
 Art. 10
-La commissione tutoria delibera a numero completo, riservate le misure provvisionali urgenti
-(art. 13). In caso di assenza di un membro si completa con un supplente.
-2
-Di ogni seduta è tenuto verbale.
+cautelari urgenti (art. 445 cpv. 2 CC e art. 13 lett. c della presente legge). In caso di assenza di un
+16
+membro si completa con un supplente.
+2Di ogni seduta è tenuto verbale.
 Delegato comunale
+17
 Art. 11
-Il delegato del comune partecipa alle riunioni, discussioni e decisioni inerenti la persona
-domiciliata o abitualmente residente nel suo comune, ha diritto di voto, può esigere la convocazione della
-commissione, cura i contatti con i cittadini e segnala i casi suscettibili di un intervento.
+Il delegato del Comune deve avere le competenze necessarie per svolgere i compiti
+attribuiti. Partecipa a riunioni, discussioni e decisioni inerenti la persona domiciliata o abitualmente
+residente nel suo Comune, ha diritto di voto, può esigere la convocazione dell’autorità, cura i
+contatti con i cittadini e segnala i casi suscettibili di un intervento.
 Segreto d’ufficio
-1
+1I membri dell’autorità regionale di protezione, il segretario e gli ausiliari sono tenuti al
 Art. 12
-I membri della commissione tutoria, il segretario e gli ausiliari sono tenuti al segreto d’ufficio.
+18
+segreto d’ufficio.
+2Possono essere svincolati dal segreto d’ufficio con il consenso dell’autorità di vigilanza.
+10
+
+Cpv. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+12
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+13
+Nota marginale modificata dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+14
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+15
+Nota marginale modificata dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+16
+Cpv. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+17
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+18
+Cpv. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+11
+
 2
-Possono essere svincolati dal segreto d’ufficio con il consenso dell’autorità di vigilanza.
+
 d) Compiti del presidente
+19
 Art. 13
 Le competenze del presidente sono:
-a) organizzare il lavoro, garantire la gestione ed il funzionamento della commissione tutoria;
-b) convocare e dirigere le sedute della commissione;
-c) decidere le misure provvisionali urgenti, riservata la ratifica ulteriore della commissione.
+a) organizzare il lavoro, garantire la gestione ed il funzionamento dell’autorità regionale di
+protezione;
+b) convocare e dirigere le sedute dell’autorità regionale di protezione;
+c) decidere i provvedimenti cautelari urgenti (art. 445 cpv. 2 CC).
 e) Segreteria
-1
+1La segreteria è affidata ad una persona nominata dal comune sede.
 Art. 14
-La segreteria è affidata ad una persona nominata dal comune sede.
-2
-Il segretario esegue le istruzioni del presidente e svolge i compiti a lui delegati.
+2Il segretario esegue le istruzioni del presidente e svolge i compiti a lui delegati.
 Ruolo del comune sede
-1
+20
+1Il Comune sede mette a disposizione gratuitamente gli spazi, il mobilio e le
 Art. 15
-Il comune sede mette a disposizione gratuitamente gli spazi, il mobilio e le attrezzature
-necessarie al funzionamento della commissione esclusi i costi di gestione.
-2
-Il Municipio provvede alle nomine di sua competenza e assicura quanto necessario al funzionamento
-dell’autorità.
+attrezzature necessarie al funzionamento dell’autorità regionale di protezione esclusi i costi di
+gestione.
+2Il Municipio provvede alle nomine di sua competenza e assicura quanto necessario al
+funzionamento dell’autorità. In particolare garantisce, unitamente agli altri comuni del
+comprensorio, l’offerta di un numero adeguato di curatori professionisti e di curatori privati
+incaricati dell’esecuzione delle misure di protezione.
 Spese di funzionamento
 a) Cantone
-[1]
+21
 Art. 16
-Il Cantone partecipa alle spese di funzionamento delle commissioni tutorie con un contributo
-fisso, determinato annualmente dal Consiglio di Stato.
+Il Cantone partecipa alle spese di funzionamento delle autorità regionali di protezione
+con un contributo fisso, determinato annualmente dal Consiglio di Stato.
 b) Ripartizione tra comuni
-1
+1I costi per i locali, i mobili e le attrezzature sono a carico del comune sede.
 Art. 17
-I costi per i locali, i mobili e le attrezzature sono a carico del comune sede.
-2
-I comuni partecipano alla copertura delle rimanenti spese, dopo deduzione delle entrate della
-commissione, in proporzione al numero dei propri abitanti.
-3
-Le modalità di ripartizione delle spese di gestione tra i comuni del comprensorio giurisdizionale sono
-regolate mediante convenzione stipulata dai Municipi.
-4
-Eventuali contestazioni sulla stipulazione dell’accordo convenzionale e la sua modiﬁca sono decise in via
-definitiva dal Consiglio di Stato, secondo modalità definite dal regolamento.
+2I comuni partecipano alla copertura delle rimanenti spese, dopo deduzione delle entrate
+22
+dell’autorità regionale di protezione, in proporzione al numero dei propri abitanti.
+3Le modalità di ripartizione delle spese di gestione tra i comuni del comprensorio giurisdizionale
+sono regolate mediante convenzione stipulata dai Municipi.
+4Eventuali contestazioni sulla stipulazione dell’accordo convenzionale e la sua modifica sono
+decise in via definitiva dal Consiglio di Stato, secondo modalità definite dal regolamento.
 Indennità per i membri
-1
+1Le indennità minime del presidente e del membro permanente sono stabilite con il
 Art. 18
-Le indennità minime del presidente e del membro permanente sono stabilite con il regolamento.
-2
-Il delegato designato dal comune è da questi remunerato secondo i propri criteri.
-
-Spese della misura tutoria
-1
+regolamento.
+2Il delegato designato dal comune è da questi remunerato secondo i propri criteri.
+Costi della misura
+23
+di protezione
+24
+1I costi di gestione (compenso, spese, tasse) della misura di protezione sono a carico
 Art. 19
-I costi di gestione (mercede, spese, tasse) della misura tutoria sono a carico della persona
-interessata o di chi è tenuto al suo sostentamento.
-2
-Se la persona interessata o chi altrimenti è tenuto al suo sostentamento non vi fa fronte, tali spese sono
-anticipate dalla commissione tutoria.
-3
-Gli anticipi effettuati dalla commissione tutoria nel corso degli ultimi 10 anni possono essere recuperati:
-a) presso il pupillo tenuto conto del suo fabbisogno;
+della persona interessata o di chi è tenuto al suo sostentamento.
+2Se la persona interessata o chi altrimenti è tenuto al suo sostentamento non vi fa fronte, tali costi
+sono anticipati dall’autorità regionale di protezione.
+3Gli anticipi effettuati dall’autorità regionale di protezione nel corso degli ultimi 10 anni possono
+essere recuperati:
+a) presso l’interessato tenuto conto del suo fabbisogno;
 b) presso chi è tenuto al sostentamento della persona in questione;
-c)
-trattenendo la somma corrispondente sulla massa ereditaria o presso gli eredi in caso di decesso
-dell’interessato.
+c) trattenendo la somma corrispondente sulla massa ereditaria o presso gli eredi in caso di
+decesso dell’interessato.
 Anticipi
+19
+
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+21
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127; precedente modifica: BU
+2009, 130.
+22
+Cpv. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+23
+Nota marginale modificata dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+24
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+20
+
+3
+
+25
+
 Art. 20
-La commissione tutoria può chiedere l’anticipo delle spese al terzo istante, se la misura risulta
-essere essenzialmente nel suo interesse.
+L’autorità regionale di protezione può chiedere l’anticipo delle spese al terzo istante, se
+la misura risulta essere essenzialmente nel suo interesse.
 CAPITOLO III
 Procedura davanti all’Autorità amministrativa
 Norme comuni
 Principio
+26
 Art. 21
-Ai procedimenti deﬁnibili mediante una decisione della commissione tutoria regionale o
-dell’autorità di vigilanza sulle tutele è applicabile la legge di procedura per le cause amministrative, riservate
-le norme che seguono.
+Per quanto non disciplinato dagli art. 443 e seguenti CC, ai procedimenti definibili
+mediante una decisione dell’autorità regionale di protezione è applicabile la legge di procedura per
+le cause amministrative del 19 aprile 1966, riservate le norme che seguono.
 Attivazione dell’autorità
-1
+1L’autorità adotta d’ufficio o ad istanza di parte le misure di protezione necessarie.
 Art. 22
-L’autorità adotta d’ufficio o ad istanza di parte le misure di protezione necessarie.
-2
-L’autorità non è vincolata dalle domande delle parti.
+2…27
 Diritto di essere sentito
-1
+1Il diritto di essere sentito è garantito.
 Art. 23
-Il diritto di essere sentito è garantito.
-2
-La persona direttamente toccata dalla misura ha diritto di essere sentita personalmente.
-3
-L’autorità può prescindere dall’audizione personale se ciò risulta inopportuno dal profilo medico.
-4
-Delle dichiarazioni fatte in sede d’audizione deve essere tenuto verbale.
-5
-Il diritto di essere sentito può eccezionalmente essere limitato o negato a protezione di prevalenti interessi
-pubblici o privati o di un’istruttoria in corso. Il diritto deve essere ripristinato non appena sia cessato il motivo
-dell’impedimento.
-Esame degli atti
-1
+2…28
+3L’autorità può prescindere dall’audizione personale se ciò risulta inopportuno dal profilo medico.
+4Delle dichiarazioni fatte in sede d’audizione deve essere tenuto verbale.
+5Il diritto di essere sentito può eccezionalmente essere limitato o negato a protezione di prevalenti
+interessi pubblici o privati o di un’istruttoria in corso. Il diritto deve essere ripristinato non appena
+sia cessato il motivo dell’impedimento.
 Art. 24
-Chi è parte nel procedimento o, in ogni caso, dimostra un interesse degno di protezione, ha
-diritto di consultare gli atti.
-2
-Il diritto di consultare gli atti può essere negato o limitato a protezione di un prevalente interesse pubblico o
-privato.
-3
-Il rifiuto di consultare i documenti nell’ambito di un procedimento deve essere motivato e annotato agli atti.
-4
-Il contenuto essenziale di un documento di cui viene riﬁutato l’esame deve tuttavia essere comunicato se
-ciò é possibile senza violazione dell’interesse protetto.
+
+29
+
+…
+
 Comparsa delle parti
-1
+1Le parti compaiono personalmente o si fanno rappresentare da un patrocinatore.
 Art. 25
-Le parti compaiono personalmente o si fanno rappresentare da un patrocinatore.
-2
-L’autorità può ordinare la comparsa personale delle parti.
-Misure provvisionali
-1
+2L’autorità può ordinare la comparsa personale delle parti.
 Art. 26
-L’autorità adotta d’ufficio o ad istanza di parte le misure provvisionali richieste dalle circostanze.
-2
-Il contraddittorio può avvenire mediante uno scambio di allegati scritti.
-3
-Nel caso in cui misure provvisionali siano state ordinate senza contraddittorio, le parti hanno diritto di
-chiedere entro 10 giorni che le misure siano revocate o modiﬁcate, previo esercizio del diritto di essere
-sentite.
-4
-L’autorità di vigilanza può adottare misure normalmente di competenza della commissione tutoria riservata
-l’applicazione dell’art. 386 CCS.
-5
-Le misure provvisionali sono immediatamente esecutive.
+
+30
+
+…
 
 Assunzione delle prove
 Art. 27
 L’assunzione delle prove può essere delegata ad un membro dell’autorità.
 Discussione finale
 Art. 28
-Se nel corso del procedimento sono state assunte prove, al termine deve essere data facoltà alle
-parti di discussione verbale o scritta.
+Se nel corso del procedimento sono state assunte prove, al termine deve essere data
+facoltà alle parti di discussione verbale o scritta.
 Tasse di giustizia e spese
 a) Tasse
-1
+31
+1Le autorità regionali di protezione possono applicare alle proprie decisioni le seguenti
 Art. 29
-Le autorità di tutela possono applicare alle proprie decisioni le seguenti tasse:
-a) per l’approvazione di rendiconti morali da fr. 20.-- a fr. 200.--;
-b) per ogni altra decisione fino a fr. 5000.--.
+tasse:
+a) per l’approvazione di rendiconti morali da fr. 20.– a fr. 200.–;
+b) per ogni altra decisione fino a fr. 5000.–.
 b) Spese
-2
-Possono inoltre condannare la parte soccombente al pagamento delle spese o chiedere anticipi sulle
-stesse. È applicabile per analogia il Codice di procedura civile e la legge sulla tariffa giudiziaria.
+2Possono inoltre condannare la parte soccombente al pagamento delle spese o chiedere anticipi
+sulle stesse. È applicabile per analogia il Codice di diritto processuale civile svizzero del 19
+dicembre 2008 (CPC) e la legge sulla tariffa giudiziaria del 30 novembre 2010.
 Ripetibili
-Art. 30
 
-L’autorità può condannare la parte soccombente al pagamento di un’indennità per ripetibili.
+25
+
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+27
+Cpv. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+28
+Cpv. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+29
+Art. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+30
+Art. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+31
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+26
+
+4
+
+Art. 30
+ripetibili.
+
+L’autorità può condannare la parte soccombente al pagamento di un’indennità per
 
 Esclusione e ricusazione
-1
+32
+1Per i membri delle autorità regionali di protezione si applicano i motivi di ricusazione
 Art. 31
-Valgono per i membri delle autorità di tutela i motivi di esclusione e ricusazione previsti dal
-Codice di procedura civile.
-2
-In caso di contestazione di un singolo membro, decide sulla contestazione l’autorità medesima in assenza
-del membro interessato. La commissione tutoria si completa poi con il supplente del membro ricusato o
-astenuto.
-3
-Ove sia ricusata l’intera commissione tutoria o la maggioranza decide l’autorità di vigilanza.
-4
-Ove sia ricusata l’autorità di vigilanza decide il Consiglio di Stato.
-Revoca
+previsti dal CPC.
+2In caso di contestazione di un singolo membro, decide sulla contestazione l’autorità medesima in
+assenza del membro interessato. L’autorità regionale di protezione si completa poi con il supplente
+del membro ricusato o astenuto.
+3Ove sia ricusata l’intera autorità regionale di protezione o la maggioranza decide la Camera di
+protezione del Tribunale di appello. Nel caso di ricusazione dei giudici della Camera di protezione o
+dell’intero Tribunale di appello si applicano gli art. 45 e 46 della legge sull’organizzazione giudiziaria
+del 10 maggio 2006.
+4Nel caso di impossibilità, per l’autorità regionale di protezione, di completarsi nell’ambito della
+gestione di una procedura, la Camera di protezione del Tribunale di appello decide, in via definitiva,
+a quale autorità di protezione viciniora assegnare la procedura.
 Art. 32
 
-La revoca della misura è pronunciata dall’autorità competente per la sua adozione.
-Misure di protezione per minorenni
+33
 
+…
+
+Misure di protezione per minorenni
 Istanza
 Art. 33
 Sono legittimati a chiedere l’adozione di misure di protezione il minorenne capace di
-discernimento, i più prossimi parenti, il magistrato dei minorenni, il servizio sociale, gli istituti o le persone
-che ne hanno la custodia.
+discernimento, i più prossimi parenti, il magistrato dei minorenni, il servizio sociale, gli istituti o le
+persone che ne hanno la custodia.
 Forma
+34
 Art. 34
-L’istanza, motivata, va presentata per iscritto alla commissione tutoria con allegati i documenti
-disponibili e l’indicazione delle prove eventualmente da assumere.
-Diritto di essere sentito del minorenne
+L’istanza, motivata, va presentata per iscritto all’autorità di protezione con allegati i
+documenti disponibili e l’indicazione delle prove eventualmente da assumere.
 Art. 35
-Al minorenne è garantito il diritto di essere sentito tenuto conto della sua età e del suo grado di
-maturità.
+
+35
+
+…
+
 Privazione della libertà a scopo di assistenza
-1
+36
+1In caso di privazione della libertà a scopo di assistenza (art. 314b CC) si applicano per
 Art. 36
-In caso di privazione della libertà a scopo di assistenza (art. 314a CCS) si applicano per
-analogia gli art. 397a segg. CCS.
-2
-Il giudice ai sensi degli art. 397 d-f CCS è il Presidente della commissione giuridica LASP (legge
-sull’assistenza sociopsichiatrica).
+analogia gli art. 426 e seguenti CC.
+2Il giudice ai sensi dell’art. 439 CC è il presidente della Commissione giuridica istituita dalla legge
+sull’assistenza sociopsichiatrica del 2 febbraio 1999.
 Misure per maggiorenni
 Istanza
-[2]
+37
 Art. 37
-Sono legittimati a chiedere l’adozione di misure di tutela a favore di una persona maggiorenne,
-l’interessato, il coniuge, il partner registrato, i discendenti, i genitori, gli zii, i fratelli, i nipoti, il municipio del
-comune di dimora abituale.
+Sono legittimati a chiedere l’adozione di misure di protezione a favore di una persona
+maggiorenne, l’interessato, il coniuge, il partner registrato, i discendenti, i genitori, gli zii, i fratelli, i
+nipoti, il municipio del Comune di dimora abituale.
 Forma
+38
 Art. 38
-
-L’istanza, motivata, va presentata per iscritto alla commissione tutoria con allegati i documenti
-
-disponibili e l’indicazione delle prove eventualmente da assumere.
+L’istanza, motivata, va presentata per iscritto all’autorità regionale di protezione con
+allegati i documenti disponibili e l’indicazione delle prove eventualmente da assumere.
 Intimazione
-1
 Art. 39
-La commissione tutoria trasmette copia dell’istanza all’interessato.
-2
-Se lo ritiene utile può ﬁssargli un termine di 15 giorni per presentare osservazioni scritte, riservato il diritto
-di essere sentito personalmente.
-Decisione
+
+1L’autorità regionale di protezione trasmette copia dell’istanza all’interessato.39
+
+32
+
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+Art. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+34
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+35
+Art. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+36
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+37
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127; precedente modifica: BU
+2007, 580.
+38
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+39
+Cpv. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+33
+
+5
+
+2Se lo ritiene utile può fissargli un termine di 15 giorni per presentare osservazioni scritte, riservato
+
+il diritto di essere sentito personalmente.
 Art. 40
 
-Nelle proprie decisioni l’autorità non è vincolata dalle domande delle parti.
+40
+
+…
 
 Privazione della libertà a scopo di assistenza
 Art. 41
-In caso di privazione della libertà a scopo di assistenza, l’interessato può adire la commissione
-giuridica giusta le norme della legge sull’assistenza sociopsichiatrica.
-Ricorsi
-Forma
-Art. 42
-Il ricorso del tutelato stesso, se è capace di discernimento, e di ogni interessato all’autorità
-tutoria, rispettivamente all’autorità di vigilanza contro gli atti del tutore ai sensi dell’art. 420 CCS, deve
-essere inoltrato per scritto in tante copie quante sono le parti più una per l’autorità e contenere:
-l’indicazione della decisione querelata con una sua copia;
-una concisa esposizione dei fatti con l’indicazione dei mezzi di prova richiesti;
-una sufficiente motivazione;
-le domande del ricorso.
-Effetto sospensivo
-Art. 43
-Il ricorso ha effetto sospensivo a meno che la decisione impugnata non disponga altrimenti.
-Procedura semplificata
-Art. 44
-L’autorità di ricorso può immediatamente o dopo richiamo degli atti, decidere con breve
-motivazione di respingere il ricorso se esso si rivela inammissibile o manifestamente infondato.
-Risposta
-1
-Art. 45
-Se il ricorso non sembra inammissibile o manifestamente infondato, viene intimato all’autorità
-che ha pronunciato la decisione impugnata e ad eventuali altri interessati con l’assegnazione di un congruo
-termine per la risposta. Contemporaneamente viene fatto obbligo di produrre gli atti.
-2
-La risposta deve essere presentata nelle forme previste per il ricorso.
-3
-L’autorità di ricorso può ordinare eccezionalmente un ulteriore scambio di allegati.
-Potere di esame
-Art. 46
-L’autorità di ricorso esamina liberamente tutte le questioni di fatto e di diritto della decisione
-impugnata.
-Contenuto del ricorso
-Art. 47
-Con il ricorso possono essere addotti fatti nuovi e proposti nuovi mezzi di prova.
-Ricorso al Tribunale di appello
+In caso di privazione della libertà a scopo di assistenza, l’interessato può adire la
+commissione giuridica giusta le norme della legge sull’assistenza sociopsichiatrica.
+41
 
-[3]
+Art. 42-48 …
 
-Ricorso al Tribunale di appello
-[4]
-Art. 48
-Contro le decisioni dell’autorità di vigilanza sulle tutele è dato ricorso al Tribunale di appello
-entro trenta giorni.
 Norme diverse
-Mercede dei tutori e curatori
-Art. 49
-Tutori, curatori, rappresentanti e assistenti hanno diritto ad una mercede commisurata al lavoro
-svolto e alla situazione patrimoniale del pupillo.
-Responsabilità sussidiaria del circondario
-Art. 50
-La responsabilità sussidiaria per danni cagionati da tutori, curatori, assistenti, rappresentanti e
-membri delle commissioni tutorie incombe, prima che allo Stato, ai comuni del circondario.
+42
 
+Compenso dei curatori
+43
+Art. 49
+I curatori hanno diritto ad un compenso commisurato al lavoro svolto e alla situazione
+patrimoniale del pupillo. Al Consiglio di Stato è demandato il compito di concretizzare quanto
+previsto all’art. 404 CC.
+44
+
+Responsabilità
+45
+Art. 50
+Le disposizioni della legge sulla responsabilità civile degli enti pubblici e degli agenti
+pubblici del 24 ottobre 1988 sono applicabili al regresso di cui all’art. 454 cpv. 4 CC.
 Provvedimenti disciplinari
+46
+1L’autorità di vigilanza ha la competenza disciplinare nei confronti degli organi di
 Art. 51
-Il Consiglio di Stato stabilisce mediante regolamento le sanzioni disciplinari per tutori, curatori,
-rappresentanti, assistenti e membri delle commissioni tutorie.
+protezione e dei loro membri, l’autorità di protezione nei confronti dei curatori.
+2Per le sanzioni e il procedimento si applicano per analogia le disposizioni della legge
+sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 e della legge di
+procedura per le cause amministrative del 19 aprile 1966.
+3Il denunciante non è parte.
+4Se vi è il sospetto di un illecito penale, gli atti sono trasmessi al Ministero pubblico.
 Norme transitorie
 Procedure pendenti
+47
 Art. 52
-Le procedure pendenti al momento dell’entrata in vigore della nuova legge vengono evase
-dall’autorità competente in base alle norme previgenti; per il resto le nuove disposizioni si applicano
-immediatamente.
+Le procedure pendenti al momento dell’entrata in vigore della nuova legge vengono
+evase dall’autorità in base alle nuove disposizioni.
+Verifica periodica della legge
+48
+Art. 52a Il Consiglio di Stato verifica entro il 31 dicembre 2014 l’efficacia delle misure della legge
+e delle disposizioni di esecuzione ai sensi del diritto federale, indirizzando al Gran Consiglio un
+rapporto in merito e proponendo i necessari adeguamenti legislativi per la riorganizzazione delle
+autorità regionali di protezione in autorità giudiziaria.
 Entrata in vigore
 Art. 53
 Trascorsi i termini per l’esercizio del referendum e ottenuta l’approvazione del Consiglio
-[5]
-federale, la presente legge unitamente al suo allegato di modiﬁca di leggi, è pubblicata nel Bollettino
-ufficiale delle leggi e degli atti esecutivi.
-[6]
+49
+federale, la presente legge unitamente al suo allegato di modifica di leggi, è pubblicata nel
+Bollettino ufficiale delle leggi e degli atti esecutivi.
+50
 Il Consiglio di Stato ne stabilisce la data di entrata in vigore.
+40
+
+Art. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+Art. abrogati dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127; precedente modifica: BU 2010,
+324.
+42
+Nota marginale modificata dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+43
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+44
+Nota marginale modificata dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+45
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+46
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+47
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+48
+Art. introdotto dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+49
+Approvazione federale: 27.5.1999 - BU 2000, 367.
+50
+Entrata in vigore: 1.1.2001 - BU 2000, 367.
+41
+
+6
 
 Pubblicata nel BU 2000, 361.
 
-[1]
-[2]
-[3]
-[4]
-[5]
-[6]
-
-Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2010 - BU 2009, 130.
-Art. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 580.
-Titolo modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
-Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
-Approvazione federale: 27.5.1999 - BU 2000, 367.
-Entrata in vigore: 1.1.2001 - BU 2000, 367.
+7
