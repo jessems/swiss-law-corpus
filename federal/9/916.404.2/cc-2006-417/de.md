@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/417"
 title: "Verordnung vom 16. Juni 2006 über die Gebühren für den Tierverkehr (GebV-TVD)"
 short: "GebV-TVD"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.404.2
 
 (GebV-TVD)
-vom 16. Juni 2006 (Stand am 1. Januar 2012)
+vom 16. Juni 2006 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 15b des Tierseuchengesetzes vom 1. Juli 19661,
@@ -214,8 +214,9 @@ oder der Abgangsart, pro Meldekarte
 
 Bereinigt gemäss Ziff. II der V vom 14. Nov. 2007 (AS 2007 6437), 25. Juni 2008
 (AS 2008 3579), 14. Jan. 2009 (AS 2009 581), Anhang Ziff. 2 der V vom 19. Aug. 2009,
-AS 2009 4255), Ziff. II der V vom 12. Mai 2010 (AS 2010 2545) und vom 26. Okt. 2011,
-in Kraft seit 1. Jan. 2012 (AS 2011 5475).
+AS 2009 4255), Ziff. II der V vom 12. Mai 2010 (AS 2010 2545), vom 26. Okt. 2011
+(AS 2011 5475) und gemäss Anhang Ziff. 2 der V vom 30. Nov. 2012, in Kraft seit
+1. Jan. 2013 (AS 2012 6859).
 
 3
 
@@ -334,19 +335,10 @@ pro Tiergruppe und Datenempfänger
 9. Für nicht ab Internet abrufbare Datenauszüge oder
 deren Auswertung zu Handen der berechtigten Amtsstellen
 
-10. Gebühren für die schriftliche Zustellung des Tierverzeichnisses nach Artikel 21 Absatz 1 der TVD-Verordnung vom
-26. Oktober 201112
-
-12
-
 nach Zeitaufwand,
 zu einem Stundenansatz von 75.–;
 die ersten 500.–
 sind gratis
-
-10.–
-
-SR 916.404.1
 
 5
 
