@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "520.110"
 title: "Verordnung über die Kantonspolizei"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/82890/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/82893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16792"
 format: "pdf-layout"
 ---
@@ -179,11 +179,11 @@ Zum Zweck der Informationsbeschaffung kann die Kantonspolizei unter Zusicherung 
 
 Eine öffentliche Fahndung mit oder ohne Bild ist zulässig, wenn der Verdacht besteht, dass die gesuchte Person verunfallt oder Opfer eines Verbrechens geworden ist, wenn sie sich selbst oder Dritte gefährden könnte oder wenn sie eines schweren Verbrechens oder Vergehens verdächtigt wird.
 
-###### § 13 Zuführung Unmündiger oder Entmündigter
+###### § 13[^19] Zuführung Minderjähriger oder unter umfassender Beistandschaft stehende Personen
 
-Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der elterlichen Sorge oder der behördlichen Aufsicht entzogen haben oder von einem ihnen zugewiesenen Pflegeplatz entwichen sind, dem Elternteil, welcher die elterliche Sorge inne hat, oder der zuständigen Behörde zuzuführen.
+Die Kantonspolizei ist berechtigt, Minderjährige oder Personen unter umfassender Beistandschaft, die sich der elterlichen Sorge oder der behördlichen Aufsicht entzogen haben oder von einem ihnen zugewiesenen Pflegeplatz entwichen sind, dem Elternteil, welcher die elterliche Sorge inne hat, oder der zuständigen Behörde zuzuführen.
 
-###### § 14[^19] Erkennungsdienstliche Massnahmen
+###### § 14[^20] Erkennungsdienstliche Massnahmen
 
 <sup>1</sup> Erkennungsdienstliche Massnahmen im Sinne dieser Verordnung sind insbesondere:
 
@@ -205,7 +205,7 @@ Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der el
 
 <sup>3</sup> Besteht kein hinreichender Grund zur Registrierung erkennungsdienstlicher Unterlagen, sind diese von Amtes wegen zu vernichten.
 
-###### § 15[^20] Durchsuchung von Personen
+###### § 15[^21] Durchsuchung von Personen
 
 <sup>1</sup> Die Kantonspolizei kann eine Person durchsuchen, wenn:
 
@@ -231,7 +231,7 @@ Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der el
 
 <sup>2</sup> Die Durchsuchung von Sachen wird soweit möglich in Anwesenheit jener Person durchgeführt, welche die Sachherrschaft ausübt. Ist sie abwesend, so muss ein Vertreter beigezogen werden. Ist Gefahr im Verzug, kann die Kantonspolizei die Durchsuchung unverzüglich, auch ohne Anwesenheit Dritter, vornehmen.
 
-###### § 17[^21] Polizeigewahrsam
+###### § 17[^22] Polizeigewahrsam
 
 <sup>1</sup> Die Kantonspolizei kann Personen vorübergehend in polizeilichen Gewahrsam nehmen, wenn
 
@@ -244,7 +244,7 @@ Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der el
 
 <sup>3</sup> Die Person darf nicht länger als notwendig in polizeilichem Gewahrsam gehalten werden. Sie ist nach Wegfall des Grundes, spätestens nach 24 Stunden, zu entlassen oder der Staatsanwaltschaft oder dem Amt für Migration zuzuführen.
 
-<sup>4</sup> Die in Gewahrsam genommene Person ist ohne Verzug über den Grund der Massnahme zu informieren und über ihre Rechte zu belehren. Sie hat das Recht, eine Vertrauensperson in der Schweiz benachrichtigen zu lassen. Bei unmündigen oder entmündigten Personen wird der Inhaber der elterlichen Sorge oder die zuständige Behörde verständigt.
+<sup>4</sup> Die in Gewahrsam genommene Person ist ohne Verzug über den Grund der Massnahme zu informieren und über ihre Rechte und Pflichten zu belehren. Sie hat das Recht, eine Vertrauensperson in der Schweiz benachrichtigen zu lassen. Bei Minderjährigen oder Personen unter umfassender Beistandschaft wird der Inhaber der elterlichen Sorge oder die zuständige Behörde verständigt.
 
 ###### § 18 Fesselung
 
@@ -256,26 +256,26 @@ Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der el
 
 <sup>2</sup> Bei Transporten ist die Fesselung aus Sicherheitsgründen erlaubt.
 
-###### § 19[^22] Wegweisung und Fernhaltung
+###### § 19[^23] Wegweisung und Fernhaltung
 
 Die Kantonspolizei kann vorübergehend Personen von einem Ort wegweisen oder fernhalten, wenn sie:
 
 - a) ernsthaft und unmittelbar gefährdet sind;
-- b) Einsätze zur Wiederherstellung oder Aufrechterhaltung der Sicherheit und Ordnung, insbesondere durch Polizeikräfte, Schadenwehr oder Rettungsdienste, behindern;
+- b) Einsätze zur Wiederherstellung oder Aufrechterhaltung der Sicherheit und Ordnung, insbesondere durch Polizeikräfte, Feuerwehr oder Rettungsdienste, behindern;
 - c) die Sicherheit und Ordnung gefährden oder stören, oder ein begründeter Verdacht auf eine solche Absicht besteht;
 - d) die Polizei an der Durchsetzung vollstreckbarer Anordnungen hindern, stören oder sich einmischen.
 
-###### § 19a[^23] Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
+###### § 19a[^24] Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
-<sup>1</sup> Die Kantonspolizei kann die Massnahmen nach Art. 4 – 9 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^24] anordnen.
+<sup>1</sup> Die Kantonspolizei kann die Massnahmen nach Art. 4 – 9 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^25] anordnen.
 
-<sup>2</sup> Das Verfahren richtet sich im Übrigen nach der Verordnung über die Verwaltungsrechtspflege[^25]. Vorbehalten bleiben die Verfahrensbestimmungen und Meldepflichten nach Art. 12 und 13 des Konkordats.
+<sup>2</sup> Das Verfahren richtet sich im Übrigen nach der Verordnung über die Verwaltungsrechtspflege[^26]. Vorbehalten bleiben die Verfahrensbestimmungen und Meldepflichten nach Art. 12 und 13 des Konkordats.
 
 <sup>3</sup> Die betroffene Person kann innert zehn Tagen seit Anordnung des Polizeigewahrsams nach Art. 8 des Konkordats beim Zwangsmassnahmengericht die Überprüfung der Rechtmässigkeit des Freiheitsentzuges verlangen.
 
-<sup>4</sup> Die Kantonspolizei vollzieht die weiteren Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen gemäss dem Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)[^26]. Sie kann die Ausreisebeschränkung nach Art. 24c BWIS beantragen.
+<sup>4</sup> Die Kantonspolizei vollzieht die weiteren Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen gemäss dem Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)[^27]. Sie kann die Ausreisebeschränkung nach Art. 24c BWIS beantragen.
 
-###### § 19b[^27] Massnahmen bei häuslicher Gewalt
+###### § 19b[^28] Massnahmen bei häuslicher Gewalt
 
 <sup>1</sup> Übt eine Person in einer bestehenden familiären oder partnerschaftlichen Beziehung oder innerhalb eines Jahres seit deren Auflösung häusliche Gewalt durch Anwendung oder Androhung von Gewalt oder durch mehrmaliges Belästigen, Auflauern oder Nachstellen aus, kann die Kantonspolizei umgehend die notwendigen Massnahmen ergreifen.
 
@@ -287,7 +287,7 @@ Die Kantonspolizei kann vorübergehend Personen von einem Ort wegweisen oder fer
 
 <sup>5</sup> Während der Dauer der angeordneten Massnahmen können die Betroffenen beim Zivilrichter deren Aufhebung, Abänderung oder Verlängerung um längstens einen Monat beantragen. Dem Begehren kommt keine aufschiebende Wirkung zu. Die Massnahmen fallen dahin, wenn entsprechende zivilrechtliche oder strafrechtliche Massnahmen rechtskräftig angeordnet und vollzogen sind.
 
-<sup>6</sup> Sind Kinder direkt oder indirekt von häuslicher Gewalt betroffen, erstattet die Kantonspolizei der zuständigen Vormundschaftsbehörde Meldung. Kommen ausländerrechtliche oder fürsorgerische Massnahmen in Betracht, informiert die Kantonspolizei die zuständigen Behörden.
+<sup>6</sup> Sind Kinder direkt oder indirekt von häuslicher Gewalt betroffen, erstattet die Kantonspolizei der zuständigen Kindesschutzbehörde Meldung. Kommen ausländerrechtliche oder fürsorgerische Massnahmen in Betracht, informiert die Kantonspolizei die zuständigen Behörden.
 
 ###### § 20 Ausübung unmittelbaren Zwangs
 
@@ -377,7 +377,7 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 
 ###### § 31 Aufhebung eines Erlasses
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung betreffend das Polizeikorps vom 1. März 1963[^28] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung betreffend das Polizeikorps vom 1. März 1963[^29] aufgehoben.
 
 ###### § 32 Referendum; Inkrafttreten
 
@@ -385,9 +385,9 @@ Mit dem Inkrafttreten dieser Verordnung wird die Verordnung betreffend das Poliz
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^29]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^30]
 
-[^1]: GS 19-572 mit Änderungen vom 16. Oktober 2002 (Strafrechtspflegeerlasse, GS 20-296), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61h), vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21-153e), vom 28. Juni 2007 (GS 21-131) und vom 17. März 2010 (GS 22-97).
+[^1]: GS 19-572 mit Änderungen vom 16. Oktober 2002 (Strafrechtspflegeerlasse, GS 20-296), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61h), vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21-153e), vom 28. Juni 2007 (GS 21-131) vom 17. März 2010 (GS 22-97), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14i) und vom 12. Dezember 2012 (Verordnung über den Feuerschutz, GS 23-61c).
 [^2]: SRSZ 100.000.
 [^3]: Neu eingefügt am 17. März 2010.
 [^4]: BBl 2008 9061; Rahmenbeschluss 2006/960/JI des EU-Rates vom 18. Dezember 2006 über die Vereinfachung des Austausches von Informationen und Erkenntnissen zwischen den Strafverfolgungsbehörden der Mitgliedstaaten der Europäischen Union (ABl. L 386 vom 29. Dezember 2006, berichtigt durch ABl. L 75 vom 15. März 2007).
@@ -405,14 +405,15 @@ Mit dem Inkrafttreten dieser Verordnung wird die Verordnung betreffend das Poliz
 [^16]: Neu eingefügt am 17. März 2010.
 [^17]: Neu eingefügt am 17. März 2010.
 [^18]: BBl 2007 6977.
-[^19]: Abs. 1 Bst. a, d, e und f (neu) sowie Abs. 2 Bst. d bis f in der Fassung vom 17. März 2010.
-[^20]: Abs. 1 Bst. f in der Fassung vom 17. März 2010.
-[^21]: Abs. 3 und 4 in der Fassung vom 17. März 2010.
-[^22]: Bst. c und d (neu) in der Fassung vom 28. Juni 2007.
-[^23]: Abs. 1 bis 4 in der Fassung vom 17. März 2010.
-[^24]: SRSZ 520.230.1.
-[^25]: SRSZ 234.110.
-[^26]: SR 120.
-[^27]: Abs. 1 bis 6 in der Fassung vom 17. März 2010.
-[^28]: GS 14-720.
-[^29]: In Kraft getreten am 1. Januar 2001 (Abl 2001 14); Änderungen vom 16. Oktober 2002 am 1. Januar 2003 (Abl 2002 2059), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245), vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569) und vom 17. März 2010 teilweise (§§ 2a, 3, 4 Abs. 1 und 3 – 5, 4a, 4b, 4c, 9a Abs. 1 – 3, 9c, 15 Abs. 1 Bst. f, 17 Abs. 4, 19a Abs. 1 – 2 und 4, 19b Abs. 1 – 3 und 5 – 6) am 1. Juni 2010 (Abl 2010 1139) sowie die restlichen Bestimmungen am 1. Januar 2011 (Abl 2010 2291).
+[^19]: Überschrift und Absatz in der Fassung vom 14. September 2011.
+[^20]: Abs. 1 Bst. a, d, e und f (neu) sowie Abs. 2 Bst. d bis f in der Fassung vom 17. März 2010.
+[^21]: Abs. 1 Bst. f in der Fassung vom 17. März 2010.
+[^22]: Abs. 3 in der Fassung vom 17. März 2010; Abs. 4 in der Fassung vom 14. September 2011.
+[^23]: Bst. c und d (neu) in der Fassung vom 28. Juni 2007; Bst. b in der Fassung vom 12. Dezember 2012.
+[^24]: Abs. 1 bis 4 in der Fassung vom 17. März 2010.
+[^25]: SRSZ 520.230.1.
+[^26]: SRSZ 234.110.
+[^27]: SR 120.
+[^28]: Abs. 1 bis 5 in der Fassung vom 17. März 2010; Abs. 6 in der Fassung vom 14. September 2011.
+[^29]: GS 14-720.
+[^30]: In Kraft getreten am 1. Januar 2001 (Abl 2001 14); Änderungen vom 16. Oktober 2002 sind am 1. Januar 2003 (Abl 2002 2059), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245), vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569), vom 17. März 2010 teilweise (§§ 2a, 3, 4 Abs. 1 und 3 – 5, 4a, 4b, 4c, 9a Abs. 1 – 3, 9c, 15 Abs. 1 Bst. f, 17 Abs. 4, 19a Abs. 1 – 2 und 4, 19b Abs. 1 – 3 und 5 – 6) am 1. Juni 2010 (Abl 2010 1139) sowie die restlichen Bestimmungen am 1. Januar 2011 (Abl 2010 2291), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962) und vom 12. Dezember 2012 am 1. Januar 2013 (Abl 2013 813) in Kraft getreten.
