@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordonnance du 30 juin 1993 concernant l'exécution des relevés statistiques fédéraux (Ordonnance sur les relevés statistiques)"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20121001-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des relevés statistiques fédéraux
 431.012.1
 
 (Ordonnance sur les relevés statistiques)1
-du 30 juin 1993 (Etat le 1er octobre 2012)
+du 30 juin 1993 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 1, 6, al. 4, et 10, al. 3quinquies, de la loi du 9 octobre 1992
@@ -4358,13 +4358,12 @@ d’assuré AVS
 Milieux interrogés:
 
 cantons, établissements de formation,
-associations, Secrétariat d’Etat à
-l’éducation et à la recherche (SER)
-pour la Commission suisse de maturité (CSM), Office fédéral de la
-formation professionnelle et de la
-technologie (OFFT), Commission
-fédérale de maturité professionnelle
-(CFMP)
+associations, Secrétariat d’Etat à la
+formation, à la recherche et à
+l’innovation (SEFRI)48 pour la
+Commission suisse de maturité
+(CSM), Commission fédérale de
+maturité professionnelle (CFMP)
 
 Renseignement:
 
@@ -4381,13 +4380,19 @@ annuelle
 Milieux participant à l’enquête:
 
 cantons, établissements de formation,
-associations, SER, OFFT
+associations, SEFRI
 
 Dispositions particulières:
 
 –
 
+48
+
 82
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 431.012.1
 
@@ -4483,7 +4488,7 @@ Milieux participant à l’enquête:
 
 Conférence des secrétaires généraux
 des hautes écoles suisses, Conférence
-des directeurs de l’instruction publique, OFFT
+des directeurs de l’instruction publique, SEFRI
 
 Dispositions particulières:
 
@@ -4666,8 +4671,7 @@ annuelle
 Milieux participant à l’enquête:
 
 cantons, Conférence intercantonale
-des bourses d’études (CIBE), Secrétariat d’Etat à l’éducation et à la
-recherche
+des bourses d’études (CIBE), SEFRI
 
 Dispositions particulières:
 
@@ -4719,7 +4723,7 @@ Milieux participant à l’enquête:
 
 Conférence des secrétaires généraux
 des hautes écoles suisses, Conférence
-des directeurs de l’instruction publique, OFFT, Conférence suisse des
+des directeurs de l’instruction publique, SEFRI, Conférence suisse des
 recteurs des hautes écoles pédagogiques
 
 Dispositions particulières:
@@ -4767,8 +4771,7 @@ Milieux participant à l’enquête:
 
 Conférence des secrétaires généraux
 des hautes écoles suisses, Conférences des directeurs de l’instruction
-publique, Office fédéral de la formation professionnelle et de la technologie, Secrétariat d’Etat à l’éducation
-et à la recherche
+publique, SEFRI
 
 Dispositions particulières:
 
@@ -8416,9 +8419,9 @@ Statistique
 152. Examens professionnels et examens professionnels supérieurs
 Organe responsable de l’enquête:
 
-Office fédéral de la formation
-professionnelle et
-de la technologie
+Secrétariat d’Etat à la
+formation, à la recherche et à
+l’innovation
 
 Objet de l’enquête:
 
@@ -8436,7 +8439,7 @@ associations professionnelles
 Renseignement:
 
 obligatoire pour l’ensemble des
-professions reconnues par l’OFFT
+professions reconnues par le SEFRI
 
 Date de l’enquête:
 
@@ -8464,9 +8467,9 @@ Exécution des relevés statistiques fédéraux
 professionnelle
 Organe responsable de l’enquête:
 
-Office fédéral de la formation
-professionnelle et de la
-technologie
+Secrétariat d’Etat à la
+formation, à la recherche et à
+l’innovation
 
 Objet de l’enquête:
 
