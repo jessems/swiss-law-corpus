@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.1"
 title: "Gesetz über die Rechtspflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/97256/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/97262/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "pdf"
 ---
@@ -82,8 +82,9 @@ c) der Kindes- und Erwachsenenschutzbehörde.
 Art. 6
 Ausübung der Strafgerichtsbarkeit
 1
-Die Strafgerichtsbarkeit wird ausgeübt durch:
-a) die Polizeigerichte;
+Die Strafgerichtsbarkeit
+wird ausgeübt durch:
+a) aufgehoben;3
 b) die Bezirksgerichte;
 c) die Kreisgerichte;
 d) das Zwangsmassnahmengericht;
@@ -93,7 +94,44 @@ g) das Kantonsgericht,
 in Zusammenarbeit mit der gerichtlichen Polizei und der kantonalen
 Dienststelle für die Jugend.
 2
-Die Zuständigkeit der Staatsanwaltschaft bleibt vorbehalten.
+Die Zuständigkeit der Staatsanwaltschaft, des Polizeigerichts und der
+anderen Verwaltungsbehörden bleibt vorbehalten.3
+Art. 6bis 3 Polizeigericht
+1
+
+Das Polizeigericht ist eine strafrechtliche Gemeindeverwaltungsbehörde, die
+aus drei Mitgliedern besteht.
+2
+Im Polizeigericht darf höchstens ein Mitglied des Gemeinderates vertreten
+sein.
+3
+Der Gemeinderat:
+a) ernennt die Mitglieder des Polizeigerichts für eine Amtsdauer von vier
+Jahren;
+b) bestimmt seinen Präsidenten;
+c) ernennt eine oder mehrere Ersatzpersonen für den Fall eines Ausstands
+oder einer Verhinderung.
+4
+Der Präsident oder ein vom Präsidenten delegiertes Mitglied des
+Polizeigerichts kann als Einzelrichter entscheiden:
+a) wenn die beschuldigte Person den Sachverhalt eingestanden hat oder
+dieser anderweitig ausreichend geklärt ist und eine Busse von höchstens
+500 Franken zur Bestrafung der Übertretung angemessen scheint;
+b) bei offensichtlich unbegründeter Anzeige;
+c) bei offensichtlicher Unzulässigkeit;
+d) wenn eine Angelegenheit gegenstandslos wird;
+e) wenn eine Spezialgesetzgebung dies vorsieht.
+5
+Das Polizeigericht, sein Präsident oder ein als Einzelrichter entscheidendes
+Mitglied kann sich von einem Gerichtsschreiber, der Inhaber eines
+Universitätstitels in Rechtswissenschaft ist, mit beratender Stimme
+verbeiständen lassen.
+
+173.1
+-3Die Gemeinden können vereinbaren, ein interkommunales Polizeigericht in
+einer im Gemeindegesetz vorgesehenen Form zu schaffen.
+6
+
 Art. 7
 Ausübung der öffentlich-rechtlichen Gerichtsbarkeit
 1
@@ -132,26 +170,13 @@ Inhaber
 eines
 Universitätstitels
 in
-
-173.1
--3Rechtswissenschaft ist, mit beratender Stimme verbeiständen lassen.
+Rechtswissenschaft ist, mit beratender Stimme verbeiständen lassen.
 6
 Die Aufsichtsbehörde der Gemeinderichter sorgt für eine einheitliche
 Ausbildung, namentlich mittels Rundschreiben, Weisungen sowie nach
 Bedarf durch die Einberufung von Konferenzen.
-Art. 9
-Polizeigerichte
-1
-In jeder Gemeinde besteht ein Polizeigericht aus mindestens drei Mitgliedern
-und drei Ersatzpersonen, die vom Gemeinderat ernannt werden. Dieser
-bezeichnet den Präsidenten.
-2
-Im Polizeigericht darf maximal ein Mitglied des Gemeinderates vertreten
-sein.
-3
-Das Polizeigericht hat sich von einem durch den Präsidenten zu
-bezeichnenden Gerichtsschreiber, welcher Inhaber eines Universitätstitels in
-Rechtswissenschaft ist, mit beratender Stimme verbeiständen zu lassen.
+Art. 9 3
+Aufgehoben
 Art. 10
 Bezirksgerichte
 1
@@ -165,8 +190,9 @@ f) in Sitten für den Bezirk Sitten;
 g) in Martinach für die Bezirke Martinach und St-Maurice;
 h) in Sembrancher für den Bezirk Entremont;
 i) in Monthey für den Bezirk Monthey.
-2
-An jedem Gericht gibt es einen oder mehrere Bezirksrichter.
+
+173.1
+-4An jedem Gericht gibt es einen oder mehrere Bezirksrichter.
 3
 Jeder Bezirksrichter hat einen Stellvertreter, der ihn bei Verhinderung,
 Arbeitsüberlastung oder Ausstand ersetzt. Bei Gerichten mit mehreren
@@ -174,6 +200,8 @@ Richtern vertreten sich diese von Amtes wegen.
 4
 Die Bezirksrichter und ihre Stellvertreter werden vom Kantonsgericht für die
 Dauer der Amtsperiode ernannt und vereidigt.
+2
+
 Art. 11
 Kreisgerichte
 1
@@ -191,9 +219,7 @@ Bezirksrichtern des gleichen Kreises, aber grundsätzlich unterschiedlicher
 Bezirke, zusammen.
 3
 Es tritt grundsätzlich am Sitz des Präsidenten zusammen.
-
-173.1
--4Art. 12
+Art. 12
 
 Zwangsmassnahmengericht
 Strafund
@@ -227,10 +253,9 @@ Massnahmenvollzugsgericht sind in einer einzigen Verwaltungsstruktur
 vereint. Der gleiche Magistrat kann beide Funktionen ausüben. Im Übrigen
 legt das Kantonsgericht in einem Reglement die interne Organisation fest.
 Art. 13 1
+1
 
 Jugendgericht
-
-1
 
 Das Jugendgericht setzt sich aus Richtern, Ersatzrichtern und Beisitzern
 zusammen.
@@ -240,8 +265,9 @@ Kantonsgericht für die Dauer einer Amtsperiode ernannt und vereidigt.
 3
 Das Kantonsgericht übt die Aufsicht über die Jugendgerichtsbarkeit aus, legt
 den Verwaltungssitz fest und bezeichnet den Doyen.
-4
-Die Bestimmungen über den Ausstand des erstinstanzlichen Strafrichters
+
+173.1
+-5Die Bestimmungen über den Ausstand des erstinstanzlichen Strafrichters
 sind auf den Jugendrichter und den Beisitzer anwendbar. Jedoch hat der
 Jugendrichter, der die Untersuchung geführt hat, auf Antrag und unter den im
 Bundesgesetz über das Jugendstrafrecht vorgesehenen Voraussetzungen für
@@ -253,6 +279,8 @@ ordnet in einem Reglement die Aufgaben der Ersatzrichter.
 Das Gericht tagt in Dreierbesetzung, mit dem Jugendrichter als Präsidenten
 und zwei Beisitzern. Der Präsident legt die Zusammensetzung des Gerichts
 von Fall zu Fall fest.
+4
+
 Art. 14
 Kantonsgericht
 1
@@ -266,9 +294,6 @@ Er wählt und vereidigt die Kantonsrichter und die Ersatzrichter am
 Kantonsgericht für die Dauer der Amtsperiode.
 4
 Das Kantonsgericht hat seinen Sitz in Sitten.
-
-173.1
--5-
 
 3. Kapitel:
 
@@ -311,7 +336,9 @@ oder
 Strafund
 Massnahmenvollzugsrichter ernennen. In diesem Fall muss der
 ausserordentliche Richter die Bedingungen von Artikel 27 erfüllen.
-Art. 17
+
+173.1
+-6Art. 17
 Gerichtsschreiber
 1
 Das Kantonsgericht ernennt die Gerichtsschreiber. Es holt die Vormeinung
@@ -344,9 +371,7 @@ der Regel durch das administrative Personal unter der Verantwortung des
 Gerichtspräsidenten wahrzunehmen. Ausnahmsweise können Aufnahme- und
 Wiedergabegeräte gemäss einem vom Kantonsgericht zu erlassenden
 Reglement verwendet werden.
-
-173.1
--6Art. 18
+Art. 18
 Juristische Einheiten
 1
 Auf Vorschlag des Kantonsgerichts und Bericht des Staatsrates legt der
@@ -386,7 +411,9 @@ Spezialgesetzgebung geregelt.
 Alle Fälle, für die das Gesetz nicht ausdrücklich eine mündliche
 Verhandlung vorschreibt und sofern kein Richter eine mündliche Behandlung
 verlangt, können gestützt auf den Bericht und die Akten auf dem
-Zirkulationsweg entschieden werden. Entscheide auf dem Zirkulationsweg
+
+173.1
+-7Zirkulationsweg entschieden werden. Entscheide auf dem Zirkulationsweg
 müssen einstimmig gefällt werden. Jeder Richter hat den Bericht zu
 unterzeichnen.
 3
@@ -411,9 +438,7 @@ fallen.
 3
 Die Zuständigkeit eines Einzelrichters des Kantonsgerichts kann durch das
 Gesetz vorgesehen werden.
-
-173.1
--7Art. 21
+Art. 21
 Organisation im Fall von Verhinderung oder Ausstand
 1
 Wenn infolge Verhinderung oder Ausstandes mehrerer Richter und
@@ -443,7 +468,9 @@ Wenn ein Gericht als letzte kantonale Beschwerdeinstanz oder ein kantonales
 Gericht als einzige Instanz einen Zwischenentscheid oder eine
 verfahrensleitende Verfügung erlässt, ist folgendes Verfahren anwendbar:
 a) ein Richter dieses Gerichts entscheidet;
-b) eine Beschwerde kann bei einem anderen Richter des gleichen Gerichts
+
+173.1
+-8b) eine Beschwerde kann bei einem anderen Richter des gleichen Gerichts
 entsprechend den Bestimmungen der Zivil- und Strafprozessordnung oder
 des Verwaltungsverfahrens eingereicht werden.
 
@@ -477,9 +504,7 @@ die Substituten und gegebenenfalls einen ausserordentlichen Staatsanwalt.
 5
 Er vereidigt den Generalstaatsanwalt, den Generalstaatsanwalt-Stellvertreter
 und die Oberstaatsanwälte, welche das Büro der Staatsanwaltschaft bilden.
-
-173.1
--8Art. 24
+Art. 24
 Kontrolle - Aufsicht
 1
 Die Geheimhaltung der Untersuchung ist gewährleistet.
@@ -512,7 +537,9 @@ Arbeitslast der einzelnen Einheiten;
 d) die Bearbeitungsdauer der Fälle;
 e) den Einsatz von Personal sowie von Finanzmitteln und bestehender
 Infrastruktur;
-f) die Anzahl und den Ausgang der eingereichten Beschwerden gegen
+
+173.1
+-9f) die Anzahl und den Ausgang der eingereichten Beschwerden gegen
 Verfügungen und Verfahrenshandlungen der Staatsanwaltschaft.
 2
 Der Staatsrat überreicht den Bericht unverändert dem Grossen Rat. Er kann
@@ -525,22 +552,18 @@ Art. 26
 Interne Organisation
 1
 Auf Vorschlag des Generalstaatsanwalts und Bericht des Staatsrates legt der
-Grosse Rat auf dem Beschlussweg die Anzahl Staatsanwälte und Substitute
+Grosse Rat auf dem Beschlussweg die Anzahl Staatsanwälte und Substituten
 fest.
 2
 Das Büro der Staatsanwaltschaft:
-a) vereidigt die Staatsanwälte und die Substitute;
+a) vereidigt die Staatsanwälte und die Substituten;
 b) ernennt das administrative Personal;
-c) entscheidet über die Zuteilung der Staatsanwälte, der Substitute und des
+c) entscheidet über die Zuteilung der Staatsanwälte, der Substituten und des
 administrativen Personals zu den Ämtern.
 3
 Die Entscheide des Büros der Staatsanwaltschaft hinsichtlich der
 Organisation werden im kantonalen Amtsblatt veröffentlicht.
-
-173.1
--9Art. 26bis
-
-1
+Art. 26bis 1
 
 Jugendstaatsanwaltschaft
 
@@ -584,11 +607,13 @@ und
 der
 Mitglieder
 der
-Staatsanwalt-schaft
+Staatsanwaltschaft
 Die Wahl der Kantonsrichter, der Ersatzrichter am Kantonsgericht und der
 Mitglieder der Staatsanwaltschaft ist durch das Reglement des Grossen Rates
 festgelegt.
-Art. 29
+
+173.1
+- 10 Art. 29
 Erfordernis der repräsentativen Vertretung
 1
 Die Sprachen, die Regionen und die politischen Kräfte müssen in den
@@ -612,12 +637,7 @@ Augenblick beistehe.''
 Wenn sie das feierliche Versprechen abgeben wollen, verwenden sie
 folgenden Wortlaut: "Ich verspreche feierlich, die mir übertragenen Ämter
 nach bestem Gewissen auszuüben."
-
-173.1
-- 10 2
-
-Art. 31
-Statut der Gerichtsschreiber und Schreiber
+Art. 31 2 Statuts der Gerichtsschreiber und Schreiber
 Ohne anders lautende Bestimmungen ist die Gesetzgebung über das Personal
 des Staates auf die Gerichtsschreiber und Schreiber analog anwendbar.
 Art. 32
@@ -630,7 +650,7 @@ zuständig, disziplinarische Massnahmen in erster Instanz und als
 Beschwerdeinstanz auszusprechen.
 2
 Das Büro der Staatsanwaltschaft übt in gleicher Weise die Aufsicht aus über
-die Staatsanwälte, die Substitute und das administrative Personal aus. Das
+die Staatsanwälte, die Substituten und das administrative Personal aus. Das
 Kantonsgericht ist Beschwerdeinstanz für die gegen einen Staatsanwalt
 getroffenen Disziplinarentscheide.
 Art. 33
@@ -649,7 +669,9 @@ g) die fristlose Entlassung, gegebenenfalls ohne Entschädigung.
 2
 Die Disziplinarmassnahme richtet sich, unter Berücksichtigung des
 bisherigen Verhaltens des Magistraten oder Betroffenen, nach der Schwere
-der Dienstpflichtverletzung. Mehrere Disziplinarmassnahmen können
+
+173.1
+- 11 der Dienstpflichtverletzung. Mehrere Disziplinarmassnahmen können
 miteinander verbunden werden.
 3
 Mit der Einleitung eines Disziplinarverfahrens kann die zuständige Behörde
@@ -671,9 +693,7 @@ Zustimmung der zuständigen Behörde verkürzt werden.
 2
 Aus wichtigen Gründen kann die Wahl- oder Ernennungsbehörde die
 Tätigkeiten eines Magistraten jederzeit beenden.
-
-173.1
-- 11 Art. 35
+Art. 35
 Ausstand
 1
 Für die Behandlung eines Ausstandsgesuchs ist zuständig, richtet es sich:
@@ -708,6 +728,9 @@ den Vizepräsidenten des Kantonsgerichts geführt wird.
 Artikel 21 Absätze 2 und 3 werden analog angewendet, wenn der Ausstand
 von sämtlichen Mitgliedern des Polizeigerichts verlangt wird.
 
+173.1
+- 12 -
+
 7. Kapitel:
 
 Verschiedene Bestimmungen, Schluss- und
@@ -732,9 +755,7 @@ vorliegenden Gesetzes angesetzten Fristen gelten nachfolgende Feiertage:
 a) die vom Bundesrecht festgesetzten Tage;
 b) die im kantonalen Gesetz über die Ruhe an Sonn- und Feiertagen und in
 dessen Ausführungsreglement festgesetzten Tage;
-
-173.1
-- 12 c) der 2. Januar, der Ostermontag, der Pfingstmontag und der 26. Dezember.
+c) der 2. Januar, der Ostermontag, der Pfingstmontag und der 26. Dezember.
 Art. 38
 Information
 1
@@ -767,7 +788,11 @@ Der Staatsrat setzt die Leistungen fest, die von den Gemeinden, in denen
 Gerichtsbehörden und die Staatsanwaltschaft ihren Sitz haben, und allenfalls
 von den übrigen Gemeinden der betreffenden Bezirke oder Kreise zu
 erbringen sind.
-Art. 41 2
+
+173.1
+- 13 Art. 41
+
+2
 
 Administratives Personal
 
@@ -783,20 +808,18 @@ Jugendrichter,
 die
 Richter
 des
-Zwangsmassnahmenge-richts
-und
-des
-Strafund
-Massnahmenvollzugsgerichts sowie die Oberstaats-anwälte schlagen das für
-ihren Sitz zu ernennende Personal vor.
+Zwangsmassnahmengerichts und des Straf- und Massnahmenvollzugsgerichts
+sowie die Oberstaatsanwälte schlagen das für ihren Sitz zu ernennende
+Personal vor.
 2
 Im Rahmen des Budgets kann das Kantonsgericht eine gemäss Organigramm
 dem administrativen Personal zugeteilte Stelle in eine Stelle als
 Gerichtsschreiber oder eines erstinstanzlichen Richters umwandeln.
 Art. 42 2
-1
 
 Weibel
+
+1
 
 Das Kantonsgericht, die Staatsanwaltschaft, die Kreisgerichte und die
 erstinstanzlichen Richter können von einem oder mehreren Weibeln
@@ -804,14 +827,11 @@ unterstützt werden, die von diesen Behörden für die Legislaturperiode ernannt
 und vereidigt werden.
 2
 Die Ernennung und Vereidigung sind im Protokoll zu vermerken.
-
-173.1
-- 13 Die Ernennung der Weibel wird im Amtsblatt veröffentlicht.
+3
+Die Ernennung der Weibel wird im Amtsblatt veröffentlicht.
 4
 Ohne gegenteilige Bestimmung ist die Gesetzgebung über das Personal des
 Staates analog anwendbar.
-3
-
 Art. 43
 Polizei
 Die Justizbehörden und die Staatsanwaltschaft können die Hilfe der Polizei
@@ -848,7 +868,9 @@ Verwaltungsverfahren
 und
 die
 Verwaltungsrechtspflege vom 6. Oktober 1976 wird wie folgt geändert:
-Art. 15 Abs. 2 Berechnung
+
+173.1
+- 14 Art. 15 Abs. 2 Berechnung
 2
 Es gelten folgende Feiertage:
 a) die vom Bundesrecht festgesetzten Tage;
@@ -869,12 +891,9 @@ Art. 48
 Inkrafttreten
 1
 Das vorliegende Gesetz ist dem fakultativen Referendum unterstellt.
-
-173.1
-- 14 Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens des vorliegenden
-Gesetzes.
 2
-
+Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens des vorliegenden
+Gesetzes.
 So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 11. Februar
 2009.
 Der Präsident des Grossen Rates: Paul-André Roux
@@ -890,6 +909,13 @@ Jugendstrafprozessordnung (EGJStPO) vom
 Änderung gemäss Art. 71 Ziff. 2 des Gesetzes
 über das Personal des Staates Wallis vom 19.
 Nov. 2010
+3
+Fassung gemäss Ziff. II des Gesetzes zur
+Änderung des geltenden Rechts betreffend die
+Verfolgung und Beurteilung von
+Übertretungen des kantonalen und
+kommunalen Rechts und die Verhängung von
+Ordnungsbussen vom 13.09.2012
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -906,5 +932,9 @@ Abl. Nr. 48/2010;
 26/2011
 
 01.07.2011
+
+Abl. Nr. 39/2012
+
+1.01.2013
 
 01.01.2011
