@@ -4,8 +4,8 @@ sr: "632.111.722.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/89"
 title: "Ordonnance du DFF du 27 janvier 2005 concernant les éléments mobiles applicables à l'importation de produits agricoles transformés"
 lang: "fr"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20120401-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,13 +13,13 @@ format: "pdf"
 Ordonnance du DFF
 concernant les éléments mobiles applicables à l’importation
 de produits agricoles transformés
-du 27 janvier 2005 (Etat le 1er avril 2012)
+du 27 janvier 2005 (Etat le 1er janvier 2013)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 3, al. 1, de l’ordonnance du 22 décembre 2004 concernant les éléments
 de protection industrielle et les éléments mobiles applicables à l’importation
 de produits agricoles transformés1,
-en accord avec le Département fédéral de l’économie,
+en accord avec le Département fédéral de l’économie, de la formation et de la recherche2
 arrête:
 Art. 1
 
@@ -32,7 +32,7 @@ Art. 2
 Abrogation du droit en vigueur
 
 L’ordonnance du 20 février 1978 concernant les éléments mobiles et les taux des
-droits de douane applicables à l’importation de produits agricoles transformés2 est
+droits de douane applicables à l’importation de produits agricoles transformés3 est
 abrogée.
 Art. 3
 
@@ -42,8 +42,12 @@ La présente ordonnance entre en vigueur le 1er février 2005.
 
 RO 2005 731
 1
-[RS 632.111.722]. Voir actuellement l’O du 23 nov. 2011 (RS 632.111.722)
+[RO 2005 523, 2006 2861, 2010 3543, 2011 3331 annexe 3 ch. 6. RO 2011 5927 art. 7].
+Voir actuellement l’O du 23 nov. 2011 (RS 632.111.722).
 2
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+3
 [RO 1978 258, 1998 1600, 2003 4345]
 
 1

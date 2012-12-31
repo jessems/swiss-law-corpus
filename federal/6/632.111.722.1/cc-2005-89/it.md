@@ -4,8 +4,8 @@ sr: "632.111.722.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/89"
 title: "Ordinanza del DFF del 27 gennaio 2005 concernente gli elementi mobili applicabili all'importazione di prodotti agricoli trasformati"
 lang: "it"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20120401-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,13 +13,13 @@ format: "pdf"
 Ordinanza del DFF
 concernente gli elementi mobili applicabili
 all’importazione di prodotti agricoli trasformati
-del 27 gennaio 2005 (Stato 1° aprile 2012)
+del 27 gennaio 2005 (Stato 1° gennaio 2013)
 
 Il Dipartimento federale delle finanze (DFF),
 visti l’articolo 3 capoverso 1 dell’ordinanza del 22 dicembre 20041 concernente gli
 elementi di protezione industriale e gli elementi mobili applicabili all’importazione di
 prodotti agricoli trasformati;
-d’intesa con il Dipartimento federale dell’economia,
+d’intesa con il Dipartimento federale dell’economia, della formazione e della ricerca2,
 ordina:
 Art. 1
 
@@ -31,7 +31,7 @@ Art. 2
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 20 febbraio 19782 concernente gli elementi mobili e le aliquote di
+L’ordinanza del 20 febbraio 19783 concernente gli elementi mobili e le aliquote di
 dazio applicabili all’importazione di prodotti agricoli trasformati è abrogata.
 Art. 3
 
@@ -41,8 +41,13 @@ La presente ordinanza entra in vigore il 1o febbraio 2005.
 
 RU 2005 731
 1
-RS 632.111.722
+[RU 2005 523, 2006 2861, 2010 3543, 2011 3331 all. 3 n. 6. RU 2011 5927 art. 7].
+Vedi ora l’O del 23 nov. 2011 (RS 632.111.722).
 2
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen.
+2013.
+3
 [RU 1978 258, 1998 1600, 2003 4345]
 
 1

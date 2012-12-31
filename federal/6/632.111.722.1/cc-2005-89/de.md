@@ -4,8 +4,8 @@ sr: "632.111.722.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/89"
 title: "Verordnung des EFD vom 27. Januar 2005 über die anwendbaren beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten"
 lang: "de"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20120401-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,14 @@ Verordnung des EFD
 über die anwendbaren beweglichen Teilbeträge
 bei der Einfuhr von Erzeugnissen aus
 Landwirtschaftsprodukten
-vom 27. Januar 2005 (Stand am 1. April 2012)
+vom 27. Januar 2005 (Stand am 1. Januar 2013)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf Artikel 3 Absatz 1 der Verordnung vom 22. Dezember 20041 über
 die Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr
 von Erzeugnissen aus Landwirtschaftsprodukten
-sowie im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement,
+sowie im Einvernehmen mit dem Eidgenössische Departement für Wirtschaft,
+Bildung und Forschung2,
 verordnet:
 Art. 1
 
@@ -32,7 +33,7 @@ Art. 2
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. Februar 19782 über die beweglichen Teilbeträge und die
+Die Verordnung vom 20. Februar 19783 über die beweglichen Teilbeträge und die
 anwendbaren Zollansätze bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten wird aufgehoben.
 Art. 3
 
@@ -45,6 +46,9 @@ AS 2005 731
 [AS 2005 523, 2006 2861, 2010 3543, 2011 3331 Anhang 3 Ziff. 6. AS 2011 5927 Art. 7].
 Siehe heute: die V vom 23. Nov. 2011 (SR 632.111.722).
 2
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+3
 [AS 1978 258, 1998 1600, 2003 4345]
 
 1
@@ -881,9 +885,9 @@ brutto
 
 SR 632.10 Anhang
 Gestützt auf die Freihandelsverordnung 1 vom 18. Juni 2008 (SR 632.421.0)
-3
+4
 
-3
+4
 
 4
 
