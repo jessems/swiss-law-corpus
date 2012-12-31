@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "491.100"
 title: "Gesetz betreffend Ausbildungsbeiträge"
 lang: "de"
-version: "2004-08-08"
-source: "https://www.lexfind.ch/tolv/14706/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/14708/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3505"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Ausbildungsbeiträge: Gesetz
 491.100
 
 Gesetz betreffend Ausbildungsbeiträge 1)
-Vom 12. Oktober 1967 (Stand 8. August 2004)
+Vom 12. Oktober 1967 (Stand 1. Januar 2013)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf den Antrag seiner Kommission, beschliesst in Ausführung der
 §§ 11 und 12 der Kantonsverfassung vom 2. Dezember 1889 2) was
@@ -76,9 +76,8 @@ Schweizer Bürgerinnen und Bürger
 
 Als Kantonsangehörige im Sinne dieses Gesetzes gelten und sind
 zum Bezuge von Ausbildungsbeiträgen berechtigt: 7)
-1.1. Schweizer Bürgerinnen und Bürger, deren Eltern im Kanton
-Basel-Stadt ihren zivilrechtlichen Wohnsitz haben, sowie bevormundete Schweizer Bürgerinnen und Bürger, für welche
-die Vormundschaftsbehörde des Kantons Basel-Stadt zuständig ist.
+1.1. 8) Schweizer Bürgerinnen und Bürger, deren Eltern im Kanton
+Basel-Stadt ihren zivilrechtlichen Wohnsitz haben, sowie Personen unter umfassender Beistandschaft oder Vormundschaft, für welche die Kindes- und Erwachsenenschutzbehörde des Kantons Basel-Stadt zuständig ist.
 1.2. Hat eine Bewerberin oder ein Bewerber, deren oder dessen
 Eltern im Kanton Basel-Stadt Wohnsitz haben, seit zwei oder
 mehr Jahren durch eigene Erwerbstätigkeit in einem andern
@@ -88,15 +87,18 @@ nur in Ausnahmefällen Ausbildungsbeiträge gewährt werden.
 Beiträge wünschen, mindestens zwei Jahre im Kanton BaselStadt Wohnsitz hatten und durch eigene Erwerbstätigkeit finanziell unabhängig waren.
 2.2. Schweizer Bürgerinnen und Bürger, deren Eltern nicht im
 Kanton Basel-Stadt Wohnsitz haben, sofern sie vor Beginn
-der Ausbildung, für welche sie Beiträge wünschen, mindestens
-zwei Jahre im Kanton Basel-Stadt Wohnsitz hatten und während dieser Zeit einen eigenen Haushalt für unmündige Jugendliche oder Pflegebedürftige geführt haben.
-3. 8) Im Ausland lebende Bürgerinnen und Bürger des Kantons
-Basel-Stadt, sofern sie weder an ihrem letzten schweizerischen
-noch am ausländischen Wohnsitz Ausbildungsbeiträge erhalten, können für Ausbildungen in der Schweiz die gleichen Ansprüche geltend machen wie Schweizer Bürgerinnen und Bürger gemäss Ziff. 1 und 2. Die Ausbildung hat soweit möglich
-und zweckmässig im Kanton Basel-Stadt zu erfolgen.
+der Ausbildung, für welche sie Beiträge wünschen, mindestens zwei Jahre im Kanton Basel-Stadt Wohnsitz hatten und
+während dieser Zeit einen eigenen Haushalt für unmündige
+Jugendliche oder Pflegebedürftige geführt haben.
+3. 9)
+Im Ausland lebende Bürgerinnen und Bürger des Kantons
+Basel-Stadt, sofern sie weder an ihrem letzten schweizerischen noch am ausländischen Wohnsitz Ausbildungsbeiträge
+erhalten, können für Ausbildungen in der Schweiz die gleichen Ansprüche geltend machen wie Schweizer Bürgerinnen
+und Bürger gemäss Ziff. 1 und 2. Die Ausbildung hat soweit
+möglich und zweckmässig im Kanton Basel-Stadt zu erfolgen.
 1
 
-§ 5. 9)
+§ 5. 10)
 1
 
 Ausländerinnen und Ausländer
@@ -107,15 +109,18 @@ Ausländerinnen und Ausländer, deren Eltern im Kanton Basel-Stadt zivilrechtlic
 
 Abschn. II in der Fassung des Gesetzes vom 8. 1. 1981.
 § 4 in der Fassung des Gesetzes vom 8. 1. 1981.
+7)
 Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und
 -buchstaben.
 8)
-§ 4 Ziff. 3 in der Fassung des GRB vom 23. 6. 2004 (wirksam seit 8. 8. 2004).
+§ 4 Abs. 1 Ziff. 1.1 geändert durch § 27 Abs. 2 lit. o des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400;
+Geschäftsnr. 11.0811).
 9)
+§ 4 Ziff. 3 in der Fassung des GRB vom 23. 6. 2004 (wirksam seit 8. 8. 2004).
+10)
 § 5 in der Fassung des Gesetzes vom 8. 1. 1981.
 5)
 6)
-7)
 
 2
 
@@ -133,13 +138,15 @@ Ausländerinnen und Ausländer, die nach erster Ausbildung
 vor Beginn der Aus- oder Weiterbildung, für welche sie Beiträge wünschen, mindestens zwei Jahre im Kanton BaselStadt Wohnsitz hatten und durch eigene Erwerbstätigkeit finanziell unabhängig waren, sofern sie entweder Niederlassungsbewilligung besitzen oder seit fünf Jahren Aufenthaltsbewilligung haben.
 Ausländerinnen und Ausländer, sofern sie vor Beginn der
 Ausbildung, für welche sie Beiträge wünschen, mindestens
-zwei Jahre im Kanton Basel-Stadt Wohnsitz hatten und während dieser Zeit einen eigenen Haushalt für unmündige Jugendliche oder Pflegebedürftige geführt haben, sofern sie entweder Niederlassungsbewilligung besitzen oder seit fünf Jahren Aufenthaltsbewilligung haben.
+zwei Jahre im Kanton Basel-Stadt Wohnsitz hatten und während dieser Zeit einen eigenen Haushalt für unmündige Jugendliche oder Pflegebedürftige geführt haben, sofern sie
+entweder Niederlassungsbewilligung besitzen oder seit fünf
+Jahren Aufenthaltsbewilligung haben.
 Flüchtlinge und Staatenlose mit schweizerischem Asylrecht,
 sofern sie im Kanton Basel-Stadt zivilrechtlichen Wohnsitz
 haben.
 
-II. A. … 10)
-§ 5a. 11)
+II. A. … 11)
+§ 5a. 12)
 
 III. Voraussetzung der Beitragsleistung
 § 6.
@@ -150,7 +157,7 @@ Schülerinnen und Schüler erhalten Stipendien erst nach vollendeter
 Schulpflicht.
 1
 
-§ 7. 12)
+§ 7. 13)
 
 Eignung
 
@@ -166,10 +173,10 @@ und Bewerbern verlangt werden, die Lehranstalten mit Aufnahmebedingungen und Pro
 
 Abschnitt II.A. aufgehoben durch das Gesetz vom 8. 1. 1981.
 § 5a aufgehoben durch das Gesetz vom 8. 1. 1981.
-12)
+13)
 § 7 in der Fassung des Gesetzes vom 8. 1. 1981.
-10)
 11)
+12)
 
 3
 
@@ -188,14 +195,14 @@ die Zahl der Kinder und anderer unterstützter Personen sowie die jeweiligen Aus
 ihrer oder seiner Angehörigen.
 3
 Die Einkommens- und Vermögenslimiten für die Feststellung der
-Bezugsberechtigung von Ausbildungsbeiträgen werden in der Vollziehungsverordnung zu diesem Gesetz festgelegt. 13)
+Bezugsberechtigung von Ausbildungsbeiträgen werden in der Vollziehungsverordnung zu diesem Gesetz festgelegt. 14)
 4
 Eine Bewerberin oder ein Bewerber, die oder der von ihren oder seinen Eltern keine ausreichenden Mittel für ihre oder seine Ausbildung
 erhält, obschon deren finanzielle Lage dies gestatten würde, kann nur
-Darlehen erhalten. 14)
+Darlehen erhalten. 15)
 5
 Die Kommissionen können in eigentlichen Härtefällen Stipendien
-bewilligen. 15)
+bewilligen. 16)
 1
 
 IV. Umfang der Beitragsleistung
@@ -233,10 +240,10 @@ die für die Aus- und Weiterbildung erforderlich sind, können ebenfalls Ausbild
 
 § 8 Abs. 3: Durch das Gesetz vom 8. 1. 1981 wurde Abs. 4 zu Abs. 3.
 § 8 Abs. 4: Durch das Gesetz vom 8. 1. 1981 wurde Abs. 3 zu Abs. 4.
-15)
+16)
 § 8 Abs. 5 eingefügt durch das Gesetz vom 8. 1. 1981.
-13)
 14)
+15)
 
 4
 
@@ -245,7 +252,7 @@ Ausbildungsbeiträge: Gesetz
 491.100
 
 V. Organisation und Vollzug
-§ 13. 16)
+§ 13. 17)
 
 Zuständigkeit
 
@@ -266,7 +273,7 @@ durch Verordnung.
 
 Mittel
 
-Die für die Stipendien erforderlichen Kredite werden in das Ausgaben-Budget des Erziehungsdepartementes eingesetzt. 17)
+Die für die Stipendien erforderlichen Kredite werden in das Ausgaben-Budget des Erziehungsdepartementes eingesetzt. 18)
 2
 Die Ausbildungsdarlehen werden aus dem von der Finanzverwaltung zur Verfügung gestellten Kredit gewährt.
 1
@@ -301,9 +308,9 @@ der Vollziehungsverordnung nicht von sich aus entscheiden kann, und
 setzt die Höhe der Ausbildungsbeiträge fest.
 1
 
-16)
-
 17)
+
+18)
 
 § 13 in der Fassung des RRB (gestützt auf § 56 Abs. 2 des Organisationsge setzes) vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
 § 14 Abs. 1 in der Fassung des RRB (gestützt auf § 56 Abs. 2 des Organisationsgesetzes) vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
@@ -320,10 +327,10 @@ stichhaltige Gründe dafür vorliegen.
 In Härtefällen kann die Kommission über eine Erstreckung der
 Rückzahlungsfrist für Darlehen oder über den Erlass der Darlehensschuld befinden.
 5
-Die Kommission bemüht sich um die Koordination der verschiedenen Stipendienquellen. 18)
+Die Kommission bemüht sich um die Koordination der verschiedenen Stipendienquellen. 19)
 3
 
-§ 18. 19)
+§ 18. 20)
 
 Beiträge zum Stipendienfonds
 
@@ -335,7 +342,7 @@ Die betreffenden Fondsinstanzen haben jährlich dem Amt für Ausbildungsbeiträg
 über die aus diesen Zuschüssen ausgerichteten Stipendien vorzulegen.
 1
 
-§ 19. 20)
+§ 19. 21)
 
 Aufgaben des Amtes für Ausbildungsbeiträge
 
@@ -369,9 +376,9 @@ Die Strafverfolgung aufgrund «besonderer Bestimmungen» des
 Schweizerischen Strafgesetzbuches bleibt vorbehalten.
 1
 
-18)
 19)
 20)
+21)
 
 6
 
@@ -381,7 +388,7 @@ Schweizerischen Strafgesetzbuches bleibt vorbehalten.
 
 Ausbildungsbeiträge: Gesetz
 
-§ 21. 21)
+§ 21. 22)
 
 491.100
 
@@ -394,7 +401,7 @@ rekurriert werden.
 1
 
 VI. Schlussbestimmungen
-§ 22. 22)
+§ 22. 23)
 
 Vollziehungsverordnung
 
@@ -405,7 +412,7 @@ Der Regierungsrat prüft periodisch Berechnungsgrundlagen und
 Ansätze der Stipendien und passt sie veränderten Verhältnissen an.
 1
 
-§ 23. 23)
+§ 23. 24)
 
 Änderung und Ausserkrafttreten bisheriger Gesetze
 
@@ -415,7 +422,7 @@ neuen Gesetz in Widerspruch stehenden gesetzlichen Bestimmungen
 ausser Kraft.
 1
 
-§ 24a. 24)
+§ 24a. 25)
 
 Besitzstand
 
@@ -434,22 +441,22 @@ der Gesetzesvorlage nur mit kleinerer Stimmenzahl angenommen
 wird.
 2
 Der Regierungsrat bestimmt den Zeitpunkt der Wirksamkeit dieses
-Gesetzes. 25)
+Gesetzes. 26)
 1
 
 § 21 in der Fassung von § 53 Ziff. 12 des Organisationsgesetzes vom 22. 4.
 1976.
 § 22 in der Fassung des Gesetzes vom 8. 1. 1981.
-23)
+24)
 § 23 enthält Änderungen des Schulgesetzes vom 4. 4. 1929, welche hier nicht
 abgedruckt werden.
-24)
-§ 24a eingefügt durch Gesetz vom 8. 1. 1981.
 25)
+§ 24a eingefügt durch Gesetz vom 8. 1. 1981.
+26)
 Vom Regierungsrat am 11. 12. 1967 in Kraft und auf den 1. 1. 1968 in Wirk samkeit erklärt.
-21)
-
 22)
+
+23)
 
 7
 
