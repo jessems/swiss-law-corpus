@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 164.110"
 title: "Reglement zur Lohnordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/22414/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/22416/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5111"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Lohnreglement
 BaB 164.110
 
 Reglement zur Lohnordnung
-Vom 16. Februar 1999 (Stand 1. Januar 2012)
+Vom 16. Februar 1999 (Stand 1. Januar 2013)
 Der Bürgerat der Stadt Basel
 erlässt in Ausführung von § 19 der Ordnung betreffend Entlöhnung
 der Mitarbeiterinnen und Mitarbeiter der Bürgergemeinde der Stadt
@@ -33,9 +33,9 @@ b)
 für Sozialpädagoginnen und Sozialpädagogen inAusbildung
 die vom Bürgerrat erlassenen speziellen Regelungen;
 c)
-für Mitarbeiterinnen und Mitarbeiter in einem Lehrverhältnis
-die eidgenössischen und kantonalen Gesetze über die Berufsbildung mit den dazugehörenden Verordnungen sowie die Bestimmungen des Schweizerischen Obligationenrechts über den
-Lehrvertrag (Art. 344 – 346a OR).
+für Mitarbeiterinnen und Mitarbeiter in einem Lehrverhältnis die eidgenössischen und kantonalen Gesetze über die Berufsbildung mit den dazugehörenden Verordnungen sowie
+die Bestimmungen des Schweizerischen Obligationenrechts
+über den Lehrvertrag (Art. 344 – 346a OR).
 1
 
 2. Zuweisung der Stellen (§ 3 LO)
@@ -103,38 +103,37 @@ betreffen, können innert 30 Tagen von der betreffenden Mitarbeiterin
 oder dem betreffenden Mitarbeiter oder von der oder dem Vorgesetzten mit Einsprache beim Bürgerrat angefochten werden. Dieser entscheidet nach Anhörung der sozialpartnerschaftlichen Begutachtungskommission.
 1
 
-§ 5. 8)
+§ 5.
+1
 
 Musterfunktion und Festlegung des Lohnbereichs
 
-Die Musterfunktion enthält folgende Elemente:
+Die Musterfunktion enthält folgende Elemente: 8)
 a)
 Aufgaben,
 b)
-organisatorische Eingliederung,
+Organisatorische Eingliederung,
 c)
 Kompetenzen,
 d)
-erforderliche Ausbildung und Erfahrung,
+Erforderliche Ausbildung und Erfahrung,
 e)
 Arbeitsbedingungen,
 f)
-Beispiele,
-g)
 Richtanfangslohn,
-h)
+g)
 Lohnbereich.
-2
-Jeder Musterfunktion ist ein Richtanfangslohn (RAL) zugeordnet.
-Als Richtanfangslohn gilt der Lohn, der als Anfangslohn bei Erfüllung aller beschriebenen Voraussetzungen angesetzt wird.
-1
+h) 9) …
 
 § 3 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 § 4 Abs. 2 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 § 4a (eingefügt durch BB vom 24. 8. 1999) in der Fassung des BB vom 4. 11.
 2008 (wirksam seit 1. 1. 2009).
 8)
-§ 5 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 5 Abs. 1 in der Fassung des BB vom 18. 12. 2012 (wirksam seit 1. 1. 2013).
+9)
+§ 5 Abs. 1 lit. h: Der durch BB vom 18.12.2012 (wirksam seit 1. 1. 2013) neu
+formulierte Abs. 1 enthält keine lit. h mehr.
 5)
 6)
 7)
@@ -145,9 +144,12 @@ Lohnreglement
 
 BaB 164.110
 
-Ist das Pflichtenheft stark von der Stelleninhaberin oder vom Stelleninhaber geprägt, so kann der Bürgerrat eine Zuweisung zu einem
-Lohnbereich ad personam vornehmen, ohne sich auf eine Musterfunktion abzustützen.
+Jeder Musterfunktion ist ein Richtanfangslohn (RAL) zugeordnet.
+Als Richtanfangslohn gilt der Lohn, der als Anfangslohn bei Erfüllung aller beschriebenen Voraussetzungen angesetzt wird. 10)
 3
+Ist das Pflichtenheft stark von der Stelleninhaberin oder vom Stelleninhaber geprägt, so kann der Bürgerrat eine Zuweisung zu einem
+Lohnbereich ad personam vornehmen, ohne sich auf eine Musterfunktion abzustützen. 11)
+2
 
 § 6.
 
@@ -157,7 +159,7 @@ Die Musterfunktionen mit dem betreffenden Lohnbereich werden
 im Einreihungsschema eingetragen.
 2
 Das Verzeichnis der Musterfunktionen und das Einreihungsschema
-bilden einen integrierenden Bestandteil dieses Reglements. 9)
+bilden einen integrierenden Bestandteil dieses Reglements. 12)
 1
 
 § 7.
@@ -169,7 +171,7 @@ Einreihung nicht berücksichtigt.
 1
 
 3. Festlegung des Anfangslohnes (§ 4 LO)
-§ 8. 10)
+§ 8. 13)
 
 Zuständigkeit
 
@@ -181,7 +183,7 @@ Die aktuellen Lohndaten sind den Zentralen Personaldiensten der
 Bürgergemeinde jeweils im 1. Quartal des Jahres zu melden.
 1
 
-§ 9. 11)
+§ 9. 14)
 
 Höhe
 
@@ -191,19 +193,19 @@ gilt mindestens der in der Musterfunktion beschriebene Richtanfangslohn.
 Ist für die betreffende Stelle eine spezielle Einarbeitungszeit notwendig oder liegen funktionsrelevante Defizite vor, so kann gemäss
 § 4 Abs. 2 der Lohnordnung während längstens einem Jahr ein unter
 dem Richtanfangslohn liegender Einstell-Lohn festgelegt werden.
-3
-Ist die erforderliche berufsrelevante Erfahrung anfangs nicht gegeben, so kann ebenfalls ein Einstell-Lohn nach § 4 Abs. 2 festgesetzt
-werden, so dass nach Erlangen der erforderlichen Erfahrung der
-Richtanfangslohn erreicht wird.
 1
 
+§ 5 Abs. 2 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 5 Abs. 3 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 § 6 Abs. 2: Das Verzeichnis der Musterfunktionen und das Einreihungsschema werden hier nicht abgedruckt; sie können beim Bürgerratsschreiber
 (Stadthaus) eingesehen werden (Fussnote ist Bestandteil dieses Erlasses).
-10)
+13)
 § 8 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-11)
+14)
 § 9 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-9)
+10)
+11)
+12)
 
 3
 
@@ -211,18 +213,22 @@ BaB 164.110
 
 Basel: Bürgergemeinde
 
+Ist die erforderliche berufsrelevante Erfahrung anfangs nicht gegeben, so kann ebenfalls ein Einstell-Lohn nach § 4 Abs. 2 festgesetzt
+werden, so dass nach Erlangen der erforderlichen Erfahrung der
+Richtanfangslohn erreicht wird.
+4
 Fehlende Ausbildungserfordernisse können mit zusätzlicher Berufserfahrung wettgemacht werden.
 5
 Der Bürgerrat kann die Einzelheiten zur einheitlichen Handhabung
 regeln.
-4
+3
 
 § 10.
 
 Anrechnung von zusätzlicher Erfahrung und Ausbildung
 
 Verfügt die Stellenbewerberin oder der Stellenbewerber über mehr
-stellenrelevante Erfahrung und/oder Ausbildung als in der Musterfunktion beschrieben ist, so wird ein über dem jeweiligen Richtanfangslohn liegender Anfangslohn festgelegt. 12)
+stellenrelevante Erfahrung und/oder Ausbildung als in der Musterfunktion beschrieben ist, so wird ein über dem jeweiligen Richtanfangslohn liegender Anfangslohn festgelegt. 15)
 2
 Den Erfahrungsjahren wird angemessen Rechnung getragen.
 3
@@ -230,7 +236,7 @@ Der Anfangslohn wird aufgrund des Vergleichs der Lohnentwicklung von Mitarbeiter
 Erfahrung festgelegt.
 1
 
-§ 11. 13)
+§ 11. 16)
 
 Lohnerhöhungen aufgrund von Beförderungen
 
@@ -245,13 +251,26 @@ Lohnbestimmung bei Funktionswechsel
 Übernimmt eine Mitarbeiterin oder ein Mitarbeiter eine neue Funktion, so wird der neue Lohn wie bei einer Neuanstellung gemäss § 8 ff.
 festgelegt.
 2
-Bei einem Funktionswechsel besteht kein Anspruch auf Besitzstand. 14)
+Bei einem Funktionswechsel besteht kein Anspruch auf Besitzstand. 17)
 1
+
+§ 10 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 11 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+17)
+§ 12 Abs. 2 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+15)
+16)
+
+4
+
+Lohnreglement
+
+BaB 164.110
 
 4. Lohnanpassungen (§ 6 LO)
 4. 1. Generelle und individuelle Lohnanpassungen (§ 6 Abs. 1 und
 2 LO)
-§ 13. 15)
+§ 13. 18)
 
 Zuständigkeit
 
@@ -260,22 +279,7 @@ Richtlinien umgesetzt und erstmals jeweils per Januar des Folgejahres
 wirksam.
 1
 
-§ 10 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 11 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 12 Abs. 2 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-15)
-§ 13 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-12)
-13)
-14)
-
-4
-
-Lohnreglement
-
 § 14.
-
-BaB 164.110
 
 Geltungsbereich
 
@@ -297,7 +301,7 @@ im Folgejahr massgebenden Beurteilungsgespräche sind jeweils bis
 diese in der Regel vor-, ausnahmsweise nachzuholen.
 1
 
-§ 16. 16)
+§ 16. 19)
 
 Mitteilung
 
@@ -305,23 +309,11 @@ Der Umfang der Lohnanpassung wird den Mitarbeiterinnen und
 Mitarbeitern spätestens mit der Auszahlung des Januargehaltes (Gehaltsabrechnung) mitgeteilt.
 1
 
-4. 2. Verzicht auf die Zusprechung individueller Lohnanpassung
-(§ 6 Abs. 3 LO) 17)
-§ 17. 18)
-
-Besondere Fälle
-
-Ein besonderer Einzelfall liegt insbesondere dann vor, wenn der
-Mitarbeiterin oder dem Mitarbeiter anlässlich des Beurteilungsgesprächs ungenügende Leistungen attestiert werden.
-1
-
-§ 16 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-Haupttitel vor § 17 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
-2009).
 18)
-§ 17 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-16)
-17)
+19)
+
+§ 13 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 16 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 
 5
 
@@ -329,22 +321,33 @@ BaB 164.110
 
 Basel: Bürgergemeinde
 
-§ 18. 19)
+4. 2. Verzicht auf die Zusprechung individueller Lohnanpassung
+(§ 6 Abs. 3 LO) 20)
+§ 17. 21)
+
+Besondere Fälle
+
+Ein besonderer Einzelfall liegt insbesondere dann vor, wenn der
+Mitarbeiterin oder dem Mitarbeiter anlässlich des Beurteilungsgesprächs ungenügende Leistungen attestiert werden.
+1
+
+§ 18. 22)
 
 Zuständigkeit
 
-§ 19. 20)
+§ 19. 23)
 
 Rechtsmittel
 
 5. Einmalige Anerkennungsprämien (§ 7 LO)
-§ 20. 21)
+§ 20. 24)
 
 Anwendungsbereich
 
 Es können Prämien entrichtet werden für Leistungen, die
 a)
-in Art, Umfang oder Qualität weit über den Rahmen des konkreten Pflichtenheftes hinausgehen und
+in Art, Umfang oder Qualität weit über den Rahmen des
+konkreten Pflichtenheftes hinausgehen und
 b)
 einmalig oder vorübergehender Natur sind und
 c)
@@ -369,59 +372,63 @@ worden ist.
 1
 
 § 21.
+1
 
 Arten
 
-Es gibt zwei Arten von Prämien: 22)
+Es gibt zwei Arten von Prämien: 25)
 a)
 die Spontanprämie im Wert bis maximal CHF 1000,
-b)
-die Anerkennungsprämie im Wert von über CHF 1000.
-2
-Bei der Bestimmung der Höhe der Prämie ist unter anderem ein allfälliger finanzieller bzw. ideeller Wert der Leistung für die Bürgergemeinde zu berücksichtigen.
-3
-Die Prämie ist nicht Bestandteil des versicherten Lohnes.
-1
 
-§ 22. 23)
-
-Form der Ausrichtung
-
-Die Prämien werden in Form von Geld, bezahltem Urlaub, befristeter bezahlter Freizeit, Weiterbildung oder – insbesondere die Spontanprämien – in anderer Form ausgerichtet.
-1
-
-§ 18 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 19 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 20 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+Haupttitel vor § 17 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
+2009).
+§ 17 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 22)
-§ 21 Abs. 1 in der Fassung des BB vom 7. 5. 2002 (wirksam seit 1. 7. 2002).
+§ 18 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 23)
-§ 22: Durch BB vom 7. 5. 2002 (wirksam seit 1. 7. 2002) wurde der bisherige
-§ 23 samt Titel zu § 22.
-19)
+§ 19 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+24)
+§ 20 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+25)
+§ 21 Abs. 1 in der Fassung des BB vom 7. 5. 2002 (wirksam seit 1. 7. 2002).
 20)
+
 21)
 
 6
 
 Lohnreglement
 
-§ 23.
-
 BaB 164.110
 
-Verfahren für die Ausrichtung von Spontanprämien 24)
+b)
+die Anerkennungsprämie im Wert von über CHF 1000.
+Bei der Bestimmung der Höhe der Prämie ist unter anderem ein allfälliger finanzieller bzw. ideeller Wert der Leistung für die Bürgergemeinde zu berücksichtigen.
+3
+Die Prämie ist nicht Bestandteil des versicherten Lohnes.
+2
+
+§ 22. 26)
+
+Form der Ausrichtung
+
+Die Prämien werden in Form von Geld, bezahltem Urlaub, befristeter bezahlter Freizeit, Weiterbildung oder – insbesondere die Spontanprämien – in anderer Form ausgerichtet.
+1
+
+§ 23.
+
+Verfahren für die Ausrichtung von Spontanprämien 27)
 
 Die Spontanprämie wird unter Orientierung der Personalstelle möglichst rasch nach der Erbringung der hervorragenden Leistung im
-Rahmen der Ausgabenkompetenz der oder des zuständigen Vorgesetzen zuerkannt. 25)
+Rahmen der Ausgabenkompetenz der oder des zuständigen Vorgesetzen zuerkannt. 28)
 2
 Die ausgerichteten Spontanprämien sind von der Personalstelle der
 Institution den Zentralen Personaldiensten halbjährlich im Januar
 und Juli, jeweils für die vorangegangenen 6 Monate, zu melden. Diese
-Meldepflicht besteht für jede ausgerichtete Spontanprämie ungeachtet der Ausrichtungsform. 26)
+Meldepflicht besteht für jede ausgerichtete Spontanprämie ungeachtet der Ausrichtungsform. 29)
 1
 
-§ 23a. 27)
+§ 23a. 30)
 
 Verfahren für die Ausrichtung von Anerkennungsprämien
 
@@ -441,7 +448,26 @@ Für die Ansätze der Zulagen, Vergütungen und Einkommenslimiten
 ist der Anhang zu diesem Reglement massgebend.
 1
 
+§ 22: Durch BB vom 7. 5. 2002 (wirksam seit 1. 7. 2002) wurde der bisherige
+§ 23 samt Titel zu § 22.
+§ 23 Titel in der Fassung des BB vom 7. 5. 2002 (wirksam seit 1. 7. 2002).
+28)
+§ 23 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+29)
+§ 23 Abs. 2 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+30)
+§ 23a (eingefügt durch BB vom 7. 5. 2002) in der Fassung des BB vom 4. 11.
+2008 (wirksam seit 1. 1. 2009).
+26)
+
+27)
+
+7
+
+BaB 164.110
 § 25.
+
+Basel: Bürgergemeinde
 
 Anpassung der Ansätze
 
@@ -453,24 +479,8 @@ anderen Körperschaften, Institutionen und Unternehmungen, die mit
 der Bürgergemeinde oder Teilen davon in einem Konkurrenzverhältnis stehen.
 1
 
-§ 23 Titel in der Fassung des BB vom 7. 5. 2002 (wirksam seit 1. 7. 2002).
-§ 23 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 23 Abs. 2 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-27)
-§ 23a (eingefügt durch BB vom 7. 5. 2002) in der Fassung des BB vom 4. 11.
-2008 (wirksam seit 1. 1. 2009).
-24)
-25)
-26)
-
-7
-
-BaB 164.110
-
-Basel: Bürgergemeinde
-
-7. Familienzulagen (§ 8 LO) 28)
-§ 26 29)
+7. Familienzulagen (§ 8 LO) 31)
+§ 26 32)
 
 Anwendbare Bestimmungen
 
@@ -478,7 +488,7 @@ Der Anspruch auf Familienzulagen richtet sich nach den Bestimmungen des Gesetzes
 Vollzugsverordnung.
 1
 
-§ 27. 30)
+§ 27. 33)
 
 Teilzeitbeschäftigte
 
@@ -489,7 +499,7 @@ Bei alleinerziehenden Teilzeitbeschäftigten beträgt die für die Ausrichtung e
 1
 
 8. Unterhaltszulagen (§ 9 LO)
-§ 28. 31)
+§ 28. 34)
 
 Anspruch
 
@@ -507,7 +517,24 @@ Im Übrigen gilt namentlich für die Berechtigung bei Anspruchskonkurrenz, die M
 die Rückforderung von Unterhaltszulagen die auf die Familienzulagen anwendbare Gesetzgebung sinngemäss.
 1
 
-§ 29. 32)
+Hauptitel vor § 26 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
+2009).
+§ 26 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+33)
+§ 27 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+34)
+§ 28 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+31)
+
+32)
+
+8
+
+Lohnreglement
+
+§ 29. 35)
+
+BaB 164.110
 
 Höhe
 
@@ -520,30 +547,10 @@ Familienzulagen und erreicht sein Maximum bei vier Familienzulagen.
 Anrechnung
 
 Anderweitig für den gleichen Sachverhalt ausgerichtete, der Unterhaltszulage entsprechende Zulagen werden angerechnet.
-1
-
-Hauptitel vor § 26 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
-2009).
-§ 26 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-30)
-§ 27 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-31)
-§ 28 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-32)
-§ 29 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-28)
-
-29)
-
-8
-
-Lohnreglement
-
-BaB 164.110
-
+2
 Übertrifft der Arbeitsverdienst oder der Einkommensersatz eines
 Kindes die geltende Limite, so entfällt der Anspruch auf eine Unterhaltszulage,soweit er dieses Kind betrifft.
-2
+1
 
 § 31.
 
@@ -557,7 +564,7 @@ sich nach § 27.
 
 Unterstützungsbedürftige im gleichen Haushalt
 
-Bei Vorliegen einer Unterstützungspflicht nach Art. 328 ZGB gegenüber einer im gleichen Haushalt lebenden Person besteht ein Anspruch auf Unterhaltszulage gemäss dem Ansatz bei zwei Familienzulagen. 33)
+Bei Vorliegen einer Unterstützungspflicht nach Art. 328 ZGB gegenüber einer im gleichen Haushalt lebenden Person besteht ein Anspruch auf Unterhaltszulage gemäss dem Ansatz bei zwei Familienzulagen. 36)
 2
 Im Übrigen richtet sich der Anspruch auf Unterhaltszulage namentlich bezüglich Anrechnung und Teilzeitbeschäftigung sinngemäss
 nach den obigen Bestimmungen.
@@ -565,7 +572,7 @@ nach den obigen Bestimmungen.
 
 9. Besondere Einteilung der Arbeitszeit (§ 10 LO)
 9. 1. Geldzulagen
-§ 33. 34)
+§ 33. 37)
 
 Abweichende Arbeitszeit
 
@@ -576,29 +583,14 @@ Für Arbeitsleistungen an einem öffentlichen Ruhetag wird eine
 Sonn- oder Feiertagsarbeitszulage gewährt. Die Sonn- und Feiertagsarbeitszeit soll max. 12 Std. betragen.
 1
 
-§ 34. 35)
+35)
+36)
+37)
 
-Sonn- und Feiertagsdienstzulage
-
-§ 35. 36)
-
-Pikettdienst
-
-Pikettdienst leistet, wer sich auf besondere Anordnung ausserhalb
-der normalen Arbeitszeit ausserhalb des Betriebes für allfällige dringende Arbeitsleistungen bereitzuhalten hat. Dieser wird mit einer
-Pauschalen entschädigt, gilt jedoch nicht als Arbeitszeit.
-1
-
+§ 29 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 § 32 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 § 33 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009). Titel in
 der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
-35)
-§ 34 aufgehoben durch BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
-36)
-§ 35 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009). Titel in
-der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
-33)
-34)
 
 9
 
@@ -606,14 +598,26 @@ BaB 164.110
 
 Basel: Bürgergemeinde
 
+§ 34. 38)
+
+Sonn- und Feiertagsdienstzulage
+
+§ 35. 39)
+
+Pikettdienst
+
+Pikettdienst leistet, wer sich auf besondere Anordnung ausserhalb
+der normalen Arbeitszeit ausserhalb des Betriebes für allfällige dringende Arbeitsleistungen bereitzuhalten hat. Dieser wird mit einer
+Pauschalen entschädigt, gilt jedoch nicht als Arbeitszeit.
+2
 Während des Pikettdienstes tatsächlich erbrachte Arbeitsleistungen
 gelten als Arbeitszeit und sind in Form entsprechender Freizeit zu
 kompensieren. Sie gelten nicht als Mehrarbeit. Darüber hinaus wird
 eine Zulage nach § 33 gewährt, wenn der Arbeitseinsatz zwischen
 20.00 und 06.00 Uhr oder an Sonn- bzw. Feiertagen erfolgt.
-2
+1
 
-§ 36. 37)
+§ 36. 40)
 
 Präsenzdienst
 
@@ -625,16 +629,17 @@ Präsenzdienst gilt nicht als Arbeitszeit. Die Pflicht zur Leistung von
 Präsenzdienst ergibt sich aus dem Pflichtenheft.
 3
 Während des Präsenzdienstes tatsächlich erbrachte Arbeitsleistungen sind in Form entsprechender Freizeit zu kompensieren und gelten
-nicht als Überzeit. Darüber hinaus wird eine Zulage nach § 33 gewährt ,wenn der Arbeitseinsatz zwischen 20.00 und 06.00 Uhr oder an
-Sonn- bzw. Feiertagen erfolgt.
+nicht als Überzeit. Darüber hinaus wird eine Zulage nach § 33
+gewährt ,wenn der Arbeitseinsatz zwischen 20.00 und 06.00 Uhr oder
+an Sonn- bzw. Feiertagen erfolgt.
 1
 
-§ 37. 38)
+§ 37. 41)
 
 Umwandlung von Geldzulagen in Zeitzulagen
 
 9. 2. Zeitzulagen
-§ 38. 39)
+§ 38. 42)
 
 Nachtbonus
 
@@ -647,6 +652,26 @@ betrieblichen Gründen nicht innerhalb dieses Zeitraumes möglich ist,
 sind Barauszahlungen ausnahmsweise möglich.
 1
 
+§ 34 aufgehoben durch BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
+§ 35 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009). Titel in
+der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
+40)
+§ 36 samt Titel in der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1.
+2002).
+41)
+§ 37 aufgehoben durch BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
+42)
+§ 38 samt Titel in der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1.
+2002).
+38)
+39)
+
+10
+
+Lohnreglement
+
+BaB 164.110
+
 9. 3. Gemeinsame Bestimmungen
 § 39.
 
@@ -656,23 +681,7 @@ Es sind alle erforderlichen Massnahmen zu treffen, damit die aus
 dienstlichen Gründen auszurichtenden Zulagen möglichst klein gehalten werden können.
 1
 
-§ 36 samt Titel in der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1.
-2002).
-§ 37 aufgehoben durch BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
-39)
-§ 38 samt Titel in der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1.
-2002).
-37)
-
-38)
-
-10
-
-Lohnreglement
-
-§ 40. 40)
-
-BaB 164.110
+§ 40. 43)
 
 Anspruchsberechtigung
 
@@ -681,7 +690,7 @@ Aufgabenbereich keinen Anspruch auf Zulagen aufgrund besonderer
 Einteilung der Arbeitszeit.
 1
 
-§ 41. 41)
+§ 41. 44)
 
 Umfang des Anspruchs
 
@@ -706,103 +715,87 @@ Es besteht kein Anspruch auf eine Mindestzulage.
 
 § 42.
 
-Verhältnis der Zulagen untereinander 42)
+Verhältnis der Zulagen untereinander 45)
 
-Wo gleichzeitig ein Anspruch auf Nachtarbeitszulage und ein Anspruch auf Sonn- oder Feiertagsarbeitszulage besteht, werden die Ansätze für die Nachtarbeitszulage um die Hälfte reduziert. 43)
+Wo gleichzeitig ein Anspruch auf Nachtarbeitszulage und ein Anspruch auf Sonn- oder Feiertagsarbeitszulage besteht, werden die Ansätze für die Nachtarbeitszulage um die Hälfte reduziert. 46)
 2
 Ansprüche auf Zeitzulagen werden zusätzlich zu den Ansprüchen
-auf Geldzulagen gewährt. 44)
+auf Geldzulagen gewährt. 47)
 3
-Ein Anspruch auf Überzeitzulage schliesst einen Anspruch auf Zulagen aufgrund besonderer Einteilung der Arbeitszeit aus. 45)
+Ein Anspruch auf Überzeitzulage schliesst einen Anspruch auf Zulagen aufgrund besonderer Einteilung der Arbeitszeit aus. 48)
 1
-
-§ 43. 46)
-
-Versicherung
 
 § 40 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 § 41 in der Fassung des BB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
 § 42 Titel in der Fassung des BB vom 13. 11.2001 (wirksam seit 1. 1. 2002).
-43)
-§ 42 Abs. 1 in der Fassung des BB vom 13. 11.2001 (wirksam seit 1. 1. 2002).
-44)
-§ 42 Abs. 2 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-45)
-§ 42 Abs. 3 in der Fassung des BB vom 13. 11.2001 (wirksam seit 1. 1. 2002).
 46)
-§ 43 aufgehoben durch BB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-40)
-41)
-42)
+§ 42 Abs. 1 in der Fassung des BB vom 13. 11.2001 (wirksam seit 1. 1. 2002).
+47)
+§ 42 Abs. 2 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+48)
+§ 42 Abs. 3 in der Fassung des BB vom 13. 11.2001 (wirksam seit 1. 1. 2002).
+43)
+44)
+45)
 
 11
 
 BaB 164.110
+§ 43. 49)
 
 Basel: Bürgergemeinde
 
-10. Zulagen für Überzeitarbeit und Stellvertretung (§ 11 LO) 47)
+Versicherung
+
+10. Zulagen für Überzeitarbeit und Stellvertretung (§ 11 LO) 50)
 § 44.
 
-Stellvertretungen 48)
+Stellvertretungen 51)
 
 Die Übernahme einer Stellvertretung begründet eine Zulage, sofern
 die zu übernehmende Funktion eine solche durch ihre Qualität und
-ihren Umfang rechtfertigt. 49)
+ihren Umfang rechtfertigt. 52)
 2
 Die Zulage entspricht der Lohndifferenz von der Einreihung in der
-Grundfunktion zur Vorgesetztenfunktion und berücksichtigt die zeitliche Inanspruchnahme. 50)
+Grundfunktion zur Vorgesetztenfunktion und berücksichtigt die zeitliche Inanspruchnahme. 53)
 3
-Die Zulage entfällt, sobald die Stellvertretung nicht mehr wahrgenommen wird. 51)
+Die Zulage entfällt, sobald die Stellvertretung nicht mehr wahrgenommen wird. 54)
 1
 
 § 45.
 
-Versicherung der Stellvertretungszulage 52)
+Versicherung der Stellvertretungszulage 55)
 
 Die Zulage wird unter Vorbehalt abweichender Vorschriften der im
-betreffenden Fall anwendbaren Pensionskassenregelung vollversichert, sofern die Stellvertretung für eine unbekannte Zeit oder mindestens während vier Wochen fortdauern wird; ansonsten wird sie unversichert ausgerichtet. 53)
+betreffenden Fall anwendbaren Pensionskassenregelung vollversichert, sofern die Stellvertretung für eine unbekannte Zeit oder mindestens während vier Wochen fortdauern wird; ansonsten wird sie unversichert ausgerichtet. 56)
 1
 
-§ 46. 54)
+§ 46. 57)
 
 Ausrichtung der Stellvertretungszulage
 
 Stellvertretungszulagen werden jeweils mit der monatlichen Lohnzahlung, maximal 12 mal pro Jahr, ausgerichtet. Es besteht kein Anspruch auf 13. Monatslohn auf die Stellvertretungszulage.
 1
 
-11. Vergütung von Spesen (§ 13a LO) 55)
-11. 1. Auslagenvergütungen
-§ 47. 56)
-
-Grundsatz
-
-Die Auslagenvergütungen gliedern sich in Reise- und Transport- sowie in Verpflegungs- und Übernachtungsspesen.
-1
-
+§ 43 aufgehoben durch BB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
 Haupttitel vor § 44 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
 2009).
-§ 44 Titel in der Fassung des bb vom 4. 1. 2000 (wirksam seit 27. 1. 2000).
-49)
-§ 44 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-50)
-§ 44 Abs. 2 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 51)
-§ 44 Abs. 3 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 44 Titel in der Fassung des bb vom 4. 1. 2000 (wirksam seit 27. 1. 2000).
 52)
-§ 45 Titel in der Fassung des bb vom 4. 1. 2000 (wirksam seit 27. 1. 2000).
+§ 44 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 53)
-§ 45 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 44 Abs. 2 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 54)
-§ 46 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 44 Abs. 3 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 55)
-Haupttitel vor § 47 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
-2009).
+§ 45 Titel in der Fassung des bb vom 4. 1. 2000 (wirksam seit 27. 1. 2000).
 56)
-§ 47 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-47)
-
-48)
+§ 45 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+57)
+§ 46 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+49)
+50)
 
 12
 
@@ -810,16 +803,24 @@ Lohnreglement
 
 BaB 164.110
 
+11. Vergütung von Spesen (§ 13a LO) 58)
+11. 1. Auslagenvergütungen
+§ 47. 59)
+
+Grundsatz
+
+Die Auslagenvergütungen gliedern sich in Reise- und Transport- sowie in Verpflegungs- und Übernachtungsspesen.
+2
 Die Institutionsleitungen können in Absprache mit dem jeweiligen
 Leitungsausschuss entsprechende Regelungen über die Handhabung
 der Spesenvergütung erlassen. Diese sind über die Zentralen Personaldienste dem Bürgerrat zur Kenntnis zu bringen.
-2
+1
 
-§ 48. 57)
+§ 48. 60)
 
 Zuständigkeit
 
-§ 49. 58)
+§ 49. 61)
 
 Reise- und Transportspesen
 
@@ -829,56 +830,34 @@ Verkehrsmittel zu benutzen. Die Kosten für die Benutzung öffentlicher Verkehrs
 
 § 50.
 
-Geschäftsfahrten mit Privatfahrzeugen 59)
+Geschäftsfahrten mit Privatfahrzeugen 62)
 
 Wo die Benutzung der öffentlichen Verkehrsmittel nicht möglich
 oder nicht wirtschaftlich ist und zudem keine Geschäftsfahrzeuge zur
-Verfügung stehen, können Geschäftsfahrten mit Privatfahrzeugen bewilligt werden. 60)
+Verfügung stehen, können Geschäftsfahrten mit Privatfahrzeugen bewilligt werden. 63)
 2
 Das Betriebsrisiko des Privatfahrzeuges trägt, soweit nichts anderes
-vereinbart wird, vollumfänglich der Halter oder die Halterin. 61)
+vereinbart wird, vollumfänglich der Halter oder die Halterin. 64)
 3
-Für die Benutzung des Privatfahrzeugs wir eine Kilometerentschädigung gemäss Anhang ausgerichtet. 62)
+Für die Benutzung des Privatfahrzeugs wir eine Kilometerentschädigung gemäss Anhang ausgerichtet. 65)
 1
 
-§ 51. 63)
-
-Bahnspesen
-
-§ 52.
-
-Verpflegungs- und Übernachtungsspesen 64)
-
-Für die Verpflegung auf Geschäftsreisen oder für bewilligte auswärtige Kurse werden Spesen für Morgen-, Mittag- und Nachtessen ausgerichtet. 65)
-2
-Notwendige, bewilligte auswärtige Übernachtungen werden vergütet. 66)
-3
-Reichen die gemäss Anhang vergüteten Ansätze nachgewiesenermassen aus betrieblichen Gründen zur Deckung der tatsächlichen
-Auslagen nicht aus, so werden gegen Vorweisung der entsprechenden
-Quittungen bzw. Belege die effektiven Auslagen ersetzt. 67)
-1
-
-§ 48 aufgehoben durch BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
-§ 49 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+Haupttitel vor § 47 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
+2009).
 59)
-§ 50 Titel in der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
+§ 47 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 60)
-§ 50 Abs. 1 in der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
+§ 48 aufgehoben durch BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
 61)
-§ 50 Abs. 2 in der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
+§ 49 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 62)
-§ 50 Abs. 3 beigefügt durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 50 Titel in der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
 63)
-§ 51 aufgehoben durch BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
+§ 50 Abs. 1 in der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
 64)
-§ 52 Titel in der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
+§ 50 Abs. 2 in der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
 65)
-§ 52 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-66)
-§ 52 Abs. 2 in der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
-67)
-§ 52 Abs. 3 in der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
-57)
+§ 50 Abs. 3 beigefügt durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 58)
 
 13
@@ -887,9 +866,25 @@ BaB 164.110
 
 Basel: Bürgergemeinde
 
-Muss aufgrund der grossen Entfernung des Arbeitsplatzes vom üblichen Arbeitsort auswärts verpflegt werden, wird eine Entschädigung
-ausgerichtet. 68)
+§ 51. 66)
+
+Bahnspesen
+
+§ 52.
+
+Verpflegungs- und Übernachtungsspesen 67)
+
+Für die Verpflegung auf Geschäftsreisen oder für bewilligte auswärtige Kurse werden Spesen für Morgen-, Mittag- und Nachtessen ausgerichtet. 68)
+2
+Notwendige, bewilligte auswärtige Übernachtungen werden vergütet. 69)
+3
+Reichen die gemäss Anhang vergüteten Ansätze nachgewiesenermassen aus betrieblichen Gründen zur Deckung der tatsächlichen
+Auslagen nicht aus, so werden gegen Vorweisung der entsprechenden
+Quittungen bzw. Belege die effektiven Auslagen ersetzt. 70)
 4
+Muss aufgrund der grossen Entfernung des Arbeitsplatzes vom üblichen Arbeitsort auswärts verpflegt werden, wird eine Entschädigung
+ausgerichtet. 71)
+1
 
 11. 2. Beiträge des Personals für die Verpflegung in den Betrieben
 der Bürgergemeinde
@@ -901,7 +896,7 @@ Auf betriebsinterne Verpflegung oder auf entsprechende finanzielle
 Abgeltung besteht kein Anspruch.
 1
 
-§ 54. 69)
+§ 54. 72)
 
 Festlegung der Beiträge
 
@@ -911,19 +906,45 @@ Für Mitarbeiter und Mitarbeiterinnen, welche im Rahmen eines
 Lehr- oder Ausbildungsverhältnisses angestellt sind, kann eine Reduktiongewährt werden.
 1
 
-§ 55. 70)
+§ 55. 73)
 
 Anpassung der Beiträge
 
-§ 56. 71)
+§ 56. 74)
 
 Verpflegung im Betrieb
 
 Ist die Verpflegung im Betrieb fester Bestandteil des Arbeitspensums, so wird ein Pauschalbetrag vom Lohn abgezogen.
 1
 
-12. Dienstjubiläen (§ 15 LO) 72)
-§ 57. 73)
+§ 51 aufgehoben durch BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
+§ 52 Titel in der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
+68)
+§ 52 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+69)
+§ 52 Abs. 2 in der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
+70)
+§ 52 Abs. 3 in der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
+71)
+§ 52 Abs. 4 in der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
+72)
+§ 54 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+73)
+§ 55 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+74)
+§ 56 samt Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
+2009).
+66)
+67)
+
+14
+
+Lohnreglement
+
+BaB 164.110
+
+12. Dienstjubiläen (§ 15 LO) 75)
+§ 57. 76)
 
 Anspruchsvoraussetzungen
 
@@ -933,38 +954,18 @@ ausgerichtet.
 2
 Vor Vollendung der erforderlichen Anzahl Dienstjahre besteht kein
 Anspruch. Wo die Nichtausrichtung des Jubiläumsgeschenks jedoch
-in hohem Masse unbillig wäre, kann ein reduzierter Anspruch gewährt werden.
+in hohem Masse unbillig wäre, kann ein reduzierter Anspruch
+gewährt werden.
 1
 
-§ 52 Abs. 4 in der Fassung des BB vom 13. 11. 2001 (wirksam seit 1. 1. 2002).
-§ 54 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 55 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-71)
-§ 56 samt Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
-2009).
-72)
-Haupttitel vor § 57 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
-2009).
-73)
-§ 57 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-68)
-69)
-70)
-
-14
-
-Lohnreglement
-
 § 58.
-
-BaB 164.110
 
 Höhe
 
 Die Höhe des jeweiligen Dienstjubiläumsgeschenks beträgt, ungeachtet der Funktion und des Lohnes eines Mitarbeiters bzw. einer
 Mitarbeiterin, einheitlich CHF 3'000. Dieser Betrag ist nicht in Ferien
 umwandelbar und wird bei Teilzeitarbeit dem vertraglich festgelegten
-Pensum angepasst. 74)
+Pensum angepasst. 77)
 2
 Es werden daneben keine zusätzlichen Vergünstigungen gewährt.
 1
@@ -978,15 +979,32 @@ Bei Unterbruch des Arbeitsverhältnisses wird die Dauer der Arbeitsverhältnisse
 
 § 60.
 
-Umrechnung 13. Monatslohn in Ferien (§ 16 LO) 75)
+Umrechnung 13. Monatslohn in Ferien (§ 16 LO) 78)
 
 Ein Tag Urlaub entspricht bei einer vollen Anstellung einem Zwanzigstel des Monatslohnes.
 2
 Die befristete Arbeitszeitverkürzung wird in Arbeitstage umgerechnet.
 1
 
+Haupttitel vor § 57 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
+2009).
+§ 57 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+77)
+§ 58 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+78)
+§ 60 Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+75)
+
+76)
+
+15
+
+BaB 164.110
+
+Basel: Bürgergemeinde
+
 13. Besitzstand (§ 21 Abs. 2 LO)
-§ 61. 76)
+§ 61. 79)
 
 Stichtag
 
@@ -1011,21 +1029,6 @@ Basel («Lohnordnung») vom 12. November 1996: Kinder- und Unterhaltszulagen;
 – Ausführungsbestimmungen zur Ordnung betreffend Entlöhnung
 der Mitarbeiterinnen und Mitarbeiter der Bürgergemeinde der Stadt
 Basel («Lohnordnung») vom 12. November 1996: Allgemeine Bestimmungenfür Zulagen und Vergütungen;
-1
-
-§ 58 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 60 Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-76)
-§ 61 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-74)
-75)
-
-15
-
-BaB 164.110
-
-Basel: Bürgergemeinde
-
 – Ausführungsbestimmungen zur Ordnung betreffend Entlöhnung
 der Mitarbeiterinnen und Mitarbeiter der Bürgergemeinde der Stadt
 Basel («Lohnordnung») vom 2. Dezember 1996: Zulagen bei stark
@@ -1048,6 +1051,11 @@ Basel («Lohnordnung») vom 25. August 1998: Auslagenersatz;
 der Mitarbeiterinnen und Mitarbeiter der Bürgergemeinde der Stadt
 Basel («Lohnordnung») vom 15. Dezember 1998: Lohnanpassungen
 (§ 6 LO).
+1
+
+79)
+
+§ 61 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 
 16
 
