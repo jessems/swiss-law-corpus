@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.111"
 title: "Verordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/12/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/13/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Bundesgesetz über die Bekämpfung übertragbarer
 Krankheiten des Menschen
-Vom 2. Juni 1980 (Stand 1. März 2010)
+Vom 2. Juni 1980 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 38 Abs. 2 des Bundesgesetzes über die Bekämpfung übertragbarer
@@ -194,10 +194,11 @@ SR 818.61
 320.111
 2
 
-Die in Art. 16 Abs. 3 der Bundesverordnung 1) bezeichnete Amtsstelle ist das Bezirksamt.
-3
+…*
 Der Transport einer ansteckungsgefährlichen Leiche sowie die Exhumation einer
 ansteckungsgefährlichen Leiche zum Zwecke des Transportes bedürfen der Bewilligung des Kantonsarztes.
+
+3
 
 9. Schlussbestimmungen
 § 22 * Bundesbeiträge
@@ -212,13 +213,11 @@ des Bundesrates über den Vollzug des eidgenössischen Epidemiengesetzes.
 § 24 * Strafbestimmung
 1
 Widerhandlungen gegen diese Verordnung werden nach den Bestimmungen des
-Art. 35 des Eidgenössischen Epidemiengesetzes vom 18. Dezember 1970 2) mit
+Art. 35 des Eidgenössischen Epidemiengesetzes vom 18. Dezember 1970 1) mit
 Busse bestraft.
 
 1)
-2)
 
-SR 818.61
 SR 818.101
 
 5
@@ -271,6 +270,7 @@ Beschluss
 11.11.2009
 11.11.2009
 13.01.2010
+14.11.2012
 
 Inkrafttreten
 01.09.2005
@@ -290,6 +290,7 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.03.2010
+01.01.2013
 
 Element
 §3
@@ -309,6 +310,7 @@ Ingress
 § 19 Abs. 1
 § 21 Abs. 1
 § 17 Abs. 1
+§ 21 Abs. 2
 
 Änderung
 totalrevidiert
@@ -328,6 +330,7 @@ aufgehoben
 geändert
 geändert
 geändert
+aufgehoben
 
 AGS Fundstelle
 AGS 2005 S. 387
@@ -347,6 +350,7 @@ AGS 2009 S. 414
 AGS 2009 S. 414
 AGS 2009 S. 414
 AGS 2010 S. 31
+AGS 2012/7-33
 
 7
 
@@ -368,6 +372,7 @@ Ingress
 § 18
 § 19 Abs. 1
 § 21 Abs. 1
+§ 21 Abs. 2
 § 22
 § 23
 § 24
@@ -389,6 +394,7 @@ Beschluss
 11.11.2009
 11.11.2009
 11.11.2009
+14.11.2012
 10.08.2005
 10.08.2005
 22.11.2006
@@ -408,6 +414,7 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
+01.01.2013
 01.09.2005
 01.09.2005
 01.01.2007
@@ -427,6 +434,7 @@ geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -446,6 +454,7 @@ AGS 2010 S. 31
 AGS 2009 S. 414
 AGS 2009 S. 414
 AGS 2009 S. 414
+AGS 2012/7-33
 AGS 2005 S. 388
 AGS 2005 S. 388
 AGS 2006 S. 353
