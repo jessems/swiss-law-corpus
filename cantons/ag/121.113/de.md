@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "121.113"
 title: "Verordnung über die Gebühren im Bürgerrechtswesen"
 lang: "de"
-version: "2007-11-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.113/versions/513/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.113/versions/1619/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1305"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Gebühren im Bürgerrechtswesen
 
 (KBüGGV)
 
-Vom 12.09.2007 (Stand 01.11.2007)
+Vom 12.09.2007 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>1</sup> Wer ein Gesuch einreicht, wird gebührenpflichtig.
 
-<sup>2</sup> Für unmündige Personen haften die Personen, welche sie gesetzlich vertreten, solidarisch mit.
+<sup>2</sup> Für minderjährige Personen haften die Personen, die sie gesetzlich vertreten, solidarisch mit. \*
 
 ###### § 3 Gebührenzuschlag
 
@@ -68,7 +68,7 @@ beschliesst:
 - b) Erteilung des Gemeindebürgerrechts
 - c) Entlassung aus dem Bürgerrecht
 
-<sup>2</sup> Die in Absatz 1 vorgesehenen Gebühren betragen die Hälfte für unmündige Kinder, die in das Gesuch der Eltern einbezogen werden.
+<sup>2</sup> Für minderjährige Kinder, die in das Gesuch der Eltern einbezogen werden, betragen die Gebühren die Hälfte der in Absatz 1 vorgesehenen Ansätze. \*
 
 <sup>3</sup> Die Gemeinden können auf die Erhebung einer Gebühr gemäss Absatz 1 lit. b ganz oder teilweise verzichten.
 
@@ -80,7 +80,7 @@ beschliesst:
 - b) Entlassung aus dem Schweizer Bürgerrecht
 - c) Feststellung des Bürgerrechts
 
-<sup>2</sup> Die in Absatz 1 vorgesehenen Gebühren betragen die Hälfte für unmündige Kinder, die in das Gesuch der Eltern einbezogen werden.
+<sup>2</sup> Für minderjährige Kinder, die in das Gesuch der Eltern einbezogen werden, betragen die Gebühren die Hälfte der in Absatz 1 vorgesehenen Ansätze. \*
 
 # 3. Schlussbestimmungen
 
@@ -113,12 +113,18 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 12.09.2007 | 01.11.2007 | Erlass | Erstfassung | 2007 S. 145 |
+| 30.05.2012 | 01.01.2013 | § 2 Abs. 2 | geändert | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 6 Abs. 2 | geändert | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 7 Abs. 2 | geändert | 2012/6-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.09.2007 | 01.11.2007 | Erstfassung | 2007 S. 145 |
+| § 2 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 6 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 7 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 
 [^1]: SAR 121.100
 [^2]: SAR 661.110
