@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "612.111"
 title: "Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/82765/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/82767/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16772"
 format: "pdf-layout"
 ---
@@ -298,7 +298,7 @@ Krankheits- oder Unfalltage während der Schulferien können nachträglich nicht
 
 # VI. Dienstabwesenheit
 
-###### § 33 Begriffe
+###### § 33[^15] Begriffe
 
 <sup>1</sup> Als Dienstabwesenheit werden anerkannt:
 
@@ -308,7 +308,7 @@ Krankheits- oder Unfalltage während der Schulferien können nachträglich nicht
 - d) Leiterkurse und Leitertätigkeit von „Jugend und Sport“;
 - e) freiwillige Dienstleistungen, sofern dafür ein Anspruch auf Erwerbsersatz besteht;
 - f) Kurse, Übungen und Rapporte im Rahmen der Gesamtverteidigung;
-- g) Schadenwehrdienst.
+- g) Feuerwehrdienst.
 
 ###### § 34 Meldung
 
@@ -340,9 +340,9 @@ Krankheits- oder Unfalltage während der Schulferien können nachträglich nicht
 
 ###### § 37 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Beschlusses werden die Ausführungsvorschriften über die Besoldung der Lehrkräfte an Primar- und Sekundarschulen vom 25. Februar 1969[^15] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Beschlusses werden die Ausführungsvorschriften über die Besoldung der Lehrkräfte an Primar- und Sekundarschulen vom 25. Februar 1969[^16] aufgehoben.
 
-<sup>2</sup> Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über die Volksschulen (Volksschul-Statut) vom 18. Februar 1974[^16] wird wie folgt geändert:
+<sup>2</sup> Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über die Volksschulen (Volksschul-Statut) vom 18. Februar 1974[^17] wird wie folgt geändert:
 
 | § 3 | Administratives Schuljahr |
 |---|---|
@@ -369,7 +369,7 @@ Abs. 1 und 2 werden aufgehoben.
 
 ###### § 38 Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt mit Ausnahme des Abschnitts I (§§ 1 - 8) und von § 21 am 1. Januar 2003 in Kraft. Die §§ 1 – 8 und 21 treten auf das Schuljahr 2003/2004 (1. August 2003) in Kraft.[^17]
+<sup>1</sup> Dieser Beschluss tritt mit Ausnahme des Abschnitts I (§§ 1 - 8) und von § 21 am 1. Januar 2003 in Kraft. Die §§ 1 – 8 und 21 treten auf das Schuljahr 2003/2004 (1. August 2003) in Kraft.[^18]
 
 <sup>2</sup> Der Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
@@ -425,7 +425,7 @@ Die Ausbildungsdauer beträgt mindestens sechs Semester, davon sind zumindest vi
 - − Lehrpersonen mit einem Lehrdiplom für die Mittelschule (höheres Lehramt)
 - − Lehrpersonen mit einem Sekundarstufen I-Diplom auf Grund einer kürzeren Ausbildungsdauer, die aber eine mindestens 15-jährige Unterrichtstätigkeit in der Sekundarschule vorweisen.
 
-[^1]: GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 2004 (GS 20-606), vom 9. August 2005 (GS 21-31a), vom 14. Juni 2006 (VVzVSV, GS 21-69b), vom 7. November 2006 (GS 21-94b), vom 12. Dezember 2006 (GS 21-105), vom 4. Dezember 2007 (GS 21-156) und vom 17. Juni 2008 (GS 22-22x).
+[^1]: GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 2004 (GS 20-606), vom 9. August 2005 (GS 21-31a), vom 14. Juni 2006 (VVzVSV, GS 21-69b), vom 7. November 2006 (GS 21-94b), vom 12. Dezember 2006 (GS 21-105), vom 4. Dezember 2007 (GS 21-156), vom 17. Juni 2008 (GS 22-22x) und vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69e).
 [^2]: SRSZ 612.110.
 [^3]: Neu eingefügt am 14. Juni 2006.
 [^4]: Neu eingefügt am 14. Juni 2006.
@@ -439,6 +439,7 @@ Die Ausbildungsdauer beträgt mindestens sechs Semester, davon sind zumindest vi
 [^12]: Fassung vom 4. Dezember 2007.
 [^13]: Neu eingefügt am 4. Dezember 2007.
 [^14]: Abs. 1 in der Fassung vom 4. Dezember 2007 und Abs. 4 in der Fassung vom 12. Dezember 2006.
-[^15]: GS 15-591.
-[^16]: SRSZ 611.211.
-[^17]: Abl 2002 2116; Inkrafttreten der Änderungen vom 25. November 2003 am 5. Dezember 2003 (Abl 2003 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am 12. August 2005 (Abl 2005 1301), vom 14. Juni 2006 am 1. August 2006 (Abl 2006 1064), vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2218), vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2368) und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339).
+[^15]: Bst. g in der Fassung vom 26. März 2013.
+[^16]: GS 15-591.
+[^17]: SRSZ 611.211.
+[^18]: Abl 2002 2116; Inkrafttreten der Änderungen vom 25. November 2003 am 5. Dezember 2003 (Abl 2003 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am 12. August 2005 (Abl 2005 1301), vom 14. Juni 2006 am 1. August 2006 (Abl 2006 1064), vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2218), vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2368), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) und vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812).
