@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 40.03"
 title: "Règlement concernant les indemnités allouées à divers magistrats du pouvoir judiciaire, aux membres du Tribunal arbitral, aux membres du conseil supérieur de la magistrature et aux conciliateurs du Tribunal des prud'hommes"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/171651/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/171652/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31055"
 format: "pdf"
 ---
@@ -122,6 +122,8 @@ a) pour les audiences :
 1° pour la première heure : 320 F,
 2° par heure supplémentaire : 60 F;
 b) pour l'étude du dossier de la cause, la préparation des débats et la rédaction des décisions : 200 F par heure.
+Art. 10A(1) Tribunal de protection de l'adulte et de l'enfant
+Les indemnités allouées aux juges assesseurs et aux juges suppléants du Tribunal de protection de l'adulte et de l'enfant sont définies dans un règlement spécifique.
 Art. 11 Tarif horaire
 Les tarifs horaires prévus par le présent règlement sont appliqués comme suit :
 a) la première heure d'audience est indemnisée même si elle est incomplète;
@@ -162,9 +164,12 @@ R concernant les indemnités allouées à divers magistrats du pouvoir judiciair
 arbitral, aux membres du conseil supérieur de la magistrature et aux conciliateurs du Tribunal des
 prud’hommes
 
-Modification : néant
-
 Date
 Entrée en
 d'adoption vigueur
 25.04.2012 01.07.2012
+
+Modification :
+1. n. : 10A
+
+31.10.2012 01.01.2013
