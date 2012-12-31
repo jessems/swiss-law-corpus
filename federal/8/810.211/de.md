@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Verordnung vom 16. März 2007 über die Transplantation von menschlichen Organen, Geweben und Zellen (Transplantationsverordnung)"
 lang: "de"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20120601-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Organen, Geweben und Zellen
 810.211
 
 (Transplantationsverordnung)
-vom 16. März 2007 (Stand am 1. Juni 2012)
+vom 16. März 2007 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 3, 8 Absatz 8, 9 Absatz 2, 10 Absatz 3,
@@ -1379,12 +1379,13 @@ Art. 53
 Nachführung der Anhänge
 
 Das Eidgenössische Departement des Innern kann die Anhänge 1–6 entsprechend
-der internationalen oder der technischen Entwicklung nachführen. Es nimmt Nachführungen, die sich als technische Handelshemmnisse auswirken können, im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement vor.
+der internationalen oder der technischen Entwicklung nachführen. Es nimmt Nachführungen, die sich als technische Handelshemmnisse auswirken können, im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und
+Forschung16 vor.
 Art. 54
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Juni 199616 über die Kontrolle von Transplantaten wird
+Die Verordnung vom 26. Juni 199617 über die Kontrolle von Transplantaten wird
 aufgehoben.
 Art. 55
 
@@ -1400,10 +1401,10 @@ Art. 56
 vor Inkrafttreten dieser Verordnung begonnen wurden, dürfen bis zur nächsten
 wesentlichen Änderung des Versuchsplans oder bis zum Ablauf der Bewilligung,
 längstens aber bis zum 1. Juli 2012, nach den Bestimmungen der Verordnung vom
-26. Juni 199617 über die Kontrolle von Transplantaten weitergeführt werden.
-2 …18
+26. Juni 199618 über die Kontrolle von Transplantaten weitergeführt werden.
+2 …19
 
-Art. 56a19
+Art. 56a20
 
 Übergangsbestimmung zur Änderung vom 10. September 2008
 
@@ -1417,12 +1418,16 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
 16
+
 17
 18
 19
+20
 
 20
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 [AS 1996 2309, 1999 1403, 2001 1508 3294 Ziff. II 10, 2002 82]
 [AS 1996 2309, 1999 1403, 2001 1508 3294 Ziff. II 10, 2002 82]
 Aufgehoben durch Ziff. I der V vom 10. Sept. 2008, mit Wirkung seit 15. Okt. 2008
@@ -1433,7 +1438,7 @@ Eingefügt durch Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
 Transplantationsverordnung
 
 810.211
-Anhang 120
+Anhang 121
 (Art. 7, 27, 29 Abs. 1 Bst. a und 51 Abs. 3)
 
 Richtlinien
@@ -1441,18 +1446,18 @@ Richtlinien
 
 Ziffer II 1 und 2 sowie Ziffer III A–C der Medizinisch-ethischen Richtlinien
 der Schweizerischen Akademie der Medizinischen Wissenschaften zur Feststellung des Todes mit Bezug auf Organtransplantationen in der Fassung
-vom 24. Mai 201121.
+vom 24. Mai 201122.
 
 2.
 
-Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz in der Fassung vom 10. Juni 199622 (ICH-Leitlinie).
+Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz in der Fassung vom 10. Juni 199623 (ICH-Leitlinie).
 
 3.
 
 Richtlinien der World Marrow Donor Association in der Fassung vom
-1. November 200823.
+1. November 200824.
 
-20
+21
 
 Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 12. Jan. 2010 (AS 2010 373) und
 Ziff. I der V des EDI vom 15. Aug. 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3797).
@@ -1464,11 +1469,11 @@ Der Text der Leitlinie kann beim Bundesamt für Gesundheit, Abteilung Biomedizin
 Der Text der Richtlinien kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
 
-21
-
 22
 
 23
+
+24
 
 21
 
@@ -1476,16 +1481,16 @@ Der Text der Richtlinien kann beim Bundesamt für Gesundheit, Abteilung Biomediz
 
 Medizin und Menschenwürde
 
-Anhang 224
+Anhang 225
 (Art. 13, 14 Abs. 1 und 2, 16 Bst. d, 17 Bst. b, 18 Bst. b und 34 Bst. b)
 
 Internationale Regeln zur Sicherheit und Qualitätssicherung
 beim Umgang mit Organen, Geweben und Zellen
 Der Ratgeber des Europarates über die Sicherheit und die Qualitätssicherung von
-Organen, Geweben und Zellen in der Fassung von 200925 ist wie folgt anwendbar:
+Organen, Geweben und Zellen in der Fassung von 200926 ist wie folgt anwendbar:
 
-24
 25
+26
 
 22
 
@@ -1512,31 +1517,31 @@ Abteilung Biomedizin, 3003 Bern kostenlos eingesehen oder gegen Verrechnung in f
 Transplantationsverordnung
 
 810.211
-Anhang 326
+Anhang 327
 (Art. 14 Abs. 2)
 
 Internationale Regeln der Guten Herstellungspraxis
 Als Regeln der Guten Herstellungspraxis (Good Manufacturing Practice; GMP) sind
 folgende Bestimmungen anwendbar:
 
-26
 27
-
 28
 
 29
 
+30
+
 1.
 
-Richtlinie 2003/94/EG der Kommission vom 8. Oktober 200327 zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für Humanarzneimittel und für zur Anwendung beim Menschen bestimmte Prüfpräparate.
+Richtlinie 2003/94/EG der Kommission vom 8. Oktober 200328 zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für Humanarzneimittel und für zur Anwendung beim Menschen bestimmte Prüfpräparate.
 
 2.
 
-Leitfaden für die Gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex, Band 4)28.
+Leitfaden für die Gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex, Band 4)29.
 
 3.
 
-Grundsätze und Leitlinien der Guten Herstellungspraxis nach dem Übereinkommen vom 8. Oktober 197029 zur gegenseitigen Anerkennung von Inspektionen betreffend die Herstellung pharmazeutischer Produkte in der Fassung vom Januar 2009.
+Grundsätze und Leitlinien der Guten Herstellungspraxis nach dem Übereinkommen vom 8. Oktober 197030 zur gegenseitigen Anerkennung von Inspektionen betreffend die Herstellung pharmazeutischer Produkte in der Fassung vom Januar 2009.
 
 Bereinigt gemäss Ziff. II Abs. 2 der V vom 10. Sept. 2008 (AS 2008 4461) und Ziff. I
 Abs. 1 der V des EDI vom 12. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 373).
@@ -1557,17 +1562,17 @@ werden.
 
 Medizin und Menschenwürde
 
-Anhang 430
+Anhang 431
 (Art. 14 Abs. 3)
 
 Internationale Regeln für den Umgang mit Blut-Stammzellen
 Als Regeln für den Umgang mit Blut-Stammzellen sind folgende Bestimmungen
 anwendbar:
 
-30
 31
-
 32
+
+33
 
 24
 
@@ -1575,13 +1580,13 @@ anwendbar:
 
 Internationale Normen für die Entnahme, Aufbereitung und Transplantation
 von hämatopoietischen Stammzellen, Vierte Version in der Fassung vom
-Oktober 200831.
+Oktober 200832.
 
 2.
 
 Internationale Normen für die Entnahme, Aufbereitung, Testung, Lagerung,
 Auswahl und Abgabe von Nabelschnurblut, in der Fassung vom Dezember
-200832.
+200833.
 
 Fassung gemäss Ziff. I Abs. 2 der V des EDI vom 12. Jan. 2010, in Kraft seit
 1. Febr. 2010 (AS 2010 373).
@@ -1595,7 +1600,7 @@ oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werde
 Transplantationsverordnung
 
 810.211
-Anhang 533
+Anhang 534
 (Art. 14 Abs. 3, 23 Abs. 2)
 
 Beurteilung der Spendetauglichkeit, Ausschluss von der Spende,
@@ -1632,7 +1637,7 @@ bei Personen:
 mit Ausnahme von Personen mit Retinoblastom, hämatologischen
 Neoplasien oder malignen Tumoren des Augenhintergrunds.
 
-33
+34
 
 Bereinigt gemäss Ziff. II Abs. 2 der V vom 10. Sept. 2008 (AS 2008 4461) und Ziff. I
 Abs. 1 der V des EDI vom 12. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 373).
@@ -1914,9 +1919,9 @@ Anhang 7
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…34
+…35
 
-34
+35
 
 Die Änderungen können unter AS 2007 1961 konsultiert werden.
 
