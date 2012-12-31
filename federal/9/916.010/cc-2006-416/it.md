@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/416"
 title: "Ordinanza del 9 giugno 2006 concernente il sostegno alla promozione dello smercio di prodotti agricoli (Ordinanza sulla promozione dello smercio, OPSAgr)"
 short: "OPSAgr"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/416/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-416-20070101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/416/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-416-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dello smercio di prodotti agricoli
 916.010
 
 (Ordinanza sulla promozione dello smercio, OPSAgr)
-del 9 giugno 2006 (Stato 4 luglio 2006)
+del 9 giugno 2006 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12 capoverso 4 e 177 capoverso 1 della legge federale del
@@ -213,10 +213,10 @@ Identità visiva comune
 1 I progetti per prodotti specifici organizzati a livello nazionale con mercati bersaglio
 
 nel Paese e all’estero sono sostenuti soltanto se il messaggio comunicato fa chiaramente riferimento all’origine svizzera dei prodotti.
-2 Il Dipartimento federale dell’economia (DFE) determina i requisiti che i provve-
+2 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)3
 
-dimenti di comunicazione aventi diritto a un aiuto devono soddisfare in materia di
-identità visiva comune.
+determina i requisiti che i provvedimenti di comunicazione aventi diritto a un aiuto
+devono soddisfare in materia di identità visiva comune.
 Art. 8
 
 Importo e genere di aiuto finanziario
@@ -236,6 +236,18 @@ Requisiti relativi ai provvedimenti che hanno diritto a un aiuto
 
 1 I progetti devono soddisfare i seguenti requisiti:
 
+3
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+
+3
+
+916.010
+
+Agricoltura
+
 a.
 
 i provvedimenti devono produrre risultati positivi nello smercio di prodotti
@@ -245,12 +257,6 @@ b.
 
 i mezzi impiegati devono essere proporzionati al valore aggiunto prodotto e
 agli obiettivi dei risultati da raggiungere;
-
-3
-
-916.010
-
-Agricoltura
 
 c.
 
@@ -315,16 +321,15 @@ Art. 11
 
 del marketing/comunicazione realizzati in comune, del coordinamento nonché nella
 fornitura di prestazione di servizi a progetti organizzati a livello regionale.
-2 L’aiuto finanziario può ammontare al 50 per cento al massimo delle spese compu-
-
-tabili.
-
 4
 
 Sostegno della promozione e dello smercio di prodotti agricoli
 
 916.010
 
+2 L’aiuto finanziario può ammontare al 50 per cento al massimo delle spese compu-
+
+tabili.
 3 L’aiuto finanziario può ammontare al 25 per cento al massimo delle spese compu-
 
 tabili per i sottoprogetti regionali facenti parte di progetti organizzati a livello sovraregionale.
@@ -377,16 +382,16 @@ settori per almeno:
 a.
 
 il 5 per cento ai progetti organizzati al livello regionale e sovraregionale;
-
-b.
-
-il 5 per cento ai provvedimenti d’informazione sull’agricoltura svizzera
-organizzati a livello nazionale;
 5
 
 916.010
 
 Agricoltura
+
+b.
+
+il 5 per cento ai provvedimenti d’informazione sull’agricoltura svizzera
+organizzati a livello nazionale;
 
 c.
 
@@ -492,7 +497,7 @@ Art. 19
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 19983 concernente il sostegno della promozione dello
+L’ordinanza del 7 dicembre 19984 concernente il sostegno della promozione dello
 smercio di prodotti agricoli è abrogata.
 Art. 20
 
@@ -501,11 +506,11 @@ Disposizioni transitorie
 1 Alle domande per progetti organizzati a livello nazionale e sovraregionale destinati
 
 ad essere realizzati nel 2007 si applica il diritto previgente.
-2 Il DFE emana le disposizioni concernenti i requisiti di cui all’articolo 7 capover-
+2 Il DEFR emana le disposizioni concernenti i requisiti di cui all’articolo 7 capover-
 
 so 2 entro fine agosto 2007.
 
-3
+4
 
 [RU 1998 3205, 2000 187 art. 22 cpv. 1 n. 23, 2002 4311, 2003 5415]
 
