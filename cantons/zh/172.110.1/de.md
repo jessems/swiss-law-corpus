@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.1"
 title: "Organisationsverordnung der Direktion der Justiz und des Innern"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/132982/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/132985/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23692"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ c. Fachstellen:
 2 Die Gliederung der Bereiche und der Fachämter richtet sich nach
 Anhang 1 dieser Verordnung.
 
-1. 4. 12 - 76
+1. 4. 13 - 80
 
 1
 
@@ -130,7 +130,7 @@ e. Qualitätsmanagement.
 4 Sie oder er kann im Einvernehmen mit der Direktionsvorsteherin
 oder dem Direktionsvorsteher bestimmte Aufgaben an seine Stellvertretung oder andere Mitarbeitende des Generalsekretariats zur selbstständigen Erledigung übertragen.
 
-1. 4. 12 - 76
+1. 4. 13 - 80
 
 3
 
@@ -211,7 +211,7 @@ f. Case Management (Rehabilitations-Unterstützung),
 g. Unterstützung der Verwaltungseinheiten bei personalrechtlichen
 Konflikten und Vertretung der Direktion bei Personalrechtsstreitigkeiten.
 
-1. 4. 12 - 76
+1. 4. 13 - 80
 
 5
 
@@ -301,7 +301,7 @@ c. Beförderungen, die eine Überschreitung der hierfür zur Verfügung
 stehenden Lohnsumme nach sich ziehen,
 d. Festlegung ihrer oder seiner Stellvertretung.
 
-1. 4. 12 - 76
+1. 4. 13 - 80
 
 7
 
@@ -325,8 +325,7 @@ Entscheidbefugnisse
 a. in eigenem Namen: in Fällen gemäss § 66 Abs. 1 VOG RR3,
 b. im Namen der Direktion: in den Aufgabenbereichen gemäss Anhang 2.
 2 Wird in Fällen nach Abs. 1 lit. b den Begehren der Betroffenen
-nicht voll entsprochen, ist diesen mit der Eröffnung des Entscheids
-anzuzeigen, dass sie Einsprache nach § 10 a Abs. 2 lit. b des Verwaltungsrechtspflegegesetzes vom 24. Mai 19595 erheben können.
+nicht voll entsprochen, ist diesen mit der Eröffnung des Entscheids anzuzeigen, dass sie Einsprache nach § 10 a lit. c des Verwaltungsrechtspflegegesetzes vom 24. Mai 19595 erheben können.16
 3 Wird Einsprache erhoben, entscheidet die Direktionsvorsteherin
 oder der Direktionsvorsteher.
 
@@ -383,7 +382,7 @@ das Budget gedeckt sind.
 2 Reicht das Budget einer Verwaltungseinheit oder des Generalsekretariats voraussichtlich nicht aus, ist der Direktionsvorsteherin
 oder dem Direktionsvorsteher frühzeitig ein Antrag für einen Nachtragskredit zu unterbreiten.
 
-1. 4. 12 - 76
+1. 4. 13 - 80
 
 9
 
@@ -468,7 +467,7 @@ rin oder der Direktionsvorsteher drei- bis fünfmal pro Jahr einen besonderen Ra
 a. die Generalsekretärin oder der Generalsekretär und deren bzw.
 dessen Stellvertretung,
 
-1. 4. 12 - 76
+1. 4. 13 - 80
 
 11
 
@@ -541,7 +540,7 @@ b. direktionsübergreifende Schwerpunktthemen,
 c. Weiterbildung,
 d. Informationen durch Externe aus ausgewählten Bereichen.
 
-1. 4. 12 - 76
+1. 4. 13 - 80
 
 13
 
@@ -625,7 +624,7 @@ Verwaltung
 nach Art. 13 VeÜ-ZSSchK11 durch und stellt den Papierausdruck der
 zuständigen Person auf dem üblichen Postweg zu.
 
-1. 4. 12 - 76
+1. 4. 13 - 80
 
 15
 
@@ -709,7 +708,7 @@ LS 170.4.
 6 LS 611.
 2
 
-1. 4. 12 - 76
+1. 4. 13 - 80
 
 17
 
@@ -731,6 +730,8 @@ Kraft seit 1. Januar 2011.
 Kraft seit 1. Januar 2011.
 15 Fassung gemäss Vfg. vom 16. Januar 2012 (OS 67, 77; ABl 2012, 129). In Kraft
 seit 1. Januar 2012.
+16 Fassung gemäss Vfg. vom 21. Januar 2013 (OS 68, 125; ABl 2013-02-01). In
+Kraft seit 1. Januar 2013.
 8
 
 18
@@ -770,7 +771,7 @@ c.
 
 Jugendstrafrechtspflege
 
-1. 4. 12 - 76
+1. 4. 13 - 80
 
 Oberstaatsanwaltschaft (OSTA)
 Allgemeine Staatsanwaltschaften (ASTA):
@@ -874,10 +875,10 @@ Anhang 2: Unselbstständige Entscheidbefugnisse
 (§ 17 Abs. 1 lit. b)
 Verwaltungseinheit
 
-Gemeindeamt
-
 Sachbereiche mit Entscheidbefugnis im Namen
 der Direktion
+
+Gemeindeamt
 
 a.
 
@@ -887,8 +888,8 @@ b.14 Beschwerdeentscheide gemäss Art. 90 Abs. 1 der
 eidgenössischen Zivilstandsverordnung vom 28. April
 20049 bei Rechtsmitteln gegen Anordnungen
 kommunaler Zivilstandsämter,
-c. Geschäfte als vormundschaftliche Aufsichtsbehörde
-zweiter Instanz, soweit nicht der Rekurs an das Obergericht gegeben ist.
+c.16 Geschäfte als Aufsichtsbehörde über die Kindes- und
+Erwachsenenschutzbehörden.
 
 Anhang 3: Allgemeine Ausgabenkompetenzen (§ 21 Abs. 1 lit. a)15
 Einheiten
@@ -903,7 +904,7 @@ d. Fachstellen
 e. Statthalter/-in
 f. Bezirksratspräsident/-in
 
-1. 4. 12 - 76
+1. 4. 13 - 80
 
 Kompetenzgrenzen (in Fr.)
 Einmalige
@@ -1033,7 +1034,7 @@ an Opfer
 
 SR 312.5
 
-1. 4. 12 - 76
+1. 4. 13 - 80
 
 Opferhilfegesetz
 – Beiträge für Hilfeleistungen Dritter
