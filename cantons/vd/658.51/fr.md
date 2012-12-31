@@ -3,300 +3,116 @@ jurisdiction: "VD"
 number: "658.51"
 title: "LOI d'application de la législation fédérale sur la taxe d'exemption de l'obligation de servir"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/92696/fr"
+version: "2013-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/658.51?id=65f840a2-3412-49a2-a059-967c69ca0a2f"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18498"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 10.11.1998, entrée en vigueur le 15.01.1999 - Etat au 01.01.2009 (en vigueur)
-
 LOI
-658.51
+
 d'application de la législation fédérale sur la taxe d'exemption de l'obligation de servir
+
 (LVLTEO)
+
 du 10 novembre 1998
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu la loi fédérale du 12 juin 1959 sur la taxe d'exemption de l'obligation de servir (abrégé LTEO) A
-vu la loi fédérale sur le service civil du 6 octobre 1995 (abrégé LSC) B
+vu la loi fédérale du 12 juin 1959 sur la taxe d'exemption de l'obligation de servir (abrégé LTEO)[^1]
+
+vu la loi fédérale sur le service civil du 6 octobre 1995 (abrégé LSC)[^2]
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Chapitre I
-
-Autorités
-
-Art. 1
-Autorité cantonale de surveillance
-1
-Le Département de la sécurité et de l'environnement (abrégé DSE) surveille toutes les opérations relatives à la taxe
-d'exemption de l'obligation de servir.
-Art. 2
-Administration cantonale de la taxe d'exemption de l'obligation de servir
-1
-Le Service de la sécurité civile et militaire, par son bureau de la taxe d'exemption de l'obligation de servir, est compétent
-pour procéder à la taxation et au recouvrement.
-
-Chapitre II
-
-Procédure de taxation
-
-Art. 3
-Tenue des registres
-1
-Le bureau de la taxe d'exemption de l'obligation de servir tient à jour le fichier de tous les assujettis à la taxe d'exemption
-qui lui sont annoncés.
-Art. 4
-Obligation de fournir des renseignements
-1
-Les autorités et fonctionnaires de l'Etat et des communes sont tenus de fournir gratuitement au bureau concerné, à la
-demande de ce dernier, tous les renseignements tirés des registres officiels et de toutes autres pièces utiles à la taxation d'un
-assujetti.
-Art. 5
-Préparation de la taxation
-1
-Les éléments nécessaires à la taxation sont prélevés auprès des Commissions d'impôts de district (abrégé CI)
-conformément à la LTEO A.
-Art. 6
-Cas particulier
-1
-Les Commissions d'impôts de district communiquent immédiatement au bureau de la taxe d'exemption de l'obligation de
-servir toute modification des bases d'imposition du revenu d'un assujetti consécutive à une taxation intermédiaire, à une
-procédure de rappel d'impôt, à une taxation provisoire devenue définitive.
-
-Chapitre III
-
-Procédure de recouvrement
-
-Art. 7
-Autorité de recouvrement
-1
-Le Service de la sécurité civile et militaire, par son bureau de la taxe d'exemption de l'obligation de servir, perçoit les
-taxes dues par les assujettis.
-2
+# Chapitre I Autorités
 
-Si, après la notification de la sommation de payer et du dernier avertissement, la taxe est toujours impayée, la procédure
-de recouvrement par voie de poursuite est engagée.
-3
+###### Art. 1 Autorité cantonale de surveillance
 
-Il est en outre compétent pour accorder un sursis, une remise ou une exonération de la taxe (art. 37 LTEO) A.
+<sup>1</sup> Le Département de la sécurité et de l'environnement (abrégé DSE)[^3] surveille toutes les opérations relatives à la taxe d'exemption de l'obligation de servir.
 
-Chapitre IV
+###### Art. 2 Administration cantonale de la taxe d'exemption de l'obligation de servir
 
-Remboursement de la taxe
+<sup>1</sup> Le Service de la sécurité civile et militaire, par son bureau de la taxe d'exemption de l'obligation de servir, est compétent pour procéder à la taxation et au recouvrement.
 
-Art. 8
-1
+# Chapitre II Procédure de taxation
 
-Le Service de la sécurité civile et militaire, par son bureau de la taxe d'exemption de l'obligation de servir, est compétent
-pour procéder au remboursement d'une taxe auquel un assujetti aurait droit selon la LTEO A.
+###### Art. 3 Tenue des registres
 
-658.51
-Chapitre V
+<sup>1</sup> Le bureau de la taxe d'exemption de l'obligation de servir tient à jour le fichier de tous les assujettis à la taxe d'exemption qui lui sont annoncés.
 
-L. d'applic. LTEO
+###### Art. 4 Obligation de fournir des renseignements
 
-Réclamation, recours et sanctions
+<sup>1</sup> Les autorités et fonctionnaires de l'Etat et des communes sont tenus de fournir gratuitement au bureau concerné, à la demande de ce dernier, tous les renseignements tirés des registres officiels et de toutes autres pièces utiles à la taxation d'un assujetti.
 
-Art. 9
-Réclamation 2
-1
-La décision de taxation peut faire l'objet d'une réclamation. La loi sur la procédure administrative A est applicable.
-Art. 10
-Recours 1, 2
-1
-La loi sur la procédure administrative A est applicable aux recours contre les décisions sur réclamation rendues par le
-Service de la sécurité civile et militaire, bureau de la taxe d'exemption de l'obligation de servir.
-2
+###### Art. 5 Préparation de la taxation
 
-…
+<sup>1</sup> Les éléments nécessaires à la taxation sont prélevés auprès des Commissions d'impôts de district (abrégé CI) conformément à la LTEO[^1] .
 
-3
+###### Art. 6 Cas particulier
 
-…
+<sup>1</sup> Les Commissions d'impôts de district communiquent immédiatement au bureau de la taxe d'exemption de l'obligation de servir toute modification des bases d'imposition du revenu d'un assujetti consécutive à une taxation intermédiaire, à une procédure de rappel d'impôt, à une taxation provisoire devenue définitive.
 
-4
+# Chapitre III Procédure de recouvrement
 
-…
+###### Art. 7 Autorité de recouvrement
 
-Art. 11
-Rappels et infractions
-1
-Le Service de la sécurité civile et militaire, par son bureau de la taxe d'exemption de l'obligation de servir, prend les
-décisions de rappel de taxes dont la perception a été omise ou qui ont été remboursées ou remises à tort (art. 41, al. 5,
-LTEO) A.
-2
+<sup>1</sup> Le Service de la sécurité civile et militaire, par son bureau de la taxe d'exemption de l'obligation de servir, perçoit les taxes dues par les assujettis.
 
-Il est également compétent pour prononcer les amendes en cas de soustraction de la taxe (art. 41 LTEO), en cas
-d'inobservation de prescriptions d'ordre (art. 43 LTEO) et de fraude en matière de taxe et de non-paiement de la taxe
-lorsqu'il estime que les conditions requises pour prononcer une peine privative de liberté ne sont pas remplies (art. 44, al. 2,
-LTEO).
-Art. 12
-1
+<sup>2</sup> Si, après la notification de la sommation de payer et du dernier avertissement, la taxe est toujours impayée, la procédure de recouvrement par voie de poursuite est engagée.
 
-Lorsque les conditions d'une peine privative de liberté paraissent remplies, le Service de la sécurité civile et militaire, par
-son bureau de la taxe d'exemption de l'obligation de servir, dénonce le cas au juge d'instruction cantonal (art. 44 LTEO A).
-2
+<sup>3</sup> Il est en outre compétent pour accorder un sursis, une remise ou une exonération de la taxe (art. 37 LTEO)[^1] .
 
-Il transmet également le dossier au juge d'instruction cantonal lorsque l'assujetti qui a fait l'objet d'un prononcé
-administratif demande à être jugé par un tribunal (art. 44 LTEO). Pour les assujettis à la taxe domiciliés dans le canton, le
-for est au domicile de l'assujetti; pour les assujettis absents du canton, le for est à Lausanne.
+# Chapitre IV Remboursement de la taxe
 
-Chapitre VI
+###### Art. 8
 
-Dispositions finales
+<sup>1</sup> Le Service de la sécurité civile et militaire, par son bureau de la taxe d'exemption de l'obligation de servir, est compétent pour procéder au remboursement d'une taxe auquel un assujetti aurait droit selon la LTEO[^1] .
 
-Art. 13
-Dispositions finales
-1
-La loi du 18 novembre 1980 d'application de la législation fédérale sur la taxe d'exemption du service militaire est
-abrogée.
-Art. 14
-1
+# Chapitre V Réclamation, recours et sanctions
 
-Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
-de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur : 15.01.1999.
+###### Art. 9 Réclamation[^4]
 
-Tableau des modifications ( LVLTEO )
+<sup>1</sup> La décision de taxation peut faire l'objet d'une réclamation. La loi sur la procédure administrative[^5] est applicable.
 
-658.51
+###### Art. 10 Recours[^6]
 
-en vigueur
-Etat au 01.01.2009
+<sup>1</sup> La loi sur la procédure administrative[^5] est applicable aux recours contre les décisions sur réclamation rendues par le Service de la sécurité civile et militaire, bureau de la taxe d'exemption de l'obligation de servir.
 
-Loi d'application de la législation fédérale sur la taxe d'exemption de
-l'obligation de servir (LVLTEO)
-du 10.11.1998
+<sup>2</sup> …
 
-(RA/FAO 1998 426)
+<sup>3</sup> …
 
-EMPL :
-26.10.1998 pm 3095
+<sup>4</sup> …
 
-1er débat :
-26.10.1998 pm 3105, 3106
+###### Art. 11 Rappels et infractions
 
-2ème débat :
-10.11.1998 am 4023
+<sup>1</sup> Le Service de la sécurité civile et militaire, par son bureau de la taxe d'exemption de l'obligation de servir, prend les décisions de rappel de taxes dont la perception a été omise ou qui ont été remboursées ou remises à tort (art. 41, al. 5, LTEO)[^1] .
 
-658.51-01
+<sup>2</sup> Il est également compétent pour prononcer les amendes en cas de soustraction de la taxe (art. 41 LTEO), en cas d'inobservation de prescriptions d'ordre (art. 43 LTEO) et de fraude en matière de taxe et de non-paiement de la taxe lorsqu'il estime que les conditions requises pour prononcer une peine privative de liberté ne sont pas remplies (art. 44, al. 2, LTEO).
 
-modif. en
+###### Art. 12[^7]
 
-(RA/FAO 29.06.2007)
+<sup>1</sup> Lorsque les conditions d'une peine privative de liberté paraissent remplies, le Service de la sécurité civile et militaire, par son bureau de la taxe d'exemption de l'obligation de servir, dénonce le cas au Ministère public central (art. 44 LTEO[^1] ).
 
-ev le 15.01.1999
+<sup>2</sup> Il transmet également le dossier au Ministère public central lorsque l'assujetti qui a fait l'objet d'un prononcé administratif demande à être jugé par un tribunal (art. 44 LTEO). Pour les assujettis à la taxe domiciliés dans le canton, le for est au domicile de l'assujetti pour les assujettis absents du canton, le for est à Lausanne.
 
-(RA/FAO 1998 426)
+# Chapitre VI Dispositions finales
 
-ev le 01.01.2008
+###### Art. 13 Dispositions finales
 
-(RA/FAO 21.08.2007)
+<sup>1</sup> La loi du 18 novembre 1980 d'application de la législation fédérale sur la taxe d'exemption du service militaire est abrogée.
 
-bloc le 12.06.2007
-Actes liés
-Art.
-10
+###### Art. 14
 
-Alinéa(s)
-1,4
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-658.51-02
-
-En vigueur le
-
-modif. en
-
-Etat
-Modification
-
-(RA/FAO 11.11.2008)
-
-historique
-
-ev le 01.01.2009
-
-(RA/FAO 30.12.2008)
-
-bloc le 28.10.2008
-Actes liés
-Art.
-9
-10
-10
-
-Alinéa(s)
-1
-1
-2-4
-
-En vigueur le
-
-Etat
-Modification
-Modification
-Abrogation
-
-historique
-historique
-historique
-
-Tableau des commentaires (LVLTEO)
-
-658.51
-
-en vigueur
-
-lien vers acte en vigueur
-
-Loi d'application de la législation fédérale sur la taxe d'exemption de
-l'obligation de servir (LVLTEO)
-du 10.11.1998
-Préambule
-Comm. A : Loi fédérale du 12.06.1959 sur la taxe d'exemption de l'obligation de servir (RS 661)
-Comm. B : Loi fédérale du 06.10.1995 sur le service civil (RS 824.0)
-
-Art. 5
-
-lien vers article
-
-Comm. A : Loi fédérale du 12.06.1959 sur la taxe d'exemption de l'obligation de servir (RS 661)
-
-Art. 7
-
-lien vers article
-
-Comm. A : Loi fédérale du 12.06.1959 sur la taxe d'exemption de l'obligation de servir (RS 661)
-
-Art. 8
-
-lien vers article
-
-Comm. A : Loi fédérale du 12.06.1959 sur la taxe d'exemption de l'obligation de servir (RS 661)
-
-Art. 9
-
-lien vers article
-
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
-
-Art. 10
-
-lien vers article
-
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
-
-Art. 11
-
-lien vers article
-
-Comm. A : Loi fédérale du 12.06.1959 sur la taxe d'exemption de l'obligation de servir (RS 661)
-
-Art. 12
-
-lien vers article
-
-Comm. A : Loi fédérale du 12.06.1959 sur la taxe d'exemption de l'obligation de servir (RS 661)
+[^1]: Loi fédérale du 12.06.1959 sur la taxe d'exemption de l'obligation de servir (RS 661)
+[^2]: Loi fédérale du 06.10.1995 sur le service civil (RS 824.0)
+[^3]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Historique: Modif. 2 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
+[^5]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^6]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 1,4; entrée en vigueur au 01.01.2008) / Modif. 2 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2-4; entrée en vigueur au 01.01.2009)
+[^7]: Historique: Modif. 3 du 29.01.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2013)
