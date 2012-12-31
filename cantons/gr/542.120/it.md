@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.120"
 title: "Verordnung zum Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/44882/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/44884/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8347"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ b) il coordinamento dell'esecuzione dell'obbligo di assicurazione con
 Confederazione e Cantoni;
 1) CSC 542.100
 
-1.1.2012
+1.1.2013
 
 1
 
@@ -121,7 +121,7 @@ dopo la presentazione della domanda d'esecuzione all'Ufficio esecuzioni,
 
 2
 
-1.1.2012
+1.1.2013
 
 O relativa alla legge sull'assicurazione malattie e la riduzione dei premi
 
@@ -176,7 +176,7 @@ In presenza delle condizioni di cui al capoverso 1, il Cantone può procedere sp
 2) RS 832.10
 3) L'art. 8 verrà posto in vigore solo in un secondo momento - Cfr. art. 29 cpv. 2
 
-1.1.2012
+1.1.2013
 
 3
 
@@ -246,7 +246,7 @@ riduzione dei premi, nella misura in cui per questa formazione, nel quadro
 
 4
 
-1.1.2012
+1.1.2013
 
 O relativa alla legge sull'assicurazione malattie e la riduzione dei premi
 
@@ -285,37 +285,26 @@ La cessione del diritto alla riduzione dei premi viene considerata dalla Conside
 Cassa di compensazione AVS al più tardi tre mesi dopo la ricezione della della cessione
 notifica.
 Art. 17
-1
-Per fissare i premi determinanti per la riduzione dei premi, i premi men- Premi
-sili medi per categoria di persone e regione stabiliti dalla Confederazione determinanti
-per l'assicurazione obbligatoria delle cure medico-sanitarie vengono
-ridotti dell'8 percento. Questi vanno arrotondati al franco intero superiore.
+1 1)
+Per fissare i premi determinanti per la riduzione dei premi, i premi Premi
+mensili medi per categoria di persone e regione stabiliti dalla determinanti
+Confederazione per l'assicurazione obbligatoria delle cure medicosanitarie vengono ridotti del 10 per cento. Questi vanno arrotondati al
+franco intero superiore.
 2
-Nell'accertamento del diritto globale, il premio determinante è risulta
-dalla somma dei singoli premi determinanti.
-Art. 18
-1
-Il reddito computabile di persone tassate alla fonte viene calcolato Persone soggette
-conformemente all'articolo 99 della legge sulle imposte per il Cantone dei all'imposizione
-alla fonte
-Grigioni 1).
+Nell'accertamento del diritto globale, il premio determinante risulta dalla
+somma dei singoli premi determinanti.
 
-1) CSC 720.000
+1) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° gennaio 2013
 
-1.1.2012
+1.1.2013
 
 5
 
 542.120
 
-O relativa alla legge sull'assicurazione malattie e la riduzione dei premi
-Per le persone senza domicilio o permesso di soggiorno in Svizzera il
-reddito viene inoltre convertito nel potere d'acquisto del Paese di domicilio conformemente al capoverso 1.
-3
-Per familiari che non svolgono un'attività lucrativa sono determinanti i
-dati fiscali o il reddito soggetto all'imposta alla fonte dei familiari esercitanti un'attività lucrativa in Svizzera e dei familiari che ricevono una
-prestazione dell'Assicurazione svizzera contro la disoccupazione.
-2
+Persone soggette
+all'imposizione
+alla fonte
 
 Riduzione integrale dei premi
 1. Persone beneficiarie della pubblica assistenza
@@ -328,8 +317,20 @@ Versamento
 
 2. Modalità
 
-6
+O relativa alla legge sull'assicurazione malattie e la riduzione dei premi
 
+Art. 18
+1
+Il reddito computabile di persone tassate alla fonte viene calcolato
+conformemente all'articolo 99 della legge sulle imposte per il Cantone dei
+Grigioni 1).
+2
+Per le persone senza domicilio o permesso di soggiorno in Svizzera il
+reddito viene inoltre convertito nel potere d'acquisto del Paese di domicilio conformemente al capoverso 1.
+3
+Per familiari che non svolgono un'attività lucrativa sono determinanti i
+dati fiscali o il reddito soggetto all'imposta alla fonte dei familiari esercitanti un'attività lucrativa in Svizzera e dei familiari che ricevono una
+prestazione dell'Assicurazione svizzera contro la disoccupazione.
 Art. 19
 Il premio delle persone bisognose di assistenza viene integralmente
 rimborsato a partire dal primo giorno del mese seguente la determinazione
@@ -361,6 +362,18 @@ Non vengono versati diritti inferiori a 20 franchi all'anno e per richiesta.
 Alle persone assicurate che richiedono un versamento separato e agli
 assicuratori viene versato un diritto globale pro rata in rapporto alla
 somma di tutti i premi determinanti. Modifiche del versamento vengono
+1
+
+1) CSC 720.000
+
+6
+
+1.1.2013
+
+O relativa alla legge sull'assicurazione malattie e la riduzione dei premi
+
+542.120
+
 considerate al più tardi tre mesi dopo la ricezione della notifica delle
 mutazioni da parte della Cassa di compensazione AVS.
 4
@@ -368,23 +381,14 @@ Nel caso in cui l'assicuratore notifichi alla Cassa di compensazione AVS
 persone il cui obbligo di assicurazione è stato sospeso, la Cassa di
 compensazione AVS non verserà sussidi per la riduzione del premio
 durante la durata della sospensione.
-1
-
-1.1.2012
-
-O relativa alla legge sull'assicurazione malattie e la riduzione dei premi
-
-542.120
-
 Art. 23
-1
 La domanda per un nuovo calcolo del diritto alla riduzione dei premi a Nuovo calcolo
 seguito di mutamenti nella situazione personale e familiare va inoltrata
 alla Cassa di compensazione AVS o allo sportello AVS nel corso dell'anno
 per il quale si vuol fare valere il diritto.
 2
 La domanda per un nuovo calcolo del diritto a seguito di mutamenti di
-almeno il 20 percento nel reddito computabile va inoltrata alla Cassa di
+almeno il 20 per cento nel reddito computabile va inoltrata alla Cassa di
 compensazione AVS o allo sportello AVS entro 30 giorni dal passaggio in
 giudicato dell'imposizione fiscale dell'anno per il quale si vuol fare valere
 il diritto. Si deve procedere a un nuovo calcolo soltanto se non sono trascorsi più di cinque anni dall'anno per il quale si vuol fare valere il diritto.
@@ -395,6 +399,8 @@ il periodo della tassazione definitiva, i mutamenti nella situazione familiare e
 successivo all'evento.
 4
 Se alla Cassa di compensazione AVS sono noti mutamenti della situazione familiare o economica, essa può procedere d'ufficio a un nuovo calcolo.
+1
+
 Art. 24
 1
 Il beneficiario delle prestazioni deve restituire alla Cassa di compensa- Rimborso
@@ -410,29 +416,27 @@ esisteva o esisteva solo in parte.
 Qualora un contributo percepito indebitamente ammonti a meno di 500
 franchi, la Cassa di compensazione AVS può rinunciare al suo incasso.
 
-2.
-
-ORGANIZZAZIONE E PROCEDURA
-
-Art. 25
-La struttura concettuale dell'esecuzione della riduzione dei premi va Competenza
-presentata per approvazione al Governo.
-
 1) RS 831.10
 2) RS 830.1
 
-1.1.2012
+1.1.2013
 
 7
 
 542.120
 
+O relativa alla legge sull'assicurazione malattie e la riduzione dei premi
+
+2.
+Competenza
+
 Revisione
 
 Vigilanza
 
-O relativa alla legge sull'assicurazione malattie e la riduzione dei premi
-
+Art. 25
+La struttura concettuale dell'esecuzione della riduzione dei premi va
+presentata per approvazione al Governo.
 Art. 26
 1
 La revisione della Cassa di compensazione AVS riguardo all'esecuzione
@@ -456,6 +460,8 @@ atti normativi
 
 Entrata in vigore
 
+ORGANIZZAZIONE E PROCEDURA
+
 Disposizioni finali
 
 Art. 28
@@ -476,8 +482,8 @@ premi del 26 novembre 1995.
 3) Conformemente al DG del 22 novembre 2011, gli articoli 2a e 11a, nonché
 
 l'abrogazione dell'articolo 11 della revisione parziale della legge sull'assicurazione malattie e la riduzione dei premi saranno posti in vigore in un secondo
-tempo
+tempo.
 
 8
 
-1.1.2012
+1.1.2013
