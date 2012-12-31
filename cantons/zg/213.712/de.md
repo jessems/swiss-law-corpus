@@ -3,11 +3,13 @@ jurisdiction: "ZG"
 number: "213.712"
 title: "Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/101592/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/101600/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19783"
 format: "pdf"
 ---
+
+Kanton Zug
 
 213.712
 
@@ -15,7 +17,7 @@ Verordnung
 über Inkassohilfe und Bevorschussung von
 Unterhaltsbeiträgen
 (Inkassohilfe- und Bevorschussungsverordnung)
-Vom 17. August 1993 (Stand 1. Juli 2006)
+Vom 17. August 1993 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Gesetzes über Inkassohilfe und Bevorschussung von
@@ -35,11 +37,11 @@ Das Gesuch hat alle für die Vollstreckung des Unterhaltsanspruchs notwendigen A
 a) die Personalien der unterhaltsberechtigten Person,
 b) eine Inkassovollmacht,
 c) die Wohnadresse und die Arbeitsstelle der unterhaltspflichtigen Person,
-d) den Rechtsgrund für den Unterhaltsanspruch, wenn möglich unter
+d) * den Rechtsgrund für den Unterhaltsanspruch, wenn möglich unter
 Beilage des richterlichen Entscheids mit Rechtskraftbescheinigung
-oder des vormundschaftlich genehmigten Unterhaltsvertrags,
+oder des durch die Kindes- und Erwachsenenschutzbehörde (KESB)
+genehmigten Unterhaltsvertrags,
 e) eine Aufstellung über die rückständigen Unterhaltsbeiträge.
-
 1)
 2)
 
@@ -56,18 +58,19 @@ GS 24, 261
 Geltendmachung
 1
 Der Anspruch auf Bevorschussung von Unterhaltsbeiträgen ist durch die
-berechtigte oder die sie gesetzlich vertretende Person bei der vormundschaftlich zuständigen Gemeinde geltend zu machen.
+berechtigte oder die sie gesetzlich vertretende Person bei der zuständigen
+Gemeinde geltend zu machen. *
 2
 Das Gesuch kann auch bei der Inkassostelle (§ 6) eingereicht werden,
 wenn die gesuchstellende Person die Inkassohilfe dieser Stelle in Anspruch
-nimmt und nicht sozialhilfebedürftig ist. In diesem Fall stellt die Inkassostelle der vormundschaftlich zuständigen Gemeinde Antrag.
+nimmt und nicht sozialhilfebedürftig ist. In diesem Fall stellt die Inkassostelle der zuständigen Gemeinde Antrag. *
 3
 Das Gesuch hat alle für die Feststellung des Bevorschussungsanspruchs
 notwendigen Angaben und Unterlagen zu enthalten, insbesondere
 a) die Personalien der unterhaltsberechtigten Person,
 b) die Wohnadresse und die Arbeitsstelle der unterhaltspflichtigen Person,
-c) den richterlichen Entscheid mit Rechtskraftbescheinigung oder den
-vormundschaftlich genehmigten Unterhaltsvertrag,
+c) * den richterlichen Entscheid mit Rechtskraftbescheinigung oder den
+durch die KESB genehmigten Unterhaltsvertrag,
 d) die letzte Steuerveranlagung und das Doppel der letzten Steuererklärung des obhutsberechtigten Elternteils oder des Stiefelternteils sowie
 der Kinder, sofern sie nicht mit dem obhutsberechtigten Elternteil oder
 dem Stiefelternteil steuerpflichtig sind,
@@ -79,11 +82,9 @@ g) die Bezeichnung der gewünschten Auszahlungsart.
 § 3
 Auszahlung
 1
-Die Vorschüsse werden monatlich im Voraus durch die vormundschaftlich
-zuständige Gemeinde ausbezahlt.
+Die Vorschüsse werden monatlich im Voraus durch die zuständige Gemeinde ausbezahlt. *
 2
-Vorschüsse zugunsten unmündiger oder entmündigter Personen sind an
-die sie gesetzlich vertretende Person auszubezahlen.
+Vorschüsse zugunsten minderjähriger oder unter umfassender Beistandschaft stehenden Personen sind an die sie gesetzlich vertretende Person auszubezahlen. *
 3
 Bei Gefahr von Missbräuchen oder bei Fremdplatzierung können die Vorschüsse auch an Drittpersonen ausgerichtet werden.
 
@@ -112,8 +113,9 @@ tatsächlichen finanziellen Verhältnisse.
 Ändern sich die massgeblichen Verhältnisse nach Gesuchstellung, ist die
 laufende Bevorschussung entsprechend anzupassen.
 3
-Die vormundschaftlich zuständige Gemeinde kann sie betreffende Bevorschussungsfälle jährlich einer Überprüfung unterziehen. Alle zwei Jahre hat
-eine Überprüfung sämtlicher sie betreffenden Bevorschussungsfälle zu erfolgen. Sie kann auf ihre Kosten die Inkassostelle (§ 6) damit beauftragen. *
+Die zuständige Gemeinde kann sie betreffende Bevorschussungsfälle jährlich einer Überprüfung unterziehen. Alle zwei Jahre hat eine Überprüfung
+sämtlicher sie betreffenden Bevorschussungsfälle zu erfolgen. Sie kann auf
+ihre Kosten die Inkassostelle (§ 6) damit beauftragen. *
 
 3. Inkassostelle und Verwaltungskommission *
 § 6
@@ -141,7 +143,7 @@ Die Organisation der Inkassostelle wird unter Berücksichtigung der Aufgabenstel
 Das Personal wird durch die Frauenzentrale angestellt. Besoldung und Anstellungsbedingungen richten sich grundsätzlich nach dem Gesetz über das
 Dienstverhältnis und die Besoldung der hauptamtlichen Beamten und Angestellten vom 27. Oktober 19601).
 3
-Das Personal untersteht der Schweigepflicht im Sinne von § 7 des Gesetzes über das Dienstverhältnis und die Besoldung der hauptamtlichen Beamten und Angestellten vom 27. Oktober 19602) sowie der Verantwortlichkeit
+Das Personal untersteht der Schweigepflicht im Sinne von § 7 des Gesetzes über das Dienstverhältnis und die Besoldung der hauptamtlichen Beamten und Angestellten vom 27. Oktober 1960 2) sowie der Verantwortlichkeit
 gemäss Gesetz über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten vom 1. Februar 19793).
 § 8*
 Verwaltungskommission
@@ -207,57 +209,137 @@ GS 22, 325
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+17.08.1993
 26.09.2000
 26.09.2000
 06.07.2006
+27.11.2012
+27.11.2012
+27.11.2012
+27.11.2012
+27.11.2012
+27.11.2012
+27.11.2012
 
 6
 
 Inkrafttreten
+01.07.1993
 01.10.2000
 01.10.2000
 01.07.2006
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
+Erlass
 Titel 3.
 §8
 § 5 Abs. 3
+§ 1 Abs. 2, d)
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 3, c)
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 5 Abs. 3
 
 Änderung
+Erstfassung
 geändert
 totalrevidiert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
+GS 24, 261
 GS 26, 725
 GS 26, 725
 GS 28, 705
+GS 31, 687
+GS 31, 687
+GS 31, 687
+GS 31, 687
+GS 31, 687
+GS 31, 687
+GS 31, 687
 
 213.712
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
+§ 1 Abs. 2, d)
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 3, c)
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 5 Abs. 3
 § 5 Abs. 3
 Titel 3.
 §8
 
 Beschluss
+17.08.1993
+27.11.2012
+27.11.2012
+27.11.2012
+27.11.2012
+27.11.2012
+27.11.2012
 06.07.2006
+27.11.2012
 26.09.2000
 26.09.2000
 
 Inkrafttreten
+01.07.1993
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.07.2006
+01.01.2013
 01.10.2000
 01.10.2000
 
 Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 totalrevidiert
 
 GS Fundstelle
+GS 24, 261
+GS 31, 687
+GS 31, 687
+GS 31, 687
+GS 31, 687
+GS 31, 687
+GS 31, 687
 GS 28, 705
+GS 31, 687
 GS 26, 725
 GS 26, 725
 
