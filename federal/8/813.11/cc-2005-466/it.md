@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/466"
 title: "Ordinanza del 18 maggio 2005 sulla protezione contro le sostanze e i preparati pericolosi (Ordinanza sui prodotti chimici, OPChim)"
 short: "OPChim"
 lang: "it"
-version: "2012-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20121204/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20121204-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulla protezione contro le sostanze e i preparati pericolosi
 (Ordinanza sui prodotti chimici, OPChim)
-del 18 maggio 2005 (Stato 4 dicembre 2012)
+del 18 maggio 2005 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 vista la legge del 15 dicembre 20001 sui prodotti chimici (LPChim);
@@ -240,7 +240,7 @@ lo smaltimento di una sostanza o di un preparato deriva da una trasformazione ch
 
 f.
 
-…24
+...24
 
 g.
 
@@ -550,7 +550,7 @@ e.
 
 redigere una scheda di dati di sicurezza.45
 
-1bis e 1ter…46
+1bis e 1ter...46
 2 Se gli oggetti contengono sostanze pericolose, sostanze considerate PBT, sostanze
 
 considerate vPvB o sostanze di cui all’allegato 7, il fabbricante deve verificare, ai
@@ -598,7 +598,7 @@ Disposizioni speciali
 2 Una classificazione secondo l’articolo 56c è obbligatoria per:
 
 a.50 le sostanze;
-b.51 …
+b.51 ...
 3 Per le sostanze e i preparati classificati secondo l’articolo 56c, l’articolo 56d si
 
 applica all’imballaggio e all’etichettatura, e l’articolo 56e si applica agli obblighi
@@ -672,14 +672,16 @@ Classificazione ufficiale
 1 Il Dipartimento federale dell’interno (DFI) può, d’intesa con il Dipartimento fede-
 
 rale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) e il
-Dipartimento federale dell’economia (DFE), stabilire la classificazione e la conseguente etichettatura di determinate sostanze. Può dichiarare applicabili classificazioni europee.
+Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)55,
+stabilire la classificazione e la conseguente etichettatura di determinate sostanze.
+Può dichiarare applicabili classificazioni europee.
 2 L’Ufficio federale della sanità pubblica (UFSP) può, d’intesa con l’Ufficio federale
 
-dell’ambiente (UFAM)55 e la Segreteria di Stato dell’economia56 (SECO), procedere
+dell’ambiente (UFAM)56 e la Segreteria di Stato dell’economia57 (SECO), procedere
 all’aggiornamento delle classificazioni europee dichiarate applicabili.
 
 Sezione 3: Classificazione dei preparati
-Art. 1057
+Art. 1058
 
 Principio
 
@@ -693,7 +695,7 @@ secondo le seguenti disposizioni:
 
 a.
 
-gli articoli 5–15 del regolamento UE-CLP58; oppure
+gli articoli 5–15 del regolamento UE-CLP59; oppure
 
 b.
 
@@ -715,16 +717,18 @@ deve essere effettuato secondo l’allegato VI punto 9.1.1 della direttiva 67/54
 
 preparato modificato non devono essere determinate se, in base alle conoscenze
 scientifiche, si può supporre che tali proprietà non comporterebbero una classificazione diversa.
-4 Una classificazione in funzione delle proprietà fisico-chimiche pericolose non è
-
-necessaria se:
 55
 
 56
 
 57
-58
 
+58
+59
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1°
+gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
 mod. è tenuto conto in tutto il presente testo
@@ -741,6 +745,9 @@ Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 
 Prodotti chimici
 
+4 Una classificazione in funzione delle proprietà fisico-chimiche pericolose non è
+
+necessaria se:
 a.
 
 il preparato è composto esclusivamente di sostanze che non sono classificate
@@ -758,7 +765,7 @@ Classificazione in funzione delle proprietà pericolose per la salute
 1 Il fabbricante di un preparato procede alla classificazione in funzione delle pro-
 
 prietà pericolose per la salute mediante il metodo di calcolo di cui all’allegato II
-della direttiva 1999/45/CE.59 60
+della direttiva 1999/45/CE.60 61
 2 La classificazione può avvenire anche in base a risultati di esami se:
 
 a.
@@ -787,6 +794,13 @@ risultati di esami, fa stato la classificazione sulla base dei risultati di esam
 
 quelli rilevati in base alla classificazione secondo i capoversi 1 e 3 deve essere classificato in funzione dei suoi effetti sull’essere umano. La prova deve essere fornita
 mediante:
+
+60
+
+61
+
+12
+
 a.
 
 studi epidemiologici;
@@ -801,16 +815,6 @@ esperienze con valore statistico maturate in Svizzera e all’estero, quali la
 valutazione di dati di centri di informazione tossicologica o di dati relativi a
 malattie professionali.
 
-6 Se nella classificazione di un preparato mediante il metodo di calcolo di cui al
-
-capoverso 1 è comprovato che a causa delle interazioni delle sostanze in esso conte-
-
-59
-
-60
-
-12
-
 Direttiva 1999/45/CE del Parlamento europeo e del Consiglio del 31 mag. 1999 concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative
 degli Stati membri relative alla classificazione, all’imballaggio e all’etichettatura dei preparati pericolosi, GU L 200 del 30.7.1999, pag. 1, modificato l’ultima volta dal R (CE)
 n. 1272/2008, GU L 353 del 31.12.2008, pag. 1. Questo testo può essere consultato
@@ -822,7 +826,9 @@ Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° dic. 201
 
 Ordinanza
 
-nute le proprietà pericolose per la salute sono state sopravvalutate o sottovalutate,
+6 Se nella classificazione di un preparato mediante il metodo di calcolo di cui al
+
+capoverso 1 è comprovato che a causa delle interazioni delle sostanze in esso contenute le proprietà pericolose per la salute sono state sopravvalutate o sottovalutate,
 nella classificazione occorre tener conto di tali interazioni.
 Art. 13
 
@@ -882,7 +888,7 @@ Capitolo 2:
 Notifica di nuove sostanze e comunicazione di nuove sostanze
 non assoggettate all’obbligo di notifica
 Sezione 1: Notifica di nuove sostanze
-Art. 1661
+Art. 1662
 
 Obbligo di notifica
 
@@ -892,22 +898,22 @@ nuova sostanza all’organo di notifica prima che sia immessa sul mercato per la
 prima volta in quanto tale, contenuta in un preparato o in un oggetto dal quale la
 sostanza è destinata a essere liberata in condizioni di impiego normali o ragionevolmente prevedibili.
 1bis Se una nuova sostanza è contenuta in un polimero, come monomero o altra
-sostanza in forma di unità monomeriche o di sostanza chimicamente legata, il capoverso 1 si applica alla sostanza medesima.62
+sostanza in forma di unità monomeriche o di sostanza chimicamente legata, il capoverso 1 si applica alla sostanza medesima.63
 2 L’organo di notifica può esigere la notifica di una nuova sostanza contenuta in un
 
 oggetto se ha motivi di ritenere che tale sostanza possa essere liberata al momento
 dell’impiego dell’oggetto.
-Art. 16a63
+Art. 16a64
 
 Quantità determinante di sostanza
 
 È determinante per le quantità di sostanza menzionate negli articoli 17, 18, 18b, 22,
-25, 59, 60 e nell’allegato 3:64
+25, 59, 60 e nell’allegato 3:65
 
-61
 62
 63
 64
+65
 
 14
 
@@ -943,24 +949,24 @@ Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 
 Ordinanza
 
-Art. 1765
+Art. 1766
 
 Eccezioni all’obbligo di notifica
 
 1 Una notifica non è necessaria per:
 
-a.66 polimeri e sostanze contenute in un polimero in concentrazione inferiore al
+a.67 polimeri e sostanze contenute in un polimero in concentrazione inferiore al
 2 per cento del peso;
 b.
 
-le sostanze che figurano nell’elenco dei No-Longer Polymer67;
+le sostanze che figurano nell’elenco dei No-Longer Polymer68;
 
 c.
 
 le sostanze la cui quantità determinante secondo l’articolo 16a è inferiore a
 una tonnellata all’anno;
 
-cbis.68 le sostanze immesse sul mercato in quantità inferiori a una tonnellata
+cbis.69 le sostanze immesse sul mercato in quantità inferiori a una tonnellata
 all’anno, se sono impiegate esclusivamente per la ricerca e lo sviluppo scientifici;
 d.
 
@@ -981,11 +987,11 @@ f.
 
 le sostanze acquistate in Svizzera;
 
-g.69
+g.70
 
 prodotti intermedi sempreché non siano sostanze monomeriche;
 
-h.70 le sostanze elencate nell’allegato V del regolamento UE-REACH71.
+h.71 le sostanze elencate nell’allegato V del regolamento UE-REACH72.
 2 Se vi è motivo di ritenere che una determinata sostanza esclusa dall’obbligo di
 
 notifica secondo il capoverso 1 possa costituire un pericolo per l’essere umano o
@@ -993,14 +999,14 @@ l’ambiente, l’organo di notifica esige dal fabbricante, su richiesta di un s
 valutazione, che presenti determinati rapporti d’esame. I requisiti per tali rapporti
 non possono esulare dal fascicolo tecnico di cui all’allegato 3 numero 7 lettera a,
 numero 8 lettera a e numero 9 lettera a.
-65
 66
 67
-
 68
+
 69
 70
 71
+72
 
 Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009
 (RU 2009 401).
@@ -1024,7 +1030,7 @@ Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 
 Prodotti chimici
 
-Art. 1872
+Art. 1873
 
 Forma e contenuto della notifica
 
@@ -1076,7 +1082,7 @@ aspetti non siano già trattati nel fascicolo tecnico di cui alla lettera b.
 
 forma di preparati se la concentrazione della sostanza è inferiore ai seguenti valori:
 
-72
+73
 
 16
 
@@ -1112,13 +1118,13 @@ onere sopportabile, questi deve comprovarlo.
 
 fascicolo tecnico e pertinenti ai fini della valutazione della sostanza, sempreché
 siano disponibili e il notificante possa procurarseli con un onere sopportabile.
-Art. 18a73
+Art. 18a74
 
 Relazione sulla sicurezza chimica
 
 La relazione sulla sicurezza chimica contiene la valutazione della sicurezza chimica
-conformemente alle disposizioni dell’allegato I del regolamento UE-REACH74. Tale
-valutazione comprende:75
+conformemente alle disposizioni dell’allegato I del regolamento UE-REACH75. Tale
+valutazione comprende:76
 a.
 
 un accertamento degli effetti nocivi per la salute umana;
@@ -1135,10 +1141,10 @@ d.
 
 un accertamento delle proprietà PBT e vPvB;
 
-e.76 se la sostanza soddisfa le esigenze di cui all’articolo 14 paragrafo 4 del regolamento UE-REACH:
+e.77 se la sostanza soddisfa le esigenze di cui all’articolo 14 paragrafo 4 del regolamento UE-REACH:
 1. una valutazione dell’esposizione concernente tutti gli impieghi identificati,
 2. una descrizione dei rischi concernente tutti gli impieghi identificati.
-Art. 18b77
+Art. 18b78
 
 Sostanze notificate nell’UE prima del 1° giugno 2008
 
@@ -1154,11 +1160,11 @@ soglia più elevato.
 d’intesa con gli organi di valutazione, accettare una sintesi del fascicolo tecnico se il
 notificante dimostra che:
 a.
-73
 74
 75
 76
 77
+78
 
 la durata della protezione dei dati nell’UE è scaduta; e
 Introdotto dal n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009 (RU 2009 401).
@@ -1179,7 +1185,7 @@ Prodotti chimici
 l’identità della sostanza, nonché il tenore e l’identità delle impurezze sono
 identici a quelli della sostanza notificata nell’UE.
 
-Art. 1978
+Art. 1979
 
 Sezione 2:
 Impiego di dati di precedenti notificanti e durata di protezione dei dati
@@ -1231,8 +1237,8 @@ domandare per scritto all’organo di notifica se sono già disponibili dati rel
 esperimenti (art. 12 LPChim).
 2 Tale domanda deve recare indicazioni circa:
 
-78
 79
+80
 
 18
 
@@ -1242,7 +1248,7 @@ l’identità della sostanza secondo l’articolo 18 capoverso 2 lettera b numer
 
 b.
 
-la quantità determinante di sostanza secondo l’articolo 16a.79
+la quantità determinante di sostanza secondo l’articolo 16a.80
 
 Abrogato dal n. I dell’O del 14 gen. 2009, con effetto dal 1° feb. 2009 (RU 2009 401).
 Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009
@@ -1334,8 +1340,8 @@ Prodotti chimici
 
 Sezione 3:
 Comunicazione di nuove sostanze destinate all’attività di ricerca e
-sviluppo orientata ai prodotti e ai processi80
-Art. 2581
+sviluppo orientata ai prodotti e ai processi81
+Art. 2582
 
 Obbligo di comunicazione
 
@@ -1372,7 +1378,7 @@ d.
 
 l’impiego previsto;
 
-e.82 la quantità della sostanza che il fabbricante prevede di immettere annualmente sul mercato in Svizzera;
+e.83 la quantità della sostanza che il fabbricante prevede di immettere annualmente sul mercato in Svizzera;
 f.
 
 la classificazione e l’etichettatura previste;
@@ -1382,15 +1388,15 @@ g.
 il programma di ricerca e un elenco delle persone a cui è destinata la
 sostanza;
 
-h.83 per le sostanze pericolose, le sostanze PBT o vPvB: una proposta di scheda
+h.84 per le sostanze pericolose, le sostanze PBT o vPvB: una proposta di scheda
 di dati di sicurezza.
-3 …84
+3 …85
 
-80
 81
 82
 83
 84
+85
 
 20
 
@@ -1425,7 +1431,7 @@ Verifica della notifica o della comunicazione
 
 1 I servizi di valutazione verificano nella loro sfera di competenze se:
 
-a.85 la documentazione è completa o, in caso contrario, se i motivi addotti dal
+a.86 la documentazione è completa o, in caso contrario, se i motivi addotti dal
 notificante sono validi;
 b.
 
@@ -1453,7 +1459,7 @@ sostanza sono necessari altri dati o esami. L’organo di notifica invita il fab
 il rappresentante esclusivo ad apportarvi i complementi o le rettifiche necessari.
 2bis Se un sommario esauriente d’esame ai sensi dell’articolo 18 capoverso 2 lettera b
 numeri 7–9 non consente la valutazione indipendente di un determinato esame,
-l’organo di notifica può esigere il rapporto d’esame completo.86
+l’organo di notifica può esigere il rapporto d’esame completo.87
 3 L’organo di notifica conferma al fabbricante o al rappresentante esclusivo la data
 di ricezione dei complementi e delle rettifiche.
 
@@ -1465,8 +1471,8 @@ L’organo di notifica decide l’accettazione della notifica o la comunicazione
 con i servizi di valutazione se dalla verifica risulta che i documenti relativi alla notifica o alla comunicazione sono completi e sufficienti per valutare i rischi e i pericoli
 connessi con la sostanza.
 
-85
 86
+87
 
 Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009
 (RU 2009 401).
@@ -1500,7 +1506,7 @@ di notifica si sia espresso in merito.
 2 Il termine secondo il capoverso 1 lettera b è di soli 30 giorni se il notificante ha
 
 presentato un attestato ufficiale da cui risulti che la sostanza è stata notificata
-nell’UE prima del 1° giugno 2008 e che la notifica è stata accettata.87
+nell’UE prima del 1° giugno 2008 e che la notifica è stata accettata.88
 Art. 32
 
 Immissione sul mercato di sostanze assoggettate all’obbligo
@@ -1526,17 +1532,17 @@ Principio
 
 fabbricante assicura che l’esecuzione degli esami e i metodi usati nonché
 l’analisi dei risultati degli esami corrispondano allo stato della scienza e della tecnica.
-2 Il DFI, il DATEC e il DFE possono disciplinare i dettagli tecnici nei rispettivi set-
+2 Il DFI, il DATEC e il DEFR possono disciplinare i dettagli tecnici nei rispettivi
 
-tori.
-Art. 3488
+settori.
+Art. 3489
 
 Requisiti
 
 1 Le prove intese a determinare le proprietà di sostanze e preparati si svolgono:
 
-87
 88
+89
 
 22
 
@@ -1549,11 +1555,11 @@ Ordinanza
 
 813.11
 
-a.89 secondo i metodi sperimentali definiti nel regolamento (CE) n. 440/200890;
+a.90 secondo i metodi sperimentali definiti nel regolamento (CE) n. 440/200891;
 oppure
 b.
 
-secondo le direttive sui test dell’Organizzazione per la cooperazione e lo sviluppo economico (OCSE) dell’agosto 200791 per i prodotti chimici (direttive
+secondo le direttive sui test dell’Organizzazione per la cooperazione e lo sviluppo economico (OCSE) dell’agosto 200792 per i prodotti chimici (direttive
 dell’OCSE sui test).
 
 2 Si possono applicare altri metodi sperimentali se:
@@ -1567,8 +1573,8 @@ b.
 il fabbricante può far valere che un metodo prescritto non è adeguato per
 determinare una proprietà fisico-chimica; oppure
 
-c.92 il metodo è riconosciuto nell’UE conformemente all’articolo 13 paragrafo 3
-del regolamento UE-REACH93.
+c.93 il metodo è riconosciuto nell’UE conformemente all’articolo 13 paragrafo 3
+del regolamento UE-REACH94.
 3 Se applica altri metodi sperimentali, il fabbricante deve comprovare che tali metodi:
 
 a.
@@ -1582,7 +1588,7 @@ in caso di esperimenti su animali si tiene debitamente conto della loro protezio
 4 Le prove non cliniche intese a determinare le proprietà pericolose per la salute o
 
 per l’ambiente devono essere eseguite nel rispetto dei principi della buona prassi di
-laboratorio (BPL) secondo l’ordinanza del 18 maggio 200594 sulla buona prassi di
+laboratorio (BPL) secondo l’ordinanza del 18 maggio 200595 sulla buona prassi di
 laboratorio.
 5 Se in alcune prove non sono rispettati i principi della BPL o lo sono solo parzial-
 
@@ -1590,14 +1596,14 @@ mente, la persona che presenta i rapporti d’esame deve darne una motivazione.
 L’organo di notifica decide, d’intesa con i servizi di valutazione, se accettare i
 risultati ottenuti mediante tali prove.
 
-89
 90
-
 91
 
 92
+
 93
 94
+95
 
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
@@ -1621,14 +1627,14 @@ RS 813.112.1
 
 Prodotti chimici
 
-Capitolo 4: Imballaggio ed etichettatura95
-Sezione 1: 96 Imballaggio ed etichettatura di sostanze pericolose
+Capitolo 4: Imballaggio ed etichettatura96
+Sezione 1: 97 Imballaggio ed etichettatura di sostanze pericolose
 Art. 34a
 
 Imballaggio
 
 Il fabbricante che mette a disposizione o fornisce a terzi sostanze pericolose deve
-imballarle conformemente all’articolo 35 del regolamento UE-CLP97.
+imballarle conformemente all’articolo 35 del regolamento UE-CLP98.
 Art. 34b
 
 Etichettatura
@@ -1636,7 +1642,7 @@ Etichettatura
 1 Il fabbricante che mette a disposizione o fornisce a terzi sostanze pericolose deve
 
 etichettarle conformemente agli articoli 17 paragrafo 1, 18 ad esclusione del paragrafo 2 ultimo periodo, 19–23, 25 paragrafi 1, 3, 4 e 6, 26–28, 29 paragrafi 1–4, 31,
-32 paragrafi 1–5 e 33 del regolamento UE-CLP98.
+32 paragrafi 1–5 e 33 del regolamento UE-CLP99.
 2 Oltre al capoverso 1, l’etichettatura deve adempiere i seguenti requisiti:
 
 a.
@@ -1655,10 +1661,9 @@ inglese.
 
 3 Se sono necessari ulteriori elementi dell’etichettatura che risultano dai requisiti
 contenuti in altri atti legislativi, essi sono indicati nella sezione riservata alle informazioni supplementari secondo l’articolo 25 del regolamento UE-CLP.
-4 Se il nome della nomenclatura IUPAC99 supera i 100 caratteri, può essere utiliz-
-
-zato uno degli altri nomi, purché l’annuncio di cui all’articolo 64 contenga sia il
+4 Se il nome della nomenclatura IUPAC100 supera i 100 caratteri, può essere utilizzato uno degli altri nomi, purché l’annuncio di cui all’articolo 64 contenga sia il
 nome figurante nella nomenclatura IUPAC sia l’altro nome utilizzato.
+
 Art. 34c
 
 Deroghe alle disposizioni di etichettatura
@@ -1670,22 +1675,21 @@ l’etichettatura per talune sostanze o taluni gruppi di sostanze soltanto in un
 ufficiale se gli imballaggi sono troppo piccoli o altrimenti non adatti a un’etichettatura conforme all’articolo 34b.
 
 2 Emana una decisione su domanda motivata o una decisione di portata generale.
-95
 96
+
+Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6103).
 97
+Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6103).
 98
+Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 99
+Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+100 Sistema di denominazione delle sostanze chimiche secondo lʼUnione internazionale di
+chimica pura e applicata (IUPAC): www.iupac.org
 
 24
-
-Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6103).
-Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6103).
-Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-Sistema di denominazione delle sostanze chimiche secondo lʼUnione internazionale di
-chimica pura e applicata (IUPAC): www.iupac.org
 
 813.11
 
@@ -1715,8 +1719,8 @@ misure protettive.
 
 2 L’etichettatura deve essere redatta in una lingua accettata dal Paese d’importazione.
 
-Sezione 2: Imballaggio ed etichettatura di preparati100
-Art. 34e101
+Sezione 2: Imballaggio ed etichettatura di preparati101
+Art. 34e102
 
 Disposizioni generali
 
@@ -1741,7 +1745,7 @@ Natura degli imballaggi
 
 1 Gli imballaggi devono essere di natura tale che i preparati pericolosi in essi conte-
 
-nuti non comportino pericoli per l’essere umano e l’ambiente durante l’immagazzinamento, la conservazione e il trasporto.102
+nuti non comportino pericoli per l’essere umano e l’ambiente durante l’immagazzinamento, la conservazione e il trasporto.103
 2 Gli imballaggi devono in particolare adempiere i seguenti requisiti:
 
 a.
@@ -1761,12 +1765,12 @@ d.
 
 devono resistere in modo affidabile alle sollecitazioni che si possono presentare durante l’utilizzazione; in particolare, non devono allentarsi le chiusure.
 
-100
+101
 
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
-101 Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6103).
-102 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
+102 Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6103).
+103 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
 
 25
@@ -1778,13 +1782,13 @@ Prodotti chimici
 3 I requisiti di cui ai capoversi 1 e 2 sono considerati adempiuti se gli imballaggi
 
 soddisfano le disposizioni sul trasporto per posta, per ferrovia, su strada, per via
-aerea o navigabile e attraverso gli impianti di trasporto in condotta.103
+aerea o navigabile e attraverso gli impianti di trasporto in condotta.104
 Art. 36
 
 Struttura degli imballaggi
 
 Gli imballaggi di preparati pericolosi venduti al pubblico devono presentare una
-struttura tale da non:104
+struttura tale da non:105
 a.
 
 risvegliare o favorire la curiosità dei bambini;
@@ -1796,7 +1800,7 @@ ingannare i consumatori;
 c.
 
 poter essere scambiati con gli imballaggi di derrate alimentari, prodotti
-cosmetici105, agenti terapeutici o alimenti per animali.
+cosmetici106, agenti terapeutici o alimenti per animali.
 
 Art. 37
 
@@ -1817,28 +1821,28 @@ sigillato;
 
 c.
 
-contiene almeno il 3 per cento di metanolo (n. CAS106 67-56-1) o almeno
-l’1 per cento di diclorometano (n. CAS 75-09-2).107
+contiene almeno il 3 per cento di metanolo (n. CAS107 67-56-1) o almeno
+l’1 per cento di diclorometano (n. CAS 75-09-2).108
 
 2 I contenitori di preparati venduti al pubblico devono recare indicazioni di pericolo
 
 riconoscibili al tatto, se il preparato è etichettato come tossico, nocivo per la salute,
 corrosivo, estremamente infiammabile o facilmente infiammabile. Sono eccettuati
 gli aerosol etichettati soltanto come estremamente infiammabili o facilmente
-infiammabili.108
+infiammabili.109
 3 I dettagli tecnici delle chiusure di sicurezza a prova di bambino e delle indicazioni di
 
 pericolo riconoscibili al tatto sono retti dall’allegato IX della direttiva 67/548/CEE.
 4 Per quanto concerne i generatori aerosol che non rientrano nel campo d’appli-
 
-cazione della legge del 9 ottobre 1992109 sulle derrate alimentari si applicano, oltre
-103
+cazione della legge del 9 ottobre 1992110 sulle derrate alimentari si applicano, oltre
 104
 105
 106
 107
 108
 109
+110
 
 26
 
@@ -1860,14 +1864,14 @@ RS 817.0
 Ordinanza
 
 alle prescrizioni d’imballaggio della presente ordinanza, gli articoli 1 e 2, nonché i
-punti 2.1, 2.4, 3, 4, 5 e 6 dell’allegato alla direttiva 75/324/CEE110.111
+punti 2.1, 2.4, 3, 4, 5 e 6 dell’allegato alla direttiva 75/324/CEE111.112
 Art. 38
 
 Eccezioni
 
 Gli articoli 35–37 non si applicano agli esplosivi e ai pezzi pirotecnici ai sensi della
-legge del 25 marzo 1977112 sugli esplosivi, ad eccezione dei pezzi pirotecnici destinati alla produzione di polveri, gas e nebbia tossici.
-Art. 39113
+legge del 25 marzo 1977113 sugli esplosivi, ad eccezione dei pezzi pirotecnici destinati alla produzione di polveri, gas e nebbia tossici.
+Art. 39114
 
 Etichettatura di preparati pericolosi
 
@@ -1881,7 +1885,7 @@ b.
 il nome, l’indirizzo e il numero di telefono del fabbricante. Qualora il preparato sia importato da uno Stato membro dello SEE e non sia destinato a
 essere fornito al pubblico, il nome del fabbricante può essere sostituito dal
 nome della persona responsabile dell’immissione sul mercato nello SEE,
-secondo l’articolo 10 numero 2.2 della direttiva 1999/45/CE114;
+secondo l’articolo 10 numero 2.2 della direttiva 1999/45/CE115;
 
 c.
 
@@ -1903,7 +1907,7 @@ g.
 
 il nome chimico delle sostanze pericolose di un preparato secondo l’allegato 1 numero 4.
 
-Art. 40115
+Art. 40116
 
 Etichettatura di preparati che presentano rischi particolari
 
@@ -1911,13 +1915,13 @@ Oltre alle informazioni richieste conformemente all’articolo 39, per i prepara
 presentano rischi particolari si applicano le disposizioni secondo l’allegato 1
 numero 5.
 
-110
-
 111
+
 112
 113
 114
 115
+116
 
 Direttiva 75/324/CEE del Consiglio del 20 mag. 1975 per il ravvicinamento delle legislazioni degli Stati membri relative agli aerosol, GU L 147 del 9.6.1975, pag. 40, modificata
 l’ultima volta dalla direttiva 2008/47/CE, GU L 96 del 9.4.2008, pag. 15. Questo testo
@@ -1937,7 +1941,7 @@ Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 
 Prodotti chimici
 
-Art. 41 e 42116
+Art. 41 e 42117
 Art. 42
 
 Etichettatura di preparati contenenti una nuova sostanza non ancora
@@ -1945,7 +1949,7 @@ completamente sottoposta a test
 
 I preparati contenenti oltre l’1 per cento di una sostanza che deve essere etichettata
 secondo l’articolo 41 devono inoltre recare l’indicazione «Attenzione, questo preparato contiene una sostanza non ancora completamente sottoposta a test».
-Art. 43117
+Art. 43118
 
 Utilizzazione di un nome chimico alternativo
 
@@ -1960,7 +1964,7 @@ industriali, in particolare la sua proprietà intellettuale; e
 
 b.
 
-la sostanza è conforme ai criteri secondo l’allegato I sezione 1.4 del regolamento UE-CLP118.
+la sostanza è conforme ai criteri secondo l’allegato I sezione 1.4 del regolamento UE-CLP119.
 
 2 Il nome chimico alternativo è un nome che designa i principali gruppi funzionali o
 
@@ -1987,14 +1991,14 @@ che ha determinati impieghi.
 fabbricante e non è trasferibile.
 Art. 44
 
-Domanda di utilizzazione di un nome chimico alternativo119
+Domanda di utilizzazione di un nome chimico alternativo120
 
 1 La domanda di utilizzazione di un nome chimico alternativo di un preparato deve
 
-recare:120
+recare:121
 
-116
 117
+118
 
 a.
 
@@ -2008,10 +2012,10 @@ segreta nel quadro dell’etichettatura:
 Abrogati dal n. I dell’O del 14 gen. 2009, con effetto dal 1° feb. 2009 (RU 2009 401).
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
-118 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-119 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6103).
+119 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 120 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6103).
+121 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
 
 28
@@ -2068,7 +2072,7 @@ se del caso, la scheda di dati di sicurezza.
 2 L’organo di notifica decide in merito alla domanda d’intesa con i servizi di valuta-
 
 zione.
-Art. 45121
+Art. 45122
 
 Divieto di etichettare in modo ingannevole
 
@@ -2083,7 +2087,7 @@ Etichettatura facoltativa
 1 Sugli imballaggi di preparati od oggetti, il fabbricante può inoltre usare le indi-
 
 cazioni di pericolo per l’ambiente e le indicazioni di misure di protezione secondo
-l’allegato 1 numero 7.122
+l’allegato 1 numero 7.123
 2 Se l’allegato 1 numero 7 stabilisce un determinato pittogramma, il fabbricante non
 può usarne un altro, a meno che egli non dimostri che il pittogramma impiegato è
 d’uso comune a livello internazionale.
@@ -2095,14 +2099,14 @@ Esecuzione dell’etichettatura
 1 L’etichettatura deve essere effettuata direttamente su ogni imballaggio o mediante
 
 un’etichetta saldamente fissata ad ogni imballaggio; deve essere formulata in almeno
-due lingue ufficiali ed essere chiaramente visibile, ben leggibile e duratura.123
-121
+due lingue ufficiali ed essere chiaramente visibile, ben leggibile e duratura.124
+122
 
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
-122 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
+123 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
-123 Nuovo testo giusta il n. I dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007
+124 Nuovo testo giusta il n. I dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007
 (RU 2007 821).
 
 29
@@ -2111,12 +2115,12 @@ Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 
 Prodotti chimici
 
-1bis …124
+1bis …125
 2 I dettagli dell’esecuzione sono retti dalle disposizioni dell’allegato 1 numero 6.
 3 D’intesa con i singoli utilizzatori finali professionali, i preparati forniti agli stessi
 
-utilizzatori finali possono essere etichettati in una sola lingua ufficiale o in inglese.125
-Art. 48126
+utilizzatori finali possono essere etichettati in una sola lingua ufficiale o in inglese.126
+Art. 48127
 
 Imballaggi interni e imballaggi per il trasporto
 
@@ -2136,9 +2140,9 @@ La responsabilità per l’imballaggio e l’etichettatura permane al fabbricant
 
 essere tralasciati se le prescrizioni sull’etichettatura di cui al capoverso 1 lettera a
 sono adempiute. Sono eccettuati, a proposito dei preparati, il simbolo N e la designazione «pericoloso per l’ambiente» se non figurano come tali sull’etichetta.
-Art. 48a127
+Art. 48a128
 
-Deroghe alle disposizioni di etichettatura128
+Deroghe alle disposizioni di etichettatura129
 
 1 L’organo di notifica può, d’intesa con gli organi di valutazione, concedere deroghe
 
@@ -2152,19 +2156,19 @@ conforme agli articoli 39–47; oppure
 b.
 
 i preparati sono forniti in una quantità talmente piccola che non presenta
-alcun pericolo per l’essere umano o l’ambiente.129
+alcun pericolo per l’essere umano o l’ambiente.130
 
 2 L’organo di notifica emana una decisione su domanda motivata o una decisione di
 
 portata generale.
 3 Stabilisce un elenco di eccezioni ammesse e lo mette a disposizione del pubblico.
 
-124
 125
 126
 127
 128
 129
+130
 
 30
 
@@ -2184,8 +2188,8 @@ Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 
 Ordinanza
 
-Art. 49130
-Art. 50131
+Art. 49131
+Art. 50132
 
 Eccezioni
 
@@ -2195,7 +2199,7 @@ eccezione dei pezzi pirotecnici destinati a produrre polveri, gas e nebbia tossi
 2 L’articolo 39 non si applica ai seguenti preparati pericolosi, se nella forma immes-
 
 sa sul mercato non costituiscono un pericolo per la salute dell’essere umano, in
-seguito a inalazione, ingestione o contatto con la pelle, né per le acque:132
+seguito a inalazione, ingestione o contatto con la pelle, né per le acque:133
 a.
 
 ai metalli in forma compatta;
@@ -2211,14 +2215,14 @@ ai preparati contenenti polimeri o elastomeri.
 3 I preparati classificati come nocivi per inalazione non devono essere designati
 
 come nocivi con la frase R 65 se sono immessi sul mercato in imballaggi aerosol o
-in contenitori muniti di un sistema di nebulizzazione sigillato.133
+in contenitori muniti di un sistema di nebulizzazione sigillato.134
 
-Capitolo 4a: Scenari d’esposizione e scheda di dati di sicurezza134
-Sezione 1:135 Scenari d’esposizione
-Art. 50a136
+Capitolo 4a: Scenari d’esposizione e scheda di dati di sicurezza135
+Sezione 1:136 Scenari d’esposizione
+Art. 50a137
 1 Il fabbricante di una sostanza esistente che soddisfa i criteri di cui all’articolo 14
 
-paragrafo 4 del regolamento UE-REACH137 ed è fornita in quanto tale a terzi in una
+paragrafo 4 del regolamento UE-REACH138 ed è fornita in quanto tale a terzi in una
 quantità pari o superiore a 10 tonnellate all’anno deve elaborare per ogni impiego
 identificato della sostanza uno scenario d’esposizione.
 2 Chi si procura una sostanza per la quale sono stati elaborati scenari d’esposizione e
@@ -2229,7 +2233,6 @@ nella scheda di dati di sicurezza, deve elaborare uno scenario d’esposizione p
 questa utilizzazione.
 3 Il capoverso 2 non si applica se:
 
-130
 131
 132
 133
@@ -2237,6 +2240,7 @@ questa utilizzazione.
 135
 136
 137
+138
 
 Abrogato dal n. I dell’O del 7 nov. 2012, con effetto dal 1° dic. 2012 (RU 2012 6103).
 Nuovo testo giusta il n. I dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007
@@ -2275,16 +2279,16 @@ ai processi.
 
 4 Gli scenari d’esposizione devono essere elaborati conformemente alle disposizioni
 
-dell’allegato I numero 5.1 del regolamento UE-REACH138.
+dell’allegato I numero 5.1 del regolamento UE-REACH139.
 
-Sezione 2: Scheda di dati di sicurezza139
+Sezione 2: Scheda di dati di sicurezza140
 Art. 51
 
 Scopo
 
 La scheda di dati di sicurezza serve a fare in modo che le persone che, a titolo professionale o commerciale, impiegano sostanze o preparati, adottino le misure necessarie alla protezione della salute e alla sicurezza sul luogo di lavoro nonché alla
 protezione dell’ambiente.
-Art. 52140
+Art. 52141
 
 Obbligo di redigere una scheda di dati di sicurezza
 
@@ -2298,26 +2302,26 @@ b.
 
 le sostanze PBT o vPvB;
 
-c.141 le sostanze che figurano nell’allegato 7;
+c.142 le sostanze che figurano nell’allegato 7;
 d.
 
 i preparati contenenti almeno una sostanza pericolosa per la salute o per
 l’ambiente in un’unica concentrazione pari o superiore all’1,0 per cento del
 peso (preparati non gassosi) o allo 0,2 per cento del volume (preparati gassosi);
 
-e.142 i preparati contenenti almeno una sostanza PBT o vPvB in un’unica concentrazione pari o superiore allo 0,1 per cento del peso;
+e.143 i preparati contenenti almeno una sostanza PBT o vPvB in un’unica concentrazione pari o superiore allo 0,1 per cento del peso;
 
-138
 139
+140
 
 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
-140 Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009
+141 Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009
 (RU 2009 401).
-141 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
+142 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
-142 Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° dic. 2010
+143 Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° dic. 2010
 (RU 2010 5223).
 
 32
@@ -2326,12 +2330,12 @@ Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 
 Ordinanza
 
-f.143 i preparati contenenti almeno una sostanza che figura nell’allegato 7 in
+f.144 i preparati contenenti almeno una sostanza che figura nell’allegato 7 in
 un’unica concentrazione  0,1 per cento del peso;
-g.144 i preparati contenenti almeno una sostanza per la quale è stabilito un valore
-limite d’esposizione sul luogo di lavoro nella direttiva 2000/39/CE145,
-2006/15/CE146 o 2009/161/UE147.
-Art. 53148
+g.145 i preparati contenenti almeno una sostanza per la quale è stabilito un valore
+limite d’esposizione sul luogo di lavoro nella direttiva 2000/39/CE146,
+2006/15/CE147 o 2009/161/UE148.
+Art. 53149
 
 Requisiti per le schede di dati di sicurezza e la loro stesura
 
@@ -2340,7 +2344,7 @@ Requisiti per le schede di dati di sicurezza e la loro stesura
 a.
 
 per le sostanze e i preparati classificati esclusivamente secondo l’articolo 10
-capoverso 1: l’allegato II del regolamento UE-REACH nella versione modificata dall’articolo 1 numero 1 del regolamento (UE) n. 453/2010149 (corrisponde all’allegato I del regolamento (UE) n. 453/2010);
+capoverso 1: l’allegato II del regolamento UE-REACH nella versione modificata dall’articolo 1 numero 1 del regolamento (UE) n. 453/2010150 (corrisponde all’allegato I del regolamento (UE) n. 453/2010);
 
 b.
 
@@ -2360,16 +2364,16 @@ di sicurezza.
 
 4 La classificazione deve figurare nella scheda di dati di sicurezza come segue:
 
-143
 144
 145
-
 146
 
 147
 
 148
+
 149
+150
 
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
@@ -2413,10 +2417,10 @@ per i preparati etichettati secondo l’articolo 34e capoverso 1 lettera b: la
 classificazione sia secondo l’articolo 10 capoverso 1 sia secondo l’articolo
 10 capoverso 2, per il preparato e i suoi componenti.
 
-5 Il DFI può, d’intesa con il DATEC e il DFE, stabilire le conoscenze scientifiche
+5 Il DFI può, d’intesa con il DATEC e il DEFR, stabilire le conoscenze scientifiche
 
 necessarie per la stesura delle schede di dati di sicurezza.
-Art. 54150
+Art. 54151
 
 Obbligo di consegnare la scheda di dati di sicurezza
 
@@ -2457,7 +2461,7 @@ c.
 su supporto elettronico o cartaceo; su richiesta del destinatario, la scheda di
 dati di sicurezza deve essere consegnata su supporto cartaceo.
 
-Art. 55151
+Art. 55152
 
 Aggiornamento
 
@@ -2471,11 +2475,11 @@ negli ultimi 12 mesi.
 3 Il capoverso 2 non si applica alle schede di dati di sicurezza aggiornate se sono
 
 consegnate nell’ambito del commercio al dettaglio.
-150
+151
 
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
-151 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
+152 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
 
 34
@@ -2490,8 +2494,8 @@ Obbligo di conservare le schede
 
 Il destinatario professionale o commerciale è tenuto a conservare la scheda di dati di
 sicurezza fintanto che nella sua azienda si utilizza la sostanza o il preparato in questione.
-Art. 56a152
-Art. 56b a 56e153
+Art. 56a153
+Art. 56b a 56e154
 
 Titolo terzo: Obblighi dopo l’immissione sul mercato
 Capitolo 1:
@@ -2540,11 +2544,11 @@ della valutazione e della classificazione o provvedere affinché siano disponibi
 L’obbligo di conservare campioni e prove dura fintanto che il loro stato ne consente la
 valutazione.
 
-152
+153
 
 Introdotto dal n. I dell’O del 14 gen. 2009 (RU 2009 401). Abrogato dal n. I dell’O del
 10 nov. 2010, con effetto dal 1° dic. 2010 (RU 2010 5223).
-153 Introdotti dal n. I dell’O del 14 gen. 2009 (RU 2009 401). Abrogati dal n. I dell’O del
+154 Introdotti dal n. I dell’O del 14 gen. 2009 (RU 2009 401). Abrogati dal n. I dell’O del
 7 nov. 2012, con effetto dal 1° dic. 2012 (RU 2012 6103).
 
 35
@@ -2593,7 +2597,7 @@ per la sostanza in questione redige o fa redigere rapporti d’esame che esulano
 g.
 
 può procurarsi altri rapporti d’esame che esulano dal fascicolo tecnico di cui
-all’articolo 18 capoverso 2 lettera b.154
+all’articolo 18 capoverso 2 lettera b.155
 
 2 Il rappresentante esclusivo deve accertarsi che disponga di dati aggiornati, in parti-
 
@@ -2602,7 +2606,7 @@ esso rappresentati.
 3 Gli importatori che nel notificare una nuova sostanza sono rappresentati da un rap-
 
 presentante esclusivo sono tenuti a informarlo annualmente circa la quantità importata della sostanza in questione.
-Art. 60155
+Art. 60156
 
 Informazioni da sottoporre a seconda delle quantità
 
@@ -2611,7 +2615,7 @@ Informazioni da sottoporre a seconda delle quantità
 cante deve presentare all’organo di notifica le seguenti indicazioni complementari:
 a.
 
-154
+155
 
 per quantità pari o superiori a 10 tonnellate all’anno: le informazioni di cui
 all’allegato 3 numero 8 lettera b e numero 9 lettera b, nonché una relazione
@@ -2619,7 +2623,7 @@ sulla sicurezza chimica secondo l’articolo 18a;
 
 Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009
 (RU 2009 401).
-155 Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009
+156 Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009
 (RU 2009 401).
 
 36
@@ -2658,14 +2662,14 @@ notificante e, se del caso, vietare a quest’ultimo di immettere sul mercato la
 in questione.
 
 Capitolo 3: Obbligo di annuncio
-Art. 61156
+Art. 61157
 
 Sostanze e preparati soggetti all’obbligo di annuncio
 
 Il fabbricante deve comunicare all’organo di notifica le sostanze e i preparati menzionati nell’articolo 52, a prescindere dal fatto che per essi debba essere redatta una
 scheda di dati di sicurezza, entro tre mesi dalla prima immissione sul mercato.
-Art. 62 e 63157
-Art. 64158
+Art. 62 e 63158
+Art. 64159
 
 Contenuto dell’annuncio
 
@@ -2677,16 +2681,16 @@ il nome e l’indirizzo del fabbricante;
 b.
 
 il nome della persona responsabile dell’immissione sul mercato nello SEE ai
-sensi dell’articolo 10 numero 2.2 della direttiva 1999/45/CE159 o dell’arti-
+sensi dell’articolo 10 numero 2.2 della direttiva 1999/45/CE160 o dell’arti-
 
-156
+157
 
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
-157 Abrogati dal n. I dell’O del 7 nov. 2012, con effetto dal 1° dic. 2012 (RU 2012 6103).
-158 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6103 6659).
-159 Cfr. nota a piè di pagina relativa all’art. 12 cpv. 1.
+158 Abrogati dal n. I dell’O del 7 nov. 2012, con effetto dal 1° dic. 2012 (RU 2012 6103).
+159 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6103).
+160 Cfr. nota a piè di pagina relativa all’art. 12 cpv. 1.
 
 37
 
@@ -2694,10 +2698,10 @@ Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 
 Prodotti chimici
 
-colo 17 paragrafo 1 lettera a del regolamento UE-CLP160 se l’etichettatura
+colo 17 paragrafo 1 lettera a del regolamento UE-CLP161 se l’etichettatura
 non reca l’identità del fabbricante;
 
-160
+161
 
 38
 
@@ -2727,10 +2731,8 @@ per i preparati:
 5. lo stato fisico,
 6. per i preparati pericolosi per l’ambiente: la prevista quantità annuale
 immessa sul mercato secondo le categorie seguenti: meno di 1 tonnellata, tra 1 e 10 tonnellate, tra 10 e 100 tonnellate, oltre 100 tonnellate,
-7. per i preparati che contengono nanomateriali: la composizione dei
-nanomateriali, la forma delle particelle e la grandezza media dei granuli, nonché, se disponibili, la distribuzione dimensionale numerica, il
-rapporto superficie specifica-volume, la struttura cristallina, lo stato di
-aggregazione, il rivestimento e la funzionalizzazione di superficie.
+7. per i preparati che contengono nanomateriali: la composizione dei nanomateriali, la forma delle particelle e la grandezza media dei granuli,
+nonché, se disponibili, la distribuzione dimensionale numerica, il rapporto superficie specifica-volume, la struttura cristallina, lo stato di aggregazione, il rivestimento e la funzionalizzazione di superficie.
 
 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 
@@ -2738,14 +2740,14 @@ Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 
 Ordinanza
 
-Art. 65161
+Art. 65162
 
 Annuncio esaustivo
 
 Per i preparati pericolosi venduti al pubblico è necessario annunciare la composizione completa all’organo di notifica. I componenti non pericolosi possono essere
-denominati, conformemente all’allegato VI parte B della direttiva 1999/45/CE162,
+denominati, conformemente all’allegato VI parte B della direttiva 1999/45/CE163,
 con un nome che designa i principali gruppi funzionali o con un nome sostitutivo.
-Art. 66163
+Art. 66164
 
 Forma dell’annuncio e dell’annuncio esaustivo
 
@@ -2759,7 +2761,7 @@ b.
 
 in una lingua ufficiale o in inglese.
 
-Art. 67164
+Art. 67165
 
 Modifiche
 
@@ -2771,7 +2773,7 @@ tre mesi.
 effettivamente fornita diverge dalla categoria annunciata della quantità immessa sul
 mercato, occorre comunicare entro il 31 marzo dell’anno successivo la quantità
 immessa sul mercato l’anno precedente secondo le categorie menzionate nell’articolo 64 lettera c numero 6 e lettera d numero 6.
-Art. 68165
+Art. 68166
 
 Forma particolare dell’adempimento dell’obbligo di annuncio
 
@@ -2782,19 +2784,19 @@ Art. 69
 
 Eccezioni all’obbligo di annuncio
 
-Sono eccettuati dall’obbligo di annuncio secondo il presente capitolo:166
+Sono eccettuati dall’obbligo di annuncio secondo il presente capitolo:167
 
-161
 162
 163
 164
 165
 166
 167
+168
 
 a.
 
-…167
+...168
 
 b.
 
@@ -2819,25 +2821,25 @@ Abrogata dal n. I dell’O del 7 nov. 2012, con effetto dal 1° dic. 2012 (RU 20
 
 Prodotti chimici
 
-c.168 le sostanze e i preparati immessi sul mercato esclusivamente per scopi di
+c.169 le sostanze e i preparati immessi sul mercato esclusivamente per scopi di
 analisi, ricerca e formazione o usati nella relativa ricerca e sviluppo;
-d.169 le sostanze e i preparati esclusivamente impiegati nelle derrate alimentari,
+d.170 le sostanze e i preparati esclusivamente impiegati nelle derrate alimentari,
 negli agenti terapeutici e negli alimenti per animali;
 e.
 
-i concimi che secondo l’ordinanza del 10 gennaio 2001170 sui concimi necessitano di un’autorizzazione dell’Ufficio federale dell’agricoltura (UFAG)
+i concimi che secondo l’ordinanza del 10 gennaio 2001171 sui concimi necessitano di un’autorizzazione dell’Ufficio federale dell’agricoltura (UFAG)
 o devono essere notificati all’UFAG;
 
-f.171 gli esplosivi e i pezzi pirotecnici che sottostanno all’obbligo d’autorizzazione secondo l’ordinanza del 27 novembre 2000172 sugli esplosivi;
-g.173 le sostanze acquistate in Svizzera;
-h.174 i preparati acquistati in Svizzera e forniti in un imballaggio diverso da quello
+f.172 gli esplosivi e i pezzi pirotecnici che sottostanno all’obbligo d’autorizzazione secondo l’ordinanza del 27 novembre 2000173 sugli esplosivi;
+g.174 le sostanze acquistate in Svizzera;
+h.175 i preparati acquistati in Svizzera e forniti in un imballaggio diverso da quello
 previsto dal fabbricante originario, se:
 1. il nome commerciale, la composizione e l’impiego sono invariati, e
 2. il nome del fabbricante originario è pure indicato;
-i.175 le miscele di gas composte esclusivamente di gas annunciati;
-j.176 i preparati non pericolosi in imballaggi che non superano 200 ml di contenuto, se sono fabbricati in Svizzera e forniti direttamente dal fabbricante al
+i.176 le miscele di gas composte esclusivamente di gas annunciati;
+j.177 i preparati non pericolosi in imballaggi che non superano 200 ml di contenuto, se sono fabbricati in Svizzera e forniti direttamente dal fabbricante al
 consumatore finale;
-k.177 i preparati immessi in commercio in quantità inferiori a 100 kg all’anno ed
+k.178 i preparati immessi in commercio in quantità inferiori a 100 kg all’anno ed
 esclusivamente per utilizzatori professionali.
 
 Titolo quarto: Utilizzazione di sostanze, preparati e oggetti
@@ -2853,7 +2855,6 @@ smaltimento indicati dal fabbricante.
 2 Le informazioni che figurano sull’imballaggio e sulla scheda di dati di sicurezza
 
 devono essere rispettate.
-168
 169
 170
 171
@@ -2863,6 +2864,7 @@ devono essere rispettate.
 175
 176
 177
+178
 
 40
 
@@ -2936,7 +2938,7 @@ devono essere custoditi separatamente.
 possono essere travasati e custoditi soltanto in contenitori che adempiono i seguenti
 requisiti:
 
-178
+179
 
 a.
 
@@ -2950,14 +2952,14 @@ e
 
 c.
 
-la natura dell’imballaggio deve essere conforme all’articolo 35.178
+la natura dell’imballaggio deve essere conforme all’articolo 35.179
 
 Introdotto dal n. I dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 821).
 
 41
 
 813.11
-Art. 73179
+Art. 73180
 
 Prodotti chimici
 
@@ -2980,7 +2982,7 @@ forma e il contenuto della comunicazione.
 
 soddisfare, in particolare in materia di qualifiche professionali e di competenze
 aziendali.
-Art. 75180
+Art. 75181
 
 Pubblicità
 
@@ -2998,18 +3000,18 @@ una forma comprensibile a tutti e ben leggibile o udibile.
 4 Il capoverso 3 si applica anche ai preparati etichettati secondo l’allegato 1 numero
 
 5 della presente ordinanza o secondo l’articolo 25 paragrafo 6 del regolamento
-UE-CLP181.
+UE-CLP182.
 5 Le sostanze e i preparati non possono essere pubblicizzati per un impiego per il
 
 quale non possono essere immessi sul mercato.
 
-179
+180
 
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
-180 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
+181 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
-181 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+182 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 
 42
 
@@ -3018,8 +3020,8 @@ Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 Ordinanza
 
 Capitolo 2:
-Utilizzazione di sostanze e preparati pericolosi dei gruppi 1 e 2182
-Art. 76183
+Utilizzazione di sostanze e preparati pericolosi dei gruppi 1 e 2183
+Art. 76184
 
 Sostanze e preparati pericolosi dei gruppi 1 e 2
 
@@ -3028,7 +3030,7 @@ Sostanze e preparati pericolosi dei gruppi 1 e 2
 parati:
 a.
 
-la cui etichettatura secondo il regolamento UE-CLP184 reca almeno un elemento di cui all’allegato 6 numero 1.1 della presente ordinanza; oppure
+la cui etichettatura secondo il regolamento UE-CLP185 reca almeno un elemento di cui all’allegato 6 numero 1.1 della presente ordinanza; oppure
 
 b.
 
@@ -3047,7 +3049,7 @@ b.
 che non sono ancora etichettati secondo il regolamento UE-CLP e la cui etichettatura reca almeno un elemento elencato all’allegato 6 numero 2.2 della
 presente ordinanza.
 
-Art. 77185
+Art. 77186
 
 Conservazione
 
@@ -3060,7 +3062,7 @@ siano accessibili a persone non autorizzate.
 3 Le sostanze e i preparati dei gruppi 1 e 2 che non sono forniti a titolo commerciale
 
 possono essere travasati e conservati soltanto in contenitori etichettati con i corrispondenti simboli di pericolo o pittogrammi di pericolo.
-Art. 78186
+Art. 78187
 
 Esclusione della vendita a libero servizio
 
@@ -3069,11 +3071,11 @@ Esclusione della vendita a libero servizio
 dita a libero servizio.
 2 Il capoverso 1 non si applica ai carburanti.
 
-182
 183
 184
 185
 186
+187
 
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
@@ -3091,7 +3093,7 @@ Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 
 Prodotti chimici
 
-Art. 79187
+Art. 79188
 
 Limitazioni della fornitura
 
@@ -3104,7 +3106,7 @@ ciale soltanto a persone maggiorenni.
 sostanze o preparati a titolo professionale o commerciale.
 4 I capoversi 1 e 2 non si applicano ai carburanti.
 
-Art. 80188
+Art. 80189
 
 Obblighi particolari concernenti la fornitura
 
@@ -3135,11 +3137,11 @@ le sostanze e i preparati del gruppo 1 a un consumatore finale professionale;
 
 b.
 
-le sostanze e i preparati del gruppo 2 al pubblico.189
+le sostanze e i preparati del gruppo 2 al pubblico.190
 
 2 Il DFI può disciplinare:
 
-187
+188
 
 a.
 
@@ -3153,9 +3155,9 @@ conoscenze specifiche.
 
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
-188 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6103).
 189 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6103).
+190 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
 
 44
@@ -3164,14 +3166,12 @@ Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 
 Ordinanza
 
-3 L’articolo
+3
+L’articolo 11 dell’ordinanza del 18 maggio 2005191 sulla riduzione dei rischi inerenti ai prodotti chimici (ORRPChim) si applica per analogia.192
 
-11 dell’ordinanza del 18 maggio 2005190 sulla riduzione dei rischi
-inerenti ai prodotti chimici (ORRPChim) si applica per analogia.191
+4 Il capoverso 1 non si applica ai carburanti.193
 
-4 Il capoverso 1 non si applica ai carburanti.192
-
-Art. 82193
+Art. 82194
 
 Furto, perdita, erronea immissione sul mercato
 
@@ -3206,13 +3206,13 @@ vendite, ritiro dal mercato o richiamo del prodotto.
 
 4 L’autorità cantonale decide se avvertire l’opinione pubblica su eventuali pericoli.
 
-Art. 83194
+Art. 83195
 
 Campioni
 
 Le sostanze e i preparati dei gruppi 1 e 2 possono essere forniti a scopi pubblicitari
 soltanto a utilizzatori professionali o commerciali.
-Art. 83a195
+Art. 83a196
 
 Sostanze e preparati destinati all’autodifesa
 
@@ -3224,19 +3224,19 @@ si applicano per analogia gli articoli 77, 79 capoversi 2 e 3, 80 capoversi 2 e 
 
 vendita a libero servizio.
 
-190
 191
 192
 193
+194
 
 RS 814.81
 Introdotto dal n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009 (RU 2009 401).
 Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6103).
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
-194 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
+195 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
-195 Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6103).
+196 Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6103).
 
 45
 
@@ -3244,19 +3244,19 @@ Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 
 Prodotti chimici
 
-Capitolo 3:196 Utilizzazione di sostanze estremamente preoccupanti
+Capitolo 3:197 Utilizzazione di sostanze estremamente preoccupanti
 Art. 83b
 
 Elenco delle sostanze estremamente preoccupanti
 
-1 Le sostanze di cui all’articolo 57 del regolamento UE-REACH197 sono considerate
+1 Le sostanze di cui all’articolo 57 del regolamento UE-REACH198 sono considerate
 
 estremamente preoccupanti se sono inserite nell’allegato 7 (elenco delle sostanze
 candidate).
 2 L’UFAM decide d’intesa con l’UFSP e la SECO se una sostanza dell’elenco delle
 
 sostanze candidate che figurano nell’allegato XIV del regolamento UE-REACH è
-ripresa nell’allegato 1.17 dell’ORRPChim198.
+ripresa nell’allegato 1.17 dell’ORRPChim199.
 Art. 83c
 
 Oggetti contenenti sostanze estremamente preoccupanti
@@ -3293,12 +3293,12 @@ Registro dei prodotti
 
 nel campo d’applicazione di un’ordinanza elencata qui appresso:
 
-196
 197
 198
 199
 200
 201
+202
 
 46
 
@@ -3308,15 +3308,15 @@ la presente ordinanza;
 
 b.
 
-l’ORRPChim 199 sulla riduzione dei rischi inerenti ai prodotti chimici;
+l’ORRPChim 200 sulla riduzione dei rischi inerenti ai prodotti chimici;
 
 c.
 
-l’ordinanza del 18 maggio 2005200 sui biocidi;
+l’ordinanza del 18 maggio 2005201 sui biocidi;
 
 d.
 
-l’ordinanza del 18 maggio 2005201 sui prodotti fitosanitari.
+l’ordinanza del 18 maggio 2005202 sui prodotti fitosanitari.
 
 Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6103).
 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
@@ -3423,18 +3423,18 @@ relativi a sostanze, preparati e oggetti:
 a.
 
 i dati rilevati dall’UFAG in base:
-1. all’ordinanza del 10 gennaio 2001202 sui concimi,
-2. all’ordinanza del 26 maggio 1999203 sugli alimenti per animali,
-3. all’ordinanza del 18 maggio 2005204 sui prodotti fitosanitari;
+1. all’ordinanza del 10 gennaio 2001203 sui concimi,
+2. all’ordinanza del 26 maggio 1999204 sugli alimenti per animali,
+3. all’ordinanza del 18 maggio 2005205 sui prodotti fitosanitari;
 
 b.
 
 i dati relativi a sostanze estranee e componenti di derrate alimentari e a
 sostanze contenute in oggetti d’uso, che sono stati rilevati dall’UFSP e
 dall’Ufficio federale di veterinaria in base all’ordinanza del 1° marzo
-1995205 sulle derrate alimentari;
+1995206 sulle derrate alimentari;
 
-c.206 i dati dell’Amministrazione federale delle dogane provenienti dalle dichiarazioni doganali
+c.207 i dati dell’Amministrazione federale delle dogane provenienti dalle dichiarazioni doganali
 d.
 
 i dati rilevati dalla SECO, dall’Istituto svizzero di assicurazione contro gli
@@ -3448,7 +3448,7 @@ i dati rilevati dal Centro d’informazione tossicologica (art. 91);
 f.
 
 i dati rilevati dagli organi d’esame secondo l’articolo 12 capoverso 3
-dell’ORRPChim 207;
+dell’ORRPChim 208;
 
 g.
 
@@ -3463,15 +3463,15 @@ Scambio di informazioni e di dati
 zione, per quanto necessario per adempiere i loro compiti, i dati che hanno rilevato o
 fatto rilevare sulla base della presente ordinanza o di altri atti normativi che disciplinano la protezione dell’essere umano o dell’ambiente da sostanze, preparati od
 oggetti. A tal fine possono allestire procedure di richiamo automatizzate.
-202
 203
-
 204
 
 205
 
 206
+
 207
+208
 
 48
 
@@ -3517,7 +3517,7 @@ alle autorità cantonali conformemente al capoverso 2;
 
 d.
 
-al Centro d’informazione tossicologica (art. 91).208
+al Centro d’informazione tossicologica (art. 91).209
 
 3 In taluni casi, l’organo di notifica e i servizi di valutazione possono trasmettere dati
 
@@ -3526,7 +3526,7 @@ capoverso 2, se ne hanno bisogno per adempiere i loro compiti.
 4 La trasmissione secondo i capoversi 2, 2bis e 3 di dati confidenziali concernenti la
 composizione di preparati è ammessa soltanto se è richiesta da un’autorità preposta
 al perseguimento penale o se serve a rispondere a quesiti di carattere medico, in
-particolare nei casi d’urgenza, o per far fronte a un pericolo che minaccia direttamente la vita o la salute dell’essere umano o l’ambiente.209
+particolare nei casi d’urgenza, o per far fronte a un pericolo che minaccia direttamente la vita o la salute dell’essere umano o l’ambiente.210
 5 I Cantoni informano l’organo di notifica circa i risultati di rilevamenti e chiari-
 
 menti relativi alla qualità dell’aria all’interno di locali e gli trasmettono i dati pertinenti a loro disposizione.
@@ -3541,8 +3541,8 @@ denziali ad autorità ed istituzioni estere nonché a organizzazioni internazion
 
 ziali quando:
 
-208
 209
+210
 
 a.
 
@@ -3633,15 +3633,15 @@ Centro d’informazione tossicologica
 svizzero d’informazione tossicologica (CSIT).
 2 L’UFSP conclude con il CSIT una convenzione sull’ammontare degli indennizzi
 
-per le prestazioni da esso fornite secondo l’articolo 30 capoverso 2 LPChim.210
+per le prestazioni da esso fornite secondo l’articolo 30 capoverso 2 LPChim.211
 Art. 92
 
 Commissione di esperti per i prodotti chimici
 
-1 Il DFI può, d’intesa con il DATEC e il DFE, nominare una commissione di esperti
+1 Il DFI può, d’intesa con il DATEC e il DEFR, nominare una commissione di
 
-per i prodotti chimici.
-210
+esperti per i prodotti chimici.
+211
 
 50
 
@@ -3661,7 +3661,7 @@ consumatori e delle cerchie interessate.
 nelle questioni essenziali della legislazione e dell’esecuzione nel settore delle
 sostanze e dei preparati ed è autorizzata a formulare proposte. Per la consulenza può
 avvalersi di periti esterni.
-Art. 93211
+Art. 93212
 
 Sezione 2: Controllo delle vecchie sostanze
 Art. 94
@@ -3678,7 +3678,7 @@ b.
 sono oggetto di un programma internazionale di beni potenzialmente riciclabili.
 
 2 Se una vecchia sostanza è oggetto di controllo, l’organo di notifica esige da tutti i
-fabbricanti interessati, su richiesta di un servizio di valutazione, le seguenti indicazioni:212
+fabbricanti interessati, su richiesta di un servizio di valutazione, le seguenti indicazioni:213
 
 a.
 
@@ -3697,19 +3697,19 @@ d.
 
 i dati relativi alle quantità immesse sul mercato dal fabbricante;
 
-e.213 ove disponibili e se possono essere acquisiti dal notificante con un onere
+e.214 ove disponibili e se possono essere acquisiti dal notificante con un onere
 sopportabile: il fascicolo di registrazione presentato all’Agenzia europea per
 le sostante chimiche.
 3 Su domanda di un servizio di valutazione, l’organo di notifica esige da uno dei
 
 fabbricanti chiarimenti o esami. Dei costi sopportati dal fabbricante rispondono solidalmente tutti i fabbricanti.
 
-211
+212
 
 Abrogato dal n. I 7.2 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
-212 Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009
+213 Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009
 (RU 2009 401).
-213 Introdotta dal n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009 (RU 2009 401).
+214 Introdotta dal n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009 (RU 2009 401).
 
 51
 
@@ -3776,7 +3776,7 @@ richiesta di un servizio di valutazione, l’ulteriore fornitura delle sostanze,
 7 Per i prodotti cosmetici e le sostanze di partenza e gli additivi esclusivamente
 
 destinati a tal fine, il servizio competente per tali prodotti decide le misure necessarie. La partecipazione dell’UFAM è retta dagli articoli 62a e 62b della legge federale
-del 21 marzo 1997214 sull’organizzazione del Governo e dell’Amministrazione.
+del 21 marzo 1997215 sull’organizzazione del Governo e dell’Amministrazione.
 Art. 96
 
 Sorveglianza in relazione alla difesa nazionale
@@ -3784,7 +3784,7 @@ Sorveglianza in relazione alla difesa nazionale
 Per le questioni che riguardano la difesa nazionale, l’organo di notifica verifica,
 d’intesa con i servizi di valutazione, se le disposizioni della presente ordinanza sono
 rispettate.
-214
+215
 
 52
 
@@ -3810,10 +3810,10 @@ fermare la merce alla dogana e a ricorrere alle altre autorità esecutive second
 presente ordinanza. Queste ultime procedono a ulteriori chiarimenti e prendono le
 misure del caso.
 
-Sezione 3a:215 Adeguamenti agli atti normativi europei
+Sezione 3a:216 Adeguamenti agli atti normativi europei
 Art. 97a
 D’intesa con l’UFAM e la SECO, l’UFSP adegua l’allegato 7. Prende in considerazione le modifiche dell’«elenco delle sostanze candidate all’eventuale inclusione nell’allegato XIV del regolamento (CE) n. 1907/2006» secondo l’articolo 59
-paragrafo 1 del regolamento UE-REACH216.
+paragrafo 1 del regolamento UE-REACH217.
 
 Sezione 4: Delega di compiti e competenze a terzi
 Art. 98
@@ -3840,11 +3840,11 @@ d.
 
 alla valutazione dei rischi secondo l’articolo 16 LPChim.
 
-215
+216
 
 Introdotta dal n. I dell’O del 14 gen. 2009 (RU 2009 401). Nuovo testo giusta il n. I
 dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6103).
-216 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+217 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 
 53
 
@@ -3856,7 +3856,7 @@ Sezione 5: Emolumenti
 Art. 99
 L’obbligo di pagare emolumenti e il calcolo degli stessi per atti amministrativi delle
 autorità esecutive federali ai sensi della presente ordinanza sono retti dall’ordinanza
-del 18 maggio 2005217 sugli emolumenti in materia di prodotti chimici.
+del 18 maggio 2005218 sugli emolumenti in materia di prodotti chimici.
 
 Capitolo 2: Cantoni
 Sezione 1: Controllo successivo
@@ -3895,7 +3895,7 @@ le prescrizioni sulla pubblicità (art. 75) e i campioni (art. 83) sono rispetta
 
 f.
 
-l’obbligo di fornire informazioni durante la consegna di un oggetto contenente una sostanza estremamente preoccupante (art. 83c) è adempiuto.218
+l’obbligo di fornire informazioni durante la consegna di un oggetto contenente una sostanza estremamente preoccupante (art. 83c) è adempiuto.219
 
 Art. 101
 
@@ -3912,8 +3912,8 @@ fica.
 ne informa l’organo di notifica e le autorità competenti per le decisioni secondo
 l’articolo 102.
 
-217
 218
+219
 
 54
 
@@ -3928,7 +3928,7 @@ Ordinanza
 4 Se vi è il fondato sospetto che una classificazione sia scorretta, l’autorità preposta
 al controllo ne informa l’organo di notifica.
 
-Art. 102219
+Art. 102220
 
 Decisioni delle autorità esecutive cantonali
 
@@ -3947,13 +3947,13 @@ secondo periodo LPChim si applica per analogia.
 
 Titolo settimo: Disposizioni finali
 Capitolo 1: Disposizioni transitorie
-Art. 104 a 109220
+Art. 104 a 109221
 Art. 110
 
 Conoscenze specifiche per la fornitura e persona di contatto
 per i prodotti chimici
 
-Il DFI, d’intesa con il DATEC e il DFE, emana le disposizioni transitorie concernenti:
+Il DFI, d’intesa con il DATEC e il DEFR, emana le disposizioni transitorie concernenti:
 a.
 
 le disposizioni sulle conoscenze specifiche per la fornitura di sostanze e preparati particolarmente pericolosi;
@@ -3962,11 +3962,11 @@ b.
 
 le disposizioni sulla persona di contatto per i prodotti chimici.
 
-219
+220
 
 Nuovo testo giusta il n. I dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007
 (RU 2007 821).
-220 Abrogati dal n. I dell’O del 14 gen. 2009, con effetto dal 1° feb. 2009 (RU 2009 401).
+221 Abrogati dal n. I dell’O del 14 gen. 2009, con effetto dal 1° feb. 2009 (RU 2009 401).
 
 55
 
@@ -3974,18 +3974,18 @@ Nuovo testo giusta il n. I dell’O del 28 feb. 2007, in vigore dal 1° apr. 200
 
 Prodotti chimici
 
-Art. 110a221
-Art. 110b222
+Art. 110a222
+Art. 110b223
 
 Disposizioni transitorie relativa alla modifica del 14 gennaio 2009
 
-1 e 2 …223
+1 e 2 ...224
 3 Il fabbricante deve adempiere gli obblighi di cui all’articolo 50a di elaborare
 scenari d’esposizione entro:
 
 a.
 
-…224
+...225
 
 b.
 
@@ -3996,7 +3996,7 @@ c.
 
 1° giugno 2018 per le sostanze immesse sul mercato in quantità pari o superiore a 10 tonnellate all’anno.
 
-Art. 110c225
+Art. 110c226
 
 Disposizioni transitorie della modifica del 10 novembre 2010
 
@@ -4022,18 +4022,17 @@ b.
 
 essere forniti ai consumatori finali fino al 31 maggio 2017.
 
-3 …226
+3 ...227
 
-Art. 110d227
+Art. 110d228
 
 Disposizioni transitorie della modifica del 7 novembre 2012
 
 1 Se la modifica del 7 novembre 2012 richiede un adeguamento dell’imballaggio o
 
 dell’etichettatura, le sostanze imballate ed etichettate conformemente alle disposizioni del regolamento UE-CLP nella versione modificata da ultimo dal regolamento
-(CE) n. 790/2009228 possono:
+(CE) n. 790/2009229 possono:
 a.
-221
 222
 223
 224
@@ -4041,6 +4040,7 @@ a.
 226
 227
 228
+229
 
 56
 
@@ -4084,7 +4084,7 @@ essere forniti ai consumatori finali fino al 31 maggio 2017.
 4 La domanda di utilizzazione di un nome chimico sostitutivo di cui all’articolo 43
 
 può essere presentata nella misura prevista dall’articolo 15 della direttiva
-1999/45/CEE229 fino al 31 maggio 2015.
+1999/45/CEE230 fino al 31 maggio 2015.
 5 Per le sostanze e i preparati per i quali è stata redatta una scheda di dati di sicu-
 
 rezza in virtù del diritto previgente, il fabbricante deve adempiere il suo obbligo
@@ -4111,7 +4111,7 @@ Capitolo 2: Entrata in vigore
 Art. 111
 La presente ordinanza entra in vigore il 1° agosto 2005.
 
-229
+230
 
 Cfr. nota relativa all’art. 12 cpv. 1.
 
@@ -4121,7 +4121,7 @@ Cfr. nota relativa all’art. 12 cpv. 1.
 
 Prodotti chimici
 
-Allegato 1230
+Allegato 1231
 (art. 39, 40, 46, 47 cpv. 2 e 100 cpv. 2 lett. c)
 
 Etichettatura di preparati
@@ -4171,7 +4171,7 @@ Nocivo
 
 Corrosivo
 
-230
+231
 
 58
 
@@ -4792,7 +4792,7 @@ frase R che indichi il pericolo principale. Le combinazioni di frasi R sono cons
 
 Scelta delle frasi R
 
-1…
+1 ...
 2 Le frasi R sono attribuite in funzione dei seguenti criteri e priorità:
 
 64
@@ -4839,7 +4839,7 @@ combinata R 50/53.
 
 Eccezioni
 
-1…
+1 ...
 2 L’indicazione delle frasi R corrispondenti non è necessaria per i preparati immessi
 sul mercato in confezioni il cui contenuto non supera i 125 ml e che:
 
@@ -5216,11 +5216,11 @@ Attribuzione delle frasi S
 1 I preparati pericolosi devono essere etichettati, conformemente alla loro classi-
 
 ficazione, con le frasi S appropriate. La scelta delle frasi S è retta dall’allegato VI
-numero 6 della direttiva 67/548/CEE231.
+numero 6 della direttiva 67/548/CEE232.
 2 Per principio non possono essere assegnate più di sei frasi S. Una combinazione di
 
 frasi S equivale a una frase S.
-231
+232
 
 68
 
@@ -5264,7 +5264,7 @@ S possono essere indicate su schede informative separate.
 
 Eccezioni
 
-1…
+1 ...
 2 L’indicazione delle frasi S corrispondenti non è necessaria per i preparati immessi
 sul mercato in confezioni il cui contenuto non supera i 125 ml e che sono classificati
 come:
@@ -5363,7 +5363,7 @@ b.
 
 nel caso in cui non sia stato fissato un valore limite ai sensi della lettera a: il
 valore limite Xn secondo l’allegato II parte B della direttiva 1999/45/CE del
-Parlamento europeo e del Consiglio del 31 maggio 1999232 concernente il
+Parlamento europeo e del Consiglio del 31 maggio 1999233 concernente il
 ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati membri relative alla classificazione, all’imballaggio e all’etichettatura dei preparati pericolosi (direttiva 1999/45/CE).
 
 5 Per i preparati che recano il simbolo di pericolo C devono essere presi in consi-
@@ -5389,7 +5389,7 @@ Colle contenenti cianoacrilati
 
 zione: «Cianoacrilato. Pericolo. Si incolla alla pelle e agli occhi in pochi secondi. Da
 conservare fuori dalla portata dei bambini».
-232
+233
 
 70
 
@@ -5440,16 +5440,16 @@ Preparati sotto forma di aerosol
 
 1 Per i generatori aerosol che non rientrano nel campo d’applicazione della legge del
 
-9 ottobre 1992233 sulle derrate alimentari si applicano, oltre alle disposizioni della
+9 ottobre 1992234 sulle derrate alimentari si applicano, oltre alle disposizioni della
 presente ordinanza, gli articoli 1, 2 e 8 capoverso 1bis, come anche il paragrafo
 introduttivo del numero 2, i numeri 2.2 e 2.3 dell’allegato della direttiva
-75/324/CEE234.
+75/324/CEE235.
 2 Il nome e l’indirizzo del fabbricante devono figurare sui generatori di aerosol non
 
 pericolosi conformemente all’articolo 3 della presente ordinanza. Se un generatore
 aerosol viene importato da uno Stato membro dello SEE, il nome del fabbricante
-233
 234
+235
 
 RS 817.0
 Cfr. nota relativa all’art. 37 cpv. 4.
@@ -5461,7 +5461,7 @@ Cfr. nota relativa all’art. 37 cpv. 4.
 Prodotti chimici
 
 può essere sostituito dal nome della persona responsabile dell’immissione sul mercato relativo allo SEE, come previsto dall’articolo 10 n. 2.2 della direttiva
-1999/45/CE235.
+1999/45/CE236.
 
 5.7
 
@@ -5507,7 +5507,7 @@ frase R 67.
 2 L’indicazione di cui al capoverso 1 non è necessaria se:
 
 a.
-235
+236
 
 72
 
@@ -5703,9 +5703,9 @@ modo di eliminazione raccomandato
 
 Prodotti chimici
 
-Allegato 2236
+Allegato 2237
 
-236
+237
 
 76
 
@@ -5716,7 +5716,7 @@ Abrogato dal n. II cpv. 2 dell’O del 7 nov. 2012, con effetto dal 1° dic. 201
 
 Ordinanza
 
-Allegato 3237
+Allegato 3238
 (art. 16a, 17 cpv. 2, 18 cpv. 2 lett. b e 60 cpv. 1)
 
 Fascicolo tecnico
@@ -5779,19 +5779,19 @@ Occorre fornire le seguenti informazioni sulla sostanza:
 a.
 
 i dati conformemente all’allegato VI numero 2 del regolamento
-UE-REACH238;
+UE-REACH239;
 
 b.
 
 per i nanomateriali: i dati relativi ai componenti del nucleo e, se disponibili,
 il rivestimento e la funzionalizzazione di superficie.
 
-237
+238
 
 Introdotto dal n. II cpv. 3 dell’O del 14 gen. 2009 (RU 2009 401). Aggiornato dal
 n. II cpv. 1 delle O del 10 nov. 2010 (RU 2010 5223) e del 7 nov. 2012, in vigore dal
 1° dic. 2012 (RU 2012 6103).
-238 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+239 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 
 77
 
@@ -5838,7 +5838,7 @@ Occorre indicare:
 a.
 
 la classificazione della sostanza secondo l’articolo 8 capoverso 1 della presente ordinanza per tutte le classi e le categorie di pericolo del regolamento
-UE-CLP239; se non è stata effettuata una classificazione per una classe di
+UE-CLP240; se non è stata effettuata una classificazione per una classe di
 pericolo o una differenziazione di una classe di pericolo, occorre indicarne i
 motivi;
 
@@ -5859,7 +5859,7 @@ Occorre indicare le informazioni qui appresso, che devono coincidere con quelle 
 figurano sulla scheda di dati di sicurezza, nel caso in cui questa è richiesta secondo
 l’articolo 52:
 
-239
+240
 
 78
 
@@ -5939,13 +5939,13 @@ Informazioni sulle proprietà fisico-chimiche
 
 Occorre fornire le seguenti informazioni:
 
-240
+241
 
 a.
 
 per le quantità determinanti secondo l’articolo 16a pari o superiori a una
 tonnellata all’anno:
-1. i riassunti di prove determinanti relativi alle informazioni secondo l’allegato VII punto 7 del regolamento UE-REACH240,
+1. i riassunti di prove determinanti relativi alle informazioni secondo l’allegato VII punto 7 del regolamento UE-REACH241,
 2. per i nanomateriali: la forma delle particelle e la grandezza media dei
 granuli, nonché, se sono disponibili, la distribuzione dimensionale
 numerica, il rapporto superficie specifica-volume e lo stato di aggregazione;
@@ -5974,7 +5974,7 @@ Occorre fornire sommari esaurienti d’esame:
 a.
 
 per le quantità pari o superiori a una tonnellata all’anno: le informazioni di
-cui all’allegato VII numero 8 del regolamento UE-REACH241;
+cui all’allegato VII numero 8 del regolamento UE-REACH242;
 
 b.
 
@@ -6002,7 +6002,7 @@ Occorre fornire sommari esaurienti d’esame:
 a.
 
 per le quantità pari o superiori a una tonnellata all’anno: le informazioni di
-cui all’allegato VII numero 9 del regolamento UE-REACH242;
+cui all’allegato VII numero 9 del regolamento UE-REACH243;
 
 b.
 
@@ -6021,10 +6021,10 @@ per le quantità pari o superiori a 1000 tonnellate all’anno: oltre alle infor
 Rinuncia a taluni esami
 
 È possibile rinunciare a taluni esami di cui ai numeri 7–9 se, in applicazione dei
-criteri di cui all’allegato XI del regolamento UE-REACH243:
-241
+criteri di cui all’allegato XI del regolamento UE-REACH244:
 242
 243
+244
 
 80
 
@@ -6054,9 +6054,9 @@ la valutazione dell’esposizione consente di rinunciare a taluni esami.
 
 Prodotti chimici
 
-Allegato 4244
+Allegato 4245
 
-244
+245
 
 82
 
@@ -6067,11 +6067,11 @@ cpv. 2 dell’O del 7 nov. 2012, con effetto dal 1° dic. 2012 (RU 2012 6103).
 
 Ordinanza
 
-Allegato 5245
+Allegato 5246
 (art. 2 cpv. 4)
 
 Equivalenze di termini, prescrizioni e disposizioni particolari
-Ai fini della corretta interpretazione del regolamento UE-REACH246 e del regolamento UE-CLP247, ai quali la presente ordinanza fa riferimento, vanno applicate le
+Ai fini della corretta interpretazione del regolamento UE-REACH247 e del regolamento UE-CLP248, ai quali la presente ordinanza fa riferimento, vanno applicate le
 seguenti equivalenze di termini, prescrizioni e disposizioni particolari:
 
 1
@@ -6128,21 +6128,21 @@ Atti normativi e singole disposizioni del diritto svizzero
 
 Direttiva 86/609/CEE
 
-Legge del 16 dicembre 2005248 sulla
+Legge del 16 dicembre 2005249 sulla
 protezione degli animali
 
 Direttiva 98/8/CE
 
-Ordinanza del 18 maggio 2005249 sui
+Ordinanza del 18 maggio 2005250 sui
 biocidi
 
-245
+246
 
 Introdotto dal n. II cpv. 3 dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
-246 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 247 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-248 RS 455
+248 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+249 RS 455
 
 83
 
@@ -6156,7 +6156,7 @@ Atti normativi e singole disposizioni del diritto svizzero
 
 Direttiva 91/414/CEE
 
-Ordinanza del 12 maggio 2010250 sui
+Ordinanza del 12 maggio 2010251 sui
 prodotti fitosanitari
 
 Prescrizioni per il trasporto di merci
@@ -6169,7 +6169,7 @@ in condotta
 Decisione 95/320/CE
 
 Art. 50 cpv. 3 dell’ordinanza del
-19 dicembre 1983251 sulla prevenzione
+19 dicembre 1983252 sulla prevenzione
 degli infortuni
 
 Direttiva 98/24/EG
@@ -6186,22 +6186,22 @@ Valori limite nazionali di esposizione
 professionale
 
 Elenco dei valori limite di esposizione sui
-posti di lavoro della SUVA252
+posti di lavoro della SUVA253
 
 Direttiva 89/686/CEE
 
-Ordinanza del 19 maggio 2010253 sulla
+Ordinanza del 19 maggio 2010254 sulla
 sicurezza dei prodotti
 
 Direttiva 2008/98/CE
 
 Ordinanza tecnica del 10 dicembre
-1990254 sui rifiuti e ordinanza del 22
-giugno 2005255 sul traffico di rifiuti
+1990255 sui rifiuti e ordinanza del 22
+giugno 2005256 sul traffico di rifiuti
 
 Regolamento (CE) n. 2037/2000
 
-Allegato 1.4 ORRPChim256
+Allegato 1.4 ORRPChim257
 
 Regolamento (CE) n. 850/2004
 
@@ -6209,14 +6209,14 @@ Allegati 1.1, 1.9 e 1.16 ORRPChim
 
 Regolamento (CE) n. 689/2008
 
-Ordinanza PIC del 10 novembre 2004257
+Ordinanza PIC del 10 novembre 2004258
 
 Direttiva 96/82/CE
 
-Ordinanza del 27 febbraio 1991258 sulla
+Ordinanza del 27 febbraio 1991259 sulla
 protezione contro gli incidenti rilevanti
 
-Art. 13 del regolamento UE-REACH259
+Art. 13 del regolamento UE-REACH260
 
 Art. 34 cpv. 2
 
@@ -6224,18 +6224,18 @@ Art. 31 del regolamento UE-REACH
 
 Art. 53
 
-249
 250
 251
 252
-
 253
+
 254
 255
 256
 257
 258
 259
+260
 
 84
 
@@ -6265,11 +6265,11 @@ Art. 59 del regolamento UE-REACH
 
 Allegato 7
 
-Art. 24 del regolamento UE-CLP 260
+Art. 24 del regolamento UE-CLP 261
 
 Art. 43
 
-260
+261
 
 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 
@@ -6279,7 +6279,7 @@ Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 
 Prodotti chimici
 
-Allegato 6261
+Allegato 6262
 (art. 76)
 
 Sostanze e preparati dei gruppi 1 e 2
@@ -6287,12 +6287,12 @@ Sostanze e preparati dei gruppi 1 e 2
 1.1
 
 Sostanze e preparati etichettati secondo il regolamento
-UE-CLP262
+UE-CLP263
 Gruppo 1
 
 a.
 
-(H300)263: Mortale se ingerito, o
+(H300)264: Mortale se ingerito, o
 H310: Mortale a contatto con la pelle, o
 H330: Mortale se inalato, o
 in combinazione con
@@ -6321,14 +6321,14 @@ H311: Tossico a contatto con la pelle, o
 H331: Tossico se inalato, o
 in combinazione con
 
-261
+262
 
 combinazioni delle suddette indicazioni di pericolo
 
 Introdotto dal n. II cpv. 3 dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
-262 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-263 Non deve figurare nell’etichettatura (questo si applica alle codifiche delle indicazioni di
+263 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+264 Non deve figurare nell’etichettatura (questo si applica alle codifiche delle indicazioni di
 pericolo menzionate).
 
 86
@@ -6384,7 +6384,7 @@ Prodotti chimici
 2
 
 Sostanze e preparati non ancora etichettati secondo il
-regolamento UE-CLP264
+regolamento UE-CLP265
 
 2.1
 
@@ -6438,7 +6438,7 @@ c.
 
 R34: Provoca ustioni
 in combinazione con
-264
+265
 
 88
 
@@ -6477,7 +6477,7 @@ R32: A contatto con acidi libera gas molto tossici
 
 Prodotti chimici
 
-Allegato 7265
+Allegato 7266
 (art. 83b cpv. 1 e 97a)
 
 Elenco delle sostanze estremamente preoccupanti (elenco delle sostanze candidate)
@@ -6496,10 +6496,10 @@ ether (EGDME)
 1,3,5-Tris(oxiran-2-ylmethyl)-1,3,5-triazinane2,4,6-trione (TGIC)
 1,3,5-tris[(2S and 2R)-2,3-epoxypropyl]-1,3,5triazine-2,4,6-(1H,3H,5H)-trione (β-TGIC)
 1-Methyl-2-pyrrolidone
-2,2’-dichloro-4,4’-methylenedianiline
+2,2'-dichloro-4,4'-methylenedianiline
 2,4-Dinitrotoluene
 
-265
+266
 
 90
 
@@ -6601,7 +6601,7 @@ Toxic for reproduction
 Carcinogenic
 Carcinogenic
 
-4,4’-bis(dimethylamino)benzophenone
+4,4'-bis(dimethylamino)benzophenone
 (Michler’s ketone)
 4-(1,1,3,3-tetramethylbutyl)phenol
 
@@ -6615,14 +6615,14 @@ Carcinogenic
 
 140-66-9
 
-with ≥ 0.1 % of Michler’s ketone
-[4-[4,4’-bis(dimethylamino) benzhydryli(EC No. 202-027-5) or Michler’s
+with ≥ 0.1 % of Michler's ketone
+[4-[4,4'-bis(dimethylamino) benzhydryli(EC No. 202-027-5) or Michler's
 dene]cyclohexa-2,5-dien-1-ylidene]dimethylambase (EC No. 202-959-2)
 monium chloride (C.I. Basic Violet 3)
-with ≥ 0.1 % of Michler’s ketone
+with ≥ 0.1 % of Michler's ketone
 [4-[[4-anilino-1-naphthyl][4-(dimethylamino)
 phenyl]methylene]cyclohexa-2,5-dien-1-ylidene]
-(EC No. 202-027-5) or Michler’s
+(EC No. 202-027-5) or Michler's
 dimethylammonium chloride (C.I. Basic Blue 26) base (EC No. 202-959-2)
 Acids generated from chromium trioxide and their
 oligomers. Names of the acids and their oligomers:
@@ -6670,8 +6670,8 @@ PBT and vPvB
 2-Ethoxyethyl acetate
 2-Methoxyaniline; o-Anisidine
 2-Methoxyethanol
-4,4’-Diaminodiphenylmethane (MDA)
-4,4’-bis(dimethylamino)-4’’-(methylamino)trityl
+4,4'-Diaminodiphenylmethane (MDA)
+4,4'-bis(dimethylamino)-4''-(methylamino)trityl
 alcohol
 
 91
@@ -6679,8 +6679,8 @@ alcohol
 Informazioni complementari
 sulla sostanza
 
-with ≥ 0.1 % of Michler’s ketone
-(EC No. 202-027-5) or Michler’s
+with ≥ 0.1 % of Michler's ketone
+(EC No. 202-027-5) or Michler's
 base (EC No. 202-959-2)
 
 813.11
@@ -6739,8 +6739,6 @@ Carcinogenic[2], mutagenic[3],
 PBT and vPvB
 Carcinogenic[2], mutagenic[3],
 PBT and vPvB
-Carcinogenic[2], mutagenic[3],
-PBT and vPvB
 
 Anthracene
 Anthracene oil
@@ -6756,15 +6754,10 @@ Anthracene oil, anthracene paste
 
 Anthracene oil, anthracene paste, anthracene
 fraction
-Anthracene oil, anthracene paste,distn. lights
 
 295-275-9
 
 91995-15-2
-
-295-278-5
-
-91995-17-4
 
 92
 
@@ -6779,6 +6772,15 @@ Numero CE
 Numero CAS
 
 Motivo per l’inserimento nell’elenco
+
+Anthracene oil, anthracene paste,distn. lights
+
+295-278-5
+
+91995-17-4
+
+Carcinogenic[2], mutagenic[3],
+PBT and vPvB
 
 Anthracene oil, anthracene-low
 
@@ -6814,7 +6816,6 @@ Boric acid
 215-125-8
 201-557-4
 246-356-2
-201-553-2
 
 7778-39-4
 85-68-7
@@ -6836,7 +6837,6 @@ Boric acid
 1303-86-2
 84-74-2
 24613-89-6
-84-69-5
 
 Carcinogenic[2], mutagenic[3],
 PBT and vPvB
@@ -6860,7 +6860,6 @@ Diarsenic trioxide
 Diboron trioxide
 Dibutyl phthalate (DBP)
 Dichromium tris(chromate)
-Diisobutyl phthalate
 
 93
 
@@ -6879,7 +6878,6 @@ Carcinogenic
 Toxic for reproduction
 Toxic for reproduction
 Carcinogenic
-Toxic for reproduction
 
 813.11
 
@@ -6895,6 +6893,14 @@ Numero CE
 Numero CAS
 
 Motivo per l’inserimento nell’elenco
+
+Diisobutyl phthalate
+
+201-553-2
+
+84-69-5
+
+Toxic for reproduction
 
 Disodium tetraborate, anhydrous
 
@@ -6929,10 +6935,7 @@ Lead styphnate
 Lead sulfochromate yellow (C.I. Pigment
 Yellow 34)
 Lead(II) bis(methanesulfonate)
-N,N,N’,N’-tetramethyl-4,4’-methylenedianiline
-(Michler’s base)
-N,N-dimethylacetamide
-Pentazinc chromate octahydroxide
+N,N,N',N'-tetramethyl-4,4'-methylenedianiline
 
 231-846-0
 235-759-9
@@ -6975,15 +6978,6 @@ Carcinogenic and toxic for reproduction
 Toxic for reproduction
 Carcinogenic
 
-204-826-4
-256-418-0
-
-127-19-5
-49663-84-5
-
-Toxic for reproduction
-Carcinogenic
-
 94
 
 200-842-0
@@ -7012,16 +7006,23 @@ Numero CAS
 
 Motivo per l’inserimento nell’elenco
 
+(Michler’s base)
+N,N-dimethylacetamide
+Pentazinc chromate octahydroxide
 Phenolphthalein
 Pitch, coal tar, high temp.
 Potassium chromate
 Potassium dichromate
 
+204-826-4
+256-418-0
 201-004-7
 266-028-2
 232-140-5
 231-906-6
 
+127-19-5
+49663-84-5
 77-09-8
 65996-93-2
 7789-00-6
@@ -7069,6 +7070,8 @@ Extracted from
 Index no.
 650-017-00-8
 
+Toxic for reproduction
+Carcinogenic
 Carcinogenic
 Carcinogenic, PBT and vPvB
 Carcinogenic and mutagenic
@@ -7100,8 +7103,7 @@ of the European Parliament and
 of the Council of 16 December
 2008 on classification, labelling
 and packaging of substances and
-mixtures, and fulfil the two following conditions: a) Al2O3, SiO2 and
-ZrO2 are present within the following concentration ranges: Al2O3:
+mixtures, and fulfil the two follow-
 
 813.11
 
@@ -7122,14 +7124,16 @@ sulla sostanza
 
 Numero CE
 
+ing conditions: a) Al2O3, SiO2 and
+ZrO2 are present within the following concentration ranges: Al2O3:
 35–36 % w/w, and SiO2: 47.5–
 50 % w/w, and ZrO2:
 15–17 % w/w, b) fibres have a
 length weighted geometric mean
 diameter less two standard geometric errors of 6 or less micrometres
 (µm).
-with ≥ 0.1 % of Michler’s ketone 229-851-8
-(EC No. 202-027-5) or Michler’s
+with ≥ 0.1 % of Michler's ketone 229-851-8
+(EC No. 202-027-5) or Michler's
 base (EC No. 202-959-2)
 
 Numero CAS
