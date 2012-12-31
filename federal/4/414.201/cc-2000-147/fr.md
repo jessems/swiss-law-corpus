@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/147"
 title: "Ordonnance du 13 mars 2000 relative à la loi fédérale sur l'aide aux universités (OAU)"
 short: "OAU"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/147/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-147-20100101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/147/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-147-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi fédérale sur l’aide aux universités
 414.201
 
 (OAU)
-du 13 mars 2000 (Etat le 1er janvier 2010)
+du 13 mars 2000 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 16, al. 1, 19, al. 1 et 2, 21, al. 3 et 23 de la loi fédérale du 8 octobre 1999
@@ -66,7 +66,8 @@ RO 2000 958
 1
 RS 414.20
 2
-Nouvelle teneur selon le ch. I de l’O du 22 juin 2005 (RO 2005 2599).
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er juil. 2005
+(RO 2005 2599).
 
 1
 
@@ -80,8 +81,7 @@ Procédures de reconnaissance du droit aux subventions
 
 1 La collectivité qui a la charge de l’université ou de l’institution soumet au Dépar-
 
-tement fédéral de l’intérieur (département) la demande de reconnaissance du droit à
-une subvention.
+tement fédéral de l’économie, de la formation et de la recherche3 (DEFR) la demande de reconnaissance du droit à une subvention.
 2 La demande doit renseigner sur:
 
 a.
@@ -100,10 +100,11 @@ l’organisation et le financement de l’université ou de l’institution.
 
 qui est le siège de l’université ou de l’institution si celui-ci n’est pas l’auteur de la
 demande. Il peut ordonner, le cas échéant, une deuxième consultation.
-4 Le département prend d’entente avec la CUS les dispositions nécessaires pour que
+4 Le
 
-l’organe d’accréditation et d’assurance qualité vérifie que les conditions à la reconnaissance stipulées à l’art. 11 LAU et à l’art. 2 de la présente ordonnance sont
-réunies.
+DEFR prend d’entente avec la CUS les dispositions nécessaires pour que
+l’organe d’accréditation et d’assurance qualité vérifie que les conditions à la reconnaissance stipulées à l’art. 11 LAU et à l’art. 2 de la présente ordonnance sont réunies.
+
 5 Une institution peut être subventionnée, exceptionnellement et pour une durée
 
 déterminée, avant l’achèvement de la procédure de reconnaissance du droit aux subventions selon l’art. 11 LAU si la CUS en approuve la demande.
@@ -112,9 +113,9 @@ Art. 4
 Examen périodique
 (art. 11, LAU)
 
-1 Le département examine tous les quatre ans si les bénéficiaires des subventions
+1 Le DEFR examine tous les quatre ans si les bénéficiaires des subventions répon-
 
-répondent aux conditions stipulées à l’art. 11, al. 3, LAU.
+dent aux conditions stipulées à l’art. 11, al. 3, LAU.
 2 Les universités et institutions subventionnées sont tenues de participer à l’examen
 
 périodique de leur droit à une subvention.
@@ -123,27 +124,35 @@ Art. 5
 Mesures en cas de non respect des conditions
 (art. 11, al. 3, LAU)
 
-1 Si les conditions citées à l’art. 11 LAU ne sont pas remplies, le département avertit
+1 Si les conditions citées à l’art. 11 LAU ne sont pas remplies, le DEFR avertit les
 
-les intéressés et ordonne un nouvel examen dans les douze mois.
+intéressés et ordonne un nouvel examen dans les douze mois.
 2 Si le nouvel examen conclut que les conditions ne sont toujours pas remplies, le
 
-département peut proposer au Conseil fédéral de réduire les subventions de base.
-Celles-ci sont réduites en fonction des filières d’études qui ne satisfont pas aux conditions et du nombre des étudiants concernés. Le département consulte la CUS.
-3 Lorsque les conditions ne sont pas remplies dans plus de la moitié des filières
+DEFR peut proposer au Conseil fédéral de réduire les subventions de base. Celles-ci
+sont réduites en fonction des filières d’études qui ne satisfont pas aux conditions et
+du nombre des étudiants concernés. Le DEFR consulte la CUS.
 
-d’études, le département propose au Conseil fédéral de retirer à l’université ou à
-l’institution le droit à une subvention.
+3
 
 2
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+
 Aide aux universités. O
+
+414.201
+
+3 Lorsque les conditions ne sont pas remplies dans plus de la moitié des filières
+
+d’études, le DEFR propose au Conseil fédéral de retirer à l’université ou à
+l’institution le droit à une subvention.
 
 Titre 2
 Chapitre 1
 Art. 6
-
-414.201
 
 Subventions de base
 Calcul de la subvention
@@ -188,7 +197,7 @@ un diplôme universitaire.
 5 Les
 
 disciplines académiques sont affectées d’un coefficient conformément à
-l’accord intercantonal universitaire du 20 février 19973. Le Conseil fédéral peut
+l’accord intercantonal universitaire du 20 février 19974. Le Conseil fédéral peut
 adapter les coefficients en fonction des coûts établis (comptabilité analytique), après
 consultation de la CUS.
 6 Sont
@@ -196,7 +205,17 @@ consultation de la CUS.
 considérés comme étudiants étrangers les étudiants qui, au moment de
 l’obtention de leur certificat d’admissibilité à l’université, ont leur domicile légal à
 l’étranger.
+
+4
+
+[RO 1999 1503]
+
+3
+
+414.201
 Art. 8
+
+Haute école
 
 Répartition des subventions versées pour la recherche
 (art. 15, al. 3, LAU)
@@ -205,16 +224,6 @@ Répartition des subventions versées pour la recherche
 
 fonds que les universités ont obtenus du Fonds national suisse de la recherche scientifique, de la Commission pour la technologie et l’innovation, pour des projets de
 l’Union européenne ou de la part de tiers privés ou publics.
-3
-
-[RO 1999 1503]
-
-3
-
-414.201
-
-Haute école
-
 2 Les fonds de recherche sont pris en compte dans les proportions suivantes:
 
 a.
@@ -275,21 +284,21 @@ de référence correspond à la moyenne des années de subventionnement 1997 et
 2 Les montants forfaitaires sont alloués en proportion de la baisse des subventions
 
 subie par les petites et moyennes universités.
-3 Le département détermine sur la base du plan financier et de la baisse des subven-
-
-tions de chaque université le pourcentage annuel de l’enveloppe financière réservée
-aux moyens disponibles prévus à l’art. 15, al. 5, LAU. Il consulte la CUS.
-4 Le montant forfaitaire alloué à une université ne doit pas dépasser la baisse des
-
-subventions qu’elle a subie.
 
 4
 
 Aide aux universités. O
 
-Art. 10
-
 414.201
+
+3 Le DEFR détermine sur la base du plan financier et de la baisse des subventions de
+
+chaque université le pourcentage annuel de l’enveloppe financière réservée aux
+moyens disponibles prévus à l’art. 15, al. 5, LAU. Il consulte la CUS.
+4 Le montant forfaitaire alloué à une université ne doit pas dépasser la baisse des
+
+subventions qu’elle a subie.
+Art. 10
 
 Régime de subventionnement des institutions
 (art. 15 et 17, LAU)
@@ -313,16 +322,16 @@ Art. 11
 Contributions forfaitaires
 (art. 17, LAU)
 
-1 Le département peut, sur la base du plan pluriannuel d’une institution, allouer à
+1 Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation5 (SEFRI) peut,
 
-cette dernière des montants maximums annuels pour toute la période de subventionnement.
+sur la base du plan pluriannuel d’une institution, allouer à cette dernière des montants maximums annuels pour toute la période de subventionnement.6
 2 La contribution couvre au maximum 45 % des charges d’exploitation effectives
 
 afférentes aux tâches pour lesquelles l’institution a été reconnue.
-3 Le département peut conclure avec le bénéficiaire de la contribution un contrat de
+3 Le SEFRI peut conclure avec le bénéficiaire de la contribution un contrat de
 
 prestations qui spécifie les prestations à rendre et en particulier la manière de rendre
-compte de l’utilisation de la contribution fédérale.
+compte de l’utilisation de la contribution fédérale.7
 
 Chapitre 2
 Art. 12
@@ -336,39 +345,43 @@ Données déterminant le calcul de la subvention de base
 conformément à l’art. 6 se base sur la valeur moyenne des deux années précédentes.
 2 Le Fonds national suisse de la recherche scientifique et la Commission pour la
 
-technologie et l’innovation remettent, chaque année avant le 30 juin, au Secrétariat
-d’Etat à l’éducation et à la recherche (Secrétariat d’Etat)4 les données requises pour
-le calcul des subventions de base.
-3 Les cantons universitaires et les institutions subventionnées selon l’art. 15 LAU
+technologie et l’innovation remettent, chaque année avant le 30 juin, au SEFRI, les
+données requises pour le calcul des subventions de base.
 
-remettent, chaque année avant le 30 juin, au Secrétariat d’Etat un relevé des fonds
-qu’ils touchent pour des projets de l’Union européenne ainsi que le nombre de
-projets/mois en équivalents plein-temps.
+5
 
-4
+6
+7
 
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
-modification dans tout le présent texte.
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+RO 2012 3407
+RO 2012 3407
 
 5
 
 414.201
-Art. 13
 
 Haute école
+
+3 Les cantons universitaires et les institutions subventionnées selon l’art. 15 LAU
+
+remettent, chaque année avant le 30 juin, au SEFRI un relevé des fonds qu’ils touchent pour des projets de l’Union européenne ainsi que le nombre de projets/mois en
+équivalents plein-temps.
+Art. 13
 
 Fixation et versement des subventions de base
 (art. 14 et 15, LAU)
 
-1 Le Secrétariat d’Etat établit sur la base des renseignements recueillis et des don-
+1 Le SEFRI établit sur la base des renseignements recueillis et des données statisti-
 
-nées statistiques des deux années précédentes la subvention de base allouée à chacun
-des ayants droit.
-2 Le département fixe les subventions de base par voie de décision.
-3 Les ayants droit touchent en début d’année un acompte de 80 % de leur part
+ques des deux années précédentes la subvention de base allouée à chacun des ayants
+droit.
+2 Le DEFR fixe les subventions de base par voie de décision.
+3 Les ayants droit touchent en début d’année un acompte de 80 % de leur part an-
 
-annuelle calculée en fonction de la clé de répartition de l’année précédente.
+nuelle calculée en fonction de la clé de répartition de l’année précédente.
 
 Titre 3
 Chapitre 1
@@ -460,11 +473,7 @@ collectivités non commerciales qui contribuent de façon notable au financement
 contrat passé avec la collectivité assumant la charge principale.
 2 Sont déductibles des dépenses propres:
 
-a.
-
-les frais pour lesquels la Confédération ou une institution financée par elle a
-déjà versé une subvention à un autre titre;
-
+a.8 les contributions versées à un autre titre par la Confédération ou une institution financée par elle;
 b.
 
 les recettes régulières nettes ou revenus commerciaux, capitalisés, provenant
@@ -481,12 +490,16 @@ contribution.
 
 truction de logements, valable au moment de l’allocation de la contribution, ou un
 indice national reconnu par les organes fédéraux chargés des constructions. Le
-département détermine l’indice de référence; celui-ci est appliqué de manière uniforme.
+DEFR détermine l’indice de référence; celui-ci est appliqué de manière uniforme.
+
+8
+
+RO 2011 1629
 
 7
 
 414.201
-Art. 185
+Art. 189
 
 Haute école
 
@@ -529,7 +542,7 @@ Dépenses donnant droit à la contribution
 donnent droit à une contribution. Les frais liés aux travaux supplémentaires de planification et d’élaboration de variantes ainsi que ceux des concours d’architecture,
 dans la mesure où ils sont appropriés, peuvent donner droit à une contribution en
 même temps que le projet de construction à condition qu’ils aient été entrepris avec
-l’accord préalable du Secrétariat d’Etat ou à son initiative.
+l’accord préalable du SEFRI ou à son initiative.
 2 Lorsqu’il s’agit de bâtiments polyvalents, seules les parties qui répondent à des
 
 besoins universitaires donnent droit à une contribution.
@@ -538,13 +551,12 @@ besoins universitaires donnent droit à une contribution.
 à la contribution en tant que partie intégrante de la construction si elles répondent à
 un besoin universitaire essentiel.
 
-5
+9
 
 8
 
-Nouvelle teneur selon le ch. I 2 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
+Nouvelle teneur selon le ch. I 2 de l’O du 7 nov. 2007 (Réforme de la péréquation
+financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
 
 Aide aux universités. O
 
@@ -618,7 +630,7 @@ Haute école
 
 Calcul des forfaits
 
-1 Le département, en dernier ressort:
+1 Le DEFR, en dernier ressort:
 
 a.
 
@@ -823,8 +835,7 @@ Dépôt de la demande
 
 1 La collectivité qui a la charge d’une université ou d’une institution reconnue ayant
 
-droit aux contributions introduit la procédure d’allocation en soumettant une
-demande au Secrétariat d’Etat. Celle-ci doit renseigner sur:
+droit aux contributions introduit la procédure d’allocation en soumettant une demande au SEFRI. Celle-ci doit renseigner sur:
 a.
 
 le but et la nature du projet d’investissement;
@@ -847,12 +858,11 @@ les dépenses prévues et le financement.
 
 2 Lorsque la demande concerne un investissement supérieur à 10 millions de francs,
 
-l’ayant droit en soumet l’avant-projet à l’examen du Secrétariat d’Etat.
+l’ayant droit en soumet l’avant-projet à l’examen du SEFRI.
 3 Aussitôt que le requérant dispose d’un projet de construction et que ce dernier a été
 
 adopté, au moins provisoirement, par l’autorité politique compétente, il le soumet au
-Secrétariat d’Etat. Il calcule les dépenses totales d’après le niveau le plus récent des
-coûts.
+SEFRI. Il calcule les dépenses totales d’après le niveau le plus récent des coûts.
 Art. 33
 
 Allocation de la contribution
@@ -861,9 +871,11 @@ Allocation de la contribution
 1 La décision d’allouer la contribution est prise après que l’ayant droit a pris la ferme
 
 décision de réaliser le projet, mais en règle générale avant que les travaux ne débutent ou que l’investissement ne soit réalisé.
-2 Le Secrétariat d’Etat peut autoriser la mise en chantier ou la réalisation d’une
-acquisition avant de rendre sa décision si le demandeur subirait un préjudice important du fait de devoir attendre les conclusions de l’examen de sa demande.
-L’autorisation ne donne pas droit à une contribution.
+2 Le SEFRI peut autoriser la mise en chantier ou la réalisation d’une acquisition
+
+avant de rendre sa décision si le demandeur subirait un préjudice important du fait
+de devoir attendre les conclusions de l’examen de sa demande. L’autorisation ne
+donne pas droit à une contribution.
 3 Aucune contribution n’est accordée au requérant s’il commence une construction
 
 ou effectue des acquisitions sans une décision de subventionnement ou une autorisation spéciale.
@@ -872,12 +884,12 @@ Art. 34
 Compétences pour allouer les contributions
 (art. 19, al. 3, LAU)
 
-1 Le département décide de l’allocation des contributions égales ou supérieures à
+1 Le
 
+DEFR décide de l’allocation des contributions égales ou supérieures à
 5 millions de francs.
-2 Le Secrétariat d’Etat décide de l’allocation des contributions d’un montant infé-
 
-rieur.
+2 Le SEFRI décide de l’allocation des contributions d’un montant inférieur.
 
 13
 
@@ -906,8 +918,7 @@ Modifications de projets
 
 1 Les modifications de projets importantes ou génératrices de frais supplémentaires
 
-donnant droit à la contribution doivent être approuvées par le Secrétariat d’Etat
-avant leur exécution.
+donnant droit à la contribution doivent être approuvées par le SEFRI avant leur exécution.
 2 Une modification de projet est considérée comme importante lorsque:
 
 a.
@@ -930,8 +941,7 @@ Obligation particulière d’informer dans le cas de constructions
 (art. 19, al. 1, LAU)
 
 Lorsque la procédure de paiement s’effectue selon l’art. 42, l’ayant droit fournit au
-Secrétariat d’Etat, en vue de l’adaptation périodique des éléments forfaitaires, de la
-détermination des taux maxima et de la tenue de la statistique des subventions:
+SEFRI, en vue de l’adaptation périodique des éléments forfaitaires, de la détermination des taux maxima et de la tenue de la statistique des subventions:
 a.
 
 un tableau des coûts définitifs probables et les plans d’exécution, en même
@@ -1024,11 +1034,10 @@ Art. 40
 Paiements partiels
 (art. 19, al. 2, LAU)
 
-1 Lorsque les travaux de construction durent plus d’une année, le Secrétariat d’Etat
+1 Lorsque les travaux de construction durent plus d’une année, le SEFRI verse, sur
 
-verse, sur demande, des acomptes jusqu’à concurrence de 80 % du montant alloué,
-selon l’état d’avancement des travaux et dans les limites du crédit de paiement
-autorisé.
+demande, des acomptes jusqu’à concurrence de 80 % du montant alloué, selon l’état
+d’avancement des travaux et dans les limites du crédit de paiement autorisé.
 2 Lorsque la décision d’allocation porte sur un projet de construction exécuté en plu-
 
 sieurs étapes ou composé de plusieurs objets distincts, la contribution partielle peut
@@ -1047,13 +1056,11 @@ de contribution définitive
 
 1 L’ayant droit introduit la procédure de paiement (demande de paiement final) en
 
-annonçant au Secrétariat d’Etat la mise en exploitation du bâtiment nouveau, transformé ou rénové et lui transmet en même temps les documents nécessaires au
-contrôle. Un bâtiment est réputé mis en exploitation lorsque sa pleine utilisation aux
-fins universitaires est effective.
-2 Le Secrétariat d’Etat examine si le bâtiment réalisé correspond au projet et aux
+annonçant au SEFRI la mise en exploitation du bâtiment nouveau, transformé ou rénové et lui transmet en même temps les documents nécessaires au contrôle. Un bâtiment est réputé mis en exploitation lorsque sa pleine utilisation aux fins universitaires est effective.
+2 Le SEFRI examine si le bâtiment réalisé correspond au projet et aux éventuelles
 
-éventuelles modifications de projet approuvées et s’il est utilisé aux fins mentionnées dans la requête. Si le résultat de l’examen est positif, la contribution est versée
-selon les art. 26 et 43.
+modifications de projet approuvées et s’il est utilisé aux fins mentionnées dans la requête. Si le résultat de l’examen est positif, la contribution est versée selon les
+art. 26 et 43.
 Art. 42
 
 Paiement final pour les projets de construction au bénéfice d’une
@@ -1063,12 +1070,12 @@ immobiliers
 
 1 L’ayant droit introduit la procédure de paiement en soumettant le décompte final
 
-au Secrétariat d’Etat. Lorsqu’il s’agit de constructions, il y joint les plans
-d’exécution.
-2 Le Secrétariat d’Etat vérifie que le décompte final est complet et exact puis effec-
+au SEFRI. Lorsqu’il s’agit de constructions, il y joint les plans d’exécution.
+2 Le SEFRI vérifie que le décompte final est complet et exact puis effectue le verse-
 
-tue le versement.
-Le Secrétariat d’Etat règle dans ses directives les modalités de l’examen en collaboration avec l’organe de la Confédération compétent pour les constructions.
+ment.
+Le SEFRI règle dans ses directives les modalités de l’examen en collaboration avec
+l’organe de la Confédération compétent pour les constructions.
 Art. 43
 
 Echéance de paiement des contributions aux investissements
@@ -1077,7 +1084,7 @@ Echéance de paiement des contributions aux investissements
 
 ments non immobiliers sont payables dans les trois mois et celles versées pour les
 constructions dans les douze mois à compter du jour où l’ayant droit a déposé au
-Secrétariat d’Etat une demande de paiement final accompagnée des pièces justificatives complètes.
+SEFRI une demande de paiement final accompagnée des pièces justificatives complètes.
 2 La date de la décision d’allocation fixant le montant définitif de la contribution
 détermine l’échéance de paiement la plus rapprochée.
 
@@ -1104,9 +1111,8 @@ Aide aux universités. O
 
 c.
 
-autres constructions: trente ans. Le département peut exceptionnellement
-réduire la durée d’affectation à vingt ans à la condition que les constructions
-soient encore utilisées à des tâches universitaires.
+autres constructions: trente ans. Le DEFR peut exceptionnellement réduire la
+durée d’affectation à vingt ans à la condition que les constructions soient encore utilisées à des tâches universitaires.
 
 Titre 4
 Art. 45
@@ -1198,9 +1204,7 @@ Haute école
 la durée du projet et la durée du subventionnement (période pendant laquelle
 la contribution est versée).
 
-3 Le Secrétariat d’Etat est responsable de la gestion du crédit, de la révision et du
-
-controlling.
+3 Le SEFRI est responsable de la gestion du crédit, de la révision et du controlling.
 4 Il établit les décisions de paiement sur la base des décisions de la CUS.
 5 Les effets des contributions fédérales font l’objet d’une évaluation après l’achève-
 
@@ -1210,7 +1214,7 @@ Art. 47
 
 Compétences
 
-Le département peut régler par voie d’ordonnance les modalités de l’exécution.
+Le DEFR peut régler par voie d’ordonnance les modalités de l’exécution.
 
 Titre 5
 
@@ -1230,12 +1234,12 @@ b.
 
 la Conférence suisse des recteurs et présidents.
 
-2 Le département alloue à ces institutions une contribution qui n’excède pas 50 % de
+2 Le DEFR alloue à ces institutions une contribution qui n’excède pas 50 % de leurs
 
-leurs charges d’exploitation.
+charges d’exploitation.
 3 Le budget, les comptes et le rapport d’activité sont présentés chaque année au
 
-département.
+DEFR.
 
 Titre 6
 
@@ -1266,7 +1270,7 @@ Aide aux universités. O
 
 2 Le plan pluriannuel tient compte des objectifs de la politique suisse en matière de
 
-recherche conformément à l’art. 20 de la loi du 7 octobre 1983 sur la recherche6.
+recherche conformément à l’art. 20 de la loi du 7 octobre 1983 sur la recherche10.
 3 Le plan pluriannuel présente les principales données des projets de développement
 
 envisagés par les hautes écoles universitaires et les institutions reconnues et chiffre
@@ -1275,22 +1279,20 @@ Art. 51
 
 Coordination des grands projets d’investissement
 
-Le département détermine d’entente avec la CUS les domaines universitaires dans
-lesquels les projets d’investissements supérieurs à 10 millions de francs prévus pour
-la période de subventionnement suivante doivent être coordonnés en prévision d’une
-répartition des tâches.
+Le DEFR détermine d’entente avec la CUS les domaines universitaires dans lesquels
+les projets d’investissements supérieurs à 10 millions de francs prévus pour la période de subventionnement suivante doivent être coordonnés en prévision d’une répartition des tâches.
 Art. 52
 
 Données et informations
 
 1 Les cantons universitaires, les institutions reconnues et les écoles polytechniques
 
-fédérales fournissent au département, au Secrétariat d’Etat ou aux services et organes indiqués par ces derniers, tous les documents et données nécessaires à
-l’exécution de la loi.
+fédérales fournissent au DEFR, au SEFRI ou aux services et organes indiqués par
+ces derniers, tous les documents et données nécessaires à l’exécution de la loi.
 2 Ils informent la CUS de tous les projets et mesures importants en matière de politi-
 
 que universitaire.
-3 Le département renseigne la CUS et la Conférence des recteurs et présidents sur les
+3 Le DEFR renseigne la CUS et la Conférence des recteurs et présidents sur les
 
 décisions et les projets majeurs qui concernent leur mandat de coordination.
 
@@ -1306,28 +1308,34 @@ Institutions universitaires ayant droit aux subventions
 1 Les institutions suivantes, reconnues sous l’ancien droit, sont considérées comme
 
 ayants droit aux subventions selon l’art. 11 LAU jusqu’au premier examen effectué
-par le département conformément à l’art. 4:
+par le DEFR conformément à l’art. 4:
 
-6
-7
-8
+10
+11
+12
+13
 
 a.
 
-…7
+…11
 
 b.
 
-le Centre suisse de perfectionnement des professeurs de l’enseignement
-secondaire (CPS), Lucerne;
+le Centre suisse de perfectionnement des professeurs de l’enseignement secondaire (CPS), Lucerne;
 
 c.
 
-…8
+…12
+
+d.
+
+…13
 
 RS 420.1
 Abrogée par le ch. I de l’O du 28 oct. 2009, avec effet au 1er janv. 2010 (RO 2009 5555).
-Abrogée par le ch. I de l’O du 22 juin 2005 (RO 2005 2599).
+Abrogée par le ch. I de l’O du 22 juin 2005, avec effet au 1er juil. 2005
+(RO 2005 2599).
+Abrogée par le ch. I de l’O du 1er nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2730).
 
 19
 
@@ -1335,13 +1343,9 @@ Abrogée par le ch. I de l’O du 22 juin 2005 (RO 2005 2599).
 
 Haute école
 
-d.
-
-…9
-
 e.
 
-…10
+…14
 
 f.
 
@@ -1351,7 +1355,7 @@ g.
 
 l’Institut de Hautes Etudes en Administration Publique (IDHEAP), Lausanne.
 
-2 …11
+2 …15
 
 Art. 54
 
@@ -1362,7 +1366,7 @@ sous l’ancien droit
 1 Les demandes déposées avant le 31 décembre 1999 pour lesquelles la décision
 
 d’allocation n’interviendra qu’après l’entrée en vigueur de la nouvelle LAU sont
-traitées selon les dispositions de la loi fédérale du 22 mars 1991 sur l’aide aux universités12 et l’ordonnance d’exécution du 29 avril 199213.
+traitées selon les dispositions de la loi fédérale du 22 mars 1991 sur l’aide aux universités16 et l’ordonnance d’exécution du 29 avril 199217.
 2 Pour les investissements immobiliers qui ne se fondent pas sur un décret d’un par-
 
 lement cantonal, l’al. 1 s’applique uniquement si l’avancement des travaux est tel
@@ -1385,28 +1389,16 @@ Art. 56
 
 Relevé des fonds de tiers pour le calcul des subventions de base
 
-Aussi longtemps qu’une comptabilité analytique n’est pas disponible, l’Office fédéral de la statistique édicte, d’entente avec le Secrétariat d’Etat, des instructions
-concernant le relevé des fonds de tiers. Celles-ci se basent sur les travaux préparatoires en prévision de l’introduction du calcul des coûts (comptabilité analytique). Sont
-notamment considérés comme fonds de recherche de tiers privés ou publics:
+Aussi longtemps qu’une comptabilité analytique n’est pas disponible, l’Office fédéral de la statistique édicte, d’entente avec le SEFRI, des instructions concernant le
+relevé des fonds de tiers. Celles-ci se basent sur les travaux préparatoires en prévision de l’introduction du calcul des coûts (comptabilité analytique). Sont notamment
+considérés comme fonds de recherche de tiers privés ou publics:
 
-9
-10
-11
-12
-13
+14
+15
+16
+17
 
 20
-
-Abrogée par le ch. I de l’O du 1er nov. 2000 (RO 2000 2730).
-Abrogée par le ch. I de l’O du 28 oct. 2009, avec effet au 1er janv. 2010 (RO 2009 5555).
-Abrogé par le ch. I de l’O du 28 oct. 2009, avec effet au 1er janv. 2010 (RO 2009 5555).
-[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565.
-RO 2000 948 art. 24]
-[RO 1992 1035, 1993 2911, 1996 569 1647]
-
-Aide aux universités. O
-
-414.201
 
 a.
 
@@ -1417,7 +1409,17 @@ b.
 
 le parrainage de chaires;
 
+Abrogée par le ch. I de l’O du 28 oct. 2009, avec effet au 1er janv. 2010 (RO 2009 5555).
+Abrogé par le ch. I de l’O du 28 oct. 2009, avec effet au 1er janv. 2010 (RO 2009 5555).
+[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565.
+RO 2000 948 art. 24]
+[RO 1992 1035, 1993 2911, 1996 569 1647]
+
+Aide aux universités. O
+
 c.
+
+414.201
 
 les contributions provenant de fondations, de donations ou de legs, lorsqu’elles sont affectées à des activités de recherche ou de développement.
 
@@ -1428,7 +1430,7 @@ Conférence universitaire suisse
 1 Aussi longtemps que la CUS n’est pas en mesure d’accomplir ses tâches, la Confé-
 
 rence universitaire suisse au sens de l’art. 13 de la loi fédérale du 22 mars 1991 sur
-l’aide aux universités14 et l’ordonnance d’exécution y relative du 29 avril 199215
+l’aide aux universités18 et l’ordonnance d’exécution y relative du 29 avril 199219
 continue d’exercer ses fonctions.
 2 Le Conseil de la CUS, élargi d’un membre du Conseil des EPF et de deux mem-
 
@@ -1439,13 +1441,15 @@ aux séances avec voix consultative.
 3 L’organisation
 
 et l’exécution des programmes visés par l’arrêté fédéral du
-27 septembre 1999 relatif aux contributions liées à des projets en faveur des universités et des institutions universitaires pendant les années 2000 à 200316 incombent au
+27 septembre 1999 relatif aux contributions liées à des projets en faveur des universités et des institutions universitaires pendant les années 2000 à 200320 incombent au
 Conseil élargi de la CUS.
 
-4 Le département décide de l’octroi des contributions liées à des projets. Il consulte
+4 Le DEFR décide de l’octroi des contributions liées à des projets. Il consulte le
 
-le Conseil élargi de la CUS. Il peut déléguer cette décision au Secrétariat d’Etat17.
-5 Les frais d’exploitation du secrétariat de la CUS sont subventionnés par la Confédération jusqu’à concurrence de 50 % et selon la répartition des tâches avec le
+Conseil élargi de la CUS. Il peut déléguer cette décision au SEFRI.
+5 Les frais d’exploitation du secrétariat de la CUS sont subventionnés par la Confé-
+
+dération jusqu’à concurrence de 50 % et selon la répartition des tâches avec le
 secrétariat de la Conférence suisse des recteurs et présidents.
 
 Chapitre 2
@@ -1455,31 +1459,28 @@ Abrogation du droit en vigueur et entrée en vigueur
 Abrogation du droit en vigueur
 (art. 24 et 29, LAU)
 
-L’ordonnance du 29 avril 1992 relative à la loi sur l’aide aux universités18 est abrogée.
-
-14
-15
-16
-17
-18
-
-[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565. RO 2000 948
-art. 24]
-[RO 1992 1035, 1993 2911, 1996 569 1647]
-FF 2000 992
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[RO 1992 1035, 1993 2911, 1996 569 1647]
-
-21
-
-414.201
+L’ordonnance du 29 avril 1992 relative à la loi sur l’aide aux universités21 est abrogée.
 Art. 59
-
-Haute école
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2000.
 
+18
+19
+20
+21
+
+[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565. RO 2000 948
+art. 24]
+[RO 1992 1035, 1993 2911, 1996 569 1647]
+FF 2000 992
+[RO 1992 1035, 1993 2911, 1996 569 1647]
+
+21
+
+414.201
+
 22
+
+Haute école
