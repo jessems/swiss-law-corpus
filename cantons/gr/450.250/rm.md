@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "450.250"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "rm"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/51327/rm"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/51329/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9744"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ vigur il 1. da schaner 2009
 4) integrà tenor l'art. 1 cifra 7 da l'ordinaziun davart la delegaziun da cumpetenzas
 da la regenza als departaments ed als posts da servetsch, DG 170.340; entrà en
 vigur il 1. da schaner 2009
-1-1-2011
+1-1-2013
 
 1
 
@@ -128,7 +128,7 @@ vigur il 1. da schaner 2009
 
 2
 
-1-1-2011
+1-1-2013
 
 Ordinaziun da stipendis
 
@@ -183,7 +183,7 @@ vegnir furnida.
 
 da la regenza als departaments ed als posts da servetsch, DG 170.340; entrà en
 vigur il 1. da schaner 2009
-1-1-2011
+1-1-2013
 
 3
 
@@ -251,7 +251,7 @@ b) 3 000 francs per «dunsena ed alloschi tar il geniturs cun almain
 c) 2 000 francs per «dunsena ed alloschi tar ils geniturs».
 1
 
-1-1-2011
+1-1-2013
 
 Ordinaziun da stipendis
 
@@ -303,13 +303,13 @@ Art. 15
 Tar persunas che han il dretg da survegnir stipendis e che ston procurar Relaziuns
 per il mantegniment d'uffants vegnan quintads custs supplementars da spezialas:
 1. persunas che
-viver da 5 000 francs per mintga uffant.
 han il dretg da
+viver da 5 000 francs per mintga uffant.
 survegnir
 stipendis e che
 han uffants
 
-1-1-2011
+1-1-2013
 
 5
 
@@ -382,7 +382,7 @@ quintads sco entrada.
 Art. 19
 Tar persunas che han il dretg da survegnir stipendis e ch'èn maridadas e
 tar persunas che han il dretg da survegnir stipendis e che vivan en
-1-1-2011
+1-1-2013
 
 Ordinaziun da stipendis
 
@@ -441,7 +441,7 @@ remaridads
 2
 En cas da remaridaglia dals geniturs ston vegnir resguardadas las
 entradas decisivas e las facultads decisivas dals geniturs. L'entrada ch'è
-1-1-2011
+1-1-2013
 
 7
 
@@ -509,7 +509,7 @@ frequentan scolaziuns a temp parzial vegnan integrads en la repartiziun da
 la contribuziun dals geniturs mo, sche l'entrada brutta mensila na surpassa
 1
 
-1-1-2011
+1-1-2013
 
 Ordinaziun da stipendis
 
@@ -564,7 +564,7 @@ la limita per 5 000 francs per mintga uffant.
 Art. 29
 1
 In stipendi vegn per regla pajà duas giadas per onn tras il post spezialisà.
-1-1-2011
+1-1-2013
 
 Pajament e
 restituziun
@@ -618,7 +618,7 @@ concedids emprests da daners en l'ultim onn da scolaziun.
 A persunas che fan in'emprima scolaziun sin il stgalim secundar II pon
 vegnir concedids excepziunalmain emprests da daners en l'ultim onn da
 scolaziun.
-Art. 32
+Art. 32 2)
 Emprests da daners vegnan concedids mo a persunas maiorennas en
 scolaziun.
 Art. 33
@@ -629,10 +629,12 @@ cumenzament da la scolaziun e durant tut la scolaziun.
 
 da la regenza als departaments ed als posts da servetsch, DG 170.340; entrà en
 vigur il 1. da schaner 2009
+2) versiun tenor l'art. 39 da l'ordinaziun davart la protecziun d'uffants e da
+creschids, DG 215.010; entrà en vigur il 1. da schaner 2013
 
 10
 
-1-1-2011
+1-1-2013
 
 Ordinaziun da stipendis
 
@@ -695,7 +697,7 @@ contract, il pli baud dentant il cumenzament da la scolaziun.
 Emprests da daners scadan, sch'els na vegnan betg retratgs fin la finiziun
 da la scolaziun.
 
-1-1-2011
+1-1-2013
 
 11
 
@@ -764,7 +766,7 @@ Art. 42
 Las tariffas correspundan al stadi da l'index naziunal dals pretschs da
 consum da 100.5 puncts (index da basa dal december 2005).
 
-1-1-2011
+1-1-2013
 
 Ordinaziun da stipendis
 
@@ -790,6 +792,6 @@ Questa ordinaziun entra en vigur per il cumenzament da l'onn da scola Entrada en
 2) CUL 2004, FUC 3587; CUL 2006, FUC 374
 3) CUL 1978, 315; CUL 1998, 4224
 
-1-1-2011
+1-1-2013
 
 13
