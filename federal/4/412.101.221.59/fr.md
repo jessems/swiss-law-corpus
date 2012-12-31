@@ -4,22 +4,22 @@ sr: "412.101.221.59"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/125"
 title: "Ordonnance du SEFRI du 19 janvier 2011 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage de Conducteur d'appareils dans l'industrie chimique et du programme d'enseignement professionnel correspondant"
 lang: "fr"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/125/20110201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-125-20110201-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/125/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-125-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
+Ordonnance du SEFRI
 
 412.101.221.59
 
 d’abrogation du règlement d’apprentissage et d’examen
 de fin d’apprentissage de Conducteur d’appareils
-dans l’industrie chimique
-et du programme d’enseignement professionnel correspondant
-du 19 janvier 2011 (Etat le 1er février 2011)
+dans l’industrie chimique et du programme
+d’enseignement professionnel correspondant
+du 19 janvier 2011 (Etat le 1er janvier 2013)
 
-L’Office fédéral de la formation professionnelle et de la technologie
+Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)1
 arrête:
 Art. 1
 
@@ -29,12 +29,12 @@ Sont abrogés:
 a.
 
 le règlement d’apprentissage et d’examen de fin d’apprentissage du 30 mars
-19821 de Conducteur d’appareils dans l’industrie chimique;
+19822 de Conducteur d’appareils dans l’industrie chimique;
 
 b.
 
 le programme d’enseignement professionnel correspondant du 30 mars
-19822.
+19823.
 
 Art. 2
 
@@ -56,8 +56,12 @@ La présente ordonnance entre en vigueur le 1er février 2011.
 
 RO 2011 835
 1
-FF 1983 I 700
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 2
+FF 1983 I 700
+3
 FF 1983 I 700
 
 1
