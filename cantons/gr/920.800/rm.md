@@ -3,160 +3,110 @@ jurisdiction: "GR"
 number: "920.800"
 title: "Richtlinien für die Durchführung von organisierten Veranstaltungen im Wald"
 lang: "rm"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/39855/rm"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/263469/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7759"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-920.800
+Directivas per realisar occurrenzas organisadas en il guaud
 
-Directivas per realisar occurrenzas organisadas en il
-guaud
-sa basond sin l'art. 19 da la lescha chantunala davart il guaud (LCG) 1) sco
-er sin l'art. 15 da l'ordinaziun executiva tar la lescha chantunala davart il
-guaud (OCG) 2)
+dals 14-05-1996 (versiun dals 01-01-2013)
+
+sa basond sin l'art. 35 da la lescha chantunala davart il guaud (LCG)[^1] \*
+
 relaschadas da la regenza ils 14 da matg 1996
 
-I.
+# 1. Disposiziuns generalas
 
-Disposiziuns generalas
+###### Art. 1 Intent
 
-Art. 1
-Intent
-Questas directivas han l'intent:
-a) da realisar uschè ecologicamain sco pussaivel tut las occurrenzas en
-il guaud;
-b) da laschar applitgar ina pratica da permissiun uschè unitara sco
-pussaivel a las vischnancas cumpetentas per occurrenzas grondas
-organisadas en il guaud;
-c) da gidar a reglar conflicts d'utilisaziun.
-Art. 2
-1
-Questas directivas valan per occurrenzas organisadas ch'han lieu Champ
-d'applicaziun
-totalmain u parzialmain en il guaud.
-2
-Ellas èn liantas per il chantun e per las vischnancas sco er per las
-organisaturas e per ils organisaturs d'occurrenzas.
-3
-... 3)
+<sup>1</sup> Questas directivas han l'intent:
 
-II.
+- a) da realisar uschè ecologicamain sco pussaivel tut las occurrenzas en il guaud;
+- b) da laschar applitgar ina pratica da permissiun uschè unitara sco pussaivel a las vischnancas cumpetentas per occurrenzas grondas organisadas en il guaud;
+- c) da gidar a reglar conflicts d'utilisaziun.
 
-Occurrenzas/procedura
+###### Art. 2 Champ d'applicaziun
 
-Art. 3
-1
-Sco occurrenzas grondas valan, independentamain dal dumber da las Noziuns
-participantas e dals participants sco er da las aspectaturas e dals
-aspectaturs,
-occurrenzas
-organisadas
-che
-pon
-pregiuditgar
-considerablamain il guaud e sias funcziuns.
+<sup>1</sup> Questas directivas valan per occurrenzas organisadas ch'han lieu totalmain u parzialmain en il guaud.
 
-1) DG 920.100
-2) DG 920.110
-3) abolì tenor CR dals 12 da settember 2000
+<sup>2</sup> Ellas èn liantas per il chantun e per las vischnancas sco er per las organisaturas e per ils organisaturs d'occurrenzas.
 
-1
+<sup>3</sup> … \*
 
-920.800
+# 2. Occurrenzas/procedura
 
-Directivas per realisar occurrenzas organisadas en il guaud
-Per valitar, sch'i sa tracta d'ina occurrenza gronda cun obligaziun da
-dumandar ina permissiun en il senn da l'art. 19 LCG, ston las vischnancas
-resguardar – ultra dal tip da l'occurrenza, dal lieu, da la stagiun e dal
-probabel dumber da participantas e da participants sco er d'aspectaturas e
-d'aspectaturs – er las particularitads localas.
-3
-Occurrenzas cun passa 300 participantas e participants sco er
-aspectaturas ed aspectaturs valan per regla sco occurrenzas grondas.
-Occurrenzas cun passa 1 000 participantas e participants sco er
-aspectaturas ed aspectaturs medemamain occurrenzas che vegnan
-organisadas pliras giadas l'onn al medem lieu en il guaud e che
-cumpiglian passa 500 participantas e participants sco er aspectaturas ed
-aspectaturs valan en mintga cas sco occurrenzas grondas.
-4
-Tar las occurrenzas grondas quintan, independentamain dal dumber da
-participantas e participants sco er d'aspectaturas e d'aspectaturs,
-occurrenzas organisadas d'ir cun skis sper la pista, cursas d'orientaziun
-cun skis, cursas da velo da muntogna e sumegliantas occurrenzas sper las
-pistas, sper las loipas, sper las rutas, sper las sendas e sper las vias
-previsas per quai.
-5
-Sco occurrenzas grondas na valan betg occurrenzas da cursa
-d'orientaziun cun main che 500 participantas e participants sco er
-aspectaturas ed aspectaturs sco er turas organisadas.
-2
+###### Art. 3 Noziuns
 
-Criteris da
-valitaziun
+<sup>1</sup> Sco occurrenzas grondas valan, independentamain dal dumber da las participantas e dals participants sco er da las aspectaturas e dals aspectaturs, occurrenzas organisadas che pon pregiuditgar considerablamain il guaud e sias funcziuns.
 
-Consultaziun
-d'expertas e
-d'experts
+<sup>2</sup> Per valitar, sch'i sa tracta d'ina occurrenza gronda cun obligaziun da dumandar ina permissiun en il senn da l'artitgel 33 alinea 2 LCG, ston las vischnancas resguardar – ultra dal gener da l'occurrenza, dal lieu, da la stagiun e dal probabel dumber da participantas e da participants sco er d'aspectaturas e d'aspectaturs – er las particularitads localas. \*
 
-Art. 4
-1
-Las vischnancas ston examinar il lieu, la stagiun e las consequenzas
-(p.ex. aspectaturas ed aspectaturs) d'ina occurrenza gronda.
-2
-Durant ils mais d'enviern dovra la selvaschina spezialmain ses paus.
-Durant quest temp na duessan pia vegnir realisadas naginas occurrenzas
-grondas sper indrizs d'avertura (pistas da skis, loipas da passlung, vias
-e.u.v.). Durant il temp da cuar dals utschels e durant il temp da far da la
-selvaschina sto vegnir fatga in'evaluaziun accurata dal lieu da realisaziun.
-3
-Durant la chatscha auta grischuna duessi vegnir renunzià da realisar
-occurrenzas grondas en il guaud.
-Art. 5
-Per che las occurrenzas grondas vegnian realisadas uschè ecologicamain
-sco pussaivel, sa mettan ils uffizis chantunals a disposiziun per cussegls.
-Art.
+<sup>3</sup> Occurrenzas cun passa 300 participantas e participants sco er aspectaturas ed aspectaturs valan per regla sco occurrenzas grondas. Occurrenzas cun passa 1000 participantas e participants sco er aspectaturas ed aspectaturs medemamain occurrenzas che vegnan organisadas pliras giadas per onn al medem lieu en il guaud e che cumpiglian passa 500 participantas e participants sco er aspectaturas ed aspectaturs valan en mintga cas sco occurrenzas grondas.
 
-6 1)
+<sup>4</sup> Tar las occurrenzas grondas quintan, independentamain dal dumber da participantas e participants sco er d'aspectaturas e d'aspectaturs, occurrenzas organisadas d'ir cun skis sper la pista, cursas d'orientaziun cun skis, cursas da velo da muntogna e sumegliantas occurrenzas sper las pistas, sper las loipas, sper las rutas, sper las sendas e sper las vias previsas per quai.
 
-1) abolì tenor CR dals 12 da settember 2000
+<sup>5</sup> Sco occurrenzas grondas na valan betg occurrenzas da cursa d'orientaziun cun main che 500 participantas e participants sco er aspectaturas ed aspectaturs sco er turas organisadas.
 
-2
+###### Art. 4 Criteris da valitaziun
 
-Directivas per realisar occurrenzas organisadas en il guaud
+<sup>1</sup> Las vischnancas ston examinar il lieu, la stagiun e las consequenzas (p.ex. aspectaturas u aspectaturs) d'ina occurrenza gronda.
 
-920.800
+<sup>2</sup> Durant ils mais d'enviern dovra la selvaschina spezialmain ses paus. Durant quest temp na duessan pia vegnir realisadas naginas occurrenzas grondas sper indrizs d'avertura (pistas da skis, loipas da passlung, vias e.u.v.). Durant il temp da cuar dals utschels e durant il temp da far da la selvaschina sto vegnir fatga in'evaluaziun accurata dal lieu da realisaziun.
 
-Art. 7
-1
-Dumondas ston vegnir refusadas, sch'il lieu u sche la stagiun da Motivs da refusa
-l'occurrenza èn nunadattads e sche la pregiudicaziun considerabla
-probabla dal guaud e da sia funcziun na po er betg vegnir evitada cun
-pretensiuns e cun cundiziuns.
-2
-Lieus da conflict èn spezialmain territoris per la protecziun da la natira,
-territoris da paus per la selvaschina, territoris per la protecziun da
-funtaunas, reservats da guaud, fermadas per tagls da laina e clasiras per
-proteger il guaud giuven.
-Art. 8
-La permissiun da la vischnanca vegn dada per regla entaifer sis emnas Procedura da
-suenter l'arriv da la dumonda. Las vischnancas communitgeschan a l'uffizi permissiun
-chantunal da sport, per enconuschientscha, tut las disposiziuns
-d'occurrenzas cun obligaziun da dumandar ina permissiun.
-Art.
+<sup>3</sup> Durant la chatscha auta grischuna duessi vegnir renunzià da realisar occurrenzas grondas en il guaud.
 
-9 1)
+###### Art. 5 \* Consultaziun d'expertas e d'experts
 
-III.
+<sup>1</sup> Per che las occurrenzas grondas possian vegnir realisadas en moda uschè ecologica sco pussaivel, sto vegnir consultà ordavant l'uffizi da guaud e privels da la natira.
 
-Disposiziuns finalas
+###### Art. 6 \*…
 
-Art. 10
-Questas directivas entran en vigur il 1. da zercladur 1996.
+###### Art. 7 Motivs da refusaziun
 
-Entrada en vigur
+<sup>1</sup> Dumondas ston vegnir refusadas, sch'il lieu u sche la stagiun da l'occurrenza èn nunadattads e sche la pregiudicaziun considerabla probabla dal guaud e da sia funcziun na po er betg vegnir evitada cun pretensiuns e cun cundiziuns.
 
-1) abolì tenor CR dals 12 da settember 2000
+<sup>2</sup> Lieus da conflict èn spezialmain territoris per la protecziun da la natira, cuntradas da palì, territoris da paus per la selvaschina, territoris per la protecziun da funtaunas, reservats da guaud, fermadas per tagls da laina e clasiras per proteger il guaud giuven. \*
 
-3
+###### Art. 8 \* Procedura da permissiun
+
+<sup>1</sup> La permissiun da la vischnanca vegn dada per regla entaifer 6 emnas suenter l'inoltraziun da la dumonda. Ella sto medemamain vegnir communitgada a l'uffizi da guaud e privels da la natira avant la realisaziun da l'occurrenza.
+
+###### Art. 9 \*…
+
+# 3. Disposiziuns finalas
+
+###### Art. 10 Entrada en vigur
+
+<sup>1</sup> Questas directivas entran en vigur il 1. da zercladur 1996.
+
+Tabella da las modificaziuns - tenor conclus
+
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 14-05-1996 | 01-06-1996 | relasch | emprima versiun | - |
+| 12-09-2000 | 01-01-2001 | Art. 2 al. 3 | aboliziun | - |
+| 12-09-2000 | 01-01-2001 | Art. 6 | aboliziun | - |
+| 12-09-2000 | 01-01-2001 | Art. 9 | aboliziun | - |
+| 06-11-2012 | 01-01-2013 | ingress | midada | - |
+| 06-11-2012 | 01-01-2013 | Art. 3 al. 2 | midada | - |
+| 06-11-2012 | 01-01-2013 | Art. 5 | revisiun totala | - |
+| 06-11-2012 | 01-01-2013 | Art. 7 al. 2 | midada | - |
+| 06-11-2012 | 01-01-2013 | Art. 8 | revisiun totala | - |
+
+Tabella da las modificaziuns - tenor element
+
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 14-05-1996 | 01-06-1996 | emprima versiun | - |
+| ingress | 06-11-2012 | 01-01-2013 | midada | - |
+| Art. 2 al. 3 | 12-09-2000 | 01-01-2001 | aboliziun | - |
+| Art. 3 al. 2 | 06-11-2012 | 01-01-2013 | midada | - |
+| Art. 5 | 06-11-2012 | 01-01-2013 | revisiun totala | - |
+| Art. 6 | 12-09-2000 | 01-01-2001 | aboliziun | - |
+| Art. 7 al. 2 | 06-11-2012 | 01-01-2013 | midada | - |
+| Art. 8 | 06-11-2012 | 01-01-2013 | revisiun totala | - |
+| Art. 9 | 12-09-2000 | 01-01-2001 | aboliziun | - |
+
+[^1]: DG 920.100
