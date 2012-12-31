@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.2.512"
 title: "Reglement über die freiwilligen Aufseher im Naturschutzgebiet des Vanil-Noir"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/21830/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/21833/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4982"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 10 juillet 1987
 
 concernant les surveillants volontaires de la réserve
 naturelle du Vanil-Noir
-
 La Direction de l’intérieur et de l’agriculture 1)
 1) Direction
 
@@ -30,15 +29,16 @@ du Vanil-Noir,
 Ordonne :
 Art. 1
 1 Le surveillant volontaire de la réserve naturelle du Vanil-Noir (ci-après :
-
 le surveillant) doit être une personne majeure jouissant de ses droits civils,
 ne figurant pas au casier judiciaire pour une condamnation grave et dont la
 moralité ne saurait être mise en doute.
 2 Il doit disposer des connaissances nécessaires à l’exercice de sa fonction.
 3 Il est désigné par le Service des forêts et de la faune, sur la proposition de
+
 Pro Natura Fribourg, pour une période de deux ans, et peut être reconduit
 dans sa fonction.
 Art. 2
+
 1 Le Service des forêts et de la faune peut révoquer le surveillant qui ne
 
 remplit plus les conditions fixées à l’article premier al. 1 et 2 ou qui ne
@@ -57,12 +57,11 @@ Réserve naturelle du Vanil-Noir, surveillants volontaires – R
 2 Il reçoit une carte de légitimation à présenter lorsqu’il agit dans l’exercice
 
 de sa fonction.
+
 3 La carte doit être restituée à la préfecture, dès la cessation de la fonction.
 
 Art. 4
-1
-
-Le surveillant ne reçoit de l’Etat ni indemnité ni rémunération pour
+1 Le surveillant ne reçoit de l’Etat ni indemnité ni rémunération pour
 l’accomplissement de sa fonction.
 2 Il s’assure lui-même contre les accidents et les obligations résultant de sa
 responsabilité civile.
@@ -86,7 +85,6 @@ Art. 7
 
 un avertissement.
 3 Lorsqu’il constate une infraction plus grave, il prend toutes les mesures
-
 utiles pour établir les faits, identifier les contrevenants qu’il dénonce à
 l’autorité compétente.
 4 Dans l’exercice de sa fonction, il a le droit d’examiner le contenu des
@@ -115,13 +113,12 @@ considérée comme une circonstance aggravante.
 2 L’infraction ou la négligence grave commise dans l’exercice de la
 fonction entraîne la destitution. Les sanctions pénales sont réservées.
 Art. 11
-1
-
-Le surveillant a un devoir de discrétion sur tous les objets dont il a
+1 Le surveillant a un devoir de discrétion sur tous les objets dont il a
 connaissance de par sa fonction.
 2 Il lui est notamment interdit de divulguer les noms des personnes qu’il a
 dénoncées, les affaires qu’il a traitées et leur nature.
 3 Le secret de fonction subsiste après la cessation de son activité.
+
 Art. 12
 Sauf raison majeure, le surveillant effectue au minimum cent heures de
 surveillance par année.
@@ -139,10 +136,5 @@ Art. 14
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 
 imprimé en livrets.
+
 3
-
-Réserve naturelle du Vanil-Noir, surveillants volontaires – R
-
-721.2.512
-
-4
