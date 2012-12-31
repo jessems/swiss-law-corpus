@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/43108/rm"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/43113/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -46,6 +46,7 @@ Cuminanzas da persunas senza persunalitad giuridica che vegnan II. Cuminanzas
 suttamessas a la taglia sco totalitad tenor l'artitgel 11 alinea 2 LT 8), èn da persunas
 obligadas da pajar la taglia al lieu dal domicil, da l'administraziun
 effectiva u da l'ultim domicil da la testadra u dal testader.
+
 1) CS 642.11
 2) CS 642.21
 3) CS 642.21
@@ -55,7 +56,7 @@ effectiva u da l'ultim domicil da la testadra u dal testader.
 7) DG 720.000
 8) DG 720.000
 
-1-7-2011
+1-1-2013
 
 1
 
@@ -70,19 +71,6 @@ fatschenta
 chapital
 (art. 18 al. 2 LT)
 
-2. facultad
-d'investiziun
-necessaria per il
-manaschi
-
-II. Deducziun per
-sututilisaziun
-(art. 22 al. 3 LT)
-1. noziun
-
-2. persunas
-autorisadas
-
 TAGLIA SIN LAS ENTRADAS
 
 Art. 3
@@ -95,11 +83,21 @@ Sche la valur da la taglia sin las entradas è vegnida reducida
 anteriuramain a chaschun d'ina sanaziun, po ella vegnir augmentada per
 calcular il gudogn da chapital en quella dimensiun che l'anteriura perdita
 da sanaziun è vegnida surpigliada da la pajataglia u dal pajataglia.
-Art. 4
-L'artitgel 18 alinea 3 LT 1) vegn applitgà er per objects da la facultad da
-fatschenta che servan il di da la prelevaziun da l'investiziun da chapital per
-diever privat, che han dentant servì anteriuramain a l'interpresa sco
-facultad d'investiziun necessaria per il manaschi.
+Art.
+
+II. Deducziun per
+sututilisaziun
+(art. 22 al. 3 LT)
+1. noziun
+
+2. persunas
+autorisadas
+
+3. custs per
+realisar il gudogn
+
+4 1)
+
 Art. 5
 1
 La valur da l'atgna locaziun per ina immobiglia ch'è evidentamain
@@ -129,27 +127,30 @@ betg far valair la deducziun per sututilisaziun.
 I na sa tracta betg d'ina sututilisaziun evidenta, sch'ina pajataglia suletta
 u sch'in pajataglia sulet dispona d'ina abitaziun da 4 stanzas e sche
 conjugals sulets disponan d'ina abitaziun da 5 stanzas.
+Art. 7
+1
+La deducziun per sututilisaziun n'ha betg per consequenza ch'i vegnan
+reducids ils tschains da debits ch'ins po deducir.
 
-1) DG 720.000
+1) abolì tenor CR dal 1. da mars 2011; entrà en vigur retroactivamain il 1. da
+
+schaner 2011
 
 2
 
-1-7-2011
+1-1-2013
 
 Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
 
 720.015
 
-Art. 7
-1
-La deducziun per sututilisaziun n'ha betg per consequenza ch'i vegnan 3. custs per
-realisar il gudogn
-reducids ils tschains da debits ch'ins po deducir.
 2
 Ils custs effectivs per il mantegniment d'immobiglias vegnan reducids
 proporziunalmain. Per calcular la pauschala per ils custs da mantegniment
 serva la valur restanta da l'atgna locaziun.
+
 Art. 8
+1
 Per calcular la deducziun per sututilisaziun sto vegnir resguardà il fatg 4. calculaziun
 ch'ils locals accessorics (cuschina, bogn, tualettas, tschaler, surchombras
 e.u.v.) na valan betg sco stanzas e che las chombras pli pitschnas na
@@ -172,8 +173,6 @@ valur da locaziun senza garascha x dumber da locals betg utilisads
 dumber da stanzas + 2 u 3 (locals accessorics)
 Per abitaziuns vegn da princip applitgà il factur 2, per chasas d'ina
 famiglia il factur 3.
-1
-
 Art. 9
 1
 La sututilisaziun d'ina immobiglia è in fatg che reducescha la grevezza 5. chargia da
@@ -190,32 +189,33 @@ importar maximalmain 30 pertschient da las entradas en daner blut.
 locaziun
 (art. 22 al. 4 LT)
 
+Art. 11
+Per activitads en uffizi accessoric a favur da la publicitad vala a partir da IV. Daners da
+sesidas
+la perioda fiscala 2008 la suandanta regulaziun:
+(art. 31 al. 2 LT)
+a) daners da sesidas ed entradas sumegliantas da totalmain 1 000 francs
+per onn chalendar èn libers da taglia;
+
 1) DG 720.000
 
-1-7-2011
+1-1-2013
 
 3
 
 720.015
 
-IV. Daners da
-sesidas
-(art. 31 al. 2 LT)
-
 Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
+b)
 
-Art. 11
-Per activitads en uffizi accessoric a favur da la publicitad vala a partir da
-la perioda fiscala 2008 la suandanta regulaziun:
-a) daners da sesidas ed entradas sumegliantas da totalmain 1 000 francs
-per onn chalendar èn libers da taglia;
-b) per imports che surpassan questa summa valan 50 pertschient,
+per imports che surpassan questa summa valan 50 pertschient,
 dentant maximalmain 1 000 francs sco custs pauschals per realisar il
 gudogn. Custs effectivs per realisar il gudogn pli auts ston vegnir
 cumprovads en total.
 
 V. Reservas per
-custs da perscrutaziun e da
+custs da
+perscrutaziun e da
 svilup
 1. princip
 
@@ -238,6 +238,13 @@ dastgan betg surpassar en total l'import dad 1 milliun francs.
 VI. Acquists da
 cumpensaziun
 
+VII.
+Administraziun
+d'immobiglias
+(art. 35 al. 2 LT)
+1. deducziun
+pauschala
+
 Art. 14
 1
 Las reservas ston vegnir schliadas uschia ch'ellas influenzeschan il quint,
@@ -248,6 +255,7 @@ Ils custs da perscrutaziun e da svilup per products u per projects, per ils
 quals igl è vegnida furmada ina reserva, ston vegnir cudeschads a quint da
 la reserva e na dastgan betg vegnir mess a quint als custs.
 Art. 15
+1
 Sin ina dumonda motivada po il termin da dus onns per l'amortisaziun da
 l'object da cumpensaziun en il senn da l'artitgel 33 alinea 3 respectivamain
 da l'artitgel 84 alinea 3 LT 2) vegnir prolungà per in ulteriur onn.
@@ -258,33 +266,31 @@ fatg protesta e recurs.
 Las dumondas che na vegnan betg acceptadas, na suspendan betg il
 termin da dus onns tenor l'artitgel 33 alinea 3 respectivamain tenor
 l'artitgel 84 alinea 3 LT.
-1
-
+Art. 16
+Per la deducziun dals custs d'administraziun e da mantegniment da bains
+immobigliars privats surbajegiads importa la deducziun pauschala
+a) 10 pertschient da la rendita brutta da locaziun respectivamain da la
+valur da l'atgna locaziun, sche l'edifizi è fin 10 onns vegl; u
 1) DG 720.000
 2) DG 720.000
 
 4
 
-1-7-2011
+1-1-2013
 
 720.015
 
 Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
+b)
 
-Art. 16
-Per la deducziun dals custs d'administraziun e da mantegniment da bains VII. Administraziun d'immobiimmobigliars privats surbajegiads importa la deducziun pauschala
-glias
-a) 10 pertschient da la rendita brutta da locaziun respectivamain da la (art. 35 al. 2 LT)
-1. deducziun
-valur da l'atgna locaziun, sche l'edifizi è fin 10 onns vegl; u
-pauschala
-b) 20 pertschient da la rendita brutta da locaziun respectivamain da la
+20 pertschient da la rendita brutta da locaziun respectivamain da la
 valur da l'atgna locaziun per edifizis pli vegls.
+
 Art. 17
 En cas d'ina sututilisaziun sto la pauschala da mantegniment vegnir 2. sututilisaziun
 calculada sin basa da la valur da l'atgna locaziun main la deducziun per
 sututilisaziun.
-Art. 18
+Art. 18 1)
 En relaziuns da concubinat vegni supponì che la partenaria u ch'il VIII. Deducziun
 uffants:
 partenari da concubinat cun l'entrada netta pli auta procuria principalmain per
@@ -298,8 +304,7 @@ Sche l'uffant viva alternantamain en la chasada da la mamma IX. Tariffa per
 respectivamain dal bab e sche nagin genitur na po deducir aliments per persunas
 maridadas
 uffants, vegn concedida la distgargia en il senn da l'artitgel 39 alinea 3
-1)
-LT per regla a quel genitur cun l'entrada pli auta.
+LT 2) per regla a quel genitur cun l'entrada pli auta.
 Art. 20
 1
 X. Lescha davart
@@ -310,41 +315,43 @@ il chantun e las vischnancas mintgamai 45 pertschient;
 las baselgias chantunalas 10 pertschient.
 2
 La repartiziun sin las vischnancas vegn fatga a norma da l'artitgel 105d
-alinea 2 LT 2).
+alinea 2 LT 3).
 3
 Per la repartiziun dals retgavs da taglia sin las duas baselgias chantunalas
 vegn duvrada la medema clav da repartiziun sco per l'attribuziun da la
 taglia da cultus.
 
-1) DG 720.000
-2) DG 720.000
+3.
 
-1-7-2011
+TAGLIA SIN IL GUDOGN TRAS LA VENDITA DA
+BAINS IMMOBIGLIARS
+
+Art. 21
+1
+En cas d'acts giuridics che vegnan indemnisads parzialmain vegn Acts giuridics
+(art.
+suspendida l'imposiziun da taglia mo, sche l'indemnisaziun na surpassa maschadads
+43 lit. a LT)
+betg la valur d'investiziun da la proprietaria u dal proprietari da fin ussa.
+
+1) versiun tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner 2013
+2) DG 720.000
+3) DG 720.000
+
+1-1-2013
 
 5
 
 720.015
 
 Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
-
-3.
-
-Acts giuridics
-maschadads (art.
-43 lit. a LT)
-
-Art. 21
-1
-En cas d'acts giuridics che vegnan indemnisads parzialmain vegn
-suspendida l'imposiziun da taglia mo, sche l'indemnisaziun na surpassa
-betg la valur d'investiziun da la proprietaria u dal proprietari da fin ussa.
-2
 Per l'acquistadra u per l'acquistader vegn applitgà l'artitgel 46 alinea 2
-LT 1) en il cas d'ina suspensiun fiscala. Autramain vala l'indemnisaziun sco
-pretsch d'acquist.
+LT 1) en il cas d'ina suspensiun fiscala. Autramain vala l'indemnisaziun
+sco pretsch d'acquist.
 3
 La deducziun per la durada dal possess vegn calculada tenor la durada
 media da la proprietad resguardond las valurs d'investiziun.
+2
 
 4.
 Activitad da
@@ -356,11 +363,6 @@ independenta
 2. spustament da
 la bilantscha
 
-TAGLIA SIN IL GUDOGN TRAS LA VENDITA DA
-BAINS IMMOBIGLIARS
-
-VALITAZIUN TEMPORALA
-
 Art. 22
 1
 En cas d'ina obligaziun da pajar taglia durant l'entir onn sto vegnir
@@ -368,11 +370,11 @@ resguardà senza conversiun il resultat da la bilantscha per fixar la tariffa.
 Sche l'obligaziun da pajar taglia e sche l'onn da gestiun duran mo ina part
 da l'onn, vegnan ils gudogns ordinaris convertids sin dudesch mais per
 fixar la tariffa; la conversiun vegn fatga sin basa da la durada da
-l'obligaziun da pajar taglia. Sche la durada da l'onn da gestiun che dura mo
-ina part da l'onn surpassa dentant la durada da l'obligaziun da pajar taglia
-che dura mo ina part da l'onn, pon ils gudogns ordinaris per fixar la tariffa
-vegnir convertids sin dudesch mais mo sin basa da la durada la l'onn da
-gestiun.
+l'obligaziun da pajar taglia. Sche la durada da l'onn da gestiun che dura
+mo ina part da l'onn surpassa dentant la durada da l'obligaziun da pajar
+taglia che dura mo ina part da l'onn, pon ils gudogns ordinaris per fixar la
+tariffa vegnir convertids sin dudesch mais mo sin basa da la durada la
+l'onn da gestiun.
 2
 Ils gudogns ordinaris d'in onn da gestiun che cumpiglia dudesch mais u
 dapli na vegnan betg convertids per fixar la tariffa, er sche l'obligaziun da
@@ -381,41 +383,39 @@ Art. 23
 Il mument da la bilantscha na dastga betg vegnir spustà per motivs fiscals
 preponderants.
 
-1) DG 720.000
-
-6
-
-1-7-2011
-
-Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
-
 II.
 
-720.015
+I. Societads cun
+entradas
+passivas 2)
+
+VALITAZIUN TEMPORALA
 
 Las taglias da las persunas giuridicas
 
 Art. 24
 1
-Sco entradas passivas en il senn da l'artitgel 87 alinea 3 LT 2) valan en I. Societads cun
-spezial retgavs da chapital, taxas da licenzas e da patentas, tschains da entradas
-passivas 1)
+Sco entradas passivas en il senn da l'artitgel 87 alinea 3 LT 3) valan en
+spezial retgavs da chapital, taxas da licenzas e da patentas, tschains da
 fittanza sco er premias da reassicuranzas.
 2
 La quota dals retgavs da l'exteriur vegn fixada da l'administraziun da
 taglia tenor la dimensiun e tenor l'impurtanza da l'activitad administrativa
 en Svizra.
-Art. 24a 3)
-Liberadas da l'obligaziun da pajar taglia èn las interpresas da traffic e II. Excepziuns da
-da
-d'infrastructura che vegnan subvenziunadas da la confederaziun, che l'obligaziun
-pajar taglia (art.
-survegnan indemnisaziuns per lur activitad u che ston mantegnair in 78 LT)
-manaschi annual d'impurtanza naziunala sin fundament d'ina concessiun;
-la liberaziun da taglia pertutga er ils gudogns ord l'activitad concessiunada
-ch'èn libramain disponibels; exceptads da la liberalisaziun da taglia èn
-dentant manaschis accessorics ed immobiglias che n'han betg ina relaziun
-necessaria cun l'activitad concessiunada 4).
+
+1) DG 720.000
+2) versiun tenor CR dals 22 da december 2009; entrà en vigur il 1. da schaner 2010
+3) DG 720.000
+
+6
+
+1-1-2013
+
+Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
+
+Art.
+
+24a 1)
 
 III.
 
@@ -425,6 +425,8 @@ Las taglias a la funtauna (art. 105e LT)
 
 PERSUNAS NATIRALAS CUN DOMICIL FISCAL U
 CUN DIMORA FISCALA EN SVIZRA
+
+720.015
 
 Art. 25
 1
@@ -437,21 +439,6 @@ la partenaria u per il partenari da concubinat che na procura betg
 principalmain per il mantegniment dals uffants (tariffa A0);
 b) persunas che gudognan sulettas, ch'èn maridadas e che vivan en ina
 lètg nunseparada sco er per pajataglias che vivan separads u
-1) versiun tenor CR dals 22 da december 2009; entrà en vigur il 1. da schaner 2010
-2) DG 720.000
-3) integraziun tenor CR dals 22 da december 2009; entrà en vigur il 1. da schaner
-
-2010
-4) questa disposiziun correspunda a quella da l'art. 23 al. 1 lit. j LATD e daventa
-
-art. 78 al. 1 lit. k LT
-1-7-2011
-
-7
-
-720.015
-
-Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
 divorziads, ch'èn nubils, che vivan dentant en l'atgna chasada
 ensemen cun uffants u cun persunas che basegnan sustegn e che
 procuran principalmain per il mantegniment da talas (tariffa B);
@@ -471,17 +458,24 @@ Per fixar las tariffas vegnan las entradas ordinarias convertidas sin in
 onn. Per eruir la tariffa fiscala tar la tariffa C vegni partì dal fatg che la
 conjugala e ch'il conjugal sa dividian las entradas en ina proporziun da 3 a
 2.
-
-II. Eruir la
-deducziun da
-taglia
-
-8
-
 Art. 26
-Per la deducziun da taglia èn decisivas las relaziuns il mument dal
-pajament, dal transferiment, da la bunificaziun u da la scuntrada da la
+1
+Per la deducziun da taglia èn decisivas las relaziuns il mument dal II. Eruir la
+da
+pajament, dal transferiment, da la bunificaziun u da la scuntrada da la deducziun
+taglia
 prestaziun ch'è suttamessa a la taglia.
+
+1) abolì tenor CR dal 1. da mars 2011; entrà en vigur retroactivamain il 1. da
+
+schaner 2011
+1-1-2013
+
+7
+
+720.015
+
+Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
 2
 Per eruir la deducziun da taglia en cas d'ina activitad professiunala
 principala vegn resguardà il salari brut effectiv da la perioda da paja
@@ -506,20 +500,25 @@ Tar entradas substitutivas che la patruna u ch'il patrun paja directamain a
 la pajataglia u al pajataglia, ston las entradas ch'èn vegnidas pajadas
 retroactivamain vegnir repartidas sin ils mais respectivs per calcular la
 deducziun da taglia.
-1
 
-1-7-2011
+III. Tariffa da
+gudogn
+accessoric
 
-Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
+IV. Taxaziun
+ordinaria
+posteriura
 
-720.015
+V. Da la taglia a
+la funtauna a la
+taxaziun ordinaria
+
+8
 
 Art. 27
 1
-III. Tariffa da
 La tariffa da gudogn accessoric vegn applitgada:
-gudogn
-a) per activitads da gudogn accessoric, sch'il temp da lavur per emna accessoric
+a) per activitads da gudogn accessoric, sch'il temp da lavur per emna
 importa main che 15 uras e sche las entradas bruttas da la lavur
 respectiva importan main che 2 000 francs per mais;
 b) per prestaziuns che l'assicuranza na surpiglia betg a norma dal
@@ -527,27 +526,31 @@ gudogn assicurà u che cumpletteschan in'eventuala entrada da
 gudogn.
 2
 Il gudogn accessoric vegn suttamess en tut per 9 pertschient a la taglia
-chantunala, communala e da baselgia. La taglia vegn repartida sco suonda:
+chantunala, communala e da baselgia. La taglia vegn repartida sco
+suonda:
 il chantun e la vischnanca mintgamai 45 pertschient;
 la baselgia chantunala 10 pertschient.
 Art. 28
-Ina taxaziun ordinaria posteriura en il senn da l'artitgel 105a LT vegn IV. Taxaziun
-fatga, sche las entradas bruttas d'in onn chalendar surpassan 120 000 ordinaria
-posteriura
+Ina taxaziun ordinaria posteriura en il senn da l'artitgel 105a LT vegn
+fatga, sche las entradas bruttas d'in onn chalendar surpassan 120 000
 francs.
 Art. 29
 1
-Sch'ina pajataglia u sch'in pajataglia che viva sulet e ch'era suttamess fin V. Da la taglia a
-funtauna a la
-ussa a la taglia a la funtauna survegn la permissiun da domicil, vegn ella u la
-taxaziun ordinaria
+Sch'ina pajataglia u sch'in pajataglia che viva sulet e ch'era suttamess fin
+ussa a la taglia a la funtauna survegn la permissiun da domicil, vegn ella u
 el suttamess a la taglia tenor la procedura ordinaria a partir dal
+1-1-2013
+
+Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
+
+720.015
+
 cumenzament dal mais suandant. Sch'ella u sch'el è maridà, vegn ella u el
 suttamess a la taglia ensemen cun sia conjugala u cun ses conjugal a partir
 dal medem termin.
 2
-Sch'ina pajataglia u sch'in pajataglia ch'era suttamess fin ussa a la taglia a
-la funtauna marida ina persuna cun dretg da burgais svizzer u cun
+Sch'ina pajataglia u sch'in pajataglia ch'era suttamess fin ussa a la taglia
+a la funtauna marida ina persuna cun dretg da burgais svizzer u cun
 permissiun da domicil, vegn ella u el suttamess a la taglia tenor la
 procedura ordinaria a partir dal cumenzament dal mais suandant.
 3
@@ -563,31 +566,39 @@ d'in debitur da prestaziuns a l'exteriur e sche quellas na vegnan betg ordinaria
 bunificaziuns da
 surpigliadas d'in manaschi u d'ina instituziun fixa en Svizra, vegn ella u el l'exteriur
 suttamess a la taglia en la procedura ordinaria.
+Art. 31
+1 1)
+Pajataglias tenor l'artitgel 98 alinea 1 litera a sco er persunas VII. Correctura
+qualifitgadas sco quasi-domiciliadas tenor l'artitgel 98 alinea 1 litera b LT da las tariffas
+pon, sch'i na vegn betg applitgada ina tariffa da taglia fixa, inoltrar ina
+dumonda en scrit da curreger la tariffa a l'administraziun chantunala da
+taglia fin la fin da mars da l'onn chalendar che suonda il termin da
+pajament da la prestaziun. Las deducziuns che stattan en connex cun las
+entradas, las expensas professiunalas augmentadas, ils tschains da debits,
+las contribuziuns da mantegniment, las contribuziuns a la prevenziun
+individuala liada, ils custs da malsogna e d'accident, ils custs motivads
+d'in impediment sco er ils custs da la tgira d'uffants pon vegnir pretendids
+qua, nun ch'els sajan resguardads en la tariffa.
+2
+La tariffa na vegn betg curregida tar pajataglias cun ina taxaziun
+ordinaria posteriura.
+3
+... 2)
+4 3)
+Per la procedura vala dal rest l'artitgel 42 confurm al senn.
 
-1-7-2011
+1) versiun tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner 2013
+2) abolì tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner 2013
+3) versiun tenor CR dal 1. da mars 2011; entrà en vigur retroactivamain il 1. da
+
+schaner 2011
+1-1-2013
 
 9
 
 720.015
 
-VII. Correctura
-da las tariffas
-
 Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
-
-Art. 31
-1
-Lavurantas e lavurants esters cun domicil fiscal u cun dimora fiscala pon
-– sch'i na vegn betg applitgada ina tariffa da taglia fixa – far ina dumonda
-en scrit a l'administraziun chantunala da taglia da conceder las deducziuns
-che n'èn betg vegnidas resguardadas en la tariffa tenor l'artitgel 36 litera a,
-c, f, g e gbis LT. Questa dumonda po vegnir fatga fin la fin da matg da l'onn
-chalendar che suonda la scadenza da la prestaziun.
-2
-La tariffa na vegn betg curregida tar pajataglias cun ina taxaziun
-ordinaria posteriura.
-3
-Per la procedura vala dal rest l'artitgel 42 confurm al senn.
 
 2.
 
@@ -602,7 +613,10 @@ artists e.u.v.
 
 IV. Rentas
 
-10
+V. Retschavidras
+e retschaviders da
+prestaziuns da
+chapital
 
 PERSUNAS NATIRALAS E GIURIDICAS SENZA
 DOMICIL FISCAL U SENZA DIMORA FISCALA EN
@@ -630,20 +644,11 @@ taxaziun è chaussa da l'auter stadi contrahent, sto la debitura u il debitur
 da la prestaziun ch'è suttamessa a la taglia sa laschar confermar en scrit
 dal domicil a l'exteriur da la retschavidra u dal retschavider e controllar
 quel periodicamain.
-
-1-7-2011
-
-Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
-
-720.015
-
 Art. 36
 1
-Prestaziuns da chapital tenor l'artitgel 103 LT 1) èn adina suttamessas a la V. Retschavidras
-retschaviders da
-taglia a la funtauna, independentamain da la regulaziun che sa basa sin ina eprestaziuns
-da
-cunvegna tranter la confederaziun ed il chantun, sche la retschavidra u chapital
+Prestaziuns da chapital tenor l'artitgel 103 LT 1) èn adina suttamessas a la
+taglia a la funtauna, independentamain da la regulaziun che sa basa sin ina
+cunvegna tranter la confederaziun ed il chantun, sche la retschavidra u
 sch'il retschavider n'ha betg ses domicil en Svizra il mument dal pajament,
 dal transferiment, da la bunificaziun u da la scuntrada da la prestaziun ch'è
 suttamessa a la taglia.
@@ -651,10 +656,20 @@ suttamessa a la taglia.
 La taglia a la funtauna ch'è vegnida incassada vegn restituida tras
 l'administraziun chantunala da taglia, sche la retschavidra u sch'il
 retschavider da la prestaziun da chapital:
-a) fa ina dumonda correspundenta entaifer trais onns dapi la scadenza da
-questa taglia e
+a) fa ina dumonda correspundenta entaifer trais onns dapi la scadenza
+da questa taglia e
 b) agiuntescha a la dumonda ina conferma da l'autoritad da taglia
 cumpetenta dal stadi contrahent che ha il dretg da survegnir ina
+1) DG 720.000
+
+10
+
+1-1-2013
+
+Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
+
+720.015
+
 prestaziun, e quai uschia che l'autoritad è infurmada davart la
 prestaziun da chapital.
 Art. 37
@@ -682,53 +697,36 @@ d'eventualas objecziuns (artitgel 42).
 Art. 39
 A la taglia a la funtauna èn suttamessas er prestaziuns che na van betg a II. Prestaziuns a
 favur da la pajataglia u dal pajataglia, mabain d'ina terza persuna (artitgel terzas persunas
-8 alina 2 LT) 2).
+8 alinea 2 LT) 1).
+Art. 40
+La pajataglia u il pajataglia ubain la debitura u il debitur da la prestaziun III. Procedura
+obligaziuns
+ch'è suttamessa a la taglia ston – sin dumonda – infurmar l'autoritad da 1.
+generalas da
+taxaziun cumpetenta davart las relaziuns ch'èn decisivas per incassar la procedura
+taglia a la funtauna. L'artitgel 104 sco er ils artitgels 127 - 132 LT 2) valan
+confurm al senn.
+Art. 41
+1
+La debitura u il debitur da la prestaziun ch'è suttamessa a la taglia è 2. obligaziuns
+da
+responsabel ch'i vegnia applitgada la tariffa correcta. Sche la pajataglia u spezialas
+procedura da la
+sch'il pajataglia na cumprova betg suffizientamain sias relaziuns debitura u dal
+debitur
+persunalas, applitgescha ella u el las suandantas tariffas:
+a) per lavurantas nubilas u per lavurants nubils sco er per talas u per tals
+cun in stadi civil indefinì, la tariffa A0;
 1) DG 720.000
 2) DG 720.000
 
-1-7-2011
+1-1-2013
 
 11
 
 720.015
 
 Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
-
-III. Procedura
-1. obligaziuns
-generalas da
-procedura
-
-Art. 40
-La pajataglia u il pajataglia ubain la debitura u il debitur da la prestaziun
-ch'è suttamessa a la taglia ston – sin dumonda – infurmar l'autoritad da
-taxaziun cumpetenta davart las relaziuns ch'èn decisivas per incassar la
-taglia a la funtauna. L'artitgel 104 sco er ils artitgels 127 - 132 LT 1) valan
-confurm al senn.
-
-2. obligaziuns
-spezialas da
-procedura da la
-debitura u dal
-debitur
-
-3. disposiziun
-davart
-l'obligaziun da
-pajar taglia
-
-4. pretensiun
-posteriura e
-restituziun
-
-Art. 41
-1
-La debitura u il debitur da la prestaziun ch'è suttamessa a la taglia è
-responsabel ch'i vegnia applitgada la tariffa correcta. Sche la pajataglia u
-sch'il pajataglia na cumprova betg suffizientamain sias relaziuns
-persunalas, applitgescha ella u el las suandantas tariffas:
-a) per lavurantas nubilas u per lavurants nubils sco er per talas u per tals
-cun in stadi civil indefinì, la tariffa A0;
 b) per dunnas lavurantas maridadas la tariffa C;
 c) per umens lavurants maridads la tariffa C0.
 2
@@ -743,37 +741,38 @@ obligà d'inoltrar a l'autoritad d'incassament mintgamai rendaquints
 separads per las pajataglias u per ils pajataglias cun e senza la taglia da
 baselgia sco er per las taglias ch'èn vegnidas incassadas sin il gudogn
 accessoric.
-Art. 42
-Sche la pajataglia u sch'il pajataglia ubain sche la debitura u sch'il debitur
-da la prestaziun ch'è suttamessa a la taglia na va betg d'accord cun la
-deducziun fiscala, po ella u el pretender ina disposiziun davart l'existenza
-e davart la dimensiun da l'obligaziun da pajar taglia tar l'administraziun
-chantunala da taglia fin la fin da matg da l'onn chalendar che suonda la
-scadenza da la prestaziun. Dal rest vegn applitgà l'artitgel 133 LT 2).
+Art.
+
+3. disposiziun
+davart
+l'obligaziun da
+pajar taglia
+
+4. pretensiun
+posteriura e
+restituziun
+
+42
+
+1)Sch'il pajataglia ubain sch'il debitur da la prestaziun ch'è suttamessa a la
+
+taglia na va betg d'accord cun la deducziun fiscala, po el pretender ina
+disposiziun davart l'existenza e davart la dimensiun da l'obligaziun da
+pajar taglia tar l'administraziun chantunala da taglia fin la fin da mars da
+l'onn chalendar che suonda la scadenza da la prestaziun. Dal rest vegn
+applitgà l'artitgel 133 LT.
 Art. 43
 1
 Sche la debitura u sch'il debitur da la prestaziun ch'è suttamessa a la
 taglia n'ha betg fatg ina deducziun da taglia u ha fatg ina deducziun da
 taglia insuffizienta, vegn ella u el obligà da prestar in pajament posteriur
-
-1) DG 720.000
-2) DG 720.000
-
-12
-
-1-7-2011
-
-Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
-
-720.015
-
 ensemen cun il tschains. Il regress da la debitura u dal debitur a la
 pajataglia u al pajataglia resta resalvà.
 2
-Il dretg da far valair la pretensiun posteriura s'extingua 10 onns suenter la
-scadenza da l'onn chalendar, en il qual la deducziun da taglia avess stuì
+Il dretg da far valair la pretensiun posteriura s'extingua 10 onns suenter
+la scadenza da l'onn chalendar, en il qual la deducziun da taglia avess stuì
 vegnir fatga. La procedura vegn realisada tras l'administraziun chantunala
-da taglia. Dal rest èn applitgabels ils artitgels 145 fin 147 LT 1) confurm al
+da taglia. Dal rest èn applitgabels ils artitgels 145 fin 147 LT 2) confurm al
 senn.
 3
 Sche la debitura u sch'il debitur da la prestaziun ch'è suttamessa a la
@@ -784,10 +783,24 @@ l'autoritad d'incassament restituir la differenza directamain a la pajataglia
 u al pajataglia.
 4
 Dal rest sa drizza l'obligaziun da restituziun tenor l'artitgel 157 LT.
+
+1) versiun tenor CR dal 1. da mars 2011; entrà en vigur retroactivamain il 1. da
+
+schaner 2011
+2) DG 720.000
+
+12
+
+1-1-2013
+
+Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
+
+720.015
+
 Art. 44
 Cunter ina disposiziun pertutgant la taglia a la funtauna po far protesta – 5. meds legals
 ultra da la pajataglia u dal pajataglia – er la debitura u il debitur da la
-prestaziun ch'è suttamessa a la taglia, e quai tenor l'artitgel 137 LT 2).
+prestaziun ch'è suttamessa a la taglia, e quai tenor l'artitgel 137 LT 1).
 Art. 45
 1
 La debitura u il debitur da la prestaziun ch'è suttamessa a la taglia IV. Incassament
@@ -796,28 +809,12 @@ d'incassament cumpetenta.
 2
 Las taglias a la funtauna ch'èn vegnidas incassadas tenor ils artitgels 98 e
 100 LT ston vegnir consegnadas a la vischnanca autorisada (artitgel 105d
-LT) 3), las ulteriuras taglias a la funtauna a l'administraziun chantunala da
+LT) 2), las ulteriuras taglias a la funtauna a l'administraziun chantunala da
 taglia.
 Art. 46
 L'administraziun chantunala da taglia relascha directivas cumplementaras V. Disposiziuns
 per las debituras e per ils debiturs da la prestaziun ch'è suttamessa a la
 taglia ed er per las vischnancas.
-
-1) DG 720.000
-2) DG 720.000
-3) DG 720.000
-
-1-7-2011
-
-13
-
-720.015
-
-Posiziun dals
-conjugals (art.
-123a al. 2 LT)
-
-Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
 
 IV.
 
@@ -828,26 +825,67 @@ Dretg da procedura
 PRINCIPS GENERALS DA PROCEDURA
 
 Art. 47
-Il termin per suttascriver la decleraziun da taglia tras l'autra conjugala u
-tras l'auter conjugal vegn da princip fixà tras la publicaziun en il fegl
+Il termin per suttascriver la decleraziun da taglia tras l'autra conjugala u Posiziun dals
+(art.
+tras l'auter conjugal vegn da princip fixà tras la publicaziun en il fegl conjugals
+123a al. 2 LT)
 uffizial dal chantun e mo en cas spezials tras ina invitaziun en scrit a la
 conjugala pertutgada u al conjugal pertutgà.
 
 2.
-Decleraziun da
-taglia
-(art. 127 al. 1 LT)
+
+PROCEDURA DA TAXAZIUN
 
 Art. 48
-La decleraziun da taglia sto vegnir inoltrada, er sch'ina persuna natirala u
+La decleraziun da taglia sto vegnir inoltrada, er sch'ina persuna natirala u Decleraziun da
+taglia
 giuridica è obligada mo limitadamain da pajar taglia en il chantun.
+(art. 127 al. 1 LT)
+Art. 48a 3)
+1
+L'administraziun da taglia è autorisada da dar – a partir da la perioda 2. inoltraziun sin
+electronica
+fiscala 2012 – la pussaivladad d'inoltrar la decleraziun da taglia sin via via
+(art. 127 al. 2 LT)
+1) DG 720.000
+2) DG 720.000
+3) integrà tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner 2013
+
+1-1-2013
+
+13
+
+720.015
+
+Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
+electronica. Il pajataglia po tscherner tranter ina inoltraziun sin palpiri ed
+ina inoltraziun sin via electronica.
+2
+Per la decleraziun da taglia 2012 po l'administraziun chantunala da taglia
+endrizzar in manaschi da test.
 
 3.
 I. Incassament da
 taglia (art. 153 al.
 1 lit. a LT)
 
-PROCEDURA DA TAXAZIUN
+II. Facturaziun sin
+via electronica
+(art. 152 al. 5 LT)
+
+III. Pajament
+anticipà da la
+taglia sin il
+gudogn tras la
+vendita da bains
+immobigliars
+(art. 153 al. 4 LT)
+
+II. Taxas
+d'admoniziun e da
+scussiun
+(art. 154a al. 2,
+art. 155 al. 1 LT)
 
 INCASSAMENT E GARANZIA
 
@@ -866,39 +904,47 @@ l'onn fiscal respectiv è ils 31 da mars da l'onn che suonda l'onn fiscal.
 4
 Tar imports pli pitschens po l'administraziun da taglia desister da far in
 quint da taglia provisoric.
-
+Art. 49a 1)
+A partir da l'onn chalendar 2013 e suenter l'annunzia dal pajataglia è
+l'administraziun chantunala da taglia autorisada da trametter
+electronicamain ils quints.
+Art. 49b 2)
+1
+In tschains da pajament anticipà en il senn da l'artitgel 153 alinea 4 LT
+ed in eventual surpli vegnan bunifitgads respectivamain pajads ora als
+vendiders.
+2
+Sche d'ina vendita na resulta nagina taglia sin il gudogn tras la vendita da
+bains immobigliars, mabain ina taglia sin las entradas, na vegn il pajament
+anticipà betg tschainsì.
 Art. 50
-II. Taxas
 La taxa per la segunda admoniziun importa 30 francs.
-d'admoniziun e da 2
+2
 La taxa da scussiun importa 50 francs.
-scussiun
 1
 
-(art. 154a al. 2,
-art. 155 al. 1 LT)
-III. Taxaziun
-nulla
-(art. 156a LT)
+1) integrà tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner 2013
+2) integraziun tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner
 
-Art. 51
-1
-Per retschavidras e per retschaviders da rentas en il senn da l'artitgel 3 da
-la lescha davart prestaziuns supplementaras chantunalas tar l'assicuranza
-da vegls, survivents ed invalids 1) cun prestaziuns supplementaras
-mensilas sco er per retschavidras e per retschaviders da prestaziuns da
-1) DG 544.300
+2013
 
 14
 
-1-7-2011
+1-1-2013
 
 Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
 
 720.015
 
+Art. 51
+1
+Per retschavidras e per retschaviders da rentas en il senn da l'artitgel 3 da III. Taxaziun
+la lescha davart prestaziuns supplementaras chantunalas tar l'assicuranza nulla
+(art. 156a LT)
+da vegls, survivents ed invalids 1) cun prestaziuns supplementaras
+mensilas sco er per retschavidras e per retschaviders da prestaziuns da
 sustegniment mensilas en il senn da l'artitgel 1 da la lescha chantunala
-davart il sustegn da persunas basegnusas 1) po vegnir concedida – sin
+davart il sustegn da persunas basegnusas 2) po vegnir concedida – sin
 dumonda – ina taxaziun nulla, sche la facultad decisiva importa main che
 25 000 francs (persunas che vivan sulettas) respectivamain main che
 40 000 francs (conjugals).
@@ -919,7 +965,7 @@ Art. 52
 Administraziun
 L'administraziun chantunala da taglia ha l'incumbensa da:
 chantunala da
-a) incassar las taglias a la funtauna tenor LTFD 2), uschenavant che quai taglia ed uffizis
+a) incassar las taglias a la funtauna tenor LTFD 3), uschenavant che quai taglia ed uffizis
 communals da
 na tutga betg il champ da cumpetenza da las vischnancas;
 taglia (art. 104 al.
@@ -944,18 +990,19 @@ a) publitgar las communicaziuns e las invitaziuns prescrittas;
 a LT)
 b) far il register da taglia tenor las instrucziuns da l'administraziun
 chantunala da taglia;
-c) tegnair en salv las actas fiscalas tenor las instrucziuns da
-l'administraziun chantunala da taglia. L'administraziun chantunala da
-taglia po prescriver in'archivaziun electronica.
 
-1) DG 546.250
-2) CS 642.11
+1) DG 544.300
+2) DG 546.250
+3) CS 642.11
 
-1-7-2011
+1-1-2013
 
 15
 
 720.015
+
+Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
+c)
 
 II. Pretensiuns
 minimalas per la
@@ -974,12 +1021,11 @@ V. Indemnisaziun
 1. controlla
 d'entrada
 
-2. registraziun
-preliminara
-
 16
 
-Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
+tegnair en salv las actas fiscalas tenor las instrucziuns da
+l'administraziun chantunala da taglia. L'administraziun chantunala da
+taglia po prescriver in'archivaziun electronica.
 
 Art. 54
 1
@@ -1024,17 +1070,17 @@ d'entrada ensemen cun l'archivaziun.
 2
 Per la controlla d'entrada survegn la vischnanca ina indemnisaziun da 7
 francs per cas al register, almain dentant 1 000 francs.
-Art. 58
-Las vischnancas che fan la taxaziun èn obligadas da registrar
-preliminarmain tut las datas da tut las decleraziuns da taglia che entran.
-1
 
-1-7-2011
+1-1-2013
 
 Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
 
 720.015
 
+Art. 58
+1
+Las vischnancas che fan la taxaziun èn obligadas da registrar 2. registraziun
+preliminarmain tut las datas da tut las decleraziuns da taglia che entran. preliminara
 Las vischnancas che na fan betg la taxaziun pon surpigliar la registraziun
 preliminara, sch'ellas èn colliadas cun il sistem electronic da taxaziun
 (EVA).
@@ -1084,21 +1130,20 @@ indemnisaziuns da las vischnancas.
 Per la taxaziun da las persunas natiralas che vegnan suttamessas a la
 taglia tenor ils custs pajan las vischnancas 150 francs per cas.
 Art. 61
+1
 Cun ina pauschala da 90 francs per cas indemniseschan las vischnancas II. Taglia sin il
 tras la
 l'administraziun chantunala da taglia per la taxaziun e per l'incassament da gudogn
 vendita da bains
-la taglia sin il gudogn tras la vendita da bains immobigliars.
 immobigliars (art.
+la taglia sin il gudogn tras la vendita da bains immobigliars.
 30 al. 1 LTCTB)
 2
 La pauschala per cas sto vegnir pajada er tar ina taxaziun nulla e tar in
 acquist da cumpensaziun.
-1
-
 1) DG 720.000
 
-1-7-2011
+1-1-2013
 
 17
 
@@ -1164,7 +1209,7 @@ taglia (CS 672.933.61)
 
 18
 
-1-7-2011
+1-1-2013
 
 Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
 
@@ -1219,6 +1264,6 @@ da l'artitgel 69.
 3) CS 823.33
 4) CUL 2001 en il FUC 2001, 914 e midadas tenor il register da la CUL
 
-1-7-2011
+1-1-2013
 
 19
