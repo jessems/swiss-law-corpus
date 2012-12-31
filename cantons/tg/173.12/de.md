@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "173.12"
 title: "Verordnung des Obergerichts über die personelle Organisation der Bezirksgerichte"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/92906/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/184611/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18520"
 format: "pdf"
 ---
@@ -13,97 +13,125 @@ format: "pdf"
 
 Verordnung des Obergerichts über die personelle
 Organisation der Bezirksgerichte
-vom 18. Februar 2010
+vom 18. Februar 2010 (Stand 1. Januar 2013)
 
 § 1
-Es sind zu wählen:
-– für die Bezirksgerichte Arbon und Frauenfeld:
-Präsidentin oder Präsident, drei weitere Berufsrichterinnen oder
-Berufsrichter, vier nebenamtliche Mitglieder und drei Ersatzmitglieder;
-– für die Bezirksgerichte Kreuzlingen, Münchwilen und Weinfelden:
-Präsidentin oder Präsident, zwei weitere Berufsrichterinnen oder
-Berufsrichter, vier nebenamtliche Mitglieder und drei Ersatzmitglieder.
+Zahl der Richterinnen und Richter
+1 Es sind zu wählen:
+1.
+für die Bezirksgerichte Arbon und Frauenfeld: Präsidentin oder Präsident, drei
+weitere Berufsrichterinnen oder Berufsrichter, vier nebenamtliche Mitglieder
+und drei Ersatzmitglieder;
+2.
+für die Bezirksgerichte Kreuzlingen, Münchwilen und Weinfelden: Präsidentin oder Präsident, zwei weitere Berufsrichterinnen oder Berufsrichter, vier
+nebenamtliche Mitglieder und drei Ersatzmitglieder.
 § 2
-Der gesamte Beschäftigungsgrad der Berufsrichterinnen und Berufsrichter
-einschliesslich Präsidium beträgt:
-– für das Bezirksgericht Arbon
+Gesamter Beschäftigungsgrad der Berufsrichterinnen und Berufsrichter
+1 Der gesamte Beschäftigungsgrad der Berufsrichterinnen und Berufsrichter einschliesslich Präsidium beträgt:
+1.
+für das Bezirksgericht Arbon:
 320 %;
-– für das Bezirksgericht Frauenfeld
+2.
+für das Bezirksgericht Frauenfeld:
 380 %;
-– für das Bezirksgericht Kreuzlingen
+3.
+für das Bezirksgericht Kreuzlingen:
 280 %;
-– für das Bezirksgericht Münchwilen
+4.
+für das Bezirksgericht Münchwilen:
 260 %;
-– für das Bezirksgericht Weinfelden
+5.
+für das Bezirksgericht Weinfelden:
 300 %.
 § 3
-Die Berufsrichterinnen und Berufsrichter der Bezirksgerichte sind mindestens zu 50 % und höchstens zu 100 % tätig.
-2
-Der Beschäftigungsgrad des Präsidiums und des Vizepräsidiums eines
-Bezirksgerichts muss mindestens 80 % betragen.
-1
-
-1/2011
-
-Zahl der
-Richterinnen und
-Richter
-
-Gesamter
-Beschäftigungsgrad der Berufsrichterinnen und
-Berufsrichter
-
 Voll- und Teilamt
+1 Die Berufsrichterinnen und Berufsrichter der Bezirksgerichte sind mindestens zu
+50 % und höchstens zu 100 % tätig.
+2 Der Beschäftigungsgrad des Präsidiums und des Vizepräsidiums eines Bezirksgerichts muss mindestens 80 % betragen.
+§ 4
+Beschäftigungsgrad der einzelnen Berufsrichterinnen und Berufsrichter
+1 Die Berufsrichterinnen und Berufsrichter der Bezirksgerichte legen ihr Pensum im
+Rahmen von § 2 in gegenseitiger Absprache fest. Kommt keine Einigung zustande,
+entscheidet das Obergericht.
+
+* Änderungstabelle am Schluss des Erlasses
 
 1
 
 173.12
 
-Beschäftigungsgrad der
-einzelnen Berufsrichterinnen und
-Berufsrichter
+Personelle Organisation der Bezirksgerichte - V des Obergerichts
 
-Gesamtpensum
-der Gerichtsschreiberinnen
-und Gerichtsschreiber
-
-Inkrafttreten
-
+Liegt das gesamte von den Berufsrichterinnen und Berufsrichtern eines Bezirksgerichts festgelegte Pensum zu tief, um die Aufgabenerfüllung des Gerichts zu
+gewährleisten, kann das Obergericht bei geringen Differenzen das Gesamtpensum
+der Gerichtsschreiberinnen und Gerichtsschreiber dieses Bezirksgerichts erhöhen;
+andernfalls ordnet es Nachwahlen an.
 2
-
-Personelle Organisation der Bezirksgerichte - V des Obergerichtes
-
-§ 4
-Die Berufsrichterinnen und Berufsrichter der Bezirksgerichte legen ihr
-Pensum im Rahmen von § 2 in gegenseitiger Absprache fest. Kommt
-keine Einigung zustande, entscheidet das Obergericht.
-2
-Liegt das gesamte von den Berufsrichterinnen und Berufsrichtern eines
-Bezirksgerichts festgelegte Pensum zu tief, um die Aufgabenerfüllung des
-Gerichts zu gewährleisten, kann das Obergericht bei geringen Differenzen
-das Gesamtpensum der Gerichtsschreiberinnen und Gerichtsschreiber
-dieses Bezirksgerichts erhöhen; andernfalls ordnet es Nachwahlen an.
-1
 
 § 5
-1
-Das Gesamtpensum der Gerichtsschreiberinnen und Gerichtsschreiber
-des Bezirksgerichts beträgt:
-– für das Bezirksgericht Arbon
+Gesamtpensum der Gerichtsschreiberinnen und Gerichtsschreiber
+1 Das Gesamtpensum der Gerichtsschreiberinnen und Gerichtsschreiber des Bezirksgerichts beträgt:
+1.
+für das Bezirksgericht Arbon:
 240 %;
-– für das Bezirksgericht Frauenfeld
+2.
+für das Bezirksgericht Frauenfeld:
 290 %;
-– für das Bezirksgericht Kreuzlingen
+3.
+für das Bezirksgericht Kreuzlingen:
 220 %;
-– für das Bezirksgericht Münchwilen
+4.
+für das Bezirksgericht Münchwilen:
 200 %;
-– für das Bezirksgericht Weinfelden
+5.
+für das Bezirksgericht Weinfelden:
 230 %.
-2
-Der Beschäftigungsgrad der einzelnen Gerichtsschreiberinnen und Gerichtsschreiber wird vom Bezirksgericht festgelegt.
-3
-Der Einsatz von ausserordentlichen Gerichtsschreiberinnen und Gerichtsschreibern bleibt vorbehalten.
+2 Der Beschäftigungsgrad der einzelnen Gerichtsschreiberinnen und Gerichtsschreiber wird vom Bezirksgericht festgelegt.
+3 Der Einsatz von ausserordentlichen Gerichtsschreiberinnen und Gerichtsschreibern
+bleibt vorbehalten.
+§ 5a *
+Gesamtpensum des Kanzleipersonals
+1 Das gesamte Pensum des Kanzleipersonals des Bezirksgerichts einschliesslich des
+Weibeldienstes darf das Anderthalbfache des Ansatzes gemäss § 2 nicht überschrei ten. Das Obergerichtspräsidium kann Ausnahmen bewilligen.
+§ 5b *
+Besoldung der Gerichtsschreiberinnen und Gerichtsschreiber
+1 Das Obergerichtspräsidium erlässt nach Absprache mit dem Departement für Justiz
+und Sicherheit sowie dem Personalamt Richtlinien für die besoldungstechnische
+Einreihung der Gerichtsschreiberinnen und Gerichtsschreiber der Bezirksgerichte.
 § 6
-Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
+Inkrafttreten
+1 Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
 
-1/2011
+2
+
+Personelle Organisation der Bezirksgerichte - V des Obergerichts
+
+173.12
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+§ 5a
+§ 5b
+
+Beschluss
+18.02.2010
+22.10.2012
+22.10.2012
+
+Inkrafttreten
+01.01.2011
+01.01.2013
+01.01.2013
+
+Änderung
+Erstfassung
+eingefügt
+eingefügt
+
+Amtsblatt
+ABl. 9/2010
+45/2012
+45/2012
+
+3
