@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "411.127"
-title: "Règlement concernant la maturité spécialisée travail social"
+title: "Règlement concernant la maturité spécialisée travail social de l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/64246/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/64247/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12299"
 format: "pdf"
 ---
@@ -15,13 +15,15 @@ février
 2011
 
 Règlement
-concernant la maturité spécialisée travail social
+concernant la maturité spécialisée travail social de l'Ecole
+supérieure Numa-Droz du Lycée Jean-Piaget1)
 
-Etat en
-août 2011
+Etat au
+er
+1 janvier 2013
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
-sports,
+sports de la République et Canton de Neuchâtel
 vu le règlement de la Conférence des directeurs cantonaux de l'instruction
 publique (CDIP), du 12 juin 2003, concernant la reconnaissance des certificats
 délivrés par les écoles de culture générale;
@@ -32,7 +34,7 @@ CHAPITRE PREMIER
 Dispositions générales
 Principe
 
-Article premier 1Le Département de l'éducation, de la culture et des sports
+Article premier2) 1Le Département de l'éducation, de la culture et des sports
 (ci-après: le département) délivre un certificat de maturité spécialisée travail
 social (ci-après: MSTS) aux candidats qui ont suivi et réussi l'ensemble des
 stages pratiques et le travail de maturité spécialisée.
@@ -40,6 +42,12 @@ stages pratiques et le travail de maturité spécialisée.
 
 La MSTS est une formation d'une année destinée aux étudiants certifiés d'une
 école de culture générale (ci-après: ECG).
+3
+
+Dans le canton de Neuchâtel, le certificat de culture générale et la MSTS sont
+délivrés par l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget. Le certificat
+de culture générale est régi par le règlement de la filière du certificat de culture
+générale de l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget.
 Définition
 
 Art. 2 La MSTS atteste les connaissances, les savoir-faire et l'aptitude
@@ -56,6 +64,17 @@ options jugées équivalentes;
 séparée;
 – un travail de maturité en lien avec le domaine social.
 
+1)
+2)
+
+er
+
+Modifié par A du 21 novembre 2012 (FO 2012 N°48) avec effet au 1 janvier 2013
+Modifié par A du 21 novembre 2012 (FO 2012 N°48) avec effet au 1er janvier 2013
+
+1
+
+411.127
 CHAPITRE 2
 Organisation de la formation
 Préinscription à la
@@ -69,14 +88,6 @@ formation
 
 Art. 5 Sont admis les candidats qui réunissent les conditions cumulatives
 suivantes:
-
-o
-
-FO 2011 N 10
-
-1
-
-411.127
 – être titulaire d'un CECG en option socio-pédagogique ou options jugées
 équivalentes;
 – avoir fait 12 semaines de stages pratiques préalables et rédigé un rapport
@@ -84,6 +95,7 @@ de stage;
 – avoir un contrat de stage d'au moins 20 semaines spécifique dans un
 domaine social agréé par l'ECG;
 – avoir acquitté la taxe d'inscription.
+
 Durée de la
 formation
 
@@ -144,6 +156,9 @@ approfondit une problématique en lien avec le stage spécifique.
 
 Il se compose de deux parties:
 
+2
+
+411.127
 – le rapport de stage spécifique évalué dans le cadre de la validation de la
 pratique professionnelle, dont il représente une des composantes;
 – un travail de recherche et une analyse réflexive approfondie à partir d'une
@@ -153,10 +168,6 @@ problématique rencontrée pendant le stage spécifique.
 Le travail de maturité est présenté sous forme d'un document écrit attestant la
 capacité des candidats à s'interroger face aux situations professionnelles
 rencontrées, à problématiser une situation et à intégrer dans leur analyse des
-
-2
-
-411.127
 éléments théoriques leur permettant de mieux appréhender le monde
 professionnel du domaine social. Il est défendu oralement.
 4
@@ -195,13 +206,11 @@ Art. 14 La MSTS est obtenue si les stages pratiques ont été réussis et
 validés et si le travail de maturité, rédigé, rendu dans les délais et défendu, a
 obtenu au moins la mention "suffisant".
 
-Echec au stage ou Art. 15
-travail insuffisant
+Echec au stage ou Art. 15 1Un échec au stage
+travail insuffisant spécialisée. Il doit être refait.
 
-1
+spécifique implique un échec à la maturité
 
-Un échec au stage spécifique implique un échec à la maturité
-spécialisée. Il doit être refait.
 2
 
 Un travail de maturité insuffisant implique un échec à la maturité spécialisée.
@@ -225,9 +234,6 @@ spécialisée
 –
 –
 
-Procédure de
-recours
-
 l'option choisie;
 la reconnaissance au niveau national;
 les notes obtenues dans les branches du CECG;
@@ -235,6 +241,12 @@ le sujet et l'appréciation du travail de maturité;
 la validation des stages pratiques;
 la signature de la direction de l'école et du département, ainsi que le lieu et
 la date.
+
+3
+
+411.127
+Procédure de
+recours
 
 Art. 17 1Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours, en deux exemplaires, dans un délai de 30 jours,
@@ -244,14 +256,10 @@ auprès du Département de l'éducation, de la culture et des sports, Château,
 
 Le recours doit être signé, indiquer la décision attaquée, les motifs, les
 conclusions et les moyens de preuve éventuels.
-
-3
-
-411.127
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19791), s'applique pour le surplus.
+19793), s'applique pour le surplus.
 Entrée en vigueur
 
 Art. 18
@@ -266,7 +274,7 @@ Le présent règlement entre en vigueur à la rentrée scolaire 2011-
 Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil
 systématique de la législation neuchâteloise.
 
-1)
+3)
 
 4
 
