@@ -1,21 +1,21 @@
 ---
 jurisdiction: "AG"
 number: "152.200"
-title: "Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und dem Obergericht"
+title: "Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und der Justizleitung"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.200/versions/1411/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.200/versions/1504/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/803"
 format: "lexwork"
 ---
 
 152.200
 
-Gesetz<br>über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und dem Obergericht
+Gesetz<br>über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und der Justizleitung \*
 
 (Geschäftsverkehrsgesetz, GVG)
 
-Vom 19.06.1990 (Stand 01.01.2012)
+Vom 19.06.1990 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -95,7 +95,7 @@ beschliesst:
 
 <sup>1</sup> Der Präsident bereitet die Sitzungen des Grossen Rates und des Büros vor, leitet sie und sorgt für ihren geordneten Verlauf.
 
-<sup>2</sup> Er vertritt den Grossen Rat nach aussen und führt den Geschäftsverkehr mit dem Regierungsrat sowie dem Obergericht.
+<sup>2</sup> Er vertritt den Grossen Rat nach aussen und führt den Geschäftsverkehr mit dem Regierungsrat sowie der Justizleitung. \*
 
 <sup>3</sup> Der Präsident kann sich durch den ersten oder zweiten Vizepräsidenten vertreten lassen. \*
 
@@ -145,7 +145,7 @@ beschliesst:
 
 ###### § 16 Parlamentarische Untersuchungskommission
 
-<sup>1</sup> Wenn Vorkommnisse von grosser Tragweite der besonderen Klärung bedürfen, kann der Grosse Rat nach Anhören des Regierungsrates bzw. des Obergerichtes eine parlamentarische Untersuchungskommission bestellen.
+<sup>1</sup> Wenn Vorkommnisse von grosser Tragweite der besonderen Klärung bedürfen, kann der Grosse Rat nach Anhören des Regierungsrats beziehungsweise der Justizleitung eine parlamentarische Untersuchungskommission bestellen. \*
 
 <sup>2</sup> Die parlamentarische Untersuchungskommission ermittelt die Sachverhalte und beschafft weitere Beurteilungsgrundlagen. Sie erstattet dem Grossen Rat Bericht und stellt Antrag.
 
@@ -210,9 +210,9 @@ beschliesst:
 
 ###### § 23 Akteneinsicht
 
-<sup>1</sup> Die Kommissionen haben zur Beurteilung der ihnen zugewiesenen Geschäfte das Recht, die zweckdienlichen Auskünfte einzuholen und nach Anhören des Regierungsrates bzw. des Obergerichtes in die erforderlichen Amtsakten Einsicht zu nehmen.
+<sup>1</sup> Die Kommissionen haben zur Beurteilung der ihnen zugewiesenen Geschäfte das Recht, die zweckdienlichen Auskünfte einzuholen und nach Anhören des Regierungsrats beziehungsweise der Justizleitung in die erforderlichen Amtsakten Einsicht zu nehmen. \*
 
-<sup>2</sup> Soweit es zur Wahrung eines Amtsgeheimnisses, zur Wahrung schutzwürdiger persönlicher Interessen oder aus Rücksicht auf ein noch nicht abgeschlossenes Verfahren unerlässlich ist, kann der Regierungsrat bzw. das Obergericht an Stelle einer Aktenherausgabe einen zusammenfassenden Bericht erstatten.
+<sup>2</sup> Soweit es zur Wahrung eines Amtsgeheimnisses, zur Wahrung schutzwürdiger persönlicher Interessen oder aus Rücksicht auf ein noch nicht abgeschlossenes Verfahren unerlässlich ist, kann der Regierungsrat beziehungsweise die Justizleitung an Stelle einer Aktenherausgabe einen zusammenfassenden Bericht erstatten. \*
 
 <sup>3</sup> Hält eine grossrätliche Kommission nach Vorlage eines zusammenfassenden Berichtes an ihrem Begehren auf Aktenherausgabe fest, sind ihr die Akten zu überweisen.
 
@@ -426,7 +426,7 @@ beschliesst:
 
 <sup>1</sup> Als Petition wird die Eingabe von Behörden oder Privatpersonen behandelt, die bestimmte Begehren oder Beanstandungen enthält und keine besondere Rechtsform aufweist.
 
-# 6. Geschäftsverkehr zwischen dem Grossen Rat, seinen Kommissionen und dem Regierungsrat sowie dem Obergericht
+# 6. Geschäftsverkehr zwischen dem Grossen Rat, seinen Kommissionen und dem Regierungsrat sowie der Justizleitung \*
 
 ## 6.1. Regierungsrat
 
@@ -485,17 +485,17 @@ beschliesst:
 
 <sup>3</sup> Weicht eine Kommission in einem Geschäft von den Anträgen des Regierungrates ab, ist dieser spätestens nach Abschluss der Beratungen zur Stellungnahme einzuladen.
 
-## 6.3. Obergericht
+## 6.3. Justizleitung \*
 
-###### § 58 Vorlagen des Obergerichtes
+###### § 58 Vorlagen der Justizleitung \*
 
-<sup>1</sup> Vorlagen des Obergerichtes sind dem Grossen Rat über den Regierungsrat unverändert zum Beschluss vorzulegen. \*
+<sup>1</sup> Vorlagen der Justizleitung sind dem Grossen Rat über den Regierungsrat unverändert zum Beschluss vorzulegen. \*
 
 <sup>2</sup> Der Regierungsrat kann Bemerkungen und abweichende Anträge formulieren. \*
 
-<sup>3</sup> Der Präsident des Obergerichtes ist bei den Beratungen des Rates über den Aufgaben- und Finanzplan, das Budget, den Jahresbericht und die weiteren Vorlagen der richterlichen Behörden anwesend und hat das Recht, Anträge zu stellen. Er ist in der Regel auch zu den Sitzungen der vorberatenden Kommission einzuladen. \*
+<sup>3</sup> Ein Mitglied der Justizleitung ist bei den Beratungen des Rats über den Aufgaben- und Finanzplan, das Budget, den Jahresbericht und die weiteren Vorlagen der richterlichen Behörden anwesend und hat das Recht, Anträge zu stellen. Es ist in der Regel auch zu den Sitzungen der vorberatenden Kommission einzuladen. \*
 
-<sup>4</sup> Im Übrigen gelten die §§ 82–89 des Gerichtsorganisationsgesetzes vom 11. Dezember 1984[^5].
+<sup>4</sup> Im Übrigen gelten die §§ 28 ff. des Gerichtsorganisationsgesetzes (GOG) vom 6. Dezember 2011[^5]. \*
 
 # 6<sup>bis</sup>. Entschädigungen der Mitglieder des Grossen Rates \*
 
@@ -608,15 +608,28 @@ Bd. 13 S. 531
 | 23.03.2010 | 01.01.2011 | § 25 Abs. 2 | geändert | 2010/5-07 |
 | 03.05.2011 | 01.01.2012 | § 2 Abs. 1 | geändert | 2011/6-05 |
 | 03.05.2011 | 01.01.2012 | § 40 Abs. 3 | geändert | 2011/6-05 |
+| 06.12.2011 | 01.01.2013 | Erlasstitel | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 10 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 16 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 23 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 23 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | Titel 6. | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | Titel 6.3. | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 58 | Titel geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 58 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 58 Abs. 3 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 58 Abs. 4 | geändert | 2012/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.06.1990 | 01.08.1991 | Erstfassung | Bd. 13 S. 531 |
+| Erlasstitel | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 2 Abs. 1 | 08.06.2004 | 01.11.2004 | geändert | 2004 S. 124 |
 | § 2 Abs. 1 | 03.05.2011 | 01.01.2012 | geändert | 2011/6-05 |
 | § 3 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
+| § 10 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 10 Abs. 3 | 11.01.2005 | 01.04.2006 | geändert | 2005 S. 203 |
 | § 10 Abs. 4 | 11.01.2005 | 01.04.2006 | geändert | 2005 S. 203 |
 | § 11 Abs. 1 | 11.01.2005 | 01.04.2006 | geändert | 2005 S. 203 |
@@ -624,6 +637,7 @@ Bd. 13 S. 531
 | § 12 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 13 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 203 |
 | § 15 Abs. 2 | 24.10.2006 | 01.07.2008 | geändert | 2008 S. 65 |
+| § 16 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 18 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 18 Abs. 2, lit. a) | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 19 Abs. 2 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 203 |
@@ -636,6 +650,8 @@ Bd. 13 S. 531
 | § 22 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 22 Abs. 3 | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
 | § 22 Abs. 4 | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
+| § 23 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 23 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 24 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 203 |
 | § 25 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 25 Abs. 2 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
@@ -665,6 +681,7 @@ Bd. 13 S. 531
 | § 42 Abs. 4 | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
 | § 44 Abs. 2 | 08.06.2004 | 01.11.2004 | geändert | 2004 S. 124 |
 | § 48 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 203 |
+| Titel 6. | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 49a | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
 | § 50 Abs. 2 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 203 |
 | § 50 Abs. 3 | 04.12.2007 | 01.09.2008 | aufgehoben | 2008 S. 205 |
@@ -674,9 +691,14 @@ Bd. 13 S. 531
 | § 54 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 203 |
 | § 56 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 57 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
+| Titel 6.3. | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 58 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/5-02 |
 | § 58 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
+| § 58 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 58 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 58 Abs. 3 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
+| § 58 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 58 Abs. 4 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | Titel 6<sup>bis</sup>. | 24.02.2009 | 01.04.2009 | eingefügt | 2009 S. 162 |
 | § 58a | 24.02.2009 | 01.04.2009 | eingefügt | 2009 S. 162 |
 | § 58b | 24.02.2009 | 01.04.2009 | eingefügt | 2009 S. 162 |
@@ -685,6 +707,6 @@ Bd. 13 S. 531
 [^2]: Berichtigung: AGS 2005 S. 474
 [^3]: Berichtigung: AGS 2005 S. 474
 [^4]: Berichtigung: AGS 2005 S. 474
-[^5]: SAR 155.100
+[^5]: SAR 155.200
 [^6]: AGS Bd. 7 S. 477; Bd. 8 S. 276, 783; Bd. 9 S. 363, 389, 466, 615; Bd. 10 S. 378; Bd. 11 S. 52, 449, 475; Bd. 13 S. 21, 171
 [^7]: AGS Bd. 13 S. 570
