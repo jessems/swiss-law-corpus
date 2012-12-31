@@ -3,439 +3,282 @@ jurisdiction: "OW"
 number: "111.2"
 title: "Gesetz über den Erwerb und den Verlust des Kantons- und Gemeindebürgerrechts"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/68684/de"
+version: "2013-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/111.2/versions/144/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13406"
-format: "pdf"
+format: "lexwork"
 ---
 
 111.2
-Gesetz
-über den Erwerb und den Verlust des Kantons- und
-Gemeindebürgerrechts (Bürgerrechtsgesetz)
-vom 17. Mai 19921
 
-Das Volk des Kantons Obwalden
-erlässt,
-in Ausführung von Artikel 44 Absatz 2 der Bundesverfassung vom 29. Mai
-18742 und des Bundesgesetzes über Erwerb und Verlust des Schweizer
-Bürgerrechts, Fassung vom 23. März 19903, sowie gestützt auf Artikel 16 der
-Kantonsverfassung vom 19. Mai 19684,
+Gesetz<br>über den Erwerb und den Verlust des Kantons- und Gemeindebürgerrechts
+
+(Bürgerrechtsgesetz)
+
+vom 17.05.1992 (Stand 01.01.2013)
+
+Das Volk des Kantons Obwalden erlässt,
+
+in Ausführung von Artikel 44 Absatz 2 der Bundesverfassung vom 29. Mai 1874[^1] und des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts, Fassung vom 23. März 1990[^2], sowie gestützt auf Artikel 16 der Kantonsverfassung vom 19. Mai 1968[^3],
+
 als Gesetz:
 
-I. Allgemeines
-Art. 1
+# 1. Allgemeines
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-1
-Für den Erwerb und Verlust des Schweizer Bürgerrechts von Gesetzes
-wegen, für die Wiedereinbürgerung und die erleichterte Einbürgerung ist
-ausschliesslich das Bundesrecht massgebend.
-2
+<sup>1</sup> Für den Erwerb und Verlust des Schweizer Bürgerrechts von Gesetzes wegen, für die Wiedereinbürgerung und die erleichterte Einbürgerung ist ausschliesslich das Bundesrecht massgebend.
 
-Die ordentliche Einbürgerung richtet sich nach den Bestimmungen dieses
-Gesetzes sowie nach den Mindestvorschriften des Bundesgesetzes über
-Erwerb und Verlust des Schweizer Bürgerrechts5 (nachfolgend
-Bundesgesetz genannt).
-3
-Die Voraussetzungen und das Verfahren für den Erwerb und den Verlust
-des Gemeindebürgerrechts, soweit das Kantonsbürgerrecht davon nicht
-betroffen ist, regelt die Gemeinde.
+<sup>2</sup> Die ordentliche Einbürgerung richtet sich nach den Bestimmungen dieses Gesetzes sowie nach den Mindestvorschriften des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts[^4] (nachfolgend Bundesgesetz genannt).
 
-Art. 2
+<sup>3</sup> Die Voraussetzungen und das Verfahren für den Erwerb und den Verlust des Gemeindebürgerrechts, soweit das Kantonsbürgerrecht davon nicht betroffen ist, regelt die Gemeinde.
 
-Begriffe
+###### Art. 2 Begriffe
 
-1
+<sup>1</sup> Personenbezeichnungen in diesem Gesetz und den darauf abgestützten Erlassen gelten für Personen beiden Geschlechts.
 
-Personenbezeichnungen in diesem Gesetz und den darauf abgestützten
-Erlassen gelten für Personen beiden Geschlechts.
-2
+<sup>2</sup> Der Begriff Gemeinde bezeichnet in diesem Gesetz und den darauf abgestützten Erlassen die für das Bürgerrecht zuständige Gemeinde.
 
-Der Begriff Gemeinde bezeichnet in diesem Gesetz und den darauf
-abgestützten Erlassen die für das Bürgerrecht zuständige Gemeinde.
+# 2. Erwerb des Kantons- und Gemeindebürgerrechts
 
-II. Erwerb des Kantons- und Gemeindebürgerrechts
-Art. 3
+###### Art. 3 Grundsatz
 
-Grundsatz
+<sup>1</sup> Die Einbürgerung nach diesem Gesetz verleiht alle Rechte und Pflichten eines Kantons- und Gemeindebürgers, jedoch kein Bürger- und Nutzungsrecht der Korporationen oder Teilsamen und Alpgenossenschaften, wenn dies nicht nach dem Recht der betreffenden Korporation oder Teilsame der Fall ist.
 
-Die Einbürgerung nach diesem Gesetz verleiht alle Rechte und Pflichten
-eines Kantons- und Gemeindebürgers, jedoch kein Bürger- und
-Nutzungsrecht der Korporationen oder Teilsamen und Alpgenossenschaften,
-wenn dies nicht nach dem Recht der betreffenden Korporation oder
-Teilsame der Fall ist.
-Art. 4
+###### Art. 4 Bürgerrechtserwerb
 
-Bürgerrechtserwerb
+<sup>1</sup> Nichtkantonsbürger können das Kantons- und Gemeindebürgerrecht nur gemeinsam erwerben.
 
-1
+<sup>2</sup> Voraussetzung für die Erteilung des Kantonsbürgerrechts ist die Zusicherung eines Gemeindebürgerrechts.
 
-Nichtkantonsbürger können das Kantons- und Gemeindebürgerrecht nur
-gemeinsam erwerben.
-2
+<sup>3</sup> Die Zusicherung des Gemeindebürgerrechts erlischt, wenn nicht innert zwei Jahren das Kantonsbürgerrecht erworben wird.
 
-Voraussetzung für die Erteilung des
-Zusicherung eines Gemeindebürgerrechts.
+###### Art. 5 Wohnsitzerfordernisse
 
-Kantonsbürgerrechts
+<sup>1</sup> Für Ausländer gelten die Wohnsitzerfordernisse des Bundesgesetzes. Von den in der Schweiz verbrachten Jahren müssen mindestens fünf im Kanton verlebt worden sein.
 
-ist
+<sup>2</sup> Die Erleichterungen gemäss Art. 15 Abs. 2 und 3 des Bundesgesetzes gelten ebenfalls.
 
-die
+<sup>3</sup> Schweizerbürger müssen einen mindestens dreijährigen ununterbrochenen Wohnsitz im Kanton nachweisen.
 
-Bürgerrechtsgesetz
+###### Art. 6 Wohnsitz
 
-111.2
+<sup>1</sup> Für Ausländer gilt der Wohnsitzbegriff des Bundesgesetzes.
 
-3
+<sup>2</sup> Für Schweizerbürger gilt der Wohnsitzbegriff des Zivilgesetzbuches.
 
-Die Zusicherung des Gemeindebürgerrechts erlischt, wenn nicht innert
-zwei Jahren das Kantonsbürgerrecht erworben wird.
-Art. 5
+###### Art. 7 Eignung
 
-Wohnsitzerfordernisse
+<sup>1</sup> Vor der Erteilung des Bürgerrechts ist zu prüfen, ob der Bewerber zur Einbürgerung geeignet ist, insbesondere ob er die Eignungsbedingungen des Bundesrechts erfüllt.
 
-1
+###### Art. 8 \* Eidgenössische Einbürgerungsbewilligung
 
-Für Ausländer gelten die Wohnsitzerfordernisse des Bundesgesetzes. Von
-den in der Schweiz verbrachten Jahren müssen mindestens fünf im Kanton
-verlebt worden sein.
-2
-Die Erleichterungen gemäss Art. 15 Abs. 2 und 3 des Bundesgesetzes
-gelten ebenfalls.
-3
+<sup>1</sup> Ausländer müssen für die Erlangung des Kantons- und Gemeindebürgerrechts im Besitz der Einbürgerungsbewilligung des Bundesamtes für Migration sein.
 
-Schweizerbürger müssen einen mindestens dreijährigen ununterbrochenen
-Wohnsitz im Kanton nachweisen.
-Art. 6
+###### Art. 9 Einbezug der Kinder
 
-Wohnsitz
+<sup>1</sup> In die Einbürgerung werden in der Regel die minderjährigen Kinder des Bewerbers einbezogen. \*
 
-1
+###### Art. 10 Gesuchseinreichung durch Minderjährige \*
 
-Für Ausländer gilt der Wohnsitzbegriff des Bundesgesetzes.
+<sup>1</sup> Minderjährige können das Gesuch um Einbürgerung nur durch ihren gesetzlichen Vertreter einreichen. Wenn sie unter Vormundschaft stehen, ist die Zustimmung der Kindes- und Erwachsenenschutzbehörde nicht erforderlich. \*
 
-2
+<sup>2</sup> Über 16 Jahre alte Bewerber haben zudem ihren eigenen Willen auf Erwerb des Kantons- und Gemeindebürgerrechts schriftlich zu erklären.
 
-Für Schweizerbürger gilt der Wohnsitzbegriff des Zivilgesetzbuches.
+###### Art. 11 \* …
 
-Art. 7
+# 3. Verlust des Kantons- und Gemeindebürgerrechts
 
-Eignung
+###### Art. 12 \* …
 
-Vor der Erteilung des Bürgerrechts ist zu prüfen, ob der Bewerber zur
-Einbürgerung geeignet ist, insbesondere ob er die Eignungsbedingungen
-des Bundesrechts erfüllt.
-Art. 86
+###### Art. 13 Entlassung
 
-Eidgenössische Einbürgerungsbewilligung
+<sup>1</sup> Ein Kantonsbürger wird auf Begehren aus dem Kantons- und Gemeindebürgerrecht entlassen, wenn er im Kanton keinen Wohnsitz hat und ein anderes Staats- oder Kantonsbürgerrecht besitzt oder ihm ein solches zugesichert ist.
 
-Ausländer müssen für die Erlangung des Kantons- und Gemeindebürgerrechts im Besitz der Einbürgerungsbewilligung des Bundesamtes für
-Migration sein.
-Art. 9
+<sup>2</sup> Die Entlassung aus dem Kantonsbürgerrecht zieht den Verlust des Gemeindebürgerrechts nach sich.
 
-Einbezug der Kinder
+###### Art. 14 Einbezug der Kinder
 
-In die Einbürgerung werden in der Regel die unmündigen Kinder des
-Bewerbers einbezogen.
-Art. 10
+<sup>1</sup> In die Entlassung werden die minderjährigen, unter der elterlichen Gewalt des Entlassenen stehenden Kinder einbezogen; Kinder über 16 Jahre jedoch nur, wenn sie schriftlich zustimmen. \*
 
-Gesuchseinreichung durch Unmündige
+<sup>2</sup> Sie dürfen ebenfalls im Kanton keinen Wohnsitz haben und müssen ein anderes Staats- oder Kantonsbürgerrecht besitzen, oder es muss ihnen ein solches zugesichert sein.
 
-1
+###### Art. 15 Gesuchseinreichung durch Minderjährige \*
 
-Unmündige können das Gesuch um Einbürgerung nur durch ihren
-gesetzlichen Vertreter einreichen. Wenn sie unter Vormundschaft stehen, ist
-die Zustimmung der vormundschaftlichen Behörden nicht erforderlich.
-2
-Über 16 Jahre alte Bewerber haben zudem ihren eigenen Willen auf
-Erwerb des Kantons- und Gemeindebürgerrechts schriftlich zu erklären.
+<sup>1</sup> Für die Entlassung Minderjähriger aus dem Bürgerrecht gilt Art. 10 dieses Gesetzes sinngemäss. \*
 
-Art. 117
+###### Art. 16 Nichtigerklärung
 
-III. Verlust des Kantons- und Gemeindebürgerrechts
-Art. 128
+<sup>1</sup> Die Einbürgerung kann vom Regierungsrat innert fünf Jahren nichtig erklärt werden, wenn sie durch falsche Angaben oder Verheimlichung erheblicher Tatsachen erschlichen worden ist.
 
-Art. 13
+<sup>2</sup> Die Nichtigkeit erstreckt sich auf alle Personen, die in die nichtigerklärte Einbürgerung einbezogen wurden, sofern nicht ausdrücklich anders verfügt wird.
 
-Entlassung
+<sup>3</sup> Die entrichtete Gebühr für das Einbürgerungsverfahren wird nach der Nichtigerklärung nicht zurückerstattet. \*
 
-1
-Ein Kantonsbürger wird auf Begehren aus dem Kantons- und
-Gemeindebürgerrecht entlassen, wenn er im Kanton keinen Wohnsitz hat
+# 4. Verfahren
 
-Bürgerrechtsgesetz
+###### Art. 17 \* …
 
-111.2
+###### Art. 18 Akteneinsichtsrecht
 
-und ein anderes Staats- oder Kantonsbürgerrecht besitzt oder ihm ein
-solches zugesichert ist.
-2
+<sup>1</sup> Der Gesuchsteller hat in jedem Verfahrensstadium Anspruch auf Akteneinsicht.
 
-Die Entlassung aus dem Kantonsbürgerrecht zieht den Verlust des
-Gemeindebürgerrechts nach sich.
-Art. 14
+# 5. Gebühren \*
 
-Einbezug der Kinder
+###### Art. 19 \* Kantonale Gebühren
 
-1
+<sup>1</sup> Wer einen Entscheid oder eine Handlung nach diesem Gesetz veranlasst, muss eine Gebühr bezahlen.
 
-In die Entlassung werden die unmündigen, unter der elterlichen Gewalt des
-Entlassenen stehenden Kinder einbezogen; Kinder über 16 Jahre jedoch
-nur, wenn sie schriftlich zustimmen.
-2
+###### Art. 20 \* Gebührenbemessung
 
-Sie dürfen ebenfalls im Kanton keinen Wohnsitz haben und müssen ein
-anderes Staats- oder Kantonsbürgerrecht besitzen, oder es muss ihnen ein
-solches zugesichert sein.
-Art. 15
+<sup>1</sup> Der Kantonsrat legt den Gebührenrahmen für das Einbürgerungsverfahren, das Entlassungsverfahren und das Verfahren der Nichtigerklärung durch Verordnung fest.
 
-Gesuchseinreichung durch Unmündige
+<sup>2</sup> Die kantonalen Gebühren bemessen sich im Einzelnen nach den Bestimmungen des Allgemeinen Gebührengesetzes[^5] und seinen Ausführungserlassen sowie der Verwaltungsverfahrensverordnung[^6].
 
-Für die Entlassung Unmündiger aus dem Bürgerrecht gilt Art. 10 dieses
-Gesetzes sinngemäss.
-Art. 16
+###### Art. 21 \* Inkasso
 
-Nichtigerklärung
+<sup>1</sup> Die Gebühren werden in der Regel durch Kostenvorschüsse erhoben.
 
-1
+###### Art. 22 \* …
 
-Die Einbürgerung kann vom Regierungsrat innert fünf Jahren nichtig erklärt
-werden, wenn sie durch falsche Angaben oder Verheimlichung erheblicher
-Tatsachen erschlichen worden ist.
-2
-Die Nichtigkeit erstreckt sich auf alle Personen, die in die nichtigerklärte
-Einbürgerung einbezogen wurden, sofern nicht ausdrücklich anders verfügt
-wird.
-3
+###### Art. 23 \* Kommunale Gebühren
 
-Die entrichtete Gebühr für das Einbürgerungsverfahren wird nach der
-Nichtigerklärung nicht zurückerstattet.9
+<sup>1</sup> Die Gemeinde setzt die kostendeckenden Gebühren für das Verfahren zum Erwerb des Gemeindebürgerrechts fest.
 
-IV. Verfahren
-Art. 1710
+# 6. Altrechtliche Verhältnisse
 
-Art. 18
+###### Art. 24 Grundsatz
 
-Akteneinsichtsrecht
+<sup>1</sup> Die Rechte der alten Landleute bleiben vorbehalten.
 
-Der Gesuchsteller hat in jedem Verfahrensstadium Anspruch auf Akteneinsicht.
-V. Gebühren11
-Art. 1912
+###### Art. 25 Bestand
 
-Kantonale Gebühren
+<sup>1</sup> Der von der zuständigen Behörde des Kantons Nidwalden getroffene Entscheid betreffend die Entlassung aus dem Kantons- und Schweizerbürgerrecht und betreffend die Feststellung, ob eine Person das Kantons- und Schweizerbürgerrecht besitzt, gilt in bezug auf die alten Landleute auch für den Kanton Obwalden.
 
-Wer einen Entscheid oder eine Handlung nach diesem Gesetz veranlasst,
-muss eine Gebühr bezahlen.
-Art. 2013
+###### Art. 26 Einbürgerung
 
-Gebührenbemessung
+<sup>1</sup> Angehörige der alten Landleutegeschlechter, die sich im Kanton Obwalden einbürgern wollen, haben nach dem ordentlichen Verfahren die Zusicherung eines Gemeindebürgerrechts einzuholen.
 
-1
-Der Kantonsrat legt den Gebührenrahmen für das Einbürgerungsverfahren,
-das Entlassungsverfahren und das Verfahren der Nichtigerklärung durch
-Verordnung fest.
-2
+<sup>2</sup> Für die Erteilung des Kantonsbürgerrechts tritt anstelle der Beschlussfassung durch den Kantonsrat die Feststellung des Regierungsrates, dass der Gesuchsteller Angehöriger eines alten Landleutegeschlechts und deshalb ohne weiteres Kantonsbürger ist.
 
-Die kantonalen Gebühren bemessen sich im Einzelnen nach den
-Bestimmungen des Allgemeinen Gebührengesetzes14 und seinen Ausführungserlassen sowie der Verwaltungsverfahrensverordnung15.
+# 7. Ehrenbürgerrecht
 
-Bürgerrechtsgesetz
-Art. 2116
+###### Art. 27 Grundsatz
 
-111.2
+<sup>1</sup> Personen, die sich um das Gemeinwesen in besonderer Weise verdient gemacht haben, kann das Ehrenbürgerrecht verliehen werden.
 
-Inkasso
+<sup>2</sup> Die Verleihung des Ehrenbürgerrechts ist an keine weiteren Voraussetzungen, wie namentlich Wohnsitzerfordernisse, gebunden.
 
-Die Gebühren werden in der Regel durch Kostenvorschüsse erhoben.
-Art. 2217
-Art. 2318
+###### Art. 28 Wirkungen
 
-Kommunale Gebühren
+<sup>1</sup> Die Verleihung des Ehrenbürgerrechts hat nicht die Wirkungen einer Einbürgerung.
 
-Die Gemeinde setzt die kostendeckenden Gebühren für das Verfahren zum
-Erwerb des Gemeindebürgerrechts fest.
+<sup>2</sup> Das Ehrenbürgerrecht hat keine Auswirkungen auf das bisherige Bürgerrecht.
 
-VI. Altrechtliche Verhältnisse
-Art. 24
+<sup>3</sup> Das Ehrenbürgerrecht ist persönlich und unvererblich.
 
-Grundsatz
+###### Art. 29 Zuständigkeit
 
-Die Rechte der alten Landleute bleiben vorbehalten.
-Art. 25
+<sup>1</sup> Für die Erteilung des Ehrenbürgerrechts des Kantons ist der Kantonsrat zuständig.
 
-Bestand
+<sup>2</sup> Für die Erteilung des Ehrenbürgerrechts der Gemeinde ist die Gemeindeversammlung zuständig.
 
-Der von der zuständigen Behörde des Kantons Nidwalden getroffene
-Entscheid betreffend die Entlassung aus dem Kantons- und Schweizerbürgerrecht und betreffend die Feststellung, ob eine Person das Kantonsund Schweizerbürgerrecht besitzt, gilt in bezug auf die alten Landleute auch
-für den Kanton Obwalden.
-Art. 26
+# 8. Schluss- und Übergangsbestimmungen
 
-Einbürgerung
+###### Art. 30 Aufhebung bisherigen Rechts
 
-1
-Angehörige der alten Landleutegeschlechter, die sich im Kanton Obwalden
-einbürgern wollen, haben nach dem ordentlichen Verfahren die Zusicherung
-eines Gemeindebürgerrechts einzuholen.
-2
+<sup>1</sup> Die diesem Gesetz widersprechenden Bestimmungen werden aufgehoben, insbesondere:
 
-Für die Erteilung des Kantonsbürgerrechts tritt anstelle der Beschlussfassung durch den Kantonsrat die Feststellung des Regierungsrates, dass
-der Gesuchsteller Angehöriger eines alten Landleutegeschlechts und
-deshalb ohne weiteres Kantonsbürger ist.
+- a. das Gesetz über die Erwerbung des Kantonsbürgerrechts vom 10. Mai 1942[^7];
+- b. die Ausführungsbestimmungen zur Gesetzgebung über das Bürgerrecht vom 17. Januar 1953[^8].
 
-VII. Ehrenbürgerrecht
-Art. 27
+###### Art. 31 Übergangsbestimmung
 
-Grundsatz
+<sup>1</sup> Für den Erwerb und den Verlust des Kantons- und Gemeindebürgerrechts ist das zum Zeitpunkt des Entscheids geltende Recht massgebend.
 
-1
+<sup>2</sup> Bei mehrstufigen Entscheiden ist auf den Zeitpunkt des Entscheids der letzten Instanz abzustellen.
 
-Personen, die sich um das Gemeinwesen in besonderer Weise verdient
-gemacht haben, kann das Ehrenbürgerrecht verliehen werden.
-2
+###### Art. 31a \* Übergangsbestimmungen zum Nachtrag vom 27. Januar 2006
 
-Die Verleihung des Ehrenbürgerrechts ist an keine weiteren Voraussetzungen, wie namentlich Wohnsitzerfordernisse, gebunden.
-Art. 28
+<sup>1</sup> Obwaldner Kantons- und Gemeindebürgerrechte, welche vor dem Inkrafttreten des Nachtrags weggefallen sind, leben nach Aufhebung der Bestimmungen betreffend der Beschränkung des Mehrfachbürgerrechts nicht wieder auf.
 
-Wirkungen
+<sup>2</sup> Für die Erhebung von Einkaufssummen ist in Abweichung von Art. 31 Abs. 2 dieses Gesetzes das zum Zeitpunkt des Entscheids geltende Recht massgebend.
 
-1
+<sup>3</sup> Im Übrigen gilt Art. 31 dieses Gesetzes.
 
-Die Verleihung des Ehrenbürgerrechts hat nicht die Wirkungen einer
-Einbürgerung.
-2
+###### Art. 32 Vollzugsvorschriften
 
-Das Ehrenbürgerrecht hat keine Auswirkungen auf das bisherige
-Bürgerrecht.
-3
+<sup>1</sup> Der Kantonsrat erlässt die erforderlichen Vollzugsvorschriften durch Verordnung. Er regelt insbesondere die Zuständigkeiten, welche gestützt auf das Bundesgesetz erforderlich sind.
 
-Das Ehrenbürgerrecht ist persönlich und unvererblich.
+###### Art. 33 Inkrafttreten
 
-Bürgerrechtsgesetz
+<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft.[^9]
 
-Art. 29
+**Informationen zum Erlass**
 
-111.2
+Ursprüngliche Fundstelle: OGS 1993, 30
 
-Zuständigkeit
+geändert durch:
 
-1
+- Nachtrag vom 27. Januar 2006, in Kraft seit 1. April 2006 (OGS 2006, 5; dagegen wurde das Referendum eingereicht [OGS 2006, 15], der Nachtrag wurde an der Volksabstimmung vom 21. Mai 2006 angenommen [OGS 2006, 45]),
+- Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43)
 
-Für die Erteilung des Ehrenbürgerrechts des Kantons ist der Kantonsrat
-zuständig.
-2
+OGS 1993, 30
 
-Für die Erteilung des Ehrenbürgerrechts der Gemeinde ist die Gemeindeversammlung zuständig.
+# Änderungstabelle - Nach Beschluss
 
-VIII. Schluss- und Übergangsbestimmungen
-Art. 30
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 17.05.1992 | 17.05.1992 | Erlass | Erstfassung | OGS 1993, 30 |
+| 27.01.2006 | 01.04.2006 | Art. 8 | totalrevidiert | OGS 2006, 5 |
+| 27.01.2006 | 01.04.2006 | Art. 11 | aufgehoben | OGS 2006, 5 |
+| 27.01.2006 | 01.04.2006 | Art. 12 | aufgehoben | OGS 2006, 5 |
+| 27.01.2006 | 01.04.2006 | Art. 16 Abs. 3 | geändert | OGS 2006, 5 |
+| 27.01.2006 | 01.04.2006 | Art. 17 | aufgehoben | OGS 2006, 5 |
+| 27.01.2006 | 01.04.2006 | Titel 5. | geändert | OGS 2006, 5 |
+| 27.01.2006 | 01.04.2006 | Art. 19 | totalrevidiert | OGS 2006, 5 |
+| 27.01.2006 | 01.04.2006 | Art. 20 | totalrevidiert | OGS 2006, 5 |
+| 27.01.2006 | 01.04.2006 | Art. 21 | totalrevidiert | OGS 2006, 5 |
+| 27.01.2006 | 01.04.2006 | Art. 22 | aufgehoben | OGS 2006, 5 |
+| 27.01.2006 | 01.04.2006 | Art. 23 | totalrevidiert | OGS 2006, 5 |
+| 27.01.2006 | 01.04.2006 | Art. 31a | eingefügt | OGS 2006, 5 |
+| 03.05.2012 | 01.01.2013 | Art. 9 Abs. 1 | geändert | OGS 2012, 29 |
+| 03.05.2012 | 01.01.2013 | Art. 10 | Titel geändert | OGS 2012, 29 |
+| 03.05.2012 | 01.01.2013 | Art. 10 Abs. 1 | geändert | OGS 2012, 29 |
+| 03.05.2012 | 01.01.2013 | Art. 14 Abs. 1 | geändert | OGS 2012, 29 |
+| 03.05.2012 | 01.01.2013 | Art. 15 | Titel geändert | OGS 2012, 29 |
+| 03.05.2012 | 01.01.2013 | Art. 15 Abs. 1 | geändert | OGS 2012, 29 |
 
-Aufhebung bisherigen Rechts
+# Änderungstabelle - Nach Artikel
 
-Die diesem Gesetz widersprechenden Bestimmungen werden aufgehoben,
-insbesondere:
-a. das Gesetz über die Erwerbung des Kantonsbürgerrechts vom 10. Mai
-194219,
-b. die Ausführungsbestimmungen zur Gesetzgebung über das Bürgerrecht
-vom 17. Januar 195320.
-Art. 31
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.05.1992 | 17.05.1992 | Erstfassung | OGS 1993, 30 |
+| Art. 8 | 27.01.2006 | 01.04.2006 | totalrevidiert | OGS 2006, 5 |
+| Art. 9 Abs. 1 | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
+| Art. 10 | 03.05.2012 | 01.01.2013 | Titel geändert | OGS 2012, 29 |
+| Art. 10 Abs. 1 | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
+| Art. 11 | 27.01.2006 | 01.04.2006 | aufgehoben | OGS 2006, 5 |
+| Art. 12 | 27.01.2006 | 01.04.2006 | aufgehoben | OGS 2006, 5 |
+| Art. 14 Abs. 1 | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
+| Art. 15 | 03.05.2012 | 01.01.2013 | Titel geändert | OGS 2012, 29 |
+| Art. 15 Abs. 1 | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
+| Art. 16 Abs. 3 | 27.01.2006 | 01.04.2006 | geändert | OGS 2006, 5 |
+| Art. 17 | 27.01.2006 | 01.04.2006 | aufgehoben | OGS 2006, 5 |
+| Titel 5. | 27.01.2006 | 01.04.2006 | geändert | OGS 2006, 5 |
+| Art. 19 | 27.01.2006 | 01.04.2006 | totalrevidiert | OGS 2006, 5 |
+| Art. 20 | 27.01.2006 | 01.04.2006 | totalrevidiert | OGS 2006, 5 |
+| Art. 21 | 27.01.2006 | 01.04.2006 | totalrevidiert | OGS 2006, 5 |
+| Art. 22 | 27.01.2006 | 01.04.2006 | aufgehoben | OGS 2006, 5 |
+| Art. 23 | 27.01.2006 | 01.04.2006 | totalrevidiert | OGS 2006, 5 |
+| Art. 31a | 27.01.2006 | 01.04.2006 | eingefügt | OGS 2006, 5 |
 
-Übergangsbestimmung
-
-1
-Für den Erwerb und den Verlust des Kantons- und Gemeindebürgerrechts
-ist das zum Zeitpunkt des Entscheids geltende Recht massgebend.
-2
-Bei mehrstufigen Entscheiden ist auf den Zeitpunkt des Entscheids der
-letzten Instanz abzustellen.
-
-Art. 31a21
-
-Übergangsbestimmungen zum Nachtrag
-vom 27. Januar 2006
-
-1
-
-Obwaldner Kantons- und Gemeindebürgerrechte, welche vor dem
-Inkrafttreten des Nachtrags weggefallen sind, leben nach Aufhebung der
-Bestimmungen betreffend der Beschränkung des Mehrfachbürgerrechts
-nicht wieder auf.
-2
-
-Für die Erhebung von Einkaufssummen ist in Abweichung von Art. 31
-Abs. 2 dieses Gesetzes das zum Zeitpunkt des Entscheids geltende Recht
-massgebend.
-3
-
-Im Übrigen gilt Art. 31 dieses Gesetzes.
-
-Art. 32
-
-Vollzugsvorschriften
-
-Der Kantonsrat erlässt die erforderlichen Vollzugsvorschriften durch
-Verordnung. Er regelt insbesondere die Zuständigkeiten, welche gestützt auf
-das Bundesgesetz erforderlich sind.
-Art. 33
-
-Inkrafttreten
-
-Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft.22
-
-1
-
-2
-3
-4
-5
-6
-7
-
-LB XXII, 71; geändert durch Nachtrag vom 27. Januar 2006, in Kraft seit 1. April 2006
-(ABl 2006, 126; dagegen wurde das Referendum eingereicht [ABl 2006, 319], der
-Nachtrag wurde an der Volksabstimmung vom 21. Mai 2006 angenommen [ABl 2006,
-780])
-SR 101
-SR 141.0
-GDB 101
-SR 141.0
-Fassung gemäss Nachtrag vom 27. Januar 2006
-Aufgehoben durch Nachtrag vom 27. Januar 2006
-
-Bürgerrechtsgesetz
-
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-
-Aufgehoben durch Nachtrag vom 27. Januar 2006
-Geändert durch Nachtrag vom 27. Januar 2006
-Aufgehoben durch Nachtrag vom 27. Januar 2006
-Geändert durch Nachtrag vom 27. Januar 2006
-Fassung gemäss Nachtrag vom 27. Januar 2006
-Fassung gemäss Nachtrag vom 27. Januar 2006
-GDB 643.1
-GDB 133.21
-Fassung gemäss Nachtrag vom 27. Januar 2006
-Aufgehoben durch Nachtrag vom 27. Januar 2006
-Fassung gemäss Nachtrag vom 27. Januar 2006
-LB VII, 386, und IX, 421
-LB IX, 119, und XIX, 235
-Eingefügt durch Nachtrag vom 27. Januar 2006
-In Kraft seit 17. Mai 1992
-
-111.2
+[^1]: SR 101
+[^2]: SR 141.0
+[^3]: GDB 101.0
+[^4]: SR 141.0
+[^5]: GDB 643.1
+[^6]: GDB 133.21
+[^7]: OGS 1943, 103, OGS 1958, 166
+[^8]: OGS 1958, 45, OGS 1986, 82
+[^9]: In Kraft seit 17. Mai 1992
