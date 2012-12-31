@@ -5,24 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/847"
 title: "Ordinanza del 4 dicembre 2009 sulle misure di polizia amministrativa dell'Ufficio federale di polizia e sul sistema d'informazione HOOGAN (OMPAH)"
 short: "OMPAH"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-847-20100101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-847-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza
-sulle misure di polizia amministrativa e i sistemi
-d’informazione dell’Ufficio federale di polizia
-
 120.52
-
-del 4 dicembre 2009 (Stato 1° gennaio 2010)
+Ordinanza
+sulle misure di polizia amministrativa dell’Ufficio federale
+di polizia e sul sistema d’informazione HOOGAN
+(OMPAH)1
+del 4 dicembre 2009 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
-visti gli articoli 5 capoverso 2, 11 capoverso 1, 15 capoversi 3 e 5, 24a capoversi 7 e
-8, 26 capoverso 3 nonché 30 della legge federale del 21 marzo 19971 sulle misure
-per la salvaguardia della sicurezza interna (LMSI),
-visti gli articoli 31c, 32a e 32b della legge del 20 giugno 19972 sulle armi (LArm),
+visti gli articoli 5 capoverso 2, 11 capoverso 1, 15 capoversi 3 e 5, 24a capoversi 7
+e 8, 26 capoverso 3 nonché 30 della legge federale del 21 marzo 19972 sulle misure
+per la salvaguardia della sicurezza interna (LMSI),3
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -42,25 +40,25 @@ il sistema d’informazione HOOGAN di fedpol;
 
 c.
 
-le banche dati dell’Ufficio centrale Armi e dell’Ufficio centrale Esplosivi e
-pirotecnica di fedpol.
+...4
 
-Art. 2
-
-Collaborazione tecnico-scientifica
-
-1 Fedpol può collaborare con servizi tecnico-scientifici, in particolare con il Servizio
-
-di ricerca scientifica di Zurigo (SRS). La collaborazione è disciplinata su base contrattuale.
-2 Nel caso di mandati conferiti a servizi tecnico-scientifici si applicano le disposi-
-
-zioni del diritto federale sulla protezione dei dati. I servizi incaricati devono salvaguardare il segreto d’ufficio.
+Art. 25
 
 RU 2009 6925
 1
-RS 120
+Nuovo testo giusta il n. 1 dell’appendice 2 all’O del 21 nov. 2012, in vigore dal
+1° gen. 2013 (RU 2012 6781).
 2
-RS 514.54
+RS 120
+3
+Nuovo testo giusta il n. 1 dell’appendice 2 all’O del 21 nov. 2012, in vigore dal
+1° gen. 2013 (RU 2012 6781).
+4
+Abrogata dal n. 1 dell’appendice 2 all’O del 21 nov. 2012, con effetto dal 1° gen. 2013
+(RU 2012 6781).
+5
+Abrogato dal n. 1 dell’appendice 2 all’O del 21 nov. 2012, con effetto dal 1° gen. 2013
+(RU 2012 6781).
 
 1
 
@@ -94,7 +92,7 @@ commesso o incitato a commettere:
 a.
 
 reati contro la vita e l’integrità della persona ai sensi degli articoli 111–113,
-117, 122, 123, 125 capoverso 2, 129, 133 e 134 del Codice penale (CP)3;
+117, 122, 123, 125 capoverso 2, 129, 133 e 134 del Codice penale (CP)6;
 
 b.
 
@@ -132,7 +130,7 @@ trasportando o utilizzando armi, esplosivi, polvere da sparo o pezzi pirotecnici
 impianti sportivi, in loro prossimità o nel viaggio di andata e ritorno verso e da
 impianti sportivi.
 
-3
+6
 
 2
 
@@ -445,11 +443,11 @@ Disposizioni organizzative
 
 a.
 
-dall’articolo 20 dell’ordinanza del 14 giugno 19934 relativa alla legge federale sulla protezione dei dati (OLPD);
+dall’articolo 20 dell’ordinanza del 14 giugno 19937 relativa alla legge federale sulla protezione dei dati (OLPD);
 
 b.
 
-dall’ordinanza del 26 settembre 20035 sull’informatica nell’Amministrazione federale (OIAF).
+dall’ordinanza del 26 settembre 20038 sull’informatica nell’Amministrazione federale (OIAF).
 
 2 Fedpol disciplina in un regolamento sul trattamento dei dati:
 
@@ -465,353 +463,26 @@ c.
 
 le esigenze tecniche che devono essere soddisfatte dai terminali degli utenti.
 
-Sezione 5:
-Banche dati dell’Ufficio centrale Armi e dell’Ufficio centrale Esplosivi e
-pirotecnica
-Art. 14
-
-Banche dati
-
-L’Ufficio centrale Armi e l’Ufficio centrale Esplosivi e pirotecnica di fedpol (UC)
-lavorano con le banche dati qui appresso; queste contengono le informazioni
-seguenti:
-
-4
-5
-
-a.
-
-«Acquisto di armi da parte di stranieri» (DEWA): informazioni su persone,
-concernenti l’acquisto di armi da parte di cittadini stranieri senza permesso
-di domicilio in Svizzera;
-
-b.
-
-«Acquisto di armi da parte di persone domiciliate in un altro Stato Schengen» (DEWS): informazioni su persone, concernenti l’acquisto di armi o
-parti essenziali di armi da parte di persone domiciliate in un altro Stato vincolato da un accordo di associazione alla normativa di Schengen;
-
-c.
-
-«Revoca di autorizzazioni e sequestro di armi» (DEBBWA): informazioni su
-persone, concernenti la revoca di autorizzazioni e il sequestro di armi in
-Svizzera;
-
-d.
-
-«Consegna e ritiro di armi dell’esercito» (DAWA): informazioni su persone
-che al proscioglimento dall’obbligo militare hanno ricevuto in proprietà
-un’arma o su persone a cui in base alla legislazione militare è stata ritirata
-l’arma personale o l’arma personale in prestito;
-
-RS 235.11
-RS 172.010.58
-
-7
-
-120.52
-
-Sicurezza della Confederazione
-
-e.
-
-«Valutazione di tracce di armi da fuoco» (ASWA): informazioni su persone
-concernenti la valutazione di tracce da armi da fuoco relative ad armi, munizioni, in particolare le munizioni impiegate per un reato, e a persone coinvolte nella commissione di reati o vittime di reati;
-
-f.
-
-«BARBARA»: informazioni su eventi provenienti dal settore d’attività
-dell’Ufficio centrale Esplosivi e pirotecnica;
-
-Art. 15
-
-Definizioni
-
-In relazione alle banche dati degli UC s’intende per:
-a.
-
-dati: le informazioni registrate nelle banche dati degli UC;
-
-b.
-
-oggetti: compilazioni di dati relative a una o più persone, opere o eventi;
-
-c.
-
-comunicazioni: singole informazioni introdotte relative a uno o più oggetti;
-
-d.
-
-relazioni: connessioni fra singoli oggetti e singole comunicazioni;
-
-e.
-
-insiemi di dati: comunicazioni e relazioni di un oggetto;
-
-f.
-
-dati OCR: dati relativi a documenti registrati in maniera da consentire una
-ricerca mediante l’introduzione di una sequenza di testo libero;
-
-g.
-
-immagini: documenti registrati sotto forma di immagini;
-
-h.
-
-accesso integrale: possibilità di leggere, inserire, modificare e cancellare i
-dati.
-
-Art. 16
-
-Diritti d’accesso
-
-I servizi seguenti di fedpol beneficiano dell’accesso integrale alle seguenti banche
-dati degli UC per gli scopi seguenti:
-a.
-
-alle banche dati di cui all’articolo 14 lettere a–e: i collaboratori dell’Ufficio
-centrale Armi per l’esecuzione della legislazione sulle armi nonché per cercare e analizzare i dati registrati;
-
-b.
-
-alla banca dati di cui all’articolo 14 lettera f: i collaboratori dell’Ufficio centrale Esplosivi e pirotecnica per l’esecuzione della legislazione sugli esplosivi nonché per cercare e analizzare i dati registrati.
-
-Art. 17
-
-Dati trattati
-
-1 I dati registrati nelle banche dati degli UC sono raggruppati in categorie secondo le
-
-materie, nella misura in cui sia sensato per il dispositivo d’accesso.
-2 Le banche dati degli UC sono strutturate in base alle comunicazioni, agli oggetti e
-
-alle relazioni.
-3 Il DFGP disciplina i singoli campi di dati e i diritti d’accesso.
-
-8
-
-Misure di polizia amministrativa e sistemi d’informazione
-dell’Ufficio federale di polizia
-
-Art. 18
-
-120.52
-
-Introduzione dei dati e controllo della qualità
-
-1 Nelle banche dati degli UC possono essere trattate soltanto informazioni corri-
-
-spondenti agli scopi definiti nell’articolo 16 capoverso 1.
-2 I collaboratori degli UC immettono i dati nelle banche dati degli UC e definiscono
-
-la categoria delle comunicazioni.
-3 Il direttore di fedpol o il suo supplente può incaricare il servizio competente di
-
-fedpol di esaminare le banche dati degli UC nel proprio ambito di competenza
-conformemente all’articolo 34 OLPD6.
-Art. 19
-
-Deposito dei documenti
-
-1 Il deposito dei documenti deve garantire la loro regolare tenuta e archiviazione.
-2 I documenti su cui si basano gli oggetti e le comunicazioni possono essere registra-
-
-ti come dati OCR; è eccettuata la banca dati BARBARA. Nella banca dati
-BARBARA la registrazione dei documenti avviene unicamente in forma di immagini.
-3 Si può rinunciare al deposito cartaceo dei documenti a condizione che i documenti
-
-su cui si basano gli oggetti e le comunicazioni siano registrati come dati OCR o
-immagini.
-Art. 20
-
-Consultazione dei dati
-
-1 I dati possono essere consultati secondo gli oggetti, le relazioni, le comunicazioni, i
-
-mandati oppure mediante ricerca a testo libero. Le immagini non possono essere
-consultate separatamente.
-2 La consultazione di comunicazioni è consentita unicamente all’interno delle ban-
-
-che dati DEWA, DEWS, DEBBWA, DAWA e ASWA oppure all’interno della
-banca dati BARBARA.
-3 I collaboratori degli UC specialmente formati possono procedere a valutazioni nel
-
-loro campo d’attività.
-4 Gli oggetti e le loro relazioni possono essere visualizzati e registrati.
-
-Art. 21
-
-Trasmissione di dati da parte dell’Ufficio centrale Armi
-
-1 La trasmissione di dati della banche dati DEWA, DEWS, DEBBWA, DAWA e
-
-ASWA è retta dagli articoli 63 e 64 dell’ordinanza del 2 luglio 20087 sulle armi
-(OArm).
-2 La trasmissione di dati non è ammessa se vi si oppongono interessi preponderanti
-
-pubblici o privati.
-
-6
-7
-
-RS 235.11
-RS 514.541
-
-9
-
-120.52
-
-Sicurezza della Confederazione
-
-3 In occasione di ogni trasmissione di dati, il destinatario deve essere informato
-
-sull’attendibilità e l’attualità dei dati.
-4 Si avverte il destinatario che:
-
-a.
-
-i dati possono essere utilizzati soltanto per lo scopo per cui sono stati trasmessi;
-
-b.
-
-l’autorità mittente si riserva il diritto di esigere informazioni sull’uso che ne
-è stato fatto.
-
-5 La trasmissione dei dati nonché i destinatari, l’oggetto e il motivo della trasmis-
-
-sione devono essere registrati.
-Art. 22
-
-Copia di dati in altre collezioni di dati
-
-1 I dati delle banche dati degli UC non possono essere copiati in altre collezioni di
-
-dati né tramite installazioni di comunicazione né mediante supporti di dati. È eccettuata l’archiviazione elettronica dei dati ISIS nell’Archivio federale.
-2 Per procedere a valutazioni speciali è possibile trasferire per breve tempo i dati
-
-delle banche dati degli UC in banche dati di lavoro. Tali dati devono essere cancellati dopo la conclusione delle valutazioni.
-Art. 23
-
-Diritto delle persone interessate di essere informate
-
-Il diritto d’essere informati concernente i dati delle banche dati DEWA, DEWS,
-DEBBWA, DAWA e ASWA è retto dall’articolo 32g LArm.
-Art. 24
-
-Durata di conservazione
-
-1 La conservazione dei dati contenuti nelle banche dati DEWA, DEWS, DEBBWA,
-
-DAWA e ASWA è retta dall’articolo 66 OArm8.
-2 I dati della banca dati BARBARA possono essere conservati per un periodo illimi-
-
-tato.
-Art. 25
-
-Cancellazione dei dati
-
-1 I dati sono cancellati entro tre mesi dalla scadenza della durata di conservazione, a
-
-meno che, valutati i rischi e pericoli attuali, essi risultino indispensabili per
-l’adempimento dei compiti legali secondo la decisione del direttore di fedpol o del
-suo supplente.
-2 Nei casi di cui al capoverso 1 la durata di conservazione ulteriore è di tre anni. È
-
-possibile una sola proroga.
-3 Con la cancellazione dell’ultima comunicazione (incluse le relazioni e le immagini
-
-corrispondenti) è cancellato l’intero insieme di dati.
-4 I dati destinati alla cancellazione sono trasferiti nel modulo di archiviazione.
-
-8
-
-10
-
-RS 514.541
-
-Misure di polizia amministrativa e sistemi d’informazione
-dell’Ufficio federale di polizia
-
-Art. 26
-
-120.52
-
-Obbligo di offrire i documenti all’Archivio federale
-
-1 I dati e i documenti non più utilizzati oppure quelli destinati alla cancellazione o
-
-alla distruzione sono offerti all’Archivio federale per l’archiviazione.
-2 I dati designati dall’Archivio federale come non degni di essere archiviati sono
-
-cancellati dal modulo di archiviazione. Sono fatte salve le altre disposizioni legali in
-materia di distruzione dei dati.
-Art. 27
-
-Sicurezza dei dati e verbalizzazione
-
-1 La sicurezza dei dati è disciplinata:
-
-a.
-
-dall’articolo 20 OLPD9;
-
-b.
-
-dall’OIAF10.
-
-2 Fedpol disciplina in un regolamento sul trattamento dei dati:
-
-a.
-
-le misure organizzative e tecniche intese a evitare il trattamento non autorizzato dei dati;
-
-b.
-
-la verbalizzazione automatica dei dati introdotti;
-
-c.
-
-le esigenze tecniche che devono essere soddisfatte dai terminali degli utenti.
-
-3 Durante l’intera operazione di trasmissione, i dati delle banche dati degli UC sono
-
-trasmessi soltanto in forma codificata.
-Art. 28
-
-Responsabilità e competenze
-
-1 Fedpol è responsabile delle banche dati degli UC. Esso emana un regolamento sul
-
-trattamento dei dati.
-2 Il servizio competente di fedpol istruisce gli utenti, li assiste e vigila sull’applica-
-
-zione del regolamento sul trattamento dei dati.
-3 La responsabilità tecnica generale delle banche dati degli UC compete al Diparti-
-
-mento federale della difesa, della protezione della popolazione e dello sport (DDPS).
-4 Il fornitore di prestazioni informatiche del DDPS è responsabile della gestione,
-
-della manutenzione e della sicurezza delle banche dati. Il potenziamento è eseguito
-in accordo con i responsabili dell’applicazione di fedpol. I dettagli della collaborazione sono disciplinati in un accordo amministrativo.
-5 Nel singolo caso l’Incaricato della protezione dei dati e della protezione delle
-
-informazioni di fedpol può verificare la conformità del trattamento dei dati delle
-banche dati degli UC alle prescrizioni sulla protezione dei dati.
-
-9
-10
-
-RS 235.11
-RS 172.010.58
-
-11
-
-120.52
-
-Sicurezza della Confederazione
+Sezione 5: ...
+Art. 14 a 289
 
 Sezione 6: Entrata in vigore
 Art. 29
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-12
+7
+8
+9
+
+RS 235.11
+RS 172.010.58
+Abrogati dal n. 1 dell’appendice 2 all’O del 21 nov. 2012, con effetto dal 1° gen. 2013
+(RU 2012 6781).
+
+7
+
+120.52
+
+8
+
+Sicurezza della Confederazione
