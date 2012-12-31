@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "152.113"
 title: "Reglement über die Prüfung und die Wahl der Land- und Gemeindeschreiber"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/83267/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/83271/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16859"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Reglement über die Prüfung und die Wahl der Land- und Gemeindeschreiber 1
 (Vom 21. Oktober 1997)
 
 Der Regierungsrat,
-gestützt auf § 55 des Gesetzes über die Organisation der Gemeinden und Bezirke vom 29. Oktober 1969,2
+gestützt auf § 55 des Gesetzes über die Organisation der Gemeinden und Bezirke vom 29. Oktober 1969, 2
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -38,7 +38,6 @@ Personenbezeichnungen beziehen sich in gleicher Weise auf Frauen und Männer.
 
 3. Wahlvoraussetzung
 
-1
 Zur Wahl als Gemeindeschreiber sind zugelassen:
 a) Bewerber, die die Gemeindeschreiberprüfung im Kanton Schwyz bestanden
 haben;
@@ -50,6 +49,7 @@ Das Sicherheitsdepartement spricht die Anerkennung von Verwaltungsschulen
 nach Absatz 1 lit. c aus.
 3
 Das Sicherheitsdepartement stellt auf Verlangen Wahlfähigkeitszeugnisse aus.
+1
 
 II. Gemeindeschreiberprüfung
 §44
@@ -63,25 +63,25 @@ Prüfungskommission.
 Der Prüfungskommission gehören ein Vertreter des Sicherheitsdepartementes
 sowie ein amtierender oder früherer Gemeindepräsident und ein Gemeindeschreiber an. Für jedes Mitglied wird ausserdem ein Ersatzmitglied bestimmt.
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 1
 
 152.113
-§5
+§55
 
 2. Gegenstand der Prüfung
 
-1
 Die Prüfung bezieht sich auf Kenntnisse in der Verwaltungsführung sowie in
 den Grundzügen des Staats- und Verwaltungsrechtes von Bund, Kanton und
-Gemeinden sowie des Privatrechts (Personenrecht, Beurkundungsrecht, Kindsund Vormundschaftsrecht, Erbrecht), soweit diese Gebiete für die Tätigkeit des
-Gemeindeschreibers von Bedeutung sind.
+Gemeinden sowie des Privatrechts (Personenrecht, Beurkundungsrecht, Kindesund Erwachsenenschutzrecht, Erbrecht), soweit diese Gebiete für die Tätigkeit
+des Gemeindeschreibers von Bedeutung sind.
 2
 Die Prüfungskommission umschreibt in einem Merkblatt den Prüfungsstoff
 näher.
+1
 
-§65
+§66
 
 3. Prüfungstermine
 
@@ -93,7 +93,7 @@ Bei ausgewiesenem Bedarf kann das Sicherheitsdepartement ausnahmsweise
 einen ausserordentlichen Prüfungstermin bestimmen.
 1
 
-§76
+§77
 
 4. Anmeldung
 
@@ -120,10 +120,9 @@ Stunde.
 
 6. Bewertung
 
+1
 Die schriftlichen Arbeiten und die mündlichen Leistungen werden wie folgt
 bewertet, wobei halbe Noten zulässig sind:
-
-1
 
 Note
 
@@ -183,8 +182,7 @@ Die Gemeinderäte schreiben die Stelle eines Gemeindeschreibers frühzeitig
 2. Anstellungsgespräche
 
 Bewerber um die Stelle eines Gemeindeschreibers werden vom Gemeinderat
-rechtzeitig zu einem Anstellungsgespräch eingeladen, in welchem über die
-genaueren Anstellungsbedingungen informiert wird.
+rechtzeitig zu einem Anstellungsgespräch eingeladen, in welchem über die genaueren Anstellungsbedingungen informiert wird.
 2
 Die Gemeinderäte erhalten auf Verlangen Einsicht in den begründeten Bericht
 der Prüfungskommission über jene Bewerber, welche die Gemeindeschreiberprüfung abgelegt haben und sich in der betreffenden Gemeinde zur Wahl stellen.
@@ -196,16 +194,17 @@ der Prüfungskommission über jene Bewerber, welche die Gemeindeschreiberprüfun
 
 Die Gemeinderäte informieren die Stimmberechtigten ausgewogen und rechtzeitig über die angemeldeten Bewerber für das Amt eines Gemeindeschreibers.
 IV. Schlussbestimmungen
-§ 15 7
+§ 15 8
 
 1. Anerkennung von Wahlfähigkeitszeugnissen
 
-1
 Wer die Gemeindeschreiberprüfung für eine Gemeinde im Kanton Schwyz vor
 dem Inkrafttreten dieses Reglementes bestanden hat, gilt in allen Gemeinden
 als wahlfähig.
 
-SRSZ 1.2.2009
+1
+
+SRSZ 1.1.2015
 
 3
 
@@ -218,35 +217,41 @@ Das Sicherheitsdepartement kann Wahlfähigkeitsausweise für Gemeindeschreiber, 
 
 2. Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Reglementes wird das Prüfungsreglement für Bezirks- und Gemeindeschreiber vom 3. Mai 1934 8 aufgehoben.
+Mit dem Inkrafttreten dieses Reglementes wird das Prüfungsreglement für Bezirks- und Gemeindeschreiber vom 3. Mai 1934 9 aufgehoben.
 § 17
 
 3. Inkrafttreten
 
+1
 Dieses Reglement wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Es tritt auf den 1. Januar 1998 in Kraft.9
-1
+Es tritt auf den 1. Januar 1998 in Kraft. 10
 
 1
 
-GS 19-223 mit Änderung vom 17. Juni 2008 (GS 22-22d).
+GS 19-223 mit Änderung vom 17. Juni 2008 (GS 22-22d) und vom 18. Dezember 2012
+(VVzKindes- und Erwachsenenschutzrecht, GS 23-63c).
+2
 SRSZ 152.100.
 3
 Abs. 2 und 3 in der Fassung vom 17. Juni 2008.
 4
-Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
 5
+
 Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
-6
-Fassung vom 17. Juni 2008.
+
+Abs. 1 in der Fassung vom 18. Dezember 2012.
+Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
 7
-Abs. 2 in der Fassung vom 17. Juni 2008.
+Fassung vom 17. Juni 2008.
 8
-GS 11-254.
+Abs. 2 in der Fassung vom 17. Juni 2008.
 9
-Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
-2
+GS 11-254.
+10
+Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) und vom 18. Dezember
+2012 am 1. Januar 2013 (Abl 2012 2958) in Kraft getreten.
+6
 
 4
