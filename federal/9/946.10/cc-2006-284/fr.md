@@ -5,19 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/284"
 title: "Loi fédérale du 16 décembre 2005 sur l'Assurance suisse contre les risques à l'exportation (LASRE)"
 short: "LASRE"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/284/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-284-20070101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/284/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-284-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
 sur l’Assurance suisse contre les risques
-à l’exportation∗
+à l’exportation
 
 946.10
 
 (LASRE)
-du 16 décembre 2005 (Etat le 1er janvier 2007)
+du 16 décembre 2005 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 100, al. 1, et 101, al. 1, de la Constitution1,
@@ -71,7 +71,7 @@ envers laquelle le preneur d’assurance détient des créances en bonne et due
 forme.
 
 RO 2006 1801
-∗
+
 Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 1
 RS 101
@@ -669,14 +669,14 @@ Art. 34
 
 Assurances d’opérations d’exportation particulièrement importantes
 
-Le Conseil fédéral peut, sur demande du Département fédéral de l’économie (DFE),
-donner à l’ASRE des directives quant à l’assurance d’une opération d’exportation
-particulièrement importante.
+Le Conseil fédéral peut, sur demande du Département fédéral de l’économie, de la
+formation et de la recherche (DEFR)9, donner à l’ASRE des directives quant à
+l’assurance d’une opération d’exportation particulièrement importante.
 Art. 35
 
 Evaluation
 
-L’ASRE et le DFE veillent à ce qu’une évaluation périodique ait lieu pour vérifier
+L’ASRE et le DEFR veillent à ce qu’une évaluation périodique ait lieu pour vérifier
 que les buts énoncés dans la présente loi sont atteints et que les principes mentionnés
 à l’art. 6 sont respectés.
 
@@ -687,23 +687,29 @@ Dispositions pénales
 Art. 36
 1 Est puni d’une peine privative de liberté d'un an au plus ou d’une peine pécuniaire
 
-quiconque, intentionnellement:9
-a.
+quiconque, intentionnellement:10
 
 9
 
-obtient, pour lui-même ou pour une autre personne, par des renseignements
-inexacts ou incomplets, la conclusion d’une assurance ou les prestations
-d’une assurance;
+10
 
-Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle expression selon le ch. I 35 de l’O du 15 juin 2012 (Réorganisation des
+départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte
+de cette mod. dans tout le texte.
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 
 9
 
 946.10
 
 Commerce extérieur
+
+a.
+
+obtient, pour lui-même ou pour une autre personne, par des renseignements
+inexacts ou incomplets, la conclusion d’une assurance ou les prestations
+d’une assurance;
 
 b.
 
@@ -721,7 +727,7 @@ d.
 contrevient à l’obligation d’aider l’ASRE à recouvrer la créance et de valoriser au mieux les biens qui n’ont pas été livrés figurant à l’art. 19, al. 2, première phrase.
 
 2 L’acte commis à l’étranger est également punissable.
-3 La poursuite pénale sur la base des dispositions spéciales du code pénal10 est réser-
+3 La poursuite pénale sur la base des dispositions spéciales du code pénal11 est réser-
 
 vée dans tous les cas.
 4 La poursuite pénale incombe aux cantons. Tous les jugements et ordonnances de
@@ -737,21 +743,20 @@ Art. 37
 
 Abrogation et modification du droit en vigueur
 
-1 La loi fédérale du 26 septembre 1958 sur la garantie contre les risques à l’exporta-
+1 La
 
-tion11 est abrogée.
-2 La loi fédérale du 24 mars 2000 concernant la conclusion d’accords relatifs à la
+loi fédérale du 26 septembre 1958 sur la garantie contre les risques à
+l’exportation12 est abrogée.
 
-consolidation de dettes12 est modifiée comme suit:
-Art. 1, al. 1
-...
+2 ...13
+
 Art. 38
 
 Dispositions transitoires
 
 1 La loi fédérale du 26 septembre 1958 sur la garantie contre les risques à l’expor-
 
-tation13 reste applicable aux garanties accordées avant l’entrée en vigueur de la présente loi.
+tation14 reste applicable aux garanties accordées avant l’entrée en vigueur de la présente loi.
 2 L’al. 1 s’applique également aux promesses de garantie, à condition que celles-ci
 
 n’aient pas été accordées sous réserve de dispositions du nouveau droit.
@@ -762,16 +767,17 @@ Institution de l’ASRE
 1 L’ASRE acquiert la personnalité juridique à l’entrée en vigueur de la présente loi.
 
 Elle remplace le fonds de garantie contre les risques à l’exportation.
-10
+
 11
 12
 13
+14
 
 10
 
 RS 311.0
 [RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444]
-RS 973.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
+La mod. peut être consultée au RO 2006 1801.
 [RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444]
 
 Assurance suisse contre les risques à l’exportation
@@ -780,7 +786,7 @@ Assurance suisse contre les risques à l’exportation
 
 2 Elle reprend les actifs et les passifs du fonds ainsi que les droits et obligations du
 Bureau pour la garantie contre les risques à l’exportation institué par la loi fédérale
-du 26 septembre 1958 sur la garantie contre les risques à l’exportation14.
+du 26 septembre 1958 sur la garantie contre les risques à l’exportation15.
 3 Le Conseil fédéral prend les dispositions suivantes:
 
 a.
@@ -807,15 +813,15 @@ Transfert des rapports de travail
 
 Les rapports de travail des employés du Bureau pour la garantie contre les risques à
 l’exportation passent à l’ASRE à l’entrée en vigueur de la présente loi. La nomination du directeur est réservée, conformément à l’art. 24, al. 3, let. a, de la présente loi
-et à l’art. 333 du code des obligations15.
+et à l’art. 333 du code des obligations16.
 Art. 41
 
 Disposition transitoire relative aux voies de droit
 
 Les dispositions générales de la procédure fédérale sont applicables. Par ailleurs,
 jusqu’à l’entrée en vigueur de la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral16, les voies de droit sont réglées comme suit:
-La commission de recours du DFE statue:
+fédéral17, les voies de droit sont réglées comme suit:
+La commission de recours du DEFR statue:
 1. en tant que commission arbitrale, sur les litiges résultant de contrats
 d’assurance;
 2. sur les recours contre les décisions de refus d’un contrat d’assurance.
@@ -826,18 +832,18 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:17 1er janvier 2007
+Date de l’entrée en vigueur:18 1er janvier 2007
 Art. 3 et 22 à 27: 1er juin 2006
 
-14
 15
 16
 17
+18
 
 [RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444]
 RS 220
 RS 173.32
-ACF du 12 avril 2006 (RO 2006 1812)
+ACF du 12 avril 2006
 
 11
 
