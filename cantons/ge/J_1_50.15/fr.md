@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.15"
 title: "Contrat-type de travail des jeunes gens au pair mineurs"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/177585/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/177586/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31617"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 13 décembre 2011 (a)
 (Entrée en vigueur : 1 er janvier 2012)
 
-Etat au 1 er janvier 2012
+Etat au 1 er janvier 2013
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 à 360 du Code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999,
@@ -90,8 +90,8 @@ par analogie si le travailleur est seulement logé.
 4 Le salaire est versé pendant les heures de travail, au plus tard le dernier jour du mois ou, si ce jour tombe un jour férié, le jour ouvrable précédent.
 5 Un décompte détaillé mentionnant les composantes du salaire (notamment salaire brut, heures supplémentaires), ainsi que les retenues (notamment AVS, assurances, impôt à la
 source) est remis chaque mois au travailleur.
-Art. 13 Logement
 
+Art. 13 Logement
 1 Le travailleur logé par l’employeur a droit à une chambre particulière pouvant être fermée à clé, bien éclairée, par la lumière naturelle (et par l’artificielle), bien chauffée et disposant
 des meubles nécessaires (lit, table, chaise, armoire à vêtements fermant à clé).
 2 Le travailleur dispose d’installations de toilettes et de bains convenables.
@@ -101,8 +101,8 @@ Art. 14 Absence de l’employeur
 En cas d’absence de l’employeur, le travailleur nourri ou logé par l’employeur a droit à son salaire en espèces et en nature. Sur sa demande, la nourriture est remplacée par une
 indemnité calculée au minimum selon les normes AVS en vigueur.
 Art. 15 Maladie (art. 324a CO)
-1 Le travailleur est assuré pour la perte de gain en cas de maladie, en vue d’une couverture de 80% du salaire pendant 720 jours dans une période de 900 jours, si les primes sont
-payées paritairement chaque mois, sauf accord écrit mettant la totalité des primes à la charge de l’employeur.
+1 Le travailleur est assuré pour la perte de gain en cas de maladie. La couverture est de 80% du salaire pendant 720 jours dans une période de 900 jours. Les primes sont payées
+paritairement chaque mois, sauf accord écrit mettant la totalité des primes à la charge de l’employeur.(1)
 2 En l’absence d’assurance perte de gain, lorsque les rapports de travail ont duré plus de 3 mois ou ont été conclus pour plus de 3 mois, l’employeur verse au travailleur le salaire pour
 un temps limité s’il est empêché de travailler pour un motif visé à l’article 324a, alinéas 1 et 3, CO, selon le barème ci-après :
 a) 3 semaines au cours de la première année de service chez le même employeur;
@@ -173,15 +173,15 @@ Le Tribunal des prud'hommes est compétent pour statuer sur les différends indi
 
 Chapitre VII Dispositions finales
 Art. 26 Clause abrogatoire
-Le contrat-type de travail pour les jeunes gens au pair mineurs, du 18 janvier 2000, est abrogé.
 
+Le contrat-type de travail pour les jeunes gens au pair mineurs, du 18 janvier 2000, est abrogé.
 Art. 27 Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1 er janvier 2012.
 Le président de la Chambre : Gabriel AUBERT
-NOTE
+Annexe
 Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante : http://www.ge.ch/legislation/rsg/f/rsg_j1_50p15.html
 Les normes AVS sont tirées de l'article 11 RAVS (http://www.admin.ch/ch/f/rs/831_101/a11.html)
-Au 1 er janvier 2012, les montants sont les suivants :
+Au 1 er janvier 2013, les montants sont les suivants :
 Par jour
 – petit déjeuner
 
@@ -210,17 +210,23 @@ Intitulé
 Date
 d'adoption
 
+Entrée en
+vigueur
+
 J 1 50.15
 
 CTT des jeunes gens au pair mineurs
 
 13.12.2011
 
+01.01.2012
+
+18.12.2012
+
+01.01.2013
+
 a. contrat-type édicté par la Chambre des relations collectives de travail
 b. ad 19/2g : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
-Modification : néant
-
-Entrée en
-vigueur
-01.01.2012
+Modification :
+1. n.t. : 15/1
