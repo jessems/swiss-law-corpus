@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "822.101"
 title: "Règlement d'exécution de la loi d'introduction de la loi fédérale sur les allocations familiales"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/57371/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/57372/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10857"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ décembre
 Règlement d'exécution
 de la loi d'introduction de la loi fédérale
 sur les allocations familiales (RELILAFam)
+
+Etat au
+1er janvier 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 20061);
@@ -37,9 +40,9 @@ la législation fédérale et cantonale en matière d'allocations familiales.
 Autorité de
 surveillance
 
-Art. 2 L'office de surveillance, d'inspection et de santé au travail, rattaché au
-service de l'emploi, est chargé de la surveillance des caisses d'allocations
-familiales déployant une activité dans le canton (art. 11 LILAFam).
+Art. 24) L'office juridique et de surveillance, rattaché au service de l'emploi,
+est chargé de la surveillance des caisses d'allocations familiales déployant une
+activité dans le canton (art. 11 LILAFam).
 
 CHAPITRE 2
 Prestations
@@ -56,13 +59,17 @@ Art. 4 La personne sans activité lucrative au sens de l'article 19 LAFam
 intéressée doit faire valoir son droit auprès de la Caisse cantonale de
 compensation pour allocations familiales.
 
-FO 2008 No 57
+o
+
+FO 2008 N 57
 1)
 RS 836.2
 2)
 RS 836.21
 3)
 RSN 822.10
+4)
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1er janvier 2013
 
 1
 
@@ -73,7 +80,7 @@ Section 1: Reconnaissance et annonce
 Reconnaissance
 a) demande
 
-Art. 5 1Les caisses de compensation pour allocations familiales au sens de
+Art. 55) 1Les caisses de compensation pour allocations familiales au sens de
 l'article 14, lettre a, LAFam qui souhaitent exercer une activité sur le territoire
 du canton doivent déposer une demande auprès de l'autorité de surveillance
 en vue de leur reconnaissance.
@@ -86,6 +93,11 @@ montant arrêté par la caisse pour chaque genre d'allocations familiales, le ta
 de cotisation ainsi que le nom de l'organe de révision. L'autorité de
 surveillance peut, si nécessaire, solliciter des informations ou documents
 complémentaires de la part de la caisse.
+3
+
+La demande de reconnaissance doit être déposée auprès de l'autorité de
+surveillance jusqu'au 31 août de l'année précédant le début de l'activité de la
+caisse.
 b) conditions
 
 Art. 6 Afin de pouvoir être reconnue, une caisse doit comporter au minimum
@@ -120,42 +132,47 @@ La révision des caisses porte sur la gestion et les comptes.
 Le rapport doit également fournir des indications quant au montant de la
 réserve au sens de l'article 15, alinéa 3, LAFam.
 Contrôle des
-employeurs
+employeurs et des
+indépendants
 
-Art. 9
-
-1
-
-Le contrôle des employeurs porte sur le prélèvement des cotisations.
-
+Art. 96) 1Le contrôle des employeurs et des indépendants porte sur le
+prélèvement des cotisations.
 2
 
 Les caisses de compensation pour allocations familiales au sens de l'article
 14, lettre a, LAFam, demandent à la caisse de compensation AVS auprès de
-laquelle l'employeur est affilié le résultat du contrôle de celui-ci.
-3
+laquelle l'employeur ou l'indépendant est affilié le résultat du contrôle de celuici.
 
-Les caisses de compensation pour allocations familiales au sens de l'article
-14, lettres b et c, LAFam font effectuer le contrôle des employeurs affiliés en
-même temps que le contrôle exigé par la législation en matière d'AVS. Le cas
-des employeurs n'étant pas affiliés à la caisse de compensation AVS gérant la
-caisse de compensation pour allocations familiales est traité selon la
-procédure décrite à l'alinéa précédent.
-4
-
-Si elles le souhaitent, les caisses de compensation pour allocations familiales
-peuvent faire effectuer un contrôle des employeurs distinct de celui effectué
+5)
+6)
 
 2
 
+er
+
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1er janvier 2013
+
 822.101
-par les caisses de compensation AVS. Elles doivent alors appliquer par
-analogie la législation en matière d'AVS.
+3
+
+Les caisses de compensation pour allocations familiales au sens de l'article
+14, lettres b et c, LAFam font effectuer le contrôle des employeurs et des
+indépendants affiliés en même temps que le contrôle exigé par la législation en
+matière d'AVS. Le cas des employeurs et des indépendants n'étant pas affiliés
+à la caisse de compensation AVS gérant la caisse de compensation pour
+allocations familiales est traité selon la procédure décrite à l'alinéa précédent.
+4
+
+Si elles le souhaitent, les caisses de compensation pour allocations familiales
+peuvent faire effectuer un contrôle des employeurs et des indépendants
+distinct de celui effectué par les caisses de compensation AVS. Elles doivent
+alors appliquer par analogie la législation en matière d'AVS.
 5
 
 Le rapport de l'organe de révision mentionne si la caisse de compensation
-pour allocations familiales a effectué le contrôle des employeurs conformément
-à la législation.
+pour allocations familiales a effectué le contrôle des employeurs et des
+indépendants conformément à la législation.
 
 Section 3: Surveillance
 Changements
@@ -165,11 +182,12 @@ cas de cessation d'activité, de modifications de structure ou d'autres
 changements ayant une influence sur leur activité.
 
 Délai pour remise
-du rapport
+des rapports
 
-Art. 11 Les caisses de compensation pour allocations familiales doivent
-fournir à l'autorité de surveillance jusqu'au 31 août de chaque année le rapport
-de l'organe de révision.
+Art. 117) Les caisses de compensation pour allocations familiales doivent
+fournir à l'autorité de surveillance jusqu'au 31 juillet de chaque année le
+rapport de gestion et le rapport de clôture des comptes établi par l'organe de
+révision.
 
 Activité dans
 plusieurs cantons
@@ -184,9 +202,7 @@ statistique sur les allocations familiales au sens de l'article 20 OAFam.
 
 Emoluments
 
-Art. 13 L'autorité de surveillance peut prélever des émoluments auprès des
-caisses pour couvrir partiellement les frais engendrés par les tâches de
-surveillance. Le montant des émoluments fait l'objet d'un arrêté spécial.
+Art. 138) Le montant des émoluments fait l'objet d'un arrêté spécial.
 
 Excédent
 
@@ -199,12 +215,26 @@ caisses.
 Section 4: Affiliation et perception des cotisations
 Fichier
 
-Art. 15 1Les caisses de compensation pour allocations familiales ont
-l'obligation de tenir un fichier des employeurs affiliés.
+Art. 159) 1Les caisses de compensation pour allocations familiales ont
+l'obligation de tenir un fichier des employeurs et des indépendants affiliés.
 2
 
 Elles transmettent à la Caisse cantonale de compensation toutes les
 modifications se rapportant à l'affiliation et à la radiation.
+7)
+8)
+9)
+
+er
+
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+er
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1er janvier 2013
+
+3
+
+822.101
 Caisse
 compétente
 
@@ -215,29 +245,26 @@ de compensation pour allocations familiales.
 Changement de
 caisse
 
-Art. 17 Tout employeur affilié à une caisse de compensation pour allocations
-familiales peut en démissionner pour la fin d'une année civile moyennant
-préavis donné par écrit jusqu'au 31 août.
+Art. 1710) Tout employeur ou indépendant affilié à une caisse de
+compensation pour allocations familiales peut en démissionner pour la fin
+d'une année civile moyennant préavis donné par écrit jusqu'au 31 août.
 
-3
-
-822.101
 Décomptes
 
-Art. 18 Si un employeur ne remet pas, dans le délai fixé par la réglementation
-de la caisse, ses décomptes à la caisse de compensation pour allocations
-familiales à laquelle il est affilié, celle-ci applique par analogie la législation en
-matière d'AVS.
+Art. 1811) Si un employeur ou un indépendant ne remet pas, dans le délai fixé
+par la réglementation de la caisse, ses décomptes à la caisse de
+compensation pour allocations familiales à laquelle il est affilié, celle-ci
+applique par analogie la législation en matière d'AVS.
 
 CHAPITRE 4
 Dispositions finales
 Abrogation
 
 Art. 19 Le règlement d'exécution de la loi sur les allocations familiales et de
-maternité, du 10 décembre 19974), le règlement des commissions d'arbitrage
+maternité, du 10 décembre 199712), le règlement des commissions d'arbitrage
 instituées par les caisses de compensation pour allocations familiales, du 20
-juin 19835), et le règlement concernant les allocations familiales en faveur des
-travailleurs indépendants de l'agriculture, du 17 décembre 19976), sont
+juin 198313), et le règlement concernant les allocations familiales en faveur des
+travailleurs indépendants de l'agriculture, du 17 décembre 1997 14), sont
 abrogés.
 
 Entrée en vigueur
@@ -247,19 +274,25 @@ Art. 20
 
 1
 
-Le présent règlement entrera en vigueur le 1er janvier 2009.
+Le présent règlement entrera en vigueur le 1 er janvier 2009.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
-5)
-6)
+10)
+
+er
+
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1er janvier 2013
+12)
+FO 1997 N° 96
+13)
+RLN IX 287
+14)
+FO 1997 N° 98
+11)
 
 4
-
-FO 1997 N° 96
-RLN IX 287
-FO 1997 N° 98
