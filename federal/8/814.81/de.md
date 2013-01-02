@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20121201-de-pdf-a.pdf"
+version: "2013-01-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20130103/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20130103-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 1. Dezember 2012)
+vom 18. Mai 2005 (Stand am 3. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2, 44
@@ -8385,8 +8385,8 @@ Elektronikgeräte unter ihrem eigenen Namen oder ihrer eigenen Marke vermarktet.
 
 143
 
-Eingefügt durch Ziff. II Abs. 1 der V vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6161)
+Eingefügt durch Ziff. II Abs. 1 der V vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012, Ziff. 4
+und 5 seit 3. Jan. 2013 (AS 2012 6161).
 144 Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur
 Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88.
 
@@ -8451,23 +8451,197 @@ Elektro- und Elektronikgeräte, Kabel und Ersatzteile, die in den Anhängen III 
 
 ge, Grossanlagen, Verkehrsmittel, Maschinen und Photovoltaikmodule, die Hexabrombiphenyl oder polybromierte Diphenylether mit Ausnahme von Decabromdiphenylether enthalten.
 
-4 und 5147
-
 145
 146
-147
 
 Siehe Fussnote zu Ziffer 1 Absatz 1.
 Siehe Fussnote zu Ziffer 1 Absatz 1.
-Noch nicht in Kraft.
 
 129
 
 814.81
 
-6
+4
+4.1
 
 Schutz des ökologischen Gleichgewichts
+
+Vorschriften für die Wirtschaftsakteure
+Pflichten der Herstellerin
+
+1 Die
+
+Herstellerin, die ein Elektro- oder Elektronikgerät in Verkehr bringt, hat,
+vorbehältlich der Ziffern 3 und 8, zu gewährleisten, dass dieses gemäss den Anforderungen von Ziffer 2 entworfen und hergestellt wurde.
+
+2 Die Herstellerin muss die erforderlichen technischen Unterlagen erstellen; sie muss
+
+eine interne Fertigungskontrolle in Übereinstimmung mit dem Modul A in Anhang II des Beschlusses Nr. 768/2008/EG147 durchführen oder sie durchführen
+lassen.
+3 Wurde mit dem in Absatz 2 genannten Verfahren nachgewiesen, dass das Elektro-
+
+oder Elektronikgerät den Anforderungen von Ziffer 2 entspricht, so stellt die
+Herstellerin eine Konformitätserklärung gemäss Absatz 4 aus. Ist nach den Rechtsvorschriften der Schweiz oder der EU die Durchführung eines Konformitätsbewertungsverfahrens erforderlich, bei dem mindestens ebenso strenge Kriterien angewandt werden, so kann die Einhaltung der Anforderungen gemäss Ziffer 2 im
+Rahmen dieses Verfahrens nachgewiesen werden. Es können einheitliche technische
+Unterlagen erstellt werden.
+4 Die Konformitätserklärung muss in ihrem Aufbau dem Muster nach Anhang VI
+
+der Richtlinie 2011/65/EU148 entsprechen, hat die in diesem Anhang VI angegebenen Elemente zu enthalten und ist ständig zu aktualisieren. Sie ist in einer schweizerischen Amtssprache oder in englischer Sprache abzufassen.
+5 Die Herstellerin hat zu gewährleisten, dass Verfahren existieren, die sicherstellen,
+
+dass bei Serienfertigung die Anforderungen nach diesem Anhang eingehalten werden. Änderungen an der Gestaltung des Geräts oder an seinen Merkmalen sowie
+Änderungen der harmonisierten Normen oder der technischen Spezifikationen, auf
+die bei Erklärung der Konformität des Elektro- oder Elektronikgeräts verwiesen
+wird, sind angemessen zu berücksichtigen.
+6 Die Herstellerin muss die technischen Unterlagen und die Konformitätserklärung
+
+über einen Zeitraum von zehn Jahren ab dem Inverkehrbringen des Elektro- oder
+Elektronikgeräts aufbewahren.
+7 Die Herstellerin eines Elektro- oder Elektronikgeräts muss zudem gewährleisten,
+
+dass:
+a.
+
+147
+
+das Gerät eine Typen-, Chargen- oder Seriennummer oder ein anderes
+Kennzeichen zu seiner Identifikation trägt, oder, falls dies aufgrund der
+Größe oder Art eines Geräts nicht möglich ist, dass die erforderlichen Informationen auf der Verpackung oder in den dem Gerät beigefügten Unterlagen angegeben werden;
+
+Beschluss Nr. 768/2008/EG des Europäischen Parlaments und des Rates vom 9. Juli 2008
+über einen gemeinsamen Rechtsrahmen für die Vermarktung von Produkten und zur Aufhebung des Beschlusses 93/465/EWG des Rates, ABl. L 218 vom 13.8.2008, S. 82.
+148 Siehe Fussnote zu Ziffer 1 Absatz 1.
+
+130
+
+Chemikalien-Risikoreduktions-Verordnung
+
+b.
+
+814.81
+
+ihr Name, ihr eingetragener Handelsname oder ihre eingetragene Handelsmarke und ihre Kontaktanschrift entweder auf dem Elektro- oder Elektronikgerät selbst oder, wenn dies nicht möglich ist, auf der Verpackung oder in
+den dem Gerät beigefügten Unterlagen angegeben ist. In der Anschrift muss
+eine zentrale Stelle angegeben sein, unter der die Herstellerin kontaktiert
+werden kann.
+
+8 Die Herstellerin, die der Auffassung ist oder Grund zu der Annahme hat, dass ein
+
+von ihr in Verkehr gebrachtes Elektro- oder Elektronikgerät nicht den Anforderungen dieses Anhangs entspricht, muss unverzüglich die erforderlichen Korrekturmassnahmen ergreifen, um sicherzustellen, dass dieses Gerät die Anforderungen
+nach diesem Anhang erfüllt, oder um es gegebenenfalls vom Markt zu nehmen oder
+zurückzurufen; sie hat unverzüglich die zuständige kantonale Behörde darüber zu
+unterrichten, wobei sie ausführliche Angaben macht, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmassnahmen.
+9 Die Pflichten der Herstellerin nach den Absätzen 1–8 beziehen sich nicht auf
+
+Gegenstände, Geräte, Grosswerkzeuge, Grossanlagen, Verkehrsmittel, Maschinen
+und Photovoltaikmodule nach Ziffer 3 Absatz 1 Buchstaben a und b sowie Geräte,
+für welche die Übergangsbestimmungen nach Ziffer 8 gelten.
+
+4.2
+
+Pflichten der Importeurin
+
+1 Die Importeurin darf nur Elektro- und Elektronikgeräte in Verkehr bringen, die
+
+vorbehältlich der Ziffern 3 und 8 die Anforderungen von Ziffer 2 erfüllen.
+2 Bevor die Importeurin ein Elektro- oder Elektronikgerät in Verkehr bringt, muss
+
+sie gewährleisten, dass:
+a.
+
+das entsprechende Konformitätsbewertungsverfahren von der Herstellerin
+durchgeführt wurde;
+
+b.
+
+die Herstellerin die technischen Unterlagen erstellt hat;
+
+c.
+
+die Herstellerin die Anforderungen von Ziffer 4.1 Absatz 7 Buchstabe a erfüllt hat.
+
+3 Die Importeurin hat ihren Namen, ihren eingetragenen Handelsnamen oder ihre
+
+eingetragene Handelsmarke und ihre Kontaktanschrift entweder auf dem Elektrooder Elektronikgerät selbst oder, wenn dies nicht möglich ist, auf der Verpackung
+oder in den dem Gerät beigefügten Unterlagen anzugeben. Bei Einfuhr des Geräts
+aus einem Mitgliedsstaat der Europäischen Union (EU) oder der Europäischen
+Freihandelsassoziation (EFTA) können Namen, Handelsnamen oder Handelsmarke
+und Kontaktanschrift der für das Inverkehrbringen in der EU oder EFTA verantwortlichen Wirtschaftsteilnehmerin angegeben werden.
+4 Die Importeurin muss über einen Zeitraum von zehn Jahren ab dem Inverkehrbrin-
+
+gen des Elektro- oder Elektronikgeräts eine Abschrift der EU-Konformitätserklärung
+gemäss Artikel 13 der Richtlinie 2011/65/EU für die zuständige kantonale Behörde
+bereithalten und dafür sorgen, dass dieser Behörde auf Verlangen die technischen
+Unterlagen vorgelegt werden können.
+131
+
+814.81
+
+Schutz des ökologischen Gleichgewichts
+
+5 Die Importeurin, die der Auffassung ist oder Grund zu der Annahme hat, dass ein
+
+Elektro- oder Elektronikgerät vorbehältlich der Ziffern 3 und 8 die Anforderungen
+von Ziffer 2 nicht erfüllt, darf dieses Gerät nicht in Verkehr bringen, bevor das Gerät
+diese Anforderungen erfüllt; sie hat die Herstellerin und die zuständige kantonale
+Behörde darüber zu unterrichten.
+6 Die Importeurin, die der Auffassung ist oder Grund zu der Annahme hat, dass ein
+
+von ihr in Verkehr gebrachtes Elektro- oder Elektronikgerät nicht den Anforderungen dieses Anhangs entspricht, muss unverzüglich die erforderlichen Korrekturmassnahmen ergreifen, um die Konformität dieses Geräts herzustellen, es gegebenenfalls vom Markt zu nehmen oder zurückzurufen; sie hat unverzüglich die
+zuständige kantonale Behörde darüber zu unterrichten, wobei sie ausführliche Angaben macht, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmassnahmen.
+7 Die Pflichten der Importeurin nach den Absätzen 1–6 beziehen sich nicht auf
+
+Gegenstände, Geräte, Grosswerkzeuge, Grossanlagen, Verkehrsmittel, Maschinen
+und Photovoltaikmodule nach Ziffer 3 Absatz 1 Buchstaben a und b sowie Geräte,
+für welche die Übergangsbestimmungen nach Ziffer 8 gelten.
+
+4.3
+
+Pflichten der Händlerin
+
+1 Händlerinnen müssen die Anforderungen dieses Anhangs mit der erforderlichen
+
+Sorgfalt berücksichtigen, wenn sie Elektro- oder Elektronikgeräte auf dem Markt
+bereitstellen, insbesondere indem sie überprüfen, ob die Herstellerin und die Importeurin die Anforderungen von Ziffer 4.1 Absatz 7 sowie von Ziffer 4.2 Absatz 3
+erfüllt haben.
+2 Die Händlerin, die der Auffassung ist oder Grund zu der Annahme hat, dass ein
+
+Elektro- oder Elektronikgerät vorbehältlich der Ziffern 3 und 8 die Anforderungen
+von Ziffer 2 nicht erfüllt, darf dieses Gerät erst auf dem Markt bereitstellen, nachdem sichergestellt worden ist, dass dieses Gerät diese Anforderungen erfüllt; sie hat
+die Herstellerin oder die Importeurin sowie die zuständige kantonale Behörde darüber zu unterrichten.
+3 Die Händlerin, die der Auffassung ist oder Grund zu der Annahme hat, dass ein
+
+von ihr in Verkehr gebrachtes Elektro- oder Elektronikgerät nicht den Anforderungen dieses Anhangs entspricht, muss sicher stellen, dass die erforderlichen Korrekturmassnahmen ergriffen werden, um sicherzustellen, dass dieses Gerät die Anforderungen nach diesem Anhang erfüllt, es gegebenenfalls vom Markt zu nehmen oder
+zurückzurufen; sie hat unverzüglich die zuständige kantonale Behörde darüber zu
+unterrichten, wobei sie ausführliche Angaben macht, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmassnahmen.
+
+132
+
+814.81
+
+Chemikalien-Risikoreduktions-Verordnung
+
+5
+
+Konformitätsvermutung
+
+1 Bis zum Beweis des Gegenteils gehen die zuständigen kantonalen Behörden davon
+
+aus, dass ein Elektro- und Elektronikgerät, für das eine Konformitätserklärung
+vorgelegt werden kann, den Anforderungen dieses Anhangs entspricht.
+2 Bei Werkstoffen, Bauteilen und Elektro- und Elektronikgeräten wird davon ausge-
+
+gangen, dass sie den Anforderungen dieses Anhangs entsprechen, wenn:
+a.
+
+an ihnen Prüfungen oder Messungen vorgenommen wurden, die die Einhaltung der Anforderungen gemäss Ziffer 2 nachweisen; oder
+
+b.
+
+sie nach harmonisierten Normen bewertet wurden, deren Fundstellen im
+Amtsblatt der Europäischen Union veröffentlicht worden sind.
+
+6
 
 Kompetenzen des Bundesamtes für Umwelt (BAFU)
 
@@ -8478,7 +8652,7 @@ wie folgt an:
 a.
 
 Ziffer 2 gemäss
-2011/65/EU148;
+2011/65/EU149;
 
 den
 
@@ -8518,6 +8692,17 @@ gebracht worden sind.
 
 Schweiz oder einem Mitgliedsstaat der Europäischen Union (EU) oder der Europäischen Freihandelsassoziation (EFTA) vor den genannten Daten erstmals in Verkehr
 gebracht worden sind:
+
+149
+
+Siehe Fussnote zu Ziffer 1 Absatz 1.
+
+133
+
+814.81
+
+Schutz des ökologischen Gleichgewichts
+
 Gerät
 
 Datum
@@ -8527,8 +8712,8 @@ medizinische Geräte
 In-vitro-Diagnostika
 industrielle Überwachungs- und Kontrollinstrumente
 Geräte, die nicht unter den Geltungsbereich der Richtlinie
-2002/95/EG149 gefallen sind und die den Anforderungen
-der Richtlinie 2011/65/EU150 nicht entsprechen würden
+2002/95/EG150 gefallen sind und die den Anforderungen
+der Richtlinie 2011/65/EU151 nicht entsprechen würden
 (Art. 2 Abs. 2 der Richtlinie 2011/65/EU)
 
 22. Juli 2014
@@ -8536,22 +8721,6 @@ der Richtlinie 2011/65/EU150 nicht entsprechen würden
 22. Juli 2016
 22. Juli 2017
 22. Juli 2019
-
-148
-149
-
-Siehe Fussnote zu Ziffer 1 Absatz 1.
-Richtlinie 2002/95/EG des Europäischen Parlaments und des Rates vom 27. Januar 2003
-zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 37 vom 13.2.2003, S. 19; zuletzt geändert durch Beschluss
-2011/534/EU, ABl. L 234 vom 10.9.2011, S. 44; aufgehoben durch Richtlinie
-2011/65/EU, ABl. L 174 vom 1.7.2011, S. 88.
-150 Siehe Fussnote zu Ziffer 1 Absatz 1.
-
-130
-
-Chemikalien-Risikoreduktions-Verordnung
-
-814.81
 
 3 Die Verbote nach Ziffer 2 gelten nicht für Kabel und Ersatzteile für Elektro- und
 
@@ -8579,10 +8748,12 @@ dass Teile wiederverwendet wurden.
 Ersatzteile, die Hexabrombiphenyl oder polybromierte Diphenylether mit Ausnahme
 von Decabromdiphenylether enthalten.
 
-131
+150
 
-814.81
+Richtlinie 2002/95/EG des Europäischen Parlaments und des Rates vom 27. Januar 2003
+zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 37 vom 13.2.2003, S. 19; zuletzt geändert durch Beschluss
+2011/534/EU, ABl. L 234 vom 10.9.2011, S. 44; aufgehoben durch Richtlinie
+2011/65/EU, ABl. L 174 vom 1.7.2011, S. 88.
+151 Siehe Fussnote zu Ziffer 1 Absatz 1.
 
-132
-
-Schutz des ökologischen Gleichgewichts
+134

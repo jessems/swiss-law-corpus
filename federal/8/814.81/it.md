@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20121201-it-pdf-a.pdf"
+version: "2013-01-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20130103/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20130103-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particolarmente pericolosi
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici,
 ORRPChim)
-del 18 maggio 2005 (Stato 1° dicembre 2012)
+del 18 maggio 2005 (Stato 3 gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 4, 19, 22 capoverso 2, 24, 38, 39 capoverso 2,
@@ -8538,14 +8538,14 @@ b, quando immette sul mercato apparecchiature elettriche o elettroniche con il p
 nome o marchio commerciale.
 
 144
-145
 
-128
-
-Introdotto dal n. II cpv. 1 dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6161).
-Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giu. 2011, sulla
+Introdotto dal n. II cpv. 1 dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012, i n. 4 e 5
+entrano in vigore il 3 gen. 2013 (RU 2012 6161).
+145 Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giu. 2011, sulla
 restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed
 elettroniche, GU L 174 del 1.7.2011, pag. 88.
+
+128
 
 Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -8613,21 +8613,206 @@ utensili di grandi dimensioni, agli impianti di grandi dimensioni, ai mezzi di t
 alle macchine e ai pannelli fotovoltaici contenenti esabromobifenile o difenileteri
 polibromati ad eccezione del decabromodifeniletere.
 
-4 e 5148
-
 146
 147
-148
 
 Vedi nota al n. 1 cpv. 1.
 Vedi nota al n. 1 cpv. 1.
-Non ancora in vigore.
 
 129
 
 814.81
 
+4
+4.1
+
 Protezione dell'equilibrio ecologico
+
+Prescrizioni per gli attori economici
+Obblighi dei fabbricanti
+
+1 Fatti salvi i numeri 3 e 8, il fabbricante che immette sul mercato un’apparecchiatura
+
+elettrica o elettronica deve garantire che sia stata progettata e fabbricata conformemente alle esigenze di cui al numero 2.
+2 Il fabbricante deve predisporre la documentazione tecnica necessaria ed eseguire
+
+personalmente o fare eseguire la procedura di controllo interno della produzione
+conformemente all’allegato II, modulo A, della decisione n. 768/2008/CE148.
+3 Qualora la conformità delle apparecchiature elettriche o elettroniche alle prescri-
+
+zioni di cui al numero 2 sia stata dimostrata dalla procedura di cui al capoverso 2, il
+fabbricante redige una dichiarazione di conformità conformemente al capoverso 4.
+Nei casi in cui le normative della Svizzera o dell’UE richiedono l’applicazione di una
+procedura di valutazione della conformità che sia almeno altrettanto rigorosa, la
+conformità alle prescrizioni di cui al numero 2 può essere dimostrata nel contesto di
+tale procedura. Può essere redatta una documentazione tecnica unica.
+4 La dichiarazione di conformità deve avere la struttura tipo di cui all’allegato VI della
+
+direttiva 2011/65/UE149, contenere gli elementi indicati in tale allegato VI ed essere
+aggiornata periodicamente. Essa va redatta in una delle lingue ufficiali svizzere o in
+inglese.
+5 Il fabbricante deve garantire che siano predisposte le procedure volte a garantire che
+
+la produzione in serie continui a essere conforme ai requisiti di cui al presente allegato. Vanno tenute in debito conto le modifiche della progettazione o delle caratteristiche degli apparecchi, nonché le modifiche delle norme armonizzate o delle specifiche tecniche in riferimento a cui è dichiarata la conformità delle apparecchiature
+elettriche ed elettroniche.
+6 Il fabbricante deve conservare la documentazione tecnica e la dichiarazione di
+
+conformità per un periodo di dieci anni a decorrere dall’immissione delle apparecchiature elettriche ed elettroniche sul mercato.
+7 Il fabbricante di apparecchiature elettriche o elettroniche deve inoltre garantire:
+
+a.
+
+che sulle proprie apparecchiature sia apposto un numero di tipo, di lotto, di
+serie o qualsiasi altro elemento che ne consenta l’identificazione oppure,
+qualora le dimensioni o la natura delle apparecchiature non lo consentano, che
+le informazioni prescritte siano fornite sull’imballaggio o in un documento di
+accompagnamento delle apparecchiature;
+
+b.
+
+che sulle apparecchiature elettriche o elettroniche oppure, ove ciò non sia
+possibile, sull’imballaggio o in un documento di accompagnamento delle
+apparecchiature, siano indicati il proprio nome, la denominazione commerciale registrata o il proprio marchio registrato e l’indirizzo dove possa essere
+
+148
+
+Decisione n. 768/2008/CE del Parlamento europeo e del Consiglio, del 9 luglio 2008,
+relativa a un quadro comune per la commercializzazione dei prodotti e che abroga la
+decisione 93/465/CEE, GU L 218 del 13.8.2008, pag. 82.
+149 Vedi nota al n. 1 cpv. 1.
+
+130
+
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+
+814.81
+
+contattato; l’indirizzo deve indicare un unico punto dove il fabbricante può
+essere contattato.
+8 Il fabbricante che ritiene o ha motivo di credere che un’apparecchiatura elettrica o
+
+elettronica che ha immesso sul mercato non sia conforme ai requisiti del presente
+allegato deve adottare immediatamente le misure correttive necessarie per rendere
+conforme tale apparecchiatura, per ritirarla o richiamarla, a seconda dei casi; egli deve
+informarne immediatamente l’autorità cantonale competente, indicando in particolare
+i dettagli relativi alla mancata conformità e a qualsiasi misura correttiva adottata.
+9 Gli obblighi del fabbricante di cui ai capoversi 1–8 non si applicano agli oggetti, alle
+
+apparecchiature, agli utensili di grandi dimensioni, agli impianti di grandi dimensioni,
+ai mezzi di trasporto, alle macchine e ai pannelli fotovoltaici di cui al numero 3
+capoverso 1 lettere a e b nonché alle apparecchiature cui si applicano le disposizioni
+transitorie di cui al numero 8.
+
+4.2
+
+Obblighi degli importatori
+
+1 Fatti salvi i numeri 3 e 8, l’importatore può immettere sul mercato solo apparec-
+
+chiature elettriche ed elettroniche conformi ai requisiti di cui al numero 2.
+2 Prima di immettere apparecchiature elettriche ed elettroniche sul mercato, l’impor-
+
+tatore deve garantire che:
+a.
+
+il fabbricante abbia eseguito l’idonea procedura di valutazione della conformità;
+
+b.
+
+il fabbricante abbia preparato la documentazione tecnica;
+
+c.
+
+il fabbricante abbia rispettato i requisiti di cui al numero 4.1 capoverso 7
+lettera a.
+
+3 L’importatore deve indicare sulle apparecchiature elettriche o elettroniche oppure,
+
+ove ciò non sia possibile, sull’imballaggio o in un documento di accompagnamento
+delle apparecchiature il proprio nome, la denominazione commerciale registrata o il
+proprio marchio registrato e l’indirizzo dove può essere contattato. Nel caso in cui le
+apparecchiature sono importate da Stati membri dell’Unione europea (UE) o
+dell’Associazione europea di libero scambio (AELS), possono essere indicati il nome,
+la denominazione commerciale o il marchio e l’indirizzo di contatto del responsabile
+dell’immissione sul mercato nell’UE o nell’AELS.
+4 Per
+
+un periodo di dieci anni dall’immissione dell’apparecchiature elettriche o
+elettroniche sul mercato, l’importatore deve tenere a disposizione dell’autorità cantonale competente una copia della dichiarazione UE di conformità secondo l’articolo 13 della direttiva 2011/65/UE e garantire che, su richiesta, la documentazione
+tecnica possa essere messa a disposizione di tale autorità.
+
+131
+
+814.81
+
+Protezione dell'equilibrio ecologico
+
+5 L’importatore che ritiene o ha motivo di credere che un’apparecchiatura elettrica o
+
+elettronica non sia conforme ai requisiti del numero 2, fatti salvi i numeri 3 e 8, non
+può immettere tale apparecchiatura sul mercato prima che l’apparecchiatura sia
+conforme a detti requisiti; egli deve informarne il fabbricante e l’autorità cantonale
+competente.
+6 L’importatore che ritiene o ha motivo di credere che un’apparecchiatura elettrica o
+
+elettronica che ha immesso sul mercato non sia conforme ai requisiti del presente
+allegato deve adottare immediatamente le misure correttive necessarie per rendere
+conforme tale apparecchiatura, ritirarla o richiamarla, a seconda dei casi; egli deve
+informarne immediatamente l’autorità cantonale competente, indicando in particolare
+i dettagli relativi alla mancata conformità e alle misure correttive adottate.
+7 Gli obblighi dell’importatore di cui ai capoversi 1–6 non si applicano agli oggetti,
+
+alle apparecchiature, agli utensili di grandi dimensioni, agli impianti di grandi
+dimensioni, ai mezzi di trasporto, alle macchine e ai pannelli fotovoltaici di cui al
+numero 3 capoverso 1 lettere a e b nonché alle apparecchiature a cui si applicano le
+disposizioni transitorie di cui al numero 8.
+
+4.3
+
+Obblighi dei commercianti
+
+1 I commercianti che mettono apparecchiature elettriche o elettroniche a disposizione
+sul mercato devono prestare la dovuta attenzione ai requisiti del presente allegato, in
+particolare verificando se il fabbricante e l’importatore hanno rispettato i requisiti di
+cui al numero 4.1 capoverso 7 nonché al numero 4.2 capoverso 3.
+2 Il commerciante che ritiene o ha motivo di credere che un’apparecchiatura elettrica o
+
+elettronica non sia conforme ai requisiti del numero 2, fatti salvi i numeri 3 e 8, può
+mettere tale apparecchiatura a disposizione sul mercato solo dopo che è stato garantito
+che l’apparecchiatura è conforme a questi requisiti; egli deve informarne il fabbricante o l’importatore nonché l’autorità cantonale competente.
+3 Il commerciante che ritiene o ha motivo di credere che un’apparecchiatura elettrica o
+
+elettronica che ha immesso sul mercato non sia conforme ai requisiti del presente
+allegato deve assicurarsi che siano adottate le misure correttive necessarie per garantire che tale apparecchiatura sia conforme ai requisiti di cui al presente allegato, per
+ritirarla o richiamarla, a seconda dei casi; egli deve informarne immediatamente
+l’autorità cantonale competente, indicando in particolare i dettagli relativi alla mancata conformità e alle misure correttive adottate.
+
+5
+
+Presunzione di conformità
+
+1 Salvo prova contraria, le autorità cantonali competenti ritengono che le apparec-
+
+chiature elettriche ed elettroniche per cui può essere presentata una dichiarazione di
+conformità siano conformi ai requisiti del presente allegato.
+2 I materiali, i componenti e le apparecchiature elettriche ed elettroniche sono con-
+
+siderati conformi ai requisiti del presente allegato se:
+132
+
+814.81
+
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+
+a.
+
+sono stati sottoposti a prove o misure che dimostrano la loro conformità ai
+requisiti di cui al numero 2; oppure
+
+b.
+
+sono stati valutati secondo norme armonizzate i cui riferimenti sono stati
+pubblicati nella Gazzetta ufficiale dell’Unione europea.
 
 6
 
@@ -8639,7 +8824,7 @@ allegato nel modo seguente:
 a.
 
 il numero 2 conformemente alle modifiche dell’allegato II della direttiva
-2011/65/UE149;
+2011/65/UE150;
 
 b.
 
@@ -8679,32 +8864,32 @@ Dispositivi medicali
 Strumenti di monitoraggio e di controllo
 Dispositivi medico-diagnostici in vitro
 Strumenti di monitoraggio e di controllo industriali
-Apparecchiature che non rientrano nell’ambito di applicazione
-della direttiva 2002/95/CE150 e che non sarebbero conformi
-ai requisiti della direttiva 2011/65/EU151
-(art. 2 par. 2 della direttiva 2011/65/UE)
 
 22 luglio 2014
 22 luglio 2014
 22 luglio 2016
 22 luglio 2017
-22 luglio 2019
 
-149
 150
 
-130
-
 Vedi nota al n. 1 cpv. 1.
-Direttiva 2002/95/CE del Parlamento europeo e del Consiglio, del 27 gen. 2003,
-sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche
-ed elettroniche, GU L 37 del 13.2.2003, pag. 19; modificata l’ultima volta dalla decisione
-2011/534/UE, GU L 234 del 10.9.2010, pag. 44 abrogata dalla direttiva 2011/65/UE GUL
-174 del 1.7.2011 pag. 88.
 
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+133
 
 814.81
+
+Protezione dell'equilibrio ecologico
+
+Apparecchiatura
+
+Data
+
+Apparecchiature che non rientrano nell’ambito di applicazione
+della direttiva 2002/95/CE151 e che non sarebbero conformi
+ai requisiti della direttiva 2011/65/EU152
+(art. 2 par. 2 della direttiva 2011/65/UE)
+
+22 luglio 2019
 
 3 I divieti di cui al numero 2 non si applicano ai cavi e ai pezzi di ricambio delle
 apparecchiature elettriche ed elettroniche che:
@@ -8737,12 +8922,11 @@ cavi e ai pezzi di ricambio che contengono esabromobifenile o difenileteri polib
 
 151
 
-Vedi nota al n. 1 cpv. 1.
+Direttiva 2002/95/CE del Parlamento europeo e del Consiglio, del 27 gen. 2003,
+sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche
+ed elettroniche, GU L 37 del 13.2.2003, pag. 19; modificata l’ultima volta dalla decisione
+2011/534/UE, GU L 234 del 10.9.2010, pag. 44 abrogata dalla direttiva 2011/65/UE GUL
+174 del 1.7.2011 pag. 88.
+152 Vedi nota al n. 1 cpv. 1.
 
-131
-
-814.81
-
-132
-
-Protezione dell'equilibrio ecologico
+134
