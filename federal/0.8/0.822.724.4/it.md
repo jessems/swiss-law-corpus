@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Convenzione n. 144 del 21 giugno 1976 concernente le consultazioni tripartite destinate a promuovere l'attuazione di norme internazionali del lavoro"
 lang: "it"
-version: "2010-07-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20100723/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20100723-it-pdf-a.pdf"
+version: "2013-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20130109/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20130109-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 9 marzo 20002
 Ratificata dalla Svizzera con strumenti scambiati il 28 giugno 2000
 Entrata in vigore per la Svizzera il 28 giugno 2001
 
-(Stato 23 luglio 2010)
+(Stato 9 gennaio 2013)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -215,13 +215,14 @@ I testi francese e inglese della presente Convenzione fanno parimenti fede.
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 23 luglio 20107
+Campo d'applicazione il 9 gennaio 20137
 Stati partecipanti
 
 Ratifica
 Dichiarazione di
 successione (S)
 
+Afghanistan
 Albania
 Algeria
 Antigua e Barbuda
@@ -255,12 +256,12 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Danimarca*
 Dominica
 Dominicana, Repubblica
-Ecuador
 
+7 aprile
 30 giugno
 12 luglio
 16 settembre
@@ -298,7 +299,6 @@ Ecuador
 6 giugno
 29 aprile
 15 giugno
-23 novembre
 
 7
 
@@ -306,6 +306,7 @@ Ecuador
 
 Entrata in vigore
 
+2010
 1999
 1993
 2002
@@ -343,8 +344,8 @@ Entrata in vigore
 1978
 2002
 1999
-1979
 
+7 aprile
 30 giugno
 12 luglio
 16 settembre
@@ -382,8 +383,8 @@ Entrata in vigore
 6 giugno
 29 aprile
 15 giugno
-23 novembre
 
+2011
 2000
 1994
 2003
@@ -421,11 +422,10 @@ Entrata in vigore
 1979
 2003
 2000
-1980
 
-RU 2003 1625, 2005 4447, 2008 33 e 2010 3539.
+RU 2003 1625, 2005 4447, 2008 33, 2010 3539 e 2013 409.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 Consultazioni tripartite destinate a promuovere l’attuazione di norme
 internazionali del lavoro
@@ -436,9 +436,11 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Ecuador
 Egitto
 El Salvador
 Estonia
+Etiopia
 Figi
 Filippine
 Finlandia
@@ -452,6 +454,7 @@ Riunioneb
 St. Pierre e Miquelonb
 Gabon
 Germania
+Ghana
 Giamaica
 Giappone
 Gibuti
@@ -472,17 +475,16 @@ Kazakstan
 Kenya
 Kirghizistan
 Kuwait
+Laos
 Lesotho
 Lettonia
 Liberia
-Lituania
-Macedonia
-Madagascar
-Malawi
 
+23 novembre
 25 marzo
 15 giugno
 22 marzo
+6 giugno
 18 maggio
 10 giugno
 2 ottobre
@@ -496,6 +498,7 @@ Malawi
 8 giugno
 6 dicembre
 23 luglio
+6 giugno
 23 ottobre
 14 giugno
 28 febbraio
@@ -516,21 +519,20 @@ Malawi
 6 giugno
 12 gennaio
 15 agosto
+29 ottobre
 27 gennaio
 25 luglio
 25 marzo
-26 settembre
-8 dicembre
-22 aprile
-1° ottobre
 
 0.822.724.4
 
 Entrata in vigore
 
+1979
 1982
 1995
 1994
+2011
 1998
 1991
 1978
@@ -544,6 +546,7 @@ Entrata in vigore
 1982
 1988
 1979
+2011
 1996
 2002
 2005
@@ -564,17 +567,16 @@ Entrata in vigore
 1990
 2007
 2000
+2010
 1998
 1994
 2003
-1994
-2005
-1997
-1986
 
+23 novembre
 25 marzo
 15 giugno
 22 marzo
+6 giugno
 18 maggio
 10 giugno
 2 ottobre
@@ -588,6 +590,7 @@ Entrata in vigore
 8 giugno
 6 dicembre
 23 luglio
+6 giugno
 23 ottobre
 14 giugno
 28 febbraio
@@ -608,17 +611,16 @@ Entrata in vigore
 6 giugno
 12 gennaio
 15 agosto
+29 ottobre
 27 gennaio
 25 luglio
 25 marzo
-26 settembre
-8 dicembre
-22 aprile
-1° ottobre
 
+1980
 1983
 1996
 1995
+2012
 1999
 1992
 1979
@@ -632,6 +634,7 @@ Entrata in vigore
 1983
 1989
 1980
+2012
 1997
 2003
 2006
@@ -652,13 +655,10 @@ Entrata in vigore
 1991
 2008
 2001
+2011
 1999
 1995
 2004
-1995
-2006
-1998
-1987
 7
 
 0.822.724.4
@@ -671,6 +671,10 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Lituania
+Macedonia
+Madagascar
+Malawi
 Malaysia
 Mali
 Maurizio
@@ -695,12 +699,14 @@ Regno Unito
 Rep. Centrafricana
 Romania
 Saint Kitts e Nevis
+Saint Vincent e Grenadine
 San Marino
 São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
 Sierra Leone
+Singapore
 Siria
 Slovacchia
 Spagna
@@ -709,13 +715,11 @@ Stati Uniti
 Commonwealth delle Isole
 Marianne Settentrionalib
 Guamb
-Isole Vergini americaneb
-Portoricob
-Samoa americaneb
-Territorio sotto tutela delle Isole
-del Pacificob
-Sudafrica
 
+26 settembre
+8 dicembre
+22 aprile
+1° ottobre
 14 giugno
 23 gennaio
 14 giugno
@@ -740,18 +744,24 @@ Sudafrica
 5 giugno
 9 dicembre
 12 ottobre
+9 novembre
 23 maggio
 17 giugno
 28 ottobre
 19 novembre
 13 maggio
 21 gennaio
+4 ottobre
 28 maggio
 10 febbraio
 13 febbraio
 17 marzo
 15 giugno
 
+1994
+2005
+1997
+1986
 2002
 2008
 1994
@@ -776,18 +786,24 @@ Sudafrica
 2006
 1992
 2000
+2010
 1985
 1992
 2005
 2004
 2005
 1985
+2010
 1985
 1997
 1984
 1994
 1988
 
+26 settembre
+8 dicembre
+22 aprile
+1° ottobre
 14 giugno
 23 gennaio
 14 giugno
@@ -812,18 +828,24 @@ Sudafrica
 5 giugno
 9 dicembre
 12 ottobre
+9 novembre
 23 maggio
 17 giugno
 28 ottobre
 19 novembre
 13 maggio
 21 gennaio
+4 ottobre
 28 maggio
 10 febbraio
 13 febbraio
 17 marzo
 15 giugno
 
+1995
+2006
+1998
+1987
 2003
 2009
 1995
@@ -848,12 +870,14 @@ Sudafrica
 2007
 1993
 2001
+2011
 1986
 1993
 2006
 2005
 2006
 1986
+2011
 1986
 1998
 1985
@@ -862,39 +886,15 @@ Sudafrica
 
 28 febbraio
 28 febbraio
-28 febbraio
-28 febbraio
-28 febbraio
 
-1989
-1989
-1989
 1989
 1989
 
 15 giugno
 15 giugno
-15 giugno
-15 giugno
-15 giugno
 
 1989
 1989
-1989
-1989
-1989
-
-28 febbraio
-18 febbraio
-
-1989
-2003
-
-15 giugno
-18 febbraio
-
-1989
-2004
 
 8
 
@@ -903,12 +903,20 @@ Entrata in vigore
 Consultazioni tripartite destinate a promuovere l’attuazione di norme
 internazionali del lavoro
 
+0.822.724.4
+
 Stati partecipanti
 
 Ratifica
 Dichiarazione di
 successione (S)
 
+Isole Vergini americaneb
+Portoricob
+Samoa americaneb
+Territorio sotto tutela delle Isole
+del Pacificob
+Sudafrica
 Suriname
 Svezia
 Svizzera
@@ -927,6 +935,24 @@ Yemen
 Zambia
 Zimbabwe
 
+28 febbraio
+28 febbraio
+28 febbraio
+
+1989
+1989
+1989
+
+15 giugno
+15 giugno
+15 giugno
+
+1989
+1989
+1989
+
+28 febbraio
+18 febbraio
 16 novembre
 16 maggio
 28 giugno
@@ -945,14 +971,8 @@ Zimbabwe
 4 dicembre
 14 dicembre
 
-*
-a
-b
-
-0.822.724.4
-
-Entrata in vigore
-
+1989
+2003
 1979
 1977
 2000
@@ -971,6 +991,8 @@ Entrata in vigore
 1978
 1989
 
+15 giugno
+18 febbraio
 16 novembre
 16 maggio
 28 giugno
@@ -989,6 +1011,8 @@ Entrata in vigore
 4 dicembre
 14 dicembre
 
+1989
+2004
 1980
 1978
 2001
@@ -1007,6 +1031,12 @@ Entrata in vigore
 1979
 1990
 
+*
+a
+b
+
+Entrata in vigore
+
 Riserve e dichiarazioni, vedi qui appresso.
 Applicabile con modifiche.
 Applicabile senza modifiche.
@@ -1021,16 +1051,15 @@ lavoro (Labour Advisory Board), i datori di lavoro e i lavoratori sono rappresen
 sei membri per parte. Cinque rappresentanti dei datori di lavoro sono scelti liberamente dalle loro organizzazioni rappresentative e cinque rappresentanti dei lavoratori
 sono eletti ogni due anni mediante voto segreto dai sindacati dei lavoratori. I membri
 rimanenti sono scelti direttamente dal capo dell’Esecutivo».
-Danimarca
-La Danimarca dichiara che la convenzione non si applica alle Isole Färöer e alla
-Groenlandia.
-
 9
 
 0.822.724.4
 
 Tutela dei lavoratori
 
+Danimarca
+La Danimarca dichiara che la convenzione non si applica alle Isole Färöer e alla
+Groenlandia.
 Nuova Zelanda
 La Nuova Zelanda dichiara che la convenzione non si applica alle Tokelau.
 
