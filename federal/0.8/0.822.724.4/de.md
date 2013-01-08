@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Übereinkommen Nr. 144 vom 21. Juni 1976 über dreigliedrige Beratungen zur Förderung der Durchführung internationaler Arbeitsnormen"
 lang: "de"
-version: "2010-07-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20100723/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20100723-de-pdf-a.pdf"
+version: "2013-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20130109/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20130109-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. März 20002
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. Juni 2000
 In Kraft getreten für die Schweiz am 28. Juni 2001
 
-(Stand am 23. Juli 2010)
+(Stand am 9. Januar 2013)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 Die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -206,7 +206,7 @@ gleicher Weise massgebend.
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 23. Juli 20107
+Geltungsbereich am 9. Januar 20137
 Vertragsstaaten
 
 Ratifikation
@@ -214,6 +214,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Afghanistan
 Ägypten
 Albanien
 Algerien
@@ -221,6 +222,7 @@ Antigua und Barbuda
 Argentinien
 Armenien
 Aserbaidschan
+Äthiopien
 Australien*
 Bahamas
 Bangladesch
@@ -249,9 +251,9 @@ Dschibuti
 Ecuador
 El Salvador
 Estland
-Fidschi
-Finnland
 
+7. April
+2010
 25. März
 1982
 30. Juni
@@ -265,6 +267,8 @@ Finnland
 2005
 12. August
 1993
+6. Juni
+2011
 11. Juni
 1979
 16. August
@@ -316,11 +320,9 @@ Finnland
 1995
 22. März
 1994
-18. Mai
-1998
-2. Oktober
-1978
 
+7. April
+2011
 25. März
 1983
 30. Juni
@@ -334,6 +336,8 @@ Finnland
 2006
 12. August
 1994
+6. Juni
+2012
 11. Juni
 1980
 16. August
@@ -385,18 +389,14 @@ Finnland
 1996
 22. März
 1995
-18. Mai
-1999
-2. Oktober
-1979
 
 7
 
 6
 
-AS 2003 1625, 2005 4447, 2008 33 und 2010 3539.
+AS 2003 1620, 2005 4447, 2008 33, 2010 3539 und 2013 409.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 0.822.724.4
 
@@ -410,6 +410,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Fidschi
+Finnland
 Frankreich
 Französisch Guyanab
 Französisch Polynesienb
@@ -419,6 +421,7 @@ Neukaledonienb
 Réunionb
 St. Pierre und Miquelonb
 Gabun
+Ghana
 Grenada
 Griechenland
 Guatemala
@@ -443,17 +446,18 @@ Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
 Kuwait
+Laos
 Lesotho
 Lettland
 Liberia
 Litauen
 Madagaskar
 Malawi
-Malaysia
-Mali
-Mauritius
-Mazedonien
 
+18. Mai
+1998
+2. Oktober
+1978
 8. Juni
 1982
 8. Juni
@@ -471,6 +475,8 @@ Mazedonien
 8. Juni
 1982
 6. Dezember 1988
+6. Juni
+2011
 25. Oktober
 1994
 28. August
@@ -514,6 +520,8 @@ Mazedonien
 15. November 1999
 15. August
 2000
+29. Oktober
+2010
 27. Januar
 1998
 25. Juli
@@ -525,14 +533,11 @@ Mazedonien
 1997
 1. Oktober
 1986
-14. Juni
-2002
-23. Januar
-2008
-14. Juni
-1994
-8. Dezember 2005
 
+18. Mai
+1999
+2. Oktober
+1979
 8. Juni
 1983
 8. Juni
@@ -550,6 +555,8 @@ Mazedonien
 8. Juni
 1983
 6. Dezember 1989
+6. Juni
+2012
 25. Oktober
 1995
 28. August
@@ -593,6 +600,8 @@ Mazedonien
 15. November 2000
 15. August
 2001
+29. Oktober
+2011
 27. Januar
 1999
 25. Juli
@@ -604,13 +613,6 @@ Mazedonien
 1998
 1. Oktober
 1987
-14. Juni
-2003
-23. Januar
-2009
-14. Juni
-1995
-8. Dezember 2006
 7
 
 0.822.724.4
@@ -624,6 +626,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Malaysia
+Mali
+Mauritius
+Mazedonien
 Mexiko
 Moldau
 Mongolei
@@ -654,21 +660,24 @@ Serbien
 Seychellen
 Sierra Leone
 Simbabwe
+Singapur
 Slowakei
 Spanien
 Sri Lanka
 St. Kitts und Nevis
+St. Vincent und die Grenadinen
 Südafrika
 Suriname
 Swasiland
 Syrien
-Tansania
-Togo
-Trinidad und Tobago
-Tschad
-Tschechische Republik
-Türkei
 
+14. Juni
+2002
+23. Januar
+2008
+14. Juni
+1994
+8. Dezember 2005
 28. Juni
 1978
 12. August
@@ -723,6 +732,8 @@ Türkei
 21. Januar
 1985
 14. Dezember 1989
+4. Oktober
+2010
 10. Februar
 1997
 13. Februar
@@ -731,6 +742,7 @@ Türkei
 1994
 12. Oktober
 2000
+9. November 2010
 18. Februar
 2003
 16. November 1979
@@ -738,18 +750,14 @@ Türkei
 1981
 28. Mai
 1985
-30. Mai
-1983
-8. November 1983
-7. Juni
-1995
-7. Januar
-1998
-9. Oktober
-2000
-12. Juli
-1993
 
+14. Juni
+2003
+23. Januar
+2009
+14. Juni
+1995
+8. Dezember 2006
 28. Juni
 1979
 12. August
@@ -804,6 +812,8 @@ Türkei
 21. Januar
 1986
 14. Dezember 1990
+4. Oktober
+2011
 10. Februar
 1998
 13. Februar
@@ -812,6 +822,7 @@ Türkei
 1995
 12. Oktober
 2001
+9. November 2011
 18. Februar
 2004
 16. November 1980
@@ -819,17 +830,6 @@ Türkei
 1982
 28. Mai
 1986
-30. Mai
-1984
-8. November 1984
-7. Juni
-1996
-7. Januar
-1999
-9. Oktober
-2001
-12. Juli
-1994
 
 8
 
@@ -843,6 +843,14 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Tansania
+Togo
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Türkei
 Uganda
 Ukraine
 Ungarn
@@ -861,40 +869,60 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
-13. Januar
-16. Mai
-4. Januar
-22. Mai
-17. Juni
-15. Juni
-28. Februar
-28. Februar
-
-1994
-1994
-1994
-1987
+30. Mai
 1983
-1988
-1989
-1989
-
+8. November 1983
+7. Juni
+1995
+7. Januar
+1998
+9. Oktober
+2000
+12. Juli
+1993
 13. Januar
+1994
 16. Mai
+1994
 4. Januar
+1994
 22. Mai
+1987
 17. Juni
+1983
 15. Juni
-15. Juni
-15. Juni
-
-1995
-1995
-1995
 1988
+28. Februar
+1989
+28. Februar
+1989
+
+30. Mai
 1984
+8. November 1984
+7. Juni
+1996
+7. Januar
+1999
+9. Oktober
+2001
+12. Juli
+1994
+13. Januar
+1995
+16. Mai
+1995
+4. Januar
+1995
+22. Mai
+1988
+17. Juni
+1984
+15. Juni
 1989
+15. Juni
 1989
+15. Juni
 1989
 
 28. Februar
@@ -941,8 +969,6 @@ Zypern
 a
 b
 
-Inkrafttreten
-
 Vorbehalte und Erklärungen siehe hiernach.
 Anwendung mit Änderungen.
 Anwendung ohne Änderungen.
@@ -954,16 +980,15 @@ Dänemark
 Dänemark erklärt, dass das Abkommen auf die Färöer-Inseln und Grönland nicht anwendbar ist.
 Hongkong
 In Anwendung des Artikels 3 des Abkommens betreffend Hongkong die Besondere
-Verwaltungsregion (SAR): «während Arbeitgeber und Arbeitnehmer mit sechs Mitgliedern auf jeder Seite im Labour Advisory Board vertreten sind werden Fünf der
-Arbeitgebervertreter von ihren jeweiligen Verbänden frei benannt und Fünf der
-Arbeitnehmervertreter alle zwei Jahre von den Arbeitnehmergewerkschaften in geheimer Wahl bestimmt. Die restlichen Mitglieder werden vom Gouverneur unmittelbar benannt».
-
-9
+Verwaltungsregion (SAR): «während Arbeitgeber und Arbeitnehmer mit sechs Mit9
 
 0.822.724.4
 
 Arbeitnehmerschutz
 
+gliedern auf jeder Seite im Labour Advisory Board vertreten sind werden Fünf der
+Arbeitgebervertreter von ihren jeweiligen Verbänden frei benannt und Fünf der
+Arbeitnehmervertreter alle zwei Jahre von den Arbeitnehmergewerkschaften in geheimer Wahl bestimmt. Die restlichen Mitglieder werden vom Gouverneur unmittelbar benannt».
 Neuseeland
 Neuseeland erklärt, dass das Abkommen auf Tokelau nicht anwendbar ist.
 
