@@ -4,8 +4,8 @@ sr: "0.814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052"
 title: "Rahmenübereinkommen der Vereinten Nationen vom 9. Mai 1992 über Klimaänderungen (mit Anlagen)"
 lang: "de"
-version: "2010-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20100122/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20100122-de-pdf-a.pdf"
+version: "2013-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20130109/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20130109-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 23. September 19932
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Dezember 1993
 In Kraft getreten für die Schweiz am 21. März 1994
 
-(Stand am 22. Januar 2010)
+(Stand am 9. Januar 2013)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass Änderungen des Erdklimas und ihre nachteiligen Auswirkungen die ganze Menschheit mit Sorge erfüllen,
@@ -1257,6 +1257,7 @@ Ungarn*
 Vereinigte Staaten
 Vereinigtes Königreich
 Grossbritannien und Nordirland
+Zypern
 
 *
 
@@ -1264,8 +1265,8 @@ Länder, die sich im Übergang zur Marktwirtschaft befinden.
 
 11
 
-Bereinigt durch die Änd. vom 11. Dez. 1997, in Kraft für die Schweiz seit 13. Aug. 1998
-(AS 2005 1581).
+Bereinigt durch die Änd. vom 11. Dez. 1997 (AS 2005 1581) und 11. Dez. 2011, in Kraft
+für die Schweiz seit 9. Jan. 2013 (AS 2013 2037).
 
 24
 

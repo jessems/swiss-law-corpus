@@ -4,8 +4,8 @@ sr: "0.814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052"
 title: "Convenzione quadro delle Nazioni Unite del 9 maggio 1992 sui cambiamenti climatici (con All.)"
 lang: "it"
-version: "2010-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20100122/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20100122-it-pdf-a.pdf"
+version: "2013-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20130109/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20130109-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 23 settembre 19932
 Ratificata dalla Svizzera con strumento depositato il 10 dicembre 1993
 Entrata in vigore per la Svizzera il 21 marzo 1994
 
-(Stato 22 gennaio 2010)
+(Stato 9 gennaio 2013)
 
 Le Parti alla Convenzione,
 consapevoli che i cambiamenti di clima del pianeta e i relativi effetti negativi costituiscono un motivo di preoccupazione per il genere umano,
@@ -1157,6 +1157,7 @@ Belgio
 Belarus*
 Bulgaria*
 Canada
+Cipro
 Comunità europea
 Croazia*
 Danimarca
@@ -1201,8 +1202,8 @@ Paesi che si trovano in un processo di transizione verso un’economia di mercat
 
 12
 
-Aggiornato dalla mod. adottata l’11 dic. 1997, in vigore per la Svizzera dal 13 ago. 1998
-(RU 2005 1581).
+Aggiornato delle mod. adottata l’11 dic. 1997 (RU 2005 1581) e l’11 dic. 2011, in vigore
+per la Svizzera dal 9 gen. 2013 (RU 2013 2037).
 
 22
 
