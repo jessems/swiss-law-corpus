@@ -4,8 +4,8 @@ sr: "0.822.723.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
 title: "Convenzione n. 138 del 26 giugno 1973 concernente l'età minima di ammissione all'impiego"
 lang: "it"
-version: "2010-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20100823/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20100823-it-pdf-a.pdf"
+version: "2013-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20130109/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20130109-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 18 marzo 1999 2
 Ratificata con strumenti depositati dalla Svizzera il 17 agosto 1999 3
 Entrata in vigore per la Svizzera il 17 agosto 2000 4
 
-(Stato 23 agosto 2010)
+(Stato 9 gennaio 2013)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -419,53 +419,54 @@ fede.
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 23 agosto 201013
+Campo d’applicazione il 9 gennaio 201313
 Stati partecipanti
 
 Ratifica
 Dichiarazione di
 successione (S)
 
-Albaniaa
-Algeriaa
-Angolab
-Antigua e Barbudaa
-Argentinab
-Armeniaa
+Afghanistana
+Albaniab
+Algeriab
+Angolaa
+Antigua e Barbudab
+Argentinaa
+Armeniab
 Austriac
-Azerbaigiana
-Bahamasb
+Azerbaigianb
+Bahamasa
 Barbadosc
-Belarusa
+Belarusb
 Belgioc
-Belizeb
-Beninb
-Boliviab
+Belizea
+Benina
+Boliviaa
 Bosnia e Erzegovinac
-Botswanab
-Brasilea
-Bulgariaa
+Botswanaa
+Brasileb
+Bruneib
+Bulgariab
 Burkina Fasoc
-Burundib
-Cambogiab
-Camerunb
+Burundia
+Cambogiaa
+Cameruna
+Capo Verdec
 Ceca, Repubblicac
-Ciadb
+Ciada
 Cilec
-Cina* a
+Cina* b
 Hong Kong* c d
-Macaoa e
+Macaob e
 Ciproc
-Colombiab
+Colombiaa
 Comorec
-Congo (Brazzaville)b
-Congo (Kinshasa)b
+Congo (Brazzaville)a
+Congo (Kinshasa)a
 Corea (Sud)c
 Costa Ricac
-Côte d'Ivoireb
-Croaziac
-Cubac
 
+7 aprile
 16 febbraio
 30 aprile
 13 giugno
@@ -484,11 +485,13 @@ Cubac
 2 giugno
 5 giugno
 28 giugno
+17 giugno
 23 aprile
 11 febbraio
 19 luglio
 23 agosto
 13 agosto
+7 febbraio
 26 aprile
 21 marzo
 1° febbraio
@@ -502,9 +505,6 @@ Cubac
 20 giugno
 28 gennaio
 11 giugno
-7 febbraio
-8 ottobre
-7 marzo
 
 13
 
@@ -512,6 +512,7 @@ Cubac
 
 Entrata in vigore
 
+2010
 1998
 1984
 2001
@@ -530,11 +531,13 @@ Entrata in vigore
 1993
 1997
 2001
+2011
 1980
 1999
 2000
 1999
 2001
+2011
 2007
 2005
 1999
@@ -548,10 +551,8 @@ Entrata in vigore
 2001
 1999
 1976
-2003
-1991 S
-1975
 
+7 aprile
 16 febbraio
 30 aprile
 13 giugno
@@ -570,11 +571,13 @@ Entrata in vigore
 2 giugno
 5 giugno
 28 giugno
+17 giugno
 23 aprile
 11 febbraio
 19 luglio
 23 agosto
 13 agosto
+7 febbraio
 26 aprile
 21 marzo
 1° febbraio
@@ -588,14 +591,12 @@ Entrata in vigore
 20 giugno
 28 gennaio
 11 giugno
-7 febbraio
-8 ottobre
-7 marzo
 
-RU 2001 1436, 2005 1751, 2006 4207 e 2010 3995.
+RU 2001 1436, 2005 1751, 2006 4207, 2010 3995 e 2013 407.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
+2011
 1999
 1985
 2002
@@ -614,11 +615,13 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1994
 1998
 2002
+2012
 1981
 2000
 2001
 2000
 2002
+2012
 2008
 2006
 2000
@@ -632,9 +635,6 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2002
 2000
 1977
-2004
-1991
-1976
 
 0.822.723.8
 
@@ -646,51 +646,54 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Côte d’Ivoirea
+Croaziac
+Cubac
 Danimarcac f
 Dominicac
-Dominicana, Repubblica* b
-Ecuadorb
-Egittob
-El Salvadorb
+Dominicana, Repubblica* a
+Ecuadora
+Egittoa
+El Salvadora
 Emirati Arabi Unitic
-Eritreab
+Eritreaa
 Estoniac
-Etiopiab
+Etiopiaa
 Figic
 Filippinec
 Finlandiac
-Franciaa
-Gambiab
+Franciab
+Gabonb
+Gambiaa
 Georgiac
 Germaniac
+Ghanab
 Giamaicac
 Giapponec
-Gibutia
-Giordaniaa
+Gibutib
+Giordaniab
 Greciac
-Grenadaa
-Guatemalab
-Guineaa
-Guinea equatorialeb
-Guinea-Bissaub
+Grenadab
+Guatemalaa
+Guineab
+Guinea equatorialea
+Guinea-Bissaua
 Guyanac
-Haitib
-Hondurasb
+Haitia
+Hondurasa
 Indonesiac
 Iraqc
-Irlandaa
+Irlandab
 Islandac
 Israelec
 Italiac
-Kazakstana
-Kenyaa
-Kirghizistana
-Kiribatib
-Kuwaitc
-Laosb
-Lesothoc
-Lettoniac
+Kazakstanb
+Kenyab
+Kirghizistanb
 
+7 febbraio
+8 ottobre
+7 marzo
 13 novembre
 27 settembre
 15 giugno
@@ -705,9 +708,11 @@ Lettoniac
 4 giugno
 13 gennaio
 13 luglio
+25 ottobre
 4 settembre
 23 settembre
 8 aprile
+6 giugno
 13 ottobre
 5 giugno
 14 giugno
@@ -730,14 +735,12 @@ Lettoniac
 18 maggio
 9 aprile
 31 marzo
-17 giugno
-15 novembre
-13 giugno
-14 giugno
-2 giugno
 
 Entrata in vigore
 
+2003
+1991 S
+1975
 1997
 1983
 1999
@@ -752,9 +755,11 @@ Entrata in vigore
 1998
 1976
 1990
+2010
 2000
 1996
 1976
+2011
 2003
 2000
 2005
@@ -777,12 +782,10 @@ Entrata in vigore
 2001
 1979
 1992
-2009
-1999
-2005
-2001
-2006
 
+7 febbraio
+8 ottobre
+7 marzo
 13 novembre
 27 settembre
 15 giugno
@@ -797,9 +800,11 @@ Entrata in vigore
 4 giugno
 13 gennaio
 13 luglio
+25 ottobre
 4 settembre
 23 settembre
 8 aprile
+6 giugno
 13 ottobre
 5 giugno
 14 giugno
@@ -822,12 +827,10 @@ Entrata in vigore
 18 maggio
 9 aprile
 31 marzo
-17 giugno
-15 novembre
-13 giugno
-14 giugno
-2 giugno
 
+2004
+1991
+1976
 1998
 1984
 2000
@@ -842,9 +845,11 @@ Entrata in vigore
 1999
 1977
 1991
+2011
 2001
 1997
 1977
+2012
 2004
 2001
 2006
@@ -867,11 +872,6 @@ Entrata in vigore
 2002
 1980
 1993
-2010
-2000
-2006
-2002
-2007
 11
 
 0.822.723.8
@@ -884,51 +884,56 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Libanob
+Kiribatia
+Kuwaitc
+Laosa
+Lesothoc
+Lettoniac
+Libanoa
 Libiac
-Lituaniaa
+Lituaniab
 Lussemburgoc
 Macedoniac
 Madagascarc
-Malawib
+Malawia
 Malaysiac
 Malic
-Maltaa
+Maltab
 Maroccoc
-Mauritaniab
+Mauritaniaa
 Maurizioc
-Moldovaa
+Moldovab
 Mongoliac
 Montenegroc
 Mozambicoc
-Namibiab
-Nepalb
-Nicaraguab
-Nigerb
+Namibiaa
+Nepala
+Nicaraguaa
+Nigera
 Nigeriac
 Norvegiac
-Omana
+Omanb
 Paesi Bassi* c
-Arubab e
-Pakistanb
-Panama* b
-Papua Nuova Guineaa
-Paraguayb
-Perùb
+Arubaa e
+Pakistana
+Panama* a
+Papua Nuova Guineab
+Paraguaya
+Perùa
 Poloniac
-Portogallo* a
-Qatara
-Regno Unito* a
-Rep. Centrafricanab
-Romaniaa
-Ruandab
-Russiaa
-Saint Kitts e Nevisa
-Saint Vincent e Grenadineb
-Samoac
-San Marinoa
-São Tomé e Príncipeb
+Portogallo* b
+Qatarb
+Regno Unito* b
+Rep. Centrafricanaa
+Romaniab
+Ruandaa
+Russiab
 
+17 giugno
+15 novembre
+13 giugno
+14 giugno
+2 giugno
 10 giugno
 19 giugno
 22 giugno
@@ -968,16 +973,16 @@ São Tomé e Príncipeb
 19 novembre
 15 aprile
 3 maggio
-3 giugno
-25 luglio
-29 ottobre
-1° febbraio
-4 maggio
 
 12
 
 Entrata in vigore
 
+2009
+1999
+2005
+2001
+2006
 2003
 1975
 1998
@@ -1017,12 +1022,12 @@ Entrata in vigore
 1975
 1981
 1979
-2005
-2006
-2008
-1995
-2005
 
+17 giugno
+15 novembre
+13 giugno
+14 giugno
+2 giugno
 10 giugno
 19 giugno
 22 giugno
@@ -1062,12 +1067,12 @@ Entrata in vigore
 19 novembre
 15 aprile
 3 maggio
-3 giugno
-25 luglio
-29 ottobre
-1° febbraio
-4 maggio
 
+2010
+2000
+2006
+2002
+2007
 2004
 1976
 1999
@@ -1107,11 +1112,6 @@ Entrata in vigore
 1976
 1982
 1980
-2006
-2007
-2009
-1996
-2006
 
 0.822.723.8
 
@@ -1123,41 +1123,54 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Saint Kitts e Nevisb
+Saint Vincent e Grenadinea
+Samoac
+San Marinob
+São Tomé e Príncipea
 Seicellec
 Senegal* c
 Serbiac
+Sierra Leonec
 Singaporec
 Siriac
 Slovacchiac
 Sloveniac
 Spagnac
-Sri Lankab
+Sri Lankaa
 Sudafricac
-Sudanb
+Sudana
+Sudan del Suda
 Sveziac
 Svizzera* c
 Swazilandc
-Tagikistana
-Tanzaniab
+Tagikistanb
+Tanzaniaa
 Thailandia* c
-Togob
-Trinidad e Tobagoa
-Tunisiaa
+Togoa
+Trinidad e Tobagob
+Tunisiab
 Turchiac
-Ucrainaa
-Ugandab
-Ungheriaa
+Ucrainab
+Ugandaa
+Ungheriab
 Uruguayc
 Uzbekistanc
-Venezuelab
+Venezuelaa
 Vietnamc
-Yemenb
+Yemena
 Zambiac
 Zimbabwe
 
+3 giugno
+25 luglio
+29 ottobre
+1° febbraio
+4 maggio
 7 marzo
 15 dicembre
 24 novembre
+10 giugno
 7 novembre
 18 settembre
 29 settembre
@@ -1166,6 +1179,7 @@ Zimbabwe
 11 febbraio
 30 marzo
 7 marzo
+29 aprile
 23 aprile
 17 agosto
 23 ottobre
@@ -1189,18 +1203,17 @@ Zimbabwe
 
 *
 
-a
-b
-c
-d
-e
-f
-
 Entrata in vigore
 
+2005
+2006
+2008
+1995
+2005
 2000
 1999
 2000 S
+2011
 2005
 2001
 1997
@@ -1209,6 +1222,7 @@ Entrata in vigore
 2000
 2000
 2003
+2012
 1990
 1999
 2002
@@ -1230,9 +1244,15 @@ Entrata in vigore
 1976
 2000
 
+3 giugno
+25 luglio
+29 ottobre
+1° febbraio
+4 maggio
 7 marzo
 15 dicembre
 6 dicembre
+10 giugno
 7 novembre
 18 settembre
 29 settembre
@@ -1241,6 +1261,7 @@ Entrata in vigore
 11 febbraio
 30 marzo
 7 marzo
+29 aprile
 23 aprile
 17 agosto
 23 ottobre
@@ -1262,9 +1283,15 @@ Entrata in vigore
 9 febbraio
 6 giugno
 
+2006
+2007
+2009
+1996
+2006
 2001
 2000
 1984
+2012
 2006
 2002
 1998
@@ -1273,6 +1300,7 @@ Entrata in vigore
 2001
 2001
 2004
+2013
 1991
 2000
 2003
@@ -1299,18 +1327,34 @@ Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubb
 RU. I testi francesi e inglesi si possono consultare sul Sito Internet dell’Organizzazione
 internazionale del lavoro: http://www.ilo.org/ilolex/french/convdisp1.htm od ottenere
 presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-L’età minima conformemente all’art. 2 par. 1 è fissata a 16 anni.
-L’età minima conformemente all’art. 2 par. 1 è fissata a 15 anni.
-L’età minima conformemente all’art. 2 par. 1 è fissata a 14 anni.
-Non si applica alle Isole Faeröer né alla Groenlandia.
-Applicazione con deroghe.
-Applicazione senza deroghe.
 
 13
 
 0.822.723.8
 
+Stati partecipanti
+
+a
+b
+c
+d
+e
+f
+
 Tutela dei lavoratori
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Entrata in vigore
+
+L’età minima conformemente all’art. 2 par. 1 è fissata a 14 anni.
+L’età minima conformemente all’art. 2 par. 1 è fissata a 16 anni.
+L’età minima conformemente all’art. 2 par. 1 è fissata a 15 anni.
+Applicazione con deroghe.
+Applicazione senza deroghe.
+Non si applica alle Isole Faeröer né alla Groenlandia.
 
 Riserve e dichiarazioni
 Svizzera

@@ -4,8 +4,8 @@ sr: "0.822.723.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
 title: "Convention n<sup>o</sup> 138 du 26 juin 1973 concernant l'âge minimum d'admission à l'emploi"
 lang: "fr"
-version: "2010-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20100823/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20100823-fr-pdf-a.pdf"
+version: "2013-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20130109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20130109-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 18 mars 19991
 Instrument de ratification déposé par la Suisse le 17 août 19992
 Entrée en vigueur pour la Suisse le 17 août 20003
 
-(Etat le 23 août 2010)
+(Etat le 9 janvier 2013)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -109,7 +109,7 @@ ans.
 
 RS 0.820.1
 
-Age minimum d'admission à l'emploi - Convention no 138
+Age minimum d’admission à l’emploi. Convention no 138
 
 0.822.723.8
 
@@ -214,7 +214,7 @@ moins quinze ans qui n’ont pas encore terminé leur scolarité obligatoire.
 
 RS 0.820.1
 
-Age minimum d'admission à l'emploi - Convention no 138
+Age minimum d’admission à l’emploi. Convention no 138
 
 0.822.723.8
 
@@ -317,7 +317,7 @@ soit précise qu’un tel âge s’applique, conformément à l’art. 3 de la p
 Convention, aux travaux souterrains, entraîne de plein droit la dénonciation
 immédiate de la convention sur l’âge minimum (travaux souterrains), 1965.
 
-Age minimum d'admission à l'emploi - Convention no 138
+Age minimum d’admission à l’emploi. Convention no 138
 
 0.822.723.8
 
@@ -408,54 +408,53 @@ RS 0.120
 
 0.822.723.8
 
-Age minimum d'admission à l'emploi - Convention no 138
+Age minimum d’admission à l’emploi. Convention no 138
 
-Champ d’application le 23 août 201012
+Champ d’application le 9 janvier 201312
 Etats parties
 
 Ratification
 Déclaration de
 succession (S)
 
-Afrique du Sudb
-Albaniea
-Algériea
-Allemagneb
-Angolac
-Antigua-et-Barbudaa
-Argentinec
-Arméniea
-Autricheb
-Azerbaïdjana
-Bahamasc
-Barbadeb
-Bélarusa
-Belgiqueb
-Belizec
-Béninc
-Boliviec
-Bosnie et Herzégovineb
-Botswanac
-Brésila
-Bulgariea
-Burkina Fasob
-Burundic
-Cambodgec
-Camerounc
-Chilib
-Chine* a
-Hong Kong* b d
-Macaoa e
-Chypreb
-Colombiec
-Comoresb
-Congo (Brazzaville)c
-Congo (Kinshasa)c
-Corée (Sud)b
-Costa Ricab
-Côte d’Ivoirec
-Croatieb
+Afghanistana
+Afrique du Sudc
+Albanieb
+Algérieb
+Allemagnec
+Angolaa
+Antigua-et-Barbudab
+Argentinea
+Arménieb
+Autrichec
+Azerbaïdjanb
+Bahamasa
+Barbadec
+Bélarusb
+Belgiquec
+Belizea
+Bénina
+Boliviea
+Bosnie et Herzégovinec
+Botswanaa
+Brésilb
+Brunéib
+Bulgarieb
+Burkina Fasoc
+Burundia
+Cambodgea
+Camerouna
+Cap-Vertc
+Chilic
+Chine* b
+Hong Kong* c d
+Macaob e
+Chyprec
+Colombiea
+Comoresc
+Congo (Brazzaville)a
 
+7 avril
 30 mars
 16 février
 30 avril
@@ -476,11 +475,13 @@ Croatieb
 2 juin
 5 juin
 28 juin
+17 juin
 23 avril
 11 février
 19 juillet
 23 août
 13 août
+7 février
 1er février
 28 avril
 28 avril
@@ -489,16 +490,12 @@ Croatieb
 2 février
 17 mars
 26 novembre
-20 juin
-28 janvier
-11 juin
-7 février
-8 octobre
 
 12
 
 Entrée en vigueur
 
+2010
 2000
 1998
 1984
@@ -519,11 +516,13 @@ Entrée en vigueur
 1993
 1997
 2001
+2011
 1980
 1999
 2000
 1999
 2001
+2011
 1999
 1999
 1999
@@ -532,12 +531,8 @@ Entrée en vigueur
 2001
 2004
 1999
-2001
-1999
-1976
-2003
-1991 S
 
+7 avril
 30 mars
 16 février
 30 avril
@@ -558,11 +553,13 @@ Entrée en vigueur
 2 juin
 5 juin
 28 juin
+17 juin
 23 avril
 11 février
 19 juillet
 23 août
 13 août
+7 février
 1er février
 28 avril
 28 avril
@@ -571,12 +568,8 @@ Entrée en vigueur
 2 février
 17 mars
 26 novembre
-20 juin
-28 janvier
-11 juin
-7 février
-8 octobre
 
+2011
 2001
 1999
 1985
@@ -597,11 +590,13 @@ Entrée en vigueur
 1994
 1998
 2002
+2012
 1981
 2000
 2001
 2000
 2002
+2012
 2000
 2000
 2000
@@ -610,15 +605,10 @@ Entrée en vigueur
 2002
 2005
 2000
-2002
-2000
-1977
-2004
-1991
 
-RO 2001 1436, 2005 1751, 2006 4207 et 2010 3995.
+RO 2001 1436, 2005 1751, 2006 4207, 2010 3995 et 2013 407.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 9
 
@@ -632,51 +622,54 @@ Ratification
 Déclaration de
 succession (S)
 
-Cubab
-Danemarkb f
-Djiboutia
-Dominiqueb
-Egyptec
-El Salvadorc
-Emirats arabes unisb
-Equateurc
-Erythréec
-Espagneb
-Estonieb
-Ethiopiec
-Fidjib
-Finlandeb
-Francea
-Gambiec
-Géorgieb
-Grèceb
-Grenadea
-Guatemalac
-Guinéea
-Guinée-Bissauc
-Guinée équatorialec
-Guyanab
-Haïtic
-Hondurasc
-Hongriea
-Indonésieb
-Iraqb
-Irlandea
-Islandeb
-Israëlb
-Italieb
-Jamaïqueb
-Japonb
-Jordaniea
-Kazakhstana
-Kenyaa
-Kirghizistana
-Kiribatic
-Koweïtb
-Laosc
-Lesothob
-Lettonieb
+Congo (Kinshasa)a
+Corée (Sud)c
+Costa Ricac
+Côte d’Ivoirea
+Croatiec
+Cubac
+Danemarkc f
+Djiboutib
+Dominiquec
+Egyptea
+El Salvadora
+Emirats arabes unisc
+Equateura
+Erythréea
+Espagnec
+Estoniec
+Ethiopiea
+Fidjic
+Finlandec
+Franceb
+Gabonb
+Gambiea
+Géorgiec
+Ghanac
+Grècec
+Grenadeb
+Guatemalaa
+Guinéeb
+Guinée-Bissaua
+Guinée équatorialea
+Guyanac
+Haïtia
+Hondurasa
+Hongrieb
+Indonésiec
+Iraqc
+Irlandeb
+Islandec
+Israëlc
+Italiec
+Jamaïquec
+Japonc
 
+20 juin
+28 janvier
+11 juin
+7 février
+8 octobre
 7 mars
 13 novembre
 14 juin
@@ -692,8 +685,10 @@ Lettonieb
 3 janvier
 13 janvier
 13 juillet
+25 octobre
 4 septembre
 23 septembre
+6 juin
 14 mars
 14 mai
 27 avril
@@ -712,20 +707,16 @@ Lettonieb
 28 juillet
 13 octobre
 5 juin
-23 mars
-18 mai
-9 avril
-31 mars
-17 juin
-15 novembre
-13 juin
-14 juin
-2 juin
 
 10
 
 Entrée en vigueur
 
+2001
+1999
+1976
+2003
+1991 S
 1975
 1997
 2005
@@ -741,8 +732,10 @@ Entrée en vigueur
 2002
 1976
 1990
+2010
 2000
 1996
+2011
 1986
 2003
 1990
@@ -761,16 +754,12 @@ Entrée en vigueur
 1981
 2003
 2000
-1998
-2001
-1979
-1992
-2009
-1999
-2005
-2001
-2006
 
+20 juin
+28 janvier
+11 juin
+7 février
+8 octobre
 7 mars
 13 novembre
 14 juin
@@ -786,8 +775,10 @@ Entrée en vigueur
 3 janvier
 13 janvier
 13 juillet
+25 octobre
 4 septembre
 23 septembre
+6 juin
 14 mars
 14 mai
 27 avril
@@ -806,16 +797,12 @@ Entrée en vigueur
 28 juillet
 13 octobre
 5 juin
-23 mars
-18 mai
-9 avril
-31 mars
-17 juin
-15 novembre
-13 juin
-14 juin
-2 juin
 
+2002
+2000
+1977
+2004
+1991
 1976
 1998
 2006
@@ -831,8 +818,10 @@ Entrée en vigueur
 2004
 1977
 1991
+2011
 2001
 1997
+2012
 1987
 2004
 1991
@@ -851,19 +840,10 @@ Entrée en vigueur
 1982
 2004
 2001
-1999
-2002
-1980
-1993
-2010
-2000
-2006
-2002
-2007
 
 0.822.723.8
 
-Age minimum d'admission à l'emploi - Convention no 138
+Age minimum d’admission à l’emploi. Convention no 138
 
 Etats parties
 
@@ -871,51 +851,60 @@ Ratification
 Déclaration de
 succession (S)
 
-Libanc
-Libyeb
-Lituaniea
-Luxembourgb
-Macédoineb
-Madagascarb
-Malaisieb
-Malawic
-Malib
-Maltea
-Marocb
-Mauriceb
-Mauritaniec
-Moldovaa
-Mongolieb
-Monténégrob
-Mozambiqueb
-Namibiec
-Népalc
-Nicaraguac
-Nigerc
-Nigériab
-Norvègeb
-Omana
-Ougandac
-Ouzbékistanb
-Pakistanc
-Panama* c
-Papouasie-Nouvelle-Guinéea
-Paraguayc
-Pays-Bas* b
-Arubac e
-Pérouc
-Philippinesb
-Pologneb
-Portugal* a
-Qatara
-République centrafricainec
-République dominicaine* c
-République tchèqueb
-Roumaniea
-Royaume-Uni* a
-Russiea
-Rwandac
+Jordanieb
+Kazakhstanb
+Kenyab
+Kirghizistanb
+Kiribatia
+Koweïtc
+Laosa
+Lesothoc
+Lettoniec
+Libana
+Libyec
+Lituanieb
+Luxembourgc
+Macédoinec
+Madagascarc
+Malaisiec
+Malawia
+Malic
+Malteb
+Marocc
+Mauricec
+Mauritaniea
+Moldovab
+Mongoliec
+Monténégroc
+Mozambiquec
+Namibiea
+Népala
+Nicaraguaa
+Nigera
+Nigériac
+Norvègec
+Omanb
+Ougandaa
+Ouzbékistanc
+Pakistana
+Panama* a
+Papouasie-Nouvelle-Guinéeb
+Paraguaya
+Pays-Bas* c
+Arubaa e
+Péroua
+Philippinesc
+Polognec
 
+23 mars
+18 mai
+9 avril
+31 mars
+17 juin
+15 novembre
+13 juin
+14 juin
+2 juin
 10 juin
 19 juin
 22 juin
@@ -951,18 +940,18 @@ Rwandac
 13 novembre
 4 juin
 22 mars
-20 mai
-3 janvier
-28 juin
-15 juin
-26 avril
-19 novembre
-7 juin
-3 mai
-15 avril
 
 Entrée en vigueur
 
+1998
+2001
+1979
+1992
+2009
+1999
+2005
+2001
+2006
 2003
 1975
 1998
@@ -998,16 +987,16 @@ Entrée en vigueur
 2002
 1998
 1978
-1998
-2006
-2000
-1999
-2007
-1975
-2000
-1979
-1981
 
+23 mars
+18 mai
+9 avril
+31 mars
+17 juin
+15 novembre
+13 juin
+14 juin
+2 juin
 10 juin
 19 juin
 22 juin
@@ -1043,16 +1032,16 @@ Entrée en vigueur
 13 novembre
 4 juin
 22 mars
-20 mai
-3 janvier
-28 juin
-15 juin
-26 avril
-19 novembre
-7 juin
-3 mai
-15 avril
 
+1999
+2002
+1980
+1993
+2010
+2000
+2006
+2002
+2007
 2004
 1976
 1999
@@ -1088,15 +1077,6 @@ Entrée en vigueur
 2003
 1999
 1979
-1999
-2007
-2001
-2000
-2008
-1976
-2001
-1980
-1982
 11
 
 0.822.723.8
@@ -1109,39 +1089,57 @@ Ratification
 Déclaration de
 succession (S)
 
-Saint-Kitts-et-Nevisa
-Saint-Marina
-Saint-Vincent-et-les Grenadinesc
-Samoab
-Sao Tomé-et-Principec
-Sénégal* b
-Serbieb
-Seychellesb
-Singapourb
-Slovaquieb
-Slovénieb
-Soudanc
-Sri-Lankac
-Suèdeb
-Suisse* b
-Swazilandb
-Syrieb
-Tadjikistana
-Tanzaniec
-Tchadc
-Thaïlande* b
-Togoc
-Trinité-et-Tobagoa
-Tunisiea
-Turquieb
-Ukrainea
-Uruguayb
-Venezuelac
-Vietnamb
-Yémenc
-Zambieb
-Zimbabwe
+Portugal* b
+Qatarb
+République centrafricainea
+République dominicaine* a
+République tchèquec
+Roumanieb
+Royaume-Uni* b
+Russieb
+Rwandaa
+Saint-Kitts-et-Nevisb
+Saint-Marinb
+Saint-Vincent-et-les Grenadinesa
+Samoac
+Sao Tomé-et-Principea
+Sénégal* c
+Serbiec
+Seychellesc
+Sierra Leonec
+Singapourc
+Slovaquiec
+Slovéniec
+Soudana
+Soudan du Suda
+Sri-Lankaa
+Suèdec
+Suisse* c
+Swazilandc
+Syriec
+Tadjikistanb
+Tanzaniea
+Tchada
+Thaïlande* c
+Togoa
+Trinité-et-Tobagob
+Tunisieb
+Turquiec
+Ukraineb
+Uruguayc
+Venezuelaa
+Vietnamc
+Yémena
 
+20 mai
+3 janvier
+28 juin
+15 juin
+26 avril
+19 novembre
+7 juin
+3 mai
+15 avril
 3 juin
 1er février
 25 juillet
@@ -1150,10 +1148,12 @@ Zimbabwe
 15 décembre
 24 novembre
 7 mars
+10 juin
 7 novembre
 29 septembre
 29 mai
 7 mars
+29 avril
 11 février
 23 avril
 17 août
@@ -1172,22 +1172,20 @@ Zimbabwe
 15 juillet
 24 juin
 15 juin
-9 février
-6 juin
-
-*
-
-a
-b
-c
-d
-e
-f
 
 12
 
 Entrée en vigueur
 
+1998
+2006
+2000
+1999
+2007
+1975
+2000
+1979
+1981
 2005
 1995
 2006
@@ -1196,10 +1194,12 @@ Entrée en vigueur
 1999
 2000 S
 2000
+2011
 2005
 1997
 1992 S
 2003
+2012
 2000
 1990
 1999
@@ -1218,9 +1218,16 @@ Entrée en vigueur
 1987
 2003
 2000
-1976
-2000
 
+20 mai
+3 janvier
+28 juin
+15 juin
+26 avril
+19 novembre
+7 juin
+3 mai
+15 avril
 3 juin
 1er février
 25 juillet
@@ -1229,10 +1236,12 @@ Entrée en vigueur
 15 décembre
 6 décembre
 7 mars
+10 juin
 7 novembre
 29 septembre
 29 mai
 7 mars
+29 avril
 11 février
 23 avril
 17 août
@@ -1251,9 +1260,16 @@ Entrée en vigueur
 15 juillet
 24 juin
 15 juin
-9 février
-6 juin
 
+1999
+2007
+2001
+2000
+2008
+1976
+2001
+1980
+1982
 2006
 1996
 2007
@@ -1262,10 +1278,12 @@ Entrée en vigueur
 2000
 1984
 2001
+2012
 2006
 1998
 1993
 2004
+2013
 2001
 1991
 2000
@@ -1284,25 +1302,55 @@ Entrée en vigueur
 1988
 2004
 2001
+
+0.822.723.8
+
+Age minimum d’admission à l’emploi. Convention no 138
+
+Etats parties
+
+Ratification
+Déclaration de
+succession (S)
+
+Zambiec
+Zimbabwe
+
+9 février
+6 juin
+
+*
+
+a
+b
+c
+d
+e
+f
+
+Entrée en vigueur
+
+1976
+2000
+
+9 février
+6 juin
+
 1977
 2001
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-de l’Organisation internationale du travail:
-http://www.ilo.org/ilolex/french/convdisp1.htm ou obtenus à la Direction du droit
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+de l’Organisation internationale du travail: www.ilo.org/ilolex/french/convdisp1.htm ou
+obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
+L’âge minimum spécifié en application de l’art. 2, al. 1, est de 14 ans.
 L’âge minimum spécifié en application de l’art. 2, al. 1, est de 16 ans.
 L’âge minimum spécifié en application de l’art. 2, al. 1, est de 15 ans.
-L’âge minimum spécifié en application de l’art. 2, al. 1, est de 14 ans.
 Applicable avec modification.
 Applicable sans modification.
 Non applicable aux îles Féroé et à Groenland.
-
-Age minimum d'admission à l'emploi - Convention no 138
-
-0.822.723.8
 
 Réserves et déclarations
 Suisse

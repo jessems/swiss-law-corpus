@@ -4,8 +4,8 @@ sr: "0.822.723.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
 title: "Übereinkommen Nr. 138 vom 26. Juni 1973 über das Mindestalter für die Zulassung zur Beschäftigung"
 lang: "de"
-version: "2010-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20100823/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20100823-de-pdf-a.pdf"
+version: "2013-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20130109/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20130109-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. März 19992
 Schweizerische Ratifikationsurkunde hinterlegt am 17. August 19993
 In Kraft getreten für die Schweiz am 17. August 20004
 
-(Stand am 23. August 2010)
+(Stand am 9. Januar 2013)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -420,7 +420,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 23. August 201013
+Geltungsbereich am 9. Januar 201313
 Vertragsstaaten
 
 Ratifikation
@@ -428,6 +428,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Afghanistana
 Ägyptena
 Albanienb
 Algerienb
@@ -448,6 +449,7 @@ Boliviena
 Bosnien und Herzegowinac
 Botsuanaa
 Brasilienb
+Bruneib
 Bulgarienb
 Burkina Fasoc
 Burundia
@@ -463,10 +465,9 @@ Dominicac
 Dominikanische Republik* a
 Dschibutib
 Ecuadora
-El Salvadora
-Eritreaa
-Estlandc
 
+7. April
+2010
 9. Juni
 1999
 16. Februar
@@ -506,6 +507,8 @@ Estlandc
 1997
 28. Juni
 2001
+17. Juni
+2011
 23. April
 1980
 11. Februar
@@ -533,13 +536,8 @@ Estlandc
 14. Juni
 2005
 19. September 2000
-23. Januar
-1996
-22. Februar
-2000
-15. März
-2007
 
+7. April
 9. Juni
 16. Februar
 30. April
@@ -560,6 +558,7 @@ Estlandc
 2. Juni
 5. Juni
 28. Juni
+17. Juni
 23. April
 11. Februar
 19. Juli
@@ -575,14 +574,12 @@ Estlandc
 15. Juni
 14. Juni
 19. September
-23. Januar
-22. Februar
-15. März
 
 13
 
 10
 
+2011
 2000
 1999
 1985
@@ -603,6 +600,7 @@ Estlandc
 1994
 1998
 2002
+2012
 1981
 2000
 2001
@@ -618,13 +616,10 @@ Estlandc
 2000
 2006
 2001
-1997
-2001
-2008
 
-AS 2001 1436, 2005 1751, 2006 4207 und 2010 3995.
+AS 2001 1436, 2005 1751, 2006 4207, 2010 3995 und 2013 407.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 0.822.723.8
 
@@ -637,11 +632,16 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+El Salvadora
+Eritreaa
+Estlandc
 Fidschic
 Finnlandc
 Frankreichb
+Gabunb
 Gambiaa
 Georgienc
+Ghanac
 Grenadab
 Griechenlandc
 Guatemalaa
@@ -662,6 +662,7 @@ Jemena
 Jordanienb
 Kambodschaa
 Kameruna
+Kap Verdec
 Kasachstanb
 Katarb
 Keniab
@@ -673,22 +674,25 @@ Kongo (Brazzaville)a
 Kongo (Kinshasa)a
 Korea (Süd-)c
 Kroatienc
-Kubac
-Kuwaitc
-Laosa
-Lesothoc
-Lettlandc
-Libanona
-Libyenc
 
+23. Januar
+1996
+22. Februar
+2000
+15. März
+2007
 3. Januar
 2002
 13. Januar
 1976
 13. Juli
 1990
+25. Oktober
+2010
 4. September 2000
 23. September 1996
+6. Juni
+2011
 14. Mai
 2003
 14. März
@@ -728,6 +732,8 @@ Libyenc
 1999
 13. August
 2001
+7. Februar
+2011
 18. Mai
 2001
 3. Januar
@@ -749,25 +755,17 @@ Libyenc
 1999
 8. Oktober
 1991 N
-7. März
-1975
-15. November 1999
-13. Juni
-2005
-14. Juni
-2001
-2. Juni
-2006
-10. Juni
-2003
-19. Juni
-1975
 
+23. Januar
+22. Februar
+15. März
 3. Januar
 13. Januar
 13. Juli
+25. Oktober
 4. September
 23. September
+6. Juni
 14. Mai
 14. März
 27. April
@@ -788,6 +786,7 @@ Libyenc
 23. März
 23. August
 13. August
+7. Februar
 18. Mai
 3. Januar
 9. April
@@ -799,19 +798,17 @@ Libyenc
 20. Juni
 28. Januar
 8. Oktober
-7. März
-15. November
-13. Juni
-14. Juni
-2. Juni
-10. Juni
-19. Juni
 
+1997
+2001
+2008
 2004
 1977
 1991
+2011
 2001
 1997
+2012
 2004
 1987
 1991
@@ -832,6 +829,7 @@ Libyenc
 1999
 2000
 2002
+2012
 2002
 2007
 1980
@@ -843,13 +841,6 @@ Libyenc
 2002
 2000
 1991
-1976
-2000
-2006
-2002
-2007
-2004
-1976
 
 11
 
@@ -864,6 +855,13 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kubac
+Kuwaitc
+Laosa
+Lesothoc
+Lettlandc
+Libanona
+Libyenc
 Litauenb
 Luxemburgc
 Madagaskarc
@@ -898,17 +896,20 @@ Philippinenc
 Polenc
 Portugal* b
 Ruandaa
-Rumänienb
-Russlandb
-Sambiac
-Samoac
-San Marinob
-São Tomé und Príncipea
-Schwedenc
-Schweiz* c
-Senegal* c
-Serbienc
 
+7. März
+1975
+15. November 1999
+13. Juni
+2005
+14. Juni
+2001
+2. Juni
+2006
+10. Juni
+2003
+19. Juni
+1975
 22. Juni
 1998
 24. März
@@ -965,24 +966,14 @@ Serbienc
 1998
 15. April
 1981
-19. November 1975
-3. Mai
-1979
-9. Februar
-1976
-29. Oktober
-2008
-1. Februar
-1995
-4. Mai
-2005
-23. April
-1990
-17. August
-1999
-15. Dezember 1999
-24. November 2000 N
 
+7. März
+15. November
+13. Juni
+14. Juni
+2. Juni
+10. Juni
+19. Juni
 22. Juni
 24. März
 31. Mai
@@ -1017,19 +1008,16 @@ Serbienc
 22. März
 20. Mai
 15. April
-19. November
-3. Mai
-9. Februar
-29. Oktober
-1. Februar
-4. Mai
-23. April
-17. August
-15. Dezember
-6. Dezember
 
 12
 
+1976
+2000
+2006
+2002
+2007
+2004
+1976
 1999
 1978
 2001
@@ -1064,16 +1052,6 @@ Serbienc
 1979
 1999
 1982
-1976
-1980
-1977
-2009
-1996
-2006
-1991
-2000
-2000
-1984
 
 0.822.723.8
 
@@ -1086,7 +1064,18 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Rumänienb
+Russlandb
+Sambiac
+Samoac
+San Marinob
+São Tomé und Príncipea
+Schwedenc
+Schweiz* c
+Senegal* c
+Serbienc
 Seychellenc
+Sierra Leonec
 Simbabwe
 Singapurc
 Slowakeic
@@ -1094,10 +1083,10 @@ Slowenienc
 Spanienc
 Sri Lankaa
 St. Kitts und Nevisb
-St. Vincent und die
-Grenadinena
+St. Vincent und die Grenadinena
 Südafrikac
 Sudana
+Südsudana
 Swasilandc
 Syrienc
 Tadschikistanb
@@ -1117,12 +1106,28 @@ Usbekistanc
 Venezuelaa
 Vereinigte Arabische Emiratec
 Vereinigtes Königreich* b
-Vietnamc
-Zentralafrikanische Republika
-Zypernc
 
+19. November 1975
+3. Mai
+1979
+9. Februar
+1976
+29. Oktober
+2008
+1. Februar
+1995
+4. Mai
+2005
+23. April
+1990
+17. August
+1999
+15. Dezember 1999
+24. November 2000 N
 7. März
 2000
+10. Juni
+2011
 6. Juni
 2000
 7. November 2005
@@ -1135,31 +1140,14 @@ Zypernc
 2000
 3. Juni
 2005
-
-7. März
-6. Juni
-7. November
-29. September
-29. Mai
-16. Mai
-11. Februar
-3. Juni
-
-2001
-2001
-2006
-1998
-1993
-1978
-2001
-2006
-
 25. Juli
 2006
 30. März
 2000
 7. März
 2003
+29. April
+2012
 23. Oktober
 2002
 18. September 2001
@@ -1194,16 +1182,30 @@ Zypernc
 1998
 7. Juni
 2000
-24. Juni
-2003
-28. Juni
-2000
-2. Oktober
-1997
 
+19. November
+3. Mai
+9. Februar
+29. Oktober
+1. Februar
+4. Mai
+23. April
+17. August
+15. Dezember
+6. Dezember
+7. März
+10. Juni
+6. Juni
+7. November
+29. September
+29. Mai
+16. Mai
+11. Februar
+3. Juni
 25. Juli
 30. März
 7. März
+29. April
 23. Oktober
 18. September
 26. November
@@ -1223,13 +1225,30 @@ Zypernc
 15. Juli
 2. Oktober
 7. Juni
-24. Juni
-28. Juni
-2. Oktober
 
+1976
+1980
+1977
+2009
+1996
+2006
+1991
+2000
+2000
+1984
+2001
+2012
+2001
+2006
+1998
+1993
+1978
+2001
+2006
 2007
 2001
 2004
+2013
 2003
 2002
 1994
@@ -1249,9 +1268,25 @@ Zypernc
 1988
 1999
 2001
-2004
-2001
-1998
+
+13
+
+0.822.723.8
+
+Arbeitnehmerschutz
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Vietnamc
+Zentralafrikanische Republika
+Zypernc
+
+24. Juni
+28. Juni
+2. Oktober
 
 *
 
@@ -1261,6 +1296,20 @@ c
 d
 e
 f
+
+Inkrafttreten
+
+2003
+2000
+1997
+
+24. Juni
+28. Juni
+2. Oktober
+
+2004
+2001
+1998
 
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
@@ -1273,12 +1322,6 @@ Das Mindestalter nach Art. 2 Abs. 1 ist auf 15 Jahre festgesetzt.
 Anwendung mit Abweichungen.
 Anwendung ohne Abweichungen.
 Nicht anwendbar auf die Färöer-Inseln und Grönland.
-
-13
-
-0.822.723.8
-
-Arbeitnehmerschutz
 
 Vorbehalte und Erklärungen
 Schweiz
