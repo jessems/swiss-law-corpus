@@ -4,8 +4,8 @@ sr: "0.814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052"
 title: "Convention-cadre des Nations Unies du 9 mai 1992 sur les changements climatiques (avec annexes)"
 lang: "fr"
-version: "2010-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20100122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20100122-fr-pdf-a.pdf"
+version: "2013-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20130109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20130109-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,32 +20,32 @@ Approuvée par l’Assemblée fédérale le 23 septembre 19931
 Instrument de ratification déposé par la Suisse le 10 décembre 1993
 Entrée en vigueur pour la Suisse le 21 mars 1994
 
-(Etat le 22
+(Etat le 9
 
-janvier 2010)
+janvier 2013)
 
 Les Parties à la présente Convention,
-Conscientes que les changements du climat de la planète et leurs effets néfastes sont
+conscientes que les changements du climat de la planète et leurs effets néfastes sont
 un sujet de préoccupation pour l’humanité tout entière,
-Préoccupées par le fait que l’activité humaine a augmenté sensiblement les concentrations de gaz à effet de serre dans l’atmosphère, que cette augmentation renforce
+préoccupées par le fait que l’activité humaine a augmenté sensiblement les concentrations de gaz à effet de serre dans l’atmosphère, que cette augmentation renforce
 l’effet de serre naturel et qu’il en résultera en moyenne un réchauffement supplémentaire de la surface terrestre et de l’atmosphère, ce dont risquent de souffrir les
 écosystèmes naturels et l’humanité,
-Notant que la majeure partie des gaz à effet de serre émis dans le monde par le passé
+notant que la majeure partie des gaz à effet de serre émis dans le monde par le passé
 et à l’heure actuelle ont leur origine dans les pays développés, que les émissions par
 habitant dans les pays en développement sont encore relativement faibles et que la
 part des émissions totales imputable aux pays en développement ira en augmentant
 pour leur permettre de satisfaire leurs besoins sociaux et leurs besoins de développement,
-Conscientes du rôle et de l’importance des puits et réservoirs de gaz à effet de serre
+conscientes du rôle et de l’importance des puits et réservoirs de gaz à effet de serre
 dans les écosystèmes terrestres et marins,
-Notant que la prévision des changements climatiques recèle un grand nombre
+notant que la prévision des changements climatiques recèle un grand nombre
 d’incertitudes, notamment en ce qui concerne leur déroulement dans le temps, leur
 ampleur et leurs caractéristiques régionales,
-Conscientes que le caractère planétaire des changements climatiques requiert de tous
+conscientes que le caractère planétaire des changements climatiques requiert de tous
 les pays qu’ils coopèrent le plus possible et participent à une action internationale,
 efficace et appropriée, selon leurs responsabilités communes mais différenciées,
 leurs capacités respectives et leur situation sociale et économique,
-Rappelant les dispositions pertinentes de la Déclaration de la Conférence des
-Nations Unies sur l’environnement adoptée à Stockholm le 16 juin 1972,
+rappelant les dispositions pertinentes de la Déclaration de la Conférence des Nations
+Unies sur l’environnement adoptée à Stockholm le 16 juin 1972,
 
 RO 1994 1052
 1
@@ -57,28 +57,30 @@ RO 1994 1051
 
 Protection de l'équilibre écologique
 
-Rappelant que, conformément à la Charte des Nations Unies2 et aux principes du
+rappelant que, conformément à la Charte des Nations Unies2 et aux principes du
 droit international, les Etats ont le droit souverain d’exploiter leurs propres ressources selon leur propre politique d’environnement et de développement, et ont le
 devoir de faire en sorte que les activités exercées dans les limites de leur juridiction
 ou sous leur contrôle ne causent pas de dommage à l’environnement dans d’autres
 Etats ou dans des régions ne relevant d’aucune juridiction nationale,
-Réaffirmant que le principe de la souveraineté des Etats doit présider à la coopération internationale destinée à faire face aux changements climatiques,
+réaffirmant que le principe de la souveraineté des Etats doit présider à la coopération
+internationale destinée à faire face aux changements climatiques,
 Considérant qu’il appartient aux Etats d’adopter une législation efficace en matière
 d’environnement, que les normes, objectifs de gestion et priorités écologiques doivent refléter les conditions d’environnement et de développement dans lesquelles ils
 s’inscrivent et que les normes appliquées par certains pays risquent d’être inappropriées et par trop coûteuses sur les plans économique et social pour d’autres pays, en
 particulier les pays en développement,
-Rappelant les dispositions de la résolution 44/228 de l’Assemblée générale, en date
+rappelant les dispositions de la résolution 44/228 de l’Assemblée générale, en date
 du 22 décembre 1989, relative à la Conférence des Nations Unies sur l’environnement et le développement, et de ses résolutions 43/53 du 6 décembre 1988, 44/207
 du 22 décembre 1989, 45/212 du 21 décembre 1990 et 46/169 du 19 décembre 1991
 sur la protection du climat mondial pour les générations présentes et futures,
-Rappelant également les dispositions de la résolution 44/206 de l’Assemblée générale, en date du 22 décembre 1989, sur les effets néfastes éventuels d’une hausse du
+rappelant également les dispositions de la résolution 44/206 de l’Assemblée générale, en date du 22 décembre 1989, sur les effets néfastes éventuels d’une hausse du
 niveau des mers sur les îles et les zones côtières, en particulier les zones côtières de
 faible élévation, ainsi que les dispositions pertinentes de sa résolution 44/172 du
 19 décembre 1989 sur l’application du Plan d’action pour lutter contre la désertification,
-Rappelant en outre la Convention de Vienne de 19853 pour la protection de la couche d’ozone et le Protocole de Montréal de 19874 relatif à des substances qui appauvrissent la couche d’ozone, ajusté et modifié le 29 juin 19905,
-Prenant note de la Déclaration ministérielle de la deuxième Conférence mondiale sur
+rappelant en outre la Convention de Vienne de 19853 pour la protection de la couche
+d’ozone et le Protocole de Montréal de 19874 relatif à des substances qui appauvrissent la couche d’ozone, ajusté et modifié le 29 juin 19905,
+prenant note de la Déclaration ministérielle de la deuxième Conférence mondiale sur
 le climat, adoptée le 7 novembre 1990,
-Conscientes des utiles travaux d’analyse menés par nombre d’Etats sur les changements climatiques et des contributions importantes apportées par l’Organisation
+conscientes des utiles travaux d’analyse menés par nombre d’Etats sur les changements climatiques et des contributions importantes apportées par l’Organisation
 météorologique mondiale, le Programme des Nations Unies pour l’environnement et
 d’autres organes, organisations et organismes des Nations Unies, ainsi que par
 d’autres organismes internationaux et intergouvernementaux, à l’échange des résultats de la recherche scientifique et à la coordination de la recherche,
@@ -99,37 +101,37 @@ Changements climatiques
 
 0.814.01
 
-Conscientes que les mesures permettant de comprendre les changements climatiques
+conscientes que les mesures permettant de comprendre les changements climatiques
 et d’y faire face auront une efficacité pour l’environnement et une efficacité sociale
 et économique maximales si elles se fondent sur les considérations scientifiques,
 techniques et économiques appropriées et si elles sont constamment réévaluées à la
 lumière des nouveaux progrès réalisés dans ces domaines,
-Sachant que diverses mesures prises pour faire face aux changements climatiques
+sachant que diverses mesures prises pour faire face aux changements climatiques
 peuvent trouver en elles-mêmes leur justification économique et peuvent aussi
 contribuer à résoudre d’autres problèmes d’environnement,
-Sachant également que les pays développés doivent agir immédiatement et avec
+sachant également que les pays développés doivent agir immédiatement et avec
 souplesse sur la base de priorités clairement définies, ce qui constituera une première
 étape vers des stratégies d’ensemble aux niveaux mondial, national et éventuellement régional, ces stratégies de riposte devant tenir compte de tous les gaz à effet de
 serre et prendre dûment en considération la part de chacun d’eux dans le renforcement de l’effet de serre,
-Sachant en outre que les pays de faible élévation et autres petits pays insulaires, les
+sachant en outre que les pays de faible élévation et autres petits pays insulaires, les
 pays ayant des zones côtières de faible élévation, des zones arides ou semi-arides ou
 des zones sujettes aux inondations, à la sécheresse et à la désertification ainsi que les
 pays en développement ayant des écosystèmes montagneux fragiles sont particulièrement vulnérables aux effets néfastes des changements climatiques,
-Conscientes des difficultés particulières que connaîtront les pays, notamment les
+conscientes des difficultés particulières que connaîtront les pays, notamment les
 pays en développement, dont l’économie est particulièrement tributaire de la production, de l’utilisation et de l’exportation de combustibles fossiles, du fait des
 mesures prises pour limiter les émissions de gaz à effet de serre,
-Affirmant que les mesures prises pour parer aux changements climatiques doivent
+affirmant que les mesures prises pour parer aux changements climatiques doivent
 être étroitement coordonnées avec le développement social et économique afin
 d’éviter toute incidence néfaste sur ce dernier, compte pleinement tenu des besoins
 prioritaires légitimes des pays en développement, à savoir une croissance économique durable et l’éradication de la pauvreté,
-Conscientes que tous les pays, et plus particulièrement les pays en développement,
+conscientes que tous les pays, et plus particulièrement les pays en développement,
 doivent pouvoir accéder aux ressources nécessaires à un développement social et
 économique durable et que, pour progresser vers cet objectif, les pays en développement devront accroître leur consommation d’énergie en ne perdant pas de vue
 qu’il est possible de parvenir à un meilleur rendement énergétique et de maîtriser les
 émissions de gaz à effet de serre d’une manière générale et notamment en appliquant
 des technologies nouvelles dans des conditions avantageuses du point de vue économique et du point de vue social,
-Résolues à préserver le système climatique pour les générations présentes et futures,
-Sont convenues de ce qui suit:
+résolues à préserver le système climatique pour les générations présentes et futures,
+sont convenues de ce qui suit:
 
 3
 
@@ -279,7 +281,7 @@ Engagements
 
 a)
 
-Etablissent, mettent à jour périodiquement, publient et mettent à la disposition de la Conférence des Parties, conformément à l’art. 12, des inventaires
+établissent, mettent à jour périodiquement, publient et mettent à la disposition de la Conférence des Parties, conformément à l’art. 12, des inventaires
 nationaux des émissions anthropiques par leurs sources et de l’absorption par
 leurs puits de tous les gaz à effet de serre non réglementés par le Protocole
 de Montréal6, en recourant à des méthodes comparables qui seront
@@ -287,7 +289,7 @@ approuvées par la Conférence des Parties;
 
 b)
 
-Etablissent, mettent en œuvre, publient et mettent régulièrement à jour des
+établissent, mettent en œuvre, publient et mettent régulièrement à jour des
 programmes nationaux et, le cas échéant, régionaux contenant des mesures
 visant à atténuer les changements climatiques en tenant compte des émissions anthropiques par leurs sources et de l’absorption par leurs puits de tous
 les gaz à effet de serre non réglementés par le Protocole de Montréal, ainsi
@@ -296,14 +298,14 @@ climatiques;
 
 c)
 
-Encouragent et soutiennent par leur coopération la mise au point, l’application et la diffusion notamment par voie de transfert – de technologies, pratiques et procédés qui permettent de maîtriser, de réduire ou de prévenir les
+encouragent et soutiennent par leur coopération la mise au point, l’application et la diffusion notamment par voie de transfert – de technologies, pratiques et procédés qui permettent de maîtriser, de réduire ou de prévenir les
 émissions anthropiques des gaz à effet de serre non réglementés par le Protocole de Montréal dans tous les secteurs pertinents, y compris ceux de
 l’énergie, des transports, de l’industrie, de l’agriculture, des forêts et de la
 gestion des déchets;
 
 d)
 
-Encouragent la gestion rationnelle et encouragent et soutiennent par leur
+encouragent la gestion rationnelle et encouragent et soutiennent par leur
 coopération la conservation et, le cas échéant, le renforcement des puits et
 réservoirs de tous les gaz à effet de serre non réglementés par le Protocole de
 Montréal, notamment la biomasse, les forêts et les océans de même que les
@@ -318,7 +320,7 @@ la désertification, notamment en Afrique, et par les inondations;
 
 f)
 
-Tiennent compte, dans la mesure du possible, des considérations liées aux
+tiennent compte, dans la mesure du possible, des considérations liées aux
 changements climatiques dans leurs politiques et actions sociales, économiques et environnementales et utilisent des méthodes appropriées, par exemRS 0.814.021
 
 Changements climatiques
@@ -331,7 +333,7 @@ publique et à la qualité de l’environnement – des projets ou mesures qu’
 entreprennent en vue d’atténuer les changements climatiques ou de s’y adapter;
 g)
 
-Encouragent et soutiennent par leur coopération les travaux de recherche
+encouragent et soutiennent par leur coopération les travaux de recherche
 scientifique, technologique, technique, socio-économique et autres,
 l’observation systématique et la constitution d’archives de données sur le
 système climatique permettant de mieux comprendre les causes, les effets,
@@ -341,19 +343,19 @@ de riposte, et de réduire et dissiper les incertitudes qui subsistent à cet é
 
 h)
 
-Encouragent et soutiennent par leur coopération l’échange de données scientifiques, technologiques, techniques, socio-économiques et juridiques sur le
+encouragent et soutiennent par leur coopération l’échange de données scientifiques, technologiques, techniques, socio-économiques et juridiques sur le
 système climatique et les changements climatiques ainsi que sur les conséquences économiques et sociales des diverses stratégies de riposte, ces données devant être échangées dans leur intégralité, librement et promptement;
 
 i)
 
-Encouragent et soutiennent par leur coopération l’éducation, la formation et
+encouragent et soutiennent par leur coopération l’éducation, la formation et
 la sensibilisation du public dans le domaine des changements climatiques et
 encouragent la participation la plus large à ce processus, notamment celle
 des organisations non gouvernementales;
 
 j)
 
-Communiquent à la Conférence des Parties des informations concernant
+communiquent à la Conférence des Parties des informations concernant
 l’application, conformément à l’art.12.
 
 2. Les pays développés Parties et les autres Parties figurant à l’annexe 1 prennent
@@ -362,7 +364,7 @@ a)
 
 7
 
-Chacune de ces Parties adopte des politiques nationales7 et prend en conséquence les mesures voulues pour atténuer les changements climatiques en
+chacune de ces Parties adopte des politiques nationales7 et prend en conséquence les mesures voulues pour atténuer les changements climatiques en
 limitant ses émissions anthropiques de gaz à effet de serre et en protégeant et
 renforçant ses puits et réservoirs de gaz à effet de serre. Ces politiques et
 mesures démontreront que les pays développés prennent l’initiative de modifier les tendances à long terme des émissions anthropiques conformément à
@@ -390,7 +392,7 @@ l’objectif de la Convention, en particulier à celui du présent alinéa;
 
 b)
 
-Afin de favoriser le progrès dans ce sens, chacune de ces Parties soumettra,
+afin de favoriser le progrès dans ce sens, chacune de ces Parties soumettra,
 conformément à l’art. 12, dans les six mois suivant l’entrée en vigueur de la
 Convention à son égard, puis à intervalles périodiques, des informations
 détaillées sur ses politiques et mesures visées à l’al. a), de même que sur les
@@ -404,7 +406,7 @@ ces informations en revue, à sa première session puis à intervalles périodiq
 
 c)
 
-Il conviendra que le calcul, aux fins de l’al. b), des quantités de gaz à effet de
+il conviendra que le calcul, aux fins de l’al. b), des quantités de gaz à effet de
 serre émises par les sources et absorbées par les puits s’effectue sur la base
 des meilleures connaissances scientifiques disponibles, notamment en ce qui
 concerne la capacité effective des puits et la contribution de chacun de ces
@@ -414,7 +416,7 @@ passera en revue à intervalles réguliers par la suite;
 
 d)
 
-La Conférence des Parties, à sa première session, examinera les al. a) et b)
+la Conférence des Parties, à sa première session, examinera les al. a) et b)
 pour voir s’ils sont adéquats. Elle le fera à la lumière des données scientifiques et évaluations les plus sûres concernant les changements climatiques
 et leur impact, ainsi que des données techniques, sociales et économiques
 pertinentes. Sur la base de cet examen, la Conférence des Parties prendra les
@@ -427,14 +429,14 @@ décidera, jusqu’à ce que l’objectif de la Convention ait été atteint;
 e)
 
 Chacune de ces Parties:
-i) Coordonne selon les besoins avec les autres Parties visées les instruments économiques et administratifs appropriés élaborés aux fins de
+i) coordonne selon les besoins avec les autres Parties visées les instruments économiques et administratifs appropriés élaborés aux fins de
 l’objectif de la Convention;
-ii) Recense et examine périodiquement celles de ses politiques et pratiques
+ii) recense et examine périodiquement celles de ses politiques et pratiques
 qui encouragent des activités élevant le niveau des émissions anthropiques de gaz à effet de serre non réglementés par le Protocole de Montréal à un niveau supérieur à celui où il serait autrement;
 
 f)
 
-La Conférence des Parties passera en revue, le 31 décembre 1998 au plus
+la Conférence des Parties passera en revue, le 31 décembre 1998 au plus
 tard, les informations disponibles afin de statuer sur les modifications qu’il y
 aurait lieu d’apporter aux listes figurant aux annexes I et II, avec l’accord de
 la Partie intéressée;
@@ -445,10 +447,10 @@ g)
 
 0.814.01
 
-Toute Partie ne figurant pas à l’annexe I pourra, dans son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à tout moment par
-la suite, notifier au Dépositaire son intention d’être liée par les dispositions
-des al. a) et b). Le Dépositaire informera les autres signataires et Parties de
-toute notification en ce sens.
+toute Partie ne figurant pas à l’annexe I pourra, dans son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à tout moment par la
+suite, notifier au Dépositaire son intention d’être liée par les dispositions des
+al. a) et b). Le Dépositaire informera les autres signataires et Parties de toute
+notification en ce sens.
 
 3. Les pays développés Parties et les autres Parties développées figurant à l’annexe
 II fournissent des ressources financières nouvelles et additionnelles pour couvrir la
@@ -491,42 +493,42 @@ répondre aux besoins et préoccupations spécifiques des pays en développement
 de riposte, notamment dans les pays suivants:
 a)
 
-Les petits pays insulaires;
+les petits pays insulaires;
 
 b)
 
-Les pays ayant des zones côtières de faible élévation;
+les pays ayant des zones côtières de faible élévation;
 
 c)
 
-Les pays ayant des zones arides et semi-arides, des zones de forêts et des
+les pays ayant des zones arides et semi-arides, des zones de forêts et des
 zones sujettes au dépérissement des forêts;
 
 d)
 
-Les pays ayant des zones sujettes à des catastrophes naturelles;
+les pays ayant des zones sujettes à des catastrophes naturelles;
 
 e)
 
-Les pays ayant des zones sujettes à la sécheresse et à la désertification;
+les pays ayant des zones sujettes à la sécheresse et à la désertification;
 
 f)
 
-Les pays ayant des zones de forte pollution de l’atmosphère urbaine;
+les pays ayant des zones de forte pollution de l’atmosphère urbaine;
 
 g)
 
-Les pays ayant des écosystèmes fragiles, notamment des écosystèmes montagneux;
+les pays ayant des écosystèmes fragiles, notamment des écosystèmes montagneux;
 
 h)
 
-Les pays dont l’économie est fortement tributaire soit des revenus de la production, de la transformation et de l’exportation de combustibles fossiles et
+les pays dont l’économie est fortement tributaire soit des revenus de la production, de la transformation et de l’exportation de combustibles fossiles et
 de produits apparentés à forte intensité énergétique, soit de la consommation
 desdits combustibles et produits;
 
 i)
 
-Les pays sans littoral et les pays de transit.
+les pays sans littoral et les pays de transit.
 
 La Conférence des Parties peut en outre prendre les mesures voulues, selon qu’il
 conviendra, touchant le présent paragraphe.
@@ -549,7 +551,7 @@ a)
 
 10
 
-Soutiennent et, selon le cas, développent davantage les organisations ou les
+soutiennent et, selon le cas, développent davantage les organisations ou les
 programmes et réseaux internationaux et intergouvernementaux dont le but
 est de définir, réaliser, évaluer et financer des travaux de recherche, de collecte de données et d’observation systématique, en tenant compte de la
 nécessité de limiter le plus possible les doubles emplois;
@@ -560,15 +562,14 @@ Changements climatiques
 
 b)
 
-Soutiennent les efforts menés aux niveaux international et intergouvernemental pour renforcer l’observation systématique et les capacités et moyens
-nationaux de recherche scientifique et technique, notamment dans les pays
-en développement, et pour encourager l’accès aux données provenant de
-zones ne relevant pas de la juridiction nationale et à leur analyse, ainsi que
-pour en promouvoir l’échange;
+soutiennent les efforts menés aux niveaux international et intergouvernemental pour renforcer l’observation systématique et les capacités et moyens nationaux de recherche scientifique et technique, notamment dans les pays en
+développement, et pour encourager l’accès aux données provenant de zones
+ne relevant pas de la juridiction nationale et à leur analyse, ainsi que pour en
+promouvoir l’échange;
 
 c)
 
-Prennent en considération les préoccupations et les besoins particuliers des
+prennent en considération les préoccupations et les besoins particuliers des
 pays en développement et coopèrent pour améliorer leurs moyens et capacités endogènes de participation aux efforts visés aux al. a) et b).
 
 Art. 6
@@ -579,22 +580,23 @@ Lorsqu’elles s’acquittent de leurs engagements en vertu de l’art. 4, par. 
 Parties:
 a)
 
-S’emploient à encourager et à faciliter aux niveaux national et, le cas
+s’emploient à encourager et à faciliter aux niveaux national et, le cas
 échéant, sous-régional et régional, conformément à leurs lois et règlements
 et selon leurs capacités respectives:
-i) L’élaboration et l’application de programmes d’éducation et de sensibilisation du public sur les changements climatiques et leurs effets;
-ii) L’accès public aux informations concernant les changements climatiques et leurs effets;
-iii) La participation publique à l’examen des changements climatiques et de
-leurs effets et à la mise au point de mesures appropriées pour y faire face; et
-iv) La formation de personnel scientifique, technique et de gestion;
+i) l’élaboration et l’application de programmes d’éducation et de sensibilisation du public sur les changements climatiques et leurs effets,
+ii) l’accès public aux informations concernant les changements climatiques
+et leurs effets,
+iii) la participation publique à l’examen des changements climatiques et de
+leurs effets et à la mise au point de mesures appropriées pour y faire face, et
+iv) la formation de personnel scientifique, technique et de gestion;
 
 b)
 
-Soutiennent par leur coopération et encouragent au niveau international, en
+soutiennent par leur coopération et encouragent au niveau international, en
 recourant s’il y a lieu aux organismes existants:
-i) La mise au point et l’échange de matériel éducatif et de matériel destiné
-à sensibiliser le public aux changements climatiques et à leurs effets; et
-ii) La mise au point et l’exécution de programmes d’éducation et de formation, y compris par le renforcement des organismes nationaux et par
+i) la mise au point et l’échange de matériel éducatif et de matériel destiné
+à sensibiliser le public aux changements climatiques et à leurs effets, et
+ii) la mise au point et l’exécution de programmes d’éducation et de formation, y compris par le renforcement des organismes nationaux et par
 l’échange ou le détachement de personnel chargé de former des experts
 en la matière, notamment pour les pays en développement.
 
@@ -615,14 +617,14 @@ Protection de l'équilibre écologique
 
 a)
 
-Elle examine périodiquement les obligations des Parties et les arrangements
+elle examine périodiquement les obligations des Parties et les arrangements
 institutionnels découlant de la Convention, en fonction de l’objectif de la
 Convention, de l’expérience acquise lors de son application et de l’évolution
 des connaissances scientifiques et techniques;
 
 b)
 
-Elle encourage et facilite l’échange d’informations sur les mesures adoptées
+elle encourage et facilite l’échange d’informations sur les mesures adoptées
 par les Parties pour faire face aux changements climatiques et à leurs effets,
 en tenant compte de la diversité de situations, de responsabilités et de
 moyens des Parties ainsi que de leurs engagements respectifs au titre de la
@@ -630,7 +632,7 @@ Convention;
 
 c)
 
-Elle facilite, à la demande de deux Parties ou davantage, la coordination des
+elle facilite, à la demande de deux Parties ou davantage, la coordination des
 mesures adoptées par elles pour faire face aux changements climatiques et à
 leurs effets, en tenant compte de la diversité de situations, de responsabilités
 et de moyens des Parties ainsi que de leurs engagements respectifs au titre de
@@ -638,7 +640,7 @@ la Convention;
 
 d)
 
-Elle encourage et dirige, conformément à l’objectif et aux dispositions de la
+elle encourage et dirige, conformément à l’objectif et aux dispositions de la
 Convention, l’élaboration et le perfectionnement périodique de méthodes
 comparables, dont conviendra la Conférence des Parties, visant notamment à
 inventorier les émissions de gaz à effet de serre par les sources et leur
@@ -647,45 +649,45 @@ pour limiter ces émissions et renforcer l’absorption de ces gaz;
 
 e)
 
-Elle évalue, sur la base de toutes les informations qui lui sont communiquées
+elle évalue, sur la base de toutes les informations qui lui sont communiquées
 conformément aux dispositions de la Convention, l’application de la Convention par les Parties, les effets d’ensemble des mesures prises en
 application de la Convention, notamment les effets environnementaux, économiques et sociaux et leurs incidences cumulées, et les progrès réalisés vers
 l’objectif de la Convention;
 
 f)
 
-Elle examine et adopte des rapports périodiques sur l’application de la
+elle examine et adopte des rapports périodiques sur l’application de la
 Convention et en assure la publication;
 
 g)
 
-Elle fait des recommandations sur toutes questions nécessaires à
-l’application de la Convention;
+elle fait des recommandations sur toutes questions nécessaires à l’application
+de la Convention;
 
 h)
 
-Elle s’efforce de mobiliser des ressources financières conformément à
+elle s’efforce de mobiliser des ressources financières conformément à
 l’art. 4, par. 3, 4 et 5, et à l’art. 11;
 
 i)
 
-Elle crée les organes subsidiaires jugés nécessaires à l’application de la
+elle crée les organes subsidiaires jugés nécessaires à l’application de la
 Convention;
 
 j)
 
-Elle examine les rapports de ces organes, à qui elle donne des directives;
+elle examine les rapports de ces organes, à qui elle donne des directives;
 
 k)
 
-Elle arrête et adopte, par consensus, des règlements intérieurs et des règles
-de gestion financière pour elle-même et pour tous organes subsidiaires;
+elle arrête et adopte, par consensus, des règlements intérieurs et des règles de
+gestion financière pour elle-même et pour tous organes subsidiaires;
 
 l)
 
-Le cas échéant, elle sollicite et utilise les services et le concours des organisations internationales et des organismes intergouvernementaux et non gouvernementaux compétents, ainsi que les informations qu’ils fournissent;
+le cas échéant, elle sollicite et utilise les services et le concours des organisations internationales et des organismes intergouvernementaux et non gouvernementaux compétents, ainsi que les informations qu’ils fournissent;
 
-m) Elle exerce les autres fonctions nécessaires pour atteindre l’objectif de la
+m) elle exerce les autres fonctions nécessaires pour atteindre l’objectif de la
 Convention, ainsi que toutes les autres fonctions qui lui sont conférées par la
 Convention.
 12
@@ -723,31 +725,30 @@ Secrétariat
 2. Les fonctions du secrétariat sont les suivantes:
 a)
 
-Organiser les sessions de la Conférence des Parties et des organes subsidiaires de la Conférence créés en vertu de la Convention et leur fournir les services voulus;
+organiser les sessions de la Conférence des Parties et des organes subsidiaires de la Conférence créés en vertu de la Convention et leur fournir les services voulus;
 
 b)
 
-Compiler et diffuser les rapports qu’il reçoit;
+compiler et diffuser les rapports qu’il reçoit;
 
 c)
 
-Sur demande, aider les Parties, et en particulier, parmi elles, les pays en
+sur demande, aider les Parties, et en particulier, parmi elles, les pays en
 développement, à compiler et diffuser les informations requises par la
 Convention;
 
 d)
 
-Etablir des rapports sur ses activités et les soumettre à la Conférence des
-Parties;
+établir des rapports sur ses activités et les soumettre à la Conférence des Parties;
 
 e)
 
-Assurer la coordination nécessaire avec les secrétariats des autres organes
+assurer la coordination nécessaire avec les secrétariats des autres organes
 internationaux compétents;
 
 f)
 
-Prendre, sous la supervision de la Conférence des Parties, les dispositions
+prendre, sous la supervision de la Conférence des Parties, les dispositions
 administratives et contractuelles que peut requérir l’accomplissement efficace de ses fonctions; et
 13
 
@@ -756,7 +757,7 @@ g)
 
 Protection de l'équilibre écologique
 
-Exercer les autres fonctions de secrétariat qui lui sont dévolues par la
+exercer les autres fonctions de secrétariat qui lui sont dévolues par la
 Convention ou par l’un quelconque de ses protocoles, et toutes autres fonctions que la Conférence des Parties peut lui assigner.
 
 3. A sa première session, la Conférence des Parties désignera un secrétariat permanent et prendra les dispositions voulues pour son fonctionnement.
@@ -773,28 +774,25 @@ compte de tous les aspects de ses travaux à la Conférence des Parties.
 les travaux des organes internationaux compétents, a pour fonctions:
 a)
 
-De faire le point des connaissances scientifiques sur les changements climatiques et leurs effets;
+de faire le point des connaissances scientifiques sur les changements climatiques et leurs effets;
 
 b)
 
-De faire le point, sur le plan scientifique, des effets des mesures prises en
-application de la Convention;
+de faire le point, sur le plan scientifique, des effets des mesures prises en application de la Convention;
 
 c)
 
-De recenser les technologies et savoir-faire de pointe, novateurs et performants et d’indiquer les moyens d’en encourager le développement et d’en
+de recenser les technologies et savoir-faire de pointe, novateurs et performants et d’indiquer les moyens d’en encourager le développement et d’en
 assurer le transfert;
 
 d)
 
-De fournir des avis sur les programmes scientifiques, sur la coopération
-internationale et la recherche-développement en matière de changements
-climatiques et sur les moyens d’aider les pays en développement à se doter
-d’une capacité propre;
+de fournir des avis sur les programmes scientifiques, sur la coopération internationale et la recherche-développement en matière de changements climatiques et sur les moyens d’aider les pays en développement à se doter d’une
+capacité propre;
 
 e)
 
-De répondre aux questions scientifiques, technologiques et méthodologiques
+de répondre aux questions scientifiques, technologiques et méthodologiques
 que la Conférence des Parties et ses organes subsidiaires pourront lui poser.
 
 3. Les fonctions et le mandat de l’organe pourront être précisés plus avant par la
@@ -816,20 +814,19 @@ Changements climatiques
 2. L’organe, agissant sous l’autorité de la Conférence des Parties, a pour fonctions:
 a)
 
-D’examiner les informations communiquées conformément à l’art. 12,
-par. 1, pour évaluer l’effet global conjugué des mesures prises par les Parties
-à la lumière des évaluations scientifiques les plus récentes des changements
-climatiques;
+d’examiner les informations communiquées conformément à l’art. 12, par. 1,
+pour évaluer l’effet global conjugué des mesures prises par les Parties à la
+lumière des évaluations scientifiques les plus récentes des changements climatiques;
 
 b)
 
-D’examiner les informations communiquées conformément à l’art. 12,
-par. 2, pour aider la Conférence des Parties à effectuer les examens prévus à
-l’art. 4, par. 2 d);
+d’examiner les informations communiquées conformément à l’art. 12, par. 2,
+pour aider la Conférence des Parties à effectuer les examens prévus à l’art. 4,
+par. 2 d);
 
 c)
 
-D’aider la Conférence des Parties, selon les besoins, à préparer et exécuter
+d’aider la Conférence des Parties, selon les besoins, à préparer et exécuter
 ses décisions.
 
 Art. 11
@@ -846,24 +843,24 @@ entités internationales existantes.
 3. La Conférence des Parties et l’entité – ou les entités – chargées d’assurer le fonctionnement du mécanisme financier conviennent des arrangements voulus pour donner effet aux paragraphes qui précèdent, parmi lesquels devront figurer:
 a)
 
-Des modalités destinées à assurer que les projets financés dans le domaine
+des modalités destinées à assurer que les projets financés dans le domaine
 des changements climatiques sont conformes aux politiques, priorités de
 programme et critères d’éligibilité définis par la Conférence des Parties;
 
 b)
 
-Les modalités selon lesquelles telle ou telle décision de financement pourra
+les modalités selon lesquelles telle ou telle décision de financement pourra
 être revue à la lumière de ces politiques, priorités de programme et critères;
 
 c)
 
-La présentation régulière par l’entité – ou les entités – à la Conférence des
+la présentation régulière par l’entité – ou les entités – à la Conférence des
 Parties, de rapports sur ses opérations de financement, conformément au
 principe de sa responsabilité posé au par. 1;
 
 d)
 
-La détermination sous une forme prévisible et identifiable du montant des
+la détermination sous une forme prévisible et identifiable du montant des
 moyens financiers nécessaires et disponibles pour appliquer la présente
 Convention et la façon dont ce montant sera périodiquement revu.
 
@@ -886,19 +883,19 @@ Communication d’informations concernant l’application
 des Parties, par l’intermédiaire du secrétariat, les éléments d’information ci-après:
 a)
 
-Un inventaire national des émissions anthropiques par ses sources, et de
+un inventaire national des émissions anthropiques par ses sources, et de
 l’absorption par ses puits, de tous les gaz à effet de serre non réglementés
 par le Protocole de Montréal8, dans la mesure où ses moyens le lui permettent, en utilisant des méthodes comparables sur lesquelles la Conférence des
 Parties s’entendra et dont elle encouragera l’utilisation;
 
 b)
 
-Une description générale des mesures qu’elle prend ou envisage de prendre
+une description générale des mesures qu’elle prend ou envisage de prendre
 pour appliquer la Convention;
 
 c)
 
-Toute autre information que la Partie juge utile pour atteindre l’objectif de la
+toute autre information que la Partie juge utile pour atteindre l’objectif de la
 Convention et propre à figurer dans sa communication, y compris, dans la
 mesure du possible, des données utiles à la détermination des tendances des
 émissions dans le monde.
@@ -907,12 +904,12 @@ mesure du possible, des données utiles à la détermination des tendances des
 l’annexe I fait figurer dans sa communication les éléments d’information ci-après:
 a)
 
-La description détaillée des politiques et mesures qu’ils ont adoptées pour se
+la description détaillée des politiques et mesures qu’ils ont adoptées pour se
 conformer à l’engagement souscrit à l’art. 4, par. 2 a) et 2 b);
 
 b)
 
-L’estimation précise des effets que les politiques et mesures visées à l’al. a)
+l’estimation précise des effets que les politiques et mesures visées à l’al. a)
 ci-dessus auront sur les émissions anthropiques de gaz à effet de serre par
 leurs sources et l’absorption par leurs puits pendant la période visée à
 l’art. 4, par. 2 a).
@@ -990,11 +987,11 @@ elle reconnaît comme obligatoire de plein droit et sans convention spéciale, �
 de toute Partie acceptant la même obligation:
 a)
 
-La soumission du différend à la Cour internationale de Justice;
+la soumission du différend à la Cour internationale de Justice;
 
 b)
 
-L’arbitrage conformément à la procédure qu’adoptera dès que possible la
+l’arbitrage conformément à la procédure qu’adoptera dès que possible la
 Conférence des Parties dans une annexe consacrée à l’arbitrage.
 
 Une Partie qui est une organisation régionale d’intégration économique peut faire, en
@@ -1220,6 +1217,7 @@ Bélarus*
 Belgique
 Bulgarie*
 Canada
+Chypre
 Communauté économique européenne
 Croatie*
 Danemark
@@ -1263,8 +1261,8 @@ Pays en transition vers une économie de marché
 
 10
 
-Mise à jour selon l’Amendement du 11 déc. 1997, en vigueur pour la Suisse depuis le
-13 août 1998 (RO 2005 1581).
+Mise à jour selon les Amendements du 11 déc. 1997 (RO 2005 1581) et du 11 déc. 2011,
+en vigueur pour la Suisse depuis le 9 janv. 2013 (RO 2013 2037).
 
 23
 
@@ -1515,7 +1513,7 @@ Entrée en vigueur
 1999
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 25
 
@@ -2404,7 +2402,7 @@ b
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
-en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Du 28 juin 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une
