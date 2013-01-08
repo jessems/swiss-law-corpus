@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Convention n<sup>o</sup> 144 du 21 juin 1976 concernant les consultations tripartites destinées à promouvoir la mise en uvre des normes internationales du travail"
 lang: "fr"
-version: "2010-07-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20100723/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20100723-fr-pdf-a.pdf"
+version: "2013-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20130109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20130109-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,16 +15,16 @@ Texte original
 
 Convention no 144
 concernant les consultations tripartites destinées
-à promouvoir la mise en œuvre des normes
-internationales du travail
+à promouvoir la mise en œuvre des normes internationales
+du travail
 Conclue à Genève le 21 juin 1976
 Approuvée par l’Assemblée fédérale le 9 mars 20001
 Instrument de ratification déposé par la Suisse le 28 juin 2000
 Entrée en vigueur pour la Suisse le 28 juin 2001
 
-(Etat le 23
+(Etat le 9
 
-juillet 2010)
+janvier 2013)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -203,13 +203,14 @@ foi.
 
 (Suivent les signatures)
 
-Champ d’application le 23 juillet 20106
+Champ d’application le 9 janvier 20136
 Etats parties
 
 Ratification
 Déclaration de
 succession (S)
 
+Afghanistan
 Afrique du Sud
 Albanie
 Algérie
@@ -233,8 +234,8 @@ Brésil
 Bulgarie
 Burkina Faso
 Burundi
-Chili
 
+7 avril
 18 février
 30 juin
 12 juillet
@@ -258,12 +259,12 @@ Chili
 12 juin
 25 juillet
 10 octobre
-29 juillet
 
 6
 
 Entrée en vigueur
 
+2010
 2003
 1999
 1993
@@ -287,8 +288,8 @@ Entrée en vigueur
 1998
 2001
 1997
-1992
 
+7 avril
 18 février
 30 juin
 12 juillet
@@ -312,8 +313,8 @@ Entrée en vigueur
 12 juin
 25 juillet
 10 octobre
-29 juillet
 
+2011
 2004
 2000
 1994
@@ -337,11 +338,10 @@ Entrée en vigueur
 1999
 2002
 1998
-1993
 
-RO 2003 1625, 2005 4447, 2008 33 et 2010 3539.
+RO 2003 1625, 2005 4447, 2008 33, 2010 3539 et 2013 409.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 5
 
@@ -355,6 +355,7 @@ Ratification
 Déclaration de
 succession (S)
 
+Chili
 Chine
 Hong Kong* a
 Macaob
@@ -382,6 +383,7 @@ Porto Ricob
 Samoa américainesb
 Territoires sous tutelle des Iles
 du Pacifiqueb
+Ethiopie
 Fidji
 Finlande
 France
@@ -393,13 +395,12 @@ Polynésie françaiseb
 Réunionb
 Saint-Pierre-et-Miquelonb
 Gabon
+Ghana
 Grèce
 Grenade
 Guatemala
-Guinée
-Guyana
-Hongrie
 
+29 juillet
 2 novembre
 6 juin
 20 décembre
@@ -420,6 +421,7 @@ Hongrie
 22 mars
 15 juin
 
+1992
 1990
 1997
 1999
@@ -440,6 +442,7 @@ Hongrie
 1994
 1988
 
+29 juillet
 2 novembre
 1er juillet
 20 décembre
@@ -460,6 +463,7 @@ Hongrie
 22 mars
 15 juin
 
+1993
 1991
 1997
 1999
@@ -505,6 +509,7 @@ Hongrie
 1989
 
 28 février
+6 juin
 18 mai
 2 octobre
 8 juin
@@ -516,14 +521,13 @@ Hongrie
 8 juin
 8 juin
 6 décembre
+6 juin
 28 août
 25 octobre
 13 juin
-16 octobre
-10 janvier
-4 janvier
 
 1989
+2011
 1998
 1978
 1982
@@ -535,14 +539,13 @@ Hongrie
 1982
 1982
 1988
+2011
 1981
 1994
 1989
-1995
-1983 S
-1994
 
 15 juin
+6 juin
 18 mai
 2 octobre
 8 juin
@@ -554,14 +557,13 @@ Hongrie
 8 juin
 8 juin
 6 décembre
+6 juin
 28 août
 25 octobre
 13 juin
-16 octobre
-10 janvier
-4 janvier
 
 1989
+2012
 1999
 1979
 1983
@@ -573,12 +575,10 @@ Hongrie
 1983
 1983
 1989
+2012
 1982
 1995
 1990
-1996
-1983
-1995
 
 6
 
@@ -593,6 +593,9 @@ Ratification
 Déclaration de
 succession (S)
 
+Guinée
+Guyana
+Hongrie
 Inde
 Indonésie
 Iraq
@@ -607,6 +610,7 @@ Kazakhstan
 Kenya
 Kirghizistan
 Koweït
+Laos
 Lesotho
 Lettonie
 Libéria
@@ -632,11 +636,10 @@ Ouganda
 Pakistan
 Pays-Bas
 Aruba
-Pérou
-Philippines
-Pologne
-Portugal
 
+16 octobre
+10 janvier
+4 janvier
 27 février
 17 octobre
 11 septembre
@@ -651,6 +654,7 @@ Portugal
 6 juin
 12 janvier
 15 août
+29 octobre
 27 janvier
 25 juillet
 25 mars
@@ -676,15 +680,14 @@ Portugal
 25 octobre
 27 juillet
 6 août
-8 novembre
-10 juin
-15 mars
-9 janvier
 
 0.822.724.4
 
 Entrée en vigueur
 
+1995
+1983 S
+1994
 1978
 1990
 1978
@@ -699,6 +702,7 @@ Entrée en vigueur
 1990
 2007
 2000
+2010
 1998
 1994
 2003
@@ -724,11 +728,10 @@ Entrée en vigueur
 1994
 1978
 1986
-2004
-1991
-1993
-1981
 
+16 octobre
+10 janvier
+4 janvier
 27 février
 17 octobre
 11 septembre
@@ -743,6 +746,7 @@ Entrée en vigueur
 6 juin
 12 janvier
 15 août
+29 octobre
 27 janvier
 25 juillet
 25 mars
@@ -768,11 +772,10 @@ Entrée en vigueur
 25 octobre
 27 juillet
 6 août
-8 novembre
-10 juin
-15 mars
-9 janvier
 
+1996
+1983
+1995
 1979
 1991
 1979
@@ -787,6 +790,7 @@ Entrée en vigueur
 1991
 2008
 2001
+2011
 1999
 1995
 2004
@@ -812,10 +816,6 @@ Entrée en vigueur
 1995
 1979
 1986
-2005
-1992
-1994
-1982
 7
 
 0.822.724.4
@@ -828,6 +828,10 @@ Ratification
 Déclaration de
 succession (S)
 
+Pérou
+Philippines
+Pologne
+Portugal
 République centrafricaine
 République dominicaine
 République tchèque
@@ -835,11 +839,13 @@ Roumanie
 Royaume-Uni
 Saint-Kitts-et-Nevis
 Saint-Marin
+Saint-Vincent-et-les-Grenadines
 Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
 Sierra Leone
+Singapour
 Slovaquie
 Sri Lanka
 Suède
@@ -860,6 +866,10 @@ Yémen
 Zambie
 Zimbabwe
 
+8 novembre
+10 juin
+15 mars
+9 janvier
 5 juin
 15 juin
 9 octobre
@@ -867,11 +877,13 @@ Zimbabwe
 15 février
 12 octobre
 23 mai
+9 novembre
 17 juin
 19 novembre
 13 mai
 28 octobre
 21 janvier
+4 octobre
 10 février
 17 mars
 16 mai
@@ -896,8 +908,18 @@ Zimbabwe
 a
 b
 
+8
+
+Réserves et déclarations, voir ci-après.
+Applicable avec modifications.
+Applicable sans modification.
+
 Entrée en vigueur
 
+2004
+1991
+1993
+1981
 2006
 1999
 2000
@@ -905,11 +927,13 @@ Entrée en vigueur
 1977
 2000
 1985
+2010
 1992
 2004
 2005
 2005
 1985
+2010
 1997
 1994
 1977
@@ -930,6 +954,10 @@ Entrée en vigueur
 1978
 1989
 
+8 novembre
+10 juin
+15 mars
+9 janvier
 5 juin
 15 juin
 9 octobre
@@ -937,11 +965,13 @@ Entrée en vigueur
 16 mai
 12 octobre
 23 mai
+9 novembre
 17 juin
 19 novembre
 13 mai
 28 octobre
 21 janvier
+4 octobre
 10 février
 17 mars
 16 mai
@@ -962,16 +992,10 @@ Entrée en vigueur
 4 décembre
 14 décembre
 
-Réserves et déclarations, voir ci-après.
-Applicable avec modifications.
-Applicable sans modification.
-
-Réserves et déclarations
-Australie
-L’Australie déclare que la convention n’est pas applicable aux Iles Norfolk.
-
-8
-
+2005
+1992
+1994
+1982
 2007
 2000
 2001
@@ -979,11 +1003,13 @@ L’Australie déclare que la convention n’est pas applicable aux Iles Norfolk
 1978
 2001
 1986
+2011
 1993
 2005
 2006
 2006
 1986
+2011
 1998
 1995
 1978
@@ -1009,6 +1035,9 @@ internationales du travail
 
 0.822.724.4
 
+Réserves et déclarations
+Australie
+L’Australie déclare que la convention n’est pas applicable aux Iles Norfolk.
 Danemark
 Le Danemark déclare que la convention n’est pas applicable aux Iles Féroé et au
 Groenland.
