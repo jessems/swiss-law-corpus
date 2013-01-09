@@ -4,8 +4,8 @@ sr: "0.822.728.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/168"
 title: "Convenzione n. 182 del 17 giugno 1999 concernente il divieto delle forme più manifeste di sfruttamento del fanciullo sul lavoro e l'azione immediata volta alla loro abolizione"
 lang: "it"
-version: "2010-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20100830/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20100830-it-pdf-a.pdf"
+version: "2013-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20130110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20130110-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 9 marzo 2000 2
 Ratificata con strumenti depositati dalla Svizzera il 28 giugno 2000
 Entrata in vigore per la Svizzera il 28 giugno 2001
 
-(Stato 30 agosto 2010)
+(Stato 10 gennaio 2013)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -259,7 +259,7 @@ RS 0.120
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 30 agosto 20108
+Campo d'applicazione il 10 gennaio 20138
 Stati partecipanti
 
 Ratifica
@@ -457,9 +457,9 @@ Entrata in vigore
 2003
 2001
 
-RU 2003 933, 2005 1781, 2006 4209 e 2010 4235.
+RU 2003 933, 2005 1781, 2006 4209, 2010 4235 e 2013 413
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati
+(www.dfae.admin.ch/trattati
 
 Divieto delle forme più manifeste di sfruttamento del fanciullo
 sul lavoro e l’azione immediata volta alla loro abolizione. Conv. n. 182
@@ -737,6 +737,7 @@ Norvegia
 Nuova Zelanda
 Oman
 Paesi Bassi
+Aruba
 Pakistan
 
 9 luglio
@@ -780,6 +781,7 @@ Pakistan
 14 giugno
 11 giugno
 14 febbraio
+22 giugno
 11 ottobre
 
 8
@@ -827,6 +829,7 @@ Entrata in vigore
 2001
 2001
 2002
+2011
 2001
 
 9 luglio
@@ -870,6 +873,7 @@ Entrata in vigore
 14 giugno
 11 giugno
 14 febbraio
+22 giugno
 11 ottobre
 
 2002
@@ -913,6 +917,7 @@ Entrata in vigore
 2002
 2002
 2003
+2011
 2002
 
 Divieto delle forme più manifeste di sfruttamento del fanciullo
@@ -946,6 +951,7 @@ São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
+Sierra Leone
 Singapore
 Siria
 Slovacchia
@@ -988,6 +994,7 @@ Trinidad e Tobago
 28 settembre
 1° giugno
 10 luglio
+10 giugno
 14 giugno
 22 maggio
 20 dicembre
@@ -1034,6 +1041,7 @@ Entrata in vigore
 1999
 2000
 2003
+2011
 2001
 2003
 1999
@@ -1076,6 +1084,7 @@ Entrata in vigore
 19 novembre
 1° giugno
 10 luglio
+10 giugno
 14 giugno
 22 maggio
 20 dicembre
@@ -1118,6 +1127,7 @@ Entrata in vigore
 2000
 2001
 2004
+2012
 2002
 2004
 2000
@@ -1152,6 +1162,7 @@ successione (S)
 
 Tunisia
 Turchia
+Turkmenistan
 Ucraina
 Uganda
 Ungheria
@@ -1166,6 +1177,7 @@ Zimbabwe
 
 28 febbraio
 2 agosto
+15 novembre
 14 dicembre
 21 giugno
 20 aprile
@@ -1186,6 +1198,7 @@ Entrata in vigore
 
 2000
 2001
+2010
 2000
 2001
 2000
@@ -1200,6 +1213,7 @@ Entrata in vigore
 
 28 febbraio
 2 agosto
+15 novembre
 14 dicembre
 21 giugno
 20 aprile
@@ -1214,6 +1228,7 @@ Entrata in vigore
 
 2001
 2002
+2011
 2001
 2002
 2001
@@ -1257,14 +1272,14 @@ lavoro ha indirizzato al Governo degli Stati Uniti una comunicazione datata
 9 febbraio 2000, del tenore seguente:
 Ho preso nota che lo strumento indica che l’autorizzazione della ratifica è
 subordinata a due considerazioni che espongono l’interpretazione del
-Governo in merito a talune disposizioni della Convenzione. In quanto depo10
+10
 
 Divieto delle forme più manifeste di sfruttamento del fanciullo
 sul lavoro e l’azione immediata volta alla loro abolizione. Conv. n. 182
 
 0.822.728.2
 
-sitario ho l’autorità di accettare la ratifica in queste circostanze, nella misura
+Governo in merito a talune disposizioni della Convenzione. In quanto depositario ho l’autorità di accettare la ratifica in queste circostanze, nella misura
 in cui tali considerazioni chiarificano o precisano il senso della Convenzione
 in merito alla legislazione o alla pratica nazionali o si riferiscono a una questione accessoria che concerne l’applicazione della Convenzione a livello
 nazionale, e non hanno l’obiettivo di apportare una riserva che modifica o
