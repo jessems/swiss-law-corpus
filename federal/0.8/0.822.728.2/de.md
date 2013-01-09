@@ -4,8 +4,8 @@ sr: "0.822.728.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/168"
 title: "Übereinkommen Nr. 182 vom 17. Juni 1999 über das Verbot und unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit"
 lang: "de"
-version: "2010-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20100830/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20100830-de-pdf-a.pdf"
+version: "2013-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20130110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20130110-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. März 20002
 Schweizerische Ratifikationsurkunde hinterlegt am 28. Juni 2000
 In Kraft getreten für die Schweiz am 28. Juni 2001
 
-(Stand am 30. August 2010)
+(Stand am 10. Januar 2013)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -252,7 +252,7 @@ SR 0.120
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 30. August 20108
+Geltungsbereich am 10. Januar 20138
 Vertragsstaaten
 
 Afghanistan
@@ -315,8 +315,8 @@ Inkrafttreten
 16. September 2002
 13. August
 2001
-2001
 5. Februar
+2001
 2. Januar
 2006
 30. März
@@ -368,8 +368,8 @@ Inkrafttreten
 4. Januar
 2001
 15. November 2000
-2005
 28. Februar
+2005
 
 7. April
 2011
@@ -440,9 +440,9 @@ Inkrafttreten
 28. Februar
 2006
 
-AS 2003 933, 2005 1781, 2006 4209 und 2010 4235.
+AS 2003 933, 2005 1781, 2006 4209, 2010 4235 und 2013 413.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 0.822.728.2
 
@@ -520,8 +520,8 @@ Inkrafttreten
 14. Mai
 2003
 6. November 2001
-2001
 11. Oktober
+2001
 6. Juni
 2003
 26. August
@@ -561,8 +561,8 @@ Inkrafttreten
 2000
 23. Oktober
 2001
-2003
 26. Februar
+2003
 30. Mai
 2000
 7. Mai
@@ -698,6 +698,7 @@ Nepal
 Neuseeland
 Nicaragua
 Niederlande
+Aruba
 Niger
 Nigeria
 Norwegen
@@ -734,8 +735,8 @@ Inkrafttreten
 11. September 2001
 2. Juni
 2003
-2000
 4. Oktober
+2000
 29. September 2003
 21. März
 2001
@@ -772,6 +773,8 @@ Inkrafttreten
 6. November 2000
 14. Februar
 2002
+22. Juni
+2011
 23. Oktober
 2000
 2. Oktober
@@ -847,6 +850,8 @@ Inkrafttreten
 6. November 2001
 14. Februar
 2003
+22. Juni
+2011
 23. Oktober
 2001
 2. Oktober
@@ -891,6 +896,7 @@ Schweiz
 Senegal
 Serbien
 Seychellen
+Sierra Leone
 Simbabwe
 Singapur
 Slowakei
@@ -915,11 +921,11 @@ Tschad
 Tschechische Republik
 Tunesien
 Türkei
+Turkmenistan
 Uganda
 Ukraine
 Ungarn
 Uruguay
-Usbekistan
 
 Ratifikation
 Nachfolgeerklärung (N)
@@ -949,6 +955,8 @@ Inkrafttreten
 10. Juli
 2003
 28. September 1999
+10. Juni
+2011
 11. Dezember 2000
 14. Juni
 2001
@@ -990,6 +998,7 @@ Inkrafttreten
 2000
 2. August
 2001
+15. November 2010
 21. Juni
 2001
 14. Dezember 2000
@@ -997,8 +1006,6 @@ Inkrafttreten
 2000
 3. August
 2001
-24. Juni
-2008
 
 23. Mai
 2001
@@ -1023,6 +1030,8 @@ Inkrafttreten
 10. Juli
 2004
 19. November 2000
+10. Juni
+2012
 11. Dezember 2001
 14. Juni
 2002
@@ -1064,6 +1073,7 @@ Inkrafttreten
 2001
 2. August
 2002
+15. November 2011
 21. Juni
 2002
 14. Dezember 2001
@@ -1071,15 +1081,13 @@ Inkrafttreten
 2001
 3. August
 2002
-24. Juni
-2008
-
 9
 
 0.822.728.2
 
 Vertragsstaaten
 
+Usbekistan
 Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
@@ -1100,6 +1108,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+24. Juni
+2008
 28. August
 2006
 8. Juni
@@ -1116,6 +1126,8 @@ Inkrafttreten
 2000
 27. November 2000
 
+24. Juni
+2008
 28. August
 2007
 8. Juni
@@ -1169,11 +1181,14 @@ der schlimmsten Formen der Kinderarbeit. Übereink. Nr. 182
 
 0.822.728.2
 
-Ich nehme zur Kenntnis, dass im Instrument vermerkt ist, die Erlaubnis zur Ratifizierung sei an zwei Betrachtungen gebunden, in denen die Interpretation
-gewisser Bestimmungen des Übereinkommens durch die Regierung dargelegt wird. Als Bevollmächtigter bin ich befugt, die Ratifizierung unter diesen
-Bedingungen zu akzeptieren, da diese Betrachtungen lediglich den Sinn des
-Übereinkommens bezüglich nationaler Gesetzgebung oder Praxis klären
-oder präzisieren, oder Fragen behandeln, die mit der Umsetzung des Übereinkommens auf nationaler Ebene zusammenhängen und nicht zum Ziel haben, Vorbehalte zur Änderung oder Einschränkung der internationalen Verpflichtungen des Landes anzubringen.
+Ich nehme zur Kenntnis, dass im Instrument vermerkt ist, die Erlaubnis zur
+Ratifizierung sei an zwei Betrachtungen gebunden, in denen die Interpretation gewisser Bestimmungen des Übereinkommens durch die Regierung
+dargelegt wird. Als Bevollmächtigter bin ich befugt, die Ratifizierung unter
+diesen Bedingungen zu akzeptieren, da diese Betrachtungen lediglich den
+Sinn des Übereinkommens bezüglich nationaler Gesetzgebung oder Praxis
+klären oder präzisieren, oder Fragen behandeln, die mit der Umsetzung des
+Übereinkommens auf nationaler Ebene zusammenhängen und nicht zum
+Ziel haben, Vorbehalte zur Änderung oder Einschränkung der internationalen Verpflichtungen des Landes anzubringen.
 In der ersten Betrachtung steht, dass sich Artikel 3 d) des Übereinkommens
 nicht auf «die Situation, in der Kinder durch ein Elternteil oder eine Person
 mit elterlicher Gewalt in einem Betrieb zur Arbeit herangezogen werden, der

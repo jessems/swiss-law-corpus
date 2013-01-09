@@ -4,8 +4,8 @@ sr: "0.822.728.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/168"
 title: "Convention n<sup>o</sup> 182 du 17 juin 1999 concernant l'interdiction des pires formes de travail des enfants et l'action immédiate en vue de leur élimination"
 lang: "fr"
-version: "2010-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20100830/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20100830-fr-pdf-a.pdf"
+version: "2013-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20130110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20130110-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 9 mars 20001
 Instrument de ratification déposé par la Suisse le 28 juin 2000
 Entrée en vigueur pour la Suisse le 28 juin 2001
 
-(Etat le 30 août 2010)
+(Etat le 10 janvier 2013)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -111,7 +111,7 @@ RS 0.822.713.9
 RS 0.311.371
 
 Interdiction des pires formes de travail des enfants
-et action immédiate en vue de leur élimination – conv. no 182
+et action immédiate en vue de leur élimination. Conv. no 182
 
 0.822.728.2
 
@@ -203,7 +203,7 @@ Convention à l’expiration de chaque période de dix années dans les conditio
 4
 
 Interdiction des pires formes de travail des enfants
-et action immédiate en vue de leur élimination – conv. no 182
+et action immédiate en vue de leur élimination. Conv. no 182
 
 0.822.728.2
 
@@ -255,7 +255,7 @@ Art. 16
 Les versions française et anglaise du texte de la présente Convention font également
 foi.
 
-Champ d’application le 30 août 20107
+Champ d’application le 10 janvier 20137
 Etats parties
 
 Afghanistan
@@ -437,12 +437,12 @@ Entrée en vigueur
 2001
 2002
 
-RO 2003 933, 2005 1781, 2006 4209 et 2010 4235.
+RO 2003 933, 2005 1781, 2006 4209, 2010 4235 et 2013 413.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 Interdiction des pires formes de travail des enfants
-et action immédiate en vue de leur élimination – conv. no 182
+et action immédiate en vue de leur élimination. Conv. no 182
 
 Etats parties
 
@@ -488,6 +488,7 @@ Hongrie
 Indonésie
 Iran
 Iraq
+Irlande
 
 Ratification
 Déclaration de
@@ -535,6 +536,7 @@ succession (S)
 28 mars
 8 mai
 9 juillet
+20 décembre
 
 0.822.728.2
 
@@ -582,6 +584,7 @@ Entrée en vigueur
 2000
 2002
 2001
+1999
 
 17 juillet
 8 août
@@ -625,6 +628,7 @@ Entrée en vigueur
 28 mars
 8 mai
 9 juillet
+20 décembre
 
 2001
 2003
@@ -668,13 +672,13 @@ Entrée en vigueur
 2001
 2003
 2002
+2000
 7
 
 0.822.728.2
 
 Etats parties
 
-Irlande
 Islande
 Israël
 Italie
@@ -718,6 +722,7 @@ Nouvelle-Zélande
 Oman
 Ouganda
 Ouzbékistan
+Pakistan
 8
 
 Protection des travailleurs
@@ -726,7 +731,6 @@ Ratification
 Déclaration de
 succession (S)
 
-20 décembre
 29 mai
 15 mars
 7 juin
@@ -770,10 +774,10 @@ succession (S)
 11 juin
 21 juin
 24 juin
+11 octobre
 
 Entrée en vigueur
 
-1999
 2000
 2005
 2000
@@ -817,8 +821,8 @@ Entrée en vigueur
 2001
 2001
 2008
+2001
 
-20 décembre
 29 mai
 15 mars
 7 juin
@@ -862,8 +866,8 @@ Entrée en vigueur
 11 juin
 21 juin
 24 juin
+11 octobre
 
-2000
 2001
 2006
 2001
@@ -907,17 +911,18 @@ Entrée en vigueur
 2002
 2002
 2008
+2002
 
 Interdiction des pires formes de travail des enfants
-et action immédiate en vue de leur élimination – conv. no 182
+et action immédiate en vue de leur élimination. Conv. no 182
 
 Etats parties
 
-Pakistan
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
+Aruba
 Pérou
 Philippines
 Pologne
@@ -940,6 +945,7 @@ Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
+Sierra Leone
 Singapour
 Slovaquie
 Slovénie
@@ -955,17 +961,16 @@ Tanzanie
 Tchad
 Thaïlande
 Timor-Leste
-Togo
 
 Ratification
 Déclaration de
 succession (S)
 
-11 octobre
 31 octobre
 2 juin
 7 mars
 14 février
+22 juin
 10 janvier
 28 novembre
 9 août
@@ -988,6 +993,7 @@ succession (S)
 1er juin
 10 juillet
 28 septembre
+10 juin
 14 juin
 20 décembre
 8 mai
@@ -1003,17 +1009,16 @@ succession (S)
 6 novembre
 16 février
 16 juin
-19 septembre
 
 0.822.728.2
 
 Entrée en vigueur
 
-2001
 2000
 2000
 2001
 2002
+2011
 2002
 2000
 2002
@@ -1036,6 +1041,7 @@ Entrée en vigueur
 2000
 2003
 1999
+2011
 2001
 1999
 2001
@@ -1051,13 +1057,12 @@ Entrée en vigueur
 2000
 2001
 2009
-2000
 
-11 octobre
 31 octobre
 2 juin
 7 mars
 14 février
+22 juin
 10 janvier
 28 novembre
 9 août
@@ -1080,6 +1085,7 @@ Entrée en vigueur
 1er juin
 10 juillet
 19 novembre
+10 juin
 14 juin
 20 décembre
 8 mai
@@ -1095,13 +1101,12 @@ Entrée en vigueur
 6 novembre
 16 février
 16 juin
-19 septembre
 
-2002
 2001
 2001
 2002
 2003
+2011
 2003
 2001
 2003
@@ -1124,6 +1129,7 @@ Entrée en vigueur
 2001
 2004
 2000
+2012
 2002
 2000
 2002
@@ -1139,15 +1145,16 @@ Entrée en vigueur
 2001
 2002
 2010
-2001
 9
 
 0.822.728.2
 
 Etats parties
 
+Togo
 Trinité-et-Tobago
 Tunisie
+Turkménistan
 Turquie
 Ukraine
 Uruguay
@@ -1167,8 +1174,10 @@ Ratification
 Déclaration de
 succession (S)
 
+19 septembre
 23 avril
 28 février
+15 novembre
 2 août
 14 décembre
 3 août
@@ -1181,8 +1190,10 @@ succession (S)
 
 Entrée en vigueur
 
+2000
 2003
 2000
+2010
 2001
 2000
 2001
@@ -1193,8 +1204,10 @@ Entrée en vigueur
 2001
 2000
 
+19 septembre
 23 avril
 28 février
+15 novembre
 2 août
 14 décembre
 3 août
@@ -1205,8 +1218,10 @@ Entrée en vigueur
 10 décembre
 11 décembre
 
+2001
 2004
 2001
+2011
 2002
 2001
 2002
@@ -1247,15 +1262,15 @@ Travail a adressé au gouvernement des Etats-Unis une communication en date du
 J’ai pris note que l’instrument indique que l’autorisation de ratification est
 assortie de deux considérations exposant l’interprétation du gouvernement à
 propos de certaines dispositions de la convention. En tant que dépositaire,
-j’ai autorité pour accepter la ratification dans ces circonstances, dans la
-mesure où ces considérations clarifient ou précisent le sens de la convention
 10
 
 Interdiction des pires formes de travail des enfants
-et action immédiate en vue de leur élimination – conv. no 182
+et action immédiate en vue de leur élimination. Conv. no 182
 
 0.822.728.2
 
+j’ai autorité pour accepter la ratification dans ces circonstances, dans la
+mesure où ces considérations clarifient ou précisent le sens de la convention
 au regard de la législation ou la pratique nationales ou traitent d’une question accessoire touchant à l’application de la convention au niveau national,
 et n’ont pas pour objet de constituer des réserves modifiant ou limitant les
 obligations internationales du pays.
