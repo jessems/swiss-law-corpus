@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/171250/fr"
+version: "2013-01-12"
+source: "https://www.lexfind.ch/tolv/171251/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -1020,7 +1020,9 @@ Chapitre IX Zones protégées
 Section 1 Vieille-Ville et secteur sud des anciennes fortifications
 Art. 83 Principe
 1 L’aménagement et le caractère architectural original des quartiers de la Vieille-Ville et du secteur sud des anciennes
-fortifications doivent être préservés.
+fortifications doivent être préservés. Les dispositions de la loi sur l’énergie, du 18 septembre 1986, demeurent
+
+réservées.(53)
 
 Dérogations
 
@@ -1037,6 +1039,8 @@ même que les éléments particulièrement dignes de protection doivent, en règ
 s’harmoniser avec le caractère des quartiers.
 6 Il en est de même des enseignes, attributs de commerce, panneaux, réclames, vitrines mobiles et autres objets soumis à
 la vue du public.
+7 En cas de transformation ou de rénovation, des mesures de rationalisation énergétique doivent être entreprises. Des
+panneaux solaires thermiques ou photovoltaïques peuvent être autorisés.(53)
 
 Art. 84 Dispositions applicables
 Sous réserve des dispositions spéciales de la présente section, les dispositions générales de la loi sont applicables à la zone
@@ -1045,7 +1049,6 @@ Art. 85(36) Préavis
 1 Les demandes d'autorisation, ainsi que les travaux de réfection de façades et de toiture sont soumis, pour préavis, à la
 commission des monuments, de la nature et des sites.
 2 Ce préavis est motivé.
-
 Art. 86 Alignements
 En règle générale, les alignements sur rue sont maintenus.
 Art. 87 Gabarit des constructions
@@ -1062,13 +1065,12 @@ l’exécution de terrassements ou la suppression de murs de clôture.
 Section 2 Ensembles du XIXe siècle et du début du XXe siècle
 Art. 89 Principes et buts
 1 L’unité architecturale et urbanistique des ensembles du XIXe siècle et du début du XXe siècle situés en dehors des
-
 périmètres de protection :
 a) de la Vieille-Ville et du secteur sud des anciennes fortifications;
 b) du vieux Carouge,
-doit être préservée.
-2 Sont considérés comme ensemble les groupes de 2 immeubles ou plus en ordre contigu, d’architecture identique ou
 
+doit être préservée. Les dispositions de la loi sur l’énergie, du 18 septembre 1986, demeurent réservées.(53)
+2 Sont considérés comme ensemble les groupes de 2 immeubles ou plus en ordre contigu, d’architecture identique ou
 analogue, ainsi que les immeubles séparés dont l’emplacement, le gabarit et le style ont été conçus dans le cadre d’une
 composition d’ensemble dans le quartier ou dans la rue.
 Art. 90 Mesures de protection
@@ -1076,9 +1078,14 @@ Art. 90 Mesures de protection
 
 transformation, les structures porteuses, de même que les autres éléments particulièrement dignes de protection doivent,
 en règle générale, être sauvegardés. L’article 12 est en outre applicable.
-2 Le département peut aussi ouvrir la procédure d’adoption d’un plan de site des ensembles considérés comme dignes de
-protection en application de la loi sur la protection des monuments, de la nature et des sites.
-3 Le département établit et publie sans tarder une liste indicative des ensembles visés à l’alinéa 1.
+2 En cas de transformation ou de rénovation, des mesures de rationalisation énergétique doivent être entreprises. Des
+
+dérogations sont accordées lorsque le maintien d’éléments patrimoniaux de valeur l’exige. Des panneaux solaires thermiques
+ou photovoltaïques peuvent être autorisés en toiture.(53)
+3 Le département peut aussi ouvrir la procédure d’adoption d’un plan de site des ensembles considérés comme dignes de
+
+protection en application de la loi sur la protection des monuments, de la nature et des sites.(53)
+4 Le département établit et publie sans tarder une liste indicative des ensembles visés à l’alinéa 1.(53)
 
 Art. 91 Dispositions applicables
 Sous réserve des dispositions spéciales de la présente section, les dispositions générales de la loi sont applicables aux
@@ -1102,7 +1109,6 @@ Art. 93A(14) Normes spéciales
 1 Dans le secteur Rôtisserie-Pélisserie, il ne peut être édifié qu’un ensemble de bâtiments comprenant des habitations, ainsi
 que des locaux à usage administratif et un garage collectif souterrain, dont les modalités d’exploitation sont fixées par le
 Conseil d’Etat.
-
 2 Les constructions doivent s’harmoniser avec celles de la zone protégée de la Vieille-Ville et du secteur sud des anciennes
 
 fortifications selon l’article 83, ainsi qu’avec la salle de spectacle existante de l’Alhambra. Des liaisons entre la basse et la
@@ -1118,7 +1124,7 @@ Section 3 Vieux Carouge
 Art. 94 Principes et buts
 1 L’aménagement et le caractère architectural historique du centre de la ville de Carouge (vieux Carouge) doivent être
 
-préservés.
+préservés. Les dispositions de la loi sur l’énergie, du 18 septembre 1986, demeurent réservées.(53)
 2 L’architecture, notamment le volume, l’échelle, les matériaux et la couleur des constructions doivent s’harmoniser avec le
 
 caractère du vieux Carouge.
@@ -1167,8 +1173,8 @@ Art. 101 Distances aux limites de propriétés
 2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder des
 dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues droites croisées). Les
 conditions sont fixées par voie de règlement.(45)
-
 Art. 102 Vides d’étages
+
 1 Les vides d’étages (hauteur entre planchers et plafonds) ne peuvent être inférieurs à 2,80 m pour le rez-de-chaussée et
 
 2,50 m pour tous les autres étages éclairés au-dessous de la corniche. Dans l’étage éclairé au-dessus de la corniche, la
@@ -1177,7 +1183,6 @@ hauteur peut être réduite à 2,30 m.
 du niveau général du trottoir adjacent. Dans ce cas, le vide d’étage ne peut être inférieur à 2,50 m.
 3 En vue de maintenir les structures existantes, le département peut accorder des dérogations aux dispositions des alinéas
 précédents : demeurent réservées les conditions fixées par voie de règlement.
-
 Art. 103 Aménagements et assainissement des îlots
 1 En vue :
 
@@ -1215,12 +1220,12 @@ distances aux limites de propriétés et les vues droites. Lors de travaux de r�
 et la commission des monuments, de la nature et des sites sont également consultées.
 2 Il en est de même des enseignes, attributs de commerce, panneaux, réclames, vitrines mobiles et autres objets soumis à
 la vue du public.
-
+3 La pose de panneaux solaires thermiques et photovoltaïques peut être autorisée.(53)
 Plan localisé de quartier
 
-3 Le département peut également subordonner l’autorisation de construire à l’adoption préalable d’un plan localisé de
+4 Le département peut également subordonner l’autorisation de construire à l’adoption préalable d’un plan localisé de
 quartier; dans ce cas, la procédure applicable est celle prévue par l’article 2 de la loi sur l’extension des voies de
-communication et l’aménagement des quartiers ou localités, du 9 mars 1929.
+communication et l’aménagement des quartiers ou localités, du 9 mars 1929.(53)
 Art. 107 Dispositions applicables
 
 Dans la mesure où il n’y est pas dérogé par l’article 106, les dispositions applicables à la 4e zone rurale sont applicables aux
@@ -1252,6 +1257,7 @@ Art. 109(9) Accessibilité des constructions et installations(49)
 permettre l’accès et l’utilisation par tous les usagers, y compris ceux qui éprouvent des difficultés à s’orienter, à se mouvoir
 ou à communiquer.(49)
 2 L’alinéa 1 s’applique à la construction et aux transformations importantes des constructions et installations permanentes
+
 ou provisoires suivantes :
 a) constructions et installations accessibles au public;
 b) bâtiments offrant des places de travail;
@@ -1264,7 +1270,6 @@ associations actives depuis plus de 3 ans dans le secteur du handicap ou de la p
 4 En outre, le département peut ordonner l’adaptation de bâtiments ou d’installations existants, plus particulièrement ceux
 
 accessibles au public, lorsque les mesures ordonnées ne sont pas disproportionnées par rapport à leur coût et à leur utilité.
-
 5 Dans les nouveaux immeubles d’habitation bénéficiant de l’aide des pouvoirs publics ou situés en zone de développement,
 le département peut exiger qu’un nombre suffisant de logements soient adaptés ou du moins facilement adaptables à des
 personnes en situation de handicap ou à mobilité réduite.(49)
@@ -1342,9 +1347,7 @@ Art. 121 Entretien des constructions
 1 Une construction, une installation et, d’une manière générale, toute chose doit remplir en tout temps les conditions de
 
 sécurité et de salubrité exigées par la présente loi, son règlement d’application ou les autorisations délivrées en application de
-
 ces dispositions légales et réglementaires.
-
 Précaution contre l’incendie
 
 2 Les exigences imposées pour les constructions et les installations en matière de prévention des incendies sont régies par la
@@ -1413,6 +1416,7 @@ satisfaisant à la voie publique.
 
 Titre V Mesures administratives
 Art. 129 Nature des mesures
+
 Dans les limites des dispositions de l’article 130, le département peut ordonner, à l’égard des constructions, des installations
 ou d’autres choses les mesures suivantes :
 a) la suspension des travaux;
@@ -1422,7 +1426,6 @@ d) l’interdiction d’utiliser ou d’exploiter;
 e) la remise en état, la réparation, la modification, la suppression ou la démolition.
 Art. 130 Cas d’application
 Ces mesures peuvent être ordonnées par le département lorsque l’état d’une construction, d’une installation ou d’une autre
-
 chose n’est pas conforme aux prescriptions de la présente loi, des règlements qu’elle prévoit ou des autorisations délivrées
 en application de ces dispositions légales ou réglementaires.
 Art. 131 Obligation
@@ -1495,6 +1498,7 @@ elle n’est pas conforme aux prescriptions légales, le Conseil d’Etat peut l
 fixe le montant et la durée selon la gravité de l’infraction.
 2 Cette redevance doit être au moins égale au bénéfice annuel résultant de l’infraction et sa durée ne peut être supérieure à
 30 ans. En cas de vente, le nouveau propriétaire est tenu du paiement de cette redevance.
+
 3 En cas de retard dans le paiement, la redevance est productive d’intérêts au taux de 5% l’an dès son exigibilité.
 
 Chapitre II Recouvrement des frais
@@ -1503,8 +1507,8 @@ Art. 140 Frais des travaux d’office
 par le département. Ce bordereau peut être frappé d’un recours, conformément aux dispositions de la présente loi.
 2 Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont solidairement obligées envers l’Etat au paiement
 de ces frais.
-
 3 La créance de l’Etat est productive d’intérêts au taux de 5% l’an dès la notification du bordereau.
+
 Art. 141 Poursuites
 1 Conformément aux dispositions générales de la loi sur la procédure administrative, du 12 septembre 1985, les décisions
 définitives infligeant une amende ou imposant le paiement d’une redevance, ainsi que les bordereaux définitifs relatifs aux
@@ -1588,7 +1592,6 @@ contre la décision du Tribunal administratif de première instance(48), ni de p
 
 Art. 148 Ouvrage d’utilité publique
 Le recours dirigé contre une autorisation définitive concernant un ouvrage déclaré d’utilité publique par le Grand Conseil n’a
-
 pas d’effet suspensif, à moins qu’il ne soit restitué sur requête du recourant.
 
 Section 3 Recours à la chambre administrative de la Cour de justice(48)
@@ -1987,3 +1990,10 @@ n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6
 03.09.2012
 
 03.09.2012
+
+53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 90/3-4) 90/2, (d. : 106/3 >> 106/4) 106/3;
+n.t. : 83/1, 94/1
+
+16.11.2012
+
+12.01.2013
