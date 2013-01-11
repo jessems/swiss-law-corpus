@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/170600/fr"
+version: "2013-01-12"
+source: "https://www.lexfind.ch/tolv/170601/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30961"
 format: "pdf"
 ---
@@ -29,7 +29,8 @@ a) de conserver les monuments de l’histoire, de l’art ou de l’architecture
 b) de préserver l’aspect caractéristique du paysage et des localités, les immeubles et les sites dignes d’intérêt, ainsi que les beautés naturelles; (17)
 c) d’assurer la sauvegarde de la nature, en ménageant l’espace vital nécessaire à la flore et à la faune, et en maintenant les milieux naturels;
 d) de favoriser l’accès du public à un site ou à son point de vue;
-e) d’encourager toutes mesures éducatives et de soutenir les efforts entrepris en faveur de la protection des monuments, de la nature et des sites.
+e) d’encourager toutes mesures éducatives et de soutenir les efforts entrepris en faveur de la protection des monuments, de la nature et des sites;
+f) d’encourager les économies d’énergie et la production d’énergies renouvelables lors de la rénovation d’immeubles au bénéfice d’une mesure de protection patrimoniale. (37)
 Art. 2 Nature des restrictions
 Les restrictions à la propriété foncière résultant de la présente loi sont de droit public.
 Art. 3 Corporations et établissements de droit public
@@ -90,8 +91,8 @@ restriction résultant de l’alinéa 3 devient caduque.(21)
 Section 3 Classement
 Art. 10 Arrêté
 1 Pour assurer la protection d’un monument ou d’une antiquité au sens de l’article 4, le Conseil d’Etat peut procéder à son classement par voie d’arrêté assorti, au besoin, d’un plan
-approprié.
 
+approprié.
 2 Si une demande de classement lui est faite en une requête motivée par la commune du lieu de situation du monument ou par une association au sens de l’article 63, le Conseil d’Etat
 est tenu de statuer. La décision est motivée.(3)
 3 Toutefois, si la demande de classement porte sur un immeuble dont la démolition ou la transformation a fait l’objet d’un préavis favorable de la commission des monuments, de la
@@ -172,8 +173,8 @@ Mention de ce droit est faite au registre foncier.
 Procédure – Avis
 
 2 Le propriétaire qui aliène à titre onéreux ou promet d’aliéner avec octroi d’un droit d’emption un immeuble classé, doit en aviser immédiatement la commune du lieu de situation et le
-Conseil d’Etat, au plus tard dès le dépôt de l’acte au registre foncier. Il leur communique simultanément une copie certifiée conforme de cet acte.
 
+Conseil d’Etat, au plus tard dès le dépôt de l’acte au registre foncier. Il leur communique simultanément une copie certifiée conforme de cet acte.
 Droit d’être entendu
 
 3 Lorsque la commune ou le Conseil d’Etat envisage d’exercer son droit de préemption, le préempteur doit interpeller préalablement le propriétaire et le tiers-acquéreur en leur faisant
@@ -272,7 +273,6 @@ i) tout acte ayant pour effet de modifier l’aspect, le caractère ou l’acces
 Contribution de remplacement
 
 3 Lorsque les circonstances le justifient, l’autorité compétente peut substituer aux conditions prévues une contribution de remplacement conformément à un tarif fixé par voie
-
 réglementaire.
 Art. 37 Economie agricole et forestière
 Le Conseil d’Etat tient compte, dans l’application de la présente loi, des besoins spécifiques de l’économie agricole et forestière.
@@ -462,8 +462,8 @@ Art. 50 Nature des mesures
 Les diverses mesures qui peuvent être ordonnées par l’autorité compétente sont :
 a) l’exécution de travaux;
 b) la suspension de travaux;
-c) un mode particulier d’utilisation ou l’interdiction d’utiliser une installation ou une chose;
 
+c) un mode particulier d’utilisation ou l’interdiction d’utiliser une installation ou une chose;
 d) la remise en état, la réparation, le remplacement et la modification d’une installation ou d’une chose;
 e) la suppression d’une installation ou d’une chose.
 Art. 51 Procédure
@@ -546,8 +546,8 @@ réserve expresse, elles prévalent sur les autres dispositions de la législati
 Art. 66 Dispositions réservées
 Les dispositions des lois et règlements fédéraux et cantonaux, ainsi que les droits des tiers sont réservés; aucune autorisation délivrée en vertu de la présente loi ne leur est opposable.
 Art. 67 Clause abrogatoire
-La loi pour la conservation des monuments et la protection des sites, du 19 juin 1920, est abrogée.
 
+La loi pour la conservation des monuments et la protection des sites, du 19 juin 1920, est abrogée.
 Art. 68(21)
 Art. 69 Entrée en vigueur
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
@@ -672,6 +672,7 @@ Entrée en vigueur
 28.11.2010
 01.01.2011
 11.10.2012
+16.11.2012
 
 27.01.2007
 01.01.2008
@@ -682,6 +683,7 @@ Entrée en vigueur
 01.01.2011
 01.01.2011
 01.01.2013
+12.01.2013
 
 Modifications et commentaires :
 a. ad 62/4b : FAO du 16.07.1976
@@ -733,3 +735,4 @@ a. : 39A
 34. n.t. : 21
 35. n.t. : rectification selon 7C/1, B 2 05 (7/4, 12/4, 62/2, 62/3, 62/5)
 36. n.t. : 21
+37. n. : 1/f
