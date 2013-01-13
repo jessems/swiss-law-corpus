@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 3 dicembre 1999"
 lang: "it"
-version: "2012-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20120308/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20120308-it-pdf-a.pdf"
+version: "2013-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20130114/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20130114-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 6 giugno 20022
 Ratificato con strumenti depositati dalla Svizzera il 28 agosto 2002
 Entrato in vigore per la Svizzera il 26 novembre 2002
 
-(Stato 8 marzo 2012)
+(Stato 14 gennaio 2013)
 
 Art. 1
 
@@ -202,7 +202,7 @@ approvazione.
 Sostanze che impoveriscono lo strato d’ozono.
 Emendamento al Prot. di Montreal del 3 dic. 1999
 
-Campo d'applicazione l'8 marzo 20124
+Campo d'applicazione il 14 gennaio 20134
 Stati partecipanti
 
 Ratifica
@@ -220,6 +220,7 @@ Argentina
 Armenia
 Australia
 Austria
+Azerbaigian
 Bahamas
 Bangladesh
 Barbados
@@ -245,7 +246,6 @@ Cina
 Hong Kong
 Macao
 Cipro
-Colombia
 
 17 giugno
 25 maggio
@@ -257,6 +257,7 @@ Colombia
 18 dicembre
 17 agosto
 23 settembre
+31 agosto
 16 marzo
 24 agosto
 10 dicembre
@@ -282,7 +283,6 @@ Colombia
 19 maggio
 19 maggio
 2 settembre
-15 settembre
 
 4
 
@@ -298,6 +298,7 @@ Entrata in vigore
 2008
 2005
 2004
+2012
 2005
 2010 A
 2002 A
@@ -323,7 +324,6 @@ Entrata in vigore
 2010
 2010
 2004
-2006 A
 
 15 settembre
 23 agosto
@@ -335,6 +335,7 @@ Entrata in vigore
 18 marzo
 15 novembre
 22 dicembre
+29 novembre
 14 giugno
 22 novembre
 10 marzo
@@ -360,7 +361,6 @@ Entrata in vigore
 17 agosto
 17 agosto
 1° dicembre
-14 dicembre
 
 2004
 2006
@@ -372,6 +372,7 @@ Entrata in vigore
 2009
 2005
 2004
+2012
 2005
 2010
 2003
@@ -397,10 +398,9 @@ Entrata in vigore
 2010
 2010
 2004
-2006
 
 RU 2003 3298, 2004 3925, 2005 2345, 2006 847 2975, 2007 5087, 2009 3723, 2010 1465,
-2011 831 e 2012 1569.
+2011 831, 2012 1569 e 2013 405.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -417,11 +417,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
+Costa d’Avorio
 Costa Rica
 Croazia
 Cuba
@@ -458,14 +460,14 @@ India
 Indonesia
 Iraq
 Irlanda
-Islanda
-Isole Cook
 
+15 settembre
 2 dicembre
 19 ottobre
 23 marzo
 13 dicembre
 9 gennaio
+28 giugno
 1° dicembre
 25 aprile
 12 settembre
@@ -502,18 +504,18 @@ Isole Cook
 26 gennaio
 25 giugno
 6 ottobre
-31 marzo
-22 dicembre
 
 6
 
 Entrata in vigore
 
+2006 A
 2002 A
 2001 A
 2005 A
 2001 A
 2004
+2012
 2008
 2002
 2005
@@ -550,14 +552,14 @@ Entrata in vigore
 2006
 2008 A
 2005
-2004
-2003 A
 
+14 dicembre
 2 marzo
 25 febbraio
 21 giugno
 13 marzo
 8 aprile
+26 settembre
 1° marzo
 24 luglio
 11 dicembre
@@ -594,14 +596,14 @@ Entrata in vigore
 26 aprile
 23 settembre
 4 gennaio
-29 giugno
-21 marzo
 
+2006
 2003
 2002
 2005
 2002
 2004
+2012
 2009
 2002
 2005
@@ -638,8 +640,6 @@ Entrata in vigore
 2006
 2008
 2006
-2004
-2004
 
 0.814.021.4
 
@@ -653,6 +653,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Islanda
+Isole Cook
 Isole Marshall
 Israele
 Italia
@@ -674,6 +676,7 @@ Malaysia
 Maldive
 Mali
 Malta
+Marocco
 Maurizio
 Messico
 Micronesia
@@ -685,18 +688,17 @@ Mozambico
 Myanmar
 Namibia
 Nauru
+Nepal
+Nicaragua
 Niger
 Nigeria
 Niue
 Norvegia
 Nuova Zelanda
 Tokelau
-Oman
-Paesi Bassia*
-Pakistan
-Palau
-Panama
 
+31 marzo
+22 dicembre
 19 maggio
 15 aprile
 22 ottobre
@@ -718,6 +720,7 @@ Panama
 3 settembre
 25 marzo
 22 dicembre
+19 settembre
 24 marzo
 12 settembre
 27 novembre
@@ -729,20 +732,19 @@ Panama
 30 gennaio
 1° ottobre
 10 settembre
+18 maggio
+7 novembre
 25 agosto
 24 maggio
 22 dicembre
 29 novembre
 8 giugno
 8 giugno
-19 gennaio
-13 novembre
-2 settembre
-29 maggio
-5 dicembre
 
 Entrata in vigore
 
+2004
+2003 A
 2004 A
 2004
 2004
@@ -764,6 +766,7 @@ Entrata in vigore
 2002 A
 2004
 2003
+2012
 2003
 2007
 2001 A
@@ -775,18 +778,17 @@ Entrata in vigore
 2012 A
 2007
 2004 A
+2012 A
+2012
 2005
 2004
 2003 A
 2001
 2001
 2001
-2005
-2001
-2005
-2001 A
-2001
 
+29 giugno
+21 marzo
 17 agosto
 14 luglio
 20 gennaio
@@ -808,6 +810,7 @@ Entrata in vigore
 2 dicembre
 23 giugno
 21 marzo
+18 dicembre
 22 giugno
 11 dicembre
 25 febbraio
@@ -819,18 +822,17 @@ Entrata in vigore
 29 aprile
 30 dicembre
 9 dicembre
+16 agosto
+5 febbraio
 23 novembre
 22 agosto
 21 marzo
 27 febbraio
 25 febbraio
 25 febbraio
-19 aprile
-25 febbraio
-1° dicembre
-25 febbraio
-5 marzo
 
+2004
+2004
 2004
 2004
 2005
@@ -852,6 +854,7 @@ Entrata in vigore
 2002
 2004
 2004
+2012
 2003
 2007
 2002
@@ -863,15 +866,12 @@ Entrata in vigore
 2012
 2007
 2004
+2012
+2013
 2005
 2004
 2004
 2002
-2002
-2002
-2005
-2002
-2005
 2002
 2002
 7
@@ -887,7 +887,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Oman
+Paesi Bassia*
+Pakistan
+Palau
+Panama
 Paraguay
+Perù
 Polonia
 Portogallo
 Qatar
@@ -908,6 +914,7 @@ Senegal
 Serbia
 Sierra Leone
 Singapore
+Siria
 Slovacchia
 Slovenia
 Somalia
@@ -916,22 +923,21 @@ Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
+Sudan del Sud
 Suriname
 Svezia
 Svizzera
 Swaziland
 Tagikistan
 Tanzania
-Thailandia
-Timor-Leste
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
 
+19 gennaio
+13 novembre
+2 settembre
+29 maggio
+5 dicembre
 18 luglio
+26 settembre
 13 aprile
 8 maggio
 29 gennaio
@@ -952,6 +958,7 @@ Turkmenistan
 22 marzo
 29 agosto
 10 gennaio
+11 maggio
 22 maggio
 23 gennaio
 1° agosto
@@ -960,26 +967,25 @@ Turkmenistan
 1° ottobre
 11 novembre
 18 maggio
+16 ottobre
 29 marzo
 28 marzo
 28 agosto
 16 dicembre
 7 maggio
 6 dicembre
-14 novembre
-16 settembre
-26 novembre
-26 novembre
-29 ottobre
-16 maggio
-24 ottobre
-28 marzo
 
 8
 
 Entrata in vigore
 
+2005
+2001
+2005
+2001 A
+2001
 2006 A
+2012
 2006
 2006
 2009
@@ -1000,6 +1006,7 @@ Entrata in vigore
 2005 A
 2001 A
 2007 A
+2012 A
 2002
 2003
 2001 A
@@ -1008,22 +1015,21 @@ Entrata in vigore
 2003
 2004 A
 2004 A
+2012 A
 2006 A
 2002
 2002
 2005 A
 2009 A
 2002
-2006
-2009 A
-2001
-2003
-2003
-2005 A
-2003
-2008 A
 
+19 aprile
+25 febbraio
+1° dicembre
+25 febbraio
+5 marzo
 16 ottobre
+25 dicembre
 12 luglio
 6 agosto
 29 aprile
@@ -1044,6 +1050,7 @@ Entrata in vigore
 20 giugno
 25 febbraio
 10 aprile
+9 agosto
 20 agosto
 23 aprile
 25 febbraio
@@ -1052,22 +1059,21 @@ Entrata in vigore
 30 dicembre
 9 febbraio
 16 agosto
+14 gennaio
 27 giugno
 26 giugno
 26 novembre
 16 marzo
 5 agosto
 6 marzo
-12 febbraio
-15 dicembre
-25 febbraio
-24 febbraio
-27 gennaio
-14 agosto
-24 gennaio
-26 giugno
 
+2005
+2002
+2005
+2002
+2002
 2006
+2012
 2006
 2006
 2009
@@ -1088,6 +1094,7 @@ Entrata in vigore
 2005
 2002
 2007
+2012
 2002
 2003
 2002
@@ -1096,20 +1103,13 @@ Entrata in vigore
 2003
 2005
 2004
+2013
 2006
 2002
 2002
 2006
 2009
 2003
-2007
-2009
-2002
-2004
-2004
-2005
-2004
-2008
 
 0.814.021.4
 
@@ -1123,6 +1123,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Thailandia
+Timor-Leste
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
 Tuvalu
 Ucraina
 Uganda
@@ -1137,6 +1145,14 @@ Yemen
 Zambia
 Zimbabwe
 
+14 novembre
+16 settembre
+26 novembre
+26 novembre
+29 ottobre
+16 maggio
+24 ottobre
+28 marzo
 4 ottobre
 4 maggio
 27 luglio
@@ -1153,6 +1169,14 @@ Zimbabwe
 
 Entrata in vigore
 
+2006
+2009 A
+2001
+2003
+2003
+2005 A
+2003
+2008 A
 2004
 2007
 2007 A
@@ -1167,6 +1191,14 @@ Entrata in vigore
 2007 A
 2012 A
 
+12 febbraio
+15 dicembre
+25 febbraio
+24 febbraio
+27 gennaio
+14 agosto
+24 gennaio
+26 giugno
 2 gennaio
 2 agosto
 25 ottobre
@@ -1181,6 +1213,14 @@ Entrata in vigore
 9 gennaio
 30 maggio
 
+2007
+2009
+2002
+2004
+2004
+2005
+2004
+2008
 2005
 2007
 2007
