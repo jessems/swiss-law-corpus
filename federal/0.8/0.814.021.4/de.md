@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 3. Dezember 1999"
 lang: "de"
-version: "2012-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20120308/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20120308-de-pdf-a.pdf"
+version: "2013-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20130114/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20130114-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 8. März 2012)
+(Stand am 14. Januar 2013)
 
 Art. 1
 
@@ -190,7 +190,7 @@ Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1999 des Prot.
 
 0.814.021.4
 
-Geltungsbereich am 8. März 20124
+Geltungsbereich am 14. Januar 20134
 Vertragsstaaten
 
 Ratifikation
@@ -209,6 +209,7 @@ Antigua und Barbuda
 Äquatorialguinea
 Argentinien
 Armenien
+Aserbaidschan
 Äthiopien
 Australien
 Bahamas
@@ -231,6 +232,7 @@ Hongkong
 Macau
 Cook-Inseln
 Costa Rica
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
@@ -255,6 +257,8 @@ Dominikanische Republik
 28. August
 2006
 18. Dezember 2008
+31. August
+2012
 25. November 2009
 17. August
 2005
@@ -293,6 +297,8 @@ Dominikanische Republik
 2010
 22. Dezember 2003 B
 1. Dezember 2008
+28. Juni
+2012
 24. September 2003
 28. Oktober
 2002
@@ -316,6 +322,7 @@ Dominikanische Republik
 26. November 2006
 18. März
 2009
+29. November 2012
 23. Februar
 2010
 15. November 2005
@@ -356,6 +363,7 @@ Dominikanische Republik
 2004
 1. März
 2009
+26. September 2012
 23. Dezember 2003
 26. Januar
 2003
@@ -365,9 +373,8 @@ Dominikanische Republik
 
 4
 
-AS 2003 3298, 2004 3925, 2005 2345, 2006 847 2975, 2007 5087, 2009 3723,
-2010 1465, 2011 831 und 2012 1569. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2003 3294, 2004 3925, 2005 2345, 2006 847 2975, 2007 5087, 2009 3723, 2010
+1465, 2011 831, 2012 1569 und 2013 405. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 5
 
@@ -614,6 +621,7 @@ Malaysia
 Malediven
 Mali
 Malta
+Marokko
 Marshallinseln
 Mauritius
 Mazedonien
@@ -627,8 +635,10 @@ Mosambik
 Myanmar
 Namibia
 Nauru
+Nepal
 Neuseeland
 Tokelau
+Nicaragua
 Niederlande* a
 Niger
 Nigeria
@@ -636,10 +646,6 @@ Niue
 Norwegen
 Oman
 Österreich
-Pakistan
-Palau
-Panama
-Paraguay
 
 25. April
 2002
@@ -669,6 +675,7 @@ Paraguay
 25. März
 2004
 22. Dezember 2003
+19. September 2012
 19. Mai
 2004 B
 24. März
@@ -690,10 +697,13 @@ Paraguay
 1. Oktober
 2007
 10. September 2004 B
+18. Mai
+2012 B
 8. Juni
 2001
 8. Juni
 2001
+7. November 2012
 13. November 2001
 25. August
 2005
@@ -704,12 +714,6 @@ Paraguay
 19. Januar
 2005
 23. September 2004
-2. September 2005
-29. Mai
-2001 B
-5. Dezember 2001
-18. Juli
-2006 B
 
 24. Juli
 2002
@@ -742,6 +746,7 @@ Paraguay
 2004
 21. März
 2004
+18. Dezember 2012
 17. August
 2004
 22. Juni
@@ -764,10 +769,14 @@ Paraguay
 2012
 30. Dezember 2007
 9. Dezember 2004
+16. August
+2012
 25. Februar
 2002
 25. Februar
 2002
+5. Februar
+2013
 25. Februar
 2002
 23. November 2005
@@ -780,13 +789,6 @@ Paraguay
 19. April
 2005
 22. Dezember 2004
-1. Dezember 2005
-25. Februar
-2002
-5. März
-2002
-16. Oktober
-2006
 
 7
 
@@ -802,6 +804,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Pakistan
+Palau
+Panama
+Paraguay
+Peru
 Philippinen
 Polen
 Portugal
@@ -831,21 +838,23 @@ St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
+Südsudan
 Suriname
 Swasiland
+Syrien
 Tadschikistan
 Tansania
 Thailand
 Timor-Leste
 Togo
-Tonga
-Trinidad und Tobago
-Tschechische Republik
-Tunesien
-Türkei
-Turkmenistan
-Tuvalu
 
+2. September 2005
+29. Mai
+2001 B
+5. Dezember 2001
+18. Juli
+2006 B
+26. September 2012
 23. Mai
 2006
 13. April
@@ -897,29 +906,28 @@ Tuvalu
 11. November 2004 B
 18. Mai
 2004 B
+16. Oktober
+2012 B
 29. März
 2006 B
 16. Dezember 2005 B
+11. Mai
+2012 B
 7. Mai
 2009 B
 6. Dezember 2002
 14. November 2006
 16. September 2009 B
 26. November 2001
-26. November 2003
-29. Oktober
-2003
-9. Mai
-2001
-16. Mai
-2005 B
-24. Oktober
-2003
-28. März
-2008 B
-4. Oktober
-2004
 
+1. Dezember 2005
+25. Februar
+2002
+5. März
+2002
+16. Oktober
+2006
+25. Dezember 2012
 21. August
 2006
 12. Juli
@@ -975,10 +983,14 @@ Tuvalu
 2005
 16. August
 2004
+14. Januar
+2013
 27. Juni
 2006
 16. März
 2006
+9. August
+2012
 5. August
 2009
 6. März
@@ -988,20 +1000,6 @@ Tuvalu
 15. Dezember 2009
 25. Februar
 2002
-24. Februar
-2004
-27. Januar
-2004
-25. Februar
-2002
-14. August
-2005
-24. Januar
-2004
-26. Juni
-2008
-2. Januar
-2005
 
 8
 
@@ -1017,6 +1015,13 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Tonga
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
+Türkei
+Turkmenistan
+Tuvalu
 Uganda
 Ukraine
 Ungarn
@@ -1031,6 +1036,19 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+26. November 2003
+29. Oktober
+2003
+9. Mai
+2001
+16. Mai
+2005 B
+24. Oktober
+2003
+28. März
+2008 B
+4. Oktober
+2004
 27. Juli
 2007 B
 4. Mai
@@ -1054,6 +1072,20 @@ Zypern
 2008
 2. September 2004
 
+24. Februar
+2004
+27. Januar
+2004
+25. Februar
+2002
+14. August
+2005
+24. Januar
+2004
+26. Juni
+2008
+2. Januar
+2005
 25. Oktober
 2007
 2. August
