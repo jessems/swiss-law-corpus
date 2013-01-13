@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 17 settembre 1997"
 lang: "it"
-version: "2012-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20120308/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20120308-it-pdf-a.pdf"
+version: "2013-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20130114/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20130114-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 6 giugno 20022
 Ratificato con strumenti depositati dalla Svizzera il 28 agosto 2002
 Entrato in vigore per la Svizzera il 26 novembre 2002
 
-(Stato 8 marzo 2012)
+(Stato 14 gennaio 2013)
 
 Art. 1
 
@@ -123,7 +123,7 @@ approvazione.
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione l’8 marzo 20124
+Campo d'applicazione il 14 gennaio 20134
 Stati partecipanti
 
 Ratifica
@@ -318,7 +318,7 @@ Entrata in vigore
 1999
 
 RU 2003 3291, 2004 3923, 2005 2343, 2006 845 3359, 2007 5085, 2009 3721, 2010 1463,
-2011 697 e 2012 1567.
+2011 697, 2012 1567 e 2013 403.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -344,6 +344,7 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
+Costa d’Avorio
 Costa Rica
 Croazia
 Cuba
@@ -376,7 +377,6 @@ Guatemala
 Guinea
 Guinea equatoriale
 Guinea-Bissau
-Guyana
 
 19 maggio
 19 maggio
@@ -388,6 +388,7 @@ Guyana
 23 marzo
 13 dicembre
 19 agosto
+28 giugno
 1° dicembre
 8 settembre
 12 settembre
@@ -420,7 +421,6 @@ Guyana
 28 febbraio
 11 luglio
 12 novembre
-23 luglio
 
 Entrata in vigore
 
@@ -434,6 +434,7 @@ Entrata in vigore
 2005 A
 2001 A
 1998
+2012
 2005
 2000
 2005
@@ -466,7 +467,6 @@ Entrata in vigore
 2012 A
 2007 A
 2002 A
-1999
 
 17 agosto
 17 agosto
@@ -478,6 +478,7 @@ Entrata in vigore
 21 giugno
 13 marzo
 10 novembre
+26 settembre
 1° marzo
 7 dicembre
 11 dicembre
@@ -510,7 +511,6 @@ Entrata in vigore
 28 maggio
 9 ottobre
 10 febbraio
-10 novembre
 
 2010
 2010
@@ -522,6 +522,7 @@ Entrata in vigore
 2005
 2002
 1999
+2012
 2006
 2000
 2005
@@ -554,7 +555,6 @@ Entrata in vigore
 2012
 2007
 2003
-1999
 5
 
 0.814.021.3
@@ -568,6 +568,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Guyana
 Haiti
 Honduras
 India
@@ -600,6 +601,7 @@ Malaysia
 Maldive
 Mali
 Malta
+Marocco
 Mauritania
 Maurizio
 Messico
@@ -609,9 +611,8 @@ Monaco
 Mongolia
 Montenegro
 Mozambico
-Myanmar
-Namibia
 
+23 luglio
 29 marzo
 14 settembre
 3 marzo
@@ -644,6 +645,7 @@ Namibia
 27 settembre
 7 marzo
 22 dicembre
+19 settembre
 22 luglio
 24 marzo
 28 luglio
@@ -653,13 +655,12 @@ Namibia
 28 marzo
 23 ottobre
 11 novembre
-30 gennaio
-1° ottobre
 
 6
 
 Entrata in vigore
 
+1999
 2000 A
 2007 A
 2003 A
@@ -692,6 +693,7 @@ Entrata in vigore
 2001
 2003
 2003
+2012
 2005
 2003
 2006
@@ -701,9 +703,8 @@ Entrata in vigore
 2002
 2006 S
 2010 A
-2012 A
-2007
 
+10 novembre
 27 giugno
 13 dicembre
 1° giugno
@@ -736,6 +737,7 @@ Entrata in vigore
 26 dicembre
 5 giugno
 21 marzo
+18 dicembre
 20 ottobre
 22 giugno
 26 ottobre
@@ -745,9 +747,8 @@ Entrata in vigore
 26 giugno
 3 giugno
 9 febbraio
-29 aprile
-30 dicembre
 
+1999
 2000
 2007
 2003
@@ -780,6 +781,7 @@ Entrata in vigore
 2001
 2003
 2004
+2012
 2005
 2003
 2006
@@ -789,8 +791,6 @@ Entrata in vigore
 2002
 2006
 2011
-2012
-2007
 
 0.814.021.3
 
@@ -804,7 +804,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Myanmar
+Namibia
 Nauru
+Nepal
+Nicaragua
 Niger
 Nigeria
 Niue
@@ -843,12 +847,12 @@ Slovacchia
 Slovenia
 Somalia
 Spagna
-Sri Lanka
-Stati Uniti
-Sudafrica
-Sudan
 
+30 gennaio
+1° ottobre
 10 settembre
+18 maggio
+7 novembre
 8 ottobre
 27 settembre
 22 dicembre
@@ -887,14 +891,14 @@ Sudan
 15 novembre
 1° agosto
 11 maggio
-20 agosto
-1° ottobre
-11 novembre
-18 maggio
 
 Entrata in vigore
 
+2012 A
+2007
 2004 A
+2012 A
+2012
 1999
 2001
 2003 A
@@ -933,12 +937,12 @@ Entrata in vigore
 1999
 2001 A
 1999
-1999 A
-2003
-2004 A
-2004 A
 
+29 aprile
+30 dicembre
 9 dicembre
+16 agosto
+5 febbraio
 6 gennaio
 26 dicembre
 21 marzo
@@ -977,12 +981,12 @@ Entrata in vigore
 13 febbraio
 30 ottobre
 10 novembre
-18 novembre
-30 dicembre
-9 febbraio
-16 agosto
 
+2012
+2007
 2004
+2012
+2013
 2000
 2001
 2004
@@ -1021,10 +1025,6 @@ Entrata in vigore
 2000
 2001
 1999
-1999
-2003
-2005
-2004
 7
 
 0.814.021.3
@@ -1038,6 +1038,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Sri Lanka
+Stati Uniti
+Sudafrica
+Sudan
+Sudan del Sud
 Suriname
 Svezia
 Svizzera
@@ -1066,6 +1071,11 @@ Yemen
 Zambia
 Zimbabwe
 
+20 agosto
+1° ottobre
+11 novembre
+18 maggio
+16 ottobre
 29 marzo
 12 luglio
 28 agosto
@@ -1100,6 +1110,11 @@ Zimbabwe
 
 Entrata in vigore
 
+1999 A
+2003
+2004 A
+2004 A
+2012 A
 2006 A
 1999
 2002
@@ -1128,6 +1143,11 @@ Entrata in vigore
 2007 A
 2012 A
 
+18 novembre
+30 dicembre
+9 febbraio
+16 agosto
+14 gennaio
 27 giugno
 10 novembre
 26 novembre
@@ -1156,6 +1176,11 @@ Entrata in vigore
 9 giugno
 30 maggio
 
+1999
+2003
+2005
+2004
+2013
 2006
 1999
 2002
