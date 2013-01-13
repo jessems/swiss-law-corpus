@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 17. September 1997"
 lang: "de"
-version: "2012-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20120308/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20120308-de-pdf-a.pdf"
+version: "2013-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20130114/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20130114-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 8. März 2012)
+(Stand am 14. Januar 2013)
 
 Art. 1
 
@@ -121,7 +121,7 @@ Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterle
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 8. März 20124
+Geltungsbereich am 14. Januar 20134
 Vertragsstaaten
 
 Ratifikation
@@ -165,8 +165,7 @@ Hongkong
 Macau
 Cook-Inseln
 Costa Rica
-Dänemark
-Deutschland
+Côte d’Ivoire
 
 17. Juni
 2004 B
@@ -217,7 +216,8 @@ Deutschland
 2009 B
 24. November 1999
 11. November 2002
-18. Oktober 2001
+18. Oktober
+2001
 17. Juni
 1998
 19. Mai
@@ -228,79 +228,89 @@ Deutschland
 2010
 22. Dezember 2003 B
 1. Dezember 2005
-24. September 2003
-5. Januar
-1999
+28. Juni
+2012
 
-15. September 2004
+15. September
 18. Oktober
-2000
 23. August
-2006
-4. November 2007
+4. November
 26. April
-2009
-19. September 2011
+19. September
 10. Mai
-2000
 9. Oktober
-2007
 16. Mai
-2001
 18. März
-2009
-27. Dezember 2000
+27. Dezember
 23. Februar
-2010
-10. November 1999
+10. November
 14. Juni
-2005
 11. Juni
-2001
 25. Oktober
-2001
 10. März
-2003
 11. Juni
-2007
-9. November 2004
+9. November
 16. April
-2008
 14. Februar
-2008
-21. November 2004
-10. November 1999
-9. November 2003
-28. September 2004
+21. November
+10. November
+9. November
+28. September
 1. Juni
-2009
 22. Februar
-2000
 9. Februar
-2003
 16. Januar
-2002
-10. November 1999
+10. November
 17. August
-2010
 17. August
-2010
 17. August
-2010
 23. März
-2004
 1. März
+26. September
+
+4
+
+4
+
+2004
+2000
 2006
-23. Dezember 2003
-10. November 1999
+2007
+2009
+2011
+2000
+2007
+2001
+2009
+2000
+2010
+1999
+2005
+2001
+2001
+2003
+2007
+2004
+2008
+2008
+2004
+1999
+2003
+2004
+2009
+2000
+2003
+2002
+1999
+2010
+2010
+2010
+2004
+2006
+2012
 
-4
-
-4
-
-AS 2003 3291, 2004 3923, 2005 2343, 2006 845 3359, 2007 5085, 2009 3721, 2010
-1463, 2011 697 und 2012 1567. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 2003 3288, 2004 3923, 2005 2343, 2006 845 3359, 2007 5085, 2009 3721, 2010
+1463, 2011 697, 2012 1567 und 2013 403. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1997 des Prot.
 
@@ -314,6 +324,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dänemark
+Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
@@ -356,9 +368,13 @@ Kanada
 Kap Verde
 Kasachstan
 
+24. September 2003
+5. Januar
+1999
 7. März
 2006 B
-1. Oktober 2009 B
+1. Oktober
+2009 B
 30. Juli
 1999 B
 16. Februar
@@ -432,74 +448,93 @@ Kasachstan
 28. Juni
 2011 B
 
+23. Dezember
+10. November
 5. Juni
-2006
-30. Dezember 2009
-10. November 1999
+30. Dezember
+10. November
 17. Mai
-2007
 8. März
-2001
 3. Oktober
-2005
 10. Juli
-2003
 15. Februar
-2001
 20. Mai
-2007
-16. September 2001
+16. September
 23. Oktober
-2003
 4. März
-2001
 29. Juli
-2008
 10. Oktober
-2000
-6. November 2005
-10. November 1999
+6. November
+10. November
 27. April
-2006
 21. April
-2002
 28. Mai
-2012
 10. Februar
-2003
-10. November 1999
+10. November
 27. Juni
-2000
 3. August
-2008
-13. Dezember 2007
+13. Dezember
 1. Juni
-2003
 26. April
-2006
-23. September 2008
+23. September
 15. Januar
-2002
 4. Januar
-2006
 8. Mai
-2000
 26. August
-2003
 30. Juli
-2001
-23. Dezember 2003
-28. November 2002
+23. Dezember
+28. November
 22. Juli
-2001
-10. November 1999
+10. November
 1. Mai
-2007
-19. November 2009
-10. November 1999
+19. November
+10. November
 29. Oktober
+26. September
+
+2003
+1999
+2006
+2009
+1999
+2007
 2001
-26. September 2011
+2005
+2003
+2001
+2007
+2001
+2003
+2001
+2008
+2000
+2005
+1999
+2006
+2002
+2012
+2003
+1999
+2000
+2008
+2007
+2003
+2006
+2008
+2002
+2006
+2000
+2003
+2001
+2003
+2002
+2001
+1999
+2007
+2009
+1999
+2001
+2011
 
 5
 
@@ -542,6 +577,7 @@ Malaysia
 Malediven
 Mali
 Malta
+Marokko
 Marshallinseln
 Mauretanien
 Mauritius
@@ -556,6 +592,7 @@ Mosambik
 Myanmar
 Namibia
 Nauru
+Nepal
 
 29. Januar
 2009
@@ -603,6 +640,7 @@ Nauru
 7. März
 2003
 22. Dezember 2003
+19. September 2012
 27. Januar
 2003 B
 22. Juli
@@ -628,6 +666,8 @@ Nauru
 1. Oktober
 2007
 10. September 2004 B
+18. Mai
+2012 B
 
 29. April
 10. Oktober
@@ -656,6 +696,7 @@ Nauru
 26. Dezember
 5. Juni
 21. März
+18. Dezember
 27. April
 20. Oktober
 22. Juni
@@ -670,6 +711,7 @@ Nauru
 29. April
 30. Dezember
 9. Dezember
+16. August
 
 6
 
@@ -700,6 +742,7 @@ Nauru
 2001
 2003
 2004
+2012
 2003
 2005
 2003
@@ -714,6 +757,7 @@ Nauru
 2012
 2007
 2004
+2012
 
 Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1997 des Prot.
 
@@ -729,6 +773,7 @@ Inkrafttreten
 
 Neuseeland
 Tokelau
+Nicaragua
 Niederlande
 Niger
 Nigeria
@@ -769,12 +814,12 @@ St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
-Sudan
 
 3. Juni
 1999
 3. Juni
 1999
+7. November 2012
 21. Februar
 2000
 8. Oktober
@@ -844,11 +889,10 @@ Sudan
 11. Mai
 2009 B
 11. November 2004 B
-18. Mai
-2004 B
 
 10. November
 10. November
+5. Februar
 21. Mai
 6. Januar
 26. Dezember
@@ -889,10 +933,10 @@ Sudan
 22. November
 9. August
 9. Februar
-16. August
 
 1999
 1999
+2013
 2000
 2000
 2001
@@ -933,7 +977,6 @@ Sudan
 1999
 2009
 2005
-2004
 
 7
 
@@ -949,6 +992,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Sudan
+Südsudan
 Suriname
 Swasiland
 Syrien
@@ -979,6 +1024,10 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+18. Mai
+2004 B
+16. Oktober
+2012 B
 29. März
 2006 B
 16. Dezember 2005 B
@@ -996,8 +1045,10 @@ Zypern
 30. Mai
 2001
 5. November 1999
-19. Oktober 1999
-24. Oktober 2003
+19. Oktober
+1999
+24. Oktober
+2003
 28. März
 2008 B
 31. August
@@ -1009,21 +1060,26 @@ Zypern
 1999
 16. Februar
 2000 B
-31. Oktober 2006
+31. Oktober
+2006
 21. Juli
 2011 B
 13. Mai
 2002
 16. Februar
 2005 B
-1. Oktober 2003
-12. Oktober 2001
+1. Oktober
+2003
+12. Oktober
+2001
 3. Dezember 2004
 29. Mai
 2008
 2. Juni
 2003
 
+16. August
+14. Januar
 27. Juni
 16. März
 28. Februar
@@ -1058,6 +1114,8 @@ Zypern
 
 8
 
+2004
+2013
 2006
 2006
 2000
@@ -1091,4 +1149,4 @@ Zypern
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern bezogen werden.
+Staatsverträge, 3003 Bern, bezogen werden.
