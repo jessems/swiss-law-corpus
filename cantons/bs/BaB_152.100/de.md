@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 152.100"
 title: "Geschäftsordnung des Bürgergemeinderates der Stadt Basel"
 lang: "de"
-version: "2012-07-31"
-source: "https://www.lexfind.ch/tolv/21913/de"
+version: "2013-01-15"
+source: "https://www.lexfind.ch/tolv/21914/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5000"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Bürgergemeinderat: Geschäftsordnung
 BaB 152.100
 
 Geschäftsordnung des Bürgergemeinderates der Stadt Basel.
-Vom 9. September 1986 (Stand 31. Juli 2012)
+Vom 9. September 1986 (Stand 15. Januar 2013)
 Der Bürgergemeinderat der Stadt Basel
 erlässt in Ausführung von § 11 der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22. Oktober 1985 1) folgende Geschäftsordnung:
 
@@ -115,6 +115,8 @@ Sitzungsgeld
 Die Mitglieder des Bürgergemeinderates erhalten für jede Sitzung
 im Plenum und für jede Kommissionssitzung ein angemessenes Sitzungsgeld, abgestuft nach ihren jeweiligen Funktionen als Präsident/
 Präsidentin, Protokollführer und Mitglied.
+2
+Der Bürgergemeinderat kann im Sinne einer Spesenpauschale zusätzlich einen angemessenen Grundbetrag festlegen. 2)
 1
 
 § 8.
@@ -137,7 +139,11 @@ zu erteilen, in deren Verlauf der Angriff erfolgt ist, jedoch vor der
 Schlussabstimmung.
 1
 
+2)
+
 2
+
+§ 7 Abs. 2 beigefügt durch BGB vom 11. 12. 2012 (wirksam seit 15. 1. 2013).
 
 Bürgergemeinderat: Geschäftsordnung
 
@@ -172,7 +178,7 @@ Mitgliedern des Bürgergemeinderates zugestellt worden sind, ohne
 Zustimmung des Bürgergemeinderates nicht zurückziehen.
 1
 
-§ 13. 2)
+§ 13. 3)
 
 Budget
 
@@ -180,7 +186,7 @@ Die Produktesummenbudgets für das folgende Jahr müssen spätestens am 1. Novem
 werden spätestens im Dezember vom Bürgergemeinderat behandelt.
 1
 
-§ 14. 3)
+§ 14. 4)
 
 Rechnung
 
@@ -188,7 +194,7 @@ Die Produktesummenrechnungen für das verflossene Jahr müssen
 spätestens am 15. April im Besitz der Aufsichtskommission sein. Diese hat bis spätestens 1. Juni ihren schriftlichen Bericht zu erstatten.
 1
 
-§ 15. 4)
+§ 15. 5)
 
 Verwaltungsbericht
 
@@ -200,12 +206,12 @@ hat bis spätestens am 1. Juni ihren schriftlichen Bericht zu erstatten.
 Übergangsbestimmung, siehe Anhang.
 § 14 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Betr.
 Übergangsbestimmung, siehe Anhang.
-4)
+5)
 § 15 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Betr.
 Übergangsbestimmung, siehe Anhang.
-2)
-
 3)
+
+4)
 
 3
 
@@ -390,7 +396,7 @@ Der Bürgerrat beantwortet Interpellationen mündlich in der Sitzung,
 für welche die Interpellation eingereicht wurde.
 1
 
-§ 28. 5)
+§ 28. 6)
 
 Auftrag
 
@@ -400,7 +406,7 @@ Betrifft der Auftrag einen Gegenstand in der Zuständigkeit des Bürgergemeinder
 Bürgerrat ein entsprechendes Geschäft zuhanden des Bürgergemeinderats vorbereiten.
 1
 
-5)
+6)
 
 6
 
@@ -436,7 +442,7 @@ In der Form einer Kleinen Anfrage kann jedes Mitglied des Bürgergemeinderates d
 Kleine Anfragen sind innerhalb eines Jahres zu beantworten.
 1
 
-§ 30. 6)
+§ 30. 7)
 
 Antragsrecht
 
@@ -457,7 +463,7 @@ Jedes Mitglied ist berechtigt, eine Stellungnahme des Bürgergemeinderates in de
 kann nur mit einer Mehrheit von zwei Dritteln der Anwesenden gefasst werden.
 1
 
-§ 32. 7)
+§ 32. 8)
 
 Initiative
 
@@ -469,9 +475,9 @@ Eine Petition ist dem Bürgergemeinderat schriftlich einzureichen
 und wird seinem Büro zur Berichterstattung überwiesen.
 1
 
-6)
-
 7)
+
+8)
 
 § 30 samt Titel in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9.
 2005). Betr. Übergangsbestimmung, siehe Anhang.
@@ -485,7 +491,7 @@ BaB 152.100
 Basel: Bürgergemeinde
 
 IV. Kommissionen
-§ 34. 8)
+§ 34. 9)
 1
 
 Ständige Kommissionen
@@ -503,7 +509,7 @@ Sachkommissionen.
 Wahlprüfungskommission
 
 Die Wahlprüfungskommission besteht aus fünf Mitgliedern des Bürgergemeinderates. Sie hat die Gültigkeit der Wahlen in den Bürgergemeinderat sowie die Gültigkeit von Abstimmungen zu prüfen und
-dem Bürgergemeinderat darüber zu berichten. 9)
+dem Bürgergemeinderat darüber zu berichten. 10)
 2
 Die Prüfung der Gültigkeit der Wahlen in den Bürgergemeinderat
 wird durch die im Zeitpunkt der Wahlen amtierende Wahlprüfungskommission vorgenommen. Zu diesem Zweck sind ihr alle Wahlakten
@@ -511,11 +517,11 @@ sofort nach Eingang zur Verfügung zu stellen. Ihren Bericht erstattet
 sie an der konstituierenden Sitzung der Legislaturperiode.
 1
 
-§ 36. 10)
+§ 36. 11)
 
 Prüfungskommission
 
-§ 37. 11)
+§ 37. 12)
 
 Finanzkommission
 
@@ -535,15 +541,15 @@ Schlussberichtes durch den Bürgergemeinderat, in jedem Fall mit Ablauf der Legi
 
 § 34 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Betr.
 Übergangsbestimmung, siehe Anhang.
-9)
+10)
 § 35 Abs. 1 geändert durch § 87 der O betreffend die politischen Rechte in
 der Bürgergemeinde der Stadt Basel vom 8. 12. 1992 (wirksam seit 13. 2.
 1993).
-10)
-§ 36 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
 11)
+§ 36 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
+12)
 § 37 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
-8)
+9)
 
 8
 
@@ -562,18 +568,18 @@ hat, vom Bürgergemeinderat für die Dauer der Legislaturperiode
 gewählt.
 2
 In der gleichen Sitzung werden die vom Bürgergemeinderat zu bestimmenden Mitglieder der Einbürgerungskommission für die Dauer
-der Legislaturperiode gewählt. 12)
+der Legislaturperiode gewählt. 13)
 3
-… 13)
+… 14)
 4
-Ersatzwahlen sind sobald als möglich von der gleichen Instanz vorzunehmen, welche die Kommission gewählt hat. 14)
+Ersatzwahlen sind sobald als möglich von der gleichen Instanz vorzunehmen, welche die Kommission gewählt hat. 15)
 1
 
-§ 39a. 15)
+§ 39a. 16)
 
 Fraktionsanspruch
 
-Bei der Bestellung der ständigen Kommissionen haben die Fraktionen des Bürgergemeinderates Anspruch auf eine Vertretung, die ihrer Mitgliederzahl entspricht. 16)
+Bei der Bestellung der ständigen Kommissionen haben die Fraktionen des Bürgergemeinderates Anspruch auf eine Vertretung, die ihrer Mitgliederzahl entspricht. 17)
 2
 Der Anspruch einer Fraktion auf Vertretung in einer Kommission
 kann auch dadurch erfüllt werden, dass eine von der Fraktion vorgeschlagene wählbare Person gewählt wird, die der Fraktion selbst nicht
@@ -595,23 +601,23 @@ diesem Fall nicht anwendbar.
 
 § 39 Abs. 2 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
 Bezüglich der Übergangsbestimmung: Siehe Anhang.
-13)
+14)
 § 39 Abs. 3 aufgehoben durch den BGB vom 2. 11. 2004 (wirksam seit 6. 9.
 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
-14)
+15)
 § 39 Abs. 4 gestrichen durch BGB vom 7. 5. 1991 (wirksam seit 15. 6. 1991);
 dadurch wurde der bisherige Abs. 5 zu Abs. 4.
-15)
-§ 39a eingefügt durch BGB vom 7. 5. 1991 (wirksam seit 15. 6. 1991).
 16)
+§ 39a eingefügt durch BGB vom 7. 5. 1991 (wirksam seit 15. 6. 1991).
+17)
 § 39a Abs. 1 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9.
 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
-12)
+13)
 
 9
 
 BaB 152.100
-§ 39b. 17)
+§ 39b. 18)
 
 Basel: Bürgergemeinde
 
@@ -637,9 +643,9 @@ keine Vorschriften für die Behandlung der Geschäfte enthalten, gelten diejenig
 sinngemäss.
 2
 Die Kanzleigeschäfte der Kommissionen werden mit Ausnahme der
-Sachkommissionen durch die Zentralen Dienste geführt. 18)
+Sachkommissionen durch die Zentralen Dienste geführt. 19)
 3
-… 19)
+… 20)
 1
 
 § 41.
@@ -655,23 +661,23 @@ des Sachverhalts durch das Büro den Bürgergemeinderat orientieren
 und allfällige Anträge stellen.
 1
 
-V. Beiräte 20)
-§ 41a. 21)
+V. Beiräte 21)
+§ 41a. 22)
 
 § 39b eingefügt durch BGB vom 19. 6. 2012 (wirksam seit 31. 7. 2012).
 § 40 Abs. 2 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
 Bezüglich der Übergangsbestimmung: Siehe Anhang.
-19)
+20)
 § 40 Abs. 3 aufgehoben durch den BGB vom 2. 11. 2004 (wirksam seit 6. 9.
 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
-20)
+21)
 Abschn. V und § 41a (eingefügt durch BGB vom 27. 4. 1999, wodurch der
 bisherige Abschn. V zu Abschn. VI – jetzt Abschn. VIII – wurde) aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-21)
+22)
 § 41a (eingefügt durch BGB vom 27. 4. 1999) aufgehoben durch BGB vom 2.
 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
-17)
 18)
+19)
 
 10
 
@@ -679,8 +685,8 @@ Bürgergemeinderat: Geschäftsordnung
 
 BaB 152.100
 
-VI. Verwaltungsrat der Sozialhilfe der Stadt Basel 22)
-§ 41b. 23)
+VI. Verwaltungsrat der Sozialhilfe der Stadt Basel 23)
+§ 41b. 24)
 
 Wahl
 
@@ -689,16 +695,16 @@ Das vom Bürgergemeinderat zu bestimmende Mitglied des Verwaltungsrates wird in 
 § 39a dieser Geschäftsordnung findet keine Anwendung.
 1
 
-VII. Beratungsausschuss der Sozialhilfe der Stadt Basel 24)
-§ 41c. 25)
+VII. Beratungsausschuss der Sozialhilfe der Stadt Basel 25)
+§ 41c. 26)
 
 Wahl
 
-§ 41d. 26)
+§ 41d. 27)
 
 Berichterstattung
 
-VIII. Schlussbestimmungen 27)
+VIII. Schlussbestimmungen 28)
 § 42.
 
 Ausführungsbestimmungen
@@ -714,27 +720,27 @@ Durch diese Geschäftsordnung wird diejenige vom 13. Dezember
 1977 aufgehoben.
 1
 
-§ 43a. 28)
+§ 43a. 29)
 
 Abschn. VI mit § 41b eingefügt durch BGB vom 3. 4. 2001 (wirksam seit 1. 7.
 2001); dadurch wurde der bisherige Abschn. VI zu Abschn. VIII.
 § 41b eingefügt durch BGB vom 3. 4. 2001 (wirksam seit 1. 7. 2001).
-24)
+25)
 Abschn. VII aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9.
 2005).
-25)
-§ 41c aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
 26)
-§ 41d aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
+§ 41c aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
 27)
+§ 41d aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
+28)
 Infolge Einfügung von neuen Abschn. wurde der bisherige Abschn. VI zu
 Abschn. VIII.
-28)
+29)
 § 43a (eingefügt durch BGB vom 8. 11. 1994) aufgehoben durch BGB vom
 27. 4. 1999 (wirksam seit 1. 1. 1999, publiziert am 12. 6. 1999).
-22)
-
 23)
+
+24)
 
 11
 
@@ -743,9 +749,9 @@ BaB 152.100
 Basel: Bürgergemeinde
 
 Diese Geschäftsordnung ist zu publizieren; sie unterliegt dem Referendum.
-Der Bürgergemeinderat bestimmt den Zeitpunkt der Wirksamkeit. 29)
+Der Bürgergemeinderat bestimmt den Zeitpunkt der Wirksamkeit. 30)
 
-29)
+30)
 
 Wirksam seit 12. 11. 1986.
 
