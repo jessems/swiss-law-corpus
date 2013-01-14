@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20130101-it-pdf-a.pdf"
+version: "2013-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20130115/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20130115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 1° gennaio 2013)
+del 25 novembre 1998 (Stato 15 gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43, 47 e 57g capoverso 1 della legge del 21 marzo 19971
@@ -427,8 +427,8 @@ solo un numero superiore di membri permette una composizione equilibrata;
 Introdotta dal n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5949).
 Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012
 (RU 2012 3819).
-Introdotto dal n. II 1 dell’all. all’O sulle lingue del 4 giu. 2010, in vigore dal
-1° lug. 2010 (RU 2010 2653).
+Introdotto dal n. II 1 dell’all. all’O sulle lingue del 4 giu. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2653).
 
 Organizzazione del Governo e dell’Amministrazione. O
 
@@ -1288,8 +1288,8 @@ intenzioni e provvedimenti del Consiglio federale. Provvede alla necessaria pian
 Vedi ora la L del 13 dic. 2002 sul Parlamento (RS 171.10).
 Vedi ora la L del 13 dic. 2002 sul Parlamento (RS 171.10).
 Nuovo testo giusta l’art. 25 n. 2 dell’ Ordinanza GEVER del 30 nov. 2012 sulla gestione
-elettronica degli affari nell’Amministrazione federale, in vigore dal
-1° gen. 2013 (RU 2012 6669).
+elettronica degli affari nell’Amministrazione federale, in vigore dal 1° gen. 2013
+(RU 2012 6669).
 RS 172.010.441
 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
 (RU 2002 2827).
@@ -2020,14 +2020,15 @@ Nuovo testo giusta il n. II cpv. 1 dell’O del 30 giu. 2010 (RU 2010 3175). Sec
 n. II cpv. 3 se l’attribuzione di un’unità amministrativa all’Amministrazione federale
 decentralizzata conformemente all’all. 1 ha ripercussioni sullo statuto della cassa pensioni
 di tale unità, queste hanno effetto soltanto con la modifica delle pertinenti disposizioni
-organizzative nella legge speciale. Aggiornato dal n. I dell’O del 27 ott. 2010 (RU 2010
-5047), dall’art. 15 dell’O del 20 apr. 2011 sull’organizzazione del DFAE (RU 2011
-1631), dal n. II dell’O del 17 ago. 2011 (RU 2011 3787), dal n. 1 dell’all. all’O del 23
-mar. 2011 sull’organizzazione del SISI (RU 2011 4589), dal n. I dell’O del 30 nov. 2011
-(RU 2011 6091), dal n. 1 dell’all. all’O del 9 dic. 2011 sull’informatica
-nell’Amministrazione federale (RU 2011 6093), dal n. I 2 cpv. 1 dell’O del 15 giu. 2012
-(Riorganizzazione dei dipartimenti) (RU 2012 3631 7499) e dal n. 2 dell’all. all’O del 21
-nov. 2012 sull’Istituto federale di metrologia, in vigore dal 1° gen. 2013 (RU 2012 6887).
+organizzative nella legge speciale. Aggiornato dal n. I dell’O del 27 ott. 2010
+(RU 2010 5047), dall’art. 15 dell’O del 20 apr. 2011 sull’organizzazione del DFAE
+(RU 2011 1631), dal n. II dell’O del 17 ago. 2011 (RU 2011 3787), dal n. 1 dell’all. all’O
+del 23 mar. 2011 sull’organizzazione del SISI (RU 2011 4589), dal n. I dell’O del
+30 nov. 2011 (RU 2011 6091), dal n. 1 dell’all. all’O del 9 dic. 2011 sull’informatica
+nell’Amministrazione federale (RU 2011 6093), dal n. 2 dell’all. all’O del 21 nov. 2012
+sull’Istituto federale di metrologia (RU 2012 6887) e dal n. I 2 cpv. 1 dell’O del 15 giu.
+2012 (Riorganizzazione dei dipartimenti), in vigore dal 15 gen. 2013 (RU 2012 3631
+7499, 2013 199).
 
 29
 
@@ -2151,6 +2152,24 @@ Uffizi federal veterinar (UFV)
 
 Unità amministrative dell’Amministrazione federale
 decentralizzata:
+2.1 Unità amministrative senza personalità giuridica autonome
+sul piano organizzativo:
+Nessuna
+2.2 Enti, istituti e fondazioni autonomi sul piano giuridico:
+2.2.1 Schweizerisches Nationalmuseum (SNM)
+Musée national suisse (MNS)
+Museo nazionale svizzero (MNS)
+Museum naziunal svizzer (MNS)
+2.2.2 Pro Helvetia
+Pro Helvetia
+Pro Helvetia
+Pro Helvetia
+2.2.3 Swissmedic, Schweizerisches Heilmittelinstitut
+Swissmedic, Institut suisse des produits thérapeutiques
+Swissmedic, Istituto svizzero per gli agenti terapeutici
+Swissmedic, Institut svizzer per products terapeutics
+2.3 Società anonime con una partecipazione maggioritaria della
+Confederazione:
 Nessuna
 
 III. Eidgenössisches Justiz- und Polizeidepartement (EJPD)
@@ -2164,6 +2183,13 @@ Unità amministrative dell’Amministrazione federale centrale:
 Secrétariat général (SG-DFJP)
 Segreteria generale (SG-DFGP)
 Secretariat general (SG-DFGP)
+
+32
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+172.010.1
+
 1.2 Bundesamt für Justiz (BJ)
 Office fédéral de la justice (OFJ)
 Ufficio federale di giustizia (UFG)
@@ -2176,7 +2202,6 @@ Uffizi federal da polizia (fedpol)
 Office fédéral des migrations (ODM)
 Ufficio federale della migrazione (UFM)
 Uffizi federal da migraziun (UFM)
-
 2.
 
 Unità amministrative dell’Amministrazione federale
@@ -2187,13 +2212,6 @@ sul piano organizzativo:
 2.1.2 Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF)
 Service Surveillance de la correspondance par poste et
 télécommunication (SCPT)
-
-32
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
 Servizio Sorveglianza della corrispondenza postale e del
 traffico delle telecomunicazioni (SCPT)
 Servetsch da surveglianza dal traffic da posta e
@@ -2214,6 +2232,13 @@ Institut Federal da Proprietad Intellectuala (IPI)
 2.2.3 Eidgenössische Revisionsaufsichtsbehörde (RAB)
 Autorité fédérale de surveillance en matière de révision
 (ASR)
+
+33
+
+172.010.1
+
+Consiglio federale e Amministrazione federale
+
 Autorità federale di sorveglianza dei revisori (ASR)
 Autoritad federala da surveglianza en chaussas da revisiun
 (ASR)
@@ -2238,12 +2263,6 @@ Unità amministrative dell’Amministrazione federale centrale:
 1.1 Generalsekretariat (GS-VBS)
 Secrétariat général (SG-DDPS)
 Segreteria generale (SG-DDPS)
-33
-
-172.010.1
-
-Consiglio federale e Amministrazione federale
-
 Secretariat general (SG-DDPS)
 1.2 Nachrichtendienst des Bundes (NDB)
 Service de renseignement de la Confédération (SRC)
@@ -2263,6 +2282,13 @@ Stato maggiore dell’esercito (SM Es)
 Stab da l’armada (StA)
 1.4.2 Führungsstab der Armee (FST A)
 Etat-major de conduite de l’armée (EM cond A)
+
+34
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+172.010.1
+
 Stato maggiore di condotta dell’esercito (SMCOEs)
 Stab directiv da l’armada (S dir A)
 1.4.3 Höhere Kaderausbildung der Armee (HKA)
@@ -2285,13 +2311,6 @@ Basa da logistica da l’armada (BLA)
 Base d’aide au commandement BAC)
 Base d’aiuto alla condotta (BAC)
 Basa d’agid al commando (BAC)
-
-34
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
 1.5 Gruppe armasuisse (ar)
 Groupement armasuisse (ar)
 Aggruppamento armasuisse (ar)
@@ -2312,7 +2331,14 @@ Uffizi federal da protecziun da la populaziun (UFPP)
 Office fédéral du sport (OFSPO)
 Ufficio federale dello sport (UFSPO)
 Uffizi federal da sport (UFSPO)
+
+35
+
+172.010.1
+
 2.
+
+Consiglio federale e Amministrazione federale
 
 Unità amministrative dell’Amministrazione federale
 decentralizzata:
@@ -2339,12 +2365,6 @@ Secretariat da stadi per dumondas finanzialas internaziunalas
 Administration fédérale des finances (AFF)
 Amministrazione federale delle finanze (AFF)
 Administraziun federala da finanzas (AFF)
-35
-
-172.010.1
-
-Consiglio federale e Amministrazione federale
-
 1.4 Eidgenössisches Personalamt (EPA)
 Office fédéral du personnel (OFPER)
 Ufficio federale del personale (UFPER)
@@ -2363,6 +2383,13 @@ Office fédéral de l’informatique et de la télécommunication
 Ufficio federale dell’informatica e della telecomunicazione
 (UFIT)
 Uffizi federal d’informatica e da telecommunicaziun (UFIT)
+
+36
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+172.010.1
+
 1.8 Bundesamt für Bauten und Logistik (BBL)
 Office fédéral des constructions et de la logistique (OFCL)
 Ufficio federale delle costruzioni e della logistica (UFCL)
@@ -2389,13 +2416,6 @@ Administraziun federala d’alcohol (AFA)
 2.2.2 Eidgenössische Finanzmarktaufsicht (FINMA)
 Autorité fédérale de surveillance des marchés financiers
 (FINMA)
-
-36
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
 Autorità federale di vigilanza sui mercati finanziari
 (FINMA)
 Autoritad federala per la surveglianza dals martgads da
@@ -2407,6 +2427,13 @@ Cassa federala da pensiun PUBLICA
 2.3 Società anonime con una partecipazione maggioritaria della
 Confederazione:
 Nessuna
+
+37
+
+172.010.1
+
+Consiglio federale e Amministrazione federale
+
 VI. Eidgenössisches Departement für Wirtschaft, Bildung und Forschung
 (WBF)
 Département fédéral de l'économie, de la formation et de la recherche
@@ -2432,7 +2459,7 @@ Secretariat da stadi per l’economia (SECO)
 1.4 Staatssekretariat für Bildung, Forschung und Innovation (SBFI)
 Secrétariat d’Etat à la formation, à la recherche et à l’innovation
 (SEFRI)
-Segreteria di Stato per la formazione, le ricerca e l’innovazione
+Segreteria di Stato per la formazione, la ricerca e l’innovazione
 (SEFRI)
 Secretariat da stadi per furmaziun, retschertga ed innovaziun
 (SEFRI)
@@ -2440,13 +2467,6 @@ Secretariat da stadi per furmaziun, retschertga ed innovaziun
 Office fédéral de l’agriculture (OFAG)
 Ufficio federale dell’agricoltura (UFAG)
 Uffizi federal d’agricultura (UFAG)
-
-37
-
-172.010.1
-
-Consiglio federale e Amministrazione federale
-
 1.6 Abrogato
 1.7 Bundesamt für wirtschaftliche Landesversorgung (BWL)
 Office fédéral pour l’approvisionnement économique du pays
@@ -2458,7 +2478,14 @@ Uffizi federal per il provediment economic dal pajais (UFPE)
 Office fédéral du logement (OFL)
 Ufficio federale delle abitazioni (UFAB)
 Uffizi federal d’abitaziuns (UFAB)
+
+38
+
+Organizzazione del Governo e dell’Amministrazione. O
+
 2.
+
+172.010.1
 
 Unità amministrative dell’Amministrazione federale
 decentralizzata:
@@ -2488,13 +2515,6 @@ Assicuranza svizra cunter las ristgas da l’export (ASRE)
 Institut fédéral des hautes études en formation professionnelle (IFFP)
 Istituto universitario federale per la formazione professionale (IUFFP)
 Institut federal da scola auta per la furmaziun professiunala (IFFP)
-
-38
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
 2.2.5 Eidgenössische Technische Hochschule Zürich (ETHZ)
 Ecole polytechnique fédérale de Zürich (EPFZ)
 Politecnico federale di Zurigo (PFZ)
@@ -2507,6 +2527,12 @@ Scola politecnica federala Losanna (SPFL)
 Institut Paul Scherrer (PSI)
 Istituto Paul Scherrer (PSI)
 Institut Paul Scherrer (PSI)
+39
+
+172.010.1
+
+Consiglio federale e Amministrazione federale
+
 2.2.8 Eidgenössische Forschungsanstalt für Wald, Schnee und
 Landschaft (WSL)
 Institut fédéral de recherches sur la forêt, la neige et le
@@ -2538,14 +2564,15 @@ Swiss Investment Funds for Emerging Markets
 (SIFEM AG)
 Swiss Investment Funds for Emerging Markets
 (SIFEM SpA)
-39
+Swiss Investment Funds for Emerging Markets
+(SIFEM SA)
+
+40
+
+Organizzazione del Governo e dell’Amministrazione. O
 
 172.010.1
 
-Consiglio federale e Amministrazione federale
-
-Swiss Investment Funds for Emerging Markets
-(SIFEM SA)
 VII. Eidgenössisches Departement für Umwelt, Verkehr, Energie
 und Kommunikation (UVEK)
 Département fédéral de l’environnement, des transports, de l’énergie
@@ -2592,13 +2619,13 @@ Office fédéral du développement territorial (ARE)
 Ufficio federale dello sviluppo territoriale (ARE)
 Uffizi federal da svilup dal territori (ARE)
 
-40
+41
 
-Organizzazione del Governo e dell’Amministrazione. O
+172.010.1
 
 2.
 
-172.010.1
+Consiglio federale e Amministrazione federale
 
 Unità amministrative dell’Amministrazione federale
 decentralizzata:
@@ -2614,11 +2641,11 @@ Inspecturat federal per la segirezza nucleara (IFSN)
 Confederazione:
 Nessuna
 
-41
+42
+
+Organizzazione del Governo e dell’Amministrazione. O
 
 172.010.1
-
-Consiglio federale e Amministrazione federale
 
 Allegato 276
 (art. 8 cpv. 2, 8n cpv. 2, 8p cpv. 2 e 8q cpv. 2)
@@ -2672,17 +2699,17 @@ Commissione federale per la sicurezza nucleare
 
 76
 
-42
-
 Introdotto dall’O del 27 nov. 2009 (RU 2009 6137). Nuovo testo giusta il n. I 2 cpv. 2
 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti) (RU 2012 3631). Aggiornato
 dall’all 2 n. II 1 dell’O del 29 ago. 2012 sulle (RU 2012 5009) e dai n. I dalle O del
-21 nov. 2012 (RU 2012 6959) e del 30 nov. 2012, in vigore dal 1° gwn. 2013 (RU 2012
-6961).
+21 nov. 2012 (RU 2012 6959) e del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6961).
 
-Organizzazione del Governo e dell’Amministrazione. O
+43
 
 172.010.1
+
+Consiglio federale e Amministrazione federale
 
 Dipartimento
 competente
@@ -2750,11 +2777,12 @@ DFAE
 Commissione consultiva per la cooperazione internazionale allo
 sviluppo
 Commissione svizzera per l’UNESCO
-43
+
+44
+
+Organizzazione del Governo e dell’Amministrazione. O
 
 172.010.1
-
-Consiglio federale e Amministrazione federale
 
 Dipartimento
 competente
@@ -2800,11 +2828,11 @@ Commissione federale per gli affari riguardanti la Convenzione sulla
 protezione delle specie
 Commissione per gli impianti di stabulazione
 
-44
-
-Organizzazione del Governo e dell’Amministrazione. O
+45
 
 172.010.1
+
+Consiglio federale e Amministrazione federale
 
 Dipartimento
 competente
@@ -2852,11 +2880,11 @@ Commissione tripartita federale per le misure accompagnatorie alla
 libera circolazione delle persone
 Commissione di periti doganali
 
-45
+46
 
 172.010.1
 
-Consiglio federale e Amministrazione federale
+Organizzazione del Governo e dell’Amministrazione. O
 
 Dipartimento
 competente
@@ -2967,16 +2995,21 @@ DFGP
 DFGP
 DATEC
 
-46
+47
 
 172.010.1
 
-Organizzazione del Governo e dell’Amministrazione. O
+Consiglio federale e Amministrazione federale
 
 Dipartimento Commissione extraparlamentare
 competente
 
 DATEC
+
+48
+
+Autorità indipendente di ricorso in
+materia radiotelevisiva
 
 Categoria
 
@@ -2990,20 +3023,20 @@ Vicepresidente Membro
 in franchi
 in franchi
 
-Autorità indipendente di ricorso in
-materia radiotelevisiva
-
-47
+Organizzazione del Governo e dell’Amministrazione. O
 
 172.010.1
-
-Consiglio federale e Amministrazione federale
-
 Allegato 377
 
 77
 
-48
-
 Introdotto dall’O del 27 nov. 2009 (RU 2009 6137). Abrogato dal n. II cpv. 2 dell’O del
 30 giu. 2010, con effetto dal 1° ago. 2010 (RU 2010 3175).
+
+49
+
+172.010.1
+
+50
+
+Consiglio federale e Amministrazione federale
