@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20130101-fr-pdf-a.pdf"
+version: "2013-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20130115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20130115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 1er janvier 2013)
+du 25 novembre 1998 (Etat le 15 janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43, 47 et 57g, al. 1, de la loi du 21 mars 1997 sur l’organisation
@@ -2114,10 +2114,10 @@ spécifique. Mise à jour selon le ch. I de l’O du 27 oct. 2010 (RO 2010 5047)
 l’O du 20 avril 2011 (RO 2011 1631), le ch. II de l’O du 17 août 2011 (RO 2011 3787),
 le ch. 1 de l’annexe à l’O du 23 mars 2011 sur l’organisation du SESA (RO 2011 4589),
 le ch. I de l’O du 30 nov. 2011 (RO 2011 6091), le ch. 1 de l’annexe à l’O du 9 déc. 2011
-sur l’informatique dans l’administration fédérale (RO 2011 6093), le ch. I 2 al. 1 de l’O
-du 15 juin 2012 (Réorganisation des départements; RO 2012 3631 7499) et le ch. 2 de
-l’annexe à l’O du 21 nov. 2012 sur l’Institut fédéral de métrologie, en vigueur depuis le
-1er janv. 2013 (RO 2012 6887).
+sur l’informatique dans l’administration fédérale (RO 2011 6093), le ch. 2 de l’annexe à
+l’O du 21 nov. 2012 sur l’Institut fédéral de métrologie (RO 2012 6887), le ch. I 2 al. 1 de
+l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le
+15 janv. 2013 (RO 2012 3631 7499, 2013 199).
 
 31
 
@@ -2239,6 +2239,25 @@ Uffizi federal veterinar (UFV)
 2.
 
 Unités de l’administration fédérale décentralisée:
+2.1 Unités administratives sans personnalité juridique devenues
+autonomes sur le plan organisationnel:
+Aucune
+2.2 Corporations, établissements et fondations devenus
+juridiquement autonomes:
+2.2.1 Schweizerisches Nationalmuseum (SNM)
+Musée national suisse (MNS)
+Museo nazionale svizzero (MNS)
+Museum naziunal svizzer (MNS)
+2.2.2 Pro Helvetia
+Pro Helvetia
+Pro Helvetia
+Pro Helvetia
+2.2.3 Swissmedic, Schweizerisches Heilmittelinstitut
+Swissmedic, Institut suisse des produits thérapeutiques
+Swissmedic, Istituto svizzero per gli agenti terapeutici
+Swissmedic, Institut svizzer per products terapeutics
+2.3 Sociétés anonymes dans lesquelles la Confédération détient
+une participation majoritaire:
 Aucune
 
 III. Eidgenössisches Justiz- und Polizeidepartement (EJPD)
@@ -2252,6 +2271,13 @@ Unités de l’administration fédérale centrale:
 Secrétariat général (SG-DFJP)
 Segreteria generale (SG-DFGP)
 Secretariat general (SG-DFGP)
+
+34
+
+Organisation du gouvernement et de l’administration. O
+
+172.010.1
+
 1.2 Bundesamt für Justiz (BJ)
 Office fédéral de la justice (OFJ)
 Ufficio federale di giustizia (UFG)
@@ -2264,7 +2290,6 @@ Uffizi federal da polizia (fedpol)
 Office fédéral des migrations (ODM)
 Ufficio federale della migrazione (UFM)
 Uffizi federal da migraziun (UFM)
-
 2.
 
 Unités de l’administration fédérale décentralisée:
@@ -2274,13 +2299,6 @@ autonomes sur le plan organisationnel:
 2.1.2 Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF)
 Service Surveillance de la correspondance par poste et
 télécommunication (SCPT)
-
-34
-
-Organisation du gouvernement et de l’administration. O
-
-172.010.1
-
 Servizio Sorveglianza della corrispondenza postale e del
 traffico delle telecomunicazioni (SCPT)
 Servetsch da surveglianza dal traffic da posta e da telecommunicaziun (STPT)
@@ -2298,6 +2316,13 @@ Institut svizzer da dretg cumparativ (ISDC)
 Institut Fédéral de la Propriété Intellectuelle (IPI)
 Istituto Federale della Proprietà Intellettuale (IPI)
 Institut Federal da Proprietad Intellectuala (IPI)
+
+35
+
+172.010.1
+
+Conseil fédéral et administration fédérale
+
 2.2.3 Eidgenössische Revisionsaufsichtsbehörde (RAB)
 Autorité fédérale de surveillance en matière de révision
 (ASR)
@@ -2311,12 +2336,6 @@ Institut federal da metrologia METAS
 2.3 Sociétés anonymes dans lesquelles la Confédération détient
 une participation majoritaire:
 Aucune
-
-35
-
-172.010.1
-
-Conseil fédéral et administration fédérale
 
 IV. Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz
 und Sport (VBS)
@@ -2345,6 +2364,13 @@ Auditorat superiur (AS)
 Groupement Défense
 Aggruppamento Difesa
 Gruppa da defensiun
+
+36
+
+Organisation du gouvernement et de l’administration. O
+
+172.010.1
+
 1.4.1 Armeestab (A Stab)
 Etat-major de l’armée (EM A)
 Stato maggiore dell’esercito (SM Es)
@@ -2361,13 +2387,6 @@ Instrucziun superiura dal cader da l’armada (ISCA)
 Forces terrestres (FT)
 Forze terrestri (FT)
 Forzas terrestras (FT)
-
-36
-
-Organisation du gouvernement et de l’administration. O
-
-172.010.1
-
 1.4.5 Luftwaffe (LW)
 Forces aériennes (FA)
 Forze aeree (FA)
@@ -2392,6 +2411,13 @@ Uffizi federal per l’acquisiziun d’armaments
 Office fédéral de topographie (swisstopo)
 Ufficio federale di topografia (swisstopo)
 Uffizi federal da topografia (swisstopo)
+
+37
+
+172.010.1
+
+Conseil fédéral et administration fédérale
+
 1.6 Bundesamt für Bevölkerungsschutz (BABS)
 Office fédéral de la protection de la population (OFPP)
 Ufficio federale della protezione della popolazione (UFPP)
@@ -2404,12 +2430,6 @@ Uffizi federal da sport (UFSPO)
 
 Unités de l’administration fédérale décentralisée:
 Aucune
-
-37
-
-172.010.1
-
-Conseil fédéral et administration fédérale
 
 V. Eidgenössisches Finanzdepartement (EFD)
 Département fédéral des finances (DFF)
@@ -2443,6 +2463,13 @@ Administraziun federala da taglia (AFT)
 Administration fédérale des douanes (AFD)
 Amministrazione federale delle dogane (AFD)
 Administraziun federala da duana (AFD)
+
+38
+
+Organisation du gouvernement et de l’administration. O
+
+172.010.1
+
 1.7 Bundesamt für Informatik und Telekommunikation (BIT)
 Office fédéral de l’informatique et de la télécommunication
 (OFIT)
@@ -2453,13 +2480,6 @@ Uffizi federal d’informatica e da telecommunicaziun (UFIT)
 Office fédéral des constructions et de la logistique (OFCL)
 Ufficio federale delle costruzioni e della logistica (UFCL)
 Uffizi federal per edifizis e logistica (UFEL)
-
-38
-
-Organisation du gouvernement et de l’administration. O
-
-172.010.1
-
 1.9 Informatiksteuerungsorgan des Bundes (ISB)
 Unité de pilotage informatique de la Confédération (UPIC)
 Organo direzione informatica della Confederazione (ODIC)
@@ -2525,7 +2545,7 @@ Secretariat da stadi per l’economia (SECO)
 1.4 Staatssekretariat für Bildung, Forschung und Innovation (SBFI)
 Secrétariat d’Etat à la formation, à la recherche et à l’innovation
 (SEFRI)
-Segreteria di Stato per la formazione, le ricerca et l’innovazione
+Segreteria di Stato per la formazione, la ricerca e l’innovazione
 (SEFRI)
 Secretariat da stadi per furmaziun, retschertga ed innovaziun
 (SEFRI)
@@ -2616,7 +2636,7 @@ Laboratorio federale di prova dei materiali e di ricerca
 (EMPA)
 Institut federal da controlla da material e da perscrutaziun
 (EMPA)
-2.2.10Eidgenössische Anstalt für Wasserversorgung,
+2.2.10 Eidgenössische Anstalt für Wasserversorgung,
 Abwasserreinigung und Gewässerschutz (EAWAG)
 Institut fédéral pour l’aménagement, l’épuration et la
 protection des eaux (EAWAG)
@@ -2680,9 +2700,7 @@ Uffizi federal da communicaziun (UFCOM)
 Office fédéral de l’environnement (OFEV)
 Ufficio federale dell’ambiente (UFAM)
 Uffizi federal d’ambient (UFAM)
-Bundesamt
-für Raumentwicklung (ARE)
-1.8
+1.8 Bundesamt für Raumentwicklung (ARE)
 Office fédéral du développement territorial (ARE)
 Ufficio federale dello sviluppo territoriale (ARE)
 Uffizi federal da svilup dal territori (ARE)

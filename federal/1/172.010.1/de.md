@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20130101-de-pdf-a.pdf"
+version: "2013-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20130115/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20130115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 1. Januar 2013)
+vom 25. November 1998 (Stand am 15. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43, 47 und 57g Absatz 1 des Regierungs- und
@@ -2058,7 +2058,10 @@ Bereinigt gemäss Ziff. I der V vom 27. Okt. 2010 (AS 2010 5047), Art. 15 der V 
 Anhang Ziff. 1 der Organisationsverordnung SUST vom 23. März 2011 (AS 2011 4589),
 der V vom 30. Nov. 2011 (AS 2011 4589), Ziff. I der V vom 30. Nov. 2011
 (AS 2011 6091), Anhang Ziff. 1 der Bundesinformatikverordnung vom 9. Dez. 2011
-(AS 2011 6093), Ziff. I 2 Abs. 1 der V vom 15. Juni 2012 (Neugliederung der Departemente (AS 2012 3631 7499) und Anhang Ziff. 2 der V vom 21. Nov. 2012 über das Eidgenössische Institut für Metrologie, in Kraft seit 1. Jan. 2013 (AS 2012 6887).
+(AS 2011 6093), Anhang Ziff. 2 der V vom 21. Nov. 2012 über das Eidgenössische
+Institut für Metrologie (AS 2012 6887) und Ziff. I 2 Abs. 1 der V vom 15. Juni 2012
+(Neugliederung der Departemente), in Kraft seit 15. Jan. 2013 (AS 2012 3631 7499,
+2013 199).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
@@ -2181,7 +2184,31 @@ Uffizi federal veterinar (UFV)
 2.
 
 Verwaltungseinheiten der dezentralen Bundesverwaltung:
+2.1 Organisatorisch verselbstständigte Verwaltungseinheiten
+ohne Rechtspersönlichkeit:
 Keine
+2.2 Rechtlich verselbstständigte Körperschaften, Anstalten und
+Stiftungen:
+2.2.1 Schweizerisches Nationalmuseum (SNM)
+Musée national suisse (MNS)
+Museo nazionale svizzero (MNS)
+Museum naziunal svizzer (MNS)
+2.2.2 Pro Helvetia
+Pro Helvetia
+Pro Helvetia
+Pro Helvetia
+2.2.3 Swissmedic, Schweizerisches Heilmittelinstitut
+Swissmedic, Institut suisse des produits thérapeutiques
+Swissmedic, Istituto svizzero per gli agenti terapeutici
+Swissmedic, Institut svizzer per products terapeutics
+2.3 Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:
+Keine
+
+33
+
+172.010.1
+
+Bundesrat und Bundesverwaltung
 
 III. Eidgenössisches Justiz- und Polizeidepartement (EJPD)
 Département fédéral de justice et police (DFJP)
@@ -2207,17 +2234,14 @@ Office fédéral des migrations (ODM)
 Ufficio federale della migrazione (UFM)
 Uffizi federal da migraziun (UFM)
 
-33
-
-172.010.1
-
 2.
-
-Bundesrat und Bundesverwaltung
 
 Verwaltungseinheiten der dezentralen Bundesverwaltung:
 2.1 Organisatorisch verselbstständigte Verwaltungseinheiten ohne
 Rechtspersönlichkeit:
+
+34
+
 2.1.1
 
 …
@@ -2237,6 +2261,10 @@ Kommission zur Verhütung von Folter
 Commission de prévention de la torture
 Commissione per la prevenzione della tortura
 Cumissiun per la prevenziun cunter la tortura
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
 
 2.2 Rechtlich verselbstständigte Körperschaften, Anstalten und
 Stiftungen:
@@ -2273,12 +2301,6 @@ Institut federal da metrologia METAS
 2.3 Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:
 Keine
 
-34
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
 IV. Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz
 und Sport (VBS)
 Département fédéral de la défense, de la protection de la population
@@ -2298,6 +2320,13 @@ Secretariat general (SG-DDPS)
 Service de renseignement de la Confédération (SRC)
 Servizio delle attività informative della Confederazione (SIC)
 Servetsch d’infurmaziun da la confederaziun (SIC)
+
+35
+
+172.010.1
+
+Bundesrat und Bundesverwaltung
+
 1.3 Oberauditorat (OA)
 Office de l’auditeur en chef (OAC)
 Ufficio dell’uditore in capo (UUC)
@@ -2322,13 +2351,6 @@ Instrucziun superiura dal cader da l’armada (ISCA)
 Forces terrestres (FT)
 Forze terrestri (FT)
 Forzas terrestras (FT)
-
-35
-
-172.010.1
-
-Bundesrat und Bundesverwaltung
-
 1.4.5 Luftwaffe (LW)
 Forces aériennes (FA)
 Forze aeree (FA)
@@ -2345,6 +2367,13 @@ Basa d’agid al commando (BAC)
 Groupement armasuisse (ar)
 Aggruppamento armasuisse (ar)
 Gruppa armasuisse (ar)
+
+36
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
 1.5.1 Bundesamt für Rüstungsbeschaffung
 Office fédéral pour l’acquisition d’armement
 Ufficio federale per l’acquisto di armamenti
@@ -2365,12 +2394,6 @@ Uffizi federal da sport (UFSPO)
 
 Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Keine
-
-36
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
 
 V. Eidgenössisches Finanzdepartement (EFD)
 Département fédéral des finances (DFF)
@@ -2396,6 +2419,12 @@ Administraziun federala da finanzas (AFF)
 Office fédéral du personnel (OFPER)
 Ufficio federale del personale (UFPER)
 Uffizi federal da persunal (UFPER)
+37
+
+172.010.1
+
+Bundesrat und Bundesverwaltung
+
 1.5 Eidgenössische Steuerverwaltung (ESTV)
 Administration fédérale des contributions (AFC)
 Amministrazione federale delle contribuzioni (AFC)
@@ -2414,13 +2443,6 @@ Uffizi federal d’informatica e da telecommunicaziun (UFIT)
 Office fédéral des constructions et de la logistique (OFCL)
 Ufficio federale delle costruzioni e della logistica (UFCL)
 Uffizi federal per edifizis e logistica (UFEL)
-
-37
-
-172.010.1
-
-Bundesrat und Bundesverwaltung
-
 1.9 Informatiksteuerungsorgan des Bundes (ISB)
 Unité de pilotage informatique de la Confédération (UPIC)
 Organo direzione informatica della Confederazione (ODIC)
@@ -2447,6 +2469,13 @@ Autorità federale di vigilanza sui mercati finanziari
 (FINMA)
 Autoritad federala per la surveglianza dals martgads da
 finanzas (FINMA)
+
+38
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
 2.2.3 Pensionskasse des Bundes PUBLICA
 Caisse fédérale de pensions PUBLICA
 Cassa pensioni della Confederazione PUBLICA
@@ -2454,13 +2483,7 @@ Cassa federala da pensiun PUBLICA
 2.3 Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:
 Keine
 
-38
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
 VI.
-
-172.010.1
 
 Eidgenössisches Departement für Wirtschaft,
 Bildung und Forschung (WBF)
@@ -2485,7 +2508,7 @@ Secretariat da stadi per l’economia (SECO)
 1.4 Staatssekretariat für Bildung, Forschung und Innovation (SBFI)
 Secrétariat d’Etat à la formation, à la recherche et à l’innovation
 (SEFRI)
-Segreteria di Stato per la formazione, le ricerca et l’innovazione
+Segreteria di Stato per la formazione, la ricerca e l’innovazione
 (SEFRI)
 Secretariat da stadi per furmaziun, retschertga ed innovaziun
 (SEFRI)
@@ -2494,6 +2517,13 @@ Office fédéral de l’agriculture (OFAG)
 Ufficio federale dell’agricoltura (UFAG)
 Uffizi federal d’agricultura (UFAG)
 1.6 Aufgehoben
+
+39
+
+172.010.1
+
+Bundesrat und Bundesverwaltung
+
 1.7 Bundesamt für wirtschaftliche Landesversorgung (BWL)
 Office fédéral pour l’approvisionnement économique du pays
 (OFAE)
@@ -2504,13 +2534,6 @@ Uffizi federal per il provediment economic dal pajais (UFPE)
 Office fédéral du logement (OFL)
 Ufficio federale delle abitazioni (UFAB)
 Uffizi federal d’abitaziuns (UFAB)
-
-39
-
-172.010.1
-
-Bundesrat und Bundesverwaltung
-
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 2.1 Organisatorisch verselbstständigte Verwaltungseinheiten
 ohne Rechtspersönlichkeit:
@@ -2537,6 +2560,13 @@ Assurance suisse contre les risques à l’exportation
 Assicurazione svizzera contro i rischi delle esportazioni
 (ASRE)
 Assicuranza svizra cunter las ristgas da l’export (ASRE)
+
+40
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
 2.2.4 Eidgenössisches Hochschulinstitut für Berufsbildung
 (EHB)
 Institut fédéral des hautes études en formation professionnelle (IFFP)
@@ -2550,13 +2580,6 @@ Scola politecnica federala Turitg (SPFT)
 Ecole polytechnique fédérale de Lausanne (EPFL)
 Politecnico federale di Losanna (PFL)
 Scola politecnica federala Losanna (SPFL)
-
-40
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
 2.2.7 Paul-Scherrer-Institut (PSI)
 Institut Paul Scherrer (PSI)
 Istituto Paul Scherrer (PSI)
@@ -2585,6 +2608,13 @@ Istituto federale per l’approvvigionamento, la depurazione
 e la protezione delle acque (EAWAG)
 Institut federal per provediment, serenaziun e protecziun
 da las auas (EAWAG)
+
+41
+
+172.010.1
+
+Bundesrat und Bundesverwaltung
+
 2.3 Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:
 2.3.1 Swiss Investment Fund for Emerging Markets
 (SIFEM AG)
@@ -2594,12 +2624,6 @@ Swiss Investment Fund for Emerging Markets
 (SIFEM SA)
 Swiss Investment Fund for Emerging Markets
 (SIFEM SA)
-
-41
-
-172.010.1
-
-Bundesrat und Bundesverwaltung
 
 VII. Eidgenössisches Departement für Umwelt, Verkehr, Energie
 und Kommunikation (UVEK)
@@ -2632,6 +2656,13 @@ Uffizi federal d’energia (UFE)
 Office fédéral des routes (OFROU)
 Ufficio federale delle strade (USTRA)
 Uffizi federal da vias (UVIAS)
+
+42
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
 1.6 Bundesamt für Kommunikation (BAKOM)
 Office fédéral de la communication (OFCOM)
 Ufficio federale delle comunicazioni (UFCOM)
@@ -2644,14 +2675,7 @@ Uffizi federal d’ambient (UFAM)
 Office fédéral du développement territorial (ARE)
 Ufficio federale dello sviluppo territoriale (ARE)
 Uffizi federal da svilup dal territori (ARE)
-
-42
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
 2.
-
-172.010.1
 
 Verwaltungseinheiten der dezentralen Bundesverwaltung:
 2.1 Organisatorisch verselbstständigte Verwaltungseinheiten
