@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordinanza del 28 giugno 2000 sull'organizzazione del Dipartimento federale dell'interno (OOrg-DFI)"
 short: "OOrg-DFI"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20130101-it-pdf-a.pdf"
+version: "2013-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20130115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20130115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Dipartimento federale dell’interno
 (OOrg-DFI)
-del 28 giugno 2000 (Stato 1° gennaio 2013)
+del 28 giugno 2000 (Stato 15 gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge federale del
@@ -721,31 +721,26 @@ epizoozie, protezione degli animali e derrate alimentari, nonché nell’elabora
 del piano di controllo nazionale. Quale organo di coordinamento contribuisce a
 garantire la sicurezza delle derrate alimentari a tutte le tappe di produzione lungo la
 catena alimentare.
-
-…25
-Art. 1326
-Art. 14 e 1527
+Art. 1325
+Art. 14 e 1526
 
 Capitolo 3:
 Unità amministrative dell’amministrazione federale decentrata
-Art. 1628
+Art. 1627
+Art. 16a28
+Art. 16b e 16c29
+Art. 16d30
 
-Settore dei PF
+Museo nazionale svizzero
 
-Il settore dei politecnici federali (settore dei PF) partecipa alla preparazione della
-politica della Confederazione in materia di scuole universitarie, ricerca e tecnologia.
-Art. 16a29
-
-Settore dei politecnici federali
-
-I compiti e l’organizzazione del Settore dei politecnici federali (settore dei PF) sono
-disciplinati nella legge del 4 ottobre 199130 sui PF e nell’ordinanza del 19 novembre
-200331 sul settore dei PF.
+I compiti e l’organizzazione del Museo nazionale svizzero (MNS) sono disciplinati
+nella legge del 12 giugno 200931 sui musei e le collezioni.
 
 25
 26
 27
 28
+
 29
 
 30
@@ -753,111 +748,49 @@ disciplinati nella legge del 4 ottobre 199130 sui PF e nell’ordinanza del 19 n
 
 10
 
-Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4123).
 Abrogato dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con
 effetto dal 1° gen. 2013 (RU 2012 3631).
 Abrogati dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4123).
-Nuovo testo giusta il n. II 3 dell’all. all’O del 19 nov. 2003 sul settore dei politecnici
-federali, in vigore dal 1° gen. 2004 (RU 2004 305).
+Abrogato dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con
+effetto dal 15 gen. 2013 (RU 2012 3631, 2013 199).
 Introdotto dall’art. 13 n. 2 dell’O del 28 set. 2001 concernente l’organizzazione
-dell’Istituto svizzero per gli agenti terapeutici (RU 2001 3025). Nuovo testo giusta il n. 4
-dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-RS 414.110
-RS 414.110.3
+dell’Istituto svizzero per gli agenti terapeutici (RU 2001 3025). Abrogato dal n. I 4
+dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 15 gen. 2013
+(RU 2012 3631, 2013 199).
+Introdotti dal n. 4 dell’all. 3 dell’O del 30 giu. 2010 (RU 2010 3175). Abrogati dal n. I 4
+dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 15 gen. 2013
+(RU 2012 3631, 2013 199).
+Introdotto dal n. 4 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3175).
+RS 432.30
 
 Organizzazione del Dipartimento federale dell'interno
 
-Art. 16b32
+Art. 16e32
 
 172.212.1
-
-Politecnico federale di Zurigo e Politecnico federale di Losanna
-
-I compiti e l’organizzazione del Politecnico federale di Zurigo (PFZ) e del Politecnico federale di Losanna (PFL) sono disciplinati nella legge del 4 ottobre 199133 sui
-PF e nelle relative ordinanze emanate dal Consiglio dei PF.
-Art. 16c34
-
-Istituti di ricerca del settore dei PF
-
-I compiti e l’organizzazione dei quattro istituti di ricerca seguenti del settore dei PF
-sono disciplinati nella legge del 4 ottobre 199135 sui PF e nelle relative ordinanze
-emanate dal Consiglio dei PF:
-a.
-
-Istituto Paul Scherrer (PSI);
-
-b.
-
-Istituto federale di ricerca per la foresta, la neve e il paesaggio (WSL);
-
-c.
-
-Laboratorio federale di prova dei materiali e di ricerca (EMPA);
-
-d.
-
-Istituto federale per l’approvvigionamento, la depurazione e la protezione
-delle acque (EAWAG).
-
-Art. 16d36
-
-Museo nazionale svizzero
-
-I compiti e l’organizzazione del Museo nazionale svizzero (MNS) sono disciplinati
-nella legge del 12 giugno 200937 sui musei e le collezioni.
-Art. 16e38
 
 Fondazione «Pro Helvetia»
 
 1 I compiti e l’organizzazione della Fondazione «Pro Helvetia» sono disciplinati
 
-nella legge federale del 17 dicembre 196539 concernente la Fondazione «Pro Helvetia».
+nella legge federale del 17 dicembre 196533 concernente la Fondazione «Pro Helvetia».
 2 Il personale della Fondazione «Pro Helvetia» è assunto secondo le disposizioni del
 
-Codice delle obbligazioni40.
-
-32
-33
-34
-35
-36
-37
-38
-39
-40
-
-Introdotto dal n. 4 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3175).
-RS 414.110
-Introdotto dal n. 4 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3175).
-RS 414.110
-Introdotto dal n. 4 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3175).
-RS 432.30
-Introdotto dal n. 4 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3175).
-RS 447.1
-RS 220
-
-11
-
-172.212.1
-Art. 16f41
-
-Cancelleria federale e Dipartimenti federali
+Codice delle obbligazioni34.
+Art. 16f35
 
 Swissmedic, Istituto svizzero per gli agenti terapeutici
 
-I compiti e l’organizzazione di Swissmedic, Istituto svizzero per gli agenti terapeutici, sono disciplinati nella legge del 15 dicembre 200042 sugli agenti terapeutici e
-nell’ordinanza del 28 settembre 200143 concernente l’organizzazione dell’Istituto
+I compiti e l’organizzazione di Swissmedic, Istituto svizzero per gli agenti terapeutici, sono disciplinati nella legge del 15 dicembre 200036 sugli agenti terapeutici e
+nell’ordinanza del 28 settembre 200137 concernente l’organizzazione dell’Istituto
 svizzero per gli agenti terapeutici.
-Art. 16g44
+Art. 16g38
 
 Commissione di alta vigilanza della previdenza professionale
 
 I compiti e l’organizzazione della Commissione di alta vigilanza della previdenza
-professionale sono disciplinati nella legge federale del 25 giugno 198245 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità e nel regolamento di
+professionale sono disciplinati nella legge federale del 25 giugno 198239 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità e nel regolamento di
 organizzazione e di gestione emanato conformemente a tale legge.
 
 Capitolo 4: Disposizioni finali
@@ -870,29 +803,28 @@ Art. 18
 
 Abrogazione del diritto vigente
 
-L’ordinanza istitutiva del 24 febbraio 198846 dell’Ufficio per l’uguaglianza fra
+L’ordinanza istitutiva del 24 febbraio 198840 dell’Ufficio per l’uguaglianza fra
 donna e uomo è abrogata.
 Art. 19
 
 Modifica del diritto vigente
 
-…47
-Art. 20
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° agosto 20
-
+…41
+32
+33
+34
+35
+36
+37
+38
+39
+40
 41
-42
-43
-44
-45
-46
-47
 
-12
-
+Introdotto dal n. 4 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3175).
+RS 447.1
+RS 220
 Introdotto dal n. 4 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
 RS 812.21
@@ -901,3 +833,16 @@ Introdotto dal n. I dell’O del 10 giu. 2011, in vigore dal 1° ago. 2011 (RU 2
 RS 831.40
 [RU 1988 408]
 Le mod. possono essere consultate alla RU 2000 1837.
+
+11
+
+172.212.1
+Art. 20
+
+Cancelleria federale e Dipartimenti federali
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° agosto 20
+
+12

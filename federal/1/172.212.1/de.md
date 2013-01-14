@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Organisationsverordnung vom 28. Juni 2000 für das Eidgenössische Departement des Innern (OV-EDI)"
 short: "OV-EDI"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20130101-de-pdf-a.pdf"
+version: "2013-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20130115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20130115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Eidgenössische Departement des Innern
 172.212.1
 
 (OV-EDI)
-vom 28. Juni 2000 (Stand am 1. Januar 2013)
+vom 28. Juni 2000 (Stand am 15. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -254,8 +254,8 @@ Behörden und Private aus und kann Gutachten erstellen.
 
 c.
 
-Es informiert und sensibilisiert die Öffentlichkeit, indem es sich an Projekten von gesamtschweizerischer und internationaler Bedeutung beteiligt,
-Tagungen organisiert, Publikationen herausgibt und eine Dokumentationsstelle führt.
+Es informiert und sensibilisiert die Öffentlichkeit, indem es sich an Projekten von gesamtschweizerischer und internationaler Bedeutung beteiligt, Tagungen organisiert, Publikationen herausgibt und eine Dokumentationsstelle
+führt.
 
 4 Darüber hinaus erfüllt das EBG folgende besonderen Aufgaben:
 
@@ -418,8 +418,7 @@ b.
 
 bei der Erbringung der Dienstleistungen die Bedürfnisse der Landesteile und
 Sprachregionen berücksichtigen und mit anderen Bundesstellen sowie nationalen und internationalen Institutionen, insbesondere mit den Kantonen,
-Gemeinden, Hochschulen, der Armee und der Nationalen Alarmzentrale
-zusammenarbeiten.
+Gemeinden, Hochschulen, der Armee und der Nationalen Alarmzentrale zusammenarbeiten.
 
 3 Zur Verfolgung dieser Ziele nimmt MeteoSchweiz folgende Funktionen wahr:
 
@@ -487,8 +486,7 @@ d.
 die Konsumentinnen und Konsumenten in seinem Tätigkeitsbereich vor
 Täuschung schützen;
 
-e.14 die soziale Sicherheit gegenüber den Folgen von Krankheit und Unfall
-gewährleisten und nachhaltig weiterentwickeln;
+e.14 die soziale Sicherheit gegenüber den Folgen von Krankheit und Unfall gewährleisten und nachhaltig weiterentwickeln;
 f.15 den Zugang der gesamten Bevölkerung zu einer umfassenden medizinischen
 Betreuung und einer qualitativ guten Pflege bei weiterhin tragbaren Gesundheitskosten sicherstellen.
 3 Zur Verfolgung dieser Ziele nimmt das BAG folgende Funktionen wahr:
@@ -496,9 +494,7 @@ Betreuung und einer qualitativ guten Pflege bei weiterhin tragbaren Gesundheitsk
 a.
 
 Es ist vorbereitend und mitwirkend tätig bei der Erarbeitung der Erlasse über
-das öffentliche Gesundheitswesen wie auch über die soziale Sicherheit
-gegenüber den Folgen von Krankheit und Unfall und beaufsichtigt und
-koordiniert ihren Vollzug, insbesondere in folgenden Bereichen:16
+das öffentliche Gesundheitswesen wie auch über die soziale Sicherheit gegenüber den Folgen von Krankheit und Unfall und beaufsichtigt und koordiniert ihren Vollzug, insbesondere in folgenden Bereichen:16
 1. Überwachung und Bekämpfung übertragbarer, stark verbreiteter oder
 bösartiger Krankheiten, namentlich auch Prävention von Suchtkrankheiten,
 2. Strahlenschutz,
@@ -508,9 +504,8 @@ Gesundheit gefährden können,
 5. Aus-, Weiter- und Fortbildung in den akademischen Medizinalberufen,
 6.17 Kranken-, Unfall- und Militärversicherung;
 
-b.18 Es steuert die Forschung auf dem Gebiet der Gesundheit, der Kranken-,
-Unfall- und Militärversicherung und der Aus-, Weiter- und Fortbildung in
-den akademischen Medizinalberufen.
+b.18 Es steuert die Forschung auf dem Gebiet der Gesundheit, der Kranken-, Unfall- und Militärversicherung und der Aus-, Weiter- und Fortbildung in den
+akademischen Medizinalberufen.
 c.19 Es wirkt mit bei der Steuerung von wichtigen gesundheits- und sozialpolitischen Prozessen und bei der Erarbeitung der dafür notwendigen Grundlagen.
 
 14
@@ -586,8 +581,7 @@ Kreise in statistischen Fragen.
 
 b.
 
-Es bereitet die Entscheidungen für eine kohärente Politik im Bereich der
-öffentlichen Statistik vor und setzt sie um und erstellt das vierjährige statistische Mehrjahresprogramm.
+Es bereitet die Entscheidungen für eine kohärente Politik im Bereich der öffentlichen Statistik vor und setzt sie um und erstellt das vierjährige statistische Mehrjahresprogramm.
 
 c.
 
@@ -705,21 +699,18 @@ Bundeskanzlei und eidgenössische Departemente
 
 c.
 
-Es sorgt für den Konsumentenschutz und die Qualitätssicherung beim
-Gewinnen sowie beim Ein- und Ausführen von Lebensmitteln tierischer
-Herkunft.
+Es sorgt für den Konsumentenschutz und die Qualitätssicherung beim Gewinnen sowie beim Ein- und Ausführen von Lebensmitteln tierischer Herkunft.
 
 d.
 
 Es fördert die Öffnung der Märkte für Tiere und tierische Produkte.
 
-3 Dem
+3 Dem BVET ist als Forschungsanstalt das Institut für Viruskrankheiten und Im-
 
-BVET ist als Forschungsanstalt das Institut für Viruskrankheiten und
-Immunprophylaxe (IVI) unterstellt. Das IVI ist das Kompetenzzentrum des Bundes
-im Bereich der Tierseuchenbekämpfung. Es befasst sich insbesondere mit der Diagnostik, Überwachung und Kontrolle hoch ansteckender Tierseuchen zur Verhinderung gesundheitlicher und wirtschaftlicher Schäden sowie mit der Registrierung von
+munprophylaxe (IVI) unterstellt. Das IVI ist das Kompetenzzentrum des Bundes im
+Bereich der Tierseuchenbekämpfung. Es befasst sich insbesondere mit der Diagnostik, Überwachung und Kontrolle hoch ansteckender Tierseuchen zur Verhinderung
+gesundheitlicher und wirtschaftlicher Schäden sowie mit der Registrierung von
 Impfstoffen für Tiere.
-
 4 Das BVET nimmt im Bereich der Lebensmittelgesetzgebung die Aufgaben im
 
 Zusammenhang mit der Mast, der Schlachtung und der Fleischgewinnung wahr,
@@ -734,19 +725,14 @@ diese Ämter bei der Aufsicht über den Vollzug der Pflanzengesundheits-, Futter
 Erarbeitung des nationalen Kontrollplans. Als Koordinationsstelle trägt sie zur
 Gewährleistung der Lebensmittelsicherheit auf allen Produktionsstufen entlang der
 Lebensmittelkette bei.
-
-…25
-Art. 1326
-Art. 14–1527
+Art. 1325
+Art. 14–1526
 
 25
 26
-27
 
 10
 
-Aufgehoben durch Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 4123).
 Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente),
 mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
 Aufgehoben durch Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005
@@ -758,34 +744,34 @@ Organisationsverordnung für das EDI
 
 3. Kapitel:
 Verwaltungseinheiten der dezentralen Bundesverwaltung
-Art. 1628
+Art. 1627
+Art. 16a28
+Art. 16b und 16c 29
+Art. 16d30
 
-ETH-Bereich
+Schweizerisches Nationalmuseum
 
-Der Bereich der Eidgenössischen Technischen Hochschulen (ETH-Bereich) wirkt
-bei der Vorbereitung der Hochschul-, Forschungs- und Technologiepolitik des Bundes mit.
-Art. 16a29
+Aufgaben und Organisation des Schweizerischen Nationalmuseums (SNM) sind im
+Museums- und Sammlungsgesetz vom 12. Juni 200931 geregelt.
+Art. 16e32
 
-Bereich der Eidgenössischen Technischen Hochschulen
+Stiftung «Pro Helvetia»
 
-Aufgaben und Organisation des Bereichs der Eidgenössischen Technischen Hochschulen (ETH-Bereich) sind im ETH-Gesetz vom 4. Oktober 199130 und in der
-Verordnung ETH-Bereich vom 19. November 200331 geregelt.
-Art. 16b32
+1 Aufgaben und Organisation der Stiftung «Pro Helvetia» sind im Bundesgesetz
 
-Eidgenössische Technische Hochschule Zürich und
-Eidgenössische Technische Hochschule Lausanne
+vom 17. Dezember 196533 betreffend die Stiftung «Pro Helvetia»geregelt.
+2 Das Personal der Pro Helvetia wird nach Obligationenrecht34 angestellt.
 
-Aufgaben und Organisation der Eidgenössischen Technischen Hochschule Zürich
-(ETHZ) und der Eidgenössischen Technischen Hochschule Lausanne (ETHL) sind
-im ETH-Gesetz vom 4. Oktober 199133 und in gestützt darauf erlassenen Verordnungen des ETH-Rates geregelt.
-Art. 16c34
+Art. 16f35
 
-Forschungsanstalten des ETH-Bereichs
+Swissmedic, Schweizerisches Heilmittelinstitut
 
-Aufgaben und Organisation der folgenden vier Forschungsanstalten des ETH-Bereichs sind im ETH-Gesetz vom 4. Oktober 199135 und in gestützt darauf erlassenen
-Verordnungen des ETH-Rates geregelt:
+Aufgaben und Organisation von Swissmedic, dem Schweizerischen Heilmittelinstitut, sind im Heilmittelgesetz vom 15. Dezember 200036 und in der Organisationsverordnung vom 28. September 200137 für das Schweizerische Heilmittelinstitut
+geregelt.
 
+27
 28
+
 29
 
 30
@@ -794,92 +780,18 @@ Verordnungen des ETH-Rates geregelt:
 33
 34
 35
-
-a.
-
-Paul-Scherrer-Institut (PSI);
-
-b.
-
-Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft (WSL);
-
-c.
-
-Eidgenössische Materialprüfungs- und Forschungsanstalt (EMPA);
-
-d.
-
-Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und
-Gewässerschutz (EAWAG).
-
-Fassung gemäss Anhang Ziff. II 3 der V vom 19. Nov. 2003 über den Bereich der
-Eidgenössischen Technischen Hochschulen, in Kraft seit 1. Jan. 2004 (AS 2004 305).
-Eingefügt durch Art. 13 Ziff. 2 der Organisationsverordnung für das Schweizerische
-Heilmittelinstitut vom 28. Sept. 2001 (AS 2001 3025). Fassung gemäss Anhang 3 Ziff. 4
-der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-SR 414.110
-SR 414.110.3
-Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3175).
-SR 414.110
-Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3175).
-SR 414.110
-
-11
-
-172.212.1
-Art. 16d36
-
-Bundeskanzlei und eidgenössische Departemente
-
-Schweizerisches Nationalmuseum
-
-Aufgaben und Organisation des Schweizerischen Nationalmuseums (SNM) sind im
-Museums- und Sammlungsgesetz vom 12. Juni 200937 geregelt.
-Art. 16e38
-
-Stiftung «Pro Helvetia»
-
-1 Aufgaben und Organisation der Stiftung «Pro Helvetia» sind im Bundesgesetz
-
-vom 17. Dezember 196539 betreffend die Stiftung «Pro Helvetia»geregelt.
-2 Das Personal der Pro Helvetia wird nach Obligationenrecht40 angestellt.
-
-Art. 16f41
-
-Swissmedic, Schweizerisches Heilmittelinstitut
-
-Aufgaben und Organisation von Swissmedic, dem Schweizerischen Heilmittelinstitut, sind im Heilmittelgesetz vom 15. Dezember 200042 und in der Organisationsverordnung vom 28. September 200143 für das Schweizerische Heilmittelinstitut
-geregelt.
-Art. 16g44
-
-Oberaufsichtskommission Berufliche Vorsorge
-
-Aufgaben und Organisation der Oberaufsichtskommission Berufliche Vorsorge sind
-im Bundesgesetz vom 25. Juni 198245 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge und im gestützt darauf erlassenen Organisations- und
-Geschäftsreglement geregelt.
-
-4. Kapitel: Schlussbestimmungen
-Art. 17
-
-Geschäftsordnung
-
-Das Departement erlässt eine Geschäftsordnung im Sinne von Artikel 29 RVOV.
-
 36
 37
-38
-39
-40
-41
-42
-43
-44
-45
 
-12
-
+Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+mit Wirkung seit 15. Jan. 2013 (AS 2012 3631, 2013 199).
+Eingefügt durch Art. 13 Ziff. 2 der Organisationsverordnung für das Schweizerische
+Heilmittelinstitut vom 28. Sept. 2001 (AS 2001 3025). Aufgehoben durch Ziff. I 4 der V
+vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 15. Jan. 2013
+(AS 2012 3631, 2013 199).
+Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010 (AS 2010 3175). Aufgehoben
+durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung
+seit 15. Jan. 2013 (AS 2012 3631, 2013 199).
 Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3175).
 SR 432.30
@@ -891,41 +803,51 @@ Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug.
 (AS 2010 3175).
 SR 812.21
 SR 812.216
-Eingefügt durch Ziff. I der V vom 10. Juni 2011, in Kraft seit 1. Aug. 2011
-(AS 2011 3321).
-SR 831.40
 
-Organisationsverordnung für das EDI
-
-Art. 18
+11
 
 172.212.1
+Art. 16g38
+
+Bundeskanzlei und eidgenössische Departemente
+
+Oberaufsichtskommission Berufliche Vorsorge
+
+Aufgaben und Organisation der Oberaufsichtskommission Berufliche Vorsorge sind
+im Bundesgesetz vom 25. Juni 198239 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge und im gestützt darauf erlassenen Organisations- und Geschäftsreglement geregelt.
+
+4. Kapitel: Schlussbestimmungen
+Art. 17
+
+Geschäftsordnung
+
+Das Departement erlässt eine Geschäftsordnung im Sinne von Artikel 29 RVOV.
+Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. Februar 198846 über das Büro für die Gleichstellung von
+Die Verordnung vom 24. Februar 198840 über das Büro für die Gleichstellung von
 Frau und Mann wird aufgehoben.
 Art. 19
 
 Änderung bisherigen Rechts
 
-…47
+…41
 Art. 20
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2000 in Kraft.
 
-46
-47
+38
+39
+40
+41
 
+12
+
+Eingefügt durch Ziff. I der V vom 10. Juni 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3321).
+SR 831.40
 [AS 1988 408]
 Die Änderungen können unter AS 2000 1837 konsultiert werden.
-
-13
-
-172.212.1
-
-14
-
-Bundeskanzlei und eidgenössische Departemente
