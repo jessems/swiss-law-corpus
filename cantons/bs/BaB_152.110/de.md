@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 152.110"
 title: "Ausführungsbestimmungen zur Geschäftsordnung des Bürgergemeinderates der Stadt Basel"
 lang: "de"
-version: "2011-09-06"
-source: "https://www.lexfind.ch/tolv/22374/de"
+version: "2013-01-15"
+source: "https://www.lexfind.ch/tolv/22376/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5104"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ BaB 152.110
 
 Ausführungsbestimmungen zur Geschäftsordnung des
 Bürgergemeinderates der Stadt Basel.
-Vom 9. September 1986 (Stand 6. September 2011)
+Vom 9. September 1986 (Stand 15. Januar 2013)
 Der Bürgergemeinderat der Stadt Basel
 erlässt in Ausführung von § 42 seiner Geschäftsordnung vom 9.
 September 1986 1) folgende Ausführungsbestimmungen:
@@ -115,23 +115,45 @@ Die Amtssprache ist Deutsch (Dialekt oder Schriftsprache); die Anrede lautet: He
 Sitzungsgeld
 
 Die Mitglieder des Bürgergemeinderates und der von ihm gewählten
-Kommissionen erhalten folgendes Sitzungsgeld:
-Für jede halbtägige Sitzung in Rat, Kommission oder Subkommission,
-wenn ein Protokoll geführt wird: 2)
+Kommissionen erhalten folgendes Sitzungsgeld: Für jede Sitzung in
+Rat, Kommission oder Subkommission: 2)
 a)
 Präsidentin oder Präsident
 CHF 150
 b)
 Übrige Mitglieder
-CHF 100.
+CHF 100
 2
 Der Anspruch auf das Sitzungsgeld entfällt für Mitglieder, die bei
 Namensaufruf zu Sitzungsbeginn nicht anwesend waren oder nicht innerhalb einer Viertelstunde nach Eröffnung der Sitzung eingetroffen
 sind, sowie für Mitglieder, die bei einem Namensaufruf gemäss § 10
 Abs. 2 der Geschäftsordnung nicht anwesend sind.
+3
+Dauert eine Sitzung länger als 2 Stunden, wird das Sitzungsgeld um
+50% erhöht. 3)
+4
+Die Mitglieder des Bürgergemeinderates und der von ihm gewählten
+Kommissionen erhalten pro Jahr einen Grundbetrag von CHF 300. 4)
 1
 
+§ 7 Abs. 1 in der Fassung des BGB vom 11. 12. 2012 (wirksam seit 15. 1.
+2013).
+§ 7 Abs. 3 beigefügt durch BGB vom 11. 12. 2012 (wirksam seit 15. 1. 2013).
+4)
+§ 7 Abs. 4 beigefügt durch BGB vom 11. 12. 2012 (wirksam seit 15. 1. 2013).
+Ziff. II des BGB enthält folgende Übergangsbestimmung: Die Ausrichtung
+des Grundbetrags erfolgt erstmals für das Kalenderjahr 2012.
+2)
+
+3)
+
+2
+
+Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
+
 § 8.
+
+BaB 152.110
 
 Ausserordentlicher Statthalter/ausserordentliche Statthalterin
 
@@ -148,17 +170,7 @@ Für die Behandlung der Geschäfte des Büros gelten sinngemäss die
 Vorschriften der §§ 30–38.
 1
 
-2)
-
-2
-
-§ 7 Abs. 1 in der Fassung des BGB vom 29. 3. 2011 (wirksam seit 6. 9. 2011).
-
-Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
-
 § 10.
-
-BaB 152.110
 
 Medien
 
@@ -201,7 +213,12 @@ stehenden Vorlage beschliessen. Nach ihrer Durchführung oder beim
 Verzicht auf eine solche erfolgt die Schlussabstimmung.
 1
 
+3
+
+BaB 152.110
 § 14.
+
+Basel: Bürgergemeinde
 
 Wortbegehren
 
@@ -214,12 +231,7 @@ werden, wobei die Redezeit auf fünf Minuten beschränkt ist.
 Jedes Ratsmitglied darf zum gleichen Gegenstand nur zweimal sprechen; ausgenommen sind persönliche Erklärungen gemäss § 9 der Geschäftsordnung.
 1
 
-3
-
-BaB 152.110
 § 15.
-
-Basel: Bürgergemeinde
 
 Anträge
 
@@ -272,7 +284,13 @@ Schlussabstimmungen über Vorlagen sowie Abstimmungen über
 Bürgeraufnahmen sind immer durch Abmehrung durchzuführen.
 1
 
+4
+
+Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
+
 § 20.
+
+BaB 152.110
 
 Wahlen
 
@@ -282,18 +300,11 @@ Die Mandatsverteilung bei der Bestellung von Kommissionen nach
 Fraktionsstärken richtet sich nach dem prozentualen Sitzanteil der
 Fraktionen aufgrund ihrer Sitzzahl im Bürgergemeinderat. Nach Zuweisung der Vollmandate (= ganze Verteilungszahlen) werden der
 Reihe nach die grösseren Restwerte hinter dem Komma berücksichtigt.
-1
-
-4
-
-Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
-
-BaB 152.110
-
+3
 Das Wahlergebnis wird von den Stimmenzählern unter Aufsicht des
 Statthalters/der Statthalterin oder eines andern Mitglieds des Büros
 ermittelt und dem Bürgergemeinderat vom Präsidenten/von der Präsidentin mitgeteilt.
-3
+1
 
 § 21.
 
@@ -326,25 +337,14 @@ das Recht auf eine kurze Erklärung.
 Der Rat kann Diskussion beschliessen.
 1
 
-§ 24. 3)
+§ 24. 5)
+1
+
+5)
 
 Auftrag
 
 Ein Auftrag ist schriftlich einzureichen.
-2
-Wird der Auftrag mindestens 20 Tage vor einer Sitzung eingereicht,
-so wird er in dieser Sitzung behandelt. Er ist gemäss § 3 auf die vorgeschlagene Tagesordnung zu setzen und sein Wortlaut binnen der Frist
-von § 11 den Mitgliedern des Bürgergemeinderates zur Kenntnis zu
-bringen.
-3
-Wird der Auftrag später oder während einer Sitzung eingereicht, so
-gibt der Präsident/die Präsidentin dem Plenum unverzüglich Kenntnis
-vom Wortlaut des Auftrags. Die Behandlung erfolgt in der folgenden
-Sitzung, doch kann der Bürgergemeinderat mit zwei Dritteln der
-Stimmen Behandlung in der gleichen Sitzung beschliessen.
-1
-
-3)
 
 § 24 samt Titel in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9.
 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
@@ -355,6 +355,17 @@ BaB 152.110
 
 Basel: Bürgergemeinde
 
+Wird der Auftrag mindestens 20 Tage vor einer Sitzung eingereicht,
+so wird er in dieser Sitzung behandelt. Er ist gemäss § 3 auf die vorgeschlagene Tagesordnung zu setzen und sein Wortlaut binnen der Frist
+von § 11 den Mitgliedern des Bürgergemeinderates zur Kenntnis zu
+bringen.
+3
+Wird der Auftrag später oder während einer Sitzung eingereicht, so
+gibt der Präsident/die Präsidentin dem Plenum unverzüglich Kenntnis
+vom Wortlaut des Auftrags. Die Behandlung erfolgt in der folgenden
+Sitzung, doch kann der Bürgergemeinderat mit zwei Dritteln der
+Stimmen Behandlung in der gleichen Sitzung beschliessen.
+4
 Nach der Einreichung darf ein Auftrag materiell nicht mehr abgeändert werden. Zieht ihn der Erstunterzeichner vor oder während der
 Beratung zurück, so kann er von einem andern Ratsmitglied aufgenommen werden.
 5
@@ -363,7 +374,7 @@ Nach einer Diskussion hat der Erstunterzeichner bzw. das vom Büro
 oder einer Kommission zur Vertretung des Auftrags bestimmte Mitglied das Schlusswort.
 6
 Der Auftrag ist erledigt, wenn er vom Bürgergemeinderat abgeschrieben worden ist.
-4
+2
 
 § 25.
 
@@ -373,7 +384,7 @@ Eine Kleine Anfrage ist schriftlich einzureichen. Sie wird dem Bürgerrat durch 
 Beantwortung durch den Bürgerrat erledigt.
 1
 
-§ 26. 4)
+§ 26. 6)
 
 Antrag
 
@@ -393,22 +404,15 @@ entscheidet er, an welcher Stelle die Resolution auf die Tagesordnung
 zu setzen ist.
 1
 
-§ 28. 5)
+§ 28. 7)
 
-Initiative
+6)
 
-§ 29.
-
-Petition
-
-Eine Petition ist zuhanden des Bürgergemeinderates an den Präsidenten/die Präsidentin mittels schriftlicher Eingabe zu richten. Dieser/Diese bringt die Petition dem Bürgergemeinderat zur Kenntnis.
-1
-
-4)
-
-5)
+7)
 
 6
+
+Initiative
 
 § 26 samt Titel in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9.
 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
@@ -417,7 +421,14 @@ Bürgergemeinde der Stadt Basel vom 8. 12. 1992 (wirksam seit 13. 2. 1993).
 
 Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
 
+§ 29.
+
 BaB 152.110
+
+Petition
+
+Eine Petition ist zuhanden des Bürgergemeinderates an den Präsidenten/die Präsidentin mittels schriftlicher Eingabe zu richten. Dieser/Diese bringt die Petition dem Bürgergemeinderat zur Kenntnis.
+1
 
 IV. Kommissionen
 § 30.
@@ -449,7 +460,7 @@ Teilnahme von Mitgliedern des Bürgerrates
 
 Zu den Beratungen der ständigen und der Spezialkommissionen
 können Mitglieder des Bürgerrates beigezogen werden. Dem Bürgerrat ist Gelegenheit zu geben, seine Ansicht vor der Kommission zu
-vertreten. 6)
+vertreten. 8)
 2
 Der Vertreter des Bürgerrates ist befugt, Beamte und Sachverständige zur Auskunfterteilung beizuziehen, sofern die Kommission zustimmt.
 3
@@ -463,17 +474,9 @@ Beratungen zuzuziehen.
 Zuziehung Aussenstehender
 
 Die Kommissionen haben die Wünsche und Anregungen der Mitglieder des Bürgergemeinderates entgegenzunehmen.
-2
-Die Kommissionen können unter Anzeige an den zuständigen Bürgerrat Gutachten von Sachverständigen einholen und ausserhalb der
-bürgerlichen Verwaltung stehende Persönlichkeiten zur Auskunfterteilung zu ihren Beratungen zuziehen. Bei entgeltlichen Aufträgen ist
-vor der Auftragerteilung dem Präsidenten/der Präsidentin des Bürgergemeinderates ein Kostenvoranschlag zu unterbreiten.
-3
-Die Kommissionen können auch Delegierte einer kantonalen oder
-eidgenössischen Behörde mit beratender Stimme zu ihren Sitzungen
-einladen.
 1
 
-6)
+8)
 
 § 32 Abs. 1 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
 Bezüglich der Übergangsbestimmung: Siehe Anhang.
@@ -481,9 +484,19 @@ Bezüglich der Übergangsbestimmung: Siehe Anhang.
 7
 
 BaB 152.110
-§ 34.
 
 Basel: Bürgergemeinde
+
+Die Kommissionen können unter Anzeige an den zuständigen Bürgerrat Gutachten von Sachverständigen einholen und ausserhalb der
+bürgerlichen Verwaltung stehende Persönlichkeiten zur Auskunfterteilung zu ihren Beratungen zuziehen. Bei entgeltlichen Aufträgen ist
+vor der Auftragerteilung dem Präsidenten/der Präsidentin des Bürgergemeinderates ein Kostenvoranschlag zu unterbreiten.
+3
+Die Kommissionen können auch Delegierte einer kantonalen oder
+eidgenössischen Behörde mit beratender Stimme zu ihren Sitzungen
+einladen.
+2
+
+§ 34.
 
 Protokoll
 
@@ -506,7 +519,7 @@ sich eine Kommission aufgelöst hat, beim Büro des Bürgergemeinderates.
 Die Protokolle von ständigen und Spezialkommissionen sind auch
 den Zentralen Diensten der Bürgergemeinde zuzustellen, ausserdem
 den Mitgliedern des Bürgerrates für diejenigen Sitzungen, zu welchen
-sie eingeladen worden sind. 7)
+sie eingeladen worden sind. 9)
 1
 
 § 36.
@@ -531,17 +544,9 @@ haben,
 sind
 dem
 Präsidenten/der Präsidentin des Bürgergemeinderates schriftlich einzureichen.
-2
-Wenn die Kommission keinen andern Referenten bestimmt, erstattet der Präsident/die Präsidentin dem Bürgergemeinderat Bericht.
-Eine Minderheit von mindestens zwei Kommissionsmitgliedern kann
-einen eigenen Bericht vorlegen und durch einen von ihr bestimmten
-Referenten vertreten lassen.
-3
-Nur mündliche Berichterstattung ist in dringenden Fällen, sonst mit
-Zustimmung des Präsidenten/der Präsidentin des Bürgergemeinderates, zulässig.
 1
 
-7)
+9)
 
 8
 
@@ -550,9 +555,18 @@ Bezüglich der Übergangsbestimmung: Siehe Anhang.
 
 Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
 
-§ 38. 8)
-
 BaB 152.110
+
+Wenn die Kommission keinen andern Referenten bestimmt, erstattet der Präsident/die Präsidentin dem Bürgergemeinderat Bericht.
+Eine Minderheit von mindestens zwei Kommissionsmitgliedern kann
+einen eigenen Bericht vorlegen und durch einen von ihr bestimmten
+Referenten vertreten lassen.
+3
+Nur mündliche Berichterstattung ist in dringenden Fällen, sonst mit
+Zustimmung des Präsidenten/der Präsidentin des Bürgergemeinderates, zulässig.
+2
+
+§ 38. 10)
 
 Kommissionsakten
 
@@ -581,19 +595,60 @@ Durch diese Ausführungsbestimmungen werden diejenigen vom 13.
 Dezember 1977 aufgehoben.
 1
 
-§ 40a. 9)
+§ 40a. 11)
 
 Diese Ausführungsbestimmungen sind zu publizieren; sie werden
 gleichzeitig mit der Geschäftsordnung des Bürgergemeinderates vom
-9. September 1986 wirksam. 10)
+9. September 1986 wirksam. 12)
 
 § 38 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
 § 40a (eingefügt durch BGB vom 8. 11. 1994) aufgehoben durch BGB vom
 27. 4. 1999 (wirksam seit 1. 1. 1999, publiziert am 12. 6. 1999).
-10)
+12)
 Wirksam seit 12. 11. 1986.
-8)
+10)
 
-9)
+11)
 
 9
+
+Bürgergemeinderat:
+Ausführungsbest. zur Geschäftsordnung
+
+Anhang
+
+BaB 152.110
+
+Anhang
+betreffend Fussnoten zu den §§ 24 samt Titel, 26 samt Titel, 32 Abs.
+1, 35 Abs. 2 und 38:
+
+Übergangsbestimmung aus Abschn. II des BGB vom 2. 11. 2004
+(wirksam seit 6. 9. 2005)
+Das für das Jahr 2005 beschlossene Budget gilt bis Ende Jahr.
+Jahresrechnung und Verwaltungsbericht des Jahres 2005 werden
+nach altem Recht abgelegt und von den zuständigen Organen beschlossen.
+3
+Die Geschäfte ab 1. Januar 2006 werden im Rahmen der neuen Führungsstrukturen und der neuen Steuerung vorbereitet und beschlossen. Somit werden die neuen Vorschriften soweit nötig nach Erlass
+sofort wirksam.
+4
+Die Vorbereitung der Geschäfte obliegt bis zum 6. September 2005
+den folgenden Kommissionen:
+1.
+die Geschäfte der Aufsichtskommission (namentlich die Leistungsaufträge Christoph Merian Stiftung und Zentrale Dienste) einem siebenköpfigen Gremium, welches das Büro des
+Bürgergemeinderats aus der Mitte der Mitglieder der Finanzkommission und der Prüfungskommission wählt;
+2.
+die Geschäfte der Sachkommission Bürgerspital der Kommission des Bürgerspitals, jedoch ohne die Mitglieder des Bürgerrats;
+3.
+die Geschäfte der Sachkommission Sozialhilfe dem Beratungsausschuss der Sozialhilfe der Stadt Basel, jedoch ohne
+die Mitglieder des Bürgerrats;
+4.
+die Geschäfte der Sachkommission Waisenhaus dem Beirat
+für das Waisenhaus, jedoch ohne die Mitglieder des Bürgerrats.
+5
+Die Präsidien der Kommissionen gemäss Abs. 4 werden durch das
+Büro gewählt.
+1
+2
+
+1
