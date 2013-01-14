@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordonnance du 28 juin 2000 sur l'organisation du Département fédéral de l'intérieur (Org DFI)"
 short: "Org DFI"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20130101-fr-pdf-a.pdf"
+version: "2013-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20130115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20130115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral de l’intérieur
 (Org DFI)
-du 28 juin 2000 (Etat le 1er janvier 2013)
+du 28 juin 2000 (Etat le 15 janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -43,10 +43,7 @@ promouvoir le bien-être physique, psychique et social des personnes vivant
 en Suisse et veiller à les protéger contre les dangers susceptibles de menacer
 leur santé et contre les risques sociaux;
 
-b.
-
-…3
-
+b.3 …
 c.
 
 fournir les données et les informations nécessaires pour mieux comprendre
@@ -329,10 +326,7 @@ gérer et encourager les institutions qui ont pour mission de collecter, conserv
 
 4 Il accomplit en outre les tâches particulières suivantes:
 
-a.
-
-…12
-
+a.12 …
 b.
 
 encourager l’éducation des jeunes Suisses de l’étranger;
@@ -645,17 +639,14 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1
 
 Organisation du Département fédéral de l’intérieur
 
-172.212.1
-
 c.
+
+172.212.1
 
 soutenir et promouvoir la politique en faveur de la famille, des enfants, des
 jeunes et de la maternité;
 
-d.
-
-…23
-
+d.23 …
 e.
 
 s’employer à réaliser un équilibre social entre les catégories ayant des capacités financières différentes;
@@ -745,146 +736,73 @@ pour animaux, à la santé animale, à la protection des animaux et aux denrées
 coordination, elle contribue à garantir la sécurité alimentaire à toutes les étapes de la
 chaîne de production alimentaire.
 
-…25
-Art. 1326
-Art. 14 et 1527
+Art. 1325
+Art. 14 et 1526
 
 Chapitre 3
 
 Unités de l’administration fédérale décentralisée
 
-Art. 1628
+Art. 1627
+Art. 16a28
+Art. 16b et 16c29
 
-Domaine des EPF
-
-Le domaine des EPF participe à la politique fédérale de l’enseignement supérieur, de
-la recherche et de la technologie.
-Art. 16a29
-
-Domaine des écoles polytechniques fédérales
-
-Les tâches et l’organisation du domaine des écoles polytechniques fédérales
-(domaine des EPF) sont régies par la loi du 4 octobre 1991 sur les EPF30 et par
-l’ordonnance du 19 novembre 2003 sur le domaine des EPF31.
 25
 26
 27
-28
-29
 
-30
-31
+28
+
+29
 
 10
 
-Abrogé par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005
-(RO 2004 4123).
 Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), avec
 effet au 1er janv. 2013 (RO 2012 3631).
-Abrogés par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005
-(RO 2004 4123).
+Abrogés par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4123).
 Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 19 nov. 2003 sur le domaine des
-EPF, en vigueur depuis le 1er janv. 2004 (RO 2004 305).
+EPF (RO 2004 305). Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des
+département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
 Introduit par l’art. 13 ch. 2 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse
 des produits thérapeutiques (RO 2001 3025). Nouvelle teneur selon le ch. 4 de l’annexe 3
-à l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
-RS 414.110
-RS 414.110.3
+à l’O du 30 juin 2010 (RO 2010 3175). Abrogé par le ch. I 4 de l’O du 15 juin 2012
+(Réorganisation des département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
+Introduits par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010 (RO 2010 3175). Abrogés par
+le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au
+15 janv. 2012 (RO 2012 3631, 2013 199).
 
 Organisation du Département fédéral de l’intérieur
 
-Art. 16b32
+Art. 16d30
 
 172.212.1
-
-Ecole polytechnique fédérale de Zurich et
-Ecole polytechnique fédérale de Lausanne
-
-Les tâches et l’organisation de l’Ecole polytechnique fédérale de Zurich (EPFZ) et
-de l’Ecole polytechnique fédérale de Lausanne (EPFL) sont régies par la loi du
-4 octobre 1991 sur les EPF33 et par les ordonnances édictées par le Conseil des EPF
-en exécution de cette loi.
-Art. 16c34
-
-Etablissements de recherche du domaine des EPF
-
-Les tâches et l’organisation des quatre établissements de recherche du domaine des
-EPF ci-après sont régies par la loi du 4 octobre 1991 sur les EPF35 et par les ordonnances édictées par le Conseil des EPF en exécution de cette loi:
-a.
-
-Institut Paul Scherrer (PSI);
-
-b.
-
-Institut fédéral de recherches sur la forêt, la neige et le paysage (WSL);
-
-c.
-
-Laboratoire fédéral d’essai des matériaux et de recherche (EMPA);
-
-d.
-
-Institut fédéral pour l’aménagement, l’épuration et la protection des eaux
-(EAWAG).
-
-Art. 16d36
 
 Musée national suisse
 
 Les tâches et l’organisation du Musée national suisse (MNS) sont régies par la loi du
-12 juin 2009 sur les musées et les collections37.
-Art. 16e38
+12 juin 2009 sur les musées et les collections31.
+Art. 16e32
 
 Fondation Pro Helvetia
 
 1 Les tâches et l’organisation de la fondation Pro Helvetia sont régies par la loi
 
-fédérale du 17 décembre 1965 concernant la fondation Pro Helvetia39.
+fédérale du 17 décembre 1965 concernant la fondation Pro Helvetia33.
 2 Le personnel de la fondation Pro Helvetia est engagé sur la base d’un contrat
 
-soumis au code des obligations40.
-
-32
-33
-34
-35
-36
-37
-38
-39
-40
-
-Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
-2010 (RO 2010 3175).
-RS 414.110
-Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
-2010 (RO 2010 3175).
-RS 414.110
-Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
-2010 (RO 2010 3175).
-RS 432.30
-Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
-2010 (RO 2010 3175).
-RS 447.1
-RS 220
-
-11
-
-172.212.1
-Art. 16f41
-
-Chancellerie fédérale et départements
+soumis au code des obligations34.
+Art. 16f35
 
 Swissmedic, Institut suisse des produits thérapeutiques
 
-Les tâches et l’organisation de Swissmedic, Institut suisse des produits thérapeutiques, sont régies par la loi du 15 décembre 2000 sur les produits thérapeutiques42 et
+Les tâches et l’organisation de Swissmedic, Institut suisse des produits thérapeutiques, sont régies par la loi du 15 décembre 2000 sur les produits thérapeutiques36 et
 par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut suisse des
-produits thérapeutiques43.
-Art. 16g44
+produits thérapeutiques37.
+Art. 16g38
 
 Commission de haute surveillance de la prévoyance professionnelle
 
-Les tâches et l’organisation de la Commission de haute surveillance de la prévoyance professionnelle sont régies par loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité45 et par le règlement
+Les tâches et l’organisation de la Commission de haute surveillance de la prévoyance professionnelle sont régies par loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité39 et par le règlement
 d’organisation et de gestion édicté sur cette base.
 
 Chapitre 4
@@ -896,39 +814,59 @@ Art. 17
 Règlement d’organisation
 
 Le département édicte un règlement d’organisation au sens de l’art. 29 OLOGA.
+
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+
+Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3175).
+RS 432.30
+Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3175).
+RS 447.1
+RS 220
+Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3175).
+RS 812.21
+RS 812.216
+Introduit par le ch. I de l’O du 10 juin 2011, en vigueur depuis le 1er août 2011
+(RO 2011 3321).
+RS 831.40
+
+11
+
+172.212.1
 Art. 18
+
+Chancellerie fédérale et départements
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 24 février 1988 instituant le Bureau de l’égalité entre femmes et
-hommes46 est abrogée.
+hommes40 est abrogée.
 Art. 19
 
 Modification du droit en vigueur
 
-…47
+…41
 Art. 20
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2000.
 
+40
 41
-42
-43
-44
-45
-46
-47
 
 12
 
-Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
-2010 (RO 2010 3175).
-RS 812.21
-RS 812.216
-Introduit par le ch. I de l’O du 10 juin 2011, en vigueur depuis le 1er août 2011
-(RO 2011 3321).
-RS 831.40
 [RO 1988 408]
 Les mod. peuvent être consultées au RO 2000 1837.
