@@ -4,8 +4,8 @@ sr: "0.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/523"
 title: "Protocollo aggiuntivo del 9 novembre 1995 alla Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali"
 lang: "it"
-version: "2009-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/523/20090309/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-523-20090309-it-pdf-a.pdf"
+version: "2013-01-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/523/20130116/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-523-20130116-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 9 giugno 19982
 Ratificato dalla Svizzera con strumento depositato il 1° settembre 1998
 Entrato in vigore per la Svizzera il 1° dicembre 1998
 
-(Stato 9 marzo 2009)
+(Stato 16 gennaio 2013)
 
 Gli Stati membri del Consiglio d’Europa
 firmatari del presente Protocollo aggiuntivo alla Convenzione-quadro europea sulla
@@ -101,7 +101,7 @@ b.
 l’organismo di cooperazione transfrontaliera non è tuttavia abilitato a decidere di atti di portata generale o suscettibili di incidere sui diritti e sulle
 libertà dei singoli;
 
-Collettività o autorità territoriali – Prot. agg.
+Collettività o autorità territoriali. Prot. agg.
 
 0.131.11
 
@@ -192,7 +192,7 @@ deposito stesso.
 
 4
 
-Collettività o autorità territoriali – Prot. agg.
+Collettività o autorità territoriali. Prot. agg.
 
 0.131.11
 
@@ -240,7 +240,7 @@ Stato invitato ad aderire al presente Protocollo.
 
 Cooperazione transfrontaliera
 
-Campo di applicazione il 9 marzo 20095
+Campo d’applicazione il 16 gennaio 20135
 Stati partecipanti
 
 Ratifica
@@ -251,6 +251,7 @@ Albaniaa
 Armeniaa
 Austriab
 Azerbaigian* b
+Belgioa
 Bosnia e Erzegovinaa
 Bulgariab
 Franciab
@@ -260,6 +261,8 @@ Lituaniaa
 Lussemburgoa
 Moldova
 Monacob
+Montenegrob
+Norvegiab
 Paesi Bassia c
 Russiaa
 Slovacchiab
@@ -272,6 +275,7 @@ Ucrainaa
 31 ottobre
 17 marzo
 30 marzo
+12 giugno
 7 ottobre
 30 giugno
 4 ottobre
@@ -281,6 +285,8 @@ Ucrainaa
 25 febbraio
 27 giugno
 18 settembre
+8 dicembre
+18 ottobre
 9 maggio
 27 novembre
 1° febbraio
@@ -305,6 +311,7 @@ Entrata in vigore
 2003
 2004
 2004
+2009
 2008
 2005
 1999
@@ -314,6 +321,8 @@ Entrata in vigore
 1997
 2001 F
 2007
+2010
+2010
 1997
 2008
 2000
@@ -326,6 +335,7 @@ Entrata in vigore
 1° febbraio
 18 giugno
 1° luglio
+13 settembre
 8 gennaio
 1° ottobre
 5 gennaio
@@ -335,6 +345,8 @@ Entrata in vigore
 1° dicembre
 28 settembre
 19 dicembre
+9 marzo
+19 gennaio
 1° dicembre
 28 febbraio
 2 maggio
@@ -348,6 +360,7 @@ Entrata in vigore
 2004
 2004
 2009
+2009
 2005
 2000
 1998
@@ -356,6 +369,8 @@ Entrata in vigore
 1998
 2001
 2007
+2011
+2011
 1998
 2009
 2000
@@ -375,5 +390,6 @@ Conformemente all’art. 8 par. 1 del Prot. aggiuntivo, questa Parte contraente 
 che applicherà soltanto le disposizioni dell’art. 4.
 Per il Regno in Europa.
 
+RU 2002 3497, 2006 1149, 2009 1655 e 2013 397.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
