@@ -4,8 +4,8 @@ sr: "0.631.145.141"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/463_463_475"
 title: "Vereinbarung vom 22. November 1950 über die Einfuhr von Gegenständen erzieherischen, wissenschaftlichen oder kulturellen Charakters (mit Anhängen und Prot.)"
 lang: "de"
-version: "2007-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/463_463_475/20070209/de/pdf-a/fedlex-data-admin-ch-eli-cc-1953-463_463_475-20070209-de-pdf-a.pdf"
+version: "2013-01-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/463_463_475/20130116/de/pdf-a/fedlex-data-admin-ch-eli-cc-1953-463_463_475-20130116-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 25. September 19522
 Schweizerische Ratifikationsurkunde hinterlegt am 7. April 1953
 In Kraft getreten für die Schweiz am 7. April 1953
 
-(Stand am 9. Februar 2007)
+(Stand am 16. Januar 2013)
 
 Präambel
 Die vertragschliessenden Staaten
@@ -109,9 +109,7 @@ und ihrer Spezialorganisationen;
 
 d.
 
-Bücher und Publikationen der Organisation der Vereinten Nationen für
-Erziehung, Wissenschaft und Kultur, die von ihr oder unter ihrer Aufsicht
-unentgeltlich verteilt werden, aber nicht im Buchhandel erscheinen;
+Bücher und Publikationen der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur, die von ihr oder unter ihrer Aufsicht unentgeltlich verteilt werden, aber nicht im Buchhandel erscheinen;
 
 e.
 
@@ -181,8 +179,7 @@ nicht die Möglichkeit genommen werden, in Übereinstimmung mit ihrer nationalen
 Gesetzgebung Massnahmen zu ergreifen, um die Einfuhr oder nachherige Verwendung gewisser Gegenstände zu verbieten oder einzuschränken, sofern diese Massnahmen aus unmittelbaren Gründen der nationalen Sicherheit, der Sittlichkeit oder
 der öffentlichen Ordnung nötig werden.
 Art. VI
-Durch diese Vereinbarung sollen weder die Gesetze und Verordnungen noch
-irgendwelche internationalen Verträge, Abkommen, Vereinbarungen oder Erklärungen berührt oder abgeändert werden, die ein vertragschliessender Staat im Interesse
+Durch diese Vereinbarung sollen weder die Gesetze und Verordnungen noch irgendwelche internationalen Verträge, Abkommen, Vereinbarungen oder Erklärungen berührt oder abgeändert werden, die ein vertragschliessender Staat im Interesse
 des Urheberschutzes oder des Schutzes des gewerblichen Eigentums mit Einschluss
 der Patente und Fabrikmarken erlassen bzw. unterzeichnet hat.
 Art. VII
@@ -291,8 +288,7 @@ Bücher, Veröffentlichungen und Dokumente
 2. Zeitungen und Zeitschriften;
 3. Bücher und Dokumente, die durch andere Vervielfältigungsverfahren als die
 Druckpresse erzeugt wurden;
-4. amtliche, parlamentarische und administrative Dokumente, die in ihrem
-Ursprungslande veröffentlicht wurden;
+4. amtliche, parlamentarische und administrative Dokumente, die in ihrem Ursprungslande veröffentlicht wurden;
 5. Plakate und Veröffentlichungen für den Fremdenverkehr, die das Publikum zu
 Reisen ausserhalb des Importlandes auffordern: Broschüren, Führer, Fahrpläne,
 Prospekte und ähnliche Veröffentlichungen, mit oder ohne Illustrationen, einschliesslich den von privaten Unternehmen herausgegebenen;
@@ -315,14 +311,14 @@ Papeteriewaren;
 
 b.
 
-Bücher, Veröffentlichungen und Dokumente (mit Ausnahme der oben
-bezeichneten Kataloge und Fremdenverkehrsplakate und -veröffentlichungen), die hauptsächlich der kommerziellen Propaganda dienen und von
-einem privaten Unternehmen oder für dessen Rechnung herausgegeben wurden;
+Bücher, Veröffentlichungen und Dokumente (mit Ausnahme der oben bezeichneten Kataloge und Fremdenverkehrsplakate und -veröffentlichungen),
+die hauptsächlich der kommerziellen Propaganda dienen und von einem privaten Unternehmen oder für dessen Rechnung herausgegeben wurden;
 
 c.
 
 Zeitungen und Zeitschriften, in denen der Reklameteil mehr als 70 Prozent
 des Raumes einnimmt;
+
 7
 
 0.631.145.141
@@ -346,9 +342,7 @@ Anhang B
 
 Kunstwerke und Sammlungsgegenstände erzieherischen,
 wissenschaftlichen oder kulturellen Charakters
-1. Malereien und Zeichnungen, einschliesslich die ganz von Hand gemachten
-Kopien, ausgenommen fabrikmässig hergestellte, bemalte und verzierte
-Gegenstände;
+1. Malereien und Zeichnungen, einschliesslich die ganz von Hand gemachten Kopien, ausgenommen fabrikmässig hergestellte, bemalte und verzierte Gegenstände;
 2. Lithographien, Stiche, Handdrucke, die nummeriert, vom Künstler gezeichnet
 und von graviertem Stein, Platten oder anderem gänzlich von Hand bearbeitetem
 Material abgezogen sind;
@@ -390,9 +384,7 @@ zollfreien Empfang dieses Materials ermächtigten öffentlichen oder privaten In
 (nach Ermessen des Importlandes auch Rundspruchorgane);
 4. Filme, Filmstreifen, Mikrofilme und Tonaufnahmen erzieherischen, wissenschaftlichen oder kulturellen Charakters, die von der Organisation der Vereinten
 Nationen oder einer ihrer Spezialorganisationen hergestellt worden sind;
-5. Modelle, Maquetten, Wandbilder, die ausschliesslich zu Vorführungs- und Unterrichtszwecken in öffentlichen oder privaten Instituten erzieherischen, wissenschaftlichen oder kulturellen Charakters dienen. Diese müssen von den zuständigen
-Behörden des Importlandes zum zollfreien Empfang dieses Materials ermächtigt
-sein.
+5. Modelle, Maquetten, Wandbilder, die ausschliesslich zu Vorführungs- und Unterrichtszwecken in öffentlichen oder privaten Instituten erzieherischen, wissenschaftlichen oder kulturellen Charakters dienen. Diese müssen von den zuständigen Behörden des Importlandes zum zollfreien Empfang dieses Materials ermächtigt sein.
 
 10
 
@@ -407,8 +399,7 @@ Wissenschaftliche Instrumente und Apparate
 Wissenschaftliche Instrumente und Apparate, die ausschliesslich zu Unterrichtszwecken oder zur rein wissenschaftlichen Forschung bestimmt sind, unter Vorbehalt:
 a.
 
-dass die betreffenden wissenschaftlichen Instrumente und Apparate für
-öffentliche oder private wissenschaftliche oder Lehranstalten bestimmt sind,
+dass die betreffenden wissenschaftlichen Instrumente und Apparate für öffentliche oder private wissenschaftliche oder Lehranstalten bestimmt sind,
 die von den zuständigen Behörden des Importlandes dazu ermächtigt sind,
 diese Gegenstände zollfrei einzuführen. Die Gegenstände müssen unter Kontrolle und auf Verantwortung dieser Anstalten verwendet werden;
 
@@ -453,8 +444,7 @@ aufgeführten Vorbehalt.
 Falls die Vereinigten Staaten von Amerika der Vereinbarung mit dem in Ziffer 1 vorgesehenen Vorbehalt beitreten und Vertragspartei werden, können
 sie sich gegenüber jedem an dieser Vereinbarung beteiligten Staat auf die
 Bestimmungen des Vorbehalts berufen; desgleichen kann sich auch jeder
-Vertragsstaat den Vereinigten Staaten von Amerika gegenüber auf diesen
-berufen. Keine im Hinblick auf diesen Vorbehalt getroffene Massnahme darf
+Vertragsstaat den Vereinigten Staaten von Amerika gegenüber auf diesen berufen. Keine im Hinblick auf diesen Vorbehalt getroffene Massnahme darf
 einen diskriminierenden Charakter haben.
 
 Text des Vorbehalts:
@@ -483,7 +473,7 @@ AS 1976 2015
 
 Zollordnung im allgemeinen
 
-Geltungsbereich am 9. Februar 20074
+Geltungsbereich am 16. Januar 20134
 Vertragsstaaten
 
 Ratifikation
@@ -492,6 +482,7 @@ Nachfolgeerklärung (N)
 
 Afghanistan
 Ägypten
+Armenien
 Australien
 Barbados
 Belgien
@@ -527,11 +518,10 @@ Kamerun
 Kasachstan
 Kenia*
 Kirgisistan
-Kongo (Brazzaville)
-Kongo (Kinshasa)
 
 19. März
 8. Februar
+23. August
 5. März
 13. April
 31. Oktober
@@ -542,6 +532,7 @@ Kongo (Kinshasa)
 
 1958
 1952
+2010
 1992 B
 1973 N
 1957
@@ -552,6 +543,7 @@ Kongo (Kinshasa)
 
 19. März
 21. Mai
+23. August
 5. März
 30. November
 31. Oktober
@@ -562,6 +554,7 @@ Kongo (Kinshasa)
 
 1958
 1952
+2010
 1992
 1966
 1957
@@ -597,8 +590,6 @@ Kongo (Kinshasa)
 21. Dezember
 15. März
 19. Juli
-26. August
-3. Mai
 
 1997
 1963 B
@@ -627,8 +618,6 @@ Kongo (Kinshasa)
 1998 B
 1967 B
 2005 B
-1968 B
-1962 N
 
 1. Juli
 19. Juli
@@ -657,8 +646,6 @@ Kongo (Kinshasa)
 21. Dezember
 15. März
 19. Juli
-26. August
-30. Juni
 
 1997
 1963
@@ -687,8 +674,6 @@ Kongo (Kinshasa)
 1998
 1967
 2005
-1968
-1960
 
 4
 
@@ -696,13 +681,15 @@ Kongo (Kinshasa)
 
 Inkrafttreten
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 1970 1056, 1974 1503, 1981 104, 1985 373, 1986 107, 2004 3723, 2007 1407 und
+2013 401. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.631.145.141
 
 Einfuhr von Gegenständen erzieherischen, wissenschaftlichen
 und kulturellen Charakters
+
+Inkrafttreten
 
 Vertragsstaaten
 
@@ -710,6 +697,8 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Kongo (Brazzaville)
+Kongo (Kinshasa)
 Kroatien
 Kuba
 Laos
@@ -735,7 +724,10 @@ Tokelau
 Nicaragua
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Norwegen
@@ -748,12 +740,9 @@ Portugal
 Ruanda
 Rumänien
 Russland
-Salomoninseln
-Sambia
-San Marino
-Schweden
-Schweiz*
 
+26. August
+3. Mai
 26. Juli
 27. August
 28. Februar
@@ -780,26 +769,9 @@ Schweiz*
 31. Oktober
 1. Januar
 31. Oktober
-22. April
-26. Juni
-2. April
-19. Dezember
-12. Juni
-17. Januar
-30. August
-24. September
-11. Juni
-1. Dezember
-24. November
-7. Oktober
-3. September
-1. November
-30. Juli
-21. Mai
-7. April
 
-Inkrafttreten
-
+1968 B
+1962 N
 1993 N
 1952 B
 1952 B
@@ -826,24 +798,9 @@ Inkrafttreten
 1957
 1986
 1957
-1968 B
-1961 N
-1959 B
-1977 B
-1958 B
-1952
-1952
-1971 B
-1984 B
-1964 N
-1970 B
-1994
-1981 N
-1974 N
-1985 B
-1952
-1953
 
+26. August
+30. Juni
 8. Oktober
 27. August
 21. Mai
@@ -870,24 +827,9 @@ Inkrafttreten
 31. Oktober
 1. Januar
 31. Oktober
-22. April
-1. Oktober
-2. April
-19. Dezember
-12. Juni
-21. Mai
-30. August
-24. September
-11. Juni
-1. Juli
-24. November
-7. Oktober
-7. Juli
-24. Oktober
-30. Juli
-21. Mai
-7. April
 
+1968
+1960
 1991
 1952
 1952
@@ -914,6 +856,54 @@ Inkrafttreten
 1957
 1986
 1957
+
+31. Oktober
+31. Oktober
+22. April
+26. Juni
+2. April
+19. Dezember
+12. Juni
+17. Januar
+30. August
+24. September
+11. Juni
+1. Dezember
+24. November
+7. Oktober
+
+1957
+1957
+1968 B
+1961 N
+1959 B
+1977 B
+1958 B
+1952
+1952
+1971 B
+1984 B
+1964 N
+1970 B
+1994
+
+31. Oktober
+31. Oktober
+22. April
+1. Oktober
+2. April
+19. Dezember
+12. Juni
+21. Mai
+30. August
+24. September
+11. Juni
+1. Juli
+24. November
+7. Oktober
+
+1957
+1957
 1968
 1960
 1959
@@ -926,95 +916,98 @@ Inkrafttreten
 1962
 1970
 1994
-1978
-1964
-1985
-1952
-1953
 15
 
 0.631.145.141
 
-Vertragsstaaten
-
 Zollordnung im allgemeinen
+
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Salomoninseln
+Sambia
+San Marino
+Schweden
+Schweiz*
 Serbien
-12. März
 Sierra Leone
-13. März
 Simbabwe
-1. Dezember
 Singapur
-11. Juli
 Slowakei
-9. Juni
 Slowenien
-6. Juli
 Spanien
-7. Juli
 Sri Lanka
-8. Januar
 Syrien
-16. September
 Tansania
-26. März
 Thailand
-18. Juni
+Togo
 Tonga
-11. November
 Trinidad und Tobago
-11. April
 Tschechische Republik
-22. August
 Tunesien
-14. Mai
 Uganda
-15. April
 Ungarn
-15. März
 Uruguay
-20. April
 Venezuela
-1. Mai
 Vereinigte Staaten*
-2. November
 Vereinigtes Königreich
-11. März
 Anguilla
-11. März
 Britische Jungferninseln
-11. März
 Falklandinseln
-11. März
 Gibraltar
-11. März
 Insel Man
-11. März
 Kanalinseln
-11. März
 Montserrat
-11. März
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
-11. März
 Vietnam
-1. Juni
 Zypern
-16. Mai
-*
 
-16
+3. September
+1. November
+30. Juli
+21. Mai
+7. April
+12. März
+13. März
+1. Dezember
+11. Juli
+9. Juni
+6. Juli
+7. Juli
+8. Januar
+16. September
+26. März
+18. Juni
+16. November
+11. November
+11. April
+22. August
+14. Mai
+15. April
+15. März
+20. April
+1. Mai
+2. November
+11. März
+11. März
+11. März
+11. März
+11. März
+11. März
+11. März
+11. März
 
-Vorbehalte und Erklärungen siehe hiernach.
-
-Inkrafttreten
-
+1981 N
+1974 N
+1985 B
+1952
+1953
 2001 N
 1962 N
 1998 N
@@ -1026,6 +1019,7 @@ Inkrafttreten
 1980
 1963 B
 1951
+2009
 1977 N
 1966 N
 1997 B
@@ -1044,6 +1038,11 @@ Inkrafttreten
 1954
 1954
 
+7. Juli
+24. Oktober
+30. Juli
+21. Mai
+7. April
 27. April
 27. April
 18. April
@@ -1055,6 +1054,7 @@ Inkrafttreten
 16. September
 26. März
 21. Mai
+16. November
 4. Juni
 31. August
 22. August
@@ -1073,6 +1073,11 @@ Inkrafttreten
 11. März
 11. März
 
+1978
+1964
+1985
+1952
+1953
 1992
 1961
 1980
@@ -1084,6 +1089,7 @@ Inkrafttreten
 1980
 1963
 1952
+2009
 1970
 1962
 1997
@@ -1102,6 +1108,10 @@ Inkrafttreten
 1954
 1954
 
+11. März
+1. Juni
+16. Mai
+
 1954
 1952 B
 1963 N
@@ -1113,6 +1123,14 @@ Inkrafttreten
 1954
 1952
 1960
+
+*
+
+16
+
+Inkrafttreten
+
+Vorbehalte und Erklärungen siehe hiernach.
 
 Einfuhr von Gegenständen erzieherischen, wissenschaftlichen
 und kulturellen Charakters

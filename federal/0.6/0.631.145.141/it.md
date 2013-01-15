@@ -4,8 +4,8 @@ sr: "0.631.145.141"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/463_463_475"
 title: "Accordo del 22 novembre 1950 per l'importazione di oggetti di carattere educativo, scientifico o culturale (con All. e Protocollo)"
 lang: "it"
-version: "2007-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/463_463_475/20070209/it/pdf-a/fedlex-data-admin-ch-eli-cc-1953-463_463_475-20070209-it-pdf-a.pdf"
+version: "2013-01-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/463_463_475/20130116/it/pdf-a/fedlex-data-admin-ch-eli-cc-1953-463_463_475-20130116-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 25 settembre 19522
 Istrumento di ratificazione depositato dalla Svizzera il 7 aprile 1953
 Entrato in vigore per la Svizzera il 7 aprile 1953
 
-(Stato 9 febbraio 2007)
+(Stato 16 gennaio 2013)
 
 Preambolo
 Gli Stati contraenti,
@@ -302,7 +302,8 @@ per conto di essa;
 
 c.
 
-Giornali e periodici in cui la pubblicità occupa oltre il 70 per cento dello spazio disponibile;
+Giornali e periodici in cui la pubblicità occupa oltre il 70 per cento dello
+spazio disponibile;
 
 d.
 
@@ -447,7 +448,7 @@ RU 1976 2015
 Importazione d'oggetti di carattere
 educativo, scientifico o culturale
 
-Campo d'applicazione il 9 febbraio 20074
+Campo d'applicazione il 16 gennaio 20134
 Stati partecipanti
 
 Ratifica
@@ -456,6 +457,7 @@ Dichiarazione di
 successione (S)
 
 Afghanistan
+Armenia
 Australia
 Austria
 Barbados
@@ -490,11 +492,9 @@ Giappone
 Giordania
 Grecia
 Guatemala
-Haiti
-Iran
-Iraq
 
 19 marzo
+23 agosto
 5 marzo
 12 giugno
 13 aprile
@@ -508,6 +508,7 @@ Iraq
 22 agosto
 
 1958
+2010
 1992 A
 1958 A
 1973 S
@@ -521,6 +522,7 @@ Iraq
 1997 A
 
 19 marzo
+23 agosto
 5 marzo
 12 giugno
 30 novembre
@@ -534,6 +536,7 @@ Iraq
 22 agosto
 
 1958
+2010
 1992
 1958
 1966
@@ -568,9 +571,6 @@ Iraq
 31 dicembre
 12 dicembre
 8 luglio
-14 maggio
-7 gennaio
-11 agosto
 
 1997
 1963 S
@@ -594,9 +594,6 @@ Iraq
 1958 A
 1955
 1960
-1954
-1966
-1972 A
 
 1° luglio
 16 agosto
@@ -620,9 +617,6 @@ Iraq
 31 dicembre
 12 dicembre
 8 luglio
-14 maggio
-7 gennaio
-11 agosto
 
 1997
 1960
@@ -646,14 +640,13 @@ Iraq
 1958
 1955
 1960
-1954
-1966
-1972
 
 4
 
 Entrata in vigore
 
+RU 1970 1055, 1974 1503, 1981 104, 1985 373, 1986 107, 2004 3723, 2007 1407 e
+2013 401
 Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
 DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
@@ -670,6 +663,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Haiti
+Iran
+Iraq
 Irlanda
 Israele
 Italia
@@ -704,17 +700,17 @@ Oman
 Paesi Bassi
 Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maartena
 Pakistan
 Polonia
 Portogallo
-Regno Unito
-Anguilla
-Gibilterra
-Isola di Man
-Isole del Canale
-Isole Falkland
-Isole Vergini britanniche
 
+14 maggio
+7 gennaio
+11 agosto
 19 settembre
 27 marzo
 26 novembre
@@ -749,21 +745,11 @@ Isole Vergini britanniche
 31 ottobre
 31 ottobre
 1° gennaio
-17 gennaio
-24 settembre
-11 giugno
-11 marzo
-11 marzo
-11 marzo
-11 marzo
-11 marzo
-11 marzo
-11 marzo
+31 ottobre
 
-14
-
-Entrata in vigore
-
+1954
+1966
+1972 A
 1978 A
 1952
 1962 A
@@ -798,17 +784,11 @@ Entrata in vigore
 1957
 1957
 1986
-1952
-1971 A
-1984 A
-1954
-1954
-1954
-1954
-1954
-1954
-1954
+1957
 
+14 maggio
+7 gennaio
+11 agosto
 19 settembre
 21 maggio
 26 novembre
@@ -843,17 +823,11 @@ Entrata in vigore
 31 ottobre
 31 ottobre
 1° gennaio
-21 maggio
-24 settembre
-11 giugno
-11 marzo
-11 marzo
-11 marzo
-11 marzo
-11 marzo
-11 marzo
-11 marzo
+31 ottobre
 
+1954
+1966
+1972
 1978
 1952
 1962
@@ -888,16 +862,35 @@ Entrata in vigore
 1957
 1957
 1986
+1957
+
+31 ottobre
+31 ottobre
+17 gennaio
+24 settembre
+11 giugno
+
+1957
+1957
+1952
+1971 A
+1984 A
+
+31 ottobre
+31 ottobre
+21 maggio
+24 settembre
+11 giugno
+
+1957
+1957
 1952
 1971
 1984
-1954
-1954
-1954
-1954
-1954
-1954
-1954
+
+14
+
+Entrata in vigore
 
 0.631.145.141
 
@@ -911,6 +904,27 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Regno Unito
+11 marzo
+1954
+Anguilla
+11 marzo
+1954
+Gibilterra
+11 marzo
+1954
+Isola di Man
+11 marzo
+1954
+Isole del Canale
+11 marzo
+1954
+Isole Falkland
+11 marzo
+1954
+Isole Vergini britanniche
+11 marzo
+1954
 Montserrat
 11 marzo
 1954
@@ -969,6 +983,8 @@ Tanzania
 Thailandia
 18 giugno
 1951
+Togo
+16 novembre 2009
 Tonga
 11 novembre 1977 S
 Trinidad e Tobago
@@ -1001,7 +1017,21 @@ Zimbabwe
 Entrata in vigore
 
 11 marzo
+11 marzo
+11 marzo
+11 marzo
+11 marzo
+11 marzo
+11 marzo
+11 marzo
 
+1954
+1954
+1954
+1954
+1954
+1954
+1954
 1954
 
 11 marzo
@@ -1024,6 +1054,7 @@ Entrata in vigore
 7 aprile
 26 marzo
 21 maggio
+16 novembre
 4 giugno
 31 agosto
 14 maggio
@@ -1055,6 +1086,7 @@ Entrata in vigore
 1953
 1963
 1952
+2009
 1970
 1962
 1971
@@ -1068,17 +1100,16 @@ Entrata in vigore
 
 Riserve e dichiarazioni, vedi qui di seguito.
 
-Riserve e dichiarazioni
-Germania
-1. L’Accordo summenzionato non sarà applicabile al territorio della Sarre sino alla
-scadenza del periodo transitorio previsto nell’articolo 3 del Trattato del 27 ottobre
-
 15
 
 0.631.145.141
 
 Ordinamento generale
 
+Riserve e dichiarazioni
+Germania
+1. L’Accordo summenzionato non sarà applicabile al territorio della Sarre sino alla
+scadenza del periodo transitorio previsto nell’articolo 3 del Trattato del 27 ottobre
 1956 tra la Francia e la Repubblica federale di Germania sul regolamento relativo
 alla questione della Sarre.
 2. Giusta gli scopi dell’Accordo, come essi sono definiti nel preambolo, la Repubblica federale interpreta la disposizione contenuta nell’articolo primo dell’Accordo
@@ -1119,25 +1150,26 @@ le quali sono assoggettate ai diritti doganali previsti nelle rubriche pertinent
 Tariffa.
 Stati Uniti
 La ratifica è vincolata alla riserva contenuta nel Protocollo allegato all’Accordo.
-Svizzera5
-Il Governo della Svizzera si riserva di riprendere la piena libertà d’azione verso
-quegli Stati contraenti che applicassero unilateralmente limitazioni quantitative o
-misure di controllo dei cambi tali da rendere inoperante l’Accordo.
-5
 
 16
-
-Art. 1 del DF del 25 set. 1952 (RU 1953 473).
 
 Importazione d'oggetti di carattere
 educativo, scientifico o culturale
 
 0.631.145.141
 
+Svizzera5
+Il Governo della Svizzera si riserva di riprendere la piena libertà d’azione verso
+quegli Stati contraenti che applicassero unilateralmente limitazioni quantitative o
+misure di controllo dei cambi tali da rendere inoperante l’Accordo.
 La mia firma è inoltre apposta senza pregiudicare l’atteggiamento del Governo della
 Svizzera riguardo alla Carta dell’Avana che istituisce un’organizzazione internazionale del commercio, firmata all’Avana il 24 marzo 1948.
 L’accordo si applica pure al Principato del Liechtenstein fintantoché questo Stato
 sarà legato alla Svizzera da un trattato d’unione doganale.
+
+5
+
+Art. 1 del DF del 25 set. 1952 (RU 1953 473).
 
 17
 
