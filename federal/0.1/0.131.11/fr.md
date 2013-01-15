@@ -4,14 +4,13 @@ sr: "0.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/523"
 title: "Protocole additionnel du 9 novembre 1995 à la Convention-cadre européenne sur la coopération transfrontalière des collectivités ou autorités territoriales"
 lang: "fr"
-version: "2009-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/523/20090309/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-523-20090309-fr-pdf-a.pdf"
+version: "2013-01-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/523/20130116/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-523-20130116-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.131.11
+Texte original
 
 Protocole
 additionnel à la Convention-cadre européenne
@@ -22,9 +21,9 @@ Approuvé par l’Assemblée fédérale le 9 juin 19981
 Instrument de ratification déposé par la Suisse le 1er septembre 1998
 Entré en vigueur pour la Suisse le 1er décembre 1998
 
-(Etat le 9
+(Etat le 16
 
-mars 2009)
+janvier 2013)
 
 Les Etats membres du Conseil de l’Europe
 signataires du présent Protocole additionnel à la Convention-cadre européenne sur la
@@ -97,7 +96,7 @@ l’organisme de coopération transfrontalière n’est toutefois pas habilité 
 prendre des actes de portée générale ou susceptibles d’affecter les droits et
 libertés des personnes;
 
-Des collectivités ou autorités territoriales – Prot. add.
+Des collectivités ou autorités territoriales. Prot. add.
 
 0.131.11
 
@@ -183,7 +182,7 @@ son dépôt.
 
 4
 
-Des collectivités ou autorités territoriales – Prot. add.
+Des collectivités ou autorités territoriales. Prot. add.
 
 0.131.11
 
@@ -229,7 +228,7 @@ tout Etat invité à adhérer au présent Protocole.
 
 Coopération transfrontalière
 
-Champ d’application le 9 mars 20094
+Champ d’application le 16 janvier 20134
 Etats parties
 
 Ratification
@@ -244,6 +243,7 @@ Allemagneb
 Arméniea
 Autricheb
 Azerbaïdjan* b
+Belgiquea
 Bosnie et Herzégovinea
 Bulgarieb
 Franceb
@@ -252,6 +252,8 @@ Lituaniea
 Luxembourga
 Moldova
 Monacob
+Monténégrob
+Norvègeb
 Pays-Basa c
 Russiea
 Slovaquieb
@@ -265,6 +267,7 @@ Ukrainea
 31 octobre
 17 mars
 30 mars
+12 juin
 7 octobre
 30 juin
 4 octobre
@@ -273,6 +276,8 @@ Ukrainea
 25 février
 27 juin
 18 septembre
+8 décembre
+18 octobre
 9 mai
 27 novembre
 1er février
@@ -286,6 +291,7 @@ Ukrainea
 1er février
 18 juin
 1er juillet
+13 septembre
 8 janvier
 1er octobre
 5 janvier
@@ -294,6 +300,8 @@ Ukrainea
 1er décembre
 28 septembre
 19 décembre
+9 mars
+19 janvier
 1er décembre
 28 février
 2 mai
@@ -317,6 +325,7 @@ c
 2003
 2004
 2004
+2009
 2008
 2005
 1999
@@ -325,6 +334,8 @@ c
 1997
 2001 Si
 2007
+2010
+2010
 1997
 2008
 2000
@@ -339,6 +350,7 @@ c
 2004
 2004
 2009
+2009
 2005
 2000
 1999
@@ -346,6 +358,8 @@ c
 1998
 2001
 2007
+2011
+2011
 1998
 2009
 2000
@@ -365,5 +379,5 @@ Conformément à l’art. 8, par. 1, du Protocole additionnel, cette Partie cont
 déclaré qu’elle appliquera les seules dispositions de l’art. 4.
 Le Protocole additionnel s’applique au Royaume en Europe.
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 2002 3497, 2006 1149, 2009 1655 et 2013 397. Une version du champ d’application
+mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
