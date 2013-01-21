@@ -4,15 +4,15 @@ sr: "946.231.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/77"
 title: "Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre de la Côte d'Ivoire"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20130101-fr-pdf-a.pdf"
+version: "2013-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20130122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20130122-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.13
 Ordonnance
 instituant des mesures à l’encontre de la Côte d’Ivoire
-du 19 janvier 2005 (Etat le 1er janvier 2013)
+du 19 janvier 2005 (Etat le 22 janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -64,7 +64,7 @@ l’intention des forces d’un État qui, conformément au droit international,
 
 loi fédérale du 13 décembre 1996 sur le matériel de guerre4 sont réservées.
 
-RO 2005 699
+AS 2005 699
 1
 RS 946.231
 2
@@ -197,7 +197,7 @@ La présente ordonnance entre en vigueur le 20 janvier 2005.
 
 946.231.13
 
-Commerce extérieur
+Aussenhandel
 
 Annexe5
 (art. 2, al. 1, et 4, al. 1)
@@ -206,6 +206,11 @@ Personnes physiques, entreprises et entités soumises aux mesures de coercition 
 LAST NAME
 
 FIRST NAME
+
+BLÉ
+GOUDÉ
+
+Charles
 
 ALIAS
 
@@ -217,24 +222,32 @@ INFORMATION
 
 DESIGNATION/JUSTIFICATION
 
-BLÉ
-
-Goudé
-Charles
-
 Général
 
 Date of Birth:
 01.01.1972
 
-P.: 04LE66241
-République
-de Côte d’Ivoire
+Passport: 04LE66241
+République de Côte
+d’Ivoire
 Issued on: 10.11.2005
 Valid until: 09.11.2008
 
 Leader of COJEP
-(«Young Patriots»)
+(«Young Patriots»), repeated
+public statements advocating
+violence against United
+Nations installations and
+personnel, and against foreigners; direction of and
+participation in acts of violence by street militias,
+including beatings, rapes and
+extrajudicial killings; intimidation of the United Nations,
+the International Working
+Group (IWG), the political
+opposition and independent
+press; sabotage of international radio stations; obstacle to
+the action of the IWG, the
+United Nations Operation in
 
 Génie de Kpo
 Gbapé Zadi
@@ -263,31 +276,89 @@ République
 de Côte d’Ivoire
 Issued on: 20.12.2002
 Valid until: 11.12.2005
-P.: 98LC39292 République
-de Côte d’Ivoire
+P.: 98LC39292
+République de Côte
+d’Ivoire
 Issued on: 24.11.2000
 Valid until: 23.11.2003
 
-Nouvelle teneur selon le ch. I de l’O du DEFR du 22 janv. 2007, en vigueur depuis le 30 janv. 2007 (RO 2007 233).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 18 janv. 2013, en vigueur depuis le 22 janv. 2013 (RO 2013 333).
 
-946.231.13
-
-Mesures à l’encontre de la Côte d’Ivoire
+Massnahmen gegenüber Côte d’Ivoire
 
 LAST NAME
 
 FIRST NAME
 
-KOUADIO
+946.231.13
+ALIAS
 
-Djué
-N’goran
+DATE OF BIRTH/PLACE
+OF BIRTH/NATIONALITY
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+DESIGNATION/JUSTIFICATION
+
+Côte d’Ivoire (UNOCI), the
+French Forces and to the
+peace process as defined by
+resolution 1643 (2005).
+DJÉDJÉ
+
+Alcide
+
+Date of Birth:
+20.10.1956
+
+Close advisor to
+Mr. Gbagbo: participation in
+the illegitimate government
+of Mr. Gbagbo, obstruction
+of the peace and reconciliation process, public incitement
+to hatred and violence.
+
+Place of Birth:
+Abidjan, Côte d’Ivoire
+Nationality:
+Ivorian
+DJUÉ
+
+5
+
 Eugène
+N’goran
+Kouadio
 
-FOFIE
+Date of Birth:
+01.01.1966 or 20.12.1969
+Nationality:
+Ivorian
 
-Martin
-Kouakou
+Passport: 04 LE 017521
+Issued on: 10.02.2005
+Valid until: 10.02.2008
+
+Leader of the Union des
+Patriotes pour la Libération
+Totale de la Côte d’Ivoire
+(UPLTCI). Repeated public
+statements advocating violence against United Nations
+installations and personnel,
+and against foreigners;
+direction of and participation
+in acts of violence by street
+militias, including beatings,
+rapes and extrajudicial killings; obstacle to the action
+
+946.231.13
+
+Aussenhandel
+
+LAST NAME
+
+FIRST NAME
 
 ALIAS
 
@@ -299,38 +370,169 @@ INFORMATION
 
 DESIGNATION/JUSTIFICATION
 
-Date of Birth:
-01.01.1966 or 20.12.1969
+of IWG, UNOCI, the French
+Forces and to the peace
+process as defined by resolution 1643 (2005).
+FOFIE
 
-Passport:
-04 LE 017521 issued on
-10 February 2005 and
-valid until 10 February
-2008
+Martin
+Kouakou
 
-Leader of the UPLTCI
-(Union des patriotes pour la
-libération totale de la Côte
-d’Ivoire)
-
-No passport or I.D.
-in possession
-
-Chief Corporal New Force
-Commandant, Korhogo
-Sector
-
-Nationality:
-Ivorian
 Date of Birth:
 01.01.1968
+Place of Birth:
+Bohi, Côte d’Ivoire
 Nationality:
 Ivorian
 
-5
+GBAGBO
 
-946.231.13
+Laurent
+
+Date of Birth:
+31.05.1945
+Place of Birth:
 
 6
 
-Commerce extérieur
+Burkina Faso Identity
+Card
+Number: 2096927
+Issued on: 17.03.2005
+
+Chief Corporal New Force
+Commandant, Korhogo
+Sector. Forces under his
+command engaged in recruBurkina Faso Nationality itment of child soldiers,
+Certificate: CNB N.076 abductions, imposition of
+forced labor, sexual abuse of
+(17.02.2003)
+women, arbitrary arrests and
+Father’s Name: Yao Koffi extrajudicial killings, contraFOFIE
+ry to human rights conventiMother’s Name: Ama
+ons and to international
+Krouama KOSSONOU
+humanitarian law; obstacle to
+the action of the IWG,
+Côte d’Ivoire Identity
+UNOCI, French Forces and
+Card
+Number: 970860100249 to the peace process as
+defined by resolution 1643
+Issued on: 05.08.1997
+(2005).
+Valid until: 05.08.2007
+Former President of Côte
+d’Ivoire: obstruction of the
+peace and reconciliation
+
+Massnahmen gegenüber Côte d’Ivoire
+
+LAST NAME
+
+FIRST NAME
+
+946.231.13
+ALIAS
+
+DATE OF BIRTH/PLACE
+OF BIRTH/NATIONALITY
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+Gagnoa, Côte d’Ivoire
+
+process, rejection of the
+results of the presidential
+election.
+
+Nationality:
+Ivorian
+GBAGBO
+
+Simone
+
+Chairperson of the Parliamentary Group of the Ivorian
+Popular Front (FPI): obstruction of the peace and reconciliation process, public incitement to hatred and
+violence.
+
+Date of Birth:
+20.06.1949
+Place of Birth:
+Moossou, Grand-Bassam,
+Côte d’Ivoire
+Nationality:
+Ivorian
+
+N’GUESSAN
+
+Pascal
+Affi
+
+Date of Birth:
+01.01.1953
+
+Passport Number:
+PD - AE 09DD00013
+
+Chairman of the Ivorian
+Popular Front (FPI): obstruction of the peace and reconciliation process, incitement to
+hatred and violence.
+
+Passport Number:
+PD - AE 065FH08
+
+Secretary-General of the
+socalled «presidency» of
+Mr. Gbagbo: participation in
+the illegitimate government
+
+Place of Birth:
+Bouadriko, Côte d’Ivoire
+Nationality:
+Ivorian
+
+TAGRO
+
+Désiré
+
+Date of Birth:
+27.01.1959
+Place of Birth:
+
+7
+
+DESIGNATION/JUSTIFICATION
+
+946.231.13
+
+Aussenhandel
+
+LAST NAME
+
+FIRST NAME
+
+ALIAS
+
+DATE OF BIRTH/PLACE
+OF BIRTH/NATIONALITY
+
+Issia, Côte d’Ivoire
+Nationality:
+Ivorian
+Deceased on:
+12.04.2011 in Abidjan
+
+8
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+DESIGNATION/JUSTIFICATION
+
+of Mr. Gbagbo, obstruction
+of the peace and reconciliation process, rejection of the
+results of the presidential
+election, participation in
+violent repressions of popular movements.
