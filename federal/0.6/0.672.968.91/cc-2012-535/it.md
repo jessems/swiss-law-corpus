@@ -4,8 +4,8 @@ sr: "0.672.968.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/535"
 title: "Convenzione del 24 febbraio 2011 tra la Confederazione Svizzera e la Repubblica di Singapore per evitare le doppie imposizioni in materia di imposte sul reddito (con Protocollo e acc. amichevole)"
 lang: "it"
-version: "2012-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/535/20120801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-535-20120801-it-pdf-a.pdf"
+version: "2013-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/535/20130122/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-535-20130122-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclusa il 24 febbraio 2011
 Approvata dall’Assemblea federale il 16 marzo 20122
 Entrata in vigore con scambio di note il 1° agosto 2012
 
-(Stato 1° agosto 2012)
+(Stato 22 gennaio 2013)
 
 Il Consiglio federale
 e
@@ -459,10 +459,10 @@ Interessi
 
 1. Gli interessi provenienti da uno Stato contraente pagati ad un residente dell’altro
 Stato contraente sono imponibili in detto altro Stato.
-2. Tuttavia, tali dividendi possono anche essere tassati nello Stato contraente dal
+2. Tuttavia, tali interessi possono anche essere tassati nello Stato contraente dal
 quale essi provengono ed in conformità alla legislazione di detto Stato, ma se il
 beneficiario effettivo degli interessi è residente dell’altro Stato contraente, l’imposta
-così applicata non può eccedere il 5 per cento dell’importo lordo degli interessi.
+così applicata non può eccedere il 5 per cento dell’importo lordo degli interessi.3
 3. Nonostante le disposizioni del paragrafo 2:
 a)
 
@@ -482,14 +482,18 @@ sono esenti da imposta a Singapore.
 
 4. Le autorità competenti degli Stati contraenti disciplinano di comune accordo
 l’applicazione di queste disposizioni.
-5. Ai fini del presente articolo il termine «interessi» designa i redditi provenienti da
-crediti di ogni natura, corredati o meno di pegno ipotecario o di una clausola di
+3
+
 8
+
+Correzione con effetto dal 22 gen. 2013 (RU 2013 287).
 
 Imposte sul reddito. Conv. con Singapore
 
 0.672.968.91
 
+5. Ai fini del presente articolo il termine «interessi» designa i redditi provenienti da
+crediti di ogni natura, corredati o meno di pegno ipotecario o di una clausola di
 partecipazione agli utili del debitore, e segnatamente i redditi provenienti da prestiti
 pubblici e obbligazioni di prestiti, compresi i premi ed altri frutti relativi a detti
 titoli. Le penalità per pagamento tardivo non sono considerate interessi ai sensi del
@@ -527,13 +531,13 @@ natura corrisposti per l’uso o la concessione in uso di un diritto d’autore 
 letterarie, artistiche o scientifiche, ivi comprese le pellicole cinematografiche, le
 videocassette o le registrazioni su nastro per trasmissioni radiofoniche e televisive, i
 software, di brevetti, marchi di fabbrica o di commercio, disegni o modelli, progetti,
-formule o procedimenti segreti oppure per l’uso o la concessione in uso di attrezzature industriali, commerciali o scientifiche o per informazioni concernenti esperienze di carattere industriale, commerciale o scientifico.
-9
+formule o procedimenti segreti oppure per l’uso o la concessione in uso di attrezza9
 
 0.672.968.91
 
 Doppie imposizioni
 
+ture industriali, commerciali o scientifiche o per informazioni concernenti esperienze di carattere industriale, commerciale o scientifico.
 4. Le disposizioni dei paragrafi 1 e 2 non si applicano nel caso in cui il beneficiario
 effettivo dei canoni, residente di uno Stato contraente, eserciti, nell’altro Stato contraente dal quale provengono i canoni, un’attività commerciale o industriale per
 mezzo di una stabile organizzazione ivi situata o una professione indipendente mediante una base fissa ivi situata e i diritti o i beni generatori dei canoni si ricolleghino effettivamente a detta stabile organizzazione o base fissa. In tale ipotesi trovano applicazione le disposizioni dell’articolo 7 o dell’articolo 14.
@@ -567,16 +571,16 @@ esercizio sono imponibili soltanto in questo Stato contraente.
 4. Gli utili che un residente di uno Stato contraente ritrae dall’alienazione di azioni,
 eccetto le azioni negoziate in una borsa riconosciuta, il cui valore supera i direttamente o indirettamente il 50 per cento dei beni immobili secondo l’articolo 6 e
 situati nell’altro Stato contraente, sono imponibili in questo altro Stato.
-5. Gli utili derivanti dall’alienazione di ogni altro bene diverso da quelli indicati ai
-paragrafi precedenti del presente articolo sono imponibili soltanto nello Stato contraente di cui l’alienante è residente.
 
 10
 
 Imposte sul reddito. Conv. con Singapore
 
-Art. 14
-
 0.672.968.91
+
+5. Gli utili derivanti dall’alienazione di ogni altro bene diverso da quelli indicati ai
+paragrafi precedenti del presente articolo sono imponibili soltanto nello Stato contraente di cui l’alienante è residente.
+Art. 14
 
 Professioni indipendenti
 
@@ -628,19 +632,20 @@ una base fissa che il datore di lavoro ha nell’altro Stato.
 ricevute da un’impresa di uno Stato contraente per un’attività dipendente svolta a
 bordo di navi o aeromobili impiegati nel traffico internazionale, sono imponibili
 soltanto in detto altro Stato.
+
+11
+
+0.672.968.91
 Art. 16
+
+Doppie imposizioni
 
 Compensi e gettoni di presenza
 
 Le partecipazioni agli utili, i gettoni di presenza e le altre retribuzioni analoghe che
 un residente di uno Stato contraente riceve come membro del consiglio di amministrazione o di vigilanza di una società residente dell’altro Stato contraente sono
 imponibili in detto altro Stato.
-11
-
-0.672.968.91
 Art. 17
-
-Doppie imposizioni
 
 Artisti e sportivi
 
@@ -686,19 +691,20 @@ persona fisica sia un residente di detto altro Stato contraente; e
 
 Nonostante le disposizioni del paragrafo 1, le pensioni e le rimunerazioni
 analoghe pagate da uno Stato contraente, da una sua suddivisione politica, da
-un suo ente locale o da un suo ente di diritto pubblico o mediante prelevamento da fondi da essi costituiti a una persona fisica, in corrispettivo di servizi resi a tale Stato, suddivisione, ente locale o ente di diritto pubblico, sono
-imponibili soltanto in questo Stato.
-
-b)
-
-Tuttavia, tali pensioni sono imponibili soltanto nell’altro Stato contraente
-qualora la persona fisica sia un residente di questo Stato e ne abbia la cittadinanza.
+un suo ente locale o da un suo ente di diritto pubblico o mediante prelevamento da fondi da essi costituiti a una persona fisica, in corrispettivo di ser-
 
 12
 
 Imposte sul reddito. Conv. con Singapore
 
 0.672.968.91
+
+vizi resi a tale Stato, suddivisione, ente locale o ente di diritto pubblico, sono
+imponibili soltanto in questo Stato.
+b)
+
+Tuttavia, tali pensioni sono imponibili soltanto nell’altro Stato contraente
+qualora la persona fisica sia un residente di questo Stato e ne abbia la cittadinanza.
 
 3. Le disposizioni degli articoli 15, 16, 17 e 18 si applicano ai salari, agli stipendi e
 alle rimunerazioni analoghe pagati in corrispettivo di servizi resi nell’ambito di
@@ -728,7 +734,7 @@ questi casi, trovano applicazione le disposizioni dell’articolo 7 o dell’art
 3. Nonostante il paragrafo 1, i prelievi effettuati da un residente di Svizzera dal suo
 conto «Supplementary Retirement Scheme» secondo l’articolo 10L della legge sul
 reddito singaporiana (capitolo 134) (edizione 2008) sono imponibili solo a Singapore, e i versamenti a un residente di Singapore di un piano di previdenza individuale paragonabile a una forma riconosciuta della previdenza professionale secondo
-l’articolo 82 della legge federale del 25 giugno 19823 sulla previdenza professionale
+l’articolo 82 della legge federale del 25 giugno 19824 sulla previdenza professionale
 per la vecchiaia, i superstiti e l’invalidità, sono imponibili solo in Svizzera.
 Art. 22
 
@@ -736,12 +742,7 @@ Clausola di trasferimento
 
 1. Quando la presente Convenzione prevede (con o senza condizioni) che un reddito
 da fonte svizzera è esente da imposta o è imposto con aliquota ridotta in Svizzera e
-che, secondo la legge in vigore a Singapore, detto reddito è imposto soltanto per la
-parte trasferita o percepita a Singapore e non per l’ammontare complessivo, l’ esenzione dall’imposta o la riduzione dell’aliquota in Svizzera, prevista dalla presente
-Convenzione, si applica soltanto alla parte di tale reddito trasferita o percepita a
-Singapore.
-
-3
+4
 
 RS 831.40
 
@@ -751,6 +752,10 @@ RS 831.40
 
 Doppie imposizioni
 
+che, secondo la legge in vigore a Singapore, detto reddito è imposto soltanto per la
+parte trasferita o percepita a Singapore e non per l’ammontare complessivo, l’ esenzione dall’imposta o la riduzione dell’aliquota in Svizzera, prevista dalla presente
+Convenzione, si applica soltanto alla parte di tale reddito trasferita o percepita a
+Singapore.
 2. Il paragrafo 1 non deve essere interpretato nel senso che viene applicato se Singapore esonera da imposta i redditi di cui alla lettera b) del paragrafo 1 dell’articolo 23. In questo caso l’esenzione o la riduzione dell’imposta in Svizzera prevista
 dalla presente Convenzione si applica solo a l’ammontare totale dei redditi di fonti
 svizzere esentati da imposta a Singapore.
@@ -794,13 +799,14 @@ qualora un residente di Svizzera ritrae dividendi, interessi o canoni che second
 la Svizzera accorda, su domanda del residente, uno sgravio che può avere le
 seguenti forme:
 (i) computo dell’imposta pagata a Singapore, secondo le disposizioni degli
-articoli 10, 11 o 12, sull’imposta svizzera sul reddito di suddetto residente; l’ammontare così computato non può tuttavia eccedere la frazione dell’imposta svizzera, calcolata prima del computo, che corrisponde al reddito imponibile a Singapore, o
-(ii) riduzione forfettaria dell’imposta svizzera, o
+articoli 10, 11 o 12, sull’imposta svizzera sul reddito di suddetto residente; l’ammontare così computato non può tuttavia eccedere la fra-
 
 Imposte sul reddito. Conv. con Singapore
 
 0.672.968.91
 
+zione dell’imposta svizzera, calcolata prima del computo, che corrisponde al reddito imponibile a Singapore, o
+(ii) riduzione forfettaria dell’imposta svizzera, o
 (iii) in un’esenzione parziale per dividendi, interessi o canoni in questione
 dall’imposta svizzera, ma almeno in una deduzione dell’imposta pagata
 a Singapore dall’ammontare lordo dei dividendi, interessi o canoni;
@@ -838,7 +844,6 @@ assoggettate altre imprese analoghe del primo Stato.
 promuovere lo sviluppo economico e sociale conformemente alla sua politica nazionale non deve essere interpretato come una discriminazione conformemente al
 presente articolo.
 6. Le disposizioni del presente articolo si applicano alle imposte oggetto della presente Convenzione.
-
 15
 
 0.672.968.91
@@ -954,7 +959,7 @@ dell’entra in vigore della presente Convenzione o dopo tale data, concernenti 
 tassazione che iniziano il 1° gennaio del secondo anno civile dopo
 l’entrata in vigore della Convenzione, o dopo tale data.
 
-2. La Convenzione del 25 novembre 19754 tra la Confederazione Svizzera e la
+2. La Convenzione del 25 novembre 19755 tra la Confederazione Svizzera e la
 Repubblica di Singapore per evitare le doppie imposizioni in materia di imposte sul
 reddito e sul patrimonio cesserà di essere applicabile per tutti i casi contemplati nella
 presente Convenzione alla data dell’entrata in vigore delle disposizioni della presente Convenzione.
@@ -986,7 +991,7 @@ Denuncia
 La presente Convenzione rimane in vigore sino alla denuncia da parte di uno Stato
 contraente. Ciascuno Stato contraente può denunciare la Convenzione per via diplomatica con un preavviso minimo di sei mesi prima della fine di ogni anno civile.
 In tal caso, la Convenzione cessa di essere applicabile:
-4
+5
 
 18
 
@@ -1148,9 +1153,9 @@ Imposte sul reddito. Conv. con Singapore
 
 0.672.968.91
 
-Traduzione5
+Traduzione6
 
-Accordo amichevole6
+Accordo amichevole7
 relativo l’interpretazione della lettera c) del numero 6 del
 Protocollo concernente la Convenzione tra la Confederazione Svizzera
 e la Repubblica di Singapore per evitare le doppie imposizioni in
@@ -1177,8 +1182,8 @@ Pertanto, questi requisiti sono da interpretare in modo tale che sia possibile r
 anche le seguenti informazioni:
 a)
 
-5
 6
+7
 
 identifica la persona o le persone oggetto del controllo o dell’inchiesta, fermo restando che questa identificazione può essere effettuata anche in altro
 modo che indicandone il nome e l’indirizzo; e
