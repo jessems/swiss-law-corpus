@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.58"
 title: "Verordnung über Geoinformation"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/10823/de"
+version: "2013-01-22"
+source: "https://www.lexfind.ch/tolv/10826/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2883"
 format: "pdf"
 ---
@@ -167,12 +167,10 @@ i. pflegt Kontakte zu Dritten, insbesondere zum Bund, Kantonen, Gemeinden,
 Fach- und Benutzergruppen sowie Herstellerfirmen von Software.
 §8
 GIS-Koordinationsgruppe Gemeinden-Kanton
+1
 Die GIS-Koordinationsgruppe Gemeinden-Kanton setzt sich paritätisch aus
 Vertretern der Gemeinden und Mitgliedern der GIS-Kommission zusammen. Sie
 umfasst 6 bis 10 Mitglieder.
-
-1
-
 1
 
 Fassung vom 12. Januar 2010 (GS 37.3), in Kraft seit 1. April 2010.
@@ -210,12 +208,12 @@ Die Dienststellen sind zuständig für ihre fachbezogenen Geobasisdaten, Geoappl
 Die Dienststellen koordinieren ihre Beschaffungen und Projekte mit der GISFachstelle.
 § 10
 Gemeinden
+1
 Die Gemeinden können die kantonale Geodatenbank und die grundlegenden
 Geodienste des Kantons nutzen.
 2
 Sie liefern dem Kanton Kopien ihrer Geobasisdaten, die auf kantonalem oder
 Bundesrecht beruhen.
-1
 
 C.
 
@@ -255,6 +253,7 @@ Geodatenmodelle müssen von der GIS-Fachstelle genehmigt werden.
 
 § 13
 Datenbeschreibungssprache und Datentransfermethode
+1
 Die Datenmodelle der Geobasisdaten sind in INTERLIS gemäss Schweizer
 Norm SN 612030 (Ausgabe 1998) oder SN 612031 (Ausgabe 2006) zu beschreiben.
 2
@@ -263,8 +262,6 @@ austauschbar sein.
 3
 W erden Aufträge zur Erfassung und Nachführung von Geobasisdaten an Dritte
 vergeben, so hat der Datentransfer in INTERLIS zu erfolgen.
-1
-
 § 14
 Nachführung der Geobasisdaten
 Enthalten die fachgesetzlichen Vorschriften keine Bestimmungen über Zeitpunkt
@@ -315,6 +312,29 @@ Vernetzung der Geometadaten.
 Für die Geometadaten ist das Metadatenmodell GM03 gemäss Schweizer
 Norm SN 612050 verbindlich. Die GIS-Fachstelle legt die zwingend zu erfassenden Attribute fest. Vorbehalten bleiben abweichende Vorschriften des Bundes.
 
+D.
+
+Zugang und Nutzung
+
+§ 18
+Zugangsberechtigungsstufen
+1
+Die Geobasisdaten werden folgenden Zugangsberechtigungsstufen zugewiesen:
+a. öffentlich zugängliche Geobasisdaten: Zugangsberechtigungsstufe A;
+b. beschränkt öffentlich zugängliche Geobasisdaten: Zugangsberechtigungsstufe B;
+c. nicht öffentlich zugängliche Geobasisdaten: Zugangsberechtigungsstufe C.
+2
+
+Die Zugangsberechtigungsstufen der Geobasisdaten sind im Anhang festgelegt.
+§ 19
+Zugang zu Geobasisdaten der Stufe A
+1
+Zu Geobasisdaten der Zugangsberechtigungsstufe A wird Zugang gewährt.
+2
+Der Zugang wird im Einzelfall oder generell für Teile des Datensatzes eingeschränkt, aufgeschoben oder verweigert, wenn:
+a. die zielkonforme Durchführung konkreter behördlicher Massnahmen beeinträchtigt würde;
+b. die innere oder äussere Sicherheit der Schweiz gefährdet werden könnte;
+
 7
 
 211.58
@@ -339,6 +359,7 @@ Zugang zu Geobasisdaten der Stufe C
 Zu Geobasisdaten der Zugangsberechtigungsstufe C wird kein Zugang gewährt.
 § 22
 Zugang der kantonalen und kommunalen Behörden
+1
 Die Geobasisdaten sind in der Regel für alle kantonalen und kommunalen
 Behörden frei zugänglich.
 2
@@ -347,31 +368,6 @@ auf Mitarbeiterinnen und Mitarbeiter zu beschränken, welche diese zur Erfüllun
 ihres gesetzlichen Auftrages benötigen.
 3
 W enn Geobasisdaten der Zugriffsberechtigungsstufe B keinen Geheimhaltungsinteressen widersprechen, dürfen sie im internen Datennetz allen Mitarbeiterinnen und Mitarbeitern zugänglich gemacht werden.
-1
-
-D.
-
-Zugang und Nutzung
-
-§ 18
-Zugangsberechtigungsstufen
-1
-Die Geobasisdaten werden folgenden Zugangsberechtigungsstufen zugewiesen:
-a. öffentlich zugängliche Geobasisdaten: Zugangsberechtigungsstufe A;
-b. beschränkt öffentlich zugängliche Geobasisdaten: Zugangsberechtigungsstufe B;
-c. nicht öffentlich zugängliche Geobasisdaten: Zugangsberechtigungsstufe C.
-2
-
-Die Zugangsberechtigungsstufen der Geobasisdaten sind im Anhang festgelegt.
-§ 19
-Zugang zu Geobasisdaten der Stufe A
-1
-Zu Geobasisdaten der Zugangsberechtigungsstufe A wird Zugang gewährt.
-2
-Der Zugang wird im Einzelfall oder generell für Teile des Datensatzes eingeschränkt, aufgeschoben oder verweigert, wenn:
-a. die zielkonforme Durchführung konkreter behördlicher Massnahmen beeinträchtigt würde;
-b. die innere oder äussere Sicherheit der Schweiz gefährdet werden könnte;
-
 § 23
 Zugang über das öffentliche Datennetz
 Geobasisdaten der Zugangsberechtigungsstufe A werden durch die GIS-Fachstelle über das öffentliche Datennetz zugänglich gemacht, soweit sie in genügender Qualität vorliegen.
@@ -398,6 +394,7 @@ Ergänzung vom 12. Januar 2010 (GS 37.3), in Kraft seit 1. April 2010.
 
 § 24
 Geodienste
+1
 Die GIS-Fachstelle betreibt im öffentlichen Datennetz folgende Geodienste:
 a. Darstellungsdienst für die Abfrage und Anzeige von Geobasisdaten;
 b. Suchdienst für die Recherche nach Geobasisdaten auf der Grundlage von
@@ -405,9 +402,6 @@ Geometadaten;
 c. "Download-Dienst" für den Bezug von Geobasisdaten im Abrufverfahren;
 d. Geodienst für die Darstellung von Geobasisdaten als Bilddaten in anderen
 Informatiksystemen (Web Map Service).
-
-1
-
 2
 
 Für die Nachführung der Gebäudedatenbank durch die Gemeinden oder beauftragte Dritte bietet die GIS-Fachstelle besondere Geodienste an.
@@ -421,6 +415,7 @@ Methoden und Applikationen sowohl innerhalb der kantonalen Verwaltung als
 auch im öffentlichen Datennetz auf bestimmte Nutzergruppen beschränken.
 § 26
 Verknüpfung mit anderen Informatiksystemen
+1
 Die Geodienste und Applikationen dürfen mit dem EDV-Grundbuch verknüpft
 werden, sofern die entsprechenden Zugriffsberechtigungen des Grundbuchs
 eingehalten werden.
@@ -428,9 +423,6 @@ eingehalten werden.
 Die Geodienste des Kantons dürfen mit Zustimmung der GIS-Fachstelle mit
 Geoportalen und Geodiensten anderer staatlicher und privater Institutionen
 vernetzt werden.
-
-1
-
 § 27
 Datenabgabe
 1
@@ -486,21 +478,17 @@ Finanzierung
 
 § 32
 Kostenträger der Basisinfrastruktur
+1
 Das Amt für Geoinformation trägt vollumfänglich die Kosten der Basisinfrastruktur des kantonalen GIS.2
 2
 Zur Basisinfrastruktur zählen die kantonale Geodatenbank, die Gebäudedatenbank, das kantonale Geoportal, die grundlegenden Geodienste und Geoapplikationen einschliesslich ihrer technischen Infrastruktur.
 3
 Das Amt für Geoinformation trägt die Lizenzgebühren für die Nutzung von
 Georeferenzdaten von Dritten, die von verwaltungsweitem Interesse sind.3
-1
-
 § 33
 Kostenträger für GIS Desktop-Systeme und Fachapplikationen
-Innerhalb der kantonalen Verwaltung gehen die Beschaffungskosten der Lizen-
-
 1
-
-1
+Innerhalb der kantonalen Verwaltung gehen die Beschaffungskosten der Lizen1
 2
 3
 
@@ -525,7 +513,7 @@ Schlussbestimmungen
 
 § 34
 Aufhebung bisherigen Rechts
-Die Verordnung vom 16. August 2005 2 über die Einsicht in Geodaten des Kantons mit Internet wird aufgehoben.
+Die Verordnung vom 16. August 20052 über die Einsicht in Geodaten des Kantons mit Internet wird aufgehoben.
 § 35
 Inkrafttreten
 Diese Verordnung tritt am 1. Juli 2008 in Kraft.
@@ -1481,14 +1469,6 @@ SR 814.318.142.1 Art. 27
 
 SGS 780.11 §§ 4-6
 
-SR 814.01 Art. 44
-
-SGS 780 § 37
-
-SR 814.12 Art. 4.
-
-SGS 780.11 §§ 25-28
-
 125
 128
 129
@@ -1496,6 +1476,14 @@ SGS 780.11 §§ 25-28
 Ergebnisse Kantonale Beobachtung Bodenbelastung (FABO)
 Regionale Entwässerungsplanung REP
 Kommunale Entwässerungsplanung GEP
+
+SR 814.01 Art. 44
+
+SGS 780 § 37
+
+SR 814.12 Art. 4.
+
+SGS 780.11 §§ 25-28
 
 SR 814.20 Art. 7
 
@@ -1572,6 +1560,8 @@ Zuständige Stelle [Aufsichtsbehörde]
 
 Kanton
 
+SR 814.20 Art. 21
+
 Zugangsberechtigungsstufe
 
 Bund
@@ -1612,27 +1602,7 @@ AUE
 
 B
 
-SGS 455.11 § 7
-
-[BAFU]
-
-AUE
-
-—
-
-A
-
-[BAFU]
-
-AUE
-
-—
-
-A
-
-SR 814.20 Art. 21
 SR 814.201 Art. 29, 30, Anhang 4
-
 134
 
 Wasserqualität (weitere Erhebungen)
@@ -1675,6 +1645,25 @@ Grundwasseraustritte, -fassungen und -anreicherungsanlagen
 Lärmbelastungskataster für Haupt- und übrige Strassen
 
 SR 814.20 Art. 58
+
+SGS 455.11 § 7
+
+[BAFU]
+
+AUE
+
+—
+
+A
+
+[BAFU]
+
+AUE
+
+—
+
+A
+
 SR 814.20 Art. 82
 
 SGS 445 §§ 9, 29
@@ -1885,6 +1874,10 @@ A
 
 Forstliche Planung (Standortverhältnisse, Waldfunktionen)
 
+SR 921.0 Art. 20
+
+SGS 570 §§ 15-20
+
 [BAFU]
 
 FBB
@@ -1892,6 +1885,14 @@ FBB
 —
 
 A
+
+SR 921.01 Art. 18 Abs. 2
+
+SGS 570.11 §§ 24, 26-29
+
+SR 921.0 Art. 33, 34
+
+SGS 570.11 § 25
 
 [BAFU]
 
@@ -1910,18 +1911,6 @@ SR 921.01 Art. 41
 Kantonale Walderhebungen (Grundlagendaten)
 
 Katalog der Geobasisdaten BL nach Bundesrecht
-
-SR 921.0 Art. 20
-
-SGS 570 §§ 15-20
-
-SR 921.01 Art. 18 Abs. 2
-
-SGS 570.11 §§ 24, 26-29
-
-SR 921.0 Art. 33, 34
-
-SGS 570.11 § 25
 
 Seite 4
 
@@ -2097,6 +2086,8 @@ Seite 5
 Anhang II - Katalog der Geobasisdaten nach kantonalem Recht
 Identifikator
 
+Fassung vom 23. Januar 2013
+
 Bezeichnung
 
 Rechtsgrundlage
@@ -2108,6 +2099,7 @@ Bezirksschreibereibezirke
 
 SGS 140 § 45
 
+Zuständige Stelle (Aufsichtsbehörde)
 Kanton
 
 Gemeinde
@@ -2118,8 +2110,6 @@ Bezirksschreibereien
 
 Zugangsberechtigungsstufen
 A
-
-Zuständige Stelle (Aufsichtsbehörde)
 
 SGS 140.1 § 11
 2-BL
@@ -2293,6 +2283,8 @@ Gemeinde
 
 A
 
+SGS 197 Art. 1 Abs. 3, 4
+
 16-BL
 
 Gebäudeadressen (amtliche Vermessung), Erweiterungen und Mehranforderungen gemäss DM01AVBL
@@ -2424,8 +2416,6 @@ SGS 400 §§ 37-47
 Gemeinde
 
 A
-
-SGS 197 Art. 1 Abs. 3, 4
 
 SGS 211 §§ 161, 171 Abs. 1 lit. a
 
@@ -2902,7 +2892,19 @@ AFK
 
 A
 
-Stand: 9. Juni 2008
+63-BL
+
+Solarkataster
+
+SGS 490.11 § 3a
+
+AUE
+
+—
+
+A
+
+Stand: 22. Januar 2013
 
 Katalog der Geobasisdaten BL nach Kantonsrecht
 
