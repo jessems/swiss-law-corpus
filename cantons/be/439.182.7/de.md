@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.182.7"
 title: "Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen"
 lang: "de"
-version: "2008-02-14"
-source: "https://www.lexfind.ch/tolv/132021/de"
+version: "2013-01-24"
+source: "https://www.lexfind.ch/tolv/132024/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23506"
 format: "pdf"
 ---
@@ -29,24 +29,51 @@ Das vorliegende Reglement regelt die im Zusammenhang mit der interkantonalen Pr�
 Osteopathinnen und Osteopathen zu erhebenden Gebühren. Es werden Gebühren für Tätigkeiten und
 Entscheide der interkantonalen Prüfungskommission betreffend die Zulassung zur interkantonalen Prüfung
 sowie die Prüfung selbst festgesetzt.
-Art. 2
+Art. 2 [Fassung vom 24. 1. 2013]
 Gebührenansätze
 1 Die Gebühren betragen:
 
 a
+
+Gebühr für die Anmeldung zum
+ersten Teil der interkantonalen
+Prüfung
+
+CHF 300.–
+
 b
 
-Gebühr für die Anmeldung zur praktischen Prüfung
-Gebühr für die praktische Prüfung (Art. 25
+Gebühr für den ersten Teil der
+Prüfung (Art. 13
 Prüfungsreglement)
 
 CHF 300.–
+
+c
+
+Gebühr für die Anmeldung zum
+zweiten Teil der Prüfung
+
+CHF 300.–
+
+d
+
+Gebühr für die Prüfung zweiter
+Teil: Theorie
+
+CHF 500.–
+
+e
+
+Gebühr für die Prüfung zweiter
+Teil: Praxis (Art. 15 bzw. 25
+Prüfungsreglement)
+
 CHF 650.–
 
-2 Die Gebühren gemäss Buchstabe a sind zusammen mit der Anmeldung, die Gebühren gemäss
+2 Die Gebühren gemäss den Buchstaben a und c sind zusammen mit der Anmeldung, die Gebühren
 
-Buchstabe b sind innerhalb von zehn Tagen nach Erhalt der Zulassung zur Prüfung an das
-Zentralsekretariat der GDK zu entrichten (Art. 9 Abs. 2 Prüfungsreglement).
+gemäss den Buchstaben b, d und e sind nach Artikel 9 Absatz 2 des Prüfungsreglements zu entrichten.
 3 Im Übrigen gilt sinngemäss die Allgemeine Gebührenverordnung des Bundesrats vom 8. September
 
 2004 (AllgGebV [SR 172.041.1]).
@@ -56,3 +83,7 @@ Diese Verordnung tritt mit der Annahme durch den GDK-Vorstand in Kraft [14. 2. 2
 Anhang
 14.2.2008 R
 BAG 08–93, in Kraft am 14. 2. 2008
+
+Änderungen
+24.1.2013 R
+BAG 13–29, in Kraft am 24. 1. 2013
