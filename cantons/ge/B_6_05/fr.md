@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/176005/fr"
+version: "2013-01-26"
+source: "https://www.lexfind.ch/tolv/176007/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -385,8 +385,8 @@ toutefois, le conseil municipal peut, par délégation révocable en tout temps,
 2° les échanges et aliénations de parcelles nécessités par des corrections d’alignement,
 3° les constitutions de servitudes et autres droits réels au profit de la commune ainsi que les radiations de charges grevant les immeubles de celle-ci, (21)
 4° les changements d’assiettes de voies publiques communales,
-à condition que les opérations visées sous chiffres 1°, 2°, 3° et 4° résultent de plans adoptés par les autorités compétentes et n’impliquent comme prestations, à la charge de
-la commune, que des dépenses prélevées sur les crédits budgétaires ou d’engagement;(9)
+à condition que les opérations visées sous chiffres 1, 2, 3 et 4 résultent de plans adoptés par les autorités compétentes et n’impliquent comme prestations, à la charge de la
+commune, que des dépenses prélevées sur les crédits budgétaires ou d’engagement;(9)
 l) les baux relatifs aux biens communaux, sous réserve de l’article 48, lettre l;
 m) les projets de construction, de transformation ou de démolition d’immeubles communaux, d’ouverture ou de suppression de voies publiques communales, de travaux publics,
 à l’exception des changements d’assiettes visés à la lettre k, chiffre 4, ci-dessus; (9)
@@ -396,8 +396,8 @@ o) la modification des limites du territoire de la commune;
 p) les plans d’utilisation du sol et leurs règlements d’application; (3)
 q) le préavis à donner sur la modification des limites de zones de constructions de la commune;
 r) le préavis à donner sur des projets de plans localisés de quartier, de plans de sites et leurs règlements, ainsi que sur les projets de plans d’extraction; (16)
-s) l’accord à donner lors d’une autorisation pour un projet de construction en ordre contigu en cinquième zone dont la surface de plancher habitable excède 25% de la surface du
-terrain;
+s) l’accord à donner lors d’une autorisation pour un projet de construction en ordre contigu ou sous forme d’habitat groupé en cinquième zone dont la surface de plancher
+habitable excède 48% de la surface du terrain, en application de l’article 59, alinéa 4, lettre b, de la loi sur les constructions et les installations diverses, du 14 avril 1988; (39)
 t) la création de fondations d’intérêt public communal, de fondations de droit privé ou de sociétés au capital desquelles la commune veut participer;
 u) la création de groupements intercommunaux, l’adhésion de la commune et son retrait;
 v) les traitements, les indemnités allouées aux conseillers administratifs, maires et adjoints, ainsi que les jetons de présence et indemnités alloués aux conseillers municipaux;
@@ -434,7 +434,7 @@ a) la menace d’un dommage considérable pour la commune ne peut être écarté
 b) la mise en vigueur d’une délibération ne peut souffrir le retard dû à une éventuelle procédure référendaire.
 2 Les motifs invoqués à l’appui de la clause d’urgence doivent être suffisamment importants pour justifier la dérogation au principe des articles 59 à 63 de la constitution.
 Art. 33 Référendum
-1 Le référendum municipal s’exerce conformément aux articles 59 et suivants de la constitution et 85 et suivants de la loi sur l’exercice des droits politiques.
+1 Le référendum municipal s’exerce conformément aux articles 59 et suivants de la constitution et 85 et suivants de la loi sur l’exercice des droits politiques, du 15 octobre 1982.
 Exception
 
 2 Un projet de délibération rejeté par le conseil municipal ne peut faire l’objet d’un référendum.
@@ -458,7 +458,7 @@ e) la constitution de fondations d’intérêt communal de droit public ou priv�
 f) les activités sociales, culturelles, sportives et récréatives, ainsi que leurs aménagements et installations.
 Procédure
 
-2 L’initiative municipale s’exerce conformément aux articles 68A à 69 de la constitution et aux articles 85 à 94 de la loi sur l’exercice des droits politiques.
+2 L’initiative municipale s’exerce conformément aux articles 68A à 69 de la constitution et aux articles 85 à 94 de la loi sur l’exercice des droits politiques, du 15 octobre 1982.
 Art. 36A(5) Préconsultation
 Au plus tard avant l’échéance d’un délai de 3 mois suivant la constatation de l’aboutissement de l’initiative, celle-ci est portée à l’ordre du jour du conseil municipal avec un rapport du
 maire ou du conseil administratif sur sa validité et sa prise en considération.
@@ -943,10 +943,12 @@ Entrée en vigueur
 01.01.2011
 27.05.2011
 03.09.2012
+30.11.2012
 
 01.01.2011
 27.09.2011
 03.09.2012
+26.01.2013
 
 Modifications :
 1. n.t. : 86/2
@@ -993,3 +995,4 @@ n.t. : titre IV
 36. n.t. : rectification selon 7C/1, B 2 05 (70/5, 86/1, 86/2)
 37. a. : 85
 38. n.t. : rectification selon 7C/1, B 2 05 (49)
+39. n.t. : 30/1s
