@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/169780/fr"
+version: "2013-01-30"
+source: "https://www.lexfind.ch/tolv/169782/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -69,8 +69,7 @@ b) la direction générale des finances de l'Etat, qui comprend :
 1° la direction finance et comptabilité de l'Etat de Genève,
 2° la direction de la trésorerie générale de l'Etat de Genève,
 3° la direction du budget de l'Etat de Genève,
-4° la direction de la centrale commune d'achats, (4)
-5° la direction des investissements; (16)
+4° la direction de la centrale commune d'achats; (23)
 c) la direction générale de l'administration fiscale cantonale, qui comprend :
 1° la direction des personnes morales, des titres et de l'immobilier,
 2° la direction des personnes physiques,
@@ -106,8 +105,8 @@ c) les magistrats et le personnel de la Cour des comptes sur délégation de la 
 Art. 4 Instruction publique, culture et sport (DIP)
 1 Le département de l'instruction publique, de la culture et du sport comprend :
 a) l'unité de l'enseignement supérieur confié à l'Université de Genève, à l'Institut de hautes études internationales et du développement (IHEID) et à la HES-SO Genève, qui
-
 dépend directement du conseiller d'Etat chargé du département;
+
 b) le secrétariat général, qui comprend :
 1° le contrôle interne,
 2° les finances,
@@ -128,7 +127,7 @@ c) la direction générale de l'office de la jeunesse, qui comprend :
 4° le service des loisirs,
 5° le secrétariat aux institutions,
 6° le service d'évaluation des lieux de placement;
-d) la direction générale de l’office médico-pédagogique
+d) la direction générale de l’office médico-pédagogique ,
 1° qui comprend :
 – l’enseignement spécialisé,
 – la consultation médico-psychologique,
@@ -208,8 +207,8 @@ e) l'office cantonal de la population, qui comprend :
 5° la direction cantonale de l'état civil,
 6° le service cantonal des naturalisations; (17)
 f) (21)
-
 g) l'office cantonal de l'énergie; (21)
+
 h) (21)
 i) (21)
 j) (21)
@@ -305,8 +304,8 @@ e) la direction générale de l’environnement, qui comprend :
 f) la direction générale de l'eau, qui comprend :
 1° le service de la planification de l'eau,
 2° le service de l'écologie de l'eau,
-
 3° le service de la renaturation des cours d'eau;
+
 g) la direction générale de la nature et du paysage, qui comprend :
 1° la direction de la biodiversité,
 2° la direction des espaces naturels,
@@ -462,8 +461,10 @@ Entrée en vigueur
 01.01.2013
 
 01.01.2013
+23.01.2013
 
 01.01.2013
+30.01.2013
 
 Modifications :
 1. n.t. : 2/1a 1°;
@@ -495,3 +496,4 @@ a. : 3/2c, 6/1f, 6/1g, 6/1h
 n.t. : 5/1c, 5/1d, 5/1g, 5/1k;
 a. : 5/1f, 5/1h, 5/1i, 5/1j, 5/1m
 22. n.t. : rectification selon 7C/1, B 2 05 (9/2f)
+23. n.t. : 3/1b
