@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2012-11-14"
-source: "https://www.lexfind.ch/tolv/178033/fr"
+version: "2013-01-30"
+source: "https://www.lexfind.ch/tolv/178034/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -631,26 +631,45 @@ d’habitation.
 
 Section 4(19) Indice de dépense de chaleur
 Art. 14(19) Indice de dépense de chaleur
-Assujettissement
+1 L'obligation de calculer l'indice de dépense de chaleur pour les bâtiments d'habitation comprenant moins de 5 preneurs de chaleur prend effet de manière échelonnée dans le temps
+en fonction de leur année de construction :
+a) bâtiments construits avant fin 1945
 
-1 Le propriétaire d'un bâtiment d'habitation alimenté par une ou plusieurs centrales de chauffe et comprenant moins de 5 preneurs de chaleur est dispensé de l'obligation de calculer
-l'indice de dépense de chaleur pendant les 3 années suivant l'entrée en vigueur de la loi modifiant la loi sur l’énergie, du 7 mars 2010.
-2 Pour les bâtiments visés à l'alinéa 1, une dispense à la fréquence annuelle du calcul de l'indice de dépense de chaleur est octroyée après le calcul de ce dernier pendant 3 années
-consécutives. Le propriétaire reste néanmoins tenu de calculer l'indice de dépense de chaleur également pendant 3 années consécutives :
-a) après des travaux d'amélioration énergétique, soit notamment d'isolation d'un élément de l'enveloppe du bâtiment, de remplacement des fenêtres ou d'un générateur de
-chaleur ou d'installation de panneaux solaires thermiques;
-b) tous les 10 ans à compter de l'année du dernier calcul.
-3 Le département organise un réseau de concessionnaires tiers professionnellement qualifiés appliquant un tarif fixé par le département en vue du calcul et de la notification de l'indice
-de dépense de chaleur.
-4 Le propriétaire mandate un de ces concessionnaires en lui communiquant toutes les données nécessaires au calcul de l'indice de dépense de chaleur.
-5 Le concessionnaire procède au calcul et transmet le résultat au département et au propriétaire.
+Dès 2014
+
+b) bâtiments construits de 1946 à fin 1970
+
+Dès 2015
+
+c) bâtiments construits de 1971 à fin 1985
+
+Dès 2016
+
+d) bâtiments construits de 1986 à fin 2000
+
+Dès 2017
+
+e) bâtiments construits depuis 2001
+
+Dès 2018 (25)
+
+2 Les propriétaires de bâtiments visés à l'alinéa 1 soumis à l'obligation de calculer l'indice de dépense de chaleur sont tenus de calculer ce dernier pendant 3 années consécutives, puis
+ils en sont dispensés pendant 10 ans. Au terme des 10 ans, ils sont tenus de calculer à nouveau l'indice pendant 3 années consécutives, et ainsi de suite. L'indice de dépense de
+chaleur doit également être calculé pendant 3 années consécutives après des travaux d'amélioration énergétique, soit notamment d'isolation d'un élément de l'enveloppe du bâtiment,
+d'installation de panneaux solaires thermiques, de remplacement des fenêtres ou d'installation d'un générateur de chaleur.(25)
+3 Le département organise un réseau de concessionnaires tiers professionnellement qualifiés habilités à calculer et à communiquer l'indice de dépense de chaleur. (25)
+4 Le propriétaire peut mandater un de ces concessionnaires en lui communiquant toutes les données nécessaires au calcul de l'indice de dépense de chaleur. Le concessionnaire
+
+procède au calcul et communique le résultat au département et au propriétaire.(25)
+5 Dans le cas où le propriétaire ne mandate pas de concessionnaire, il remet au département les données nécessaires au calcul de l’indice de dépense de chaleur. Le département
+procède au calcul et communique le résultat au propriétaire.(25)
 6 Le service publie une directive relative notamment aux données nécessaires au calcul de l'indice, à la manière de le calculer et aux délais à observer.
-7 L'indice de dépense de chaleur ainsi que l'emplacement et le type de système de production de chaleur sont des données intégrées au système d'information du territoire genevois.
+7 L'indice de dépense de chaleur ainsi que l'emplacement et le type de système de production de chaleur sont des données intégrées au système d'information du territoire genevois et
+sont rendues publiques par ce biais.(25)
 Art. 14A(19) Seuils
 1 Le seuil prévu par l'article 22F, alinéa 5, de la loi est de 600 MJ/m 2 .an.
 2 Le seuil prévu par l'article 15C, alinéa 4, de la loi est de 800 MJ/m 2 .an. Il y a dépassement de ce seuil lorsque l’indice moyen de dépense de chaleur des 3 dernières années est
 supérieur à cette valeur.
-
 3 Il y a dépassement significatif du seuil au sens de l'article 15C, alinéa 4, de la loi lorsque cet indice est supérieur à 900 MJ/m 2 .an.
 4 Lorsque les seuils des alinéas 2 ou 3 sont dépassés, le département ordonne la réalisation d'un audit énergétique aux frais du propriétaire. Ce dernier évalue la conformité du
 bâtiment et de ses installations aux prescriptions applicables en matière énergétique ainsi que les mesures d'optimisation des consommations d'énergie qui peuvent être mises en
@@ -751,6 +770,7 @@ Présentation
 2 Le décompte individuel annuel envoyé au preneur doit être présenté de manière à permettre sa vérification.
 
 Section 5(19) Aide financière de l’Etat
+
 Art. 15 Principes
 1 L’Etat peut participer par une aide financière à des travaux, notamment en matière d’amélioration thermique des bâtiments ou d’utilisation d’énergies renouvelables, conformes aux
 objectifs de la loi.
@@ -762,7 +782,6 @@ Généralités
 a) une subvention;(2)
 b) un prêt; (2)
 c) un dégrèvement fiscal; (2)
-
 d) une réduction ou la suppression des taxes et redevances pour l’utilisation du domaine public ou d’autres débours pour frais administratifs. (2)
 2 L’aide financière au sens de l’alinéa 1, lettres a, b et d ne constitue pas un droit pour celui qui la sollicite. (2)
 Art. 16A(8) Subvention
@@ -847,7 +866,6 @@ les dispositions du présent chapitre.
 2 Exceptionnellement, l’émolument peut être réduit jusqu’à 50% pour des projets d’intérêt général, en particulier lorsque ceux-ci sont présentés par la Confédération, le canton ou les
 communes, ou par des établissements publics qui en dépendent, ainsi que pour les projets de constructions de logements subventionnés par les pouvoirs publics. Sont notamment
 considérés d’intérêt général les écoles, les garderies d’enfants, les lieux de culte, les cliniques, les hôpitaux, les centres sportifs et les installations techniques des services publics.
-
 3 Le département peut renoncer à percevoir un émolument pour le traitement de dossiers visant l’utilisation rationnelle de l’énergie et le développement des énergies renouvelables
 dans des projets recevant une aide financière de l’Etat en application d’une disposition de la loi sur l’énergie ou d’une disposition assimilée.
 Art. 29A(10) Base du tarif
@@ -883,12 +901,7 @@ e) Concept énergétique, y compris contrôle après réalisation
 
 0,20 F / m² de surface de référence énergétique
 
-2. Prestations de concessionnaires indépendants agréés
-Calcul annuel d’un indice de dépense chaleur
-
-au maximum 100 F / construction
-
-3. Autres prestations
+2. Autres prestations
 a) Prêt de matériel, pénalités
 de retard et en cas de perte
 ou de dégâts
@@ -900,7 +913,7 @@ Dégât, perte ou destruction : remise en état du matériel à concurrence de s
 ans)
 b) Expertise et autres prestations équivalentes
 
-100 F / heure
+100 F / heure(25)
 
 ANNEXE(19)
 I. Isolation
@@ -948,19 +961,16 @@ Epaisseur d'isolation en mm pour λ tel que
 3. Isolation thermique des conduites
 Les épaisseurs minimales de l'isolation thermique des conduites de chauffage et d'eau chaude sanitaire, au sens de l'article 12E, alinéa 4, sont les suivantes :
 Diamètre
+nominal [DN]
+10 - 15
 
 Pouces
-
-nominal [DN]
 
 si
 
 si
 
 0,03W/mK< λ ≤ 0,05 W/mK λ ≤ 0,03 W/mK
-
-10 - 15
-
 3/8" - 1/2" 40 mm
 
 30 mm
@@ -1130,6 +1140,8 @@ a. : section 3 du chap. III, 13D/3, 14B/9, section 4 du chap. IV, sous-section 1
 22. n.t. : 12O
 23. n.t. : rectification selon 7C/1, B 2 05 (13L/2, 13L/4)
 24. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 12P/2b, 12P/5b, 13F/1, 13J/1
+25. n.t. : 14/1, 14/2, 14/3, 14/4, 14/5, 14/7;
+a. : 29B/2° (d. : 29B/3° >> 29B/2°)
 
 06.09.1989 16.09.1989
 09.10.1990 20.10.1990
@@ -1157,3 +1169,4 @@ a. : section 3 du chap. III, 13D/3, 14B/9, section 4 du chap. IV, sous-section 1
 29.08.2012 05.09.2012
 03.09.2012 03.09.2012
 07.11.2012 14.11.2012
+23.01.2013 30.01.2013
