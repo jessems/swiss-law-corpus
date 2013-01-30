@@ -4,8 +4,8 @@ sr: "0.131.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/96"
 title: "Protokoll Nr. 2 vom 5. Mai 1998 zum Europäischen Rahmenübereinkommen über die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften oder Behörden betreffend die interterritoriale Zusammenarbeit"
 lang: "de"
-version: "2009-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/96/20090310/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-96-20090310-de-pdf-a.pdf"
+version: "2013-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/96/20130131/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-96-20130131-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 4. Oktober 20022
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Februar 2003
 In Kraft getreten für die Schweiz am 27. Mai 2003
 
-(Stand am 10. März 2009)
+(Stand am 31. Januar 2013)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die dieses Protokoll Nr. 2 zum Europäischen
@@ -176,7 +176,7 @@ eingeladenen Staaten beglaubigte Abschriften.
 
 Gebietskörperschaften – Prot. Nr. 2
 
-Geltungsbereich am 10. März 20095
+Geltungsbereich am 31. Januar 20135
 Vertragsstaaten
 
 Ratifikation
@@ -188,6 +188,7 @@ Inkrafttreten
 Albaniena
 Armeniena
 Aserbaidschanb
+Belgiena
 Bosnien und Herzegowinaa
 Bulgarienb
 Deutschlandb
@@ -196,6 +197,7 @@ Litauena
 Luxemburga
 Moldau
 Monacob
+Montenegrob
 Niederlandec
 Österreichb
 Russlanda
@@ -210,6 +212,8 @@ Ukrainea
 2003
 30. März
 2004
+12. Juni
+2009
 7. Oktober
 2008
 30. Juni
@@ -224,6 +228,7 @@ Ukrainea
 27. Juni
 2001 U
 18. September 2007
+8. Dezember 2010
 11. August
 1999
 22. September 2006
@@ -243,6 +248,7 @@ Ukrainea
 2004
 1. Juli
 2004
+13. September 2009
 8. Januar
 2009
 1. Oktober
@@ -257,6 +263,8 @@ Ukrainea
 2001
 28. September 2001
 19. Dezember 2007
+9. März
+2011
 1. Februar
 2001
 23. Dezember 2006
@@ -284,8 +292,9 @@ Gemäss Art. 6 Abs. 1 des Prot. Nr. 2 hat diese Vertragspartei erklärt, dass si
 Bestimmungen des Art. 4 des Zusatzprot. anwenden wird.
 Das Prot. Nr. 2 gilt für das Königreich in Europa.
 
+AS 2004 833, 2006 1151, 2009 2467 und 2013 471.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (www.eda.admin.ch/vertraege).
 
 5
 

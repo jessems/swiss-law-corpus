@@ -4,8 +4,8 @@ sr: "0.131.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/96"
 title: "Protocollo n. 2 del 5 maggio 1998 alla Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali relativo alla cooperazione interterritoriale"
 lang: "it"
-version: "2009-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/96/20090310/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-96-20090310-it-pdf-a.pdf"
+version: "2013-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/96/20130131/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-96-20130131-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 4 ottobre 20022
 Strumento di ratifica depositato dalla Svizzera il 26 febbraio 2003
 Entrato in vigore per la Svizzera il 27 maggio 2003
 
-(Stato 10 marzo 2009)
+(Stato 31 gennaio 2013)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa firmatari del presente Protocollo n. 2 alla
@@ -171,37 +171,40 @@ Stato invitato ad aderire al presente Protocollo.
 
 Collettività o autorità territoriali. Prot. agg. n. 2
 
-Campo d'applicazione il 22 maggio 20095
+Campo d'applicazione il 31 gennaio 20135
 Stati partecipanti
 
 Ratifica
 Firmato senza riserva
 di ratificazione (F)
 
-Albania a
+Albaniaa
 Armeniaa
 Austriab
 Azerbaigianb
+Belgioa
 Bosnia e Erzegovinaa
 Bulgariab
 Franciab
-Germania b
-Lituania a
+Germaniab
+Lituaniaa
 Lussemburgoa
-Moldovab
+Moldova
 Monacob
-Paesi Bassi c
+Montenegrob
+Paesi Bassic
 Russiaa
-Slovacchia b
+Slovacchiab
 Sloveniaa
-Svezia b
-Svizzera b
+Sveziab
+Svizzerab
 Ucrainaa
 
 11 dicembre
 31 ottobre
 22 settembre
 30 marzo
+12 giugno
 7 ottobre
 30 giugno
 7 maggio
@@ -210,6 +213,7 @@ Ucrainaa
 2 luglio
 27 giugno
 18 settembre
+8 dicembre
 11 agosto
 27 novembre
 31 ottobre
@@ -230,6 +234,7 @@ Entrata in vigore
 2003
 2006
 2004
+2009
 2008
 2005
 2007
@@ -238,6 +243,7 @@ Entrata in vigore
 1999
 2001 F
 2007
+2010
 1999
 2008
 2000
@@ -250,6 +256,7 @@ Entrata in vigore
 1° febbraio
 23 dicembre
 1° luglio
+13 settembre
 8 gennaio
 1° ottobre
 8 agosto
@@ -258,6 +265,7 @@ Entrata in vigore
 1° febbraio
 28 settembre
 19 dicembre
+9 marzo
 1° febbraio
 28 febbraio
 1° febbraio
@@ -271,6 +279,7 @@ Entrata in vigore
 2006
 2004
 2009
+2009
 2005
 2007
 2002
@@ -278,6 +287,7 @@ Entrata in vigore
 2001
 2001
 2007
+2011
 2001
 2009
 2001
@@ -286,14 +296,15 @@ Entrata in vigore
 2003
 2005
 
-Conformemente all’art. 6 par. 1 del Pr. n. 2, tale Parte contraente ha dichiarato che
+Conformemente all’art. 6 par. 1 del Prot. n. 2, tale Parte contraente ha dichiarato che
 applicherà le disposizioni degli art. 4 e 5 del Prot. aggiuntivo.
 Conformemente all’art. 6 par. 1 del Prot. n. 2, tale Parte contraente ha dichiarato che
-applicherà soltanto le disposizioni dell’art. 4 del Prot.
+applicherà soltanto le disposizioni dell’art. 4 del Prot. aggiuntivo.
 Il Prot. n. 2 si applica al Regno in Europa.
 
+RU 2004 833, 2006 1151, 2009 2467 e 2013 471.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 5
 

@@ -4,8 +4,8 @@ sr: "0.131.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/96"
 title: "Protocole n<sup>o</sup> 2 du 5 mai 1998 à la Convention-cadre européenne sur la coopération transfrontalière des collectivités ou autorités territoriales relatif à la coopération interterritoriale"
 lang: "fr"
-version: "2009-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/96/20090310/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-96-20090310-fr-pdf-a.pdf"
+version: "2013-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/96/20130131/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-96-20130131-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,9 +22,9 @@ Approuvé par l’Assemblée fédérale le 4 octobre 20021
 Instrument de ratification déposé par la Suisse le 26 février 2003
 Entré en vigueur pour la Suisse le 27 mai 2003
 
-(Etat le 10
+(Etat le 31
 
-mars 2009)
+janvier 2013)
 
 Préambule
 Les Etats membres du Conseil de l’Europe signataires du présent Protocole no 2 à la
@@ -93,7 +93,7 @@ Protocole additionnel ou d’un seul de ces articles.
 
 2
 
-des collectivités ou autorités territoriales - Prot. n°2
+des collectivités ou autorités territoriales. Prot. n°2
 
 0.131.12
 
@@ -178,9 +178,9 @@ invité à adhérer au présent Protocole.
 
 0.131.12
 
-des collectivités ou autorités territoriales - Prot. n°2
+des collectivités ou autorités territoriales. Prot. n°2
 
-Champ d’application le 10 mars 20094
+Champ d’application le 31 janvier 20134
 Etats parties
 
 Ratification
@@ -195,6 +195,7 @@ Allemagneb
 Arméniea
 Autricheb
 Azerbaïdjanb
+Belgiquea
 Bosnie et Herzégovinea
 Bulgarieb
 Franceb
@@ -202,6 +203,7 @@ Lituaniea
 Luxembourga
 Moldova
 Monacob
+Monténégrob
 Pays-Basc
 Russiea
 Slovaquieb
@@ -215,6 +217,7 @@ Ukrainea
 31 octobre
 22 septembre
 30 mars
+12 juin
 7 octobre
 30 juin
 7 mai
@@ -222,6 +225,7 @@ Ukrainea
 2 juillet
 27 juin
 18 septembre
+8 décembre
 11 août
 27 novembre
 31 octobre
@@ -235,6 +239,7 @@ Ukrainea
 1er février
 23 décembre
 1er juillet
+13 septembre
 8 janvier
 1er octobre
 8 août
@@ -242,6 +247,7 @@ Ukrainea
 1er février
 28 septembre
 19 décembre
+9 mars
 1er février
 28 février
 1er février
@@ -261,6 +267,7 @@ c
 2003
 2006
 2004
+2009
 2008
 2005
 2007
@@ -268,6 +275,7 @@ c
 1999
 2001 Si
 2007
+2010
 1999
 2008
 2000
@@ -282,12 +290,14 @@ c
 2006
 2004
 2009
+2009
 2005
 2007
 2003
 2001
 2001
 2007
+2011
 2001
 2009
 2001
@@ -302,8 +312,9 @@ Conformément à l’art. 6, par. 1, du Protocole no 2, cette Partie contractant
 qu’elle appliquera les seules dispositions de l’art. 4.
 Le Protocole no 2 s’applique au Royaume en Europe.
 
+RO 2004 833, 2006 1151, 2009 2467 et 2013 471.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 5
 
