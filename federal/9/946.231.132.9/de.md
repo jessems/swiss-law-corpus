@@ -4,8 +4,8 @@ sr: "946.231.132.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/79"
 title: "Verordnung vom 3. Februar 2010 über Massnahmen gegenüber Eritrea"
 lang: "de"
-version: "2010-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/79/20100204/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-79-20100204-de-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/79/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-79-20130201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.132.9
 
-vom 3. Februar 2010 (Stand am 4. Februar 2010)
+vom 3. Februar 2010 (Stand am 1. Februar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -202,22 +202,51 @@ Strafbestimmungen
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3. Abschnitt: Inkrafttreten
+3. Abschnitt: Veröffentlichung und Inkrafttreten5
+Art. 8a6
+
+Veröffentlichung
+
+Der Inhalt des Anhangs wird in der Amtlichen Sammlung des Bundesrechts (AS)
+und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
 Art. 9
+
+Inkrafttreten7
+
 Diese Verordnung tritt am 4. Februar 2010 in Kraft.
 
+5
+6
+7
+
 4
+
+Fassung gemäss Ziff. I 12 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
+der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+Eingefügt durch Ziff. I 12 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
+der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+Eingefügt durch Ziff. I 12 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
+der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 
 Massnahmen gegenüber Eritrea
 
 946.231.132.9
-Anhang
+Anhang8
 (Art. 1 Abs. 3, 3 Abs. 1 und 5 Abs. 1)
 
-Natürliche Personen, Unternehmen und Organisationen, gegen
-die sich die Massnahmen nach den Artikeln 1, 3 und 5 richten
-Dieser Anhang enthält zurzeit keine Einträge, da das zuständige Sanktionskomitee
-des UNO-Sicherheitsrates noch keine Namensliste veröffentlicht hat.
+Natürliche Personen, gegen die sich die Finanzsanktionen,
+das Ein- und Durchreiseverbot und das Verbot der
+Lieferung von Rüstungsgütern richten, sowie
+Unternehmen und Organisationen, gegen die sich die
+Finanzsanktionen und das Verbot der Lieferung
+von Rüstungsgütern richten
+
+8
+
+In der AS nicht veröffentlicht (siehe AS 2013 255). Der Inhalt des Anhangs kann
+beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
+www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
+werden.
 
 5
 
