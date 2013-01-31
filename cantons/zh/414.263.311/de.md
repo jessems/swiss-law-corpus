@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.311"
 title: "Besondere Studienordnung für den Bachelor of Arts in Vermittlung von Kunst und Design der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2009-11-01"
-source: "https://zh.odat.ch/cc/414.263.311-067.html"
+version: "2013-02-01"
+source: "https://zh.odat.ch/cc/414.263.311-080.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23698"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,7 +24,7 @@ beschliesst:
 
 ###### § 1 Gegenstand und Geltungsbereich
 
-<sup>1</sup> Die Besondere Studienordnung (BSO) regelt die Zulassung zum Studium und die Organisation des Studiums im Studiengang Bachelor of Arts in Vermittlung von Kunst und Design im Departement Kulturanalysen und -Vermittlung und gilt für die Vertiefungen:
+<sup>1</sup> Die Besondere Studienordnung (BSO) regelt die Zulassung zum Studium und die Organisation des Studiums im Studiengang Bachelor of Arts in Vermittlung von Kunst und Design im Departement Kulturanalysen und Vermittlung und gilt für die Vertiefungen:[^3]
 
 - a. Bildnerisches Gestalten an Maturitätsschulen,
 - b. Ästhetische Bildung/Soziokultur.
@@ -37,9 +37,9 @@ beschliesst:
 
 <sup>1</sup> Die Studierenden werden für eine fundierte Vermittlungstätigkeit im Bildungs- und Kulturbereich ausgebildet. In den zwei Vertiefungsrichtungen entwickeln sie Lehr-Lern-Kompetenzen für unterschiedliche Zielgruppen.
 
-<sup>2</sup> Die Studierenden der Vertiefung Bildnerisches Gestalten an Maturitätsschulen werden entsprechend den Vorgaben des Reglements über die Anerkennung von gymnasialen Maturitätsausweisen[^3] auf die Lehrtätigkeit an Gymnasien vorbereitet. Der Abschluss zur Lehrerin oder zum Lehrer für Bildnerisches Gestalten erfolgt nach dem konsekutiven Studium im Master of Arts in Art Education, Vertiefung Bilden und Vermitteln, oder einem vergleichbaren Masterstudiengang.
+<sup>2</sup> Die Studierenden der Vertiefung Bildnerisches Gestalten an Maturitätsschulen werden entsprechend den Vorgaben des Reglements über die Anerkennung von gymnasialen Maturitätsausweisen[^4] auf die Lehrtätigkeit an Gymnasien vorbereitet. Der Abschluss zur Lehrerin oder zum Lehrer für Bildnerisches Gestalten erfolgt nach dem konsekutiven Studium im Master of Arts in Art Education, Vertiefung Bilden und Vermitteln, oder einem vergleichbaren Masterstudiengang.
 
-<sup>3</sup> Die Studierenden der Vertiefung Ästhetische Bildung/ Soziokultur werden auf die Vermittlung von Kunst, Design und Kultur vorbereitet, insbesondere auf das Anleiten und das Begleiten der Herstellung entsprechender Werke und Produkte.
+<sup>3</sup> Die Studierenden der Vertiefung Ästhetische Bildung/Soziokultur werden auf die Vermittlung von Kunst, Design und Kultur vorbereitet, insbesondere auf das Anleiten und das Begleiten der Herstellung entsprechender Werke und Produkte.
 
 # B. Zulassung zum Studium
 
@@ -48,7 +48,7 @@ beschliesst:
 <sup>1</sup> Zum Studium wird zugelassen, wer:
 
 - a. die Zulassungsvoraussetzungen gemäss den Bestimmungen der Fachhochschulgesetzgebung erfüllt,
-- b. einen positiven Entscheid der Eignungsabklärung vorweist,
+- b. [^3] einen positiven Entscheid der fachlichen Eignungsabklärung vorweist,
 - c. nachweist, dass sie oder er über genügend Deutschkenntnisse und, soweit erforderlich, über genügend Englischkenntnisse verfügt, um dem Unterricht folgen zu können.
 
 <sup>2</sup> Zur Vertiefung Bildnerisches Gestalten an Maturitätsschulen wird zugelassen, wer zusätzlich über eine gymnasiale Maturität oder einen gleichwertigen Abschluss (Universitätszulassung, Primarlehrerdiplom) verfügt.
@@ -63,53 +63,58 @@ beschliesst:
 
 # C. Verfahren
 
-###### § 4 Zulassungsverfahren
+###### § 4[^3] Aufnahmeverfahren
 
-Das gestufte Zulassungsverfahren besteht aus:
+Das gestufte Aufnahmeverfahren besteht aus:
 
-- a. der Klärung der Zulassungsvoraussetzungen,
-- b. der Zulassung zur Eignungsabklärung,
-- c. der Eignungsabklärung,
+- a. der Überprüfung der Zulassungsvoraussetzungen,
+- b. der Zulassung zur fachlichen Eignungsabklärung,
+- c. der fachlichen Eignungsabklärung,
 - d. dem Entscheid über die Zulassung zum Studium.
 
-###### § 5 Zulassung zur Eignungsabklärung
+###### § 5[^3] Zulassung zur fachlichen Eignungsabklärung
 
-<sup>1</sup> Zur Eignungsabklärung werden Kandidierende zugelassen, welche die unter § 3 genannten Voraussetzungen erfüllen und folgende Unterlagen eingereicht haben:
+Zur fachlichen Eignungsabklärung werden Kandidierende zugelassen, welche die unter § 3 Abs. 1 lit. a und c genannten Voraussetzungen erfüllen und folgende Unterlagen eingereicht haben:
 
 - a. Anmeldeformular,
 - b. Lebenslauf,
 - c. Motivationsschreiben,
-- d. Arbeitsproben,
-- e. Arbeit zur Prüfungsaufgabe,
-- f. Maturitätszeugnis oder andere Zeugnisse gemäss den Bestimmungen der Fachhochschulgesetzgebung.
+- d. Portfolio,
+- e. Maturitätszeugnis oder andere Zeugnisse gemäss den Bestimmungen der Fachhochschulgesetzgebung.
 
-###### § 6 Eignungsabklärung
+###### § 6[^3] Fachliche Eignungsabklärung
 
-<sup>1</sup> Die Eignungsabklärung findet in einem zweistufigen Verfahren statt.
+<sup>1</sup> Die fachliche Eignungsabklärung findet in einem dreiteiligen Verfahren statt.
 
-<sup>2</sup> Der erste Teil der Eignungsabklärung besteht in der Regel aus der Begutachtung der eingereichten Unterlagen, Arbeitsproben und der Lösung einer thematisch gestellten Prüfungsaufgabe. Die positive Beurteilung dieser Unterlagen ist die Voraussetzung für die Einladung zum zweiten Teil der Eignungsabklärung.
+<sup>2</sup> Der erste Teil besteht aus der Begutachtung der eingereichten Unterlagen. Die positive Beurteilung dieser Unterlagen ist die Voraussetzung für die Einladung zum dritten Teil der Eignungsabklärung. Kann die Beurteilung anhand der eingereichten Unterlagen noch nicht abschliessend vorgenommen werden, wird eine Einladung zum zweiten Teil der Eignungsabklärung ausgesprochen.
 
-<sup>3</sup> Der zweite Teil der Eignungsabklärung beinhaltet ein individuelles Aufnahmegespräch.
+<sup>3</sup> Der zweite Teil besteht in der Lösung einer thematisch gestellten Prüfungsaufgabe. Die positive Beurteilung dieser Aufgabe ist die Voraussetzung für die Einladung zum dritten Teil der Eignungsabklärung.
+
+<sup>4</sup> Der dritte Teil beinhaltet ein individuelles Aufnahmegespräch.
+
+<sup>5</sup> Die positive Gesamtbeurteilung der eingereichten Unterlagen, der allfälligen Aufgabe sowie des Gespräches ist Voraussetzung für die Zulassung zum Studium.
+
+<sup>6</sup> Eine nicht bestandene fachliche Eignungsabklärung kann einmal pro Studiengang wiederholt werden.
 
 ###### § 7 Beurteilungskriterien
 
-Für die Eignungsabklärung sind insbesondere folgende Kriterien massgebend:
+Für die fachliche Eignungsabklärung sind insbesondere folgende Kriterien massgebend:[^3]
 
 - a. gestalterisch-künstlerisches Potenzial auf dem Niveau eines einjährigen Basisstudiums,
 - b. ausgeprägtes Interesse an künstlerischen und ästhetischen, sozialen und kulturellen Phänomenen der Gegenwart und deren Vermittlung sowie an wissenschaftlichen und didaktischen Fragestellungen,
 - c. Kommunikationsfähigkeit, pädagogisch-didaktische Eignung, Sozialkompetenz.
 
-###### § 8 Zuständigkeiten und Termine
+###### § 8[^3] Zuständigkeiten und Termine
 
-<sup>1</sup> Für das Zulassungsverfahren ist die Studiengangsleitung zuständig.
+<sup>1</sup> Für das Aufnahmeverfahren ist die Studiengangsleitung zuständig.
 
 <sup>2</sup> Sie bestimmt für jede Vertiefungsrichtung eine Prüfungskommission, bestehend aus mindestens zwei Dozierenden des Studiengangs.
 
 <sup>3</sup> Über die definitive Zulassung entscheidet die Departementsleitung auf Antrag der Studiengangsleitung. Die Studiengangsleitung stützt ihre Anträge auf die Ergebnisse der Prüfungskommission.
 
-<sup>4</sup> Die Zulassung gilt für das Studienjahr, für das die Eignungsabklärung vorgesehen war.
+<sup>4</sup> Die Zulassung gilt für das Studienjahr, für das die fachliche Eignungsabklärung vorgesehen war.
 
-<sup>5</sup> In begründeten Ausnahmefällen kann nach positivem Aufnahmeentscheid der Studienbeginn für das dem Aufnahmeverfahren folgende Jahr vereinbart werden.
+<sup>5</sup> In begründeten Ausnahmefällen kann nach positivem Zulassungsentscheid der Studienbeginn für das dem Aufnahmeverfahren folgende Jahr vereinbart werden.
 
 # D. Struktur des Studiums
 
@@ -119,7 +124,7 @@ Für die Eignungsabklärung sind insbesondere folgende Kriterien massgebend:
 
 <sup>2</sup> Der Studiengang ist modular aufgebaut. Ein Modul besteht aus einem oder mehreren Kursen.
 
-<sup>3</sup> Die Studierenden wählen im Rahmen der Ausbildungskonzepte ihre Module abhängig von Semester und Schwerpunkt.
+<sup>3</sup> Die Studierenden wählen im Rahmen der Ausbildungskonzepte ihre Module abhängig von Semester und Vertiefung.[^3]
 
 <sup>4</sup> Das Studienangebot besteht aus Pflicht-, Wahlpflicht- und Wahlmodulen.
 
@@ -127,21 +132,21 @@ Für die Eignungsabklärung sind insbesondere folgende Kriterien massgebend:
 
 <sup>6</sup> Bei ungenügender Teilnehmerzahl, infolge höherer Gewalt oder bei längerem Ausfall einer oder eines Dozierenden durch Unfall oder Krankheit kann eine angekündigte Lehrveranstaltung abgesagt werden. Es besteht kein Anspruch auf Ersatz.
 
-###### § 10 Wahl und Anrechnung der Z-Modul-Lehrangebote
+###### § 10[^3] Wahl und Anrechnung der Z-Modul-Lehrangebote
 
-<sup>1</sup> Die Studierenden müssen im Verlaufe des Studiums 9 ECTS-Punkte in den studiengangsübergreifenden Z-Modulen absolvieren. Die Z-Modul-Lehrveranstaltungen sind inter- und transdisziplinär ausgerichtete Wahlpflichtangebote und finden generell als einwöchige Lehrveranstaltung in der Zwischensemesterzeit statt.
+<sup>1</sup> Die Studierenden müssen im Verlaufe des Studiums 9 ECTS-Punkte in den studiengangsübergreifenden Z-Modulen absolvieren. Die Z-Modul-Lehrveranstaltungen sind inter- und transdisziplinär ausgerichtete Wahlpflichtangebote und finden in der Regel als einwöchige Lehrveranstaltung in der Zwischensemesterzeit statt.
 
-<sup>2</sup> Ein Z-Modul erbringt 3 ECTS-Punkte.
+<sup>2</sup> Das Reglement für Z-Module regelt die Organisation und Struktur.
 
 <sup>3</sup> Die Z-Module können ab dem zweiten Semester besucht werden.
 
-<sup>4</sup> Auswahl und Belegungsrhythmus der drei Z-Module werden von der oder dem Studierenden bestimmt, gegebenenfalls in Abstimmung mit der Studiengangsleitung und in Übereinstimmung mit den Vorgaben des Studiengangs.
+<sup>4</sup> Auswahl und Belegungsrhythmus der Z-Module werden von der oder dem Studierenden bestimmt, gegebenenfalls in Abstimmung mit der Studiengangsleitung und in Übereinstimmung mit den Vorgaben des Studiengangs.
 
 ###### § 11 Studiendauer und Studienumfang
 
 <sup>1</sup> Der Studiengang umfasst Studienleistungen im Umfang von 180 ECTS-Punkten.
 
-<sup>2</sup> Das Studium ist in mindestens sechs bis höchstens zwölf Semestern zu absolvieren.
+<sup>2</sup> Das Studium ist in mindestens sechs bis höchstens zehn Semestern zu absolvieren.[^3]
 
 ###### § 12 Semesterstrukturen
 
@@ -220,7 +225,7 @@ Studienleistungen können in Einzel- oder in Gruppenarbeit erbracht werden.
 
 <sup>2</sup> Nicht bestandene Leistungsnachweise sind in der Regel am nächstmöglichen regulären Termin zu wiederholen.
 
-<sup>3</sup> Nicht bestandene Leistungsnachweise, für die keine Prüfungen durchgeführt werden, können durch gleichwertige Leistungsnachweise ersetzt werden. Über die Gleichwertigkeit von Ersatzleistungsnachweisen entscheidet die Studiengangsleitung.
+<sup>3</sup> Die Modulverantwortlichen entscheiden, ob bei nicht bestandenen Leistungsnachweisen, für die keine Prüfungen durchgeführt werden, Ersatzleistungsnachweise erbracht werden können und ob diese gleichwertig sind.[^3]
 
 <sup>4</sup> Die Modulverantwortlichen legen fest, ob und unter welchen Bedingungen nicht erfüllte Leistungsnachweise innerhalb einer festgelegten Frist einmalig nachgebessert werden können.
 
@@ -265,7 +270,7 @@ Studienleistungen können in Einzel- oder in Gruppenarbeit erbracht werden.
 
 ###### § 24 Studienberatung
 
-<sup>1</sup> Die Studierenden haben neben der allgemeinen Studienberatung der Hochschule Anspruch auf eine Studienberatung im Departement Kulturanalysen und -Vermittlung.
+<sup>1</sup> Die Studierenden haben neben der allgemeinen Studienberatung der Hochschule Anspruch auf eine Studienberatung im Departement Kulturanalysen und Vermittlung.[^3]
 
 <sup>2</sup> Für diese ist die Studiengangsleitung verantwortlich.
 
@@ -301,6 +306,12 @@ Studienleistungen können in Einzel- oder in Gruppenarbeit erbracht werden.
 
 <sup>2</sup> Auf den gleichen Zeitpunkt wird die Besondere Studienordnung des Studiengangs Bachelor of Arts in Vermittlung von Gestaltung und Kunst vom 6. September 2005 aufgehoben.
 
+###### § 29[^5] Übergangsbestimmung
+
+Studierende, die ihr Studium vor dem Herbstsemester 2013/14 begonnen haben, können es gemäss § 11 Abs. 2 in der Fassung vom 26. August 2009 in höchstens zwölf Semestern absolvieren.
+
 [^1]: OS 64, 597. Vom Fachhochschulrat genehmigt am 29. September 2009.
 [^2]: LS 414.262.
-[^3]: LS 410.5.
+[^3]: Fassung gemäss B vom 29. August 2012 (OS 67, 582; ABl 2012-10-12). In Kraft seit 1. Februar 2013.
+[^4]: LS 410.5.
+[^5]: Eingefügt durch B vom 29. August 2012 (OS 67, 582; ABl 2012-10-12). In Kraft seit 1. Februar 2013.
