@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Verordnung des EFD vom 9. Januar 2012 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20130101-de-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20130201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 9. Januar 2012 (Stand am 1. Januar 2013)
+vom 9. Januar 2012 (Stand am 1. Februar 2013)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 6 Absätze 2–4 und 7 Absatz 1 der
@@ -164,27 +164,26 @@ MMP
 VMP
 BUT
 
-82.35
-246.50
-604.556
+96.25
+250.45
+628.95
 
-92.80
-289.05
-713.30
+96.50
+290.65
+702.75
 
-82.35
-246.50
-604.55
+96.25
+250.45
+628.95
 
-92.80
-289.05
-713.30
+96.50
+290.65
+702.75
 
 EU
 
 4
 5
-6
 
 2
 
@@ -192,12 +191,9 @@ EU
 0.00
 0.00
 
-Bereinigt gemäss Ziff. I der V des EFD vom 8 vom 13. Dez. 2012 (AS 2012 7271) und
-vom 17. Jan. 2013, in Kraft seit 1. Jan. 2013 (AS 2013 301).
+Bereinigt gemäss Ziff. I der V des EFD vom 1. Febr. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 437).
 SR 632.10 Anhang
-Der Preisunterschied Schweiz – EU entspricht der Preisdifferenz für Butter gemäss Prot.
-Nr. 2 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse vom 22. Juli 1972
-(SR 0.632.401.2).
 
 632.111.723.1
 
@@ -234,13 +230,13 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-723.70
+699.50
 
 =
 
-233.40
+274.30
 
-Andere Ausfuhren7
+Andere Ausfuhren6
 
 Ansatz Milchfett Welt 
 
@@ -268,11 +264,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-859.30
+855.00
 
 =
 
-262.60
+273.40
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -305,13 +301,13 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-734.50
+764.50
 
 =
 
-222.10
+206.70
 
-Andere Ausfuhren8
+Andere Ausfuhren7
 
 Ansatz Milchfett Welt 
 
@@ -327,8 +323,8 @@ a BUT  b VMP  a VMP  b BUT
 
 Ansatz Milchprotein Welt 
 
+6
 7
-8
 
 BUT
 BUT
@@ -340,11 +336,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-866.80
+853.70
 
 =
 
-254.80
+274.80
 
 Unter Vorbehalt von Art. 2 Abs. 2.
 Unter Vorbehalt von Art. 2 Abs. 2.
@@ -355,7 +351,8 @@ Unter Vorbehalt von Art. 2 Abs. 2.
 
 Schweizerischer Zolltarif
 
-5. Die berechneten Ausfuhrbeitragsansätze werden um die Inlandbeihilfen reduziert.
+5. Die berechneten Ausfuhrbeitragsansätze werden um die Inlandbeihilfen reduziert,
+und das Resultat wird um 15 Prozent gekürzt.
 6. Abweichend von den Ziffern 3–5 gelten für die nachstehend genannten Milchgrundstoffe folgende Ansätze, sofern das verarbeitete Landwirtschaftsprodukt einen
 Wassergehalt von mehr als 60 Gewichtsprozent aufweist und nach EU-Mitgliedstaaten ausgeführt wird:
 Zolltarifnummer
@@ -371,7 +368,7 @@ Herstellung von Speiseeis
 Frischrahm, ausgenommen zur
 Herstellung von Speiseeis
 
-21.00 Fr. je 100 kg Grundstoff
+17.90 Fr. je 100 kg Grundstoff
 
 ex 0401.5020
 
@@ -410,28 +407,29 @@ nach EU-Mitgliedstaaten
 Für Ausfuhren
 nach anderen Ländern
 
-35.30a
-35.30a
-35.30a
-35.30a
-35.30a
-35.30a
-35.30a
-35.30°
-28.80c
+31.45a
+31.45a
+31.45a
+31.45a
+31.45a
+31.45a
+31.45a
+31.45a
+25.90c
 
-37.00b
-37.00b
-37.00b
-37.00b
-37.00b
-37.00b
-37.00b
-37.00b
-28.80c
+34.50b
+34.50b
+34.50b
+34.50b
+34.50b
+34.50b
+34.50b
+34.50b
+25.90c
 
 Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz
-Schweiz – EU für Weichweizenmehl.
+Schweiz – EU für Weichweizenmehl. Er ist um 10 % gekürzt.
 Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz
-Schweiz – Weltmarkt für Weichweizenmehl.
-Der Ausfuhrbeitragsansatz entspricht dem Zollansatz für Weizenkeime zur Teilentfettung für die menschliche Ernährung.
+Schweiz – Weltmarkt für Weichweizenmehl. Er ist um 10 % gekürzt.
+Der Ausfuhrbeitragsansatz entspricht dem Zollansatz für Weizenkeime zur Teilentfettung für die menschliche Ernährung. Er ist um
+10 % gekürzt.
