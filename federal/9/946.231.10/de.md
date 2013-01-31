@@ -4,8 +4,8 @@ sr: "946.231.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/5"
 title: "Verordnung vom 21. Dezember 2005 über Massnahmen gegenüber bestimmten Personen in Zusammenhang mit dem Attentat auf Rafik Hariri"
 lang: "de"
-version: "2006-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/5/20060110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-5-20060110-de-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/5/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-5-20130201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über Massnahmen gegenüber bestimmten Personen
 in Zusammenhang mit dem Attentat auf Rafik Hariri
-vom 21. Dezember 2005 (Stand am 10. Januar 2006)
+vom 21. Dezember 2005 (Stand am 1. Februar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -33,9 +33,9 @@ trolle der im Anhang aufgeführten natürlichen Personen, Unternehmen und Organi
 
 nehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
 Ressourcen sonstwie direkt oder indirekt zur Verfügung zu stellen.
-3 Ausnahmsweise kann das Staatssekretariat für Wirtschaft (seco) nach Rücksprache
+3 Ausnahmsweise kann das Staatssekretariat für Wirtschaft (SECO) nach Rückspra-
 
-mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige
+che mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige
 Angelegenheiten und des Eidgenössischen Finanzdepartements Zahlungen aus
 gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe
 gesperrter wirtschaftlicher Ressourcen zur Wahrung schweizerischer Interessen oder
@@ -102,10 +102,10 @@ Art. 4
 
 Kontrolle und Vollzug
 
-1 Das seco überwacht den Vollzug der Zwangsmassnahmen nach Artikel 1.
+1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach Artikel 1.
 2 Das BFM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 3.
 3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
-4 Die zuständigen Behörden ergreifen auf Anweisung des seco die für die Sperrung
+4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung
 
 wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die Anmerkung
 einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von
@@ -117,7 +117,7 @@ Meldepflichten
 1 Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaft-
 
 lichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
-nach Artikel 1 Absatz 1 fallen, müssen dies dem seco unverzüglich melden.
+nach Artikel 1 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
@@ -135,13 +135,33 @@ Strafbestimmungen
 
 1 Wer gegen Artikel 1 oder 3 verstösst, wird nach Artikel 9 EmbG bestraft.
 2 Wer gegen Artikel 5 verstösst, wird nach Artikel 10 EmbG bestraft.
-3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom seco verfolgt und beur-
+3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
-teilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
+beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3. Abschnitt: Inkrafttreten
+3. Abschnitt: Veröffentlichung und Inkrafttreten3
+Art. 6a4
+
+Veröffentlichung
+
+Der Inhalt des Anhangs wird in der Amtlichen Sammlung des Bundesrechts (AS) und
+der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
 Art. 7
+
+Inkrafttreten5
+
 Diese Verordnung tritt am 10. Januar 2006 in Kraft.
+
+3
+4
+5
+
+Fassung gemäss Ziff. I 5 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der
+Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+Eingefügt durch Ziff. I 5 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der
+Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+Eingefügt durch Ziff. I 5 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der
+Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 
 3
 
@@ -149,12 +169,19 @@ Diese Verordnung tritt am 10. Januar 2006 in Kraft.
 
 Aussenhandel
 
-Anhang
+Anhang6
 (Art. 1 Abs. 1 und 3 Abs. 1)
 
-Natürliche Personen, Unternehmen und Organisationen, gegen
-die sich die Massnahmen nach den Artikeln 1 und 3 richten
-Dieser Anhang enthält zurzeit keine Einträge, da das zuständige Sanktionskomitee
-des UNO-Sicherheitsrates noch keine Namensliste veröffentlicht hat.
+Natürliche Personen, gegen die sich die Finanzsanktionen
+und das Ein- und Durchreiseverbot richten, sowie
+juristische Personen, gegen die sich die Finanzsanktionen
+richten
+
+6
 
 4
+
+In der AS nicht veröffentlicht (siehe AS 2013 255). Der Inhalt des Anhangs kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
+www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
+werden.
