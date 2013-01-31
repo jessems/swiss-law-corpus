@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.30"
 title: "Loi concernant le traitement des déchets"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/59270/fr"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/59273/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11218"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le traitement des déchets (LTD)
 
 Etat au
 er
-1 janvier 2012
+1 février 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection des eaux, du 8 octobre 19711);
@@ -348,10 +348,10 @@ Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
 Inscription d’une
 hypothèque légale
 
-Art. 16g18) Les frais d’exécution par substitution sont garantis par une
-hypothèque légale, valable sans inscription, conformément aux articles 836 du
-code civil suisse19) et 99 de la loi concernant l’introduction du code civil suisse,
-du 22 mars 191020).
+Art. 16g18) Les frais d’exécution par substitution peuvent être garantis par une
+hypothèque légale inscrite au registre foncier conformément aux articles 836
+du code civil suisse19) et 99 de la loi concernant l’introduction du code civil
+suisse (LI-CC), du 22 mars 191020).
 
 Mesures
 d'information
@@ -407,7 +407,10 @@ lesquels elles se basent pour déterminer le montant et les modalités des taxes
 
 18)
 
-Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008 et modifié par
+er
+L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
+19)
 RS 210
 20)
 RSN 211.1
@@ -423,7 +426,6 @@ er
 Teneur selon L du 23 juin 1999 (FO 1999 N° 50) avec effet au 1 janvier 2001 et L 29
 er
 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
-19)
 
 5
 
