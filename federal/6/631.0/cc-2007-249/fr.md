@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/249"
 title: "Loi du 18 mars 2005 sur les douanes (LD)"
 short: "LD"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20120101-fr-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20130201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les douanes
 631.0
 
 (LD)
-du 18 mars 2005 (Etat le 1er janvier 2012)
+du 18 mars 2005 (Etat le 1er février 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 57, al. 2, 101, 121, al. 1, et 133 de la Constitution1,
@@ -878,7 +878,7 @@ a.
 
 12
 
-n’a pas constaté que les indications qui figurent dans la déclaration en douane ou dans les documents d’accompagnement sont inexactes, ou
+n’a pas constaté que les indications qui figurent dans la déclaration en douane ou dans les documents d’accompagnement sont inexactes; ou
 
 Loi sur les douanes
 
@@ -903,7 +903,7 @@ gation de déclarer prouve:
 a.
 
 que les marchandises ont été déclarées par erreur pour le régime douanier
-indiqué dans la déclaration en douane, ou
+indiqué dans la déclaration en douane; ou
 
 b.
 
@@ -1384,7 +1384,7 @@ soient pas soustraites à la surveillance douanière;
 
 b.
 
-l’exécution des obligations qui découlent de l’entreposage des marchandises,
+l’exécution des obligations qui découlent de l’entreposage des marchandises;
 et
 
 c.
@@ -2872,23 +2872,24 @@ des cas d’espèce ou en procédure d’appel, que si un traité international 
 
 Chapitre 2
 
-Assistance administrative
+Assistance administrative entre autorités suisses33
 
 Art. 114
 
-Assistance administrative entre autorités suisses
+…34
 
 1 L’administration des douanes et les autres autorités suisses se fournissent l’assis-
 
 tance administrative et se soutiennent mutuellement dans l’exécution de leurs tâches.
-2 Les autorités suisses fournissent à l’administration des douanes les données, y
-
-compris des données sensibles et des profils de la personnalité, qui sont nécessaires
-à l’exécution des actes législatifs qu’elle doit appliquer.
 
 32
+33
+34
 
 RS 235.1
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 28 sept. 2012 sur l’assistance administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+Abrogé par le ch. 2 de l’annexe à la LF du 28 sept. 2012 sur l’assistance administrative
+fiscale, avec effet au 1er fév. 2013 (RO 2013 231; FF 2011 5771).
 
 39
 
@@ -2896,37 +2897,212 @@ RS 235.1
 
 Régime général
 
-Art. 115
+2 Les autorités suisses fournissent à l’administration des douanes les données, y
 
-Assistance administrative internationale
+compris des données sensibles et des profils de la personnalité, qui sont nécessaires
+à l’exécution des actes législatifs qu’elle doit appliquer.
 
-1 L’administration des douanes peut, dans les limites de ses compétences, fournir à
+Chapitre 3
+
+Assistance administrative internationale35
+
+Art. 11536
+
+Objet et champ d’application
+
+1 L’administration des douanes peut, dans les limites de ses compétences, accorder à
 
 des autorités étrangères, à leur demande, l’assistance administrative nécessaire à
 l’exécution de leurs tâches, notamment pour assurer l’application correcte du droit
 douanier et pour prévenir, découvrir et poursuivre des infractions au droit douanier,
 si un traité international le prévoit.
-2 Si l’administration des douanes reçoit une demande d’assistance administrative
+2 Si un traité international le prévoit, elle peut également accorder l’assistance admi-
 
-d’une autorité étrangère, elle peut obliger les personnes visées par la demande à
-coopérer, notamment à fournir des renseignements, et à produire des données et des
-documents.
-3 Les personnes qui ont l’obligation de coopérer peuvent refuser de témoigner si
+nistrative d’office.
+Art. 115a37
 
-elles sont soumises à un secret professionnel légal.
-4 Si le droit de refuser de témoigner est exercé, l’administration des douanes rend
+Compétence
 
-une décision sur l’obligation de coopérer et de produire des données et des documents.
+1 L’administration des douanes exécute l’assistance administrative fondée sur les
+
+demandes de l’étranger et dépose les demandes suisses.
+2 Lorsque la demande de l’étranger concerne un domaine réglé par un acte législatif
+
+autre que douanier, l’administration des douanes transmet la demande à l’autorité
+compétente.
+3 Lorsque l’autorité compétente à raison de la matière n’est pas en mesure de mettre
+
+en œuvre les mesures demandées, l’administration des douanes exécute l’assistance
+administrative avec le soutien de l’autorité compétente.
+Art. 115b38
+
+Demande
+
+1 La demande d’un Etat étranger doit être adressée par écrit, dans l’une des langues
+
+officielles suisses ou en anglais, et contenir les indications prévues par le traité
+international.
+2 Lorsque ces conditions ne sont pas remplies, l’autorité compétente en informe
+
+l’autorité requérante par écrit et lui donne la possibilité de compléter sa demande par
+écrit.
+
+35
+36
+37
+38
+
+40
+
+Introduit par le ch. 2 de l’annexe à la loi LF 28 sept. 2012 sur l’assistance administrative
+fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 28 sept. 2012 sur l’assistance
+administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+Introduit par le ch. 2 de l’annexe à la LF du 28 sept. 2012 sur l’assistance administrative
+fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+Introduit par le ch. 2 de l’annexe à la LF du 28 sept. 2012 sur l’assistance administrative
+fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+
+Loi sur les douanes
+
+Art. 115c39
+
+631.0
+
+Mesures autorisées
+
+Pour obtenir des renseignement, des documents, des objets ou des valeurs patrimoniales, seules sont autorisées les mesures prévues par le droit suisse qui pourraient
+être prises en vertu du droit douanier ou d’un acte législatif fédéral autre que douanier.
+Art. 115d40
+
+Obligation de coopérer
+
+1 L’administration des douanes peut, dans les limites de l’art. 115c, obliger la per-
+
+sonne visée par la demande d’assistance administrative à coopérer, notamment à
+fournir des renseignements, et à produire des données et des documents.
+2 La personne visée par la demande peut refuser de coopérer ou de témoigner si elle
+
+est soumise à un secret professionnel légal ou si elle a le droit de refuser de témoigner.
+3 Si
+
+la personne visée par la demande refuse de coopérer ou de témoigner,
+l’administration des douanes rend une décision sur l’obligation de coopérer et fournir des renseignements, des données ou des documents.
+Art. 115e41
+
+Mesures de contrainte
+
+1 Des mesures de contrainte peuvent être ordonnées si le droit suisse ou le droit
+
+international en prévoient l’exécution.
+2 Les art. 45 à 60 DPA42 sont applicables.
+
+Art. 115f43
+
+Droit de participation
+
+La personne visée par la demande d’assistance administrative peut prendre part à la
+procédure et consulter les pièces dans la mesure où elle a été obligée de coopérer en
+application de l’art. 115d ou que des mesures de contrainte ont été ordonnées en
+application de l’art. 115e.
+Art. 115g44
+
+Procédure simplifiée
+
+1 Lorsque la personne visée par la demande d’assistance administrative consent à la
+
+remise de renseignements, de documents, d’objets ou de valeurs patrimoniales à
+l’autorité requérante, elle en informe l’autorité compétente par écrit. Le consentement est irrévocable.
+39
+40
+41
+42
+43
+44
+
+Introduit par le ch. 2 de l’annexe à la LF du 28 sept. 2012 sur l’assistance administrative
+fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+Introduit par le ch. 2 de l’annexe à la LF du 28 sept. 2012 sur l’assistance administrative
+fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+Introduit par le ch. 2 de l’annexe à la LF du 28 sept. 2012 sur l’assistance administrative
+fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+RS 313.0
+Introduit par le ch. 2 de l’annexe à la LF du 28 sept. 2012 sur l’assistance administrative
+fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+Introduit par le ch. 2 de l’annexe à la LF du 28 sept. 2012 sur l’assistance administrative
+fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+
+41
+
+631.0
+
+Régime général
+
+2 L’autorité compétente clôt la procédure en transmettant les renseignements, écrits,
+
+objets ou valeurs patrimoniales à l’autorité requérante et lui signifie le consentement
+de la personne visée par la demande.
+3 Lorsque le consentement ne porte que sur une partie des renseignements, écrits,
+
+objets ou valeurs patrimoniales, la procédure ordinaire s’applique aux autres éléments.
+Art. 115h45
+
+Procédure ordinaire
+
+1 L’autorité compétente notifie à la personne concernée par la demande d’assistance
+
+administrative une décision finale dans laquelle elle justifie l’octroi de l’assistance
+administrative et précise l’étendue des renseignements, documents, objets et valeurs
+patrimoniales à transmettre.
+2 L’autorité compétente ne transmet pas les renseignements, écrits, objets ou valeurs
+
+patrimoniales qui ne sont vraisemblablement pas pertinents. Elle les extrait ou les
+rend anonymes.
+Art. 115i46
+
+Voies de droit
+
+1 Les décisions incidentes, y compris celles qui portent sur des mesures de con-
+
+trainte, sont immédiatement exécutoires. Elles ne peuvent faire l’objet d’un recours
+séparé.
+2 Les décisions incidentes qui, par le séquestre ou le gel d’avoirs ou d’objets de
+
+valeur, causent un préjudice immédiat et irréparable peuvent faire l’objet d’un
+recours séparé.
+3 Un recours contre une décision incidente au sens de l’al. 2 ou contre la décision
+
+finale peut être formé auprès du Tribunal administratif fédéral, qui décide en dernière instance. La qualité pour recourir est régie par l’art. 48 de la loi fédérale du
+20 décembre 1968 sur la procédure administrative47.
 
 Titre 7
 
 Voies de droit
 
-Art. 11633
+Art. 11648
 1 Les décisions des bureaux de douane peuvent faire l’objet d’un recours auprès des
 directions d’arrondissement.
 1bis Les décisions de première instance des directions d’arrondissement peuvent faire
 l’objet d’un recours auprès de la Direction générale des douanes.
+45
+46
+47
+48
+
+42
+
+Introduit par le ch. 2 de l’annexe à la LF du 28 sept. 2012 sur l’assistance administrative
+fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+Introduit par le ch. 2 de l’annexe à la LF du 28 sept. 2012 sur l’assistance administrative
+fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+RS 172.021
+Nouvelle teneur selon l’art. 50 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le
+1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+
+Loi sur les douanes
+
+631.0
+
 2 L’administration des douanes est représentée par la Direction générale des douanes
 dans les procédures devant le Tribunal administratif fédéral et le Tribunal fédéral.
 3 Le délai de recours en première instance contre la taxation est de 60 jours à comp-
@@ -2945,11 +3121,6 @@ Art. 117
 Infractions douanières
 
 Sont réputés infractions douanières:
-
-33
-
-40
-
 a.
 
 la soustraction douanière;
@@ -2957,11 +3128,6 @@ la soustraction douanière;
 b.
 
 la mise en péril douanière;
-
-Nouvelle teneur selon l’art. 50 de la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral (RO 2006 2197 1069; FF 2001 4000).
-
-Loi sur les douanes
 
 c.
 
@@ -2977,8 +3143,6 @@ le détournement du gage douanier.
 
 Art. 118
 
-631.0
-
 Soustraction douanière
 
 1 Est puni d’une amende pouvant atteindre le quintuple du montant des droits de
@@ -2993,7 +3157,7 @@ b.
 
 se procure ou procure à un tiers un avantage douanier illicite.
 
-2 L’art. 14 DPA34 est réservé.
+2 L’art. 14 DPA49 est réservé.
 3 En cas de circonstances aggravantes, le montant maximal de l’amende est augmen-
 
 té de moitié. Une peine privative de liberté d’un an au plus peut également être
@@ -3010,6 +3174,17 @@ Mise en péril douanière
 douane mis en péril quiconque intentionnellement ou par négligence met en péril
 tout ou partie des droits de douane en ne déclarant pas les marchandises, en les
 dissimulant, en les déclarant inexactement ou de toute autre manière.
+
+49
+
+RS 313.0
+
+43
+
+631.0
+
+Régime général
+
 2 En cas de circonstances aggravantes, le montant maximal de l’amende est augmen-
 
 té de moitié. Une peine privative de liberté d’un an au plus peut également être
@@ -3036,17 +3211,6 @@ b.
 se procure ou procure abusivement une autorisation à un tiers.
 
 2 Les dispositions pénales d’autres actes législatifs sont réservées.
-
-34
-
-RS 313.0
-
-41
-
-631.0
-
-Régime général
-
 3 En cas de circonstances aggravantes, le montant maximal de l’amende est augmen-
 
 té de moitié. Une peine privative de liberté d’un an au plus peut également être
@@ -3075,6 +3239,9 @@ Détournement du gage douanier
 1 Est puni d’une amende pouvant atteindre le quintuple de la valeur des marchandi-
 
 ses quiconque:
+
+44
+
 a.
 
 détruit une marchandise ou une chose saisie par l’administration des douanes
@@ -3083,6 +3250,10 @@ détruit une marchandise ou une chose saisie par l’administration des douanes
 b.
 
 en dispose sans l’assentiment de l’administration des douanes.
+
+Loi sur les douanes
+
+631.0
 
 2 La valeur des marchandises correspond à leur cours sur le marché intérieur lors de
 
@@ -3098,9 +3269,6 @@ Art. 124
 Circonstances aggravantes
 
 Sont réputés circonstances aggravantes:
-
-42
-
 a.
 
 le fait d’embaucher une ou plusieurs personnes pour commettre une infraction douanière;
@@ -3109,25 +3277,20 @@ b.
 
 le fait de commettre des infractions douanières par métier ou par habitude.
 
-Loi sur les douanes
-
 Art. 125
-
-631.0
 
 Infractions commises dans une entreprise
 
 Si l’amende prévisible ne dépasse pas 100 000 francs et que l’enquête portant sur
-des personnes punissables en vertu de l’art. 6 DPA35 implique des mesures
+des personnes punissables en vertu de l’art. 6 DPA50 implique des mesures
 d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à
 poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) au paiement de
 l’amende.
 Art. 126
 
-Concours36
+Concours51
 
 1 Si une infraction constitue à la fois une soustraction ou une mise en péril et un
-
 trafic prohibé, la peine encourue est celle qui est prévue pour l’infraction la plus
 grave; elle peut être augmentée de façon appropriée.
 2 Si une infraction constitue à la fois une infraction douanière et une infraction dont
@@ -3142,6 +3305,10 @@ Inobservation des prescriptions d’ordre
 
 de l’amende jusqu’à 5000 francs quiconque contrevient intentionnellement ou par
 négligence grave:
+
+50
+51
+
 a.
 
 à une disposition de la législation douanière ou d’un traité international ou à
@@ -3152,6 +3319,16 @@ b.
 
 à une décision rendue à son endroit et signifiée sous menace de la peine prévue au présent article.
 
+RS 313.0
+Nouvelle teneur selon l’art. 44 de la LF du 6 oct. 2006 sur l’imposition de la bière,
+en vigueur depuis le 1er juil. 2007 (RO 2007 2895; FF 2005 5321).
+
+45
+
+631.0
+
+Régime général
+
 2 Quiconque contrevient aux injonctions verbales du personnel de l’administration
 
 des douanes ou aux ordres donnés sous forme de signaux ou de tableaux encourt une
@@ -3159,36 +3336,19 @@ amende pouvant atteindre 2000 francs. La menace de la peine prévue au présent
 article n’est pas nécessaire.
 3 Le renvoi devant le juge de l’auteur d’une infraction à l’art. 285 ou 286 du code
 
-pénal37 est réservé.
+pénal52 est réservé.
 Art. 128
 
 Poursuite pénale
 
 1 Les infractions sont poursuivies et jugées conformément à la présente loi et à la
 
-DPA38.
+DPA53.
 2 L’autorité compétente pour poursuivre et juger est l’administration des douanes.
-
-35
-36
-37
-38
-
-RS 313.0
-Nouvelle teneur selon l’art. 44 de la LF du 6 oct. 2006 sur l’imposition de la bière,
-en vigueur depuis le 1er juillet 2007 (RO 2007 2895; FF 2005 5321).
-RS 311.0
-RS 313.0
-
-43
-
-631.0
-
-Régime général
 
 Art. 129
 Prescription de l’action pénale
-La prescription de l’action pénale fixée à l’art. 11, al. 2, DPA39 s’applique à toutes
+La prescription de l’action pénale fixée à l’art. 11, al. 2, DPA54 s’applique à toutes
 les infractions douanières.
 
 Titre 9
@@ -3200,7 +3360,7 @@ Exécution
 Le Conseil fédéral exécute la présente loi.
 Art. 131
 Abrogation et modification du droit en vigueur
-1 La loi fédérale du 1er octobre 1925 sur les douanes40 est abrogée.
+1 La loi fédérale du 1er octobre 1925 sur les douanes55 est abrogée.
 2 La modification du droit en vigueur est réglée en annexe.
 Art. 132
 
@@ -3214,28 +3374,19 @@ sont liquidées selon l’ancien droit dans le délai imparti par celui-ci.
 te loi restent valables deux ans au plus.
 3 Les entrepôts douaniers au sens des art. 42 et 46a de la loi fédérale du 1er octobre
 
-1925 sur les douanes41 peuvent être exploités selon l’ancien droit pendant deux ans
+1925 sur les douanes56 peuvent être exploités selon l’ancien droit pendant deux ans
 au plus à compter de l’entrée en vigueur de la présente loi.
-4 Les cautionnements douaniers en cours lors de l’entrée en vigueur de la présente
-loi restent valables; le nouveau droit leur est applicable.
-5 Les recours contre des dédouanements des bureaux de douane qui sont en suspens
-devant les directions d’arrondissement lors de l’entrée en vigueur de la présente loi
-sont tranchés par la direction d’arrondissement compétente; ces décisions sont
-susceptibles de recours devant la Commission fédérale de recours en matière de
-douanes selon l’art. 116.
-6 Les recours contre des décisions sur recours rendues par les directions d’arrondissement qui sont en suspens devant la Direction générale des douanes lors de
-l’entrée en vigueur de la présente loi sont tranchés par la Direction générale des
-douanes.
-7 Lorsqu’aucun intérêt prépondérant de l’économie indigène ne s’y oppose, l’administration des douanes accorde jusqu’à la fin de 2011 la réduction ou l’exonération
-des droits de douane pour les produits agricoles et les produits agricoles de base
-exportés temporairement.
-39
-40
+52
+53
+54
+55
 
-41
+56
 
-44
+46
 
+RS 311.0
+RS 313.0
 RS 313.0
 [RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
 1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2
@@ -3247,17 +3398,33 @@ Loi sur les douanes
 
 631.0
 
+4 Les cautionnements douaniers en cours lors de l’entrée en vigueur de la présente
+
+loi restent valables; le nouveau droit leur est applicable.
+5 Les recours contre des dédouanements des bureaux de douane qui sont en suspens
+
+devant les directions d’arrondissement lors de l’entrée en vigueur de la présente loi
+sont tranchés par la direction d’arrondissement compétente; ces décisions sont
+susceptibles de recours devant la Commission fédérale de recours en matière de
+douanes selon l’art. 116.
+6 Les recours contre des décisions sur recours rendues par les directions d’arrondissement qui sont en suspens devant la Direction générale des douanes lors de
+l’entrée en vigueur de la présente loi sont tranchés par la Direction générale des
+douanes.
+7 Lorsqu’aucun intérêt prépondérant de l’économie indigène ne s’y oppose, l’administration des douanes accorde jusqu’à la fin de 2011 la réduction ou l’exonération
+des droits de douane pour les produits agricoles et les produits agricoles de base
+exportés temporairement.
+
 Art. 133
 Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-Date de l’entrée en vigueur: 1er mai 200742
+Date de l’entrée en vigueur: 1er mai 200757
 
-42
+57
 
 ACF du 4 avril 2007
 
-45
+47
 
 631.0
 
@@ -3267,10 +3434,10 @@ Annexe
 (art.131, al. 2)
 
 Modification du droit en vigueur
-...43
+...58
 
-43
+58
 
-46
+48
 
 Les mod. peuvent être consultées au RO 2007 1411.

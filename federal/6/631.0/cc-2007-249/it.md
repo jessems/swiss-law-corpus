@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/249"
 title: "Legge del 18 marzo 2005 sulle dogane (LD)"
 short: "LD"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20120101-it-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20130201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sulle dogane
 631.0
 
 (LD)
-del 18 marzo 2005 (Stato 1° gennaio 2012)
+del 18 marzo 2005 (Stato 1° febbraio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 57 capoverso 2, 101, 121 capoverso 1 e 133 della Costituzione
@@ -882,7 +882,7 @@ deve presentare in pari tempo una dichiarazione doganale rettificata.
 
 12
 
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1; LParl).
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 
 631.0
 
@@ -1238,7 +1238,7 @@ stabilito e la loro identità è comprovata. La domanda dev’essere presentata 
 
 15
 
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1; LParl).
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 
 17
 
@@ -1900,6 +1900,12 @@ fintanto che l’obbligazione doganale è garantita mediante deposito in contant
 sponde gli interessi sugli importi indebitamente riscossi o indebitamente non restituiti.
 4 Il Dipartimento stabilisce i saggi d’interesse.
 
+26
+
+631.0
+
+L sulle dogane
+
 Art. 75
 
 Prescrizione
@@ -1907,13 +1913,6 @@ Prescrizione
 1 L’obbligazione doganale si prescrive in cinque anni dalla fine dell’anno civile in
 
 cui è sorta.
-
-26
-
-631.0
-
-L sulle dogane
-
 2 La prescrizione è interrotta da qualsiasi atto d’esecuzione o di rettifica da parte
 
 dell’autorità competente. È sospesa finché il debitore doganale non può essere
@@ -1952,22 +1951,7 @@ sede o allo stabilimento d’impresa in Svizzera o per farsi cancellare dal regi
 
 richiesta soltanto una parziale.
 
-Sezione 2: Fideiussione doganale
-Art. 77
-
-Contenuto e forma
-
-1 Con la fideiussione doganale solidale possono essere garantiti:
-
 20
-
-a.
-
-un determinato credito doganale (garanzia singola); oppure
-
-b.
-
-tutti i crediti doganali nei confronti del debitore doganale (garanzia generale).
 
 RS 313.0
 
@@ -1976,6 +1960,21 @@ RS 313.0
 631.0
 
 Ordinamento generale
+
+Sezione 2: Fideiussione doganale
+Art. 77
+
+Contenuto e forma
+
+1 Con la fideiussione doganale solidale possono essere garantiti:
+
+a.
+
+un determinato credito doganale (garanzia singola); oppure
+
+b.
+
+tutti i crediti doganali nei confronti del debitore doganale (garanzia generale).
 
 2 La fideiussione dev’essere compilata su modulo ufficiale; deve esservi indicato in
 particolare l’importo massimo garantito.
@@ -2020,6 +2019,16 @@ Diritto applicabile
 Confederazione è disciplinato dalla presente legge.
 2 Per il rimanente si applica il Codice delle obbligazioni21.
 
+21
+
+28
+
+RS 220
+
+631.0
+
+L sulle dogane
+
 Sezione 3: Ordine di prestare garanzia e diritto di pegno doganale
 Art. 81
 
@@ -2034,17 +2043,6 @@ le garanzie.
 
 di prestare garanzia è parificato a una sentenza giudiziaria a tenore
 dell’articolo 80 della legge federale dell’11 aprile 188922 sull’esecuzione e sul
-
-21
-
-28
-
-RS 220
-
-631.0
-
-L sulle dogane
-
 fallimento (LEF). Esso è reputato decreto di sequestro ai sensi dell’articolo 274
 LEF. L’opposizione al decreto di sequestro non è ammessa.
 Art. 82
@@ -2093,8 +2091,15 @@ Liberazione
 
 prestazione di garanzie.
 2 Senza garanzia, le merci o le cose sequestrate sono liberate se il proprietario:
-
 22
+
+RS 281.1
+
+29
+
+631.0
+
+Ordinamento generale
 
 a.
 
@@ -2105,14 +2110,6 @@ b.
 prova che le merci o le cose sono state utilizzate senza sua colpa per commettere un’infrazione o che egli ne ha acquisito la proprietà o il diritto di
 acquisirla prima del sequestro ignorando che non era stato adempito
 l’obbligo doganale.
-
-RS 281.1
-
-29
-
-631.0
-
-Ordinamento generale
 
 Capitolo 3: Riscossione posticipata e condono di tributi doganali
 Art. 85
@@ -2164,8 +2161,18 @@ Realizzazione del pegno doganale e vendita di titoli
 1 Un pegno doganale può essere realizzato se:
 
 a.
+23
+24
+
+30
 
 il credito doganale così garantito è diventato esigibile; e
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+
+631.0
+
+L sulle dogane
 
 b.
 
@@ -2173,19 +2180,6 @@ il termine di pagamento impartito al debitore doganale o al fideiussore è
 scaduto infruttuosamente.
 
 2 L’Amministrazione delle dogane può realizzare immediatamente e senza il consenso del proprietario del pegno le merci o cose che sono esposte a rapido deprezzamento o che richiedono una manutenzione costosa.
-
-23
-24
-
-30
-
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1; LParl).
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1; LParl).
-
-631.0
-
-L sulle dogane
-
 3 Il pegno è di norma realizzato mediante incanto pubblico. Il Consiglio federale può
 
 stabilire i principi relativi alla procedura; per il rimanente fanno stato le disposizioni
@@ -2240,10 +2234,6 @@ servizi che fornisce, segnatamente mettendo a disposizione la propria infrastrut
 2 Il Consiglio federale può prevedere la riscossione di tasse per altre attività ufficiali
 
 che l’Amministrazione delle dogane intraprende ai sensi della legislazione doganale.
-3 Esso disciplina nei dettagli l’ammontare delle tasse.
-4 Per la riscossione, la garanzia, la riscossione posticipata e l’esecuzione delle tasse
-
-si applicano per analogia gli articoli 68–88.
 
 25
 
@@ -2254,6 +2244,11 @@ RS 281.1
 631.0
 
 Ordinamento generale
+
+3 Esso disciplina nei dettagli l’ammontare delle tasse.
+4 Per la riscossione, la garanzia, la riscossione posticipata e l’esecuzione delle tasse
+
+si applicano per analogia gli articoli 68–88.
 
 Titolo quarto:
 Tributi risultanti da leggi federali di natura non doganale
@@ -2292,34 +2287,29 @@ ni è volontaria.
 
 parimenti mettere a disposizione di Stati esteri il materiale di sorveglianza delle
 frontiere.27
-4 Il Consiglio federale può concludere trattati internazionali di cooperazione concer-
-
-nenti l’impiego di personale dell’Amministrazione delle dogane in seno all’Agenzia
-europea per la gestione della cooperazione operativa alle frontiere esterne. 28
 
 26
 
 27
 
-28
-
 32
 
 Nuovo testo giusta l’art. 3 del DF del 3 ott. 2008 che approva e traspone gli scambi di
 note tra la Svizzera e la Comunità europea relativi al recepimento del regolamento
-FRONTEX e del regolamento RABIT, in vigore dal 10 ott. 2009 (RU 2009 4583; FF
-2008 1225).
+FRONTEX e del regolamento RABIT, in vigore dal 1° ott. 2009 (RU 2009 4583; FF 2008
+1225).
 Introdotto dall’art. 3 del DF del 3 ott. 2008 che approva e traspone gli scambi di note tra
 la Svizzera e la Comunità europea relativi al recepimento del regolamento FRONTEX e
-del regolamento RABIT, in vigore dal 10 ott. 2009 (RU 2009 4583; FF 2008 1225).
-Introdotto dall’art. 3 del DF del 3 ott. 2008 che approva e traspone gli scambi di note tra
-la Svizzera e la Comunità europea relativi al recepimento del regolamento FRONTEX e
-del regolamento RABIT, in vigore dal 10 ott. 2009 (RU 2009 4583; FF 2008 1225).
+del regolamento RABIT, in vigore dal 1° ott. 2009 (RU 2009 4583; FF 2008 1225).
 
 631.0
 
 L sulle dogane
 
+4 Il Consiglio federale può concludere trattati internazionali di cooperazione concer-
+
+nenti l’impiego di personale dell’Amministrazione delle dogane in seno all’Agenzia
+europea per la gestione della cooperazione operativa alle frontiere esterne. 28
 Art. 93
 
 Cassa di previdenza del personale doganale
@@ -2367,15 +2357,13 @@ Assunzione di compiti di polizia cantonale nell’area di confine
 1 A richiesta di un Cantone di confine, il Dipartimento può delegare compiti di
 
 polizia nell’area di confine all’Amministrazione delle dogane.
-2 Esso conclude con l’autorità cantonale un accordo sull’assunzione dei compiti e
-
-dei relativi costi.
-3 Esso può delegare all’Amministrazione delle dogane la conclusione di accordi
-
-secondo il capoverso 2.
+28
 
 29
 
+Introdotto dall’art. 3 del DF del 3 ott. 2008 che approva e traspone gli scambi di note tra
+la Svizzera e la Comunità europea relativi al recepimento del regolamento FRONTEX e
+del regolamento RABIT, in vigore dal 1° ott. 2009 (RU 2009 4583; FF 2008 1225).
 Introdotto dal n. I 5 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361;
 FF 2007 5687).
 
@@ -2385,6 +2373,12 @@ FF 2007 5687).
 
 Ordinamento generale
 
+2 Esso conclude con l’autorità cantonale un accordo sull’assunzione dei compiti e
+
+dei relativi costi.
+3 Esso può delegare all’Amministrazione delle dogane la conclusione di accordi
+
+secondo il capoverso 2.
 Art. 98
 
 Delega di compiti da parte del Consiglio federale
@@ -2437,13 +2431,6 @@ del 20 marzo 200830 sulla coercizione.31
 
 cizione di polizia e misure di polizia e a cui sono conferite le facoltà di cui agli
 articoli 101–105.32
-Art. 101
-
-Intercettazione e tastamento
-
-1 L’Amministrazione delle dogane può intercettare e interrogare una persona se le
-
-circostanze lasciano presumere che essa possa fornire indicazioni utili all’adempimento di un compito che incombe all’Amministrazione stessa.
 
 30
 31
@@ -2461,6 +2448,13 @@ dal 1° gen. 2009 (RU 2008 5463; FF 2006 2327).
 
 L sulle dogane
 
+Art. 101
+
+Intercettazione e tastamento
+
+1 L’Amministrazione delle dogane può intercettare e interrogare una persona se le
+
+circostanze lasciano presumere che essa possa fornire indicazioni utili all’adempimento di un compito che incombe all’Amministrazione stessa.
 2 Una persona può essere tastata se:
 
 a.
@@ -2531,7 +2525,6 @@ Scorta al posto e fermo
 
 persona sospettata di aver commesso o di essere potenzialmente in procinto di
 commettere gravi infrazioni. Essa può sporgere denuncia all’autorità competente.
-
 35
 
 631.0
@@ -2816,10 +2809,10 @@ di particolare protezione e i profili della personalità, ad autorità di altri 
 ad organizzazioni sopranazionali o internazionali (autorità estere) in singoli casi o
 mediante procedura di richiamo, sempre che un trattato internazionale lo preveda.
 
-Capitolo 2: Assistenza amministrativa
+Capitolo 2: Assistenza amministrativa tra autorità svizzere37
 Art. 114
 
-Assistenza amministrativa tra autorità svizzere
+...38
 
 1 L’Amministrazione delle dogane e altre autorità svizzere si prestano vicendevol-
 
@@ -2829,32 +2822,34 @@ mutualmente.
 
 dati personali degni di particolare protezione e i profili della personalità, sempre che
 ciò sia necessario per l’esecuzione dei disposti ch’essa deve applicare.
-Art. 115
 
-Assistenza amministrativa ad autorità estere
+Capitolo 3: Assistenza amministrativa internazionale39
+Art. 11540
 
-1 Nell’ambito delle proprie competenze, l’Amministrazione delle dogane può presta-
+Oggetto e campo d’applicazione
 
-re a richiesta assistenza amministrativa alle autorità estere nell’esecuzione dei loro
-compiti, segnatamente per garantire la corretta applicazione del diritto doganale
-nonché per prevenire, scoprire e perseguire infrazioni contro il diritto doganale,
+1 Nell’ambito
+
+delle proprie competenze, l’Amministrazione delle dogane può
+prestare a richiesta assistenza amministrativa alle autorità estere nell’esecuzione dei
+loro compiti, segnatamente per garantire la corretta applicazione del diritto doganale, nonché per prevenire, scoprire e perseguire infrazioni contro il diritto doganale,
 sempre che ciò sia previsto da un trattato internazionale.
-2 Se
-
-le viene chiesta assistenza amministrativa da parte di un’autorità estera,
-l’Amministrazione delle dogane può obbligare a collaborare, segnatamente a fornire
-informazioni e a produrre dati e documenti, le persone a cui la richiesta si riferisce.
-
-3 Le persone obbligate a collaborare possono rifiutarsi di testimoniare se vincolate al
-
-segreto professionale in virtù della legge.
-4 Se è fatto valere il diritto di non testimoniare, l’Amministrazione delle dogane
-
-emana una decisione sull’obbligo di collaborare e di edizione.
 
 36
+37
+38
+39
+40
 
 RS 235.1
+Nuovo testo giusta il n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa
+fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+Abrogata dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale,
+con effetto dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+Nuovo testo giusta il n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
 
 39
 
@@ -2862,8 +2857,158 @@ RS 235.1
 
 Ordinamento generale
 
+2 Ove un trattato internazionale lo preveda, essa può concedere l’assistenza ammi-
+
+nistrativa anche d’ufficio.
+Art. 115a41
+
+Competenza
+
+1 L’Amministrazione delle dogane esegue l’assistenza amministrativa in base alle
+
+domande estere e presenta le domande svizzere.
+2 Se la domanda estera concerne un settore disciplinato da un disposto di natura non
+
+doganale, l’Amministrazione delle dogane inoltra la domanda all’autorità competente.
+3 Se l’autorità competente non è in grado di eseguire i provvedimenti richiesti,
+
+l’Amministrazione delle dogane esegue l’assistenza amministrativa con l’ausilio
+dell’autorità competente.
+Art. 115b42
+
+Domanda
+
+1 La domanda di uno Stato estero deve essere presentata per scritto in una lingua
+
+ufficiale svizzera o in inglese e contenere le indicazioni previste nel trattato internazionale.
+2 Se queste condizioni non sono soddisfatte, l’autorità competente lo comunica per
+
+scritto all’autorità richiedente, dandole la possibilità di completare per scritto la
+domanda.
+Art. 115c43
+
+Provvedimenti ammessi
+
+Ai fini della produzione di informazioni, documentazione, oggetti o valori patrimoniali sono ammessi unicamente i provvedimenti previsti dal diritto svizzero e che
+possono essere applicati nell’ambito del diritto doganale o dei disposti federali di
+natura non doganale.
+Art. 115d44
+
+Obbligo di collaborazione
+
+1 Nell’ambito dell’articolo 115c l’Amministrazione delle dogane può obbligare la
+
+persona interessata dalla domanda a collaborare ed esigere in particolare da essa
+informazioni, dati e documenti.
+2 La persona interessata può rifiutarsi di collaborare o di deporre se è soggetta a un
+
+segreto professionale tutelato dalla legge o se ha la facoltà di non deporre.
+
+41
+42
+43
+44
+
+40
+
+Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+
+631.0
+
+L sulle dogane
+
+3 Se la persona interessata rifiuta di collaborare o di deporre, l’Amministrazione
+
+delle dogane emana una decisione sull’obbligo di collaborare e di produrre informazioni, dati e documenti.
+Art. 115e45
+
+Provvedimenti coercitivi
+
+1 Provvedimenti coercitivi possono essere ordinati se il diritto svizzero o il diritto
+
+internazionale ne prevede l’esecuzione.
+2 Gli articoli 45–60 DPA46 sono applicabili.
+
+Art. 115f47
+
+Diritto di partecipazione
+
+Se è stata obbligata a collaborare conformemente all’articolo 115d o se sono stati
+ordinati provvedimenti coercitivi conformemente all’articolo 115e, la persona interessata dalla domanda può partecipare alla procedura e consultare gli atti.
+Art. 115g48
+
+Procedura semplificata
+
+1 Se acconsente a trasmettere all’autorità richiedente informazioni, documentazione,
+
+oggetti o valori patrimoniali, la persona interessata dalla domanda ne informa per
+scritto l’autorità competente. Il consenso è irrevocabile.
+2 L’autorità competente chiude la procedura trasmettendo all’autorità richiedente le
+
+informazioni, la documentazione, gli oggetti o i valori patrimoniali, con l’indicazione del consenso della persona interessata.
+3 Se il consenso riguarda soltanto una parte delle informazioni, della documenta-
+
+zione, degli oggetti o dei valori patrimoniali, alla parte rimanente si applica la procedura ordinaria.
+Art. 115h49
+
+Procedura ordinaria
+
+1 L’autorità competente notifica alla persona interessata dalla domanda una deci-
+
+sione finale in cui motiva l’assistenza amministrativa e determina l’entità delle
+informazioni, della documentazione, degli oggetti o dei valori patrimoniali da trasmettere.
+2 Le informazioni, la documentazione, gli oggetti o i valori patrimoniali presumibil-
+
+mente irrilevanti non possono essere trasmessi. L’autorità competente li rimuove o li
+rende irriconoscibili.
+
+45
+46
+47
+48
+49
+
+Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+RS 313.0
+Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+
+41
+
+631.0
+
+Ordinamento generale
+
+Art. 115i50
+
+Rimedi giuridici
+
+1 Le decisioni incidentali, comprese le decisioni relative ai provvedimenti coercitivi,
+
+sono immediatamente esecutive. Esse non possono essere impugnate separatamente.
+2 Le decisioni incidentali che, a causa del sequestro o del blocco di valori patrimo-
+
+niali e di oggetti di valore, provocano un pregiudizio immediato o non più riparabile
+possono essere impugnate separatamente.
+3 Contro le decisioni incidentali di cui al capoverso 2 e la decisione finale può essere
+interposto ricorso al Tribunale amministrativo federale; quest’ultimo decide in via
+definitiva. La legittimazione a ricorrere è retta dall’articolo 48 della legge federale
+del 20 dicembre 196851 sulla procedura amministrativa.
+
 Titolo settimo: Protezione giuridica
-Art. 11637
+Art. 11652
 1 Contro le decisioni degli uffici doganali è ammissibile il ricorso presso le direzioni
 
 di circondario.
@@ -2885,6 +3030,13 @@ Art. 117
 Infrazioni doganali
 
 Sono infrazioni doganali:
+
+50
+51
+52
+
+42
+
 a.
 
 la frode doganale;
@@ -2900,6 +3052,15 @@ l’infrazione dei divieti;
 d.
 
 la ricettazione doganale;
+
+Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+RS 172.021
+Nuovo testo giusta l’art. 50 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+
+631.0
+
+L sulle dogane
 
 e.
 
@@ -2921,24 +3082,11 @@ b.
 
 procaccia altrimenti a sé o a un terzo un profitto doganale indebito.
 
-2 È fatto salvo l’articolo 14 DPA38.
+2 È fatto salvo l’articolo 14 DPA53.
 3 In caso di circostanze aggravanti, l’importo massimo della multa comminata è
 
 aumentato della metà. Può inoltre essere pronunciata una pena detentiva fino a un
 anno.
-37
-38
-
-40
-
-Nuovo testo giusta l’art. 50 della L del 17 giu. 2005 sul Tribunale amministrativo federale
-(RU 2006 2197; FF 2001 3764).
-RS 313.0
-
-631.0
-
-L sulle dogane
-
 4 Se non può essere determinato esattamente, l’importo del tributo doganale frodato
 
 è stimato nell’ambito del procedimento amministrativo.
@@ -2980,6 +3128,16 @@ ottiene indebitamente un permesso per sé o per un terzo.
 
 aumentato della metà. Può inoltre essere pronunciata una pena detentiva fino a un
 anno.
+53
+
+RS 313.0
+
+43
+
+631.0
+
+Ordinamento generale
+
 4 Il valore della merce corrisponde al prezzo commerciale applicato sul mercato
 
 interno al momento in cui è scoperta l’infrazione. Se tale prezzo non è noto, il valore
@@ -2997,13 +3155,6 @@ spacciare o mette in commercio merci soggette a dazio o vietate, di cui egli sa 
 deve supporre che sono state sottratte all’obbligo doganale oppure introdotte nel
 territorio doganale o importate in violazione di un divieto o di una limitazione, è
 punito con la pena comminata per l’antefatto.
-
-41
-
-631.0
-
-Ordinamento generale
-
 Art. 122
 
 Distrazione del pegno doganale
@@ -3047,38 +3198,33 @@ Art. 125
 Infrazioni commesse nell’azienda
 
 Se la multa applicabile non supera i 100 000 franchi e l’individuazione delle persone
-punibili in virtù dell’articolo 6 DPA39 implica provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento contro
+punibili in virtù dell’articolo 6 DPA54 implica provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento contro
 dette persone e, in loro vece, condannare l’azienda (art. 7 DPA) al pagamento della
 multa.
+
+54
+
+44
+
+RS 313.0
+
+631.0
+
+L sulle dogane
+
 Art. 126
 
-Concorso di infrazioni40
+Concorso di infrazioni55
 
 1 Se una fattispecie costituisce in pari tempo una frode o una messa in pericolo del
 
-dazio e una ricettazione doganale41, si applica la pena prevista per l’infrazione più
+dazio e una ricettazione doganale56, si applica la pena prevista per l’infrazione più
 grave; tale pena può essere adeguatamente aumentata.
 2 Se
 
 una fattispecie costituisce in pari tempo un’infrazione doganale e un’altra
 infrazione il cui perseguimento incombe all’Amministrazione delle dogane, si applica la pena prevista per l’infrazione più grave; tale pena può essere adeguatamente
 aumentata.
-
-39
-40
-41
-
-42
-
-RS 313.0
-Nuovo testo giusta l’art. 44 della L del 6 ott. 2006 sull’imposizione della birra, in vigore
-dal 1° lug. 2007 (RU 2007 2895; FF 2005 5045).
-Corretto: Infrazione dei divieti.
-
-631.0
-
-L sulle dogane
-
 Art. 127
 
 Inosservanza di prescrizioni d’ordine
@@ -3103,13 +3249,13 @@ dogane o di un ordine impartito mediante segnali o tavole è punita con la multa
 a 2000 franchi. L’ordine impartito non deve necessariamente comminare la pena
 prevista nel presente articolo.
 
-3 È fatto salvo il rinvio a giudizio giusta gli articoli 285 o 286 del Codice penale42.
+3 È fatto salvo il rinvio a giudizio giusta gli articoli 285 o 286 del Codice penale57.
 
 Art. 128
 
 Azione penale
 
-1 Le infrazioni sono perseguite e giudicate secondo la presente legge e il DPA43.
+1 Le infrazioni sono perseguite e giudicate secondo la presente legge e il DPA58.
 2 L’Amministrazione delle dogane è l’autorità competente per il perseguimento e il
 
 giudizio.
@@ -3117,8 +3263,27 @@ Art. 129
 
 Prescrizione dell’azione penale
 
-La prescrizione dell’azione penale a tenore dell’articolo 11 capoverso 2 DPA44 si
+La prescrizione dell’azione penale a tenore dell’articolo 11 capoverso 2 DPA59 si
 applica a tutte le infrazioni doganali.
+
+55
+56
+57
+58
+59
+
+Nuovo testo giusta l’art. 44 della L del 6 ott. 2006 sull’imposizione della birra, in vigore
+dal 1° lug. 2007 (RU 2007 2895; FF 2005 5045).
+Corretto: Infrazione dei divieti.
+RS 311.0
+RS 313.0
+RS 313.0
+
+45
+
+631.0
+
+Ordinamento generale
 
 Titolo nono: Disposizioni finali
 Art. 130
@@ -3130,28 +3295,10 @@ Art. 131
 
 Abrogazione e modifica del diritto vigente
 
-1 La legge del 1° ottobre 192545 sulle dogane è abrogata.
+1 La legge del 1° ottobre 192560 sulle dogane è abrogata.
 2 La modifica del diritto vigente è disciplinata in allegato.
 
-42
-43
-44
-45
-
-RS 311.0
-RS 313.0
-RS 313.0
-[CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7,
-1980 1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2,
-1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41,
-2004 4763 all. n. II 1, 2006 2197 all. n. 50]
-
-43
-
-631.0
 Art. 132
-
-Ordinamento generale
 
 Disposizioni transitorie
 
@@ -3164,7 +3311,7 @@ assegnato dallo stesso.
 presente legge rimangono validi per un periodo massimo di due anni.
 3 A contare dall’entrata in vigore della presente legge i depositi doganali a tenore
 
-degli articoli 42 e 46a della legge federale del 1° ottobre 192546 sulle dogane possono essere ancora gestiti secondo il diritto previgente per un periodo massimo di due
+degli articoli 42 e 46a della legge federale del 1° ottobre 192561 sulle dogane possono essere ancora gestiti secondo il diritto previgente per un periodo massimo di due
 anni.
 4 Le fideiussioni doganali esistenti al momento dell’entrata in vigore della presente
 legge rimangono valide; si applica il nuovo diritto.
@@ -3185,6 +3332,23 @@ i prodotti agricoli, compresi quelli di base, esportati temporaneamente,
 l’Amministrazione delle dogane accorda sino alla fine del 2011 riduzioni di dazio o
 relative esenzioni, sempre che non ne risultino pregiudicati interessi essenziali
 dell’economia indigena.
+
+60
+
+61
+
+46
+
+[CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7,
+1980 1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2,
+1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41,
+2004 4763 all. n. II 1, 2006 2197 all. n. 50]
+[CS 6 475; RU 1973 644, 1995 1816, 1996 3371 all. 2 n. 2]
+
+631.0
+
+L sulle dogane
+
 Art. 133
 
 Referendum ed entrata in vigore
@@ -3192,33 +3356,26 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° maggio 200747
+Data dell’entrata in vigore: 1° maggio 200762
 
-46
-47
+62
 
-44
-
-[CS 6 475; RU 1973 644, 1995 1816, 1996 3371 all. 2 n. 2]
 DCF del 4 apr. 2007
 
-L sulle dogane
+47
 
 631.0
+
+Ordinamento generale
+
 Allegato
 (art. 131 cpv. 2)
 
 Modifica del diritto vigente
-...48
+...63
+
+63
 
 48
 
 Le mod. possono essere consultate alla RU 2007 1411.
-
-45
-
-631.0
-
-46
-
-Ordinamento generale
