@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897"
 title: "Ordonnance du DETEC du 18 septembre 1995 sur la navigabilité des aéronefs (ONAE)"
 short: "ONAE"
 lang: "fr"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20110401-fr-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20130201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la navigabilité des aéronefs
 748.215.1
 
 (ONAE)1
-du 18 septembre 1995 (Etat le 1er avril 2011)
+du 18 septembre 1995 (Etat le 1er février 2013)
 
 Le Département fédéral, de l’environnement, des transports, de l’énergie
 et de la communication2,
@@ -49,7 +49,8 @@ confirmation ou autorisation officielle est nécessaire ou demandée.
 
 RO 1995 4897
 1
-Nouvelle teneur selon le ch. I de l’O du DETEC du 20 sept. 2004 (RO 2004 4271).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 20 sept. 2004, en vigueur depuis le
+1er oct. 2004 (RO 2004 4271).
 2
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 3
@@ -57,10 +58,10 @@ RS 748.0
 4
 RS 748.01
 5
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
 6
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
 
 1
@@ -69,25 +70,24 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur 
 
 Aviation
 
-2 Elle s’applique à moins que la version contraignante pour la Suisse de l’un des
+2 Elle s’applique à moins que la version contraignante pour la Suisse7 de l’un des
+règlements suivants ne soit applicable conformément au ch. 3 de l’annexe de
+l’accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne8 sur le transport aérien9:
 
-règlements CE suivants ne soit applicable conformément au ch. 3 de l’annexe de
-l’accord entre la Confédération suisse et la Communauté européenne sur le transport
-aérien conclu le 21 juin 19997:
 a.
 
-règlement (CE) no 1592/2002;
+règlement (CE) no 2042/200310;
 
 b.
 
-règlement (CE) no 2042/2003;
+règlement (CE) no 216/200811;
 
 c.
 
-règlement (CE) no 1702/2003
+règlement (UE) no 748/201212.13
 
 3 Elle s’applique en particulier aux aéronefs visés à l’annexe II du règlement (CE)
-no 1592/2002 auxquels les règlements dont il est question à l’al. 2 ne s’appliquent
+no 216/200814 auxquels les règlements dont il est question à l’al. 2 ne s’appliquent
 pas.
 
 Art. 2
@@ -101,7 +101,7 @@ Chapitre 2
 
 Conception et construction
 
-Art. 38
+Art. 315
 
 Catégories de navigabilité
 
@@ -109,10 +109,50 @@ Catégories de navigabilité
 
 a.
 
+7
+
+8
+9
+10
+
+11
+
+12
+
+13
+14
+15
+
+2
+
 dans la catégorie standard lorsqu’ils sont certifiés conformément à la procédure prévue à l’art. 9, al. 1bis et satisfont aux exigences de navigabilité visées
 à l’art. 10, al. 1;
+La version contraignante pour la Suisse est mentionnée dans l’annexe de cet accord et
+peut être consultée ou obtenue auprès de l’OFAC. Adresse: Office fédéral de l’aviation
+civile, 3003 Berne (www.ofac.admin.ch).
+Aujourd’hui: Union européenne.
+RS 0.748.127.192.68
+R (CE) no 2042/2003 de la Commission du 20 nov. 2003 relatif au maintien de la navigabilité des aéronefs et des produits, pièces et équipements aéronautiques, et relatif à
+l’agrément des organismes et des personnels participant à ces tâches.
+R (CE) no 216/2008 du Parlement européen et du Conseil du 20 fév. 2008 concernant des
+règles communes dans le domaine de l’aviation civile et instituant une Agence européenne de la sécurité aérienne, et abrogeant la directive 91/670/CEE du Conseil, le R (CE) no
+1592/2002 et la directive 2004/36/CE.
+R (UE) no 748/2012 de la Commission du 3 août 2012 établissant des règles d’application
+pour la certification de navigabilité et environnementale des aéronefs et produits, pièces et
+équipements associés, ainsi que pour la certification des organismes de conception et de
+production (refonte).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis le
+1er fév. 2013 (RO 2013 309).
+Nouvelle expression selon le ch. I de l’O du DETEC du 16 jan. 2013, en vigueur depuis le
+1er fév. 2013 (RO 2013 309). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
+1er août 2008 (RO 2008 3629).
+
+Navigabilité des aéronefs
 
 b.
+
+748.215.1
 
 dans la catégorie spéciale lorsqu’ils ne satisfont pas aux exigences de la
 catégorie standard ou qu’ils n’y satisfont pas entièrement.
@@ -121,38 +161,28 @@ catégorie standard ou qu’ils n’y satisfont pas entièrement.
 
 fédéral de l’aviation civile (OFAC) établit des sous-catégories qu’il
 définit dans les communications techniques (art. 50).
+Art. 416
 
-7
+Exigences
 
-8
+1 L’OFAC fixe dans les cas d’espèce:
 
-2
+a.
 
-RS 0.748.127.192.68. La version contraignante pour la Suisse est mentionnée dans
-l’annexe de cet accord et peut être consultée ou obtenue auprès de l’OFAC. Adresse:
-Office fédéral de l’aviation civile, 3003 Berne (www.bazl.admin.ch).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
-1er août 2008 (RO 2008 3629).
+les exigences applicables à la conception des aéronefs et à celle de leurs
+moteurs, hélices, pièces et équipements;
 
-Navigabilité des aéronefs
+b.
 
-Art. 49
+les conditions de reconnaissance des agréments d’organismes de conception
+selon l’annexe I, Partie 21, section A, sous-partie J, du règlement (UE)
+no 748/201217; l’OFAC édicte à cet égard des directives sous forme de
+communications techniques (art. 50).
 
-748.215.1
+2 La construction d’aéronefs et de leurs moteurs, hélices, pièces et équipements est
 
-Dispositions pertinentes et réglementations particulières
-
-1 La conception d’aéronefs de la catégorie standard et de leurs moteurs, hélices,
-
-pièces et équipements est régie par le règlement (CE) no 1702/200310, en dérogation
-à l’art. 4, par. 2, du règlement (CE) no 1592/200211.
-2 L’OFAC fixe dans les cas d’espèce les exigences applicables à la conception
-
-d’aéronefs de la catégorie spéciale ainsi qu’à leurs moteurs, hélices, pièces et équipements et les publie dans les communications techniques (art. 50).
-3 La construction d’aéronefs et de leurs moteurs, hélices, pièces et équipements est
-
-régie par l’ordonnance du DETEC du 5 février 1988 sur les entreprises de construction d’aéronefs (OECA)12.
-Art. 513
+régie par l’ordonnance du DETEC du 5 février 1988 sur les entreprises de construction d’aéronefs (OECA)18.
+Art. 519
 
 Dérogations
 
@@ -164,28 +194,24 @@ Art. 6
 Entreprises sises à l’étranger
 
 Des travaux de conception et de construction peuvent être confiés, avec l’accord de
-l’OFAC14, à des entreprises sises à l’étranger. L’OFAC peut assortir son accord de
+l’OFAC20, à des entreprises sises à l’étranger. L’OFAC peut assortir son accord de
 certaines obligations ou conditions.
 
-9
-10
-11
-12
-13
-14
+16
+17
+18
+19
+20
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
-1er août 2008 (RO 2008 3629).
-Conformément au ch. 3 de l’annexe de l’accord sur le transport aérien
-(RS 0.748.127.192.68).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis le
+1er fév. 2013 (RO 2013 309).
 Conformément au ch. 3 de l’annexe de l’accord sur le transport aérien
 (RS 0.748.127.192.68).
 RS 748.127.5
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle expression selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis
-le 1er août 2008 (RO 2008 3629). Il a été tenu compte de cette modification dans tout le
-présent texte.
+Nouvelle expression selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis
+le 1er août 2008 (RO 2008 3629). Il a été tenu compte de cette mod. dans tout le texte.
 
 3
 
@@ -197,9 +223,9 @@ Section 1
 Aviation
 
 Certification des aéronefs
-Principe15
+Principe21
 
-Art. 716
+Art. 722
 L’OFAC établit sur la base d’un examen officiel:
 a.
 
@@ -212,17 +238,17 @@ un aéronef à la circulation.
 
 Section 2
 
-Certification du type17
+Certification du type23
 
-Art. 818
+Art. 824
 Art. 9
 
 Procédures de certification
 
-1 L’OFAC est dans tous les cas l’autorité compétente en matière de certification.19
+1 L’OFAC est dans tous les cas l’autorité compétente en matière de certification.25
 1bis La procédure de certification d’aéronefs de la catégorie standard et de leurs
-moteurs et hélices est régie par le règlement (CE) no 1702/200320, en dérogation à
-l’art. 4, par. 2, du règlement (CE) no 1592/200221.22
+moteurs et hélices est régie par le règlement (CE) no 1702/200326, en dérogation à
+l’art. 4, par. 2, du règlement (CE) no 216/200827.28
 2 L’OFAC fixe dans les cas d’espèce la procédure de certification des aéronefs de la
 
 catégorie spéciale ainsi que de leurs moteurs et hélices (communications techniques,
@@ -231,32 +257,32 @@ art. 50).
 
 nécessaires à la procédure de certification.
 
-15
-16
-17
-18
-19
-20
 21
 22
+23
+24
+25
+26
+27
+28
 
 4
 
-Introduit par le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Introduit par le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Introduit par le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Introduit par le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Abrogé par le ch. I de l’O du DETEC du 14 juillet 2008, avec effet au 1er août 2008
+Abrogé par le ch. I de l’O du DETEC du 14 juil. 2008, avec effet au 1er août 2008
 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
 Conformément au ch. 3 de l’annexe de l’accord sur le transport aérien
 (RS 0.748.127.192.68).
 Conformément au ch. 3 de l’annexe de l’accord sur le transport aérien
 (RS 0.748.127.192.68).
-Introduit par le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Introduit par le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
 
 Navigabilité des aéronefs
@@ -277,47 +303,47 @@ Exigences de navigabilité
 1 Les aéronefs de la catégorie standard ainsi que leurs moteurs et hélices doivent en
 
 principe satisfaire aux exigences de navigabilité applicables du règlement (CE)
-n° 1702/200323. Sont notamment considérées comme telles les exigences de navigabilité de l’AESA24: CS25-22, CS-VLA, CS-23, CS-25, CS-27, CS-29, CS-E et
-CS-P. 26
+n° 1702/200329. Sont notamment considérées comme telles les exigences de navigabilité de l’AESA30: CS31-22, CS-VLA, CS-23, CS-25, CS-27, CS-29, CS-E et
+CS-P.32
 2 L’OFAC fixe les exigences de navigabilité applicables aux aéronefs de la catégorie
 
-spéciale et à leurs moteurs et hélices dans les communications techniques (art. 50).27
+spéciale et à leurs moteurs et hélices dans les communications techniques (art. 50).33
 3 Il peut reconnaître des exigences de navigabilité étrangères; il peut les compléter
 
-par des exigences supplémentaires. Les exigences de navigabilité étrangères reconnues sont notamment FAR28 23, FAR 25, FAR 27 et FAR 29.29
+par des exigences supplémentaires. Les exigences de navigabilité étrangères reconnues sont notamment FAR34 23, FAR 25, FAR 27 et FAR 29.35
 4 Le requérant doit prouver au moyen de rapports et d’essais que les exigences de
 
 navigabilité sont satisfaites. L’OFAC peut en plus exiger des contrôles, des calculs
 ou des essais au sol et en vol ou, après avoir entendu le requérant, les exécuter luimême ou les faire exécuter par des tiers.
-Art. 10a30
+Art. 10a36
 
 Dérogations
 
 L’OFAC peut déroger aux procédures de certification et aux exigences de navigabilité applicables aux aéronefs de la catégorie standard lorsqu’une autorité étrangère demande que la certification d’un aéronef placé sous sa surveillance soit soumise à d’autres procédures ou à d’autres exigences de navigabilité.
 
-23
-24
-25
-26
-27
-28
 29
 30
+31
+32
+33
+34
+35
+36
 
 Conformément au ch. 3 de l’annexe de l’accord sur le transport aérien
 (RS 0.748.127.192.68).
 AESA = Agence européenne de la sécurité aérienne (www.easa.europa.eu).
 CS = Certification Specification: exigences de navigabilité émanant de l’AESA
 (Agence européenne de la sécurité aérienne).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
 FAR = Federal Aviation Regulations: exigences de la FAA (Federal Aviation
 Administration, autorité aéronautique des Etats-Unis d’Amérique; www.faa.gov).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Introduit par le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Introduit par le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
 
 5
@@ -328,9 +354,9 @@ Aviation
 
 Section 3
 
-Admission à la circulation31
+Admission à la circulation37
 
-Art. 10b32
+Art. 10b38
 
 Certificat de navigabilité et autorisation de vol
 
@@ -342,7 +368,7 @@ de vol.
 2 Les aéronefs de la catégorie spéciale sont admis à la circulation dès lors qu’une
 autorisation de vol est délivrée.
 
-Art. 1133
+Art. 1139
 
 Champ d’utilisation et conditions d’exploitation
 
@@ -365,7 +391,7 @@ l’exportation
 
 certificat de navigabilité ou d’une autorisation de vol suisses, reconnaître un certificat de navigabilité pour l’exportation établi par l’Etat exportateur ou des documents
 équivalents. Le certificat mentionnera toute dérogation par rapport au type d’aéronef
-concerné. 34
+concerné.40
 2 La durée de validité d’un certificat étranger de navigabilité pour l’exportation est
 
 régie par les accords internationaux. En l’absence de tels accords, elle est fixée par
@@ -374,27 +400,27 @@ l’OFAC.
 
 l’exécution de travaux d’entretien spéciaux.
 
-31
-32
-33
-34
+37
+38
+39
+40
 
 6
 
-Introduit par le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Introduit par le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Introduit par le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Introduit par le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
 
 Navigabilité des aéronefs
 
 748.215.1
 
-Art. 1335
+Art. 1341
 Art. 14
 
 Equipement minimal de l’aéronef
@@ -404,19 +430,19 @@ d’exploitation prévu, dans la mesure où il ne ressort pas des exigences de n
 
 Chapitre 4
 
-Certification de pièces d’aéronef et d’équipements36
+Certification de pièces d’aéronef et d’équipements42
 
 Art. 15
 
-Procédure de certification37
+Procédure de certification43
 
 1 La procédure de certification de pièces d’aéronef et d’équipements est en principe
 
-identique aux procédures de certification des aéronefs (chap. 3, section 2). 38
+identique aux procédures de certification des aéronefs (chap. 3, section 2).44
 1bis Les pièces d’aéronef et équipements doivent être conformes aux normes techni-
 
 ques reconnues dans l’industrie aéronautique. Sont notamment reconnues les normes
-DIN, TSO, JTSO, ETSO, MIL Spec, AN, MS et NAS. 39
+DIN, TSO, JTSO, ETSO, MIL Spec, AN, MS et NAS.45
 2 Les éléments d’aéronef qui font partie intégrante d’un aéronef sont en principe
 
 certifiés avec le type d’aéronef concerné. Si de tels éléments sont utilisés pour un
@@ -430,29 +456,29 @@ Exigences de navigabilité
 
 1 L’art. 10 ainsi que les normes visées à l’art. 15, al. 1bis, s’appliquent par analogie
 
-aux exigences de navigabilité pour les pièces d’aéronef et équipements. 40
+aux exigences de navigabilité pour les pièces d’aéronef et équipements.46
 2 Les dispositions particulières sur l’homologation des installations radioélectriques
 
 émettrices et réceptrices sont réservées.
 
-35
-36
-37
-38
-39
-40
+41
+42
+43
+44
+45
+46
 
-Abrogé par le ch. I de l’O du DETEC du 14 juillet 2008, avec effet au 1er août 2008
+Abrogé par le ch. I de l’O du DETEC du 14 juil. 2008, avec effet au 1er août 2008
 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Introduit par le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Introduit par le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
 
 7
@@ -462,12 +488,12 @@ Art. 17
 
 Aviation
 
-Certification du type d’une pièce d’aéronef ou d’un équipement41
+Certification du type d’une pièce d’aéronef ou d’un équipement47
 
 1 L’OFAC peut confirmer dans un certificat de type et dans la fiche de navigabilité
 
 s’y rapportant qu’une pièce d’aéronef ou un équipement satisfait aux exigences de
-navigabilité. 42
+navigabilité.48
 2 Les art. 9 et 10 régissent par analogie la procédure relative à l’octroi ou à la reconnaissance d’un certificat de type.
 3 Les éléments pour lesquels un certificat de type a été établi doivent être conformes
 
@@ -475,7 +501,7 @@ aux documents de type y afférents. Toute dérogation doit être approuvée par
 l’OFAC.
 Art. 18
 
-Emploi de pièces d’aéronef et d’équipements43
+Emploi de pièces d’aéronef et d’équipements49
 
 1 Les éléments d’aéronef qui sont soumis à un examen de type selon l’art. 15, al. 2
 
@@ -487,39 +513,39 @@ mesure nécessaire; ou
 
 b.
 
-si un certificat de remise en service44 a été établi à leur sujet.
+si un certificat de remise en service50 a été établi à leur sujet.
 
 2 Les autres pièces d’aéronef et équipements peuvent être utilisés s’ils sont confor-
 
-mes aux exigences de navigabilité applicables et: 45
+mes aux exigences de navigabilité applicables et:51
 
-41
-42
-43
-44
+47
+48
+49
+50
 
-45
+51
 
 8
 
 a.
 
-s’ils sont neufs et ont été entreposés de façon appropriée, ou
+s’ils sont neufs et ont été entreposés de façon appropriée; ou
 
 b.
 
 s’ils ont été entretenus et entreposés de façon appropriée.
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle expression selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis
+Nouvelle expression selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis
 le 1er août 2008 (RO 2008 3629). Il a été tenu compte de cette modification dans tout le
 présent texte.
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
 
 Navigabilité des aéronefs
@@ -537,7 +563,7 @@ Dossier technique
 1 L’exploitant ou la personne à qui il a confié la maintenance doit tenir à jour un
 
 dossier technique pour chaque aéronef ainsi que pour les moteurs et les hélices. En
-règle générale, ce dossier comprend les documents et indications suivants: 46
+règle générale, ce dossier comprend les documents et indications suivants:
 a.
 
 les documents techniques du constructeur exigés par l’OFAC;
@@ -557,17 +583,14 @@ d.
 
 la confirmation selon laquelle les consignes de navigabilité ont été appliquées (art. 26);
 
-e.
-
-les certificats de remise en service;
-
-f.47 les contrôles des pièces d’aéronef et équipements dont la durée de vie est
+e.52 les certificats de remise en service et les rapports de travail y afférents;
+f.53 les contrôles des pièces d’aéronef et équipements dont la durée de vie est
 limitée;
-g.48 le certificat d’examen de navigabilité ou le rapport d’examen.
+g.54 le certificat d’examen de navigabilité ou le rapport d’examen.
 2 L’OFAC
 
 peut exiger qu’un dossier technique soit tenu pour d’autres pièces
-d’aéronef et équipements. 49
+d’aéronef et équipements.55
 
 3 Les inscriptions dans le dossier technique ainsi que les avis de réparation des
 
@@ -582,23 +605,23 @@ Carnet de route et documents analogues
 de route édité par l’OFAC ou un document équivalent reconnu par l’OFAC.
 2 L’équipage procède aux inscriptions au plus tard à l’issue du dernier vol de la jour-
 
-née et les confirme par sa signature. ... 50
+née et les confirme par sa signature. ...56
 
-46
-47
-48
-49
-50
+52
+53
+54
+55
+56
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis
+le 1er fév. 2013 (RO 2013 309).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Introduite par le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Introduite par le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
-1er août 2008 (RO 2008 3629).
-Phrase abrogée par le ch. I de l’O du DETEC du 14 juillet 2008, avec effet au
+Phrase abrogée par le ch. I de l’O du DETEC du 14 juil. 2008, avec effet au
 1er août 2008 (RO 2008 3629).
 
 9
@@ -629,16 +652,16 @@ a.
 
 le certificat d’immatriculation;
 
-b. 51 le certificat de navigabilité ou l’autorisation de vol avec l’annexe du manuel
+b.57 le certificat de navigabilité ou l’autorisation de vol avec l’annexe du manuel
 de vol intitulée «champ d’utilisation»; en outre, pour les avions remorqueurs,
 le certificat d’aptitude au remorquage;
-bbis.52 le certificat d’examen de navigabilité (Airworthiness Review Certificate)
+bbis.58 le certificat d’examen de navigabilité (Airworthiness Review Certificate)
 valable ou l’attestation valable du contrôle de la navigabilité;
 c.
 
 le certificat de bruit, s’il est prescrit;
 
-d.53 l’attestation d’assurance responsabilité civile envers les tiers au sol et, si elle
+d.59 l’attestation d’assurance responsabilité civile envers les tiers au sol et, si elle
 est prescrite, l’attestation d’assurance responsabilité civile envers les passagers;
 e.
 
@@ -649,32 +672,30 @@ f.
 
 le manuel de vol;
 
-g.54 le carnet de route ou un document équivalent, y compris les certificats de
+g.60 le carnet de route ou un document équivalent, y compris les certificats de
 remise en service;
-h.55 la liste de contrôle (check list) publiée par le producteur ou établie par
+h.61 la liste de contrôle (check list) publiée par le producteur ou établie par
 l’exploitant.
-2 ... 56
+2 ...62
 
-51
-52
-53
-54
-55
-56
+57
+58
+59
+60
+61
 
 10
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Introduite par le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Introduite par le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 8 août 2005 (RO 2005 4197).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 8 août 2005, en vigueur depuis le
+5 sept. 2005 (RO 2005 4197).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Abrogé par le ch. I de l’O du DETEC du 14 juillet 2008, avec effet au 1er août 2008
-(RO 2008 3629).
 
 Navigabilité des aéronefs
 
@@ -683,28 +704,37 @@ Navigabilité des aéronefs
 3 Dans des cas spéciaux, notamment lorsque les aéronefs sont en cours de certifica-
 
 tion, l’OFAC prescrit au cas par cas les papiers de bord et les documents qui doivent
-se trouver à bord des aéronefs. 57
+se trouver à bord des aéronefs.63
 
 Chapitre 6
 Section 1
 
-Maintien de la navigabilité58
+Maintien de la navigabilité64
 Responsabilité de l’exploitant
 
-Art. 2359
+Art. 2365
 1 L’exploitant d’un aéronef répond du maintien de la navigabilité de l’aéronef.
 2 Il veille à ce que l’aéronef soit entretenu conformément aux exigences de maintenance déterminantes et soit soumis aux examens périodiques de la navigabilité
 prescrits.
 
 Section 2
 
-Maintenance en général60
+Maintenance en général66
 
 Art. 24
 
-Maintenance requise pour la mise en circulation61
+Maintenance et attestation d’examen requises pour la mise
+en circulation67
 
 1 Sous réserve de l’art. 41, un aéronef ne sera mis en circulation que si:
+
+62
+63
+64
+65
+66
+67
+68
 
 a.
 
@@ -712,7 +742,7 @@ les travaux d’entretien ont été exécutés de façon réglementaire;
 
 b.
 
-la maintenance62 annuelle minimale fixée par l’OFAC a été exécutée;
+la maintenance68 annuelle minimale fixée par l’OFAC a été exécutée;
 
 c.
 
@@ -726,31 +756,22 @@ les défauts constatés par l’OFAC ont été corrigés dans le délai imparti;
 
 e.
 
-un certificat de remise en service valable et conforme à l’art. 37 a été établi.
+un certificat de remise en service valable et conforme à l’art. 37 a été établi;
 
-2 Si les conditions de mise en circulation ne sont plus remplies, l’exploitant doit
-
-veiller à ce que les équipages en soient informés.
-57
-58
-59
-60
-61
-62
-
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Abrogé par le ch. I de l’O du DETEC du 14 juil. 2008, avec effet au 1er août 2008
+(RO 2008 3629).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
-1er août 2008 (RO 2008 3629).
-Nouvelle expression selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis
-le 1er août 2008 (RO 2008 3629). Il a été tenu compte de cette modification dans tout le
-présent texte.
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis
+le 1er fév. 2013 (RO 2013 309).
+Nouvelle expression selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis
+le 1er août 2008 (RO 2008 3629). Il a été tenu compte de cette mod. dans tout le texte.
 
 11
 
@@ -758,17 +779,23 @@ présent texte.
 
 Aviation
 
+f.69 une attestation valable du contrôle de navigabilité a été établie par l’OFAC.
+2 Si les conditions de mise en circulation ne sont plus remplies, l’exploitant doit
+veiller à ce que les équipages en soient informés.
 3 Un moteur, une hélice, une pièce d’aéronef ou un équipement ne peut être utilisé
 
-que si: 63
+que si:70
 a.
 
 les travaux d’entretien ont été exécutés de façon réglementaire;
 
-b.64 à la suite de défaillances techniques, de défauts ou de sollicitations ayant mis
+b.71
+
+à la suite de défaillances techniques, de défauts ou de sollicitations ayant mis
 en question sa navigabilité, un examen du moteur, de l’hélice, de la pièce
 d’aéronef ou de l’équipement a été effectué par une personne habilitée et a
 révélé que la navigabilité de l’aéronef n’était pas compromise;
+
 c.
 
 les défauts constatés par l’OFAC ont été corrigés dans le délai imparti;
@@ -786,12 +813,12 @@ Principes de maintenance
 
 aéronefs, moteurs, hélices, pièces d’aéronefs et équipements doivent être
 entretenus conformément aux données d’entretien tenues à jour, qui sont nécessaires
-au maintien de la navigabilité ou de l’aptitude à l’emploi. 65
+au maintien de la navigabilité ou de l’aptitude à l’emploi.72
 
 2 Sont
 
 en particulier considérés comme des données d’entretien nécessaires au
-maintien de la navigabilité ou de l’aptitude à l’emploi: 66
+maintien de la navigabilité ou de l’aptitude à l’emploi:73
 a.
 
 les plans de maintenance (Maintenance Review Board Reports/Documents)
@@ -804,44 +831,42 @@ les potentiels fixés ou recommandés par le détenteur du certificat de type;
 l’OFAC peut dans des cas d’espèce fixer des exceptions et des tolérances
 s’écartant des potentiels (communications techniques, art. 50);
 
-c.67 les programmes d’entretien, les instructions de travail et de réparation ainsi
+c.74 les programmes d’entretien, les instructions de travail et de réparation ainsi
 que les fiches de contrôle édictés par le détenteur du certificat de type;
 l’OFAC peut dans des cas d’espèce fixer des dérogations et des tolérances
 s’écartant des programmes d’entretien (communications techniques, art. 50);
-
-63
-64
-65
-66
-67
+69
+70
+71
+72
+73
+74
 
 12
 
-d.
-
-les consignes de navigabilité et les autres instructions de l’OFAC;
-
-e.
-
-les programmes d’entretien des entreprises de transport aérien approuvés par
-l’OFAC.
-
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Introduite par le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis
+le 1er fév. 2013 (RO 2013 309).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
 
 Navigabilité des aéronefs
 
+d.
+
 748.215.1
 
-3 Si les données d’entretien68 du détenteur du certificat de type se révèlent insuffisants, l’OFAC peut exiger qu’ils soient modifiés ou complétés.
+les consignes de navigabilité et les autres instructions de l’OFAC;
+
+e.75 les programmes d’entretien approuvés par l’OFAC.
+3 Si les données d’entretien76 du détenteur du certificat de type se révèlent insuffisants, l’OFAC peut exiger qu’ils soient modifiés ou complétés.
 4 Si aucunes données d’entretien ne sont disponibles pour les travaux de réparation
 
 ou d’autres travaux d’entretien, l’exploitant doit exiger du détenteur du certificat de
@@ -850,7 +875,7 @@ s’appliquent par analogie.
 5 L’exploitant met à la disposition de l’organisme de maintenance ou du personnel
 
 d’entretien et, le cas échéant, de l’entreprise de transport aérien les données
-d’entretien et les instructions et directives que l’OFAC lui a remises. 69
+d’entretien et les instructions et directives que l’OFAC lui a remises.77
 Art. 26
 
 Consignes de navigabilité
@@ -866,8 +891,8 @@ Nature des travaux d’entretien
 
 1 L’OFAC édicte des directives (communications techniques, art. 50) afin d’établir
 
-la différence entre: 70
-a.71 les travaux d’entretien complexes et les travaux d’entretien non complexes;
+la différence entre:78
+a.79 les travaux d’entretien complexes et les travaux d’entretien non complexes;
 b.
 
 les travaux d’entretien et les travaux de préparation.
@@ -875,7 +900,7 @@ les travaux d’entretien et les travaux de préparation.
 2 L’OFAC fixe dans les cas d’espèce la maintenance annuelle minimale (Annual
 
 Inspection) des aéronefs (communications techniques, art. 50).
-Art. 2872
+Art. 2880
 
 Montage de moteurs, d’hélices, de pièces d’aéronef et d’équipements
 
@@ -883,27 +908,24 @@ Montage de moteurs, d’hélices, de pièces d’aéronef et d’équipements
 
 d’aéronef et équipements qui sont certifiés pour le type d’aéronef en question et
 aptes à l’emploi (art. 15 et 18).
-2 Le changement d’un moteur ou d’une hélice est annoncé par écrit à l’OFAC dans
+75
+76
+77
+78
+79
+80
 
-les dix jours, la documentation nécessaire devant être jointe en annexe.
-
-68
-
-69
-70
-71
-72
-
-Nouvelle expression selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis
-le 1er août 2008 (RO 2008 3629). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Introduit par le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis
+le 1er fév. 2013 (RO 2013 309).
+Nouvelle expression selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis
+le 1er août 2008 (RO 2008 3629). Il a été tenu compte de cette mod. dans tout le texte.
+Introduit par le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
 
 13
@@ -911,6 +933,10 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur 
 748.215.1
 
 Aviation
+
+2 Le changement d’un moteur ou d’une hélice est annoncé par écrit à l’OFAC dans
+
+les dix jours, la documentation nécessaire devant être jointe en annexe.
 
 Section 3
 Obligation d’annoncer les défaillances techniques et les défauts
@@ -920,45 +946,28 @@ Art. 29
 défaillances techniques, les défauts ou les sollicitations anormales constatés lors de
 l’exploitation de l’aéronef et les annonce sans retard à l’exploitant ou à l’organe
 qu’il a désigné. S’il n’a rien à signaler, il l’indique également.
-2 ... 73
+2 ...81
 3 L’exploitant ou l’organe qu’il a désigné annonce sans retard à l’OFAC les défail-
 
 lances techniques, les défauts ou les sollicitations anormales. L’OFAC édicte des
 directives à ce sujet (communications techniques, art. 50).
 
-...
-Section 474
+Section 482
 Maintenance des aéronefs assurant des vols commerciaux
 Art. 30
 Les exigences applicables à l’exécution de travaux d’entretien sur des aéronefs
 assurant des vols commerciaux sont régies par les prescriptions applicables relatives
 à l’exploitation d’aéronefs dans le trafic aérien commercial.
-
-...
 Art. 31
 Abrogé
 
-73
-74
-
-14
-
-Abrogé par le ch. I de l’O du DETEC du 14 juillet 2008, avec effet au 1er août 2008
-(RO 2008 3629).
-Anciennement chap. 7, section 1. Nouvelle teneur selon le ch. I de l’O du DETEC du
-14 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3629).
-
-Navigabilité des aéronefs
-
-Section 575
+Section 583
 
 Maintenance d’autres aéronefs
 
 Art. 32
 
 Avions, hélicoptères et motoplaneurs
-
-748.215.1
 
 1 L’OFAC
 
@@ -967,23 +976,36 @@ aéronefs de la catégorie standard d’une masse maximale au décollage égale 
 supérieure à 5700 kg ainsi qu’à celle des hélicoptères multimoteurs de la catégorie
 standard.
 
+81
+82
+83
+
+14
+
+Abrogé par le ch. I de l’O du DETEC du 14 juil. 2008, avec effet au 1er août 2008
+(RO 2008 3629).
+Anciennement chap. 7, section 1. Nouvelle teneur selon le ch. I de l’O du DETEC du
+14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3629).
+Anciennement section 3. Nouvelle teneur selon le ch. I de l’O du DETEC du
+14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3629).
+
+Navigabilité des aéronefs
+
+748.215.1
+
 2 Seuls les organismes de maintenance agréés en vertu de l’ordonnance du 19 mars
 
-2004 sur les organismes de maintenance d’aéronefs (OOMA)76 peuvent exécuter et
-attester les travaux d’entretien complexes sur les autres aéronefs, les hélicoptères et
-les motoplaneurs, ainsi que tout travail d’entretien sur les aéronefs et les hélicoptères
-utilisés régulièrement à des fins d’instruction. L’OFAC peut autoriser des dérogations sur demande.
-3 Les autres travaux d’entretien non complexes sur les aéronefs, les hélicoptères et
+2004 sur les organismes de maintenance d’aéronefs (OOMA)84 peuvent exécuter et
+attester les travaux d’entretien complexes sur les autres aéronefs, les motoplaneurs
+d’une masse maximale au décollage supérieure à 1200 kg et les hélicoptères, ainsi
+que tout travail d’entretien sur les aéronefs et les hélicoptères utilisés régulièrement
+à des fins d’instruction. L’OFAC peut autoriser des dérogations sur demande.85
+3 Les
 
-les motoplaneurs peuvent être exécutées ou attestées par:
-
-75
-76
-77
-78
-79
-80
-
+travaux d’entretien complexes sur les aéronefs et les motoplaneurs d’une
+masse maximale au décollage inférieure ou égale à 1200 kg et les autres travaux
+d’entretien non complexes sur les aéronefs et les hélicoptères peuvent être exécutés
+ou attestés par:86
 a.
 
 un organisme de maintenance au sens de l’OOMA;
@@ -992,9 +1014,9 @@ b.
 
 le personnel préposé à l’entretien d’aéronefs:
 1. s’il est habilité à cet effet conformément à l’annexe III du règlement
-(CE) no 2042/200377 ou conformément à l’ordonnance du DETEC du
+(CE) no 2042/200387 ou conformément à l’ordonnance du DETEC du
 25 août 2000 sur le personnel préposé à l’entretien des aéronefs
-(OPEA)78, et
+(OPEA)88, et
 2. s’il dispose des données d’entretien, de l’outillage et des équipements
 nécessaires;
 
@@ -1002,14 +1024,49 @@ c.
 
 les entreprises de construction si elles sont habilitées conformément à leur
 agrément d’organisme de production établi en application du règlement (CE)
-no 1702/200379 ou de l’art. 17, al. 1, let. b, OECA80.
+no 1702/200389 ou de l’art. 17, al. 1, let. b, OECA90.
 
-Anciennement section 3. Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet
-2008, en vigueur depuis le 1er août 2008 (RO 2008 3629).
+Art. 33
+
+Planeurs, planeurs avec moteur rétractable, dirigeables et ballons
+
+1 Les travaux d’entretien complexes sur les planeurs, planeurs avec moteur rétracta-
+
+ble, dirigeables et ballons peuvent être exécutés ou attestés par:
+
+84
+85
+86
+87
+88
+89
+90
+91
+92
+93
+
+a.
+
+un organisme de maintenance au sens de l’OOMA91;
+
+b.
+
+les entreprises de construction si elles sont habilitées conformément à leur
+agrément d’organisme de production établi en application du règlement (CE)
+no 1702/200392 ou de l’art. 17, al. 1, let. b, OECA93;
+
 RS 748.127.4
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis
+le 1er fév. 2013 (RO 2013 309).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis
+le 1er fév. 2013 (RO 2013 309).
 Conformément au ch. 3 de l’annexe de l’accord sur le transport aérien
 (RS 0.748.127.192.68).
 RS 748.127.2
+Conformément au ch. 3 de l’annexe de l’accord sur le transport aérien
+(RS 0.748.127.192.68).
+RS 748.127.5
+RS 748.127.4
 Conformément au ch. 3 de l’annexe de l’accord sur le transport aérien
 (RS 0.748.127.192.68).
 RS 748.127.5
@@ -1017,25 +1074,14 @@ RS 748.127.5
 15
 
 748.215.1
-Art. 33
 
 Aviation
 
-Planeurs, planeurs avec moteur rétractable, dirigeables et ballons
-
-1 Les travaux d’entretien complexes sur les planeurs, planeurs avec moteur rétracta-
-
-ble, dirigeables et ballons peuvent être exécutés ou attestés par:
-a.
-
-un organisme de maintenance au sens de l’OOMA81;
-
-b.
-
-les entreprises de construction si elles sont habilitées conformément à leur
-agrément d’organisme de production établi en application du règlement (CE)
-no 1702/200382 ou de l’art. 17, al. 1, let. b, OECA83.
-
+c.94 le personnel préposé à l’entretien d’aéronefs:
+1. s’il est habilité à cet effet conformément à l’annexe III du règlement
+(CE) no 2042/200395 ou conformément à l’OPEA96; et
+2. s’il dispose des données d’entretien, de l’outillage et des équipements
+nécessaires.
 2 Les travaux d’entretien non complexes sur les planeurs, planeurs avec moteur
 
 rétractable, dirigeables et ballons peuvent être exécutés ou attestés par:
@@ -1047,7 +1093,7 @@ b.
 
 le personnel préposé à l’entretien d’aéronefs:
 1. s’il est habilité à cet effet conformément à l’annexe III du règlement
-(CE) no 2042/200384 ou conformément à l’OPEA85, et
+(CE) no 2042/200397 ou conformément à l’OPEA98, et
 2. s’il dispose des données d’entretien, de l’outillage et des équipements
 nécessaires;
 
@@ -1070,69 +1116,67 @@ Cas particuliers
 1 L’OFAC
 
 peut habiliter un organisme de maintenance agréé conformément au
-règlement (CE) no 2042/200386 à exécuter et à attester conformément à ce règlement
+règlement (CE) no 2042/200399 à exécuter et à attester conformément à ce règlement
 des travaux d’entretien sur des aéronefs n’entrant pas dans le champ d’application du
-règlement (CE) no 1592/200287, pour autant que les travaux soient exécutés et
+règlement (CE) no 216/2008100, pour autant que les travaux soient exécutés et
 attestés en accord avec une annexe nationale, agréée par l’OFAC, du manuel des
 spécifications de l’organisme de maintenance (MOE/MOM) agréé conformément au
 règlement (CE) no 2042/2003. L’OFAC peut édicter des directives dans les communications techniques prévues par l’art. 50.
 
-81
-82
-83
-84
-85
-86
-87
+2 Il peut autoriser l’exploitant d’un avion monomoteur à pistons ou d’un aéronef de
+
+la catégorie spéciale à exécuter et à attester personnellement certains travaux
+94
+
+Introduite par le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis
+le 1er fév. 2013 (RO 2013 309).
+Conformément au ch. 3 de l’annexe de l’accord sur le transport aérien
+(RS 0.748.127.192.68).
+96
+RS 748.127.2
+97
+Conformément au ch. 3 de l’annexe de l’accord sur le transport aérien
+(RS 0.748.127.192.68).
+98
+RS 748.127.2
+99
+Conformément au ch. 3 de l’annexe de l’accord sur le transport aérien
+(RS 0.748.127.192.68).
+100 Conformément au ch. 3 de l’annexe du règlement sur le transport aérien
+(RS 0.748.127.192.68).
+95
 
 16
-
-RS 748.127.4
-Conformément au ch. 3 de l’annexe de l’accord sur le transport aérien
-(RS 0.748.127.192.68).
-RS 748.127.5
-Conformément au ch. 3 de l’annexe de l’accord sur le transport aérien
-(RS 0.748.127.192.68).
-RS 748.127.2
-Conformément au ch. 3 de l’annexe de l’accord sur le transport aérien
-(RS 0.748.127.192.68).
-Conformément au ch. 3 de l’annexe du règlement sur le transport aérien
-(RS 0.748.127.192.68).
 
 Navigabilité des aéronefs
 
 748.215.1
 
-2 Il peut autoriser l’exploitant d’un avion monomoteur à pistons ou d’un aéronef de
-
-la catégorie spéciale à exécuter et à attester personnellement certains travaux
 d’entretien non complexes sur son aéronef. Il édicte des directives à ce sujet (communications techniques, art. 50).
-3 Si l’exploitant a construit lui-même un aéronef de la catégorie spéciale, il est
+3 En plus du personnel d’entretien habilité pour la maintenance des aéronefs, il peut
 
-habilité à exécuter et à attester personnellement les travaux d’entretien selon les
-données d’entretien.
-4 L’exploitant
+habiliter l’exploitant d’un aéronef classé dans la catégorie spéciale «amateur» ou un
+spécialiste désigné par celui-ci à effectuer, surveiller et attester personnellement
+certains travaux d’entretien selon les données d’entretien. Il fixe l’étendue et les
+conditions de cette habilitation. Il peut surveiller les travaux d’entretien.101
+4 L’exploitant peut faire appel à d’autres spécialistes en plus du personnel d’entre-
 
-peut faire appel à d’autres spécialistes en plus du personnel
-d’entretien habilité pour la maintenance d’un aéronef de la sous-catégorie «historique». L’OFAC contrôle les compétences de ces personnes. Il peut les habiliter à
-effectuer, surveiller et attester certains travaux d’entretien. Il fixe l’étendue et les
+tien habilité pour la maintenance d’un aéronef des sous-catégories «historique» et
+«limité».102 L’OFAC contrôle les compétences de ces personnes. Il peut les habiliter
+à effectuer, surveiller et attester certains travaux d’entretien. Il fixe l’étendue et les
 conditions de cette habilitation. Il peut surveiller les travaux d’entretien ou fixer des
 conditions supplémentaires à cet effet.
-
 5 L’OFAC peut retirer ou restreindre l’autorisation ou l’habilitation à la personne
 
 concernée s’il constate des carences dans la maintenance décrite aux al. 1 à 4.
 
-Section 688
+Section 6103
 Maintenance des moteurs, hélices, pièces d’aéronef et équipements
 Art. 35
 Les art. 30 à 34 s’appliquent par analogie aux agréments relatifs à l’exécution de
 travaux d’entretien des moteurs, des hélices, des pièces d’aéronef et des équipements.
 
-Section 789
-
-Travaux d’entretien à l’étranger
-
+Section 7104 Travaux d’entretien à l’étranger
 Art. 36
 1 Les exigences applicables à l’exécution de travaux d’entretien à l’étranger sur des
 
@@ -1142,16 +1186,17 @@ relatives à l’exploitation d’aéronefs dans le trafic aérien commercial.
 
 des moteurs, hélices, pièces d’aéronef et équipements destinés à être montés sur de
 tels aéronefs ne peuvent être exécutés et attestés à l’étranger que par des entreprises
-de construction ou des organismes de maintenance reconnus comme tels par
-l’autorité aéronautique compétente.
+101
 
-88
-89
-
-Anciennement section 5. Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet
-2008, en vigueur depuis le 1er août 2008 (RO 2008 3629).
-Anciennement section 6. Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet
-2008, en vigueur depuis le 1er août 2008 (RO 2008 3629).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis
+le 1er fév. 2013 (RO 2013 309).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis
+le 1er fév. 2013 (RO 2013 309).
+103 Anciennement section 5. Nouvelle teneur selon le ch. I de l’O du DETEC du
+14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3629).
+104 Anciennement section 6. Nouvelle teneur selon le ch. I de l’O du DETEC du
+14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3629).
+102
 
 17
 
@@ -1159,6 +1204,8 @@ Anciennement section 6. Nouvelle teneur selon le ch. I de l’O du DETEC du 14 j
 
 Aviation
 
+de construction ou des organismes de maintenance reconnus comme tels par
+l’autorité aéronautique compétente.
 3 Si des travaux d’entretien sont confiés à des entreprises de construction ou des
 
 organismes de maintenance étrangers, l’exploitant doit exiger que:
@@ -1192,9 +1239,9 @@ les travaux en question ne seront plus confiés à l’organisme de maintenance
 
 Section 8
 
-Achèvement et attestation des travaux d’entretien90
+Achèvement et attestation des travaux d’entretien105
 
-Art. 3791
+Art. 37106
 
 Certificat de remise en service
 
@@ -1218,22 +1265,22 @@ aéronef, une personne habilitée établit un certificat de remise en service.
 3 Le certificat de remise en service n’est établi que si les travaux d’entretien ont été
 
 exécutés et achevés conformément aux données d’entretien déterminantes (art. 25) et
-que seuls des moteurs, des hélices, des pièces d’aéronef et des équipements utilisables ont été montés (art. 18 et 28).
 
-90
-91
+105
+106
 
 18
 
-Anciennement section 7. Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet
-2008, en vigueur depuis le 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Anciennement section 7. Nouvelle teneur selon le ch. I de l’O du DETEC du
+14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3629).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
 
 Navigabilité des aéronefs
 
 748.215.1
 
+que seuls des moteurs, des hélices, des pièces d’aéronef et des équipements utilisables ont été montés (art. 18 et 28).
 4 Le certificat de remise en service cesse d’être valide:
 
 a.
@@ -1260,9 +1307,10 @@ Art. 38
 
 Rapports de travail
 
-1 Un rapport de travail est remis à l’OFAC à l’issue des travaux d’entretien com-
+1 L’OFAC peut exiger qu’un rapport de travail lui soit remis à l’issue des travaux
 
-plexes exécutés à la suite d’un accident, de défaillances techniques ou d’une sollicitation anormale de l’aéronef. 92
+d’entretien complexes exécutés à la suite d’un accident, de défaillances techniques
+ou d’une sollicitation anormale de l’aéronef.107
 2 Dans les autres cas, l’OFAC édicte des directives complémentaires sur l’établisse-
 
 ment de rapports de travail ainsi que sur la forme et la conservation des rapports
@@ -1277,9 +1325,9 @@ précise à l’issue des travaux d’entretien.
 2 L’OFAC
 
 peut ordonner la pesée de l’aéronef, indépendamment des travaux
-d’entretien. 93
+d’entretien.108
 
-Art. 4094
+Art. 40109
 
 Vol de contrôle
 
@@ -1290,28 +1338,23 @@ ont été exécutés ne peut être contrôlé au moyen d’essais au sol.
 2 Les instructions spéciales de l’OFAC ou du détenteur du certificat de type sont
 
 réservées.
+107
 
-92
-93
-94
-
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis
+le 1er fév. 2013 (RO 2013 309).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+109 Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
-1er août 2008 (RO 2008 3629).
+108
 
 19
 
 748.215.1
 
-Section 995
-
 Aviation
 
-Vol de convoyage d’un aéronef endommagé
-
+Section 9110 Vol de convoyage d’un aéronef endommagé
 Art. 41
 1 Si la navigabilité d’un aéronef est compromise à la suite de dommages, de défail-
 
@@ -1324,9 +1367,8 @@ présente aucun danger.
 définir les conditions de vol.
 3 Il peut édicter des directives (communications techniques, art. 50).
 
-Chapitre 796 Modifications
-...
-Art. 4297
+Chapitre 7111 Modifications
+Art. 42112
 
 Obligation de soumettre à approbation
 
@@ -1341,7 +1383,7 @@ modification.
 et qui exigent des travaux de conception sont considérées comme des modifications.
 
 ...
-Art. 43 98
+Art. 43113
 
 Exigences de navigabilité, autres exigences et procédures
 
@@ -1350,44 +1392,41 @@ Exigences de navigabilité, autres exigences et procédures
 de navigabilité, des autres exigences et des procédures relatives aux modifications:
 a.
 
-95
-96
-97
-98
-
-20
-
 les art. 9, al. 1bis, et 10, al. 1, dans le cas des aéronefs de la catégorie standard, y compris leurs moteurs, hélices, pièces et équipements;
 
-Anciennement section 8. Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet
-2008, en vigueur depuis le 1er août 2008 (RO 2008 3629).
-Anciennement chap. 8.
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
-1er août 2008 (RO 2008 3629).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
-1er août 2008 (RO 2008 3629).
-
-Navigabilité des aéronefs
-
 b.
-
-748.215.1
 
 les art. 9, al. 2, et 10, al. 2, dans le cas des aéronefs de la catégorie spéciale,
 y compris leurs moteurs, hélices, pièces et équipements.
 
 2 L’OFAC est dans tous les cas l’autorité compétente en matière d’autorisation.
 
-Art. 4499
+110
+
+Anciennement section 8. Nouvelle teneur selon le ch. I de l’O du DETEC du
+14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3629).
+Anciennement chap. 8.
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
+1er août 2008 (RO 2008 3629).
+113 Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
+1er août 2008 (RO 2008 3629).
+111
+112
+
+20
+
+Navigabilité des aéronefs
 
 Approbation et reconnaissance de modifications
 
+Art. 44114
 1 L’OFAC
 
-distingue entre modifications mineures et modifications majeures du
-type. Il édicte des directives sur cette distinction (communications techniques,
-art. 50).
+748.215.1
 
+distingue entre modifications mineures et modifications majeures du
+
+type.115
 2 Il décide au cas par cas les documents requis en cas de modification du type.
 3 En cas de modification majeure du type, il atteste que les exigences de navigabilité
 
@@ -1408,7 +1447,24 @@ navigabilité sont satisfaites.
 
 approbations de modifications mineures délivrés par une autorité aéronautique
 étrangère.
-Art. 45 à 47100
+6 Il
+
+édicte des directives sous la forme de communications techniques (art. 50)
+concernant:
+a.
+
+la distinction entre modifications mineures et modifications majeures du
+type;
+
+b.
+
+les procédures correspondantes;
+
+c.
+
+les documents requis en cas de modification du type.116
+
+Art. 45 à 47117
 Art. 48
 
 Habilitation à effectuer des modifications
@@ -1416,17 +1472,21 @@ Habilitation à effectuer des modifications
 1 Les art. 30 à 40 s’appliquent par analogie à l’habilitation à effectuer des travaux de
 
 modification et à l’attestation de leur exécution.
-2 ... 101
+2 ...118
 
-99
+114
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-Abrogés par le ch. I de l’O du DETEC du 14 juillet 2008, avec effet au 1er août 2008
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis
+le 1er fév. 2013 (RO 2013 309).
+116 Introduit par le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis
+le 1er fév. 2013 (RO 2013 309).
+117 Abrogés par le ch. I de l’O du DETEC du 14 juil. 2008, avec effet au 1er août 2008
 (RO 2008 3629).
-101 Abrogé par le ch. I de l’O du DETEC du 14 juillet 2008, avec effet au 1er août 2008
+118 Abrogé par le ch. I de l’O du DETEC du 14 juil. 2008, avec effet au 1er août 2008
 (RO 2008 3629).
-100
+115
 
 21
 
@@ -1434,7 +1494,7 @@ Abrogés par le ch. I de l’O du DETEC du 14 juillet 2008, avec effet au 1er ao
 
 Aviation
 
-Chapitre 8102 Certificat de navigabilité pour l’exportation
+Chapitre 8119 Certificat de navigabilité pour l’exportation
 Art. 49
 Sur requête, l’OFAC établit des certificats de navigabilité pour l’exportation
 d’aéronefs, de moteurs ou d’hélices:
@@ -1448,7 +1508,7 @@ b.
 si les travaux d’entretien nécessaires au maintien de la navigabilité ou de
 l’aptitude à l’emploi ont été exécutés.
 
-Chapitre 9103 Publications et devoir de s’informer
+Chapitre 9120 Publications et devoir de s’informer
 Art. 50
 
 Communications techniques
@@ -1457,7 +1517,7 @@ Communications techniques
 
 communications sur la conception, la certification, la construction et la maintenance
 des aéronefs, moteurs, hélices, pièces d’aéronef et équipements.
-2 Il publie les communications techniques104.
+2 Il publie les communications techniques121.
 3 Une copie des communications techniques peut être obtenue auprès de l’OFAC
 
 contre paiement.
@@ -1474,14 +1534,14 @@ L’exploitant s’informe régulièrement de la publication des consignes de na
 les plus récentes concernant les aéronefs ainsi que les moteurs, hélices, pièces
 d’aéronef et équipements de son aéronef.
 
-102
+119
 
-Anciennement chap. 9. Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet
-2008, en vigueur depuis le 1er août 2008 (RO 2008 3629).
-Anciennement chap. 10. Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juillet
-2008, en vigueur depuis le 1er août 2008 (RO 2008 3629).
-104 Adresse: Office fédéral de l’aviation civile, 3003 Berne.
-103
+Anciennement chap. 9. Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008,
+en vigueur depuis le 1er août 2008 (RO 2008 3629).
+Anciennement chap. 10. Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008,
+en vigueur depuis le 1er août 2008 (RO 2008 3629).
+121 Adresse: Office fédéral de l’aviation civile, 3003 Berne.
+120
 
 22
 
@@ -1489,61 +1549,60 @@ Navigabilité des aéronefs
 
 748.215.1
 
-Chapitre 10105 Retrait de certificats et d’autorisations
+Chapitre 10122 Retrait de certificats et d’autorisations
 Art. 52
 En vertu de l’art. 92 LA, l’OFAC peut retirer les certificats, les autorisations et les
 licences, ou en limiter la portée, si les conditions qui prévalaient lors de l’octroi ne
 sont plus remplies.
 
-Chapitre 10a106 Disposition pénale
+Chapitre 10a123 Disposition pénale
 Art. 52a
 Quiconque enfreint l’une des obligations prévues aux art. 19, 20, 22 et 29, al. 1, est
 puni conformément à l’art. 91, al. 1, let. i, LA.
 
-Chapitre 11107 Dispositions finales
+Chapitre 11124 Dispositions finales
 Art. 53
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 8 juillet 1985 concernant l’admission et l’entretien des aéronefs108
+L’ordonnance du 8 juillet 1985 concernant l’admission et l’entretien des aéronefs125
 est abrogée.
 Art. 54
 
 Modification du droit en vigueur
 
-...109
-Art. 54a110
+...126
+Art. 54a127
 
 Disposition transitoire de la modification du 8 août 2005
 
 Les attestations d’assurance mentionnées à l’art. 22, al. 1, let. d, doivent être adaptées aux nouvelles prescriptions d’ici au 30 juin 2006.
-Art. 54b111
+Art. 54b128
 
 Dispositions transitoires relatives à la modification du 14 juillet 2008
 
 1 Les aéronefs classés dans la catégorie standard en application de l’art. 8, al. 1,
 
-let. a, de la version du 18 septembre 1995112 de la présente ordonnance restent
+let. a, de la version du 18 septembre 1995129 de la présente ordonnance restent
 classés dans la catégorie standard.
-105
-106
-107
-108
-109
-110
-111
-112
+122
+123
+124
+125
+126
+127
+128
 
 Anciennement chap. 11.
 Introduit par le ch. I 4 de l’O du DETEC du 4 mars 2011, en vigueur depuis le
 1er avril 2011 (RO 2011 1155).
 Anciennement chap. 12.
 [RO 1985 1567, 1993 2322, 1994 3076 art. 22 ch. 2, 1995 125]
-La modification peut être consultée au RO 1995 4897.
-Introduit par le ch. I de l’O du DETEC du 8 août 2005 (RO 2005 4197).
-Introduit par le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+La mod. peut être consultée au RO 1995 4897.
+Introduit par le ch. I de l’O du DETEC du 8 août 2005, en vigueur depuis le 5 sept. 2005
+(RO 2005 4197).
+Introduit par le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le
 1er août 2008 (RO 2008 3629).
-RO 1995 4897
 
 23
 
@@ -1556,16 +1615,43 @@ Aviation
 1995 de la présente ordonnance autorisées à assurer la maintenance des aéronefs de
 la sous-catégorie «historique» conservent leurs prérogatives en la matière jusqu’au
 31 décembre 2010.
+Art. 54c130
+
+Disposition transitoire relative à la modification du 1er février 2013
+
+Les habilitations visées à l’art. 34, al. 3, dans la version du 14 juillet 2008131 sont
+valables jusqu’au 31 décembre 2014.
 Art. 55
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1996.
-Annexe113
 
-113
+129
+130
+
+RO 1995 4897
+Introduit par le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis
+le 1er fév. 2013 (RO 2013 309).
+131 RO 2008 3629
 
 24
 
-Abrogée par le ch. II de l’O du DETEC du 14 juillet 2008, avec effet au 1er août 2008
+Navigabilité des aéronefs
+
+748.215.1
+
+Annexe132
+
+132
+
+Abrogée par le ch. II de l’O du DETEC du 14 juil. 2008, avec effet au 1er août 2008
 (RO 2008 3629).
+
+25
+
+748.215.1
+
+26
+
+Aviation
