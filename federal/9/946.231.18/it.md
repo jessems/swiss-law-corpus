@@ -4,15 +4,15 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Ordinanza del 25 maggio 2005 che istituisce provvedimenti nei confronti del Sudan"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20130101-it-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20130201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.18
 Ordinanza
 che istituisce provvedimenti nei confronti del Sudan
-del 25 maggio 2005 (Stato 1° gennaio 2013)
+del 25 maggio 2005 (Stato 1° febbraio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -67,11 +67,9 @@ RS 946.231
 2
 www.un.org./fr/documents/scres.shtml
 3
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è stato tenuto
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto
 conto in tutto il presente testo.
-
-1
 
 946.231.18
 
@@ -164,10 +162,10 @@ controllo al confine è di competenza dell’Amministrazione federale delle
 dogane.
 
 4 Su ordine della SECO, le autorità competenti adottano i provvedimenti necessari al
+
 blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un
 divieto di disporre dei beni oppure il pignoramento o il suggellamento di beni di
 lusso.
-
 Art. 6
 
 Dichiarazioni obbligatorie
@@ -193,95 +191,53 @@ SECO; esso può ordinare sequestri e confische.
 
 946.231.18
 
-Sezione 3: Entrata in vigore
+Commercio con l'estero
+
+Sezione 3: Pubblicazione ed entrata in vigore6
+Art. 7a7
+
+Pubblicazione
+
+Il contenuto dell’allegato non è pubblicato né nella Raccolta ufficiale delle leggi
+federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 Art. 8
+
+Entrata in vigore8
+
 La presente ordinanza entra in vigore il 26 maggio 2005.
+
+6
+7
+8
 
 4
 
-Commercio con l'estero
+Nuovo testo giusta il n. I 9 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
+degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+Introdotto dal n. I 9 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
+allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+Introdotta dal n. I 9 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
+allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 
 946.231.18
 
 Provvedimenti nei confronti del Sudan
 
-Allegato6
+Allegato9
 (art. 2 cpv. 1 e 4 cpv. 1)
 
-Persone fisiche, imprese e organizzazioni interessate dai provvedimenti di cui agli art. 2 e 4
+Persone fisiche interessate dalle sanzioni finanziarie e
+dal divieto di entrata e di transito nonché imprese e
+organizzazioni interessate dalle sanzioni finanziarie
 
-6
+9
+
+Non pubblicato nella RU (vedi RU 2013 255). È possibile ordinare il contenuto
+dell’allegato presso il settore Sanzioni della SECO, 3003 Berna oppure consultarlo al
+seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
+Sanzioni / Embarghi.
 
 5
-
-COGNOME
-
-NOME
-
-ALIAS
-
-DATA/LUOGO DI
-NASCITA
-
-ELHASSAN
-
-Gaffar
-Mohammed
-
-Gaffar
-Mohmed
-Elhassan
-
-24 June 1953
-
-HILAL
-
-(Sheikh)
-Musa
-
-SHANT
-
-Adam
-Yacub
-
-Adam Yacub Sharif,
-Adam Yacoub
-
-BADRI
-
-Gabril
-Abdul
-Kareem
-
-General Gibril Abdul
-Kareem Barey
-
-NUMERO DI PASSAPORTO/
-INFORMAZIONI PER
-L’IDENTIFICAZIONE
-
-FUNZIONE/
-GIUSTIFICAZIONE
-
-Major-General and Commander of the Western Military
-Region for the Sudanese
-Armed Forces (SAF).
-Elhassan held this position as
-Western Military Area
-Commander from November
-2004 (approx.) to early 2006.
-Paramount Chief of the Jalul
-Tribe in North Darfur.
-
-Circa 1976
-
-Nuovo testo giusta il n. I dell’O del DEFR del 16 ott. 2007, in vigore il 23 ott. 2007 (RU 2007 4769).
-
-Sudanese Liberation Army
-(SLA) Commander.
-National Movement for
-Reform and Development
-(NMRD) Field Commander.
 
 946.231.18
 
