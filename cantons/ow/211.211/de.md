@@ -3,258 +3,168 @@ jurisdiction: "OW"
 number: "211.211"
 title: "Ausführungsbestimmungen zum Kindes- und Adoptionsrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/67745/de"
+version: "2013-02-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/211.211/versions/558/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13206"
-format: "pdf"
+format: "lexwork"
 ---
 
 211.211
-Ausführungsbestimmungen
-zum Kindes- und Adoptionsrecht
-vom 6. Dezember 1977 1
+
+Ausführungsbestimmungen<br>zum Kindes- und Adoptionsrecht
+
+vom 06.12.1977 (Stand 01.02.2013)
+
 Der Regierungsrat des Kantons Obwalden,
-in Vollzug des Bundesgesetzes über die Änderung des Schweizerischen
-Zivilgesetzbuches vom 25. Juni 1976 2 (Kindesverhältnis) und vom 30. Juni
-1972 3 (Adoption),
-gestützt auf Artikel 52 des Schlusstitels zum Schweizerischen Zivilgesetzbuch 4 und Artikel 75 Ziffer 1 der Kantonsverfassung vom 19. Mai 1968 5,
+
+in Vollzug des Bundesgesetzes über die Änderung des Schweizerischen Zivilgesetzbuches vom 25. Juni 1976[^1] (Kindesverhältnis) und vom 30. Juni 1972[^2] (Adoption),
+
+gestützt auf Artikel 52 des Schlusstitels zum Schweizerischen Zivilgesetzbuch[^3] und Artikel 75 Ziffer 1 der Kantonsverfassung vom 19. Mai 1968[^4],
+
 beschliesst:
-Art. 1
 
-Zuständigkeit des Kantonsgerichtspräsidenten
+###### Art. 1 Zuständigkeit des Kantonsgerichtspräsidenten
 
-In allen Fällen, in denen das Schweizerische Zivilgesetzbuch dem Richter
-eine Entscheidung, die Anordnung einer Massnahme, den Erlass einer
-Verfügung zuweist und diese Ausführungsbestimmungen niemand anderen
-vorsehen, ist der Kantonsgerichtspräsident zuständig; so namentlich in
-folgenden Fällen:
+<sup>1</sup> In allen Fällen, in denen das Schweizerische Zivilgesetzbuch dem Richter eine Entscheidung, die Anordnung einer Massnahme, den Erlass einer Verfügung zuweist und diese Ausführungsbestimmungen niemand anderen vorsehen, ist der Kantonsgerichtspräsident zuständig; so namentlich in folgenden Fällen \*
 
-1
+- a. Anfechtung der Vermutung der Vaterschaft des Ehemannes (Art. 256, 258);
+- b. Anfechtung der Anerkennung (Art. 259 Abs. 2 und 3, 260a);
+- c. Vaterschaftsklage (Art. 261 ff.);
+- d. Unterhaltsklage (Art. 279 bis 286);
+- e. Ansprüche der unverheirateten Mutter(Art. 295).
 
-Art. 256, 258
+<sup>2</sup> Ist ein Prozess hängig, entscheidet der Präsident des in der Hauptsache zuständigen Gerichtes.
 
-Anfechtung der Vermutung der Vaterschaft des
-Ehemannes;
+###### Art. 2 Zuständigkeit des Kantonsgerichtes
 
-Art. 259 Abs. 2
-und 3, 260a
+<sup>1</sup> Das Kantonsgericht beurteilt folgende Klage: \*
 
-Anfechtung der Anerkennung;
+- a. Anfechtung der Adoption (Art. 269 und 269a).
 
-Art. 261 ff.
+###### Art. 3 \* …
 
-Vaterschaftsklage;
+###### Art. 4 \* Zuständigkeit des Einwohnergemeinderates
 
-Art. 279 bis 286
+<sup>1</sup> Der Einwohnergemeinderat der Wohnsitz- oder der Heimatgemeinde ist in folgenden Fällen zuständig:
 
-Unterhaltsklage;
+- a. Klage auf Anfechtung der Anerkennung der Vaterschaft bei verheirateten Eltern (Art. 259 Abs. 2 Ziff. 3);
+- b. Klage auf Anfechtung der Anerkennung der Vaterschaft bei nicht verheirateten Eltern (Art. 260a);
+- c. Anfechtung der Adoption (Art. 269a).
 
-Art. 295
+<sup>2</sup> Der Einwohnergemeinderat der Wohnsitzgemeinde ist zuständig:
 
-Ansprüche der unverheirateten Mutter. 6
+- a. Beklagte Partei im Vaterschaftsprozess (Art. 261 Abs. 2).
 
-Ist ein Prozess hängig, entscheidet der Präsident des in der Hauptsache
-zuständigen Gerichtes.
+<sup>3</sup> Der Einwohnergemeinderat am Ort der Unterbringung des Unmündigen ist zuständig für: \*
 
-2
+- a. Art. 316 Abs. 1: Bewilligung und Beaufsichtigung der Familienpflege (Art. 4 und 11 der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977; PAVO; SR 211.222.338), der Tagespflege (Art. 12 PAVO) und der Kinderkrippen und Kinderhorte, in welchen mehr als fünf Kinder unter zwölf Jahren regelmässig aufgenommen werden (Art. 13 Abs. 1 Bst. b und Art. 20 PAVO). Die Aufsicht über die Tagespflege richtet sich nach den Vorschriften der Familienpflege und diejenige über die Kinderkrippen und Kinderhorte nach den Vorschriften der Heimpflege gemäss PAVO.
 
-Art. 2 7
+###### Art. 5 \* …
 
-Zuständigkeit des Kantonsgerichtes
+###### Art. 5a \*
 
-Das Kantonsgericht beurteilt folgende Klage:
-Art. 269 und 269a
+<sup>1</sup> Der Regierungsrat ist zuständig für:
 
-Anfechtung der Adoption.
+- a. Art. 316 Abs. 1: Bewilligung und Beaufsichtigung des Betriebs von Schulinternaten und Lehrlingsheimen, die dazu bestimmt sind, mehrere Unmündige tags- und nachtsüber aufzunehmen (Art. 13 Abs. 1 Bst. a der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977; PAVO; SR 211.222.338) auf Antrag des Einwohnergemeinderates.
 
-Art. 3 8
+###### Art. 6 \* Zuständigkeit der Kindes- und Erwachsenenschutzbehörde
 
-1
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ist in folgenden Fällen zuständig:
 
-2
-3
-4
-5
-6
-7
-8
+- a. Aussprechung der Adoption (Art. 268 Abs. 1);
+- b. Erfüllung der Aufgaben gemäss Art. 2 Abs. 2 der Verordnung über die Adoption[^5] (Art. 316 Abs. 1bis).
 
-LB XVI, 91; geändert durch Nachtrag vom 12. März 1985, vom Bundesrat genehmigt
-am 10. April 1985, in Kraft seit 10. April 1985 (LB XIX, 164), Nachtrag vom 20. April
-2004, vom Eidg. Justiz- und Polizeidepartement genehmigt am 10. Mai 2004, in Kraft
-rückwirkend seit 1. Januar 2003 (ABl 2004, 486), die Ausführungsbestimmungen über
-die Anpassung des Verordnungsrechts des Regierungsrats an die Justizreform im
-Bereich der Zivil- und Strafrechtspflege (Ausführungsbestimmungen zur Justizreform)
-vom 6. Dezember 2010, in Kraft seit 1. Januar 2011 (ABl 2010, 2394 Ziff. 4), und die
-AB zur V betreffend die Einführung des Kindes- und Erwachsenenschutzrechts vom
-26. Juni 2012, in Kraft seit 1. Januar 2013 (ABl 2012, 1201)
-AS 1972, 2819; SR 210
-AS 1977, 237; SR 210
-SR 210
-GDB 101
-Abs. 1 geändert durch AB zur Justizreform vom 6. Dezember 2010
-Geändert durch AB zur Justizreform vom 6. Dezember 2010
-Aufgehoben durch AB zur V betreffend die Einführung des Kindes- und
-Erwachsenenschutzrechts vom 26. Juni 2012
+###### Art. 6a \* …
 
-AB zum Kindes- und Adoptionsrecht
-Art. 4 9
+###### Art. 7 \* Adoptionsverfahren
 
-211.211
+<sup>1</sup> Unter Vorbehalt abweichender Bestimmungen des Bundesrechts sind die Bestimmungen des Verwaltungsverfahrensrechts anwendbar.
 
-Zuständigkeit des Einwohnergemeinderates
+<sup>2</sup> Die Kindes- und Erwachsenenschutzbehörde führt die vom Gesetz vorgeschriebenen Abklärungen durch und ist ermächtigt, andere Organe der Staatsverwaltung sowie Sachverständige beizuziehen.
 
-Der Einwohnergemeinderat der Wohnsitz- oder der Heimatgemeinde ist in
-folgenden Fällen zuständig:
+###### Art. 8–9 \* …
 
-1
+###### Art. 10 Änderungen des EGzZGB
 
-Art. 259 Abs. 2
-Ziff. 3
+<sup>1</sup> ...[^6]
 
-Klage auf Anfechtung der Anerkennung der Vaterschaft
-bei verheirateten Eltern;
+###### Art. 11 \* …
 
-Art. 260a
+###### Art. 12 Gebühren
 
-Klage auf Anfechtung der Anerkennung der Vaterschaft
-bei nicht verheirateten Eltern;
+<sup>1</sup> Für die Aussprechung einer Adoption wird eine Gebühr von Fr. 100.– bis Fr. 2 000.– erhoben. \*
 
-Art. 269a
+###### Art. 13 Aufhebung bisherigen Rechts
 
-Anfechtung der Adoption.
+<sup>1</sup> Die Ausführungsbestimmungen zum Bundesgesetz über die Adoption vom 30. Januar 1973[^7] werden aufgehoben.
 
-2
+###### Art. 14 Inkrafttreten
 
-Der Einwohnergemeinderat der Wohnsitzgemeinde ist zuständig:
+<sup>1</sup> Diese Ausführungsbestimmungen treten, unter Vorbehalt der Genehmigung durch den Bundesrat[^8], mit dem Bundesgesetz über die Änderung des Schweizerischen Zivilgesetzbuches (Kindesverhältnis) am 1. Januar 1978 in Kraft.
 
-Art. 261 Abs. 2
+**Informationen zum Erlass**
 
-Beklagte Partei im Vaterschaftsprozess.
+Ursprüngliche Fundstelle: OGS 1978, 26
 
-Art. 5 10
-Art. 6 11
+geändert durch
 
-Zuständigkeit der Kindes- und Erwachsenenschutzbehörde
+- Nachtrag vom 12. März 1985, vom Bundesrat genehmigt am 10. April 1985, in Kraft seit 10. April 1985 (OGS 1986, 50),
+- Nachtrag vom 20. April 2004, vom Eidg. Justiz- und Polizeidepartement genehmigt am 10. Mai 2004, in Kraft rückwirkend seit 1. Januar 2003 (OGS 2004, 31),
+- die Ausführungsbestimmungen über die Anpassung des Verordnungsrechts des Regierungsrats an die Justizreform im Bereich der Zivil- und Strafrechtspflege (Ausführungsbestimmungen zur Justizreform) vom 6. Dezember 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 86),
+- die AB zur V betreffend die Einführung des Kindes- und Erwachsenenschutzrechts vom 26. Juni 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 48)
+- das Kinder- und Jugendförderungsgesetz vom 6. Dezember 2012, in Kraft seit 1. Februar 2013 (OGS 2012, 69 und OGS 2013, 2)
 
-Die Kindes- und Erwachsenenschutzbehörde ist in folgenden Fällen
-zuständig:
-Aussprechung der Adoption;
+OGS 1978, 26
 
-Art. 268 Abs. 1
-Art. 316 Abs. 1
+# Änderungstabelle - Nach Beschluss
 
-bis
-
-Erfüllung der Aufgaben gemäss Art. 2 Abs. 2 der
-Verordnung über die Adoption 12.
-
-Art. 6a 13
-Art. 7 14
-
-Adoptionsverfahren
-
-Unter Vorbehalt abweichender Bestimmungen des Bundesrechts sind die
-Bestimmungen des Verwaltungsverfahrensrechts anwendbar.
-
-1
-
-2
-Die Kindes- und Erwachsenenschutzbehörde führt die vom Gesetz
-vorgeschriebenen Abklärungen durch und ist ermächtigt, andere Organe der
-Staatsverwaltung sowie Sachverständige beizuziehen.
-
-Art. 8 15
-Art. 9 16
-Art. 10
-
-Änderungen des EGzZGB
-
-In Art. 45 EGzZGB muss der Hinweis auf das ZGB lauten: «Art. 259 Abs. 2
-und 260a».
-
-1
-
-Es wird festgestellt, dass folgende Artikel des EGzZGB durch die Änderung
-des Bundesgesetzes materiell aufgehoben sind: Art. 40 (gemäss Art. 256
-und 258 ZGB kann der Bürgergemeinderat die Vaterschaftsvermutung nicht
-mehr anfechten), Art. 41 bis 43 und 46 bis 54.
-
-2
-
-9
-10
-11
-12
-13
-14
-15
-16
-
-Fassung gemäss Nachtrag vom 12. März 1985
-Aufgehoben durch Nachtrag vom 12. März 1985
-Geändert durch AB zur V betreffend die Einführung
-Erwachsenenschutzrechts vom 26. Juni 2012
-SR 211.221.36
-Aufgehoben durch AB zur V betreffend die Einführung
-Erwachsenenschutzrechts vom 26. Juni 2012
-Geändert durch AB zur V betreffend die Einführung
-Erwachsenenschutzrechts vom 26. Juni 2012
-Aufgehoben durch AB zur V betreffend die Einführung
-Erwachsenenschutzrechts vom 26. Juni 2012
-Aufgehoben durch AB zur V betreffend die Einführung
-Erwachsenenschutzrechts vom 26. Juni 2012
-
-des
-
-Kindes-
-
-und
-
-des Kindes- und
-des
-
-Kindes-
-
-und
-
-des Kindes- und
-des Kindes- und
-
-AB zum Kindes- und Adoptionsrecht
-
-211.211
-
-Art. 11 17
-Art. 12 18
-
-Gebühren
-
-Für die Aussprechung einer Adoption wird eine Gebühr von Fr. 100.– bis
-Fr. 2 000.– erhoben.
-Art. 13
-
-Aufhebung bisherigen Rechts
-
-Die Ausführungsbestimmungen zum Bundesgesetz über die Adoption vom
-30. Januar 1973 19 werden aufgehoben.
-Art. 14
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten, unter Vorbehalt der Genehmigung
-durch den Bundesrat 20, mit dem Bundesgesetz über die Änderung des
-Schweizerischen Zivilgesetzbuches (Kindesverhältnis) am 1. Januar 1978 in
-Kraft.
-
-17
-18
-19
-20
-
-Aufgehoben durch AB zur V betreffend die Einführung des Kindes- und
-Erwachsenenschutzrechts vom 26. Juni 2012
-Geändert durch AB zur V betreffend die Einführung des Kindes- und
-Erwachsenenschutzrechts vom 26. Juni 2012
-LB XIV, 196
-Vom Bundesrat genehmigt am 12. Januar 1978
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 06.12.1977 | 01.01.1978 | Erlass | Erstfassung | OGS 1978, 26 |
+| 12.03.1985 | 10.04.1985 | Art. 4 | totalrevidiert | OGS 1986, 50 |
+| 12.03.1985 | 10.04.1985 | Art. 5 | aufgehoben | OGS 1986, 50 |
+| 20.04.2004 | 01.01.2003 | Art. 6a | eingefügt | OGS 2004, 31 |
+| 20.04.2004 | 01.01.2003 | Art. 7 | totalrevidiert | OGS 2004, 31 |
+| 06.12.2010 | 01.01.2011 | Art. 1 Abs. 1 | geändert | OGS 2010, 86 |
+| 06.12.2010 | 01.01.2011 | Art. 2 Abs. 1 | geändert | OGS 2010, 86 |
+| 26.06.2012 | 01.01.2013 | Art. 3 | aufgehoben | OGS 2012, 48 |
+| 26.06.2012 | 01.01.2013 | Art. 6 | totalrevidiert | OGS 2012, 48 |
+| 26.06.2012 | 01.01.2013 | Art. 6a | aufgehoben | OGS 2012, 48 |
+| 26.06.2012 | 01.01.2013 | Art. 7 | totalrevidiert | OGS 2012, 48 |
+| 26.06.2012 | 01.01.2013 | Art. 8 | aufgehoben | OGS 2012, 48 |
+| 26.06.2012 | 01.01.2013 | Art. 9 | aufgehoben | OGS 2012, 48 |
+| 26.06.2012 | 01.01.2013 | Art. 11 | aufgehoben | OGS 2012, 48 |
+| 26.06.2012 | 01.01.2013 | Art. 12 Abs. 1 | geändert | OGS 2012, 48 |
+| 06.12.2012 | 01.02.2013 | Art. 4 Abs. 3 | eingefügt | OGS 2012, 69 |
+| 06.12.2012 | 01.02.2013 | Art. 5a | eingefügt | OGS 2012, 69 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.12.1977 | 01.01.1978 | Erstfassung | OGS 1978, 26 |
+| Art. 1 Abs. 1 | 06.12.2010 | 01.01.2011 | geändert | OGS 2010, 86 |
+| Art. 2 Abs. 1 | 06.12.2010 | 01.01.2011 | geändert | OGS 2010, 86 |
+| Art. 3 | 26.06.2012 | 01.01.2013 | aufgehoben | OGS 2012, 48 |
+| Art. 4 | 12.03.1985 | 10.04.1985 | totalrevidiert | OGS 1986, 50 |
+| Art. 4 Abs. 3 | 06.12.2012 | 01.02.2013 | eingefügt | OGS 2012, 69 |
+| Art. 5 | 12.03.1985 | 10.04.1985 | aufgehoben | OGS 1986, 50 |
+| Art. 5a | 06.12.2012 | 01.02.2013 | eingefügt | OGS 2012, 69 |
+| Art. 6 | 26.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 48 |
+| Art. 6a | 20.04.2004 | 01.01.2003 | eingefügt | OGS 2004, 31 |
+| Art. 6a | 26.06.2012 | 01.01.2013 | aufgehoben | OGS 2012, 48 |
+| Art. 7 | 20.04.2004 | 01.01.2003 | totalrevidiert | OGS 2004, 31 |
+| Art. 7 | 26.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 48 |
+| Art. 8 | 26.06.2012 | 01.01.2013 | aufgehoben | OGS 2012, 48 |
+| Art. 9 | 26.06.2012 | 01.01.2013 | aufgehoben | OGS 2012, 48 |
+| Art. 11 | 26.06.2012 | 01.01.2013 | aufgehoben | OGS 2012, 48 |
+| Art. 12 Abs. 1 | 26.06.2012 | 01.01.2013 | geändert | OGS 2012, 48 |
+
+[^1]: AS 1972, 2819; SR 210
+[^2]: AS 1977, 237; SR 210
+[^3]: SR 210
+[^4]: GDB 101.0
+[^5]: SR 211.221.36
+[^6]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 1978, 26 konsultiert werden
+[^7]: OGS 1974, 54
+[^8]: Vom Bundesrat genehmigt am 12. Januar 1978
