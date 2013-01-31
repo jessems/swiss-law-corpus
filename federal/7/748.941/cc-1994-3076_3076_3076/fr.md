@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076"
 title: "Ordonnance du DETEC du 24 novembre 1994 sur les aéronefs de catégories spéciales (OACS)"
 short: "OACS"
 lang: "fr"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20110401-fr-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20130201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur les aéronefs de catégories spéciales
 748.941
 
 (OACS)1
-du 24 novembre 1994 (Etat le 1er avril 2011)
+du 24 novembre 1994 (Etat le 1er février 2013)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
-de la communication2,
+de la communication (DETEC)2,
 vu l’art. 57, al. 1 et 2, de la loi fédérale du 21 décembre 1948 sur l’aviation (LA)3,
 vu les art. 2a, al. 3, 21, 24, al. 1, et 125, al. 2, de l’ordonnance du 14 novembre 1973
 sur l’aviation4,5
@@ -109,25 +109,25 @@ Age minimal, licences et examens
 1 L’âge minimal est de quinze ans pour effectuer des vols d’instruction et de seize
 
 ans pour obtenir une licence officielle.7
-2 Seules les personnes titulaires d’une licence officielle peuvent effectuer des vols en
+2 Seules les personnes titulaires d’une licence officielle suisse peuvent effectuer des
 
-planeur de pente. Les étrangers domiciliés hors de Suisse peuvent occasionnellement
-effectuer des vols s’ils disposent d’une licence étrangère équivalente.
+vols en planeur de pente. Une licence étrangère reconnue comme équivalente
+conformément à l’al. 7 suffit pour effectuer des vols occasionnels.8
 3 Les vols d’instruction ne peuvent être effectués que sous la surveillance directe
 
 d’une personne titulaire d’un permis officiel d’instructeur.
-4 Seules les personnes titulaires d’une licence officielle spéciale peuvent piloter des
+4 Seules
 
-planeurs de pente lors de vols avec passager.
+les personnes titulaires d’une licence officielle spéciale suisse peuvent
+piloter des planeurs de pente lors de vols avec passager. Une licence étrangère
+reconnue comme équivalente conformément à l’al. 7 suffit pour effectuer des vols
+occasionnels non commerciaux.9
+
 5 Lors de tout vol en planeur de pente, le titulaire doit se munir de sa licence.
-6 Les experts reconnus par l’OFAC font passer, conformément aux instructions que
-
-ce dernier a approuvées, les examens permettant d’acquérir la licence.
-7 L’OFAC publie périodiquement une liste des licences étrangères dont il reconnaît
-
-l’équivalence.
 6
 7
+8
+9
 
 2
 
@@ -135,12 +135,23 @@ Nouveau terme selon le ch. I de l'O du DETEC du 16 oct. 2009, en vigueur depuis 
 1er déc. 2009 (RO 2009 5399).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 1er mai 2001, en vigueur depuis le
 1er juin 2001 (RO 2001 1392).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis le
+1er fév. 2013 (RO 2013 313).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis le
+1er fév. 2013 (RO 2013 313).
 
 Aéronefs de catégories spéciales
 
-Art. 8
-
 748.941
+
+6 Les experts reconnus par l’OFAC font passer, conformément aux instructions que
+
+ce dernier a approuvées, les examens permettant d’acquérir la licence.
+7 L’OFAC désigne un organe chargé de reconnaître l’équivalence de licences étran-
+
+gères. Cet organe reconnaît les licences étrangères sur la base des directives de
+l’OFAC.10
+Art. 8
 
 Règles de trafic et d’exploitation
 
@@ -163,7 +174,7 @@ dant sont réservés en cas d’utilisation de planeurs de pente sur des eaux pu
 au moyen de treuils, de véhicules ou de bateaux à une hauteur de plus de 150 m audessus du sol.
 6 Pour le reste, les dispositions relatives aux planeurs qui figurent dans l’ordonnance
 
-du DETEC du 4 mai 1981 concernant les règles de l’air applicables aux aéronefs8
+du DETEC du 4 mai 1981 concernant les règles de l’air applicables aux aéronefs11
 s’appliquent par analogie, à l’exception des prescriptions sur les hauteurs minimales
 de vol.
 Art. 9
@@ -189,7 +200,20 @@ c.
 2 Le chef d’aérodrome ou l’organe du contrôle de la circulation aérienne peut auto-
 
 riser des exceptions à ces restrictions.
+
+10
+11
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis le
+1er fév. 2013 (RO 2013 313).
+RS 748.121.11
+
+3
+
+748.941
 Art. 10
+
+Aviation
 
 Assurance responsabilité civile
 
@@ -203,17 +227,8 @@ son nom, à condition que la couverture soit équivalente à ce montant et que l
 3 L’utilisateur d’un planeur de pente doit se munir de l’attestation de l’assurance
 
 responsabilité civile.
-8
-
-RS 748.121.11
-
-3
-
-748.941
 
 Section 4
-
-Aviation
 
 Cerfs-volants, parachutes ascensionnels et ballons captifs
 
@@ -235,7 +250,7 @@ Art. 12
 Règles de l’air
 
 Les sauts en parachute sont régis par les art. 3, al. 2, et 12 de l’ordonnance du 4 mai
-1981 concernant les règles de l’air applicables aux aéronefs9.
+1981 concernant les règles de l’air applicables aux aéronefs12.
 Art. 13
 
 Assurance responsabilité civile
@@ -261,13 +276,7 @@ Catégories
 1 L’utilisation d’aéronefs sans occupants, notamment les cerfs-volants, les parachu-
 
 tes ascensionnels, les ballons-captifs, les ballons libres et les modèles réduits
-d’aéronefs d’un poids supérieur à 30 kg, requiert l’autorisation de l’OFAC. Celui-ci
-fixe dans chaque cas les conditions d’admission et d’utilisation.
-2 Afin de garantir les prétentions des tiers au sol, l’exploitant doit conclure une assu-
-
-rance responsabilité civile d’une somme d’un million de francs au moins.
-
-9
+12
 
 4
 
@@ -276,6 +285,12 @@ RS 748.121.11
 Aéronefs de catégories spéciales
 
 748.941
+
+d’aéronefs d’un poids supérieur à 30 kg, requiert l’autorisation de l’OFAC. Celui-ci
+fixe dans chaque cas les conditions d’admission et d’utilisation.
+2 Afin de garantir les prétentions des tiers au sol, l’exploitant doit conclure une assu-
+
+rance responsabilité civile d’une somme d’un million de francs au moins.
 
 Section 7
 
@@ -309,7 +324,7 @@ b.
 
 à une distance de moins de 5 km des pistes d’un aérodrome civil ou militaire, si leur capacité est supérieure à 1 m3.
 
-Art. 1710
+Art. 1713
 
 Restrictions applicables aux modèles réduits d’aéronefs
 
@@ -328,7 +343,7 @@ b.
 dans les zones de contrôle (CTR), s’ils dépassent une hauteur de 150 m
 au-dessus du sol.
 
-Art. 1811
+Art. 1814
 
 Exceptions aux restrictions
 
@@ -336,21 +351,11 @@ Exceptions aux restrictions
 
 a.
 
+13
+14
+
 restrictions selon les art. 15, let. b, 16, let. b, et 17, al. 2: par l’organe du
 contrôle de la circulation aérienne ou le chef d’aérodrome;
-
-b.
-
-restrictions selon les art. 15, let. a, 16, let. a, et 17, al. 1: par l’OFAC.
-
-2 De telles exceptions ne peuvent être autorisées que si elles ne mettent pas en dan-
-
-ger les autres utilisateurs de l’espace aérien ou les tiers au sol.
-3 L’autorisation peut être assortie de conditions.
-
-10
-11
-
 Nouvelle teneur selon le ch. I de l'O du DETEC du 16 oct. 2009, en vigueur depuis le
 1er déc. 2009 (RO 2009 5399).
 Nouvelle teneur selon le ch. I de l'O du DETEC du 16 oct. 2009, en vigueur depuis le
@@ -359,9 +364,18 @@ Nouvelle teneur selon le ch. I de l'O du DETEC du 16 oct. 2009, en vigueur depui
 5
 
 748.941
-Art. 19
+b.
 
 Aviation
+
+restrictions selon les art. 15, let. a, 16, let. a, et 17, al. 1: par l’OFAC.
+
+2 De telles exceptions ne peuvent être autorisées que si elles ne mettent pas en dan-
+
+ger les autres utilisateurs de l’espace aérien ou les tiers au sol.
+3 L’autorisation peut être assortie de conditions.
+
+Art. 19
 
 Prescriptions cantonales
 
@@ -400,7 +414,7 @@ les modèles réduits d’aéronefs dont le poids est inférieur à 0,5 kg.
 
 sabilité civile.
 
-Section 7a12
+Section 7a15
 
 Disposition pénale
 
@@ -418,36 +432,32 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-12
-13
-14
+15
 
 6
+
+Introduite par le ch. I 8 de l’O du DETEC du 4 mars 2011, en vigueur depuis le
+1er avril 2011 (RO 2011 1155).
+
+Aéronefs de catégories spéciales
+
+748.941
 
 a.
 
 l’ordonnance du 14 mars 1988 sur les planeurs de pente et certains autres
-aéronefs13;
+aéronefs16;
 
 b.
 
 l’ordonnance du 14 mars 1988 sur les restrictions applicables à certains
-appareils volants et projectiles14.
-
-Introduite par le ch. I 8 de l’O du DETEC du 4 mars 2011, en vigueur depuis le
-1er avril 2011 (RO 2011 1155).
-[RO 1988 549]
-[RO 1988 554, 1992 548 ch. II 2]
-
-Aéronefs de catégories spéciales
+appareils volants et projectiles17.
 
 Art. 22
 
-748.941
-
 Modification du droit en vigueur
 
-…15
+…18
 Art. 23
 
 Disposition transitoire
@@ -460,9 +470,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-15
+16
+17
+18
 
-Les modifications peuvent être consultées au RO 1994 3076.
+[RO 1988 549]
+[RO 1988 554, 1992 548 ch. II 2]
+Les mod. peuvent être consultées au RO 1994 3076.
 
 7
 
