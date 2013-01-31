@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.100.01"
 title: "Règlement sur l'autorisation d'exploitation et la surveillance des institutions"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/57506/fr"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/57507/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10883"
 format: "pdf"
 ---
@@ -16,10 +16,11 @@ août
 
 Règlement
 sur l'autorisation d'exploitation et la surveillance des
-institutions (RASI), du 21 août 20021)
+institutions (RASI)1)
 
 Etat au
-1er janvier 2013
+er
+1 février 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19942);
@@ -67,8 +68,9 @@ a) les services de prévention et de conseil;
 
 er
 
-Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
-FO 2002 No 63
+Teneur selon A du 6 février 2013 (FO 2013 N° 6) avec effet au 1 février 2013
+o
+FO 2002 N 63
 2)
 RS 832.10
 3)
@@ -78,7 +80,8 @@ RSN 800.1
 5)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 6)
-Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013
+er
+Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
 
 1
 
@@ -408,11 +411,9 @@ Les soins de base délégués et les autres prestations au sens de l'article 19 
 présent règlement sont effectués par du personnel disposant des qualifications
 requises à cet effet.
 Evaluation;
-Art. 24
-méthode reconnue
+Art. 24 Les services d'aide et de soins à domicile appliquent la méthode
+méthode reconnue d’évaluation des besoins et d’allocation des ressources reconnue par le
 
-Les services d'aide et de soins à domicile appliquent la méthode
-d’évaluation des besoins et d’allocation des ressources reconnue par le
 canton.
 
 Section 3: Centres régionaux de santé
@@ -428,7 +429,7 @@ de protection de la grossesse.
 Forme juridique
 
 Art. 26 Les centres régionaux de santé sont organisés sous la forme juridique
-de la fondation au sens des articles 80 et suivants du code civil 8).
+de la fondation au sens des articles 80 et suivants du code civil8).
 
 Organisation
 
@@ -453,7 +454,8 @@ c) appartements protégés;
 6
 
 RS 210
-Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013
+er
+Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
 
 800.100.01
 d) établissements médico-sociaux (EMS);
@@ -533,7 +535,8 @@ Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 201
 er
 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
 13)
-Abrogé par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1er janvier 2013
+er
+Abrogé par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
 11)
 
 7
@@ -615,7 +618,8 @@ Teneur selon A du 27 septembre 2006 (FO 2006 N° 74)
 Teneur selon A du 27 septembre 2006 (FO 2006 N° 74)
 17)
 Teneur selon A du 27 septembre 2006 (FO 2006 N° 74) et A du 19 décembre 2012 (FO 2012
-N° 51) avec effet au 1er janvier 2013
+er
+N° 51) avec effet au 1 janvier 2013
 15)
 
 8
@@ -687,7 +691,8 @@ portes automatiques internes et externes;
 er
 
 Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
-Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013
+er
+Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
 
 9
 
@@ -808,7 +813,7 @@ permettre d'assurer 24 h sur 24 une présence suffisante de personnel diplômé.
 
 Surface
 
-Art. 49 1La surface brute par lit ne doit pas être inférieure à 40 m 2. Celle-ci
+Art. 49 1La surface brute par lit ne doit pas être inférieure à 40 m2. Celle-ci
 est constituée de la surface hors tout du ou des bâtiments de l'institution, y
 compris les éléments de la construction, les circulations horizontales et
 verticales ainsi que les locaux techniques.
@@ -943,6 +948,154 @@ transformation ou de rénovation touchant l'un des points fixés à ces articles
 pour autant que ceux-ci n'induisent pas des frais disproportionnés par rapport
 aux améliorations attendues.
 
+CHAPITRE 3A20)
+Maisons de naissance
+Section 1: Définitions21)
+Définition
+
+Art. 57a22) Les maisons de naissance sont des institutions qui ont pour
+mission de prendre en charge des accouchements présumés sans
+complications sur un mode ambulatoire ou en permettant un hébergement
+post-partum.
+
+Section 2 : Conditions particulières de l'autorisation23)
+Responsabilités
+a) Direction de
+l'institution
+
+Art. 57b24) 1La direction de l'institution au sens de l’article 5, lettre a, du
+présent règlement doit être assumée par une personne au bénéfice d’un des
+titres suivants:
+– diplôme sanctionnant des formations aux professions sociales ou de la
+santé (niveau tertiaire);
+20)
+
+er
+
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+22)
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+23)
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+24)
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+21)
+
+13
+
+800.100.01
+– diplôme en gestion (niveau tertiaire);
+– titre universitaire ou HES en sciences humaines ou autre titre jugé
+équivalent.
+2
+
+Les personnes responsables qui ne sont pas des professionnels de la santé
+devront justifier une expérience professionnelle dans le milieu socio-sanitaire
+d'au moins 2 ans.
+b) Direction
+obstétricale
+
+Art. 57c25) 1La direction obstétricale de la maison de naissance est assumée
+par une sage-femme au bénéfice d'une autorisation de pratique au sens de la
+loi de santé, avec une expérience professionnelle de deux ans minimum, qui
+s'assure de la pertinence et de la qualité des soins fournis aux patientes.
+
+c) Conduite de
+l'accouchement
+
+Art. 57d26) L'accouchement dans une maison de naissance doit être conduit
+sous la responsabilité technique d'une sage-femme au bénéfice d'une
+autorisation de pratique au sens de la loi de santé.
+
+d) Soins délégués
+
+Art. 57e27) Les soins de base délégués sont effectués par du personnel
+disposant des qualifications requises à cet effet.
+
+Obligations
+a) conditions
+d'admission de
+la parturiente
+
+Art. 57f28) 1La maison de naissance n'accepte que des femmes qui
+présentent une grossesse physiologique, qui ont fait l'objet d'une surveillance
+adéquate durant leur grossesse, selon les recommandations de la Société
+suisse de gynécologie et d'obstétrique et de la Société suisse des sagesfemmes, et qui se sont fait connaître auprès d'elle avant l'accouchement.
+2
+
+La sage-femme qui assure le suivi de la parturiente vérifie que, selon toute
+vraisemblance, l'accouchement se déroulera sans complications.
+b) Organisation
+
+Art. 57g29)
+
+1
+
+La maison de naissance dispose:
+
+a) d'une garde téléphonique et doit être atteignable en tout temps;
+b) d'un outil d'évaluation de la qualité conforme aux normes admises par la
+profession, comprenant au moins un système de traitement des plaintes;
+c) d'une organisation des dossiers de patients qui suive les recommandations
+de l'Association suisse des sages-femmes.
+c) Infrastructures
+et locaux
+
+Art. 57h30) 1La maison de naissance dispose d'un local de soin disposant de
+l'équipement nécessaire aux soins prévus explicitement dans sa mission au
+sens de l'article 57a du présent règlement ainsi que du matériel, des
+pansements et des médicaments nécessaires à l'exercice de la profession.
+
+d) Transfert à
+l'hôpital
+
+Art. 57i31) 1La maison de naissance passe un accord réglant les transferts
+éventuels de parturientes avec un hôpital situé à proximité, disposant d'un
+service d'obstétrique et de pédiatrie et figurant sur la liste hospitalière du
+canton de Neuchâtel pour ces prestations.
+25)
+
+er
+
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+27)
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+28)
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+29)
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+30)
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+31)
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+26)
+
+14
+
+800.100.01
+2
+
+Elle s'assure qu'un transfert adéquat puisse être effectué jusqu'à cet hôpital à
+tout moment, en cas de besoin, conformément aux recommandations de la
+Société suisse de gynécologie et d'obstétrique.
+3
+
+En cas d'apparition de difficultés imprévisibles lors de l'accouchement, toutes
+les mesures appropriées doivent être prises pour effectuer un transfert rapide
+et approprié vers l'hôpital.
+
 CHAPITRE 4
 Institutions parahospitalières, laboratoires et autres institutions
 Section 1: Définitions
@@ -972,10 +1125,6 @@ médicales
 Art. 59 1Les laboratoires d’analyses médicales sont des institutions
 parahospitalières qui fournissent des prestations au sens de l'article 58, alinéa
 2, lettres b à g. Ils se répartissent dans les catégories suivantes:
-
-13
-
-800.100.01
 a) les laboratoires de cabinets médicaux;
 b) les laboratoires de pharmacie d’officine;
 c) les laboratoires de groupe;
@@ -997,6 +1146,10 @@ prestations au sens de l'article 58, alinéa 2, lettre a, du présent règlement
 
 Les instituts de radiologie sont des institutions qui fournissent des prestations
 au sens de l'article 58, alinéa 2, lettre h, du présent règlement.
+
+15
+
+800.100.01
 Laboratoires de
 cabinets
 médicaux, de
@@ -1042,15 +1195,12 @@ d’hôpitaux.
 Laboratoires
 privés
 
-14
-
 Art. 63 Les laboratoires privés sont dirigés par un-e chef-fe de laboratoire
 titulaire d’un diplôme en médecine ou en pharmacie ou d’une formation
 universitaire en sciences naturelles reconnue par le département. Cette
 personne dispose en outre d'un titre FAMH ou d'une formation jugée
 équivalente dans le domaine des analyses médicales.
 
-800.100.01
 Section 3: Conditions particulières de l'autorisation pour les autres
 institutions parahospitalières
 Institut d'anatomie
@@ -1073,15 +1223,22 @@ Voies de droit
 
 Art. 66 Sous réserve des dispositions particulières prévues par la loi de
 santé, la procédure et les voies de droit sont régies par loi sur la procédure et
-la juridiction administratives (LPJA), du 27 juin 197920).
+la juridiction administratives (LPJA), du 27 juin 197932).
 
+32)
+
+16
+
+RSN 152.130
+
+800.100.01
 Dispositions
 pénales, mesures
 administratives et
 mesures
 disciplinaires
 
-Art. 6721) Les dispositions pénales, les mesures administratives ainsi que les
+Art. 6733) Les dispositions pénales, les mesures administratives ainsi que les
 mesures disciplinaires prévues aux articles 122, 123 et 123b de la loi de santé
 sont applicables au présent règlement.
 
@@ -1091,7 +1248,7 @@ Dispositions
 transitoires
 a) en général
 
-Art. 6822) 1Les autorisations délivrées avant l’entrée en vigueur du présent
+Art. 6834) 1Les autorisations délivrées avant l’entrée en vigueur du présent
 règlement restent valables pour autant que leurs titulaires satisfassent aux
 nouvelles exigences.
 2
@@ -1105,7 +1262,7 @@ modalités particulières d’autorisation d’exploitation.
 b) familles
 d'accueil
 
-Art. 68a23) 1Les familles d'accueil bénéficiant d'une autorisation octroyée
+Art. 68a35) 1Les familles d'accueil bénéficiant d'une autorisation octroyée
 avant le 1er janvier 2013 doivent répondre aux exigences imposées par l'ancien
 droit (ancien article 30).
 2
@@ -1116,28 +1273,11 @@ Abrogation
 
 Art. 69 Sont abrogés dès l'entrée en vigueur du présent règlement:
 a) le règlement provisoire sur les hôpitaux, cliniques et établissements
-spécialisés dans le canton de Neuchâtel, du 3 juillet 199624);
-
-20)
-
-RSN 152.130
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-22)
-er
-Modifié par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
-23)
-er
-Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
-24)
-FO 1996 N° 51
-21)
-
-15
-
-800.100.01
+spécialisés dans le canton de Neuchâtel, du 3 juillet 199636);
 b) l'arrêté concernant la surveillance des structures d'hébergement et d'accueil
 de personnes adultes, âgées, handicapées ou dépendantes, du 10 janvier
-200025).
+200037).
+
 Entrée en vigueur
 et publication
 
@@ -1152,8 +1292,18 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-25)
+33)
 
-16
-
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+er
+Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+35)
+er
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+36)
+FO 1996 N° 51
+37)
 FO 2000 N° 4
+34)
+
+17
