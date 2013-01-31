@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "913.1"
 title: "Loi sur les améliorations structurelles dans l'agriculture"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/53156/fr"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/53160/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9998"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ dans l'agriculture (LASA)
 
 Etat au
 er
-1 janvier 2011
+1 février 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 702 du code civil suisse1);
@@ -628,18 +628,20 @@ Art. 36 Dès que la répartition des frais est définitive, les sommes facturée
 sont payables dans le délai d'une année. Ce délai peut être porté à cinq ans
 par le règlement du syndicat.
 
-Hypothèque légale Art. 37
+Hypothèque légale Art. 379)
 
 1
 
 Les avances ou les frais dus par les propriétaires au syndicat
-d'améliorations foncières sont garantis par une hypothèque légale, valable
-sans inscription, conformément aux articles 836 du code civil suisse et 99 de
-la loi concernant l'introduction du code civil suisse, du 22 mars 19109).
+d'améliorations foncières peuvent être garantis par une hypothèque légale
+inscrite au registre foncier conformément aux articles 836 du code civil
+suisse10) et 99 de la loi concernant l'introduction du code civil suisse (LI-CC),
+11)
+du 22 mars 1910 .
 2
 
-Le comité peut requérir en tout temps la mention de l'hypothèque au registre
-foncier.
+Abrogé.
+
 3
 
 Si la dissolution du syndicat intervient avant que tous les propriétaires aient
@@ -666,15 +668,21 @@ Notion
 Art. 39 1Le remaniement parcellaire consiste en la mise en commun des
 biens-fonds d'un secteur délimité par un périmètre et en la redistribution du sol
 et des affermages entre les intéressés afin d'assurer une meilleure exploitation
-des terres. Les bâtiments inclus dans le périmètre ne participent pas à la mise
-en commun.
 9)
+
+er
+
+Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
+RS 210
+11)
+RSN 211.1
+10)
 
 8
 
-RSN 211.1
-
 913.1
+des terres. Les bâtiments inclus dans le périmètre ne participent pas à la mise
+en commun.
 2
 
 Toute entreprise de remaniement parcellaire comprend les travaux d'intérêt
@@ -694,8 +702,11 @@ communes ou de l'Etat. Les cas d'expropriation matérielle sont réservés.
 Documents mis à
 l'enquête
 
-Art. 41 1Outre les documents prévus à l'article 29, le comité met à l'enquête
+Art. 41 Outre les documents prévus à l'article 29, le comité met à l'enquête
 les documents suivants:
+
+1
+
 a) les états de propriétés;
 b) l'estimation de la valeur des terrains et de leurs parties intégrantes (ceps,
 plantes, arbres, etc.);
@@ -709,9 +720,7 @@ Tâches de la
 commission
 d'experts
 
-1
-
-Art. 42 La commission d'experts assiste techniquement le comité. Ses
+Art. 42 1La commission d'experts assiste techniquement le comité. Ses
 tâches consistent notamment à estimer les terres, à procéder à la répartition
 des nouvelles parcelles, à proposer une clé de répartition des frais et à
 dresser le tableau des sommes dues par les propriétaires.
@@ -753,12 +762,10 @@ secteur, et en fixe les conditions.
 2
 
 Le comité peut aussi décider l'entrée en jouissance:
-
-a) des seules parcelles dont l'attribution ne donne pas lieu à contestation;
-
 9
 
 913.1
+a) des seules parcelles dont l'attribution ne donne pas lieu à contestation;
 b) de toutes les parcelles lorsque les contestations ne portent que sur le
 montant d'une indemnité.
 3
@@ -812,8 +819,11 @@ intérêts de l'agriculture.
 Constitution du
 syndicat
 
-Art. 50 1Le Conseil d'Etat déclare le syndicat obligatoire sur le périmètre
+Art. 50 Le Conseil d'Etat déclare le syndicat obligatoire sur le périmètre
 concerné.
+
+1
+
 2
 
 Cette décision fait l'objet de deux publications dans la Feuille officielle. Elle
@@ -844,10 +854,10 @@ département
 
 Art. 52 Si les propriétaires se refusent ou tardent à organiser le syndicat, ou
 faute par les organes d'assurer la bonne marche de celui-ci, le département
-ordonne toutes les mesures nécessaires pour que l'entreprise puisse atteindre
-son but.
 
 913.1
+ordonne toutes les mesures nécessaires pour que l'entreprise puisse atteindre
+son but.
 Frais
 
 Art. 53 1Les frais découlant de l'entreprise déclarée obligatoire sont en
@@ -857,8 +867,8 @@ principe à la charge de l'Etat.
 Ils peuvent être mis à la charge des propriétaires dans la mesure où
 l'entreprise leur apporte, à leur demande, des avantages particuliers.
 
-Section 5: Dispositions propres aux vignes10)
-Art. 53a11) 1Les dispositions qui précèdent sont applicables aux immeubles
+Section 5: Dispositions propres aux vignes12)
+Art. 53a13) 1Les dispositions qui précèdent sont applicables aux immeubles
 faisant partie du cadastre viticole cantonal, sous réserve des dérogations
 suivantes:
 a) la création d'un syndicat constitutif d'une corporation de droit public est
@@ -900,16 +910,8 @@ Examen du projet
 Art. 55 Le département étudie le projet. Il s'assure notamment qu'il ne
 compromet pas une éventuelle entreprise d'ensemble.
 
-Remaniements
-parcellaires
-contractuels
-
-Art. 56 1Des propriétaires fonciers peuvent convenir de procéder à un
-remaniement parcellaire sans constituer de syndicat si tous les intéressés, y
-compris les titulaires de droits réels restreints ou de droits personnels annotés
-ont donné leur accord.
-10)
-11)
+12)
+13)
 
 er
 
@@ -920,6 +922,16 @@ Introduit par L du 28 janvier 2009 (RSN 910.1; FO 2009 N°5) avec effet au 1 jui
 11
 
 913.1
+Remaniements
+parcellaires
+contractuels
+
+1
+
+Art. 56 Des propriétaires fonciers peuvent convenir de procéder à un
+remaniement parcellaire sans constituer de syndicat si tous les intéressés, y
+compris les titulaires de droits réels restreints ou de droits personnels annotés
+ont donné leur accord.
 2
 
 Cette transaction doit faire l'objet d'un contrat écrit indiquant les immeubles
@@ -947,7 +959,9 @@ Manière de
 présenter les
 réclamations
 
-Art. 58 1Les réclamations concernant les objets mis à l'enquête
+1
+
+Art. 58 Les réclamations concernant les objets mis à l'enquête
 conformément aux articles 29 et 41, sont portées dans le cahier des
 réclamations déposé dans le local d'enquête. Elles sont signées.
 2
@@ -992,27 +1006,29 @@ la commission d'experts.
 Forme et délai de
 recours
 
-Art. 6112) 1Les décisions du comité du syndicat et de la commission d'experts
-peuvent faire l'objet d'un recours par le propriétaire au département, puis au
-Tribunal cantonal. La loi sur la procédure et la juridiction administratives
-13)
-(LPJA), du 27 juin 1979 , est applicable.
-2
+14)
 
-Si l'intérêt général du syndicat le justifie, le comité peut aussi recourir contre
-une décision de la commission d'experts.
-12)
-13)
+14)
 
 12
+
+1
+
+Art. 61
+Les décisions du comité du syndicat et de la commission d'experts
+peuvent faire l'objet d'un recours par le propriétaire au département, puis au
 
 er
 
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-RSN 152.130
 
 913.1
+Tribunal cantonal. La loi sur la procédure et la juridiction administratives
+(LPJA), du 27 juin 197915), est applicable.
+2
 
+Si l'intérêt général du syndicat le justifie, le comité peut aussi recourir contre
+une décision de la commission d'experts.
 Voies de droit des
 associations
 
@@ -1080,15 +1096,18 @@ analogie.
 Les immeubles non compris dans le périmètre du syndicat mais concernés
 par des servitudes soumises à l'enquête sur les servitudes font l'objet d'une
 mention au registre foncier.
+15)
+
+RSN 152.130
+
+13
+
+913.1
 Report des gages
 
 Art. 66 1Le service du registre foncier sollicite l'accord écrit des créanciers
 pour le report des gages immobiliers. Les articles 802 à 804 CC sont
 applicables.
-
-13
-
-913.1
 2
 
 Si un créancier s'oppose au report de son gage, ou à la manière dont ce
@@ -1098,10 +1117,15 @@ Production des
 titres
 hypothécaires
 
-Art. 67 1La production des cédules hypothécaires, des lettres de rente et des
-obligations hypothécaires au porteur est obligatoire. Toutefois, le conservateur
-du registre foncier procède à l'immatriculation du nouvel état même si les titres
-ne sont pas produits.
+16)
+
+1
+
+Art. 67
+La production des cédules hypothécaires et des obligations
+hypothécaires au porteur est obligatoire. Toutefois, le conservateur du registre
+foncier procède à l'immatriculation du nouvel état même si les titres ne sont
+pas produits.
 2
 
 Le risque inhérent à la non-présentation d'un titre incombe au créancier.
@@ -1138,9 +1162,9 @@ des syndicats constitués avant son entrée en vigueur restent applicables.
 Dispositions
 abrogées
 
-Art. 70 La loi sur les améliorations foncières, du 17 décembre 198014), est
+Art. 70 La loi sur les améliorations foncières, du 17 décembre 198017), est
 abrogée.
-Art. 71 à 7315)
+Art. 71 à 7318)
 
 Référendum et
 promulgation
@@ -1158,15 +1182,18 @@ fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 19 janvier 2000.
 L'entrée en vigueur est fixée avec effet au 1er février 2000.
+16)
 
-14)
-15)
+er
 
-14
-
+Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
 RLN VII 943
+18)
 er
 Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+17)
+
+14
 
 913.1
 TABLE DES MATIERES
