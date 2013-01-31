@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2012-06-06"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/2381/show_as_json"
+version: "2013-02-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/2387/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Geschäftsordnung des Grossen Rates
 
 (GO)
 
-Vom 29. Juni 2006 (Stand 6. Juni 2012)
+Vom 29. Juni 2006 (Stand 1. Februar 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -42,7 +42,7 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Der Grosse Rat tagt öffentlich.
 
-<sup>2</sup> Bildaufnahmen sind nur mit Bewilligung des Ratspräsidiums erlaubt.
+<sup>2</sup> … \*
 
 <sup>3</sup> Der Grosse Rat kann elektronische Live-Übertragungen der öffentlichen Sitzungen oder von Teilen davon zulassen.
 
@@ -126,11 +126,11 @@ erlässt folgendes Gesetz:
 
 ###### § 14 Vertretung nach Fraktionsstärke
 
-<sup>1</sup> Bei der Bestellung der ständigen und der besonderen Kommissionen sind die Fraktionen im Verhältnis ihrer Stärke zu berücksichtigen.
+<sup>1</sup> Bei der Bestellung der ständigen und der besonderen Kommissionen sind die Fraktionen im Verhältnis ihrer Stärke zu berücksichtigen. Diese Zusammensetzung bleibt während der gesamten Amtsperiode unverändert. Massgebend ist die Fraktionsstärke am 31. Dezember vor Beginn der Amtsperiode, vorbehältlich § 63 Abs. 3. \*
 
-<sup>2</sup> Lehnt ein im dritten Wahlgang gewähltes Mitglied die Wahl ab, so ist ein weiterer Wahlgang anzusetzen. Bei diesem fällt der Fraktionsanspruch dahin.
+<sup>2</sup> … \*
 
-<sup>3</sup> Bei Veränderungen in den Fraktionsstärken tritt ein neuer Schlüssel für die Besetzung der Kommissionen in Kraft. Er wird bei ständigen Kommissionen und bereits eingesetzten Spezialkommissionen erst beim nächsten Ausscheiden eines Kommissionsmitgliedes angewandt.
+<sup>3</sup> … \*
 
 <sup>4</sup> Bei der Bestellung der Präsidien der ständigen Kommissionen und der Spezialkommissionen sind die Fraktionen angemessen zu berücksichtigen.
 
@@ -410,17 +410,17 @@ erlässt folgendes Gesetz:
 
 ## (3.)VI. Kantonale Mitwirkungsrechte im Bund
 
-###### § 52 \* Standesinitiative
+###### § 52 Standesinitiative
 
-<sup>1</sup> Jedes Mitglied des Grossen Rates oder die ständigen Kommissionen haben das Recht, die Einreichung einer Standesinitiative zu beantragen.
+<sup>1</sup> Jedes Mitglied des Grossen Rates oder die ständigen Kommissionen haben das Recht, die Einreichung einer Standesinitiative zu beantragen. \*
 
-<sup>2</sup> Der Vorstoss muss ausformuliert eingereicht werden.
+<sup>2</sup> Der Antrag muss ausformuliert eingereicht werden. \*
 
-<sup>3</sup> Nach Einreichung des Vorstosses bereinigt der Grosse Rat den Antrag. Danach darf der Antrag nicht mehr abgeändert werden.
+<sup>3</sup> Der Grosse Rat bereinigt den Antrag. Danach darf er nicht mehr abgeändert werden. \*
 
-<sup>4</sup> Nach der Bereinigung erhält der Regierungsrat Gelegenheit, eine schriftliche Stellungnahme zu verfassen. Diese hat innert 3 Monaten zu erfolgen.
+<sup>4</sup> Nach der Bereinigung entscheidet der Grosse Rat, ob der Antrag abgelehnt oder dem Regierungsrat zur Stellungnahme innert drei Monaten überwiesen wird. \*
 
-<sup>5</sup> Aufgrund der Stellungnahme des Regierungsrates entscheidet der Grosse Rat mit einfachem Mehr, ob er die Standesinitiative definitiv einreichen will.
+<sup>5</sup> Aufgrund der Stellungnahme des Regierungsrates entscheidet der Grosse Rat mit einfachem Mehr, ob er die Standesinitiative definitiv einreichen will. \*
 
 ###### § 53 Standesreferendum
 
@@ -492,7 +492,18 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Die ständigen Kommissionen und ihre Präsidien werden an der ersten Grossratssitzung jeder Amtsperiode für deren Dauer vom Grossen Rat gewählt.
 
-<sup>2</sup> Die Amtsdauer der Mitglieder der ständigen und der besonderen Kommissionen endet mit der Amtsperiode des Grossen Rates.
+<sup>2</sup> Die Amtsdauer der Mitglieder der ständigen und der besonderen Kommissionen endet mit ihrem Ausscheiden aus der Fraktion oder mit der Amtsperiode des Grossen Rates. \*
+
+<sup>3</sup> Eine ausserordentliche Gesamterneuerung der Kommissionen kann für den Rest der Amtsdauer stattfinden, wenn der Grosse Rat mit zwei Dritteln der Stimmen zustimmt. \*
+
+###### § 63a \* Verteilung der Sitze
+
+<sup>1</sup> Die Sitze werden aufgrund einer Globalverteilung auf die Fraktionen verteilt:
+
+- a) die Gesamtzahl der Sitze in den Dreizehner-Kommissionen;
+- b) die Gesamtzahl der Sitze in den Neuner-Kommissionen.
+
+<sup>2</sup> Für die Sitze der zu erneuernden und zukünftigen Spezialkommissionen wird zu Beginn der Legislatur ein Verteilschlüssel gemäss der Stärke der Fraktionen nach dem Bruchzahlverfahren festgelegt.
 
 ###### § 64 Stellvertretung
 
@@ -516,12 +527,16 @@ erlässt folgendes Gesetz:
 
 ## (4.II.)a) Oberaufsichtskommissionen
 
-###### § 67 Bestand und Zusammensetzung
+###### § 67 \* Bestand und Zusammensetzung
 
 <sup>1</sup> Oberaufsichtskommissionen sind:
 
-- a) die Finanzkommission mit elf Mitgliedern.
-- b) die Geschäftsprüfungskommission mit elf Mitgliedern.
+- a) die Finanzkommission mit dreizehn Mitgliedern;
+- b) die Geschäftsprüfungskommission mit dreizehn Mitgliedern.
+
+<sup>2</sup> Die Präsidentin oder der Präsident der Finanzkommission darf nicht der gleichen Fraktion angehören, in der sich die Mitglieder der politischen Partei der Vorsteherin oder des Vorstehers des Finanzdepartements organisieren.
+
+<sup>3</sup> Die Präsidentinnen oder Präsidenten der Geschäftsprüfungskommission und der Finanzkom-mission dürfen nicht der gleichen Fraktion angehören.
 
 ###### § 68 \* Finanzkommission
 
@@ -541,9 +556,9 @@ erlässt folgendes Gesetz:
 
 ### (4.II.)b) Sachkommissionen
 
-###### § 70 Bestand und Zusammensetzung
+###### § 70 \* Bestand und Zusammensetzung
 
-<sup>1</sup> Der Grosse Rat bildet weitere ständige Kommissionen von je elf Mitgliedern, denen Geschäfte aus einem bestimmten Sachbereich regelmässig zur Prüfung und Antragstellung zugewiesen werden.
+<sup>1</sup> Der Grosse Rat bildet weitere ständige Kommissionen von je dreizehn Mitgliedern, denen Geschäfte aus einem bestimmten Sachbereich regelmässig zur Prüfung und Antragstellung zugewiesen werden.
 
 ###### § 71 Aufgaben der Sachkommissionen
 
@@ -564,7 +579,9 @@ erlässt folgendes Gesetz:
 - c) Disziplinarkommission für die Gerichte und die Staatsanwaltschaft;
 - d) Wahlvorbereitungskommission.
 
-<sup>2</sup> Die ständigen Kommissionen mit besonderen Aufgaben haben je neun Mitglieder.
+<sup>2</sup> Die in Abs. 1 lit. a bis c genannten Kommissionen bestehen aus neun Mitgliedern. \*
+
+<sup>3</sup> Die Wahlvorbereitungskommission besteht aus gleich vielen Mitgliedern, wie es Fraktionen gibt, und der Grosse Rat wählt aus jeder Fraktion ein Mitglied in die Wahlvorbereitungskommission. \*
 
 ###### § 73 Petitionskommission
 
@@ -638,7 +655,7 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Zur Vorberatung einzelner Geschäfte kann der Grosse Rat nach dem Eintretensbeschluss eine Spezialkommission einsetzen. Der Rat kann auch auf eine Eintretensdebatte verzichten. Wird ein Geschäft bereits bei der Entgegennahme der neuen Geschäfte an eine Kommission gewiesen, so ist damit Eintreten beschlossen.
 
-<sup>2</sup> Spezialkommissionen bestehen aus elf Mitgliedern. Der Grosse Rat kann mit einer Mehrheit von zwei Dritteln der Stimmen eine andere Zahl von Mitgliedern festlegen.
+<sup>2</sup> Spezialkommissionen bestehen aus dreizehn Mitgliedern. Der Grosse Rat kann mit einer Mehrheit von zwei Dritteln der Stimmen eine andere Zahl von Mitgliedern festlegen. \*
 
 <sup>3</sup> Nach Verabschiedung des Schlussberichts durch den Grossen Rat erlischt das Mandat der Spezialkommission.
 
@@ -652,19 +669,19 @@ erlässt folgendes Gesetz:
 
 <sup>2</sup> Ersatzwahlen werden von der gleichen Instanz vorgenommen, welche die Kommission gewählt hat.
 
-## (4.)IV. Verwaltungskommissionen
+## (4.)IV. Ratsexterne Gremien \*
 
-###### § 85
+###### § 85 \*
 
-<sup>1</sup> Der Grosse Rat wählt gemäss den hiefür geltenden gesetzlichen Bestimmungen in der ersten Sitzung jeder Amtsperiode Mitglieder und zum Teil auch Präsidien der folgenden Verwaltungskommissionen:
+<sup>1</sup> Der Grosse Rat wählt gemäss den hiefür geltenden gesetzlichen Bestimmungen Mitglieder und zum Teil auch Präsidien der folgenden ratsexternen Gremien:
 
 - a) Kommission für Denkmalsubventionen;
 - b) Erziehungsrat;
 - c) Bankrat der Basler Kantonalbank;
-- d) ÖKK-Verwaltungsrat;
-- e) \* IWB-Verwaltungsrat.
+- d) Verwaltungsrat der Industriellen Werke Basel;
+- e) Verwaltungsrat der Basler Verkehrs-Betriebe.
 
-<sup>2</sup> Die Amtsdauer der Verwaltungskommissionen entspricht derjenigen der vom Regierungsrat gewählten Kommissionen.
+<sup>2</sup> Die Amtsdauer der ratsexternen Gremien entspricht derjenigen der vom Regierungsrat gewählten Kommissionen.
 
 # 5. Übergangs- und Schlussbestimmungen
 
@@ -688,17 +705,7 @@ erlässt folgendes Gesetz:
 
 ## (5.)III. Übergangs- und Schlussbestimmung
 
-###### § 88 Übergangsrecht
-
-<sup>1</sup> Übergangsrechtlich gelten bis zum Ende der laufenden Amtsperiode die folgenden Bestimmungen:
-
-§ 23 Abs. 1: Für Beschlüsse und Wahlen des Grossen Rates ist die Anwesenheit von mindestens fünfzig Mitgliedern erforderlich, bei der Beschlussfassung über Begnadigungsgesuche diejenige von mindestens achtzig Mitgliedern.
-
-§ 70: Der Grosse Rat bildet weitere ständige Kommissionen mit fünfzehn Mitgliedern, denen Geschäfte aus einem bestimmten Sachbereich regelmässig zur Prüfung und Antragstellung zugewiesen werden.
-
-§ 78 Abs. 2: Die Einsetzung einer parlamentarischen Untersuchungskommission gilt als zustande gekommen, wenn die Mehrheit, die sich darauf vereinigt, wenigstens fünfzig Stimmen erreicht und wenigstens achtzig Mitglieder an der Abstimmung teilgenommen haben.
-
-§ 82: Spezialkommissionen bestehen aus fünfzehn Mitgliedern. Der Grosse Rat kann mit einer Mehrheit von zwei Dritteln der Stimmen eine andere Zahl von Mitgliedern festlegen.
+###### § 88 \* …
 
 ###### § 89 Schlussbestimmung
 
@@ -716,14 +723,25 @@ KB 05.07.2006
 | 05.12.2007 | 01.02.2009 | § 9 Abs. 4 | eingefügt | - |
 | 05.12.2007 | 01.02.2009 | § 10 | eingefügt | - |
 | 05.12.2007 | 01.02.2009 | § 11 | aufgehoben | - |
-| 12.11.2008 | 01.02.2009 | § 52 | eingefügt | - |
+| 12.11.2008 | 01.02.2009 | § 52 Abs. 1 | geändert | - |
+| 12.11.2008 | 01.02.2009 | § 52 Abs. 5 | geändert | - |
 | 12.11.2008 | 01.02.2009 | § 55 | eingefügt | - |
 | 07.01.2009 | 17.05.2009 | § 35 | totalrevidiert | - |
 | 07.01.2009 | 17.05.2009 | § 46 Abs. 1 | geändert | - |
 | 07.01.2009 | 17.05.2009 | § 46 Abs. 2 | geändert | - |
 | 07.01.2009 | 17.05.2009 | § 47 Abs. 1 | geändert | - |
 | 07.01.2009 | 17.05.2009 | § 48 | aufgehoben | - |
-| 11.02.2009 | 01.01.2010 | § 85 Abs. 1, lit. e) | eingefügt | - |
+| 11.05.2011 | 01.02.2013 | § 14 Abs. 1 | geändert | - |
+| 11.05.2011 | 01.02.2013 | § 14 Abs. 2 | aufgehoben | - |
+| 11.05.2011 | 01.02.2013 | § 14 Abs. 3 | aufgehoben | - |
+| 11.05.2011 | 01.02.2013 | § 63 Abs. 2 | geändert | - |
+| 11.05.2011 | 01.02.2013 | § 63 Abs. 3 | eingefügt | - |
+| 11.05.2011 | 01.02.2013 | § 63a | eingefügt | - |
+| 11.05.2011 | 01.02.2013 | § 67 | totalrevidiert | - |
+| 11.05.2011 | 01.02.2013 | § 70 | totalrevidiert | - |
+| 11.05.2011 | 01.02.2013 | § 72 Abs. 2 | geändert | - |
+| 11.05.2011 | 01.02.2013 | § 72 Abs. 3 | eingefügt | - |
+| 11.05.2011 | 01.02.2013 | § 82 Abs. 2 | geändert | - |
 | 07.12.2011 | 06.06.2012 | § 23 | Titel geändert | - |
 | 07.12.2011 | 06.06.2012 | § 23 Abs. 2 | geändert | - |
 | 07.12.2011 | 06.06.2012 | § 29 Abs. 2 | geändert | - |
@@ -731,17 +749,28 @@ KB 05.07.2006
 | 14.03.2012 | 01.04.2012 | § 37 | totalrevidiert | - |
 | 14.03.2012 | 01.04.2012 | § 68 | totalrevidiert | - |
 | 14.03.2012 | 01.04.2012 | § 71 Abs. 1, lit. b) | geändert | - |
+| 17.10.2012 | 01.02.2013 | § 2 Abs. 2 | aufgehoben | - |
+| 17.10.2012 | 01.02.2013 | § 52 Abs. 2 | geändert | - |
+| 17.10.2012 | 01.02.2013 | § 52 Abs. 3 | geändert | - |
+| 17.10.2012 | 01.02.2013 | § 52 Abs. 4 | geändert | - |
+| 17.10.2012 | 01.02.2013 | Titel (4.)IV. | geändert | - |
+| 17.10.2012 | 01.02.2013 | § 85 | totalrevidiert | - |
+| 17.10.2012 | 01.02.2013 | § 88 | aufgehoben | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.06.2006 | 09.09.2006 | Erstfassung | KB 05.07.2006 |
+| § 2 Abs. 2 | 17.10.2012 | 01.02.2013 | aufgehoben | - |
 | § 9 | 05.12.2007 | 01.02.2009 | Titel geändert | - |
 | § 9 Abs. 3 | 05.12.2007 | 01.02.2009 | eingefügt | - |
 | § 9 Abs. 4 | 05.12.2007 | 01.02.2009 | eingefügt | - |
 | § 10 | 05.12.2007 | 01.02.2009 | eingefügt | - |
 | § 11 | 05.12.2007 | 01.02.2009 | aufgehoben | - |
+| § 14 Abs. 1 | 11.05.2011 | 01.02.2013 | geändert | - |
+| § 14 Abs. 2 | 11.05.2011 | 01.02.2013 | aufgehoben | - |
+| § 14 Abs. 3 | 11.05.2011 | 01.02.2013 | aufgehoben | - |
 | § 23 | 07.12.2011 | 06.06.2012 | Titel geändert | - |
 | § 23 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
 | § 29 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
@@ -752,11 +781,25 @@ KB 05.07.2006
 | § 46 Abs. 2 | 07.01.2009 | 17.05.2009 | geändert | - |
 | § 47 Abs. 1 | 07.01.2009 | 17.05.2009 | geändert | - |
 | § 48 | 07.01.2009 | 17.05.2009 | aufgehoben | - |
-| § 52 | 12.11.2008 | 01.02.2009 | eingefügt | - |
+| § 52 Abs. 1 | 12.11.2008 | 01.02.2009 | geändert | - |
+| § 52 Abs. 2 | 17.10.2012 | 01.02.2013 | geändert | - |
+| § 52 Abs. 3 | 17.10.2012 | 01.02.2013 | geändert | - |
+| § 52 Abs. 4 | 17.10.2012 | 01.02.2013 | geändert | - |
+| § 52 Abs. 5 | 12.11.2008 | 01.02.2009 | geändert | - |
 | § 55 | 12.11.2008 | 01.02.2009 | eingefügt | - |
+| § 63 Abs. 2 | 11.05.2011 | 01.02.2013 | geändert | - |
+| § 63 Abs. 3 | 11.05.2011 | 01.02.2013 | eingefügt | - |
+| § 63a | 11.05.2011 | 01.02.2013 | eingefügt | - |
+| § 67 | 11.05.2011 | 01.02.2013 | totalrevidiert | - |
 | § 68 | 14.03.2012 | 01.04.2012 | totalrevidiert | - |
+| § 70 | 11.05.2011 | 01.02.2013 | totalrevidiert | - |
 | § 71 Abs. 1, lit. b) | 14.03.2012 | 01.04.2012 | geändert | - |
-| § 85 Abs. 1, lit. e) | 11.02.2009 | 01.01.2010 | eingefügt | - |
+| § 72 Abs. 2 | 11.05.2011 | 01.02.2013 | geändert | - |
+| § 72 Abs. 3 | 11.05.2011 | 01.02.2013 | eingefügt | - |
+| § 82 Abs. 2 | 11.05.2011 | 01.02.2013 | geändert | - |
+| Titel (4.)IV. | 17.10.2012 | 01.02.2013 | geändert | - |
+| § 85 | 17.10.2012 | 01.02.2013 | totalrevidiert | - |
+| § 88 | 17.10.2012 | 01.02.2013 | aufgehoben | - |
 
 [^1]: SG 111.100.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
