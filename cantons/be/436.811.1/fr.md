@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811.1"
 title: "Statut der Berner Fachhochschule"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/113864/fr"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/113867/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20985"
 format: "pdf"
 ---
@@ -28,6 +28,8 @@ Falkenplatz 24
 Appendice
 30.6.2011 St
 ROB 11–88; en vigueur dès le 1. 8. 2011
-Modification
+Modifications
 27.10.2011 St
 ROB 12–1; en vigueur dès le 1. 1. 2012
+29.1.2013 St
+ROB 13–33; en vigueur dès le 1. 2. 2013

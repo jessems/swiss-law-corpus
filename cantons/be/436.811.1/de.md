@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811.1"
 title: "Statut der Berner Fachhochschule"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/113864/de"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/113867/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20985"
 format: "pdf"
 ---
@@ -30,3 +30,5 @@ BAG 11–88, in Kraft am 1. 8. 2011
 Änderungen
 27.10.2011 St
 BAG 12–1, in Kraft am 1. 1. 2012
+29.1.2013 St
+BAG 13–33, in Kraft am 1. 2. 2013
