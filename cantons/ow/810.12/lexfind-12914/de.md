@@ -3,134 +3,102 @@ jurisdiction: "OW"
 number: "810.12"
 title: "Verordnung über eine Fachstelle für Gesellschaftsfragen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/66490/de"
+version: "2013-02-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/810.12/versions/556/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12914"
-format: "pdf"
+format: "lexwork"
 ---
 
 810.12
-Verordnung
-über eine Fachstelle für Gesellschaftsfragen
-vom 11. März 20101
+
+Verordnung<br>über eine Fachstelle für Gesellschaftsfragen
+
+vom 11.03.2010 (Stand 01.02.2013)
 
 Der Kantonsrat des Kantons Obwalden,
-in Ausführung des Bundesgesetzes über die Ausländerinnen und Ausländer
-(AuG) vom 16. Dezember 20052, von Artikel 4 Absatz 1 Buchstabe a des
-Gesundheitsgesetzes vom 20. Oktober 19913 und von Artikel 1 des
-Gesetzes über die Jugendhilfe vom 2. Dezember 19734,
-gestützt auf Artikel 72 Ziffer 1 und 2 der Kantonsverfassung vom 19. Mai
-19685,
+
+in Ausführung des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 2005[^1], von Artikel 4 Absatz 1 Buchstabe a des Gesundheitsgesetzes vom 20. Oktober 1991[^2] und von Artikel 9 des Kinder- und Jugendförderungsgesetzes vom 6. Dezember 2012[^3],
+
+gestützt auf Artikel 72 Ziffer 1 und 2 der Kantonsverfassung vom 19. Mai 1968[^4], \*
+
 beschliesst:
 
-I. Allgemeines
-Art. 1
+# 1. Allgemeines
 
-Zweck und Geltungsbereich
+###### Art. 1 Zweck und Geltungsbereich
 
-1
+<sup>1</sup> Der Kanton führt zur Stärkung der Beratung und der Präventionsarbeit eine Fachstelle für Gesellschaftsfragen.
 
-Der Kanton führt zur Stärkung der Beratung und der Präventionsarbeit eine
-Fachstelle für Gesellschaftsfragen.
+<sup>2</sup> Die Fachstelle für Gesellschaftsfragen ermöglicht eine vernetzte und koordinierte Bearbeitung gesellschaftspolitisch relevanter Themen, die sich an übergeordneten und bereichsübergreifenden Zielsetzungen orientiert.
 
-2
+###### Art. 2 Aufgaben a. Themenbereiche
 
-Die Fachstelle für Gesellschaftsfragen ermöglicht eine vernetzte und
-koordinierte Bearbeitung gesellschaftspolitisch relevanter Themen, die sich
-an übergeordneten und bereichsübergreifenden Zielsetzungen orientiert.
-Art. 2
+<sup>1</sup> In der Fachstelle für Gesellschaftsfragen sind insbesondere folgende Themenbereiche zusammengefasst:
 
-Aufgaben
-a. Themenbereiche
+- a. Familienförderung;
+- b. \* Kinder- und Jugendförderung;
+- c. Gesundheitsförderung;
+- d. Integration;
+- e. Gleichstellung von Frau und Mann.
 
-In der Fachstelle für Gesellschaftsfragen sind insbesondere folgende
-Themenbereiche zusammengefasst:
-a. Familienförderung,
-b. Jugendförderung,
-c. Gesundheitsförderung,
-d. Integration,
-e. Gleichstellung von Frau und Mann.
-Art. 3
+###### Art. 3 b. Aufgabenerfüllung
 
-b. Aufgabenerfüllung
+<sup>1</sup> Die Fachstelle für Gesellschaftsfragen berät die Bevölkerung sowie kantonale und kommunale Behörden in gesellschaftspolitischen Fragen. Weiter initiiert sie gemeinsam mit Partnern Präventionsprojekte und ist für deren Umsetzung besorgt.
 
-1
+<sup>2</sup> Sie ist die kantonale Ansprechstelle für Integrationsfragen (Art. 57 Abs. 3 AuG).
 
-Die Fachstelle für Gesellschaftsfragen berät die Bevölkerung sowie
-kantonale und kommunale Behörden in gesellschaftspolitischen Fragen.
-Weiter initiiert sie gemeinsam mit Partnern Präventionsprojekte und ist für
-deren Umsetzung besorgt.
+# 2. Organisation
 
-2
+###### Art. 4 Unterstellung
 
-Sie ist die kantonale Ansprechstelle für Integrationsfragen (Art. 57 Abs. 3
-AuG).
+<sup>1</sup> Die Fachstelle für Gesellschaftsfragen ist dem Sicherheits- und Justizdepartement unterstellt.
 
-1
-2
-3
-4
-5
+<sup>2</sup> Beratungsstellen wie die Jugend- und Familienberatung und die Suchtberatung sind in der Fachstelle für Gesellschaftsfragen eingegliedert.
 
-ABl 2010, 568
-SR 142.20
-GDB 810.1
-GDB 874.1
-GDB 101
+###### Art. 5 Kommission für Gesellschaftsfragen
 
-Verordnung über eine Fachstelle für Gesellschaftsfragen
+<sup>1</sup> Der Regierungsrat ernennt eine Kommission für Gesellschaftsfragen mit sieben Mitgliedern. Er bestimmt das Präsidium.
 
-810.12
+<sup>2</sup> Die Kommission hat unterstützende und beratende Funktion. Die Leitung der Fachstelle für Gesellschaftsfragen nimmt von Amtes wegen an ihren Sitzungen teil.
 
-II. Organisation
-Art. 4
+# 3. Schlussbestimmungen
 
-Unterstellung
+###### Art. 6 Aufhebung bisherigen Rechts
 
-1
+<sup>1</sup> ...[^5]
 
-Die Fachstelle für Gesellschaftsfragen
-Justizdepartement unterstellt.
+###### Art. 7 Inkrafttreten
 
-ist
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-dem
+**Informationen zum Erlass**
 
-Sicherheits-
+Ursprüngliche Fundstelle: OGS 2010, 17
 
-und
+geändert durch
 
-2
+- das Kinder- und Jugendförderungsgesetz vom 6. Dezember 2012, in Kraft seit 1. Februar 2013 (OGS 2012, 69, OGS 2013, 2)
 
-Beratungsstellen wie die Jugend- und Familienberatung und die
-Suchtberatung sind in der Fachstelle für Gesellschaftsfragen eingegliedert.
-Art. 5
+OGS 2010, 17
 
-Kommission für Gesellschaftsfragen
+# Änderungstabelle - Nach Beschluss
 
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 11.03.2010 | 01.01.2011 | Erlass | Erstfassung | OGS 2010, 17 |
+| 06.12.2012 | 01.02.2013 | Ingress | geändert | OGS 2012, 69 |
+| 06.12.2012 | 01.02.2013 | Art. 2 Abs. 1, b. | geändert | OGS 2012, 69 |
 
-Der Regierungsrat ernennt eine Kommission für Gesellschaftsfragen mit
-sieben Mitgliedern. Er bestimmt das Präsidium.
+# Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.03.2010 | 01.01.2011 | Erstfassung | OGS 2010, 17 |
+| Ingress | 06.12.2012 | 01.02.2013 | geändert | OGS 2012, 69 |
+| Art. 2 Abs. 1, b. | 06.12.2012 | 01.02.2013 | geändert | OGS 2012, 69 |
 
-Die Kommission hat unterstützende und beratende Funktion. Die Leitung
-der Fachstelle für Gesellschaftsfragen nimmt von Amtes wegen an ihren
-Sitzungen teil.
-
-III. Schlussbestimmungen
-Art. 6
-
-Aufhebung bisherigen Rechts
-
-Art. 27 Abs. 2 der Verordnung zum Ausländerrecht6 wird aufgehoben.
-Art. 7
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2011 in Kraft.
-
-6
-
-GDB 113.21
+[^1]: SR 142.20
+[^2]: GDB 810.1
+[^3]: GDB 874.1
+[^4]: GDB 101.0
+[^5]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2010, 17 konsultiert werden
