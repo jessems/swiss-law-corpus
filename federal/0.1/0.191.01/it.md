@@ -4,8 +4,8 @@ sr: "0.191.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/435_431_431"
 title: "Convenzione di Vienna del 18 aprile 1961 sulle relazioni diplomatiche"
 lang: "it"
-version: "2009-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20090526/it/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20090526-it-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20130201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 21 giugno 19632
 Istrumento di ratificazione depositato dalla Svizzera il 30 ottobre 1963
 Entrata in vigore per la Svizzera il 24 aprile 1964
 
-(Stato 26 maggio 2009)
+(Stato 1° febbraio 2013)
 
 Gli Stati Parte alla presente Convenzione,
 memori che fino dall’antichità i popoli di ogni paese riconoscono lo stato degli
@@ -715,7 +715,7 @@ Fatto a Vienna, il diciotto aprile millenovecentosessantuno.
 
 Relazioni diplomatiche
 
-Campo di applicazione il 26 maggio 20095
+Campo d’applicazione il 1° febbraio 20135
 Stati partecipanti
 
 Ratifica
@@ -760,8 +760,6 @@ Cile
 Cina*
 Cipro
 Colombia
-Comore
-Congo (Brazzaville)
 
 6 ottobre
 8 febbraio
@@ -800,8 +798,6 @@ Congo (Brazzaville)
 25 novembre
 10 settembre
 5 aprile
-27 settembre
-11 marzo
 
 5
 
@@ -846,8 +842,6 @@ Entrata in vigore
 1975 A
 1968 A
 1973
-2004 A
-1963 A
 
 5 novembre
 9 marzo
@@ -886,11 +880,6 @@ Entrata in vigore
 25 dicembre
 10 ottobre
 5 maggio
-27 ottobre
-24 aprile
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
 
 1965
 1988
@@ -929,8 +918,12 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1975
 1968
 1973
-2004
-1964
+
+Completa quelli in RU 1974 1161, 1976 1462, 1977 1408, 1979 557, 1980 327,
+1981 2059, 1982 2075, 1984 412 1535, 1985 1258, 1987 416, 1988 1606, 1991 896,
+1993 2346, 2003 2414, 2006 4427, 2009 3183 e 2013 473.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.191.01
 
@@ -943,6 +936,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Comore
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
@@ -985,9 +980,9 @@ India
 Indonesia
 Iran
 Iraq*
-Irlanda**
-Islanda
 
+27 settembre
+11 marzo
 19 luglio
 29 ottobre
 28 dicembre
@@ -1030,11 +1025,11 @@ Islanda
 4 giugno
 3 febbraio
 15 ottobre
-10 maggio
-18 maggio
 
 Entrata in vigore
 
+2004 A
+1963 A
 1965
 1980 A
 1970
@@ -1077,9 +1072,11 @@ Entrata in vigore
 1982 A
 1965
 1963
-1967
-1971 A
 
+27 ottobre
+2004
+24 aprile
+1964
 18 agosto
 1965
 28 novembre 1980
@@ -1153,10 +1150,6 @@ Entrata in vigore
 1965
 24 aprile
 1964
-9 giugno
-1967
-17 giugno
-1971
 17
 
 0.191.01
@@ -1170,6 +1163,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Irlanda**
+Islanda
 Isole Marshall
 Israele
 Italia
@@ -1212,9 +1207,9 @@ Nicaragua
 Niger
 Nigeria
 Norvegia
-Nuova Zelanda**
-Oman
 
+10 maggio
+18 maggio
 9 agosto
 11 agosto
 25 giugno
@@ -1257,13 +1252,13 @@ Oman
 5 dicembre
 19 giugno
 24 ottobre
-23 settembre
-31 maggio
 
 18
 
 Entrata in vigore
 
+1967
+1971 A
 1991 A
 1970
 1969
@@ -1306,9 +1301,11 @@ Entrata in vigore
 1962 A
 1967
 1967
-1970
-1974 A
 
+9 giugno
+1967
+17 giugno
+1971
 8 settembre 1991
 10 settembre 1970
 25 luglio
@@ -1381,10 +1378,6 @@ Entrata in vigore
 19 luglio
 1967
 23 novembre 1967
-23 ottobre
-1970
-30 giugno
-1974
 
 0.191.01
 
@@ -1397,9 +1390,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Paesi Bassia * **
-Antille olandesi
+Entrata in vigore
+
+Nuova Zelanda**
+Oman
+Paesi Bassi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
 Panama
 Papua Nuova Guinea
@@ -1413,6 +1413,7 @@ Rep. Centrafricana
 Romania
 Ruanda
 Russia**
+Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Samoa
@@ -1435,16 +1436,33 @@ Sudafrica
 Sudan*
 Suriname
 Svezia
-Svizzera
-Swaziland
-Tagikistan
-Taiwan (Taipei cinese)
-Tanzania**
-Thailandia**
+
+23 settembre
+31 maggio
+
+1970
+1974 A
+
+23 ottobre
+30 giugno
+
+1970
+1974
 
 7 settembre
 7 settembre
-1° gennaio
+
+1984 A
+1984 A
+
+7 ottobre
+7 ottobre
+
+1984
+1984
+
+7 settembre
+7 settembre
 29 marzo
 4 dicembre
 4 dicembre
@@ -1458,6 +1476,7 @@ Thailandia**
 15 novembre
 15 aprile
 25 marzo
+6 luglio
 27 agosto
 27 aprile
 26 ottobre
@@ -1480,18 +1499,9 @@ Thailandia**
 13 aprile
 28 ottobre
 21 marzo
-30 ottobre
-25 aprile
-6 maggio
-19 dicembre
-5 novembre
-23 gennaio
-
-Entrata in vigore
 
 1984 A
 1984 A
-1986 A
 1962
 1963
 1975 S
@@ -1505,6 +1515,7 @@ Entrata in vigore
 1968
 1964 A
 1964
+2010 A
 1986 S
 1999 S
 1987 A
@@ -1527,16 +1538,9 @@ Entrata in vigore
 1981 A
 1992 A
 1967
-1963
-1969 A
-1996 A
-1969
-1962
-1985
 
 7 ottobre
 7 ottobre
-1° gennaio
 24 aprile
 24 aprile
 16 settembre
@@ -1550,6 +1554,7 @@ Entrata in vigore
 15 dicembre
 15 maggio
 24 aprile
+5 agosto
 22 febbraio
 27 ottobre
 25 novembre
@@ -1572,16 +1577,9 @@ Entrata in vigore
 13 maggio
 27 novembre
 20 aprile
-24 aprile
-25 maggio
-5 giugno
-18 gennaio
-24 aprile
-22 febbraio
 
 1984
 1984
-1986
 1964
 1964
 1975
@@ -1595,6 +1593,7 @@ Entrata in vigore
 1968
 1964
 1964
+2010
 1978
 1979
 1987
@@ -1617,12 +1616,6 @@ Entrata in vigore
 1981
 1992
 1967
-1964
-1969
-1996
-1970
-1964
-1985
 19
 
 0.191.01
@@ -1636,6 +1629,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Svizzera
+Swaziland
+Tagikistan
+Taipei cinese (Taiwan)
+Tanzania**
+Thailandia**
 Timor-Leste
 Togo
 Tonga**
@@ -1655,6 +1654,12 @@ Yemen
 Zambia
 Zimbabwe
 
+30 ottobre
+25 aprile
+6 maggio
+19 dicembre
+5 novembre
+23 gennaio
 30 gennaio
 27 novembre
 31 gennaio
@@ -1675,9 +1680,18 @@ Zimbabwe
 13 maggio
 
 *
+**
+
+20
 
 Entrata in vigore
 
+1963
+1969 A
+1996 A
+1969
+1962
+1985
 2004 A
 1970 A
 1973 S
@@ -1697,6 +1711,12 @@ Entrata in vigore
 1975 S
 1991 A
 
+24 aprile
+25 maggio
+5 giugno
+18 gennaio
+24 aprile
+22 febbraio
 29 febbraio
 27 dicembre
 4 giugno
@@ -1717,15 +1737,17 @@ Entrata in vigore
 12 giugno
 
 Riserve e dichiarazioni.
-
-** Obiezioni.
-
-Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. I testi originali
-si possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
+Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali
+si possono consultare sotto: http://treaties.un.org/ od ottenere presso il DDIP/DFAE,
 Sezione trattati internazionali, 3003 Berna.
 
-20
-
+1964
+1969
+1996
+1970
+1964
+1985
 2004
 1970
 1970

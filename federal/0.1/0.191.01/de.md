@@ -4,8 +4,8 @@ sr: "0.191.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/435_431_431"
 title: "Wiener Übereinkommen vom 18. April 1961 über diplomatische Beziehungen"
 lang: "de"
-version: "2009-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20090526/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20090526-de-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20130201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 21. Juni 19632
 Schweizerische Ratifikationsurkunde hinterlegt am 30. Oktober 1963
 In Kraft getreten für die Schweiz am 24. April 1964
 
-(Stand am 26. Mai 2009)
+(Stand am 1. Februar 2013)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk dessen, dass die Völker aller Staaten von alters her die besondere Stellung
@@ -289,15 +289,16 @@ Entsendestaat den Erwerb der für dessen Mission in seinem Hoheitsgebiet benöti
 Art. 22
 1. Die Räumlichkeiten der Mission sind unverletzlich. Vertreter des Empfangsstaats
 dürfen sie nur mit Zustimmung des Missionschefs betreten.
-2. Der Empfangsstaat hat die besondere Pflicht, alle geeigneten Massnahmen zu
-treffen, um die Räumlichkeiten der Mission vor jedem Eindringen und jeder Beschädigung zu schützen und um zu verhindern, dass der Friede der Mission gestört
-oder ihre Würde beeinträchtigt wird.
+
 6
 
 Wiener Übereinkommen
 
 0.191.01
 
+2. Der Empfangsstaat hat die besondere Pflicht, alle geeigneten Massnahmen zu
+treffen, um die Räumlichkeiten der Mission vor jedem Eindringen und jeder Beschädigung zu schützen und um zu verhindern, dass der Friede der Mission gestört
+oder ihre Würde beeinträchtigt wird.
 3. Die Räumlichkeiten der Mission, ihre Einrichtung und die sonstigen darin befindlichen Gegenstände sowie die Beförderungsmittel der Mission geniessen Immunität
 von jeder Durchsuchung, Beschlagnahme, Pfändung oder Vollstreckung.
 Art. 23
@@ -326,9 +327,6 @@ amtlichen Zwecke. Die Mission kann sich im Verkehr mit der Regierung, den andere
 aller geeigneten Mittel einschliesslich diplomatischer Kuriere und verschlüsselter
 Nachrichten bedienen. Das Errichten und Betreiben einer Funksendeanlage ist der
 Mission jedoch nur mit Zustimmung des Empfangsstaats gestattet.
-2. Die amtliche Korrespondenz der Mission ist unverletzlich. Als «amtliche Korrespondenz» gilt die gesamte Korrespondenz, welche die Mission und ihre Aufgaben
-betrifft.
-3. Das diplomatische Kuriergepäck darf weder geöffnet noch zurückgehalten werden.
 
 7
 
@@ -336,6 +334,9 @@ betrifft.
 
 Diplomatische Beziehungen
 
+2. Die amtliche Korrespondenz der Mission ist unverletzlich. Als «amtliche Korrespondenz» gilt die gesamte Korrespondenz, welche die Mission und ihre Aufgaben
+betrifft.
+3. Das diplomatische Kuriergepäck darf weder geöffnet noch zurückgehalten werden.
 4. Gepäckstücke, die das diplomatische Kuriergepäck bilden, müssen äusserlich
 sichtbar als solches gekennzeichnet sein; sie dürfen nur diplomatische Schriftstücke
 oder für den amtlichen Gebrauch bestimmte Gegenstände enthalten.
@@ -363,9 +364,6 @@ Art. 30
 1. Die Privatwohnung des diplomatischen Vertreters geniesst dieselbe Unverletzlichkeit und denselben Schutz wie die Räumlichkeiten der Mission.
 2. Seine Papiere, seine Korrespondenz und – vorbehaltlich des Artikels 31 Ziffer 3 –
 sein Vermögen ist ebenfalls unverletzlich.
-Art. 31
-1. Der diplomatische Vertreter geniesst Immunität von der Strafgerichtsbarkeit des
-Empfangsstaats. Ferner steht ihm Immunität von dessen Zivil- und Verwaltungsgerichtsbarkeit zu; ausgenommen hiervon sind folgende Fälle:
 
 8
 
@@ -373,6 +371,9 @@ Wiener Übereinkommen
 
 0.191.01
 
+Art. 31
+1. Der diplomatische Vertreter geniesst Immunität von der Strafgerichtsbarkeit des
+Empfangsstaats. Ferner steht ihm Immunität von dessen Zivil- und Verwaltungsgerichtsbarkeit zu; ausgenommen hiervon sind folgende Fälle:
 a.
 
 dingliche Klagen in Bezug auf privates, im Hoheitsgebiet des Empfangsstaats gelegenes unbewegliches Vermögen, es sei denn, dass der diplomatische Vertreter dieses im Auftrag des Entsendestaats für die Zwecke der Mission im Besitz hat,
@@ -408,6 +409,13 @@ Dienste für den Entsendestaat von den im Empfangsstaat geltenden Vorschriften
 über soziale Sicherheit befreit.
 2. Die in Ziffer 1 vorgesehene Befreiung gilt auch für private Hausangestellte, die
 ausschliesslich bei einem diplomatischen Vertreter beschäftigt sind, sofern sie
+
+9
+
+0.191.01
+
+Diplomatische Beziehungen
+
 a.
 
 weder Angehörige des Empfangsstaats noch in demselben ständig ansässig
@@ -417,12 +425,6 @@ b.
 
 den im Entsendestaat oder in einem dritten Staat geltenden Vorschriften über
 soziale Sicherheit unterstehen.
-
-9
-
-0.191.01
-
-Diplomatische Beziehungen
 
 3. Beschäftigt ein diplomatischer Vertreter Personen, auf welche die in Ziffer 2
 vorgesehene Befreiung keine Anwendung findet, so hat er die Vorschriften über
@@ -468,10 +470,6 @@ jedoch vorbehaltlich des Artikels 23.
 Art. 35
 Der Empfangsstaat befreit diplomatische Vertreter von allen persönlichen Dienstleistungen, von allen öffentlichen Dienstleistungen jeder Art und von militärischen
 Auflagen wie zum Beispiel Beschlagnahmen, Kontributionen und Einquartierungen.
-Art. 36
-1. Nach Massgabe seiner geltenden Gesetze und anderen Rechtsvorschriften gestattet der Empfangsstaat die Einfuhr der nachstehend genannten Gegenstände und
-befreit sie von allen Zöllen, Steuern und ähnlichen Abgaben mit Ausnahme von
-Gebühren für Einlagerung, Beförderung und ähnliche Dienstleistungen:
 
 10
 
@@ -479,6 +477,10 @@ Wiener Übereinkommen
 
 0.191.01
 
+Art. 36
+1. Nach Massgabe seiner geltenden Gesetze und anderen Rechtsvorschriften gestattet der Empfangsstaat die Einfuhr der nachstehend genannten Gegenstände und
+befreit sie von allen Zöllen, Steuern und ähnlichen Abgaben mit Ausnahme von
+Gebühren für Einlagerung, Beförderung und ähnliche Dienstleistungen:
 a.
 
 Gegenstände für den amtlichen Gebrauch der Mission;
@@ -489,7 +491,7 @@ Gegenstände für den persönlichen Gebrauch des diplomatischen Vertreters
 oder eines zu seinem Haushalt gehörenden Familienmitglieds, einschliesslich der für seine Einrichtung vorgesehenen Gegenstände.
 
 2. Der diplomatische Vertreter geniesst Befreiung von der Kontrolle seines persönlichen Gepäcks, sofern nicht triftige Gründe für die Vermutung vorliegen, dass es
-Gegenstände enthält, für weiche die in Ziffer 1 erwähnten Befreiungen nicht gelten
+Gegenstände enthält, für welche die in Ziffer 1 erwähnten Befreiungen nicht gelten
 oder deren Ein- oder Ausfuhr nach dem Recht des Empfangsstaats verboten oder
 durch Quarantänevorschriften geregelt ist. In solchen Fällen darf die Kontrolle nur in
 Anwesenheit des diplomatischen Vertreters oder seines ermächtigten Vertreters
@@ -512,16 +514,17 @@ von Steuern und sonstigen Abgaben auf die Bezüge, die sie auf Grund ihres Arbei
 dem vom Empfangsstaat zugelassenen Umfang zu. Der Empfangsstaat darf jedoch
 seine Hoheitsgewalt über diese Personen nur so ausüben, dass er die Mission bei der
 Wahrnehmung ihrer Aufgaben nicht ungebührlich behindert.
-Art. 38
-1. Soweit der Empfangsstaat nicht zusätzliche Vorrechte und Immunitäten gewährt,
-geniesst ein diplomatischer Vertreter, der Angehöriger dieses Staates oder in demselben ständig ansässig ist, Immunität von der Gerichtsbarkeit und Unverletzlichkeit
-lediglich in Bezug auf seine in Ausübung seiner dienstlichen Tätigkeit vorgenommenen Amtshandlungen.
+
 11
 
 0.191.01
 
 Diplomatische Beziehungen
 
+Art. 38
+1. Soweit der Empfangsstaat nicht zusätzliche Vorrechte und Immunitäten gewährt,
+geniesst ein diplomatischer Vertreter, der Angehöriger dieses Staates oder in demselben ständig ansässig ist, Immunität von der Gerichtsbarkeit und Unverletzlichkeit
+lediglich in Bezug auf seine in Ausübung seiner dienstlichen Tätigkeit vorgenommenen Amtshandlungen.
 2. Anderen Mitgliedern des Personals der Mission und privaten Hausangestellten,
 die Angehörige des Empfangsstaats oder in demselben ständig ansässig sind, stehen
 Vorrechte und Immunitäten nur in dem vom Empfangsstaat zugelassenen Umfang
@@ -551,17 +554,16 @@ Art. 40
 1. Reist ein diplomatischer Vertreter, um sein Amt anzutreten oder um auf seinen
 Posten oder in seinen Heimatstaat zurückzukehren, durch das Hoheitsgebiet eines
 dritten Staates, oder befindet er sich im Hoheitsgebiet dieses Staates, der erforderlichenfalls seinen Pass mit einem Sichtvermerk versehen hat, so gewährt ihm dieser
-Staat Unverletzlichkeit und alle sonstigen für seine sichere Durchreise oder Rückkehr erforderlichen Immunitäten. Das gleiche gilt, wenn Familienangehörige des
-diplomatischen Vertreters, denen Vorrechte und Immunitäten zustehen, ihn begleiten
-oder wenn sie getrennt von ihm reisen, um sich zu ihm zu begeben oder in ihren
-Heimatstaat zurückzukehren.
-
 12
 
 Wiener Übereinkommen
 
 0.191.01
 
+Staat Unverletzlichkeit und alle sonstigen für seine sichere Durchreise oder Rückkehr erforderlichen Immunitäten. Das gleiche gilt, wenn Familienangehörige des
+diplomatischen Vertreters, denen Vorrechte und Immunitäten zustehen, ihn begleiten
+oder wenn sie getrennt von ihm reisen, um sich zu ihm zu begeben oder in ihren
+Heimatstaat zurückzukehren.
 2. Unter den Voraussetzungen der Ziffer 1 dürfen dritte Staaten auch die Reise von
 Mitgliedern des Verwaltungs- und technischen Personals und des dienstlichen Hauspersonals einer Mission sowie ihrer Familienangehörigen durch ihr Hoheitsgebiet
 nicht behindern.
@@ -586,6 +588,12 @@ Ein diplomatischer Vertreter. darf im Empfangsstaat keinen freien Beruf und kein
 gewerbliche Tätigkeit ausüben, die auf persönlichen Gewinn gerichtet sind.
 Art. 43
 Die dienstliche Tätigkeit eines diplomatischen Vertreters wird unter anderem dadurch beendet,
+13
+
+0.191.01
+
+Diplomatische Beziehungen
+
 a.
 
 dass der Entsendestaat dem Empfangsstaat die Beendigung der dienstlichen
@@ -596,11 +604,6 @@ b.
 dass der Empfangsstaat dem Entsendestaat notifiziert, er lehne es gemäss
 Artikel 9 Ziffer 2 ab, den diplomatischen Vertreter als Mitglied der Mission
 anzuerkennen.
-13
-
-0.191.01
-
-Diplomatische Beziehungen
 
 Art. 44
 Der Empfangsstaat gewährt, auch im Fall eines bewaffneten Konflikts, den Personen, die Vorrechte und Immunitäten geniessen und nicht seine Angehörigen sind,
@@ -634,6 +637,9 @@ Art. 47
 1. Bei der Anwendung dieses Übereinkommens unterlässt der Empfangsstaat jede
 diskriminierende Behandlung von Staaten.
 2. Es gilt jedoch nicht als Diskriminierung,
+
+14
+
 a.
 
 wenn der Empfangsstaat eine Bestimmung dieses Übereinkommens deshalb
@@ -645,16 +651,13 @@ b.
 wenn Staaten auf Grund von Gewohnheit oder Vereinbarung einander eine
 günstigere Behandlung gewähren als es nach diesem Übereinkommen erforderlich ist.
 
-Art. 48
-Dieses Übereinkommen liegt für alle Mitgliedstaaten der Vereinten Nationen oder
-ihrer Spezialorganisationen, für Vertragsstaaten des Statuts des Internationalen
-
-14
-
 Wiener Übereinkommen
 
 0.191.01
 
+Art. 48
+Dieses Übereinkommen liegt für alle Mitgliedstaaten der Vereinten Nationen oder
+ihrer Spezialorganisationen, für Vertragsstaaten des Statuts des Internationalen
 Gerichtshofs4 und für jeden anderen Staat, den die Generalversammlung der Vereinten Nationen einlädt, Vertragspartei des Übereinkommens zu werden, wie folgt zur
 Unterzeichnung auf: bis zum 31. Oktober 1961 im österreichischen Bundesministerium für Auswärtige Angelegenheiten und danach bis zum 31. März 1962 am Sitz
 der Vereinten Nationen in New York.
@@ -672,6 +675,9 @@ dreissigsten Tag nach Hinterlegung seiner eigenen Ratifikations- oder Beitrittsu
 Art. 52
 Der Generalsekretär der Vereinten Nationen notifiziert allen Staaten, die einer der in
 Artikel 48 bezeichneten vier Kategorien angehören,
+
+4
+
 a.
 
 die Unterzeichnungen dieses Übereinkommens und die Hinterlegung der Ratifikations- oder Beitrittsurkunden gemäss den Artikeln 48, 49 und 50;
@@ -679,14 +685,6 @@ die Unterzeichnungen dieses Übereinkommens und die Hinterlegung der Ratifikatio
 b.
 
 den Tag, an dem dieses Übereinkommen gemäss Artikel 5 1 in Kraft tritt.
-
-Art. 53
-Die Urschrift dieses Übereinkommens, dessen chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird beim
-Generalsekretär der Vereinten Nationen hinterlegt; dieser übermittelt allen Staaten,
-die einer der in Artikel 48 bezeichneten vier Kategorien angehören, beglaubigte
-Abschriften.
-
-4
 
 SR 0.193.501
 
@@ -696,6 +694,11 @@ SR 0.193.501
 
 Diplomatische Beziehungen
 
+Art. 53
+Die Urschrift dieses Übereinkommens, dessen chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird beim
+Generalsekretär der Vereinten Nationen hinterlegt; dieser übermittelt allen Staaten,
+die einer der in Artikel 48 bezeichneten vier Kategorien angehören, beglaubigte
+Abschriften.
 Zu Urkund dessen haben die unterzeichneten, von ihren Regierungen hierzu gehörig
 befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 Geschehen zu Wien am achtzehnten April neunzehnhunderteinundsechzig.
@@ -707,7 +710,7 @@ Geschehen zu Wien am achtzehnten April neunzehnhunderteinundsechzig.
 
 Wiener Übereinkommen
 
-Geltungsbereich am 26. Mai 20095
+Geltungsbereich am 1. Februar 20135
 Vertragsstaaten
 
 Ratifikation
@@ -746,15 +749,12 @@ Burkina Faso
 Burundi
 Chile
 China*
-China (Taiwan)
+Chinesisches Taipei (Taiwan)
 Costa Rica
 Côte d’Ivoire
 Dänemark**
 Deutschland* **
 Dominica
-Dominikanische Republik
-Dschibuti
-Ecuador
 
 6. Oktober
 1965 B
@@ -818,10 +818,6 @@ Ecuador
 1968
 11. November 1964
 24. November 1987 N
-14. Januar
-1964
-2. November 1978 B
-21. September 1964
 
 5. November 1965
 9. Juli
@@ -883,16 +879,13 @@ Ecuador
 1. November 1968
 11. Dezember 1964
 3. November 1978
-24. April
-1964
-2. Dezember 1978
-21. Oktober
-1964
 
 5
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1974 1162, 1976 1462, 1977 1408, 1979 557, 1980 327, 1981 2059, 1982 2075,
+1984 412 1535, 1985 1258, 1987 416, 1988 1606, 1991 896, 1993 2346, 2003 2414,
+2006 4427, 2009 3183 und 2013 473. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 17
 
@@ -908,6 +901,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dominikanische Republik
+Dschibuti
+Ecuador
 El Salvador
 Eritrea
 Estland
@@ -936,7 +932,7 @@ Israel
 Italien
 Jamaika
 Japan* **
-Jemen*
+Jemen
 Jordanien
 Kambodscha*
 Kamerun
@@ -949,10 +945,11 @@ Kirgisistan
 Kiribati
 Kolumbien
 Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Nord-)
 
+14. Januar
+1964
+2. November 1978 B
+21. September 1964
 9. Dezember 1965 B
 14. Januar
 1997 B
@@ -988,8 +985,7 @@ Korea (Nord-)
 1965 B
 4. Juni
 1982 B
-15. Oktober
-1963
+15. Oktober 1963
 3. Februar
 1965
 10. Mai
@@ -1028,13 +1024,12 @@ Korea (Nord-)
 5. April
 1973
 27. September 2004 B
-11. März
-1963 B
-19. Juli
-1965
-29. Oktober
-1980 B
 
+24. April
+1964
+2. Dezember 1978
+21. Oktober
+1964
 8. Januar
 1966
 13. Februar
@@ -1110,11 +1105,6 @@ Korea (Nord-)
 1973
 27. Oktober
 2004
-24. April
-1964
-18. August
-1965
-28. November 1980
 
 18
 
@@ -1130,6 +1120,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
@@ -1168,13 +1161,15 @@ Nepal*
 Neuseeland**
 Nicaragua
 Niederlande* **
-Niger
-Nigeria
-Norwegen
-Oman
-Österreich
-Pakistan
+Aruba
+Curaçao
 
+11. März
+1963 B
+19. Juli
+1965
+29. Oktober
+1980 B
 28. Dezember 1970
 12. Oktober
 1992 N
@@ -1241,18 +1236,14 @@ Pakistan
 31. Oktober
 1975 B
 7. September 1984 B
-5. Dezember 1962 B
-19. Juni
-1967
-24. Oktober
-1967
-31. Mai
-1974 B
-28. April
-1966
-29. März
-1962
+7. September 1984 B
+7. September 1984 B
 
+24. April
+1964
+18. August
+1965
+28. November 1980
 27. Januar
 1971
 8. Oktober
@@ -1320,31 +1311,26 @@ Pakistan
 30. November 1975
 7. Oktober
 1984
-24. April
-1964
-19. Juli
-1967
-23. November 1967
-30. Juni
-1974
-28. Mai
-1966
-24. April
-1964
+7. Oktober
+1984
+7. Oktober
+1984
+
 19
 
 0.191.01
 
-Diplomatische Beziehungen
-
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
+Niger
+Nigeria
+Norwegen
+Oman
+Österreich
+Pakistan
 Panama
 Papua-Neuguinea
 Paraguay
@@ -1373,23 +1359,36 @@ Slowenien
 Somalia
 Spanien
 Sri Lanka
+St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan*
 Suriname
-Swasiland
-Syrien*
-Tadschikistan
-Tansania**
-Thailand**
-Timor-Leste
-Togo
-Tonga**
-Trinidad und Tobago
-Tschad
-Tschechische Republik
 
+20
+
+Diplomatische Beziehungen
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+7. September 1984 B
+7. September 1984 B
+5. Dezember 1962 B
+19. Juni
+1967
+24. Oktober
+1967
+31. Mai
+1974 B
+28. April
+1966
+29. März
+1962
 4. Dezember 1963
 4. Dezember 1975 N
 23. Dezember 1969 B
@@ -1414,8 +1413,7 @@ Tschechische Republik
 1981 B
 21. März
 1967
-30. Oktober
-1963
+30. Oktober 1963
 12. Oktober
 1972
 12. März
@@ -1437,6 +1435,8 @@ Tschechische Republik
 21. November 1967 B
 2. Juni
 1978
+6. Juli
+2010 B
 27. August
 1986 N
 27. April
@@ -1447,26 +1447,22 @@ Tschechische Republik
 1981 B
 28. Oktober
 1992 B
-25. April
-1969 B
-4. August
-1978 B
-6. Mai
-1996 B
-5. November 1962
-23. Januar
-1985
-30. Januar
-2004 B
-27. November 1970 B
-31. Januar
-1973 N
-19. Oktober
-1965 B
-3. November 1977 B
-22. Februar
-1993 N
 
+7. Oktober
+1984
+7. Oktober
+1984
+24. April
+1964
+19. Juli
+1967
+23. November 1967
+30. Juni
+1974
+28. Mai
+1966
+24. April
+1964
 24. April
 1964
 16. September 1975
@@ -1517,6 +1513,8 @@ Tschechische Republik
 21. Dezember 1967
 2. Juli
 1978
+5. August
+2010
 22. Februar
 1978
 27. Oktober
@@ -1525,26 +1523,6 @@ Tschechische Republik
 13. Mai
 1981
 27. November 1992
-25. Mai
-1969
-3. September 1978
-5. Juni
-1996
-24. April
-1964
-22. Februar
-1985
-29. Februar
-2004
-27. Dezember 1970
-4. Juni
-1970
-18. November 1965
-3. Dezember 1977
-1. Januar
-1993
-
-20
 
 0.191.01
 
@@ -1558,6 +1536,17 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Swasiland
+Syrien*
+Tadschikistan
+Tansania**
+Thailand**
+Timor-Leste
+Togo
+Tonga**
+Trinidad und Tobago
+Tschad
+Tschechische Republik
 Tunesien
 Türkei
 Turkmenistan
@@ -1575,6 +1564,25 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+25. April
+1969 B
+4. August
+1978 B
+6. Mai
+1996 B
+5. November 1962
+23. Januar
+1985
+30. Januar
+2004 B
+27. November 1970 B
+31. Januar
+1973 N
+19. Oktober
+1965 B
+3. November 1977 B
+22. Februar
+1993 N
 24. Januar
 1968 B
 6. März
@@ -1602,6 +1610,24 @@ Zypern
 1973
 10. September 1968 B
 
+25. Mai
+1969
+3. September 1978
+5. Juni
+1996
+24. April
+1964
+22. Februar
+1985
+29. Februar
+2004
+27. Dezember 1970
+4. Juni
+1970
+18. November 1965
+3. Dezember 1977
+1. Januar
+1993
 23. Februar
 1968
 5. April
@@ -1640,8 +1666,8 @@ Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
+Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 21
 
