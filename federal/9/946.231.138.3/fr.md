@@ -4,8 +4,8 @@ sr: "946.231.138.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/374"
 title: "Ordonnance du 1<sup>er</sup> juin 2012 instituant des mesures à l'encontre de la Guinée-Bissau"
 lang: "fr"
-version: "2012-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/374/20120616/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-374-20120616-fr-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/374/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-374-20130201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de la Guinée-Bissau
 
 946.231.138.3
 
-du 1er juin 2012 (Etat le 16 juin 2012)
+du 1er juin 2012 (Etat le 1er février 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -191,533 +191,74 @@ ordonner des saisies ou des confiscations.
 
 Section 3
 
-Entrée en vigueur
+Publication et entrée en vigueur4
 
-Art. 7
-La présente ordonnance entre en vigueur le 2 juin 2012.
+Art. 6a5
+
+Publication
+
+Le texte des annexes 1 et 2 n’est publié ni au Recueil officiel du droit fédéral (RO)
+ni au Recueil systématique du droit fédéral (RS).
+
+4
+5
+
+Nouvelle teneur selon le ch. I 14 de l’O du 19 déc. 2012 modifiant la publication des
+annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+Introduit par le ch. I 14 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 
 3
 
 946.231.138.3
+Art. 7
 
 Commerce extérieur
 
-Annexe 14
-(art. 1, al. 1, et 3, al. 1 et 2)
+Entrée en vigueur6
 
-Personnes physiques, entreprises et entités soumises
-aux mesures prévues aux art. 1 et 3
-Nom (et alias éventuels)
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-1.
-
-António INJAI
-Nationalité: Guinée-Bissau
-(alias António INDJAI) Date de naissance:
-20 janvier 1955
-Lieu de naissance: Encheia,
-Sector de Bissorá, Região
-de Oio, Guinée-Bissau
-Parents: Wasna Indjai et
-Quiritche Cofte
-No CI nationale: inconnu
-(Guinée- Bissau)
-Passeport: passeport diplomatique AAID00435, date
-d’émission: 18.2.2010, lieu
-d’émission: Guinée-Bissau,
-date d’expiration: 18.2.2013
-
-2.
-
-Mamadu TURE
-(alias N’KRUMAH)
-
-3.
-
-Estêvão NA MENA
-
-4
-
-4
-
-Nationalité: Guinée-Bissau
-Date de naissance:
-26 avril 1947
-Passeport diplomatique: No
-DA0002186, date
-d’émission: 30.3.2007, lieu
-d’émission: Guinée-Bissau,
-date d’expiration: 26.8.2013
-Nationalité: Guinée-Bissau
-Date de naissance:
-7 mars 1956
-
-Fonction resp. motifs
-
-Général - Chefe de EstadoMaior Geral das Forças
-Armadas
-António Indjai a pris part
-personnellement à la planification et la conduite de la
-mutinerie du 1er avril 2010
-qui a abouti à l’arrestation
-illégale de Carlos Gomes
-Junior, premier ministre, et
-de José Zamora Induta, à ce
-moment chef d’état-major
-des forces armées. Antonio
-Indjai a de nouveau participé
-à la planification opérationnelle du coup d’État du
-12 avril 2012.
-Général de division
-Chef d’état-major adjoint des
-forces armées. Membre du
-«commandement militaire»
-qui a assumé la responsabilité du coup d’État du
-12 avril 2012.
-Général
-Inspecteur général des forces
-armées ou Chef d’état-major
-de la marine. Membre du
-«commandement militaire»
-qui a assumé la responsabilité du coup d’État du
-12 avril 2012.
-
-Anciennement annexe. Nouvelle teneur selon le ch. II al. 1 de l’O du 15 juin 2012, en
-vigueur depuis le 16 juin 2012 (RO 2012 3589).
-
-Mesures à l’encontre de la Guinée-Bissau
-
-946.231.138.3
-
-Nom (et alias éventuels)
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-4.
-
-Ibraima CAMARÁ
-(alias «Papa Camará»)
-
-Général de brigade
-Chef d’état-major des forces
-aériennes. Membre du
-«commandement militaire»
-qui a assumé la responsabilité du coup d’État du
-12 avril 2012.
-
-5.
-
-Daba NAUALNA
-(alias Daba Na Walna)
-
-Nationalité: Guinée-Bissau
-Date de naissance:
-11 mai 1964
-Parents: Suareba Camará et
-Sale Queita
-Passeport diplomatique:
-No AAID00437, date
-d’émission: 18.2.2010, lieu
-d’émission: Guinée-Bissau,
-date d’expiration: 18.2.2013
-Nationalité: Guinée-Bissau
-Date de naissance:
-6 juin 1966
-Parents: Samba Naualna et
-In-Uasne Nanfafe
-Passeport diplomatique: No
-SA0000417 ou SA000417,
-date d’émission:
-29.10.2003, lieu d’émission:
-Guinée-Bissau, date
-d’expiration: 10.3.2013
-
-Lieutenant-colonel
-Porte-parole du «commandement militaire» qui a
-assumé la responsabilité du
-coup d’État du 12 avril 2012.
-
-5
-
-946.231.138.3
-
-Commerce extérieur
-
-Annexe 25
-(art. 1, al. 1, et 3, al. 1 et 3)
-
-Personnes physiques, entreprises et entités soumises
-aux mesures prévues aux art. 1 et 3
-Nom (et alias éventuels)
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-1.
-
-Augusto MÁRIO CÓ
-
-2.
-
-Saya Braia Na
-NHAPKA
-
-Nationalité: Guinée-Bissau
-
-3.
-
-Tomás DJASSI
-
-Nationalité: Guinée-Bissau
-Date de naissance:
-18 septembre 1968
-Passeport: AAIS00820, date
-de délivrance: 24.11.2010,
-lieu de délivrance: GuinéeBissau, date d’expiration:
-27.4.2012
-
-4.
-
-Cranha DANFÁ
-
-Nationalité: Guinée-Bissau
-
-5
+La présente ordonnance entre en vigueur le 2 juin 2012.
 
 6
 
-Fonction resp. motifs
+4
 
-Général, Chef d’état- major
-de l’armée de terre
-Membre du «commandement
-militaire» qui a assumé la
-responsabilité du coup d’État
-du 12 avril 2012.
-Général, Chef de la garde
-présidentielle
-Membre du «commandement
-militaire» qui a assumé la
-responsabilité du coup d’État
-du 12 avril 2012.
-Colonel, Commandant de la
-garde nationale
-Membre du «commandement
-militaire» qui a assumé la
-responsabilité du coup d’État
-du 12 avril 2012. Proche
-conseiller du chef d’étatmajor des armées, António
-Injai.
-Colonel, Chef des opérations
-de l’état-major des armées
-Membre du «commandement
-militaire» qui a assumé la
-responsabilité du coup d’État
-du 12 avril 2012. Proche
-conseiller du chef d’étatmajor des armées, António
-Injai.
-
-Introduit par le ch. II al. 2 de l’O du 15 juin 2012, en vigueur depuis le 16 juin 2012
-(RO 2012 3589).
+Introduit par le ch. I 14 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 
 Mesures à l’encontre de la Guinée-Bissau
 
 946.231.138.3
+Annexe 17
+(art. 1, al. 1, et 3, al. 1 et 2)
 
-Nom (et alias éventuels)
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-5.
-
-Celestino de
-CARVALHO
-
-Nationalité: Guinée-Bissau
-Date de naissance:
-14 juin 1955
-Parents: Domingos de
-Carvalho et Josefa Cabral
-Passeport: Passeport diplomatique DA0002166, date
-de délivrance: 19.2.2007,
-lieu de délivrance: GuinéeBissau, date d’expiration:
-15.4.2013
-
-6.
-
-Sanhá CLUSSÉ
-
-Nationalité: Guinée-Bissau
-Date de naissance:
-28 septembre 1965
-Parents: Clusse Mutcha et
-Dalu Imbungue
-Passeport: SA 0000515,
-date de délivrance:
-8.12.2003, lieu de
-délivrance: Guinée-Bissau,
-date d’expiration: 29.8.2013
-
-7.
-
-Júlio NHATE
-
-Nationalité: Guinée-Bissau
-Année de naissance: 1972
-
-8.
-
-Tchipa NA BIDON
-
-Nationalité: Guinée-Bissau
-Date de naissance:
-28 mai 1954
-Passeport: Passeport diplomatique DA0001564, date
-de délivrance: 30.11.2005,
-lieu de délivrance: GuinéeBissau, date d’expiration:
-15.5.2011
-
-Colonel, Président de
-l’Institut de défense nationale
-Membre du «commandement
-militaire» qui a assumé la
-responsabilité du coup d’État
-du 12 avril 2012. Ancien
-chef d’état-major de l’Armée
-de l’air. Sa présence au sein
-de la délégation qui a rencontré la CEDEAO le
-26 avril confirme sa participation au «commandement
-militaire».
-Capitaine de vaisseau, Chef
-d’état- major de la Marine
-par intérim
-Membre du «commandement
-militaire» qui a assumé la
-responsabilité du coup d’État
-du 12 avril 2012. Sa présence
-au sein de la délégation qui a
-rencontré la CEDEAO le
-26 avril confirme sa participation au «commandement
-militaire».
-Lieutenant-colonel, Commandant du régiment de
-parachutistes
-Membre du «commandement
-militaire» qui a assumé la
-responsabilité du coup d’État
-du 12 avril 2012. Le Lieutenantt- Colonel Júlio Nhate a
-mené l’opération militaire
-d’appui au coup d’État du
-12 avril 2012.
-Lieutenant-colonel, Chef du
-renseignement militaire
-Membre du «commandement
-militaire» qui a assumé la
-responsabilité du coup d’État
-du 12 avril 2012.
+Personnes physiques visées par les sanctions financières et par
+l’interdiction d’entrée et de transit, et entreprises et entités visées
+par les sanctions financières
 
 7
 
+Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+
+5
+
 946.231.138.3
 
 Commerce extérieur
 
-Nom (et alias éventuels)
+Annexe 28
+(art. 1, al. 1, et 3, al. 1 et 3)
 
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-9.
-
-Tcham NA MAN
-(alias Namam)
-
-Lieutenant-colonel, Chef de
-l’hôpital des armées
-Membre du «commandement
-militaire» qui a assumé la
-responsabilité du coup d’État
-du 12 avril 2012. Le Lieutenant-colonel Tcham Na Man
-est aussi membre du haut
-commandement militaire.
-
-10.
-
-Samuel FERNANDES
-
-11.
-
-Idrissa DJALÓ
-
-Nationalité: Guinée-Bissau
-Date de naissance:
-27 février 1953
-Parents: Biute Naman et
-Ndjade Na Noa
-Passeport: SA0002264, date
-de délivrance: 24.7.2006,
-lieu de délivrance: GuinéeBissau, date d’expiration:
-23.7.2009
-Nationalité: Guinée-Bissau
-Date de naissance:
-22 janvier 1965
-Parents: José Fernandes et
-Segunda Iamite
-Passeport: AAIS00048, date
-de délivrance: 24.3.2009,
-lieu de délivrance: GuinéeBissau, date d’expiration:
-24.3.2012
-Nationalité: Guinée-Bissau
-Date de naissance:
-6 janvier 1962
-
-12.
-
-Bion NA TCHONGO
-(alias Nan Tchongo)
+Personnes physiques visées par les sanctions financières et par
+l’interdiction d’entrée et de transit, et entreprises et entités visées
+par les sanctions financières
 
 8
 
-Nationalité: Guinée-Bissau
-Date de naissance:
-8 avril 1961
-Parents: Cunha Nan Tchongo et Bucha Natcham
-Passeport: Passeport diplomatique DA0001565, date
-de délivrance: 1.12.2005,
-lieu de délivrance: GuinéeBissau, date d’expiration:
-30.11.2008
+6
 
-Major, assistant du chef des
-opérations de la garde
-nationale
-Membre du «commandement
-militaire» qui a assumé la
-responsabilité du coup d’État
-du 12 avril 2012.
-
-Major, Conseiller protocolaire du chef d’état-major des
-armées
-Membre du «commandement
-militaire» qui a assumé la
-responsabilité du coup d’État
-du 12 avril 2012. Il a été l’un
-des premiers officiers à
-assumer publiquement son
-appartenance au «commandement militaire», dont il a
-signé l’un des premiers
-communiqués (no 5, daté du
-13 avril). Le Major Djaló fait
-également partie du renseignement militaire.
-Capitaine de frégate, Chef du
-renseignement naval
-Membre du «commandement
-militaire» qui a assumé la
-responsabilité du coup d’État
-du 12 avril 2012.
-
-Mesures à l’encontre de la Guinée-Bissau
-
-946.231.138.3
-
-Nom (et alias éventuels)
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-13.
-
-Agostinho Sousa
-CORDEIRO
-
-Capitaine de vaisseau, Chef
-de la logistique de l’étatmajor des armées
-Membre du «commandement
-militaire» qui a assumé la
-responsabilité du coup d’État
-du 12 avril 2012.
-
-14.
-
-Paulo SUNSAI
-
-Nationalité: Guinée-Bissau
-Date de naissance:
-28 mai 1962
-Parents: Luis Agostinho
-Cordeiro et Domingas
-Soares
-Passeport: SA0000883, date
-de délivrance: 14.4.2004,
-lieu de délivrance: GuinéeBissau, date d’expiration:
-15.4.2013
-Nationalité: Guinée-Bissau
-
-15.
-
-Lassana CAMARÁ
-
-Nationalité: Guinée-Bissau
-
-16.
-
-Julio NA MAN
-
-Nationalité: Guinée-Bissau
-
-Commandant, Assistant du
-commandant militaire de la
-région Nord
-Membre du «commandement
-militaire» qui a assumé la
-responsabilité du coup d’État
-du 12 avril 2012.
-Lieutenant, Chef des services
-financiers des armées
-Membre du «commandement
-militaire» qui a assumé la
-responsabilité du coup d’État
-du 12 avril 2012. Responsable du détournement de
-fonds publics appartenant
-aux services des douanes, à
-la direction générale des
-transports et à la direction
-générale des frontières et des
-migrations. Ces fonds servent à financer le «commandement militaire».
-Lieutenant, Aide de camp du
-chef d’état-major des armées
-Membre du «commandement
-militaire» qui a assumé la
-responsabilité du coup d’État
-du 12 avril 2012. Le Lieutenant Na Man a participé
-activement au commandement opérationnel du coup
-d’État du 12 avril, sous les
-ordres d’António Injai. Il a
-également pris part, au nom
-du «commandement militaire», à plusieurs réunions
-avec des partis politiques.
-
-9
-
-946.231.138.3
-
-10
-
-Commerce extérieur
+Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
