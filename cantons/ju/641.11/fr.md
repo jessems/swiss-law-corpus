@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "641.11"
 title: "Loi d'impôt"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/47982/fr"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/47984/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9034"
 format: "pdf"
 ---
@@ -130,7 +130,9 @@ d'entreprises;
 
 641.11
 d)28) lorsque la modification importante de l'activité de l'entreprise peut être
-assimilée à une fondation nouvelle.
+assimilée à une fondation nouvelle;
+73)
+e) lorsqu'elle bénéficie du statut "NEI".
 2
 
 Le bénéficiaire s'engage, pendant toute la durée du privilège, à respecter la
@@ -1370,7 +1372,7 @@ contribuable.
 Procédure
 simplifiée selon
 la loi fédérale sur
-la travail au noir
+le travail au noir
 
 Art. 37b49) 1 Pour les petites rémunérations provenant d'une activité lucrative
 salariée, l'impôt est prélevé au taux de 9,5 % sans tenir compte des autres
@@ -1398,8 +1400,41 @@ Le droit à une commission de perception selon l'article 125, alinéa 4, est
 transféré à la caisse de compensation AVS.
 6
 
+Entreprises
+bénéficiant du
+statut "NEI"
+
 Le Gouvernement règle les modalités par voie d'ordonnance.
 
+Art. 37c73) 1 Les revenus équivalant aux investissements non commerciaux
+faits à des nouvelles entreprises innovantes qui bénéficient du statut "NEI" en
+vertu de la loi du 21 novembre 2012 concernant les nouvelles entreprises
+innovantes74) sont soumis, séparément des autres revenus, à un impôt
+cantonal annuel entier de 1 %. Les impôts communal et paroissial sont
+calculés en proportion.
+2
+
+Constituent des investissements fiscalement privilégiés : les apports, les
+agios, les dons, les versements à fonds perdu et les prises de participation
+effectués par une personne physique.
+3
+
+Le montant des investissements privilégiés fiscalement peut s'élever, au
+maximum, à la moitié du revenu imposable, mais au minimum à 10 000 francs
+et au maximum à 200 000 francs.
+
+23
+
+641.11
+4
+
+Si le montant des investissements est inférieur au montant du revenu
+imposable, le solde est imposé de manière ordinaire au taux global.
+
+5
+
+Les articles 173 à 175 sont applicables en cas de remboursement de
+l'investissement dans les cinq ans suivant le versement de celui-ci.
 SECTION 5 : Compensation des effets de la fluctuation de l'indice des
 prix
 Art. 3871)
@@ -1410,10 +1445,6 @@ Principe
 Art. 39 1 L'impôt sur la fortune est perçu sur l'ensemble de la fortune
 mobilière et immobilière du contribuable, déduction faite des dettes et compte
 tenu de l'exception prévue à l'article 40, alinéa 1, lettre a.27)
-
-23
-
-641.11
 2
 
 La fortune grevée d'usufruit est imposable auprès de l'usufruitier.23)
@@ -1442,6 +1473,10 @@ entièrement déductibles.
 
 Les dettes solidaires ne peuvent être déduites que pour la part dont le
 contribuable est effectivement responsable.
+
+24
+
+641.11
 3
 
 La déduction de cautionnements n'est admise qu'en cas d'insolvabilité
@@ -1465,15 +1500,11 @@ une procédure d'évaluation officielle.
 
 Elle se détermine en fonction de la valeur vénale et de la valeur de
 rendement.
-
 2bis
 
 Dans les limites autorisées par le droit fédéral, la valeur officielle des
 immeubles déterminée sur la base de la valeur vénale est estimée de manière
 prudente et modérée.17)
-24
-
-641.11
 3
 
 Les terrains et bâtiments affectés exclusivement ou principalement à
@@ -1502,6 +1533,10 @@ générale
 Art. 43c28) 1 Le Parlement ordonne la révision générale; il peut modifier le
 terme de dix ans en fonction de l'évolution des valeurs de rendement et des
 valeurs vénales, pour tout ou partie des immeubles.
+
+25
+
+641.11
 2
 
 Le Parlement fixe les principes d'évaluation des différents immeubles et
@@ -1534,10 +1569,6 @@ l'existence de circonstances particulières qui font apparaître qu'une
 nouvelle évaluation conduirait à une modification de la valeur officielle de
 plus de 20 %.
 
-25
-
-641.11
-
 2. Extraordinaire
 
 Art. 43e28) A la demande et aux frais du contribuable, les mises à jour
@@ -1568,6 +1599,10 @@ et droits
 Art. 45 1 Les titres cotés sont imposés au cours de clôture du dernier jour de
 bourse de décembre ou du dernier jour ouvrable précédant la fin de
 l’assujettissement.27)41)
+
+26
+
+641.11
 1bis
 
 Les titres faisant partie de la fortune privée qui ne sont pas cotés sont
@@ -1585,21 +1620,16 @@ entre celle-ci et la valeur nominale.27)
 
 Les créances et les droits sont imposés à la valeur nominale, compte tenu
 toutefois du degré de probabilité du recouvrement.
-
 Assurances sur
 la vie
 
 Art. 46 1 Les assurances sur la vie sont comptées à la valeur fiscale.52)
 2
 
-…42)
-
-26
-
-641.11
-
 Participations de
 collaborateur
+
+…42)
 
 Art. 46a69) 1 Les participations de collaborateur au sens de l'article 15b,
 alinéa 1, sont estimées à leur valeur vénale, le cas échéant réduite pour tenir
@@ -1620,9 +1650,6 @@ Art. 4737) Peuvent être défalqués de la fortune nette :
 a)70)
 b)70)
 
-c)
-d)70)
-
 53 000 francs** pour les couples mariés vivant en ménage commun;
 la moitié de ce montant pour les autres contribuables et pour chaque
 enfant à charge donnant droit à la déduction prévue à l'article 34,
@@ -1635,6 +1662,12 @@ bénéficie de ce tarif, la déduction est octroyée à celui qui bénéficie de
 la déduction prévue à l'article 34, alinéa 1, lettre d; le Gouvernement
 peut, par ordonnance, modifier cette disposition si cela lui permet
 d'harmoniser la pratique à celle des autres cantons;
+27
+
+641.11
+c)
+d)70)
+
 …71)
 le montant de la lettre a est doublé pour les personnes qui bénéficient
 de la déduction pour raison d'âge ou d'infirmité prévue à l'article 34,
@@ -1650,7 +1683,6 @@ le suivant :
 0,95 ‰
 1,10 ‰
 1,20 ‰
-2
 
 pour les
 pour les
@@ -1663,11 +1695,9 @@ pour le surplus.
 368 000 francs** suivants;
 788 000 francs** suivants;
 
+2
+
 La fortune imposable est soumise à l'impôt lorsqu'elle atteint 54 000 francs**
-
-27
-
-641.11
 au moins.
 Art. 4971)
 CHAPITRE IV : Règles particulières
@@ -1695,6 +1725,11 @@ cantons.28)
 L'enfant est imposé séparément sur le produit de son activité lucrative, ses
 revenus acquis en compensation (art. 22, lettres a, b et d) et ses gains
 immobiliers.22)
+
+28
+
+641.11
+
 Partenariat
 enregistré
 
@@ -1730,9 +1765,6 @@ Art. 51a28) 1 Chaque héritier ou associé ajoute à ses propres éléments
 imposables sa part du revenu et de la fortune de l'hoirie ou de la société de
 personnes.
 
-28
-
-641.11
 2
 
 Chacun des investisseurs ajoute à ses propres éléments imposables sa part
@@ -1740,6 +1772,7 @@ du revenu et de la fortune de placements collectifs de capitaux au sens de la
 loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux7)
 (dénommée ci-après : "LPCC"), sauf s'il s'agit de placements collectifs qui
 possèdent des immeubles en propriété directe.54)
+
 Succession
 fiscale
 
@@ -1764,6 +1797,9 @@ de l'impôt
 Art. 53 1 Les époux qui vivent en ménage commun répondent solidairement
 de l'impôt total et de la part afférente au revenu et à la fortune des enfants
 soumis à leur autorité parentale.
+29
+
+641.11
 2
 
 Si l'un des conjoints est notoirement insolvable, l'autre ne répond toutefois
@@ -1783,17 +1819,14 @@ propres.27)
 
 Sont en outre solidairement responsables avec le contribuable :
 
-a) les enfants sous autorité parentale pour leur part à l'impôt total;
-b) les acheteurs et vendeurs d'un immeuble sis dans le Canton, jusqu'à
+a)
+b)
+
+les enfants sous autorité parentale pour leur part à l'impôt total;
+les acheteurs et vendeurs d'un immeuble sis dans le Canton, jusqu'à
 concurrence de 3 % du prix d'achat, pour les impôts dus en raison de son
 intervention par un commerçant ou un intermédiaire domicilié à l'étranger;
-
-29
-
-641.11
-c)
-
-les personnes chargées de la liquidation d'entreprises ou
+c) les personnes chargées de la liquidation d'entreprises ou
 d'établissements stables sis dans le Canton, de l'aliénation ou de la
 réalisation d'immeubles sis dans le Canton ou de créances garanties par
 de tels immeubles, jusqu'à concurrence du produit net, lorsque le
@@ -1805,7 +1838,8 @@ e) l'administrateur d'une succession ou l'exécuteur testamentaire pour les
 impôts dus par le défunt, jusqu'à concurrence de la valeur de la masse
 successorale, à moins qu'ils ne prouvent avoir pris tous les soins
 commandés par les circonstances;
-f)28) les associés d'une société de personnes qui sont domiciliés en Suisse,
+28)
+f) les associés d'une société de personnes qui sont domiciliés en Suisse,
 jusqu'à concurrence de leur part sociale, du paiement des impôts dus par
 les associés domiciliés à l'étranger.
 5
@@ -1820,6 +1854,11 @@ absence d'au moins dix ans, prennent domicile ou séjournent dans le Canton
 au regard du droit fiscal, sans y exercer ou y avoir exercé d'activité lucrative,
 ont le droit de payer un impôt calculé sur la dépense jusqu'à la fin de la
 période de taxation en cours, au lieu des impôts sur le revenu et la fortune.
+
+30
+
+641.11
+
 2
 
 Lorsque ces personnes ne sont pas des ressortissants suisses, le droit de
@@ -1835,17 +1874,14 @@ a)27) la fortune immobilière sise en Suisse et son rendement;
 b)27) les capitaux placés en Suisse, y compris les créances garanties par des
 gages immobiliers et les objets mobiliers se trouvant en Suisse, et leur
 rendement;
-c)27) les droits d'auteur, les brevets et autres droits semblables exploités en
+27)
+c) les droits d'auteur, les brevets et autres droits semblables exploités en
 Suisse et leur rendement;
 d) les retraites, rentes et pensions de source suisse;
 e) les revenus pour lesquels le contribuable bénéficie d'un dégrèvement
 partiel ou total d'impôts étrangers en application d'une convention
 conclue par la Suisse pour éviter les doubles impositions; sur ces
 revenus, l'impôt est calculé au taux fixe de 2 %.
-
-30
-
-641.11
 4
 
 La fortune immobilière sise dans le Canton, dont le contribuable et sa famille
@@ -1870,6 +1906,10 @@ Année fiscale
 
 Art. 55 1 Les impôts sur le revenu et la fortune sont arrêtés et prélevés pour
 chaque année fiscale.27)
+
+31
+
+641.11
 2
 
 L'année fiscale correspond à l'année civile.
@@ -1883,6 +1923,7 @@ détermine compte tenu d'un revenu calculé sur douze mois. Les revenus à
 caractère non périodique sont soumis à un impôt annuel entier, mais ne sont
 en revanche pas convertis en un revenu annuel pour le calcul du taux. Les
 articles 36, 37 et 37a sont réservés.27)
+
 4
 
 L'alinéa 3 et l'article 34, alinéa 4, s'appliquent par analogie aux
@@ -1892,11 +1933,6 @@ Calcul du revenu
 
 Art. 5627) 1 Le revenu imposable se détermine d'après les revenus acquis
 pendant l'année fiscale.
-
-31
-
-641.11
-
 2
 
 Le revenu de l'activité lucrative indépendante se détermine d'après le
@@ -1924,12 +1960,16 @@ Pour les contribuables qui exercent une activité lucrative indépendante et
 dont les exercices commerciaux ne coïncident pas avec l'année civile, la
 fortune commerciale imposable se détermine d'après le capital propre existant
 à la fin de l'exercice commercial clos durant la période fiscale.
+
+32
+
+641.11
+
 3
 
 Si les conditions de l'assujettissement ne sont réalisées que durant une
 partie de la période fiscale, seul le montant d'impôt correspondant à cette
 durée est prélevé.
-
 4
 
 En cas de dévolution successorale au cours de la période fiscale ou en cas
@@ -1948,11 +1988,6 @@ imposé séparément pour toute la période fiscale.
 En cas de décès de l'un des époux, ceux-ci sont imposés conjointement
 jusqu'au jour du décès. Le décès vaut comme fin d'assujettissement des deux
 époux et début d'assujettissement du conjoint survivant.
-
-32
-
-641.11
-
 Enfant mineur
 
 Art. 58b28) 1 Les revenus et la fortune de l'enfant sous autorité parentale sont
@@ -1972,6 +2007,11 @@ SECTION 3 : Taxation intermédiaire29)
 Art. 59 et 6029)
 SECTION 4 : Eléments extraordinaires29)
 Art. 6129)
+
+33
+
+641.11
+
 SECTION 5 : Taxation spéciale
 Art. 6229)
 Prestations en
@@ -1986,11 +2026,6 @@ revenus a été acquis.22)
 
 L'impôt sur les gains immobiliers est fixé pour l'année fiscale au cours de
 laquelle le gain a été réalisé.
-
-33
-
-641.11
-
 TITRE TROISIEME : Imposition des personnes morales
 CHAPITRE PREMIER : Assujettissement
 Rattachement
@@ -2024,6 +2059,11 @@ b) lorsqu'elles exploitent un établissement stable dans le Canton;
 c) lorsqu'elles sont propriétaires d'un immeuble sis dans le Canton ou
 qu'elles ont sur un tel immeuble des droits de jouissance réels ou des
 droits personnels économiquement assimilables.
+
+34
+
+641.11
+
 2
 
 Les personnes morales qui ont leur siège ou leur administration effective à
@@ -2034,11 +2074,6 @@ Canton;
 b) lorsqu'elles font le commerce d'immeubles sis dans le Canton ou servent
 d'intermédiaires dans de telles opérations;
 c) …24)
-
-34
-
-641.11
-
 3
 
 On entend par établissement stable toute installation fixe dans laquelle
@@ -2081,6 +2116,10 @@ dans la mesure où les reports de pertes sont compensés dans l'Etat où il est
 sis. Les pertes portant sur des immeubles à l'étranger ne seront prises en
 considération que si un établissement stable est exploité dans le pays
 concerné.27)
+
+35
+
+641.11
 2
 
 …29)
@@ -2093,10 +2132,6 @@ concerné.27)
 
 Sont réservées les dispositions prévues dans les conventions visant à
 éliminer la double imposition.
-
-35
-
-641.11
 
 Début et fin de
 l'assujettissement
@@ -2143,16 +2178,16 @@ de créances garanties par un tel immeuble,
 
 répondent solidairement des impôts dus par cette personne morale, jusqu'à
 concurrence du produit net réalisé.
-3
-
-Les membres de sociétés commerciales et d'autres communautés de
-personnes de droit étranger sans personnalité juridique répondent
-solidairement des impôts dus par ces sociétés et communautés.
 
 36
 
 641.11
 
+3
+
+Les membres de sociétés commerciales et d'autres communautés de
+personnes de droit étranger sans personnalité juridique répondent
+solidairement des impôts dus par ces sociétés et communautés.
 4
 
 Lorsqu'une personne morale qui n'a ni son siège ni son administration
@@ -2205,20 +2240,14 @@ entreprises ont un caractère d’utilité publique lorsque l’intérêt au
 maintien de l’entreprise occupe une position subalterne par rapport au
 but d’utilité publique et que des activités dirigeantes ne sont pas
 exercées;
-bis 43)
-h ) les personnes morales qui visent des buts cultuels dans le Canton ou
-sur le plan suisse, sur le bénéfice et le capital exclusivement et
-irrévocablement affectés à ces buts;
 
 37
 
 641.11
+hbis)43) les personnes morales qui visent des buts cultuels dans le Canton ou
+sur le plan suisse, sur le bénéfice et le capital exclusivement et
+irrévocablement affectés à ces buts;
 i)52)
-
-j)54)
-
-k)69)
-
 les Etats étrangers, sur leurs immeubles situés dans le Canton et
 affectés exclusivement à l'usage direct de leurs représentations
 diplomatique et consulaire, ainsi que les bénéficiaires institutionnels
@@ -2226,11 +2255,12 @@ d'exemptions fiscales visés à l'article 2, alinéa 1, de la loi fédérale du
 22 juin 2007 sur l'Etat hôte53), pour les immeubles dont ils sont
 propriétaires et qui sont occupés par leurs services;
 les placements collectifs qui possèdent des immeubles en propriété
+j)54)
 directe, dans la mesure où les investisseurs sont exclusivement des
 institutions de prévoyance professionnelle au sens de la lettre f ou des
 caisses indigènes d'assurances sociales et de compensation au sens
 de la lettre g exonérées de l'impôt;
-les entreprises de transport et d'infrastructure titulaires d'une
+k)69) les entreprises de transport et d'infrastructure titulaires d'une
 concession de la Confédération qui reçoivent des indemnités pour
 cette activité ou qui doivent, du fait de leur concession, maintenir toute
 l'année un service d'importance nationale; les gains qui sont issus
@@ -2238,7 +2268,6 @@ d'une activité soumise à concession et sont disponibles librement sont
 également exonérés de l'impôt; les exploitations annexes et les biens
 fonciers qui n'ont pas de relation nécessaires avec l'activité soumise à
 concession sont cependant exclus de l'exonération.
-
 2
 
 …71)
@@ -2268,12 +2297,10 @@ les frais d'acquisition, de production ou d'amélioration d'actifs
 immobilisés;
 les amortissements et les provisions qui ne sont pas justifiés par l'usage
 commercial;
-les versements aux fonds de réserve;
-
 38
 
 641.11
-
+les versements aux fonds de réserve;
 la libération du capital propre au moyen de fonds appartenant à la
 personne morale, à condition qu'ils proviennent de réserves constituées
 par des bénéfices qui n'ont pas été imposés;
@@ -2310,9 +2337,7 @@ b)
 les versements à des institutions de prévoyance en faveur du
 personnel de l'entreprise, à condition que soit exclue toute utilisation
 contraire à leur but;
-27)41)
-c)
-les dons en espèces et sous forme d’autres valeurs patrimoniales en
+c)27)41) les dons en espèces et sous forme d’autres valeurs patrimoniales en
 faveur de personnes morales dont le siège est en Suisse et qui sont
 exonérées de l’impôt en raison de leurs buts de service public ou
 d’utilité publique (art. 69, al. 1, lettre h) ou en faveur de la
@@ -6263,6 +6288,11 @@ janvier 2013
 Abrogé(e) par le ch. I de la loi du 12 décembre 2012, en vigueur depuis le 1er janvier 2013
 72)
 RS 161.1
+73)
+Introduit(e) par l'article 7, alinéa 2, de la loi du 21 novembre 2012 concernant les nouvelles
+entreprises innovantes, en vigueur depuis le 1er février 2013 (RSJU 901.6)
+74)
+RSJU 901.6
 
 104
 
@@ -6346,6 +6376,7 @@ Bénéfices de liquidation .....................................................
 Prestations en capital à caractère de prévoyance ....................................................... 37
 Gains de loterie.......................................................................................................... 37a
 Procédure simplifiée selon la loi fédérale sur le travail au noir................................... 37b
+Entreprises bénéficiant du statut "NEI" ...................................................................... 37c
 SECTION 5 :Compensation des effets de la fluctuation de l'indice des prix
 (article 38 abrogé)
 
