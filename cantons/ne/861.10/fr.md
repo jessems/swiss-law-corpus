@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "861.10"
 title: "Loi sur la police du feu"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/57239/fr"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/57240/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10830"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la police du feu (LPF)
 
 Etat au
 er
-1 janvier 2011
+1 février 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 6 décembre 1995,
@@ -53,11 +53,8 @@ feu.
 2. Dispositions
 d'exécution
 
-Art. 4 Le Conseil d'Etat arrête les dispositions d'exécution nécessaires à
+Art. 4 1Le Conseil d'Etat arrête les dispositions d'exécution nécessaires à
 l'application de la présente loi.
-
-1
-
 2
 
 A cette fin, il peut notamment prescrire l'application des normes, directives ou
@@ -74,17 +71,20 @@ voisins
 Art. 5 Le Conseil d'Etat prend les mesures adéquates pour assurer la
 collaboration des organismes de défense prévus par la présente loi avec les
 organismes similaires des Etats voisins.
-FO 1996 No 13
+
+o
+
+FO 1996 N 13
 
 1
 
 861.10
-
 Département,
 services et
 fédération
 
 1
+
 Art. 6 Le département et les services compétents désignés par le Conseil
 d'Etat sont chargés de l'exécution de la présente loi et de ses dispositions
 d'application.
@@ -114,21 +114,18 @@ l'activité de leur commission de police du feu et de leur corps de sapeurspompi
 Commission de
 police du feu
 
-1
-
-Art. 8 La commune fixe dans un règlement la composition et le mode de
+Art. 8 1La commune fixe dans un règlement la composition et le mode de
 nomination de la commission de police du feu dont les membres sont choisis
 de préférence parmi les milieux professionnels compétents.
 2
 
 Le commandant du corps de sapeurs-pompiers et, au besoin, le maître
 ramoneur participent aux séances de la commission avec voix consultative.
-Maîtres
-ramoneurs
+Maîtres ramoneurs Art. 9
 
 1
 
-Art. 9 Les maîtres ramoneurs exercent les attributions que leur confèrent la
+Les maîtres ramoneurs exercent les attributions que leur confèrent la
 présente loi et ses dispositions d'exécution.
 2
 
@@ -138,9 +135,7 @@ sinistre.
 Réunions
 annuelles
 
-1
-
-Art. 10 Dans le but d'examiner les problèmes liés à la prévention et à la
+Art. 10 1Dans le but d'examiner les problèmes liés à la prévention et à la
 protection incendie, le département organise annuellement, pour chaque
 district, une réunion à laquelle les communes envoient une délégation
 composée de membres de la commission de police du feu, de l'Etat-major du
@@ -158,19 +153,18 @@ partie des commandants et des membres des corps de sapeurs-pompiers.
 Il peut déléguer cette compétence à la Fédération cantonale des sapeurspompiers qui peut édicter des directives, soumises à l'approbation du
 département.
 
+2
+
+861.10
 CHAPITRE 3
 Voies de recours
 Recours
 
-2
-
-861.10
-1)
-Art. 12 Les décisions des Conseils communaux et des services
-compétents sont susceptibles d'un recours au département, celles du
-département au Tribunal cantonal, conformément à la loi sur la procédure et
+Art. 121) Les décisions des Conseils communaux et des services compétents
+sont susceptibles d'un recours au département, celles du département au
+Tribunal cantonal, conformément à la loi sur la procédure et la juridiction
 2)
-la juridiction administratives (LPJA), du 27 juin 1979 .
+administratives (LPJA), du 27 juin 1979 .
 
 TITRE II
 Mesures préventives contre les incendies
@@ -179,11 +173,9 @@ Nature des mesures
 Mesures
 préventives
 
-1
-
-Art. 13 Les mesures propres à prévenir les incendies résultent de
-l'application intégrale des prescriptions de la présente loi et de ses
-dispositions d'exécution.
+Art. 13 1Les mesures propres à prévenir les incendies résultent de
+l'application intégrale des prescriptions de la présente loi et de ses dispositions
+d'exécution.
 2
 
 Les prescriptions en matière notamment de protection des travailleurs, de
@@ -203,10 +195,12 @@ prévenir tout risque d'incendie ou d'explosion.
 
 Autres mesures
 
-1
 Art. 15 Les communes sont tenues de prendre les mesures nécessaires
 pour assurer la défense contre l'incendie dans les zones à bâtir ou hameaux
 du territoire communal.
+
+1
+
 2
 
 Pour tout autre bâtiment isolé, neuf, faisant l'objet de transformations
@@ -221,20 +215,15 @@ matériel nécessaire et une provision d'eau suffisante pour combattre le feu.
 
 Le chef d'intervention peut réquisitionner l'eau d'une piscine privée pour lutter
 contre le feu.
-
 Etablissements
 dangereux
 
-1
-Art. 16 Lorsqu'il s'agit notamment d'industries présentant des dangers
+Art. 16 1Lorsqu'il s'agit notamment d'industries présentant des dangers
 particuliers, de dépôts de matières ou de produits facilement inflammables ou
 explosibles, de homes et d'hôpitaux, de salles de spectacles, de cinéma et de
 réunions, d'établissements publics, de magasins importants, de centres
 commerciaux, d'entrepôts, de grands bâtiments, de bâtiments élevés ou de
-constructions et d'installations provisoires, le Conseil communal peut exiger
-du propriétaire ou de l'exploitant qu'il prenne, à ses frais, toutes mesures
-utiles de prévention et de défense contre l'incendie.
-
+constructions et d'installations provisoires, le Conseil communal peut exiger du
 1)
 2)
 
@@ -246,6 +235,8 @@ RSN 152.130
 3
 
 861.10
+propriétaire ou de l'exploitant qu'il prenne, à ses frais, toutes mesures utiles de
+prévention et de défense contre l'incendie.
 2
 
 Le personnel desdits établissements doit connaître la manipulation des
@@ -254,11 +245,13 @@ appareils de défense contre l'incendie.
 CHAPITRE 2
 Inspection des bâtiments
 Bâtiments
-Art. 17 1Le Conseil communal fait inspecter tout bâtiment en construction ou
 1. En construction
-en transformation, en principe pendant le cours des travaux et en tous les cas
 ou en
-transformation dès leur achèvement.
+transformation
+
+Art. 17 1Le Conseil communal fait inspecter tout bâtiment en construction ou
+en transformation, en principe pendant le cours des travaux et en tous les cas
+dès leur achèvement.
 2
 
 Il en va de même en cas de changement d'affectation du bâtiment.
@@ -276,8 +269,7 @@ mentionnés à l'article 16.
 Objet de
 l'inspection
 
-1
-Art. 19 L'inspection a pour objet l'examen de tout ce qui peut présenter un
+Art. 19 1L'inspection a pour objet l'examen de tout ce qui peut présenter un
 risque d'incendie, de quelque nature qu'il soit.
 2
 
@@ -287,10 +279,10 @@ l'évacuation rapide et sans danger des occupants.
 Mesures
 
 1
-Art. 20 Lorsqu'un bâtiment, des locaux ou installations ne sont pas
-conformes aux prescriptions en matière de police du feu, le Conseil
-communal peut ordonner, notamment, les mesures suivantes:
 
+Art. 20 Lorsqu'un bâtiment, des locaux ou installations ne sont pas
+conformes aux prescriptions en matière de police du feu, le Conseil communal
+peut ordonner, notamment, les mesures suivantes:
 a) la suspension des travaux;
 b) l'interdiction d'utiliser des installations ou leur mise hors service;
 c) l'interdiction d'occuper, d'utiliser ou d'exploiter tout ou partie d'un bâtiment
@@ -310,18 +302,18 @@ qui lui sont imposées en vertu du premier alinéa, lettre e, du présent articl
 Mesures
 provisionnelles
 
-1
-Art. 21 En cas d'urgence ou si cela paraît nécessaire pour assurer la
+4
+
+Art. 21 1En cas d'urgence ou si cela paraît nécessaire pour assurer la
 sécurité des personnes et des biens, le Conseil communal peut prendre des
 mesures provisionnelles, sans que le propriétaire soit entendu au préalable et
 sans délai d'exécution.
+
+861.10
 2
 
 Dans ce cas, il peut être formé opposition dans un délai de dix jours à
 compter de la notification de la décision.
-4
-
-861.10
 3
 
 L'opposition n'a pas d'effet suspensif.
@@ -329,16 +321,16 @@ L'opposition n'a pas d'effet suspensif.
 Nouvelle
 inspection
 
-Art. 22 Après l'expiration du délai fixé dans la décision ou, en cas de
-recours, lorsque cette dernière est définitive, une nouvelle inspection a lieu
-dans le but de vérifier l'exécution des mesures ordonnées.
+Art. 22 Après l'expiration du délai fixé dans la décision ou, en cas de recours,
+lorsque cette dernière est définitive, une nouvelle inspection a lieu dans le but
+de vérifier l'exécution des mesures ordonnées.
 
 Inexécution
 1. Avis
 
 Art. 23 En cas d'inexécution, le Conseil communal en avise l'ECAI, qui peut
-réduire ou suspendre l'assurance du bâtiment, tant et aussi longtemps que
-les mesures ordonnées n'ont pas été exécutées par le propriétaire ou par les
+réduire ou suspendre l'assurance du bâtiment, tant et aussi longtemps que les
+mesures ordonnées n'ont pas été exécutées par le propriétaire ou par les
 créanciers hypothécaires à la satisfaction de l'autorité communale.
 
 2. Exécution par
@@ -358,36 +350,26 @@ pénales de son insoumission.
 
 Les frais d'exécution font l'objet d'une décision.
 
-Hypothèque légale Art. 25
+Hypothèque légale Art. 253)
 
 1
 
 La commune ou les créanciers hypothécaires qui ont exécuté les
-mesures ordonnées acquièrent, à concurrence du montant de leurs
-dépenses, une hypothèque légale sur l'immeuble, objet de ces mesures.
+mesures ordonnées peuvent, à concurrence du montant de leurs dépenses,
+requérir l'inscription au registre foncier, sur l'immeuble objet de ces mesures,
+4)
+d'une hypothèque légale, au sens des articles 836 du code civil suisse et 99
+de la loi concernant l'introduction du code civil suisse (LI-CC), du 22 mars
+5)
+1910 .
 2
 
-Cette hypothèque a le même rang que les autres hypothèques créées par la
-loi concernant l'introduction du code civil suisse, du 22 mars 1910.
-Inscription d'une
-mention
+Abrogé.
 
-1
+Intérêts
 
-Art. 26 L'hypothèque légale de la commune ou
-hypothécaires fait l'objet d'une mention au registre foncier.
-
-des
-
-créanciers
-
-2
-
-Sur requête de la commune ou des créanciers hypothécaires, l'inscription de
-la mention a lieu sur présentation d'une facture visée par le département.
-3
-
-Elle rend la créance garantie productive d'intérêts à cinq pour-cent l'an.
+Art. 266) 1L'inscription d'une hypothèque légale au registre foncier rend la
+créance garantie productive d'intérêts à cinq pour-cent l'an.
 
 Cession de la
 créance de la
@@ -401,15 +383,27 @@ Contrôle lors de
 l'évaluation des
 bâtiments
 
-1
-Art. 28 Les experts de l'ECAI, chargés de l'évaluation des bâtiments,
+Art. 28 1Les experts de l'ECAI, chargés de l'évaluation des bâtiments,
 signalent au service compétent toutes les infractions aux prescriptions en
-matière de police du feu qu'ils ont constatées, afin qu'il procède
-conformément aux articles 20 à 27 de la présente loi.
+matière de police du feu qu'ils ont constatées, afin qu'il procède conformément
+aux articles 20 à 27 de la présente loi.
 2
 
 Le passage des experts de l'ECAI ne dispense pas le Conseil communal de
 son obligation d'inspecter les bâtiments.
+
+3)
+4)
+5)
+6)
+
+er
+
+Teneur selon L du 12 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
+RS 210
+RSN 211.1
+er
+Teneur selon L du 12 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
 
 5
 
@@ -420,7 +414,9 @@ CHAPITRE PREMIER
 Dispositions générales
 Organisation
 
-Art. 29 1Le Conseil d'Etat peut classer les communes ou groupes de
+1
+
+Art. 29 Le Conseil d'Etat peut classer les communes ou groupes de
 communes en fonction de leur importance et des risques présents sur leur
 territoire.
 2
@@ -453,9 +449,7 @@ manifestations locales publiques, etc.
 Circonstances
 graves
 
-1
-
-Art. 31 Le personnel chargé du service de défense contre l'incendie peut
+Art. 31 1Le personnel chargé du service de défense contre l'incendie peut
 également être mobilisé dans le but de sauvegarder la vie ou les biens des
 personnes, dans certaines circonstances graves, notamment en cas de
 service actif, de catastrophes naturelles, telles que tremblements de terre,
@@ -464,8 +458,8 @@ inondations, éboulements, ou d'accidents majeurs, tels que déraillements,
 inflammables ou radioactifs.
 2
 
-Dans cette éventualité, les dispositions relatives à la lutte contre les
-incendies sont applicables par analogie.
+Dans cette éventualité, les dispositions relatives à la lutte contre les incendies
+sont applicables par analogie.
 
 CHAPITRE 2
 Droits et obligations des communes
@@ -484,10 +478,11 @@ Le temps consacré à l'instruction et aux exercices doit être, par année, au
 minimum de:
 a) 24 heures pour les officiers;
 b) 12 heures pour les sous-officiers;
+c) 8 heures pour les sapeurs.
+
 6
 
 861.10
-c) 8 heures pour les sapeurs.
 3
 
 Les corps de sapeurs-pompiers sont soumis aux inspections fixées par le
@@ -496,9 +491,7 @@ Centres de
 secours
 intercommunaux
 
-1
-
-Art. 33 Chaque commune est tenue de faire partie d'un centre de secours
+Art. 33 1Chaque commune est tenue de faire partie d'un centre de secours
 intercommunal, destiné à intervenir à la première alarme.
 2
 
@@ -506,15 +499,13 @@ Les centres de secours sont organisés, instruits et équipés selon les
 prescriptions émises par le Conseil d'Etat.
 3
 
-Les frais de ces centres sont supportés par l'Etat et les communes, selon
-une clé de répartition établie par le Conseil d'Etat.
+Les frais de ces centres sont supportés par l'Etat et les communes, selon une
+clé de répartition établie par le Conseil d'Etat.
 Dépenses
 occasionnées par
 un sinistre
 
-1
-
-Art. 34 Les dépenses occasionnées par un sinistre sont à la charge de la
+Art. 34 1Les dépenses occasionnées par un sinistre sont à la charge de la
 commune sur le territoire de laquelle il s'est produit.
 2
 
@@ -534,7 +525,7 @@ Droits et obligations de servir
 Obligation de
 servir
 
-Art. 35 3) 1Chaque commune a le droit d'imposer à toute personne de son
+Art. 357) 1Chaque commune a le droit d'imposer à toute personne de son
 territoire, quelle que soit sa nationalité, l'obligation de coopérer au service de
 défense contre l'incendie par son incorporation dans le corps des sapeurspompiers.
 2
@@ -549,42 +540,39 @@ N'est pas considérée comme apte au service du feu la personne qui ne peut
 exercer aucune fonction dans le corps des sapeurs-pompiers en raison d'une
 invalidité permanente, physique ou psychique. En cas de besoin, celle-ci est
 constatée par un médecin désigné par le Conseil communal.
-Art. 36
+Art. 368)
 Obligation de
 servir
 
-4)
-
-1
-
-Art. 37 Les hommes et femmes incorporés doivent participer à tous les
+Art. 37 1Les hommes et femmes incorporés doivent participer à tous les
 exercices et inspections auxquels ils sont convoqués, ainsi qu'à tous les
 sinistres pour lesquels l'alarme est donnée.
+2
 
-3)
-4)
+Ils sont tenus d'accepter les fonctions ou les grades auxquels ils sont appelés
+et de suivre les cours de formation.
+
+7)
+8)
 
 er
 
 Teneur selon L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1 janvier 2001
-Abrogé par L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1er janvier 2001
+er
+Abrogé par L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1 janvier 2001
 
 7
 
 861.10
-2
-
-Ils sont tenus d'accepter les fonctions ou les grades auxquels ils sont
-appelés et de suivre les cours de formation.
 Classe d'âge et
 incorporation
 
-5)
+9)
+
+1
 
 Art. 38
 service.
-
-1
 
 Les communes déterminent les classes d'âge qui doivent le
 
@@ -598,7 +586,7 @@ Nul ne peut exiger son incorporation dans le corps des sapeurs-pompiers.
 
 Taxe d'exemption
 
-Art. 39 6) 1Les personnes aptes au service du feu non incorporées dans le
+Art. 3910) 1Les personnes aptes au service du feu non incorporées dans le
 corps des sapeurs-pompiers, mais en l'âge de l'être, peuvent être astreintes
 au paiement d'une taxe annuelle d'exemption calculée selon un barème
 soumis à l'approbation du Conseil d'Etat.
@@ -611,9 +599,9 @@ service et du
 paiement de la
 taxe
 
-Art. 40
+11)
 
-7)
+Art. 40
 
 1
 
@@ -628,16 +616,15 @@ e) le personnel indispensable à l'exploitation des services des postes et des
 télécommunications, des transports publics et de distribution d'énergie
 électrique;
 f) le directeur et l'expert cantonal de l'ECAI.
-g) les personnes seules ayant la garde d'un enfant mineur ou s'occupant
-sous leur propre toit d'une personne nécessitant une assistance
-particulière;
+g) les personnes seules ayant la garde d'un enfant mineur ou s'occupant sous
+leur propre toit d'une personne nécessitant une assistance particulière;
 h) les membres des états-majors des organisations de protection civile et des
 formations d'intervention en cas d'urgence.
 2
 
-Lorsqu'un membre d'un couple vivant en ménage commun est incorporé
-dans le corps des sapeurs-pompiers, l'autre est exempté du service et du
-paiement de la taxe.
+Lorsqu'un membre d'un couple vivant en ménage commun est incorporé dans
+le corps des sapeurs-pompiers, l'autre est exempté du service et du paiement
+de la taxe.
 3
 
 Les communes peuvent, avec l'approbation du département, étendre
@@ -647,19 +634,8 @@ feu ou qui exercent déjà une fonction concrète en relation avec la police du
 feu.
 Assurance
 
-5)
-6)
-7)
-
-8
-
-Teneur selon L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1er janvier 2001
-er
-Teneur selon L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1 janvier 2001
-Teneur selon L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1er janvier 2001
-
-861.10
 1
+
 Art. 41 Les membres des corps de sapeurs-pompiers de toutes les
 communes du canton sont assurés contre les accidents survenus ou les
 maladies contractées au service de défense.
@@ -667,6 +643,22 @@ maladies contractées au service de défense.
 
 Le fonds cantonal des sapeurs-pompiers pourvoit aux frais de cette
 assurance.
+
+9)
+
+er
+
+Teneur selon L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1 janvier 2001
+er
+Teneur selon L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1 janvier 2001
+11)
+er
+Teneur selon L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1 janvier 2001
+10)
+
+8
+
+861.10
 Réquisition de
 véhicules
 
@@ -674,8 +666,8 @@ véhicules
 
 Art. 42 Sur réquisition du commandant du corps de sapeurs-pompiers, les
 propriétaires de véhicules automobiles peuvent être astreints à fournir, aux
-risques et périls des communes, les véhicules nécessaires pour la conduite
-du matériel de secours et le transport des sapeurs-pompiers sur le lieu du
+risques et périls des communes, les véhicules nécessaires pour la conduite du
+matériel de secours et le transport des sapeurs-pompiers sur le lieu du
 sinistre.
 2
 
@@ -706,22 +698,17 @@ m) les dispositions pénales.
 2
 
 Ces règlements, qui tiendront compte des directives éventuelles édictées par
-la Fédération cantonale des sapeurs-pompiers, doivent être sanctionnés par
-le Conseil d'Etat.
+la Fédération cantonale des sapeurs-pompiers, doivent être sanctionnés par le
+Conseil d'Etat.
 
 CHAPITRE 5
 Incendies
 Obligations du
 public
 
-1
-
-Art. 44 Toute personne qui aperçoit un incendie doit avertir immédiatement
+Art. 44 1Toute personne qui aperçoit un incendie doit avertir immédiatement
 les habitants du bâtiment en feu et la centrale d'alarme par le moyen le plus
 rapide et le plus efficace.
-9
-
-861.10
 2
 
 Jusqu'au moment de l'arrivée des sapeurs-pompiers, toutes les personnes
@@ -731,6 +718,10 @@ animaux ainsi qu'à l'extinction du feu.
 
 Lorsque les forces d'intervention sont arrivées, le service de défense leur
 incombe, ainsi que la garde des effets sauvés.
+
+9
+
+861.10
 4
 
 Toutefois, en cas de nécessité, le commandant des sapeurs-pompiers peut
@@ -739,14 +730,9 @@ Elles sont alors assurées au même titre que les sapeurs-pompiers.
 Intervention du
 centre de secours
 
-8)
-
-1
-
-Le commandant du corps de sapeurs-pompiers de la commune sur
-Art. 45
-le territoire de laquelle un sinistre se produit doit le signaler immédiatement à
-la centrale d'alarme à laquelle cette commune est rattachée.
+Art. 4512) 1Le commandant du corps de sapeurs-pompiers de la commune
+sur le territoire de laquelle un sinistre se produit doit le signaler immédiatement
+à la centrale d'alarme à laquelle cette commune est rattachée.
 2
 
 Le centre de secours compétent intervient dans les plus brefs délais.
@@ -755,7 +741,7 @@ Intervention
 d'autres
 organismes
 
-Art. 46 9) 1Si le sinistre est important, le commandant du corps de sapeurspompiers de la commune sur le territoire de laquelle le sinistre s'est produit
+Art. 4613) 1Si le sinistre est important, le commandant du corps de sapeurspompiers de la commune sur le territoire de laquelle le sinistre s'est produit
 peut faire appel:
 a) aux corps de sapeurs-pompiers des communes voisines;
 b) à un autre centre de secours que celui auquel elle est rattachée, selon les
@@ -774,9 +760,7 @@ l'ordre et la sécurité aux abords du lieu du sinistre et à en permettre le li
 accès au personnel du service de défense.
 Commandement
 
-1
-
-Art. 47 Les opérations sont dirigées par le commandant du corps de
+Art. 47 1Les opérations sont dirigées par le commandant du corps de
 sapeurs-pompiers de la commune sur le territoire de laquelle le sinistre s'est
 déclaré.
 2
@@ -791,30 +775,35 @@ l'intermédiaire de leurs chefs respectifs.
 
 Si le sinistre est de nature à ne pouvoir être combattu avec efficacité que par
 du personnel spécialisé et muni d'un matériel adéquat, notamment en cas de
-sinistre causé par des hydrocarbures ou des produits chimiques,
-inflammables ou radioactifs, le Conseil d'Etat peut déroger aux dispositions
-du présent article.
+sinistre causé par des hydrocarbures ou des produits chimiques, inflammables
+ou radioactifs, le Conseil d'Etat peut déroger aux dispositions du présent
+article.
 
-8)
-9)
+TITRE IV
+Dispositions pénales et finales
+CHAPITRE PREMIER
+Pénalités
+
+12)
+13)
 
 10
 
 er
 
 Teneur selon L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1 janvier 2001
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
+er
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007
 
 861.10
-TITRE IV
-Dispositions pénales et finales
-CHAPITRE PREMIER
-Pénalités
 Contraventions
 
-10) 1
-Les infractions à la présente loi et à ses dispositions d'exécution
+14)
+
+1
+
 Art. 48
+Les infractions à la présente loi et à ses dispositions d'exécution
 sont punies de l'amende jusqu'à 40.000 francs.
 2
 
@@ -822,28 +811,27 @@ La tentative et la complicité sont punissables.
 
 3
 
-L'application des dispositions pénales particulières de la législation fédérale
-et cantonale demeure réservée.
+L'application des dispositions pénales particulières de la législation fédérale et
+cantonale demeure réservée.
 Auteurs
 responsables
 
 Art. 49 Les architectes, ingénieurs, entrepreneurs et maîtres d'état
-s'occupant de constructions qui contreviennent aux dispositions de la
-présente loi et de ses dispositions d'exécution sont passibles, comme les
-propriétaires eux-mêmes, des peines prévues à l'article précédent.
+s'occupant de constructions qui contreviennent aux dispositions de la présente
+loi et de ses dispositions d'exécution sont passibles, comme les propriétaires
+eux-mêmes, des peines prévues à l'article précédent.
 
-Infraction
-commise dans la
-gestion d'une
-entreprise
-
-Art. 50 Lorsqu'une infraction est commise dans la gestion d'une personne
-morale, d'une société commerciale ou d'une entreprise individuelle, les
-dispositions pénales s'appliquent à la personne physique qui a ou aurait dû
-agir pour elle.
+Infraction commise Art. 50
+dans la gestion
+morale,
+d'une entreprise
 
 1
 
+Lorsqu'une infraction est commise dans la gestion d'une personne
+d'une société commerciale ou d'une entreprise individuelle, les
+dispositions pénales s'appliquent à la personne physique qui a ou aurait dû
+agir pour elle.
 2
 
 La personne morale, la société ou le propriétaire de l'entreprise sont
@@ -857,10 +845,11 @@ Le jugement pénal fixe l'étendue de cette responsabilité.
 Communication
 des décisions
 
-Art. 51 1Toute décision prise par une autorité pénale du canton en vertu de
-la présente loi ou de ses dispositions d'exécution doit être communiquée au
-département, ainsi qu'au Conseil communal du lieu de situation de
-l'immeuble.
+1
+
+Art. 51 Toute décision prise par une autorité pénale du canton en vertu de la
+présente loi ou de ses dispositions d'exécution doit être communiquée au
+département, ainsi qu'au Conseil communal du lieu de situation de l'immeuble.
 2
 
 Si les services compétents ou le Conseil communal en font la demande, le
@@ -868,28 +857,13 @@ dossier doit leur être soumis.
 
 CHAPITRE 2
 Dispositions finales
-Art. 52 11)
-Art. 53
+Art. 5215)
+Art. 5316)
 Abrogation du
 droit antérieur
 
-12)
-
-13)
-Art. 54 La loi sur la police du feu, du 28 mai 1962 , est abrogée dès
-l'entrée en vigueur de la présente loi.
-10)
-
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-er
-Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-12)
-Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-11)
-
-11
-
-861.10
+Art. 54 La loi sur la police du feu, du 28 mai 196217), est abrogée dès l'entrée
+en vigueur de la présente loi.
 
 Promulgation
 
@@ -907,14 +881,25 @@ présente loi.
 
 Il fixe la date de son entrée en vigueur.
 
+14)
+
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+er
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+16)
+er
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+17)
+RLN III 128
+15)
+
+11
+
+861.10
 Loi promulguée par le Conseil d'Etat le 24 juin 1996.
 L'entrée en vigueur est fixée avec effet au 1er juillet 1996.
 
-13)
-
 12
-
-RLN III 128
 
 861.10
 TABLE DES MATIERES
@@ -942,7 +927,7 @@ Département, services et fédération .........................................
 Communes ......................................................................................
 Commission de police du feu ...........................................................
 Maîtres ramoneurs ...........................................................................
-Réunions annuelles .........................................................................
+Réunions annuelles ..........................................................................
 Cours ...............................................................................................
 
 3
@@ -969,7 +954,7 @@ Nature des mesures
 Mesures préventives ........................................................................
 Mesures élémentaires ......................................................................
 Autres mesures ................................................................................
-Etablissements dangereux ..............................................................
+Etablissements dangereux ...............................................................
 
 13
 14
@@ -979,11 +964,11 @@ Etablissements dangereux .......................................................
 CHAPITRE 2
 Inspection des bâtiments
 Bâtiments .........................................................................................
-1. En construction ou en transformation .........................................
-2. Existants .....................................................................................
-Objet de l'inspection ........................................................................
+1. En construction ou en transformation ..........................................
+2. Existants ......................................................................................
+Objet de l'inspection .........................................................................
 Mesures ...........................................................................................
-Mesures provisionnelles ..................................................................
+Mesures provisionnelles ...................................................................
 Nouvelle inspection ..........................................................................
 Inexécution ......................................................................................
 1. Avis .............................................................................................
@@ -991,6 +976,7 @@ Inexécution ...................................................................
 Hypothèque légale ...........................................................................
 Inscription d'une mention .................................................................
 Cession de la créance de la commune ............................................
+Contrôle lors de l'évaluation des bâtiments ......................................
 
 17
 17
@@ -1005,13 +991,13 @@ Cession de la créance de la commune ...........................................
 25
 26
 27
+28
 
 13
 
 861.10
-Contrôle lors de l'évaluation des bâtiments .....................................
 
-28
+14
 
 TITRE III
 Service de défense contre l'incendie
@@ -1028,8 +1014,8 @@ Circonstances graves ...........................................................
 CHAPITRE 2
 Droits et obligations des communes
 Corps de sapeurs-pompiers .............................................................
-Centres de secours intercommunaux ..............................................
-Dépenses occasionnées par un sinistre ..........................................
+Centres de secours intercommunaux ...............................................
+Dépenses occasionnées par un sinistre ...........................................
 
 32
 33
@@ -1040,9 +1026,9 @@ Droits et obligations de servir
 Obligation de servir ..........................................................................
 Abrogé .............................................................................................
 Obligation de servir ..........................................................................
-Classe d'âge et incorporation ..........................................................
-Taxe d'exemption ............................................................................
-Exemption du service et du paiement de la taxe .............................
+Classe d'âge et incorporation ...........................................................
+Taxe d'exemption .............................................................................
+Exemption du service et du paiement de la taxe ..............................
 Assurance ........................................................................................
 Réquisition de véhicules ..................................................................
 
@@ -1063,8 +1049,8 @@ Organisation ...................................................................
 
 CHAPITRE 5
 Incendies
-Obligations du public .......................................................................
-Intervention du centre de secours ...................................................
+Obligations du public ........................................................................
+Intervention du centre de secours ....................................................
 Intervention d'autres organismes .....................................................
 Commandement ..............................................................................
 
@@ -1074,16 +1060,13 @@ Commandement ...................................................................
 47
 
 TITRE IV
-
-14
-
 Dispositions pénales et finales
 CHAPITRE PREMIER
 Pénalités
-Contraventions ................................................................................
+Contraventions .................................................................................
 Auteurs responsables ......................................................................
-Infraction commise dans la gestion d'une entreprise .......................
-Communication des décisions .........................................................
+Infraction commise dans la gestion d'une entreprise ........................
+Communication des décisions ..........................................................
 
 48
 49
@@ -1093,8 +1076,8 @@ Communication des décisions ...................................................
 CHAPITRE 2
 Dispositions finales
 Abrogés ...........................................................................................
-Abrogation du droit antérieur ...........................................................
-Promulgation ...................................................................................
+Abrogation du droit antérieur ............................................................
+Promulgation ....................................................................................
 
 52, 53
 54
