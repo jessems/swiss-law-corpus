@@ -4,79 +4,57 @@ sr: "312.057"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/863"
 title: "Verordnung vom 3. Dezember 2010 über die Anlage beschlagnahmter Vermögenswerte"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/863/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-863-20110101-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/863/20130201/de/xml/fedlex-data-admin-ch-eli-cc-2010-863-20130201-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Anlage beschlagnahmter Vermögenswerte
-
 312.057
 
-vom 3. Dezember 2010 (Stand am 1. Januar 2011)
+Verordnung<br>über die Anlage beschlagnahmter Vermögenswerte
+
+vom 3. Dezember 2010 (Stand am 1. Februar 2013)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 266 Absatz 6 der Strafprozessordnung1 (StPO),
-verordnet:
-Art. 1
 
-Grundsatz
+gestützt auf Artikel 266 Absatz 6 der Strafprozessordnung[^1] (StPO),
+
+verordnet:
+
+###### Art. 1 Grundsatz
 
 Beschlagnahmte Vermögenswerte sind möglichst sicher, werterhaltend und ertragbringend anzulegen.
-Art. 2
 
-Bargelder, Erlöse und Erträge
+###### Art. 2 Bargelder, Erlöse und Erträge
 
-1 Übersteigt der Betrag beschlagnahmter Bargelder 5000 Franken oder dauert die
+<sup>1</sup> Übersteigt der Betrag beschlagnahmter Bargelder 5000 Franken oder dauert die Beschlagnahme länger als drei Monate, so muss die Verfahrensleitung die beschlagnahmten Bargelder bei ihrer Staatskasse beziehungsweise in den von Behörden des Bundes geführten Verfahren bei der Eidgenössischen Finanzverwaltung hinterlegen oder sie auf den Namen der Strafbehörde auf Spar- oder Kontokorrentkonten bei einer Bank anlegen, die dem Bankengesetz vom 8. November 1934[^2] untersteht.[^3]
 
-Beschlagnahme länger als drei Monate, so muss die Verfahrensleitung beschlagnahmte Bargelder bei ihrer Staatskasse hinterlegen oder sie auf den Namen der
-Strafbehörde auf Spar- oder Kontokorrentkonten bei einer Bank anlegen, die dem
-Bankengesetz vom 8. November 19342 untersteht.
-2 Bei der Staatskasse hinterlegte Bargelder sind zum gleichen Satz zu verzinsen wie
+<sup>2</sup>
 
-Steuervorauszahlungen. Auf Spar- oder Kontokorrentkonten angelegte Bargelder
-werden von der Strafbehörde zu dem für diese Konten geltenden Zinssatz verzinst.
-3 Für
+Bei der Staatskasse oder der Eidgenössischen Finanzverwaltung in Schweizer Franken oder Fremdwährungen hinterlegte Bargelder werden marktkonform verzinst. Der Zinssatz wird festgelegt durch:
 
-Erlöse aus beschlagnahmten Forderungen oder aus der Verwertung von
-Gegenständen, Wertpapieren oder andern Werten mit einem Börsen- oder Marktpreis sowie für Erträge aus beschlagnahmten Vermögenswerten gelten die Bestimmungen der Absätze 1 und 2 sinngemäss.
-Art. 3
+- a. die zuständige kantonale Behörde: für Bargelder, die bei einer Staatskasse hinterlegt sind;
+- b. die Eidgenössische Finanzverwaltung: für die bei ihr hinterlegten Bargelder.[^4]
 
-Kontoauszüge
+<sup>3</sup> Für Erlöse aus beschlagnahmten Forderungen oder aus der Verwertung von Gegenständen, Wertpapieren oder andern Werten mit einem Börsen- oder Marktpreis sowie für Erträge aus beschlagnahmten Vermögenswerten gelten die Bestimmungen der Absätze 1 und 2 sinngemäss.
 
-1 Die Verfahrensleitung sorgt dafür, dass über Spar- und Kontokorrentkonten halb-
+###### Art. 3 Kontoauszüge
 
-jährlich ein Kontoauszug erstellt und in den Verfahrensakten abgelegt wird.
-2 Sie sorgt überdies dafür, dass ein Kontoauszug erstellt und abgelegt wird bei:
+<sup>1</sup> Die Verfahrensleitung sorgt dafür, dass über Spar- und Kontokorrentkonten halbjährlich ein Kontoauszug erstellt und in den Verfahrensakten abgelegt wird.
 
-a.
+<sup>2</sup>
 
-Einstellung des Verfahrens;
+Sie sorgt überdies dafür, dass ein Kontoauszug erstellt und abgelegt wird bei:
 
-b.
+- a. Einstellung des Verfahrens;
+- b. Erlass eines Strafbefehls;
+- c. Anklageerhebung.
 
-Erlass eines Strafbefehls;
-
-c.
-
-Anklageerhebung.
-
-AS 2010 6003
-1
-SR 312.0
-2
-SR 952.0
-
-1
-
-312.057
-Art. 4
-
-Strafprozessrecht
-
-Inkrafttreten
+###### Art. 4 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-2
+[^1]: SR 312.0
+[^2]: SR 952.0
+[^3]: Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2012 7269).
+[^4]: Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2012 7269).
