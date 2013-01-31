@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.0"
 title: "Loi cantonale sur l'aménagement du territoire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/57586/fr"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/57590/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10901"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ cantonale sur l'aménagement du territoire (LCAT)
 
 Etat au
 er
-1 janvier 2011
+1 février 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 21 août 1991,
@@ -329,7 +329,8 @@ a) par rapport à une forêt, par l'article 29a de la loi forestière, du 31 mai
 8)
 du canton, du 14 février 1966 ;
 b) par rapport à une vigne, par les articles 8 et 9a de la loi sur la viticulture, du
-30 juin 19769);
+9)
+30 juin 1976 ;
 c) par rapport aux routes, par les articles 56 et 56a de la loi sur les routes et
 10)
 voies publiques, du 21 août 1849 .
@@ -1775,8 +1776,6 @@ construction, transformation ou réparation d'immeuble de nature à entraver ou
 
 Les cas d'expropriation matérielle sont réservés.
 
-Formalités et
-durée
 46)
 
 er
@@ -1804,6 +1803,9 @@ Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 20
 
 701.0
+Formalités et
+durée
+
 1
 
 Art. 101 Cette interdiction doit faire l'objet de deux publications dans la
@@ -2249,11 +2251,11 @@ CHAPITRE 4
 Hypothèques légales
 Conditions
 
-Art. 123 Les contributions d'équipement dues à la commune et les
-contributions de plus-value dues à l'Etat sont garanties par une hypothèque
-légale, valable sans inscription, conformément aux articles 836 du code civil
-suisse72) et 99 de la loi concernant l'introduction du code civil suisse, du 22
-mars 191073).
+Art. 12372) Les contributions d'équipement et les taxes d'équipement dues à
+la commune et les contributions de plus-value dues à l'Etat peuvent être
+garanties par une hypothèque légale inscrite au registre foncier conformément
+aux articles 836 du code civil suisse73) et 99 de la loi concernant l'introduction
+du code civil suisse (LI-CC), du 22 mars 191074).
 
 Information
 
@@ -2265,8 +2267,11 @@ pour délivrer cette attestation.
 71)
 
 Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
-RS 210
+er
+Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
 73)
+RS 2010
+74)
 RSN 211.1
 72)
 
@@ -2278,11 +2283,11 @@ Recours
 Autorités de
 recours
 
-Art. 12574) 1Les décisions des communes et des autorités chargées de
+Art. 12575) 1Les décisions des communes et des autorités chargées de
 délivrer les décisions spéciales en matière de plans d’affectation sont
 susceptibles d’un recours au Conseil d’Etat puis au Tribunal cantonal,
 conformément à la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 197975).
+du 27 juin 197976).
 2
 
 Lorsque la décision a été rendue après une mise à l'enquête publique, les
@@ -2341,14 +2346,14 @@ Art. 130 L'Etat prend à sa charge les frais inhérents aux études
 d'aménagement du territoire qu'il entreprend, notamment ceux relatifs à
 l'élaboration de la conception directrice et du plan directeur.
 
-74)
+75)
 
 Teneur selon L du 25 mars 1996 (FO 1996 N° 26), L du 30 août 2005 (FO 2005 N° 70) avec
 er
 er
 effet au 1 janvier 2006 et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier
 2011
-75)
+76)
 RSN 152.130
 
 26
@@ -2357,7 +2362,7 @@ RSN 152.130
 2
 
 Le décret concernant le financement des mesures prises par l'Etat en vue de
-l'aménagement du territoire, du 5 septembre 196676), est applicable.
+l'aménagement du territoire, du 5 septembre 196677), est applicable.
 3
 
 Les subventions fédérales sont réservées.
@@ -2376,11 +2381,11 @@ Art. 132 L'Etat peut, seul ou avec l'aide de la Confédération, et
 conformément à la loi sur les finances, contribuer au versement d'indemnités
 incombant aux communes, par suite de mesures importantes d'aménagement
 du territoire qu'elles ont prises.
-Art. 133 à 14177)
+Art. 133 à 14178)
 
 Abrogation
 
-Art. 142 La loi cantonale sur l'aménagement du territoire, du 24 juin 198678),
+Art. 142 La loi cantonale sur l'aménagement du territoire, du 24 juin 198679),
 est abrogée.
 
 Référendum
@@ -2403,20 +2408,20 @@ er
 Loi promulguée par le Conseil d'Etat, le 1 avril 1992 avec entrée en vigueur
 immédiate.
 
-Disposition transitoire à la modification du 30 août 200579)
+Disposition transitoire à la modification du 30 août 200580)
 Les procédures d'adoption de plans d'affectation déjà engagées au moment
 de l'entrée en vigueur de la présente loi sont soumises au nouveau droit.
 
-76)
+77)
 
 RSN 702.0
 er
 Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-78)
-RLN XII 51
 79)
+RLN XII 51
+80)
 FO 2005 N° 70
-77)
+78)
 
 27
 
