@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "511.551.2"
 title: "Vereinbarung zwischen den Kantonen Aargau und Solothurn über die Autobahnpolizei auf der N1"
 lang: "de"
-version: "1988-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/511.551.2/versions/4013/show_as_json"
+version: "2013-02-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/511.551.2/versions/4121/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16184"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vereinbarung zwischen den Kantonen Aargau und Solothurn über die Autobahnpolizei auf der N1
 
-Vom 29.08.1967 (Stand 01.01.1988)
+Vom 29.08.1967 (Stand 01.02.2013)
 
 Der Regierungsrat des Kantons Aargau und der Regierungsrat des Kantons Solothurn
 
@@ -29,6 +29,10 @@ treffen folgende Vereinbarung:
 
 - a) von der Autobahnpolizei des Kantons Solothurn auf der südlichen Fahrbahn von der Kantonsgrenze bei Ruppoldingen-Rishalde km 57,209 bis zum km 58,154 (Notrufsäule 58) und auf dem südlichen Anschluss bis zur Landstrasse L, Aarburg-Rothrist;
 - b) von der Autobahnpolizei des Kantons Aargau auf der nördlichen Fahrbahn von der Kantonsgrenze bei Ruppoldingen-Rishalde km 57,209 bis zum km 56,734 (Notrufsäule 57) und auf dem Teilstück, das auf dem Gebiet der Einwohnergemeinde Walterswil liegt, km 62,816 bis km 64,609.
+
+###### Art. 1<sup>bis</sup>\* Erweitertes Zuständigkeitsgebiet während der Ausbauphase
+
+<sup>1</sup> Die Kantonspolizei Solothurn nimmt die Aufgaben nach Artikel 1, 4 und 5 ausserdem ab Kantonsgrenze Solothurn/Aargau (km 57,200) bis zur Verzweigung Wiggertal (km 59,500) in beiden Fahrtrichtungen wahr.
 
 # 2. Zuständigkeit
 
@@ -135,12 +139,14 @@ GS-Fundstelle nicht vorhanden
 |---|---|---|---|---|
 | 29.08.1967 | 13.10.1967 | Erlass | Erstfassung | GS-Fundstelle nicht vorhanden |
 | 16.01.1989 | 01.01.1988 | Art. 14 | totalrevidiert | - |
+| 20.11.2012 | 01.02.2013 | Art. 1<sup>bis</sup> | eingefügt | GS 2012, 76 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.08.1967 | 13.10.1967 | Erstfassung | GS-Fundstelle nicht vorhanden |
+| Art. 1<sup>bis</sup> | 20.11.2012 | 01.02.2013 | eingefügt | GS 2012, 76 |
 | Art. 14 | 16.01.1989 | 01.01.1988 | totalrevidiert | - |
 
 [^1]: SR 741.01.
