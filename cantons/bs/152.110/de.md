@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.110"
 title: "Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2012-06-06"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/2275/show_as_json"
+version: "2013-02-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/2386/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2820"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rate
 
 (AB)
 
-Vom 29. Juni 2006 (Stand 6. Juni 2012)
+Vom 29. Juni 2006 (Stand 1. Februar 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -55,7 +55,7 @@ erlässt folgende Ausführungsbestimmungen:
 
 ###### § 6 Einladung
 
-<sup>1</sup> Als Einladung zur Sitzung versendet die Präsidentin oder der Präsident eine gedruckte Mitteilung und publiziert sie im Kantonsblatt. Sie ist zusammen mit der vorgeschlagenen Tagesordnung und dem Geschäftsverzeichnis spätestens sechs Tage vor der Sitzung bei der Post zum Versand aufzugeben.
+<sup>1</sup> Die Einladung zur Sitzung ist spätestens sechs Tage vorher zusammen mit der vorgeschlagenen Tagesordnung und dem Geschäftsverzeichnis den Mitgliedern des Grossen Rates zuzustellen und der Öffentlichkeit zugänglich zu machen. \*
 
 <sup>2</sup> Der Grosse Rat legt den Gegenstand und den Ablauf einer Sondersitzung gemäss § 97 Abs. 3 lit. b der Kantonsverfassung in einer ordentlichen Sitzung fest.
 
@@ -66,7 +66,7 @@ erlässt folgende Ausführungsbestimmungen:
 - a) die neu eingegangenen Geschäfte;
 - b) die beim Parlamentsdienst zur späteren Traktandierung liegenden Geschäfte;
 - c) die bei Kommissionen liegenden Geschäfte;
-- d) Motionen, Anzüge, Planungsanzüge, Budgetpostulate, Vorgezogene Budgetpostulate und Schriftliche Anfragen im Wortlaut;
+- d) \* Motionen, Anzüge, Planungsanzüge, Budgetpostulate, Vorgezogene Budgetpostulate, Anträge auf Einreichung von Standesinitiativen und Schriftliche Anfragen im Wortlaut;
 - e) Interpellationen, die vor der Drucklegung eingegangen sind, im Wortlaut.
 
 ###### § 8 Protokoll
@@ -93,7 +93,7 @@ erlässt folgende Ausführungsbestimmungen:
 
 <sup>2</sup> Die Tonaufzeichnungen der Ratsverhandlungen werden dem Staatsarchiv zur Aufbewahrung zuhanden der Öffentlichkeit überlassen. \*
 
-<sup>3</sup> Über Gesetzesberatungen sind aufgrund der Aufzeichnung Wortprotokolle zu erstellen. Das Ratsbüro oder der Grosse Rat können für weitere Beratungsgegenstände eine Wortprotokollierung oder eine substanzielle Protokollierung beschliessen. Das Ratsbüro erlässt Richtlinien über deren Form und Inhalt.
+<sup>3</sup> Über die Verhandlungen wird ein Wortprotokoll erstellt. \*
 
 ###### § 10 Verhandlungssprache
 
@@ -121,9 +121,9 @@ Für jede halbtägige Sitzung im Plenum:
 
 <sup>5</sup> Die genannten Ansätze sind die netto ausbezahlten Beträge.
 
-###### § 12 Besondere Entschädigungen
+###### § 12 \* Besondere Entschädigungen
 
-<sup>1</sup> Für aufwändige Zusatz- und Untersuchungsaufträge kann das Ratsbüro einem Mitglied des Grossen Rates auf sein Gesuch hin eine einmalige Entschädigung ausrichten.
+<sup>1</sup> Für aufwändige Zusatz- und Untersuchungsaufträge kann das Ratsbüro einem Mitglied des Grossen Rates auf sein Gesuch hin oder auf Antrag eines Kommissionspräsidiums eine einmalige Entschädigung ausrichten.
 
 ###### § 13 \* Verlust des Sitzungsgeldes
 
@@ -170,9 +170,9 @@ Für jede halbtägige Sitzung im Plenum:
 
 # II. Behandlung der Geschäfte
 
-###### § 20 Versand der Geschäftsunterlagen
+###### § 20 Zugang zu den Geschäftsunterlagen \*
 
-<sup>1</sup> Motionen, Anzüge, Planungsanzüge, Budgetpostulate, Vorgezogene Budgetpostulate, Initiativbegehren, Ratschläge, Schreiben, Berichte und Anträge des Regierungsrates und der Kommissionen mit Ausnahme derjenigen der Begnadigungskommission müssen mindestens drei Wochen vor ihrer Behandlung an die Mitglieder des Grossen Rates versandt werden.
+<sup>1</sup> Alle Geschäftsunterlagen, mit Ausnahme derjenigen zu den Begnadigungen und den Interpellationen, sind mindestens drei Wochen vor ihrer Behandlung den Mitgliedern des Grossen Rates zuzustellen. \*
 
 <sup>2</sup> In dringenden Fällen kann der Grosse Rat mit einer Mehrheit von zwei Dritteln der Stimmen auch dann die Behandlung eines Geschäftes beschliessen, wenn diese Frist nicht eingehalten ist.
 
@@ -222,7 +222,7 @@ Für jede halbtägige Sitzung im Plenum:
 
 <sup>1</sup> Sofern die Ausführungsbestimmungen nichts anderes vorsehen, ist die Redezeit für die Fraktionssprecherinnen und Fraktionssprecher auf zehn Minuten, für alle übrigen Votierenden auf fünf Minuten beschränkt. Ausgenommen sind die Referentinnen und Referenten des Regierungsrates und der Kommissionen.
 
-<sup>2</sup> Die Redezeit für die Begründung von Interpellationen und für die Befriedigterklärungen der Interpellantinnen und Interpellanten, sowie für alle Voten im Zusammenhang mit der Überweisung von Motionen, Anzügen, Planungsanzügen, Budgetpostulaten und Vorgezogenen Budgetpostulaten ist auf fünf Minuten beschränkt. \*
+<sup>2</sup> Die Redezeit für die Begründung von Interpellationen und für die Befriedigterklärungen der Interpellantinnen und Interpellanten, sowie für alle Voten im Zusammenhang mit der Überweisung von Motionen, Anzügen, Planungsanzügen, Budgetpostulaten, Vorgezogenen Budgetpostulaten und Anträgen auf Einreichung von Standesinitiativen ist auf fünf Minuten beschränkt. \*
 
 <sup>3</sup> Die Redezeit für die Beantwortung von Interpellationen durch ein Mitglied des Regierungsrates ist auf zehn Minuten beschränkt. \*
 
@@ -246,7 +246,7 @@ Für jede halbtägige Sitzung im Plenum:
 
 <sup>1</sup> Die Stimmabgabe erfolgt in der Regel mit der Abstimmungsanlage.
 
-<sup>2</sup> Liegt zu einem Gegenstand nur ein einziger Antrag vor, so stellt das Präsidium dessen stillschweigende Annahme fest. Bei Schlussabstimmungen über Vorlagen sowie bei Abstimmungen über Begnadigungen und über Bürgeraufnahmen ist immer abzustimmen.
+<sup>2</sup> Liegt zu einem Gegenstand nur ein einziger Antrag vor, so stellt das Präsidium dessen stillschweigende Annahme fest. Bei Schlussabstimmungen über Vorlagen sowie bei Abstimmungen über Begnadigungen ist keine stillschweigende Annahme möglich. \*
 
 ###### § 30a \* Ausnahmen von der elektronischen Stimmabgabe
 
@@ -368,9 +368,27 @@ Für jede halbtägige Sitzung im Plenum:
 - f) die Wirtschafts- und Abgabekommission;
 - g) die Regiokommission.
 
+###### § 43a \* Globalverteilung der Sitze
+
+<sup>1</sup> Für jede Fraktion wird der Gesamtanspruch der Sitze in den Kommissionen nach dem Bruchzahlverfahren berechnet.
+
+<sup>2</sup> Anschliessend wird für jede Fraktion der Sitzanspruch in den einzelnen Kommissionen nach dem Bruchzahlverfahren berechnet. Die Ganzzahl dieses Ergebnisses entspricht der Anzahl der Basissitze der einzelnen Fraktionen in jeder Kommission.
+
+<sup>3</sup> Die Differenz zwischen der Summe der Basissitze und dem Gesamtanspruch entspricht der Anzahl Zusatzsitze.
+
+<sup>4</sup> Verfahren der Verteilung der Zusatzsitze:
+
+- a) In jeder Kommission darf maximal ein Zusatzsitz pro Fraktion beansprucht werden.
+- b) Haben mehrere Fraktionen aufgrund des gleichen Quotienten den gleichen Anspruch auf den nächsten Zusatzsitz, entscheidet das Los.
+- c) Die Zusatzsitze der Fraktionen ohne Basissitze und mit Basissitzen werden getrennt verteilt.
+- d) Die Fraktionen ohne Basissitze belegen ihre Zusatzsitze im Turnus der Reihenfolge des Rests des Bruchzahlverfahrens bei der Berechnung des Anspruches pro Kommission.
+- e) Die Fraktionen mit Basissitzen belegen anschliessend ihre Zusatzsitze anhand einer Liste, die gemäss lit. d erstellt wurde. Diese Liste wird in umgekehrter Reihenfolge abgearbeitet.
+
+<sup>5</sup> Bei Unklarheiten können die verbleibenden Sitze in Absprache zwischen den beteiligten Fraktionen verteilt werden. Ansonsten entscheidet der Grosse Rat mit zwei Dritteln der Stimmen auf Antrag des Ratsbüros.
+
 ###### § 44 Einberufung
 
-<sup>1</sup> Die Kommissionen werden durch ihre Präsidien unter Angabe der Traktanden eingeladen. Ein Viertel der Kommissionsmitglieder, mindestens drei, können die Einberufung einer Sitzung verlangen.
+<sup>1</sup> Die Kommissionen werden durch ihre Präsidien unter Angabe der Traktanden eingeladen. Mindestens ein Viertel der Kommissionsmitglieder kann die Einberufung einer Sitzung verlangen. \*
 
 <sup>2</sup> Die Kommissionen können zur Vorbereitung einzelner Fragen Subkommissionen bilden.
 
@@ -442,7 +460,7 @@ Für jede halbtägige Sitzung im Plenum:
 
 ###### § 54 Minderheitsbericht
 
-<sup>1</sup> Eine Minderheit von mindestens einem Viertel der Kommission, mindestens jedoch drei Mitgliedern, kann einen eigenen Bericht vorlegen und durch ein von ihnen bestimmtes Mitglied der Kommission als Referentin oder Referenten vertreten lassen.
+<sup>1</sup> Eine Minderheit von mindestens einem Viertel der Kommissionsmitglieder kann einen eigenen Bericht vorlegen und durch ein von ihr bestimmtes Mitglied der Kommission als Referentin oder Referent vertreten lassen. \*
 
 <sup>2</sup> Sofern aus einer Kommission ein Mehrheits- und ein Minderheitsbericht vorgelegt werden sollen, sind die Entwürfe beider Berichte gleichzeitig der Kommission vorzulegen.
 
@@ -476,7 +494,6 @@ KB 05.07.2006
 |---|---|---|---|---|
 | 29.06.2006 | 09.09.2006 | Erlass | Erstfassung | KB 05.07.2006 |
 | 05.12.2007 | 01.02.2009 | § 14 | totalrevidiert | - |
-| 12.11.2008 | 01.02.2009 | § 26 Abs. 2 | geändert | - |
 | 12.11.2008 | 01.02.2009 | § 26 Abs. 3 | eingefügt | - |
 | 12.11.2008 | 01.02.2009 | § 29 Abs. 2 | geändert | - |
 | 12.11.2008 | 01.02.2009 | § 42a | eingefügt | - |
@@ -485,6 +502,9 @@ KB 05.07.2006
 | 12.11.2008 | 01.02.2009 | § 48 | aufgehoben | - |
 | 13.10.2010 | 17.10.2010 | § 9 Abs. 2 | geändert | - |
 | 19.01.2011 | 23.01.2011 | § 22a | eingefügt | - |
+| 11.05.2011 | 01.02.2013 | § 43a | eingefügt | - |
+| 11.05.2011 | 01.02.2013 | § 44 Abs. 1 | geändert | - |
+| 11.05.2011 | 01.02.2013 | § 54 Abs. 1 | geändert | - |
 | 07.12.2011 | 06.06.2012 | § 5 Abs. 2 | geändert | - |
 | 07.12.2011 | 06.06.2012 | § 8 Abs. 3, lit. e) | geändert | - |
 | 07.12.2011 | 06.06.2012 | § 8 Abs. 3, lit. f) | geändert | - |
@@ -492,6 +512,14 @@ KB 05.07.2006
 | 07.12.2011 | 06.06.2012 | § 13 | totalrevidiert | - |
 | 07.12.2011 | 06.06.2012 | § 30 | totalrevidiert | - |
 | 07.12.2011 | 06.06.2012 | § 30a | eingefügt | - |
+| 17.10.2012 | 01.02.2013 | § 6 Abs. 1 | geändert | - |
+| 17.10.2012 | 01.02.2013 | § 7 Abs. 1, lit. d) | geändert | - |
+| 17.10.2012 | 01.02.2013 | § 9 Abs. 3 | geändert | - |
+| 17.10.2012 | 01.02.2013 | § 12 | totalrevidiert | - |
+| 17.10.2012 | 01.02.2013 | § 20 | Titel geändert | - |
+| 17.10.2012 | 01.02.2013 | § 20 Abs. 1 | geändert | - |
+| 17.10.2012 | 01.02.2013 | § 26 Abs. 2 | geändert | - |
+| 17.10.2012 | 01.02.2013 | § 30 Abs. 2 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -499,21 +527,31 @@ KB 05.07.2006
 |---|---|---|---|---|
 | Erlass | 29.06.2006 | 09.09.2006 | Erstfassung | KB 05.07.2006 |
 | § 5 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
+| § 6 Abs. 1 | 17.10.2012 | 01.02.2013 | geändert | - |
+| § 7 Abs. 1, lit. d) | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 8 Abs. 3, lit. e) | 07.12.2011 | 06.06.2012 | geändert | - |
 | § 8 Abs. 3, lit. f) | 07.12.2011 | 06.06.2012 | geändert | - |
 | § 9 Abs. 2 | 13.10.2010 | 17.10.2010 | geändert | - |
+| § 9 Abs. 3 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 11 | 07.12.2011 | 01.02.2012 | totalrevidiert | - |
+| § 12 | 17.10.2012 | 01.02.2013 | totalrevidiert | - |
 | § 13 | 07.12.2011 | 06.06.2012 | totalrevidiert | - |
 | § 14 | 05.12.2007 | 01.02.2009 | totalrevidiert | - |
+| § 20 | 17.10.2012 | 01.02.2013 | Titel geändert | - |
+| § 20 Abs. 1 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 22a | 19.01.2011 | 23.01.2011 | eingefügt | - |
-| § 26 Abs. 2 | 12.11.2008 | 01.02.2009 | geändert | - |
+| § 26 Abs. 2 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 26 Abs. 3 | 12.11.2008 | 01.02.2009 | eingefügt | - |
 | § 29 Abs. 2 | 12.11.2008 | 01.02.2009 | geändert | - |
 | § 30 | 07.12.2011 | 06.06.2012 | totalrevidiert | - |
+| § 30 Abs. 2 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 30a | 07.12.2011 | 06.06.2012 | eingefügt | - |
 | § 42a | 12.11.2008 | 01.02.2009 | eingefügt | - |
+| § 43a | 11.05.2011 | 01.02.2013 | eingefügt | - |
+| § 44 Abs. 1 | 11.05.2011 | 01.02.2013 | geändert | - |
 | § 46a | 12.11.2008 | 01.02.2009 | eingefügt | - |
 | § 47 Abs. 3 | 12.11.2008 | 01.02.2009 | geändert | - |
 | § 48 | 12.11.2008 | 01.02.2009 | aufgehoben | - |
+| § 54 Abs. 1 | 11.05.2011 | 01.02.2013 | geändert | - |
 
 [^1]: SG 152.100.
