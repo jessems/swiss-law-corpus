@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.500"
 title: "Reglement betreffend Akkreditierung der Medienschaffenden und Zutritt zum Grossen Rat"
 lang: "de"
-version: "2005-12-11"
-source: "https://www.lexfind.ch/tolv/185971/de"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/189667/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2955"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ Akkreditierung Medienschaffender: Reglement
 
 Reglement betreffend Akkreditierung der Medienschaffenden und Zutritt
 zum Grossen Rat
-Vom 7. Dezember 2005 (Stand 11. Dezember 2005)
+Vom 7. Dezember 2005 (Stand 1. Februar 2013)
 Das Büro des Grossen Rates,
-gestützt auf §§ 12 und 13 der Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung
-des Grossen Rates (AB) vom 24. März 1988 1),
+gestützt auf §§ 18 und 19 der Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung
+des Grossen Rates (AB) vom 29. Juni 2006 1),
 beschliesst:
 
 A. Akkreditierung der Medienschaffenden
@@ -59,7 +59,7 @@ Die akkreditierten Medien sind zur unentgeltlichen Publikation kurzgefasster Ber
 
 Bildaufnahmen
 
-Bildaufnahmen sind nur mit Bewilligung der Präsidentin oder des Präsidenten gestattet.
+… 2)
 
 B. Zutritt zum Grossen Rat
 § 5
@@ -70,8 +70,10 @@ An den Sitzungstagen des Grossen Rates ist der Zugang zu den vom Grossen Rat ben
 1
 
 1)
+2)
 
-Diese Geschäftsordnung ist aufgehoben. Massgebend ist jetzt die Geschäftsordnung des Grossen Rates (GO) vom 29. 6. 2006 (SG 152.100).
+SG 152.110
+§ 4 aufgehoben durch Beschluss des Ratsbüros vom 10.09.2012 (wirksam seit 01.02.2013; Bericht des Ratsbüros Nr. 12.5238.01).
 
 1
 
@@ -194,13 +196,13 @@ Durch dieses Reglement wird das Reglement für die Medien vom 21. April 1993 auf
 § 16
 1
 
-2)
+3)
 
 Aufhebung bisherigen Rechts
 
 Wirksamkeit
 
-Dieses Reglement ist zu publizieren; es wird sofort wirksam. 2)
+Dieses Reglement ist zu publizieren; es wird sofort wirksam. 3)
 
 Wirksam seit 11. 12. 2005.
 
