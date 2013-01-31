@@ -4,15 +4,15 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Ordinanza del 24 febbraio 2010 che istituisce provvedimenti nei confronti della Guinea"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20130101-it-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20130201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.138.1
 Ordinanza
 che istituisce provvedimenti nei confronti della Guinea
-del 24 febbraio 2010 (Stato 1° gennaio 2013)
+del 24 febbraio 2010 (Stato 1° febbraio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -187,12 +187,18 @@ SECO; essa può ordinare sequestri o confische.
 
 Commercio con l'estero
 
-Sezione 3: Disposizioni finali
+Sezione 3: Pubblicazione ed entrata in vigore4
+Art. 7a5
+
+Pubblicazione
+
+Il contenuto dell’allegato 2 non è pubblicato né nella Raccolta ufficiale delle leggi
+federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 Art. 8
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 16 dicembre 20094 che istituisce provvedimenti nei confronti della
+L’ordinanza del 16 dicembre 20096 che istituisce provvedimenti nei confronti della
 Guinea è abrogata.
 Art. 9
 
@@ -201,9 +207,15 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 25 febbraio 2010.
 
 4
+5
+6
 
 4
 
+Nuovo testo giusta il n. I 13 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
+degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+Introdotto dal n. I 13 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
+allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 [RU 2009 6863]
 
 Provvedimenti nei confronti della Guinea
@@ -216,8 +228,8 @@ Beni che possono essere utilizzati per la repressione interna
 1
 
 Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del
-25 febbraio 19985 sul materiale bellico (OMB) e nell’allegato 3
-dell’ordinanza del 25 giugno 19976 sul controllo dei beni a duplice impiego
+25 febbraio 19987 sul materiale bellico (OMB) e nell’allegato 3
+dell’ordinanza del 25 giugno 19978 sul controllo dei beni a duplice impiego
 (OBDI).
 
 2
@@ -260,8 +272,8 @@ d. tetranitrato di pentaeritrite (PETN);
 e. cloruro di picrile;
 f. 2,4,6 trinitrotoluene (TNT).
 
-5
-6
+7
+8
 
 RS 514.511
 RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente sito Internet (SECO):
@@ -377,88 +389,18 @@ degli articoli di cui al presente elenco.
 
 Commercio con l'estero
 
-Allegato 27
+Allegato 29
 (art. 2 e 4)
 
-Persone fisiche, imprese e organizzazioni alle quali si applicano
-i provvedimenti di cui agli articoli 2 e 4
-Nome (ed eventuali
-pseudonimi)
+Persone fisiche interessate dalle sanzioni finanziarie e
+dal divieto di entrata e di transito nonché imprese e
+organizzazioni interessate dalle sanzioni finanziarie
 
-Informazioni sull’identità (data e
-luogo di nascita (d.d.n. e l.d.n.),
-numero di passaporto
-(Pass.)/carta d’identità, …)
-
-Funzione o motivi
-
-1.
-
-Moussa Dadis
-CAMARA
-
-d.d.n.: 1.1.1964 o
-29.12.1968
-Pass.: R0001318
-
-2.
-
-Moussa Tiégboro
-CAMARA
-
-d.d.n.: 1.1.1968
-Pass.: 7190
-
-3.
-
-Dr. Abdoulaye
-Chérif DIABY
-
-d.d.n.: 26.2.1957
-Pass.: 13683
-
-4.
-
-Aboubacar Chérif
-(alias Toumba)
-DIAKITÉ
-
-5.
-
-Jean-Claude PIVI
-(alias Coplan)
-
-Capitano
-Persona identificata dalla commissione internazionale d’inchiesta
-come responsabile degli eventi
-verificatisi il 28 settembre 2009 in
-Guinea.
-Comandante
-Persona identificata dalla commissione internazionale d’inchiesta
-come responsabile degli eventi
-verificatisi il 28 settembre 2009 in
-Guinea.
-Colonnello
-Persona identificata dalla commissione internazionale d’inchiesta
-come responsabile degli eventi
-verificatisi il 28 settembre 2009 in
-Guinea.
-Tenente
-Persona identificata dalla commissione internazionale d’inchiesta
-come responsabile degli eventi
-verificatisi il 28 settembre 2009 in
-Guinea.
-Tenente
-Persona identificata dalla commissione internazionale d’inchiesta
-come responsabile degli eventi
-verificatisi il 28 settembre 2009 in
-Guinea.
-
-7
+9
 
 8
 
-d.d.n.: 1.1.1960
-
-Nuovo testo giusta il n. I dell’O del DEFR dell’11 mag. 2012, in vigore dal 29 mag. 2012
-(RU 2012 2881).
+Non pubblicato nella RU (vedi RU 2013 255). È possibile ordinare il contenuto
+dell’allegato presso il settore Sanzioni della SECO, 3003 Berna oppure consultarlo al
+seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
+Sanzioni / Embarghi
