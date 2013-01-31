@@ -4,15 +4,15 @@ sr: "946.231.132.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/79"
 title: "Ordinanza del 3 febbraio 2010 che istituisce provvedimenti nei confronti dell'Eritrea"
 lang: "it"
-version: "2010-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/79/20100204/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-79-20100204-it-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/79/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-79-20130201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.132.9
 Ordinanza
 che istituisce provvedimenti nei confronti dell’Eritrea
-del 3 febbraio 2010 (Stato 4 febbraio 2010)
+del 3 febbraio 2010 (Stato 1° febbraio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -59,6 +59,8 @@ S/RES/1907 (2009); consultabile sul seguente sito Internet dell’ONU:
 www.un.org/documents/scres.htm
 3
 RS 946.202
+4
+RS 514.51
 
 1
 
@@ -101,8 +103,6 @@ Definizioni
 
 Nella presente ordinanza s’intende per:
 
-4
-
 2
 
 a.
@@ -129,8 +129,6 @@ d.
 blocco delle risorse economiche: l’impedimento dell’impiego di tali risorse
 per acquisire averi, merci o servizi, comprese la vendita, la locazione o la
 costituzione in pegno delle risorse medesime.
-
-RS 514.51
 
 Provvedimenti nei confronti dell’Eritrea
 
@@ -197,26 +195,52 @@ SECO, che può ordinare sequestri o confische.
 
 946.231.132.9
 
-Sezione 3: Entrata in vigore
+Commercio con l'estero
+
+Sezione 3: Pubblicazione ed entrata in vigore5
+Art. 8a6
+
+Pubblicazione
+
+Il contenuto dell’allegato non è pubblicato né nella Raccolta ufficiale delle leggi
+federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 Art. 9
+
+Entrata in vigore7
+
 La presente ordinanza entra in vigore il 4 febbraio 2010.
+
+5
+6
+7
 
 4
 
-Commercio con l'estero
-
-946.231.132.9
+Nuovo testo giusta il n. I 12 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
+degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+Introdotto dal n. I 12 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
+allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+Introdotta dal n. I 12 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
+allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 
 Provvedimenti nei confronti dell’Eritrea
 
-Allegato
+946.231.132.9
+Allegato8
 (art. 1 cpv. 3, 3 cpv. 1 e 5 cpv. 1)
 
-Persone fisiche, imprese e organizzazioni soggette
-ai provvedimenti di cui agli articoli 1, 3 e 5
-Il presente allegato non contiene ancora alcuna iscrizione poiché il competente
-Comitato per le sanzioni del Consiglio di sicurezza delle Nazioni Unite non ha
-ancora pubblicato un elenco nominativo.
+Persone fisiche interessate dalle sanzioni finanziarie,
+dal divieto di entrata e di e transito e dal divieto di fornire
+materiale d’armamento nonché imprese e organizzazioni
+interessate dalle sanzioni finanziarie e dal divieto di fornire
+materiale d’armamento
+
+8
+
+Non pubblicato nella RU (vedi RU 2013 255). È possibile ordinare il contenuto
+dell’allegato presso il settore Sanzioni della SECO, 3003 Berna oppure consultarlo al
+seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
+Sanzioni / Embarghi
 
 5
 

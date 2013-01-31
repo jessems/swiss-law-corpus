@@ -4,15 +4,15 @@ sr: "946.231.132.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/79"
 title: "Ordonnance du 3 février 2010 instituant des mesures à l'encontre de l'Erythrée"
 lang: "fr"
-version: "2010-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/79/20100204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-79-20100204-fr-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/79/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-79-20130201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.132.9
 Ordonnance
 instituant des mesures à l’encontre de l’Erythrée
-du 3 février 2010 (Etat le 4 février 2010)
+du 3 février 2010 (Etat le 1er février 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -202,29 +202,54 @@ ordonner des saisies ou des confiscations.
 
 946.231.132.9
 
-Section 3
-
 Commerce extérieur
 
-Entrée en vigueur
+Section 3
 
+Publication et entrée en vigueur5
+
+Art. 8a6
+
+Publication
+
+Le texte de l’annexe n’est publié ni au Recueil officiel du droit fédéral (RO) ni au
+Recueil systématique du droit fédéral (RS).
 Art. 9
+
+Entrée en vigueur7
+
 La présente ordonnance entre en vigueur le 4 février 2010.
+
+5
+6
+7
 
 4
 
-946.231.132.9
+Nouvelle teneur selon le ch. I 12 de l’O du 19 déc. 2012 modifiant la publication des
+annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+Introduit par le ch. I 12 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+Introduit par le ch. I 12 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 
 Mesures à l’encontre de l’Erythrée
 
-Annexe
+946.231.132.9
+Annexe8
 (art. 1 al. 3, 3 al. 1 et 5 al. 1)
 
-Personnes physiques, entreprises et entités visées
-par les mesures des art. 1, 3 et 5
-Actuellement, cette annexe ne contient pas d’inscriptions étant donné que le comité
-des sanctions compétent du Conseil de sécurité de l’ONU n’a encore communiqué
-aucune liste de noms.
+Personnes physiques visées par les sanctions financières,
+par l’interdiction d’entrée et de transit et par l’interdiction
+de fournir des biens d’équipement militaires, et entreprises et
+entités visées par les sanctions financières et par l’interdiction
+de fournir des biens d’équipement militaires
+
+8
+
+Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
 5
 
