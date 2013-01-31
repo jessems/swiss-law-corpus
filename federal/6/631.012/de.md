@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130101-de-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Januar 2013)
+vom 4. April 2007 (Stand am 1. Februar 2013)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -727,8 +727,8 @@ Jan. 2012 (AS 2012 701), vom 29. Febr. 2012 (AS 2012 953), vom 27. März 2012
 (AS 2012 3779), vom 27. Juli 2012 (AS 2012 4171), vom 27. Aug. 2012 (AS 2012 4581),
 der V des EFD vom 21. Sept. 2012 (AS 2012 5273), der V der OZD vom 26. Sept. 2012
 (AS 2012 5419), vom 28. Nov. 2012 (AS 2012 6799), der V des EFD vom 9. Nov. 2012
-(AS 2012 6289), und der V der OZD vom 19. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS
-2013 25).
+(AS 2012 6289), der V der OZD vom 19. Dez. 2012 (AS 2013 25) und vom 25. Jan.
+2013, in Kraft seit 1. Febr. 2013 (AS 2013 393).
 SR 632.10 Anhang
 
 631.012
@@ -1530,7 +1530,7 @@ Zwecken
 40.—
 10.—
 ––.35
-6.––
+4.80
 10.—
 10.—
 10.—
@@ -2831,6 +2831,7 @@ Glukose, fest, chemisch rein oder
 1702.
 Glukosesirup
 30 48
+
 1904.
 
 Getreidekörner, gebrochen und
@@ -2882,16 +2883,15 @@ Mannit, Sorbit, deren
 Ester und Gluconsäure
 
 ––.10
-frei
 
 zur Raffinierung
 
-frei
+2.60
 
 zu technischen
 Zwecken
 
-2.––
+2.40
 
 als Nährstoff für Bakterien bei der Herstellung
 pharmazeutischer
@@ -2917,6 +2917,8 @@ industriellen Herstellung
 von Tomatenpulver
 
 3.—
+
+frei
 
 6.—
 

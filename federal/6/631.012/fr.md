@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130101-fr-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er janvier 2013)
+du 4 avril 2007 (Etat le 1er février 2013)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -770,8 +770,8 @@ du 21 déc. 2011 (RO 2012 349), du 30 janv. 2012 (RO 2012 701), du 29 fév. 2012
 (RO 2012 3135), du 26 juin 2012 (RO 2012 3779), du 27 juil. 2012 (RO 2012 4171), du
 27 août 2012 (RO 2012 4581), du DFF du 21 sept. 2012 (RO 2012 5273), de la DGD
 du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
-9 nov. 2012 (RO 2012 6289) et de la DGD du 19 déc. 2012, en vigueur depuis le
-1er janv. 2013 (RO 2013 25).
+9 nov. 2012 (RO 2012 6289), de la DGD du 19 déc. 2012 (RO 2013 25) et du
+25 janv. 2013, en vigueur depuis le 1er fév. 2013 (RO 2013 393).
 RS 632.10 annexe
 
 11
@@ -1573,8 +1573,6 @@ mondés ou perlés
 29 22 – – – de millet
 
 29 22 – – – de millet
-.
-
 29 32 – – – d’orge
 
 29 32 – – – d’orge
@@ -1659,7 +1657,7 @@ pour usages techniques
 —.20
 
 10.—
-6. —
+4.80
 
 10.—
 10.—
@@ -3010,24 +3008,24 @@ RS 632.319
 
 Emploi
 
-Taux du droit
-Fr. par 100 kg
-brut
-
 pour la fabrication de
 mannite, de sorbite, de
 leurs esters et d’acide
 gluconique
 
+Taux du droit
+Fr. par 100 kg
+brut
+
 exempt
 
 pour le raffinage
 
-exempt
+2.60
 
 pour usages techniques
 
-2.—
+2.40
 
 utilisé comme substance
 nutritive pour les
