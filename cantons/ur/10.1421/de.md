@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1421"
 title: "REGLEMENT über den Schulmedizinischen Dienst"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/89615/de"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/89616/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18087"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.1421
 REGLEMENT
 über den Schulmedizinischen Dienst
-(vom 6. April 2011 1 ; Stand am 1. Januar 2012)
+(vom 6. April 2011 1 ; Stand am 1. Februar 2013)
 
 Der Erziehungsrat des Kantons Uri,
 gestützt auf Artikel 29g der Verordnung vom 22. April 1998 zum Schulgesetz (Schulverordnung) 2 ,
@@ -189,11 +189,11 @@ a) Zeitpunkt
 
 T
 
-1 Die Schülerinnen und Schüler werden während der obligatorischen Volks-
+1 Die
 
-schulzeit pro Schuljahr einmal zahnärztlich untersucht.
+Schülerinnen und Schüler werden während der Volksschulzeit pro
+Schuljahr einmal zahnärztlich untersucht. 4
 2 Der Schulrat bestimmt den Zeitpunkt der obligatorischen Untersuchungen.
-
 Artikel 13
 
 b) Art
@@ -208,9 +208,10 @@ c) Inhalt
 obligatorischen Untersuchungen umfassen die auf dem Schulzahnärztlichen Untersuchungsblatt aufgeführten Punkte.
 2 Das Ergebnis ist jeweils zusammen mit einer allfälligen Behandlungsempfehlung und einem Kostenvoranschlag auf dem Schulzahnärztlichen Untersuchungsblatt festzuhalten.
 Artikel 15
-1 Die
 
 Wahlfreiheit der Erziehungsberechtigten
+
+1 Die
 
 Erziehungsberechtigten können anstelle einer Reihenuntersuchung
 eine Einzeluntersuchung durchführen lassen.
@@ -219,6 +220,11 @@ Zahnarzt. Diese oder dieser muss über eine gültige Berufsausübungsbewilligung
 3 Die Erziehungsberechtigten haben die Differenz zu den höheren Kosten
 selbst zu tragen.
 4 Die obligatorische Untersuchung kann auch im Rahmen einer zahnärztlichen Behandlung durchgeführt werden.
+___________
+4
+
+Fassung gemäss ERB vom 1. Juni 2011, in Kraft gesetzt auf den 1. Januar 2012
+(AB vom 13. Juli 2012).
 
 4
 
@@ -232,11 +238,10 @@ Artikel 17
 
 Vorbeugende Massnahmen
 
-1 Schülerinnen und Schüler sind während der Primarschulzeit zur systema-
+1 Schülerinnen und Schüler sind während dem Kindergarten und der Pri-
 
-tischen Zahn- und Mundpflege anzuleiten.
+marschulzeit zur systematischen Zahn- und Mundpflege anzuleiten. 5
 2 Die Schulen können dazu besonders ausgebildete Personen einsetzen.
-
 5. Kapitel:
 
 ENTSCHÄDIGUNGSGRUNDLAGEN UND ANSÄTZE
@@ -247,23 +252,40 @@ Entschädigung der Schulärztinnen und Schulärzte
 
 1 Die Schulärztinnen und Schulärzte werden für die obligatorischen Reihen-
 
-untersuchungen wie folgt entschädigt:
+untersuchungen wie folgt entschädigt 6 :
 a) Tarife gemäss TARMED:
-– Kindergarten: Tarifpositionen 00.041 und 00.020,
-– 4. Klasse: Tarifposition 00.041,
-– Oberstufe: Tarifpositionen 00.010, 00.020 und 00.030,
-– schriftliche Mitteilung an Eltern: Tarifposition 00.2250;
+– Kindergarten: Tarifpositionen 00.0410 und 00.0010,
+– 4. Klasse: Tarifposition 00.0410,
+– Oberstufe: Tarifpositionen 00.0010, 00.0020 und 00.0030,
+– schriftliche Mitteilung an Eltern: Tarifposition 00.0140;
 b) eine Grundpauschale pro Jahr und Schulgemeinde von 200 Franken,
 wenn sich die Praxis am selben Ort wie die Schule befindet, oder von
 300 Franken in allen übrigen Fällen;
 c) Bericht an den Schulrat: ein Franken pro Schülerin und Schüler.
 2 Leistungen ausserhalb der obligatorischen Reihenuntersuchungen werden
-wie folgt entschädigt (Tarife gemäss TARMED):
-a) schriftliche oder telefonische Auskünfte: Tarifposition 00.2280;
-b) zeitaufwendigere Beanspruchungen: Tarifpositionen 00.0060, 00.0070
-und 00.0080.
+wie folgt entschädigt (Tarife gemäss TARMED) 7 :
+a) schriftliche oder telefonische Auskünfte:
+Tarifpositionen 00.0110, 00.0120 und 00.0130;
+b) zeitaufwändigere Beanspruchungen:
+Tarifpositionen 00.0060, 00.0070 und 00.0080.
 3 Bei den Entschädigungen nach TARMED-Tarifpositionen gelangt der für
 die Krankenversicherer jeweils geltende Taxpunktwert zur Anwendung.
+
+___________
+5
+
+Fassung gemäss ERB vom 1. Juni 2011, in Kraft gesetzt auf den 1. Januar 2012
+(AB vom 13. Juli 2012).
+6
+Fassung gemäss ERB vom 16. Januar 2013, in Kraft gesetzt auf den 1. Februar 2013
+(AB vom 25. Januar 2013).
+7
+Fassung gemäss ERB vom 16. Januar 2013, in Kraft gesetzt auf den 1. Februar 2013
+(AB vom 25. Januar 2013).
+
+5
+
+10.1421
 Artikel 19
 
 Entschädigung der Schulzahnärztinnen und Schulzahnärzte
@@ -273,10 +295,6 @@ nach dem Tarif der Schweizerischen Zahnärztegesellschaft. Dabei gelangen
 folgende Tarifpositionen zur Anwendung:
 a) Reihenuntersuchung mit Kostenvoranschlag: Tarifposition 4008;
 b) Einzeluntersuchung: Tarifposition 4009.
-
-5
-
-10.1421
 Artikel 20
 
 Entschädigung der Personen
