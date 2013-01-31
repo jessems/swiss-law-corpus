@@ -3,648 +3,464 @@ jurisdiction: "ZH"
 number: "415.423.13"
 title: "Promotionsverordnung über das Doktorat in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/132636/de"
+version: "2013-02-01"
+source: "https://zh.odat.ch/cc/415.423.13-080.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23628"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Doktorat in Wirtschaftswissenschaften – PromotionsV
+Promotionsverordnung über das Doktorat in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich
 
-415.423.13
+(vom 5. November 2012)[^1][^2]
 
-Promotionsverordnung
-über das Doktorat in Wirtschaftswissenschaften
-an der Wirtschaftswissenschaftlichen Fakultät
-der Universität Zürich
-(vom 15. Dezember 2008)1
 Der Universitätsrat beschliesst:
 
-I. Allgemeine Bestimmungen
-§ 1. 1 Diese Promotionsordnung regelt das Doktorat in Wirtschafts- Anwendungswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Uni- bereich
-versität Zürich.
-2 Besondere Regelungen aus bilateralen Vereinbarungen mit anderen Wirtschaftswissenschaftlichen Fakultäten (Joint Degrees) bleiben
-vorbehalten.
-§ 2. 1 Das Doktorat besteht aus der Anfertigung einer Disserta- Ausrichtung
-tion sowie curricularen Anteilen (im Folgenden Lehrveranstaltungsprogramm genannt), die dem Erwerb von Kompetenzen für die Ausübung einer wissenschaftlichen Tätigkeit im Gebiet der Dissertation
-dienen. Es soll für eine weitere wissenschaftliche Karriere oder die
-Übernahme von anspruchsvollen Aufgaben in Gesellschaft und Wirtschaft qualifizieren.
-2 Der Abschluss erfolgt in einem in der Doktoratsordnung geregelten Doktoratsprogramm. Die Doktoratsprogramme unterscheiden sich
-(1) hinsichtlich der fachlichen Spezialisierungsrichtungen und (2) hinsichtlich formaler Gesichtspunkte. Bezüglich Letzterer wird unterschieden zwischen:
-a. Track A: Doktoratsprogramme mit Doktorandenseminaren,
-b. Track B: Strukturierte Doktoratsprogramme im Sinne eines Graduiertenkollegs,
-c. Track C: Strukturierte Fast-Track-Doktoratsprogramme im Sinne
-eines Graduiertenkollegs.
-§ 3. Die Fakultät verleiht den akademischen Titel einer Doktorin Titel
-oder eines Doktors der Wirtschaftswissenschaften. Der Titel lautet
-«Dr. oec.»; in Englisch: «PhD». Sie kann den Titel mit zusätzlichen
-Angaben zum gewählten Doktoratsprogramm versehen.
-
-1. 4. 09 - 64
-
-1
-
-415.423.13
-
-§ 4. Die Fakultät erlässt eine Doktoratsordnung.
-
-Doktoratsordnung
-Prüfungsdelegierte
-und Doktoratsausschuss
-
-Doktorat in Wirtschaftswissenschaften – PromotionsV
-
-§ 5. 1 Die Fakultät bestimmt für jede der in der Doktoratsordnung
-genannten Spezialisierungsrichtung je eine Professorin oder einen Professor als Prüfungsdelegierte oder Prüfungsdelegierten. Diese bilden
-gemeinsam den Doktoratsausschuss mit folgenden Aufgaben:
-a. Zulassungsentscheide gemäss §§ 8–11; § 15,
-b. Bestimmung der Betreuung gemäss §§ 32 und 33,
-c. Festsetzung des Termins zur Verteidigung gemäss § 39,
-d. Nachträgliche Änderungen bei der genehmigten Dissertation gemäss
-§ 43.
-2 Der Doktoratsausschuss wird von einer oder einem Vorsitzenden
-geleitet, die oder der von der Fakultät bestimmt wird. Bei Stimmengleichheit obliegt ihr oder ihm der Stichentscheid.
-3 Anträge im Zusammenhang mit der Erbringung, Anerkennung
-und Anrechnung von Leistungen entscheidet je nach Spezialisierungsrichtung die oder der zuständige Prüfungsdelegierte gemeinsam mit
-der oder dem Vorsitzenden des Doktoratsausschusses.
-4 Die Fakultät überträgt den Prüfungsdelegierten sowie dem Doktoratsausschuss die notwendigen Entscheidungsbefugnisse.
-
-II. Struktur
-Inhalt
-und Aufbau
-
-§ 6. 1 Das Doktorat umfasst:
-a. das Verfassen einer Dissertation
-b. das erfolgreiche Absolvieren der Module des Lehrveranstaltungsprogramms
-c. die Verteidigung
-d. die Publikation
-2 Für Track B erfordert das Absolvieren des Lehrveranstaltungsprogramms die Teilnahme an den Veranstaltungen der entsprechenden
-Spezialisierungsrichtung im Umfang von mind. 30 Punkten. In Track A
-und Track C kann die Doktoratsordnung weniger Punkte vorsehen.
-3 Inhalte und Umfang des Lehrveranstaltungsprogramms werden
-in der Doktoratsordnung festgelegt.
-
-2
-
-Doktorat in Wirtschaftswissenschaften – PromotionsV
-
-415.423.13
-
-§ 7. 1 Das Doktorat dauert in der Regel drei bis fünf Jahre. Sechs Dauer
-Jahre dürfen nur in begründeten Fällen überschritten werden. Die
-Frist beginnt mit den Lehrveranstaltungen des ersten Semesters und
-endet mit dem Tag der Anmeldung zum Doktoratsabschluss.
-2 Über Fristverlängerungen in begründeten Fällen entscheidet die
-oder der Vorsitzende des Doktoratsausschusses.
-
-III. Zulassung
-§ 8. 1 Die Zulassung zum Doktorat setzt grundsätzlich einen Zulassung
-Bachelor- und Masterabschluss mit insgesamt mindestens 270 Punkten
-oder einen Lizenziatsabschluss in wirtschaftswissenschaftlicher Richtung mit dem Prädikat summa cum laude oder magna cum laude einer
-universitären Hochschule oder einen gleichwertigen Abschluss voraus.
-In Ausnahmefällen entscheidet der Doktoratsauschuss über die Zulassung, wenn Kandidatinnen und Kandidaten ein gleichwertiges Prädikat oder eine Rangierung unter den besten 15% der Jahrgangskohorte
-der Absolventinnen und Absolventen vorweisen.
-2 Für Track C gelten spezielle Regelungen nach § 15.
-3 Der alleinige Abschluss als Master of Advanced Studies oder einer
-äquivalenten Ausbildung berechtigt nicht zur Aufnahme zum Doktorat nach dieser Promotionsordnung.
-4 Die Zulassung erfolgt auf Bewerbung. Es besteht kein Rechtsanspruch auf Zulassung.
-5 Für die Durchführung des Zulassungsverfahrens wird eine nach
-Aufwand des Verfahrens abgestufte Gebühr erhoben.
-§ 9. 1 Neben den formalen und inhaltlichen Kriterien gemäss § 8 ZulassungsAbs. 1 und 2 muss folgende Zulassungsvoraussetzung erfüllt sein: eine kriterien
-Professorin oder ein Professor des Lehrbereichs erklärt sich bereit, die
-Dissertation der Bewerberin oder des Bewerbers als Referentin oder
-Referent zu betreuen.
-2 Für Track A erfolgt die Zuteilung einer Betreuerin oder eines
-Betreuers bei der Zulassung. Für Track B und C erfolgt die Zuteilung
-einer Betreuerin oder eines Betreuers nach erfolgreichem Abschluss
-der Pflichtmodule auf Doktoratsstufe.
-3 Die Zulassung kann vom Nachweis ausreichender Sprachkenntnisse abhängig gemacht werden.
-
-1. 4. 09 - 64
-
-3
-
-415.423.13
-
-Doktorat in Wirtschaftswissenschaften – PromotionsV
-
-Vorkenntnisse
-
-§ 10. 1 Abhängig von der Qualifikation und den Vorkenntnissen
-der Bewerberin oder des Bewerbers kann der Doktoratsausschuss die
-Zulassung vom Nachweis zusätzlicher Kenntnisse und Fähigkeiten
-abhängig machen, die vor Eintritt in die Doktoratsstufe nachgewiesen
-werden müssen (Zulassung mit Bedingungen) oder die während des
-Doktorats erworben werden müssen (Zulassung mit Auflagen). Wer
-die Auflagen oder die Bedingungen nicht innerhalb der in der Doktoratsordnung genannten Bestimmungen erfüllt, wird zum Doktoratsprogramm an der Universität Zürich nicht zugelassen oder vom
-Doktoratsprogramm ausgeschlossen.
-2 Bringt eine Bewerberin oder ein Bewerber einschlägige wissenschaftliche Vorkenntnisse mit oder belegt sie oder er Track C, so kann
-die oder der Vorsitzende des Doktoratsausschusses bereits erbrachte
-Leistungen dem curricularen Anteil der Doktoratsstufe anrechnen.
-
-Zulassungshindernisse
-
-§ 11. Wer an der Wirtschaftswissenschaftlichen Fakultät oder in
-einem gleichen oder gleichartigen Doktoratsprogramm an einer anderen Hochschule wegen Nichtbestehens von Prüfungen oder der Dissertation oder wegen Nichteinhaltens von Reglementen endgültig abgewiesen worden ist, wird nicht zugelassen.
-
-1. Track A: Doktoratsprogramme mit Doktorandenseminaren
-Umfang
-und Aufbau
-des Lehrveranstaltungsprogramms
-
-§ 12. Für das erfolgreiche Absolvieren der Module des Lehrveranstaltungsprogramms (in Form von Doktorandenseminaren) sind
-mindestens 18 Punkte erforderlich.
-
-2. Track B: Strukturierte Doktoratsprogramme im Sinne eines
-Graduiertenkollegs
-Umfang
-und Aufbau
-des Lehrveranstaltungsprogramms
-
-§ 13. 1 Das Lehrveranstaltungsprogramm ist unterteilt in Pflichtund Wahlpflichtmodule.
-2 Die Doktoratsordnung kann eine Frist festlegen, in der die
-Pflichtmodule erfolgreich abgeschlossen sein müssen.
-
-4
-
-Doktorat in Wirtschaftswissenschaften – PromotionsV
-
-415.423.13
-
-3. Track C: Strukturierte Fast-Track-Doktoratsprogramme im Sinne
-eines Graduiertenkollegs
-§ 14. 1 Das Lehrveranstaltungsprogramm ist unterteilt in eine Umfang
-Master- und eine Doktoratsstufe. In der Doktoratsstufe wird zwischen und Aufbau
-des LehrPflicht- und Wahlpflichtmodulen unterschieden.
-veranstaltungs2 Die Doktoratsordnung kann eine Frist festlegen, in der die programms
-Pflichtmodule der Doktoratsstufe erfolgreich abgeschlossen sein müssen.
-§ 15. 1 Eine Bewerbung um Zulassung zum Doktorat wird geprüft, Zulassung
-zu Track C
-wenn folgende Voraussetzungen erfüllt sind:
-a. Die Bewerberin oder der Bewerber verfügt über einen Bachelorabschluss in wirtschaftswissenschaftlicher Richtung eines mindestens dreijährigen Bachelorstudiengangs mit einem ausgezeichneten
-Prädikat einer universitären Hochschule oder einen gleichwertigen
-Abschluss und
-b. Es liegen zwei einschlägige Empfehlungsschreiben von Professorinnen oder Professoren wirtschaftswissenschaftlicher Richtung
-einer Universität vor.
-2 In begründeten Fällen kann der Doktoratsausschuss vom Prädikat gemäss lit. a abweichen, insbesondere wenn für ein Doktoratsprogramm die notwendigen wissenschaftlichen Voraussetzungen
-vorhanden sind.
-3 Kandidatinnen und Kandidaten, die zum Fast-Track-Programm
-zugelassen sind, werden als Masterstudierende immatrikuliert.
-4 Die definitive Zulassung zum Doktorat erfolgt, wenn das FastTrack-Programm nach § 16 erfolgreich abgeschlossen wurde und dabei
-die Voraussetzungen gemäss § 8, insbesondere Abs. 1, erfüllt sind. Im
-Weiteren gelten die Bestimmungen gemäss §§ 9 und 10.
-5 Nach dem Erwerb des Masterabschlusses erfolgt die Immatrikulation im Doktorat.
-§ 16. 1 Für den erfolgreichen Abschluss des Fast-Track-Programms Abschluss
-der Masterstufe
-sind folgende Anforderungen zu erfüllen:
-a. mindestens 60 Punkte aus der Masterstufe
-b. Einhaltung der Fristen und Fehlversuchsregelungen
-c. Research Proposal im Umfang von 30 Punkten
-2 Für alle weiteren Bestimmungen zur Masterstufe, die in dieser
-Promotionsverordnung nicht geregelt sind, gilt die Rahmenordnung
-für den Master of Arts in Wirtschaftswissenschaften vom 10. April
-20063.
-
-1. 4. 09 - 64
-
-5
-
-415.423.13
-Verleihung
-des Grades
-eines Master
-of Science
-
-Doktorat in Wirtschaftswissenschaften – PromotionsV
-
-§ 17. 1 Kandidatinnen und Kandidaten, die das Fast-Track-Programm gemäss § 16 abgeschlossen haben und zum Doktorat zugelassen sind, wird der akademische Grad eines Master of Science in Wirtschaftswissenschaften; Englisch: Master of Science in Economics and
-Business Administration verliehen. Der Titel lautet: «MSc». Die Fakultät kann den Titel mit zusätzlichen Angaben zur gewählten Spezialisierung versehen.
-2 Kandidatinnen und Kandidaten, die die Masterstufe gemäss § 16
-nicht abschliessen oder das Fast-Track-Programm nicht fortsetzen,
-müssen beim Dekanat einen Antrag auf Anerkennung und Anrechnung der bisherigen Leistungen für das Masterstudium, das nicht
-Bestandteil dieser Promotionsverordnung ist, stellen, wenn sie einen
-eigenständigen Masterabschluss an der Wirtschaftswissenschaftlichen
-Fakultät erwerben wollen.
-
-IV. Module und Kreditpunkte
-Kreditpunktesystem
-
-§ 18. Die Leistungen werden gemäss dem European Credit Transfer System (ECTS) bemessen. Ein Punkt entspricht einer Arbeitsleistung von ca. 30 Stunden.
-
-Module
-und Leistungsnachweise
-
-§ 19. 1 Die Lehrveranstaltungsprogramme gliedern sich in Module.
-2 Für jedes bestandene Modul wird eine Anzahl von Kreditpunkten
-vergeben, die dem für das Bestehen des Moduls erforderlichen mittleren Aufwand entspricht.
-3 Für das Bestehen eines Moduls muss ein expliziter Leistungsnachweis erbracht werden. Die Vergabe von Punkten auf der Basis
-blosser Anwesenheit ist ausgeschlossen.
-4 Die Punkte für ein Modul werden entweder vollständig oder gar
-nicht vergeben.
-
-Information
-
-§ 20. Für jedes Modul wird in geeigneter Form bekannt gegeben,
-welche Qualifikationen es vermittelt, unter welchen Voraussetzungen
-es absolviert werden kann, wie viele Punkte erworben werden können
-und welche Leistungen für das Bestehen erforderlich sind.
-
-Leistungsbewertung
-
-§ 21. 1 Die beim Absolvieren eines Moduls zu erbringenden Leistungen werden bewertet. Es wird zwischen benoteten und unbenoteten Modulen unterschieden.
-
-6
-
-Doktorat in Wirtschaftswissenschaften – PromotionsV
-
-415.423.13
-
-2 Für benotete Module werden Noten von 6 bis 1 vergeben, wobei
-6 die beste und 1 die geringste Leistung bezeichnet. Viertelnoten sind
-zulässig. Noten unter 4 sind ungenügend.
-3 Ein benotetes Modul gilt als bestanden, wenn im zugehörigen
-Leistungsnachweis eine Note von 4 oder besser erzielt worden ist.
-4 Bei unbenoteten Modulen wird beim Leistungsnachweis zwischen
-«bestanden» und «nicht bestanden» unterschieden.
-
-§ 22. 1 Nach Abschluss jedes Semesters erhalten die Doktorieren- Leistungsden einen Leistungsausweis («Transcript of Records») ihrer bisherigen ausweis
-Leistungen. Dieser enthält eine Aufstellung über alle bisher absolvierten Module mit den dafür vergebenen Punkten und Noten. Er weist
-sowohl die bestandenen als auch die nicht bestandenen Module aus.
-2 Allfällige Unstimmigkeiten bezüglich der neu ausgewiesenen Leistungen sind dem Dekanat innerhalb von 30 Tagen schriftlich zur Prüfung anzuzeigen. Der Entscheid des Dekanats unterliegt dem Rekurs
-an die Rekurskommission der Zürcher Hochschulen.
-
-V. Anerkennung oder Anrechnung von Leistungen
-§ 23. 1 Es wird zwischen Anerkennung und Anrechnung von Leis- Anerkennung
-tungen unterschieden. Anerkannte Leistungen sind nicht Bestandteil oder Anrechvon
-des Abschlusses, werden aber im Leistungsausweis aufgeführt. An- nung
-Leistungen
-rechenbare Leistungen sind ein Bestandteil des Abschlusses.
-2 Auf Antrag kann die oder der zuständige Prüfungsdelegierte
-gleichwertige Leistungen, die ausserhalb des gewählten Lehrveranstaltungsprogramms erbracht worden sind (maximal die Hälfte der in der
-Doktoratsordnung geforderten Punkte), anerkennen oder anrechnen.
-3 Für Doktoratsprogramme mit Doktorandenseminaren (Track A)
-können Module im Umfang von maximal 6 Punkten ausserhalb des
-Lehrbereichs Ökonomie belegt werden.
-4 Leistungen, die vor Aufnahme des Doktoratprogramms erbracht
-wurden, kann die oder der Prüfungsdelegierte für den Doktoratsabschluss anrechnen, wenn es sich um Leistungen auf dem Niveau des
-Doktoratsprogramms handelt.
-5 Für einen bereits erworbenen Masterabschluss angerechnete
-Punkte können nicht nochmals für das Doktoratprogramm angerechnet werden.
-
-1. 4. 09 - 64
-
-7
-
-415.423.13
-
-Doktorat in Wirtschaftswissenschaften – PromotionsV
-
-VI. Leistungsnachweise
-Leistungsnachweise
-
-§ 24. 1 Ein Modul gilt dann als bestanden, wenn der dazugehörige
-Leistungsnachweis mit Erfolg erbracht worden ist. Kreditpunkte zu
-einem Modul werden entweder vollständig oder gar nicht vergeben.
-2 Leistungsnachweise bestehen insbesondere aus schriftlichen oder
-mündlichen Prüfungen, Referaten, schriftlichen Übungen oder schriftlichen Arbeiten.
-
-An- und
-Abmeldung
-
-§ 25. Für das Absolvieren jedes Moduls ist eine Anmeldung
-erforderlich. Modalitäten und Anmeldetermine werden in der Doktoratsordnung geregelt und in geeigneter Form bekannt gegeben.
-
-Fehlversuche
-und
-Wiederholung
-
-§ 26. 1 Jeder nicht bestandene Leistungsnachweis oder ungenügende schriftliche Arbeiten zählen als Fehlversuch.
-2 Ein bestandenes Modul kann nicht wiederholt werden. In Zweifelsfällen entscheidet die oder der Prüfungsdelegierte über die Ähnlichkeit oder Gleichwertigkeit eines Moduls, insbesondere im Zusammenhang mit § 23.
-3 Für ein nicht bestandenes Modul besteht kein Anspruch auf eine
-unmittelbare Wiederholung.
-4 Es besteht kein Anspruch auf die Wiederholung eines nicht
-bestandenen Wahlpflichtmodules, wenn dieses nicht mehr angeboten
-wird. Nicht bestandene Wahlpflichtmodule können durch andere Wahlpflichtmodule substituiert werden.
-
-Fehlversuche
-und Wiederholung auf der
-Masterstufe
-
-§ 27. 1 Die Anzahl der zulässigen Fehlversuche für die Masterstufe sind in der Doktoratsordnung festgehalten. In der Regel ist ein
-Fehlversuch je 10 Punkte zulässig, wobei die Punkte der schriftlichen
-Arbeiten für die Berechnung nicht herangezogen werden.
-2 Ein nicht bestandenes Modul der Masterstufe kann beliebig oft
-wiederholt werden, sofern das Modul weiterhin angeboten wird und
-die Gesamtzahl der zulässigen Fehlversuche nicht überschritten wird.
-3 Schriftliche Arbeiten können einmal wiederholt werden. Sie zählen nicht zur maximalen Zahl der zulässigen Fehlversuche.
-
-Fehlversuche
-und Wiederholung auf der
-Doktoratsstufe
-
-§ 28. Module der Doktoratsstufe können einmal wiederholt werden, sofern das Modul weiterhin angeboten wird.
-
-8
-
-Doktorat in Wirtschaftswissenschaften – PromotionsV
-
-415.423.13
-
-§ 29. 1 Tritt vor Beginn eines Leistungsnachweises ein zwingen- Unvorherder, unvorhersehbarer und unabwendbarer Verhinderungsgrund ein, sehbare
-ist dem Dekanat unverzüglich ein schriftlich begründetes Abmelde- Verhinderung,
-Abbruch und
-gesuch einzureichen. Tritt ein solcher Verhinderungsgrund unmittel- unentschuldigbar vor oder während eines Leistungsnachweises ein, so ist dies der tes Fernbleiben
-Prüferin oder dem Prüfer schriftlich mitzuteilen. Das Abmeldungsgesuch bzw. die schriftliche Mitteilung ist innerhalb von zwei Arbeitstagen zusammen mit den entsprechenden Bestätigungen (z. B. Arztzeugnisse) dem Dekanat einzureichen. Werden medizinische Gründe
-geltend gemacht, ist ein ärztliches Zeugnis vorzulegen. In Zweifelsfällen kann die oder der Vorsitzende des Doktoratsausschusses eine
-Ärztin oder einen Arzt ihres oder seines Vertrauens beiziehen.
-2 Die verspätete Geltendmachung von Abmeldungsgründen, die
-sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
-3 Über die Genehmigung einer Abmeldung oder eines Abbruchs
-des Leistungsnachweises entscheidet die oder der Vorsitzende des
-Doktoratsausschusses. Wird das Abmeldegesuch nicht bewilligt, gilt
-der Leistungsnachweis als nicht bestanden.
-4 Bleibt eine Kandidatin oder ein Kandidat einem Leistungsnachweis unabgemeldet fern, gilt dieser als nicht bestanden.
-§ 30. 1 Die Prüfungsleistungen sind grundsätzlich in derjenigen Sprache
-Sprache zu erbringen, in der das betreffende Modul gelehrt wird. Die
-Verwendung von Deutsch, Englisch, Französisch oder Italienisch
-anstelle der vorgesehenen Sprache ist mit Zustimmung der Dozentin
-oder des Dozenten des betreffenden Moduls erlaubt.
-2 Die Dissertation ist in deutscher oder englischer Sprache abzufassen. Die oder der Prüfungsdelegierte kann die Abfassung in einer
-anderen Sprache bewilligen.
-3 Die Doktoratsordnung kann für einzelne Programme die Sprache
-explizit festlegen.
-§ 31. 1 Bei Betrugshandlungen oder Unredlichkeiten, insbeson- Betrugsdere wenn jemand unerlaubte Hilfsmittel verwendet, während der handlungen
-Durchführung eines Leistungsnachweises unerlaubterweise mit Dritten kommuniziert, ein Plagiat einreicht, die Dissertation nicht selbstständig verfasst hat oder die Zulassung gestützt auf unrichtige oder
-unvollständige Angaben erwirkt hat, erklärt die Fakultät den Leistungsnachweis oder die Dissertation als nicht bestanden.
-2 Der Fakultätsausschuss beschliesst, ob ein Disziplinarverfahren
-beantragt werden soll.
-
-1. 4. 09 - 64
-
-9
-
-415.423.13
-
-Doktorat in Wirtschaftswissenschaften – PromotionsV
-
-3 Wurde aufgrund des ungültig erklärten Leistungsnachweises oder
-der Dissertation ein Titel gemäss § 3 verliehen, so wird dieser durch
-Beschluss des Fakultätsausschusses für ungültig erklärt. Allfällig bereits
-ausgestellte Urkunden werden eingezogen.
-
-VII. Betreuung
-Betreuung der
-Kandidatinnen
-und Kandidaten
-
-§ 32. Mit der Aufnahme in das Doktorat nach Track A oder nach
-erfolgreichem Abschluss der Pflichtmodule in Track B und C wird
-durch den Doktoratsausschuss eine Professorin oder ein Professor des
-Lehrbereichs bestimmt, die oder der stimmberechtigtes Mitglied der
-Fakultät ist und welche oder welcher die Dissertation der Kandidatin
-oder des Kandidaten als Referentin oder Referent betreut.
-
-Korreferentin
-oder
-Korreferent
-
-§ 33. 1 Nach Einreichen der Dissertation wird die Korreferentin
-oder der Korreferent bestimmt.
-2 Der Doktoratsausschuss bestimmt mindestens eine einschlägig
-qualifizierte Person als Korreferentin oder als Korreferent. Gehört
-diese nicht dem Lehrkörper des Lehrbereichs an, ist der Entscheid des
-Doktoratsausschusses dem Fakultätsausschuss zur Genehmigung vorzulegen.
-3 Die Referentin oder der Referent schlägt dem Doktoratsausschuss in Absprache mit der Kandidatin oder dem Kandidaten eine
-oder mehrere geeignete Personen vor.
-
-VIII. Dissertation
-Form und Inhalt
-
-§ 34. 1 Die Dissertation kann aus einer Monografie oder einer
-Sammlung von bereits publizierten oder zur Publikation geeigneten
-wissenschaftlichen Arbeiten bestehen.
-2 Die Dissertation muss ein Thema aus den Bereichen der in der
-Doktoratsordnung aufgeführten Spezialisierungsrichtungen behandeln.
-Sie soll den Nachweis gründlicher Fachkenntnisse, der Beherrschung
-wissenschaftlicher Arbeitsweise und eines selbstständigen Urteils der
-Kandidatin oder des Kandidaten erbringen sowie in ihren Ergebnissen
-einen eigenständigen wissenschaftlichen Beitrag leisten.
-3 Die Dissertation ist in druckreifer Form vorzulegen. Die oder der
-Vorsitzende des Doktoratsausschusses kann auch eine bereits im
-Druck veröffentlichte Arbeit als Dissertation annehmen.
-
-10
-
-Doktorat in Wirtschaftswissenschaften – PromotionsV
-
-415.423.13
-
-4 Eine Arbeit, die bereits an einer Hochschule für die Erlangung
-eines akademischen Grades verwendet worden ist, kann nicht als Dissertation eingereicht werden.
-
-§ 35. 1 Die Dissertation erhält von der Referentin oder dem Beurteilung
-Referenten und der Korreferentin oder dem Korreferenten je ein Gutachten. Beide Gutachten enthalten je eine Note.
-2 Es werden Noten von 6 bis 1 vergeben, wobei 6 die beste und 1 die
-geringste Leistung bezeichnet. Die Dissertation ist bestanden, wenn
-beide Noten mindestens die Note 4 erreichen und keine Einsprache
-gemäss § 36 erhoben wird.
-3 Die Gutachten müssen spätestens drei Monate nach der Anmeldung zum Doktoratsabschluss vorliegen.
-4 Eine ungenügende Dissertation muss innerhalb eines Jahres überarbeitet und erneut eingereicht werden. Wird diese nicht mehr oder zu
-spät eingereicht oder ist diese wiederum ungenügend, so erfolgt eine
-endgültige Abweisung gemäss § 41.
-§ 36. 1 Nach der Begutachtung wird die Dissertation mit allen Auflage
-Gutachten für die Professorinnen und Professoren des Lehrbereichs und Einwände
-während zehn Arbeitstagen zur Einsicht aufgelegt. Dies wird den Professorinnen und Professoren in geeigneter Weise bekannt gegeben.
-2 Jeder Professorin und jedem Professor des Lehrbereichs steht die
-Möglichkeit offen, bis spätestens fünf Arbeitstage nach Ablauf der
-Auflagefrist gegen die Annahme der Dissertation schriftliche und
-begründete Einwände an die Vorsitzende oder den Vorsitzenden des
-Doktoratsausschusses einzureichen.
-§ 37. 1 Wird eine Dissertation erneut eingereicht oder werden Neubeurteilung
-gegen eine erstmalig eingereichte Dissertation Einwände gemäss § 36
-erhoben, so wird die Dissertation erneut gemäss § 35 begutachtet.
-2 Wenn bei der erneuten Beurteilung ein Gutachten die Dissertation nicht zur Annahme empfiehlt, bestimmt der Doktoratsausschuss
-eine einschlägig qualifizierte Person, die nicht dem Lehrbereich angehört, und holt von dieser ein weiteres Gutachten ein.
-3 Das Gutachten muss innerhalb von drei Monaten vorliegen.
-4 Wenn zwei oder mehr Gutachten (einschliesslich eines allfälligen
-Gutachtens nach Abs. 2) die Dissertation nicht zur Annahme empfehlen und die Dissertation bereits zum zweiten Mal eingereicht wurde,
-entscheidet der Fakultätsausschuss endgültig über Annahme oder Ablehnung. Wird die Dissertation abgelehnt, so wird die Kandidatin oder
-der Kandidat gemäss § 41 vom Doktorat ausgeschlossen.
-
-1. 4. 09 - 64
-
-11
-
-415.423.13
-
-Doktorat in Wirtschaftswissenschaften – PromotionsV
-
-IX. Doktoratsabschluss
-Anmeldung
-
-§ 38. 1 Die Anmeldung zum Doktoratsabschluss hat durch die
-Kandidatin oder den Kandidaten persönlich auf dem Dekanat zu erfolgen.
-2 Die Doktoratsordnung bestimmt die bei der Anmeldung einzureichenden Unterlagen.
-
-Verteidigung
-
-§ 39. 1 Die Verteidigung besteht aus:
-a. einem Vortrag zum Thema der Dissertation und
-b. einer Diskussion zum Thema der Dissertation.
-2 Beide Teile dauern in der Regel je rund 30 Minuten, bei der die
-Öffentlichkeit als Hörer zugelassen ist.
-3 In den Doktoratsprogrammen mit Doktorandenseminaren (Track
-A) umfasst die Diskussion auch das Stoffgebiet eines Doktorandenseminars.
-4 Der Doktoratsausschuss setzt den Termin fest, sobald die Gutachten gemäss § 35 vorliegen. Die Verteidigung muss innerhalb zweier
-Monate nach Vorliegen der Gutachten erfolgen.
-5 Die Verteidigung wird von der Referentin oder dem Referenten
-geleitet. Die Korreferentin oder der Korreferent nimmt ebenfalls an
-der Verteidigung teil.
-6 Die Verteidigung gilt als bestanden, wenn mindestens die Note 4
-erreicht wird.
-7 Eine ungenügende Verteidigung muss innerhalb eines halben Jahres wiederholt werden. Ist die Prüfungsleistung auch nach der einmaligen Wiederholung ungenügend, so erfolgt eine endgültige Abweisung
-gemäss § 41.
-
-Gesamtbewertung
-
-§ 40. 1 Für die Bewertung wird die Gesamtnote aus der Note der
-Verteidigung und dem Durchschnitt der Gutachten zur Dissertation
-im Verhältnis 1 : 3 gewichtet. Für die Gesamtnote wird ein Prädikat
-verliehen:
-– 5,5 bis 6: summa cum laude (mit Auszeichnung),
-– 5 bis unter 5,5: magna cum laude (sehr gut),
-– 4,5 bis unter 5: cum laude (gut),
-– 4 bis unter 4,5: rite (genügend).
-2 Die oder der Vorsitzende des Doktoratsausschusses kann für die
-Publikation der Dissertation Korrekturauflagen formulieren, wenn die
-Dissertation eine Monografie ist.
-
-12
-
-Doktorat in Wirtschaftswissenschaften – PromotionsV
-
-415.423.13
-
-§ 41. Wird die Dissertation nach deren Überarbeitung oder die Endgültige
-Verteidigung auch im Wiederholungsfall als ungenügend beurteilt, so Abweisung
-hat die betreffende Kandidatin oder der betreffende Kandidat die geforderten Leistungen des Doktoratsprogramms endgültig nicht erbracht
-und wird vom Doktorat der Wirtschaftswissenschaften ausgeschlossen.
-
-X. Publikation
-§ 42. 1 Nach Vorliegen der Gesamtbewertung nach § 40 hat die Genehmigte
-Kandidatin oder der Kandidat die Dissertation zu veröffentlichen. Die Fassung
-Kandidatin oder der Kandidat muss der Zentralbibliothek Pflichtexemplare einreichen. Die erforderliche Anzahl Exemplare wird von
-der Zentralbibliothek festgelegt.
-2 Die Veröffentlichung muss innerhalb von zwei Jahren erfolgen.
-Andernfalls unterbleibt die Ernennung zur Doktorin oder zum Doktor.
-§ 43. 1 Nachträgliche Änderungen, Ergänzungen oder Streichun- Nachträgliche
-gen in der genehmigten Dissertation sowie die Erfüllung von Korrek- Änderungen,
-turauflagen sind vor Abgabe der Pflichtexemplare von der Referentin Korrekturauflagen
-oder dem Referenten und der Korreferentin oder dem Korreferenten
-genehmigen zu lassen, wenn die Dissertation aus einer Monografie
-besteht.
-2 Nachträgliche Änderungen der Personalien, des Titels oder Erweiterungen durch ein Vor- oder Nachwort sind dem Doktoratsausschuss
-vor der Drucklegung zur Genehmigung einzureichen.
-§ 44. Die Veröffentlichung muss in einer der von der Doktorats- Publikationsform
-ordnung festgelegten Formen erfolgen.
-
-XI. Zeugnis (Academic Record), Urkunde und Diplomzusatz
-§ 45. Die Absolventinnen und Absolventen des Doktorats erhal- Dokumente
-ten drei Dokumente: das Zeugnis (Academic Record), die Urkunde
-und den Diplomzusatz (Diploma Supplement).
-
-1. 4. 09 - 64
-
-13
-
-415.423.13
-
-Doktorat in Wirtschaftswissenschaften – PromotionsV
-
-Zeugnis
-(Academic
-Record)
-
-§ 46. 1 Nach der Promotionssitzung des Fakultätsausschusses wird
-der Kandidatin oder dem Kandidaten ein Zeugnis (Academic Record)
-zugestellt. Dieses weist die Ergebnisse sämtlicher für den Doktoratsabschluss anerkannter oder angerechneter Module des Doktorats aus.
-Ferner werden mit entsprechenden Kennzeichnungen alle während
-des Doktorats an der Universität Zürich bestandenen, aber nicht für
-den Doktoratsabschluss anerkannten oder angerechneten Module des
-Doktorats ausgewiesen.
-2 Das Zeugnis (Academic Record) gilt als Ausweis über den bestandenen Doktoratsabschluss.
-
-Ernennung
-
-§ 47. 1 Die Ernennung zur Doktorin oder zum Doktor der Wirtschaftswissenschaften mit dem Titel «Dr. oec.» bzw. in Englisch «PhD»
-erfolgt durch die Aushändigung der unterzeichneten Urkunde durch
-die Abteilung Studierende.
-2 Diese trägt das Siegel der Universität und der Fakultät sowie die
-Unterschriften der Rektorin oder des Rektors und der Dekanin oder
-des Dekans.
-3 Mit der Urkunde wird eine durch die Universität autorisierte
-englische Übersetzung der Urkunde durch die Abteilung Studierende
-abgegeben.
-4 Die Führung des Titels «Dr. oec.» bzw. «PhD» vor Aushändigung
-der Urkunde ist untersagt.
-
-Diplomzusatz
-
-§ 48. Der Diplomzusatz («Diploma Supplement») ist eine standardisierte Erläuterung des Doktoratsabschlusses. Er wird zusammen
-mit der Urkunde in deutscher und englischer Sprache durch die Abteilung Studierende abgegeben.
-
-XII. Ehrenpromotion
-Anlass
-
-§ 49. Für hervorragende Verdienste um eine oder mehrere der in
-der Doktoratsordnung aufgeführten Spezialisierungsrichtungen in
-theoretischer oder praktischer Beziehung kann die Fakultät die Würde
-der Doktorin oder des Doktors der Wirtschaftswissenschaften ehrenhalber verleihen.
-
-Antrag
-
-§ 50. 1 Der Antrag auf Ehrenpromotion muss von einem Mitglied
-des Lehrbereichs schriftlich bei der Dekanin oder dem Dekan gestellt
-und begründet werden.
-
-14
-
-Doktorat in Wirtschaftswissenschaften – PromotionsV
-
-415.423.13
-
-2 Die Fakultät entscheidet über den Antrag durch geheime Abstimmung.
-3 Erklären sich mehr als ein Fünftel der anwesenden Fakultätsmitglieder gegen die Ehrenpromotion, so ist der Antrag abgelehnt.
-
-§ 51. Der Fakultätsausschuss beschliesst von Fall zu Fall, in welcher Sprache
-der Urkunde
-Sprache die Urkunde auszufertigen ist.
-
-XIII. Schluss- und Übergangsbestimmungen
-§ 52. Fälle, die von dieser Promotionsverordnung nicht oder nicht Sonderfälle
-ausreichend erfasst sind, werden durch Beschluss des Fakultätsausschusses geregelt.
-§ 53. 1 Doktorierende, die noch nach der Prüfungs- und Promo- Übergangstionsordnung für das Lizenziatsstudium und das Doktorat in Ökono- und Übertrittsmie an der Wirtschaftswissenschaftlichen Fakultät der Universität bestimmungen
-Zürich vom 26. Februar 2001 (PPO 2001)2 ihr Doktorandenstudium
-aufgenommen haben, müssen dieses noch bis am 30. April 2010 nach
-PPO 2001 abschliessen. Auf schriftliches Gesuch hin werden sie zu den
-vorliegenden Doktoratsprogrammen nach Track A zugelassen. Vorbehalten bleibt der Entscheid der oder des Vorsitzenden des Doktoratsausschusses.
-2 Wer vom Doktorandenstudium nach PPO 2001 ins vorliegende
-Doktorat wechselt, verliert das Recht auf den Doktoratsabschluss
-nach PPO 2001.
-3 All diejenigen Doktorandinnen und Doktoranden, die nach PPO
-2001 studieren und ihre Prüfungen nicht bis zum 30. April 2010 abgelegt haben, werden grundsätzlich in ein Doktoratsprogramm mit
-Doktorandenseminaren (Track A) umgeschrieben. Stichtag für den
-Abschluss ist der Promotionstermin.
-§ 54. Die vorliegende Promotionsverordnung tritt auf 1. Februar Inkrafttreten
-2009 in Kraft.
-
-1
-
-OS 64, 75.
-LS 415.423.1.
-3 LS 415.423.12.
-2
-
-1. 4. 09 - 64
-
-15
+# 1. Teil: Allgemeine Bestimmungen
+
+###### § 1 Anwendungsbereich
+
+<sup>1</sup> Diese Promotionsverordnung regelt das Doktorat in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich.
+
+<sup>2</sup> Besondere Regelungen aus bilateralen Vereinbarungen mit anderen Wirtschaftswissenschaftlichen Fakultäten bleiben vorbehalten.
+
+<sup>3</sup> Fälle, die von dieser Promotionsverordnung nicht oder nicht ausreichend erfasst sind, werden durch Beschluss des Fakultätsausschusses geregelt.
+
+###### § 2 Ausrichtung
+
+<sup>1</sup> Das Doktoratsstudium besteht aus der Anfertigung einer Dissertation sowie einem curricularen Anteil (im Folgenden Lehrveranstaltungsprogramm genannt), der dem Erwerb von Kompetenzen für die Ausübung einer wissenschaftlichen Tätigkeit im Gebiet der Dissertation dient. Es soll für eine weitere wissenschaftliche Karriere oder die Übernahme von anspruchsvollen Aufgaben in Gesellschaft und Wirtschaft qualifizieren.
+
+<sup>2</sup> Der Abschluss erfolgt in einem in der Doktoratsordnung geregelten Doktoratsprogramm. Die Doktoratsprogramme unterscheiden sich (1) hinsichtlich der fachlichen Ausrichtung (Studienrichtungen) und (2) hinsichtlich formaler Gesichtspunkte. Bezüglich Letzterer wird unterschieden zwischen:
+
+- a. Track A: Allgemeines Doktoratsprogramm,
+- b. Track B: Strukturiertes Doktoratsprogramm,
+- c. Track C: Strukturiertes Fast-Track-Doktoratsprogramm für ausgewählte Bachelorabsolventinnen und -absolventen, bestehend aus einer Master- und einer Doktoratsstufe.
+
+###### § 3 Titel
+
+Die Fakultät verleiht den akademischen Grad einer Doktorin oder eines Doktors der Wirtschaftswissenschaften. Der Titel lautet in abgekürzter Form «Dr. oec.»
+
+###### § 4 Doktoratsordnung
+
+<sup>1</sup> Die Fakultät erlässt eine Doktoratsordnung, welche die ausführenden Bestimmungen zu dieser Verordnung enthält.
+
+<sup>2</sup> Über Fragen, die dort nicht geregelt sind, beschliesst der Fakultätssausschuss.
+
+###### § 5 Mitteilungen
+
+<sup>1</sup> Auf der Webseite der Wirtschaftswissenschaftlichen Fakultät sowie den Webseiten der einzelnen Doktoratsprogramme werden regelmässig für das Doktoratsstudium wesentliche Mitteilungen publiziert.
+
+<sup>2</sup> Informationen, welche das Doktoratsstudium betreffen, werden den Doktorierenden zudem über ihr persönliches UZH-Mailkonto zugesandt, welches mit der Immatrikulation eröffnet wird. Die Informationen gelten als zugestellt, sobald sie auf der UZH-Mailbox eingegangen sind.
+
+# 2. Teil: Organisation
+
+###### § 6 Doktoratsausschuss
+
+<sup>1</sup> Die Fakultät bestimmt für jede der in der Doktoratsordnung genannten Studienrichtungen je eine Professorin oder einen Professor als Prüfungsdelegierte oder Prüfungsdelegierten. Diese bilden gemeinsam den Doktoratsausschuss mit folgenden Aufgaben:
+
+- a. Aufnahme in die Doktoratsprogramme gemäss §§ 7–10,
+- b. Bestimmungen der Betreuung gemäss §§ 11 und 12,
+- c. Entscheide im Zusammenhang mit der Beurteilung der Dissertation gemäss § 40,
+- d. Festsetzung des Termins zur Verteidigung gemäss § 39,
+- e. Nachträgliche Änderungen an der genehmigten Dissertation gemäss § 43,
+- f. Anträge im Zusammenhang mit der Erbringung, Anerkennung und Anrechnung von Leistungen gemäss § 27.
+
+<sup>2</sup> Der Doktoratsausschuss wird von einer oder einem Vorsitzenden geleitet, die oder der von der Fakultät bestimmt wird. Bei Stimmengleichheit obliegt ihr oder ihm der Stichentscheid.
+
+<sup>3</sup> Die Fakultät überträgt dem Doktoratsausschuss die notwendigen Entscheidungsbefugnisse.
+
+<sup>4</sup> Der Doktoratsausschuss kann Aufgaben an die einzelnen Prüfungsdelegierten delegieren. Die Zuständigkeiten müssen in geeigneter Form bekannt gemacht werden.
+
+# 3. Teil: Zulassung und Aufnahme
+
+###### § 7 Zulassung und Aufnahme in die Programme
+
+<sup>1</sup> Die Zulassung zur Doktoratsstufe setzt grundsätzlich einen Bachelor- und Masterabschluss einer universitären Hochschule oder einen gleichwertigen Abschluss mit dem Prädikat summa cum laude oder magna cum laude voraus. In begründeten Fällen kann der Doktoratsausschuss vom Prädikat abweichen.
+
+<sup>2</sup> Zudem muss folgende Aufnahmevoraussetzung erfüllt sein: eine Professorin oder ein Professor der Fakultät erklärt sich bereit, für die Betreuung der Dissertation der Bewerberin oder des Bewerbers zur Verfügung zu stehen.
+
+<sup>3</sup> Weiterbildungsmasterstudiengänge (z.B. MAS, EMBA, MBA usw.) berechtigen nicht zur Aufnahme zum Doktoratsstudium nach dieser Promotionsverordnung.
+
+<sup>4</sup> Die Aufnahme in die Doktoratsprogramme erfolgt auf Bewerbung. Es besteht kein Rechtsanspruch auf Aufnahme.
+
+<sup>5</sup> Für die Durchführung des Zulassungsverfahrens kann eine nach Aufwand des Verfahrens abgestufte Gebühr erhoben werden.
+
+<sup>6</sup> Für Track C gelten spezielle Regelungen nach § 8.
+
+<sup>7</sup> Die Anmeldung richtet sich nach der Verordnung über die Zulassung zum Studium an der Universität Zürich[^3].
+
+<sup>8</sup> Die Zulassung kann vom Nachweis ausreichender Sprachkenntnisse abhängig gemacht werden.
+
+###### § 8 Zulassung und Aufnahme zu Track C
+
+<sup>1</sup> Eine Bewerbung um Zulassung zu Track C wird geprüft, wenn folgende Voraussetzungen erfüllt sind:
+
+- a. Die Bewerberin oder der Bewerber verfügt über einen Bachelorabschluss in wirtschaftswissenschaftlicher Richtung eines mindestens dreijährigen Bachelorstudiengangs im Umfang von mindestens 180 ECTS Credits mit einem ausgezeichneten Prädikat (summa cum laude) einer universitären Hochschule oder einen gleichwertigen Abschluss und
+- b. Es liegen zwei einschlägige Empfehlungsschreiben von Professorinnen oder Professoren wirtschaftswissenschaftlicher Richtung einer Universität vor.
+
+<sup>2</sup> In begründeten Fällen kann der Doktoratsausschuss vom Prädikat gemäss lit. a abweichen, insbesondere wenn für ein Doktoratsprogramm die notwendigen wissenschaftlichen Voraussetzungen vorhanden sind.
+
+<sup>3</sup> Kandidatinnen und Kandidaten, die zum Track C zugelassen sind, werden während der Masterstufe des Track C als Masterstudierende immatrikuliert.
+
+<sup>4</sup> Die definitive Zulassung zum Doktoratsstudium erfolgt, wenn die Masterstufe gemäss Teil 9 erfolgreich abgeschlossen wurde und dabei die Voraussetzungen gemäss § 7, erfüllt sind. Im Weiteren gelten die Bestimmungen gemäss §§ 9 und 10.
+
+<sup>5</sup> Nach dem Erwerb des Masterabschlusses erfolgt die Immatrikulation im Doktorat.
+
+###### § 9 Zulassung mit Bedingungen und Auflagen
+
+Abhängig von der Qualifikation und den Vorkenntnissen der Bewerberin oder des Bewerbers kann der Doktoratsausschuss die Zulassung vom Nachweis zusätzlicher Kenntnisse und Fähigkeiten abhängig machen, die vor Eintritt in die Doktoratsstufe nachgewiesen werden müssen (Zulassung mit Bedingungen) oder die während des Doktorats erworben werden müssen (Zulassung mit Auflagen). Wer die Bedingungen oder die Auflagen nicht innerhalb der in der Doktoratsordnung genannten Bestimmungen erfüllt, wird zum Doktoratsprogramm an der Universität Zürich nicht zugelassen oder vom Doktoratsprogramm ausgeschlossen.
+
+###### § 10 Zulassungshindernisse
+
+Wer an der Wirtschaftswissenschaftlichen Fakultät oder in einem gleichen oder gleichartigen Doktoratsprogramm an einer anderen Hochschule wegen Nichtbestehens von Prüfungen oder der Dissertation oder wegen Nichteinhaltens von Reglementen endgültig abgewiesen worden ist, wird nicht zugelassen.
+
+# 4. Teil: Betreuung
+
+###### § 11 Betreuung und Doktoratsvereinbarung
+
+<sup>1</sup> Der Doktoratsausschuss bestimmt eine Professorin oder einen Professor, welche oder welcher die Dissertation der Kandidatin oder des Kandidaten als Betreuerin oder Betreuer begleitet. Die Betreuerin oder der Betreuer muss stimmberechtigtes Mitglied der Fakultät sein oder von der Fakultät das Promotionsrecht verliehen erhalten haben.
+
+<sup>2</sup> Für Track A erfolgt die Zuteilung einer Betreuerin oder eines Betreuers bei der Zulassung. Für Track B und C erfolgt die Zuteilung einer Betreuerin oder eines Betreuers spätestens nach erfolgreichem Abschluss der Pflichtmodule der Doktoratsstufe.
+
+<sup>3</sup> Nach der Aufnahme ins Programm übernimmt die oder der Prüfungsdelegierte des von der oder dem Doktorierenden belegten Doktoratsprogramms formal die Rolle der Betreuerin oder des Betreuers, so lange, bis die Betreuerin oder der Betreuer definitiv bestimmt worden ist.
+
+<sup>4</sup> Doktorierende erhalten von der Betreuerin oder dem Betreuer eine regelmässige Rückmeldung zu Qualität und Fortschritt ihrer Forschungsarbeit.
+
+<sup>5</sup> Dazu wird zwischen der oder dem Doktorierenden und der Betreuerin oder dem Betreuer eine Vereinbarung über Ablauf, Ziele und Rahmenbedingungen der Doktoratsstufe getroffen.
+
+<sup>6</sup> Die Doktoratsvereinbarung kann bei Bedarf an veränderte Umstände angepasst werden.
+
+###### § 12 Promotionskommission und Gutachter
+
+<sup>1</sup> Für die Beurteilung von Dissertation und Verteidigung setzt der Doktoratsausschuss für die Kandidatin oder den Kandidaten eine Promotionskommission ein. Die Promotionskommission besteht aus Betreuerin oder Betreuer sowie mindestens einer Gutachterin oder einem Gutachter. Vorsitzende oder Vorsitzender der Promotionskommission ist die Betreuerin oder der Betreuer.
+
+<sup>2</sup> Dazu schlägt die Betreuerin oder der Betreuer in Absprache mit der Kandidatin oder dem Kandidaten dem Doktoratsausschuss eine oder mehrere geeignete und einschlägig qualifizierte Personen vor. Gehören die Gutachterinnen oder Gutachter nicht der Fakultät an, ist der Entscheid des Doktoratsausschusses dem Fakultätsausschuss zur Genehmigung vorzulegen.
+
+<sup>3</sup> Die Promotionskommission kann nach Einreichung der Dissertation nur mehr in Ausnahmefällen verändert werden. Details regelt die Doktoratsordnung.
+
+# 5. Teil: Inhalt und Struktur des Doktoratsstudiums
+
+###### § 13 Inhalt
+
+<sup>1</sup> Das Doktoratsstudium umfasst:
+
+- a. das Verfassen einer Dissertation, aus der die Befähigung zu selbstständiger wissenschaftlicher Forschung hervorgeht,
+- b. das erfolgreiche Absolvieren der Module des Lehrveranstaltungsprogramms,
+- c. die Verteidigung,
+- d. die Publikation.
+
+<sup>2</sup> Für Track C gelten zudem die Bestimmungen gemäss § 16.
+
+###### § 14 Aufbau des Lehrveranstaltungsprogramms
+
+<sup>1</sup> Das Lehrveranstaltungsprogramm ist unterteilt in Pflicht- und Wahlpflichtmodule.
+
+<sup>2</sup> Inhalte und Umfang des Lehrveranstaltungsprogramms in den einzelnen Doktoratsprogrammen werden in der Doktoratsordnung festgelegt.
+
+<sup>3</sup> Für den Umfang des Lehrveranstaltungsprogramms gilt:
+
+- a. Track A umfasst mindestens 18 ECTS Credits,
+- b. Track B umfasst mindestens 30 ECTS Credits,
+- c. Track C umfasst die Masterstufe gemäss §16 und auf der Doktoratsstufe mindestens 30 ECTS Credits.
+
+###### § 15 Dauer und Fristen
+
+<sup>1</sup> Das Doktoratsstudium dauert maximal sechs Jahre. Die Frist beginnt mit den Lehrveranstaltungen des ersten Semesters und endet mit dem Tag der Anmeldung zum Doktoratsabschluss.
+
+<sup>2</sup> Der Doktoratsausschuss entscheidet auf schriftlichen Antrag in begründeten Fällen über eine Verlängerung der maximalen Studiendauer.
+
+<sup>3</sup> Die Doktoratsordnung kann zudem eine Frist festlegen, in der die Pflicht- und Wahlpflichtmodule erfolgreich abgeschlossen sein müssen.
+
+###### § 16 Track C: Strukturierte Fast-Track-Doktoratsprogramme
+
+<sup>1</sup> Das Lehrveranstaltungsprogramm ist unterteilt in eine Master- und eine Doktoratsstufe.
+
+<sup>2</sup> Die Masterstufe umfasst insgesamt Leistungen im Umfang von 90 ECTS Credits, wobei 30 ECTS Credits im Rahmen einer schriftlichen Arbeit (Research Proposal) erbracht werden müssen.
+
+# 6. Teil: Module und ECTS Credits
+
+###### § 17 Kreditpunktesystem
+
+<sup>1</sup> Zur Messung aller Studienleistungen wird das European Credit Transfer System (ECTS) verwendet.
+
+<sup>2</sup> Das Curriculum wird so gestaltet, dass Vollzeitstudierende 60 ECTS Credits pro Jahr erwerben können. Ein Punkt entspricht einem Arbeitspensum von etwa 30 Stunden.
+
+###### § 18 Module
+
+<sup>1</sup> Die Lerninhalte werden in inhaltlich und zeitlich kohärente Einheiten, die sogenannten Module, gegliedert.
+
+<sup>2</sup> Für jedes bestandene Modul wird eine ganzzahlige Anzahl von ECTS Credits vergeben, die dem für das Bestehen des Moduls erforderlichen mittleren Aufwand entspricht.
+
+<sup>3</sup> Für das Bestehen eines Moduls muss ein expliziter Leistungsnachweis erbracht werden. Die Vergabe von ECTS Credits auf der Basis blosser Anwesenheit ist ausgeschlossen.
+
+<sup>4</sup> Die ECTS Credits für ein Modul werden entweder vollständig oder gar nicht vergeben.
+
+<sup>5</sup> Module erstrecken sich in der Regel über ein Semester.
+
+###### § 19 Modultypen
+
+<sup>1</sup> Es wird unterschieden zwischen:
+
+- Pflichtmodulen, die bei Abschluss des Doktoratsstudiums zwingend erfüllt worden sein müssen, und
+- Wahlpflichtmodulen, die aus einer vorgegebenen Liste auszuwählen sind.
+
+<sup>2</sup> Die Doktoratsordnung regelt die Einzelheiten.
+
+###### § 20 Information
+
+Für jedes Modul wird in geeigneter Form bekannt gegeben, welche Qualifikationen es vermittelt, unter welchen Voraussetzungen es absolviert werden kann, wie viele ECTS Credits erworben werden können und welche Leistungen für das Bestehen erforderlich sind.
+
+# 7. Teil: Leistungsnachweise
+
+###### § 21 Allgemeines
+
+<sup>1</sup> Ein Modul gilt dann als bestanden, wenn der dazugehörige Leistungsnachweis erfolgreich erbracht worden ist.
+
+<sup>2</sup> Leistungsnachweise (im folgenden Prüfung genannt) bestehen insbesondere aus schriftlichen oder mündlichen Prüfungen, Referaten oder schriftlichen Übungen.
+
+###### § 22 An- und Abmeldung
+
+<sup>1</sup> Für das Absolvieren jedes Moduls ist eine Anmeldung erforderlich. Modalitäten und Anmeldetermine werden in der Doktoratsordnung geregelt und in geeigneter Form bekannt gegeben.
+
+<sup>2</sup> Die Abmeldung von einem Modul ohne Angabe von Gründen ist nur bis zu dem für das betreffende Modul genannten Termin möglich.
+
+<sup>3</sup> Verspätete An- und Abmeldungen werden nur in wohlbegründeten Ausnahmefällen angenommen. Über Ausnahmen in Härtefällen entscheidet die oder der Prüfungsdelegierte.
+
+###### § 23 Prüfungsverhinderung und -abbruch
+
+<sup>1</sup> Ist eine Kandidatin oder ein Kandidat durch einen zwingenden Grund, der zum Zeitpunkt des Abmeldetermins nicht bestand und nicht voraussehbar war, daran gehindert, an einer Prüfung teilzunehmen, so teilt sie oder er dies dem Dekanat umgehend mit und reicht ein schriftliches Abmeldungsgesuch ein. Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während einer Prüfung ein, so hat die Kandidatin oder der Kandidat den Rücktritt unverzüglich dem Dekanat beziehungsweise bei begonnenen Prüfungen der Prüferin oder dem Prüfer (bei Klausuren der Prüfungsaufsicht) schriftlich mitzuteilen. Das Abmeldungsgesuch bzw. die schriftliche Mitteilung ist innerhalb von fünf Arbeitstagen zusammen mit den entsprechenden Bestätigungen (z. B. Arztzeugnisse) dem Dekanat einzureichen.
+
+<sup>2</sup> Ausgeschlossen ist die Geltendmachung von Gründen, die sich auf eine bereits abgelegte Prüfung beziehen, sofern diese Gründe für die Kandidatin oder den Kandidaten vor oder während der Prüfung erkennbar waren.
+
+<sup>3</sup> Werden medizinische Gründe geltend gemacht, ist ein ärztliches Zeugnis vorzulegen.
+
+###### § 24 Abmeldung und unentschuldigtes Fernbleiben von einer Prüfung
+
+<sup>1</sup> Über die Genehmigung einer Abmeldung oder eines Prüfungsabbruches entscheidet die oder der Prüfungsdelegierte. Falls ein Nichtbestehen der Prüfung aufgrund der vor Abbruch erzielten Prüfungsleistungen feststeht, gilt die Prüfung als nicht bestanden.
+
+<sup>2</sup> Bleibt eine Kandidatin oder ein Kandidat ohne genehmigte Abmeldung oder ohne zwingenden Verhinderungs- oder Abbruchsgrund einer Prüfung fern oder wird eine begonnene Prüfung nicht fortgesetzt, so gilt die Prüfung als nicht bestanden.
+
+###### § 25 Prüfungsbetrug
+
+<sup>1</sup> Bei Prüfungsbetrug, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, während einer Prüfung unerlaubterweise mit Dritten kommuniziert, ein Plagiat einreicht, die Dissertation nicht selbstständig verfasst hat oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, erklärt die Fakultät den Leistungsnachweis als nicht bestanden.
+
+<sup>2</sup> Die Einleitung eines Disziplinarverfahrens bleibt vorbehalten.
+
+<sup>3</sup> In der Regel werden die betroffenen Prüfungen für nicht bestanden und allenfalls bereits ausgestellte Leistungsausweise und Dokumente durch Beschluss des Fakultätsausschusses für ungültig erklärt. Abhängig von der Schwere des Falls sind leichtere oder weitergehende Sanktionen möglich.
+
+<sup>4</sup> Wurde aufgrund einer für ungültig erklärten Prüfung ein Titel gemäss § 2 verliehen, so ist dieser durch Fakultätsbeschluss abzuerkennen; allfällige bereits ausgestellte Abschlussdokumente sind einzuziehen.
+
+###### § 26 Sprache
+
+<sup>1</sup> Die Doktoratsordnung kann für einzelne Programme die Sprache festlegen.
+
+<sup>2</sup> Die Prüfungsleistungen sind grundsätzlich in derjenigen Sprache zu erbringen, in der das betreffende Doktoratsprogramm geführt wird. Die Verwendung einer anderen Sprache ist mit Zustimmung der Dozentin oder des Dozenten des betreffenden Moduls erlaubt.
+
+###### § 27 Anerkennung oder Anrechnung von Leistungen
+
+<sup>1</sup> Es wird zwischen Anerkennung und Anrechnung von Leistungen unterschieden. Anerkannte Leistungen sind nicht Bestandteil des Abschlusses, werden aber im Leistungsausweis sowie im Academic Record aufgeführt. Angerechnete Leistungen sind Bestandteil des Abschlusses.
+
+<sup>2</sup> Auf Antrag kann der Doktoratsausschuss gleichwertige Leistungen, die ausserhalb des gewählten Lehrveranstaltungsprogramms erbracht worden sind, anrechnen.
+
+<sup>3</sup> Die Doktoratsordnung kann für einzelne Programme eine Obergrenze für die von ausserhalb der Wirtschaftswissenschaftlichen Fakultät erlangten anrechenbaren ECTS Credits festlegen.
+
+<sup>4</sup> Leistungen, die vor Aufnahme des Doktoratsprogramms erbracht wurden, kann die oder der Prüfungsdelegierte für den Doktoratsabschluss anrechnen, wenn es sich um Leistungen auf dem Niveau des Doktoratsprogramms handelt.
+
+<sup>5</sup> ECTS Credits, die bereits für einen Abschluss angerechnet wurden, können nicht nochmals für ein Doktoratsprogramm angerechnet werden.
+
+<sup>6</sup> Wurden Pflichtmodule bereits auf Masterstufe erfolgreich besucht und an den Abschluss angerechnet, so kann die oder der Prüfungsdelegierte bewilligen, diese Module im Doktoratsstudium durch Module des Wahlpflichtbereichs zu ersetzen.
+
+# 8. Teil: Fehlversuche und Wiederholungen
+
+###### § 28 Fehlversuche
+
+Jedes nicht bestandene Modul zählt als Fehlversuch. Die Anzahl der zulässigen Fehlversuche ist in der Doktoratsordnung festgehalten.
+
+###### § 29 Wiederholung
+
+<sup>1</sup> Pflichtmodule der Doktoratsstufe können einmal wiederholt werden.
+
+<sup>2</sup> Schriftliche Arbeiten (Research Proposal) können einmal wiederholt werden. Sie zählen nicht zur Anzahl der zulässigen Fehlversuche.
+
+<sup>3</sup> Ein bestandenes Modul kann nicht wiederholt werden. In Zweifelsfällen entscheidet der Doktoratsausschuss über die Ähnlichkeit oder Gleichwertigkeit eines Moduls, insbesondere im Zusammenhang mit § 27.
+
+<sup>4</sup> Es besteht kein Anspruch auf die Wiederholung eines nicht bestandenen Wahlpflichtmodules. Ein nicht mehr angebotenes Wahlpflichtmodul kann substituiert werden.
+
+###### § 30 Fehlversuche und Wiederholung auf der Masterstufe
+
+Ein nicht bestandenes Modul der Masterstufe kann beliebig oft wiederholt werden, sofern das Modul weiterhin angeboten wird und die Gesamtzahl der zulässigen Fehlversuche nicht überschritten wird.
+
+# 9. Teil: Abschluss der Masterstufe im Track C
+
+###### § 31 Abschluss der Masterstufe
+
+Für den erfolgreichen Abschluss der Masterstufe des Track C sind folgende Anforderungen zu erfüllen:
+
+- a. Mindestens 60 Punkte aus dem Lehrveranstaltungsprogramm der Masterstufe,
+- b. Einhaltung der Fristen und Fehlversuchsregelungen,
+- c. Schriftliche Arbeit (Research Proposal) im Umfang von 30 Punkten.
+
+###### § 32 Verleihung des Master-Grades
+
+<sup>1</sup> Kandidatinnen und Kandidaten, welche die Masterstufe des Track C gemäss § 31 abgeschlossen haben und zum Doktoratsstudium zugelassen sind, wird der akademische Grad eines «Master of Science UZH in Wirtschaftswissenschaften» verliehen.
+
+<sup>2</sup> Der Titel lautet in abgekürzter Form «MSc UZH».
+
+<sup>3</sup> Auf der Urkunde kann zusätzlich zum Titel die gewählte fachliche Ausrichtung gemäss § 2 ausgewiesen werden.
+
+<sup>4</sup> Kandidatinnen und Kandidaten, welche die Masterstufe gemäss § 31 nicht abschliessen oder den Track C nicht fortsetzen, müssen beim Dekanat einen Antrag auf Anerkennung und Anrechnung der bisherigen Leistungen für das reguläre Masterstudium der Wirtschaftswissenschaftlichen Fakultät gemäss Rahmenordnung für den Master of Arts in Wirtschaftswissenschaften vom 10. April 2006[^4] stellen, wenn sie einen eigenständigen Masterabschluss an der Wirtschaftswissenschaftlichen Fakultät erwerben wollen.
+
+# 10. Teil: Dissertation
+
+###### § 33 Form, Sprache und Inhalt
+
+<sup>1</sup> Die Dissertation kann aus einer Monografie oder einer Sammlung von bereits publizierten oder zur Publikation geeigneten wissenschaftlichen Arbeiten bestehen (kumulative Dissertation). Bei einer kumulativen Dissertation können einzelne Publikationen mit Koautoren verfasst worden sein. Die Doktoratsordnung legt die dafür notwendigen Regelungen fest.
+
+<sup>2</sup> Die Dissertation ist in deutscher oder englischer Sprache abzufassen. Der Doktoratsausschuss kann die Abfassung in einer anderen Sprache bewilligen.
+
+<sup>3</sup> Die Dissertation muss ein Thema aus den Bereichen der in der Doktoratsordnung aufgeführten Studienrichtungen behandeln. Sie soll den Nachweis gründlicher Fachkenntnisse, der Beherrschung wissenschaftlicher Arbeitsweise und eines selbstständigen Urteils der Kandidatin oder des Kandidaten erbringen sowie in ihren Ergebnissen einen eigenständigen wissenschaftlichen Beitrag leisten.
+
+<sup>4</sup> Die Dissertation ist in druckreifer Form vorzulegen. Der Doktoratsausschuss kann auch eine bereits im Druck veröffentlichte Arbeit als Dissertation annehmen. Die Dissertation muss aber mehrheitlich während des Doktoratsstudiums verfasst worden sein.
+
+<sup>5</sup> Eine Arbeit, die bereits an einer Hochschule für die Erlangung eines akademischen Grades verwendet worden ist, kann nicht als Dissertation eingereicht werden.
+
+###### § 34 Beurteilung
+
+<sup>1</sup> Die Dissertation erhält von der Betreuerin oder dem Betreuer sowie von sämtlichen Gutachtern der Promotionskommission je ein Gutachten. Die Gutachten enthalten je eine Note und sind spätestens 3 Monate nach der Einreichung der Dissertation am Dekanat einzureichen.
+
+<sup>2</sup> Es werden Noten von 6 bis 1 vergeben, wobei 6 die höchste und 1 die geringste Note bezeichnet. Nur ganze und halbe Notenschritte sind zulässig. Die Dissertation ist bestanden, wenn sämtliche Noten mindestens die Note 4 erreichen und keine Einwände gemäss § 35 erhoben werden.
+
+<sup>3</sup> Die Betreuerin oder der Betreuer kann für die Publikation der Dissertation Korrekturauflagen formulieren, sofern diese nicht anderweitig urheberrechtlich geschützt ist.
+
+###### § 35 Einsicht und Einwände
+
+<sup>1</sup> Nach Einreichen der Dissertation am Dekanat besteht für die Professorinnen und Professoren der Fakultät das Recht, die Dissertation einzusehen.
+
+<sup>2</sup> Jeder Professorin und jedem Professor der Fakultät steht die Möglichkeit offen, bis spätestens zum öffentlich bekannt gegebenen Verteidigungstermin Einwände anzubringen und begründete Einwände an die Vorsitzende oder den Vorsitzenden des Doktoratsausschusses schriftlich einzureichen.
+
+###### § 36 Überarbeitung
+
+Eine ungenügende Dissertation muss innerhalb eines Jahres nach Eingang des ungenügenden Gutachtens überarbeitet und erneut eingereicht werden. Wird diese nicht mehr oder zu spät eingereicht, so erfolgt eine endgültige Abweisung gemäss § 42.
+
+###### § 37 Neubeurteilung
+
+<sup>1</sup> Wird eine Dissertation erneut eingereicht oder werden gegen eine erstmalig eingereichte Dissertation Einwände gemäss § 35 erhoben, so wird die Dissertation erneut gemäss § 34 begutachtet.
+
+<sup>2</sup> Wenn bei der erneuten Beurteilung ein Gutachten die Dissertation nicht zur Annahme empfiehlt, bestimmt der Doktoratsausschuss eine einschlägig qualifizierte Person und holt von dieser ein weiteres Gutachten ein.
+
+<sup>3</sup> Wenn zwei oder mehrere Gutachten (einschliesslich eines allfälligen Gutachtens nach Abs. 2) die Dissertation nicht zur Annahme empfehlen und die Dissertation bereits zum zweiten Mal eingereicht wurde, entscheidet der Fakultätsausschuss endgültig über Annahme oder Ablehnung. Wird die Dissertation abgelehnt, so wird die Kandidatin oder der Kandidat gemäss § 42 vom Doktoratsstudium ausgeschlossen.
+
+# 11. Teil: Doktoratsabschluss
+
+###### § 38 Anmeldung
+
+<sup>1</sup> Die Anmeldung zum Doktoratsabschluss hat durch die Kandidatin oder den Kandidaten persönlich auf dem Dekanat zu erfolgen.
+
+<sup>2</sup> Die Doktoratsordnung bestimmt die bei der Anmeldung einzureichenden Unterlagen.
+
+<sup>3</sup> Die für den Abschlussprozess relevanten Termine sind auf der Webseite des Dekanats verbindlich publiziert.
+
+###### § 39 Verteidigung
+
+<sup>1</sup> Die Verteidigung besteht aus:
+
+- a. einem Vortrag zum Thema der Dissertation und
+- b. einer Diskussion zum Thema der Dissertation.
+
+<sup>2</sup> Für Track A umfasst die Diskussion auch das Stoffgebiet eines Moduls des Lehrveranstaltungsprogramms.
+
+<sup>3</sup> Die Vorsitzende oder der Vorsitzende der Promotionskommission setzt den Termin für die Verteidigung fest und informiert das Dekanat über den Termin, sobald die Gutachten gemäss § 34 vorliegen.
+
+<sup>4</sup> Die Verteidigung wird von der Vorsitzenden oder dem Vorsitzenden der Promotionskommission geleitet. Mindestens eine Gutachterin oder ein Gutachter der Promotionskommission nimmt an der Verteidigung teil. Die Öffentlichkeit ist als Hörerin oder Hörer zugelassen.
+
+<sup>5</sup> Die Verteidigung wird von der Promotionskommission benotet und gilt als bestanden, wenn mindestens die Note 4 erreicht wird. Ganze und halbe Noten sind zulässig.
+
+<sup>6</sup> Eine ungenügende Verteidigung muss innerhalb eines halben Jahres wiederholt werden. Ist die Prüfungsleistung auch nach der einmaligen Wiederholung ungenügend, so erfolgt eine endgültige Abweisung gemäss § 42.
+
+###### § 40 Gesamtbewertung
+
+<sup>1</sup> Die Gesamtnote berechnet sich aus dem im Verhältnis 1: 3 gewichteten Durchschnitt aus der Verteidigungsnote (Gewicht 1) und dem Durchschnitt der Gutachten (Gewicht 3). Die Berechnung des Notendurchschnitts erfolgt exakt, das Ergebnis wird auf eine Nachkommastelle gerundet.
+
+<sup>2</sup> Für eine Gesamtnote ab 5,0 wird zudem ein Prädikat verliehen:
+
+- a. 5,5 bis 6,0: summa cum laude (mit Auszeichnung),
+- b. 5,0 bis unter 5,5: magna cum laude (sehr gut).
+
+###### § 41 Provisorischer Academic Record
+
+Nach der Promotionssitzung des Fakultätsausschusses wird der Kandidatin oder dem Kandidaten eine Bestätigung (provisorischer Academic Record) über den bestandenen Abschluss des Doktoratsprogramms zugestellt. Diese weist alle an den Abschluss angerechneten sowie die anerkannten, aber nicht an den Abschluss angerechneten Leistungen mit der jeweiligen Bewertung aus. Ebenso werden die Noten der Gutachten, der Verteidigung und der Titel der Dissertation aufgeführt. Bei Leistungen, die nicht an der UZH erbracht worden sind, wird zusätzlich angegeben, an welcher Universität die Leistungsüberprüfung stattgefunden hat.
+
+###### § 42 Endgültige Abweisung
+
+Wird die Dissertation nach deren Überarbeitung oder die Verteidigung auch im Wiederholungsfall als ungenügend beurteilt oder werden die Vorgaben bezüglich Fristen gemäss § 15 sowie Fehlversuche und Wiederholungen gemäss §§ 28–30 nicht eingehalten, so hat die betreffende Kandidatin oder der betreffende Kandidat die geforderten Leistungen des Doktoratsprogramms endgültig nicht erbracht und wird vom Doktoratsstudium der Wirtschaftswissenschaften ausgeschlossen.
+
+###### § 43 Nachträgliche Änderungen, Korrekturauflagen
+
+<sup>1</sup> Nachträgliche Änderungen, Ergänzungen oder Streichungen in der genehmigten Dissertation sowie die Erfüllung von Korrekturauflagen sind vor Abgabe der Pflichtexemplare von der oder dem Vorsitzenden der Promotionskommission genehmigen zu lassen, sofern die betroffenen Teile der Dissertation nicht bereits anderweitig urheberrechtlich geschützt sind.
+
+<sup>2</sup> Nachträgliche Änderungen der Personalien, des Titels oder Erweiterungen durch ein Nachwort sind der oder dem Vorsitzenden der Promotionskommission vor der Drucklegung zur Genehmigung einzureichen.
+
+<sup>3</sup> Nachträgliche Änderungen der Personalien sind auch der Kanzlei unter Vorweisung eines gültigen amtlichen Dokuments (Pass, Identitätsausweis) zu melden.
+
+###### § 44 Publikation und Pflichtexemplare
+
+<sup>1</sup> Die Veröffentlichung muss in einer der von der Doktoratsordnung festgelegten Formen erfolgen und ist Voraussetzung für die Ernennung zur Doktorin oder zum Doktor.
+
+<sup>2</sup> Die Veröffentlichung muss innerhalb von zwei Jahren erfolgen. Andernfalls unterbleibt die Ernennung zur Doktorin oder zum Doktor.
+
+<sup>3</sup> Die Kandidatin oder der Kandidat muss der Zentralbibliothek unter Einhaltung der Vorgaben der Zentralbibliothek Pflichtexemplare einreichen.
+
+# 12. Teil: Abschlussdokumente
+
+###### § 45 Abschlussdokumente
+
+Die Absolventinnen und Absolventen des Doktorats erhalten folgende Abschlussdokumente: die Promotionsurkunde, das Diploma Supplement und den Academic Record (Abschlusszeugnis).
+
+###### § 46 Urkunde und Ernennung
+
+<sup>1</sup> Die Ernennung zur Doktorin oder zum Doktor der Wirtschaftswissenschaften erfolgt nach erfolgreicher Publikation der Dissertation mit der Zustellung der Abschlussdokumente.
+
+<sup>2</sup> Die Promotionsurkunde enthält den Titel der Dissertation sowie ein allfälliges Prädikat. Sie trägt ausserdem das Siegel der Universität und der Fakultät sowie die Unterschriften der Rektorin oder des Rektors und der Dekanin oder des Dekans.
+
+<sup>3</sup> Die Urkunde wird in deutscher Sprache ausgefertigt. Mit der Urkunde wird eine englische Übersetzung abgegeben.
+
+<sup>4</sup> Die Führung des Doktortitels vor Zustellung der Urkunde ist untersagt.
+
+###### § 47 Academic Record
+
+<sup>1</sup> Im Academic Record werden alle an den Abschluss angerechneten sowie die anerkannten, aber nicht an den Abschluss angerechneten Leistungen mit der jeweiligen Bewertung ausgewiesen. Ebenso werden die Noten der Gutachten, der Verteidigung und der Titel der Dissertation aufgeführt. Bei Leistungen, die nicht an der UZH erbracht worden sind, wird zusätzlich angegeben, an welcher Universität die Leistungsüberprüfung stattgefunden hat.
+
+<sup>2</sup> Der Academic Record wird in deutscher Sprache ausgestellt.
+
+###### § 48 Diploma Supplement
+
+Das Diploma Supplement ist eine standardisierte Erläuterung des Doktoratsabschlusses. Es wird in deutscher und englischer Sprache ausgestellt.
+
+# 13. Teil: Ehrenpromotion
+
+###### § 49 Ehrenpromotion
+
+<sup>1</sup> Für hervorragende Verdienste um eine oder mehrere der in der Doktoratsordnung aufgeführten Studienrichtungen in theoretischer oder praktischer Beziehung kann die Fakultät die Würde der Doktorin oder des Doktors der Wirtschaftswissenschaften ehrenhalber verleihen.
+
+<sup>2</sup> Der Antrag auf Ehrenpromotion muss von einem Mitglied des Lehrbereichs schriftlich bei der Dekanin oder dem Dekan gestellt und begründet werden.
+
+<sup>3</sup> Die Fakultät entscheidet über den Antrag durch geheime Abstimmung.
+
+<sup>4</sup> Erklären sich mehr als ein Fünftel der anwesenden Fakultätsmitglieder gegen die Ehrenpromotion, so ist der Antrag abgelehnt.
+
+# 14. Teil: Schlussbestimmungen
+
+###### § 50 Übergangs- und Übertrittsbestimmungen
+
+<sup>1</sup> Doktorierende, die noch nach der Promotionsverordnung über das Doktorat in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 15. Dezember 2008 (PVO08) ihr Doktoratsstudium aufgenommen haben, müssen dieses noch bis am 30. April 2015 nach PVO08 abschliessen oder mit einem schriftlichen Gesuch beim Doktoratsausschuss einen Übertritt in die vorliegenden Doktoratsprogramme beantragen.
+
+<sup>2</sup> Bisher für den Abschluss nach PVO08 anrechenbare Leistungen können auch für den Abschluss nach dieser Verordnung verwendet werden. Die Doktoratsordnung und der Doktoratsausschuss regeln die Überführung und Anrechnung von Leistungen im Detail.
+
+<sup>3</sup> Wer vom Doktoratsstudium nach PVO08 ins vorliegende Doktoratsstudium wechselt, verliert das Recht auf den Doktoratsabschluss nach PVO08.
+
+<sup>4</sup> All diejenigen Doktorandinnen und Doktoranden, die nach PVO08 studieren und ihre Prüfungen nicht bis zum 30. April 2015 abgelegt haben, werden in die analogen Doktoratsprogramme dieser Verordnung umgeschrieben. Stichtag für den Abschluss ist der Promotionstermin.
+
+[^1]: OS 68, 10; Begründung siehe ABl 2012-11-16.
+[^2]: Inkrafttreten: 1. Februar 2013.
+[^3]: LS 415.31.
+[^4]: LS 415.423.12.
