@@ -3,11 +3,13 @@ jurisdiction: "ZG"
 number: "153.741"
 title: "Verfügung über die Delegation von Zuständigkeiten der Baudirektion in den nachfolgend definierten Bereichen: Natur- und Heimatschutz an das Amt für Raumplanung; Baurecht an das Amt für Raumplanung bzw. an alle Ämter der Baudirektion; Wasserrecht, Gewässerschutz, Kehrichtbeseitigung an das Amt für Raumplanung; Schutz des ökologischen Gleichgewichts an das Amt für Umweltschutz"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/105011/de"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/105022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20099"
 format: "pdf"
 ---
+
+Kanton Zug
 
 153.741
 
@@ -19,7 +21,7 @@ der Baudirektion; Wasserrecht, Gewässerschutz,
 Kehrichtbeseitigung an das Amt für Raumplanung; Schutz
 des ökologischen Gleichgewichts an das Amt für
 Umweltschutz
-Vom 12. Mai 2003 (Stand 1. April 2012)
+Vom 12. Mai 2003 (Stand 1. Februar 2013)
 
 Die Baudirektion des Kantons Zug,
 gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
@@ -66,8 +68,9 @@ Art. 11 Abs. 3 der Raumplanungsverordnung vom 28. Juni 2000
 (RPV)1);
 b) * Entscheide des Kantons gemäss § 10 PBG;
 c) * Entscheide über Ausnahmen von kantonalen Plänen und Bauvorschriften im Rahmen des PBG gemäss § 14 PBG;
-d) * Vorprüfung von gemeindlichen Bauvorschriften, Zonen- oder Bebauungsplänen gemäss § 39 Abs. 1 PBG, falls das einfache Verfahren gemäss § 40 PBG zulässig ist. Die Vorprüfung aller gemeindlichen Erschliessungs-, Baulinien- und Strassenpläne erfolgt jedoch durch das
-Tiefbauamt;
+d) * Vorprüfung von gemeindlichen Bauvorschriften, Zonen- oder Bebauungsplänen gemäss § 39 Abs. 1 PBG, falls das einfache Verfahren gemäss § 40 PBG zulässig ist. Die Vorprüfung aller gemeindlichen
+Erschliessungs-, Baulinien- und Strassenpläne erfolgt jedoch durch
+das Tiefbauamt;
 e) * Genehmigung der gemeindlichen Richtpläne gemäss §§ 5 Abs. 2 Bst.
 c) und 43 PBG.
 Ziff. 3
@@ -98,46 +101,14 @@ BGS 751.141
 Ziff. 5
 1
 Folgende der Baudirektion (§ 3 Abs. 1 Ziff. 4 OG; § 3 Abs. 1 des Gesetzes
-über die Gewässer vom 25. November 1999, GewG)1) zustehenden Befugnisse werden dem Amt für Raumplanung übertragen: *
-a) * Ausnahmen zur Eindeckung und Eindolung von Fliessgewässern
-gemäss § 38 Abs. 2 Bundesgesetz über den Schutz der Gewässer
-(Gewässerschutzgesetz, GSchG) vom 29. Januar 19912).
+über die Gewässer vom 25. November 1999, GewG)3) zustehenden Befugnisse werden dem Amt für Raumplanung übertragen: *
+a) * Ausnahmen zur Eindeckung und Eindolung von Fliessgewässern gemäss § 38 Abs. 2 Bundesgesetz über den Schutz der Gewässer
+(Gewässerschutzgesetz, GSchG) vom 29. Januar 19914).
 b) * …
-Ziff. 6
-1
-Folgende der Baudirektion (§ 3 Abs. 1 Ziff. 4 OG; § 2 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 29. Januar
-1998, EG USG3)) zustehenden Befugnisse werden dem Amt für Umweltschutz übertragen: *
-a) Entsorgungsbewilligungen gemäss Art. 7 der Verordnung über die
-Rückgabe, die Rücknahme und die Entsorgung elektrischer und elektronischer Geräte vom 14. Januar 19984) in Verbindung mit § 2 EG
-USG;
-b) Bewilligungen für den Betrieb von Deponien gemäss Art. 21 Abs. 2
-und 27 der Technischen Verordnung über Abfälle vom 10. Dezember
-19905) in Verbindung mit § 2 Abs. 1 EG USG;
-c) * Feststellungsentscheide bei der Kontrolle nach Abschluss der Deponie
-gemäss § 25 Abs. 1 EG USG;
-d) Entscheide über das weitere Vorgehen bei Bauvorhaben auf durch Abfälle belasteten Standorten gemäss § 21 Abs. 2 EG USG und Entscheide über Massnahmen gemäss § 21 Abs. 3 EG USG;
-e) Entscheide im Zusammenhang mit der Überprüfung der Bilanz flüchtiger organischer Verbindungen (VOC-Bilanz) gemäss Art. 4 Abs. 1
-und Art. 10 der Verordnung über die Lenkungsabgabe auf flüchtigen
-organischen Verbindungen vom 12. November 19976) in Verbindung
-mit § 2 EG USG.
+Ziff. 6 *
 
-1)
-2)
-3)
-4)
-5)
-6)
+…
 
-BGS 731.1
-SR 814.20
-BGS 811.1
-SR 814.620
-SR 814.015
-SR 814.018
-
-3
-
-153.741
 Ziff. 7
 1
 In strittigen Fällen, vor Praxisänderungen und bei Grundsatzentscheiden
@@ -146,12 +117,19 @@ Ziff. 8
 1
 Dieser Beschluss tritt am 1. Juni 2003 in Kraft.
 
-4
+3)
+4)
+
+BGS 731.1
+SR 814.20
+
+3
 
 153.741
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+12.05.2003
 12.03.2012
 12.03.2012
 12.03.2012
@@ -168,8 +146,12 @@ Beschluss
 12.03.2012
 12.03.2012
 12.03.2012
+16.01.2013
+
+4
 
 Inkrafttreten
+01.06.2003
 01.04.2012
 01.04.2012
 01.04.2012
@@ -186,8 +168,10 @@ Inkrafttreten
 01.04.2012
 01.04.2012
 01.04.2012
+01.02.2013
 
 Element
+Erlass
 Ziff. 1 Abs. 1
 Ziff. 2 Abs. 1
 Ziff. 2 Abs. 1, a)
@@ -204,8 +188,10 @@ Ziff. 5 Abs. 1, a)
 Ziff. 5 Abs. 1, b)
 Ziff. 6 Abs. 1
 Ziff. 6 Abs. 1, c)
+Ziff. 6
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -222,8 +208,10 @@ geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
 
 GS Fundstelle
+GS 27, 751
 GS 31, 423
 GS 31, 423
 GS 31, 423
@@ -240,13 +228,13 @@ GS 31, 423
 GS 31, 423
 GS 31, 423
 GS 31, 423
-
-5
+GS 2013/005
 
 153.741
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
 Ziff. 1 Abs. 1
 Ziff. 2 Abs. 1
 Ziff. 2 Abs. 1, a)
@@ -261,12 +249,12 @@ Ziff. 4 Abs. 1
 Ziff. 5 Abs. 1
 Ziff. 5 Abs. 1, a)
 Ziff. 5 Abs. 1, b)
+Ziff. 6
 Ziff. 6 Abs. 1
 Ziff. 6 Abs. 1, c)
 
-6
-
 Beschluss
+12.05.2003
 12.03.2012
 12.03.2012
 12.03.2012
@@ -281,10 +269,12 @@ Beschluss
 12.03.2012
 12.03.2012
 12.03.2012
+16.01.2013
 12.03.2012
 12.03.2012
 
 Inkrafttreten
+01.06.2003
 01.04.2012
 01.04.2012
 01.04.2012
@@ -299,10 +289,12 @@ Inkrafttreten
 01.04.2012
 01.04.2012
 01.04.2012
+01.02.2013
 01.04.2012
 01.04.2012
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -317,10 +309,12 @@ geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
 geändert
 geändert
 
 GS Fundstelle
+GS 27, 751
 GS 31, 423
 GS 31, 423
 GS 31, 423
@@ -335,5 +329,8 @@ GS 31, 423
 GS 31, 423
 GS 31, 423
 GS 31, 423
+GS 2013/005
 GS 31, 423
 GS 31, 423
+
+5
