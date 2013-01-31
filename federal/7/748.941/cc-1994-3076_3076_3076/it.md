@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076"
 title: "Ordinanza del DATEC del 24 novembre 1994 sulle categorie speciali di aeromobili (OACS)"
 short: "OACS"
 lang: "it"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20110401-it-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20130201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sulle categorie speciali di aeromobili
 748.941
 
 (OACS)1
-del 24 novembre 1994 (Stato 1° aprile 2011)
+del 24 novembre 1994 (Stato 1° febbraio 2013)
 
-Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
-delle comunicazioni2,
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
+comunicazioni (DATEC)2,
 visto l’articolo 57 capoversi 1 e 2 della legge federale del 21 dicembre 19483
 sulla navigazione aerea (LNA);
 visti gli articoli 2a capoverso 3, 21, 24 capoverso 1 e 125 capoverso 2 dell’ordinanza
@@ -52,7 +52,7 @@ aerodromo.
 bative del possesso e di farsi risarcire i danni.
 RU 1994 3076
 1
-Nuovo testo giusta il n. I dell'O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
+Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
 (RU 2009 5399).
 2
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
@@ -61,7 +61,7 @@ RS 748.0
 4
 RS 748.01
 5
-Nuovo testo giusta il n. I 8 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+Nuovo testo giusta il n. I 8 dell’O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1155).
 
 1
@@ -96,22 +96,46 @@ Età minima, licenza e esami
 1 L’età minima è di 15 anni per effettuare voli d’istruzione e di 16 anni per conse-
 
 guire una licenza ufficiale.7
-2 Solo le persone titolari di una licenza ufficiale possono effettuare voli con alianti
+2 Solo le persone titolari di una licenza ufficiale svizzera possono effettuare voli con
 
-da pendio. Gli stranieri residenti all’estero possono effettuare voli occasionali se
-sono titolari di una licenza straniera equivalente.
+alianti da pendio. Per effettuare voli occasionali è sufficiente una licenza straniera
+riconosciuta come equivalente secondo il capoverso 7.8
 3 I voli d’istruzione devono essere effettuati sotto la sorveglianza diretta di una per-
 
 sona titolare di un permesso ufficiale d’istruttore.
-4 Solo le persone titolari di una licenza ufficiale speciale possono effettuare voli con
+4 Solo le persone titolari di una licenza ufficiale speciale svizzera possono effettuare
 
-un passeggero.
+voli con un passeggero. Per effettuare voli occasionali non commerciali è sufficiente
+una licenza straniera riconosciuta come equivalente secondo il capoverso 7.9
 5 Durante ogni volo, il titolare deve recare seco la licenza.
 6 Gli esami per il conseguimento della licenza si svolgono, conformemente alle
 
 istruzioni dell’UFAC, a cura di esperti riconosciuti dallo stesso.
-7 L’UFAC pubblica periodicamente una lista delle licenze straniere riconosciute.
 
+6
+7
+8
+9
+
+2
+
+Nuova espr. giusta il n. I dell’O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
+(RU 2009 5399). Di detta mod. é tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del DATEC del 1° mag. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1392).
+Nuovo testo giusta il n. I dell’O del DATEC del 16 gen. 2013, in vigore dal 1° feb. 2013
+(RU 2013 313).
+Nuovo testo giusta il n. I dell’O del DATEC del 16 gen. 2013, in vigore dal 1° feb. 2013
+(RU 2013 313).
+
+Categorie speciali di aeromobili
+
+748.941
+
+7 L’UFAC designa un organo competente per il riconoscimento dell’equivalenza
+
+delle licenze straniere. L’organo riconosce le licenze straniere in base alle direttive
+emanate dall’UFAC.10
 Art. 8
 
 Norme di circolazione e d’esercizio
@@ -120,20 +144,6 @@ Norme di circolazione e d’esercizio
 2 Gli assembramenti di persone all’aperto, gli edifici, le strade pubbliche, le piste di
 
 sci, gli impianti pubblici di trasporto, quali ferrovie, funivie e impianti di risalita, le
-6
-7
-
-2
-
-Nuova espr. giusta il n. I dell'O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
-(RU 2009 5399). Di detta mod. é tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del DATEC del 1° mag. 2001, in vigore dal 1° giu. 2001
-(RU 2001 1392).
-
-Categorie speciali di aeromobili
-
-748.941
-
 linee elettriche o altri cavi devono essere sorvolati o evitati ad una distanza tale da
 garantire una sicurezza sufficiente.
 3 I voli oltre i confini nazionali e doganali sono autorizzati a condizione che non
@@ -147,7 +157,7 @@ legislazione federale sulla navigazione interna e il diritto cantonale in materi
 tezza di oltre 150 m sopra il suolo occorre un’autorizzazione dell’UFAC.
 6 Per il resto sono applicabili per analogia le disposizioni relative agli alianti che
 
-figurano nell’ordinanza del DATEC del 4 maggio 19818 concernente le norme di
+figurano nell’ordinanza del DATEC del 4 maggio 198111 concernente le norme di
 circolazione per aeromobili, ad eccezione di quelle che stabiliscono le quote minime
 di volo.
 Art. 9
@@ -183,13 +193,11 @@ una copertura assicurativa di almeno un milione di franchi.
 2 Se l’esercente è domiciliato all’estero, è sufficiente, per effettuare voli in Svizzera,
 
 che egli sia coperto da un’assicurazione responsabilità civile conclusa all’estero a
-suo nome, a condizione che la copertura sia dello stesso ammontare e che l’assicurazione copra anche le pretese di terzi in Svizzera.
-3 L’utilizzatore di un aliante da pendio deve recare seco l’attestato dell’assicurazione
+10
+11
 
-responsabilità civile.
-
-8
-
+Nuovo testo giusta il n. I dell’O del DATEC del 16 gen. 2013, in vigore dal 1° feb. 2013
+(RU 2013 313).
 RS 748.121.11
 
 3
@@ -197,6 +205,11 @@ RS 748.121.11
 748.941
 
 Aviazione
+
+suo nome, a condizione che la copertura sia dello stesso ammontare e che l’assicurazione copra anche le pretese di terzi in Svizzera.
+3 L’utilizzatore di un aliante da pendio deve recare seco l’attestato dell’assicurazione
+
+responsabilità civile.
 
 Sezione 4: Cervi volanti, paracadute ascensionali e palloni frenati
 Art. 11
@@ -213,7 +226,7 @@ Art. 12
 
 Norme di circolazione
 
-I lanci in paracadute sono disciplinati dagli articoli 3 capoverso 2 e 12 dell’ordinanza del 4 maggio 19819 concernente le norme di circolazione per aeromobili.
+I lanci in paracadute sono disciplinati dagli articoli 3 capoverso 2 e 12 dell’ordinanza del 4 maggio 198112 concernente le norme di circolazione per aeromobili.
 Art. 13
 
 Assicurazione responsabilità civile
@@ -242,8 +255,7 @@ caso le condizioni d’ammissione e di utilizzazione.
 2 La responsabilità civile verso terzi a terra dev’essere garantita dall’esercente con
 
 una copertura assicurativa di almeno un milione di franchi.
-
-9
+12
 
 4
 
@@ -282,7 +294,7 @@ b.
 ad una distanza inferiore a 5 km dalle piste di un aerodromo civile e militare
 se la capacità è superiore a 1 m3.
 
-Art. 1710
+Art. 1713
 
 Restrizioni per aeromodelli
 
@@ -300,7 +312,7 @@ b.
 nelle zone di controllo (CTR), ad un’altezza superiore a 150 m sopra il
 suolo.
 
-Art. 1811
+Art. 1814
 
 Eccezioni alle restrizioni
 
@@ -321,12 +333,12 @@ l’UFAC.
 aereo e terzi a terra non sono messi in pericolo.
 3 L’autorizzazione può sottostare a condizioni.
 
-10
-11
+13
+14
 
-Nuovo testo giusta il n. I dell'O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
+Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
 (RU 2009 5399).
-Nuovo testo giusta il n. I dell'O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
+Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
 (RU 2009 5399).
 
 5
@@ -371,7 +383,7 @@ gli aeromodelli il cui peso è inferiore a 0,5 kg.
 
 responsabilità civile.
 
-Sezione 7a:12 Disposizione penale
+Sezione 7a:15 Disposizione penale
 Art. 20a
 Chi viola uno degli obblighi di cui all’articolo 10 è punito in virtù dell’articolo 91
 capoverso 1 lettera i LNA.
@@ -383,21 +395,21 @@ Diritto previgente: abrogazione
 
 Sono abrogate:
 
-12
-13
-14
+15
+16
+17
 
 6
 
 a.
 
-l’ordinanza del 14 marzo 198813 sugli alianti da pendio e taluni altri aeromobili;
+l’ordinanza del 14 marzo 198816 sugli alianti da pendio e taluni altri aeromobili;
 
 b.
 
-l’ordinanza del 14 marzo 198814 sulle restrizioni applicabili a taluni apparecchi volanti e proiettili.
+l’ordinanza del 14 marzo 198817 sulle restrizioni applicabili a taluni apparecchi volanti e proiettili.
 
-Introdotta dal n. I 8 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+Introdotta dal n. I 8 dell’O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1155).
 [RU 1988 549]
 [RU 1988 554, 1992 548]
@@ -410,7 +422,7 @@ Art. 22
 
 Diritto vigente: modifica
 
-…15
+…18
 Art. 23
 
 Disposizione transitoria
@@ -423,7 +435,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-15
+18
 
 Le mod. possono essere consultate alla RU 1994 3076.
 
