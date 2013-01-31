@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.500"
 title: "Reglement betreffend Akkreditierung der Medienschaffenden und Zutritt zum Grossen Rat"
 lang: "de"
-version: "2005-12-11"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.500/versions/3171/show_as_json"
+version: "2013-02-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.500/versions/4985/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2955"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Reglement betreffend Akkreditierung der Medienschaffenden und Zutritt zum Grossen Rat
 
-Vom 7. Dezember 2005 (Stand 11. Dezember 2005)
+Vom 7. Dezember 2005 (Stand 1. Februar 2013)
 
 Das Büro des Grossen Rates,
 
-gestützt auf §§ 12 und 13 der Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates (AB) vom 24. März 1988[^1],
+gestützt auf §§ 18 und 19 der Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates (AB) vom 29. Juni 2006 [^1],
 
 beschliesst:
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ###### § 4 Bildaufnahmen
 
-<sup>1</sup> Bildaufnahmen sind nur mit Bewilligung der Präsidentin oder des Präsidenten gestattet.
+<sup>1</sup> … \*
 
 # B. Zutritt zum Grossen Rat
 
@@ -140,12 +140,14 @@ KB 10.12.2005
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 07.12.2005 | 11.12.2005 | Erlass | Erstfassung | KB 10.12.2005 |
+| 10.09.2012 | 01.02.2013 | § 4 Abs. 1 | aufgehoben | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.12.2005 | 11.12.2005 | Erstfassung | KB 10.12.2005 |
+| § 4 Abs. 1 | 10.09.2012 | 01.02.2013 | aufgehoben | - |
 
-[^1]: Diese Geschäftsordnung ist aufgehoben. Massgebend ist jetzt die Geschäftsordnung des Grossen Rates (GO) vom 29. 6. 2006 (SG 152.100).
+[^1]: SG 152.110
 [^2]: Wirksam seit 11. 12. 2005.
