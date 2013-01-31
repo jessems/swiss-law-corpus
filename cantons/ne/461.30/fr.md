@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.30"
 title: "Loi sur la protection des biens culturels"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/62524/fr"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/62526/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11819"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la protection des biens culturels (LCPBC)1)
 
 Etat au
 er
-1 janvier 2012
+1 février 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 30 janvier 1995,
@@ -406,15 +406,27 @@ instructions du département.
 7. Mesures
 provisoires
 
-Art. 28 1Lorsque l'immeuble protégé est mal entretenu et qu'il y a péril en la
+Art. 2812) 1Lorsque l'immeuble protégé est mal entretenu et qu'il y a péril en la
 demeure, le département prend les mesures provisoires nécessaires et avance
-les frais en faisant établir, cas échéant, une hypothèque légale pour la part de
+les frais en faisant cas échéant inscrire au registre foncier une hypothèque
+légale, au sens des articles 836 du code civil suisse et 99 de la loi concernant
+l'introduction du code civil suisse (LI-CC), du 22 mars 1910, pour la part des
 frais qui incombe au propriétaire.
 2
 
 Au besoin, le Conseil d'Etat peut après avertissement, procéder à une
 expropriation conformément à la loi cantonale sur l'expropriation pour cause
 d'utilité publique.
+12)
+
+er
+
+Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
+
+5
+
+461.30
+
 8. Droit de visite
 
 Art. 29 Moyennant avertissement préalable, les représentants
@@ -422,14 +434,11 @@ département peuvent visiter un immeuble protégé ou en voie de l'être.
 
 du
 
-5
-
-461.30
 CHAPITRE 6
 Objets mobiliers
 En général
 
-Art. 3012) 1La protection des objets mobiliers dignes d'intérêt est assurée
+Art. 3013) 1La protection des objets mobiliers dignes d'intérêt est assurée
 conformément aux articles 21 et suivants, applicables par analogie.
 2
 
@@ -442,14 +451,14 @@ compétences.
 Documents
 A. Coordination
 
-Art. 30a13) L'office des archives de l'Etat coordonne les activités déployées
+Art. 30a14) L'office des archives de l'Etat coordonne les activités déployées
 dans le canton en matière de protection des fonds culturels archivistiques,
 iconographiques et audiovisuels.
 
 B. Documents
 audiovisuels
 
-Art. 30b14) L'Etat reconnaît le département audiovisuel de la bibliothèque de
+Art. 30b15) L'Etat reconnaît le département audiovisuel de la bibliothèque de
 la ville de La Chaux-de-Fonds comme centre de compétence cantonale dans
 le domaine des documents audiovisuels.
 
@@ -488,26 +497,26 @@ La même obligation incombe à tout magistrat ou fonctionnaire de l'Etat, d'une
 commune ou d'une autre communauté de droit public cantonal ou communal
 qui, dans l'exercice de ses fonctions apprend la découverte d'un objet
 archéologique.
-Indemnisation
-
-Art. 34 Le propriétaire dont les biens sont endommagés par des fouilles est
-indemnisé pour les dégâts matériels causés.
-
-12)
+13)
 
 Teneur selon L du 5 novembre 2003 (FO 2003 N° 87) et L du 22 février 2011 (RSN 442.20;
 er
 FO 2011 N° 10) avec effet au 1 janvier 2012
-13)
+14)
 Introduit par L du 5 novembre 2003 (FO 2003 N° 87) et modifié par L du 22 février 2011
 er
 (RSN 442.20; FO 2011 N° 10) avec effet au 1 janvier 2012
-14)
+15)
 Introduit par L du 5 novembre 2003 (FO 2003 N° 87)
 
 6
 
 461.30
+Indemnisation
+
+Art. 34 Le propriétaire dont les biens sont endommagés par des fouilles est
+indemnisé pour les dégâts matériels causés.
+
 Musée
 
 Art. 35 En collaboration avec d'autres corporations de droit public et des
@@ -546,7 +555,7 @@ CHAPITRE 9
 Dispositions pénales
 Contravention
 
-Art. 3715) 1Les infractions à la présente loi et à ses dispositions d'exécution
+Art. 3716) 1Les infractions à la présente loi et à ses dispositions d'exécution
 sont passibles de l'amende jusqu'à 40.000 francs.
 2
 
@@ -581,7 +590,7 @@ ou de ses dispositions d'exécution est communiquée au département.
 
 Si celui-ci en fait la demande, le dossier doit lui être soumis.
 
-15)
+16)
 
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 27 janvier 2010 (FO 2010 N° 5)
 er
@@ -600,7 +609,7 @@ Art. 40 Le fonds cantonal des monuments et des sites est dissous.
 Abrogation
 
 Art. 41 Est abrogée dès l'entrée en vigueur de la présente loi, la loi sur la
-protection des monuments et des sites, du 26 octobre 196416).
+protection des monuments et des sites, du 26 octobre 196417).
 
 Promulgation
 
@@ -621,7 +630,7 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 22 mai 1995.
 L'entrée en vigueur est fixée avec effet au 1er septembre 1995.
 
-16)
+17)
 
 8
 
