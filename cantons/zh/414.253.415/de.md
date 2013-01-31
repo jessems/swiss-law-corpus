@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.415"
 title: "Studienordnung für den Masterstudiengang Angewandte Linguistik an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/132929/de"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/132931/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23684"
 format: "pdf"
 ---
@@ -26,9 +26,9 @@ A. Allgemeine Bestimmungen
 § 1. Diese Studienordnung mit Anhang regelt in Ergänzung zur Gegenstand
 Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an
 der ZHAW vom 29. Januar 2008 (RPO)2 den Masterstudiengang Angewandte Linguistik des Departements Angewandte Linguistik.
-§ 2. Einzelheiten zum Studiengang, insbesondere zu den zu ab- Anhang
-solvierenden Modulen und zur Gewichtung der Modulnoten, werden
-in einem Anhang geregelt.
+§ 2. Einzelheiten zum Studiengang, insbesondere zu den zu absol- Anhang
+vierenden Modulen und zur Gewichtung der Modulnoten, werden in
+einem Anhang geregelt.
 § 3. Der Masterstudiengang kann in den folgenden Vertiefungen Vertiefungen
 durchgeführt werden:
 a. Konferenzdolmetschen,
@@ -42,7 +42,7 @@ von Credits
 während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
 2 Die Studiengangleitung entscheidet über Ausnahmen.
 
-1. 10. 09 - 66
+1. 4. 13 - 80
 
 1
 
@@ -60,7 +60,8 @@ b. Kompetenznachweis in Grundlagen der Linguistik oder einem verwandten Gebiet i
 aus einem andern Bereich verfügen oder die Voraussetzungen gemäss
 Abs. 1 lit. b nicht erfüllen, müssen vor Studienbeginn einen Kompetenznachweis in Grundlagen der Linguistik im Umfang von insgesamt
 36 Credits erbringen.
-3 Alle Bewerberinnen und Bewerber müssen eine Eignungsprüfung für die gewählte Vertiefungsrichtung bestehen.
+3 Alle Bewerberinnen und Bewerber müssen eine Eignungsprüfung
+für die gewählte Vertiefungsrichtung bestehen.
 
 Eignungsprüfung
 
@@ -96,10 +97,8 @@ Masterstudiengang Angewandte Linguistik an der ZHAW
 
 414.253.415
 
-2 Als Expertinnen und Experten werden studiengangunabhängige
-Fachleute eingesetzt. Die Benotung erfolgt einvernehmlich mit den
-prüfenden Dozierenden. Kommt keine Einigung zustande, steht der
-Stichentscheid der oder dem prüfenden Dozierenden zu.
+2 Als Expertinnen und Experten werden Fachleute aus berufsfeldrelevanten Bereichen eingesetzt. Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande,
+steht der Stichentscheid der oder dem prüfenden Dozierenden zu.3
 
 § 11. Wer ein Modul nicht besteht, muss alle nicht bestandenen Wiederholung
 Leistungsnachweise des Moduls wiederholen.
@@ -124,11 +123,13 @@ den Fachhochschulrat am 1. August 2009 in Kraft.
 Inkrafttreten
 
 1
-2
 
 OS 64, 417. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
 LS 414.252.3.
+3 Fassung gemäss B vom 23. August 2012 (OS 67, 581; ABl 2012-10-12). In Kraft
+seit 1. Februar 2013.
+2
 
-1. 10. 09 - 66
+1. 4. 13 - 80
 
 3
