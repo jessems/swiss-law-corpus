@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Verordnung vom 25. Oktober 2006 über Massnahmen gegenüber der Demokratischen Volksrepublik Korea"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20130101-de-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20130201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Demokratischen Volksrepublik Korea
 
 946.231.127.6
 
-vom 25. Oktober 2006 (Stand am 1. Januar 2013)
+vom 25. Oktober 2006 (Stand am 1. Februar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -157,7 +157,7 @@ Ein- und Durchreiseverbot
 
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in
 
-Anhang 4 aufgeführten natürlichen Personen verboten.
+Anhang 3 aufgeführten natürlichen Personen verboten.10
 2 Das
 
 Bundesamt für Migration (BFM) kann in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates oder zur Wahrung
@@ -190,9 +190,15 @@ nach Artikel 3 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
 
+10
+
+Fassung gemäss Ziff. I 11 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der
+Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+
 3
 
 946.231.127.6
+
 Art. 8
 
 Aussenhandel
@@ -205,31 +211,51 @@ Strafbestimmungen
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3. Abschnitt: Inkrafttreten
+3. Abschnitt: Veröffentlichung und Inkrafttreten11
+Art. 8a12
+
+Veröffentlichung
+
+Der Inhalt von Anhang 3 wird in der Amtlichen Sammlung des Bundesrechts (AS)
+und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
 Art. 9
+
+Inkrafttreten13
+
 Diese Verordnung tritt am 26. Oktober 2006 in Kraft.
 
+11
+12
+13
+
 4
+
+Fassung gemäss Ziff. I 11 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der
+Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+Eingefügt durch Ziff. I 11 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der
+Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+Eingefügt durch Ziff. I 11 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der
+Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 
 Massnahmen gegenüber Korea (Nord-)
 
 946.231.127.6
-Anhang 110
+Anhang 114
 (Art. 1 Abs. 2)
 
 Güter, einschliesslich Technologien und Software, die von den
 Verboten nach Artikel 1 Absätze 2 und 3 erfasst werden
 
-10
-11
+14
+15
 
-12
-13
+16
+17
 
 1.
 
 Güter nach Anhang 2 Teil 1 der Güterkontrollverordnung vom 25. Juni
-199711 (GKV).
+199715 (GKV).
 
 2.
 
@@ -238,7 +264,7 @@ Güter nach Anhang 2 Teil 2 GKV. Ausgenommen sind die Exportkontrollnummern mit 
 3.
 
 Kernmaterialien nach dem Artikel 1 der Kernenergieverordnung vom
-10. Dezember 200412.
+10. Dezember 200416.
 
 4.
 
@@ -250,7 +276,7 @@ werden.
 
 Alle übrigen Güter, die im Zusammenhang mit Raketen- und unbemannten
 Luftfahrzeugsystemen sowie Massenvernichtungswaffenprogrammen verwendet werden können und die von Anhang 2 Teil 2 GKV, Anhang 3 GKV
-oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199813 erfasst
+oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199817 erfasst
 werden.
 
 6.
@@ -328,75 +354,23 @@ Zubehör dazu
 
 6
 
-946.231.127.6
-
 Massnahmen gegenüber Korea (Nord-)
 
-Anhang 314
+946.231.127.6
+Anhang 318
 (Art. 3 Abs. 1)
 
-Natürliche Personen, Unternehmen und Organisationen,
-gegen die sich die Massnahmen nach Artikel 3 richten
-A. Unternehmen und Organisationen
-NAME
+Natürliche Personen, gegen die sich die Finanzsanktionen und
+das Ein- und Durchreiseverbot richten, sowie
+Unternehmen und Organisationen, gegen die sich die
+Finanzsanktionen richten
 
-ALIAS
+18
 
-ADRESSE
-
-BEGRÜNDUNG
-
-AMROGGANG
-DEVELOPMENT
-BANKING
-CORPORATION
-
-AMROGGANG
-DEVELOPMENT
-BANK
-AMNOKKANG
-DEVELOPMENT
-BANK
-
-Tongan-dong,
-Pyongyang,
-DPRK
-
-Amroggang, which was
-established in 2006, is a
-Tanchon Commercial
-Bank-related company
-managed by Tanchon officials. Tanchon plays a role in
-financing KOMID’s sales of
-ballistic missiles and has also
-been involved in ballistic
-missile transactions from
-KOMID to Iran’s Shahid
-Hemmat Industrial Group
-(SHIG). Tanchon Commercial
-Bank was designated by the
-Committee in April 2009 and
-is the main DPRK financial
-entity for sales of conventional
-arms, ballistic missiles and
-goods related to the assembly
-and manufacture of such
-weapons. KOMID was
-designated by the Committee
-in April 2009 and is the
-DPRK’s primary arms dealer
-and main exporter of goods
-and equipment related to
-ballistic missiles and conventional weapons. The Security
-Council designated SHIG in
-resolution 1737 (2006) as an
-entity involved in Iran’s
-ballistic missile programme.
-
-14
-
-Fassung gemäss Ziff. I der V des WBF vom 16. Mai 2012, in Kraft seit 19. Mai 2012
-(AS 2012 2875).
+In der AS nicht veröffentlicht (siehe AS 2013 255). Der Inhalt des Anhangs kann
+beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
+www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
+werden.
 
 7
 
@@ -404,537 +378,11 @@ Fassung gemäss Ziff. I der V des WBF vom 16. Mai 2012, in Kraft seit 19. Mai 20
 
 Aussenhandel
 
-NAME
+Anhang 419
 
-ALIAS
-
-ADRESSE
-
-BEGRÜNDUNG
-
-GENERAL
-BUREAU OF
-ATOMIC
-ENERGY
-(GBAE)
-
-GENERAL
-DEPARTMENT
-OF ATOMIC
-ENERGY (GDAE)
-
-Haeudong,
-Pyongchen
-District,
-Pyongyang,
-DPRK.
-
-GREEN PINE
-ASSOCIATED
-CORPORATION
-
-CHO’NGSONG
-UNITED
-TRADING
-COMPANY
-CHONGSONG
-YONHAP
-CH’O’NGSONG
-YO’NHAP
-CHOSUN
-CHAWO’N
-KAEBAL T’UJA
-HOESA
-JINDALLAE
-KU’MHAERYON
-G COMPANY
-LTD
-NATURAL
-RESOURCES
-DEVELOPMENT
-AND
-INVESTMENT
-CORPORATION
-SAEINGP’IL
-COMPANY
-
-c/o Reconnaissance General
-Bureau Headquarters, Hyongjesan- Guyok,
-Pyongyang,
-North Korea;
-Nungrado,
-Pyongyang,
-DPRK
-
-HONG KONG
-ELECTRONICS
-
-HONG KONG
-ELECTRONICS
-KISH CO.
-
-Sanaee St., Kish
-Island, Iran.
-
-The GBAE is responsible for
-the DPRK’s nuclear program,
-which includes the Yongbyon
-Nuclear Research Centre and
-its 5 MWe (25 MWt) plutonium production research
-reactor, as well as its fuel
-fabrication and reprocessing
-facilities. The GBAE has held
-nuclear-related meetings and
-discussions with the IAEA.
-GBAE is the primary DPRK
-Government agency that
-oversees nuclear programs,
-including the operation of the
-Yongbyon Nuclear Research
-Centre.
-Green Pine Associated
-Corporation («Green Pine»)
-has taken over many of the
-activities of the Korea Mining
-Development Trading Corporation (KOMID). KOMID was
-designated by the Committee
-in April 2009 and is the
-DPRK’s primary arms dealer
-and main exporter of goods
-and equipment related to
-ballistic missiles and conventional weapons. Green Pine is
-also responsible for approximately half of the arms and
-related materiel exported by
-the DPRK. Green Pine has
-been identified for sanctions
-for exporting arms or related
-material from North Korea.
-Green Pine specializes in the
-production of maritime
-military craft and armaments,
-such as submarines, military
-boats and missile systems, and
-has exported torpedoes and
-technical assistance to Iranian
-defence-related firms.
-Owned or controlled by, or
-acts or purports to act for or on
-behalf of Tanchon Commercial Bank and KOMID. Hong
-Kong Electronics has transferred millions of dollars of
-proliferation-related funds on
-behalf of Tanchon Commercial Bank and KOMID (both
-designated by the Committee
-in April 2009) since 2007.
+19
 
 8
 
-946.231.127.6
-
-Massnahmen gegenüber Korea (Nord-)
-
-NAME
-
-ALIAS
-
-ADRESSE
-
-KOREA
-HEUNGJIN
-TRADING
-COMPANY
-
-HUNJIN
-Pyongyang,
-TRADING CO.
-DPRK
-KOREA HENJIN
-TRADING CO.
-KOREA HENGJIN
-TRADING
-COMPANY
-
-KOREA
-HYOKSIN
-TRADING
-CORPORATION
-
-KOREA
-HYOKSIN
-EXPORT AND
-IMPORT
-CORPORATION
-
-Rakwon-dong,
-Pothonggang
-District,
-Pyongyang,
-DPRK.
-
-KOREA MINING
-DEVELOPMENT
-TRADING
-CORPORATION
-
-CHANGGWANG
-SINYONG
-CORPORATION
-EXTERNAL
-TECHNOLOGY
-GENERAL
-CORPORATION
-DPRKN MINING
-DEVELOPMENT
-TRADING
-COOPERATION
-KOMID
-
-Central District,
-Pyongyang,
-DPRK.
-
-BEGRÜNDUNG
-
-Hong Kong Electronics has
-facilitated the movement of
-money from Iran to the DPRK
-on behalf of KOMID.
-The Korea Heungjin Trading
-Company is used by KOMID
-for trading purposes. We
-suspect it has been involved in
-supplying missile-related
-goods to Iran’s Shahid Hemmat Industrial Group (SHIG).
-Heungjin has been associated
-with KOMID, and, more
-specifically, KOMID’s
-procurement office. Heungjin
-has been used to procure an
-advanced digital controller
-with applications in missile
-design. KOMID was designated by the Committee in April
-2009 and is the DPRK’s
-primary arms dealer and main
-exporter of goods and equipment related to ballistic
-missiles and conventional
-weapons. The Security
-Council designated SHIG in
-resolution 1737 (2006) as an
-entity involved in Iran’s
-ballistic missile programme.
-A DPRK company based in
-Pyongyang that is subordinate
-to Korea Ryonbong General
-Corporation (designated by
-the Committee in April 2009)
-and is involved in the development of weapons of mass
-destruction.
-Primary arms dealer and main
-exporter of goods and equipment related to ballistic
-missiles and conventional
-weapons.
-
-9
-
-946.231.127.6
-
-Aussenhandel
-
-NAME
-
-ALIAS
-
-ADRESSE
-
-BEGRÜNDUNG
-
-KOREA
-RYONBONG
-GENERAL
-CORPORATION
-
-KOREA
-YONBONG
-GENERAL
-CORPORATION
-Früher bekannt als:
-LYONGAKSAN
-GENERAL
-TRADING
-CORPORATION
-
-Pot’onggang
-District,
-Pyongyang,
-DPRK;
-Rakwon-dong,
-Pothonggang
-District,
-Pyongyang,
-DPRK.
-
-Defense conglomerate specializing in acquisition for DPRK
-defense industries and support
-to that country’s military-related sales.
-
-Pyongyang,
-DPRK.
-
-Korean Tangun Trading
-Corporation is subordinate to
-DPRK’s Second Academy of
-Natural Sciences and is
-primarily responsible for the
-procurement of commodities
-and technologies to support
-DPRK’s defense research and
-development programs,
-including, but not limited to,
-weapons of mass destruction
-and delivery system programs
-and procurement, including
-materials that are controlled or
-prohibited under relevant
-multilateral control regimes.
-Namchongang is a DPRK
-trading company subordinate
-to the GBAE. Namchongang
-has been involved in the
-procurement of Japanese-origin vacuum pumps that
-were identified at a DPRK
-nuclear facility, as well as
-nuclear-related procurement
-associated with a German
-individual. It has further been
-involved in the purchase of
-aluminum tubes and other
-equipment specifically
-suitable for an uranium
-enrichment program from the
-late 1990s. Its representative is
-a former diplomat who served
-as DPRK’s representative for
-the IAEA inspection of the
-Yongbyon nuclear facilities in
-2007. Namchongang’s proliferation activities are of grave
-concern given the DPRK’s
-past proliferation activities.
-
-KOREAN
-TANGUN
-TRADING
-CORPORATION
-
-NAMCHONGANG NCG
-Pyongyang,
-TRADING
-NAMCHONGANG DPRK.
-CORPORATION
-TRADING
-NAM CHON
-GANG
-CORPORATION
-NOMCHONGANG
-TRADING CO.
-NAM CHONG
-GAN TRADING
-CORPORATION
-
-10
-
-946.231.127.6
-
-Massnahmen gegenüber Korea (Nord-)
-
-NAME
-
-ALIAS
-
-ADRESSE
-
-BEGRÜNDUNG
-
-TANCHON
-COMMERCIAL
-BANK
-
-Früher bekannt als:
-CHANGGWANG
-CREDIT BANK
-Früher bekannt als:
-KOREA
-CHANGGWANG
-CREDIT BANK
-
-Saemul 1-Dong
-Pyongchon
-District,
-Pyongyang,
-DPRK.
-
-Main DPRK financial entity
-for sales of conventional arms,
-ballistic missiles, and goods
-related to the assembly and
-manufacture of such weapons.
-
-B. Natürliche Personen
-NAME
-
-ALIAS
-
-GEBURTSDATUM
-
-Han Yu-ro
-
-Hwang Sok-hwa
-
-Ri Hong-sop
-
-1940
-
-Ri Je-son
-
-Ri Che-son
-
-1938
-
-Yun Ho-jin
-
-Yun Ho-chin
-
-13 October 1944
-
-BEGRÜNDUNG
-
-Director of Korea Ryongaksan
-General Trading Corporation;
-involved in DPRK’s ballistic
-missile program.
-Director in the GBAE; involved in
-DPRK’s nuclear program; as
-Chief of the Scientific Guidance
-Bureau in the GBAE, served on
-the Science Committee inside the
-Joint Institute for Nuclear Research.
-Former director, Yongbyon
-Nuclear Research Centre, oversaw
-three core facilities that assist in
-the production of weapons-grade
-plutonium: the Fuel Fabrication
-Facility, the Nuclear Reactor, and
-the Reprocessing Plant.
-Director of the GBAE, chief
-agency directing DPRK’s nuclear
-program; facilitates several
-nuclear endeavors including
-GBAE’s management of Yongbyon Nuclear Research Centre
-and Namchongang Trading
-Corporation.
-Director of Namchongang Trading Corporation; oversees the
-import of items needed for the
-uranium enrichment program.
-
-Abkürzungen:
-DPRK
-
-Democratic People’s Republic of Korea
-
-GBAE
-
-General Bureau of Atomic Energy
-
-IAEA
-
-International Atomic Energy Agency
-
-KOMID
-
-Korea Mining Development Trading Corporation
-
-11
-
-946.231.127.6
-
-Aussenhandel
-
-Anhang 415
-(Art. 5 Abs. 1)
-
-Natürliche Personen, gegen die sich die Massnahmen
-nach Artikel 5 richten
-NAME
-
-ALIAS
-
-GEBURTSDATUM
-
-Han Yu-ro
-
-Hwang Sok-hwa
-
-Ri Hong-sop
-
-1940
-
-Ri Je-son
-
-Ri Che-son
-
-1938
-
-Yun Ho-jin
-
-Yun Ho-chin
-
-13 October 1944
-
-BEGRÜNDUNG
-
-Director of Korea Ryongaksan
-General Trading Corporation;
-involved in DPRK’s ballistic
-missile program.
-Director in the GBAE;
-involved in DPRK’s nuclear
-program; as Chief of the
-Scientific Guidance Bureau in
-the GBAE, served on the
-Science Committee inside the
-Joint Institute for Nuclear
-Research.
-Former director, Yongbyon
-Nuclear Research Centre,
-oversaw three core facilities
-that assist in the production of
-weapons-grade plutonium: the
-Fuel Fabrication Facility, the
-Nuclear Reactor, and the
-Reprocessing Plant.
-Director of the GBAE, chief
-agency directing DPRK’s
-nuclear program; facilitates
-several nuclear endeavors
-including GBAE’s management
-of Yongbyon Nuclear Research
-Centre and Namchongang
-Trading Corporation.
-Director of Namchongang
-Trading Corporation; oversees
-the import of items needed for
-the uranium enrichment program.
-
-Abkürzungen:
-DPRK
-
-Democratic People’s Republic of Korea
-
-GBAE
-
-General Bureau of Atomic Energy
-
-15
-
-12
-
-Fassung gemäss Ziff. I der V des WBF vom 27. Juli 2009, in Kraft seit 30. Juli 2009
-(AS 2009 3857).
+Aufgehoben durch Ziff. I 11 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
+der Anhänge von Embargoverordnungen, mit Wirkung seit 1. Febr. 2013 (AS 2013 255).
