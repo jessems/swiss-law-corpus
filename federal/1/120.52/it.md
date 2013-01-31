@@ -5,484 +5,325 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/847"
 title: "Ordinanza del 4 dicembre 2009 sulle misure di polizia amministrativa dell'Ufficio federale di polizia e sul sistema d'informazione HOOGAN (OMPAH)"
 short: "OMPAH"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-847-20130101-it-pdf-a.pdf"
-format: "pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20130201/it/xml/fedlex-data-admin-ch-eli-cc-2009-847-20130201-it-xml-1.xml"
+format: "akn"
 ---
 
 120.52
-Ordinanza
-sulle misure di polizia amministrativa dell’Ufficio federale
-di polizia e sul sistema d’informazione HOOGAN
-(OMPAH)1
-del 4 dicembre 2009 (Stato 1° gennaio 2013)
+
+Ordinanza <br>sulle misure di polizia amministrativa dell’Ufficio federale di polizia e sul sistema d’informazione HOOGAN
+
+(OMPAH)**[^1]**
+
+del 4 dicembre 2009 (Stato 1° febbraio 2013) (Stato 1° febbraio 2013)
 
 Il Consiglio federale svizzero,
-visti gli articoli 5 capoverso 2, 11 capoverso 1, 15 capoversi 3 e 5, 24a capoversi 7
-e 8, 26 capoverso 3 nonché 30 della legge federale del 21 marzo 19972 sulle misure
-per la salvaguardia della sicurezza interna (LMSI),3
+
+visti gli articoli 24*a* capoversi 7 e 8 nonché 30 della legge federale del 21 marzo 1997[^2] sulle misure per la salvaguardia della sicurezza interna (LMSI),[^3]
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto
+###### Art. 1 Oggetto
 
 La presente ordinanza disciplina:
-a.
 
-l’esecuzione di misure di polizia amministrativa, sulla base della LMSI, da
-parte dell’Ufficio federale di polizia (fedpol);
+- a. l’esecuzione di misure di polizia amministrativa, sulla base della LMSI, da parte dell’Ufficio federale di polizia (fedpol);
+- b. il sistema d’informazione HOOGAN di fedpol;
+- c.[^4] ...
 
-b.
+###### Art. 2[^5]
 
-il sistema d’informazione HOOGAN di fedpol;
+# Sezione 2: Misure di polizia amministrativa contro il materiale di propaganda
 
-c.
+###### Art. 3
 
-...4
+<sup>1</sup> Fedpol decide in merito al sequestro e alla confisca di materiale di propaganda ai sensi dell’articolo 13*e* LMSI dopo aver consultato il Servizio delle attività informative della Confederazione (SIC).[^6]
 
-Art. 25
+<sup>2</sup> L’autorità che mette al sicuro il materiale di propaganda lo trasmette senza indugio al SIC e informa quest’ultimo sulle circostanze della messa al sicuro e sulle persone e le società coinvolte.
 
-RU 2009 6925
-1
-Nuovo testo giusta il n. 1 dell’appendice 2 all’O del 21 nov. 2012, in vigore dal
-1° gen. 2013 (RU 2012 6781).
-2
-RS 120
-3
-Nuovo testo giusta il n. 1 dell’appendice 2 all’O del 21 nov. 2012, in vigore dal
-1° gen. 2013 (RU 2012 6781).
-4
-Abrogata dal n. 1 dell’appendice 2 all’O del 21 nov. 2012, con effetto dal 1° gen. 2013
-(RU 2012 6781).
-5
-Abrogato dal n. 1 dell’appendice 2 all’O del 21 nov. 2012, con effetto dal 1° gen. 2013
-(RU 2012 6781).
+<sup>3</sup> Fedpol confisca il materiale se l’incitamento alla violenza è concreto e serio.
 
-1
+<sup>4</sup> Fedpol distrugge il materiale confiscato, salvo che possa essere impiegato a scopi d’istruzione.
 
-120.52
+# Sezione 3: Misure di polizia amministrativa contro la violenza in occasione di manifestazioni sportive
 
-Sicurezza della Confederazione
+###### Art. 4 Comportamento violento
 
-Sezione 2:
-Misure di polizia amministrativa contro il materiale di propaganda
-Art. 3
-1 Fedpol decide in merito al sequestro e alla confisca di materiale di propaganda ai
-sensi dell’articolo 13a LMSI dopo aver consultato il Servizio delle attività informative della Confederazione (SIC).
-2 L’autorità che mette al sicuro il materiale di propaganda lo trasmette senza indugio
-al SIC e informa quest’ultimo sulle circostanze della messa al sicuro e sulle persone
-e le società coinvolte.
-3 Fedpol confisca il materiale se l’incitamento alla violenza è concreto e serio.
-4 Fedpol distrugge il materiale confiscato, salvo che possa essere impiegato a scopi
+<sup>1</sup>
 
-d’istruzione.
+Un comportamento violento e atti violenti sono considerati tali segnatamente se una persona prima, durante o dopo una manifestazione sportiva ha commesso o incitato a commettere:[^7]
 
-Sezione 3:
-Misure di polizia amministrativa contro la violenza in occasione
-di manifestazioni sportive
-Art. 4
+- a.[^8] reati contro la vita e l’integrità della persona ai sensi degli articoli 111–113, 117, 122, 123, 125 capoverso 2, 126 capoverso 1, 129, 133 e 134 del Codice penale (CP)[^9];
+- b. danneggiamenti ai sensi dell’articolo 144 CP;
+- c. coazione ai sensi dell’articolo 181 CP;
+- d. incendio intenzionale ai sensi dell’articolo 221 CP;
+- e. esplosione ai sensi dell’articolo 223 CP;
+- f.[^10] uso delittuoso di materie esplosive o gas velenosi ai sensi dell’articolo 224 CP;
+- g.[^11] pubblica istigazione a un crimine o alla violenza ai sensi dell’articolo 259 CP;
+- h.[^12] sommossa ai sensi dell’articolo 260 CP;
+- i.[^13] violenza o minaccia contro le autorità e i funzionari ai sensi dell’articolo 285 CP;
+- j.[^14] impedimento di atti dell’autorità ai sensi dell’articolo 286 CP.
 
-Comportamento violento
+<sup>2</sup> È inoltre considerato comportamento violento minacciare la sicurezza pubblica trasportando o utilizzando armi, esplosivi, polvere da sparo o pezzi pirotecnici in impianti sportivi, in loro prossimità o nel viaggio di andata e ritorno verso e da impianti sportivi.
 
-1 Un comportamento violento è considerato tale segnatamente se una persona ha
+###### Art. 5 Prova del comportamento violento
 
-commesso o incitato a commettere:
-a.
+<sup>1</sup>
 
-reati contro la vita e l’integrità della persona ai sensi degli articoli 111–113,
-117, 122, 123, 125 capoverso 2, 129, 133 e 134 del Codice penale (CP)6;
+Sono considerate prove di un comportamento violento:
 
-b.
+- a. sentenze giudiziarie o denunce della polizia pertinenti;
+- b. dichiarazioni attendibili o registrazioni visive della polizia, dell’Amministrazione delle dogane, del personale addetto alla sicurezza o delle federazioni e delle società sportive;
+- c. divieti di accedere a stadi pronunciati dalle federazioni o dalle società sportive;
+- d. comunicazioni di un’autorità straniera competente in materia.
 
-danneggiamenti ai sensi dell’articolo 144 CP;
+<sup>2</sup> Le dichiarazioni ai sensi del capoverso 1 lettera b sono messe per scritto e firmate.
 
-c.
+###### Art. 6 Competenza e obbligo di comunicazione
 
-coazione ai sensi dell’articolo 181 CP;
+<sup>1</sup> I Cantoni nonché le autorità e gli uffici di cui all’articolo 13 LMSI sono tenuti a comunicare spontaneamente a fedpol informazioni e conoscenze relative ad atti di violenza commessi in occasione di manifestazioni sportive.
 
-d.
+<sup>2</sup>
 
-incendio intenzionale ai sensi dell’articolo 221 CP;
+Inoltre i Cantoni comunicano a fedpol:
 
-e.
+- a.
+  le decisioni, le revoche e le modifiche delle misure seguenti:
+  - 1. il divieto di accedere a stadi,
+  - 2. il divieto di accedere a un’area[^15],
+  - 3. l’obbligo di presentarsi alla polizia,
+  - 4. il fermo preventivo di polizia<sup>;</sup>
+- b. le violazioni delle misure di cui alla lettera a;
+- c. le aree da loro interdette, allegando le relative piantine.
 
-esplosione ai sensi dell’articolo 223 CP;
+<sup>3</sup> Fedpol stabilisce la scala delle piantine di cui al capoverso 2 lettera c.[^16]
 
-f.
+###### Art. 7 Divieto limitato di lasciare la Svizzera
 
-pubblica istigazione a un crimine o alla violenza ai sensi dell’articolo 259
-CP;
+<sup>1</sup> A fedpol compete la decisione di un divieto limitato di lasciare la Svizzera.
 
-g.
+<sup>2</sup> La decisione definisce esattamente la durata del divieto e i Paesi di destinazione interessati.
 
-sommossa ai sensi dell’articolo 260 CP;
+<sup>3</sup> Una manifestazione sportiva inizia con il primo e termina con l’ultimo evento ufficiale che ne fanno parte.
 
-h.
+<sup>4</sup>
 
-violenza o minaccia contro le autorità e i funzionari ai sensi dell’articolo 285
-CP.
+Si deve presumere che una persona parteciperà ad atti violenti in occasione di manifestazioni sportive in un determinato Paese, segnatamente se:
 
-2 È inoltre considerato comportamento violento minacciare la sicurezza pubblica
+- a. ha partecipato ad atti violenti in Svizzera;
+- b. è già nota in base alle informazioni fornite dai servizi di polizia stranieri sulla sua partecipazione ad atti violenti all’estero; oppure
+- c. è membro di un gruppo che ha già partecipato ad atti violenti in Svizzera o all’estero.
 
-trasportando o utilizzando armi, esplosivi, polvere da sparo o pezzi pirotecnici in
-impianti sportivi, in loro prossimità o nel viaggio di andata e ritorno verso e da
-impianti sportivi.
+<sup>5</sup> Per decidere un divieto limitato di lasciare la Svizzera devono inoltre sussistere indizi sull’intenzione della persona o del gruppo in questione di recarsi all’estero per seguire la manifestazione sportiva.
 
-6
+<sup>6</sup>
 
-2
+Elementi concreti e attuali tali da giustificare un divieto limitato di lasciare la Svizzera, non preceduto da un divieto di accedere a un’area per aver commesso atti di violenza in occasione di manifestazioni sportive, sussistono se una persona:
 
-RS 311.0
+- a. secondo le informazioni fornite da servizi di polizia stranieri ha commesso atti violenti all’estero;
+- b. è membro di un gruppo che ha già più volte partecipato ad atti violenti in Svizzera o all’estero; e
+- c. risulta certo che essa o il gruppo sono intenzionati a recarsi all’estero per seguire una determinata manifestazione sportiva.
 
-Misure di polizia amministrativa e sistemi d’informazione
-dell’Ufficio federale di polizia
+<sup>7</sup> Il divieto limitato di lasciare la Svizzera, oltre a essere registrato nel sistema di ricerca informatizzato di polizia (RIPOL), è comunicato alle autorità di confine nonché alle competenti autorità doganali e di polizia straniere.
 
-Art. 5
+###### Art. 7a[^17] Divieto di accedere agli stadi, divieto di accedere a un’area e obbligo di presentarsi alla polizia
 
-120.52
+<sup>1</sup> Fedpol può raccomandare agli organizzatori di manifestazioni sportive di pronunciare divieti di accedere agli stadi contro persone che hanno dimostrato un comportamento violento all’interno o all’esterno dello stadio in occasione di una manifestazione sportiva. Le raccomandazioni sono rilasciate indicando i dati necessari di cui all’articolo 24*a* capoverso 3 LMSI.
 
-Prova del comportamento violento
+<sup>2</sup> Può chiedere alle autorità di polizia dei Cantoni di pronunciare un divieto di accedere a un’area o obblighi di presentarsi alla polizia.
 
-1 Sono considerate prove di un comportamento violento:
+# Sezione 4: Sistema d’informazione HOOGAN
 
-a.
+###### Art. 8 Dati
 
-sentenze giudiziarie o denunce della polizia pertinenti;
+<sup>1</sup> Nel sistema d’informazione elettronico HOOGAN sono registrati i dati delle persone che hanno avuto un comportamento violento in occasione di manifestazioni sportive in Svizzera o all’estero e contro cui è stata pronunciata una misura di cui all’articolo 6 capoverso 2 lettera a oppure un divieto limitato di lasciare la Svizzera di cui all’articolo 7.[^18]
 
-b.
+<sup>2</sup> In HOOGAN sono inoltre registrate le manifestazioni sportive, come pure gli avvenimenti a esse collegati e le aree interdette dai Cantoni.
 
-dichiarazioni attendibili o registrazioni visive della polizia, dell’Amministrazione delle dogane, del personale addetto alla sicurezza o delle federazioni e
-delle società sportive;
+###### Art. 9 Diritti d’accesso
 
-c.
+<sup>1</sup>
 
-divieti di accedere a stadi pronunciati dalle federazioni o dalle società sportive;
+Le seguenti autorità possono accedere a HOOGAN esclusivamente per gli scopi seguenti:
 
-d.
+- a.
+  i servizi seguenti di fedpol:
+  - 1.[^19] la sezione Tifoseria violenta: per gestire HOOGAN, per pronunciare divieti limitati di lasciare la Svizzera, per scambiare informazioni come previsto dalla legge nonché per analizzare e valutare la situazione,
+  - 2. la Centrale operativa di fedpol: per identificare le persone in relazione alla violenza in occasione di manifestazioni sportive,
+  - 3. l’Incaricato della protezione dei dati e della protezione delle informazioni di fedpol: per trattare le richieste d’informazione e di cancellazione dei dati registrati in HOOGAN;
+- b. i collaboratori delle autorità di polizia dei Cantoni responsabili di prevenire la violenza in occasione di manifestazioni sportive: per pronunciare interdizioni di accedere a un’area, obblighi di presentarsi alla polizia e fermi preventivi di polizia, per analizzare e valutare la situazione e per trasmettere dati personali agli organizzatori di manifestazioni sportive in Svizzera;
+- c. i servizi delle autorità di polizia dei Cantoni: per identificare le persone in relazione alla violenza in occasione di manifestazioni sportive;
+- d. i servizi del Corpo delle guardie di confine (Cgcf) dell’Amministrazione federale delle dogane (AFD): per applicare i divieti limitati di lasciare la Svizzera e i divieti di entrata;
+- e. le unità del Servizio centrale svizzero in materia di tifoseria violenta (Servizio centrale): per eseguire una prima valutazione delle comunicazioni pervenute in materia di divieti di accedere a stadi e dei rapporti sulle manifestazioni sportive redatti dagli organizzatori delle medesime, nonché per richiedere di pronunciare divieti limitati di lasciare la Svizzera, interdizioni di accedere a un’area e obblighi di presentarsi alla polizia.
 
-comunicazioni di un’autorità straniera competente in materia.
+<sup>2</sup> Per accedere a HOOGAN può essere concesso un diritto d’accesso integrale o limitato. L’accesso integrale consente di leggere, inserire, modificare e cancellare i dati. L’accesso limitato consente unicamente di leggere i dati attivi al momento della consultazione concernenti un caso concreto.[^20]
 
-2 Le dichiarazioni ai sensi del capoverso 1 lettera b sono messe per scritto e firmate.
+<sup>3</sup>
 
-Art. 6
+Beneficiano dell’accesso integrale:
 
-Competenza e obbligo di comunicazione
+- a.[^21] la sezione Tifoseria violenta;
+- b. il Servizio centrale;
+- c. i collaboratori delle autorità di polizia dei Cantoni e del Cgcf responsabili di prevenire la violenza in occasione di manifestazioni sportive.
 
-1 I Cantoni nonché le autorità e gli uffici di cui all’articolo 13 LMSI sono tenuti a
+<sup>4</sup>
 
-comunicare spontaneamente a fedpol informazioni e conoscenze relative ad atti di
-violenza commessi in occasione di manifestazioni sportive.
-2 Inoltre i Cantoni comunicano a fedpol:
+Beneficiano dell’accesso limitato:
 
-a.
+- a. la Centrale operativa di fedpol;
+- b. l’Incaricato della protezione dei dati e della protezione delle informazioni di fedpol;
+- c. le autorità di polizia dei Cantoni;
+- d. il Cgcf.
 
-le decisioni, le revoche e le modifiche delle misure seguenti:
-1. il divieto di accedere a stadi,
-2. l’interdizione di accedere a un’area,
-3. l’obbligo di presentarsi alla polizia,
-4. il fermo preventivo di polizia;
+<sup>5</sup> L’accesso limitato delle autorità di polizia dei Cantoni e del Cgcf funziona per mezzo di un’interfaccia nel sistema d’informazione RIPOL.
 
-b.
+<sup>6</sup> I campi di dati e i diritti di trattamento sono elencati nell’allegato.[^22]
 
-le violazioni delle misure di cui alla lettera a;
+<sup>7</sup> Le autorità di cui al capoverso 1 garantiscono il rispetto delle disposizioni applicabili in materia di protezione dei dati e di sicurezza informatica.[^23]
 
-c.
+<sup>8</sup> Il capo della sezione Tifoseria violenta di fedpol o il suo supplente decide in merito alle richieste d’accesso individuali delle autorità di cui al capoverso 1.[^24]
 
-le aree da loro interdette, allegando le relative piantine.
+<sup>9</sup> La responsabilità per HOOGAN è assunta dalla sezione Tifoseria violenta.[^25]
 
-3 Fedpol stabilisce la scala delle piantine di cui al capoverso 1 lettera c.
+###### Art. 10 Utilizzazione e trasmissione dei dati da parte di organizzatori di manifestazioni sportive
 
-Art. 7
+<sup>1</sup> Gli organizzatori di manifestazioni sportive sono autorizzati a trasmettere i dati registrati in HOOGAN ai responsabili della sicurezza di tali manifestazioni unicamente con il consenso dell’autorità che ha fornito i dati e soltanto per eseguire misure contro la violenza in occasione di manifestazioni sportive.
 
-Divieto limitato di lasciare la Svizzera
+<sup>2</sup> I responsabili della sicurezza sono autorizzati a trattare i dati unicamente in relazione alla manifestazione sportiva designata dall’autorità. A questo scopo sono autorizzati a trattare i dati in sistemi elettronici d’identificazione delle persone.
 
-1 A fedpol compete la decisione di un divieto limitato di lasciare la Svizzera.
-2 La decisione definisce esattamente la durata del divieto e i Paesi di destinazione
+<sup>3</sup> Dopo la manifestazione sportiva i responsabili della sicurezza e, se del caso, gli organizzatori della manifestazione cancellano immediatamente i dati. L’autorità che ha fornito i dati è informata entro 24 ore della cancellazione.
 
-interessati.
-3 Una manifestazione sportiva inizia con il primo e termina con l’ultimo evento
+<sup>4</sup> Fedpol disciplina nel regolamento sul trattamento dei dati l’utilizzazione e il trattamento dei dati da parte degli organizzatori di manifestazioni sportive e dei responsabili della sicurezza.
 
-ufficiale che ne fanno parte.
-4 Si deve presumere che una persona parteciperà ad atti violenti in occasione di
+###### Art. 11 Trasmissione dei dati ad autorità straniere
 
-manifestazioni sportive in un determinato Paese, segnatamente se:
-a.
+<sup>1</sup> Fedpol è autorizzato a trasmettere dati personali alle autorità di polizia e agli organi di sicurezza stranieri responsabili della sicurezza durante manifestazioni sportive.
 
-ha partecipato ad atti violenti in Svizzera;
+<sup>2</sup> Fedpol registra la trasmissione ad autorità straniere.
 
-b.
+<sup>3</sup> Quando trasmette informazioni e dati personali fedpol informa il destinatario sull’attendibilità e l’attualità dei dati.
 
-è già nota in base alle informazioni fornite dai servizi di polizia stranieri sulla sua partecipazione ad atti violenti all’estero; oppure
+<sup>4</sup>
 
-3
+Fedpol avverte il destinatario che:
 
-120.52
-c.
+- a. le informazioni e i dati personali possono essere utilizzati soltanto per lo scopo per cui sono stati trasmessi;
+- b. si riserva il diritto di esigere informazioni sull’uso che ne è stato fatto.
 
-Sicurezza della Confederazione
+###### Art. 12 Durata di conservazione e cancellazione dei dati
 
-è membro di un gruppo che ha già partecipato ad atti violenti in Svizzera o
-all’estero.
+<sup>1</sup> I dati personali e le informazioni concernenti una singola misura sono cancellati trascorsi tre anni dalla scadenza della misura.
 
-5 Per decidere un divieto limitato di lasciare la Svizzera devono inoltre sussistere
+<sup>2</sup> Se durante questi tre anni è registrata una nuova misura contro la medesima persona, la durata di conservazione della prima registrazione è prorogata di tre anni a partire dalla data di registrazione della seconda misura.
 
-indizi sull’intenzione della persona o del gruppo in questione di recarsi all’estero per
-seguire la manifestazione sportiva.
-6 Elementi concreti e attuali tali da giustificare un divieto limitato di lasciare la
+<sup>3</sup> I dati concernenti una singola misura sono tuttavia cancellati al più tardi dopo dieci anni.
 
-Svizzera, non preceduto da un’interdizione di accedere a un’area per aver commesso
-atti di violenza in occasione di manifestazioni sportive, sussistono se una persona:
-a.
+###### Art. 13 Disposizioni organizzative
 
-secondo le informazioni fornite da servizi di polizia stranieri ha commesso
-atti violenti all’estero;
+<sup>1</sup>
 
-b.
+La sicurezza dei dati è retta:
 
-è membro di un gruppo che ha già più volte partecipato ad atti violenti in
-Svizzera o all’estero; e
+- a. dall’articolo 20 dell’ordinanza del 14 giugno 1993[^26] relativa alla legge federale sulla protezione dei dati (OLPD);
+- b. dall’ordinanza del 26 settembre 2003[^27] sull’informatica nell’Amministrazione federale (OIAF).
 
-c.
+<sup>2</sup>
 
-risulta certo che essa o il gruppo sono intenzionati a recarsi all’estero per
-seguire una determinata manifestazione sportiva.
+Fedpol disciplina in un regolamento sul trattamento dei dati:
 
-7 Il divieto limitato di lasciare la Svizzera, oltre a essere registrato nel sistema di
+- a. le misure organizzative e tecniche intese a evitare il trattamento non autorizzato dei dati;
+- b. la verbalizzazione automatica dei dati introdotti;
+- c. le esigenze tecniche che devono essere soddisfatte dai terminali degli utenti.
 
-ricerca informatizzato di polizia (RIPOL), è comunicato alle autorità di confine
-nonché alle competenti autorità doganali e di polizia straniere.
+# Sezione 5: ...
 
-Sezione 4: Sistema d’informazione HOOGAN
-Art. 8
+###### Art. 14 a28[^28]
 
-Dati
+# Sezione 6: Entrata in vigore
 
-1 Nel sistema d’informazione elettronico HOOGAN sono registrati i dati delle per-
+###### Art. 29
 
-sone che hanno avuto un comportamento violento in occasione di manifestazioni
-sportive in Svizzera e all’estero e contro cui è stata pronunciata una misura di cui
-all’articolo 6 capoverso 2 lettera a.
-2 In HOOGAN sono inoltre registrate le manifestazioni sportive, come pure gli
-
-avvenimenti a esse collegati e le aree interdette dai Cantoni.
-Art. 9
-
-Diritti d’accesso
-
-1 Le seguenti autorità possono accedere a HOOGAN esclusivamente per gli scopi
-
-seguenti:
-a.
-
-4
-
-i servizi seguenti di fedpol:
-1. il settore Tifoseria violenta: per gestire HOOGAN, per pronunciare
-divieti limitati di lasciare la Svizzera, per scambiare informazioni come
-previsto dalla legge nonché per analizzare e valutare la situazione,
-2. la Centrale operativa di fedpol: per identificare le persone in relazione
-alla violenza in occasione di manifestazioni sportive,
-3. l’Incaricato della protezione dei dati e della protezione delle informazioni di fedpol: per trattare le richieste d’informazione e di cancellazione dei dati registrati in HOOGAN;
-
-Misure di polizia amministrativa e sistemi d’informazione
-dell’Ufficio federale di polizia
-
-120.52
-
-b.
-
-i collaboratori delle autorità di polizia dei Cantoni responsabili di prevenire
-la violenza in occasione di manifestazioni sportive: per pronunciare interdizioni di accedere a un’area, obblighi di presentarsi alla polizia e fermi preventivi di polizia, per analizzare e valutare la situazione e per trasmettere
-dati personali agli organizzatori di manifestazioni sportive in Svizzera;
-
-c.
-
-i servizi delle autorità di polizia dei Cantoni: per identificare le persone in
-relazione alla violenza in occasione di manifestazioni sportive;
-
-d.
-
-i servizi del Corpo delle guardie di confine (Cgcf) dell’Amministrazione
-federale delle dogane (AFD): per applicare i divieti limitati di lasciare la
-Svizzera e i divieti di entrata;
-
-e.
-
-le unità del Servizio centrale svizzero in materia di tifoseria violenta (Servizio centrale): per eseguire una prima valutazione delle comunicazioni pervenute in materia di divieti di accedere a stadi e dei rapporti sulle manifestazioni sportive redatti dagli organizzatori delle medesime, nonché per
-richiedere di pronunciare divieti limitati di lasciare la Svizzera, interdizioni
-di accedere a un’area e obblighi di presentarsi alla polizia.
-
-2 Per accedere a HOOGAN può essere concesso un diritto d’accesso integrale o
-limitato. L’accesso integrale consente di leggere, inserire, modificare e cancellare i
-dati. L’accesso limitato consente unicamente di leggere i dati attivi al momento della
-consultazione.
-3 Beneficiano dell’accesso integrale:
-
-a.
-
-il settore Tifoseria violenta;
-
-b.
-
-il Servizio centrale;
-
-c.
-
-i collaboratori delle autorità di polizia dei Cantoni e del Cgcf responsabili di
-prevenire la violenza in occasione di manifestazioni sportive.
-
-4 Beneficiano dell’accesso limitato:
-
-a.
-
-la Centrale operativa di fedpol;
-
-b.
-
-l’Incaricato della protezione dei dati e della protezione delle informazioni di
-fedpol;
-
-c.
-
-le autorità di polizia dei Cantoni;
-
-d.
-
-il Cgcf.
-
-5 L’accesso limitato delle autorità di polizia dei Cantoni e del Cgcf funziona per
-
-mezzo di un’interfaccia nel sistema d’informazione RIPOL.
-6 Il Dipartimento federale di giustizia e polizia (DFGP) disciplina i dettagli dei diritti
-
-d’accesso e le premesse per il collegamento delle autorità a HOOGAN.
-7 Il direttore di fedpol o il suo supplente decidono in merito alle richieste d’accesso
-
-individuali.
-8 In seno a fedpol la responsabilità per HOOGAN è assunta dal settore Tifoseria
-
-violenta.
-
-5
-
-120.52
-Art. 10
-
-Sicurezza della Confederazione
-
-Utilizzazione e trasmissione dei dati da parte di organizzatori
-di manifestazioni sportive
-
-1 Gli organizzatori di manifestazioni sportive sono autorizzati a trasmettere i dati
-
-registrati in HOOGAN ai responsabili della sicurezza di tali manifestazioni unicamente con il consenso dell’autorità che ha fornito i dati e soltanto per eseguire
-misure contro la violenza in occasione di manifestazioni sportive.
-2 I responsabili della sicurezza sono autorizzati a trattare i dati unicamente in rela-
-
-zione alla manifestazione sportiva designata dall’autorità. A questo scopo sono
-autorizzati a trattare i dati in sistemi elettronici d’identificazione delle persone.
-3 Dopo la manifestazione sportiva i responsabili della sicurezza e, se del caso, gli
-
-organizzatori della manifestazione cancellano immediatamente i dati. L’autorità che
-ha fornito i dati è informata entro 24 ore della cancellazione.
-4 Fedpol disciplina nel regolamento sul trattamento dei dati l’utilizzazione e il trat-
-
-tamento dei dati da parte degli organizzatori di manifestazioni sportive e dei responsabili della sicurezza.
-Art. 11
-
-Trasmissione dei dati ad autorità straniere
-
-1 Fedpol è autorizzato a trasmettere dati personali alle autorità di polizia e agli
-
-organi di sicurezza stranieri responsabili della sicurezza durante manifestazioni
-sportive.
-2 Fedpol registra la trasmissione ad autorità straniere.
-3 Quando trasmette informazioni e dati personali fedpol informa il destinatario sul-
-
-l’attendibilità e l’attualità dei dati.
-4 Fedpol avverte il destinatario che:
-
-a.
-
-le informazioni e i dati personali possono essere utilizzati soltanto per lo
-scopo per cui sono stati trasmessi;
-
-b.
-
-si riserva il diritto di esigere informazioni sull’uso che ne è stato fatto.
-
-Art. 12
-
-Durata di conservazione e cancellazione dei dati
-
-1 I dati personali e le informazioni concernenti una singola misura sono cancellati
-
-trascorsi tre anni dalla scadenza della misura.
-2 Se durante questi tre anni è registrata una nuova misura contro la medesima per-
-
-sona, la durata di conservazione della prima registrazione è prorogata di tre anni a
-partire dalla data di registrazione della seconda misura.
-3 I dati concernenti una singola misura sono tuttavia cancellati al più tardi dopo dieci
-
-anni.
-
-6
-
-Misure di polizia amministrativa e sistemi d’informazione
-dell’Ufficio federale di polizia
-
-Art. 13
-
-120.52
-
-Disposizioni organizzative
-
-1 La sicurezza dei dati è retta:
-
-a.
-
-dall’articolo 20 dell’ordinanza del 14 giugno 19937 relativa alla legge federale sulla protezione dei dati (OLPD);
-
-b.
-
-dall’ordinanza del 26 settembre 20038 sull’informatica nell’Amministrazione federale (OIAF).
-
-2 Fedpol disciplina in un regolamento sul trattamento dei dati:
-
-a.
-
-le misure organizzative e tecniche intese a evitare il trattamento non autorizzato dei dati;
-
-b.
-
-la verbalizzazione automatica dei dati introdotti;
-
-c.
-
-le esigenze tecniche che devono essere soddisfatte dai terminali degli utenti.
-
-Sezione 5: ...
-Art. 14 a 289
-
-Sezione 6: Entrata in vigore
-Art. 29
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-7
-8
-9
+Allegato
 
-RS 235.11
-RS 172.010.58
-Abrogati dal n. 1 dell’appendice 2 all’O del 21 nov. 2012, con effetto dal 1° gen. 2013
-(RU 2012 6781).
+(art. 9 cpv. 6)
 
-7
+# Campi di dati e diritti di trattamento
 
-120.52
+L = leggere
 
-8
+A = aggiornare
 
-Sicurezza della Confederazione
+E = eliminare
+
+R-attivo = soltanto le persone e le sottocategorie di oggetti contro cui è pendente una misura al momento della consultazione
+
+STF = Sezione Tifoseria violenta
+
+CSI = Centro servizi informatici DFGP
+
+AFD = Amministrazione federale delle dogane
+
+SCTF = Servizio centrale svizzero in materia di tifoseria violenta
+
+E = Polizia municipale
+
+F = Posti di confine
+
+R = Polizia cantonale
+
+|  |  |  |  | **Accesso integrale - HOOGAN Sistema operativo** | **Accesso limitato a HOOGAN via RIPOL** |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  | **Servizio** | fedpol STF | fedpol STF | AFD, Cantoni, SCTF | fedpol STF | fedpol STF, CSI | Cantoni, SCTF | SCTF | Unità <br> organizzative<br> E, F, R |  |
+|  |  |  | **Scopo trattame****n****to** | fedpol Analisi <br> preliminare − −> | fedpol Garanzia della qualità − −> | Utente − −> | Amminis tratore − −> | Amministra tore tecnico − −> | Collaboratore<br> responsabile − −> | Collaboratore <br> responsabile <br> SCTF − −> | Utente via RIPOL | Amministratore utenti RIPOL |
+| **Settore dei dati** | **Campi****di dati** | **Diritti di trattamento** |  |  |  |  |  |  |  |  |  |  |
+| Persona | Generalità, indirizzo, misure, violazioni delle misure, evento legato alla persona, relazione | inserire provvisoriamente | LAE | - | - | - | - | LAE | LAE | - | - |  |
+|  |  | verificare | - | LA | - | - | - | - | LA | - | - |  |
+|  |  | inserire | - | LA | - | - | - | - | - | - | - |  |
+|  |  | rifiutare | - | LA | - | - | - | - | LA | - | - |  |
+|  |  | eliminare | - | LAE | - | - | - | - | - | - | - |  |
+|  |  | archiviare | - | LAE | - | LAE | - | - | - | - | - |  |
+| Manifestazioni | Evento | inserire | LAE | LAE | - | - | - | LAE | LAE | - | - |  |
+|  |  | eliminare | - | LAE | - | - | - | - | - | - | - |  |
+|  | Rapporto concernente una manifestazione sportiva | inserire provvisoriamente | - | - | - | - | - | LAE | LAE | - | - |  |
+|  |  | verificare | - | LA | - | - | - | - | LA | - | - |  |
+|  |  | inserire | - | LA | - | - | - | - | LA | - | - |  |
+|  |  | rifiutare | - | LA | - | - | - | - | LA | - | - |  |
+|  |  | eliminare | - | LAE | - | LAE | - | - | - | - | - |  |
+| Persona/Manifestazione | Tutti i campi di dati | Dati operativi | L | LA | L | L | - | L | L | R-attivo | - |  |
+|  |  | Funzione |  |  |  |  |  |  |  |  |  |  |
+|  | Gestione dei dati di base | - | - | - | LAE | LAE | - | - | - | - |  |  |
+|  | Amministrazione utenti | - | - | - | - | - | - | - | - | LAE |  |  |
+
+[^1]: Nuovo testo giusta il n. 1 dell’appendice 2 all’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^2]: RS 120
+[^3]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^4]: Abrogata dal n. 1 dell’appendice 2 all’O del 21 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6781).
+[^5]: Abrogato dal n. 1 dell’appendice 2 all’O del 21 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6781).
+[^6]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^7]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^8]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^9]: RS 311.0
+[^10]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^11]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^12]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^13]: Introdotta dal n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^14]: Introdotta dal n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^15]: Nuova espr. giusta n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1). Di detta mod. é tenuto conto in tutto il presente testo.
+[^16]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^17]: Introdotto dal n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^18]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^19]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^20]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^21]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^22]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^23]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^24]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^25]: Introdotto dal n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^26]: RS 235.11
+[^27]: RS 172.010.58
+[^28]: Abrogati dal n. 1 dell’appendice 2 all’O del 21 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6781).
