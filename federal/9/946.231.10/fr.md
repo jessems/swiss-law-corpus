@@ -4,8 +4,8 @@ sr: "946.231.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/5"
 title: "Ordonnance du 21 décembre 2005 instituant des mesures à l'encontre de certaines personnes en rapport avec l'attentat contre Rafik Hariri"
 lang: "fr"
-version: "2006-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/5/20060110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-5-20060110-fr-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/5/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-5-20130201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de certaines personnes
 en rapport avec l’attentat contre Rafik Hariri
-du 21 décembre 2005 (Etat le 10 janvier 2006)
+du 21 décembre 2005 (Etat le 1er février 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -34,7 +34,7 @@ sonnes physiques, entreprises et entités citées à l’annexe sont gelés.
 2 Il est interdit de fournir des avoirs aux personnes physiques, entreprises et entités
 
 visées par le gel des avoirs ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.
-3 Le Secrétariat d’Etat à l’économie (seco) peut, exceptionnellement, après avoir
+3 Le Secrétariat d’Etat à l’économie (SECO) peut, exceptionnellement, après avoir
 
 consulté les offices compétents du Département fédéral des affaires étrangères et du
 Département fédéral des finances, autoriser des versements prélevés sur des comptes
@@ -101,17 +101,17 @@ Art. 4
 
 Contrôle et exécution
 
-1 Le seco surveille l’exécution des mesures de coercition prévues à l’art. 1.
+1 Le SECO surveille l’exécution des mesures de coercition prévues à l’art. 1.
 2 L’ODM
 
 surveille l’exécution de l’interdiction d’entrée et de transit prévue à
 
 l’art. 3.
 3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
-4 Sur instructions du seco, les autorités compétentes prennent les mesures nécessai-
+4 Sur instructions du SECO, les autorités compétentes prennent les mesures néces-
 
-res pour le gel des ressources économiques, par exemple la mention d’un blocage du
-registre foncier ou la saisie ou la mise sous scellé des biens de luxe.
+saires pour le gel des ressources économiques, par exemple la mention d’un blocage
+du registre foncier ou la saisie ou la mise sous scellé des biens de luxe.
 Art. 5
 
 Déclaration obligatoire
@@ -119,7 +119,7 @@ Déclaration obligatoire
 1 Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont
 
 connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le
-coup du gel selon l’art. 1, al. 1, doivent le déclarer sans délai au seco.
+coup du gel selon l’art. 1, al. 1, doivent le déclarer sans délai au SECO.
 2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
@@ -141,14 +141,36 @@ LEmb.
 2 Quiconque viole les dispositions de l’art. 5 est puni conformément à l’art. 10
 
 LEmb.
-3 Le seco poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
+3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut or-
+
+donner des saisies ou des confiscations.
 
 Section 3
 
-Entrée en vigueur
+Publication et entrée en vigueur3
 
+Art. 6a4
+
+Publication
+
+Le texte de l’annexe n’est publié ni au Recueil officiel du droit fédéral (RO) ni au
+Recueil systématique du droit fédéral (RS).
 Art. 7
+
+Entrée en vigueur5
+
 La présente ordonnance entre en vigueur le 10 janvier 2006.
+
+3
+4
+5
+
+Nouvelle teneur selon le ch. I 5 de l’O du 19 déc. 2012 modifiant la publication des
+annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+Introduit par le ch. I 5 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O
+relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+Introduit par le ch. I 5 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O
+relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 
 3
 
@@ -156,13 +178,17 @@ La présente ordonnance entre en vigueur le 10 janvier 2006.
 
 Commerce extérieur
 
-Annexe
+Annexe6
 (art. 1, al. 1, et 3, al. 1)
 
-Personnes physiques, entreprises et entités soumises
-aux mesures de coercition prévues aux art. 1 et 3
-La présente annexe ne comporte encore aucune entrée étant donné que le comité de
-sanctions compétent du Conseil de sécurité des Nations Unies n’a pas encore publié
-de liste de noms.
+Personnes physiques visées par les sanctions financières et
+par l’interdiction d’entrée et de transit, et personnes morales
+visées par les sanctions financières
+
+6
 
 4
+
+Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
