@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076"
 title: "Verordnung des UVEK vom 24. November 1994 über Luftfahrzeuge besonderer Kategorien (VLK)"
 short: "VLK"
 lang: "de"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20110401-de-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20130201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ Verordnung des UVEK
 748.941
 
 (VLK)1
-vom 24. November 1994 (Stand am 1. April 2011)
+vom 24. November 1994 (Stand am 1. Februar 2013)
 
 Das Eidgenössische Departement für Umwelt, Verkehr,
-Energie und Kommunikation2,
+Energie und Kommunikation2 (UVEK),
 gestützt auf Artikel 57 Absätze 1 und 2 des Luftfahrtgesetzes vom
 21. Dezember 19483 (LFG)
 und auf die Artikel 2a Absatz 3, 21, 24 Absatz 1 und 125 Absatz 2
@@ -96,31 +96,26 @@ Mindestalter, Ausweise und Prüfungen
 1 Das Mindestalter für Ausbildungsflüge beträgt 15 Jahre; das Mindestalter zum
 
 Erwerb des amtlichen Ausweises beträgt 16 Jahre.7
-2 Hängegleiterflüge darf nur ausführen, wer den entsprechenden amtlichen Ausweis
+2 Hängegleiterflüge darf nur ausführen, wer den entsprechenden schweizerischen
 
-besitzt. Für gelegentliche Flüge von Ausländern mit Wohnsitz im Ausland genügt
-ein gleichwertiger ausländischer Ausweis.
+amtlichen Ausweis besitzt. Für gelegentliche Flüge genügt ein nach Absatz 7 als
+gleichwertig anerkannter ausländischer Ausweis.8
 3 Ausbildungsflüge dürfen nur unter der unmittelbaren Aufsicht einer Person ausge-
 
 führt werden, die den entsprechenden amtlichen Lehrausweis besitzt.
 4 Hängegleiterflüge mit einer Begleitperson darf nur ausführen, wer den entspre-
 
-chenden amtlichen Ausweis besitzt.
+chenden schweizerischen amtlichen Ausweis besitzt. Für gelegentliche nicht kommerzielle Flüge genügt ein nach Absatz 7 als gleichwertig anerkannter ausländischer
+Ausweis.9
 5 Die Ausweise müssen bei Hängegleiterflügen mitgeführt werden.
 6 Prüfungen zum Erwerb der Ausweise werden nach vom BAZL genehmigten Wei-
 
 sungen von Sachverständigen abgenommen, die vom BAZL anerkannt sind.
-7 Das BAZL veröffentlicht periodisch eine Liste der ausländischen Ausweise, die
-
-von ihm als gleichwertig anerkannt werden.
-Art. 8
-
-Verkehrs- und Betriebsregeln
-
-1 Starts und Landungen auf öffentlichen Strassen und Skipisten sind untersagt.
 
 6
 7
+8
+9
 
 2
 
@@ -128,11 +123,24 @@ Ausdruck gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez.
 (AS 2009 5399). Die Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I der V des UVEK vom 1. Mai 2001, in Kraft seit 1. Juni 2001
 (AS 2001 1392).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 313).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 313).
 
 Luftfahrzeuge besonderer Kategorien
 
 748.941
 
+7 Das BAZL bezeichnet eine Stelle, die für die Anerkennung der Gleichwertigkeit
+
+von ausländischen Ausweisen zuständig ist. Die Stelle anerkennt die ausländischen
+Ausweise nach den vom BAZL erlassenen Richtlinien.10
+Art. 8
+
+Verkehrs- und Betriebsregeln
+
+1 Starts und Landungen auf öffentlichen Strassen und Skipisten sind untersagt.
 2 Menschenansammlungen
 
 im Freien, Gebäude, öffentliche Strassen, Skipisten,
@@ -151,7 +159,7 @@ vorbehalten.
 eine Höhe von mehr als 150 m über Grund ist eine Bewilligung des BAZL erforderlich.
 6 Im übrigen sind die für Segelflugzeuge geltenden Bestimmungen der Verordnung
 
-des UVEK vom 4. Mai 19818 über die Verkehrsregeln für Luftfahrzeuge, mit Ausnahme der Vorschriften über die Mindestflughöhen, sinngemäss anwendbar.
+des UVEK vom 4. Mai 198111 über die Verkehrsregeln für Luftfahrzeuge, mit Ausnahme der Vorschriften über die Mindestflughöhen, sinngemäss anwendbar.
 Art. 9
 
 Flugbeschränkungen
@@ -182,16 +190,11 @@ Haftpflichtversicherung
 1 Die Haftpflichtansprüche von Dritten auf der Erde sind vom Halter oder von der
 
 Halterin durch eine Haftpflichtversicherung mit einer Garantiesumme von mindestens 1 Million Franken sicherzustellen.
-2 Hat der Halter oder die Halterin im Ausland Wohnsitz, so genügt für Flüge in der
+10
+11
 
-Schweiz eine im Ausland auf seinen oder ihren Namen abgeschlossene Haftpflichtversicherung mit gleicher Garantiesumme, sofern diese Versicherung auch in der
-Schweiz Ansprüche von Dritten deckt.
-3 Der Haftpflichtversicherungsnachweis ist beim Betrieb des Hängegleiters mitzu-
-
-führen.
-
-8
-
+Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 313).
 SR 748.121.11
 
 3
@@ -199,6 +202,14 @@ SR 748.121.11
 748.941
 
 Luftfahrt
+
+2 Hat der Halter oder die Halterin im Ausland Wohnsitz, so genügt für Flüge in der
+
+Schweiz eine im Ausland auf seinen oder ihren Namen abgeschlossene Haftpflichtversicherung mit gleicher Garantiesumme, sofern diese Versicherung auch in der
+Schweiz Ansprüche von Dritten deckt.
+3 Der Haftpflichtversicherungsnachweis ist beim Betrieb des Hängegleiters mitzu-
+
+führen.
 
 4. Abschnitt: Drachen, Drachenfallschirme und Fesselballone
 Art. 11
@@ -216,7 +227,7 @@ Art. 12
 Verkehrsregeln
 
 Für Fallschirmabsprünge sind die Vorschriften der Artikel 3 Absatz 2 und 12 der
-Verordnung des UVEK vom 4. Mai 19819 über die Verkehrsregeln für Luftfahrzeuge anwendbar.
+Verordnung des UVEK vom 4. Mai 198112 über die Verkehrsregeln für Luftfahrzeuge anwendbar.
 Art. 13
 
 Haftpflichtversicherung
@@ -228,6 +239,16 @@ Halterin durch eine Haftpflichtversicherung mit einer Garantiesumme von mindeste
 
 lung der Haftpflichtansprüche Dritter auf der Erde auch auf den Gebrauch des Fallschirms erstrecken.
 3 Der Haftpflichtversicherungsnachweis ist beim Absprung mitzuführen.
+
+12
+
+4
+
+SR 748.121.11
+
+Luftfahrzeuge besonderer Kategorien
+
+748.941
 
 6. Abschnitt: Unbemannte Luftfahrzeuge über 30 kg Gewicht
 Art. 14
@@ -241,16 +262,6 @@ dürfen nur mit Bewilligung des BAZL eingesetzt werden. Das BAZL legt die Zulass
 2 Die Haftpflichtansprüche von Dritten auf der Erde sind vom Halter oder von der
 
 Halterin durch eine Haftpflichtversicherung mit einer Garantiesumme von mindestens 1 Million Franken sicherzustellen.
-
-9
-
-4
-
-SR 748.121.11
-
-Luftfahrzeuge besonderer Kategorien
-
-748.941
 
 7. Abschnitt: Unbemannte Luftfahrzeuge bis 30 kg Gewicht
 Art. 15
@@ -282,7 +293,7 @@ b.
 mit mehr als 1 m3 Inhalt, in einem Abstand von weniger als 5 km von den
 Pisten eines zivilen oder militärischen Flugplatzes.
 
-Art. 1710
+Art. 1713
 
 Einschränkungen für Modelluftfahrzeuge
 
@@ -292,6 +303,9 @@ direkten Augenkontakt zum Luftfahrzeug halten.
 2 Der Betrieb von Modelluftfahrzeugen mit einem Gewicht zwischen 0,5 und 30 kg
 
 ist untersagt:
+
+13
+
 a.
 
 in einem Abstand von weniger als 5 km von den Pisten eines zivilen oder
@@ -302,7 +316,15 @@ b.
 in Kontrollzonen (CTR), sofern dabei eine Höhe von 150 m über Grund
 überstiegen wird.
 
-Art. 1811
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5399).
+
+5
+
+748.941
+Art. 1814
+
+Luftfahrt
 
 Ausnahmen von den Einschränkungen
 
@@ -323,20 +345,7 @@ und 17 Absatz 1: vom BAZL.
 und Benützer des Luftraums sowie Dritte am Boden nicht gefährdet werden.
 3 Die Bewilligung kann mit Auflagen verbunden werden.
 
-10
-11
-
-Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 2009
-(AS 2009 5399).
-Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 2009
-(AS 2009 5399).
-
-5
-
-748.941
 Art. 19
-
-Luftfahrt
 
 Kantonale Vorschriften
 
@@ -373,10 +382,24 @@ Modelluftfahrzeuge mit einem Gewicht von weniger als 0,5 kg.
 
 3 Der Haftpflichtversicherungsnachweis ist beim Betrieb mitzuführen.
 
-7a. Abschnitt:12 Strafbestimmung
+7a. Abschnitt:15 Strafbestimmung
 Art. 20a
 Wer eine Pflicht nach Artikel 10 verletzt, wird nach Artikel 91 Absatz 1 Buchstabe i
 LFG bestraft.
+
+14
+15
+
+6
+
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5399).
+Eingefügt durch Ziff. I 8 der V des UVEK vom 4. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1155).
+
+Luftfahrzeuge besonderer Kategorien
+
+748.941
 
 8. Abschnitt: Schlussbestimmungen
 Art. 21
@@ -384,36 +407,20 @@ Art. 21
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-
-12
-13
-14
-
-6
-
 a.
 
-die Hängegleiterverordnung vom 14. März 198813;
+die Hängegleiterverordnung vom 14. März 198816;
 
 b.
 
-die Verordnung vom 14. März 198814 über Einschränkungen für bestimmte
+die Verordnung vom 14. März 198817 über Einschränkungen für bestimmte
 Fluggeräte und Flugkörper.
-
-Eingefügt durch Ziff. I 8 der V des UVEK vom 4. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1155).
-[AS 1988 549]
-[AS 1988 554, 1992 548 Ziff. II 2]
-
-Luftfahrzeuge besonderer Kategorien
 
 Art. 22
 
-748.941
-
 Änderung bisherigen Rechts
 
-…15
+…18
 Art. 23
 
 Übergangsbestimmung
@@ -426,8 +433,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-15
+16
+17
+18
 
+[AS 1988 549]
+[AS 1988 554, 1992 548 Ziff. II 2]
 Die Änd. können unter AS 1994 3076 konsultiert werden.
 
 7
