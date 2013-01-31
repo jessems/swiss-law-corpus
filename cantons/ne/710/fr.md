@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "710"
 title: "Loi sur l'expropriation pour cause d'utilité publique"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/54309/fr"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/54311/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10209"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'expropriation pour cause d'utilité publique (LEXUP)
 
 Etat au
 er
-1 janvier 2011
+1 février 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 8 de la Constitution cantonale, du 21 novembre 18581);
@@ -30,9 +30,7 @@ CHAPITRE PREMIER
 Généralités
 Définitions
 
-1
-
-Article premier L'expropriation formelle est un acte administratif par lequel
+Article premier 1L'expropriation formelle est un acte administratif par lequel
 une personne est contrainte, pour cause d'utilité publique et moyennant une
 pleine indemnité, de céder, en tout ou en partie, son droit de propriété ou tout
 autre droit réel ou personnel sur un immeuble, ou de supporter une restriction
@@ -55,9 +53,7 @@ procédure cantonale, la présente loi n'est pas applicable lorsque la demande a
 Droit d'exproprier
 a) titulaire
 
-1
-
-Art. 3 Le droit d'exproprier appartient à l'Etat, sous réserve de dispositions
+Art. 3 1Le droit d'exproprier appartient à l'Etat, sous réserve de dispositions
 contraires de la législation cantonale.
 2
 
@@ -71,8 +67,8 @@ projet déclaré d'utilité publique.
 
 Sont notamment considérés comme étant d'utilité publique:
 
-a) les travaux nécessaires à la construction, à la transformation, à l'entretien
-et à l'exploitation d'ouvrages d'intérêt général ou à leur extension future;
+a) les travaux nécessaires à la construction, à la transformation, à l'entretien et
+à l'exploitation d'ouvrages d'intérêt général ou à leur extension future;
 b) le transport et le dépôt du matériel de construction nécessaire pour
 l'exécution desdits travaux;
 
@@ -129,8 +125,8 @@ de l'expropriant
 
 Art. 8 1En cas d'expropriation partielle, lorsque l'indemnité pour la
 dépréciation de la partie restante d'un immeuble ou d'un ensemble
-d'immeubles dépendant économiquement les uns des autres est supérieure
-au tiers de la valeur de cette partie, l'expropriant a le droit de requérir
+d'immeubles dépendant économiquement les uns des autres est supérieure au
+tiers de la valeur de cette partie, l'expropriant a le droit de requérir
 l'expropriation totale.
 2
 
@@ -145,11 +141,8 @@ l'indemnité à payer pour l'expropriation tant partielle que totale.
 Expropriation
 temporaire
 
-Art. 10 L'expropriation peut être prononcée à titre temporaire pour une
-durée de 5 ans au maximum.
-
-1
-
+Art. 10 1L'expropriation peut être prononcée à titre temporaire pour une durée
+de 5 ans au maximum.
 2
 
 Exceptionnellement et à défaut d'entente entre les parties, le Conseil d'Etat
@@ -170,19 +163,13 @@ demande d'extension.
 Actes
 préparatoires
 
-2)
-
-1
-
-Art. 11
-Tout propriétaire et tout titulaire d'un droit réel restreint ou d'un droit
+Art. 112) 1Tout propriétaire et tout titulaire d'un droit réel restreint ou d'un droit
 personnel sont tenus de laisser procéder aux actes préparatoires nécessaires
 à l'exécution d'un ouvrage pouvant donner lieu à une expropriation.
 2
 
 Sont considérés notamment comme des actes préparatoires les levées de
-plans, les visites des lieux, les piquetages, les mesurages et l'examen du
-sous-sol.
+plans, les visites des lieux, les piquetages, les mesurages et l'examen du soussol.
 3
 
 La personne intéressée est avisée par écrit au moins cinq jours à l'avance.
@@ -237,9 +224,7 @@ L'enquête est annoncée par deux publications dans la Feuille officielle et dan
 un journal local ou régional.
 Opposition
 
-1
-
-Art. 16 Les intéressés peuvent faire opposition à l'utilité publique jusqu'à la
+Art. 16 1Les intéressés peuvent faire opposition à l'utilité publique jusqu'à la
 clôture de l'enquête.
 2
 
@@ -285,12 +270,7 @@ l'enquête simultanément par chacune d'elles.
 Procédure
 sommaire
 
-3)
-
-1
-
-Art. 20
-Si les personnes atteintes par l'expropriation sont en nombre
+Art. 203) 1Si les personnes atteintes par l'expropriation sont en nombre
 restreint et peuvent être déterminées exactement, l'expropriant peut, sur
 autorisation du département, renoncer à la mise à l'enquête publique et la
 remplacer par des avis personnels comprenant les mentions prévues à l'article
@@ -334,10 +314,8 @@ Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
 710
 Avis personnel
 
-1
-
-Art. 23 L'expropriant avise de l'enquête les intéressés qui lui sont connus
-par le registre foncier ou de toute autre manière.
+Art. 23 1L'expropriant avise de l'enquête les intéressés qui lui sont connus par
+le registre foncier ou de toute autre manière.
 2
 
 L'avis doit être donné sous pli recommandé dix jours au moins avant
@@ -406,6 +384,10 @@ Transaction
 
 Art. 31 1Si la conciliation aboutit, elle est consignée au procès-verbal de
 séance.
+2
+
+Signé par les parties, le procès-verbal a valeur de décision.
+
 4)
 
 Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
@@ -413,10 +395,6 @@ Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
 5
 
 710
-2
-
-Signé par les parties, le procès-verbal a valeur de décision.
-
 Entente directe
 
 Art. 32 L'entente directe entre expropriant et opposant passée en la forme
@@ -425,7 +403,7 @@ Art. 32 L'entente directe entre expropriant et opposant passée en la forme
 Décision sur
 opposition
 
-Art. 33 A défaut de conciliation ou d'entente directe, le département statue
+Art. 335) A défaut de conciliation ou d'entente directe, le département statue
 sur les oppositions.
 
 Modifications des
@@ -433,15 +411,11 @@ plans
 
 Art. 34 1Si la décision sur les oppositions entraîne une modification notable
 des plans, une nouvelle mise à l'enquête a lieu.
-
-5)
-
 2
 
-S'il s'agit de modifications mineures ou qui ne touchent qu'un nombre
-restreint de propriétaires, l'expropriant leur donne connaissance des
-modifications intervenues et leur fixe un nouveau délai d'opposition de vingt
-jours.
+S'il s'agit de modifications mineures ou qui ne touchent qu'un nombre restreint
+de propriétaires, l'expropriant leur donne connaissance des modifications
+intervenues et leur fixe un nouveau délai d'opposition de vingt jours.
 Ban
 d'expropriation
 
@@ -468,9 +442,7 @@ Section 1
 Commission cantonale d'estimation
 Nomination
 
-1
-
-Art. 36 Au début de chaque période administrative, le Conseil d'Etat nomme
+Art. 36 1Au début de chaque période administrative, le Conseil d'Etat nomme
 une commission cantonale d'estimation de huit membres de divers milieux et
 régions.
 2
@@ -485,11 +457,14 @@ celle-ci.
 
 Compétence
 
-Art. 38 La commission statue sur tous les litiges ayant trait à l'indemnisation
+Art. 38 1La commission statue sur tous les litiges ayant trait à l'indemnisation
 consécutive à une expropriation formelle ou matérielle, à l'exception de ceux
+qui sont expressément dévolus à une autre instance ou qui relèvent du droit
+civil.
+2
 
-1
-
+Elle statue sur les demandes d'extension et les obligations en nature à charge
+de l'expropriant.
 5)
 
 6
@@ -497,12 +472,6 @@ consécutive à une expropriation formelle ou matérielle, à l'exception de ceu
 Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
 
 710
-qui sont expressément dévolus à une autre instance ou qui relèvent du droit
-civil.
-2
-
-Elle statue sur les demandes d'extension et les obligations en nature à charge
-de l'expropriant.
 3
 
 Elle accomplit les tâches qui lui sont dévolues par d'autres lois.
@@ -514,8 +483,8 @@ commission.
 
 Indemnité
 
-Art. 40 Les membres de la commission et le secrétaire sont indemnisés
-selon un tarif arrêté par le Conseil d'Etat.
+Art. 40 Les membres de la commission et le secrétaire sont indemnisés selon
+un tarif arrêté par le Conseil d'Etat.
 
 Frais et dépens
 
@@ -573,15 +542,16 @@ l'exproprié
 Art. 47 La commission communique sans délai la demande aux expropriés et
 les invite à indiquer et à justifier leurs prétentions dans un délai de vingt jours.
 
-7
-
-710
 Droit contesté
 
 Art. 48 1Si l'existence d'un droit faisant l'objet d'une demande d'indemnité est
 contestée, la procédure est suspendue et il est fixé à l'expropriant un délai
 pour ouvrir action devant le juge ordinaire, à défaut de quoi ce droit sera
 considéré comme existant.
+
+7
+
+710
 2
 
 Les parties peuvent toutefois, par une déclaration expresse, attribuer à la
@@ -633,10 +603,8 @@ apprécier l'affaire.
 
 Décision
 
-Art. 53 1L'instruction terminée, la commission se
+Art. 536) 1L'instruction terminée, la commission se
 délibérations ni prononcé publics, à la majorité des voix.
-
-6)
 
 prononce
 
@@ -644,8 +612,8 @@ sans
 
 2
 
-Sa décision motivée doit intervenir dans le délai de trois mois dès la clôture
-de la procédure d'instruction.
+Sa décision motivée doit intervenir dans le délai de trois mois dès la clôture de
+la procédure d'instruction.
 Notification
 
 Art. 54 La décision de la commission est notifiée aux parties.
@@ -658,8 +626,7 @@ droits d'habitation
 
 Art. 55 1Les titulaires de droits de gage, de charges foncières, d'usufruits et
 de droits d'habitation n'interviennent pas dans la procédure d'estimation et
-exercent leurs droits conformément au droit civil sur l'indemnité
-d'expropriation.
+exercent leurs droits conformément au droit civil sur l'indemnité d'expropriation.
 2
 
 Ils peuvent cependant formuler personnellement des conclusions devant la
@@ -667,8 +634,8 @@ commission s'ils risquent d'être lésés dans leurs droits.
 3
 
 Les titulaires d'un usufruit ou d'un droit d'habitation peuvent en outre
-demander la réparation du dommage résultant pour eux de l'expropriation de
-la chose soumise à usufruit.
+demander la réparation du dommage résultant pour eux de l'expropriation de la
+chose soumise à usufruit.
 
 6)
 
@@ -711,9 +678,9 @@ pour
 
 La commission communique aux intéressés le montant de son estimation.
 
-Date déterminante Art. 58
+Date déterminante
 
-Le préjudice subi par l'exproprié est estimé au jour où le ban
+Art. 58 Le préjudice subi par l'exproprié est estimé au jour où le ban
 d'expropriation est devenu exécutoire.
 
 Indemnités
@@ -742,11 +709,8 @@ est versée en espèces.
 Réparation en
 nature
 
-Art. 61 L'expropriant est tenu de remettre les lieux en l'état dans les
+Art. 61 1L'expropriant est tenu de remettre les lieux en l'état dans les
 meilleurs délais.
-
-1
-
 2
 
 Il doit remplacer les ouvrages tels que clôtures, canalisations et voies d'accès
@@ -764,10 +728,8 @@ Art. 62 L'expropriant doit en outre réparation des dommages causés à la
 propriété par les actes préparatoires ou les travaux ordonnés en cours de
 procédure.
 
-Parties intégrantes Art. 63
+Parties intégrantes Art. 63 Les parties intégrantes ou accessoires d'un immeuble susceptibles
 ou accessoires
-
-Les parties intégrantes ou accessoires d'un immeuble susceptibles
 d'en être séparées sans frais excessifs et inutiles à l'exécution du projet sont
 
 9
@@ -807,8 +769,8 @@ indiquées sur le plan déposé et le solde aussitôt après l'établissement du
 de division par le géomètre cantonal.
 3
 
-Lorsque le transfert immobilier est réalisé sur la base d'un acte authentique,
-le règlement final intervient lors de la passation de l'acte devant le notaire.
+Lorsque le transfert immobilier est réalisé sur la base d'un acte authentique, le
+règlement final intervient lors de la passation de l'acte devant le notaire.
 Intérêt
 
 Art. 66 1Au cas où l'indemnité n'est pas payée dans les délais fixés ou
@@ -829,8 +791,8 @@ a) consentement
 des intéressés
 
 Art. 67 1L'inspection cantonale ne peut procéder au paiement de l'indemnité
-qu'avec le consentement des bénéficiaires de droits réels restreints et de
-droits personnels annotés.
+qu'avec le consentement des bénéficiaires de droits réels restreints et de droits
+personnels annotés.
 2
 
 L'indemnité due pour des servitudes expropriées ne peut être payée qu'après
@@ -838,21 +800,18 @@ le consentement des titulaires de droits de gage et de charges foncières du
 fonds dominant.
 b) procédure
 
-1
-
-Art. 68 L'inspection cantonale invite les intéressés à faire connaître leurs
+Art. 68 1L'inspection cantonale invite les intéressés à faire connaître leurs
 prétentions dans un délai de trente jours à défaut de quoi il n'est tenu compte
 de leurs droits que dans la mesure où ils figurent au registre foncier.
 2
 
 Elle établit un tableau de répartition, en tenant compte des titres justifiant
 définitivement l'expropriation, des productions des intéressés et des
-
+inscriptions au registre foncier; elle applique par analogie les règles sur la
+réalisation forcée des immeubles.
 10
 
 710
-inscriptions au registre foncier; elle applique par analogie les règles sur la
-réalisation forcée des immeubles.
 3
 
 Elle communique le tableau de répartition à l'exproprié et aux autres
@@ -860,8 +819,8 @@ intéressés avec l'avis qu'il deviendra définitif s'il n'est pas attaqué dans
 délai de trente jours.
 4
 
-L'action est portée devant le juge civil du for de l'immeuble dans les formes
-de la procédure accélérée.
+L'action est portée devant le juge civil du for de l'immeuble dans les formes de
+la procédure accélérée.
 Paiement
 
 Art. 69 1L'inspection cantonale paie aux titulaires de droits de gage, de
@@ -884,8 +843,7 @@ informe l'expropriant.
 Poursuites
 
 Art. 71 Les décisions de la commission, ses procès-verbaux et les ententes
-7)
-directes valent titre exécutoire au sens de l'article 80 LP .
+directes valent titre exécutoire au sens de l'article 80 LP7).
 
 Prestations non
 pécuniaires
@@ -920,6 +878,10 @@ registre foncier
 
 Art. 74 1Dès que l'exproprié est indemnisé, l'inspection cantonale fait inscrire
 le droit de propriété de l'expropriant au registre foncier.
+2
+
+Il peut procéder de même pour l'inscription, la radiation ou la modification de
+tous autres droits immobiliers résultant de la décision d'expropriation.
 
 7)
 
@@ -928,10 +890,6 @@ RS 281.1
 11
 
 710
-2
-
-Il peut procéder de même pour l'inscription, la radiation ou la modification de
-tous autres droits immobiliers résultant de la décision d'expropriation.
 3
 
 En cas de prestations non pécuniaires, la complète indemnisation résulte
@@ -940,18 +898,13 @@ commission.
 Emoluments
 
 Art. 75 Les transferts consécutifs à une expropriation sont soumis à l'arrêté
-concernant le tarif des émoluments du registre foncier, du 15 décembre
-8)
-1980 .
+concernant le tarif des émoluments du registre foncier, du 15 décembre 19808).
 
 Inscription au
 registre foncier
 
-Art. 76 Le conservateur procède à l'inscription requise au registre foncier et
+Art. 76 1Le conservateur procède à l'inscription requise au registre foncier et
 en avise l'expropriant et l'exproprié.
-
-1
-
 2
 
 Il pourvoit en outre aux modifications, rectifications ou radiations découlant de
@@ -999,6 +952,9 @@ l'indemnisation n'aient été fournies.
 
 A la demande de l'expropriant, les sûretés peuvent être remplacées par le
 paiement d'une somme d'argent.
+3
+
+La commission fixe la nature des sûretés et le montant du paiement anticipé.
 
 8)
 
@@ -1007,10 +963,6 @@ paiement d'une somme d'argent.
 RLN VII 929; actuellement A du 21 mars 1988 (RSN 215.411.60)
 
 710
-3
-
-La commission fixe la nature des sûretés et le montant du paiement anticipé.
-
 Section 3
 Renonciation à l'expropriation
 Renonciation
@@ -1029,9 +981,7 @@ S'il y a référendum contre la décision d'un législatif, le délai est report
 jours après la votation populaire.
 Forme
 
-1
-
-Art. 83 La renonciation s'opère par une déclaration écrite adressée par
+Art. 83 1La renonciation s'opère par une déclaration écrite adressée par
 l'expropriant à l'autorité qui a statué en dernière instance ou devant laquelle la
 procédure est pendante.
 2
@@ -1073,25 +1023,20 @@ Dans ce cas, l'expropriant doit en aviser par écrit l'exproprié.
 
 Les délais commencent à courir dès la date de l'inscription au registre foncier
 du transfert de l'ensemble des immeubles touchés par les travaux.
-
-13
-
-710
 Etendue
 
-1
-
-Art. 87 Le droit de rétrocession ne peut s'exercer que pour la totalité des
+Art. 87 1Le droit de rétrocession ne peut s'exercer que pour la totalité des
 droits expropriés.
 2
 
 Ils sont restitués dans l'état où ils se trouvent au moment où la demande de
 rétrocession est formulée.
-Valeur de transfert Art. 88
+13
 
-1
+710
+Valeur de transfert
 
-La valeur des immeubles ou des autres droits rétrocédés correspond
+Art. 88 1La valeur des immeubles ou des autres droits rétrocédés correspond
 au montant de l'indemnité convenue ou fixée dans la procédure
 d'expropriation.
 2
@@ -1138,8 +1083,8 @@ de donner l'avis prévu à l'article 86, alinéa 2, le dommage qui en est résul
 pour l'ayant droit doit être réparé.
 Contestations
 
-Art. 93 Les contestations relatives au droit de rétrocession sont soumises à
-la commission d'estimation.
+Art. 93 Les contestations relatives au droit de rétrocession sont soumises à la
+commission d'estimation.
 
 CHAPITRE 7
 Expropriation matérielle
@@ -1160,19 +1105,20 @@ Prescription
 Art. 96 Le droit de demander une indemnité se prescrit par 10 ans dès le jour
 où la restriction est entrée en vigueur.
 
-14
-
-710
 Demande
 d'indemnité
 
 Art. 97 1La demande, déposée en deux exemplaires, doit être motivée et
 comporter des conclusions chiffrées.
+
+14
+
+710
 2
 
-Elle est dirigée contre l'Etat lorsque la restriction découle d'un acte législatif
-ou d'un plan cantonal et contre la commune lorsqu'elle résulte d'un règlement
-ou d'un plan communal.
+Elle est dirigée contre l'Etat lorsque la restriction découle d'un acte législatif ou
+d'un plan cantonal et contre la commune lorsqu'elle résulte d'un règlement ou
+d'un plan communal.
 Communication et
 citation en
 conciliation
@@ -1210,9 +1156,7 @@ En cas de besoin, il peut ordonner un échange ultérieur d'écritures.
 
 Instruction
 
-1
-
-Art. 101 La commission instruit la cause et, d'office ou à la demande des
+Art. 101 1La commission instruit la cause et, d'office ou à la demande des
 parties, ordonne toute opération lui paraissant nécessaire à la constatation des
 faits, telle qu'une expertise ou l'audition de témoins.
 2
@@ -1236,8 +1180,8 @@ vénale du droit immobilier, la collectivité publique peut exiger le transfert 
 droit contre paiement de cette valeur seulement.
 2
 
-Cette prétention doit être présentée dans les soixante jours à compter de
-celui où la décision est devenue définitive.
+Cette prétention doit être présentée dans les soixante jours à compter de celui
+où la décision est devenue définitive.
 3
 
 La commission est compétente pour statuer sur cette prétention.
@@ -1247,9 +1191,6 @@ Intérêt
 Art. 104 L'indemnité produit intérêt dès le jour où la prétention a été formulée
 par l'exproprié à la collectivité publique.
 
-15
-
-710
 Versement de
 l'indemnité
 
@@ -1259,6 +1200,9 @@ Art. 105
 
 L'indemnité est versée directement aux intéressés.
 
+15
+
+710
 2
 
 En cas de transfert du droit immobilier sujet à restriction, l'expropriant en
@@ -1267,8 +1211,8 @@ foncier.
 Mention au
 registre foncier
 
-Art. 106 L'indemnité versée à la suite d'une expropriation matérielle peut
-faire l'objet d'une mention au registre foncier à la requête:
+Art. 106 L'indemnité versée à la suite d'une expropriation matérielle peut faire
+l'objet d'une mention au registre foncier à la requête:
 a) du département désigné par le Conseil d'Etat et en faveur de l'Etat si la
 restriction ou la mesure est de droit cantonal;
 b) du Conseil communal en faveur de la commune si la restriction ou la
@@ -1289,7 +1233,7 @@ Pour le surplus, les articles 82 et suivants sont applicables.
 Suppression de la
 restriction légale
 
-Art. 108 1Lorsque la restriction légale ayant donné lieu à une indemnité est
+Art. 1089) 1Lorsque la restriction légale ayant donné lieu à une indemnité est
 supprimée ou atténuée dans les dix ans à compter de la date du versement de
 cette dernière, la collectivité de droit public intéressée peut en demander le
 remboursement total ou partiel au titulaire du droit immobilier.
@@ -1300,51 +1244,55 @@ réalisation des conditions prévues à l'alinéa 1.
 3
 
 L'ayant droit au remboursement peut requérir en tout temps sur l'immeuble
-concerné l'inscription d'une hypothèque légale de rang privilégié au sens de
-l'article 99 de la loi concernant l'introduction du code civil suisse, du 22 mars
-19109).
+concerné l'inscription d'une hypothèque légale de rang privilégié au sens des
+articles 836 du code civil suisse et 99 de la loi concernant l'introduction du
+code civil suisse (LI-CC), du 22 mars 191010).
 
 CHAPITRE 8
 Dispositions finales
 Procédure
 
-Art. 10910) Sous réserve de dispositions contraires, la loi sur la procédure et
-la juridiction administratives (LPJA), du 27 juin 197911), est applicable.
+Art. 10911) Sous réserve de dispositions contraires, la loi sur la procédure et
+la juridiction administratives (LPJA), du 27 juin 197912), est applicable.
 
 Recours
 
-Art. 11012) Peuvent faire l'objet d'un recours au Tribunal cantonal:
+Art. 11013) Peuvent faire l'objet d'un recours au Tribunal cantonal:
 a) les décisions du Conseil d'Etat (art. 10, al. 2, 17, al. 1);
 b) les décisions du département;
 c) toutes les décisions de la commission d'estimation ou de son président.
+Art. 111
 
 9)
 
+14)
+
+er
+
+Teneur selon L du 12 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
 RSN 211.1
+11)
 er
 Teneur selon L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1 janvier 2011
-11)
-RSN 152.130
 12)
+RSN 152.130
+13)
 Teneur selon L du 24 juin 1992 (RLN XVI 496) et L du 2 novembre 2010 (FO 2010 N° 45)
 er
 avec effet au 1 janvier 2011
+14)
+er
+Abrogé par L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1 janvier 2011
 10)
 
 16
 
 710
-Art. 111
+Art. 11215)
+Clause abrogatoire Art. 113
 
-13)
-
-Art. 11214)
-Clause
-abrogatoire
-
-Art. 113 La loi sur l'expropriation pour cause d'utilité publique, du 21 avril
-15)
-1913 , est abrogée.
+La loi sur l'expropriation pour cause d'utilité publique, du 21 avril
+191316), est abrogée.
 
 Disposition
 transitoire
@@ -1368,21 +1316,16 @@ Exécution
 Art. 117 Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
 l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.
 
-er
-
-Loi promulguée par le Conseil d'Etat le 1 avril 1987.
+Loi promulguée par le Conseil d'Etat le 1er avril 1987.
 L'entrée en vigueur est fixée avec effet au 1er avril 1987.
 
-13)
-
-er
-
-Abrogé par L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1 janvier 2011
-er
-Abrogé par L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1 janvier 2011
 15)
+16)
+
+er
+
+Abrogé par L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1 janvier 2011
 RLN I 307
-14)
 
 17
 
@@ -1394,14 +1337,14 @@ CHAPITRE PREMIER
 Généralités
 Définitions .........................................................................................
 Champ d'application ..........................................................................
-Droit d'exproprier ..............................................................................
+Droit d'exproprier ...............................................................................
 a) titulaire ..........................................................................................
 b) étendue ........................................................................................
 c) objet .............................................................................................
 d) limite .............................................................................................
 Extension ..........................................................................................
-a) à la demande de l'exproprié .........................................................
-b) à la demande de l'expropriant ......................................................
+a) à la demande de l'exproprié ..........................................................
+b) à la demande de l'expropriant .......................................................
 Estimation .........................................................................................
 Expropriation temporaire ...................................................................
 Actes préparatoires ...........................................................................
@@ -1480,6 +1423,7 @@ CHAPITRE 4
 Estimation
 Section 1
 Commission cantonale d'estimation
+
 18
 
 Article
@@ -1547,7 +1491,7 @@ Indemnités exclues ............................................................
 Mode de réparation ...........................................................................
 Réparation en nature ........................................................................
 Réparation d'autres dommages ........................................................
-Parties intégrantes ou accessoires ...................................................
+Parties intégrantes ou accessoires ....................................................
 
 56
 57
@@ -1562,7 +1506,7 @@ Section 2
 Paiement des indemnités
 Paiement par l'expropriant ................................................................
 a) lieu ...............................................................................................
-b) délai ..............................................................................................
+b) délai .............................................................................................
 Intérêt ...............................................................................................
 Répartition aux bénéficiaires .............................................................
 a) consentement des intéressés .......................................................
@@ -1570,6 +1514,7 @@ b) procédure ..................................................................
 Paiement ...........................................................................................
 Avis à l'expropriant ............................................................................
 Poursuites .........................................................................................
+Prestations non pécuniaires ..............................................................
 
 64
 64
@@ -1581,22 +1526,16 @@ Poursuites .....................................................................
 69
 70
 71
+72
 
 19
 
 710
-
-20
-
-Prestations non pécuniaires ..............................................................
-
-72
-
 CHAPITRE 6
 Mesures d'exécution et autres mesures de disposition
 Section 1
 Acquisition du droit exproprié
-Entrée en possession .......................................................................
+Entrée en possession ........................................................................
 Réquisition au registre foncier ...........................................................
 Emoluments ......................................................................................
 Inscription au registre foncier ............................................................
@@ -1654,11 +1593,11 @@ Contestations ..................................................................
 
 CHAPITRE 7
 Expropriation matérielle
-Disposition générale .........................................................................
+Disposition générale ..........................................................................
 Principe .............................................................................................
 Prescription .......................................................................................
 Demande d'indemnité .......................................................................
-Communication et citation en conciliation .........................................
+Communication et citation en conciliation ..........................................
 Conciliation .......................................................................................
 Echec de la conciliation .....................................................................
 Instruction .........................................................................................
@@ -1668,7 +1607,7 @@ Intérêt ......................................................................
 Versement de l'indemnité ..................................................................
 Mention au registre foncier ................................................................
 Renonciation .....................................................................................
-Suppression de la restriction légale ..................................................
+Suppression de la restriction légale ...................................................
 
 94
 95
@@ -1686,8 +1625,11 @@ Suppression de la restriction légale ..........................................
 107
 108
 
-710
 CHAPITRE 8
+
+20
+
+710
 Dispositions finales
 Procédure .........................................................................................
 Recours ............................................................................................
