@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "166.10"
 title: "Loi sur le notariat"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/55839/fr"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/55840/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10517"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur le notariat (LN)
 
 Etat au
 er
-1 janvier 2013
+1 février 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 52 et 55 du titre final du code civil suisse1);
@@ -892,12 +892,18 @@ délivrées. A défaut, il les requiert d'office.
 Réquisitions
 d'inscriptions
 
-Art. 55 1Le notaire requiert d'office l'inscription de ses actes au registre
+Art. 5532)
 foncier.
+
+1
+
+Le notaire requiert d'office l'inscription de ses actes au registre
+
 2
 
-Il est en outre chargé de requérir l'inscription des cédules hypothécaires et
-des lettres de rente au porteur ou créées au nom du propriétaire.
+Il est en outre chargé de requérir l'inscription des cédules hypothécaires au
+porteur ou créées au nom du propriétaire, ainsi que des cédules hypothécaires
+de registre.
 Communications
 aux services
 administratifs
@@ -966,26 +972,30 @@ signature.
 Dans l'espace
 
 Art. 61
+32)
 
 1
 
 Le notaire peut instrumenter sur l'ensemble du territoire cantonal.
+er
 
+Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
+
+11
+
+166.10
 2
 
 Il est seul compétent pour passer les actes relatifs aux droits réels sur les
 immeubles situés dans le canton, ainsi que pour requérir l'inscription de titres
 de gage immobilier au porteur ou au nom du propriétaire.
-11
-
-166.10
 3
 
 Il peut passer hors du canton les actes relatifs aux droits réels immobiliers qui
 sont de sa compétence.
 Limite d'âge
 
-Art. 6232)
+Art. 6233)
 révolus.
 
 1
@@ -1032,7 +1042,7 @@ notamment prescrire ou autoriser l'utilisation d'un papier ou de moyens
 d'écriture et de reproduction déterminés.
 Langue
 
-Art. 6533)
+Art. 6534)
 
 1
 
@@ -1068,13 +1078,9 @@ apportées au corps de l'acte.
 Les modifications faites sous une autre forme ne jouissent pas de la foi
 publique. Si elles affectent un élément essentiel de l'acte, celui-ci perd son
 caractère d'acte authentique.
-c) expéditions
 
-Art. 68 1Les modifications apportées à l'original sont introduites dans le corps
-de l'expédition, si le moyen de reproduction le permet.
-
-32)
 33)
+34)
 
 12
 
@@ -1085,6 +1091,10 @@ er
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 
 166.10
+c) expéditions
+
+Art. 68 1Les modifications apportées à l'original sont introduites dans le corps
+de l'expédition, si le moyen de reproduction le permet.
 2
 
 Les formes prescrites par le Conseil d'Etat s'appliquent aux modifications
@@ -1157,12 +1167,12 @@ Les muets et les sourds-muets qui savent écrire mentionnent de leur main,
 avant la signature, qu'ils ont lu l'acte et l'ont trouvé conforme à leur volonté.
 3
 
-Les dispositions des articles 500, 501 et 502 du code civil suisse34) sont
+Les dispositions des articles 500, 501 et 502 du code civil suisse35) sont
 réservées.
 c) traduction:
 1. par le notaire
 
-Art. 7435) 1Si une partie ou un comparant ne comprend pas la langue de
+Art. 7436) 1Si une partie ou un comparant ne comprend pas la langue de
 l'acte, celui-ci fait l'objet d'une traduction.
 2
 
@@ -1172,36 +1182,35 @@ faire lui-même la traduction orale ou écrite.
 
 La ou le notaire en fait mention dans l’acte.
 
-2. traduction écrite Art. 74a36)
+2. traduction écrite Art. 74a37)
 
 1
 
 Si l’une des parties ou l’un des comparants le demande, l’acte fait
 l’objet d’une traduction écrite dont la conformité est attestée par la traductrice
 ou le traducteur.
-2
-
-L’original de la traduction, au besoin complété par les modifications, est
-annexé à l’acte comme pièce justificative.
-
-34)
+35)
 
 RS 210
 er
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45 et FO 2011 N° 17) avec effet au 1
 janvier 2011
-36)
+37)
 er
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-35)
+36)
 
 13
 
 166.10
+2
+
+L’original de la traduction, au besoin complété par les modifications, est
+annexé à l’acte comme pièce justificative.
 3. par un
 traducteur
 
-Art. 74b37) S'il est fait appel à une traductrice ou un traducteur lors de la
+Art. 74b38) S'il est fait appel à une traductrice ou un traducteur lors de la
 stipulation de l'acte, celle-ci ou celui-ci atteste de la fidélité de sa traduction
 orale par une mention dans l'acte qu'elle ou il contresigne
 
@@ -1242,7 +1251,7 @@ qui s'y rapportent.
 
 b) exceptions
 
-Art. 7838)
+Art. 7839)
 
 1
 
@@ -1262,12 +1271,8 @@ c) testament
 
 Art. 79 1La minute du testament peut être supprimée à la demande écrite du
 testateur, conformément à l'article 510 du code civil suisse.
-2
-
-Un procès-verbal authentique remplace l'acte supprimé.
-
-37)
 38)
+39)
 
 14
 
@@ -1278,10 +1283,14 @@ er
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 
 166.10
+2
+
+Un procès-verbal authentique remplace l'acte supprimé.
+
 d) pacte
 successoral
 
-Art. 79a39) 1La minute du pacte successoral peut être supprimée à la
+Art. 79a40) 1La minute du pacte successoral peut être supprimée à la
 demande écrite et unanime de toutes les parties à l'acte, en application par
 analogie à l'article 510 CC.
 2
@@ -1314,7 +1323,7 @@ département.
 
 c) destinataires
 
-Art. 8340) 1Le notaire délivre une expédition à toutes les personnes
+Art. 8341) 1Le notaire délivre une expédition à toutes les personnes
 auxquelles l'acte confère des droits ou des obligations ou qui ont à faire la
 preuve des faits pour la constatation desquels l'acte a été dressé.
 2
@@ -1333,7 +1342,7 @@ La minute indique tous les destinataires des expéditions.
 d) nouvelle
 expédition
 
-Art. 8441) 1Si l'expédition constitue un titre de créance ou de pouvoir, une
+Art. 8442) 1Si l'expédition constitue un titre de créance ou de pouvoir, une
 nouvelle expédition ne peut être délivrée que moyennant le consentement écrit
 du débiteur ou du représenté.
 2
@@ -1346,7 +1355,7 @@ Abrogé
 
 Usage du sceau
 
-Art. 8542) 1Le sceau officiel accompagne la signature du notaire sur les actes
+Art. 8543) 1Le sceau officiel accompagne la signature du notaire sur les actes
 qu'il délivre, les relations et les réquisitions.
 2
 
@@ -1358,36 +1367,35 @@ Tout autre usage qui n'est pas prévu par la loi est interdit.
 
 Pièces
 justificatives
-
-Art. 86 1Le notaire ne peut se dessaisir d'une pièce conservée à l'appui d'un
-acte que si le département ou un jugement l'y autorise.
-2
-
-Il conserve une copie légalisée de la pièce remise.
-
-39)
+40)
 
 er
 
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 er
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-41)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 42)
 er
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-40)
+43)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+41)
 
 15
 
 166.10
+Art. 86 1Le notaire ne peut se dessaisir d'une pièce conservée à l'appui d'un
+acte que si le département ou un jugement l'y autorise.
+2
+
+Il conserve une copie légalisée de la pièce remise.
+
 CHAPITRE 5
 Archives notariales et mesures conservatoires
 Définition
 
-Art. 8743) Les minutes, les registres et les pièces justificatives conservées à
+Art. 8744) Les minutes, les registres et les pièces justificatives conservées à
 l'appui des actes constituent les archives notariales.
 2
 
@@ -1416,10 +1424,13 @@ tant qu'il exerce ses fonctions.
 
 Le notaire est toutefois autorisé à les déposer, après un délai de dix ans, au
 lieu fixé par le Conseil d'Etat.
-b) après cessation Art. 90 1Lorsqu'un notaire renonce à exercer ses fonctions, est atteint par la
+b) après cessation Art. 90
 des fonctions
-limite d'âge, décède ou si son brevet lui est retiré, ses archives notariales sont
 
+1
+
+Lorsqu'un notaire renonce à exercer ses fonctions, est atteint par la
+limite d'âge, décède ou si son brevet lui est retiré, ses archives notariales sont
 déposées et conservées au lieu fixé par le Conseil d'Etat.
 2
 
@@ -1439,36 +1450,36 @@ Art. 91 1Les archives notariales sont accessibles au public après un délai de
 
 Le délai est de 85 ans dans les domaines qui touchent à la sphère intime des
 personnes.
-Art. 9244)
+Art. 9245)
 Notaire
 commissaire
 a) nomination
 
-Art. 9345) 1Le Conseil d'Etat nomme un notaire commissaire chaque fois que
+Art. 9346) 1Le Conseil d'Etat nomme un notaire commissaire chaque fois que
 la sauvegarde des intérêts du public ou la conservation des actes l'exige, en
 particulier lorsqu'un notaire n'est plus en droit ou en mesure d'exercer ses
 fonctions.
-2
-
-Il nomme également une ou un notaire commissaire pour procéder à la
-destruction des dossiers notariaux personnels si aucune ou aucun notaire n'a
-été autorisé à conserver les archives notariales d'une ou d'un notaire ayant
-cessé définitivement son activité notariale.
-43)
+44)
 
 er
 
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 er
 Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-45)
+46)
 er
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-44)
+45)
 
 16
 
 166.10
+2
+
+Il nomme également une ou un notaire commissaire pour procéder à la
+destruction des dossiers notariaux personnels si aucune ou aucun notaire n'a
+été autorisé à conserver les archives notariales d'une ou d'un notaire ayant
+cessé définitivement son activité notariale.
 b) mission
 
 Art. 94 1Le notaire commissaire dresse l'inventaire des archives notariales et
@@ -1495,7 +1506,7 @@ département lui désigne un suppléant.
 e) destruction des
 dossiers
 
-Art. 96a46) 1Si aucune ou aucun notaire n'a été autorisé à conserver les
+Art. 96a47) 1Si aucune ou aucun notaire n'a été autorisé à conserver les
 archives notariales d'une ou d'un notaire ayant cessé définitivement son
 activité notariale, la ou le notaire-commissaire doit procéder à la destruction
 des archives personnelles de celle-ci ou celui-ci, aux frais de la ou du notaire
@@ -1513,13 +1524,13 @@ CHAPITRE 6
 Voies de droit
 Recours
 
-Art. 9747) 1Les décisions du département et de la Commission d'examen du
+Art. 9748) 1Les décisions du département et de la Commission d'examen du
 notariat ainsi que celles de la Commission de surveillance du notariat peuvent
 faire l'objet d'un recours à la Cour de droit public du Tribunal cantonal.
 2
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197948).
+administratives (LPJA), du 27 juin 197949).
 
 CHAPITRE 7
 Dispositions transitoires et finales
@@ -1529,18 +1540,12 @@ a) stage
 
 Art. 98 1Les candidats qui ont commencé valablement leur stage avant
 l'entrée en vigueur de la présente loi restent soumis aux dispositions de la loi
-sur le notariat, du 27 février 197349).
+sur le notariat, du 27 février 197350).
 2
 
 L'examen est cependant régi par la présente loi dès son entrée en vigueur.
 
-b) formation des
-stagiaires
-
-Art. 99 La formation destinée aux stagiaires sera organisée dans un délai de
-quatre ans dès l'entrée en vigueur de la présente loi.
-
-46)
+47)
 
 er
 
@@ -1548,15 +1553,21 @@ Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 Teneur selon L du 19 juin 2002 (FO 2002 N° 47) et L du 2 novembre 2010 (FO 2010 N° 45)
 er
 avec effet au 1 janvier 2011
-48)
-RSN 152.130
 49)
+RSN 152.130
+50)
 RLN V 303
-47)
+48)
 
 17
 
 166.10
+b) formation des
+stagiaires
+
+Art. 99 La formation destinée aux stagiaires sera organisée dans un délai de
+quatre ans dès l'entrée en vigueur de la présente loi.
+
 c) incompatibilités
 
 Art. 100 1Le notaire qui exerce des activités devenues incompatibles avec la
@@ -1571,12 +1582,12 @@ d) limite d'âge
 Art. 101 Ne sont pas visés par la limite d'âge prévue à l'article 62, les
 notaires qui, à l'entrée en vigueur de la présente loi, ont déjà atteint l'âge de 65
 ans.
-Art. 102 à 104 50)
+Art. 102 à 104 51)
 
 Abrogation du droit Art. 105
 antérieur
 
-La loi sur le notariat, du 27 février 197351), est abrogée.
+La loi sur le notariat, du 27 février 197352), est abrogée.
 
 Promulgation
 
@@ -1597,8 +1608,8 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 22 décembre 1997.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1998.
 
-50)
 51)
+52)
 
 18
 
