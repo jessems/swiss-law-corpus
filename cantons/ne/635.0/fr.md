@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "635.0"
 title: "Loi concernant la perception de droits de mutation sur les transferts immobiliers"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/60039/fr"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/60042/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11359"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ sur les transferts immobiliers (LDMI)1)
 
 Etat au
 er
-1 janvier 2011
+1 février 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 4 avril 1990, et d'une commission
@@ -312,19 +312,13 @@ Intérêts moratoires Art. 19
 Les lods qui ne sont pas acquittés dans le délai légal portent intérêt
 au taux fixé par le Conseil d'Etat.
 
-Hypothèque légale Art. 20
+Hypothèque légale Art. 2015)
 
-Les lods dus à l'Etat sont garantis par une hypothèque légale, valable
-sans inscription, conformément aux articles 836 du code civil suisse et 99 de
-la loi concernant l'introduction du code civil suisse, du 22 mars 191015).
+Les lods dus à l'Etat peuvent être garantis par une hypothèque
+légale inscrite au registre foncier conformément aux articles 836 du code civil
+suisse et 99 de la loi concernant l'introduction du code civil suisse (LI-CC), du
+22 mars 191016).
 
-CHAPITRE 5
-Pénalités
-Principe
-
-Art. 21 1Tout acte accompli en fraude des lods donne lieu à la perception des
-lods soustraits, ainsi qu'à une amende pouvant s'élever à cinq fois leur
-montant.
 12)
 
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
@@ -333,12 +327,22 @@ Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 14)
 RSN 152.130
 15)
+er
+Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
+16)
 RSN 211.1
 13)
 
 4
 
 635.0
+CHAPITRE 5
+Pénalités
+Principe
+
+Art. 21 1Tout acte accompli en fraude des lods donne lieu à la perception des
+lods soustraits, ainsi qu'à une amende pouvant s'élever à cinq fois leur
+montant.
 2
 
 Sont notamment considérés comme accomplis en fraude des lods:
@@ -364,7 +368,7 @@ CHAPITRE 6
 Dispositions finales
 Renvoi
 
-Art. 2416) Pour autant que la présente loi n'en dispose pas autrement, les
+Art. 2417) Pour autant que la présente loi n'en dispose pas autrement, les
 dispositions de la loi sur les contributions directes concernant la procédure de
 taxation et de perception, les infractions, la révision, la rectification d'erreur de
 calcul ou d'écriture, la réclamation et le recours sont applicables par analogie.
@@ -381,57 +385,55 @@ légales modifiées
 contributions
 directes
 
-Art. 2617)
+Art. 2618)
 
 2. Loi concernant Art. 27 1L'article 99, alinéa 1, chiffre 1, de la loi concernant l'introduction du
 l'introduction du
-code civil suisse, du 22 mars 191018), est abrogé et remplacé par la disposition
+code civil suisse, du 22 mars 191019), est abrogé et remplacé par la disposition
 code civil
 suivante:
 suisse
 
-Art. 9919)
+Art. 9920)
 2
 
 L'article 99 de la loi concernant l'introduction du code civil suisse, du 22 mars
-191020), est complété par l'alinéa suivant21).
-Abrogation du
-droit antérieur
+21)
+22)
+1910 , est complété par l'alinéa suivant .
 
-Art. 28 Sont abrogés dès l'entrée en vigueur de la présente loi:
-a) le code des lods, de 184222);
-
-16)
+17)
 
 er
 
 Teneur selon L du 21 mars 2000 (RSN 631.0), avec effet au 1 janvier 2001
 er
 Abrogé par L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 janvier 2008
-18)
-RLN I 196; actuellement L du 12 novembre 1996 (RSN 261.1)
 19)
-Texte inséré dans ladite L
+RLN I 196; actuellement L du 12 novembre 1996 (RSN 261.1)
 20)
-RSN 211.1
-21)
 Texte inséré dans ladite L
-22)
-RLN I 21
-17)
+18)
 
 5
 
 635.0
+Abrogation du
+droit antérieur
+
+Art. 28 Sont abrogés dès l'entrée en vigueur de la présente loi:
+a) le code des lods, de 184223);
 b) le décret exemptant des lods le transfert des actions de sociétés anonymes
-ayant pour objet la construction d'immeubles, du 25 novembre 185623);
+ayant pour objet la construction d'immeubles, du 25 novembre 185624);
 c) la loi exemptant du droit de mutation les échanges de terrain arrondissant la
-propriété foncière, du 14 février 188324);
+propriété foncière, du 14 février 188325);
 d) le décret portant réduction des lods en cas d'aliénation d'un immeuble
-nouvellement construit, du 15 février 196625);
-e) le décret concernant l'exonération des lods en cas de fusion d'entreprises
 26)
+nouvellement construit, du 15 février 1966 ;
+e) le décret concernant l'exonération des lods en cas de fusion d'entreprises
+27)
 ou d'une opération analogue, du 11 octobre 1978 .
+
 Référendum
 
 Art. 29 La présente loi est soumise au référendum facultatif.
@@ -444,7 +446,7 @@ l'exécution de la présente loi.
 
 Il fixe la date de son entrée en vigueur.
 
-Disposition transitoire à la modification du 27 janvier 201027)
+Disposition transitoire à la modification du 27 janvier 201028)
 Les recours pendant devant le département au moment de l'entrée en vigueur
 de la modification du 27 janvier 2010 sont transmis d'office, en l'état et sans
 délai, au Tribunal cantonal.
@@ -453,16 +455,22 @@ Loi promulguée par le Conseil d'Etat le 15 janvier 1992. L'entrée en vigueur
 er
 est fixée au 1 janvier 1992.
 
-23)
+21)
 
-RLN I 46
-RLN I 57
-25)
-RLN III 701
-26)
-RLN VII 132
-27)
-FO 2010 N° 5
+RSN 211.1
+Texte inséré dans ladite L
+23)
+RLN I 21
 24)
+RLN I 46
+25)
+RLN I 57
+26)
+RLN III 701
+27)
+RLN VII 132
+28)
+FO 2010 N° 5
+22)
 
 6
