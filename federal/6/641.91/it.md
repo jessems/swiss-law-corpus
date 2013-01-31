@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/443"
 title: "Legge federale del 17 dicembre 2004 relativa all'Accordo con la Comunità europea sulla fiscalità del risparmio (Legge sulla fiscalità del risparmio, LFR)"
 short: "LFR"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/443/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-443-20070101-it-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/443/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-443-20130201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sulla fiscalità del risparmio
 641.91
 
 (Legge sulla fiscalità del risparmio, LFR)
-del 17 dicembre 2004 (Stato 13 giugno 2006)
+del 17 dicembre 2004 (Stato 1° febbraio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 173 capoverso 2 della Costituzione federale1;
@@ -26,7 +26,7 @@ Comunità europea che stabilisce misure equivalenti a quelle definite nella dire
 2003/48/CE del Consiglio, del 3 giugno 2003, in materia di tassazione dei redditi da
 risparmio sotto forma di pagamenti di interessi (Accordo);
 visto il messaggio del Consiglio federale del 1° ottobre 20043,
-decreta: 4
+decreta:4
 
 Capitolo 1: Disposizioni generali
 Art. 1
@@ -275,9 +275,9 @@ degli atti ufficiali.
 4
 
 Nuovo testo giusta il n. 61 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Abrogati dal n. 61 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 Fiscalità del risparmio
 
@@ -424,7 +424,7 @@ secondo le disposizioni generali della procedura federale.12
 
 RS 311.0
 Nuovo testo giusta il n. 61 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 Fiscalità del risparmio
 
@@ -438,243 +438,9 @@ queste persone e condannare in loro vece al pagamento della multa l’agente pag
 Capitolo 3:
 Assistenza amministrativa in caso di frode fiscale ai sensi
 dell’articolo 10 dell’Accordo
-Art. 16
-
-Esame preliminare delle domande estere
-
-1 L’Amministrazione federale delle contribuzioni sottopone a un esame preliminare
-
-le domande di assistenza presentate dalle competenti autorità estere in virtù dell’articolo 10 dell’Accordo in caso di frode fiscale ai sensi di detto articolo.
-2 Essa informa l’autorità estera competente se dall’esame preliminare risulta che la
-
-domanda non può essere accolta dacché l’atto compiuto all’estero non costituirebbe
-una frode fiscale a sensi dell’articolo 10 paragrafo 1 dell’Accordo o costituirebbe
-una mera sottrazione di imposta ove fosse stato compiuto in Svizzera. Tale autorità
-può completare la sua domanda.
-Art. 17
-
-Ottenimento delle informazioni
-
-1 L’Amministrazione
-
-federale delle contribuzioni intraprende simultaneamente i
-seguenti passi se dall’esame preliminare risulta che le esigenze per la concessione
-dell’assistenza sono adempiute:
-a.
-
-informa la persona che dispone in Svizzera delle pertinenti informazioni
-(detentore delle informazioni) in merito alla presentazione della domanda e
-alle informazioni ivi richieste; l’ulteriore contenuto della domanda non può
-essere comunicato al detentore delle informazioni;
-
-b.
-
-invita il detentore delle informazioni a fornirle le informazioni;
-
-c.
-
-invita il detentore delle informazioni a esortare l’interessato domiciliato
-all’estero a designare in Svizzera una persona autorizzata a ricevere le notificazioni.
-
-2 Se il detentore delle informazioni trasmette le informazioni richieste all’Ammini-
-
-strazione federale delle contribuzioni, quest’ultima le esamina e prende una decisione finale.
-
-7
-
-641.91
-
-Imposte
-
-3 Se
-
-il detentore delle informazioni non acconsente a fornire le informazioni
-richieste entro il termine di 30 giorni da quando ha avuto conoscenza dei passi
-avviati dall’Amministrazione federale delle contribuzioni conformemente al capoverso 1, quest’ultima prende nei confronti del detentore delle informazioni una
-decisione con la quale esige la consegna delle informazioni indicate nella domanda
-estera.
-
-4 Sono fatti salvi i segreti professionali tutelati dall’articolo 321 CP13.
-
-Art. 18
-
-Diritti della persona interessata
-
-1 L’Amministrazione federale delle contribuzioni notifica anche alla persona inte-
-
-ressata o alla persona autorizzata a ricevere le notificazioni la decisione indirizzata
-al detentore delle informazioni, nonché una copia della domanda della competente
-autorità estera, a meno che nella domanda non venga espressamente chiesta la segretezza.
-2 Se la persona interessata non ha designato una persona autorizzata a ricevere le
-
-notificazioni, l’autorità estera competente provvede alla notificazione della decisione
-e della domanda conformemente alla legislazione dello Stato richiedente.
-3 Simultaneamente l’Amministrazione federale delle contribuzioni fissa alla persona
-
-interessata un termine per acconsentire alla trasmissione delle informazioni o per
-designare una persona autorizzata a ricevere le notificazioni.
-4 La persona interessata può partecipare alla procedura e consultare gli atti. La
-
-consultazione degli atti e la partecipazione alla procedura possono essere rifiutate
-soltanto per documenti e atti procedurali nei confronti dei quali esistono motivi di
-segretezza secondo l’articolo 80b capoverso 2 della legge federale del 20 marzo
-198114 sull’assistenza giudiziaria in materia penale.
-5 Gli oggetti, i documenti e gli atti che sono stati consegnati all’Amministrazione
-
-federale delle contribuzioni o che quest’ultima si è procurata non possono essere utilizzati ai fini dell’applicazione del diritto fiscale svizzero. È fatto salvo l’articolo 23
-capoverso 4.
-Art. 19
-
-Misure coercitive
-
-1 Se le informazioni richieste nella decisione non sono fornite all’Amministrazione
-
-federale delle contribuzioni entro il termine fissato, possono essere prese le seguenti
-misure coercitive:
-a.
-
-perquisizioni domiciliari;
-
-b.
-
-sequestro di oggetti, documenti e atti cartacei e su altri supporti di dati.
-
-2 Le misure coercitive devono essere ordinate dal direttore dell’Amministrazione
-
-federale delle contribuzioni. Vanno previamente autorizzate dal giudice competente
-a decidere sulle rogatorie estere nel Cantone in cui devono essere eseguite.
-
-13
-14
-
-8
-
-RS 311.0
-RS 351.1
-
-Fiscalità del risparmio
-
-641.91
-
-3 Le misure coercitive devono essere eseguite da persone specialmente istruite a tale
-
-scopo.
-4 In caso di pericolo nel ritardo e se una misura non può essere ordinata tempestiva-
-
-mente, la persona specialmente istruita può eseguire di sua iniziativa una misura
-coercitiva. La misura deve essere approvata a posteriori dal giudice competente ai
-sensi del capoverso 2.
-5 I corpi di polizia dei Cantoni e dei Comuni sostengono l’Amministrazione federale
-
-delle contribuzioni nell’esecuzione delle misure coercitive.
-6 Il titolare dei locali, degli oggetti, dei documenti o degli atti e il detentore delle
-
-informazioni sopportano personalmente le spese delle misure coercitive.
-Art. 20
-
-Perquisizioni domiciliari
-
-1 Si può procedere alla perquisizione di locali soltanto se è probabile che vi si
-
-trovino oggetti, documenti e atti in relazione con la domanda di assistenza amministrativa.
-2 Il titolare degli oggetti, dei documenti o degli atti e il detentore delle informazioni
-
-devono avere la possibilità di esprimersi sul contenuto della perquisizione prima
-dell’esecuzione della stessa.
-3 Il detentore delle informazioni deve collaborare alla localizzazione e all’identifica-
-
-zione degli oggetti, dei documenti e degli atti.
-4 Gli oggetti, i documenti e gli atti vanno perquisiti nel massimo rispetto della sfera
-
-privata.
-5 L’esecuzione della perquisizione è disciplinata dall’articolo 49 DPA15.
-
-Art. 21
-
-Sequestro di oggetti, documenti e atti
-
-Si possono sequestrare unicamente oggetti, documenti e atti che potrebbero essere
-significativi in relazione con la domanda di assistenza amministrativa.
-Art. 22
-
-Procedura semplificata
-
-1 Se acconsente a fornire le informazioni alla competente autorità estera, la persona
-
-interessata ne informa per scritto l’Amministrazione federale delle contribuzioni.
-Tale consenso è irrevocabile.
-2 L’Amministrazione federale delle contribuzioni constata per scritto il consenso e
-
-chiude la procedura mediante trasmissione delle informazioni alla competente autorità estera.
-3 Se il consenso riguarda solo una parte delle informazioni, i rimanenti oggetti,
-
-documenti e atti vengono raccolti e trasmessi con decisione finale conformemente
-agli articoli 17–21.
-
-15
-
-RS 313.0
-
-9
-
-641.91
-Art. 23
-
-Imposte
-
-Chiusura della procedura
-
-1 Dopo aver offerto alla persona interessata o alla persona autorizzata a ricevere le
-
-notificazioni la possibilità di consultare l’incartamento, l’Amministrazione federale
-delle contribuzioni emette una decisione finale motivata; in tale decisione si pronuncia sull’adempimento delle esigenze in materia di assistenza amministrativa e
-decide in merito alla trasmissione di oggetti, documenti e atti alla competente autorità estera.
-2 La decisione è notificata alla persona interessata o alla persona autorizzata a rice-
-
-vere le notificazioni. La decisione è notificata anche al detentore delle informazioni
-se questi rende verosimile che la domanda di assistenza tocca suoi propri interessi.
-3 Se la persona interessata non ha designato alcuna persona autorizzata a ricevere le
-
-notificazioni, la notificazione della decisione finale è effettuata conformemente
-all’articolo 36b della legge federale del 20 dicembre 196816 sulla procedura amministrativa.
-4 Dopo il passaggio in giudicato della decisione finale nonché alla conclusione della
-procedura semplificata di cui all’articolo 22, le informazioni contenute nella domanda estera di assistenza amministrativa e le informazioni ottenute conformemente agli
-articoli 17–21 possono essere utilizzate in Svizzera soltanto dalle autorità fiscali e
-giudiziarie.
-
-Art. 24
-
-Rimedi giuridici
-
-1 La decisione finale dell’Amministrazione federale delle contribuzioni relativa alla
-
-trasmissione delle informazioni può essere impugnata con ricorso secondo le disposizioni della procedura federale.17
-2 Anche il detentore delle informazioni è legittimato al ricorso, per quanto faccia
-
-valere suoi propri interessi.
-3 Ogni decisione anteriore alla decisione finale, compresa quella relativa a provve-
-
-dimenti coattivi, è immediatamente esecutiva e può essere impugnata soltanto congiuntamente alla decisione finale.18
-4 ...19
-
-16
-17
-18
-19
-
-10
-
-RS 172.021
-Nuovo testo giusta il n. 61 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. 61 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Abrogato dal n. 61 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-
-Fiscalità del risparmio
-
-641.91
+Art. 1613
+L’assistenza amministrativa ai sensi dell’Accordo è retta dalla legge del 28 settembre 201214 sull’assistenza amministrativa fiscale.
+Art. 17 a 2415
 
 Capitolo 4: Disposizioni finali
 Art. 25
@@ -694,16 +460,24 @@ presente legge.
 2 Se l’Accordo cessa di essere in vigore conformemente al suo articolo 17 para-
 
 grafo 4, il Consiglio federale abroga simultaneamente la presente legge.
-Data dell’entrata in vigore: 1° luglio 200520
+Data dell’entrata in vigore: 1° luglio 200516
 
-20
+13
+14
+15
+16
 
-DCF dell’11 mag. 2005 (RU 2005 2569)
+Nuovo testo giusta il n. 4 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa
+fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+RS 672.5
+Abrogati dal n. 4 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale,
+con effetto dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+DCF dell’11 mag. 2005.
 
-11
+7
 
 641.91
 
-12
+8
 
 Imposte

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/443"
 title: "Bundesgesetz vom 17. Dezember 2004 zum Zinsbesteuerungsabkommen mit der Europäischen Gemeinschaft (Zinsbesteuerungsgesetz, ZBstG)"
 short: "ZBstG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/443/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-443-20070101-de-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/443/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-443-20130201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit der Europäischen Gemeinschaft
 641.91
 
 (Zinsbesteuerungsgesetz, ZBstG)
-vom 17. Dezember 2004 (Stand am 13. Juni 2006)
+vom 17. Dezember 2004 (Stand am 1. Februar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,
@@ -43,8 +43,7 @@ Zinszahlungen und die Strafen für Widerhandlungen gegen diese Bestimmungen;
 
 b.
 
-die Amtshilfe zwischen der Schweiz und den Mitgliedstaaten der Europäischen Union bei Steuerbetrug im Sinne von Artikel 10 Absatz 1 des
-Abkommens.
+die Amtshilfe zwischen der Schweiz und den Mitgliedstaaten der Europäischen Union bei Steuerbetrug im Sinne von Artikel 10 Absatz 1 des Abkommens.
 
 2 Die
 
@@ -75,7 +74,7 @@ SR 0.641.926.81
 3
 BBl 2004 5965
 4
-Art. 2 des BB vom 17. Dez. 2004 (AS 2005 2557).
+Art. 2 des BB vom 17. Dez. 2004 (AS 2005 2557)
 
 1
 
@@ -262,7 +261,7 @@ an.
 Einspracheentscheid der Eidgenössischen Steuerverwaltung unterliegt der
 Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.7
 
-6 und 7 ...8
+6 und 7 …8
 
 Art. 10
 
@@ -279,9 +278,9 @@ in Ausübung dieser Tätigkeit gemachten Wahrnehmungen Stillschweigen zu bewahre
 4
 
 Fassung gemäss Anhang Ziff. 61 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Aufgehoben durch Anhang Ziff. 61 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Zinsbesteuerungsgesetz
 
@@ -295,14 +294,12 @@ für die Eidgenössische Steuerverwaltung bei Zinsmeldungen an Mitgliedstaaten d
 
 b.
 
-gegenüber Organen der Rechtspflege und der Verwaltung im Verfahren
-gemäss den Artikeln 8 und 9 dieses Gesetzes;
+gegenüber Organen der Rechtspflege und der Verwaltung im Verfahren gemäss den Artikeln 8 und 9 dieses Gesetzes;
 
 c.
 
 bei Feststellungen über Widerhandlungen gegen eidgenössische oder kantonale Verwaltungsgesetze oder gegen das Strafgesetzbuch (StGB)9, wenn
-das Eidgenössische Finanzdepartement die Ermächtigung zur Anzeige
-erteilt.
+das Eidgenössische Finanzdepartement die Ermächtigung zur Anzeige erteilt.
 
 3 Feststellungen über Dritte, die anlässlich einer Prüfung nach Artikel 8 Absatz 4 bei
 
@@ -371,14 +368,11 @@ nachkommt;
 b.
 
 als zum Steuerrückbehalt oder zur Abgabe von Zinsmeldungen verpflichtete
-Person eine unrichtige Abrechnung aufstellt oder unrichtige Auskünfte
-erteilt;
+Person eine unrichtige Abrechnung aufstellt oder unrichtige Auskünfte erteilt;
 
 c.
 
-der Pflicht zur ordnungsgemässen Führung und Aufbewahrung der
-Geschäftsbücher und Belege nicht nachkommt; eine Strafverfolgung nach
-Artikel 166 StGB11 bleibt vorbehalten;
+der Pflicht zur ordnungsgemässen Führung und Aufbewahrung der Geschäftsbücher und Belege nicht nachkommt; eine Strafverfolgung nach Artikel 166 StGB11 bleibt vorbehalten;
 
 d.
 
@@ -427,7 +421,7 @@ meinen Bestimmungen über die Bundesrechtspflege.12
 
 SR 311.0
 Fassung gemäss Anhang Ziff. 61 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Zinsbesteuerungsgesetz
 
@@ -441,217 +435,10 @@ die Zahlstelle zur Bezahlung der Busse verurteilt werden.
 
 3. Kapitel:
 Amtshilfe bei Steuerbetrug gemäss Artikel 10 des Abkommens
-Art. 16
-
-Vorprüfung ausländischer Ersuchen
-
-1 Stellt eine zuständige ausländische Behörde ein Amtshilfeersuchen auf der Grund-
-
-lage von Artikel 10 des Abkommens in einem Fall von Steuerbetrug im Sinne jenes
-Artikels, so unterzieht die Eidgenössische Steuerverwaltung das Ersuchen einer
-Vorprüfung.
-2 Ergibt die Vorprüfung, dass dem Ersuchen nicht entsprochen werden kann, weil
-
-die im Ausland begangene Tat, wäre sie in der Schweiz begangen worden, keinen
-Steuerbetrug im Sinne von Artikel 10 Absatz 1 des Abkommens oder lediglich eine
-Steuerhinterziehung darstellen würde, so teilt die Eidgenössische Steuerverwaltung
-dies der zuständigen ausländischen Behörde mit. Diese kann ihr Ersuchen ergänzen.
-Art. 17
-
-Beschaffung der Informationen
-
-1 Ergibt die Vorprüfung, dass die Voraussetzungen zur Gewährung von Amtshilfe
-
-erfüllt sind, so unternimmt die Eidgenössische Steuerverwaltung gleichzeitig folgende Schritte:
-a.
-
-Sie benachrichtigt diejenige Person, die in der Schweiz über die einschlägigen Informationen verfügt (Informationsinhaberin), über den Eingang des
-Ersuchens und über die darin verlangten Informationen; der übrige Inhalt
-des Ersuchens darf der Informationsinhaberin nicht mitgeteilt werden.
-
-b.
-
-Sie ersucht die Informationsinhaberin, ihr die Informationen zuzustellen.
-
-c.
-
-Sie ersucht die Informationsinhaberin, die betroffene Person mit ausländischem Wohnsitz aufzufordern, in der Schweiz eine zustellungsbevollmächtigte Person zu bezeichnen.
-
-2 Übergibt die Informationsinhaberin die verlangten Informationen der Eidgenössi-
-
-schen Steuerverwaltung, so prüft diese die Informationen und erlässt eine Schlussverfügung.
-
-7
-
-641.91
-
-Steuern
-
-3 Stimmt die Informationsinhaberin der Übermittlung der verlangten Informationen
-
-innerhalb von 30 Tagen nach Kenntnisnahme der von der Eidgenössischen Steuerverwaltung gemäss Absatz 1 unternommenen Schritte nicht zu, so erlässt die Eidgenössische Steuerverwaltung gegenüber der Informationsinhaberin eine Verfügung,
-mit der sie die Herausgabe der im ausländischen Ersuchen bezeichneten Informationen verlangt.
-4 Die nach Artikel 321 StGB13 geschützten Berufsgeheimnisse bleiben vorbehalten.
-
-Art. 18
-
-Rechte der betroffenen Person
-
-1 Die Eidgenössische Steuerverwaltung eröffnet die an die Informationsinhaberin
-
-gerichtete Verfügung sowie eine Kopie des Ersuchens der zuständigen ausländischen Behörde auch der betroffenen Person oder der zustellungsbevollmächtigten
-Person, sofern im Ersuchen nicht ausdrücklich die Geheimhaltung verlangt wird.
-2 Hat die betroffene Person keine zustellungsbevollmächtigte Person bezeichnet, so
-
-nimmt die zuständige ausländische Behörde nach dem Recht des ersuchenden Staates die Eröffnung der Verfügung und des Ersuchens vor.
-3 Gleichzeitig
-
-setzt die Eidgenössische Steuerverwaltung der betroffenen Person
-eine Frist zur Zustimmung zur Informationsübergabe oder zur Bezeichnung einer
-zustellungsbevollmächtigten Person.
-
-4 Die betroffene Person kann sich am Verfahren beteiligen und Einsicht in die Akten
-
-nehmen. Die Akteneinsicht und die Teilnahme am Verfahren dürfen nur verweigert
-werden für Aktenstücke und Verfahrenshandlungen, für die Geheimhaltungsgründe
-nach Artikel 80b Absatz 2 des Rechtshilfegesetzes vom 20. März 198114 bestehen.
-5 Gegenstände, Dokumente und Unterlagen, die der Eidgenössischen Steuerverwal-
-
-tung ausgehändigt oder von ihr beschafft wurden, dürfen nicht zur Durchsetzung des
-schweizerischen Steuerrechts verwendet werden. Artikel 23 Absatz 4 bleibt vorbehalten.
-Art. 19
-
-Zwangsmassnahmen
-
-1 Werden die in der Verfügung verlangten Informationen nicht innerhalb der verfüg-
-
-ten Frist der Eidgenössischen Steuerverwaltung übergeben, so können folgende
-Zwangsmassnahmen durchgeführt werden:
-a.
-
-Hausdurchsuchungen;
-
-b.
-
-Beschlagnahme von Gegenständen, Dokumenten und Unterlagen auf Papier
-oder auf andern Datenträgern.
-
-2 Zwangsmassnahmen sind vom Direktor oder der Direktorin der Eidgenössischen
-
-Steuerverwaltung anzuordnen. Sie bedürfen der vorgängigen Bewilligung der Richterin oder des Richters, die oder der für Entscheide über ausländische Rechtshilfeersuchen in dem Kanton zuständig ist, in dem die Zwangsmassnahmen durchgeführt
-werden sollen.
-13
-14
-
-8
-
-SR 311.0
-SR 351.1
-
-Zinsbesteuerungsgesetz
-
-641.91
-
-3 Sie sind von besonders ausgebildeten Personen durchzuführen.
-4 Ist Gefahr im Verzug und kann eine Massnahme nicht rechtzeitig angeordnet wer-
-
-den, so darf die besonders ausgebildete Person von sich aus eine Zwangsmassnahme
-durchführen. Die Massnahme bedarf der nachträglichen Genehmigung der Richterin
-oder des Richters nach Absatz 2.
-5 Die Polizeikorps der Kantone und der Gemeinden unterstützen die Eidgenössische
-
-Steuerverwaltung bei der Durchführung der Zwangsmassnahmen.
-6 Kosten, die dem Inhaber oder der Inhaberin der Räumlichkeiten, Gegenstände,
-
-Dokumente oder Unterlagen oder der Informationsinhaberin aus den Zwangsmassnahmen entstehen, sind von diesem oder dieser selber zu tragen.
-Art. 20
-
-Hausdurchsuchungen
-
-1 Räume dürfen nur durchsucht werden, wenn es wahrscheinlich ist, dass sich darin
-
-die im Zusammenhang mit dem Amtshilfeersuchen stehenden Gegenstände, Dokumente oder Unterlagen befinden.
-2 Dem Inhaber oder der Inhaberin der Gegenstände, Dokumente oder Unterlagen
-
-oder der Informationsinhaberin ist Gelegenheit zu geben, sich vor der Durchsuchung
-über ihren Inhalt auszusprechen.
-3 Die
-
-Informationsinhaberin muss bei der Lokalisierung und Identifizierung der
-Gegenstände, Dokumente und Unterlagen mitwirken.
-
-4 Gegenstände, Dokumente oder Unterlagen sind mit grösster Schonung der Privat-
-
-sphäre zu durchsuchen.
-5 Die Durchführung richtet sich nach Artikel 49 VStrR15.
-
-Art. 21
-
-Beschlagnahme von Gegenständen, Dokumenten und Unterlagen
-
-Es dürfen nur Gegenstände, Dokumente oder Unterlagen beschlagnahmt werden, die
-im Zusammenhang mit dem Amtshilfeersuchen von Bedeutung sein könnten.
-Art. 22
-
-Vereinfachtes Verfahren
-
-1 Stimmt die betroffene Person der Aushändigung der Informationen an die zustän-
-
-dige ausländische Behörde zu, so informiert sie die Eidgenössische Steuerverwaltung darüber schriftlich. Die Zustimmung ist unwiderruflich.
-2 Die Eidgenössische Steuerverwaltung hält die Zustimmung schriftlich fest und
-
-schliesst das Verfahren durch Übermittlung der Informationen an die zuständige
-ausländische Behörde ab.
-3 Betrifft die Zustimmung nur einen Teil der Informationen, so werden die restlichen
-Gegenstände, Dokumente oder Unterlagen nach den Artikeln 17–21 beschafft und
-mittels Schlussverfügung übermittelt.
-
-15
-
-SR 313.0
-
-9
-
-641.91
-Art. 23
-
-Steuern
-
-Abschluss des Verfahrens
-
-1 Nachdem der betroffenen oder der zustellungsbevollmächtigten Person die Akten-
-
-einsicht ermöglicht worden ist, erlässt die Eidgenössische Steuerverwaltung eine
-begründete Schlussverfügung; darin äussert sie sich zur Frage, ob die Voraussetzungen für die Leistung von Amtshilfe erfüllt sind, und entscheidet über die Übermittlung von Gegenständen, Dokumenten oder Unterlagen an die zuständige ausländische Behörde.
-2 Die Verfügung wird der betroffenen oder der zustellungsbevollmächtigten Person
-
-eröffnet. Macht die Informationsinhaberin glaubhaft, dass durch die Gewährung der
-Amtshilfe eigene Interessen betroffen sind, so wird die Verfügung auch ihr eröffnet.
-3 Hat die betroffene Person keine zustellungsbevollmächtigte Person bezeichnet, so
-
-erfolgt die Zustellung der Schlussverfügung gemäss Artikel 36b des Bundesgesetzes
-vom 20. Dezember 196816 über das Verwaltungsverfahren.
-4 Nach Eintritt der Rechtskraft der Schlussverfügung sowie nach Abschluss des
-
-vereinfachten Verfahrens gemäss Artikel 22 können die im ausländischen Amtshilfeersuchen enthaltenen und die nach Artikel 17–21 beschafften Informationen in der
-Schweiz nur durch die Steuer- und die Steuerjustizbehörden verwendet werden.
-Art. 24
-
-Rechtsmittel
-
-1 Die Schlussverfügung der Eidgenössischen Steuerverwaltung über die Übermitt-
-
-lung von Informationen unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.17
-2 Zur
-
-Beschwerde ist auch die Informationsinhaberin befugt, soweit sie eigene
-Interessen geltend macht.
-
-3 Jede der Schlussverfügung vorangehende Verfügung, einschliesslich der Verfü-
-
-gung über Zwangsmassnahmen, ist sofort vollstreckbar und kann nur zusammen mit
-der Schlussverfügung angefochten werden.18
-4 ...19
+Art. 1613
+Die Amtshilfe nach dem Abkommen richtet sich nach dem Steueramtshilfegesetz
+vom 28. September 201214.
+Art. 17–2415
 
 4. Kapitel: Schlussbestimmungen
 Art. 25
@@ -660,27 +447,7 @@ Ausführungsbestimmungen
 
 Der Bundesrat kann Ausführungsbestimmungen zum Abkommen und zu diesem
 Gesetz erlassen.
-
-16
-17
-18
-19
-
-10
-
-SR 172.021
-Fassung gemäss Anhang Ziff. 61 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-Fassung gemäss Anhang Ziff. 61 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-Aufgehoben durch Anhang Ziff. 61 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-
-Zinsbesteuerungsgesetz
-
 Art. 26
-
-641.91
 
 Aussetzung der Anwendung und Ausserkrafttreten gemäss
 Abkommen
@@ -692,16 +459,24 @@ zeitgleich aus.
 2 Tritt das Abkommen gemäss Artikel 17 Absatz 4 des Abkommens ausser Kraft, so
 
 setzt der Bundesrat dieses Gesetz zeitgleich ausser Kraft.
-Datum des Inkrafttretens: 1. Juli 200520
+Datum des Inkrafttretens: 1. Juli 200516
 
-20
+13
+14
+15
+16
 
-BRB vom 11. Mai 2005 (AS 2005 2569)
+Fassung gemäss Anhang Ziff. 4 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
+seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+SR 672.5
+Aufgehoben durch Anhang Ziff. 4 des Steueramtshilfegesetzes vom 28. Sept. 2012, mit
+Wirkung seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+BRB vom 11. Mai 2005
 
-11
+7
 
 641.91
 
-12
+8
 
 Steuern
