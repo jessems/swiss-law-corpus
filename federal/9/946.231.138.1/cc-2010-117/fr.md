@@ -4,15 +4,15 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Ordonnance du 24 février 2010 instituant des mesures à l'encontre de la Guinée"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20130101-fr-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20130201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.138.1
 Ordonnance
 instituant des mesures à l’encontre de la Guinée
-du 24 février 2010 (Etat le 1er janvier 2013)
+du 24 février 2010 (Etat le 1er février 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -201,14 +201,20 @@ Commerce extérieur
 
 Section 3
 
-Dispositions finales
+Publication et entrée en vigueur4
 
+Art. 7a5
+
+Publication
+
+Le texte de l’annexe 2 n’est publié ni au Recueil officiel du droit fédéral (RO) ni au
+Recueil systématique du droit fédéral (RS).
 Art. 8
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 16 décembre 2009 instituant des mesures à l’encontre de la
-Guinée4 est abrogée.
+Guinée6 est abrogée.
 Art. 9
 
 Entrée en vigueur
@@ -216,9 +222,15 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 25 février 2010.
 
 4
+5
+6
 
 4
 
+Nouvelle teneur selon le ch. I 13 de l’O du 19 déc. 2012 modifiant la publication des
+annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+Introduit par le ch. I 13 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 [RO 2009 6863]
 
 Mesures à l’encontre de la Guinée
@@ -231,8 +243,8 @@ Biens susceptibles d’être utilisés à des fins de répression interne
 1
 
 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance
-du 25 février 1998 sur le matériel de guerre (OMG)5 et dans l’annexe 3 de
-l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)6.
+du 25 février 1998 sur le matériel de guerre (OMG)7 et dans l’annexe 3 de
+l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)8.
 
 2
 
@@ -277,13 +289,13 @@ d. pentaérythritol tétranitrate (PETN);
 e. chlorure de picryle;
 f. 2,4,6-trinitrotoluène (TNT).
 
-5
-6
+7
+8
 
 RS 514.511
-RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch
-(> Thèmes > Politique économique extérieure > Contrôles à l’exportation > Produits
-industriels> Bases légales/listes des biens).
+RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch >
+Thèmes > Politique économique extérieure > Contrôles à l’exportation > Produits
+industriels > Bases légales/listes des biens.
 
 5
 
@@ -406,101 +418,17 @@ l’utilisation des biens cités dans la présente liste.
 
 Commerce extérieur
 
-Annexe 27
+Annexe 29
 (art. 2 et 4)
 
-Personnes physiques, entreprises et entités soumises
-aux mesures prévues aux art. 2 et 4
-Nom (et alias éventuels)
+Personnes physiques visées par les sanctions financières et par
+l’interdiction d’entrée et de transit, et entreprises et entités visées
+par les sanctions financières
 
-Informations d’identification
-(date et lieu de naissance (d.d.n. et
-l.d.n.), numéro de passeport
-(Pass.)/carte d’identité)
-
-Fonction et motifs
-
-1.
-
-Moussa Dadis
-CAMARA
-
-d.d.n.: 1.1.1964 ou
-29.12.1968
-Pass.: R0001318
-
-2.
-
-Moussa Tiégboro
-CAMARA
-
-d.d.n.: 1.1.1968
-Pass.: 7190
-
-3.
-
-Dr. Abdoulaye Chérif
-DIABY
-
-d.d.n.: 26.2.1957
-Pass.: 13683
-
-4.
-
-Aboubacar Chérif
-(alias Toumba)
-DIAKITÉ
-
-5.
-
-Jean-Claude PIVI
-(alias Coplan)
-
-Capitaine
-Personne identifiée par la
-commission d’enquête
-internationale comme étant
-responsable des événements
-qui se sont déroulés le
-28 septembre 2009 en
-Guinée.
-Commandant
-Personne identifiée par la
-commission d’enquête
-internationale comme étant
-responsable des événements
-qui se sont déroulés le
-28 septembre 2009 en
-Guinée.
-Colonel
-Personne identifiée par la
-commission d’enquête
-internationale comme étant
-responsable des événements
-qui se sont déroulés le 28
-septembre 2009 en Guinée.
-Lieutenant
-Personne identifiée par la
-commission d’enquête
-internationale comme étant
-responsable des événements
-qui se sont déroulés le
-28 septembre 2009 en
-Guinée.
-Lieutenant
-Personne identifiée par la
-commission d’enquête
-internationale comme étant
-responsable des événements
-qui se sont déroulés le
-28 septembre 2009 en
-Guinée.
-
-7
+9
 
 8
 
-d.d.n.: 1.1.1960
-
-Nouvelle teneur selon le ch. I de l’O du DEFR du 11 mai 2012, en vigueur depuis le
-29 mai 2012 (RO 2012 2881).
+Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
