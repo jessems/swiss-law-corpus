@@ -5,495 +5,312 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/847"
 title: "Verordnung vom 4. Dezember 2009 über verwaltungspolizeiliche Massnahmen des Bundesamtes für Polizei und über das Informationssystem HOOGAN (VVMH)"
 short: "VVMH"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-847-20130101-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20130201/de/xml/fedlex-data-admin-ch-eli-cc-2009-847-20130201-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über verwaltungspolizeiliche Massnahmen
-des Bundesamtes für Polizei und
-über das Informationssystem HOOGAN
-
 120.52
 
-(VVMH)1
-vom 4. Dezember 2009 (Stand am 1. Januar 2013)
+Verordnung <br>über verwaltungspolizeiliche Massnahmen <br>des Bundesamtes für Polizei und <br>über das Informationssystem HOOGAN<br>(VVMH)**<sup>[^1]</sup>**
+
+vom 4. Dezember 2009 (Stand am 1. Februar 2013)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 5 Absatz 2, 11 Absatz 1, 15 Absätze 3 und 5, 24a
-Absätze 7 und 8, 26 Absatz 3 sowie 30 des Bundesgesetzes vom 21. März 19972
-über Massnahmen zur Wahrung der inneren Sicherheit (BWIS),3
+
+gestützt auf die Artikel 24*a* Absätze 7 und 8 sowie 30 des Bundesgesetzes <br>vom 21. März 1997[^2] über Massnahmen zur Wahrung der inneren Sicherheit (BWIS),[^3]
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
 Diese Verordnung regelt:
-a.
 
-die Durchführung verwaltungspolizeilicher Massnahmen, gestützt auf das
-BWIS, durch das Bundesamt für Polizei (fedpol);
+- a. die Durchführung verwaltungspolizeilicher Massnahmen, gestützt auf das BWIS, durch das Bundesamt für Polizei (fedpol);
+- b. das Informationssystem HOOGAN von fedpol;
+- c. …[^4]
 
-b.
+###### Art. 2[^5]
 
-das Informationssystem HOOGAN von fedpol;
+# 2. Abschnitt: Verwaltungspolizeiliche Massnahmen gegen Propagandamaterial
 
-c.
+###### Art. 3
 
-…4
+<sup>1</sup> Über die Beschlagnahme und die Einziehung von Propagandamaterial im Sinne von Artikel 13*e* BWIS entscheidet fedpol nach Anhörung des Nachrichtendienstes des Bundes (NDB).[^6]
 
-Art. 25
+<sup>2</sup> Die sicherstellende Behörde übermittelt das Propagandamaterial umgehend an den NDB und informiert diesen über die Umstände der Sicherstellung sowie über die beteiligten Personen und Firmen.
 
-AS 2009 6925
-1
-Fassung gemäss Beilage 2 Ziff. 1 der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-2
-SR 120
-3
-Fassung gemäss Beilage 2 Ziff. 1 der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-4
-Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2012, mit Wirkung seit
-1. Jan. 2013 (AS 2012 6781).
-5
-Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2012, mit Wirkung seit
-1. Jan. 2013 (AS 2012 6781).
+<sup>3</sup> Fedpol zieht das Propagandamaterial ein, wenn der Aufruf zur Gewalt konkret und ernsthaft ist.
 
-1
+<sup>4</sup> Fedpol vernichtet das eingezogene Material, sofern es nicht zu Instruktionszwecken verwendet werden kann.
 
-120.52
+# 3. Abschnitt: Verwaltungspolizeiliche Massnahmen gegen Gewalt anlässlich <br>von Sportveranstaltungen
 
-Sicherheit der Eidgenossenschaft
+###### Art. 4 Gewalttätiges Verhalten
 
-2. Abschnitt:
-Verwaltungspolizeiliche Massnahmen gegen Propagandamaterial
-Art. 3
-1 Über die Beschlagnahme und die Einziehung von Propagandamaterial im Sinne
+<sup>1</sup>
 
-von Artikel 13a BWIS entscheidet fedpol nach Anhörung des Nachrichtendienstes
-des Bundes (NDB).
-2 Die sicherstellende Behörde übermittelt das Propagandamaterial umgehend an den
+Gewalttätiges Verhalten und Gewalttätigkeiten liegen namentlich vor, wenn eine Person im Vorfeld einer Sportveranstaltung, während der Veranstaltung oder im Nachgang dazu folgende Straftaten begangen oder dazu angestiftet hat:[^7]
 
-NDB und informiert diesen über die Umstände der Sicherstellung sowie über die
-beteiligten Personen und Firmen.
-3 Fedpol zieht das Propagandamaterial ein, wenn der Aufruf zur Gewalt konkret und
+- a.[^8] strafbare Handlungen gegen Leib und Leben nach den Artikeln 111–113, 117, 122, 123, 125 Absatz 2, 126 Absatz 1, 129, 133 und 134 des Strafgesetzbuches[^9] (StGB)[^10];
+- b. Sachbeschädigungen nach Artikel 144 StGB;
+- c. Nötigung nach Artikel 181 StGB;
+- d. Brandstiftung nach Artikel 221 StGB;
+- e. Verursachung einer Explosion nach Artikel 223 StGB;
+- f.[^11] Gefährdung durch Sprengstoffe und giftige Gase in verbrecherischer Absicht nach Artikel 224 StGB;
+- g.[^12] öffentliche Aufforderung zu Verbrechen oder zur Gewalttätigkeit nach Artikel 259 StGB;
+- h.[^13] Landfriedensbruch nach Artikel 260 StGB;
+- i.[^14] Gewalt und Drohung gegen Behörden und Beamte nach Artikel 285 StGB;
+- j.[^15] Hinderung einer Amtshandlung nach Artikel 286 StGB.
 
-ernsthaft ist.
-4 Fedpol
+<sup>2</sup> Als gewalttätiges Verhalten gilt ferner die Gefährdung der öffentlichen Sicherheit durch das Mitführen oder Verwenden von Waffen, Sprengmitteln, Schiesspulver oder pyrotechnischen Gegenständen in Sportstätten, in deren Umgebung sowie auf An- und Rückreisewegen zu und von Sportstätten.
 
-vernichtet das eingezogene Material, sofern es nicht zu Instruktionszwecken verwendet werden kann.
+###### Art. 5 Nachweis gewalttätigen Verhaltens
 
-3. Abschnitt:
-Verwaltungspolizeiliche Massnahmen gegen Gewalt anlässlich
-von Sportveranstaltungen
-Art. 4
+<sup>1</sup>
 
-Gewalttätiges Verhalten
+Als Nachweis gewalttätigen Verhaltens gelten:
 
-1 Gewalttätiges Verhalten liegt namentlich vor, wenn eine Person folgende Straf-
+- a. entsprechende Gerichtsurteile oder polizeiliche Anzeigen;
+- b. glaubwürdige Aussagen oder Bildaufnahmen der Polizei, der Zollverwaltung, des Sicherheitspersonals oder der Sportverbände und ‑vereine;
+- c. Stadionverbote der Sportverbände oder ‑vereine;
+- d. Meldungen einer zuständigen ausländischen Behörde.
 
-taten begangen oder dazu angestiftet hat:
-a.
+<sup>2</sup> Aussagen nach Absatz 1 Buchstabe b sind schriftlich festzuhalten und zu unterzeichnen.
 
-strafbare Handlungen gegen Leib und Leben nach den Artikeln 111–113,
-117, 122, 123, 125 Absatz 2, 129, 133 und 134 des Strafgesetzbuches
-(StGB)6;
+###### Art. 6 Zuständigkeit und Meldepflichten
 
-b.
+<sup>1</sup> Die Kantone und die in Artikel 13 BWIS genannten Behörden und Amtsstellen erstatten fedpol unaufgefordert Meldung über Informationen und Erkenntnisse betreffend Gewalttätigkeiten anlässlich von Sportveranstaltungen.
 
-Sachbeschädigungen nach Artikel 144 StGB;
+<sup>2</sup>
 
-c.
+Zusätzlich melden die Kantone fedpol:
 
-Nötigung nach Artikel 181 StGB;
+- a.
+  <sup>Verfügungen</sup>,<sup>Aufhebungen</sup>und Änderungen folgender Massnahmen:
+  - 1. Stadionverbot,
+  - 2. Rayonverbot,
+  - 3. Meldeauflage,
+  - 4. Polizeigewahrsam<sup>;</sup>
+- b. Verstösse gegen Massnahmen nach Buchstabe a;
+- c. die von ihnen festgelegten Rayons unter Beilage der entsprechenden Pläne.
 
-d.
+<sup>3</sup> Fedpol bestimmt den Massstab der Pläne nach Absatz 2 Buchstabe c.[^16]
 
-Brandstiftung nach Artikel 221 StGB;
+###### Art. 7 Ausreisebeschränkung
 
-e.
+<sup>1</sup> Fedpol ist zuständig für die Verfügung einer Ausreisebeschränkung.
 
-Verursachung einer Explosion nach Artikel 223 StGB;
+<sup>2</sup> In der Verfügung sind die Dauer der Ausreisebeschränkung und die betroffenen Bestimmungsländer genau festzulegen.
 
-f.
+<sup>3</sup> Eine Sportveranstaltung beginnt mit dem ersten damit zusammenhängenden offiziellen Akt und endet mit dem letzten damit zusammenhängenden offiziellen Akt.
 
-öffentliche Aufforderung zu Verbrechen oder zur Gewalttätigkeit nach Artikel 259 StGB;
+<sup>4</sup>
 
-g.
+Dass eine Person sich anlässlich einer Sportveranstaltung in einem bestimmten Land an Gewalttätigkeiten beteiligen wird, ist namentlich anzunehmen, wenn diese Person:
 
-Landfriedensbruch nach Artikel 260 StGB.
+- a. sich an Gewalttätigkeiten im Inland beteiligt hat;
+- b. aufgrund von Informationen ausländischer Polizeistellen über die Beteiligung an Gewalttätigkeiten im Ausland bereits bekannt ist; oder
+- c. Mitglied einer Gruppierung ist, die schon an Gewalttätigkeiten im In- oder Ausland beteiligt war.
 
-h.
+<sup>5</sup> Für die Verfügung einer Ausreisebeschränkung müssen zudem Hinweise vorliegen, dass die Person oder die betreffende Gruppierung beabsichtigt, zum Sportanlass im Ausland zu reisen.
 
-Gewalt und Drohung gegen Behörden und Beamte nach Artikel 285 StGB.
+<sup>6</sup>
 
-2 Als gewalttätiges Verhalten gilt ferner die Gefährdung der öffentlichen Sicherheit
+Besteht gegen eine Person kein kantonales Rayonverbot wegen Gewalt anlässlich von Sportveranstaltungen, so ist eine Ausreisebeschränkung begründet, wenn konkrete und aktuelle Tatsachen vorliegen, dass:
 
-durch das Mitführen oder Verwenden von Waffen, Sprengmitteln, Schiesspulver
-oder pyrotechnischen Gegenständen in Sportstätten, in deren Umgebung sowie auf
-An- und Rückreisewegen zu und von Sportstätten.
+- a. die Person nach Informationen ausländischer Polizeistellen im Ausland gewalttätig gewesen ist;
+- b. die Person Mitglied einer Gruppierung ist, die schon mehrfach an Gewalttätigkeiten im In- oder Ausland beteiligt war; und
+- c. als gesichert erscheint, dass die Person oder die Gruppierung beabsichtigt, an einen bestimmten Sportanlass im Ausland zu reisen.
 
-6
+<sup>7</sup> Zusätzlich zur Ausschreibung im automatisierten Polizeifahndungssystem (RIPOL) wird die verfügte Ausreisebeschränkung den Grenzbehörden sowie den zuständigen Zoll- und Polizeibehörden im Ausland mitgeteilt.
 
-2
+###### Art. 7a[^17] Stadionverbot, Rayonverbot und Meldeauflage
 
-SR 311.0
+<sup>1</sup> Fedpol kann den Organisatoren von Sportveranstaltungen empfehlen, gegen Personen Stadionverbote auszusprechen, die sich anlässlich einer Sportveranstaltung innerhalb oder ausserhalb des Stadions gewalttätig verhalten haben. Die Empfehlungen erfolgen unter Angabe der notwendigen Daten nach Artikel 24*a* Absatz 3 BWIS.
 
-Verwaltungspolizeiliche Massnahmen
-und Informationssysteme des Bundesamtes für Polizei
+<sup>2</sup> Es kann den Polizeibehörden der Kantone beantragen, ein Rayonverbot oder Meldeauflagen zu erlassen.
 
-Art. 5
+# 4. Abschnitt: Informationssystem HOOGAN
 
-120.52
+###### Art. 8 Daten
 
-Nachweis gewalttätigen Verhaltens
+<sup>1</sup> Im elektronischen Informationssystem HOOGAN werden Daten von Personen erfasst, die sich anlässlich einer Sportveranstaltung im Inland oder Ausland gewalttätig verhalten haben und gegen die eine Massnahme nach Artikel 6 Absatz 2 Buchstabe a oder eine Ausreisebeschränkung nach Artikel 7 verfügt wurde.[^18]
 
-1 Als Nachweis gewalttätigen Verhaltens gelten:
+<sup>2</sup> In HOOGAN werden zudem Sportveranstaltungen sowie damit zusammenhängende Ereignisse und die von den Kantonen bestimmten Rayons erfasst.
 
-a.
+###### Art. 9 Zugriffsrechte
 
-entsprechende Gerichtsurteile oder polizeiliche Anzeigen;
+<sup>1</sup>
 
-b.
+Auf HOOGAN haben die folgenden Behörden ausschliesslich zu den folgenden Zwecken Zugriff:
 
-glaubwürdige Aussagen oder Bildaufnahmen der Polizei, der Zollverwaltung, des Sicherheitspersonals oder der Sportverbände und -vereine;
+- a.
+  die folgenden Stellen innerhalb von fedpol:
+  - 1.[^19] die Sektion Hooliganismus: für den Betrieb von HOOGAN, das Verfügen von Ausreisebeschränkungen, für den gesetzlich vorgesehenen Informationsaustausch sowie für Analyse- und Lagebeurteilungen,
+  - 2. die Einsatzzentrale von fedpol: zur Personenidentifikation im Zusammenhang mit Gewalt an Sportveranstaltungen,
+  - 3. die oder der Datenschutz- und Informationsschutzbeauftragte von fedpol: für die Bearbeitung der Auskunfts- und Löschgesuche für HOOGAN;
+- b. die für die Verhinderung von Gewalt an Sportveranstaltungen verantwortlichen Mitarbeiter und Mitarbeiterinnen der Polizeibehörden der Kantone: für den Erlass von Rayonverboten, Meldeauflagen und Polizeigewahrsam, für die Analyse- und Lagebeurteilung und die Weitergabe von Personendaten an Organisatoren von Sportveranstaltungen in der Schweiz;
+- c. die Dienststellen der Polizeibehörden der Kantone: zur Personenidentifikation im Zusammenhang mit Gewalt an Sportveranstaltungen;
+- d. die Dienststellen des Grenzwachtkorps (GWK) der Eidgenössischen Zollverwaltung (EZV): zum Vollzug von Ausreisebeschränkungen und von Einreiseverboten;
+- e. die Dienststellen der Schweizerischen Zentralstelle Hooliganismus (SZH): zur Vorprüfung der eingegangenen Meldungen über Stadionverbote und Sportveranstaltungsberichte der Organisatoren von Sportveranstaltungen sowie zur Beantragung von Ausreisebeschränkungen, Rayonverboten und Meldeauflagen.
 
-c.
+<sup>2</sup> Für HOOGAN können Berechtigungen für Voll- und Kurzzugriffe erteilt werden. Der Vollzugriff ermöglicht das Lesen, das Erfassen, das Mutieren und das Löschen von Daten. Der Kurzzugriff ermöglicht nur das Lesen von jeweils aktiven Daten im konkreten Fall.[^20]
 
-Stadionverbote der Sportverbände oder -vereine;
+<sup>3</sup>
 
-d.
+Über den Vollzugriff verfügen:
 
-Meldungen einer zuständigen ausländischen Behörde.
+- a.[^21] die Sektion Hooliganismus;
+- b. die SZH;
+- c. die für die Verhinderung von Gewalt an Sportveranstaltungen verantwortlichen Mitarbeiter und Mitarbeiterinnen der Polizeibehörden der Kantone und des GWK.
 
-2 Aussagen nach Absatz 1 Buchstabe b sind schriftlich festzuhalten und zu unter-
+<sup>4</sup>
 
-zeichnen.
-Art. 6
+Über den Kurzzugriff verfügen:
 
-Zuständigkeit und Meldepflichten
+- a. die Einsatzzentrale von fedpol;
+- b. die oder der Datenschutz- und Informationsschutzbeauftragte von fedpol;
+- c. die Polizeibehörden der Kantone;
+- d. das GWK.
 
-1 Die Kantone und die in Artikel 13 BWIS genannten Behörden und Amtsstellen
+<sup>5</sup> Der Kurzzugriff der Polizeibehörden der Kantone und des GWK erfolgt via Schnittstelle im Informationssystem RIPOL.
 
-erstatten fedpol unaufgefordert Meldung über Informationen und Erkenntnisse
-betreffend Gewalttätigkeiten anlässlich von Sportveranstaltungen.
-2 Zusätzlich melden die Kantone fedpol:
+<sup>6</sup> Die Datenfelder und Bearbeitungsrechte sind im Anhang aufgeführt.[^22]
 
-a.
+<sup>7</sup> Die Behörden nach Absatz 1 stellen sicher, dass die Datenschutz- und Informatiksicherheitsbestimmungen eingehalten werden.[^23]
 
-Verfügungen, Aufhebungen und Änderungen folgender Massnahmen:
-1. Stadionverbot,
-2. Rayonverbot,
-3. Meldeauflage,
-4. Polizeigewahrsam;
+<sup>8</sup> Die Leiterin oder der Leiter der Sektion Hooliganismus von fedpol oder deren oder dessen Stellvertreterin oder Stellvertreter entscheidet über individuelle Zugriffsanträge der Behörden nach Absatz 1.[^24]
 
-b.
+<sup>9</sup> Die Verantwortung für HOOGAN liegt bei der Sektion Hooliganismus.[^25]
 
-Verstösse gegen Massnahmen nach Buchstabe a;
+###### Art. 10 Verwendung und Weitergabe der Daten durch Organisatoren <br>von Sportveranstaltungen
 
-c.
+<sup>1</sup> Die Organisatoren von Sportveranstaltungen dürfen die in HOOGAN gespeicherten Daten nur mit Zustimmung der datenliefernden Behörde und nur zur Umsetzung von Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen an die Sicherheitsverantwortlichen dieser Veranstaltungen weitergeben.
 
-die von ihnen festgelegten Rayons unter Beilage der entsprechenden Pläne.
+<sup>2</sup> Die Sicherheitsverantwortlichen dürfen die Daten nur in Bezug auf die von der Behörde bezeichnete Sportveranstaltung bearbeiten. Sie dürfen dazu die Daten in elektronischen Personenerkennungssystemen bearbeiten.
 
-3 Fedpol bestimmt den Massstab der Pläne nach Absatz 1 Buchstabe c.
+<sup>3</sup> Die Sicherheitsverantwortlichen und gegebenenfalls die Organisatoren von Sportveranstaltungen müssen die Daten nach der Sportveranstaltung umgehend vernichten. Sie haben die datenliefernde Behörde innert 24 Stunden über die Vernichtung zu unterrichten.
 
-Art. 7
+<sup>4</sup> Fedpol regelt im Bearbeitungsreglement die Verwendung und die Bearbeitung der Daten durch die Organisatoren von Sportveranstaltungen und die Sicherheitsverantwortlichen.
 
-Ausreisebeschränkung
+###### Art. 11 Weitergabe der Daten an ausländische Behörden
 
-1 Fedpol ist zuständig für die Verfügung einer Ausreisebeschränkung.
-2 In der Verfügung sind die Dauer der Ausreisebeschränkung und die betroffenen
+<sup>1</sup> Fedpol kann Personendaten an ausländische Polizeibehörden und Sicherheitsorgane weitergeben, die für die Sicherheit bei Sportveranstaltungen zuständig sind.
 
-Bestimmungsländer genau festzulegen.
-3 Eine Sportveranstaltung beginnt mit dem ersten damit zusammenhängenden offi-
+<sup>2</sup> Es registriert die Weitergabe an ausländische Behörden.
 
-ziellen Akt und endet mit dem letzten damit zusammenhängenden offiziellen Akt.
-4 Dass eine Person sich anlässlich einer Sportveranstaltung in einem bestimmten
+<sup>3</sup> Es setzt bei der Weitergabe von Informationen und Personendaten den Empfänger oder die Empfängerin über die Bewertung und die Aktualität der Daten in Kenntnis.
 
-Land an Gewalttätigkeiten beteiligen wird, ist namentlich anzunehmen, wenn diese
-Person:
-a.
+<sup>4</sup>
 
-sich an Gewalttätigkeiten im Inland beteiligt hat;
+Es weist den Empfänger oder die Empfängerin darauf hin, dass:
 
-b.
+- a. die Informationen und Personendaten nur für den Zweck verwendet werden dürfen, zu dem sie weitergegeben wurden;
+- b. sich fedpol vorbehält, Auskunft über die vorgenommene Verwendung zu verlangen.
 
-aufgrund von Informationen ausländischer Polizeistellen über die Beteiligung an Gewalttätigkeiten im Ausland bereits bekannt ist; oder
+###### Art. 12 Aufbewahrungsdauer und Löschung der Daten
 
-3
+<sup>1</sup> Die Personendaten und die Informationen zu einer einzelnen Massnahme werden 3 Jahre nach Ablauf dieser Massnahme gelöscht.
 
-120.52
-c.
+<sup>2</sup> Wird während dieser 3 Jahre eine weitere Massnahme gegen dieselbe Person eingetragen, so verlängert sich die Dauer der ersten Eintragung auf 3 Jahre ab dem Datum der zweiten Eintragung.
 
-Sicherheit der Eidgenossenschaft
+<sup>3</sup> Die Daten zu einer einzelnen Massnahme werden in jedem Fall spätestens nach 10 Jahren gelöscht.
 
-Mitglied einer Gruppierung ist, die schon an Gewalttätigkeiten im In- oder
-Ausland beteiligt war.
+###### Art. 13 Organisatorische Bestimmungen
 
-5 Für die Verfügung einer Ausreisebeschränkung müssen zudem Hinweise vorlie-
+<sup>1</sup>
 
-gen, dass die Person oder die betreffende Gruppierung beabsichtigt, zum Sportanlass
-im Ausland zu reisen.
-6 Besteht gegen eine Person kein kantonales Rayonverbot wegen Gewalt anlässlich
+Für die Gewährleistung der Datensicherheit gelten:
 
-von Sportveranstaltungen, so ist eine Ausreisebeschränkung begründet, wenn konkrete und aktuelle Tatsachen vorliegen, dass:
-a.
+- a. Artikel 20 der Verordnung vom 14. Juni 1993[^26] zum Bundesgesetz über den Datenschutz (VDSG);
+- b. die Verordnung vom 26. September 2003[^27] (BinfV) über die Informatik und Telekommunikation in der Bundesverwaltung.
 
-die Person nach Informationen ausländischer Polizeistellen im Ausland gewalttätig gewesen ist;
+<sup>2</sup>
 
-b.
+Fedpol regelt in einem Bearbeitungsreglement:
 
-die Person Mitglied einer Gruppierung ist, die schon mehrfach an Gewalttätigkeiten im In- oder Ausland beteiligt war; und
+- a. die organisatorischen und die technischen Massnahmen gegen unbefugtes Bearbeiten der Daten;
+- b. die automatische Protokollierung der eingegebenen Daten;
+- c. die technischen Anforderungen, denen die Endgeräte der Benutzerinnen und Benutzer genügen müssen.
 
-c.
+# 5. Abschnitt: …
 
-als gesichert erscheint, dass die Person oder die Gruppierung beabsichtigt,
-an einen bestimmten Sportanlass im Ausland zu reisen.
+###### Art. 14–28[^28]
 
-7 Zusätzlich zur Ausschreibung im automatisierten Polizeifahndungssystem (RIPOL)
+# 6. Abschnitt: Inkrafttreten
 
-wird die verfügte Ausreisebeschränkung den Grenzbehörden sowie den zuständigen
-Zoll- und Polizeibehörden im Ausland mitgeteilt.
+###### Art. 29
 
-4. Abschnitt: Informationssystem HOOGAN
-Art. 8
-
-Daten
-
-1 Im elektronischen Informationssystem HOOGAN werden Daten erfasst von Perso-
-
-nen, die sich anlässlich von Sportveranstaltungen im In- und Ausland gewalttätig
-verhalten haben und gegen die eine Massnahme nach Artikel 6 Absatz 2 Buchstabe a
-verfügt wurde.
-2 In HOOGAN werden zudem Sportveranstaltungen sowie damit zusammenhän-
-
-gende Ereignisse und die von den Kantonen bestimmten Rayons erfasst.
-Art. 9
-
-Zugriffsrechte
-
-1 Auf HOOGAN haben die folgenden Behörden ausschliesslich zu den folgenden
-
-Zwecken Zugriff:
-a.
-
-4
-
-die folgenden Stellen innerhalb von fedpol:
-1. der Fachbereich Hooliganismus: für den Betrieb von HOOGAN, das
-Verfügen von Ausreisebeschränkungen, für den gesetzlich vorgesehenen Informationsaustausch sowie für Analyse- und Lagebeurteilungen,
-2. die Einsatzzentrale von fedpol: zur Personenidentifikation im Zusammenhang mit Gewalt an Sportveranstaltungen,
-3. die oder der Datenschutz- und Informationsschutzbeauftragte von fedpol: für die Bearbeitung der Auskunfts- und Löschgesuche für
-HOOGAN;
-
-Verwaltungspolizeiliche Massnahmen
-und Informationssysteme des Bundesamtes für Polizei
-
-120.52
-
-b.
-
-die für die Verhinderung von Gewalt an Sportveranstaltungen verantwortlichen Mitarbeiter und Mitarbeiterinnen der Polizeibehörden der Kantone:
-für den Erlass von Rayonverboten, Meldeauflagen und Polizeigewahrsam,
-für die Analyse- und Lagebeurteilung und die Weitergabe von Personendaten an Organisatoren von Sportveranstaltungen in der Schweiz;
-
-c.
-
-die Dienststellen der Polizeibehörden der Kantone: zur Personenidentifikation im Zusammenhang mit Gewalt an Sportveranstaltungen;
-
-d.
-
-die Dienststellen des Grenzwachtkorps (GWK) der Eidgenössischen Zollverwaltung (EZV): zum Vollzug von Ausreisebeschränkungen und von Einreiseverboten;
-
-e.
-
-die Dienststellen der Schweizerischen Zentralstelle Hooliganismus (SZH):
-zur Vorprüfung der eingegangenen Meldungen über Stadionverbote und
-Sportveranstaltungsberichte der Organisatoren von Sportveranstaltungen
-sowie zur Beantragung von Ausreisebeschränkungen, Rayonverboten und
-Meldeauflagen.
-
-2 Für HOOGAN können Berechtigungen für Voll- und Kurzzugriffe erteilt werden.
-
-Der Vollzugriff ermöglicht das Lesen, das Erfassen, das Mutieren und das Löschen
-von Daten. Der Kurzzugriff ermöglicht nur das Lesen aktiver Daten.
-3 Über den Vollzugriff verfügen:
-
-a.
-
-der Fachbereich Hooliganismus;
-
-b.
-
-die SZH;
-
-c.
-
-die für die Verhinderung von Gewalt an Sportveranstaltungen verantwortlichen Mitarbeiter und Mitarbeiterinnen der Polizeibehörden der Kantone
-und des GWK.
-
-4 Über den Kurzzugriff verfügen:
-
-a.
-
-die Einsatzzentrale von fedpol;
-
-b.
-
-die oder der Datenschutz- und Informationsschutzbeauftragte von fedpol;
-
-c.
-
-die Polizeibehörden der Kantone;
-
-d.
-
-das GWK.
-
-5 Der
-
-Kurzzugriff der Polizeibehörden der Kantone und des GWK erfolgt via
-Schnittstelle im Informationssystem RIPOL.
-
-6 Das Eidgenössische Justiz- und Polizeidepartement (EJPD) regelt die Zugriffs-
-
-berechtigungen im Einzelnen und die Voraussetzungen für den Anschluss der Behörden an HOOGAN.
-7 Die Direktorin oder der Direktor von fedpol oder die Stellvertreterin oder der
-Stellvertreter entscheidet über die individuellen Zugriffsanträge.
-8 Die Verantwortung für HOOGAN liegt innerhalb von fedpol beim Fachbereich
-
-Hooliganismus.
-
-5
-
-120.52
-
-Sicherheit der Eidgenossenschaft
-
-Art. 10
-
-Verwendung und Weitergabe der Daten durch Organisatoren
-von Sportveranstaltungen
-
-1 Die Organisatoren von Sportveranstaltungen dürfen die in HOOGAN gespeicher-
-
-ten Daten nur mit Zustimmung der datenliefernden Behörde und nur zur Umsetzung
-von Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen an die Sicherheitsverantwortlichen dieser Veranstaltungen weitergeben.
-2 Die Sicherheitsverantwortlichen dürfen die Daten nur in Bezug auf die von der
-
-Behörde bezeichnete Sportveranstaltung bearbeiten. Sie dürfen dazu die Daten in
-elektronischen Personenerkennungssystemen bearbeiten.
-3 Die Sicherheitsverantwortlichen und gegebenenfalls die Organisatoren von Sport-
-
-veranstaltungen müssen die Daten nach der Sportveranstaltung umgehend vernichten. Sie haben die datenliefernde Behörde innert 24 Stunden über die Vernichtung zu
-unterrichten.
-4 Fedpol regelt im Bearbeitungsreglement die Verwendung und die Bearbeitung der
-
-Daten durch die Organisatoren von Sportveranstaltungen und die Sicherheitsverantwortlichen.
-Art. 11
-
-Weitergabe der Daten an ausländische Behörden
-
-1 Fedpol
-
-kann Personendaten an ausländische Polizeibehörden und Sicherheitsorgane weitergeben, die für die Sicherheit bei Sportveranstaltungen zuständig sind.
-
-2 Es registriert die Weitergabe an ausländische Behörden.
-3 Es setzt bei der Weitergabe von Informationen und Personendaten den Empfänger
-
-oder die Empfängerin über die Bewertung und die Aktualität der Daten in Kenntnis.
-4 Es weist den Empfänger oder die Empfängerin darauf hin, dass:
-
-a.
-
-die Informationen und Personendaten nur für den Zweck verwendet werden
-dürfen, zu dem sie weitergegeben wurden;
-
-b.
-
-sich fedpol vorbehält, Auskunft über die vorgenommene Verwendung zu
-verlangen.
-
-Art. 12
-
-Aufbewahrungsdauer und Löschung der Daten
-
-1 Die Personendaten und die Informationen zu einer einzelnen Massnahme werden
-
-3 Jahre nach Ablauf dieser Massnahme gelöscht.
-2 Wird
-
-während dieser 3 Jahre eine weitere Massnahme gegen dieselbe Person
-eingetragen, so verlängert sich die Dauer der ersten Eintragung auf 3 Jahre ab dem
-Datum der zweiten Eintragung.
-
-3 Die Daten zu einer einzelnen Massnahme werden in jedem Fall spätestens nach
-
-10 Jahren gelöscht.
-
-6
-
-Verwaltungspolizeiliche Massnahmen
-und Informationssysteme des Bundesamtes für Polizei
-
-Art. 13
-
-120.52
-
-Organisatorische Bestimmungen
-
-1 Für die Gewährleistung der Datensicherheit gelten:
-
-a.
-
-Artikel 20 der Verordnung vom 14. Juni 19937 zum Bundesgesetz über den
-Datenschutz (VDSG);
-
-b.
-
-die Verordnung vom 26. September 20038 (BinfV) über die Informatik und
-Telekommunikation in der Bundesverwaltung.
-
-2 Fedpol regelt in einem Bearbeitungsreglement:
-
-a.
-
-die organisatorischen und die technischen Massnahmen gegen unbefugtes
-Bearbeiten der Daten;
-
-b.
-
-die automatische Protokollierung der eingegebenen Daten;
-
-c.
-
-die technischen Anforderungen, denen die Endgeräte der Benutzerinnen und
-Benutzer genügen müssen.
-
-5. Abschnitt: …
-Art. 14–289
-
-6. Abschnitt: Inkrafttreten
-Art. 29
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
-7
-8
-9
+Anhang
 
-SR 235.11
-SR 172.010.58
-Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2012, mit Wirkung seit
-1. Jan. 2013 (AS 2012 6781).
+(Art. 9 Abs. 6)
 
-7
+# Datenfelder und Bearbeitungsrechte
 
-120.52
+| L | = | Lesen |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| A | = | Aktualisieren |  |  |  |  |  |  |  |  |  |  |
+| V | = | Vernichten |  |  |  |  |  |  |  |  |  |  |
+| R-Aktiv | = | nur Personen und untergeordnete Objekte, gegen die im Zeitpunkt der Anfrage eine Massnahme verhängt ist |  |  |  |  |  |  |  |  |  |  |
+| SH | = | Sektion Hooliganismus |  |  |  |  |  |  |  |  |  |  |
+| ISC | = | Informatik Service Center EJPD |  |  |  |  |  |  |  |  |  |  |
+| EZV | = | Eidgenössische Zollverwaltung |  |  |  |  |  |  |  |  |  |  |
+| SZH | = | Schweizerische Zentralstelle Hooliganismus |  |  |  |  |  |  |  |  |  |  |
+| E | = | Städte-Polizei |  |  |  |  |  |  |  |  |  |  |
+| F | = | Grenzstellen |  |  |  |  |  |  |  |  |  |  |
+| R | = | Kantonale Polizei |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | **Vollzugriff auf HOOGAN im Bereich Produktion** | **Kurzzugriff auf HOOGAN via RIPOL** |  |  |  |  |  |  |  |
+|  |  |  | **Dienststelle** | fedpol SH | fedpol SH | EZV, Kantone, SZH | fedpol SH | fedpol SH, ISC | Kantone , SZH | SZH | Organisations- <br> einheiten E, F, R |  |
+|  |  |  | **Rolle** | fedpol <br> Voranalyse − −> | fedpol Quali-<br> tätssicherung − −> | Benutzer/in − −> | Adminis-<br> trator/in − −> | technische/r Ad-<br> ministrator/in − −> | Sachbear-<br> beiter/in − −> | Sachbearbei-<br> ter/in SZH − −> | Benutzer/in<br> via RIPOL | Benutzeradminis-<br> trator/in RIPOL |
+| **Datenbereiche** | **Datenfelder** | **Bearbeitungsrecht** |  |  |  |  |  |  |  |  |  |  |
+| Person | Personalien, Adresse, Massnahmen, <br>Massnahmenverstösse, Personen Ereignis, Beziehung | vorerfassen | LAV | - | - | - | - | LAV | LAV | - | - |  |
+|  |  | verifizieren | - | LA | - | - | - | - | LA | - | - |  |
+|  |  | erfassen | - | LA | - | - | - | - | - | - | - |  |
+|  |  | zurückweisen | - | LA | - | - | - | - | LA | - | - |  |
+|  |  | vernichten | - | LAV | - | - | - | - | - | - | - |  |
+|  |  | archivieren | - | LAV | - | LAV | - | - | - | - | - |  |
+| Veranstaltungen | Ereignis | erfassen | LAV | LAV | - | - | - | LAV | LAV | - | - |  |
+|  |  | vernichten | - | LAV | - | - | - | - | - | - | - |  |
+|  | Sportveranstaltungsbericht | vorerfassen | - | - | - | - | - | LAV | LAV | - | - |  |
+|  |  | verifizieren | - | LA | - | - | - | - | LA | - | - |  |
+|  |  | erfassen | - | LA | - | - | - | - | LA | - | - |  |
+|  |  | zurückweisen | - | LA | - | - | - | - | LA | - | - |  |
+|  |  | vernichten | - | LAV | - | LAV | - | - | - | - | - |  |
+| Person / Veranstaltung | Alle Datenfelder | operative Daten | L | LA | L | L | - | L | L | R-Aktiv | - |  |
+|  |  | Funktion |  |  |  |  |  |  |  |  |  |  |
+|  | Stammdatenverwaltung | - | - | - | LAV | LAV | - | - | - | - |  |  |
+|  | Benutzeradministration | - | - | - | - | - | - | - | - | LAV |  |  |
 
-8
-
-Sicherheit der Eidgenossenschaft
+[^1]: Fassung gemäss Beilage 2 Ziff. 1 der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^2]: SR 120
+[^3]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^4]: Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6781).
+[^5]: Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6781).
+[^6]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^7]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^8]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^9]: SR 311.0
+[^10]: SR 311.0
+[^11]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^12]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^13]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^14]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^15]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^16]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^17]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^18]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^19]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^20]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^21]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^22]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^23]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^24]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^25]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^26]: SR 235.11
+[^27]: SR 172.010.58
+[^28]: Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6781).
