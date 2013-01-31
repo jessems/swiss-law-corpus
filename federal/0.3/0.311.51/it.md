@@ -4,8 +4,8 @@ sr: "0.311.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/1949/1082_1174_1105"
 title: "Convenzione internazionale del 20 aprile 1929 per la lotta contro la falsificazione delle monete (con Protocollo)"
 lang: "it"
-version: "2008-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/1082_1174_1105/20080618/it/pdf-a/fedlex-data-admin-ch-eli-cc-1949-1082_1174_1105-20080618-it-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/1082_1174_1105/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1949-1082_1174_1105-20130201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 5 ottobre 19482
 Istrumento di ratificazione depositato dalla Svizzera il 30 dicembre 1948
 Entrata in vigore per la Svizzera il 1° aprile 1949
 
-(Stato 18 giugno 2008)
+(Stato 1° febbraio 2013)
 
 Sua Maestà il Re d’Albania; il Presidente del Reich germanico; il Presidente
 degli Stati Uniti d’America; il Presidente federale della Repubblica d’Austria;
@@ -527,7 +527,7 @@ Vedi la nota all’art. 21 della conv.
 
 Repressione di taluni reati
 
-Campo d'applicazione il 18 giugno 200820
+Campo d'applicazione il 1° febbraio 201320
 Stati partecipanti
 
 Ratifica
@@ -543,6 +543,7 @@ Bahamas
 Belarus*
 Belgio
 Benin
+Bosnia ed Erzegovina
 Brasile
 Bulgaria
 Burkina Faso
@@ -571,9 +572,7 @@ Iraq
 Irlanda
 Israele
 Italia
-Kenya
-Kuwait
-Lettonia
+Kazakistan
 
 17 marzo
 3 ottobre
@@ -583,6 +582,7 @@ Lettonia
 23 agosto
 6 giugno
 17 marzo
+27 aprile
 1° luglio
 22 maggio
 8 dicembre
@@ -611,9 +611,7 @@ Lettonia
 24 luglio
 10 febbraio
 27 dicembre
-10 novembre
-9 dicembre
-22 luglio
+22 dicembre
 
 20
 
@@ -629,6 +627,7 @@ Entrata in vigore
 2001 S
 1932
 1966 A
+2009 A
 1938 A
 1930
 1964 A
@@ -657,9 +656,7 @@ Entrata in vigore
 1934 A
 1965 A
 1935
-1977 A
-1968 A
-1939 A
+2010 A
 
 15 giugno
 1965
@@ -674,6 +671,8 @@ Entrata in vigore
 4 settembre 1932
 15 giugno
 1966
+26 luglio
+2009
 29 settembre 1938
 22 febbraio
 1931
@@ -719,15 +718,12 @@ Entrata in vigore
 1965
 26 marzo
 1936
-8 febbraio
-1978
-9 marzo
-1969
-20 ottobre
-1939
+22 marzo
+2011
 
+RU 1972 1855, 1978 1463, 1982 1941, 2004 4135, 2008 4055 e 2013 701.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 0.311.51
 
@@ -742,6 +738,9 @@ successione (S)
 
 Entrata in vigore
 
+Kenya
+Kuwait
+Lettonia
 Libano
 Liberia
 Lituania
@@ -758,6 +757,11 @@ Niger
 Norvegia*
 Paesi Bassi
 Antille olandesi
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maartena
 Perù
 Polonia
 Portogallo
@@ -778,15 +782,10 @@ San Marino
 Senegal
 Serbia
 Singapore
-Siria
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Sudafrica
-Svezia
-Svizzera
 
+10 novembre
+9 dicembre
+22 luglio
 6 ottobre
 16 settembre
 2 aprile
@@ -803,18 +802,12 @@ Svizzera
 16 marzo
 30 aprile
 22 marzo
-11 maggio
-15 giugno
-18 settembre
-28 luglio
-13 ottobre
-13 ottobre
-13 ottobre
-13 ottobre
-13 ottobre
-13 ottobre
-13 ottobre
+22 marzo
+22 marzo
 
+1977 A
+1968 A
+1939 A
 1966 A
 2005 A
 2004 A
@@ -831,18 +824,12 @@ Svizzera
 1931
 1932
 1954
-1970 A
-1934
-1930
-1959
-1960 A
-1960 A
-1960 A
-1960 A
-1960 A
-1960 A
-1960 A
+1954
+1954
 
+8 febbraio
+9 marzo
+20 ottobre
 4 gennaio
 15 dicembre
 1° luglio
@@ -859,18 +846,12 @@ Svizzera
 14 giugno
 29 luglio
 20 giugno
-9 agosto
-13 settembre
-22 febbraio
-26 ottobre
-11 gennaio
-11 gennaio
-11 gennaio
-11 gennaio
-11 gennaio
-11 gennaio
-11 gennaio
+20 giugno
+20 giugno
 
+1978
+1969
+1939
 1967
 2005
 2004
@@ -886,6 +867,53 @@ Svizzera
 1969
 1931
 1932
+1954
+1954
+1954
+
+22 marzo
+22 marzo
+11 maggio
+15 giugno
+18 settembre
+28 luglio
+13 ottobre
+13 ottobre
+13 ottobre
+13 ottobre
+13 ottobre
+13 ottobre
+13 ottobre
+
+1954
+1954
+1970 A
+1934
+1930
+1959
+1960 A
+1960 A
+1960 A
+1960 A
+1960 A
+1960 A
+1960 A
+
+20 giugno
+20 giugno
+9 agosto
+13 settembre
+22 febbraio
+26 ottobre
+11 gennaio
+11 gennaio
+11 gennaio
+11 gennaio
+11 gennaio
+11 gennaio
+11 gennaio
+
+1954
 1954
 1970
 1934
@@ -907,14 +935,6 @@ Svizzera
 25 agosto
 24 novembre
 12 febbraio
-14 agosto
-28 maggio
-9 maggio
-28 aprile
-2 giugno
-29 agosto
-15 marzo
-30 dicembre
 
 1960 A
 1939
@@ -924,14 +944,6 @@ Svizzera
 1965 A
 1930
 1979 S
-1964 S
-1993 S
-2006 S
-1930
-1967 A
-1967 A
-2001 A
-1948
 
 11 gennaio
 5 giugno
@@ -941,14 +953,6 @@ Svizzera
 23 novembre
 22 febbraio
 9 agosto
-20 giugno
-1° gennaio
-25 giugno
-22 febbraio
-31 agosto
-27 novembre
-13 giugno
-1° aprile
 
 1961
 1939
@@ -958,14 +962,6 @@ Svizzera
 1965
 1931
 1965
-1959
-1993
-1991
-1931
-1967
-1967
-2001
-1949
 13
 
 0.311.51
@@ -979,6 +975,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Siria
+Slovacchia
+Slovenia
+Spagna
+Sri Lanka
+Sudafrica
+Svezia
+Svizzera
 Thailandia
 Togo
 Turchia
@@ -986,6 +990,14 @@ Uganda
 Ungheria
 Zimbabwe
 
+14 agosto
+28 maggio
+9 maggio
+28 aprile
+2 giugno
+29 agosto
+15 marzo
+30 dicembre
 6 giugno
 3 ottobre
 21 gennaio
@@ -999,6 +1011,14 @@ Zimbabwe
 
 Entrata in vigore
 
+1964 S
+1993 S
+2006 S
+1930
+1967 A
+1967 A
+2001 A
+1948
 1963 A
 1978 A
 1937 A
@@ -1006,6 +1026,14 @@ Entrata in vigore
 1933
 1998 S
 
+20 giugno
+1° gennaio
+25 giugno
+22 febbraio
+31 agosto
+27 novembre
+13 giugno
+1° aprile
 4 settembre
 1° gennaio
 21 aprile
@@ -1013,6 +1041,14 @@ Entrata in vigore
 12 settembre
 18 aprile
 
+1959
+1993
+1991
+1931
+1967
+1967
+2001
+1949
 1963
 1979
 1937
@@ -1021,7 +1057,7 @@ Entrata in vigore
 1980
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il
-testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle
-Nazioni Unite: http://untreaty.un.org/ oppure ottenenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://untreaty.un.org/ oppure ottenenuto presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.

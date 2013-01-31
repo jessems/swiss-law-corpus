@@ -4,8 +4,8 @@ sr: "0.311.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/1949/1082_1174_1105"
 title: "Internationales Abkommen vom 20. April 1929 zur Bekämpfung der Falschmünzerei (mit Prot.)"
 lang: "de"
-version: "2008-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/1082_1174_1105/20080618/de/pdf-a/fedlex-data-admin-ch-eli-cc-1949-1082_1174_1105-20080618-de-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/1082_1174_1105/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1949-1082_1174_1105-20130201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 5. Oktober 19482
 Schweizerische Ratifikationsurkunde hinterlegt am 30. Dezember 1948
 In Kraft getreten für die Schweiz am 1. April 1949
 
-(Stand am 18. Juni 2008)
+(Stand am 1. Februar 2013)
 
 Seine Majestät der König von Albanien, der Deutsche Reichspräsident,
 der Präsident der Vereinigten Staaten von Amerika, der Bundespräsident
@@ -78,8 +78,7 @@ wer betrügerisch falsches oder verfälschtes Geld in Umlauf bringt;
 
 3.
 
-wer falsches oder verfälschtes Geld, das er als solches erkennt, einführt,
-annimmt oder sich verschafft, um es in Umlauf zu bringen;
+wer falsches oder verfälschtes Geld, das er als solches erkennt, einführt, annimmt oder sich verschafft, um es in Umlauf zu bringen;
 
 4.
 
@@ -87,12 +86,10 @@ wer eine dieser strafbaren Handlungen zu begehen versucht und wer vorsätzlich d
 
 5.
 
-wer betrügerisch Gerätschaften oder andere Gegenstände, die ihrer Beschaffenheit nach zur Fälschung oder Verfälschung von Geld bestimmt sind,
-anfertigt, annimmt oder sich verschafft.
+wer betrügerisch Gerätschaften oder andere Gegenstände, die ihrer Beschaffenheit nach zur Fälschung oder Verfälschung von Geld bestimmt sind, anfertigt, annimmt oder sich verschafft.
 
 Art. 4
-Werden die im Artikel 3 bezeichneten Handlungen in verschiedenen Ländern
-begangen, so soll jede von ihnen als selbständiges Verbrechen gelten.
+Werden die im Artikel 3 bezeichneten Handlungen in verschiedenen Ländern begangen, so soll jede von ihnen als selbständiges Verbrechen gelten.
 Art. 5
 In den Strafbestimmungen gegen die im Artikel 3 bezeichneten Handlungen soll
 zwischen inländischem und ausländischem Geld nicht unterschieden werden; diese
@@ -106,7 +103,7 @@ Gesetzgebung als rückfallbegründend anerkennen.
 
 2
 
-Siehe die Art. 240–244 StGB (SR 311.0).
+Siehe die Art. 240–244 und 247 StGB (SR 311.0).
 Siehe Art. 250 StGB (SR 311.0).
 
 Bekämpfung der Falschmünzerei
@@ -249,9 +246,7 @@ oder durch unmittelbare Zusendung von der Behörde des ersuchenden Landes an den
 c)
 
 durch Vermittlung des diplomatischen oder konsularischen Vertreters des
-ersuchenden Landes im ersuchten Lande; dieser Vertreter sendet das Ersuchen um Rechtshilfe unmittelbar an die zuständige oder an die von der
-Regierung des ersuchten Landes bezeichnete Gerichtsbehörde und erhält
-unmittelbar von dieser Behörde die Schriftstücke über die Erledigung des
+ersuchenden Landes im ersuchten Lande; dieser Vertreter sendet das Ersuchen um Rechtshilfe unmittelbar an die zuständige oder an die von der Regierung des ersuchten Landes bezeichnete Gerichtsbehörde und erhält unmittelbar von dieser Behörde die Schriftstücke über die Erledigung des
 Ersuchens.
 
 In den Fällen a und c soll stets gleichzeitig eine Abschrift des Ersuchens an die
@@ -267,8 +262,7 @@ Wenn nichts anderes vereinbart ist, soll das Rechtshilfeersuchen in der Sprache 
 ersuchenden Behörde abgefasst werden mit der Massgabe, dass das ersuchte Land
 die Beifügung einer von der ersuchenden Behörde beglaubigten Übersetzung in
 seine eigene Sprache verlangen kann.
-Jeder vertragschliessende Teil wird jedem anderen vertragschliessenden Teil
-bekanntgeben, welche der vorerwähnten Arten der Übermittlung von Rechtshilfeersuchen er ihm gestattet.
+Jeder vertragschliessende Teil wird jedem anderen vertragschliessenden Teil bekanntgeben, welche der vorerwähnten Arten der Übermittlung von Rechtshilfeersuchen er ihm gestattet.
 Solange eine solche Bekanntgabe durch einen vertragschliessenden Teil nicht erfolgt
 ist, behält es bei der bisherigen Art der Übermittlung von Rechtshilfeersuchen sein
 Bewenden.
@@ -355,12 +349,10 @@ Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Art. 23
 Die Ratifikation dieses Abkommens durch einen vertragschliessenden Teil oder sein
-Beitritt zu dem Abkommen setzt voraus, dass sich seine Gesetzgebung und der Aufbau seiner Verwaltung im Einklang mit den in dem Abkommen enthaltenen
-Bestimmungen befinden.
+Beitritt zu dem Abkommen setzt voraus, dass sich seine Gesetzgebung und der Aufbau seiner Verwaltung im Einklang mit den in dem Abkommen enthaltenen Bestimmungen befinden.
 Art. 24
 Sofern ein vertragschliessender Teil bei der Unterzeichnung, bei der Ratifikation
-oder bei dem Beitritt nichts anderes erklärt, gelten die Bestimmungen dieses
-Abkommens nicht für seine Kolonien, überseeischen Gebiete, Protektorate oder die
+oder bei dem Beitritt nichts anderes erklärt, gelten die Bestimmungen dieses Abkommens nicht für seine Kolonien, überseeischen Gebiete, Protektorate oder die
 unter seiner Oberhoheit oder seinem Mandat stehenden Gebiete.
 Die vertragschliessenden Teile behalten sich jedoch vor, dem Abkommen nach den
 Bestimmungen der Artikel 21 und 23 für ihre Kolonien, überseeischen Gebiete,
@@ -381,8 +373,7 @@ durch schriftliche Mitteilung an den Generalsekretär des Völkerbunds15 gekünd
 werden, der hiervon alle Mitglieder des Völkerbunds und die im Artikel 20 bezeichneten Nichtmitgliedstaaten in Kenntnis setzt. Die Kündigung wird ein Jahr nach dem
 Tage wirksam, an dem sie der Generalsekretär des Völkerbunds16 erhalten hat; sie
 gilt nur für den vertragschliessenden Teil, der gekündigt hat.
-Art. 28
-Der Generalsekretär des Völkerbunds hat dieses Abkommen am Tage seines Inkrafttretens einzutragen.
+
 14
 15
 16
@@ -397,6 +388,8 @@ Bekämpfung der Falschmünzerei
 
 0.311.51
 
+Art. 28
+Der Generalsekretär des Völkerbunds hat dieses Abkommen am Tage seines Inkrafttretens einzutragen.
 Zu Urkund dessen haben die vorgenannten Bevollmächtigten dieses Abkommen
 unterzeichnet.
 Geschehen in Genf, am zwanzigsten April neunzehnhundertneunundzwanzig, in
@@ -445,8 +438,7 @@ beschuldigt ist.
 3. Die Abordnung der Union der Sozialistischen Sowjetrepubliken behält ihrer
 Regierung hinsichtlich des Artikels 20 das Recht vor, die Ratifikationsurkunde,
 wenn ihr das angezeigt erscheint, einem anderen Signatarstaat mitzuteilen, damit
-dieser eine Abschrift der Urkunde dem Generalsekretär des Völkerbunds zur
-Bekanntgabe an alle Signatar- oder beitretenden Staaten übermittelt.
+dieser eine Abschrift der Urkunde dem Generalsekretär des Völkerbunds zur Bekanntgabe an alle Signatar- oder beitretenden Staaten übermittelt.
 
 10
 
@@ -457,13 +449,11 @@ Bekämpfung der Falschmünzerei
 III. Erklärungen
 Schweiz
 Bei Unterzeichnung des Abkommens hat der Vertreter der Schweiz folgende Erklärung abgegeben:
-«Der Schweizerische Bundesrat kann hinsichtlich der strafrechtlichen
-Bestimmungen des Abkommens keine Verpflichtung übernehmen, solange
+«Der Schweizerische Bundesrat kann hinsichtlich der strafrechtlichen Bestimmungen des Abkommens keine Verpflichtung übernehmen, solange
 nicht die Frage der Einführung eines einheitlichen schweizerischen Strafgesetzbuchs18 in bejahendem Sinne entschieden ist; er weist deshalb darauf
 hin, dass die Ratifikation des Abkommens nicht innerhalb einer bestimmten
 Frist erfolgen kann.
-Der Schweizerische Bundesrat ist jedoch bereit, nach Massgabe seiner
-Zuständigkeit die verwaltungsrechtlichen Bestimmungen des Abkommens
+Der Schweizerische Bundesrat ist jedoch bereit, nach Massgabe seiner Zuständigkeit die verwaltungsrechtlichen Bestimmungen des Abkommens
 durchzuführen, sobald dieses nach Artikel 25 in Kraft tritt.»
 Union der Sozialistischen Sowjetrepubliken
 Bei Unterzeichnung des Abkommens hat der Vertreter der Union der Sozialistischen
@@ -506,13 +496,12 @@ Siehe Fussnote in Art. 21 des Abkommens.
 
 Bekämpfung der Falschmünzerei
 
-Geltungsbereich am 18. Juni 200820
+Geltungsbereich am 1. Februar 201320
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -524,10 +513,11 @@ Bahamas
 Belarus*
 Belgien
 Benin
+Bosnien und Herzegowina
 Brasilien
 Bulgarien
 Burkina Faso
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Ecuador
@@ -544,23 +534,18 @@ Irak
 Irland
 Israel
 Italien
+Kasachstan
 Kenia
 Kolumbien
 Kroatien
 Kuba
 Kuwait
-Lettland
-Libanon
-Liberia
-Litauen
-Luxemburg*
 
 15. Juli
 1957 B
 17. März
 1965 B
-3. Oktober
-2007 B
+3. Oktober 2007 B
 5. Januar
 1982 B
 9. Juli
@@ -571,6 +556,8 @@ Luxemburg*
 1932
 17. März
 1966 B
+27. April
+2009 B
 1. Juli
 1938 B
 22. Mai
@@ -580,8 +567,7 @@ Luxemburg*
 1964 B
 19. Februar
 1931
-3. Oktober
-1933
+3. Oktober 1933
 25. September 1937 B
 30. August
 1930 B
@@ -607,6 +593,7 @@ Luxemburg*
 10. Februar
 1965 B
 27. Dezember 1935
+22. Dezember 2010 B
 10. November 1977 B
 9. Juni
 1932
@@ -614,18 +601,8 @@ Luxemburg*
 13. Juni
 1933
 9. Dezember 1968 B
-22. Juli
-1939 B
-6. Oktober
-1966 B
-16. September 2005 B
-2. April
-2004 B
-14. März
-2002
 
-13. Oktober
-1957
+13. Oktober 1957
 15. Juni
 1965
 1. Januar
@@ -638,6 +615,8 @@ Luxemburg*
 4. September 1932
 15. Juni
 1966
+26. Juli
+2009
 29. September 1938
 22. Februar
 1931
@@ -652,49 +631,38 @@ Luxemburg*
 24. Dezember 1937
 22. Februar
 1931
-10. Oktober
-1970
+10. Oktober 1970
 24. Dezember 1936
 26. Juni
 1958
 9. November 1964
-18. Oktober
-2000
-7. Oktober
-1964
+18. Oktober 2000
+7. Oktober 1964
 17. August
 1931
 1. November 1982
 12. August
 1965
-22. Oktober
-1934
+22. Oktober 1934
 11. Mai
 1965
 26. März
 1936
+22. März
+2011
 8. Februar
 1978
 7. September 1932
-8. Oktober
-1991
+8. Oktober 1991
 11. September 1933
 9. März
 1969
-20. Oktober
-1939
-4. Januar
-1967
-15. Dezember 2005
-1. Juli
-2004
-12. Juni
-2002
 
 20
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1972 1653, 1978 1463, 1982 1941, 2004 4135, 2008 4055 und 2013 701.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -706,11 +674,15 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Lettland
+Libanon
+Liberia
+Litauen
+Luxemburg*
 Malawi
 Malaysia*
 Mali
@@ -720,7 +692,11 @@ Mazedonien
 Mexiko
 Monaco
 Niederlande
-Niederländische Antillen
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Norwegen*
 Österreich
@@ -744,18 +720,15 @@ Spanien
 Sri Lanka
 Südafrika
 Syrien
-Thailand
-Togo
-Tschechische Republik
-Türkei
-Uganda
-Ungarn
-Vatikanstadt
-Vereinigtes Königreich
-Anguilla
-Bermudas
-Britische Jungferninseln
 
+22. Juli
+1939 B
+6. Oktober 1966 B
+16. September 2005 B
+2. April
+2004 B
+14. März
+2002
 18. November 1965 B
 4. Juli
 1972 B
@@ -769,10 +742,45 @@ Britische Jungferninseln
 2005 N
 30. März
 1936 B
-21. Oktober
-1931
+21. Oktober 1931
 30. April
 1932
+22. März
+1954
+22. März
+1954
+
+20. Oktober 1939
+4. Januar
+1967
+15. Dezember 2005
+1. Juli
+2004
+12. Juni
+2002
+16. Februar
+1966
+2. Oktober 1972
+6. April
+1970
+2. August
+1976
+12. März
+1969
+17. November 1991
+28. Juni
+1936
+19. Januar
+1932
+29. Juli
+1932
+20. Juni
+1954
+20. Juni
+1954
+
+22. März
+1954
 22. März
 1954
 5. Mai
@@ -793,8 +801,7 @@ Britische Jungferninseln
 13. Juli
 1931
 3. September 1981
-18. Oktober
-1967 B
+18. Oktober 1967 B
 15. März
 2001 B
 30. Dezember 1948
@@ -816,46 +823,9 @@ Britische Jungferninseln
 1967 B
 14. August
 1964 N
-6. Juni
-1963 B
-3. Oktober
-1978 B
-9. Februar
-1996 N
-21. Januar
-1937 B
-15. April
-1965 B
-14. Juni
-1933
-1. März
-1965 B
-28. Juli
-1959
-13. Oktober
-1960 B
-13. Oktober
-1960 B
-13. Oktober
-1960 B
 
-16. Februar
-1966
-2. Oktober
-1972
-6. April
-1970
-2. August
-1976
-12. März
-1969
-17. November 1991
-28. Juni
-1936
-19. Januar
-1932
-29. Juli
-1932
+20. Juni
+1954
 20. Juni
 1954
 3. August
@@ -872,8 +842,7 @@ Britische Jungferninseln
 1931
 5. Juni
 1939
-11. Oktober
-1931
+11. Oktober 1931
 7. Juli
 1978
 16. Januar
@@ -900,6 +869,71 @@ Britische Jungferninseln
 27. November 1967
 20. Juni
 1959
+
+14
+
+0.311.51
+
+Bekämpfung der Falschmünzerei
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Thailand
+Togo
+Tschechische Republik
+Türkei
+Uganda
+Ungarn
+Vatikanstadt
+Vereinigtes Königreich
+Anguilla
+Bermudas
+Britische Jungferninseln
+Falklandinseln
+Gibraltar
+Montserrat
+Zypern
+
+6. Juni
+3. Oktober
+9. Februar
+21. Januar
+15. April
+14. Juni
+1. März
+28. Juli
+13. Oktober
+13. Oktober
+13. Oktober
+13. Oktober
+13. Oktober
+13. Oktober
+10. Juni
+
+*
+
+Inkrafttreten
+
+1963 B
+1978 B
+1996 N
+1937 B
+1965 B
+1933
+1965 B
+1959
+1960 B
+1960 B
+1960 B
+1960 B
+1960 B
+1960 B
+1965 B
+
 4. September 1963
 1. Januar
 1979
@@ -912,62 +946,24 @@ Britische Jungferninseln
 12. September 1933
 30. Mai
 1965
-26. Oktober
-1959
+26. Oktober 1959
 11. Januar
 1961
 11. Januar
 1961
 11. Januar
 1961
-
-14
-
-0.311.51
-
-Bekämpfung der Falschmünzerei
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Falklandinseln
-Gibraltar
-Montserrat
-Zypern
-
-13. Oktober
-13. Oktober
-13. Oktober
-10. Juni
-
-*
-
-Inkrafttreten
-
-1960 B
-1960 B
-1960 B
-1965 B
-
 11. Januar
+1961
 11. Januar
+1961
 11. Januar
-8. September
-
 1961
-1961
-1961
-1965
+8. September 1965
 
 Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 15
 
