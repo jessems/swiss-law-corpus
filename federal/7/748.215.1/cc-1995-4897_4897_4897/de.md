@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897"
 title: "Verordnung des UVEK vom 18. September 1995 über die Lufttüchtigkeit von Luftfahrzeugen (VLL)"
 short: "VLL"
 lang: "de"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20110401-de-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20130201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des UVEK
 748.215.1
 
 (VLL)
-vom 18. September 1995 (Stand am 1. April 2011)
+vom 18. September 1995 (Stand am 1. Februar 2013)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation2,
@@ -51,7 +51,8 @@ wird.
 
 AS 1995 4897
 1
-Fassung gemäss Ziff. I der V des UVEK vom 20. Sept. 2004 (AS 2004 4271).
+Fassung gemäss Ziff. I der V des UVEK vom 20. Sept. 2004, in Kraft seit 1. Okt. 2004
+(AS 2004 4271).
 2
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
@@ -74,24 +75,24 @@ Luftfahrt
 
 2 Sie gilt nur, soweit nicht gemäss Ziffer 3 des Anhangs zum Abkommen vom
 
-21. Juni 19997 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft8 über den Luftverkehr (Luftverkehrsabkommen) eine der
-folgenden EG-Verordnungen in der für die Schweiz jeweils verbindlichen Fassung
+21. Juni 19997 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr (Luftverkehrsabkommen) eine der
+folgenden Verordnungen in der für die Schweiz jeweils verbindlichen Fassung8
 anwendbar ist:
 a.
 
-Verordnung (EG) Nr. 1592/2002;
+Verordnung (EG) Nr. 2042/20039;
 
 b.
 
-Verordnung (EG) Nr. 2042/2003;
+Verordnung (EG) Nr. 216/200810;
 
 c.
 
-Verordnung (EG) Nr. 1702/2003.
+Verordnung (EU) Nr. 748/201211.12
 
 3 Sie gilt insbesondere für Luftfahrzeuge, die gemäss Anhang II der Verordnung
 
-(EG) Nr. 1592/2002 vom Geltungsbereich der Verordnungen nach Absatz 2 ausgenommen sind.
+(EG) Nr. 216/200813 vom Geltungsbereich der Verordnungen nach Absatz 2 ausgenommen sind.
 Art. 2
 
 Zwischenstaatliche Vereinbarungen
@@ -99,11 +100,49 @@ Zwischenstaatliche Vereinbarungen
 Zwischenstaatliche Vereinbarungen über die Zulassung, Entwicklung und Herstellung von Luftfahrzeugen, Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen bleiben vorbehalten.
 
 2. Kapitel: Entwicklung und Herstellung
-Art. 39
+Art. 314
 
 Lufttüchtigkeitskategorien
 
 1 Luftfahrzeuge werden folgenden Lufttüchtigkeitskategorien zugeteilt:
+
+7
+8
+
+9
+
+10
+
+11
+
+12
+13
+14
+
+2
+
+SR 0.748.127.192.68
+Die für die Schweiz jeweils verbindliche Fassung ist im Anhang zum Luftverkehrsabkommen genannt und kann beim BAZL eingesehen oder bezogen werden. Adresse:
+Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch).
+V (EG) Nr. 2042/2003 der Kommission vom 20. Nov. 2003 über die Aufrechterhaltung
+der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen, Teilen und
+Ausrüstungen und die Erteilung von Genehmigungen für Organisationen und Personen,
+die diese Tätigkeiten ausführen.
+V (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates vom 20. Febr. 2008 zur
+Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, zur Aufhebung der Richtlinie 91/670/EWG des
+Rates, der V (EG) Nr. 1592/2002 und der Richtlinie 2004/36/EG.
+V (EU) Nr. 748/2012 der Kommission vom 3. Aug. 2012 zur Festlegung der Durchführungsbestimmungen für die Erteilung von Lufttüchtigkeits- und Umweltzeugnissen für
+Luftfahrzeuge und zugehörige Produkte, Bau- und Ausrüstungsteile sowie für die Zulassung von Entwicklungs- und Herstellungsbetrieben (Neufassung).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 309).
+Ausdruck gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 309). Diese Änd. ist im ganzen Text berücksichtigt.
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+
+Lufttüchtigkeit von Luftfahrzeugen
+
+748.215.1
 
 a.
 
@@ -116,46 +155,27 @@ der Sonderkategorie, wenn sie nicht oder nicht vollständig den Anforderungen de
 2 Das Bundesamt für Zivilluftfahrt (BAZL) bildet Unterkategorien und gibt diese in
 
 den Technischen Mitteilungen (Art. 50) bekannt.
-Art. 410
+Art. 415
 
-Massgebliche Bestimmungen und Einzelfallregelungen
+Anforderungen
 
-1 Die Entwicklung von Luftfahrzeugen der Standardkategorie sowie ihrer Trieb-
+1 Das BAZL legt im Einzelfall fest:
 
-werke, Propeller, Luftfahrzeugteile und Ausrüstungen richtet sich abweichend von
+a.
 
-7
+die Anforderungen an die Entwicklung von Luftfahrzeugen sowie ihrer
+Triebwerke, Propeller, Luftfahrzeugteile und Ausrüstungen;
 
-8
-9
-10
+b.
 
-2
+die Voraussetzungen für die Anerkennung von Entwicklungsbetriebszulassungen nach Anhang I Teil 21 Hauptabschnitt A Abschnitt J der Verordnung
+(EU) Nr. 748/201216; das BAZL erlässt dazu Richtlinien in Form von Technischen Mitteilungen (Art. 50).
 
-SR 0.748.127.192.68. Die für die Schweiz jeweils verbindliche Fassung ist im Anhang zu
-diesem Abkommen genannt und kann beim BAZL eingesehen oder bezogen werden. Adresse: Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch).
-Heute: Europäische Union
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-
-Lufttüchtigkeit von Luftfahrzeugen
-
-748.215.1
-
-Artikel 4 Absatz 2 der Verordnung (EG) Nr. 1592/200211 nach der Verordnung (EG)
-Nr. 1702/200312.
-2 Die Anforderungen an die Entwicklung von Luftfahrzeugen der Sonderkategorie
-
-sowie an deren Triebwerke, Propeller, Luftfahrzeugteile und Ausrüstungen werden
-vom BAZL im Einzelfall festgelegt und in den Technischen Mitteilungen (Art. 50)
-veröffentlicht.
-3 Die Herstellung von Luftfahrzeugen sowie von deren Triebwerken, Propellern,
+2 Die Herstellung von Luftfahrzeugen sowie von deren Triebwerken, Propellern,
 
 Luftfahrzeugteilen und Ausrüstungen richtet sich nach der Verordnung des UVEK
-vom 5. Februar 198813 über die Luftfahrzeug-Herstellerbetriebe (VLHb).
-Art. 514
+vom 5. Februar 198817 über die Luftfahrzeug-Herstellerbetriebe (VLHb).
+Art. 518
 
 Ausnahmen
 
@@ -166,23 +186,35 @@ Art. 6
 
 Unternehmen im Ausland
 
-Entwicklungs- und Herstellungsarbeiten können mit Zustimmung des BAZL15 an
+Entwicklungs- und Herstellungsarbeiten können mit Zustimmung des BAZL19 an
 Unternehmen im Ausland übertragen werden. Das BAZL kann seine Zustimmung
 mit Auflagen oder Bedingungen verbinden.
 
-3. Kapitel: Zulassung von Luftfahrzeugen
-1. Abschnitt: Grundsatz16
-Art. 717
-Das BAZL stellt aufgrund einer amtlichen Prüfung aus:
-
-11
-12
-13
-14
 15
 16
 17
+18
+19
 
+Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 309).
+Gemäss Ziff. 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+SR 748.127.5
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629). Diese Änd. ist im ganzen Text berücksichtigt.
+
+3
+
+748.215.1
+
+Luftfahrt
+
+3. Kapitel: Zulassung von Luftfahrzeugen
+1. Abschnitt: Grundsatz20
+Art. 721
+Das BAZL stellt aufgrund einer amtlichen Prüfung aus:
 a.
 
 das für die Zulassung eines Baumusters erforderliche Baumusterzeugnis;
@@ -191,35 +223,17 @@ b.
 
 das für die Zulassung eines Luftfahrzeuges zum Verkehr erforderliche Lufttüchtigkeitszeugnis oder die Fluggenehmigung.
 
-Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
-Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
-SR 748.127.5
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629). Diese Änd. ist im ganzen Text berücksichtigt.
-Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-
-3
-
-748.215.1
-
-Luftfahrt
-
-2. Abschnitt: Baumusterzulassung18
-Art. 819
+2. Abschnitt: Baumusterzulassung22
+Art. 823
 Art. 9
 
 Zulassungsverfahren
 
-1 Zulassungsbehörde ist in jedem Fall das BAZL.20
+1 Zulassungsbehörde ist in jedem Fall das BAZL.24
 1bis Das Verfahren für die Zulassung von Luftfahrzeugen der Standardkategorie
 sowie von deren Triebwerken und Propellern richtet sich abweichend von Artikel 4
-Absatz 2 der Verordnung (EG) Nr. 1592/200221 nach der Verordnung (EG)
-Nr. 1702/200322.23
+Absatz 2 der Verordnung (EG) Nr. 216/200825 nach der Verordnung (EG)
+Nr. 1702/200326.27
 2 Das Verfahren für die Zulassung von Luftfahrzeugen der Sonderkategorie sowie
 
 von deren Triebwerken und Propellern wird im Einzelfall vom BAZL festgelegt
@@ -227,6 +241,37 @@ von deren Triebwerken und Propellern wird im Einzelfall vom BAZL festgelegt
 3 Der Antragsteller oder die Antragstellerin hat die für das Zulassungsverfahren
 
 benötigten Unterlagen über die Lufttüchtigkeitsanforderungen selbst zu beschaffen.
+
+20
+21
+22
+23
+24
+25
+26
+27
+
+4
+
+Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit
+1. Aug. 2008 (AS 2008 3629).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+
+Lufttüchtigkeit von Luftfahrzeugen
+
+748.215.1
+
 4 Der Antragsteller oder die Antragstellerin hat dem BAZL alle für die Zulassung
 
 erforderlichen Unterlagen und deren Nachträge kostenlos zuzustellen. Diese sind in
@@ -243,65 +288,59 @@ Lufttüchtigkeitsanforderungen
 
 der Standardkategorie sowie deren Triebwerke und Propeller
 haben grundsätzlich den Lufttüchtigkeitsanforderungen der Verordnung (EG)
-Nr. 1702/200324 zu entsprechen. Als solche gelten namentlich die folgenden Lufttüchtigkeitsanforderungen der EASA25: CS26-22, CS-VLA, CS-23, CS-25, CS-27,
-CS-29, CS-E, CS-P.27
-
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-
-4
-
-Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit 1. Aug.
-2008 (AS 2008 3629).
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
-Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
-Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
-EASA = European Aviation Safety Agency (www.easa.europa.eu)
-CS = Certification Specification: Lufttüchtigkeitsanforderungen der EASA
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-
-Lufttüchtigkeit von Luftfahrzeugen
-
-748.215.1
-
+Nr. 1702/200328 zu entsprechen. Als solche gelten namentlich die folgenden Lufttüchtigkeitsanforderungen der EASA29: CS30-22, CS-VLA, CS-23, CS-25, CS-27,
+CS-29, CS-E, CS-P.31
 2 Für Luftfahrzeuge der Sonderkategorie sowie für deren Triebwerke und Propeller
 
 legt das BAZL die anwendbaren Lufttüchtigkeitsanforderungen in den Technischen
-Mitteilungen (Art. 50) fest.28
+Mitteilungen (Art. 50) fest.32
 3 Das BAZL kann ausländische Lufttüchtigkeitsanforderungen anerkennen; es kann
 
-diese mit zusätzlichen Anforderungen ergänzen. Entsprechende ausländische Lufttüchtigkeitsanforderungen sind namentlich FAR29 23, FAR 25, FAR 27 und
-FAR 29.30
+diese mit zusätzlichen Anforderungen ergänzen. Entsprechende ausländische Lufttüchtigkeitsanforderungen sind namentlich FAR33 23, FAR 25, FAR 27 und
+FAR 29.34
 4 Der Antragsteller oder die Antragstellerin hat durch Berichte und Versuche nach-
 
 zuweisen, dass die Lufttüchtigkeitsanforderungen erfüllt sind. Das BAZL kann
 zusätzlich Kontrollen, Berechnungen oder Versuche am Boden und in der Luft verlangen oder, nach Anhörung des Antragstellers, selbst durchführen oder durch Dritte
 durchführen lassen.
-Art. 10a31
+Art. 10a35
 
 Ausnahmen
 
 Das BAZL kann von den Zulassungsverfahren und den Lufttüchtigkeitsanforderungen für Luftfahrzeuge der Standardkategorie abweichen, wenn eine ausländische
 Behörde für ein Luftfahrzeug, das ihrer Aufsicht untersteht, eine Zulassung nach
 anderen Verfahren oder Lufttüchtigkeitsanforderungen begehrt.
+28
+29
+30
+31
+32
+33
+34
+35
 
-3. Abschnitt: Zulassung zum Verkehr32
-Art. 10b33
+Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+EASA = European Aviation Safety Agency (www.easa.europa.eu)
+CS = Certification Specification: Lufttüchtigkeitsanforderungen der EASA
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+FAR = Federal Aviation Regulation: Anforderungen der FAA (Federal Aviation
+Administration der Vereinigten Staaten von Amerika; www.faa.gov).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+
+5
+
+748.215.1
+
+Luftfahrt
+
+3. Abschnitt: Zulassung zum Verkehr36
+Art. 10b37
 
 Lufttüchtigkeitszeugnis und Fluggenehmigung
 
@@ -313,33 +352,7 @@ Lufttüchtigkeit ab, so erfolgt die Zulassung mit Erteilung einer Fluggenehmigun
 2 Bei Luftfahrzeugen der Sonderkategorie erfolgt die Zulassung zum Verkehr mit
 
 Erteilung einer Fluggenehmigung.
-
-28
-29
-30
-31
-32
-33
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-FAR = Federal Aviation Regulation: Anforderungen der FAA (Federal Aviation
-Administration der Vereinigten Staaten von Amerika; www.faa.gov).
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-
-5
-
-748.215.1
-Art. 1134
-
-Luftfahrt
+Art. 1138
 
 Zulassungsbereich und Auflagen für den Betrieb
 
@@ -361,16 +374,40 @@ Anerkennung ausländischer Export-Lufttüchtigkeitszeugnisse
 
 schweizerischen Lufttüchtigkeitszeugnisses oder einer schweizerischen Fluggenehmigung ein vom Exportstaat ausgestelltes Export-Lufttüchtigkeitszeugnis oder
 gleichwertige Unterlagen anerkennen. Abweichungen vom Baumuster müssen darin
-vermerkt sein.35
+vermerkt sein.39
 2 Die Gültigkeitsdauer eines ausländischen Export-Lufttüchtigkeitszeugnisses richtet
 
 sich nach den zwischenstaatlichen Vereinbarungen. Fehlen solche, so entscheidet
 das BAZL über die Gültigkeitsdauer des ausländischen Zeugnisses.
 3 Das BAZL kann nach Ablauf der Gültigkeitsdauer eines ausländischen Export-
 
-Lufttüchtigkeitszeugnisses die Durchführung besonderer Instandhaltungsarbeiten36
+Lufttüchtigkeitszeugnisses die Durchführung besonderer Instandhaltungsarbeiten40
 verlangen.
-Art. 1337
+
+36
+37
+38
+39
+40
+
+6
+
+Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629). Diese Änd. ist im ganzen Text berücksichtigt.
+
+Lufttüchtigkeit von Luftfahrzeugen
+
+748.215.1
+
+Art. 1341
 Art. 14
 
 Mindestausrüstung der Luftfahrzeuge
@@ -379,37 +416,17 @@ Das BAZL legt im Einzelfall für die vorgesehene Einsatzart die Mindestausrüstu
 eines Luftfahrzeuges fest, soweit diese nicht aus den Lufttüchtigkeitsanforderungen
 hervorgeht (Technische Mitteilung, Art. 50).
 
-34
-35
-36
-37
-
-6
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629). Diese Änd. ist im ganzen Text berücksichtigt.
-Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit 1. Aug.
-2008 (AS 2008 3629).
-
-Lufttüchtigkeit von Luftfahrzeugen
-
-748.215.1
-
-4. Kapitel: Zulassung von Luftfahrzeugteilen und Ausrüstungen38
+4. Kapitel: Zulassung von Luftfahrzeugteilen und Ausrüstungen42
 Art. 15
 
-Zulassungsverfahren39
+Zulassungsverfahren43
 
 1 Das Verfahren für die Zulassung von Luftfahrzeugteilen und von Ausrüstungen
 
 entspricht grundsätzlich den Verfahren für die Zulassung von Luftfahrzeugen
-(3. Kap. 2. Abschn.).40
+(3. Kap. 2. Abschn.).44
 1bis Luftfahrzeugteile und Ausrüstungen müssen dem in der Luftfahrtindustrie anerkannten Standard entsprechen. Als anerkannter Standard gelten insbesondere die
-Normen DIN, TSO, JTSO, ETSO, MIL Spec, AN, MS und NAS.41
+Normen DIN, TSO, JTSO, ETSO, MIL Spec, AN, MS und NAS.45
 2 Luftfahrzeugteile, die Bestandteil eines Luftfahrzeuges sind, werden in der Regel
 
 zusammen mit dem betreffenden Baumuster des Luftfahrzeuges zugelassen. Die
@@ -425,32 +442,21 @@ Lufttüchtigkeitsanforderungen
 1 Für
 
 die Lufttüchtigkeitsanforderungen für Luftfahrzeugteile und Ausrüstungen
-gelten sinngemäss Artikel 10 sowie die Standards gemäss Artikel 15 Absatz 1bis.42
+gelten sinngemäss Artikel 10 sowie die Standards gemäss Artikel 15 Absatz 1bis.46
 
 2 Für die Zulassung radioelektrischer Sende- und Empfangsanlagen bleiben beson-
 
 dere Bestimmungen vorbehalten.
-Art. 17
 
-Zulassung des Baumusters eines Luftfahrzeugteils oder
-einer Ausrüstung43
-
-1 Das BAZL kann die Erfüllung der Lufttüchtigkeitsanforderungen eines Luftfahr-
-
-zeugteils oder einer Ausrüstung in einem Baumusterzeugnis und einem zugehörigen
-Gerätekennblatt bestätigen.44
-2 Das Verfahren zur Erteilung oder Anerkennung eines Baumusterzeugnisses richtet
-
-sich sinngemäss nach den Artikeln 9 und 10.
-
-38
-39
-40
 41
 42
 43
 44
+45
+46
 
+Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit
+1. Aug. 2008 (AS 2008 3629).
 Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
 (AS 2008 3629).
 Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
@@ -461,23 +467,30 @@ Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug.
 (AS 2008 3629).
 Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
 (AS 2008 3629).
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
 
 7
 
 748.215.1
+Art. 17
 
 Luftfahrt
 
+Zulassung des Baumusters eines Luftfahrzeugteils oder
+einer Ausrüstung47
+
+1 Das BAZL kann die Erfüllung der Lufttüchtigkeitsanforderungen eines Luftfahr-
+
+zeugteils oder einer Ausrüstung in einem Baumusterzeugnis und einem zugehörigen
+Gerätekennblatt bestätigen.48
+2 Das Verfahren zur Erteilung oder Anerkennung eines Baumusterzeugnisses richtet
+
+sich sinngemäss nach den Artikeln 9 und 10.
 3 Teile, für die ein Baumusterzeugnis ausgestellt wurde, müssen mit den zugehöri-
 
 gen Baumusterunterlagen übereinstimmen. Abweichungen sind vom BAZL zu genehmigen.
 Art. 18
 
-Verwendung von Luftfahrzeugteilen und Ausrüstungen45
+Verwendung von Luftfahrzeugteilen und Ausrüstungen49
 
 1 Luftfahrzeugteile, die nach Artikel 15 Absatz 2 oder 3 einer Baumusterprüfung
 
@@ -488,11 +501,11 @@ sie neu sind, sachgemäss gelagert und soweit erforderlich unterhalten worden si
 
 b.
 
-für sie eine Freigabebescheinigung46 ausgestellt worden ist.
+für sie eine Freigabebescheinigung50 ausgestellt worden ist.
 
 2 Die übrigen Luftfahrzeugteile und Ausrüstungen dürfen verwendet werden, wenn
 
-sie den anwendbaren Lufttüchtigkeitsanforderungen entsprechen und wenn sie:47
+sie den anwendbaren Lufttüchtigkeitsanforderungen entsprechen und wenn sie:51
 a.
 
 neu sind und sachgemäss gelagert worden sind; oder
@@ -506,17 +519,35 @@ Art. 19
 
 Technische Akten
 
-1 Der Halter oder die Halterin oder die mit der Instandhaltung48 betraute Person
+1 Der Halter oder die Halterin oder die mit der Instandhaltung52 betraute Person
 
 muss für jedes Luftfahrzeug sowie für Triebwerke und Propeller die Technischen
 Akten führen. Diese enthalten in der Regel folgende Unterlagen und Angaben:
-
-45
-46
 47
 48
+49
+50
+51
+52
 
 8
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629). Diese Änd. ist im ganzen Text berücksichtigt.
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629). Diese Änd. ist im ganzen Text berücksichtigt.
+
+Lufttüchtigkeit von Luftfahrzeugen
+
+748.215.1
 
 a.
 
@@ -535,28 +566,12 @@ d.
 
 die Bestätigung der ausgeführten Lufttüchtigkeitsanweisungen (Art. 26);
 
-e.
-
-die Freigabebescheinigungen;
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629). Diese Änd. ist im ganzen Text berücksichtigt.
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629). Diese Änd. ist im ganzen Text berücksichtigt.
-
-Lufttüchtigkeit von Luftfahrzeugen
-
-748.215.1
-
-f.49 die Kontrollen über laufzeitbegrenzte Luftfahrzeugteile und Ausrüstungen;
-g.50 das Lufttüchtigkeitsfolgezeugnis oder den Prüfbericht.
+e.53 die Freigabebescheinigungen und die zugehörigen Arbeitsberichte;
+f.54 die Kontrollen über laufzeitbegrenzte Luftfahrzeugteile und Ausrüstungen;
+g.55 das Lufttüchtigkeitsfolgezeugnis oder den Prüfbericht.
 2 Das BAZL kann verlangen, dass auch für andere Luftfahrzeugteile und Ausrüstun-
 
-gen Technische Akten zu führen sind.51
+gen Technische Akten zu führen sind.56
 3 Die Aufzeichnungen in den Technischen Akten sowie die Meldungen betreffend
 
 die Behebung von technischen Störungen und Mängeln (Art. 29) an das BAZL
@@ -571,7 +586,7 @@ Flugreisebuch oder ein gleichwertiges, vom BAZL anerkanntes Dokument zu führen.
 2 Die
 
 Besatzung nimmt die Eintragungen spätestens nach dem letzten Flug des
-betreffenden Tages vor und bestätigt sie mit der Unterschrift. …52
+betreffenden Tages vor und bestätigt sie mit der Unterschrift. …57
 
 3 Für Segelflugzeuge ist eine Flugstundenkontrolle, für Freiballone ein Fahrtenbuch
 zu führen.
@@ -583,7 +598,30 @@ Ergänzende Richtlinien
 
 Das BAZL kann ergänzende Richtlinien über die Form, das Führen und Aufbewahren der Technischen Akten, des Flugreisebuches und der ähnlichen Unterlagen
 erlassen (Technische Mitteilung, Art. 50).
+
+53
+54
+55
+56
+57
+
+Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 309).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Satz aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit
+1. Aug. 2008 (AS 2008 3629).
+
+9
+
+748.215.1
 Art. 22
+
+Luftfahrt
 
 Unterlagen an Bord
 
@@ -594,39 +632,21 @@ a.
 
 das Eintragungszeugnis;
 
-b.53 das Lufttüchtigkeitszeugnis oder die Fluggenehmigung mit dem Anhang
+b.58
+
+das Lufttüchtigkeitszeugnis oder die Fluggenehmigung mit dem Anhang
 «Zulassungsbereich»; für Schleppflugzeuge zusätzlich das Schlepptüchtigkeitszeugnis;
 
-49
-50
-51
-52
-53
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Satz aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit
-1. Aug. 2008 (AS 2008 3629).
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-
-9
-
-748.215.1
-
-Luftfahrt
-
-bbis.54das gültige Lufttüchtigkeits-Folgezeugnis (Airworthiness Review Certificate) oder die gültige Prüfbestätigung über die Kontrolle der Lufttüchtigkeit;
+bbis.59das gültige Lufttüchtigkeits-Folgezeugnis (Airworthiness Review Certificate) oder die gültige Prüfbestätigung über die Kontrolle der Lufttüchtigkeit;
 c.
 
 das Lärmzeugnis, wenn ein solches vorgeschrieben ist;
 
-d.55 der Nachweis der Versicherung der Haftpflicht gegenüber Dritten auf der
+d.60
+
+der Nachweis der Versicherung der Haftpflicht gegenüber Dritten auf der
 Erde und, sofern vorgeschrieben, der Nachweis der Versicherung der Haftpflicht gegenüber Reisenden;
+
 e.
 
 die «Konzession für Flugzeugstation» für Luftfahrzeuge, die mit radioelektrischen Empfangs- und Sendeanlagen ausgerüstet sind;
@@ -635,39 +655,33 @@ f.
 
 das Flughandbuch;
 
-g.56 das Flugreisebuch oder gleichwertige Unterlagen, einschliesslich Freigabebescheinigungen;
-h.57 die vom Hersteller herausgegebene oder eine vom Halter oder der Halterin
+g.61
+
+das Flugreisebuch oder gleichwertige Unterlagen, einschliesslich Freigabebescheinigungen;
+
+h.62 die vom Hersteller herausgegebene oder eine vom Halter oder der Halterin
 erstellte Prüfliste (Check List).
-2 …58
+2 …63
 3 In speziellen Fällen, wie insbesondere für Luftfahrzeuge im Zulassungsverfahren,
 
-bestimmt das BAZL die mitzuführenden Bordpapiere und Unterlagen im Einzelfall.59
+bestimmt das BAZL die mitzuführenden Bordpapiere und Unterlagen im Einzelfall.64
 
-6. Kapitel: Aufrechterhaltung der Lufttüchtigkeit60
-1. Abschnitt: Verantwortung des Halters oder der Halterin
-Art. 2361
-1 Der Halter oder die Halterin eines Luftfahrzeuges ist für die Aufrechterhaltung der
-
-Lufttüchtigkeit des Luftfahrzeuges verantwortlich.
-2 Er oder sie muss sicherstellen, dass das Luftfahrzeug entsprechend den massge-
-
-benden Instandhaltungsanforderungen instand gehalten und der vorgeschriebenen
-periodischen Überprüfung der Lufttüchtigkeit unterzogen wird.
-
-54
-55
-56
-57
 58
 59
 60
 61
+62
+63
+64
 
 10
 
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
 Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
 (AS 2008 3629).
-Fassung gemäss Ziff. I der V des UVEK vom 8. Aug. 2005 (AS 2005 4197).
+Fassung gemäss Ziff. I der V des UVEK vom 8. Aug. 2005, in Kraft seit 5. Sept. 2005
+(AS 2005 4197).
 Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
 (AS 2008 3629).
 Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
@@ -676,19 +690,26 @@ Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit
 1. Aug. 2008 (AS 2008 3629).
 Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
 (AS 2008 3629).
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
 
 Lufttüchtigkeit von Luftfahrzeugen
 
 748.215.1
 
-2. Abschnitt: Instandhaltung im Allgemeinen62
+6. Kapitel: Aufrechterhaltung der Lufttüchtigkeit65
+1. Abschnitt: Verantwortung des Halters oder der Halterin
+Art. 2366
+1 Der Halter oder die Halterin eines Luftfahrzeuges ist für die Aufrechterhaltung der
+
+Lufttüchtigkeit des Luftfahrzeuges verantwortlich.
+2 Er oder sie muss sicherstellen, dass das Luftfahrzeug entsprechend den massge-
+
+benden Instandhaltungsanforderungen instand gehalten und der vorgeschriebenen
+periodischen Überprüfung der Lufttüchtigkeit unterzogen wird.
+
+2. Abschnitt: Instandhaltung im Allgemeinen67
 Art. 24
 
-Für die Inverkehrsetzung erforderliche Instandhaltung63
+Für die Inverkehrsetzung erforderliche Instandhaltung68
 
 1 Ein Luftfahrzeug darf unter Vorbehalt von Artikel 41 nur in Verkehr gesetzt wer-
 
@@ -700,7 +721,7 @@ worden sind;
 
 b.
 
-der vom BAZL festgelegte jährliche Mindestinstandhaltung64 durchgeführt
+der vom BAZL festgelegte jährliche Mindestinstandhaltung69 durchgeführt
 worden ist;
 
 c.
@@ -716,7 +737,35 @@ worden sind;
 
 e.
 
-eine gültige Freigabebescheinigung nach Artikel 37 vorliegt.
+eine gültige Freigabebescheinigung nach Artikel 37 vorliegt;
+
+f.70 eine gültige Bestätigung des BAZL über die Kontrolle der Lufttüchtigkeit
+vorliegt.
+65
+66
+67
+68
+69
+70
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 309).
+Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629). Diese Änd. ist im ganzen Text berücksichtigt.
+Eingefügt durch Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 309).
+
+11
+
+748.215.1
+
+Luftfahrt
 
 2 Sind die Voraussetzungen für die Inverkehrsetzung nicht mehr erfüllt, so muss der
 
@@ -724,22 +773,15 @@ Halter oder die Halterin dafür sorgen, dass die Besatzungen davon in Kenntnis
 gesetzt werden.
 3 Ein Triebwerk, Propeller, Luftfahrzeugteil oder eine Ausrüstung darf nur verwen-
 
-det werden, wenn:65
+det werden, wenn:71
 a.
 
 die erforderlichen Instandhaltungsarbeiten ordnungsgemäss durchgeführt
 worden sind;
 
-b.66 nach technischen Störungen, Mängeln oder Beanspruchungen, welche die
+b.72 nach technischen Störungen, Mängeln oder Beanspruchungen, welche die
 Verwendbarkeit in Frage stellen, eine Überprüfung des Triebwerks, Propellers, Luftfahrzeugteils oder der Ausrüstung durch eine dazu berechtigte Person erfolgt ist und diese Überprüfung ergeben hat, dass die Verwendbarkeit
 nicht beeinträchtigt ist;
-
-62
-63
-64
-65
-66
-
 c.
 
 vom BAZL festgestellte Mängel innerhalb der festgelegten Frist behoben
@@ -749,23 +791,7 @@ d.
 
 eine Freigabebescheinigung vorliegt, soweit eine solche nach Artikel 37 vorgeschrieben ist.
 
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629). Diese Änd. ist im ganzen Text berücksichtigt.
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-
-11
-
-748.215.1
 Art. 25
-
-Luftfahrt
 
 Grundlagen der Instandhaltung
 
@@ -773,14 +799,23 @@ Grundlagen der Instandhaltung
 
 in Übereinstimmung mit den für die Aufrechterhaltung der Lufttüchtigkeit oder
 Verwendbarkeit massgebenden, nachgeführten Instandhaltungsunterlagen instand
-gehalten werden.67
+gehalten werden.73
 2 Als Instandhaltungsunterlagen, die für die Aufrechterhaltung der Lufttüchtigkeit
 
-oder Verwendbarkeit verbindlich sind, gelten insbesondere:68
+oder Verwendbarkeit verbindlich sind, gelten insbesondere:74
+
+71
+72
+73
+74
+75
+
+12
+
 a.
 
 die
-Instandhaltungspläne69
+Instandhaltungspläne75
 (Maintenance
 Review
 Board
@@ -792,19 +827,29 @@ die vom Inhaber des Baumusterzeugnisses festgelegten oder empfohlenen
 Betriebszeiten; das BAZL kann im Einzelfall Ausnahmen und Toleranzen
 von den Betriebszeiten festlegen (Technische Mitteilung, Art. 50);
 
-c.70 die vom Inhaber des Baumusterzeugnisses herausgegebenen Instandhaltungsprogramme, Arbeitsanleitungen, Kontrollblätter und Reparaturanweisungen; das BAZL kann im Einzelfall Ausnahmen und Toleranzen von den
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+
+Lufttüchtigkeit von Luftfahrzeugen
+
+748.215.1
+
+c.76 die vom Inhaber des Baumusterzeugnisses herausgegebenen Instandhaltungsprogramme, Arbeitsanleitungen, Kontrollblätter und Reparaturanweisungen; das BAZL kann im Einzelfall Ausnahmen und Toleranzen von den
 Instandhaltungsprogrammen festlegen (Technische Mitteilungen, Art. 50);
 d.
 
 die Lufttüchtigkeitsanweisungen und die weiteren Weisungen des BAZL;
 
-e.
-
-die vom BAZL genehmigten Instandhaltungsprogramme71 der Luftverkehrsunternehmen.
-
-3 Erweisen sich die Instandhaltungsunterlagen72 des Inhabers des Baumusterzeugnis-
-
-ses als ungenügend, so kann das BAZL verlangen, dass sie geändert oder ergänzt
+e.77 die vom BAZL genehmigten Instandhaltungsprogramme.
+3 Erweisen sich die Instandhaltungsunterlagen78 des Inhabers des Baumusterzeugnisses als ungenügend, so kann das BAZL verlangen, dass sie geändert oder ergänzt
 werden.
 4 Sind für Reparaturarbeiten oder andere Instandhaltungsarbeiten keine Mindestin-
 
@@ -815,37 +860,8 @@ so gelten die Artikel 42–47 sinngemäss.
 
 ihr vom BAZL zugestellten Weisungen und Richtlinien dem Instandhaltungsbetrieb
 oder Unterhaltspersonal und gegebenenfalls dem Flugbetriebsunternehmen zur
-Verfügung stellen.73
-67
-68
-69
-70
-71
-72
-73
-
-12
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-
-Lufttüchtigkeit von Luftfahrzeugen
-
+Verfügung stellen.79
 Art. 26
-
-748.215.1
 
 Lufttüchtigkeitsanweisungen
 
@@ -862,16 +878,42 @@ Art der Instandhaltungsarbeiten
 
 1 Das
 
-BAZL erlässt Richtlinien (Technische Mitteilung, Art. 50) für die Unterscheidung zwischen:74
-a.75 komplexen und nicht komplexen Instandhaltungsarbeiten;
+BAZL erlässt Richtlinien (Technische Mitteilung, Art. 50) für die Unterscheidung zwischen:80
+a.81 komplexen und nicht komplexen Instandhaltungsarbeiten;
+
+76
+77
+78
+79
+80
+81
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 309).
+Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+
+13
+
+748.215.1
 b.
+
+Luftfahrt
 
 Instandhaltungsarbeiten und Bereitstellungsarbeiten.
 
 2 Das BAZL legt den Umfang der jährlichen Mindestinstandhaltung (Annual Inspec-
 
 tion) im Einzelfall fest (Technische Mitteilung, Art. 50).
-Art. 2876
+Art. 2882
 
 Einbau von Triebwerken, Propellern, Luftfahrzeugteilen und
 Ausrüstungen
@@ -893,42 +935,38 @@ gel oder anormale Beanspruchungen festgestellt, so muss die Besatzung diese im
 Flugreisebuch oder in einem gleichwertigen Dokument eintragen und dem Halter
 oder der Halterin oder der dafür bezeichneten Stelle unverzüglich melden. Ist nichts
 zu beanstanden, muss die Besatzung dies ebenfalls eintragen.
-2 …77
-74
-75
-76
-77
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit 1. Aug.
-2008 (AS 2008 3629).
-
-13
-
-748.215.1
-
-Luftfahrt
-
+2 …83
 3 Der Halter oder die Halterin oder die dafür bezeichnete Stelle muss dem BAZL
 
 erhebliche technische Störungen, Mängel und anormale Beanspruchungen unverzüglich melden. Das BAZL erlässt darüber Richtlinien (Technische Mitteilung, Art. 50).
 
-4. Abschnitt: 78
+4. Abschnitt: 84
 Instandhaltung von Luftfahrzeugen im gewerbsmässigen Einsatz
 Art. 30
 Die Anforderungen an die Durchführung von Instandhaltungsarbeiten für Luftfahrzeuge im gewerbsmässigen Einsatz richten sich nach den Vorschriften über den
 Betrieb von Luftfahrzeugen im gewerbsmässigen Luftverkehr.
 
-…
+82
+83
+84
+
+14
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit
+1. Aug. 2008 (AS 2008 3629).
+Ursprünglich Kapitel 7 und Abschnitt 1. Fassung gemäss Ziff. I der V des UVEK vom
+14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3629).
+
+Lufttüchtigkeit von Luftfahrzeugen
+
+748.215.1
+
 Art. 31
 Aufgehoben
 
-5. Abschnitt:79 Instandhaltung für andere Luftfahrzeuge
+5. Abschnitt:85 Instandhaltung für andere Luftfahrzeuge
 Art. 32
 
 Flugzeuge, Helikopter und Motorsegelflugzeuge
@@ -936,21 +974,25 @@ Flugzeuge, Helikopter und Motorsegelflugzeuge
 1 Die Anforderungen an die Instandhaltung von Flugzeugen der Standardkategorie
 
 mit einer höchstzulässigen Startmasse von 5700 kg und mehr sowie für mehrmotorige Helikopter der Standardkategorie werden durch das BAZL im Einzelfall festgelegt.
-2 Komplexe Instandhaltungsarbeiten an den übrigen Flugzeugen, Helikoptern und
+2 Komplexe
 
-Motorsegelflugzeugen sowie jegliche Instandhaltungsarbeiten an Luftfahrzeugen,
-die regelmässig zu Schulungszwecken verwendet werden, müssen in einem Instandhaltungsbetrieb gemäss der Verordnung des UVEK vom 19. März 200480 über
-Luftfahrzeug-Instandhaltungsbetriebe (VLIb) ausgeführt oder bescheinigt werden.
-Das BAZL kann auf Gesuch Ausnahmen bewilligen.
-3 Übrige nicht komplexe Instandhaltungsarbeiten an Flugzeugen, Helikoptern und
+Instandhaltungsarbeiten an den übrigen Flugzeugen, an Motorsegelflugzeugen mit einer höchstzulässigen Startmasse von mehr als 1200 kg und an
+Helikoptern sowie jegliche Instandhaltungsarbeiten an Luftfahrzeugen, die regelmässig zu Schulungszwecken verwendet werden, müssen in einem Instandhaltungsbetrieb gemäss der Verordnung des UVEK vom 19. März 200486 über LuftfahrzeugInstandhaltungsbetriebe (VLIb) ausgeführt oder bescheinigt werden. Das BAZL
+kann auf Gesuch Ausnahmen bewilligen.87
 
-Motorsegelflugzeugen dürfen ausgeführt oder bescheinigt werden durch:
+3 Komplexe Instandhaltungsarbeiten an Flugzeugen und Motorsegelflugzeugen bis
 
-78
-79
-80
+zu einer höchstzulässigen Startmasse von 1200 kg sowie alle übrigen nicht komplexen Instandhaltungsarbeiten an Flugzeugen und Helikoptern dürfen ausgeführt oder
+bescheinigt werden durch:88
 
-14
+85
+86
+87
+88
+89
+90
+91
+92
 
 a.
 
@@ -959,29 +1001,33 @@ einen Instandhaltungsbetrieb gemäss VLIb;
 b.
 
 das Luftfahrzeug-Instandhaltungspersonal, soweit dieses:
+1. nach Anhang III der Verordnung (EG) Nr. 2042/200389 oder der Verordnung vom 25. August 200090 über das Luftfahrzeug-Instandhaltungspersonal (VLIp) dazu berechtigt ist, und
+2. über die erforderlichen Instandhaltungsunterlagen, Werkzeuge und Einrichtungen verfügt;
 
-Ursprünglich Kapitel 7 und Abschnitt 1. Fassung gemäss Ziff. I der V des UVEK vom
-14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3629).
+c.
+
+die Herstellerbetriebe, soweit sie gemäss ihrer Herstellerbetriebsbewilligung
+nach der Verordnung (EG) Nr. 1702/200391 oder nach Artikel 17 Absatz 1
+Buchstabe b VLHb92 berechtigt sind.
+
 Ursprünglich Abschnitt 3. Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in
 Kraft seit 1. Aug. 2008 (AS 2008 3629).
 SR 748.127.4
+Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 309).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 309).
+Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+SR 748.127.2
+Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+SR 748.127.5
 
-Lufttüchtigkeit von Luftfahrzeugen
-
-1.
-2.
-c.
+15
 
 748.215.1
-
-nach Anhang III der Verordnung (EG) Nr. 2042/200381 oder der Verordnung vom 25. August 200082 über das Luftfahrzeug-Instandhaltungspersonal (VLIp) dazu berechtigt ist, und
-über die erforderlichen Instandhaltungsunterlagen, Werkzeuge und Einrichtungen verfügt;
-
-die Herstellerbetriebe, soweit sie gemäss ihrer Herstellerbetriebsbewilligung
-nach der Verordnung (EG) Nr. 1702/200383 oder nach Artikel 17 Absatz 1
-Buchstabe b VLHb84 berechtigt sind.
-
 Art. 33
+
+Luftfahrt
 
 Segelflugzeuge, Segelflugzeuge mit Klapptriebwerken,
 Luftschiffe und Ballone
@@ -993,14 +1039,18 @@ Klapptriebwerken, Luftschiffen und Ballonen dürfen ausgeführt oder bescheinigt
 werden durch:
 a.
 
-einen Instandhaltungsbetrieb gemäss VLIb85;
+einen Instandhaltungsbetrieb gemäss VLIb93;
 
 b.
 
 die Herstellerbetriebe, soweit sie gemäss ihrer Herstellerbetriebsbewilligung
-nach der Verordnung (EG) Nr. 1702/200386 oder nach Artikel 17 Absatz 1
-Buchstabe b VLHb87 berechtigt sind.
+nach der Verordnung (EG) Nr. 1702/200394 oder nach Artikel 17 Absatz 1
+Buchstabe b VLHb95 berechtigt sind;
 
+c.96 das Luftfahrzeug-Instandhaltungspersonal, soweit dieses:
+1. nach Anhang III der Verordnung (EG) Nr. 2042/200397 oder nach
+VLIp98 dazu berechtigt ist; und
+2. über die erforderlichen Instandhaltungsunterlagen, Werkzeuge und Einrichtungen verfügt.
 2 Nicht komplexe Instandhaltungsarbeiten an Segelflugzeugen, Segelflugzeugen mit
 
 Klapptriebwerken, Luftschiffen und Ballonen dürfen ausgeführt oder bescheinigt
@@ -1013,8 +1063,8 @@ Kenntnisse, Instandhaltungsunterlagen, Werkzeuge und Einrichtungen verfügen;
 b.
 
 das Luftfahrzeug-Instandhaltungspersonal, soweit dieses:
-1. nach Anhang III der Verordnung (EG) Nr. 2042/200388 oder nach
-VLIp89 dazu berechtigt ist, und
+1. nach Anhang III der Verordnung (EG) Nr. 2042/200399 oder nach
+VLIp100 dazu berechtigt ist, und
 2. über die erforderlichen Instandhaltungsunterlagen, Werkzeuge und Einrichtungen verfügt;
 
 c.
@@ -1028,81 +1078,86 @@ nach der Verordnung (EG) Nr. 1702/2003 oder nach Artikel 17 Absatz 1
 Buchstabe b VLHb dazu berechtigt sind.
 
 3 Artikel 34 Absatz 4 ist sinngemäss anwendbar.
-81
-82
-83
-84
-85
-86
-87
-88
-89
 
-Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
-SR 748.127.2
-Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
-SR 748.127.5
+93
+94
+95
+96
+
 SR 748.127.4
 Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
 SR 748.127.5
-Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+Eingefügt durch Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 309).
+97
+Gemäss Ziff. 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+98
 SR 748.127.2
+99
+Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+100 SR 748.127.2
 
-15
+16
 
-748.215.1
+Lufttüchtigkeit von Luftfahrzeugen
+
 Art. 34
 
-Luftfahrt
+748.215.1
 
 Sonderfälle
 
-1 Das BAZL kann einen nach der Verordnung (EG) Nr. 2042/200390 für die Instand-
+1 Das BAZL kann einen nach der Verordnung (EG) Nr. 2042/2003101 für die In-
 
-haltung von Luftfahrzeugen berechtigten Instandhaltungsbetrieb dazu ermächtigen,
-Instandhaltungsarbeiten an Luftfahrzeugen, welche nicht in den Geltungsbereich der
-Verordnung (EG) Nr. 1592/200291 fallen, nach dieser Verordnung durchzuführen
-und zu bescheinigen, sofern die Arbeiten entsprechend einem vom BAZL bewilligten nationalen Anhang zum gemäss der Verordnung (EG) Nr. 2042/2003 genehmigten Instandhaltungsbetriebshandbuch (MOE/MOM) durchgeführt und bescheinigt werden. Das BAZL kann in den Technischen Mitteilungen nach Artikel 50
-Richtlinien erlassen.
+standhaltung von Luftfahrzeugen berechtigten Instandhaltungsbetrieb dazu ermächtigen, Instandhaltungsarbeiten an Luftfahrzeugen, welche nicht in den Geltungsbereich der Verordnung (EG) Nr. 216/2008102 fallen, nach dieser Verordnung
+durchzuführen und zu bescheinigen, sofern die Arbeiten entsprechend einem vom
+BAZL bewilligten nationalen Anhang zum gemäss der Verordnung (EG)
+Nr. 2042/2003 genehmigten Instandhaltungsbetriebshandbuch (MOE/MOM) durchgeführt und bescheinigt werden. Das BAZL kann in den Technischen Mitteilungen
+nach Artikel 50 Richtlinien erlassen.
 2 Es kann dem Halter oder der Halterin eines einmotorigen Flugzeuges mit Kolben-
 
 triebwerk oder eines Luftfahrzeuges der Sonderkategorie bewilligen, bestimmte
 nicht komplexe Instandhaltungsarbeiten am Luftfahrzeug selbst durchzuführen und
 zu bescheinigen. Es erlässt dazu Richtlinien (Technische Mitteilungen, Art. 50).
-3 Hat der Halter oder die Halterin ein Luftfahrzeug der Sonderkategorie selber her-
+3 Es kann den Halter oder die Halterin eines Luftfahrzeugs der Sonderkategorie
 
-gestellt, so ist er oder sie berechtigt, die Instandhaltungsarbeiten nach den Instandhaltungsunterlagen selbst durchzuführen und zu bescheinigen.
-4 Für die Instandhaltung eines Luftfahrzeugs der Unterkategorie «Historisch» kann
+«Eigenbau» oder eine von ihm oder ihr bezeichnete Fachperson ermächtigen, nebst
+dem berechtigten Luftfahrzeug-Instandhaltungspersonal bestimmte Instandhaltungsarbeiten nach den Instandhaltungsunterlagen selbst auszuführen, zu überwachen und
+zu bescheinigen. Es legt den Umfang der Ermächtigung und die Auflagen fest. Es
+kann die Instandhaltungsarbeiten überwachen.103
+4 Für die Instandhaltung eines Luftfahrzeugs der Unterkategorien «Historisch» und
 
-der Halter oder die Halterin nebst dem berechtigten Luftfahrzeug-Instandhaltungspersonal weitere Fachpersonen beiziehen. Das BAZL überprüft diese Personen auf
-ihre Fähigkeiten. Es kann sie ermächtigen, bestimmte Instandhaltungsarbeiten auszuführen, zu überwachen und zu bescheinigen. Es legt den Umfang der Ermächtigung und die Auflagen fest. Es kann die Instandhaltungsarbeiten überwachen oder
-dafür zusätzliche Auflagen festlegen.
+«Limitiert» kann der Halter oder die Halterin nebst dem berechtigten LuftfahrzeugInstandhaltungspersonal weitere Fachpersonen beiziehen.104 Das BAZL überprüft
+diese Personen auf ihre Fähigkeiten. Es kann sie ermächtigen, bestimmte Instandhaltungsarbeiten auszuführen, zu überwachen und zu bescheinigen. Es legt den Umfang
+der Ermächtigung und die Auflagen fest. Es kann die Instandhaltungsarbeiten überwachen oder dafür zusätzliche Auflagen festlegen.
 5 Stellt das BAZL Mängel in der Instandhaltung nach den Absätzen 1–4 fest, so kann
 
 es der betroffenen Person die Bewilligung oder Ermächtigung entziehen oder einschränken.
 
-6. Abschnitt:92
+101
+102
+103
+
+Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 309).
+104 Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 309).
+
+17
+
+748.215.1
+
+Luftfahrt
+
+6. Abschnitt:105
 Instandhaltung von Triebwerken, Propellern, Luftfahrzeugteilen und
 Ausrüstungen
 Art. 35
 Für die Berechtigung zur Durchführung von Instandhaltungsarbeiten an Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen sind die Artikel 30–34 sinngemäss anwendbar.
 
-90
-91
-92
-
-16
-
-Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
-Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
-Ursprünglich Abschnitt 5. Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in
-Kraft seit 1. Aug. 2008 (AS 2008 3629).
-
-Lufttüchtigkeit von Luftfahrzeugen
-
-748.215.1
-
-7. Abschnitt:93 Instandhaltungsarbeiten im Ausland
+7. Abschnitt:106 Instandhaltungsarbeiten im Ausland
 Art. 36
 1 Die Anforderungen an die Durchführung von Instandhaltungsarbeiten im Ausland
 
@@ -1142,35 +1197,30 @@ b.
 solche Arbeiten nicht mehr dem betreffenden ausländischen Instandhaltungsbetrieb übertragen werden.
 
 6 Das BAZL kann im Einzelfall Ausnahmen von den Absätzen 2 und 3 vorsehen.
+105
+106
 
-8. Abschnitt: Abschluss und Bestätigung der Instandhaltungsarbeiten94
-Art. 3795
+18
+
+Ursprünglich Abschnitt 5. Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in
+Kraft seit 1. Aug. 2008 (AS 2008 3629).
+Ursprünglich Abschnitt 6. Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in
+Kraft seit 1. Aug. 2008 (AS 2008 3629).
+
+Lufttüchtigkeit von Luftfahrzeugen
+
+748.215.1
+
+8. Abschnitt: Abschluss und Bestätigung der
+Instandhaltungsarbeiten107
+Art. 37108
 
 Freigabebescheinigung
 
 1 Nach Instandhaltungsarbeiten an Luftfahrzeugen und an darin eingebauten Trieb-
 
 werken, Propellern, Luftfahrzeugteilen und Ausrüstungen, insbesondere nach der
-Behebung von technischen Störungen, Mängeln und nach anormalen Beanspruchun-
-
-93
-94
-95
-
-Ursprünglich Abschnitt 6. Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in
-Kraft seit 1. Aug. 2008 (AS 2008 3629).
-Ursprünglich Abschnitt 7. Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in
-Kraft seit 1. Aug. 2008 (AS 2008 3629).
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-
-17
-
-748.215.1
-
-Luftfahrt
-
-gen, hat eine dazu berechtigte Person die Instandhaltung mit einer Freigabebescheinigung zu bestätigen:
+Behebung von technischen Störungen, Mängeln und nach anormalen Beanspruchungen, hat eine dazu berechtigte Person die Instandhaltung mit einer Freigabebescheinigung zu bestätigen:
 a.
 
 bei Flugzeugen, Helikoptern und Motorseglern: im Flugreisebuch oder in
@@ -1213,40 +1263,41 @@ nicht zum sofortigen Einbau in ein Luftfahrzeug bestimmt ist, nicht sachgemäss 
 5 Die Freigabebescheinigung darf nicht ausgestellt werden, wenn Tatbestände be-
 
 kannt sind, die die Flugsicherheit ernsthaft beeinträchtigen.
+
+107
+108
+
+Ursprünglich Abschnitt 7. Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in
+Kraft seit 1. Aug. 2008 (AS 2008 3629).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+
+19
+
+748.215.1
 Art. 38
+
+Luftfahrt
 
 Arbeitsberichte
 
 1 Nach komplexen Instandhaltungsarbeiten infolge Unfall, technischen Störungen
 
-oder anormaler Beanspruchung des Luftfahrzeuges ist dem BAZL ein Arbeitsbericht
-zuzustellen.96
+oder anormaler Beanspruchung des Luftfahrzeugs kann das BAZL einen Arbeitsbericht verlangen.109
 2 Über die Erstellung von Arbeitsberichten in den übrigen Fällen sowie über die
 
 Form und die Aufbewahrung der Arbeitsberichte erlässt das BAZL ergänzende
 Richtlinien (Technische Mitteilung, Art. 50).
-
-96
-
-18
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-
-Lufttüchtigkeit von Luftfahrzeugen
-
 Art. 39
-
-748.215.1
 
 Wägung der Luftfahrzeuge
 
 1 Kann nach Instandhaltungsarbeiten das Gewicht oder die Schwerpunktslage eines
 
 Luftfahrzeuges nicht eindeutig errechnet werden, so ist das Luftfahrzeug zu wägen.
-2 Das BAZL kann Wägungen unabhängig von Instandhaltungsarbeiten anordnen.97
+2 Das BAZL kann Wägungen unabhängig von Instandhaltungsarbeiten anordnen.110
 
-Art. 4098
+Art. 40111
 
 Kontrollflug
 
@@ -1258,7 +1309,7 @@ werk, Propeller, Luftfahrzeugteilen oder Ausrüstungen nicht durch Bodenversuche
 
 der Inhaberin des entsprechenden Baumusterzeugnisses.
 
-9. Abschnitt:99 Überflug nach Beschädigung eines Luftfahrzeuges
+9. Abschnitt:112 Überflug nach Beschädigung eines Luftfahrzeuges
 Art. 41
 1 Ist die Lufttüchtigkeit eines Luftfahrzeuges durch Schäden, technische Störungen,
 
@@ -1271,42 +1322,39 @@ eines gefahrlosen Überfluges erbracht wird.
 es die Flugbedingungen festlegen.
 3 Es kann Richtlinien erlassen (Technische Mitteilung, Art. 50).
 
-7. Kapitel: Änderungen100
-Art. 42101
+109
+
+Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 309).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+111 Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+112 Ursprünglich Abschnitt 8. Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in
+Kraft seit 1. Aug. 2008 (AS 2008 3629).
+110
+
+20
+
+Lufttüchtigkeit von Luftfahrzeugen
+
+748.215.1
+
+7. Kapitel: Änderungen113
+Art. 42114
 
 Genehmigungspflicht
 
 1 Änderungen an Luftfahrzeugen sowie an Triebwerken, Propellern, Luftfahrzeug-
 
 teilen und Ausrüstungen bedürfen der Genehmigung durch das BAZL.
-
-97
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-98
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-99
-Ursprünglich Abschnitt 8. Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in
-Kraft seit 1. Aug. 2008 (AS 2008 3629).
-100 Ursprünglich Kapitel 8.
-101 Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-
-19
-
-748.215.1
-
-Luftfahrt
-
 2 Dem BAZL sind vor Beginn der Ausführung der Änderungen die erforderlichen
 
 Unterlagen einzureichen.
 3 Reparaturen, die nicht im Rahmen der ordentlichen Instandhaltung durchgeführt
 
 werden und Entwicklungsarbeiten erfordern, gelten als Änderungen.
-Art. 43102
+Art. 43115
 
 Lufttüchtigkeitsanforderungen, weitere Anforderungen und
 Verfahren
@@ -1325,14 +1373,13 @@ im Falle von Luftfahrzeugen der Sonderkategorie sowie von deren Triebwerken, Pro
 
 2 Das BAZL ist in jedem Fall die zuständige Bewilligungsbehörde.
 
-Art. 44103
+Art. 44116
 
 Genehmigung und Anerkennung von Änderungen
 
 1 Das BAZL unterscheidet zwischen grossen und kleinen Änderungen des Bau-
 
-musters. Es erlässt Richtlinien über diese Unterscheidung (Technische Mitteilung,
-Art. 50).
+musters.117
 2 Es bestimmt im Einzelfall, welche Baumusterunterlagen bei Änderungen eines
 Baumusters erforderlich sind.
 3 Bei einer grossen Änderung des Baumusters bestätigt das BAZL, dass die Luft-
@@ -1347,6 +1394,25 @@ b.
 
 mit einem ergänzenden Baumusterzeugnis, sofern der Antragsteller nicht Inhaber der Musterzulassung ist.
 
+113
+114
+
+Ursprünglich Kapitel 8.
+Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+115 Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+116 Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+117 Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 309).
+
+21
+
+748.215.1
+
+Luftfahrt
+
 4 Kleine Änderungen genehmigt das BAZL, wenn die Lufttüchtigkeitsanforderungen
 
 erfüllt sind.
@@ -1354,21 +1420,21 @@ erfüllt sind.
 
 weiterten oder zusätzlichen Baumusterzeugnisse sowie Genehmigungen kleiner
 Änderungen anerkennen.
+6 Es erlässt Richtlinien in Form von Technischen Mitteilungen (Art. 50) über:
 
-102
+a.
 
-Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-103 Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
+die Unterscheidung von grossen und kleinen Änderungen;
 
-20
+b.
 
-Lufttüchtigkeit von Luftfahrzeugen
+die entsprechenden Verfahren;
 
-748.215.1
+c.
 
-Art. 45–47104
+die erforderlichen Baumusterunterlagen.118
+
+Art. 45–47119
 Art. 48
 
 Berechtigung zur Durchführung von Änderungen
@@ -1376,11 +1442,14 @@ Berechtigung zur Durchführung von Änderungen
 1 Für die Berechtigung zur Durchführung und für die Bescheinigung von Ände-
 
 rungsarbeiten sind die Artikel 30–40 sinngemäss anwendbar.
-2 …105
+2 …120
 
-8. Kapitel:106 Export-Lufttüchtigkeitszeugnis
+8. Kapitel:121 Export-Lufttüchtigkeitszeugnis
 Art. 49
 Das BAZL stellt auf Gesuch für Luftfahrzeuge, Triebwerke oder Propeller ExportLufttüchtigkeitszeugnisse aus, wenn:
+
+118
+
 a.
 
 in einer amtlichen Prüfung festgestellt wurde, dass das Luftfahrzeug, das
@@ -1390,7 +1459,23 @@ b.
 
 die für die Lufttüchtigkeit oder die Verwendbarkeit erforderlichen Instandhaltungsarbeiten durchgeführt worden sind.
 
-9. Kapitel:107 Veröffentlichungen und Pflicht, sich zu informieren
+Eingefügt durch Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 309).
+Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit
+1. Aug. 2008 (AS 2008 3629).
+120 Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit
+1. Aug. 2008 (AS 2008 3629).
+121 Ursprünglich Kapitel 9. Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in
+Kraft seit 1. Aug. 2008 (AS 2008 3629).
+119
+
+22
+
+Lufttüchtigkeit von Luftfahrzeugen
+
+748.215.1
+
+9. Kapitel:122 Veröffentlichungen und Pflicht, sich zu informieren
 Art. 50
 
 Technische Mitteilungen
@@ -1398,7 +1483,7 @@ Technische Mitteilungen
 1 Das BAZL erlässt Richtlinien und Mitteilungen über die Entwicklung, Zulassung,
 
 Herstellung und Instandhaltung der Luftfahrzeuge, Triebwerke, Propeller, Luftfahrzeugteile und Ausrüstungen als Technische Mitteilungen.
-2 Es veröffentlicht die Technischen Mitteilungen108.
+2 Es veröffentlicht die Technischen Mitteilungen123.
 3 Eine Kopie der Technischen Mitteilungen kann beim BAZL gegen Entgelt bezogen
 werden.
 
@@ -1407,91 +1492,66 @@ Art. 51
 Lufttüchtigkeitsanweisungen
 
 Das BAZL veröffentlicht die gültigen Lufttüchtigkeitsanweisungen und eine periodisch aktualisierte Sammelliste dieser Anweisungen.
-104
-105
-106
-107
-108
-
-Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit 1. Aug.
-2008 (AS 2008 3629).
-Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit 1. Aug.
-2008 (AS 2008 3629).
-Ursprünglich Kapitel 9. Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in
-Kraft seit 1. Aug. 2008 (AS 2008 3629).
-Ursprünglich Kapitel 10. Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in
-Kraft seit 1. Aug. 2008 (AS 2008 3629).
-Bezugsquelle: Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch).
-
-21
-
-748.215.1
 Art. 51a
-
-Luftfahrt
 
 Pflicht, sich zu informieren
 
 Der Halter oder die Halterin ist verpflichtet, sich regelmässig über neu erschienene
 Lufttüchtigkeitsanweisungen für Luftfahrzeuge, Triebwerke, Propeller, Luftfahrzeugteile und Ausrüstungen seines oder ihres Luftfahrzeuges zu informieren.
 
-10. Kapitel: Entzug von Zeugnissen und Bewilligungen109
+10. Kapitel: Entzug von Zeugnissen und Bewilligungen124
 Art. 52
 Das BAZL kann in Anwendung von Artikel 92 des LFG Zeugnisse, Bewilligungen
 und Ausweise entziehen oder einschränken, wenn die für die Erteilung massgebenden Voraussetzungen nicht mehr erfüllt sind.
 
-10a. Kapitel:110 Strafbestimmung
+10a. Kapitel:125 Strafbestimmung
 Art. 52a
 Wer eine Pflicht nach den Artikeln 19, 20, 22 und 29 Absatz 1 verletzt, wird nach
 Artikel 91 Absatz 1 Buchstabe i LFG bestraft.
 
-11. Kapitel: Schlussbestimmungen111
+122
+123
+124
+125
+
+Ursprünglich Kapitel 10. Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in
+Kraft seit 1. Aug. 2008 (AS 2008 3629).
+Bezugsquelle: Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch).
+Ursprünglich Kapitel 11.
+Eingefügt durch Ziff. I 4 der V des UVEK vom 4. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1155).
+
+23
+
+748.215.1
+
+Luftfahrt
+
+11. Kapitel: Schlussbestimmungen126
 Art. 53
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 8. Juli 1985112 über die Zulassung und den Unterhalt von Luftfahrzeugen wird aufgehoben.
+Die Verordnung vom 8. Juli 1985127 über die Zulassung und den Unterhalt von Luftfahrzeugen wird aufgehoben.
 Art. 54
 
 Änderung bisherigen Rechts
 
-…113
-Art. 54a114
+…128
+Art. 54a129
 
 Übergangsbestimmung zur Änderung vom 8. August 2005
 
 Die Versicherungsnachweise nach Artikel 22 Absatz 1 Buchstabe d müssen bis zum
 30. Juni 2006 an die neuen Vorschriften angepasst sein.
-
-109
-110
-111
-112
-113
-114
-
-22
-
-Ursprünglich Kapitel 11.
-Eingefügt durch Ziff. I 4 der V des UVEK vom 4. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1155).
-Ursprünglich Kapitel 12.
-[AS 1985 1567, 1993 2322, 1994 3076 Art. 22 Ziff. 2, 1995 125]
-Die Änderung kann unter AS 1995 4897 konsultiert werden.
-Eingefügt durch Ziff. I der V des UVEK vom 8. Aug. 2005 (AS 2005 4197).
-
-Lufttüchtigkeit von Luftfahrzeugen
-
-Art. 54b115
-
-748.215.1
+Art. 54b130
 
 Übergangsbestimmungen zur Änderung vom 14. Juli 2008
 
 1 Luftfahrzeuge
 
 die nach Artikel 8 Absatz 1 Buchstabe a in der Fassung vom
-18. September 1995116 dieser Verordnung in der Standardkategorie eingeteilt waren,
+18. September 1995131 dieser Verordnung in der Standardkategorie eingeteilt waren,
 bleiben der Standardkategorie zugeteilt.
 
 2 Verantwortliche
@@ -1500,30 +1560,56 @@ Personen, die nach Artikel 34 Absatz 4 in der Fassung vom
 18. September 1995 dieser Verordnung zur Instandhaltung eines Luftfahrzeuges der
 Unterkategorie «Historisch» berechtigt sind, behalten diese Berechtigung bis zum
 31. Dezember 2010.
+Art. 54c132
+
+Übergangsbestimmung zur Änderung vom 1. Februar 2013
+
+Die Berechtigungen nach Artikel 34 Absatz 3 in der Fassung vom 14. Juli 2008133
+sind bis zum 31. Dezember 2014 gültig.
 Art. 55
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-115
-
-Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3629).
-116 AS 1995 4897
-
-23
-
-748.215.1
-
-Luftfahrt
-
-Anhang117
-Art. 50 Abs. 3
-
-117
+126
+127
+128
+129
+130
+131
+132
+133
 
 24
 
+Ursprünglich Kapitel 12.
+[AS 1985 1567, 1993 2322, 1994 3076 Art. 22 Ziff. 2, 1995 125]
+Die Änderung kann unter AS 1995 4897 konsultiert werden.
+Eingefügt durch Ziff. I der V des UVEK vom 8. Aug. 2005, in Kraft seit 5. Sept. 2005
+(AS 2005 4197).
+Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3629).
+AS 1995 4897
+Eingefügt durch Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 309).
+AS 2008 3629
+
+Lufttüchtigkeit von Luftfahrzeugen
+
+748.215.1
+Anhang134
+Art. 50 Abs. 3
+
+134
+
 Aufgehoben durch Ziff. II der V des UVEK vom 14. Juli 2008, mit Wirkung seit
 1. Aug. 2008 (AS 2008 3629).
+
+25
+
+748.215.1
+
+26
+
+Luftfahrt
