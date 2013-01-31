@@ -4,8 +4,8 @@ sr: "0.191.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/435_431_431"
 title: "Convention de Vienne du 18 avril 1961 sur les relations diplomatiques"
 lang: "fr"
-version: "2009-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20090526/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20090526-fr-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20130201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,22 +20,23 @@ Approuvée par l’Assemblée fédérale le 21 juin 19631
 Instrument de ratification déposé par la Suisse le 30 octobre 1963
 Entrée en vigueur pour la Suisse le 24 avril 1964
 
-(Etat le 26 mai 2009)
+(Etat le 1er février 2013)
 
 Les Etats Parties à la présente Convention,
-Rappelant que, depuis une époque reculée, les peuples de tous les pays reconnaissent
+rappelant que, depuis une époque reculée, les peuples de tous les pays reconnaissent
 le statut des agents diplomatiques,
-Conscients des buts et des principes de la Charte des Nations Unies2 concernant
+conscients des buts et des principes de la Charte des Nations Unies2 concernant
 l’égalité souveraine des Etats, le maintien de la paix et de la sécurité internationales
 et de développement de relations amicales entre les nations,
-Persuadés qu’une convention internationale sur les relations, privilèges et immunités
+persuadés qu’une convention internationale sur les relations, privilèges et immunités
 diplomatiques contribuerait à favoriser les relations d’amitié entre les pays, quelle
 que soit la diversité de leurs régimes constitutionnels et sociaux,
-Convaincus que le but desdits privilèges et immunités est non pas d’avantager des
+convaincus que le but desdits privilèges et immunités est non pas d’avantager des
 individus mais d’assurer l’accomplissement efficace des fonctions des missions diplomatiques en tant que représentant des Etats,
-Affirmant que les règles du droit international coutumier doivent continuer à régir
-les questions qui n’ont pas été expressément réglées dans les dispositions de la présente Convention,
-Sont convenus de ce qui suit:
+affirmant que les règles du droit international coutumier doivent continuer à régir les
+questions qui n’ont pas été expressément réglées dans les dispositions de la présente
+Convention,
+sont convenus de ce qui suit:
 Art. 1
 Aux fins de la présente Convention, les expressions suivantes s’entendent comme il
 est précisé ci-dessous:
@@ -704,7 +705,7 @@ Fait à Vienne, le dix-huit avril mil neuf cent soixante et un.
 
 Relations diplomatiques
 
-Champ d’application le 26 mai 20094
+Champ d’application le 1er février 20134
 Etats parties
 
 Ratification
@@ -747,10 +748,7 @@ Canada**
 Cap-Vert
 Chili
 Chine*
-Chine (Taiwan)
 Chypre
-Colombie
-Comores
 
 6 octobre
 21 août
@@ -787,10 +785,7 @@ Comores
 30 juillet
 9 janvier
 25 novembre
-19 décembre
 10 septembre
-5 avril
-27 septembre
 
 4
 
@@ -833,10 +828,7 @@ Entrée en vigueur
 1979 A
 1968
 1975 A
-1969
 1968 A
-1973
-2004 A
 
 5 novembre
 20 septembre
@@ -873,10 +865,7 @@ Entrée en vigueur
 29 août
 8 février
 25 décembre
-18 janvier
 10 octobre
-5 mai
-27 octobre
 
 1965
 1989
@@ -913,13 +902,13 @@ Entrée en vigueur
 1979
 1968
 1975
-1970
 1968
-1973
-2004
 
+RO 1974 1161, 1976 1462, 1977 1408, 1979 557, 1980 327, 1981 2059, 1982 2075,
+1984 412 1535, 1985 1258, 1987 416, 1988 1606, 1991 896, 1993 2346, 2003 2414,
+2006 4427, 2009 3183 et 2013 473.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.191.01
 
@@ -932,6 +921,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Colombie
+Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
@@ -974,9 +965,9 @@ Iran
 Iraq*
 Irlande**
 Islande
-Israël
-Italie
 
+5 avril
+27 septembre
 11 mars
 19 juillet
 29 octobre
@@ -1019,11 +1010,11 @@ Italie
 15 octobre
 10 mai
 18 mai
-11 août
-25 juin
 
 Entrée en vigueur
 
+1973
+2004 A
 1963 A
 1965
 1980 A
@@ -1066,9 +1057,9 @@ Entrée en vigueur
 1963
 1967
 1971 A
-1970
-1969
 
+5 mai
+27 octobre
 24 avril
 18 août
 28 novembre
@@ -1111,9 +1102,9 @@ Entrée en vigueur
 24 avril
 9 juin
 17 juin
-10 septembre
-25 juillet
 
+1973
+2004
 1964
 1965
 1980
@@ -1156,8 +1147,6 @@ Entrée en vigueur
 1964
 1967
 1971
-1970
-1969
 17
 
 0.191.01
@@ -1171,6 +1160,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Israël
+Italie
 Jamaïque
 Japon* **
 Jordanie
@@ -1213,9 +1204,9 @@ Népal*
 Nicaragua
 Niger
 Nigéria
-Norvège
-Nouvelle-Zélande**
 
+11 août
+25 juin
 5 juin
 8 juin
 29 juillet
@@ -1258,13 +1249,13 @@ Nouvelle-Zélande**
 31 octobre
 5 décembre
 19 juin
-24 octobre
-23 septembre
 
 18
 
 Entrée en vigueur
 
+1970
+1969
 1963 A
 1964
 1971 A
@@ -1307,9 +1298,9 @@ Entrée en vigueur
 1975 A
 1962 A
 1967
-1967
-1970
 
+10 septembre
+25 juillet
 24 avril
 8 juillet
 28 août
@@ -1352,9 +1343,9 @@ Entrée en vigueur
 30 novembre
 24 avril
 19 juillet
-23 novembre
-23 octobre
 
+1970
+1969
 1964
 1964
 1971
@@ -1397,8 +1388,6 @@ Entrée en vigueur
 1975
 1964
 1967
-1967
-1970
 
 0.191.01
 
@@ -1411,6 +1400,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Norvège
+Nouvelle-Zélande**
 Oman
 Ouganda
 Ouzbékistan
@@ -1419,6 +1412,12 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas* **
+Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
+Saint-Kitts-et-Nevis
 Pérou
 Philippines
 Pologne**
@@ -1447,15 +1446,9 @@ Slovénie
 Somalie
 Soudan*
 Sri Lanka
-Suède
-Suisse
-Suriname
-Swaziland
-Syrie*
-Tadjikistan
-Tanzanie**
-Tchad
 
+24 octobre
+23 septembre
 31 mai
 15 avril
 2 mars
@@ -1464,6 +1457,51 @@ Tchad
 4 décembre
 23 décembre
 7 septembre
+7 septembre
+7 septembre
+
+1967
+1970
+1974 A
+1965 A
+1992 A
+1962
+1963
+1975 S
+1969 A
+1984 A
+1984 A
+1984 A
+
+23 novembre
+23 octobre
+30 juin
+15 mai
+1er avril
+24 avril
+24 avril
+16 septembre
+22 janvier
+7 octobre
+7 octobre
+7 octobre
+
+1967
+1970
+1974
+1965
+1992
+1964
+1964
+1975
+1970
+1984
+1984
+1984
+
+7 septembre
+7 septembre
+6 juillet
 18 décembre
 15 novembre
 19 avril
@@ -1492,25 +1530,10 @@ Tchad
 29 mars
 13 avril
 2 juin
-21 mars
-30 octobre
-28 octobre
-25 avril
-4 août
-6 mai
-5 novembre
-3 novembre
 
-Entrée en vigueur
-
-1974 A
-1965 A
-1992 A
-1962
-1963
-1975 S
-1969 A
 1984 A
+1984 A
+2010 A
 1968 A
 1965
 1965
@@ -1539,23 +1562,10 @@ Entrée en vigueur
 1968 A
 1981 A
 1978
-1967
-1963
-1992 A
-1969 A
-1978 A
-1996 A
-1962
-1977 A
 
-30 juin
-15 mai
-1er avril
-24 avril
-24 avril
-16 septembre
-22 janvier
 7 octobre
+7 octobre
+5 août
 17 janvier
 15 décembre
 19 mai
@@ -1584,23 +1594,10 @@ Entrée en vigueur
 28 avril
 13 mai
 2 juillet
-20 avril
-24 avril
-27 novembre
-25 mai
-3 septembre
-5 juin
-24 avril
-3 décembre
 
-1974
-1965
-1992
-1964
-1964
-1975
-1970
 1984
+1984
+2010
 1969
 1965
 1965
@@ -1629,14 +1626,6 @@ Entrée en vigueur
 1968
 1981
 1978
-1967
-1964
-1992
-1969
-1978
-1996
-1964
-1977
 19
 
 0.191.01
@@ -1650,6 +1639,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Suède
+Suisse
+Suriname
+Swaziland
+Syrie*
+Tadjikistan
+Taiwan (Taipei chinois)
+Tanzanie**
+Tchad
 Thaïlande**
 Timor-Leste
 Togo
@@ -1667,6 +1665,15 @@ Yémen
 Zambie
 Zimbabwe
 
+21 mars
+30 octobre
+28 octobre
+25 avril
+4 août
+6 mai
+19 décembre
+5 novembre
+3 novembre
 23 janvier
 30 janvier
 27 novembre
@@ -1691,6 +1698,15 @@ Zimbabwe
 
 Entrée en vigueur
 
+1967
+1963
+1992 A
+1969 A
+1978 A
+1996 A
+1969
+1962
+1977 A
 1985
 2004 A
 1970 A
@@ -1708,6 +1724,15 @@ Entrée en vigueur
 1975 S
 1991 A
 
+20 avril
+24 avril
+27 novembre
+25 mai
+3 septembre
+5 juin
+18 janvier
+24 avril
+3 décembre
 22 février
 29 février
 27 décembre
@@ -1725,6 +1750,15 @@ Entrée en vigueur
 24 octobre
 12 juin
 
+1967
+1964
+1992
+1969
+1978
+1996
+1970
+1964
+1977
 1985
 2004
 1970
@@ -1746,5 +1780,5 @@ Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
 et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
