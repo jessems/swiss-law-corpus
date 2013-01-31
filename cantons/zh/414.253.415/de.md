@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.415"
 title: "Studienordnung für den Masterstudiengang Angewandte Linguistik an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2009-08-01"
-source: "https://zh.odat.ch/cc/414.253.415-066.html"
+version: "2013-02-01"
+source: "https://zh.odat.ch/cc/414.253.415-080.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23684"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -91,7 +91,7 @@ Der Masterstudiengang kann in den folgenden Vertiefungen durchgeführt werden:
 
 <sup>1</sup> Masterarbeiten werden von einem oder einer Dozierenden abgenommen. Es werden Expertinnen oder Experten beigezogen.
 
-<sup>2</sup> Als Expertinnen und Experten werden studiengangunabhängige Fachleute eingesetzt. Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande, steht der Stichentscheid der oder dem prüfenden Dozierenden zu.
+<sup>2</sup> Als Expertinnen und Experten werden Fachleute aus berufsfeldrelevanten Bereichen eingesetzt. Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande, steht der Stichentscheid der oder dem prüfenden Dozierenden zu.[^3]
 
 ###### § 11 Wiederholung
 
@@ -125,3 +125,4 @@ Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1.
 
 [^1]: OS 64, 417. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
 [^2]: LS 414.252.3.
+[^3]: Fassung gemäss B vom 23. August 2012 (OS 67, 581; ABl 2012-10-12). In Kraft seit 1. Februar 2013.
