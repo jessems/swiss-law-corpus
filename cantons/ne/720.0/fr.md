@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.0"
 title: "Loi sur les constructions"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/53193/fr"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/53195/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10003"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ mars
 
 Loi
 sur les constructions (LConstr.)
+
+Etat au
+er
+1 février 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 24 août 1994, et d'une commission
@@ -679,12 +683,13 @@ pas dans le délai qui lui a été imparti.
 
 Les frais d'exécution font l'objet d'une décision.
 
-Hypothèque légale Art. 50
+Hypothèque légale Art. 5014)
 
-Les frais d'exécution par substitution sont garantis par une
-hypothèque légale, valable sans inscription, conformément aux articles 836 du
-code civil suisse14) et 99 de la loi concernant l'introduction du code civil suisse,
-du 22 mars 191015).
+1
+
+Les frais d'exécution par substitution peuvent être garantis par une
+hypothèque légale inscrite au registre foncier conformément aux articles 836
+
 10)
 
 er
@@ -699,14 +704,25 @@ Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 er
 Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 14)
-RS 210
-15)
-RSN 211.1
+er
+Teneur selon L du 2 octobre 2012 (FO 2012 N°42) avec effet au 1 février 2013
 11)
 
 9
 
 720.0
+du code civil suisse15) et 99 de la loi concernant l'introduction du code civil
+suisse (LI-CC), du 22 mars 191016).
+2
+
+Sur requête de la commune, du canton ou des créanciers hypothécaires,
+l'inscription de l'hypothèque légale a lieu sur présentation de la décision sur les
+frais d'exécution par substitution et d'une facture visée par l'autorité de
+décision.
+3
+
+Elle rend la créance garantie productive d'intérêts à cinq pour-cent l'an.
+
 Compétence du
 département
 
@@ -717,10 +733,10 @@ département est autorisé à les prendre à sa place.
 Section 4: Voies de droit
 Principes
 
-Art. 5216) 1Les décisions des communes et des autorités compétentes
+Art. 5217) 1Les décisions des communes et des autorités compétentes
 chargées de rendre les décisions spéciales en application de la présente loi
 sont susceptibles d'un recours auprès du Conseil d'Etat, puis au Tribunal
-cantonal, conformément à la LPJA, du 27 juin 197917).
+cantonal, conformément à la LPJA, du 27 juin 197918).
 2
 
 Lorsque la décision a été rendue après une mise à l'enquête publique, les
@@ -728,7 +744,7 @@ tiers ne sont admis à recourir que s'ils ont fait opposition pendant le délai
 d'enquête.
 Effet suspensif
 
-Art. 5318)
+Art. 5319)
 
 1
 
@@ -750,17 +766,42 @@ des raisons d'urbanisme, de sécurité ou de salubrité.
 2
 
 La procédure prévue par la loi sur l'expropriation pour cause d'utilité publique
-(LEXUP), du 26 janvier 198719), est applicable.
+(LEXUP), du 26 janvier 198720), est applicable.
 
 Section 6: Dispositions pénales
 Contraventions
 
-Art. 5520) 1Les infractions à la présente loi et à ses dispositions d'exécution
+Art. 5521) 1Les infractions à la présente loi et à ses dispositions d'exécution
 sont punies de l'amende jusqu'à 40.000 francs.
 2
 
 La tentative et la complicité sont punissables.
 
+15)
+
+RS 210
+RSN 211.1
+17)
+er
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006 et L du 2
+er
+novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+18)
+RSN 152.130
+19)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+20)
+RSN 710
+21)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
+er
+45) avec effet au 1 janvier 2011
+16)
+
+10
+
+720.0
 3
 
 Abrogé
@@ -780,29 +821,6 @@ agir pour elle.
 
 La personne morale, la société ou le propriétaire de l'entreprise sont
 solidairement responsables de l'amende et des frais, à moins qu'ils ne
-
-16)
-
-er
-
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006 et L du 2
-er
-novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-17)
-RSN 152.130
-18)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-19)
-RSN 710
-20)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
-er
-45) avec effet au 1 janvier 2011
-
-10
-
-720.0
 prouvent avoir pris toute mesure utile pour assurer une gestion conforme aux
 prescriptions légales et réglementaires en vigueur.
 3
@@ -831,22 +849,45 @@ construire
 Art. 58 Les demandes de permis de construire pendantes au moment de
 l'entrée en vigueur de la présente loi seront traitées selon le nouveau droit, si
 elles n'ont pas encore été mises à l'enquête publique.
-Art. 59 à 6421)
+Art. 59 à 6422)
 
 Abrogation du droit Art. 65
 antérieur
 
 Sont abrogés, dès l'entrée en vigueur de la présente loi:
 
-a) la loi sur les constructions, du 12 février 195722);
+a) la loi sur les constructions, du 12 février 195723);
 b) l'article 31, lettre a, de la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 197923);
+(LPJA), du 27 juin 197924);
 c) l'article 61 de la loi cantonale sur l'aménagement du territoire (LCAT), du 2
-octobre 199124).
-Art. 6625)
-Art. 6726)
-TITRE V27)
+octobre 199125).
+Art. 6626)
+Art. 6727)
+TITRE V28)
 
+22)
+
+er
+
+Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+RLN II 638
+24)
+RSN 152.130
+25)
+RSN 701.0
+26)
+er
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+27)
+er
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+28)
+Texte inséré dans ladite L
+23)
+
+11
+
+720.0
 Référendum
 
 Art. 68 La présente loi est soumise au référendum facultatif.
@@ -859,29 +900,6 @@ l'exécution de la présente loi.
 
 Il fixe la date de son entrée en vigueur.
 
-21)
-
-er
-
-Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-RLN II 638
-23)
-RSN 152.130
-24)
-RSN 701.0
-25)
-er
-Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-26)
-er
-Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-27)
-Texte inséré dans ladite L
-22)
-
-11
-
-720.0
 Loi promulguée par le Conseil d'Etat le 16 octobre 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
 
