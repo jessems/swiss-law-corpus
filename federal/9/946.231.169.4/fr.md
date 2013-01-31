@@ -4,15 +4,15 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Ordonnance du 13 mai 2009 instituant des mesures à l'encontre de la Somalie"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20130101-fr-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20130201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.169.4
 Ordonnance
 instituant des mesures à l’encontre de la Somalie
-du 13 mai 2009 (Etat le 1er janvier 2013)
+du 13 mai 2009 (Etat le 1er février 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -129,7 +129,7 @@ options, les lettres de gage, les dérivés; les recettes d’intérêts, les di
 RS 946.202
 RS 514.51
 
-Mesures à l'encontre de la Somalie
+Mesures à l’encontre de la Somalie
 
 946.231.169.4
 
@@ -213,154 +213,53 @@ ordonner des saisies ou des confiscations.
 
 Section 3
 
-Entrée en vigueur
+Publication et entrée en vigueur5
 
+Art. 7a6
+
+Publication
+
+Le texte de l’annexe n’est publié ni au Recueil officiel du droit fédéral (RO) ni au
+Recueil systématique du droit fédéral (RS).
 Art. 8
+
+Entrée en vigueur7
+
 La présente ordonnance entre en vigueur le 25 mai 2009.
+
+5
+6
+7
 
 4
 
+Nouvelle teneur selon le ch. I 17 de l’O du 19 déc. 2012 modifiant la publication des
+annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013(RO 2013 255).
+Introduit par le ch. I 17 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+Introduit par le ch. I 17 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+
+Mesures à l’encontre de la Somalie
+
 946.231.169.4
-
-Mesures à l'encontre de la Somalie
-
-Annexe5
+Annexe
 (art. 1, al. 3, 2, al. 1, et 4, al. 1)
 
-Personnes physiques, entreprises et entités visées
-par les mesures des art. 1, 2 et 4
-Abréviations
-DOB (Date of birth)
-Né le: date de naissance, y compris autre(s) date(s) possible(s)
-alt. DOB: date de naissance alternative
-POB (Place of birth)
-Lieu: lieu de naissance, y compris autre(s) lieu(x) possible(s)
-a.k.a. (also known as)
-Alias: alias (également connu sous le(s) nom(s) de)
-Nationality
-Nationalité: indique la citoyenneté/nationalité
-alt. Nationality: nationalité alternative
-Citizen
-Ressortissant
-Passport no.
-No de passeport: numéro(s) de passeport
-ID Card no.
-No national d’identification: numéros nationaux d’identification (numéros de carte
-d’identité, numéro de sécurité sociale, etc.)
-Place of issue
-Lieu de délivrance
-Date of issue
-Date de délivrance
-Location
-Adresse: indique le(s) lieu(x) de résidence permanente ou temporaire (légale ou
-illégale) de l’intéressé
-alt. Location: adresse alternative
-5
+Personnes physiques visées par les sanctions financières et par
+l’interdiction d’entrée et de transit, et entreprises et entités visées
+par les sanctions financières8
 
-Nouvelle teneur selon le ch. I de l’O du DEFR du 7 sept. 2012, en vigueur depuis le
-11 sept. 2012 (RO 2012 4863).
+8
+
+Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
 5
 
 946.231.169.4
-
-Commerce extérieur
-
-Other information
-Autres informations: données fournies en plus de celles figurant dans les autres
-catégories.
-
-A. Liste des personnes physiques (13 individus)
-Yasin Ali Baynah
-a.k.a.: ALI, Yasin Baynah; a.k.a.: ALI, Yassin Mohamed; a.k.a.: BAYNAH,
-Yasin; a.k.a.: BAYNAH, Yassin; a.k.a.: BAYNAX, Yasiin Cali; a.k.a.: BEENAH,
-Yasin; a.k.a.: BEENAH, Yassin; a.k.a.: BEENAX, Yasin; a.k.a.: BEENAX, Yassin; a.k.a.: BENAH, Yasin; a.k.a.: BENAH, Yassin; a.k.a.: BENAX, Yassin;
-a.k.a.: BEYNAH, Yasin; a.k.a.: BINAH, Yassin; a.k.a.: CALI, Yasiin Baynax;
-DOB: 24 December 1965; Nationality: Somali; alt. Nationality: Swedish; Location: Rinkeby, Stockholm, Sweden; Mogadishu, Somalia.
-Hassan Dahir Aweys
-a.k.a.: ALI, Sheikh Hassan Dahir Aweys; a.k.a.: AWES, Hassan Dahir; a.k.a.:
-AWES, Shaykh Hassan Dahir; a.k.a.: AWEYES, Hassen Dahir; a.k.a.: AWEYS,
-Ahmed Dahir; a.k.a.: AWEYS, Sheikh; a.k.a.: AWEYS, Sheikh Hassan Dahir;
-a.k.a.: DAHIR, Aweys Hassan; a.k.a.: IBRAHIM, Mohammed Hassan; a.k.a.:
-OAIS, Hassan Tahir; a.k.a.: UWAYS, Hassan Tahir; a.k.a.: «HASSAN, Sheikh»;
-DOB: 1935; Citizen: Somali; Nationality: Somali; Location: Somalia.
-Hassan Abdullah Hersi Al-Turki
-a.k.a.: AL-TURKI, Hassan; a.k.a.: TURKI, Hassan; a.k.a.: TURKI, Hassan Abdillahi Hersi; a.k.a.: TURKI, Sheikh Hassan; a.k.a.: XIRSI, Xasan Cabdilaahi; a.k.a.:
-XIRSI, Xasan Cabdulle; DOB: circa 1944; POB: Ogaden Region, Ethiopia;
-Nationality: Somali; Location: Somalia.
-Ahmed Abdi aw-Mohamed
-a.k.a.: ABU ZUBEYR, Muktar Abdirahman; a.k.a.: ABUZUBAIR, Muktar Abdulrahim; a.k.a.: AW MOHAMMED, Ahmed Abdi; a.k.a.: AW-MOHAMUD, Ahmed
-Abdi; a.k.a.: «GODANE»; a.k.a.: «GODANI»; a.k.a.: «MUKHTAR, Shaykh»;
-a.k.a.: «ZUBEYR, Abu»; DOB: 10 July 1977; POB: Hargeysa, Somalia; Nationality: Somali.
-Fuad Mohamed Khalaf
-a.k.a.: Fuad Mohamed Khalif; a.k.a.: Fuad Mohamed Qalaf; a.k.a.: Fuad Mohammed Kalaf; a.k.a.: Fuad Mohamed Kalaf; a.k.a.: Fuad Mohammed Khalif; a.k.a.:
-Fuad Khalaf; aka: Fuad Shongale; a.k.a.: Fuad Shongole; a.k.a.: Fuad Shangole;
-a.k.a.: Fuad Songale; a.k.a.: Fouad Shongale; a.k.a.: Fuad Muhammad Khalaf
-Shongole; Nationality: Somali; Location: Mogadishu, Somalia; alt. Location:
-Somalia.
 
 6
 
-Mesures à l'encontre de la Somalie
-
-946.231.169.4
-
-Bashir Mohamed Mahamoud
-a.k.a.: Bashir Mohamed Mahmoud; a.k.a.: Bashir Mahmud Mohammed; a.k.a.:
-Bashir Mohamed Mohamud; a.k.a.: Bashir Mohamed Mohamoud; a.k.a.: Bashir
-Yare; a.k.a.: Bashir Qorgab; a.k.a.: Gure Gap; a.k.a.: «Abu Muscab»; a.k.a.:
-«Qorgab»; DOB: circa 1979–1982; alt. DOB: 1982; Nationality: Somali; Location: Mogadishu, Somalia.
-Mohamed Sa’id
-a.k.a.: «Atom»; a.k.a.: Mohamed Sa’id Atom; a.k.a.: Mohamed Siad Atom; DOB:
-circa 1966; POB: Galgala, Somalia; Location: Galgala, Somalia; alt. Location:
-Badhan, Somalia.
-Fares Mohammed Mana’a
-a.k.a.: Faris Mana’a; a.k.a.: Fares Mohammed Manaa; DOB: 8 February 1965;
-POB: Sadah, Yemen; Passport No.: 00514146; Place of Issue: Sanaa, Yemen; ID
-Card No.: 1417576; Place of Issue: Al-Amana, Yemen; Date of Issue: 7 January
-1996.
-Hassan Mahat Omar
-a.k.a.: Hassaan Hussein Adam; a.k.a.: Hassane Mahad Omar; a.k.a.: Xassaan
-Xuseen Adan; a.k.a.: Asan Mahad Cumar; a.k.a.: Abu Salman; a.k.a.: Abu Salmaan; a.k.a.: Sheikh Hassaan Hussein; DOB: 10 April 1979; POB: Garissa, Kenya;
-Nationality: Possibly Ethiopian; Passport No.: A1180173 ( Kenya), exp. 20 Aug
-2017; ID Card No.: 23446085 Location: Nairobi, Kenya.
-Omar Hammami
-a.k.a.: Abu Maansuur Al-Amriki; a.k.a.: Abu Mansour Al-Amriki; a.k.a.: Abu
-Mansuur Al-Amriki; a.k.a.: Umar Hammami; a.k.a.: Abu Mansur Al-Amriki;
-DOB: 6 May 1984; POB: Alabama, United States; Nationality: United States; alt.
-Nationality: also believed to hold Syrian nationality; Passport No.: 403062567
-(US); ID Card No.: 423-31-3021 (US Social Security Number); Location: Somalia.
-Lived in Egypt in 2005 and moved to Somalia in 2009; Other information: Married to a Somali woman.
-Jim’ale, Ali Ahmed Nur
-a.k.a.: JIM’ALE, Ahmed Ali; a.k.a.: JIM’ALE, Ahmad Nur Ali; a.k.a.: JIM’ALE,
-Sheikh Ahmed; a.k.a.: JIM’ALE, Ahmad Ali; a.k.a.: JIM’ALE, Shaykh Ahmed
-Nur; DOB: 1954; POB: Eilbur, Somalia; Nationality: Somalia; alt. Nationality:
-Djibouti; Passport no.: A0181988 (Somalia), exp. 23 January 2011; Location:
-Djibouti, Republic of Djibouti.
-Mohammed, Aboud Rogo
-a.k.a.: Aboud Mohammad Rogo; a.k.a.: Aboud Seif Rogo; a.k.a.: Aboud Mohammed Rogo; a.k.a.: Sheikh Aboud Rogo; a.k.a.: Aboud Rogo Muhammad; a.k.a.:
-Aboud Rogo Mohamed; DOB: 11 November 1960; alt. DOB: 11 November 1967;
-alt. DOB: 11 November 1969; alt. DOB: 1 January 1969; POB: Lamu Island,
-Kenya.
-Ahmed, Abubaker Shariff
-a.k.a.: Makaburi; a.k.a.: Sheikh Abubakar Ahmed; a.k.a.: Abubaker Shariff Ahmed; a.k.a.: Abu Makaburi Shariff; a.k.a.: Abubaker Shariff; a.k.a.: Abubakar
-Ahmed; DOB: 1967; POB: Kenya; Location: Majengo area, Mombasa, Kenya.
-7
-
-946.231.169.4
-
 Commerce extérieur
-
-B. Liste des entités et entreprises (1 entité)
-AL-SHABAAB
-a.k.a.: AL-SHABAB; a.k.a.: SHABAAB; a.k.a.: THE YOUTH; a.k.a.:
-MUJAHIDIN AL-SHABAAB MOVEMENT; a.k.a.: MUJAHIDEEN YOUTH
-MOVEMENT; a.k.a.: MUJAHIDIN YOUTH MOVEMENT; a.k.a.: MYM; a.k.a.:
-HARAKAT SHABAB AL-MUJAHIDIN; a.k.a.: HIZBUL SHABAAB; a.k.a.:
-HISB’UL SHABAAB; a.k.a.: AL-SHABAAB AL-ISLAMIYA; a.k.a.: YOUTH
-WING; a.k.a.: AL-SHABAAB AL-ISLAAM; a.k.a.: AL-SHABAAB AL-JIHAAD;
-a.k.a.: THE UNITY OF ISLAMIC YOUTH; a.k.a.: HARAKAT AL-SHABAAB
-AL-MUJAAHIDIIN; a.k.a.: HARAKATUL SHABAAB AL MUJAAHIDIIN;
-a.k.a.: MUJAAHIDIIN YOUTH MOVEMENT; Location: Somalia.
-
-8
