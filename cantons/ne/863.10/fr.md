@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "863.10"
 title: "Loi sur la préservation et l'assurance des bâtiments"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/59900/fr"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/59901/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11342"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la préservation et l'assurance des bâtiments (LAB)
 
 Etat au
 er
-1 janvier 2011
+1 février 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettres b et j, et 55 de la Constitution de la
@@ -752,10 +752,12 @@ indemnités dues.
 
 Garanties
 
-Art. 56 Les primes et contributions des deux années écoulées lors de la
+Art. 564) Les primes et contributions des deux années écoulées lors de la
 réquisition de vente ou l'ouverture de la faillite et les primes et la contribution
-courantes dues à l'établissement par le propriétaire sont garanties par une
-hypothèque légale, sans inscription.
+courantes dues à l'établissement par le propriétaire peuvent être garanties par
+une hypothèque légale inscrite au registre foncier, au sens des articles 836 du
+code civil suisse5) et 99 de la loi concernant l'introduction du code civil suisse
+(LI-CC), du 22 mars 19106).
 
 Primes et
 contributions
@@ -766,6 +768,20 @@ Art. 57 1Les primes et contributions résultant d'éventuelles erreurs ou
 omissions de facturation, ainsi que des révisions d'estimation effectuées
 conformément à l'article 33, alinéa 3, sont rectifiées sur une période de cinq
 ans, mais au plus jusqu'à la date de début du contrat.
+
+4)
+5)
+6)
+
+10
+
+er
+
+Teneur selon L du 12 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
+RS 210
+RSN 211.1
+
+863.10
 2
 
 Lorsque l'obligation d'annoncer faite à l'assuré n'est pas respectée,
@@ -773,9 +789,6 @@ conformément aux articles 17 et 41, alinéa 1, les primes et contributions
 rétroactives, majorées d'un intérêt de 5%, sont dues sur cinq ans, mais au
 maximum jusqu'au début de l'obligation d'annoncer.
 
-10
-
-863.10
 Communications
 du registre foncier
 
@@ -841,6 +854,10 @@ Dommage total
 Art. 62 1Lorsque la destruction du bâtiment est considérée comme totale,
 l’estimation du dommage est calculée sur la base de la valeur d’assurance
 sous déduction de la valeur des restes.
+
+11
+
+863.10
 2
 
 Lorsqu’il y a lieu de supposer que le bâtiment ne sera pas reconstruit, ou qu’il
@@ -848,10 +865,6 @@ sera reconstruit différemment, on procède, parallèlement à l'estimation des
 restes, à celle de la valeur vénale du bâtiment; cette dernière pourra, au
 besoin, être fixée par un expert choisi d'un commun accord par l'assuré et
 l'établissement.
-
-11
-
-863.10
 3
 
 Les principes de calcul de la valeur vénale sont définis dans les dispositions
@@ -926,6 +939,10 @@ l'estimation du dommage et les éléments essentiels du sinistre.
 
 Si l'établissement et l'assuré conviennent d'un délai pour observer l'évolution
 du dommage, celui-ci est indiqué sur le procès-verbal.
+
+12
+
+863.10
 Notification
 
 Art. 69 Le procès-verbal est notifié, par écrit, au propriétaire.
@@ -934,10 +951,6 @@ Opposition
 
 Art. 70 1Le propriétaire peut former auprès de l'établissement une opposition,
 écrite et motivée, contre l'estimation, dans les vingt jours dès sa réception.
-
-12
-
-863.10
 2
 
 L’expert cantonal, le cas échéant un expert désigné par le directeur, entend le
@@ -1009,6 +1022,9 @@ Art. 77 Lorsque le bâtiment est reconstruit partiellement, les dispositions des
 articles du présent chapitre s'appliquent pour le calcul de l'indemnité de la
 partie reconstruite d'une part, pour celle qui ne l'est pas, d'autre part.
 
+13
+
+863.10
 2. Nonreconstruction:
 a) volontaire
 
@@ -1016,10 +1032,6 @@ Art. 78 1Si le propriétaire choisit de ne pas reconstruire le bâtiment ou si c
 dernier n'est pas reconstruit dans le délai imparti, l'indemnité est calculée sur
 la base de la valeur vénale, pour autant qu'elle ne soit pas supérieure à la
 valeur d'assurance, sous déduction de la valeur des restes.
-
-13
-
-863.10
 2
 
 Le propriétaire a l'obligation de démolir les restes du bâtiment sinistré et de
@@ -1078,13 +1090,16 @@ clôtures par les mesures prises pour combattre le sinistre.
 Exclusion de
 responsabilité
 
+Paiement
+1. Principe
+
+14
+
 Art. 82 L’établissement n’assume aucune responsabilité pour les dommages
 causés aux personnes, aux choses ou à l’environnement pendant ou après le
 sinistre.
 
-Paiement
-1. Principe
-
+863.10
 Art. 83 1Aucun versement n’est effectué avant que l’enquête officielle ait
 établi la cause du sinistre ou fait constater qu’aucune faute n’est imputable à
 l’assuré.
@@ -1094,9 +1109,6 @@ Suivant l’importance du sinistre, l’établissement procédera au versement
 d’acomptes en fonction de l’évolution des travaux de reconstruction ou
 procédera à des versements sur la base des factures acquittées par le
 propriétaire.
-14
-
-863.10
 2. En cas de
 dommage
 important
@@ -1124,7 +1136,7 @@ hypothécaires
 
 Art. 86 Si le bâtiment qui a été endommagé est hypothéqué, l'indemnité n'est
 payée au propriétaire que sur le consentement de tous les créanciers ayant un
-droit de gage sur l'immeuble (art. 804 et 822 CCS)4).
+droit de gage sur l'immeuble (art. 804 et 822 CCS)7).
 
 Restitution
 
@@ -1143,7 +1155,7 @@ subrogé aux droits du propriétaire à des dommages-intérêts contre tout tier
 qui est responsable du dommage.
 2
 
-Cette subrogation est régie par les dispositions du code des obligations5).
+Cette subrogation est régie par les dispositions du code des obligations8).
 
 3
 
@@ -1158,16 +1170,8 @@ Art. 89 Le propriétaire qui provoque intentionnellement le sinistre ou
 contribue à l'aggraver, par action ou omission, perd tout droit à une indemnité,
 qu'il ait agi comme auteur, instigateur ou complice.
 
-Réduction
-
-Art. 90 L'indemnité peut être réduite à l'égard du propriétaire qui:
-a) provoque le sinistre ou contribue à l'aggraver par une négligence grave;
-b) a créé ou laissé créer un état de fait entraînant un changement de classe de
-risques, si cet état de fait a contribué à provoquer ou à aggraver le
-dommage, sans l'annoncer et sans pouvoir justifier d'une excuse légitime;
-
-4)
-5)
+7)
+8)
 
 RS 210
 RS 220
@@ -1175,6 +1179,13 @@ RS 220
 15
 
 863.10
+Réduction
+
+Art. 90 L'indemnité peut être réduite à l'égard du propriétaire qui:
+a) provoque le sinistre ou contribue à l'aggraver par une négligence grave;
+b) a créé ou laissé créer un état de fait entraînant un changement de classe de
+risques, si cet état de fait a contribué à provoquer ou à aggraver le
+dommage, sans l'annoncer et sans pouvoir justifier d'une excuse légitime;
 c) n'a pas pris les mesures nécessaires pour sauvegarder les restes du
 bâtiment (art. 60, al. 1);
 d) a entrepris, avant l'estimation du dommage, des modifications qui ont
@@ -1188,6 +1199,7 @@ g) compromet, intentionnellement ou par négligence, les actions récursoires
 de l'établissement (art. 88, al. 3);
 h) n’a pas rempli, intentionnellement ou par négligence, son obligation
 d’annonce (art. 17 et 41, al. 1).
+
 Créanciers
 gagistes
 
@@ -1226,19 +1238,19 @@ prévention et à la
 lutte contre les
 dommages
 
+16
+
 Art. 94 Les apports de cette contribution sont utilisés exclusivement pour
 financer équitablement les mesures visant à prévenir, réduire et lutter contre
 les dommages couverts par l’assurance obligatoire.
 
+863.10
 Fonds spéciaux
 
 Art. 95 L'établissement peut notamment constituer un fonds pour venir en
 aide aux victimes de sinistres qui ne peuvent être couverts ou qui ne sont que
 partiellement couverts par une assurance.
 
-16
-
-863.10
 Participation au
 résultat
 
@@ -1267,7 +1279,7 @@ demeurent jusqu'à une nouvelle estimation; elles font également règle pour
 établir la valeur à neuf.
 Abrogation
 
-Art. 99 La loi sur l'assurance des bâtiments, du 19 mai 19306), est abrogée.
+Art. 99 La loi sur l'assurance des bâtiments, du 19 mai 19309), est abrogée.
 
 Promulgation
 
@@ -1288,7 +1300,7 @@ Il fixe la date d'entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 26 juin 2003.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2004.
 
-6)
+9)
 
 RLN I 596
 
