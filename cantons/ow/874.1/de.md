@@ -1,404 +1,221 @@
 ---
 jurisdiction: "OW"
 number: "874.1"
-title: "Gesetz über die Jugendhilfe"
+title: "Kinder- und Jugendförderungsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/68496/de"
+version: "2013-02-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/874.1/versions/1600/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13359"
-format: "pdf"
+format: "lexwork"
 ---
 
 874.1
-Gesetz
-über die Jugendhilfe
-vom 2. Dezember 1973 1
-Das Volk des Kantons Obwalden
-erlässt,
-in Erwägung,
-dass die Pflege und Förderung der Jugend heute infolge der raschen
-Veränderung unserer gesellschaftlichen Institutionen und Verhältnisse sowie
-der stark zunehmenden Umwelteinflüsse vermehrt zu einer öffentlichen
-Aufgabe geworden ist,
-dass sowohl die Eltern wie auch die Jugendlichen zur Bewältigung der
-heutigen Lebenssituationen auf zusätzliche Erziehungshilfen und Beratung
-angewiesen sind,
-in der Absicht, die privaten Träger der Jugendhilfe zu unterstützen und
-soweit notwendig durch staatliche Dienste zu ergänzen sowie die gesamte
-Jugendhilfe im Kanton wirksam zu koordinieren,
-gestützt auf Artikel 25 der Kantonsverfassung vom 19. Mai 1968 2,
-auf Antrag des Kantonsrates,
-folgendes Gesetz:
-I. Allgemeine Bestimmungen
-A. Zweck und Geltungsbereich
-Art. 1
 
-Zweck, Vorrang allgemein
+Kinder- und Jugendförderungsgesetz
 
-Das Gesetz über die Jugendhilfe dient der Förderung von Kindern und
-Jugendlichen bei der Entfaltung ihrer Persönlichkeit.
+(KJFG)
 
-1
+vom 06.12.2012 (Stand 01.02.2013)
 
-Diese Aufgabe haben zunächst Eltern, Schule und Kirche als
-Erziehungsträger wahrzunehmen; deren Rechte und Pflichten werden durch
-dieses Gesetz nicht berührt.
+Der Kantonsrat des Kantons Obwalden,
 
-2
+gestützt auf Artikel 25 und 60 der Kantonsverfassung vom 19. Mai 1968[^1],
 
-Art. 2
+beschliesst:
 
-Persönlicher Geltungsbereich
+# 1. Allgemeine Bestimmungen
 
-Die Bestimmungen dieses Gesetzes gelten für Kinder und Jugendliche bis
-zur Erreichung der Volljährigkeit, soweit das Gesetz keine besonderen
-Unterscheidungen trifft. 3
-Art. 3
+###### Art. 1 Zweck und Gegenstand
 
-Sachlicher Geltungsbereich
+<sup>1</sup> Dieses Gesetz bezweckt, Kinder und Jugendliche, die ihren zivilrechtlichen Wohnsitz oder ihren Ausbildungs- oder Arbeitsort im Kanton haben, in ihrer körperlichen und geistigen Entwicklung zu fördern und ihre soziale, kulturelle und gesellschaftspolitische Integration zu unterstützen, damit sie zu Personen heranwachsen, die Verantwortung für sich selbst und für die Gemeinschaft übernehmen.
 
-Jugendhilfe im Sinne dieses Gesetzes geschieht durch:
-a. Förderungshilfe: sie bezweckt die Förderung oder Ergänzung
-nichtstaatlicher Träger, welche Jugendhilfe durch persönliche, sachliche
-oder finanzielle Mittel im Sinne dieses Gesetzes leisten;
-b. Jugendpflege: sie bezweckt die erzieherische, gesundheitliche und
-kulturelle Förderung der Jugend in der Öffentlichkeit;
-1
+<sup>2</sup> Es regelt Zuständigkeiten, Organisation, Aufgaben und Finanzierung der ausserschulischen Kinder- und Jugendförderung. Vorbehalten bleiben Bestimmungen für die Förderung von Kindern und Jugendlichen im Rahmen anderer Gesetzgebungen, insbesondere im Bereich des Kindes- und Jugendschutzes, der Bildung und der Sportförderung.
 
-2
-3
+<sup>3</sup> Es ist nicht anwendbar auf stationäre Angebote wie Kinder- und Jugendheime oder Fremdbetreuungsangebote, die von Familien oder Einrichtungen erbracht werden.
 
-LB XIV, 330; geändert durch das Gesetz über die Bereinigung der amtlichen
-Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
-2007 (ABl 2007, 420), und den Anhang zum Nachtrag zum Gesetz betreffend die
-Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit
-1. Januar 2013 (ABl 2012, 798 und 1177)
-GDB 101
-Geändert durch den Anhang zum Nachtrag zum EG ZGB vom 3. Mai 2012
+###### Art. 2 Begriffe
 
-Gesetz über die Jugendhilfe
+<sup>1</sup> In diesem Gesetz bedeuten:
 
-874.1
+- a. Kinder und Jugendliche: Personen bis zum Erreichen des 25. Altersjahrs;
+- b. ausserschulische Arbeit: offene und verbandliche Arbeit mit Kindern und Jugendlichen, die örtlich und zeitlich ausserhalb der Schule geleistet wird;
+- c. Erziehungsberechtigte: Eltern und andere Personen, die nach Massgabe des Schweizerischen Zivilgesetzbuchs die Verantwortung für die Erziehung des Kindes und des Jugendlichen tragen;
+- d. andere Trägerschaften: Kirchen (Kirchgemeinden und deren Verbände), Vereine, Organisationen und Gruppierungen, die ausserschulische Arbeit leisten.
 
-c. sozial-kulturelle Hilfe: sie bezweckt die Hilfe zur Bewältigung der
-gesellschaftlich-wirtschaftlichen Umweltprobleme;
-d. Hilfe für Kinder und Jugendliche in besonderen Lebenslagen: sie
-bezweckt Leistungen für die gefährdete oder geschädigte Jugend
-(Jugendfürsorge).
-B. Grundsätze
-Art. 4
+# 2. Grundsätze
 
-Subsidiaritätsprinzip
+###### Art. 3 Verantwortung der Erziehungsberechtigten
 
-Die Jugendhilfe erfolgt zunächst durch nichtstaatliche Träger; soweit solche
-fehlen oder deren Tätigkeit keinen Erfolg zeitigt oder erwarten lässt, tritt die
-öffentliche Jugendhilfe ein.
+<sup>1</sup> Die Erziehungsberechtigten sind verantwortlich für das Wohl und die Entwicklung ihrer Kinder und Jugendlichen. Sie sorgen für ihre Erziehung, ihren Unterhalt und ihren Schutz und nehmen die Verantwortung wahr, die ihnen von Gesetzes wegen zukommt.
 
-1
-
-Die öffentliche Jugendhilfe tritt insbesondere ein, wo die Tätigkeit der
-Erziehungsträger der Ergänzung und Förderung bedarf oder die Entfaltung
-der Persönlichkeit des Jugendlichen nicht oder nur ungenügend ermöglicht.
-
-2
-
-Art. 5
-
-Erziehungsträger, Erziehungsberechtigte
+###### Art. 4 Gesellschaftliche Aufgabe
 
-Als Erziehungsträger, deren Rechte und Pflichten durch die öffentliche
-Jugendhilfe zu berücksichtigen sind, gelten zunächst die Eltern oder deren
-Vertreter sowie Schule und Kirche.
-
-1
+<sup>1</sup> Kinder- und Jugendförderung ist eine gesellschaftliche Aufgabe, die von Erziehungsberechtigten, engagierten Erwachsenen, anderen Trägerschaften und insbesondere Kindern und Jugendlichen selber geleistet wird.
 
-Als Erziehungsberechtigter gilt, wer unmittelbar das Recht und die Pflicht
-hat, für die Person des Jugendlichen zu sorgen.
+<sup>2</sup> Sie umfasst alle Formen der Unterstützung von Angeboten, Diensten, Einrichtungen und Trägern der ausserschulischen Arbeit mit Kindern und Jugendlichen, die dazu beitragen, günstige Rahmenbedingungen zu schaffen, innerhalb derer sich Kinder und Jugendliche zu selbstständigen und sozial verantwortlichen Personen entfalten können.
 
-2
+###### Art. 5 Subsidiarität
 
-Art. 6
+<sup>1</sup> Die Kinder- und Jugendförderung des Kantons und der Gemeinden erfolgt subsidiär. Sie tritt da ein, wo es zur Entwicklung der Kinder und Jugendlichen zu selbstständigen und sozial verantwortlichen Personen einer besonderen Unterstützung und Förderung bedarf.
 
-Grundrichtung der Erziehung
+###### Art. 6 Zusammenarbeit
 
-Die vom Inhaber der elterlichen Sorge bestimmte Grundrichtung der
-Erziehung ist durch die Träger der Jugendhilfe zu berücksichtigen, sofern
-hierdurch nicht das Wohl des Jugendlichen gefährdet ist. 4
-Art. 7
+<sup>1</sup> Alle Beteiligten in der Kinder- und Jugendförderung, insbesondere die Erziehungsberechtigten, der Kanton, die Gemeinden und andere Trägerschaften , arbeiten im Rahmen ihrer Verantwortlichkeiten aktiv zusammen. Sie orientieren sich am Wohl der Kinder und Jugendlichen und berücksichtigen deren Meinung entsprechend ihrem Alter und ihrer Reife.
 
-Mitwirkung
+###### Art. 7 Handlungsfelder
 
-Bei der Jugendhilfe ist eine sinnvolle Zusammenarbeit mit den
-Erziehungsberechtigten sowie der altersgerechte aktive Einbezug der
-Jugendlichen anzustreben.
+<sup>1</sup> Alle Aktivitäten mit Kindern und Jugendlichen im Rahmen dieses Gesetzes dienen gesundheitsfördernden, kommunikativen, sozialen, kulturellen oder gesellschaftspolitischen Zielsetzungen.
 
-1
+# 3. Zuständigkeiten und Organisation
 
-Angemessene Wünsche der Erziehungsberechtigten zur Gestaltung der
-Jugendhilfe im Einzelfall sind zu berücksichtigen.
-
-2
+###### Art. 8 Grundsatz
 
-II. Leistungen
-Art. 8
+<sup>1</sup> Die öffentliche Kinder- und Jugendförderung ist grundsätzlich eine Verbundaufgabe des Kantons und der Gemeinden.
 
-Förderungshilfe
+###### Art. 9 Kanton
 
-Die Förderungshilfe nach Artikel 3 Buchstabe a dieses Gesetzes wird
-durch die Gemeinden und den Kanton geleistet.
+<sup>1</sup> Der Kanton unterstützt und begleitet die Kinder- und Jugendförderung der Gemeinden, indem er insbesondere:
 
-1
+- a. einen kantonalen Jugendbeauftragten oder eine kantonale Jugendbeauftragte einsetzt;
+- b. eine Beratungsstelle für die individuelle Beratung von Kindern, Jugendlichen und ihren Erziehungsberechtigten führt.
 
-Sie erfolgt nach Massgabe von Artikel 4 dieses Gesetzes durch folgende
-Mittel:
-a. einmalige oder laufende Zuschüsse an die Institutionen;
-b. Zuschüsse an die Kosten der Jugendpflege, der sozial-kulturellen Hilfe,
-der Hilfe für Kinder und Jugendliche in besonderen Lebenslagen oder
-durch Kostengutstand;
-c. sachliche oder personelle Ergänzung der Institutionen;
-d. fachliche Unterstützung durch die Dienststellen für Jugendhilfe.
-2
+###### Art. 10 Sicherheits- und Sozialdepartement[^2]
 
-4
+<sup>1</sup> Das Sicherheits- und Sozialdepartement ist zuständig für den Vollzug dieses Gesetzes, soweit die Gesetzgebung keine andere Zuständigkeit vorsieht und nicht die Gemeinden für den Vollzug verantwortlich sind.
 
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 16.)
+###### Art. 11 Gemeinden
 
-Gesetz über die Jugendhilfe
-Art. 9
+<sup>1</sup> Die Gemeinden fördern die ausserschulische Arbeit mit Kindern und Jugendlichen, indem sie insbesondere operative Jugendarbeit leisten oder Dritte mit Aufgaben der Kinder- und Jugendförderung beauftragen.
 
-874.1
+<sup>2</sup> Sie fördern die regionale Zusammenarbeit in diesem Bereich.
 
-Jugendpflege
+# 4. Aufgaben im Einzelnen
 
-Die Jugendpflege nach Artikel 3 Buchstabe b erfolgt durch die kantonalen
-Dienststellen
-der
-Jugendhilfe,
-insbesondere
-durch
-die
-Jugendberatungsstelle gemäss Artikel 14 dieses Gesetzes.
-1
+###### Art. 12 Individuelle Beratung
 
-Sie umfasst insbesondere:
-a. die fachliche Unterstützung und Beratung der Erziehungsträger;
-b. die Zusammenarbeit mit und die Förderung von Jugendlichen sowie von
-Organisationen,
-Einrichtungen
-und
-Veranstaltungen,
-welche
-Jugendpflege im Sinne dieses Gesetzes leisten;
-c. die
-Gesundheitspflege
-und
-Lebenskunde
-mit
-besonderer
-Berücksichtigung der Suchtgefahren;
-d. Freizeiteinrichtungen;
-e. Film- und Medienerziehung;
-f. kulturelle Veranstaltungen.
-2
+<sup>1</sup> Der Kanton führt eine Beratungsstelle für die individuelle Beratung von Kindern, Jugendlichen und Familien bei persönlichen Problemen, die nicht unmittelbar mit der Schule, der schulischen Entwicklung oder der Berufswahl in Zusammenhang stehen.
 
-Art. 10
+<sup>2</sup> Die individuelle Beratung von Kindern und Jugendlichen umfasst die Beratung bei Fragestellungen, welche die persönliche Entwicklung und das soziale Umfeld betreffen.
 
-Sozial-kulturelle Hilfe
+<sup>3</sup> Die individuelle Beratung von Familien umfasst die Beratung bei konkreten Erziehungs- und Familienfragen.
 
-Die sozial-kulturelle Hilfe nach Artikel 3 Buchstabe c dieses Gesetzes
-erfolgt durch die Zusammenarbeit der Institutionen der Jugendhilfe mit den
-Wirtschaftskreisen, um sie für eine Berücksichtigung der Anforderungen
-einer jugendgemässen Gestaltung ihrer Einrichtungen oder Betätigungen zu
-gewinnen bzw. zu verhalten.
+###### Art. 13 Projekte, Angebote, Veranstaltungen
 
-1
+<sup>1</sup> Der Kanton und die Gemeinden fördern Projekte, Angebote und Veranstaltungen von und mit Kindern und Jugendlichen sowie für Kinder und Jugendliche. Sie können dabei auch mit anderen Trägerschaften zusammenarbeiten.
 
-Sie umfasst ebenfalls gesetzliche Bestimmungen über den Jugendfilm, die
-Jugendliteratur und die Bekämpfung der Suchtgefahren.
+<sup>2</sup> Der Kanton ist insbesondere zuständig für:
 
-2
+- a. die Initiierung und Entwicklung von Projekten, Angeboten und Veranstaltungen zu aktuellen Themen in der Kinder- und Jugendförderung;
+- b. die gemeindeübergreifende Umsetzung in Zusammenarbeit mit den Gemeinden;
+- c. die Beratung und Unterstützung von Gemeinden bei der kommunalen Umsetzung.
 
-Art. 11
+<sup>3</sup> Die Gemeinden sind insbesondere zuständig für:
 
-Hilfe in besonderen Lebenslagen
+- a. die Initiierung und Umsetzung von Projekten, Angeboten und Veranstaltungen in ihrer Gemeinde;
+- b. die Beratung und Unterstützung von Kindern und Jugendlichen bei der Umsetzung in ihrer Gemeinde.
 
-Die Hilfe für Kinder und Jugendliche in besonderen Lebenslagen nach
-Artikel 3 Buchstabe d dieses Gesetzes erfolgt durch:
-a. persönliche Hilfe: sie besteht in der persönlichen Beratung und
-Behandlung der Jugendlichen und allenfalls der Erziehungsberechtigten;
-b. gesetzliche Einzelhilfe: sie besteht in einzelnen helfenden Massnahmen
-für gefährdete und geschädigte Jugendliche;
-c. Sonderhilfen: sie gewähren über die persönliche Hilfe hinausgehende
-besondere Leistungen wie:
-1. Hilfe für Säuglinge und Kleinkinder;
-2. Hilfe für körperlich und geistig behinderte Jugendliche;
-3. Hilfe für kranke und verhaltensgestörte Jugendliche;
-4. Hilfe für Pflegekinder;
-5. Hilfe für Kinder und Jugendliche in Heimen.
-1
+###### Art. 14 Allgemeine Beratung und Unterstützung
 
-Auf Hilfe für Kinder und Jugendliche in besonderen Lebenslagen besteht
-ein Rechtsanspruch.
+<sup>1</sup> Der Kanton und die Gemeinden fördern die Information und das Wissen über ausserschulische Arbeit mit Kindern und Jugendlichen.
 
-2
+<sup>2</sup> Der Kanton ist insbesondere zuständig für:
 
-III. Organisation
-Art. 12
+- a. die Beratung von kantonalen und kommunalen Behörden sowie anderen Trägerschaften;
+- b. die Beratung und Unterstützung der Gemeinden bei der Entwicklung und Umsetzung von Jugendleitbildern, Handlungskonzepten und Evaluationen.
 
-Jugendhilfekommission
+<sup>3</sup> Die Gemeinden sind insbesondere zuständig für:
 
-Der Regierungsrat ernennt eine kantonale Jugendhilfekommission als
-Organ für die Gesamtkoordination der staatlichen und nichtstaatlichen
-Jugendhilfe.
+- a. die Beratung von Kindern und Jugendlichen und anderen Trägerschaften in Fragen der Kinder- und Jugendförderung;
+- b. die Erarbeitung, den Erlass und die Umsetzung von Jugendleitbildern und Jugendkonzepten.
 
-1
+###### Art. 15 Koordination
 
-Die Jugendhilfekommission besteht aus fünf Vertretern der staatlichen und
-nichtstaatlichen Jugendhilfe. Der Leiter der kantonalen Jugendberatungsstelle gemäss Artikel 14 dieses Gesetzes gehört der Kommission von Amtes
-wegen an.
+<sup>1</sup> Der Kanton und die Gemeinden ergreifen geeignete Massnahmen, um die verschiedenen Beteiligten, insbesondere andere Trägerschaften und engagierte Personen, in der ausserschulischen Arbeit mit Kindern und Jugendlichen untereinander zu vernetzen und ihre Aktivitäten zu koordinieren.
 
-2
+<sup>2</sup> Der Kanton ist zuständig für die Koordination der ausserschulischen Arbeit mit Kindern und Jugendlichen zwischen den Gemeinden sowie die Koordination der Aktivitäten auf kantonaler Ebene.
 
-Gesetz über die Jugendhilfe
+<sup>3</sup> Die Gemeinden sind zuständig für die Koordination der Aktivitäten auf kommunaler Ebene.
 
-874.1
+###### Art. 16 Mitwirkung
 
-Ihr obliegt insbesondere:
-a. die Antragstellung auf Förderungshilfe bei den Gemeinden und im
-Kanton;
-b. die Beratung und Unterstützung des kantonalen Jugendberaters;
-c. die Wahrnehmung und Prüfung allgemeiner und besonderer
-Jugendprobleme im Kanton und die Vorbereitung der notwendigen
-Hilfsmassnahmen;
-d. die Aufstellung eines Kataloges positiver Massnahmen der Jugendhilfe
-und die Anregung besonderer Aktionen in der Öffentlichkeit.
-3
+<sup>1</sup> Kinder und Jugendliche sind in der Kinder- und Jugendförderung zu Beteiligten zu machen. Der Kanton und die Gemeinden fördern die Mitwirkungsmöglichkeiten von Kindern und Jugendlichen bei Prozessen und Entscheiden, von welchen sie betroffen sind.
 
-Art. 13
+<sup>2</sup> Kinder und Jugendliche übernehmen dabei im Rahmen ihres Alters und ihrer Reife Eigenverantwortung und Eigeninitiative.
 
-Kommission für Medienfragen
+<sup>3</sup> Der Kanton ist zuständig für die Förderung der Partizipationsmöglichkeiten von Kindern und Jugendlichen auf kantonaler Ebene.
 
-Der Regierungsrat ernennt eine kantonale Kommission für Medienfragen
-zur Bearbeitung der Fragen des Jugendfilms und der Medienkunde.
+<sup>4</sup> Die Gemeinden sind zuständig für die Förderung der Partizipationsmöglichkeiten von Kindern und Jugendlichen auf kommunaler Ebene.
 
-1
+###### Art. 17 Infrastruktur a. regionale Infrastruktur
 
-Diese Kommission besteht aus mindestens drei Fachleuten. Der Leiter der
-Jugendberatungsstelle gemäss Artikel 14 dieses Gesetzes nimmt an den
-Sitzungen von Amtes wegen teil.
+<sup>1</sup> Der Kanton stellt Jugendlichen, welche die Volksschulstufe abgeschlossen haben (in der Regel ab dem 16. Altersjahr bis zum vollendeten 25. Altersjahr) regionale Infrastrukturen als Begegnungsstätten und für die Durchführung von Aktivitäten und Veranstaltungen zur Verfügung.
 
-2
+<sup>2</sup> Das Sicherheits- und Sozialdepartement schliesst für die Führung oder den Betrieb von regionalen Infrastrukturen mit den entsprechenden Trägerschaften einen Leistungsauftrag ab.
 
-Art. 14
-1
+###### Art. 18 b. kommunale Infrastruktur
 
-Kantonale Jugendberatungsstelle
+<sup>1</sup> Die Gemeinden stellen Kindern und Jugendlichen bis zum Abschluss der Volksschulstufe (in der Regel bis zum Erreichen des 16. Altersjahres) auf ihrem Gemeindegebiet Infrastrukturen als Begegnungsstätten und für die Durchführung von Aktivitäten und Veranstaltungen zur Verfügung.
 
-Der Regierungsrat errichtet eine kantonale Jugendberatungsstelle.
+###### Art. 19 Beiträge
 
-Dem Leiter der Jugendberatungsstelle obliegt insbesondere die
-Koordination der übrigen Dienststellen sowie der praktischen Jugendhilfe
-staatlicher und nichtstaatlicher Stellen.
+<sup>1</sup> Der Kanton und die Gemeinden unterstützen die ausserschulische Arbeit mit Kindern und Jugendlichen durch die Gewährung von einmaligen oder wiederkehrenden Beiträgen. Es besteht kein Rechtsanspruch auf die Gewährung von Beiträgen.
 
-2
+<sup>2</sup> Der Kanton unterstützt Vereine und Jugendorganisationen sowie Projekte, Angebote und Veranstaltungen, die Kindern und Jugendlichen aus allen Gemeinden offenstehen. Die Gewährung von Beiträgen durch den Kanton wird durch das Sicherheits- und Sozialdepartement unter den Departementen koordiniert.
 
-Art. 15
+<sup>3</sup> Die Gemeinden unterstützen Vereine und Jugendorganisationen sowie die Umsetzung von Projekten, Angeboten und Veranstaltungen in ihrer Gemeinde.
 
-Kantonale Dienststellen der Jugendhilfe
+# 5. Finanzierung
 
-Dienststellen im Sinne von Artikel 14 dieses Gesetzes sind:
-a. die allgemeine Berufsberatung für die männliche und weibliche Jugend;
-b. die Erziehungsberatung und der schulpsychologische Dienst;
-c. der Sprachheildienst;
-d. der Schulgesundheits- und Schulzahnpflegedienst.
-1
+###### Art. 20 Kanton und Gemeinden
 
-2
+<sup>1</sup> Der Kanton und die Gemeinden finanzieren im Rahmen ihrer Budgets und ihrer Finanzbefugnisse die ihnen von diesem Gesetz zugewiesenen Aufgaben.
 
-Der Regierungsrat kann weitere Dienststellen errichten.
+<sup>2</sup> Der Kanton trägt insbesondere die Kosten für:
 
-Art. 16
+- a. den kantonalen Jugendbeauftragten oder die kantonale Jugendbeauftragte gemäss Art. 9 Bst. a dieses Gesetzes;
+- b. die individuelle Beratung gemäss Art. 9 Bst. b dieses Gesetzes;
+- c. Projekte, Angebote und Veranstaltungen gemäss Art. 13 Abs. 2 dieses Gesetzes;
+- d. die Investitionskosten und die betrieblichen Infrastrukturkosten für regionale Infrastrukturen gemäss Art. 17 dieses Gesetzes, soweit nicht Dritte Beiträge entrichten.
 
-Jugendhilfekonferenz
+<sup>3</sup> Die Gemeinden tragen insbesondere die Kosten für:
 
-Die Jugendberatungsstelle lädt jährlich mindestens einmal die Vertreter der
-staatlichen und nichtstaatlichen Jugendhilfe zur Jugendhilfekonferenz ein.
+- a. die operative Jugendarbeit gemäss Art. 11 dieses Gesetzes;
+- b. Projekte, Angebote und Veranstaltungen gemäss Art. 13 Abs. 3 dieses Gesetzes;
+- c. die Investitionskosten und die betrieblichen Infrastrukturkosten für kommunale Infrastrukturen gemäss Art. 18 dieses Gesetzes, soweit nicht Dritte Beiträge entrichten.
 
-1
+###### Art. 21 Unentgeltlichkeit
 
-Die Konferenz dient der Förderung der Jugendhilfe auf kantonaler Ebene
-durch die Behandlung aktueller Jugendfragen, durch die Formulierung von
-Anregungen und Empfehlungen zuhanden der zuständigen Organe sowie
-durch die Verteilung und Durchführung gemeinsam festgelegter Aktionen.
+<sup>1</sup> Der Kanton und die Gemeinden erfüllen die Aufgaben im Rahmen dieses Gesetzes grundsätzlich unentgeltlich.
 
-2
+# 6. Schlussbestimmungen
 
-Art. 17
+###### Art. 22 Vollzug
 
-Einwohnergemeinde
+<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
-Die Einwohnergemeinde ist zuständig für:
-a. die Bewilligung von Mitteln im Rahmen der Förderungshilfe nach Artikel 3
-Buchstabe a dieses Gesetzes auf Gemeindeebene;
-b. die sozial-kulturelle Hilfe nach Artikel 3 Buchstabe c dieses Gesetzes;
-c. die Organisation der Hilfe für Jugendliche in besonderen Lebenslagen
-gemäss Artikel 3 Buchstabe d dieses Gesetzes (Jugendfürsorge).
-Art. 18
+###### Art. 23 Aufhebung und Änderung bisherigen Rechts
 
-Regierungsrat
+<sup>1</sup> ...[^3]
 
-Der Regierungsrat ist für die Förderungshilfe nach Artikel 3 Buchstabe a
-dieses Gesetzes auf kantonaler Ebene zuständig.
+###### Art. 24 Inkrafttreten
 
-Gesetz über die Jugendhilfe
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt[^4]. Es unterliegt dem fakultativen Referendum.
 
-874.1
+OGS 2012, 69
 
-IV. Schlussbestimmungen
-Art. 19
+# Änderungstabelle - Nach Beschluss
 
-Delegation
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 06.12.2012 | 01.02.2013 | Erlass | Erstfassung | OGS 2012, 69 |
 
-Der Kantonsrat wird ermächtigt, alle im Zusammenhang mit dem
-Jugendhilferecht durch den Kanton zu erlassenden Bestimmungen auf dem
-Verordnungsweg zu regeln.
-Art. 20
+# Änderungstabelle - Nach Artikel
 
-Inkrafttreten
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.12.2012 | 01.02.2013 | Erstfassung | OGS 2012, 69 |
 
-Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft. 5
-Art. 21
-
-Aufhebung bisherigen Rechts
-
-Mit dem Inkrafttreten dieses Gesetzes sind alle damit in Widerspruch
-stehenden kantonalen Erlasse aufgehoben, insbesondere:
-a. Artikel 71 des Gesetzes betreffend die Einführung des Schweizerischen
-Zivilgesetzbuches vom 30. April 1911 6;
-b. die Verordnung betreffend Schutzaufsicht über Minderjährige vom
-5. Oktober 1901 7;
-c. die Verordnung über die Aufnahme von Pflegekindern vom 29.
-November 1950 8;
-d. Artikel 7 der Verordnung betreffend Theater, Konzerte und andere
-Produktionen und die Spiele vom 22. Dezember 1924 9;
-e. die Verfügung der Polizeidirektion betreffend Kinobesuch Jugendlicher
-vom 23. August 1952 10.
-Art. 22
-
-Vollzug
-
-Der Regierungsrat wird mit dem Vollzug beauftragt.
-
-5
-6
-7
-8
-9
-10
-
-An der Volksabstimmung vom 2. Dezember 1973 angenommen
-LB V, 17
-LB IV, 15
-LB VIII, 385
-LB VI, 60
-LB IX, 94
+[^1]: GDB 101.0
+[^2]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
+[^3]: Aufgehoben werden das Gesetz über die Jugendhilfe vom 2. Dezember 1973 (OGS 1974, 87, OGS 2007, 13, die Verordnung zum Gesetz über die Jugendhilfe vom 14. Dezember 1973 (OGS 1974, 88, OGS 1989, 93, OGS 2010, 33, Ziff. III.25.) und die Verordnung über die kantonale Jugendberatungsstelle vom 16. November 1984 (OGS 1986, 29, OGS 2001, 83, S. 48, OGS 2007, 13). Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2012, 69 konsultiert werden
+[^4]: Vom Regierungsrat auf den 1. Feburar 2013 in Kraft gesetzt (OGS 2013, 2)
