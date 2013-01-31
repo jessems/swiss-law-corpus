@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20130101-fr-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20130201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 1er janvier 2013)
+du 8 juin 2012 (Etat le 1er février 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -100,15 +100,27 @@ rechange, à destination de la Syrie ou à des fins d’utilisation en Syrie son
 
 ceptibles d’être utilisés à des fins de répression interne, à destination de la Syrie ou à
 des fins d’utilisation en Syrie sont interdits.
+2bis L’achat, l’acquisition, l’importation et le transit de biens d’équipement militaires
+
+de toute sorte, y compris les armes et les munitions, les véhicules et les équipements
+militaires, le matériel paramilitaire, de même que leurs accessoires et pièces de
+rechange, en provenance de la Syrie ou originaire de Syrie sont interdits.2
 3 La fourniture de services de toute sorte, y compris les services financiers, les
 
-services de courtage et le conseil technique, ainsi que l’octroi de moyens financiers
-liés à la vente, à la fourniture, à l’exportation, au transit, à la fabrication ou à
-l’utilisation des biens cités aux al. 1 et 2 sont interdits.
+services de courtage et le conseil technique, l’octroi de moyens financiers ainsi que
+la mise à disposition de produits d’assurance et de réassurance et les services de
+courtage liés à ces produits en relation avec l’achat, la vente, l’acquisition, la livraison, l’importation, l’exportation, le transit, la fabrication ou l’utilisation des biens
+cités aux al. 1 à 2bis sont interdits.3
 4 Le Secrétariat d’Etat à l’économie (SECO) peut, après consultation des services
 
 compétents du Département fédéral des affaires étrangères (DFAE), autoriser des
 exceptions aux interdictions prévues aux al. 1 à 3 pour:
+
+2
+3
+
+2
+
 a.
 
 des biens et services destinés exclusivement au soutien des observateurs militaires des forces des Nations Unies ou à être utilisés par cette dernière;
@@ -117,26 +129,28 @@ b.
 
 des équipements militaires non létaux destinés exclusivement à un usage
 humanitaire ou de protection ou à des programmes des Nations Unies, de
+
+Introduit par le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
+(RO 2013 55).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
+(RO 2013 55).
+
+Mesures à l’encontre de la Syrie
+
+946.231.172.7
+
 l’Union européenne ou de la Confédération pour la mise en place
 d’institutions ou pour des opérations de gestion de crise;
-
 c.
 
 des armes de chasse et de sport, ainsi que leurs munitions, accessoires et pièces de rechange.
 
-5 Les interdictions prévues aux al. 1 à 3 ne s’appliquent pas à l’exportation tempo-
+5 Les interdictions prévues aux al. 1, 2 et 3 ne s’appliquent pas à l’exportation tem-
 
-raire de vêtements de protection, y compris les gilets et casques pare-balles, par le
+poraire de vêtements de protection, y compris les gilets et casques pare-balles, par le
 personnel des Nations Unies, de l’Union européenne ou de la Confédération, les
-représentants des médias et les agents humanitaires, pour leur usage personnel.
-
-2
-
-Mesures à l’encontre de la Syrie
-
+représentants des médias et les agents humanitaires, pour leur usage personnel.4
 Art. 3
-
-946.231.172.7
 
 Interdictions concernant le pétrole et les produits pétroliers
 
@@ -184,7 +198,17 @@ financement en relation avec les activités visées à l’al. 1.
 
 pour permettre d’honorer des contrats existants, après consultation des services
 compétents du DFAE.
+4
+
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
+(RO 2013 55).
+
+3
+
+946.231.172.7
 Art. 5
+
+Commerce extérieur
 
 Interdictions concernant la production d’électricité
 
@@ -197,21 +221,15 @@ centrales visant la production d’électricité.
 
 entités syriennes qui participent à la construction de nouvelles centrales pour la
 production d’électricité en Syrie et de créer des coentreprises avec elles.
-
-3
-
-946.231.172.7
-
-Commerce extérieur
-
 3 La vente, la livraison, l’exportation et le transit à destination de la Syrie des équi-
 
 pements et des technologies cités à l’annexe 4 devant servir pour la construction de
 nouvelles centrales pour la production d’électricité sont interdits.
-4 Il est interdit de fournir une assistance technique et une aide financière en relation
+4 Il est interdit de fournir une assistance technique et une aide financière et de mettre
 
-avec la vente, la livraison, l’exportation et le transit d’équipement et de technologie
-visés à l’annexe 4.
+à disposition des produits d’assurance et de réassurance en relation avec la vente, la
+livraison, l’exportation et le transit des équipements et des technologies cités à
+l’annexe 4.5
 5 Le SECO peut accorder des dérogations aux interdictions formulées aux al. 3 et 4
 
 pour permettre d’honorer des contrats existants, après consultation des services
@@ -243,16 +261,26 @@ Art. 7
 Interdictions concernant les pièces et les billets
 
 Il est interdit de fournir, de vendre ou de faire parvenir d’une autre manière à la
-Banque centrale de Syrie des pièces ou des billets neufs libellés en monnaie syrienne, frappées ou imprimés en Suisse ainsi que de fournir une aide financière ou une
+Banque centrale de Syrie des pièces ou des billets neufs libellés en monnaie syrien-
+
+5
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
+(RO 2013 55).
+
+Mesures à l’encontre de la Syrie
+
+946.231.172.7
+
+ne, frappées ou imprimés en Suisse ainsi que de fournir une aide financière ou une
 assistance technique dans ce cadre.
 Art. 8
 
 Interdictions concernant les métaux précieux et les diamants
 
 Il est interdit:
-
-4
-
 a.
 
 de vendre, de fournir, de transférer ou d’exporter, directement ou indirectement, des métaux précieux et des diamants figurant sur la liste de l’annexe 6
@@ -263,19 +291,15 @@ compte, selon leurs instructions, ou contrôlée par eux;
 b.
 
 d’acheter, d’importer ou de transporter, directement ou indirectement, des
-métaux précieux et des diamants figurant sur la liste de l’annexe 6 au gou-
-
-Mesures à l’encontre de la Syrie
-
-946.231.172.7
-
-vernement syrien, à ses organismes, entreprises et agences publics, à la Banque centrale de Syrie et à toute personne ou entité agissant pour leur compte,
+métaux précieux et des diamants figurant sur la liste de l’annexe 6 au gouvernement syrien, à ses organismes, entreprises et agences publics, à la Banque centrale de Syrie et à toute personne ou entité agissant pour leur compte,
 selon leurs instructions, ou contrôlée par eux;
+
 c.
+
+de fournir des services de courtage ou un financement pour les activités visées aux let. a et b.
 
 Art. 9
 
-de fournir des services de courtage ou un financement pour les activités visées aux let. a et b.
 Interdictions concernant la livraison d’articles de luxe
 
 Il est interdit de vendre, de fournir, d’exporter et de transférer en Syrie les articles de
@@ -306,12 +330,22 @@ d’honorer des contrats existants;
 
 c.
 
-d’honorer des créances en application d’une décision judiciaire, administrative ou arbitrale; ou
+d’honorer des créances en application d’une décision judiciaire, administrative ou arbitrale;
 
 d.
 
-de sauvegarder des intérêts suisses.
+de sauvegarder des intérêts suisses; ou
 
+5
+
+946.231.172.7
+
+Commerce extérieur
+
+e.6 de fournir un appui financier à des ressortissants syriens non inscrits sur la
+liste figurant à l’annexe 7 qui:
+1. suivent un enseignement ou une formation professionnelle en Suisse, ou
+2. y sont engagés dans la recherche universitaire.
 4 Le SECO peut, exceptionnellement, autoriser la libération d’avoirs et de ressources
 
 économiques gelés de la Banque centrale de Syrie ou d’avoirs et de ressources
@@ -334,13 +368,7 @@ d’honorer les contrats commerciaux, dans la mesure où le paiement ne favorise
 5 Le SECO autorise les dérogations prévues aux al. 3 et 4 après avoir consulté les
 
 services compétents du DFAE et du Département fédéral des finances (DFF).
-
-5
-
-946.231.172.7
 Art. 11
-
-Commerce extérieur
 
 Interdictions concernant la Banque européenne d’investissement
 
@@ -377,6 +405,18 @@ personne ou d’une entité visée à la let. a, b, ou c.
 
 par l’Etat émises après l’entrée en vigueur de la présente ordonnance à une personne
 ou à une entité visée à l’al. 1.
+
+6
+
+6
+
+Introduite par le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
+(RO 2013 55).
+
+Mesures à l’encontre de la Syrie
+
+946.231.172.7
+
 3 Il est interdit d’assister une personne ou une entité visée à l’al. 1 lors de l’émission
 
 d’obligations de l’Etat ou garanties par l’Etat, en fournissant des services de courtage, en faisant de la publicité pour ces obligations ou en fournissant tout autre service
@@ -420,13 +460,6 @@ Interdictions concernant les produits d’assurance et de réassurance
 1 Il est interdit de conclure, de prolonger ou de reconduire des conventions d’assu-
 
 rance ou de réassurance avec:
-
-6
-
-Mesures à l’encontre de la Syrie
-
-946.231.172.7
-
 a.
 
 la Syrie ou son gouvernement et ses organismes, entreprises et agences publics;
@@ -452,18 +485,27 @@ une personne ou une entité visée à l’al. 1, let. a.
 
 présente ordonnance peuvent être honorés.
 
+7
+
+946.231.172.7
+
+Commerce extérieur
+
 Section 4
 
 Autres restrictions
 
-Art. 15
+Art. 157
 
-Interdictions concernant les vols de fret
+Interdictions concernant le trafic aérien
 
-1 L’accès aux aéroports suisses est interdit à tous les vols de fret effectués par des
+1 L’accès aux aéroports suisses est interdit à tous les vols effectués par la Syrian
 
-transporteurs syriens, à l’exception des vols mixtes pour les passagers et le fret.
-2 Les vols de fret à but humanitaire sont autorisés.
+Arab Airlines.
+2 Il est en outre interdit à tous les vols de fret effectués par des transporteurs syriens,
+
+à l’exception des vols mixtes pour les passagers et le fret.
+3 Les vols à but humanitaire sont autorisés.
 
 Art. 16
 
@@ -494,12 +536,6 @@ c.
 
 si la sauvegarde d’intérêts suisses l’exige.
 
-7
-
-946.231.172.7
-
-Commerce extérieur
-
 Section 5
 
 Exécution et dispositions pénales
@@ -511,15 +547,30 @@ Contrôle et exécution
 1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 2 à 14 et
 
 16.
-2 L’Office fédéral de l’aviation civile surveille le respect des mesures relatives aux
+2 L’Office fédéral de l’aviation civile surveille l’exécution des mesures prévues à
 
-vols de fret prévues à l’art. 15.
+l’art. 15.8
 3 L’ODM
 
 surveille l’exécution de l’interdiction d’entrée et de transit prévue à
 
 l’art. 17.
 4 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
+
+7
+8
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
+(RO 2013 55).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
+(RO 2013 55).
+
+Mesures à l’encontre de la Syrie
+
+946.231.172.7
+
 5 Sur instruction du SECO, les autorités compétentes prennent les mesures nécessai-
 
 res pour le gel des ressources économiques, par exemple la mention d’un blocage au
@@ -551,21 +602,21 @@ l’art. 10 LEmb.
 3 Le SECO poursuit et juge les infractions au sens des al. 1 et 2; il peut ordonner des
 saisies ou des confiscations.
 
-8
-
-Mesures à l’encontre de la Syrie
-
 Section 6
 
-Dispositions finales
+Publication et dispositions finales9
 
+Art. 20a10
+
+Publication
+
+Le texte de l’annexe 7 n’est publié ni au Recueil officiel du droit fédéral (RO) ni au
+Recueil systématique du droit fédéral (RS).
 Art. 21
 
 Abrogation du droit en vigueur
 
-946.231.172.7
-
-L’ordonnance du 18 mai 2011 instituant des mesures à l’encontre de la Syrie2 est
+L’ordonnance du 18 mai 2011 instituant des mesures à l’encontre de la Syrie11 est
 abrogée.
 Art. 22
 
@@ -573,8 +624,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 9 juin 2012.
 
-2
+9
+10
+11
 
+Nouvelle teneur selon le ch. I 18 de l’O du 19 déc. 2012 modifiant la publication des
+annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013(RO 2013 255).
+Introduit par le ch. I 18 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 [RO 2011 2193 4483 4515 6269, 2012 1209 2339 3257]
 
 9
@@ -590,8 +647,8 @@ Biens susceptibles d’être utilisés à des fins de répression interne
 1
 
 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance
-du 25 février 1998 sur le matériel de guerre (OMG)3 et dans l’annexe 3 de
-l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)4.
+du 25 février 1998 sur le matériel de guerre (OMG)12 et dans l’annexe 3 de
+l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)13.
 
 2
 
@@ -635,8 +692,8 @@ d. pentaérythritol tétranitrate (PETN),
 e. chlorure de picryle,
 f. 2,4,6-trinitrotoluène (TNT).
 
-3
-4
+12
+13
 
 10
 
@@ -1186,41 +1243,41 @@ Equipements de reconnaissance et de traitement de la voix.
 
 Mesures à l’encontre de la Syrie
 
-5
-
-6
-
-7
-
-8
-
-9
-10
-11
-12
-13
 14
+
 15
+
 16
+
 17
+
 18
+19
+20
+21
+22
+23
+24
+25
+26
+27
 
 946.231.172.7
 
 –
 
-Equipements d’interception et de surveillance IMSI5, MSISDN6, IMEI7 et
-TMSI8.
+Equipements d’interception et de surveillance IMSI14, MSISDN15, IMEI16 et
+TMSI17.
 
 –
 
 Equipements tactiques d’interception et de surveillance
-SMS9/GSM10/GPS11/GPRS12/UMTS13/CDMA14/PSTN15.
+SMS18/GSM19/GPS20/GPRS21/UMTS22/CDMA23/PSTN24.
 
 –
 
-Equipements d’interception et de surveillance de données DHCP16/SMTP17
-et GTP18.
+Equipements d’interception et de surveillance de données DHCP25/SMTP26
+et GTP27.
 
 –
 
@@ -1344,3154 +1401,25 @@ ou des composés de métaux précieux du type de ceux utilisés principalement p
 
 Commerce extérieur
 
-Annexe 719
+Annexe 7
 (art. 10, al. 1 et 17, al. 1)
 
-Personnes physiques, entreprises et entités soumises
-aux mesures prévues aux art. 10 et 17
-A. Personnes physiques
-Nom (et alias éventuels)
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-1.
-
-Bashar Al-Assad
-
-Né le 11.9.1965 à Damas;
-passeport diplomatique
-no D1903
-
-2.
-
-Mahir (ou Maher)
-Al-Assad
-
-Né le 8.12.1967;
-passeport diplomatique
-no 4138
-
-3.
-
-Ali Mamluk
-(ou Mamlouk)
-
-Né le 19.2.1946 à Damas;
-passeport diplomatique
-no 983
-
-4.
-
-Muhammad Ibrahim
-Al-Sha’ar (ou Mohammad Ibrahim AlChaar)
-
-Né en 1956 à Alep
-
-5.
-
-Atej (ou Atef ou Atif)
-Najib
-
-Président de la République;
-ordonnateur et maître
-d’œuvre de la répression
-contre les manifestants.
-Commandant de la 4e division blindée de l’armée,
-membre du commandement
-central du parti Baath,
-homme fort de la Garde
-républicaine; frère du président Bashar Al-Assad;
-principal maître d’œuvre
-de la répression contre
-les manifestants.
-Chef de la direction des
-renseignements généraux
-syriens; impliqué dans
-la répression contre
-les manifestants.
-Ministre de l’intérieur. En
-tant que ministre du gouvernement, il partage la responsabilité de la violente répression du régime contre la
-population civile.
-Ancien responsable de
-direction de la sécurité
-politique à Deraa; cousin du
-président Bashar Al-Assad;
-impliqué dans la répression
-contre les manifestants.
-
-19
-
-26
-
-Mise à jour selon le ch. I al. 1 de l’O du DEFR du 16 juil. 2012 (RO 2012 4061), le ch. I
-des O du DEFR du 13 août 2012 (RO 2012 4375), du 30 août 2012 (RO 2012 4615) et du
-25 oct. 2012, en vigueur depuis le 27 oct. 2012 (RO 2012 5841).
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom (et alias éventuels)
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-6.
-
-Hafiz Makhluf
-(ou Hafez Makhlouf)
-
-Né le 2.4.1971 à Damas;
-passeport diplomatique
-no 2246
-
-7.
-
-Muhammad Dib
-Né le 20.5.1951 à Damas;
-Zaytun (ou Mohammed passeport diplomatique
-Dib Zeitoun)
-no D 000 00 13 00
-
-8.
-
-Amjad Al-Abbas
-
-9.
-
-Rami Makhlouf
-
-Né le 10.7.1969 à Damas;
-passeport no 454224
-
-10.
-
-Abd Al-Fatah
-Qudsiyah
-
-Né en 1953 à Hama;
-passeport diplomatique
-no D0005788
-
-11.
-
-Jamil Hassan
-
-12.
-
-Rustum Ghazali
-
-Né le 3.5.1953 à Deraa;
-passeport diplomatique
-no D 000 000 887
-
-13.
-
-Fawwaz Al-Assad
-
-Né le 18.6.1962 à Kerdala;
-passeport no 88238
-
-14.
-
-Munzir Al-Assad
-
-Né le 1.3.1961 à Lattaquié;
-passeports no 86449 ou
-no 842781
-
-Colonel dirigeant l’unité de
-Damas au sein de la direction
-des renseignements généraux; cousin du président
-Bashar Al-Assad; proche de
-Mahir Al-Assad; impliqué
-dans la répression contre les
-manifestants.
-Chef de la direction de la
-sécurité politique; impliqué
-dans la répression contre les
-manifestants.
-Chef de la sécurité politique
-à Banyas, impliqué dans la
-répression contre les manifestants à Baida.
-Homme d’affaires syrien;
-cousin du président Bachar
-Al-Assad; contrôle le fonds
-d’investissement Al Mahreq;
-ainsi que Bena Properties,
-Cham Holding, Syriatel,
-Souruh Company et fournit à
-ce titre financement et
-soutien au régime.
-Chef du service de renseignement militaire syrien;
-impliqué dans la répression
-contre la population civile.
-Chef du service de renseignement de l’armée de l’air
-syrienne; impliqué dans la
-répression contre la population civile.
-Chef du service de renseignement militaire pour
-le gouvernorat de Damas;
-impliqué dans la répression
-contre la population civile.
-Impliqué dans la répression
-contre la population civile en
-tant que membre de la milice
-Shabiha.
-Impliqué dans la répression
-contre la population civile en
-tant que membre de la milice
-Shabiha.
-
-27
-
-946.231.172.7
-
-Commerce extérieur
-
-Nom (et alias éventuels)
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-15.
-
-Asif Shawkat
-
-né le 15.1.1950 à
-Al-Madehleh, dans le
-gouvernorat de Tartous
-
-16.
-
-Hisham Ikhtiyar
-
-Né en 1941
-
-17.
-
-Faruq Al Shar’
-
-Né le 10.12.1938
-
-18.
-
-Muhammad Nasif
-Khayrbik
-
-19.
-
-Mohamed Hamcho
-
-Né le 10.4.1937 ou le
-20.5.1937 à Hama;
-passeport diplomatique
-no 0002250
-Né le 20.5.1966;
-passeport no 002954347
-
-Vice-chef d’état-major
-chargé de la sécurité et de la
-reconnaissance; impliqué
-dans la répression contre la
-population civile.
-Chef du Bureau de la sécurité
-nationale; impliqué dans
-la répression contre la
-population civile.
-Vice-président; impliqué
-dans la répression contre
-la population civile.
-Proche conseiller du régime;
-impliqué dans
-la répression contre la
-population civile.
-
-20.
-
-Iyad (ou Eyad)
-Makhlouf
-
-21.
-
-Bassam Al Hassan
-
-22.
-
-Dawud Rajiha
-
-23.
-
-Ihab (ou Ehab ou
-Iehab) Makhlouf
-
-Né le 21.1.1973 à Damas;
-passeport no 002848852
-
-24.
-
-Zoulhima Chaliche (ou
-Dhu Al-Himma Shalish)
-
-Né en 1951 ou en 1946 à
-Kerdaha.
+Personnes physiques visées par les sanctions financières et par
+l’interdiction d’entrée et de transit, et entreprises et entités visées
+par les sanctions financières28
 
 28
 
-Né le 21.1.1973 à Damas;
-passeport no 001820740.
+26
 
-Homme d’affaires syrien et
-agent local de plusieurs
-sociétés étrangères; associé
-de Maher Al-Assad, dont il
-gère une partie des intérêts
-économiques et financiers;
-finance à ce titre le régime.
-Frère de Rami Makhlouf et
-officier de la direction des
-renseignements généraux;
-impliqué dans la répression
-contre la population civile.
-Conseiller du président pour
-les affaires stratégiques;
-impliqué dans la répression
-contre la population civile.
-Chef d’état-major des forces
-armées; responsable de la
-participation de l’armée à
-la répression contre des
-manifestants pacifiques.
-Président de SyriaTel qui
-verse 50 % de ses bénéfices
-au gouvernement syrien par
-l’intermédiaire de son contrat
-de licence à ce titre.
-Chef de la protection présidentielle; impliqué dans la
-répression contre les manifestants; cousin germain du
-président Bachar Al-Assad.
-
-946.231.172.7
+Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
 Mesures à l’encontre de la Syrie
 
-Nom (et alias éventuels)
-
-25.
-
-Riyad Chaliche (ou
-Rigad Shalish)
-
-26.
-
-Mohammad Ali Jafari
-(ou Ja’fari, Aziz; ou
-Jafari, Ali; ou Jafari,
-Mohammad Ali; ou
-Ja’fari, Mohammad
-Ali; ou JafariNajafabadi, Mohammad Ali)
-Qasem Soleimani, ou
-Qasim Soleimany
-
-27.
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Né le 1er septembre 1957 à
-Yazd, Iran.
-
-28.
-
-Hossein Taeb (ou Taeb, Né en 1963 à Téhéran, Iran.
-Hassan; ou Taeb,
-Hosein; ou Taeb,
-Hossein; ou Taeb,
-Hussayn; ou Hojjatoleslam Hossein Ta’eb)
-
-29.
-
-Khalid Qaddur
-
-30.
-
-Ra’if Al-Quwatli
-(ou Ri’af Al-Quwatli;
-ou Raeef Al-Kouatly)
-
-31.
-
-Mohammad Mufleh
-
-32.
-
-Tawfiq Younes
-
-Fonction resp. motifs
-
-Directeur du Military Housing Establishment; source
-de financement pour le
-régime; cousin germain du
-président Bachar Al-Assad.
-Commandant de brigade.
-Commandant général du
-Corps des gardiens de la révolution islamique; impliqué
-dans la fourniture de matériel
-et d’assistance pour aider le
-régime syrien à réprimer les
-manifestations en Syrie.
-Général de division.
-Commandant du Corps des
-gardiens de la révolution
-islamique – Qods; impliqué
-dans la fourniture de matériel
-et d’assistance pour aider le
-régime syrien à réprimer les
-manifestations en Syrie.
-Commandant adjoint du
-Corps des gardiens de la
-révolution islamique pour le
-renseignement; impliqué
-dans la fourniture de matériel
-et d’assistance pour aider le
-régime syrien à réprimer les
-manifestations en Syrie.
-Partenaire d’affaires de
-Maher Al-Assad; source de
-financement pour le régime.
-Partenaire d’affaires de
-Maher Al-Assad et chargé de
-la gestion de certains de ses
-intérêts; source de financement pour le régime.
-Chef de la sécurité militaire
-syrienne dans la ville de
-Hama, impliqué dans la
-répression contre les manifestants.
-Général de division; chef de
-la division «Sécurité intérieure» des renseignements
-généraux; impliqué dans les
-violences à l’encontre de la
-population civile.
-
-29
-
 946.231.172.7
-
-Commerce extérieur
-
-Nom (et alias éventuels)
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-33.
-
-Mohammed Makhlouf
-(ou Abu Rami)
-
-Né à Lattaquié le
-19.10.1932.
-
-34.
-
-Ayman Jabir
-
-Né à Lattaquié.
-
-35.
-
-Ali Habib Mahmoud
-
-Né à Tartous en 1939
-
-36.
-
-Hayel Al-Assad
-
-37.
-
-Ali Al-Salim
-
-38.
-
-Nizar Al-Assad
-
-39.
-
-Rafiq Shahadah
-
-Proche associé et oncle
-maternel de Bachar et Mahir
-Al-Assad, associé d’affaires
-et père de Rami, Ihab et Iyad
-Makhlouf.
-Associé de Mahir Al-Assad
-dans le cadre de la milice
-Shabiha; directement impliqué dans la répression et les
-violences à l’encontre de la
-population civile et la coordination des groupes dépendant de la milice Shabiha.
-Général. Anciennement
-ministre de la défense. Lié au
-régime syrien et à l’armée
-syrienne et impliqué dans la
-répression violente contre la
-population civile.
-Adjoint de Maher Al-Assad;
-chef de l’unité de police
-militaire de la 4ème division
-de l’armée, impliquée dans la
-répression.
-Directeur du bureau des
-approvisionnements du
-ministère syrien de la défense, point d’entrée pour
-l’ensemble des acquisitions
-d’armements de l’armée
-syrienne.
-Cousin de Bashar Al-Assad;
-ancien dirigeant de la société
-«Nizar Oilfield Supplies»;
-très proche de responsables
-gouvernementaux de premier
-plan. Finance la milice
-Shabiha dans la région de
-Lattaquié.
-Général de brigade; chef de
-la section 293 (affaires
-intérieures) des renseignements militaires syriens
-(SMI) à Damas; directement
-impliqué dans la répression
-et les violences à l’encontre
-de la population civile à
-Damas; conseiller du président Bashar Al-Assad pour
-les questions stratégiques et
-les renseignements militaires.
-
-30
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom (et alias éventuels)
-
-40.
-
-Jamea Jamea
-(Jami Jami)
-
-41.
-
-Hassan Bin-Ali
-Al-Turkmani
-
-42.
-
-Mohammed Said
-Bukhaytan
-
-43.
-
-Ali Douba
-
-44.
-
-Nawful Al-Husayn
-
-45.
-
-Husam Sukkar
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Né à Alep en 1935.
-
-Fonction resp. motifs
-
-Général de brigade; chef de
-section aux renseignements
-militaires syriens (SMI) à
-Deir Ezzor; directement
-impliqué dans la répression
-et les violences à l’encontre
-de la population civile à Deir
-Ezzor et Albou Kamal.
-Vice-ministre adjoint, ancien
-ministre de la défense,
-envoyé spécial du président
-Bashar Al-Assad.
-Depuis 2005, secrétaire
-régional adjoint du parti
-socialiste arabe Baas, de
-2000 à 2005, directeur
-régional du parti Baas pour la
-sécurité nationale; ancien
-gouverneur de Hama
-(1998–2000); proche associé
-du président Bashar
-Al-Assad et de Maher
-Al-Assad; haut responsable
-du régime responsable de la
-répression à l’encontre de la
-population civile.
-Responsable du massacre de
-Hama en 1980, a été rappelé
-à Damas en qualité de
-conseiller spécial du président Bashar Al-Assad.
-Général de brigade; chef de
-la section d’Idlib des renseignements militaires syriens
-(SMI); directement impliqué
-dans la répression et les
-violences à l’encontre de la
-population civile dans la
-province d’Idlib.
-Brigadier; conseiller présidentiel pour les questions de
-sécurité; conseiller présidentiel responsable de la répression exercée par les services
-de sécurité et des violences
-commises par ceux-ci à
-l’encontre de la population
-civile.
-
-31
-
-946.231.172.7
-
-Nom (et alias éventuels)
-
-46.
-
-Mohammed Zamrini
-
-47.
-
-Munir Adanov (Adnuf)
-
-48.
-
-Ghassan Khalil
-
-49.
-
-Mohammed Jabir
-
-50.
-
-Samir Hassan
-
-51.
-
-Fares Chehabi (Fares
-Shihabi)
-
-32
-
-Commerce extérieur
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Né à Lattaquié.
-
-Fonction resp. motifs
-
-Général de brigade; chef de
-section d’Homs des renseignements militaires syriens
-(SMI); directement impliqué
-dans la répression et les
-violences à l’encontre de la
-population civile à Homs.
-Lieutenant général; chef
-d’état major adjoint, opérations et formation de l’armée
-syrienne; directement impliqué dans la répression et les
-violences à l’encontre de la
-population civile en Syrie.
-Général de brigade; chef de
-la section Information du
-directorat des renseignements généraux (GID);
-directement impliqué dans la
-répression et les violences à
-l’encontre de la population
-civile en Syrie.
-Milice Shabiha; associé de
-Maher Al-Assad pour la
-milice Shabiha; directement
-impliqué dans la répression
-et les violences à l’encontre
-de la population civile et la
-coordination des groupes
-dépendant de la milice
-Shabiha.
-Proche associé d’affaires de
-Maher Al-Assad; connu pour
-le soutien économique qu’il
-apporte au régime syrien.
-Président de la chambre de
-commerce et d’industrie
-d’Alep; apporte un soutien
-économique au régime
-syrien.
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom (et alias éventuels)
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-52.
-
-Tarif Akhras
-
-Né le 2.6.1951 à Homs;
-Passeport syrien
-no 0000092405
-
-53.
-
-Issam Anbouba
-
-Né en 1952 à Homs
-
-54.
-
-Tayseer Qala Awwad
-
-Né à Damas en 1943
-
-55.
-
-Dr. Adnan Hassan
-Mahmoud
-
-Né à Tartous en 1966
-
-56.
-
-Jumah Al-Ahmad
-
-Homme d’affaires important
-bénéficiant du régime et
-soutenant celui-ci. Fondateur
-du groupe Akhras (matières
-premières, commerce,
-transformation et logistique)
-et ancien président de la
-Chambre de commerce
-d’Homs. Relations professionnelles étroites avec la
-famille du président AlAssad. Membre du conseil
-d’administration de la
-fédération des chambres de
-commerce syriennes. A
-fourni des locaux industriels
-et d’habitation pour servir de
-camps de détention improvisés, ainsi qu’un appui logistique au régime (autobus et
-véhicules de transport de
-chars).
-Président de Anbouba for
-Agricultural Industries Co.;
-impliqué dans la fourniture
-d’assistance financière pour
-l’appareil répressif et les
-groupes paramilitaires
-exerçant des violences à
-l’encontre de la population
-civile en Syrie. Fournissant
-des biens immobiliers
-(locaux; entrepôts) pour des
-centres de détention improvisés. Relations financières
-avec de hauts fonctionnaires
-syriens.
-Anciennement ministre de la
-justice. Lié au régime syrien
-et impliqué dans la répression violente contre la population civile.
-Anciennement ministre de
-l’information. Lié au régime
-syrien et impliqué dans la
-répression violente contre la
-population civile.
-Général de division; commandant des forces spéciales;
-responsable du recours à la
-violence exercée contre des
-manifestants sur l’ensemble
-du territoire syrien.
-
-33
-
-946.231.172.7
-
-Nom (et alias éventuels)
-
-57.
-
-Lu’ai al-Ali
-
-58.
-
-Ali Abdullah Ayyub
-
-59.
-
-Jasim Al- Furayj
-
-60.
-
-Aous (Aws) Aslan
-
-61.
-
-Ghassan Belal
-
-62.
-
-Abdullah Berri
-
-63.
-
-George Chaoui
-
-34
-
-Commerce extérieur
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Né en 1958
-
-Fonction resp. motifs
-
-Colonel; chef du service de
-renseignement militaire
-syrien, section de Deraa;
-responsable du recours à la
-violence exercée contre des
-manifestants à Deraa.
-Général de corps d’armée;
-chef d’état-major général
-adjoint (chargé du personnel
-et des ressources humaines);
-responsable du recours à la
-violence exercée contre des
-manifestants sur l’ensemble
-du territoire syrien.
-Général de corps d’armée;
-chef d’état-major général;
-responsable du recours à la
-violence exercée contre des
-manifestants sur l’ensemble
-du territoire syrien.
-Général; chef de bataillon au
-sein de la Garde républicaine; proche de Maher
-Al-Assad et du président
-Al-Assad; participation à la
-répression violente exercée
-contre la population civile
-sur l’ensemble du territoire
-syrien.
-Général; commandant le
-bureau réservé de la
-4e division; conseiller de
-Maher Al- Assad et coordinateur des opérations sécuritaires; responsable de la
-répression violente exercée
-contre la population civile
-sur l’ensemble du territoire
-syrien.
-Dirige les milices de la
-famille Berri; responsable
-des milices progouvernementales impliquées dans la répression
-violente exercée contre la
-population civile à Alep.
-Membre de l’armée électronique syrienne; participation
-à la répression violente et
-appel à la violence contre la
-population civile sur
-l’ensemble du territoire
-syrien.
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom (et alias éventuels)
-
-64.
-
-Zuhair Hamad
-
-65.
-
-Amar Ismael
-
-66.
-
-Mujahed Ismail
-
-67.
-
-Nazih
-
-68.
-
-Kifah Moulhem
-
-69.
-
-Wajih Mahmud
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-Général de division; chef
-adjoint de la direction des
-renseignements généraux;
-responsable du recours à la
-violence exercée sur
-l’ensemble du territoire
-syrien ainsi que de
-l’intimidation et de la torture
-de manifestants.
-Civil; chef de l’armée électronique syrienne (service de
-renseignement de l’armée de
-terre); participation à la
-répression violente et appel à
-la violence contre la population civile sur l’ensemble du
-territoire syrien.
-Membre de l’armée électronique syrienne; participation
-à la répression violente et
-appel à la violence contre la
-population civile sur
-l’ensemble du territoire
-syrien.
-Général de division. Directeur adjoint de la direction
-des renseignements généraux; responsable du recours
-à la violence exercée sur
-l’ensemble du territoire
-syrien ainsi que de
-l’intimidation et de la torture
-de manifestants.
-Commandant de bataillon au
-sein de la 4e division; responsable de la répression
-violente exercée contre la
-population civile à Deir ezZor.
-Général de division; commandant de la 18e division
-blindée; responsable du
-recours à la violence exercée
-contre des manifestants à
-Homs.
-
-35
-
-946.231.172.7
-
-Commerce extérieur
-
-Nom (et alias éventuels)
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-70.
-
-Bassam Sabbagh
-
-Né le 24 août 1959 à Damas. Adresse: Kasaa, rue
-Anwar al Attar, immeuble
-al Midani, Damas. Passeport
-Syrien no 004326765
-délivré le 2.11.2008, valable
-jusqu’en novembre 2014
-
-71.
-
-Tala Mustafa Tlass
-
-72.
-
-Fu’ad Tawil
-
-73.
-
-Dr. Mohammad AlJleilati
-
-Né en 1945 à Damas
-
-74.
-
-Dr. Mohammad Nidal
-Al-Shaar
-
-Né à Alep en 1956
-
-75.
-
-Fahid Al-Jassim
-
-76.
-
-Ibrahim Al-Hassan
-
-77.
-
-Khalil Zghraybih
-
-Conseiller juridique et
-financier et gestionnaire des
-affaires de Rami Makhlouf et
-de Khaldoun Makhlouf;
-associé à Bachar Al-Assad
-dans le financement d’un
-projet immobilier à Lattaquié; fournit un soutien
-financier au régime.
-Général de corps d’armée.
-Chef d’état-major général
-adjoint (chargé de la logistique et du ravitaillement);
-responsable du recours à la
-violence exercée contre des
-manifestants sur l’ensemble
-du territoire syrien.
-Général de division; chef
-adjoint du service de renseignement de l’armée de l’air
-syrienne; responsable du
-recours à la violence exercée
-sur l’ensemble du territoire
-syrien ainsi que de
-l’intimidation et de la torture
-de manifestants.
-Ministre des finances. En
-tant que ministre du gouvernement, il partage la responsabilité de la violente répression du régime contre la
-population civile.
-Anciennement ministre de
-l’économie et du commerce.
-Lié au régime syrien et
-impliqué dans la répression
-violente contre la population
-civile.
-Général de corps d’armée et
-Chef d’état-major; militaire
-impliqué dans les violences
-commises à Homs.
-Général de division et Vicechef d’état-major; militaire
-impliqué dans les violences
-commises à Homs.
-Brigadier de la 14e division;
-militaire impliqué dans les
-violences commises à Homs.
-
-36
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom (et alias éventuels)
-
-78.
-
-Ali Barakat
-
-79.
-
-Talal Makhluf
-
-80.
-
-Nazih Hassun
-
-81.
-
-Maan Jdiid
-
-82.
-
-Muahmamd Al-Shaar
-
-83.
-
-Khald Al-Taweel
-
-84.
-
-Ghiath Fayad
-
-85.
-
-Jawdat Ibrahim Safi
-
-86.
-
-Muhammad Ali Durgham
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-Brigadier de la 103e brigade
-de la division de la Garde
-républicaine; militaire
-impliqué dans les violences
-commises à Homs.
-Brigadier de la 103e brigade
-de la division de la Garde
-républicaine. Militaire
-impliqué dans les violences
-commises à Homs.
-Brigadier. Service de renseignement de l’armée de l’air
-syrienne; militaire impliqué
-dans les violences commises
-à Homs.
-Capitaine dans la Garde
-présidentielle; militaire
-impliqué dans les violences
-commises à Homs.
-Division de la sécurité
-politique; militaire impliqué
-dans les violences commises
-à Homs.
-Division de la sécurité
-politique; militaire impliqué
-dans les violences commises
-à Homs.
-Division de la sécurité
-politique; militaire impliqué
-dans les violences commises
-à Homs.
-Général de brigade; commandant du 154e Régiment;
-a ordonné aux troupes de
-tirer sur les manifestants à
-Damas et dans ses environs,
-notamment à Mo’adamiyeh,
-Douma (Duma) et Abbassieh.
-Général de division; commandant de la 4e Division; a
-ordonné aux troupes de tirer
-sur les manifestants à Damas
-et dans ses environs, notamment à Mo’adamiyeh,
-Douma (Duma), et Abbassieh.
-
-37
-
-946.231.172.7
-
-Nom (et alias éventuels)
-
-87.
-
-Ramadan Mahmoud
-Ramadan
-
-88.
-
-Ahmed Yousef Jarad
-
-89.
-
-Naim Jasem Suleiman
-
-90.
-
-Jihad Mohamed Sultan
-
-91.
-
-Fo’ad Hamoudeh
-
-92.
-
-Bader Aqel
-
-93.
-
-Ghassan Afif
-
-94.
-
-Mohamed Maaruf
-
-38
-
-Commerce extérieur
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-Général de division; commandant du 35e Régiment
-des Forces spéciales; a
-ordonné aux troupes de tirer
-sur les manifestants à
-Baniyas et à Deraa.
-Général de brigade; commandant de la 132e Brigade;
-a ordonné aux troupes de
-tirer sur les manifestants à
-Deraa, notamment en utilisant des mitrailleuses et des
-armes de défense antiaériennes.
-Général de division; commandant de la 3e Division; a
-ordonné aux troupes de tirer
-sur les manifestants à Douma.
-Général de brigade; commandant de la 65e Brigade; a
-ordonné aux troupes de tirer
-sur les manifestants à Douma.
-Général de division. Commandant des opérations
-militaires à Idlib; a ordonné
-aux troupes de tirer sur les
-manifestants à Idlib au début
-du mois de septembre 2011.
-Général de division; commandant des Forces spéciales; a ordonné aux soldats de
-ramasser les corps et de les
-remettre au «moukhabarat»
-(services de sécurité et de
-renseignement); responsable
-des violences à Bukamal.
-Général de brigade;
-commandant issu du
-45e Régiment; commandant
-des opérations militaires à
-Homs, Baniyas et Idlib.
-Général de brigade;
-commandant issu du
-45e Régiment; commandant
-des opérations militaires à
-Homs; a donné l’ordre de
-tirer sur les manifestants à
-Homs.
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom (et alias éventuels)
-
-95.
-
-Yousef Ismail
-
-96.
-
-Jamal Yunes
-
-97.
-
-Mohsin Makhlouf
-
-98.
-
-Ali Dawwa
-
-99.
-
-Mohamed Khaddor
-
-100. Suheil Salman Hassan
-
-101. Wafiq Nasser
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-Général de brigade; commandant de la 134e Brigade;
-a ordonné aux troupes de
-tirer sur des maisons et sur
-des personnes sorties sur les
-toits, au cours de funérailles
-organisées à Talbisseh pour
-les manifestants tués la
-veille.
-Général de brigade; commandant du 555e Régiment;
-a ordonné aux troupes de
-tirer sur les manifestants à
-Mo’adamiyeh.
-Général de brigade; a ordonné aux troupes de tirer sur les
-manifestants à Al-Hirak.
-Général de brigade; a ordonné aux troupes de tirer sur les
-manifestants à Al-Hirak.
-Général de brigade; commandant de la 106e Brigade,
-Garde présidentiel; a ordonné
-aux troupes de frapper les
-manifestants avec des bâtons,
-puis de les arrêter; responsable d’actes de répression à
-l’encontre de manifestants
-pacifiques à Douma.
-Général de division; commandant de la 5e Division; a
-ordonné aux troupes de tirer
-sur les manifestants dans le
-gouvernorat de Deraa.
-Chef de la section régionale
-de Suweyda (Service de
-renseignement militaire); en
-tant que chef de la section
-régionale de Suweyda du
-Service de renseignement
-militaire, responsable de la
-détention arbitraire et de la
-torture de prisonniers à
-Suweyda.
-
-39
-
-946.231.172.7
-
-Nom (et alias éventuels)
-
-102. Ahmed Dibe
-
-103. Makhmoud al- Khattib
-
-104. Mohamed Heikmat
-Ibrahim
-
-105. Nasr al-Ali (alias
-Nasser Al-Ali)
-
-106. Mehran (ou Mahran)
-Khwanda
-
-107. Dr. Wael Nader
-Al-Halqi
-
-40
-
-Commerce extérieur
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-Chef de la section régionale
-de Deraa (Direction de la
-sécurité générale); en tant
-que chef de la section régionale de Deraa de la Direction
-de la sécurité générale,
-responsable de la détention
-arbitraire et de la torture de
-prisonniers à Deraa.
-Chef de la division chargée
-des enquêtes (Direction de la
-sécurité politique); en tant
-que chef de la division
-chargée des enquêtes de la
-Direction de la sécurité
-politique, responsable de la
-détention et de la torture de
-prisonniers.
-Chef de la Division des
-opérations (Direction de la
-sécurité politique); en tant
-que chef de la Division des
-opérations de la Direction de
-la sécurité politique, responsable de la détention et de la
-torture de prisonniers.
-Général de brigade; responsable du site de Deraa depuis
-avril 2012 (ex-directeur de la
-branche de Homs) de la
-Direction de la sécurité
-politique. Responsable de la
-torture d’opposants placés en
-détention.
-né le 11.05.1938;
-Propriétaire de la compagnie
-Passeports: no 3298 858, a
-de transports Qadmous
-expiré le 09.05.2004,
-Transport Co.; fournit un
-o
-n 001452904, a expiré le
-appui logistique à la répres29.11.2011,
-sion violente exercée contre
-o
-n 006283523, expirera le
-la population civile dans les
-28.06.2017.
-zones d’action des milices
-pro-gouvernementales
-impliquées dans les violences
-(«chabbihas»).
-Né en 1964 dans la province Premier ministre et ancien
-de Daraa
-ministre de la santé. En tant
-que premier ministre, il
-partage la responsabilité de
-la violente répression du
-régime contre la population
-civile.
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom (et alias éventuels)
-
-108. Mansour Fadlallah
-Azzam (ou Mansur
-Fadl Allah Azzam)
-
-109. Dr. Emad Abdul-Ghani
-Sabouni (ou Imad
-Abdul Ghani Al
-Sabuni)
-
-110. Sufian Allaw
-
-111. Dr. Adnan Slakho
-
-112
-
-Dr. Saleh Al- Rashed
-
-113. Dr. Fayssal Abbas
-
-114. Anisa Al-Assad (alias
-Anisah Al-Assad)
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-Né en 1960 dans la province Ministre chargé des affaires
-de Sweida
-de la présidence. En tant que
-ministre du gouvernement, il
-partage la responsabilité de
-la violente répression du
-régime contre la population
-civile.
-Né à Damas en 1964
-Ministre des télécommunications et de la technologie. En
-tant que ministre du gouvernement, il partage la responsabilité de la violente répression du régime contre la
-population civile.
-Né à al-Bukamal,
-Anciennement ministre du
-Deir es-Zor en 1944
-pétrole et des ressources
-minières. Lié au régime
-syrien et impliqué dans la
-répression violente contre la
-population civile.
-Né à Damas en 1955
-Anciennement ministre de
-l’industrie. Lié au régime
-syrien et impliqué dans la
-répression violente contre la
-population civile.
-Né dans la province d’Alep Anciennement ministre de
-en 1964
-l’éducation. Lié au régime
-syrien et impliqué dans la
-répression violente contre la
-population civile.
-Né dans la province de
-Anciennement ministre des
-Hama en 1955
-transports. Lié au régime
-syrien et impliqué dans la
-répression violente contre la
-population civile.
-Née en 1934;
-Mère du président Al-Assad.
-Nom de jeune fille:
-Etant donné la relation
-Makhlouf
-personnelle étroite et la
-relation financière indissociable qu’elle entretient avec
-le président syrien, Bashar
-Al-Assad, elle profite du
-régime syrien et y est associée.
-
-41
-
-946.231.172.7
-
-Nom (et alias éventuels)
-
-Commerce extérieur
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-115. Bushra Al-Assad
-(alias Bushra Shawkat)
-
-Née le 24.10.1960
-
-116. Asma Al-Assad
-(alias Asma Fawaz
-Al Akhras)
-
-Née le 11.8.1975 à Londres,
-Royaume-Uni;
-Numéro de passeport:
-707512830, expire le
-22.9.2020;
-Nom de jeune fille:
-Al Akhras
-
-117. Manal Al-Assad (alias
-Manal Al Ahmad)
-
-Née le 2.2.1970 à Damas;
-Numéro de passeport
-(syrien): 0000000914;
-Nom de jeune fille:
-
-Sœur de Bashar Al-Assad et
-épouse de Asif Shawkat,
-vice-chef d’état-major chargé
-de la sécurité et de la reconnaissance. Etant donné la
-relation personnelle étroite et
-la relation financière indissociable qu’elle entretient avec
-le président syrien, Bashar
-Al-Assad, et d’autres personnages clés du régime
-syrien, elle profite du régime
-syrien et y est associée.
-Epouse de Bashar Al-Assad.
-Etant donné la relation
-personnelle étroite et la
-relation financière indissociable qu’elle entretient avec
-le président syrien, Bashar
-Al-Assad, elle profite du
-régime syrien et y est associée.
-Epouse de Maher Al-Assad;
-en tant que telle, elle profite
-du régime, auquel elle est
-étroitement associée.
-
-Al-Jadaan
-
-118. Imad Mohammad Deeb Né le 1er août 1961 près de
-Khamis (ou Imad
-Damas
-Mohammad Dib
-Khamees)
-119. Omar Ibrahim Ghalawanji
-
-Né en 1954 à Tartous
-
-120. Joseph Suwaid (ou
-Joseph Jergi Sweid)
-
-Né en 1958 à Damas
-
-121. Ghiath Jeraatli
-
-Né à Salamiya en 1950
-
-42
-
-Ministre de l’électricité. En
-tant que ministre du gouvernement, il partage la responsabilité de la violente répression du régime contre la
-population civile.
-Vice-premier ministre chargé
-des services, ministre de
-l’administration locale. En
-tant que ministre du gouvernement, il partage la responsabilité de la violente répression du régime contre la
-population civile.
-Ministre d’État. En tant que
-ministre du gouvernement, il
-partage la responsabilité de
-la violente répression du
-régime contre la population
-civile.
-Anciennement ministre
-d’État. Lié au régime syrien
-et impliqué dans la répression violente contre la population civile.
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom (et alias éventuels)
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-122. Eng Hussein Mahmoud Né en 1957 à Hama
-Farzat (ou Hussein
-Mahmud Farzat)
-
-123. Yousef Suleiman AlAhmad
-
-Né à Hasaka en 1956
-
-124. Hassan al-Sari
-
-Né à Hama en 1953
-
-125. Mazen al-Tabba
-
-Né le 1.1.1958 à Damas;
-no de passeport (syrien):
-004415063, expire le
-6.5.2015
-
-126. Adib Mayaleh
-
-né en 1955 à Deraa
-
-127. …
-128. …
-129. Bouthaina Shaaban
-(alias Buthaina Shaaban)
-
-Né en 1953 à Homs, Syrie
-
-130. Sha’afiq Masa
-
-Fonction resp. motifs
-
-Ministre d’État. En tant que
-ministre du gouvernement, il
-partage la responsabilité de
-la violente répression du
-régime contre la population
-civile.
-Anciennement ministre
-d’État. Lié au régime syrien
-et impliqué dans la répression violente contre la population civile.
-Anciennement ministre
-d’État. Lié au régime syrien
-et impliqué dans la répression violente contre la population civile.
-Partenaire en affaires avec
-Ihab Makhlouf et Nizar alAssad; co-propriétaire, avec
-Rami Makhlouf, de la société
-de change Al-Diyar lilSaraafa (alias Diar Electronic
-Services) qui soutient la
-politique de la Banque
-centrale syrienne.
-Apporte un soutien économique et financier au régime
-syrien dans le cadre de ses
-fonctions de gouverneur de
-la Banque centrale de Syrie.
-
-Conseillère politique et en
-médias du président depuis
-juillet 2008. À ce titre, elle
-est associée à la répression
-violente contre la population.
-Général de brigade; Directeur de la branche 215
-(Damas) du Service de
-renseignement de l’armée de
-terre. Responsable de la
-torture d’opposants placés en
-détention. Participe à la
-répression menée contre des
-civils.
-
-43
-
-946.231.172.7
-
-Nom (et alias éventuels)
-
-131. Burhan Qadour
-
-132. Salah Hamad
-
-133. Muhammad (ou:
-Mohammed) Khallouf
-(alias Abou Ezzat)
-
-134. Riad al-Ahmed
-
-135. Abdul Salam Fajr
-
-Mahmoud
-
-136. Jawdat al-Ahmed
-
-44
-
-Commerce extérieur
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-Général de brigade; Directeur de la branche 291
-(Damas) du Service de
-renseignement de l’armée de
-terre. Responsable de la
-torture d’opposants placés en
-détention.
-Général de brigade; Directeur adjoint de la Branche
-291 du Service de renseignement de l’armée de terre.
-Responsable de la torture
-d’opposants placés en
-détention.
-Général de brigade; Directeur de la branche 235 dite
-«Palestine» (Damas) du
-Service de renseignement de
-l’armée de terre, qui est au
-cœur du dispositif répressif
-de l’armée. Participe directement à la répression menée
-contre les opposants.
-Responsable de la torture
-d’opposants placés en
-détention.
-Major Général; Directeur de
-
-la branche de Lattaquié du
-Service de renseignement
-de l’armée de terre.
-Responsable de la torture et
-de l’assassinat d’opposants
-placés en détention.
-Général de brigade; Directeur de la branche de Bab
-Touma (Damas) du Service
-de renseignement de
-l’armée de l’air. Responsable de la torture d’opposants placés en détention.
-Général de brigade; Directeur de la branche de Homs
-du Service de renseignement
-de l’armée de l’air. Responsable de la torture d’opposants placés en détention.
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom (et alias éventuels)
-
-137. Qusay Mihoub
-
-138. Suhail Al-Abdullah
-
-139. Khudr Khudr
-
-140. Ibrahim Ma’ala
-
-141. Firas Al-Hamed
-
-142. Hussam Luqa
-
-143. Taha Taha
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-Colonel; Directeur de la
-branche de Deraa (envoyé de
-Damas à Deraa au début des
-manifestations dans cette
-ville) du Service de renseignement de l’armée de l’air.
-Responsable de la torture
-d’opposants placés en
-détention.
-Colonel; Directeur de la
-branche de Lattaquié du
-Service de renseignement de
-l’armée de l’air. Responsable
-de la torture d’opposants
-placés en détention.
-Général de brigade; Directeur de la branche de Lattaquié du Service des Renseignements généraux.
-Responsable de la torture
-d’opposants placés en
-détention.
-Général de brigade; Directeur de la branche 285
-(Damas) du Service des
-Renseignements généraux
-(a remplacé le général de
-brigade Hussam Fendi à la
-fin 2011). Responsable de la
-torture d’opposants placés en
-détention.
-Général de brigade; Directeur de la branche 318
-(Homs) du Service des Renseignements généraux. Responsable de la torture d’opposants placés en détention.
-Général de brigade; Directeur de la branche de Homs
-depuis avril 2012 (succède
-au général de brigade Nasr
-al-Ali) de la Direction de la
-sécurité politique. Responsable de la torture d’opposants placés en détention.
-Général de brigade; Responsable du site de la branche de
-Lattaquié de la Direction de
-la sécurité politique. Responsable de la torture d’opposants placés en détention.
-
-45
-
-946.231.172.7
-
-Nom (et alias éventuels)
-
-Commerce extérieur
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-144. Bassel Bilal
-
-145. Ahmad Kafan
-
-146. Bassam al-Misri
-
-147. Ahmed al-Jarroucheh
-
-46
-
-Année de naissance: 1957
-
-Fonction resp. motifs
-
-Officier de police à la prison
-centrale d’Idlib. A participé
-directement à des actes de
-tortures pratiqués sur des
-opposants détenus à la prison
-centrale d’Idlib.
-Officier de police à la prison
-centrale d’Idlib. A participé
-directement à des actes de
-tortures pratiqués sur des
-opposants détenus à la prison
-centrale d’Idlib.
-Officier de police à la prison
-centrale d’Idlib. A participé
-directement à des actes de
-tortures pratiqués sur des
-opposants détenus à la prison
-centrale d’Idlib.
-Directeur de la branche
-extérieure des Renseignements généraux
-(branche 279). Il est, à ce
-titre, responsable du dispositif des Renseignements
-généraux au sein des ambassades syriennes. Il participe
-directement à la répression
-mise en œuvre par les autorités syriennes contre les
-opposants et est notamment
-chargé de la répression de
-l’opposition syrienne de
-l’étranger.
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom (et alias éventuels)
-
-148. Michel Kassouha (alias
-Ahmed Salem; alias
-Ahmed Salem Hassan)
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-Date de naissance:
-1er février 1948
-
-Membre des services de
-sécurité syriens depuis le
-début des années 1970, il est
-impliqué dans la lutte contre
-les opposants en France et en
-Allemagne. Il est, depuis
-mars 2006, responsable des
-relations de la branche 273
-des Renseignements généraux syriens. Cadre historique, il est proche du directeur des Renseignements
-généraux Ali Mamlouk, l’un
-des principaux responsables
-de la sécurité du régime
-syrien, qui est déjà soumis
-aux mesures de sanctions.
-Il soutient directement la
-répression menée par le
-régime contre les opposants
-et est notamment chargé de
-la répression de l’opposition
-syrienne de l’étranger.
-Général; Responsable de la
-branche des missions du
-Service de renseignement de
-l’armée de l’air, qui gère, en
-coopération avec la branche
-des opérations spéciales, les
-troupes d’élites du Service de
-renseignement de l’armée de
-l’air, qui jouent un rôle
-important dans la répression
-conduite par le régime. À ce
-titre, Ghassan Jaoudat Ismail
-fait partie des responsables
-militaires qui mettent en
-œuvredirectement la répression menée par le régime
-contre les opposants.
-Général; diplômé de l’école
-de guerre d’Alep, chef de la
-branche renseignement du
-Service de renseignement de
-l’armée de l’air (depuis
-2012), proche de Daoud
-Rajah, ministre de la défense
-syrien. Par ses fonctions au
-sein du Service de renseignement de l’armée de l’air,
-Amer al-Achi est impliqué
-dans la répression de
-l’opposition syrienne.
-
-149. Ghassan Jaoudat Ismail Année de naissance: 1960
-Lieu d’origine:
-Derikich, région de Tartous.
-
-150. Amer al-Achi (alias.
-Amis al Ashi; alias
-Ammar Aachi; alias
-Amer Ashi)
-
-47
-
-946.231.172.7
-
-Nom (et alias éventuels)
-
-151. Mohammed Ali Nasr
-(ou: Mohammed Ali
-Naser)
-
-Commerce extérieur
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-Année de naissance:
-vers 1964
-
-Général; proche de Maher alAssad, frère cadet du président. Il a effectué l’essentiel
-de sa carrière au sein de la
-Garde républicaine. Il a
-intégré en 2010 la branche
-intérieure (ou branche 251)
-des Renseignements généraux, qui est chargée de lutter
-contre l’opposition politique.
-Étant l’un des principaux
-responsables de celle-ci, le
-général Mohammed Ali
-participe directement à la
-répression menée contre les
-opposants.
-Général; Chef d’État-major
-de l’armée de l’air depuis
-2010. Commande les opérations aériennes menées
-contre les opposants.
-Général à la retraite et cadre
-historique du Service de
-renseignement de l’armée de
-l’air, dont il a pris la tête au
-début des années 2000. Il a
-été nommé conseiller pour
-les questions politiques et de
-sécurité du Président en
-2006. En tant que conseiller
-en matière de politique et de
-sécurité du président syrien,
-Ezzedine Ismael est impliqué
-dans la politique répressive
-menée par le régime contre
-les opposants.
-Il est depuis près de 20 ans
-directeur de cabinet de
-Mohammad Nassif Kheir
-Bek, l’un des principaux
-conseillers de Bachar alAssad en matière de sécurité
-(il occupe officiellement la
-fonction d’adjoint du vice
-président Farouk al-Chareh).
-Sa proximité avec Bachar alAssad et Mohammed Nassif
-Kheir Bek fait qu’il est
-impliqué dans la politique
-répressive menée par le
-régime contre les opposants.
-
-152. Issam Hallaq
-
-153. Ezzedine Ismael
-
-Année de naissance:
-milieu des années 40
-(probablement 1947).
-Lieu de naissance:
-Bastir, région de Jableh
-
-154. Samir Joumaa (alias
-Abou Sami)
-
-Année de naissance:
-vers 1962
-
-48
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom (et alias éventuels)
-
-155. Dr. Qadri Jameel
-
-156. Waleed Al Mo’allem
-
-157. Fahd Jassem Al Freij
-
-158. Dr. Mohammad Abdul
-Sattar Al Sayed
-
-159. Hala Mohammad Al
-
-Nasser (ingénieur)
-
-160. Bassam Hanna (ingé-
-
-nieur)
-
-161. Subhi Ahmad Al
-
-Abdallah (ingénieur)
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-Vice-premier ministre pour
-les affaires économiques,
-ministre du commerce
-intérieur et de la protection
-des consommateurs. En tant
-que ministre du gouvernement, partage la responsabilité de la répression violente
-exercée par le régime contre
-la population civile.
-Vice-premier ministre,
-ministre des affaires étrangères et des expatriés. En tant
-que ministre du gouvernement, partage la responsabilité de la répression violente
-exercée par le régime contre
-la population civile.
-Général de division. Ministre
-de la défense et commandant
-militaire. En tant que ministre du gouvernement,
-partage la responsabilité de
-la répression violente exercée
-par le régime contre la
-population civile.
-Ministre des biens religieux.
-En tant que ministre du
-gouvernement, partage la
-responsabilité de la répression violente exercée par le
-régime contre la population
-civile.
-Ministre du tourisme. En tant
-que ministre du gouvernement, partage la responsabilité de la répression violente
-exercée par le régime contre
-la population civile.
-Ministre des ressources
-hydrauliques. En tant que
-ministre du gouvernement,
-partage la responsabilité de
-la répression violente exercée
-par le régime contre la
-population civile.
-Ministre de l’agriculture et
-de la réforme agraire. En tant
-que ministre du gouvernement, partage la responsabilité de la répression violente
-exercée par le régime contre
-la population civile.
-
-49
-
-946.231.172.7
-
-Nom (et alias éventuels)
-
-162. Dr. Mohammad Yahiya
-Mo’alla
-
-163. Dr. Hazwan Al Wez
-
-164. Dr. Mohamad Zafer
-Mohabak
-
-165. Dr. Mahmud Ibraheem
-Sa’iid
-
-166. Dr. Safwan Al Assaf
-
-167. Yasser Al Siba’ii
-
-(ingénieur)
-
-168. Sa’iid Ma’thi Hneidi
-
-(ingénieur)
-
-50
-
-Commerce extérieur
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-Ministre de l’enseignement
-supérieur. En tant que
-ministre du gouvernement,
-partage la responsabilité de
-la répression violente exercée
-par le régime contre la
-population civile.
-Ministre de l’éducation. En
-tant que ministre du gouvernement, partage la responsabilité de la répression violente exercée par le régime
-contre la population civile.
-Ministre de l’économie et du
-commerce extérieur. En tant
-que ministre du gouvernement, partage la responsabilité de la répression violente
-exercée par le régime contre
-la population civile.
-Ministre des transports. En
-tant que ministre du gouvernement, partage la responsabilité de la répression violente exercée par le régime
-contre la population civile.
-Ministre de l’habitat et du
-développement urbain. En
-tant que ministre du gouvernement, partage la responsabilité de la répression violente exercée par le régime
-contre la population civile.
-Ministre des travaux publics.
-En tant que ministre du
-gouvernement, partage la
-responsabilité de la répression violente exercée par le
-régime contre la population
-civile.
-Ministre des ressources
-pétrolières et minières. En
-tant que ministre du gouvernement, partage la responsabilité de la répression violente exercée par le régime
-contre la population civile.
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom (et alias éventuels)
-
-169. Dr. Lubana Mushaweh
-
-170. Dr. Jassem Mohammad
-Zakaria
-
-171. Omran Ahed Al Zu’bi
-
-172. Dr. Adnan Abdo Al
-Sikhny
-
-173. Najm Hamad Al
-Ahmad
-
-174. Dr. Abdul Salam Al
-Nayef
-
-175. Dr. Ali Heidar
-
-176. Dr. Nazeera Farah
-Sarkees
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-Ministre de la culture. En
-tant que ministre du gouvernement, partage la responsabilité de la répression violente exercée par le régime
-contre la population civile.
-Ministre du travail et des
-affaires sociales. En tant que
-ministre du gouvernement,
-partage la responsabilité de
-la répression violente exercée
-par le régime contre la
-population civile.
-Ministre de l’information. En
-tant que ministre du gouvernement, partage la responsabilité de la répression violente exercée par le régime
-contre la population civile.
-Ministre de l’industrie. En
-tant que ministre du gouvernement, partage la responsabilité de la répression violente exercée par le régime
-contre la population civile.
-Ministre de la justice. En tant
-que ministre du gouvernement, partage la responsabilité de la répression violente
-exercée par le régime contre
-la population civile.
-Ministre de la santé. En tant
-que ministre du gouvernement, partage la responsabilité de la répression violente
-exercée par le régime contre
-la population civile.
-Ministre d’État pour la
-réconciliation nationale. En
-tant que ministre du gouvernement, partage la responsabilité de la répression violente exercée par le régime
-contre la population civile.
-Ministre d’État pour
-l’environnement. En tant que
-ministre du gouvernement,
-partage la responsabilité de
-la répression violente exercée
-par le régime contre la
-population civile.
-
-51
-
-946.231.172.7
-
-Nom (et alias éventuels)
-
-Commerce extérieur
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-177. Mohammad Turki Al
-Sayed
-
-Ministre d’État. En tant que
-ministre du gouvernement,
-partage la responsabilité de
-la répression violente exercée
-par le régime contre la
-population civile.
-Ministre d’État. En tant que
-ministre du gouvernement,
-partage la responsabilité de
-la répression violente exercée
-par le régime contre la
-population civile.
-
-178. Najm-eddin Khreit
-
-179. Abdullah Khaleel
-Hussein
-
-180. Jamal Sha’ban Shaheen
-
-181. Suleiman Maarouf (ou
-Sulayman Mahmud
-Ma’ruf, Sleiman
-Maarouf, Mahmoud
-Soleiman Maarouf)
-
-182. Raza Othman
-
-52
-
-Fonction resp. motifs
-
-Passeport: en possession
-d’un passeport du
-Royaume-uni
-
-Ministre d’État. En tant que
-ministre du gouvernement,
-partage la responsabilité de
-la répression violente exercée
-par le régime contre la
-population civile.
-Ministre d’État. En tant que
-ministre du gouvernement,
-partage la responsabilité de
-la répression violente exercée
-par le régime contre la
-population civile.
-Homme d’affaires proche de
-la famille du président AlAssad. Détient des actions
-dans la chaîne de télévision
-Dounya TV figurant sur la
-liste. Proche de Muhammad
-Nasif Khayrbik, personne
-inscrite sur la liste. Soutient
-le régime syrien.
-Épouse de Rami Makhlouf.
-Entretient des relations
-personnelles et financières
-étroites avec Rami Makhlouf, cousin du président
-Bashar Al Assad et principal
-financier du régime, qui a été
-inscrit sur la liste. À ce titre,
-elle est liée au régime syrien
-et elle en tire des profits.
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-B. Entreprises et entités
-Nom
-
-1.
-
-Bena Properties
-
-2.
-
-Al Mashreq
-Investment Fund
-(AMIF) (ou Sunduq
-Al Mashrek Al
-Istithmari)
-Hamcho International (ou Hamsho
-International
-Group)
-
-3.
-
-4.
-
-Military Housing
-Establishment
-(ou Milihouse)
-
-5.
-
-Direction de la
-sécurité politique
-Direction des
-renseignements
-généraux
-Direction des
-renseignements
-militaires
-Service des renseignements de
-l’Armée de l’air
-Forces Qods du
-Corps des gardiens
-de la révolution
-(IRGC)
-
-6.
-7.
-8.
-9.
-
-10. Mada Transport
-
-11. Cham Investment
-Group
-
-Adresse
-
-P.O. Box 108, Damas;
-Tél.: (+ 963) 11 2110059,
-+963 11 211004;
-Fax: +963 93 3333149
-Baghdad Street,
-P.O. Box 8254, Damas;
-Tél.: +963 11 2316675;
-Fax: +963 11 2318875;
-Site Internet:
-www.hamshointl. com;
-Adresse électronique:
-info@hamshointl.com;
-hamshogroup@yahoo.com
-
-Motifs
-
-Sous le contrôle de Rami
-Makhlouf; source de financement
-pour le régime.
-Sous le contrôle de Rami
-Makhlouf; source de financement
-pour le régime.
-Sous le contrôle de Mohamed
-Hamcho ou Hamsho; source de
-financement pour le régime.
-
-Société de travaux publics sous le
-contrôle de Riyad Chaliche et du
-ministère de la défense; source de
-financement pour le régime.
-Service de l’Etat syrien participant
-directement à la répression.
-Service de l’Etat syrien participant
-directement à la répression.
-Service de l’Etat syrien participant
-directement à la répression.
-Service de l’Etat syrien participant
-directement à la répression.
-Teheran, Iran
-
-Les forces Qods sont des forces
-spéciales du Corps des gardiens de
-la révolution islamique d’Iran; elles
-participent à la fourniture de
-matériel et de soutien au régime
-syrien pour aider celui-ci à réprimer la contestation en Syrie.
-Filiale de la Holding Cham Entité économique finançant le
-(Sehanya daraa Highway,
-régime.
-PO Box 9525;
-Tél.: +963 11 9962
-Filiale de la Holding Cham Entité économique finançant le
-(Sehanya daraa Highway,
-régime.
-PO Box 9525;
-Tél.: +963 11 9962
-
-53
-
-946.231.172.7
-
-Nom
-
-12. Real Estate Bank
-
-13. Addounia TV (ou
-Dounia TV)
-
-14. Cham Holding
-
-15. El-Tel Co.
-(ou El-Tel Middle
-East Company)
-
-16. Ramak Constructions Co.
-
-17. Souruh Company
-(ou Soroh Al Cham
-Company)
-
-54
-
-Commerce extérieur
-
-Adresse
-
-Motifs
-
-Insurance Bldg. Yousef
-Al-azmeh sqr. Damas, PO
-Box: 2337 Damas, Syrian
-Arab Republic;
-Tél.: +963 11 2456777 et
-2218602;
-Fax: +963 11 2237938 et
-2211186;
-Adresse électronique
-de la banque:
-Publicrelations@reb.sy;
-Site web: www.reb.sy
-Tél.: +963 11 5667274,
-+963 11 5667271;
-Fax: +963 11 5667272
-Site web:
-http://www.addounia.tv
-Cham Holding Building
-Daraa Highway, Ashrafiyat Sahnaya Rif Dimashq, P.O Box 9525;
-Tél.: +963 11 9962,
-+963 11 66814000,
-+963 11 6731044;
-Fax: +963 11 6731274
-Adresse électronique:
-info@chamholding.sy
-www.chamholding.sy
-Adresse: Dair Ali Jordan
-Highway, P.O. Box 13052,
-Damas;
-Tél.: +963 11 2212345;
-Fax: +963 11 44694450;
-Adresse électronique:
-sales@eltelme.com Site
-web: www.eltelme.com
-Adresse: Daa’ra Highway,
-Damas;
-Tél.: +963 11 6858111;
-Mobile:
-+963 933 240231
-Adresse: Adra Free Zone
-Area Damas;
-Tél.: +963 11 5327266;
-Mobile:
-+963 933 526812,
-+963 932 878282;
-Fax: +963 11 5316396;
-Adresse électronique:
-sorohco@gmail.com;
-Site web:
-http://sites.google.com/
-site/sorohco
-
-Banque d’État apportant un soutien
-financier au régime.
-
-Addounia TV a incité à la violence
-contre la population civile en Syrie.
-
-Contrôlée par Rami Makhlouf;
-première société holding de Syrie,
-profite des politiques du régime et
-les soutient.
-
-Fabrication et fourniture de pylônes
-pour lignes électriques et télécommunications et d’autres équipements pour le compte de l’armée.
-
-Construction de casernes militaires,
-de postes-frontières et d’autres
-bâtiments pour les besoins de
-l’armée.
-Investissements dans des projets
-liés à l’industrie militaire nationale,
-fabrication de pièces détachées et
-d’articles connexes destinés à
-l’armement; société détenue à
-100 % par Rami Makhlouf.
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom
-
-Adresse
-
-18. Syriatel
-
-Contrôlée par Rami Makhlouf;
-apporte un soutien financier au
-régime; verse 50 % de ses bénéfices au gouvernement par le biais de
-son contrat de licence.
-
-19.
-
-Banque d’État apportant un soutien
-financier au régime.
-
-20.
-
-21.
-
-22.
-
-Thawra Street, Ste Building 6e étage, BP 2900;
-Tél.: +963 11 6126270;
-Fax: +963 11 23739719;
-Adresse électronique:
-info@syriatel.com.sy;
-Site web: http://syriatel.sy
-Commercial Bank
-- Succursale de Damas,
-of Syria
-P.O. Box 2231, Moawiya
-St., Damas; P.O. Box 933,
-Yousef Azmeh Square,
-Damas;
-Succursale d’Alep, P.O.
-Box 2, Kastel Hajjarin St.,
-Alep;
-SWIFT/BIC CMSY SY
-DA;
-Tous les bureaux dans le
-monde;
-Site web:
-http://cbs-bank.sy/Enindex.php;
-Tél.: +963 11 2218890;
-Fax: +963 11 2216975;
-Direction générale:
-dir.cbs@mail.sy
-Cham Press TV
-Al Qudsi building, 2ème
-étage, Baramkeh, Damas;
-Tél: +963 11 2260805;
-Fax: +963 11 2260806;
-Adresse électronique:
-mail@champress. com;
-Site web:
-www.champress.net
-Al Watan
-Al Watan Newspaper,
-Damas, Duty Free Zone;
-Tél.: +963 11 2137400;
-Fax: +963 11 2139928
-Centre d’études et
-Barzeh Street
-de recherches syrien P.O. Box 4470
-(CERS) (ou CERS, Damas
-Centre d’Etude et
-de Recherche
-Scientifique; ou
-SSRC, Scientific
-Studies and
-Research Center; ou
-Centre de Recherche de Kaboun
-
-Motifs
-
-Chaîne de télévision participant à
-des campagnes de désinformation
-et d’incitation à la violence contre
-les manifestants.
-
-Quotidien de presse participant à
-des campagnes de désinformation
-et d’incitation à la violence contre
-les manifestants.
-Fournit un soutien à l’armée
-syrienne pour l’acquisition de
-matériels servant directement à la
-surveillance et la répression des
-manifestants.
-
-55
-
-946.231.172.7
-
-Nom
-
-23. Business Lab
-
-24. Industrial Solutions
-
-25. Mechanical Construction Factory
-(MCF)
-26. Syronics – Syrian
-Arab Co. for Electronic Industries
-27. Handasieh – Organization for Engineering Industries
-
-28. Syria Trading Oil
-Company (Sytrol)
-29. General Petroleum
-Corporation (GPC)
-
-30. Al Furat Petroleum
-Company
-
-56
-
-Commerce extérieur
-
-Adresse
-
-Motifs
-
-Maysat Square Al Rasafi
-Street, Bldg. 9,
-P.O. Box 7155, Damas;
-Tél.: +963 11 2725499;
-Fax: +963 11 2725399
-Baghdad Street 5, P.O.
-Box 6394, Damas
-Tél. /fax:
-+963 11 4471080
-P.O. Box 35202,
-Industrial Zone,
-Al- Qadam Road, Damas
-Kaboon Street,
-P.O.Box 5966, Damas;
-Tél.: +963 11 5111352;
-Fax: +963 11 5110117
-P.O.Box 5966,
-Abou Bakr Al Seddeq Str.,
-Damas;
-P.O. Box 2849,
-Al Moutanabi Street,
-Damas;
-P.O. Box 21120
-Baramkeh, Damas;
-Tél.: +963 11 2121816,
-+963 11 2121834,
-+963 11 2214650,
-+963 11 2212743,
-+963 11 5110117
-Prime Minister Building,
-17 Street Nissan, Damas,
-
-Société-écran servant à
-l’acquisition de matériel sensible
-par le CERS.
-
-New Sham-Building of
-Syrian Oil Company, P.O.
-Box 60694, Damas,
-P.O. Box: 60694;
-Tél.: +963 11 3141635;
-Fax: +963 11 3141634;
-Adresse électronique:
-info@gpc-sy.com
-Dummar, New Sham,
-Western Dummer, 1st.
-Island, Property 2299,
-AFPC Building,
-P.O. Box 7660, Damas,;
-Tél: +963 11 6183333,
-+963 11 31913333;
-Fax: +963 11 6184444,
-+963 11 31914444;
-afpc@afpc.net.sy
-
-Société-écran servant à
-l’acquisition de matériel sensible
-par le CERS.
-Société-écran servant à
-l’acquisition de matériel sensible
-par le CERS.
-Société-écran servant à
-l’acquisition de matériel sensible
-par le CERS.
-Société-écran servant à
-l’acquisition de matériel sensible
-par le CERS.
-
-Société d’État chargée de
-l’exportation du pétrole de Syrie.
-Apporte un soutien financier au
-régime.
-Société pétrolière d’État. Apporte
-un soutien financier au régime.
-
-Entreprise commune détenue à
-50 % par GPC. Apporte un soutien
-financier au régime.
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom
-
-31. Industrial Bank
-
-32. Popular Credit
-Bank
-
-33. Saving Bank
-
-34. Agricultural Cooperative Bank
-
-35. Syrian Lebanese
-Commercial Bank
-
-36. Deir ez-Zur Petroleum Company
-
-37. Ebla Petroleum
-Company
-
-Adresse
-
-Motifs
-
-Dar Al Muhanisen Building, 7th Floor, Maysaloun
-Street, P.O. Box 7572,
-Damas;
-Tél: +963 11 222 8200,
-+963 11 222 7910;
-Fax: +963 11 222 8412
-Dar Al Muhanisen Building, 6th Floor, Maysaloun
-Street, Damas;
-Tél: +963 11 222 7604,
-+963 11 221 8376;
-Fax: +963 11 221 0124
-Merjah - Al-Furat St., P.O.
-Box 5467, Damas;
-Tél: 222 8403;
-Fax: 224 4909, 245 3471;
-Adresse électronique:
-s.bank@scs-net.org postgm@net.sy
-Agricultural Cooperative
-Bank Building, Damas
-Tajhez, P.O. Box 4325,
-Damas;
-Tél: +963 11 221 3462,
-+963 11 222 1393;
-Fax: +963 11 224 1261;
-Site Internet:
-www.agrobank.org
-Syrian Lebanese Commercial Bank Building, 6th
-Floor, Makdessi Street,
-Hamra, P.O. Box 11-8701,
-Beyrouth, Liban;
-Tél: +961 1 741666;
-Fax: +961 1 738228,
-+961 1 753215,
-+961 1 736629;
-Site Internet:
-www.slcb.com.lb
-Dar Al Saadi Building 1st,
-5th, and 6th Floor, Zillat
-Street, Mazza Area, P.O.
-Box 9120, Damas;
-Tél: +963 11 662 1175,
-+963 11 662 1400;
-Fax: +963 11 662 1848
-Siège Mazzeh Villat
-Ghabia Dar Es Saada 16,
-P.O. Box 9120, Damas,
-Syrie;
-Tél: +963 11 669 1100
-
-Banque d’État. Participe au financement du régime.
-
-Banque d’État. Participe au financement du régime.
-
-Banque d’État. Participe au financement du régime.
-
-Banque d’État. Participe au financement du régime.
-
-Filiale de la Commercial Bank of
-Syria. Participe au financement du
-régime.
-
-Entreprise commune de GPC.
-Apporte un soutien financier au
-régime.
-
-Entreprise commune de GPC.
-Apporte un soutien financier au
-régime.
-
-57
-
-946.231.172.7
-
-Nom
-
-38. Dijla Petroleum
-Company
-39. Syrian Petroleum
-company
-
-40. Mahrukat Company
-(Entreprise syrienne
-en charge du
-stockage et de la
-distribution des
-produits pétroliers)
-
-41. General Organisation of Tobacco
-
-42. …
-43. Central Bank of
-
-Syria
-
-44. Ministère de la
-défense
-45. Ministère de
-l’intérieur
-
-58
-
-Commerce extérieur
-
-Adresse
-
-Motifs
-
-Building no 653, 1st Floor,
-
-Entreprise commune de GPC.
-Apporte un soutien financier au
-régime.
-Société pétrolière d’Etat. Apporte
-un soutien financier au régime
-syrien.
-
-Daraa Highway, P.O. Box
-81, Damas
-Dummar Province, Expansion Square, Island 19,
-Building 32,
-P.O. BOX: 2849 ou 3378;
-Tél.: +963 11 3137935 ou
-3137913;
-Fax: +963 11 3137979 ou
-3137977;
-Adresse électronique:
-spccom1@scs-net.org ou
-spccom2@scs-net.org;
-Site Internet:
-www.spc.com.sy ou
-www.spc-sy.com
-Al Adawi st., Petroleum
-building, Damas;
-Tél.: +963 11 44451348 et
-4451349;
-Fax: +963 11 4445796;
-Adresse électronique:
-mahrukat@net.sy;
-Site Internet:
-www.mahrukat.gov.sy/ind
-exeng.php
-rue Salhieh 616, Damas,
-Syrie
-
-Société pétrolière d’Etat. Apporte
-un soutien financier au régime
-syrien.
-
-Soutient financièrement le régime.
-La General Organisation of Tobacco est détenue à 100 % par l’État
-syrien. Ses bénéfices, y compris
-ceux provenant de la vente de
-licences de mise sur le marché de
-tabac de marques étrangères ainsi
-que des taxes perçues sur les
-importations de tabac de marques
-étrangères, sont transférés à l’État
-syrien.
-
-Sabah Bahrat Square,
-Damas;
-Adresse postale: Altjreda
-al Maghrebeh square,
-Damas, P.O. Box: 2254
-
-Fournit un soutien financier au
-régime.
-
-Umayyad Square, Damas;
-Téléphone:
-+963 11 7770700
-Adresse: Merjeh Square,
-Damas;
-Téléphone:
-+963 11 2219400,
-+963 11 2219401,
-+963 11 2220220,
-+963 11 2210404
-
-Ministère syrien directement
-impliqué dans la répression.
-Ministère syrien directement
-impliqué dans la répression.
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom
-
-Adresse
-
-Motifs
-
-46. Bureau de la sécurité nationale syrien
-
-Entité publique syrienne et composante du parti Baas syrien. Directement impliqué dans la répression.
-A chargé les forces de sécurité
-syriennes de faire preuve de violence extrême contre les manifestants.
-47. Syria International
-Syria International Islamic La SIIB a fait office de société
-Islamic Bank (SIIB) Bank Building, Main
-écran pour le compte de la Com(alias Syrian InterHighway Road, Al Mazzeh mercial Bank of Syria, ce qui a
-national Islamic
-Area, P.O. Box 35494,
-permis à cette dernière de contourBank; alias SIIB)
-Damas, Syrie
-ner les sanctions.
-En plus de collaborer avec la
-Autre adresse: P.O. Box
-Commercial Bank of Syria pour
-35494, Mezza’h Vellat
-contourner les sanctions, en 2012,
-Sharqia’h, à côté du Conla SIIB a facilité plusieurs versesulat d’Arabie saoudite,
-ments conséquents pour le compte
-Damas, Syrie
-de la Syrian Lebanese Commercial
-Bank, une autre banque déjà
-soumise aux mesures de sanctions.
-En agissant de la sorte, la SIIB a
-contribué à soutenir financièrement
-le régime syrien.
-48. General OrganisaAl Oumaween Square,
-Service d’Etat rattaché au ministère
-tion of Radio and
-P.O. Box 250, Damas,
-syrien de l’information qui, à ce
-TV (Organisation
-Syrie;
-titre, soutient et promeut sa politigénérale de la radio Téléphone:
-que d’information. Il est responsaet de la télévision)
-+963 11 2234930
-ble de l’exploitation des chaînes de
-(alias Syrian Directélévision publiques syriennes,
-torate General of
-deux chaînes terrestres et une
-Radio & Television
-chaîne par satellite, ainsi que des
-Est; alias General
-stations de radio publiques. Le
-Radio and TeleviGORT a incité à la violence contre
-sion Corporation;
-la population civile en Syrie,
-alias Radio and
-servant d’instrument de propaganTelevision Corporade au régime du président Assad et
-tion; alias GORT)
-menant des campagnes de désinformation.
-49. Syrian Company for Banias Industrial Area,
-Compagnie pétrolière d’Etat
-Oil Transport
-syrienne. Apporte un soutien
-Latakia Entrance Way,
-(alias Syrian Crude P.O. Box 13, Banias,
-financier au régime.
-Oil Transportation
-Syrie;
-Company; alias
-Site web:
-«SCOT»; alias
-http://www.scot-syria.com;
-«SCOTRACO»)
-Adresse électronique:
-scot50@scs-net.org
-
-59
-
-946.231.172.7
-
-Nom
-
-Commerce extérieur
-
-Adresse
-
-Motifs
-
-50. Drex Technologies
-S.A.
-
-Date de constitution:
-4 juillet 2000
-Sous le numéro: 394678
-Directeur: Rami Makhlouf
-Agent agréé: Mossack
-Fonseca & Co (BVI) Ltd
-
-51. Cotton Marketing
-Organisation
-
-Addresse postale:
-Bab Al-Faraj P.O.
-Box 729, Alep
-Tél.: +963 21 223 9495,
-+963 21 223 9496,
-+963 21 223 9497,
-+963 21 223 9498
-Cmo-aleppo@mail.sy
-www.cmo.gov.sy
-Al-Mohafazeh Square,
-P.O. Box 417,
-Damas, Syrie
-Tél: +963112240774
-Enregistrée au Luxembourg sous le numéro
-B77616; précédemment
-établie à l’adresse suivante: 17, rue Beaumont,
-L-1219 Luxembourg.
-
-Drex Technologies est une société
-entièrement détenue par Rami
-Makhlouf, lequel est déjà soumis
-aux mesures de sanctions en raison
-du soutien financier qu’il apporte
-au régime syrien. Rami Makhlouf
-utilise Drex Technologies pour
-faciliter et gérer ses participations
-financières internationales, y compris une participation majoritaire
-dans SyriaTel, qui est également
-soumise aux mesures de sanctions
-en raison du soutien financier
-qu’elle apporte au régime syrien.
-Société détenue par l’État, qui
-apporte un soutien financier au
-régime syrien.
-
-52. Syrian Arab Airlines (a.k.a. SAA,
-a.k.a. Syrian Air)
-53. Drex Technologies
-Holding S.A.
-
-54. Megatrade
-
-Adresse: Aleppo Street,
-P.O. Box 5966,
-Damas, Syrie
-Fax: +96 311 4471081
-
-55. Expert Partners
-
-Adresse: Rukn Addin
-Saladin Street, Building 5
-PO Box: 7006 Damas,
-Syrie
-
-60
-
-Compagnie publique contrôlée
-par le régime. Apporte un soutien
-financier au régime
-Le propriétaire réel de Drex Technologies Holding S.A. est Rami
-Makhlouf, lequel figure sur la liste
-des personnes faisant l’objet de
-sanctions en raison du soutien
-financier qu’il apporte au régime
-syrien.
-Agit p ar procuration pour le
-compte du Scientific Military
-research Institute (SSRC), qui
-figure sur la liste. Impliqué dans le
-commerce de biens à double usage,
-interdit par les sanctions prises par
-l’UE à l’encontre du gouvernement
-syrien.
-Agit par procuration pour le compte du Scientific Military research
-Institute (SSRC), qui figure sur la
-liste. Impliqué dans le commerce
-de biens à double usage interdit par
-les sanctions prises par l’UE à
-l’encontre du gouvernement syrien.
-
-Mesures à l’encontre de la Syrie
-
-946.231.172.7
-Annexe 820
+Annexe 829
 (art. 9)
 
 Articles de luxe
@@ -4546,7 +1474,7 @@ ex 7118 90
 ex 8214, ex 8215,
 ex 9370
 
-20
+29
 
 Cigares et cigarillos dont le prix de vente unitaire est supérieur à
 15 CHF
@@ -4566,7 +1494,7 @@ précieux
 Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 16 juil. 2012, en vigueur depuis le
 18 juil. 2012 (RO 2012 4061).
 
-61
+27
 
 946.231.172.7
 
@@ -4640,7 +1568,7 @@ ex 6210 20 00,
 ex 6210 30 00,
 ex 6210 40 00,
 
-62
+28
 
 Véhicules de luxe pour le transport aérien, terrestre et maritime, ainsi
 que leurs accessoires et pièces de rechange, dans le cas des véhicules
@@ -4696,10 +1624,10 @@ Articles et équipements pour les billards, les jeux de quilles automatiques (bo
 l’introduction d’une pièce de monnaie ou d’un billet de banque, dont le
 prix de vente unitaire est supérieur à 600 CHF
 
-63
+29
 
 946.231.172.7
 
-64
+30
 
 Commerce extérieur
