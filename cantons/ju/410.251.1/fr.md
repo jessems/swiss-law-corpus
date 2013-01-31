@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.251.1"
 title: "Décret sur les traitements des membres du corps enseignant"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/48251/fr"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/48254/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9091"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ format: "pdf"
 
 Décret
 sur les traitements des membres du corps enseignant
+(abrogé le 18 décembre 2013)
 du 6 décembre 1978
 
 L’Assemblée constituante de la République et Canton du Jura,
@@ -64,19 +65,16 @@ Francs
 
 Francs
 
-58 905.80
-
-77 654.40
-
-89 372.80
-
 62 358.80
-74 694.85
 
 82 095.45
-101 338.60
 
 94 431.45
+
+74 694.85
+
+101 338.60
+
 117 991.45
 
 81 972.30
@@ -119,7 +117,9 @@ Catégories d'enseignants
 1.
 2.
 3.
+
 4.
+
 5.
 6.
 A.
@@ -132,10 +132,14 @@ D.
 E.
 
 …24)
-Maîtres/Maîtresses d'ACT
-Maîtresses ménagères8), maîtres primaires,
-maîtres/maîtresses d'école enfantine26)
-Maîtres secondaires
+…29)
+Maîtres/maîtresses primaires,
+maîtres/maîtresses d'école enfantine,
+maîtres/maîtresses d'ACT à l'école
+primaire26)30)
+Maîtres/maîtresses secondaires,
+maîtres/maîtresses d'ACT à l'école
+secondaire, maîtresses ménagères30)
 Maîtres des classes de perfectionnement, de
 raccordement et de préparation9)
 Enseignants aux écoles moyennes
@@ -185,6 +189,10 @@ A compter du 1er janvier 2009, les montants de l'échelle des traitements
 
 Le traitement des maîtres et maîtresses d'école enfantine correspond
 au 95 % de la classe 3.25)
+1ter
+
+Le traitement des maîtres et maîtresse d'ACT à l'école secondaire et
+des maîtresses ménagères correspond au 90 % de la classe 4.31)
 2
 
 Le traitement des directeurs des écoles moyennes supérieures est fixé
@@ -282,27 +290,26 @@ Allocations
 Art. 7 1 Les allocations annuelles selon l’article 4, alinéa 2, de la loi sur
 les traitements des membres du corps enseignant2) sont fixées comme
 suit, pour autant que les pièces justificatives requises sont fournies :
+
+4
+
+410.251.1
 Fr.
 a)
+
+b)
 
 tenue de classes spéciales et dispensation d’un
 enseignement spécial : attestation du Département
 que le candidat a suivi un cours jurassien pour
 enseignants dans des classes spéciales :
-
-9 251.25
-
-4
-
-410.251.1
-
-b)
-
 Attestation d’une école normale de pédagogie
 curative ou de la Communauté suisse de travail
 pour la logopédie (au minimum, deux ans d’études
 complètes)
 tenue d’une classe d’enseignement post-scolaire
+
+9 251.25
 
 11 564.05
 11 564.05
@@ -355,6 +362,10 @@ par la loi sur les allocations familiales.
 
 L’Etat s’affilie à la Caisse cantonale d’allocations familiales.
 
+5
+
+410.251.1
+
 Art. 11a18)
 Changements
 
@@ -362,10 +373,6 @@ Art. 1219)
 Les enseignants doivent communiquer au Service du
 personnel, par la voie de service et par écrit, toute donnée et tout
 changement de situation liés à l’obtention des allocations familiales.
-
-5
-
-410.251.1
 
 Versement des
 traitements
@@ -455,6 +462,11 @@ l’adaptation du traitement des magistrats, fonctionnaires, enseignants et
 employés de la République et Canton du Jura à l’évolution du coût de la
 vie dépasse le montant de la diminution cumulée de la contribution de
 solidarité, la différence est versée sous forme d’une allocation spéciale.
+
+6
+
+410.251.1
+
 3
 
 L’allocation spéciale ne fait pas partie du traitement assuré au sens de
@@ -464,11 +476,6 @@ Canton du Jura.
 
 La contribution de solidarité cesse de déployer ses effets au
 31 décembre 1999.
-
-6
-
-410.251.1
-
 SECTION 3 : ...22)
 Art. 14 à 19a22)
 SECTION 4 : Dispositions transitoires et finale26)
@@ -506,25 +513,23 @@ DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
-1)
-2)
-3)
-
-4)
-
-RSJU 101
-RSJU 410.251
-Nouvelle teneur du préambule selon l’art. 10 du décret du 14 décembre 1994 fixant
-la répartition des dépenses scolaires entre les communes, en vigueur depuis le
-1er janvier 1995
-RSJU 410.252.1
-
 7
 
 410.251.1
-6)
 
+1)
+
+RSJU 101
+RSJU 410.251
+3)
+Nouvelle teneur du préambule selon l’art. 10 du décret du 14 décembre 1994 fixant
+la répartition des dépenses scolaires entre les communes, en vigueur depuis le
+1er janvier 1995
+4)
+RSJU 410.252.1
+6)
 Age révolu et années de services accomplies ou comptées
+7)
 Nouvelle teneur selon le ch. I du décret du 21 avril 1993, en vigueur depuis le
 1er août 1993
 8)
@@ -583,7 +588,14 @@ vigueur depuis le 1er juillet 1989 (RSJU 836.1)
 Nouvelle teneur selon la section 3 du décret du 22 décembre 1995 instaurant des
 mesures d’économies définitives en matière de frais de personnel, en vigueur depuis
 le 1er janvier 1996
+2)
+
+8
+
+410.251.1
+
 20)
+
 Introduit par la section 3 du décret du 21 octobre 1992 instaurant des mesures
 d’économie en matière de frais de personnel, en vigueur du 1er janvier 1993 au 31
 décembre 1993; prorogé jusqu’au 31 décembre 1995 par l’arrêté du Parlement du
@@ -592,14 +604,7 @@ I’arrête du Parlement du 8 juin 1994 prorogeant les mesures d’économies en
 de frais du personnel; nouvelle teneur selon la section 3 du décret du 22 décembre
 1995 instaurant des mesures d’économies en matière de frais de personnel, en
 vigueur du 1er janvier 1996 au 31 décembre 1999
-7)
-
-8
-
-410.251.1
-
 21)
-
 Introduit par la section 3 du décret du 22 décembre 1995 instaurant des mesures
 d’économies en matière de frais de personnel, en vigueur du 1er janvier 1996 au
 31 décembre 1999
@@ -623,5 +628,18 @@ Nouvelle teneur selon le ch. l du décret du 19 décembre 2008, en vigueur depui
 28)
 Introduit par le ch. l du décret du 19 décembre 2008, en vigueur depuis le 1er janvier
 2009
+29)
+Abrogé par le ch. l du décret du 12 décembre 2012, en vigueur depuis le 1er février
+2013
+30)
+Nouvelle teneur selon le ch. l du décret du 12 décembre 2012, en vigueur depuis le
+1er février 2013
+31)
+Introduit par le ch. l du décret du 12 décembre 2012, en vigueur depuis le 1er février
+2013
 
 9
+
+410.251.1
+
+10
