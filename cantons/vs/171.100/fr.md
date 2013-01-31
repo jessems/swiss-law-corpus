@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "fr"
-version: "2011-03-17"
-source: "https://www.lexfind.ch/tolv/95896/fr"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/95897/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "pdf"
 ---
@@ -1657,10 +1657,12 @@ a) En général
 Art. 125 1 Dépôt
 1
 
-Toutes les interventions doivent être rédigées sur formulaire officiel, signées
-et remises à la présidence du Grand Conseil pendant la session. Les
-commissions peuvent intégrer les interventions dans leurs rapports et les
-déposer en dehors d'une session.
+Toutes les interventions ordinaires doivent être rédigées sur un formulaire
+électronique officiel et envoyées à la présidence du Grand Conseil. Les
+interventions ordinaires doivent être déposées pendant la session. Les
+urgences et les questions pour l’heure des questions doivent parvenir à la
+présidence dès le vendredi d’avant session jusqu’à 10 heures le premier jour de
+la session. 5
 2
 Motivées et munies d'un titre qui résume la matière, elles sont portées à la
 connaissance du Grand Conseil et du Conseil d'Etat dès que la présidence les a
@@ -1966,38 +1968,31 @@ Ainsi décidé en séance du Grand Conseil, à Sion, le 13 septembre 2001.
 La présidente du Grand Conseil: Marie-Therese Schwery
 Les secrétaires: Roland Carron, Werner Lagger
 Intitulé et modifications
-R du Grand Conseil du 13 septembre 2001
 1
-Modification du 9 octobre 2008: a: art. 15, 51,
-56, 122; n: art. 45bis, 73bis; n.t.: art. 7, 11, 14,
-20, 25, 28, 38, 43-46, 48, 50, 52, 54, 55, 57,
-59, 63, 65, 68-71, 73, 74, 76, 78, 82, 84, 86,
-89, 92, 101, 103, 105, 106, 108, 110, 111, 116,
-117, 123, 125-127, 131, 135, 136, 141-143
+
+Modification du 9.10.2008
 2
-Modification du 11 février 2009: n.t.: annexe
-1
+Modification du 11.02.2009
 3
-Modification du 11 février 2009: a.: art. 3
+Modification du 11.02.2009
 4
-Modification du 17 mars 2011: n.t.: art. 78
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+Modification du 17.03.2011
+5
+Modification de la session de février 2013
 
 Publication
 RO/VS 2001, 216
 RO/VS 2009, 236
-
-Entrée en
-vigueur
-1.5.2002
-1.3.2009
-
-11.2.2009
 BO No 13/2009
 BO No 14/2011
 
-1.1.2011
-17.3.2011
+Entrée en
+vigueur
+1.05.2002
+1.03.2009
+11.02.2009
+1.01.2011
+17.03.2011
 
 171.100
 - 34 -

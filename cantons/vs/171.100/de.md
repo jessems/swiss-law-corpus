@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "de"
-version: "2011-03-17"
-source: "https://www.lexfind.ch/tolv/95896/de"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/95897/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "pdf"
 ---
@@ -1765,10 +1765,12 @@ a) Im Allgemeinen
 Art. 125 1 Einreichung
 1
 
-Alle Vorstösse müssen auf offiziellem Formular verfasst, unterzeichnet und
-dem Präsidium des Grossen Rates während der Session überreicht werden.
-Die Kommissionen können ihre Interventionen in ihre Berichte integrieren
-und sie ausserhalb einer Session einreichen.
+Alle Vorstösse müssen auf offiziellem elektronischem Formular verfasst und
+dem Präsidium des Grossen Rates übermittelt werden. Die ordentlichen
+Vorstösse müssen während der Session eingereicht werden. Die
+Dringlichkeiten und die Fragen für die Fragestunde müssen dem Präsidium
+vom Freitag vor der Session bis um 10 Uhr des ersten Sessionstags
+zukommen. 5
 2
 Sobald das Präsidium sie formell als zulässig erklärt, werden die Vorstösse,
 die begründet und mit einem den Inhalt zusammenfassenden Titel versehen
@@ -2098,40 +2100,29 @@ Veröffentlichung
 
 Inkrafftreten
 
-R des Grossen Rates vom 13. September
-2001
 1
-Änderung vom 9. Oktober 2008: a: Art. 15,
-51, 56, 122; n: Art. 45bis, 73bis; n.W.: Art. 7,
-11, 14, 20, 25, 28, 38, 43-46, 48, 50, 52, 54,
-55, 57, 59, 63, 65, 68-71, 73, 74, 76, 78, 82,
-84, 86, 89, 92, 101, 103, 105, 106, 108, 110,
-111, 116, 117, 123, 125-127, 131, 135, 136,
-141-143
-2
-Änderung vom 11. Februar 2009: n.W.:
-Anhang1
-3
-Änderung vom 11. Februar 2009: a.: Art. 3
-4
-Änderung vom 17. März 2011: n.W.: Art. 78
 
 GS/VS 2001, 221
-
-1.5.2002
-
 GS/VS 2009, 276
 
-1.3.2009
+1.05.2002
+1.03.2009
+11.02.2009
+1.01.2011
+17.03.2011
 
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+Änderung vom 9.10.2008
+2
+Änderung vom 11.02.2009
+3
+Änderung vom 11.02.2009
+4
+Änderung vom 17.03.2011
+5
+Änderung der Februar-Session 2013
 
-11.2.2009
 Abl. Nr. 13/2009
 Abl. Nr. 14/2011
-
-1.1.2011
-17.3.2011
 
 171.100
 - 36 -
