@@ -4,8 +4,8 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Verordnung vom 25. Mai 2005 über Massnahmen gegenüber dem Sudan"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20130101-de-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20130201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.18
 
-vom 25. Mai 2005 (Stand am 1. Januar 2013)
+vom 25. Mai 2005 (Stand am 1. Februar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -59,11 +59,6 @@ d.
 
 für die Lieferung von Schutzkleidung (z.B. kugelsichere Westen) zur persönlichen Verwendung durch Personal der Vereinten Nationen, Medienvertreter und humanitäres Personal;
 
-e.
-
-zur Unterstützung des umfassenden Friedensabkommens von Nairobi vom
-9. Januar 2005.
-
 AS 2005 2223
 1
 SR 946.231
@@ -73,8 +68,12 @@ www.un.org/fr/documents/scres.shtml
 1
 
 946.231.18
+e.
 
 Aussenhandel
+
+zur Unterstützung des umfassenden Friedensabkommens von Nairobi vom
+9. Januar 2005.
 
 4 Vorbehalten
 
@@ -130,21 +129,20 @@ wirtschaftliche Ressourcen: Vermögenswerte jeder Art, unabhängig davon,
 ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach
 Buchstabe a;
 
-d.
-
-Sperrung wirtschaftlicher Ressourcen: die Verhinderung ihrer Verwendung
-zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des
-Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
-
 SR 946.202
 SR 514.51
 
 Massnahmen gegenüber Sudan
 
+d.
+
 Art. 4
 
 946.231.18
 
+Sperrung wirtschaftlicher Ressourcen: die Verhinderung ihrer Verwendung
+zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des
+Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
 Ein- und Durchreiseverbot
 
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den im
@@ -192,87 +190,60 @@ Strafbestimmungen
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3. Abschnitt: Inkrafttreten
-Art. 8
-Diese Verordnung tritt am 26. Mai 2005 in Kraft.
-
 3
 
 946.231.18
 
 Aussenhandel
 
-Anhang5
-(Art. 2 Abs. 1 und 4 Abs. 1)
+3. Abschnitt: Veröffentlichung und Inkrafttreten5
+Art. 7a6
 
-Natürliche Personen, Unternehmen und Organisationen,
-gegen die sich die Massnahmen nach den Artikeln 2 und 4 richten
+Veröffentlichung
+
+Der Inhalt des Anhangs wird in der Amtlichen Sammlung des Bundesrechts (AS)
+und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
+Art. 8
+
+Inkrafttreten7
+
+Diese Verordnung tritt am 26. Mai 2005 in Kraft.
 
 5
+6
+7
 
 4
 
-NACHNAME
+Fassung gemäss Ziff. I 9 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
+der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+Eingefügt durch Ziff. I 9 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
+der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+Eingefügt durch Ziff. I 9 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
+der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 
-VORNAME
+Massnahmen gegenüber Sudan
 
-ALIAS
+946.231.18
+Anhang8
+(Art. 2 Abs. 1 und 4 Abs. 1)
 
-GEBURTSDATUM/-ORT
+Natürliche Personen, gegen die sich die Finanzsanktionen und
+das Ein- und Durchreiseverbot richten, sowie
+Unternehmen und Organisationen, gegen die sich die
+Finanzsanktionen richten
 
-ELHASSAN
+8
 
-Gaffar
-Mohammed
+In der AS nicht veröffentlicht (siehe AS 2013 255). Der Inhalt des Anhangs kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
+www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
+werden.
 
-Gaffar
-Mohmed
-Elhassan
+5
 
-24 June 1953
+946.231.18
 
-HILAL
+6
 
-(Sheikh)
-Musa
-
-SHANT
-
-Adam
-Yacub
-
-Adam Yacub Sharif,
-Adam Yacoub
-
-BADRI
-
-Gabril
-Abdul
-Kareem
-
-General Gibril Abdul
-Kareem Barey
-
-REISEPASS/IDENTIFIZIERUNGSINFORMATIONEN
-
-FUNKTION/BEGRÜNDUNG
-
-Major-General and Commander of the Western Military
-Region for the Sudanese
-Armed Forces (SAF).
-Elhassan held this position as
-Western Military Area
-Commander from November
-2004 (approx.) to early 2006.
-Paramount Chief of the Jalul
-Tribe in North Darfur.
-
-Circa 1976
-
-Fassung gemäss Ziff. I der V des WBF vom 16. Okt. 2007, in Kraft seit 23. Okt. 2007 (AS 2007 4769).
-
-Sudanese Liberation Army
-(SLA) Commander.
-National Movement for
-Reform and Development
-(NMRD) Field Commander.
+Aussenhandel

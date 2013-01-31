@@ -4,8 +4,8 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Ordonnance du 25 mai 2005 instituant des mesures à l'encontre du Soudan"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20130101-fr-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20130201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Soudan
 
 946.231.18
 
-du 25 mai 2005 (Etat le 1er janvier 2013)
+du 25 mai 2005 (Etat le 1er février 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -197,91 +197,61 @@ LEmb.
 
 ordonner des saisies ou des confiscations.
 
-Section 3
-
-Entrée en vigueur
-
-Art. 8
-La présente ordonnance entre en vigueur le 26 mai 2005.
-
 3
 
 946.231.18
 
 Commerce extérieur
 
-Annexe5
-(art. 2, al. 1, et art. 4, al. 1)
+Section 3
 
-Personnes physiques, entreprises et entités soumises aux mesures de coercition prévues aux art. 2 et 4
+Publication et entrée en vigueur5
+
+Art. 7a6
+
+Publication
+
+Le texte de l’annexe n’est publié ni au Recueil officiel du droit fédéral (RO) ni au
+Recueil systématique du droit fédéral (RS).
+Art. 8
+
+Entrée en vigueur7
+
+La présente ordonnance entre en vigueur le 26 mai 2005.
 
 5
+6
+7
 
 4
 
-NOM
+Nouvelle teneur selon le ch. I 9 de l’O du 19 déc. 2012 modifiant la publication des
+annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+Introduit par le le ch. I 9 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+Introduit par le le ch. I 9 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 
-PRÉNOM
+Mesures à l’encontre du Soudan
 
-ALIAS
+946.231.18
+Annexe8
+(art. 2, al. 1, et art. 4, al. 1)
 
-DATE/LIEU DE
-NAISSANCE
+Personnes physiques visées par les sanctions financières et par
+l’interdiction d’entrée et de transit, et entreprises et entités visées
+par les sanctions financières
 
-ELHASSAN
+8
 
-Gaffar
-Mohammed
+Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
-Gaffar
-Mohmed
-Elhassan
+5
 
-24 June 1953
+946.231.18
 
-HILAL
+6
 
-(Sheikh)
-Musa
-
-SHANT
-
-Adam
-Yacub
-
-Adam Yacub Sharif,
-Adam Yacoub
-
-BADRI
-
-Gabril
-Abdul
-Kareem
-
-General Gibril Abdul
-Kareem Barey
-
-PASSEPORT/INFORMATIONS
-D’’IDENTIFICATION
-
-FONCTION/JUSTIFICATION
-
-Major-General and Commander of the Western Military
-Region for the Sudanese
-Armed Forces (SAF).
-Elhassan held this position as
-Western Military Area
-Commander from November
-2004 (approx.) to early 2006.
-Paramount Chief of the Jalul
-Tribe in North Darfur.
-
-Circa 1976
-
-Nouvelle teneur selon le ch. I de l’O du DEFR du 16 oct. 2007, en vigueur depuis le 23 oct. 2007 (RO 2007 4769).
-
-Sudanese Liberation Army
-(SLA) Commander.
-National Movement for
-Reform and Development
-(NMRD) Field Commander.
+Commerce extérieur
