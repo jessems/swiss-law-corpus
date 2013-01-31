@@ -4,8 +4,8 @@ sr: "946.231.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/77"
 title: "Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Côte d'Ivoire"
 lang: "de"
-version: "2013-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20130122/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20130122-de-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20130201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.13
 
-vom 19. Januar 2005 (Stand am 22. Januar 2013)
+vom 19. Januar 2005 (Stand am 1. Februar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -70,8 +70,6 @@ www.un.org (Documentation, Maps/Security Council/Resolutions)
 SR 946.202
 4
 SR 514.51
-
-1
 
 946.231.13
 Art. 2
@@ -179,351 +177,62 @@ Strafbestimmungen
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3. Abschnitt: Inkrafttreten
-Art. 8
-Diese Verordnung tritt am 20. Januar 2005 in Kraft.
+3. Abschnitt: Veröffentlichung und Inkrafttreten5
+Art. 7a6
+
+Veröffentlichung
+
+Der Inhalt des Anhangs wird in der Amtlichen Sammlung des Bundesrechts (AS)
+und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
+
+5
+6
+
+Fassung gemäss Ziff. I 7 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
+der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+Eingefügt durch Ziff. I 7 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
+der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 
 3
 
 946.231.13
+Art. 8
 
 Aussenhandel
 
-Anhang5
-(Art. 2 Abs. 1 und 4 Abs. 1)
+Inkrafttreten7
 
-Natürliche Personen, Unternehmen und Organisationen,
-gegen die sich die Massnahmen nach den Artikeln 2 und 4 richten
-LAST NAME
-
-FIRST NAME
-
-ALIAS
-
-DATE OF BIRTH/PLACE
-OF BIRTH/NATIONALITY
-
-PASSPORT/IDENTIFYING
-INFORMATION
-
-DESIGNATION/JUSTIFICATION
-
-BLÉ
-GOUDÉ
-
-Charles
-
-Général
-
-Date of Birth:
-01.01.1972
-
-Passport: 04LE66241
-République de Côte
-d’Ivoire
-Issued on: 10.11.2005
-Valid until: 09.11.2008
-
-Leader of COJEP
-(«Young Patriots»), repeated
-public statements advocating
-violence against United
-Nations installations and
-personnel, and against foreigners; direction of and
-participation in acts of violence by street militias,
-including beatings, rapes and
-extrajudicial killings; intimidation of the United Nations,
-the International Working
-Group (IWG), the political
-opposition and independent
-press; sabotage of international radio stations; obstacle to
-the action of the IWG, the
-
-Génie de Kpo
-Gbapé Zadi
-
-Place of Birth:
-Guibéroua (Gagnoa) or
-Niagbrahio/Guiberoua or
-Guiberoua
-Nationality:
-Ivorian
-Address known in 2001:
-Yopougon Selmer, Bloc P
-170; also at Hotel Ivoire
-Address declared in travel
-document n. C2310421
-issued by Switzerland on
-15.11.2005 and valid until
-31.12.2005: Abidjan, Cocody
-
-5
-
-4
-
-PD.: AE/088 DH 12
-République
-de Côte d’Ivoire
-Issued on: 20.12.2002
-Valid until: 11.12.2005
-P.: 98LC39292
-République de Côte
-d’Ivoire
-Issued on: 24.11.2000
-Valid until: 23.11.2003
-
-Fassung gemäss Ziff. I der V des WBF vom 18. Jan. 2013, in Kraft seit 22. Jan. 2013 (AS 2013 333).
-
-Massnahmen gegenüber Côte d’Ivoire
-
-LAST NAME
-
-FIRST NAME
-
-946.231.13
-ALIAS
-
-DATE OF BIRTH/PLACE
-OF BIRTH/NATIONALITY
-
-PASSPORT/IDENTIFYING
-INFORMATION
-
-DESIGNATION/JUSTIFICATION
-
-United Nations Operation in
-Côte d’Ivoire (UNOCI), the
-French Forces and to the
-peace process as defined by
-resolution 1643 (2005).
-DJÉDJÉ
-
-Alcide
-
-Close advisor to
-Mr. Gbagbo: participation in
-the illegitimate government
-of Mr. Gbagbo, obstruction
-of the peace and reconciliation process, public incitement
-to hatred and violence.
-
-Date of Birth:
-20.10.1956
-Place of Birth:
-Abidjan, Côte d’Ivoire
-Nationality:
-Ivorian
-
-DJUÉ
-
-5
-
-Eugène
-N’goran
-Kouadio
-
-Date of Birth:
-01.01.1966 or 20.12.1969
-Nationality:
-Ivorian
-
-Passport: 04 LE 017521
-Issued on: 10.02.2005
-Valid until: 10.02.2008
-
-Leader of the Union des
-Patriotes pour la Libération
-Totale de la Côte d’Ivoire
-(UPLTCI). Repeated public
-statements advocating violence against United Nations
-installations and personnel,
-and against foreigners;
-direction of and participation
-in acts of violence by street
-militias, including beatings,
-rapes and extrajudicial kil-
-
-946.231.13
-
-Aussenhandel
-
-LAST NAME
-
-FIRST NAME
-
-ALIAS
-
-DATE OF BIRTH/PLACE
-OF BIRTH/NATIONALITY
-
-PASSPORT/IDENTIFYING
-INFORMATION
-
-DESIGNATION/JUSTIFICATION
-
-lings; obstacle to the action
-of IWG, UNOCI, the French
-Forces and to the peace
-process as defined by resolution 1643 (2005).
-FOFIE
-
-Martin
-Kouakou
-
-Date of Birth:
-01.01.1968
-Place of Birth:
-Bohi, Côte d’Ivoire
-Nationality:
-Ivorian
-
-GBAGBO
-
-6
-
-Laurent
-
-Date of Birth:
-31.05.1945
-
-Burkina Faso Identity
-Card
-Number: 2096927
-Issued on: 17.03.2005
-
-Chief Corporal New Force
-Commandant, Korhogo
-Sector. Forces under his
-command engaged in recruBurkina Faso Nationality itment of child soldiers,
-Certificate: CNB N.076 abductions, imposition of
-forced labor, sexual abuse of
-(17.02.2003)
-women, arbitrary arrests and
-Father’s Name: Yao Koffi extrajudicial killings, contraFOFIE
-ry to human rights conventiMother’s Name: Ama
-ons and to international
-Krouama KOSSONOU
-humanitarian law; obstacle to
-the action of the IWG,
-Côte d’Ivoire Identity
-UNOCI, French Forces and
-Card
-Number: 970860100249 to the peace process as
-defined by resolution 1643
-Issued on: 05.08.1997
-(2005).
-Valid until: 05.08.2007
-Former President of Côte
-d’Ivoire: obstruction of the
-
-Massnahmen gegenüber Côte d’Ivoire
-
-LAST NAME
-
-FIRST NAME
-
-946.231.13
-ALIAS
-
-DATE OF BIRTH/PLACE
-OF BIRTH/NATIONALITY
-
-PASSPORT/IDENTIFYING
-INFORMATION
-
-peace and reconciliation
-process, rejection of the
-results of the presidential
-election.
-
-Place of Birth:
-Gagnoa, Côte d’Ivoire
-Nationality:
-Ivorian
-GBAGBO
-
-Simone
-
-Chairperson of the Parliamentary Group of the Ivorian
-Popular Front (FPI): obstruction of the peace and reconciliation process, public incitement to hatred and
-violence.
-
-Date of Birth:
-20.06.1949
-Place of Birth:
-Moossou, Grand-Bassam,
-Côte d’Ivoire
-Nationality:
-Ivorian
-
-N’GUESSAN
-
-Pascal
-Affi
-
-Date of Birth:
-01.01.1953
-
-Passport Number:
-PD - AE 09DD00013
-
-Chairman of the Ivorian
-Popular Front (FPI): obstruction of the peace and reconciliation process, incitement to
-hatred and violence.
-
-Passport Number:
-PD - AE 065FH08
-
-Secretary-General of the
-socalled «presidency» of
-
-Place of Birth:
-Bouadriko, Côte d’Ivoire
-Nationality:
-Ivorian
-
-TAGRO
+Diese Verordnung tritt am 20. Januar 2005 in Kraft.
 
 7
 
-Désiré
+4
 
-Date of Birth:
-27.01.1959
+Eingefügt durch Ziff. I 7 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
+der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 
-DESIGNATION/JUSTIFICATION
+Massnahmen gegenüber Côte d’Ivoire
 
 946.231.13
+Anhang8
+(Art. 2 Abs. 1 und 4 Abs. 1)
 
-Aussenhandel
-
-LAST NAME
-
-FIRST NAME
-
-ALIAS
-
-DATE OF BIRTH/PLACE
-OF BIRTH/NATIONALITY
-
-Place of Birth:
-Issia, Côte d’Ivoire
-Nationality:
-Ivorian
-Deceased on:
-12.04.2011 in Abidjan
+Natürliche Personen, gegen die sich die Finanzsanktionen und
+das Ein- und Durchreiseverbot richten, sowie
+Unternehmen und Organisationen, gegen die sich die
+Finanzsanktionen richten
 
 8
 
-PASSPORT/IDENTIFYING
-INFORMATION
+In der AS nicht veröffentlicht (siehe AS 2013 255). Der Inhalt des Anhangs kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
+www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
+werden.
 
-DESIGNATION/JUSTIFICATION
+5
 
-Mr. Gbagbo: participation in
-the illegitimate government
-of Mr. Gbagbo, obstruction
-of the peace and reconciliation process, rejection of the
-results of the presidential
-election, participation in
-violent repressions of popular movements.
+946.231.13
+
+6
+
+Aussenhandel
