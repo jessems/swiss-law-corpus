@@ -4,8 +4,8 @@ sr: "0.311.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/1949/1082_1174_1105"
 title: "Convention Internationale du 20 avril 1929 pour la répression du faux monnayage (avec prot.)"
 lang: "fr"
-version: "2008-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/1082_1174_1105/20080618/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1949-1082_1174_1105-20080618-fr-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/1082_1174_1105/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1949-1082_1174_1105-20130201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 5 octobre 19481
 Instrument de ratification déposé par la Suisse le 30 décembre 1948
 Entrée en vigueur pour la Suisse le 1er avril 1949
 
-(Etat le 18 juin 2008)
+(Etat le 1er février 2013)
 
 Sa Majesté le Roi d’Albanie; le Président du Reich allemand; le Président
 des Etats-Unis d’Amérique; le Président fédéral de la République d’Autriche;
@@ -32,9 +32,8 @@ de Cuba; Sa Majesté le Roi de Danemark; le Président de la République
 de Pologne; pour la Ville libre de Dantzig; Sa Majesté le Roi d’Espagne;
 le Président de la République française; le Président de la République hellénique;
 Son Altesse Sérénissime le Régent du Royaume de Hongrie; Sa Majesté
-le Roi d’Italie; Sa Majesté l’Empereur du Japon; Son Altesse Royale la
-Grande-Duchesse de Luxembourg; Son Altesse Sérénissime le Prince de Monaco;
-Sa Majesté le Roi de Norvège; le Président de la République de Panama;
+le Roi d’Italie; Sa Majesté l’Empereur du Japon; Son Altesse Royale la Grande-Duchesse de Luxembourg; Son Altesse Sérénissime le Prince de Monaco; Sa
+Majesté le Roi de Norvège; le Président de la République de Panama;
 Sa Majesté la Reine des Pays-Bas; le Président de la République de Pologne;
 le Président de la République portugaise; Sa Majesté le Roi de Roumanie;
 Sa Majesté le Roi des Serbes, Croates et Slovènes; le Comité central exécutif de
@@ -78,8 +77,7 @@ La mise en circulation frauduleuse de fausse monnaie;
 3.
 
 Les faits, dans le but de la mettre en circulation, d’introduire dans le pays ou
-de recevoir ou de se procurer de la fausse monnaie, sachant qu’elle est
-fausse;
+de recevoir ou de se procurer de la fausse monnaie, sachant qu’elle est fausse;
 
 4.
 
@@ -468,8 +466,7 @@ les dispositions pénales de la Convention avant que soit résolue affirmativeme
 observer que la ratification de la Convention ne pourra intervenir dans un
 temps déterminé.
 Toutefois, le Conseil fédéral suisse est disposé à exécuter, dans la mesure de
-son autorité, les dispositions administratives de la Convention dès que
-celle-ci entrera en vigueur, conformément à l’art. 25.»
+son autorité, les dispositions administratives de la Convention dès que celle-ci entrera en vigueur, conformément à l’art. 25.»
 Union des Républiques soviétistes socialistes
 Au moment de signer la Convention, le représentant de l’Union des Républiques
 soviétistes socialistes a fait la déclaration suivante:
@@ -514,7 +511,7 @@ Voir la note à l’art. 21 de la convention.
 
 Répression du faux monnayage
 
-Champ d'application le 18 juin 200820
+Champ d'application le 1er février 201320
 Etats parties
 
 Ratification
@@ -532,6 +529,7 @@ Bahamas
 Bélarus*
 Belgique
 Bénin
+Bosnie et Herzégovine
 Brésil
 Bulgarie
 Burkina Faso
@@ -559,7 +557,6 @@ Iraq
 Irlande
 Israël
 Italie
-Kenya
 
 29 août
 17 mars
@@ -571,6 +568,7 @@ Kenya
 23 août
 6 juin
 17 mars
+27 avril
 1er juillet
 22 mai
 8 décembre
@@ -598,7 +596,6 @@ Kenya
 24 juillet
 10 février
 27 décembre
-10 novembre
 
 20
 
@@ -614,6 +611,7 @@ Entrée en vigueur
 2001 S
 1932
 1966 A
+2009 A
 1938 A
 1930
 1964 A
@@ -641,7 +639,6 @@ Entrée en vigueur
 1934 A
 1965 A
 1935
-1977 A
 
 27 novembre 1967
 15 juin
@@ -659,6 +656,8 @@ Entrée en vigueur
 4 septembre 1932
 15 juin
 1966
+26 juillet
+2009
 29 septembre 1938
 22 février
 1931
@@ -704,11 +703,10 @@ Entrée en vigueur
 1965
 26 mars
 1936
-8 février
-1978
 
+RO 1972 1682, 1978 1463, 1982 1941, 2004 4135, 2008 4055 et 2013 701.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 13
 
@@ -723,6 +721,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Kazakhstan
+Kenya
 Koweït
 Lettonie
 Liban
@@ -742,6 +742,11 @@ Norvège*
 Ouganda
 Pays-Bas
 Antilles néerlandaises
+Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines*
 Pologne
@@ -760,14 +765,9 @@ Saint-Marin
 Salomon, Iles
 Sénégal
 Serbie
-Singapour
-Slovaquie
-Slovénie
-Sri Lanka
-Suède
-Suisse
-Syrie
 
+22 décembre
+10 novembre
 9 décembre
 22 juillet
 6 octobre
@@ -787,36 +787,11 @@ Syrie
 15 avril
 30 avril
 22 mars
-11 mai
-5 mai
-15 juin
-18 septembre
-9 février
-7 mars
-28 juillet
-13 octobre
-13 octobre
-13 octobre
-13 octobre
-13 octobre
-13 octobre
-13 juillet
-18 octobre
-3 septembre
-25 août
-24 novembre
-12 février
-28 mai
-9 mai
-2 juin
-15 mars
-30 décembre
-14 août
+22 mars
+22 mars
 
-14
-
-Entrée en vigueur
-
+2010 A
+1977 A
 1968 A
 1939 A
 1966 A
@@ -836,32 +811,11 @@ Entrée en vigueur
 1965 A
 1932
 1954
-1970 A
-1971 A
-1934
-1930
-1996 S
-1939
-1959
-1960 A
-1960 A
-1960 A
-1960 A
-1960 A
-1960 A
-1931
-1967 A
-1981
-1965 A
-1930
-1979 S
-1993 S
-2006 S
-1967 A
-2001 A
-1948
-1964 S
+1954
+1954
 
+22 mars
+8 février
 9 mars
 20 octobre
 4 janvier
@@ -881,32 +835,11 @@ Entrée en vigueur
 14 juillet
 29 juillet
 20 juin
-9 août
-3 août
-13 septembre
-22 février
-1er janvier
-5 juin
-26 octobre
-11 janvier
-11 janvier
-11 janvier
-11 janvier
-11 janvier
-11 janvier
-11 octobre
-16 janvier
-7 juillet
-23 novembre
-22 février
-9 août
-1er janvier
-25 juin
-31 août
-13 juin
-1er avril
+20 juin
 20 juin
 
+2011
+1978
 1969
 1939
 1967
@@ -926,6 +859,74 @@ Entrée en vigueur
 1965
 1932
 1954
+1954
+1954
+
+22 mars
+22 mars
+11 mai
+5 mai
+15 juin
+18 septembre
+9 février
+7 mars
+28 juillet
+13 octobre
+13 octobre
+13 octobre
+13 octobre
+13 octobre
+13 octobre
+13 juillet
+18 octobre
+3 septembre
+25 août
+24 novembre
+
+1954
+1954
+1970 A
+1971 A
+1934
+1930
+1996 S
+1939
+1959
+1960 A
+1960 A
+1960 A
+1960 A
+1960 A
+1960 A
+1931
+1967 A
+1981
+1965 A
+1930
+
+20 juin
+20 juin
+9 août
+3 août
+13 septembre
+22 février
+1er janvier
+5 juin
+26 octobre
+11 janvier
+11 janvier
+11 janvier
+11 janvier
+11 janvier
+11 janvier
+11 octobre
+16 janvier
+7 juillet
+23 novembre
+22 février
+
+1954
+1954
 1970
 1971
 1934
@@ -944,13 +945,10 @@ Entrée en vigueur
 1978
 1965
 1931
-1965
-1993
-1991
-1967
-2001
-1949
-1959
+
+14
+
+Entrée en vigueur
 
 0.311.51
 
@@ -965,11 +963,31 @@ succession (S)
 
 Entrée en vigueur
 
+Singapour
+Slovaquie
+Slovénie
+Sri Lanka
+Suède
+Suisse
+Syrie
 Thaïlande
 Togo
 Turquie
 Zimbabwe
 
+12 février
+1979 S
+28 mai
+1993 S
+9 mai
+2006 S
+2 juin
+1967 A
+15 mars
+2001 A
+30 décembre 1948
+14 août
+1964 S
 6 juin
 1963 A
 3 octobre
@@ -978,6 +996,13 @@ Zimbabwe
 1937 A
 1er décembre 1998 S
 
+9 août
+1er janvier
+25 juin
+31 août
+13 juin
+1er avril
+20 juin
 4 septembre
 1er janvier
 21 avril
@@ -985,6 +1010,13 @@ Zimbabwe
 
 *
 
+1965
+1993
+1991
+1967
+2001
+1949
+1959
 1963
 1979
 1937
@@ -992,7 +1024,7 @@ Zimbabwe
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 
