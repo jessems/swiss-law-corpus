@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.110"
 title: "Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2012-06-06"
-source: "https://www.lexfind.ch/tolv/10435/de"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/10437/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2820"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
 
 Ausführungsbestimmungen zum Gesetz über die
 Geschäftsordnung des Grossen Rates (AB)
-Vom 29. Juni 2006 (Stand 6. Juni 2012)
+Vom 29. Juni 2006 (Stand 1. Februar 2013)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf § 86 des Gesetzes über die Geschäftsordnung des Grossen Rates (GO) vom 29. Juni 2006 1), nach Einsichtnahme in den Bericht der Spezialkommission für die Umsetzung der neuen Verfassung
 Nr. 06.5165.02, vom 23. Mai 2006,
@@ -85,9 +85,7 @@ Die Namen der Abwesenden werden im Protokoll vermerkt.
 
 Einladung
 
-Als Einladung zur Sitzung versendet die Präsidentin oder der Präsident eine gedruckte Mitteilung und publiziert sie im Kantonsblatt. Sie
-ist zusammen mit der vorgeschlagenen Tagesordnung und dem Geschäftsverzeichnis spätestens sechs Tage vor der Sitzung bei der Post
-zum Versand aufzugeben.
+Die Einladung zur Sitzung ist spätestens sechs Tage vorher zusammen mit der vorgeschlagenen Tagesordnung und dem Geschäftsverzeichnis den Mitgliedern des Grossen Rates zuzustellen und der Öffentlichkeit zugänglich zu machen. 3)
 2
 Der Grosse Rat legt den Gegenstand und den Ablauf einer Sondersitzung gemäss § 97 Abs. 3 lit. b der Kantonsverfassung in einer ordentlichen Sitzung fest.
 1
@@ -103,8 +101,8 @@ b)
 die beim Parlamentsdienst zur späteren Traktandierung liegenden Geschäfte;
 c)
 die bei Kommissionen liegenden Geschäfte;
-d)
-Motionen, Anzüge, Planungsanzüge, Budgetpostulate, Vorgezogene Budgetpostulate und Schriftliche Anfragen im Wortlaut;
+d) 4) Motionen, Anzüge, Planungsanzüge, Budgetpostulate, Vorgezogene Budgetpostulate, Anträge auf Einreichung von
+Standesinitiativen und Schriftliche Anfragen im Wortlaut;
 e)
 Interpellationen, die vor der Drucklegung eingegangen sind,
 im Wortlaut.
@@ -129,28 +127,34 @@ die zur Abstimmung kommenden Anträge;
 d)
 sämtliche Beschlüsse; für umfangreiche Beschlüsse kann auf
 die Publikation im Kantonsblatt verwiesen werden;
-e) 3) die vollständigen Ergebnisse der durchgeführten Abstimmungen;
-f) 4) bei der Feststellung der Beschlussfähigkeit gemäss § 23 Abs. 2
-GO die Namen der anwesenden Ratsmitglieder;
+e) 5) die vollständigen Ergebnisse der durchgeführten Abstimmungen;
 1
 
+§ 5 Abs. 2 in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 6. 6. 2012;
+Geschäftsnr. 11.5254).
+§ 6 Abs. 1 in der Fassung des GRB vom 17. 10. 2012 (wirksam seit 1. 2. 2013;
+Geschäftsnr. Nr. 12.5238).
+4)
+§ 7 lit. d in der Fassung des GRB vom 17. 10. 2012 (wirksam seit 1. 2. 2013;
+Geschäftsnr. 12.5238).
+5)
+§ 8 Abs. 3 lit. e in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 6. 6.
+2012; Geschäftsnr. 11.5254).
 2)
 
 3)
 
 2
 
-§ 5 Abs. 2 in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 6. 6. 2012;
-Geschäftsnr. 11.5254).
-§ 8 Abs. 3 lit. e in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 6. 6.
-2012; Geschäftsnr. 11.5254).
-
 Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
 
 152.110
 
-g)
+f) 6)
 
+bei der Feststellung der Beschlussfähigkeit gemäss § 23 Abs.
+2 GO die Namen der anwesenden Ratsmitglieder;
+g)
 die zu Protokoll gegebenen Erklärungen der Mitglieder des
 Regierungsrates.
 4
@@ -161,12 +165,9 @@ Aufzeichnung der Ratsverhandlung und Votenprotokoll
 
 Die Verhandlungen werden aufgezeichnet. Der Beginn der Behandlung eines Gegenstandes ist im Beschlussprotokoll zu vermerken.
 2
-Die Tonaufzeichnungen der Ratsverhandlungen werden dem Staatsarchiv zur Aufbewahrung zuhanden der Öffentlichkeit überlassen. 5)
+Die Tonaufzeichnungen der Ratsverhandlungen werden dem Staatsarchiv zur Aufbewahrung zuhanden der Öffentlichkeit überlassen. 7)
 3
-Über Gesetzesberatungen sind aufgrund der Aufzeichnung Wortprotokolle zu erstellen. Das Ratsbüro oder der Grosse Rat können
-für weitere Beratungsgegenstände eine Wortprotokollierung oder
-eine substanzielle Protokollierung beschliessen. Das Ratsbüro erlässt
-Richtlinien über deren Form und Inhalt.
+Über die Verhandlungen wird ein Wortprotokoll erstellt. 8)
 1
 
 § 10.
@@ -176,7 +177,7 @@ Verhandlungssprache
 
 Die Verhandlungssprache ist Deutsch.
 
-§ 11. 6)
+§ 11. 9)
 
 Entschädigungen
 
@@ -217,26 +218,31 @@ Die genannten Ansätze sind die netto ausbezahlten Beträge.
 2012; Geschäftsnr. 11.5254).
 § 9 Abs. 2 in der Fassung des GRB vom 13. 10. 2010 (wirksam seit 17. 10.
 2010; Geschäftsnr. 10.5231).
-6)
+8)
+§ 9 Abs. 3 in der Fassung des GRB vom 17. 10. 2012 (wirsksam seit 1. 2.
+2013; Geschäftsnr. 12.5238).
+9)
 § 11 in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 1. 2. 2012;
 Bericht des Ratsbüros Nr. 11.5284.01).
-4)
+6)
 
-5)
+7)
 
 3
 
 152.110
-§ 12.
+§ 12. 10)
 
 Grosser Rat / Ombudsman
 
 Besondere Entschädigungen
 
-Für aufwändige Zusatz- und Untersuchungsaufträge kann das Ratsbüro einem Mitglied des Grossen Rates auf sein Gesuch hin eine einmalige Entschädigung ausrichten.
+Für aufwändige Zusatz- und Untersuchungsaufträge kann das Ratsbüro einem Mitglied des Grossen Rates auf sein Gesuch hin oder auf
+Antrag eines Kommissionspräsidiums eine einmalige Entschädigung
+ausrichten.
 1
 
-§ 13. 7)
+§ 13. 11)
 
 Verlust des Sitzungsgeldes
 
@@ -246,7 +252,7 @@ Sitzungsbeginn nicht anwesend waren.
 Er entfällt auch für Mitglieder, die bei der Feststellung der Be schlussfähigkeit gemäss § 23 Abs. 2 GO nicht anwesend sind.
 1
 
-§ 14. 8)
+§ 14. 12)
 1
 
 Fraktionsentschädigungen
@@ -288,16 +294,17 @@ Ordnung im Ratssaal
 Zur Aufrechterhaltung der Ordnung im Ratssaal und auf der Tribüne verfügt das Präsidium über die erforderlichen Polizeikräfte.
 1
 
-7)
-
-8)
-
-4
-
+§ 12 in der Fassung des GRB vom 17. 10. 2012 (wirksam seit 1. 2. 2013; Geschäftsnr. 12.5238).
 § 13 samt Titel in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 6. 6.
 2012; Geschäftsnr. 11.5254).
+12)
 § 14 in der Fassung des GRB vom 5. 12. 2007 (wirksam seit 1. 2. 2009;
 Bericht des Ratsbüros Nr. 07.5236.01).
+10)
+
+11)
+
+4
 
 Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
 
@@ -333,12 +340,10 @@ Räumen des Rathauses in einem Reglement.
 II. Behandlung der Geschäfte
 § 20.
 
-Versand der Geschäftsunterlagen
+Zugang zu den Geschäftsunterlagen 13)
 
-Motionen, Anzüge, Planungsanzüge, Budgetpostulate, Vorgezogene
-Budgetpostulate, Initiativbegehren, Ratschläge, Schreiben, Berichte
-und Anträge des Regierungsrates und der Kommissionen mit Ausnahme derjenigen der Begnadigungskommission müssen mindestens
-drei Wochen vor ihrer Behandlung an die Mitglieder des Grossen Rates versandt werden.
+Alle Geschäftsunterlagen, mit Ausnahme derjenigen zu den Begnadigungen und den Interpellationen, sind mindestens drei Wochen vor
+ihrer Behandlung den Mitgliedern des Grossen Rates zuzustellen. 14)
 2
 In dringenden Fällen kann der Grosse Rat mit einer Mehrheit von
 zwei Dritteln der Stimmen auch dann die Behandlung eines Geschäftes beschliessen, wenn diese Frist nicht eingehalten ist.
@@ -362,6 +367,15 @@ Die Referierenden sind befugt, Personen aus der Verwaltung und
 Sachverständige zur Auskunftserteilung beizuziehen.
 1
 
+13)
+
+14)
+
+§ 20 Titel in der Fassung des GRB vom 17. 10. 2012 (wirksam seit 1. 2. 2013;
+Geschäftsnr. 12.5238).
+§ 20 Abs. 1 in der Fassung des GRB vom 17. 10. 2012 (wirksam seit 1. 2.
+2013; Geschäftsnr. 12.5238).
+
 5
 
 152.110
@@ -382,7 +396,7 @@ seiner Beschlussfassung nach derjenigen des Landrates eine Differenz
 geschaffen hat.
 1
 
-§ 22a. 9)
+§ 22a. 15)
 
 Verfahren zur Zweiten Lesung
 
@@ -421,7 +435,7 @@ Begründung ebenfalls auf drei Minuten beschränkt. Eine weitere Debatte ist aus
 abzustimmen.
 1
 
-9)
+15)
 
 6
 
@@ -450,10 +464,11 @@ auf zehn Minuten, für alle übrigen Votierenden auf fünf Minuten be schränkt.
 Regierungsrates und der Kommissionen.
 2
 Die Redezeit für die Begründung von Interpellationen und für die
-Befriedigterklärungen der Interpellantinnen und Interpellanten, sowie für alle Voten im Zusammenhang mit der Überweisung von Motionen, Anzügen, Planungsanzügen, Budgetpostulaten und Vorgezogenen Budgetpostulaten ist auf fünf Minuten beschränkt. 10)
+Befriedigterklärungen der Interpellantinnen und Interpellanten, sowie für alle Voten im Zusammenhang mit der Überweisung von Motionen, Anzügen, Planungsanzügen, Budgetpostulaten, Vorgezogenen
+Budgetpostulaten und Anträgen auf Einreichung von Standesinitiativen ist auf fünf Minuten beschränkt. 16)
 3
 Die Redezeit für die Beantwortung von Interpellationen durch ein
-Mitglied des Regierungsrates ist auf zehn Minuten beschränkt. 11)
+Mitglied des Regierungsrates ist auf zehn Minuten beschränkt. 17)
 1
 
 § 27.
@@ -485,19 +500,17 @@ eine Begründung sind nicht zulässig.
 Die Zwischenfrage darf erst gestellt werden, wenn die Rednerin
 oder der Redner diese auf eine entsprechende Frage der Präsidentin
 oder des Präsidenten zulässt. Nicht zulässig sind Zwischenfragen bei
-der Beantwortung von Interpellationen. 12)
+der Beantwortung von Interpellationen. 18)
 1
 
-§ 26 Abs. 2 in der Fassung des GRB vom 12. 11. 2008 (wirksam seit 1. 2.
-2009; Bericht des Ratsbüros Nr. 08.5265.01).
+16)
+
+17)
+
+§ 26 Abs. 2 in der Fassung des GRB vom 17. 10. 2012 (wirksam seit 1. 2.
+2013; Geschäftsnr. 12.5238).
 § 26 Abs. 3 beigefügt durch GRB vom 12. 11. 2008 (wirksam seit 1. 2. 2009;
 Bericht des Ratsbüros Nr. 08.5265.01).
-12)
-§ 29 Abs. 2 geändert durch GRB vom 12. 11. 2008 (wirksam seit 1. 2. 2009;
-Bericht des Ratsbüros Nr. 08.5265.01).
-10)
-
-11)
 
 7
 
@@ -508,17 +521,17 @@ Grosser Rat / Ombudsman
 Die Rednerin oder der Redner beantwortet die Zwischenfrage sofort und knapp.
 3
 
-§ 30. 13)
+§ 30. 19)
 
 Stimmabgabe
 
 Die Stimmabgabe erfolgt in der Regel mit der Abstimmungsanlage.
 Liegt zu einem Gegenstand nur ein einziger Antrag vor, so stellt das
-Präsidium dessen stillschweigende Annahme fest. Bei Schlussabstimmungen über Vorlagen sowie bei Abstimmungen über Begnadigungen und über Bürgeraufnahmen ist immer abzustimmen.
+Präsidium dessen stillschweigende Annahme fest. Bei Schlussabstimmungen über Vorlagen sowie bei Abstimmungen über Begnadigungen ist keine stillschweigende Annahme möglich. 20)
 1
 2
 
-§ 30a. 14)
+§ 30a. 21)
 
 Ausnahmen von der elektronischen Stimmabgabe
 
@@ -548,7 +561,25 @@ Bei Wahlen bezeichnet die Präsidentin oder der Präsident das Wahlbüro aus der
 Das Wahlergebnis wird vom Wahlbüro ermittelt und vom Ratspräsidium dem Rat mitgeteilt.
 1
 
+§ 29 Abs. 2 geändert durch GRB vom 12. 11. 2008 (wirksam seit 1. 2. 2009;
+Bericht des Ratsbüros Nr. 08.5265.01).
+§ 30 in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 6. 6. 2012; Geschäftsnr. 11.5254).
+20)
+§ 30 Abs. 2 in der Fassung des GRB vom 17. 10. 2012 (wirksam seit 1. 2.
+2013; Geschäftsnr. 12.5238).
+21)
+§ 30a eingefügt durch GRB vom 7. 12. 2011 (wirksam seit 6. 6. 2012; Geschäftsnr. 11.5254).
+18)
+
+19)
+
+8
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+
 § 32.
+
+152.110
 
 Überprüfung der Wahlzettel
 
@@ -557,20 +588,7 @@ ausgeteilten und der wieder eingegangenen Wahlzettel festzustellen.
 Übersteigt die Zahl der eingegangenen Wahlzettel die Zahl der ausgeteilten, so ist der Wahlgang ungültig, und somit zu wiederholen.
 1
 
-13)
-
-14)
-
-8
-
-§ 30 in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 6. 6. 2012; Geschäftsnr. 11.5254).
-§ 30a eingefügt durch GRB vom 7. 12. 2011 (wirksam seit 6. 6. 2012; Geschäftsnr. 11.5254).
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-
 § 33.
-
-152.110
 
 Einsprachen
 
@@ -617,10 +635,6 @@ anderen Mitunterzeichnenden aufgenommen werden. Eine Motion
 einer Kommission kann von der Motionärin oder vom Motionär nur
 gemäss deren Beschluss zurückgezogen werden und gilt dann als definitiv zurückgezogen und kann von keinem einzelnen Ratsmitglied
 mehr aufgenommen werden.
-3
-Der Rat entscheidet, ob die Motion sofort abgelehnt oder dem Regierungsrat zur Stellungnahme innert drei Monaten unterbreitet wird.
-Eine Diskussion findet nur statt, wenn ein Antrag auf sofortige Ablehnung vorliegt. Die Motionärin oder der Motionär hat nach einer
-Diskussion das Schlusswort.
 1
 
 9
@@ -629,8 +643,12 @@ Diskussion das Schlusswort.
 
 Grosser Rat / Ombudsman
 
-Der Grosse Rat entscheidet anhand der Stellungnahme des Regierungsrates, ob die Motion ganz, teilweise oder nicht überwiesen werden soll. Der Grosse Rat kann die Motion auch als Anzug überweisen.
+Der Rat entscheidet, ob die Motion sofort abgelehnt oder dem Regierungsrat zur Stellungnahme innert drei Monaten unterbreitet wird.
+Eine Diskussion findet nur statt, wenn ein Antrag auf sofortige Ablehnung vorliegt. Die Motionärin oder der Motionär hat nach einer
+Diskussion das Schlusswort.
 4
+Der Grosse Rat entscheidet anhand der Stellungnahme des Regierungsrates, ob die Motion ganz, teilweise oder nicht überwiesen werden soll. Der Grosse Rat kann die Motion auch als Anzug überweisen.
+3
 
 § 37.
 
@@ -671,8 +689,6 @@ Interpellation
 
 Eine Interpellation ist spätestens am Montag 12.00 Uhr vor der ers ten Grossratssitzung eines Monats beim Parlamentsdienst schriftlich
 und unterzeichnet einzureichen.
-2
-Interpellationen werden auf den Nachmittag des ersten Sitzungstages traktandiert.
 1
 
 10
@@ -681,12 +697,14 @@ Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
 
 152.110
 
+Interpellationen werden auf den Nachmittag des ersten Sitzungstages traktandiert.
+3
 Nach der Beantwortung der Interpellation erklärt das interpellierende Mitglied des Grossen Rates, ob es von der Antwort befriedigt ist.
 Das mit der Beantwortung beauftragte Mitglied des Regierungsrats
 hat danach das Recht auf eine kurze Erklärung. Der Rat kann Diskussion beschliessen.
 4
 Das Mitglied des Regierungsrates, dessen Aufgabenbereich die Interpellation betrifft, ist gehalten, bei der Stellungnahme zur Interpellationsbeantwortung anwesend zu sein.
-3
+2
 
 § 40.
 
@@ -727,18 +745,14 @@ als Antrag zur Tagesordnung zu behandeln.
 Beschliesst der Grosse Rat, auf den Antrag einzutreten, so entscheidet er, an welche Stelle die Resolution auf die Tagesordnung zu setzen ist.
 1
 
-§ 42a. 15)
+§ 42a. 22)
 
 Parlamentarische Erklärung
 
 Anträge für eine Parlamentarische Erklärung sind schriftlich und unterzeichnet vor der Sitzung einzureichen.
-2
-Die Grundsatzdebatte über die Parlamentarische Erklärung findet
-im Rahmen der Eintretensdebatte des Geschäftes statt, auf welches
-sich die Parlamentarische Erklärung bezieht.
 1
 
-15)
+22)
 
 § 42a eingefügt durch GRB vom 12. 11. 2008 (wirksam seit 1. 2. 2009;
 Bericht des Ratsbüros Nr. 08.5265.01).
@@ -749,10 +763,14 @@ Bericht des Ratsbüros Nr. 08.5265.01).
 
 Grosser Rat / Ombudsman
 
+Die Grundsatzdebatte über die Parlamentarische Erklärung findet
+im Rahmen der Eintretensdebatte des Geschäftes statt, auf welches
+sich die Parlamentarische Erklärung bezieht.
+3
 Nach der Schlussabstimmung bzw. dem Nichteintretens- oder Rückweisungsbeschluss des Geschäftes bereinigt der Grosse Rat die Parlamentarische Erklärung und beschliesst mit einfachem Mehr, ob er sie
 in der bereinigten Fassung dem Regierungsrat überweisen will. Nach
 dem Überweisungsbeschluss ist die Parlamentarische Erklärung erledigt.
-3
+2
 
 IV. Kommissionen
 § 43.
@@ -776,12 +794,54 @@ die Wirtschafts- und Abgabekommission;
 g)
 die Regiokommission.
 
+§ 43a. 23)
+
+Globalverteilung der Sitze
+
+Für jede Fraktion wird der Gesamtanspruch der Sitze in den Kommissionen nach dem Bruchzahlverfahren berechnet.
+2
+Anschliessend wird für jede Fraktion der Sitzanspruch in den einzelnen Kommissionen nach dem Bruchzahlverfahren berechnet. Die
+Ganzzahl dieses Ergebnisses entspricht der Anzahl der Basissitze der
+einzelnen Fraktionen in jeder Kommission.
+3
+Die Differenz zwischen der Summe der Basissitze und dem Gesamtanspruch entspricht der Anzahl Zusatzsitze.
+4
+Verfahren der Verteilung der Zusatzsitze:
+a)
+In jeder Kommission darf maximal ein Zusatzsitz pro Fraktion beansprucht werden.
+b)
+Haben mehrere Fraktionen aufgrund des gleichen Quotienten den gleichen Anspruch auf den nächsten Zusatzsitz, entscheidet das Los.
+c)
+Die Zusatzsitze der Fraktionen ohne Basissitze und mit Basissitzen werden getrennt verteilt.
+d)
+Die Fraktionen ohne Basissitze belegen ihre Zusatzsitze im
+Turnus der Reihenfolge des Rests des Bruchzahlverfahrens
+bei der Berechnung des Anspruches pro Kommission.
+e)
+Die Fraktionen mit Basissitzen belegen anschliessend ihre
+Zusatzsitze anhand einer Liste, die gemäss lit. d erstellt wurde. Diese Liste wird in umgekehrter Reihenfolge abgearbeitet.
+1
+
+23)
+
+§ 43a eingefügt durch GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013; Geschäftsnr. 11.5104).
+
+12
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+
+152.110
+
+Bei Unklarheiten können die verbleibenden Sitze in Absprache zwischen den beteiligten Fraktionen verteilt werden. Ansonsten entscheidet der Grosse Rat mit zwei Dritteln der Stimmen auf Antrag des
+Ratsbüros.
+5
+
 § 44.
 
 Einberufung
 
 Die Kommissionen werden durch ihre Präsidien unter Angabe der
-Traktanden eingeladen. Ein Viertel der Kommissionsmitglieder, mindestens drei, können die Einberufung einer Sitzung verlangen.
+Traktanden eingeladen. Mindestens ein Viertel der Kommissionsmitglieder kann die Einberufung einer Sitzung verlangen. 24)
 2
 Die Kommissionen können zur Vorbereitung einzelner Fragen Subkommissionen bilden.
 1
@@ -809,13 +869,7 @@ oder der Referent des Regierungsrates anzuhören.
 Die Kommissionen sind berechtigt, vom Regierungsrat oder von einzelnen seiner Mitglieder sowie, unter Anzeige an das zuständige Mitglied des Regierungsrates, von Amtsstellen und Verwaltungsabteilungen nähere Aufschlüsse und Ergänzungen zu den Akten zu verlangen.
 1
 
-12
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-
-152.110
-
-§ 46a. 16)
+§ 46a. 25)
 Die Kommissionen verfügen zur Erfüllung ihres Auftrages über eigene Mittel.
 2
 Die Höhe der Kommissionsmittel wird durch das Ratsbüro festgelegt.
@@ -831,20 +885,36 @@ Das Nähere regelt das Ratsbüro in einem Reglement.
 Zuziehung Aussenstehender
 
 Die Kommissionen haben die Wünsche und Anregungen der Mitglieder des Grossen Rates entgegenzunehmen.
-2
+1
+
+24)
+
+25)
+
+§ 44 Abs. 1 in der Fassung des GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013;
+Geschäftsnr. 11.5104).
+§ 46a eingefügt durch GRB vom 12. 11. 2008 (wirksam seit 1. 2. 2009;
+Bericht des Ratsbüros Nr. 08.5265.01).
+
+13
+
+152.110
+
+Grosser Rat / Ombudsman
+
 Die Kommissionen können unter Anzeige an die zuständigen Mitglieder des Regierungsrates Gutachten von Sachverständigen einholen und innerhalb oder ausserhalb der Verwaltung stehende Personen
 zur Auskunftserteilung zu ihren Beratungen zuziehen. Sie können
 auch die Öffentlichkeit zur Einreichung von Vorschlägen einladen, jedoch keine Wettbewerbe und Ausschreibungen veranstalten.
 3
 Aufträge an Aussenstehende können entschädigt werden, ebenso
 Aufträge an Kommissionsmitglieder, sofern damit ausserordentlicher
-Arbeitsaufwand verbunden ist. 17)
+Arbeitsaufwand verbunden ist. 26)
 4
 Der Regierungsrat hat auf Begehren und im Einvernehmen mit den
 Kommissionspräsidien Verwaltungspersonal zur Mitarbeit in Kommissionen zur Verfügung zu stellen.
-1
+2
 
-§ 48. 18)
+§ 48. 27)
 
 Studienreisen
 
@@ -864,28 +934,10 @@ Den Mitgliedern des Regierungsrates und der Vertretung der Verwaltung sind die P
 2
 Zugezogenen Sachverständigen ausserhalb der Verwaltung ist auf
 Wunsch das Protokoll zuzustellen, soweit es sich auf Kommissionsberatungen bezieht, an denen sie teilgenommen haben.
-1
-
-§ 46a eingefügt durch GRB vom 12. 11. 2008 (wirksam seit 1. 2. 2009;
-Bericht des Ratsbüros Nr. 08.5265.01).
-§ 47 Abs. 3 geändert durch GRB vom 12. 11. 2008 (wirksam seit 1. 2. 2009;
-Bericht des Ratsbüros Nr. 08.5265.01).
-18)
-§ 48 aufgehoben durch GRB vom 12. 11. 2008 (wirksam seit 1. 2. 2009;
-Bericht des Ratsbüros Nr. 08.5265.01).
-16)
-
-17)
-
-13
-
-152.110
-
-Grosser Rat / Ombudsman
-
+3
 Dritte, die von der Kommission angehört worden sind, erhalten auf
 ihren Wunsch das Protokoll ihrer Äusserungen im Auszug.
-3
+1
 
 § 51.
 
@@ -902,9 +954,25 @@ Zwischenberichte
 Die Präsidien der Spezialkommissionen haben für die letzte Sitzung
 eines Amtsjahres einen schriftlichen Kurzbericht über den Stand der
 bei ihnen liegenden unerledigten Geschäfte vorzulegen.
-2
-Auf Ende einer Amtsperiode haben diese Kommissionen ausführliche Rechenschaftsberichte über ihre Tätigkeit und die bereits gefassten Beschlüsse abzuliefern. Über weitere Zwischenberichte entscheiden die Kommissionen selbst.
 1
+
+26)
+
+27)
+
+§ 47 Abs. 3 geändert durch GRB vom 12. 11. 2008 (wirksam seit 1. 2. 2009;
+Bericht des Ratsbüros Nr. 08.5265.01).
+§ 48 aufgehoben durch GRB vom 12. 11. 2008 (wirksam seit 1. 2. 2009;
+Bericht des Ratsbüros Nr. 08.5265.01).
+
+14
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+
+152.110
+
+Auf Ende einer Amtsperiode haben diese Kommissionen ausführliche Rechenschaftsberichte über ihre Tätigkeit und die bereits gefassten Beschlüsse abzuliefern. Über weitere Zwischenberichte entscheiden die Kommissionen selbst.
+2
 
 § 53.
 
@@ -923,9 +991,9 @@ Rat den Kommissionsbericht.
 
 Minderheitsbericht
 
-Eine Minderheit von mindestens einem Viertel der Kommission,
-mindestens jedoch drei Mitgliedern, kann einen eigenen Bericht vorlegen und durch ein von ihnen bestimmtes Mitglied der Kommission
-als Referentin oder Referenten vertreten lassen.
+Eine Minderheit von mindestens einem Viertel der Kommissionsmitglieder kann einen eigenen Bericht vorlegen und durch ein von ihr
+bestimmtes Mitglied der Kommission als Referentin oder Referent
+vertreten lassen. 28)
 2
 Sofern aus einer Kommission ein Mehrheits- und ein Minderheitsbericht vorgelegt werden sollen, sind die Entwürfe beider Berichte
 gleichzeitig der Kommission vorzulegen.
@@ -934,13 +1002,7 @@ Wer der Mehrheit angehört, beteiligt sich nicht an der Redaktion
 des Minderheitsberichtes, wer der Minderheit angehört, nicht an derjenigen des Mehrheitsberichtes.
 1
 
-14
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-
 § 55.
-
-152.110
 
 Orientierung der Öffentlichkeit
 
@@ -954,6 +1016,17 @@ Kommissionsakten
 Nach Erledigung eines Geschäftes oder nach Auflösung einer Spezialkommission sind die Kommissionsakten dem Parlamentsdienst zur
 Archivierung abzuliefern.
 1
+
+28)
+
+§ 54 Abs. 1 in der Fassung des GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013;
+Geschäftsnr. 11.5104).
+
+15
+
+152.110
+
+Grosser Rat / Ombudsman
 
 V. Schlussbestimmungen
 § 57.
@@ -979,4 +1052,4 @@ Zeitpunkt werden die Ausführungsbestimmungen zum Gesetz über
 die Geschäftsordnung des Grossen Rates (AB) vom 24. März 1988
 aufgehoben.
 
-15
+16
