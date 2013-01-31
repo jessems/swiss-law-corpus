@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411.6"
 title: "Loi concernant le tarif des émoluments du registre foncier"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/57014/fr"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/57015/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10793"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ concernant le tarif des émoluments du registre foncier
 
 Etat au
 er
-1 janvier 2011
+1 février 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 954 du code civil suisse2);
@@ -138,28 +138,31 @@ pour la perception des lods n'est pas encore connue.
 Gage immobilier
 a) inscription
 
-Art. 10 Pour toute inscription et augmentation de gage immobilier
-(hypothèque, cédule hypothécaire, lettre de rente et hypothèque légale), il est
-dû un émolument calculé sur le montant de la somme garantie dont
-l'inscription est requise, soit:
+Art. 1010) Pour toute inscription et augmentation de gage immobilier
+(hypothèque, cédule hypothécaire, cédule hypothécaire de registre et
+hypothèque légale), il est dû un émolument calculé sur le montant de la
+somme garantie dont l'inscription est requise, soit:
 – 2‰ jusqu'à 2 millions de francs et
 – 1,5‰ sur l'excédent;
 5)
-6)
-7)
-8)
-9)
-
-2
 
 RLN VII 983; actuellement L du 10 novembre 1999 (RSN 913.1)
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 27
 er
 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+7)
 RSN 152.100
+8)
 RSN 152.130
+9)
 Teneur selon L du 3 décembre 2002 (FO 2002 N° 96) et L du 7 décembre 2004 (FO 2004
 N° 96)
+10)
+er
+Teneur selon L du 2 octobre 2012 (FO 2012 N° 48) avec effet au 1 février 2013
+6)
+
+2
 
 215.411.6
 – minimum 50 francs.
