@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.111"
 title: "Universitätsordnung der Universität Zürich"
 lang: "de"
-version: "2010-02-01"
-source: "https://zh.odat.ch/cc/415.111-068.html"
+version: "2013-02-01"
+source: "https://zh.odat.ch/cc/415.111-080.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21925"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -367,7 +367,7 @@ Die rechtliche Stellung der Studierenden richtet sich nach dem Reglement für di
 
 <sup>3</sup> Das Hauptstudium dient der fachspezifischen Bildung im Kontakt mit der Forschung sowie dem Erwerb professioneller Kompetenz.
 
-<sup>4</sup> Das Hauptstudium wird mit dem Lizentiat, dem Diplom, dem Staatsexamen oder einer gleichwertigen Prüfung abgeschlossen.
+<sup>4</sup> Das Hauptstudium wird mit dem Lizenziat, dem Diplom, dem Staatsexamen oder einer gleichwertigen Prüfung abgeschlossen.
 
 ###### § 37 Nachdiplomstudium
 
@@ -454,14 +454,13 @@ Der Universitätsrat erlässt ein Organisationsreglement[^10].
 
 ### B. Der Senat
 
-###### § 49 Zusammensetzung
+###### § 49[^11] Zusammensetzung
 
-<sup>1</sup> Der Senat setzt sich zusammen aus
+<sup>1</sup> Der Senat setzt sich zusammen aus den ordentlichen und ausserordentlichen Professorinnen und Professoren sowie den Assistenzprofessorinnen und -professoren.
 
-- 1. den ordentlichen und ausserordentlichen Professorinnen und Professoren sowie den Assistenzprofessorinnen und -professoren,
-- 2. pro Fakultät je zwei Delegierten der Studierenden und je einer oder einem Delegierten der anderen Stände.
+<sup>2</sup> Dazu kommt eine Anzahl von Delegierten jedes Standes, die 3% der Anzahl der Professorinnen und Professoren entspricht. Die Delegierten verteilen sich angemessen auf die Fakultäten.
 
-<sup>2</sup> Die emeritierten Professorinnen und Professoren sowie die Verwaltungsdirektorin oder der Verwaltungsdirektor und die Generalsekretärin oder der Generalsekretär nehmen mit beratender Stimme an den Sitzungen teil.
+<sup>3</sup> Die emeritierten Professorinnen und Professoren, die Verwaltungsdirektorin oder der Verwaltungsdirektor, die Generalsekretärin oder der Generalsekretär sowie eine Anzahl von Delegierten des administrativen und technischen Personals, die 3% der Anzahl der Professorinnen und Professoren entspricht, nehmen mit beratender Stimme an den Sitzungen teil.
 
 ###### § 50 Informationsrechte
 
@@ -497,7 +496,7 @@ Um zu Fragen von gesamtuniversitärer Bedeutung Stellung nehmen zu können, kann
 
 <sup>3</sup> Gewählte Nachfolgerinnen und Nachfolger von Mitgliedern der Universitätsleitung nehmen mit beratender Stimme an den Sitzungen teil.
 
-###### § 54[^11] Wahl der Rektorin oder des Rektors sowie der Prorektorinnen und Prorektoren
+###### § 54[^12] Wahl der Rektorin oder des Rektors sowie der Prorektorinnen und Prorektoren
 
 <sup>1</sup> Der Universitätsrat leitet das Wahlverfahren. Er setzt die Findungskommission ein.
 
@@ -603,7 +602,7 @@ Die Aufgaben des Universitätsanwalts richten sich nach der Disziplinarordnung.
 
 ###### § 63 Rekurskommission
 
-Zusammensetzung, Organisation und Aufgaben der Rekurskommission richten sich nach der Verordnung über Organisation und Verfahren der Rekurskommission der Universität Zürich[^12].
+Zusammensetzung, Organisation und Aufgaben der Rekurskommission richten sich nach der Verordnung über Organisation und Verfahren der Rekurskommission der Universität Zürich[^13].
 
 ###### § 64 Evaluationsstelle
 
@@ -733,7 +732,7 @@ Während ihrer Amtsdauer werden die Dekanin oder der Dekan und allenfalls weiter
 
 <sup>2</sup> Sie sind zuständig für die Lehrstuhlplanung, für die Berufungs- und Habilitationsverfahren sowie für die Nachwuchsförderung.
 
-<sup>3</sup> Sie verleihen den Doktortitel auf Grund einer Prüfung oder ehrenhalber sowie das Lizentiat oder Diplom. Sie können weitere Titel verleihen oder besondere Prüfungsausweise ausstellen, insbesondere für Nachdiplomstudien.
+<sup>3</sup> Sie verleihen den Doktortitel aufgrund einer Prüfung oder ehrenhalber sowie das Lizenziat oder Diplom. Sie können weitere Titel verleihen oder besondere Prüfungsausweise ausstellen, insbesondere für Nachdiplomstudien.
 
 <sup>4</sup> Den Fakultäten obliegt die Vorbereitung und Antragstellung zuhanden der Universitätsleitung insbesondere in folgenden Bereichen:
 
@@ -765,7 +764,7 @@ Während ihrer Amtsdauer werden die Dekanin oder der Dekan und allenfalls weiter
 - 3. die Vorbereitung des Vorlesungsverzeichnisses für ihren Bereich,
 - 4. die Information nach innen und aussen über die Arbeit und Entwicklung in der Fakultät.
 
-###### § 80a[^13] Berufungs- und Beförderungskommissionen
+###### § 80a[^14] Berufungs- und Beförderungskommissionen
 
 Die Berufungs- und Beförderungskommissionen der Fakultäten stellen zuhanden der Universitätsleitung Antrag auf Berufung und Beförderung von Professorinnen und Professoren.
 
@@ -819,6 +818,7 @@ Der Universitätsrat entscheidet auf Antrag der Fakultäten innerhalb von drei J
 [^8]: Eingefügt durch URB vom 17. September 2007 (OS 62, 541). In Kraft seit 1. Januar 2008.
 [^9]: LS 415.31; heute: Reglement über die Zulassung zum Studium an der Universität Zürich.
 [^10]: LS 415.111.1.
-[^11]: Fassung gemäss URB vom 14. Dezember 2009 (OS 65, 39). In Kraft seit 1. Februar 2010.
-[^12]: LS 415.111.7.
-[^13]: Eingefügt durch URB vom 27. Juni 2005 (OS 60, 448). In Kraft seit 1. Januar 2006.
+[^11]: Fassung gemäss URB vom 5. November 2012 (OS 68, 62; ABl 2012-11-23). In Kraft seit 1. Februar 2013.
+[^12]: Fassung gemäss URB vom 14. Dezember 2009 (OS 65, 39). In Kraft seit 1. Februar 2010.
+[^13]: LS 415.111.7.
+[^14]: Eingefügt durch URB vom 27. Juni 2005 (OS 60, 448). In Kraft seit 1. Januar 2006.
