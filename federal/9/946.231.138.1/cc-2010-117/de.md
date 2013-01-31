@@ -4,8 +4,8 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Verordnung vom 24. Februar 2010 über Massnahmen gegenüber Guinea"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20130101-de-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20130201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.138.1
 
-vom 24. Februar 2010 (Stand am 1. Januar 2013)
+vom 24. Februar 2010 (Stand am 1. Februar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -187,12 +187,18 @@ beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
 Aussenhandel
 
-3. Abschnitt: Schlussbestimmungen
+3. Abschnitt: Veröffentlichung und Inkrafttreten4
+Art. 7a5
+
+Veröffentlichung
+
+Der Inhalt von Anhang 2 wird in der Amtlichen Sammlung des Bundesrechts (AS)
+und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
 Art. 8
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 16. Dezember 20094 über Massnahmen gegenüber Guinea
+Die Verordnung vom 16. Dezember 20096 über Massnahmen gegenüber Guinea
 wird aufgehoben.
 Art. 9
 
@@ -201,9 +207,15 @@ Inkrafttreten
 Diese Verordnung tritt am 25. Februar 2010 in Kraft.
 
 4
+5
+6
 
 4
 
+Fassung gemäss Ziff. I 13 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
+der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+Eingefügt durch Ziff. I 13 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
+der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 [AS 2009 6863]
 
 Massnahmen gegenüber Guinea
@@ -215,8 +227,8 @@ Anhang 1
 Güter, die zur internen Repression verwendet werden können
 1
 
-Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 19985 (KMV) und nicht von Anhang 3 der
-Güterkontrollverordnung vom 25. Juni 19976 (GKV) erfasst werden.
+Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 19987 (KMV) und nicht von Anhang 3 der
+Güterkontrollverordnung vom 25. Juni 19978 (GKV) erfasst werden.
 
 2
 
@@ -255,8 +267,8 @@ Ausgenommen sind Geräte und Ausrüstung, die in industriellen
 Produkten zur Anwendung kommen, zum Beispiel Anzünder für
 Airbags.
 
-5
-6
+7
+8
 
 SR 514.511
 SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse des SECO:
@@ -389,91 +401,19 @@ in dieser Liste aufgeführten Güter.
 
 Aussenhandel
 
-Anhang 27
+Anhang9
 (Art. 2 und 4)
 
-Natürliche Personen, Unternehmen und
-Organisationen, gegen die sich die Massnahmen nach
-den Artikeln 2 und 4 richten
-Name
-(und ggf. Aliasname)
+Natürliche Personen, gegen die sich die Finanzsanktionen
+und das Ein- und Durchreiseverbot richten, sowie
+Unternehmen und Organisationen, gegen die sich die
+Finanzsanktionen richten
 
-Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
-
-Funktion bzw. Gründe
-
-1.
-
-Moussa Dadis
-CAMARA
-
-Geburtsdatum: 1.1.1964
-oder 29.12.1968
-Reisepass-Nr.: R0001318
-
-2.
-
-Moussa Tiégboro
-CAMARA
-
-Geburtsdatum: 1.1.1968
-Reisepass-Nr.: 7190
-
-3.
-
-Dr. Abdoulaye
-Chérif DIABY
-
-Geburtsdatum: 26.2.1957
-Reisepass-Nr.: 13683
-
-4.
-
-Aboubacar Chérif
-(alias Toumba)
-DIAKITÉ
-
-5.
-
-Jean-Claude PIVI
-(alias Coplan)
-
-Hauptmann
-Person, die laut der internationalen
-Untersuchungskommission die
-Verantwortung für die Ereignisse
-vom 28. September 2009 in Guinea
-trägt.
-Major
-Person, die laut der internationalen
-Untersuchungskommission die
-Verantwortung für die Ereignisse
-vom 28. September 2009 in Guinea
-trägt.
-Oberst
-Person, die laut der internationalen
-Untersuchungskommission die
-Verantwortung für die Ereignisse
-vom 28. September 2009 in Guinea
-trägt.
-Oberleutnant
-Person, die laut der internationalen
-Untersuchungskommission die
-Verantwortung für die Ereignisse
-vom 28. September 2009 in Guinea
-trägt.
-Oberleutnant
-Person, die laut der internationalen
-Untersuchungskommission die
-Verantwortung für die Ereignisse
-vom 28. September 2009 in Guinea
-trägt.
-
-7
+9
 
 8
 
-Geburtsdatum: 1.1.1960
-
-Fassung gemäss Ziff. I der V des WBF vom 11. Mai 2012, in Kraft seit 29. Mai 2012
-(AS 2012 2881).
+In der AS nicht veröffentlicht (siehe AS 2013 255). Der Inhalt des Anhangs kann
+beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
+www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
+werden.
