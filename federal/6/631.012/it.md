@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130101-it-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° gennaio 2013)
+del 4 aprile 2007 (Stato 1° febbraio 2013)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -748,8 +748,8 @@ dell’O del DFF del 27 apr. 2012 (RU 2012 2581), delle O della DGD dei 29 mag. 
 (RU 2012 3135), 26 giu. 2012 (RU 2012 3779), 27 lug. 2012 (RU 2012 4171), 27 ago.
 2012 (RU 2012 4581), dell’O del DFF del 21 set. 2012 (RU 2012 5273), delle O della
 DGD dei 26 set. 2012 (RU 2012 5419), 28 nov. 2012 (RU 2012 6799), dell’O del DFF
-del 9 nov. 2012 (RU 2012 6289) e dell’O della DGD del 19 nov. 2012, in vigore dal 1°
-gen. 2013 (RU 2013 25).
+del 9 nov. 2012 (RU 2012 6289), delle O della DGD dei 19 nov. 2012 (RU 2013 25) e
+25 gen. 2013, in vigore dal 1° feb. 2013 (RU 2013 393).
 RS 632.10 all.
 
 11
@@ -1632,7 +1632,7 @@ per il foraggiamento
 ––.20
 
 10.—
-6.––
+4.80
 
 10.—
 10.—
@@ -2922,15 +2922,16 @@ Zucchero cristallizzato, allo stato
 14 00
 99 99
 1701.
-Zuccheri greggi, allo stato solido,
-12 00 non lavorati, senza aggiunta di
-13 00 aromatizzanti o di coloranti
+Zuccheri greggi, allo stato solido, non
+12 00 lavorati, senza aggiunta di aromatizzanti
+13 00 o di coloranti
 14 00
 1702.
-Glucosio, allo stato solido, chimica30 29 mente puro o no
+Glucosio, allo stato solido,
+30 29 chimicamente puro o no
 30 38
-1702.
 Sciroppo di glucosio
+1702.
 30 48
 
 1904.
@@ -2990,11 +2991,11 @@ esente
 
 per la raffinazione
 
-esente
+2.60
 
 per usi tecnici
 
-2.—
+2.40
 
 utilizzato come sostanza nutritiva per i batteri
 nell’ambito della
