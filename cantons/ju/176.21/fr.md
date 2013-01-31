@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "176.21"
 title: "Décret fixant les émoluments de l’administration cantonale"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/46963/fr"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/46964/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8828"
 format: "pdf"
 ---
@@ -129,16 +129,28 @@ par
 176.21
 2.
 
+3.
+
+24)
+
 Décisions en matière d'adoption
 (une remise partielle ou totale peut être
 octroyée, sur requête, en cas d'adoption
 ayant caractère humanitaire)
+Révocation du statut "NEI" aux entreprises
+innovantes
 
 100
 
 à
 
 2 000
+
+200
+
+à
+
+1 500
 
 Art. 7 La Chancellerie d'Etat perçoit les émoluments suivants :
 1.
@@ -4510,6 +4522,9 @@ modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. VI de la loi du 23 mai 2012 portant modification des actes
 législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
 l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
+24)
+Introduit par l'article 7, alinéa 1, de la loi du 21 novembre 2012 concernant les nouvelles
+entreprises innovantes, en vigueur depuis le 1er février 2013 (RSJU 901.6)
 
 39
 
