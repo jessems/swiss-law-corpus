@@ -4,8 +4,8 @@ sr: "946.207"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/353"
 title: "Verordnung vom 23. Juni 1999 über Massnahmen gegenüber bestimmten Personen aus der ehemaligen Bundesrepublik Jugoslawien"
 lang: "de"
-version: "2006-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20060919/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20060919-de-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20130201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,15 +15,15 @@ aus der ehemaligen Bundesrepublik Jugoslawien1
 
 946.207
 
-vom 23. Juni 19992 (Stand am 19. September 2006)
+vom 23. Juni 19992 (Stand am 1. Februar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20023 über die Durchsetzung von internationalen Sanktionen (Embargogesetz),4
 verordnet:
 Art. 15
-Sperrung von Geldern und Zahlungsverkehr
-
 Art. 26
+
+Sperrung von Geldern und Zahlungsverkehr
 
 1 Gesperrt sind Gelder der in Anhang 2 erwähnten natürlichen Personen.
 2 Es ist verboten, Personen nach Absatz 1 Gelder zu überweisen oder direkt oder
@@ -38,7 +38,38 @@ Art. 4
 Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
-a.-b. ...8
+a.–b. …8
+
+AS 1999 224
+1
+Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 19. Sept. 2006
+(AS 2006 3727).
+2
+Inkraftsetzung durch Präsidialbeschluss vom 15. Juli 1999.
+3
+SR 946.231
+4
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3961).
+5
+Aufgehoben durch Ziff. I der V vom 19. Dez. 2001, mit Wirkung seit 20. Dez. 2001
+(AS 2002 238).
+6
+Fassung gemäss Ziff. I der V vom 27. Nov. 2000, in Kraft seit 28. Nov. 2000
+(AS 2001 110).
+7
+Fassung gemäss Ziff. I der V vom 10. Okt. 2000, in Kraft seit 11. Okt. 2000
+(AS 2000 2589).
+8
+Aufgehoben durch Ziff. I der V vom 27. Nov. 2000, mit Wirkung seit 28. Nov. 2000
+(AS 2001 110).
+
+1
+
+946.207
+
+Ein- und Ausfuhr
+
 c.
 
 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
@@ -48,40 +79,15 @@ Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder
 Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung,
 Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen;
 Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur
-
-AS 1999 224
-1
-Fassung gemäss Ziff. I der V vom 30. Aug. 2006 (AS 2006 3727).
-2
-Inkraftsetzung durch Präsidialbeschluss vom 15. Juli 1999.
-3
-SR 946.231
-4
-Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3961).
-5
-Aufgehoben durch Ziff. I der V vom 19. Dez. 2001 (AS 2002 238).
-6
-Fassung gemäss Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
-7
-Fassung gemäss Ziff. I der V vom 10. Okt. 2000 (AS 2000 2589).
-8
-Aufgehoben durch Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
-
-1
-
-946.207
-
-Ein- und Ausfuhr
-
 Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+
 d.
 
 Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht; ausgenommen sind normale Verwaltungshandlungen von Finanzinstituten;
 
 e.
 
-...9
+…9
 
 Art. 510
 Art. 611
@@ -110,13 +116,6 @@ Strafbestimmungen
 1 Wer gegen Artikel 2 dieser Verordnung verstösst, wird nach Artikel 9 des Embar-
 
 gogesetzes bestraft.
-2 Wer gegen Artikel 6 dieser Verordnung verstösst, wird nach Artikel 10 des Em-
-
-bargogesetzes bestraft.
-3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom SECO
-
-verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
-4 Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
 
 9
 10
@@ -126,9 +125,12 @@ verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen
 
 2
 
-Aufgehoben durch Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
-Aufgehoben durch Ziff. I der V vom 10. Okt. 2000 (AS 2000 2589).
-Fassung gemäss Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
+Aufgehoben durch Ziff. I der V vom 27. Nov. 2000, mit Wirkung seit 28. Nov. 2000
+(AS 2001 110).
+Aufgehoben durch Ziff. I der V vom 10. Okt. 2000, mit Wirkung seit 11. Okt. 2000
+(AS 2000 2589).
+Fassung gemäss Ziff. I der V vom 27. Nov. 2000, in Kraft seit 28. Nov. 2000
+(AS 2001 110).
 Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3961).
 Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
@@ -138,6 +140,14 @@ Massnahmen gegenüber der Bundesrepublik Jugoslawien
 
 946.207
 
+2 Wer gegen Artikel 6 dieser Verordnung verstösst, wird nach Artikel 10 des Em-
+
+bargogesetzes bestraft.
+3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom SECO
+
+verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
+4 Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
+
 Art. 8–1014
 Art. 11
 
@@ -145,27 +155,34 @@ Aufhebung bisherigen Rechts
 
 Die Verordnung vom 1. Juli 199815 über Massnahmen gegenüber der Bundesrepublik Jugoslawien wird aufgehoben.
 Art. 11a16
+
+Veröffentlichung
+
+Der Inhalt von Anhang 2 wird in der Amtlichen Sammlung des Bundesrechts (AS)
+und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
 Art. 12
 
 Inkrafttreten17
 
 1 Diese Verordnung tritt am 16. Juli 1999 um 12 Uhr in Kraft.
-2 ...18
+2 …18
 
 14
 15
 16
+
 17
 18
 
-Aufgehoben durch Ziff. I der V vom 30. Okt. 2002 (AS 2002 3961).
+Aufgehoben durch Ziff. I der V vom 30. Okt. 2002, mit Wirkung seit 1. Jan. 2003
+(AS 2002 3961).
 [AS 1998 1845 2696, 1999 1793]
-Eingefügt durch Z. I der V vom 10. Okt. 2000 (AS 2000 2589). Aufgehoben durch Ziff. I
-der V vom 30. Okt. 2002 (AS 2002 3961).
+Eingefügt durch Z. I der V vom 10. Okt. 2000 (AS 2000 2589). Fassung gemäss Ziff. I 3
+der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3961).
 Eingefügt durch Ziff. I der V vom 27. Nov. 2000 (AS 2001 110). Aufgehoben durch
-Ziff. I der V vom 30. Okt. 2002 (AS 2002 3961).
+Ziff. I der V vom 30. Okt. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3961).
 
 3
 
@@ -179,7 +196,8 @@ Anhang 119
 
 4
 
-Aufgehoben durch Ziff. II der V vom 19. Dez. 2001 (AS 2002 238).
+Aufgehoben durch Ziff. II der V vom 19. Dez. 2001, mit Wirkung seit 20. Dez. 2001
+(AS 2002 238).
 
 946.207
 
@@ -187,75 +205,16 @@ Massnahmen gegenüber der Bundesrepublik Jugoslawien
 
 Anhang 220
 (Art. 2 Abs. 1 und Art. 6)
-Milosevic, Slobodan
 
-Ehemaliger Präsident der Bundesrepublik Jugoslawien,
-geboren 20. August 1941 in Pozarevac,
-Republik Serbien
-
-Gajic-Milosevic, Milica
-
-Schwiegertochter, geboren 1970
-
-Markovic, Mirjana
-
-Ehefrau, geboren 10. Juli 1942
-
-Milosevic, Borislav
-
-Bruder, geboren 1936
-
-Milosevic, Marija
-
-Tochter, geboren 1965
-
-Milosevic, Marko
-
-Sohn, geboren 2. Juli 1974
-
-Milutinovic, Milan
-
-Präsident Serbiens, geboren 19. Dezember 1942
-in Belgrad, Republik Serbien
-
-Ojdanic, Dragoljub
-
-Ehemaliger Verteidigungsminister, geboren 1. Juni 1941
-in Ravni, Republik Serbien
-
-Sainovic, Nikola
-
-Ehemaliger Stellvertretender Ministerpräsident,
-geboren 7. Dezember 1948 in Bor, Republik Serbien
-
-Stojilkovic, Vlajko
-
-Ehemaliger Innenminister, geboren 1937 in Mala Krsna,
-Republik Serbien
-
-Mrksic, Mile
-
-Vom Internationalen Kriegsverbrechertribunal
-für das ehemalige Jugoslawien unter Anklage gestellt
-(IT-95-13a), geboren 20. Juli 1947 in der Nähe
-von Vriginmost, Kroatien
-
-Radic, Miroslav
-
-Vom Internationalen Kriegsverbrechertribunal
-für das ehemalige Jugoslawien unter Anklage gestellt
-(IT-95-13a), geboren 1. Januar 1961
-
-Sljivancanin, Veselin
-
-Vom Internationalen Kriegsverbrechertribunal
-für das ehemalige Jugoslawien unter Anklage gestellt
-(IT-95-13a), geboren 13. Juni 1953 in der Nähe
-von Zabljak, Republik Montenegro
+Natürliche Personen, gegen die sich die Finanzsanktionen
+richten
 
 20
 
-Fassung gemäss Ziff. II der V vom 19. Dez. 2001 (AS 2002 238).
+In der AS nicht veröffentlicht (siehe AS 2013 255). Der Inhalt des Anhangs kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
+www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
+werden.
 
 5
 
@@ -269,4 +228,5 @@ Anhang 321
 
 6
 
-Aufgehoben durch Ziff. I der V vom 10. Okt. 2000 (AS 2000 2589).
+Aufgehoben durch Ziff. I der V vom 10. Okt. 2000, mit Wirkung seit 11. Okt. 2000
+(AS 2000 2589).
