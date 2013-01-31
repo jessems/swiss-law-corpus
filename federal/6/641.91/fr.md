@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/443"
 title: "Loi fédérale du 17 décembre 2004 concernant l'accord avec la Communauté européenne relatif à la fiscalité de l'épargne (Loi sur la fiscalité de l'épargne, LFisE)"
 short: "LFisE"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/443/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-443-20070101-fr-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/443/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-443-20130201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale
 concernant l’accord avec la Communauté européenne
 relatif à la fiscalité de l’épargne
 (Loi sur la fiscalité de l’épargne, LFisE)
-du 17 décembre 2004 (Etat le 13 juin 2006)
+du 17 décembre 2004 (Etat le 1er février 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 173, al. 2, de la Constitution1,
@@ -100,10 +100,9 @@ rale des contributions.
 a.
 
 son nom (sa raison sociale) et son siège ou son domicile; s’il s’agit d’une
-personne morale ou d’une société sans personnalité juridique qui ont un
-siège statutaire à l’étranger ou d’une raison individuelle domiciliée à
-l’étranger: le nom (la raison sociale), le siège de l’établissement principal et
-l’adresse de la direction en Suisse;
+personne morale ou d’une société sans personnalité juridique qui ont un siège statutaire à l’étranger ou d’une raison individuelle domiciliée à l’étranger:
+le nom (la raison sociale), le siège de l’établissement principal et l’adresse
+de la direction en Suisse;
 
 b.
 
@@ -264,7 +263,7 @@ butions revoit sa décision sans être liée par les conclusions présentées.
 5 Le recours contre les décisions sur réclamation de l’Administration fédérale des
 
 contributions est régi par les dispositions générales de la procédure fédérale.7
-6 et 7 ...8
+6 et 7 …8
 
 Art. 10
 
@@ -288,10 +287,10 @@ a.
 pour l’Administration fédérale des contributions en ce qui concerne les communications aux Etats membres de l’Union européenne sur les paiements
 d’intérêts conformément à l’art. 2 de l’accord;
 
-Nouvelle teneur selon le ch. 61 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Abrogés par le ch. 61 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 61 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Abrogés par le ch. 61 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 Fiscalité de l’épargne
 
@@ -438,8 +437,8 @@ place l’agent payeur au paiement de l’amende.
 6
 
 RS 311.0
-Nouvelle teneur selon le ch. 61 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 61 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 Fiscalité de l’épargne
 
@@ -449,226 +448,9 @@ Chapitre 3
 Assistance administrative en cas de fraude fiscale au sens de l’art. 10
 de l’accord
 Art. 16
-
-Examen préliminaire des demandes étrangères
-
-1 L’Administration fédérale des contributions soumet à un examen préliminaire les
-
-demandes d’assistance administrative que les autorités étrangères compétentes déposent sur la base de l’art. 10 de l’accord en cas de fraude fiscale au sens de cet article.
-2 Elle informe l’autorité étrangère compétente qu’elle ne peut accéder à sa demande
-s’il ressort de l’examen préliminaire que les faits commis à l’étranger ne constitueraient pas une fraude fiscale au sens de l’art. 10, par. 1, de l’accord ou ne constitueraient qu’une soustraction d’impôt s’ils avaient été commis en Suisse. Cette autorité
-peut compléter sa demande.
-
-Art. 17
-
-Obtention des renseignements
-
-1 Si l’examen préalable révèle que les conditions d’octroi de l’assistance administra-
-
-tive sont satisfaites, l’Administration fédérale des contributions entreprend simultanément les démarches suivantes:
-a.
-
-elle informe la personne qui dispose en Suisse des renseignements s’y rapportant (détenteur des renseignements) du dépôt de la demande et des renseignements demandés; le reste de la demande ne doit pas être communiqué
-au détenteur de renseignements;
-
-b.
-
-elle demande au détenteur des renseignements de les lui transmettre;
-
-c.
-
-elle invite le détenteur des renseignements à faire désigner par la personne
-concernée domiciliée à l’étranger une personne en Suisse habilitée à recevoir
-des notifications.
-
-2 Si le détenteur des renseignements remet à l’Administration fédérale des contribu-
-
-tions les renseignements demandés, cette dernière les examine et rend une décision
-finale.
-3 Si le détenteur des renseignements ne consent pas à remettre les renseignements
-
-demandés dans un délai de 30 jours après avoir pris connaissance des démarches
-entreprises par l’Administration fédérale des contributions conformément à l’al. 1,
-celle-ci rend à l’encontre du détenteur des renseignements une décision par laquelle
-elle exige la remise des renseignements désignés dans la demande étrangère.
-4 Le secret professionnel visé à l’art. 321 CP13 est réservé.
-
-13
-
-RS 311.0
-
-7
-
-641.91
-
-Impôts
-
-Art. 18
-
-Droits de la personne concernée
-
-1 L’Administration
-
-fédérale des contributions notifie également à la personne
-concernée ou à la personne habilitée à recevoir des notifications la décision adressée
-au détenteur de renseignements ainsi qu’une copie de la demande de l’autorité
-étrangère compétente, pour autant que la demande n’exige pas expressément le
-maintien du secret.
-
-2 Si la personne concernée n’a pas désigné de personne habilitée à recevoir des noti-
-
-fications, l’autorité étrangère compétente procédera à la notification de la décision et
-de la demande selon le droit de l’Etat requérant.
-3 Simultanément,
-
-l’Administration fédérale des contributions fixe à la personne
-concernée un délai pour consentir à la transmission des renseignements ou pour
-désigner une personne habilitée à recevoir des notifications.
-
-4 La personne concernée peut prendre part à la procédure et consulter le dossier. La
-
-consultation du dossier et la participation à la procédure ne peuvent être refusées que
-pour les pièces et les actes de la procédure qu’il y a lieu de garder secrets en vertu de
-l’art. 80b, al. 2, de la loi du 20 mars 1981 sur l’entraide pénale internationale14.
-5 Les objets, les documents et les pièces qui ont été remis à l’Administration fédérale
-
-des contributions ou que cette dernière a obtenus ne peuvent être utilisés à des fins
-d’application du droit fiscal suisse. L’art. 23, al. 4, de la présente loi est réservé.
-Art. 19
-
-Mesures de contrainte
-
-1 Si les renseignements exigés dans la décision ne sont pas remis à l’Administration
-
-fédérale des contributions dans le délai fixé, les mesures de contrainte suivantes
-peuvent être exécutées:
-a.
-
-perquisitions;
-
-b.
-
-saisie d’objets, de documents et de pièces sur papier ou sur d’autres supports
-de données.
-
-2 Les mesures de contrainte doivent être ordonnées par le directeur de l’Admi-
-
-nistration fédérale des contributions. Elles requièrent l’autorisation préalable du juge
-compétent pour les décisions portant sur les demandes d’entraide judiciaire étrangères dans le canton où se trouvent les objets, documents et pièces visés par les mesures de contrainte.
-3 Elles doivent être exécutées par des personnes formées spécialement à cet effet.
-4 S’il y a péril en la demeure et qu’une mesure ne peut être ordonnée à temps, la per-
-
-sonne formée spécialement à cet effet peut prendre une mesure de contrainte de sa
-propre initiative. Cette mesure doit être approuvée par le juge compétent visé à
-l’al. 2.
-5 Les polices cantonales et communales soutiennent l’Administration fédérale des
-
-contributions dans l’exécution des mesures de contrainte.
-
-14
-
-8
-
-RS 351.1
-
-Fiscalité de l’épargne
-
-641.91
-
-6 Le détenteur des locaux, des objets, des documents ou des pièces ou le détenteur
-
-des renseignements doit supporter lui-même les frais résultant pour lui des mesures
-de contrainte.
-Art. 20
-
-Perquisitions
-
-1 Des locaux ne peuvent être perquisitionnés que s’il est vraisemblable que les
-
-objets, documents ou pièces en relation avec la demande d’assistance administrative
-s’y trouvent.
-2 Avant la perquisition, le détenteur des objets, des documents et des pièces ou le
-détenteur des renseignements doit avoir la possibilité d’en indiquer le contenu.
-3 Le détenteur des renseignements est tenu de prêter son concours à la localisation et
-
-à l’identification des objets, des documents et des pièces.
-4 La perquisition portant sur des objets, des documents ou des pièces doit être opérée
-
-avec les plus grands égards pour la sphère privée.
-5 La perquisition est régie par l’art. 49 DPA15.
-
-Art. 21
-
-Saisie d’objets, de documents et de pièces
-
-Seuls peuvent être saisis les objets, les documents et les pièces qui pourraient avoir
-un lien avec la demande d’assistance administrative.
-Art. 22
-
-Procédure simplifiée
-
-1 Si la personne concernée consent à ce que les renseignements soient transmis à
-
-l’autorité étrangère compétente, elle en avise l’Administration fédérale des contributions par écrit. Ce consentement est irrévocable.
-2 L’Administration fédérale des contributions constate le consentement par écrit et
-
-clôt la procédure en transmettant les renseignements à l’autorité étrangère compétente.
-3 Si le consentement ne porte que sur une partie des renseignements, les autres
-
-objets, documents ou pièces sont obtenus conformément aux art. 17 à 21 et transmis
-au moyen d’une décision finale.
-Art. 23
-
-Clôture de la procédure
-
-1 Après avoir donné la possibilité de consulter le dossier à la personne concernée ou
-
-à celle habilitée à recevoir les notifications, l’Administration fédérale des contributions rend une décision finale motivée; dans cette dernière, elle se prononce sur la
-question de savoir si les conditions de l’octroi de l’assistance administrative sont
-remplies et décide de la transmission d’objets, de documents et de pièces à l’autorité
-compétente étrangère.
-
-15
-
-RS 313.0
-
-9
-
-641.91
-
-Impôts
-
-2 La décision est notifiée à la personne concernée ou à celle habilitée à recevoir les
-
-notifications. La décision est également notifiée au détenteur de renseignements s’il
-rend vraisemblable que ses propres intérêts sont touchés par l’octroi de l’assistance
-administrative.
-3 Si la personne concernée n’a pas désigné de personne habilitée à recevoir les noti-
-
-fications, la notification de la décision finale est régie par l’art. 36, let. b, de la loi du
-20 décembre 1968 sur la procédure administrative16.
-4 Après l’entrée en force de la décision finale ainsi qu’après la clôture de la procé-
-
-dure simplifiée selon l’art. 22, les renseignements contenus dans la demande
-d’assistance administrative étrangère et les renseignements obtenus conformément
-aux art. 17 à 21 ne peuvent être utilisés en Suisse que par les autorités fiscales et les
-autorités judiciaires compétentes en matière de fiscalité.
-Art. 24
-
-Recours
-
-1 Le recours contre la décision finale de l’Administration fédérale des contributions
-
-relative à la transmission de renseignements est régi par les dispositions générales de
-la procédure fédérale.17
-2 Le détenteur des renseignements a également qualité pour recourir dans la mesure
-
-où il fait valoir des intérêts qui lui sont propres.
-3 Toute décision précédant la décision finale, y compris une décision relative à des
-
-mesures de contrainte, est immédiatement exécutoire et ne peut être attaquée que
-conjointement avec la décision finale.18
-4 ...19
+L’assistance administrative prévue par l’accord sur la fiscalité de l’épargne est régie
+par la loi du 28 septembre 2012 sur l’assistance administrative fiscale13.14
+Art. 17 à 2415
 
 Chapitre 4
 
@@ -679,27 +461,7 @@ Art. 25
 Dispositions d’exécution
 
 Le Conseil fédéral peut édicter des dispositions d’exécution de l’accord et de la présente loi.
-
-16
-17
-18
-19
-
-10
-
-RS 172.021
-Nouvelle teneur selon le ch. 61 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. 61 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Abrogé par le ch. 61 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-
-Fiscalité de l’épargne
-
 Art. 26
-
-641.91
 
 Suspension et cessation de l’application de l’accord
 
@@ -709,16 +471,24 @@ le Conseil fédéral suspend en même temps l’application de la présente loi.
 2 Si l’accord cesse d’être applicable conformément à son art. 17, par. 4, le Conseil
 
 fédéral décide en même temps de la cessation de l’application de la présente loi.
-Date de l’entrée en vigueur: 1er juillet 200520
+Date de l’entrée en vigueur: 1er juillet 200516
 
-20
+13
+14
+15
+16
 
-ACF du 11 mai 2005 (RO 2005 2569)
+RS 672.5; FF 2012 7623
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 28 sept. 2012 sur l’assistance
+administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+Abrogés par le ch. 4 de l’annexe à la LF du 28 sept. 2012 sur l’assistance administrative
+fiscale, avec effet au 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+ACF du 11 mai 2005
 
-11
+7
 
 641.91
 
-12
+8
 
 Impôts
