@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/249"
 title: "Zollgesetz vom 18. März 2005 (ZG)"
 short: "ZG"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20120101-de-pdf-a.pdf"
+version: "2013-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20130201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 
 Zollgesetz
 (ZG)
-vom 18. März 2005 (Stand am 1. Januar 2012)
+vom 18. März 2005 (Stand am 1. Februar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 57 Absatz 2, 101, 121 Absatz 1 und 133 der
@@ -2269,16 +2269,16 @@ vom Rohertrag ab.
 
 Fassung gemäss Art. 3 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der Europäischen Gemeinschaft
 betreffend die Übernahme der Verordnung zur Errichtung von FRONTEX und der
-RABIT-Verordnung (AS 2009 4583 4585; BBl 2008 1455).
+RABIT-Verordnung, in Kraft seit 1. Okt. 2009 (AS 2009 4583; BBl 2008 1455).
 Eingefügt durch Art. 3 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der Europäischen Gemeinschaft
 betreffend die Übernahme der Verordnung zur Errichtung von FRONTEX und der
-RABIT-Verordnung (AS 2009 4583 4585; BBl 2008 1455).
+RABIT-Verordnung, in Kraft seit 1. Okt. 2009 (AS 2009 4583; BBl 2008 1455).
 Eingefügt durch Art. 3 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der Europäischen Gemeinschaft
 betreffend die Übernahme der Verordnung zur Errichtung von FRONTEX und der
-RABIT-Verordnung (AS 2009 4583 4585; BBl 2008 1455).
+RABIT-Verordnung, in Kraft seit 1. Okt. 2009 (AS 2009 4583; BBl 2008 1455).
 Eingefügt durch Ziff. I 5 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
 Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
-(AS 2009 361 367; BBl 2007 6269).
+(AS 2009 361; BBl 2007 6269).
 
 631.0
 
@@ -2513,10 +2513,6 @@ Durchsuchen von Grundstücken, Einfriedungen und Bauten
 Personal der Zollverwaltung darf zu Kontrollzwecken im Grenzraum
 Grundstücke durchsuchen.
 
-2 Zu Kontrollzwecken darf es auch Einfriedungen und Bauten, die an das Ufer eines
-
-Grenzgewässers anstossen, mit Ausnahme von Wohnungen, durchsuchen.
-
 29
 30
 
@@ -2529,6 +2525,9 @@ SR 514.54
 
 Zollordnung im Allgemeinen
 
+2 Zu Kontrollzwecken darf es auch Einfriedungen und Bauten, die an das Ufer eines
+
+Grenzgewässers anstossen, mit Ausnahme von Wohnungen, durchsuchen.
 3 Für das Durchsuchen von Wohnungen und anderen Räumen sowie von unmittelbar
 
 zu einem Haus gehörenden umfriedeten Liegenschaften oder von Bauten gelten die
@@ -2596,15 +2595,15 @@ d.
 
 das Behandeln von Amts- und Rechtshilfeersuchen;
 
-e.
-
-das Erstellen von Statistiken;
-
 SR 313.0
 
 631.0
 
 Zollgesetz
+
+e.
+
+das Erstellen von Statistiken;
 
 f.
 
@@ -2684,15 +2683,15 @@ c.
 
 Angaben über hängige und abgeschlossene Verwaltungs-, Verwaltungsstrafund Strafverfahren sowie über verwaltungs-, verwaltungsstraf- und strafrechtliche Sanktionen aus ihrem Zuständigkeitsbereich;
 
-d.
-
-Angaben über das Verbringen sowie die Ein- und Ausfuhr von Waren;
-
 37
 
 631.0
 
 Zollordnung im Allgemeinen
+
+d.
+
+Angaben über das Verbringen sowie die Ein- und Ausfuhr von Waren;
 
 e.
 
@@ -2744,59 +2743,236 @@ Die Zollverwaltung darf Behörden anderer Staaten sowie supranationaler und inte
 schützenswerter Personendaten und Persönlichkeitsprofile, im Einzelfall oder im
 Abrufverfahren nur bekannt geben, sofern ein völkerrechtlicher Vertrag dies vorsieht.
 
-2. Kapitel: Amtshilfe
+2. Kapitel: Amtshilfe unter inländischen Behörden33
 Art. 114
 
-Amtshilfe unter inländischen Behörden
+…34
 
 1 Die
 
 Zollverwaltung und andere inländische Behörden leisten einander bei der
 Erfüllung ihrer Aufgaben Amtshilfe und unterstützen sich gegenseitig.
 
-2 Die inländischen Behörden geben der Zollverwaltung Daten, einschliesslich be-
-
-sonders schützenswerter Personendaten und Persönlichkeitsprofile, bekannt, sofern
-dies für den Vollzug der von der Zollverwaltung anzuwendenden Erlasse notwendig
-ist.
 32
+33
+34
 
 38
 
 SR 235.1
+Fassung gemäss Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
+seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+Aufgehoben durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, mit
+Wirkung seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
 
 631.0
 
 Zollgesetz
 
-Art. 115
+2 Die inländischen Behörden geben der Zollverwaltung Daten, einschliesslich be-
 
-Amtshilfe für ausländische Behörden
+sonders schützenswerter Personendaten und Persönlichkeitsprofile, bekannt, sofern
+dies für den Vollzug der von der Zollverwaltung anzuwendenden Erlasse notwendig
+ist.
+
+3. Kapitel: Internationale Amtshilfe35
+Art. 11536
+
+Gegenstand und Geltungsbereich
 
 1 Die Zollverwaltung kann im Rahmen ihrer Zuständigkeit ausländischen Behörden
 
 auf deren Ersuchen Amtshilfe bei der Erfüllung ihrer Aufgaben, namentlich bei der
 Sicherstellung der ordnungsgemässen Anwendung des Zollrechts und bei der Verhütung, Aufdeckung und Verfolgung von Widerhandlungen gegen das Zollrecht,
 leisten, sofern ein völkerrechtlicher Vertrag dies vorsieht.
-2 Wird die Zollverwaltung von einer ausländischen Behörde um Amtshilfe ersucht, so
+2 Wenn ein völkerrechtlicher Vertrag dies vorsieht, kann sie die Amtshilfe auch von
 
-kann sie Personen, auf die sich das Ersuchen bezieht, zur Mitwirkung verpflichten,
-namentlich zur Erteilung von Auskünften und zur Herausgabe von Daten und Dokumenten.
-3 Personen, die zur Mitwirkung verpflichtet sind, können das Zeugnis verweigern,
+Amtes wegen leisten.
+Art. 115a37
 
-soweit ihnen ein gesetzliches Berufsgeheimnis zusteht.
-4 Wird das Zeugnisverweigerungsrecht geltend gemacht, so erlässt die Zollverwal-
+Zuständigkeit
 
-tung eine Verfügung über die Mitwirkungs- und Editionspflicht.
+1 Die Zollverwaltung vollzieht die Amtshilfe aufgrund ausländischer Ersuchen und
+
+stellt die schweizerischen Ersuchen.
+2 Betrifft das ausländische Ersuchen einen Bereich, der durch einen nichtzollrecht-
+
+lichen Erlass geregelt ist, so übermittelt die Zollverwaltung das Ersuchen an die
+zuständige Behörde.
+3 Ist die zuständige Behörde nicht in der Lage, die ersuchten Massnahmen durchzu-
+
+führen, so vollzieht die Zollverwaltung die Amtshilfe mit Unterstützung der zuständigen Behörde.
+Art. 115b38
+
+Ersuchen
+
+1 Das Ersuchen eines ausländischen Staates muss schriftlich in einer schweizerischen
+
+Amtssprache oder in Englisch gestellt werden und die im völkerrechtlichen Vertrag
+vorgesehenen Angaben enthalten.
+2 Sind diese Voraussetzungen nicht erfüllt, so teilt die zuständige Behörde dies der
+
+ersuchenden Behörde schriftlich mit und gibt ihr Gelegenheit, ihr Ersuchen schriftlich
+zu ergänzen.
+
+35
+36
+37
+38
+
+Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
+seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+Fassung gemäss Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
+seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
+seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
+seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+
+39
+
+631.0
+Art. 115c39
+
+Zollordnung im Allgemeinen
+
+Zulässige Massnahmen
+
+Zum Zweck der Herausgabe von Informationen, Unterlagen, Gegenständen oder
+Vermögenswerten dürfen nur Massnahmen durchgeführt werden, die im schweizerischen Recht vorgesehen sind und die im Zollrecht oder in den nichtzollrechtlichen
+Erlassen des Bundes angewendet werden können.
+Art. 115d40
+
+Mitwirkungspflicht
+
+1 Im Rahmen von Artikel 115c kann die Zollverwaltung die vom Ersuchen betroffene
+
+Person zur Mitwirkung verpflichten und von ihr insbesondere Informationen, Daten
+und Unterlagen verlangen.
+2 Die betroffene Person kann die Mitwirkung oder die Zeugenaussage verweigern,
+
+wenn sie einem gesetzlich geschützten Berufsgeheimnis untersteht oder wenn ihr ein
+Zeugnisverweigerungsrecht zusteht.
+3 Verweigert sie die Mitwirkung oder die Zeugenaussage, so erlässt die Zollverwal-
+
+tung eine Verfügung über die Pflicht zur Mitwirkung und zur Herausgabe von
+Informationen, Daten und Unterlagen.
+Art. 115e41
+
+Zwangsmassnahmen
+
+1 Zwangsmassnahmen können angeordnet werden, wenn das schweizerische Recht
+
+oder das Völkerrecht deren Durchführung vorsieht.
+2 Die Artikel 45–60 VStrR42 sind anwendbar.
+
+Art. 115f43
+
+Mitwirkungsrecht
+
+Die vom Ersuchen betroffene Person kann sich am Verfahren beteiligen und Einsicht
+in die Akten nehmen, wenn sie nach Artikel 115d zur Mitwirkung verpflichtet worden
+ist oder wenn nach Artikel 115e Zwangsmassnahmen angeordnet worden sind.
+Art. 115g44
+
+Vereinfachtes Verfahren
+
+1 Stimmt die vom Ersuchen betroffene Person der Übermittlung von Informationen,
+
+Unterlagen, Gegenständen oder Vermögenswerten an die ersuchende Behörde zu, so
+teilt sie dies der zuständigen Behörde schriftlich mit. Die Zustimmung ist unwiderruflich.
+39
+40
+41
+42
+43
+44
+
+40
+
+Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
+seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
+seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
+seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+SR 313.0
+Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
+seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
+seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+
+631.0
+
+Zollgesetz
+
+2 Die zuständige Behörde schliesst das Verfahren ab, indem sie die Informationen,
+
+Unterlagen, Gegenstände oder Vermögenswerte unter Hinweis auf die Zustimmung
+der betroffenen Person an die ersuchende Behörde übermittelt.
+3 Betrifft die Zustimmung nur einen Teil der Informationen, Unterlagen, Gegenstände
+
+oder Vermögenswerte, so wird für den restlichen Teil das ordentliche Verfahren
+durchgeführt.
+Art. 115h45
+
+Ordentliches Verfahren
+
+1 Die
+
+zuständige Behörde eröffnet der vom Ersuchen betroffenen Person eine
+Schlussverfügung, in der die Amtshilfeleistung begründet und der Umfang der zu
+übermittelnden Informationen, Unterlagen, Gegenstände oder Vermögenswerte
+bestimmt werden.
+
+2 Informationen, Unterlagen, Gegenstände oder Vermögenswerte, die voraussichtlich
+
+nicht erheblich sind, dürfen nicht übermittelt werden. Sie werden von der zuständigen
+Behörde ausgesondert oder unkenntlich gemacht.
+Art. 115i46
+
+Rechtsmittel
+
+1 Zwischenverfügungen, einschliesslich Verfügungen über Zwangsmassnahmen, sind
+
+sofort vollstreckbar. Sie können nicht selbstständig angefochten werden.
+2 Zwischenverfügungen,
+
+die durch die Beschlagnahme oder Sperre von Vermögenswerten und Wertgegenständen einen unmittelbaren und nicht wiedergutzumachenden Nachteil bewirken, können selbstständig angefochten werden.
+
+3 Gegen Zwischenverfügungen nach Absatz 2 und die Schlussverfügung kann Be-
+
+schwerde beim Bundesverwaltungsgericht erhoben werden; dieses entscheidet
+endgültig. Die Beschwerdeberechtigung richtet sich nach Artikel 48 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196847.
 
 7. Titel: Rechtsschutz
-Art. 11633
+Art. 11648
 1 Gegen Verfügungen der Zollstellen kann bei den Zollkreisdirektionen Beschwerde
 
 geführt werden.
 1bis Gegen erstinstanzliche Verfügungen der Zollkreisdirektionen kann bei der Ober-
 
 zolldirektion Beschwerde geführt werden.
+
+45
+46
+47
+48
+
+Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
+seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+Eingefügt durch Anhang Ziff. 2 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
+seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+SR 172.021
+Fassung gemäss Art. 50 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit
+1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+41
+
+631.0
+
+Zollordnung im Allgemeinen
+
 2 Die Zollverwaltung wird im Verfahren vor dem Bundesverwaltungsgericht und dem
 
 Bundesgericht durch die Oberzolldirektion vertreten.
@@ -2813,9 +2989,6 @@ Art. 117
 Zollwiderhandlungen
 
 Als Zollwiderhandlungen gelten:
-
-33
-
 a.
 
 die Zollhinterziehung;
@@ -2827,15 +3000,6 @@ die Zollgefährdung;
 c.
 
 der Bannbruch;
-
-Fassung gemäss Art. 50 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005
-(AS 2006 2197 1069; BBl 2001 4202).
-
-39
-
-631.0
-
-Zollordnung im Allgemeinen
 
 d.
 
@@ -2862,7 +3026,7 @@ b.
 sich oder einer anderen Person sonst wie einen unrechtmässigen Zollvorteil
 verschafft.
 
-2 Artikel 14 VStrR34 bleibt vorbehalten.
+2 Artikel 14 VStrR49 bleibt vorbehalten.
 3 Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die
 
 Hälfte erhöht. Zugleich kann auf eine Freiheitsstrafe von bis zu einem Jahr erkannt
@@ -2879,6 +3043,17 @@ Zollgefährdung
 wer vorsätzlich oder fahrlässig die Zollabgaben durch Nichtanmelden, Verheimlichen
 oder unrichtige Zollanmeldung der Waren oder in irgendeiner anderen Weise ganz
 oder teilweise gefährdet.
+
+49
+
+42
+
+SR 313.0
+
+631.0
+
+Zollgesetz
+
 2 Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die
 
 Hälfte erhöht. Zugleich kann auf eine Freiheitsstrafe von bis zu einem Jahr erkannt
@@ -2905,17 +3080,6 @@ b.
 für sich oder für eine andere Person zu Unrecht eine Bewilligung erwirkt.
 
 2 Strafbestimmungen in anderen Erlassen bleiben vorbehalten.
-
-34
-
-40
-
-SR 313.0
-
-631.0
-
-Zollgesetz
-
 3 Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die
 
 Hälfte erhöht. Zugleich kann auf eine Freiheitsstrafe von bis zu einem Jahr erkannt
@@ -2957,6 +3121,12 @@ ohne Zustimmung der Zollverwaltung darüber verfügt.
 
 schlagung geltenden Marktpreis im Inland. Ist dieser nicht bekannt, so wird der
 Warenwert durch Sachverständige bestimmt.
+43
+
+631.0
+
+Zollordnung im Allgemeinen
+
 Art. 123
 
 Versuch
@@ -2979,23 +3149,13 @@ Art. 125
 
 Widerhandlungen in Geschäftsbetrieben
 
-Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR 35 strafbaren Personen Untersuchungsmassnahmen
+Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR 50 strafbaren Personen Untersuchungsmassnahmen
 bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann
-35
-
-SR 313.0
-
-41
-
-631.0
-
-Zollordnung im Allgemeinen
-
 die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den
 Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
 Art. 126
 
-Konkurrenz36
+Konkurrenz51
 
 1 Erfüllt
 
@@ -3029,16 +3189,30 @@ gegen eine unter Hinweis auf die Strafdrohung dieses Artikels an ihn gerichtete 
 oder gegen Anordnungen, die durch Signale oder Tafeln getroffen werden, werden
 mit Busse bis zu 2000 Franken bestraft. Für die Anordnung ist kein Hinweis auf die
 Strafdrohung dieses Artikels erforderlich.
+
+50
+51
+
+44
+
+SR 313.0
+Fassung gemäss Art. 44 des Biersteuergesetzes vom 6. Okt. 2006, in Kraft seit 1. Juli 2007
+(AS 2007 2895; BBl 2005 5649).
+
+631.0
+
+Zollgesetz
+
 3 Vorbehalten bleibt die Überweisung an ein Strafgericht nach Artikel 285 oder 286
 
-des Strafgesetzbuchs37.
+des Strafgesetzbuchs52.
 Art. 128
 
 Strafverfolgung
 
 1 Widerhandlungen
 
-werden nach diesem Gesetz und dem VStrR 38 verfolgt und
+werden nach diesem Gesetz und dem VStrR 53 verfolgt und
 
 beurteilt.
 2 Verfolgende und urteilende Behörde ist die Zollverwaltung.
@@ -3047,25 +3221,8 @@ Art. 129
 
 Verfolgungsverjährung
 
-Die Verfolgungsverjährung nach Artikel 11 Absatz 2 VStrR 39 gilt für sämtliche
+Die Verfolgungsverjährung nach Artikel 11 Absatz 2 VStrR 54 gilt für sämtliche
 Zollwiderhandlungen.
-
-36
-37
-38
-39
-
-42
-
-Fassung gemäss Art. 44 des Biersteuergesetzes vom 6. Okt. 2006, in Kraft seit 1. Juli 2007
-(AS 2007 2895; BBl 2005 5649).
-SR 311.0
-SR 313.0
-SR 313.0
-
-631.0
-
-Zollgesetz
 
 9. Titel: Schlussbestimmungen
 Art. 130
@@ -3077,7 +3234,7 @@ Art. 131
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Das Zollgesetz vom 1. Oktober 192540 wird aufgehoben.
+1 Das Zollgesetz vom 1. Oktober 192555 wird aufgehoben.
 2 Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 Art. 132
@@ -3093,13 +3250,35 @@ abgeschlossen.
 2 Bewilligungen und Vereinbarungen, die bei Inkrafttreten dieses Gesetzes bestehen,
 
 bleiben höchstens zwei Jahre lang gültig.
-3 Zolllager nach den Artikeln 42 und 46a des Zollgesetzes vom 1. Oktober 192541
+3 Zolllager nach den Artikeln 42 und 46a des Zollgesetzes vom 1. Oktober 192556
 
 dürfen ab Inkrafttreten des vorliegenden Gesetzes höchstens zwei Jahre lang nach
 bisherigem Recht weitergeführt werden.
 4 Zollbürgschaften, die bei Inkrafttreten dieses Gesetzes bestehen, bleiben weiterhin
 
 gültig; es gilt das neue Recht.
+52
+53
+54
+55
+
+56
+
+SR 311.0
+SR 313.0
+SR 313.0
+[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff. 7,
+1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371
+Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248
+Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50]
+[BS 6 465; AS 1973 644, 1995 1816, 1996 3371 Anhang 2 Ziff. 2]
+
+45
+
+631.0
+
+Zollordnung im Allgemeinen
+
 5 Beschwerden gegen Zollabfertigungen der Zollämter, die bei Inkrafttreten dieses
 
 Gesetzes bei den Zollkreisdirektionen hängig sind, werden von der zuständigen
@@ -3113,34 +3292,18 @@ entschieden.
 
 übergehend ausgeführt werden, gewährt die Zollverwaltung bis Ende 2011 Zollermässigung oder Zollbefreiung, sofern dadurch nicht wesentliche Interessen der
 Wirtschaft im Inland beeinträchtigt werden.
-
-40
-
-41
-
-[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff. 7,
-1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371
-Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248
-Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50]
-[BS 6 465; AS 1973 644, 1995 1816, 1996 3371 Anhang 2 Ziff. 2]
-
-43
-
-631.0
 Art. 133
-
-Zollordnung im Allgemeinen
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 200742
+Datum des Inkrafttretens: 1. Mai 200757
 
-42
+57
 
-44
+46
 
 BRB vom 4. April 2007
 
@@ -3152,16 +3315,16 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…43
+…58
 
-43
+58
 
 Die Änderungen können unter AS 2007 1411 konsultiert werden.
 
-45
+47
 
 631.0
 
-46
+48
 
 Zollordnung im Allgemeinen
