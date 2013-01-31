@@ -3,153 +3,221 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/181085/de"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/181089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
+
+Gesetzessammlung des Kantons St.Gallen
 
 381.181
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 1
+vom 20. Dezember 2011 (Stand 1. Februar 2013)
+
 Die Regierung des Kantons St.Gallen
 erlässt
-gestützt auf Art. 39 Abs. 1 Bst. e in Verbindung mit Abs. 3 des
-Bundesgesetzes über die Krankenversicherung vom 18. März 19942
-als Beschluss:
+gestützt auf Art. 39 Abs. 1 Bst. e in Verbindung mit Abs. 3 des Bundesgesetzes
+über die Krankenversicherung vom 18. März 19941
+als Beschluss:2
+Art. 1
 
 Pflegeheimliste
-Art. 1.
-1 Für den Kanton St.Gallen gilt die Pflegeheimliste nach dem Anhang zu
-diesem Erlass.
-Leistungsauftrag
-Art. 2.
-1 Die in der Pflegeheimliste aufgeführten Leistungserbringer sind beauftragt,
-Leistungen der Langzeitpflege nach Art. 6 der Verordnung über die
-Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser
-und Pflegeheime in der Krankenversicherung vom 3. Juli 20023 über alle
-Pflegestufen nach Art. 7a Abs. 3 der Krankenpflege-Leistungsverordnung
-vom 29. September 19954 zu erbringen.
-2 Die beauftragten Leistungserbringer können zusätzlich Leistungen der
-Akut- und Übergangspflege nach Art. 7 Abs. 3 der KrankenpflegeLeistungsverordnung vom 29. September 19955 erbringen.
-Aufhebung bisherigen Rechts
-Art. 3.
-1 Der Regierungsbeschluss über die Pflegeheimliste vom 23. August 20056
-wird aufgehoben.
-Vollzug
-Art. 4.
-1 Dieser Erlass wird ab 1. Januar 2012 angewendet.
-Rechtsmittel
-Art. 5.
-1
-Gegen diesen Erlass kann nach Art. 53 des Bundesgesetzes über die
-Krankenversicherung vom 18. März 19947 innert dreissig Tagen Beschwerde
-beim Bundesverwaltungsgericht geführt werden.
-Die Präsidentin der Regierung:
-Karin Keller-Sutter
-Der Staatssekretär:
-Canisius Braun
 
+1
+
+Für den Kanton St.Gallen gilt die Pflegeheimliste nach dem Anhang zu diesem
+Erlass.
+Art. 2
+
+Leistungsauftrag
+
+1
+
+Die in der Pflegeheimliste aufgeführten Leistungserbringer sind beauftragt, Leistungen der Langzeitpflege nach Art. 6 der Verordnung über die Kostenermittlung
+und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der
+Krankenversicherung vom 3. Juli 20023 über alle Pflegestufen nach Art. 7a Abs. 3
+der Krankenpflege-Leistungsverordnung vom 29. September 19954 zu erbringen.
+2
+
+Die beauftragten Leistungserbringer können zusätzlich Leistungen der Akutund Übergangspflege nach Art. 7 Abs. 3 der Krankenpflege-Leistungsverordnung
+vom 29. September 19955 erbringen.
+Art. 3
+
+Aufhebung bisherigen Rechts
+
+1
+
+Der Regierungsbeschluss über die Pflegeheimliste vom 23. August 20056 wird
+aufgehoben.
+
+1
+2
+3
+4
+5
+6
+
+SR 832.10.
+Im Amtsblatt veröffentlicht am 2. Januar 2012, ABl 2012, 22 ff.; in Vollzug ab 1. Januar 2012.
+SR 832.104.
+SR 832.112.31.
+SR 832.112.31.
+nGS 43–137 (sGS 381.181).
+
+nGS 47–55
+
+381.181
+Art. 4
+1
+
+Vollzug
+
+Dieser Erlass wird ab 1. Januar 2012 angewendet.
+
+Art. 5
+1
+
+Rechtsmittel
+
+Gegen diesen Erlass kann nach Art. 53 des Bundesgesetzes über die Krankenversicherung vom 18. März 19947 innert dreissig Tagen Beschwerde beim Bundesverwaltungsgericht geführt werden.
+
+7
+
+2
+
+SR 832.10.
+
+381.181
+
+* Änderungstabelle - Nach Bestimmung
+Bestimmung
+Erlass
+
+Änderungstyp
+Grunderlass
+
+nGS-Fundstelle
+47–55
+
+Erlassdatum Vollzugsbeginn
+20.12.2011
+01.01.2012
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+20.12.2011
+01.01.2012
+Erlass
+
+Änderungstyp
+Grunderlass
+
+nGS-Fundstelle
+47–55
+
+3
+
+381.181
 Anhang
+
 Pflegeheimliste für den Kanton St.Gallen
 Nr.
-(nach PflegeheimVersorgungsgebiet
+(nach Pflege­heim-Versorgungsgebiet)
 
 Name der Einrichtung
 
+1 Wahlkreis St.Gallen
+1.01
+Alters- und Pflegeheim Wiborada
+1.02
+Senioren- und Spitex-Zentrum
+1.03
+Altersheim Abendruh
+1.04
+Altersheim Espel
+1.05
+Regionales Pflegeheim Gossau
+1.061
+VitaTertia
+1.07
+Altersheim Rotmonten
+1.08
+Altersheim Singenberg
+1.09
+Alters- und Pflegeheim Bürgerspital
+1.10
+Alters- und Pflegeheim Hof Riedern
+1.11
+Alters- und Pflegeheim Lindenhof
+1.12
+Alters- und Pflegeheim Notkerianum
+1.13
+Alterswohnheim Raphael
+1.14
+Alterszentrum am Schäflisberg
+1.15
+Betagtenheim Halden
+1.16
+Evang. Pflegeheim Bruggen
+1.17
+Evang. Pflegeheim Heiligkreuz
+1.18
+GHG Marthaheim
+1.19
+Josefshaus Pflege- und Betagtenheim
+1.20
+Kursana Residenz
+1.21
+OBV «haus am bruggwald» Altersund Pflegeheim
+1.22
+Pflegeheim St.Otmar
+1.23
+Riederenholz, Wohnheim für Betagte
+1.24
+Verein Altersheime Sömmerli
+1.25
+Wienerberg Wohn- und Pflegehaus
+1.26
+Alterszentrum Kappelhof
+
+1
+
+Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+
 Standort
 
-Alters- und Pflegeheim Wiborada
-Senioren- und Spitex-Zentrum
-Altersheim Abendruh
-Altersheim Espel
+Plätze
 
 Bernhardzell
 Eggersriet
 Gossau
 Gossau
-
-Plätze
-
-1
-Wahlkreis St.Gallen
-1.01
-1.02
-1.03
-1.04
+Gossau
+Gossau
+St.Gallen
+St.Gallen
+St.Gallen
+St.Gallen
+St.Gallen
+St.Gallen
+St.Gallen
+St.Gallen
+St.Gallen
+St.Gallen
+St.Gallen
+St.Gallen
+St.Gallen
+St.Gallen
 
 46
 25
 71
 49
-
-1.05
-
-Regionales Pflegeheim Gossau
-
-Gossau
-
 68
-
-1.06
-1.07
-1.08
-1.09
-1.10
-1.11
-1.12
-1.13
-1.14
-1.15
-1.16
-1.17
-1.18
-1.19
-1.20
-1.21
-
-VitaTertia
-Altersheim Rotmonten
-Altersheim Singenberg
-Alters- und Pflegeheim Bürgerspital
-Alters- und Pflegeheim Hof Riedern
-Alters- und Pflegeheim Lindenhof
-Alters- und Pflegeheim Notkerianum
-Alterswohnheim Raphael
-Alterszentrum am Schäflisberg
-Betagtenheim Halden
-Evang. Pflegeheim Bruggen
-Evang. Pflegeheim Heiligkreuz
-GHG Marthaheim
-Josefshaus Pflege- und Betagtenheim
-Kursana Residenz
-OBV «haus am bruggwald» Altersund Pflegeheim
-Pflegeheim St.Otmar
-Riederenholz, Wohnheim für Betagte
-Verein Altersheime Sömmerli
-Wienerberg Wohn- und Pflegehaus
-Alterszentrum Kappelhof
-
-Gossau
-St.Gallen
-St.Gallen
-St.Gallen
-St.Gallen
-St.Gallen
-St.Gallen
-St.Gallen
-St.Gallen
-St.Gallen
-St.Gallen
-St.Gallen
-St.Gallen
-St.Gallen
-St.Gallen
-St.Gallen
-
-36
+50
 55
 60
 131
@@ -164,60 +232,62 @@ St.Gallen
 39
 66
 64
-58
 
+St.Gallen
 St.Gallen
 St.Gallen
 St.Gallen
 St.Gallen
 Wittenbach
 
+58
 80
 25
 125
 63
 100
 
-1.22
-1.23
-1.24
-1.25
-1.26
+381.181
+Nr.
+(nach Pflege­heim-Versorgungsgebiet)
 
-2
-Wahlkreis Rorschach
+Name der Einrichtung
+
+Standort
+
+Plätze
+
+2 Wahlkreis Rorschach
 2.01
-2.02
-2.03
-2.04
-2.05
-2.06
-2.07
-2.08
-2.09
-2.10
-2.11
-
 Regionales Pflegeheim Sonnhalden
-Arbon TG
+2.02
 «la vita» Seniorenzentrum
-Goldach
+2.03
 Alters- und Pflegeheim Horn
-Horn TG
+2.04
 Altersheim der Stadt Rorschach
-Rorschach
+2.05
 Pflegeheim Helios Goldach
+2.06
+Betagtenheim «Haus zum Seeblick»
+2.07
+PeLago – Pflegeheim der Region
 Rorschach
-Betagtenheim «Haus zum Seeblick» Rorschacherberg
-PeLago - Pflegeheim der Region
-Rorschacherberg
-Rorschach
-Betreutes Wohnen Gartenhof PLUS Steinach
+2.08
+Betreutes Wohnen Gartenhof PLUS
+2.09
 Altersheim Trüeterhof
-Thal
-Alters- und Pflegeheim Hächleren AG Thal
+2.10
+Alters- und Pflegeheim Hächleren AG
+2.11
 Pflegewohnheim Thal-Rheineck
-Thal
+
+Arbon TG
+Goldach
+Horn TG
+Rorschach
+Rorschach
+Rorschacherberg
 
 8
 68
@@ -225,31 +295,59 @@ Thal
 84
 55
 56
-98
 
+Rorschacherberg
+Steinach
+Thal
+Thal
+Thal
+
+98
+27
+29
+41
+42
+
+3 Wahlkreis Rheintal
+3.01
 Alters- und Betreuungsheim Forst
-Altstätten
+3.02
 Haus Viva, Wohnen im Alter
-Altstätten
-Pflegeheim Altstätten
-Altstätten
-Alters- und Pflegeheim Hof Haslach Au
-Alterswohn- und Pflegeheim Verahus Balgach
+3.031
+Haus Sonnengarten
+3.04
+Alters- und Pflegeheim Hof Haslach
+3.051
+Senioren- und Spitexzentrum Verahus
+3.06
 Alters- und Pflegeheim Städtli
-Berneck
+3.07
 Alters- und Pflegeheim Rheinauen
-Diepoldsau
+3.08
 Altersheim Feldhof
-Oberriet
-Altersheim Geserhus RebsteinRebstein
-Marbach
+3.09
+Altersheim Geserhus Rebstein-Marbach
+3.101
 Alterswohnsitz Salvia
-Rebstein
+3.11
 Alterszentrum Altensteig
-Rheineck
+3.12
 Alters- und Pflegeheim Fahr
-St.Margrethen
+3.13
 Haus Augiessen
+
+Altstätten
+Altstätten
+Altstätten
+Au
+Balgach
+Berneck
+Diepoldsau
+Oberriet
+Rebstein
+Rebstein
+Rheineck
+St.Margrethen
 Widnau
 
 45
@@ -261,96 +359,114 @@ Widnau
 43
 69
 48
-
-27
-29
-41
-42
-
-3
-Wahlkreis Rheintal
-3.01
-3.02
-3.03
-3.04
-3.05
-3.06
-3.07
-3.08
-3.09
-3.10
-3.11
-3.12
-3.13
-
-10
+24
 26
 80
 46
 
-4
-Wahlkreis Werdenberg
-4.01
+1
 
+Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+
+381.181
+Nr.
+(nach Pflege­heim-Versorgungsgebiet)
+
+Name der Einrichtung
+
+4 Wahlkreis Werdenberg
+4.01
 Betagtenheim Wartau, Haus im
 Bongert
+4.02
+Haus Wieden, Wohnen und Pflege
+im Alter
+4.03
+Alterswohnheim Möösli
+4.04
+Stütlihus Grabs, Wohnen im Alter
+4.05
+Pflegeheim Werdenberg
+4.06
+Altersheim Forstegg
+4.07
+Altersheim Gärbi
+5 Wahlkreis Sarganserland
+5.01
+Altersheim Allmend
+5.02
+Alters- und Pflegeheim Kirchbünte
+5.031
+Reha Kliniken Valens
+5.04
+Altersheim Melibündte
+5.05
+Pflegeheim Sarganserland
+5.06
+Altersheim Monteluna
+5.07
+Alterszentrum Castelsriet
+5.08
+Alters- und Pflegeheim RIVA
+5.09
+Haus am Bach, Alters- und Pflegeheim
+Vilters-Wangs
+5.10
+Wohn- und Pflegeheim Quodera
+6 Wahlkreis See-Gaster
+6.01
+Alters- und Pflegeheim Aeschen
+6.02
+Altersheim Tschächli
+6.03
+Pension Mürtschen
+6.04
+Alters- und Pflegeheim Haldrain
+6.05
+Alters- und Pflegeheim Schönau
+6.06
+Altersheim Bürgerspital Rapperswil
+6.07
+RaJoVita Pflegewohnung Porthof
+6.08
+RaJoVita Pflegewohnung Spinnerei­
+strasse
+6.09
+RaJoVita Pflegezentrum Bühl
+1
+
+Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+
+Standort
+
+Plätze
 
 Azmoos
 
 44
 
-4.02
-
-Haus Wieden, Wohnen und Pflege im Buchs
-Alter
-
-100
-
-4.03
-4.04
-4.05
-4.06
-4.07
-
-Alterswohnheim Möösli
-Stütlihus Grabs, Wohnen im Alter
-Pflegeheim Werdenberg
-Altersheim Forstegg
-Altersheim Gärbi
-
+Buchs
 Gams
 Grabs
 Grabs
 Sennwald
 Sevelen
 
+100
 31
 76
 70
 35
 27
 
-Altersheim Allmend
-Alters- und Pflegeheim Kirchbünte
-Reha-Klinik Walenstadtberg
-Altersheim Melibündte
-Pflegeheim Sarganserland
-Altersheim Monteluna
-Alterszentrum Castelsriet
-Alters- und Pflegeheim RIVA
-Haus am Bach, Alters- und
-Pflegeheim Vilters-Wangs
-Wohn- und Pflegeheim Quodera
-
 Bad Ragaz
 Flums
-Knoblisbühl
+Walenstadtberg
 Mels
 Mels
 Pfäfers
 Sargans
 Walenstadt
-Wangs
 
 52
 62
@@ -360,39 +476,18 @@ Wangs
 18
 47
 60
-31
 
 Wangs
+Wangs
 
+31
 13
-
-Alters- und Pflegeheim Aeschen
-Altersheim Tschächli
-Pension Mürtschen
-Alters- und Pflegeheim Haldrain
-Alters- und Pflegeheim Schönau
-Altersheim Bürgerspital Rapperswil
-RaJoVita Pflegewohnung Porthof
-RaJoVita Pflegewohnung
-Spinnereistrasse
-RaJoVita Pflegezentrum Bühl
-RaJoVita Pflegezentrum Meienberg
-Alters- und Pflegeheim Bellevue AG
-Pflegeheim Harder
-Alters- und Pflegezentrum Kreuzstift
-Altersheim St.Josef
-Altersheim Berg
-Altersheim Städtli
-Pflegezentrum Linthgebiet
-Wohn- und Pflegeheim Pelikan
-Alters- und Pflegeheim St.Josef
 
 Amden
 Benken
 Eschenbach
 Gommiswald
 Kaltbrunn
-Rapperswil-Jona
 Rapperswil-Jona
 Rapperswil-Jona
 
@@ -403,9 +498,43 @@ Rapperswil-Jona
 44
 41
 8
-8
 
 Rapperswil-Jona
+Rapperswil-Jona
+
+8
+70
+
+381.181
+Nr.
+(nach Pflege­heim-Versorgungsgebiet)
+
+Name der Einrichtung
+
+Standort
+
+6.10
+6.11
+6.12
+6.13
+6.141
+6.15
+6.16
+6.17
+6.181
+6.19
+
+RaJoVita Pflegezentrum Meienberg
+Alters- und Pflegeheim Bellevue AG
+Pflegeheim Harder
+Alters- und Pflegezentrum Kreuzstift
+Pension Obersee
+Altersheim Berg
+Altersheim Städtli
+Pflegezentrum Linthgebiet
+Wohn- und Pflegezentrum Wismetpark
+Alters- und Pflegeheim St.Josef
+
 Rapperswil-Jona
 Rieden
 Rieden
@@ -417,7 +546,6 @@ Uznach
 Weesen
 Weesen
 
-70
 69
 22
 12
@@ -433,171 +561,145 @@ Alt St.Johann
 Brunnadern
 Bütschwil
 Ebnat-Kappel
-
-21
-64
-103
-117
-
 Kirchberg
 Kirchberg
 Lichtensteig
-Mogelsberg
+…
 Mosnang
 NesslauKrummenau
 NesslauKrummenau
+Oberhelfenschwil
+Unterwasser
+Wattwil
+Wattwil
 
+21
+68
+103
+117
 71
 80
 16
-38
+…
 26
-59
 
-5
-Wahlkreis Sarganserland
-5.01
-5.02
-5.03
-5.04
-5.05
-5.06
-5.07
-5.08
-5.09
-5.10
-
-6
-Wahlkreis See-Gaster
-6.01
-6.02
-6.03
-6.04
-6.05
-6.06
-6.07
-6.08
-6.09
-6.10
-6.11
-6.12
-6.13
-6.14
-6.15
-6.16
-6.17
-6.18
-6.19
-
-7
-Wahlkreis Toggenburg
-7.01
-7.02
-7.03
-7.04
-7.05
-7.06
-7.07
-7.08
-7.09
-7.10
-
-Alters- und Pflegeheim Horb
+7 Wahlkreis Toggenburg
+7.011
+Im Horb, Wohnen im Alter
+7.021
 Alters- und Pflegeheim
+7.03
 Seniorenzentrum Solino
-Alters- und Pflegeheime EbnatKappel
+7.04
+Alters- und Pflegeheime Ebnat-Kappel
+7.05
 Perlavita Rosenau
+7.06
 Sonnegrund, Haus für Betagte
+7.07
 Pflegeheim Rosengarten
-Alters- und Pflegeheim Mogelsberg
+7.082
+…
+7.09
 Alters- und Pflegeheim Hofwis
+7.10
 Alterszentrum Churfirsten
-
 7.11
 
 Wohn- und Pflegeheim Heimetli
 
-24
-
 7.12
 7.13
-
-Dorfplatz Pflege und Kur für Betagte Oberhelfenschwil
-Wohn- und Pflegeheim Sunnehalb
-Unterwasser
-
-31
-10
-
 7.14
 7.15
 
+Dorfplatz Pflege und Kur für Betagte
+Wohn- und Pflegeheim Sunnehalb
 Alters- und Pflegeheim Risi
-Wattwil
-Wohn- und Pflegeheim Kronenwiese Wattwil
+Wohn- und Pflegeheim Kronenwiese
 
+1
+2
+
+Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+Aufgehoben durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+
+Plätze
+
+59
+24
+31
+10
 103
 21
 
-Wohn- und Pflegeheime Steinegg und Degersheim
+381.181
+Nr.
+(nach Pflege­heim-Versorgungsgebiet)
+
+Name der Einrichtung
+
+8 Wahlkreis Wil
+8.01
+Wohn- und Pflegeheime Steinegg und
 Feldegg
+8.02
 Wohn- und Pflegeheim Flawil
-Flawil
-Alters- und Pflegeheim Sonnmatt
-Niederuzwil
-Marienfried, Haus für Betagte
-Niederuzwil
+8.031
+Seniorenzentrum Uzwil, Sonnmatt
+8.041
+Seniorenzentrum Uzwil, Marienfried
+8.05
 Betreuungs- und Pflegezentrum
-Oberuzwil
 Wolfgang
+8.06
 Wohn- und Pflegeheim Christa
-Oberuzwil
-Alters- und Pflegeheim Rosengarten Rossrüti
+8.07
+Alters- und Pflegeheim Rosengarten
+8.08
 Dörfli Seniorenwohnsitz AG
-Schwarzenbach
+8.09
 Alterszentrum Sonnenhof
-Wil
+8.10
 Pflegezentrum Fürstenau Wil
-Wil
+8.11
 Pflegeheim Eggfeld
-Wil
+8.12
 Pflegewohnung Flurhofstrasse 5
-Wil
-Pflegewohnung Bergholzstrasse 16 a Wil
+8.13
+Pflegewohnung Bergholzstrasse 16 a
+8.14
 Altersheim Lindenbaum
-Züberwangen
+
+1
+
+Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+
+Standort
+
+Plätze
+
+Degersheim
+Flawil
+Niederuzwil
+Niederuzwil
 
 60
-
-8
-Wahlkreis Wil
-8.01
-8.02
-8.03
-8.04
-8.05
-8.06
-8.07
-8.08
-8.09
-8.10
-8.11
-8.12
-8.13
-8.14
-
-1 Im Amtsblatt veröffentlicht am 2. Januar 2012, ABl 2012, 22 ff.; in
-Vollzug ab 1. Januar2012.
-2 SR 832.10.
-3 SR 832.104.
-4 SR 832.112.31.
-5 SR 832.112.31.
-6 nGS 43-137 (sGS 381.181).
-7 SR 832.10.
-
 120
 120
 55
+
+Oberuzwil
+Oberuzwil
+Rossrüti
+Schwarzenbach
+Wil
+Wil
+Wil
+Wil
+Wil
+Züberwangen
+
 46
 34
 18
