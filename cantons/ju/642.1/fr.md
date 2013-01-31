@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "642.1"
 title: "Loi sur l'impôt de succession et de donation"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/49316/fr"
+version: "2013-02-01"
+source: "https://www.lexfind.ch/tolv/49318/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9305"
 format: "pdf"
 ---
@@ -199,7 +199,11 @@ de la loi d'impôt3).10)
 3
 
 642.1
+1bis
 
+Sont également exonérées de l'impôt de succession et de donation les
+nouvelles entreprises innovantes bénéficiant du statut "NEI" en vertu de la loi
+du 21 novembre 2012 concernant les nouvelles entreprises innovantes12).11)
 2
 
 Les collectivités publiques et les personnes morales sises hors du Canton
@@ -254,7 +258,6 @@ officielle.
 
 Toutefois, les immeubles agricoles et sylvicoles sont estimés à la valeur de
 rendement.
-
 4
 
 642.1
@@ -784,6 +787,11 @@ l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 10)
 Nouvelle teneur selon le ch. I de la loi du 12 décembre 2012, en vigueur depuis le
 1er janvier 2013
+11)
+Introduit par l'article 7, alinéa 3, de la loi du 21 novembre 2012 concernant les nouvelles
+entreprises innovantes, en vigueur depuis le 1er février 2013 (RSJU 901.6)
+12)
+RSJU 901.6
 2)
 
 13
