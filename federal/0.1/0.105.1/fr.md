@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Protocole facultatif du 18 décembre 2002 se rapportant à la Convention contre la torture et autres peines ou traitements cruels, inhumains ou dégradants"
 lang: "fr"
-version: "2011-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20110928/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20110928-fr-pdf-a.pdf"
+version: "2013-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20130204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20130204-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 20 mars 20091
 Instrument de ratification suisse déposé le 24 septembre 2009
 Entré en vigueur pour la Suisse le 24 octobre 2009
 
-(Etat le 28 septembre 2011)
+(Etat le 4 février 2013)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -49,7 +49,7 @@ facultatif se rapportant à la Convention, visant à mettre en place un système
 
 RO 2009 5449; FF 2007 261
 1
-Art. 1 al. 1 de l'AF du 20 mars 2009 (RO 2009 5443).
+Art. 1 al. 1 de l’AF du 20 mars 2009 (RO 2009 5443).
 2
 RS 0.105
 
@@ -57,7 +57,7 @@ RS 0.105
 
 0.105.1
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 convaincus que la protection des personnes privées de liberté contre la torture et
 autres peines ou traitements cruels, inhumains ou dégradants peut être renforcée par
@@ -135,7 +135,7 @@ en toute indépendance et impartialité et doivent être disponibles pour exerce
 
 0.105.1
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 Art. 6
 1. Chaque Etat partie peut désigner, conformément au par. 2 ci-après, deux candidats au plus, possédant les qualifications et satisfaisant aux exigences énoncées à
@@ -258,7 +258,7 @@ réunion du Sous-Comité de la prévention. Après sa première réunion, le Sou
 
 0.105.1
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 rieur. Les sessions du Sous-Comité de la prévention et du Comité contre la torture
 ont lieu simultanément au moins une fois par an.
@@ -379,7 +379,7 @@ La liberté de choisir les lieux qu’il visitera et les personnes qu’il renco
 
 0.105.1
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 2. Il ne peut être fait objection à la visite d’un lieu de détention déterminé que pour
 des raisons pressantes et impérieuses liées à la défense nationale, à la sécurité publique, à des catastrophes naturelles ou à des troubles graves là où la visite doit avoir
@@ -475,7 +475,7 @@ L’accès à tous les lieux de détention et à leurs installations et équipem
 
 0.105.1
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 d)
 
@@ -560,7 +560,7 @@ chaque instrument de ratification ou d’adhésion.
 
 0.105.1
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 Art. 28
 1. Le présent Protocole entrera en vigueur le trentième jour suivant la date du dépôt
@@ -644,7 +644,7 @@ RS 0.192.120.1
 
 0.105.1
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 Art. 36
 Lorsqu’ils se rendent dans un Etat partie, les membres du Sous-Comité de la prévention doivent, sans préjudice des dispositions et des buts du présent Protocole ni des
@@ -672,7 +672,7 @@ Prot. facultatif
 
 0.105.1
 
-Champ d’application le 28 septembre 20117
+Champ d’application le 4 février 20137
 Etats parties
 
 Ratification
@@ -682,6 +682,7 @@ Albanie
 Allemagne*
 Argentine
 Arménie
+Autriche
 Azerbaïdjan*
 Bénin
 Bolivie
@@ -704,6 +705,7 @@ Gabon
 Géorgie
 Guatemala
 Honduras
+Hongrie*
 Kazakhstan*
 Kirghizistan
 Liban
@@ -714,13 +716,12 @@ Macédoine
 Maldives
 Mali
 Malte
-Maurice
-Mexique
 
 1er octobre
 4 décembre
 15 novembre
 14 septembre
+4 décembre
 28 janvier
 20 septembre
 23 mai
@@ -743,6 +744,7 @@ Mexique
 9 août
 9 juin
 23 mai
+12 janvier
 22 octobre
 29 décembre
 22 décembre
@@ -753,8 +755,6 @@ Mexique
 15 février
 12 mai
 24 septembre
-21 juin
-11 avril
 
 7
 
@@ -764,6 +764,7 @@ Entrée en vigueur
 2008
 2004
 2006 A
+2012
 2009
 2006
 2006
@@ -786,6 +787,7 @@ Entrée en vigueur
 2005 A
 2008
 2006
+2012 A
 2008
 2008 A
 2008 A
@@ -796,13 +798,12 @@ Entrée en vigueur
 2006
 2005
 2003
-2005 A
-2005
 
 22 juin
 3 janvier
 22 juin
 14 octobre
+3 janvier
 27 février
 20 octobre
 22 juin
@@ -825,6 +826,7 @@ Entrée en vigueur
 22 juin
 9 juillet
 22 juin
+11 février
 21 novembre
 28 janvier
 21 janvier
@@ -835,13 +837,12 @@ Entrée en vigueur
 22 juin
 22 juin
 22 juin
-22 juin
-22 juin
 
 2006
 2009
 2006
 2006
+2013
 2009
 2006
 2006
@@ -864,6 +865,7 @@ Entrée en vigueur
 2006
 2008
 2006
+2012
 2008
 2009
 2009
@@ -874,10 +876,8 @@ Entrée en vigueur
 2006
 2006
 2006
-2006
-2006
 
-RO 2009 5463, 2010 6407 et 2011 4555.
+RO 2009 5463, 2010 6407, 2011 4555 et 2013 697.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -885,15 +885,19 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.105.1
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Maurice
+Mauritanie
+Mexique
 Moldova
 Monténégro*
+Nauru
 Nicaragua
 Nigéria
 Nouvelle-Zélandea
@@ -902,7 +906,9 @@ Panama
 Paraguay
 Pays-Basb
 Pérou
+Philippines*
 Pologne
+Portugal
 République tchèque
 Roumanie*
 Royaume-Uni
@@ -913,11 +919,16 @@ Suède
 Suisse
 Togo
 Tunisie
+Turquie
 Ukraine
 Uruguay
 
+21 juin
+3 octobre
+11 avril
 24 juillet
 6 mars
+24 janvier
 25 février
 27 juillet
 14 mars
@@ -926,7 +937,9 @@ Uruguay
 2 décembre
 28 septembre
 14 septembre
+17 avril
 14 septembre
+15 janvier
 10 juillet
 2 juillet
 10 décembre
@@ -937,6 +950,7 @@ Uruguay
 24 septembre
 20 juillet
 29 juin
+27 septembre
 19 septembre
 8 décembre
 
@@ -949,8 +963,12 @@ b
 
 Entrée en vigueur
 
+2005 A
+2012
+2005
 2006
 2009
+2013 A
 2009
 2009 A
 2007
@@ -959,7 +977,9 @@ Entrée en vigueur
 2005
 2010
 2006 A
+2012 A
 2005
+2013
 2006
 2009
 2003
@@ -970,11 +990,16 @@ Entrée en vigueur
 2009
 2010
 2011 A
+2011
 2006
 2005
 
+22 juin
+2 novembre
+22 juin
 23 août
 5 avril
+23 février
 27 mars
 26 août
 13 avril
@@ -983,7 +1008,9 @@ Entrée en vigueur
 22 juin
 28 octobre
 14 octobre
+17 mai
 22 juin
+14 février
 9 août
 1er août
 22 juin
@@ -994,19 +1021,24 @@ Entrée en vigueur
 24 octobre
 19 août
 29 juillet
+27 octobre
 19 octobre
 22 juin
 
 Réserves et déclarations
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Le protocole ne s’applique pas à Tokélaou.
 Pour le Royaume en Europe.
 
 2006
+2012
+2006
+2006
 2009
+2013
 2009
 2009
 2007
@@ -1015,7 +1047,9 @@ Pour le Royaume en Europe.
 2006
 2010
 2006
+2012
 2006
+2013
 2006
 2009
 2006
@@ -1025,6 +1059,7 @@ Pour le Royaume en Europe.
 2006
 2009
 2010
+2011
 2011
 2006
 2006
