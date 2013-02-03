@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Fakultativprotokoll vom 18. Dezember 2002 zum Übereinkommen gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe"
 lang: "de"
-version: "2011-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20110928/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20110928-de-pdf-a.pdf"
+version: "2013-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20130204/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20130204-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 20092
 Schweizerische Ratifikationsurkunde hinterlegt am 24. September 2009
 In Kraft getreten für die Schweiz am 24. Oktober 2009
 
-(Stand am 28. September 2011)
+(Stand am 4. Februar 2013)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -643,7 +643,7 @@ Strafe. Fakultativprot.
 
 0.105.1
 
-Geltungsbereich am 28. September 20118
+Geltungsbereich am 4. Februar 20138
 Vertragsstaaten
 
 Ratifikation
@@ -684,11 +684,10 @@ Luxemburg
 Malediven
 Mali
 Malta
+Mauretanien
 Mauritius
 Mazedonien
 Mexiko
-Moldau
-Montenegro*
 
 1. Oktober
 2003 B
@@ -741,16 +740,14 @@ Montenegro*
 12. Mai
 2005
 24. September 2003
+3. Oktober
+2012
 21. Juni
 2005 B
 13. Februar
 2009
 11. April
 2005
-24. Juli
-2006
-6. März
-2009
 
 22. Juni
 2006
@@ -814,20 +811,19 @@ Montenegro*
 2006
 22. Juni
 2006
+2. November 2012
 22. Juni
 2006
 15. März
 2009
 22. Juni
 2006
-23. August
-2006
-5. April
-2009
 
 8
 
-AS 2009 5463, 2010 6407 und 2011 4555. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 2009 5449, 2010 6407, 2011 4555 und 2013 697.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 15
 
@@ -842,15 +838,21 @@ Beitritt (B)
 
 Inkrafttreten
 
+Moldau
+Montenegro*
+Nauru
 Neuseelanda
 Nicaragua
 Niederlandeb
 Nigeria
+Österreich
 Pakistan
 Panama
 Paraguay
 Peru
+Philippinen*
 Polen
+Portugal
 Rumänien*
 Schweden
 Schweiz
@@ -861,11 +863,19 @@ Spanien
 Togo
 Tschechische Republik
 Tunesien
+Türkei
 Ukraine
+Ungarn*
 Uruguay
 Vereinigtes Königreich
 Zypern
 
+24. Juli
+2006
+6. März
+2009
+24. Januar
+2013 B
 14. März
 2007
 25. Februar
@@ -873,13 +883,18 @@ Zypern
 28. September 2010
 27. Juli
 2009 B
+4. Dezember 2012
 5. Juli
 2011
 2. Juni
 2011
 2. Dezember 2005
 14. September 2006 B
+17. April
+2012 B
 14. September 2005
+15. Januar
+2013
 2. Juli
 2009
 14. September 2005
@@ -897,12 +912,21 @@ Zypern
 2006
 29. Juni
 2011 B
+27. September 2011
 19. September 2006
+12. Januar
+2012 B
 8. Dezember 2005
 10. Dezember 2003
 29. April
 2009
 
+23. August
+2006
+5. April
+2009
+23. Februar
+2013
 13. April
 2007
 27. März
@@ -911,6 +935,8 @@ Zypern
 2010
 26. August
 2009
+3. Januar
+2013
 4. August
 2011
 2. Juli
@@ -919,8 +945,12 @@ Zypern
 2006
 14. Oktober
 2006
+17. Mai
+2012
 22. Juni
 2006
+14. Februar
+2013
 1. August
 2009
 22. Juni
@@ -940,8 +970,12 @@ Zypern
 2006
 29. Juli
 2011
+27. Oktober
+2011
 19. Oktober
 2006
+11. Februar
+2012
 22. Juni
 2006
 22. Juni
@@ -949,17 +983,16 @@ Zypern
 29. Mai
 2009
 
+*
+
 a
 b
 
-*
-
 16
 
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Protokoll gilt nicht für Tokelau.
 Für das Königreich in Europa.
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
