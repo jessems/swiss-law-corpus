@@ -4,8 +4,8 @@ sr: "0.672.916.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/17"
 title: "Abkommen vom 13. April 2012 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Zusammenarbeit in den Bereichen Steuern und Finanzmarkt (mit Anhang, Schlussakte und Niederschrift)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/17/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-17-20130101-de-pdf-a.pdf"
+version: "2013-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/17/20130205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-17-20130205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -43,8 +43,7 @@ Inhalt und Zweck
 
 1. Mit diesem Abkommen soll durch bilaterale Zusammenarbeit der Vertragsstaaten
 die effektive Besteuerung der betroffenen Personen in der Republik Österreich
-sichergestellt werden. Die Vertragsstaaten sind sich einig, dass die in diesem
-Abkommen vereinbarte bilaterale Zusammenarbeit in ihrer Wirkung dem automatischen Informationsaustausch im Bereich der Kapitaleinkünfte dauerhaft gleichkommt.
+sichergestellt werden. Die Vertragsstaaten sind sich einig, dass die in diesem Abkommen vereinbarte bilaterale Zusammenarbeit in ihrer Wirkung dem automatischen Informationsaustausch im Bereich der Kapitaleinkünfte dauerhaft gleichkommt.
 
 AS 2013 97; BBl 2012 5307
 1
@@ -65,13 +64,12 @@ Vermögenswerte bei einer schweizerischen Zahlstelle von in der Republik
 b)
 
 auf Erträgen und Gewinnen aus Vermögenswerten bei einer schweizerischen
-Zahlstelle wird von in der Republik Österreich ansässigen betroffenen Personen nach den Regelungen dieses Abkommens eine abgeltende Steuer
-erhoben;
+Zahlstelle wird von in der Republik Österreich ansässigen betroffenen Personen nach den Regelungen dieses Abkommens eine abgeltende Steuer erhoben;
 
 c)
 
-die Schweiz kann von der Republik Österreich nach Massgabe dieses
-Abkommens die Einführung von Massnahmen zur Sicherung der Besteuerung von in der Schweiz ansässigen Personen verlangen in Bezug auf Kapitalerträge, die bei Zahlstellen in der Republik Österreich erzielt werden.
+die Schweiz kann von der Republik Österreich nach Massgabe dieses Abkommens die Einführung von Massnahmen zur Sicherung der Besteuerung
+von in der Schweiz ansässigen Personen verlangen in Bezug auf Kapitalerträge, die bei Zahlstellen in der Republik Österreich erzielt werden.
 
 3. Ungeachtet sonstiger Bestimmungen findet dieses Abkommen keine Anwendung
 auf Erträge oder Gewinne, von denen in Anwendung des Abkommens vom
@@ -125,11 +123,9 @@ e)
 
 bedeutet der Ausdruck «schweizerische Zahlstelle» Banken nach dem
 schweizerischen Bankengesetz vom 8. November 19343 und Wertpapierhändler nach dem Börsengesetz vom 24. März 19954.
-Als schweizerische Zahlstelle gelten ebenfalls in der Schweiz ansässige
-beziehungsweise errichtete natürliche und juristische Personen, Personengesellschaften und Betriebsstätten ausländischer Gesellschaften, die im
+Als schweizerische Zahlstelle gelten ebenfalls in der Schweiz ansässige beziehungsweise errichtete natürliche und juristische Personen, Personengesellschaften und Betriebsstätten ausländischer Gesellschaften, die im
 Rahmen ihrer Geschäftstätigkeit regelmässig Vermögenswerte von Dritten
-entgegennehmen, halten, anlegen, übertragen oder lediglich Erträge nach
-Artikel 17 Absatz 1 leisten oder absichern.
+entgegennehmen, halten, anlegen, übertragen oder lediglich Erträge nach Artikel 17 Absatz 1 leisten oder absichern.
 Für die Zwecke von Teil 3 dieses Abkommens werden Personen, die Dividenden oder Zinsen direkt an ihre Beteiligten oder Gläubiger zahlen, allein
 durch diesen Umstand nicht zur Zahlstelle, sofern die Summe der jährlich
 bezahlten Dividenden und Zinsen einen Betrag von 1 Million Schweizer
@@ -137,9 +133,8 @@ Franken nicht übersteigt;
 
 f)
 
-bedeutet der Ausdruck «Vermögenswerte» die bei schweizerischen Zahlstellen auf Konten oder Depots verbuchten Vermögen. Nicht als Vermögenswerte gelten Inhalte von Schrankfächern und Versicherungsverträge, die
-regulatorisch der schweizerischen Finanzmarktaufsicht unterstellt sind, ausgenommen Vermögenswerte, die von einer Lebensversicherungsgesellschaft
-für einen Versicherungsnehmer im Zusammenhang mit einem individualisiert verwalteten Vermögen in Verbindung mit einem minimalen Versicherungsschutz und Aus- oder Rückzahlungsbedingungen, die nicht auf Tod,
+bedeutet der Ausdruck «Vermögenswerte» die bei schweizerischen Zahlstellen auf Konten oder Depots verbuchten Vermögen. Nicht als Vermögenswerte gelten Inhalte von Schrankfächern und Versicherungsverträge, die regulatorisch der schweizerischen Finanzmarktaufsicht unterstellt sind,
+ausgenommen Vermögenswerte, die von einer Lebensversicherungsgesellschaft für einen Versicherungsnehmer im Zusammenhang mit einem individualisiert verwalteten Vermögen in Verbindung mit einem minimalen Versicherungsschutz und Aus- oder Rückzahlungsbedingungen, die nicht auf Tod,
 Invalidität oder Krankheit beschränkt sind, gehalten werden (nachfolgend
 «Lebensversicherungsmantel» genannt);
 
@@ -150,8 +145,7 @@ dem Vermögenswerte nach Buchstabe f verbucht sind;
 
 h)
 
-bezieht sich der Ausdruck «betroffene Person» auf eine in der Republik
-Österreich ansässige natürliche Person, die:
+bezieht sich der Ausdruck «betroffene Person» auf eine in der Republik Österreich ansässige natürliche Person, die:
 als Vertragspartner einer schweizerischen Zahlstelle Konto- oder Depotinhaber sowie nutzungsberechtigte Person der entsprechenden Vermögenswerte ist; oder
 nach den von einer schweizerischen Zahlstelle gestützt auf die geltenden
 schweizerischen Sorgfaltspflichten und unter Berücksichtigung sämtlicher
@@ -180,12 +174,10 @@ einer anderen natürlichen Person über ein Konto oder Depot bei einer
 schweizerischen Zahlstelle.
 
 Eine Sitzgesellschaft gilt ausnahmsweise als nutzungsberechtigte Person,
-wenn der Nachweis erbracht ist, dass sie nach dem Recht des Ortes ihrer
-Errichtung oder der tatsächlichen Verwaltung selbst effektiv besteuert wird
+wenn der Nachweis erbracht ist, dass sie nach dem Recht des Ortes ihrer Errichtung oder der tatsächlichen Verwaltung selbst effektiv besteuert wird
 oder nach dem österreichischen Recht als intransparent bezüglich ihres Einkommens gilt.
-Eine in der Republik Österreich ansässige natürliche Person gilt nicht als
-betroffene Person hinsichtlich Vermögenswerten von Personenverbindungen, Vermögenseinheiten, Trusts oder Stiftungen, wenn keine feststehende
-wirtschaftliche Berechtigung an solchen Vermögenswerten besteht.
+Eine in der Republik Österreich ansässige natürliche Person gilt nicht als betroffene Person hinsichtlich Vermögenswerten von Personenverbindungen,
+Vermögenseinheiten, Trusts oder Stiftungen, wenn keine feststehende wirtschaftliche Berechtigung an solchen Vermögenswerten besteht.
 Die nutzungsberechtigte Person eines Lebensversicherungsmantels gilt nicht
 als betroffene Person, wenn die Versicherungsgesellschaft gegenüber der
 schweizerischen Zahlstelle darlegt, dass die steuerlichen Voraussetzungen
@@ -204,8 +196,7 @@ Feststellung der Identität der betroffenen Person. Kann die schweizerische
 Zahlstelle die betroffene Person nicht feststellen, so behandelt sie die fragliche natürliche Person als die betroffene Person.
 In den Fällen der Gesamtrechtsnachfolge tritt der Rechtsnachfolger an die
 Stelle der betroffenen Person.
-Ist zumindest eine betroffene Person an einer Kollektivbeziehung oder
-einem Gemeinschaftskonto beteiligt, so sind die Vermögenswerte der betroffenen Person zuzurechnen. Dies gilt nicht, wenn die schweizerische Zahlstelle sämtliche beteiligten Personen bestimmen kann. In diesem Fall ist eine
+Ist zumindest eine betroffene Person an einer Kollektivbeziehung oder einem Gemeinschaftskonto beteiligt, so sind die Vermögenswerte der betroffenen Person zuzurechnen. Dies gilt nicht, wenn die schweizerische Zahlstelle sämtliche beteiligten Personen bestimmen kann. In diesem Fall ist eine
 Aufteilung der Vermögenswerte gemäss der Anzahl der Vertragspartner
 vorzunehmen («nach Köpfen») und die Abrechnung entsprechend auszugestalten, es sei denn, die schweizerische Zahlstelle ist über eine abweichende Berechtigungsquote informiert und dokumentiert sie entsprechend.
 Ist zumindest eine betroffene Person an einer Personengesellschaft beteiligt,
@@ -242,8 +233,7 @@ bedeuten die Ausdrücke:
 – «StGB» das österreichische Strafgesetzbuch,
 – «VStG» das schweizerische Bundesgesetz vom 13. Oktober 19655 über
 die Verrechnungssteuer.
-Soweit in diesem Abkommen auf eine Gesetzesbestimmung eines Vertragsstaates verwiesen wird, ist die im Zeitpunkt der Unterzeichnung dieses
-Abkommens geltende Fassung massgeblich.
+Soweit in diesem Abkommen auf eine Gesetzesbestimmung eines Vertragsstaates verwiesen wird, ist die im Zeitpunkt der Unterzeichnung dieses Abkommens geltende Fassung massgeblich.
 
 Art. 3
 
@@ -352,8 +342,7 @@ der neuen schweizerischen Zahlstelle auf Anfrage zu übermitteln.
 3. Waren die Vermögenswerte gemäss der Mitteilung nach Absatz 1 am Stichtag 2
 bei einer schweizerischen Zahlstelle verbucht und besteht beim Inkrafttreten dieses
 Abkommens die Kundenbeziehung zu dieser schweizerischen Zahlstelle weiterhin,
-so führt die neue schweizerische Zahlstelle für die bei ihr verbuchten Vermögenswerte der betroffenen Person keine weiteren Massnahmen nach Teil 2 dieses
-Abkommens durch.
+so führt die neue schweizerische Zahlstelle für die bei ihr verbuchten Vermögenswerte der betroffenen Person keine weiteren Massnahmen nach Teil 2 dieses Abkommens durch.
 4. Waren die Vermögenswerte gemäss der Mitteilung nach Absatz 1 am Stichtag 2
 nicht bei einer schweizerischen Zahlstelle verbucht, so führt die neue schweizerische
 Zahlstelle für die bei ihr verbuchten Vermögenswerte der betroffenen Person keine
@@ -413,8 +402,7 @@ schweizerische Zahlstelle die Umrechnung zum Devisentagesfixkurs publiziert
 durch die SIX Telekurs AG an den für die Berechnung massgebenden Stichtagen
 vor. Die Weiterleitung durch die zuständige schweizerische Behörde an die zuständige österreichische Behörde erfolgt ebenfalls in Euro.
 6. Mit der vollständigen Gutschrift der Einmalzahlung auf dem bei der schweizerischen Zahlstelle dafür eingerichteten Abwicklungskonto gelten die österreichischen
-Erbschaftssteuer- und Schenkungssteueransprüche und die Ansprüche auf die
-gemeinschaftlichen Bundesabgaben gemäss Paragraph 8 Absatz 1 erster Satz erster
+Erbschaftssteuer- und Schenkungssteueransprüche und die Ansprüche auf die gemeinschaftlichen Bundesabgaben gemäss Paragraph 8 Absatz 1 erster Satz erster
 und dritter Fall des österreichischen Finanzausgleichsgesetzes 2008, die auf den –
 auf den entsprechenden Konten und Depots verbuchten – Vermögenswerten entstanden sind, als abgegolten. Der im Zeitpunkt des Inkrafttretens dieses Abkommens
 von der Abgeltungswirkung erfasste Betrag im Konto oder Depot entspricht dem
@@ -459,8 +447,7 @@ aus der Republik Österreich abgeflossen sind, findet insoweit Satz 1 keine Anwe
 gilt als Vorauszahlung im Sinne von Paragraph 45 EStG für den Veranlagungszeitraum 2013; Paragraph 46 Absatz 2 EStG ist nicht anwendbar.
 7. Die Steueransprüche, die vor dem Stichtag 1 entstanden sind, gelten im selben
 Umfang wie die in Absatz 6 genannten Steueransprüche als abgegolten.
-8. Die Abgeltungswirkung nach den Absätzen 6 und 7 erstreckt sich auf alle
-Gesamtschuldner nach der österreichischen Bundesabgabeordnung.
+8. Die Abgeltungswirkung nach den Absätzen 6 und 7 erstreckt sich auf alle Gesamtschuldner nach der österreichischen Bundesabgabeordnung.
 9. Die Abgeltungswirkung nach den Absätzen 6 bis 8 tritt nicht ein, soweit:
 a)
 
@@ -472,9 +459,8 @@ b)
 
 im Zeitpunkt der Unterzeichnung dieses Abkommens den nach österreichischem Recht zuständigen Behörden konkrete Hinweise auf nicht versteuerte
 Vermögenswerte der betroffenen Person auf Konten und Depots bei einer
-schweizerischen Zahlstelle vorlagen und dies der betroffenen Person
-bekannt war oder diesbezüglich Verfolgungshandlungen (Paragraph 29
-Absatz 3 Buchstabe a FinStrG) wegen eines Finanzvergehens gesetzt worden sind.
+schweizerischen Zahlstelle vorlagen und dies der betroffenen Person bekannt war oder diesbezüglich Verfolgungshandlungen (Paragraph 29 Absatz 3 Buchstabe a FinStrG) wegen eines Finanzvergehens gesetzt worden
+sind.
 
 In diesen Fällen wird eine geleistete Einmalzahlung von der nach österreichischem
 Recht zuständigen österreichischen Behörde als freiwillige Zahlung auf die geschuldeten Steuern der betroffenen Person behandelt. Paragraph 214 Absatz 1 BAO gilt
@@ -587,8 +573,7 @@ erhoben wird.
 Zahlstelle eintritt.
 3. Besteht beim Inkrafttreten bei der schweizerischen Zahlstelle ein Konto oder ein
 Depot einer betroffenen Person und kann eine Einmalzahlung aufgrund fehlender
-flüssiger Mittel nicht vollständig erhoben werden, so muss die schweizerische Zahlstelle die betroffene Person entsprechend Artikel 9 melden. Eine schriftliche
-Ermächtigung durch die betroffene Person ist in diesem Fall nicht erforderlich.
+flüssiger Mittel nicht vollständig erhoben werden, so muss die schweizerische Zahlstelle die betroffene Person entsprechend Artikel 9 melden. Eine schriftliche Ermächtigung durch die betroffene Person ist in diesem Fall nicht erforderlich.
 Art. 12
 
 Versäumte Identifizierung einer betroffenen Person
@@ -649,9 +634,10 @@ Art. 15
 
 Zielstaaten abgezogener Vermögenswerte
 
-Die zuständige schweizerische Behörde teilt der zuständigen österreichischen
-Behörde innerhalb von zwölf Monaten nach dem Stichtag 3 die gemessen am Volumen der Vermögenswerte zehn wichtigsten Staaten oder Territorien in der Reihenfolge ihrer Wichtigkeit mit, wohin diejenigen betroffenen Personen, die ihr Konto
-oder Depot zwischen der Unterzeichnung und dem Inkrafttreten dieses Abkommens
+Die zuständige schweizerische Behörde teilt der zuständigen österreichischen Behörde innerhalb von zwölf Monaten nach dem Stichtag 3 die gemessen am Volumen
+der Vermögenswerte zehn wichtigsten Staaten oder Territorien in der Reihenfolge
+ihrer Wichtigkeit mit, wohin diejenigen betroffenen Personen, die ihr Konto oder
+Depot zwischen der Unterzeichnung und dem Inkrafttreten dieses Abkommens
 aufgelöst haben, die Vermögenswerte der saldierten Konten und Depots überwiesen
 haben. Die Mitteilung enthält zudem die Anzahl betroffener Personen pro Staat
 respektive Territorium. Die gestützt auf diesen Artikel erhobenen und mitgeteilten
@@ -716,8 +702,7 @@ Art. 18
 Steuersatzänderungen
 
 1. Die zuständige österreichische Behörde informiert die zuständige schweizerische
-Behörde schriftlich über Steuersatzänderungen im österreichischen Recht, die
-Erträge betreffen, welche nach Teil 3 dieses Abkommens besteuert werden.
+Behörde schriftlich über Steuersatzänderungen im österreichischen Recht, die Erträge betreffen, welche nach Teil 3 dieses Abkommens besteuert werden.
 2. Steuersätze, die nach Unterzeichnung dieses Abkommens im österreichischen
 Recht geändert werden, finden zeitgleich Anwendung auf die Besteuerung der
 entsprechenden Erträge unter diesem Abkommen, sofern die zuständige schweizerische Behörde innerhalb von 30 Tagen, nachdem sie die Mitteilung der zuständigen
@@ -826,10 +811,8 @@ c)
 bei sonstigen Einkünften nach Artikel 17 Absatz 1 Buchstabe c:
 (i) im Falle sonstiger Einkünfte nach Artikel 25 Buchstabe a: auf dem
 Bruttobetrag der gezahlten oder gutgeschriebenen sonstigen Einkünfte,
-(ii) im Falle sonstiger Einkünfte nach Artikel 25 Buchstabe b: auf dem
-Betrag der dort bezeichneten sonstigen Einkünfte,
-(iii) im Falle sonstiger Einkünfte nach Artikel 25 Buchstabe c: auf dem
-Betrag der dort bezeichneten Erträge;
+(ii) im Falle sonstiger Einkünfte nach Artikel 25 Buchstabe b: auf dem Betrag der dort bezeichneten sonstigen Einkünfte,
+(iii) im Falle sonstiger Einkünfte nach Artikel 25 Buchstabe c: auf dem Betrag der dort bezeichneten Erträge;
 
 d)
 
@@ -846,9 +829,9 @@ nicht bekannt, wann die Anschaffung erfolgt ist, so wird die Steuer auf
 (iii) Überträgt die betroffene Person Vermögenswerte auf ein Konto oder
 Depot eines Dritten, so stellt dies eine Veräusserung dar.
 
-2. Negative Erträge nach Artikel 17 Absatz 1 sind mit innerhalb des gleichen
-Kalenderjahres bei der gleichen schweizerischen Zahlstelle erzielten positiven
-Erträgen zu verrechnen. Auf Antrag der betroffenen Person erteilt die schweizerische Zahlstelle über die Höhe des verbleibenden Verlustes am Ende eines Kalenderjahres eine Bescheinigung nach festgelegtem Muster.
+2. Negative Erträge nach Artikel 17 Absatz 1 sind mit innerhalb des gleichen Kalenderjahres bei der gleichen schweizerischen Zahlstelle erzielten positiven Erträgen
+zu verrechnen. Auf Antrag der betroffenen Person erteilt die schweizerische Zahlstelle über die Höhe des verbleibenden Verlustes am Ende eines Kalenderjahres eine
+Bescheinigung nach festgelegtem Muster.
 Art. 23
 
 Definition der Zinserträge
@@ -867,8 +850,7 @@ Zinsen, die von schweizerischen Zahlstellen zugunsten der betroffenen
 Person auf Treuhandkonten gezahlt werden, unabhängig davon, ob sie
 hypothekarisch gesichert sind oder nicht und ob sie ein Recht auf Beteiligung am Gewinn des Schuldners beinhalten oder nicht (Zinsen aus
 Genussrechten). Dies schliesst insbesondere Erträge aus Staatspapieren,
-Anleihen und Schuldverschreibungen einschliesslich der mit diesen
-Papieren, Anleihen oder Schuldverschreibungen verbundenen Prämien
+Anleihen und Schuldverschreibungen einschliesslich der mit diesen Papieren, Anleihen oder Schuldverschreibungen verbundenen Prämien
 und Gewinne ein, nicht aber Zinsen von Darlehen zwischen natürlichen Personen, die nicht im Rahmen ihrer Geschäftstätigkeit handeln.
 Zuschläge für verspätete Zahlungen gelten nicht als Zinserträge,
 (ii) vereinnahmte Optionsprämien (Stillhalterprämien);
@@ -892,8 +874,7 @@ ausgeschüttet oder thesauriert werden von:
 (ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
 Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
-(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
-errichteten Organismen für gemeinsame Anlagen,
+(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds;
 
 d)
@@ -904,8 +885,7 @@ Anteilen an den nachstehend aufgeführten Einrichtungen realisiert werden:
 (ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
 Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
-(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
-errichteten Organismen für gemeinsame Anlagen,
+(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds.
 
 2. Liegen einer schweizerischen Zahlstelle keine Informationen über den Anteil der
@@ -938,8 +918,7 @@ Doppelbesteuerung
 (ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
 Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
-(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
-errichteten Organismen für gemeinsame Anlagen,
+(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds;
 c)
 
@@ -951,8 +930,7 @@ Anteilen an den nachstehend aufgeführten Einrichtungen realisiert werden:
 (ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
 Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
-(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
-errichteten Organismen für gemeinsame Anlagen,
+(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds.
 Definition der sonstigen Einkünfte
 
@@ -974,8 +952,7 @@ laufende sonstige Einkünfte, die ausgeschüttet oder thesauriert werden von:
 (ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
 Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
-(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
-errichteten Organismen für gemeinsame Anlagen,
+(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds;
 
 c)
@@ -992,8 +969,7 @@ Abk. mit Österreich
 
 Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
-(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
-errichteten Organismen für gemeinsame Anlagen,
+(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds.
 Art. 26
 
@@ -1003,24 +979,19 @@ Für die Zwecke dieses Abkommens gelten als «Veräusserungsgewinne»:
 a)
 
 der Gewinn aus der Veräusserung von Anteilen an Körperschaften, Dividenden- und Zinscoupons, Darlehensverhältnissen, Ansprüchen aus Versicherungsverhältnissen und sonstigen Kapitalforderungen. Ebenfalls als
-Veräusserungsgewinn gilt der Gewinn aus strukturierten respektive als
-Termingeschäft ausgestalteten Finanzinstrumenten sowie der Differenzausgleich oder der durch den Wert einer veränderlichen Bezugsgrösse bestimmte Geldbetrag oder Vorteil, den die betroffene Person bei einem Termingeschäft erlangt. Als Veräusserung gilt auch die Einlösung, Rückzahlung,
-Abtretung oder die Einlage in eine Kapitalgesellschaft;
+Veräusserungsgewinn gilt der Gewinn aus strukturierten respektive als Termingeschäft ausgestalteten Finanzinstrumenten sowie der Differenzausgleich oder der durch den Wert einer veränderlichen Bezugsgrösse bestimmte Geldbetrag oder Vorteil, den die betroffene Person bei einem
+Termingeschäft erlangt. Als Veräusserung gilt auch die Einlösung, Rückzahlung, Abtretung oder die Einlage in eine Kapitalgesellschaft;
 
 b)
 
-direkte oder über eine Einrichtung nach Artikel 4 Absatz 2 der Richtlinie
-erzielte Veräusserungsgewinne, die ausgeschüttet oder thesauriert werden
-von:
+direkte oder über eine Einrichtung nach Artikel 4 Absatz 2 der Richtlinie erzielte Veräusserungsgewinne, die ausgeschüttet oder thesauriert werden von:
 (i) in einem Mitgliedstaat der Europäischen Union niedergelassenen Organismen für gemeinsame Anlagen,
 (ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
 Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
-(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
-errichteten Organismen für gemeinsame Anlagen,
+(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds,
-thesaurierte Veräusserungsgewinne unterliegen nur zu 60 Prozent der
-Besteuerung;
+thesaurierte Veräusserungsgewinne unterliegen nur zu 60 Prozent der Besteuerung;
 
 c)
 
@@ -1030,9 +1001,9 @@ Anteilen an den nachstehend aufgeführten Einrichtungen realisiert werden:
 (ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
 Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
-(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
-errichteten Organismen für gemeinsame Anlagen,
+(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds.
+
 19
 
 0.672.916.33
@@ -1047,9 +1018,7 @@ erhobene Steuer jeweils spätestens zwei Monate nach dem Ende des Steuerjahres d
 Schweiz an die zuständige schweizerische Behörde. Die Deklaration erfolgt mittels
 einer gesonderten Aufstellung der Steuerbeträge nach Artikel 17 Absätze 1 und 2.
 2. Die zuständige schweizerische Behörde leitet diese Steuer jeweils spätestens drei
-Monate nach dem Ende des Steuerjahres der Schweiz in einer Zahlung an die
-zuständige österreichische Behörde weiter, wobei die zuständige schweizerische
-Behörde eine Bezugsprovision von 0,1 Prozent behält.
+Monate nach dem Ende des Steuerjahres der Schweiz in einer Zahlung an die zuständige österreichische Behörde weiter, wobei die zuständige schweizerische Behörde eine Bezugsprovision von 0,1 Prozent behält.
 3. Die Steuerbeträge nach Artikel 17 Absätze 1 und 2 werden von den schweizerischen Zahlstellen in Euro berechnet, abgezogen und an die zuständige schweizerische Behörde überwiesen. Erfolgt die Konto- oder Depotführung nicht in dieser
 Währung, so nimmt die schweizerische Zahlstelle die Umrechnung zum Devisentagesfixkurs publiziert durch die SIX Telekurs AG an dem für die Berechnung
 massgebenden Stichtag vor. Die zuständige schweizerische Behörde leitet die Steuer
@@ -1100,8 +1069,7 @@ einem Staat oder Territorium ihrer freien Wahl anlegen kann.
 dass einziger oder hauptsächlicher Zweck die Umgehung der Besteuerung von
 Vermögenswerten nach den Bestimmungen dieses Abkommens ist, weder selber
 verwalten noch deren Verwendung unterstützen.
-3. Ungeachtet dessen, dass die betroffene Person Schuldner der Steuer nach Artikel 17 Absatz 1 ist, ist eine schweizerische Zahlstelle, die in Widerspruch zu
-Absatz 2 gehandelt hat, zur Bezahlung eines Betrages in der Höhe der umgangenen
+3. Ungeachtet dessen, dass die betroffene Person Schuldner der Steuer nach Artikel 17 Absatz 1 ist, ist eine schweizerische Zahlstelle, die in Widerspruch zu Absatz 2 gehandelt hat, zur Bezahlung eines Betrages in der Höhe der umgangenen
 Steuer nach Artikel 17 Absätze 1 und 2 an die zuständige schweizerische Behörde
 verpflichtet. Die zuständige schweizerische Behörde leitet diesen Betrag an die
 zuständige österreichische Behörde weiter. Die schweizerische Zahlstelle kann
@@ -1290,8 +1258,8 @@ Anhang I
 
 Berechnung des Steuerbetrages
  2 
-2  K 9 ' K 10 '    
 n
+2  K 9 ' K 10 '    
  1  n
 
  s   K   K b      K r 
@@ -1304,8 +1272,8 @@ SB  max   3  r 8
 
 
 s min  K r
-
 
+
 
 wobei
 K9' = Kr + Kr · r
@@ -1438,8 +1406,7 @@ Die Bevollmächtigten haben die folgenden Erklärungen angenommen, welche dieser
 Schlussakte beigefügt sind:
 1.
 
-Gemeinsame Erklärung der Vertragsstaaten zur Gleichwertigkeit dieses
-Abkommens
+Gemeinsame Erklärung der Vertragsstaaten zur Gleichwertigkeit dieses Abkommens
 
 2.
 
@@ -1463,8 +1430,7 @@ Teil 2 dieses Abkommens
 
 6.
 
-Erklärung der Republik Österreich betreffend den Erwerb entwendeter
-Daten schweizerischer Bankkunden
+Erklärung der Republik Österreich betreffend den Erwerb entwendeter Daten schweizerischer Bankkunden
 
 Unterzeichnet in Bern, am 13. April 2012, in zwei Exemplaren in deutscher Sprache.
 
@@ -1597,8 +1563,8 @@ Abk. mit Österreich
 0.672.916.33
 
 Memorandum
-zu verfahrensrechtlichen Aspekten grenzüberschreitender
-Tätigkeiten im Finanzbereich
+zu verfahrensrechtlichen Aspekten grenzüberschreitender Tätigkeiten
+im Finanzbereich
 
 Präambel
 Die Kontoeröffnung von österreichischen Kunden bei schweizerischen Banken wird
@@ -1613,13 +1579,11 @@ vereinfacht und zeitlich begrenzt, und der Vertrieb von Effektenfonds wird wechs
 Die Kontoeröffnung von Kunden in Österreich bei schweizerischen Banken
 wird wie folgt vereinfacht:
 1.1 Eine schweizerische Bank darf für einen Kunden in Österreich auch
-ohne dessen physische Präsenz ein Konto in der Schweiz eröffnen,
-sowohl wenn der Kunde auf seine eigene Initiative und ohne vorherige
+ohne dessen physische Präsenz ein Konto in der Schweiz eröffnen, sowohl wenn der Kunde auf seine eigene Initiative und ohne vorherige
 Kontaktaufnahme durch die schweizerische Bank handelt als auch
 wenn die Initiative zur Kontoeröffnung von der Bank im Rahmen von
 Ziffer 2 ausgeht.
-1.2 Zur Kontoeröffnung für einen Kunden in Österreich, welcher über
-einen entgeltlichen österreichischen Vermittler an eine schweizerische
+1.2 Zur Kontoeröffnung für einen Kunden in Österreich, welcher über einen entgeltlichen österreichischen Vermittler an eine schweizerische
 Bank vermittelt wurde, benötigt eine schweizerische Bank keine österreichische Konzession (Bewilligung/Lizenz) der FMA.
 
 2.
@@ -1633,9 +1597,8 @@ Banken erforderlich ist.
 
 Das Verfahren zur Erhaltung einer Konzession der FMA (Bewilligung/
 Lizenz) für schweizerische Banken in Österreich wird dahingehend vereinfacht und zeitlich beschränkt, dass:
-a) schweizerische Banken für die Erbringung ihrer Dienstleistungen in
-Österreich eine Konzession erhalten können, welche ihr gesamtes
-Dienstleistungsangebot umfasst («Universalbanken-Lizenz»);
+a) schweizerische Banken für die Erbringung ihrer Dienstleistungen in Österreich eine Konzession erhalten können, welche ihr gesamtes Dienstleistungsangebot umfasst («Universalbanken-Lizenz»);
+
 31
 
 0.672.916.33
@@ -1643,15 +1606,12 @@ b)
 
 Doppelbesteuerung
 
-die Frist für die Entscheidung der FMA über das Erteilen einer Konzession drei Monate ab Antragsstellung und Eingang der vollständigen
-Unterlagen nicht überschreitet und bei längerer Dauer die FMA dies
-gesondert begründen muss.
+die Frist für die Entscheidung der FMA über das Erteilen einer Konzession drei Monate ab Antragsstellung und Eingang der vollständigen Unterlagen nicht überschreitet und bei längerer Dauer die FMA dies gesondert begründen muss.
 
 4.
 
 Es wird anerkannt, dass die Rechtsgrundlagen der österreichischen und
-schweizerischen Effektenfonds entsprechend dem europäischen Rechtsrahmen gestaltet sind (UCITS-Konformität). Damit wird der Vertrieb der
-österreichischen Kapitalanlagen in der Schweiz und der schweizerischen in
+schweizerischen Effektenfonds entsprechend dem europäischen Rechtsrahmen gestaltet sind (UCITS-Konformität). Damit wird der Vertrieb der österreichischen Kapitalanlagen in der Schweiz und der schweizerischen in
 Österreich zugelassen.
 
 5.
@@ -1670,8 +1630,7 @@ Abk. mit Österreich
 
 Memorandum
 zu verfahrensrechtlichen Aspekten im Hinblick
-auf die Anwendung des Zinsbesteuerungsabkommens
-Schweiz – EU
+auf die Anwendung des Zinsbesteuerungsabkommens Schweiz – EU
 
 Im Hinblick auf die zum 1. Juli 2011 erfolgte Erhöhung des Satzes des Steuerrückbehalts nach dem Zinsbesteuerungsabkommen Schweiz – EU auf 35 Prozent erläutert die Republik Österreich:
 1.
@@ -1684,8 +1643,7 @@ unter Zugrundelegung der im Zeitpunkt der Unterschrift geltenden Rechtslage ihre
 Gestützt auf Artikel 9 Absatz 3 des Zinsbesteuerungsabkommens Schweiz –
 EU wird die Republik Österreich – in Abstimmung mit der Europäischen
 Kommission zusammen mit der Schweiz gestützt auf Artikel 12 des Zinsbesteuerungsabkommens Schweiz – EU – die Möglichkeit prüfen, ob das
-derzeit geltende Anrechnungssystem durch ein einfacheres System zur
-Erstattung dieses Steuerrückbehalts ersetzt werden kann.
+derzeit geltende Anrechnungssystem durch ein einfacheres System zur Erstattung dieses Steuerrückbehalts ersetzt werden kann.
 
 3.
 

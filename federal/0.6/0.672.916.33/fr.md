@@ -4,8 +4,8 @@ sr: "0.672.916.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/17"
 title: "Accord du 13 avril 2012 entre la Confédération suisse et la République d'Autriche concernant la coopération en matière de fiscalité et de marchés financiers (avec annexe, acte final et procès-verbal)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/17/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-17-20130101-fr-pdf-a.pdf"
+version: "2013-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/17/20130205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-17-20130205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -134,8 +134,7 @@ Ac. avec l’Autriche
 
 Sont également considérés comme des agents payeurs suisses les personnes
 physiques et morales résidant ou établies en Suisse, les sociétés de personnes
-et les établissements stables de sociétés étrangères qui, à titre régulier,
-acceptent, détiennent, investissent ou transfèrent des avoirs de tiers, ou simplement paient des revenus au sens de l’art. 17, al. 1, ou en attribuent le
+et les établissements stables de sociétés étrangères qui, à titre régulier, acceptent, détiennent, investissent ou transfèrent des avoirs de tiers, ou simplement paient des revenus au sens de l’art. 17, al. 1, ou en attribuent le
 paiement, dans le cadre de leur activité.
 Aux fins de la partie 3 du présent Accord, les personnes qui paient directement des dividendes ou des intérêts à leurs associés ou créditeurs ne sont pas
 considérées comme des agents payeurs, pour autant que la somme annuelle
@@ -145,9 +144,9 @@ f)
 le terme «avoirs» désigne les avoirs déposés auprès d’agents payeurs suisses
 sur des comptes ou des dépôts. Ne sont pas considérés comme des avoirs les
 contenus de coffres-forts et les contrats d’assurance soumis à la réglementation de l’Autorité de surveillance suisse en matière de marchés financiers, à
-l’exception des avoirs détenus par une société d’assurance-vie pour un
-assuré dans un compte individualisé, dont la couverture d’assurance est
-minimale et dont les conditions de paiement et de remboursement ne se limitent pas au décès, à l’invalidité ou à la maladie (ci-après dénommés «manteaux d’assurance-vie»);
+l’exception des avoirs détenus par une société d’assurance-vie pour un assuré dans un compte individualisé, dont la couverture d’assurance est minimale
+et dont les conditions de paiement et de remboursement ne se limitent pas au
+décès, à l’invalidité ou à la maladie (ci-après dénommés «manteaux d’assurance-vie»);
 
 g)
 
@@ -167,8 +166,7 @@ avoirs qui sont détenus par:
 – une société de domicile (notamment personnes morales, sociétés, établissements, fondations, trusts, entreprises fiduciaires et constructions
 semblables, qui n’exercent pas d’activité de commerce ou de fabrication ou une autre activité exploitée en la forme commerciale), ou
 – une société d’assurance-vie, en relation avec un manteau d’assurancevie, ou
-– une autre personne physique par le biais d’un compte ou d’un dépôt
-auprès d’un agent payeur suisse.
+– une autre personne physique par le biais d’un compte ou d’un dépôt auprès d’un agent payeur suisse.
 Une société de domicile est exceptionnellement considérée comme bénéficiaire effectif si la preuve est apportée qu’elle est elle-même effectivement
 imposée selon le droit du lieu de sa constitution ou de sa direction effective,
 
@@ -203,8 +201,7 @@ Dès lors qu’au moins un des bénéficiaires effectifs d’une relation collec
 ou d’un compte-joint est une personne concernée, les avoirs doivent lui être
 attribués. Cette règle ne s’applique pas si l’agent payeur suisse peut déterminer tous les bénéficiaires effectifs; dans ce cas, il convient de répartir les
 avoirs en fonction du nombre de cocontractants («par tête») et d’établir le
-décompte en conséquence, à moins que l’agent payeur suisse n’ait été
-informé, documents à l’appui, d’une autre clé de répartition; dès lors qu’au
+décompte en conséquence, à moins que l’agent payeur suisse n’ait été informé, documents à l’appui, d’une autre clé de répartition; dès lors qu’au
 moins un des associés dans une société de personnes est une personne
 concernée, les dispositions du présent alinéa concernant la relation collective
 et le compte-joint s’appliquent par analogie;
@@ -350,8 +347,7 @@ l’art. 5, al. 1;
 
 c)
 
-autoriser par écrit le précédent agent payeur suisse à transmettre, à la
-demande du nouvel agent payeur suisse, toutes les informations permettant
+autoriser par écrit le précédent agent payeur suisse à transmettre, à la demande du nouvel agent payeur suisse, toutes les informations permettant
 d’effectuer l’imposition par paiement unique au sens de l’art. 7 ou la déclaration volontaire au sens de l’art. 9.
 
 3. Si les avoirs mentionnés dans la communication selon l’al. 1 étaient déposés
@@ -437,8 +433,7 @@ si C10 est supérieur à 1,2 * C8, Cd équivaut au plus élevé des montants sui
 – 1,2 * C8, ou
 – C8, plus la somme:
 (i) des entrées de capitaux entre la date de référence 2 et l’entrée en
-vigueur du présent Accord qui compensent les sorties entre les
-dates de référence 1 et 2; et
+vigueur du présent Accord qui compensent les sorties entre les dates de référence 1 et 2; et
 (ii) des plus-values réalisées entre la date de référence 2 et l’entrée en
 vigueur du présent Accord sur les avoirs en compte ou en dépôt à
 la date de référence 2; on entend par plus-values les revenus et
@@ -883,8 +878,7 @@ a)
 (i)
 
 les intérêts versés ou crédités sur un compte qui se rapportent à des
-créances de toute nature, y compris les intérêts payés sur des dépôts
-fiduciaires par des agents payeurs suisses au profit de la personne
+créances de toute nature, y compris les intérêts payés sur des dépôts fiduciaires par des agents payeurs suisses au profit de la personne
 concernée, assorties ou non de garanties hypothécaires ou d’une clause
 de participation aux bénéfices du débiteur (intérêts résultant de droits de
 jouissance). Cela inclut notamment les revenus des fonds publics et des
@@ -901,15 +895,13 @@ rachat des créances visées à la let. a (i);
 
 c)
 
-les revenus d’intérêts directs ou générés par l’intermédiaire d’une entité
-visée à l’art. 4, al. 2, de la directive 2003/48/CE du Conseil du 3 juin 2003
-en matière de fiscalité des revenus de l’épargne sous forme de paiements
+les revenus d’intérêts directs ou générés par l’intermédiaire d’une entité visée à l’art. 4, al. 2, de la directive 2003/48/CE du Conseil du 3 juin 2003 en
+matière de fiscalité des revenus de l’épargne sous forme de paiements
 d’intérêts (ci-après dénommée «directive»), distribués ou thésaurisés par:
 (i) des organismes de placement collectif domiciliés dans un Etat membre
 de l’Union européenne,
 (ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
-ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en
-informent l’agent payeur suisse,
+ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses;
@@ -921,8 +913,7 @@ parts dans les entités suivantes:
 (i) des organismes de placement collectif domiciliés dans un Etat membre
 de l’Union européenne,
 (ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
-ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en
-informent l’agent payeur suisse,
+ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses.
@@ -944,9 +935,7 @@ a)
 les dividendes versés ou crédités sur un compte, les revenus provenant
 d’actions, actions ou bons de jouissance (droits de participation), parts de
 mine, parts de fondateur ou autres parts bénéficiaires à l’exception des
-créances, ainsi que les revenus d’autres parts sociales soumis au même
-régime fiscal que les revenus d’actions par la législation de l’Etat dont la
-société distributrice est un résident;
+créances, ainsi que les revenus d’autres parts sociales soumis au même régime fiscal que les revenus d’actions par la législation de l’Etat dont la société distributrice est un résident;
 
 b)
 
@@ -955,8 +944,7 @@ visée à l’art. 4, al. 2, de la directive, distribués ou thésaurisés par:
 (i) des organismes de placement collectif domiciliés dans un Etat membre
 de l’Union européenne,
 (ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
-ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en
-informent l’agent payeur suisse,
+ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses;
@@ -968,8 +956,7 @@ parts dans les entités suivantes:
 (i) des organismes de placement collectif domiciliés dans un Etat membre
 de l’Union européenne,
 (ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
-ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en
-informent l’agent payeur suisse,
+ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses.
@@ -982,8 +969,7 @@ Aux fins du présent Accord, on entend par «autres revenus»:
 a)
 
 les paiements assimilés à des intérêts au sens de l’art. 23, al. 1, let. a, et à des
-dividendes au sens de l’art. 24, let. a, encaissés en relation avec des instruments financiers dérivés, des prêts de valeurs mobilières, des opérations
-Repo, des swaps et des transactions similaires, ainsi que les autres frais et
+dividendes au sens de l’art. 24, let. a, encaissés en relation avec des instruments financiers dérivés, des prêts de valeurs mobilières, des opérations Repo, des swaps et des transactions similaires, ainsi que les autres frais et
 commissions encaissés lors de ces transactions;
 
 17
@@ -999,8 +985,7 @@ l’art. 4, al. 2, de la directive, distribués ou thésaurisés par:
 (i) des organismes de placement collectif domiciliés dans un Etat membre
 de l’Union européenne,
 (ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
-ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en
-informent l’agent payeur suisse,
+ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses;
@@ -1012,8 +997,7 @@ parts dans les entités suivantes:
 (i) des organismes de placement collectif domiciliés dans un Etat membre
 de l’Union européenne,
 (ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
-ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en
-informent l’agent payeur suisse,
+ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses.
@@ -1032,9 +1016,7 @@ les bénéfices réalisés lors de la vente de parts détenues dans des sociét�
 coupons de dividendes et d’intérêts, de prêts, de prétentions découlant de
 contrats d’assurance et d’autres créances en capital. Sont également considérés comme des gains en capital les gains provenant d’instruments financiers
 dérivés ou d’opérations à terme constituées sous forme d’instruments financiers dérivés, ainsi que la différence de valeur ou, également, la somme
-d’argent ou l’avantage, déterminés par la valeur d’une variable, que la personne concernée obtient lors d’une opération à terme. Sont aussi visés le
-rachat, le remboursement ou la cession ainsi que l’apport effectué dans une
-société de capitaux.
+d’argent ou l’avantage, déterminés par la valeur d’une variable, que la personne concernée obtient lors d’une opération à terme. Sont aussi visés le rachat, le remboursement ou la cession ainsi que l’apport effectué dans une société de capitaux.
 
 b)
 
@@ -1043,8 +1025,7 @@ l’art. 4, al. 2, de la directive, distribués ou thésaurisés par:
 (i) des organismes de placement collectif domiciliés dans un Etat membre
 de l’Union européenne,
 (ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
-ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en
-informent l’agent payeur suisse,
+ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses,
@@ -1065,8 +1046,7 @@ parts dans les entités suivantes:
 (i) des organismes de placement collectif domiciliés dans un Etat membre
 de l’Union européenne,
 (ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
-ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en
-informent l’agent payeur suisse,
+ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses.
@@ -1318,8 +1298,8 @@ Annexe I
 
 Calcul du montant du paiement unique
  2 
-2  C 9 '  C 10 '    
 n
+2  C 9 '  C 10 '    
  1  n
  C   C    
 Cd 
@@ -1333,14 +1313,14 @@ P  max   3  d
 10
 2
 
- 
 
+ 
 
 
 
 t min  C d
-
 
+
 
 Où
 C9’ = Cd + Cd · r
@@ -1570,9 +1550,8 @@ la déclaration volontaire selon l’art. 10 du présent Accord
 Les Etats contractants déclarent que:
 1.
 
-l’effet de la déclaration volontaire, qui correspond à une dénonciation spontanée, convenu à l’art. 10 de l’accord entre la Confédération suisse et la
-République d’Autriche concernant la coopération en matière de fiscalité et
-de marchés financiers, répond aux conditions énoncées au § 29, al. 2,
+l’effet de la déclaration volontaire, qui correspond à une dénonciation spontanée, convenu à l’art. 10 de l’accord entre la Confédération suisse et la République d’Autriche concernant la coopération en matière de fiscalité et de
+marchés financiers, répond aux conditions énoncées au § 29, al. 2,
 FinStrG si les faits significatifs pour le calcul de la réduction d’impôt ont été
 intégralement déclarés; et
 
@@ -1655,8 +1634,7 @@ L’ouverture d’un compte auprès d’une banque suisse par des clients autric
 sans que la présence physique de ce dernier en Suisse ne soit nécessaire, ceci aussi bien si le client agit spontanément sans avoir été
 contacté par la banque suisse que si la banque a pris l’initiative dans le
 cadre défini au ch. 2;
-1.2 pour qu’une banque suisse puisse ouvrir le compte d’un client autrichien qui lui a été proposé par un intermédiaire autrichien rémunéré,
-elle n’aura plus besoin d’acquérir une concession autrichienne (autorisation/licence) délivrée par la FMA.
+1.2 pour qu’une banque suisse puisse ouvrir le compte d’un client autrichien qui lui a été proposé par un intermédiaire autrichien rémunéré, elle n’aura plus besoin d’acquérir une concession autrichienne (autorisation/licence) délivrée par la FMA.
 
 2.
 
@@ -1702,8 +1680,8 @@ vigueur en même temps que celui-ci.
 Double imposition
 
 Mémorandum
-sur les aspects de procédure liés à l’application de l’accord
-sur la fiscalité de l’épargne entre la Suisse et l’UE
+sur les aspects de procédure liés à l’application de l’accord sur la
+fiscalité de l’épargne entre la Suisse et l’UE
 
 Compte tenu du relèvement à 35 %, effectué le 1er juillet 2011, du taux de la retenue
 d’impôt prévue par l’accord sur la fiscalité de l’épargne entre la Suisse et l’UE, la
@@ -1713,8 +1691,7 @@ République d’Autriche précise ce qui suit:
 Un contribuable autrichien pour lequel un agent payeur suisse a prélevé une
 retenue d’impôt selon l’accord sur la fiscalité de l’épargne entre la Suisse et
 l’UE a rempli en République d’Autriche ses obligations fiscales relatives
-aux revenus d’intérêts concernés sur la base de la situation juridique en
-vigueur au moment de la signature.
+aux revenus d’intérêts concernés sur la base de la situation juridique en vigueur au moment de la signature.
 
 2.
 
