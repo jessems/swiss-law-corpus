@@ -4,8 +4,8 @@ sr: "0.672.916.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/17"
 title: "Convenzione del 13 aprile 2012 tra la Confederazione Svizzera e la Repubblica d'Austria concernente la collaborazione in ambito di fiscalità e di mercati finanziari (con all., atto finale e verbale)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/17/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-17-20130101-it-pdf-a.pdf"
+version: "2013-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/17/20130205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-17-20130205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -1074,10 +1074,9 @@ svizzero procede alla conversione al corso fisso del giorno pubblicato da SIX Te
 dell’autorità competente svizzera all’autorità competente austriaca è pure effettuato
 in euro.
 4. In caso di comunicazione volontaria ai sensi dell’articolo 20 l’agente pagatore
-svizzero trasmette le informazioni di cui al paragrafo 2 dell’articolo 20 sempre tre
-mesi dopo la fine dell’anno fiscale della Svizzera all’autorità competente svizzera,
-che automaticamente una volta all’anno al più tardi sei mesi dopo la fine dell’anno
-fiscale della Svizzera le trasmette all’autorità competente tedesca.
+svizzero trasmette le informazioni di cui al paragrafo 2 dell’articolo 20 al più tardi
+tre mesi dopo la fine dell’anno fiscale della Svizzera all’autorità competente svizzera, che automaticamente una volta all’anno, al più tardi sei mesi dopo la fine
+dell’anno fiscale della Svizzera, le trasmette all’autorità competente austriaca.6
 Art. 28
 
 Certificazione dell’agente pagatore svizzero
@@ -1097,15 +1096,19 @@ svizzero su un conto o un deposito presso un altro agente pagatore svizzero, l�
 pagatore che effettua il trasferimento deve comunicare all’altro agente pagatore tutti
 i dati rilevanti per la determinazione della base di calcolo relativi a questi valori
 patrimoniali. Lo stesso vale in modo analogo per il trasferimento di valori patrimoniali da o verso un conto o deposito di un agente pagatore austriaco.
-2. Se la persona interessata trasferisce valori patrimoniali da un agente pagatore
-svizzero su un conto o un deposito presso un agente pagatore estero o comunica
+6
+
 20
+
+RU 2013 429
 
 Collaborazione in ambito di fiscalità e di mercati finanziari.
 Conv. con l'Austria
 
 0.672.916.33
 
+2. Se la persona interessata trasferisce valori patrimoniali da un agente pagatore
+svizzero su un conto o un deposito presso un agente pagatore estero o comunica
 all’agente pagatore svizzero che non è più residente nella Repubblica d’Austria,
 l’agente pagatore svizzero fa presente alla persona interessata l’obbligo di dichiarazione secondo il diritto austriaco.
 Art. 30
@@ -1206,8 +1209,8 @@ Conv. con l'Austria
 0.672.916.33
 
 2. L’autorità competente austriaca informa l’autorità competente svizzera delle
-modifiche del diritto tedesco in materia di imposizione dei redditi oggetto della
-presente Convenzione.
+modifiche del diritto austriaco in materia di imposizione dei redditi oggetto della
+presente Convenzione.7
 3. Le autorità competenti si informano reciprocamente sugli sviluppi che possono
 pregiudicare il corretto funzionamento della presente Convenzione, ivi comprese le
 informazioni su eventuali accordi sulla stessa materia conclusi tra uno Stato contraente e uno Stato terzo, in particolare quelli che riguardano l’applicazione dell’articolo 20.
@@ -1254,6 +1257,10 @@ vigore della presente Convenzione. La Convenzione entra in vigore il 1° gennaio
 dell’anno civile successivo a quello della ricezione dell’ultima notificazione.
 2. Con riferimento alla Parte 3 rientrano nel campo d’applicazione della presente
 Convenzione i pagamenti effettuati dopo la sua entrata in vigore.
+
+7
+
+RU 2013 429
 
 23
 
@@ -1613,7 +1620,7 @@ Conv. con l'Austria
 
 Memorandum
 relativo agli aspetti di diritto procedurale riguardo
-ad attività frontaliere in ambito finanziario
+ad attività transfrontaliere in ambito finanziario8
 
 Preambolo
 L’apertura di un conto da parte di clienti austriaci presso banche svizzere viene
@@ -1647,10 +1654,13 @@ licenza) per le banche svizzere in Austria dovrà essere semplificata e limitata
 nel tempo nel modo seguente:
 a) per la fornitura delle loro prestazioni in Austria, le banche svizzere possono ottenere una concessione che include tutta la loro offerta di prestazioni (licenza di banca universale);
 
+8
+
+RU 2013 429
+
 31
 
 0.672.916.33
-
 b)
 
 Doppia imposizione
@@ -1660,10 +1670,10 @@ richiesta e dal ricevimento di tutti i documenti necessari; in caso di
 superamento del termine la FMA deve giustificarne espressamente il
 motivo.
 
-4.
+4.9
 
 È riconosciuto che i fondi in valori mobiliari austriaci e svizzeri sono conformi al quadro giuridico europeo (conformità UCITS). In tal modo sarà
-ammessa la distribuzione di investimenti di capitale tedeschi in Svizzera e di
+ammessa la distribuzione di investimenti di capitale austriaci in Svizzera e di
 quelli svizzeri nella Repubblica d’Austria.
 
 5.
@@ -1672,7 +1682,11 @@ Le autorità di vigilanza disciplinano in un accordo le questioni tecniche
 necessarie relative ai numeri 3 e 4 del presente Memorandum. L’accordo
 deve essere concluso prima dell’entrata in vigore della presente Convenzione ed entra in vigore simultaneamente alla Convenzione.
 
+9
+
 32
+
+RU 2013 429
 
 Collaborazione in ambito di fiscalità e di mercati finanziari.
 Conv. con l'Austria
