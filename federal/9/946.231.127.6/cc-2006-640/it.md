@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Ordinanza del 25 ottobre 2006 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea"
 lang: "it"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20130201-it-pdf-a.pdf"
+version: "2013-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20130205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20130205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica popolare democratica di Corea
-del 25 ottobre 2006 (Stato 1° febbraio 2013)
+del 25 ottobre 2006 (Stato 5 febbraio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -67,7 +67,7 @@ Introdotto dal n. I dell’O del 1° lug. 2009, in vigore dal 2 lug. 2009 (RU 20
 
 946.231.127.6
 
-Commercio con l'estero
+Commercio con l’estero
 
 4ter D’intesa con gli uffici competenti del Dipartimento federale degli affari esteri
 
@@ -204,7 +204,7 @@ degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 20
 
 946.231.127.6
 
-Commercio con l'estero
+Commercio con l’estero
 
 2 Chiunque
 
@@ -304,7 +304,7 @@ RS 514.511
 
 946.231.127.6
 
-Commercio con l'estero
+Commercio con l’estero
 
 Allegato 2
 (art. 2)
@@ -374,16 +374,16 @@ organizzazioni interessate dal le sanzioni finanziarie
 
 18
 
-Non pubblicato nella RU (vedi RU 2013 255). È possibile ordinare il contenuto
-dell’allegato presso il settore Sanzioni della SECO, 3003 Berna oppure consultarlo al
+Non pubblicato nella RU (vedi RU 2013 255 e 469). È possibile ordinare l’all. presso il
+settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al
 seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
-Sanzioni / Embarghi
+Sanzioni / Embarghi.
 
 7
 
 946.231.127.6
 
-Commercio con l'estero
+Commercio con l’estero
 
 Allegato 419
 

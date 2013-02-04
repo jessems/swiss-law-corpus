@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Ordonnance du 25 octobre 2006 instituant des mesures à l'encontre de la République populaire démocratique de Corée"
 lang: "fr"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20130201-fr-pdf-a.pdf"
+version: "2013-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20130205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20130205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de la République
 populaire démocratique de Corée
-du 25 octobre 2006 (Etat le 1er février 2013)
+du 25 octobre 2006 (Etat le 5 février 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -54,13 +54,13 @@ RS 946.231
 S/RES/1718 (2006) et S/RES/1874 (2009); accessibles sur le site de l’ONU à l’adresse:
 www.un.org/french/documents/scres.htm.
 3
-Nouvelle teneur selon le ch. I de l'O du 1er juil. 2009, en vigueur depuis le 2 juil. 2009
+Nouvelle teneur selon le ch. I de l’O du 1er juil. 2009, en vigueur depuis le 2 juil. 2009
 (RO 2009 3179).
 4
-Nouvelle teneur selon le ch. I de l'O du 1er juil. 2009, en vigueur depuis le 2 juil. 2009
+Nouvelle teneur selon le ch. I de l’O du 1er juil. 2009, en vigueur depuis le 2 juil. 2009
 (RO 2009 3179).
 5
-Nouvelle teneur selon le ch. I de l'O du 1er juil. 2009, en vigueur depuis le 2 juil. 2009
+Nouvelle teneur selon le ch. I de l’O du 1er juil. 2009, en vigueur depuis le 2 juil. 2009
 (RO 2009 3179).
 
 1
@@ -121,9 +121,9 @@ créances monétaires, les lettres de change, les mandats ou autres moyens de
 paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les
 options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
 ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution
-Introduit par le ch. I de l'O du 1er juil. 2009, en vigueur depuis le 2 juil. 2009
+Introduit par le ch. I de l’O du 1er juil. 2009, en vigueur depuis le 2 juil. 2009
 (RO 2009 3179).
-Introduit par le ch. I de l'O du 1er juil. 2009, en vigueur depuis le 2 juil. 2009
+Introduit par le ch. I de l’O du 1er juil. 2009, en vigueur depuis le 2 juil. 2009
 (RO 2009 3179).
 RS 946.202
 RS 514.51
@@ -376,7 +376,7 @@ par les sanctions financières
 
 18
 
-Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
+Non publiée au RO (voir RO 2013 255 469). Le texte de l’annexe peut être commandé au
 SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
