@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20130201-it-pdf-a.pdf"
+version: "2013-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20130205/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20130205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 1° febbraio 2013)
+del 25 novembre 1998 (Stato 5 febbraio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43, 47 e 57g capoverso 1 della legge del 21 marzo 19971
@@ -2084,14 +2084,14 @@ n. II cpv. 3 se l’attribuzione di un’unità amministrativa all’Amministraz
 decentralizzata conformemente all’all. 1 ha ripercussioni sullo statuto della cassa pensioni
 di tale unità, queste hanno effetto soltanto con la modifica delle pertinenti disposizioni
 organizzative nella legge speciale. Aggiornato dal n. I dell’O del 27 ott. 2010 (RU 2010
-5047), dall’art. 15 dell’O del 20 apr. 2011 sull’organizzazione del DFAE
-(RU 2011 1631), dal n. II dell’O del 17 ago. 2011 (RU 2011 3787), dal n. 1 dell’all. all’O
-del 23 mar. 2011 sull’organizzazione del SISI (RU 2011 4589), dal n. I dell’O del
-30 nov. 2011 (RU 2011 6091), dal n. 1 dell’all. all’O del 9 dic. 2011 sull’informatica
+5047), dall’art. 15 dell’O del 20 apr. 2011 sull’organizzazione del DFAE (RU 2011
+1631), dal n. II dell’O del 17 ago. 2011 (RU 2011 3787), dal n. 1 dell’all. all’O del 23
+mar. 2011 sull’organizzazione del SISI (RU 2011 4589), dal n. I dell’O del 30 nov. 2011
+(RU 2011 6091), dal n. 1 dell’all. all’O del 9 dic. 2011 sull’informatica
 nell’Amministrazione federale (RU 2011 6093), dal n. 2 dell’all. all’O del 21 nov. 2012
-sull’Istituto federale di metrologia (RU 2012 6887) e dal n. I 2 cpv. 1 dell’O del 15 giu.
-2012 (Riorganizzazione dei dipartimenti), in vigore dal 15 gen. 2013 (RU 2012 3631
-7499, 2013 199).
+sull’Istituto federale di metrologia (RU 2012 6887), dal n. I 2 cpv. 1 dell’O del 15 giu.
+2012 (Riorganizzazione dei dipartimenti (RU 2012 3631), dalla correzione del 28 dic.
+2012 (RU 2012 7499) e dalla correzione del 15 gen. 2013 (RU 2013 199).
 
 Organizzazione del Governo e dell’Amministrazione. O
 
@@ -2733,6 +2733,7 @@ Commissione di esperti per gli esami genetici sull’essere umano
 Commissione nazionale d’etica in materia di medicina umana
 Commissione tecnica per i radiofarmaci
 Commissione delle professioni mediche
+Commissione delle professioni psicologiche
 Consiglio svizzero di accreditamento
 Commissione d’esame del settore veterinario pubblico
 
@@ -2763,9 +2764,9 @@ Commissione federale per la sicurezza nucleare
 
 Introdotto dall’O del 27 nov. 2009 (RU 2009 6137). Nuovo testo giusta il n. I 2 cpv. 2
 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti) (RU 2012 3631). Aggiornato
-dall’all 2 n. II 1 dell’O del 29 ago. 2012 sulle (RU 2012 5009) e dai n. I dalle O del
-21 nov. 2012 (RU 2012 6959) e del 30 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6961).
+dall’all 2 n. II 1 dell’O del 29 ago. 2012 sulle (RU 2012 5009), dai n. I delle O del 21 nov.
+2012 (RU 2012 6959), del 30 nov. 2012 (RU 2012 6961) e dalla correzione del 5 feb.
+2013 (RU 2013 425).
 
 Organizzazione del Governo e dell’Amministrazione. O
 

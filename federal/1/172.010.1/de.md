@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20130201-de-pdf-a.pdf"
+version: "2013-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20130205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20130205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 1. Februar 2013)
+vom 25. November 1998 (Stand am 5. Februar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43, 47 und 57g Absatz 1 des Regierungs- und
@@ -523,7 +523,8 @@ Art. 8ebis23
 Wahl der Mitglieder
 
 Der Bundesrat wählt die Mitglieder. Er bestimmt deren Funktion, soweit diese sich
-nicht aus spezialrechtlichen Bestimmungen
+nicht aus spezialrechtlichen Bestimmungen über die Organisation der betreffenden
+Kommission ergibt.
 Art. 8f24
 
 Offenlegung der Interessenbindungen
@@ -2125,8 +2126,8 @@ der V vom 30. Nov. 2011 (AS 2011 4589), Ziff. I der V vom 30. Nov. 2011
 (AS 2011 6091), Anhang Ziff. 1 der Bundesinformatikverordnung vom 9. Dez. 2011
 (AS 2011 6093), Anhang Ziff. 2 der V vom 21. Nov. 2012 über das Eidgenössische
 Institut für Metrologie (AS 2012 6887) und Ziff. I 2 Abs. 1 der V vom 15. Juni 2012
-(Neugliederung der Departemente), in Kraft seit 15. Jan. 2013 (AS 2012 3631 7499,
-2013 199).
+(Neugliederung der Departemente) (AS 2012 3631), Berichtigung vom 28. Dez. 2012
+(AS 2012 7499) und Berichtigung vom 15. Jan. 2013 (AS 2013 199).
 
 31
 
@@ -2789,6 +2790,7 @@ Menschen
 Nationale Ethikkommission im Bereich der Humanmedizin
 Fachkommission für Radiopharmazeutika
 Medizinalberufekommission
+Psychologieberufekommission
 Schweizerischer Akkreditierungsrat
 Prüfungskommission für das Veterinärwesen
 
@@ -2807,15 +2809,14 @@ UVEK
 Eidgenössische Energieforschungskommission
 Eidgenössische Fachkommission für biologische Sicherheit
 Eidgenössische Ethikkommission für die Biotechnologie im Ausserhumanbereich
-Eidgenössische Medienkommission
-Eidgenössische Natur- und Heimatschutzkommission
 
 81
 
 Eingefügt durch die V vom 27. Nov. 2009 (AS 2009 6137). Fassung gemäss Ziff. I 2
-Abs. 2 der V vom 15. Juni 2012 (Neugliederung der Departemente) (AS 2012 3631). Bereinigt gemäss Anhang 2 Ziff. II 1 der Postverordnung vom 29. Aug. 2012 (AS 2012
-5009), Ziff. I der V vom 21. Nov. 2012 (AS 2012 6959) und vom 30. Nov. 2012, in Kraft
-seit 1. Jan. 2013 (AS 2012 6961).
+Abs. 2 der V vom 15. Juni 2012 (Neugliederung der Departemente) (AS 2012 3631).
+Bereinigt gemäss Anhang 2 Ziff. II 1 der Postverordnung vom 29. Aug. 2012
+(AS 2012 5009), Ziff. I der V vom 21. Nov. 2012 (AS 2012 6959), vom 30. Nov. 2012
+(AS 2012 6961) und Berichtigung vom 5. Febr. 2013 (AS 2012 3631, 2013 425).
 
 45
 
@@ -2828,6 +2829,8 @@ Bundesrat und Bundesverwaltung
 
 Ausserparlamentarische Kommission
 
+Eidgenössische Medienkommission
+Eidgenössische Natur- und Heimatschutzkommission
 Eidgenössische Kommission für nukleare Sicherheit
 VBS
 
@@ -2876,7 +2879,13 @@ Vorschulung
 Eidgenössische Kommission für Ingenieur-Geometerinnen
 und -Geometer
 
+46
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
 1.3
+
+172.010.1
 
 Einstufung G1, Taggeld 200 Franken
 
@@ -2890,17 +2899,6 @@ EDA
 Beratende Kommission für internationale
 Entwicklungszusammenarbeit
 Schweizerische UNESCO-Kommission
-
-46
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
-Zuständiges
-Departement
-
-Ausserparlamentarische Kommission
 
 EDI
 
@@ -2936,20 +2934,19 @@ Kommission der Schweizerischen Nationalbibliothek
 Kommission für die Bundesstatistik
 Kommission für die Förderung der Ausbildung junger Auslandschweizerinnen und Auslandschweizer
 Eidgenössische Kommission für Tierversuche
-Eidgenössische Kommission für die Belange des Artenschutzübereinkommens
-Kommission für Stalleinrichtungen
-
 47
 
 172.010.1
 
-Bundesrat und Bundesverwaltung
-
 Zuständiges
 Departement
 
+Bundesrat und Bundesverwaltung
+
 Ausserparlamentarische Kommission
 
+Eidgenössische Kommission für die Belange des Artenschutzübereinkommens
+Kommission für Stalleinrichtungen
 EFD
 
 Kommission für die Harmonisierung der direkten Steuern des
@@ -2990,14 +2987,6 @@ Kommission für Wirtschaftspolitik
 Kommission für das Beschaffungswesen Bund-Kantone
 Landwirtschaftlicher Forschungsrat
 Schweizerisches FAO-Komitee
-Tripartite Kommission des Bundes im Rahmen der flankierenden
-Massnahmen zum freien Personenverkehr
-Zollexpertenkommission
-
-UVEK
-
-Eidgenössische Arbeitszeitgesetzkommission
-Eidgenössische Kommission für die Wählbarkeit in den öffentlichen
 
 48
 
@@ -3010,12 +2999,20 @@ Departement
 
 Ausserparlamentarische Kommission
 
+Tripartite Kommission des Bundes im Rahmen der flankierenden
+Massnahmen zum freien Personenverkehr
+Zollexpertenkommission
+UVEK
+
+Eidgenössische Arbeitszeitgesetzkommission
+Eidgenössische Kommission für die Wählbarkeit in den öffentlichen
 Forstdienst
 Eidgenössische Kommission für Lufthygiene
 Eidgenössische Kommission für Lärmbekämpfung
 Fachkommission für die VOC-Lenkungsabgabe
 Kommission für Forschung im Strassenwesen
 Nationale Plattform Naturgefahren
+
 VBS
 
 Eidgenössische Kommission für Jugend- und Rekrutenbefragungen
@@ -3086,30 +3083,15 @@ M2/B
 
 120 000
 
-200 000
-
-140 000
-
-120 000
-
 UVEK
 UVEK
 UVEK
 EVD
 UVEK
 EJPD
-EJPD
-UVEK
-UVEK
 
 Eidgenössische Schiedskommission M1
 für die Verwertung von Urheberrechten und verwandten Schutzrechten
-Eidgenössische Spielbankenkommission
-M1
-Schiedskommission im
-Eisenbahnverkehr
-Unabhängige Beschwerdeinstanz
-für Radio und Fernsehen
 
 49
 
@@ -3117,11 +3099,51 @@ für Radio und Fernsehen
 
 Bundesrat und Bundesverwaltung
 
+Zuständiges Ausserparlamentarische Kommission
+Departement
+
+EJPD
+UVEK
+UVEK
+
+50
+
+Eidgenössische Spielbankenkommission
+Schiedskommission im
+Eisenbahnverkehr
+Unabhängige Beschwerdeinstanz
+für Radio und Fernsehen
+
+Einstufung
+
+Präsident/in VizepräsiMitglied
+(100 %)
+dent/in (100 %) (100 %)
+in Franken in Franken
+in Franken
+
+M1
+
+200 000
+
+140 000
+
+120 000
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
 Anhang 382
 
 82
 
-50
-
 Eingefügt durch die V vom 27. Nov. 2009 (AS 2009 6137). Aufgehoben durch Ziff. II
 Abs. 2 der V vom 30. Juni 2010, mit Wirkung seit 1. Aug. 2010 (AS 2010 3175).
+
+51
+
+172.010.1
+
+52
+
+Bundesrat und Bundesverwaltung

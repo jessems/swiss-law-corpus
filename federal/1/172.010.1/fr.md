@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20130201-fr-pdf-a.pdf"
+version: "2013-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20130205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20130205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 1er février 2013)
+du 25 novembre 1998 (Etat le 5 février 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43, 47 et 57g, al. 1, de la loi du 21 mars 1997 sur l’organisation
@@ -2191,8 +2191,8 @@ le ch. 1 de l’annexe à l’O du 23 mars 2011 sur l’organisation du SESA (RO
 le ch. I de l’O du 30 nov. 2011 (RO 2011 6091), le ch. 1 de l’annexe à l’O du 9 déc. 2011
 sur l’informatique dans l’administration fédérale (RO 2011 6093), le ch. 2 de l’annexe à
 l’O du 21 nov. 2012 sur l’Institut fédéral de métrologie (RO 2012 6887), le ch. I 2 al. 1 de
-l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le
-15 janv. 2013 (RO 2012 3631 7499, 2013 199).
+l’O du 15 juin 2012 (Réorganisation des départements) (RO 2012 3631), les corrections
+des 28 déc. 2012 (RO 2012 7499) et 15 janv. 2013 (RO 2013 199).
 
 Organisation du gouvernement et de l’administration. O
 
@@ -2855,18 +2855,16 @@ Commission d’examens du secteur vétérinaire public
 Commission d’experts pour l’analyse génétique humaine
 Commission des produits radiopharmaceutiques
 Commission des professions médicales
-Commission fédérale d’experts du secret professionnel en matière
-de recherche médicale
+Commission des professions de la psychologie
 
 79
 
-46
-
 Introduite par l’O du 27 nov. 2009 (RO 2009 6137). Nouvelle teneur selon le ch. I 2 al. 2
-de l’O du 15 juin 2012 (Réorganisation des départements; RO 2012 3631). Mise à jour
-selon le ch. II 1 de l’annexe 2 à l’O du 29 août 2012 sur la poste (RO 2012 5009), le ch. I
-de l’O du 21 nov. 2012 (RO 2012 6959), et le ch. I de l’O du 30 nov. 2012, en vigueur
-depuis le 1er janv. 2013 (RO 2012 6961).
+de l’O du 15 juin 2012 (Réorganisation des départements; RO 2012 3631). Mise à jour selon le ch. II 1 de l’annexe 2 à l’O du 29 août 2012 sur la poste (RO 2012 5009), le ch. I de
+l’O du 21 nov. 2012 (RO 2012 6959), le ch. I de l’O du 30 nov. 2012 (RO 2012 6961) et
+la correction du 5 fév. 2013 (RO 2013 425).
+
+46
 
 Organisation du gouvernement et de l’administration. O
 
@@ -2877,6 +2875,8 @@ compétent
 
 Commission
 
+Commission fédérale d’experts du secret professionnel en matière
+de recherche médicale
 Commission fédérale de protection contre les radiations et de
 surveillance de la radioactivité
 Commission fédérale des monuments historiques
@@ -2928,6 +2928,7 @@ Commission d’examen de pharmacie
 47
 
 172.010.1
+
 1.3
 
 Conseil fédéral et administration fédérale
