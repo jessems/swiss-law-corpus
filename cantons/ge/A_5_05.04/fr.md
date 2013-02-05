@@ -1,17 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "A 5 05.04"
-title: "Arrêté constatant le nombre d'électeurs et électrices de chaque commune au 31 décembre 2011 et fixant le nombre de signatures requis pour l'aboutissement d'un référendum municipal ou d'une initiative municipale"
+title: "Arrêté constatant le nombre d'électeurs et électrices de chaque commune au 31 décembre 2012 et fixant le nombre de signatures requis pour l'aboutissement d'un référendum municipal ou d'une initiative municipale"
 lang: "fr"
-version: "2012-02-08"
-source: "https://www.lexfind.ch/tolv/179667/fr"
+version: "2013-02-06"
+source: "https://www.lexfind.ch/tolv/179668/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31844"
 format: "pdf"
 ---
 
 Arrêté constatant le nombre d'électeurs et
 électrices de chaque commune au 31 décembre
-2011 et fixant le nombre de signatures requis
+2012 et fixant le nombre de signatures requis
 pour l'aboutissement d'un référendum municipal
 ou d'une initiative municipale
 (ArESRIM)
@@ -19,283 +19,288 @@ ou d'une initiative municipale
 A 5 05.04
 
 Tableau historique
-du 1 er février 2012
-(Entrée en vigueur : 8 février 2012)
+du 30 janvier 2013
+(Entrée en vigueur : 6 février 2013)
 
 Le CONSEIL D’ÉTAT,
 vu les articles 59, alinéa 1, et 68B, alinéa 1, de la constitution de la République et canton de Genève, du 24 mai 1847;
 vu les articles 5, 86A et 91, alinéa 5, de la loi sur l'exercice des droits politiques, du 15 octobre 1982,
 arrête :
 Art. 1
-Le nombre des électeurs et électrices au 31 décembre 2011 et le nombre de signatures pour l'aboutissement d'un référendum municipal ou d'une initiative municipale sont les suivants :
+Le nombre des électeurs et électrices au 31 décembre 2012 et le nombre de signatures pour l'aboutissement d'un référendum municipal ou d'une initiative municipale sont les suivants :
 Communes
+
+Nombre d’électeurs
+
+Nombre de signatures
+
 Aire-la-Ville
 
-Nombre d’électeurs Nombre de signatures
-782
+784
 
 157
 
 Anières
 
-1 469
+1 485
 
-294
+297
 
 Avully
 
-1 272
+1 282
 
-255
+257
 
 Avusy
 
-1 004
+1 032
 
-201
+207
 
 Bardonnex
 
-1 557
+1 598
 
-312
+320
 
 Bellevue
-
-1 818
-
-364
-
-Bernex
-
-6 960
-
-1 000
-
-Carouge
-
-13 557
-
-1 356
-
-Cartigny
-
-604
-
-150
-
-Céligny
-
-414
-
-125
-
-Chancy
-
-761
-
-153
-
-Chêne-Bougeries
-
-7 134
-
-1 000
-
-Chêne-Bourg
-
-5 661
-
-1 000
-
-722
-
-150
-
-Collex-Bossy
-
-1 010
-
-202
-
-Collonge-Bellerive
-
-4 975
-
-995
-
-Cologny
-
-3 198
-
-640
-
-Confignon
-
-3 005
-
-601
-
-Corsier
-
-1 270
-
-254
-
-Dardagny
-
-1 008
-
-202
-
-Genève
-
-116 831
-
-4 000
-
-Genthod
-
-1 633
-
-327
-
-Grand-Saconnex
-
-6 626
-
-1 000
-
-Gy
-
-342
-
-103
-
-Hermance
-
-595
-
-150
-
-Jussy
-
-837
-
-168
-
-Laconnex
-
-457
-
-138
-
-19 751
-
-1 976
-
-Choulex
-
-Lancy
-Meinier
-
-1 377
-
-276
-
-Meyrin
-
-13 695
-
-1 370
-
-Onex
-
-12 489
-
-1 249
-
-Perly-Certoux
-
-2 119
-
-424
-
-Plan-les-Ouates
-
-6 817
-
-1 000
-
-Pregny-Chambésy
 
 1 853
 
 371
 
+Bernex
+
+7 040
+
+1 000
+
+Carouge
+
+13 874
+
+1 388
+
+Cartigny
+
+608
+
+150
+
+Céligny
+
+406
+
+122
+
+Chancy
+
+754
+
+151
+
+Chêne-Bougeries
+
+7 211
+
+1 000
+
+Chêne-Bourg
+
+5 682
+
+1 000
+
+736
+
+150
+
+Collex-Bossy
+
+1 006
+
+202
+
+Collonge-Bellerive
+
+5 057
+
+1 000
+
+Cologny
+
+3 209
+
+642
+
+Confignon
+
+3 037
+
+608
+
+Corsier
+
+1 300
+
+260
+
+Dardagny
+
+1 012
+
+203
+
+Genève
+
+117 525
+
+4 000
+
+Genthod
+
+1 628
+
+326
+
+Grand-Saconnex
+
+6 656
+
+1 000
+
+Gy
+
+338
+
+102
+
+Hermance
+
+624
+
+150
+
+Jussy
+
+843
+
+169
+
+Laconnex
+
+466
+
+140
+
+Lancy
+
+20 021
+
+2 003
+
+Meinier
+
+1 451
+
+291
+
+Meyrin
+
+13 826
+
+1 383
+
+Onex
+
+12 712
+
+1 272
+
+Perly-Certoux
+
+2 157
+
+432
+
+Plan-les-Ouates
+
+6 899
+
+1 000
+
+Pregny-Chambésy
+
+1 867
+
+374
+
+456
+
+137
+
+Choulex
+
 Presinge
-
-445
-
-134
 
 Puplinge
 
-1 531
+1 546
 
-307
+310
 
 Russin
 
-346
+348
 
-96
+105
 
 Satigny
 
-2 478
+2 548
 
-496
+510
 
 Soral
 
-503
+497
 
 150
 
 Thônex
 
-9 396
+9 570
 
 1 000
 
 Troinex
 
-1 565
+1 580
 
-313
+316
 
 Vandœuvres
 
-1 725
+1 698
 
-345
+340
 
 Vernier
 
-22 269
+22 628
 
-2 227
+2 263
 
 Versoix
 
-7 724
+7 778
 
 1 000
 
 Veyrier
 
-6 992
+7 059
 
 1 000
 
@@ -305,10 +310,8 @@ République et canton de Genève.
 Art. 3
 Les chiffres figurant ci-dessus sont valables pour tout référendum municipal et toute initiative municipale dont le lancement a lieu après la publication du présent arrêté.
 Art. 4
-Les chiffres figurant ci-dessus sont valables jusqu'à la publication du prochain arrêté.
-Art. 5
-L’arrêté constatant le nombre d'électeurs et électrices de chaque commune au 31 décembre 2010 et fixant le nombre de signatures requis pour l'aboutissement d'un référendum
-municipal ou d'une initiative municipale, du 19 janvier 2011, est abrogé.
+L’arrêté constatant le nombre d'électeurs et électrices de chaque commune au 31 décembre 2011 et fixant le nombre de signatures requis pour l'aboutissement d'un référendum
+municipal ou d'une initiative municipale, du 1er février 2012, est abrogé.
 
 RSG
 
@@ -316,7 +319,7 @@ Intitulé
 
 A 5 05.04
 
-ACE constatant le nombre d'électeurs et électrices de chaque commune au 31 décembre 2011 et fixant le
+ACE constatant le nombre d'électeurs et électrices de chaque commune au 31 décembre 2012 et fixant le
 nombre de signatures requis pour l'aboutissement d'un référendum municipal ou d'une initiative municipale
 
 Modification : néant
@@ -327,4 +330,4 @@ d'adoption
 Entrée en
 vigueur
 
-01.02.2012 08.02.2012
+30.01.2013 06.02.2013
