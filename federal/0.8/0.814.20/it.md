@@ -4,8 +4,8 @@ sr: "0.814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/835_835_835"
 title: "Convenzione del 17 marzo 1992 sulla protezione e l'utilizzazione dei corsi d'acqua transfrontalieri e dei laghi internazionali (con All.)"
 lang: "it"
-version: "2012-11-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20121129/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20121129-it-pdf-a.pdf"
+version: "2013-02-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20130206/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20130206-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 giugno 19942
 Ratificata dalla Svizzera con strumento depositato il 23 maggio 1995
 Entrata in vigore per la Svizzera il 6 ottobre 1996
 
-(Stato 29 novembre 2012)
+(Stato 6 febbraio 2013)
 
 Preambolo
 Le Parti alla presente Convenzione,
@@ -65,7 +65,7 @@ Facendo riferimento alle decisioni I (42) e I (44) adottate dalla Commissione ec
 (Sofia (Bulgaria), 17 ottobre–3 novembre 1989),
 Sottolineando che la cooperazione tra i Paesi membri in materia di protezione e di
 utilizzazione delle acque transfrontaliere deve essere prioritaria mediante la elaborazione di accordi tra Paesi rivieraschi delle stesse acque, in particolare se tali accordi non esistono ancora,
-Hanno convenuto quanto segue:
+hanno convenuto quanto segue:
 Art. 1
 
 Definizioni
@@ -89,6 +89,8 @@ Parte contraente alla presente Convenzione;
 transfrontaliere;
 5. L’espressione «organo comune» significa ogni commissione bilaterale o multilaterale o ogni altro meccanismo istituzionale appropriato di cooperazione tra le Parti
 rivierasche;
+6. L’espressione «sostanze pericolose» significa le sostanze tossiche, cancerogene,
+mutagene, teratogene o bio-accumulative, soprattutto quando sono persistenti;
 
 2
 
@@ -97,8 +99,6 @@ e dei laghi internazionali. Conv.
 
 0.814.20
 
-6. L’espressione «sostanze pericolose» significa le sostanze tossiche, cancerogene,
-mutagene, teratogene o bio-accumulative, soprattutto quando sono persistenti;
 7. La definizione dell’espressione «tecnologia disponibile ottimale» figura all’annesso I della presente Convenzione.
 
 Parte I
@@ -150,16 +150,17 @@ il principio secondo il quale «chi inquina, paga», in virtù del quale i costi
 delle misure di prevenzione, di controllo e di riduzione dell’inquinamento
 sono a carico di colui che inquina;
 
-3
-
-0.814.20
 c)
-
-Protezione dell’equilibrio ecologico
 
 le risorse in acqua sono gestite in modo da corrispondere alle esigenze della
 generazione attuale, senza tuttavia che venga compromessa la capacità delle
 generazioni future di soddisfare le loro esigenze.
+
+3
+
+0.814.20
+
+Protezione dell’equilibrio ecologico
 
 6. Le Parti rivierasche cooperano su una base di uguaglianza e di reciprocità, in
 particolare per mezzo di accordi bilaterali e multilaterali, in vista di elaborare politiche, programmi e strategie armonizzate, applicabili a tutti i bacini idrografici interessati o a parte di essi, e finalizzati a prevenire, controllare e ridurre l’impatto transfrontaliero ed a tutelare l’ambiente delle acque transfrontaliere o l’ambiente sul
@@ -219,17 +220,17 @@ ambientali ottimali, al fine di ridurre gli apporti di alimenti e di sostanze
 pericolose provenienti da fonti diffuse, in particolare quando la fonte principale è l’agricoltura (all’Annesso II della presente Convenzione troviamo
 linee direttive per l’elaborazione di metodologie ambientali ottimali);
 
-Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali. Conv.
-
-0.814.20
-
 h)
 
 che ci si possa avvalere della valutazione dell’impatto sull’ambiente e di altri
 mezzi di valutazione;
 
+Protezione e utilizzazione dei corsi d’acqua transfrontalieri
+e dei laghi internazionali. Conv.
+
 i)
+
+0.814.20
 
 che sia incoraggiata la gestione durevole delle risorse di acqua compresa
 l’applicazione di un approccio eco-sistemico;
@@ -285,16 +286,16 @@ c)
 
 a mettere a punto e ad applicare tecnologie, metodi di produzione e modalità
 di consumo che rispettino l’ambiente;
-5
-
-0.814.20
-
-Protezione dell’equilibrio ecologico
 
 d)
 
 a sopprimere progressivamente e/o sostituire le sostanze che rischiano di
 avere un impatto transfrontaliero;
+5
+
+0.814.20
+
+Protezione dell’equilibrio ecologico
 
 e)
 
@@ -347,6 +348,9 @@ adattano quelle già esistenti, nel caso ciò sia necessario per eliminare le co
 loro reciproche relazioni e la condotta da adottare per quanto concerne la prevenzione, il controllo e la riduzione dell’impatto transfrontaliero. Le Parti rivierasche
 specificano il bacino idrografico, ovvero la (o le) Parte(i) di questo bacino che sono
 oggetto di una cooperazione. Tali accordi o intese includono le questioni pertinenti
+di cui alla presente Convenzione, nonché ogni altra questione alla quale le Parti
+rivierasche possano ritenere necessario di cooperare.
+
 6
 
 Protezione e utilizzazione dei corsi d’acqua transfrontalieri
@@ -354,8 +358,6 @@ e dei laghi internazionali. Conv.
 
 0.814.20
 
-di cui alla presente Convenzione, nonché ogni altra questione alla quale le Parti
-rivierasche possano ritenere necessario di cooperare.
 2. Gli accordi o le intese di cui al paragrafo 1 del presente articolo prevedono la
 creazione di organi comuni. Le competenze di questi organi comuni sono in particolare, e fatti salvi gli accordi o le intese pertinenti esistenti, le seguenti:
 a)
@@ -414,16 +416,15 @@ possono, se sono tutte d’accordo, invitare questo Stato costiero a svolgere un
 adeguato nelle attività degli organi comuni multilaterali istituiti dalle Parti rivierasche di tali acque transfrontaliere.
 4. Gli organi comuni ai sensi della presente Convenzione invitano gli organi comuni
 istituiti dagli Stati costieri al fine di tutelare l’ambiente marino che subisce direttamente un impatto transfrontaliero a cooperare per armonizzare i loro lavori e prevenire, controllare e ridurre questo impatto transfrontaliero.
+5. Qualora esistano due organi comuni o più nello stesso bacino idrografico, questi
+si sforzano di coordinare le loro attività al fine di rafforzare la prevenzione, il controllo e la riduzione dell’impatto transfrontaliero in questo bacino.
 
 7
 
 0.814.20
+Art. 10
 
 Protezione dell’equilibrio ecologico
-
-5. Qualora esistano due organi comuni o più nello stesso bacino idrografico, questi
-si sforzano di coordinare le loro attività al fine di rafforzare la prevenzione, il controllo e la riduzione dell’impatto transfrontaliero in questo bacino.
-Art. 10
 
 Consultazioni
 
@@ -467,11 +468,6 @@ disponibili, in particolare sulle seguenti questioni:
 
 8
 
-Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali. Conv.
-
-0.814.20
-
 a)
 
 stato ambientale delle acque transfrontaliere;
@@ -483,6 +479,11 @@ esperienza acquisita nell’attuazione e nello sfruttamento della migliore tecno
 c)
 
 dati relativi alle emissioni e dati di monitoraggio;
+
+Protezione e utilizzazione dei corsi d’acqua transfrontalieri
+e dei laghi internazionali. Conv.
+
+0.814.20
 
 d)
 
@@ -528,11 +529,6 @@ direzione, controllo, coordinamento e supervisione dell’assistenza;
 b)
 
 agevolazioni e servizi che la Parte che richiede assistenza deve fornire localmente, compresa, se del caso, la semplificazione degli adempimenti doganali;
-9
-
-0.814.20
-
-Protezione dell’equilibrio ecologico
 
 c)
 
@@ -543,8 +539,12 @@ nonché a consentire il transito sul territorio di Parti terze, se del caso;
 d)
 
 modalità di rimborso dei servizi di assistenza.
+9
 
+0.814.20
 Art. 16
+
+Protezione dell’equilibrio ecologico
 
 Informazione del pubblico
 
@@ -575,7 +575,10 @@ corrispettivo.
 
 Parte III
 Disposizioni istituzionali e disposizioni finali
-Art. 17 Riunione delle Parti
+Art. 17
+
+Riunione delle Parti
+
 1. La prima riunione delle Parti è convocata non oltre un anno dopo la data di entrata in vigore della presente Convenzione. In seguito, avranno luogo riunioni ordinarie
 ogni tre anni o ad intervalli più ravvicinati fissati dal Regolamento interno. Le Parti
 terranno una riunione straordinaria, qualora sia stato così deciso in una riunione
@@ -584,17 +587,13 @@ riserva che detta domanda abbia ricevuto l’appoggio di un terzo almeno delle P
 nei sei mesi successivi alla sua comunicazione all’insieme delle Parti.
 2. Durante le loro riunioni, le Parti seguono l’attuazione della presente Convenzione
 e tenendo a mente questo obiettivo:
-a)
 
 10
 
+a)
+
 esaminano le loro politiche e procedure metodologiche in materia di protezione e di utilizzazione delle acque transfrontaliere, in vista di migliorare
 ulteriormente la protezione e l’utilizzazione di queste acque;
-
-Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali. Conv.
-
-0.814.20
 
 b)
 
@@ -607,7 +606,12 @@ c)
 sollecitano, se del caso, i servizi degli organi competenti della CEE nonché
 di altri organi internazionali o di taluni comitati competenti per tutte le questioni connesse con la realizzazione degli obiettivi della presente Convenzione;
 
+Protezione e utilizzazione dei corsi d’acqua transfrontalieri
+e dei laghi internazionali. Conv.
+
 d)
+
+0.814.20
 
 nella loro prima riunione, esaminano il regolamento interno delle loro riunioni e lo adottano per consenso;
 
@@ -661,13 +665,6 @@ Emendamenti alla Convenzione
 1. Ogni Parte può proporre emendamenti alla presente Convenzione.
 2. Le proposte di emendamenti alla presente Convenzione sono esaminate nel corso
 di una riunione delle Parti.
-
-11
-
-0.814.20
-
-Protezione dell’equilibrio ecologico
-
 3. Il testo di ogni proposta di emendamento alla presente Convenzione viene sottoposto per iscritto al Segretario esecutivo della Commissione economica per l’Europa
 che lo comunica a tutte le Parti almeno novanta giorni prima della riunione durante
 la quale l’emendamento è proposto per adozione.
@@ -675,6 +672,12 @@ la quale l’emendamento è proposto per adozione.
 in vigore nei confronti delle Parti alla Convenzione che l’hanno accettato il novantesimo giorno successivo alla data in cui due terzi tra di loro hanno depositato presso
 il Depositario il loro strumento di accettazione dell’emendamento. L’emendamento
 entra in vigore nei confronti di ogni altra Parte, il novantesimo giorno successivo
+11
+
+0.814.20
+
+Protezione dell’equilibrio ecologico
+
 alla data in cui questa Parte ha depositato il suo strumento di accettazione
 dell’emendamento.
 Art. 22
@@ -714,15 +717,7 @@ Commissione economica per l’Europa in virtù del paragrafo 8 della Risoluzione
 d’integrazione economica regionale costituite da Stati sovrani, membri della Commissione economica per l’Europa i quali hanno ad esse trasferito competenza per le
 materie trattate dalla presente Convenzione, compresa la competenza di concludere
 trattati su tali materie.
-
-12
-
-Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali. Conv.
-
 Art. 24
-
-0.814.20
 
 Depositario
 
@@ -736,11 +731,27 @@ Ratifica, accettazione, approvazione ed adesione
 degli Stati e delle Organizzazioni d’integrazione economica regionale firmatarie.
 2. La presente Convenzione è aperta all’adesione degli Stati e delle Organizzazioni
 di cui all’articolo 23.
-3. Ogni Organizzazione di cui all’articolo 23 che diviene Parte alla presente Convenzione senza che nessuno degli Stati membri di detta Convenzione ne sia Parte è
+12
+
+Protezione e utilizzazione dei corsi d’acqua transfrontalieri
+e dei laghi internazionali. Conv.
+
+0.814.20
+
+3.3 Ogni altro Stato non contemplato nel paragrafo 2, che è Membro delle Nazioni
+Unite, può aderire alla Convenzione con l’accordo della riunione delle Parti. Nel suo
+strumento di adesione, lo Stato in questione dichiara di avere ottenuto l’accordo
+della riunione delle Parti per aderire alla Convenzione e precisa la data in cui tale
+consenso gli è stato notificato. La riunione delle Parti non prenderà in esame nessuna
+domanda inoltrata da Stati membri che chiedono il suo accordo per l’adesione alla
+Convenzione fino a quando il presente paragrafo non sarà entrato in vigore per tutti
+gli Stati e tutte le Organizzazioni che erano parte alla presente Convenzione il 28
+novembre 2003.
+4.4 Ogni Organizzazione di cui all’articolo 23 che diviene Parte alla presente Convenzione senza che nessuno degli Stati membri di detta Convenzione ne sia Parte è
 vincolata da tutti gli obblighi che derivano dalla Convenzione. Quando uno o più
 Stati membri di tale Organizzazione sono parti alla presente Convenzione, tale
 Organizzazione ed i suoi Stati membri stabiliscono di comune accordo le loro rispettive responsabilità nella esecuzione degli obblighi contratti in virtù della Convenzione. In tal caso, l’Organizzazione e gli Stati membri non sono abilitati ad esercitare congiuntamente i diritti che derivano dalla presente Convenzione.
-4. Nei loro strumenti di ratifica, di accettazione, di approvazione o di adesione, le
+5.5 Nei loro strumenti di ratifica, di accettazione, di approvazione o di adesione, le
 Organizzazioni d’integrazione economica regionale di cui all’articolo 23 indicano la
 portata della loro competenza nei confronti delle materie che sono oggetto della presente Convenzione. Inoltre, queste Organizzazioni informano il Depositario di ogni
 modifica importante della portata della loro competenza.
@@ -753,23 +764,33 @@ data di deposito del sedicesimo strumento di ratifica, di accettazione, di appro
 2. Ai fini del paragrafo 1 del presente articolo, lo strumento depositato da una
 Organizzazione d’integrazione economica regionale non si aggiunge a quelli che
 sono depositati dagli Stati membri di questa organizzazione.
-3. Nei confronti di ciascun Stato o Organizzazione di cui all’articolo 23 che ratifica,
-accetta o approva la presente Convenzione o vi aderisce dopo il deposito del sedicesimo strumento di ratifica, di accettazione, di approvazione o di adesione, la Convenzione entra in vigore il novantesimo giorno successivo alla data di deposito da
-parte di questo Stato o Organizzazione del suo strumento di ratifica, di accettazione,
-di approvazione o di adesione.
+3.6 Nei confronti di ciascun Stato o Organizzazione di cui all’articolo 23 o al paragrafo 3 dell’articolo 25 che ratifica, accetta o approva la presente Convenzione o vi
+aderisce dopo il deposito del sedicesimo strumento di ratifica, di accettazione, di
+approvazione o di adesione, la Convenzione entra in vigore il novantesimo giorno
+successivo alla data di deposito da parte di questo Stato o Organizzazione del suo
+strumento di ratifica, di accettazione, di approvazione o di adesione.
+
+3
+4
+5
+6
+
+Introdotto dalla Dec. n. III/1 del 28 nov. 2003, in vigore dal 6 feb. 2013 (RU 2013 377).
+Originario par. 3.
+Originario par. 4.
+Aggiornato dalla Dec. n. III/1 del 28 nov. 2003, in vigore dal 6 feb. 2013 (RU 2013 377).
+
+13
+
+0.814.20
 Art. 27
+
+Protezione dell’equilibrio ecologico
 
 Denuncia
 
 In ogni tempo, successivamente allo scadere di un termine di tre anni a decorrere
 dalla data in cui la presente Convenzione è entrata in vigore nei confronti
-
-13
-
-0.814.20
-
-Protezione dell’equilibrio ecologico
-
 di una Parte, detta Parte può denunciare la Convenzione per mezzo di una notifica
 scritta indirizzata al Depositario. Questa denuncia ha effetto il novantesimo giorno
 successivo alla data di ricezione della sua notifica da parte del Depositario.
@@ -1042,7 +1063,7 @@ reso la sentenza oppure, se quest’ultimo non può esserne investito, ad un alt
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione il 29 novembre 20123
+Campo d'applicazione il 29 novembre 20127
 Stati partecipanti
 
 Ratifica
@@ -1057,7 +1078,7 @@ Bosnia e Erzegovinaa
 Bulgariaa
 Ceca, Repubblicaa
 Croaziaa
-Danimarca* a
+Danimarca* a b
 Estoniaa
 Finlandiaa
 Francia* a
@@ -1071,7 +1092,7 @@ Lituania* a
 Lussemburgoa
 Moldovaa
 Norvegiaa
-Paesi Bassi*a, b
+Paesi Bassi*a c
 Poloniaa
 Portogalloa
 Romaniaa
@@ -1124,7 +1145,7 @@ Ungheriaa
 8 ottobre
 2 settembre
 
-3
+7
 
 20
 
@@ -1237,7 +1258,7 @@ Entrata in vigore
 6 ottobre
 1996
 
-RU 1997 835, 2004 4007, 2010 3613 e 2013 283.
+RU 1997 835, 2004 4007, 2010 3613 e 2013 283 377.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1261,6 +1282,7 @@ Uzbekistana
 
 a
 b
+c
 
 Entrata in vigore
 
@@ -1280,6 +1302,7 @@ http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internaz
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Questo Stato partecipante ha accettato la dec. III/1 del 28 nov. 2003 (emendamento agli
 art. 25 e 26).
+L’emendamento non vale né per le isole Faeröer né per la Groenlandia.
 Al Regno in Europa.
 
 21

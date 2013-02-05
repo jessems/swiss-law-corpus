@@ -4,8 +4,8 @@ sr: "0.814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/835_835_835"
 title: "Convention du 17 mars 1992 sur la protection et l'utilisation des cours d'eau transfrontières et des lacs internationaux (avec annexes)"
 lang: "fr"
-version: "2012-11-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20121129/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20121129-fr-pdf-a.pdf"
+version: "2013-02-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20130206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20130206-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclue à Helsinki le 17 mars 1992
 Approuvée par l’Assemblée fédérale le 2 juin 19941
 Instrument de ratification déposé par la Suisse le 23 mai 1995
 Entrée en vigueur pour la Suisse le 6 octobre 1996
-(Etat le 29 novembre 2012)
+(Etat le 6 février 2013)
 
 Préambule
 Les Parties à la présente Convention,
@@ -763,21 +763,35 @@ Ratification, acceptation, approbation et adhésion
 1. La présente Convention est soumise à la ratification, l’acceptation ou l’approbation des Etats et des organisations d’intégration économique régionale signataires.
 2. La présente Convention est ouverte à l’adhésion des Etats et organisations visés à
 l’art. 23.
-3. Toute organisation visée à l’art. 23 qui devient Partie à la présente Convention
+3.3 Tout autre Etat non visé au par. 2, qui est membre de l’Organisation des Nations
+Unies, peut adhérer à la Convention avec l’accord de la Réunion des Parties. Dans
+son instrument d’adhésion, ledit Etat indique avoir obtenu l’accord de la Réunion
+des Parties pour adhérer à la Convention, et précise la date à laquelle il a reçu notification de cet accord. La Réunion des Parties n’examinera aucune demande émanant
+de Membres de l’Organisation des Nations Unies qui sollicitent son accord pour
+adhérer à la Convention avant que le présent paragraphe ne soit entré en vigueur à
+l’égard de tous les Etats et de toutes les organisations qui étaient Parties à la
+Convention au 28 novembre 2003.
+4.4 Toute organisation visée à l’art. 23 qui devient Partie à la présente Convention
 sans qu’aucun de ses Etats membres n’en soit Partie est liée par toutes les obligations qui découlent de la Convention. Lorsqu’un ou plusieurs Etats membres d’une
 telle organisation sont Parties à la présente Convention, cette organisation et ses
 Etats membres conviennent de leurs responsabilités respectives dans l’exécution des
 obligations contractées en vertu de la Convention. En pareil cas, l’organisation et les
-Etats membres ne sont pas habilités à exercer concurremment les droits qui découlent de la présente Convention.
-4. Dans leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion, les organisations d’intégration économique régionale visées à l’art. 23 indiquent l’étendue de leur compétence à l’égard des matières dont traite la présente
-Convention. En outre, ces organisations informent le Dépositaire de toute modification importante de l’étendue de leur compétence.
+3
+4
+
+Introduit par la D III/1 du 28 nov. 2003, en vigueur depuis le 6 fév. 2013 (RO 2013 377).
+Anciennement par. 3
 
 13
 
 0.814.20
-Art. 26
 
 Protection de l’équilibre écologique
+
+Etats membres ne sont pas habilités à exercer concurremment les droits qui découlent de la présente Convention.
+5.5 Dans leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion, les organisations d’intégration économique régionale visées à l’art. 23 indiquent l’étendue de leur compétence à l’égard des matières dont traite la présente
+Convention. En outre, ces organisations informent le Dépositaire de toute modification importante de l’étendue de leur compétence.
+Art. 26
 
 Entrée en vigueur
 
@@ -787,10 +801,12 @@ d’adhésion.
 2. Aux fins du par. 1 du présent article, l’instrument déposé par une organisation
 d’intégration économique régionale ne s’ajoute pas à ceux qui sont déposés par les
 Etats membres de cette organisation.
-3. A l’égard de chaque Etat ou organisation visé à l’art. 23 qui ratifie, accepte ou
-approuve la présente Convention ou y adhère après le dépôt du seizième instrument
-de ratification, d’acceptation, d’approbation ou d’adhésion, la Convention entre en
-vigueur le quatre-vingt-dixième jour qui suit la date du dépôt par cet Etat ou organisation de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
+3. A l’égard de chaque Etat ou organisation visé à l’art. 23 ou au par. 3 de l’art. 256
+qui ratifie, accepte ou approuve la présente Convention ou y adhère après le dépôt
+du seizième instrument de ratification, d’acceptation, d’approbation ou d’adhésion,
+la Convention entre en vigueur le quatre-vingt-dixième jour qui suit la date du dépôt
+par cet Etat ou organisation de son instrument de ratification, d’acceptation,
+d’approbation ou d’adhésion.
 Art. 27
 
 Dénonciation
@@ -806,16 +822,30 @@ Textes authentiques
 L’original de la présente Convention, dont les textes anglais, français et russe sont
 également authentiques, est déposé auprès du Secrétaire général de l’Organisation
 des Nations Unies.
-En foi de quoi, les soussignés, à ce dûment autorisés, ont signé la présente Convention.
-Fait à Helsinki, le dix-sept mars mil neuf cent quatre-vingt douze.
-(Suivent les signatures)
+
+5
+6
 
 14
+
+Anciennement par. 4
+Mis à jour par la D III/1 du 28 nov. 2003, en vigueur depuis le 6 fév. 2013
+(RO 2013 377).
 
 Protection et utilisation des cours d’eau transfrontières
 et des lacs internationaux. Conv.
 
 0.814.20
+
+En foi de quoi, les soussignés, à ce dûment autorisés, ont signé la présente Convention.
+Fait à Helsinki, le dix-sept mars mil neuf cent quatre-vingt douze.
+(Suivent les signatures)
+
+15
+
+0.814.20
+
+Protection de l’équilibre écologique
 
 Annexe I
 
@@ -856,11 +886,12 @@ les technologies peu polluantes ou sans déchets.
 2. Il résulte de ce qui précède que pour un procédé particulier, la «meilleure technologie disponible» évoluera dans le temps, en fonction des progrès technologiques, de
 facteurs économiques et sociaux et de l’évolution des connaissances et de la compréhension scientifiques.
 
-15
+16
+
+Protection et utilisation des cours d’eau transfrontières
+et des lacs internationaux. Conv.
 
 0.814.20
-
-Protection de l’équilibre écologique
 
 Annexe II
 
@@ -903,9 +934,6 @@ adoption d’un système d’octroi d’autorisation assorti d’une série de r
 2. Pour déterminer quelle combinaison de mesures constitue la meilleure pratique
 environnementale, de façon générale ou dans des cas particuliers, il conviendra de
 prendre particulièrement en considération:
-
-16
-
 a)
 
 le risque pour l’environnement que présentent:
@@ -938,28 +966,27 @@ g)
 
 les conséquences sociales et économiques.
 
-Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux. Conv.
-
-0.814.20
-
-3. Il résulte de ce qui précède que, pour une source particulière, les meilleures pratiques environnementales évolueront dans le temps, en fonction des progrès technologiques, de facteurs économiques et sociaux et de l’évolution des connaissances et de
-la compréhension scientifiques.
-
 17
 
 0.814.20
 
 Protection de l’équilibre écologique
 
+3. Il résulte de ce qui précède que, pour une source particulière, les meilleures pratiques environnementales évolueront dans le temps, en fonction des progrès technologiques, de facteurs économiques et sociaux et de l’évolution des connaissances et de
+la compréhension scientifiques.
+
+18
+
+Protection et utilisation des cours d’eau transfrontières
+et des lacs internationaux. Conv.
+
+0.814.20
+
 Annexe III
 
 Lignes directrices pour la mise au point d’objectifs et de critères
 de qualité de l’eau
 Les objectifs et critères de qualité de l’eau:
-
-18
-
 a)
 
 tiennent compte du but poursuivi, qui est de préserver et, si nécessaire,
@@ -989,10 +1016,11 @@ f)
 tiennent compte du degré de réalisation des objectifs et des mesures de protection supplémentaires, fondés sur les limites d’émission, qui peuvent se
 révéler nécessaires dans des cas particuliers.
 
+19
+
 0.814.20
 
-Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux. Conv.
+Protection de l’équilibre écologique
 
 Annexe IV
 
@@ -1036,11 +1064,13 @@ lui permettent, si cela est nécessaire, de citer et d’entendre des témoins o
 des experts.
 
 10. Les Parties et les arbitres protègent le secret de tout renseignement qu’ils reçoivent à titre confidentiel pendant la procédure d’arbitrage.
-19
+
+20
+
+Protection et utilisation des cours d’eau transfrontières
+et des lacs internationaux. Conv.
 
 0.814.20
-
-Protection de l’équilibre écologique
 
 11. Le tribunal arbitral peut, à la demande de l’une des Parties, recommander des
 mesures conservatoires.
@@ -1068,14 +1098,13 @@ la sentence peut être soumis par l’une des Parties au tribunal arbitral qui a
 ladite sentence ou, si ce dernier ne peut en être saisi, à un autre tribunal constitué à
 cet effet de la même manière que le premier.
 
-20
+21
 
 0.814.20
 
-Protection et utilisation des cours d’eau transfrontières
-et des lacs internationaux. Conv.
+Protection de l’équilibre écologique
 
-Champ d’application le 29 novembre 20123
+Champ d’application le 29 novembre 20127
 Etats parties
 
 Ratification
@@ -1090,7 +1119,7 @@ Belgique
 Bosnie et Herzégovine a
 Bulgarie a
 Croatie a
-Danemark* a
+Danemark* a c
 Espagne* a
 Estonie a
 Finlande a
@@ -1117,8 +1146,6 @@ Slovaquie
 Slovénie
 Suède a
 Suisse a
-Turkménistan
-Ukraine
 
 5 janvier
 30 janvier
@@ -1156,10 +1183,10 @@ Ukraine
 13 avril
 5 août
 23 mai
-29 août
-8 octobre
 
-3
+7
+
+22
 
 Entrée en vigueur
 
@@ -1199,8 +1226,6 @@ Entrée en vigueur
 1999 A
 1993
 1995
-2012 A
-1999 A
 
 6 octobre
 6 octobre
@@ -1238,8 +1263,6 @@ Entrée en vigueur
 12 juillet
 6 octobre
 6 octobre
-27 novembre
-6 janvier
 
 1996
 1996
@@ -1277,18 +1300,15 @@ Entrée en vigueur
 1999
 1996
 1996
-2012
-2000
 
-RO 1997 855 et 2004 4007, 2010 3613, 2012 283.
+RO 1997 855 et 2004 4007, 2010 3613, 2013 283 377.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-21
+Protection et utilisation des cours d’eau transfrontières
+et des lacs internationaux. Conv.
 
 0.814.20
-
-Protection de l’équilibre écologique
 
 Etats parties
 
@@ -1297,26 +1317,44 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Turkménistan
+Ukraine
 Union européenne (UE)
 
+29 août
+2012 A
+8 octobre
+1999 A
 14 septembre 1995
 
+27 novembre
+6 janvier
 6 octobre
 
 *
 
 a
 b
+c
 
-22
-
+2012
+2000
 1996
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Cet Etat partie a accepté la décision III/1 du 28 novembre 2003
 (amendements aux art. 25 et 26 de la convention).
 Pour le Royaume en Europe
+La mod. n’est pas applicable aux Iles Féroé et Groenland
+
+23
+
+0.814.20
+
+24
+
+Protection de l’équilibre écologique
