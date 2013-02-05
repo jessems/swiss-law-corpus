@@ -4,14 +4,14 @@ sr: "0.510.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/429"
 title: "Protocole additionnel du 19 juin 1995 à la Convention entre les États parties au Traité de l'Atlantique Nord et les autres États participant au Partenariat pour la paix sur le statut de leurs forces (Protocole additionnel au SOFA du PPP)"
 lang: "fr"
-version: "2003-05-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/429/20030509/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-429-20030509-fr-pdf-a.pdf"
+version: "2013-02-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/429/20130206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-429-20130206-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduction1
-
 0.510.11
+
+Traduction1
 
 Protocole additionnel
 à la Convention entre les Etats parties au Traité de l’Atlantique Nord et
@@ -22,7 +22,9 @@ Conclu à Bruxelles le 19 juin 1995
 Instrument de ratification déposé par la Suisse le 9 avril 2003
 Entré en vigueur pour la Suisse le 9 mai 2003
 
-(Etat le 2 septembre 2003)
+(Etat le 6
+
+février 2013)
 
 Les Etats parties au présent Protocole additionnel à la Convention entre les Etats
 parties au traité de l’Atlantique Nord et les autres Etats participants au Partenariat
@@ -30,7 +32,6 @@ pour la paix sur le statut de leurs forces2,
 ci-après dénommée la Convention;
 considérant que la législation nationale de certaines Parties à la Convention ne prévoit pas la peine de mort;
 sont convenus de ce qui suit:
-
 Art. I
 Dans la mesure où une juridiction lui est reconnue par les dispositions de la Convention, chaque Etat partie au présent Protocole additionnel s’abstiendra d’appliquer
 la peine de mort à un membre et à la famille d’un membre d’une force et de
@@ -63,25 +64,26 @@ Statut des militaires
 Fait à Bruxelles le 19 juin 1995, en anglais et en français, les deux textes faisant
 également foi, en un seul exemplaire qui sera déposé dans les archives du Gouvernement des Etats-Unis d’Amérique. Celui-ci en transmettra des copies certifiées
 conformes à tous les Etats signataires.
-
 (Suivent les signatures)
 
 2
 
 0.510.11
 
-SOFA du PPP - Prot. add.
+SOFA du PPP. Prot. add.
 
-Champ d’application du protocole additionnel le 5 mai 2003
+Champ d’application du protocole additionnel le 6 février 20133
 Etats parties
 
 Ratification
 
 Albanie
 Allemagne*
+Arménie
 Autriche
 Azerbaïdjan
 Belgique
+Bosnie et Herzégovine
 Bulgarie
 Canada
 Croatie
@@ -93,13 +95,16 @@ France
 Géorgie
 Grèce
 Hongrie
+Islande
 Italie
 Kazakhstan
+Kirghizistan
 Lettonie
 Lituanie
 Luxembourg
 Macédoine
 Moldova
+Monténégro
 Norvège*
 Ouzbékistan
 Pays-Bas*
@@ -107,17 +112,17 @@ Pologne
 Portugal
 République tchèque
 Roumanie
+Russie*
 Slovaquie
 Slovénie
-Suède
-Suisse**
-Ukraine
 
 9 mai
 24 septembre
+16 avril
 3 août
 3 mars
 10 octobre
+1er février
 29 mai
 2 mai
 11 janvier
@@ -129,13 +134,16 @@ Ukraine
 19 mai
 30 juin
 14 décembre
+15 mai
 23 septembre
 6 novembre
+25 août
 19 avril
 15 août
 14 septembre
 19 juin
 1er octobre
+27 janvier
 4 octobre
 30 janvier
 26 juin
@@ -143,23 +151,21 @@ Ukraine
 4 février
 27 mars
 5 juin
+28 août
 18 septembre
 18 janvier
-13 novembre
-9 avril
-26 avril
 
-*
-
-**
+3
 
 Entrée en vigueur
 
 1996
 1998
+2004
 1998
 2000
 1997
+2008
 1996
 1996
 2002
@@ -171,13 +177,16 @@ Entrée en vigueur
 1997
 2000
 1995
+2007
 1998
 1997
+2006
 1996
 1996
 2001
 1996
 1997
+2012
 1996
 1997
 1997
@@ -185,17 +194,17 @@ Entrée en vigueur
 2000
 1996
 1996
+2007
 1996
 1996
-1996
-2003
-2000
 
 8 juin
 24 octobre
+16 mai
 2 septembre
 2 avril
 9 novembre
+2 mars
 28 juin
 1er juin
 10 février
@@ -207,13 +216,16 @@ Entrée en vigueur
 18 juin
 30 juillet
 1er juin
+14 juin
 23 octobre
 6 décembre
+24 septembre
 1er juin
 14 septembre
 14 octobre
 19 juillet
 31 octobre
+26 février
 3 novembre
 1er mars
 26 juillet
@@ -221,17 +233,17 @@ Entrée en vigueur
 5 mars
 1er juin
 5 juillet
+27 septembre
 18 septembre
 1er juin
-13 décembre
-9 mai
-26 mai
 
 1996
 1998
+2004
 1998
 2000
 1997
+2008
 1996
 1996
 2002
@@ -243,13 +255,16 @@ Entrée en vigueur
 1997
 2000
 1996
+2007
 1998
 1997
+2006
 1996
 1996
 2001
 1996
 1997
+2012
 1996
 1997
 1997
@@ -257,22 +272,43 @@ Entrée en vigueur
 2000
 1996
 1996
+2007
 1996
 1996
-1996
-2003
-2000
 
-Les réserves et déclarations ne sont pas publiés au RO. Les textes en anglais pourront
-être obtenus à la Direction du droit international public (DDIP), Section des traités
-internationaux, 3003 Berne.
-Réserves et déclaration, voir ci-après.
+RO 2003 3128 et 2013 711.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 3
 
 0.510.11
+Suède
+Suisse*
+Ukraine
+*
 
 Statut des militaires
+
+13 novembre
+9 avril
+26 avril
+
+1996
+2003
+2000
+
+13 décembre
+9 mai
+26 mai
+
+1996
+2003
+2000
+
+Les réserves et déclarations, à l’exception de celle de la Suisse, ne sont pas publiés au
+RO. Les textes en anglais peuvent être obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 
 Réserves et déclaration de la Suisse relatives à la SOFA de l’OTAN
 Réserve relative à l’art. VII, al. 5 et 6
@@ -301,9 +337,12 @@ La Suisse accorde l’entraide administrative ou judiciaire dans le domaine fisc
 Font l’objet d’une assistance administrative, la correcte application des conventions
 de double imposition et la prévention l’utilisation abusive de ces conventions.
 S’agissant de l’entraide judiciaire, la Suisse accorde l’assistance, sous condition de
-réciprocité, uniquement pour les cas d'escroquerie fiscale.
+réciprocité, uniquement pour les cas d’escroquerie fiscale.
 Déclaration relative à l’art. VII
-L’acceptation par la Suisse de la juridiction pénale et disciplinaire des autorités militaires étrangères d’un Etat d’origine, conformément à l’art. VII du Statut des forces
-de l’OTAN, n’est pas applicable aux débats, aux délibérations des juges et au prononcé du jugement par un tribunal pénal de l’Etat d’origine sur le territoire suisse.
+L’acceptation par la Suisse de la juridiction pénale et disciplinaire des autorités
+militaires étrangères d’un Etat d’origine, conformément à l’art. VII du Statut des
+forces de l’OTAN, n’est pas applicable aux débats, aux délibérations des juges et au
+prononcé du jugement par un tribunal pénal de l’Etat d’origine sur le territoire
+suisse.
 
 4
