@@ -4,8 +4,8 @@ sr: "0.510.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/428"
 title: "Convention du 19 juin 1995 entre les États parties au Traité de l'Atlantique Nord et les autres États participant au Partenariat pour la paix sur le statut de leurs Forces (SOFA du PPP) (avec annexe)"
 lang: "fr"
-version: "2008-10-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/428/20081020/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-428-20081020-fr-pdf-a.pdf"
+version: "2013-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/428/20130207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-428-20130207-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Conclue à Bruxelles le 19 juin 1995
 Instrument de ratification déposé par la Suisse le 9 avril 2003
 Entrée en vigueur pour la Suisse le 9 mai 2003
 
-(Etat le 20 octobre 2008)
+(Etat le 7 février 2013)
 
 Les Etats parties au Traité de l’Atlantique Nord,
 signé à Washington le 4 avril 1949, et les Etats qui acceptent l’invitation à participer
@@ -93,7 +93,7 @@ un an après réception de la notification par le Gouvernement des Etats-Unis
 d’Amérique. Après l’expiration de ce délai d’un an, la présente Convention cessera
 2
 
-SOFA du PPP – Conv.
+SOFA du PPP. Conv.
 
 0.510.1
 
@@ -114,17 +114,19 @@ Etats signataires.
 
 Statut des militaires
 
-Champ d’application le 20 octobre 20083
+Champ d’application le 7 février 20133
 Etats parties
 
 Ratification
 
 Albanie
 Allemagne*
+Arménie
 Autriche*
 Azerbaïdjan
 Belgique*
-Bulgarie
+Bosnie et Herzégovine
+Bulgarie*
 Canada*
 Croatie*
 Danemark*
@@ -136,32 +138,35 @@ France*
 Géorgie
 Grèce*
 Hongrie
-Italie
+Islande
+Italie*
 Kazakhstan
+Kirghizistan
 Lettonie*
 Lituanie*
 Luxembourg
 Macédoine
 Moldova
+Monténégro
 Norvège*
 Ouzbékistan
 Pays-Bas*
 Pologne*
 Portugal*
-République tchèque
+République tchèque*
 Roumanie*
 Royaume-Uni*
 Russie*
 Slovaquie*
 Slovénie*
-Suède*
-Suisse*
 
 9 mai
 24 septembre
+16 avril
 3 août
 3 mars
 10 octobre
+1er février
 29 mai
 2 mai
 11 janvier
@@ -174,13 +179,16 @@ Suisse*
 19 mai
 30 juin
 14 décembre
+15 mai
 23 septembre
 6 novembre
+25 août
 19 avril
 15 août
 14 septembre
 19 juin
 1er octobre
+27 janvier
 4 octobre
 30 janvier
 26 juin
@@ -192,8 +200,6 @@ Suisse*
 28 août
 13 décembre
 18 janvier
-13 novembre
-9 avril
 
 3
 
@@ -203,9 +209,11 @@ Entrée en vigueur
 
 1996
 1998
+2004
 1998
 2000
 1997
+2008
 1996
 1996
 2002
@@ -218,13 +226,16 @@ Entrée en vigueur
 1997
 2000
 1995
+2007
 1998
 1997
+2006
 1996
 1996
 2001
 1996
 1997
+2012
 1996
 1997
 1997
@@ -236,14 +247,14 @@ Entrée en vigueur
 2007
 1995
 1996
-1996
-2003
 
 8 juin
 24 octobre
+16 mai
 2 septembre
 2 avril
 9 novembre
+2 mars
 28 juin
 1er juin
 10 février
@@ -256,13 +267,16 @@ Entrée en vigueur
 18 juin
 30 juillet
 13 janvier
+14 juin
 23 octobre
 6 décembre
+24 septembre
 19 mai
 14 septembre
 14 octobre
 19 juillet
 31 octobre
+26 février
 3 novembre
 1er mars
 26 juillet
@@ -274,14 +288,14 @@ Entrée en vigueur
 27 septembre
 13 janvier
 17 février
-13 décembre
-9 mai
 
 1996
 1998
+2004
 1998
 2000
 1997
+2008
 1996
 1996
 2002
@@ -294,13 +308,16 @@ Entrée en vigueur
 1997
 2000
 1996
+2007
 1998
 1997
+2006
 1996
 1996
 2001
 1996
 1997
+2012
 1996
 1997
 1997
@@ -312,45 +329,54 @@ Entrée en vigueur
 2007
 1996
 1996
-1996
-2003
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 2003 3105, 2009 63, 2013 709. Une version du champ d’application mise à jour est
+publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 0.510.1
 
-SOFA du PPP – Conv.
+SOFA du PPP. Conv.
 
 Etats parties
 
 Ratification
 
-Turquie*
+Suède*
 
+13 novembre
+9 avril
 20 avril
 26 avril
 
+Suisse*
+Turquie*
 Ukraine
 *
 
 Entrée en vigueur
 
+1996
+2003
 2000
 2000
 
+13 décembre
+9 mai
 20 mai
 26 mai
 
+1996
+2003
 2000
 2000
 
 Réserves et déclarations.
-Les réserves et déclarations, à l'exception de celles de la Suisse, ne sont pas publiés au
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiés au
 RO. Les textes en anglais pourront être obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
 
-Réserves et déclaration de la Suisse relatives à la SOFA de l’OTAN
+Réserves et déclaration de la Suisse relatives à la SOFA de
+l’OTAN
 Réserve relative à l’art. VII, al. 5 et 6
 I. La Suisse ne mettra les membres d’une troupe, d’un élément civil ou des personnes à leur charge à la disposition des autorités compétentes d’un Etat d’origine ou de
 séjour selon l’art. VII, al. 5, du Statut des forces de l’OTAN, ou ne fournira, dans de
@@ -384,7 +410,6 @@ militaires étrangères d’un Etat d’origine, conformément à l’art. VII d
 forces de l’OTAN, n’est pas applicable aux débats, aux délibérations des juges et au
 prononcé du jugement par un tribunal pénal de l’Etat d’origine sur le territoire
 suisse.
-
 5
 
 0.510.1
@@ -435,7 +460,7 @@ d.
 
 «Etat d’origine» signifie la Partie contractante dont relève la force;
 
-SOFA du PPP – Conv.
+SOFA du PPP. Conv.
 
 0.510.1
 
@@ -462,12 +487,10 @@ aux autorités centrales de ces Parties contractantes, sous réserve, toutefois,
 biens appartenant aux subdivisions politiques ne seront pas considérés comme étant
 des biens appartenant, au sens de l’art. 8, à une Partie contractante.
 Art. II
-Les membres d’une force ou d’un élément civil, ainsi que les personnes à leur
-charge, sont tenus de respecter les lois en vigueur dans l’Etat de séjour et de
-s’abstenir sur le territoire de cet Etat de toute activité incompatible avec l’esprit de la
-présente Convention et en particulier de toute activité politique. Au surplus, les
-autorités de l’Etat d’origine sont tenues de prendre les mesures nécessaires à cette
-fin.
+Les membres d’une force ou d’un élément civil, ainsi que les personnes à leur charge, sont tenus de respecter les lois en vigueur dans l’Etat de séjour et de s’abstenir
+sur le territoire de cet Etat de toute activité incompatible avec l’esprit de la présente
+Convention et en particulier de toute activité politique. Au surplus, les autorités de
+l’Etat d’origine sont tenues de prendre les mesures nécessaires à cette fin.
 Art. III
 1. Sans préjudice des dispositions du par. 2 du présent article, et à condition de se
 conformer aux formalités prescrites par l’Etat de séjour pour l’entrée et la sortie
@@ -487,15 +510,14 @@ ordre de mission collectif ou individuel dans la langue de l’Etat d’origine
 ainsi qu’en anglais et en français, délivré par le service compétent de l’Etat
 d’origine ou de l’Organisation du Traité de l’Atlantique Nord et attestant le
 statut de la personne ou de l’unité en tant que membre ou partie d’une force
-
+ainsi que l’ordre de déplacement. L’Etat de séjour peut exiger que l’ordre de
+déplacement soit contresigné par un de ses représentants à ce qualifié.
 7
 
 0.510.1
 
 Statut des militaires
 
-ainsi que l’ordre de déplacement. L’Etat de séjour peut exiger que l’ordre de
-déplacement soit contresigné par un de ses représentants à ce qualifié.
 3. Le passeport dont les membres d’un élément civil et les personnes à charge
 seront porteurs devra faire état de ladite qualité.
 4. Si un membre d’une force ou d’un élément civil cesse d’être au service de l’Etat
@@ -533,7 +555,7 @@ en plus de leur numéro d’immatriculation, une marque distincte de leur nation
 
 8
 
-SOFA du PPP – Conv.
+SOFA du PPP. Conv.
 
 0.510.1
 
@@ -659,7 +681,7 @@ autorités d’une Partie contractante et a été acquitté ou, en cas de condam
 subit ou a subi sa peine ou a été gracié, il ne peut plus être jugé de nouveau sur le
 10
 
-SOFA du PPP – Conv.
+SOFA du PPP. Conv.
 
 0.510.1
 
@@ -784,7 +806,7 @@ Norvège: Kr. 10 000
 
 12
 
-SOFA du PPP – Conv.
+SOFA du PPP. Conv.
 
 0.510.1
 
@@ -903,7 +925,7 @@ ce rapport est envoyé aux autorités de l’Etat d’origine qui décident alor
 délai si elles procéderont à une indemnisation à titre gracieux, et dans ce cas,
 en fixent le montant;
 
-SOFA du PPP – Conv.
+SOFA du PPP. Conv.
 
 0.510.1
 
@@ -993,7 +1015,7 @@ séjour. Sauf en ce qui concerne le traitement, les émoluments, ainsi que les b
 meubles corporels, visés au par. 1, les dispositions du présent article ne s’opposent
 16
 
-SOFA du PPP – Conv.
+SOFA du PPP. Conv.
 
 0.510.1
 
@@ -1095,7 +1117,7 @@ l’enlèvement des marchandises placées dans un entrepôt de douanes ou sous u
 
 18
 
-SOFA du PPP – Conv.
+SOFA du PPP. Conv.
 
 0.510.1
 
@@ -1173,7 +1195,7 @@ de dépôt dont il s’agit. La présente Convention entrera en vigueur, au rega
 
 20
 
-SOFA du PPP – Conv.
+SOFA du PPP. Conv.
 
 0.510.1
 
