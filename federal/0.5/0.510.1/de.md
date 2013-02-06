@@ -4,8 +4,8 @@ sr: "0.510.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/428"
 title: "Übereinkommen vom 19. Juni 1995 zwischen den Vertragsstaaten des Nordatlantikvertrags und den anderen an der Partnerschaft für den Frieden teilnehmenden Staaten über die Rechtsstellung ihrer Truppen (PfP-Truppenstatut) (mit Anhang)"
 lang: "de"
-version: "2008-10-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/428/20081020/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-428-20081020-de-pdf-a.pdf"
+version: "2013-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/428/20130207/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-428-20130207-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Abgeschlossen in Brüssel am 19. Juni 1995
 Ratifikationsurkunde von der Schweiz hinterlegt am 9. April 2003
 In Kraft getreten für die Schweiz am 9. Mai 2003
 
-(Stand am 20. Oktober 2008)
+(Stand am 7. Februar 2013)
 
 Die Vertragsstaaten
 des am 4. April 1949 in Washington beschlossenen Nordatlantikvertrags
@@ -118,17 +118,19 @@ Regierung der Vereinigten Staaten von Amerika übermittelt allen Unterzeichnerst
 
 Status von Angehörigen der Armee
 
-Geltungsbereich am 20. Oktober 20083
+Geltungsbereich am 7. Februar 20133
 Vertragsstaaten
 
 Ratifikation
 
-In-Kraft-Treten
+Inkrafttreten
 
 Albanien
+Armenien
 Aserbaidschan
 Belgien*
-Bulgarien
+Bosnien und Herzegowina
+Bulgarien*
 Dänemark*
 Deutschland*
 Estland*
@@ -136,15 +138,18 @@ Finnland*
 Frankreich*
 Georgien
 Griechenland*
-Italien
+Island
+Italien*
 Kanada*
 Kasachstan
+Kirgisistan
 Kroatien*
 Lettland*
 Litauen*
 Luxemburg
 Mazedonien
 Moldau
+Montenegro
 Niederlande*
 Norwegen*
 Österreich*
@@ -157,19 +162,21 @@ Schweiz*
 Slowakei*
 Slowenien*
 Spanien*
-Tschechische Republik
+Tschechische Republik*
 Türkei*
 Ukraine
 Ungarn
-Usbekistan
-Vereinigte Staaten*
 
 9. Mai
 1996
+16. April
+2004
 3. März
 2000
 10. Oktober
 1997
+1. Februar
+2008
 29. Mai
 1996
 8. Juli
@@ -185,10 +192,14 @@ Vereinigte Staaten*
 1997
 30. Juni
 2000
+15. Mai
+2007
 23. September 1998
 2. Mai
 1996
 6. November 1997
+25. August
+2006
 11. Januar
 2002
 19. April
@@ -200,6 +211,8 @@ Vereinigte Staaten*
 1996
 1. Oktober
 1997
+27. Januar
+2012
 26. Juni
 1997
 4. Oktober
@@ -229,16 +242,16 @@ Vereinigte Staaten*
 26. April
 2000
 14. Dezember 1995
-30. Januar
-1997
-9. August
-1995
 
 8. Juni
 1996
+16. Mai
+2004
 2. April
 2000
 9. November 1997
+2. März
+2008
 28. Juni
 1996
 7. August
@@ -254,11 +267,14 @@ Vereinigte Staaten*
 1997
 30. Juli
 2000
+14. Juni
+2007
 23. Oktober
 1998
 1. Juni
 1996
 6. Dezember 1997
+24. September 2006
 10. Februar
 2002
 19. Mai
@@ -270,6 +286,8 @@ Vereinigte Staaten*
 1996
 31. Oktober
 1997
+26. Februar
+2012
 26. Juli
 1997
 3. November 1996
@@ -298,31 +316,44 @@ Vereinigte Staaten*
 2000
 13. Januar
 1996
-1. März
-1997
-13. Januar
-1996
 
 3
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2003 3105, 2009 63 und 2013 709. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.510.1
 
 PfP-Truppenstatut
 
-Vereinigtes Königreich*
-*
+Vertragsstaaten
 
+Ratifikation
+
+Usbekistan
+Vereinigte Staaten*
+Vereinigtes Königreich*
+
+30. Januar
+9. August
 22. Juni
 
+*
+
+Inkrafttreten
+
+1997
+1995
 1999
 
+1. März
+13. Januar
 22. Juli
 
+1997
+1996
 1999
 
 Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht

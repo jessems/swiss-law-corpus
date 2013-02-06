@@ -4,8 +4,8 @@ sr: "0.510.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/428"
 title: "Convenzione del 19 giugno 1995 tra gli Stati parti del Trattato dell'Atlantico del Nord e gli altri Stati partecipanti al Partenariato per la pace relativa allo statuto delle loro forze (Statuto delle truppe del PPP) (con allegato)"
 lang: "it"
-version: "2008-10-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/428/20081020/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-428-20081020-it-pdf-a.pdf"
+version: "2013-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/428/20130207/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-428-20130207-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Conclusa a Bruxelles il 19 giugno 1995
 Ratificata con strumenti depositati dalla Svizzera il 9 aprile 2003
 Entrata in vigore per la Svizzera il 9 maggio 2003
 
-(Stato 20 ottobre 2008)
+(Stato 7 febbraio 2013)
 
 Gli Stati parti del Trattato dell’Atlantico del Nord,
 firmato a Washington il 4 aprile 1949, e gli Stati che accettano l’invito a partecipare
@@ -117,18 +117,20 @@ gli Stati firmatari.
 
 Statuto dei militari
 
-Campo d'applicazione il 20 ottobre 20083
+Campo d'applicazione il 7 febbraio 20133
 Stati partecipanti
 
 Ratifica
 
 Albania
+Armenia
 Austria*
 Azerbaigian
 Belgio*
-Bulgaria
+Bosnia ed Erzegovina
+Bulgaria*
 Canada*
-Ceca, Repubblica
+Ceca, Repubblica*
 Croazia*
 Danimarca*
 Estonia*
@@ -137,13 +139,16 @@ Francia*
 Georgia
 Germania*
 Grecia*
-Italia
+Islanda
+Italia*
 Kazakstan
+Kirghizistan
 Lettonia*
 Lituania*
 Lussemburgo
 Macedonia
 Moldova
+Montenegro
 Norvegia*
 Paesi Bassi*
 Polonia*
@@ -157,13 +162,13 @@ Spagna*
 Stati Uniti*
 Svezia*
 Svizzera*
-Turchia*
-Ucraina
 
 9 maggio
+16 aprile
 3 agosto
 3 marzo
 10 ottobre
+1° febbraio
 29 maggio
 2 maggio
 27 marzo
@@ -175,13 +180,16 @@ Ucraina
 19 maggio
 24 settembre
 30 giugno
+15 maggio
 23 settembre
 6 novembre
+25 agosto
 19 aprile
 15 agosto
 14 settembre
 19 giugno
 1° ottobre
+27 gennaio
 4 ottobre
 26 giugno
 4 aprile
@@ -195,8 +203,6 @@ Ucraina
 9 agosto
 13 novembre
 9 aprile
-20 aprile
-26 aprile
 
 3
 
@@ -205,9 +211,11 @@ Ucraina
 Entrata in vigore
 
 1996
+2004
 1998
 2000
 1997
+2008
 1996
 1996
 1996
@@ -219,13 +227,16 @@ Entrata in vigore
 1997
 1998
 2000
+2007
 1998
 1997
+2006
 1996
 1996
 2001
 1996
 1997
+2012
 1996
 1997
 1997
@@ -239,13 +250,13 @@ Entrata in vigore
 1995
 1996
 2003
-2000
-2000
 
 8 giugno
+16 maggio
 2 settembre
 2 aprile
 9 novembre
+2 marzo
 28 giugno
 1° giugno
 26 aprile
@@ -257,13 +268,16 @@ Entrata in vigore
 18 giugno
 24 ottobre
 30 luglio
+14 giugno
 23 ottobre
 6 dicembre
+24 settembre
 19 maggio
 14 settembre
 14 ottobre
 19 luglio
 31 ottobre
+26 febbraio
 3 novembre
 26 luglio
 4 maggio
@@ -277,16 +291,17 @@ Entrata in vigore
 13 gennaio
 13 dicembre
 9 maggio
-20 maggio
-26 maggio
 
+RU 2003 3105, 2009 63 e 2013 709.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 1996
+2004
 1998
 2000
 1997
+2008
 1996
 1996
 1996
@@ -298,13 +313,16 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1997
 1998
 2000
+2007
 1998
 1997
+2006
 1996
 1996
 2001
 1996
 1997
+2012
 1996
 1997
 1997
@@ -318,8 +336,6 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1996
 1996
 2003
-2000
-2000
 
 0.510.1
 
@@ -329,9 +345,13 @@ Stati partecipanti
 
 Ratifica
 
+Turchia*
+Ucraina
 Ungheria
 Uzbekistan
 
+20 aprile
+26 aprile
 14 dicembre
 30 gennaio
 
@@ -339,24 +359,24 @@ Uzbekistan
 
 Entrata in vigore
 
+2000
+2000
 1995
 1997
 
+20 maggio
+26 maggio
 13 gennaio
 1° marzo
 
+2000
+2000
 1996
 1997
 
 Riserve e dichiarazioni
 Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
 nella RU. Il testo, in inglese, può essere ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-
-5
-
-0.510.1
-
-Statuto dei militari
 
 Riserve e dichiarazione della Svizzera concernenti lo Statuto
 delle truppe della NATO
@@ -386,6 +406,13 @@ La Svizzera concede un’assistenza amministrativa o giudiziaria in ambito fisca
 Sono oggetto dell’assistenza amministrativa l’applicazione corretta delle convenzioni concernenti l’eliminazione della doppia imposizione nonché la prevenzione
 dell’utilizzazione abusiva di tali convenzioni. La Svizzera concede un’assistenza
 giudiziaria unicamente in caso di truffa in materia di tasse e a condizione di reciprocità.
+
+5
+
+0.510.1
+
+Statuto dei militari
+
 Dichiarazione in merito all’articolo VII
 L’accettazione da parte della Svizzera della giurisdizione penale e disciplinare di
 autorità militari straniere di uno Stato d’invio ai sensi dell’articolo VII dello Statuto
