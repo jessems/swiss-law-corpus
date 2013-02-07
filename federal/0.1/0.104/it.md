@@ -4,13 +4,14 @@ sr: "0.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164"
 title: "Convenzione internazionale del 21 dicembre 1965 sull'eliminazione di ogni forma di discriminazione razziale"
 lang: "it"
-version: "2010-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20100208/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20100208-it-pdf-a.pdf"
+version: "2013-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20130208/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20130208-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.104
 Traduzione1
+
+0.104
 
 Convenzione internazionale
 sull’eliminazione di ogni forma di discriminazione
@@ -20,7 +21,7 @@ Approvata dall’Assemblea federale il 9 marzo 19932
 Istrumento di adesione depositato dalla Svizzera il 29 novembre 1994
 Entrata in vigore per la Svizzera il 29 dicembre 1994
 
-(Stato 8 febbraio 2010)
+(Stato 8 febbraio 2013)
 
 Gli Stati Parti della presente Convenzione,
 Considerando che lo Statuto delle Nazioni Unite3 è basato sui principi della dignità e
@@ -47,6 +48,7 @@ forma di discriminazione razziale del 20 novembre 1963 (Risoluzione n. 1904
 rapidamente tutte le forme e tutte le manifestazioni di discriminazione razziale in ogni
 parte del mondo, nonché di assicurare la comprensione ed il rispetto della dignità della
 persona umana,
+
 RU 1995 1164; FF 1992 III 217
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
@@ -649,7 +651,7 @@ Fatto a New York, il ventun dicembre millenovecentosessantacinque.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo di applicazione l'8 febbraio 20106
+Campo di applicazione l'8 febbraio 20136
 Stati partecipanti
 
 Ratifica
@@ -695,7 +697,6 @@ Hong Kong*
 Macao
 Cipro**
 Colombia
-Comore
 
 6 luglio
 11 maggio
@@ -735,7 +736,6 @@ Comore
 19 ottobre
 21 aprile
 2 settembre
-27 settembre
 
 6
 
@@ -781,7 +781,6 @@ Entrata in vigore
 1999
 1967
 1981
-2004
 
 5 agosto
 1983
@@ -845,11 +844,10 @@ Entrata in vigore
 1969
 2 ottobre
 1981
-27 ottobre
-2004
 
+RU 1995 1164, 2003 2380, 2005 87, 2007 1323, 2010 711 e 2013 695
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+del DFAE (www.dfae.admin.ch/trattati).
 
 0.104
 
@@ -862,6 +860,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
@@ -878,7 +879,7 @@ Emirati Arabi Uniti
 Eritrea
 Estonia
 Etiopia
-Figi*
+Figi
 Filippine
 Finlandia**
 Francia* **
@@ -889,10 +890,12 @@ Germania**
 Ghana
 Giamaica*
 Giappone*
+Gibuti
 Giordania
 Grecia
 Guatemala
 Guinea
+Guinea-Bissau
 Guinea equatoriale*
 Guyana*
 Haiti
@@ -903,99 +906,83 @@ Iran
 Iraq*
 Irlanda*
 Islanda
-Israele*
-Italia* **
 
+27 settembre 2004
 11 luglio
-21 aprile
-5 dicembre
-16 gennaio
-4 gennaio
-12 ottobre
-15 febbraio
-9 dicembre
-25 maggio
-22 settembre
-1° maggio
-30 novembre
-20 giugno
-31 luglio
-21 ottobre
-23 giugno
-11 gennaio
-15 settembre
-14 luglio
-28 luglio
-29 febbraio
-29 dicembre
-2 giugno
-16 maggio
-8 settembre
-4 giugno
-15 dicembre
-30 maggio
-18 giugno
-18 gennaio
-14 marzo
-8 ottobre
-15 febbraio
-19 dicembre
-10 ottobre
-3 dicembre
-25 giugno
-29 agosto
-14 gennaio
-29 dicembre
-13 marzo
-3 gennaio
-5 gennaio
-
-Entrata in vigore
-
 1988 A
+21 aprile
 1976 A
-1978
+5 dicembre 1978
+16 gennaio
 1967
+4 gennaio
 1973 A
+12 ottobre
 1992 S
+15 febbraio
 1972
-1971
+9 dicembre 1971
+25 maggio
 1983 A
-1966 A
+22 settembre 1966 A
+1° maggio
 1967
-1979 A
+30 novembre 1979 A
+20 giugno
 1974 A
+31 luglio
 2001 A
+21 ottobre
 1991 A
+23 giugno
 1976 A
+11 gennaio
 1973 S
-1967
+15 settembre 1967
+14 luglio
 1970
+28 luglio
 1971 A
+29 febbraio
 1980
-1978 A
+29 dicembre 1978 A
+2 giugno
 1999 A
+16 maggio
 1969
-1966
+8 settembre 1966
+4 giugno
 1971
-1995 A
+15 dicembre 1995 A
+30 settembre 2011
+30 maggio
 1974 A
+18 giugno
 1970
+18 gennaio
 1983
+14 marzo
 1977
+1° novembre 2010
+8 ottobre
 2002 A
+15 febbraio
 1977
-1972
+19 dicembre 1972
+10 ottobre
 2002 A
-1968
+3 dicembre 1968
+25 giugno
 1999 A
+29 agosto
 1968
+14 gennaio
 1970
-2000
+29 dicembre 2000
+13 marzo
 1967
-1979
-1976
 
+27 ottobre
 10 agosto
 21 maggio
 4 gennaio
@@ -1023,10 +1010,12 @@ Entrata in vigore
 4 gennaio
 4 luglio
 14 gennaio
+30 ottobre
 29 giugno
 18 luglio
 17 febbraio
 13 aprile
+1° dicembre
 7 novembre
 17 marzo
 18 gennaio
@@ -1037,9 +1026,8 @@ Entrata in vigore
 13 febbraio
 28 gennaio
 4 gennaio
-2 febbraio
-4 febbraio
 
+2004
 1988
 1976
 1979
@@ -1067,10 +1055,12 @@ Entrata in vigore
 1969
 1971
 1996
+2011
 1974
 1970
 1983
 1977
+2010
 2002
 1977
 1973
@@ -1081,9 +1071,6 @@ Entrata in vigore
 1970
 2001
 1969
-1979
-1976
-
 15
 
 0.104
@@ -1097,6 +1084,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Israele*
+Italia* **
 Kazakstan
 Kenya
 Kirghizistan
@@ -1139,9 +1128,9 @@ Panama
 Papua Nuova Guinea*
 Paraguay
 Perù
-Polonia*
-Portogallo
 
+3 gennaio
+5 gennaio
 26 agosto
 13 settembre
 5 settembre
@@ -1184,13 +1173,13 @@ Portogallo
 27 gennaio
 18 agosto
 29 settembre
-5 dicembre
-24 agosto
 
 16
 
 Entrata in vigore
 
+1979
+1976
 1998 A
 2001 A
 1997 A
@@ -1233,9 +1222,9 @@ Entrata in vigore
 1982 A
 2003
 1971
-1968
-1982 A
 
+2 febbraio
+4 febbraio
 25 settembre
 13 ottobre
 5 ottobre
@@ -1278,9 +1267,9 @@ Entrata in vigore
 26 febbraio
 17 settembre
 29 ottobre
-4 gennaio
-23 settembre
 
+1979
+1976
 1998
 2001
 1997
@@ -1323,8 +1312,6 @@ Entrata in vigore
 1982
 2003
 1971
-1969
-1982
 
 0.104
 
@@ -1337,6 +1324,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Polonia*
+Portogallo
 Qatar
 Regno Unito* **
 Anguilla
@@ -1379,9 +1368,9 @@ Turchia*
 Turkmenistan
 Ucraina*
 Uganda
-Ungheria*
-Uruguay
 
+5 dicembre
+24 agosto
 22 luglio
 7 marzo
 7 marzo
@@ -1424,11 +1413,11 @@ Uruguay
 29 settembre
 7 marzo
 21 novembre
-4 maggio
-30 agosto
 
 Entrata in vigore
 
+1968
+1982 A
 1976 A
 1969
 1969
@@ -1471,9 +1460,9 @@ Entrata in vigore
 1994 A
 1969
 1980 A
-1967
-1968
 
+4 gennaio
+23 settembre
 21 agosto
 6 aprile
 6 aprile
@@ -1516,9 +1505,9 @@ Entrata in vigore
 29 ottobre
 6 aprile
 21 dicembre
-4 gennaio
-4 gennaio
 
+1969
+1982
 1976
 1969
 1969
@@ -1561,8 +1550,6 @@ Entrata in vigore
 1994
 1969
 1980
-1969
-1969
 17
 
 0.104
@@ -1576,6 +1563,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ungheria*
+Uruguay
 Uzbekistan
 Venezuela
 Vietnam*
@@ -1583,6 +1572,8 @@ Yemen*
 Zambia
 Zimbabwe
 
+4 maggio
+30 agosto
 28 settembre
 10 ottobre
 9 giugno
@@ -1592,6 +1583,8 @@ Zimbabwe
 
 Entrata in vigore
 
+1967
+1968
 1995 A
 1967
 1982 A
@@ -1599,6 +1592,8 @@ Entrata in vigore
 1972
 1991 A
 
+4 gennaio
+4 gennaio
 28 ottobre
 4 gennaio
 9 luglio
@@ -1606,21 +1601,43 @@ Entrata in vigore
 5 marzo
 12 giugno
 
-* Riserve e dichiarazioni.
-** Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, ad eccezione di quelle della Svizzera, non sono
-pubblicate nella RU. I testi originali si possono consultare sotto:
-www.untreaty.un.org/
-od ottenere presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.
-
-18
-
+1969
+1969
 1995
 1969
 1982
 1972
 1972
 1991
+
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, ad eccezione di quelle della Svizzera, non sono
+pubblicate nella RU. I testi originali si possono consultare sotto: www.untreaty.un.org/
+od ottenere presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.
+
+Riserve e dichiarazioni
+Svizzera7
+a) Riserva all’articolo 4:
+La Svizzera si riserva il diritto di adottare le misure legislative necessarie
+all’applicazione dell’articolo 4 tenuto debitamente conto della libertà di opinione e di
+associazione, segnatamente formulate nella Dichiarazione universale dei diritti
+dell’uomo.
+b) Riserva all’articolo 2 capoverso 1 lettera a:
+La Svizzera si riserva il diritto di applicare le proprie disposizioni legali concernenti
+l’ammissione degli stranieri sul mercato del lavoro svizzero.
+Dichiarazione in virtù dell’art. 14.
+La Svizzera riconosce, in applicazione dell’articolo 14 paragrafo 1 della Convenzione, la competenza del Comitato per l’eliminazione della discriminazione razziale
+(CERD) a ricevere ed esaminare le comunicazioni ai sensi della disposizione summenzionata, sempreché il Comitato esamini le comunicazioni che promanano da una
+persona o da un gruppo di persone unicamente qualora si sia assicurato che il medesimo oggetto non è esaminato o non è stato esaminato nel quadro di un’altra procedura
+d’inchiesta o di conciliazione internazionale.
+
+7
+
+18
+
+Art. 1 cpv. 1 let. a e b del DF del 9 mar. 1993 (RU 1995 1163; FF 1992 II 217) e DCF del
+6 mar. 2003 (RU 2005 87; FF 2001 5307).
 
 Eliminazione d'ogni di discriminazione razziale
 
@@ -1644,6 +1661,7 @@ Cipro
 Costa Rica
 Danimarca
 Ecuador
+Estonia
 Finlandia
 Francia
 Georgia
@@ -1684,32 +1702,10 @@ Ungheria
 Uruguay
 Venezuela
 
-Riserve e dichiarazioni
-Svizzera7
-a) Riserva all’articolo 4:
-La Svizzera si riserva il diritto di adottare le misure legislative necessarie
-all’applicazione dell’articolo 4 tenuto debitamente conto della libertà di opinione e di
-associazione, segnatamente formulate nella Dichiarazione universale dei diritti
-dell’uomo.
-
-7
-
-Art. 1 cpv. 1 let. a e b del DF del 9 mar. 1993 (RU 1995 1163; FF 1992 II 217) e DCF del
-6 mar. 2003 (RU 2005 87; FF 2001 5307).
-
 19
 
 0.104
 
-Diritti dell’uomo e libertà fondamentali
-
-b) Riserva all’articolo 2 capoverso 1 lettera a:
-La Svizzera si riserva il diritto di applicare le proprie disposizioni legali concernenti
-l’ammissione degli stranieri sul mercato del lavoro svizzero.
-Dichiarazione in virtù dell’art. 14.
-La Svizzera riconosce, in applicazione dell’articolo 14 paragrafo 1 della Convenzione, la competenza del Comitato per l’eliminazione della discriminazione razziale
-(CERD) a ricevere ed esaminare le comunicazioni ai sensi della disposizione summenzionata, sempreché il Comitato esamini le comunicazioni che promanano da una
-persona o da un gruppo di persone unicamente qualora si sia assicurato che il medesimo oggetto non è esaminato o non è stato esaminato nel quadro di un’altra procedura
-d’inchiesta o di conciliazione internazionale.
-
 20
+
+Diritti dell’uomo e libertà fondamentali

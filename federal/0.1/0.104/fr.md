@@ -4,8 +4,8 @@ sr: "0.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164"
 title: "Convention internationale du 21 décembre 1965 sur l'élimination de toutes les formes de discrimination raciale"
 lang: "fr"
-version: "2010-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20100208/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20100208-fr-pdf-a.pdf"
+version: "2013-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20130208/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20130208-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Entrée en vigueur pour la Suisse le 29 décembre 1994
 
 (Etat le 8
 
-février 2010)
+février 2013)
 
 Les Etats parties à la présente Convention,
 considérant que la Charte des Nations Unies2 est fondée sur les principes de la
@@ -635,7 +635,7 @@ Fait à New York, le vingt et un décembre mil neuf cent soixante-cinq.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 8 février 20105
+Champ d’application le 8 février 20135
 Etats parties
 
 Ratification
@@ -681,7 +681,6 @@ Hong Kong*
 Macao
 Chypre**
 Colombie
-Comores
 
 6 juillet
 10 décembre
@@ -721,7 +720,6 @@ Comores
 19 octobre
 21 avril
 2 septembre
-27 septembre
 
 5
 
@@ -767,78 +765,88 @@ Entrée en vigueur
 1999
 1967
 1981
-2004
 
 5 août
 9 janvier
 10 juin
 15 mars
+15 juin
+22 octobre
+1er novembre
+23 octobre
+4 janvier
+23 juillet
+30 octobre
+8 juin
+15 septembre
+10 juillet
+26 avril
+11 juillet
+8 décembre
+8 mai
+6 septembre
+14 décembre
+30 décembre
+22 octobre
+6 mars
+22 mars
+4 janvier
+4 janvier
+17 août
+26 novembre
+28 décembre
+24 juillet
+13 novembre
+2 novembre
+19 novembre
+28 janvier
+1er juillet
+20 décembre
+4 janvier
+2 octobre
 
 1983
 1999
 1994
 1972
 1969
-15 juin
 2006
-22 octobre
 1981
-23 octobre
 1997
-4 janvier
 1969
-23 juillet
 1993
-30 octobre
 1975
-8 juin
 1972
-15 septembre 1996
-10 juillet
+1996
 1973
-26 avril
 1990
-11 juillet
 1979
-8 décembre 1972
-8 mai
+1972
 1969
-6 septembre 1975
-14 décembre 2001
-30 décembre 2001
-22 octobre
+1975
+2001
+2001
 1970
-6 mars
 1992
-22 mars
 1974
-4 janvier
 1969
-4 janvier
 1969
-17 août
 1974
-26 novembre 1977
-28 décembre 1983
-24 juillet
+1977
+1983
 1971
-13 novembre 1970
-2 novembre 1979
-19 novembre 1971
-28 janvier
+1970
+1979
+1971
 1982
-1er juillet
 1997
-20 décembre 1999
-4 janvier
+1999
 1969
-2 octobre
 1981
-27 octobre
-2004
 
+RO 1995 1164, 2003 2380, 2005 87, 2007 1323, 2010 711, 2013 695.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.104
 
@@ -851,6 +859,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
@@ -859,6 +868,7 @@ Côte d’Ivoire
 Croatie
 Cuba*
 Danemark* **
+Djibouti
 Egypte*
 El Salvador
 Emirats arabes unis
@@ -868,7 +878,7 @@ Espagne**
 Estonie
 Etats-Unis*
 Ethiopie
-Fidji*
+Fidji
 Finlande**
 France* **
 Gabon
@@ -878,6 +888,7 @@ Ghana
 Grèce
 Guatemala
 Guinée
+Guinée-Bissau
 Guinée équatoriale*
 Guyana*
 Haïti
@@ -892,10 +903,8 @@ Islande
 Israël*
 Italie* **
 Jamaïque*
-Japon*
-Jordanie
-Kazakhstan
 
+27 septembre
 11 juillet
 21 avril
 5 décembre
@@ -904,6 +913,7 @@ Kazakhstan
 12 octobre
 15 février
 9 décembre
+30 septembre
 1er mai
 30 novembre
 20 juin
@@ -923,6 +933,7 @@ Kazakhstan
 18 juin
 18 janvier
 14 mars
+1er novembre
 8 octobre
 15 février
 19 décembre
@@ -937,12 +948,10 @@ Kazakhstan
 3 janvier
 5 janvier
 4 juin
-15 décembre
-30 mai
-26 août
 
 Entrée en vigueur
 
+2004
 1988 A
 1976 A
 1978
@@ -951,6 +960,7 @@ Entrée en vigueur
 1992 S
 1972
 1971
+2011
 1967
 1979 A
 1974 A
@@ -970,6 +980,7 @@ Entrée en vigueur
 1970
 1983
 1977
+2010
 2002 A
 1977
 1972
@@ -984,10 +995,8 @@ Entrée en vigueur
 1979
 1976
 1971
-1995 A
-1974 A
-1998 A
 
+27 octobre
 10 août
 21 mai
 4 janvier
@@ -996,6 +1005,7 @@ Entrée en vigueur
 8 octobre
 16 mars
 8 janvier
+30 octobre
 4 janvier
 30 décembre
 20 juillet
@@ -1015,6 +1025,7 @@ Entrée en vigueur
 18 juillet
 17 février
 13 avril
+1er décembre
 7 novembre
 17 mars
 18 janvier
@@ -1029,10 +1040,8 @@ Entrée en vigueur
 2 février
 4 février
 4 juillet
-14 janvier
-29 juin
-25 septembre
 
+2004
 1988
 1976
 1979
@@ -1041,6 +1050,7 @@ Entrée en vigueur
 1991
 1972
 1972
+2011
 1969
 1979
 1974
@@ -1060,6 +1070,7 @@ Entrée en vigueur
 1970
 1983
 1977
+2010
 2002
 1977
 1973
@@ -1074,9 +1085,6 @@ Entrée en vigueur
 1979
 1976
 1971
-1996
-1974
-1998
 15
 
 0.104
@@ -1090,6 +1098,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Japon*
+Jordanie
+Kazakhstan
 Kenya
 Kirghizistan
 Koweït*
@@ -1131,10 +1142,10 @@ Pakistan
 Panama
 Papouasie-Nouvelle-Guinée*
 Paraguay
-Pays-Bas**
-Pérou
-Philippines
 
+15 décembre
+30 mai
+26 août
 13 septembre
 5 septembre
 15 octobre
@@ -1176,14 +1187,14 @@ Philippines
 16 août
 27 janvier
 18 août
-10 décembre
-29 septembre
-15 septembre
 
 16
 
 Entrée en vigueur
 
+1995 A
+1974 A
+1998 A
 2001 A
 1997 A
 1968 A
@@ -1225,10 +1236,10 @@ Entrée en vigueur
 1967
 1982 A
 2003
-1971
-1971
-1967
 
+14 janvier
+29 juin
+25 septembre
 13 octobre
 5 octobre
 4 janvier
@@ -1270,10 +1281,10 @@ Entrée en vigueur
 4 janvier
 26 février
 17 septembre
-9 janvier
-29 octobre
-4 janvier
 
+1996
+1974
+1998
 2001
 1997
 1969
@@ -1315,9 +1326,6 @@ Entrée en vigueur
 1969
 1982
 2003
-1972
-1971
-1969
 
 0.104
 
@@ -1330,6 +1338,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Pays-Bas**
+Pérou
+Philippines
 Pologne*
 Portugal
 Qatar
@@ -1371,10 +1382,10 @@ Tonga*
 Trinité-et-Tobago
 Tunisie
 Turkménistan
-Turquie*
-Ukraine*
-Uruguay
 
+10 décembre
+29 septembre
+15 septembre
 5 décembre
 24 août
 22 juillet
@@ -1416,12 +1427,12 @@ Uruguay
 4 octobre
 13 janvier
 29 septembre
-16 septembre
-7 mars
-30 août
 
 Entrée en vigueur
 
+1971
+1971
+1967
 1968
 1982 A
 1976 A
@@ -1463,10 +1474,10 @@ Entrée en vigueur
 1973
 1967
 1994 A
-2002 A
-1969
-1968
 
+9 janvier
+29 octobre
+4 janvier
 4 janvier
 23 septembre
 21 août
@@ -1508,10 +1519,10 @@ Entrée en vigueur
 3 novembre
 4 janvier
 29 octobre
-16 octobre
-6 avril
-4 janvier
 
+1972
+1971
+1969
 1969
 1982
 1976
@@ -1553,9 +1564,6 @@ Entrée en vigueur
 1973
 1969
 1994
-2002
-1969
-1969
 17
 
 0.104
@@ -1569,12 +1577,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Turquie*
+Ukraine*
+Uruguay
 Venezuela
 Vietnam*
 Yémen*
 Zambie
 Zimbabwe
 
+16 septembre
+7 mars
+30 août
 10 octobre
 9 juin
 18 octobre
@@ -1584,19 +1598,36 @@ Zimbabwe
 *
 **
 
+18
+
 Entrée en vigueur
 
+2002 A
+1969
+1968
 1967
 1982 A
 1972 A
 1972
 1991 A
 
+16 octobre
+6 avril
+4 janvier
 4 janvier
 9 juillet
 17 novembre
 5 mars
 12 juin
+
+2002
+1969
+1969
+1969
+1982
+1972
+1972
+1991
 
 Réserves et déclarations.
 Objections.
@@ -1604,6 +1635,10 @@ Les réserves, déclarations et objections, à l’exception de celles de la Sui
 publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
 site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+Elimination de toutes les formes de discrimination raciale
+
+0.104
 
 Etats ayant reconnu la compétence du Comité pour l’élimination
 de la discrimination raciale en vertu de l’art. 14 de la convention
@@ -1625,6 +1660,7 @@ Corée (Sud)
 Costa Rica
 Danemark
 Espagne
+Estonie
 Equateur
 Finlande
 France
@@ -1633,15 +1669,8 @@ Hongrie
 Irlande
 Islande
 Italie
+
 Kazakhstan
-18
-
-1969
-1982
-1972
-1972
-1991
-
 Liechtenstein
 Luxembourg
 Macédoine
@@ -1669,9 +1698,11 @@ Ukraine
 Uruguay
 Venezuela
 
-Elimination de toutes les formes de discrimination raciale
+19
 
 0.104
+
+Droits de l’homme et libertés fondamentales
 
 Réserves et déclarations
 Suisse6
@@ -1693,13 +1724,7 @@ international.
 
 6
 
-Art. 1 al. 1 let. a et b de l’AF du 9 mars 1993 (RO 1995 1163; FF 1992 III 262) et
-AF du 6 mars 2003 (RO 2005 87; FF 2001 5649).
-
-19
-
-0.104
-
 20
 
-Droits de l’homme et libertés fondamentales
+Art. 1 al. 1 let. a et b de l’AF du 9 mars 1993 (RO 1995 1163; FF 1992 III 262) et
+AF du 6 mars 2003 (RO 2005 87; FF 2001 5649).
