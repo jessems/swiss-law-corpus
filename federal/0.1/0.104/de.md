@@ -4,8 +4,8 @@ sr: "0.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164"
 title: "Internationales Übereinkommen vom 21. Dezember 1965 zur Beseitigung jeder Form von Rassendiskriminierung"
 lang: "de"
-version: "2010-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20100208/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20100208-de-pdf-a.pdf"
+version: "2013-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20130208/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20130208-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 9. März 19932
 Schweizerische Beitrittsurkunde hinterlegt am 29. November 1994
 In Kraft getreten für die Schweiz am 29. Dezember 1994
 
-(Stand am 8. Februar 2010)
+(Stand am 8. Februar 2013)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der Tatsache, dass die Charta der Vereinten Nationen3 auf dem Grundsatz
@@ -30,8 +30,7 @@ alle ohne Unterschied der Rasse, des Geschlechts, der Sprache oder der Religion 
 fördern und zu festigen;
 eingedenk der in der Allgemeinen Erklärung der Menschenrechte enthaltenen feierlichen Feststellung, dass alle Menschen frei und an Würde und Rechten gleich
 geboren sind und dass jeder ohne irgendeinen Unterschied, insbesondere der Rasse,
-der Hautfarbe oder der nationalen Abstammung, Anspruch hat auf alle in der
-genannten Erklärung aufgeführten Rechte und Freiheiten;
+der Hautfarbe oder der nationalen Abstammung, Anspruch hat auf alle in der genannten Erklärung aufgeführten Rechte und Freiheiten;
 in der Erwägung, dass alle Menschen vor dem Gesetz gleich sind und ein Recht auf
 gleichen Schutz des Gesetzes gegen jede Diskriminierung und jedes Aufreizen zur
 Diskriminierung haben;
@@ -123,8 +122,8 @@ Rassen zu verfolgen; zu diesem Zweck
 a)
 
 verpflichtet sich jeder Vertragsstaat, Handlungen oder Praktiken der Rassendiskriminierung gegenüber Personen, Personengruppen oder Einrichtungen
-zu unterlassen und dafür zu sorgen, dass alle staatlichen und örtlichen
-Behörden und öffentlichen Einrichtungen im Einklang mit dieser Verpflichtung handeln,
+zu unterlassen und dafür zu sorgen, dass alle staatlichen und örtlichen Behörden und öffentlichen Einrichtungen im Einklang mit dieser Verpflichtung
+handeln,
 
 b)
 
@@ -155,8 +154,7 @@ beiträgt.
 Menschenrechte und Grundfreiheiten
 
 2. Die Vertragsstaaten treffen, wenn die Umstände es rechtfertigen, auf sozialem,
-wirtschaftlichem, kulturellem und sonstigem Gebiet besondere und konkrete Massnahmen, um die angemessene Entwicklung und einen hinreichenden Schutz
-bestimmter Rassengruppen oder ihnen angehörender Einzelpersonen sicherzustellen,
+wirtschaftlichem, kulturellem und sonstigem Gebiet besondere und konkrete Massnahmen, um die angemessene Entwicklung und einen hinreichenden Schutz bestimmter Rassengruppen oder ihnen angehörender Einzelpersonen sicherzustellen,
 damit gewährleistet wird, dass sie in vollem Umfang und gleichberechtigt in den
 Genuss der Menschenrechte und Grundfreiheiten gelangen. Diese Massnahmen
 dürfen in keinem Fall die Beibehaltung ungleicher oder getrennter Rechte für verschiedene Rassengruppen zur Folge haben, nachdem die Ziele, um derentwillen sie
@@ -176,9 +174,8 @@ Berücksichtigung der in der Allgemeinen Erklärung der Menschenrechte niedergel
 a)
 
 jede Verbreitung von Ideen, die sich auf die Überlegenheit einer Rasse oder
-den Rassenhass gründen, jedes Aufreizen zur Rassendiskriminierung und
-jede Gewalttätigkeit oder Aufreizung dazu gegen eine Rasse oder eine Personengruppe anderer Hautfarbe oder Volkszugehörigkeit sowie jede Unterstützung rassenkämpferischer Betätigung einschliesslich ihrer Finanzierung
-zu einer nach dem Gesetz strafbaren Handlung zu erklären,
+den Rassenhass gründen, jedes Aufreizen zur Rassendiskriminierung und jede Gewalttätigkeit oder Aufreizung dazu gegen eine Rasse oder eine Personengruppe anderer Hautfarbe oder Volkszugehörigkeit sowie jede Unterstützung rassenkämpferischer Betätigung einschliesslich ihrer Finanzierung zu
+einer nach dem Gesetz strafbaren Handlung zu erklären,
 
 b)
 
@@ -203,14 +200,12 @@ farbe, des nationalen Ursprungs oder des Volkstums, auf Gleichheit vor dem Geset
 gewährleisten; dies gilt insbesondere für folgende Rechte:
 a)
 
-das Recht auf Gleichbehandlung vor den Gerichten und allen sonstigen
-Organen der Rechtspflege,
+das Recht auf Gleichbehandlung vor den Gerichten und allen sonstigen Organen der Rechtspflege,
 
 b)
 
-das Recht auf Sicherheit der Person und auf staatlichen Schutz gegen
-Gewalttätigkeit oder Körperverletzung, gleichviel ob sie von Staatsbediensteten oder von irgendeiner Person, Gruppe oder Einrichtung verübt
-werden,
+das Recht auf Sicherheit der Person und auf staatlichen Schutz gegen Gewalttätigkeit oder Körperverletzung, gleichviel ob sie von Staatsbediensteten
+oder von irgendeiner Person, Gruppe oder Einrichtung verübt werden,
 
 c)
 
@@ -238,12 +233,10 @@ zu bilden,
 e)
 
 wirtschaftliche, soziale und kulturelle Rechte, insbesondere
-i) das Recht auf Arbeit, auf die freie Wahl des Arbeitsplatzes, auf gerechte und befriedigende Arbeitsbedingungen, auf Schutz gegen Arbeitslosigkeit, auf gleiches Entgelt für gleiche Arbeit, auf gerechte und
-befriedigende Entlöhnung,
+i) das Recht auf Arbeit, auf die freie Wahl des Arbeitsplatzes, auf gerechte und befriedigende Arbeitsbedingungen, auf Schutz gegen Arbeitslosigkeit, auf gleiches Entgelt für gleiche Arbeit, auf gerechte und befriedigende Entlöhnung,
 ii) das Recht, Gewerkschaften zu bilden und ihnen beizutreten,
 iii) das Recht auf Wohnung,
-iv) das Recht auf öffentliche Gesundheitsfürsorge, ärztliche Betreuung,
-soziale Sicherheit und soziale Dienstleistungen,
+iv) das Recht auf öffentliche Gesundheitsfürsorge, ärztliche Betreuung, soziale Sicherheit und soziale Dienstleistungen,
 v) das Recht auf Erziehung und Ausbildung,
 vi) das Recht auf eine gleichberechtigte Teilnahme an kulturellen Tätigkeiten,
 
@@ -252,6 +245,7 @@ f)
 das Recht auf Zugang zu jedem Ort oder Dienst, der für die Benutzung durch
 die Öffentlichkeit vorgesehen ist, wie Verkehrsmittel, Hotels, Gaststätten,
 Cafés, Theater und Parks.
+
 5
 
 0.104
@@ -350,8 +344,7 @@ bei dem Empfangsstaat entweder durch zweiseitige Verhandlungen oder durch ein
 anderes den Parteien zur Verfügung stehendes Verfahren zur Zufriedenheit beider
 Parteien beigelegt, so hat jeder der beiden Staaten das Recht, die Sache erneut an
 den Ausschuss zu verweisen, indem er diesem und dem anderen Staat eine entsprechende Notifizierung zugehen lässt.
-3. Im Einklang mit den allgemein anerkannten Grundsätzen des Völkerrechts
-befasst sich der Ausschuss mit einer nach Absatz 2 an ihn verwiesenen Sache erst
+3. Im Einklang mit den allgemein anerkannten Grundsätzen des Völkerrechts befasst sich der Ausschuss mit einer nach Absatz 2 an ihn verwiesenen Sache erst
 dann, wenn er sich Gewissheit verschafft hat, dass alle innerstaatlichen Rechtsbehelfe eingelegt und erschöpft worden sind. Dies gilt nicht, wenn das Verfahren
 über Gebühr in die Länge gezogen wird.
 4. Der Ausschuss kann in jeder an ihn verwiesenen Sache von den beteiligten Vertragsstaaten alle sonstigen sachdienlichen Angaben verlangen.
@@ -372,11 +365,9 @@ an, um auf der Grundlage der Achtung dieses Übereinkommens eine gütliche Beile
 b)
 
 Können sich die an dem Streit beteiligten Staaten nicht binnen drei Monaten
-über die vollständige oder teilweise Zusammensetzung der Kommission
-einigen, so wählt der Ausschuss die von den am Streit beteiligten Staaten
-noch nicht einvernehmlich ernannten Kommissionsmitglieder aus seinen
-eigenen Reihen in geheimer Abstimmung mit Zweidrittelmehrheit seiner
-Mitglieder.
+über die vollständige oder teilweise Zusammensetzung der Kommission einigen, so wählt der Ausschuss die von den am Streit beteiligten Staaten noch
+nicht einvernehmlich ernannten Kommissionsmitglieder aus seinen eigenen
+Reihen in geheimer Abstimmung mit Zweidrittelmehrheit seiner Mitglieder.
 
 2. Die Kommissionsmitglieder sind in persönlicher Eigenschaft tätig. Sie dürfen
 nicht Staatsangehörige der am Streit beteiligten Staaten oder eines Nichtvertragsstaats sein.
@@ -435,8 +426,7 @@ Menschenrechte und Grundfreiheiten
 
 4. Die nach Absatz 2 errichtete oder bezeichnete Stelle führt ein Petitionsregister;
 beglaubigte Abschriften des Registers werden alljährlich auf geeignetem Wege dem
-Generalsekretär zu den Akten gegeben; jedoch darf der Inhalt nicht öffentlich
-bekanntgemacht werden.
+Generalsekretär zu den Akten gegeben; jedoch darf der Inhalt nicht öffentlich bekanntgemacht werden.
 5. Gelingt es dem Einsender der Petition nicht, von der nach Absatz 2 errichteten
 oder bezeichneten Stelle Genugtuung zu erlangen, so kann er die Sache binnen sechs
 Monaten dem Ausschuss mitteilen.
@@ -454,10 +444,10 @@ geschaffene Abhilfe zu übermitteln.
 7. a)
 
 Der Ausschuss berät über die Mitteilungen unter Berücksichtigung aller ihm
-von dem betreffenden Vertragsstaat und von dem Einsender der Petition
-zugegangenen Angaben. Der Ausschuss befasst sich mit einer Mitteilung eines Einsenders nur dann, wenn er sich Gewissheit verschafft hat, dass dieser
-alle verfügbaren innerstaatlichen Rechtsbehelfe erschöpft hat. Dies gilt
-jedoch nicht, wenn das Verfahren über Gebühr in die Länge gezogen wird.
+von dem betreffenden Vertragsstaat und von dem Einsender der Petition zugegangenen Angaben. Der Ausschuss befasst sich mit einer Mitteilung eines
+Einsenders nur dann, wenn er sich Gewissheit verschafft hat, dass dieser alle
+verfügbaren innerstaatlichen Rechtsbehelfe erschöpft hat. Dies gilt jedoch
+nicht, wenn das Verfahren über Gebühr in die Länge gezogen wird.
 
 b)
 
@@ -469,11 +459,8 @@ dem betreffenden Vertragsstaat und dem Einsender der Petition.
 wahrzunehmen, wenn sich mindestens zehn Vertragsstaaten durch Erklärungen nach
 Absatz 1 gebunden haben.
 Art. 15
-1. Bis zur Verwirklichung der in der Entschliessung 1514 (XV) der Generalversammlung vom 14. Dezember 1960 dargelegten Ziele der Erklärung über die
-Gewährung der Unabhängigkeit an Kolonialgebiete und Kolonialvölker wird das
-diesen Völkern in anderen internationalen Übereinkünften oder von den Vereinten
-Nationen und ihren Sonderorganisationen gewährte Petitionsrecht durch dieses
-Übereinkommen nicht eingeschränkt.
+1. Bis zur Verwirklichung der in der Entschliessung 1514 (XV) der Generalversammlung vom 14. Dezember 1960 dargelegten Ziele der Erklärung über die Gewährung der Unabhängigkeit an Kolonialgebiete und Kolonialvölker wird das diesen
+Völkern in anderen internationalen Übereinkünften oder von den Vereinten Nationen und ihren Sonderorganisationen gewährte Petitionsrecht durch dieses Übereinkommen nicht eingeschränkt.
 2. a)
 
 10
@@ -488,8 +475,7 @@ Beseitigung jeder Form von Rassendiskriminierung
 0.104
 
 dieses Übereinkommens zusammenhängenden Angelegenheiten befassen,
-Abschriften der Petitionen, die sich auf die in diesem Übereinkommen
-behandelten Fragen beziehen und diesen Stellen vorliegen, und richtet an sie
+Abschriften der Petitionen, die sich auf die in diesem Übereinkommen behandelten Fragen beziehen und diesen Stellen vorliegen, und richtet an sie
 Stellungnahmen und Empfehlungen zu diesen Petitionen.
 b)
 
@@ -540,8 +526,7 @@ Art. 20
 der Ratifikation oder beim Beitritt macht, entgegen und leitet sie allen Staaten zu,
 die Vertragsparteien dieses Übereinkommens sind oder werden können. Erhebt ein
 Staat Einspruch gegen den Vorbehalt, so notifiziert er dem Generalsekretär binnen
-neunzig Tagen nach dem Datum der genannten Mitteilung, dass er ihn nicht
-annimmt.
+neunzig Tagen nach dem Datum der genannten Mitteilung, dass er ihn nicht annimmt.
 2. Mit dem Ziel und Zweck dieses Übereinkommens unvereinbare Vorbehalte sind
 nicht zulässig; dasselbe gilt für Vorbehalte, welche die Wirkung hätten, die Arbeit
 einer auf Grund dieses Übereinkommens errichteten Stelle zu behindern. Ein Vorbehalt gilt als unvereinbar oder hinderlich, wenn mindestens zwei Drittel der Vertragsstaaten Einspruch dagegen erheben.
@@ -593,8 +578,7 @@ Art. 25
 1. Dieses Übereinkommen, dessen chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird im Archiv der
 Vereinten Nationen hinterlegt.
 2. Der Generalsekretär der Vereinten Nationen übermittelt allen Staaten, die einer
-der in Artikel 17 Absatz 1 bezeichneten Kategorien angehören, beglaubigte
-Abschriften dieses Übereinkommens.
+der in Artikel 17 Absatz 1 bezeichneten Kategorien angehören, beglaubigte Abschriften dieses Übereinkommens.
 Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben, das in New York am 7. März
 neunzehnhundertsechsundsechzig zur Unterzeichnung aufgelegt worden ist.
 Geschehen in New York, am 21. Dezember 1965.
@@ -606,13 +590,12 @@ Geschehen in New York, am 21. Dezember 1965.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 8. Februar 20106
+Geltungsbereich am 8. Februar 20136
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -652,9 +635,7 @@ Côte d’Ivoire
 Dänemark* **
 Deutschland**
 Dominikanische Republik
-Ecuador
-El Salvador
-Eritrea
+Dschibuti
 
 6. Juli
 1983 B
@@ -720,10 +701,7 @@ Eritrea
 1969
 25. Mai
 1983 B
-22. September 1966 B
-30. November 1979 B
-31. Juli
-2001 B
+30. September 2011
 
 5. August
 1983
@@ -787,18 +765,16 @@ Eritrea
 1969
 24. Juni
 1983
-4. Januar
-1969
-30. Dezember 1979
-30. August
-2001
+30. Oktober
+2011
 
 6
 
 14
 
+AS 1995 1164, 2003 2380, 2005 87, 2007 1323, 2010 711 und 2013 695.
 Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+(www.eda.admin.ch/vertraege).
 
 0.104
 
@@ -808,11 +784,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Ecuador
+El Salvador
+Eritrea
 Estland
 Fidschi*
 Finnland**
@@ -824,6 +802,7 @@ Ghana
 Griechenland
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana*
 Haiti
 Heiliger Stuhl
@@ -853,11 +832,11 @@ Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
-Kroatien
-Kuba*
-Kuwait*
-Laos
 
+22. September 1966 B
+30. November 1979 B
+31. Juli
+2001 B
 21. Oktober
 1991 B
 11. Januar
@@ -878,6 +857,7 @@ Laos
 1983
 14. März
 1977
+1. November 2010
 15. Februar
 1977
 19. Dezember 1972
@@ -926,15 +906,12 @@ Laos
 21. April
 1976 B
 5. Dezember 1978
-12. Oktober
-1992 N
-15. Februar
-1972
-15. Oktober
-1968 B
-22. Februar
-1974 B
 
+4. Januar
+1969
+30. Dezember 1979
+30. August
+2001
 20. November 1991
 10. Oktober
 1970
@@ -956,6 +933,7 @@ Laos
 1983
 13. April
 1977
+1. Dezember 2010
 17. März
 1977
 18. Januar
@@ -1008,14 +986,6 @@ Laos
 1976
 4. Januar
 1979
-8. Oktober
-1991
-16. März
-1972
-4. Januar
-1969
-24. März
-1974
 15
 
 0.104
@@ -1026,11 +996,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kroatien
+Kuba*
+Kuwait*
+Laos
 Lesotho
 Lettland
 Libanon*
@@ -1071,11 +1044,15 @@ Paraguay
 Peru
 Philippinen
 Polen*
-Portugal
-Ruanda
-Rumänien* **
-Russland*
 
+12. Oktober
+1992 N
+15. Februar
+1972
+15. Oktober
+1968 B
+22. Februar
+1974 B
 4. November 1971 B
 14. April
 1992 B
@@ -1142,14 +1119,15 @@ Russland*
 29. September 1971
 15. September 1967
 5. Dezember 1968
-24. August
-1982 B
-16. April
-1975 B
-15. September 1970 B
-4. Februar
-1969
 
+8. Oktober
+1991
+16. März
+1972
+4. Januar
+1969
+24. März
+1974
 4. Dezember 1971
 14. Mai
 1992
@@ -1221,13 +1199,6 @@ Russland*
 1969
 4. Januar
 1969
-23. September 1982
-16. Mai
-1975
-15. Oktober
-1970
-6. März
-1969
 
 16
 
@@ -1239,11 +1210,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Portugal
+Ruanda
+Rumänien* **
+Russland*
 Salomoninseln
 Sambia
 San Marino
@@ -1284,10 +1258,14 @@ Uganda
 Ukraine*
 Ungarn*
 Uruguay
-Usbekistan
-Venezuela
-Vereinigte Arabische Emirate
 
+24. August
+1982 B
+16. April
+1975 B
+15. September 1970 B
+4. Februar
+1969
 17. März
 1982 N
 4. Februar
@@ -1358,12 +1336,14 @@ Vereinigte Arabische Emirate
 1967
 30. August
 1968
-28. September 1995 B
-10. Oktober
-1967
-20. Juni
-1974 B
 
+23. September 1982
+16. Mai
+1975
+15. Oktober
+1970
+6. März
+1969
 7. Juli
 1978
 5. März
@@ -1435,13 +1415,6 @@ Vereinigte Arabische Emirate
 1969
 4. Januar
 1969
-28. Oktober
-1995
-4. Januar
-1969
-20. Juli
-1974
-
 17
 
 0.104
@@ -1452,9 +1425,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Usbekistan
+Venezuela
+Vereinigte Arabische Emirate
 Vereinigte Staaten*
 Vereinigtes Königreich* **
 Anguilla
@@ -1462,27 +1439,30 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern**
 
+28. September 1995 B
+10. Oktober
+1967
+20. Juni
+1974 B
 21. Oktober
-7. März
-7. März
-9. Juni
-16. März
-21. April
-
-*
-**
-
-18
-
-Inkrafttreten
-
 1994
+7. März
 1969
+7. März
 1969
+9. Juni
 1982 B
+16. März
 1971
+21. April
 1967
 
+28. Oktober
+1995
+4. Januar
+1969
+20. Juli
+1974
 20. November 1994
 6. April
 1969
@@ -1495,12 +1475,37 @@ Inkrafttreten
 4. Januar
 1969
 
+*
+**
+
 Vorbehalte und Erklärungen siehe hiernach.
 Einwendungen siehe hiernach.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
 mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
 Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+Vorbehalte und Erklärungen
+Schweiz7
+a. Vorbehalt zu Artikel 4:
+Die Schweiz behält sich vor, die notwendigen gesetzgeberischen Massnahmen zur
+Umsetzung von Artikel 4 in gebührender Berücksichtigung der Meinungsäusserungs- und der Vereinsfreiheit zu ergreifen, welche unter anderem in der Allgemeinen Erklärung der Menschenrechte verankert sind.
+b. Vorbehalt zu Artikel 2 Absatz 1 Buchstabe a:
+Die Schweiz behält sich ihre Gesetzgebung über die Zulassung von Ausländerinnen
+und Ausländern zum schweizerischen Arbeitsmarkt vor.
+Erklärung betreffend Art. 14
+Die Schweiz anerkennt in Anwendung des Artikels 14 Absatz 1 des Übereinkommens die Zuständigkeit des Ausschusses zur Beseitigung jeder Form von Rassendiskriminierung (CERD) für die Entgegennahme und Erörterung von Mitteilungen im
+Sinne der genannten Bestimmung unter dem Vorbehalt, dass sich der Ausschuss mit
+Mitteilungen einzelner Personen oder Personengruppen nur dann befasst, wenn er
+sich vergewissert hat, dass dieselbe Angelegenheit nicht gemäss einem anderen
+internationalen Untersuchungs- oder Vergleichsverfahren geprüft wird oder wurde.
+
+7
+
+18
+
+Art. 1 Abs. 1 Bst. a und b des BB vom 9. März 1993 (AS 1995 1163; BBl 1992 III 269)
+und BB vom 6. März 2003 (AS 2005 87; BBl 2001 5927).
 
 Beseitigung jeder Form von Rassendiskriminierung
 
@@ -1523,6 +1528,7 @@ Costa Rica
 Dänemark
 Deutschland
 Ecuador
+Estland
 Finnland
 Frankreich
 Georgien
@@ -1535,8 +1541,8 @@ Liechtenstein
 Luxemburg
 Malta
 Mazedonien
-Mexiko
 
+Mexiko
 Monaco
 Marokko
 Montenegro
@@ -1564,31 +1570,10 @@ Uruguay
 Venezuela
 Zypern
 
-Vorbehalte und Erklärungen
-Schweiz7
-a. Vorbehalt zu Artikel 4:
-Die Schweiz behält sich vor, die notwendigen gesetzgeberischen Massnahmen zur
-Umsetzung von Artikel 4 in gebührender Berücksichtigung der Meinungsäusserungs- und der Vereinsfreiheit zu ergreifen, welche unter anderem in der Allgemeinen Erklärung der Menschenrechte verankert sind.
-
-7
-
-Art. 1 Abs. 1 Bst. a und b des BB vom 9. März 1993 (AS 1995 1163; BBl 1992 III 269)
-und BB vom 6. März 2003 (AS 2005 87; BBl 2001 5927).
-
 19
 
 0.104
 
-Menschenrechte und Grundfreiheiten
-
-b. Vorbehalt zu Artikel 2 Absatz 1 Buchstabe a:
-Die Schweiz behält sich ihre Gesetzgebung über die Zulassung von Ausländerinnen
-und Ausländern zum schweizerischen Arbeitsmarkt vor.
-Erklärung betreffend Art. 14
-Die Schweiz anerkennt in Anwendung des Artikels 14 Absatz 1 des Übereinkommens die Zuständigkeit des Ausschusses zur Beseitigung jeder Form von Rassendiskriminierung (CERD) für die Entgegennahme und Erörterung von Mitteilungen im
-Sinne der genannten Bestimmung unter dem Vorbehalt, dass sich der Ausschuss mit
-Mitteilungen einzelner Personen oder Personengruppen nur dann befasst, wenn er
-sich vergewissert hat, dass dieselbe Angelegenheit nicht gemäss einem anderen
-internationalen Untersuchungs- oder Vergleichsverfahren geprüft wird oder wurde.
-
 20
+
+Menschenrechte und Grundfreiheiten
