@@ -1,225 +1,160 @@
 ---
 jurisdiction: "TI"
 number: "7.1.1.1.4"
-title: "Decreto legislativo concernente il recupero di rustici da locare quali alloggi turistici"
+title: "Decreto legislativo concernente lo stanziamento di un credito quadro di 2 milioni di franchi per il recupero di rustici da locare quali alloggi turistici per il periodo 2013-2016"
 lang: "it"
-version: "2011-12-30"
-source: "https://www.lexfind.ch/tolv/128172/it"
+version: "2013-02-08"
+source: "https://www.lexfind.ch/tolv/128182/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22858"
 format: "pdf"
 ---
 
 7.1.1.1.4
 Decreto legislativo
-concernente il recupero di rustici da locare quali alloggi turistici
-(del 2 giugno 2008)
+concernente lo stanziamento di un credito quadro
+di 2 milioni di franchi per il recupero di rustici da locare
+quali alloggi turistici per il periodo 2013-2016
+(del 18 dicembre 2012)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
--
-
-visto il messaggio 16 gennaio 2007 n. 5874 del Consiglio di Stato;
-visto il rapporto 10 gennaio 2008 n. 5874 R della Commissione speciale pianiﬁcazione del
-territorio,
-d e c r e t a :
+visto il messaggio 5 settembre 2012 n. 6679 del Consiglio di Stato,
+decreta:
 
 Scopo
-1Con il presente decreto si intende promuovere, attraverso la concessione di
+1Con il presente decreto si intende promuovere, attraverso la concessione di sussidi, il
 Art. 1
-sussidi, il recupero di rustici meritevoli di conservazione, comprese le migliorie a rustici già
-riattati, da locare quali alloggi turistici nei comprensori periferici.
-2Per rustico si intendono tutte le costruzioni residue delle attività rurali-contadine, collegate
-con l’uso agricolo del territorio, di modeste dimensioni (stalle, ﬁenili, abitazioni contadine)
-inserite in un contesto territoriale nel quale esse rappresentano una componente importante
-ai fini di qualificarne il carattere di paesaggio.
+recupero di rustici meritevoli di conservazione, comprese le migliorie a rustici già riattati, da locare
+quali alloggi turistici.
+2Per rustico si intendono tutte le costruzioni residue delle attività rurali-contadine, collegate con
+l’uso agricolo del territorio, di modeste dimensioni (stalle, fienili, abitazioni contadine) inserite in un
+contesto territoriale nel quale esse rappresentano una componente importante ai fini di
+qualificarne il carattere di paesaggio.
 3In particolare esso persegue i seguenti scopi:
-aumentare la capacità ricettiva e conseguentemente incrementare il turismo di
-soggiorno;
-creare possibilità di reddito complementare;
-agevolare il mantenimento della proprietà;
-salvaguardare e valorizzare il patrimonio architettonico rurale tradizionale.
+a) aumentare la capacità ricettiva e conseguentemente incrementare il turismo di soggiorno;
+b) creare possibilità di reddito complementare;
+c) agevolare il mantenimento della proprietà;
+d) salvaguardare e valorizzare il patrimonio architettonico rurale tradizionale.
 Beneficiari
-1Il Consiglio di Stato può concedere sussidi ai proprietari di rustici domiciliati nel
+1Possono essere concessi sussidi ai proprietari di rustici domiciliati nel Cantone.
 Art. 2
-comprensorio periferico in cui è ubicato il rustico e, limitatamente ad un singolo oggetto, ai
-proprietari domiciliati fuori dal comprensorio.
-2Le decisioni sul sussidiamento saranno esaminate sulla scorta del preavviso di una speciale
-Commissione multidisciplinare istituita dal Consiglio di Stato.
-Comprensori
-1I comprensori periferici e i relativi Comuni ai sensi del presente decreto sono
-Art. 3
-elencati nell’Appendice.
-2Il Consiglio di Stato può concedere deroghe in casi particolari e giustiﬁcati dalla qualità dei
-rustici e dalla loro attrattiva turistica.
-Aiuto
+2Le decisioni relative al sussidio sono esaminate sulla scorta del preavviso di una speciale
+Commissione consultiva multidisciplinare istituita dal Consiglio di Stato.
+Ammontare del sussidio
 1Il sussidio massimo è pari al 40% dei costi di costruzione compresi quelli per
-Art. 4
+Art. 3
 l’arredamento interno.
-2I costi di costruzione sono calcolati in ragione di un importo massimo di fr. 33’000.-- per
-posto letto, ritenuto un limite di 6 posti letto per rustico.
-3L’importo massimo sarà adeguato all’indice dei costi della costruzione della città di Zurigo.
-4Sarà tenuto conto di eventuali altri sussidi erariali.
-Competenza e condizioni
-1Competente per la concessione dei sussidi è il Consiglio di Stato.
-Art. 5
-2Possono beneﬁciare del sussidio solo i rustici accessibili convenientemente e che risultano
-situati ad una distanza massima di 15 minuti a piedi dall’ultimo punto stradale raggiungibile
-con normali mezzi di trasporto su strada (esclusi i fuoristrada).
-3Le richieste di sussidio devono essere inoltrate alla Sezione della promozione economica
-(detta in seguito SPE) prima dell’inizio dei lavori.
-4La SPE in casi particolari suﬃcientemente motivati, e premesso che sia già stata rilasciata la
-licenza edilizia, può autorizzare l’inizio anticipato dei lavori impregiudicata la decisione di
-concedere i sussidi.
-5I lavori devono essere conclusi entro 3 anni dalla notiﬁca della decisione di sussidio. Il
-versamento del sussidio avviene dopo il collaudo dei lavori e relativo rapporto da parte
-dell’Uﬃcio lavori sussidiati e appalti. La SPE può versare acconti sui sussidi concessi a
+2I costi di costruzione sono calcolati in ragione di un importo massimo di fr. 35'430.– per posto
+letto, ritenuto un limite di 6 posti letto per rustico.
+3L’importo massimo è adeguato all’indice dei costi della costruzione della città di Zurigo riferiti al
+mese di ottobre.
+Oneri e condizioni
+1Possono beneficiare del sussidio solo i rustici accessibili convenientemente e che
+Art. 4
+risultano situati ad una distanza massima di 30 minuti a piedi dall’ultimo punto stradale
+raggiungibile con normali mezzi di trasporto su strada (esclusi i fuoristrada) o dalla stazione del
+treno o dalla stazione di arrivo di impianti a fune adibiti al trasporto di persone con concessione
+federale.
+2Le richieste di sussidio sono inoltrate all’istanza esecutiva competente prima dell’inizio dei lavori.
+3L’istanza esecutiva competente, in casi particolari sufficientemente motivati e premesso che sia
+già stata rilasciata la licenza edilizia, può autorizzare l’inizio anticipato dei lavori impregiudicata la
+decisione di concessione del sussidio; in assenza di tale autorizzazione non sono computate le
+spese eseguite o deliberate prima della decisione di concessione del sussidio.
+4I lavori devono essere conclusi entro 3 anni dalla notifica della decisione di sussidio. Il
+versamento del sussidio avviene dopo il collaudo dei lavori e relativo rapporto da parte dell’istanza
+esecutiva competente.
+5L’istanza esecutiva competente può versare acconti sui sussidi concessi a dipendenza
+dell’avanzamento dei lavori e a condizione che sia già stata stipulata la convenzione di cui
+all’articolo 5.
 
-dipendenza dell’avanzamento dei lavori e a condizione che sia già stata stipulata la
-convenzione di cui all’articolo seguente.
 Convenzione
 1Il versamento del sussidio è vincolato alla sottoscrizione di una convenzione tra il
-Art. 6
+Art. 5
 proprietario del rustico e l’Ente turistico locale.
 2La convenzione disciplina la messa a disposizione del rustico quale alloggio turistico durante
-almeno 5 mesi all’anno nella stagione turistica per 15 anni, con esclusione dell’aﬃtto annuale
-o stagionale a un unico locatario.
-3Il proprietario deve certiﬁcare di collaborare fattivamente nella messa sul mercato del
-rustico, con un’agenzia professionale del settore. Il Consiglio di Stato deﬁnisce i criteri delle
-agenzie professionali abilitate ad operare in questo settore sovvenzionato dal D-Rust.
-4La convenzione è sottoposta alla ratifica della SPE.
+almeno 8 mesi all’anno, comprese entrambe le stagioni turistiche, per una durata di 12 anni.
+3Il proprietario deve certificare di collaborare fattivamente nella messa sul mercato del rustico, con
+un’agenzia professionale del settore. L’agenzia professionale che opera nell’ambito del presente
+decreto deve soddisfare cumulativamente le seguenti condizioni:
+a) è iscritta al registro di commercio svizzero;
+b) promuove e diffonde i rustici sul mercato turistico;
+c) dispone di un proprio sito internet idoneo alla promozione dei rustici;
+d) dispone di un sistema di prenotazione in cui è registrata la disponibilità e l’occupazione del
+rustico;
+e) collabora con l’Ente turistico locale per la messa sul mercato del rustico e gli trasmette il
+conteggio dettagliato dei pernottamenti;
+f) volge le mansioni di notifica degli ospiti alla polizia secondo i disposti della legislazione in
+materia;
+g) si impegna a garantire le usuali prestazioni di servizio alla clientela nei casi di locazione di
+alloggi turistici.
+4La convenzione è sottoposta alla ratifica dell’istanza esecutiva competente.
 Vincoli
-1Senza il consenso del Consiglio di Stato i rustici sussidiati non possono subire
+1Senza il consenso dell’istanza esecutiva competente i rustici sussidiati non possono
+Art. 6
+subire modifiche alla destinazione prevista dal presente decreto durante il periodo di 12 anni ai
+sensi dell’art. 5 cpv. 2 del presente decreto.
+2Il proprietario deve assicurare il rustico contro l’incendio e i danni delle acque in modo adeguato,
+provvedere alla normale manutenzione e onorare tutti gli altri impegni per oneri correnti.
+3L’alienazione del rustico posto al beneficio dei sussidi previsti dal presente decreto è di regola
+esclusa, sintanto che sussista l’obbligo di mantenere la destinazione prevista. In casi particolari
+l’istanza esecutiva competente può concedere deroghe, fissando le modalità e l’entità del rimborso
+del sussidio percepito.
+4Le restrizioni di cui al presente decreto vengono menzionate a Registro fondiario su richiesta
+dell’istanza esecutiva competente quale limitazione di diritto pubblico sulla proprietà.
+Enti turistici e monitoraggio
+1Gli enti turistici locali promuovono, in collaborazione con le agenzie professionali, la
 Art. 7
-modifiche alla destinazione prevista dal presente decreto durante il periodo di 15 anni.
-2Il proprietario deve assicurare il rustico contro l’incendio e i danni delle acque in modo
-adeguato, provvedere alla normale manutenzione e onorare tutti gli altri impegni per oneri
-correnti.
-3L’alienazione del rustico posto al beneﬁcio dei sussidi previsti dal presente decreto è di
-regola esclusa, sintanto che sussista l’obbligo di mantenere la destinazione prevista. In casi
-particolari il Consiglio di Stato può concedere deroghe, ﬁssando le modalità e l’entità del
-rimborso del sussidio percepito.
-4Le restrizioni di cui al presente decreto vengono menzionate a Registro fondiario su istanza
-della SPE quale limitazione di diritto pubblico sulla proprietà.
-Enti turistici
-Art. 8
-Gli enti turistici promuovono, in collaborazione con le agenzie professionali, la
-commercializzazione dei rustici e collaborano con la SPE; in particolare essi la informano
-annualmente sull’occupazione dei rustici ed eventuali modifiche alla convenzione.
-Ticino Turismo si occuperà del marketing e della promozione dei rustici sui mercati svizzeri ed
-esteri.
+commercializzazione dei rustici e collaborano con l’Istituto di ricerche economiche; in particolare
+essi lo informano periodicamente sull’occupazione dei rustici ed eventuali modifiche alla
+convenzione.
+2L’Ente ticinese per il turismo si occupa della commercializzazione e della promozione dei rustici
+sui mercati svizzeri ed esteri.
+3L’Istituto di ricerche economiche allestisce annualmente un rapporto di monitoraggio dell’utilizzo
+degli aiuti erogati con il presente decreto all’attenzione dell’istanza esecutiva competente entro il
+15 febbraio dell’anno seguente.
 Revoca e restituzione
-1Il Consiglio di Stato può revocare le prestazioni concesse in virtù del presente
-Art. 9
-decreto rispettivamente ordinarne la restituzione totale o parziale, con l’aggiunta degli
+1L’istanza esecutiva competente può revocare le prestazioni concesse in virtù del
+Art. 8
+presente decreto rispettivamente ordinarne la restituzione totale o parziale, con l’aggiunta degli
 interessi, in particolare qualora:
-a)
-per il loro ottenimento siano state fornite informazioni false o inesatte, od occultati fatti
+a) per il loro ottenimento siano state fornite informazioni false o inesatte, od occultati fatti
 determinanti per la loro concessione;
-b)
-non siano più adempiute le condizioni o gli obblighi stabiliti dal decreto o ﬁssati dalla
+b) non siano più adempiute le condizioni o gli obblighi stabiliti dal decreto o fissati dalla
 decisione che assegna i sussidi, dalla licenza edilizia e dalla convenzione.
 2È riservata l’azione penale.
-3L’obbligo di restituzione si estingue dopo 15 anni dalla ratifica della convenzione.
+3L’obbligo di restituzione si estingue dopo 12 anni dalla ratifica della convenzione.
 Garanzie
 1Allo Stato compete, a garanzia dell’obbligo di restituzione dei sussidi, un diritto di
-Art. 10
+Art. 9
 ipoteca legale e prevalente giusta l’art. 836 CC, da iscrivere a Registro fondiario su istanza
-della SPE.
-2Allo scopo di favorire il credito ipotecario e su richiesta motivata del proprietario del rustico
-ipotecato la SPE può concedere la postergazione dell’ipoteca.
-Diritto sussidiario
-Art. 11
-Per il resto sono applicabili le disposizioni di cui al capitolo III della Legge sui
-sussidi cantonali.
-Credito
-Art. 12
-Per l’applicazione del presente decreto è stanziato un credito di fr. 2.0 milioni
-ripartiti su più anni in sede di preventivo.
-Ricorsi
-Art. 13
-Contro le decisioni prese in applicazione di questo decreto è dato ricorso al
-Tribunale cantonale amministrativo entro 15 giorni dall’intimazione, secondo le norme della
-legge di procedura per le cause amministrative.
+dell’istanza esecutiva competente.
 
+2Allo scopo di favorire il credito ipotecario e su richiesta motivata del proprietario del rustico
+
+ipotecato l’istanza esecutiva competente può concedere la postergazione dell’ipoteca.
+Diritto sussidiario
+Art. 10
+Per il resto sono applicabili le disposizioni di cui al capitolo III della legge sui sussidi
+cantonali del 22 giugno 1994.
+Istanza esecutiva competente
+Art. 11
+Il Consiglio di Stato è l’istanza esecutiva competente per l’applicazione del presente
+decreto.
+Rimedi di diritto
+Art. 12
+Contro le decisioni prese in applicazione del presente decreto è dato ricorso al
+Tribunale cantonale amministrativo entro 15 giorni dall’intimazione.
+Credito
+Art. 13
+Per l’applicazione del presente decreto è stanziato un credito di fr. 2.0 milioni nel
+periodo 2013-2016.
 Entrata in vigore e durata
 Art. 14
-Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto entra
-in vigore[1] con la pubblicazione nel Bollettino uﬃciale delle leggi e degli atti esecutivi e ha
-una durata di 4 anni.
-Pubblicato nel BU 2008, 492.
-Appendice al Decreto legislativo concernente i rustici
-Giusta l’art. 3 del Decreto i comprensori periferici e i relativi Comuni sono i seguenti:
-Leventina
-Airolo
-Bedretto
-Dalpe
-Faido[2]
-Prato
-(Leventina)
-Quinto
-Sobrio
+Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto è
+1
+pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi, entra immediatamente in vigore.
 
-Onsernone e
-Centovalli
-Centovalli[4]
-Gresso
-Isorno
-Mosogno
-Onsernone
-Vergeletto
+Pubblicato nel BU 2013, 86.
 
-Rovana,
-Blenio
-Bavona,
-Acquarossa Lavizzara
-Blenio
-Bosco Gurin
-Serravalle[3] Campo
-Vallemaggia
-Cevio
-Cerentino
-Lavizzara
-Linescio
+1
 
-Valle Verzasca Valcolla
-Brione
-Bogno
-Corippo
-Certara
-Frasco
-Cimadera
-Cugnasco-Gerra Valcolla
-(frazione di
-Gerra Valle)
-Lavertezzo
-(Valle)
-Mergoscia
-Sonogno
-Vogorno
-Valle Morobbia
-Pianezzo
-(frazione di
-Malcantone
-Paudo)
-Alto Malcantone S. Antonio
-Aranno
-Cademario
-Bioggio
-(frazione di
-Iseo)
-Miglieglia
-Valle di Muggio
-Breggia
-Gambarogno
-Castel San Pietro
-Gambarogno
-(frazioni di
-(frazione di
-Casima, Monte e
-Indemini)[5]
-Campora)
-
-[1] Entrata in vigore: 25 luglio 2008 - BU 2008, 492.
-[2] Nome del Comune modificato dal DL 8.11.2011; in vigore dal 30.12.2011 - BU 2011, 661.
-[3] Nome del Comune modificato dal DL 15.3.2011; in vigore dal 10.5.2011 - BU 2011, 252.
-[4] Nome del Comune modificato dal DL 2.6.2009; in vigore dal 28.7.2009 - BU 2009, 332.
-[5] Nome del Comune modificato dal DL 23.6.2008; in vigore dal 19.8.2008 - BU 2008, 506.
+Entrata in vigore: 8 febbraio 2013 - BU 2013, 86.
