@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/169868/fr"
+version: "2013-02-09"
+source: "https://www.lexfind.ch/tolv/169869/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -364,6 +364,10 @@ Art. 57(38) Manière d’exprimer sa volonté
 des questions posées.
 2 Lors d'un vote sur une initiative et un contreprojet, l'électeur doit au surplus exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case
 « initiative » ou la case « contreprojet » pour répondre à la question subsidiaire posée.
+Assainissement financier
+
+3 Lors d’un vote sur une mesure d’assainissement financier au sens de l’article 53B de la constitution de la République et canton de Genève, du 24 mai 1847, l’électeur doit exprimer sa
+volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « variante 1 » ou la case « variante 2 » pour répondre à la question posée.(51)
 Art. 58 Choix des candidats
 1 L’électeur ne peut porter son choix que sur les candidats dont les noms figurent sur une liste régulièrement déposée.
 Absence de liste
@@ -419,13 +423,13 @@ Cumul
 
 2 A l’exception de l’élection au Conseil national, les suffrages cumulés pour un candidat ne comptent que pour un seul. (9)
 Art. 65A(38) Bulletins et votes blancs
-
 1 Lors d'une élection majoritaire, est comptabilisé comme bulletin blanc celui qui n'indique pas au moins le nom d'un candidat.
 2 Lors d'une élection proportionnelle autre que l'élection au Conseil national, est comptabilisé comme bulletin blanc celui qui n'indique pas au moins le nom d'un candidat ou d'une liste.
 3 Lors d'une votation, le vote d'un électeur est comptabilisé, pour chaque question posée, comme vote blanc :
 a) lorsqu’aucune case n'est cochée sur le bulletin ou le bulletin électronique relativement à la question posée;
 b) lorsque la case « oui » et la case « non » sont cochées;
-c) lorsque les deux cases concernant la question subsidiaire sont cochées. (46)
+c) lorsque les deux cases concernant la question subsidiaire sont cochées; (46)
+d) lorsque les deux cases concernant le choix de la variante en matière d’assainissement financier sont cochées. (51)
 4 Les bulletins et votes blancs ne sont pas valables et ne participent pas au décompte des suffrages.
 5 Lors d’une votation fédérale sur une initiative populaire et un contreprojet direct, le vote blanc est considéré comme « sans réponse » au sens de l’article 76, alinéa 2, de la loi
 fédérale sur les droits politiques, du 17 décembre 1976. (46)
@@ -492,10 +496,10 @@ Le règlement d'application de la présente loi fixe pour le surplus l'organisat
 
 Chapitre XII Publication des résultats
 Art. 76 Publication et affichage
+
 1 Le Conseil d’Etat, au vu du procès-verbal de la récapitulation générale, constate les résultats de l’opération électorale et en ordonne, dans le plus bref délai, la publication dans la
 Feuille d’avis officielle. Cette publication comporte également les résultats des listes qui n’ont pas obtenu le quorum.
 2 Lors d’opérations électorales communales, il est en outre procédé à l’affichage des résultats au pilier public par les soins de la commune.
-
 3 La publication mentionne qu’un recours est ouvert contre les résultats de l’opération électorale.
 
 Chapitre XIII Validation des opérations électorales
@@ -574,10 +578,10 @@ Art. 86 Procédure
 a) informer par écrit le Conseil d’Etat de leur décision ou, en matière communale, le maire de leur commune;
 b) désigner un mandataire chargé d’agir en leur nom et auquel les communications officielles sont adressées valablement;
 c) soumettre à l’approbation préalable du service des votations et élections un spécimen des listes destinées à recevoir les signatures; (16)
+
 d) pour une initiative, mentionner sur chaque liste de signatures les noms et adresses d’au moins :
 1° 9 électeurs autorisés à la retirer lors d’une initiative cantonale,
 2° 5 électeurs autorisés à la retirer lors d’une initiative municipale. (7)
-
 2 Dans le cas d’une initiative, la liste peut contenir un bref exposé des motifs.
 Art. 86A(39) Nombre de signatures
 1 Pour déterminer le nombre de signatures nécessaires à l’aboutissement d’un référendum municipal (art. 59 de la constitution de la République et canton de Genève, du 24 mai 1847)
@@ -665,7 +669,6 @@ Egalité des suffrages
 Candidats de même âge
 
 3 En cas d’égalité des suffrages entre candidats du même âge, il est procédé au tirage au sort par les soins de la chancellerie d’Etat.
-
 Art. 100 (9) Second tour
 1 Si un second tour de scrutin est nécessaire pour compléter l’élection, il a lieu dans les 5 semaines suivant le premier tour.
 2 Dans ce second tour, seuls peuvent déposer une liste les partis politiques, autres associations ou groupements qui ont participé au premier tour.
@@ -741,10 +744,10 @@ Art. 116 (23) Conditions
 1 Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils remplissent les conditions prévues par la loi sur l’organisation judiciaire, du
 26 septembre 2010(44). L’article 24, alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la
 première fois à une fonction de magistrat au pouvoir judiciaire, à l’exception des candidats à un poste de juge suppléant ou de juge assesseur ainsi qu’à l’élection de la juridiction des
+
 prud’hommes.
 2 Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d’Etat prononce la nullité de son élection et il est procédé à une élection complémentaire pour pourvoir le
 siège vacant.
-
 Art. 117 Bulletin
 1 Le bulletin doit porter la liste détaillée et distincte des fonctions à pourvoir en conformité de la loi sur l’organisation judiciaire, du 26 septembre 2010 (44). Les candidats sont regroupés
 par taux d’activité et leur nom et profession sont indiqués en regard de chacune de ces fonctions.(27)
@@ -822,7 +825,6 @@ Election complémentaire par les employeurs et salariés (17)
 
 Art. 130 (17) Second tour de scrutin
 1 Le Conseil d’Etat fixe la date du second tour de scrutin 8 semaines au moins avant le dernier jour du scrutin.
-
 2 Dans ce second tour de scrutin, seules peuvent déposer une liste de candidats, conformément à l’article 123, les organisations professionnelles qui ont participé au premier tour.
 3 Les élections sont tacites si le nombre de candidats est égal au nombre de postes à pourvoir.
 4 La chancellerie d’Etat fait procéder à l’affichage de la convocation des électeurs sur les panneaux officiels et à sa publication dans la Feuille d’avis officielle 4 semaines avant le
@@ -897,10 +899,10 @@ Les magistrats élus doivent faire connaître au Conseil d’Etat, dans les 8 jo
 
 Chapitre III Elections proportionnelles
 Section 1 Système proportionnel applicable aux élections cantonales et municipales
+
 Art. 149 Listes
 1 Les listes doivent porter les noms de :
 a) 15 candidats au moins pour l’élection du Grand Conseil;
-
 b) 2 candidats au moins pour l’élection des conseillers municipaux. (9)
 2 Elles sont pourvues d’un numéro d’ordre selon la date de leur dépôt.
 Art. 150 Option
@@ -976,10 +978,10 @@ Le Grand Conseil prononce d’office la démission d’un député qui se trouve
 
 § 3 Conseillers municipaux dans les communes
 de plus de 800 habitants
+
 Art. 171 (9) Mode et date
 L’élection des membres des Conseils municipaux a lieu, conformément aux articles 147, 148, 149, 153 et 154 de la constitution genevoise et à la loi sur l’administration des communes,
 au cours de la période allant du 1 er mars au 30 avril.
-
 Art. 172 Choix des candidats
 1 Les conseillers municipaux doivent être choisis parmi les électeurs de la commune. (46)
 2 Les conseillers d’Etat et le chancelier ne sont pas éligibles.
@@ -1028,8 +1030,7 @@ connaît la fausseté,
 4° valide sans droit un bulletin électronique, (38)
 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité,
 6° vote plus d’une fois dans une même opération électorale;
-(9)
-b)
+b) (9)
 c) concernant le bulletin :
 1° reproduit sans droit ou contrefait un bulletin,
 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait,
@@ -1055,10 +1056,10 @@ Art. 186 Complicité
 La complicité est punissable.(33)
 
 Section 2(46) Sanctions administratives
+
 Art. 187 (46) Utilisation illicite des armoiries publiques – amende administrative
 1 Tout contrevenant aux dispositions de l’article 31, alinéa 3, est passible d’une amende administrative d’au maximum 60 000 F.
 2 En cas de récidive, l’amende est au minimum de 5 000 F.
-
 3 De plus, si l’infraction émane d’un parti politique, association ou groupement, la participation de l’Etat aux frais électoraux n’est pas due.
 4 Les décisions définitives infligeant une amende administrative en application de la présente loi sont assimilées à des jugements exécutoires au sens de l'article 80 de la loi fédérale
 sur la poursuite pour dettes et la faillite, du 11 avril 1889.
@@ -1181,6 +1182,7 @@ a. : 11, 12/2, 13/1c, 14, 25/4 (sous-note), 31/2b, 36, titre V
 48. n.t. : 53/2 phr. 2, 53/3 phr. 2
 49. n.t. : rectification selon 7C/1, B 2 05 (45/3, 140/2, 140/3)
 50. n.t. : 9
+51. n. : 57/3, 65A/3d
 
 17.11.2006 27.01.2007
 
@@ -1235,3 +1237,4 @@ a. : 11, 12/2, 13/1c, 14, 25/4 (sous-note), 31/2b, 36, titre V
 20.04.2012 16.06.2012
 03.09.2012 03.09.2012
 11.10.2012 01.01.2013
+13.12.2012 09.02.2013
