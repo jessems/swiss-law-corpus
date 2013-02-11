@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20130101-de-pdf-a.pdf"
+version: "2013-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20130212/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20130212-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 641.711
 
 (CO2-Verordnung)
-vom 30. November 2012 (Stand am 1. Januar 2013)
+vom 30. November 2012 (Stand am 12. Februar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf das CO2-Gesetz vom 23. Dezember 20111 (CO2-Gesetz),
@@ -4062,12 +4062,12 @@ von 540 kg/m3
 CO2-Verordnung
 
 641.711
-Anhang 11
+Anhang 1143
 (Art. 94 Abs. 2)
 
 Tarif der CO2-Abgabe auf Brennstoffen:
 36 Franken pro Tonne CO2
-Zolltarifnummer43 Warenbezeichnung
+Zolltarifnummer44 Warenbezeichnung
 
 Abgabesatz
 Fr.
@@ -4146,18 +4146,15 @@ je 1000 kg
 
 1999
 
+43
+44
+
 – – – – – mittel und schwer
 – – – – andere Destillate und Produkte:
 
 114.20
-je 1000 l
-bei 15 °C
 
-– – – – – Gasöl
-43
-
-95.50
-
+Bereinigt gemäss Berichtigung vom 12. Febr. 2013 (AS 2013 543).
 SR 632.10 Anhang
 
 57
@@ -4166,10 +4163,16 @@ SR 632.10 Anhang
 
 Steuern
 
-Zolltarifnummer43 Warenbezeichnung
+Zolltarifnummer44 Warenbezeichnung
 
 Abgabesatz
 Fr.
+je 1000 l
+bei 15 °C
+
+– – – – – Gasöl
+
+95.50
 je 1000 kg
 
 – – – – – andere

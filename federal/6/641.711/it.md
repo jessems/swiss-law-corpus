@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordinanza del 30 novembre 2012 sulla riduzione delle emissioni di CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20130101-it-pdf-a.pdf"
+version: "2013-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20130212/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20130212-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla riduzione delle emissioni di CO2
 641.711
 
 (Ordinanza sul CO2)
-del 30 novembre 2012 (Stato 1° gennaio 2013)
+del 30 novembre 2012 (Stato 12 febbraio 2013)
 
 Il Consiglio federale svizzero,
 vista la legge del 23 dicembre 20111 sul CO2 (legge sul CO2),
@@ -2619,7 +2619,9 @@ quota, entro il 30 giugno dell’anno di riscossione.
 
 da esso assicurate che il 1° gennaio dell’anno di riscossione soddisfano la condizioni
 di cui all’articolo 120 capoverso 3.
+3 La differenza tra la quota versata e la somma degli importi effettivi distribuiti è
 
+compensata l’anno seguente.
 24
 25
 
@@ -2629,13 +2631,9 @@ RS 833.1
 35
 
 641.711
+Art. 122
 
 Imposte
-
-3 La differenza tra la quota versata e la somma degli importi effettivi distribuiti è
-
-compensata l’anno seguente.
-Art. 122
 
 Organizzazione
 
@@ -2690,6 +2688,9 @@ momento della distribuzione del prodotto della tassa due anni dopo.
 2 Le casse di compensazione distribuiscono la quota spettante all’economia entro il
 30 giugno dell’anno di riscossione. Su domanda, in casi giustificati, l’UFAM può
 prorogare adeguatamente tale termine.
+3 Le casse di compensazione distribuiscono la quota spettante all’economia in base
+alla massa salariale determinante conteggiata due anni prima dell’anno di riscossione. Successive modifiche della massa salariale a seguito di controlli presso i
+datori di lavoro non sono prese in considerazione.
 
 26
 
@@ -2701,9 +2702,6 @@ Ordinanza sul CO2
 
 641.711
 
-3 Le casse di compensazione distribuiscono la quota spettante all’economia in base
-alla massa salariale determinante conteggiata due anni prima dell’anno di riscossione. Successive modifiche della massa salariale a seguito di controlli presso i
-datori di lavoro non sono prese in considerazione.
 4 Le casse di compensazione distribuiscono la quota spettante all’economia, detraendola dai conteggi dei contributi dei datori di lavoro esigibili nell’anno di riscossione o versandola ai datori di lavoro. Gli importi non detraibili sono versati a partire
 da un importo di 50 franchi.
 
@@ -2762,16 +2760,17 @@ b.
 
 i provvedimenti per ridurre le emissioni di gas serra in Svizzera e all’estero;
 
+c.
+
+le misure di superamento delle conseguenze dell’aumento della concentrazione di gas serra nell’atmosfera.
+
 RS 412.10
 
 37
 
 641.711
-c.
 
 Imposte
-
-le misure di superamento delle conseguenze dell’aumento della concentrazione di gas serra nell’atmosfera.
 
 Capitolo 11: Esecuzione
 Art. 130
@@ -2822,21 +2821,21 @@ so, in particolare presso le imprese SSQE, le imprese con impegno di riduzione, 
 imprese e le persone soggette al pagamento della tassa nonché le imprese e le persone che presentano una domanda di restituzione della tassa sul CO2.
 2 Su richiesta devono essere forniti alle autorità esecutive:
 
-a.
-
 38
+
+a.
 
 tutte le informazioni rilevanti ai fini dell’esecuzione della presente ordinanza;
 
-Ordinanza sul CO2
-
 b.
-
-641.711
 
 tutti i libri contabili, i documenti commerciali, i dati elettronici e gli atti rilevanti ai fini dell’esecuzione della presente ordinanza.
 
+Ordinanza sul CO2
+
 Art. 134
+
+641.711
 
 Trattamento dei dati
 
@@ -4043,13 +4042,13 @@ a un potere calorifico a una densità*
 
 Ordinanza sul CO2
 
-Allegato 11
+Allegato 1144
 (art. 94 cpv. 2)
 
 Tariffa della tassa sul CO2 sui combustibili:
 36 franchi per tonnellata di CO2
 Voce della tariffa
-doganale44
+doganale45
 
 Designazione della merce
 
@@ -4134,11 +4133,14 @@ ogni 1000 kg
 
 44
 
+45
+
 – – – – – medi e pesanti
 – – – – altri distillati e prodotti:
 
 114.20
 
+Aggiornato dalla correzione del 12 feb. 2013 (RU 2013 543).
 RS 632.10, all.
 
 57
@@ -4146,7 +4148,7 @@ RS 632.10, all.
 641.711
 
 Voce della tariffa
-doganale44
+doganale45
 
 Imposte
 
