@@ -4,8 +4,8 @@ sr: "0.814.326"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/141"
 title: "Protocollo del 24 giugno 1998 della Convenzione del 1979 sull'inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo ai metalli pesanti (con annessi)"
 lang: "it"
-version: "2010-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20100721/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20100721-it-pdf-a.pdf"
+version: "2013-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20130212/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20130212-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 19 settembre 20002
 Strumento di ratifica depositato dalla Svizzera il 14 novembre 2000
 Entrato in vigore per la Svizzera il 29 dicembre 2003
 
-(Stato 21 luglio 2010)
+(Stato 12 febbraio 2013)
 
 Le Parti,
 determinate ad applicare la Convenzione sull’inquinamento atmosferico attraverso le
@@ -610,16 +610,17 @@ ugualmente autentici, sono depositati presso il Segretario Generale dell’Organ
 In fede di che, i sottoscritti a tal fine debitamente autorizzati, hanno firmato il presente Protocollo.
 Fatto a Aarhus (Danimarca), il ventiquattro giugno millenovecento novantotto.
 (Seguono le firme)
-Annesso 1
 
-Metalli pesanti di cui al paragrafo 1 dell’articolo 3
-e anno di riferimento per l’obbligo
 11
 
 0.814.326
 
 Protezione dell’equilibrio ecologico
 
+Annesso 1
+
+Metalli pesanti di cui al paragrafo 1 dell’articolo 3
+e anno di riferimento per l’obbligo
 Metallo pesante
 
 Anno di riferimento
@@ -2289,11 +2290,13 @@ relativo ai metalli pesanti. Prot.
 
 0.814.326
 
-Campo d'applicazione il 21 luglio 20107
+Campo d’applicazione il 12 febbraio 20137
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+
+Entrata in vigore
 
 Austria*
 Belgio
@@ -2311,86 +2314,75 @@ Lettonia
 Liechtenstein*
 Lituania
 Lussemburgo*
+Macedonia
 Moldova
 Monaco*
+Montenegro
 Norvegia*
 Paesi Bassi* a
 Regno Unito
 Romania*
+Serbia*
 Slovacchia*
 Slovenia
+Spagna*
 Stati Uniti
 Svezia
 Svizzera
 Ungheria
 Unione Europea
 
-17 dicembre
+17 dicembre 2003
 8 giugno
+2005
 28 ottobre
-18 dicembre
+2003
+18 dicembre 1998
 6 agosto
-2 settembre
-6 settembre
+2002
+2 settembre 2004
+6 settembre 2007
 12 luglio
+2001
 24 marzo
-20 giugno
-26 luglio
-30 settembre
-9 giugno
-23 dicembre
-28 ottobre
-1° maggio
-1° ottobre
-13 novembre
-16 dicembre
-23 giugno
-6 luglio
-5 settembre
-30 dicembre
-9 febbraio
-10 gennaio
-19 gennaio
-14 novembre
-19 aprile
-3 maggio
-
-*
-
-a
-
-7
-
-Entrata in vigore
-
-2003
-2005
-2003
-1998
-2002
-2004
-2007
-2001
 2006 A
+20 giugno
 2000
+26 luglio
 2002
-2003
+30 settembre 2003
+9 giugno
 2005
-2003
+23 dicembre 2003
+28 ottobre
 2004
+1° maggio
 2000
+1° novembre 2010 A
+1° ottobre
 2002
-2003 A
-1999
+13 novembre 2003 A
+30 dicembre 2011 A
+16 dicembre 1999
+23 giugno
 2000
+6 luglio
 2005
-2003
-2002
+5 settembre 2003
+26 marzo
+2012 A
+30 dicembre 2002
+9 febbraio
 2004
+21 settembre 2011
+10 gennaio
 2001
+19 gennaio
 2000
-2000
+14 novembre 2000
+19 aprile
 2005
+3 maggio
 2001
 
 16 marzo
@@ -2409,19 +2401,29 @@ Entrata in vigore
 22 marzo
 26 gennaio
 29 dicembre
+30 gennaio
 29 dicembre
 11 febbraio
+29 marzo
 29 dicembre
 29 dicembre
 4 ottobre
 29 dicembre
+24 giugno
 29 dicembre
 9 maggio
+20 dicembre
 29 dicembre
 29 dicembre
 29 dicembre
 18 luglio
 29 dicembre
+
+*
+
+a
+
+7
 
 2004
 2005
@@ -2439,14 +2441,18 @@ Entrata in vigore
 2004
 2005
 2003
+2011
 2003
 2004
+2012
 2003
 2003
 2005
 2003
+2012
 2003
 2004
+2011
 2003
 2003
 2003
@@ -2454,15 +2460,14 @@ Entrata in vigore
 2003
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Per il Regno in Europa.
 
-RU 2004 1230, 2005 4791 e 2010 3501.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+RU 2004 1191, 2005 4791, 2010 3501 e 2013 717. Una versione aggiornata del campo
+d’applicazione è pubblicata sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
 
 41
 

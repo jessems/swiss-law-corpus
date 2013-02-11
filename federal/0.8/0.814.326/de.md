@@ -4,8 +4,8 @@ sr: "0.814.326"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/141"
 title: "Protokoll vom 24. Juni 1998 zu dem Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend Schwermetalle"
 lang: "de"
-version: "2010-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20100721/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20100721-de-pdf-a.pdf"
+version: "2013-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20130212/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20130212-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. September 20002
 Schweizerische Ratifikationsurkunde hinterlegt am 14. November 2000
 In Kraft getreten für die Schweiz am 29. Dezember 2003
 
-(Stand am 21. Juli 2010)
+(Stand am 12. Februar 2013)
 
 Die Vertragsparteien,
 entschlossen, das Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung3 durchzuführen;
@@ -2156,7 +2156,7 @@ freiwillige Recyclingprogramme).
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 21. Juli 20107
+Geltungsbereich am 12. Februar 20137
 Vertragsstaaten
 
 Ratifikation
@@ -2178,16 +2178,20 @@ Lettland
 Liechtenstein*
 Litauen
 Luxemburg*
+Mazedonien
 Moldau
 Monaco*
+Montenegro
 Niederlande* a
 Norwegen*
 Österreich*
 Rumänien*
 Schweden
 Schweiz
+Serbien*
 Slowakei*
 Slowenien
+Spanien*
 Tschechische Republik
 Ungarn
 Vereinigte Staaten
@@ -2218,9 +2222,11 @@ Zypern
 2004
 1. Mai
 2000
+1. November 2010 B
 1. Oktober
 2002
 13. November 2003 B
+30. Dezember 2011 B
 23. Juni
 2000
 16. Dezember 1999
@@ -2229,9 +2235,12 @@ Zypern
 19. Januar
 2000
 14. November 2000
+26. März
+2012 B
 30. Dezember 2002
 9. Februar
 2004
+21. September 2011
 6. August
 2002
 19. April
@@ -2260,9 +2269,13 @@ Zypern
 26. Januar
 2005
 29. Dezember 2003
+30. Januar
+2011
 29. Dezember 2003
 11. Februar
 2004
+29. März
+2012
 29. Dezember 2003
 29. Dezember 2003
 16. März
@@ -2270,9 +2283,12 @@ Zypern
 29. Dezember 2003
 29. Dezember 2003
 29. Dezember 2003
+24. Juni
+2012
 29. Dezember 2003
 9. Mai
 2004
+20. Dezember 2011
 29. Dezember 2003
 18. Juli
 2005
@@ -2295,4 +2311,6 @@ und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa.
 
-AS 2004 1233, 2005 4791 und 2010 3501. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 2004 1191, 2005 4791, 2010 3501 und 2013 717.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
