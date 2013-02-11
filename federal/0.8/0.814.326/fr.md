@@ -4,8 +4,8 @@ sr: "0.814.326"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/141"
 title: "Protocole du 24 juin 1998 à la Convention sur la pollution atmosphérique transfrontière à longue distance, de 1979, relatif aux métaux lourds (avec annexes)"
 lang: "fr"
-version: "2010-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20100721/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20100721-fr-pdf-a.pdf"
+version: "2013-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20130212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20130212-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 19 septembre 20001
 Instrument de ratification déposé par la Suisse le 14 novembre 2000
 Entré en vigueur pour la Suisse le 29 décembre 2003
 
-(Etat le 21 juillet 2010)
+(Etat le 12 février 2013)
 
 Les Parties,
 déterminées à appliquer la Convention sur la pollution atmosphérique transfrontière
@@ -99,7 +99,7 @@ RS 0.120
 RS 0.814.32
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 0.814.326
 
@@ -205,7 +205,7 @@ chacun des métaux lourds énumérés à l’annexe I provenant des catégories 
 4
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 0.814.326
 
@@ -350,7 +350,7 @@ Informations à communiquer
 6
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 0.814.326
 
@@ -453,7 +453,7 @@ règlement ci-après ou les deux à l’égard de toute Partie acceptant la mêm
 8
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 0.814.326
 
@@ -559,7 +559,7 @@ des responsabilités que le présent Protocole confère à leurs Etats membres. 
 10
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 0.814.326
 
@@ -621,7 +621,7 @@ Fait à Aarhus (Danemark), le vingt-quatre juin mil neuf cent quatre-vingt-dix-h
 12
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 0.814.326
 
@@ -718,7 +718,7 @@ d’autres fours d’une capacité de production supérieure à 50 tonnes/jour.
 14
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 0.814.326
 
@@ -822,7 +822,7 @@ La nature, les effets et le volume des émissions concernées;
 Les dates de mise en service des installations nouvelles ou existantes;
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 0.814.326
 
@@ -943,7 +943,7 @@ d’exploitation compris). Les coûts de réduction des émissions devraient êt
 18
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 0.814.326
 
@@ -1038,7 +1038,7 @@ veillera à ce que les sites de stockage et les voies d’accès restent constam
 20
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 0.814.326
 
@@ -1179,7 +1179,7 @@ E.U./kWel.)
 0.814.326
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 Sidérurgie primaire (annexe II, catégorie 2)
 27. La présente section traite des émissions provenant des installations d’agglomération, des ateliers de boulettage, des hauts fourneaux et des aciéries utilisant des
@@ -1327,7 +1327,7 @@ importantes sont présentées dans le tableau 5.
 0.814.326
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 Sources des émissions, mesures antiémissions, taux de dépoussiérage et coûts
 pour le secteur de la sidérurgie secondaire
@@ -1492,7 +1492,7 @@ et/ou de dépoussiéreurs électriques.
 26
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 0.814.326
 
@@ -1631,7 +1631,7 @@ et Mitsubishi
 28
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 Source des
 émissions
@@ -1793,7 +1793,7 @@ Hg: > 95
 0.814.326
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 Industrie du verre (annexe II, catégorie 8)
 54. Dans l’industrie du verre, les émissions de plomb sont loin d’être négligeables,
@@ -1908,7 +1908,7 @@ de propreté; et
 Epuration d’une quantité limitée de flux gazeux (certains flux d’air contaminés et gaz hydrogène).
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 0.814.326
 
@@ -2011,7 +2011,7 @@ env. 50/Mg de déchets
 –
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 0.814.326
 
@@ -2087,7 +2087,7 @@ réguliers, avec au moins trois relevés indépendants par vérification. Les m�
 36
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 0.814.326
 
@@ -2188,7 +2188,7 @@ de l’Organe exécutif deux ans au plus tard après la date d’entrée en vigu
 du présent Protocole.
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 0.814.326
 
@@ -2240,7 +2240,7 @@ d’un accumulateur difficile à extraire soit éliminé de façon écologiqueme
 40
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 0.814.326
 
@@ -2354,11 +2354,11 @@ mercure grâce à des programmes tant volontaires que réglementaires, la percep
 volontaires de recyclage).
 
 Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds - Prot.
+aux métaux lourds. Prot.
 
 0.814.326
 
-Champ d’application le 21 juillet 20106
+Champ d’application le 12 février 20136
 Etats parties
 
 Adhésion (A)
@@ -2524,14 +2524,14 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
 
-RO 2004 1233 et 2005 4791.
+RO 2004 1233, 2005 4791, 2010 3501 et 2013 717.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 43
 
