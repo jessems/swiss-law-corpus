@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordonnance du 30 novembre 2012 sur la réduction des émissions de CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20130101-fr-pdf-a.pdf"
+version: "2013-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20130212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20130212-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la réduction des émissions de CO2
 641.711
 
 (Ordonnance sur le CO2)
-du 30 novembre 2012 (Etat le 1er janvier 2013)
+du 30 novembre 2012 (Etat le 12 février 2013)
 
 Le Conseil fédéral suisse,
 vu la loi du 23 décembre 2011 sur le CO2 (loi sur le CO2)1,
@@ -69,17 +69,10 @@ Définitions
 
 Art. 2
 Au sens de la présente ordonnance, on entend par:
-a.
-
-voitures de tourisme: les voitures de tourisme au sens de l’art. 11, al. 2,
-let. a, de l’ordonnance du 19 juin 1995 concernant les exigences techniques
-requises pour les véhicules routiers (OETV)2, l’état des véhicules lors de
 
 RO 2012 7005
 1
 RS 641.71
-2
-RS 741.41
 
 1
 
@@ -87,15 +80,18 @@ RS 741.41
 
 Impôts
 
-leur admission définitive à la circulation étant déterminant; ne sont pas
-considérées comme des voitures de tourisme:
-1. les véhicules blindés au sens de l’appendice 2 de l’annexe XI de la
-directive 2007/46/CE3,
+a.
+
+voitures de tourisme: les voitures de tourisme au sens de l’art. 11, al. 2,
+let. a, de l’ordonnance du 19 juin 1995 concernant les exigences techniques
+requises pour les véhicules routiers (OETV)2, l’état des véhicules lors de
+leur admission définitive à la circulation étant déterminant; ne sont pas considérées comme des voitures de tourisme:
+1. les véhicules blindés au sens de l’appendice 2 de l’annexe XI de la directive 2007/46/CE3,
 2. les véhicules équipés de places autorisées pour le transport de personnes en fauteuil roulant;
+
 b.
 
-entreprise: un exploitant d’installations fixes sises sur un emplacement
-donné;
+entreprise: un exploitant d’installations fixes sises sur un emplacement donné;
 
 c.
 
@@ -137,12 +133,15 @@ dans le secteur de l’industrie: 93 % au plus des émissions de 1990.
 
 2 Lorsqu’un objectif sectoriel intermédiaire au sens de l’al. 1 n’est pas atteint, le
 
-Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) demande au Conseil fédéral de prendre des mesures supplémentaires après avoir consulté les cantons et les milieux concernés.
+Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) demande au Conseil fédéral de prendre des mesures
+supplémentaires après avoir consulté les cantons et les milieux concernés.
 
+2
 3
 
 2
 
+RS 741.41
 Directive 2007/46/CE du Parlement européen et du Conseil du 5 sept. 2007 établissant un
 cadre pour la réception des véhicules à moteur, de leurs remorques et des systèmes, des
 composants et des entités techniques destinés à ces véhicules (directive-cadre), JO L 263
@@ -165,9 +164,7 @@ l’étranger.
 tions suivantes sont réunies:
 a.
 
-les réductions sont attestées par un certificat de réduction des émissions
-conforme à la Convention-cadre des Nations Unies du 9 mai 1992 sur les
-changements climatiques4;
+les réductions sont attestées par un certificat de réduction des émissions conforme à la Convention-cadre des Nations Unies du 9 mai 1992 sur les changements climatiques4;
 
 b.
 
@@ -210,7 +207,8 @@ Validation du projet
 
 1 Quiconque souhaite demander des attestations pour un projet de réduction des
 
-émissions doit le faire valider, à ses frais, par un organisme agréé par l’Office fédéral de l’environnement (OFEV).
+émissions doit le faire valider, à ses frais, par un organisme agréé par l’Office
+fédéral de l’environnement (OFEV).
 
 4
 5
@@ -343,8 +341,7 @@ réduction, moins 5 %, et les émissions de gaz à effet de serre au cours de l�
 concernée.
 3 Aux fins de la réalisation de l’objectif d’émission, les réductions d’émissions pour
 
-lesquelles des attestations au sens de l’al. 1 ont été délivrées sont considérées
-comme des gaz à effet de serre émis par l’entreprise.
+lesquelles des attestations au sens de l’al. 1 ont été délivrées sont considérées comme des gaz à effet de serre émis par l’entreprise.
 Art. 13
 
 Gestion et transfert des attestations
@@ -824,7 +821,8 @@ te ou dans le paiement de la facture finale, l’OFEN peut lui imposer par déci
 d’être traité comme un petit importateur jusqu’au règlement complet de ses dettes.
 2 Si l’OFEN estime que le règlement de la sanction ou des intérêts est menacé, il
 
-peut exiger que l’importateur apporte des garanties sous forme d’un dépôt en espèces ou d’une garantie bancaire.
+peut exiger que l’importateur apporte des garanties sous forme d’un dépôt en
+espèces ou d’une garantie bancaire.
 Art. 37
 
 Rapports
@@ -930,8 +928,7 @@ les activités visées à l’annexe 7 qu’exerce l’entreprise;
 
 b.
 
-les capacités de production et les puissances calorifiques de combustion
-installées dans les installations fixes de l’entreprise;
+les capacités de production et les puissances calorifiques de combustion installées dans les installations fixes de l’entreprise;
 
 c.
 
@@ -1027,10 +1024,12 @@ Mise aux enchères de droits d’émission
 1 L’OFEV met régulièrement aux enchères pour les entreprises couvertes par le
 
 SEQE les droits d’émission qui ne sont pas attribués à titre gratuit.
-2 Il peut interrompre la mise aux enchères, sans effectuer l’adjudication, s’il soup-
+2 Il
 
-çonne des accords en matière de concurrence ou des pratiques illicites d’entreprises
-qui occupent une position dominante sur le marché.
+peut interrompre la mise aux enchères, sans effectuer l’adjudication, s’il
+soupçonne des accords en matière de concurrence ou des pratiques illicites
+d’entreprises qui occupent une position dominante sur le marché.
+
 3 Il transfère des droits d’émission à un prix fixe aux entreprises couvertes par le
 
 SEQE qui n’ont besoin que d’un nombre restreint de droits d’émission. Le prix fixe
@@ -1046,7 +1045,8 @@ Certificats de réduction des émissions
 couverte par le SEQE peut remettre se calcule comme suit:
 a.
 
-pour les installations fixes prises en compte dans le SEQE au cours de la période allant de 2008 à 2012: 11 % du quintuple des droits d’émission attribués en moyenne par an au cours de cette période, déduction faite des certificats de réduction des émissions imputés au cours de cette période;
+pour les installations fixes prises en compte dans le SEQE au cours de la
+période allant de 2008 à 2012: 11 % du quintuple des droits d’émission attribués en moyenne par an au cours de cette période, déduction faite des certificats de réduction des émissions imputés au cours de cette période;
 
 b.
 
@@ -1104,10 +1104,11 @@ Collecte de données
 calcul de la quantité maximale de droits d’émission disponibles et de la quantité de
 droits d’émission attribués à titre gratuit aux différentes entreprises couvertes par le
 SEQE.
-2 Les entreprises couvertes par le SEQE sont tenues de collaborer. Si elles enfrei-
+2 Les
 
-gnent leur obligation de collaborer, aucun droit d’émission à titre gratuit ne leur est
-attribué.
+entreprises couvertes par le SEQE sont tenues de collaborer. Si elles
+enfreignent leur obligation de collaborer, aucun droit d’émission à titre gratuit ne
+leur est attribué.
 Art. 51
 
 Plan de suivi
@@ -1128,8 +1129,8 @@ calcul des émissions de gaz à effet de serre;
 
 b.
 
-les émissions de gaz à effet de serre sont recensées de manière aussi complète, cohérente et précise que le permettent la technique et l’exploitation tout
-en restant économiquement supportable;
+les émissions de gaz à effet de serre sont recensées de manière aussi
+complète, cohérente et précise que le permettent la technique et l’exploitation tout en restant économiquement supportable;
 
 c.
 
@@ -1150,8 +1151,7 @@ Rapport de suivi
 31 mars de l’année suivante, un rapport de suivi. Ce rapport contient:
 a.
 
-des informations concernant l’évolution des émissions de gaz à effet de
-serre;
+des informations concernant l’évolution des émissions de gaz à effet de serre;
 
 b.
 
@@ -1291,8 +1291,7 @@ le prénom, le nom, l’adresse postale et l’adresse électronique du requéra
 d.
 
 les prénoms, les noms, les adresses postales, les adresses électroniques, les
-numéros de téléphone mobile et les pièces d’identité de deux personnes
-ayant procuration sur le compte;
+numéros de téléphone mobile et les pièces d’identité de deux personnes ayant procuration sur le compte;
 
 e.
 
@@ -1327,9 +1326,10 @@ Art. 59
 
 Domicile de notification
 
-1 Quiconque possède un compte non-exploitant au sens de l’art. 57, al. 2, doit dési-
+1 Quiconque
 
-gner un domicile de notification en Suisse pour les personnes suivantes:
+possède un compte non-exploitant au sens de l’art. 57, al. 2, doit
+désigner un domicile de notification en Suisse pour les personnes suivantes:
 a.
 
 pour les entreprises, la personne habilitée à la représenter; pour les personnes, le titulaire du compte;
@@ -1675,8 +1675,7 @@ Rapport de suivi
 suivante, un rapport de suivi. Ce rapport contient:
 a.
 
-des informations concernant l’évolution des émissions de gaz à effet de
-serre;
+des informations concernant l’évolution des émissions de gaz à effet de serre;
 
 b.
 
@@ -1752,8 +1751,7 @@ pour les entreprises ayant pris un engagement de réduction au cours de la
 période allant de 2008 à 2012: 8 % du quintuple des émissions autorisées en
 moyenne par an au cours de cette période, moins les certificats de réduction
 des émissions pris en compte au cours de cette période, dont l’entreprise n’a
-pas eu besoin pour respecter l’engagement de réduction pour la période
-concernée;
+pas eu besoin pour respecter l’engagement de réduction pour la période concernée;
 
 b.
 
@@ -1766,7 +1764,8 @@ pour les autres entreprises et les émissions de gaz à effet de serre: 4,5 % de
 conformément à l’al. 1 est modifié comme suit:
 a.
 
-pour les entreprises qui n’ont pris que temporairement un engagement de réduction au cours de la période allant de 2013 à 2020, il est diminué au prorata de la période applicable;
+pour les entreprises qui n’ont pris que temporairement un engagement de
+réduction au cours de la période allant de 2013 à 2020, il est diminué au prorata de la période applicable;
 
 b.
 
@@ -2025,8 +2024,7 @@ s’applique pas aux personnes qui, au cours des trois années précédentes, on
 consommation des quantités de carburants dont l’utilisation énergétique a généré
 moins de 1000 tonnes de CO2 par an.
 
-2 La dérogation s’applique jusqu’au début de l’année au cours de laquelle les émissions de CO2 générées lors de l’utilisation énergétique des carburants mis à la
-consommation s’élèvent à plus de 1000 tonnes de CO2.
+2 La dérogation s’applique jusqu’au début de l’année au cours de laquelle les émissions de CO2 générées lors de l’utilisation énergétique des carburants mis à la consommation s’élèvent à plus de 1000 tonnes de CO2.
 
 Art. 88
 
@@ -2131,10 +2129,10 @@ Art. 92
 
 Non-respect de l’obligation de compenser
 
-1 Si la personne soumise à l’obligation de compenser les émissions de CO2 ne rem-
+1 Si la personne soumise à l’obligation de compenser les émissions de CO2 ne
 
-plit pas son obligation dans les délais, l’OFEV lui impartit un délai supplémentaire
-approprié.
+remplit pas son obligation dans les délais, l’OFEV lui impartit un délai supplémentaire approprié.
+
 2 Si elle n’a pas rempli son obligation à l’expiration de ce délai, l’OFEV prononce la
 
 sanction prévue à l’art. 28 de la loi sur le CO2.
@@ -2184,15 +2182,18 @@ a.
 b.
 
 à partir du 1er janvier 2016:
-1. à 72 francs par tonne de CO2 si, en 2014, les émissions de CO2 générées par les combustibles sont supérieures à 76 % des émissions de
+1. à 72 francs par tonne de CO2 si, en 2014, les émissions de CO2
+générées par les combustibles sont supérieures à 76 % des émissions de
 1990,
-2. à 84 francs par tonne de CO2 si, en 2014, les émissions de CO2 générées par les combustibles sont supérieures à 78 % des émissions de
+2. à 84 francs par tonne de CO2 si, en 2014, les émissions de CO2
+générées par les combustibles sont supérieures à 78 % des émissions de
 1990;
 
 c.
 
 à partir du 1er janvier 2018:
-1. à 96 francs par tonne de CO2 si, en 2016, les émissions de CO2 générées par les combustibles sont supérieures à 73 % des émissions de
+1. à 96 francs par tonne de CO2 si, en 2016, les émissions de CO2
+générées par les combustibles sont supérieures à 73 % des émissions de
 1990,
 RS 641.61
 
@@ -2203,7 +2204,8 @@ RS 641.61
 
 Impôts
 
-à 120 francs par tonne de CO2 si, en 2016, les émissions de CO2 générées par les combustibles sont supérieures à 76 % des émissions de
+à 120 francs par tonne de CO2 si, en 2016, les émissions de CO2
+générées par les combustibles sont supérieures à 76 % des émissions de
 1990.
 
 2 La taxe sur le CO2 est perçue selon le tarif fixé à l’annexe 11.
@@ -2709,8 +2711,7 @@ ceux qui pratiquent l’assurance-maladie obligatoire selon la loi fédérale du
 
 b.
 
-l’assurance militaire selon la loi fédérale du 19 juin 1992 sur l’assurance
-militaire (LAM)25.
+l’assurance militaire selon la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)25.
 
 3 Les assureurs redistribuent la part de la population en montants égaux à toutes les
 
@@ -2728,9 +2729,10 @@ elles sont domiciliées ou résident habituellement en Suisse.
 
 pendant l’année de prélèvement, les montants sont redistribués au prorata de la durée
 d’affiliation.
-5 Les assureurs déduisent les montants des primes exigibles durant l’année de prélè-
+5 Les
 
-vement.
+assureurs déduisent les montants des primes exigibles durant l’année de
+prélèvement.
 Art. 121
 
 Versement aux assureurs
@@ -2916,11 +2918,9 @@ Autorités d’exécution
 des voitures de tourisme. Il bénéficie du soutien de l’OFROU.
 
 3 L’AFD exécute les dispositions concernant la taxe sur le CO2.
-4 L’OFEV exécute, en accord avec l’OFEN, les dispositions concernant les attesta-
+4 L’OFEV exécute, en accord avec l’OFEN, les dispositions concernant les attestati-
 
-tions pour des réductions d’émissions réalisées en Suisse, les aides financières
-globales pour l’assainissement énergétique des bâtiments et l’encouragement des
-technologies visant la réduction des émissions de gaz à effet de serre.
+ons pour des réductions d’émissions réalisées en Suisse, les aides financières globales pour l’assainissement énergétique des bâtiments et l’encouragement des technologies visant la réduction des émissions de gaz à effet de serre.
 5 L’OFEV
 
 exécute, après consultation de l’OFEN, les dispositions concernant
@@ -2960,8 +2960,7 @@ demande de remboursement de la taxe sur le CO2.
 tenues de:
 a.
 
-fournir tous les renseignements nécessaires à l’exécution de la présente
-ordonnance;
+fournir tous les renseignements nécessaires à l’exécution de la présente ordonnance;
 
 b.
 
@@ -2981,8 +2980,7 @@ disposition des autorités qui en ont besoin pour l’exécution. Les autorités
 transmettent notamment aux autorités indiquées les données ci-après:
 a.
 
-l’OFROU transmet à l’OFEN les données nécessaires pour le calcul et le
-recouvrement de la sanction infligée aux grands importateurs (art. 31);
+l’OFROU transmet à l’OFEN les données nécessaires pour le calcul et le recouvrement de la sanction infligée aux grands importateurs (art. 31);
 
 b.
 
@@ -3029,7 +3027,8 @@ l’annexe 3 à l’évolution technique et économique;
 
 c.
 
-l’annexe 5, ch. 3, relatif à la détermination du poids moyen à vide des voitures de tourisme immatriculées pour la première fois au cours de l’année précédente;
+l’annexe 5, ch. 3, relatif à la détermination du poids moyen à vide des voitures de tourisme immatriculées pour la première fois au cours de l’année
+précédente;
 
 d.
 
@@ -3526,8 +3525,7 @@ l’imposition des huiles minérales38 et des dispositions d’exécution pertin
 
 e.
 
-par le passage de véhicules à essence ou au diesel à des véhicules au gaz
-naturel, sauf remplacement de flottes entières de véhicules;
+par le passage de véhicules à essence ou au diesel à des véhicules au gaz naturel, sauf remplacement de flottes entières de véhicules;
 
 f.
 
@@ -3689,7 +3687,8 @@ production de coke;
 
 4.
 
-grillage ou frittage y compris la pelletisation, de minerai métallique (y compris de minerai sulfuré);
+grillage ou frittage y compris la pelletisation, de minerai métallique (y
+compris de minerai sulfuré);
 
 5.
 
@@ -3741,10 +3740,8 @@ exploitées;
 16. production de pâte à papier à partir du bois ou d’autres matières fibreuses;
 17. production de papier ou de carton avec une capacité de production installée
 supérieure à 20 tonnes par jour;
-18. production de noir de carbone, y compris la carbonisation de substances
-organiques telles que les huiles, les goudrons, les résidus de craquage et de
-distillation, lorsque des unités de combustion d’une puissance calorifique
-totale de combustion supérieure à 20 MW sont exploitées;
+18. production de noir de carbone, y compris la carbonisation de substances organiques telles que les huiles, les goudrons, les résidus de craquage et de
+distillation, lorsque des unités de combustion d’une puissance calorifique totale de combustion supérieure à 20 MW sont exploitées;
 19. production d’acide nitrique;
 20. production d’acide adipique;
 21. production de glyoxal ou d’acide glyoxylique;
@@ -3792,8 +3789,7 @@ fabrication de textiles ou blanchisserie;
 
 7.
 
-fabrication de panneaux de bois (plaqué, contreplaqué, fibre de bois et
-aggloméré) ou de granulés de bois;
+fabrication de panneaux de bois (plaqué, contreplaqué, fibre de bois et aggloméré) ou de granulés de bois;
 
 8.
 
@@ -3820,8 +3816,7 @@ de compresseurs, d’automobiles ou de moteurs;
 touristiques ou de bateaux à vapeur;
 19. entrepôts dans des centrales de distribution;
 20. production de chaleur ou de froid (éventuellement couplée à la production
-d’électricité) injectés dans des réseaux régionaux de chauffage ou de refroidissement à distance ou fournis à des entreprises exerçant des activités
-visées aux ch. 1 à 19.
+d’électricité) injectés dans des réseaux régionaux de chauffage ou de refroidissement à distance ou fournis à des entreprises exerçant des activités visées aux ch. 1 à 19.
 
 52
 
@@ -3842,8 +3837,8 @@ Capi
 
 plafond d’émission pour l’année i
 somme des droits d’émission attribués en moyenne chaque année
-au cours de la période allant de 2008 à 2012 pour les installations fixes qui ont été prises en compte dans le SEQE au cours
-de cette période et qui continuent d’être prises en compte dans le
+au cours de la période allant de 2008 à 2012 pour les installations fixes qui ont été prises en compte dans le SEQE au cours de
+cette période et qui continuent d’être prises en compte dans le
 SEQE à partir de 2013
 somme des émissions moyennes de gaz à effet de serre rejetées
 chaque année au cours de la période allant de 2009 à 2011 des
@@ -4085,22 +4080,15 @@ Annexe 10
 (art. 86, al. 1, et 89, al. 2)
 
 Carburants dont les émissions de CO2 doivent être compensées
-Désignation
-de la marchandise
-
-Facteur d’émission
-en t CO2/1000 kg
-
 Facteur d’émission
 en t CO2/TJ
 
 Facteur d’émission
 en t CO2/m3
 
-Essence et ses fractions, sans l’essence
+Essence et ses fracti- 3,14
+ons, sans l’essence
 pour avions
-
-3,14
 
 73,90
 
@@ -4175,6 +4163,9 @@ ex 2710. 1211
 
 ex 2711
 
+Désignation
+de la marchandise
+
 *
 **
 ***
@@ -4186,6 +4177,9 @@ ex 2711
 43
 
 RS 632.10, annexe
+
+Facteur d’émission
+en t CO2/1000 kg
 
 pour un pouvoir
 calorifique (PCl)
@@ -4236,13 +4230,13 @@ de 540 kg/m3
 
 Impôts
 
-Annexe 11
+Annexe 1144
 (art. 94, al. 2)
 
 Tarif de la taxe sur le CO2 appliquée aux combustibles:
 36 francs par tonne de CO2
 No du tarif
-des douanes44
+des douanes45
 
 Désignation de la marchandise
 
@@ -4319,26 +4313,27 @@ contenant du biodiesel et autres que les déchets d’huiles:
 84.20
 84.20
 90.70
-95.50
+95,50
 par 1000 kg
 
-1999
+– – – – – moyenne et lourde
 
 44
+45
 
 58
 
-– – – – – moyenne et lourde
-– – – – autres distillats et produits:
-
+Mise à jour selon la correction du 12 fév. 2013 (RO 2013 543).
 RS 632.10, annexe
 
-114.20
+114,20
 
 Ordonnance sur le CO2
 
 No du tarif
 des douanes
+
+1999
 
 Désignation de la marchandise
 
@@ -4346,18 +4341,19 @@ Désignation de la marchandise
 
 Montant de
 la taxe en francs
+
+– – – – autres distillats et produits:
 par 1000 l
 à 15 °C
 
 – – – – – gazole
 
-95.50
-par 1000 l
-à 15 °C
+95,50
+par 1000 kg
 
 – – – – – autres
 
-114.20
+114,20
 par 1000 l
 à 15 °C
 
