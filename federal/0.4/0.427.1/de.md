@@ -4,8 +4,8 @@ sr: "0.427.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/619_619_619"
 title: "Übereinkommen vom 5. Oktober 1962 zur Gründung einer Europäischen Organisation für Astronomische Forschung in der Südlichen Hemisphäre"
 lang: "de"
-version: "2007-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/619_619_619/20070530/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-619_619_619-20070530-de-pdf-a.pdf"
+version: "2013-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/619_619_619/20130213/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-619_619_619-20130213-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. Oktober 19811
 Schweizerische Beitrittsurkunde hinterlegt am 1. März 1982
 In Kraft getreten für die Schweiz am 1. März 1982
 
-(Stand am 30. Mai 2007)
+(Stand am 13. Februar 2013)
 
 Die Regierungen der Vertragsstaaten dieses Übereinkommens,
 in der Erwägung,
@@ -41,6 +41,7 @@ starken Instrumenten ausgestattetes Observatorium zu errichten und dadurch die
 Zusammenarbeit auf dem Gebiet der astronomischen Forschung zu fördern und zu
 organisieren,
 sind wie folgt übereingekommen:
+
 Art. I
 
 Gründung der Organisation
@@ -49,7 +50,6 @@ Gründung der Organisation
 Organisation bezeichnet ist.
 2. Vorläufiger Sitz der Organisation ist Brüssel. Ihren endgültigen Sitz bestimmt der
 nach Artikel IV eingesetzte Rat.
-
 AS 1982 619; BBl 1981 I 77
 1
 AS 1982 618
@@ -141,8 +141,7 @@ c)
 
 d)
 
-beschliesst den Stellenplan und genehmigt die Einstellung der höheren
-Bediensteten der Organisation;
+beschliesst den Stellenplan und genehmigt die Einstellung der höheren Bediensteten der Organisation;
 
 e)
 
@@ -165,9 +164,7 @@ Grundprogramms nur dann mit abstimmen, wenn er zugesagt hat, zu dem anderen
 Programm finanziell beizutragen, oder wenn sich die Abstimmung auf Anlagen
 bezieht, für deren Anschaffung er Beiträge zugesagt hat.
 5. Die Beschlüsse des Rates sind nur dann gültig, wenn die Vertreter von mindestens zwei Dritteln der Mitgliedstaaten anwesend sind.
-6. Soweit in diesem Übereinkommen nicht anderes bestimmt ist, bedürfen
-Beschlüsse des Rates der absoluten Mehrheit der vertretenen und abstimmenden
-Mitgliedstaaten.
+6. Soweit in diesem Übereinkommen nicht anderes bestimmt ist, bedürfen Beschlüsse des Rates der absoluten Mehrheit der vertretenen und abstimmenden Mitgliedstaaten.
 7. Der Rat gibt sich eine Geschäftsordnung nach Massgabe dieses Übereinkommens.
 8. Der Rat wählt aus seiner Mitte einen Präsidenten; dessen Amtszeit beträgt ein
 Jahr; er kann höchstens zweimal hintereinander wiedergewählt werden.
@@ -196,9 +193,10 @@ Direktor und Personal
 
 1. a)
 
-Der Rat ernennt mit Zweidrittelmehrheit der Mitgliedstaaten für einen
-bestimmten Zeitabschnitt den Direktor; dieser ist nur dem Rat verantwortlich. Ihm obliegt die allgemeine Leitung der Organisation. Er ist ihr gesetzlicher Vertreter. Er legt dem Rat einen Jahresbericht vor. Er nimmt in beratender Eigenschaft an den Sitzungen des Rates teil, sofern dieser nichts
-anderes beschliesst.
+Der Rat ernennt mit Zweidrittelmehrheit der Mitgliedstaaten für einen bestimmten Zeitabschnitt den Direktor; dieser ist nur dem Rat verantwortlich.
+Ihm obliegt die allgemeine Leitung der Organisation. Er ist ihr gesetzlicher
+Vertreter. Er legt dem Rat einen Jahresbericht vor. Er nimmt in beratender
+Eigenschaft an den Sitzungen des Rates teil, sofern dieser nichts anderes beschliesst.
 
 b)
 
@@ -258,8 +256,7 @@ Mitglied der Organisation wird.
 
 2. Wird nach Artikel II Absatz 3 ein Zusatzprogramm aufgestellt, so setzt der Rat in
 bezug auf dessen Kosten einen besonderen Schlüssel für die Beiträge der daran
-beteiligten Staaten fest. Dieser Schlüssel wird nach Massgabe des Absatzes 1
-bestimmt; hierbei bleibt dessen Buchstabe c unberücksichtigt.
+beteiligten Staaten fest. Dieser Schlüssel wird nach Massgabe des Absatzes 1 bestimmt; hierbei bleibt dessen Buchstabe c unberücksichtigt.
 3. Staaten, die nach dem Inkrafttreten dieses Übereinkommens Mitglied der Organisation werden, haben ausser ihrem Beitrag für künftige Kapital- und Ausstattungsaufwendungen und für laufende Betriebskosten einen Sonderbeitrag zu entrichten,
 der ihrem Anteil an den bereits getätigten Kapital- und Ausstattungsaufwendungen
 entspricht. Die Höhe dieses Beitrags wird vom Rat mit Zweidrittelmehrheit der
@@ -351,8 +348,7 @@ Unterzeichnung – Beitritt
 1. Dieses Übereinkommen und das beigefügte Finanzprotokoll9 liegen für alle
 Staaten zur Unterzeichnung auf, die an den Vorarbeiten für das Übereinkommen
 teilgenommen haben.
-2. Dieses Übereinkommen und das beigefügte Finanzprotokoll bedürfen der
-Genehmigung oder Ratifikation durch jeden Staat nach Massgabe seiner verfassungsrechtlichen Vorschriften.
+2. Dieses Übereinkommen und das beigefügte Finanzprotokoll bedürfen der Genehmigung oder Ratifikation durch jeden Staat nach Massgabe seiner verfassungsrechtlichen Vorschriften.
 3. Die Genehmigungs- oder Ratifikationsurkunden sind beim Ministerium für
 Auswärtige Angelegenheiten der Französischen Republik zu hinterlegen.
 4. Der Rat kann durch einstimmige Entscheidung der Mitgliedstaaten andere als die
@@ -408,7 +404,7 @@ ist der französische Wortlaut massgebend. Die Urschrift wird im Archiv des Mini
 Dieses Ministerium übermittelt den Staaten, die dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind, eine beglaubigte Abschrift.
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 30. Mai 200714
+Geltungsbereich am 13. Februar 201314
 Vertragsstaaten
 
 Ratifikation
@@ -423,6 +419,7 @@ Finnland
 Frankreich
 Italien
 Niederlande
+Österreich
 Portugal
 Schweden
 Schweiz
@@ -437,12 +434,14 @@ Vereinigtes Königreich
 5. Dezember 1963
 7. Juli
 2004
-17. Januar
 1964
+17. Januar
 24. Mai
 1982 B
 12. Juni
 1963
+1. Juli
+2009 B
 7. Mai
 2001
 4. November 1963
@@ -462,6 +461,7 @@ Vereinigtes Königreich
 17. Januar
 24. Mai
 17. Januar
+1. Juli
 7. Mai
 17. Januar
 1. März
@@ -481,6 +481,7 @@ Vereinigtes Königreich
 1964
 1982
 1964
+2009
 2001
 1964
 1982
@@ -489,5 +490,6 @@ Vereinigtes Königreich
 2002
 
 SR 0.120
+AS 1982 619, 1985 1489, 2007 4393 und 2013 703.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (www.eda.admin.ch/vertraege).
