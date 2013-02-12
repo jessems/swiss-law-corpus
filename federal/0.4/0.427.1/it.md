@@ -4,40 +4,41 @@ sr: "0.427.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/619_619_619"
 title: "Convenzione del 5 ottobre 1962 istitutiva dell'Organizzazione europea per le ricerche astronomiche nell'emisfero australe"
 lang: "it"
-version: "2007-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/619_619_619/20070530/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-619_619_619-20070530-it-pdf-a.pdf"
+version: "2013-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/619_619_619/20130213/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-619_619_619-20130213-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.427.1
 
-Traduzione1
+Traduzione
 
 Convenzione
 istitutiva dell’Organizzazione europea
 per le ricerche astronomiche nell’emisfero australe
 Conchiusa a Parigi il 5 ottobre 1962
-Approvata dall’Assemblea federale il 9 ottobre 19812
+Approvata dall’Assemblea federale il 9 ottobre 19811
 Istrumento d’adesione depositato dalla Svizzera il 1° marzo 1982
 Entrata in vigore per la Svizzera il 1° marzo 1982
 
-(Stato 30 maggio 2007)
+(Stato 13 febbraio 2013)
 
 I Governi degli Stati partecipanti alla presente Convenzione,
 considerando:
 che lo studio dell’emisfero celeste australe è molto meno progredito che non quello
-dell’emisfero boreale,
+dell’emisfero boreale;
 che, di conseguenza, i dati sui quali si fonda la nostra conoscenza della galassia sono
 lungi d’avere lo stesso valore nelle varie parti del cielo e che è indispensabile
-migliorarli, nonché completarli ove siano insufficienti,
+migliorarli, nonché completarli ove siano insufficienti;
 che, in particolare, è altamente increscioso il fatto che dei sistemi senza equivalenti
-nell’emisfero boreale, siano pressoché inaccessibili ai maggiori strumenti attualmente in servizio,
+nell’emisfero boreale, siano pressoché inaccessibili ai maggiori strumenti attualmente in servizio;
 che è perciò urgente l’installazione di potenti strumenti nell’emisfero australe, comparabili a quelli già esistenti nell’emisfero boreale, ma che, d’altra parte, solo una
-cooperazione internazionale permetterebbe di condurre a buon fine questo progetto,
+cooperazione internazionale permetterebbe di condurre a buon fine questo progetto;
 animati dal desiderio di creare in comune un osservatorio situato nell’emisfero
 australe ed equipaggiato con strumenti potenti, e conseguentemente d’incoraggiare e
-d’organizzare la cooperazione nella ricerca astronomica, hanno convenuto quanto
-segue:
+d’organizzare la cooperazione nella ricerca astronomica,
+hanno convenuto quanto segue:
+
 Art. I
 
 Istituzione dell’Organizzazione
@@ -49,9 +50,6 @@ fissata definitivamente dal Consiglio istituito dall’articolo IV.
 
 RU 1982 619; FF 1981 I 120.
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
-della presente Raccolta.
-2
 RU 1982 618
 
 1
@@ -127,14 +125,14 @@ a)
 stabilisce la linea di condotta dell’Organizzazione in campo scientifico, tecnico e amministrativo;
 
 Organizzazione europea per le ricerche astronomiche
-nell’emisfero australe – Conv.
+nell’emisfero australe. Conv.
 
 0.427.1
 
 b)
 
 approva, alla maggioranza dei due terzi degli Stati Membri, il preventivo ed
-emana le prescrizioni finanziarie conformemente al Protocollo finanziario3
+emana le prescrizioni finanziarie conformemente al Protocollo finanziario2
 allegato alla presente Convenzione;
 
 c)
@@ -168,7 +166,7 @@ acquisto egli abbia già accettato di versare dei contributi.
 5. Le decisioni del Consiglio sono valide solo se sono presenti almeno i due terzi
 degli Stati Membri.
 6. Salvo disposizione contraria della presente Convenzione, le decisioni del Consiglio vanno prese alla maggioranza assoluta degli Stati Membri rappresentati e votanti.
-7. Il Consiglio emana il suo regolamento interno, subordinatamente alle4 disposizioni della presente Convenzione.
+7. Il Consiglio emana il suo regolamento interno, subordinatamente alle3 disposizioni della presente Convenzione.
 8. Il Consiglio elegge il suo Presidente, che rimane in carica un anno e che non può
 essere rieletto più di due volte consecutive.
 9. Il Presidente convoca le riunioni del Consiglio. Egli è tenuto a convocare una
@@ -181,8 +179,8 @@ cui territorio verrà installato l’osservatorio, come pure l’ubicazione di q
 12. Il Consiglio stipula gli accordi di sede necessari per l’esecuzione della presente
 Convenzione.
 
+2
 3
-4
 
 RS 0.427.11
 RU 1982 2303
@@ -220,7 +218,7 @@ d)
 Nel quadro delle condizioni previste dal Consiglio, il Presidente ed il Direttore possono delegare la loro firma.
 
 2. Il Direttore è assistito dal personale scientifico, tecnico e amministrativo autorizzato dal Consiglio.
-3. Subordinatamente all’articolo V, paragrafo 2d), e alle autorizzazioni di bilancio5,
+3. Subordinatamente all’articolo V, paragrafo 2d), e alle autorizzazioni di bilancio4,
 il personale è assunto e licenziato dal Direttore. Assunzioni e licenziamenti vengono
 effettuati conformemente al regolamento del personale adottato dal Consiglio.
 4. Il Direttore ed il personale dell’Organizzazione esercitano le loro funzioni
@@ -235,8 +233,8 @@ alle regole generali emanate o approvate dal Consiglio.
 Art. VII
 1. a)
 
+4
 5
-6
 
 4
 
@@ -246,13 +244,13 @@ Ciascuno Stato Membro contribuisce alle spese d’istituzione e di equipaggiamen
 conformemente ad un piano di ripartizione stabilito ogni tre anni dal Consiglio alla maggioranza dei due terzi degli Stati Membri, in base alla media del
 reddito nazionale netto, calcolata secondo le regole stabilite nell’Articolo
 VII, paragrafo 1b) della Convenzione istitutiva di un’organizzazione europea
-per le ricerche nucleari, firmata a Parigi il 1° luglio 19536.
+per le ricerche nucleari, firmata a Parigi il 1° luglio 19535.
 
 RU 1982 2303
 RU 0.424.091
 
 Organizzazione europea per le ricerche astronomiche
-nell’emisfero australe – Conv.
+nell’emisfero australe. Conv.
 
 0.427.1
 
@@ -263,7 +261,7 @@ al paragrafo 2 dell’Articolo II.
 
 c)
 
-Tuttavia, nessuno Stato Membro è tenuto a pagare contributi annuali superiori ad un terzo dell’importo totale dei contributi fissati dal Consiglio. Questo massimo può essere ridotto su decisione del Consiglio presa all’unanimità quando uno Stato non menzionato nell’allegato del Protocollo finanziario7 diventa membro dell’Organizzazione.
+Tuttavia, nessuno Stato Membro è tenuto a pagare contributi annuali superiori ad un terzo dell’importo totale dei contributi fissati dal Consiglio. Questo massimo può essere ridotto su decisione del Consiglio presa all’unanimità quando uno Stato non menzionato nell’allegato del Protocollo finanziario6 diventa membro dell’Organizzazione.
 
 2. Nel caso in cui sia stabilito un programma supplementare, previsto al paragrafo 3
 dell’articolo II, il Consiglio emana un piano di ripartizione speciale per fissare come
@@ -287,7 +285,7 @@ Art. VIII
 Emendamenti
 
 1. Il Consiglio può raccomandare agli Stati Membri emendamenti alla presente
-Convenzione ed al Protocollo finanziario8 allegato. Lo Stato Membro che intende
+Convenzione ed al Protocollo finanziario7 allegato. Lo Stato Membro che intende
 proporre un emendamento, lo notifica al Direttore. Questi comunica agli Stati Membri gli emendamenti così notificati, almeno tre mesi prima del loro esame da parte
 del Consiglio.
 2. Gli emendamenti raccomandati dal Consiglio possono essere adottati solo col
@@ -295,8 +293,8 @@ consenso di tutti gli Stati Membri, conformemente alle loro proprie regole costi
 della proposta. Il Direttore comunica agli Stati Membri la data d’entrata in vigore
 dell’emendamento.
 
+6
 7
-8
 
 RS 0.427.11
 RS 0.427.11
@@ -312,9 +310,9 @@ Vertenze
 
 Ove gli Stati membri non convengano un diverso sistema di composizione, qualsiasi
 vertenza fra essi circa l’interpretazione o l’applicazione della presente Convenzione
-o del Protocollo finanziario9, non regolata con la mediazione del Consiglio, verrà
+o del Protocollo finanziario8, non regolata con la mediazione del Consiglio, verrà
 sottoposta alla Corte permanente d’arbitrato dell’Aja, giusta la Convenzione del
-18 ottobre 190710 per il regolamento pacifico dei conflitti internazionali.
+18 ottobre 19079 per il regolamento pacifico dei conflitti internazionali.
 Art. X
 
 Recesso
@@ -330,7 +328,7 @@ Art. XI
 Inadempienza degli obblighi
 
 Se uno dei Membri dell’Organizzazione cessa di adempiere agli obblighi derivanti
-dalla presente Convenzione o dal Protocollo finanziario11, viene invitato dal Consiglio a conformarsi alle loro disposizioni. Se il detto membro non dà seguito a questo
+dalla presente Convenzione o dal Protocollo finanziario10, viene invitato dal Consiglio a conformarsi alle loro disposizioni. Se il detto membro non dà seguito a questo
 invito entro il lasso di tempo impartitogli, gli altri Membri possono, all’unanimità,
 decidere di continuare senza di esso la loro cooperazione in seno all’Organizzazione.
 In questo caso, lo Stato in questione non può esercitare alcun diritto di ripresa sugli
@@ -341,7 +339,7 @@ Scioglimento
 
 L’Organizzazione può essere sciolta in qualsiasi momento mediante risoluzione
 presa alla maggioranza dei due terzi degli Stati Membri. In mancanza di un accordo
-conchiuso all’unanimità12 fra gli Stati Membri al momento dello scioglimento, con
+conchiuso all’unanimità11 fra gli Stati Membri al momento dello scioglimento, con
 la stessa risoluzione si procede alla nomina di un liquidatore. L’attivo sarà ripartito
 fra gli Stati Membri dell’Organizzazione al momento del suo scioglimento, proporzionalmente ai contributi effettivamente versati da essi da quando han partecipato
 alla presente Convenzione. Dandosi un’eccedenza passiva, questa andrà a carico
@@ -351,13 +349,13 @@ Art. XIII
 
 Firma – Adesione
 
-1. La presente Convenzione ed il Protocollo finanziario13 allegato sono aperti alla
+1. La presente Convenzione ed il Protocollo finanziario12 allegato sono aperti alla
 firma di tutti gli Stati che hanno partecipato ai lavori preliminari della presente Convenzione.
+8
 9
 10
 11
 12
-13
 
 6
 
@@ -368,7 +366,7 @@ RU 1982 2303
 RS 0.427.11
 
 Organizzazione europea per le ricerche astronomiche
-nell’emisfero australe – Conv.
+nell’emisfero australe. Conv.
 
 0.427.1
 
@@ -385,7 +383,7 @@ Art. XIV
 
 Entrata in vigore
 
-1. La presente Convenzione ed il Protocollo finanziario14 allegato entreranno in
+1. La presente Convenzione ed il Protocollo finanziario13 allegato entreranno in
 vigore alla data del deposito del quarto strumento di approvazione o di ratificazione,
 alla condizione che il totale dei contributi, secondo il piano di ripartizione previsto
 nell’Allegato del Protocollo finanziario, raggiunga almeno il 70 per cento.
@@ -398,7 +396,7 @@ Art. XV
 Notificazioni
 
 1. Il deposito di ciascun strumento di approvazione, di ratificazione o d’adesione, e
-l’entrata in vigore della presente Convenzione e dell’allegato Protocollo finanziario15 saranno notificati dal Ministero degli Affari esteri della Repubblica francese
+l’entrata in vigore della presente Convenzione e dell’allegato Protocollo finanziario14 saranno notificati dal Ministero degli Affari esteri della Repubblica francese
 agli Stati firmatari e aderenti, come pure al Direttore dell’Organizzazione.
 2. Il Presidente del Consiglio manderà una notificazione a tutti gli Stati Membri
 quando uno Stato si ritirerà dall’Organizzazione o cesserà di farne parte giusta
@@ -407,14 +405,14 @@ Art. XVI
 
 Registrazione
 
-Non appena la presente Convenzione ed il Protocollo finanziario16 allegato saranno
+Non appena la presente Convenzione ed il Protocollo finanziario15 allegato saranno
 entrati in vigore, il Ministero degli Affari esteri della Repubblica francese li farà
-registrare presso il Segretario generale delle Nazioni Unite, conformemente all’articolo 102 dello Statuto delle Nazioni Unite17.
+registrare presso il Segretario generale delle Nazioni Unite, conformemente all’articolo 102 dello Statuto delle Nazioni Unite16.
 
+13
 14
 15
 16
-17
 
 RS 0.427.11
 RS 0.427.11
@@ -435,19 +433,13 @@ Repubblica francese.
 Questo Ministero rilascerà una copia certificata conforme agli Stati firmatari o aderenti.
 (Seguono le firme)
 
-8
-
-0.427.1
-
-Organizzazione europea per le ricerche astronomiche
-nell’emisfero australe – Conv.
-
-Campo d'applicazione il 30 maggio 200718
+Campo d'applicazione il 13 febbraio 201317
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Austria
 Belgio
 Ceca, Repubblica
 Danimarca
@@ -462,6 +454,7 @@ Spagna
 Svezia
 Svizzera
 
+1° luglio
 2 ottobre
 30 aprile
 24 agosto
@@ -476,10 +469,13 @@ Svizzera
 4 novembre
 1° marzo
 
-18
+17
+
+8
 
 Entrata in vigore
 
+2009 A
 1967
 2007 A
 1967 A
@@ -494,6 +490,7 @@ Entrata in vigore
 1963
 1982 A
 
+1° luglio
 2 ottobre
 30 aprile
 24 agosto
@@ -508,6 +505,11 @@ Entrata in vigore
 17 gennaio
 1° marzo
 
+RU 1982 619, 1985 1489, 2007 4393 e 2013 703.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+2009
 1967
 2007
 1967
@@ -521,14 +523,3 @@ Entrata in vigore
 2007
 1964
 1982
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
-
-9
-
-0.427.1
-
-10
-
-Scienza e ricerca
