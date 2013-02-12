@@ -4,8 +4,8 @@ sr: "0.427.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/619_619_619"
 title: "Convention du 5 octobre 1962 portant création d'une Organisation européenne pour des recherches astronomiques dans l'hémisphère austral"
 lang: "fr"
-version: "2007-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/619_619_619/20070530/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-619_619_619-20070530-fr-pdf-a.pdf"
+version: "2013-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/619_619_619/20130213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-619_619_619-20130213-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,18 +14,17 @@ format: "pdf"
 Texte original
 
 Convention
-portant création d’une Organisation européenne
-pour des recherches astronomiques
-dans l’hémisphère austral
+portant création d’une Organisation européenne pour des
+recherches astronomiques dans l’hémisphère austral
 Conclue à Paris le 5 octobre 1962
 Approuvée par l’Assemblée fédérale le 9 octobre 19811
 Instrument d’adhésion déposé par la Suisse le 1er mars 1982
 Entrée en vigueur pour la Suisse le 1er mars 1982
 
-(Etat le 30 mai 2007)
+(Etat le 13 février 2013)
 
 Les Gouvernements des Etats parties à la présente Convention,
-Considérant:
+considérant:
 que l’étude de l’hémisphère céleste austral est beaucoup moins avancée que celle de
 l’hémisphère boréal,
 que, par suite, les données sur lesquelles repose la connaissance de la galaxie sont
@@ -38,7 +37,8 @@ coopération internationale permettrait seule de mener à bonne fin ce projet,
 désireux de créer en commun un observatoire situé dans l’hémisphère austral et doté
 de puissants instruments, et, par là, d’encourager et d’organiser la coopération dans
 la recherche astronomique,
-Sont convenus des dispositions qui suivent:
+sont convenus des dispositions qui suivent:
+
 Art. I
 
 Création de l’Organisation
@@ -123,7 +123,7 @@ détermine la ligne de conduite de l’Organisation en matière scientifique,
 technique et administrative;
 
 Organisation européenne pour des recherches astronomiques
-dans l’hémisphère austral – Convention
+dans l’hémisphère austral. Conv.
 
 0.427.1
 
@@ -167,8 +167,8 @@ des Etats membres au moins sont présents.
 sont prises à la majorité absolue des Etats membres représentés et votants.
 7. Le Conseil arrête son propre règlement intérieur sous réserve des dispositions de
 la présente Convention.
-8. Le Conseil élit en son sein un Président, dont le mandat est d’un an, et qui ne peut
-être réélu plus de deux fois consécutivement.
+8. Le Conseil élit en son sein un Président, dont le mandat est d’un an, et qui ne
+peut être réélu plus de deux fois consécutivement.
 9. Le Président convoque les réunions du Conseil. Il est tenu de convoquer une
 réunion du Conseil moins de trente jours après que deux des Etats membres au
 moins en aient exprimé le désir.
@@ -253,7 +253,7 @@ Toutefois, aucun Etat membre n’est tenu de payer des contributions annuelles d
 RS 0.424.091
 
 Organisation européenne pour des recherches astronomiques
-dans l’hémisphère austral – Convention
+dans l’hémisphère austral. Conv.
 
 0.427.1
 
@@ -283,19 +283,7 @@ Conseil.
 consentement de tous les Etats membres procédant conformément à leurs règles
 constitutionnelles propres. Ils entrent en vigueur trente jours après la dernière notification d’acceptation de la proposition. Le Directeur communique aux Etats membres
 la date d’entrée en vigueur de l’amendement.
-
-4
-5
-
-RS 0.427.11
-RS 0.427.11
-
-5
-
-0.427.1
 Art. IX
-
-Science et recherche
 
 Différends
 
@@ -303,7 +291,23 @@ A moins que les Etats membres intéressés n’acceptent un autre mode de règle
 tout différend entre des Etats membres au sujet de l’interprétation ou de l’application
 de la présente Convention ou du Protocole financier6, qui ne peut être réglé par
 l’entremise du Conseil, est soumis à la Cour permanente d’arbitrage de la Haye,
-selon les dispositions de la Convention du 18 octobre 19077 pour le règlement pacifique des conflits internationaux.
+
+4
+5
+6
+
+RS 0.427.11
+RS 0.427.11
+RS 0.427.11
+
+5
+
+0.427.1
+
+Science et recherche
+
+selon les dispositions de la Convention du 18 octobre 19077 pour le règlement
+pacifique des conflits internationaux.
 Art. X
 
 Retrait
@@ -334,23 +338,7 @@ les Etats membres au moment de la dissolution, il est procédé, par la même r�
 l’Organisation au moment de la dissolution, au prorata des contributions effectivement versées par eux depuis qu’ils sont parties à la présente Convention. En cas de
 passif, celui-ci sera pris en charge par ces mêmes Etats membres, au prorata des
 contributions fixées pour l’exercice financier en cours.
-
-6
-7
-8
-
-6
-
-RS 0.427.11
-RS 0.193.212
-RS 0.427.11
-
-Organisation européenne pour des recherches astronomiques
-dans l’hémisphère austral – Convention
-
 Art. XIII
-
-0.427.1
 
 Signature – Adhésion
 
@@ -359,6 +347,22 @@ Signature – Adhésion
 l’approbation ou à la ratification de chaque Etat conformément à ses règles constitutionnelles.
 3. Les instruments d’approbation ou de ratification seront déposés au Ministère des
 Affaires étrangères de la République française.
+
+7
+8
+9
+
+6
+
+RS 0.193.212
+RS 0.427.11
+RS 0.427.11
+
+Organisation européenne pour des recherches astronomiques
+dans l’hémisphère austral. Conv.
+
+0.427.1
+
 4. Le Conseil, statuant à l’unanimité des Etats membres, peut prononcer l’admission
 dans l’Organisation d’Etats autres que ceux visés au par. 1 du présent article. Les
 Etats, ainsi admis, deviennent membres de l’Organisation en déposant un instrument
@@ -377,27 +381,13 @@ Art. XV
 Notifications
 
 1. Le dépôt de chaque instrument d’approbation, de ratification ou d’adhésion et
-l’entrée en vigueur de la présente Convention et du Protocole financier11 annexe sont
-notifiés par le Ministre des Affaires étrangères de la République française aux Etats
-signataires et adhérents, ainsi qu’au Directeur de l’Organisation.
+l’entrée en vigueur de la présente Convention et du Protocole financier11 annexe
+sont notifiés par le Ministre des Affaires étrangères de la République française aux
+Etats signataires et adhérents, ainsi qu’au Directeur de l’Organisation.
 2. Le Président du Conseil adressera une notification à tous les Etats membres
 lorsqu’un Etat se retire de l’Organisation, ou cesse d’en faire partie en vertu de
 l’art. XI.
-
-9
-10
-11
-
-RS 0.427.11
-RS 0.427.11
-RS 0.427.11
-
-7
-
-0.427.1
 Art. XVI
-
-Science et recherche
 
 Enregistrement
 
@@ -410,16 +400,33 @@ présente Convention.
 Fait à Paris, le 5 octobre 1962 en un seul exemplaire, en langues allemande, française, néerlandaise et suédoise, le texte français faisant foi en cas de contestation.
 Cet exemplaire sera déposé dans les archives du Ministère des Affaires étrangères de
 la République française.
+10
+11
+12
+13
+
+RS 0.427.11
+RS 0.427.11
+RS 0.427.11
+RS 0.120
+
+7
+
+0.427.1
+
+Science et recherche
+
 Ce Ministère délivrera une copie certifiée conforme aux Etats signataires ou adhérents.
 (Suivent les signatures)
 
-Champ d'application le 30 mai 2007
+Champ d’application le 13 février 201314
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Allemagne
+Autriche
 Belgique
 Danemark
 Espagne
@@ -434,6 +441,7 @@ Suède
 Suisse
 
 5 décembre
+1er juillet
 2 octobre
 24 août
 18 janvier
@@ -447,17 +455,14 @@ Suisse
 4 novembre
 1er mars
 
-12
-13
+14
 
 8
-
-RS 0.427.11
-RS 0.120
 
 Entrée en vigueur
 
 1963
+2009 A
 1967
 1967 A
 2007 A
@@ -472,6 +477,7 @@ Entrée en vigueur
 1982 A
 
 17 janvier
+1er juillet
 2 octobre
 24 août
 14 février
@@ -486,6 +492,7 @@ Entrée en vigueur
 1er mars
 
 1964
+2009
 1967
 1967
 2007
@@ -498,3 +505,7 @@ Entrée en vigueur
 2002
 1964
 1982
+
+RO 1982 619, 1985 1489, 2007 4393 et 2013 703.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
