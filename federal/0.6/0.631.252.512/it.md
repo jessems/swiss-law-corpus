@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convenzione doganale del 14 novembre 1975 concernente il trasporto internazionale di merci con libretti TIR (Convenzione TIR) (con allegati)"
 lang: "it"
-version: "2012-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20120913/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20120913-it-pdf-a.pdf"
+version: "2013-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20130215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20130215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,15 +22,15 @@ Approvata dall’Assemblea federale il 27 settembre 19772
 Istrumento di ratificazione depositato dalla Svizzera il 3 febbraio 1978
 Entrata in vigore per la Svizzera il 3 agosto 1978
 
-(Stato 13 settembre 2012)
+(Stato 15 febbraio 2013)
 
 Le Parti Contraenti,
-Desiderose di facilitare i trasporti internazionali di merci con veicoli stradali,
-Considerando che il miglioramento delle condizioni di trasporto costituisce
-un fattore essenziale allo sviluppo della reciproca collaborazione,
-Dichiarandosi favorevoli ad una semplificazione e armonizzazione delle formalità
+desiderose di facilitare i trasporti internazionali di merci con veicoli stradali;
+considerando che il miglioramento delle condizioni di trasporto costituisce
+un fattore essenziale allo sviluppo della reciproca collaborazione;
+dichiarandosi favorevoli ad una semplificazione e armonizzazione delle formalità
 amministrative nell’ambito dei trasporti internazionali, segnatamente alle frontiere,
-Hanno convenuto quanto segue:
+hanno convenuto quanto segue:
 
 Capo I
 Disposizioni generali
@@ -1805,7 +1805,7 @@ uffici di partenza, di destinazione o di passaggio, può essere considerato un�
 0.1 f)
 
 Per eccezioni (tasse e aggravi) previste alla lettera f) dell’articolo 1
-s’intendono tutte le somme diverse dai tributi riscossi dalle Parti contraenti all’atto dell’importazione o dell’esportazione o in correlazione
+s’intendono tutte le somme diverse dai tributi riscossi dalle Parti con-
 
 58
 
@@ -1817,8 +1817,9 @@ il 18 dic. 1991 (RU 1992 86), il 29 giu. 1994 (RU 1994 1921), il 12 mag. 1995
 (RU 1997 881), dall’AF il 24 set. 1998 (RU 2003 664 663; FF 1998 3293), dal CF
 l’8 mar. 2002 (RU 2003 915), il 26 set. 2003 (RU 2004 2421), il 14 set. 2005
 (RU 2006 2045), dalla mod. in vigore dal 12 ago. 2006 (RU 2007 1345), dalle mod.
-approvate dal DFF il 3 ott. 2008 (RU 2009 2507) e il 1° lug. 2009 (RU 2009 4349) e dalle
-mod. dei 3 e 4 feb. 2011, in vigore per la Svizzera dal 13 set. 2012 (RU 2012 4567).
+approvate dal DFF il 3 ott. 2008 (RU 2009 2507) e il 1° lug. 2009 (RU 2009 4349) dalla
+mod. in vigore per la Svizzera dal 1° gen. 2012 (RU 2012 6925) e dalle mod. dei 3 e 4
+feb. 2011, in vigore per la Svizzera dal 13 set. 2012 (RU 2012 4567).
 
 47
 
@@ -1826,6 +1827,7 @@ mod. dei 3 e 4 feb. 2011, in vigore per la Svizzera dal 13 set. 2012 (RU 2012 45
 
 Ordinamento generale
 
+traenti all’atto dell’importazione o dell’esportazione o in correlazione
 con l’importazione o l’esportazione. Gli importi di tali somme saranno limitati al costo approssimativo dei servizi resi e non dovranno
 costituire un mezzo indiretto di protezione dei prodotti nazionali o
 una tassa di carattere fiscale riscossa su le importazioni o le esportazioni. Tali tasse e aggravi comprendono, tra altro, i versamenti
@@ -1886,24 +1888,24 @@ raccomanda tuttavia alle autorità doganali di rinunciare ad un tale
 documento, sostituendolo con un’annotazione particolare sul libretto
 TIR.
 
-0.2.2
-
-Le disposizioni di detto articolo permettono il trasporto di merci con
-libretto TIR anche quando solo una parte del tragitto è percorsa per
-strada. Esse non precisano quale parte del tragitto debba essere
-
 48
 
 0.631.252.512
 
 Conv. TIR 1975
 
+0.2.2
+
+Le disposizioni di detto articolo permettono il trasporto di merci con
+libretto TIR anche quando solo una parte del tragitto è percorsa per
+strada. Esse non precisano quale parte del tragitto debba essere
 percorsa per strada e basta che tale parte si trovi tra l’inizio del trasporto TIR e la sua fine. Tuttavia, contrariamente alle intenzioni del
 mittente alla partenza, può capitare per motivi imprevisti, di carattere
 commerciale o accidentale, che nessuna parte del tragitto possa essere
 percorsa per strada. In tali casi straordinari le Parti contraenti
 accetteranno il libretto TIR e la responsabilità delle associazioni
 garanti rimarrà immutata.
+
 03
 
 Articolo 3
@@ -2776,12 +2778,7 @@ gestione.
 9
 
 Annesso
-
-9.I.1 a)
-
-Organizzazione
-Le disposizioni del paragrafo 1 a) della prima parte dell’Allegato 9
-concernono le organizzazioni che partecipano al commercio internazionale delle merci, incluse le Camere di commercio.
+...
 
 9.II.3
 
@@ -3785,100 +3782,103 @@ Allegato 963
 
 Accesso al regime TIR
 Parte prima
-Autorizzazione concessa alle associazioni per il rilascio dei libretti TIR
-Condizioni e prescrizioni minime
-1. Per ottenere dalle Parti contraenti l’autorizzazione a rilasciare i libretti TIR
-nonché a fungere da garante secondo l’articolo 6 della Convenzione, un’associazione deve soddisfare le condizioni e prescrizioni minime qui appresso:
+Autorizzazione delle associazioni a rilasciare i libretti TIR
+e ad agire come garanti
+Condizioni e requisiti
+1. Le condizioni e i requisiti che le associazioni devono rispettare per essere
+autorizzate dalle Parti contraenti a rilasciare i libretti TIR e ad agire come garanti
+secondo quanto disposto nell’articolo 6 della Convenzione sono i seguenti:
 a)
 
-Provare che opera ufficialmente in quanto organizzazione rappresentativa
-degli interessi del settore dei trasporti da almeno un anno.
+provata esistenza per almeno un anno come associazione stabilita sul territorio della Parte contraente in cui l’autorizzazione è rilasciata;
 
 b)
 
-Provare la solidità della situazione finanziaria e l’esistenza di mezzi logistici
-che le consentono di ottemperare agli obblighi derivanti dalla Convenzione.
+prova di solida situazione finanziaria e di capacità organizzative che consentono all’associazione di adempiere agli obblighi previsti dalla Convenzione;
 
 c)
 
-Provare che il suo personale possiede le conoscenze per applicare adeguatamente la Convenzione.
+assenza di gravi o reiterati reati contro la legislazione doganale o fiscale;
 
 d)
 
-Non avere commesso infrazioni gravi o ripetute nei confronti della legislazione doganale o fiscale.
+istituzione di un accordo scritto o di un altro strumento giuridico fra l’associazione e le competenti autorità della Parte contraente sul cui territorio essa
+è stabilita, che comprenda l’assunzione da parte dell’associazione degli
+impegni indicati al paragrafo 3 del presente articolo.
 
-e)
+2. Una copia certificata dell’accordo scritto o di un altro strumento giuridico di cui
+al paragrafo 1 lettera d), ove necessario insieme a una traduzione certificata in
+inglese, francese o russo, è depositata presso la Commissione di controllo TIR. Le
+eventuali modifiche sono portate immediatamente all’attenzione della Commissione
+di controllo TIR.
+3. Gli impegni dell’associazione sono:
+i)
 
-Aver stipulato un accordo o qualsiasi altro strumento giuridico tra l’associazione e le autorità competenti della Parte contraente sul cui territorio risiede.
-Una copia certificata conforme dell’accordo scritto o di ogni altro strumento
-giuridico eventualmente corredato di un’esatta traduzione certificata, in
-inglese, francese o russo, sarà depositata presso la Commissione di controllo
-TIR. Ogni modifica dell’accordo scritto o di qualsiasi altro strumento giuridico sarà tempestivamente comunicata alla Commissione di controllo TIR.
+conformarsi agli obblighi fissati nell’articolo 8 della Convenzione;
 
-f)
+ii)
 
-Dichiarare, nell’accordo scritto o in ogni altro strumento giuridico di cui alla
-lettera e) qui innanzi, che l’associazione:
-i) rispetterà gli obblighi convenuti nell’articolo 8 della Convenzione;
-ii) accetterà l’importo massimo per ogni libretto TIR, fissato dalla Parte
-contraente, che può essere richiesto in conformità del paragrafo 3 dell’articolo 8 della Convenzione;
-iii) verificherà sistematicamente, in particolare, prima di chiedere che delle
-persone siano autorizzate ad accedere al regime TIR, l’osservanza da
-parte di queste persone delle condizioni e prescrizioni minime convenute nella seconda parte del presente allegato;
-iv) concederà la propria garanzia per le obbligazioni incorse nel Paese sul
-cui territorio risiede, in occasione delle operazioni effettuate sotto la
-copertura dei libretti TIR da essa stessa rilasciati o rilasciati da associazioni estere affiliate all’organizzazione internazionale a cui è affiliata;
+accettare l’importo massimo per libretto TIR determinato dalla Parte contraente che può essere richiesto all’associazione in base a quanto previsto
+all’articolo 8 paragrafo 3 della Convenzione;
 
+iii) verificare continuamente e, in particolare, prima della richiesta di autorizzazione all’accesso di persone al regime TIR, l’adempimento delle condizioni
+e dei requisiti minimi da parte delle stesse, così come stabilito nella seconda
+parte del presente allegato;
+iv) prestare la propria garanzia per tutte le obbligazioni a suo carico nel Paese in
+cui è stabilita relative alle operazioni accompagnate dai libretti TIR rilasciati
+da essa stessa o da associazioni estere affiliate alla medesima organizzazione
+internazionale cui essa stessa è affiliata;
 63
 
 100
 
 Introdotto dalla mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998
-(RU 2003 664 663; FF 1998 3293). Aggiornato giusta la mod. approvata dal CF il
-21 dic. 2005 e in vigore dal 1o apr. 2006 (RU 2006 1157).
+(RU 2003 664 663; FF 1998 3293). Aggiornato dalla mod. approvata dal CF il
+21 dic. 2005 (RU 2006 1157) e dalla mod. in vigore per la Svizzera dal 1° gen. 2012
+(RU 2012 6925).
 
 Conv. TIR 1975
 
-0.631.252.512
-
 v)
 
-coprirà le proprie obbligazioni presso una compagnia di assicurazioni,
-gruppo di assicuratori o ente finanziario, in conformità di quanto auspicato dalle autorità competenti delle Parti contraenti sul cui territorio
-risiede. Il (i) contratto (i) di assicurazione o di garanzia finanziaria
-coprirà (copriranno) la totalità delle obbligazioni in relazione con le
-operazioni effettuate sotto la copertura del libretto TIR rilasciati dalla
-medesima o lo saranno stati da associazioni estere affiliate alla stessa
-organizzazione internazionale a cui essa è affiliata.
-I termini di notifica dell’annullazione dei contratti di assicurazione o di
-garanzia finanziaria non saranno inferiori a quelli della notifica di
-annullazione dell’accordo scritto o di qualsiasi altro strumento giuridico
-di cui alla lettera e). Copia certificata conforme del (dei) contratto (i) di
-assicurazione o di garanzia finanziaria e di tutti gli allegati ulteriori a
-detti documenti sarà depositata presso la Commissione di controllo TIR
-e corredata di una traduzione fedele, all’occorrenza in inglese, francese
-o russo.
-vi) consentirà alle autorità competenti di verificare tutti gli incarti e i conti
-amministrativi del regime TIR;
-vii) accetterà una procedura per la composizione delle controversie legate
-all’utilizzazione indebita o fraudolenta dei libretti TIR;
-viii) accetterà che ogni infrazione grave o ripetuta alle presenti condizioni e
-prescrizioni minime comporti la revoca dell’autorizzazione a rilasciare
-libretti TIR;
-ix) rispetterà scrupolosamente le decisioni delle autorità competenti della
-Parte contraente sul cui territorio risiede per quanto concerne l’esclusione di persone conformemente all’articolo 38 della Convenzione e
-alla seconda parte del presente allegato;
-x) accetterà di applicare scrupolosamente tutte le decisioni adottate dal
-Comitato di gestione e dalla Commissione di controllo TIR, sempre che
-siano state adottate dalle autorità competenti delle Parti contraenti sul
-cui territorio risiede.
-2. Le Parti contraenti sul cui territorio risiede l’associazione revocheranno l’autorizzazione per il rilascio dei libretti TIR in caso di infrazioni gravi o ripetute alle presenti condizioni e prescrizioni minime.
-3. L’autorizzazione conferita ad un’associazione alle condizioni enunciate qui
-innanzi non pregiudicherà le responsabilità e gli impegni che incombono a detta
-associazione in virtù della Convenzione.
-4. Le condizioni e prescrizioni minime convenute qui innanzi non pregiudicano le
-condizioni e prescrizioni supplementari che le Parti contraenti auspicano eventualmente di stabilire.
+0.631.252.512
 
+coprire le proprie obbligazioni, con soddisfazione delle competenti autorità
+della Parte contraente sul territorio della quale è stabilita, presso una compagnia assicurativa, un gruppo di assicurazioni o un istituto finanziario. Il contratto o i contratti di assicurazione o garanzia finanziaria riguardano tutte le
+obbligazioni a suo carico concernenti le operazioni accompagnate da libretto
+TIR rilasciati da essa stessa e da associazioni estere affiliate alla medesima
+organizzazione internazionale cui essa stessa è affiliata.
+I termini di notifica dell’annullazione del(i) contratto(i) di assicurazione o
+garanzia finanziaria non sono inferiori a quelli per l’annullazione
+dell’accordo scritto o di un altro strumento giuridico di cui al paragrafo 1 lettera d). Una copia certificata del(i) contratto(i) di assicurazione o garanzia
+finanziaria, nonché delle eventuali modifiche apportatevi, è depositata presso la Commissione di controllo TIR, inclusa una traduzione certificata, ove
+necessario, in inglese, francese o russo;
+
+vi) comunicare alla Commissione di controllo TIR, entro il 1° marzo di ogni
+anno, il prezzo di ciascun tipo di libretto TIR da essa rilasciato;
+vii) consentire alle autorità competenti di controllare tutti i registri e la contabilità relativi all’amministrazione del regime TIR;
+viii) accettare una procedura per l’efficiente soluzione delle controversie derivanti dall’uso improprio o fraudolento dei libretti TIR, se possibile senza
+adire i tribunali;
+ix) conformarsi strettamente alle decisioni delle autorità competenti della Parte
+contraente sul territorio in cui essa è stabilita riguardo alla revoca dell’autorizzazione o all’esclusione di persone nel rispetto degli articoli 6 e 38 della
+Convenzione e della seconda parte del presente allegato;
+x)
+
+acconsentire all’attuazione fedele di tutte le decisioni adottate dal Comitato
+di gestione e dalla Commissione di controllo TIR, nella misura in cui dette
+decisioni sono state accettate dalle competenti autorità della Parte contraente
+sul cui territorio l’associazione è stabilita.
+
+4. Quando, conformemente alle procedure indicate all’articolo 11, un’associazione
+garante è invitata a pagare le somme di cui all’articolo 8 paragrafi 1 e 2, essa
+informa l’organizzazione internazionale del ricevimento di tale richiesta conformemente all’accordo scritto menzionato nella nota esplicativa 0.6.2bis-1 relativa all’articolo 6 paragrafo 2bis.
+5. La Parte contraente sul cui territorio l’associazione è stabilita revoca l’autorizzazione a rilasciare i libretti TIR e ad agire come garante in caso di non conformità alle
+presenti condizioni e requisiti. Se una Parte contraente decide di revocare
+l’autorizzazione, la decisione diviene esecutiva non prima di tre (3) mesi dalla data
+della revoca.
+6. L’autorizzazione di un’associazione nei termini sopra stabiliti non pregiudica le
+responsabilità e gli obblighi dell’associazione previsti dalla Convenzione.
+7. Le condizioni e i requisiti sopra stabiliti non pregiudicano le condizioni e i requisiti ulteriori che le Parti contraenti possano voler prescrivere.
 101
 
 0.631.252.512
@@ -4286,7 +4286,7 @@ l’operazione TIR.»
 
 Ordinamento generale
 
-Campo d’applicazione il 10 gennaio 200765
+Campo d’applicazione il 15 febbraio 201365
 Stati partecipanti
 
 Ratifica
@@ -4294,81 +4294,78 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 Firmato senza riserva
-di ratificazione (F)
+di ratifica (F)
 
 Afghanistan*
-23 settembre
 Albania*
-4 gennaio
 Algeria*
-28 febbraio
 Armenia
-8 dicembre
 Austria
-13 maggio
 Azerbaigian
-12 giugno
 Belarus
-5 aprile
 Belgio**
-20 dicembre
-Bulgaria
-20 ottobre
 Bosnia e Erzegovina
-1° settembre
+Bulgaria*
 Canada
-21 ottobre
 Ceca, Repubblica*
-2 giugno
 Cile
-6 ottobre
 Cipro
-7 agosto
-Comunità europea (CE/UE/CEE)** 20 dicembre
 Corea (Sud)
-29 gennaio
 Croazia
-3 agosto
 Danimarca* **
-20 dicembre
 Isole Faeröer
-20 dicembre
+Emirati Arabi Uniti
 Estonia
-21 settembre
 Finlandia
-27 febbraio
 Francia**
-30 dicembre
 Georgia
-24 marzo
 Germania* **
-20 dicembre
 Giordania
-24 dicembre
 Grecia
-15 maggio
 Indonesia
-11 ottobre
 Iran
-16 agosto
 Irlanda*
-20 dicembre
 Israele
-14 febbraio
 Italia*
-20 dicembre
 Kazakistan
-17 luglio
 Kirghizistan
+Kuwait*
+
+23 settembre
+4 gennaio
+28 febbraio
+8 dicembre
+13 maggio
+12 giugno
+5 aprile
+20 dicembre
+1° settembre
+20 ottobre
+21 ottobre
+2 giugno
+6 ottobre
+7 agosto
+29 gennaio
+3 agosto
+20 dicembre
+20 dicembre
+20 aprile
+21 settembre
+27 febbraio
+30 dicembre
+24 marzo
+20 dicembre
+24 dicembre
+15 maggio
+11 ottobre
+16 agosto
+20 dicembre
+14 febbraio
+20 dicembre
+17 luglio
 2 aprile
-Kuwait
 23 novembre
-Lettonia
-19 aprile
-Libano
-25 novembre
-Liberia
-16 settembre
+
 65
 
 108
@@ -4383,17 +4380,17 @@ Entrata in vigore
 1996 A
 1993 A
 1982
-1977
 1993 S
+1977
 1980 A
 1993 S
 1982 A
 1981 A
-1982
 1982 A
 1992 S
 1982
 1982
+2007 A
 1992 A
 1978
 1976 F
@@ -4409,9 +4406,6 @@ Entrata in vigore
 1995 A
 1998 A
 1983 A
-1993 A
-1997 A
-2005 A
 
 23 marzo
 4 luglio
@@ -4421,17 +4415,17 @@ Entrata in vigore
 12 dicembre
 5 ottobre
 20 giugno
-20 aprile
 6 marzo
+20 aprile
 21 aprile
 1° gennaio
 6 aprile
 7 febbraio
-20 giugno
 29 luglio
 8 ottobre
 20 giugno
 20 giugno
+20 ottobre
 21 marzo
 27 agosto
 20 marzo
@@ -4447,9 +4441,6 @@ Entrata in vigore
 17 gennaio
 2 ottobre
 23 maggio
-19 ottobre
-25 maggio
-16 marzo
 
 1983
 1985
@@ -4459,17 +4450,17 @@ Entrata in vigore
 1996
 1993
 1983
-1978
 1992
+1978
 1981
 1993
 1983
 1982
-1983
 1982
 1991
 1983
 1983
+2007
 1993
 1978
 1978
@@ -4485,12 +4476,11 @@ Entrata in vigore
 1996
 1998
 1984
-1993
-1998
-2006
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv/index_t.html).
+RU 1978 1281, 1979 1258 1980 1716, 1981 1434, 1982 1445, 1983 246, 1984 570 875,
+1985 867, 1987 1025, 1990 1605, 1994 1162, 2003 664, 2007 595 e 2013 713.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 0.631.252.512
 
@@ -4503,8 +4493,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 Firmato senza riserva
-di ratificazione (F)
+di ratifica (F)
 
+Entrata in vigore
+
+Lettonia
+Libano
+Liberia
 Lituania
 Lussemburgo*
 Macedonia
@@ -4515,8 +4510,11 @@ Mongolia
 Montenegro
 Norvegia
 Paesi Bassi* **
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Polonia*
 Portogallo
 Regno Unito*
@@ -4533,16 +4531,16 @@ Slovenia
 Spagna
 Stati Uniti
 Svezia
-Tagikistan
 Svizzera
+Tagikistan
 Tunisia
 Turchia
 Turkmenistan
 Ucraina
-Ungheria*
-Uruguay
-Uzbekistan
 
+19 aprile
+25 novembre
+16 settembre
 26 febbraio
 20 dicembre
 2 dicembre
@@ -4552,9 +4550,60 @@ Uzbekistan
 1° ottobre
 23 ottobre
 11 gennaio
+
+1993 A
+1997 A
+2005 A
+1993 A
+1982
+1993 S
+1977 A
+1983
+1993 A
+2002 A
+2006 S
+1980 A
+
+19 ottobre
+25 maggio
+16 marzo
+26 agosto
+20 giugno
+17 novembre
+20 marzo
+30 settembre
+26 novembre
+1° aprile
+3 giugno
+11 luglio
+
+1993
+1998
+2006
+1993
+1983
+1991
+1978
+1983
+1993
+2003
+2006
+1980
+
 20 dicembre
 20 dicembre
-24 dicembre
+
+1982
+1982
+
+20 giugno
+20 giugno
+
+1983
+1983
+
+20 dicembre
+20 dicembre
 23 dicembre
 13 febbraio
 8 ottobre
@@ -4571,30 +4620,15 @@ Uzbekistan
 11 agosto
 18 settembre
 17 dicembre
-11 settembre
 3 febbraio
+11 settembre
 13 ottobre
 12 novembre
 18 settembre
 11 ottobre
-9 marzo
-24 dicembre
-28 settembre
 
-Entrata in vigore
-
-1993 A
-1982
-1993 S
-1977 A
-1983
-1993 A
-2002 A
-2006 S
-1980 A
 1982
 1982
-1985
 1980 A
 1979 A
 1982
@@ -4611,28 +4645,15 @@ Entrata in vigore
 1982 A
 1981 A
 1976 F
-1996 A
 1978
+1996 A
 1977
 1984 A
 1996 A
 1994 S
-1978
-1980 A
-1995 A
 
-26 agosto
-20 giugno
-17 settembre
-20 marzo
-30 settembre
-26 novembre
-1° aprile
-3 giugno
-11 luglio
 20 giugno
 20 giugno
-1° gennaio
 23 giugno
 13 agosto
 8 aprile
@@ -4649,28 +4670,15 @@ Entrata in vigore
 11 febbraio
 18 marzo
 20 marzo
-11 marzo
 3 agosto
+11 marzo
 13 aprile
 12 maggio
 18 marzo
 12 settembre
-9 settembre
-24 giugno
-28 marzo
 
-1993
-1983
-1991
-1978
-1983
-1993
-2003
-2006
-1980
 1983
 1983
-1986
 1981
 1979
 1983
@@ -4687,26 +4695,60 @@ Entrata in vigore
 1983
 1982
 1978
-1997
 1978
+1997
 1978
 1985
 1997
 1991
-1978
-1981
-1996
-
-* Riserve e dichiarazioni.
-** Obiezioni.
-Le riserve, dichiarazioni ed eccezioni non sono pubblicate nella RU. I testi originali si
-possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
-Sezione trattati internazionali, 3003 Berna.
 
 109
 
 0.631.252.512
 
-110
-
 Ordinamento generale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratifica (F)
+
+Ungheria*
+Unione europea**
+Uruguay
+Uzbekistan
+
+9 marzo
+20 dicembre
+24 dicembre
+28 settembre
+
+Entrata in vigore
+
+1978
+1982
+1980 A
+1995 A
+
+9 settembre
+20 giugno
+24 giugno
+28 marzo
+
+1978
+1983
+1981
+1996
+
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+110
