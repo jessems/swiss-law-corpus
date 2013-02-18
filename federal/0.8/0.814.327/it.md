@@ -4,8 +4,8 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protocollo del 30 novembre 1999 alla Convenzione sull'inquinamento atmosferico transfrontaliero a grande distanza, del 1979, relativo alla riduzione dell'acidificazione, dell'eutrofizzazione e dell'ozono troposferico (con all.)"
 lang: "it"
-version: "2008-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20081120/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20081120-it-pdf-a.pdf"
+version: "2013-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20130219/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20130219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 18 marzo 20052
 Ratificato con strumenti depositati dalla Svizzera il 14 settembre 2005
 Entrato in vigore per la Svizzera il 13 dicembre 2005
 
-(Stato 20 novembre 2008)
+(Stato 19 febbraio 2013)
 
 Le Parti,
 determinate a dare effetto alla Convenzione sull’inquinamento transfrontaliero a
@@ -823,12 +823,14 @@ condizione che almeno sedici parti non abbiano presentato detta notifica.
 5. Le parti che non possono approvare una modificazione ad un allegato diverso da
 quelli di cui al paragrafo 3, lo comunicano per iscritto al Depositario entro un termine di novanta giorni a decorrere dalla data di comunicazione dell’adozione di detta
 modificazione. Ogni siffatta notifica è immediatamente comunicata dal Depositario
-a tutte le altre parti. Ogni parte può, in qualunque momento, sostituire un’accettazione alla sua precedente notifica: in tal caso la modificazione all’allegato entra in
-vigore per detta parte dopo il deposito di uno strumento di accettazione presso il
-Depositario.
+a tutte le altre parti. Ogni parte può, in qualunque momento, sostituire
+un’accettazione alla sua precedente notifica: in tal caso la modificazione all’allegato
+entra in vigore per detta parte dopo il deposito di uno strumento di accettazione
+presso il Depositario.
 6. Gli adeguamenti all’allegato II sono adottati per consenso dalle parti presenti ad
 una seduta dell’Organo esecutivo e entrano in vigore per tutte le parti al presente
-protocollo il novantesimo giorno successivo alla data alla quale il Segretario esecutivo della Commissione ha notificato per iscritto alle parti l’adozione dell’adeguamento.
+protocollo il novantesimo giorno successivo alla data alla quale il Segretario esecutivo della Commissione ha notificato per iscritto alle parti l’adozione
+dell’adeguamento.
 
 14
 
@@ -1114,10 +1116,9 @@ emissione
 per il 2010
 
 Riduzione delle
-emissioni in
-percentuale per il
-2010 (anno di
-riferimento 1990)
+emissioni in percentuale per il 2010
+(anno di riferimento
+1990)
 
 73
 39
@@ -1192,17 +1193,25 @@ a
 b
 c
 
-0.814.327
+Livelli di emissione
+1980
 
-Limiti di
-emissione
-per il 2010
+1990
 
-Riduzione delle
-emissioni in
-percentuale per il
-2010 (anno di
-riferimento 1990)
+137
+4 100
+266
+308
+1 055
+7 161
+1 062
+780
+235
+2 959
+491
+116
+3 849
+4 863
 
 53
 3 210
@@ -1218,6 +1227,21 @@ riferimento 1990)
 43
 2 782
 3 731
+
+26 456
+
+16 436
+
+0.814.327
+
+Limiti di
+emissione
+per il 2010
+
+Riduzione delle
+emissioni in percentuale per il 2010
+(anno di riferimento
+1990)
 
 22
 1397
@@ -1249,32 +1273,9 @@ riferimento 1990)
 –48 %
 –83 %
 
-16 436
-
 4059
 
 –75 %
-
-Livelli di emissione
-1980
-
-1990
-
-137
-4 100
-266
-308
-1 055
-7 161
-1 062
-780
-235
-2 959
-491
-116
-3 849
-4 863
-26 456
 
 Alla ratifica, accettazione o approvazione, o all’adesione al presente Protocollo, il Canada
 deve presentare un limite di emissione per lo zolfo, a livello nazionale o per la relativa
@@ -2012,8 +2013,8 @@ Valore limite
 
 850
 90 %d
-92 %d
 850–200c
+92 %d
 (diminuzione
 lineare)
 200c
@@ -2421,7 +2422,7 @@ elettricità o
 del gas.
 Per le turbine a combustione che non rientrano nelle categorie di cui sopra, ma che
 hanno un grado di efficienza superiore al 35 % – determinato alle condizioni ISO di
-carico di base – il valore limite di emissione sarà pari a 50 *η/35, dove η è l’efficienza
+carico di base – il valore limite di emissione sarà pari a 50 */35, dove  è l’efficienza
 della turbina a combustione espressa in percentuale (e determinata alle condizioni ISO
 di carico di base).
 Questo valore limite si applica solo alle turbine a combustione che utilizzano distillati
@@ -3001,6 +3002,10 @@ nuovi e esistenti
 25 g di solvente
 per paio
 
+Altro rivestimento adesivo,
+escluse calzature;
+impianti nuovi e esistenti
+
 5–15
 
 50a mg C/Nm3
@@ -3013,9 +3018,6 @@ per paio
 
 20
 
-Altro rivestimento adesivo,
-escluse calzature;
-impianti nuovi e esistenti
 a
 
 Se si utilizzano tecniche che consentono di riutilizzare il solvente recuperato, il valore
@@ -3088,7 +3090,7 @@ o 1,9 kg/elemento e
 Impianti nuovi e esistenti,
 rivestimento automobili (M1, M2)
 
-> 15 (≤ 5000 monoscocche rivestite o
+> 15 ( 5000 monoscocche rivestite o
 > 3500 telai rivestiti
 all’anno)
 
@@ -3100,7 +3102,7 @@ Impianti nuovi, rivestimento di cabine
 autocarri nuovi (N1, N2, N3)
 
 > 15
-(≤ 5000 elementi
+( 5000 elementi
 rivestiti all’anno)
 
 65 g COVNM/m2
@@ -3109,7 +3111,7 @@ Impianti nuovi, rivestimento di cabine
 autocarri nuovi (N1, N2, N3)
 
 > 15
-(≤ 5000 elementi
+( 5000 elementi
 rivestiti all’anno)
 
 55 g COVNM/m2
@@ -3118,7 +3120,7 @@ Impianti esistenti, rivestimento di
 cabine autocarri nuovi (N1, N2, N3)
 
 > 15
-(≤ 5000 elementi
+( 5000 elementi
 rivestiti all’anno)
 
 85 g COVNM/m2
@@ -3127,7 +3129,7 @@ Impianti esistenti, rivestimento di
 cabine autocarri nuovi (N1, N2, N3)
 
 > 15
-(≤ 5000 elementi
+( 5000 elementi
 rivestiti all’anno)
 
 75 g COVNM/m2
@@ -3153,7 +3155,7 @@ di autocarri e furgoni nuovi
 (non cabinati) (N1, N2, N3)
 
 > 15
-(≤ 2500 elementi
+( 2500 elementi
 rivestiti all’anno)
 
 90 g COVNM/m2
@@ -3163,7 +3165,7 @@ di autocarri e furgoni nuovi
 (non cabinati) (N1, N2, N3)
 
 > 15
-(≤ 2500 elementi
+( 2500 elementi
 rivestiti all’anno)
 
 70 g COVNM/m2
@@ -3173,7 +3175,7 @@ di autocarri e furgoni nuovi
 (non cabinati) (N1, N2, N3)
 
 > 15
-(≤ 2500 elementi
+( 2500 elementi
 rivestiti all’anno)
 
 120 g COVNM/m2
@@ -3183,7 +3185,7 @@ di autocarri e furgoni nuovi
 (non cabinati) (N1, N2, N3)
 
 > 15
-(≤ 2500 elementi
+( 2500 elementi
 rivestiti all’anno)
 
 90 g COVNM/m2
@@ -3192,7 +3194,7 @@ Impianti nuovi, rivestimento
 di autobus nuovi (M3)
 
 > 15
-(≤ 2000 elementi
+( 2000 elementi
 rivestiti all’anno)
 
 210 g COVNM/m2
@@ -3201,7 +3203,7 @@ Impianti nuovi, rivestimento
 di autobus nuovi (M3)
 
 > 15
-(≤ 2000 elementi
+( 2000 elementi
 rivestiti all’anno)
 
 150 g COVNM/m2
@@ -3210,7 +3212,7 @@ Impianti esistenti, rivestimento
 di autobus nuovi (M3)
 
 > 15
-(≤ 2000 elementi
+( 2000 elementi
 rivestiti all’anno)
 
 290 g COVNM/m2
@@ -3219,7 +3221,7 @@ Impianti esistenti, rivestimento
 di autobus nuovi (M3)
 
 > 15
-(≤ 2000 elementi
+( 2000 elementi
 rivestiti all’anno)
 
 225 g COVNM/m2
@@ -3227,7 +3229,7 @@ rivestiti all’anno)
 a
 b
 
-Per un consumo di solventi ≤ 15 Mg all’anno (rivestimenti di automobili) si applica la
+Per un consumo di solventi  15 Mg all’anno (rivestimenti di automobili) si applica la
 tabella 14 relativa alle finiture per automobili.
 I valori limite totali sono espressi come massa del solvente (in g) emessa rispetto alla
 superficie del prodotto (m2). La superficie del prodotto è definita come la superficie
@@ -3248,6 +3250,11 @@ di rivestimento in vari settori industriali
 Tabella 5
 Capacità, tecnica, altre specifiche
 
+Valore soglia
+per il consumo
+di solventi
+(Mg/anno)
+
 Valore limite
 mg C/Nm3
 
@@ -3258,12 +3265,6 @@ COVNM
 (% solvente
 impiegato)
 
-Impianti nuovi e esistenti: altri rivestimenti, 5–15
-compresi metalli, plastiche, materiale
-tessile, tessuto, pellicole e carta (esclusa
-serigrafia a bobina per tessili, cfr. stampa)
-> 15
-
 100a, b
 
 25b
@@ -3271,9 +3272,6 @@ serigrafia a bobina per tessili, cfr. stampa)
 50/75b, c, d
 
 20b
-
-Impianti nuovi e esistenti: rivestimento
-in legno
 
 15–25
 
@@ -3287,16 +3285,18 @@ in legno
 
 20
 
+Impianti nuovi e esistenti: altri rivestimenti, 5–15
+compresi metalli, plastiche, materiale
+tessile, tessuto, pellicole e carta (esclusa
+serigrafia a bobina per tessili, cfr. stampa)
+> 15
+Impianti nuovi e esistenti: rivestimento
+in legno
 a
 b
 
 c
 d
-
-Valore soglia
-per il consumo
-di solventi
-(Mg/anno)
 
 Il valore limite riguarda le applicazioni di rivestimento e i processi di essiccazione
 eseguiti in condizioni di confinamento.
@@ -4282,13 +4282,85 @@ tabelle da 8 a 11.
 
 63
 
-64
+0.814.327
 
+Protezione dell'equilibrio ecologico
+
+Valori limite per automobili e veicoli leggeri
+Tabella 1
+Categoria
+
+A
+
+B
+
+a
+b
 c
 d
 e
 f
 g
+
+64
+
+Mc
+N1d
+Mc
+N1d
+
+Classe Applicato dab
+
+I
+II
+III
+I
+II
+III
+
+1.1.2001
+1.1.2001e
+1.1.2002
+1.1.2002
+1.1.2006
+1.1.2006f
+1.1.2007
+1.1.2007
+
+Massa di riferimento
+(RW)
+(kg)
+
+Tutteg
+RW  1305
+1305 < RW  1760
+1760 < RW
+Tutte
+RW  1305
+1305 < RW  1760
+1760 < RW
+
+Valori limite
+Monossido di carbonio
+L1 (g/km)
+
+Idrocarburi
+L2 (g/km)
+
+Benzina
+
+Gasolio
+
+Benzina
+
+2,3
+2,3
+4,17
+5,22
+1
+1
+1,81
+2,27
 
 0,64
 0,64
@@ -4307,6 +4379,28 @@ g
 0,1
 0,13
 0,16
+
+Ossidi di azoto
+L3 (g/km)
+
+Idrocarburi e ossidi di
+azoto insieme
+L2+L3 (g/km)
+
+Particolatoa
+L4 (g/km)
+
+Gasolio
+
+Benzina
+
+Gasolio
+
+Benzina
+
+Gasolio
+
+Gasolio
 
 –
 –
@@ -4335,8 +4429,6 @@ g
 0,33
 0,39
 
-Gasolio
-
 –
 –
 –
@@ -4345,8 +4437,6 @@ Gasolio
 –
 –
 –
-
-Benzina
 
 0,56
 0,56
@@ -4357,8 +4447,6 @@ Benzina
 0,39
 0,46
 
-Gasolio
-
 0,05
 0,05
 0,07
@@ -4368,11 +4456,6 @@ Gasolio
 0,04
 0,06
 
-Gasolio
-
-Particolatoa
-L4 (g/km)
-
 Per i motori ad accensione per compressione.
 Sarà vietato immatricolare, vendere o far entrare in servizio veicoli nuovi non conformi ai rispettivi valori limite a decorrere dalle date indicate in questa
 colonna; analogamente, l’omologazione non potrà essere concessa a partire dai 12 mesi antecedenti alle suddette date.
@@ -4381,95 +4464,6 @@ E i veicoli di categoria M specificati nella nota c.
 1.1.2002 per i veicoli di categoria M specificati nella nota c.
 1.1.2007 per i veicoli di categoria M specificati nella nota c.
 Fino al 1° gennaio 2003, i veicoli non stradali appartenenti a questa categoria e muniti di motori ad accensione per compressione e i veicoli la cui massa massima supera i 2000 kg, destinati a trasportare più di sei occupanti compreso il conducente, sono considerati veicoli di categoria N1, classe III, fila A.
-
-2,3
-2,3
-4,17
-5,22
-1
-1
-1,81
-2,27
-
-Benzina
-
-Idrocarburi e ossidi di
-azoto insieme
-L2+L3 (g/km)
-
-a
-b
-
-I
-II
-III
-
-Tutteg
-RW ≤ 1305
-1305 < RW ≤ 1760
-1760 < RW
-Tutte
-RW ≤ 1305
-1305 < RW ≤ 1760
-1760 < RW
-
-Gasolio
-
-Ossidi di azoto
-L3 (g/km)
-
-Mc
-N1d
-
-1.1.2001
-1.1.2001e
-1.1.2002
-1.1.2002
-1.1.2006
-1.1.2006f
-1.1.2007
-1.1.2007
-
-Benzina
-
-Benzina
-
-Gasolio
-
-Idrocarburi
-L2 (g/km)
-
-Monossido di carbonio
-L1 (g/km)
-
-Valori limite
-
-B
-
-I
-II
-III
-
-Massa di riferimento
-(RW)
-(kg)
-
-Mc
-N1d
-
-Classe Applicato dab
-
-Tabella 1
-
-0.814.327
-
-A
-
-Categoria
-
-Valori limite per automobili e veicoli leggeri
-
-Protezione dell'equilibrio ecologico
 
 Riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposferico
 
@@ -4639,9 +4633,9 @@ Ossidi di azoto
 Particolato
 (g/kWh)
 
-130 ≤ P < 560
-75 ≤ P < 130
-37 ≤ P < 75
+130  P < 560
+75  P < 130
+37  P < 75
 
 31.12.1998
 31.12.1998
@@ -4695,10 +4689,10 @@ Ossidi di azoto
 Particolato
 (g/kWh)
 
-130 ≤ P < 560
-75 ≤ P < 130
-37 ≤ P < 75
-18 ≤ P < 37
+130  P < 560
+75  P < 130
+37  P < 75
+18  P < 37
 
 31.12.2001
 31.12.2002
@@ -4773,7 +4767,7 @@ L’omologazione deve essere rifiutata a partire dalle date indicate se le emiss
 veicolo non soddisfano i valori limite.
 Nota: Per i tre e quattro ruote, i valori limite devono essere moltiplicati per un fattore 1,5.
 
-Valori limite per i ciclomotori (≤ 50 cm3; < 45 km/h)
+Valori limite per i ciclomotori ( 50 cm3; < 45 km/h)
 Tabella 7
 Valori limite
 Fase
@@ -4851,8 +4845,8 @@ aggiunta di agenti stabilizzanti
 – Eteri contenenti 5 o più
 % v/v
 atomi di carbonio per molecola
-Altri ossigenatie
 % v/v
+Altri ossigenatie
 
 68
 
@@ -5044,7 +5038,7 @@ Tipo: Carburante diesel
 Parametro
 
 Numero di cetano
-Densità a 15 °C
+Densità a 15 C
 Punto di distillazione: 95 %
 Idrocarburi policiclici
 aromatici
@@ -5052,6 +5046,8 @@ Tenore di zolfo
 a
 
 Tabella 9
+Unità
+
 Limitia
 
 Prova
@@ -5064,7 +5060,7 @@ Data di
 pubblicazione
 
 kg/m3
-°C
+C
 % m/m
 
 51
@@ -5095,8 +5091,6 @@ mg/kg
 
 progetto EN-ISP/ 1996
 DIS 14596
-
-Unità
 
 I valori indicati nelle specifiche sono «valori effettivi». Per la definizione dei loro valori
 limite, è stata applicata la norma ISO 4259 «Prodotti petroliferi – Determinazione e
@@ -5237,7 +5231,7 @@ Tipo: Carburante diesel
 Parametro
 
 Numero di cetano
-Densità a 15 °C
+Densità a 15 C
 Punto di distillazione: 95 %
 Idrocarburi policiclici
 aromatici
@@ -5254,21 +5248,18 @@ Minimo Massimo
 
 Metodob
 
+kg/m3
+C
+–
+% m/m –
+mg/kg
+
+–
+
 Data di
 pubblicazione
 
 –
-–
-
-kg/m3
-°C
-% m/m
-
-–
-–
-
-mg/kg
-
 –
 
 50
@@ -5471,17 +5462,18 @@ Riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposfer
 
 0.814.327
 
-Campo d'applicazione il 20 novembre 200819
+Campo d’applicazione il 19 febbraio 201319
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
 Belgio
 Bulgaria*
 Ceca, Repubblica
 Cipro
-Comunità europea
 Croazia*
 Danimarcaa
 Finlandia
@@ -5490,8 +5482,9 @@ Germania
 Lettonia
 Lituania
 Lussemburgo
+Macedonia
 Norvegia
-Paesi Bassib
+Paesi Bassi* b
 Portogallo
 Regno Unito*
 Romania*
@@ -5502,73 +5495,57 @@ Stati Uniti*
 Svezia
 Svizzera
 Ungheria
+Unione europea
 
-13 settembre
+13 settembre 2007
 5 luglio
+2005
 12 agosto
+2004
 11 aprile
-23 giugno
-7 ottobre
-11 giugno
-23 dicembre
-10 aprile
-21 ottobre
-25 maggio
-2 aprile
-7 agosto
-30 gennaio
-5 febbraio
-16 febbraio
-8 dicembre
-5 settembre
-28 aprile
-4 maggio
-28 gennaio
-22 novembre
-28 marzo
-14 settembre
-13 novembre
-
-*
-
-a
-b
-
-19
-
-Entrata in vigore
-
-2007
-2005
-2004
 2007 A
-2003 A
+7 ottobre
 2008
+11 giugno
 2002
-2003
+23 dicembre 2003
+10 aprile
 2007
+21 ottobre
 2004
+25 maggio
 2004
+2 aprile
 2004 A
+7 agosto
 2001
+1° novembre 2010 A
+30 gennaio
 2002
+5 febbraio
 2004
+16 febbraio
 2005
+8 dicembre 2005
+5 settembre 2003
+28 aprile
 2005
-2003
-2005
+4 maggio
 2004
+28 gennaio
 2005
-2004
+22 novembre 2004
+28 marzo
 2002
-2005
-2006
+14 settembre 2005
+13 novembre 2006
+23 giugno
+2003 A
 
 12 dicembre
 3 ottobre
 17 maggio
 10 luglio
-17 maggio
 5 gennaio
 17 maggio
 17 maggio
@@ -5577,6 +5554,7 @@ Entrata in vigore
 17 maggio
 17 maggio
 17 maggio
+30 gennaio
 17 maggio
 17 maggio
 17 maggio
@@ -5589,12 +5567,19 @@ Entrata in vigore
 17 maggio
 13 dicembre
 11 febbraio
+17 maggio
+
+*
+
+a
+b
+
+19
 
 2007
 2005
 2005
 2007
-2005
 2009
 2005
 2005
@@ -5603,6 +5588,7 @@ Entrata in vigore
 2005
 2005
 2005
+2011
 2005
 2005
 2005
@@ -5615,17 +5601,19 @@ Entrata in vigore
 2005
 2005
 2007
+2005
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Il Prot. non s’applica alle Isole Färöer né alla Groenlandia.
 Per il Regno in Europa.
 
+RU 2006 259 1892, 2009 213 e 2013 763.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 77
 

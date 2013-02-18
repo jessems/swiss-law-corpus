@@ -4,8 +4,8 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protokoll vom 30. November 1999 zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung, betreffend die Verringerung von Versauerung, Eutrophierung und bodennahem Ozon (mit Anhängen)"
 lang: "de"
-version: "2008-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20081120/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20081120-de-pdf-a.pdf"
+version: "2013-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20130219/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20130219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 18. März 20052
 Ratifikationsurkunde von der Schweiz hinterlegt am 14. September 2005
 In Kraft getreten für die Schweiz am 13. Dezember 2005
 
-(Stand am 20. November 2008)
+(Stand am 19. Februar 2013)
 
 Die Vertragsparteien,
 entschlossen, das Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung durchzuführen;
@@ -325,8 +325,9 @@ deren gesamte Landfläche mehr als 2 Millionen Quadratkilometer beträgt;
 b)
 
 deren jährliche Emissionen von Schwefel, Stickstoffoxiden, Ammoniak
-und/oder flüchtigen organischen Verbindungen, die zur Versauerung, Eutrophierung oder Ozonbildung in Gebieten unter der Hoheitsgewalt einer oder
-mehrerer anderer Vertragsparteien beitragen, vor allem aus einem Gebiet
+und/oder flüchtigen organischen Verbindungen, die zur Versauerung,
+Eutrophierung oder Ozonbildung in Gebieten unter der Hoheitsgewalt einer
+oder mehrerer anderer Vertragsparteien beitragen, vor allem aus einem Gebiet
 unter ihrer Hoheitsgewalt stammen, das in Anhang III als PEMA aufgeführt
 ist, und die hierüber nach Buchstabe c entsprechende Unterlagen vorgelegt
 hat;
@@ -440,7 +441,8 @@ weniger umweltschädliche Kraftstoffe, erneuerbare Energien und Energieeffizienz
 
 b)
 
-flüchtige organische Verbindungen in Produkten, einschliesslich ihrer Kennzeichnung;
+flüchtige organische Verbindungen in Produkten, einschliesslich ihrer
+Kennzeichnung;
 
 c)
 
@@ -554,8 +556,9 @@ der Kommission in regelmässigen Abständen, die von den Vertragsparteien
 auf einer Tagung des Exekutivorgans festgelegt werden, Informationen über
 die Massnahmen, die sie zur Durchführung dieses Protokolls getroffen hat.
 Ausserdem gilt:
-i) Wendet eine Vertragspartei nach Artikel 3 Absätze 2 und 3 andere Strategien zur Emissionsminderung an, so dokumentiert sie die angewandten
-Strategien und die Erfüllung der Anforderungen nach jenen Absätzen;
+i) Wendet eine Vertragspartei nach Artikel 3 Absätze 2 und 3 andere
+Strategien zur Emissionsminderung an, so dokumentiert sie die angewandten Strategien und die Erfüllung der Anforderungen nach jenen
+Absätzen;
 ii) erachtet eine Vertragspartei bestimmte Grenzwerte nach Artikel 3 Absatz 3 unter Berücksichtigung von Kosten und Nutzen als technisch und
 wirtschaftlich nicht machbar, so erstattet sie Bericht und rechtfertigt es;
 
@@ -760,7 +763,8 @@ c)
 
 Art. 11
 
-die Verfahren, die Methoden und der Zeitplan für diese Überprüfungen werden von den Vertragsparteien auf einer Tagung des Exekutivorgans festgelegt. Die erste derartige Überprüfung beginnt spätestens ein Jahr nach Inkrafttreten dieses Protokolls.
+die Verfahren, die Methoden und der Zeitplan für diese Überprüfungen
+werden von den Vertragsparteien auf einer Tagung des Exekutivorgans festgelegt. Die erste derartige Überprüfung beginnt spätestens ein Jahr nach Inkrafttreten dieses Protokolls.
 Beilegung von Streitigkeiten
 
 1. Im Fall einer Streitigkeit zwischen zwei oder mehr Vertragsparteien über die
@@ -1212,8 +1216,6 @@ a
 b
 c
 
-22
-
 Schutz des ökologischen Gleichgewichts
 
 Emissionsmengen
@@ -1311,12 +1313,14 @@ Gesamtemissionen von Schwefel im Jahr 2010, entweder auf nationaler Ebene oder f
 PEMA; d) dazugehörige Schätzungen der prozentualen Verringerung der Schwefelemissionen. Die Angaben zu Buchstabe b werden in die Tabelle und die Angaben zu den
 Buchstaben a, c und d in eine Fussnote zu der Tabelle aufgenommen.
 
+Tabelle 2
+Emissionshöchstmengen für Stickstoffoxide (kt NO2 pro Jahr)
+22
+
 0.814.327
 
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon
 
-Tabelle 2
-Emissionshöchstmengen für Stickstoffoxide (kt NO2 pro Jahr)
 Vertragspartei
 
 Emissionsmengen
@@ -1363,6 +1367,8 @@ Spanienb
 Tschechische Republik
 Ukraine
 Ungarn
+Vereinigte Staaten von
+Amerikac
 
 46
 285
@@ -1468,6 +1474,7 @@ Ungarn
 –61 %
 –35 %
 –17 %
+
 23
 
 0.814.327
@@ -1479,8 +1486,6 @@ Schutz des ökologischen Gleichgewichts
 Emissionsmengen
 1990
 
-Vereinigte Staaten von
-Amerikac
 Vereinigtes Königreich
 2 673
 Zypern
@@ -1550,6 +1555,8 @@ Griechenland
 Irland
 Italien
 Kroatien
+Lettland
+Liechtenstein
 
 25
 219
@@ -1563,6 +1570,8 @@ Kroatien
 126
 466
 37
+44
+0,15
 
 25
 158
@@ -1576,6 +1585,8 @@ Kroatien
 116
 419
 30
+44
+0,15
 
 0%
 –28 %
@@ -1589,6 +1600,8 @@ Kroatien
 –8 %
 –10 %
 –19 %
+0%
+0%
 
 24
 
@@ -1601,10 +1614,6 @@ Vertragspartei
 Emissionsmengen
 1990
 
-Lettland
-44
-Liechtenstein
-0,15
 Litauen
 84
 Luxemburg
@@ -1657,8 +1666,6 @@ Emissionsverringerungen
 für 2010
 (Basisjahr 1990)
 
-44
-0,15
 84
 7
 128
@@ -1669,8 +1676,6 @@ für 2010
 42
 210
 
-0%
-0%
 0%
 0%
 –43 %
@@ -1965,7 +1970,10 @@ mg/m3), bezogen auf Standardbedingungen für Temperatur und Druck von Trockengas
 im Abgas gelten die in den nachstehenden Tabellen für jede Kategorie von Quellen
 angegebenen Werte. Ein Verdünnen der Abgase zur Verringerung der Schadstoffkonzentrationen ist nicht zulässig. Das An- und Abfahren und die Wartung von
 Anlagen sind ausgenommen.
-3. Die Emissionen sind in allen Fällen zu überwachen11. Die Einhaltung der Grenzwerte ist zu überprüfen. Als Prüfverfahren kommen kontinuierliche oder diskontinuierliche Messungen, Bauartgenehmigungen oder jedes andere technisch zweckmässige Verfahren in Frage.
+3. Die Emissionen sind in allen Fällen zu überwachen 11 . Die Einhaltung der
+Grenzwerte ist zu überprüfen. Als Prüfverfahren kommen kontinuierliche oder
+diskontinuierliche Messungen, Bauartgenehmigungen oder jedes andere technisch
+zweckmässige Verfahren in Frage.
 4. Probenahmen und Schadstoffanalysen sowie Referenzmessverfahren zur Kalibrierung von Messeinrichtungen sind auf der Grundlage der Normen des Europäischen
 Komitees für Normung (CEN) oder der Internationalen Organisation für Normung
 (ISO) durchzuführen. Bis zur Entwicklung von CEN- oder ISO-Normen sind nationale Normen anzuwenden.
@@ -2261,7 +2269,10 @@ der Schadstoffkonzentrationen ist nicht zulässig. Die Grenzwerte beziehen sich
 grundsätzlich auf NO und NO2 gemeinsam, gemeinhin als NOx bezeichnet und
 angegeben als NO2. Das An- und Abfahren und die Wartung von Anlagen sind
 ausgenommen.
-3. Die Emissionen sind in allen Fällen zu überwachen12. Die Einhaltung der Grenzwerte ist zu überprüfen. Als Prüfverfahren kommen kontinuierliche oder diskontinuierliche Messungen, Bauartgenehmigungen oder jedes andere technisch zweckmässige Verfahren in Frage.
+3. Die Emissionen sind in allen Fällen zu überwachen 12 . Die Einhaltung der
+Grenzwerte ist zu überprüfen. Als Prüfverfahren kommen kontinuierliche oder
+diskontinuierliche Messungen, Bauartgenehmigungen oder jedes andere technisch
+zweckmässige Verfahren in Frage.
 4. Probenahmen und Schadstoffanalysen sowie Referenzmessverfahren zur Kalibrierung von Messeinrichtungen sind auf der Grundlage der Normen des Europäischen
 Komitees für Normung (CEN) oder der Internationalen Organisation für Normung
 (ISO) durchzuführen. Bis zur Entwicklung von CEN- oder ISO-Normen sind nationale Normen anzuwenden.
@@ -2408,7 +2419,7 @@ anderer Bestandteile.
 – Verbrennungsturbinen, die als Kompressor für ein öffentliches Gasversorgungsnetz
 eingesetzt werden.
 Verbrennungsturbinen mit einem Wirkungsgrad von über 35 % nach ISO-Grundlastbedingungen, die unter keine der genannten Kategorien fallen, ist der Grenzwert
-50* η/35, wobei η der Wirkungsgrad der Verbrennungsturbine in Prozent ist (und nach
+50* /35, wobei  der Wirkungsgrad der Verbrennungsturbine in Prozent ist (und nach
 ISO-Grundlastbedingungen bestimmt wurde).
 Dieser Grenzwert gilt nur für Verbrennungsturbinen, die mit leichten und mittleren
 Destillaten befeuert werden.
@@ -2732,8 +2743,8 @@ Schutz des ökologischen Gleichgewichts
 
 j)
 
-bedeutet «Verarbeitung natürlichen oder künstlichen Kautschuks» jeder Prozess, bei dem natürlicher oder künstlicher Kautschuk gemischt, zerkleinert,
-verschnitten, geglättet, gespritzt und vulkanisiert wird, sowie die Verarbeitung von natürlichem oder künstlichem Kautschuk zur Herstellung eines
+bedeutet «Verarbeitung natürlichen oder künstlichen Kautschuks» jeder
+Prozess, bei dem natürlicher oder künstlicher Kautschuk gemischt, zerkleinert, verschnitten, geglättet, gespritzt und vulkanisiert wird, sowie die Verarbeitung von natürlichem oder künstlichem Kautschuk zur Herstellung eines
 Endprodukts;
 
 k)
@@ -2877,8 +2888,9 @@ gleich streng sind;
 e)
 
 bei Einzelmessungen gelten als Mindestanforderung die Emissionsnormen als
-eingehalten, wenn der Mittelwert aller Messungen den Grenzwert nicht überschreitet und keiner der stündlichen Mittelwerte 150 % über dem Grenzwert liegt. Um die Einhaltung dieser Bestimmung nachzuweisen, dürfen auch
-eigene Verfahren eingesetzt werden, sofern sie gleich streng sind;
+eingehalten, wenn der Mittelwert aller Messungen den Grenzwert nicht
+überschreitet und keiner der stündlichen Mittelwerte 150 % über dem
+Grenzwert liegt. Um die Einhaltung dieser Bestimmung nachzuweisen, dürfen auch eigene Verfahren eingesetzt werden, sofern sie gleich streng sind;
 
 f)
 
@@ -3066,8 +3078,8 @@ Jahr)
 neue und bestehende Anlagen,
 Pkw-Beschichtung (M1, M2)
 
-90 g NMVOC/m2
 > 15 (und ≤ 5000
+90 g NMVOC/m2
 beschichtete
 oder 1,5 kg/Teil und
 Karosserien oder
@@ -3119,14 +3131,14 @@ neue Anlagen, Beschichtung neuer
 > 15 (und > 2500
 70 g NMVOC/m2
 Lkws und Nutzfahrzeuge (ohne Kabine) beschichtete Teile pro
-Jahr)
 (N1, N2, N3)
+Jahr)
 bestehende Anlagen, Beschichtung
 neuer Lkws und Nutzfahrzeuge (ohne
 Kabine) (N1, N2, N3)
 
-120 g NMVOC/m2
 > 15 (und ≤ 2500
+120 g NMVOC/m2
 beschichtete Teile pro
 Jahr)
 
@@ -3216,12 +3228,6 @@ für Lösungsmit- mg C/Nm3
 telverbrauch
 (t/Jahr)
 
-Grenzwert für
-diffuse NMVOCEmissionen
-(in % der
-eingesetzten
-Lösungsmittel)
-
 5–15
 neue und bestehende Anlagen: sonstige
 Beschichtung einschliesslich Metall,
@@ -3229,6 +3235,19 @@ Kunststoff, Textilien, Gewebe, Folie,
 Papier (ausgenommen Rotationssiebdruck, s.
 Drucken)
 > 15
+neue und bestehende Anlagen:
+Holzbeschichtung
+a
+b
+
+c
+d
+
+Grenzwert für
+diffuse NMVOCEmissionen
+(in % der
+eingesetzten
+Lösungsmittel)
 
 100a, b
 
@@ -3237,9 +3256,6 @@ Drucken)
 50/75b, c, d
 
 20b
-
-neue und bestehende Anlagen:
-Holzbeschichtung
 
 15–25
 
@@ -3252,12 +3268,6 @@ Holzbeschichtung
 50/75c
 
 20
-
-a
-b
-
-c
-d
 
 Der Grenzwert gilt für Beschichtungs- und Trocknungsprozesse unter gekapselten
 Bedingungen.
@@ -3934,8 +3944,8 @@ Eingesetzte organische Lösungsmittel («Inputs»):
 gekauften Zubereitungen, die dem Prozess innerhalb des Zeitrahmens
 zugeführt werden, für den die Lösungsmittelbilanz berechnet wird.
 – I2. Die Menge an organischen Lösungsmitteln oder deren Menge in
-rückgewonnenen und wieder verwendeten Zubereitungen, die dem Prozess als Lösungsmittel zugeführt werden. (Das rezyklierte Lösungsmittel
-wird jedes Mal gezählt, wenn es zur Durchführung der Tätigkeit verwendet wird.)
+rückgewonnenen und wieder verwendeten Zubereitungen, die dem
+Prozess als Lösungsmittel zugeführt werden. (Das rezyklierte Lösungsmittel wird jedes Mal gezählt, wenn es zur Durchführung der Tätigkeit verwendet wird.)
 
 b)
 
@@ -3999,7 +4009,8 @@ Produktparameter geteilt werden;
 
 b)
 
-Ermittlung der diffusen Emission von NMVOC zum Vergleich mit den Werten für die diffuse Emission im Anhang:
+Ermittlung der diffusen Emission von NMVOC zum Vergleich mit den
+Werten für die diffuse Emission im Anhang:
 59
 
 0.814.327
@@ -4159,7 +4170,9 @@ nachdem, welches der spätere Zeitpunkt ist, und
 ii)
 
 sofern es sich bei der Vertragspartei um ein Land im Übergang zur Marktwirtschaft handelt: fünf Jahre nach Inkrafttreten dieses Protokolls oder fünf
-Jahre nach den Zeitpunkten, die mit den in Anhang VIII angegebenen Massnahmen sowie den in Anhang IV Tabelle 2 angegebenen Grenzwerten aufgeführt werden, je nachdem, welches der spätere Zeitpunkt ist.
+Jahre nach den Zeitpunkten, die mit den in Anhang VIII angegebenen
+Massnahmen sowie den in Anhang IV Tabelle 2 angegebenen Grenzwerten
+aufgeführt werden, je nachdem, welches der spätere Zeitpunkt ist.
 Diese Frist gilt insoweit nicht für eine Vertragspartei dieses Protokolls, als sie
 nach dem Protokoll betreffend die weitere Verringerung von Schwefelemissionen zu einer kürzeren Frist für Gasöl (Heizöl extra leicht) verpflichtet ist.
 
@@ -4206,13 +4219,105 @@ Tabellen 8 bis 11 angegeben.
 
 64
 
-65
+Verringerung von Versauerung, Eutrophierung und bodennahem Ozon
 
+Grenzwerte für Personenkraftwagen und leichte Nutzfahrzeuge
+Tabelle 1
+Kategorie
+
+A
+
+B
+
+a
+b
 c
 d
 e
 f
 g
+
+65
+
+Mc
+N1d
+Mc
+N1d
+
+Klasse gilt abb
+
+I
+II
+III
+I
+II
+III
+
+1.1.2001
+1.1.2001e
+1.1.2002
+1.1.2002
+1.1.2006
+1.1.2006f
+1.1.2007
+1.1.2007
+
+Bezugsmasse (RW)
+(kg)
+
+Alleg
+RW  1305
+1305 < RW  1760
+1760 < RW
+Alle
+RW  1305
+1305 < RW  1760
+1760 < RW
+
+Grenzwerte
+Kohlenmonoxid
+L1 (g/km)
+
+Kohlenwasserstoffe
+L2 (g/km)
+
+Stickstoffoxide
+L3 (g/km)
+
+Summenwert der
+Kohlenwasserstoffe und
+Stickstoffoxide
+L2+L3 (g/km)
+
+Partikela
+L4 (g/km)
+
+Benzin
+
+Diesel
+
+Benzin
+
+Diesel
+
+Benzin
+
+Diesel
+
+Benzin
+
+Diesel
+
+Diesel
+
+2,3
+2,3
+4,17
+5,22
+1
+1
+1,81
+2,27
 
 0,64
 0,64
@@ -4268,8 +4373,6 @@ g
 –
 –
 
-Benzin
-
 0,56
 0,56
 0,72
@@ -4278,8 +4381,6 @@ Benzin
 0,30
 0,39
 0,46
-
-Diesel
 
 0,05
 0,05
@@ -4290,11 +4391,6 @@ Diesel
 0,04
 0,06
 
-Diesel
-
-Partikela
-L4 (g/km)
-
 Für Motoren mit Selbstzündung.
 Die Zulassung, der Verkauf oder die Inbetriebnahme von neuen Fahrzeugen, die die entsprechenden Grenzwerte nicht erfüllen, wird ab dem in dieser Spalte
 angegebenen Zeitpunkt verweigert; eine Typgenehmigung wird ab 12 Monaten vor diesen Zeitpunkten nicht mehr erteilt.
@@ -4304,97 +4400,6 @@ Sowie die in Fussnote c bestimmten Fahrzeuge der Kategorie M.
 1.1.2007 für die in Fussnote c bestimmten Fahrzeuge der Kategorie M.
 Fahrzeuge dieser Kategorie mit Motoren mit Selbstzündung, die nicht auf Strassen benutzte Fahrzeuge sind, und Fahrzeuge mit einem Maximalgewicht von mehr
 als 2.000 kg für mehr als 6 Insassen einschliesslich Fahrer werden bis zum 1. Januar 2003 als Fahrzeuge der Kategorie N1, Klasse III, Reihe A betrachtet.
-
-2,3
-2,3
-4,17
-5,22
-1
-1
-1,81
-2,27
-
-Diesel
-
-Summenwert der
-Kohlenwasserstoffe und
-Stickstoffoxide
-L2+L3 (g/km)
-
-a
-b
-
-I
-II
-III
-
-Alleg
-RW ≤ 1305
-1305 < RW ≤ 1760
-1760 < RW
-Alle
-RW ≤ 1305
-1305 < RW ≤ 1760
-1760 < RW
-
-Benzin
-
-Stickstoffoxide
-L3 (g/km)
-
-Mc
-N1d
-
-1.1.2001
-1.1.2001e
-1.1.2002
-1.1.2002
-1.1.2006
-1.1.2006f
-1.1.2007
-1.1.2007
-
-Diesel
-
-Benzin
-
-Benzin
-
-Diesel
-
-Kohlenwasserstoffe
-L2 (g/km)
-
-Kohlenmonoxid
-L1 (g/km)
-
-Grenzwerte
-
-B
-
-I
-II
-III
-
-Bezugsmasse (RW)
-(kg)
-
-Mc
-N1d
-
-Klasse gilt abb
-
-Tabelle 1
-
-0.814.327
-
-A
-
-Kategorie
-
-Grenzwerte für Personenkraftwagen und leichte Nutzfahrzeuge
-
-Verringerung von Versauerung, Eutrophierung und bodennahem Ozon
 
 0.814.327
 
@@ -4556,9 +4561,9 @@ Stickstoffoxide
 Partikel
 (g/kWh)
 
-130 ≤ P < 560
-75 ≤ P < 130
-37 ≤ P < 75
+130  P < 560
+75  P < 130
+37  P < 75
 
 31.12.1998
 31.12.1998
@@ -4610,10 +4615,10 @@ Stickstoffoxide
 Partikel
 (g/kWh)
 
-130 ≤ P < 560
-75 ≤ P < 130
-37 ≤ P < 75
-18 ≤ P < 37
+130  P < 560
+75  P < 130
+37  P < 75
+18  P < 37
 
 31.12.2001
 31.12.2002
@@ -4764,11 +4769,11 @@ a
 Tabelle 8
 Einheit
 
-Veröffentlichungsjahr
-
 Grenzwertea
 
 Prüfung
+
+Veröffentlichungsjahr
 
 Min.
 
@@ -4971,7 +4976,7 @@ Max.
 Methodeb
 
 kg/m3
-°C
+C
 % m/m
 
 51
@@ -5170,22 +5175,19 @@ Min.
 
 Methodeb
 
+kg/m3
+C
+–
+% m/m –
+mg/kg
+
+–
+
 Max.
 
 Veröffentlichungsjahr
 
 –
-–
-
-kg/m3
-°C
-% m/m
-
-–
-–
-
-mg/kg
-
 –
 
 50
@@ -5396,7 +5398,7 @@ gestützten Bericht vor.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 20. November 200819
+Geltungsbereich am 19. Februar 201319
 Vertragsstaaten
 
 Ratifikation
@@ -5408,14 +5410,15 @@ Belgien
 Bulgarien*
 Dänemarka
 Deutschland
-Europäische Gemeinschaft
+Europäische Union
 Finnland
 Frankreich
 Kroatien*
 Lettland
 Litauen
 Luxemburg
-Niederlandeb
+Mazedonien
+Niederlande* b
 Norwegen
 Portugal
 Rumänien*
@@ -5450,6 +5453,7 @@ Zypern
 2004 B
 7. August
 2001
+1. November 2010 B
 5. Februar
 2004
 30. Januar
@@ -5495,6 +5499,8 @@ Zypern
 2005
 17. Mai
 2005
+30. Januar
+2011
 17. Mai
 2005
 17. Mai
@@ -5532,13 +5538,11 @@ b
 
 78
 
-Erklärungen.
-Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
-Texte können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Prot. gilt nicht für die Färöer und Grönland.
 Für das Königreich in Europa.
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2006 259 1892, 2009 213 und 2013 763. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
