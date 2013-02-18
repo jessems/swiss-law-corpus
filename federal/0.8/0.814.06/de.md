@@ -4,8 +4,8 @@ sr: "0.814.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/610"
 title: "Übereinkommen vom 25. Februar 1991 über die Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen (Übereinkommen von Espoo) (mit Anhängen)"
 lang: "de"
-version: "2010-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20100520/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20100520-de-pdf-a.pdf"
+version: "2013-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20130219/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20130219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 16. September 1996
 In Kraft getreten für die Schweiz am 10. September 1997
 
-(Stand am 20. Mai 2010)
+(Stand am 19. Februar 2013)
 
 Die Parteien dieses Übereinkommens,
 in Anbetracht der Wechselbeziehung zwischen wirtschaftlichen Aktivitäten und
@@ -435,10 +435,11 @@ neunzig Tage vorher vom Sekretariat an die Parteien verteilt worden sind.
 zu diesem Übereinkommen einen Konsens zu erzielen. Wenn alle Möglichkeiten zur
 Herbeiführung eines Konsenses erschöpft sind und keine Einigung erzielt wurde,
 wird die Änderung notfalls auf dem Abstimmungswege durch eine DreiviertelMehrheit der auf der Konferenz vertretenen und abstimmenden Parteien angenommen.
-4. Die entsprechend Absatz 3 dieses Artikels angenommenen Änderungen dieses
+4.4 Die entsprechend Absatz 3 dieses Artikels angenommenen Änderungen dieses
 Übereinkommens werden vom Depositar allen Parteien zur Ratifizierung, Genehmigung oder Annahme vorgelegt. Für die Parteien, die sie ratifiziert, genehmigt oder
 angenommen haben, treten sie am neunzigsten Tage nach dem Zeitpunkt in Kraft, an
-dem von mindestens Dreivierteln der Parteien eine Ratifikations- oder Genehmigungsurkunde oder eine Annahmeerklärung beim Depositar hinterlegt wurde.
+dem von mindestens Dreivierteln der Parteien eine Ratifikations- oder Genehmigungsurkunde oder eine Annahmeerklärung beim Depositar hinterlegt wurde. Danach treten sie für jede andere Vertragspartei am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem sie ihre Ratifikations-, Genehmigungsurkunde oder eine
+Annahmeerklärung hinterlegt hat.
 5. Im Sinne dieses Artikels sind «vertretene und abstimmende Parteien» die Parteien, die anwesend sind und entweder eine Ja- oder eine Neinstimme abgeben.
 6. Das in Absatz 3 dieses Artikels beschriebene Abstimmungsverfahren soll einer
 Regelung für künftige Übereinkommen, die innerhalb der Wirtschaftskommission
@@ -456,6 +457,9 @@ Beitritt zu diesem Übereinkommen oder jederzeit danach kann eine Partei gegenü
 dem Depositar schriftlich erklären, dass sie im Fall einer Streitigkeit, die nicht
 entsprechend dem vorstehenden Absatz 1 beigelegt wird, eines oder beide der folgenden Mittel zur Beilegung von Streitigkeiten als verbindlich gegenüber jeder
 Partei, die dieselbe Verpflichtung eingeht, anerkennt:
+
+4
+
 a)
 
 Vorlage der Streitigkeit an den internationalen Gerichtshof,
@@ -464,17 +468,19 @@ b)
 
 Schiedsverfahren nach Anhang VII.
 
-3. Falls sich die streitenden Parteien mit beiden der im vorstehenden Absatz 2
-genannten Mitteln zur Beilegung von Streitigkeiten einverstanden erklärt haben, darf
-die Streitigkeit nur dem internationalen Gerichtshof vorgelegt werden, sofern die
-Parteien nichts anderes vereinbaren.
+Bereinigt gemäss Berichtigung vom 19. Febr. 2013 (AS 2013 671).
 
 9
 
 0.814.06
-Art. 16
 
 Schutz des ökologischen Gleichgewichts
+
+3. Falls sich die streitenden Parteien mit beiden der im vorstehenden Absatz 2
+genannten Mitteln zur Beilegung von Streitigkeiten einverstanden erklärt haben, darf
+die Streitigkeit nur dem internationalen Gerichtshof vorgelegt werden, sofern die
+Parteien nichts anderes vereinbaren.
+Art. 16
 
 Unterzeichnung
 
@@ -507,7 +513,14 @@ die in Artikel 16 genannten Organisationen der regionalen Wirtschaftsintegration
 den Umfang ihrer Zuständigkeit für die unter dieses Übereinkommen fallenden
 Angelegenheiten an. Sie unterrichten ausserdem den Depositar von jeder relevanten
 Änderung des Umfangs ihrer Zuständigkeit.
+
+10
+
+Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
+
 Art. 18
+
+0.814.06
 
 Inkrafttreten
 
@@ -515,13 +528,6 @@ Inkrafttreten
 2. Im Sinne des vorstehenden Absatzes 1 wird eine von einer Organisation der
 regionalen Wirtschaftsintegration hinterlegte Urkunde nicht zusätzlich zu den von
 ihren Mitgliedstaaten hinterlegten Urkunden gezählt.
-
-10
-
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
-
-0.814.06
-
 3. Für jeden in Artikel 16 genannten Staat oder jede dort genannte Organisation, der
 (die) nach Hinterlegung der sechzehnten Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde dieses Übereinkommen ratifiziert, annimmt oder genehmigt
 oder ihm beitritt, tritt das Übereinkommen am neunzigsten Tag nach Hinterlegung
@@ -567,7 +573,7 @@ Asbest und asbesthaltigen Erzeugnissen, und zwar mit einer Jahresproduktion von
 mehr als 20 000 t Fertigerzeugnissen im Falle von Asbestzementprodukten, von
 mehr als 50 t Fertigerzeugnissen im Fall von Reibungsbelägen und mit einem Jahreseinsatz von mehr als 200 t Asbest bei anderen Verwendungszwecken.
 6. Integrierte chemische Anlagen.
-7. Bau von Autobahnen4, Autostrassen5 und Eisenbahn-Fernstrecken sowie von
+7. Bau von Autobahnen5, Autostrassen6 und Eisenbahn-Fernstrecken sowie von
 Flugplätzen mit einer Start- und/oder Landebahn-Grundlänge von 2100 m und mehr.
 8. Öl- und Gaspipelines grossen Durchmessers.
 9. Seehäfen sowie Binnenschifffahrtswege und -häfen, die Schiffen mit einer Tragfähigkeit von mehr als 1350 t zugänglich sind.
@@ -575,9 +581,9 @@ Flugplätzen mit einer Start- und/oder Landebahn-Grundlänge von 2100 m und mehr
 Deponielagerung giftiger und gefährlicher Abfälle.
 11. Grosse Talsperren und Stauseen.
 
-4
-
 5
+
+6
 
 12
 
@@ -919,7 +925,7 @@ gebildet wird.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 20. Mai 20106
+Geltungsbereich am 20. Mai 20107
 Vertragsstaaten
 
 Ratifikation
@@ -1096,7 +1102,7 @@ Serbien
 17. März
 2008
 
-6
+7
 
 22
 
