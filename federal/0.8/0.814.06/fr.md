@@ -4,8 +4,8 @@ sr: "0.814.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/610"
 title: "Convention du 25 février 1991 sur l'évaluation de l'impact sur l'environnement dans un contexte transfrontière (Convention d'Espoo) (avec appendices)"
 lang: "fr"
-version: "2010-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20100520/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20100520-fr-pdf-a.pdf"
+version: "2013-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20130219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20130219-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 13 juin 19961
 Instrument de ratification déposé par la Suisse le 16 septembre 1996
 Entrée en vigueur pour la Suisse le 10 septembre 1997
 
-(Etat le 20 mai 2010)
+(Etat le 19 février 2013)
 
 Les Parties à la présente Convention,
 conscientes des incidences réciproques des activités économiques et de leurs conséquences sur l’environnement,
@@ -460,9 +460,9 @@ sujet de tout amendement qu’il est proposé d’apporter à la présente Conve
 tous les efforts en ce sens sont demeurés vains et si aucun accord ne s’est dégagé,
 l’amendement est adopté en dernier ressort par un vote à la majorité des trois quarts
 des Parties présentes et votantes.
-4. Les amendements à la présente Convention adoptés conformément au par. 3 du
+4.3 Les amendements à la présente Convention adoptés conformément au par. 3 du
 présent article sont soumis par le Dépositaire à toutes les Parties aux fins de ratification, d’approbation ou d’acceptation. Ils entrent en vigueur à l’égard des Parties qui
-les ont ratifiés, approuvés ou acceptés le quatre-vingt-deuxième jour suivant la
+les ont ratifiés, approuvés ou acceptés le quatre-vingt-dixième jour suivant la
 réception par le Dépositaire de la notification de leur ratification, approbation ou
 acceptation par les trois quarts au moins de ces Parties. Par la suite, ils entrent en
 vigueur à l’égard de toute autre Partie le quatre-vingt-dixième jour suivant le dépôt
@@ -480,6 +480,9 @@ Règlement des différends
 à l’application de la présente Convention, ces Parties recherchent une solution par
 voie de négociation ou par toute autre méthode de règlement des différends qu’elles
 jugent acceptable.
+3
+
+Nouvelle teneur selon l’erratum du 19 fév. 2013 (RO 2013 671).
 
 9
 
@@ -601,7 +604,7 @@ les matériaux de friction, installations produisant plus de 50 tonnes de produi
 par an et pour les autres utilisations de l’amiante, installations utilisant plus de
 200 tonnes d’amiante par an.
 6. Installations chimiques intégrées.
-7. Construction d’autoroutes3, de routes express4 et de lignes de chemin de fer pour
+7. Construction d’autoroutes4, de routes express5 et de lignes de chemin de fer pour
 le trafic ferroviaire à longue distance ainsi que d’aéroports dotés d’une piste principale d’une longueur égale ou supérieure à 2100 mètres.
 8. Oléoducs et gazoducs de grande section.
 9. Ports de commerce ainsi que voies d’eau intérieures et ports fluviaux permettant
@@ -609,9 +612,9 @@ le passage de bateaux de plus de 1350 tonnes.
 10. Installations d’élimination des déchets: incinération, traitement chimique ou
 mise en décharge de déchets toxiques et dangereux.
 11. Grands barrages et réservoirs.
-3
-
 4
+
+5
 
 12
 
@@ -972,7 +975,7 @@ cet effet de la même manière que le premier.
 
 Protection de l’équilibre écologique
 
-Champ d’application le 20 mai 20105
+Champ d’application le 20 mai 20106
 Etats parties
 
 Ratification
@@ -1058,7 +1061,7 @@ Roumanie
 26 février
 29 mars
 
-5
+6
 
 22
 
