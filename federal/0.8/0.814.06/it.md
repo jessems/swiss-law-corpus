@@ -4,8 +4,8 @@ sr: "0.814.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/610"
 title: "Convenzione del 25 febbraio 1991 sulla valutazione dell'impatto ambientale in un contesto transfrontaliero (Conv. di Espoo) (con appendici)"
 lang: "it"
-version: "2010-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20100520/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20100520-it-pdf-a.pdf"
+version: "2013-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20130219/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20130219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
