@@ -4,8 +4,8 @@ sr: "0.814.322"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/867_867_867"
 title: "Protocollo del 28 settembre 1984 alla Convenzione del 1979 sull'inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo al finanziamento a lungo termine del Programma concertato di sorveglianza continua e valutazione del trasporto a lunga distanza di inquinanti atmosferici in Europa (EMEP) (con All.)"
 lang: "it"
-version: "2009-10-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20091007/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20091007-it-pdf-a.pdf"
+version: "2013-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20130220/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20130220-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Concluso a Ginevra il 28 settembre 1984
 Ratificato dalla Svizzera con strumento depositato il 26 luglio 1985
 Entrato in vigore per la Svizzera il 28 gennaio 1988
 
-(Stato 7 ottobre 2009)
+(Stato 20 febbraio 2013)
 
 Le Parti contraenti,
 richiamata la Convenzione2 sull’inquinamento atmosferico attraverso le frontiere a
@@ -357,7 +357,7 @@ finanziamento dell’EMEP.
 
 Protezione dell’equilibrio ecologico
 
-Campo di applicazione il 7 ottobre 20094
+Campo d’applicazione il 20 febbraio 20134
 Stati partecipanti
 
 Ratifica
@@ -365,6 +365,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Albania
 Austria
 Belarus
 Belgio
@@ -373,12 +374,12 @@ Bulgaria
 Canada
 Ceca, Repubblica
 Cipro
-Comunità europea (CE/UE/CEE)
 Croazia
 Danimarca
 Estonia
 Finlandia
 Francia
+Georgia
 Germania
 Grecia
 Irlanda
@@ -387,6 +388,7 @@ Lettonia
 Liechtenstein
 Lituania
 Lussemburgo
+Macedonia
 Malta
 Monaco
 Montenegro
@@ -401,10 +403,8 @@ Serbia
 Slovacchia
 Slovenia
 Spagna
-Stati Uniti
-Svezia
-Svizzera
 
+6 settembre
 4 giugno
 4 ottobre
 5 agosto
@@ -413,12 +413,12 @@ Svizzera
 4 dicembre
 30 settembre
 20 novembre
-17 luglio
 21 settembre
 29 aprile
 7 dicembre
 24 giugno
 30 ottobre
+7 febbraio
 7 ottobre
 24 giugno
 26 giugno
@@ -427,6 +427,7 @@ Svizzera
 1° maggio
 7 novembre
 24 agosto
+10 marzo
 14 marzo
 27 agosto
 23 ottobre
@@ -441,9 +442,6 @@ Svizzera
 28 maggio
 6 luglio
 11 agosto
-29 ottobre
-12 agosto
-26 luglio
 
 4
 
@@ -451,6 +449,7 @@ Svizzera
 
 Entrata in vigore
 
+2011 A
 1987 A
 1985
 1987
@@ -459,12 +458,12 @@ Entrata in vigore
 1985
 1993 S
 1991 A
-1986
 1992 S
 1986
 2001 A
 1986
 1987
+2013
 1986
 1988 A
 1987
@@ -473,6 +472,7 @@ Entrata in vigore
 1985 A
 2003 A
 1987
+2010 A
 1997 A
 1999 A
 2006 S
@@ -487,10 +487,8 @@ Entrata in vigore
 1993 S
 1992 S
 1987 A
-1984
-1985
-1985
 
+5 dicembre
 28 gennaio
 28 gennaio
 28 gennaio
@@ -499,12 +497,12 @@ Entrata in vigore
 28 gennaio
 1° gennaio
 18 febbraio
-28 gennaio
 8 ottobre
 28 gennaio
 7 marzo
 28 gennaio
 28 gennaio
+8 maggio
 28 gennaio
 22 settembre
 28 gennaio
@@ -513,6 +511,7 @@ Entrata in vigore
 28 gennaio
 5 febbraio
 28 gennaio
+8 giugno
 12 giugno
 25 novembre
 3 giugno
@@ -527,13 +526,12 @@ Entrata in vigore
 1° gennaio
 25 giugno
 28 gennaio
-28 gennaio
-28 gennaio
-28 gennaio
 
+RU 1988 867, 1989 1117, 2004 119, 2006 851, 2010 247 e 2013 761.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
+2011
 1988
 1988
 1988
@@ -542,12 +540,12 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1988
 1993
 1992
-1988
 1991
 1988
 2002
 1988
 1988
+2013
 1988
 1988
 1988
@@ -556,6 +554,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1988
 2004
 1988
+2010
 1997
 1999
 2006
@@ -570,9 +569,6 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1993
 1991
 1988
-1988
-1988
-1988
 
 0.814.322
 
@@ -586,20 +582,36 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Stati Uniti
+Svezia
+Svizzera
 Turchia
 Ucraina
 Ungheria
+Unione europea
 
+29 ottobre
+12 agosto
+26 luglio
 20 dicembre
 30 agosto
 8 maggio
+17 luglio
 
 Entrata in vigore
 
+1984
 1985
 1985
 1985
+1985
+1985
+1986
 
+28 gennaio
+28 gennaio
+28 gennaio
+28 gennaio
 28 gennaio
 28 gennaio
 28 gennaio
@@ -607,8 +619,12 @@ Entrata in vigore
 1988
 1988
 1988
+1988
+1988
+1988
+1988
 
-a Al Regno in Europa.
+a Per il Regno in Europa
 
 9
 
