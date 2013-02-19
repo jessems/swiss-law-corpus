@@ -4,8 +4,8 @@ sr: "0.814.322"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/867_867_867"
 title: "Protokoll vom 28. September 1984 zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend die langfristige Finanzierung des Programms über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von luftverunreinigenden Stoffen in Europa (EMEP) (mit Anhang)"
 lang: "de"
-version: "2009-10-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20091007/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20091007-de-pdf-a.pdf"
+version: "2013-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20130220/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20130220-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Abgeschlossen in Genf am 28. September 1984
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juli 1985
 In Kraft getreten für die Schweiz am 28. Januar 1988
 
-(Stand am 7. Oktober 2009)
+(Stand am 20. Februar 2013)
 
 Die Vertragsparteien
 unter Hinweis darauf, dass das Übereinkommen2 über weiträumige grenzüberschreitende Luftverunreinigung (im folgenden als «Übereinkommen» bezeichnet) am
@@ -120,15 +120,13 @@ geleistet.
 2. Das Exekutivorgan prüft die Notwendigkeit einer Änderung des Anhangs:
 a)
 
-wenn sich der Jahreshaushalt des EMEP gegenüber dem für das Jahr des
-Inkrafttretens dieses Protokolls bzw. für das Jahr der letzten Änderung des
+wenn sich der Jahreshaushalt des EMEP gegenüber dem für das Jahr des Inkrafttretens dieses Protokolls bzw. für das Jahr der letzten Änderung des
 Anhangs, sofern diese später erfolgt, angenommenen Jahreshaushalt um das
 Zweieinhalbfache erhöht;
 
 b)
 
-wenn das Exekutivorgan auf Empfehlung des Lenkungsorgans ein neues
-internationales Zentrum bestimmt;
+wenn das Exekutivorgan auf Empfehlung des Lenkungsorgans ein neues internationales Zentrum bestimmt;
 
 c)
 
@@ -349,16 +347,16 @@ Bestandteil des Protokolls über die Finanzierung des EMEP.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 7. Oktober 20094
+Geltungsbereich am 20. Februar 20134
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Albanien
 Belarus
 Belgien
 Bosnien und Herzegowina
@@ -366,10 +364,10 @@ Bulgarien
 Dänemark
 Deutschland
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)
+Europäische Union
 Finnland
 Frankreich
+Georgien
 Griechenland
 Irland
 Italien
@@ -380,9 +378,10 @@ Liechtenstein
 Litauen
 Luxemburg
 Malta
+Mazedonien
 Monaco
 Montenegro
-Niederlande
+Niederlandea
 Norwegen
 Österreich
 Polen
@@ -395,10 +394,8 @@ Serbien
 Slowakei
 Slowenien
 Spanien
-Tschechische Republik
-Türkei
-Ukraine
 
+6. September 2011 B
 4. Oktober
 1985
 5. August
@@ -410,21 +407,14 @@ Ukraine
 7. Oktober
 1986
 7. Dezember 2001 B
-
-28. Januar
-28. Januar
-6. März
-28. Januar
-28. Januar
-28. Januar
-7. März
-
 17. Juli
 1986
 24. Juni
 1986
 30. Oktober
 1987
+7. Februar
+2013
 24. Juni
 1988 B
 26. Juni
@@ -442,6 +432,8 @@ Ukraine
 1987
 14. März
 1997 B
+10. März
+2010 B
 27. August
 1999 B
 23. Oktober
@@ -471,17 +463,30 @@ Ukraine
 1992 N
 11. August
 1987 B
-30. September 1993 N
-20. Dezember 1985
-30. August
-1985
 
+5. Dezember 2011
+28. Januar
+1988
+28. Januar
+1988
+6. März
+1992
 28. Januar
 1988
 28. Januar
 1988
 28. Januar
 1988
+7. März
+2002
+28. Januar
+1988
+28. Januar
+1988
+28. Januar
+1988
+8. Mai
+2013
 22. September 1988
 28. Januar
 1988
@@ -501,6 +506,8 @@ Ukraine
 1988
 12. Juni
 1997
+8. Juni
+2010
 25. November 1999
 3. Juni
 2006
@@ -529,27 +536,14 @@ Ukraine
 1991
 28. Januar
 1988
-1. Januar
-1993
-28. Januar
-1988
-28. Januar
-1988
 
 4
 
 8
 
-1988
-1988
-1992
-1988
-1988
-1988
-2002
-
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1988 867, 1989 1117, 2004 119, 2006 851, 2010 247 und 2013 761.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1984
 
@@ -559,16 +553,22 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Tschechische Republik
+Türkei
+Ukraine
 Ungarn
 Vereinigte Staaten
 Vereinigtes Königreich
 Zypern
 
+30. September 1993 N
+20. Dezember 1985
+30. August
+1985
 8. Mai
 1985
 29. Oktober
@@ -577,6 +577,9 @@ Zypern
 1985
 20. November 1991 B
 
+1. Januar
+28. Januar
+28. Januar
 28. Januar
 28. Januar
 28. Januar
@@ -584,6 +587,9 @@ Zypern
 
 a
 
+1993
+1988
+1988
 1988
 1988
 1988

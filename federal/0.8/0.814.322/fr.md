@@ -4,8 +4,8 @@ sr: "0.814.322"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/867_867_867"
 title: "Protocole du 28 septembre 1984 à la convention de 1979 sur la pollution atmosphérique transfrontière à longue distance, relatif au financement à long terme du programme concerté de surveillance continue et d'évaluation du transport à longue distance des polluants atmosphériques en Europe (EMEP) (avec annexe)"
 lang: "fr"
-version: "2009-10-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20091007/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20091007-fr-pdf-a.pdf"
+version: "2013-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20130220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20130220-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Conclu à Genève le 28 septembre 1984
 Instrument de ratification déposé par la Suisse le 26 juillet 1985
 Entré en vigueur pour la Suisse le 28 janvier 1988
 
-(Etat le 7 octobre 2009)
+(Etat le 20 février 2013)
 
 Les Parties contractantes,
 rappelant que la Convention1 sur la pollution atmosphérique transfrontière à longue
@@ -103,7 +103,7 @@ de l’Organe directeur de l’EMEP et sous réserve de l’approbation de l’O
 Ces centres internationaux sont actuellement le Centre de coordination pour les questions
 chimiques, le Centre de synthèse météorologique-Est et le Centre de synthèse météorologique-Ouest.
 
-Pollution atmosphérique transfrontière à longue distance – Prot. du 1984
+Pollution atmosphérique transfrontière à longue distance. Prot. du 1984
 
 0.814.322
 
@@ -209,7 +209,7 @@ déposés auprès du Secrétaire général de l’Organisation des Nations Unies
 
 4
 
-Pollution atmosphérique transfrontière à longue distance – Prot. du 1984
+Pollution atmosphérique transfrontière à longue distance. Prot. du 1984
 
 Art. 10
 
@@ -348,7 +348,7 @@ Total
 
 100,00
 
-Pollution atmosphérique transfrontière à longue distance – Prot. du 1984
+Pollution atmosphérique transfrontière à longue distance. Prot. du 1984
 
 0.814.322
 
@@ -362,7 +362,7 @@ Protocole sur le financement de l’EMEP.
 
 Protection de l’équilibre écologique
 
-Champ d’application le 7 octobre 20093
+Champ d’application le 20 février 20133
 Etats parties
 
 Ratification
@@ -370,6 +370,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Albanie
 Allemagne
 Autriche
 Bélarus
@@ -378,7 +379,7 @@ Bosnie et Herzégovine
 Bulgarie
 Canada
 Chypre
-Communauté européenne
+Union européenne
 (CE/UE/CEE)
 Croatie
 Danemark
@@ -387,6 +388,7 @@ Estonie
 Etats-Unis
 Finlande
 France
+Géorgie
 Grèce
 Hongrie
 Irlande
@@ -395,21 +397,19 @@ Lettonie
 Liechtenstein
 Lituanie
 Luxembourg
+Macédoine
 Malte
 Monaco
 Monténégro
 Norvège
-Pays-Bas
+Pays-Basa
 Pologne
 Portugal
 République tchèque
 Roumanie
 Royaume-Uni
-Russie
-Serbie
-Slovaquie
-Slovénie
 
+6 septembre
 7 octobre
 4 juin
 4 octobre
@@ -419,6 +419,7 @@ Slovénie
 4 décembre
 20 novembre
 
+2011 A
 1986
 1987 A
 1985
@@ -428,6 +429,7 @@ Slovénie
 1985
 1991 A
 
+5 décembre
 28 janvier
 28 janvier
 28 janvier
@@ -437,6 +439,7 @@ Slovénie
 28 janvier
 18 février
 
+2011
 1988
 1988
 1988
@@ -454,6 +457,7 @@ Slovénie
 29 octobre
 24 juin
 30 octobre
+7 février
 24 juin
 8 mai
 26 juin
@@ -462,6 +466,7 @@ Slovénie
 1er mai
 7 novembre
 24 août
+10 mars
 14 mars
 27 août
 23 octobre
@@ -472,10 +477,6 @@ Slovénie
 30 septembre
 28 avril
 12 août
-21 août
-12 mars
-28 mai
-6 juillet
 
 1986
 1992 S
@@ -485,6 +486,7 @@ Slovénie
 1984
 1986
 1987
+2013
 1988 A
 1985
 1987
@@ -493,6 +495,7 @@ Slovénie
 1985 A
 2003 A
 1987
+2010 A
 1997 A
 1999 A
 2006 S
@@ -503,10 +506,6 @@ Slovénie
 1993 S
 2003 A
 1985
-1985
-2001 S
-1993 S
-1992 S
 
 28 janvier
 8 octobre
@@ -516,6 +515,7 @@ Slovénie
 28 janvier
 28 janvier
 28 janvier
+8 mai
 22 septembre
 28 janvier
 28 janvier
@@ -524,6 +524,7 @@ Slovénie
 28 janvier
 5 février
 28 janvier
+8 juin
 12 juin
 25 novembre
 3 juin
@@ -534,10 +535,6 @@ Slovénie
 1er janvier
 27 juillet
 28 janvier
-28 janvier
-27 avril
-1er janvier
-25 juin
 
 1988
 1991
@@ -547,6 +544,7 @@ Slovénie
 1988
 1988
 1988
+2013
 1988
 1988
 1988
@@ -555,6 +553,7 @@ Slovénie
 1988
 2004
 1988
+2010
 1997
 1999
 2006
@@ -565,10 +564,6 @@ Slovénie
 1993
 2003
 1988
-1988
-1992
-1993
-1991
 
 3
 
@@ -576,10 +571,13 @@ Slovénie
 
 Entrée en vigueur
 
+RO 1988 867, 1989 1117, 2004 119, 2006 851, 2010 247, 2013 761.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
-Pollution atmosphérique transfrontière à longue distance – Prot. du 1984
+0.814.322
+
+Pollution atmosphérique transfrontière à longue distance. Prot. du 1984
 
 Etats parties
 
@@ -588,11 +586,19 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Russie
+Serbie
+Slovaquie
+Slovénie
 Suède
 Suisse
 Turquie
 Ukraine
 
+21 août
+12 mars
+28 mai
+6 juillet
 12 août
 26 juillet
 20 décembre
@@ -600,20 +606,30 @@ Ukraine
 
 a
 
-0.814.322
-
 Entrée en vigueur
 
 1985
+2001 S
+1993 S
+1992 S
+1985
 1985
 1985
 1985
 
 28 janvier
+27 avril
+1er janvier
+25 juin
+28 janvier
 28 janvier
 28 janvier
 28 janvier
 
+1988
+1992
+1993
+1991
 1988
 1988
 1988
