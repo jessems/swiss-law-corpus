@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/175907/fr"
+version: "2013-02-21"
+source: "https://www.lexfind.ch/tolv/175908/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -1410,11 +1410,9 @@ b) les mesures concernant les choses trouvées (art. 720 à 722 CC).
 chiens errants (art. 720a CC).
 4 Le Conseil d'Etat fixe par règlement les modalités selon lesquelles s'effectue, entre les mains de la police, le dépôt des choses trouvées. Il peut notamment ordonner ce dépôt pour
 les choses dont la valeur excède manifestement 10 F, ainsi que régler la procédure à suivre à l'expiration du délai de 5 ans prévu à l'article 722 CC.
-Art. 230 Surveillance des fondations et des institutions de prévoyance
-1 L'autorité de surveillance des fondations et des institutions de prévoyance dépend du département des finances.
-2 Le Conseil d'Etat fixe par règlement les modalités de cette surveillance.
-3 Le Conseil d'Etat est compétent pour modifier l'organisation ou le but des fondations de droit privé (art. 85, 86 et 86a CC), ainsi que pour prononcer leur dissolution (art. 88 CC). Il peut
-déléguer sa compétence au conseiller d'Etat chargé du département des finances.
+Art. 230 (1) Surveillance des fondations et des institutions de prévoyance
+L'autorité compétente en matière de surveillance des fondations et des institutions de prévoyance est désignée par la loi sur la surveillance des fondations de droit civil et des
+institutions de prévoyance, du 14 octobre 2011.
 Art. 231 Office de la jeunesse
 Le service compétent pour prendre les mesures de protection des mineurs est désigné par la loi sur l'office de la jeunesse, du 28 juin 1958.
 Art. 232 Service cantonal d'avance et de recouvrement des pensions alimentaires
@@ -1444,9 +1442,9 @@ Titre VIII Mesures administratives et anciens droits
 Chapitre I Mesures administratives
 Art. 237 Mesures
 Dans les limites de l'article 238, le chef du département chargé de la gestion administrative du service de la mensuration peut ordonner les mesures suivantes :
-
 a) le retrait du droit d'accès par connexion directe à la base de données du service de la mensuration, tel que prévu à l'article 199;
 b) l'interdiction de faire usage de données obtenues sans autorisation.
+
 Art. 238 Cas d'application
 1 Cette mesure peut être ordonnée lorsque l'accès aux informations, leur utilisation et leur diffusion ne sont pas conformes aux prescriptions de la présente loi ou des autorisations
 délivrées en application de ces dispositions légales.
@@ -1524,10 +1522,17 @@ E 1 05
 
 L d’application du code civil suisse et d’autres lois fédérales en matière civile
 
-Modification : néant
-
 Date d'adoption
-11.10.2012
 
 Entrée en vigueur
+
+11.10.2012
+
 01.01.2013
+
+21.02.2013
+
+21.02.2013
+
+Modification :
+1. n.t. : rectification selon 216A/3a, B 1 01 (230)
