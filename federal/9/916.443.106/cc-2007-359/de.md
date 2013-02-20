@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2013-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130215-de-pdf-a.pdf"
+version: "2013-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130221/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130221-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 15. Februar 2013)
+vom 16. Mai 2007 (Stand am 21. Februar 2013)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -257,8 +257,9 @@ Juni 2012 (AS 2012 3795), vom 21. Aug. 2012 (AS 2012 4491), vom 13. Aug. 2012 (A
 24. Okt. 2012 (AS 2012 5831), vom 31. Okt. 2012 (AS 2012 6011), vom 19. Nov. 2012
 (AS 2012 6435), vom 16. Nov. 2012 (AS 2012 6439), vom 29. Nov. 2012 (AS 2012
 6883), vom 20. Nov. 2012 (AS 2012 6603), vom 17. Dez. 2012 (AS 2013 49), vom 12.
-Dez. 2012 (AS 2012 7179) und Ziff. I Abs. 1 der V des BVET vom 5. Febr. 2013, in
-Kraft seit 15. Febr. 2013 (AS 2013 681).
+Dez. 2012 (AS 2012 7179), Ziff. I Abs. 1 der V des BVET vom 5. Febr. 2013 (AS 2013
+681) und Ziff. I der V des BVET vom 19. Febr. 2013, in Kraft seit 21. Febr. 2013 (AS
+2013 687).
 
 916.443.106
 
@@ -269,7 +270,7 @@ Kategorie
 EU-Erlass
 
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 1162/2012, ABl. L 336 vom 8.12.2012, S. 17.
+Nr. 88/2013, ABl. L 32 vom 1.2.2013, S. 8.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSERisiko, ABl. L 172 vom 30.6.2007, S. 84;
 zuletzt geändert durch Durchführungsbeschluss 2012/489/EU,
@@ -307,7 +308,7 @@ und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 1162/2012, ABl. L 336 vom 8.12.2012, S. 17.
+Nr. 88/2013, ABl. L 32 vom 1.2.2013, S. 8.
 Entscheidung 2009/494/EG der Kommission vom
 25. Juni 2009 über bestimmte Massnahmen zum Schutz vor
 der hoch pathogenen aviären Influenza des Subtyps H5N1 in
@@ -804,10 +805,10 @@ und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 1162/2012, ABl. L 336 vom 8.12.2012, S. 17.
+Nr. 88/2013, ABl. L 32 vom 1.2.2013, S. 8.
 Entscheidung 2009/494/EG der Kommission vom
-25. Juni 2009 über bestimmte Massnahmen zum Schutz vor der
-hoch pathogenen aviären Influenza des Subtyps H5N1 in
+25. Juni 2009 über bestimmte Massnahmen zum Schutz vor
+der hoch pathogenen aviären Influenza des Subtyps H5N1 in
 Kroatien und der Schweiz, ABl. L 166 vom 27.6.2009, S. 74;
 zuletzt geändert durch Durchführungsbeschluss 2012/248/EU,
 ABl. L 123 vom 9.5.2012, S. 42.
@@ -944,7 +945,7 @@ Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 1162/2012, ABl. L 336 vom 8.12.2012, S. 17.
+Nr. 88/2013, ABl. L 32 vom 1.2.2013, S. 8.
 
 17. Fleischzubereitungen
 
@@ -970,9 +971,8 @@ Nr. 854/2004 des Europäischen Parlaments und des Rates und
 (EG) Nr. 882/2004 des Europäischen Parlaments und des
 Rates vorgesehenen amtlichen Kontrollen, zur Abweichung
 von der Verordnung (EG) Nr. 852/2004 des Europäischen
-Parlaments und des Rates und zur Änderung der Verordnungen (EG)
-Nr. 853/2004 und (EG) Nr. 854/2004, ABl. L 338 vom
-22.12.2005, S. 27;
+Parlaments und des Rates und zur Änderung der Verordnungen (EG) Nr. 853/2004 und (EG) Nr. 854/2004, ABl. L 338
+vom 22.12.2005, S. 27;
 
 14
 
@@ -1021,8 +1021,8 @@ für nicht für den menschlichen Verzehr bestimmte tierische
 Nebenprodukte und zur Aufhebung der Verordnung (EG)
 Nr. 1774/2002 (Verordnung über tierische Nebenprodukte),
 ABl. L 300 vom 14.11.2009, S. 1;
-zuletzt geändert durch Richtlinie 2010/63/EU, ABl. L 276 vom
-20.10.2010, S. 33.
+zuletzt geändert durch Richtlinie 2010/63/EU, ABl. L 276
+vom 20.10.2010, S. 33.
 Verordnung (EU) Nr. 142/2011 der Kommission vom
 25. Februar 2011 zur Durchführung der Verordnung (EG)
 Nr. 1069/2009 des Europäischen Parlaments und des Rates mit
