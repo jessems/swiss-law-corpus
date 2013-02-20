@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130215-fr-pdf-a.pdf"
+version: "2013-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130221/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130221-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 15 février 2013)
+du 16 mai 2007 (Etat le 21 février 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -265,9 +265,9 @@ l’OVF du 29 mars 2012 (RO 2012 1607), du 16 mai 2012 (RO 2012 2857), du
 (RO 2012 4491), du 3 sept. 2012 (RO 2012 4609), du 4 oct. 2012 (RO 2012 5429),
 du 24 oct. 2012 (RO 2012 5831), du 31 oct. 2012 (RO 2012 6011), du 19 nov. 2012
 (RO 2012 6435), des 16 et 29 nov. 2012 (RO 2012 6439 6883), du 20 nov. 2012
-(RO 2012 6603), du 17 déc. 2012 (RO 2013 49), du 12 déc. 2012 (RO 2012 7179) et du
-ch. I al. 1 de l’O de l’OVF du 5 fév. 2013, en vigueur depuis le 15 fév. 2013
-(RO 2013 681).
+(RO 2012 6603), du 17 déc. 2012 (RO 2013 49), du 12 déc. 2012 (RO 2012 7179), le
+ch. I al. 1 de l’O de l’OVF du 5 fév. 2013 (RO 2013 681) et le ch. I de l’O de l’OVF du
+19 fév. 2013, en vigueur depuis le 21 fév. 2013 (RO 2013 687).
 
 Ordonnance sur les contrôles OITE
 
@@ -278,7 +278,7 @@ Catégorie
 Texte législatif de l’UE
 
 modifiée en dernier lieu par le règlement d’exécution
-(UE) no 1162/2012, JO L 336 du 8.12.2012, p. 17.
+(UE) no 88/2013, JO L 32 du 1.2.2013, p. 8.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -318,7 +318,7 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
 modifié en dernier lieu par le règlement d’exécution
-(UE) no 1162/2012, JO L 336 du 8.12.2012, p. 17.
+(UE) no 88/2013, JO L 32 du 1.2.2013, p. 8.
 Décision 2009/494/CE de la Commission du 25 juin 2009
 concernant certaines mesures de protection contre l’influenza
 aviaire hautement pathogène du sous-type H5N1 en Croatie et
@@ -824,7 +824,7 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
 modifié en dernier lieu par le règlement d’exécution
-(UE) no 1162/2012, JO L 336 du 8.12.2012, p. 17.
+(UE) no 88/2013, JO L 32 du 1.2.2013, p. 8.
 Décision 2009/494/CE de la Commission du 25 juin 2009
 concernant certaines mesures de protection contre l’influenza
 aviaire hautement pathogène du sous-type H5N1 en Croatie et
@@ -969,7 +969,7 @@ l’importation de certains produits à base de viande et
 d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
 modifiée en dernier lieu par le règlement d’exécution
-(UE) no 1162/2012, JO L 336 du 8.12.2012, p. 17..
+(UE) no 88/2013, JO L 32 du 1.2.2013, p. 8.
 
 17. préparations de viandes
 
