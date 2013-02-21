@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "214.310"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/19076/de"
+version: "2013-02-22"
+source: "https://www.lexfind.ch/tolv/19079/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4427"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ Grundbuchverordnung
 214.310
 
 Verordnung über das Grundbuch (VOGB) 1)
-Vom 16. Dezember 2003 (Stand 1. Januar 2012)
-Der Regierungsrat des Kantons Basel-Stadt
-in Ausführung von § 204 und § 228 des Gesetzes betreffend die
-Einführung des Schweizerischen Zivilgesetzbuches vom 27. April
-1911 2) sowie von § 7 Abs. 2 des Gesetzes betreffend Grundbuchverwaltung und Vermessungswesen vom 11. April 1929 3),
+Vom 16. Dezember 2003 (Stand 23. Februar 2013)
+Der Regierungsrat des Kantons Basel-Stadt,
+in Ausführung von § 204, § 206 und § 228 des Gesetzes betreffend
+die Einführung des Schweizerischen Zivilgesetzbuches vom 27. April
+1911 2), 3)
 beschliesst:
 
 A. Allgemeine Bestimmungen
@@ -29,11 +29,12 @@ Anwendbares Recht
 Das Grundbuch wird nach den Vorschriften des eidgenössischen
 Grundbuchrechts und den ergänzenden Bestimmungen dieser Verordnung geführt.
 2
-Für die Grundbuchführung gelten die Vorschriften des Zivilgesetzbuches und der bundesrechtlichen Verordnung betreffend das Grundbuch (GBV) sowie die kantonalen Gesetze und Verordnungen, insbesondere die Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 9. Dezember 1911 und das Gesetz betreffend Grundbuchverwaltung und Vermessungswesen vom 11. April
-1929.
+Für die Grundbuchführung gelten die Vorschriften des Zivilgesetzbuches und der bundesrechtlichen Verordnung betreffend das Grundbuch (GBV) sowie die kantonalen Gesetze und Verordnungen, insbesondere das Gesetz betreffend die Einführung des Schweizerischen
+Zivilgesetzbuches vom 27. April 2011 sowie die Verordnung hierzu. 4)
 3
 Für die Regelung der Organisation der Grundbuchverwaltung gelten
-unter Vorbehalt der Vorschriften der Bundesgesetzgebung die allgemeinen Bestimmungen des Gesetzes betreffend Grundbuchverwaltung und Vermessungswesen.
+unter Vorbehalt der Vorschriften der Bundesgesetzgebung die entsprechenden Bestimmungen des Gesetzes betreffend die Einführung
+des Schweizerischen Zivilgesetzbuches. 5)
 1
 
 § 2.
@@ -45,21 +46,7 @@ dem Grundbuch Basel Sektion 1 bis 8, 9B und 9C, dem Grundbuch
 Riehen Sektion A bis F und dem Grundbuch Bettingen.
 1
 
-Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. 3.
-2004.
-SG 211.100.
-3)
-Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Geoinformationsgesetz (KGeolG) vom 16. 11. 2011(SG 214.300).
-1)
-
-2)
-
-1
-
-214.310
-§ 2a. 4)
-
-Sachenrecht
+§ 2a. 6)
 
 Zuständigkeit
 
@@ -67,6 +54,29 @@ Die Aufgaben für die Führung des Grundbuches werden vom
 Grundbuch- und Vermessungsamt wahrgenommen. Dieses untersteht
 der Aufsicht durch das Bau- und Verkehrsdepartement.
 1
+
+Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. 3.
+2004.
+2)
+SG 211.100.
+3)
+Ingress in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+4)
+§ 1 Abs. 2 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2.
+2013).
+5)
+§ 1 Abs. 3 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2.
+2013).
+6)
+§ 2a eingefügt durch § 3 Ziff. 22 der Zuständigkeitsverordnung vom 9. 12.
+2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+1)
+
+1
+
+214.310
+
+Sachenrecht
 
 B. Besondere Bestimmungen
 § 3.
@@ -91,49 +101,63 @@ wenn Rechte und Lasten an derartigen Grundstücken zur Eintragung
 gebracht werden sollen.
 1
 
-§ 4a. 5)
-Die Zuordnung des Eigentums öffentlichrechtlicher Grundeigentümer zum Finanz- oder zum Verwaltungsvermögen sowie eine Ansprechstelle werden der Eigentumsbezeichnung im Sinne einer Bemerkung gemäss Art. 111d Abs. 4 GBV beigefügt.
+§ 4a. 7)
+Die Zuordnung des Eigentums öffentlich-rechtlicher Grundeigentümer zum Finanz- oder zum Verwaltungsvermögen sowie eine Ansprechstelle werden der Eigentumsbezeichnung im Sinne einer Bemerkung gemäss Art. 130 GBV beigefügt. 8)
 2
 Änderungen einer Zuordnung sind dem Grundbuch- und Vermessungsamt durch die zuständige Stelle unverzüglich mitzuteilen.
 3
 Präzisierende Bemerkungen zum Eigentum und deren Änderungen
 bezüglich Rechte des Kantons oder der Einwohnergemeinde der
-Stadt Basel bedürfen jeweils der Zustimmung der Zentralstelle für
-staatlichen Liegenschaftsverkehr (ZLV) 6)
+Stadt Basel bedürfen jeweils der Zustimmung der Immobilien BaselStadt (IBS). 9)
 1
 
-§ 2a eingefügt durch § 3 Ziff. 22 der Zuständigkeitsverordnung vom 9. 12.
-2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-§ 4a eingefügt durch RRB vom 8. 8. 2006 (wirksam seit 21. 10. 2006).
-6)
-§ 4a Abs. 3: Jetzt: Immobilien Basel-Stadt.
-4)
+§ 5. 10)
 
-5)
+Anmerkungsgrundstücke
+
+Steht das Eigentum an einem Grundstück (Anmerkungsgrundstück)
+der jeweiligen Eigentümerschaft eines anderen Grundstückes (Hauptgrundstück) zu (Art. 655a Abs. 1 ZGB), so wird statt des Namens der
+Eigentümerschaft die Nummer des Hauptgrundstücks in der Abteilung «Eigentum» eingetragen (Art. 95 Abs. 1 GBV).
+1
+
+§ 4a eingefügt durch RRB vom 8. 8. 2006 (wirksam seit 21. 10. 2006).
+§ 4a Abs. 1 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2.
+2013).
+9)
+§ 4a Abs. 3 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2.
+2013).
+10)
+§ 5 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+7)
+8)
 
 2
 
 Grundbuchverordnung
 
-§ 5.
-
 214.310
 
-Anmerkungsgrundstücke
-
-Steht das Eigentum an einem Grundstück (Anmerkungsgrundstück)
-dem jeweiligen Eigentümer oder der jeweiligen Eigentümerin eines
-anderen Grundstückes (Hauptgrundstück) zu, so wird statt des Namens der Eigentümerschaft die Nummer des Hauptgrundstücks in der
-Abteilung «Eigentum» eingetragen. Auf dem Hauptgrundstück wird
-in der Grundstückbeschreibung auf dieses Eigentumsverhältnis hingewiesen (Art. 32 Abs. 2 GBV).
-1
+Auf dem Hauptgrundstück wird in der Grundstückbeschreibung auf
+dieses Eigentumsverhältnis (Verknüpfung) hingewiesen (Art. 95 Abs.
+5 GBV).
+3
+Eintragungen auf dem Hauptgrundstück gelten grundsätzlich auch
+für das Anmerkungsgrundstück, sodass eine Eigentumsänderung oder
+eine Belastung des Hauptgrundstücks – als herrschendes Grundstück
+– immer auch das Anmerkungsgrundstück erfasst. Dennoch sind im
+Rahmen einer Eigentumsänderung oder Belastung im Verpflichtungsgeschäft sowohl das Hauptgrundstück als auch das Anmerkungsgrundstück gesondert zu bezeichnen.
+4
+Andere Rechte, wie insbesondere Dienstbarkeiten, deren Ausübung
+örtlich beschränkt sein kann, können auch gesondert auf dem Hauptgrundstück wie auch auf dem Anmerkungsgrundstück eingetragen
+werden.
+2
 
 § 6.
 
 Grundbuchanmeldung
 
 Grundbucheintragungen werden nur auf Anmeldung hin vorgenommen. Vorbehalten bleiben die in Gesetz und Verordnung vorgesehenen Ausnahmen, in denen das Verfahren von Amtes wegen eingeleitet wird, insbesondere Berichtigungen und Löschungen gemäss Art.
-976 und 977 ZGB.
+976, 976c und 977 ZGB. 11)
 2
 Bei einer Änderung des Eigentums infolge Universalsukzession (z.B.
 Erbgang, Fusion, Gütergemeinschaft) können die erforderlichen Eintragungen auf sämtlichen betroffenen Grundstücken vorgenommen
@@ -141,7 +165,60 @@ werden, selbst wenn sie in der Grundbuchanmeldung nicht aufgeführt
 sind.
 1
 
-§ 7. 7)
+§ 6a. 12)
+
+Mangelhafte Anträge
+
+Sind die Voraussetzungen für die Eintragung in das Hauptbuch im
+Zeitpunkt der Anmeldung nicht erfüllt, so wird der Antrag abgewiesen.
+2
+Handelt es sich um nachreichbare fehlende oder fehlerhafte Belege
+(Art. 2 lit. g GBV), so wird der anmeldenden Person zur Behebung
+des Mangels eine Frist von 14 Tagen erteilt (Art. 87 Abs. 2 GBV).
+1
+
+§ 6b. 13)
+
+Bereinigungsverfahren
+
+Das Verfahren für die Löschung bedeutungsloser Einträge richtet
+sich nach den Vorschriften der Art. 976, 976a und 976b ZGB.
+1
+
+§ 6 Abs. 1 geändert durch RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+§ 6a eingefügt durch RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+13)
+§ 6b eingefügt durch RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+11)
+12)
+
+3
+
+214.310
+
+Sachenrecht
+
+§ 6c. 14)
+Lasten in einem Gebiet auf einer Mehrzahl von Grundstücken materiell bedeutungslose Dienstbarkeiten, Vor- oder Anmerkungen, kann
+vom Grundbuch- und Vermessungsamt von Amtes wegen deren Bereinigung angeordnet werden (Art. 976c Abs. 1 ZGB).
+2
+Die Anordnung wird im Grundbuch angemerkt (Art. 976c Abs. 2
+ZGB) und den betroffenen Eigentümerinnen oder Eigentümern sowie den anderen dinglichen Berechtigten mit eingeschriebenem Brief
+mitgeteilt und veröffentlicht.
+3
+Jede Person, die sich durch die Bereinigung in ihren Rechten verletzt sieht, kann beim Grundbuch- und Vermessungsamt innert 30 Tagen seit der Veröffentlichung schriftlich und begründet Einsprache
+erheben. Dieses prüft die materiellen Voraussetzungen für eine Bereinigung erneut und entscheidet, ob dem Einspruch stattzugeben ist.
+4
+Kommt das Grundbuch- und Vermessungsamt zum Schluss, dass die
+Einsprache abzuweisen ist, so teilt es der berechtigten Person mit,
+dass es die Bereinigung vornehmen werde, wenn sie nicht innert 30
+Tagen beim Gericht auf Feststellung klagt, dass der Eintrag (die Eintragungen) eine rechtliche Bedeutung hat (haben).
+5
+Das Grundbuch- und Vermessungsamt nimmt die Bereinigung vor,
+wenn innert 30 Tagen seit der Veröffentlichung keine Einsprache erhoben wurde.
+1
+
+§ 7. 15)
 
 Veröffentlichungen
 
@@ -157,42 +234,56 @@ b)
 Bei Miteigentum den Anteil und bei Stockwerkeigentum die
 Wertquote;
 c)
-Die Namen und den Wohnort oder den Sitz der Personen, die
-das Eigentum veräussern, und derjenigen, die es erwerben.
+Die Namen und den Wohnort oder den Sitz der Personen,
+die das Eigentum veräussern, und derjenigen, die es erwerben.
 3
 Auf die Veröffentlichung des Erwerbs kleiner Flächen sowie geringfügiger Anteile und Wertquoten kann verzichtet werden.
 1
 
-§ 8.
+§ 8. 16)
 
 Ausstellen von Schuldbriefen
 
-Die Ausstellung eines Schuldbriefes erfolgt nach den Bestimmungen
-des Art. 53 GBV. Insbesondere beschränken sich die Angaben betreffend vorgehende und gleichrangige Belastungen auf den Inhalt gemäss Art. 53 Abs. 6 GBV. Für allfällige andere vorgehende Belastungen wird im Schuldbrief auf den Grundbucheintrag verwiesen.
+Die Ausstellung eines Papier-Schuldbriefes erfolgt nach der Bestimmung des Art. 144 GBV. Insbesondere beschränken sich die Angaben
+betreffend vorgehende und gleichrangige Belastungen auf den Inhalt
+gemäss Art. 144 Abs. 6 GBV. Für allfällige andere vorgehende Belastungen wird im Schuldbrief auf den Grundbucheintrag verwiesen.
 1
 
-7)
-
+§ 6c eingefügt durch RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
 § 7 in der Fassung des RRB vom 8. 8. 2006 (wirksam seit 21. 10. 2006).
+16)
+§ 8 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+14)
+15)
 
-3
+4
+
+Grundbuchverordnung
 
 214.310
 
-Sachenrecht
-
-Die Zins-, Abzahlungs- und Kündigungsbestimmungen können in einer separaten Vereinbarung zwischen Gläubigerschaft und Schuldnerschaft festgehalten werden. Im Schuldbrief wird lediglich auf diese
-Vereinbarung verwiesen. Sofern die Vereinbarung nichts anderes vorsieht, ist die Schuld vom Entstehungstag an vierteljährlich auf den 31.
-März, 30. Juni, 30. September und 31. Dezember gemäss Art. 73 OR
-zu verzinsen und in Abweichung von Art. 844 Abs. 1 ZGB unter Einhaltung einer dreimonatigen Kündigungsfrist jederzeit kündbar.
+Die Zins-, Abzahlungs- und Kündigungsbestimmungen können in einer separaten Vereinbarung zwischen Gläubigerschaft und Schuldnerschaft festgehalten werden. Im Schuldbrief wird auf diese Vereinbarung verwiesen. Sofern die Vereinbarung nichts anderes vorsieht,
+ist die Schuld vom Entstehungstag an vierteljährlich auf den 31. März,
+30. Juni, 30. September und 31. Dezember gemäss Art. 73 OR zu verzinsen und unter Einhaltung einer dreimonatigen Kündigungsfrist jederzeit kündbar.
+3
+Bei Register-Schuldbriefen wird auf das Bestehen einer solchen separaten Nebenvereinbarung im Grundbuch hingewiesen (Art. 846
+Abs. 2 ZGB i.V.m. Art. 106 Abs. 1 GBV).
 2
 
-§ 9.
+§ 9. 17)
 
 Begründung von Stockwerkeigentum vor Gebäudeerstellung oder Umbau
 
-Für die Ausstellung der in den Art. 33b und 33c GBV vorgesehenen
-amtlichen Bestätigung, sowie zur Anzeige der mit den Aufteilungsplänen übereinstimmenden Fertigstellung oder des Umbaus des Gebäudes, ist das Bauinspektorat zuständig.
+Für die Ausstellung der in den Art. 68 und 69 GBV vorgesehenen
+amtlichen Bestätigung sowie zur Anzeige der mit den Aufteilungsplänen übereinstimmenden Fertigstellung oder des Umbaus des Gebäudes ist das Bau- und Gastgewerbeinspektorat zuständig.
+1
+
+§ 9a. 18)
+
+Aufteilungspläne
+
+Die Aufteilungspläne gemäss Art. 68 GBV müssen im DIN-Format
+A4 oder A3 eingereicht werden.
 1
 
 § 10.
@@ -202,16 +293,50 @@ Eintragung von Dienstbarkeiten und Grundlasten
 Dienstbarkeiten und Grundlasten werden mit einem Stichwort im
 Hauptbuch eingetragen. Ebenfalls als Hauptbucheintrag gilt die sogenannte «wörtliche Fassung». Diese umfasst den von den Parteien festgesetzten, dinglichen Teil der Eintragung.
 2
-Die örtliche Begrenzung einer Dienstbarkeit ist durch einen amtlichen Servitutplan festzulegen, sofern sich diese nicht aus einer einfachen und eindeutigen Umschreibung ergibt. Dienstbarkeiten, die zur
-Sicherung von Leitungen oder Einrichtungen der öffentlichen Verund Entsorgung errichtet werden oder an denen ein anderes öffentliches Interesse besteht, sind immer in einem amtlichen Servitutplan
-darzustellen.
+Beschränkt sich die Ausübung einer Dienstbarkeit auf einen Teil des
+Grundstücks und ist die örtliche Lage im Rechtsgrundausweis nicht
+genügend bestimmbar umschrieben, ist sie in einem Plan darzustellen
+(Art. 732 Abs. 2 ZGB). 19)
+2bis
+Wird für die Darstellung der Lage kein amtlicher Servitutplan eingereicht, muss der Plan mindestens folgende Voraussetzungen erfüllen: 20)
+a)
+DIN-Format A4 oder A3
+b)
+aktuelle Parzellengrenzen und Grundstücksnummern
+c)
+kleinster Massstab 1:1'000
+d)
+Plandatum
+e)
+Unterschrift der Parteien.
 3
-Eine unwesentliche Grenzverschiebung oder die Vereinigung eines
-Grundstücks mit einem Landabschnitt, welcher in einem späteren
-Zeitpunkt nicht als selbständiges Grundstück abgetrennt werden
-kann, gelten nicht als Mehrbelastung im Sinne von Art. 91 Abs. 2 und
-3 GBV.
+… 21)
 1
+
+§ 9 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+§ 9a eingefügt durch RRB vom 18. 12 2012 (wirksam seit 23. 2. 2013).
+§ 10 Abs. 2 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2.
+2013).
+20)
+§ 10 Abs. 2bis eingefügt durch RRB vom 18. 12. 2012 (wirksam seit 23. 2.
+2013).
+21)
+§ 10 Abs. 3 aufgehoben durch RRB vom 18. 12. 2012 (wirksam seit 23. 2.
+2013).
+17)
+18)
+19)
+
+5
+
+214.310
+
+Sachenrecht
+
+Einschränkungen von Dienstbarkeitsrechten können im Rahmen einer Flächenmutation bereinigt werden, wenn die Einschränkung
+durch eine redaktionelle Ergänzung der wörtlichen Fassung der
+Dienstbarkeit umschrieben oder durch einen ergänzenden Plan dargestellt werden kann. 22)
+4
 
 § 11.
 
@@ -228,14 +353,7 @@ Vormerkung (Ausdehnung in Bezug auf Belastung, Berechtigung,
 Dauer oder auf den weiteren Inhalt) darf nur eingetragen werden,
 wenn die im Nachgang stehenden Berechtigten ihre Zustimmung
 (Rangrücktritt) dazu erteilen.
-1
-
 4
-
-Grundbuchverordnung
-
-214.310
-
 Handelt es sich beim belasteten Grundstück um eine Miteigentumsoder Stockwerkeigentumsparzelle, so gilt die gleiche Regelung auch
 in Bezug auf beschränkte dingliche Rechte und Vormerkungen auf
 dem gemeinschaftlichen Grundstück respektive den gemeinschaftlichen Grundstücken.
@@ -243,7 +361,7 @@ dem gemeinschaftlichen Grundstück respektive den gemeinschaftlichen Grundstück
 Können die erforderlichen Rangrücktrittserklärungen nicht beigebracht werden, so sind neue Rechte zu begründen.
 6
 Eine Grundbuchanmeldung wird abgewiesen, wenn durch sie unklare Rangverhältnisse entstehen.
-4
+1
 
 § 12.
 
@@ -269,20 +387,37 @@ Rechtswirkung des EDV-Grundbuchs
 Das EDV-Grundbuch ersetzt die bisherigen kantonalen Eintragungsformen und die Führung des Grundbuchs auf Papier. Den Eintragungen im EDV-Grundbuch kommt volle Grundbuchwirkung zu.
 1
 
+22)
+
+6
+
+§ 10 Abs. 4 beigefügt durch RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+
+Grundbuchverordnung
+
 § 15.
+
+214.310
 
 Auswertungen aus dem Datenbestand
 
 Folgende Auswertungen aus dem Datenbestand können einzeln
 oder als Listen erstellt werden:
-Die Liste der
-– Grundstücke;
-– Eigentümer und Eigentümerinnen;
-– provisorischen Eigentümer und Eigentümerinnen;
-– Gläubiger und Gläubigerinnen;
-– Schuldner und Schuldnerinnen;
-– übrigen Berechtigten;
-– Gebäude und Strassen.
+Die Liste der 23)
+a)
+Grundstücke;
+b)
+Eigentümer und Eigentümerinnen;
+c)
+provisorischen Eigentümer und Eigentümerinnen;
+d)
+Gläubiger und Gläubigerinnen;
+e)
+Schuldner und Schuldnerinnen;
+f)
+übrigen Berechtigten;
+g)
+Gebäude und Strassen.
 2
 Das Grundbuch- und Vermessungsamt kann bei Bedarf weitere
 Auswertungen vornehmen
@@ -296,12 +431,7 @@ Das Grundbuch- und Vermessungsamt meldet wesentliche Änderungen des EDV-Grundbu
 Grundbuch- und Bodenrecht.
 1
 
-5
-
-214.310
 § 17.
-
-Sachenrecht
 
 Datenbezug
 
@@ -309,34 +439,23 @@ Im Rahmen der Datenschutzgesetzgebung kann das Grundbuchund Vermessungsamt auf d
 Daten von andern Informationssystemen beziehen.
 1
 
-§ 18.
+§ 18. 24)
 
 Datenzugriff durch Dritte
 
 Personen und Behörden, welche nicht mit der Grundbuchführung
-betraut sind, kann unter Einhaltung der Voraussetzungen des Gesetzes über die Information und den Datenschutz (Informations- und
-Datenschutzgesetz) vom 9. Juni 2010 durch das Grundbuch- und Vermessungsamt ein direkter Zugriff auf die Daten des Hauptbuches
-gewährt werden. Ein Online-Zugriffsrecht kann auf Gesuch erteilt
-werden an: 8)
+betraut sind, kann nach Genehmigung der kantonalen Datenschutzaufsichtsstelle durch das Grundbuch- und Vermessungsamt ein direkter Zugriff gewährt werden. Die Zugriffsberechtigung sowie die Einzelheiten des Verfahrens richten sich nach den Vorschriften der Art.
+28 bis 30 GVB.
 a)
-Urkundspersonen und Steuerbehörden auf die Daten, die sie
-zur Erfüllung ihrer gesetzlichen Aufgaben benötigen;
+…
 b)
-andere Behörden auf beschreibende Daten und die Eigentumsverhältnisse, wenn sie diese Daten zur Erfüllung ihrer gesetzlichen Aufgaben benötigen. Weitergehende Zugriffsberechtigungen aufgrund des kantonalen öffentlichen Rechts
-bleiben vorbehalten;
+…
 c)
-die Eigentümerinnen und Eigentümer, sowie diejenigen Personen auf Daten derjenigen Grundstücke, an denen ihnen
-Rechte zustehen.
+…
 2
-Jede Abfrage durch eine Person, die einen direkten oder mittelbaren
-Zugriff hat, wird automatisch aufgezeichnet und kann während fünf
-Jahren abgerufen werden (Art. 111m Abs. 3 GBV). Ein Verstoss gegen die Auflagen der Zugriffsbewilligung oder der Missbrauch der
-Daten hat den sofortigen Entzug der Bewilligung zur Folge.
+…
 3
-Bei direktem Zugriff mit Informatikmitteln muss sich der Benützer
-oder die Benützerin selber Klarheit über Aktualität, Qualität und
-Vollständigkeit verschaffen und bei Bedarf Bescheinigungen über die
-Richtigkeit (Beglaubigungen) einholen.
+…
 1
 
 § 19.
@@ -347,16 +466,17 @@ Für die Datensicherheit und den Datenschutz sind die vom Regierungsrat erlassen
 Bestimmungen der eidgenössischen und kantonalen Datenschutzgesetzgebung.
 1
 
-8)
+Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder
+-buchstaben.
+24)
+§ 18 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+23)
 
-6
-
-§ 18 Abs. 1 in der Fassung von § 33 Ziff. 5 der Informations- und Daten schutzverordnung (IDV) vom 9. 8. 2011 (wirksam seit 1. 1. 2012, SG
-153.270).
-
-Grundbuchverordnung
+7
 
 214.310
+
+Sachenrecht
 
 D. Übergangsbestimmungen
 § 20.
@@ -409,19 +529,20 @@ Die Überführung der Grundstücke in das EDV-Grundbuch bildet
 die Grundlage für die Einführung des eidgenössischen Grundbuchs.
 2
 Sind in einer Sektion alle Grundstücke in das EDV-Grundbuch
-überführt worden, so beschliesst das Justizdepartement die Inkraftsetzung des eidgenössischen Grundbuchs und veröffentlicht den Beschluss im Kantonsblatt 9)
+überführt worden, so beschliesst das Justizdepartement die Inkraftsetzung des eidgenössischen Grundbuchs und veröffentlicht den Beschluss im Kantonsblatt 25)
 1
 
-9)
+25)
+
+8
 
 § 23 Abs. 2: Einführung des eidgenössischen Grundbuchs per 15. 4. 2004 gemäss Beschluss des Justizdepartements vom 7. 4. 2006 (KtBl 2006 I 560).
 
-7
+Grundbuchverordnung
 
-214.310
 § 24.
 
-Sachenrecht
+214.310
 
 Aufhebung bisherigen Rechts
 
@@ -440,11 +561,11 @@ Wirksamkeit
 Diese Verordnung ist zu publizieren; sie bedarf der Genehmigung
 des Bundes.
 2
-Der Regierungsrat bestimmt den Zeitpunkt der Wirksamkeit. 10)
+Der Regierungsrat bestimmt den Zeitpunkt der Wirksamkeit. 26)
 1
 
-10)
-
-8
+26)
 
 Wirksam seit 15. 4. 2004.
+
+9
