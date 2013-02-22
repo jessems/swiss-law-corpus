@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "214.310"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2013-02-22"
-source: "https://www.lexfind.ch/tolv/19079/de"
+version: "2013-02-23"
+source: "https://www.lexfind.ch/tolv/19081/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4427"
 format: "pdf"
 ---
@@ -445,7 +445,7 @@ Datenzugriff durch Dritte
 
 Personen und Behörden, welche nicht mit der Grundbuchführung
 betraut sind, kann nach Genehmigung der kantonalen Datenschutzaufsichtsstelle durch das Grundbuch- und Vermessungsamt ein direkter Zugriff gewährt werden. Die Zugriffsberechtigung sowie die Einzelheiten des Verfahrens richten sich nach den Vorschriften der Art.
-28 bis 30 GVB.
+28 bis 30 GBV 25).
 a)
 …
 b)
@@ -468,9 +468,12 @@ Bestimmungen der eidgenössischen und kantonalen Datenschutzgesetzgebung.
 
 Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder
 -buchstaben.
-24)
 § 18 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+25)
+§ 18: Abkürzung redaktionell berichtigt.
 23)
+
+24)
 
 7
 
@@ -529,10 +532,10 @@ Die Überführung der Grundstücke in das EDV-Grundbuch bildet
 die Grundlage für die Einführung des eidgenössischen Grundbuchs.
 2
 Sind in einer Sektion alle Grundstücke in das EDV-Grundbuch
-überführt worden, so beschliesst das Justizdepartement die Inkraftsetzung des eidgenössischen Grundbuchs und veröffentlicht den Beschluss im Kantonsblatt 25)
+überführt worden, so beschliesst das Justizdepartement die Inkraftsetzung des eidgenössischen Grundbuchs und veröffentlicht den Beschluss im Kantonsblatt 26)
 1
 
-25)
+26)
 
 8
 
@@ -561,10 +564,10 @@ Wirksamkeit
 Diese Verordnung ist zu publizieren; sie bedarf der Genehmigung
 des Bundes.
 2
-Der Regierungsrat bestimmt den Zeitpunkt der Wirksamkeit. 26)
+Der Regierungsrat bestimmt den Zeitpunkt der Wirksamkeit. 27)
 1
 
-26)
+27)
 
 Wirksam seit 15. 4. 2004.
 
