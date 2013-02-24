@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2013-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130221/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130221-it-pdf-a.pdf"
+version: "2013-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130225/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130225-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 21 febbraio 2013)
+del 16 maggio 2007 (Stato 25 febbraio 2013)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -222,7 +222,7 @@ Regolamento (UE) n. 206/2010 della Commissione, del
 loro parti autorizzati a introdurre nell’Unione europea determinati animali e carni fresche e che definisce le condizioni di
 certificazione veterinaria, GU L 73 del 20.3.2010, pag. 1;
 modificato in ultimo dal regolamento di esecuzione
-(UE) n. 71/2013, GU L 26 del 26.1.2013, pag. 7.
+(UE) n. 102/2013, GU L 34 del 5.2.2013, pag. 4.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una delle
@@ -248,24 +248,25 @@ nonché i modelli dei certificati per le importazioni da paesi
 terzi di prodotti a base di carne e stomaci, vesciche e intestini
 trattati destinati al consumo umano e abroga la decisione
 2005/432/CE, GU L 312 del 30.11.2007, pag. 49;
+modificata in ultimo dal regolamento di esecuzione
+(UE) n. 88/2013, GU L 32 del 1.2.2013, pag. 8.
+Decisione 2007/453/CE della Commissione, del
+29 giugno 2007, che fissa la qualifica sanitaria con riguardo
+alla BSE di uno Stato membro, di un paese terzo o di una delle
 
 18
 
 4
 
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFV del 9 nov. 2010 (RU 2010 5097).
-Aggiornato dai n. I delle O dell’UFV del 25 nov. 2010 (RU 2010 5541), del 25 mag. 2011
-(RU 2011 2337), del 3 ago. 2011 (2011 3729), del 19 ott. 2011 (RU 2011 4597), del 10
-nov. 2011 (RU 2011 5041), del 29 dic. 2011 (RU 2012 375), del 16 gen. 2012 (RU 2012
-461), dal n. II dell’O del DFI del 13 feb. 2012 (RU 2012 807), dai n. I delle O dell’UFV
-del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), dell’11 giu. 2012
-(RU 2012 3469), del 27 giu. 2012 (RU 2012 3795), del 21 ago. 2012 (RU 2012 4491), del
-3 set. 2012 (RU 2012 4609), del 4 ott. 2012 (RU 2012 5429), del 24 ott. 2012 (RU 2012
-5831), del 31 ott. 2012 (RU 2012 6011), del 19 nov. 2012 (RU 2012 6435), del 16 nov.
-2012 (RU 2012 6439), del 29 nov. 2012 (RU 2012 6883), del 20 nov. 2012
-(RU 2012 6603), del 17 dic. 2012 (RU 2013 49), del 12 dic. 2012 (RU 2012 7179), dal n.
-I cpv. 1 dell’O dell’UFV del 5 feb. 2013 (RU 2013 681) e dal n. I dell’O dell’UFV del
-19 feb. 2013, in vigore dal 21 feb. 2013 (RU 2013 687).
+Aggiornato dai n. I delle O dell’UFV del 29 dic. 2011 (RU 2012 375), del 16 gen. 2012
+(RU 2012 461), dal n. II dell’O del DFI del 13 feb. 2012 (RU 2012 807), dai n. I delle O
+dell’UFV del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), dell’11
+giu. 2012 (RU 2012 3469), del 27 giu. 2012 (RU 2012 3795), del 4 ott. 2012 (RU 2012
+5429), del 31 ott. 2012 (RU 2012 6011), del 19 nov. 2012 (RU 2012 6435), del 16 nov.
+2012 (RU 2012 6439), del 20 nov. 2012 (RU 2012 6603), del 29 nov. 2012 (RU 2012
+6883), del 12 dic. 2012 (RU 2012 7179), del 5 feb. 2013 (RU 2013 681) e del 19 feb.
+2013, in vigore dal 25 feb. 2013 (RU 2013 687).
 
 916.443.106
 
@@ -275,11 +276,6 @@ Categoria
 
 Testo normativo dell’UE
 
-modificata in ultimo dal regolamento di esecuzione
-(UE) n. 88/2013, GU L 32 del 1.2.2013, pag. 8.
-Decisione 2007/453/CE della Commissione, del
-29 giugno 2007, che fissa la qualifica sanitaria con riguardo
-alla BSE di uno Stato membro, di un paese terzo o di una delle
 loro regioni sulla base del loro rischio di BSE, GU L 172 del
 30.6.2007, pag. 84;
 modificata in ultimo dalla decisione di esecuzione
@@ -336,19 +332,19 @@ le disposizioni per la certificazione veterinaria relative
 all’importazione di embrioni di bovini nella Comunità e
 che abroga la decisione 2005/217/CE, GU L 57 del 28.2.2006,
 pag. 19;
+modificata in ultimo dalla decisione di esecuzione
+2012/414/UE, GU L 194 del 21.7.2012, pag. 12.
 
 5
 
 916.443.106
 
-Categoria
-
 Agricoltura
+
+Categoria
 
 Testo normativo dell’UE
 
-modificata in ultimo dalla decisione di esecuzione
-2012/414/UE, GU L 194 del 21.7.2012, pag. 12.
 6. sperma di animali domestici della specie bovina
 
 Decisione di esecuzione 2011/630/UE della Commissione, del
@@ -418,6 +414,8 @@ Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
+modificata in ultimo dalla decisione di esecuzione
+2012/302/UE, GU L 152 del 13.6.2012, pag. 42.
 
 6
 
@@ -429,8 +427,6 @@ Categoria
 
 Testo normativo dell’UE
 
-modificata in ultimo dalla decisione di esecuzione
-2012/302/UE, GU L 152 del 13.6.2012, pag. 42.
 12. lumache, cosce di rana,
 gelatina, miele e pappa reale
 destinati al consumo umano
@@ -487,23 +483,23 @@ nell’Unione europea di latte crudo e prodotti a base di latte
 destinati al consumo umano, GU L 175 del 10.7.2010, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 957/2012, GU L 287 del 18.10.2012, pag. 5.
-
-7
-
-916.443.106
-
-Categoria
-
-Agricoltura
-
-Testo normativo dell’UE
-
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata in ultimo dalla decisione di esecuzione
 2012/302/UE, GU L 152 del 13.6.2012, pag. 42.
+
+7
+
+916.443.106
+
+Agricoltura
+
+Categoria
+
+Testo normativo dell’UE
+
 15. pesci, molluschi, crostacei d’acquacoltura, prodotti
 di questi animali e animali
 acquatici ornamentali
@@ -720,12 +716,11 @@ determinati animali e carni fresche e che definisce le
 condizioni di certificazione veterinaria, GU L 73 del 20.3.2010,
 pag. 1;
 modificato in ultimo dal regolamento di esecuzione
-(UE) n. 71/2013, GU L 26 del 26.1.2013, pag. 7.
+(UE) n. 102/2013, GU L 34 del 5. 2.2013, pag. 4.
 Decisione 2005/290/CE della Commissione, del 4 aprile 2005,
 che stabilisce certificati semplificati per l’importazione di
 sperma della specie bovina e di carni fresche della specie
-porcina provenienti dal Canada e recante modifica della
-decisione 2004/639/CE, GU L 93 del 12.4.2005, pag. 34;
+porcina provenienti dal Canada e recante modifica della decisione 2004/639/CE, GU L 93 del 12.4.2005, pag. 34;
 modificata in ultimo dalla decisione di esecuzione
 2011/630/UE, GU L 247 del 24.9.2011, pag. 32.
 2. equidi
@@ -1427,20 +1422,13 @@ n. 142/2011.
 non destinati al consumo umano, da utilizzare come mangimi o
 per usi esterni alla catena dei mangimi secondo l’allegato XV
 del regolamento (UE) n. 142/2011
-7. Modello di dichiarazione 16 per la dichiarazione
-dell’importatore per la spedizione di ossa e prodotti a base di
-ossa (esclusa la farina di ossa), corna e prodotti a base di corna
-(esclusa la farina di corna) o zoccoli e prodotti a base di zoccoli
-(esclusa la farina di zoccoli) da non utilizzare come materie
-prime per mangimi, fertilizzanti organici o ammendanti secondo
+
 20
 21
 
 valido dal
 
 valido fino al
-
-4.3.2011
 
 4.3.2011
 
@@ -1470,6 +1458,12 @@ n. 1063/2012, GU L 314 del 14.11.2012, pag. 5.
 
 Fonte
 
+7. Modello di dichiarazione 16 per la dichiarazione
+dell’importatore per la spedizione di ossa e prodotti a base di
+ossa (esclusa la farina di ossa), corna e prodotti a base di corna
+(esclusa la farina di corna) o zoccoli e prodotti a base di zoccoli
+(esclusa la farina di zoccoli) da non utilizzare come materie
+prime per mangimi, fertilizzanti organici o ammendanti secondo
 l’allegato XV del regolamento (UE) n. 142/2011.
 8. Certificato 18 per la spedizione o il transito di corna e prodotti
 a base di corna, esclusa la farina di corna, e zoccoli e prodotti
@@ -1482,6 +1476,8 @@ l’allegato XV del regolamento (UE) n. 142/2011.
 Agricoltura
 
 valido dal
+
+4.3.2011
 
 4.3.2011
 

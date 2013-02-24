@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2013-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130221/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130221-de-pdf-a.pdf"
+version: "2013-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130225/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130225-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 21. Februar 2013)
+vom 16. Mai 2007 (Stand am 25. Februar 2013)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -204,12 +204,10 @@ Kategorie
 
 EU-Erlass
 
-1. lebende Paarhufer, Unpaarhufer (ohne Equiden)
-und Rüsseltiere; frisches
-Fleisch von Paarhufern,
-Unpaarhufern, Equiden und
-Rüsseltieren; Bienen und
-Hummeln
+1. lebende Paarhufer,
+Unpaarhufer (ohne Equiden) und Rüsseltiere;
+frisches Fleisch von Paarhufern, Unpaarhufern, Equiden und Rüsseltieren;
+Bienen und Hummeln
 
 Verordnung (EU) Nr. 206/2010 der Kommission vom
 12. März 2010 zur Erstellung von Listen der Drittländer,
@@ -217,7 +215,7 @@ Gebiete und Teile davon, aus denen das Verbringen bestimmter Tiere und bestimmte
 Union zulässig ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 73 vom 20.3.2010, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 71/2013, ABl. L 26 vom 26.1.2013, S. 7.
+Nr. 102/2013, ABl. L 34 vom 5.2.2013, S. 4.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
 BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
@@ -246,20 +244,15 @@ Drittländern sowie zur Aufhebung der Entscheidung
 
 4
 
-Fassung gemäss Ziff. I Abs. 1 der V des BVET vom 9. Nov. 2010 (AS 2010 5097). Bereinigt gemäss Ziff. I der V des BVET vom 2. März 2011 (AS 2011 947), vom 25. Mai
-2011 (AS 2011 2337), vom 3. Aug. 2011 (AS 2011 3729), vom 17. Okt. 2011 (AS 2011
-4595), vom 19. Okt. 2011 (AS 2011 4597), vom 10. Nov. 2011 (AS 2011 5041), vom 29.
-Dez. 2011 (AS 2012 375), vom 16. Jan. 2012 (AS 2012 461), Ziff. II der V des EDI vom
-13. Febr. 2012 (AS 2012 807), Ziff. I der V des BVET vom 29. März 2012 (AS 2012
-1607), vom 16. Mai 2012 (AS 2012 2857), vom 11. Juni 2012 (AS 2012 3469), vom 27.
-Juni 2012 (AS 2012 3795), vom 21. Aug. 2012 (AS 2012 4491), vom 13. Aug. 2012 (AS
-2012 4349), vom 3. Sept. 2012 (AS 2012 4609), vom 4. Okt. 2012 (AS 2012 5429), vom
-24. Okt. 2012 (AS 2012 5831), vom 31. Okt. 2012 (AS 2012 6011), vom 19. Nov. 2012
-(AS 2012 6435), vom 16. Nov. 2012 (AS 2012 6439), vom 29. Nov. 2012 (AS 2012
-6883), vom 20. Nov. 2012 (AS 2012 6603), vom 17. Dez. 2012 (AS 2013 49), vom 12.
-Dez. 2012 (AS 2012 7179), Ziff. I Abs. 1 der V des BVET vom 5. Febr. 2013 (AS 2013
-681) und Ziff. I der V des BVET vom 19. Febr. 2013, in Kraft seit 21. Febr. 2013 (AS
-2013 687).
+Fassung gemäss Ziff. I Abs. 1 der V des BVET vom 9. Nov. 2010 (AS 2010 5097). Bereinigt gemäss Ziff. I der V des BVET vom 29. Dez. 2011 (AS 2012 375), vom 16. Jan.
+2012 (AS 2012 461), Ziff. II der V des EDI vom 13. Febr. 2012 (AS 2012 807), Ziff. I der
+V des BVET vom 29. März 2012 (AS 2012 1607), vom 16. Mai 2012 (AS 2012 2857),
+vom 11. Juni 2012 (AS 2012 3469), vom 27. Juni 2012 (AS 2012 3795), vom 4. Okt.
+2012 (AS 2012 5429), vom 31. Okt. 2012 (AS 2012 6011), vom 19. Nov. 2012 (AS 2012
+6435), vom 16. Nov. 2012 (AS 2012 6439), vom 29. Nov. 2012 (AS 2012 6883), vom 20.
+Nov. 2012 (AS 2012 6603), vom 12. Dez. 2012 (AS 2012 7179), Ziff. I Abs. 1 der V des
+BVET vom 5. Febr. 2013 (AS 2013 681) und Ziff. I der V des BVET vom 19. Febr. 2013,
+in Kraft seit 25. Febr. 2013 (AS 2013 687).
 
 916.443.106
 
@@ -295,7 +288,9 @@ zuletzt geändert durch Durchführungsbeschluss 2012/532/EU,
 ABl. L 264 vom 29.9.2012, S. 15.
 
 4. Geflügel; Eintagsküken;
-Bruteier; spezifiziert pathogenfreie Eier; Fleisch, Hackfleisch und Separatorenfleisch von Geflügel,
+Bruteier; spezifiziert
+pathogenfreie Eier; Fleisch,
+Hackfleisch und Separatorenfleisch von Geflügel,
 einschliesslich Laufvögeln
 und Wildgeflügel; Eier und
 Eiprodukte
@@ -379,9 +374,9 @@ Schweinen zulassen, Fassung gemäss ABl. L 206 vom
 Geflügel
 
 Verordnung (EG) Nr. 318/2007 der Kommission vom
-23. März 2007 zur Festlegung der Veterinärbedingungen für
-die Einfuhr bestimmter Vogelarten in die Gemeinschaft sowie
-der dafür geltenden Quarantänebedingungen, ABl. L 84 vom
+23. März 2007 zur Festlegung der Veterinärbedingungen für die
+Einfuhr bestimmter Vogelarten in die Gemeinschaft sowie der
+dafür geltenden Quarantänebedingungen, ABl. L 84 vom
 24.3.2007, S. 7;
 zuletzt geändert durch Durchführungsverordnung (EU)
 Nr. 390/2012, ABl. L 121 vom 8.5.2012, S. 18.
@@ -652,9 +647,9 @@ Nr. 1069/2009 des Europäischen Parlaments und des Rates mit
 Hygienevorschriften für nicht für den menschlichen Verzehr
 bestimmte tierische Nebenprodukte sowie zur Durchführung
 der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter
-gemäss der genannten Richtlinie von Veterinärkontrollen an
-der Grenze befreiter Proben und Waren, ABl. L 54 vom
-26.2.2011, S. 1;
+gemäss der genannten Richtlinie von Veterinärkontrollen an der
+Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011,
+S. 1;
 zuletzt geändert durch Verordnung (EU) Nr. 1063/2012,
 ABl. L 314 vom 14.11.2012, S. 5.
 
@@ -706,7 +701,7 @@ bestimmter Tiere und bestimmten frischen Fleisches in die
 Europäische Union zulässig ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 73 vom
 20.3.2010, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 71/2013, ABl. L 26 vom 26.1.2013, S. 7.
+Nr. 102/2013, ABl. L 34 vom 5.2.2013, S. 4.
 Entscheidung 2005/290/EG der Kommission vom
 4. April 2005 über vereinfachte Veterinärbescheinigungen für
 die Einfuhr von Rindersperma und frischem Schweinefleisch
@@ -801,9 +796,8 @@ Verordnung (EG) Nr. 798/2008 der Kommission vom
 8. August 2008 zur Erstellung einer Liste von Drittländern,
 Gebieten, Zonen und Kompartimenten, aus denen die Einfuhr
 von Geflügel und Geflügelerzeugnissen in die Gemeinschaft
-und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
-zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
-ABl. L 226 vom 23.8.2008, S. 1;
+und ihre Durchfuhr durch die Gemeinschaft zugelassen ist,
+und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
 Nr. 88/2013, ABl. L 32 vom 1.2.2013, S. 8.
 Entscheidung 2009/494/EG der Kommission vom
@@ -1190,8 +1184,7 @@ China eingeführte Erzeugnisse tierischen Ursprungs,
 ABl. L 348 vom 21.12.2002, S. 154;
 zuletzt geändert durch Durchführungsbeschluss 2012/482/EU,
 ABl. L 226 vom 22.8.2012, S. 5.
-Durchführungsverordnung (EU) Nr. 996/2012 der Kommission
-vom 26. Oktober 2012 mit besonderen Bedingungen für die
+Durchführungsverordnung (EU) Nr. 996/2012 der Kommission vom 26. Oktober 2012 mit besonderen Bedingungen für die
 Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder
 Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung der Durchführungsverordnung (EU)
 Nr. 284/2012, ABl. L 299 vom 27.10.2012, S. 31.
@@ -1337,8 +1330,9 @@ Equiden aus Mexiko, Fassung gemäss ABl. L 19 vom
 Katzen
 
 Entscheidung 2006/146/EG der Kommission vom
-21. Februar 2006 über Schutzmassnahmen gegenüber Flughunden, Hunden und Katzen mit Herkunft aus Malaysia (Halbinsel) und Australien, Fassung gemäss ABl. L 55 vom 25.2.2006,
-S. 44.
+21. Februar 2006 über Schutzmassnahmen gegenüber Flughunden, Hunden und Katzen mit Herkunft aus Malaysia
+(Halbinsel) und Australien, Fassung gemäss ABl. L 55 vom
+25.2.2006, S. 44.
 
 20
 
