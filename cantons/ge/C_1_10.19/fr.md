@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.19"
 title: "Règlement sur les conseils d'établissement"
 lang: "fr"
-version: "2012-02-15"
-source: "https://www.lexfind.ch/tolv/179143/fr"
+version: "2013-02-27"
+source: "https://www.lexfind.ch/tolv/179144/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31771"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ arrête :
 
 Chapitre I Rôle et composition
 Art. 1 Principe
-1 Dans le but de renforcer la cohérence générale de l'action éducative menée en faveur des élèves, en promouvant le partenariat avec les parents et l'ouverture sur la collectivité
-locale, un conseil est constitué dans chaque établissement scolaire de l'enseignement primaire et secondaire I et II.
+1 Dans le but derenforcer la cohérence générale de l'action éducative menée en faveur des élèves, en promouvant le partenariat avec les parents et l'ouverture sur la collectivité locale,
+un conseil est constitué dans chaque établissement scolaire de l'enseignement primaire et secondaire I et II.
 2 Est considéré comme établissement tout bâtiment ou regroupement de bâtiments scolaires placés sous l’autorité d’une même direction.
 3 Lorsque la situation géographique des bâtiments de l'établissement le rend nécessaire, le département de l'instruction publique, de la culture et du sport (ci-après : département) peut
 autoriser à titre exceptionnel la constitution de plusieurs conseils pour le même établissement.(2)
@@ -69,7 +69,7 @@ Chapitre II Elections et fonctionnement
 Art. 4 (2) Elections
 1 Le département fixe les modalités d'élection des membres du conseil d’établissement figurant à l'article 3, alinéa 1, lettres b à d, ainsi que les dispositions concernant leur
 remplacement en cas d'absence ponctuelle ou de démission en cours de mandat.
-2 Les élections se déroulent dans le courant du printemps :
+2 Les élections se déroulent en principe au printemps : (3)
 1° tous les 4 ans dans l'enseignement primaire;
 2° tous les 3 ans au cycle d'orientation et dans l'enseignement postobligatoire.
 Art. 5 Fonctionnement
@@ -80,7 +80,7 @@ responsable légale est nécessaire pour les élèves mineurs. Les personnes qui
 catégories de membres permanents est présente.(2)
 4 Chaque catégorie de membres permanents dispose d’une voix. Chaque membre se prononce au nom de la catégorie qu'il représente. A défaut de consensus, le conseil statue à la
 majorité des voix. (2)
-5 Le conseil d'établissement porte l’ordre du jour ainsi que le résumé des séances du conseil à la connaissance de la direction générale concernée, de l’ensemble des parents d’élèves,
+5 Le conseil d'établissement portel’ordre du jour ainsi que le résumé des séances du conseil à la connaissance de la direction générale concernée, de l’ensemble des parents d’élèves,
 des élèves, du personnel de l’établissement et, le cas échéant, des autres partenaires, invités ou associés.(2)
 6 Au cas où une mesure ou une action décidée par le conseil se révélerait inapplicable ou irréalisable, la directrice ou le directeur d'établissement peut s'y opposer. (2)
 7 Les directions générales de l'enseignement obligatoire et postobligatoire allouent un budget de fonctionnement à chaque conseil d'établissement. (2)
@@ -118,7 +118,12 @@ Entrée en vigueur
 18.05.2010
 15.02.2012
 
+20.02.2013
+
+27.02.2013
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 4/1, 6/1)
 2. n. : 1/3, 3/1g, ( d. : 5/1-6 >> 5/2-7) 5/1;
 n.t. : cons., 2, 3/1d, 3/1e, 3/1f, 3/2, 3/3, 3/4, 4
+3. n.t. : 4/2 phr. 1
