@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 15.03"
 title: "Règlement pour l’organisation du Conseil d’Etat de la République et canton de Genève"
 lang: "fr"
-version: "2010-12-02"
-source: "https://www.lexfind.ch/tolv/171792/fr"
+version: "2013-02-27"
+source: "https://www.lexfind.ch/tolv/171793/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31071"
 format: "pdf"
 ---
@@ -90,7 +90,7 @@ f) l’adoption d’un règlement ou d’un projet de loi.
 Art. 10 Communication gouvernementale
 1 Le président veille à la cohérence de la politique de communication du Conseil d’Etat.
 2 Il exprime l’avis du conseil sur les affaires de grande importance, préside les points presse et les conférences de presse du Conseil d’Etat.
-Art. 11 Surveillance de la Chancellerie d’Etat
+Art. 11 Surveillance de la chancellerie d’Etat
 Le président exerce la surveillance sur la chancellerie d’Etat.
 Art. 12 Surveillance de l’administration cantonale
 
@@ -243,10 +243,54 @@ Art. 35 Séance d’installation du nouveau Conseil d’Etat
 1 Immédiatement après avoir prêté serment à la cathédrale de Saint-Pierre, le Conseil d’Etat se rend solennellement dans la salle de ses séances à l’Hôtel de Ville.
 2 Il reçoit le serment du chancelier d’Etat et arrête les décisions prises par le Conseil d’Etat élu.
 
-Chapitre VIII Dispositions finales et transitoires
-Art. 36 Clause abrogatoire
+Chapitre VIII(3) Traités internationaux et conventions
+Art. 36(3) Approbation par le Conseil d'Etat
+Compétence générale
+
+1 Dans les limites des constitutions fédérale et cantonale, le Conseil d'Etat peut conclure sans approbation parlementaire les traités et conventions avec des collectivités publiques
+suisses ou étrangères lorsqu'une telle compétence lui est attribuée par une loi, un traité international, ou une convention approuvés par le Grand Conseil.
+2 Sauf disposition légale contraire, le Conseil d’Etat peut, en outre, conclure seul les traités et conventions si, cumulativement :
+a) ils ne contiennent pas de règles de droit ou des règles de droit qui ne sont que de portée mineure, en particulier parce qu'ils portent sur des objets de nature réglementaire;
+b) ils n'impliquent pas de nouvelles dépenses pour l'Etat de Genève qui, si elles figuraient dans un acte interne, nécessiteraient l'approbation du Grand Conseil.
+Compétence départementale et délégation
+
+3 Les départements peuvent conclure sans l'approbation du Conseil d'Etat les conventions qui ne contiennent aucune règle de droit et qui n'impliquent qu'une dépense unique ne
+dépassant pas 20 000 F.
+4 Pour le surplus, si la conclusion de l'accord relève de la seule compétence du Conseil d'Etat ou si une base légale formelle le prévoit, le Conseil d'Etat peut déléguer cette
+compétence au département par voie réglementaire aux conditions de l'article 2 de la loi sur l'exercice des compétences du Conseil d'Etat et l'organisation de l'administration, du 16
+septembre 1993.
+Préavis de la chancellerie d'Etat
+
+5 La direction des affaires juridiques de la chancellerie d'Etat donne un préavis systématique quant à la soumission ou non des accords à l'approbation du Grand Conseil et, s'agissant
+des accords ne nécessitant pas l'approbation parlementaire, quant à la compétence du Conseil d'Etat ou du département de les conclure.
+6 Le préavis précité peut être sollicité dès le stade de la négociation, mais au plus tard 15 jours avant l'inscription de l'objet à l'ordre du jour de la séance du Conseil d'Etat,
+
+respectivement au plus tard 15 jours avant la signature pressentie en cas d'accord relevant de la compétence départementale.
+Art. 37(3) Négociation
+1 Le département rapporteur informe le Conseil d'Etat, en faisant inscrire le point à l'ordre du jour en politiques générales conformément à l'article 22, alinéa 1, chiffre 8, de l'intention
+d'ouvrir des négociations avec une ou plusieurs collectivités publiques suisses ou étrangères en vue de la conclusion d'un accord.
+2 Le Conseil d'Etat se détermine quant à l'opportunité de l'accord envisagé et quant au cadre des négociations.
+3 Lorsque l'accord envisagé est de ceux qui nécessitent l'approbation du Grand Conseil, la consultation par le Conseil d'Etat de la commission des affaires communales, régionales et
+internationales en application de l'article 230A, alinéa 5, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, est réservée.
+4 La présente disposition ne s'applique pas aux accords que les départements peuvent conclure seuls en application de l'article 36, alinéas 3 et 4.
+Art. 38(3) Signature
+1 Avant d'être signé, tout traité ou convention de la compétence du Conseil d'Etat ou du Grand Conseil doit faire l'objet d'une décision du Conseil d'Etat autorisant la signature de l'acte,
+désignant le magistrat délégué à ces fins et précisant si l'acte requiert ou non l'approbation ultérieure du Grand Conseil.
+2 Le conseiller d'Etat délégué conformément à l'alinéa 1 signe le texte de l'accord.
+3 Si l'accord nécessite l'approbation ultérieure du Grand Conseil, le conseiller d'Etat délégué signe l'accord sous réserve de ratification.
+4 La présente disposition ne s'applique pas aux accords que les départements peuvent conclure seuls en application de l'article 36, alinéas 3 et 4.
+Art. 39(3) Publicité et recensement
+1 Les originaux des accords visés à l'article 38 comportant la signature de toutes les parties, ainsi que leurs annexes, doivent être transmis sans délai à la direction des affaires
+juridiques de la chancellerie d'Etat à des fins de recensement et de publication.
+2 Doit également être transmis à la chancellerie d'Etat, à ces mêmes fins, un exemplaire de tous les autres accords conclus par l'Etat de Genève avec une institution de droit public.
+Art. 40(3) Directive transversale
+Une directive transversale définit de manière détaillée la procédure interne à observer pour la conclusion, la transmission et la publication des accords soumis aux dispositions du
+présent chapitre.
+
+Chapitre IX(3) Dispositions finales et transitoires
+Art. 41(3) Clause abrogatoire
 Le règlement pour le Conseil d’Etat de la République et canton de Genève, du 15 octobre 1929, est abrogé.
-Art. 37 Entrée en vigueur
+Art. 42(3) Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
 RSG
@@ -267,10 +311,13 @@ Entrée en vigueur
 
 30.06.2010
 24.11.2010
+20.02.2013
 
 08.07.2010
 02.12.2010
+27.02.2013
 
 Modifications :
 1. n.t. : 22
 2. n. : 9/3, 9/4, 9A
+3. n. : (d. : chap. VIII >> chap. IX) chap. VIII, ( d. : 36 >> 41) 36, ( d. : 37 >> 42) 37, 38, 39, 40
