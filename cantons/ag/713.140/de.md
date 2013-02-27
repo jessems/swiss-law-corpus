@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.140"
 title: "Grossratsbeschluss über den kantonalen Richtplan"
 lang: "de"
-version: "2012-12-31"
-source: "https://www.lexfind.ch/tolv/5866/de"
+version: "2013-02-28"
+source: "https://www.lexfind.ch/tolv/5867/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1544"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 713.140
 
 Grossratsbeschluss über den kantonalen Richtplan
-Vom 20. September 2011 (Stand 31. Dezember 2012)
+Vom 20. September 2011 (Stand 28. Februar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 79 der Kantonsverfassung sowie § 9 Abs. 4 des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 1),
@@ -78,17 +78,16 @@ Veröffentlichung: 16. Dezember 2011
 
 2
 
-Anhang
-
 713.140
+Anhang 1) (Stand 28. Februar 2013)
 
-Anhang 1) (Stand 31. Dezember 2012)
-
-Anpassungen des Kantonalen Richtplans
+Anpassungen des kantonalen Richtplans
 AGS 2012/1-2
 AGS 2012/5-7
 AGS 2012/7-17
 AGS 2012/7-18
+AGS 2013/1-15
+AGS 2013/1-16
 
 1
 
