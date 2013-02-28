@@ -4,8 +4,8 @@ sr: "416.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1192_1192_1192"
 title: "Loi fédérale du 19 juin 1987 concernant l'attribution de bourses à des étudiants et artistes étrangers en Suisse"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1192_1192_1192/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1192_1192_1192-20130101-fr-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1192_1192_1192/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1192_1192_1192-20130301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ et artistes étrangers en Suisse
 
 416.2
 
-du 19 juin 1987 (Etat le 1er janvier 2013)
+du 19 juin 1987 (Etat le 1er mars 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 27quater, al. 2, de la constitution fédérale1;
-vu la compétence de la Confédération en matière de relations extérieures;
-vu le message du Conseil fédéral du 3 septembre 19862,
+vu l’art. 66 de la Constitution1,
+vu la compétence de la Confédération en matière de relations extérieures,
+vu le message du Conseil fédéral du 3 septembre 19862,3
 arrête:
 Art. 1
 
@@ -30,43 +30,66 @@ Buts
 
 a.
 
-D’offrir, au titre de la coopération au développement, à des étudiants et à des
+d’offrir, au titre de la coopération au développement, à des étudiants et à des
 jeunes scientifiques qui viennent de pays en développement la possibilité
 d’acquérir une formation supérieure ou de parfaire leur formation;
 
 b.
 
-D’offrir à des étudiants et à des jeunes scientifiques qui viennent de pays
+d’offrir à des étudiants et à des jeunes scientifiques qui viennent de pays
 industrialisés la possibilité de parfaire leur formation;
 
 c.
 
-De permettre à de jeunes artistes étrangers de parfaire leur formation.
+de permettre à de jeunes artistes étrangers de parfaire leur formation.
 
-2 La Confédération subventionne les cours préparatoires et les cours de langues orga-
+2 …4
 
-nisés pour les boursiers.
 Art. 2
 
 Moyens
 
-1 Les subsides fédéraux peuvent être versés sous la forme:
+1 Les contributions peuvent être versées sous la forme:5
 
 a.
 
-De bourses;
+de bourses;
 
 b.
 
-D’allocations pour dépenses spéciales;
+d’allocations pour dépenses spéciales;
 
-c.
+c.6 …
+2 Les bourses sont calculées de manière à couvrir les frais d’entretien des boursiers à
 
-De contributions pour les cours préparatoires et les cours de langues.
+l’endroit où ils acquièrent leur formation.7
+RO 1987 1192
+1
+RS 101
+2
+FF 1986 III 157
+3
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+1er mars 2013 (RO 2013 547; FF 2012 2857).
+4
+Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 547;
+FF 2012 2857).
+5
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+1er mars 2013 (RO 2013 547; FF 2012 2857).
+6
+Abrogée par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 547;
+FF 2012 2857).
+7
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+1er mars 2013 (RO 2013 547; FF 2012 2857).
 
-2 Les bourses sont calculées de manière à couvrir les frais d’entretien des boursiers
+1
 
-et, le cas échéant, de leur famille, à l’endroit où ils acquièrent leur formation.
+416.2
+
+Aides à la formation
+
 3 Le Conseil fédéral règle les modalités.
 
 Art. 3
@@ -76,19 +99,6 @@ Nouvelles bourses
 1 La Confédération accorde, pour chaque année de formation, un nombre déterminé
 
 de nouvelles bourses à l’intention de pays choisis.
-
-RO 1987 1192
-1
-[RO 1964 97]. Voir actuellement la Cst. du 18 avril 1999 (RS 101).
-2
-FF 1986 III 157
-
-1
-
-416.2
-
-Aides à la formation
-
 2 Les neuf dixièmes des bourses disponibles sont répartis entre des étudiants de pays
 
 en développement et des étudiants de pays industrialisés. Le reste est destiné à des
@@ -149,44 +159,47 @@ Suspension et restitution
 1 Une bourse n’est pas ou n’est plus versée lorsqu’il s’avère que les critères fixés à
 
 l’art. 4 ne sont pas ou plus satisfaits.
-2 Lorsqu’un boursier n’a pas les aptitudes requises pour accomplir la formation
-
-choisie, il peut opter pour une autre formation appropriée, la bourse lui restant
-acquise.
-3 Si les bourses et allocations on été attribuées sur la foi de renseignements faux ou
-
-incomplets, le candidat peut être tenu de restituer des montants déjà versés.
 
 2
 
 Etudiants et artistes étrangers en Suisse. LF
 
-Art. 7
-
 416.2
+
+2 …8
+3 Si les bourses et allocations on été attribuées sur la foi de renseignements faux ou
+
+incomplets, le candidat peut être tenu de restituer des montants déjà versés.
+Art. 7
 
 Compétence
 
-Le Département fédéral de l’économie, de la formation et de la recherche3 attribue
+1 Le Département fédéral de l’économie, de la formation et de la recherche9 attribue
+
 les bourses; pour les bourses universitaires, il le fait sur proposition de la Commission fédérale des bourses.
-Art. 8
+2 Il
 
-Commission fédérale des bourses
+peut déléguer cette compétence au Secrétariat d’Etat à l’éducation et à la
+recherche.10
 
-1 La Commission fédérale des bourses comprend des représentants de la Confédéra-
+Art. 811
 
-tion, de la Conférence des directeurs cantonaux de l’instruction publique, des hautes
-écoles suisses ainsi que des étudiants. Elle peut, selon le cas, faire appel à d’autres
-spécialistes.
-2 Le Conseil fédéral nomme le président et les membres de la commission. La Conférence des directeurs cantonaux de l’instruction publique et les hautes écoles suisses
-proposent leurs représentants.
+Commission fédérale des bourses pour étudiants étrangers
 
-Art. 9
+1 La Commission fédérale des bourses pour étudiants étrangers comprend des repré-
 
-Crédits
+sentants: des hautes écoles suisses, de la Conférence des recteurs des universités
+suisses, de la Conférence des recteurs des hautes écoles spécialisées suisses ainsi que
+des étudiants. Elle peut, selon le cas, faire appel à d’autres spécialistes.
+2 Le Conseil fédéral nomme le président et les membres de la commission. Les
 
-L’Assemblée fédérale fixe, dans le budget annuel, le montant maximum qui peut être
-alloué au cours de l’année budgétaire au titre des prestations prévues à l’art. 2, al. 1.
+hautes écoles suisses, la Conférence des recteurs des universités suisses et la Conférence des recteurs des hautes écoles spécialisées suisses proposent leurs représentants.
+Art. 912
+
+Financement
+
+L’Assemblée fédérale vote, par voie d’arrêté fédéral simple, un crédit d’engagement
+pluriannuel pour les contributions visées à l’art. 2, al. 1.
 Art. 10
 
 Exécution
@@ -199,10 +212,22 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Elle entre en vigueur le 1er janvier 1988.
 
-3
+8
+9
+10
+11
+12
 
+Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 547;
+FF 2012 2857).
 Nouvelle expression selon le ch. I 12 de l’O du 15 juin 2012 (Réorganisation des
 départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
+Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
+(RO 2013 547; FF 2012 2857).
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+1er mars 2013 (RO 2013 547; FF 2012 2857).
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+1er mars 2013 (RO 2013 547; FF 2012 2857).
 
 3
 

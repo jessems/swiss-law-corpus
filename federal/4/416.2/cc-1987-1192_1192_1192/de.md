@@ -4,8 +4,8 @@ sr: "416.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1192_1192_1192"
 title: "Bundesgesetz vom 19. Juni 1987 über Stipendien an ausländische Studierende und Kunstschaffende in der Schweiz"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1192_1192_1192/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1192_1192_1192-20130101-de-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1192_1192_1192/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1192_1192_1192-20130301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ und Kunstschaffende in der Schweiz
 
 416.2
 
-vom 19. Juni 1987 (Stand am 1. Januar 2013)
+vom 19. Juni 1987 (Stand am 1. März 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 27quater Absatz 2 der Bundesverfassung1
+gestützt auf Artikel 66 der Bundesverfassung1
 und auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten,
-nach Einsicht in eine Botschaft des Bundesrates vom 3. September 19862,
+nach Einsicht in die Botschaft des Bundesrates vom 3. September 19862,3
 beschliesst:
 Art. 1
 
@@ -41,9 +41,8 @@ c.
 
 jungen ausländischen Kunstschaffenden eine Weiterbildung ermöglichen.
 
-2 Er beteiligt sich an den Aufwendungen für die fachliche und sprachliche Vorberei-
+2 …4
 
-tung der Stipendienempfänger.
 Art. 2
 
 Mittel
@@ -60,33 +59,43 @@ Zulagen für besondere Aufwendungen;
 
 c.
 
-Beiträge an die fachliche und sprachliche Vorbereitung.
+…5
 
 2 Die Stipendien werden so berechnet, dass sie die Lebenshaltungskosten der Stipen-
 
-diaten und allenfalls ihrer Familie am Ausbildungsort decken können.
+diaten am Ausbildungsort decken können.6
 3 Der Bundesrat regelt die Einzelheiten.
 
+AS 1987 1192
+1
+SR 101
+2
+BBl 1986 III 165
+3
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 547; BBl 2012 3099).
+4
+Aufgehoben durch Ziff. I des BG vom 28. Sept. 2012, mit Wirkung seit 1. März 2013
+(AS 2013 547; BBl 2012 3099).
+5
+Aufgehoben durch Ziff. I des BG vom 28. Sept. 2012, mit Wirkung seit 1. März 2013
+(AS 2013 547; BBl 2012 3099).
+6
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 547; BBl 2012 3099).
+
+1
+
+416.2
 Art. 3
+
+Ausbildungsbeihilfen
 
 Neue Stipendien
 
 1 Der Bund bietet für jedes Ausbildungsjahr ausgewählten Ländern eine bestimmte
 
 Anzahl neuer Stipendien an.
-
-AS 1987 1192
-1
-[AS 1964 97]. Siehe heute: die Bundesverfassung vom 18. April 1999 (SR 101).
-2
-BBl 1986 III 165
-
-1
-
-416.2
-
-Ausbildungsbeihilfen
-
 2 Neun Zehntel der verfügbaren Stipendien werden auf Studierende aus Entwick-
 
 lungs- und Industrieländern verteilt. Der Rest ist für Kunstschaffende bestimmt.
@@ -145,44 +154,50 @@ Sistierung und Rückforderung
 1 Ein Stipendium wird nicht oder nicht weiter ausbezahlt, wenn sich herausstellt,
 
 dass die Voraussetzungen nach Artikel 4 nicht oder nicht mehr bestehen.
-2 Eignet sich ein Stipendiat nicht für die gewählte Ausbildung, kann ihm das Stipen-
+2 …7
 
-dium für eine angemessene andere Ausbildung belassen werden.
+7
+
+2
+
+Aufgehoben durch Ziff. I des BG vom 28. Sept. 2012, mit Wirkung seit 1. März 2013
+(AS 2013 547; BBl 2012 3099).
+
+Stipendien an ausländische Studierende und Kunstschaffende in der Schweiz. BG
+
+416.2
+
 3 Werden Stipendien und Zulagen gestützt auf falsche oder unvollständige Angaben
 
 des Bewerbers zugesprochen, können auch bereits bezahlte Beträge zurückgefordert
 werden.
-
-2
-
-Stipendien an ausländische Studierende und Kunstschaffende in der Schweiz. BG
-
 Art. 7
-
-416.2
 
 Zuständigkeit
 
-Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung3 spricht die
-Stipendien zu; Hochschulstipendien gewährt es auf Antrag der Eidgenössischen
+1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung8 spricht
+
+die Stipendien zu; Hochschulstipendien gewährt es auf Antrag der Eidgenössischen
 Stipendienkommission.
-Art. 8
+2 Es kann die Zuständigkeit an das Staatssekretariat für Bildung und Forschung
 
-Eidgenössische Stipendienkommission
+übertragen.9
+Art. 810
 
-1 In der Eidgenössischen Stipendienkommission sind der Bund, die Konferenz der
+Eidgenössische Stipendienkommission für ausländische Studierende
 
-kantonalen Erziehungsdirektoren, die schweizerischen Hochschulen sowie die Studenten vertreten. Die Kommission kann von Fall zu Fall weitere Fachleute beiziehen.
-2 Der Bundesrat wählt die Mitglieder und den Präsidenten. Die Konferenz der kanto-
+1 In der Eidgenössischen Stipendienkommission für ausländische Studierende sind
 
-nalen Erziehungsdirektoren und die schweizerischen Hochschulen schlagen ihre Vertreter vor.
-Art. 9
+die schweizerischen Hochschulen, die Rektorenkonferenz der Schweizer Universitäten, die Rektorenkonferenz der Fachhochschulen der Schweiz und die Studierenden
+vertreten. Die Kommission kann von Fall zu Fall weitere Fachleute beiziehen.
+2 Der Bundesrat wählt die Mitglieder und den Präsidenten. Die schweizerischen
 
-Kreditvorbehalt
+Hochschulen, die Rektorenkonferenz der Schweizer Universitäten und die Rektorenkonferenz der Fachhochschulen der Schweiz schlagen ihre Vertreter vor.
+Art. 911
 
-Die Bundesversammlung setzt jeweils mit dem Voranschlag den Höchstbetrag fest,
-bis zu dem im Voranschlagsjahr Zusicherungen für Leistungen im Sinne von Artikel
-2 Absatz 1 gemacht werden dürfen.
+Finanzierung
+
+Die Bundesversammlung bewilligt mit einfachem Bundesbeschluss den mehrjährigen Verpflichtungskredit für die Beiträge nach Artikel 2 Absatz 1.
 Art. 10
 
 Vollzug
@@ -195,10 +210,19 @@ Schlussbestimmungen
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Es tritt am 1. Januar 1988 in Kraft.
 
-3
+8
+9
+10
+11
 
 Ausdruck gemäss Ziff. I 12 der V vom 15. Juni 2012 (Neugliederung der Departemente),
 in Kraft seit 1. Jan. 2013 (AS 2012 3655).
+Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 547; BBl 2012 3099).
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 547; BBl 2012 3099).
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 547; BBl 2012 3099).
 
 3
 
