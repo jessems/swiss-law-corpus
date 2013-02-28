@@ -4,8 +4,8 @@ sr: "512.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/754"
 title: "Ordonnance du 5 décembre 2003 sur le tir hors du service (Ordonnance sur le tir)"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20120101-fr-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20130301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le tir hors du service
 512.31
 
 (Ordonnance sur le tir)
-du 5 décembre 2003 (Etat le 1er janvier 2012)
+du 5 décembre 2003 (Etat le 1er mars 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 63, al. 3 et 4, 125, al. 3, et 150, al. 1, de la loi fédérale du 3 février 1995
@@ -1126,24 +1126,19 @@ Groupement Défense.
 2 Le Groupement Défense peut ordonner la rétention ou le retrait de prestations de la
 
 Confédération.
+
+15
+
+512.31
 Art. 5330
+
+Instruction
 
 Mesures contre des officiers fédéraux de tir ainsi que contre des
 présidents et des membres de commissions cantonales de tir
 
 L’indemnité journalière versée aux officiers fédéraux de tir ainsi qu’aux présidents
 et aux membres des commissions cantonales de tir pour les travaux administratifs
-30
-
-Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6191).
-
-15
-
-512.31
-
-Instruction
-
 peut être réduite ou supprimée par le Groupement Défense lorsque les travaux
 administratifs sont mal effectués ou lorsque les délais ne sont pas respectés.
 Art. 53a31
@@ -1167,14 +1162,62 @@ celui-ci prend immédiatement les mesures qui s’imposent.33
 
 ceux visés à l’al. 1, ordonner au commandant d’arrondissement de procéder à la
 reprise préventive de l’arme en prêt; il doit motiver sa décision par écrit.
-4 Un tiers ayant connaissance d’éléments tels que ceux visés à l’al. 1 et ayant accès à
+4 Quiconque a accès à l’arme en prêt et perçoit des éléments ou des indications au
 
-l’arme en prêt peut, à titre préventif, déposer celle-ci dans un centre logistique ou
-dans un magasin de rétablissement de la BLA ou la remettre à la police, en indiquant
-les raisons.
+sens de l’al. 1 peut la remettre à un centre logistique de l’armée, à un magasin de
+rétablissement de la Base logistique de l’armée ou à la police en exposant les motifs
+qui justifient une mise en dépôt préventive.34
 5 L’Etat-major de conduite de l’armée décide s’il y a lieu de conserver l’arme en prêt
 
 définitivement ou de la restituer à son détenteur.
+Art. 53b35
+
+Autres mesures
+
+1 La Base logistique de l’armée retire l’arme en prêt lorsque son détenteur ou sa
+
+détentrice ne remplit plus les conditions lui permettant de la conserver.
+
+30
+31
+32
+33
+34
+35
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6191).
+Introduit par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6497).
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6191).
+Nouvelle teneur selon le ch. I 11 de l’O du 3 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5971).
+Nouvelle teneur selon le ch. I de l’O du 23 janv. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 555).
+Introduit par le ch. I de l’O du 23 janv. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 555).
+
+Tir hors du service. O
+
+512.31
+
+2 Elle
+
+peut charger le commandant d’arrondissement de retirer l’arme en prêt.
+L’ordre doit être motivé par écrit.
+
+3 Le commandant d’arrondissement ordonne le retrait de l’arme en prêt. Il peut
+
+charger le corps de police cantonal du retrait.
+Art. 53c36
+
+Restitution et retrait de l’arme personnelle en prêt
+
+Le DDPS fixe les conditions de la restitution et du retrait de l’arme personnelle en
+prêt.
 Art. 54
 
 Sanctions pénales
@@ -1195,42 +1238,28 @@ Art. 55
 Exécution
 
 Le DDPS est chargé de l’exécution de la présente ordonnance et édicte les dispositions d’exécution nécessaires.
-31
-32
-33
-
-16
-
-Introduit par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6497).
-Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6191).
-Nouvelle teneur selon le ch. I 11 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv.
-2011 (RO 2010 5971).
-
-Tir hors du service. O
-
 Art. 56
-
-512.31
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 27 février 1991 sur le tir hors du service34 est abrogée.
+L’ordonnance du 27 février 1991 sur le tir hors du service37 est abrogée.
 Art. 57
 
 Modification du droit en vigueur
 
-...35
+…38
 Art. 58
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-34
-35
+36
+37
+38
 
+Introduit par le ch. I de l’O du 23 janv. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 555).
 [RO 1991 662, 1996 759, 1997 2624]
 La mod. peut être consultée au RO 2003 5119.
 
@@ -1240,14 +1269,14 @@ La mod. peut être consultée au RO 2003 5119.
 
 Instruction
 
-Annexe36
+Annexe39
 (art. 41, al. 2)
 
 Prix de vente des munitions d’ordonnance
 Le prix de vente des munitions d’ordonnance pour les armes portatives et les armes
 de poing est de 30 centimes par cartouche.
 
-36
+39
 
 18
 
