@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/750"
 title: "Ordinanza del 15 ottobre 2008 sugli audit dei mercati finanziari (OA-FINMA)"
 short: "OA-FINMA"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/750/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-750-20090101-it-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/750/20130301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-750-20130301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli audit dei mercati finanziari
 956.161
 
 (OA-FINMA)
-del 15 ottobre 2008 (Stato 1° gennaio 2009)
+del 15 ottobre 2008 (Stato 1° marzo 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 38a capoverso 3 della legge del 25 giugno 19301 sulle obbligazioni
@@ -141,35 +141,23 @@ Art. 5
 
 Condizioni di abilitazione agevolate per gli audit secondo la LICol
 
-1 Le società di audit che intendono effettuare l’audit di gerenti patrimoniali di inve-
+1 In deroga all’articolo 26 capoverso 1 lettera a LFINMA e all’articolo 3 capoverso 1
 
-stimenti collettivi di capitale (art. 126 cpv. 1 lett. e LICol) e di rappresentanti di
-investimenti collettivi di capitale esteri (art. 126 cpv. 1 lett. f LICol) sono abilitate
-se:
+lettera a della presente ordinanza, le società di audit che intendono effettuare l’audit
+di rappresentanti di investimenti collettivi di capitale esteri (art. 126 cpv. 1 lett. f
+LICol) sono abilitate se adempiono i requisiti per esercitare la funzione di perito
 7
 
 2
 
 RS 955.0
 
-O sugli audit dei mercati finanziari
+Audit dei mercati finanziari. O
 
 956.161
 
-a.
-
-adempiono i requisiti per esercitare la funzione di periti revisori secondo
-l’articolo 6 capoverso 1 della legge del 16 dicembre 20058 sui revisori;
-
-b.
-
-hanno un’organizzazione sufficiente per l’audit di gerenti patrimoniali di
-investimenti collettivi di capitale; e
-
-c.
-
-dispongono di almeno due auditor responsabili.
-
+revisore secondo l’articolo 6 capoverso 1 della legge del 16 dicembre 20058 sui
+revisori.9
 2 Gli auditor responsabili sono abilitati se:
 
 a.
@@ -181,7 +169,7 @@ b.
 
 dispongono di un’esperienza adeguata nell’audit di gerenti patrimoniali
 (art. 126 cpv. 1 lett. e LICol) o di intermediari finanziari secondo l’articolo 2
-capoverso 3 della legge del 10 ottobre 19979 sul riciclaggio di denaro che
+capoverso 3 della legge del 10 ottobre 199710 sul riciclaggio di denaro che
 operano nell’ambito della gestione patrimoniale o della consulenza negli
 investimenti o che possono provare in altro modo di avere buone conoscenze
 nel settore dell’audit e della gestione patrimoniale.
@@ -193,7 +181,7 @@ capoverso 3 lettera c LICol
 
 La società di audit incaricata di provare che le società di investimento adempiono le
 condizioni di cui all’articolo 2 capoverso 3 LICol deve essere un’impresa di revisione abilitata conformemente all’articolo 6 capoverso 1 della legge del 16 dicembre
-200510 sui revisori.
+200511 sui revisori.
 Art. 7
 
 Società di audit di un gruppo o un conglomerato
@@ -209,32 +197,37 @@ Art. 8
 Documentazione e conservazione
 
 Le società di audit devono rispettare le disposizioni relative alla documentazione e
-alla conservazione di cui all’articolo 730c del Codice delle obbligazioni11, a prescindere dal fatto che gli assoggettati alla vigilanza siano società anonime secondo
+alla conservazione di cui all’articolo 730c del Codice delle obbligazioni12, a prescindere dal fatto che gli assoggettati alla vigilanza siano società anonime secondo
 l’articolo 620 del Codice delle obbligazioni.
-
-8
-9
-10
-11
-
-RS 221.302
-RS 955.0
-RS 221.302
-RS 220
-
-3
-
-956.161
 Art. 9
-
-Vigilanza dei mercati finanziari
 
 Indipendenza
 
 1 In occasione dell’audit degli assoggettati alla vigilanza, le società di audit devono
 
 rispettare le disposizioni di indipendenza di cui all’articolo 11 della legge del
-16 dicembre 200512 sui revisori.
+16 dicembre 200513 sui revisori.
+8
+9
+10
+11
+12
+13
+
+RS 221.302
+Nuovo testo giusta il n. 2 dell’all. all’O del 13 feb. 2013, in vigore dal 1° mar. 2013
+(RU 2013 607).
+RS 955.0
+RS 221.302
+RS 220
+RS 221.302
+
+3
+
+956.161
+
+Vigilanza dei mercati finanziari
+
 2 Non è segnatamente compatibile con queste disposizioni l’attività della società di
 
 audit se la medesima è attuaria responsabile o organo di revisione interno della
@@ -283,23 +276,20 @@ Direzione dell’audit
 
 Le società di audit devono affidare la direzione dell’audit ad auditor responsabili.
 Questo compito non può essere delegato a terzi.
-12
-
-4
-
-RS 221.302
-
-O sugli audit dei mercati finanziari
-
 Art. 14
-
-956.161
 
 Indennità
 
 1 Gli assoggettati alla vigilanza sono tenuti a versare un anticipo delle spese alle
 
 società di audit su richiesta di queste ultime.
+
+4
+
+Audit dei mercati finanziari. O
+
+956.161
+
 2 È vietato concludere un accordo che prevede un’indennità forfetaria o una durata
 
 determinata.
@@ -308,7 +298,7 @@ Art. 15
 Revisione ordinaria
 
 L’audit dei conti deve avvenire secondo i principi della revisione ordinaria del
-Codice delle obbligazioni13.
+Codice delle obbligazioni14.
 Art. 16
 
 Oggetto dell’audit dei conti
@@ -355,7 +345,8 @@ Modalità relative ai rapporti e all’esecuzione dell’audit
 
 La FINMA disciplina le modalità concernenti la forma, il contenuto, la frequenza, i
 termini e i destinatari del rapporto, nonché l’esecuzione dell’audit.
-13
+
+14
 
 RS 220
 
@@ -370,7 +361,7 @@ Art. 21
 Rapporto all’organo di revisione secondo il codice delle obbligazioni
 
 Se la società di audit non è allo stesso tempo organo di revisione secondo il Codice
-delle obbligazioni14, deve presentare un rapporto sul risultato del suo audit anche
+delle obbligazioni15, deve presentare un rapporto sul risultato del suo audit anche
 all’organo di revisione.
 
 Sezione 5:
@@ -424,13 +415,13 @@ Cooperazione delle società di audit
 
 Le società di audit di assoggettate alla vigilanza che cooperano ai sensi dell’articolo 31 LICol sono anch’esse tenute a cooperare strettamente.
 
-14
+15
 
 6
 
 RS 220
 
-O sugli audit dei mercati finanziari
+Audit dei mercati finanziari. O
 
 956.161
 
@@ -438,7 +429,7 @@ Sezione 6: Disposizioni speciali per l’audit delle borse
 Art. 25
 1 La borsa incarica una società di audit di controllare ogni anno se rispetta gli obbli-
 
-ghi derivanti dalla LBVM, dall’ordinanza del 2 dicembre 199615 sulle borse e dai
+ghi derivanti dalla LBVM, dall’ordinanza del 2 dicembre 199616 sulle borse e dai
 propri regolamenti.
 2 Gli articoli 12–21 si applicano per analogia.
 3 La società di audit coordina i suoi audit con l’organo di vigilanza e gli consegna il
@@ -475,7 +466,7 @@ FINMA la prova corrispondente.
 3 La presente ordinanza si applica ai conti chiusi il 31 dicembre 2009. Il primo
 
 esercizio chiuso dopo questa data è determinante quando la data di chiusura è successiva al 31 dicembre 2009.
-15
+16
 
 RS 954.11
 
@@ -488,16 +479,31 @@ Vigilanza dei mercati finanziari
 4 La
 
 presente ordinanza si applica agli audit prudenziali effettuati a partire dal
-1° ottobre 2009.
+1° ottobre 2009
+Art. 28a17
+
+Disposizioni transitorie della modifica del 13 febbraio 2013
+
+1 Le società di audit già abilitate dalla FINMA continuano ad esserlo.
+2 Le società di audit che nell’ambito della LICol non adempiono i requisiti secondo
+le modifiche della presente ordinanza devono adempierle entro un anno dall’entrata
+in vigore della modifica del 13 febbraio 2013 della presente ordinanza e fornire alla
+FINMA le prove corrispondenti.
+
 Art. 29
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2009.
 
+17
+
 8
 
-O sugli audit dei mercati finanziari
+Introdotto il n. 2 dell’all. all’O del 13 feb. 2013, in vigore dal 1° mar. 2013
+(RU 2013 607).
+
+Audit dei mercati finanziari. O
 
 956.161
 Allegato
@@ -506,241 +512,16 @@ Allegato
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza del 25 novembre 199816 sull’organizzazione del Governo e
-dell’Amministrazione
-Allegato
-…
+…18
 
-2. Ordinanza dell’11 dicembre 200017 sull’organizzazione del
-Dipartimento federale delle finanze
-Art. 1 cpv. 1 lett. e nonché 2 lett. c
-…
-Art. 2 cpv. 3 lett. g
-…
-Art. 5
-…
-Art. 9 cpv. 1 lett. f e 2 lett. d
-…
-Art. 10 cpv. 1 lett. c
-…
-Sezione 9 (art. 24a e 24b)
-Abrogata
+18
 
-16
-17
-
-RS 172.010.1. La modifica qui appresso é inserita nell’O menzionata.
-RS 172.215.1. Le modifiche qui appresso sono inserite nell’O menzionata.
+Le mod. possono essere consultate alla RU 2008 5363.
 
 9
 
 956.161
 
-Vigilanza dei mercati finanziari
-
-Titolo prima dell’articolo 30
-
-…
-Art. 30
-…
-
-3. Ordinanza del 19 dicembre 200318 sulla retribuzione dei quadri
-Ingresso
-…
-Art. 1 lett. f e g
-…
-
-4. Ordinanza del 23 gennaio 193119 sull’emissione di obbligazioni
-fondiarie
-Art. 11 cpv. 6
-Abrogato
-Art. 21
-…
-
-5. Ordinanza del 22 agosto 200720 sui revisori
-Art. 16
-Abrogato
-Art. 21 cpv. 3 lett. b–d
-…
-Art. 28 cpv. 1
-…
-18
-19
-20
-
 10
-
-RS 172.220.12. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 211.423.41. Le modifiche qui appresso é inserita nell’O menzionata.
-RS 221.302.3. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-O sugli audit dei mercati finanziari
-
-956.161
-
-6. Ordinanza del 22 novembre 200621 sugli investimenti collettivi
-Sostituzione di espressioni
-In tutta l’ordinanza sono sostituite le espressioni «autorità di vigilanza» con il
-termine «FINMA», «ufficio di revisione» con l’espressione «società di audit» e
-«rapporto di revisione» con «rapporto di audit».
-Art. 4 cpv. 3
-…
-Art. 15 cpv. 4 lett. a
-…
-Art. 63 cpv. 5
-…
-Art. 129
-…
-Titolo prima dell’art. 134
-
-…
-Capitolo 1 (art. 134–139)
-Abrogato
-Titolo prima dell’art. 140
-Abrogato
-Art. 140
-Abrogato
-Allegato 2 n. 5.2
-…
-
-21
-
-RS 951.311. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-11
-
-956.161
-
-Vigilanza dei mercati finanziari
-
-7. Ordinanza del 17 maggio 197222 sulle banche
-Sostituzione di espressioni
-In tutta l’ordinanza sono sostituire le espressioni «Commissione federale delle
-banche» e «Commissione delle banche» con il termine «FINMA», il termine «revisione» con «audit» e l’espressione «ufficio di revisione» con «società di audit».
-Art. 1 e 2
-Abrogati
-Art. 4 cpv. 1
-…
-Art. 9 cpv. 3 e 4
-…
-Sezioni 9 e 12–14 (art. 30 e 35–54)
-Abrogate
-Art. 62
-Abrogato
-
-8. Ordinanza del 29 settembre 200623 sui fondi propri
-Sostituzione di un’espressione
-In tutta l’ordinanza è sostituita l’espressione «autorità di vigilanza» con «FINMA».
-Art. 54
-…
-
-22
-23
-
-12
-
-RS 952.02. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 952.03. Le modifiche qui appresso é inserita nell’O menzionata.
-
-O sugli audit dei mercati finanziari
-
-956.161
-
-9. Ordinanza del 2 dicembre 199624 sulle borse
-Sostituzione di espressioni
-In tutta l’ordinanza sono sostituite le espressioni «Commissione federale delle
-banche» e «Commissione delle banche» con «FINMA», «revisione esterna» e «organo di revisione» con «società di audit» e «rapporto di revisione» con «rapporto di
-audit».
-Art. 1 lett. f
-…
-Art. 8 cpv. 3
-…
-Art. 10
-Abrogato
-Art. 17 cpv. 1 lett. c
-…
-Art. 20
-…
-Art. 23 cpv. 3 lett. b
-…
-Art. 26
-…
-Art. 29a cpv. 2
-…
-Capitolo 3, sezione 4 (art. 30–37)
-Abrogato
-Art. 47 e 58
-Abrogati
-24
-
-RS 954.11. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-13
-
-956.161
-
-Vigilanza dei mercati finanziari
-
-10. Ordinanza del 25 agosto 200425 sull’Ufficio di comunicazione in
-materia di riciclaggio di denaro
-Art. 1 cpv. 2 lett. a
-…
-Art. 2
-…
-Art. 3 cpv. 1 lett. b
-…
-Art. 7 cpv. 1 lett. d
-…
-Art. 10
-…
-Art. 12 cpv. 1 lett. c e d
-…
-Art. 14 lett. e
-…
-Art. 20 cpv. 1
-…
-Allegato 2
-…
-
-25
-
-14
-
-RS 955.23. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-O sugli audit dei mercati finanziari
-
-956.161
-
-11. Ordinanza del 9 novembre 200526 sulla sorveglianza
-Sostituzioni di espressioni
-In tutta l’ordinanza sono sostituite le espressioni «autorità di sorveglianza» con
-«FINMA» e «ufficio di revisione esterno» con «società di audit».
-Art. 2 cpv. 2
-…
-Art. 20 cpv. 1
-…
-Art. 81 cpv. 1
-…
-Capitolo 5 (art. 112-116)
-Abrogato
-Titolo nono, capitolo 1 (art. 207 e 208)
-Abrogato
-Titolo decimo (art. 215)
-Abrogato
-Art. 216 cpv. 1 e 2, 4 lett. a–c ed e–h, 5, 7–9 nonchè 11–15
-Abrogati
-Articolo 216a
-Abrogato
-
-26
-
-RS 961.011. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-15
-
-956.161
-
-16
 
 Vigilanza dei mercati finanziari
