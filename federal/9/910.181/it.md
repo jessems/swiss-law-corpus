@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordinanza del DEFR del 22 settembre 1997 sull'agricoltura biologica"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20130101-it-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20130301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20130301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’agricoltura biologica
 
 910.181
 
-del 22 settembre 1997 (Stato 1° gennaio 2013)
+del 22 settembre 1997 (Stato 1° marzo 2013)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visti gli articoli 11 capoverso 2, 12 capoverso 2, 13 capoverso 3bis, 15 capoverso 2,
@@ -2560,8 +2560,8 @@ II cpv. 1 delle O del DEFR del 26 nov. 2003 (RU 2003 5357), del 10 nov. 2004 (RU
 2009 (RU 2009 2577), dal n. II cpv. 2 dell’O del DEFR del 18 nov. 2009 (RU 2009
 6337), dal n. II dell’O del DEFR del 25 mag. 2011 (RU 2011 2369), dal n. III dell’O del
 DEFR del 1° dic. 2011 (RU 2011 5975), dal n. I dell’O del DEFR del 23 mag. 2012
-(RU 2012 3427) e dal n. III cpv. 1 dell’O del DEFR del 31 ott. 2012, in vigore dal
-1° gen. 2013 (RU 2012 6357).
+(RU 2012 3427), dal n. III cpv. 1 dell’O del DEFR del 31 ott. 2012 (RU 2012 6357) e dal
+n. I dell’O del DEFR del 12 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 575)
 
 35
 
@@ -2587,16 +2587,16 @@ bio-dynamic produce
 
 4.
 
-Autorità competente: Australian Quarantine and Inspection Service (AQIS),
-www.aqis.gov.au
+Autorità competente: Australian Government Department of Agriculture,
+Fisheries and Forestry (DAFF), www.daff.gov.au
 
 5.
 
 Enti di certificazione:
 – AUS-QUAL Pty Ltd., www.ausqual.com.au
 – Australian Certified Organic Pty Ltd., www.australianorganic.com.au
-– Australian Quarantine and Inspection Service (AQIS),
-www.aqis.gov.au
+– Australian Government Department of Agriculture, Fisheries and
+Forestry (DAFF), www.daff.gov.au
 – Bio-dynamic Research Institute (BDRI), www.demeter.org.au
 – NASAA Certified Organic (NCO), www.nasaa.com.au
 – Organic Food Chain Pty Ltd. (OFC), www.organicfoodchain.com.au
@@ -2609,10 +2609,98 @@ Ente che rilascia il certificato di controllo: vedi il precedente punto 5.
 
 Data di scadenza dell’inclusione: 30 giugno 2013.
 
-Costa Rica
+Canada
 
 36
 
+1.
+
+Prodotti:
+a. prodotti vegetali non trasformati, animali vivi, prodotti animali non trasformati e materiale vegetativo di moltiplicazione e sementi per la coltura;
+b. prodotti agricoli trasformati come materie prime o destinati all’uso alimentare o agli alimenti per animali, con esclusione del vino.
+
+2.
+
+Provenienza: i prodotti di cui al punto 1 lettera a e gli ingredienti ottenuti
+secondo i metodi di produzione biologica dei prodotti di cui al numero 1 lettera b devono provenire dal Canada, dalla Svizzera o dall’UE.
+
+3.
+
+Prescrizioni in materia di produzione: Organic Products Regulation
+
+4.
+
+Autorità competente:
+www.inspection.gc.ca
+
+5.
+
+Enti di certificazione:
+– Atlantic Certified Organic Co-operative Limited (ACO), www.atlanticcertifiedorganic.ca
+– Certified Organic Associations of British Columbia (COABC),
+www.certifiedorganic.bc.ca
+– CCOF Certification Services, www.ccof.org
+
+Canadian
+
+Food
+
+Inspection
+
+Agency
+
+(CFIA),
+
+Agricoltura biologica. O del DEFR
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+910.181
+
+Centre for Systems Integration (CSI), www.csi-ics.com
+Consorzio per il Controllo dei Prodotti Biologici Società a responsabilità limitata (CCPB SRL), www.ccpb.it
+Ecocert Canada, www.ecocertcanada.com
+Fraser Valley Organic Producers Association (FVOPA), www.fvopa.ca
+Global Organic Alliance, www.goa-online.org
+International Certification Services Incorporated (ICS), www.icsintl.com
+LETIS S.A., www.letis.com.ar
+Oregon Tilth Incorporated (OTCO), http://tilth.org
+Organic Certifiers, www.organiccertifiers.com
+Organic Crop Improvement Association (OCIA), www.ocia.org/
+Organic Producers Association of Manitoba Co-operative Incorporated
+(OPAM), www.opam-mb.com
+Pacific Agricultural Certification Society (PACS), www.pacscertifiedorganic.ca
+Pro-Cert Organic Systems Ltd. (Pro-Cert), www.ocpro.ca
+Quality Assurance International Incorporated (QAI), www.qai-inc.com
+Quality Certification Services (QCS), www.qcsinfo.org
+Organisme de Certification Québec Vrai (OCQV), www.quebecvrai.org
+SAI Global Certification Services Limited, www.saiglobal.com
+
+6.
+
+Ente che rilascia il certificato di controllo: vedi il precedente punto 5.
+
+7.
+
+Data di scadenza dell’inclusione: 30 giugno 2014.
+
+Costa Rica
 1.
 
 Prodotti: prodotti vegetali e derrate alimentari contenenti essenzialmente tali
@@ -2639,11 +2727,16 @@ Enti di certificazione:
 – Control Union Certifications, www.cuperu.com
 – Eco-LOGICA, www.eco-logica.com
 – Mayacert, www.mayacert.com
-– Servicio Fitosanitario del Estado, Ministerio de Agricultura y Ganaderia, www.protecnet.go.cr/SFE/Organica.htm
 
-Agricoltura biologica. O del DEFR
+37
 
 910.181
+
+Agricoltura
+
+–
+
+Servicio Fitosanitario del Estado, Ministerio de Agricultura y Ganaderia, www.protecnet.go.cr/SFE/Organica.htm
 
 6.
 
@@ -2654,6 +2747,9 @@ Ente che rilascia il certificato di controllo: Ministerio de Agricultura y Ganad
 Data di scadenza dell’inclusione: 30 giugno 2013.
 
 Giappone
+
+38
+
 1.
 
 Prodotti:
@@ -2699,29 +2795,29 @@ www.eco-de.co.jp/list.html
 – Ehime Organic Agricultural Association,
 www12.ocn.ne.jp/~aiyuken/ninntei20110201.html
 – Environmentally Friendly Rice Network, www.epfnetwork.org/okome
-– Hiroshima Environment & Health Association,
-www.kanhokyo.or.jp/jigyo/jigyo_05A.html
 
-37
+Agricoltura biologica. O del DEFR
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 910.181
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
-Agricoltura
-
+Hiroshima Environment & Health Association,
+www.kanhokyo.or.jp/jigyo/jigyo_05A.html
 Hyogo prefectural Organic Agriculture Society (HOAS),
 www.hyoyuken .org
 Japan Certification Services, Inc.., www.pure-foods.co.jp
@@ -2751,9 +2847,6 @@ Ente che rilascia il certificato di controllo: vedi il precedente punto 5.
 Data di scadenza dell’inclusione: 30 giugno 2013.
 
 India
-
-38
-
 1.
 
 Prodotti: prodotti vegetali e derrate alimentari contenenti essenzialmente
@@ -2782,27 +2875,29 @@ Enti di certificazione:
 – Bureau Veritas Certification India Pvt. Ltd., www.bureauveritas.co.in
 – Chhattisgarh Certification Society (CGERT), www.cgcert.com
 – Control Union Certification, www.controlunion.com
-– Ecocert India Pvt. Ltd., www.ecocert.in
-– Food Cert India Pvt. Ltd., www.foodcert.in
-
-Agricoltura biologica. O del DEFR
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+39
 
 910.181
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
+Agricoltura
+
+Ecocert India Pvt. Ltd., www.ecocert.in
+Food Cert India Pvt. Ltd., www.foodcert.in
 IMO Control Pvt. Ltd., www.imo.ch
 Indian Organic Certification Agency (Indocert), www.indocert.org
 Intertek India Pvt. Ltd., www.intertek.com
@@ -2831,6 +2926,9 @@ Ente che rilascia il certificato di controllo: vedi il precedente punto 5.
 Data di scadenza dell’inclusione: 30 giugno 2014.
 
 Israele
+
+40
+
 1.
 
 Prodotti:
@@ -2858,27 +2956,18 @@ grown plants and their products
 Autorità competente: Plant Protection and Inspection Services (PPIS),
 www.ppis.moag.gov.il
 
-5.
-
-Enti di certificazione:
-
-39
+Agricoltura biologica. O del DEFR
 
 910.181
 
-Agricoltura
+5.
 
-–
-–
-–
-–
-–
-
-Agrior Ltd.-Organic Inspection & Certification, www.agrior.co.il
-IQC Institute of Quality & Control, www.iqc.co.il
-LAB-PATH Ltd., www.lab-path.co.il
-Plant Protection and Inspection Services (PPIS), www.ppis.moag.gov.il
-Secal Israel Inspection & Certification, www.skal.co.il
+Enti di certificazione:
+– Agrior Ltd.-Organic Inspection & Certification, www.agrior.co.il
+– IQC Institute of Quality & Control, www.iqc.co.il
+– LAB-PATH Ltd., www.lab-path.co.il
+– Plant Protection and Inspection Services (PPIS), www.ppis.moag.gov.il
+– Secal Israel Inspection & Certification, www.skal.co.il
 
 6.
 
@@ -2889,9 +2978,6 @@ Ente che rilascia il certificato di controllo: vedi il precedente punto 5.
 Data di scadenza dell’inclusione: 30 giugno 2013.
 
 Nuova Zelanda
-
-40
-
 1.
 
 Prodotti:
@@ -2907,40 +2993,40 @@ conversione all’agricoltura biologica e i prodotti derivanti dalla loro trasfo
 Provenienza: i prodotti di cui al numero 1 lettera a e gli ingredienti ottenuti
 secondo i metodi di produzione biologica dei prodotti di cui al numero 1 lettera b devono essere prodotti in Nuova Zelanda o essere importati in Nuova
 Zelanda:
-a. dalla Svizzera; o
+a. dalla Svizzera;
 b. da un Paese terzo riconosciuto in virtù del presente allegato; o
-c. da un Paese terzo le cui prescrizioni relative alla produzione e al controllo sono state riconosciute equivalenti a quelle del programma MAF
+c. da un Paese terzo le cui prescrizioni relative alla produzione e al controllo sono state riconosciute equivalenti a quelle del programma MPI
 «Food Official Organic Assurance Programme» in base alle garanzie e
 alle informazioni fornite dall’autorità competente conformemente alle
-prescrizioni emanate dal MAF; a tale proposito possono essere importati soltanto gli ingredienti provenienti dall’agricoltura biologica, destinati a essere incorporati, nella misura del 5 % al massimo, nei prodotti
-di origine agricola che entrano a loro volta nella composizione dei prodotti della categoria definita al punto 1 lettera b preparati in Nuova Zelanda.
+prescrizioni emanate dal MPI; a tale proposito possono essere importati
+soltanto gli ingredienti provenienti dall’agricoltura biologica, destinati a
+essere incorporati, nella misura del 5% al massimo, nei prodotti di origine agricola che entrano a loro volta nella composizione dei prodotti
+della categoria definita al punto 1 lettera b preparati in Nuova Zelanda.
 
 3.
 
-Prescrizioni in materia di produzione: MAF Official Organic Assurance
-Programme Technical Rules for Organic Production
+Prescrizioni in materia di produzione: MPI Official Organic Assurance Programme Technical Rules for Organic Production
+
+41
+
+910.181
+
+Agricoltura
 
 4.
 
-Autorità competente: Ministry of Agriculture and Forestry (MAF),
-www.foodsafety.govt.nz/industry/sectors/organics
+Autorità competente: New Zealand Ministry for Primary Industries (MPI),
+www.mpi.govt.nz
 
 5.
 
 Enti di certificazione:
 – AsureQuality Limited, www.organiccertification.co.nz
-
-Agricoltura biologica. O del DEFR
-
-–
-
-910.181
-
-BioGro New Zealand, www.biogro.co.nz
+– BioGro New Zealand, www.biogro.co.nz
 
 6.
 
-Ente che rilascia il certificato di controllo: Ministry of Agriculture and Forestry (MAF)
+Ente che rilascia il certificato di controllo: vedi il precedente punto 4
 
 7.
 
@@ -2951,6 +3037,8 @@ Stati membri della CE
 66
 
 67
+
+42
 
 1.
 
@@ -2984,6 +3072,18 @@ Consiglio, del 28 giugno 2007
 
 Autorità competente: European Commission, Agriculture Directorate-General, Unit B3
 
+R (CE) n. 834/2007 del Consiglio del 28 giu. 2007 relativo alla produzione biologica e
+all’etichettatura dei prodotti biologici e che abroga il R (CEE) n. 2092/91, GU L 189 del
+20.7.2007 pag. 1; modificato da ultimo dal R (CE) n. 967/2008 del Consiglio del 29 sett.
+2008, GU L 264 del 3.10.2008, pag.1.
+R (CE) n.1235/2008 della Commissione dell’8 dic. 2008 recante modalità di applicazione
+del R n. 834/2007 del Consiglio per quanto riguarda il regime di importazione di prodotti
+biologici dai paesi terzi, GU L 334 del 12.12.2008, pag. 25.
+
+Agricoltura biologica. O del DEFR
+
+910.181
+
 5.
 
 Enti di certificazione:
@@ -2998,24 +3098,7 @@ Certificato di controllo: non è necessario alcun certificato di controllo.
 
 Data di scadenza dell’inclusione: 30 giugno 2013.
 
-R (CE) n. 834/2007 del Consiglio del 28 giu. 2007 relativo alla produzione biologica e
-all’etichettatura dei prodotti biologici e che abroga il R (CEE) n. 2092/91, GU L 189 del
-20.7.2007 pag. 1; modificato da ultimo dal R (CE) n. 967/2008 del Consiglio del 29 sett.
-2008, GU L 264 del 3.10.2008, pag.1.
-R (CE) n.1235/2008 della Commissione dell’8 dic. 2008 recante modalità di applicazione
-del R n. 834/2007 del Consiglio per quanto riguarda il regime di importazione di prodotti
-biologici dai paesi terzi, GU L 334 del 12.12.2008, pag. 25.
-
-41
-
-910.181
-
-Agricoltura
-
 Tunisia
-
-42
-
 1.
 
 Prodotti:
@@ -3057,9 +3140,11 @@ Ente che rilascia il certificato di controllo: vedi il precedente punto 5.
 
 Data di scadenza dell’inclusione: 30 giugno 2013.
 
+43
+
 910.181
 
-Agricoltura biologica. O del DEFR
+Agricoltura
 
 Allegato 568
 (art. 4a cpv. 1)
@@ -3123,13 +3208,13 @@ RS 910.132.4
 
 69
 
-43
+44
 
-910.181
+Agricoltura biologica. O del DEFR
 
 13
 
-Agricoltura
+910.181
 
 Pollame
 
@@ -3196,13 +3281,13 @@ Gli uccelli acquatici devono poter costantemente accedere a un corso d’acqua, 
 Il pollame deve avere accesso, per almeno un terzo della sua vita, ad aree
 d’uscita, per quanto le condizioni atmosferiche lo permettano.
 
-44
+45
 
-Agricoltura biologica. O del DEFR
+910.181
 
 2
 
-910.181
+Agricoltura
 
 Alimentazione
 
@@ -3236,9 +3321,9 @@ per alimenti per animali), parte B 2a) (vitamine e provitamine) e parte B 3 b)
 6.
 
 Nell’alimentazione degli animali possono essere usati solo i prodotti elencati
-nell’allegato 7 parte B 1 b) (antiossidanti), parte B 1 g), i) (leganti e antiagglomeranti), parte B 2 b) (aromatizzanti), come pure i prodotti inseriti
-nella categoria 4 (additivi zootecnici) per gli scopi menzionati in riferimento
-alle suddette categorie.
+nell’allegato 7 parte B 1 b) (antiossidanti), parte B 1 g), i) (leganti e antiagglomeranti), parte B 2 b) (aromatizzanti), come pure i prodotti inseriti nella
+categoria 4 (additivi zootecnici) per gli scopi menzionati in riferimento alle
+suddette categorie.
 
 7.
 
@@ -3246,11 +3331,11 @@ Gli alimenti per animali, le materie prime per gli alimenti per animali, gli
 alimenti composti per animali, gli additivi per gli alimenti per animali, le sostanze ausiliarie per la lavorazione che servono alla fabbricazione degli alimenti per animali e certi prodotti usati nell’alimentazione animale non devono essere stati prodotti con l’impiego di organismi geneticamente modificati
 o di prodotti da essi derivati né contenere siffatti prodotti.
 
-45
+46
 
 910.181
 
-Agricoltura
+Agricoltura biologica. O del DEFR
 
 Allegato 670
 (art. 4a cpv. 2)
@@ -3297,16 +3382,17 @@ Devono essere soddisfatte le esigenze di cui all’allegato 2 dell’ordinanza d
 
 71
 
-46
-
 Introdotto dal n. II dell’O del DEFR del 23 ago. 2000 (RU 2000 2508). Nuovo testo
 giusta n. I 2 dell’O del DEFR del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008
 5829).
 RS 910.132.4
 
-Agricoltura biologica. O del DEFR
+47
 
 910.181
+
+Agricoltura
+
 Allegato 772
 (art. 4b)
 
@@ -3396,6 +3482,8 @@ state inattivate o uccise:
 
 72
 
+48
+
 –
 
 Saccharomyces cerevisiae
@@ -3407,11 +3495,9 @@ Introdotto dal n. II dell’O del DEFR del 23 ago. 2000 (RU 2000 2508). Nuovo te
 giusta il n. III cpv. 2 dell’O del DEFR del 31 ott. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6357).
 
-47
+Agricoltura biologica. O del DEFR
 
 910.181
-
-Agricoltura
 
 Parte B
 Additivi per alimenti per animali
@@ -3516,12 +3602,14 @@ amianto
 73
 74
 
-48
-
 RS 916.307
 RS 916.307.1
 
-Agricoltura biologica. O del DEFR
+49
+
+910.181
+
+Agricoltura
 
 Codice
 
@@ -3555,8 +3643,6 @@ E 599
 1
 
 Perlite
-
-910.181
 
 Descrizione e condizioni per l’uso
 
@@ -3606,6 +3692,8 @@ Categoria 3: Additivi nutrizionali
 Gruppo funzionale: a) vitamine e provitamine
 Codice
 
+50
+
 Categoria/
 gruppo
 funzionale
@@ -3627,19 +3715,17 @@ agricoli possono essere
 utilizzate per gli animali
 monogastrici.
 
-49
-
-910.181
+Agricoltura biologica. O del DEFR
 
 Codice
-
-Agricoltura
 
 Categoria/
 gruppo
 funzionale
 
 Sostanza
+
+910.181
 
 Descrizione e condizioni per l’uso
 
@@ -3708,20 +3794,20 @@ Selenio
 
 3b
 
-50
-
 3b
 
 3b
+
+Descrizione e condizioni per l’uso
 
 – Selenato di sodio
 – Selenito di sodio
 
-Descrizione e condizioni per l’uso
-
-Agricoltura biologica. O del DEFR
+51
 
 910.181
+
+Agricoltura
 
 4. Additivi zootecnici
 Codice
@@ -3732,16 +3818,15 @@ funzionale
 
 Sostanza
 
-Descrizione e condizioni per l’uso
-
 Enzimi e microorganismi
 
-51
+52
+
+Descrizione e condizioni per l’uso
+
+Agricoltura biologica. O del DEFR
 
 910.181
-
-Agricoltura
-
 Allegato 875
 (art. 4c)
 
@@ -3819,8 +3904,6 @@ calce.
 75
 76
 
-52
-
 –
 
 prodotti a base di iodio per la disinfezione dei capezzoli;
@@ -3834,9 +3917,11 @@ L’elenco dei principi attivi notificati è ottenibile contro pagamento presso 
 notifica per i prodotti chimici, 3003 Berna, oppure può essere consultato gratuitamente
 all’indirizzo Internet www.cheminfo.ch
 
+53
+
 910.181
 
-Agricoltura biologica. O del DEFR
+Agricoltura
 
 Allegato 977
 (art. 16b cpv. 1 e 16e)
@@ -3888,6 +3973,8 @@ commerciale del prodotto
 
 77
 
+54
+
 14. Quantitativo
 dichiarato nell’unità
 appropriata (chilogrammi, litri, ecc.)
@@ -3900,11 +3987,9 @@ mag. 2008 (RU 2008 2907), dal n. II dell’O del DEFR del 1° mag. 2009 (RU 2009
 dal n. II cpv. 2 dell’O del DEFR del 18 nov. 2009 (RU 2009 6337) e dal n. II dell’O del
 DEFR del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2369).
 
-53
-
 910.181
 
-Agricoltura
+Agricoltura biologica. O del DEFR
 
 15. Dichiarazione dell’ente o dell’autorità di cui alla casella 1
 Si certifica che i prodotti indicati nella casella 12 sono stati ottenuti conformemente alle
@@ -3939,16 +4024,16 @@ Nome e firma del responsabile
 
 78
 
-54
-
 R (CE) n. 834/2007 del Consiglio del 28 giu. 2007 relativo alla produzione biologica e
 all’etichettatura dei prodotti biologici e che abroga il regolamento (CEE) n. 2092/91,
 GU L 189 del 20.7.2007 pag. 1; modificato da ultimo dal R (CE) n. 967/2008 del
 Consiglio del 29 sett. 2008, GU L 264 del 3.10.2008, pag. 1.
 
+55
+
 910.181
 
-Agricoltura biologica. O del DEFR
+Agricoltura
 
 Parte B: Estratto del certificato di controllo
 Confederazione Svizzera
@@ -4012,7 +4097,9 @@ Data:
 Nome e firma del responsabile
 Timbro dell’ente competente
 
-55
+56
+
+Agricoltura biologica. O del DEFR
 
 910.181
 
@@ -4023,13 +4110,12 @@ Nome dell’impresa
 Data:
 Nome e firma del responsabile
 
-56
+57
+
+910.181
 
 Agricoltura
 
-Agricoltura biologica. O del DEFR
-
-910.181
 Allegato 1079
 (art. 16i)
 
@@ -4038,21 +4124,26 @@ Nessuna registrazione per il momento
 
 79
 
+58
+
 Introdotto dal n. II cpv. 3 dell’O del DEFR del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5357).
 
-57
+Agricoltura biologica. O del DEFR
 
 910.181
-
-Agricoltura
-
 Allegato 1180
 (art. 4d)
 
 80
 
-58
-
 Introdotto dal n. II cpv. 3 dell’O del DEFR del 18 nov. 2009 (RU 2009 6337). Abrogato
 dal n. II cpv. 2 dell’O del 27 ott. 2010, con effetto dal 1° gen. 2011 (RU 2010 5863).
+
+59
+
+910.181
+
+60
+
+Agricoltura
