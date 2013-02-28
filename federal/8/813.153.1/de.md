@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Verordnung vom 18. Mai 2005 über Gebühren für den Bundesvollzug der Chemikaliengesetzgebung (Chemikaliengebührenverordnung, ChemGebV)"
 short: "ChemGebV"
 lang: "de"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20121201-de-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20130301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Chemikaliengesetzgebung
 813.153.1
 
 (Chemikaliengebührenverordnung, ChemGebV)
-vom 18. Mai 2005 (Stand am 1. Dezember 2012)
+vom 18. Mai 2005 (Stand am 1. März 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 47 des Chemikaliengesetzes vom 15. Dezember 20001 (ChemG)
@@ -227,8 +227,9 @@ Bearbeitung eines Antrages zur Ausnahme von den Kennzeichnungs- und Verpackungsv
 200– 1 000
 
 Bereinigt gemäss Ziff. I der V vom 28. Feb. 2007 (AS 2007 857), Ziff. III der V vom
-22. April 2009 (AS 2009 1759), Anhang Ziff. 3 der V vom 7. Nov. 2012 (AS 2012 6103)
-und Ziff. III der V vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6161).
+22. April 2009 (AS 2009 1759), Anhang Ziff. 3 der V vom 7. Nov. 2012 (AS 2012 6103),
+Ziff. III der V vom 7. Nov. 2012 (AS 2012 6161) und Ziff. I der V vom 13. Febr. 2013, in
+Kraft seit 1. März 2013 (AS 2013 571).
 SR 813.11
 
 3
@@ -239,9 +240,9 @@ Chemikalien
 
 II. Gebühren nach der Biozidprodukteverordnung vom 18. Mai 20058
 (VBP)
-Die Gebührenrahmen in den Ziffern 1.1; 1.2.1; 1.2.3; 1.5 und 1.6 sind auf Biozidprodukte mit einem Wirkstoff ausgerichtet. Pro weiterem Wirkstoff werden
-zusätzliche 720 Franken verrechnet. Für Biozidprodukte, die Mikroorganismen
-enthalten, wird ein Zuschlag von 1000–5000 Franken berechnet.
+Die Gebührenrahmen in den Ziffern 1.1, 1.2.1 und 1.2.3 sind auf Biozidprodukte mit
+einem Wirkstoff ausgerichtet. Pro weiteren Wirkstoff werden zusätzliche 3500
+Franken verrechnet.
 Franken
 
 1
@@ -263,34 +264,33 @@ mit Empfehlung einer Behörde eines EU- oder EFTAMitgliedstaates (Art. 17 Abs. 3
 
 7 200– 28 800
 
-1.2.2
-
 ohne Empfehlung einer Behörde eines EU- oder EFTAMitgliedstaates (Vollprüfung)
 
 35 800–143 300
-
-1.2.3
 
 wenn der neue Wirkstoff in einem anderen Biozidprodukt
 bereits zugelassen wurde
 
 2 500– 10 000
 
+1.2.2
+1.2.3
+
+15 000– 60 000
+
 1.3
 
 Zulassung ZN nach Artikel 7 Buchstabe a Ziffer 3 VBP
-
-4 000– 11 500
-
-600–
-
-2 300
 
 1.4
 
 Zulassung ZA nach Artikel 7 Buchstabe a Ziffer 5 VBP
 
 1 300– 32 000
+
+600–
+
+2 300
 
 1.5
 
@@ -302,11 +302,11 @@ Registrierung nach Artikel 7 Buchstabe b VBP
 
 Anerkennung nach Artikel 7 Buchstabe c VBP
 
+4 800
+
 1.6.1
 
 Zulassung in einem EU- oder EFTA-Mitgliedstaat
-
-2 900
 
 1.6.2
 
@@ -328,7 +328,7 @@ Entwicklung nach Artikel 32 VBP
 
 2
 
-4 800
+5 000– 10 000
 
 3
 
@@ -338,6 +338,8 @@ VBP
 3.1
 
 Zulassung ZL, ZnL, ZA
+
+500– 10 000
 
 3.2
 
@@ -364,8 +366,6 @@ Rahmenformulierung
 4
 
 SR 813.12
-
-500– 10 000
 
 500
 
@@ -495,5 +495,5 @@ des Schweizerischen Heilmittelinstituts.
 
 SR 813.112.1
 [AS 2001 3525, 2002 3321, 2004 1367, 2005 2129. AS 2006 3681 Art. 14]. Siehe heute:
-die V über die Gebühren des Schweizerischen Heilmittelinstituts vom 22. Juni 2006
+die V über die Gebühren des Schweizerischen Heilmittelinstituts vom 2. Dez. 2011
 (SR 812.214.5).
