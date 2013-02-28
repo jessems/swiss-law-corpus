@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordonnance du 19 mai 2010 réglant la mise sur le marché de produits fabriqués selon des prescriptions techniques étrangères et la surveillance du marché de ceux-ci (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)"
 short: "OPPEtr"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20130101-fr-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20130301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ selon des prescriptions techniques étrangères
 et la surveillance du marché de ceux-ci
 (Ordonnance sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères, OPPEtr)
-du 19 mai 2010 (Etat le 1er janvier 2013)
+du 19 mai 2010 (Etat le 1er mars 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 16a, al. 2, let. e, et 31, al. 1, de la loi fédérale du 6 octobre 1995
@@ -275,8 +275,12 @@ des prescriptions étrangères
 
 6.25 les bois et les produits en bois soumis à l’ordonnance du 4 juin 2010 sur
 la déclaration concernant le bois et les produits en bois26 qui ne satisfont pas aux prescriptions relatives à la déclaration énoncées aux art. 2
-à 4 de ladite ordonnance.
-7.27 les machines de chantier visées à l’art. 19a de l’OPair28, si elles ne satisfont pas aux exigences énoncées à l’annexe 4, ch. 3, OPair.
+à 4 de ladite ordonnance,
+7.27 les machines de chantier visées à l’art. 19a de l’OPair28, si elles ne satisfont pas aux exigences énoncées à l’annexe 4, ch. 3, OPair,
+8.29 les fourrures et les produits de la pelleterie soumis aux dispositions de
+l’ordonnance du 7 décembre 2012 sur la déclaration des fourrures et des
+produits de la pelleterie30 qui ne respectent pas les art. 3 à 7 de ladite
+ordonnance.
 Art. 3
 
 Vérification des exceptions énumérées à l’art. 2
@@ -289,7 +293,7 @@ harmonisées dans les domaines mentionnés à l’art. 2 ou qu’elle modifie ce
 
 b.
 
-par le Conseil fédéral, tous les cinq ans, sur proposition du Département fédéral de l’économie, de la formation et de la recherche (DEFR)29.
+par le Conseil fédéral, tous les cinq ans, sur proposition du Département fédéral de l’économie, de la formation et de la recherche (DEFR)31.
 
 Section 3
 
@@ -300,6 +304,14 @@ Art. 4
 Demande d’autorisation
 
 1 Peuvent déposer une demande d’autorisation selon l’art. 16c LETC:
+
+25
+26
+27
+28
+29
+30
+31
 
 a.
 
@@ -314,8 +326,25 @@ c.
 
 les producteurs de denrées alimentaires en Suisse qui entendent mettre également sur le marché suisse une denrée alimentaire destinée à l’exportation
 dans l’UE ou dans l’Espace économique européen (EEE);
+Introduit par l’art. 10 de l’O du 4 juin 2010 sur la déclaration concernant le bois et les
+produits en bois, en vigueur depuis le 1er oct. 2010 (RO 2010 2873).
+RS 944.021
+Introduit par le ch. I 4 de l’O du 29 juin 2011 sur des adaptations d’O dans le domaine de
+l'environnement, en vigueur depuis le 1er août 2011 (RO 2011 3379).
+RS 814.318.142.1
+Introduit par l’art. 13 de l’O du 7 déc. 2012 sur la déclaration des fourrures, en vigueur
+depuis le 1er mars 2013 (RO 2013 579).
+RS 944.022
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
+5
+
+946.513.8
 d.
+
+Commerce extérieur
 
 les producteurs de denrées alimentaires en Suisse qui produisent uniquement
 pour le marché domestique.
@@ -324,29 +353,7 @@ pour le marché domestique.
 
 a.
 
-25
-26
-27
-28
-29
-
 le nom et l’adresse du requérant et une adresse de notification en Suisse;
-
-Introduit par l’art. 10 de l’O du 4 juin 2010 sur la déclaration concernant le bois et les
-produits en bois, en vigueur depuis le 1er oct. 2010 (RO 2010 2873).
-RS 944.021
-Introduit par le ch. I 4 de l’O du 29 juin 2011 sur des adaptations d’O dans le domaine de
-l'environnement, en vigueur depuis le 1er août 2011 (RO 2011 3379).
-RS 814.318.142.1
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-
-5
-
-946.513.8
-
-Commerce extérieur
 
 b.
 
@@ -402,11 +409,6 @@ Information sur le produit
 1 L’OFSP vérifie que l’échantillon d’emballage muni de son étiquette est conforme
 
 aux exigences en matière d’information sur le produit prévues à l’art. 16e LETC.
-2 Lorsque
-
-l’information sur le produit satisfait aux exigences prévues à l’al. 1,
-l’OFSP ne peut exiger la modification de l’information sur le produit, dénomination
-spécifique incluse, que si, à défaut, la denrée alimentaire mettrait en danger la sécurité ou la santé des personnes.
 
 6
 
@@ -415,17 +417,23 @@ des prescriptions étrangères
 
 946.513.8
 
+2 Lorsque
+
+l’information sur le produit satisfait aux exigences prévues à l’al. 1,
+l’OFSP ne peut exiger la modification de l’information sur le produit, dénomination
+spécifique incluse, que si, à défaut, la denrée alimentaire mettrait en danger la sécurité ou la santé des personnes.
+
 3 Sont réservées:
 
 a.
 
 les dispositions concernant la mise en avant de la provenance suisse selon la
-loi du 28 août 1992 sur la protection des marques30;
+loi du 28 août 1992 sur la protection des marques32;
 
 b.
 
 les dispositions concernant la protection des appellations d’origine et des indications géographiques des produits agricoles et des produits agricoles
-transformés de l’ordonnance du 28 mai 1997 sur les AOP et les IGP31.
+transformés de l’ordonnance du 28 mai 1997 sur les AOP et les IGP33.
 
 Art. 7
 
@@ -443,7 +451,7 @@ force.
 SECO en est informé.
 5 Au surplus, la procédure d’autorisation est régie par la loi fédérale du 20 décembre
 
-1968 sur la procédure administrative32.
+1968 sur la procédure administrative34.
 Art. 8
 
 Contenu des décisions de portée générale
@@ -473,10 +481,9 @@ denrée alimentaire est fabriquée en Suisse.
 
 peut différer de la dénomination spécifique que le droit suisse utilise pour désigner
 la denrée alimentaire correspondante.
-
-30
-31
 32
+33
+34
 
 RS 232.11
 RS 910.12
@@ -524,7 +531,7 @@ celle-ci doit satisfaire aux nouvelles prescriptions.
 des denrées alimentaires sont modifiées de telle sorte que des intérêts publics visés à
 l’art. 4, al. 4, let. a à e, LETC sont menacés, l’OFSP révoque la décision de portée
 générale.
-Art. 10a33
+Art. 10a35
 
 Autorisations exclues pour certains produits agricoles
 
@@ -532,26 +539,26 @@ Autorisations exclues pour certains produits agricoles
 
 Suisse pour les produits agricoles suivants:
 
-33
-34
 35
 36
+37
+38
 
 8
 
 a.
 
 les produits agricoles et les denrées alimentaires qui en sont issues désignés
-conformément à l’ordonnance du 25 mai 2011 sur les dénominations «montagne» et «alpage»34;
+conformément à l’ordonnance du 25 mai 2011 sur les dénominations «montagne» et «alpage»36;
 
 b.
 
 le vin soumis à l’ordonnance du DFI du 23 novembre 2005 sur les boissons
-alcooliques35;
+alcooliques37;
 
 c.
 
-les produits et les denrées alimentaires désignés conformément à l’ordonnance du 22 septembre 1997 sur l’agriculture biologique36.
+les produits et les denrées alimentaires désignés conformément à l’ordonnance du 22 septembre 1997 sur l’agriculture biologique38.
 
 Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5821).
@@ -716,13 +723,13 @@ Dispositions transitoires
 1 Les allégations de santé relatives aux denrées alimentaires mises sur le marché
 
 conformément à l’art. 16a, al. 1, LETC sont régies par les prescriptions de la législation sur les denrées alimentaires jusqu’au 31 décembre 2010.
-1bis La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2011.37
-1ter La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2012.38
-1quater La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2013.39
+1bis La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2011.39
+1ter La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2012.40
+1quater La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2013.41
 2 Jusqu’au 30 juin 2011, les exigences relatives à l’efficacité énergétique des mo-
 
 teurs électriques standard alimentés par le secteur d’une puissance nominale oscillant entre 0,75 kW et 375 kW sont celles fixées aux art. 7, 10 et 11 ainsi qu’à
-l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie40.
+l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie42.
 Art. 20
 
 Entrée en vigueur
@@ -730,10 +737,10 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er juillet 2010, sous réserve de l’al. 2.
 2 L’art. 2, let. b, ch. 11, entre en vigueur le 1er janvier 2012.
 
-37
-38
 39
 40
+41
+42
 
 Introduit par le ch. III de l’O du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
 (RO 2010 4611).
@@ -753,9 +760,9 @@ Annexe
 (art. 18)
 
 Modification du droit en vigueur
-…41
+…43
 
-41
+43
 
 12
 
