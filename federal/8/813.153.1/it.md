@@ -5,19 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Ordinanza del 18 maggio 2005 sugli emolumenti per l'esecuzione della legislazione in materia di prodotti chimici da parte delle autorità federali (Ordinanza sugli emolumenti in materia di prodotti chimici, OEPChim)"
 short: "OEPChim"
 lang: "it"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20121201-it-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20130301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20130301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 813.153.1
 Ordinanza
 sugli emolumenti per l’esecuzione della legislazione
-in materia di prodotti chimici da parte
-delle autorità federali
+in materia di prodotti chimici da parte delle autorità
+federali
 (Ordinanza sugli emolumenti in materia di prodotti chimici,
 OEPChim)
-del 18 maggio 2005 (Stato 1° dicembre 2012)
+del 18 maggio 2005 (Stato 1° marzo 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 47 della legge del 15 dicembre 20001 sui prodotti chimici (LPChim);
@@ -235,8 +235,9 @@ etichettatura e di imballaggio (art. 48a OPChim)
 200– 1 000
 
 Aggiornato dal n. I dell’O del 28 feb. 2007 (RU 2007 857), dal n. III dell’O del
-22 apr. 2009 (RU 2009 1759), dal n. 3 dell’all. all’O del 7 nov. 2012 (RU 2012 6103)
-e dal n. III dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6161).
+22 apr. 2009 (RU 2009 1759), dal n. 3 dell’all. all’O del 7 nov. 2012 (RU 2012 6103),
+dal n. III dell’O del 7 nov. 2012 (RU 2012 6161) e dal n. I dell’O del 13 feb. 2013, in
+vigore dal 1° mar. 2013 (RU 2013 571).
 RS 813.11
 
 3
@@ -247,9 +248,9 @@ Prodotti chimici
 
 II. Emolumenti secondo l’ordinanza del 18 maggio 20058 sui biocidi
 (OBioc)
-Il quadro tariffario degli emolumenti di cui ai numeri 1.1, 1.2.1, 1.2.3, 1.5 e 1.6 si
-riferiscono a biocidi con un principio attivo. Per ogni principio attivo supplementare
-vengono fatturati altri 720 franchi.
+Il quadro tariffario degli emolumenti di cui ai numeri 1.1, 1.2.1 e 1.2.3 si riferisce a
+biocidi con un principio attivo. Per ogni principio attivo supplementare vengono
+fatturati altri 3500 franchi.
 Fr.
 
 1
@@ -272,7 +273,7 @@ OBioc:
 con raccomandazione di un’autorità di uno Stato membro
 dell’UE o dell’AELS (art. 17 cpv. 3 OBioc)
 
-4 000– 11 500
+15 000–60 000
 
 7 200– 28 800
 
@@ -313,7 +314,7 @@ Riconoscimento secondo l’articolo 7 lettera c OBioc:
 
 omologazione in uno Stato membro dell’UE o dell’AELS
 
-2 900
+5 000–10 000
 
 1.6.2
 
@@ -504,4 +505,4 @@ emolumenti dell’Istituto svizzero per gli agenti terapeutici.
 
 RS 813.112.1
 [RU 2001 3525, 2002 3321, 2004 1367, 2005 2129 n II. RU 2006 3681 art. 14].
-Vedi ora l’O del 22 giu. 2006 (RS 812.214.5).
+Vedi ora l’O del 2 dic. 2011 (RS 812.214.5).

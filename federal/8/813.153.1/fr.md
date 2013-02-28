@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Ordonnance du 18 mai 2005 sur les émoluments perçus en application de la législation sur les produits chimiques (Ordonnance sur les émoluments relatifs aux produits chimiques, OEChim)"
 short: "OEChim"
 lang: "fr"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20121201-fr-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20130301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de la législation sur les produits chimiques
 
 (Ordonnance sur les émoluments relatifs aux produits chimiques,
 OEChim)
-du 18 mai 2005 (Etat le 1er décembre 2012)
+du 18 mai 2005 (Etat le 1er mars 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 47 de la loi du 15 décembre 2000 sur les produits chimiques (LChim)1,
@@ -234,8 +234,9 @@ d’étiquetage et d’emballage (art. 48a OChim)
 200– 1 000
 
 Mise à jour selon le ch. I de l’O du 28 fév. 2007 (RO 2007 857), le ch. III de l’O du
-22 avril 2009 (RO 2009 1759), le ch. 3 de l’annexe à l’O du 7 nov. 2012 (RO 2012 6103)
-et le ch. III de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012 (RO 2012 6161).
+22 avril 2009 (RO 2009 1759), le ch. 3 de l’annexe à l’O du 7 nov. 2012 (RO 2012 6103),
+le ch. III de l’O du 7 nov. 2012 (RO 2012 6161) et le ch. I de l’O du 13 fév. 2013,
+en vigueur depuis le 1er mars 2013 (RO 2013 571).
 RS 813.11
 
 3
@@ -246,11 +247,9 @@ Produits chimiques
 
 II. Emoluments perçus en application de l’ordonnance du 18 mai 2005
 sur les produits biocides (OPBio)8
-Les fourchettes d’émolument fixées aux ch. 1.1, 1.2.1, 1.2.3, 1.5 et 1.6 s’entendent
-pour des produits biocides contenant une seule substance active. Chaque substance
-active supplémentaire donne lieu à un supplément d’émolument de 720 francs. Les
-produits biocides contenant des microorganismes font l’objet d’un supplément de
-1000 à 5000 francs.
+Les fourchettes d’émolument fixées aux ch. 1.1, 1.2.1 et 1.2.3 s’entendent pour des
+produits biocides contenant une seule substance active. Chaque substance active
+supplémentaire donne lieu à un supplément d’émolument de 3500 francs.
 Francs
 
 1
@@ -271,7 +270,7 @@ Autorisation AnL selon art. 7, let. a, ch. 2, OPBio:
 avec recommandation émanant d’un Etat membre de l’UE
 ou de l’AELE (art. 17, al. 3, OPBio)
 
-7 200– 28 800
+7 200–28 800
 
 sans recommandation émanant d’un Etat membre de l’UE
 ou de l’AELE (examen complet)
@@ -281,28 +280,30 @@ ou de l’AELE (examen complet)
 lorsque la nouvelle substance active a déjà été autorisée
 dans un autre produit biocide
 
-2 500– 10 000
+2 500–10 000
 
 1.2.2
 1.2.3
 
-4 000– 11 500
+15 000–60 000
 
 1.3
 
 Autorisation AN selon art. 7, let. a, ch. 3, OPBio
 
+600–2 300
+
 1.4
 
 Autorisation AE selon art. 7, let. a, ch. 5, OPBio
 
-1 300– 32 000
+1 300–32 000
 
 1.5
 
 Enregistrement selon art. 7, let. b, OPBio
 
-2 300–
+2 300–4 800
 
 1.6
 
@@ -313,30 +314,23 @@ Reconnaissance selon art. 7, let. c, OPBio:
 d’une autorisation émanant d’un Etat membre de l’UE ou
 de l’AELE
 
-2 900
-
-d’un enregistrement émanant d’un Etat membre de l’UE ou
-de l’AELE
-
-2 200
-
 1.6.2
 1.7
 
 2
 
-600–
-
+d’un enregistrement émanant d’un Etat membre de l’UE ou
+de l’AELE
 Autorisation ou enregistrement sur la base d’une
 formulation-cadre ou établissement d’une formulationcadre selon art. 15 OPBio
 Autorisation d’un essai à des fins de recherche et de
 développement selon art. 32 OPBio
 
-2 300
-4 800
+5 000–10 000
+2 200
 
 500
-1 300– 32 000
+1 300–32 000
 
 3
 
@@ -347,13 +341,23 @@ OPBio
 
 Autorisation AL, AnL, AE
 
-500– 10 000
+500–10 000
 
 3.2
 
 Enregistrement
 
-500–
+500– 5 000
+
+3.3
+
+Reconnaissance
+
+500–1 300
+
+3.4
+
+Formulation-cadre
 
 8
 
@@ -361,21 +365,13 @@ Enregistrement
 
 RS 813.12
 
-5 000
+500
 
 Emoluments
 
 813.153.1
 
 Francs
-
-3.3
-
-Reconnaissance
-
-3.4
-
-Formulation-cadre
 
 4
 
@@ -386,15 +382,21 @@ Modification
 sur la base de nouvelles informations selon art. 21,
 let. a à d, OPBio
 
-4.2
-
-5
+500–10 000
 
 en cas d’inscription de la substance active dans la liste I
 ou IA, avec adaptation de la décision correspondante
 (art. 22, al. 2, OPBio)
+
+1 600–6 400
+
 Révocation selon art. 25 OPBio
 
+500–10 000
+
+4.2
+
+5
 6
 
 Dispositions transitoires
@@ -407,18 +409,8 @@ Autorisation AC selon art. 62, al. 2, et annexe 9 OPBio
 
 Autorisation AnL selon art. 62, al. 2 et 3, OPBio
 
-500– 1 300
-500
-
-500– 10 000
-
-1 600–
-
-6 400
-
-500– 10 000
 200
-17 900– 71 600
+17 900–71 600
 
 III. Emoluments perçus en application de l’ordonnance du 18 mai 2005
 sur la réduction des risques liés aux produits biocides (ORRChim)9
@@ -440,20 +432,20 @@ l’annexe 1.17, ch. 2, al. 4
 
 Emolument de base pour une substance et un emploi
 
-10 000 – 40 000
+10 000–40 000
 
 2.2
 
 Emolument supplémentaire pour une substance supplémentaire d’un groupe de substances selon l’annexe XI,
 section 1.5, du règlement (CE) no 1907/200610
 
-1 000 – 10 000
+1 000–10 000
 
 2.3
 
 Emolument supplémentaire pour un emploi supplémentaire
 
-1 000 – 10 000
+1 000–10 000
 
 9
 10
@@ -482,9 +474,7 @@ Contrôle du respect des bonnes pratiques de laboratoire,
 préparation, exécution, rédaction du rapport,
 par demi-journée et par inspecteur
 
-600 –
-
-900
+600–900
 
 Les émoluments perçus par l’Institut suisse des produits thérapeutiques sont fixés au
 ch. IV, al. 3, de l’annexe de l’ordonnance du 9 novembre 2001 sur les émoluments
@@ -497,4 +487,4 @@ de l’Institut suisse des produits thérapeutiques12.
 
 RS 813.112.1
 [RO 2001 3525, 2002 3321, 2004 1367, 2005 2129 ch II. RO 2006 3681 art. 14].
-Voir actuellement l’O du 22 juin 2006 (RS 812.214.5).
+Voir actuellement l’O du 2 déc. 2011 (RS 812.214.5).
