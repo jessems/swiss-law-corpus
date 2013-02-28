@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "711.41"
 title: "Kantonale Verordnung über Grundeigentümerbeiträge und -gebühren"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/711.41/versions/3905/show_as_json"
+version: "2013-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/711.41/versions/5139/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15585"
 format: "lexwork"
 ---
@@ -13,13 +13,15 @@ format: "lexwork"
 
 Kantonale Verordnung über Grundeigentümerbeiträge und -gebühren\*
 
-Vom 03.07.1978 (Stand 01.01.2012)
+(GBV)
+
+Vom 03.07.1978 (Stand 01.03.2013)
 
 Der Kantonsrat von Solothurn
 
 gestützt auf § 117 des Planungs- und Baugesetzes (PBG) vom 3. Juli 1978[^1] und §§ 117 bis 121 des Gesetzes über Wasser, Boden und Abfall (GWBA) vom 4. März 2009[^2]
 
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 9. März 1967, sowie nach Kenntnisnahme von Botschaft und Entwurf vom 11. September 1990\*
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 9. März 1976, sowie nach Kenntnisnahme von Botschaft und Entwurf vom 11. September 1990\*
 
 beschliesst:
 
@@ -56,7 +58,7 @@ beschliesst:
 
 ###### § 5\* 4. Anwendungsbereich
 
-<sup>1</sup> Diese Verordnung findet Anwendung auf die öffentlichen Erschliessungsanlagen, welche dem Verkehr, der Abwasserbeseitigung und der Wasserversorgung dienen. Die Gemeinden können es auch für andere Erschliessungsanlagen als anwendbar erklären.
+<sup>1</sup> Diese Verordnung findet Anwendung auf die öffentlichen Erschliessungsanlagen, welche dem Verkehr, der Abwasserbeseitigung und der Wasserversorgung dienen. Die Gemeinden können sie auch für andere Erschliessungsanlagen als anwendbar erklären.
 
 <sup>2</sup> Öffentliche Erschliessungsanlagen sind Anlagen, die in den Erschliessungsplänen enthalten sind oder welche sich bereits im Eigentum der Gemeinde befinden.
 
@@ -166,9 +168,9 @@ beschliesst:
 
 ###### § 20 6. Fälligkeit und Zahlung a) Grundsatz
 
-<sup>1</sup> Die Beiträge werden mit der Zustellung der definitiven Beitragsverfügung fällig.
+<sup>1</sup> Die Beiträge werden 30 Tage nach der Zustellung der definitiven Beitragsverfügung fällig.\*
 
-<sup>2</sup> Nach Ablauf einer Zahlungsfrist von 30 Tagen wird die Beitragsforderung zum Zinssatz der Solothurner Kantonalbank für erste Hypotheken verzinslich. Dies gilt auch, wenn die Fälligkeit durch die Ergreifung eines Rechtsmittels hinausgeschoben wird.
+<sup>2</sup> Nach diesem Zeitpunkt wird die Beitragsforderung zum Verzugszinssatz für kantonale Steuern verzinslich. Dies gilt auch, wenn die Fälligkeit durch die Ergreifung eines Rechtsmittels hinausgeschoben wird.\*
 
 <sup>3</sup> Zahlungspflichtig ist der Eigentümer des Grundstückes im Zeitpunkt der Zustellung der definitiven Beitragsverfügung beziehungsweise der Festsetzung der Abschlagszahlung. Mit ihm haftet der frühere Eigentümer während 5 Jahren solidarisch, wenn seit der Auflage des Beitragsplanes (§ 15 ) das Eigentum gewechselt hat.
 
@@ -210,7 +212,7 @@ beschliesst:
 
 ###### § 25 8. Härtefälle a) allgemein
 
-<sup>1</sup> Der Gemeinderat hat in Härtefällen auf Gesuch hin die Bezahlung der Beiträge in höchstens 10 Jahresraten zu gestatten. Während der Stundung ist die Schuld zum Zinsfuss der Solothurner Kantonalbank für erste Hypotheken zu verzinsen, sofern nicht der Gemeinderat eine Herabsetzung oder Aufhebung der Zinspflicht anordnet.
+<sup>1</sup> Der Gemeinderat hat in Härtefällen auf Gesuch hin die Bezahlung der Beiträge in höchstens 10 Jahresraten zu gestatten. Während der Stundung ist die Schuld zum Verzugszinssatz für kantonale Steuern zu verzinsen, sofern nicht der Gemeinderat eine Herabsetzung oder Aufhebung der Zinspflicht anordnet.\*
 
 ###### § 26\* …
 
@@ -234,13 +236,15 @@ beschliesst:
 
 <sup>2</sup> Die Ansätze sind von der Gemeinde in einem Reglement nach § 3 litera a) festzulegen. Dabei kann sie für Erschliessungsanlagen, die nur durch Gebühren finanziert werden, höhere Ansätze bestimmen.\*
 
-<sup>3</sup> Bei einer Erhöhung der Gebäudeversicherungssumme infolge Neu- oder Umbauten ist eine Nachzahlung zu leisten. Die Gemeinde kann bestimmen, dass bei einer Erhöhung der Gebäudeversicherungssumme um weniger als 5 % keine Anschlussgebühr nachzuzahlen ist.
+<sup>3</sup> Bei einer Erhöhung der Gebäudeversicherungssumme infolge baulicher Massnahmen ist eine Nachzahlung zu leisten. Die Gemeinde kann bestimmen, dass bei einer Erhöhung der Gebäudeversicherungssumme um weniger als 5 % keine Anschlussgebühr nachzuzahlen ist.\*
+
+<sup>4</sup> Hat der Grundeigentümer besondere bauliche Massnahmen im energetischen oder umwelttechnischen Bereich realisiert, hat er für den darauf entfallenden Anteil des massgebenden Berechnungswertes keine Anschlussgebühren zu entrichten. Den Nachweis dieses Anteils hat der Grundeigentümer zu erbringen.\*
 
 ###### § 30 b) Fälligkeit
 
-<sup>1</sup> Die Anschlussgebühr wird mit der Inanspruchnahme der Erschliessungsanlage fällig und ist innert 30 Tagen seit Rechnungsstellung zu bezahlen.
+<sup>1</sup> Die Anschlussgebühr wird 30 Tage nach Zustellung der Rechnung fällig. Diese darf erst nach der Inanspruchnahme der Erschliessungsanlage erfolgen.\*
 
-<sup>2</sup> Nach Ablauf dieser Frist wird die Gebührenforderung zum Zinssatz der Solothurner Kantonalbank für erste Hypotheken verzinslich. Dies gilt auch, wenn die Fälligkeit durch die Ergreifung eines Rechtsmittels hinausgeschoben wird.
+<sup>2</sup> Nach diesem Zeitpunkt wird die Gebührenforderung zum Verzugszinssatz für kantonale Steuern verzinslich. Dies gilt auch, wenn die Fälligkeit durch die Ergreifung eines Rechtsmittels hinausgeschoben wird.\*
 
 <sup>3</sup> Zahlungspflichtig ist der Eigentümer des angeschlossenen Gebäudes im Zeitpunkt des Anschlusses.
 
@@ -254,9 +258,9 @@ beschliesst:
 
 ###### § 33 b) Fälligkeit
 
-<sup>1</sup> Die Benützungsgebühren werden mit der Rechnungsstellung fällig und sind innert 30 Tagen zu bezahlen.
+<sup>1</sup> Die Benützungsgebühren werden 30 Tage nach Zustellung der Rechnung fällig.\*
 
-<sup>2</sup> Nach Ablauf dieser Frist wird die Gebührenforderung zum Zinssatz der Solothurner Kantonalbank für erste Hypotheken verzinslich. Dies gilt auch, wenn die Fälligkeit durch die Ergreifung eines Rechtsmittels hinausgeschoben wird.
+<sup>2</sup> Nach diesem Zeitpunkt wird die Gebührenforderung zum Verzugszinssatz für kantonale Steuern verzinslich. Dies gilt auch, wenn die Fälligkeit durch die Ergreifung eines Rechtsmittels hinausgeschoben wird.\*
 
 ###### § 34 4. Grundpfandrecht und Vollstreckung
 
@@ -350,13 +354,13 @@ Die Gemeinde kann diese Ansätze erhöhen.
 
 ###### § 45 b) Massgebende Kosten
 
-<sup>1</sup> Grundlage für die Berechnung der massgebenden Kosten nach § 14 bilden beim Mischsystem die angenommenen, aufgrund der tatsächlichen Verhältnisse (Länge und Leitung, Bautiefe, Baugrund usw.) entstehenden Erstellungskosten für einen Normalabwasserkanal vom 250 mm Durchmesser.
+<sup>1</sup> Grundlage für die Berechnung der massgebenden Kosten nach § 14 bilden beim Mischsystem die angenommenen, aufgrund der tatsächlichen Verhältnisse (Länge der Leitung, Bautiefe, Baugrund usw.) entstehenden Erstellungskosten für einen Normalabwasserkanal vom 250 mm Durchmesser.
 
 <sup>2</sup> Beim Trennsystem ist bei der Berechnung der massgebenden Kosten nach Absatz 1 von einem Normalabwasserkanal von 250 mm Durchmesser für Meteorwasser und einem solchen von 200 mm Durchmesser für Schmutzwasser auszugehen.
 
 ###### § 46 2. Anschlussgebühr
 
-<sup>1</sup> Die Anschlussgebühr berechnet sich nach § 29 dieser Verordnung[^5], sofern die Gemeinde nicht eine andere Berechnungsgrundlage beschliesst.
+<sup>1</sup> Die Anschlussgebühr berechnet sich nach § 29.\*
 
 ###### § 47 3. Benützungsgebühr
 
@@ -382,7 +386,7 @@ Die Gemeinde kann diese Ansätze erhöhen.
 
 ###### § 50 2. Anschlussgebühr
 
-<sup>1</sup> Die Anschlussgebühr berechnet sich nach § 29 dieser Verordnung[^6], sofern die Gemeinde nicht eine andere Berechnungsgrundlage beschliesst.
+<sup>1</sup> Die Anschlussgebühr berechnet sich nach § 29.\*
 
 ###### § 51\* 3. Benützungsgebühr
 
@@ -392,15 +396,15 @@ Die Gemeinde kann diese Ansätze erhöhen.
 
 ###### § 52 1. Verhältnis zu den Gemeindereglementen
 
-<sup>1</sup> Die Reglemente der Gemeinden sind mit dem Inkrafttreten dieser Verordnung[^7] aufgehoben, soweit sie ihm widersprechen.
+<sup>1</sup> Die Reglemente der Gemeinden sind mit dem Inkrafttreten dieser Verordnung[^5] aufgehoben, soweit sie ihm widersprechen.
 
 <sup>2</sup> Die Gemeinden haben ihre Reglemente, soweit notwendig, innert 2 Jahren dem neuen Recht anzupassen.
 
 ###### § 53
 
-<sup>1</sup> Beiträge, für welche der Beitragsplan vor dem Inkrafttreten dieser Verordnung[^8] aufgelegt worden ist, und Gebühren, welche für den Anschluss von Bauten geschuldet werden, deren Bewilligung vor diesem Zeitpunkt erteilt worden ist, sind nach altem Recht zu erheben.
+<sup>1</sup> Beiträge, für welche der Beitragsplan vor dem Inkrafttreten dieser Verordnung[^6] aufgelegt worden ist, und Gebühren, welche für den Anschluss von Bauten geschuldet werden, deren Bewilligung vor diesem Zeitpunkt erteilt worden ist, sind nach altem Recht zu erheben.
 
-<sup>2</sup> Das alte Recht ist auch massgebend, wenn eine Abwasserbeseitigungsanlage oder eine Wasserversorgungsanlage vor Inkrafttreten dieser Verordnung[^9] fertiggestellt wurde und die Erstellungskosten durch Erhebung von Anschlussgebühren finanziert werden.
+<sup>2</sup> Das alte Recht ist auch massgebend, wenn eine Abwasserbeseitigungsanlage oder eine Wasserversorgungsanlage vor Inkrafttreten dieser Verordnung[^7] fertiggestellt wurde und die Erstellungskosten durch Erhebung von Anschlussgebühren finanziert werden.
 
 <sup>3</sup> Bei Benützungsgebühren ist auf den Zeitpunkt der Fälligkeit abzustellen.
 
@@ -414,7 +418,7 @@ Die Gemeinde kann diese Ansätze erhöhen.
 
 ###### § 56 4. Zeitpunkt des Inkrafttretens
 
-<sup>1</sup> Diese Verordnung[^10] tritt auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
+<sup>1</sup> Diese Verordnung[^8] tritt auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
 
 Inkrafttreten am 1. November 1980.
 
@@ -424,10 +428,10 @@ GS 87, 501
 
 # Anhänge
 
-- [Anhang 1: Verkehrsanlage/Beitragsplan](https://bgs.so.ch/api/annex_document_dictionaries/391)
-- [Anhang 2: Verkehrsanlage/Beitragsberechnung](https://bgs.so.ch/api/annex_document_dictionaries/392)
-- [Anhang 3: Abwasserbeseitigungsanlage/Beitragsplan](https://bgs.so.ch/api/annex_document_dictionaries/393)
-- [Anhang 4: Abwasserbeseitigungsanlage/Beitragsberechnung](https://bgs.so.ch/api/annex_document_dictionaries/394)
+- [Anhang 1: Verkehrsanlage/Beitragsplan](https://bgs.so.ch/api/annex_document_dictionaries/2339)
+- [Anhang 2: Verkehrsanlage/Beitragsberechnung](https://bgs.so.ch/api/annex_document_dictionaries/2340)
+- [Anhang 3: Abwasserbeseitigungsanlage/Beitragsplan](https://bgs.so.ch/api/annex_document_dictionaries/2341)
+- [Anhang 4: Abwasserbeseitigungsanlage/Beitragsberechnung](https://bgs.so.ch/api/annex_document_dictionaries/2342)
 
 # \* Änderungstabelle - Nach Beschluss
 
@@ -466,6 +470,17 @@ GS 87, 501
 | 17.03.2010 | 01.09.2010 | § 51 | totalrevidiert | - |
 | 24.08.2011 | 01.01.2012 | § 24 Abs. 1 | geändert | GS 2011, 20 |
 | 24.08.2011 | 01.01.2012 | § 24 Abs. 2 | aufgehoben | GS 2011, 20 |
+| 05.09.2012 | 01.03.2013 | § 20 Abs. 1 | geändert | GS 2012, 65 |
+| 05.09.2012 | 01.03.2013 | § 20 Abs. 2 | geändert | GS 2012, 65 |
+| 05.09.2012 | 01.03.2013 | § 25 Abs. 1 | geändert | GS 2012, 65 |
+| 05.09.2012 | 01.03.2013 | § 29 Abs. 3 | geändert | GS 2012, 65 |
+| 05.09.2012 | 01.03.2013 | § 29 Abs. 4 | eingefügt | GS 2012, 65 |
+| 05.09.2012 | 01.03.2013 | § 30 Abs. 1 | geändert | GS 2012, 65 |
+| 05.09.2012 | 01.03.2013 | § 30 Abs. 2 | geändert | GS 2012, 65 |
+| 05.09.2012 | 01.03.2013 | § 33 Abs. 1 | geändert | GS 2012, 65 |
+| 05.09.2012 | 01.03.2013 | § 33 Abs. 2 | geändert | GS 2012, 65 |
+| 05.09.2012 | 01.03.2013 | § 46 Abs. 1 | geändert | GS 2012, 65 |
+| 05.09.2012 | 01.03.2013 | § 50 Abs. 1 | geändert | GS 2012, 65 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -487,13 +502,22 @@ GS 87, 501
 | § 12 | 26.02.1992 | 01.09.1992 | totalrevidiert | - |
 | § 13 | 26.02.1992 | 01.09.1992 | aufgehoben | - |
 | § 14 Abs. 2, a) | 26.02.1992 | 01.09.1992 | geändert | - |
+| § 20 Abs. 1 | 05.09.2012 | 01.03.2013 | geändert | GS 2012, 65 |
+| § 20 Abs. 2 | 05.09.2012 | 01.03.2013 | geändert | GS 2012, 65 |
 | § 21 | 26.02.1992 | 01.09.1992 | totalrevidiert | - |
 | § 22 Abs. 1 | 26.02.1992 | 01.09.1992 | geändert | - |
 | § 24 Abs. 1 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 20 |
 | § 24 Abs. 2 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 20 |
+| § 25 Abs. 1 | 05.09.2012 | 01.03.2013 | geändert | GS 2012, 65 |
 | § 26 | 26.02.1992 | 01.09.1992 | aufgehoben | - |
 | § 28 Abs. 2 | 26.06.2007 | 01.01.2008 | geändert | - |
 | § 29 Abs. 2 | 26.06.2007 | 01.01.2008 | geändert | - |
+| § 29 Abs. 3 | 05.09.2012 | 01.03.2013 | geändert | GS 2012, 65 |
+| § 29 Abs. 4 | 05.09.2012 | 01.03.2013 | eingefügt | GS 2012, 65 |
+| § 30 Abs. 1 | 05.09.2012 | 01.03.2013 | geändert | GS 2012, 65 |
+| § 30 Abs. 2 | 05.09.2012 | 01.03.2013 | geändert | GS 2012, 65 |
+| § 33 Abs. 1 | 05.09.2012 | 01.03.2013 | geändert | GS 2012, 65 |
+| § 33 Abs. 2 | 05.09.2012 | 01.03.2013 | geändert | GS 2012, 65 |
 | § 39 Abs. 1, c) | 26.02.1992 | 01.09.1992 | geändert | - |
 | § 40 Abs. 3 | 26.02.1992 | 01.09.1992 | geändert | - |
 | § 42 Abs. 1 | 26.02.1992 | 01.09.1992 | geändert | - |
@@ -501,8 +525,10 @@ GS 87, 501
 | § 42 Abs. 6 | 26.02.1992 | 01.09.1992 | aufgehoben | - |
 | § 43 | 26.02.1992 | 01.09.1992 | totalrevidiert | - |
 | § 44 | 26.02.1992 | 01.09.1992 | totalrevidiert | - |
+| § 46 Abs. 1 | 05.09.2012 | 01.03.2013 | geändert | GS 2012, 65 |
 | § 47 Abs. 1 | 17.03.2010 | 01.09.2010 | geändert | - |
 | § 48 | 26.02.1992 | 01.09.1992 | totalrevidiert | - |
+| § 50 Abs. 1 | 05.09.2012 | 01.03.2013 | geändert | GS 2012, 65 |
 | § 51 | 17.03.2010 | 01.09.2010 | totalrevidiert | - |
 
 [^1]: BGS 711.1.
@@ -510,8 +536,6 @@ GS 87, 501
 [^3]: SR 281.1.
 [^4]: Fassung vom 17. Mai 1992; BGS 711.11.
 [^5]: Fassung vom 26. Februar 1992.
-[^6]: Fassung vom 26. Februar 1992.
-[^7]: Fassung vom 26. Februar 1992.
+[^6]: Fassung vom 26. Februar 1992; GS 92, 406.
+[^7]: Fassung vom 26. Februar 1992; GS 92, 406.
 [^8]: Fassung vom 26. Februar 1992; GS 92, 406.
-[^9]: Fassung vom 26. Februar 1992; GS 92, 406.
-[^10]: Fassung vom 26. Februar 1992; GS 92, 406.
