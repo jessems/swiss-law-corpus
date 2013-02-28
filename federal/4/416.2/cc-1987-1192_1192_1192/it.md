@@ -4,8 +4,8 @@ sr: "416.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1192_1192_1192"
 title: "Legge federale del 19 giugno 1987 sulle borse di studio a studenti e artisti stranieri in Svizzera"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1192_1192_1192/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1192_1192_1192-20130101-it-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1192_1192_1192/20130301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1192_1192_1192-20130301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ e artisti stranieri in Svizzera
 
 416.2
 
-del 19 giugno 1987 (Stato 1° gennaio 2013)
+del 19 giugno 1987 (Stato 1° marzo 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti l’articolo 27quater capoverso 2 della Costituzione federale1
+visti l’articolo 66 della Costituzione federale1
 e la competenza della Confederazione in materia di relazioni con l’estero;
-visto il messaggio del Consiglio federale del 3 settembre 19862,
+visto il messaggio del Consiglio federale del 3 settembre 19862,3
 decreta:
 Art. 1
 
@@ -42,9 +42,8 @@ c.
 
 permettere a giovani artisti stranieri di perfezionarsi.
 
-2 La Confederazione partecipa alle spese per la preparazione specifica e linguistica
+2 …4
 
-dei borsisti.
 Art. 2
 
 Mezzi
@@ -59,36 +58,45 @@ b.
 
 assegni per spese particolari;
 
-c.
+c.5 …
+2 Le borse sono calcolate in modo da coprire il costo della vita dei borsisti nel luogo
 
-contributi per la preparazione specifica e linguistica.
-
-2 Le borse sono calcolate in modo da coprire, nel luogo di formazione, il costo della
-
-vita dei borsisti e, se è il caso, delle loro famiglie.
+di formazione.6
 3 Il Consiglio federale disciplina i particolari.
 
+RU 1987 1192
+1
+RS 101
+2
+FF 1986 III 149
+3
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 547; FF 2012 2727).
+4
+Abrogato dal n. I della LF del 28 set. 2012, con effetto dal 1° mar. 2013 (RU 2013 547;
+FF 2012 2727).
+5
+Abrogata dal n. I della LF del 28 set. 2012, con effetto dal 1° mar. 2013 (RU 2013 547;
+FF 2012 2727).
+6
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 547; FF 2012 2727).
+
+1
+
+416.2
 Art. 3
+
+Indennità di studio
 
 Nuove borse
 
 1 La Confederazione offre, per ogni anno di formazione, un determinato numero di
 
 nuove borse ai Paesi prescelti.
+2 Nove decimi delle borse disponibili sono ripartiti tra gli studenti dei Paesi in svi-
 
-RU 1987 1192
-1
-[RU 1964 93]. Vedi ora la Cost. del 18 apr. 1999 (RS 101).
-2
-FF 1986 III 149
-
-1
-
-416.2
-
-Indennità di studio
-
-2 Nove decimi delle borse disponibili sono ripartiti tra gli studenti dei Paesi in sviluppo e gli studenti dei Paesi industrializzati. Il resto è destinato agli artisti.
+luppo e gli studenti dei Paesi industrializzati. Il resto è destinato agli artisti.
 3 Di regola, l’offerta ai Paesi industrializzati è subordinata alla reciprocità.
 
 Art. 4
@@ -141,48 +149,50 @@ Sospensione e restituzione
 1 La borsa non è o non è più versata se le condizioni di cui all’articolo 4 non sono o
 
 non sono più adempiute.
-2 Se un borsista non è idoneo per la formazione scelta, la borsa può essergli lasciata
-
-per un’altra formazione più appropriata.
+2 …7
 3 Se le borse e gli assegni sono assegnati in base a indicazioni false o incomplete, il
 
 candidato può essere obbligato a restituire le somme ricevute.
-Art. 7
 
-Competenza
-
-Il Dipartimento federale dell’economia, della formazione e della ricerca3 assegna le
-borse; quelle universitarie le assegna su proposta della Commissione federale delle
-borse.
-
-3
+7
 
 2
 
-Nuova espr. giusta il n. I 12 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
-in vigore dal 1° gen. 2013 (RU 2012 3655).
+Abrogato dal n. I della LF del 28 set. 2012, con effetto dal 1° mar. 2013 (RU 2013 547;
+FF 2012 2727).
 
-Studenti e artisti stranieri in Svizzera
+Borse di studio a studenti e artisti stranieri in Svizzera. L
 
-Art. 8
+Art. 7
 
 416.2
 
-Commissione federale delle borse
+Competenza
 
-1 La Commissione federale delle borse consta di rappresentanti della Confederazio-
+1 Il Dipartimento federale dell’economia, della formazione e della ricerca8 assegna le
 
-ne, della Conferenza dei direttori cantonali della pubblica istruzione, delle università
-svizzere e degli studenti. La Commissione può, secondo i casi, far capo ad altri specialisti.
-2 Il Consiglio federale elegge i membri e il presidente della Commissione. La Confe-
+borse; quelle universitarie le assegna su proposta della Commissione federale delle
+borse.
+2 Può delegare la competenza alla Segreteria di Stato per l’educazione e la ricerca.9
 
-renza dei direttori cantonali della pubblica istruzione e le università svizzere propongono i loro rappresentanti.
-Art. 9
+Art. 810
 
-Credito
+Commissione federale delle borse per studenti stranieri
 
-L’Assemblea federale stabilisce di volta in volta nel preventivo annuale l’impoto
-massimo che può essere assegnato per prestazioni secondo l’articolo 2 capoverso 1.
+1 La Commissione federale delle borse per studenti stranieri consta di rappresentanti
+
+delle scuole universitarie svizzere, della Conferenza dei rettori delle università svizzere, della Conferenza dei rettori delle scuole universitarie professionali svizzere e
+degli studenti. La Commissione può, secondo i casi, far capo ad altri specialisti.
+2 Il Consiglio federale elegge i membri e il presidente della Commissione. Le scuole
+
+universitarie svizzere, la Conferenza dei rettori delle università svizzere e la Conferenza dei rettori delle scuole universitarie professionali svizzere propongono i loro
+rappresentanti.
+Art. 911
+
+Finanziamento
+
+Il credito d’impegno pluriennale per i contributi di cui all’articolo 2 capoverso 1 è
+accordato dall’Assemblea federale mediante decreto federale semplice1.
 Art. 10
 
 Esecuzione
@@ -194,6 +204,20 @@ Referendum e entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Essa entra in vigore il 1° gennaio 1988.
+
+8
+9
+10
+11
+
+Nuova espr. giusta il n. I 12 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
+in vigore dal 1° gen. 2013 (RU 2012 3655).
+Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 547;
+FF 2012 2727).
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 547; FF 2012 2727).
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 547; FF 2012 2727).
 
 3
 
