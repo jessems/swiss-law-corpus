@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "861.31"
 title: "Tarifordnung für die Aufwendungen der ABC-Wehr"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/122127/de"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/122129/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22045"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ Tarifordnung für die Aufwendungen der ABC-Wehr
 
 Tarifordnung
 für die Aufwendungen der ABC-Wehr
-(vom 8. Mai 2009)1
-Das Amt für Abfall, Wasser, Energie und Luft (AWEL) und die Gebäudeversicherungsanstalt (GVZ),
-gestützt auf Art. 36 des Umweltschutzgesetzes vom 7. Oktober 19836,
-Art. 45 des Gewässerschutzgesetzes vom 24. Januar 19917, § 36 Abs. 2
-und § 29 Abs. 4 des Gesetzes über die Feuerpolizei und das Feuerwehrwesen vom 24. September 19784, § 2 der Gebührenordnung zum Vollzug des Umweltrechts vom 3. November 19933 sowie § 13 Abs. 4 der
-Verordnung über den ABC-Schutz vom 28. Februar 20072,
+(vom 26. November 2012)1, 2
+Das Amt für Abfall, Wasser, Energie und Luft (AWEL) und die Gebäudeversicherung Kanton Zürich,
+gestützt auf Art. 36 des Umweltschutzgesetzes vom 7. Oktober 19837,
+Art. 45 des Gewässerschutzgesetzes vom 24. Januar 19918, § 36 Abs. 2
+und § 29 Abs. 4 des Gesetzes über die Feuerpolizei und das Feuerwehrwesen vom 24. September 19785, § 2 der Gebührenordnung zum Vollzug des Umweltrechts vom 3. November 19934 sowie § 13 Abs. 4 der
+Verordnung über den ABC-Schutz vom 28. Februar 20073,
 beschliessen:
 § 1. 1 Die Tarifordnung bestimmt, welche Kosten die Verursacherin Anwendungsoder der Verursacher eines atomaren, biologischen oder chemischen bereich
 Schadenereignisses für die Bewältigung des Ereignisses bezahlen muss.
@@ -29,7 +29,7 @@ wie zum Beispiel Bodenverschmutzungen nach Verkehrsunfällen oder
 Ölschäden (Ölspuren) auf Strassen.
 2 Für die Verrechnung der Aufwendungen von Feuerwehreinsätzen
 bei Verkehrsunfällen und Fahrzeugbränden gilt die entsprechende
-Tarifordnung vom 8. Mai 20095.
+Tarifordnung vom 16. November 20126.
 § 2. 1 Anspruchsberechtigte Stelle gegenüber der Verursacherin Anspruchsberechtigung
 oder dem Verursacher ist die GVZ.
 und finanzielle
@@ -41,10 +41,9 @@ des Gewässerschutzlabors (AWEL),
 c. aus dem Einsatz von Ölsperren, Ölabscheidern, Fahrzeugen einschliesslich Ölwehrschiffen sowie weiteren Geräten,
 d. für das verwendete Verbrauchsmaterial und die Entsorgung von
 Löschwasser,
-e. des Primärpiketts des C-Fachberatungsdienstes, Wissenschaftlicher
-Dienst der Stadtpolizei Zürich und der Wasserschutzpolizei (Stadt
+e. des Primärpiketts des C-Fachberatungsdienstes, Forensisches Institut der Stadtpolizei Zürich und der Wasserschutzpolizei (Stadt
 Zürich),
-1. 7. 09 - 65
+1. 4. 13 - 80
 
 1
 
@@ -60,11 +59,12 @@ an die GVZ.
 Personalkosten
 
 § 3. 1 Für den Einsatz von Personal werden folgende Kosten verrechnet:
-a. Feuerwehrpersonal: die Personalkosten gemäss der Entschädigungsverordnung der Gemeinde, der die einsatzleistende Feuerwehr angehört, zuzüglich Fr. 60 pro Einsatzstunde und Angehörige
-oder Angehörigen der Feuerwehr für die Vorhaltekosten (Einsatzvorbereitung),
+a. Feuerwehrpersonal: Fr. 125 pro Einsatzstunde für Angehörige der
+Milizfeuerwehren, Fr. 180 pro Einsatzstunde für Angehörige der
+Berufsfeuerwehren,
 b. Fachberatungs- und Pikettdienste des AWEL, der Stadt Zürich
-(Wissenschaftlicher Dienst der Stadtpolizei) und der GVZ: Fr. 128
-pro Einsatzstunde,
+(Forensisches Institut der Stadtpolizei) und der GVZ: Fr. 128 pro
+Einsatzstunde,
 c. übrige Einsatzkräfte wie beigezogene Expertinnen, Experten oder
 weitere Dritte: die von diesen in Rechnung gestellten Kosten,
 zuzüglich 3% Umtriebsentschädigung.
@@ -73,11 +73,9 @@ Alarmierung bis zur Entlassung, einschliesslich der Wiederherstellung
 der Einsatzbereitschaft der Fahrzeuge und Geräte (Retablierung). Die
 erste angebrochene Einsatzstunde wird als volle Stunde verrechnet.
 Die weitere Einsatzzeit wird auf die Viertelstunde genau verrechnet.
-3 Zusätzlich zu den Kosten gemäss Abs. 1 können die nachgewiesenen Verpflegungskosten, einschliesslich alkoholfreie Getränke, verrechnet werden, jedoch
-a. höchstens Fr. 22.50 pro Person nach einer Mindesteinsatzdauer von
-vier Stunden,
-b. höchstens weitere Fr. 27 pro Person bei einer Einsatzdauer von
-mehr als acht Stunden.
+3 Die Tarife nach Absatz 1 lit. a umfassen auch die Vorhaltekosten
+nach § 29 Abs. 1 lit. a und c des Gesetzes über die Feuerpolizei und das
+Feuerwehrwesen5.
 
 Fahrzeug- und
 Gerätekosten
@@ -91,67 +89,58 @@ e.
 f.
 g.
 
-2
-
 ABC-Messfahrzeug
 Anhänger
 Autodrehleiter (ADL), mind. 25 m
-Chemikalienpumpe
-Containertransportfahrzeug
-(WELAB), leer
+Containertransportfahrzeug, leer
 Einsatzleit-/Kommandofahrzeug
-Flüssiggasequipment
-
-Fr.
-Fr.
-Fr.
-Fr.
-
-700 pro Einsatzstunde
-100 pro Einsatzstunde
-400 pro Einsatzstunde
-250 pro Einsatzstunde
-
-Fr. 600 pro Fahrzeug und Einsatz
-Fr. 300 pro Einsatzstunde
-Fr. 1800 pro Einsatz
-
-Tarifordnung für die Aufwendungen der ABC-Wehr
-h. Gerätschaften wie: Motorspritze,
+Container Umpumpequipment
+Gerätschaften wie: Motorspritze,
 Tauchpumpe, Kettensäge,
 Wassersauger, Lüftungsgerät usw.
-i. Hochleistungslüfterfahrzeug
-j. Hubrettungsfahrzeug
-k. Kreislaufgeräte
-l. Löschcontainer
-m. B-Laboratorium
-n. Öl-/Chemie-/Strahlenwehrfahrzeug (ABCF)
-o. Ölabscheider mobil
-p. Ölsperre Glatt in Hochfelden
-q. Ölsperren mobil
-r. Ölwehrschiff
-s. Pikettfahrzeuge AWEL, Boder C-Fachberatende (BFB, CFB)
-t. Pionierfahrzeug (PiF)
-u. Schaumcontainer
-v. Tanklöschfahrzeug (TLF)
-w. übrige Einsatzfahrzeuge
-x. Universallöschfahrzeug (ULF)
-y. Vollschutzanzug
+h. Hochleistungslüfterfahrzeug
+i. Hubrettungsfahrzeug
+j. Kreislaufgeräte
+k. B-Laboratorium
 
-861.31
+2
+
+Fr. 700 pro Einsatzstunde
+Fr. 100 pro Einsatzstunde
+Fr. 400 pro Einsatzstunde
+Fr. 500 pro Fahrzeug und Einsatz
+Fr. 300 pro Einsatzstunde
+Fr. 2500 pro Einsatz
 
 Fr. 40 pro Gerät pro Einsatzstunde
 Fr. 300 pro Einsatzstunde
 Fr. 350 pro Einsatzstunde
 Fr. 120 pro Gerät und Einsatz
-Fr. 100 pro Gerät und Einsatz
 Fr. 1500 pro Analyse und Einsatz
+
+Tarifordnung für die Aufwendungen der ABC-Wehr
+Öl-/Chemie-/Strahlenwehrfahrzeug (ABCF)
+m. Ölabscheider mobil
+n. Ölsperre Glatt in Hochfelden
+o. Ölsperren mobil
+p. Ölwehrschiff
+q. Pikettfahrzeuge AWEL, B- oder
+C-Fachberatende (BFB, CFB)
+r. Pionierfahrzeug (PiF)
+s. Tanklöschfahrzeug (TLF)
+t. übrige Einsatzfahrzeuge
+u. Universallöschfahrzeug (ULF)
+v. Vollschutzanzug
+
+861.31
+
+l.
+
 Fr. 600 pro Einsatzstunde
-Fr. 70 pro Gerät und Einsatz
+Fr. 500 pro Gerät und Einsatztag
 Fr. 2400 pro Einsatz
-Fr. 30 pro Gerät und Einsatz
-Fr. 800 pro Einsatzstunde
-Fr.
+Fr. 50 pro Element und Einsatz
+Fr. 300 pro Einsatzstunde
 Fr.
 Fr.
 Fr.
@@ -161,28 +150,31 @@ Fr.
 
 100 pro Einsatzstunde
 300 pro Einsatzstunde
-100 pro Gerät und Einsatz
 300 pro Einsatzstunde
 100 pro Einsatzstunde
 400 pro Einsatzstunde
 150 pro Anzug und Einsatz
 
-2 Die verrechenbare Einsatzzeit beginnt mit der Ausfahrt des Fahrzeuges aus dem Feuerwehrlokal und endet mit dessen Rückkehr.
+2
+
+Die verrechenbare Einsatzzeit beginnt mit der Ausfahrt des Fahrzeuges aus dem Feuerwehrlokal und endet mit dessen Rückkehr.
 Erfolgt die Verrechnung nach Einsatzstunden, wird die erste angebrochene Einsatzstunde als volle Stunde verrechnet. Die weitere Einsatzzeit wird auf die Viertelstunde genau verrechnet.
 3 Die in den Fahrzeugen mitgeführten Geräte sind mit Ausnahme
-der Vollschutzanzüge und Kreislaufgeräte in den Fahrzeugkosten
-inbegriffen.
-4 Fahrzeuge und Geräte von beigezogenen Dritten werden zu den
+der Vollschutzanzüge und Kreislaufgeräte in den Fahrzeugkosten inbegriffen.
+4 Die Tarife nach Absatz 1 umfassen auch die Vorhaltekosten nach
+§ 29 Abs. 1 lit. b des Gesetzes über die Feuerpolizei und das Feuerwehrwesen5.
+5 Fahrzeuge und Geräte von beigezogenen Dritten werden zu den
 von diesen in Rechnung gestellten Kosten, zuzüglich 3% Umtriebsentschädigung, verrechnet.
-
 § 5. 1 Für den Einsatz von Verbrauchsmaterial werden die Kosten Verbrauchsfür den Ersatz des Materials, zuzüglich 10% Umtriebsentschädigung, material und
 verrechnet. Die Kosten basieren auf dem Richtpreis des von der GVZ weitere Kosten
-betriebenen Materiallagers (ohne Subventionen) oder, wenn dort
-nicht erhältlich, auf dem Selbstkostenpreis.
-2 Für die Entsorgung von Löschwasser und Abfällen werden die
-tatsächlichen Entsorgungskosten, zuzüglich 3% Umtriebsentschädigung, verrechnet.
+betriebenen Materiallagers (ohne Subventionen) oder, wenn dort nicht
+erhältlich, auf dem Selbstkostenpreis.
+2 Für die Entsorgung von mit toxischen oder umweltgefährdenden
+Stoffen verunreinigtem Löschwasser und Abfällen werden die tatsächlichen Entsorgungskosten, zuzüglich 3% Umtriebsentschädigung, verrechnet.
+3 Für die Reinigung von Kanalisationsanlagen und weitere Sanierungsarbeiten werden die von den ausführenden Dritten in Rechnung
+gestellten Kosten, zuzüglich 3% Umtriebsentschädigung, verrechnet.
 
-1. 7. 09 - 65
+1. 4. 13 - 80
 
 3
 
@@ -190,31 +182,29 @@ tatsächlichen Entsorgungskosten, zuzüglich 3% Umtriebsentschädigung, verrechn
 
 Tarifordnung für die Aufwendungen der ABC-Wehr
 
-3 Für die Reinigung von Kanalisationsanlagen und weitere Sanierungsarbeiten werden die von den ausführenden Dritten in Rechnung
-gestellten Kosten, zuzüglich 3% Umtriebsentschädigung, verrechnet.
 4 Für Untersuchungen des Gewässerschutzlabors oder von weiteren Laboratorien werden die von diesen in Rechnung gestellten Kosten, zuzüglich 3% Umtriebsentschädigung, verrechnet.
 5 Der Personalaufwand für das Überprüfen und nötigenfalls Überarbeiten von Brandschutz- und Feuerwehreinsatzplänen wird gemäss
 § 3 Abs. 1 verrechnet.
 6 Für Fehlalarme werden im Einzelfall höchstens Fr. 1800 verrechnet.
 
-Inkrafttreten
-und Aufhebung
-bisherigen
-Rechts
+Personalkosten
+der Feuerwehren gegenüber der GVZ
 
-§ 6. 1 Diese Tarifordnung tritt auf den 1. Juni 2009 in Kraft.
-2 Die Tarifordnung für die Aufwendungen der ABC-Wehr vom
-27. März 2006 wird auf diesen Zeitpunkt aufgehoben.
+§ 6. Die Feuerwehren verrechnen die Personalkosten aus Einsätzen gegenüber der GVZ (zentrale Inkassostelle) zu den Tarifen der
+Entschädigungsverordnung ihrer Trägerorganisation (höchstens Fr. 65
+pro Einsatzstunde für Angehörige der Milizfeuerwehren einschliesslich Spesen, höchstens Fr. 120 pro Einsatzstunde für Angehörige der
+Berufsfeuerwehren einschliesslich Spesen).
 
 1
 
-OS 64, 251.
-LS 528.1.
-3 LS 710.2.
-4 LS 861.1.
-5 LS 861.32.
-6 SR 814.01.
-7 SR 814.20.
+OS 68, 68; Begründung siehe ABl 2012-12-07.
+Inkrafttreten: 1. März 2013.
+3 LS 528.1.
+4 LS 710.2.
+5 LS 861.1.
+6 LS 861.32.
+7 SR 814.01.
+8 SR 814.20.
 2
 
 4
