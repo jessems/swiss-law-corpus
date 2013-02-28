@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "243"
 title: "Notariatsgebührenverordnung"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/129631/de"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/129637/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23069"
 format: "pdf"
 ---
@@ -32,18 +32,21 @@ Ziff. 7 des Anhangs,
 b. Zuschriften, Vollmachten, Vorladungen, Gesuche, Anzeigen,
 c. Ausfertigungen, auf die jede Partei Anspruch hat, und Anmeldungszeugnisse.
 § 4. Es werden keine Gebühren erhoben für
-Gebührena. die Löschung von Registereinträgen und Pfandtiteln, vorbehalten freiheit
+Gebührendie Löschung von Registereinträgen und Pfandtiteln, vorbehalten freiheit
 bleibt Ziff. 2.2.4 des Anhangs,
-b. Pfandrechtsherabsetzungen und Vorgangsänderungen, vorbehalten
-bleibt Ziff. 2.3.6.2 des Anhangs,
+b. Pfandrechtsherabsetzungen und Vorgangsänderungen, vorbehalten bleibt Ziff. 2.3.6.2 des Anhangs,
 c. Registereinträge als Ergebnis eines Bereinigungsverfahrens, vorbehalten bleibt Ziff. 2.8.1 des Anhangs,
 d. die Umlegung von land- und forstwirtschaftlichen Grundstücken
 zur Schaffung von grösseren Bewirtschaftungseinheiten, sofern
 mindestens fünf Grundeigentümerinnen oder Grundeigentümer
 beteiligt sind,
-e. die Anmerkung von Lagefixpunkten und öffentlichen Gewässern.
+e. die Anmerkung von Lagefixpunkten und öffentlichen Gewässern,
+f.10 Sicherstellungen von Darlehen und Guthaben infolge Umwandlung
+früherer Investitionsbeiträge und Darlehen des Kantons und der
+Gemeinden im Sinne von §§ 28–30 des Spitalplanungs- und -finanzierungsgesetzes vom 2. Mai 20115.
+a.
 
-1. 10. 09 - 66
+1. 4. 13 - 80
 
 1
 
@@ -109,7 +112,7 @@ Notariatsgebührenverordnung (NotGebV)
 
 § 12. 1 Ist bei der Abwicklung eines Geschäftes mit einer Person Hilfspersonen
 mit einer Behinderung im Sinne des Behindertengleichstellungsgeset- für Behinderte
-zes5 der Beizug einer Hilfsperson erforderlich, trägt der Staat die dafür
+zes6 der Beizug einer Hilfsperson erforderlich, trägt der Staat die dafür
 erforderlichen Kosten.
 2 Der Beizug der Hilfsperson erfolgt im Einvernehmen mit dem
 Notariat.
@@ -128,16 +131,16 @@ b. ihr Inkasso mit Schwierigkeiten verbunden ist.
 Anhangs sind dem Notariat von der Person, die das Begehren stellt,
 auf Verlangen vorzuschiessen.
 § 15. 1 Das Notariat stellt die Gebühren und Auslagen mit Ab- Zahlungsfrist,
-schluss der Amtshandlung in Rechnung. Für Beträge bis zu Fr. 500 Verzugszins
-kann Barzahlung verlangt werden.
+schluss der Amtshandlung in Rechnung. Für Beträge bis zu Fr. 500 kann Verzugszins
+Barzahlung verlangt werden.
 2 Es mahnt die Schuldnerin oder den Schuldner nach Ablauf der
 Zahlungsfrist von 30 Tagen. Ab Datum der Mahnung wird Verzugszins
 von 5% geschuldet.
 3 Zu viel bezahlte Beträge werden mit dem gleichen Zins zurückerstattet.
 § 16. Rechtskräftige Rechnungen über die Notariats- und Grund- Rechtsöffnungsbuchgebühren sowie den Auslagenersatz sind vollstreckbaren gericht- titel
-lichen Urteilen gleichgestellt (Art. 80 Abs. 2 SchKG8).
+lichen Urteilen gleichgestellt (Art. 80 Abs. 2 SchKG9).
 
-1. 10. 09 - 66
+1. 4. 13 - 80
 
 3
 
@@ -156,10 +159,13 @@ OS 64, 280; Inkrafttreten: 1. Juli 2009.
 ABl 2008, 1188.
 3 ABl 2009, 4.
 4 LS 242.
-5 SR 151.3.
-6 SR 210.
-7 SR 220.
-8 SR 281.1.
+5 LS 813.20.
+6 SR 151.3.
+7 SR 210.
+8 SR 220.
+9 SR 281.1.
+10 Eingefügt durch B vom 24. September 2012 (OS 68, 65; ABl 2011, 3128). In
+Kraft seit 1. März 2013.
 2
 
 4
@@ -220,7 +226,7 @@ von der Pfandsumme oder vom Erhöhungsbetrag 1‰
 mindestens
 100
 
-1. 10. 09 - 66
+1. 4. 13 - 80
 
 2.2.1, 2.2.2,
 2.2.4, 2.2.9,
@@ -383,7 +389,7 @@ höchstens
 0,5‰
 2500
 
-1. 10. 09 - 66
+1. 4. 13 - 80
 
 2.5.4
 
@@ -531,7 +537,7 @@ oder Bildung von Gemeinden
 pro Grundstück
 höchstens
 
-1. 10. 09 - 66
+1. 4. 13 - 80
 
 Beurkundungsgebühren
 siehe Ziff.:
@@ -628,8 +634,11 @@ Ansatz/Fr.
 
 2.3.5.2 Änderung der Pfandstelle, sofern nicht gleichzeitig ein Pfandrecht errichtet oder gelöscht wird
 pro Pfandrecht
+50
 2.3.5.3 Umwandlung eines Schuldbriefs
+50
 2.3.5.4 Vormerknahme einer Pfandrechtserneuerung
+50
 2.3.6 Ausstellung und Änderung der Pfandtitel
 2.3.6.1 Ausstellung des Pfandtitels
 pro Grundstück
@@ -645,10 +654,6 @@ pro Grundstück
 pro Pfandtitel höchstens
 2.3.7
 2.3.8
-
-50
-50
-50
 
 20
 20
@@ -675,7 +680,7 @@ je Dienstbarkeit mindestens
 pro Grundstück
 im Rahmen von
 
-1. 10. 09 - 66
+1. 4. 13 - 80
 
 1.2.6
 1.2.3
@@ -855,7 +860,7 @@ siehe Ziff.:
 Änderung von Anmerkungen
 die Hälfte der Gebühr für die Anmerkung
 
-1. 10. 09 - 66
+1. 4. 13 - 80
 
 13
 
@@ -871,7 +876,7 @@ Einführung des Grundbuchs
 Bereinigung der Rechtsverhältnisse, sofern
 damit eine Neufassung von Dienstbarkeiten,
 Grundlasten und angemerkten Rechtsverhältnissen oder die Eintragung bereits bestehender
-dinglicher Rechte (Art. 43 SchlT ZGB6) verbunden
+dinglicher Rechte (Art. 43 SchlT ZGB7) verbunden
 ist, inbegriffen die Einvernahme der Grundeigentümerin oder des Grundeigentümers
 und die Protokollführung
 pro Grundstück
@@ -949,7 +954,7 @@ pro angefangenen oder ganzen Monat
 pro Geschäft pro ganzes oder angefangenes
 Jahr insgesamt mindestens
 
-1. 10. 09 - 66
+1. 4. 13 - 80
 
 80
 
@@ -1105,7 +1110,7 @@ Grundgebühr
 nach Ziff. 1.1.1
 – für übriges Vermögen zusätzlich
 
-1. 10. 09 - 66
+1. 4. 13 - 80
 
 150
 10
@@ -1127,10 +1132,10 @@ Ansatz/Fr.
 oder GmbH
 vom Kapital oder vom Erhöhungsbetrag
 – für Publikumsgesellschaften gemäss Art. 727
-Abs. 1 Ziff. 1 OR7
+Abs. 1 Ziff. 1 OR8
 im Rahmen von
 – für grössere Unternehmen gemäss Art. 727
-Abs. 1 Ziff. 2 und 3 OR7
+Abs. 1 Ziff. 2 und 3 OR8
 im Rahmen von
 – für die übrigen Gesellschaften
 im Rahmen von
@@ -1138,10 +1143,10 @@ im Rahmen von
 wie Statutenänderung, Feststellungen usw.
 vom Kapital
 – Publikumsgesellschaften gemäss Art. 727
-Abs. 1 Ziff. 1 OR7
+Abs. 1 Ziff. 1 OR8
 im Rahmen von
 – für grössere Unternehmen gemäss Art. 727
-Abs. 1 Ziff. 2 und 3 OR7
+Abs. 1 Ziff. 2 und 3 OR8
 im Rahmen von
 – für die übrigen Gesellschaften
 im Rahmen von
@@ -1220,7 +1225,7 @@ wie Eidesstattliche Erklärung, Entkräftung eines
 Schuldscheins, Verlosung, Wettbewerb usw.
 100–10 000
 
-1. 10. 09 - 66
+1. 4. 13 - 80
 
 19
 
@@ -1339,7 +1344,7 @@ im Rahmen von
 
 11
 
-1. 10. 09 - 66
+1. 4. 13 - 80
 
 21
 
