@@ -5,1250 +5,572 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148"
 title: "Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland (BewG)"
 short: "BewG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20110101-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20130301/de/xml/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20130301-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über den Erwerb von Grundstücken
-durch Personen im Ausland
-
 211.412.41
+
+Bundesgesetz<br>über den Erwerb von Grundstücken <br>durch Personen im Ausland
 
 (BewG)
-vom 16. Dezember 1983 (Stand am 1. Januar 2011)
+
+vom 16. Dezember 1983 (Stand am 1. März 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Zuständigkeit des Bundes im Bereich der auswärtigen
-Angelegenheiten1
-sowie die Artikel 64 und 64bis der Bundesverfassung2,3
-nach Einsicht in eine Botschaft des Bundesrates vom 16. September 19814,
+
+gestützt auf die Zuständigkeit des Bundes im Bereich der auswärtigen <br>Angelegenheiten[^1] <br>sowie die Artikel 64 und 64<sup>bis</sup> der Bundesverfassung[^2],[^3] <sup><br></sup>nach Einsicht in eine Botschaft des Bundesrates vom 16. September 1981[^4],
+
 beschliesst:
 
-1. Kapitel: Zweck und Grundsätze
-Art. 1
+# 1. Kapitel: Zweck und Grundsätze
 
-Zweck
+###### Art. 1 Zweck
 
 Dieses Gesetz beschränkt den Erwerb von Grundstücken durch Personen im Ausland, um die Überfremdung des einheimischen Bodens zu verhindern.
-Art. 2
 
-Bewilligungspflicht
+###### Art. 2 Bewilligungspflicht
 
-1 Personen im Ausland bedürfen für den Erwerb von Grundstücken einer Bewilli-
+<sup>1</sup> Personen im Ausland bedürfen für den Erwerb von Grundstücken einer Bewilligung der zuständigen kantonalen Behörde.
 
-gung der zuständigen kantonalen Behörde.
-2 Keiner Bewilligung bedarf der Erwerb, wenn:
+<sup>2</sup>
 
-a.
+Keiner Bewilligung bedarf der Erwerb, wenn:
 
-das Grundstück als ständige Betriebsstätte eines Handels-, Fabrikationsoder eines anderen nach kaufmännischer Art geführten Gewerbes, eines
-Handwerksbetriebes oder eines freien Berufes dient;
+- a. das Grundstück als ständige Betriebsstätte eines Handels‑, Fabrikations- oder eines anderen nach kaufmännischer Art geführten Gewerbes, eines Handwerksbetriebes oder eines freien Berufes dient;
+- b. das Grundstück dem Erwerber als natürlicher Person als Hauptwohnung am Ort seines rechtmässigen und tatsächlichen Wohnsitzes dient; oder
+- c. eine Ausnahme nach Artikel 7 vorliegt.[^5]
 
-b.
+<sup>3</sup> Beim Erwerb von Grundstücken nach Absatz 2 Buchstabe a können durch Wohnanteilvorschriften vorgeschriebene Wohnungen oder dafür reservierte Flächen miterworben werden.[^6]
 
-das Grundstück dem Erwerber als natürlicher Person als Hauptwohnung am
-Ort seines rechtmässigen und tatsächlichen Wohnsitzes dient; oder
+###### Art. 3 Bundesrecht und kantonales Recht
 
-c.
+<sup>1</sup> Die Bewilligung wird nur aus den Gründen erteilt, die dieses Gesetz vorsieht.
 
-eine Ausnahme nach Artikel 7 vorliegt.5
+<sup>2</sup> Die Kantone können zur Wahrung ihrer unterschiedlichen Interessen zusätzliche Bewilligungsgründe und weitergehende Beschränkungen vorsehen, soweit dieses Gesetz sie dazu ermächtigt.
 
-AS 1984 1148
-1
-Dieser Zuständigkeitsumschreibung entspricht Artikel 54 Absatz 1 der BV
-vom 18. April 1999 (SR 101).
-2
-[BS 1 3]. Den genannten Bestimmungen entsprechen heute Art. 122 und 123 der BV vom
-18. April 1999 (SR 101).
-3
-Fassung des ersten und zweiten Lemmas gemäss Anhang Ziff. 4 des
-Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355;
-BBl 1999 2829).
-4
-BBl 1981 III 585
-5
-Eingefügt durch Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086; BBl 1997 II 1221).
+# 2. Kapitel: Bewilligungspflicht
 
-1
+###### Art. 4 Erwerb von Grundstücken
 
-211.412.41
+<sup>1</sup>
 
-Ergänzungs- und Ausführungserlasse zum ZGB
+Als Erwerb eines Grundstückes gilt:
 
-3 Beim Erwerb von Grundstücken nach Absatz 2 Buchstabe a können durch Wohn-
+- a. der Erwerb des Eigentums, eines Baurechts, eines Wohnrechts oder der Nutzniessung an einem Grundstück;
+- b.[^7] die Beteiligung an einer vermögensfähigen Gesellschaft ohne juristische Persönlichkeit, deren tatsächlicher Zweck der Erwerb von Grundstücken ist;
+- c.[^8] der Erwerb des Eigentums oder der Nutzniessung an einem Anteil an einem Immobilienfonds, dessen Anteilscheine auf dem Markt nicht regelmässig gehandelt werden, oder an einem ähnlichen Vermögen;
+- c<sup>bis</sup>.[^9] der Erwerb des Eigentums oder der Nutzniessung an einer Aktie einer Immobilien-SICAV, deren Aktien auf dem Markt nicht regelmässig gehandelt werden, oder an einem ähnlichen Vermögen;
+- d. …[^10]
+- e.[^11] der Erwerb des Eigentums oder der Nutzniessung an einem Anteil an einer juristischen Person, deren tatsächlicher Zweck der Erwerb von Grundstücken ist, sofern die Anteile dieser juristischen Person nicht an einer Börse in der Schweiz kotiert sind;
+- f.[^12] die Begründung und Ausübung eines Kaufs‑, Vorkaufs- oder Rückkaufsrechts an einem Grundstück oder an einem Anteil im Sinne der Buchstaben b, c und e;
+- g. der Erwerb anderer Rechte, die dem Erwerber eine ähnliche Stellung wie dem Eigentümer eines Grundstückes verschaffen.
 
-anteilvorschriften vorgeschriebene Wohnungen oder dafür reservierte Flächen miterworben werden.6
-Art. 3
+<sup>2</sup> Als Erwerb eines Grundstückes gilt auch, wenn eine juristische Person oder eine vermögensfähige Gesellschaft ohne juristische Persönlichkeit ihren statutarischen oder tatsächlichen Sitz ins Ausland verlegt und Rechte an einem Grundstück beibehält, das nicht nach Artikel 2 Absatz 2 Buchstabe a bewilligungsfrei erworben werden kann.[^13]
 
-Bundesrecht und kantonales Recht
+###### Art. 5 Personen im Ausland
 
-1 Die Bewilligung wird nur aus den Gründen erteilt, die dieses Gesetz vorsieht.
-2 Die Kantone können zur Wahrung ihrer unterschiedlichen Interessen zusätzliche
+<sup>1</sup>
 
-Bewilligungsgründe und weitergehende Beschränkungen vorsehen, soweit dieses
-Gesetz sie dazu ermächtigt.
+Als Personen im Ausland gelten:
 
-2. Kapitel: Bewilligungspflicht
-Art. 4
+- a.[^14] Staatsangehörige der Mitgliedstaaten der Europäischen Gemeinschaft oder der Europäischen Freihandelsassoziation, die ihren rechtmässigen und tatsächlichen Wohnsitz nicht in der Schweiz haben;
+- a<sup>bis</sup>.[^15] Staatsangehörige anderer ausländischer Staaten, die nicht das Recht haben, sich in der Schweiz niederzulassen;
+- b. juristische Personen oder vermögensfähige Gesellschaften ohne juristische Persönlichkeit, die ihren statutarischen oder tatsächlichen Sitz im Ausland haben;
+- c. juristische Personen oder vermögensfähige Gesellschaften ohne juristische Persönlichkeit, die ihren statutarischen und tatsächlichen Sitz in der Schweiz haben und in denen Personen im Ausland eine beherrschende Stellung innehaben;
+- d.[^16] natürliche und juristische Personen sowie vermögensfähige Gesellschaften ohne juristische Persönlichkeit, die nicht Personen im Ausland nach den Buchstaben a, a<sup>bis</sup> und c sind, wenn sie ein Grundstück für Rechnung von Personen im Ausland erwerben.
 
-Erwerb von Grundstücken
+<sup>2</sup> …[^17]
 
-1 Als Erwerb eines Grundstückes gilt:
+###### Art. 6 Beherrschende Stellung
 
-a.
+<sup>1</sup> Eine Person im Ausland hat eine beherrschende Stellung inne, wenn sie aufgrund ihrer finanziellen Beteiligung, ihres Stimmrechtes oder aus anderen Gründen allein oder gemeinsam mit anderen Personen im Ausland die Verwaltung oder Geschäftsführung entscheidend beeinflussen kann.
 
-der Erwerb des Eigentums, eines Baurechts, eines Wohnrechts oder der
-Nutzniessung an einem Grundstück;
+<sup>2</sup>
 
-b.7 die Beteiligung an einer vermögensfähigen Gesellschaft ohne juristische Persönlichkeit, deren tatsächlicher Zweck der Erwerb von Grundstücken ist;
-c.
+Die Beherrschung einer juristischen Person durch Personen im Ausland wird vermutet, wenn diese:
 
-der Erwerb des Eigentums oder der Nutzniessung an einem Anteil an einem
-Immobilienanlagefonds, dessen Anteilscheine auf dem Markt nicht regelmässig gehandelt werden, oder an einem ähnlichen Vermögen;
+- a.[^18] mehr als einen Drittel des Aktien-, Stamm- oder Genossenschaftskapitals besitzen;
+- b. über mehr als einen Drittel der Stimmen in der General- oder Gesellschafterversammlung verfügen;
+- c. die Mehrheit des Stiftungsrates oder der Begünstigten einer Stiftung des privaten Rechts stellen;
+- d. der juristischen Person rückzahlbare Mittel zur Verfügung stellen, die mehr als die Hälfte der Differenz zwischen den Aktiven der juristischen Person und ihren Schulden gegenüber nicht bewilligungspflichtigen Personen ausmachen.
 
-d.
+<sup>3</sup>
 
-…8
+Die Beherrschung einer Kollektiv- oder Kommanditgesellschaft durch Personen im Ausland wird vermutet, wenn eine oder mehrere von ihnen:
 
-e.9
+- a. unbeschränkt haftende Gesellschafter sind;
+- b. der Gesellschaft als Kommanditäre Mittel zur Verfügung stellen, die einen Drittel der Eigenmittel der Gesellschaft übersteigen;
+- c. der Gesellschaft oder unbeschränkt haftenden Gesellschaftern rückzahlbare Mittel zur Verfügung stellen, die mehr als die Hälfte der Differenz zwischen den Aktiven der Gesellschaft und ihren Schulden gegenüber nicht bewilligungspflichtigen Personen ausmachen.
 
-der Erwerb des Eigentums oder der Nutzniessung an einem Anteil an einer
-juristischen Person, deren tatsächlicher Zweck der Erwerb von Grundstücken ist, sofern die Anteile dieser juristischen Person nicht an einer Börse
-in der Schweiz kotiert sind;
+<sup>4</sup> Die Beherrschung eines Immobilienfonds durch Personen im Ausland wird vermutet, wenn dessen Verwaltung im Sinne dieses Gesetzes von einer Person im Ausland wahrgenommen wird und die Fondsleitung eine Person im Ausland ist.[^19]
 
-f.10 die Begründung und Ausübung eines Kaufs-, Vorkaufs- oder Rückkaufsrechts an einem Grundstück oder an einem Anteil im Sinne der Buchstaben b, c und e;
-g.
+<sup>5</sup>
 
-6
-7
-8
-9
-10
+Die Beherrschung einer Immobilien-SICAV durch Personen im Ausland wird vermutet, wenn deren Verwaltung im Sinne dieses Gesetzes von einer Person im Ausland wahrgenommen wird und Personen im Ausland:
 
-2
+- a. über mehr als ein Drittel der Stimmen für das Unternehmeraktienkapital verfügen;
+- b. die Mehrheit des Verwaltungsrats stellen;
+- c. rückzahlbare Mittel zur Verfügung stellen, die mehr als die Hälfte der Differenz zwischen den Aktiven des Anlegeraktienkapitals der Immobilien-SICAV und ihren Schulden gegenüber nicht bewilligungspflichten Personen ausmachen.[^20]
 
-der Erwerb anderer Rechte, die dem Erwerber eine ähnliche Stellung wie
-dem Eigentümer eines Grundstückes verschaffen.
-
-Eingefügt durch Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086; BBl 1997 II 1221).
-Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086; BBl 1997 II 1221).
-Aufgehoben durch Ziff. I des BG vom 30. April 1997 (AS 1997 2086; BBl 1997 II 1221).
-Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005
-(AS 2005 1337; BBl 2003 4357).
-Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086; BBl 1997 II 1221).
-
-Erwerb von Grundstücken durch Personen im Ausland – BG
-
-211.412.41
-
-2 Als Erwerb eines Grundstückes gilt auch, wenn eine juristische Person oder eine
-
-vermögensfähige Gesellschaft ohne juristische Persönlichkeit ihren statutarischen
-oder tatsächlichen Sitz ins Ausland verlegt und Rechte an einem Grundstück beibehält, das nicht nach Artikel 2 Absatz 2 Buchstabe a bewilligungsfrei erworben
-werden kann.11
-Art. 5
-
-Personen im Ausland
-
-1 Als Personen im Ausland gelten:
-
-a.12 Staatsangehörige der Mitgliedstaaten der Europäischen Gemeinschaft oder
-der Europäischen Freihandelsassoziation, die ihren rechtmässigen und tatsächlichen Wohnsitz nicht in der Schweiz haben;
-abis.13 Staatsangehörige anderer ausländischer Staaten, die nicht das Recht haben,
-sich in der Schweiz niederzulassen;
-b.
-
-juristische Personen oder vermögensfähige Gesellschaften ohne juristische
-Persönlichkeit, die ihren statutarischen oder tatsächlichen Sitz im Ausland
-haben;
-
-c.
-
-juristische Personen oder vermögensfähige Gesellschaften ohne juristische
-Persönlichkeit, die ihren statutarischen und tatsächlichen Sitz in der Schweiz
-haben und in denen Personen im Ausland eine beherrschende Stellung innehaben;
-
-d.14 natürliche und juristische Personen sowie vermögensfähige Gesellschaften
-ohne juristische Persönlichkeit, die nicht Personen im Ausland nach den
-Buchstaben a, abis und c sind, wenn sie ein Grundstück für Rechnung von
-Personen im Ausland erwerben.
-2 …15
-
-Art. 6
-
-Beherrschende Stellung
-
-1 Eine Person im Ausland hat eine beherrschende Stellung inne, wenn sie aufgrund
-
-ihrer finanziellen Beteiligung, ihres Stimmrechtes oder aus anderen Gründen allein
-oder gemeinsam mit anderen Personen im Ausland die Verwaltung oder Geschäftsführung entscheidend beeinflussen kann.
-11
-12
-
-13
-
-14
-
-15
-
-Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086; BBl 1997 II 1221).
-Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
-die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
-in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
-Eingefügt durch Ziff. I 2 des BG vom 8. Okt. 1999 zum Abk. zwischen der
-Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
-andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701;
-BBl 1999 6128).
-Fassung gemäss Ziff. I 2 des BG vom 8. Okt. 1999 zum Abk. zwischen der
-Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
-andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701;
-BBl 1999 6128).
-Aufgehoben durch Ziff. I des BG vom 30. April 1997 (AS 1997 2086; BBl 1997 II 1221).
-
-3
-
-211.412.41
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-2 Die Beherrschung einer juristischen Person durch Personen im Ausland wird ver-
-
-mutet, wenn diese:
-a.16 mehr als einen Drittel des Aktien-, Stamm- oder Genossenschaftskapitals
-besitzen;
-b.
-
-über mehr als einen Drittel der Stimmen in der General- oder Gesellschafterversammlung verfügen;
-
-c.
-
-die Mehrheit des Stiftungsrates oder der Begünstigten einer Stiftung des privaten Rechts stellen;
-
-d.
-
-der juristischen Person rückzahlbare Mittel zur Verfügung stellen, die mehr
-als die Hälfte der Differenz zwischen den Aktiven der juristischen Person
-und ihren Schulden gegenüber nicht bewilligungspflichtigen Personen ausmachen.
-
-3 Die Beherrschung einer Kollektiv- oder Kommanditgesellschaft durch Personen im
-
-Ausland wird vermutet, wenn eine oder mehrere von ihnen:
-a.
-
-unbeschränkt haftende Gesellschafter sind;
-
-b.
-
-der Gesellschaft als Kommanditäre Mittel zur Verfügung stellen, die einen
-Drittel der Eigenmittel der Gesellschaft übersteigen;
-
-c.
-
-der Gesellschaft oder unbeschränkt haftenden Gesellschaftern rückzahlbare
-Mittel zur Verfügung stellen, die mehr als die Hälfte der Differenz zwischen
-den Aktiven der Gesellschaft und ihren Schulden gegenüber nicht bewilligungspflichtigen Personen ausmachen.
-
-Art. 7
-
-Übrige Ausnahmen von der Bewilligungspflicht17
+###### Art. 7 Übrige Ausnahmen von der Bewilligungspflicht[^21]
 
 Keiner Bewilligung bedürfen:
-a.
 
-gesetzliche Erben im Sinne des schweizerischen Rechts im Erbgang;
+- a. gesetzliche Erben im Sinne des schweizerischen Rechts im Erbgang;
+- b.[^22] Verwandte des Veräusserers in auf- und absteigender Linie sowie dessen Ehegatte, eingetragene Partnerin oder eingetragener Partner;
+- c.[^23] der Erwerber, der bereits Mit- oder Gesamteigentum am Grundstück hat;
+- d. Stockwerkeigentümer für den Tausch ihrer Stockwerke im selben Objekt;
+- e. der Erwerber, der ein Grundstück als Realersatz bei einer Enteignung, Landumlegung oder Güterzusammenlegung nach dem Recht des Bundes oder des Kantons erhält;
+- f. der Erwerber, der ein Grundstück als Ersatz für ein anderes erwirbt, das er an eine öffentlichrechtliche Körperschaft oder Anstalt veräussert hat;
+- g. der Erwerber, der eine geringfügige Fläche infolge einer Grenzbereinigung oder infolge einer Erhöhung der Wertquote von Stockwerkeigentum erwirbt;
+- h.[^24] der Erwerber, dessen Erwerb im staatspolitischen Interesse des Bundes geboten ist; die Fläche darf nicht grösser sein, als es der Verwendungszweck des Grundstücks erfordert;
+- i.[^25] natürliche Personen, die infolge der Liquidation einer vor dem 1. Februar 1974 gegründeten juristischen Person, deren tatsächlicher Zweck der Erwerb von Grundstücken ist, eine Wohnung erwerben, wenn sie nach den damals geltenden Vorschriften im entsprechenden Umfang Anteile an der juristischen Person erworben haben;
+- j.[^26] Staatsangehörige der Mitgliedstaaten der Europäischen Gemeinschaft und der Europäischen Freihandelsassoziation, die als Grenzgänger in der Region des Arbeitsorts eine Zweitwohnung erwerben.
 
-b.18 Verwandte des Veräusserers in auf- und absteigender Linie sowie dessen
-Ehegatte, eingetragene Partnerin oder eingetragener Partner;
-c.19 der Erwerber, der bereits Mit- oder Gesamteigentum am Grundstück hat;
+###### Art. 7a[^27] Institutionelle Begünstigte von Vorrechten, Immunitäten <br>und Erleichterungen
 
-16
-17
-18
-19
+Der Erwerb eines Grundstücks für dienstliche Zwecke durch institutionelle Begünstigte nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^28], die Vorrechte, Immunitäten und Erleichterungen geniessen, untersteht ausschliesslich dem 3. Kapitel des Gaststaatgesetzes.
 
-4
+# 3. Kapitel: Bewilligungs- und Verweigerungsgründe
 
-d.
+###### Art. 8 Allgemeine Bewilligungsgründe
 
-Stockwerkeigentümer für den Tausch ihrer Stockwerke im selben Objekt;
+<sup>1</sup>
 
-e.
+Der Erwerb wird bewilligt, wenn das Grundstück dienen soll:
 
-der Erwerber, der ein Grundstück als Realersatz bei einer Enteignung, Landumlegung oder Güterzusammenlegung nach dem Recht des Bundes oder des
-Kantons erhält;
+- a. …[^29]
+- b. als Kapitalanlage aus der Geschäftstätigkeit ausländischer und ausländisch beherrschter, in der Schweiz zum Geschäftsbetrieb zugelassener Versicherungseinrichtungen, sofern die allgemein anerkannten Anlagegrundsätze beachtet werden und der Wert aller Grundstücke des Erwerbers die von der Versicherungsaufsichtsbehörde als technisch notwendig erachteten Rückstellungen für das Schweizer Geschäft nicht übersteigt;
+- c. zur Personalvorsorge von inländischen Betriebsstätten oder zu ausschliesslich gemeinnützigen Zwecken, wenn der Erwerber für das Grundstück von der direkten Bundessteuer befreit ist;
+- d.[^30] zur Deckung pfandgesicherter Forderungen ausländischer und ausländisch beherrschter, in der Schweiz zum Geschäftsbetrieb zugelassener Banken und Versicherungseinrichtungen in Zwangsverwertungen und Liquidationsvergleichen.
 
-Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005
-(AS 2005 1337; BBL 2003 4357).
-Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086; BBl 1997 II 1221).
-Fassung gemäss Anhang Ziff. 10 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005
-(AS 2005 1337; BBl 2003 4357).
+<sup>2</sup> Einem Erben, welcher der Bewilligung bedarf und keinen Bewilligungsgrund hat, wird der Erwerb mit der Auflage bewilligt, das Grundstück innert zweier Jahre wieder zu veräussern. Weist der Erbe enge, schutzwürdige Beziehungen zum Grundstück nach, so kann die Bewilligung ohne diese Auflage erteilt werden.[^31]
 
-Erwerb von Grundstücken durch Personen im Ausland – BG
+<sup>3</sup> Einer natürlichen Person, die von einer anderen eine Haupt‑, Zweit- oder Ferienwohnung oder eine Wohneinheit in einem Apparthotel erwirbt und dafür mangels kantonaler Bestimmungen oder infolge einer örtlichen Bewilligungssperre keinen Bewilligungsgrund hat, wird die Bewilligung erteilt, wenn ein Härtefall für den Veräusserer vorliegt. Als Härtefall gilt eine nachträglich eingetretene, unvorhersehbare Notlage des Veräusserers, die er nur abwenden kann, indem er das Grundstück an eine Person im Ausland veräussert. …[^32].
 
-211.412.41
+###### Art. 9 Kantonale Bewilligungsgründe[^33]
 
-f.
+<sup>1</sup>
 
-der Erwerber, der ein Grundstück als Ersatz für ein anderes erwirbt, das er an
-eine öffentlichrechtliche Körperschaft oder Anstalt veräussert hat;
+Die Kantone können durch Gesetz bestimmen, dass der Erwerb bewilligt wird, wenn das Grundstück dient:
 
-g.
+- a. dem sozialen Wohnungsbau nach kantonalem Recht und ohne Bundeshilfe in Orten, die unter Wohnungsnot leiden, oder wenn sich auf dem Grundstück solche neuerstellten Wohnbauten befinden;
+- b. …[^34]
+- c. einer natürlichen Person als Zweitwohnung an einem Ort, zu dem sie aussergewöhnlich enge, schutzwürdige Beziehungen unterhält, solange diese andauern.
 
-der Erwerber, der eine geringfügige Fläche infolge einer Grenzbereinigung
-oder infolge einer Erhöhung der Wertquote von Stockwerkeigentum erwirbt;
+<sup>2</sup> Die Kantone können ausserdem durch Gesetz bestimmen, dass einer natürlichen Person der Erwerb als Ferienwohnung oder als Wohneinheit in einem Apparthotel im Rahmen des kantonalen Kontingents bewilligt werden kann.
 
-h.20 der Erwerber, dessen Erwerb im staatspolitischen Interesse des Bundes
-geboten ist; die Fläche darf nicht grösser sein, als es der Verwendungszweck
-des Grundstücks erfordert;
-i.21 natürliche Personen, die infolge der Liquidation einer vor dem 1. Februar
-1974 gegründeten juristischen Person, deren tatsächlicher Zweck der Erwerb
-von Grundstücken ist, eine Wohnung erwerben, wenn sie nach den damals
-geltenden Vorschriften im entsprechenden Umfang Anteile an der juristischen Person erworben haben;
-j.22 Staatsangehörige der Mitgliedstaaten der Europäischen Gemeinschaft und
-der Europäischen Freihandelsassoziation, die als Grenzgänger in der Region
-des Arbeitsorts eine Zweitwohnung erwerben.
-Art. 7a23
+<sup>3</sup> Die Kantone bestimmen die Orte, die des Erwerbs von Ferienwohnungen oder von Wohneinheiten in Apparthotels durch Personen im Ausland bedürfen, um den Fremdenverkehr zu fördern.[^35]
 
-Institutionelle Begünstigte von Vorrechten, Immunitäten
-und Erleichterungen
+<sup>4</sup>
 
-Der Erwerb eines Grundstücks für dienstliche Zwecke durch institutionelle Begünstigte nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 200724, die Vorrechte, Immunitäten und Erleichterungen geniessen, untersteht ausschliesslich dem
-3. Kapitel des Gaststaatgesetzes.
+Nicht an das Kontingent angerechnet wird eine Bewilligung:
 
-3. Kapitel: Bewilligungs- und Verweigerungsgründe
-Art. 8
+- a. wenn bereits dem Veräusserer der Erwerb der Ferienwohnung oder Wohneinheit in einem Apparthotel bewilligt worden ist;
+- b. die nach Artikel 8 Absatz 3 erteilt wird;
+- c. für den Erwerb eines Miteigentumsanteils an einer Ferienwohnung oder Wohneinheit in einem Apparthotel, sofern der Erwerb eines anderen Miteigentumsanteils an derselben Ferienwohnung oder Wohneinheit in einem Apparthotel bereits an das Kontingent angerechnet worden ist.[^36]
 
-Allgemeine Bewilligungsgründe
+###### Art. 10 Apparthotels
 
-1 Der Erwerb wird bewilligt, wenn das Grundstück dienen soll:
+Als Apparthotel gilt ein neues oder zu erneuerndes Hotel im Stockwerkeigentum des Betriebsinhabers, von Personen im Ausland und gegebenenfalls von Drittpersonen, wenn es folgende Voraussetzungen erfüllt:
 
-a.
+- a. Eigentum des Betriebsinhabers an den besonderen Anlagen und Einrichtungen für den Hotelbetrieb und an den Wohneinheiten im Umfang von insgesamt mindestens 51 Prozent der Wertquoten;
+- b. dauernde hotelmässige Bewirtschaftung der Wohneinheiten im Umfange von mindestens 65 Prozent der darauf entfallenden Wertquoten, einschliesslich aller dem Betriebsinhaber gehörenden Wohneinheiten;
+- c. angemessenes Dienstleistungsangebot, entsprechende bauliche und betriebliche Eignung sowie mutmassliche Wirtschaftlichkeit des Hotels gestützt auf ein Gutachten der Schweizerischen Gesellschaft für Hotelkredit.
 
-20
-21
-22
+###### Art. 11[^37] Bewilligungskontingente
 
-23
-24
-25
+<sup>1</sup> Der Bundesrat bestimmt die jährlichen kantonalen Bewilligungskontingente für den Erwerb von Ferienwohnungen und Wohneinheiten in Apparthotels im Rahmen einer gesamtschweizerischen Höchstzahl; er berücksichtigt dabei die staatspolitischen und volkswirtschaftlichen Interessen des Landes.
 
-…25
+<sup>2</sup> Die Höchstzahl nach Absatz 1 darf 1500 Kontingentseinheiten nicht überschreiten.
 
-Fassung gemäss Anhang Ziff. II 3 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit
-1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
-Eingefügt durch Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086; BBl 1997 II 1221).
-Eingefügt durch Ziff. I 2 des BG vom 8. Okt. 1999 zum Abk. zwischen der
-Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
-andererseits über die Freizügigkeit (AS 2002 701; BBl 1999 6128). Fassung gemäss
-Ziff. I 2 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die
-Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft
-seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
-Eingefügt durch Anhang Ziff. II 3 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit
-1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
-SR 192.12
-Aufgehoben durch Ziff. I des BG vom 30. April 1997 (AS 1997 2086; BBl 1997 II 1221).
+<sup>3</sup> Der Bundesrat bemisst die kantonalen Kontingente nach der Bedeutung des Fremdenverkehrs für die Kantone, den touristischen Entwicklungsplanungen und dem Anteil an ausländischem Grundeigentum auf ihrem Gebiet.
 
-5
+<sup>4</sup> Die Kantone regeln die Verteilung der Bewilligungen aus ihrem Kontingent.
 
-211.412.41
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-b.
-
-als Kapitalanlage aus der Geschäftstätigkeit ausländischer und ausländisch
-beherrschter, in der Schweiz zum Geschäftsbetrieb zugelassener Versicherungseinrichtungen, sofern die allgemein anerkannten Anlagegrundsätze
-beachtet werden und der Wert aller Grundstücke des Erwerbers die von der
-Versicherungsaufsichtsbehörde als technisch notwendig erachteten Rückstellungen für das Schweizer Geschäft nicht übersteigt;
-
-c.
-
-zur Personalvorsorge von inländischen Betriebsstätten oder zu ausschliesslich gemeinnützigen Zwecken, wenn der Erwerber für das Grundstück von
-der direkten Bundessteuer befreit ist;
-
-d.26 zur Deckung pfandgesicherter Forderungen ausländischer und ausländisch
-beherrschter, in der Schweiz zum Geschäftsbetrieb zugelassener Banken und
-Versicherungseinrichtungen in Zwangsverwertungen und Liquidationsvergleichen.
-2 Einem Erben, welcher der Bewilligung bedarf und keinen Bewilligungsgrund hat,
-
-wird der Erwerb mit der Auflage bewilligt, das Grundstück innert zweier Jahre wieder zu veräussern. Weist der Erbe enge, schutzwürdige Beziehungen zum Grundstück nach, so kann die Bewilligung ohne diese Auflage erteilt werden.27
-3 Einer natürlichen Person, die von einer anderen eine Haupt-, Zweit- oder Ferien-
-
-wohnung oder eine Wohneinheit in einem Apparthotel erwirbt und dafür mangels
-kantonaler Bestimmungen oder infolge einer örtlichen Bewilligungssperre keinen
-Bewilligungsgrund hat, wird die Bewilligung erteilt, wenn ein Härtefall für den Veräusserer vorliegt. Als Härtefall gilt eine nachträglich eingetretene, unvorhersehbare
-Notlage des Veräusserers, die er nur abwenden kann, indem er das Grundstück an
-eine Person im Ausland veräussert. …28.
-Art. 9
-
-Kantonale Bewilligungsgründe29
-
-1 Die Kantone können durch Gesetz bestimmen, dass der Erwerb bewilligt wird,
-
-wenn das Grundstück dient:
-
-26
-27
-28
-29
-30
-
-6
-
-a.
-
-dem sozialen Wohnungsbau nach kantonalem Recht und ohne Bundeshilfe
-in Orten, die unter Wohnungsnot leiden, oder wenn sich auf dem Grundstück
-solche neuerstellten Wohnbauten befinden;
-
-b.
-
-…30
-
-c.
-
-einer natürlichen Person als Zweitwohnung an einem Ort, zu dem sie aussergewöhnlich enge, schutzwürdige Beziehungen unterhält, solange diese
-andauern.
-Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086; BBl 1997 II 1221).
-Satz eingefügt durch Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005
-(AS 2005 1337; BBl 2003 4357).
-Satz aufgehoben durch Ziff. I des BG vom 22. März 2002 (AS 2002 2467;
-BBl 2002 1052 2748).
-Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Sept. 2002
-(AS 2002 2467; BBl 2002 1052 2748).
-Aufgehoben durch Ziff. I des BG vom 30. April 1997 (AS 1997 2086; BBl 1997 II 1221).
-
-Erwerb von Grundstücken durch Personen im Ausland – BG
-
-211.412.41
-
-2 Die Kantone können ausserdem durch Gesetz bestimmen, dass einer natürlichen
-
-Person der Erwerb als Ferienwohnung oder als Wohneinheit in einem Apparthotel
-im Rahmen des kantonalen Kontingents bewilligt werden kann.
-3 Die Kantone bestimmen die Orte, die des Erwerbs von Ferienwohnungen oder von
-
-Wohneinheiten in Apparthotels durch Personen im Ausland bedürfen, um den Fremdenverkehr zu fördern.31
-4 Nicht an das Kontingent angerechnet wird eine Bewilligung:
-
-a.
-
-wenn bereits dem Veräusserer der Erwerb der Ferienwohnung oder Wohneinheit in einem Apparthotel bewilligt worden ist;
-
-b.
-
-die nach Artikel 8 Absatz 3 erteilt wird;
-
-c.
-
-für den Erwerb eines Miteigentumsanteils an einer Ferienwohnung oder
-Wohneinheit in einem Apparthotel, sofern der Erwerb eines anderen Miteigentumsanteils an derselben Ferienwohnung oder Wohneinheit in einem
-Apparthotel bereits an das Kontingent angerechnet worden ist.32
-
-Art. 10
-
-Apparthotels
-
-Als Apparthotel gilt ein neues oder zu erneuerndes Hotel im Stockwerkeigentum des
-Betriebsinhabers, von Personen im Ausland und gegebenenfalls von Drittpersonen,
-wenn es folgende Voraussetzungen erfüllt:
-a.
-
-Eigentum des Betriebsinhabers an den besonderen Anlagen und Einrichtungen für den Hotelbetrieb und an den Wohneinheiten im Umfang von insgesamt mindestens 51 Prozent der Wertquoten;
-
-b.
-
-dauernde hotelmässige Bewirtschaftung der Wohneinheiten im Umfange
-von mindestens 65 Prozent der darauf entfallenden Wertquoten, einschliesslich aller dem Betriebsinhaber gehörenden Wohneinheiten;
-
-c.
-
-angemessenes Dienstleistungsangebot, entsprechende bauliche und betriebliche Eignung sowie mutmassliche Wirtschaftlichkeit des Hotels gestützt auf
-ein Gutachten der Schweizerischen Gesellschaft für Hotelkredit.
-
-Art. 1133
-
-Bewilligungskontingente
-
-1 Der Bundesrat bestimmt die jährlichen kantonalen Bewilligungskontingente für
-
-den Erwerb von Ferienwohnungen und Wohneinheiten in Apparthotels im Rahmen
-einer gesamtschweizerischen Höchstzahl; er berücksichtigt dabei die staatspolitischen und volkswirtschaftlichen Interessen des Landes.
-2 Die Höchstzahl nach Absatz 1 darf 1500 Kontingentseinheiten nicht überschreiten.
-
-31
-32
-33
-
-Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005
-(AS 2005 1337; BBl 2003 4357).
-Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Sept. 2002
-(AS 2002 2467; BBl 2002 1052 2748).
-Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Sept. 2002
-(AS 2002 2467; BBl 2002 1052 2748).
-
-7
-
-211.412.41
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-3 Der Bundesrat bemisst die kantonalen Kontingente nach der Bedeutung des Frem-
-
-denverkehrs für die Kantone, den touristischen Entwicklungsplanungen und dem
-Anteil an ausländischem Grundeigentum auf ihrem Gebiet.
-4 Die Kantone regeln die Verteilung der Bewilligungen aus ihrem Kontingent.
-
-Art. 12
-
-Zwingende Verweigerungsgründe
+###### Art. 12 Zwingende Verweigerungsgründe
 
 Die Bewilligung wird auf jeden Fall verweigert, wenn:
-a.
 
-das Grundstück einer nach diesem Gesetz unzulässigen Kapitalanlage dient;
+- a. das Grundstück einer nach diesem Gesetz unzulässigen Kapitalanlage dient;
+- b. die Fläche grösser ist, als es der Verwendungszweck erfordert;
+- c. der Erwerber versucht hat, dieses Gesetz zu umgehen;
+- d.[^38] dem Erwerber einer Zweitwohnung im Sinne von Artikel 9 Absatz 1 Buchstabe c, einer Ferienwohnung oder einer Wohneinheit in einem Apparthotel, seinem Ehegatten, seiner eingetragenen Partnerin oder seinem eingetragenen Partner oder seinen Kindern unter 18 Jahren bereits eine solche Wohnung in der Schweiz gehört;
+- e. …[^39]
+- f. der Erwerb staatspolitischen Interessen widerspricht.
 
-b.
+###### Art. 13 Weitergehende kantonale Beschränkungen
 
-die Fläche grösser ist, als es der Verwendungszweck erfordert;
+<sup>1</sup>
 
-c.
+Die Kantone können durch Gesetz den Erwerb von Ferienwohnungen und von Wohneinheiten in Apparthotels weitergehend einschränken, indem sie insbesondere:
 
-der Erwerber versucht hat, dieses Gesetz zu umgehen;
+- a. eine Bewilligungssperre einführen;
+- b. den Erwerb von Ferienwohnungen nur im Rahmen von Stockwerkeigentum oder einer anderen Gesamtheit mehrerer Ferienwohnungen zulassen;
+- c. für eine Gesamtheit von Ferienwohnungen und für Wohneinheiten in Apparthotels den Erwerb nur bis zu einer bestimmten Quote des Wohnraums zulassen;
+- d. zugunsten von Personen, die keiner Bewilligung bedürfen, ein Vorkaufsrecht zum Verkehrswert einführen;
+- e. den Erwerb auf das Baurecht, das Wohnrecht oder die Nutzniessung beschränken.
 
-d.34
+<sup>2</sup> Die Gemeinden können diese Einschränkungen von sich aus einführen. Die Kantone regeln das Verfahren.
 
-dem Erwerber einer Zweitwohnung im Sinne von Artikel 9 Absatz 1 Buchstabe c, einer Ferienwohnung oder einer Wohneinheit in einem Apparthotel,
-seinem Ehegatten, seiner eingetragenen Partnerin oder seinem eingetragenen
-Partner oder seinen Kindern unter 18 Jahren bereits eine solche Wohnung in
-der Schweiz gehört;
+###### Art. 14 Bedingungen und Auflagen
 
-e.
+<sup>1</sup> Die Bewilligung wird unter Bedingungen und Auflagen erteilt, die sicherstellen, dass das Grundstück zu dem vom Erwerber geltend gemachten Zweck verwendet wird.
 
-…35
+<sup>2</sup> Der Bundesrat regelt die Mindestbedingungen und -auflagen, soweit dieses Gesetz sie nicht regelt, und den Verfall von Bewilligungen.
 
-f.
+<sup>3</sup> Auflagen sind im Grundbuch anzumerken.
 
-der Erwerb staatspolitischen Interessen widerspricht.
+<sup>4</sup> Sie können auf Antrag des Erwerbers aus zwingenden Gründen widerrufen werden.
 
-Art. 13
+<sup>5</sup> Wird die Bewilligungspflicht verneint, weil Personen im Ausland keine beherrschende Stellung innehaben, so ist diese Feststellung an die Auflage zu knüpfen, dass der Erwerber vor jeder Änderung der Verhältnisse, welche die Bewilligungspflicht begründen könnte, erneut um die Feststellung nachzusuchen hat.
 
-Weitergehende kantonale Beschränkungen
+# 4. Kapitel: Behörden und Verfahren
 
-1 Die Kantone können durch Gesetz den Erwerb von Ferienwohnungen und von
+###### Art. 15 Kantonale Behörden
 
-Wohneinheiten in Apparthotels weitergehend einschränken, indem sie insbesondere:
-a.
+<sup>1</sup>
 
-eine Bewilligungssperre einführen;
+Jeder Kanton bezeichnet:
 
-b.
+- a. eine oder mehrere Bewilligungsbehörden, die über die Bewilligungspflicht, die Bewilligung und den Widerruf einer Bewilligung oder Auflage entscheiden;
+- b. eine beschwerdeberechtigte Behörde, die auch den Widerruf einer Bewilligung oder die Einleitung eines Strafverfahrens verlangen und auf Beseitigung des rechtswidrigen Zustandes klagen kann;
+- c. eine Beschwerdeinstanz.
 
-den Erwerb von Ferienwohnungen nur im Rahmen von Stockwerkeigentum
-oder einer anderen Gesamtheit mehrerer Ferienwohnungen zulassen;
+<sup>2</sup> Zuständig ist die Behörde am Ort des Grundstückes; beim Erwerb von Anteilen an juristischen Personen oder bei der Beteiligung an einer vermögensfähigen Gesellschaft ohne juristische Persönlichkeit ist die Behörde zuständig, in deren Amtsbereich wertmässig der grösste Teil der Grundstücke liegt.
 
-c.
+<sup>3</sup> Das Eidgenössische Justiz- und Polizeidepartement entscheidet in Kompetenzkonflikten zwischen den Behörden verschiedener Kantone.
 
-für eine Gesamtheit von Ferienwohnungen und für Wohneinheiten in
-Apparthotels den Erwerb nur bis zu einer bestimmten Quote des Wohnraums
-zulassen;
+###### Art. 16 Bundesbehörden
 
-d.
+<sup>1</sup>
 
-zugunsten von Personen, die keiner Bewilligung bedürfen, ein Vorkaufsrecht
-zum Verkehrswert einführen;
+Der Bundesrat stellt nach Anhören der Kantonsregierung fest, ob:
 
-e.
+- a. es sich um einen Erwerb handelt, für den der Erwerber aus Gründen des staatspolitischen Interesses des Bundes keiner Bewilligung bedarf;
+- b. der Erwerb staatspolitischen Interessen widerspricht; trifft dies zu, so verweigert er die Bewilligung.
 
-den Erwerb auf das Baurecht, das Wohnrecht oder die Nutzniessung
-beschränken.
+<sup>2</sup> …[^40]
 
-2 Die Gemeinden können diese Einschränkungen von sich aus einführen. Die Kan-
+<sup>3</sup> …[^41]
 
-tone regeln das Verfahren.
+<sup>4</sup> In den übrigen Fällen sind das Eidgenössische Justiz- und Polizeidepartement und, soweit dieses Gesetz es vorsieht, das Bundesamt für Justiz zuständig.
 
-34
-35
+###### Art. 17 Bewilligungsverfahren
 
-8
+<sup>1</sup> Erwerber, deren Bewilligungspflicht sich nicht ohne weiteres ausschliessen lässt, haben spätestens nach dem Abschluss des Rechtsgeschäftes oder, mangels dessen, nach dem Erwerb um die Bewilligung oder die Feststellung nachzusuchen, dass sie keiner Bewilligung bedürfen.
 
-Fassung gemäss Anhang Ziff. 10 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-Aufgehoben durch Ziff. I des BG vom 30. April 1997 (AS 1997 2086; BBl 1997 II 1221).
+<sup>2</sup> Die Bewilligungsbehörde eröffnet ihre Verfügung mit Begründung und Rechtsmittelbelehrung den Parteien, der Gemeinde, in der das Grundstück liegt, und mit den vollständigen Akten der beschwerdeberechtigten kantonalen Behörde.
 
-Erwerb von Grundstücken durch Personen im Ausland – BG
+<sup>3</sup> Verzichtet die beschwerdeberechtigte kantonale Behörde auf eine Beschwerde oder zieht sie diese zurück, so eröffnet sie die Verfügung mit den vollständigen Akten kostenlos dem Bundesamt für Justiz.
 
-Art. 14
+###### Art. 18 Grundbuch und Handelsregister
 
-211.412.41
+<sup>1</sup> Kann der Grundbuchverwalter die Bewilligungspflicht nicht ohne weiteres ausschliessen, so setzt er das Verfahren aus und räumt dem Erwerber eine Frist von 30 Tagen ein, um die Bewilligung oder die Feststellung einzuholen, dass er keiner Bewilligung bedarf; er weist die Anmeldung ab, wenn der Erwerber nicht fristgerecht handelt oder die Bewilligung verweigert wird.
 
-Bedingungen und Auflagen
+<sup>2</sup> Der Handelsregisterführer verfährt wie der Grundbuchverwalter; er verweist jedoch eine juristische Person oder vermögensfähige Gesellschaft ohne juristische Persönlichkeit, die ihren Sitz von der Schweiz ins Ausland verlegt, vor der Löschung in jedem Falle an die Bewilligungsbehörde.
 
-1 Die Bewilligung wird unter Bedingungen und Auflagen erteilt, die sicherstellen,
+<sup>3</sup> Die abweisende Verfügung des Grundbuchverwalters und des Handelsregisterführers unterliegt der Beschwerde an die nach diesem Gesetz zuständige kantonale Beschwerdeinstanz; diese Beschwerde tritt an die Stelle der Beschwerde an die Aufsichtsbehörde für das Grundbuch oder Handelsregister.
 
-dass das Grundstück zu dem vom Erwerber geltend gemachten Zweck verwendet
-wird.
-2 Der Bundesrat regelt die Mindestbedingungen und -auflagen, soweit dieses Gesetz
+<sup>4</sup> …[^42]
 
-sie nicht regelt, und den Verfall von Bewilligungen.
-3 Auflagen sind im Grundbuch anzumerken.
-4 Sie können auf Antrag des Erwerbers aus zwingenden Gründen widerrufen wer-
+###### Art. 19 Zwangsversteigerung
 
-den.
-5 Wird die Bewilligungspflicht verneint, weil Personen im Ausland keine beherr-
+<sup>1</sup> Ersteigert jemand ein Grundstück in einer Zwangsversteigerung, so hat er der Steigerungsbehörde nach dem Zuschlag schriftlich zu erklären, ob er eine Person im Ausland ist, namentlich ob er auf Rechnung einer Person im Ausland handelt; er ist darauf und auf die Bewilligungspflicht von Personen im Ausland für den Erwerb von Grundstücken in den Steigerungsbedingungen aufmerksam zu machen.
 
-schende Stellung innehaben, so ist diese Feststellung an die Auflage zu knüpfen,
-dass der Erwerber vor jeder Änderung der Verhältnisse, welche die Bewilligungspflicht begründen könnte, erneut um die Feststellung nachzusuchen hat.
+<sup>2</sup>
 
-4. Kapitel: Behörden und Verfahren
-Art. 15
+Besteht Gewissheit über die Bewilligungspflicht und liegt noch keine rechtskräftige Bewilligung vor, oder lässt sich die Bewilligungspflicht ohne nähere Prüfung nicht ausschliessen, so räumt die Steigerungsbehörde dem Erwerber unter Mitteilung an den Grundbuchverwalter eine Frist von zehn Tagen ein, um:
 
-Kantonale Behörden
+- a. die Bewilligung oder die Feststellung einzuholen, dass der Erwerber keiner Bewilligung bedarf;
+- b. den Kaufpreis sicherzustellen, wobei für die Dauer der Sicherstellung ein jährlicher Zins von 5 Prozent zu entrichten ist;
+- c. die Kosten einer erneuten Versteigerung sicherzustellen.
 
-1 Jeder Kanton bezeichnet:
+<sup>3</sup> Handelt der Erwerber nicht fristgerecht oder wird die Bewilligung rechtskräftig verweigert, so hebt die Steigerungsbehörde unter Mitteilung an den Grundbuchverwalter den Zuschlag auf und ordnet eine neue Versteigerung an.
 
-a.
+<sup>4</sup> Die Aufhebungsverfügung der Steigerungsbehörde unterliegt der Beschwerde an die nach diesem Gesetz zuständige kantonale Beschwerdeinstanz; diese Beschwerde tritt an die Stelle der Beschwerde an die Aufsichtsbehörde für Schuldbetreibung und Konkurs.
 
-eine oder mehrere Bewilligungsbehörden, die über die Bewilligungspflicht,
-die Bewilligung und den Widerruf einer Bewilligung oder Auflage entscheiden;
+<sup>5</sup> Wird bei der erneuten Versteigerung ein geringerer Erlös erzielt, so haftet der erste Ersteigerer für den Ausfall und allen weiteren Schaden.
 
-b.
+###### Art. 20 Beschwerde an die kantonale Beschwerdeinstanz
 
-eine beschwerdeberechtigte Behörde, die auch den Widerruf einer Bewilligung oder die Einleitung eines Strafverfahrens verlangen und auf Beseitigung des rechtswidrigen Zustandes klagen kann;
+<sup>1</sup> Der Beschwerde an die kantonale Beschwerdeinstanz unterliegen die Verfügungen der Bewilligungsbehörde, des Grundbuchverwalters, des Handelsregisterführers und der Steigerungsbehörde.
 
-c.
+<sup>2</sup>
 
-eine Beschwerdeinstanz.
+Das Beschwerderecht steht zu:
 
-2 Zuständig ist die Behörde am Ort des Grundstückes; beim Erwerb von Anteilen an
+- a. dem Erwerber, dem Veräusserer und anderen Personen, die ein schutzwürdiges Interesse an der Aufhebung oder Änderung der Verfügung haben:
+- b. der beschwerdeberechtigten kantonalen Behörde oder, wenn diese auf die Beschwerde verzichtet oder sie zurückzieht, dem Bundesamt für Justiz;
+- c. der Gemeinde, in der das Grundstück liegt, gegen eine Bewilligung, gegen die Feststellung, dass der Erwerber keiner Bewilligung bedarf, und gegen den Widerruf einer Auflage.
 
-juristischen Personen oder bei der Beteiligung an einer vermögensfähigen Gesellschaft ohne juristische Persönlichkeit ist die Behörde zuständig, in deren Amtsbereich wertmässig der grösste Teil der Grundstücke liegt.
-3 Das Eidgenössische Justiz- und Polizeidepartement entscheidet in Kompetenzkon-
+<sup>3</sup> Die Beschwerdefrist beträgt 30 Tage seit der Eröffnung der Verfügung an die Parteien oder die beschwerdeberechtigte Behörde.
 
-flikten zwischen den Behörden verschiedener Kantone.
-Art. 16
+<sup>4</sup> Die kantonale Beschwerdeinstanz eröffnet ihren Entscheid mit Begründung und Rechtsmittelbelehrung den beschwerdeberechtigten Personen, der Bewilligungsbehörde und, kostenlos, den beschwerdeberechtigten Behörden.
 
-Bundesbehörden
+###### Art. 21[^43] Beschwerde an Bundesbehörden
 
-1 Der Bundesrat stellt nach Anhören der Kantonsregierung fest, ob:
+<sup>1</sup> Für die Beschwerde an Bundesbehörden gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-a.
+<sup>2</sup> Die Parteien und Behörden, die zur Beschwerde an die kantonale Beschwerdeinstanz berechtigt sind, können auch bei Bundesbehörden Beschwerde führen.
 
-es sich um einen Erwerb handelt, für den der Erwerber aus Gründen des
-staatspolitischen Interesses des Bundes keiner Bewilligung bedarf;
+###### Art. 22 Beweiserhebung
 
-b.
+<sup>1</sup> Die Bewilligungsbehörde und die kantonale Beschwerdeinstanz stellen den Sachverhalt von Amtes wegen fest. Sie stellen nur auf Vorbringen ab, die sie geprüft und über die sie nötigenfalls Beweis erhoben haben.
 
-der Erwerb staatspolitischen Interessen widerspricht; trifft dies zu, so verweigert er die Bewilligung.
+<sup>2</sup> Die Bewilligungsbehörde, die kantonale Beschwerdeinstanz, die eidgenössischen Gerichte und, ausserhalb eines Verfahrens dieser Behörden, die beschwerdeberechtigte kantonale Behörde und das Bundesamt für Justiz können Auskunft über alle Tatsachen verlangen, die für die Bewilligungspflicht oder die Bewilligung von Bedeutung sind.[^44]
 
-9
+<sup>3</sup> Auskunftspflichtig ist, wer von Amtes wegen, berufsmässig, vertraglich, als Organ einer juristischen Person oder Gesellschaft ohne juristische Persönlichkeit oder eines Anlagefonds durch Finanzierung oder auf andere Weise an der Vorbereitung, dem Abschluss oder dem Vollzug eines Rechtsgeschäftes über den Erwerb mitwirkt; er hat auf Verlangen auch Einsicht in die Geschäftsbücher, Korrespondenzen oder Belege zu gewähren und sie herauszugeben.
 
-211.412.41
+<sup>4</sup> Die Behörde kann zu Ungunsten des Erwerbers entscheiden, wenn ein Auskunftspflichtiger die notwendige und zumutbare Mitwirkung verweigert.
 
-Ergänzungs- und Ausführungserlasse zum ZGB
+###### Art. 23 Vorsorgliche Massnahmen
 
-2 …36
-3 …37
-4 In den übrigen Fällen sind das Eidgenössische Justiz- und Polizeidepartement und,
+<sup>1</sup> Die kantonalen Behörden und, ausserhalb eines Verfahrens, auch das Bundesamt für Justiz können vorsorgliche Massnahmen anordnen, um einen rechtlichen oder tatsächlichen Zustand unverändert zu erhalten.
 
-soweit dieses Gesetz es vorsieht, das Bundesamt für Justiz zuständig.
-Art. 17
+<sup>2</sup> Die Beschwerde gegen eine vorsorgliche Verfügung hat keine aufschiebende Wirkung.
 
-Bewilligungsverfahren
+###### Art. 24 Rechts- und Amtshilfe
 
-1 Erwerber, deren Bewilligungspflicht sich nicht ohne weiteres ausschliessen lässt,
+<sup>1</sup> Die Verwaltungs- und Gerichtsbehörden des Bundes und der Kantone leisten sich gegenseitig Rechts- und Amtshilfe.
 
-haben spätestens nach dem Abschluss des Rechtsgeschäftes oder, mangels dessen,
-nach dem Erwerb um die Bewilligung oder die Feststellung nachzusuchen, dass sie
-keiner Bewilligung bedürfen.
-2 Die Bewilligungsbehörde eröffnet ihre Verfügung mit Begründung und Rechtsmit-
+<sup>2</sup> Behörden und Beamte, die in ihrer amtlichen Eigenschaft Widerhandlungen wahrnehmen oder Kenntnis davon erhalten, sind verpflichtet, sie sofort der zuständigen kantonalen Strafverfolgungsbehörde, der beschwerdeberechtigten kantonalen Behörde oder dem Bundesamt für Justiz anzuzeigen.
 
-telbelehrung den Parteien, der Gemeinde, in der das Grundstück liegt, und mit den
-vollständigen Akten der beschwerdeberechtigten kantonalen Behörde.
-3 Verzichtet die beschwerdeberechtigte kantonale Behörde auf eine Beschwerde oder
+<sup>3</sup> Die zuständigen Behörden liefern dem Bundesamt für Justiz die zur Führung und Veröffentlichung einer Statistik über den Erwerb von Grundstücken durch Personen im Ausland notwendigen Angaben; das Bundesamt für Justiz erteilt den zuständigen Behörden Auskunft über Tatsachen, die für die Bewilligungspflicht oder die Bewilligung von Bedeutung sind.
 
-zieht sie diese zurück, so eröffnet sie die Verfügung mit den vollständigen Akten
-kostenlos dem Bundesamt für Justiz.
-Art. 18
+# 5. Kapitel: Sanktionen
 
-Grundbuch und Handelsregister
+## 1. Abschnitt: Verwaltungsrecht
 
-1 Kann der Grundbuchverwalter die Bewilligungspflicht nicht ohne weiteres aus-
+###### Art. 25 Widerruf der Bewilligung und nachträgliche Feststellung<br>der Bewilligungspflicht[^45]
 
-schliessen, so setzt er das Verfahren aus und räumt dem Erwerber eine Frist von
-30 Tagen ein, um die Bewilligung oder die Feststellung einzuholen, dass er keiner
-Bewilligung bedarf; er weist die Anmeldung ab, wenn der Erwerber nicht fristgerecht handelt oder die Bewilligung verweigert wird.
-2 Der
+<sup>1</sup> Die Bewilligung wird von Amtes wegen widerrufen, wenn der Erwerber sie durch unrichtige Angaben erschlichen hat oder eine Auflage trotz Mahnung nicht einhält.
 
-Handelsregisterführer verfährt wie der Grundbuchverwalter; er verweist
-jedoch eine juristische Person oder vermögensfähige Gesellschaft ohne juristische
-Persönlichkeit, die ihren Sitz von der Schweiz ins Ausland verlegt, vor der Löschung
-in jedem Falle an die Bewilligungsbehörde.
+<sup>1bis</sup> Die Bewilligungspflicht wird von Amtes wegen nachträglich festgestellt, wenn der Erwerber einer zuständigen Behörde, dem Grundbuchverwalter oder dem Handelsregisterführer über Tatsachen, die für die Bewilligungspflicht von Bedeutung sind, unrichtige oder unvollständige Angaben gemacht hat.[^46]
 
-3 Die
+<sup>2</sup> Sanktionen nach dem Ausländerrecht bleiben vorbehalten.
 
-abweisende Verfügung des Grundbuchverwalters und des Handelsregisterführers unterliegt der Beschwerde an die nach diesem Gesetz zuständige kantonale
-Beschwerdeinstanz; diese Beschwerde tritt an die Stelle der Beschwerde an die Aufsichtsbehörde für das Grundbuch oder Handelsregister.
+## 2. Abschnitt: Zivilrecht
 
-4 …38
+###### Art. 26 Unwirksamkeit und Nichtigkeit
 
-Art. 19
+<sup>1</sup> Rechtsgeschäfte über einen Erwerb, für den der Erwerber einer Bewilligung bedarf, bleiben ohne rechtskräftige Bewilligung unwirksam.
 
-Zwangsversteigerung
+<sup>2</sup>
 
-1 Ersteigen jemand ein Grundstück in einer Zwangsversteigerung, so hat er der Stei-
+Sie werden nichtig, wenn:
 
-gerungsbehörde nach dem Zuschlag schriftlich zu erklären, ob er eine Person im
-Ausland ist, namentlich ob er auf Rechnung einer Person im Ausland handelt; er ist
+- a. der Erwerber das Rechtsgeschäft vollzieht, ohne um die Bewilligung nachzusuchen oder bevor die Bewilligung in Rechtskraft tritt;
+- b. die Bewilligungsbehörde die Bewilligung rechtskräftig verweigert oder widerrufen hat;
+- c. der Grundbuchverwalter oder Handelsregisterführer die Anmeldung abweist, ohne dass die Bewilligungsbehörde die Bewilligung vorgängig verweigert hat;
+- d. die Steigerungsbehörde den Zuschlag aufhebt, ohne dass die Bewilligungsbehörde die Bewilligung vorgängig verweigert hat.
 
-36
-37
-38
+<sup>3</sup> Unwirksamkeit und Nichtigkeit sind von Amtes wegen zu beachten.
 
-10
+<sup>4</sup>
 
-Aufgehoben durch Anhang Ziff. II 3 des Gaststaatgesetzes vom 22. Juni 2007, mit
-Wirkung seit 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
-Aufgehoben durch Ziff. I des BG vom 30. April 1997 (AS 1997 2086; BBl 1997 II 1221).
-Aufgehoben durch Ziff. I des BG vom 30. April 1997 (AS 1997 2086; BBl 1997 II 1221).
+Sie haben zur Folge, dass:
 
-Erwerb von Grundstücken durch Personen im Ausland – BG
+- a. versprochene Leistungen nicht gefordert werden dürfen;
+- b. Leistungen innerhalb eines Jahres zurückgefordert werden können, seit der Kläger Kenntnis von seinem Rückforderungsanspruch hat, oder innerhalb eines Jahres seit Abschluss eines Strafverfahrens, spätestens aber innerhalb von zehn Jahren seit die Leistung erbracht worden ist;
+- c. von Amtes wegen auf Beseitigung eines rechtswidrigen Zustandes geklagt wird.
 
-211.412.41
+###### Art. 27 Beseitigung des rechtswidrigen Zustandes
 
-darauf und auf die Bewilligungspflicht von Personen im Ausland für den Erwerb
-von Grundstücken in den Steigerungsbedingungen aufmerksam zu machen.
-2 Besteht Gewissheit über die Bewilligungspflicht und liegt noch keine rechtskräf-
+<sup>1</sup>
 
-tige Bewilligung vor, oder lässt sich die Bewilligungspflicht ohne nähere Prüfung
-nicht ausschliessen, so räumt die Steigerungsbehörde dem Erwerber unter Mitteilung
-an den Grundbuchverwalter eine Frist von zehn Tagen ein, um:
-a.
+Die beschwerdeberechtigte kantonale Behörde oder, wenn diese nicht handelt, das Bundesamt für Justiz, klagt gegen die Parteien auf:[^47]
 
-die Bewilligung oder die Feststellung einzuholen, dass der Erwerber keiner
-Bewilligung bedarf;
+- a. Wiederherstellung des ursprünglichen Zustandes, wenn ein Grundstück aufgrund eines mangels Bewilligung nichtigen Rechtsgeschäftes erworben wurde;
+- b. Auflösung der juristischen Person mit Verfall ihres Vermögens an das Gemeinwesen im Falle von Artikel 57 Absatz 3 des Schweizerischen Zivilgesetzbuches[^48].
 
-b.
+<sup>2</sup> Erweist sich die Wiederherstellung des ursprünglichen Zustandes als unmöglich oder untunlich, so ordnet der Richter die öffentliche Versteigerung nach den Vorschriften über die Zwangsverwertung von Grundstücken an. Der Erwerber kann nur seine Gestehungskosten beanspruchen; ein Mehrerlös fällt dem Kanton zu.
 
-den Kaufpreis sicherzustellen, wobei für die Dauer der Sicherstellung ein
-jährlicher Zins von 5 Prozent zu entrichten ist;
+<sup>3</sup> Die Klage auf Wiederherstellung des ursprünglichen Zustandes entfällt, wenn die Parteien ihn wieder hergestellt haben oder ein gutgläubiger Dritter das Grundstück erworben hat.
 
-c.
+<sup>4</sup>
 
-die Kosten einer erneuten Versteigerung sicherzustellen.
+Beide Klagen sind anzubringen:
 
-3 Handelt der Erwerber nicht fristgerecht oder wird die Bewilligung rechtskräftig
+- a. innerhalb eines Jahres seit einem rechtskräftigen Entscheid, der die Nichtigkeit bewirkt;
+- b. im übrigen innerhalb von zehn Jahren seit dem Erwerb, wobei die Klagefrist während eines Verwaltungsverfahrens ruht;
+- c. spätestens bis zur Verjährung der Strafverfolgung, wenn diese länger dauert.
 
-verweigert, so hebt die Steigerungsbehörde unter Mitteilung an den Grundbuchverwalter den Zuschlag auf und ordnet eine neue Versteigerung an.
-4 Die Aufhebungsverfügung der Steigerungsbehörde unterliegt der Beschwerde an
+<sup>5</sup> Für den Schutz gutgläubig erworbener dinglicher Rechte und die Ersatzpflicht gilt Artikel 975 Absatz 2 des Schweizerischen Zivilgesetzbuches.
 
-die nach diesem Gesetz zuständige kantonale Beschwerdeinstanz; diese Beschwerde
-tritt an die Stelle der Beschwerde an die Aufsichtsbehörde für Schuldbetreibung und
-Konkurs.
-5 Wird bei der erneuten Versteigerung ein geringerer Erlös erzielt, so haftet der erste
+## 3. Abschnitt: Strafrecht
 
-Ersteigerer für den Ausfall und allen weiteren Schaden.
-Art. 20
+###### Art. 28 Umgehung der Bewilligungspflicht
 
-Beschwerde an die kantonale Beschwerdeinstanz
+<sup>1</sup> Wer vorsätzlich ein mangels Bewilligung nichtiges Rechtsgeschäft vollzieht oder als Erbe, der für den Erwerb der Bewilligung bedarf, nicht fristgerecht um diese nachsucht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^49]
 
-1 Der Beschwerde an die kantonale Beschwerdeinstanz unterliegen die Verfügungen
+<sup>2</sup> Handelt der Täter gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe nicht unter 180 Tagessätzen.[^50]
 
-der Bewilligungsbehörde, des Grundbuchverwalters, des Handelsregisterführers und
-der Steigerungsbehörde.
-2 Das Beschwerderecht steht zu:
+<sup>3</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 50 000 Franken.
 
-a.
+<sup>4</sup> Stellt der Täter den ursprünglichen Zustand wieder her, so kann der Richter die Strafe mildern.
 
-dem Erwerber, dem Veräusserer und anderen Personen, die ein schutzwürdiges Interesse an der Aufhebung oder Änderung der Verfügung haben:
+###### Art. 29 Unrichtige Angaben
 
-b.
+<sup>1</sup> Wer vorsätzlich einer zuständigen Behörde, dem Grundbuchverwalter oder dem Handelsregisterführer über Tatsachen, die für die Bewilligungspflicht oder für die Bewilligung von Bedeutung sind, unrichtige oder unvollständige Angaben macht oder einen Irrtum dieser Behörden arglistig benutzt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^51]
 
-der beschwerdeberechtigten kantonalen Behörde oder, wenn diese auf die
-Beschwerde verzichtet oder sie zurückzieht, dem Bundesamt für Justiz;
+<sup>2</sup> Wer fahrlässig unrichtige oder unvollständige Angaben macht, wird mit Busse bis zu 50 000 Franken bestraft.
 
-c.
+###### Art. 30 Missachtung von Auflagen
 
-der Gemeinde, in der das Grundstück liegt, gegen eine Bewilligung, gegen
-die Feststellung, dass der Erwerber keiner Bewilligung bedarf, und gegen
-den Widerruf einer Auflage.
+<sup>1</sup> Wer vorsätzlich eine Auflage missachtet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^52]
 
-3 Die Beschwerdefrist beträgt 30 Tage seit der Eröffnung der Verfügung an die Par-
+<sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 50 000 Franken.
 
-teien oder die beschwerdeberechtigte Behörde.
-4 Die kantonale Beschwerdeinstanz eröffnet ihren Entscheid mit Begründung und
+<sup>3</sup> Wird die Auflage nachträglich widerrufen oder kommt der Täter nachträglich der Auflage nach, so ist die Strafe Busse bis zu 20 000 Franken.
 
-Rechtsmittelbelehrung den beschwerdeberechtigten Personen, der Bewilligungsbehörde und, kostenlos, den beschwerdeberechtigten Behörden.
+<sup>4</sup> Bis zur rechtskräftigen Erledigung eines Verfahrens auf Widerruf der Auflage darf der Strafrichter nicht urteilen.
 
-11
+###### Art. 31 Verweigerung von Auskunft oder Edition
 
-211.412.41
-Art. 2139
+Wer sich weigert, der Auskunfts- oder Editionspflicht nachzukommen, die ihm die zuständige Behörde unter Hinweis auf die Strafandrohung dieses Artikels auferlegt, wird mit Busse bis zu 50 000 Franken bestraft.[^53] Er bleibt straflos, wenn er sich auf ein Berufsgeheimnis nach Artikel 321 des Strafgesetzbuches[^54] berufen kann.
 
-Ergänzungs- und Ausführungserlasse zum ZGB
+###### Art. 32 Verjährung
 
-Beschwerde an Bundesbehörden
+<sup>1</sup>
 
-1 Für die Beschwerde an Bundesbehörden gelten die allgemeinen Bestimmungen
+Die Strafverfolgung verjährt:
 
-über die Bundesrechtspflege.
-2 Die Parteien und Behörden, die zur Beschwerde an die kantonale Beschwerde-
+- a. in zwei Jahren für die Verweigerung von Auskunft oder Edition;
+- b. in fünf Jahren für andere Übertretungen;
+- c. in zehn Jahren für Vergehen.
 
-instanz berechtigt sind, können auch bei Bundesbehörden Beschwerde führen.
-Art. 22
+<sup>2</sup> Die Strafe für eine Übertretung verjährt in fünf Jahren.
 
-Beweiserhebung
+###### Art. 33 Einziehung unrechtmässiger Vermögensvorteile
 
-1 Die Bewilligungsbehörde und die kantonale Beschwerdeinstanz stellen den Sach-
+<sup>1</sup> Wer durch eine Widerhandlung einen unrechtmässigen Vorteil erlangt, der nicht auf Klage hin beseitigt wird, ist bis zur Verjährung der Strafverfolgung ohne Rücksicht auf die Strafbarkeit einer bestimmten Person zu verpflichten, einen entsprechenden Betrag an den Kanton zu zahlen.
 
-verhalt von Amtes wegen fest. Sie stellen nur auf Vorbringen ab, die sie geprüft und
-über die sie nötigenfalls Beweis erhoben haben.
-2 Die Bewilligungsbehörde, die kantonale Beschwerdeinstanz, die eidgenössischen
+<sup>2</sup> Geschenke und andere Zuwendungen verfallen nach den Artikeln 70–72 des Strafgesetzbuches[^55].
 
-Gerichte und, ausserhalb eines Verfahrens dieser Behörden, die beschwerdeberechtigte kantonale Behörde und das Bundesamt für Justiz können Auskunft über alle
-Tatsachen verlangen, die für die Bewilligungspflicht oder die Bewilligung von
-Bedeutung sind.40
-3 Auskunftspflichtig ist, wer von Amtes wegen, berufsmässig, vertraglich, als Organ
+###### Art. 34 Widerhandlungen im Geschäftsbetrieb
 
-einer juristischen Person oder Gesellschaft ohne juristische Persönlichkeit oder eines
-Anlagefonds durch Finanzierung oder auf andere Weise an der Vorbereitung, dem
-Abschluss oder dem Vollzug eines Rechtsgeschäftes über den Erwerb mitwirkt; er
-hat auf Verlangen auch Einsicht in die Geschäftsbücher, Korrespondenzen oder
-Belege zu gewähren und sie herauszugeben.
-4 Die Behörde kann zu Ungunsten des Erwerbers entscheiden, wenn ein Auskunfts-
+Für Widerhandlungen im Geschäftsbetrieb gelten die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^56] über das Verwaltungsstrafrecht sinngemäss.
 
-pflichtiger die notwendige und zumutbare Mitwirkung verweigert.
-Art. 23
+###### Art. 35 Strafverfolgung
 
-Vorsorgliche Massnahmen
+<sup>1</sup> Die Strafverfolgung obliegt den Kantonen.
 
-1 Die kantonalen Behörden und, ausserhalb eines Verfahrens, auch das Bundesamt
+<sup>2</sup> Jede Einleitung eines Strafverfahrens, alle Einstellungsbeschlüsse, Strafbescheide und Strafurteile sind ohne Verzug und unentgeltlich der Bundesanwaltschaft mitzuteilen; diese kann jederzeit Auskunft über den Stand eines hängigen Strafverfahrens verlangen.
 
-für Justiz können vorsorgliche Massnahmen anordnen, um einen rechtlichen oder
-tatsächlichen Zustand unverändert zu erhalten.
-2 Die Beschwerde gegen eine vorsorgliche Verfügung hat keine aufschiebende Wir-
+<sup>3</sup> …[^57]
 
-kung.
-Art. 24
+# 6. Kapitel: Schlussbestimmungen
 
-Rechts- und Amtshilfe
+###### Art. 36 Ausführungsbestimmungen
 
-1 Die Verwaltungs- und Gerichtsbehörden des Bundes und der Kantone leisten sich
+<sup>1</sup> Der Bundesrat und die Kantone erlassen die notwendigen Ausführungsbestimmungen.
 
-gegenseitig Rechts- und Amtshilfe.
-2 Behörden und Beamte, die in ihrer amtlichen Eigenschaft Widerhandlungen wahr-
+<sup>2</sup> Die Kantone können ausser ihren notwendigen Ausführungsbestimmungen auch ergänzende gesetzliche Bestimmungen, zu deren Erlass dieses Gesetz sie ermächtigt, vorläufig durch nicht referendumspflichtige Verordnung erlassen; diese Verordnungen bleiben bis zum Erlass gesetzlicher Bestimmungen in Kraft, längstens jedoch für die Dauer von drei Jahren seit dem Inkrafttreten dieses Gesetzes.
 
-nehmen oder Kenntnis davon erhalten, sind verpflichtet, sie sofort der zuständigen
-kantonalen Strafverfolgungsbehörde, der beschwerdeberechtigten kantonalen
-Behörde oder dem Bundesamt für Justiz anzuzeigen.
-39
-40
+<sup>3</sup> Die Bestimmungen, welche die Kantone und die Gemeinden erlassen, sind dem Bundesamt für Justiz zur Kenntnis zu bringen.[^58]
 
-12
+###### Art. 37 Aufhebung und Änderung anderer Erlasse
 
-Fassung gemäss Anhang Ziff. 17 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-Fassung gemäss Anhang Ziff. 17 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+<sup>1</sup> Der Bundesbeschluss vom 23. März 1961[^59] über den Erwerb von Grundstücken durch Personen im Ausland wird aufgehoben.
 
-Erwerb von Grundstücken durch Personen im Ausland – BG
+<sup>2</sup> …[^60]
 
-211.412.41
+###### Art. 38 Übergangsbestimmung
 
-3 Die zuständigen Behörden liefern dem Bundesamt für Justiz die zur Führung und
+Dieses Gesetz und die gestützt darauf erlassenen Ausführungsbestimmungen sind auf Bewilligungen anwendbar, die nach dem Inkrafttreten dieses Gesetzes in erster Instanz erteilt werden, soweit sie nicht auf rechtskräftigen Grundsatzbewilligungen nach dem früheren Recht[^61] beruhen.
 
-Veröffentlichung einer Statistik über den Erwerb von Grundstücken durch Personen
-im Ausland notwendigen Angaben; das Bundesamt für Justiz erteilt den zuständigen
-Behörden Auskunft über Tatsachen, die für die Bewilligungspflicht oder die Bewilligung von Bedeutung sind.
+###### Art. 39 Bewilligungskontingente
 
-5. Kapitel: Sanktionen
-1. Abschnitt: Verwaltungsrecht
-Art. 25
+Der Bundesrat setzt für die erste Periode von zwei Jahren die gesamtschweizerische Höchstzahl an Bewilligungen für Ferienwohnungen und Wohneinheiten in Apparthotels auf höchstens zwei Drittel der Bewilligungen fest, die im Durchschnitt der fünf letzten Jahre vor Inkrafttreten dieses Gesetzes für den Erwerb von Zweitwohnungen im Sinne des früheren Rechts erteilt worden sind.
 
-Widerruf der Bewilligung und nachträgliche Feststellung
-der Bewilligungspflicht41
+###### Art. 40 Referendum und Inkrafttreten
 
-1 Die Bewilligung wird von Amtes wegen widerrufen, wenn der Erwerber sie durch
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-unrichtige Angaben erschlichen hat oder eine Auflage trotz Mahnung nicht einhält.
-1bis Die Bewilligungspflicht wird von Amtes wegen nachträglich festgestellt, wenn
+<sup>2</sup> Es tritt am 1. Januar 1985 in Kraft, wenn die Volksinitiative «gegen den Ausverkauf der Heimat» vor diesem Zeitpunkt zurückgezogen oder verworfen wird.[^62] Andernfalls bestimmt der Bundesrat das Inkrafttreten.
 
-der Erwerber einer zuständigen Behörde, dem Grundbuchverwalter oder dem Handelsregisterführer über Tatsachen, die für die Bewilligungspflicht von Bedeutung
-sind, unrichtige oder unvollständige Angaben gemacht hat.42
-2 Sanktionen nach dem Ausländerrecht bleiben vorbehalten.
+# Schlussbestimmungen der Änderung vom 30. April 1997[^63]
 
-2. Abschnitt: Zivilrecht
-Art. 26
+<sup>1</sup> Die Änderung dieses Gesetzes ist auf Rechtsgeschäfte anwendbar, die vor dem Inkrafttreten dieser Änderung abgeschlossen, aber noch nicht vollzogen worden oder noch nicht rechtskräftig entschieden sind.
 
-Unwirksamkeit und Nichtigkeit
+<sup>2</sup> An eine Bewilligung geknüpfte Auflagen fallen von Gesetzes wegen dahin, wenn das neue Recht sie nicht mehr vorschreibt oder es den Erwerb nicht mehr der Bewilligungspflicht unterstellt; ihre Löschung im Grundbuch erfolgt auf Antrag des Erwerbers.
 
-1 Rechtsgeschäfte über einen Erwerb, für den der Erwerber einer Bewilligung be-
+<sup>3</sup> Kann der Grundbuchverwalter nicht ohne weiteres feststellen, ob eine Auflage von Gesetzes wegen dahingefallen ist, verweist er den Anmeldenden an die Bewilligungsbehörde; Artikel 18 Absatz 1 ist sinngemäss anwendbar.
 
-darf, bleiben ohne rechtskräftige Bewilligung unwirksam.
-2 Sie werden nichtig, wenn:
+# Schlussbestimmungen der Änderung vom 8. Oktober 1999[^64]
 
-a.
+Die Schlussbestimmungen der Änderung vom 30. April 1997[^65] gelten für diese Änderung analog.
 
-der Erwerber das Rechtsgeschäft vollzieht, ohne um die Bewilligung nachzusuchen oder bevor die Bewilligung in Rechtskraft tritt;
+# Schlussbestimmungen der Änderung vom 14. Dezember 2001[^66]
 
-b.
+Die vorliegende Änderung ist anwendbar auf Rechtsakte, die zwar vor dem Inkrafttreten dieser Änderung abgeschlossen, aber noch nicht ausgeführt oder nicht von einer in Kraft getretenen Entscheidung erfasst worden sind.
 
-die Bewilligungsbehörde die Bewilligung rechtskräftig verweigert oder
-widerrufen hat;
-
-c.
-
-der Grundbuchverwalter oder Handelsregisterführer die Anmeldung abweist,
-ohne dass die Bewilligungsbehörde die Bewilligung vorgängig verweigert
-hat;
-
-d.
-
-die Steigerungsbehörde den Zuschlag aufhebt, ohne dass die Bewilligungsbehörde die Bewilligung vorgängig verweigert hat.
-
-3 Unwirksamkeit und Nichtigkeit sind von Amtes wegen zu beachten.
-
-41
-42
-
-Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086; BBl 1997 II 1221).
-Eingefügt durch Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086; BBl 1997 II 1221).
-
-13
-
-211.412.41
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-4 Sie haben zur Folge, dass:
-
-a.
-
-versprochene Leistungen nicht gefordert werden dürfen;
-
-b.
-
-Leistungen innerhalb eines Jahres zurückgefordert werden können, seit der
-Kläger Kenntnis von seinem Rückforderungsanspruch hat, oder innerhalb
-eines Jahres seit Abschluss eines Strafverfahrens, spätestens aber innerhalb
-von zehn Jahren seit die Leistung erbracht worden ist;
-
-c.
-
-von Amtes wegen auf Beseitigung eines rechtswidrigen Zustandes geklagt
-wird.
-
-Art. 27
-
-Beseitigung des rechtswidrigen Zustandes
-
-1 Die beschwerdeberechtigte kantonale Behörde oder, wenn diese nicht handelt, das
-
-Bundesamt für Justiz, klagt gegen die Parteien auf:43
-a.
-
-Wiederherstellung des ursprünglichen Zustandes, wenn ein Grundstück
-aufgrund eines mangels Bewilligung nichtigen Rechtsgeschäftes erworben
-wurde;
-
-b.
-
-Auflösung der juristischen Person mit Verfall ihres Vermögens an das
-Gemeinwesen im Falle von Artikel 57 Absatz 3 des Schweizerischen Zivilgesetzbuches44.
-
-2 Erweist sich die Wiederherstellung des ursprünglichen Zustandes als unmöglich
-
-oder untunlich, so ordnet der Richter die öffentliche Versteigerung nach den Vorschriften über die Zwangsverwertung von Grundstücken an. Der Erwerber kann nur
-seine Gestehungskosten beanspruchen; ein Mehrerlös fällt dem Kanton zu.
-3 Die Klage auf Wiederherstellung des ursprünglichen Zustandes entfällt, wenn die
-
-Parteien ihn wieder hergestellt haben oder ein gutgläubiger Dritter das Grundstück
-erworben hat.
-4 Beide Klagen sind anzubringen:
-
-a.
-
-innerhalb eines Jahres seit einem rechtskräftigen Entscheid, der die Nichtigkeit bewirkt;
-
-b.
-
-im übrigen innerhalb von zehn Jahren seit dem Erwerb, wobei die Klagefrist
-während eines Verwaltungsverfahrens ruht;
-
-c.
-
-spätestens bis zur Verjährung der Strafverfolgung, wenn diese länger dauert.
-
-5 Für den Schutz gutgläubig erworbener dinglicher Rechte und die Ersatzpflicht gilt
-
-Artikel 975 Absatz 2 des Schweizerischen Zivilgesetzbuches.
-
-43
-44
-
-14
-
-Fassung gemäss Anhang Ziff. 4 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
-seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-SR 210
-
-Erwerb von Grundstücken durch Personen im Ausland – BG
-
-211.412.41
-
-3. Abschnitt: Strafrecht
-Art. 28
-
-Umgehung der Bewilligungspflicht
-
-1 Wer vorsätzlich ein mangels Bewilligung nichtiges Rechtsgeschäft vollzieht oder
-
-als Erbe, der für den Erwerb der Bewilligung bedarf, nicht fristgerecht um diese
-nachsucht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.45
-2 Handelt der Täter gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu drei Jahren
-
-oder Geldstrafe nicht unter 180 Tagessätzen.46
-3 Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 50 000 Franken.
-4 Stellt der Täter den ursprünglichen Zustand wieder her, so kann der Richter die
-
-Strafe mildern.
-Art. 29
-
-Unrichtige Angaben
-
-1 Wer vorsätzlich einer zuständigen Behörde, dem Grundbuchverwalter oder dem
-
-Handelsregisterführer über Tatsachen, die für die Bewilligungspflicht oder für die
-Bewilligung von Bedeutung sind, unrichtige oder unvollständige Angaben macht
-oder einen Irrtum dieser Behörden arglistig benutzt, wird mit Freiheitsstrafe bis zu
-drei Jahren oder Geldstrafe bestraft.47
-2 Wer fahrlässig unrichtige oder unvollständige Angaben macht, wird mit Busse bis
-
-zu 50 000 Franken bestraft.
-Art. 30
-
-Missachtung von Auflagen
-
-1 Wer vorsätzlich eine Auflage missachtet, wird mit Freiheitsstrafe bis zu drei Jahren
-
-oder Geldstrafe bestraft.48
-2 Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 50 000 Franken.
-3 Wird die Auflage nachträglich widerrufen oder kommt der Täter nachträglich der
-
-Auflage nach, so ist die Strafe Busse bis zu 20 000 Franken.
-4 Bis zur rechtskräftigen Erledigung eines Verfahrens auf Widerruf der Auflage darf
-
-der Strafrichter nicht urteilen.
-Art. 31
-
-Verweigerung von Auskunft oder Edition
-
-Wer sich weigert, der Auskunfts- oder Editionspflicht nachzukommen, die ihm die
-zuständige Behörde unter Hinweis auf die Strafandrohung dieses Artikels auferlegt,
-
-45
-46
-47
-48
-
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-
-15
-
-211.412.41
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-wird mit Haft oder wird mit Busse bis zu 50 000 Franken bestraft.49 Er bleibt straflos, wenn er sich auf ein Berufsgeheimnis nach Artikel 321 des Strafgesetzbuches50
-berufen kann.
-Art. 32
-
-Verjährung
-
-1 Die Strafverfolgung verjährt:
-
-a.
-
-in zwei Jahren für die Verweigerung von Auskunft oder Edition;
-
-b.
-
-in fünf Jahren für andere Übertretungen;
-
-c.
-
-in zehn Jahren für Vergehen.
-
-2 Die Strafe für eine Übertretung verjährt in fünf Jahren.
-
-Art. 33
-
-Einziehung unrechtmässiger Vermögensvorteile
-
-1 Wer durch eine Widerhandlung einen unrechtmässigen Vorteil erlangt, der nicht
-
-auf Klage hin beseitigt wird, ist bis zur Verjährung der Strafverfolgung ohne Rücksicht auf die Strafbarkeit einer bestimmten Person zu verpflichten, einen entsprechenden Betrag an den Kanton zu zahlen.
-2 Geschenke und andere Zuwendungen verfallen nach den Artikeln 70–72 des Straf-
-
-gesetzbuches51.
-Art. 34
-
-Widerhandlungen im Geschäftsbetrieb
-
-Für Widerhandlungen im Geschäftsbetrieb gelten die Artikel 6 und 7 des Bundesgesetzes vom 22. März 197452 über das Verwaltungsstrafrecht sinngemäss.
-Art. 35
-
-Strafverfolgung
-
-1 Die Strafverfolgung obliegt den Kantonen.
-2 Jede Einleitung eines Strafverfahrens, alle Einstellungsbeschlüsse, Strafbescheide
-
-und Strafurteile sind ohne Verzug und unentgeltlich der Bundesanwaltschaft mitzuteilen; diese kann jederzeit Auskunft über den Stand eines hängigen Strafverfahrens
-verlangen.
-3 …53
-
-49
-50
-51
-52
-53
-
-16
-
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-SR 311.0. Heute: nach Art. 321 und 321bis.
-Fassung gemäss Art. 334 des Strafgesetzbuches in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-SR 313.0
-Aufgehoben durch Anhang 1 Ziff. II 6 der Strafprozessordnung vom 5. Okt. 2007, mit
-Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-
-Erwerb von Grundstücken durch Personen im Ausland – BG
-
-211.412.41
-
-6. Kapitel: Schlussbestimmungen
-Art. 36
-
-Ausführungsbestimmungen
-
-1 Der Bundesrat und die Kantone erlassen die notwendigen Ausführungsbestimmun-
-
-gen.
-2 Die Kantone können ausser ihren notwendigen Ausführungsbestimmungen auch
-
-ergänzende gesetzliche Bestimmungen, zu deren Erlass dieses Gesetz sie ermächtigt,
-vorläufig durch nicht referendumspflichtige Verordnung erlassen; diese Verordnungen bleiben bis zum Erlass gesetzlicher Bestimmungen in Kraft, längstens
-jedoch für die Dauer von drei Jahren seit dem Inkrafttreten dieses Gesetzes.
-3 Die Bestimmungen, welche die Kantone und die Gemeinden erlassen, sind dem
-
-Bundesamt für Justiz zur Kenntnis zu bringen.54
-Art. 37
-
-Aufhebung und Änderung anderer Erlasse
-
-1 Der Bundesbeschluss vom 23. März 196155 über den Erwerb von Grundstücken
-
-durch Personen im Ausland wird aufgehoben.
-2 …56
-
-Art. 38
-
-Übergangsbestimmung
-
-Dieses Gesetz und die gestützt darauf erlassenen Ausführungsbestimmungen sind
-auf Bewilligungen anwendbar, die nach dem Inkrafttreten dieses Gesetzes in erster
-Instanz erteilt werden, soweit sie nicht auf rechtskräftigen Grundsatzbewilligungen
-nach dem früheren Recht57 beruhen.
-Art. 39
-
-Bewilligungskontingente
-
-Der Bundesrat setzt für die erste Periode von zwei Jahren die gesamtschweizerische
-Höchstzahl an Bewilligungen für Ferienwohnungen und Wohneinheiten in
-Apparthotels auf höchstens zwei Drittel der Bewilligungen fest, die im Durchschnitt
-der fünf letzten Jahre vor Inkrafttreten dieses Gesetzes für den Erwerb von Zweitwohnungen im Sinne des früheren Rechts erteilt worden sind.
-
-54
-55
-56
-57
-
-Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005
-(AS 2005 1337; BBL 2003 4357).
-[AS 1961 203, 1965 1239, 1970 1199, 1974 83, 1977 1689 Ziff. II, 1982 1914]
-Die Änderung kann unter AS 1984 1148 konsultiert werden.
-[AS 1972 1062. AS 1974 94 Art. 26]
-[AS 1974 109, 1975 1303, 1976 607. AS 1976 2389 Art. 5 Abs. 3]
-[AS 1976 2389, 1979 806, 1980 1875, 1981 2070, 1982 2235, 1983 1614]
-
-17
-
-211.412.41
-Art. 40
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Es tritt am 1. Januar 1985 in Kraft, wenn die Volksinitiative «gegen den Ausver-
-
-kauf der Heimat» vor diesem Zeitpunkt zurückgezogen oder verworfen wird.58
-Andernfalls bestimmt der Bundesrat das Inkrafttreten.
-
-Schlussbestimmungen der Änderung vom 30. April 199759
-1 Die Änderung dieses Gesetzes ist auf Rechtsgeschäfte anwendbar, die vor dem
-
-Inkrafttreten dieser Änderung abgeschlossen, aber noch nicht vollzogen worden oder
-noch nicht rechtskräftig entschieden sind.
-2 An eine Bewilligung geknüpfte Auflagen fallen von Gesetzes wegen dahin, wenn
-das neue Recht sie nicht mehr vorschreibt oder es den Erwerb nicht mehr der Bewilligungspflicht unterstellt; ihre Löschung im Grundbuch erfolgt auf Antrag des
-Erwerbers.
-3 Kann der Grundbuchverwalter nicht ohne weiteres feststellen, ob eine Auflage von
-
-Gesetzes wegen dahingefallen ist, verweist er den Anmeldenden an die Bewilligungsbehörde; Artikel 18 Absatz 1 ist sinngemäss anwendbar.
-
-Schlussbestimmungen der Änderung vom 8. Oktober 199960
-Die Schlussbestimmungen der Änderung vom 30. April 199761 gelten für diese
-Änderung analog.
-
-Schlussbestimmungen der Änderung vom 14. Dezember 200162
-Die vorliegende Änderung ist anwendbar auf Rechtsakte, die zwar vor dem Inkrafttreten dieser Änderung abgeschlossen, aber noch nicht ausgeführt oder nicht von
-einer in Kraft getretenen Entscheidung erfasst worden sind.
-
-58
-59
-60
-61
-62
-
-18
-
-Die Initiative wurde am 20. Mai 1984 verworfen (BBl 1984 II 989).
-AS 1997 2086; BBl 1997 II 1221
-AS 2002 701; BBl 1999 6128
-AS 1997 2086
-AS 2002 685; BBl 2001 4963
+[^1]: Dieser Zuständigkeitsumschreibung entspricht Artikel 54 Absatz 1 der BV vom 18. April 1999 (SR 101).
+[^2]: [BS 1 3]. Den genannten Bestimmungen entsprechen heute Art. 122 und 123 der BV vom 18. April 1999 (SR 101).
+[^3]: Fassung des ersten und zweiten Lemmas gemäss Anhang Ziff. 4 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^4]: BBl 1981 III 585
+[^5]: Eingefügt durch Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2086; BBl 1997 II 1221).
+[^6]: Eingefügt durch Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2086; BBl 1997 II 1221).
+[^7]: Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2086; BBl 1997 II 1221).
+[^8]: Fassung gemäss Anhang Ziff. 1 des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
+[^9]: Eingefügt durch Anhang Ziff. 1 des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
+[^10]: Aufgehoben durch Ziff. I des BG vom 30. April 1997, mit Wirkung seit 1. Okt. 1997 (AS 1997 2086; BBl 1997 II 1221).
+[^11]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005 (AS 2005 1337; BBl 2003 4357).
+[^12]: Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2086; BBl 1997 II 1221).
+[^13]: Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2086; BBl 1997 II 1221).
+[^14]: Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
+[^15]: Eingefügt durch Ziff. I 2 des BG vom 8. Okt. 1999 zum Abk. zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701; BBl 1999 6128).
+[^16]: Fassung gemäss Ziff. I 2 des BG vom 8. Okt. 1999 zum Abk. zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701; BBl 1999 6128).
+[^17]: Aufgehoben durch Ziff. I des BG vom 30. April 1997, mit Wirkung seit 1. Okt. 1997 (AS 1997 2086; BBl 1997 II 1221).
+[^18]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005 (AS 2005 1337; BBL 2003 4357).
+[^19]: Eingefügt durch Anhang Ziff. 1 des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
+[^20]: Eingefügt durch Anhang Ziff. 1 des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
+[^21]: Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2086; BBl 1997 II 1221).
+[^22]: Fassung gemäss Anhang Ziff. 10 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^23]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005 (AS 2005 1337; BBl 2003 4357).
+[^24]: Fassung gemäss Anhang Ziff. II 3 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
+[^25]: Eingefügt durch Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2086; BBl 1997 II 1221).
+[^26]: Eingefügt durch Ziff. I 2 des BG vom 8. Okt. 1999 zum Abk. zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit (AS 2002 701; BBl 1999 6128). Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
+[^27]: Eingefügt durch Anhang Ziff. II 3 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
+[^28]: SR 192.12
+[^29]: Aufgehoben durch Ziff. I des BG vom 30. April 1997, mit Wirkung seit 1. Okt. 1997 (AS 1997 2086; BBl 1997 II 1221).
+[^30]: Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2086; BBl 1997 II 1221).
+[^31]: Satz eingefügt durch Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005 (AS 2005 1337; BBl 2003 4357).
+[^32]: Satz aufgehoben durch Ziff. I des BG vom 22. März 2002, mit Wirkung seit 1. Sept. 2002 (AS 2002 2467; BBl 2002 1052 2748).
+[^33]: Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Sept. 2002 (AS 2002 2467; BBl 2002 1052 2748).
+[^34]: Aufgehoben durch Ziff. I des BG vom 30. April 1997, mit Wirkung seit 1. Okt. 1997 (AS 1997 2086; BBl 1997 II 1221).
+[^35]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005 (AS 2005 1337; BBl 2003 4357).
+[^36]: Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Sept. 2002 (AS 2002 2467; BBl 2002 1052 2748).
+[^37]: Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Sept. 2002 (AS 2002 2467; BBl 2002 1052 2748).
+[^38]: Fassung gemäss Anhang Ziff. 10 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^39]: Aufgehoben durch Ziff. I des BG vom 30. April 1997, mit Wirkung seit 1. Okt. 1997 (AS 1997 2086; BBl 1997 II 1221).
+[^40]: Aufgehoben durch Anhang Ziff. II 3 des Gaststaatgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
+[^41]: Aufgehoben durch Ziff. I des BG vom 30. April 1997, mit Wirkung seit 1. Okt. 1997 (AS 1997 2086; BBl 1997 II 1221).
+[^42]: Aufgehoben durch Ziff. I des BG vom 30. April 1997, mit Wirkung seit 1. Okt. 1997 (AS 1997 2086; BBl 1997 II 1221).
+[^43]: Fassung gemäss Anhang Ziff. 17 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^44]: Fassung gemäss Anhang Ziff. 17 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^45]: Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2086; BBl 1997 II 1221).
+[^46]: Eingefügt durch Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2086; BBl 1997 II 1221).
+[^47]: Fassung gemäss Anhang Ziff. 4 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^48]: SR 210
+[^49]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+[^50]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+[^51]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+[^52]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+[^53]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+[^54]: SR 311.0. Heute: nach Art. 321 und 321bis.
+[^55]: Fassung gemäss Art. 334 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+[^56]: SR 313.0
+[^57]: Aufgehoben durch Anhang 1 Ziff. II 6 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^58]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005 (AS 2005 1337; BBl 2003 4357).
+[^59]: [AS 1961 203, 1965 1239, 1970 1199, 1974 83, 1977 1689 Ziff. II, 1982 1914]
+[^60]: Die Änderung kann unter AS 1984 1148 konsultiert werden.
+[^61]: [AS 1972 1062. AS 1974 94 Art. 26] [AS 1974 109, 1975 1303, 1976 607. AS 1976 2389 Art. 5 Abs. 3] [AS 1976 2389, 1979 806, 1980 1875, 1981 2070, 1982 2235, 1983 1614]
+[^62]: Die Initiative wurde am 20. Mai 1984 verworfen (BBl 1984 II 989).
+[^63]: AS 1997 2086; BBl 1997 II 1221
+[^64]: AS 2002 701; BBl 1999 6128
+[^65]: AS 1997 2086
+[^66]: AS 2002 685; BBl 2001 4963
