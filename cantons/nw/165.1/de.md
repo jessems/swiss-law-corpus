@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.1"
 title: "Gesetz über das öffentlichrechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/67888/de"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/67890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13231"
 format: "pdf"
 ---
@@ -162,9 +162,9 @@ Anstellungsinstanz
 
 1 Der Landrat bestimmt, welche Mitarbeiterinnen und Mitarbeiter von ihm oder von den Gerichtsbehörden zu wählen
 sind.
-2 Der Regierungsrat ernennt die Amtsvorsteherinnen oder die Amtsvorsteher und die ihm direkt unterstellten
-Mitarbeiterinnen und Mitarbeiter. Er bezeichnet im Rahmen der Gesetzgebung die Anstellungsinstanz für das übrige
-Personal der Direktionen, Ämter und Abteilungen.
+2 Der Regierungsrat ernennt die Landschreiberin oder den Landschreiber, die Amtsvorsteherinnen und die
+Amtsvorsteher sowie die ihm direkt unterstellten Mitarbeiterinnen und Mitarbeiter. Er bezeichnet im Rahmen der
+Gesetzgebung die Anstellungsinstanz für das übrige Personal der Direktionen, Ämter und Abteilungen. 21
 
 Art. 12
 
@@ -552,10 +552,10 @@ Wohnsitz
 
 Die Anstellungsinstanz ist berechtigt, Mitarbeiterinnen und Mitarbeiter in begründeten Fällen zur Wohnsitznahme in
 einem begrenzten Umkreis des Arbeitsortes zu verpflichten.
+Art. 51
+
 Arbeitszeit 13
 1. Leistungserfassung
-
-Art. 51
 
 1 Die Mitarbeiterinnen und Mitarbeiter erfassen ihre Arbeitszeit und ihre Leistungen.
 2 Die Arbeitszeit wird den Leistungen zugeordnet.
@@ -577,10 +577,10 @@ vorgesetzten Person zu überweisen:
 
 in eigener Sache, oder wenn sie sonst ein unmittelbares persönliches Interesse am Geschäft haben;
 
-2. 21
+2. 14
 
-in Sachen einer Person, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie verwandt oder
-verschwägert ist;
+in Sachen einer Person, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie blutsverwandt
+oder verschwägert ist;
 
 2a. 14
 in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
@@ -588,10 +588,12 @@ Partnerschaft;
 2b. 14
 in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
 Partnerschaft von Geschwistern;
-3. 21
-4.
+3.
 
-in Sachen der Pflegeeltern, eines Pflegekindes sowie einer Person, deren Beistand oder Vormund sie sind;
+in Sachen der Adoptiv- oder Pflegeeltern, eines Adoptiv- oder Pflegekindes sowie einer Person, deren Vormund,
+Beirat oder Beistand sie sind;
+
+4.
 
 in Sachen einer juristischen Person des öffentlichen oder privaten Rechts, der sie als Organ angehören, und in
 Sachen einer Kollektiv- oder Kommanditgesellschaft, deren Mitglied sie sind;
@@ -643,8 +645,8 @@ Tod.
 Art. 55
 
 Kündigung
-1. Grundsatz, Zuständigkeit
 
+1. Grundsatz, Zuständigkeit
 1 Das Arbeitsverhältnis kann von jeder Vertragspartei gekündigt werden.
 2 Für die Kündigung der Arbeitgeberin beziehungsweise des Arbeitgebers sind zuständig:
 
@@ -735,6 +737,7 @@ die Mitarbeiterin oder der Mitarbeiter mangelnde Fach-, Führungs- oder Sozialko
 4a. 18
 die Mitarbeiterin oder der Mitarbeiter ungenügend mit Vorgesetzten und Mitarbeitenden im Sinne der
 gemeinsamen Zielsetzung kooperiert;
+
 5.
 
 die Mitarbeiterin oder der Mitarbeiter die vertraglichen oder gesetzlichen Verpflichtungen verletzt hat;
@@ -746,7 +749,7 @@ korrekten Aufgabenerfüllung nicht vereinbar ist.
 
 2 Soll die Kündigung mangels erforderlicher Fach-, Führungs- oder Sozialkompetenz beziehungsweise wegen
 mangelnder Kooperationsbereitschaft oder ungenügender Leistungen ausgesprochen werden, ist der Mitarbeiterin
-beziehungsweise dem Mitarbeiter vorgängig eine angemessene Bewährungsfrist einzuräumen. 18
+beziehungsweise dem Mitarbeiter vorgängig eine angemessene Bewährungsfrist einzuräumen 18 .
 
 Art. 60
 
@@ -838,8 +841,8 @@ Mitarbeiters aus dem Arbeitsverhältnis zu vereiteln;
 4.
 
 erfolgt, weil die Mitarbeiterin oder der Mitarbeiter nach Treu und Glauben Ansprüche aus dem Arbeitsverhältnis
-
 geltend macht;
+
 5.
 
 ausgesprochen wird, weil die Mitarbeiterin oder der Mitarbeiter schweizerischen obligatorischen Militär- oder
@@ -1223,4 +1226,4 @@ SR 220
 
 21
 
-Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
+Fassung gemäss Landratsbeschluss vom 21. November 2012, A 2012, 1789; A 2013, 322; in Kraft seit 1. März 2013
