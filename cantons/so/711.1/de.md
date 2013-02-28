@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "711.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/75722/de"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/75724/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15094"
 format: "pdf"
 ---
 
 711.1
 Planungs- und Baugesetz*
-Vom 3. Dezember 1978 (Stand 1. Januar 2012)
+Vom 3. Dezember 1978 (Stand 1. März 2013)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 73, 118 und 119 der Kantonsverfassung vom 8. Juni
@@ -31,7 +31,8 @@ Kantons, der Regionen und Ortschaften.*
 Es regelt die Ausführung und den Unterhalt von Bauten möglichst einheitlich und übersichtlich und sorgt namentlich dafür, dass die Bauten hinsichtlich Gesundheit und Sicherheit den jeweiligen sozialen, technischen
 und ökologischen Anforderungen entsprechen und eine hohe Siedlungsqualität gewährleisten.
 3
-Es schützt Ortschaften, Landschaften und Kulturdenkmäler vor Beeinträchtigungen und sorgt für den Schutz der Grundlagen von Natur und Le ben.
+Es schützt Ortschaften, Landschaften und Kulturdenkmäler vor Beeinträchtigungen und sorgt für den Schutz der Grundlagen von Natur und
+Leben.
 § 2
 2. Inhalt
 1
@@ -85,7 +86,7 @@ Beschwerde geführt werden.*
 1
 In den Verfahren, die gestützt auf dieses Gesetz durchgeführt werden,
 richtet sich der Zugang zu amtlichen Dokumenten allein nach dem Gesetz
-über den Rechtsschutz in Verwaltungssachen 3).
+über den Rechtsschutz in Verwaltungssachen3).
 § 6
 6. Raumplanungskommission
 1
@@ -184,7 +185,7 @@ ihr für den Erlass und die Änderung von Nutzungsplänen angemessene Fristen an
 b)
 
 bis zum Inkrafttreten der neuen oder geänderten Nutzungspläne
-wenn nötig Planungszonen (§§ 23 und 71) festlegen oder das Siedlungsgebiet und die Bauzone vorläufig abgrenzen.
+wenn nötig Planungszonen (§§ 23 und 71) festlegen oder das Sied lungsgebiet und die Bauzone vorläufig abgrenzen.
 
 § 12
 b) Ersatzvornahme
@@ -328,7 +329,7 @@ Die Gemeinde fasst die Nutzungs- und Schutzzonen ausserhalb der Bauzone in einem
 
 § 26* Bauzone
 1
-Die Bauzone umfasst Land, das sich für die Überbauung eignet und weitgehend überbaut ist oder voraussichtlich innert 15 Jahren für eine geordnete Besiedlung benötigt und erschlossen wird.
+Die Bauzone umfasst Land, das sich für die Überbauung eignet und weitgehend überbaut ist oder voraussichtlich innert 15 Jahren für eine geord nete Besiedlung benötigt und erschlossen wird.
 2
 Bei der Festlegung der Bauzone sind die Planungsgrundsätze des Bundes
 und der Kantonale Richtplan zu berücksichtigen. In diesem Rahmen stellt
@@ -391,7 +392,8 @@ d)
 Zonen für öffentliche Bauten und Anlagen.
 2
 Die einzelnen Zonen können weiter unterteilt werden, insbesondere nach
-Art der Nutzung, der zulässigen Immissionen, des zulässigen Verkehrsaufkommens oder nach baupolizeilichen Kriterien. Es können neben maximalen auch minimale Ausnützungsziffern, Geschosszahlen oder Gebäudehöhen festgelegt werden.
+Art der Nutzung, der zulässigen Immissionen, des zulässigen Verkehrsaufkommens oder nach baupolizeilichen Kriterien. Es können neben maximalen auch minimale Nutzungsziffern, Geschosszahlen oder Fassadenhöhen
+festgelegt werden.*
 § 30
 Wohnzonen
 1
@@ -412,10 +414,11 @@ Es können besondere Vorschriften erlassen werden, namentlich zur Erhaltung des 
 zur Sicherung einer angemessenen Durchmischung von Nutzungen.*
 § 31bis* Arbeitszonen
 1
-In den Arbeitszonen sind nicht oder mässig störende Dienstleistungs-, Gewerbe- und Industriebetriebe zulässig.
+In den Arbeitszonen sind nicht oder mässig störende Dienstleistungs-,
+Gewerbe- und Industriebetriebe zulässig.
 2
-Wohnungen sind im Rahmen eines von der Gemeinde festzulegenden
-Anteils zulässig, wenn sich die Wohnnutzung mit der Nutzung als Arbeitszone verträgt.
+Wohnungen sind im Rahmen eines von der Gemeinde festzulegenden Anteils zulässig, wenn sich die Wohnnutzung mit der Nutzung als Arbeitszone
+verträgt.
 
 7
 
@@ -446,7 +449,7 @@ Das Gebiet soll vom Gemeinwesen, für das es bestimmt ist, gütlich oder
 auf dem Weg der Enteignung erworben werden. Andernfalls kann der Eigentümer nach Ablauf einer von ihm angesetzten Frist von 5 Jahren verlangen, dass sein Grundstück einer andern Zone zugeteilt wird. Bei einer
 solchen Änderung des Zonenplanes ist für das wegfallende Gebiet angemessener Ersatz zu schaffen.
 3
-Im Zonenplan können Zonen für öffentliche Bauten und Anlagen der Abtretungspflicht im Sinne von § 42 unterstellt werden. In diesem Fall gilt unter Vorbehalt der Bestimmungen über die materielle Enteignung § 41 sinngemäss.
+Im Zonenplan können Zonen für öffentliche Bauten und Anlagen der Abtretungspflicht im Sinne von § 42 unterstellt werden. In diesem Fall gilt un ter Vorbehalt der Bestimmungen über die materielle Enteignung § 41 sinngemäss.
 § 34bis* Weiler und landwirtschaftliche Kernzonen
 1
 Weilerzonen umfassen das weitgehend überbaute Gebiet von geschlossenen Gebäudegruppen in ganzjährig bewohnten Kleinsiedlungen, welche
@@ -590,7 +593,8 @@ Kommt dem Erschliessungsplan gleichzeitig die Bedeutung der Baubewilligung zu, s
 2. Baulinien
 1
 Die Baulinien bezeichnen den Mindestabstand der Bauten von öffentlichen Verkehrsanlagen, Gewässern, ober- und unterirdischen Leitungen,
-Wäldern und Hecken. Sie können auch genügende Gebäudeabstände sichern.*
+Wäldern, Hecken sowie Bauzonengrenzen. Sie können auch genügende
+Gebäudeabstände sichern.*
 2
 Neben den Baulinien kann der Erschliessungsplan Vorbaulinien enthalten.
 Bauten, welche vor der Baulinie, aber hinter der Vorbaulinie liegen, können ohne Mehrwertsverzicht um- und ausgebaut werden.
@@ -615,12 +619,14 @@ Bauverordnung kann Ausnahmen vorsehen.
 Für den Grundeigentümer entsteht aus diesem Verbot in der Regel kein
 Anspruch aus materieller Enteignung. Nach Ablauf von 10 Jahren seit Inkrafttreten des Planes kann er aber, wenn er einen Schaden nachweist,
 vom Gemeinwesen verlangen, dass es entweder das mit dem Bauverbot
-belegte Land erwirbt oder dieses durch Aufhebung oder Änderung des Erschliessungsplanes freigibt. Über die Pflicht zur Übernahme entscheidet in
-Streitfällen die Kantonale Schätzungskommission.
+belegte Land erwirbt oder dieses durch Aufhebung oder Änderung des
+Erschliessungsplanes freigibt. Über die Pflicht zur Übernahme entscheidet
+in Streitfällen die Kantonale Schätzungskommission.
 § 42
 4. Abtretungs- und Duldungspflicht
 1
-Die Grundeigentümer haben gegen volle Entschädigung das in den Erschliessungsplänen für öffentliche Anlagen, öffentliche Gewässer (§ 68)
+Die Grundeigentümer haben gegen volle Entschädigung das in den
+Erschliessungsplänen für öffentliche Anlagen, öffentliche Gewässer (§ 68)
 oder ökologische Ausgleichs- und Ersatzmassnahmen bestimmte Land an
 das Gemeinwesen abzutreten und die Erstellung der vorgesehenen öffentlichen Leitungen und Anlagen zu dulden.*
 2
@@ -1459,7 +1465,7 @@ ZGB) eingetragen werden.*
 § 113* Anlagen des Kantons
 1
 Erhebt der Kanton für den Bau von Kantonsstrassen gemäss § 14 des
-Strassengesetzes vom 24. September 20001) Erschliessungsbeiträge, so richtet sich die Bemessung des einzelnen Beitrages nach dem Anteil der kostenpflichtigen Unternehmung am Verkehrsaufkommen.
+Strassengesetzes vom 24. September 2000 1) Erschliessungsbeiträge, so richtet sich die Bemessung des einzelnen Beitrages nach dem Anteil der kostenpflichtigen Unternehmung am Verkehrsaufkommen.
 1)
 
 26
@@ -1513,7 +1519,7 @@ Verfügungen über Anschluss- und Benützungsgebühren erlässt der Gemeinderat.
 Gegen die Verfügungen können die Betroffenen innert 10 Tagen bei der
 Kantonalen Schätzungskommission Beschwerde erheben.
 3
-Anschlussgebühren werden, wenn nichts anderes bestimmt ist, mit der Inanspruchnahme der Erschliessungsanlage fällig. § 112 Absätze 3 und 4 fin den sinngemäss Anwendung.
+Anschlussgebühren werden, wenn nichts anderes bestimmt ist, mit der Inanspruchnahme der Erschliessungsanlage fällig. § 112 Absätze 3 und 4 finden sinngemäss Anwendung.
 
 27
 
@@ -1637,7 +1643,7 @@ Mitwirkung beim Vollzug der Bestimmungen über den Natur- und Heimatschutz beizi
 1
 Der Regierungsrat regelt durch Verordnung namentlich:
 a)
-den Natur- und Heimatschutz im allgemeinen 1)
+den Natur- und Heimatschutz im allgemeinen1)
 b)
 die Rechtswirkungen der kantonalen Schutzgebiete nach § 121;
 c)*
@@ -1718,8 +1724,7 @@ b)
 die Gestaltung der Bauten (Höhe, Länge und Tiefe);
 c)
 die Bauabstände (offene und geschlossene Bauweise);
-d)
-die Überbauungs- und die Ausnützungsziffer;
+d)* die Geschossflächen-, Baumassen-, Überbauungs- und Grünflächenziffer;
 e)
 die Anforderungen der Bauten an Festigkeit, Sicherheit und Gesundheit;
 f)
@@ -1734,7 +1739,7 @@ j)
 den Unterhalt und die Verbesserung bestehender Bauten und Anlagen.
 § 132 3. Technische Vorschriften
 1
-Der Regierungsrat kann zur kantonalen Bauverordnung 2) technische Vorschriften und Ausführungsbestimmungen erlassen.
+Der Regierungsrat kann zur kantonalen Bauverordnung2) technische Vorschriften und Ausführungsbestimmungen erlassen.
 2
 Er fördert die Vereinheitlichung der Bauvorschriften und die Rationalisierung im Bauwesen.
 3
@@ -1849,21 +1854,21 @@ a) von öffentlichen Verkehrsanlagen
 Die Bauabstände von öffentlichen Strassen und andern öffentlichen Verkehrsflächen werden durch die kantonale Bauverordnung und die Nutzungspläne festgelegt.*
 2
 Die Abstandsvorschriften gelten auch für Umbauten und den Wiederaufbau abgebrochener und zerstörter Gebäude.
-
-33
-
-711.1
 § 141* b) von Wald und Gewässern
 1
 Der Bauabstand von Wald beträgt für Bauten und bauliche Anlagen 20
 m. Bei isolierten Waldflächen bis 3600 m² (Feldgehölz) gilt in der Bauzone
 ein Bauabstand von 10 m. In begründeten Fällen, vorab aus Gründen der
 Raumplanung, kann im Rahmen des Zonenplanes eine andere Waldbaulinie (§ 40) festgelegt werden.*
-2
+33
+
+711.1
 Der Regierungsrat regelt durch Verordnung, welche Bauten (Kleinbauten,
 unterirdische Bauten) nicht unter diese Bestimmung fallen und unter welchen Voraussetzungen eine Ausnahmebewilligung erteilt werden kann.*
 3
 Der Bauabstand von Gewässern richtet sich nach der Spezialgesetzgebung.
+2
+
 § 142 c) von der Nachbargrenze
 1
 Von der Nachbargrenze ist ein Abstand einzuhalten. Dieser richtet sich,
@@ -1884,22 +1889,25 @@ Sie müssen namentlich in bezug auf Raum- und Fenstergrössen, Belüftung, Trock
 mit den erforderlichen Nebenräumen und sanitären Einrichtungen zu versehen.
 4
 …*
-§ 143bis*4. Behindertengerechtes Bauen
+§ 143bis*4. Hindernisfreies Bauen*
 1
 Öffentlich zugängliche Bauten und Anlagen sind bei der Erstellung und
 bei der Erneuerung so zu gestalten, dass sie für Menschen mit Behinderungen zugänglich und benützbar sind.
 2
 Bei Mehrfamilienhäusern ab 6 Wohneinheiten müssen alle Wohnungen
-eines Geschosses behindertengerecht zugänglich sein. Sämtliche Wohnungen müssen so konzipiert sein, dass sie ohne grossen baulichen Aufwand
-den Bedürfnissen von Menschen mit Behinderungen angepasst werden
-können.
+eines Geschosses hindernisfrei zugänglich sein. Sämtliche Wohnungen müssen so konzipiert sein, dass sie ohne grossen baulichen Aufwand den Bedürfnissen von Menschen mit Behinderungen angepasst werden können.*
 3
 Im Übrigen gilt die Bundesgesetzgebung über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen 2), insbesondere deren
 Grundsätze über die Verhältnismässigkeit bei der Erneuerung von Bauten.
 § 144* 5. Ausnützung der Energie
 1
 Der Wärme- und Kälteschutz richtet sich nach der Energiegesetzgebung 3).
-
+§ 145* 6. Gestaltung
+1
+Bauten und Aussenräume, wie Strassen, Plätze und Freiflächen, haben
+sich typologisch in bestehende Strukturen einzugliedern, wobei zeitgemässen Bauweisen Rechnung zu tragen ist.
+2
+Volumen, Gestaltung und Formgebung haben ästhetischen Anforderungen zu genügen und sollen die Qualität der Siedlung fördern.
 1)
 2)
 3)
@@ -1911,21 +1919,16 @@ SR 151.3 und SR 151.31.
 BGS 941.21.
 
 711.1
-§ 145* 6. Gestaltung
-1
-Bauten und Aussenräume, wie Strassen, Plätze und Freiflächen, haben
-sich typologisch in bestehende Strukturen einzugliedern, wobei zeitgemässen Bauweisen Rechnung zu tragen ist.
-2
-Volumen, Gestaltung und Formgebung haben ästhetischen Anforderungen zu genügen und sollen die Qualität der Siedlung fördern.
 § 146* 7. Umweltschutz
 1
 Bauten und Anlagen haben den Vorschriften des Umweltschutzrechtes
 des Bundes und des Kantons zu genügen. Soweit vorgeschrieben, sind Umweltverträglichkeitsprüfungen durchzuführen.
 § 147* 8. Abstellplätze für Fahrzeuge
 1
-Bei der Erstellung und Änderung von Bauten und baulichen Anlagen
-oder bei deren Nutzungsänderung sind die für die jeweilige Nutzung erforderlichen Abstellplätze für Motorfahrzeuge zu schaffen, sofern nicht
-überwiegende Interessen des Umweltschutzes oder der Raumplanung entgegenstehen. Massgebend für die Festlegung des Angebotes an Abstellplätzen ist die jeweilige Norm des Schweizerischen Verbandes der Strassenund Verkehrsfachleute.
+Bei der Erstellung und Änderung von Bauten und baulichen Anlagen oder
+bei deren Nutzungsänderung sind die für die jeweilige Nutzung erforderlichen Abstellplätze für Motorfahrzeuge zu schaffen, sofern nicht überwiegende Interessen des Umweltschutzes oder der Raumplanung entgegenstehen. Massgebend für die Festlegung des Angebotes an Abstellplätzen
+ist die jeweilige Norm des Schweizerischen Verbandes der Strassen- und
+Verkehrsfachleute.
 2
 Wenn notwendig und zumutbar kann die Erstellung von Abstellplätzen
 auch bei bestehenden Nutzungen angeordnet werden.
@@ -1945,7 +1948,7 @@ sich entweder an einem Gemeinschaftsunternehmen zur Schaffung
 von Parkraum zu beteiligen;
 b)
 a)oder nach § 43 der Verordnung über Grundeigentümerbeiträge
-und -gebühren vom 3. Juli 1978 1) für die Gemeinden des Kantons Solothurn eine Ersatzabgabe zu entrichten, welche von der Gemeinde
+und -gebühren vom 3. Juli 19781) für die Gemeinden des Kantons Solothurn eine Ersatzabgabe zu entrichten, welche von der Gemeinde
 für öffentliche Abstellflächen und den öffentlichen Verkehr zu verwenden ist.
 § 148 9. Kinderspielplätze und Aufenthaltsräume
 1
@@ -1953,21 +1956,23 @@ Beim Bau von Wohnsiedlungen und Mehrfamilienhäusern hat der Bauherr ausreichend
 Kinder zu schaffen.
 2
 § 147 Absätze 2-4 finden sinngemäss Anwendung.
-
-1)
-
-BGS 711.41.
-
-35
-
-711.1
 § 149
 
 D. Vollstreckung und Bestrafung
 1. Vollstreckung
 a) anwendbares Recht
 1
-Die Vollstreckung richtet sich, unter Vorbehalt der nachstehenden Bestimmungen, nach dem Gesetz über den Rechtsschutz in Verwaltungssachen vom 15. November 19701).
+Die Vollstreckung richtet sich, unter Vorbehalt der nachstehenden Bestimmungen, nach dem Gesetz über den Rechtsschutz in Verwaltungssachen vom 15. November 19702).
+
+1)
+2)
+
+BGS 711.41.
+BGS 124.111.
+
+35
+
+711.1
 § 150 b) Einstellung von Bauarbeiten
 1
 Bauliche Arbeiten, die ohne oder entgegen der Baubewilligung ausgeführt werden, sind auf Verfügung der Baubehörde unverzüglich einzustellen.
@@ -2003,14 +2008,7 @@ Der Regierungsrat wird mit dem Vollzug dieses Gesetzes beauftragt.
 a) Nutzungspläne
 1
 Die bestehenden Nutzungspläne gelten weiterhin.
-
-1)
-
-36
-
-BGS 124.111.
-
-711.1
+2
 Die nach bisherigem Recht ausgeschiedene, nicht erschlossene Bauzone 2.
 Etappe und die Reservezone (§ 27) bilden bis zur Revision des Zonenplanes
 eine Übergangszone, in welcher nur nach den Regeln des Bauens ausserhalb der Bauzone gebaut werden darf. Die Gemeinde hat im Rahmen der
@@ -2019,11 +2017,13 @@ Bauzone ist in der Regel vorab Land der bisherigen Bauzone 2. Etappe zu
 berücksichtigen.
 3
 Für Gewerbezonen und Bauernhofzonen gelten die bisherigen Bestimmungen bis zur Revision der Zonenpläne weiter.
-4
+36
+
+711.1
 Land, das bisher keiner Nutzungszone zugewiesen ist, gilt als Landwirtschaftszone.
 5
 Die Zonenpläne sind innert 5 Jahren dem neuen Recht anzupassen.
-2
+4
 
 § 156 b) Gemeindereglemente
 1
@@ -2043,6 +2043,11 @@ Schutzverfügungen, gelten weiterhin.
 Alle beim Inkrafttreten dieses Gesetzes hängigen Verfahren und Fälle
 werden nach den Grundsätzen dieses Gesetzes behandelt und entschieden,
 sofern in den Ausführungserlassen nichts anderes geregelt ist.
+§ 158bis* e) Nutzungsziffern und Gebäudehöhen
+1
+Bis zur Revision der Zonenpläne bleiben die bestehenden Bestimmungen
+über die Nutzungsziffern und die Gebäudehöhen (§§ 29 Absatz 2 und 131
+Absatz 2 Buchstabe d) in Kraft.
 § 159 3. Änderungen des EG ZGB
 1
 Die Änderung wurde im entsprechenden Erlass nachgeführt.
@@ -2061,14 +2066,14 @@ Die Änderung wurde im entsprechenden Erlass nachgeführt.
 § 162 7. b) Änderung der GO
 1
 Die Änderung wurde im entsprechenden Erlass nachgeführt.
-
-37
-
-711.1
 § 163 8. Genehmigung durch den Bundesrat
 1
 Die Bestimmungen über die Grundbuchanmerkungen und die Änderungen des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches und des Wasserrechtsgesetzes bedürfen der Genehmigung durch den
 Bundesrat.
+
+37
+
+711.1
 § 164 9. Inkrafttreten
 1
 Dieses Gesetz tritt nach Annahme durch das Volk auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
@@ -2763,8 +2768,10 @@ Beschluss
 24.08.2011
 24.08.2011
 24.08.2011
-
-42
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
 
 Inkrafttreten
 01.01.2008
@@ -2778,6 +2785,10 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
 
 Element
 § 140 Abs. 1
@@ -2791,6 +2802,21 @@ Element
 § 112 Abs. 4
 § 123 Abs. 3
 § 138 Abs. 4
+§ 29 Abs. 2
+§ 40 Abs. 1
+§ 131 Abs. 2, d)
+§ 143bis
+
+05.09.2012
+05.09.2012
+
+01.03.2013
+01.03.2013
+
+§ 143bis Abs. 2
+§ 158bis
+
+42
 
 Änderung
 geändert
@@ -2804,6 +2830,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2011, 19
@@ -2811,6 +2844,12 @@ GS 2011, 19
 GS 2011, 19
 GS 2011, 19
 GS 2011, 19
+GS 2012, 62
+GS 2012, 62
+GS 2012, 62
+GS 2012, 62
+GS 2012, 62
+GS 2012, 62
 
 711.1
 * Änderungstabelle - Nach Artikel
@@ -2856,6 +2895,7 @@ Erlasstitel
 § 28 Abs. 2
 § 28 Abs. 3
 § 29
+§ 29 Abs. 2
 § 30 Abs. 2
 § 31 Abs. 1
 § 31 Abs. 2
@@ -2864,7 +2904,6 @@ Erlasstitel
 § 31ter
 § 32
 § 33
-§ 34bis
 
 Beschluss
 17.05.1992
@@ -2908,11 +2947,11 @@ Beschluss
 26.06.2007
 26.06.2007
 26.06.2007
+05.09.2012
 17.05.1992
 26.06.2007
 26.06.2007
 17.05.1992
-26.06.2007
 26.06.2007
 26.06.2007
 26.06.2007
@@ -2960,11 +2999,11 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.03.2013
 01.07.1992
 01.01.2008
 01.01.2008
 01.07.1992
-01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
@@ -3012,6 +3051,7 @@ totalrevidiert
 eingefügt
 eingefügt
 totalrevidiert
+geändert
 aufgehoben
 geändert
 geändert
@@ -3020,15 +3060,16 @@ eingefügt
 eingefügt
 totalrevidiert
 totalrevidiert
-totalrevidiert
 
 GS Fundstelle
+GS 2012, 62
 -
 
 43
 
 711.1
 Element
+§ 34bis
 § 34ter
 § 36 Abs. 1, e)
 § 37
@@ -3040,6 +3081,7 @@ Element
 
 Beschluss
 26.06.2007
+26.06.2007
 17.05.1992
 26.06.2007
 08.11.2000
@@ -3049,6 +3091,7 @@ Beschluss
 08.11.2000
 
 Inkrafttreten
+01.01.2008
 01.01.2008
 01.07.1992
 01.01.2008
@@ -3064,6 +3107,7 @@ Inkrafttreten
 § 39 Abs. 3, g)
 § 39 Abs. 3, h)
 § 39 Abs. 4
+§ 40 Abs. 1
 § 40 Abs. 1
 § 42 Abs. 1
 § 44 Abs. 2
@@ -3100,8 +3144,6 @@ Inkrafttreten
 § 67
 § 68
 § 69
-§ 70 Abs. 1
-§ 74 Abs. 2
 
 08.11.2000
 24.08.2011
@@ -3110,6 +3152,7 @@ Inkrafttreten
 26.06.2007
 26.06.2007
 22.09.1996
+05.09.2012
 26.06.2007
 26.06.2007
 26.06.2007
@@ -3145,8 +3188,6 @@ Inkrafttreten
 17.05.1992
 17.05.1992
 04.05.1997
-17.05.1992
-22.09.1996
 
 01.03.2001
 01.01.2012
@@ -3155,6 +3196,7 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.1997
+01.03.2013
 01.01.2008
 01.01.2008
 01.01.2008
@@ -3190,12 +3232,11 @@ Inkrafttreten
 01.07.1992
 01.07.1992
 01.07.1997
-01.07.1992
-01.01.1997
 
 44
 
 Änderung
+totalrevidiert
 eingefügt
 eingefügt
 totalrevidiert
@@ -3214,28 +3255,29 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
-totalrevidiert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-geändert
-geändert
 geändert
 eingefügt
 totalrevidiert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3247,15 +3289,16 @@ totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
-geändert
-geändert
 
 GS Fundstelle
 GS 2011, 19
+GS 2012, 62
 -
 
 711.1
 Element
+§ 70 Abs. 1
+§ 74 Abs. 2
 § 75 Abs. 3
 § 78 Abs. 1
 § 83 Abs. 2, d)
@@ -3292,6 +3335,7 @@ Element
 § 126 Abs. 1, c)
 § 127
 § 128
+§ 131 Abs. 2, d)
 § 133 Abs. 1
 § 134
 § 134 Abs. 3, c)
@@ -3307,11 +3351,10 @@ Element
 § 141 Abs. 1
 § 141 Abs. 2
 § 142 Abs. 1
-§ 143 Abs. 4
-§ 143bis
-§ 144
 
 Beschluss
+17.05.1992
+22.09.1996
 17.05.1992
 17.05.1992
 17.05.1992
@@ -3348,6 +3391,7 @@ Beschluss
 17.05.1992
 17.05.1992
 17.05.1992
+05.09.2012
 26.06.2007
 17.05.1992
 26.06.2007
@@ -3363,11 +3407,10 @@ Beschluss
 22.09.1996
 22.09.1996
 17.05.1992
-17.05.1992
-26.06.2007
-03.03.1991
 
 Inkrafttreten
+01.07.1992
+01.01.1997
 01.07.1992
 01.07.1992
 01.07.1992
@@ -3404,6 +3447,7 @@ Inkrafttreten
 01.07.1992
 01.07.1992
 01.07.1992
+01.03.2013
 01.01.2008
 01.07.1992
 01.01.2008
@@ -3419,13 +3463,12 @@ Inkrafttreten
 01.01.1997
 01.01.1997
 01.07.1992
-01.07.1992
-01.01.2008
-01.07.1992
 
 Änderung
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3461,6 +3504,7 @@ aufgehoben
 totalrevidiert
 totalrevidiert
 geändert
+geändert
 totalrevidiert
 geändert
 geändert
@@ -3475,14 +3519,12 @@ totalrevidiert
 geändert
 geändert
 geändert
-aufgehoben
-totalrevidiert
-totalrevidiert
 
 GS Fundstelle
 GS 2011, 19
 GS 2011, 19
 GS 2011, 19
+GS 2012, 62
 GS 2011, 19
 -
 
@@ -3490,6 +3532,22 @@ GS 2011, 19
 
 711.1
 Element
+§ 143 Abs. 4
+§ 143bis
+§ 143bis
+
+Beschluss
+17.05.1992
+26.06.2007
+05.09.2012
+
+Inkrafttreten
+01.07.1992
+01.01.2008
+01.03.2013
+
+§ 143bis Abs. 2
+§ 144
 § 145
 § 146
 § 147
@@ -3498,12 +3556,12 @@ Element
 § 156 Abs. 2
 § 156 Abs. 3
 § 158
+§ 158bis
 § 161bis
 § 161ter
 
-46
-
-Beschluss
+05.09.2012
+03.03.1991
 17.05.1992
 17.05.1992
 26.06.2007
@@ -3512,10 +3570,12 @@ Beschluss
 17.05.1992
 17.05.1992
 17.05.1992
+05.09.2012
 17.05.1992
 17.05.1992
 
-Inkrafttreten
+01.03.2013
+01.07.1992
 01.07.1992
 01.07.1992
 01.01.2008
@@ -3524,10 +3584,19 @@ Inkrafttreten
 01.07.1992
 01.07.1992
 01.07.1992
+01.03.2013
 01.07.1992
 01.07.1992
 
+46
+
 Änderung
+aufgehoben
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -3538,6 +3607,10 @@ aufgehoben
 totalrevidiert
 eingefügt
 eingefügt
+eingefügt
 
 GS Fundstelle
+GS 2012, 62
+GS 2012, 62
+GS 2012, 62
 -
