@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/750"
 title: "Finanzmarktprüfverordnung vom 15. Oktober 2008 (FINMA-PV)"
 short: "FINMA-PV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/750/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-750-20090101-de-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/750/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-750-20130301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Finanzmarktprüfverordnung
 956.161
 
 (FINMA-PV)
-vom 15. Oktober 2008 (Stand am 1. Januar 2009)
+vom 15. Oktober 2008 (Stand am 1. März 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 38a Absatz 3 des Pfandbriefgesetzes vom 25. Juni 19301 (PfG),
@@ -114,6 +114,11 @@ Art. 4
 Leitende Prüferinnen und Prüfer
 
 Leitende Prüferinnen und Prüfer werden zugelassen, wenn sie:
+
+7
+
+2
+
 a.
 
 die Zulassungsvoraussetzungen nach Artikel 26 Absätze 2 und 3 FINMAG
@@ -131,39 +136,20 @@ d.
 
 seit mindestens sechs Monaten in einem Arbeitsverhältnis mit einer zugelassenen Prüfgesellschaft stehen.
 
-Art. 5
-
-Erleichterte Zulassungsvoraussetzungen für die Prüfung nach KAG
-
-1 Prüfgesellschaften,
-
-die Vermögensverwalterinnen und Vermögensverwalter
-(Art. 126 Abs. 1 Bst. e KAG) und Vertreterinnen und Vertreter ausländischer kollektiver Kapitalanlagen (Art. 126 Abs. 1 Bst. f KAG) prüfen wollen, werden zugelassen, wenn sie:
-
-7
-
-2
-
 SR 955.0
 
 Finanzmarktprüfverordnung
 
+Art. 5
+
 956.161
 
-a.
+Erleichterte Zulassungsvoraussetzungen für die Prüfung nach KAG
 
-nach Artikel 6 Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember
-20058 als Revisionsexpertinnen zugelassen sind;
+1 In Abweichung von Artikel 26 Absatz 1 Buchstabe a FINMAG beziehungsweise
 
-b.
-
-für die Prüfung von Vermögensverwalterinnen und Vermögensverwaltern
-ausreichend organisiert sind; und
-
-c.
-
-über mindestens zwei leitende Prüferinnen oder Prüfer verfügen.
-
+Artikel 3 Absatz 1 Buchstabe a FINMA-PV werden Prüfgesellschaften, die Vertreterinnen und Vertreter ausländischer kollektiver Kapitalanlagen (Art. 126 Abs. 1 Bst. f
+KAG) prüfen wollen, zugelassen, wenn sie nach Artikel 6 Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember 20058 als Revisionsexperte zugelassen sind.9
 2 Leitende Prüferinnen und Prüfer werden zugelassen, wenn sie:
 
 a.
@@ -174,7 +160,7 @@ b.
 
 über angemessene Erfahrung in der Prüfung von Vermögensverwalterinnen
 und Vermögensverwaltern (Art. 126 Abs. 1 Bst. e KAG) oder von Finanzintermediären nach Artikel 2 Absatz 3 des Geldwäschereigesetzes vom
-10. Oktober 19979, die in der Vermögensverwaltung oder Anlageberatung
+10. Oktober 199710, die in der Vermögensverwaltung oder Anlageberatung
 tätig sind, verfügen oder sich auf andere Weise über gute Kenntnisse im
 Prüfwesen und Vermögensverwaltungsgeschäft ausweisen.
 
@@ -184,7 +170,7 @@ Prüfgesellschaften, die den Nachweis nach Artikel 2 Absatz 3
 Buchstabe c KAG erbringen
 
 Die Prüfgesellschaft, die für Investmentgesellschaften die Erfüllung der Voraussetzungen nach Artikel 2 Absatz 3 KAG nachweisen muss, muss ein nach Artikel 6
-Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember 200510 zugelassenes
+Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember 200511 zugelassenes
 Revisionsunternehmen sein.
 Art. 7
 
@@ -201,15 +187,18 @@ Art. 8
 
 Dokumentation und Aufbewahrung
 
-Die Prüfgesellschaften müssen sich an die Dokumentations- und Aufbewahrungsvorschriften nach Artikel 730c des Obligationenrechts11 halten, unabhängig davon,
+Die Prüfgesellschaften müssen sich an die Dokumentations- und Aufbewahrungsvorschriften nach Artikel 730c des Obligationenrechts12 halten, unabhängig davon,
 ob die geprüften Beaufsichtigten Aktiengesellschaften nach Artikel 620 des Obligationenrechts sind oder nicht.
 
 8
 9
 10
 11
+12
 
 SR 221.302
+Fassung gemäss Anhang Ziff. 2 der V vom 13. Febr. 2013, in Kraft seit 1. März 2013
+(AS 2013 607).
 SR 955.0
 SR 221.302
 SR 220
@@ -226,7 +215,7 @@ Unabhängigkeit
 1 Die Prüfgesellschaften müssen bei der Prüfung der Beaufsichtigten die Vorschrif-
 
 ten zur Unabhängigkeit nach Artikel 11 des Revisionsaufsichtsgesetzes vom
-16. Dezember 200512 einhalten.
+16. Dezember 200513 einhalten.
 2 Nicht mit diesen Vorschriften vereinbar ist insbesondere die Tätigkeit der Prüf-
 
 gesellschaft als verantwortliche Aktuarin oder interne Revision des geprüften Versicherungsunternehmens.
@@ -270,7 +259,7 @@ kannte Standards verbindlich erklären. Bestehen keine solchen Standards oder si
 sie ungeeignet, so kann sie eigene Standards erlassen oder bestehende Standards
 abändern oder ergänzen.
 
-12
+13
 
 4
 
@@ -303,7 +292,7 @@ Art. 15
 Grundsätze für die Rechnungsprüfung
 
 Die Rechnungsprüfung hat nach den Grundsätzen der ordentlichen Revision des
-Obligationenrechts13 zu erfolgen.
+Obligationenrechts14 zu erfolgen.
 Art. 16
 
 Prüfgegenstand der Rechnungsprüfung
@@ -331,7 +320,7 @@ Prüfurteil
 
 Die Prüfgesellschaften müssen sich im Prüfbericht darüber aussprechen, ob:
 
-13
+14
 
 a.
 
@@ -369,7 +358,7 @@ Art. 21
 
 Berichterstattung an die Revisionsstelle nach Obligationenrecht
 
-Ist die Prüfgesellschaft nicht gleichzeitig Revisionsstelle nach Obligationenrecht14,
+Ist die Prüfgesellschaft nicht gleichzeitig Revisionsstelle nach Obligationenrecht15,
 so muss sie auch der Revisionsstelle über das Ergebnis ihrer Prüfung Bericht erstatten.
 
 5. Abschnitt: Zusätzliche Bestimmungen für die Prüfung nach KAG
@@ -396,7 +385,7 @@ Depotbank die aufsichtsrechtlichen und vertraglichen Bestimmungen einhält.
 FINMAG der Depotbank aufzunehmen.
 3 Sie stellt den Prüfbericht nach Absatz 1 folgenden Adressatinnen zu:
 
-14
+15
 
 6
 
@@ -435,7 +424,7 @@ Art. 25
 1 Die Börse beauftragt eine Prüfgesellschaft, jährlich zu prüfen, ob die Börse die
 
 Verpflichtungen erfüllt, die sich aus dem BEHG, aus der Börsenverordnung vom
-2. Dezember 199615 und aus ihren eigenen Reglementen ergeben.
+2. Dezember 199616 und aus ihren eigenen Reglementen ergeben.
 2 Die Artikel 12–21 sind sinngemäss anwendbar.
 3 Die Prüfgesellschaft koordiniert ihre Prüfungen mit der Überwachungsstelle und
 
@@ -456,7 +445,7 @@ stimmen ihre Prüftätigkeiten aufeinander ab.
 Art. 27
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
-15
+16
 
 SR 954.11
 
@@ -485,13 +474,30 @@ abgeschlossene Geschäftsjahr massgebend.
 4 Diese Verordnung ist auf Aufsichtsprüfungen anwendbar, die ab dem 1. Oktober
 
 2009 durchgeführt werden.
+Art. 28a17
+
+Übergangsbestimmungen zur Änderung vom 13. Februar 2013
+
+1 Die von der FINMA bereits zugelassenen Prüfgesellschaften gelten weiterhin als
+
+zugelassen.
+2 Erfüllen Prüfgesellschaften im Bereich des KAG die Anforderungen aufgrund der
+
+Änderungen dieser Verordnung nicht, so müssen sie innert einer Frist von einem
+Jahr ab Inkrafttreten der Änderung dieser Verordnung vom 13. Februar 2013 diese
+Bedingungen einhalten und der FINMA die entsprechenden Nachweise erbringen.
 Art. 29
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
+17
+
 8
+
+Eingefügt durch Anhang Ziff. 2 der V vom 13. Febr. 2013, in Kraft seit 1. März 2013
+(AS 2013 607).
 
 Finanzmarktprüfverordnung
 
@@ -501,236 +507,16 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
+…18
 
-1. Regierungs- und Verwaltungsorganisationsverordnung
-vom 25. November 199816
-Anhang
-…
+18
 
-2. Organisationsverordnung für das Eidgenössische Finanzdepartement
-vom 11. Dezember 200017
-Art. 1 Abs. 1 Bst. e und 2 Bst. c
-…
-Art. 2 Abs. 3 Bst. g
-…
-Art. 5
-…
-Art. 9 Abs. 1 Bst. f und 2 Bst. d
-…
-Art. 10 Abs. 1 Bst. c
-…
-9. Abschnitt (Art. 24a und 24b)
-Aufgehoben
-
-16
-17
-
-SR 172.010.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 172.215.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2008 5363 konsultiert werden.
 
 9
 
 956.161
 
-Finanzmarktaufsicht
-
-Gliederungstitel vor Art. 30
-…
-Art. 30
-…
-
-3. Kaderlohnverordnung vom 19. Dezember 200318
-Ingress
-…
-Art. 1 Bst. f und g
-…
-
-4. Pfandbriefverordnung vom 23. Januar 193119
-Art. 11 Abs. 6
-Aufgehoben
-Art. 21
-…
-
-5. Revisionsaufsichtsverordnung vom 22. August 200720
-Art. 16
-Aufgehoben
-Art. 21 Abs. 3 Bst. b–d
-…
-Art. 28 Abs. 1
-Betrifft nur den italienischen Text
-
-18
-19
-20
-
 10
-
-SR 172.220.12. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 211.423.41. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 221.302.3. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-Finanzmarktprüfverordnung
-
-956.161
-
-6. Kollektivanlagenverordnung vom 22. November 200621
-Ersatz von Ausdrücken
-Im ganzen Erlass werden die Ausdrücke «Aufsichtsbehörde» durch «FINMA»,
-«Revisionsstelle» durch «Prüfgesellschaft» und «Revisionsbericht» durch «Prüfbericht» ersetzt.
-Art. 4 Abs. 3
-…
-Art. 15 Abs. 4 Bst. a
-…
-Art. 63 Abs. 5
-…
-Art. 129
-…
-Gliederungstitel vor Art. 134
-1. Kapitel (Art. 134–139)
-Aufgehoben
-Gliederungstitel vor Art. 140
-Aufgehoben
-Art. 140
-Aufgehoben
-Anhang 2 Ziff. 5.2
-…
-
-21
-
-SR 951.311. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-11
-
-956.161
-
-Finanzmarktaufsicht
-
-7. Bankenverordnung vom 17. Mai 197222
-Ersatz von Ausdrücken
-Im ganzen Erlass werden die Ausdrücke «Eidgenössische Bankenkommission» und
-«Bankenkommission» durch «FINMA», «Revision» durch «Prüfung» und «Revisionsstelle» durch «Prüfgesellschaft» ersetzt.
-Art. 1 und 2
-Aufgehoben
-Art. 4 Abs. 1
-…
-Art. 9 Abs. 3 und 4
-…
-Abschnitte 9 sowie 12–14 (Art. 30 und 35–54)
-Aufgehoben
-Art. 62
-Aufgehoben
-
-8. Eigenmittelverordnung vom 29. September 200623
-Ersatz eines Ausdrucks
-Im ganzen Erlass wird der Ausdruck «Aufsichtsbehörde» durch «FINMA» ersetzt.
-Art. 54
-…
-
-22
-23
-
-12
-
-SR 952.02. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 952.03. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-Finanzmarktprüfverordnung
-
-956.161
-
-9. Börsenverordnung vom 2. Dezember 199624
-Ersatz von Ausdrücken
-Im ganzen Erlass werden die Ausdrücke «Eidgenössische Bankenkommission» und
-«Bankenkommission» durch «FINMA», «externe Revision» und «Revisionsstelle»
-durch «Prüfgesellschaft» und «Revisionsbericht» durch «Prüfbericht» ersetzt.
-Art. 1 Bst. f
-…
-Art. 8 Abs. 3
-…
-Art. 10
-Aufgehoben
-Art. 17 Abs. 1 Bst. c
-…
-Art. 20
-…
-Art. 23 Abs. 3 Bst. b
-…
-Art. 26
-…
-Art. 29a Abs. 2
-…
-3. Kapitel, 4. Abschnitt (Art. 30–37)
-Aufgehoben
-Art. 47 und 58
-Aufgehoben
-24
-
-SR 954.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-13
-
-956.161
-
-Finanzmarktaufsicht
-
-10. Verordnung vom 25. August 200425 über die
-Meldestelle für Geldwäscherei
-Art. 1 Abs. 2 Bst. a
-…
-Art. 2
-…
-Art. 3 Abs. 1 Bst. b
-…
-Art. 7 Abs. 1 Bst. d
-…
-Art. 10
-…
-Art. 12 Abs. 1 Bst. c und d
-…
-Art. 14 Bst. e
-…
-Art. 20 Abs. 1
-…
-Anhang 2
-
-11. Aufsichtsverordnung vom 9. November 200526
-Ersatz von Ausdrücken
-Im ganzen Erlass werden die Ausdrücke «Aufsichtsbehörde» durch «FINMA» und
-«externe Revisionsstelle» durch «Prüfgesellschaft» ersetzt.
-
-25
-26
-
-14
-
-SR 955.23. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 961.011. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-Finanzmarktprüfverordnung
-
-956.161
-
-Art. 2 Abs. 2
-…
-Art. 20 Abs. 1
-…
-Art. 81 Abs. 1
-…
-5. Kapitel (Art. 112–116)
-Aufgehoben
-9. Titel, 1. Kapitel (Art. 207 und 208)
-Aufgehoben
-10. Titel (Art. 215)
-Aufgehoben
-Art. 216 Abs. 1, 2, 4 Bst. a–c und e–h, 5, 7–9 und 11–15
-Aufgehoben
-Artikel 216a
-Aufgehoben
-
-15
-
-956.161
-
-16
 
 Finanzmarktaufsicht

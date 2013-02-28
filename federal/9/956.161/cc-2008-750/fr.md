@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/750"
 title: "Ordonnance du 15 octobre 2008 sur les audits des marchés financiers (OA-FINMA)"
 short: "OA-FINMA"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/750/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-750-20090101-fr-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/750/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-750-20130301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les audits des marchés financiers
 956.161
 
 (OA-FINMA)
-du 15 octobre 2008 (Etat le 1er janvier 2009)
+du 15 octobre 2008 (Etat le 1er mars 2013)
 
 Le Conseil fédéral,
 vu l’art. 38a, al. 3, de la loi du 25 juin 1930 sur l’émission de lettres de gage (LLG)1,
@@ -113,7 +113,7 @@ sérieuse et diligente;
 
 c.
 
-si elles disposent de suffisamment de mandats d’assujettis, et
+si elles disposent de suffisamment de mandats d’assujettis; et
 
 d.
 
@@ -146,7 +146,7 @@ présentent toutes garanties d’une activité d’audit sérieuse et diligente;
 c.
 
 peuvent justifier d’une expérience adéquate de l’audit selon la loi sur les
-marchés financiers concernée, et qu’ils
+marchés financiers concernée; et qu’ils
 
 d.
 
@@ -155,7 +155,7 @@ d’audit.
 
 RS 955.0
 
-O sur les audits des marchés financiers
+Audits des marchés financiers. O
 
 Art. 5
 
@@ -163,36 +163,26 @@ Art. 5
 
 Conditions facilitées de l’agrément pour les audits selon la LPCC
 
-1 Les sociétés d’audit souhaitant effectuer l’audit de gestionnaires de placements
+1 En
 
-collectifs (art. 126, al. 1, let. e, LPCC) et de représentants de placements collectifs
-étrangers (art. 126, al. 1, let. f, LPCC) sont agréées si elles:
-a.
-
-sont agréées en qualité d’experts-réviseurs selon l’art. 6, al. 1, de la loi du
-16 décembre 2005 sur la surveillance de la révision8;
-
-b.
-
-ont une organisation suffisante pour l’audit de gestionnaires de placements
-collectifs, et qu’elles
-
-c.
-
-disposent d’au moins deux auditeurs responsables.
+dérogation à l’art. 26, al. 1, let. a, LFINMA et à l’art. 3, al. 1, let. a,
+OA-FINMA, les sociétés d’audit souhaitant effectuer l’audit de représentants de
+placements collectifs étrangers (art. 126, al. 1, let. f, LPCC) sont agréées si elles
+disposent d’un agrément en qualité d’experts-réviseurs selon l’art. 6, al. 1, de la loi
+du 16 décembre 2005 sur la surveillance de la révision8.9
 
 2 Les auditeurs responsables sont agréés s’ils:
 
 a.
 
 sont agréés en qualité d’experts-réviseurs selon l’art. 4, al. 1, de la loi du
-16 décembre 2005 sur la surveillance de la révision, et qu’ils
+16 décembre 2005 sur la surveillance de la révision; et qu’ils
 
 b.
 
 ont au moins cinq ans de pratique professionnelle de l’audit de gestionnaires
 de placements collectifs (art. 126, al. 1, let. e, LPCC) ou d’intermédiaires
-financiers au sens de l’art. 2, al. 3, de la loi du 10 octobre 1997 sur le blanchiment d’argent9 actifs dans le domaine de la gestion de fortune ou du
+financiers au sens de l’art. 2, al. 3, de la loi du 10 octobre 1997 sur le blanchiment d’argent10 actifs dans le domaine de la gestion de fortune ou du
 conseil en placement, ou qu’ils peuvent justifier d’une autre manière de
 bonnes connaissances du domaine de l’audit et de la gestion de fortune.
 
@@ -204,7 +194,7 @@ l’art. 2, al. 3, let. c, LPCC
 La société d’audit chargée de prouver que les sociétés d’investissements respectent
 les conditions visées à l’art. 2, al. 3, LPCC doit être une entreprise de révision agréée
 conformément à l’art. 6, al. 1, de la loi du 16 décembre 2005 sur la surveillance de la
-révision10.
+révision11.
 Art. 7
 
 Société d’audit d’un groupe ou d’un conglomérat
@@ -214,35 +204,41 @@ Société d’audit d’un groupe ou d’un conglomérat
 mérat financier ou d’assurance soumis à la surveillance de la FINMA doivent mandater la même société d’audit que les autres entreprises de ce groupe ou conglomérat, ou une société appartenant au même réseau d’audit.
 2 La FINMA peut autoriser des exceptions dans des cas justifiés.
 
-8
-9
-10
-
-RS 221.302
-RS 955.0
-RS 221.302
-
-3
-
-956.161
 Art. 8
-
-Surveillance des marchés financiers
 
 Documentation et conservation des pièces
 
 Les sociétés d’audit doivent respecter les dispositions de l’art. 730c du code des
-obligations11 relatives à la documentation et à la conservation des pièces, que les
+obligations12 relatives à la documentation et à la conservation des pièces, que les
 assujettis audités soient ou non des sociétés anonymes au sens de l’art. 620 du code
 des obligations.
+
+8
+9
+10
+11
+12
+
+RS 221.302
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 13 fév. 2013, en vigueur depuis le
+1er mars 2013 (RO 2013 607).
+RS 955.0
+RS 221.302
+RS 220
+
+3
+
+956.161
 Art. 9
+
+Surveillance des marchés financiers
 
 Indépendance
 
 1 Lors du contrôle des assujettis, les sociétés d’audit doivent respecter les prescrip-
 
 tions régissant l’indépendance énoncées à l’art. 11 de la loi du 16 décembre 2005 sur
-la surveillance de la révision12.
+la surveillance de la révision13.
 2 Est notamment incompatible avec les prescriptions visées à l’al. 1 l’activité de la
 
 société d’audit si cette société est actuaire responsable ou organe interne de révision
@@ -284,19 +280,6 @@ Normes d’audit
 1 Lors de l’audit d’assujettis, les sociétés d’audit doivent se conformer aux normes
 
 d’audit reconnues par l’ASR.
-
-11
-12
-
-4
-
-RS 220
-RS 221.302
-
-O sur les audits des marchés financiers
-
-956.161
-
 2 Outre ces normes, la FINMA peut déclarer obligatoires des normes reconnues au
 
 niveau national ou international. Si ces normes font défaut ou si elles sont inappropriées, elle peut édicter ses propres normes ou alors compléter ou modifier les normes existantes.
@@ -305,7 +288,18 @@ Art. 13
 Direction de l’audit
 
 Les sociétés d’audit doivent confier la direction de l’audit à des auditeurs responsables. Cette tâche ne peut être déléguée à des tiers.
+
+13
+
+4
+
+RS 221.302
+
+Audits des marchés financiers. O
+
 Art. 14
+
+956.161
 
 Indemnité
 
@@ -319,7 +313,7 @@ Art. 15
 
 Principes applicables à l’audit des comptes
 
-L’audit des comptes est régi par les principes du code des obligations13 relatifs à la
+L’audit des comptes est régi par les principes du code des obligations14 relatifs à la
 révision ordinaire.
 Art. 16
 
@@ -339,18 +333,14 @@ chaque année d’autres objets s’ajoutant à l’audit.
 2 Les sociétés d’audit déterminent des priorités supplémentaires pour l’audit pruden-
 
 tiel.
-3
+3 La planification de l’audit prudentiel, son exécution et la fixation des priorités
 
-La planification de l’audit prudentiel, son exécution et la fixation des priorités
 doivent se fonder sur les risques encourus par les assujettis.
 Art. 18
 
 Attestation d’audit
 
 Les sociétés d’audit doivent indiquer dans leur rapport si:
-
-13
-
 a.
 
 les comptes annuels et les autres clôtures éventuelles sont conformes aux
@@ -360,14 +350,7 @@ b.
 
 les prescriptions du droit de la surveillance sont respectées.
 
-RS 220
-
-5
-
-956.161
 Art. 19
-
-Surveillance des marchés financiers
 
 Coordination entre la société d’audit et la révision interne
 
@@ -376,7 +359,17 @@ Coordination entre la société d’audit et la révision interne
 
 interne, dont elle tient compte dans le cadre de son audit. Inversement, la société
 d’audit met ses rapports à la disposition de la révision interne.
+
+14
+
+RS 220
+
+5
+
+956.161
 Art. 20
+
+Surveillance des marchés financiers
 
 Modalités concernant le rapport et l’exécution de l’audit
 
@@ -388,7 +381,7 @@ Art. 21
 Rapport à l’organe de révision au sens du droit des obligations
 
 Si la société d’audit n’est pas en même temps organe de révision au sens du code des
-obligations14, elle doit également faire rapport à l’organe de révision sur le résultat
+obligations15, elle doit également faire rapport à l’organe de révision sur le résultat
 de son audit.
 
 Section 5
@@ -417,10 +410,6 @@ si cette dernière respecte le droit de la surveillance et les dispositions cont
 sens de l’art. 27, al. 1, LFINMA, de la banque dépositaire.
 3 Elle soumet le rapport d’audit établi en vertu de l’al. 1 aux destinataires suivants:
 
-14
-
-6
-
 a.
 
 direction de fonds ou SICAV;
@@ -433,19 +422,24 @@ c.
 
 société d’audit de la direction de fonds ou de la SICAV.
 
-RS 220
-
-O sur les audits des marchés financiers
-
-956.161
-
 4 La société d’audit de la direction de fonds ou de la SICAV tient compte, dans le
 
 cadre de ses propres audits, des résultats du rapport sur l’audit de la banque dépositaire.
 5 Elle peut demander à la société d’audit de la banque dépositaire les informations
 
 supplémentaires dont elle a besoin pour l’exécution de ses tâches.
+
+15
+
+6
+
+RS 220
+
+Audits des marchés financiers. O
+
 Art. 24
+
+956.161
 
 Coopération des sociétés d’audit
 
@@ -460,7 +454,7 @@ Art. 25
 1 La bourse charge une société d’audit de contrôler chaque année si elle respecte les
 
 obligations découlant de la LBVM, de l’ordonnance du 2 décembre 1996 sur les
-bourses15 et de ses propres règlements.
+bourses16 et de ses propres règlements.
 2 Les art. 12 à 21 sont applicables par analogie.
 3 La société d’audit coordonne ses audits avec l’organe de surveillance et lui remet
 
@@ -483,16 +477,6 @@ Modification du droit en vigueur
 Art. 27
 La modification du droit en vigueur est réglée en annexe.
 
-15
-
-RS 954.11
-
-7
-
-956.161
-
-Surveillance des marchés financiers
-
 Section 9
 
 Dispositions finales
@@ -505,6 +489,17 @@ Dispositions transitoires
 
 fédérale des banques ou par l’Office fédéral des assurances privées avant l’entrée en
 vigueur de la LFINMA sont réputés être agréés.
+
+16
+
+RS 954.11
+
+7
+
+956.161
+
+Surveillance des marchés financiers
+
 2 Les
 
 sociétés d’audit et les auditeurs responsables qui ne disposent pas de
@@ -518,259 +513,46 @@ est ultérieure au 31 décembre 2009.
 4 La présente ordonnance s’applique aux audits prudentiels qui sont établis à partir
 
 du 1er octobre 2009.
+Art. 28a17
+
+Dispositions transitoires de la modification du 13 février 2013
+
+1 Les sociétés d’audit déjà agréées par la FINMA conservent leur agrément.
+2 Si des sociétés d’audit dans le domaine de la LPCC ne satisfont pas aux exigences
+en raison des modifications de la présente ordonnance, elles doivent respecter ces
+exigences dans un délai d’un an à compter de l’entrée en vigueur de la modification
+de la présente ordonnance du 13 février 2013 et en apporter les preuves à la FINMA.
+
 Art. 29
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2009.
 
+17
+
 8
 
-O sur les audits des marchés financiers
+Introduit par le ch. 2 de l’annexe à l’O du 13 fév. 2013, en vigueur depuis le
+1er mars 2013 (RO 2013 607).
+
+Audits des marchés financiers. O
 
 956.161
 Annexe
 (art. 27)
 
 Modification du droit en vigueur
-Les ordonnances ci-après sont modifiées comme suit:
+Les ordonnances ci-après sont modifiées comme suit:18
 
-1. Ordonnance du 25 novembre 1998 sur l’organisation du
-gouvernement et de l’administration16
-Annexe
-…
+18
 
-2. Ordonnance du 11 décembre 2000 sur l’organisation
-du Département fédéral des finances17
-Art. 1, al. 1, let. e, et 2, let. c
-…
-Art. 2, al. 3, let. g
-…
-Art. 5
-…
-Art. 9, al 1, let. f, et 2, let. d
-…
-Art. 10, al. 1, let. c
-…
-Section 9 (Art. 24a et 24b)
-Abrogée
-
-16
-17
-
-RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 172.215.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+Les mod. peuvent être consultées au RO 2008 5363.
 
 9
 
 956.161
 
-Surveillance des marchés financiers
-
-Titre précédant l’art. 30
-…
-Art. 30
-…
-
-3. Ordonnance du 19 décembre 2003 sur les salaires des cadres18
-Préambule
-…
-Art. 1, let. f et g
-…
-
-4. Ordonnance du 23 janvier 1931 sur l’émission de lettres de gage19
-Art. 11, al. 6
-Abrogé
-Art. 21
-…
-
-5. Ordonnance du 22 août 2007 sur la surveillance de la révision20
-Art. 16
-Abrogé
-Art. 21, al. 3, let. b à d
-…
-
-18
-19
-20
-
 10
-
-RS 172.220.12. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 211.423.41. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 221.302.3. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-O sur les audits des marchés financiers
-
-956.161
-
-6. Ordonnance du 22 novembre 2006 sur les placements collectifs21
-Remplacement d’expressions
-…
-Art. 4, al. 3
-…
-Art. 15, al. 4, let. a
-…
-Art. 63, al. 5
-…
-Art. 129
-…
-Titre précédant l’art. 134
-…
-Chapitre 1 (Art. 134 à 139)
-Abrogé
-Titre précédant l’art. 140
-Abrogé
-Art. 140
-Abrogé
-Annexe 2, ch. 5.2
-…
-
-21
-
-RS 951.311. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-11
-
-956.161
-
-Surveillance des marchés financiers
-
-7. Ordonnance du 17 mai 1972 sur les banques22
-Remplacement d’expressions
-…
-Art. 1 et 2
-Abrogés
-Art. 4, al. 1
-…
-Art. 9, al. 3 et 4
-…
-Chiffres 9 et 12 à 14 (Art. 30 et 35 à 54)
-Abrogés
-Art. 62
-Abrogé
-
-8. Ordonnance du 29 septembre 2006 sur les fonds propres23
-Remplacement d’une expression
-…
-Art. 54
-…
-
-22
-23
-
-12
-
-RS 952.02. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 952.03. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-O sur les audits des marchés financiers
-
-956.161
-
-9. Ordonnance du 2 décembre 1996 sur les bourses24
-Remplacement d’expressions
-…
-Art. 1, let. f
-…
-Art. 8, al. 3
-…
-Art. 10
-Abrogé
-Art. 17, al. 1, let. c
-…
-Art. 20
-…
-Art. 23, al. 3, let. b
-…
-Art. 26
-…
-Art. 29a, al. 2
-…
-Section 4 (Art. 30 à 37)
-Abrogée
-Art. 47 et 58
-Abrogés
-
-24
-
-RS 954.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-13
-
-956.161
-
-Surveillance des marchés financiers
-
-10. Ordonnance du 25 août 2004 sur le Bureau de communication
-en matière de blanchiment d’argent25
-Art. 1, al. 2, let. a
-…
-Art. 2
-…
-Art. 3, al. 1, let. b
-…
-Art. 7, al. 1, let. d
-…
-Art. 10
-…
-Art. 12, al. 1, let. c et d
-…
-Art. 14, let. e
-…
-Art. 20, al. 1
-…
-Annexe 2
-…
-
-25
-
-14
-
-RS 955.23. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-O sur les audits des marchés financiers
-
-956.161
-
-11. Ordonnance du 9 novembre 2005 sur la surveillance26
-Remplacement d’expressions
-…
-Art. 2, al. 2
-…
-Art. 20, al. 1
-…
-Art. 81, al. 1
-…
-Chapitre 5 (Art. 112 à 116)
-Abrogé
-Chapitre 1 Assurance sur la vie (Art. 207 et 208)
-Abrogé
-Titre 10 Dispositions pénales (Art. 215)
-Abrogé
-Art. 216, al. 1 et 2, 4, let. a à c et e à h, 5, 7 à 9 et 11 à 15
-Abrogés
-Art. 216a
-Abrogé
-
-26
-
-RS 961.011. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-15
-
-956.161
-
-16
 
 Surveillance des marchés financiers
