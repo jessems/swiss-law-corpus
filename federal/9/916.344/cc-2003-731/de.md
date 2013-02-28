@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/731"
 title: "Verordnung vom 26. November 2003 über Höchstbestände in der Fleisch- und Eierproduktion (Höchstbestandesverordnung, HBV)"
 short: "HBV"
 lang: "de"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/731/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-731-20110701-de-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/731/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-731-20130301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Fleisch- und Eierproduktion
 916.344
 
 (Höchstbestandesverordnung, HBV)
-vom 26. November 2003 (Stand am 1. Juli 2011)
+vom 26. November 2003 (Stand am 1. März 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 46 Absätze 1 und 3, 47 Absatz 2 und 177 Absatz 1
@@ -187,14 +187,11 @@ ohne dass sie Hofdünger abgeben
 Art. 74
 1 Für die Betriebe, die den ökologischen Leistungsnachweis erbringen, ohne dass sie
 
-Hofdünger an Dritte abgeben, ergibt sich die Höchstbestandesgrenze aus den
-Anforderungen des ökologischen Leistungsnachweises nach Anhang 1 Ziffer 2.1
-Absätze 2 und 3 der Direktzahlungsverordnung vom 7. Dezember 19985.
+Hofdünger an Dritte abgeben, ergibt sich die Höchstbestandesgrenze aus den Anforderungen des ökologischen Leistungsnachweises nach Anhang 1 Ziffer 2.1 Absätze 2 und 3 der Direktzahlungsverordnung vom 7. Dezember 19985.
 2 Liegt die Höchstbestandesgrenze über den Grenzen nach den Artikeln 2–4 und
 
-werden die Bestände nach den Artikel 2–4 effektiv überschritten, so muss der
-Betrieb mit dem dafür vorgesehenen Formular bei der zuständigen kantonalen
-Behörde ein Gesuch um Feststellung des für ihn geltenden Grenzwertes einreichen.
+werden die Bestände nach den Artikel 2–4 effektiv überschritten, so muss der Betrieb mit dem dafür vorgesehenen Formular bei der zuständigen kantonalen Behörde
+ein Gesuch um Feststellung des für ihn geltenden Grenzwertes einreichen.
 3 Die zuständige kantonale Behörde überprüft die Angaben und leitet das Gesuch an
 
 das Bundesamt für Landwirtschaft (Bundesamt) weiter.
@@ -366,13 +363,6 @@ ausgerichtete Beitrag für die Baukonstruktion anteilsmässig zurückerstattet i
 Dabei werden pro Jahr, das seit der Auszahlung des Beitrages vergangen ist,
 5 Prozent erlassen.
 
-6. Abschnitt: Abgaben
-Art. 16
-
-Abgabenerhebung
-
-Das Bundesamt erhebt eine Abgabe, wenn mehr Tiere gehalten werden als:
-
 9
 
 [AS 1993 865 1598 Anhang 2 Ziff. 5, 1994 784. AS 1995 217 Ziff. I 2]
@@ -383,6 +373,12 @@ Das Bundesamt erhebt eine Abgabe, wenn mehr Tiere gehalten werden als:
 
 Landwirtschaft
 
+6. Abschnitt: Abgaben
+Art. 16
+
+Abgabenerhebung
+
+Das Bundesamt erhebt eine Abgabe, wenn mehr Tiere gehalten werden als:
 a.
 
 dies dem höchstzulässigen Gesamtbestand entspricht;
@@ -489,21 +485,21 @@ Kontrolle der Tierbestände
 
 Das Bundesamt kann die zuständigen kantonalen Behörden mit der Kontrolle der
 Tierbestände beauftragen.
+
+6
+
+Höchstbestandesverordnung
+
 Art. 20
+
+916.344
 
 Bewilligung von Neu- und Umbauten
 
 Die zuständigen kantonalen Behörden bewilligen Neu- und Umbauten maximal für
 Höchstbestände nach den Artikeln 2–4, es sei denn, das Bundesamt habe vorgängig
 einen höheren Bestand auf Grund der Artikel 7–12 zugesichert.
-
-6
-
-Höchstbestandesverordnung
-
 Art. 21
-
-916.344
 
 Aufhebung bisherigen Rechts
 
@@ -591,6 +587,8 @@ Käseherstellung
 Permeat
 Proteingewinnung aus
 Magermilch oder Molke
+Spülmilch
+Milchverarbeitung
 
 TS
 (g/kg)
@@ -628,12 +626,16 @@ VES
 3,7
 0,6
 
+80
+
+1,6
+
 Nahrungsmittelnebenprodukte, die nicht aus der Milchverarbeitung stammen
 (Art. 10):
 Weizenstärke flüssig
 Stärkeproduktion
-250
-4,2
+170
+2,7
 Nebenprodukt der
 Tofu-Herstellung
 200
@@ -642,18 +644,19 @@ Tofu-Herstellung
 Biertreber frisch
 Brauerei
 220
-2,1
-Gemüseabfallsuppe
-Gemüsekonservenherstellung 120
+2,2
+Gemüseabfälle/GemüseGemüseverarbeitung
+120
 1,7
+abfallsuppe
 Melasse
 Zuckerherstellung
 760
 10,3
-Teigwaren- und BäckereiTeigwaren/Brotherstellung
-850
-14,5
-nebenprodukte
+Teignebenprodukte, Teigwaren- Herstellung von Teig, Teig840
+14,6
+und Bäckereinebenprodukte
+waren oder Backwaren
 Zuckerrübenschnitzel
 Zuckerherstellung
 190
@@ -662,20 +665,48 @@ Apfel- und Birnentrester
 Fruchtsaftherstellung
 280
 2,1
-Kartoffelschälabfälle
+Kartoffelabfälle
 Kartoffelverarbeitung
 150
 1,9
-Hefen
-Brauerei/Bäckerei
-100
-1,4
-TS = Trockensubstanz
-VES = Verdauliche Energie Schwein
 
 13
 
 8
 
-Eingefügt durch Ziff. II der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2407).
+Eingefügt durch Ziff. II der V vom 25. Mai 2011 (AS 2011 2407). Fassung gemäss Ziff. I
+der V des BLW vom 12. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 679).
+
+916.344
+
+Höchstbestandesverordnung
+
+Bezeichnung
+
+Nebenprodukt der …
+
+TS
+(g/kg)
+
+Hefen
+Brauerei / Bäckerei
+100
+Getränkereste mit Milchpermeat Getränkeherstellung mit Milch- 100
+permeat
+
+VES
+(MJ/kg)
+
+1,4
+1,7
+
+TS = Trockensubstanz
+VES = Verdauliche Energie Schwein
+
+9
+
+916.344
+
+10
+
+Landwirtschaft

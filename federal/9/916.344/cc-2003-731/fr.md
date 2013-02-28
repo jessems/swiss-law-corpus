@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/731"
 title: "Ordonnance du 26 novembre 2003 sur les effectifs maximums dans la production de viande et d'ufs (Ordonnance sur les effectifs maximums, OEM)"
 short: "OEM"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/731/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-731-20110701-fr-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/731/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-731-20130301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans la production de viande et d’œufs
 916.344
 
 (Ordonnance sur les effectifs maximums, OEM)
-du 26 novembre 2003 (Etat le 1er juillet 2011)
+du 26 novembre 2003 (Etat le 1er mars 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 46, al. 1 et 3, 47, al. 2, et 177, al. 1, de la loi du 29 avril 1998 sur
@@ -244,8 +244,8 @@ la distance de l’exploitation d’où sont issus les sous-produits, est de 75 
 au plus, par la route;
 
 Abrogé par le ch. I de l’O du 27 oct. 2010, avec effet au 1er janv. 2011 (RO 2010 5881).
-Nouvelle teneur selon le ch. I de l'O du 25 mai 2011, en vigueur depuis le
-1er juillet 2011 (RO 2011 2407).
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le
+1er juil. 2011 (RO 2011 2407).
 RS 910.13
 
 3
@@ -316,9 +316,9 @@ d’exception au sens des art. 9 et 10 sont mentionnés dans l’annexe.
 
 Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5881).
-Nouvelle teneur selon le ch. I de l'O du 25 mai 2011, en vigueur depuis le
-1er juillet 2011 (RO 2011 2407).
-Introduit par le ch. I de l'O du 25 mai 2011, en vigueur depuis le 1er juillet 2011
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2407).
+Introduit par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2407).
 
 Effectifs maximums dans la production de viande et d’œufs
@@ -552,7 +552,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2004.
 
 [RO 1999 452, 2000 403]
 [RO 1993 865 1598 annexe 2 ch. 5, 1994 784. RO 1995 217 ch. I 2]
-Introduit par le ch. I de l'O du 25 mai 2011, en vigueur depuis le 1er juillet 2011
+Introduit par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2407).
 
 7
@@ -593,6 +593,8 @@ Perméat
 Production de protéines
 à partir de lait crémé ou
 de lactosérum
+Lait de rinçage
+Transformation du lait
 
 MS
 (g/kg)
@@ -630,10 +632,14 @@ EDP
 3,7
 0,6
 
+80
+
+1,6
+
 Sous-produits alimentaires non issus de la transformation du lait (art. 10):
 Amidon de blé liquide
 Production d’amidon
-250
+170
 Sous-produit de la production
 Production de tofu
 200
@@ -641,50 +647,70 @@ de tofu
 Drêches de brasserie fraîches
 Brasserie
 220
-Soupe de déchets de légumes
-Production de conserves
+Epluchures de légumes et soupe Production de conserves
 120
+d’épluchures de légumes
 de légumes
 Mélasse
 Production de sucre
 760
-Sous-produits des pâtes
-Fabrication de pâtes
-850
-alimentaires et de pain
-alimentaires et des articles
+Sous-produits de pâtes, pâtes
+Fabrication de pâtes, pâtes
+840
+alimentaires et produits
+alimentaires et produits de
 de boulangerie
+boulangerie
 Pulpes de betteraves sucrières
 Production de sucre
 190
 Marcs de pommes et de poires
 Production de jus de fruits
 280
-Déchets de pelures
-Transformation des pommes
+Déchets de pomme de terre
+Transformation de pommes
 150
-de pommes de terre
 de terre
 Levures
 Brasserie/Boulangerie
 100
-MS = Matière sèche
-EDP = Energie digestible porc
-
+Résidus de boissons à base
+Fabrication de boissons à base 100
 13
 
 8
 
-Introduite par le ch. II de l'O du 25 mai 2011, en vigueur depuis le 1er juillet 2011
-(RO 2011 2407).
-
-4,2
+2,7
 2,6
-2,1
+2,2
 1,7
 10,3
-14,5
+14,6
 2,5
 2,1
 1,9
 1,4
+1,7
+
+Introduite par le ch. II de l’O du 25 mai 2011 (RO 2011 2407). Nouvelle teneur selon le
+ch. I de l’O de l’OFAG du 12 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 679).
+
+Effectifs maximums dans la production de viande et d’œufs
+
+de perméat de lait
+
+916.344
+
+de perméat de lait
+
+MS = Matière sèche
+EDP = Energie digestible porc
+
+9
+
+916.344
+
+10
+
+Agriculture

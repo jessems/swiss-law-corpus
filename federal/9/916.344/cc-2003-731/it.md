@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/731"
 title: "Ordinanza del 26 novembre 2003 concernente gli effettivi massimi per la produzione di carne e di uova (Ordinanza sugli effettivi massimi, OEmax)"
 short: "OEmax"
 lang: "it"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/731/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-731-20110701-it-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/731/20130301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-731-20130301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di carne e di uova
 916.344
 
 (Ordinanza sugli effettivi massimi, OEmax)
-del 26 novembre 2003 (Stato 1° luglio 2011)
+del 26 novembre 2003 (Stato 1° marzo 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 46 capoversi 1 e 3, 47 capoverso 2 e 177 capoverso 1 della legge del
@@ -148,9 +148,9 @@ Art. 63
 
 2
 
-Nuovo testo giusta il n. I dell'O del 27 ott. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5881).
-Abrogato dal n. I dell'O del 27 ott. 2010, con effetto dal 1° gen. 2011 (RU 2010 5881).
+Abrogato dal n. I dell’O del 27 ott. 2010, con effetto dal 1° gen. 2011 (RU 2010 5881).
 
 Effettivi massimi per la produzione di carne e di uova
 
@@ -217,7 +217,7 @@ d.
 il ritiro dei sottoprodotti è stato convenuto mediante contratto per una durata
 di almeno cinque anni;
 
-Nuovo testo giusta il n. I dell'O del 25 mag. 2011, in vigore dal 1° lug. 2011
+Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
 (RU 2011 2407).
 RS 910.13
 
@@ -286,11 +286,11 @@ l’esecuzione di esperimenti e prove.
 
 4
 
-Nuovo testo giusta il n. I dell'O del 27 ott. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5881).
-Nuovo testo giusta il n. I dell'O del 25 mag. 2011, in vigore dal 1° lug. 2011
+Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
 (RU 2011 2407).
-Introdotto dal n. I dell'O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2407).
+Introdotto dal n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2407).
 
 Effettivi massimi per la produzione di carne e di uova
 
@@ -528,7 +528,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2004.
 
 [RU 1999 452, 2000 403]
 [RU 1993 865 1598 all. 2 n. 5, 1994 784. RU 1995 217 n. I 2]
-Introdotto dal n. I dell'O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2407).
+Introdotto dal n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2407).
 
 7
 
@@ -544,30 +544,120 @@ Denominazione
 
 Sottoprodotto della …
 
+SS
+(g/kg)
+
 Sottoprodotti provenienti dalla trasformazione del latte (art. 9):
 Latticello
-Fabbricazione del burro
+Fabbricazione di burro
+65
 Latticello 20 %
-Fabbricazione del burro
+Fabbricazione di burro
+200
 Latticello 30 %
-Fabbricazione del burro
+Fabbricazione di burro
+300
 Latte scremato
 Centrifugazione della panna
+85
 Scarti di formaggio
-Fabbricazione del formaggio
+Fabbricazione di formaggio
+700
 Siero di latte (=siero)
-Fabbricazione del formaggio
+Fabbricazione di formaggio
 – formaggio a pasta dura
+60
 – formaggio a pasta molle
+53
 – ricotta
+60
 – concentrato di siero di latte
 12 %
+120
 18 %
+180
 25 %
+250
 Permeato
-Produzione di proteine
-a partire da latte scremato
-o siero di latte
+Estrazione di proteine a partire 40
+da latte scremato o siero di latte
+Miscele ottenute dal risciacquo Trasformazione del latte
+80
+di prodotti lattieri
+Sottoprodotti non provenienti dalla trasformazione del latte (art. 10):
+Amido di frumento liquido
+Fabbricazione di amido
+170
+Sottoprodotto della
+Fabbricazione di tofu
+200
+fabbricazione di tofu
+Trebbie di birra fresche
+Fabbricazione di birra
+220
+Scarti di verdura/zuppa di scarti Trasformazione della verdura 120
+di verdura
+Melassa
+Fabbricazione di zucchero
+760
+840
+Sottoprodotti di paste, sottopro- Fabbricazione di paste, paste
+alimentari o prodotti da forno
+dotti di paste alimentari
+e panetteria
+Polpa di barbabietole
+Fabbricazione di zucchero
+190
+Trebbie di mele e di pere
+Fabbricazione di succhi di frutta 280
+Scarti di patate
+Trasformazione delle patate
+150
+Lieviti
+Fabbricazione di birra/panetteria 100
+
+13
+
+8
+
+EDS
+(MJ/kg)
+
+1,1
+3,4
+5,1
+1,4
+17,5
+0,9
+0,8
+0,9
+1,8
+2,6
+3,7
+0,6
+1,6
+
+2,7
+2,6
+2,2
+1,7
+10,3
+14,6
+2,5
+2,1
+1,9
+1,4
+
+Introdotto dal n. II dell’O del 25 mag. 2011 (RU 2011 2407). Nuovo testo giusta il n. I
+dell’O dell’UFAG del 12 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 679).
+
+916.344
+
+Effettivi massimi per la produzione di carne e di uova
+
+Denominazione
+
+Sottoprodotto della …
 
 SS
 (g/kg)
@@ -575,86 +665,24 @@ SS
 EDS
 (MJ/kg)
 
-65
-200
-300
-85
-700
+Resti di bevande con permeato
+di latte
 
-1,1
-3,4
-5,1
-1,4
-17,5
+Fabbricazione di bevande
+con permeato di latte
 
-60
-53
-60
+100
 
-0,9
-0,8
-0,9
-
-120
-180
-250
-40
-
-1,8
-2,6
-3,7
-0,6
-
-Sottoprodotti non provenienti dalla trasformazione del latte (art. 10):
-Amido di frumento liquido
-Produzione di amido
-250
-Sottoprodotto della
-Fabbricazione di tofu
-200
-fabbricazione di tofu
-Trebbie di birra fresche
-Produzione di birra
-220
-Zuppa di scarti vegetali
-Fabbricazione di conserve
-120
-vegetali
-Melassa
-Produzione di zucchero
-760
-Sottoprodotti della pasta
-Produzione di pasta e pane
-850
-e della panetteria
-Barbabietole da zucchero
-Produzione di zucchero
-190
-Trebbie di mele e di pere
-Produzione di succhi di frutta 280
-Scarti delle bucce di patata
-Trasformazione delle patate
-150
-Lieviti
-Produzione di birra/Panetteria 100
-
-4,2
-2,6
-2,1
 1,7
-10,3
-14,5
-2,5
-2,1
-1,9
-1,4
 
 SS
 = sostanza secca
 EDS = energia digeribile suini
 
-13
+9
 
-8
+916.344
 
-Introdotto dal n. II dell'O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2407).
+10
+
+Agricoltura
