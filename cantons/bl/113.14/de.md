@@ -3,66 +3,77 @@ jurisdiction: "BL"
 number: "113.14"
 title: "Verordnung über den Heimatschein"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/13257/de"
+version: "2013-03-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/113.14/versions/496/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3232"
-format: "pdf"
+format: "lexwork"
 ---
-
-1
 
 113.14
 
-Verordnung
-über den Heimatschein
-Vom 3. August 1999
+Verordnung<br>über den Heimatschein
 
-GS 33.0747
+Vom 03.08.1999 (Stand 01.03.2013)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
-2
+###### § 1 Ausstellung
 
-113.14
+<sup>1</sup> ¹ Der Heimatschein wird von dem für die Heimatgemeinde zuständigen Zivilstandsamt ausgestellt.
 
-§6
-Übergangsregelung
-Die Bürgergemeinden haben die bei ihnen hinterlegten Heimatscheine sowie ihre
-Verzeichnisse über die ausgestellten und kraftloserklärten Heimatscheine nachgeführt im Dezember 1999 der Justiz-, Polizei- und Militärdirektion zu übergeben.
-§7
-Aufhebung bisherigen Rechts
-Die Verordnung vom 23. Juni 19811 über den Heimatschein wird aufgehoben.
-§8
-Inkraftreten
-Diese Verordnung tritt am 1. Januar 2000 in Kraft. Vorbehalten bleibt die Bestimmung von § 6, die am 1. Dezember 1999 in Kraft tritt.
-
-§1
-Ausstellung
-¹ Der Heimatschein wird von dem für die Heimatgemeinde zuständigen Zivilstandsamt ausgestellt.
 ² Die Zivilstandsbeamtin bzw. der Zivilstandsbeamte unterzeichnet den Heimatschein.
+
 ³ Das Zivilstandsamt führt ein Verzeichnis über die ausgestellten Heimatscheine.
-§2
-Kraftloserklärung
-¹ Die Kraftloserklärung eines verlorenen Heimatscheins erfolgt durch das Zivilstandsamt, das ihn ausgestellt hat.
-² Das Zivilstandsamt erklärt verlorene Heimatscheine durch entsprechenden
-Eintrag im Verzeichnis der ausgestellten Heimatscheine kraftlos.
-§3
-Aufsicht
-Die Justiz-, Polizei- und Militärdirektion führt die Aufsicht über die Ausstellung der
-Heimatscheine.
-§4
-Auskunftserteilung
-Das Zivilstandsamt gibt Privaten auf Gesuch den letzten bekannten Aufenthaltsort
-einer Inhaberin bzw. eines Inhabers eines Heimatscheins bekannt, wenn sie
-glaubhaft machen, dass diese Angabe zur Durchsetzung ihrer Rechtsansprüche
-erforderlich ist.
-§5
-Gebühr
-Das Zivilstandsamt erhebt eine Gebühr für:
-a. die Ausstellung des Heimatscheins 30 Fr;
-b. die Kraftloserklärung des Heimatscheins 20 Fr.
-64 - 1.1.2000
 
-1
+###### § 2 Kraftloserklärung
 
-GS 27.738, SGS 113.14
+<sup>1</sup> ¹ Die Kraftloserklärung eines verlorenen Heimatscheins erfolgt durch das Zivilstandsamt, das ihn ausgestellt hat.
+
+² Das Zivilstandsamt erklärt verlorene Heimatscheine durch entsprechenden Eintrag im Verzeichnis der ausgestellten Heimatscheine kraftlos.
+
+###### § 3 \* Aufsicht
+
+<sup>1</sup> Die Sicherheitsdirektion führt die Aufsicht über die Ausstellung der Heimatscheine.
+
+###### § 4 Auskunftserteilung
+
+<sup>1</sup> Das Zivilstandsamt gibt Privaten auf Gesuch den letzten bekannten Aufenthaltsort einer Inhaberin bzw. eines Inhabers eines Heimatscheins bekannt, wenn sie glaubhaft machen, dass diese Angabe zur Durchsetzung ihrer Rechtsansprüche erforderlich ist.
+
+###### § 5 Gebühr
+
+<sup>1</sup> Das Zivilstandsamt erhebt eine Gebühr für:
+
+- a. die Ausstellung des Heimatscheins 30 Fr;
+- b. die Kraftloserklärung des Heimatscheins 20 Fr.
+
+###### § 6 \* Übergangsregelung
+
+<sup>1</sup> Die Bürgergemeinden haben die bei ihnen hinterlegten Heimatscheine sowie ihre Verzeichnisse über die ausgestellten und kraftloserklärten Heimatscheine nachgeführt im Dezember 1999 der Sicherheitsdirektion zu übergeben.
+
+###### § 7 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung vom 23. Juni 1981[^1] über den Heimatschein wird aufgehoben.
+
+###### § 8 Inkraftreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2000 in Kraft. Vorbehalten bleibt die Bestimmung von § 6, die am 1. Dezember 1999 in Kraft tritt.
+
+GS 33.0747
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 03.08.1999 | 01.01.2000 | Erlass | Erstfassung | GS 33.0747 |
+| 15.01.2013 | 01.03.2013 | § 3 | totalrevidiert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 6 | totalrevidiert | wg. GS 38.12 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 03.08.1999 | 01.01.2000 | Erstfassung | GS 33.0747 |
+| § 3 | 15.01.2013 | 01.03.2013 | totalrevidiert | wg. GS 38.12 |
+| § 6 | 15.01.2013 | 01.03.2013 | totalrevidiert | wg. GS 38.12 |
+
+[^1]: GS 27.738, SGS 113.14
