@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "916.51"
 title: "Ordonnance portant exécution de la législation fédérale sur les épizooties et l'élimination des sous-produits animaux"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/46380/fr"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/46382/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8687"
 format: "pdf"
 ---
@@ -1266,33 +1266,22 @@ articles 47 et suivants de la loi fédérale sur les épizooties.
 Le contrevenant peut être astreint en outre à restituer les indemnités
 pour perte d'animaux touchées sans droit et à payer tout émolument qu'il
 aurait éludé.
-b) Chiens
-
-Art. 86 1 Est passible d'une amende le détenteur qui excite son chien ou
-ne le retient pas lorsque celui-ci24) :
-a) attaque, poursuit ou effraie les passants sur la voie publique, quand
-bien même il n'en résulte aucun mal ou dommage;
-b) attaque ou poursuit des personnes inoffensives, même dans la
-propriété du détenteur.
-2
-
-Le vétérinaire cantonal peut faire abattre tout chien ou autre animal qui
-blesse grièvement une personne ou qui effraie ou poursuit habituellement
-les gens.
+Art. 8627)
 Abrogation
 
 Art. 87 L'ordonnance du 15 mars 1983 portant exécution de la législation
 fédérale sur les épizooties est abrogée.
-
-21
-
-916.51
 
 Entrée en
 vigueur
 
 Art. 88 1 La présente ordonnance entre en vigueur le 1er janvier 1998,
 sous réserve de l'alinéa 2.
+
+21
+
+916.51
+
 2
 
 L'article 39 entrera en vigueur en même temps que l'article 8 de
@@ -1349,19 +1338,19 @@ depuis le 1er mai 2005
 19)
 Nouvelle teneur du préambule selon le ch. l de l'ordonnance du 12 avril 2005, en
 vigueur depuis le 1er mai 2005
+20)
+Nouvelle terminologie selon le ch. l de l'ordonnance du 12 avril 2005, en vigueur
+depuis le 1er mai 2005
+21)
+RSJU 910.1
 2)
 
 22
 
 916.51
 
-20)
-
-Nouvelle terminologie selon le ch. l de l'ordonnance du 12 avril 2005, en vigueur
-depuis le 1er mai 2005
-21)
-RSJU 910.1
 22)
+
 Nouvelle teneur selon le ch. l de l'ordonnance du 12 avril 2005, en vigueur depuis le
 1er mai 2005
 23)
@@ -1377,6 +1366,10 @@ actes législatifs liés à la prolongation de la législature, en vigueur depui
 26)
 Abrogé par le ch. XXVII de l'ordonnance du 29 mai 2012 modifiant les actes législatifs
 liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
+27)
+Abrogé par l'article 24 de l'ordonnance du 29 janvier 2013 portant exécution de la
+législation fédérale sur la protection des animaux, en vigueur depuis le 1er mars 2013
+(RSJU 455.1)
 
 23
 
