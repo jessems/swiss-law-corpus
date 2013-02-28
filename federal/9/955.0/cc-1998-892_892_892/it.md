@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Legge federale del 10 ottobre 1997 relativa alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo (Legge sul riciclaggio di denaro, LRD)"
 short: "LRD"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20121001-it-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20130301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20130301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge federale
 relativa alla lotta contro il riciclaggio di denaro
 e il finanziamento del terrorismo nel settore finanziario
 (Legge sul riciclaggio di denaro, LRD)1
-del 10 ottobre 1997 (Stato 1° ottobre 2012)
+del 10 ottobre 1997 (Stato 1° marzo 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 2, 31quater, 34 capoverso 2 e 64bis
@@ -43,7 +43,8 @@ a.
 le banche conformemente alla legge federale dell’8 novembre 19346 sulle
 banche e le casse di risparmio;
 
-b.7 le direzioni dei fondi, sempreché gestiscano conti di quote e offrano o distribuiscano esse stesse quote di investimenti collettivi di capitale;
+b.7 le direzioni dei fondi, sempreché gestiscano conti di quote o distribuiscano
+esse stesse quote di investimenti collettivi di capitale;
 
 RU 1998 892
 1
@@ -64,8 +65,8 @@ RS 311.0
 6
 RS 952.0
 7
-Nuovo testo giusta il n. II 9 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
-in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
+Nuovo testo giusta il n. 3 dell’all. alla LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
 
 1
 
@@ -75,7 +76,9 @@ Riciclaggio di denaro
 
 bbis.8 le società di investimento a capitale variabile, le società in accomandita per
 investimenti collettivi di capitale, le società di investimento a capitale fisso e
-i gerenti patrimoniali ai sensi della legge del 23 giugno 20069 sugli investimenti collettivi, sempreché offrano o distribuiscano essi stessi quote di investimenti collettivi di capitale;
+i gestori patrimoniali di investimenti collettivi di capitale ai sensi della legge
+del 23 giugno 20069 sugli investimenti collettivi, sempreché distribuiscano
+essi stessi quote di investimenti collettivi di capitale;
 c.10 gli istituti d’assicurazione secondo la legge del 17 dicembre 200411 sulla
 sorveglianza degli assicuratori che praticano l’assicurazione diretta sulla vita
 od offrono o distribuiscono quote di una società collettiva di capitali;
@@ -88,18 +91,6 @@ e.13 le case da gioco giusta la legge del 18 dicembre 199814 sulle case da gioco
 3 Sono intermediari finanziari anche le persone che, a titolo professionale, accettano
 
 o custodiscono valori patrimoniali di terzi o forniscono aiuto per investirli o trasferirli, in particolare le persone che:
-
-8
-9
-10
-11
-12
-13
-14
-15
-
-2
-
 a.
 
 negoziano crediti (segnatamente sotto forma di crediti al consumo o di crediti ipotecari, di factoring, di finanziamento di transazioni commerciali oppure di leasing finanziari);
@@ -115,9 +106,19 @@ c.
 commerciano, per conto proprio o per conto di terzi, biglietti di banca e monete, strumenti del mercato monetario, divise, metalli preziosi, materie prime
 e valori mobiliari (cartevalori e diritti valori), nonché strumenti derivati;
 
-d.
+d.15 …
 
-…15
+8
+
+9
+10
+11
+12
+13
+14
+15
+
+2
 
 e.
 
@@ -131,8 +132,9 @@ g.
 
 custodiscono o gestiscono valori mobiliari.
 
-Introdotta dal n. II 9 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in vigore
-dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
+Introdotta dal n. II 9 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi (RU 2006
+5379; FF 2005 5701). Nuovo testo giusta il n. 3 dell’all. alla LF del 28 set. 2012, in vigore
+dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
 RS 951.31
 Nuovo testo giusta il n. II 9 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
 in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
@@ -207,8 +209,8 @@ Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione
 Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
 (RU 2009 361; FF 2007 5687).
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
+FF 2006 2625).
 
 3
 
@@ -496,8 +498,8 @@ Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° fe
 (RU 2009 361; FF 2007 5687).
 RS 311.0
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
+FF 2006 2625).
 
 7
 
@@ -535,7 +537,7 @@ derivanti dalla presente legge.
 liarsi a un organismo di autodisciplina.
 Art. 1534
 
-Sezione 2: 35 Obbligo di comunicazione delle autorità di vigilanza
+Sezione 2:35 Obbligo di comunicazione delle autorità di vigilanza
 Art. 1636
 1 La FINMA e la Commissione federale delle case da gioco, se hanno il sospetto
 
@@ -564,18 +566,16 @@ b.
 
 valori patrimoniali provengano da un crimine;
 
-Abrogato dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
-Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
-Abrogato dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
-Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+Abrogato dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di
+vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006
+2625).
+Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006
+2625).
+Abrogato dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di
+vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006
+2625).
+Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006
+2625).
 Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
 Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
 (RU 2009 361; FF 2007 5687).
@@ -600,7 +600,7 @@ ne danno senza indugio comunicazione all’Ufficio di comunicazione.
 
 l’organismo di autodisciplina non vi abbiano già adempiuto.
 
-Sezione 3: 38
+Sezione 3:38
 Vigilanza sugli intermediari finanziari ai sensi dell’articolo 2
 capoverso 2
 Art. 17
@@ -639,17 +639,15 @@ vigila sugli organismi di autodisciplina e sugli intermediari finanziari ad essa
 direttamente sottoposti;
 
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
-Introdotta dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
-Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
-Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
+FF 2006 2625).
+Introdotta dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di
+vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006
+2625).
+Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006
+2625).
+Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006
+2625).
 
 9
 
@@ -715,20 +713,20 @@ sti alla FINMA devono sottoporsi periodicamente alla verifica da parte di una so
 10
 
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
+FF 2006 2625).
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
-Introdotto dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
-Abrogato dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
-Introdotto dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
+FF 2006 2625).
+Introdotto dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di
+vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006
+2625).
+Abrogato dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di
+vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006
+2625).
+Introdotto dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di
+vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006
+2625).
 
 955.0
 
@@ -782,17 +780,17 @@ dall’Ufficio federale di polizia52.
 
 52
 
-Introdotto dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+Introdotto dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di
+vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006
+2625).
 RS 221.302
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
+FF 2006 2625).
 RS 956.1
-Abrogati dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+Abrogati dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di
+vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006
+2625).
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 
@@ -954,11 +952,11 @@ sia stato commesso un reato ai sensi degli articoli 260ter numero 1 o 305bis
 CP60;
 
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
+FF 2006 2625).
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
+FF 2006 2625).
 RS 311.0
 
 13
@@ -1023,8 +1021,8 @@ Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione
 Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
 (RU 2009 361; FF 2007 5687).
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
+FF 2006 2625).
 RS 956.1
 
 955.0
@@ -1081,14 +1079,14 @@ Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
 Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
 (RU 2009 361; FF 2007 5687).
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
+FF 2006 2625).
 Abrogato dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
 Raccomandazioni rivedute del Gruppo d’azione finanziaria, con effetto dal 1° feb. 2009
 (RU 2009 361; FF 2007 5687).
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
+FF 2006 2625).
 Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
 Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
 (RU 2009 361; FF 2007 5687).
@@ -1150,9 +1148,9 @@ Il trattamento di dati personali è disciplinato dalla legge federale del 19 giu
 
 16
 
-Abrogati dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+Abrogati dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di
+vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006
+2625).
 Abrogata dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
 Raccomandazioni rivedute del Gruppo d’azione finanziaria, con effetto dal 1° feb. 2009
 (RU 2009 361; FF 2007 5687).
@@ -1236,16 +1234,16 @@ d.
 sistema per il trattamento dei dati relativi alla protezione dello Stato;
 
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
+FF 2006 2625).
 RS 235.1
 RS 360
 RS 361
 Nuovo testo giusta il n. 9 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di
 polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
+FF 2006 2625).
 Introdotto dal n. 9 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia
 della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
 
@@ -1302,15 +1300,15 @@ negli ambiti prevalentemente tecnici.
 
 18
 
-Abrogato dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+Abrogato dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di
+vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006
+2625).
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
-Abrogati dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009
-(RU 2008 5207; FF 2006 2625).
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
+FF 2006 2625).
+Abrogati dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di
+vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006
+2625).
 Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
 Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° gen. 2010
 (RU 2009 361 6401; FF 2007 5687).
