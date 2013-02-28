@@ -3,14 +3,13 @@ jurisdiction: "NW"
 number: "151.1"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrates"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/68133/de"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/68135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13284"
 format: "pdf"
 ---
 
-151.1 Gesetz über die Organisation und die Geschäftsführung des Landrates
-(Landratsgesetz)
+151.1 Gesetz über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz)
 vom 04. Februar 1998 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung,
@@ -70,7 +69,6 @@ Ausstand
 1. Grundsatz
 
 1 Die Ausstandspflicht richtet sich unter Vorbehalt der nachstehenden Bestimmungen nach Art. 22 des
-
 Behördengesetzes 4 .
 2 Im Streitfall entscheidet der Landrat beziehungsweise die Kommission.
 
@@ -98,8 +96,8 @@ Vertragspartner persönlich beteiligt ist;
 2.
 
 es bei einem Wahlgeschäft, das zur Bewerbung ausgeschrieben worden ist, kandidiert.
-2 In Angelegenheiten gemäss Abs. 1 Ziffer 1 kann das Ratsmitglied keine parlamentarischen Vorstösse einreichen.
 
+2 In Angelegenheiten gemäss Abs. 1 Ziffer 1 kann das Ratsmitglied keine parlamentarischen Vorstösse einreichen.
 3 Besteht eine Ausstandspflicht, weist das betreffende Ratsmitglied auf die Interessenbindung hin, wenn es sich zum
 Geschäft äussert. Es kann keine Anträge stellen und nicht an der Abstimmung teilnehmen.
 
@@ -180,9 +178,10 @@ Wahl des Landammanns und der Landesstatthalterin oder des Landesstatthalters;
 Wahl der Gerichtspräsidentinnen und Gerichtspräsidenten;
 
 4. 19
-5.
 
 Wahl von weiteren Behörden sowie Mitarbeiterinnen und Mitarbeitern nach Massgabe der Gesetzgebung;
+
+5.
 
 Erlass von Gesetzen und von Einführungsgesetzen zu bundesrechtlichen Vorschriften;
 
@@ -258,10 +257,10 @@ Ausarbeitung der Wahlvorschläge für die vom Landrat vorzunehmenden Wahlen;
 3a. 19
 Zuweisung von Vorlagen an parlamentarische Kommissionen und Koordination der Arbeiten der
 parlamentarischen Kommissionen;
-4. 19
+4. 24
 
-Beteiligung mit zwei Mitgliedern an den Vorbereitungen des Regierungsrates für die Wahl der Mitarbeiterinnen
-und Mitarbeiter, die durch den Landrat zu wählen sind;
+Vorbereitung der Wahlen von Mitarbeiterinnen und Mitarbeitern gemäss den Bestimmungen der
+Personalgesetzgebung 25 ;
 
 5.
 
@@ -311,11 +310,11 @@ Mitglieder der richterlichen Behörden;
 4.
 
 die betreffenden Verwaltungsbehörden, der Regierungsrat und die Fraktionen für die Wahlen in die
-Verwaltungsbehörden. 13
 
+Verwaltungsbehörden. 13
 5. 19
 
-...
+…
 
 3 Das Landratsbüro tritt auf offenkundig unhaltbare oder trölerische Eingaben nicht ein; stimmt ein Mitglied des
 Landratsbüros gegen diesen Beschluss, entscheidet der Landrat. 19
@@ -428,10 +427,8 @@ Art. 21
 Finanzkommission 19
 
 1 Die Finanzkommission überwacht die Haushaltführung des Kantons nach Massgabe der
-
 Finanzhaushaltgesetzgebung 7 .
 2 Sie prüft insbesondere das Legislaturprogramm, den Finanzplan, die Jahreszielplanung, den Voranschlag, die
-
 Veränderungen des Leistungsauftrags im Sinne des Personalgesetzes 20 , die Nachtragskredite und die
 Staatsrechnung.
 3 Der Finanzkommission obliegt die Prüfung und Begutachtung der Vorlagen über Bürgschaften, An- und Verkauf von
@@ -509,10 +506,9 @@ Staatsrechnung und zuhanden der Aufsichtskommission zum Rechenschaftsbericht Ste
 Sachbereich betrifft. Sie können Mitberichte abgeben zu Vorlagen, die anderen Kommissionen zur Vorberatung
 zugewiesen wurden.
 2 Sie können bei anderen Kommissionen Mitberichte zu Vorlagen einholen.
-
 3 Sie können die Aufsichtskommission auf Umstände aufmerksam machen, die eine Überprüfung im Rahmen der
-Oberaufsicht nahe legen.
 
+Oberaufsicht nahe legen.
 D.
 
 Nichtständige Kommissionen
@@ -602,7 +598,6 @@ Art. 29
 Bekanntmachung
 
 Der Sitzungstag ist in der Regel mindestens zwei Wochen zuvor im Amtsblatt bekannt zu machen.
-
 Art. 30
 
 Beantragung von Geschäften
@@ -694,9 +689,9 @@ Mitwirkung des Regierungsrates, übriger Verwaltungsbehörden und der Gerichte
 1 Die Mitglieder des Regierungsrates nehmen an den Landratssitzungen teil.
 2 Die Präsidien von Verwaltungsbehörden nehmen an den Landratssitzungen teil, sofern von ihnen ausgehende
 Anträge oder sie betreffende Berichte zur Behandlung gelangen.
-
 3 Das Obergerichtspräsidium nimmt an den Landratssitzungen teil, wenn der Rechenschaftsbericht der Gerichte oder
 diese betreffende Finanzhaushaltgeschäfte zur Behandlung gelangen.
+
 4 Sie haben beratende Stimme und das Recht, Anträge zu stellen.
 
 Art. 37
@@ -808,6 +803,7 @@ Art. 42
 Grundsatz
 
 1 Die Untersuchungskommission bestimmt nach Massgabe ihres Auftrages die erforderlichen verfahrensmässigen und
+
 personellen Vorkehren.
 2 Die Untersuchungskommission kann mit der Durchführung einzelner Aufgaben Subkommissionen betrauen.
 3 Die wesentlichen verfahrensmässigen Vorgänge sind zu protokollieren.
@@ -884,7 +880,6 @@ Erläuterungsgesuche 19
 1 Die Erläuterung der Kantonsverfassung oder eines Gesetzes kann von jeder stimmberechtigten Person sowie von
 den in der Kantonsverfassung genannten Kantons- und Gemeindebehörden beantragt werden, jedoch nie in einem vor
 dem Richter anhängigen Fall.
-
 2 Das Erläuterungsgesuch ist beim Landratssekretariat zuhanden der Justizkommission schriftlich und begründet
 einzureichen.
 
@@ -934,36 +929,35 @@ Art. 54
 1. Behördengesetz
 
 Das Gesetz vom 25. April 1971 über die kantonalen und kommunalen Behörden (Behördengesetz) 4 wird wie folgt
-ergänzt: ...
+ergänzt: …
 Art. 55
 
 2. Proporzgesetz
 
-Das Gesetz vom 26. April 1981 über die Verhältniswahl des Landrates 5 wird wie folgt ergänzt: ...
+Das Gesetz vom 26. April 1981 über die Verhältniswahl des Landrates 5 wird wie folgt ergänzt: …
 Art. 56
 
 3. Gesetz über das Veterinärwesen
 
-Das Gesetz vom 27. April 1969 über das Veterinärwesen 9 lautet neu: ...
+Das Gesetz vom 27. April 1969 über das Veterinärwesen 9 lautet neu: …
 Art. 57
 
 4. Forstgesetz
 
 Das Einführungsgesetz vom 27. April 1975 zur Bundesgesetzgebung betreffend die eidgenössische Oberaufsicht über
-die Forstpolizei (Forstgesetz) 10 lautet neu: ...
+die Forstpolizei (Forstgesetz) 10 lautet neu: …
 Art. 58
 
 5. Umweltschutzgesetz
 
 Das Einführungsgesetz vom 27. April 1986 zur Bundesgesetzgebung über den Umweltschutz (Umweltschutzgesetz) 11
-lautet neu: ...
+lautet neu: …
 Art. 59
 
 6. Umbenennungen
 
 Die Staatskanzlei wird ermächtigt, bei der Nachführung der Nidwaldner Gesetzessammlung in den jeweiligen Gesetzen,
 Verordnungen und Reglementen die folgenden Begriffe zu ersetzen:
-
 1.
 
 «Standeskanzlei» durch «Staatskanzlei» beziehungsweise «Landratssekretariat»;
@@ -1000,8 +994,8 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum; es ist im Amtsblatt zu veröffentlichen.
 2 Es tritt auf den 1. Juli 1998 in Kraft und ist in die Gesetzessammlung aufzunehmen.
 3 Alle mit ihm im Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Verordnung vom 24. Juni
-
 1992 über die Organisation und das Verfahren des Landrates (Landratsverordnung) 12 .
+
 Endnoten
 1
 
@@ -1094,3 +1088,11 @@ Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraf
 23
 
 Fassung gemäss Landratsbeschluss vom 28. März 2012, A 2012, 525, 996; in Kraft seit 1. Juli 2012
+
+24
+
+Fassung gemäss Landratsbeschluss vom 21. November 2012, A 2012, 1789; A 2013, 322; in Kraft seit 1. März 2013
+
+25
+
+NG 165
