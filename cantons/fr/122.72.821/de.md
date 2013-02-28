@@ -3,18 +3,17 @@ jurisdiction: "FR"
 number: "122.72.821"
 title: "Verordnung über die Einreihung subventionierter Funktionen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/29736/de"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/29739/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6223"
 format: "pdf"
 ---
 
 122.72.821
 Verordnung
-vom 14. Dezember 2011
+vom 2. Mai 2013
 
 über die Einreihung subventionierter Funktionen
-
 Die Direktion für Gesundheit und Soziales und die Direktion
 für Erziehung, Kultur und Sport
 gestützt auf das Gesetz vom 17. Oktober 2001 über das Staatspersonal
@@ -27,88 +26,88 @@ Bewertung und Einreihung der Funktionen des Staatspersonals;
 gestützt auf den Beschluss vom 29. Juni 1999 über das System zur
 Bewertung der Funktionen des Staatspersonals;
 in Erwägung:
-Am 7. Juni 2005 beauftragte der Staatsrat die Kommission für die
-Bewertung und Einreihung der Funktionen (KBF) damit, eine Gruppe von
-insgesamt 21 Funktionen nach dem Funktionsbewertungssystem Evalfri zu
-bewerten. Einige dieser Funktionen sind nicht in den Referenzfunktionen
-des Staates Freiburg aufgeführt, sondern betreffen die vom Staat Freiburg
-subventionierten Institutionen.
-Die Verordnung vom 23. August 2006 über die Bewertung und Einreihung
-subventionierter Funktionen enthält bereits einige subventionierte
-Funktionen, die in dieser Verordnung aufzuführen sind, um eine
-vollständige Aufstellung der bewerteten subventionierten Funktionen zu
-haben.
+Am 2. Juli 2012 beauftragte der Staatsrat die Kommission für die
+Bewertung und Einreihung der Funktionen (KBF) mit einer technischen
+Neubewertung der Funktion Sanitätsleitstellendisponent/in nach dem
+Funktionsbewertungssystem Evalfri.
+Die Verordnung vom 14. Dezember 2011 über die Bewertung und
+Einreihung subventionierter Funktionen enthält bereits einige
+subventionierte Funktionen, die in dieser Verordnung aufgeführt werden
+müssen, um eine vollständige Aufstellung der bewerteten subventionierten
+Funktionen zu haben.
 
 beschliessen:
 Art. 1
 In den subventionierten Institutionen, die in die Zuständigkeit der Direktion
 für Gesundheit und Soziales und der Direktion für Erziehung, Kultur und
+Sport fallen, werden die folgenden Funktionen bis zur Höhe der
+angegebenen Einreihung subventioniert.
 
 1
 
-Einreihung subventionierter Funktionen – V
-
 122.72.821
-
-Sport fallen, werden die nachstehend aufgeführten Funktionen bis zur Höhe
-der angegebenen Einreihung subventioniert.
 BEREITS BEWERTETE FUNKTIONEN
-Sanitätsleitstellendisponent/in
-Aktivierungstherapeut/in
-Werkstattleiter/in im sozialpädagogischen Bereich
-(neue Bezeichnung:
-Sozialpädagoge/Sozialpädagogin im
-Werkstattbereich)
-Betagtenbetreuer/in
-Schwesternhilfe
-(Referenzfunktion in der Einreihung der Funktionen
-des Staates: Pflegeassistent/in)
-Sozialpädagoge/Sozialpädagogin
-
 KL
-14
-5–7
-16–17
+Betagtenbetreuer/in
 
 8
+
+Haushalthilfe
+
+5
+
+Hauspfleger/in
+
+10
+
+Schwesternhilfe
+(Referenzfunktion in der Einreihung der Funktionen des
+Staates: Pflegeassistent/in)
+
 5–7
+
+Rettungssanitäter/in
+
+17
+
+Aktivierungstherapeut/in
+
+5–7
+
+Sozialpädagogin/Sozialpädagoge
 
 17–18
 
-NEU BEWERTETE FUNKTIONEN
-Pflegedienstleiter/in (Pflegeheim)
-Rettungssanitäter/in
-Transportsanitäter/in
-Hauspfleger/in
-Haushalthilfe
+Pflegedienstleitung (Pflegeheim)
+
+23–25
+
+Sozialpädagogin/Sozialpädagoge im Werkstattbereich
+
+16–17
+
 Pädagogische Leiterin/Pädagogischer Leiter in einer
 Sonderschule
 
-23–25
-17
-15–16
-10
-5
 23–24
 
-2
+Transportsanitäter/in
 
-Einreihung subventionierter Funktionen – V
+15–16
 
-122.72.821
+NEU BEWERTETE FUNKTION
+Sanitätsleitstellendisponent/in
 
-FUNKTION MIT ÄNDERUNG DER FUNKTIONSBEZEICHNUNG
-Sozialpädagoge/Sozialpädagogin im Werkstattbereich
-anstelle von Werkstattleiter/in im
-sozialpädagogischen Bereich
+15–16
+
 Art. 2
 Die Direktion für Gesundheit und Soziales und die Direktion für Erziehung,
 Kultur und Sport erlassen Weisungen für die Anwendung dieser
 Verordnung.
 Art. 3
-Die Verordnung vom 23. August 2006 über die Bewertung und Einreihung
+Die Verordnung vom 14. Dezember 2011 über die Einreihung
 subventionierter Funktionen (SGF 122.72.821) wird aufgehoben.
 Art. 4
-Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+Diese Verordnung wird rückwirkend auf den 1. März 2013 in Kraft gesetzt.
 
-3
+2
