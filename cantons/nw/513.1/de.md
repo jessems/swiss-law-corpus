@@ -3,305 +3,219 @@ jurisdiction: "NW"
 number: "513.1"
 title: "Gesetz über die Finanzkontrolle"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/65640/de"
+version: "2013-03-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/513.1/versions/878/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12712"
-format: "pdf"
+format: "lexwork"
 ---
 
-513.1 Gesetz über die Finanzkontrolle (Kantonales Finanzkontrollgesetz, kFKG)
-vom 21. Oktober 2009 1
+513.1
+
+Gesetz<br>über die Finanzkontrolle
+
+(Kantonales Finanzkontrollgesetz, kFKG)
+
+vom 21.10.2009 (Stand 01.03.2013)
+
 Der Landrat von Nidwalden,
+
 gestützt auf Art. 60 der Kantonsverfassung,
+
 beschliesst:
-I.
 
-STELLUNG UND ORGANISATION
+# 1 Stellung und Organisation
 
-Art. 1
+###### Art. 1 Stellung
 
-Stellung
+<sup>1</sup> Die Finanzkontrolle ist die oberste Fachinstanz der Finanzaufsicht des Kantons.
 
-1 Die Finanzkontrolle ist die oberste Fachinstanz der Finanzaufsicht des Kantons.
-2 Die Finanzkontrolle ist fachlich unabhängig und selbständig. Sie ist in ihrer Prüfungstätigkeit einzig Verfassung und
-Gesetz verpflichtet.
-3 Die Finanzkontrolle unterstützt:
+<sup>2</sup> Die Finanzkontrolle ist fachlich unabhängig und selbständig. Sie ist in ihrer Prüfungstätigkeit einzig Verfassung und Gesetz verpflichtet.
 
-1.
+<sup>3</sup> Die Finanzkontrolle unterstützt:
 
-den Landrat bei der Ausübung der Oberaufsicht über die Verwaltung und die Rechtspflege;
+- 1. den Landrat bei der Ausübung der Oberaufsicht über die Verwaltung und die Rechtspflege;
+- 2. den Regierungsrat, die Direktionen und die Gerichte bei der Ausübung der Aufsicht über die Verwaltung.
 
-2.
+<sup>4</sup> Die Finanzkontrolle ist administrativ der Finanzdirektion zugeordnet.
 
-den Regierungsrat, die Direktionen und die Gerichte bei der Ausübung der Aufsicht über die Verwaltung.
-4 Die Finanzkontrolle ist administrativ der Finanzdirektion zugeordnet.
+###### Art. 2 Organisation
 
-Art. 2
+<sup>1</sup> Die Finanzkontrolle wird von einer in Finanzaufsichtsfragen der öffentlichen Verwaltung ausgewiesenen Fachperson geleitet.
 
-Organisation
+<sup>2</sup> Der Landrat wählt die Leitung der Finanzkontrolle auf Antrag des Landratsbüros. \*
 
-1 Die Finanzkontrolle wird von einer in Finanzaufsichtsfragen der öffentlichen Verwaltung ausgewiesenen Fachperson
-geleitet.
-2 Der Landrat wählt die Leitung der Finanzkontrolle auf Antrag des Regierungsrates.
+###### Art. 3 Finanzkompetenz
 
-Art. 3
+<sup>1</sup> Die Finanzkontrolle verfügt über die ihr im Budget oder durch besondere Beschlüsse des Landrates eingeräumten Kredite.
 
-Finanzkompetenz
+<sup>2</sup> Der Regierungsrat hat im Bericht zum Budget zu begründen, weshalb er gegebenenfalls vom eingereichten Budget der Finanzkontrolle abweicht.
 
-1 Die Finanzkontrolle verfügt über die ihr im Budget oder durch besondere Beschlüsse des Landrates eingeräumten
-Kredite.
-2 Der Regierungsrat hat im Bericht zum Budget zu begründen, weshalb er gegebenenfalls vom eingereichten Budget
-der Finanzkontrolle abweicht.
+###### Art. 4 Zusammenarbeit mit Dritten
 
-Art. 4
+<sup>1</sup> Die Finanzkontrolle kann Sachverständige beiziehen, sofern die Durchführung ihrer Aufgaben besondere Fachkenntnisse erfordert oder mit ihrem ordentlichen Personal nicht gewährleistet werden kann.
 
-Zusammenarbeit mit Dritten
+<sup>2</sup> Der Kanton kann zur gemeinsamen Lösung von Aufgaben der Finanzkontrolle mit privaten oder öffentlichen Institutionen zusammenarbeiten und interkantonalen Vereinbarungen beitreten. Der Regierungsrat ist zum Abschluss von Vereinbarungen in diesem Bereich abschliessend zuständig.
 
-1 Die Finanzkontrolle kann Sachverständige beiziehen, sofern die Durchführung ihrer Aufgaben besondere
-Fachkenntnisse erfordert oder mit ihrem ordentlichen Personal nicht gewährleistet werden kann.
-2 Der Kanton kann zur gemeinsamen Lösung von Aufgaben der Finanzkontrolle mit privaten oder öffentlichen
-Institutionen zusammenarbeiten und interkantonalen Vereinbarungen beitreten. Der Regierungsrat ist zum Abschluss
-von Vereinbarungen in diesem Bereich abschliessend zuständig.
+###### Art. 5 Externe Überprüfungen
 
-Art. 5
+<sup>1</sup> Die Aufsichtskommission beauftragt periodisch eine externe Fachstelle mit der Qualitäts- und Leistungsbeurteilung der Finanzkontrolle. Die Berichte sind zusätzlich der Finanzkommission und dem Regierungsrat zuzustellen.
 
-Externe Überprüfungen
+###### Art. 6 Geschäftsverkehr
 
-Die Aufsichtskommission beauftragt periodisch eine externe Fachstelle mit der Qualitäts- und Leistungsbeurteilung der
-Finanzkontrolle. Die Berichte sind zusätzlich der Finanzkommission und dem Regierungsrat zuzustellen.
-Art. 6
+<sup>1</sup> Die Finanzkontrolle verkehrt direkt mit denjenigen Stellen, die ihrer Aufsicht unterstehen.
 
-Geschäftsverkehr
+<sup>2</sup> Die Finanzkontrolle verkehrt direkt mit den für die Aufsicht zuständigen Kommissionen des Landrates. Ihre Leitung nimmt auf Einladung des Kommissionspräsidiums an deren Sitzungen teil.
 
-1 Die Finanzkontrolle verkehrt direkt mit denjenigen Stellen, die ihrer Aufsicht unterstehen.
-2 Die Finanzkontrolle verkehrt direkt mit den für die Aufsicht zuständigen Kommissionen des Landrates. Ihre Leitung
-nimmt auf Einladung des Kommissionspräsidiums an deren Sitzungen teil.
-3 Die Finanzkontrolle verkehrt direkt mit dem Regierungsrat. Ihre Leitung nimmt auf Einladung des Landammanns an
-den Sitzungen teil.
+<sup>3</sup> Die Finanzkontrolle verkehrt direkt mit dem Regierungsrat. Ihre Leitung nimmt auf Einladung des Landammanns an den Sitzungen teil.
 
-II.
+# 2 Aufsichtsbereich und Tätigkeit
 
-AUFSICHTSBEREICH UND TÄTIGKEIT
+###### Art. 7 Aufsichtsbereich
 
-Art. 7
+<sup>1</sup> Der Finanzaufsicht durch die Finanzkontrolle unterliegen vorbehältlich abweichender Regelungen in Spezialgesetzen:
 
-Aufsichtsbereich
+- 1. die kantonale Verwaltung;
+- 2. die Verwaltung der Rechtspflege.
 
-1 Der Finanzaufsicht durch die Finanzkontrolle unterliegen vorbehältlich abweichender Regelungen in Spezialgesetzen:
+<sup>2</sup> Der Regierungsrat kann Körperschaften, Organisationen, Unternehmungen und Personen, denen der Kanton eine öffentliche Aufgabe überträgt, Finanzhilfe (Beiträge, Darlehen, Vorschüsse, Zinsübernahmen, usw.) gewährt, an denen er sich finanziell beteiligt oder über welche er Aufsichtsfunktionen wahrzunehmen hat, unter die Finanzaufsicht der Finanzkontrolle stellen.
 
-1.
+<sup>3</sup> Die Finanzkontrolle übt die Finanzaufsicht zusätzlich zu den ordentlichen Revisionsstellen aus. Sie stimmt ihre Tätigkeit mit anderen Organen ab, die Prüfungsaufgaben wahrnehmen.
 
-die kantonale Verwaltung;
+<sup>4</sup> Die Finanzaufsicht über die selbständigen öffentlich-rechtlichen Anstalten wird durch die parlamentarischen Aufsichtskommissionen wahrgenommen.
 
-2.
+<sup>5</sup> Die Finanzaufsicht über die Gemeinden richtet sich nach dem Gemeindegesetz[^1].
 
-die Verwaltung der Rechtspflege.
+###### Art. 8 Tätigkeit
 
-2 Der Regierungsrat kann Körperschaften, Organisationen, Unternehmungen und Personen, denen der Kanton eine
-öffentliche Aufgabe überträgt, Finanzhilfe (Beiträge, Darlehen, Vorschüsse, Zinsübernahmen, usw.) gewährt, an denen
-er sich finanziell beteiligt oder über welche er Aufsichtsfunktionen wahrzunehmen hat, unter die Finanzaufsicht der
-Finanzkontrolle stellen.
-3 Die Finanzkontrolle übt die Finanzaufsicht zusätzlich zu den ordentlichen Revisionsstellen aus. Sie stimmt ihre
-Tätigkeit mit anderen Organen ab, die Prüfungsaufgaben wahrnehmen.
-4 Die Finanzaufsicht über die selbständigen öffentlich-rechtlichen Anstalten wird durch die parlamentarischen
-Aufsichtskommissionen wahrgenommen.
-5 Die Finanzaufsicht über die Gemeinden richtet sich nach dem Gemeindegesetz 2 .
+<sup>1</sup> Die Finanzkontrolle ist zuständig für die Prüfung des gesamten Finanzhaushaltes, insbesondere:
 
-Art. 8
+- 1. die Prüfung der Staatsrechnung, der separaten Rechnungen der Verwaltungseinheiten sowie der Gerichte;
+- 2. die Prüfung der internen Kontrollsysteme;
+- 3. die Vornahme von Systemprüfungen, Projektprüfungen und Prüfungen der Wirkungsrechnungen;
+- 4. Prüfungen im Auftrag des Bundes.
 
-Tätigkeit
+<sup>2</sup> Prüfungen als Finanzaufsicht gemäss Art. 7 Abs. 2 können nur soweit vorgenommen werden, als ein öffentliches Interesse besteht.
 
-1 Die Finanzkontrolle ist zuständig für die Prüfung des gesamten Finanzhaushaltes, insbesondere:
+<sup>3</sup> Parlamentarische Untersuchungskommissionen, die Finanzkommission, die Aufsichtskommission, die Justizkommission, der Regierungsrat, die Direktionen und die Gerichte können der Finanzkontrolle besondere Prüfungsaufträge erteilen und sie als beratendes Organ in Fragen der Finanzaufsicht beiziehen.
 
-1.
+<sup>4</sup> Die Finanzkontrolle legt jährlich ein Prüfprogramm fest und bringt dieses der Finanzkommission, der Aufsichtskommission, dem Regierungsrat und auszugsweise der Justizkommission und den Gerichten zur Kenntnis.
 
-die Prüfung der Staatsrechnung, der separaten Rechnungen der Verwaltungseinheiten sowie der Gerichte;
+<sup>5</sup> Bei Aufträgen des Bundes übt die Finanzkontrolle die Aufsicht gemäss den jeweils geltenden Bestimmungen des Bundes aus.
 
-2.
+<sup>6</sup> Sie wird bei der Erarbeitung von Vorschriften über den Zahlungsdienst, die Haushaltsführung und bei der Entwicklung und Abnahme von Systemen des Rechnungswesens beigezogen.
 
-die Prüfung der internen Kontrollsysteme;
+<sup>7</sup> Die Finanzkontrolle darf nicht mit Vollzugsaufgaben beauftragt werden.
 
-3.
+###### Art. 9 Inhalt der Finanzaufsicht
 
-die Vornahme von Systemprüfungen, Projektprüfungen und Prüfungen der Wirkungsrechnungen;
+<sup>1</sup> Die Finanzaufsicht der Finanzkontrolle umfasst die Prüfung der Grundsätze der Haushaltsführung gemäss dem Finanzhaushaltgesetz[^2] und die Prüfung der Ordnungsmässigkeit.
 
-4.
+###### Art. 10 Prüfungsgrundsätze
 
-Prüfungen im Auftrag des Bundes.
+<sup>1</sup> Die Finanzkontrolle übt ihre Tätigkeit nach den Bestimmungen dieses Gesetzes sowie nach den anerkannten Revisionsgrundsätzen aus.
 
-2 Prüfungen als Finanzaufsicht gemäss Art. 7 Abs. 2 können nur soweit vorgenommen werden, als ein öffentliches
-Interesse besteht.
-3 Parlamentarische Untersuchungskommissionen, die Finanzkommission, die Aufsichtskommission, die
-Justizkommission, der Regierungsrat, die Direktionen und die Gerichte können der Finanzkontrolle besondere
-Prüfungsaufträge erteilen und sie als beratendes Organ in Fragen der Finanzaufsicht beiziehen.
-4 Die Finanzkontrolle legt jährlich ein Prüfprogramm fest und bringt dieses der Finanzkommission, der
-Aufsichtskommission, dem Regierungsrat und auszugsweise der Justizkommission und den Gerichten zur Kenntnis.
-5 Bei Aufträgen des Bundes übt die Finanzkontrolle die Aufsicht gemäss den jeweils geltenden Bestimmungen des
-Bundes aus.
-6 Sie wird bei der Erarbeitung von Vorschriften über den Zahlungsdienst, die Haushaltsführung und bei der
-Entwicklung und Abnahme von Systemen des Rechnungswesens beigezogen.
-7 Die Finanzkontrolle darf nicht mit Vollzugsaufgaben beauftragt werden.
+###### Art. 11 Rechnungsstellung
 
-Art. 9
+<sup>1</sup> Die Finanzkontrolle stellt ihre Aufwendungen nur bei Prüfungen nach Art. 7 Abs. 2 und Art. 8 Abs. 1 Ziff. 4 zu Vollkosten in Rechnung.
 
-Inhalt der Finanzaufsicht
+# 3 Verfahren
 
-Die Finanzaufsicht der Finanzkontrolle umfasst die Prüfung der Grundsätze der Haushaltsführung gemäss dem
-Finanzhaushaltgesetz 3 und die Prüfung der Ordnungsmässigkeit.
-Art. 10
+###### Art. 12 Berichterstattung
 
-Prüfungsgrundsätze
+<sup>1</sup> Die Finanzkontrolle teilt der geprüften Stelle die Ergebnisse ihrer Prüfungen schriftlich mit. Die betroffene Direktion sowie die Gerichte werden in gleicher Weise orientiert.
 
-Die Finanzkontrolle übt ihre Tätigkeit nach den Bestimmungen dieses Gesetzes sowie nach den anerkannten
-Revisionsgrundsätzen aus.
-Art. 11
+<sup>2</sup> Sämtliche Prüfberichte betreffend die öffentliche Verwaltung werden der Finanzkommission und der Aufsichtskommission zugestellt. Prüfberichte betreffend die Gerichte werden auch der Justizkommission zugestellt.
 
-Rechnungsstellung
+<sup>3</sup> Die Ergebnisse der Prüfung der Staatsrechnung werden der Finanzkommission, der Aufsichtskommission und dem Regierungsrat schriftlich mitgeteilt. Ergebnisse betreffend die Prüfung der Gerichte werden auch der Justizkommission zugestellt.
 
-Die Finanzkontrolle stellt ihre Aufwendungen nur bei Prüfungen nach Art. 7 Abs. 2 und Art. 8 Abs. 1 Ziff. 4 zu Vollkosten
-in Rechnung.
-III.
+<sup>4</sup> Bei der Prüfung von Organisationen und Personen ausserhalb der kantonalen Verwaltung werden die Ergebnisse der Prüfungen sowohl diesen, als auch der für den Verkehr mit den geprüften Organisationen und Personen zuständigen Stelle der kantonalen Verwaltung oder der Verwaltung der Rechtspflege schriftlich mitgeteilt.
 
-VERFAHREN
+<sup>5</sup> Bei besonderen Aufträgen im Sinne von Art. 8 Abs. 3 erfolgt die Berichterstattung nur an die beauftragende Stelle.
 
-Art. 12
+###### Art. 13 Beanstandungen
 
-Berichterstattung
+<sup>1</sup> Werden unwesentliche Mängel, insbesondere Fehler formeller Art, festgestellt, fordert die Finanzkontrolle die geprüfte Stelle auf binnen dreier Monate einen schriftlichen Bericht über die Behebung der Mängel zu erstatten.
 
-1 Die Finanzkontrolle teilt der geprüften Stelle die Ergebnisse ihrer Prüfungen schriftlich mit. Die betroffene Direktion
-sowie die Gerichte werden in gleicher Weise orientiert.
-2 Sämtliche Prüfberichte betreffend die öffentliche Verwaltung werden der Finanzkommission und der
-Aufsichtskommission zugestellt. Prüfberichte betreffend die Gerichte werden auch der Justizkommission zugestellt.
+<sup>2</sup> Werden wesentliche Mängel festgestellt, setzt die Finanzkontrolle der geprüften Stelle eine Frist von drei Monaten, um auf dem Dienstweg schriftlich Bericht zu erstatten und Auskunft über die getroffenen Massnahmen zu erteilen.
 
-3 Die Ergebnisse der Prüfung der Staatsrechnung werden der Finanzkommission, der Aufsichtskommission und dem
-Regierungsrat schriftlich mitgeteilt. Ergebnisse betreffend die Prüfung der Gerichte werden auch der Justizkommission
-zugestellt.
-4 Bei der Prüfung von Organisationen und Personen ausserhalb der kantonalen Verwaltung werden die Ergebnisse der
-Prüfungen sowohl diesen, als auch der für den Verkehr mit den geprüften Organisationen und Personen zuständigen
-Stelle der kantonalen Verwaltung oder der Verwaltung der Rechtspflege schriftlich mitgeteilt.
-5 Bei besonderen Aufträgen im Sinne von Art. 8 Abs. 3 erfolgt die Berichterstattung nur an die beauftragende Stelle.
+###### Art. 14 Unerledigte Beanstandungen
 
-Art. 13
+<sup>1</sup> Wird der festgestellte Mangel durch die geprüfte Stelle nicht behoben, werden keine Massnahmen zu seiner Behebung eingeleitet oder erstattet sie bei wesentlichen Mängeln binnen der festgelegten Frist keinen Bericht, hat die Finanzkontrolle folgende Kompetenzen:
 
-Beanstandungen
+- 1. bei Beanstandungen, welche das Haushaltgleichgewicht, die Sparsamkeit, die Dringlichkeit, die Wirtschaftlichkeit, das Verursacherprinzip, die Vorteilsabgeltung, das Verbot der Zweckbindung von Hauptsteuern und die Wirkungsorientierung berühren, stellt sie dem Regierungsrat beziehungsweise den Gerichten Antrag über die notwendigen Massnahmen;
+- 2. bei Beanstandungen, welche die Gesetzmässigkeit berühren, kann sie diese formell feststellen. Sie kann eine Weisung erlassen.
 
-1 Werden unwesentliche Mängel, insbesondere Fehler formeller Art, festgestellt, fordert die Finanzkontrolle die
-geprüfte Stelle auf binnen dreier Monate einen schriftlichen Bericht über die Behebung der Mängel zu erstatten.
-2 Werden wesentliche Mängel festgestellt, setzt die Finanzkontrolle der geprüften Stelle eine Frist von drei Monaten,
-um auf dem Dienstweg schriftlich Bericht zu erstatten und Auskunft über die getroffenen Massnahmen zu erteilen.
+###### Art. 15 Anfechtung von Weisungen
 
-Art. 14
+<sup>1</sup> Die geprüfte Stelle kann binnen 30 Tagen nach erfolgter Zustellung gegen Weisungen der Finanzkontrolle Beschwerde erheben.
 
-Unerledigte Beanstandungen
+<sup>2</sup> Für geprüfte Stellen der Verwaltung erhebt die betroffene Direktion Beschwerde beim Regierungsrat.
 
-Wird der festgestellte Mangel durch die geprüfte Stelle nicht behoben, werden keine Massnahmen zu seiner Behebung
-eingeleitet oder erstattet sie bei wesentlichen Mängeln binnen der festgelegten Frist keinen Bericht, hat die
-Finanzkontrolle folgende Kompetenzen:
-1. bei Beanstandungen, welche das Haushaltgleichgewicht, die Sparsamkeit, die Dringlichkeit, die Wirtschaftlichkeit,
-das Verursacherprinzip, die Vorteilsabgeltung, das Verbot der Zweckbindung von Hauptsteuern und die
-Wirkungsorientierung berühren, stellt sie dem Regierungsrat beziehungsweise den Gerichten Antrag über die
-notwendigen Massnahmen;
-2.
+<sup>3</sup> Geprüfte Stellen der Rechtspflege erheben bei der vorgesetzten Stelle Beschwerde. Das Obergericht erhebt Beschwerde beim Landrat.
 
-bei Beanstandungen, welche die Gesetzmässigkeit berühren, kann sie diese formell feststellen. Sie kann eine
-Weisung erlassen.
+<sup>4</sup> Die Beschwerdeentscheide sind abschliessend. Die beschwerdeführende Direktion oder die beschwerdeführende Stelle der Rechtspflege tritt beim Entscheid in den Ausstand.
 
-Art. 15
+<sup>5</sup> Für geprüfte Stellen von unselbständigen öffentlich-rechtlichen Anstalten erhebt deren oberstes Organ Beschwerde beim Regierungsrat.
 
-Anfechtung von Weisungen
+<sup>6</sup> Beschwerdeentscheide werden den am Verfahren Beteiligten, der Finanzkommission, der Aufsichtskommission und betreffend die Gerichte der Justizkommission schriftlich und begründet mitgeteilt.
 
-1 Die geprüfte Stelle kann binnen 30 Tagen nach erfolgter Zustellung gegen Weisungen der Finanzkontrolle
-Beschwerde erheben.
-2 Für geprüfte Stellen der Verwaltung erhebt die betroffene Direktion Beschwerde beim Regierungsrat.
-3 Geprüfte Stellen der Rechtspflege erheben bei der vorgesetzten Stelle Beschwerde. Das Obergericht erhebt
-Beschwerde beim Landrat.
-4 Die Beschwerdeentscheide sind abschliessend. Die beschwerdeführende Direktion oder die beschwerdeführende
-Stelle der Rechtspflege tritt beim Entscheid in den Ausstand.
-5 Für geprüfte Stellen von unselbständigen öffentlich-rechtlichen Anstalten erhebt deren oberstes Organ Beschwerde
-beim Regierungsrat.
-6 Beschwerdeentscheide werden den am Verfahren Beteiligten, der Finanzkommission, der Aufsichtskommission und
-betreffend die Gerichte der Justizkommission schriftlich und begründet mitgeteilt.
+###### Art. 16 Tätigkeitsbericht
 
-Art. 16
+<sup>1</sup> Die Finanzkontrolle erstattet dem Landrat und dem Regierungsrat jährlich einen Tätigkeitsbericht, in dem sie über den Umfang und die Schwerpunkte ihrer Prüftätigkeit, sowie über wichtige Feststellungen und Beurteilungen informiert. Der Bericht wird veröffentlicht.
 
-Tätigkeitsbericht
+###### Art. 17 Strafbare Handlungen
 
-Die Finanzkontrolle erstattet dem Landrat und dem Regierungsrat jährlich einen Tätigkeitsbericht, in dem sie über den
-Umfang und die Schwerpunkte ihrer Prüftätigkeit, sowie über wichtige Feststellungen und Beurteilungen informiert. Der
-Bericht wird veröffentlicht.
-Art. 17
+<sup>1</sup> Ergeben sich Hinweise auf eine strafbare Handlung, meldet die Finanzkontrolle dies der zuständigen Direktion, den Gerichten oder dem obersten Organ der betroffenen Körperschaft, Organisation, Unternehmung oder Stelle. Die informierten Instanzen sorgen unverzüglich für die gebotenen Massnahmen.
 
-Strafbare Handlungen
+<sup>2</sup> Werden keine ausreichenden Massnahmen ergriffen, informiert die Finanzkontrolle bei strafbaren Handlungen innerhalb der Verwaltung den Regierungsrat über die von ihr entdeckten Hinweise.
 
-1 Ergeben sich Hinweise auf eine strafbare Handlung, meldet die Finanzkontrolle dies der zuständigen Direktion, den
-Gerichten oder dem obersten Organ der betroffenen Körperschaft, Organisation, Unternehmung oder Stelle. Die
-informierten Instanzen sorgen unverzüglich für die gebotenen Massnahmen.
-2 Werden keine ausreichenden Massnahmen ergriffen, informiert die Finanzkontrolle bei strafbaren Handlungen
-innerhalb der Verwaltung den Regierungsrat über die von ihr entdeckten Hinweise.
+###### Art. 18 Laufende Verfahren
 
-Art. 18
+<sup>1</sup> Bis zur endgültigen Erledigung einer Beanstandung und solange eine Untersuchung der Finanzkontrolle nicht abgeschlossen ist, dürfen ohne Zustimmung der Finanzdirektion weder neue Verpflichtungen eingegangen noch Zahlungen geleistet werden, die Gegenstand des Verfahrens bilden.
 
-Laufende Verfahren
+###### Art. 19 Dokumentation und Datenzugriff
 
-Bis zur endgültigen Erledigung einer Beanstandung und solange eine Untersuchung der Finanzkontrolle nicht
+<sup>1</sup> Beschlüsse und Verfügungen des Landrates, des Regierungsrates, der Gerichte, der Direktionen und der Amtsstellen die den Finanzhaushalt betreffen, sind der Finanzkontrolle unaufgefordert zuzustellen.
 
-abgeschlossen ist, dürfen ohne Zustimmung der Finanzdirektion weder neue Verpflichtungen eingegangen noch
-Zahlungen geleistet werden, die Gegenstand des Verfahrens bilden.
-Art. 19
+<sup>2</sup> Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten – einschliesslich Personendaten – aus den Datensammlungen der Direktionen und Amtsstellen sowie der Gerichte abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten. Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern. Die Zugriffe auf Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.
 
-Dokumentation und Datenzugriff
+###### Art. 20 Mitwirkungspflicht
 
-1 Beschlüsse und Verfügungen des Landrates, des Regierungsrates, der Gerichte, der Direktionen und der
-Amtsstellen die den Finanzhaushalt betreffen, sind der Finanzkontrolle unaufgefordert zuzustellen.
-2 Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten –
-einschliesslich Personendaten – aus den Datensammlungen der Direktionen und Amtsstellen sowie der Gerichte
-abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht
-auch auf besonders schützenswerte Personendaten. Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten
-Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern. Die Zugriffe auf
-Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.
+<sup>1</sup> Wer der Aufsicht durch die Finanzkontrolle untersteht, unterstützt sie bei der Durchführung ihrer Aufgaben. Insbesondere legt die zu prüfende Stelle, ungeachtet von Geheimhaltungspflichten, auf Verlangen die notwendigen Unterlagen vor und erteilt die erforderlichen Auskünfte.
 
-Art. 20
+###### Art. 21 Anzeigepflicht
 
-Mitwirkungspflicht
+<sup>1</sup> Mängel von grundsätzlicher und wesentlicher finanzieller Bedeutung, sind auf dem Dienstweg unverzüglich der Finanzkontrolle zu melden.
 
-Wer der Aufsicht durch die Finanzkontrolle untersteht, unterstützt sie bei der Durchführung ihrer Aufgaben. Insbesondere
-legt die zu prüfende Stelle, ungeachtet von Geheimhaltungspflichten, auf Verlangen die notwendigen Unterlagen vor und
-erteilt die erforderlichen Auskünfte.
-Art. 21
+# 4 Schlussbestimmungen
 
-Anzeigepflicht
+###### Art. 22 Aufhebung bisherigen Rechts
 
-Mängel von grundsätzlicher und wesentlicher finanzieller Bedeutung, sind auf dem Dienstweg unverzüglich der
-Finanzkontrolle zu melden.
-IV.
+<sup>1</sup> Die Verordnung vom 9. Dezember 1992 über die Finanzkontrolle[^3] wird aufgehoben.
 
-SCHLUSSBESTIMMUNGEN
+###### Art. 23 Inkrafttreten
 
-Art. 22
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Aufhebung bisherigen Rechts
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^4].
 
-Die Verordnung vom 9. Dezember 1992 über die Finanzkontrolle 4 wird aufgehoben.
-Art. 23
+A 2009, 1815; A 2010, 71
 
-Inkrafttreten
+# Änderungstabelle - Nach Beschluss
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens 1 fest.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 21.10.2009 | 01.01.2010 | Erlass | Erstfassung | A 2009, 1815; A 2010, 71 |
+| 21.11.2012 | 01.03.2013 | Art. 2 Abs. 2 | geändert | A 2012, 1789; A 2013, 322 |
 
-Endnoten
-1
+# Änderungstabelle - Nach Artikel
 
-A 2009, 1815; A 2010, 71; Datum des Inkrafttretens: 1. Januar 2010
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.10.2009 | 01.01.2010 | Erstfassung | A 2009, 1815; A 2010, 71 |
+| Art. 2 Abs. 2 | 21.11.2012 | 01.03.2013 | geändert | A 2012, 1789; A 2013, 322 |
 
-2
-
-NG 171.1
-
-3
-
-NG 511.1
-
-4
-
-A 1992, 2001; A 1993, 322
+[^1]: NG 171.1
+[^2]: NG 511.1
+[^3]: A 1992, 2001; A 1993, 322
+[^4]: Datum des Inkrafttretens: 1. Januar 2010
