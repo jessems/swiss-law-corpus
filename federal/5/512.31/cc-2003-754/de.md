@@ -4,8 +4,8 @@ sr: "512.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/754"
 title: "Verordnung vom 5. Dezember 2003 über das Schiesswesen ausser Dienst (Schiessverordnung)"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20120101-de-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20130301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 512.31
 
 (Schiessverordnung)
-vom 5. Dezember 2003 (Stand am 1. Januar 2012)
+vom 5. Dezember 2003 (Stand am 1. März 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 63 Absätze 3 und 4, 125 Absatz 3 und 150 Absatz 1
@@ -932,12 +932,9 @@ Bundes für die Wiederbeschaffung und einem Amortisationskostenanteil. Letzterer
 entspricht dem für das ausserdienstliche Schiesswesen anzurechnenden Anteil der
 Abschreibungskosten inklusive der Verzinsung des für die Munitionsherstellung
 betriebsnotwendigen Kapitals.
-2 Der
+2 Der Preis der Ordonnanzmunition für Hand- und Faustfeuerwaffen wird im An-
 
-Preis der Ordonnanzmunition für Hand- und Faustfeuerwaffen wird im
-Anhang festgelegt. Das VBS kann den Preis jeweils frühestens nach zwei Jahren
-anpassen.25
-
+hang festgelegt. Das VBS kann den Preis jeweils frühestens nach zwei Jahren anpassen.25
 Art. 42
 
 Versicherungsschutz
@@ -1134,8 +1131,8 @@ sen gemäss Absatz 1 erhält, den Kreiskommandanten schriftlich begründet mit d
 vorsorglichen Abnahme der Leihwaffe beauftragen.
 4 Unter Angabe der Gründe können auch Dritte, die Zugang zur Leihwaffe haben,
 
-diese bei Anzeichen oder Hinweisen gemäss Absatz 1 bei einem Logistik-Center
-oder einer Retablierungsstelle der LBA oder der Polizei zur vorsorglichen Hinterlegung abliefern.
+diese bei Anzeichen oder Hinweisen gemäss Absatz 1 bei einem Armeelogistikcenter oder einer Retablierungsstelle der Logistikbasis der Armee oder der Polizei zur
+vorsorglichen Hinterlegung abliefern.34
 5 Der Führungsstab der Armee entscheidet, ob die Leihwaffe definitiv zurückge-
 
 nommen oder dem vorherigen Besitzer wieder ausgehändigt wird.
@@ -1144,6 +1141,7 @@ nommen oder dem vorherigen Besitzer wieder ausgehändigt wird.
 31
 32
 33
+34
 
 16
 
@@ -1155,12 +1153,32 @@ Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6191).
 Fassung gemäss Ziff. I 11 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5971).
+Fassung gemäss Ziff. I der V vom 23. Jan. 2013, in Kraft seit 1. März 2013
+(AS 2013 555).
 
 Schiessverordnung
 
-Art. 54
+Art. 53b35
 
 512.31
+
+Weitere Massnahmen
+
+1 Die Logistikbasis der Armee zieht eine Leihwaffe ein, wenn deren Besitzerin oder
+
+Besitzer die Voraussetzungen zu deren Belassung nicht mehr erfüllt.
+2 Sie kann den Kreiskommandanten mit dem Einzug der Leihwaffe beauftragen. Der
+
+Auftrag ist schriftlich zu begründen.
+3 Der Kreiskommandant ordnet den Einzug der Leihwaffe an. Er kann das kantonale
+
+Polizeikorps mit dem Einzug beauftragen.
+Art. 53c36
+
+Rückgabe und Einzug der persönlichen Leihwaffe
+
+Das VBS legt die Voraussetzungen für die Rückgabe und den Einzug der persönlichen Leihwaffe fest.
+Art. 54
 
 Strafrechtliche Sanktionen
 
@@ -1181,22 +1199,27 @@ Art. 56
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 27. Februar 199134 über das Schiesswesen ausser Dienst wird
+Die Verordnung vom 27. Februar 199137 über das Schiesswesen ausser Dienst wird
 aufgehoben.
 Art. 57
 
 Änderung bisherigen Rechts
 
-…35
+…38
 Art. 58
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-
-34
 35
+36
+37
+38
 
+Eingefügt durch Ziff. I der V vom 23. Jan. 2013, in Kraft seit 1. März 2013
+(AS 2013 555).
+Eingefügt durch Ziff. I der V vom 23. Jan. 2013, in Kraft seit 1. März 2013
+(AS 2013 555).
 [AS 1991 662, 1996 759, 1997 2624]
 Die Änderung kann unter AS 2003 5119 konsultiert werden.
 
@@ -1206,14 +1229,14 @@ Die Änderung kann unter AS 2003 5119 konsultiert werden.
 
 Ausbildung
 
-Anhang36
+Anhang39
 (Art. 41 Abs. 2)
 
 Verkaufspreis für Ordonnanzmunition
 Der Verkaufspreis der Ordonnanzmunition für Hand- und Faustfeuerwaffen beträgt
 30 Rappen je Patrone.
 
-36
+39
 
 18
 
