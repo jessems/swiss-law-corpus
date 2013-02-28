@@ -3,21 +3,20 @@ jurisdiction: "BL"
 number: "481.16"
 title: "Verordnung über Betriebswegweiser, andere besondere Wegweiser und Hinweissignale"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/8657/de"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/8658/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2384"
 format: "pdf"
 ---
 
-481.16
-
 1
+
+481.16
 
 Verordnung
 über Betriebswegweiser, andere besondere Wegweiser
 und Hinweissignale
 Vom 29. Oktober 1996
-
 GS 32.609
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
@@ -35,22 +34,19 @@ darauf beruhenden Weisungen und Richtlinien bleiben vorbehalten.
 
 §2
 Bewilligungspflicht; Zuständigkeit
+1
 Das Aufstellen, Anbringen, Verändern oder Versetzen von Wegweisern und
 Hinweissignalen ist bewilligungspflichtig.
 2
-Die Justiz-, Polizei- und Militärdirektion bewilligt Wegweiser und Hinweissignale,
-die an Kantonsstrassen stehen.
+Die Sicherheitsdirektion bewilligt Wegweiser und Hinweissignale, die an Kantonsstrassen stehen.2
 3
-Der Gemeinderat bewilligt nach Anhören der Justiz-, Polizei- und Militärdirektion
-Wegweiser und Hinweissignale, die an Gemeindestrassen stehen.
+Der Gemeinderat bewilligt nach Anhören der Sicherheitsdirektion Wegweiser
+und Hinweissignale, die an Gemeindestrassen stehen.3
 4
 Bewilligungen für Wegweiser und Hinweissignale an Gemeindestrassen sind
-der Justiz-, Polizei- und Militärdirektion mitzuteilen.
-1
-
+der Sicherheitsdirektion mitzuteilen.4
 §3
 Bewilligungsverfahren; Kosten
-1
 Gesuche für Wegweiser und Hinweissignale an Kantonsstrassen sind bei der
 Polizei Basel-Landschaft einzureichen.
 2
@@ -58,12 +54,19 @@ Gesuche für Wegweiser und Hinweissignale an Gemeindestrassen sind bei der
 Gemeindeverwaltung einzureichen.
 3
 Dem Gesuch sind beizulegen:
-
 1
 
-GS 29.276, SGS 100
+1
+2
+3
+4
 
-78 - 1.1.2007
+GS 29.276, SGS 100
+Fassung vom 15. Januar 2013 (wg. GS 38.12), in Kraft seit 1. März 2013.
+Fassung vom 15. Januar 2013 (wg. GS 38.12), in Kraft seit 1. März 2013.
+Fassung vom 15. Januar 2013 (wg. GS 38.12), in Kraft seit 1. März 2013.
+
+91 - 1.9.2013
 
 2
 
@@ -80,9 +83,9 @@ die schriftliche Zustimmung der Grundeigentümerin oder des Grundeigentümers.
 Für das Bewilligungsverfahren wird eine Gebühr erhoben. Die Kosten für die
 Anschaffung, Aufstellung und Änderung sowie für den Unterhalt von Wegweisern
 oder Hinweissignalen sind von den Gesuchstellern zu tragen.
-
 §4
 Allgemeine Bewilligungsvoraussetzungen
+1
 Wegweiser und Hinweissignale müssen die bundesrechtlichen Anforderungen
 an die Strassensignalisation erfüllen und dürfen insbesondere die Verkehrssicherheit nicht beeinträchtigen.
 2
@@ -90,9 +93,6 @@ Für die Ausführung, Ausgestaltung und Anbringung von Wegweisern und
 Hinweissignalen sind die einschlägigen Normblätter der Vereinigung Schweizerischer Strassenfachleute (VSS) anzuwenden.
 3
 Die Aufstellung und der Unterhalt von bewilligten Wegweisern und Hinweissignalen haben nach den Richtlinien des Tiefbauamtes zu erfolgen.
-
-1
-
 §5
 
 Weitere Bewilligungsvoraussetzungen für Betriebswegweiser
@@ -119,9 +119,9 @@ Für Dienstleistungen, Einrichtungen oder Gebäude kann jeweils ein blau-weisses
 Hinweissignal bewilligt werden. Wenn ein zusätzliches Bedürfnis besteht, können
 weitere Hinweissignale bewilligt werden.
 
-481.16
-
 3
+
+481.16
 
 §7
 Widerhandlungen; Ersatzvornahme
@@ -144,4 +144,38 @@ Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 SR 741.01
 Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
 
-78 - 1.1.2007
+91 - 1.9.2013
+
+4
+
+481.16
+
+Vademekum
+Erlasstitel
+
+Verordnung
+über Betriebswegweiser, andere besondere Wegweiser
+und Hinweissignale
+
+SGS-Nr.
+
+481.16
+
+GS-Nr.
+
+32.609
+
+Erlass-Datum
+
+29. Oktober 1996
+
+In Kraft seit
+
+1. Januar 1997
+
+Inkrafttreten der
+letzten Änderung
+
+1. März 2013
+
+> Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
