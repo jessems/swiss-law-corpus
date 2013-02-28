@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/749"
 title: "Verordnung vom 15. Oktober 2008 über die Erhebung von Gebühren und Abgaben durch die Eidgenössische Finanzmarktaufsicht (FINMA-Gebühren- und Abgabenverordnung, FINMA-GebV)"
 short: "FINMA-GebV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/749/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-749-20130101-de-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/749/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-749-20130301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Erhebung von Gebühren und Abgaben durch
 die Eidgenössische Finanzmarktaufsicht
 (FINMA-Gebühren- und Abgabenverordnung, FINMA-GebV)
-vom 15. Oktober 2008 (Stand am 1. Januar 2013)
+vom 15. Oktober 2008 (Stand am 1. März 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 und 55 des Finanzmarktaufsichtsgesetzes
@@ -1054,8 +1054,8 @@ Beendigung des Geschäftsbetriebs (Art. 37 FINMAG)
 50
 51
 
-Fassung gemäss Ziff. II der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6915).
+Fassung gemäss Ziff. II der V vom 21. Nov. 2012 (AS 2012 6915). Bereinigt gemäss
+Anhang Ziff. 1 der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
 SR 952.0
 SR 954.1
 SR 952.03
@@ -1082,11 +1082,11 @@ Depotbank (Art. 13 KAG52)
 
 2.2
 
-Verfügung über die Erteilung einer Bewilligung als
-Vertreter ausländischer kollektiver Kapitalanlagen, sofern
-dieser weder eine Bank, ein Effektenhändler, ein Versicherungsunternehmen, eine Fondsleitung noch ein Vermögensverwalter ist (Art. 13 KAG)
+Verfügung über die Erteilung einer Bewilligung
+als Vertreter ausländischer kollektiver Kapitalanlagen
+(Art. 13 KAG)
 
-2 000–20 000
+2000–20 000
 
 2.3
 

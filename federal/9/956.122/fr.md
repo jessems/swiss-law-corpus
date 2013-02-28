@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/749"
 title: "Ordonnance du 15 octobre 2008 réglant la perception d'émoluments et de taxes par l'Autorité fédérale de surveillance des marchés financiers (Ordonnance sur les émoluments et les taxes de la FINMA, Oém-FINMA)"
 short: "Oém-FINMA"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/749/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-749-20130101-fr-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/749/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-749-20130301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant la perception d’émoluments et de taxes par
 l’Autorité fédérale de surveillance des marchés financiers
 (Ordonnance sur les émoluments et les taxes de la FINMA,
 Oém-FINMA)
-du 15 octobre 2008 (Etat le 1er janvier 2013)
+du 15 octobre 2008 (Etat le 1er mars 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 15 et 55 de la loi du 22 juin 2007 sur la surveillance des marchés
@@ -430,8 +430,8 @@ de la taxe complémentaire que s’ils exploitent une succursale en Suisse.
 
 6
 
-Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012
-6915).
+Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6915).
 RS 954.193
 
 Ordonnance sur les émoluments et les taxes de la FINMA
@@ -1095,12 +1095,14 @@ de l’activité de l’entreprise (art. 37 LFINMA)
 1.8
 
 48
+
 49
 50
 51
 
-Nouvelle teneur selon le ch. II de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6915).
+Nouvelle teneur selon le ch. II de l’O du 21 nov. 2012 (RO 2012 6915). Mise à jour selon
+le ch. 1 de l’annexe à l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607)
 RS 952.0
 RS 954.1
 RS 952.03
@@ -1128,14 +1130,11 @@ collectifs, ou banque dépositaire (art. 13 LPCC52)
 
 2.2
 
-Décision concernant l’octroi d’une autorisation en tant
-que représentant de placements collectifs étrangers, dans
-la mesure où le représentant n’est ni une banque ni
-un négociant en valeurs mobilières ni une entreprise
-d’assurance ni une direction de fonds ni un gestionnaire
-de placements collectifs (art. 13 LPCC)
+Décision concernant l’octroi d’une autorisation en
+tant que représentant de placements collectifs étrangers
+(art. 13 LPCC)
 
-2 000–20 000
+2000–20 000
 
 2.3
 
@@ -1187,6 +1186,14 @@ que distributeur (art. 13 LPCC)
 
 1 000–10 000
 
+2.9
+
+Décision concernant l’approbation du mandat d’experts
+chargés des estimations pour les fonds immobiliers
+(art. 64 LPCC)
+
+1 000– 5 000
+
 52
 
 16
@@ -1198,14 +1205,6 @@ Ordonnance sur les émoluments et les taxes de la FINMA
 956.122
 
 francs
-
-2.9
-
-Décision concernant l’approbation du mandat d’experts
-chargés des estimations pour les fonds immobiliers
-(art. 64 LPCC)
-
-1 000– 5 000
 
 2.10
 
@@ -1288,14 +1287,27 @@ Décisions en relation avec la fortune liée et les prescriptions de placement (
 3.8
 3.9
 
-53
-54
-55
-
 Contrôles sur place et inspections sollicitées par
 l’entreprise d’assurance (art. 47, al. 1, LSA)
 
 5 000–50 000
+
+3.10
+
+Mesures conservatoires (art. 51 ss LSA)
+
+1 000–10 000
+
+3.11
+
+Décisions en relation avec la cessation volontaire
+de l’activité de l’entreprise (art. 60 LSA)
+
+53
+54
+55
+
+500–10 000
 
 RS 961.01
 RS 221.229.1
@@ -1309,31 +1321,15 @@ Surveillance des marchés financiers
 
 francs
 
-3.10
-
-Mesures conservatoires (art. 51 ss LSA)
-
-3.11
-
-Décisions en relation avec la cessation volontaire
-de l’activité de l’entreprise (art. 60 LSA)
-
-500–10 000
+3.12
 
 Attestations de solvabilité et autres attestations
 (art. 1 LSA)
 
-300– 1 000
+3.13
 
 Mandats de contrôle à des organes de révision et à
 des tiers (art. 29, al. 3, et 46, al. 2, LSA)
-
-500– 5 000
-
-3.12
-3.13
-
-1 000–10 000
 
 3.14
 
@@ -1350,14 +1346,12 @@ Inscription dans le registre, par personne physique
 
 300– 3 000
 
+4.2
+
 Inscription dans le registre, par personne morale
 (art. 43, al. 1, LSA)
 
 300– 3 000
-
-4.2
-
-1 000–10 000
 
 4.3
 
@@ -1383,13 +1377,9 @@ Domaine des organismes d’autorégulation
 Procédure de reconnaissance (art. 18, al. 1, let. a, et
 art. 24 ss LBA57)
 
-9 000–20 000
-
 5.2
 
 Mutations (art. 24, al. 1, let. a et c, et art. 24 s. LBA)
-
-200–10 000
 
 5.3
 
@@ -1400,6 +1390,12 @@ Révisions (art. 18, al. 1, let. b, et al. 2, LBA)
 Procédure en relation avec la cessation volontaire
 de l’activité de l’entreprise (art. 37 LFINMA)
 
+300– 1 000
+500– 5 000
+1 000–10 000
+
+9 000–20 000
+200–10 000
 3 000–30 000
 500– 5 000
 
@@ -1427,20 +1423,6 @@ de l’activité de l’entreprise (art. 37 LFINMA)
 
 200– 2 000
 
-56
-57
-
-18
-
-RS 0.961.514
-RS 955.0
-
-Ordonnance sur les émoluments et les taxes de la FINMA
-
-956.122
-
-francs
-
 7
 
 Domaine des sociétés d’audit
@@ -1449,7 +1431,21 @@ Domaine des sociétés d’audit
 
 Agrément d’une société d’audit (art. 26, al. 1, LFINMA)
 
+56
+57
+
+18
+
+RS 0.961.514
+RS 955.0
+
 10 000–50 000
+
+Ordonnance sur les émoluments et les taxes de la FINMA
+
+956.122
+
+francs
 
 7.2
 
