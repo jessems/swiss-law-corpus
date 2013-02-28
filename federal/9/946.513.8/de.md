@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Verordnung vom 19. Mai 2010 über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren Überwachung auf dem Markt (Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften, VIPaV)"
 short: "VIPaV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20130101-de-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20130301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ hergestellten Produkten und
 
 (Verordnung über das Inverkehrbringen von Produkten
 nach ausländischen Vorschriften, VIPaV)
-vom 19. Mai 2010 (Stand am 1. Januar 2013)
+vom 19. Mai 2010 (Stand am 1. März 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16a Absatz 2 Buchstabe e und 31 Absatz 1
@@ -244,7 +244,10 @@ Inverkehrbringen von Produkten nach ausländischen Vorschriften
 6.25 der Verordnung vom 4. Juni 201026 über die Deklaration von Holz und
 Holzprodukten unterstellte Hölzer und Holzprodukte, welche die Vorschriften zur Deklaration nach den Artikeln 2–4 der genannten Verordnung nicht erfüllen,
 7.27 Baumaschinen nach Artikel 19a der LRV, sofern sie die Anforderungen
-nach Anhang 4 Ziffer 3 LRV nicht erfüllen.
+nach Anhang 4 Ziffer 3 LRV nicht erfüllen,
+8.28 der Pelzdeklarationsverordnung vom 7. Dezember 201229 unterstellte
+Pelze und Pelzprodukte, welche die Vorschriften zur Deklaration nach
+den Artikeln 3–7 der genannten Verordnung nicht erfüllen.
 Art. 3
 
 Überprüfung der Ausnahmen gemäss Artikel 2
@@ -258,7 +261,7 @@ schweizerische technische Vorschrift fällt, wenn die Europäische Union
 
 b.
 
-vom Bundesrat auf Antrag des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)28 alle fünf Jahre.
+vom Bundesrat auf Antrag des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)30 alle fünf Jahre.
 
 3. Abschnitt: Lebensmittel
 Art. 4
@@ -266,6 +269,13 @@ Art. 4
 Gesuch
 
 1 Ein Gesuch um Bewilligung nach Artikel 16c THG können einreichen:
+
+25
+26
+27
+28
+29
+30
 
 a.
 
@@ -286,23 +296,14 @@ d.
 Hersteller von Lebensmitteln in der Schweiz, die nur für den inländischen
 Markt produzieren.
 
-2 Das Gesuch muss enthalten:
-
-a.
-
-25
-26
-27
-28
-
-den Namen und die Adresse der Gesuchstellerin oder des Gesuchstellers und
-eine Zustelladresse in der Schweiz;
-
 Eingefügt durch Art. 10 der V vom 4. Juni 2010 über die Deklaration von Holz und
 Holzprodukten, in Kraft seit 1. Okt. 2010 (AS 2010 2873).
 SR 944.021
 Eingefügt durch Ziff. I 4 der V vom 29. Juni 2011 über Anpassungen von Verordnungen
 im Umweltbereich, in Kraft seit 1. Aug. 2011 (AS 2011 3379).
+Eingefügt durch Art. 13 der Pelzdeklarationsverordnung vom 7. Dez. 2012, in Kraft seit
+1. März 2013 (AS 2013 579).
+SR 944.022
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
@@ -311,6 +312,13 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 ang
 946.513.8
 
 Aussenhandel
+
+2 Das Gesuch muss enthalten:
+
+a.
+
+den Namen und die Adresse der Gesuchstellerin oder des Gesuchstellers und
+eine Zustelladresse in der Schweiz;
 
 b.
 
@@ -369,25 +377,24 @@ Produktinformation nach Artikel 16e THG erfüllt.
 2 Erfüllt die Produktinformation die Anforderungen nach Absatz 1, so kann das
 
 BAG eine Änderung der Produktinformation einschliesslich der Sachbezeichnung
-nur verlangen, wenn das Lebensmittel sonst die Sicherheit oder die Gesundheit von
-Personen gefährden würde.
-
 6
 
 Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 946.513.8
 
+nur verlangen, wenn das Lebensmittel sonst die Sicherheit oder die Gesundheit von
+Personen gefährden würde.
 3 Vorbehalten bleiben:
 
 a.
 
-die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 199229;
+die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 199231;
 
 b.
 
 die Bestimmungen zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse nach der GUB/GGA-Verordnung vom 28. Mai
-199730.
+199732.
 
 Art. 7
 
@@ -406,7 +413,7 @@ den Eintritt von deren Rechtskraft.
 mitgeteilt.
 5 Im Übrigen richtet sich das Bewilligungsverfahren nach dem Bundesgesetz vom
 
-20. Dezember 196831 über das Verwaltungsverfahren.
+20. Dezember 196833 über das Verwaltungsverfahren.
 Art. 8
 
 Inhalt von Allgemeinverfügungen
@@ -434,15 +441,10 @@ der Schweiz hergestellt werden.
 2 Die das Lebensmittel identifizierende Beschreibung muss so generisch wie mög-
 
 lich sein. Sie kann von der für das entsprechende Lebensmittel nach schweizerischem Recht geltenden Sachbezeichnung abweichen.
-Art. 9
 
-Wirkung der Allgemeinverfügung
-
-Die Allgemeinverfügung gilt für gleichartige Lebensmittel:
-
-29
-30
 31
+32
+33
 
 SR 232.11
 SR 910.12
@@ -451,9 +453,13 @@ SR 172.021
 7
 
 946.513.8
+Art. 9
 
 Aussenhandel
 
+Wirkung der Allgemeinverfügung
+
+Die Allgemeinverfügung gilt für gleichartige Lebensmittel:
 a.
 
 aus einem EU- oder EWR-Mitgliedstaat, welche die folgenden Voraussetzungen erfüllen:
@@ -484,7 +490,7 @@ Vorschriften zu entsprechen.
 technischen Vorschriften in einer Weise geändert, dass öffentliche Interessen nach
 Artikel 4 Absatz 4 Buchstaben a–e THG gefährdet sind, so widerruft das BAG die
 Allgemeinverfügung.
-Art. 10a32
+Art. 10a34
 
 Ausschluss von Bewilligungen für bestimmte landwirtschaftliche
 Erzeugnisse
@@ -492,28 +498,27 @@ Erzeugnisse
 Herstellern in der Schweiz wird für die folgenden landwirtschaftlichen Erzeugnisse
 keine Bewilligung nach Artikel 16c THG erteilt:
 
-32
-33
 34
 35
+36
+37
 
 8
 
 a.
 
 landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel, die
-nach der Berg- und Alp-Verordnung vom 25. Mai 201133 gekennzeichnet
+nach der Berg- und Alp-Verordnung vom 25. Mai 201135 gekennzeichnet
 werden;
 
 b.
 
-Wein, der unter die Verordnung des EDI vom 23. November 200534 über
+Wein, der unter die Verordnung des EDI vom 23. November 200536 über
 alkoholische Getränke fällt;
 
 c.
 
-Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 199735 gekennzeichnet werden.
-
+Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 199737 gekennzeichnet werden.
 Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5821).
 SR 910.19
@@ -670,15 +675,15 @@ Art. 19
 1 Gesundheitsbezogene Angaben für nach Artikel 16a Absatz 1 THG in Verkehr
 
 gebrachte Lebensmittel richten sich bis zum 31. Dezember 2010 nach den Anforderungen der Lebensmittelgesetzgebung.
-1bis Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.36
-1ter Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.37
-1quater Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2013 verlängert.38
+1bis Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.38
+1ter Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.39
+1quater Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2013 verlängert.40
 2 Energieeffizienzvorschriften
 
 für netzbetriebene, elektrische Normmotoren im
 Leistungsbereich von 0,75 bis 375 kW richten sich bis zum 30. Juni 2011 nach den
 Artikeln 7, 10 und 11 sowie Anhang 2.10 der Energieverordnung vom 7. Dezember
-199839.
+199841.
 
 Art. 20
 
@@ -687,10 +692,10 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juli 2010 in Kraft.
 2 Artikel 2 Buchstabe b Ziffer 11 tritt am 1. Januar 2012 in Kraft.
 
-36
-37
 38
 39
+40
+41
 
 Eingefügt durch Ziff. III der V vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
 (AS 2010 4611).
@@ -711,9 +716,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…40
+…42
 
-40
+42
 
 12
 
