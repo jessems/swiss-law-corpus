@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Ordonnance du 22 novembre 2006 sur les placements collectifs de capitaux (Ordonnance sur les placements collectifs, OPCC)"
 short: "OPCC"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20130101-fr-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20130301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les placements collectifs de capitaux
 951.311
 
 (Ordonnance sur les placements collectifs, OPCC)
-du 22 novembre 2006 (Etat le 1er janvier 2013)
+du 22 novembre 2006 (Etat le 1er mars 2013)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux
@@ -25,14 +25,55 @@ arrête:
 
 Titre 1
 Chapitre 1
-Art. 1
+Art. 12
 
 Dispositions générales
 But et champ d’application
-Club d’investissement
+Investisseurs qualifiés selon le droit étranger
+(art. 2, al. 1, let. e, LPCC)
+
+Sont considérés comme investisseurs qualifiés selon le droit étranger au sens de
+l’art. 2, al. 1, let. e de la loi:
+a.
+
+les investisseurs institutionnels dont la trésorerie est gérée à titre professionnel, tels que notamment les intermédiaires financiers et les entreprises
+d’assurance soumis à une surveillance, les corporations de droit public, les
+institutions de prévoyance et les entreprises disposant d’un service de trésorerie professionnel;
+
+b.
+
+les particuliers fortunés qui remplissent des conditions comparables à celles
+énoncées à l’art. 6 au moment de l’acquisition;
+
+c.
+
+les particuliers ayant conclu un contrat de gestion de fortune avec un intermédiaire financier soumis à surveillance qui acquiert des parts de placements collectifs de capitaux (placements collectifs) pour leur compte.
+
+Art. 1a3
+
+Société d’investissement4
 (art. 2, al. 2, let. f, LPCC)
 
 Quelle que soit sa forme juridique, un club d’investissement doit remplir les conditions suivantes:
+
+RO 2006 5787
+1
+RS 951.31
+2
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+3
+Anciennement art. 1.
+4
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+1
+
+951.311
+
+Instituts de crédit
+
 a.
 
 les droits de participation figurent dans le document constitutif correspondant à la forme juridique retenue;
@@ -50,6 +91,89 @@ d.
 
 le nombre de membres ne peut pas dépasser 20 personnes.
 
+Art. 1b5
+
+Gestionnaires de placements collectifs non assujettis
+(art. 2, al. 2, let. h, LPCC)
+
+1 Les seuils des valeurs patrimoniales administrées par un gestionnaire de place-
+
+ments collectifs au sens de l’art. 2, al. 2, let. h, ch. 1 et 2 de la loi se calculent selon
+les principes suivants:
+a.
+
+sont considérés comme valeurs patrimoniales administrées l’ensemble des
+placements collectifs suisses et étrangers administrés par le même gestionnaire, que ce soit directement, par délégation ou par l’intermédiaire d’une
+société avec laquelle celui-ci est lié:
+1. dans le cadre d’une communauté de gestion,
+2. dans le cadre d’une communauté de contrôle, ou
+3. par une importante participation directe ou indirecte;
+
+b.
+
+la valeur est calculée au moins sur une base trimestrielle et compte tenu d’un
+éventuel effet de levier;
+
+c.
+
+pour les placements collectifs constitués depuis plus de douze mois, le seuil
+peut être calculé sur la base de la valeur moyenne des valeurs patrimoniales
+des quatre derniers trimestres;
+
+d.
+
+la valeur des placements collectifs au sens de l’art. 2, al. 2, let. h, ch. 2 de la
+loi se calcule d’après les engagements de capital ou d’après la valeur nominale des véhicules de placement collectif concernés lorsqu’aucun négoce sur
+un marché réglementé ne vient valoriser les placements sous-jacents.
+
+2 La FINMA règle les modalités du calcul des valeurs patrimoniales et de l’effet de
+
+levier selon l’al. 1.
+3 Lorsqu’un gestionnaire de placements collectifs dépasse le seuil fixé selon l’art. 2,
+
+al. 2, let. h, ch. 1 et 2 de la loi, il doit l’annoncer dans les 10 jours à la FINMA et lui
+présenter une demande d’autorisation dans les 90 jours conformément aux art. 14 ss
+de la loi.
+4 On entend par sociétés du groupe d’entreprises au sens de l’art. 2, al. 2, let. h, ch. 3
+
+de la loi les entreprises de droit public ou privé liées par une unité économique,
+indépendamment de leur forme juridique.
+
+5
+
+2
+
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+Placements collectifs de capitaux. O
+
+951.311
+
+5 Des entreprises forment une unité économique lorsque l’une d’elles détient de
+
+manière directe ou indirecte plus de la moitié des voix ou du capital des autres
+entreprises ou les domine d’une autre manière.
+Art. 1c6
+
+Assujettissement volontaire
+(art. 2, al. 2bis, LPCC)
+
+1 Un gestionnaire de placements collectifs au sens de l’art. 2, al. 2, let. h de la loi
+
+peut présenter une demande d’autorisation à la FINMA conformément aux art. 14 ss:
+a.
+
+s’il a son siège en Suisse, et
+
+b.
+
+si le droit suisse ou le droit étranger applicable prévoit que la gestion de placements collectifs ne peut être déléguée qu’à un gestionnaire de placements
+collectifs soumis à surveillance.
+
+2 Il doit répondre aux mêmes conditions d’autorisation qu’un gestionnaire de place-
+
+ments collectifs tenu de demander une autorisation.
 Art. 2
 
 Société d’investissement
@@ -58,180 +182,317 @@ Société d’investissement
 Les sociétés d’investissement nouvellement créées, dont le prospectus d’émission
 prévoit la cotation à une bourse suisse sont assimilées à des sociétés cotées, pour
 autant que la cotation intervienne dans un délai d’un an.
-Art. 3
+Art. 37
 
-Appel au public
-(art. 3, 5 et 19, LPCC)
+Distribution
+(art. 3 LPCC)
 
-1 N’est pas considérée comme un appel au public, la publicité qui s’adresse exclusi-
+1 La proposition ou la publicité de placements collectifs englobe tout type d’activité
 
-vement à des investisseurs qualifiés au sens de l’art. 10, al. 3 et 4 de la loi et qui
-utilise uniquement les moyens publicitaires usuels pour ce marché.
+visant l’acquisition de parts de placements collectifs par un investisseur.
+2 Des informations sont mises à disposition ou des placements collectifs sont acquis
 
-RO 2006 5787
-1
-RS 951.31
+à l’instigation ou à la demande de l’investisseur au sens de l’art. 3, al. 2, let. a de la
+loi, lorsque:
+a.
 
-1
+l’information est fournie dans le cadre de contrats de conseil au sens de
+l’al. 3 ou lorsque les placements collectifs sont acquis dans le cadre de tels
+contrats;
+
+b.
+
+l’investisseur demande des informations ou acquiert des parts d’un placement collectif donné sans intervention ni prise de contact préalable
+notamment de la part du gestionnaire, du distributeur ou du représentant de
+ce placement.
+
+3 Les contrats de conseil au sens de l’art. 3, al. 2, let. a de la loi sont des contrats qui:
+
+a.
+
+6
+7
+
+visent une relation de conseil à titre onéreux sur le long terme;
+
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+3
 
 951.311
+b.
 
 Instituts de crédit
 
-2 La publication dans les médias de prix, de cours, de valeurs d’inventaire et de
+sont conclus par écrit avec un intermédiaire financier soumis à surveillance
+au sens de l’art. 10, al. 3, let. a de la loi ou avec un gestionnaire indépendant
+au sens de l’art. 3, al. 2, let c, de la loi.
 
-données fiscales de placements collectifs étrangers qui n’ont pas reçu l’autorisation
-en Suisse d’être distribués au public ne constitue pas un appel au public, pour autant
-que la publication ne contienne aucune coordonnée de contact.
-3 L’offre au public de produits structurés selon l’art. 5 de la loi et l’offre au public ou
+4 Les propositions et la publicité concernant des placements collectifs exclusivement
 
-la distribution au public de parts de placements collectifs par le biais de distributeurs
-selon l’art. 19 de la loi sont régies par l’art. 3 de la loi.
-4 L’al. 2 s’applique aux produits structurés par analogie.
+réservés aux investisseurs au sens de l’art. 10, al. 3, let. a et b de la loi ne doivent
+être visibles ni par les autres investisseurs qualifiés, ni par des investisseurs non
+qualifiés.
+5 La publication de prix, de cours, de valeurs d’inventaire et de données fiscales par
+
+des intermédiaires financiers soumis à surveillance ne vaut pas distribution uniquement si elle ne comporte pas de coordonnées.
+6 Les programmes de participation proposés aux collaborateurs au sens de l’art. 3,
+
+al. 2, let. e de la loi doivent:
+a.
+
+constituer un investissement direct ou indirect dans l’entreprise de
+l’employeur ou dans une société associée à celle-ci par une participation
+majoritaire ou d’une autre manière sous une direction commune (groupe);
+
+b.
+
+s’adresser aux collaborateurs:
+1. qui bénéficient d’un contrat de travail non résilié au moment de l’offre,
+2. pour lesquels le programme de participation des collaborateurs constitue un élément du salaire.
+
+7 Les al. 4 et 5 s’appliquent par analogie aux produits structurés.
 
 Art. 4
 
 Produits structurés
 (art. 5 LPCC)
 
-1 Un produit structuré ne peut être proposé au public en Suisse ou à partir de la
+1 Un produit structuré ne peut être distribué à des investisseurs non qualifiés en
 
-Suisse que:
+Suisse ou à partir de la Suisse que s’il:
 a.
 
-s’il est émis, garanti ou distribué par un intermédiaire financier soumis à
-surveillance visé à l’art. 5, al. 1, let. a, ch. 1 à 3 de la loi;
+est émis, garanti ou assorti de sûretés équivalentes par un intermédiaire
+financier visé à l’art. 5, al. 1, let. a, ch. 1 à 3 de la loi;
 
 b.
 
-s’il est émis, garanti ou distribué par un intermédiaire financier soumis à
-surveillance visé à l’art. 5, al. 1, let. a, ch. 4 de la loi, ayant un établissement
-en Suisse. L’exigence d’un établissement en Suisse tombe si le produit structuré est coté à une bourse suisse qui garantit la transparence au sens de l’al. 2
-et de l’art. 5, al. 2 de la loi.
+est émis, garanti ou assorti de sûretés équivalentes par un intermédiaire
+financier soumis à surveillance visé à l’art. 5, al. 1, let. a, ch. 4 de la loi et
+ayant un établissement en Suisse si le produit structuré n’est pas coté à une
+bourse suisse qui garantit la transparence au sens de l’al. 2 et de l’art. 5, al. 2
+de la loi.8
 
-2 Si le produit structuré n’est pas émis ou garanti par un intermédiaire financier soumis à
-surveillance visé à l’art. 5, al. 1, let. a, de la loi, le prospectus simplifié doit l’indiquer.
+1bis Est notamment considérée comme sûreté équivalente au sens de l’art. 5, al. 1
+et 1bis de la loi:
+
+a.
+
+8
+
+4
+
+toute garantie juridiquement exécutable par laquelle un intermédiaire financier soumis à surveillance visé à l’art. 5, al. 1, let. a de la loi s’engage:
+1. à répondre aux engagements de l’émetteur d’un produit structuré en
+termes de prestations,
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+Placements collectifs de capitaux. O
+
+2.
+b.
+
+951.311
+
+à doter financièrement l’émetteur de sorte qu’il puisse satisfaire les exigences des investisseurs; ou
+
+la mise à disposition d’une sûreté réelle située en Suisse qui soit juridiquement exécutable en faveur de l’investisseur.9
+
+1ter Est considérée comme société à but spécial une personne morale qui a pour but
+
+exclusif d’émettre des produits structurés et dont les fonds ne peuvent être utilisés
+que dans l’intérêt des investisseurs.10
+2 Lorsqu’un produit structuré n’est pas émis, garanti ou assorti de sûretés équivalen-
+
+tes par un intermédiaire financier soumis à surveillance visé à l’art. 5, al. 1 de la loi,
+le prospectus simplifié doit l’indiquer expressément.11
 3 Les intermédiaires financiers visés à l’art. 5, al. 1, let. a, de la loi concrétisent les
 
 exigences afférentes au prospectus simplifié dans l’autorégulation. Cette dernière
 doit être approuvée par l’Autorité fédérale de surveillance des marchés financiers
-(FINMA).2
+(FINMA).12
 4 L’obligation d’établir un prospectus simplifié tombe si le produit structuré:
-
-2
-
-2
 
 a.
 
 est coté à une bourse suisse qui garantit la transparence au sens de l’al. 2 et
 de l’art. 5, al. 2 de la loi;
 
-b.
+b.13 n’est distribué à des investisseurs qualifiés non pas en Suisse, mais à partir
+de la Suisse et que la transparence au sens de l’art. 5, al. 2 de la loi est garantie en vertu de règlementations étrangères.
+5 Le prospectus simplifié provisoire doit signaler les éléments donnés uniquement à
 
-n’est pas distribué au public en Suisse mais à partir de la Suisse, pour autant
-que la transparence au sens de l’art. 5, al. 2 de la loi soit garantie en vertu de
-réglementations étrangères.
+titre indicatif comme tels et attirer l’attention des investisseurs sur la date de publication du prospectus simplifié définitif. Les exigences relatives au prospectus simplifié
+provisoire sont fixées conformément à l’al. 3.14
 
+9
+10
+11
+12
+13
+14
+
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
 Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
 
-Placements collectifs de capitaux. O
-
-Chapitre 2
-Art. 5
-
-951.311
-
-Placements collectifs
-Nombre minimal d’investisseurs
-(art. 7, al. 3, LPCC)
-
-1 Les placements collectifs ouverts à investisseur unique sont autorisés:
-
-a.
-
-si l’investisseur est une institution, auxiliaire ou non, de la prévoyance professionnelle au sens de l’art. 2, al. 2, let. a de la loi, une institution
-d’assurance vie soumise à surveillance ou une caisse indigène d’assurance
-sociale et de compensation exonérée de l’impôt;
-
-b.
-
-si les documents afférents selon l’art. 15, al. 1 de la loi indiquent que le cercle des investisseurs est restreint à l’investisseur visé à la let. a.
-
-2 La FINMA3 peut:
-
-a.
-
-étendre le champ d’application mentionné à l’al. 1, let. a;
-
-b.
-
-soumettre l’autorisation respectivement l’approbation du placement collectif
-à investisseur unique au respect de conditions supplémentaires.
-
-3 La société en commandite de placements collectifs doit compter au moins cinq
-
-commanditaires au plus tard un an après le lancement.
-Art. 6
-
-Investisseurs qualifiés
-(art. 10, al. 3, let. e, et al. 4, LPCC)
-
-1 Est considéré comme un particulier fortuné celui qui confirme par écrit, à un
-
-intermédiaire financier soumis à surveillance visé à l’art. 10, al. 3, let. a et b de la loi
-ou à un gestionnaire indépendant au sens de l’al. 2, qu’il dispose directement ou
-indirectement, au moment de son acquisition, de placements financiers d’au moins
-2 millions de francs.
-2 Les investisseurs qui ont conclu un contrat écrit de gestion de fortune avec un
-
-gestionnaire indépendant sont réputés qualifiés:
-
-3
-
-4
-
-a.
-
-si le gestionnaire est soumis à la loi du 10 octobre 1997 sur le blanchiment
-d’argent (LBA)4 en qualité d’intermédiaire financier (art. 2, al. 3, let. e,
-LBA);
-
-b.
-
-si le gestionnaire est soumis aux règles de conduite édictées par une organisation professionnelle qui sont reconnues comme exigences minimales par la
-FINMA, et
-
-c.
-
-si le contrat de gestion de fortune est conforme aux directives reconnues
-d’une organisation professionnelle.
-
-Nouvelle expression selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363). Il a été tenu
-compte de cette mod. dans tout le texte.
-RS 955.0
-
-3
+5
 
 951.311
 
 Instituts de crédit
 
+Chapitre 2
+
+Placements collectifs
+
+Art. 515
+
+Définition des placements collectifs
+(art. 7, al. 3 et 4, LPCC)
+
+1 Sont considérés comme placements collectifs, quelle que soit leur forme juridique,
+
+des apports constitués par au moins deux investisseurs indépendants pour être investis en commun et être administrés par des tiers.
+2 Des investisseurs sont indépendants lorsqu’ils apportent des avoirs gérés distinc-
+
+tement d’un point de vue juridique et de faits.
+3 L’exigence relative à l’indépendance des avoirs au sens de l’al. 2 ne s’applique pas
+
+pour les sociétés du même groupe d’entreprises au sens de l’art. 1b, al. 4.
+4 La fortune d’un placement collectif peut être constituée par un seul investisseur
+
+(fonds à investisseur unique) s’il s’agit d’un investisseur au sens de l’art. 10, al. 3,
+let. b ou c de la loi.
+5 La restriction du cercle des investisseurs à l’investisseur visé à l’al. 4 doit être
+
+mentionnée dans les documents déterminants d’après l’art. 15, al. 1 de la loi.
+Art. 616
+
+Investisseurs qualifiés
+(art. 10, al. 3bis et 3ter, LPCC)
+
+1 Est considérée comme un particulier fortuné au sens de l’art. 10, al. 3bis de la loi
+
+toute personne physique qui remplit une des conditions suivantes au moment de
+l’acquisition de placements collectifs:
+a.
+
+l’investisseur prouve qu’il dispose:
+1. des connaissances nécessaires pour comprendre les risques des placements du fait de sa formation personnelle et de son expérience professionnelle ou d’une expérience comparable dans le secteur financier, et
+2. d’une fortune d’au moins 500 000 francs;
+
+b.
+
+l’investisseur confirme par écrit qu’il dispose d’une fortune d’au moins
+5 millions de francs suisses.
+
+2 La fortune au sens de l’al. 1 englobe les placements financiers dont l’investisseur
+
+détient directement ou indirectement la propriété comme, notamment:
+
+15
+16
+
+6
+
+a.
+
+des avoirs en banque (à vue ou à terme);
+
+b.
+
+des dépôts fiduciaires;
+
+c.
+
+des valeurs mobilières (placements collectifs et produits structurés compris);
+
+d.
+
+des dérivés;
+
+e.
+
+des métaux précieux;
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+Placements collectifs de capitaux. O
+
+f.
+
+951.311
+
+des assurances vie ayant une valeur de rachat.
+
+3 Ne sont notamment pas considérés comme des placements financiers au sens de
+
+l’al. 2 les placements directs dans l’immobilier et les prétentions en matière
+d’assurances sociales ainsi que les avoirs de la prévoyance professionnelle.
+4 La fortune au sens de l’al. 1, let. b peut comprendre des valeurs patrimoniales
+
+immobilières s’élevant à un maximum de 2 millions de francs, à comptabiliser à leur
+valeur nette. La valeur nette se calcule sur la base de la valeur vénale, déduction
+faite de toutes les dettes grevant le bien immobilier.
+5 L’investisseur doit prouver qu’il détient la fortune visée à l’al. 1 au moment de
+
+l’acquisition.
+Art. 6a17
+
+Déclaration écrite
+(art. 10, al. 3bis et 3ter, LPCC)
+
+1 Les particuliers fortunés qui souhaitent être considérés comme des investisseurs
+
+qualifiés au sens de l’art. 10, al. 3bis de la loi doivent le confirmer par écrit.
+2 L’intermédiaire financier et le gestionnaire indépendant:
+
+a.
+
+informent les investisseurs au sens de l’art. 10, al. 3ter de la loi qu’ils sont
+considérés comme des investisseurs qualifiés;
+
+b.
+
+les éclairent sur les risques qui en découlent; et
+
+c.
+
+leur signalent qu’ils peuvent déclarer par écrit ne pas vouloir être considérés
+comme des investisseurs qualifiés.
+
 Chapitre 3
 Section 1
+Art. 7
 
 Autorisation et approbation
 Généralités
-
-Art. 7
-
 Documents d’autorisation
 (art. 13 et 14, LPCC)
 
 Quiconque requiert une autorisation en vertu de l’art. 13 de la loi doit soumettre les
 documents suivants à la FINMA:
+
+17
+
 a.
 
 les statuts et le règlement d’organisation s’il s’agit d’une direction, d’une
@@ -247,50 +508,40 @@ c.
 les documents d’organisation pertinents s’il s’agit d’un gestionnaire, d’un
 représentant de placements collectifs étrangers ou d’un distributeur.
 
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+7
+
+951.311
 Art. 8
 
-Dérogations à l’obligation d’obtenir une autorisation
-(art. 13, al. 3, et 19, al. 4, LPCC)
+Instituts de crédit
 
-1 Le titulaire d’une autorisation en tant que direction, banque au sens de la loi fédé-
+Dispense de l’obligation d’obtenir une autorisation18
+(art. 13, al. 3, LPCC)
 
-rale du 8 novembre 1934 sur les banques et les caisses d’épargne (loi sur les banques)5, négociant en valeurs mobilières au sens de la loi du 24 mars 1995 sur les
-bourses6 ou entreprise d’assurance au sens de la loi du 17 décembre 2004 sur la
-surveillance des assurances7 est libéré de l’obligation d’obtenir une autorisation pour
-gestionnaire, représentant de placements collectifs étrangers ou distributeur.
-2 Le titulaire d’une autorisation en tant que gestionnaire est libéré de l’obligation
+1 Le titulaire d’une autorisation en tant que banque au sens de la loi du 8 novembre
 
-d’obtenir une autorisation pour représentant de placements collectifs étrangers ou
-pour distributeur.
-3 La Poste Suisse et les représentants de placements collectifs étrangers sont libérés
-de l’obligation d’obtenir une autorisation pour distributeur.
+1934 sur les banques19, le négociant en valeurs mobilières au sens de la loi du
+24 mars 1995 sur les bourses20, ou l’entreprise d’assurance au sens de la loi du
+17 décembre 2004 sur la surveillance des assurances21 sont libérés de l’obligation
+d’obtenir une autorisation pour gestionnaire de placements collectifs ou pour distributeur.22
+1bis Le titulaire d’une autorisation en tant que direction est libéré de l’obligation
+
+d’obtenir une autorisation pour gestionnaire de placements collectifs, pour distributeur ou pour représentant de placements collectifs étrangers.23
+2 Le titulaire d’une autorisation en tant que gestionnaire de placements collectifs est
+
+libéré de l’obligation d’obtenir une autorisation pour distributeur.24
+3 Les représentants de placements collectifs étrangers sont libérés de l’obligation
+
+d’obtenir une autorisation pour distributeur.25
 4 Les agents d’entreprises d’assurance qui, en vertu d’un contrat d’agence, sont en
 
 droit et en fait intégrés dans l’organisation de l’entreprise d’assurance, n’ont pas
 l’obligation d’obtenir une autorisation pour distributeur. La FINMA règle les modalités.
-Art. 9
-
-Gestionnaires de placements collectifs étrangers
-(art. 13, al. 4, LPCC)
-
-Les dispositions du présent chapitre s’appliquent par analogie aux gestionnaires de
-placements collectifs étrangers qui requièrent une autorisation de la FINMA.
-
-5
-6
-7
-
-4
-
-RS 952.0
-RS 954.1
-RS 961.01
-
-Placements collectifs de capitaux. O
-
+Art. 926
 Art. 10
-
-951.311
 
 Bonne réputation, garantie et qualification professionnelle
 (art. 14, al. 1, let. a, LPCC)
@@ -304,6 +555,38 @@ qualifiées pour exercer l’activité prévue.
 2 La FINMA fixe les exigences inhérentes à la preuve d’une bonne réputation, de la
 
 garantie d’une activité irréprochable et des qualifications professionnelles nécessaires.
+
+18
+19
+20
+21
+22
+23
+24
+25
+26
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+RS 952.0
+RS 954.1
+RS 961.01
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Abrogé par le ch. I de l’O du 13 fév. 2013, avec effet au 1er mars 2013 (RO 2013 607).
+
+Placements collectifs de capitaux. O
+
+951.311
+
 3 Pour fixer les exigences à remplir, elle tient compte, entre autres, de l’activité
 
 prévue auprès du titulaire et du type de placements envisagés.
@@ -330,9 +613,7 @@ assumer la responsabilité.
 2 Les personnes autorisées à signer au nom du titulaire signent collectivement à
 
 deux.
-3 Le titulaire garantit une organisation appropriée et adéquate, en particulier dans les
-
-domaines de la gestion des risques, du système de contrôle interne (SCI) et du compliance. Il est tenu de la décrire dans un règlement d’organisation.
+3 Le titulaire est tenu de décrire son organisation dans un règlement d’organisation.27
 4 Il emploie du personnel qualifié, jouissant des compétences requises dans son
 
 domaine d’activité.
@@ -341,19 +622,77 @@ domaine d’activité.
 révision interne.
 6 Si les circonstances le justifient, elle peut prévoir des dérogations à ces exigences.
 
+Art. 12a28
+
+Gestion des risques, système de contrôle interne et mise
+en conformité (compliance)
+(art. 14, al. 1ter, LPCC)
+
+1 Le titulaire doit garantir une gestion des risques appropriée et adéquate, un système
+
+de contrôle interne (SCI), ainsi qu’une mise en conformité qui couvrent l’ensemble
+de ses activités.
+2 La gestion des risques doit être organisée de sorte que les risques principaux puis-
+
+sent être détectés, évalués, suivis et surveillés de manière suffisante.
+3 Le titulaire opère une séparation du point de vue fonctionnel et hiérarchique entre
+
+ses activités en matière de gestion des risques, de contrôle interne et de mise en
+conformité et ses activités opérationnelles, en particulier les activités liées aux
+décisions d’investissement (gestion de portefeuille).
+
+27
+28
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+9
+
+951.311
+
+Instituts de crédit
+
+4 La FINMA peut accorder des dérogations à ces exigences si les circonstances le
+
+justifient.
 Art. 13
 
 Garanties financières
 (art. 14, al. 1, let. d, LPCC)
 
 Les garanties financières sont suffisantes dès lors que le titulaire observe les dispositions déterminantes relatives au capital ou à l’apport minimal.
+Art. 13a29
 
-5
+Documents de placements collectifs étrangers
+(art. 15, al. 1, let. e, LPCC)
 
-951.311
+Pour les placements collectifs étrangers, les documents suivants doivent être soumis
+à l’approbation de la FINMA:
+a.
+
+le prospectus;
+
+b.
+
+le prospectus simplifié ou les informations clés pour l’investisseur;
+
+c.
+
+le contrat de placement collectif des placements collectifs contractuels;
+
+d.
+
+les statuts et le règlement de placement ou le contrat de société des placements collectifs organisés selon le droit des sociétés;
+
+e.
+
+les autres documents qui seraient nécessaires pour une approbation selon le
+droit étranger applicable et qui correspondent à ceux à fournir pour les placements collectifs suisses conformément à l’art. 15 al. 1 de la loi.
+
 Art. 14
-
-Instituts de crédit
 
 Modification de l’organisation et des documents
 (art. 16 LPCC)
@@ -371,9 +710,28 @@ des documents correspondants de placements collectifs étrangers;
 b.
 
 de la modification du montant de la commandite dans le contrat de société
-de la société en commandite de placements collectifs.
+de la société en commandite de placements collectifs;
+
+c.30 des modifications des documents d’un placement collectif suisse soumis à
+approbation et qui concernent exclusivement des dispositions relatives à des
+restrictions de vente ou de distribution et qui sont exigés en vertu de législations étrangères, de traités internationaux, de conventions internationales ou
+prudentielles et d’actes comparables.
+
+29
+30
+
+10
+
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Introduite par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+Placements collectifs de capitaux. O
 
 Art. 15
+
+951.311
 
 Obligations d’annoncer
 (art. 16 LPCC)
@@ -415,33 +773,41 @@ la non-observation des exigences minimales.
 2 La banque dépositaire annonce le changement des personnes responsables des
 
 tâches relevant de cette dernière (art. 72, al. 2, LPCC);
-3 Les modifications du prospectus et du prospectus simplifié d’un fonds de place-
+3 Les modifications du prospectus, du prospectus simplifié ou des informations clés
 
-ment, d’une SICAV, d’une société en commandite de placements collectifs ou d’une
-SICAF doivent également être annoncées.
-4 Les représentants de placements collectifs étrangers doivent en outre annoncer:
+pour les investisseurs d’un fonds de placement, d’une SICAV, d’une société en
+commandite de placements collectifs ou d’une SICAF doivent également être
+annoncées.31
+4 Les représentants de placements collectifs étrangers qui ne sont pas exclusivement
 
-a.8 les mesures prononcées par une autorité de surveillance étrangère contre le
+distribués auprès d’investisseurs qualifiés doivent en outre annoncer:32
+a.33 les mesures prononcées par une autorité de surveillance étrangère contre le
 placement collectif, notamment le retrait de l’autorisation;
-8
+b.34 les modifications des documents de placements collectifs étrangers visés à
+l’art. 13a;
+c.35 …
 
-6
+31
+32
+33
+34
+35
 
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
 Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Abrogée par le ch. I de l’O du 13 fév. 2013, avec effet au 1er mars 2013 (RO 2013 607).
 
-Placements collectifs de capitaux. O
+11
 
 951.311
 
-b.
-
-les modifications des documents des placements collectifs étrangers visés à
-l’art. 15, al. 1, let. e, de la loi;
-
-c.
-
-la résiliation de contrats de représentation.
+Instituts de crédit
 
 5 L’annonce doit être effectuée sans délai à la FINMA. Celle-ci constate la confor-
 
@@ -508,13 +874,7 @@ autres fonds en placements alternatifs: huit semaines à compter de la réceptio
 
 la FINMA demande d’autres informations, le délai est suspendu entre le
 moment où elle fait sa demande et celui où elle reçoit les informations.
-
-7
-
-951.311
 Art. 18
-
-Instituts de crédit
 
 Modification ultérieure des documents
 (art. 17 LPCC)
@@ -523,6 +883,13 @@ Modification ultérieure des documents
 
 collectifs destinés à des investisseurs qualifiés dans les trois mois à compter de leur
 approbation simplifiée.
+
+12
+
+Placements collectifs de capitaux. O
+
+951.311
+
 2 Les investisseurs doivent:
 
 a.
@@ -536,33 +903,42 @@ ultérieurement.
 
 Section 2
 Conditions d’autorisation pour les gestionnaires de placements
-collectifs suisses
-Art. 19
+collectifs de capitaux organisés selon le droit suisse36
+Art. 1937
 
-Capital minimal et garantie
-(art. 14, al. 1, let. d, et 18, al. 3, LPCC)
+Capital minimal et prestation de garantie
+(art. 14, al. 1, let. d, LPCC)
 
-1 Le gestionnaire doit disposer d’un capital minimal libéré en espèces s’élevant à
+1 Les gestionnaires de placements collectifs qui exercent exclusivement des tâches
 
-200 000 francs.
-2 La FINMA peut autoriser les personnes physiques et les sociétés de personnes à
+au sens de l’art. 18a, al. 1, 2 et 3, let. b à d de la loi, doivent disposer d’un capital
+minimal libéré en espèces s’élevant à 200 000 francs.
+2 Les gestionnaires de placements collectifs qui exercent des activités de fonds de
 
-fournir, au lieu du capital minimal, une garantie s’élevant au moins à 200 000 francs,
-par exemple sous la forme d’une garantie bancaire ou d’un versement en espèces sur
-un compte bancaire bloqué.
-3 Elle peut, pour de justes motifs, fixer un autre montant minimal.
-4 Le capital minimal doit être respecté en permanence.
+placement au sens de l’art. 18a, al. 3, let. a de la loi pour des placements collectifs
+étrangers doivent disposer d’un capital minimal libéré en espèces s’élevant à
+500 000 francs.
+3 La FINMA peut autoriser des sociétés de personnes à fournir, au lieu du capital
+
+minimal, une garantie sous la forme d’une garantie bancaire ou d’un versement en
+espèces sur un compte bancaire bloqué, correspondant au capital minimal fixé aux
+al. 1 et 2.
+4 Elle peut fixer un autre montant minimal dans des cas justifiés.
+5 Le capital minimal doit être maintenu en permanence.
 
 Art. 20
 
 Eléments de capital
-(art. 14, al. 1, let. d, et 18, al. 3, LPCC)
+(art. 14, al. 1, let. d, LPCC)38
 
 1 Le capital correspond, pour la société anonyme et la société en commandite par
 actions, au capital-actions et au capital-participation et, pour la société à responsabilité limitée, au capital social.
-2 Pour les personnes physiques et les sociétés de personnes, le capital correspond:
+2 Pour les sociétés de personnes, le capital correspond:39
 
-8
+36
+37
+38
+39
 
 a.
 
@@ -570,19 +946,29 @@ aux comptes de capital;
 
 b.
 
-à la commandite, et
+à la commandite; et
 
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+13
+
+951.311
 c.
+
+Instituts de crédit
 
 aux avoirs des associés indéfiniment responsables.
 
-Placements collectifs de capitaux. O
-
-951.311
-
 3 Les comptes de capital et les avoirs des associés indéfiniment responsables ne
 
-peuvent être imputés sur le capital que s’il ressort d’une déclaration écrite irrévocable déposée auprès d’une société d’audit9:10
+peuvent être imputés sur le capital que s’il ressort d’une déclaration écrite irrévocable déposée auprès d’une société d’audit40:41
 a.
 
 qu’en cas de liquidation, de faillite ou de procédure concordataire, ils seront
@@ -590,21 +976,32 @@ colloqués après les créances de tous les autres créanciers; et
 
 b.
 
-que le gestionnaire s’est engagé:
+que le gestionnaire de placements collectifs de capitaux s’est engagé:42
 1. à ne pas les compenser par ses propres créances, ni à les garantir par ses
 propres valeurs patrimoniales,
 2. à ne pas réduire les éléments de capital visés à l’al. 2, let. a et c,
 au-dessous du capital minimal sans l’accord préalable de la société
 d’audit.
 
-Art. 21
+Art. 2143
 
 Montant des fonds propres
-(art. 14, al. 1, let. d, LPCC)
 
-1 Les gestionnaires doivent disposer de fonds propres correspondant au minimum à
+1 Les fonds propres exigibles s’élèvent à:
 
-un quart des coûts fixes du dernier exercice comptable. Le montant maximal exigible est toutefois limité à 20 millions de francs.
+a.
+
+0,02 % de la part de la fortune totale administrée par le gestionnaire, qui
+excède 250 millions de francs;
+
+b.
+
+toujours au moins un quart des coûts fixes du dernier exercice comptable; et
+
+c.
+
+20 millions de francs au maximum.
+
 2 Sont considérés comme coûts fixes:
 
 a.
@@ -623,26 +1020,54 @@ d.
 
 les charges dues aux correctifs de valeur, aux provisions et aux pertes.
 
-3 La
+3 Les gestionnaires de placements collectifs doivent en outre:
 
-part des charges de personnel qui dépend exclusivement du résultat de
-l’exploitation ou ne peut faire l’objet d’aucune prétention est portée en déduction
-des charges visées à l’al. 2, let. a.
+a.
 
-4 Les fonds propres prescrits doivent être maintenus en permanence.
-5 Si les fonds propres sont insuffisants, le gestionnaire l’annonce immédiatement à la
+détenir des fonds propres supplémentaires s’élevant à 0,01 % de la fortune
+totale des placements collectifs qu’ils gèrent; ou
 
-FINMA.
+b.
+
+souscrire une assurance responsabilité civile professionnelle. La FINMA règle les modalités.
+
+4 La part des charges de personnel qui dépend exclusivement du résultat de l’exploi-
+
+tation ou ne peut faire l’objet d’aucune prétention est portée en déduction des charges visées à l’al. 2, let. a.
+40
+
+41
+42
+43
+
+14
+
+Nouvelle expression selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363). Il a été tenu
+compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
+(RO 2008 571).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+Placements collectifs de capitaux. O
+
+951.311
+
+5 Les fonds propres prescrits doivent être maintenus en permanence.
+6 Si les fonds propres sont insuffisants, le gestionnaire de placements collectifs
+
+l’annonce immédiatement à la FINMA.
+7 La FINMA peut décider des assouplissements si les circonstances le justifient.
+
 Art. 22
 
 Fonds propres pris en compte
 (art. 14, al. 1, let. d, LPCC)
 
 1 Les personnes morales peuvent imputer sur leurs fonds propres:
-
-9
-
-10
 
 a.
 
@@ -651,18 +1076,6 @@ le capital-actions et le capital-participation libérés pour les sociétés ano
 b.
 
 les réserves légales et autres réserves;
-
-Nouvelle expression selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363). Il a été tenu
-compte de cette mod. dans tout le texte.
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
-(RO 2008 571).
-
-9
-
-951.311
-
-Instituts de crédit
 
 c.
 
@@ -675,12 +1088,11 @@ distribution des bénéfices, dans la mesure où une revue succincte du boucleme
 
 e.
 
-les réserves latentes, à condition qu’elles soient attribuées à un compte spécial et reconnaissables comme fonds propres. Le rapport d’audit11 devra
+les réserves latentes, à condition qu’elles soient attribuées à un compte spécial et reconnaissables comme fonds propres. Le rapport d’audit44 devra
 confirmer qu’elles peuvent être prises en compte.
 
-2 Les personnes physiques et les sociétés de personnes peuvent imputer sur leurs
+2 Les sociétés de personnes peuvent imputer sur leurs fonds propres:45
 
-fonds propres:
 a.
 
 les comptes de capital;
@@ -697,11 +1109,16 @@ d.
 
 les avoirs des associés indéfiniment responsables, pour autant que les conditions prévues à l’art. 20, al. 3, soient remplies.
 
-3 Les gestionnaires peuvent également imputer sur leurs fonds propres les prêts qui
+3 Les gestionnaires de placements collectifs peuvent également imputer sur leurs
 
-leur sont accordés, y compris les emprunts obligataires d’une durée minimale de
-cinq ans, s’il ressort d’une déclaration écrite irrévocable déposée auprès d’une
-société d’audit:
+fonds propres les prêts qui leur sont accordés, y compris les emprunts obligataires
+d’une durée minimale de cinq ans, s’il ressort d’une déclaration écrite irrévocable
+déposée auprès d’une société d’audit:46
+
+44
+45
+46
+
 a.
 
 qu’en cas de liquidation, de faillite ou de procédure concordataire, ces
@@ -712,6 +1129,19 @@ b.
 que le gestionnaire s’est engagé à ne pas compenser les prêts par ses propres
 créances, ni à les garantir par ses propres valeurs patrimoniales.
 
+Nouvelle expression selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+15
+
+951.311
+
+Instituts de crédit
+
 4 Les fonds propres cumulés visés aux al. 1 et 2 doivent constituer au moins 50 % de
 
 la totalité des fonds propres exigibles.
@@ -721,11 +1151,6 @@ Déductions lors du calcul des fonds propres
 (art. 14, al. 1, let. d, LPCC)
 
 Doivent être déduits lors du calcul des fonds propres:
-
-11
-
-10
-
 a.
 
 la perte reportée et la perte de l’exercice en cours;
@@ -745,13 +1170,6 @@ d.
 les valeurs immatérielles (y compris les frais de fondation et d’organisation,
 ainsi que le Goodwill), à l’exception des logiciels;
 
-Nouvelle expression selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-
-Placements collectifs de capitaux. O
-
-951.311
-
 e.
 
 pour les sociétés anonymes et les sociétés en commandite de placements collectifs, les actions détenues par la société à ses risques et périls;
@@ -769,12 +1187,14 @@ une consolidation au sens de l’art. 29.
 Art. 24
 
 Délimitation du domaine d’activité
-(art. 18, al. 3, LPCC)
+(art. 14, al. 1, let. c, LPCC)47
 
-1 Les gestionnaires doivent définir de façon précise le champ et le rayon géographi-
+1 Les
 
-que de leurs activités dans leurs statuts, leurs contrats de société ou leurs règlements
-d’organisation.
+gestionnaires de placements collectifs doivent définir de façon précise le
+champ et le rayon géographique de leurs activités dans leurs statuts, leurs contrats de
+société ou leurs règlements d’organisation.48
+
 2 S’ils envisagent d’exploiter une filiale, une succursale ou une représentation à
 
 l’étranger, les gestionnaires communiquent à la FINMA toutes les informations
@@ -800,56 +1220,270 @@ domicile.
 3 Ils annoncent immédiatement à la FINMA tout changement majeur concernant
 leurs filiales, succursales ou représentations à l’étranger.
 
-Art. 25
+47
+48
 
-Convention
-(art. 18, al. 3, LPCC)
+16
 
-Les gestionnaires sont tenus de conclure avec leur clientèle une convention écrite
-réglant les droits et les obligations des parties ainsi que les autres points essentiels.
-Art. 26
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
 
-Délégation d’activités
-(art. 18, al. 3, LPCC)
+Placements collectifs de capitaux. O
 
-1 Les gestionnaires peuvent déléguer des tâches pour autant que ce soit dans l’intérêt
-
-d’une gestion appropriée.
-2 Ils mandatent uniquement des personnes qualifiées pour garantir une exécution
-
-irréprochable des tâches déléguées; ils assurent en outre l’instruction et la surveillance de ces personnes et contrôlent l’exécution du mandat.
-Art. 27
-
-Directives d’organisations professionnelles
-(art. 14, al. 2, et 18, al. 3, LPCC)
-
-La FINMA peut subordonner l’octroi de l’autorisation au respect, par le gestionnaire, de règles de conduite d’organisations professionnelles.
-11
+Art. 24a49
 
 951.311
-Art. 28
 
-Instituts de crédit
+Tâches
+(art. 18a LPCC)
+
+Outre les tâches visées à l’art. 18a de la loi, les gestionnaires de placements collectifs peuvent fournir des prestations et exercer des activités administratives telles que
+l’acceptation et la transmission d’ordres portant sur des instruments financiers au
+nom et pour le compte de clients.
+Art. 2550
+
+Convention
+(art. 14, al. 1, let. c, LPCC)
+
+Les gestionnaires de placements collectifs sont tenus de conclure avec leur clientèle
+une convention écrite réglant les droits et les obligations des parties, ainsi que les
+autres points essentiels.
+Art. 2651
+
+Délégation de tâches
+(art. 18b LPCC)
+
+Les gestionnaires de placements collectifs qui assurent la gestion du portefeuille et
+des risques de placements collectifs ne peuvent pas déléguer ces tâches à d’autres
+entreprises dont les intérêts pourraient entrer en conflit avec ceux des investisseurs
+ou des gestionnaires de placements collectifs eux-mêmes.
+Art. 2752
+
+Directives d’organisations professionnelles
+(art. 14, al. 2, LPCC)
+
+La FINMA peut subordonner l’octroi de l’autorisation au respect, par le gestionnaire
+de placements collectifs, de règles de conduite émanant d’organisations professionnelles.
+Art. 2853
 
 Etablissement des comptes
-(art. 18, al. 3, LPCC)
+(art. 14, al. 1ter, LPCC)
 
 1 Les
 
-dispositions du code des obligations (CO)12 régissant l’établissement des
-comptes de la société anonyme s’appliquent aux gestionnaires, quelle que soit leur
-forme juridique.
+dispositions du Code des obligations (CO)54 régissant l’établissement des
+comptes de la société anonyme s’appliquent aux gestionnaires de placements collectifs, quelle que soit leur forme juridique.
+2 Si les gestionnaires de placements collectifs sont soumis à des prescriptions comp-
 
-2 Si les gestionnaires sont soumis à des prescriptions comptables plus strictes pré-
+tables plus strictes prévues par une législation spéciale, celles-ci priment.
 
-vues par une législation spéciale, celles-ci priment.
-Art. 29
+49
+50
+51
+52
+53
+54
 
-Consolidation
-(art. 18, al. 3, LPCC)
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+RS 220
 
-La FINMA peut déclarer les dispositions de la loi sur les banques13 régissant les
-groupes financiers et les conglomérats financiers applicables par analogie.
+17
+
+951.311
+
+Instituts de crédit
+
+Art. 2955
+
+Section 2a56
+Conditions d’autorisation applicables aux gestionnaires de placements
+collectifs organisés selon un droit étranger
+Art. 29a
+
+Gestionnaires étrangers de placements collectifs
+(art. 18, al. 1, let. c, LPCC)
+
+1 On
+
+entend par gestionnaire étranger de placements collectifs toute entreprise
+organisée selon un droit étranger:
+a.
+
+qui est titulaire, à l’étranger, d’une autorisation en tant que gestionnaire de
+placements collectifs;
+
+b.
+
+dont la raison de commerce, la description du but commercial ou les documents commerciaux comprennent le terme de «gestionnaire de placements
+collectifs» ou une expression indiquant la pratique de la gestion de placements collectifs; ou
+
+c.
+
+qui pratique la gestion de fortune au sens de la législation sur les placements
+collectifs de capitaux.
+
+2 Si la direction effective du gestionnaire étranger de placements collectifs se situe
+
+en Suisse ou si celui-ci exerce son activité exclusivement ou de manière prépondérante en Suisse ou depuis la Suisse, il doit être organisé selon le droit suisse. De
+plus, il est soumis aux dispositions légales applicables aux gestionnaires suisses de
+placements collectifs suisses.
+Art. 29b
+
+Obligation d’obtenir une autorisation et conditions d’octroi
+de l’autorisation
+(art. 2, al. 1, let. c, 13, al. 2, let. f, 14 et 18 LPCC)
+
+1 Le gestionnaire étranger de placements collectifs doit requérir l’autorisation de la
+
+FINMA s’il occupe en Suisse des personnes qui pratiquent pour lui, durablement et
+à titre professionnel, en Suisse ou depuis la Suisse, la gestion de fortune au sens de
+la législation sur les placements collectifs de capitaux (succursale).
+2 La FINMA autorise le gestionnaire étranger de placements collectifs à ouvrir une
+
+succursale:
+
+55
+56
+
+18
+
+a.
+
+si le gestionnaire étranger dispose d’une organisation et de moyens financiers suffisants ainsi que du personnel qualifié pour exploiter une succursale
+en Suisse;
+
+b.
+
+si le gestionnaire étranger est soumis à une surveillance appropriée qui
+englobe la succursale;
+
+Abrogé par le ch. I de l’O du 13 fév. 2013, avec effet au 1er mars 2013 (RO 2013 607).
+Introduite par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+Placements collectifs de capitaux. O
+
+951.311
+
+c.
+
+si les autorités de surveillance étrangères compétentes ne formulent aucune
+objection à l’égard de l’ouverture d’une succursale;
+
+d.
+
+si les autorités de surveillance étrangères compétentes ont conclu une
+convention de coopération et d’échange de renseignements avec la FINMA;
+
+e.
+
+si les autorités de surveillance étrangères compétentes s’engagent à informer
+immédiatement la FINMA s’il survient des événements de nature à mettre
+sérieusement en danger les intérêts des clients, leurs valeurs patrimoniales
+ou les placements collectifs gérés par le gestionnaire étranger;
+
+f.
+
+si la succursale remplit les conditions d’autorisation selon l’art. 14, al. 1,
+let. a à c, et al. 2, de la loi ainsi que selon les art. 10 ss de la présente ordonnance et dispose d’un règlement définissant exactement son champ d’activité
+et prévoyant une organisation correspondant à cette activité; et
+
+g.
+
+si le gestionnaire étranger de placements collectifs apporte la preuve que la
+raison de commerce de la succursale peut être inscrite au registre du commerce.
+
+3 Si le gestionnaire étranger de placements collectifs fait partie d’un groupe exerçant
+
+une activité dans le domaine financier, la FINMA peut, sous réserve de l’art. 18,
+al. 2 de la loi, subordonner l’octroi de l’autorisation à la condition que le gestionnaire soit soumis à une surveillance des autorités étrangères compétentes sur une base
+consolidée appropriée.
+4 La FINMA peut obliger une succursale à fournir des sûretés lorsque la protection
+
+des clients l’exige.
+5 Le gestionnaire étranger de placements collectifs ne peut requérir l’inscription de
+
+la succursale au registre du commerce qu’après avoir obtenu l’autorisation de la
+FINMA pour ouvrir ladite succursale.
+Art. 29c
+
+Succursales multiples
+(art. 18, al. 1, let. c, LPCC)
+
+1 Lorsqu’un gestionnaire étranger de placements collectifs ouvre plusieurs succursa-
+
+les en Suisse, il doit:
+a.
+
+requérir une autorisation pour chacune d’entre elles;
+
+b.
+
+désigner la succursale responsable des contacts avec la FINMA.
+
+2 Les succursales doivent respecter collectivement les prescriptions de la loi et de la
+
+présente ordonnance. Un seul rapport d’audit suffit.
+Art. 29d
+
+Comptes annuels et clôtures intermédiaires de la succursale
+
+1 La succursale peut établir ses comptes annuels et ses clôtures intermédiaires selon
+
+les prescriptions applicables aux gestionnaires étrangers de placements collectifs,
+pour autant que ces prescriptions soient conformes aux normes internationales en
+matière d’établissement des comptes.
+2 La succursale doit présenter séparément ses créances et ses engagements:
+
+19
+
+951.311
+
+Instituts de crédit
+
+a.
+
+envers le gestionnaire étranger de placements collectifs;
+
+b.
+
+envers les entreprises ou les sociétés immobilières actives dans le domaine
+financier ou les sociétés immobilières:
+1. lorsque le gestionnaire étranger de placements collectifs forme avec elles une unité économique, ou
+2. lorsqu’il y a lieu de supposer qu’il est tenu, en vertu du droit ou de fait,
+d’apporter son soutien à une telle entreprise ou société.
+
+3 L’al. 2 s’applique aussi aux opérations hors bilan.
+4 La
+
+succursale remet ses comptes annuels et ses clôtures intermédiaires à la
+FINMA. Elle n’est pas tenue de les publier.
+Art. 29e
+
+Rapport d’audit
+
+1 La société d’audit rédige son rapport dans une langue officielle suisse et le remet
+
+au gérant responsable de la succursale et à la FINMA.
+2 La succursale transmet le rapport d’audit à l’organe du gestionnaire étranger de
+
+placements collectifs responsable de l’activité de la succursale.
+Art. 29f
+
+Dissolution d’une succursale
+
+Le gestionnaire étranger de placements collectifs qui souhaite dissoudre une succursale demande préalablement l’autorisation à la FINMA.
 
 Section 3
 
@@ -860,9 +1494,14 @@ Art. 30
 Conditions d’autorisation
 (art. 3 et 19, al. 2, LPCC)
 
-1 La FINMA délivre l’autorisation de proposer ou de distribuer au public des parts
+1 La FINMA ne délivre l’autorisation de distribuer des parts d’un placement collectif
 
-d’un placement collectif à une personne physique, si celle-ci peut se prévaloir:
+à une personne physique que si celle-ci peut se prévaloir:57
+
+57
+
+20
+
 a.
 
 d’une assurance responsabilité professionnelle adaptée à ses activités de distributeur, prévoyant une somme de couverture d’au moins 250 000 francs,
@@ -870,13 +1509,20 @@ ou du dépôt d’une caution appropriée du même montant;
 
 b.
 
-de méthodes de distribution fiables, et
+de méthodes de distribution fiables; et
 
 c.
 
 d’un contrat de distribution écrit la liant à la direction, à la SICAV, à la
 société en commandite de placements collectifs ou à la SICAF respectivement au représentant d’un placement collectif étranger, lequel contrat lui
 interdit formellement d’accepter des versements en vue d’acquérir des parts.
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+Placements collectifs de capitaux. O
+
+951.311
 
 2 Elle délivre l’autorisation aux personnes morales et aux sociétés de personnes qui
 
@@ -885,21 +1531,24 @@ remplissent les conditions énoncées à l’al. 1.
 3 Elle peut en outre subordonner l’octroi de l’autorisation à l’assujettissement du
 
 distributeur aux directives correspondantes d’une organisation professionnelle.
+Art. 30a58
 
-12
-13
+Distribution par des intermédiaires financiers
+(Art. 19, al. 1bis, LPCC)
 
-12
+1 Un intermédiaire financier ne peut distribuer des placements collectifs étrangers à
 
-RS 220
-RS 952.0
+des investisseurs qualifiés en Suisse que s’il est autorisé, dans son pays de domicile,
+à distribuer des placements collectifs et conclut avec un représentant un contrat de
+distribution écrit de droit suisse au sens de l’art. 131a.
+2 Le
 
-Placements collectifs de capitaux. O
+contrat de distribution oblige l’intermédiaire financier à n’utiliser que des
+documents du placement collectif indiquant le représentant, le service de paiement et
+le for.
 
 Chapitre 4
 Art. 31
-
-951.311
 
 Règles de conduite
 Devoir de fidélité
@@ -918,23 +1567,38 @@ peut être perçu.
 4 Les titulaires ne peuvent percevoir aucune commission d’émission ou de rachat,
 
 s’ils acquièrent des fonds cibles:
+
+58
+59
+
 a.
 
-gérés directement ou indirectement par eux-mêmes, ou
+gérés directement ou indirectement par eux-mêmes; ou
 
 b.
 
 gérés par une société à laquelle ils sont liés:
 1. dans le cadre d’une communauté de gestion,
 2. dans le cadre d’une communauté de contrôle, ou
-3. par une importante participation directe ou indirecte.14
+3. par une importante participation directe ou indirecte.59
+
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 28 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 719).
+
+21
+
+951.311
+
+Instituts de crédit
 
 5 L’art. 73, al. 4, s’applique par analogie à la perception d’une commission de ges-
 
-tion en cas de placements dans des fonds cibles selon l’al. 4.15
+tion en cas de placements dans des fonds cibles selon l’al. 4.60
 6 L’autorité de surveillance règle les modalités. Elle peut déclarer les al. 4 et 5
 
-applicables à d’autres produits.16
+applicables à d’autres produits.61
 Art. 32
 
 Devoir de fidélité spécial dans le cas de placements immobiliers
@@ -953,26 +1617,84 @@ règlement et adresse le cas échéant un rapport au titulaire et à la sociét�
 3 Si des placements immobiliers d’un placement collectif sont transférés à un autre
 
 placement collectif géré par le même titulaire ou par un titulaire proche de ce dernier, aucune commission d’achat ou de vente n’est perçue.
-14
-15
-16
+4 Les prestations fournies par les sociétés immobilières aux membres de leur admi-
 
-Nouvelle teneur selon le ch. I de l’O du 28 janv. 2009, en vigueur depuis le 1er mars 2009
-(RO 2009 719).
+nistration, à la direction des affaires et au personnel sont imputées sur la rémunération à laquelle la direction et la SICAV ont droit en vertu du règlement.
+Art. 32a62
+
+Exceptions à l’interdiction d’effectuer des transactions
+avec des personnes proches
+(art. 63, al. 3 et 4 LPCC)
+
+1 En vertu de l’art. 63, al. 4, de la loi, la FINMA peut, pour de justes motifs, autori-
+
+ser des dérogations à l’interdiction d’effectuer des transactions avec les personnes
+proches visées à l’art. 63, al. 2 et 3, de la loi, lorsque:
+a.
+
+les documents afférents au placement collectif prévoient cette possibilité;
+
+b.
+
+la dérogation est dans l’intérêt des investisseurs;
+
+c.
+
+en sus de l’estimation des experts permanents du fonds immobilier, un
+expert selon l’art. 64, al. 1, de la loi, indépendant des experts du fonds et de
+leur employeur, de la direction ou de la SICAV ainsi que de la banque dépositaire, confirme que le prix d’achat et le prix de vente de la valeur immobilière, de même que les frais de transaction, sont conformes au marché.
+
+2 Au terme de la transaction, la direction ou la SICAV établit un rapport contenant:
+
+a.
+
+60
+61
+62
+
+22
+
+des indications concernant les différentes valeurs immobilières reprises ou
+cédées et leur valeur à la date de référence de la reprise ou de la cession;
 Nouvelle teneur selon le ch. I de l’O du 28 janv. 2009, en vigueur depuis le 1er mars 2009
 (RO 2009 719).
 Introduit par le ch. I de l’O du 28 janv. 2009, en vigueur depuis le 1er mars 2009
 (RO 2009 719).
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
 
-13
+Placements collectifs de capitaux. O
 
 951.311
 
-Instituts de crédit
+b.
 
-4 Les prestations fournies par les sociétés immobilières aux membres de leur admi-
+les rapports d’estimation des experts permanents;
 
-nistration, à la direction des affaires et au personnel sont imputées sur la rémunération à laquelle la direction et la SICAV ont droit en vertu du règlement.
+c.
+
+le rapport sur la conformité au marché du prix d’achat ou du prix de vente
+établis par les experts selon l’al. 1, let. c.
+
+3 La société d’audit confirme à la direction du fonds ou à la SICAV, dans le cadre de
+
+sa révision, que le devoir de fidélité spécial dans le cas de placements immobiliers
+est respecté.
+4 Le rapport annuel du placement collectif mentionne les transactions autorisées
+
+avec des personnes proches.
+5 La FINMA ne peut pas accorder de dérogations à l’interdiction d’effectuer des
+
+transactions avec des personnes proches pour les valeurs immobilières qui ont fait
+l’objet de projets de construction à la demande de la direction, de la SICAV ou de
+personnes qui leur sont proches.
+Art. 32b63
+
+Conflits d’intérêts
+(art. 20, al. 1, let. a, LPCC)
+
+Les titulaires d’une autorisation sont tenus de prendre des mesures organisationnelles et administratives efficaces servant à identifier, prévenir, régler et surveiller les
+conflits d’intérêts, afin d’empêcher ceux-ci de porter atteinte aux intérêts des investisseurs. Si un conflit d’intérêts ne peut pas être évité, il doit être porté à la connaissance des investisseurs.
 Art. 33
 
 Devoir de diligence
@@ -1002,10 +1724,26 @@ l’administration du placement collectif. Ils indiquent également l’utilisat
 commission de gestion ainsi que de la perception d’une éventuelle commission de
 performance (performance fee).
 
+63
+
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+23
+
+951.311
+
+Instituts de crédit
+
+2bis Le devoir d’information relatif aux indemnités de distribution s’applique à la
+nature et au montant de toutes les commissions et de tous les autres avantages pécuniaires destinés à rémunérer l’activité du distributeur.64
 3 Ils garantissent, en matière d’exercice des droits attachés à la qualité de sociétaire
 
 ou de créancier, la transparence qui permet aux investisseurs de reconstituer les
 modalités de cet exercice.
+4 La direction et le gestionnaire de placements collectifs qui achètent, pour le compte
+de clients, des parts d’un placement collectif qu’ils gèrent sont tenus d’informer les
+clients des prestations perçues à cet effet.65
 
 Titre 2
 Chapitre 1
@@ -1030,16 +1768,115 @@ francs.
 
 al. 2 et 3, la direction en informe immédiatement la FINMA.
 
-14
+Section 2
+
+Contrat de fonds de placement
+
+Art. 35a66
+
+Contenu minimal du contrat de fonds de placement
+(art. 26, al. 3, LPCC)
+
+1 Le contrat de fonds de placement contient en particulier les informations suivantes:
+
+a.
+
+64
+65
+66
+
+24
+
+la dénomination du placement collectif, la raison de commerce et le siège de
+la direction, de la banque dépositaire et du gestionnaire de placements collectifs;
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
 
 Placements collectifs de capitaux. O
 
-Section 2
-Art. 36
-
 951.311
 
-Contrat de fonds de placement
+b.
+
+le cercle des investisseurs;
+
+c.
+
+la politique de placement, les techniques de placement, la répartition des risques et les risques liés au placement;
+
+d.
+
+la subdivision en compartiments;
+
+e.
+
+les classes de parts;
+
+f.
+
+le droit des investisseurs de dénoncer le contrat;
+
+g.
+
+l’exercice annuel;
+
+h.
+
+le calcul de la valeur nette d’inventaire et des prix d’émission et de rachat;
+
+i.
+
+l’utilisation du bénéfice net et des gains en capitaux réalisés par l’aliénation
+d’avoirs et de droits;
+
+j.
+
+la nature, le montant et le mode de calcul de toutes les rémunérations, les
+commissions d’émission et de rachat ainsi que les frais accessoires pour
+l’achat et la vente des placements (courtages, honoraires, taxes) qui peuvent
+être débités de la fortune collective ou mis à la charge des investisseurs;
+
+k.
+
+la durée du contrat et les conditions de dissolution;
+
+l.
+
+les organes de publication;
+
+m. les conditions réglant le report du remboursement des parts ainsi que le
+rachat forcé;
+n.
+
+les adresses auxquelles le contrat de fonds de placement, le prospectus, les
+informations clés pour l’investisseur, le prospectus simplifié ainsi que les
+rapports annuels et semestriels peuvent être obtenus gratuitement;
+
+o.
+
+l’unité de compte;
+
+p.
+
+la restructuration.
+
+2 Lors de l’approbation du contrat du fonds de placement, la FINMA examine uni-
+
+quement les dispositions au sens de l’al. 1, let. a à g et contrôle leur conformité à la
+loi.
+3 Lors de l’approbation d’un fonds de placement contractuel, la FINMA examine, à
+la demande de la direction du fonds, toutes les dispositions du contrat du fonds de
+placement et contrôle leur conformité à la loi, si ce fonds est distribué à l’étranger et
+si le droit étranger l’exige.
+4 La FINMA peut modifier le contenu du contrat de fonds de placement compte tenu
+
+des développements internationaux.
+Art. 36
+
 Règles de placement
 (art. 26, al. 3, let. b, LPCC)
 
@@ -1051,7 +1888,12 @@ par type (droits de participation, créances, instruments financiers dérivés,
 immeubles d’habitation, immeubles à usage commercial, métaux précieux,
 produits de base, etc.);
 
+25
+
+951.311
 b.
+
+Instituts de crédit
 
 par pays, groupes de pays, secteurs économiques ou devises.
 
@@ -1062,110 +1904,177 @@ leurs évaluations.
 3 Le contrat de fonds de placement décrit les techniques et les instruments de place-
 
 ment autorisés.
-Art. 37
-
-Prix d’émission et de rachat; suppléments et déductions
-(art. 26, al. 3, let. c, LPCC)
-
-1 Le
-
-contrat de fonds de placement indique séparément les suppléments qui
-s’ajoutent à la valeur d’inventaire et les déductions dont celle-ci est diminuée, notamment:
-a.
-
-les rémunérations de la direction, de la banque dépositaire et de tiers pour la
-distribution du fonds dans le pays et à l’étranger;
-
-b.
-
-les frais accessoires forfaitaires d’achat et de vente de placements résultant
-de l’émission et du rachat de parts (art. 38, al. 2), s’ils sont mis à la charge
-de l’investisseur.
-
-2 Les frais accessoires ne peuvent être imputés à la fortune du fonds que si le contrat
-
-de fonds de placement le prévoit expressément.
-Art. 38
+Art. 3767
 
 Rémunérations et frais accessoires
-(art. 26, al. 3, let. e, LPCC)
+(art. 26, al. 3, LPCC)
 
-1 On entend en particulier par rémunérations:
-
-a.
-
-les commissions d’émission et de rachat;
-
-b.
-
-les commissions de gestion, y compris les commissions de performance;
-
-c.
-
-les frais spéciaux.
-
-2 On entend en particulier par frais accessoires:
+1 Peuvent être imputés à la fortune du fonds ou des compartiments:
 
 a.
 
-les courtages;
+la commission de gestion rémunérant l’activité de la direction;
 
 b.
 
-les émoluments;
+la commission de garde et les autres frais liés à la rémunération de l’activité
+de la banque dépositaire, y compris les frais de garde de la fortune du fonds
+par des tiers ou par des dépositaires centraux de titres;
 
 c.
 
-les frais de notaire;
+la commission de gestion et les éventuelles commissions de performance
+rémunérant le gestionnaire de placements collectifs;
 
 d.
 
-les droits de mutation pour les fonds immobiliers;
-
-15
-
-951.311
-
-Instituts de crédit
+les éventuelles commissions de distribution rémunérant l’activité du distributeur;
 
 e.
 
-les commissions de vente versées à des tiers;
+la totalité des frais accessoires énumérés à l’al. 2.
+
+2 Si le contrat de fonds de placement le prévoit expressément, les frais accessoires
+
+suivants peuvent être imputés à la fortune du fonds ou des compartiments:
+
+67
+
+26
+
+a.
+
+les frais d’achat et de vente de placements, notamment courtages usuels du
+marché, commissions, impôts et taxes, ainsi que les frais d’examen et de
+maintien des normes de qualité de placements physiques;
+
+b.
+
+les frais d’achat et de vente de placements immobiliers, notamment courtages usuels du marché, honoraires d’avocat et de notaire, droits de mutation;
+
+c.
+
+les taxes perçues par l’autorité de surveillance pour la constitution, la modification, la liquidation, la fusion ou le regroupement de fonds ou d’éventuels
+compartiments;
+
+d.
+
+les émoluments annuels de l’autorité de surveillance;
+
+e.
+
+les honoraires de la société d’audit pour la révision annuelle et pour les attestations délivrées en relation avec la constitution, la modification, la liquidation, la fusion ou le regroupement de fonds ou d’éventuels compartiments;
 
 f.
 
-les taxes;
+les honoraires de conseillers juridiques et fiscaux en relation avec la constitution, la modification, la liquidation, la fusion ou le regroupement de fonds
+ou de leurs éventuels compartiments, ainsi qu’avec la défense générale des
+intérêts du fonds et de ses investisseurs;
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+Placements collectifs de capitaux. O
+
+951.311
 
 g.
 
-les autres frais ne résultant pas de la gestion des placements.
+les frais de notaire et frais d’inscription au registre du commerce de titulaires
+d’une autorisation au sens de la législation sur les placements collectifs;
 
-3 Le contrat de fonds de placement indique l’ensemble des rémunérations et des frais
+h.
 
-accessoires en un seul paragraphe, ventilés selon le type, le montant maximal et le
-mode de calcul.
-4 L’emploi du terme «all-in-fee» n’est autorisé que si la commission couvre
+les frais de publication de la valeur nette d’inventaire du fonds ou de ses
+compartiments ainsi que tous les frais occasionnés par les communications
+aux investisseurs y compris les frais de traduction), pour autant qu’elles ne
+soient pas imputables à un comportement fautif de la direction;
+
+i.
+
+les frais d’impression de documents juridiques ainsi que des rapports
+annuels et semestriels du fonds;
+
+j.
+
+les frais occasionnés par l’éventuel enregistrement du fonds auprès d’une
+autorité de surveillance étrangère, notamment les émoluments perçus par
+l’autorité de surveillance étrangère, frais de traduction et indemnités versées
+au représentant ou au service de paiement à l’étranger;
+
+k.
+
+les frais en relation avec l’exercice de droits de vote ou de droits de créancier par le fonds, y compris les honoraires de conseillers externes;
+
+l.
+
+les frais et honoraires liés à des droits de propriété intellectuelle déposés au
+nom du fonds ou pris en licence par ce dernier;
+
+m. la rémunération des membres du Conseil d’administration de la SICAV et
+les frais pour l’assurance responsabilité civile;
+n.
+
+tous les frais occasionnés par des mesures extraordinaires prises par la direction, le gestionnaire de placements collectifs ou la banque dépositaire pour
+défendre les intérêts des investisseurs.
+
+3 Le contrat de fonds de placement présente une vue d’ensemble uniforme des
+
+rémunérations et des frais accessoires, ventilés selon le type, le montant maximal et
+le mode de calcul.
+4 L’emploi
+
+du terme «all-in-fee» n’est autorisé que si la commission couvre
 l’intégralité des rémunérations (exception faite des commissions d’émission et de
-rachat), frais accessoires inclus. Si la dénomination «commission forfaitaire» est
-utilisée, les rémunérations et les frais accessoires qui ne sont pas inclus doivent être
-explicitement mentionnés.
-5 Le contrat de fonds de placement oblige la direction à faire état, dans le prospectus,
+rachat), frais accessoires inclus. Si le terme «commission forfaitaire» est utilisé, les
+rémunérations et les frais accessoires qui ne sont pas inclus doivent être explicitement mentionnés.
 
-de l’utilisation escomptée de la commission de gestion.
-6 Des rétrocessions et des indemnités liées aux activités de distribution ne peuvent
+5 La direction, le gestionnaire de placements collectifs et la banque dépositaire ne
 
-être prélevées sur la commission de gestion qu’à condition que le contrat de fonds de
-placement le prévoie expressément.
+peuvent verser des rétrocessions destinées à couvrir les activités de distribution du
+fonds que si le contrat de fonds de placement le prévoit expressément.
+Art. 3868
+
+Prix d’émission et de rachat; suppléments et déductions
+(art. 26, al. 3, LPCC)
+
+1 Peuvent être mis à la charge des investisseurs:
+
+a.
+
+68
+
+les frais accessoires forfaitaires d’achat et de vente de placements résultant
+de l’émission, du rachat ou de la conversion de parts;
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+27
+
+951.311
+b.
+
+Instituts de crédit
+
+une commission pour souscriptions, conversions ou remboursements versée
+au distributeur pour couvrir les frais de distribution.
+
+2 Le contrat de fonds de placement décrit de manière claire et transparente les com-
+
+missions pouvant être mises à la charge des investisseurs, ainsi que le montant et le
+mode de calcul de ces commissions.
 Art. 39
 
 Organes de publication
-(art. 26, al. 3, let. h, LPCC)
+(art. 26, al. 3, LPCC)69
 
-1 Les organes de publication du fonds de placement sont les médias imprimés dési-
+1 Le prospectus du fonds de placement doit désigner un ou plusieurs organes de
 
-gnés dans le prospectus ou des plateformes électroniques accessibles au public et
-reconnues par la FINMA, au moyen desquelles les informations exigées par la loi et
-l’ordonnance sont mises à la disposition des investisseurs.
+publication dans lesquels les informations exigées par la loi et l’ordonnance sont
+mises à la disposition des investisseurs. Peuvent être désignés comme organes de
+publication des médias imprimés ou des plateformes électroniques accessibles au
+public et reconnues par la FINMA.70
 2 L’intégralité des éléments soumis à publication pour lesquels les investisseurs
 
 peuvent faire valoir un droit d’opposition auprès de la FINMA, de même que la
@@ -1188,16 +2097,23 @@ d’une autre classe de parts.
 parts dans les organes de publication. Seul le regroupement est considéré comme
 une modification du contrat de fonds de placement et, par conséquent, soumis à
 l’art. 27 de la loi.
+4 L’art. 112, al. 3, let. a à c, est applicable par analogie.
 
-16
+69
+70
+
+28
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
 
 Placements collectifs de capitaux. O
 
-951.311
-
-4 L’art. 112, al. 3, let. a à c, est applicable par analogie.
-
 Art. 41
+
+951.311
 
 Modification du contrat de fonds de placement; obligation
 de publier, délai d’opposition, entrée en vigueur et paiement
@@ -1207,12 +2123,25 @@ en espèces
 1 La direction est tenue de publier toute modification du contrat de fonds de place-
 
 ment dans les organes de publication du fonds concerné sous la forme prévue par la
-loi. Peuvent faire exception, sur décision de la FINMA, les modifications exigées
-par la loi qui ne touchent pas aux droits des investisseurs ou sont de nature exclusivement formelle.
+loi. Par le biais de la publication, la direction indique aux investisseurs de manière
+claire et compréhensible les modifications du contrat de fonds de placement qui sont
+examinées et contrôlées sous l’angle de la conformité à la loi par la FINMA.71
+1bis La FINMA peut soustraire à l’obligation de publication les modifications exigées
+par la loi qui ne touchent pas aux droits des investisseurs ou sont de nature exclusivement formelle.72
 2 Le délai pour faire valoir des objections contre une modification du contrat de
 
 fonds de placement court à compter du jour suivant la parution dans les organes de
 publication.
+2bis Lors de l’approbation de la modification du contrat de fonds de placement, la
+FINMA examine uniquement les modifications des dispositions au sens de
+l’art. 35a, al. 1, let a à g et contrôle leur conformité à la loi.73
+2ter Si le fonds de placement est distribué à l’étranger et si le droit étranger l’exige, la
+
+FINMA, qui a examiné toutes les dispositions du contrat du fonds de placement et
+contrôlé leur conformité à la loi lors de l’approbation d’un fonds de placement
+contractuel selon l’art. 35a, al. 3, examine également toutes les dispositions dudit
+contrat et contrôle leur conformité à la loi lors de l’approbation de la modification
+d’un contrat de fonds de placement.74
 3 La FINMA fixe la date d’entrée en vigueur de la modification du contrat de fonds
 
 de placement dans sa décision.
@@ -1226,13 +2155,30 @@ Administration principale en Suisse
 
 L’administration principale de la direction est établie en Suisse lorsque les conditions suivantes sont remplies:
 
-17
-18
+71
+72
+73
+74
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+29
+
+951.311
+
+Instituts de crédit
 
 a.
 
 les tâches intransmissibles et inaliénables du conseil d’administration visées
-à l’art. 716a du code des obligations17 sont exécutées en Suisse;
+à l’art. 716a du code des obligations75 sont exécutées en Suisse;
 
 b.
 
@@ -1240,23 +2186,14 @@ au moins les tâches suivantes, accomplies pour chaque fonds de placement
 qu’elle gère, sont exécutées en Suisse:
 1. décision de l’émission de parts,
 2. décision de la politique de placement et de l’évaluation des placements,
-3.18 évaluation des placements,
+3.76 évaluation des placements,
 4. fixation des prix d’émission et de rachat,
 5. fixation de la distribution des bénéfices,
 6. détermination du contenu du prospectus, du prospectus simplifié, des
 rapports annuels et semestriels et de toutes les autres publications destinées aux investisseurs,
 7. établissement de la comptabilité.
 
-RS 220
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
-(RO 2008 571).
-
-17
-
-951.311
 Art. 43
-
-Instituts de crédit
 
 Capital minimal
 (art. 28, al. 2, LPCC)
@@ -1288,6 +2225,20 @@ indépendants des personnes assumant auprès de la banque dépositaire les tâch
 visées à l’art. 73 de la loi. Les personnes assumant auprès de l’organe de gestion de
 la banque dépositaire des tâches visées à l’art. 73 de la loi ne sont pas considérées
 comme indépendantes.
+
+75
+76
+
+30
+
+RS 220
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
+(RO 2008 571).
+
+Placements collectifs de capitaux. O
+
+951.311
+
 4 Les personnes habilitées à signer pour la direction ne sont pas autorisées à être
 
 simultanément responsables, auprès de la banque dépositaire, des tâches visées à
@@ -1327,13 +2278,7 @@ collectifs et les fortunes analogues, comme les portefeuilles collectifs interne
 à l’art. 29 de la loi que si les statuts le prévoient expressément.
 3 La FINMA règle les modalités.
 
-18
-
-Placements collectifs de capitaux. O
-
 Art. 47
-
-951.311
 
 Fonds propres
 (art. 32 LPCC)
@@ -1369,14 +2314,23 @@ e.
 
 ⅛ % de la partie excédant 250 millions de francs.
 
-3 Si la direction fournit d’autres prestations au sens de l’art. 29 de la loi, les risques
+31
 
-opérationnels liés à ces activités doivent être pris en compte selon l’approche de
-l’indicateur de base, conformément à l’art. 92 de l’ordonnance du 1er juin 2012 sur
-les fonds propres19.20
-4 Si la direction est chargée d’administrer la fortune d’une SICAV conformément à
+951.311
 
-l’art. 51, al. 5, de la loi, le calcul des fonds propres au sens de l’al. 2 doit tenir compte de sa fortune totale.
+Instituts de crédit
+
+3 Si la direction fournit d’autres prestations au sens de l’art. 29, al. 1, de la loi, les
+
+risques opérationnels liés à ces activités doivent être pris en compte selon l’approche
+de l’indicateur de base, conformément à l’art. 92 de l’ordonnance du 1er juin 2012
+sur les fonds propres77.78
+4 Si la direction est chargée d’administrer la fortune et de gérer le portefeuille d’une
+
+SICAV, le calcul des fonds propres au sens de l’al. 2 doit tenir compte de la fortune
+totale de la SICAV.79
+4bis Si la direction est chargée uniquement d’administrer une SICAV, elle doit détenir des fonds propres supplémentaires s’élevant à 0,01 % de la fortune totale de la
+SICAV.80
 5 La direction déduit de ses fonds propres la valeur comptable de ses participations.
 6 Les fonds propres nécessaires doivent être maintenus en permanence.
 7 Si les fonds propres sont insuffisants, la direction l’annonce immédiatement à la
@@ -1392,25 +2346,10 @@ son approbation par l’assemblée générale.
 2 Elle joint au rapport de gestion un état des fonds propres nécessaires et de ceux
 
 disponibles au jour de clôture du bilan.
-3 Les dispositions du code des obligations21 sont applicables à l’établissement et à la
+3 Les dispositions du code des obligations81 sont applicables à l’établissement et à la
 
 présentation des comptes annuels.
-
-19
-20
-21
-
-RS 952.03
-Nouvelle teneur selon le ch. 1 de l’annexe 6 à l’O du 1er juin 2012 sur les fonds propres,
-en vigueur depuis le 1er janv. 2013 (RO 2012 5441).
-RS 220
-
-19
-
-951.311
 Art. 50
-
-Instituts de crédit
 
 Changement de direction; délai d’opposition, entrée en vigueur
 et paiement en espèces
@@ -1421,21 +2360,48 @@ et paiement en espèces
 
 gements au sens de l’art. 34 de la loi.
 
+77
+78
+79
+80
+81
+
+32
+
+RS 952.03
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+RS 220
+
+Placements collectifs de capitaux. O
+
 Chapitre 2
 Section 1
 
 Société d’investissement à capital variable
 Dispositions générales
 
-Art. 51
+Art. 5182
 
-Définitions
-(art. 36, al. 1, LPCC)
+SICAV autogérée et SICAV à gestion externe
 
-1 La SICAV autogérée assure son administration elle-même.
-2 La SICAV à gestion externe délègue son administration conformément à l’art. 51,
-al. 5, de la loi.
-3 L’art. 64 demeure réservé.
+951.311
+
+(art. 36, al. 3, LPCC)
+1 La SICAV autogérée assure l’administration elle-même. Selon l’art. 36, al. 3, de la
+
+loi, elle peut déléguer la gestion de son portefeuille à un gestionnaire de placements
+collectifs soumis à une surveillance reconnue.
+2 La SICAV à gestion externe délègue l’administration à une direction autorisée.
+
+L’administration comprend la distribution de la SICAV. La SICAV à gestion
+externe délègue en outre la gestion du portefeuille à la même direction ou à un
+gestionnaire de placements collectifs soumis à une surveillance reconnue.
+3 L’art. 64 est réservé.
 
 Art. 52
 
@@ -1450,22 +2416,36 @@ Fortune minimale
 (art. 36, al. 2, LPCC)
 
 L’art. 35 s’applique par analogie à la fortune minimale de la SICAV.
-Art. 54
+Art. 5483
 
 Apport minimal
-(art. 37, al. 2 et 3, LPCC)
 
-1 Au moment de la fondation d’une SICAV autogérée, les actionnaires entrepreneurs
+1 Au moment de la fondation d’une SICAV autogérée ou d’une SICAV à gestion
 
-doivent verser un apport minimal de 500 000 francs.
-2 Au moment de la fondation d’une SICAV à gestion externe, ils doivent verser un
+externe qui délègue l’administration à une direction autorisée et la gestion du portefeuille à un autre gestionnaire de placements collectifs, les actionnaires entrepreneurs doivent verser un apport minimal de 500 000 francs.
+2 Si la SICAV à gestion externe délègue l’administration et la gestion du portefeuille
 
-apport minimal de 250 000 francs.
+à la même direction autorisée, les actionnaires entrepreneurs doivent verser, au
+moment de la fondation, un apport minimal de 250 000 francs.
 3 L’apport minimal doit être maintenu en permanence.
 4 Si l’apport minimal n’est pas respecté, la SICAV en informe immédiatement la
 
-FINMA
+FINMA.
+
+82
+83
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+33
+
+951.311
 Art. 55
+
+Instituts de crédit
 
 Définition et montant des fonds propres
 (art. 39 LPCC)
@@ -1473,12 +2453,6 @@ Définition et montant des fonds propres
 1 Sont pris en compte comme fonds propres, les apports versés par les actionnaires
 
 entrepreneurs.
-20
-
-Placements collectifs de capitaux. O
-
-951.311
-
 2 Doivent être déduits des fonds propres:
 
 a.
@@ -1502,18 +2476,56 @@ ainsi que le goodwill), à l’exception des logiciels.
 3 La SICAV autogérée calcule ses fonds propres moyennant l’application par analo-
 
 gie de l’art. 48.
-4 La SICAV à gestion externe n’est pas tenue d’assortir sa fortune de fonds propres
+3bis La SICAV à gestion externe qui délègue l’administration à une direction autori-
 
-(art. 48, al. 4).
+sée et la gestion du portefeuille à un gestionnaire de placements collectifs calcule le
+montant des fonds propres nécessaires par analogie à l’art. 48. Elle peut déduire
+20 % de ce montant.84
+3ter La FINMA peut libérer de l’obligation d’assortir sa fortune de fonds propres la
+
+SICAV à gestion externe qui délègue l’administration du portefeuille à une banque
+au sens de la loi du 8 novembre 1934 sur les banques85 ou à un négociant en valeurs
+mobilières au sens de la loi du 24 mars 1995 sur les bourses86 ayant son siège en
+Suisse.87
+4 Si la SICAV à gestion externe délègue l’administration et la gestion du portefeuille
+
+à la même direction autorisée, elle n’est pas tenue d’assortir sa fortune de fonds
+propres (art. 48, al. 4).88
 5 La proportion prescrite entre les fonds propres et la fortune totale de la SICAV
 
-autogérée doit être maintenue en permanence.
+autogérée ou de la SICAV à gestion externe qui délègue l’administration à une
+direction autorisée et la gestion du portefeuille à un gestionnaire de placements
+collectifs doit être maintenue en permanence.89
 6 Si les fonds propres sont insuffisants, la SICAV l’annonce immédiatement à la
 
 FINMA.
 7 La FINMA règle les modalités.
 
+84
+85
+86
+87
+88
+89
+
+34
+
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+RS 952.0
+RS 954.1
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+Placements collectifs de capitaux. O
+
 Art. 56
+
+951.311
 
 Prix net d’émission au moment de la première émission
 (art. 40, al. 4, LPCC)
@@ -1521,12 +2533,7 @@ Prix net d’émission au moment de la première émission
 Quelle que soit la catégorie dont elles font partie, toutes les actions ont le même prix
 net d’émission au moment de la première émission de leur catégorie. Ce prix correspond au prix d’émission payé par les investisseurs, sous déduction des éventuels
 rémunérations et frais accessoires.
-Art. 57
-
-Dissolution de compartiments
-(art. 41, al. 2, LPCC)
-
-Les actionnaires entrepreneurs peuvent décider de dissoudre des compartiments.
+Art. 5790
 Art. 58
 
 Emission et rachat d’actions
@@ -1544,12 +2551,7 @@ b.
 
 si l’apport minimal est maintenu.
 
-21
-
-951.311
 Art. 59
-
-Instituts de crédit
 
 Placements dans ses propres actions
 (art. 42, al. 2, et art. 94, LPCC)
@@ -1584,10 +2586,17 @@ Droits de vote
 1 Les actionnaires ont le droit de vote:
 
 a.
+90
 
 pour le compartiment dans lequel ils détiennent une participation;
+Abrogé par le ch. I de l’O du 13 fév. 2013, avec effet au 1er mars 2013 (RO 2013 607).
 
+35
+
+951.311
 b.
+
+Instituts de crédit
 
 pour la société, lorsque la décision concerne la SICAV dans son ensemble.
 
@@ -1599,6 +2608,37 @@ FINMA doit entériner la décision.
 3 La FINMA peut ordonner la division ou la réunion d’actions d’une catégorie
 
 donnée.
+Art. 62a91
+
+Banque dépositaire
+(art. 44a LPCC)
+
+Les art. 15, al. 2, et 45 s’appliquent par analogie à la banque dépositaire.
+Art. 62b92
+
+Contenu du règlement de placement
+(art. 43 et 44 LPCC)
+
+1 Pour autant que la loi ou les statuts n’en disposent pas autrement, le contenu et
+
+l’approbation du règlement de placement se fondent sur les dispositions du contrat
+régissant les fonds de placement.
+2 Par le biais de la convocation de l’assemblée générale, la SICAV indique par écrit
+
+aux actionnaires:
+a.
+
+les modifications du règlement de placement qui ont été examinées par la
+FINMA; et
+
+b.
+
+celles que la FINMA a jugé conformes la loi.
+
+3 Les
+
+al. 1 et 2 s’appliquent par analogie aux statuts, pour autant que ceux-ci
+contiennent des dispositions relatives au contenu du règlement de placement.
 
 Section 2
 
@@ -1618,7 +2658,16 @@ question.
 des compartiments ou d’un compartiment donné peuvent requérir l’inscription d’un
 objet à l’ordre du jour de l’assemblée générale de la SICAV respectivement du
 compartiment.
-22
+
+91
+92
+
+36
+
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
 
 Placements collectifs de capitaux. O
 
@@ -1632,7 +2681,7 @@ a.
 
 n’est pas exigée par la loi;
 
-b.22 concerne les droits des actionnaires, ou
+b.93 concerne les droits des actionnaires; ou
 c.
 
 n’est pas de nature purement formelle.
@@ -1647,7 +2696,7 @@ obtenue gratuitement.
 5 Les
 
 dispositions concernant les décisions importantes de l’assemblée générale
-d’une société anonyme (art. 704 CO) ne s’appliquent pas.23
+d’une société anonyme (art. 704 CO) ne s’appliquent pas.94
 
 Art. 64
 
@@ -1658,15 +2707,16 @@ Conseil d’administration
 
 a.
 
-exercer les attributions visées à l’art. 716a du code des obligations24;
+exercer les attributions visées à l’art. 716a du code des obligations95;
 
 b.
 
 fixer les principes de la politique de placement;
 
-c.
+c.96
 
-désigner la banque dépositaire;
+désigner la banque dépositaire ou un établissement selon l’art. 44a, al. 2, de
+la loi;
 
 d.
 
@@ -1687,34 +2737,36 @@ aspects de l’administration visés à l’al. 1, let. f, comme notamment la ge
 risques, le système de contrôle interne (SCI) et le compliance, ne peuvent être délégués qu’à la direction.
 4 Les art. 44 et 45 s’appliquent par analogie à l’organisation des SICAV autogérées.
 
-Art. 65
-
-Délégation de l’administration
-(art. 51, al. 5, LPCC)
-
-1 Lorsque le conseil d’administration charge une direction d’administrer la SICAV,
-les parties doivent définir leurs droits et leurs obligations dans un contrat écrit,
-réglant en particulier:
-
-a.
-
-22
-23
-24
-
-les tâches transférées;
+93
+94
+95
+96
 
 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
 (RO 2008 571).
 Introduit par le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 RS 220
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
 
-23
+37
 
 951.311
+Art. 65
 
 Instituts de crédit
+
+Délégation de tâches97
+(art. 36, al. 3, et 51, al. 5, LPCC)
+
+1 Si le conseil d’administration délègue l’administration, les décisions en matière de
+
+placements ou la distribution à des tiers, les droits et les obligations des parties
+doivent être définis dans un contrat écrit, notamment comme suit:98
+a.
+
+les tâches transférées;
 
 b.
 
@@ -1728,13 +2780,11 @@ d.
 
 les droits de contrôle du conseil d’administration.
 
+1bis Les art. 30 et 31, al. 1 à 5, de la loi s’appliquent par analogie à la délégation de
+tâches.99
 2 La FINMA règle les modalités.
 
-Art. 66
-
-Délégation de tâches
-
-L’art. 31, al. 1 à 4 de la loi s’applique par analogie à la délégation de tâches.
+Art. 66100
 
 Chapitre 3
 Types de placements collectifs ouverts et prescriptions de placement
@@ -1762,7 +2812,26 @@ leur lancement.
 5 Sur requête de la direction et de la SICAV, la FINMA peut prolonger les délais
 
 prévus aux al. 3 et 4.
+
+97
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+98
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+99
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+100 Abrogé par le ch. I de l’O du 13 fév. 2013, avec effet au 1er mars 2013 (RO 2013 607).
+
+38
+
+Placements collectifs de capitaux. O
+
 Art. 68
+
+951.311
 
 Filiales et placements autorisés
 (art. 53 ss, LPCC)
@@ -1781,13 +2850,6 @@ Objet des fonds ombrelle
 1 Dans les fonds ombrelle, tous les compartiments doivent relever du même type de
 
 fonds.
-
-24
-
-Placements collectifs de capitaux. O
-
-951.311
-
 2 Les types de fonds sont les suivants:
 
 a.
@@ -1854,6 +2916,12 @@ b.
 
 les ventes à découvert de placements au sens de l’al. 1, let. a à d.
 
+39
+
+951.311
+
+Instituts de crédit
+
 3 Au maximum 10 % de la fortune du fonds peuvent être investis en placements
 
 autres que ceux mentionnés à l’al. 1.
@@ -1872,17 +2940,14 @@ Valeurs mobilières
 de l’art. 54, al. 1, de la loi qui incorporent un droit de participation ou de créance ou
 le droit d’acquérir de tels papiers-valeurs ou droits-valeurs par souscription ou
 échange, comme notamment les warrants.
-25
-
-951.311
-
-Instituts de crédit
-
 2 Les placements en valeurs mobilières nouvellement émises ne sont autorisés que si
 
 leur admission à une bourse ou à un autre marché réglementé ouvert au public est
 prévue dans les conditions d’émission. Si cette admission n’a pas été obtenue un an
 après l’acquisition des titres, ceux-ci doivent être vendus dans le délai d’un mois.
+3 La FINMA peut préciser les placements autorisés pour un fonds en valeurs mobi-
+
+lières selon le droit applicable des Communautés européennes.101
 Art. 72
 
 Instruments financiers dérivés
@@ -1923,6 +2988,17 @@ ils doivent pouvoir être évalués de manière fiable et compréhensible.
 
 ments financiers dérivés ne peut être supérieure à 100 % de la fortune nette du
 fonds. Quant à la somme globale des engagements, elle ne peut dépasser 200 % de la
+101
+
+40
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+Placements collectifs de capitaux. O
+
+951.311
+
 fortune nette du fonds. Compte tenu de la possibilité de recourir temporairement à
 des crédits jusqu’à concurrence de 10 % de la fortune nette du fonds (art. 77, al. 2),
 la somme globale des engagements peut donc atteindre 210 % au plus.
@@ -1936,9 +3012,6 @@ Investissements dans d’autres placements collectifs (fonds cibles)
 1 La direction et la SICAV ne peuvent effectuer des placements dans des fonds
 
 cibles que:
-
-26
-
 a.
 
 si la documentation de ces fonds cibles limite à 10 % au total les placements
@@ -1953,11 +3026,7 @@ découvert de papiers-valeurs et d’instruments du marché monétaire,
 l’émission et le rachat de parts ainsi que le contenu des rapports annuel et
 semestriel;
 
-Placements collectifs de capitaux. O
-
 c.
-
-951.311
 
 s’ils sont autorisés en tant que placements collectifs dans le pays où ils ont
 leur siège et y sont soumis à une surveillance destinée à protéger les investisseurs comparable à celle exercée en Suisse, et que l’entraide administrative internationale soit garantie.
@@ -1968,25 +3037,50 @@ a.
 
 20 % de la fortune du fonds dans des parts d’un même fonds cible, et
 
-b.
-
-30 % de la fortune du fonds dans des parts de fonds cibles qui ne satisfont
-pas aux directives pertinentes de l’Union européenne (organismes de placement collectif en valeurs mobilières, OPCVM).
-
+b.102 30 % de la fortune du fonds dans des parts de fonds cibles qui ne satisfont
+pas, mais qui sont équivalents aux directives pertinentes de l’Union européenne (organismes de placement collectif en valeurs mobilières, OPCVM)
+ou à des fonds suisses en valeurs mobilières au sens de l’art. 53 de la loi.
 3 Les art. 78 à 84 ne s’appliquent pas aux placements dans des fonds cibles.
 4 Si, en vertu du règlement, il est permis de placer une part importante de la fortune
 
 du fonds dans des fonds cibles:
-a.
-
-le règlement, le prospectus et le prospectus simplifié doivent indiquer quel
-est le montant maximal des commissions de gestion à la charge du placement collectif investisseur lui-même ainsi que du fonds cible;
-
+a.103 le règlement et le prospectus doivent indiquer quel est le montant maximal
+des commissions de gestion à la charge du placement collectif investisseur
+lui-même ainsi que du fonds cible;
 b.
 
 le rapport annuel doit indiquer quelle est la part maximale des commissions
 de gestion à la charge, d’une part, du placement collectif investisseur et,
 d’autre part, du fonds cible.
+
+102
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+103 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+41
+
+951.311
+Art. 73a104
+
+Instituts de crédit
+
+Structures de fonds maîtres-nourriciers
+(art. 54 et 57, al. 1, LPCC)
+
+1 Un fonds nourricier est un placement collectif dont la fortune, en dérogation à
+
+l’art. 73, al. 2, let. a, est placée à hauteur d’au moins 85 % dans des parts du même
+fonds cible (fonds maître).
+2 Le fonds maître est un placement collectif suisse du même type que le fonds nour-
+
+ricier, sans être lui-même un fonds nourricier et sans détenir de parts d’un tel fonds.
+3 Un fonds nourricier peut compter jusqu’à 15 % de sa fortune placée dans des
+
+liquidités (art. 75) ou dans des instruments financiers dérivés (art. 72). Les instruments financiers dérivés doivent être utilisés exclusivement à des fins de couverture.
+4 La FINMA règle les modalités.
 
 Art. 74
 
@@ -2002,6 +3096,11 @@ un autre marché réglementé ouvert au public.
 un autre marché réglementé ouvert au public ne peuvent être acquis que si
 l’émission ou l’émetteur est soumis aux dispositions sur la protection des créanciers
 et des investisseurs et si les instruments sont émis ou garantis par:
+
+104
+
+42
+
 a.
 
 la Banque nationale suisse;
@@ -2043,17 +3142,21 @@ j.
 
 une entreprise dont les valeurs mobilières sont négociables en bourse ou sur
 un autre marché réglementé ouvert au public;
-27
 
-951.311
 k.
-
-Art. 75
-
-Instituts de crédit
 
 une banque, un négociant en valeurs mobilières ou une autre institution
 soumis à une surveillance comparable à celle exercée en Suisse.
+
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+Placements collectifs de capitaux. O
+
+Art. 75
+
+951.311
+
 Liquidités
 (art. 54, al. 2, LPCC)
 
@@ -2110,13 +3213,13 @@ comme un octroi de crédits au sens de l’al. 2, à moins que les avoirs obtenu
 cadre d’une opération d’arbitrage ne soient utilisés pour la reprise de valeurs mobilières de même genre et de même qualité en rapport avec une opération de mise ou
 de prise en pension (Reverse Repo).
 
-28
-
-Placements collectifs de capitaux. O
-
-Art. 78
+43
 
 951.311
+
+Instituts de crédit
+
+Art. 78
 
 Répartition des risques liés aux valeurs mobilières et aux instruments
 du marché monétaire
@@ -2159,7 +3262,25 @@ d’opérations OTC doivent être inclus dans les prescriptions de répartition 
 figurant aux art. 73 et 78 à 84. Ne sont pas concernés les instruments financiers
 dérivés basés sur des indices qui remplissent les conditions visées à l’art. 82, al. 1,
 let. b.
+4 Si elles sont garanties par des sûretés sous la forme d’actifs disponibles au sens de
+l’art. 12 de l’ordonnance du 30 novembre 2012105 sur les liquidités, les créances
+résultant d’opérations OTC ne sont pas prises en considération dans le calcul du
+risque de contrepartie.106
+
+105
+106
+
+44
+
+RS 952.06
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+Placements collectifs de capitaux. O
+
 Art. 81
+
+951.311
 
 Restrictions globales
 (art. 57 LPCC)
@@ -2177,11 +3298,6 @@ cumulées.
 
 les fonds ombrelle, ces restrictions valent pour chaque compartiment en
 particulier.
-29
-
-951.311
-
-Instituts de crédit
 
 5 Les sociétés qui forment un groupe sur la base de prescriptions internationales en
 
@@ -2234,13 +3350,16 @@ c.
 une institution internationale à caractère public, dont la Suisse ou un Etat
 membre de l’Union européenne fait partie.
 
+45
+
+951.311
+
+Instituts de crédit
+
 2 Elles peuvent investir, avec l’autorisation de la FINMA, jusqu’à 100 % de la
 
 fortune du fonds dans de telles valeurs mobilières ou de tels instruments du marché
 monétaire d’un même émetteur. Dans ce cas, elles observent les règles suivantes:
-
-30
-
 a.
 
 les placements sont investis en valeurs mobilières ou en instruments du marché monétaire et répartis sur six émissions différentes au moins;
@@ -2254,11 +3373,7 @@ c.
 
 l’autorisation spéciale accordée par la FINMA est mentionnée dans le prospectus ainsi que dans les documents publicitaires. Les émetteurs auprès desquels plus de 35 % de la fortune du fonds peuvent être investis y sont également mentionnés;
 
-Placements collectifs de capitaux. O
-
 d.
-
-951.311
 
 les émetteurs auprès desquels plus de 35 % de la fortune du fonds peuvent
 être investis et les garants correspondants sont mentionnés dans le règlement.
@@ -2302,7 +3417,14 @@ d’autres placements collectifs ne peut être calculé.
 
 aux instruments du marché monétaire émis ou garantis par un Etat, par une collectivité de droit public d’un pays de l’OCDE ou par une institution internationale à
 caractère public dont la Suisse ou un Etat membre de l’Union européenne fait partie.
+
+46
+
+Placements collectifs de capitaux. O
+
 Art. 85
+
+951.311
 
 Obligations spéciales d’informer dans le prospectus
 (art. 75 LPCC)
@@ -2318,13 +3440,6 @@ profil de risque du fonds en valeurs mobilières.
 d’autres placements que ceux visés à l’art. 70, al. 1, let. a et e, ou si elles constituent
 un fonds indiciel (art. 82), le prospectus et les autres publications promotionnelles
 doivent l’indiquer expressément.
-
-31
-
-951.311
-
-Instituts de crédit
-
 3 Si, en raison de la composition de ses placements ou des techniques de placement
 
 utilisées, un fonds en valeurs mobilières présente une volatilité ou un effet de levier
@@ -2332,22 +3447,18 @@ accrus, le prospectus et les autres publications promotionnelles doivent l’ind
 expressément.
 
 Section 3
-
-Fonds immobiliers
-
 Art. 86
 
+Fonds immobiliers
 Placements autorisés
 (art. 59, al. 1, et 62, LPCC)
 
-1 Les placements des fonds immobiliers doivent être expressément désignés dans le
+1 Les placements des fonds immobiliers ou des SICAV immobilières doivent être
 
-règlement.
-2 Par immeubles au sens de l’art. 59, al. 1, let. a de la loi, qui sont enregistrés au
+expressément désignés dans le règlement.107
+2 Par immeubles au sens de l’art. 59, al. 1, let. a, de la loi, on entend les immeubles
 
-registre foncier au nom de la direction selon l’annonce de cette dernière, avec une
-annotation relevant qu’ils font partie du fonds de placement, ou au nom de la
-SICAV, on entend:25
+ci-après enregistrés suivant l’al. 2bis au registre foncier selon l’annonce de la direction, de la SICAV ou de la direction mandatée par la SICAV:108
 a.
 
 les maisons d’habitation;
@@ -2374,15 +3485,29 @@ e.
 les terrains à bâtir (y compris les bâtiments à démolir) et les immeubles en
 construction;
 
+107
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+108 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+47
+
+951.311
 f.
+
+Instituts de crédit
 
 les immeubles en droit de superficie.
 
+2bis Les immeubles sont enregistrés au registre foncier au nom de la direction ou de
+
+la SICAV , avec une mention indiquant qu’ils font partie du fonds immobilier. Si le
+fonds immobilier ou la SICAV, au nom duquel ou de laquelle l’immeuble a été
+enregistré, comporte des compartiments, une mention doit indiquer le compartiment
+auquel appartient l’immeuble.109
 3 Sont autorisés comme autres placements:
-
-25
-
-32
 
 a.
 
@@ -2405,16 +3530,11 @@ d.
 les valeurs immobilières étrangères, conformément à l’art. 59, al. 1, let. d, de
 la loi.
 
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
-(RO 2008 571).
-
-Placements collectifs de capitaux. O
-
-951.311
-
 4 Les terrains non bâtis appartenant à un fonds immobilier doivent être équipés et
 
-immédiatement constructibles.
+immédiatement constructibles, et faire l’objet d’un permis de construire exécutoire.
+Les travaux de construction doivent pouvoir débuter avant l’expiration de la durée
+de validité du permis de construire.110
 Art. 87
 
 Répartition des risques et restrictions
@@ -2432,22 +3552,34 @@ a.
 
 terrains à bâtir, y compris les bâtiments à démolir, et immeubles en construction: jusqu’à concurrence de 30 %;
 
-b.
-
-immeubles en droit de superficie: jusqu’à concurrence de 20 %;
-
+b.111 immeubles en droit de superficie: jusqu’à concurrence de 30 %;
 c.
+
+109
 
 cédules hypothécaires et autres droits de gage immobilier contractuels: jusqu’à concurrence de 10 %;
 
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+110 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+111 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+48
+
+Placements collectifs de capitaux. O
+
 d.
+
+951.311
 
 parts d’autres fonds immobiliers et de sociétés d’investissement immobilier
 visées à l’art. 86, al. 3, let. c: jusqu’à concurrence de 25 %.
 
-4 Les placements visés à l’al. 3, let. a et b, ne peuvent excéder ensemble 30 % de la
+4 Les placements visés à l’al. 3, let. a et b, ne peuvent excéder ensemble 40 % de la
 
-fortune du fonds.
+fortune du fonds.112
 5 La FINMA peut accorder des dérogations dans des cas dûment fondés.
 
 Art. 88
@@ -2461,25 +3593,14 @@ en cas de copropriété usuelle
 sent de la majorité des parts de copropriété et des voix.
 2 Elles doivent se réserver, dans un règlement d’utilisation et d’administration au
 
-sens de l’art. 647, al. 1, du code civil (CC)26, l’application de tous les droits, mesures
-et actes prévus aux art. 647a à 651 CC.
+sens de l’art. 647, al. 1, du code civil (CC)113, l’application de tous les droits, mesures et actes prévus aux art. 647a à 651 CC.
 3 Le droit de préemption prévu à l’art. 682 CC ne peut être supprimé par contrat.
 4 Les parts de copropriété d’installations communautaires propres à des immeubles
 
 du placement collectif qui font partie d’un complexe immobilier n’obligent pas à
 acquérir une influence prépondérante. Dans de tels cas, le droit de préemption visé à
 l’al. 3 peut être supprimé par contrat.
-
-26
-
-RS 210
-
-33
-
-951.311
 Art. 89
-
-Instituts de crédit
 
 Engagements; valeurs mobilières à court terme servant un intérêt
 fixe et avoirs disponibles à court terme
@@ -2505,26 +3626,109 @@ Garantie de projets de construction
 Des valeurs mobilières servant un intérêt fixe jusqu’à 24 mois d’échéance ou
 d’échéance résiduelle peuvent être détenues pour garantir le financement de projets
 de construction.
-Art. 91
+
+112
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+113 RS 210
+
+49
+
+951.311
+Art. 91114
+
+Instituts de crédit
 
 Instruments financiers dérivés
 (art. 61 LPCC)
 
 Les instruments financiers dérivés sont autorisés pour assurer la couverture des
-risques de marché, de taux d’intérêt et de change. Les dispositions valables pour les
-fonds en valeurs mobilières (art. 72) sont applicables par analogie.
+risques, de taux d’intérêt ,de change, de crédit et de marché. Les dispositions
+valables pour les fonds en valeurs mobilières (art. 72) sont applicables par analogie.
+Art. 91a115
+
+Personnes proches
+(art. 63, al. 2 et 3, LPCC)
+
+1 Sont considérés comme des personnes proches, en particulier:
+
+a.
+
+la direction, la SICAV, la banque dépositaire et leurs mandataires, notamment les architectes et les entreprises de construction mandatés par celles-ci;
+
+b.
+
+les membres du conseil d’administration et les collaborateurs de la direction
+ou de la SICAV;
+
+c.
+
+les membres du conseil d’administration et de la direction de la banque
+dépositaire, ainsi que les collaborateurs de cette dernière chargés de surveiller les fonds immobiliers;
+
+d.
+
+la société d’audit et ses collaborateurs chargés de vérifier les fonds immobiliers;
+
+e.
+
+les experts chargés des estimations;
+
+f.
+
+les sociétés immobilières n’appartenant pas intégralement au fonds immobilier ainsi que les membres du conseil d’administration et les collaborateurs
+de ces sociétés immobilières;
+
+g.
+
+les gérances chargées d’administrer les valeurs immobilières ainsi que les
+membres du conseil d’administration et les collaborateurs de ces gérances;
+
+h.
+
+les personnes détenant une participation qualifiée au sens de l’art. 14, al. 3,
+de la loi, dans des sociétés mentionnées ci-dessus sous let. a à g.
+
+2 Les mandataires au sens de l’al. 1, let. a ne sont pas considérés comme des person-
+
+nes proches s’il peut être prouvé qu’ils n’exercent pas ou n’ont pas exercé
+d’influence directe ou indirecte sur la direction ou sur la SICAV ou que la direction
+ou la SICAV ne sont pas, pour une autre raison, partiales dans l’affaire.
 Art. 92
 
 Estimation des immeubles lors de leur acquisition ou de leur vente
 (art. 64 LPCC)
 
-1 Les immeubles que la direction ou la SICAV souhaite acquérir ou vendre doivent
+1 Les immeubles que la direction ou la SICAV souhaite acquérir doivent être estimés
 
-être estimés par au moins un expert chargé des estimations.
+au préalable.116
 2 Pour faire son estimation, l’expert chargé des estimations visite les immeubles.
-3 La FINMA peut, lors de la vente d’immeubles, libérer de l’obligation de procéder à
+114
 
-une expertise.
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+115 Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+116 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+50
+
+Placements collectifs de capitaux. O
+
+951.311
+
+3 Lors d’une vente, on peut renoncer à une nouvelle estimation si:
+
+a.
+
+l’estimation existante date de moins de 3 mois; et
+
+b.
+
+les conditions n’ont pas changé considérablement.117
+
 4 La direction et la SICAV sont tenues d’exposer à la société d’audit les motifs des
 
 ventes effectuées au-dessous de la valeur d’estimation et des acquisitions conclues
@@ -2532,6 +3736,7 @@ au-dessus de cette dernière.
 Art. 93
 
 Estimation des immeubles appartenant au placement collectif
+(art. 64 LPCC)118
 
 1 Les experts estiment la valeur vénale des immeubles appartenant au fonds immobi-
 
@@ -2539,13 +3744,6 @@ lier à la clôture de chaque exercice annuel.
 2 La visite des immeubles par les experts chargés des estimations doit être renouve-
 
 lée au moins tous les trois ans.
-
-34
-
-Placements collectifs de capitaux. O
-
-951.311
-
 3 Les
 
 experts doivent justifier leur méthode d’estimation vis-à-vis de la société
@@ -2557,6 +3755,7 @@ l’estimation, la direction et la SICAV en exposent les motifs à la société 
 Art. 94
 
 Contrôle et évaluation des projets de construction
+(art. 64 et 65 LPCC)119
 
 1 La direction et la SICAV font vérifier par au moins un expert chargé des estima-
 
@@ -2568,6 +3767,7 @@ par au moins un expert.
 Art. 95
 
 Obligation de publier
+(art. 67 LPCC)120
 
 1 La direction et la SICAV publient dans les organes de publication la valeur vénale
 
@@ -2578,15 +3778,47 @@ immobiliers.
 2 Pour les fonds immobiliers négociés en bourse ou sur un autre marché réglementé
 
 ouvert au public, les dispositions boursières pertinentes s’appliquent également.
+117
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+118 Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+119 Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+120 Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+51
+
+951.311
 Art. 96
+
+Instituts de crédit
 
 Compétences spéciales
 (art. 65 LPCC)
 
 1 En cas de constitution de gages sur des immeubles et de mise en garantie des droits
 
-de gage conformément à l’art. 65, al. 2, de la loi, l’ensemble des immeubles ne peut
-être grevé, en moyenne, que jusqu’à concurrence de la moitié de leur valeur vénale.
+de gage conformément à l’art. 65, al. 2, de la loi, l’ensemble des immeubles ne
+peuvent être grevés en moyenne que jusqu’à concurrence du tiers de leur valeur
+vénale.121
+1bis Afin de préserver la liquidité, le taux auquel l’ensemble des immeubles peuvent
+
+être grevés peut être relevé temporairement et à titre exceptionnel à la moitié de la
+valeur vénale:
+a.
+
+si le règlement le prévoit; et
+
+b.
+
+si les intérêts des investisseurs demeurent préservés.122
+
+1ter La société d’audit prend position concernant les conditions selon l’al. 1bis à
+
+l’occasion de la vérification du fonds immobilier.123
 2 Si elles font construire ou rénovent des bâtiments, la direction et la SICAV peu-
 
 vent, pendant la période de préparation, de construction ou de rénovation, créditer le
@@ -2613,12 +3845,6 @@ c.
 
 la méthode d’émission pour le droit de souscription préférentiel.
 
-35
-
-951.311
-
-Instituts de crédit
-
 3 Les experts vérifient la valeur vénale de chaque immeuble en vue du calcul de la
 
 valeur d’inventaire et de la fixation du prix d’émission.
@@ -2629,6 +3855,22 @@ Rachat anticipé de parts de fonds immobiliers
 
 Lorsque des parts sont dénoncées en cours d’exercice, la direction et la SICAV
 peuvent les rembourser de manière anticipée après la clôture de l’exercice, à condition que:
+
+121
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+122 Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+123 Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+52
+
+Placements collectifs de capitaux. O
+
+951.311
+
 a.
 
 l’investisseur l’ait demandé par écrit lors de la dénonciation;
@@ -2639,11 +3881,9 @@ tous les investisseurs ayant demandé un remboursement anticipé puissent
 être satisfaits.
 
 Section 4
-
-Autres fonds en placements traditionnels et alternatifs
-
 Art. 99
 
+Autres fonds en placements traditionnels et alternatifs
 Placements autorisés
 (art. 69 LPCC)
 
@@ -2694,14 +3934,7 @@ nés dans le règlement.
 4 L’art. 73, al. 4, s’applique par analogie aux placements en parts de placements
 
 collectifs.
-
-36
-
-Placements collectifs de capitaux. O
-
 Art. 100
-
-951.311
 
 Techniques de placement et restrictions
 (art. 70, al. 2, et 71, al. 2, LPCC)
@@ -2713,7 +3946,18 @@ a.
 recourir à des crédits jusqu’à concurrence de 25 % de la fortune nette du
 fonds;
 
-b.27 mettre en gage ou en garantie jusqu’à 60 % de la fortune nette du fonds;
+b.124 mettre en gage ou en garantie jusqu’à 60 % de la fortune nette du fonds;
+124
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
+(RO 2008 571).
+
+53
+
+951.311
+
+Instituts de crédit
+
 c.
 
 contracter des engagements dont l’ensemble représente 225 % au plus de la
@@ -2730,7 +3974,7 @@ a.
 recourir à des crédits jusqu’à concurrence de 50 % de la fortune nette du
 fonds;
 
-b.28 mettre en gage ou en garantie jusqu’à 100 % de la fortune nette du fonds;
+b.125 mettre en gage ou en garantie jusqu’à 100 % de la fortune nette du fonds;
 c.
 
 contracter des engagements dont l’ensemble représente 600 % au plus de la
@@ -2779,26 +4023,32 @@ l’approbation de la FINMA.
 
 prospectus, sous la forme approuvée par la FINMA.
 
-27
-28
+125
+
+54
 
 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
 (RO 2008 571).
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
-(RO 2008 571).
 
-37
-
-951.311
-
-Instituts de crédit
+Placements collectifs de capitaux. O
 
 Chapitre 4
 Section 1
+Art. 102a126
+
+951.311
 
 Dispositions communes
 Banque dépositaire
+Organisation
+(art. 72 LPCC)
 
+1 La banque dépositaire doit avoir une organisation adaptée à l’exécution de ses
+
+tâches et employer du personnel adéquat et dûment qualifié pour son activité.
+2 Pour accomplir son activité de banque dépositaire, elle dispose d’au moins trois
+
+postes à temps plein avec droit de signature.
 Art. 103
 
 Obligation d’informer
@@ -2811,17 +4061,53 @@ Art. 104
 Tâches
 (art. 73 LPCC)
 
-1 La banque dépositaire est responsable de la gestion des comptes et des dépôts du
+1 La banque dépositaire assume les tâches suivantes:
 
-placement collectif. Elle ne peut disposer seule de la fortune du placement collectif.
+a.
+
+elle est responsable de la gestion des comptes et des dépôts des placements
+collectifs, mais ne peut pas disposer seule de la fortune de ceux-ci;
+
+b.
+
+elle garantit que la contrevaleur lui est transmise dans les délais usuels en
+cas d’opérations se rapportant à la fortune du placement collectif;
+
+c.
+
+elle informe la direction ou le placement collectif si la contrevaleur n’est pas
+remboursée dans les délais usuels et exige de la contrepartie le remplacement de la valeur patrimoniale pour autant que cela soit possible;
+
+d.
+
+elle gère les registres et les comptes requis afin de pouvoir distinguer à tout
+moment les biens en garde des différents placements collectifs;
+
+e.
+
+elle vérifie la propriété de la direction de fonds ou du placement collectif et
+gère les registres correspondants lorsque les biens ne peuvent être gardés.127
+
 2 Dans le cadre des fonds immobiliers, elle conserve les cédules hypothécaires non
-
 gagées et les actions de sociétés immobilières. Elle peut ouvrir des comptes auprès
 de tiers pour la gestion courante de valeurs immobilières.
 3 La même banque dépositaire est responsable de toutes les tâches relevant d’un
 
 placement collectif à compartiments.
+
+126
+
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+127 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
+(RO 2008 571).
+
+55
+
+951.311
 Art. 105
+
+Instituts de crédit
 
 Changement de banque dépositaire; délai d’opposition,
 entrée en vigueur et paiement en espèces
@@ -2833,6 +4119,35 @@ fonds de placement contractuel.
 2 La décision relative au changement de banque dépositaire est publiée immédiate-
 
 ment dans les organes de publication de la SICAV.
+Art. 105a128
+
+Tâches en cas de délégation de la garde
+(art. 73, al. 2 et 2bis, LPCC)
+
+1 Si la banque dépositaire confie la garde de la fortune du fonds à un tiers ou à un
+
+dépositaire central de titres en Suisse ou à l’étranger, elle veille à ce que celui-ci:
+a.
+
+dispose d’une organisation adéquate, des garanties financières et des qualifications techniques requises pour le type et la complexité des biens qui lui
+sont confiés;
+
+b.
+
+soit soumis à une vérification externe régulière qui garantit que les instruments financiers se trouvent en sa possession;
+
+c.
+
+garde les biens reçus de la banque dépositaire de manière à ce que la banque
+dépositaire puisse les identifier à tout moment et sans équivoque comme
+appartenant à la fortune du fonds, au moyen de vérifications régulières de la
+concordance entre le portefeuille et les comptes;
+
+d.
+
+respecte les prescriptions applicables à la banque dépositaire concernant
+l’exécution des tâches qui lui sont déléguées et la prévention des conflits
+d’intérêt.
 
 Section 2
 Art. 106
@@ -2854,7 +4169,12 @@ ultérieures au plus tard lors de leur publication.
 3 Elles adaptent le prospectus lors de toute modification majeure, mais au moins une
 fois par année.
 
-38
+128
+
+56
+
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
 
 Placements collectifs de capitaux. O
 
@@ -2862,88 +4182,141 @@ Art. 107
 
 951.311
 
-Prospectus simplifié pour fonds immobiliers29
+Prospectus simplifié pour fonds immobiliers129
 (art. 76 et 77, LPCC)
 
 1 Le prospectus simplifié pour fonds immobiliers contient les informations prévues à
 
-l’annexe 2. La FINMA précise ces exigences.30
+l’annexe 2. La FINMA précise ces exigences.130
 2 La direction et la SICAV datent le prospectus simplifié et le remettent à la FINMA
 
 et lui communiquent toute modification ultérieure au plus tard lors de leur publication.
 3 Elles l’adaptent lors de toute modification majeure, mais au moins une fois par
 
 année.
-Art. 107a31
 
-Prospectus simplifié pour fonds en valeurs mobilières
-et autres fonds en placements traditionnels
-(art. 76 et 77, LPCC)
+Section 3
+Informations clés pour l’investisseur dans des fonds en valeurs
+mobilières et autres fonds en placements traditionnels131
+(art. 76 et 77 LPCC)
 
-1 Le prospectus simplifié pour fonds en valeurs mobilières et autres fonds en place-
+Art. 107a132
 
-ments traditionnels contient les informations prévues à l’annexe 3. La FINMA
-précise ces exigences et peut les adapter au droit en vigueur des Communautés
-européennes.
-2 Lorsque le placement collectif se compose de plusieurs compartiments, un pros-
+Exigences de base
 
-pectus simplifié est établi pour chaque compartiment.
-3 Lorsque le placement collectif se compose de plusieurs classes de parts, un pros-
+1 Les informations clés pour l’investisseur dans les fonds en valeurs mobilières et
 
-pectus simplifié est établi pour chaque classe de parts. Plusieurs classes de parts
-peuvent être regroupées dans un seul et unique prospectus simplifié, si celui-ci
-satisfait à toutes les exigences fixées à l’annexe 3, notamment celles relatives à sa
-longueur.
-4 La direction de fonds et la SICAV réexaminent le prospectus simplifié lors de tout
+autres fonds en placements traditionnels comprennent les indications prévues à
+l’annexe 3.
+2 La direction et la SICAV datent les informations clés pour l’investisseur et les
 
-changement important des informations qu’il contient, mais au moins une fois par
-année.
-5 Lorsqu’à la suite d’un réexamen, il apparaît que des modifications doivent être
-apportées au prospectus simplifié, la direction de fonds et la SICAV mettent immédiatement la version révisée à disposition.
-6 La direction de fonds et la SICAV publient un prospectus simplifié contenant une
+remettent, ainsi que chaque modification, immédiatement à la FINMA.
+Art. 107b133
 
-présentation dûment révisée des performances passées du placement collectif au plus
-tard trente-cinq jours ouvrables après le 31 décembre de chaque année.
-7 La direction de fonds et la SICAV datent le prospectus simplifié et le remettent,
+Placement collectif à plusieurs compartiments
 
-ainsi que chaque modification, immédiatement à la FINMA.
+Lorsque le placement collectif se compose de plusieurs compartiments, les informations clés pour l’investisseur sont établies pour chaque compartiment.
+Art. 107c134
 
-29
-30
-31
+Placement collectif à plusieurs classes de parts
+
+1 Lorsque le placement collectif se compose de plusieurs classes de parts, les infor-
+
+mations clés pour l’investisseur sont établies pour chaque classe de parts. Plusieurs
+classes de parts peuvent être regroupées si les exigences fixées à l’annexe 3, notamment celles relatives à la longueur du document, sont respectées.
+129
+130
+131
+132
+133
+134
 
 Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 15 juil. 2011
 (RO 2011 3177).
 Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 15 juil. 2011
 (RO 2011 3177).
-Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 15 juil. 2011
-(RO 2011 3177).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Introduit par le ch. I de l’O du 29 juin 2011 (RO 2011 3177). Nouvelle teneur selon le ch.
+I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
 
-39
+57
 
 951.311
 
 Instituts de crédit
 
-Section 3
+2 La direction et la SICAV peuvent choisir une classe de parts représentative pour
 
-Statut des investisseurs
+une ou plusieurs autres classes de parts si ce choix n’est pas trompeur pour les
+investisseurs dans les autres classes de parts. Dans de tels cas, la section «Profil de
+risque et de rendement» des informations clés pour l’investisseur doit comporter une
+explication du risque principal applicable à chacune des classes de parts représentées.
+3 Des classes de parts différentes ne peuvent pas être regroupées dans une classe de
 
+part représentative selon l’al. 2. La direction et la SICAV tiennent un compte des
+classes de parts représentées par la classe de part représentative selon l’al. 2 et
+mentionnent les raisons de ce choix.
+Art. 107d135
+
+Examen
+
+1 La direction et la SICAV réexaminent les informations clés pour l’investisseur lors
+
+de tout changement important des indications qu’elles contiennent, mais au moins
+une fois par année.
+2 Lorsqu’à la suite d’un réexamen, il apparaît que des modifications doivent être
+apportées aux informations clés pour l’investisseur, la direction et la SICAV mettent
+immédiatement la version révisée à disposition.
+
+Art. 107e136
+
+Publication
+
+La direction et la SICAV publient les informations clés pour l’investisseur contenant
+une présentation dûment révisée des performances précédentes du placement collectif jusqu’au 31 décembre, au plus tard dans les 35 premiers jours ouvrables de chaque année.
 Art. 108
 
 Paiement; titrisation des parts
 (art. 78, al. 1 et 2, LPCC)
 
-1 Comme service de paiement, il y a lieu de prévoir une banque au sens de la loi sur
-
-les banques32 ou La Poste Suisse.
+1 Comme service de paiement, il y a lieu de prévoir une banque au sens de la loi du
+8 novembre 1934 sur les banques137.138
 2 Si le règlement prévoit la remise de certificats et si l’investisseur le demande, la
 
-banque dépositaire incorpore ses droits dans des papiers-valeurs (art. 965 CO33) sans
-valeur nominale, qui peuvent être libellés au nom d’une personne déterminée ou au
-porteur. Les certificats libellés au nom d’une personne déterminée sont créés comme
-des titres à ordre (art. 967 et 1145 CO).
+banque dépositaire incorpore les droits de l’investisseur dans des papiers-valeurs
+(art. 965 CO139) sans valeur nominale, qui sont libellés au nom d’une personne
+déterminée et créés comme des titres à ordre (art. 967 et 1145 CO).140
 3 Les certificats ne peuvent être émis qu’après paiement du prix d’émission.
+
+135
+136
+137
+138
+139
+140
+
+58
+
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+RS 952.0
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+RS 220
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+Placements collectifs de capitaux. O
+
+951.311
+
 4 L’émission de fractions de parts n’est autorisée que dans les fonds de placement.
 
 Art. 109
@@ -2990,21 +4363,9 @@ Suspension du rachat des parts
 nellement suspendu:
 a.
 
-32
-33
-
-40
-
 lorsqu’un marché, qui constitue la base de l’évaluation d’une part importante
 de la fortune du fonds, est fermé, ou lorsque le négoce sur un tel marché est
 limité ou suspendu;
-
-RS 952.0
-RS 220
-
-Placements collectifs de capitaux. O
-
-951.311
 
 b.
 
@@ -3024,7 +4385,13 @@ intérêts des autres investisseurs peuvent être affectés de manière considé
 
 d’audit et à la FINMA. Elle doit également être annoncée aux investisseurs de
 manière appropriée.
+
+59
+
+951.311
 Art. 111
+
+Instituts de crédit
 
 Rachat forcé
 (art. 82 LPCC)
@@ -3035,9 +4402,11 @@ tionnels.
 2 Le règlement doit énoncer les raisons permettant un rachat forcé.
 
 Section 4
-Art. 112
 
 Placements collectifs ouverts à compartiments
+
+Art. 112
+
 Compartiments
 (art. 92 à 94, LPCC)
 
@@ -3075,12 +4444,7 @@ chaque compartiment ne répond que de ses propres engagements.
 tisseurs qui passent d’un compartiment à un autre.
 5 L’art. 115 s’applique par analogie au regroupement de compartiments.
 
-41
-
-951.311
 Art. 113
-
-Instituts de crédit
 
 SICAV avec compartiments
 (art. 94 LPCC)
@@ -3098,8 +4462,13 @@ Conditions de la restructuration
 1 La direction peut regrouper des fonds de placement ou des compartiments:
 
 a.
+60
 
 si les contrats de fonds de placement le prévoient;
+
+Placements collectifs de capitaux. O
+
+951.311
 
 b.
 
@@ -3151,13 +4520,7 @@ minée, s’il peut être prévu que le regroupement prendra plus d’un jour.
 4 La direction informe la FINMA de l’achèvement du regroupement.
 5 Les al. 2 à 4 s’appliquent par analogie au transfert de patrimoine d’une SICAV.
 
-42
-
-Placements collectifs de capitaux. O
-
 Art. 116
-
-951.311
 
 Dissolution du placement collectif
 (art. 96 et 97, LPCC)
@@ -3182,26 +4545,47 @@ en demander l’autorisation à la FINMA.
 5 La résiliation du contrat de dépôt conclu entre la SICAV et la banque dépositaire
 
 doit être annoncée sans délai à la FINMA et à la société d’audit.
+61
+
+951.311
+
+Instituts de crédit
 
 Titre 3
 Chapitre 1
-Art. 117
 
 Placements collectifs fermés
 Société en commandite de placements collectifs
+
+Art. 117141
+
 But
 (art. 98, al. 1, LPCC)
 
-La société en commandite de placements collectifs gère uniquement sa propre fortune. Il lui est en particulier interdit de fournir à des tiers des prestations au sens de
-l’art. 29 de la loi.
+1 La société en commandite de placements collectifs gère uniquement sa propre
+
+fortune. Il lui est en particulier interdit de fournir à des tiers des prestations au sens
+de l’art. 29 de la loi ou d’exercer des activités entrepreneuriales dans un but commercial.
+2 Elle investit dans le capital-risque d’entreprises et de projets et peut définir leur
+
+orientation stratégique. Elle peut également investir dans des placements selon
+l’art. 121.
+3 Dans ce but, elle peut:
+
+a.
+
+prendre le contrôle des droits de vote dans des entreprises;
+
+b.
+
+siéger au sein de l’organe de direction suprême, de surveillance et de contrôle de ses participations afin de garantir les intérêts des commanditaires.
+
 Art. 118
 
 Associés indéfiniment responsables
 (art. 98, al. 2, LPCC)
 
-1 Les conditions d’autorisation de l’art. 14 de la loi s’appliquent par analogie aux
-
-associés indéfiniment responsables.
+1 …142
 2 Si la société a un associé indéfiniment responsable, celui-ci doit disposer d’un
 
 capital-actions libéré d’au moins 100 000 francs. Si elle a plusieurs associés indéfiniment responsables, ceux-ci doivent disposer ensemble d’un capital-actions libéré
@@ -3212,23 +4596,31 @@ al. 1, s’appliquent par analogie aux associés indéfiniment responsables.
 Art. 119
 
 Contrat de société
-(art. 9, al. 3, et 102, LPCC)
+(art. 9, al. 3 et 102, LPCC)143
 
 1 Les associés indéfiniment responsables peuvent déléguer les décisions en matière
 
 de placement ainsi que d’autres activités pour autant que ce soit dans l’intérêt d’une
 gestion appropriée.
-
-43
-
-951.311
-
-Instituts de crédit
-
 2 Ils mandatent uniquement des personnes suffisamment qualifiées pour garantir une
 
 exécution irréprochable des activités déléguées; ils assurent en outre l’instruction et
 la surveillance de ces personnes et contrôlent l’exécution du mandat.
+
+141
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+142 Abrogé par le ch. I de l’O du 13 fév. 2013, avec effet au 1er mars 2013 (RO 2013 607).
+143 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+62
+
+Placements collectifs de capitaux. O
+
+951.311
+
 3 Les personnes à la tête des associés indéfiniment responsables peuvent participer à
 
 la société en tant que commanditaires:
@@ -3244,7 +4636,12 @@ c.
 
 si la participation est souscrite au moment du lancement.
 
-4 Les modalités sont réglées dans le contrat de société.
+3bis Les particuliers fortunés au sens de l’art. 6 qui ont remis une déclaration par écrit
+
+au sens de l’art. 6a, al. 1, peuvent participer en tant que commanditaires si le contrat
+de société le prévoit.144
+4 Les modalités sont réglées dans le contrat de société, qui doit être rédigé dans une
+langue officielle. La FINMA peut autoriser une autre langue dans certains cas.145
 
 Art. 120
 
@@ -3276,15 +4673,48 @@ Autres placements
 
 1 Sont en particulier autorisés:
 
-a.
-
-des projets immobiliers et de construction;
-
+a.146 des projets immobiliers, de construction et d’infrastructure;
 b.
 
 des placements alternatifs.
 
 2 Les modalités sont réglées dans le contrat de société.
+3 Sont uniquement autorisés les projets immobiliers, de construction et d’infrastruc-
+
+ture de personnes qui ne sont pas directement ou indirectement liées:
+a.
+
+aux associés indéfiniment responsables;
+
+b.
+
+aux personnes responsables de l’administration et de la direction des
+affaires; ou
+
+144
+
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+145 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+146 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+63
+
+951.311
+c.
+
+Instituts de crédit
+
+aux investisseurs.147
+
+4 Les associés indéfiniment responsables, les personnes responsables de l’admini-
+
+stration et de la direction des affaires et les personnes physiques et morales qui leur
+sont proches, ainsi que les investisseurs d’une société en commandite de placements
+collectifs de capitaux ne peuvent ni acquérir de celle-ci aucune valeur immobilière
+ou valeur d’infrastructure, ni lui céder de telles valeurs.148
 
 Chapitre 2
 Art. 122
@@ -3301,9 +4731,60 @@ tiers des prestations au sens de l’art. 29 de la loi.
 2 Elle est autorisée à déléguer les décisions de placement ainsi que des tâches, pour
 
 autant que ce soit dans l’intérêt d’une gestion appropriée.
-44
+Art. 122a149
+
+Apport minimal
+(art 110, al. 2, LPCC)
+
+1 Au moment de la constitution des actions d’un montant de 500 000 francs au
+
+moins doivent être libérées en espèces.
+2 L’apport minimal doit être maintenu en permanence.
+3 Si l’apport minimal n’est pas respecté, la SICAF en informe immédiatement la
+
+FINMA.
+Art. 122b150
+
+Propres actions des organes
+(art. 110, al. 2, LPCC)
+
+Les organes doivent détenir en permanence, comme suit, des propres actions en
+pour-cent de la fortune totale de la SICAF, mais au plus 20 millions de francs:
+
+147
+
+a.
+
+1 % pour la part ne dépassant pas 50 millions de francs;
+
+b.
+
+¾ % pour la part comprise entre 50 et 100 millions de francs;
+
+c.
+
+½ % pour la part comprise entre 100 et 150 millions de francs;
+
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+148 Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+149 Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+150 Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+64
 
 Placements collectifs de capitaux. O
+
+d.
+
+¼ % pour la part comprise entre 150 et 250 millions de francs;
+
+e.
+
+⅛ % pour la part dépassant 250 millions de francs.
 
 Art. 123
 
@@ -3343,33 +4824,61 @@ Art. 127
 Placements collectifs étrangers
 Approbation
 Dénomination du placement collectif étranger
-(art. 120, al. 2, let. c et 122 LPCC)34
+(art. 120, al. 2, let. c et 122 LPCC)151
 
 Si la dénomination du placement collectif étranger est susceptible de prêter à confusion ou d’induire en erreur, la FINMA peut imposer l’ajout d’une mention distinctive.
-Art. 128
 
-Contrats écrits de représentation et de service de paiement
-(art. 120, al. 2, let. d, LPCC)
-
-1 La direction respectivement la société de fonds étrangère doit apporter la preuve
-
-qu’un contrat de représentation écrit la lie au représentant.
-2 La direction respectivement la société de fonds étrangère ainsi que la banque
-
-dépositaire doivent apporter la preuve qu’un contrat de service de paiement écrit les
-lie au service de paiement.
-
-34
+151
 
 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
 (RO 2008 571).
 
-45
+65
 
 951.311
-Art. 12935
+Art. 128152
 
 Instituts de crédit
+
+Contrat de représentation et de service de paiement
+(art. 120, al. 2, let. d, LPCC)
+
+1 La direction d’un placement collectif étranger ou la société de fonds étrangère
+
+autorisée à la distribution en Suisse doit apporter la preuve qu’elle a conclu un
+contrat de représentation écrit.
+2 La direction d’un placement collectif étranger ou la société de fonds étrangère
+autorisée à la distribution en Suisse ainsi que la banque dépositaire doivent apporter
+la preuve qu’elles ont conclu un contrat écrit de service de paiement.
+3 Concernant la distribution de placements collectifs étrangers en Suisse, le contrat
+de représentation définit notamment:
+
+a.
+
+les droits et obligations du placement collectif étranger et du représentant au
+sens de l’art. 124, al. 2, de la loi, en particulier ses obligations d’annoncer,
+de publier et d’informer, ainsi que les règles de conduite;
+
+b.
+
+le type de distribution du placement collectif en Suisse; et
+
+c.
+
+l’obligation du placement collectif étranger de rendre compte au représentant, en particulier en cas de modification du prospectus et de l’organisation
+du placement collectif étranger.
+
+4 La FINMA publie une liste des pays avec lesquels elle a conclu une convention de
+
+coopération et d’échange de renseignements en vertu de l’art. 120, al. 2, let. e, de la
+loi.
+Art. 128a153
+
+Obligations du représentant
+(art. 124, al. 2, LPCC)
+
+Le représentant d’un placement collectif étranger dispose d’une organisation appropriée pour remplir ses obligations selon l’art. 124 de la loi.
+Art. 129154
 
 Procédure simplifiée et accélérée
 (art. 120, al. 3, LPCC)
@@ -3377,7 +4886,23 @@ Procédure simplifiée et accélérée
 La FINMA peut prévoir, dans certains cas, une procédure d’approbation simplifiée
 et accélérée pour les placements collectifs étrangers, pour autant qu’ils aient été
 approuvés par une autorité de surveillance étrangère et que la réciprocité soit garantie.
+
+152
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+153 Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+154 Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+
+66
+
+Placements collectifs de capitaux. O
+
 Art. 130
+
+951.311
 
 Caducité de l’approbation
 (art. 15 et 120, LPCC)
@@ -3387,19 +4912,30 @@ de la loi devient caduque lorsque l’autorité de surveillance du pays d’orig
 sa propre approbation au placement collectif.
 
 Chapitre 2
-
-Représentant de placements collectifs étrangers
-
 Art. 131
 
+Représentant de placements collectifs étrangers
 Capital minimal et garantie
 (art. 14, al. 1, let. d, LPCC)
 
 1 Le représentant de placements collectifs étrangers doit disposer d’un capital mini-
 
-mal libéré en espèces d’au moins 100 000 francs.36
+mal libéré en espèces d’au moins 100 000 francs.155
 2 Au surplus, les art. 19 et 20 sont applicables par analogie.
 
+Art. 131a156
+
+Obligations du représentant lors de la distribution
+à des investisseurs qualifiés
+(art. 120, al. 4, LPCC)
+
+1 Le représentant d’un placement collectif étranger dont la distribution en Suisse
+
+n’est autorisée qu’à des investisseurs qualifiés doit conclure un contrat de distribution écrit selon l’art. 30a avec l’intermédiaire financier selon l’art. 19, al. 1bis, de la
+loi.
+2 Il s’assure que les investisseurs peuvent obtenir auprès de lui les documents affé-
+
+rents du placement collectif étranger.
 Art. 132
 
 Assurance responsabilité professionnelle
@@ -3411,20 +4947,30 @@ minimal ou de la garantie effective prévus à l’art. 131.
 Art. 133
 
 Prescriptions de publication et d’annonce
-(art. 75 à 77, 83, al. 4, 124, al. 2 et 156, al. 1, LPCC)
+(art. 75 à 77, 83, al. 4, et 124, al. 2, LPCC)157
 
-1 Le représentant d’un placement collectif étranger publie les documents afférents,
+1 Le représentant d’un placement collectif étranger publie les documents selon les
 
-tels que le prospectus et le prospectus simplifié, les statuts, le contrat de fonds de
-placement ainsi que les rapports annuel et semestriel, dans une langue officielle. La
-FINMA peut autoriser leur publication dans une autre langue, si elle n’est destinée
-qu’à un cercle particulier d’investisseurs.
+art. 13a et 15, al. 3, ainsi que les rapports annuel et semestriel dans une langue
+
+155
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
+(RO 2008 571).
+156 Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+157 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+
+67
+
+951.311
+
+Instituts de crédit
+
+officielle. La FINMA peut autoriser leur publication dans une autre langue, si elle
+n’est destinée qu’à un cercle particulier d’investisseurs.158
 2 Les publications et la publicité doivent contenir des indications sur:
-
-35
-36
-
-46
 
 a.
 
@@ -3434,37 +4980,26 @@ b.
 
 le représentant;
 
-Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
-(RO 2008 571).
-
-Placements collectifs de capitaux. O
-
-951.311
-
 c.
 
 le service de paiement;
 
-d.
+d.159 le lieu où les documents selon les art. 13a et 15, al. 3, ainsi que les rapports
+annuel et semestriel peuvent être obtenus gratuitement.
+3 Le représentant d’un placement collectif étranger remet immédiatement les rap-
 
-le lieu où les documents afférents, tels que le prospectus et le prospectus
-simplifié, les statuts, le contrat de fonds de placement ainsi que les rapports
-annuel et semestriel, peuvent être obtenus gratuitement.
-
-3 Le représentant remet immédiatement les rapports annuel et semestriel à la
-FINMA, lui communique immédiatement les modifications des documents afférents
-et publie ces modifications dans les organes de publication.37 Les art. 39, al. 1 et 41,
-al. 1, 2e phrase, sont applicables par analogie.
+ports annuel et semestriel à la FINMA, lui communique immédiatement les modifications des documents selon l’art. 13a et publie ces dernières dans les organes de
+publication. Les art. 39, al. 1, et 41, al. 1, 2e phrase, sont applicables par analogie.160
 4 Il publie la valeur nette d’inventaire des parts à intervalles réguliers.
+5 Les prescriptions de publication et d’annonce ne s’appliquent pas aux placements
+
+collectifs étrangers distribués exclusivement à des investisseurs qualifiés.161
 
 Titre 5
 
-Surveillance38
+Surveillance162
 
-Art. 134 à 14039
-Art. 14040
+Art. 134 à 140163
 Art. 141
 
 Maintien du placement collectif
@@ -3479,6 +5014,33 @@ obligations qui en découlent.
 
 par la loi, les créances et la propriété sur les avoirs et les droits faisant partie du
 fonds de placement.
+
+158
+159
+160
+161
+162
+163
+
+68
+
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
+Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+Abrogés par le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
+financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+
+Placements collectifs de capitaux. O
+
+951.311
+
 3 Si le maintien de la SICAV est dans l’intérêt des investisseurs et que l’on trouve
 
 une nouvelle SICAV, la FINMA peut décider du transfert du patrimoine à cette
@@ -3492,26 +5054,8 @@ Forme des documents à remettre
 
 requise pour la remise:
 a.
-37
-38
-39
-40
 
 des prospectus et des prospectus simplifiés;
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
-(RO 2008 571).
-Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-Abrogés par le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-Abrogé par le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-
-47
-
-951.311
-
-Instituts de crédit
 
 b.
 
@@ -3527,7 +5071,7 @@ Titre 6
 
 Dispositions finales et transitoires
 
-Art. 14341
+Art. 143164
 Art. 144
 
 Dispositions transitoires
@@ -3562,7 +5106,20 @@ délai d’un an à compter de l’entrée en vigueur de la présente ordonnance
 5 Une année après l’entrée en vigueur de la présente ordonnance, les cautionnements
 
 solidaires visés à l’art. 15, al. 1, let. e, de l’ordonnance du 19 octobre 1994 sur les
-fonds de placement42 ne seront plus reconnus comme fonds propres.
+fonds de placement165 ne seront plus reconnus comme fonds propres.
+
+164
+165
+
+Abrogé par le ch. I de l’O du 29 juin 2011, avec effet au 15 juil. 2011 (RO 2011 3177).
+[RO 1994 2547, 1997 85 art. 57 ch. 2 2779 ch. II 64, 2000 2713, 2004 2073 3535]
+
+69
+
+951.311
+
+Instituts de crédit
+
 6 Les représentants de placements collectifs étrangers existants doivent être confor-
 
 mes aux dispositions régissant le capital minimal (art. 131) et l’assurance responsabilité professionnelle (art. 132) dans le délai d’un an à compter de l’entrée en
@@ -3573,23 +5130,11 @@ de fonds de placement d’investisseurs institutionnels dont la trésorerie est 
 titre professionnel, en vertu de l’art. 2, al. 2, de l’ordonnance sur les fonds de placement (art. 10, al. 5, LPCC), restent en vigueur.
 8 Les organes de révision des gestionnaires ainsi que des représentants de place-
 
-ments collectifs étrangers doivent remplir au moins les conditions de la reconnais41
-42
-
-48
-
-Abrogé par le ch. I de l’O du 29 juin 2011, avec effet au 15 juil. 2011 (RO 2011 3177).
-[RO 1994 2547, 1997 85 art. 57 ch. 2 2779 ch. II 64, 2000 2713, 2004 2073 3535]
-
-Placements collectifs de capitaux. O
-
-951.311
-
-sance prévues à l’art. 136 dans le délai d’un an à compter de l’entrée en vigueur de
+ments collectifs étrangers doivent remplir au moins les conditions de la reconnaissance prévues à l’art. 136 dans le délai d’un an à compter de l’entrée en vigueur de
 la présente ordonnance.
 9 Dans certains cas, la FINMA peut prolonger les délais mentionnés dans cet article.
 
-Art. 144a43
+Art. 144a166
 
 Dispositions transitoires de la modification du 29 juin 2011
 concernant les placements collectifs suisses
@@ -3604,7 +5149,7 @@ compter de l’entrée en vigueur de la modification du 29 juin 2011.
 qui sont approuvés dans un délai d’un an à compter de l’entrée en vigueur de la
 modification, la direction de fonds et la SICAV peuvent publier des prospectus
 simplifiés conformément à l’annexe 2. L’al. 1 est applicable.
-Art. 144b44
+Art. 144b167
 
 Dispositions transitoires de la modification du 29 juin 2011
 concernant les placements collectifs étrangers
@@ -3619,27 +5164,81 @@ l’entrée en vigueur de la modification du 29 juin 2011.
 en valeurs mobilières ou à des autres fonds en placements traditionnels et qui sont
 approuvés à la distribution au public en Suisse ou à partir de la Suisse dans un délai
 d’un an à compter de l’entrée en vigueur de la modification, les représentants peuvent publier des prospectus simplifiés conformément à l’annexe 2. L’al. 1 est applicable.
+
+166
+
+Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 15 juil. 2011
+(RO 2011 3177).
+167 Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 15 juil. 2011
+(RO 2011 3177).
+
+70
+
+Placements collectifs de capitaux. O
+
+Art. 144c168
+
+951.311
+
+Dispositions transitoires de la modification du 13 février 2013
+
+1 Les banques, les négociants en valeurs mobilières, les entreprises d’assurance et les
+
+gestionnaires de placements collectifs qui opèrent en qualité de représentants de
+placements collectifs étrangers au moment de l’entrée en vigueur de la modification
+du 13 février 2013 doivent satisfaire aux exigences légales et présenter une demande
+d’autorisation de représentant de placements collectifs étrangers dans un délai d’un
+an à compter de l’entrée en vigueur de la modification. Ils peuvent poursuivre leur
+activité jusqu’à ce que leur demande fasse l’objet d’une décision.
+2 Les gestionnaires de placements collectifs étrangers qui sont organisés selon le
+
+droit suisse, les directions et les SICAF existantes doivent satisfaire aux exigences
+en matière de capital selon les art. 19 à 22, 48 et 122b dans un délai d’un an à compter de l’entrée en vigueur de la présente modification.
+3 Les titulaires d’une autorisation selon l’art. 13, al. 2, let. a à d et f à h de la loi
+
+doivent satisfaire aux exigences en matière d’organisation selon l’art. 12 ainsi que de
+gestion des risques, de système de contrôle interne et de mise en conformité selon
+l’art. 12a dans un délai d’un an à compter de l’entrée en vigueur de la présente
+modification.
+4 Les banques dépositaires doivent satisfaire aux exigences en matière d’organisa-
+
+tion selon les art. 12a et 102a dans un délai d’un an à compter de l’entrée en vigueur
+de la présente modification.
+5 Les intermédiaires financiers qui distribuent des placements collectifs étrangers à
+
+des investisseurs qualifiés doivent respecter les conditions de l’art. 30a dans les deux
+ans à compter de l’entrée en vigueur de la présente modification.
+6 Les charges existantes au sens de l’art. 96, al. 1, qui dépassent la valeur limite
+
+doivent être adaptées dans un délai de 5 ans.
+7 Les certificats créés comme des papiers-valeurs selon l’art. 108, al. 2, et libellés au
+
+nom du détenteur doivent être convertis en papiers-valeurs libellés au nom d’une
+personne déterminée d’ici au 31 décembre 2016.
+8 Les sociétés en commandite de placements collectifs qui acceptent des particuliers
+
+fortunés au sens de l’art. 119, al. 3bis en tant que commanditaires doivent adapter
+leur contrat de société dans un délai de deux ans. A compter de l’entrée en vigueur
+de la présente modification, les investisseurs qualifiés au sens de l’art. 10, al. 3ter, de
+la loi, ne pourront plus acquérir de participations en tant que commanditaires.
 Art. 145
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
-43
-44
+168
 
-Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 15 juil. 2011
-(RO 2011 3177).
-Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 15 juil. 2011
-(RO 2011 3177).
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
 
-49
+71
 
 951.311
 
 Instituts de crédit
 
-Annexe 1
+Annexe 1169
 (art. 106)
 
 Contenu minimal du prospectus
@@ -3651,12 +5250,12 @@ Informations sur le placement collectif
 
 1.1
 
-Date de constitution et information sur le pays du fonds dans lequel le placement collectif a été fondé;
+Date de constitution et indication du pays dans lequel le placement collectif
+a été constitué;
 
 1.2
 
-Durée du placement collectif, s’il est de durée déterminée (art. 26, al. 3,
-let. i, et 43, LPCC);
+Durée du placement collectif, s’il est de durée déterminée (art. 43 LPCC);
 
 1.3
 
@@ -3665,7 +5264,7 @@ Indications générales sur le régime fiscal applicable au placement collectif
 
 1.4
 
-Date de clôture des comptes annuels et fréquence des versements;
+Exercice annuel;
 
 1.5
 
@@ -3685,43 +5284,50 @@ sont cotées ou négociées;
 
 1.8
 
-Modalités et conditions d’émission et/ou de vente, de rachat et/ou de remboursement des parts (p. ex. méthode, fréquence du calcul et de la publication du prix, avec indication du support de publication; informations sur les
-coûts liés à la vente, à l’émission, au rachat et au remboursement des parts)
-et conditions auxquelles il est possible d’y surseoir;
+Modalités et conditions liées à la souscription, à la conversion et au remboursement des parts, y compris la possibilité pour les investisseurs de procéder à une souscription ou un remboursement en nature (p. ex. méthode,
+fréquence du calcul et de la publication du prix, avec indication du support
+de publication; informations sur les coûts liés à la vente, à l’émission, au
+rachat et au remboursement des parts) et conditions auxquelles il est possible
+d’y surseoir;
 
 1.9
 
-Informations sur le calcul et l’affectation des résultats;
+Informations sur le calcul et l’affectation des résultats et la fréquence des
+versements en cas de politique de distribution;
 
 1.10
 
-Description des objectifs de placement, de la politique de placement et de
-ses restrictions, ainsi que des instruments et des techniques de placement
-admis et de leur étendue;
+Description des objectifs de placement, de la politique de placement, de la
+liste des placements autorisés, des techniques de placement utilisées, des restrictions d’investissement et autres règles applicables en matière de gestion
+des risques;
 
 1.11
 
-Indications sur l’évaluation de la fortune;
+Indications sur les règles applicables au calcul de la valeur nette d’inventaire;
 
 1.12
 
 Indications sur le calcul et le montant des rémunérations à la charge du
-placement collectif versées à la direction, à la SICAV, à la banque dépositaire et à des tiers; indications sur l’utilisation escomptée de la commission de
-gestion, sur une éventuelle commission de performance (performance fee),
-sur le coefficient de la totalité des coûts grevant régulièrement la fortune du
-fonds (total expense ratio, TER) et sur le taux de rotation du portefeuille
-(portfolio turnover rate, PTR); enfin, le cas échéant, indications sur les rétrocessions et autres avantages patrimoniaux;
+placement collectif versées à la direction, à la banque dépositaire, au ges-
 
-50
+169
+
+72
+
+Mise à jour selon le ch. II de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 607).
 
 Placements collectifs de capitaux. O
 
 951.311
 
+tionnaire de placements collectifs, aux distributeurs conformément à l’art. 37
+de la loi; indications sur les frais accessoires, sur une éventuelle commission
+de performance, sur le coefficient de la totalité des coûts grevant régulièrement la fortune du fonds (total expense ratio, TER); enfin, le cas échéant,
+indications sur les rétrocessions et autres avantages patrimoniaux; indications sur le calcul et le montant des rémunérations à la charge des investisseurs conformément à l’art. 38 de la loi;
 1.13
 
-Indication du lieu où le règlement, lorsqu’il n’est pas annexé au prospectus,
-et les rapports périodiques peuvent être obtenus;
+Indication du lieu où le contrat de fonds, lorsqu’il n’est pas annexé au prospectus, et les rapports annuel et semestriel peuvent être obtenus;
 
 1.14
 
@@ -3805,20 +5411,19 @@ Autres activités importantes des tiers;
 
 Connaissances techniques des tiers chargés de tâches administratives et
 décisionnelles.
+73
+
+951.311
 
 5
+
+Instituts de crédit
 
 Autres informations
 Informations sur les paiements aux investisseurs et sur le rachat de parts,
 ainsi qu’informations et publications sur le placement collectif en relation
 aussi bien avec l’Etat où il a son siège qu’avec les éventuels autres Etats où
 les parts sont distribuées.
-
-51
-
-951.311
-
-Instituts de crédit
 
 6
 
@@ -3836,17 +5441,16 @@ Profil de l’investisseur type pour lequel le placement collectif est conçu.
 7
 
 Informations économiques
-Coûts ou émoluments éventuels, à l’exception de ceux mentionnés sous le
-ch. 1.8, répartis en deux catégories, selon qu’ils sont à la charge de
-l’investisseur ou à la charge de la fortune du placement collectif.
+Coûts ou émoluments éventuels, à l’exception de ceux mentionnés au ch. 1.8
+et 1.12, répartis en deux catégories, selon qu’ils sont à la charge de l’investisseur ou de la fortune du placement collectif.
 
-52
+74
 
 951.311
 
 Placements collectifs de capitaux. O
 
-Annexe 245
+Annexe 2170
 (art. 107a)
 
 Prospectus simplifié pour fonds immobiliers
@@ -3931,12 +5535,12 @@ Informations sur les commissions d’émission et de rachat de parts;
 Indications sur les commissions et sur les coûts à la charge des investisseurs
 ou de la fortune du fonds; indications sur l’utilisation escomptée de la commission de gestion, sur une éventuelle commission de performance (performance fee), sur le coefficient de la totalité des coûts grevant régulièrement la
 
-45
+170
 
-Mise à jour par le ch. II al. 1 de l’O du 29 juin 2011, en vigueur depuis le 15 juil. 2011
-(RO 2011 3177).
+Mise à jour par le ch. II al. 1 de l’O du 29 juin 2011 (RO 2011 3177) et le ch. II de l’O du
+13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
 
-53
+75
 
 951.311
 
@@ -3991,13 +5595,13 @@ des informations supplémentaires;
 
 Date de publication du prospectus simplifié.
 
-54
+76
 
 951.311
 
 Placements collectifs de capitaux. O
 
-Annexe 346
+Annexe 3171
 (art. 143)
 
 Prospectus simplifié pour fonds en valeurs mobilières
@@ -4048,23 +5652,22 @@ d’investissement.
 Le document doit contenir la déclaration suivante:
 «Ce placement collectif est approuvé et surveillé par [autorité de surveillance compétente]».
 
+171
+
+Nouvelle teneur selon le ch. II al. 2 de l’O du 29 juin 2011, en vigueur depuis le
+15 juil. 2011 (RO 2011 3177).
+
+77
+
+951.311
 1.7
+
+Instituts de crédit
 
 Les informations relatives à la date de publication sont notifiées par la
 déclaration suivante:
 «Les informations clés pour l’investisseur ici fournies sont exactes et à jour
 au [date de publication]».
-
-46
-
-Nouvelle teneur selon le ch. II al. 2 de l’O du 29 juin 2011, en vigueur depuis le
-15 juil. 2011 (RO 2011 3177).
-
-55
-
-951.311
-
-Instituts de crédit
 
 2
 
@@ -4127,18 +5730,18 @@ des placements collectifs ayant des caractéristiques similaires (ci-après; pla
 éléments nécessaires à une bonne compréhension de la rémunération (payoff) et des facteurs dont il est prévu qu’ils détermineront les performances, y
 compris, si nécessaire, des renvois aux informations détaillées figurant dans
 le règlement et le prospectus relatifs au placement collectif. Les informations
-contiennent une explication de la formule ou du mode de calcul de la rémunération du placement collectif.
-L’explication ci-dessus concernant la formule et le mode de calcul de la
-rémunération est assortie d’une illustration montrant au moins trois scénarios
-de performance possibles pour le placement collectif structuré. Les scénarios
-sont choisis de façon à montrer dans quelles circonstances la formule peut
 
-56
+78
 
 Placements collectifs de capitaux. O
 
 951.311
 
+contiennent une explication de la formule ou du mode de calcul de la rémunération du placement collectif.
+L’explication ci-dessus concernant la formule et le mode de calcul de la
+rémunération est assortie d’une illustration montrant au moins trois scénarios
+de performance possibles pour le placement collectif structuré. Les scénarios
+sont choisis de façon à montrer dans quelles circonstances la formule peut
 donner un rendement élevé, moyen ou faible et, lorsque cela est pertinent,
 négatif, pour l’investisseur.
 Ces scénarios sont fondés sur des hypothèses raisonnables et prudentes en ce
@@ -4185,14 +5788,13 @@ placements collectifs seront sélectionnés dans la gestion courante.
 
 La présente section peut contenir d’autres éléments que ceux énumérés sous
 ch. 2.7 à 2.12, y compris une description de la stratégie d’investissement du
-placement collectif, lorsque ces éléments sont nécessaires pour décrire adéquatement les objectifs et la politique de placement du placement collectif.
-
-57
+79
 
 951.311
 
 Instituts de crédit
 
+placement collectif, lorsque ces éléments sont nécessaires pour décrire adéquatement les objectifs et la politique de placement du placement collectif.
 3
 
 Profil de risque et de rendement
@@ -4229,22 +5831,22 @@ une garantie d’un tiers, ou lorsque l’exposition de ses investissements rés
 – les risques opérationnels et les risques liés à la garde des actifs,
 – l’impact des instruments financiers dérivés sur le profil de risque
 du placement collectif, lorsque ces techniques sont utilisées pour
-obtenir, augmenter ou réduire une exposition à des actifs sousjacents;
 
+80
+
+Placements collectifs de capitaux. O
+
+951.311
+
+obtenir, augmenter ou réduire une exposition à des actifs sousjacents;
 3.2
 
 Lorsque le placement collectif investit une part importante de sa fortune
 dans d’autres placements collectifs, l’explication textuelle visée au ch. 3.1
 let. b tient compte des risques inhérents à chaque placement collectif cible,
-
-58
-
-951.311
-
-Placements collectifs de capitaux. O
-
 dans la mesure où ces facteurs de risque sont susceptibles d’être importants
 pour le placement collectif dans son ensemble.
+
 3.3
 
 L’indicateur synthétique classe le placement collectif sur une échelle allant
@@ -4276,7 +5878,12 @@ expliqués de façon cohérente.
 
 Frais
 
+81
+
+951.311
 4.1
+
+Instituts de crédit
 
 Les frais doivent être présentés sous la forme d’un tableau présenté comme
 suit;
@@ -4304,12 +5911,6 @@ Commission de performance
 
 * par an de tout rendement réalisé par le placement collectif qui dépasse la valeur de
 référence définie pour cette commission, à savoir [nom de la valeur de référence]
-
-59
-
-951.311
-
-Instituts de crédit
 
 Un pourcentage est indiqué pour chacun des frais listés ci-dessus.
 En cas de commission de performance, le montant facturé au titre du dernier
@@ -4339,7 +5940,16 @@ des maximums et que, dans certains cas, l’investisseur paie moins,
 – une déclaration précisant que l’investisseur pourra obtenir de son
 conseiller ou de son distributeur financier la communication du
 montant effectif des commissions d’émission et de rachat;
-b. en ce qui concerne les frais courants, une déclaration précisant que le
+
+82
+
+Placements collectifs de capitaux. O
+
+b.
+
+951.311
+
+en ce qui concerne les frais courants, une déclaration précisant que le
 chiffre communiqué se fonde sur les frais de l’exercice précédent, clos
 en [indiquer le mois et l’année], et que ce chiffre peut varier d’un exercice à l’autre.
 
@@ -4365,18 +5975,11 @@ cas c’est ce chiffre qui est communiqué.
 
 Lorsque le placement collectif investit une part importante de sa fortune
 dans d’autres placements collectifs, la description des frais tient compte de
-tout frais supporté par le placement collectif lui-même en tant qu’investis-
-
-60
-
-Placements collectifs de capitaux. O
-
-951.311
-
-seur dans les placements collectifs cibles. En particulier, le placement
+tout frais supporté par le placement collectif lui-même en tant qu’investisseur dans les placements collectifs cibles. En particulier, le placement
 collectif tient compte des commissions d’émission et de rachat et des frais
 courants prélevés par les placements collectifs cibles dans le calcul de ses
 propres frais.
+
 4.8
 
 La section «Frais» contient, le cas échéant, un renvoi aux parties du règlement où des informations plus détaillées sur les frais peuvent être trouvées, y
@@ -4412,10 +6015,15 @@ Pour toute année pour laquelle aucune donnée n’est disponible, le diagramme 
 5.5
 
 Une simulation des performances pour la période durant laquelle des données ne sont pas encore disponibles n’est autorisée que pour une nouvelle
+83
+
+951.311
+
+Instituts de crédit
+
 classe de parts d’un placement collectif existant ou d’un compartiment existant, par analogie aux performances d’une autre classe de parts pour autant
 que les deux classes ne diffèrent pas substantiellement quant à leur participation à la fortune du placement collectif. La simulation doit être correcte, claire et non trompeuse. Dans un tel cas, le fait qu’il s’agit d’une simulation doit
 être clairement indiqué dans le diagramme en bâtons.
-
 5.6.
 
 Dans le cas d’un placement collectif ne disposant pas encore de données
@@ -4436,12 +6044,6 @@ Dans le cas d’un placement collectif ne disposant pas de données relatives à
 ses performances passées sur la période requise de cinq ou dix ans, la valeur
 de référence visée sous ch. 5.7 n’est pas affichée pour les années durant
 lesquelles le placement collectif n’existait pas encore.
-
-61
-
-951.311
-
-Instituts de crédit
 
 5.9
 
@@ -4478,6 +6080,12 @@ réalisé en pourcentage;
 Les informations clés pour l’investisseur ne contiennent aucune information
 sur les performances passées pour l’année civile en cours.
 
+84
+
+Placements collectifs de capitaux. O
+
+951.311
+
 5.13
 
 Lorsqu’un changement important survient dans les objectifs et la politique
@@ -4503,12 +6111,6 @@ Le nom de la banque dépositaire
 Où et comment obtenir de plus amples informations sur le placement collectif et une copie de son règlement, de son prospectus, de son dernier rapport
 annuel et de tout rapport semestriel ultérieur, avec mention de la ou des langues dans lesquelles ces documents sont disponibles et du fait qu’ils peuvent
 être obtenus gratuitement
-
-62
-
-Placements collectifs de capitaux. O
-
-951.311
 
 6.3
 
@@ -4550,6 +6152,12 @@ Les informations clés pour l’investisseur ne dépassent pas deux pages de
 format A-4 lorsqu’elles sont imprimées et ne dépassent pas trois pages de
 format A-4 dans le cas d’un placement collectif structuré.
 
+85
+
+951.311
+
+Instituts de crédit
+
 7.2
 
 Les informations clés pour l’investisseur
@@ -4577,10 +6185,4 @@ Lorsque le dessin de la marque d’entreprise de la direction de fonds ou du
 groupe auquel elle appartient est utilisé, il n’est pas de nature à distraire
 l’investisseur ni à obscurcir le texte.
 
-63
-
-951.311
-
-64
-
-Instituts de crédit
+86
