@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "243"
 title: "Notariatsgebührenverordnung"
 lang: "de"
-version: "2009-07-01"
-source: "https://zh.odat.ch/cc/243-066.html"
+version: "2013-03-01"
+source: "https://zh.odat.ch/cc/243-080.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23069"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -44,7 +44,8 @@ Es werden keine Gebühren erhoben für
 - b. Pfandrechtsherabsetzungen und Vorgangsänderungen, vorbehalten bleibt Ziff. 2.3.6.2 des Anhangs,
 - c. Registereinträge als Ergebnis eines Bereinigungsverfahrens, vorbehalten bleibt Ziff. 2.8.1 des Anhangs,
 - d. die Umlegung von land- und forstwirtschaftlichen Grundstücken zur Schaffung von grösseren Bewirtschaftungseinheiten, sofern mindestens fünf Grundeigentümerinnen oder Grundeigentümer beteiligt sind,
-- e. die Anmerkung von Lagefixpunkten und öffentlichen Gewässern.
+- e. die Anmerkung von Lagefixpunkten und öffentlichen Gewässern,
+- f. [^5] Sicherstellungen von Darlehen und Guthaben infolge Umwandlung früherer Investitionsbeiträge und Darlehen des Kantons und der Gemeinden im Sinne von §§ 28–30 des Spitalplanungs- und -finanzierungsgesetzes vom 2. Mai 2011[^6].
 
 ###### § 5 Mehrere Abwicklungsarten
 
@@ -89,7 +90,7 @@ Die Kosten einer Sühnverhandlung gemäss Ziff. 2.8.2 des Anhangs werden den Par
 
 ###### § 12 Hilfspersonen für Behinderte
 
-<sup>1</sup> Ist bei der Abwicklung eines Geschäftes mit einer Person mit einer Behinderung im Sinne des Behindertengleichstellungsgesetzes[^5] der Beizug einer Hilfsperson erforderlich, trägt der Staat die dafür erforderlichen Kosten.
+<sup>1</sup> Ist bei der Abwicklung eines Geschäftes mit einer Person mit einer Behinderung im Sinne des Behindertengleichstellungsgesetzes[^7] der Beizug einer Hilfsperson erforderlich, trägt der Staat die dafür erforderlichen Kosten.
 
 <sup>2</sup> Der Beizug der Hilfsperson erfolgt im Einvernehmen mit dem Notariat.
 
@@ -120,7 +121,7 @@ Die Kosten einer Sühnverhandlung gemäss Ziff. 2.8.2 des Anhangs werden den Par
 
 ###### § 16 Rechtsöffnungstitel
 
-Rechtskräftige Rechnungen über die Notariats- und Grundbuchgebühren sowie den Auslagenersatz sind vollstreckbaren gerichtlichen Urteilen gleichgestellt (Art. 80 Abs. 2 SchKG[^6]).
+Rechtskräftige Rechnungen über die Notariats- und Grundbuchgebühren sowie den Auslagenersatz sind vollstreckbaren gerichtlichen Urteilen gleichgestellt (Art. 80 Abs. 2 SchKG[^8]).
 
 ###### § 17 Inkrafttreten
 
@@ -161,9 +162,6 @@ Ansatz/Fr. Grundbuchgebühren siehe Ziff.:
 |  | mindestens | 150 |  |
 | – beim Fehlen einer Gegenleistung | 150–1000 |  |  |
 | 1.4.1.2 | Änderung | 150–1000 |  |
-
-|  |  | Ansatz/Fr. | Grundbuchgebühren siehe Ziff.: |
-|---|---|---|---|
 | 1.4.2 | Aufhebung und Änderung privatrechtlicher Eigentumsbeschränkungen |  |  |
 | 1.4.2.1 | Dienstbarkeiten – vom Wert der Gegenleistung (bei wiederkehrenden Leistungen höchstens vom 20-fachen Wert der Jahresleistung) | 1‰ | 2.4 |
 |  | mindestens | 150 |  |
@@ -189,7 +187,7 @@ Ansatz/Fr. Grundbuchgebühren siehe Ziff.:
 | 2.2.3.2 | Abtretung an öffentliches Strassengebiet pro Abtretungsobjekt | 50 | 1.1.2.2 |
 | 2.2.4 | Eigentumsänderung an Bauten als Folge der Aufnahme eines Baurechts oder der Löschung eines aufgenommenen Baurechts vom Verkehrswert mindestens | 1,5‰ 100 | 1.1.1 |
 | 2.2.5 | Erbfolge pro Grundstück | 50 |  |
-| im Rahmen von | 100–300 |  |  |
+|  | im Rahmen von | 100–300 |  |
 
 |  |  | Ansatz/Fr. | Beurkundungsgebühren siehe Ziff.: |
 |---|---|---|---|
@@ -277,37 +275,28 @@ Beurkundungsgebühren siehe Ziff.:
 
 # 2.6 Grundstücksbeschreibung
 
-| 2.6.1 | Mutationen (ohne Quartierpläne) pro altes und neues Grundstück, unter Berücksichtigung der zu bereinigenden Anmerkungen, Vormerkungen, Dienstbarkeiten und Grundlasten 50–200 |
-|---|---|
-| 2.6.2 | Änderung des Beschriebs bei Stockwerkeigentum pro Grundstück 50–200 |
-
-# 2.7 Anmerkungen
-
-- 2.7.1 Zugehör
-
-|  | pro Grundstück | 50–250 |
+| 2.6.1 | Mutationen (ohne Quartierpläne) pro altes und neues Grundstück, unter Berücksichtigung der zu bereinigenden Anmerkungen, Vormerkungen, Dienstbarkeiten und Grundlasten | 50–200 |
 |---|---|---|
-| 2.7.2 | aus landwirtschaftlichem Bodenrecht |  |
-| pro Grundstück | 20 |  |
+| 2.6.2 | Änderung des Beschriebs bei Stockwerkeigentum pro Grundstück | 50–200 |
+| 2.7 | Anmerkungen |  |
+| 2.7.1 | Zugehör pro Grundstück | 50–250 |
+| 2.7.2 | aus landwirtschaftlichem Bodenrecht pro Grundstück | 20 |
 | pro Anmerkung höchstens | 100 |  |
-| 2.7.3 | Übrige Anmerkungen |  |
-| pro Grundstück | 50 |  |
+| 2.7.3 | Übrige Anmerkungen pro Grundstück | 50 |
 | im Rahmen von | 100–500 |  |
+| 2.7.4 | Änderung von Anmerkungen die Hälfte der Gebühr für die Anmerkung |  |
 
-- 2.7.4 Änderung von Anmerkungen die Hälfte der Gebühr für die Anmerkung Beurkundungsgebühren siehe Ziff.:
+Ansatz/Fr.
+
+Beurkundungsgebühren siehe Ziff.:
 
 # 2.8 Einführung des Grundbuchs
 
-| 2.8.1 | Bereinigung der Rechtsverhältnisse, sofern damit eine Neufassung von Dienstbarkeiten, Grundlasten und angemerkten Rechtsverhältnissen oder die Eintragung bereits bestehender dinglicher Rechte (Art. 43 SchlT ZGB<sup>[^7]</sup>) verbunden ist, inbegriffen die Einvernahme der Grundeigentümerin oder des Grundeigentümers und die Protokollführung pro Grundstück | 50–250 |
+| 2.8.1 | Bereinigung der Rechtsverhältnisse, sofern damit eine Neufassung von Dienstbarkeiten, Grundlasten und angemerkten Rechtsverhältnissen oder die Eintragung bereits bestehender dinglicher Rechte (Art. 43 SchlT ZGB<sup>[^9]</sup>) verbunden ist, inbegriffen die Einvernahme der Grundeigentümerin oder des Grundeigentümers und die Protokollführung pro Grundstück | 50–250 |
 |---|---|---|
 | 2.8.2 | Sühnverhandlung inbegriffen Protokollführung, Weisung und Amtsbericht oder Ausarbeitung eines Vergleichs. Es wird die gleiche Gebühr wie im Sühnverfahren vor der Friedensrichterin oder dem Friedensrichter erhoben. |  |
 | 2.9 | Selbstständiger besonderer Eintrag wofür keine andere Gebühr vorgesehen ist (sofern nicht § 3 oder § 4 Anwendung findet) pro Grundstück im Rahmen von | 50 100–300 |
-
-# 2.10 Abweisung der Anmeldung
-
-| wenn sie rechtskräftig wird |  |
-|---|---|
-| die Hälfte der für den Vollzug der Anmeldung vorgesehenen Gebühr im Rahmen von | 100–500 |
+| 2.10 | Abweisung der Anmeldung wenn sie rechtskräftig wird die Hälfte der für den Vollzug der Anmeldung vorgesehenen Gebühr im Rahmen von | 100–500 |
 
 Ansatz/Fr.
 
@@ -333,12 +322,11 @@ vom Inventarwert aller Aktiven, pro angefangenen oder ganzen Monat
 # 3.3 Verwaltung eines Grundstücks
 
 - 3.3.1 durch das Amt allein
+  - vom erzielten oder erzielbaren Miet- oder Pachtzins 5%
+  - bei Beträgen über Fr. 200 000 pro Jahr und Gebäude 3–5% auf das Jahr gerechnet mindestens 10 000
 
-|  | – vom erzielten oder erzielbaren Miet- oder Pachtzins | 5% |
+|  | – bei nicht vermietbaren Objekten pro Stunde | 180 |
 |---|---|---|
-| – bei Beträgen über Fr. 200 000 pro Jahr und Gebäude | 3–5% |  |
-| auf das Jahr gerechnet mindestens | 10 000 |  |
-| – bei nicht vermietbaren Objekten pro Stunde | 180 |  |
 | 3.3.2 | unter Mitwirkung von Dritten – vom erzielten oder erzielbaren Miet- oder Pachtzins | 1% |
 | – bei Beträgen über Fr. 200 000 pro Jahr und Gebäude | 0,5–1% |  |
 | auf das Jahr gerechnet mindestens | 2000 |  |
@@ -388,16 +376,18 @@ Stiftung
 |---|---|---|
 | im Rahmen von | 100–500 |  |
 
-- 4.4.2 Verpfründungsvertrag Grundgebühr 300–500
-  - für Grundstücke zusätzlich die Gebühr nach Ziff. 1.1.1 – für übriges Vermögen zusätzlich 1‰
+- 4.4.2 Verpfründungsvertrag Grundgebühr 300–500 – für Grundstücke zusätzlich die Gebühr nach Ziff. 1.1.1 – für übriges Vermögen zusätzlich 1‰
 - 4.4.3 Gesellschaftsrechtliche Beurkundungen
 - 4.4.3.1 Gründung oder Kapitalerhöhung einer AG oder GmbH vom Kapital oder vom Erhöhungsbetrag 1‰
-  - für Publikumsgesellschaften gemäss Art. 727 Abs. 1 Ziff. 1 OR[^8] im Rahmen von 500–15 000
-- für grössere Unternehmen gemäss Art. 727 Abs. 1 Ziff. 2 und 3 OR[^8] im Rahmen von 500–10 000 – für die übrigen Gesellschaften im Rahmen von 500–5000
+  - für Publikumsgesellschaften gemäss Art. 727 Abs. 1 Ziff. 1 OR[^10] im Rahmen von 500–15 000
+- für grössere Unternehmen gemäss Art. 727 Abs. 1 Ziff. 2 und 3 OR[^10] im Rahmen von 500–10 000 – für die übrigen Gesellschaften im Rahmen von 500–5000
 - 4.4.3.2 Übrige gesellschaftsrechtliche Urkunden, wie Statutenänderung, Feststellungen usw. vom Kapital 0,2–0,5‰
-  - Publikumsgesellschaften gemäss Art. 727 Abs. 1 Ziff. 1 OR[^8] im Rahmen von 250–7500
-- für grössere Unternehmen gemäss Art. 727 Abs. 1 Ziff. 2 und 3 OR[^8] im Rahmen von 250–5000
-- für die übrigen Gesellschaften im Rahmen von 250–2500 Für Geschäfte mit geringerer Bedeutung setzt die Finanzdirektion die Höchstbeträge bis auf 40% herab.
+  - Publikumsgesellschaften gemäss Art. 727 Abs. 1 Ziff. 1 OR[^10] im Rahmen von 250–7500
+
+| – für grössere Unternehmen gemäss Art. 727 Abs. 1 Ziff. 2 und 3 OR<sup>[^10]</sup> im Rahmen von | 250–5000 |
+|---|---|
+| – für die übrigen Gesellschaften im Rahmen von Für Geschäfte mit geringerer Bedeutung setzt die Finanzdirektion die Höchstbeträge bis auf 40% herab. | 250–2500 |
+
 - 4.4.4 Wechselprotest
 - 4.4.4.1 Einschreiben des Wechsels 30
 - 4.4.4.2 Vorweisung des Wechsels von der Wechselsumme 0,5‰ im Rahmen von 50–500
@@ -446,12 +436,27 @@ die nicht unter § 3 fällt pro Stunde 180
 
 die nicht unter § 3 fällt und für die nicht eine Gebühr nach Ziff. 4.3.1 (Testamentsentwurf) erhoben wird, samt den dafür nötigen Nachschlagungen die erste halbe Stunde ist unentgeltlich für jede weitere Stunde<sup>90</sup>
 
-|  |  | Ansatz/Fr. |
-|---|---|---|
-| 8 | Urkundsausfertigungen und-kopien die nicht unter § 3 fallen, pro ganze oder angefangene Seite zusätzlich für die Nachforschungen, soweit sie mehr als eine halbe Stunde erfordern für jede weitere Stunde | 2 90 |
-| 9 | Fotokopien (durch das Amt für Dritte hergestellt), die nicht nach Ziff. 5 oder 8 in Rechnung gestellt werden können oder unter § 3 fallen pro Seite die Gebühr nach der Weisung der Finanzdirektion |  |
-| 10 | Ausarbeitung eines nicht beurkundungs-bedürftigen Rechtsgrundausweises wie für Erbteilung, Dienstbarkeit, Eigentümer- pfandrecht die Hälfte der Gebühr, die für die öffentliche Beurkundung des gleichen Geschäftes geschuldet wäre, wobei Ziff. 1 Abs. 1 nicht anwendbar ist, im Rahmen von | 100–5000 |
-| 11 | Vom Amt ganz oder teilweise vorbereitetes Geschäft, das nicht zustande kommt die Hälfte der für den Abschluss oder Vollzug des Geschäftes geschuldeten Gebühr, wobei Ziff. 1 Abs. 1 nicht anwendbar ist im Rahmen von | 100–2000 |
+Ansatz/Fr.
+
+| 8 Urkundsausfertigungen und-kopien |  |
+|---|---|
+| die nicht unter § 3 fallen, pro ganze oder angefangene Seite zusätzlich für die Nachforschungen, soweit sie mehr als eine halbe Stunde erfordern für jede weitere Stunde | 2 90 |
+
+# 9 Fotokopien
+
+(durch das Amt für Dritte hergestellt), die nicht nach Ziff. 5 oder 8 in Rechnung gestellt werden können oder unter § 3 fallen pro Seite die Gebühr nach der Weisung der Finanzdirektion
+
+# 10 Ausarbeitung eines nicht beurkundungs-bedürftigen Rechtsgrundausweises
+
+wie für Erbteilung, Dienstbarkeit, Eigentümer-pfandrecht die Hälfte der Gebühr, die für die öffentliche
+
+Beurkundung des gleichen Geschäftes geschuldet wäre, wobei Ziff. 1 Abs. 1 nicht anwendbar ist, im Rahmen von
+
+100–5000
+
+# 11 Vom Amt ganz oder teilweise vorbereitetes Geschäft, das nicht zustande kommt
+
+die Hälfte der für den Abschluss oder Vollzug des Geschäftes geschuldeten Gebühr, wobei Ziff. 1 Abs. 1 nicht anwendbar ist im Rahmen von 100–2000
 
 # 12 Ablösung grundversicherter Schulden, Ausrichtung von Enteignungsentschädigungen nach kantonalem Recht, Wechselzahlungen usw.
 
@@ -469,7 +474,9 @@ Werden im Zusammenhang mit Verrichtungen auf Verlangen einer Kundin oder eines K
 [^2]: ABl 2008, 1188.
 [^3]: LS 242.
 [^4]: ABl 2009, 4.
-[^5]: SR 151.3.
-[^6]: SR 281.1.
-[^7]: SR 210.
-[^8]: SR 220.
+[^5]: Eingefügt durch B vom 24. September 2012 (OS 68, 65; ABl 2011, 3128). In Kraft seit 1. März 2013.
+[^6]: LS 813.20.
+[^7]: SR 151.3.
+[^8]: SR 281.1.
+[^9]: SR 210.
+[^10]: SR 220.
