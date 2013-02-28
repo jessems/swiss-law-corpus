@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Loi fédérale du 10 octobre 1997 concernant la lutte contre le blanchiment d'argent et le financement du terrorisme (Loi sur le blanchiment d'argent, LBA)"
 short: "LBA"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20121001-fr-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20130301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale
 concernant la lutte contre le blanchiment d’argent
 et le financement du terrorisme dans le secteur financier
 (Loi sur le blanchiment d’argent, LBA)1
-du 10 octobre 1997 (Etat le 1er octobre 2012)
+du 10 octobre 1997 (Etat le 1er mars 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 2, 31quater, 34, al. 2, et 64bis de la constitution2,
@@ -45,8 +45,8 @@ a.
 les banques au sens de la loi fédérale sur les banques et les caisses
 d’épargne6;
 
-b.7 les directions des fonds pour autant qu’elles gèrent des comptes de parts et
-qu’elles offrent ou distribuent elles-mêmes des parts de placements collectifs;
+b.7 les directions de fonds pour autant qu’elles gèrent des comptes de parts ou
+qu’elles distribuent elles-mêmes des parts de placements collectifs;
 
 RO 1998 892
 1
@@ -67,8 +67,8 @@ RS 311.0
 6
 RS 952.0
 7
-Nouvelle teneur selon le ch. II 9 de l’annexe à la loi du 23 juin 2006 sur les placements
-collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 28 sept. 2012, en vigueur depuis le
+1er mars 2013 (RO 2013 585; FF 2012 3383).
 
 1
 
@@ -76,11 +76,11 @@ collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
 
 Blanchiment d’argent
 
-bbis.8 les sociétés d’investissement à capital variable, les sociétés d’investissement
-à capital fixe, les sociétés en commandite de placements collectifs, les sociétés d’investissement à capital fixe et les gestionnaires de fortune au sens de
-la loi du 23 juin 2006 sur les placements collectifs9 pour autant qu’ils gèrent
-des comptes de parts ou qu’ils offrent ou distribuent eux-mêmes des parts de
-placements collectifs;
+bbis.8les sociétés d’investissement à capital variable, les sociétés en commandite
+de placements collectifs, les sociétés d’investissement à capital fixe et les
+gestionnaires de placements collectifs au sens de la loi du 23 juin 2006 sur
+les placements collectifs9 pour autant qu’ils distribuent eux-mêmes des parts
+de placements collectifs;
 c.10 les institutions d’assurance au sens de la loi du 17 décembre 2004 sur la surveillance des assurances11 si elles exercent une activité en matière
 d’assurance directe sur la vie ou si elles proposent ou distribuent des parts de
 placements collectifs;
@@ -95,18 +95,6 @@ jeu14.
 
 sionnel, acceptent, gardent en dépôt ou aident à placer ou à transférer des valeurs
 patrimoniales appartenant à des tiers, en particulier les personnes qui:
-
-8
-9
-10
-11
-12
-13
-14
-15
-
-2
-
 a.
 
 effectuent des opérations de crédits (portant notamment sur des crédits à la
@@ -125,9 +113,19 @@ font le commerce, pour leur propre compte ou pour celui de tiers, de billets
 de banque ou de monnaies, d’instruments du marché monétaire, de devises,
 de métaux précieux, de matières premières ou de valeurs mobilières (papiers-valeurs et droits-valeurs) et de leurs dérivés;
 
-d.
+d.15 …
 
-…15
+8
+
+9
+10
+11
+12
+13
+14
+15
+
+2
 
 e.
 
@@ -141,22 +139,23 @@ g.
 
 conservent ou gèrent des valeurs mobilières.
 
-Introduite par le ch. II 9 de l’annexe à la loi du 23 juin 2006 sur les placements collectifs,
-en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
+Introduite par le ch. II 9 de l’annexe à la LF du 23 juin 2006 sur les placements collectifs
+(RO 2006 5379; FF 2005 5993). Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 28
+sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
 RS 951.31
-Nouvelle teneur selon le ch. II 9 de l’annexe à la loi du 23 juin 2006 sur les placements
+Nouvelle teneur selon le ch. II 9 de l’annexe à la LF du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 379; FF 2005 5993).
 RS 961.01
 RS 954.1
-Introduite par le ch. 4 de l’annexe à la loi du 18 déc. 1998 sur les maisons de jeu,
+Introduite par le ch. 4 de l’annexe à la LF du 18 déc. 1998 sur les maisons de jeu,
 en vigueur depuis le 1er avril 2000 (RO 2000 677; FF 1997 III 137).
 RS 935.52
-Abrogée par le ch. II 8 de l’annexe à la loi du 17 déc. 2004 sur la surveillance des
+Abrogée par le ch. II 8 de l’annexe à la LF du 17 déc. 2004 sur la surveillance des
 assurances, avec effet au 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
 
 955.0
 
-Loi
+LF
 
 4 Ne sont pas visés par la présente loi:
 
@@ -222,7 +221,7 @@ recommandations révisées du Groupe d’action financière, en vigueur depuis l
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
 1er fév. 2009 (RO 2009 361; FF 2007 5919).
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 3
@@ -305,7 +304,7 @@ RS 311.0
 
 955.0
 
-Loi
+LF
 
 Art. 7
 
@@ -335,8 +334,9 @@ Art. 8
 Mesures organisationnelles
 
 Les intermédiaires financiers prennent dans leur domaine les mesures nécessaires
-pour empêcher le blanchiment d’argent et le financement du terrorisme. 22 Ils veillent notamment à ce que leur personnel reçoive une formation suffisante et à ce que
-des contrôles soient effectués.
+pour empêcher le blanchiment d’argent et le financement du terrorisme.22 Ils veillent
+notamment à ce que leur personnel reçoive une formation suffisante et à ce que des
+contrôles soient effectués.
 
 Section 2
 
@@ -359,7 +359,7 @@ a.
 
 s’il sait ou présume, sur la base de soupçons fondés, que les valeurs patrimoniales impliquées dans la relation d’affaires:
 1. ont un rapport avec une des infractions mentionnées aux art. 260ter,
-ch. 1, ou 305bis CP23,´
+ch. 1, ou 305bis CP23,
 
 Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
@@ -385,12 +385,12 @@ sont soumises au pouvoir de disposition d’une organisation criminelle,
 servent au financement du terrorisme (art. 260quinquies, al. 1, CP);
 
 s’il rompt des négociations visant à établir une relation d’affaires en raison
-de soupçons fondés conformément à la let. a. 24
+de soupçons fondés conformément à la let. a.24
 
 1bis Dans toute communication effectuée en vertu de l’al. 1, le nom de l’intermédiaire financier doit apparaître; en revanche, le nom des employés chargés du
 dossier peut ne pas être mentionné, pour autant que le bureau de communication et
 l’autorité de poursuite pénale gardent la possibilité de prendre rapidement contact
-avec eux. 25
+avec eux.25
 2 Les avocats et les notaires ne sont pas soumis à l’obligation de communiquer leurs
 
 soupçons dans la mesure où ils sont astreints au secret professionnel en vertu de
@@ -402,7 +402,7 @@ Blocage des avoirs
 1 L’intermédiaire financier doit bloquer immédiatement les valeurs patrimoniales qui
 
 lui sont confiées si elles ont un lien avec les informations communiquées en vertu de
-l’art. 9. 26
+l’art. 9.26
 2 Il maintient le blocage des avoirs jusqu’à la réception d’une décision de l’autorité
 
 de poursuite pénale compétente, mais au maximum durant cinq jours ouvrables à
@@ -450,7 +450,7 @@ recommandations révisées du Groupe d’action financière, en vigueur depuis l
 
 955.0
 
-Loi
+LF
 
 3 L’intermédiaire financier peut également informer un autre intermédiaire financier
 
@@ -521,7 +521,7 @@ Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre d
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
 1er fév. 2009 (RO 2009 361; FF 2007 5919).
 RS 311.0
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 7
@@ -538,7 +538,7 @@ Obligation d’obtenir une autorisation et de s’affilier
 1 Tout intermédiaire financier visé à l’art. 2, al. 3, qui n’est pas affilié à un organis-
 
 me d’autorégulation reconnu doit demander à la FINMA l’autorisation d’exercer son
-activité. 33
+activité.33
 2 L’autorisation lui est accordée s’il remplit les conditions suivantes:
 
 a.
@@ -581,13 +581,13 @@ CP38 a été commise;
 
 8
 
-Abrogé par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Abrogé par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Abrogé par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Abrogé par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
@@ -599,7 +599,7 @@ RS 311.0
 
 955.0
 
-Loi
+LF
 
 b.
 
@@ -668,13 +668,13 @@ règlements;
 Introduite par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis
 le 1er fév. 2009 (RO 2009 361; FF 2007 5919).
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Introduit par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Introduit par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 9
@@ -737,20 +737,20 @@ irrégularités, elle le consigne dans son rapport.
 
 10
 
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Introduit par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Introduit par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Abrogé par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Abrogé par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Introduit par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Introduit par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 955.0
 
-Loi
+LF
 
 Art. 19b49
 
@@ -802,13 +802,13 @@ suite pénale compétente lorsque des soupçons fondés permettent de présumer:
 
 55
 
-Introduit par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Introduit par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 RS 221.302
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 RS 956.1
-Abrogés par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Abrogés par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
@@ -838,7 +838,7 @@ organisation criminelle;
 d.
 
 que des valeurs patrimoniales servent au financement du terrorisme
-(art. 260quinquies, al. 1, CP). 57
+(art. 260quinquies, al. 1, CP).57
 
 Section 5
 
@@ -894,12 +894,12 @@ Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre d
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
 1er fév. 2009 (RO 2009 361; FF 2007 5919).
 RS 745.1
-Nouvelle teneur selon le ch. II 3 de l’annexe à la loi du 17 déc. 2010 sur l’organisation de
+Nouvelle teneur selon le ch. II 3 de l’annexe à la LF du 17 déc. 2010 sur l’organisation de
 la Poste, en vigueur depuis le 1er oct. 2012 (RO 2012 5043; FF 2009 4731).
 
 955.0
 
-Loi
+LF
 
 a.
 
@@ -978,9 +978,9 @@ d.64 que des valeurs patrimoniales servent au financement du terrorisme
 
 63
 
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
@@ -1050,23 +1050,23 @@ pénale.70
 Introduite par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
 1er fév. 2009 (RO 2009 361; FF 2007 5919).
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 RS 956.1
 Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
 1er fév. 2009 (RO 2009 361; FF 2007 5919).
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Abrogé par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, avec effet au 1er fév. 2009
 (RO 2009 361; FF 2007 5919).
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 955.0
 
-Loi
+LF
 
 Art. 29a71
 
@@ -1127,7 +1127,7 @@ Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
 1er fév. 2009 (RO 2009 361; FF 2007 5919).
 RS 311.0
-Abrogés par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Abrogés par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Abrogé par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, avec effet au 1er fév. 2009
@@ -1208,7 +1208,7 @@ Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
 1er fév. 2009 (RO 2009 361; FF 2007 5919).
 RS 235.1
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 RS 235.1
 RS 360
@@ -1216,7 +1216,7 @@ RS 361
 
 955.0
 
-Loi
+LF
 
 2 Le bureau de communication, la FINMA, la Commission fédérale des maisons de
 
@@ -1283,14 +1283,14 @@ l’amende est de 10 000 francs au moins.
 Nouvelle teneur selon le ch. 9 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes
 d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008
 (RO 2008 4989; FF 2006 4819).
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Introduit par le ch. 9 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information
 de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4989; FF 2006
 4819).
-Abrogé par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Abrogé par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 17
@@ -1343,7 +1343,7 @@ vigueur de la présente loi.
 
 18
 
-Abrogés par le ch. 17 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Abrogés par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en oeuvre des
 recommandations révisées du Groupe d’action financière, en vigueur depuis le
@@ -1351,7 +1351,7 @@ recommandations révisées du Groupe d’action financière, en vigueur depuis l
 
 955.0
 
-Loi
+LF
 
 Art. 43
 
