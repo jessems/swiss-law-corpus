@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "711.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/711.1/versions/3908/show_as_json"
+version: "2013-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/711.1/versions/4116/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15094"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Planungs- und Baugesetz\*
 
-Vom 03.12.1978 (Stand 01.01.2012)
+Vom 03.12.1978 (Stand 01.03.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -270,7 +270,7 @@ beschliesst:
 - c) Arbeitszonen, Dienstleistungs-, Gewerbe- und Industriezonen;
 - d) Zonen für öffentliche Bauten und Anlagen.
 
-<sup>2</sup> Die einzelnen Zonen können weiter unterteilt werden, insbesondere nach Art der Nutzung, der zulässigen Immissionen, des zulässigen Verkehrsaufkommens oder nach baupolizeilichen Kriterien. Es können neben maximalen auch minimale Ausnützungsziffern, Geschosszahlen oder Gebäudehöhen festgelegt werden.
+<sup>2</sup> Die einzelnen Zonen können weiter unterteilt werden, insbesondere nach Art der Nutzung, der zulässigen Immissionen, des zulässigen Verkehrsaufkommens oder nach baupolizeilichen Kriterien. Es können neben maximalen auch minimale Nutzungsziffern, Geschosszahlen oder Fassadenhöhen festgelegt werden.\*
 
 ###### § 30 Wohnzonen
 
@@ -405,7 +405,7 @@ beschliesst:
 
 ###### § 40 2. Baulinien
 
-<sup>1</sup> Die Baulinien bezeichnen den Mindestabstand der Bauten von öffentlichen Verkehrsanlagen, Gewässern, ober- und unterirdischen Leitungen, Wäldern und Hecken. Sie können auch genügende Gebäudeabstände sichern.\*
+<sup>1</sup> Die Baulinien bezeichnen den Mindestabstand der Bauten von öffentlichen Verkehrsanlagen, Gewässern, ober- und unterirdischen Leitungen, Wäldern, Hecken sowie Bauzonengrenzen. Sie können auch genügende Gebäudeabstände sichern.\*
 
 <sup>2</sup> Neben den Baulinien kann der Erschliessungsplan Vorbaulinien enthalten. Bauten, welche vor der Baulinie, aber hinter der Vorbaulinie liegen, können ohne Mehrwertsverzicht um- und ausgebaut werden.
 
@@ -1140,7 +1140,7 @@ beschliesst:
 - a) das Baubewilligungsverfahren und die Baukontrolle;
 - b) die Gestaltung der Bauten (Höhe, Länge und Tiefe);
 - c) die Bauabstände (offene und geschlossene Bauweise);
-- d) die Überbauungs- und die Ausnützungsziffer;
+- d)\* die Geschossflächen-, Baumassen-, Überbauungs- und Grünflächenziffer;
 - e) die Anforderungen der Bauten an Festigkeit, Sicherheit und Gesundheit;
 - f) die baulichen Massnahmen, die geeignet sind, Energie zu sparen;
 - g) den Schutz der Umgebung vor Beeinträchtigungen;
@@ -1253,11 +1253,11 @@ beschliesst:
 
 <sup>4</sup> …\*
 
-###### § 143<sup>bis</sup>\* 4. Behindertengerechtes Bauen
+###### § 143<sup>bis</sup>\* 4. Hindernisfreies Bauen\*
 
 <sup>1</sup> Öffentlich zugängliche Bauten und Anlagen sind bei der Erstellung und bei der Erneuerung so zu gestalten, dass sie für Menschen mit Behinderungen zugänglich und benützbar sind.
 
-<sup>2</sup> Bei Mehrfamilienhäusern ab 6 Wohneinheiten müssen alle Wohnungen eines Geschosses behindertengerecht zugänglich sein. Sämtliche Wohnungen müssen so konzipiert sein, dass sie ohne grossen baulichen Aufwand den Bedürfnissen von Menschen mit Behinderungen angepasst werden können.
+<sup>2</sup> Bei Mehrfamilienhäusern ab 6 Wohneinheiten müssen alle Wohnungen eines Geschosses hindernisfrei zugänglich sein. Sämtliche Wohnungen müssen so konzipiert sein, dass sie ohne grossen baulichen Aufwand den Bedürfnissen von Menschen mit Behinderungen angepasst werden können.\*
 
 <sup>3</sup> Im Übrigen gilt die Bundesgesetzgebung über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen[^17], insbesondere deren Grundsätze über die Verhältnismässigkeit bei der Erneuerung von Bauten.
 
@@ -1357,6 +1357,10 @@ beschliesst:
 ###### § 158\* d) hängige Verfahren
 
 <sup>1</sup> Alle beim Inkrafttreten dieses Gesetzes hängigen Verfahren und Fälle werden nach den Grundsätzen dieses Gesetzes behandelt und entschieden, sofern in den Ausführungserlassen nichts anderes geregelt ist.
+
+###### § 158<sup>bis</sup>\* e) Nutzungsziffern und Gebäudehöhen
+
+<sup>1</sup> Bis zur Revision der Zonenpläne bleiben die bestehenden Bestimmungen über die Nutzungsziffern und die Gebäudehöhen (§§ 29 Absatz 2 und 131 Absatz 2 Buchstabe d) in Kraft.
 
 ###### § 159 3. Änderungen des EG ZGB
 
@@ -1569,6 +1573,12 @@ GS 87, 644
 | 24.08.2011 | 01.01.2012 | § 112 Abs. 4 | geändert | GS 2011, 19 |
 | 24.08.2011 | 01.01.2012 | § 123 Abs. 3 | geändert | GS 2011, 19 |
 | 24.08.2011 | 01.01.2012 | § 138 Abs. 4 | geändert | GS 2011, 19 |
+| 05.09.2012 | 01.03.2013 | § 29 Abs. 2 | geändert | GS 2012, 62 |
+| 05.09.2012 | 01.03.2013 | § 40 Abs. 1 | geändert | GS 2012, 62 |
+| 05.09.2012 | 01.03.2013 | § 131 Abs. 2, d) | geändert | GS 2012, 62 |
+| 05.09.2012 | 01.03.2013 | § 143<sup>bis</sup> | Sachüberschrift geändert | GS 2012, 62 |
+| 05.09.2012 | 01.03.2013 | § 143<sup>bis</sup> Abs. 2 | geändert | GS 2012, 62 |
+| 05.09.2012 | 01.03.2013 | § 158<sup>bis</sup> | eingefügt | GS 2012, 62 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1616,6 +1626,7 @@ GS 87, 644
 | § 28 Abs. 2 | 26.06.2007 | 01.01.2008 | eingefügt | - |
 | § 28 Abs. 3 | 26.06.2007 | 01.01.2008 | eingefügt | - |
 | § 29 | 26.06.2007 | 01.01.2008 | totalrevidiert | - |
+| § 29 Abs. 2 | 05.09.2012 | 01.03.2013 | geändert | GS 2012, 62 |
 | § 30 Abs. 2 | 17.05.1992 | 01.07.1992 | aufgehoben | - |
 | § 31 Abs. 1 | 26.06.2007 | 01.01.2008 | geändert | - |
 | § 31 Abs. 2 | 26.06.2007 | 01.01.2008 | geändert | - |
@@ -1640,6 +1651,7 @@ GS 87, 644
 | § 39 Abs. 3, h) | 26.06.2007 | 01.01.2008 | eingefügt | - |
 | § 39 Abs. 4 | 26.06.2007 | 01.01.2008 | eingefügt | - |
 | § 40 Abs. 1 | 22.09.1996 | 01.01.1997 | geändert | - |
+| § 40 Abs. 1 | 05.09.2012 | 01.03.2013 | geändert | GS 2012, 62 |
 | § 42 Abs. 1 | 26.06.2007 | 01.01.2008 | geändert | - |
 | § 44 Abs. 2 | 26.06.2007 | 01.01.2008 | geändert | - |
 | § 44 Abs. 4 | 26.06.2007 | 01.01.2008 | eingefügt | - |
@@ -1713,6 +1725,7 @@ GS 87, 644
 | § 126 Abs. 1, c) | 17.05.1992 | 01.07.1992 | aufgehoben | - |
 | § 127 | 17.05.1992 | 01.07.1992 | totalrevidiert | - |
 | § 128 | 17.05.1992 | 01.07.1992 | totalrevidiert | - |
+| § 131 Abs. 2, d) | 05.09.2012 | 01.03.2013 | geändert | GS 2012, 62 |
 | § 133 Abs. 1 | 26.06.2007 | 01.01.2008 | geändert | - |
 | § 134 | 17.05.1992 | 01.07.1992 | totalrevidiert | - |
 | § 134 Abs. 3, c) | 26.06.2007 | 01.01.2008 | geändert | - |
@@ -1730,6 +1743,8 @@ GS 87, 644
 | § 142 Abs. 1 | 17.05.1992 | 01.07.1992 | geändert | - |
 | § 143 Abs. 4 | 17.05.1992 | 01.07.1992 | aufgehoben | - |
 | § 143<sup>bis</sup> | 26.06.2007 | 01.01.2008 | totalrevidiert | - |
+| § 143<sup>bis</sup> | 05.09.2012 | 01.03.2013 | Sachüberschrift geändert | GS 2012, 62 |
+| § 143<sup>bis</sup> Abs. 2 | 05.09.2012 | 01.03.2013 | geändert | GS 2012, 62 |
 | § 144 | 03.03.1991 | 01.07.1992 | totalrevidiert | - |
 | § 145 | 17.05.1992 | 01.07.1992 | totalrevidiert | - |
 | § 146 | 17.05.1992 | 01.07.1992 | totalrevidiert | - |
@@ -1739,6 +1754,7 @@ GS 87, 644
 | § 156 Abs. 2 | 17.05.1992 | 01.07.1992 | aufgehoben | - |
 | § 156 Abs. 3 | 17.05.1992 | 01.07.1992 | aufgehoben | - |
 | § 158 | 17.05.1992 | 01.07.1992 | totalrevidiert | - |
+| § 158<sup>bis</sup> | 05.09.2012 | 01.03.2013 | eingefügt | GS 2012, 62 |
 | § 161<sup>bis</sup> | 17.05.1992 | 01.07.1992 | eingefügt | - |
 | § 161<sup>ter</sup> | 17.05.1992 | 01.07.1992 | eingefügt | - |
 
