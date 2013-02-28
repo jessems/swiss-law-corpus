@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "700.11"
 title: "Verordnung zum Polizeigesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/15437/de"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/15439/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3630"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ e. Hauptabteilung Verkehrssicherheit
 
 Littera b–f: Fassung vom 9. November 1999 (GS 33.921), in Kraft seit 1. Januar 2000; Littera g: aufgehoben.
 
-90 - 1.1.2013
+91 - 1.9.2013
 
 2
 f.
@@ -91,7 +91,8 @@ Funktionen und Aufgaben
 Die polizeilichen Grade der Mitarbeiter und Mitarbeiterinnen ergeben sich aus
 den Funktionen.
 2
-Die Justiz-, Polizei- und Militärdirektion bestimmt die Aufgaben der Dienststellenleiterin oder des Dienststellenleiters in einem Stellenbeschrieb.
+Die Sicherheitsdirektion bestimmt die Aufgaben der Dienststellenleiterin oder
+des Dienststellenleiters in einem Stellenbeschrieb.1
 3
 Der Dienststellenleiter oder die Dienststellenleiterin erlässt Stellenbeschriebe
 für die anderen Mitarbeiter und Mitarbeiterinnen der Polizei Basel-Landschaft.
@@ -101,9 +102,10 @@ von den Ausbildungsverantwortlichen individuell zugewiesen, soweit sie sich
 nicht aus dem Anstellungsvertrag ergeben.
 5
 Die Leitung der Dienststelle regelt die Einzelheiten in einer Dienstvorschrift.
+
 1
 
-§ 5a1
+§ 5a2
 Sicherheitsassistenten und Sicherheitsassistentinnen
 1
 Als Sicherheitsassistenten und Sicherheitsassistentinnen gelten Polizeibeamte
@@ -116,16 +118,17 @@ der sitzungspolizeilichen Massnahmen vor Gericht;
 b. Vorführung, Überwachung, Betreuung von Gefangenen und Durchsetzung
 der sitzungspolizeilichen Massnahmen bei den Strafverfolgungsbehörden und
 bei anderen Stellen.
-
 1
+2
 
+Fassung vom 15. Januar 2013 (wg. GS 38.12), in Kraft seit 1. März 2013.
 Ergänzung vom 7. Dezember 2010 (GS 37.289), in Kraft seit 1. Januar 2011.
 
 3
 
 700.11
 
-c.2 Einsätze in den Bezirksgefängnissen und anderen kantonalen Institutionen
+c.1 Einsätze in den Bezirksgefängnissen und anderen kantonalen Institutionen
 des Freiheitsentzugs;
 d.2 Anhaltung von anderen Personen und deren Vorführung, Überwachung und
 Betreuung bei Behörden und anderen Stellen.
@@ -179,7 +182,7 @@ Ordnungsbussen auf Gemeindegebiet;
 Ergänzung vom 31. Mai 2011 (GS 37.556), in Kraft seit 1. Juni 2011.
 Ergänzung vom 31. Mai 2011 (GS 37.556), in Kraft seit 1. Juni 2011.
 
-90 - 1.1.2013
+91 - 1.9.2013
 
 4
 b.
@@ -295,7 +298,7 @@ Situationen.
 
 1
 
-90 - 1.1.2013
+91 - 1.9.2013
 
 6
 
@@ -333,8 +336,7 @@ Konnte die Angelegenheit in einer persönlichen Aussprache nicht erledigt
 werden, können die Mitarbeiter und Mitarbeiterinnen bei Verletzung ihrer Persönlichkeitsrechte durch Angehörige der Polizei Basel-Landschaft bei der Leitung
 der Dienststelle eine Dienstbeschwerde erheben.
 2
-Dienstbeschwerden gegen die Leitung der Dienststelle sind bei der Justiz-,
-Polizei- und Militärdirektion zu erheben.
+Dienstbeschwerden gegen die Leitung der Dienststelle sind bei der Sicherheitsdirektion zu erheben.1
 3
 Die Beschwerdeinstanz klärt den Sachverhalt ab und verfügt die nötigen Massnahmen.
 1
@@ -353,6 +355,10 @@ Die Ausbildungskosten setzen sich zusammen aus einem Teil der während der
 Polizeischule ausgerichteten Besoldung sowie der Aufwendungen für Lehrkräfte
 und Ausbildungsmaterial. Die Leitung der Dienststelle setzt den massgeblichen
 Betrag jährlich fest.
+
+1
+
+Fassung vom 15. Januar 2013 (wg. GS 38.12), in Kraft seit 1. März 2013.
 
 7
 
@@ -409,7 +415,7 @@ Dem Polizeihundeführer-Verein wird ein jährlicher Beitrag von 2'000 Fr. ausger
 
 Fassung vom 12. Dezember 2000 (GS 33.1453, Berichtigung), in Kraft seit 1. März 1999.
 
-90 - 1.1.2013
+91 - 1.9.2013
 
 8
 
@@ -532,7 +538,7 @@ Zu löschende Daten sind nicht bloss logisch, sondern physisch zu löschen.
 5
 Das gleiche gilt sinngemäss für die konventionell aufbewahrten Personendaten.
 
-90 - 1.1.2013
+91 - 1.9.2013
 
 10
 
@@ -572,7 +578,7 @@ Besondere Bestimmungen
 1
 Der Anhang II Führungsgrundsätze bildet Bestandteil dieser Verordnung.
 2
-Die Justiz-, Polizei- und Militärdirektion erlässt ein Reglement über die Ausrüstung und Bekleidung der Polizei Basel-Landschaft.
+Die Sicherheitsdirektion erlässt ein Reglement über die Ausrüstung und Bekleidung der Polizei Basel-Landschaft.1
 3
 Die Leitung der Dienststelle regelt und definiert im Rahmen ihrer Zuständigkeit:
 a. die Gliederung der Organisationsbereiche und die Aufgabenverteilung;
@@ -586,6 +592,9 @@ h. das Erscheinungsbild.
 § 39
 Aufhebung bisherigen Rechts
 Folgende Bestimmungen werden aufgehoben:
+1
+
+Fassung vom 15. Januar 2013 (wg. GS 38.12), in Kraft seit 1. März 2013.
 
 11
 
@@ -627,7 +636,7 @@ GS 26.890, SGS 711.11
 GS 27.774, SGS 158.51
 GS 23.665, SGS 481.1
 
-90 - 1.1.2013
+91 - 1.9.2013
 
 12
 
@@ -688,7 +697,7 @@ durch unternehmerisches Denken und Handeln sicher.
 – W ir passen uns den Erfordernissen der jeweiligen Lage, neuen Aufgaben
 und veränderten Rahmenbedingungen an.
 
-90 - 1.1.2013
+91 - 1.9.2013
 
 14
 
@@ -764,12 +773,13 @@ was diesen zur Erfüllung ihrer Aufgaben dient.
 – W ir arbeiten an unserer W eiterbildung und halten unser W issen und Können auf dem neuesten Stand.
 – W ir sind aufgeschlossen gegenüber Neuem und bereit, uns den Veränderungen in unserem Arbeitsfeld anzupassen.
 
-90 - 1.1.2013
+91 - 1.9.2013
 
 16
 
 700.11
 
+Vademekum
 Erlasstitel
 
 Verordnung
@@ -794,6 +804,6 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Januar 2013
+1. März 2013
 
 > Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
