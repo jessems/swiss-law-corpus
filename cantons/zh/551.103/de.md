@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.103"
 title: "Verordnung über das Polizei-Informationssystem POLIS"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/120247/de"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/120256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21770"
 format: "pdf"
 ---
@@ -35,13 +35,14 @@ wie die Betreiber.
 § 4. 1 POLIS dient den beteiligten Polizeien bei der Erfüllung Zweck von
 ihrer gesetzlichen Aufgaben zur Rationalisierung der Arbeitsabläufe, POLIS
 dem Informations- und Datenaustausch, der gemeinsamen Datenhaltung sowie statistischen Erhebungen.
-2 POLIS dient folgenden Zwecken:
-a. Erfüllung der Aufgaben gemäss § 72 a Abs. 1–3 des Gerichtsverfassungsgesetzes,
+2 POLIS dient folgenden Zwecken:11
+a. Erfüllung der Aufgaben als Strafverfolgungsbehörde gemäss StPO6,
 b. Erstellen von Berichten und Lagebeurteilungen,
 c. Festhalten von ungesicherten Sachverhalten (Arbeitsregister),
 d. Dokumentation polizeilichen Handelns,
-
-1. 1. 13 - 79
+e. Recherche,
+f. Erstellen von Täterschaftsprofilen,
+1. 4. 13 - 80
 
 1
 
@@ -49,15 +50,14 @@ d. Dokumentation polizeilichen Handelns,
 
 POLIS-Verordnung
 
-e. Recherche,
-f. Erstellen von Täterschaftsprofilen,
 g. Datenübermittlung in Systeme des Bundes, insbesondere in RIPOL,
 JANUS und ISA,
-h. Datenaustausch mit weiteren Justiz-, Polizei- und Verwaltungsbehörden,
-i. Datenübernahme von Polizeien, die nicht an POLIS beteiligt sind,
-j. Sicherstellung der Verfügbarkeit von Daten, die für Polizeiermittlungen, insbesondere zur Aufklärung von Straftatbeständen benötigt werden,
-k. Automatisierte Akten- und Datenverwaltung nach definierten Aufbewahrungsfristen,
-l. Statistische Auswertungen.
+h. Datenübermittlung in die interkantonale ViCLAS-Datenbank,
+i. Datenaustausch mit weiteren Justiz-, Polizei- und Verwaltungsbehörden,
+j. Datenübernahme von Polizeien, die nicht an POLIS beteiligt sind,
+k. Sicherstellung der Verfügbarkeit von Daten, die für Polizeiermittlungen, insbesondere zur Aufklärung von Straftatbeständen benötigt werden,
+l. Automatisierte Akten- und Datenverwaltung nach definierten Aufbewahrungsfristen,
+m. Statistische Auswertungen.
 Bestandteile
 von POLIS
 
@@ -93,15 +93,14 @@ g. Infotext (Bezeichnung des Geschäfts oder der Akten zur Person),
 h. Angabe Sachgebiet (Einbruch, Verkehr, unbestimmt usw.),
 i. Geschäfts-Nummer Hauptgeschäft, Anzahl Nebengeschäfte,
 j. Geschäftstyp (Fall oder Akten zur Person),
-
+k. RIPOL-Fallnummer, Hauptdokument, Nachtragsdokument,
+l. Ereignisdatum (Tag, Zeit),
 2
 
 POLIS-Verordnung
 
 551.103
 
-k. RIPOL-Fallnummer, Hauptdokument, Nachtragsdokument,
-l. Ereignisdatum (Tag, Zeit),
 m. Strasse, Nummer, Bezirk, Kanton, Nation,
 n. PLZ/Ort, Stadtkreis,
 o. Erfassungs-Sachbearbeiter, Erfassungsdatum, Organisations-Einheit,
@@ -129,7 +128,7 @@ Ehegatte, Lebenspartner, Lebenspartnerin,
 m. Arbeitsort,
 n. Konfession,
 o. Anzahl Kinder,
-p.9 Vormundin oder Vormund bzw. Beiständin oder Beistand,
+p.10 Vormundin oder Vormund bzw. Beiständin oder Beistand,
 q. Ausweispapier,
 r.
 Foto, Haarfarbe, Grösse,
@@ -145,7 +144,8 @@ w. Freitext (Bemerkungen),
 x. Erfassungsdatum, Erfassungs-Sachbearbeiter,
 y.
 Mutationsdatum, Mutations-Sachbearbeiter.
-1. 1. 13 - 79
+
+1. 4. 13 - 80
 
 3
 
@@ -218,7 +218,7 @@ Person oder deren Vollmacht.
 3 Die Akteneinsicht kann eingeschränkt oder ganz verweigert werden, wenn
 a. in laufenden Verfahren der Untersuchungszweck gefährdet würde
 oder
-b.8 eine der Voraussetzungen gemäss § 23 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)2 gegeben
+b.9 eine der Voraussetzungen gemäss § 23 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)2 gegeben
 ist.
 4 Gesuche werden von derjenigen Polizei bearbeitet, die für die
 entsprechenden Daten verantwortlich ist. Entspricht die Polizei dem
@@ -229,9 +229,9 @@ IV. Rechte der Betroffenen
 § 12. 1 Die Wahrnehmung des Auskunftsrechts gemäss § 20 Abs. 2 Auskunftsrecht
 IDG2 erfolgt im gleichen Verfahren wie die Akteneinsicht nach § 11
 dieser Verordnung. Gesuche müssen die Angaben gemäss § 11 Abs. 2
-lit. a und lit. e oder lit. f enthalten.8
+lit. a und lit. e oder lit. f enthalten.9
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 5
 
@@ -252,7 +252,7 @@ zurückziehen.
 Andere Rechte
 
 § 13. 1 Gesuche zur Wahrnehmung von anderen Rechten, insbesondere des Berichtigungsrechts nach § 21 IDG2, sind schriftlich bei
-einer der an POLIS beteiligten Polizeien einzureichen.8
+einer der an POLIS beteiligten Polizeien einzureichen.9
 2 Gesuche müssen die Angaben gemäss § 11 Abs. 2 lit. a und lit. e
 oder lit. f enthalten sowie den Nachweis eines schützenswerten Interesses.
 3 Insbesondere in Fällen von Freispruch, Einstellung des Strafverfahrens, Nichtanhandnahme des Strafverfahrens oder von Sistierung kann die betroffene Person unter Vorlage des entsprechenden
@@ -266,7 +266,7 @@ und Aufsicht
 
 § 14. 1 Für die Datenhaltung und -pflege ist die Polizei verantwortlich, welche die Daten zur Erfüllung ihrer Aufgaben bearbeitet
 oder bearbeiten lässt. Die Hauptverantwortung im Sinne von § 5 Abs. 1
-IDG2 und § 27 der Verordnung über die Information und den Datenschutz vom 28. Mai 20083 trägt die Kantonspolizei.8
+IDG2 und § 27 der Verordnung über die Information und den Datenschutz vom 28. Mai 20083 trägt die Kantonspolizei.9
 
 6
 
@@ -282,7 +282,7 @@ zuständigen Datenschutzbeauftragten.
 
 § 15. 1 Die Benutzerinnen oder Benutzer haben auf diejenigen Datenzugriff
 Daten Zugriff, die sie zur Erfüllung ihrer jeweiligen gesetzlichen Aufgaben benötigen.
-2 Die Sicherheitsdirektion7 regelt für die einzelnen Benutzergruppen
+2 Die Sicherheitsdirektion8 regelt für die einzelnen Benutzergruppen
 die Zugriffsrechte. Die Freigabe an die einzelnen Benutzerinnen und
 Benutzer erfolgt unter der Verantwortung der jeweiligen Datenverantwortlichen der beteiligten Polizeien.
 3 Die an POLIS beteiligten Polizeien erlassen Weisungen über die
@@ -305,7 +305,7 @@ den mit den Geschäftsdaten gelöscht.
 oder die Verfolgungsverjährung eingetreten ist. Die Löschfrist beginnt
 mit dem Datum des Ereignisses.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 7
 
@@ -329,17 +329,20 @@ d. Ausweisverluste
 15 Jahre
 e. Fürsorgerische Freiheitsentzüge
 15 Jahre
-f. Aufzubewahrende Zuschriften
+f.
+Aufzubewahrende Zuschriften
 10 Jahre
-g. Hotelmeldescheine
-10 Jahre
+g.11 Hotelmeldescheine
+3 Jahre
 h. Leumunds-, Bürgerrechtsberichte
 10 Jahre
-i. Suizidversuche
+i.
+Suizidversuche
 10 Jahre
 k. Aufenthaltsnachforschungen
 5 Jahre
-l. Entweichung/Entlaufen
+l.
+Entweichung/Entlaufen
 5 Jahre
 m. Fundsachen
 5 Jahre
@@ -376,25 +379,28 @@ POLIS eine Entschädigung zu entrichten. Diese wird in einer Vereinbarung mit de
 § 20. Die Aufbewahrungsdauer von vor Inkrafttreten dieser Ver- Übergangsordnung in POLIS erfassten Daten ist innert zweier Jahre an die Rege- bestimmung
 lung von § 18 anzupassen.
 § 21. Diese Verordnung tritt zusammen mit dem Polizeiorgani- Inkrafttreten
-sationsgesetz5 in Kraft6.
+sationsgesetz5 in Kraft7.
 
 1
 
 OS 60, 484; ABl 2005, 1563.
 LS 170.4.
 3 LS 170.41.
-4 LS 432.11; LS 432.111.
+4 LS 432.11; LS 432.111. Heute: LS 170.6; LS 170.61.
 5 LS 551.1.
-6 In Kraft seit 1. Januar 2006 (OS 60, 472).
-7 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
+6 SR 312.0.
+7 In Kraft seit 1. Januar 2006 (OS 60, 472).
+8 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
 seit 1. Mai 2006.
-8 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 336; ABl 2008, 916). In Kraft
+9 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 336; ABl 2008, 916). In Kraft
 seit 1. Oktober 2008.
-9 Fassung gemäss RRB vom 7. November 2012 (OS 67, 610; ABl 2012-11-16).
+10 Fassung gemäss RRB vom 7. November 2012 (OS 67, 610; ABl 2012-11-16).
 In Kraft seit 1. Januar 2013.
+11 Fassung gemäss RRB vom 21. November 2012 (OS 68, 63; ABl 2012-11-30).
+In Kraft seit 1. März 2013.
 2
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 9
 
@@ -462,7 +468,7 @@ Bezug zur Person oder zum Fall
 Firma und Agentur
 Hinweise oder sonstige Anmerkungen
 
-Erweiterte Personalien9
+Erweiterte Personalien10
 Name
 Die Doppelnamen sind nach schweizerischem
 Recht zu erfassen, ohne Bindestrich
@@ -501,7 +507,7 @@ sich zur Tatzeit im Militärdienst befanden
 Vormundin/Vormund Name/Adresse der Vormundin/des Vormundes,
 gegebenenfalls der Kindes- und Erwachsenenschutzbehörde
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 11
 
