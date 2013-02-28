@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "550.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/132737/de"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/132741/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23646"
 format: "pdf"
 ---
@@ -26,8 +26,9 @@ beschliesst:
 Art und Weise ihrer Erfüllung.
 § 2. 1 Dieses Gesetz gilt für die Kantonspolizei und die kommu- Geltungsbereich
 nalen Polizeien (Stadt- und Gemeindepolizeien).
-2 Für die polizeiliche Tätgkeit im Rahmen der Strafverfolgung gelten nur die Bestimmungen des 3., 5. und 8. Abschnitts. Im Übrigen
-richtet sich diese polizeiliche Tätigkeit namentlich nach den Bestimmungen der Strafprozessordnung12 und des GOG7.14
+2 Für die polizeiliche Tätigkeit im Rahmen der Strafverfolgung gelten nur § 32 g sowie die Bestimmungen des 3., 5. und 8. Abschnitts. Im
+Übrigen richtet sich diese polizeiliche Tätigkeit namentlich nach den
+Bestimmungen der Strafprozessordnung13 und des GOG7.19
 3 Für Private, die Sicherheitsaufgaben wahrnehmen, gelten nur die
 Bestimmungen des 6. Abschnitts dieses Gesetzes.
 
@@ -36,21 +37,32 @@ Bestimmungen des 6. Abschnitts dieses Gesetzes.
 Präsenz und andere geeignete Massnahmen zur Aufrechterhaltung der und Ordnung
 öffentlichen Sicherheit und Ordnung bei.
 2 Sie trifft insbesondere Massnahmen zur
-a. Verhütung strafbarer Handlungen,
-b. Erhöhung der Verkehrssicherheit und Verhütung von Unfällen im
-Strassenverkehr und auf öffentlichen Gewässern,
-c. Abwehr von unmittelbar drohenden Gefahren für Menschen, Tiere,
-Umwelt und Gegenstände sowie zur Beseitigung entsprechender
-Störungen.
-§ 4. Die Polizei stellt Straftaten fest und wirkt bei ihrer Auf- Strafverfolgung
-klärung mit.
-1. 1. 13 - 79
+19
+a. Verhinderung und Erkennung von Straftaten,
+b. Erhöhung der Verkehrssicherheit und Verhütung von Unfällen
+im Strassenverkehr und auf öffentlichen Gewässern,
+c. Abwehr von unmittelbar drohenden Gefahren für Menschen,
+Tiere, Umwelt und Gegenstände sowie zur Beseitigung entsprechender Störungen.
+3 Stellt sie dabei strafbare Handlungen fest, ermittelt sie nach
+Art. 306 f. StPO13.18
+1. 1. 15 - 87
 
 1
 
 550.1
 
 Polizeigesetz (PolG)
+
+Vorermittlung
+und
+Vorverfahren
+
+§ 4.19 1 Ausgehend von Hinweisen oder eigenen Wahrnehmungen, tätigt die Polizei Vorermittlungen, um festzustellen, ob
+a. strafbare Handlungen zu verhindern oder
+b. strafbare Handlungen aufzuklären sind.
+2 Die Tätigkeit der Polizei im Rahmen der polizeilichen Vorermittlung richtet sich nach diesem Gesetz.
+3 Die Polizei wirkt bei der Aufklärung von Straftaten im Vorverfahren gemäss Art. 299 ff. Strafprozessordnung mit und erfüllt dazu die
+Aufgaben gemäss StPO.
 
 Hilfeleistung
 
@@ -83,7 +95,7 @@ Rechtsordnung gebunden.
 2 Sie achtet die verfassungsmässigen Rechte und die Menschenwürde der Einzelnen.
 3 Erfüllt die Polizei ihre Amts- und Berufspflicht, wie es das Gesetz
 gebietet oder erlaubt, verhält sie sich rechtmässig, auch wenn die Tat
-nach dem Strafgesetzbuch11 oder einem andern Gesetz mit Strafe
+nach dem Strafgesetzbuch12 oder einem andern Gesetz mit Strafe
 bedroht ist.
 
 Polizeiliche
@@ -91,9 +103,13 @@ Generalklausel
 
 § 9. Die Polizei trifft im Einzelfall auch ohne besondere gesetzliche Grundlage unaufschiebbare Massnahmen, um unmittelbar drohende oder eingetretene schwere Störungen der öffentlichen Sicherheit und Ordnung abzuwehren oder zu beseitigen.
 
-Verhältnismässigkeit
+2
 
-§ 10. 1 Polizeiliches Handeln muss zur Erfüllung der polizeilichen
+Polizeigesetz (PolG)
+
+550.1
+
+§ 10. 1 Polizeiliches Handeln muss zur Erfüllung der polizeilichen Verhältnismässigkeit
 Aufgaben notwendig und geeignet sein.
 2 Unter mehreren geeigneten Massnahmen sind jene zu ergreifen,
 welche die betroffenen Personen und die Allgemeinheit voraussichtlich am wenigsten beeinträchtigen.
@@ -101,13 +117,6 @@ welche die betroffenen Personen und die Allgemeinheit voraussichtlich am wenigst
 einem erkennbaren Missverhältnis zum verfolgten Zweck steht.
 4 Massnahmen sind aufzuheben, wenn ihr Zweck erreicht ist oder
 sich zeigt, dass er nicht erreicht werden kann.
-
-2
-
-Polizeigesetz (PolG)
-
-550.1
-
 § 11. 1 Die Polizei beachtet die besonderen Schutzbedürfnisse Minderjährige
 von Minderjährigen. Sie berücksichtigt deren Alter und Entwicklungsstand, insbesondere bei der Anwendung polizeilichen Zwangs.
 2 Sie wahrt die Informationsbedürfnisse der gesetzlichen Vertretung der Minderjährigen.
@@ -130,18 +139,8 @@ b. unbeteiligten Dritten Gelegenheit, sich zu entfernen.
 a. die Gefahr nur durch sofortigen Einsatz unmittelbaren Zwangs
 abgewendet werden kann oder
 b. es offensichtlich ist, dass der Einsatz unmittelbaren Zwangs bevorsteht.
-§ 15. Werden Personen durch den Einsatz unmittelbaren Zwangs Hilfepflicht
-verletzt, leistet ihnen die Polizei den notwendigen Beistand und ver- der Polizei
-schafft ärztliche Hilfe, soweit es die Umstände zulassen.
-§ 16. 1 Die Polizei darf eine Person mit Fesseln sichern, wenn der Fesselung
-begründete Verdacht besteht, sie werde
-a. Menschen angreifen, Widerstand gegen polizeiliche Anordnungen
-leisten, Tiere verletzen, Gegenstände beschädigen oder solche
-einer Sicherstellung entziehen,
-b. fliehen, andere befreien oder selbst befreit werden,
-c. sich töten oder verletzen.
 
-1. 1. 13 - 79
+1. 1. 15 - 87
 
 3
 
@@ -149,6 +148,21 @@ c. sich töten oder verletzen.
 
 Polizeigesetz (PolG)
 
+Hilfepflicht
+der Polizei
+
+§ 15. Werden Personen durch den Einsatz unmittelbaren Zwangs
+verletzt, leistet ihnen die Polizei den notwendigen Beistand und verschafft ärztliche Hilfe, soweit es die Umstände zulassen.
+
+Fesselung
+
+§ 16. 1 Die Polizei darf eine Person mit Fesseln sichern, wenn der
+begründete Verdacht besteht, sie werde
+a. Menschen angreifen, Widerstand gegen polizeiliche Anordnungen
+leisten, Tiere verletzen, Gegenstände beschädigen oder solche
+einer Sicherstellung entziehen,
+b. fliehen, andere befreien oder selbst befreit werden,
+c. sich töten oder verletzen.
 2 Bei Transporten dürfen Personen aus Sicherheitsgründen gefesselt werden.
 
 Schusswaffengebrauch
@@ -172,26 +186,22 @@ Verletzlichkeit eine besondere Gefahr bilden.
 3 Dem Schusswaffengebrauch hat ein deutlicher Warnruf vorauszugehen, sofern der Zweck und die Umstände es zulassen. Ein Warnschuss darf nur abgegeben werden, sofern die Umstände die Wirkung
 eines Warnrufes vereiteln.
 
-4. Abschnitt: Polizeiliche Massnahmen
-A. Grundsätze
-Vorgehen
-gegen Störer
-
-§ 18. 1 Das polizeiliche Handeln richtet sich in erster Linie gegen
-die Person, welche die öffentliche Sicherheit und Ordnung unmittelbar
-stört oder gefährdet oder die für das entsprechende Verhalten einer
-dritten Person verantwortlich ist.
-2 Geht eine Störung oder Gefährdung der öffentlichen Sicherheit
-und Ordnung unmittelbar von einem Tier oder einem Gegenstand aus,
-richtet sich das polizeiliche Handeln gegen das Tier oder den Gegenstand sowie gegen die Person, welche die Herrschaft über das Tier oder
-den Gegenstand ausübt.
-
 4
 
 Polizeigesetz (PolG)
 
 550.1
 
+4. Abschnitt: Polizeiliche Massnahmen
+A. Grundsätze
+§ 18. 1 Das polizeiliche Handeln richtet sich in erster Linie gegen Vorgehen
+die Person, welche die öffentliche Sicherheit und Ordnung unmittelbar gegen Störer
+stört oder gefährdet oder die für das entsprechende Verhalten einer
+dritten Person verantwortlich ist.
+2 Geht eine Störung oder Gefährdung der öffentlichen Sicherheit
+und Ordnung unmittelbar von einem Tier oder einem Gegenstand aus,
+richtet sich das polizeiliche Handeln gegen das Tier oder den Gegenstand sowie gegen die Person, welche die Herrschaft über das Tier oder
+den Gegenstand ausübt.
 § 19. Das polizeiliche Handeln darf sich gegen eine andere Per- Vorgehen
 gegen andere
 son richten, wenn
@@ -215,8 +225,23 @@ die Abklärungen gemäss Abs. 1 vor Ort nicht eindeutig oder nur mit
 erheblichen Schwierigkeiten vorgenommen werden können oder
 wenn zweifelhaft ist, ob die Angaben richtig oder die Ausweis- und
 Bewilligungspapiere echt sind.
-§ 22. 1 Die Polizei darf erkennungsdienstliche Massnahmen im ErkennungsSinne der Strafprozessordnung12 vornehmen, wenn die Feststellung dienstliche
+
+1. 1. 15 - 87
+
+5
+
+550.1
+
+Polizeigesetz (PolG)
+
+4 Die Polizei darf die zur Identifikation von Personen erforderlichen Angaben in den Meldescheinen der Gästekontrolle von Beherbergungsbetrieben zur Gefahrenabwehr, zur Strafverfolgung und zur
+Vollstreckung von Strafurteilen elektronisch abrufen sowie systematisch und automatisiert in den für die Fahndung bestimmten polizeilichen Systemen überprüfen. Der Regierungsrat regelt das Nähere.18
+
+Erkennungsdienstliche
 Massnahmen
+
+§ 22. 1 Die Polizei darf erkennungsdienstliche Massnahmen im
+Sinne der Strafprozessordnung13 vornehmen, wenn die Feststellung
 der Identität einer Person
 a. zur Erfüllung polizeilicher Aufgaben notwendig ist und
 b. mit anderen auf Polizeidienststellen vorhandenen Mitteln nicht
@@ -224,14 +249,6 @@ oder nur mit erheblichen Schwierigkeiten erfolgen kann.
 2 Vorbehältlich besonderer gesetzlicher Regelung sind erkennungsdienstlich erhobene Daten zu vernichten, sobald die Identität
 der Person festgestellt wurde oder der Grund für die Erhebung der
 Daten weggefallen ist.
-
-1. 1. 13 - 79
-
-5
-
-550.1
-
-Polizeigesetz (PolG)
 
 C. Polizeiliche Vorladung und Befragung
 Polizeiliche
@@ -245,36 +262,16 @@ Befragung
 § 24. 1 Die Polizei darf eine Person ohne die Beachtung besonderer Formvorschriften zu Sachverhalten befragen, wenn dies für die
 Erfüllung polizeilicher Aufgaben notwendig ist.
 2 Sobald ein Verdacht auf eine strafbare Handlung besteht, gelten
-für die Befragung die Regeln der Strafprozessordnung12.
+für die Befragung die Regeln der Strafprozessordnung13.
 
 D. Polizeilicher Gewahrsam
 Voraussetzungen
 
-a.
-b.
-c.
-d.
-
-Durchführung
-
 § 25. Die Polizei darf eine Person in Gewahrsam nehmen, wenn
-sie sich selber, andere Personen, Tiere oder Gegenstände ernsthaft
+a. sie sich selber, andere Personen, Tiere oder Gegenstände ernsthaft
 und unmittelbar gefährdet,
-sie voraussichtlich der fürsorgerischen Hilfe bedarf,
-sie sich einer Freiheitsstrafe oder einer freiheitsentziehenden Massnahme durch Flucht entzogen hat oder
-dies zur Sicherstellung einer Vor-, Zu- oder Rückführung notwendig ist.
-
-§ 26. 1 Hat die Polizei eine Person in Gewahrsam genommen, gibt
-sie ihr unverzüglich den Grund dafür bekannt.
-2 Sie gibt ihr Gelegenheit, eine Anwältin oder einen Anwalt zu
-bestellen, und, soweit dadurch der Zweck des polizeilichen Gewahrsams nicht gefährdet wird, eine Person ihres Vertrauens zu benachrichtigen. Ist die in Gewahrsam genommene Person dazu nicht in der Lage,
-hat die Polizei so schnell wie möglich Angehörige oder Familiengenossen zu benachrichtigen, soweit dies nicht dem mutmasslichen Willen
-der Person widerspricht.
-3 Ist die Person minderjährig oder steht sie unter umfassender Beistandschaft, ist ohne Verzug eine für die elterliche Sorge, Obhut oder
-Vormundschaft oder für die Beistandschaft verantwortliche Person
-oder Stelle zu benachrichtigen.15
-4 Die Person muss mit den sie bewachenden Personen Kontakt
-aufnehmen können, wenn sie Hilfe benötigt.
+b. sie voraussichtlich der fürsorgerischen Hilfe bedarf,
+c. sie sich einer Freiheitsstrafe oder einer freiheitsentziehenden Massnahme durch Flucht entzogen hat oder
 
 6
 
@@ -282,7 +279,19 @@ Polizeigesetz (PolG)
 
 550.1
 
-§ 27.14 1 Der Gewahrsam dauert bis zum Wegfall seines Grundes, Dauer,
+d. dies zur Sicherstellung einer Vor-, Zu- oder Rückführung notwendig ist.
+§ 26. 1 Hat die Polizei eine Person in Gewahrsam genommen, gibt Durchführung
+sie ihr unverzüglich den Grund dafür bekannt.
+2 Sie gibt ihr Gelegenheit, eine Anwältin oder einen Anwalt zu
+bestellen, und, soweit dadurch der Zweck des polizeilichen Gewahrsams nicht gefährdet wird, eine Person ihres Vertrauens zu benachrichtigen. Ist die in Gewahrsam genommene Person dazu nicht in der Lage,
+hat die Polizei so schnell wie möglich Angehörige oder Familiengenossen zu benachrichtigen, soweit dies nicht dem mutmasslichen Willen
+der Person widerspricht.
+3 Ist die Person minderjährig oder steht sie unter umfassender Beistandschaft, ist ohne Verzug eine für die elterliche Sorge, Obhut oder
+Vormundschaft oder für die Beistandschaft verantwortliche Person
+oder Stelle zu benachrichtigen.17
+4 Die Person muss mit den sie bewachenden Personen Kontakt
+aufnehmen können, wenn sie Hilfe benötigt.
+§ 27.16 1 Der Gewahrsam dauert bis zum Wegfall seines Grundes, Dauer,
 längstens jedoch 24 Stunden. Die Rechtmässigkeit des Gewahrsams gerichtliche
 wird auf Gesuch der betroffenen Person durch die Haftrichterin oder Überprüfung
 den Haftrichter überprüft. Dem Begehren kommt keine aufschiebende
@@ -290,13 +299,13 @@ Wirkung zu.
 2 Ist im Hinblick auf die Zuführung an eine für weitere Massnahmen
 zuständige Stelle ein Gewahrsam von mehr als 24 Stunden notwendig,
 so stellt die Polizei innert 24 Stunden ab Beginn des Gewahrsams der
-Haftrichterin oder dem Haftrichter einen begründeten Antrag auf Verlängerung. Für das Verfahren sind die Bestimmungen der Strafprozessordnung12 sinngemäss anwendbar.
+Haftrichterin oder dem Haftrichter einen begründeten Antrag auf Verlängerung. Für das Verfahren sind die Bestimmungen der Strafprozessordnung13 sinngemäss anwendbar.
 
 E. Vor-, Zu- und Rückführung
 § 28. Auf Ersuchen der zuständigen Stelle führt die Polizei eine Vorführung
 und Zuführung
 Person dieser Stelle vor oder einer anderen Stelle zu.
-§ 29.15 1 Die Polizei darf eine minderjährige oder unter umfassen- Zuführung von
+§ 29.17 1 Die Polizei darf eine minderjährige oder unter umfassen- Zuführung von
 der Beistandschaft stehende Person in ihre Obhut nehmen, wenn sich minderjährigen
 und unter
 die Person
@@ -307,23 +316,7 @@ behörde (KESB) angeordneten Aufsicht entzieht,
 Personen
 b. an Orten aufhält, wo ihr eine Gefahr für ihre körperliche, sexuelle
 oder psychische Integrität droht.
-2 Die Polizei führt die Person ohne Verzug der Inhaberin oder dem
-Inhaber der elterlichen Sorge oder Obhut, der zuständigen KESB oder
-einer von diesen Stellen bezeichneten Stelle zu.
-3 Zuführungen im Sinne von Abs. 2 dürfen auch bei minderjährigen
-und unter umfassender Beistandschaft stehenden Personen erfolgen,
-die in Gewahrsam genommen worden sind.
-§ 30. Der Transport von in Gewahrsam genommenen, festgenom- Transporte
-menen oder gefangenen Personen erfolgt durch die Polizei. Vorbehalten bleibt § 5 Abs. 2 des Polizeiorganisationsgesetzes (POG) vom
-29. November 200410.
-§ 31. 1 Die Polizei vollzieht die in die Zuständigkeit des Kantons Rückführung
-Zürich fallenden Rückführungen von ausreisepflichtigen Ausländerin- von ausreisepflichtigen
-nen und Ausländern.
-Personen
-2 Soweit es das Bundesrecht zulässt, können Rückführungen durch
-spezialisierte private Organisationen erfolgen.
-
-1. 1. 13 - 79
+1. 1. 15 - 87
 
 7
 
@@ -331,14 +324,121 @@ spezialisierte private Organisationen erfolgen.
 
 Polizeigesetz (PolG)
 
-F. Überwachung, Wegweisung und Fernhaltung von Personen
-Überwachung
+2 Die Polizei führt die Person ohne Verzug der Inhaberin oder dem
+Inhaber der elterlichen Sorge oder Obhut, der zuständigen KESB oder
+einer von diesen Stellen bezeichneten Stelle zu.
+3 Zuführungen im Sinne von Abs. 2 dürfen auch bei minderjährigen
+und unter umfassender Beistandschaft stehenden Personen erfolgen,
+die in Gewahrsam genommen worden sind.
 
-§ 32. Die Polizei darf zur Erfüllung ihrer gesetzlichen Aufgaben
-allgemein zugängliche Orte mit technischen Geräten offen oder
-verdeckt überwachen und soweit notwendig Bild- und Tonaufnahmen
-machen.*
+Transporte
 
+§ 30. Der Transport von in Gewahrsam genommenen, festgenommenen oder gefangenen Personen erfolgt durch die Polizei. Vorbehalten bleibt § 5 Abs. 2 des Polizeiorganisationsgesetzes (POG) vom
+29. November 200410.
+
+Rückführung
+von ausreisepflichtigen
+Personen
+
+§ 31. 1 Die Polizei vollzieht die in die Zuständigkeit des Kantons
+Zürich fallenden Rückführungen von ausreisepflichtigen Ausländerinnen und Ausländern.
+2 Soweit es das Bundesrecht zulässt, können Rückführungen durch
+spezialisierte private Organisationen erfolgen.
+
+F. Überwachungsmassnahmen19
+Polizeiliche
+Observation
+
+§ 32.19 1 Zur Verhinderung und Erkennung von Verbrechen und
+Vergehen oder zur Gefahrenabwehr kann die Polizei Personen und
+Sachen ausserhalb des Geheim- oder Privatbereichs im Sinne von
+Art. 179quater StGB12 offen oder verdeckt beobachten.
+2 Eine Polizeioffizierin oder ein Polizeioffizier kann eine polizeiliche Observation mittels technischer Überwachungsgeräte anordnen,
+wenn die Verhinderung und Erkennung zukünftiger strafbarer Handlungen oder die Abwehr einer drohenden Gefahr sonst aussichtslos
+wäre oder unverhältnismässig erschwert würde.
+3 Dauert eine polizeiliche Observation länger als einen Monat,
+bedarf ihre Fortsetzung in jedem Fall der Genehmigung durch das
+Polizeikommando.
+4 Für die Mitteilung einer Massnahme nach Abs. 2 durch die Polizei
+an die von einer Observation direkt betroffene Person gilt Art. 283
+StPO sinngemäss.
+
+Audio- und
+Videoüberwachung
+a. Im
+Allgemeinen
+
+§ 32 a.18 1 Zur Erfüllung ihres Auftrages darf die Polizei den öffentlich zugänglichen Raum in der Weise mit Audio- und Videogeräten
+überwachen, dass Personen nicht identifiziert werden können.
+2 Die weiter gehende Auswertung von Aufzeichnungen durch die
+Staatsanwaltschaft zur Verfolgung von Verbrechen und Vergehen
+bleibt vorbehalten.
+
+8
+
+Polizeigesetz (PolG)
+
+550.1
+
+§ 32 b.18 1 Zur Wahrung der öffentlichen Sicherheit und Ordnung b. Mit Möglichund zur Verhinderung und Erkennung strafbarer Handlungen, ins- keit der
+besondere zum Schutz von Personen, darf die Polizei den öffentlich Personenidentifikation
+zugänglichen Raum in der Weise mit Audio- und Videogeräten überwachen, dass Personen identifiziert werden können.
+2 Die Überwachung muss von einer Polizeioffizierin oder einem
+Polizeioffizier angeordnet und örtlich und zeitlich begrenzt werden.
+Sie setzt voraus, dass
+a. am überwachten Ort Straftaten bereits begangen worden sind oder
+mit solchen zu rechnen ist und
+b. keine weniger eingreifenden Mittel zur Verfügung stehen.
+3 Die Öffentlichkeit ist durch Hinweistafeln, Anzeigen auf Bildschirmen oder in anderer geeigneter Weise auf den Einsatz der Audiound Videogeräte aufmerksam zu machen.
+§ 32 c.18 1 Die Polizei kann bei öffentlich zugänglichen Grossveran- c. Bei Grossstaltungen und Kundgebungen Personen offen oder verdeckt in der veranstaltungen
+Weise mit Audio- und Videogeräten überwachen, dass Personen identifiziert werden können.
+2 Die Überwachung setzt voraus, dass
+a. sie für die Gewährleistung der öffentlichen Sicherheit, namentlich
+für die Einsatzdisposition und die Unterstützung von Sicherheitskräften, erforderlich ist oder
+b. konkrete Anhaltspunkte dafür bestehen, dass es zu strafbaren
+Handlungen kommen könnte.
+3 Bei einer offenen Überwachung gilt § 32 b Abs. 3 sinngemäss.
+§ 32 d.18 1 Zur Verhinderung und Erkennung von Straftaten kön- Kontaktnahme
+nen Angehörige der Polizei oder von ihr beauftragte oder mit ihr kooperierende Dritte mit anderen Personen Kontakt aufnehmen, ohne
+ihre wahre Identität und Funktion bekannt zu geben.
+2 Als Kontaktnahmen nach Abs. 1 gelten auch die Vorbereitung
+und der Abschluss von Scheingeschäften und Testkäufen.
+3 Das Polizeikommando kann die eingesetzte Person mit einer
+Legende ausstatten. Herstellung, Veränderung und Gebrauch von amtlichen Dokumenten wie Pässe, Identitätskarten und Führerausweise
+bedürfen der Genehmigung durch das Zwangsmassnahmengericht.
+
+1. 1. 15 - 87
+
+9
+
+550.1
+Verdeckte
+Vorermittlung
+
+Polizeigesetz (PolG)
+
+§ 32 e.18 1 Zur Verhinderung und Erkennung von Straftaten kann
+das Polizeikommando mit Genehmigung des Zwangsmassnahmengerichts ausserhalb eines Strafverfahrens verdeckte Vorermittlerinnen
+und Vorermittler einsetzen, die unter einer auf Dauer angelegten falschen Identität durch aktives und zielgerichtetes Verhalten versuchen,
+zu anderen Personen Kontakte zu knüpfen und zu ihnen ein Vertrauensverhältnis aufzubauen.
+2 Eine verdeckte Vorermittlung kann angeordnet werden, wenn
+a. hinreichende Anhaltspunkte dafür vorhanden sind, dass es zu Straftaten im Sinne von Art. 286 Abs. 2 StPO kommen könnte,
+b. die Schwere dieser Straftaten eine verdeckte Vorermittlung rechtfertigt und
+c. andere Massnahmen erfolglos geblieben sind oder die Vorermittlung sonst aussichtslos oder unverhältnismässig erschwert wäre.
+3 Als verdeckte Vorermittlerinnen und Vorermittler können Angehörige der Polizei oder von ihr beauftragte Personen eingesetzt werden.
+4 Für die Durchführung der verdeckten Vorermittlung sind im
+Übrigen Art. 151 und 287–298 StPO sinngemäss anwendbar, wobei an
+die Stelle der Staatsanwaltschaft das Polizeikommando tritt.
+§ 32 f.18, 20
+
+Verdeckte
+Registrierung
+
+§ 32 g.18 Die Ausschreibung von Personen und Sachen zwecks
+verdeckter Registrierung im Sinne von Art. 33 und 34 der Verordnung
+vom 7. Mai 2008 über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro14 ist zulässig.
+
+G. Wegweisung und Fernhaltung von Personen18
 Wegweisung
 und Fernhaltung
 
@@ -354,18 +454,21 @@ behindert oder gefährdet sind,
 d. wenn die Person selber ernsthaft und unmittelbar gefährdet ist,
 e. zur Wahrung der Rechte von Personen, insbesondere zur Wahrung
 der Pietät.
+10
 
-Wegweisung
-und Fernhaltung mittels
+Polizeigesetz (PolG)
+
+550.1
+
+§ 34. 1 Widersetzt sich eine Person der angeordneten Wegwei- Wegweisung
+sung oder Fernhaltung, darf die Polizei sie zu einer Polizeidienststelle und Fernhalmittels
+bringen und ihr dort mittels Verfügung verbieten, den betreffenden tung
 Verfügung
-
-§ 34. 1 Widersetzt sich eine Person der angeordneten Wegweisung oder Fernhaltung, darf die Polizei sie zu einer Polizeidienststelle
-bringen und ihr dort mittels Verfügung verbieten, den betreffenden
 Ort zu betreten.
 2 In besonderen Fällen, namentlich wenn eine Person wiederholt
 von einem Ort weggewiesen oder ferngehalten werden musste, darf die
 Polizei das Verbot unter Androhung der Straffolgen von Art. 292
-StGB11 für höchstens 14 Tage verfügen.
+StGB12 für höchstens 14 Tage verfügen.
 3 Die Verfügung legt die Dauer und den räumlichen Geltungsbereich der Massnahme fest.
 4 In Fällen von Abs. 2 kann die Verfügung innert fünf Tagen nach
 ihrer Mitteilung beim Haftrichter angefochten werden. Dem Lauf der
@@ -374,16 +477,7 @@ keine aufschiebende Wirkung zu. Im Übrigen gelten für das Verfahren
 sinngemäss die Bestimmungen des Gewaltschutzgesetzes vom 19. Juni
 20069.
 
-* Aufgehoben durch BGE 136 I 87 (Urteil des Bundesgerichts 1C_179/2008
-vom 30. September 2009).
-
-8
-
-Polizeigesetz (PolG)
-
-550.1
-
-G. Durchsuchung
+H.19 Durchsuchung
 § 35. 1 Die Polizei darf in oder an der Kleidung einer Person, an Personen
 der Körperoberfläche oder in den ohne Hilfsmittel einsehbaren Körperöffnungen und Körperhöhlen nach Gegenständen oder Spuren
 suchen, wenn
@@ -400,8 +494,18 @@ Schutz erforderlich ist.
 vorgenommen, es sei denn, die Massnahme ertrage keinen Aufschub.
 3 Für weitergehende körperliche Untersuchungen beauftragt die
 Polizei eine Ärztin oder einen Arzt oder anderes medizinisches Fachpersonal.
-§ 36. 1 Die Polizei darf Fahrzeuge, Behältnisse und andere Gegen- Gegenstände
-stände öffnen und durchsuchen, wenn
+
+1. 1. 15 - 87
+
+11
+
+550.1
+
+Polizeigesetz (PolG)
+
+Gegenstände
+
+§ 36. 1 Die Polizei darf Fahrzeuge, Behältnisse und andere Gegenstände öffnen und durchsuchen, wenn
 a. sie sich bei Personen befinden, die gemäss § 35 durchsucht werden
 dürfen,
 b. dies zum Schutz von Angehörigen der Polizei oder anderer Personen erforderlich ist,
@@ -416,14 +520,7 @@ Person, welche die Herrschaft ausübt.
 3 Erfolgt sie in Abwesenheit dieser Person, wird die Durchsuchung
 eingehend dokumentiert.
 
-1. 1. 13 - 79
-
-9
-
-550.1
 Räume
-
-Polizeigesetz (PolG)
 
 § 37. 1 Die Polizei darf Räume durchsuchen, wenn die Umstände
 ein sofortiges Handeln nötig machen, um
@@ -437,7 +534,7 @@ oder dessen Verhinderung eine Angehörige oder einen Angehörigen,
 eine Hausgenossin oder einen Hausgenossen oder eine Urkundsperson.
 3 Die Polizei gibt der Inhaberin oder dem Inhaber oder der Vertretung den Grund der Durchsuchung unverzüglich bekannt, soweit dadurch der Zweck der Massnahme nicht vereitelt wird.
 
-H. Sicherstellung
+I.19 Sicherstellung
 Voraussetzungen
 
 § 38. Die Polizei darf Tiere und Gegenstände sicherstellen,
@@ -446,9 +543,13 @@ b. zum Schutz privater Rechte gemäss § 7,
 c. um zu verhindern, dass eine in Gewahrsam genommene Person sie
 missbräuchlich verwendet.
 
-Rückgabe
+12
 
-§ 39. 1 Ist der Grund für die Sicherstellung dahingefallen, gibt die
+Polizeigesetz (PolG)
+
+550.1
+
+§ 39. 1 Ist der Grund für die Sicherstellung dahingefallen, gibt die Rückgabe
 Polizei das Tier oder den Gegenstand zurück.
 2 Erheben mehrere Personen Anspruch darauf oder ist die Berechtigung einer Person aus andern Gründen zweifelhaft, so setzt ihnen die
 Polizei Frist zur gerichtlichen Klage an. Nach unbenutztem Ablauf
@@ -458,26 +559,17 @@ bei welcher die Sicherstellung erfolgte.
 gemacht werden.
 4 Kann ein Tier weder zurückgegeben noch anderweitig platziert
 werden, ist über das weitere Vorgehen unter Beizug der für das Veterinärwesen zuständigen kantonalen Stelle zu entscheiden.
-
-Verwertung und
-Vernichtung
-
-§ 40. 1 Erhebt niemand Anspruch auf einen zurückzugebenden
-Gegenstand oder wird er von der berechtigten Person trotz Aufforderung nicht binnen angemessener Frist abgeholt, darf ihn die Polizei
+§ 40. 1 Erhebt niemand Anspruch auf einen zurückzugebenden Verwertung und
+Gegenstand oder wird er von der berechtigten Person trotz Aufforde- Vernichtung
+rung nicht binnen angemessener Frist abgeholt, darf ihn die Polizei
 drei Monate nach Wegfall des Grundes für die Sicherstellung verwerten.
-10
-
-Polizeigesetz (PolG)
-
-550.1
-
 2 Die Polizei kann den Gegenstand früher verwerten, wenn er
 schneller Wertverminderung ausgesetzt oder seine Aufbewahrung mit
 erheblichen Kosten oder Schwierigkeiten verbunden ist.
 3 Kann der Gegenstand nicht verwertet werden, darf ihn die Polizei
 vernichten.
 
-I. Fernhaltung und Wegschaffung von Tieren sowie Fahrzeugen und
+J.19 Fernhaltung und Wegschaffung von Tieren sowie Fahrzeugen und
 anderen Gegenständen
 § 41. Die Polizei darf Tiere sowie Fahrzeuge und andere Gegen- Grundsatz
 stände von einem Ort fernhalten, wegschaffen oder wegschaffen
@@ -493,11 +585,20 @@ In dringenden Fällen kann von der Androhung abgesehen werden.
 2 Die Rückgabe kann von der Zahlung der Kosten abhängig
 gemacht werden.
 
-J. Polizeiliche Berichte zur Person und Personennachforschung
-§ 43. 1 Auf Gesuch der zuständigen zivilen und militärischen Stel- Polizeiliche
+1. 1. 15 - 87
+
+13
+
+550.1
+
+Polizeigesetz (PolG)
+
+K.19 Polizeiliche Berichte zur Person und Personennachforschung
+Polizeiliche
 Berichte zur
-len erstellt die Polizei Berichte zur Person, wenn
 Person
+
+§ 43. 1 Auf Gesuch der zuständigen zivilen und militärischen Stellen erstellt die Polizei Berichte zur Person, wenn
 a. das Gesetz dies ausdrücklich vorsieht oder
 b. die Stelle zur Erfüllung ihrer gesetzlichen Aufgaben auf die Informationen angewiesen ist und sie diese weder von der betroffenen
 Person noch durch andere eigene Erhebungen erhalten kann.
@@ -507,14 +608,7 @@ Grundlage und die benötigten Informationen.
 4 Die Berichte müssen sachlich sein. Sie enthalten Wahrnehmungen, Feststellungen und Tatsachen, hingegen keine Wertungen und
 Meinungsäusserungen.
 
-1. 1. 13 - 79
-
-11
-
-550.1
 Personennachforschung
-
-Polizeigesetz (PolG)
 
 § 44. 1 Ist der Aufenthaltsort einer Person nicht bekannt oder hält
 sie sich im Ausland auf, so schreibt sie die Polizei in polizeilichen
@@ -536,10 +630,14 @@ b. sie sich selbst oder Dritte gefährdet.
 5 Diese Bestimmungen gelten sinngemäss für die Nachforschung
 nach Tieren und Gegenständen.
 
-5. Abschnitt: Angehörige der Polizei
-Legitimation
+14
 
-§ 45. 1 Angehörige der Polizei belegen ihre Berechtigung zu
+Polizeigesetz (PolG)
+
+550.1
+
+5. Abschnitt: Angehörige der Polizei
+§ 45. 1 Angehörige der Polizei belegen ihre Berechtigung zu Legitimation
 Amtshandlungen durch das Tragen der Uniform.
 2 Angehörige der Polizei in Zivil belegen ihre Berechtigung, indem
 sie vor der Amtshandlung den Polizeiausweis vorzeigen. Lassen es die
@@ -547,23 +645,13 @@ Umstände nicht zu, wird dies so bald als möglich nachgeholt.
 3 Angehörige der Polizei, die Amtshandlungen vornehmen, geben
 ihren Namen und ihre Dienststelle bekannt, soweit die Umstände es
 zulassen.
-
-Handeln in
+§ 46. 1 Angehörige der Polizei sind auch in der dienstfreien Zeit Handeln in
 dienstfreier Zeit
-
-§ 46. 1 Angehörige der Polizei sind auch in der dienstfreien Zeit
 zu dienstlichem Handeln berechtigt.
 2 Stellen Angehörige der Polizei in der dienstfreien Zeit eine
 schwere Straftat oder eine erhebliche Gefährdung von Rechtsgütern
 fest, so leiten sie, soweit zumutbar, deren Ahndung beziehungsweise
 Beseitigung in die Wege.
-
-12
-
-Polizeigesetz (PolG)
-
-550.1
-
 § 47. 1 Angehörige der Polizei üben ihren Dienst in der Regel Bewaffnete
 Dienstausübung
 bewaffnet aus.
@@ -580,8 +668,18 @@ Hilfskräfte eine persönliche Haftung zur Folge, so werden sie gemäss
 § 28 des Haftungsgesetzes vom 14. September 19694 wie bei Einsätzen
 im Kanton Zürich schadlos gehalten.
 
+1. 1. 15 - 87
+
+15
+
+550.1
+
+Polizeigesetz (PolG)
+
 6. Abschnitt: Gefahrenabwehr durch Private
-§ 49. 1 Private, die gewerbsmässig Personen schützen oder Grund- Private Sicherstücke, Gebäude, gefährliche Güter oder Werttransporte bewachen, heitsdienste
+Private Sicherheitsdienste
+
+§ 49. 1 Private, die gewerbsmässig Personen schützen oder Grundstücke, Gebäude, gefährliche Güter oder Werttransporte bewachen,
 sind verpflichtet,
 a. der Polizei Auskunft über getroffene und geplante Massnahmen zu
 erteilen und alle besonderen Vorkommnisse zu melden,
@@ -597,15 +695,6 @@ zuständig.
 verbieten, im privaten Sicherheitsgewerbe tätig zu sein, wenn
 a. sie wegen eines Verbrechens oder Vergehens verurteilt worden
 sind,
-
-1. 1. 13 - 79
-
-13
-
-550.1
-
-Polizeigesetz (PolG)
-
 b. sie wiederholt gegen die Verhaltenspflichten nach Abs. 1 verstossen haben,
 c. die öffentliche Sicherheit und Ordnung dies erfordert.
 4 Gerichts- und Verwaltungsbehörden melden der zuständigen
@@ -613,54 +702,101 @@ Direktion des Regierungsrates den Eintritt von Verbotsgründen.
 5 Der Erwerb und Besitz von Waffen sowie das Waffentragen richten sich für Personen, die im Sicherheitsgewerbe tätig sind, nach der
 Bundesgesetzgebung über Waffen, Waffenzubehör und Munition
 sowie den entsprechenden kantonalen Ausführungsbestimmungen.
+
 Private Alarmanlagen
 
 § 50. Private Alarmanlagen, mit denen die Polizei direkt alarmiert werden kann, bedürfen einer polizeilichen Bewilligung.
 
-7. Abschnitt: Datenschutz
-Grundsatz
+7. Abschnitt: Information, Datenbearbeitung und Datenschutz19
+Anwendung des
+IDG
 
-§ 51. Soweit dieses Gesetz nichts anderes regelt, gelten die
-Bestimmungen des Gesetzes über die Information und den Datenschutz vom 12. Februar 20075.
+§ 51.19 Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über die Information und den Datenschutz
+vom 12. Februar 2007 (IDG)5.
 
-Datenbearbeitung
-
-§ 52. 1 Die Datenbearbeitung und der Betrieb von Datenbearbeitungssystemen erfolgen gemäss § 34 POG10.
-2 Die Polizei kann besonders schützenswerte Personendaten und
-Persönlichkeitsprofile bearbeiten, soweit es zur Erfüllung ihrer Aufgaben unentbehrlich ist.
-
-Löschen von
-Aufzeichnungen
-
-§ 53. 1 Aufzeichnungen von Telefongesprächen mit Einsatzzentralen der Polizei werden spätestens nach einem Jahr gelöscht, wenn sie
-nicht zur Beweisführung oder zum Zweck der Personennachforschung
-sichergestellt worden sind.
-2 Aufzeichnungen gemäss § 32 werden gelöscht,*
-a. wenn feststeht, dass sie nicht mehr benötigt werden,
-b. spätestens nach einem Jahr, soweit sie nicht weiterhin für ein Straf-,
-Zivil- oder Verwaltungsverfahren benötigt werden.
-
-Datenweitergabe
-
-§ 54. 1 Die Polizei kann Personendaten an andere Polizeistellen
-und Dritte weiterleiten, wenn dies
-a. gesetzlich vorgesehen ist,
-
-* Aufgehoben durch BGE 136 I 87 (Urteil des Bundesgerichts 1C_179/2008
-vom 30. September 2009).
-
-14
+16
 
 Polizeigesetz (PolG)
 
 550.1
 
-b. für die Erfüllung der jeweiligen öffentlichen Aufgabe notwendig ist
-oder
-c. für den Schutz der Empfängerinnen und Empfänger notwendig ist.
-2 Behörden und Ämter liefern der Polizei die für die Erfüllung
-polizeilicher Aufgaben erforderlichen Personendaten. Vorbehalten
-bleiben besondere Geheimhaltungspflichten.
+§ 51 a.18 Die Polizei ist befugt, im öffentlichen Interesse und im Information
+Rahmen ihrer Zuständigkeit die Bevölkerung und Betroffene zu informieren, sofern keine überwiegenden schützenswerten Interessen Privater oder des Gemeinwesens entgegenstehen.
+§ 52.19 1 Die Polizei ist befugt, zur Erfüllung ihrer Aufgaben und Datenzur Führung ihrer Geschäftskontrolle Daten zu bearbeiten und dazu bearbeitung
+geeignete Datenbearbeitungssysteme zu betreiben.
+2 Die Polizei kann Personendaten, einschliesslich besonderer Personendaten, und Persönlichkeitsprofile bearbeiten, soweit es zur Erfüllung der ihr gesetzlich übertragenen Aufgaben unentbehrlich ist.
+3 Die Kantonspolizei und die kommunalen Polizeien gewähren
+einander Zugriff auf ihre Datenbestände, soweit dies zur Erfüllung der
+polizeilichen Aufgaben notwendig ist.
+4 Die Polizei kann Personendaten, einschliesslich besonderer Personendaten, anderen öffentlichen Organen sowie den Organen anderer Kantone oder des Bundes und Dritten unter den Voraussetzungen
+von §§ 16 und 17 IDG bekannt geben.
+5 Öffentliche Organe geben der Polizei Personendaten, einschliesslich besonderer Personendaten, im Rahmen ihrer Verpflichtungen zur
+Leistung von Amts- und Rechtshilfe sowie überdies unter den Voraussetzungen von §§ 16 und 17 IDG bekannt.
+§ 52 a.18 Ergreift die Polizei technische Überwachungsmassnah- Schutz von
+men, trifft sie Vorkehrungen im Sinne von § 7 IDG, um die missbräuch- Audio- und
+Bildmaterial
+liche Verwendung von Audio- und Bildmaterial auszuschliessen.
+§ 53. 1 Aufzeichnungen von Telefongesprächen mit Einsatzzent- Löschen von
+ralen der Polizei werden spätestens nach einem Jahr gelöscht, wenn sie Aufzeichnungen
+nicht zur Beweisführung oder zum Zweck der Personennachforschung
+sichergestellt worden sind.
+2 Aufzeichnungen im Rahmen technischer Überwachungsmassnahmen werden gelöscht, sobald sie für die Erkennung oder Verhinderung von Straftaten oder die Gefahrenabwehr nicht mehr benötigt
+werden, spätestens jedoch nach 100 Tagen, soweit sie nicht weiterhin
+für ein Straf-, Zivil- oder Verwaltungsverfahren benötigt werden.19
+§ 54.19 1 Die Kantonspolizei und die Stadtpolizeien Zürich und Gemeinsames
+Winterthur betreiben gemeinsam ein polizeiliches Datenbearbeitungs- Datenbearbeitungsund Informationssystem.
+und Informa2 Das System dient den beteiligten Polizeien bei der Erfüllung ihrer tionssystem
+gesetzlichen Aufgaben zur Dokumentation des polizeilichen Handelns,
+zum Informations- und Datenaustausch, zur gemeinsamen Datenhaltung und zu statistischen Erhebungen.
+
+1. 1. 15 - 87
+
+17
+
+550.1
+
+Polizeigesetz (PolG)
+
+3 Das System enthält Daten zu Personen und Sachverhalten, welche die Polizei im Rahmen der Erfüllung ihrer gesetzlichen Aufgaben
+beschafft und bearbeitet hat.
+4 Die Betreiber gewährleisten auf Gesuch weiteren kommunalen
+Polizeien den Zugriff auf das System, soweit dies zur Erfüllung der
+polizeilichen Aufgaben notwendig ist, insbesondere bei Übernahme
+kriminalpolizeilicher Aufgaben gemäss § 20 POG10.
+5 Die Hauptverantwortung über den Daten- und Informationsbestand im Sinne von § 5 Abs. 1 IDG trägt die Kantonspolizei.
+6 Die für die Polizei zuständige Direktion regelt die Zugriffsrechte
+für die Benutzerinnen und Benutzer.
+7 Die Löschung von Daten, die sich auf Strafverfahren beziehen,
+erfolgt nach Ablauf der Aktenaufbewahrungsvorschriften der StPO.
+Darüber hinaus erfolgt die Löschung von Daten nach Massgabe der
+vom Regierungsrat festgesetzten Aufbewahrungsvorschriften.
+
+Nachführung
+von Datensystemen
+
+§ 54 a.18 1 Die Strafbehörden teilen der Polizei zur Nachführung
+der polizeilichen Datenbearbeitungssysteme Freisprüche sowie Einstellungen und Nichtanhandnahmen von Strafverfahren innert 14 Tagen
+seit Eintritt der Rechtskraft mit.
+2 Die oder der Beauftragte für den Datenschutz überwacht die Aktualität und die Nachführung der in den Datenbearbeitungssystemen
+gespeicherten Daten in der Regel alle zwei Jahre und aus besonderem
+Anlass.
+
+ViCLASDatenbank
+
+§ 54 b.18 1 Die Polizei meldet der für den Justizvollzug zuständigen
+Direktion Personen, deren Ermittlungsdaten gemäss Art. 4 der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit
+der Kantone bei der Aufklärung von Gewaltdelikten vom 2. April 2009
+(ViCLAS-Konkordat)11 in die ViCLAS-Datenbank aufgenommen werden.
+2 Diese Direktion teilt der Polizei den Vollzug von Freiheitsstrafen
+oder stationären Massnahmen gegenüber solchen Personen innert
+14 Tagen nach Antritt der Freiheitsstrafe oder Beginn der Massnahme
+mit.
+
+18
+
+Polizeigesetz (PolG)
+
+550.1
 
 8. Abschnitt: Haftung und Kostenersatz
 A. Haftung
@@ -688,26 +824,30 @@ Interesse liegen oder einem ideellen Zweck dienen, kann der Kostenersatz herabge
 3 Bei bewilligten Veranstaltungen, die der Ausübung des verfassungsmässig garantierten Demonstrationsrechts dienen, werden den
 Veranstaltern keine Kosten auferlegt, sofern sie nicht grobfahrlässig
 gegen Auflagen der Bewilligung verstossen haben.
-1. 1. 13 - 79
-
-15
-
-550.1
-Sicherstellung,
-Wegschaffung,
+§ 59. Fallen bei Sicherstellung, Fernhaltung, Wegschaffung, Auf- Sicherstellung,
+bewahrung, Vorkehrungen zur Werterhaltung, Verwertung oder Ver- Wegschaffung,
 Verwertung usw.
-
-Polizeigesetz (PolG)
-
-§ 59. Fallen bei Sicherstellung, Fernhaltung, Wegschaffung, Aufbewahrung, Vorkehrungen zur Werterhaltung, Verwertung oder Vernichtung Kosten an, können sie der Person auferlegt werden, die
+nichtung Kosten an, können sie der Person auferlegt werden, die
 a. am Tier, am Fahrzeug oder am sonstigen Gegenstand berechtigt ist
 oder
 b. die polizeiliche Massnahme verursacht hat.
 
+1. 1. 15 - 87
+
+19
+
+550.1
+
+Polizeigesetz (PolG)
+
 9. Abschnitt: Schluss- und Übergangsbestimmungen
 Ausführungsbestimmungen
 
-§ 60. 1 Der Regierungsrat erlässt Ausführungsbestimmungen, insbesondere über die Zwangsanwendung.
+§ 60.19 1 Der Regierungsrat erlässt Ausführungsbestimmungen insbesondere über
+a. die Zwangsanwendung,
+b. die polizeiliche Bearbeitung von Daten, das Betreiben von entsprechenden Datensystemen und deren Nachführung, den Datenund Informationsaustausch mit anderen Polizeistellen und Behörden und die Aufbewahrungsdauer der Daten,
+c. den Inhalt der Gästekontrolle von Beherbergungsbetrieben und
+den elektronischen Abruf der Daten.
 2 Die Verordnung über die zulässigen Einsatzmittel, Waffen und
 Munitionstypen gemäss § 13 Abs. 2 untersteht der Genehmigung des
 Kantonsrates.
@@ -716,9 +856,9 @@ Kantonsrates.
 
 § 61. Die nachstehenden Gesetze werden wie folgt geändert:
 a. Das Gesetz über die Haftung des Staates und der Gemeinden
-sowie ihrer Behörden und Beamten vom 14. September 19694: . . .13
-b. Das Polizeiorganisationsgesetz vom 29. November 200410: . . .13
-c. Die Strafprozessordnung vom 4. Mai 19198: . . .13
+sowie ihrer Behörden und Beamten vom 14. September 19694: . . .15
+b. Das Polizeiorganisationsgesetz vom 29. November 200410: . . .15
+c. Die Strafprozessordnung vom 4. Mai 19198: . . .15
 
 1
 
@@ -732,14 +872,32 @@ Inkrafttreten: 1. Juli 2009.
 8 Aufgehoben.
 9 LS 351.
 10 LS 551.1.
-11 SR 311.0.
-12 SR 312.0.
-13 Text siehe OS 64, 324.
-14 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
-und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 585; ABl 2009, 1489).
-In Kraft seit 1. Januar 2011.
-15 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
-vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+11 LS 551.104.
+12 SR 311.0.
+13 SR 312.0.
+14 SR 362.0.
+15 Text siehe OS 64, 324.
 2
 
+20
+
+Polizeigesetz (PolG)
+
+550.1
+
 16
+
+Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 585; ABl 2009, 1489).
+In Kraft seit 1. Januar 2011.
+17 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
+vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+18 Eingefügt durch G vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft
+seit 1. März 2013.
+19 Fassung gemäss G vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft
+seit 1. März 2013.
+20 Aufgehoben durch Urteil des Bundesgerichts vom 1. Oktober 2014 (1C_653/
+2012) (OS 69, 476).
+1. 1. 15 - 87
+
+21
