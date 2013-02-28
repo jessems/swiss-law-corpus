@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/7/1"
 title: "Verordnung mit Gebührentarif zum Schweizerischen Zivilgesetzbuch und zum Schweizerischen Obligationenrecht"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/38152/de"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/38157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7506"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ III B/7/1
 Verordnung mit Gebührentarif zum Schweizerischen
 Zivilgesetzbuch und zum Schweizerischen
 Obligationenrecht *
-Vom 16. Februar 1949 (Stand 1. Januar 2012)
+Vom 16. Februar 1949 (Stand 1. März 2013)
 
 (Erlassen vom Landrat am 16. Februar 1949)
 (Genehmigt vom Bundesrat am 6. April 1949)
@@ -429,47 +429,12 @@ Art. 35 *
 
 Art. 36 *
 
-Öffentliche Beurkundung
+……
 
-1
-
-Für die öffentliche Beurkundung nach den Artikeln 19–24 EG ZGB sind folgende Gebühren zu entrichten:
-a.
-Für die Beurkundung des Vertrages auf Errichtung eines Grundpfandes mit oder ohne Abfassen der Urkunde 1 Promille des Betrages, im
-Minimum 10 Franken, im Maximum 50 Franken. Tritt das neu zu errichtende Pfandrecht an Stelle zu löschender Hypotheken des nämlichen
-Gläubigers, so ist die Beurkundungsgebühr nur vom Differenzbetrag
-zu entrichten.
-b. * Für jede andere öffentliche Beurkundung:
-1.
-für die blosse Beurkundung 20–100 Franken pro Rechtsgeschäft,
-je nach Interessenwert und Arbeitsaufwand (in besonderen Fällen ist auch eine höhere Entschädigung zulässig; Streitfälle entscheidet der Regierungsrat);
-2.
-für das Abfassen der Urkunde 100–1000 Franken, je nach Interessenwert und Arbeitsaufwand (in besonderen Fällen ist auch
-eine höhere Entschädigung zulässig; Streitfälle entscheidet der
-Regierungsrat).
-c.
-Diese Gebühren bilden die Entschädigung der in Anspruch genommenen Urkundspersonen und Beamten, mit Ausnahme der Beamten der
-Staats- und Gerichtskanzlei, für deren Beurkundungen die Gebühren in
-die Staatskasse fallen.
-1)
-2)
-3)
-
-8
-
-GS III B/1/1
-GS III G/2
-GS II C/2/2; nun Personalverordnung, GS II A/6/2
-
-III B/7/1
 Art. 37 *
 
-Beglaubigung
+……
 
-1
-
-Für die Beglaubigung nach Artikel 25 EG ZGB ist pro Aktenstück eine Gebühr von 15 Franken zu entrichten. Diese Gebühr fällt für Beglaubigungen
-der Staats- und Gerichtskanzlei in die Staatskasse.
 Art. 38 *
 
 ……
@@ -490,65 +455,59 @@ Adoptionen (Art. 264ff. ZGB) 200.– bis 1000.–
 Falls ein Geschäft einen besonders hohen Zeit- oder Kostenaufwand erfordert, können diese Gebühren bis auf das Doppelte erhöht werden; der Entscheid darüber ist zu begründen.
 Art. 40 *
 
-Kindes- und Erwachsenenschutzwesen1) und Erbrecht
-
-1
-
-Die Kindes- und Erwachsenenschutzbehörde erhebt folgende, sich am
-Aufwand und am betreffenden Vermögen orientierende Gebühren:
-a.
-für die Berichts- und Rechnungsprüfung zwischen 100 und 1000 Franken;
-b.
-für die Ausstellung der Kindes- und Erwachsenenschutz-Ernennungsurkunde oder die Einsetzung eines Willensvollstreckers 50 Franken;
-c.
-für
-Vermögensverwaltungen
-unbekannt
-abwesender
-Erben
-(Art. 548 Abs. 1 ZGB) pro Jahr:
-1.
-bis 5000 Franken Vermögen 50 Franken,
-2.
-über 5000 Franken Vermögen bis max. 2 Prozent;
-d.
-……
-e.
-für die Empfangsbescheinigung, die Kontrolle sowie die Eintragung
-von letztwilligen Verfügungen und Bürgscheinen in die entsprechenden Verzeichnisse für jedes Aktenstück 40 Franken;
-f.
-für die Eröffnung einer letztwilligen Verfügung 50–300 Franken, unter
-besonderer Verrechnung der Spesen und Auslagen und der weiteren
-Verrichtungen gemäss vorliegendem Tarif;
-g.
-für Erbbescheinigungen: Grundtaxe 50 Franken (kann bei ausgewiesenem Aufwand bis 100 Fr. erhöht werden), Zuschlag pro Erbe oder
-Nutzniesser 5 Franken;
-h.
-für jede Bescheinigung oder Abschrift pro Seite 20 Franken;
-i.
-für jede Kopie mit eingeholter Beglaubigung 25 Franken.
-
 1)
+2)
+3)
 
-Terminologische Anpassung Sachüberschrift, Abs. 1 Ingress und Bst. b (statt
-"Vormundschaft..."; per 1.1.2013)
+8
 
-9
+……
+
+GS III B/1/1
+GS III G/2
+GS II C/2/2; nun Personalverordnung, GS II A/6/2
 
 III B/7/1
-2
+Art. 40a * Kindes- und Erwachsenenschutzrecht und Erbrecht
+1
 
-Bei der Erbschaftsverwaltung, der Durchführung des öffentlichen Inventars, der Mitwirkung bei der Erbschaftsteilung und der Vornahme der amtlichen Liquidation beträgt die Entschädigung je nach Bedeutung des Geschäftes und Umfang der Bemühungen:
+Die Kosten der Kindes- und Erwachsenenschutzbehörde (KESB) bestehen
+aus den Gebühren für die amtliche Tätigkeit und allfälligen Barauslagen:
 a.
-bei Erbschaften bis 10 000 Franken 100–500 Franken,
+Spruchgebühr für Beschlüsse und Verfügungen der KESB 200 Franken
+pro Erlass;
 b.
-bei Erbschaften über 10 000 Franken bis 2 Prozent des Nettonachlasses.
-Für Sicherungsmassnahmen (Art. 551ff. ZGB) wird eine entsprechend reduzierte Entschädigung (aufgrund des Arbeitsaufwandes, berechnet mit
-100 Fr. pro Stunde) in Rechnung gestellt.
+Verfahrensleitende Beschlüsse und Verfügungen der KESB 100 Franken pro Erlass;
+c.
+Gebühr für Anhörungen durch die KESB 200 Franken pro Anhörung;
+d.
+Abklärungen durch KESB-Mitglieder oder unterstützende Dienste sowie Nachlasssicherung und Erbenermittlung 80 Franken pro Stunde;
+e.
+Prüfung und Abnahme von Rechenschaftsberichten ohne Vermögen
+100 Franken;
+f.
+Prüfung und Abnahme von Rechenschaftsberichten bei Vermögen
+über 20'000 Franken 100–5'000 Franken;
+g.
+Ausfertigung von Amtsausweisen, Bescheinigungen der KESB, namentlich in Erbschaftssachen 30 Franken pro Exemplar;
+h.
+Eröffnung letztwilliger Verfügungen 100–300 Franken;
+i.
+Erbschaftsverwaltungen 200–10'000 Franken;
+j.
+Hinterlegung von Patientenverfügungen und Vorsorgeaufträgen 50
+Franken pro Person;
+k.
+Pauschalgebühr für allgemeinen Verwaltungsaufwand 80 Franken pro
+Erlass;
+l.
+Gutachten, Barauslagen nach Aufwand.
+2
+Die Kindes- und Erwachsenenschutzbehörde kann auf Antrag oder von
+Amtes wegen, namentlich auf Grund der wirtschaftlichen Verhältnisse der
+Betroffenen, auf die Erhebung einer Gebühr ganz oder teilweise verzichten.
 3
-Die Kindes- und Erwachsenenschutzbehörde kann in besonderen Fällen
-auf die Erhebung einer Gebühr verzichten. In besonders aufwändigen Fällen
-kann sie die Gebühren auf das Doppelte des Maximalansatzes erhöhen.
+Im Übrigen gilt die Verordnung über amtliche Kosten im Verwaltungsverfahren und in der Verwaltungsrechtspflege.
 Art. 41 *
 
 Grundbuchwesen
@@ -556,17 +515,24 @@ Grundbuchwesen
 1
 
 Dem Grundbuchamt sind zuhanden der Staatskasse zu bezahlen:
-1a
 Eintragungen Grundeigentum1)
 0
-(Ist kein Erwerbspreis vereinbart, so wird auf den Steuerwert abgestellt.)
+(Ist kein Erwerbspreis vereinbart oder liegt er deutlich unter dem Steuerwert, ist dieser massgebend.)
 1
 Übertragung von Grundeigentum: 5 Promille des Erwerbspreises (Ausnahmen: Nrn. 2–5), mindestens 100 Franken
 2
 Erwerb von Grundeigentum infolge Erbgang 100 Franken
 3
 Erwerb von Grundeigentum infolge Erbteilung, Vermächtnis, Erbanteilsabtretung: 3 Promille des Steuerwertes, mindestens 100 Franken
-4
+1a
+
+1)
+
+Ziff. 4 geändert und 4.1 neu (per 01.01.2012)
+
+9
+
+III B/7/1
 Fusion 100–500 Franken
 4.1. Spaltung und Vermögensübertragung nach Fusionsgesetz: 1
 Promille des Erwerbpreises oder des allfälligen höheren Steuerwerts 100–5000 Franken (mindestens bis maximal)
@@ -580,17 +546,11 @@ Erwerb von Grundeigentum infolge Ein- und Austritt von Mitgliedern
 einer Gemeinschaft zur gesamten Hand: Gebühr gemäss Nr. 1 bezogen auf die anwachsende Anteilsberechtigung, mindestens aber
 100 Franken
 8
-Grenzänderungen, Teilung oder Vereinigung von Grundstücken (bei Eigentumsübertragungen gilt Nr. 1) 1000 Franken
+Grenzänderungen, Teilung oder Vereinigung von Grundstücken (bei
+Eigentumsübertragungen gilt Nr. 1) 1000 Franken
 9
 Begründung, Änderung oder Aufhebung von gewöhnlichem und subjektiv-dinglichem Miteigentum durch den Eigentümer je Stammgrundstück 100 Franken
-1)
-
-10
-
-Ziff. 4 geändert und 4.1 neu (per 01.01.2012)
-
-III B/7/1
-Begründung, Änderung oder Aufhebung von Stockwerkeigentum, je
+10 Begründung, Änderung oder Aufhebung von Stockwerkeigentum, je
 Gemeinschaft 100 Franken
 11 Aufnahme neuer Grundstücke (auch bei Teilung oder Vereinigung von
 Grundstücken sowie bei Stockwerkeigentum und Miteigentum), je
@@ -612,13 +572,22 @@ Pfandsumme bzw. des Erhöhungsbetrages, mindestens aber 50 Franken
 Pfandrecht 20 Franken
 19 Herabsetzung der Pfandsumme, je Pfandrecht je 20 Franken
 20 Rang- und/oder Vorgangsänderung, je Pfandrecht 20 Franken
-21 Eintragung einer leeren Pfandstelle oder eines vorbehaltenen Vorgangs 20 Franken
+4
+
+1)
+
+10
+
+14, 16, 17 geändert, 18 bisher aufgehoben, 19–24 bisher zu 18–23, 25 bisher aufgehoben, 26 bisher zu 24; neue Nrn. 23 und 24 zudem geändert (per 01.01.2012)
+
+III B/7/1
+Eintragung einer leeren Pfandstelle oder eines vorbehaltenen Vorgangs 20 Franken
 22 Änderung der Zins-, Kündigungs- oder Abzahlungsbestimmungen, je
 Pfandrecht 20 Franken
 23 Einschreibung im Gläubigerregister oder Gläubigerwechsel, je Pfandrecht 30 Franken
 24 Errichtung von gesetzlichen Pfandrechten, je Pfandrecht 50 Franken
 1c
-Eintragungen Dienstbarkeiten und Grundlasten 2)
+Eintragungen Dienstbarkeiten und Grundlasten 1)
 25 Eintragung oder Änderung einer Dienstbarkeit / Grundlast 50 Franken
 25.1 Zuschlag je weiteres Grundbuchblatt 5 Franken
 26 Rangänderung einer Dienstbarkeit oder Grundlast 50 Franken
@@ -626,27 +595,14 @@ Eintragungen Dienstbarkeiten und Grundlasten 2)
 27 Behandlung der Dienstbarkeiten und Grundlasten bei Grenzänderung,
 Teilung oder Vereinigung von Grundstücken, je eingetragenes Recht
 10 Franken
-10
-
-1)
-2)
-
-14, 16, 17 geändert, 18 bisher aufgehoben, 19–24 bisher zu 18–23, 25 bisher auf gehoben, 26 bisher zu 24; neue Nrn. 23 und 24 zudem geändert (per 01.01.2012)
-27 bisher zu 25, 28 bisher aufgehoben, 29 und 30 bisher zu 26 und 27 (per
-01.01.2012)
-
-11
-
-III B/7/1
 1d
-
-Eintragungen Vormerkungen1)
+Eintragungen Vormerkungen2)
 28 Einschreibung oder Änderung einer Vormerkung 50 Franken
 28.1 Zuschlag je weiteres Grundbuchblatt 5 Franken
 29 Einschreibung einer Vormerkung im Betreibungsverfahren (Verfügungsbeschränkung) gebührenfrei
 30 Behandlung der Vormerkung bei Grenzänderung, Teilung oder Vereinigung von Grundstücken, je vorgemerktes Recht 10 Franken
 1e
-Eintragungen Anmerkungen2)
+Eintragungen Anmerkungen3)
 31 Einschreibung oder Änderung einer Anmerkung 50 Franken
 31.1 Zuschlag je weiteres Grundbuchblatt 5 Franken
 32 Einschreibung einer Anmerkung im Konkursverfahren (Verfügungsbeschränkung) gebührenfrei
@@ -654,13 +610,31 @@ Eintragungen Anmerkungen2)
 34 Einschreibung oder Änderung von Anmerkungen öffentlich-rechtlicher
 Eigentumsbeschränkungen und Anmerkungen von Amtes wegen gebührenfrei
 1f
-Eintragungen Anzeigen, Auszüge, Auskünfte, Verschiedenes 3)
+Eintragungen Anzeigen, Auszüge, Auskünfte, Verschiedenes 4)
 35 Grundbuchauszug, auf Papier oder elektronisch, je Grundbuchblatt 25
 Franken
 35.1 Elektronische Grundstückabfrage, je Abfrage 2 bis 10 Franken
 36 Schuldübernahmeanzeigen (Art. 834 ZGB) 20 Franken
 37 andere Anzeigen 10 bis 50 Franken
-38 Abweisung einer Anmeldung oder andere Verfügung 100 bis 300 Franken
+21
+
+1)
+2)
+3)
+4)
+
+27 bisher zu 25, 28 bisher aufgehoben, 29 und 30 bisher zu 26 und 27 (per
+01.01.2012)
+31 bisher zu 28, 32 bisher aufgehoben, 33 und 34 bisher zu 29 und 30 (per
+01.01.2012)
+35 bisher zu 31, 36 bisher aufgehoben, 37–39 bisher zu 32 und 34 (per 01.01.2012)
+40 bisher zu 35, 35.1 neu, 41–43 bisher zu 36–38, 44 bisher aufgehoben, 45 und 46
+bisher zu 39 und 40; neue Nrn. 35, 38 und 40 zudem geändert (per 01.01.2012)
+
+11
+
+III B/7/1
+Abweisung einer Anmeldung oder andere Verfügung 100 bis 300 Franken
 39 besondere Aufwendungen wie Vorbereitung von Vollmachten, Erklärungen usw. 20 bis 300 Franken
 40 Vorprüfung eines Rechtsgeschäftes je nach Schwierigkeit und Arbeitsaufwand pro Stunde 150, mindestens aber 40 Franken
 1g
@@ -670,27 +644,14 @@ erfolgt gebührenfrei.
 2
 Die Grundbuchgebühren und die Auslagen des Grundbuchamtes sind sofort zu bezahlen oder sicherzustellen. Solange dies nicht erfolgt ist, besteht
 kein Anspruch auf Vornahme von Amtshandlungen.
-
-1)
-2)
-3)
-
-12
-
-31 bisher zu 28, 32 bisher aufgehoben, 33 und 34 bisher zu 29 und 30 (per
-01.01.2012)
-35 bisher zu 31, 36 bisher aufgehoben, 37–39 bisher zu 32 und 34 (per 01.01.2012)
-40 bisher zu 35, 35.1 neu, 41–43 bisher zu 36–38, 44 bisher aufgehoben, 45 und 46
-bisher zu 39 und 40; neue Nrn. 35, 38 und 40 zudem geändert (per 01.01.2012)
-
-III B/7/1
 3
-
 Die Gebühren können ganz oder teilweise erlassen werden, wo besondere
 Umstände dies rechtfertigen, namentlich wenn der Gebührenpflichtige sich
 in einer Notlage befindet oder die Bezahlung der Gebühr für ihn eine grosse
 Härte bedeuten würde. Das Gesuch um Gebührenerlass muss schriftlich
 beim Departement Volkswirtschaft und Inneres eingereicht werden, das darüber entscheidet.
+38
+
 Art. 42 *
 
 ……
@@ -712,10 +673,9 @@ Eintragung der Eigentumsvorbehalte
 Die für die Verrichtungen des Betreibungs- und Konkursamtes bei Eintragung von Eigentumsvorbehalten (Art. 715 ZGB) zu entrichtenden Gebühren
 richten sich nach dem Gebührentarif zum Bundesgesetz über Schuldbetreibung und Konkurs.
 Art. 45 *
+1
 
 Staatskanzlei
-
-1
 
 Die Staatskanzlei und andere kantonale Verwaltungsstellen erheben von
 Privaten, Gemeinden oder Korporationen zuhanden der Staatskasse folgende Gebühren: *
@@ -725,12 +685,15 @@ für die Ausstellung einer Apostille für geschäftliche Zwecke 25 Franken;
 für die Ausstellung einer Apostille für private Zwecke 15 Franken;
 3.
 für die Genehmigung von Statuten bis 100 Franken;
-4.
+12
+
+III B/7/1
 für andere Bescheinigungen, Bestätigungen und dergleichen 20-100
 Franken, je nach Arbeitsaufwand.
 2
 Für Abschriften, Fotokopien, Vervielfältigungen usw. sind der Arbeitsaufwand (50 Franken pro Stunde) und die effektiven Kosten in Rechnung zu
 stellen.
+4.
 
 4. Schlussbestimmungen
 Art. 46
@@ -746,6 +709,7 @@ Inkrafttreten
 Vollzug
 
 Der Regierungsrat ist mit dem Vollzug beauftragt.
+
 13
 
 III B/7/1
@@ -1284,6 +1248,26 @@ totalrevidiert
 
 SBE X/6 366
 
+26.11.2008
+
+01.01.2009
+
+Art. 36
+
+aufgehoben
+
+SBE XI/1 51
+
+26.11.2008
+
+01.01.2009
+
+Art. 37
+
+aufgehoben
+
+SBE XI/1 51
+
 07.12.2011
 
 01.01.2012
@@ -1303,6 +1287,26 @@ Art. 41
 totalrevidiert
 
 SBE XII/3 219
+
+20.02.2013
+
+01.03.2013
+
+Art. 40
+
+aufgehoben
+
+SBE 2013 08
+
+20.02.2013
+
+01.03.2013
+
+Art. 40a
+
+eingefügt
+
+SBE 2013 08
 
 15
 
@@ -1479,6 +1483,16 @@ eingefügt
 
 N 40 3015
 
+Art. 36
+
+26.11.2008
+
+01.01.2009
+
+aufgehoben
+
+SBE XI/1 51
+
 Art. 36 Abs. 1, b.
 
 02.12.1987
@@ -1528,6 +1542,16 @@ Art. 37
 totalrevidiert
 
 SBE VIII/8 482
+
+Art. 37
+
+26.11.2008
+
+01.01.2009
+
+aufgehoben
+
+SBE XI/1 51
 
 Art. 38
 
@@ -1669,6 +1693,19 @@ totalrevidiert
 
 SBE III/4 316
 
+16
+
+III B/7/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 40
 
 19.02.2003
@@ -1689,18 +1726,25 @@ totalrevidiert
 
 SBE X/6 366
 
-16
+Art. 40
 
-III B/7/1
-Element
+20.02.2013
 
-Beschluss
+01.03.2013
 
-Inkrafttreten
+aufgehoben
 
-Änderung
+SBE 2013 08
 
-SBE Fundstelle
+Art. 40a
+
+20.02.2013
+
+01.03.2013
+
+eingefügt
+
+SBE 2013 08
 
 Art. 41
 
