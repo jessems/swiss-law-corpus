@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Ordinanza del 1° giugno 2012 sui fondi propri e sulla ripartizione dei rischi delle banche e delle società di intermediazione mobiliare (Ordinanza sui fondi propri, OFoP)"
 short: "OFoP"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20130101-it-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20130301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20130301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle banche e dei commercianti di valori mobiliari
 952.03
 
 (Ordinanza sui fondi propri, OFoP)
-del 1° giugno 2012 (Stato 1° gennaio 2013)
+del 1° giugno 2012 (Stato 1° marzo 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2 lettera b, 3g, 4 capoversi 2 e 4, 4bis capoverso 2 e 56
@@ -4652,3 +4652,40 @@ Modifica del diritto vigente
 Le mod. possono essere consultate alla RU 2012 5441.
 
 64
+
+O sui fondi propri
+
+952.03
+
+Allegato 721
+(art. 44 cpv. 2)
+
+Cuscinetto anticiclico
+
+21
+
+65
+
+1.
+
+Le banche sono obbligate a detenere, sotto forma di fondi propri di base di
+qualità primaria, un cuscinetto anticiclico su posizioni di credito garantite
+direttamente o indirettamente da pegno immobiliare per immobili d’abitazione in Svizzera secondo l’articolo 72.
+
+2.
+
+Il cuscinetto ammonta all’1 per cento delle posizioni di credito ponderate in
+funzione del rischio.
+
+3.
+
+Il cuscinetto anticiclico è applicabile dal 30 settembre 2013 e dura sino
+all’abrogazione o alla modifica del presente allegato.
+
+Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 693).
+
+Credito
+
+952.03
+
+66

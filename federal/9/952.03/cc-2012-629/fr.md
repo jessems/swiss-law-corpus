@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Ordonnance du 1<sup>er</sup> juin 2012 les fonds propres et la répartition des risques des banques et des maisons de titres (Ordonnance sur les fonds propres, OFR)"
 short: "OFR"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20130101-fr-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20130301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des banques et des négociants en valeurs mobilières
 952.03
 
 (Ordonnance sur les fonds propres, OFR)
-du 1er juin 2012 (Etat le 1er janvier 2013)
+du 1er juin 2012 (Etat le 1er mars 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 2, let. b, 3g, 4, al. 2 et 4, 4bis, al. 2, et 56 de la loi
@@ -1221,7 +1221,7 @@ Autres déductions selon le seuil 2
 dépassant le seuil 2 dans le cas:
 a.
 
-des droits de gestion hypothécaire «mortgage servicing rights», et
+des droits de gestion hypothécaire «mortgage servicing rights»; et
 
 b.
 
@@ -4778,6 +4778,32 @@ Les mod. peuvent être consultées au RO 2012 5441.
 
 952.03
 
+Banques et caisses d’épargne
+
+Annexe 719
+(art. 44, al. 2)
+
+Volant anticyclique
+
+19
+
 64
 
-Banques et caisses d’épargne
+1.
+
+Les banques sont tenues de conserver, sous forme de fonds propres de base
+durs, un volant anticyclique sur des positions garanties de manière directe ou
+indirecte par des gages immobiliers pour des objets d’habitation situés en
+Suisse au sens de l’art. 72.
+
+2.
+
+Le volant anticyclique correspond à 1 % des positions pondérées en fonction
+des risques.
+
+3.
+
+Le volant anticyclique s’applique à partir du 30 septembre 2013 et dure jusqu’à l’abrogation ou la modification de la présente annexe.
+
+Introduite par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
+(RO 2013 693).
