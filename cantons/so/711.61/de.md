@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "711.61"
 title: "Kantonale Bauverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/79701/de"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/79708/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16075"
 format: "pdf"
 ---
 
 711.61
 Kantonale Bauverordnung*
-Vom 3. Juli 1978 (Stand 1. Januar 2012)
+Vom 3. Juli 1978 (Stand 1. März 2013)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 131 des Planungs- und Baugesetzes vom 3. Juli 1978 1) nach
@@ -37,12 +37,12 @@ Kraft.
 
 1.2. Behörden; Rechtsmittel
 § 2
-Zuständige Behörde Beschwerde
+Zuständige Behörde, Beschwerde*
 1
 Die Anwendung dieser Verordnung ist Sache der Baubehörde.
 2
 Baubehörde ist die Baukommission. Gemeinden mit einer hauptamtlichen
-Bauverwaltung können diese als Baubehörde einsetzen.*
+Bauverwaltung können diese als Baubehörde einsetzen. Ein gemeindeinterner Beschwerdeweg ist ausgeschlossen.*
 3
 Gegen Verfügungen und Entscheide der Baubehörde kann beim Bau- und
 Justizdepartement und gegen dessen Entscheide beim Verwaltungsgericht
@@ -66,14 +66,15 @@ GS 87, 501
 1
 
 711.61
-Wenn der Staat als Partei am Verfahren beteiligt ist, amtet das Bau-Departement nicht als Beschwerdeinstanz. An seine Stelle tritt das Verwaltungsgericht.
+4
+
+Wenn der Staat als Partei am Verfahren beteiligt ist, amtet das BauDepartement nicht als Beschwerdeinstanz. An seine Stelle tritt das Verwaltungsgericht.
 5
 …*
 6
 Die Beschwerdefrist beträgt 10 Tage, von der Zustellung der Verfügung
 oder des Entscheides an gerechnet. Für das Verfahren ist das Gesetz über
 den Rechtsschutz in Verwaltungssachen massgebend.
-4
 
 2. Baugesuch, Baubewilligung, Baukontrolle
 § 3
@@ -176,37 +177,36 @@ Luftschutzräume: Einbau von Schutzräumen;
 g)
 gewerbliche und industrielle Bauten: Genauer Beschrieb des vorgesehenen Betriebes, Angaben über nachteilige Einwirkungen auf die
 Umgebung, Ausweis über Massnahmen gegen übermässige Einwirkungen, Angaben über die vorgesehene Vorbehandlung des Abwassers, soweit diese nötig ist;
-h)
-soweit erforderlich: Angaben über Ausnützungs-, Überbauungs- und
-Grünflächenziffer;
+h)* soweit erforderlich: Angaben über Geschossflächen-, Baumassen-,
+Überbauungs- und Grünflächenziffer;
 i)
-Mehrfamilienhäuser und Wohnsiedlungen, zusätzlich: Angaben
-über die Anlage von Spielplätzen und Aufenthaltsräumen für Kinder;
+Mehrfamilienhäuser und Wohnsiedlungen, zusätzlich: Angaben über
+die Anlage von Spielplätzen und Aufenthaltsräumen für Kinder;
 k)*
 Angabe über die Freiflächengestaltung bei Bauten mit mehr als 4
-Geschossen beziehungsweise mit einer Ausnützungsziffer von über
-0,5 oder einer Überbauungsziffer von über 30% und bei Wohnsiedlungen und Mehrfamilienhäusern mit mehr als 6 Wohnungen;
+Vollgeschossen sowie bei Wohnsiedlungen und Mehrfamilienhäusern ab 6 Wohnungen;
 l)*
-Nachweis der Wärmedämmung von Gebäuden;
-m)* Nachweis über das behindertengerechte Bauen im Sinne von § 58.
+energietechnischer Massnahmennachweis bei Gebäuden (Energienachweis);
+m)* Nachweis über das hindernisfreie Bauen im Sinne von § 58.
 
 3
 
 711.61
+2
+
 Die Baubehörde kann auf Kosten des Bauherrn zusätzliche Unterlagen
 verlangen, wie: Grundbuchauszug, statischen Nachweis, Ausführungs- und
 Detailpläne, Studien über die Beschattung nachbarlicher Liegenschaften,
-Modelle, Fotomontagen, Aufschluss über die Kehrichtbeseitigung, Feuersicherheit, Bodenuntersuchungen - insbesondere bei Bauten im Grundwassergebiet -, Ausweis über die Qualität des Trinkwassers, Angaben über die
-Heizungsanlagen und über Einbau und minimale Leistungsfähigkeit von
-Personen- und Warenliften, Nachweis über erleichterte Zugänglichkeit und
-Benutzbarkeit für Gehbehinderte im Sinne des § 143 Absatz 4 PB G, Ausweis über die Finanzierung bei grösseren Überbauungen.
+Modelle, Fotomontagen, Beleuchtungskonzepte, Aufschluss über die Kehrichtbeseitigung, Feuersicherheit, Bodenuntersuchungen - insbesondere
+bei Bauten im Grundwassergebiet -, Nachweis über den Elementarschutz in
+besonders gefährdeten Gebieten gemäss Gefahrenkarten, Ausweis über
+die Qualität des Trinkwassers, Angaben über die Heizungsanlagen und
+über Einbau und minimale Leistungsfähigkeit von Personen- und Warenliften, Ausweis über die Finanzierung bei grösseren Überbauungen.*
 3
 …*
 4
 Bei geringfügigen baulichen Veränderungen kann die Baubehörde auf
 Angaben nach Absatz 1 verzichten.
-2
-
 § 6
 Planbeilagen
 1
@@ -222,9 +222,10 @@ Behandlung des Abwassers;
 sämtliche Grundrisse, Fassaden und Schnitte im Massstab
 1:100 oder 1:50 mit eingetragenen Massen und Angabe der
 Zweckbestimmung der Räume;
-3.
-Schnitte durch das gewachsene und das gestaltete Terrain
-über das ganze Grundstück mit Anschnitt der Nachbargrundstücke und der öffentlichen Strassen sowie mit den Höhenkoten der Geschosse und des Terrains bezogen auf einen versicherten Fixpunkt;
+3.*
+Schnitte durch das massgebende (§ 16bis) und das gestaltete
+Terrain über das ganze Grundstück mit Anschnitt der Nachbargrundstücke und der öffentlichen Strassen sowie mit den Höhenkoten der Geschosse und des Terrains bezogen auf einen
+versicherten Fixpunkt;
 4.
 soweit erforderlich: Plan der Freiflächengestaltung mit folgenden Angaben: Wegführung, Parkplätze, Grünflächen,
 Spielplätze;
@@ -255,7 +256,7 @@ durch welches die künftige Gestalt und räumliche Ausdehnung des Baues
 sowie der Terrainauffüllungen dargestellt werden. Das Niveau des Erdgeschosses muss aus dem Baugespann ersichtlich sein.
 2
 Die Baubehörde kann bei hohen Bauten Erleichterungen gestatten, wobei die wirkliche Höhe in mindestens einem Punkt während einer von ihr
-zu bestimmenden Frist markiert werden muss. Bei Hochkaminen, Kirchtürmen und Antennen kann auf die Markierung der wirklichen Höhe verzichtet werden, sofern die Grundfläche nicht mehr als 25 m².
+zu bestimmenden Frist markiert werden muss. Bei Hochkaminen, Kirchtürmen und Antennen kann auf die Markierung der wirklichen Höhe verzichtet werden, sofern die Grundfläche nicht mehr als 25 m² beträgt.
 3
 Das Baugespann darf in der Regel erst nach der rechtskräftigen Erledigung des Baugesuches und allfälliger Einsprachen entfernt werden. Während dieser Zeit ist der Bauherr für den fachgemässen Unterhalt des Baugespanns verantwortlich. Wurde Einsprache erhoben, so kann die Baubehörde in besonderen Fällen nach Ablauf der Einsprachefrist die vorläufige
 Entfernung des Baugespanns bewilligen.
@@ -266,9 +267,15 @@ Wenn das Baugesuch nicht offensichtlich den materiellen Bauvorschriften
 widerspricht, hat es die Baubehörde auf Kosten des Bauherrn im amtlichen
 Publikationsorgan der Gemeinde oder, wo ein solches nicht besteht, in den
 von ihr bestimmten Zeitungen zu publizieren und die Pläne während 14
-Tagen öffentlich aufzulegen. In der Publikation ist die Einsprachefrist anzugeben. Einsprachen gegen das Bauvorhaben sind schriftlich und begründet im Doppel der Baubehörde einzureichen.
+Tagen öffentlich aufzulegen. Während der Auflagefrist kann jedermann,
+der durch das Baugesuch besonders berührt ist und an dessen Inhalt ein
+schutzwürdiges Interesse hat, bei der Baubehörde Einsprache erheben. Einsprachen gegen das Bauvorhaben sind schriftlich und begründet im Doppel
+der Baubehörde einzureichen.*
 2
-Die Publikation ist nicht erforderlich bei Bauvorhaben von untergeordneter Bedeutung, die keine erheblichen öffentlichen und nachbarlichen Interessen berühren.
+Die Publikation ist nicht erforderlich bei Bauvorhaben von untergeordneter Bedeutung, die keine erheblichen öffentlichen und nachbarlichen Interessen berühren, insbesondere bei Solaranlagen und Wärmepumpen sowie
+Fassadenisolationen bei bestehenden Gebäuden gemäss § 56bis. In solchen
+Fällen ist das Bauvorhaben betroffenen Nachbarn auf andere Weise zur
+Kenntnis zu bringen.*
 § 9
 Entscheid über das Baugesuch
 1
@@ -279,8 +286,9 @@ Gleichzeitig hat sie dem Bauherrn und den Einsprechern den Entscheid
 über Einsprachen mit schriftlicher Begründung und unter Hinweis auf das
 Beschwerderecht mitzuteilen.*
 3
-Die Baubehörde entscheidet über Einsprachen öffentlichrechtlicher Natur. Für privatrechtliche Einwendungen sind die Parteien an den Zivilrichter
-zu weisen.
+Die Baubehörde entscheidet über Einsprachen öffentlichrechtlicher Natur.
+Für privatrechtliche Einwendungen sind die Parteien an den Zivilrichter zu
+weisen.
 4
 Ist die Baubewilligung rechtskräftig, so ist dem Bauherrn ein von der Baubehörde unterzeichnetes Exemplar des Baugesuches auszuhändigen.
 5
@@ -289,22 +297,22 @@ erteilen. Diese können auf ihre Anmeldung hin im Grundbuch angemerkt
 werden. Die Behörde hat die Anmerkung im Grundbuch löschen zu lassen,
 wenn die Baubewilligung nach § 10 dahingefallen ist. Im Übrigen gilt für
 die Anmerkung § 299 EG ZGB.*
-6
-Die Baubehörde kann die Bewilligung von der Sicherstellung der geschuldeten Erschliessungsbeiträge und -gebühren abhängig machen.
-
 5
 
 711.61
+6
+
+Die Baubehörde kann die Bewilligung von der Sicherstellung der geschuldeten Erschliessungsbeiträge und -gebühren abhängig machen.
 § 10
 Geltungsdauer der Baubewilligung
 1
-Die Baubewilligung erlischt mit dem Ablauf eines Jahres seit schriftlicher
-Zustellung des Entscheides, wenn innert dieser Frist mit den Bauarbeiten
-nicht begonnen worden ist oder wenn ein begonnener Bau nicht innert
-zumutbarer Frist vollendet wird. Die blosse Ausführung von Grabarbeiten
-gilt nicht als Baubeginn. Ist im Zusammenhang mit dem Bauvorhaben beim
-Zivilrichter Klage erhoben (§ 9 Abs. 3) und hat dieser ein Bauverbot erlassen, so fällt die Zeit, in weIcher das Verbot gilt, nicht in Berechnung. Dies
-gilt auch bei Baueinstellung durch die Baubehörde.*
+Die Baubewilligung erlischt mit dem Ablauf eines Jahres ab Rechtskraft
+des Entscheides, wenn innert dieser Frist mit den Bauarbeiten nicht begonnen worden ist oder wenn ein begonnener Bau nicht innert zumutbarer
+Frist vollendet wird. Die blosse Ausführung von Grabarbeiten gilt nicht als
+Baubeginn. Ist im Zusammenhang mit dem Bauvorhaben beim Zivilrichter
+Klage erhoben (§ 9 Abs. 3) und hat dieser ein Bauverbot erlassen, so fällt
+die Zeit, in weIcher das Verbot gilt, nicht in Berechnung. Dies gilt auch bei
+Baueinstellung durch die Baubehörde.*
 2
 Die Baubehörde kann die Geltungsdauer der Baubewilligung auf Gesuch
 hin um höchstens ein Jahr verlängern.
@@ -342,71 +350,95 @@ nicht widersprechen, kann die Baubehörde ohne erneute Publikation bewilligen.
 Gebühren
 1
 Für die Prüfung von Baugesuchen und die Überwachung von Bauten können Gebühren erhoben werden, weIche in die Gemeindekasse fliessen.
-2
-Der Bauherr hat die Kosten zu tragen, die durch die von einer Behörde
-verfügten Eintragungen und Anmerkungen im Grundbuch und den Beizug
-eines Nachführungsgeometers entstehen. Auslagen für die Überprüfung
-zusätzlicher Unterlagen hat ebenfalls der Bauherr zu tragen.
 
 6
 
 711.61
+2
+
+Der Bauherr hat die Kosten zu tragen, die durch die von einer Behörde
+verfügten Eintragungen und Anmerkungen im Grundbuch und den Beizug
+eines Nachführungsgeometers entstehen. Auslagen für die Überprüfung
+zusätzlicher Unterlagen hat ebenfalls der Bauherr zu tragen.
 § 14
 Anzeigepflicht
 1
 Jedes Mitglied der Baubehörde ist verpflichtet, dieser über reglementswidrige Zustände, die ihm zur Kenntnis gelangen, unverzüglich Anzeige zu
 erstatten. Die Baubehörde hat die erforderlichen Massnahmen zu treffen.
+§ 14bis* Elektronische Baugesuchsverfahren
+1
+Der Regierungsrat kann durch Verordnung die Voraussetzungen für Baugesuchsverfahren auf elektronischem Weg regeln und Bestimmungen zu
+deren Ausgestaltung erlassen.
 § 15*
 
 …
 
 3. Bauvorschriften
-3.1. Geschosszahl und Gebäudehöhe
+3.1. Geschosszahl, Fassaden- und Gesamthöhe*
 § 16* Geschosszahl
 1
 Die maximale Geschosszahl wird durch die Zonenvorschriften bestimmt.
-Wo solche fehlen, sind höchstens 2 Geschosse, in der Zone für öffentliche
-Bauten und Anlagen höchstens 3 Geschosse zulässig.
+Wo solche fehlen, zum Beispiel ausserhalb von Bauzonen, sind höchstens 2
+Vollgeschosse, in der Zone für öffentliche Bauten und Anlagen höchstens 3
+Vollgeschosse zulässig.*
 2
 Die Gemeinden können auch die Zahl der Untergeschosse begrenzen.
 3
-In Industriezonen sind Geschosszahl und Gebäudehöhe nicht begrenzt,
-sofern die Gemeinden in ihren Zonenreglementen nichts anderes bestimmen. Vorbehalten bleibt die Gestaltungsplanpflicht.
+In Industriezonen sind Geschosszahl und Fassadenhöhe nicht begrenzt,
+sofern die Gemeinden in ihren Zonenreglementen nichts anderes bestimmen. Vorbehalten bleibt die Gestaltungsplanpflicht.*
 4
 In der Zone für öffentliche Bauten und Anlagen können die Gemeinden
-statt die Geschosszahl nur die zulässige Gebäudehöhe festlegen.
-§ 17* Untergeschosse
+statt die Geschosszahl nur die zulässige Fassadenhöhe festlegen.*
+§ 16bis* Massgebendes Terrain
 1
-Untergeschosse gelten als Geschosse, wenn sie in einem Punkt am Hang
-(über 8% Neigung) mehr als 1,5m und in der Ebene mehr als 1,2m, bis zur
-Oberkante der Decke gemessen, über das gewachsene oder tiefer gelegte
-Terrain hinausragen. Kleinere Terrainvertiefungen wie einzelne Hauseingänge und Garageeinfahrten, Licht- und Lüftungsschächte werden nicht
-mitgerechnet.
-§ 17bis Dachausbau und Attika
-1
-Der Dachausbau ist ohne Anrechnung an die Geschosszahl zulässig,
-wenn*
-a)
-bei neuen, unter dieser Bestimmung erstellten Dachgeschossen die
-Kniewände, ausserkant Fassade gemessen, nicht mehr als 0,8m hoch
-sind;
-b)
-eine architektonisch und ästhetisch befriedigende Belichtung und
-Belüftung möglich ist und insbesondere keine Gründe des Ortsbildschutzes dagegen sprechen. Die feuerpolizeilichen Vorschriften sind
-einzuhalten.
+Als massgebendes Terrain gilt der natürlich gewachsene Geländeverlauf.
+Kann dieser infolge früherer Abgrabungen und Aufschüttungen nicht
+mehr festgestellt werden, ist vom natürlichen Geländeverlauf der Umgebung auszugehen.
 2
-Für Dachaufbauten und Dacheinschnitte gilt § 64.*
-3
-Ein Attikageschoss ist ohne Anrechnung an die Geschosszahl zulässig,
-wenn bei jeder Wohneinheit wenigstens eine Seite um mindestens 4m
-oder zwei Seiten um mindestens 2m von der Fassade zurückgesetzt sind.*
-
+Aus planerischen oder erschliessungstechnischen Gründen kann das
+massgebende Terrain in einem Planungs- oder im Baubewilligungsverfahren abweichend festgelegt werden.
+§ 16ter* Vollgeschosse
+1
+Vollgeschosse sind alle Geschosse von Gebäuden ausser Unter-, Dach- und
+Attikageschosse (Anhang I, Figur 1).
+2
+Bei zusammengebauten Gebäuden und bei Gebäuden, die in der Höhe
+oder in der Situation gestaffelt sind, wird die Vollgeschosszahl für jeden
+Gebäudeteil bzw. für jedes Gebäude separat ermittelt.
 7
 
 711.61
-§ 18* Gebäudehöhe
+§ 17* Untergeschosse
 1
-Die Gebäudehöhe beträgt höchstens:
+Untergeschosse sind Geschosse, bei denen die Oberkante des fertigen Bodens des darüberliegenden Vollgeschosses, gemessen in der Fassadenflucht, im Mittel höchstens 1,2 m über die Fassadenlinie hinausragt (Anhang I, Figur 2).*
+§ 17bis Dachgeschosse*
+1
+Dachgeschosse sind Geschosse, deren Kniestockhöhen 1,2 m nicht überschreiten (Anhang I, Figur 3).*
+a)*
+…
+b)*
+…
+1bis
+Die Kniestockhöhe ist der Höhenunterschied zwischen der Oberkante
+des Dachgeschossbodens im Rohbau und der Schnittlinie der Fassadenflucht mit der Oberkante der Dachkonstruktion (Anhang I, Figur 4).*
+2
+Für Dachaufbauten und Dacheinschnitte gilt § 64.*
+3
+…*
+§ 17ter* Attikageschosse
+1
+Attikageschosse sind auf Flachdächern aufgesetzte, zusätzliche Geschosse
+(Anhang I, Figur 5).
+2
+Das Attikageschoss muss gegenüber dem darunter liegenden Geschoss
+um mindestens folgendes Mass zurückversetzt sein:
+a) bei einer ganzen Längsfassade 4 m,
+b) bei zwei ganzen Längsfassaden je 2 m oder
+c) bei einer ganzen Längsfassade und zwei ganzen Breitfassaden je 2 m.
+§ 18* Fassadenhöhe*
+1
+Die Fassadenhöhe ist der grösste Höhenunterschied zwischen der Schnittlinie der Fassadenflucht mit der Oberkante der Dachkonstruktion und der
+dazugehörigen Fassadenlinie (Anhang I, Figur 6). Sie beträgt höchstens:*
 a)
 in Zonen für eingeschossige Bauten 4,50 m;
 b)
@@ -420,26 +452,36 @@ e)
 in Zonen für fünfgeschossige Bauten 16,50 m;
 f)
 in Zonen für sechsgeschossige Bauten 19,50 m.
-Die Gemeinden können zum Schutz des Orts- und Landschaftsbildes in ihren Zonenreglementen geringere maximale Gebäudehöhen festlegen.
+Die Gemeinden können zum Schutz des Orts- und Landschaftsbildes in ihren Zonenreglementen geringere maximale Fassadenhöhen festlegen.
 2
-Die Gebäudehöhe darf in keinem Punkt überschritten werden. Sie wird
-vom gewachsenen oder tiefer gelegten Terrain aus bis zum Schnittpunkt
-der Fassadenflucht mit der Oberkante der Dachfläche gemessen; bei Flachdächern bis zur Oberkante des Dachabschlusses beziehungsweise der Brüstung, sofern diese nicht mindestens 2m von der Gebäudeflucht zurückgesetzt ist. Der Regierungsrat kann für spezielle Dachformen Richtlinien über
-die Messart erlassen.
+Die Fassadenhöhe darf in keinem Punkt überschritten werden. Technisch
+bedingte Dachaufbauten werden nicht an die Fassadenhöhe angerechnet,
+sofern sie mindestens um das Mass ihrer Höhe von der Fassadenflucht zurückversetzt sind. Bei Brüstungen beträgt dieses Mindestmass 2 m.*
 3
-Bei Gebäuden mit einem Attikageschoss, weIches die Voraussetzungen
-nach § 17bis Absatz 3 erfüllt, wird die Gebäudehöhe 1,5m unterhalb der
-oberen Begrenzung der Dachfläche gemessen; diese Gebäudehöhe ist - insbesondere für die Bestimmung der Geschosszahl - auf allen Seiten des Gebäudes massgebend und darf durch die Brüstung nicht überschritten werden.
+Bei Gebäuden mit einem Attikageschoss ist die zulässige maximale Fassadenhöhe jeweils um 1,50 m höher als die in Absatz 1 erwähnten Masse.
+Diese Höhe darf durch die Brüstung auf dem obersten Vollgeschoss nicht
+überschritten werden.*
 4
-Giebelfelder und kleinere Terrainvertiefungen (wie einzelne Hauseingänge, Garageeinfahrten, Licht- und Lüftungsschächte) werden nicht mitgerechnet. Bei Steildächern wird die Mehrhöhe, die sich im Vergleich zu einem 45 Grad geneigten Dach ergibt, zur Gebäudehöhe hinzugerechnet.
+…*
+8
+
+711.61
 5
-Die Gemeinden können eine maximale Firsthöhe festlegen. Diese wird,
-soweit die Gemeinde nichts anderes bestimmt, ab oberkant Erdgeschossboden gemessen (vgl. Anhang 1).
-§ 19* Minimale Geschosszahlen und Gebäudehöhen
+
+…*
+
+§ 18bis* Gesamthöhe
 1
-Die Gemeinden können minimale Geschosszahlen und Gebäudehöhen
-festlegen. Wo sie nichts anderes bestimmen, darf die maximal zulässige
-Geschosszahl in der Zone für zweigeschossige Bauten nicht und in den übrigen Zonen um nicht mehr als 1 Geschoss unterschritten werden. Diese Bestimmung gilt nicht für Nebengebäude.
+Die Gemeinden können eine maximale Gesamthöhe festlegen.
+2
+Die Gesamthöhe ist der grösste Höhenunterschied zwischen dem höchsten Punkt der Dachkonstruktion und den lotrecht darunter liegenden
+Punkten auf dem massgebenden Terrain (Anhang I, Figur 7).
+§ 19* Minimale Geschosszahlen und Fassadenhöhen*
+1
+Die Gemeinden können minimale Geschosszahlen und Fassadenhöhen
+festlegen. Wo sie nichts anderes bestimmen, darf die maximal zulässige Geschosszahl in der Zone für zweigeschossige Bauten nicht und in den übri gen Zonen um nicht mehr als 1 Geschoss und die Fassadenhöhe um nicht
+mehr als 3 m unterschritten werden. Diese Bestimmung gilt nicht für
+Nebengebäude.*
 § 20* Ausnahmebewilligung
 1
 Die Baubehörde kann, insbesondere im Interesse einer zweckmässigen
@@ -447,42 +489,68 @@ Die Baubehörde kann, insbesondere im Interesse einer zweckmässigen
 oder bei aussergewöhnlichen topographischen Verhältnissen Ausnahmen
 von den Vorschriften dieses Abschnittes gestatten, wenn dadurch keine öffentlichen oder schützenswerten privaten Interessen verletzt werden.
 2
-In Abweichung von § 17 kann die Baubehörde bei der Berechnung der
-Geschosszahl im Einzelfall bestimmen, dass für Garageeinfahrten und Rampen zu Mehrfamilienhäusern auf höchstens einer Gebäudeseite nicht das
-tiefer gelegte, sondern das gewachsene Terrain massgebend sein soll,
-wenn dadurch keine öffentlichen oder schützenswerten privaten Interessen verletzt werden.
-8
+…*
 
-3.2. Gebäudelänge
+3.2. Gebäudelänge und Gebäudebreite*
+§ 21* Gebäudelänge und Gebäudebreite*
+1
+Die Gemeinden können in ihren Zonenreglementen maximale Gebäudelängen und Gebäudebreiten festlegen.*
+2
+Die Gebäudelänge ist die längere Seite des flächenkleinsten Rechtecks,
+welches die projizierte Fassadenlinie umfasst (Anhang I, Figur 8).*
+3
+Die Gebäudebreite ist die kürzere Seite des flächenkleinsten Rechtecks,
+welches die projizierte Fassadenlinie umfasst (Anhang I, Figur 8).*
+
+3.3. Grenz- und Gebäudeabstand, Baulinien und
+Baubereiche*
+§ 21bis* Gebäude
+1
+Gebäude sind ortsfeste Bauten, die zum Schutz von Menschen, Tieren
+oder Sachen eine feste Überdachung und in der Regel weitere Abschlüsse
+aufweisen.
+2
+Unterirdische Bauten sind Gebäude, die, mit Ausnahme der Erschliessung
+sowie der Geländer und Brüstungen, vollständig unter dem massgebenden
+respektive unter dem tiefer gelegten Terrain liegen (Anhang I, Figur 9).
+3
+Unterniveaubauten sind Gebäude, die höchstens 0,5 m über das massgebende respektive über das tiefer gelegte Terrain hinausragen (Anhang I, Figur 9).
+
+9
 
 711.61
-
-§ 21* Gebäudelänge
+§ 21ter* Gebäudeteile
 1
-Die Gemeinden können in ihren Zonenreglementen maximale Gebäudelängen festlegen.
-
-3.3. Grenz- und Gebäudeabstand
-§ 22* Grenzabstände
-1
-Der Grenzabstand ist der Abstand von der Fassade zur Grundstücks- oder
-Bauzonengrenze. Offene Hauseingänge, Dachvorsprünge und Balkone
-werden nur soweit berechnet, als ihre Ausladung 1,20m übersteigt. Der
-Grenzabstand ist nach den im Anhang II enthaltenen Angaben und Zeichnungen zu bemessen.
+Die Fassadenflucht ist die Mantelfläche, gebildet aus den lotrechten Geraden durch die äussersten Punkte des Baukörpers über dem massgebenden
+Terrain. Vorspringende Gebäudeteile werden nicht berücksichtigt (Anhang
+I, Figur 10).
 2
-Gegenüber der Nachbargrenze richtet sich der Grenzabstand nach Geschosszahl und Gebäudelänge. Einzelheiten regelt der Anhang II.
+Die Fassadenlinie ist die Schnittlinie von Fassadenflucht und massgebendem Terrain (Anhang I, Figur 10).
 3
-Für den Grenzabstand von öffentlichen Strassen gilt die Baulinie beziehungsweise §§ 46 ff.
+Die projizierte Fassadenlinie ist die Projektion der Fassadenlinie auf die
+Ebene der amtlichen Vermessung (Anhang I, Figur 10).
 4
-Für Gebäude, die nach ihrer Zweckbestimmung eine besondere Höhe erfordern (Kirchen, Turnhallen, Scheunen, Silos usw.) sind die gleichen
-Grenzabstände einzuhalten wie für mehrgeschossige Bauten derselben
-Höhe.
+Vorspringende Gebäudeteile, wie Erker, Vordächer, Aussentreppen, Balkone, ragen höchstens 1,2 m in der Tiefe über die Fassadenflucht hinaus (Anhang I, Figur 11).
+§ 22* Grenzabstand*
+1
+Der Grenzabstand ist die Entfernung zwischen der projizierten Fassadenlinie und der Parzellengrenze (Anhang I, Figur 12).*
+2
+Der Grenzabstand wird pro Fassade ermittelt und richtet sich nach der
+Anzahl Vollgeschosse sowie der Gebäudelänge respektive Gebäudebreite.
+Attikageschosse werden bei der Fassade, deren Rücksprung weniger als
+2,00 m beträgt, zur massgebenden Geschosszahl hinzugerechnet. Einzelheiten regelt der Anhang II.*
+3
+Vorspringende Gebäudeteile nach § 21ter Absatz 4 werden beim Grenzabstand nicht berücksichtigt.*
+4
+Für Gebäude, die nach ihrer Zweckbestimmung eine besondere Höhe erfordern (Kirchen, Turnhallen, Scheunen, Silos usw.) sind die gleichen Grenzabstände einzuhalten wie für mehrgeschossige Bauten derselben Höhe.
 5
-Der Grenzabstand für Bienenhäuser muss so gross sein, dass für den Eigentümer des Nachbargrundstücks keine Belästigung entsteht. Er muss
+Der Grenzabstand für Bienenhäuser muss so gross sein, dass für den
+Eigentümer des Nachbargrundstücks keine Belästigung entsteht. Er muss
 mindestens 4m betragen. In bewohnten Gebieten muss der Abstand von
 den Fluglöchern mindestens 8m betragen.
 6
-Unterirdische Anlagen dürfen bis an die Grenze gebaut werden, wenn
-dadurch keine nachbarlichen Interessen beeinträchtigt werden.
+Unterirdische Bauten und Unterniveaubauten dürfen bis an die Grenze
+gebaut werden, wenn dadurch keine nachbarlichen Interessen beeinträchtigt werden.*
 § 23*
 
 …
@@ -490,31 +558,30 @@ dadurch keine nachbarlichen Interessen beeinträchtigt werden.
 § 24* Grenzabstände für industrielle und gewerbliche Bauten
 1
 Bei industriellen und gewerblichen Bauten innerhalb der Industrie- oder
-Gewerbezone entspricht der Grenzabstand der Hälfte der Gebäudehöhe;
-er beträgt mindestens 2m und höchstens 8m.
+Gewerbezone entspricht der Grenzabstand der Hälfte der Fassadenhöhe;
+er beträgt mindestens 2 m und höchstens 8 m.*
 2
-Gegenüber einer andern Zone gilt der Grenzabstand nach § 22, er beträgt
-mindestens 10m. Für die Bestimmung der Geschosszahl gelten die Masse
-nach § 18 Absatz 1.
+Gegenüber einer anderen Zone gilt der Grenzabstand nach § 22. Er beträgt mindestens 10 m. Dieser Abstand darf von auskragenden, nicht abgestützten Vordächern über Toren und Einfahrten um maximal 5 m unterschritten werden. Für die Bestimmung der Zahl der Vollgeschosse gelten
+die Masse nach § 18 Absatz 1.*
 3
 Werden bestehende Industrie- und störende Gewerbebauten, die sich
-nicht in einer Industrie- oder Gewerbezone befinden, erweitert, so entspricht der Grenzabstand der Erweiterungsbauten der Gebäudehöhe; er
+nicht in einer Industrie- oder Gewerbezone befinden, erweitert, so entspricht der Grenzabstand der Erweiterungsbauten der Fassadenhöhe. Er
 beträgt mindestens 10 m. Befindet sich auf dem Nachbargrundstück eine
-gleichartige Baute, gilt Absatz 1.
+gleichartige Baute, gilt Absatz 1.*
+10
+
+711.61
 § 25* Grenzabstände für Wohnbauten in Industrie- und Gewerbezonen
 1
 Werden in einer Industrie- oder Gewerbezone Wohnbauten erstellt, so
 gelten für sie die Grenzabstände nach § 22.
-
-9
-
-711.61
 § 26
 Ungleiche Grenzabstände
 1
 Durch nachbarliche Verständigung und mit Genehmigung der Baubehörde kann der in den §§ 22-25 festgelegte Grenzabstand auf die beiden
 Nachbarliegenschaften ungleich verteilt werden. Die Baubewilligung darf
-nur erteilt werden, wenn ein Ausweis dafür vorliegt, dass eine entsprechende Dienstbarkeit im Grundbuch eingetragen wurde.
+nur erteilt werden, wenn ein Ausweis dafür vorliegt, dass eine entsprechende Dienstbarkeit im Grundbuch eingetragen wurde, oder unter der
+aufschiebenden Bedingung, dass die entsprechende Dienstbarkeit bei Baubeginn im Grundbuch eingetragen ist.*
 2
 Eine den Vorschriften über die Grenzabstände widersprechende nachträgliche Parzellierung darf nur mit Zustimmung der Baubehörde und bei
 gleichzeitiger Eintragung einer entsprechenden Dienstbarkeit erfolgen.
@@ -528,22 +595,26 @@ Kernzonen) liegt.
 Der betroffene Nachbar ist anzuhören.
 § 28* Gebäudeabstand
 1
-Der Gebäudeabstand entspricht der Summe der Grenzabstände. Bei mehreren Bauten auf demselben Grundstück bemisst sich der Gebäudeabstand,
-wie wenn eine Grenze dazwischen läge.
+Der Gebäudeabstand ist die Entfernung zwischen den projizierten Fassadenlinien zweier Gebäude. Er entspricht der Summe der Grenzabstände
+(Anhang I, Figur 12).*
+1bis
+Auf dem gleichen Grundstück gilt unter dem Vorbehalt der Wahrung
+ästhetischer, wohnhygienischer und feuerpolizeilicher Interessen für
+Nebenbauten kein Gebäudeabstand.*
 2
 Innerhalb der Industrie- oder Gewerbezone muss der Gebäudeabstand
-zweier industrieller oder gewerblicher Bauten dem Mittel der Gebäudehöhe der beiden Gebäude entsprechen und mindestens 4m betragen.
+zweier industrieller oder gewerblicher Bauten dem Mittel der Fassadenhöhe der beiden Gebäude entsprechen und mindestens 4 m betragen.*
 3
 Die Gebäudeabstandsvorschriften gelten auch dann, wenn der Grenzabstand nach § 26 ungleich verteilt wird.
 4
-Befindet sich auf dem Nachbargrundstück ein Gebäude, dessen Grenzabstand nach altem Recht geringer ist als der durch die vorliegende Verordnung bestimmte, so kann der Neubau mit dem in der vorliegenden Verordnung bestimmten Grenzabstand errichtet werden, wenn keine öffentlichen Interessen entgegenstehen.
+Befindet sich auf dem Nachbargrundstück ein Gebäude, dessen Grenzabstand nach altem Recht geringer ist als der durch die vorliegende Verord nung bestimmte, so kann der Neubau mit dem in der vorliegenden Verordnung bestimmten Grenzabstand errichtet werden, wenn keine öffentlichen
+Interessen entgegenstehen.
 § 29* Reduktion des Gebäudeabstandes
 1
 Die Baubehörde kann eine Reduktion des Gebäudeabstandes gestatten,
 wenn keine erheblichen öffentlichen oder nachbarlichen Interessen beeinträchtigt werden und das Grundstück andernfalls nicht oder nicht zweckmässig überbaut werden könnte. Ausnahmen sind insbesondere zu gestatten, um schützenswerte Gebäudegruppen, namentlich in der Kernzone, zu
 erhalten. Der betroffene Nachbar ist anzuhören.
-
-10
+11
 
 711.61
 § 30
@@ -562,8 +633,7 @@ wenn dieser ein Näherbaurecht gewährt, das als Dienstbarkeit im Grundbuch eing
 Doppel- und Reihenhäuser
 1
 Wenn zwischen den Nachbarn ein entsprechender Dienstbarkeitsvertrag
-abgeschlossen ist, können die Gebäude als Doppel- oder Reihenhäuser zusammengebaut werden. Das gilt auch für An- und Nebenbauten. §§ 21
-und 33 bleiben vorbehalten.
+abgeschlossen ist, können die Gebäude als Doppel- oder Reihenhäuser zusammengebaut werden. §§ 21 und 33 bleiben vorbehalten.*
 § 32
 Brandmauern
 1
@@ -581,79 +651,136 @@ Anmerkung eines entsprechenden Reverses im Grundbuch vorliegt.
 In Gemeinden, die im Nutzungsplanverfahren die geschlossene Bauweise
 eingeführt haben, ist der Bauherr berechtigt und verpflichtet, an die Grenze zu bauen, sofern dadurch nicht für eine unter früherem Recht unter
 Wahrung eines Grenzabstandes in der offenen Bauweise erstellte Nachbarbaute gesundheitspolizeilich zu beanstandende Verhältnisse entstehen.
-
-3.4. Überbauungs-, Grünflächen- und Ausnützungsziffer
-§ 34* Erklärung von Ausdrücken
+§ 33bis* Baulinien
 1
-Als anrechenbare Landfläche im Sinne der folgenden Vorschriften gilt die
-Fläche des Baugrundstückes im Sinne von Anhang III, 1.
+Baulinien begrenzen die Bebauung und dienen insbesondere der Sicherung bestehender und geplanter Anlagen und Flächen sowie der baulichen
+Gestaltung (Anhang I, Figur 12).
 2
-Als Grünfläche gelten auch humusierte und begrünte Flächen über Einstellhallen, Sockelgeschossen und ähnlichen Bauten sowie nicht verdichtete
-Wege, Mergel- und Spielplätze, sofern diese Flächen den Zweck der Grünflächen erfüllen und entsprechend wirken.
-11
-
-711.61
-Als anrechenbare Bruttogeschossfläche gilt die Summe aller an die Geschosszahl anzurechnenden Geschossflächen, einschliesslich der Mauerund Wandquerschnitte. Geschosse, welche nur zum Teil über dem gewachsenen oder tiefer gelegten Terrain liegen, zählen nur soweit zur anrechenbaren Bruttogeschossfläche, als sie am Hang mehr als 1,5m und in der Ebene mehr als 1,2m über dieses hinausragen (vgl. Anhang III, 2).
-3
-
-§ 35* Überbauungsziffer
+Zur Bauzonengrenze müssen Bauten einen Abstand einhalten, der dem
+jeweiligen Grenzabstand entspricht.
+§ 33ter* Baubereich
 1
-Die Überbauungsziffer ist die Verhältniszahl zwischen der überbauten
-Grundfläche und der anrechenbaren Landfläche.
-2
-Die Gemeinden können sie anstelle von Ausnützungsziffern im Rahmen
-der Zonenvorschriften als Maximalwert festlegen. Solange die Gemeinde
-keine Überbauungsziffer oder Ausnützungsziffer festlegt, beträgt die
-Überbauungsziffer in Wohnzonen höchstens 20%.
-3
-Die Gemeinde kann auch minimale Überbauungsziffern festlegen.
-§ 36* Grünflächenziffer
-1
-Die Grünflächenziffer ist die Verhältniszahl zwischen Grünfläche und anrechenbarer Landfläche.
-2
-Sie wird durch Zonenvorschriften festgelegt. Wo solche fehlen, beträgt
-die Grünflächenziffer in Wohnzonen mindestens 40%.
-§ 37* Ausnützungsziffer
-1
-Die Ausnützungsziffer ist die Verhältniszahl zwischen der anrechenbaren
-Bruttogeschossfläche eines Gebäudes und der anrechenbaren Landfläche.
-2
-Die Gemeinden können in ihren Zonenreglementen maximale und minimale Ausnützungsziffern festlegen. Sie können für Neubaugebiete und
-solche mit bestehenden Bauten unterschiedliche Regelungen treffen.
-§ 38* Transport der Ausnützungs- und Überbauungsziffer
-1
-Bei der Überbauung eines Grundstückes kann die Überbauungs- und Ausnützungsziffer unter Einbezug benachbarter, innerhalb der gleichen Zone
-liegender Grundstücke aufgrund der Gesamtfläche berechnet werden. Voraussetzung dafür ist, dass die Grundstücke demselben Eigentümer gehören
-oder sich die verschiedenen Eigentümer durch Abschluss eines Dienstbarkeitsvertrages verständigt haben.
-2
-Die Überbauungs- und Ausnützungsbeschränkung der benachbarten
-Grundstücke ist in Form einer Dienstbarkeit zu sichern. Die Baubehörde
-darf die Baubewilligung erst erteilen, wenn der Nachweis für die Eintragung im Grundbuch geleistet ist (vgl. im übrigen die zeichnerischen Erläuterungen im Anhang III, 3). Sie lässt die neue Überbauungs- und Ausnützungsziffer im Grundbuch anmerken.
-3
-Die minimale Ausnützungs- und Überbauungsziffer darf beim Transport
-nicht unterschritten werden.
-
+Der Baubereich umfasst den bebaubaren Bereich, der abweichend von
+Abstandsvorschriften und Baulinien in einem Nutzungsplanverfahren festgelegt wird (Anhang I, Figur 13).
 12
 
 711.61
-§ 39* Ausnützungsbonus
+3.4. Nutzungsziffern *
+§ 34* Anrechenbare Grundstücksfläche*
 1
-Die Gemeinden können in ihren Reglementen vorsehen, dass bei Arealüberbauungen und bei Quartiererneuerungen, die ein zusammenhängendes Gebiet umfassen, die Überbauungs- und die Ausnützungsziffer in einem von ihr zu bestimmenden Mass überschritten werden darf (Bonus),
-wenn
+Zur anrechenbaren Grundstücksfläche (aGSF) gehören die in der entsprechenden Bauzone liegenden Grundstücksflächen bzw. Grundstücksteile.*
+2
+Die Flächen der Hauszufahrten werden angerechnet.*
+3
+Nicht angerechnet werden die Flächen der Grund-, Grob- und Feinerschliessung (Anhang I, Figur 14).*
+§ 35* Überbauungsziffer
+1
+Die Überbauungsziffer (ÜZ) ist das Verhältnis der anrechenbaren Gebäudefläche (aGbF) zur anrechenbaren Grundstücksfläche.
+Überbauungsziffer = anrechenbare Gebäudefläche/anrechenbare Grundstücksfläche
+ÜZ = aGbF/aGSF*
+2
+Als anrechenbare Gebäudefläche gilt die Fläche innerhalb der projizierten Fassadenlinie (Anhang I, Figur 15).*
+3
+Die Gemeinde kann neben maximalen auch minimale Überbauungsziffern festlegen.*
+§ 36* Grünflächenziffer
+1
+Die Grünflächenziffer (GZ) ist das Verhältnis der anrechenbaren Grünfläche (aGrF) zur anrechenbaren Grundstücksfläche.
+Grünflächenziffer = anrechenbare Grünfläche/anrechenbare Grundstücksfläche
+GZ = aGrF/aGSF*
+2
+Als anrechenbare Grünfläche gelten natürliche und/oder bepflanzte Bodenflächen eines Grundstücks, die nicht versiegelt sind und nicht als Abstellflächen dienen.*
+3
+Wo in den Zonenvorschriften keine Nutzungsziffern festgelegt sind, beträgt die Grünflächenziffer in Wohnzonen mindestens 0,4.*
+§ 37*
+
+…
+
+§ 37bis* Geschossflächenziffer
+1
+Die Geschossflächenziffer (GFZ) ist das Verhältnis der Summe aller Geschossflächen (GF) zur anrechenbaren Grundstücksfläche.
+Geschossflächenziffer = Summe aller Geschossflächen/anrechenbare Grundstücksfläche
+GFZ = sGF/aGSF
+2
+Die Summe aller Geschossflächen besteht aus folgenden Komponenten:
+a) Hauptnutzflächen (HNF);
+b) Nebennutzflächen (NNF);
+c) Verkehrsflächen (VF);
+d) Konstruktionsflächen (KF);
+13
+
+711.61
+e) Funktionsflächen (FF).
+3
+Nicht angerechnet werden Flächen, deren lichte Höhe unter 1,2 m liegt
+(Anhang I, Figur 16).
+4
+Die Gemeinde kann neben maximalen auch minimale Geschossflächenziffern festlegen.
+§ 37ter* Baumassenziffer
+1
+Die Baumassenziffer (BMZ) ist das Verhältnis des Bauvolumens über dem
+massgebenden Terrain (BVm) zur anrechenbaren Grundstücksfläche.
+Baumassenziffer = Bauvolumen über massgebendem Terrain/anrechenbare
+Grundstücksfläche
+BMZ = BVm/aGSF
+2
+Als Bauvolumen über dem massgebenden Terrain gilt das Volumen des
+Baukörpers mit seinen Aussenmassen.
+3
+Das Volumen offener Gebäudeteile, die weniger als zur Hälfte durch
+Abschlüsse (beispielsweise Wände) umgrenzt sind, wird nicht angerechnet
+(Anhang I, Figur 17).
+4
+Die Gemeinde kann neben maximalen auch minimale Baumassenziffern
+festlegen.
+§ 38*
+
+Transport der Geschossflächen-, Überbauungs- und Baumassenziffer*
+1
+Bei der Überbauung eines Grundstückes kann die Geschossflächen-, Überbauungs- und Baumassenziffer unter Einbezug benachbarter, innerhalb
+der gleichen Zone liegender Grundstücke aufgrund der Gesamtfläche berechnet werden. Voraussetzung dafür ist, dass die Grundstücke demselben
+Eigentümer gehören oder sich die verschiedenen Eigentümer durch Abschluss eines Dienstbarkeitsvertrages verständigt haben.*
+2
+Die Geschossflächen-, Überbauungs- und Baumassenbeschränkung der
+benachbarten Grundstücke ist in Form einer Dienstbarkeit zu sichern. Die
+Baubehörde darf die Baubewilligung nur erteilen, wenn ein Ausweis dafür
+vorliegt, dass eine entsprechende Dienstbarkeit im Grundbuch eingetragen
+wurde, oder unter der aufschiebenden Bedingung, dass die entsprechende
+Dienstbarkeit bei Baubeginn im Grundbuch eingetragen ist. Die Baubehörde lässt den Nutzungstransport unter Bezugnahme auf den konkreten
+Dienstbarkeitsvertrag im Grundbuch anmerken.*
+3
+Die minimalen Geschossflächen-, Überbauungs- und Baumassenziffern
+dürfen beim Transport nicht unterschritten werden.*
+§ 39* Nutzungsbonus*
+1
+Die Gemeinden können in ihren Reglementen vorsehen, dass insbesondere bei Arealüberbauungen und bei Quartiererneuerungen, die ein zusammenhängendes Gebiet umfassen, die Geschossflächen-, Überbauungs- und
+Baumassenziffer in einem von ihr zu bestimmenden Mass überschritten
+werden darf (Bonus), wenn*
 a)
 es sich um eine architektonisch und wohnhygienisch gute, der baulichen und landschaftlichen Umgebung angepasste Überbauung handelt und
 b)
 die Überbauung gleichzeitig oder mindestens gruppenweise in Etappen ausgeführt wird.
+14
+
+711.61
 2
-In gleicher Weise können sie einen Bonus vorsehen für An- und Umbauten von bestehenden, zonenkonformen Wohnbauten, die nicht mehr als 2
+
+In gleicher Weise können sie einen Bonus vorsehen für An- und Umbau ten von bestehenden, zonenkonformen Wohnbauten, die nicht mehr als 2
 Geschosse aufweisen und vor dem Inkrafttreten dieser Bestimmung erstellt
-wurden. Der Bonus darf 20% nicht überschreiten.
-§ 40* Überbauungs- und Ausnützungsziffer bei Parzellierung
+wurden.*
+3
+Für Gebäude, welche das von der Gesetzgebung geforderte Mass an Energieeffizienz um mindestens 20% überschreiten, ist bei der Geschossflächen-, Überbauungs- und Baumassenziffer ein Bonus von 5% zu gewähren.
+Ab einer Verbesserung von 40% beträgt dieser Bonus 10%. Bei einer Verbesserung von 100% beträgt dieser Bonus 15%.*
+4
+Bei der Berechnung der Geschossflächenziffer werden die Flächen von offenen Gebäuden und Gebäudeteilen, die weniger als zur Hälfte durch
+Abschlüsse (beispielsweise Wände) umgrenzt sind, die Flächen von Velounterständen sowie von ein- und vorspringenden, auch verglasten, aber unbeheizten Balkonen und Wintergärten nicht angerechnet.*
+5
+Alle Boni bemessen sich ab der Grundnutzung und dürfen in der Summe
+die entsprechende Nutzungsziffer um maximal 20% überschreiten.*
+§ 40* Nutzungsziffern bei Parzellierung*
 1
 Soll ein bereits überbautes Grundstück geteilt werden, so hat das Grundbuchamt der Baubehörde davon Kenntnis zu geben. Diese stellt fest, in
-weIchem Mass die abgetrennte Parzelle bereits in die Berechnung der
-Überbauungs- und Ausnützungsziffer einbezogen war und passt die Ziffern für die abgetrennte Parzelle entsprechend an. Die Baubehörde lässt
-die angepasste Ziffer im Grundbuch anmerken.
+weIchem Mass die abgetrennte Parzelle bereits in die Berechnung der Geschossflächen-, Überbauungs- oder Baumassenziffer einbezogen war und
+passt die Fläche für die abgetrennte Parzelle entsprechend an. Die Baubehörde lässt das angepasste Flächenmass im Grundbuch anmerken. Gleichzeitig prüft sie die Einhaltung der Grünflächenziffer. Eine gegen die Grünflächenziffer verstossende Parzellierung darf nicht erfolgen.*
 
 3.5. Gemeinschaftliche Anlagen, Abstellflächen für
 Motorfahrzeuge
@@ -664,8 +791,8 @@ Beim Bau von Wohnsiedlungen und Mehrfamilienhäusern mit mehr als 6
 Wohnungen sind geeignete Spielplätze und Aufenthaltsräume für Kinder
 zu schaffen und zu unterhalten.
 2
-Die Spielflächen sollen mindestens 15% der Bruttogeschossfläche der
-Wohnungen mit 3 und mehr Zimmern, im Minimum aber 100 m² ausmachen.
+Die Spielflächen sollen in angemessener Grösse geschaffen werden, im
+Minimum aber 100 m² ausmachen.*
 3
 Die Spielplätze sind so anzulegen, dass sie den Anforderungen der Sicherheit vor dem Verkehr und der Gesundheit entsprechen. Sie sind so auszugestalten und einzurichten, dass sie den Bedürfnissen der Benützer angemessen Rechnung tragen.
 4
@@ -677,13 +804,14 @@ Die Gemeinden können in ihren Reglementen weitergehende Vorschriften aufstellen
 Die für die jeweilige Nutzung erforderlichen oder zulässigen Abstellplätze für Motorfahrzeuge werden von der Baubehörde festgelegt.
 2
 Diese kann die Erstellung von Abstellplätzen auch bei bestehenden Nutzungen anordnen, wenn dies notwendig und zumutbar ist.
-
-13
+15
 
 711.61
+3
+
 Massgebend für die Festlegung des Angebotes an Abstellplätzen sind die
-im Anhang IV aufgeführten Richtwerte und die jeweilige Norm des
-Schweizerischen Verbandes der Strassen- und Verkehrsfachleute1) sowie allfällige Regelungen der Gemeinde.
+im Anhang III aufgeführten Richtwerte und die jeweilige Norm des Schweizerischen Verbandes der Strassen- und Verkehrsfachleute1) sowie allfällige
+Regelungen der Gemeinde.*
 4
 Die Beseitigung oder Zweckänderung von Abstellplätzen bedarf der Bewilligung der Baubehörde.
 5
@@ -694,10 +822,9 @@ a)
 sich entweder an einem Gemeinschaftsunternehmen zur Schaffung
 von Parkraum zu beteiligen;
 b)
-oder nach § 43 der Grundeigentümerbeitragsverordnung 2) eine Ersatzabgabe zu entrichten, welche von der Gemeinde für öffentliche
-Abstellflächen und für Ausgaben des öffentlichen Verkehrs zu verwenden ist.
-3
-
+oder nach § 43 der Grundeigentümerbeitragsverordnung 2) eine
+Ersatzabgabe zu entrichten, welche von der Gemeinde für öffentliche Abstellflächen und für Ausgaben des öffentlichen Verkehrs zu
+verwenden ist.
 § 43* Anlagen zur Abfallentsorgung
 1
 Beim Bau von Wohnsiedlungen und Mehrfamilienhäusern sind geeignete
@@ -719,9 +846,9 @@ müssen.
 3.7. Abstände von öffentlichen Verkehrsanlagen
 § 46* Grundsatz
 1
-Sofern durch Nutzungspläne (Baulinien) nichts anderes bestimmt ist, müssen Bauten bei Kantonsstrassen einen Abstand von 6m und bei den übrigen öffentlichen Verkehrsflächen von 5m einhalten. Diese Vorschriften
-gelten auch für unterirdische Bauten, Umbauten und den Wiederaufbau
-abgebrochener oder zerstörter Gebäude.*
+Sofern durch Nutzungspläne (Baulinien) nichts anderes bestimmt ist, müssen Bauten bei Kantonsstrassen einen Abstand von 6 m und bei den übrigen öffentlichen Verkehrsflächen von 5 m einhalten. Diese Vorschriften
+gelten auch für unterirdische Bauten, Unterniveaubauten, Umbauten und
+den Wiederaufbau abgebrochener oder zerstörter Gebäude.*
 2
 Als Strassengrenze gilt die äusserste Linie des öffentlichen Grundes gemäss Nutzungsplan, soweit der öffentliche Grund zum Bau von Strassen,
 Trottoirs, Radfahrerstreifen und andern Verkehrsanlagen benötigt wird.
@@ -733,33 +860,36 @@ Das in den Erschliessungsplänen für öffentliche Verkehrsanlagen bestimmte Lan
 1)
 2)
 
-14
+16
 
-zur Zeit: SN 640.281, Ausgabe 01.02.2006.
+Zur Zeit: SN 640.281, Ausgabe 01.02.2006.
 GS 92, 406 (BGS 711.41).
 
 711.61
-Die zuständige Behörde kann für provisorische Bauten, Garagen, Gartenhäuschen und dergleichen Ausnahmen bewilligen.
 2
 
-§ 48* Vorspringende Bauteile
+Die zuständige Behörde kann für provisorische Bauten, Garagen, Gartenhäuschen und dergleichen Ausnahmen bewilligen.
+§ 48* Privilegierte Bauteile*
 1
-An bestehenden oder im Nutzungsplan enthaltenen Strassen dürfen vorspringende Bauteile wie Erker, Balkone, Vordächer sowie Wintergärten bis
-2m über die Baulinie, jedoch nicht in den öffentlichen Strassenraum hineinragen. Dabei muss die Verkehrssicherheit auf der Strasse und die Begehbarkeit der Trottoirs gewährleistet sein.
+An bestehenden oder im Nutzungsplan enthaltenen Strassen dürfen untergeordnete Bauteile wie Erker, Balkone, Vordächer sowie Wintergärten
+bis 2 m über die Baulinie, jedoch nicht in den öffentlichen Strassenraum
+hineinragen. Dabei müssen die Verkehrssicherheit auf der Strasse und die
+Begehbarkeit der Trottoirs gewährleistet sein.*
 § 49* Einfriedigungen und Stützmauern
 1
 Einfriedigungen dürfen nicht vor die künftige Grenze einer projektierten
 oder im Nutzungsplan vorgesehenen Strasse gestellt werden. An Kantonsstrassen dürfen sie die Höhe von 1,50m nicht übersteigen, wenn sie weniger als 3m von dieser Grenze entfernt stehen. Ausnahmen sind insbesondere zum Zwecke des Lärmschutzes zu gestatten, wenn dies mit dem Ortsund Strassenbild vereinbar ist.
 2
-An Kantonsstrassen ist zwischen dem Rand der Fahrbahn und der Einfriedigung ein Abstand von mindestens 0,50m (Bankett) einzuhalten. Der Eigentümer kann die Übernahme des Landstreifens verlangen, welcher
+An Kantonsstrassen ist zwischen dem Rand der Fahrbahn und der Einfriedigung ein Abstand von mindestens 0,50m (Bankett) einzuhalten. Der
+Eigentümer kann die Übernahme des Landstreifens verlangen, welcher
 durch das Zurückversetzen der Einfriedigung entsteht. Die Gemeinden
 können für Gemeindestrassen ähnliche Bestimmungen aufstellen.
 3
 Bei Terrainauffüllungen und Abgrabungen entlang öffentlicher Strassen
 darf die Böschungsneigung das Verhältnis 2:3 nicht übersteigen. Auf der
-Trottoirseite müssen 0.50m und auf der Strassenseite 1m für ein Bankett
+Trottoirseite müssen 0,50 m und auf der Strassenseite 1 m für ein Bankett
 freigelassen werden. Die Höhe von Stützmauern wird im Einzelfall von der
-Baubehörde bestimmt (vgl. Anhang V).*
+Baubehörde bestimmt (vgl. Anhang I, Figur 18).*
 4
 Einfriedigungen an öffentlichen Gewässern und Waldrändern dürfen die
 Begehbarkeit der Ufer und der Wälder nicht beeinträchtigen.
@@ -788,12 +918,14 @@ sind.
 
 BGS 733.11.
 
-15
+17
 
 711.61
+2
+
 Bei Ausnahmebewilligungen zur Unterschreitung des Bauabstandes an
-Kantonsstrassen hört sie vorgängig das zuständige Kreisbauamt an. Dieses
-kann beim Bau-Departement Beschwerde führen.
+Kantonsstrassen stellt sie vorgängig das Baugesuch dem zuständigen Kreisbauamt zur Anhörung zu. Dieses kann beim Bau-Departement Beschwerde
+führen.*
 3
 Für die Tatbestände ausserhalb der Bauzone ist bei Kantonsstrassen das
 Bau-Departement zuständig.
@@ -801,13 +933,11 @@ Bau-Departement zuständig.
 Die Ausnahmebewilligungen können mit Auflagen und Bedingungen,
 insbesondere gegen Revers mit oder ohne Mehrwertsverzicht, erteilt werden, die auf Anmeldung der Behörde im Grundbuch angemerkt werden
 können. Im Übrigen gilt für die Anmerkung § 299 EG ZGB.*
-2
 
 3.8. Zufahrt und Ausfahrt
 § 53* Verkehrserschliessung
 1
-Gebäude dürfen nur auf Grundstücken errichtet werden, die von einer
-öffentlichen Strasse oder von einem öffentlichen Platz her eine genügende
+Gebäude dürfen nur auf Grundstücken errichtet werden, die von einer öffentlichen Strasse oder von einem öffentlichen Platz her eine genügende
 Zufahrt haben.
 2
 Die Baubehörde kann im Einzelfall Breite und Ausführungsart der Zufahrtswege vorschreiben.
@@ -817,8 +947,7 @@ gelegenen Baugrundstück ist genügend Platz zum Wenden eines Fahrzeuges freizuh
 Strasse her erschlossen wird.
 4
 Weisen Ausfahrten von Garagen und Parkplätzen, die auf öffentliche
-Strassen oder Plätze führen, eine Neigung auf, so sind die im Anhang V
-enthaltenen Regeln zu beachten.
+Strassen oder Plätze führen, eine Neigung auf, so sind die im Anhang I, Figur 19, enthaltenen Regeln zu beachten.*
 5
 …*
 § 53bis* Erschliessung auf Kantonsstrassen
@@ -840,12 +969,13 @@ keiner Verkehrsgefährdung führt.
 Allgemeines
 1
 Konstruktion und Material von Bauten und baulichen Anlagen müssen
-für ihren Zweck genügend fest, standsicher und gegen Feuer widerstandsfähig sein. Bauten und bauliche Anlagen sind so zu erstellen und zu unterhalten, dass sie weder Personen noch Sachen gefährden. Sie dürfen nur an
-sicherem Standort errichtet werden.
-
-16
+für ihren Zweck genügend fest, standsicher und gegen Feuer widerstandsfähig sein. Bauten und bauliche Anlagen sind so zu erstellen und zu unterhalten, dass sie weder Personen noch Tiere oder Sachen gefährden. Sie
+dürfen nur an sicherem Standort errichtet werden.*
+18
 
 711.61
+2
+
 Alle Baukonstruktionen sind so auszuführen, dass sie den minimalen Festigkeitsvorschriften der Normen des Schweizerischen Ingenieur- und Architektenvereins (SIA) entsprechen. Besteht für einen neuen Baustoff noch
 keine SIA-Norm, so darf dieser nur aufgrund eines die genügende Festigkeit garantierenden Prüfattests der Eidgenössischen Materialprüfungsanstalt (EMPA) verwendet werden. Bei ungewöhnlichen Konstruktionen oder
 schwierigen Bodenverhältnissen kann die Baubehörde verlangen, dass ihr
@@ -853,8 +983,6 @@ ein statischer Nachweis vorgelegt wird.
 3
 Für Bauten im Gebiet von Grundwasservorkommen sind die Vorschriften
 der Wasserrechtsgesetzgebung1) massgebend.
-2
-
 § 55
 Schneefänge
 1
@@ -886,31 +1014,37 @@ Einrichtungen zu versehen.
 
 BGS 712.11.
 
-17
+19
 
 711.61
+2
+
 Wohn- und Schlafräume sowie Räume, in weIchen regelmässig gearbeitet
 wird, müssen folgende Bedingungen erfüllen:
 a)
 ihre durchschnittliche lichte Höhe muss im Dachstock und in bewohnten Kellerräumlichkeiten mindestens 2.20m, in den übrigen
 Geschossen mindestens 2.40m betragen;
-b)
+b)*
 sie müssen Fenster aufweisen, die zum Öffnen eingerichtet sind und
-unmittelbar ins Freie führen. Die lichte Fensterfläche muss mindestens 1/10, bei Dachkammern mindestens 1/12 der Bodenfläche ausmachen; auf jeden Fall muss sie mindestens 0.60m² betragen. Die
+unmittelbar ins Freie führen. Die lichte Fensterfläche muss mindestens 1/10, in Dachgeschossen mindestens 1/12 der Bodenfläche ausmachen; auf jeden Fall muss sie mindestens 0,60 m² betragen. Die
 Baubehörde kann Ausnahmen gestatten, wenn eine genügende Belüftung und Belichtung gewährleistet ist.
-2
-
-§ 58* Rücksicht auf invalide Personen
+3
+Die lichte Höhe ist der Höhenunterschied zwischen der Oberkante des
+fertigen Bodens und der Unterkante der fertigen Decke bzw. Balkenlage,
+wenn die Nutzbarkeit eines Geschosses durch die Balkenlage bestimmt
+wird (Anhang I, Figur 20).*
+§ 58* Hindernisfreies Bauen*
 1
 Die Baubehörde prüft bei Baugesuchen für öffentlich zugängliche Bauten
-und Anlagen sowie bei Mehrfamilienhäusern ab 6 Wohnungen, ob die
-Vorschriften über das behindertengerechte Bauen eingehalten sind und erlässt die notwendigen Bedingungen und Auflagen.
+und Anlagen sowie bei Mehrfamilienhäusern ab 6 Wohnungen, ob die Vorschriften über das hindernisfreie Bauen eingehalten sind und verfügt die
+notwendigen Bedingungen und Auflagen.*
 2
-Ergänzend zum Bundesrecht und zu den Bestimmungen des Planungsund Baugesetzes ist als Richtlinie die jeweilige Norm "Behindertengerechtes Bauen"1) anwendbar.
+Ergänzend zum Bundesrecht und zu den Bestimmungen des Planungsund Baugesetzes ist als Richtlinie die jeweilige Norm "Hindernisfreie Bauten"1) anwendbar.*
 3
-Die Baubehörde kann für die Beurteilung der Baugesuche die Beratungsstelle für behindertengerechtes Bauen2) beiziehen.
+Die Baubehörde kann für die Beurteilung der Baugesuche die Fachstelle
+für hindernisfreies Bauen2) beiziehen.*
 § 59
-Bezug von Wohn-, Schlaf, und Arbeitsräumen
+Bezug von Wohn-, Schlaf- und Arbeitsräumen*
 1
 Wohn-, Schlaf- und Arbeitsräume dürfen erst bezogen werden, wenn sie
 mit den notwendigen Anschlüssen und Einrichtungen versehen sind und
@@ -924,19 +1058,18 @@ lassen, sofern die Gefahr nicht auf andere Weise beseitigt werden kann.
 Anwendbar ist das Gesetz über den Rechtsschutz in Verwaltungssachen 3).
 
 3.12. Schutz der Nachbarschaft
-§ 61* Verbot übermässiger Einwirkungen
-1
-Bauten und bauliche Anlagen sind nach dem jeweiligen Stand der Technik so auszuführen, abzuändern und zu unterhalten, dass sie möglichst wenig Lärm, Abgase, Rauch, Staub, üble Gerüche, Erschütterungen, Strahlungen oder andere Immissionen erzeugen; diese müssen für die Nachbarschaft zumutbar sein. Im einzelnen gelten die Vorschriften der Umweltschutzgesetzgebung.
-2
-Vorbehalten bleiben die Bestimmungen der Artikel 684 ff des Schweizerischen Zivilgesetzbuches.
+§ 61*
+
 1)
 2)
 3)
 
-18
+20
 
-zur Zeit: SN 521.500, Ausgabe 1988.
-Procap Bauberatungsstelle für die Kantone Aargau und Solothurn, Froburgstrasse 4, Postfach, 4601 Olten.
+…
+
+Zur Zeit: SN 521 500, Ausgabe 2009.
+Procap Fachstelle Hindernisfreies Bauen der Kantone Aargau / Solothurn, Froburgstrasse 4, Postfach, 4601 Olten.
 BGS 124.11.
 
 711.61
@@ -944,26 +1077,39 @@ BGS 124.11.
 Terrainauffüllungen und Abgrabungen
 1
 Bei Terrainauffüllungen oder Abgrabungen ist gegenüber der benachbarten Liegenschaft eine Böschung zu errichten. Beim Böschungswinkel darf
-das Verhältnis von Höhe zur Grundlinie nicht grösser als 2:3 sein (Zeich nung Anhang VI). Ausnahmen sind mit schriftlicher Zustimmung des Nachbars zulässig.
+das Verhältnis von Höhe zur Grundlinie nicht grösser als 2:3 sein (Anhang I,
+Figur 21).*
 2
-An der Grenze darf eine Stützmauer von maximal 0.50m Höhe errichtet
+An der Grenze darf eine Stützmauer von maximal 0,50 m Höhe errichtet
 werden. Zurückgesetzte Mauern dürfen bergseitig die von der Grenze in
-einer Neigung von 2:3 gezogene Böschungslinie höchstens um 0.50m überragen. Talseitig darf das gestaltete Terrain höchstens 0.50m unter der von
-der Grenze aus gezogenen Böschungslinie liegen (Zeichnung Anhang VI).
+einer Neigung von 2:3 gezogene Böschungslinie höchstens um 0,50 m
+überragen. Talseitig darf das gestaltete Terrain höchstens 0,50 m unter der
+von der Grenze aus gezogenen Böschungslinie liegen (Anhang I, Figur
+21).*
+3
+Ausnahmen sind mit schriftlicher Zustimmung des Nachbars zulässig.*
 
-3.13. Natur- und Heimatschutz
-§ 63* Gestaltung
+3.13. Gestaltung*
+§ 63* Allgemeines*
 1
-Bauten und Aussenräume, wie Strassen, Plätze und Freiflächen, haben
-sich typologisch in bestehende Strukturen einzugliedern, wobei zeitgemässen Bauweisen Rechnung zu tragen ist.
+Bauten und Aussenräume, wie Strassen, Plätze und Freiflächen sowie deren Beleuchtung, haben sich typologisch in bestehende Strukturen einzugliedern, wobei zeitgemässen Bauweisen Rechnung zu tragen ist.*
 2
 Volumen, Gestaltung und Formgebung haben ästhetischen Anforderungen zu genügen und sollen die Qualität der Siedlung fördern.
 3
-Terrainveränderungen sind auf das absolut notwendige Minimum zu beschränken. Aufschüttungen dürfen das gewachsene Terrain in der Ebene
-nicht mehr als 1,2m und am Hang nicht mehr als 1,5m überragen.
+…*
 4
-Die besonderen Vorschriften über den Natur- und Heimatschutz bleiben
-vorbehalten.
+…*
+§ 63bis* Terrainveränderungen
+1
+Terrainveränderungen sind auf das absolut notwendige Minimum zu beschränken. Aufschüttungen dürfen das massgebende Terrain in der Ebene
+nicht mehr als 1,2 m und am Hang (über 8% Neigung) nicht mehr als 1,5 m
+überragen.
+2
+Ausgenommen von den Beschränkungen gemäss Absatz 1 sind kleinere
+Terrainvertiefungen entlang der Fassaden von Untergeschossen, wie einzelne Hauseingänge und Garageneinfahrten, Licht- und Lüftungsschächte.
+3
+Hauseingänge und Garageneinfahrten dürfen einen Drittel der jeweiligen Fassadenlänge nicht überschreiten. Ihre Länge darf insgesamt aber
+höchstens 6 m betragen. Im übrigen Bereich dürfen Fassaden von Untergeschossen unterhalb der Fassadenlinie nicht in Erscheinung treten.
 § 64
 Dachaufbauten und -einschnitte
 1
@@ -975,12 +1121,16 @@ dem ersten Dachgeschoss sind verboten.*
 2
 Die Fläche der Dachaufbauten, Dacheinschnitte und Dachflächenfenster
 darf, im Aufriss gemessen, nicht mehr als 1/7 der Dachfläche betragen (vgl.
-Zeichnung Anhang VII).*
+Anhang I, Figur 22).*
 3
 Die Flächen der Dachaufbauten, Dacheinschnitte und Dachflächenfenster
 dürfen bei Bauten in Ortsbildschutzzonen in der Regel die Mindestmasse
 nach § 57 Absatz 2 litera b) nicht übersteigen.*
+21
+
+711.61
 4
+
 Für Sonnenkollektoren und Sonnenzellen gilt Absatz 2 nicht. Vorbehalten
 bleiben Einschränkungen der Flächen in Gebieten, die für das historische
 Ortsbild von Bedeutung sind.*
@@ -988,18 +1138,13 @@ Ortsbild von Bedeutung sind.*
 1
 Reklamen, Anschlagstellen und Hinweise dürfen weder durch ihre Anzahl, Grösse oder Ausgestaltung das Orts-, Strassen- und Landschaftsbild
 wesentlich stören noch geschützte Ortsbilder oder Einzelgebäude beeinträchtigen.
-
-19
-
-711.61
+2
 Reklamen, welche sich auf Liegenschaften beziehen, wo sie angebracht
 sind (Eigenreklamen), sind in der Regel parallel an den Hausfassaden anzubringen.
 3
-Fremdreklamen sind nur an öffentlichen, von der örtlichen Baubehörde
-bewilligten Anschlagstellen zulässig.
+…*
 4
-Der Regierungsrat kann Richtlinien erlassen. Vorbehalten bleiben die Vorschriften des Bundes über den Strassenverkehr.
-2
+Vorbehalten bleiben die Vorschriften des Bundes über den Strassenverkehr.*
 
 4. Schutzmassnahmen bei der Bauausführung
 § 65
@@ -1034,7 +1179,7 @@ möglichst zu schonen. Für Schaden ist voller Ersatz zu leisten. Streitigkeiten
 über die Benützung des Nachbargrundstücks entscheidet der Zivilrichter.
 § 66bis* …
 
-20
+22
 
 5. Ausnahmen
 
@@ -1067,13 +1212,14 @@ der Rationalisierung im Bauwesen dienen.
 1
 Gemeindereglemente sind aufgehoben, soweit sie dieser Verordnung widersprechen.
 2
-Bis zur Revision der Zonenpläne bleiben die Bestimmungen der kantonalen Bauverordnung vom 3. Juli 1978 über die Berechnung der Ausnützungsziffer (§ 34 und Anhang III) in Kraft. Die Baubehörde kann indessen
-bereits vorher den Dachausbau unter Beachtung des neuen Rechts (§ 17bis
-und § 34 Abs. 3) bewilligen, wenn dies im Interesse der Ausnützung bestehenden Bauvolumens erwünscht ist und die zukünftige Nutzungsplanung
-nicht nachteilig beeinflusst wird.
+Bis zur Revision der Zonenpläne bleiben die bestehenden Bestimmungen
+über die Nutzungsziffern (§§ 34 - 37, § 5 Absatz 1 Buchstaben h und k), die
+Untergeschosse (§ 17), Dachausbau und Attika (§ 17bis), die Gebäudelänge
+(§ 21) , die Grenz- und Gebäudeabstände (§§ 22 - 25 und 28), die Höhenbe grenzungen (§§ 18 und 19) sowie die Anhänge I - III in Kraft. Die neuen Bestimmungen über den Transport der Nutzungsziffern (§ 38), den Nutzungsbonus (§ 39) sowie betreffend die Parzellierung (§ 40) sind bis zur Revision
+der Zonenpläne erst sinngemäss anzuwenden.*
 3
-Die Gemeinden haben ihre Nutzungspläne und Reglemente möglichst
-rasch, spätestens aber innert 5 Jahren dem neuen Recht anzupassen.
+Die Gemeinden haben ihre Zonenpläne und -reglemente innert 10 Jahren
+dem neuen Recht anzupassen.*
 § 71
 Hängige Fälle
 1
@@ -1082,12 +1228,14 @@ so gilt sie weiterhin, auch wenn die bewilligte Baute oder Anlage den Vorschrift
 2
 Ist bei Inkrafttreten dieser Verordnung über ein Baugesuch nicht
 rechtskräftig entschieden, so sind die Vorschriften dieser Verordnung anwendbar.
-3
-Der Regierungsrat ist ermächtigt, für die in den Absätzen 1 und 2 nicht
-geregelten Fälle eine übergangsrechtliche Ordnung zu treffen.
-21
+
+23
 
 711.61
+3
+
+Der Regierungsrat ist ermächtigt, für die in den Absätzen 1 und 2 nicht
+geregelten Fälle eine übergangsrechtliche Ordnung zu treffen.
 § 72
 Genehmigung durch den Bundesrat
 1
@@ -1102,7 +1250,7 @@ Vom Schweizerischen Bundesrat am 28. Mai 1979 genehmigt.
 
 1)
 
-22
+24
 
 GS 81, 199.
 
@@ -1319,7 +1467,7 @@ aufgehoben
 GS Fundstelle
 -
 
-23
+25
 
 711.61
 Beschluss
@@ -1341,8 +1489,7 @@ Beschluss
 24.08.2011
 24.08.2011
 24.08.2011
-
-24
+05.09.2012
 
 Inkrafttreten
 01.01.1997
@@ -1363,6 +1510,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.03.2013
 
 Element
 § 49 Abs. 3
@@ -1383,6 +1531,111 @@ Element
 § 52 Abs. 4
 § 56bis Abs. 2
 § 67 Abs. 3
+§2
+
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+
+§ 2 Abs. 2
+§ 5 Abs. 1, h)
+§ 5 Abs. 1, k)
+§ 5 Abs. 1, l)
+§ 5 Abs. 1, m)
+§ 5 Abs. 2
+§ 6 Abs. 1, a),
+3.
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 10 Abs. 1
+§ 14bis
+Titel 3.1.
+§ 16 Abs. 1
+§ 16 Abs. 3
+§ 16 Abs. 4
+§ 16bis
+§ 16ter
+§ 17 Abs. 1
+§ 17bis
+
+05.09.2012
+05.09.2012
+
+01.03.2013
+01.03.2013
+
+05.09.2012
+
+01.03.2013
+
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+
+§ 17bis Abs. 1
+§ 17bis Abs. 1,
+a)
+§ 17bis Abs. 1,
+b)
+§ 17bis Abs. 1bis
+§ 17bis Abs. 2
+§ 17bis Abs. 3
+§ 17ter
+§ 18
+
+05.09.2012
+
+01.03.2013
+
+§ 18 Abs. 1
+
+26
 
 Änderung
 geändert
@@ -1403,6 +1656,15 @@ geändert
 geändert
 geändert
 geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2011, 20
@@ -1410,594 +1672,2036 @@ GS 2011, 20
 GS 2011, 20
 GS 2011, 20
 GS 2011, 20
+GS 2012, 61
+
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+
+aufgehoben
+
+GS 2012, 61
+
+eingefügt
+geändert
+aufgehoben
+eingefügt
+Sachüberschrift
+geändert
+geändert
+
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+
+GS 2012, 61
+GS 2012, 61
+
+GS 2012, 61
+
+711.61
+Beschluss
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+
+Inkrafttreten
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+
+Element
+§ 18 Abs. 2
+§ 18 Abs. 3
+§ 18 Abs. 4
+§ 18 Abs. 5
+§ 18bis
+§ 19
+
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+
+§ 19 Abs. 1
+§ 20 Abs. 2
+Titel 3.2.
+§ 21
+
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+
+§ 21 Abs. 1
+§ 21 Abs. 2
+§ 21 Abs. 3
+Titel 3.3.
+§ 21bis
+§ 21ter
+§ 22
+
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 22 Abs. 3
+§ 22 Abs. 6
+§ 24 Abs. 1
+§ 24 Abs. 2
+§ 24 Abs. 3
+§ 26 Abs. 1
+§ 28 Abs. 1
+§ 28 Abs. 1bis
+§ 28 Abs. 2
+§ 31 Abs. 1
+§ 33bis
+§ 33ter
+Titel 3.4.
+§ 34
+
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 34 Abs. 3
+§ 35 Abs. 1
+§ 35 Abs. 2
+§ 35 Abs. 3
+§ 36 Abs. 1
+§ 36 Abs. 2
+§ 36 Abs. 3
+§ 37
+§ 37bis
+§ 37ter
+§ 38
+
+05.09.2012
+05.09.2012
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+
+§ 38 Abs. 1
+§ 38 Abs. 2
+§ 38 Abs. 3
+
+Änderung
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+geändert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+
+27
+
+711.61
+Beschluss
+05.09.2012
+
+Inkrafttreten
+01.03.2013
+
+Element
+§ 39
+
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+
+§ 39 Abs. 1
+§ 39 Abs. 2
+§ 39 Abs. 3
+§ 39 Abs. 4
+§ 39 Abs. 5
+§ 40
+
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+
+§ 40 Abs. 1
+§ 41 Abs. 2
+§ 42 Abs. 3
+§ 46 Abs. 1
+§ 48
+
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+
+§ 48 Abs. 1
+§ 49 Abs. 3
+§ 52 Abs. 2
+§ 53 Abs. 4
+§ 54 Abs. 1
+§ 57 Abs. 2, b)
+§ 57 Abs. 3
+§ 58
+
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+
+§ 58 Abs. 1
+§ 58 Abs. 2
+§ 58 Abs. 3
+§ 59
+
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+
+§ 61
+§ 62 Abs. 1
+§ 62 Abs. 2
+§ 62 Abs. 3
+Titel 3.13.
+§ 63
+
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+
+§ 63 Abs. 1
+§ 63 Abs. 3
+§ 63 Abs. 4
+§ 63bis
+§ 64 Abs. 2
+§ 64bis Abs. 3
+§ 64bis Abs. 4
+§ 70 Abs. 2
+§ 70 Abs. 3
+Anhang 1
+
+05.09.2012
+
+01.03.2013
+
+Anhang 2
+
+05.09.2012
+
+01.03.2013
+
+Anhang 3
+
+05.09.2012
+
+01.03.2013
+
+Anhang 4
+
+28
+
+Änderung
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Name und Inhalt geändert
+Inhalt geändert
+Name und Inhalt geändert
+Name und Inhalt geändert
+
+GS Fundstelle
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+
+711.61
+Beschluss
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+
+Inkrafttreten
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+
+Element
+Anhang 5
+Anhang 6
+Anhang 7
+Anhang 8
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+GS Fundstelle
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+
+29
 
 711.61
 * Änderungstabelle - Nach Artikel
 Element
 Erlasstitel
 § 1 Abs. 2
+§2
+
+Beschluss
+26.02.1992
+26.06.2007
+05.09.2012
+
+Inkrafttreten
+01.09.1992
+01.01.2008
+01.03.2013
+
+§ 2 Abs. 2
 § 2 Abs. 2
 § 2 Abs. 3
 § 2 Abs. 5
 § 5 Abs. 1, b)
+§ 5 Abs. 1, h)
+§ 5 Abs. 1, k)
 § 5 Abs. 1, k)
 § 5 Abs. 1, l)
+§ 5 Abs. 1, l)
 § 5 Abs. 1, m)
+§ 5 Abs. 1, m)
+§ 5 Abs. 2
 § 5 Abs. 3
+§ 6 Abs. 1, a),
+3.
+§ 8 Abs. 1
+§ 8 Abs. 2
 § 9 Abs. 2
 § 9 Abs. 5
 § 10 Abs. 1
+§ 10 Abs. 1
+§ 14bis
 § 15
+Titel 3.1.
 § 16
+§ 16 Abs. 1
+§ 16 Abs. 3
+§ 16 Abs. 4
+§ 16bis
+§ 16ter
 § 17
+§ 17 Abs. 1
+§ 17bis
+
+26.01.2005
+05.09.2012
+26.01.2005
+26.06.2007
+12.09.1990
+05.09.2012
+12.09.1990
+05.09.2012
+12.09.1990
+05.09.2012
+26.02.1992
+05.09.2012
+05.09.2012
+12.09.1990
+05.09.2012
+
+01.01.2005
+01.03.2013
+01.01.2005
+01.01.2008
+01.01.1991
+01.03.2013
+01.01.1991
+01.03.2013
+01.01.1991
+01.03.2013
+01.09.1992
+01.03.2013
+01.03.2013
+01.01.1991
+01.03.2013
+
+05.09.2012
+05.09.2012
+12.09.1990
+24.08.2011
+12.09.1990
+05.09.2012
+05.09.2012
+25.06.1996
+05.09.2012
+12.09.1990
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+12.09.1990
+05.09.2012
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.01.1991
+01.01.2012
+01.01.1991
+01.03.2013
+01.03.2013
+01.01.1997
+01.03.2013
+01.01.1991
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.01.1991
+01.03.2013
+01.03.2013
+
 § 17bis Abs. 1
+§ 17bis Abs. 1
+§ 17bis Abs. 1,
+a)
+§ 17bis Abs. 1,
+b)
+§ 17bis Abs. 1bis
+§ 17bis Abs. 2
 § 17bis Abs. 2
 § 17bis Abs. 3
+
+26.02.1992
+05.09.2012
+05.09.2012
+
+30
+
+Änderung
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+
+GS Fundstelle
+GS 2012, 61
+
+GS 2012, 61
+GS 2012, 61
+GS 2011, 20
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+
+01.09.1992
+01.03.2013
+01.03.2013
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+aufgehoben
+
+05.09.2012
+
+01.03.2013
+
+aufgehoben
+
+GS 2012, 61
+
+05.09.2012
+26.02.1992
+05.09.2012
+26.02.1992
+
+01.03.2013
+01.09.1992
+01.03.2013
+01.09.1992
+
+eingefügt
+geändert
+geändert
+geändert
+
+GS 2012, 61
+GS 2012, 61
+-
+
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+
+GS 2012, 61
+GS 2012, 61
+
+711.61
+Element
+§ 17bis Abs. 3
+§ 17ter
 § 18
+§ 18
+
+Beschluss
+05.09.2012
+05.09.2012
+12.09.1990
+05.09.2012
+
+Inkrafttreten
+01.03.2013
+01.03.2013
+01.01.1991
+01.03.2013
+
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 18 Abs. 3
+§ 18 Abs. 4
+§ 18 Abs. 5
+§ 18bis
 § 19
+§ 19
+
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+12.09.1990
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.01.1991
+01.03.2013
+
+§ 19 Abs. 1
 § 20
+§ 20 Abs. 2
+Titel 3.2.
 § 21
+§ 21
+
+05.09.2012
+12.09.1990
+05.09.2012
+05.09.2012
+12.09.1990
+05.09.2012
+
+01.03.2013
+01.01.1991
+01.03.2013
+01.03.2013
+01.01.1991
+01.03.2013
+
+§ 21 Abs. 1
+§ 21 Abs. 2
+§ 21 Abs. 3
+Titel 3.3.
+§ 21bis
+§ 21ter
 § 22
+§ 22
+
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+12.09.1990
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.01.1991
+01.03.2013
+
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 22 Abs. 3
+§ 22 Abs. 6
 § 23
 § 24
+§ 24 Abs. 1
+§ 24 Abs. 2
+§ 24 Abs. 3
 § 25
+§ 26 Abs. 1
 § 27
 § 28
+§ 28 Abs. 1
+§ 28 Abs. 1bis
+§ 28 Abs. 2
 § 29
 § 30 Abs. 1
+§ 31 Abs. 1
 § 33
+§ 33bis
+§ 33ter
+Titel 3.4.
 § 34
+
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+12.09.1990
+12.09.1990
+05.09.2012
+05.09.2012
+05.09.2012
+12.09.1990
+05.09.2012
+12.09.1990
+12.09.1990
+05.09.2012
+05.09.2012
+05.09.2012
+12.09.1990
+24.08.2011
+05.09.2012
+12.09.1990
+05.09.2012
+05.09.2012
+05.09.2012
+12.09.1990
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.01.1991
+01.01.1991
+01.03.2013
+01.03.2013
+01.03.2013
+01.01.1991
+01.03.2013
+01.01.1991
+01.01.1991
+01.03.2013
+01.03.2013
+01.03.2013
+01.01.1991
+01.01.2012
+01.03.2013
+01.01.1991
+01.03.2013
+01.03.2013
+01.03.2013
+01.01.1991
+
+Änderung
+aufgehoben
+eingefügt
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+totalrevidiert
+aufgehoben
+geändert
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+totalrevidiert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+eingefügt
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+
+GS Fundstelle
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2011, 20
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+-
+
+31
+
+711.61
+Element
+§ 34
+
+Beschluss
+05.09.2012
+
+Inkrafttreten
+01.03.2013
+
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 34 Abs. 3
 § 35
+§ 35 Abs. 1
+§ 35 Abs. 2
+§ 35 Abs. 3
 § 36
+§ 36 Abs. 1
+§ 36 Abs. 2
+§ 36 Abs. 3
 § 37
+§ 37
+§ 37bis
+§ 37ter
 § 38
+§ 38
+
+05.09.2012
+05.09.2012
+05.09.2012
+12.09.1990
+05.09.2012
+05.09.2012
+05.09.2012
+12.09.1990
+05.09.2012
+05.09.2012
+05.09.2012
+12.09.1990
+05.09.2012
+05.09.2012
+05.09.2012
+12.09.1990
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.01.1991
+01.03.2013
+01.03.2013
+01.03.2013
+01.01.1991
+01.03.2013
+01.03.2013
+01.03.2013
+01.01.1991
+01.03.2013
+01.03.2013
+01.03.2013
+01.01.1991
+01.03.2013
+
+§ 38 Abs. 1
+§ 38 Abs. 2
+§ 38 Abs. 3
 § 39
+§ 39
+
+05.09.2012
+05.09.2012
+05.09.2012
+12.09.1990
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.01.1991
+01.03.2013
+
+§ 39 Abs. 1
+§ 39 Abs. 2
+§ 39 Abs. 3
+§ 39 Abs. 4
+§ 39 Abs. 5
 § 40
+§ 40
+
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+12.09.1990
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.01.1991
+01.03.2013
+
+§ 40 Abs. 1
+§ 41 Abs. 2
 § 42
+§ 42 Abs. 3
 § 43
 § 44
 § 45
 § 46
 § 46 Abs. 1
+§ 46 Abs. 1
 § 48
+§ 48
+
+05.09.2012
+05.09.2012
+26.06.2007
+05.09.2012
+12.09.1990
+12.09.1990
+12.09.1990
+12.09.1990
+26.06.2007
+05.09.2012
+12.09.1990
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.01.2008
+01.03.2013
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.2008
+01.03.2013
+01.01.1991
+01.03.2013
+
+§ 48 Abs. 1
 § 49
 § 49 Abs. 3
+§ 49 Abs. 3
 § 52
-§ 52 Abs. 4
+§ 52 Abs. 2
 
-Beschluss
-26.02.1992
-26.06.2007
-26.01.2005
-26.01.2005
-26.06.2007
-12.09.1990
-12.09.1990
-12.09.1990
-26.02.1992
-12.09.1990
-12.09.1990
-24.08.2011
+05.09.2012
 12.09.1990
 25.06.1996
-12.09.1990
-12.09.1990
-26.02.1992
-26.02.1992
-26.02.1992
-12.09.1990
-12.09.1990
-12.09.1990
-12.09.1990
-12.09.1990
-12.09.1990
-12.09.1990
-12.09.1990
-12.09.1990
-12.09.1990
-12.09.1990
-24.08.2011
-12.09.1990
-12.09.1990
-12.09.1990
-12.09.1990
-12.09.1990
-12.09.1990
-12.09.1990
-12.09.1990
-26.06.2007
-12.09.1990
-12.09.1990
-12.09.1990
-12.09.1990
-26.06.2007
-12.09.1990
-12.09.1990
+05.09.2012
 25.06.1996
-25.06.1996
-24.08.2011
+05.09.2012
 
-Inkrafttreten
-01.09.1992
-01.01.2008
-01.01.2005
-01.01.2005
-01.01.2008
-01.01.1991
-01.01.1991
-01.01.1991
-01.09.1992
-01.01.1991
-01.01.1991
-01.01.2012
+01.03.2013
 01.01.1991
 01.01.1997
-01.01.1991
-01.01.1991
-01.09.1992
-01.09.1992
-01.09.1992
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.2012
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.2008
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.2008
-01.01.1991
-01.01.1991
+01.03.2013
 01.01.1997
-01.01.1997
-01.01.2012
+01.03.2013
+
+32
 
 Änderung
+Sachüberschrift
 geändert
 geändert
 geändert
 geändert
+totalrevidiert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+eingefügt
+totalrevidiert
 aufgehoben
+eingefügt
+eingefügt
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+Sachüberschrift
+geändert
 geändert
 geändert
 eingefügt
 eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
+eingefügt
 totalrevidiert
-totalrevidiert
+Sachüberschrift
 geändert
 geändert
 geändert
 totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
 geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
 totalrevidiert
 aufgehoben
 aufgehoben
 totalrevidiert
 geändert
+geändert
 totalrevidiert
+Sachüberschrift
+geändert
+geändert
 totalrevidiert
+geändert
 geändert
 totalrevidiert
 geändert
 
 GS Fundstelle
-GS 2011, 20
-GS 2011, 20
-GS 2011, 20
-
-25
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
 
 711.61
 Element
+§ 52 Abs. 4
 § 53
+§ 53 Abs. 4
 § 53 Abs. 5
 § 53bis
+§ 54 Abs. 1
 § 56
 § 56bis
 § 56bis Abs. 2
+§ 57 Abs. 2, b)
+§ 57 Abs. 3
 § 58
+§ 58
+
+Beschluss
+24.08.2011
+12.09.1990
+05.09.2012
+25.06.1996
+25.06.1996
+05.09.2012
+12.09.1990
+01.07.1981
+24.08.2011
+05.09.2012
+05.09.2012
+26.06.2007
+05.09.2012
+
+Inkrafttreten
+01.01.2012
+01.01.1991
+01.03.2013
+01.01.1997
+01.01.1997
+01.03.2013
+01.01.1991
+09.07.1981
+01.01.2012
+01.03.2013
+01.03.2013
+01.01.2008
+01.03.2013
+
+§ 58 Abs. 1
+§ 58 Abs. 2
+§ 58 Abs. 3
+§ 59
+
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+
 § 61
+§ 61
+§ 62 Abs. 1
+§ 62 Abs. 2
+§ 62 Abs. 3
+Titel 3.13.
 § 63
+§ 63
+
+12.09.1990
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+26.02.1992
+05.09.2012
+
+01.01.1991
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.09.1992
+01.03.2013
+
+§ 63 Abs. 1
+§ 63 Abs. 3
+§ 63 Abs. 4
+§ 63bis
 § 64 Abs. 1
+§ 64 Abs. 2
 § 64 Abs. 2
 § 64 Abs. 3
 § 64 Abs. 4
 § 64bis
+§ 64bis Abs. 3
+§ 64bis Abs. 4
 § 66bis
 § 67
 § 67 Abs. 3
 § 70
+§ 70 Abs. 2
+§ 70 Abs. 3
+Anhang 1
 
-26
-
-Beschluss
-12.09.1990
-25.06.1996
-25.06.1996
-12.09.1990
-01.07.1981
-24.08.2011
-26.06.2007
-12.09.1990
-26.02.1992
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
 26.02.1992
 12.09.1990
+05.09.2012
 12.09.1990
 12.09.1990
 25.06.1996
+05.09.2012
+05.09.2012
 27.09.1992
 25.06.1996
 24.08.2011
 12.09.1990
+05.09.2012
+05.09.2012
+05.09.2012
 
-Inkrafttreten
-01.01.1991
-01.01.1997
-01.01.1997
-01.01.1991
-09.07.1981
-01.01.2012
-01.01.2008
-01.01.1991
-01.09.1992
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
 01.09.1992
 01.01.1991
+01.03.2013
 01.01.1991
 01.01.1991
 01.01.1997
+01.03.2013
+01.03.2013
 01.01.1993
 01.01.1997
 01.01.2012
 01.01.1991
+01.03.2013
+01.03.2013
+01.03.2013
+
+Anhang 2
+
+05.09.2012
+
+01.03.2013
+
+Anhang 3
+
+05.09.2012
+
+01.03.2013
+
+Anhang 4
+
+05.09.2012
+
+01.03.2013
 
 Änderung
+geändert
 totalrevidiert
+geändert
 aufgehoben
 eingefügt
+geändert
 totalrevidiert
 eingefügt
 geändert
+geändert
+eingefügt
 totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
 totalrevidiert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
 totalrevidiert
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
 aufgehoben
+geändert
+aufgehoben
 totalrevidiert
 geändert
 totalrevidiert
+geändert
+geändert
+Name und Inhalt geändert
+Inhalt geändert
+Name und Inhalt geändert
+Name und Inhalt geändert
 
 GS Fundstelle
 GS 2011, 20
+GS 2012, 61
+GS 2012, 61
 GS 2011, 20
--
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2011, 20
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+
+33
 
 711.61
-Anhang I
-Geschosszahl und Gebäudehöhe
-Abb. 1: Anrechenbarkeit des Kellergeschosses (§ 17)
-Am Hang
+Element
+Anhang 5
+Anhang 6
+Anhang 7
+Anhang 8
 
-Abb. 2:
-In der Ebene
+34
 
-Abb. 3: Anrechenbarkeit des Dachgeschosses (§ 17bis Abs. 1)
-Die Kniewandhöhe im Dachgeschoss
-beträgt maximal 0,80 m; der Dachausbau wird somit nicht an die Geschosszahl angerechnet.
+Beschluss
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+
+Inkrafttreten
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+GS Fundstelle
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+
+711.61
+Anhang I1)
+Skizzen
+
+Figur 1 Geschosse und Geschosszahl
+
+1
+
+)
+
+Anhang I Fassung vom 5. September 2012.
 
 1
 
 711.61
-Abb. 4: Anrechenbarkeit des Attikageschosses (§ 17bis Abs. 3)
-Das Attikageschoss ist auf einer
-Seite um mindestens 4,00 m (A)
-respektive auf 2 Seiten um mindestens 2,00 m (B) von der Fassade zurückgesetzt Trifft dies bei
-jeder Wohneinheit zu, wird das
-Attikageschoss nicht an die Geschosszahl angerechnet.
 
-Abb. 5: Messen der Gebäudehöhe (§ 18 Abs. 2)
+Figur 2 Untergeschosse
 
 2
 
 711.61
-Abb. 6: Messen der Gebäudehöhe (§ 18 Abs. 2)
 
-Abb. 7. Messen der Gebäudehöhe bei Gebäuden mit Attika (§ 18 Abs. 3)
-Diese Gebäudehöhe
-ist auf allen Seiten
-des Gebäudes massgebend und darf
-auch durch die Brüstung nicht überschritten werden.
-
-Abb. 8: Messen der Gebäudehöhe bei einer Dachneigung von über 45 Grad
-(§ 18 Abs. 4)
+Figur 3 Dachgeschosse
 
 3
 
 711.61
-Abb. 9. Messen der Gebäudelänge (GL) (§ 21)
+
+Figur 4 Kniestockhöhe
 
 4
 
 711.61
-Anhang II
-Grenz- und Gebäudeabstände
-Grenzabstand: Gegenüber der Nachbar- oder Zonengrenze sind in Abhängigkeit von Geschosszahl und Gebäudelänge die Grenzabstände gemäss
-nachstehender Tabelle einzuhalten (für Industrie- und Gewerbebauten
-vgl. § 24 KBV).
 
-1
-
-711.61
-Erläuterungen
-Grenzabstand :
-Der Grenzabstand ist für jede Fassade separat zu ermitteln. Die Grenzabstandslinien dürfen an keiner Stelle über die Parzellengrenzen hinausragen.
-Gebäudeabstand :
-Der Gebäudeabstand entspricht der Summe der Grenzabstände. Die
-Grenzabstandslinien dürfen an keiner Stelle jene eines Nachbargebäudes
-überdecken.
-
-Abb. 1: einfache Baukörper
-
-Grenzabstand G A 1
-massgebende Geschosszahl 3 G
-massgebende Gebäudelänge 12 m
-GA 1 gemäss Tabelle = 4,20 m
-
-2
-
-Grenzabstand GA 2
-massgebende Geschosszahl 3 G
-massgebende Gebäudelänge 36 m
-GA 2 gemäss Tabelle = 8,60 m
-
-711.61
-Abb. 2: lagemässig gestaffelte Baukörper
-
-Grenzabstand GA 1
-massgebende Geschosszahl 3 G
-massgebende Gebäudelänge 12 m*
-GA 1 gemäss Tabelle = 4,20 m
-
-Grenzabstand GA 2
-massgebende Geschosszahl 3 G
-massgebende Gebäudelänge 36 m
-GA 2 gemäss Tabelle = 8,60 m
-
-* Beträgt das Mass der Staffelung (a) gleich viel oder mehr als die vordere
-Fassadenlänge (b), ist für den Grenzabstand dieses Fassadenteils nur die
-Gebäudelänge b massgebend.
-
-3
-
-711.61
-Abb. 3: höhenmässig gestaffelte Baukörper
-Bei höhenmässig gestaffelten Gebäuden ist für jede Geschosszahl mit
-der dafür massgebenden Gebäudelänge der Grenzabstand separat zu
-bestimmen. Im vorliegenden Beispiel
-also für.
-5 Geschosse auf 12 m Länge
-4 Geschosse auf 24 m Länge
-3 Geschosse auf 36 m Länge
-Einzuhalten ist der jeweils sich ergebende grösste Abstand
-
-Grenzabstand GA 1
-massgebende Geschosszahl 3 G
-massgebende Gebäudelänge 12 m
-GA 1 gemäss Tabelle 4,20 m
-
-Grenzabstand GA 2
-massgebende Geschosszahl 3 G
-massgebende Gebäudelänge 36 m
-GA 2 gemäss Tabelle 8,60 m
-
-Grenzabstand GA 3
-massgebende Geschosszahl 4 G
-massgebende Gebäudelänge 24 m
-GA 3 gemäss Tabelle 8,10 m*
-
-Grenzabstand GA 4
-massgebende Geschosszahl 5 G
-massgebende Gebäudelänge 12 m
-GA 4 gemäss Tabelle 7,20 m*
-
-Grenzabstand GA 5
-massgebende Geschosszahl 5 G
-massgebende Gebäudelänge 12 m
-GA 5 gemäss Tabelle 7,20 m
-
-* auf Längsseite nicht massgebend,
-da GA 2 grösser
-
-4
-
-711.61
-Abb. 4. höhenmässig gestaffelte Baukörper
-5 Geschosse auf
-3 Geschosse auf
-2 Geschosse auf
-
-12 m Länge
-24 m Länge
-36 m Länge
-
-Einzuhalten ist der jeweils sich ergehende grösste Abstand
-
-Grenzabstand GA 1
-massgebende Geschosszahl 2 G
-massgebende Gebäudelänge 12 m
-GA 1 gemäss Tabelle 3,25 m
-
-Grenzabstand GA 2
-massgebende Geschosszahl 2 G
-massgebende Gebäudelänge 36 m
-GA 2 gemäss Tabelle 6,00 m
-
-Grenzabstand GA 3
-Grenzabstand GA 4
-massgebende Geschosszahl 3 G
-massgebende Geschosszahl 5 G
-massgebende Gebäudelänge 24 m
-massgebende Gebäudelänge 12 m
-GA 3 gemäss Tabelle 6,60 m*
-GA 4 gemäss Tabelle 7,20 m*
-* für Teillängen massgebend, da jeweils grösser als GA 2 respektiv GA 3
+Figur 5 Attikageschosse
 
 5
 
 711.61
-Anhang III
-Ausnützungsziffer
-1. Anrechenbare Landfläche (§ 34 Abs. 1)
-Bei der Berechnung der Ausnützungsziffer wird als anrechenbare Landfläche
-1. eingerechnet:
-Grundstückfläche in der Bauzone mit Ausnahme der Flächen unter 2.,
-insbesondere :
-•
 
-Grundstückteil im Baulinienabstand sowie innerhalb des gesetzlichen Abstandes entlang öffentlichen Strassen, Plätzen und öffentlichen Wasserläufen
-•
-Grundstückteil im Waldabstand
-•
-private Zugangswege, Plätze und Zufahrten ohne öffentlichen
-Charakter
-2. nicht eingerechnet:
-•
-•
-•
-•
-•
+Figur 6 Fassadenhöhe
 
-private, der Erschliessung dienende Fahrbahnen, Zufahrts- und
-Trottoirflächen, welche auch der Öffentlichkeit offen stehen
-projektierte Verkehrsanlagen, sofern sie in einem Nutzungsplan
-enthalten sind oder das Verfahren für die Aufnahme in den Plan
-eingeleitet ist
-Grundstückflächen, die in einer Zone für öffentliche Bauten und
-Anlagen liegen
-Wald
-öffentliche Gewässer, die im Grundbuchplan als solche ausgeschieden sind.
+6
 
-2. Anrechenbare Bruttogeschossfläche (§ 34 Abs. 3)
-1. Bei der Berechnung der Ausnützungsziffer werden als Bruttogeschossfläche folgende Flächen inklusive Wandquerschnitte voll angerechnet:
-alle Flächen von Geschossen, welche an die Geschosszahl angerechnet
-werden, abzüglich Wintergärten, offene Erdgeschosshallen, überdeckte offene Dachterrassen sowie offene ein- und vorspringende Balkone.
-2. Aufgrund detaillierter Abklärungen können bei Mehrfamilienhäusern
-und Wohnsiedlungen folgende Flächen abgezogen werden:
-Allgemein zugängliche oder öffentliche Räume, wie:
-•
-Gemeinschafts-Bastelräume
-•
-Spiel- und Freizeiträume
-•
-Kindergartenräume.
+711.61
+
+Figur 7 Gesamthöhe
+
+7
+
+711.61
+
+Figur 8 Gebäudelänge und Gebäudebreite
+
+8
+
+711.61
+
+Figur 9 Unterirdische Bauten, Unterniveaubauten
+
+9
+
+711.61
+
+Figur 10 Fassadenflucht und Fassadenlinie
+
+10
+
+711.61
+
+Figur 11 Vorspringende Gebäudeteile (Grundriss und Schnitt)
+
+11
+
+711.61
+
+Figur 12 Abstände und Abstandsbereiche
+
+12
+
+711.61
+
+Figur 13 Bebaubarer Bereich und Baubereich
+
+13
+
+711.61
+
+Figur 14 Anrechenbare Grundstücksfläche
+
+14
+
+711.61
+
+Figur 15 Überbauungsziffer
+
+15
+
+711.61
+
+Figur 16 Geschossflächenziffer
+
+16
+
+711.61
+
+Figur 17 Baumassenziffer
+
+17
+
+711.61
+
+Figur 18 Terrainauffüllungen und Abgrabungen entlang öffentlicher Strassen
+
+Figur 19 Ausfahrten von Garagen und Vorplätzen auf öffentliche Strassen und
+Plätze
+
+18
+
+711.61
+
+Figur 20 Lichte Höhe
+
+Figur 21 Terrainauffüllungen und Abgrabungen entlang benachbarter Liegenschaften
+
+19
+
+711.61
+
+Figur 22 Dachaufbauten und -einschnitte
+
+20
+
+711.61
+Anhang II1)
+Grenz- und Gebäudeabstände
+Grenzabstand: Gegenüber der Nachbargrenze sind in Abhängigkeit von
+der Anzahl Vollgeschosse und der Gebäudelänge bzw. –breite die Grenzabstände gemäss nachstehender Tabelle einzuhalten (für Industrie- und
+Gewerbebauten vgl. § 24 KBV).
+Grenzabstände A (pro Fassade) bei
+
+Gebäudelänge
+bzw. -breite
+m
+bis 11.99
+ab 12.00
+ab 13.00
+ab 14.00
+ab 15.00
+ab 16.00
+ab 17.00
+ab 18.00
+ab 19.00
+ab 20.00
+ab 21.00
+ab 22.00
+ab 23.00
+ab 24.00
+ab 25.00
+ab 26.00
+ab 27.00
+ab 28.00
+ab 29.00
+ab 30.00
+ab 31.00
+ab 32.00
+ab 33.00
+ab 34.00
+
+1 VG
+m
+2.00
+2.25
+2.25
+2.50
+2.50
+2.75
+2.75
+3.00
+3.00
+3.00
+3.00
+3.00
+3.00
+3.00
+3.00
+3.00
+3.00
+3.00
+3.00
+3.00
+3.00
+3.00
+3.00
+3.00
+
+VG = Vollgeschosse
+1
+
+)
+
+2 VG
+m
+3.00
+3.25
+3.25
+3.50
+3.50
+3.75
+3.75
+4.00
+4.00
+4.25
+4.25
+4.50
+4.50
+4.75
+4.75
+5.00
+5.00
+5.25
+5.25
+5.50
+5.50
+5.75
+5.75
+6.00
+
+3 VG
+m
+4.00
+4.20
+4.40
+4.60
+4.80
+5.00
+5.20
+5.40
+5.60
+5.80
+6.00
+6.20
+6.40
+6.60
+6.80
+7.00
+7.20
+7.40
+7.60
+7.80
+8.00
+8.20
+8.40
+8.60
+
+4 VG
+m
+5.50
+5.70
+5.90
+6.10
+6.30
+6.50
+6.70
+6.90
+7.10
+7.30
+7.50
+7.70
+7.90
+8.10
+8.30
+8.50
+8.70
+8.90
+9.10
+9.30
+9.50
+9.70
+9.90
+10.10
+
+5 VG
+m
+7.00
+7.20
+7.40
+7.60
+7.80
+8.00
+8.20
+8.40
+8.60
+8.80
+9.00
+9.20
+9.40
+9.60
+9.80
+10.00
+10.20
+10.40
+10.60
+10.80
+11.00
+11.20
+11.40
+11.60
+
+6 VG
+m
+8.50
+8.70
+8.90
+9.10
+9.30
+9.50
+9.70
+9.90
+10.10
+10.30
+10.50
+10.70
+10.90
+11.10
+11.30
+11.50
+11.70
+11.90
+12.10
+12.30
+12.50
+12.70
+12.90
+13.10
+
+GA = Grenzabstand
+
+Anhang II Fassung vom 5. September 2012.
+
 1
 
 711.61
-3. Transport von Überbauungs und Ausnützungsziffer
-(§ 38)
-
-Grundstück
-Nr. 1
-AZ = 0,3
-
-Grundstück
-Nr. 2
-AZ = 0,3
-
-Auf dem Grundstück Nr. 1 soll ein Gebäude mit einer Bruttogeschossfläche
-von 320 m2 errichtet werden:
-Grundstück Nr. 1:
-
-anrechenbare Landfläche
-Ausnützungsziffer (AZ)
-erlaubte Bruttogeschossfläche
-Übernutzung
-(entspricht einer AZ von
-
-800 m2
-0,3
-240 m2
-320-240 = 80 m2
-0,4)
-
-Um die Übernutzung auszugleichen, wird das benachbarte Grundstück
-Nr. 2 in die Berechnung der AZ einbezogen:
-Grundstück Nr. 2:
-
-anrechenbare Landfläche
-Ausnützungsziffer (AZ)
-erlaubte Bruttogeschossfläche
-Abzug der Übernutzung
-von Grundstück Nr. 1
-neu: erlaubte Bruttogeschossfläche
-neu: angepasste AZ
-
-1000 m2
-0,3
-300 m2
-–80 m2
-220 m2
-0,22
-
-Die angepassten Ausnützungsziffern werden im Grundbuch angemerkt. Es
-ergibt sich nach der Mutation im Grundbuch folgender Zustand:
-
-Grundstück
-Nr. 1
-AZ = 0,4
-
-2
-
-Grundstück
-Nr. 2
-AZ = 0,22
-
-711.61
-Anhang IV (Stand 1. Januar 2008)
+Anhang III1)
 Richtwerte für Abstellplätze für
 Motorfahrzeuge (§ 42)
 Art der Nutzung
@@ -2038,16 +3742,17 @@ Kiosk
 Papeterie
 Buchhandlung
 Haushaltsgeschäft, Eisenwaren
-Uhren, Schmuck
-Möbel
-Fachmärkte
+1
+
+)
 
 Bezugseinheit
-(Bruttogeschossfläche BGF)
-Pro 100 m2 BGF
-oder pro Wohnung
-Pro 100 m2 BGF
-Pro 100 m2 BGF
+(Geschossfläche
+GF)
+Pro 100 m2 GF oder
+pro Wohnung
+Pro 100 m2 GF
+Pro 100 m2 GF
 
 Parkfelder
 Angebot
@@ -2061,13 +3766,13 @@ Kunden
 0,2
 0,01
 
-Pro 100 m2 BGF
+Pro 100 m2 GF
 
 2,0
 
 1,0
 
-Pro 100 m2 BGF
+Pro 100 m2 GF
 
 2,0
 
@@ -2086,12 +3791,17 @@ Pro 100 m2 VF
 
 3,5
 
+Anhang III Fassung vom 5. September 2012.
+
 1
 
 711.61
 
 Art der Nutzung
 
+Uhren, Schmuck
+Möbel
+Fachmärkte
 Gastbetriebe
 Hotel
 Jugendherberge
@@ -2114,17 +3824,28 @@ Bahnhofstationen u.a.
 2
 
 Bezugseinheit
-(Bruttogeschossfläche BGF)
+(Geschossfläche
+GF)
+
 Pro Bett
 Pro Bett
 Pro Sitzplatz
 Pro Bett
 Pro Bett
+Pro Sitzplatz
+Pro Sitzplatz
+Pro 100 m2 Fläche
+Pro 100 m2 Fläche
+Pro Sitzplatz bzw.
+pro 100 m2 Tanzfläche
+Pro Besucherplatz
+Pro 100 m2 Fläche
 
 Parkfelder
 Angebot
 Personal Besucher,
 Kunden
+
 0,5
 0,1
 0,2
@@ -2133,22 +3854,14 @@ Kunden
 
 0,5
 0,3
-
-Pro Sitzplatz
 0,2
-Pro Sitzplatz
 0,2
-Pro 100 m2 Fläche
 1,0
-Pro 100 m2 Fläche
 1,0
-Pro Sitzplatz bzw.
-pro 100 m2 Tanzflä0,3
-che
-Pro Besucherpark0,1
-platz
-Pro 100 m2 Fläche
+0,3
 0,1
+0,1
+
 Siehe SN 640281 «Parkieren, Angebot an
 Parkfeldern für Personenwagen» erhältlich
 beim Schweizerischen Verband der Strassenund Verkehrsfachleute VSS, Seefeldstrasse 9,
@@ -2156,42 +3869,21 @@ beim Schweizerischen Verband der Strassenund Verkehrsfachleute VSS, Seefeldstras
 geregelt.
 
 711.61
-Anhang V
-Abstände von öffentlichen
-Verkehrsanlagen, Zufahrt und Ausfahrt
-Abb. 1: Terrainauffüllungen und Abgrabungen entlang öffentlichen Strassen (§ 49 Abs. 3)
-
-Abb. 2: Ausfahrten von Garagen und Vorplätzen auf öffentliche Strassen
-und Plätze (§ 53 Abs. 4)
-
-1
-
-711.61
-Anhang VI
-Terrainauffüllungen und Abgrabungen
-entlang benachbarter Liegenschaften
-(§ 62)
-
-1
-
-711.61
-Anhang VII
-Dachaufbauten und -einschnitte (§ 64)
-
-1
-
-711.61
-Anhang VIII
+Anhang IV1)
 Hinweise auf andere Gesetze und
 Verordnungen des öffentlichen Rechts
 und des Privatrechts
 
 § 3 Abs. 2/22 Abs. 6 (unterirdische Bauten)
-Art. 685 ZGB
-Bei Grabungen und Bauten darf der Eigentümer die nachbarlichen Grundstücke nicht dadurch schädigen, dass er ihr Erdreich in Bewegung bringt
-oder gefährdet oder vorhandene Vorrichtungen beeinträchtigt.
+Art. 685 ZGB2)
+1
+Bei Grabungen und Bauten darf der Eigentümer die nachbarlichen
+Grundstücke nicht dadurch schädigen, dass er ihr Erdreich in Bewegung
+bringt oder gefährdet oder vorhandene Vorrichtungen beeinträchtigt.
+2
 Auf Bauten, die den Vorschriften des Nachbarrechtes zuwiderlaufen, finden die Bestimmungen betreffend überragende Bauten Anwendung.
-§ 253 EG ZGB
+§ 253 EG ZGB3)
+1
 Anlagen, die auf die Umgebung einen schädigenden Einfluss ausüben,
 dürfen vorbehältlich der Bestimmungen der Baugesetzgebung nur in einem Abstand von wenigstens 2 m von der Grenze errichtet werden. Der
 Eigentümer hat überdies auf seinem Grundstück die notwendigen Vorkehren zur Vermeidung von Schaden zu treffen.
@@ -2200,110 +3892,138 @@ Eigentümer hat überdies auf seinem Grundstück die notwendigen Vorkehren zur V
 Wenn der Eigentümer sein Grundstück als Weide benützt, so hat er zum
 Schutze der Nachbargrundstücke die erforderlichen Einfriedigungen zu
 erstellen und zu unterhalten.
-Den Strassen, Wegen und Fusswegen entlang darf ein Grundstück mit Stacheldraht oder andern Einrichtungen nur eingefriedet werden, wenn die
-Einzäunung auf der Strassenseite so abgeschirmt wird, dass Menschen und
-Tiere sich nicht verletzen können. Diese Bestimmung ist auf Berggebiete
-nicht anwendbar.
-Mangels gegenteiliger Vereinbarung dürfen neue Einfriedigungen, die auf
-der Grundstückgrenze oder in einem Abstand von weniger als 3 m von der
-Grenze entfernt stehen, eine Höhe von höchstens 2 m erreichen. Der Regierungsrat kann im Interesse der Verkehrssicherheit über den Abstand
+2
+Den Strassen, Wegen und Fusswegen entlang darf ein Grundstück mit
+Stacheldraht oder andern Einrichtungen nur eingefriedet werden, wenn
+die Einzäunung auf der Strassenseite so abgeschirmt wird, dass Menschen
+und Tiere sich nicht verletzen können. Diese Bestimmung ist auf Berggebiete nicht anwendbar.
+3
+Mangels gegenteiliger Vereinbarung dürfen neue Einfriedigungen, die
+auf der Grundstückgrenze oder in einem Abstand von weniger als 3 m von
+der Grenze entfernt stehen, eine Höhe von höchstens 2 m erreichen. Der
+Regierungsrat kann im Interesse der Verkehrssicherheit über den Abstand
 von Bäumen und Sträuchern sowie über die zulässige Höhe von Einfriedigungen längs öffentlichen Strassen besondere Vorschriften aufstellen.
-Die besonderen strassenpolizeilichen Vorschriften bleiben vorbehalten.
-(Für Einfriedigungen und Stützmauern längs öffentlichen Strassen vgl. § 49
-der kantonalen Bauverordnung.)
+1
+
+1)
+2)
+3)
+
+Anhang IV Fassung vom 5. September 2012.
+SR 210.
+BGS 211.1.
 
 1
 
 711.61
+4
+Die besonderen strassenpolizeilichen Vorschriften bleiben vorbehalten.
+(Für Einfriedigungen und Stützmauern längs öffentlichen Strassen vgl. § 49
+der kantonalen Bauverordnung.)
+
 § 3 Abs. 2 (Skiliftanlagen und Luftseilbahnen)
 Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen
 und Skilifte vom 15. Oktober 19511)
-§ 61 (Verbot übermässiger Einwirkungen)
-Art. 684 ZGB
-Jedermann ist verpflichtet, bei der Ausübung seines Eigentums, wie namentlich bei dem Betrieb eines Gewerbes auf seinem Grundstück, sich aller
-übermässigen Einwirkungen auf das Eigentum der Nachbarn zu enthalten.
-Verboten sind insbesondere alle schädlichen und nach Lage und Beschaffenheit der Grundstücke oder nach Ortsgebrauch nicht gerechtfertigten
-Einwirkungen durch Rauch oder Russ, lästige Dünste, Lärm oder Erschütterung.
+§ 61 …2)
+
 § 66 (Benützung fremden Eigentums)
 § 259 EG ZGB
 Der Eigentümer muss sich das Betreten oder die vorübergehende Benützung seines Bodens gefallen lassen, wenn der Nachbar dieses Recht unbedingt in Anspruch nehmen muss, um ein Gebäude zu errichten oder zu
 unterhalten, an der Grenze gelegene Brunnen, Dünger-, Jauche- und Abtrittgruben und ähnliche Anlagen zu reinigen oder wieder herzustellen,
 Grenzmauern instand zu steIlen und an der Grenze stehende Grünhecken
 zuzuschneiden.
+2
 Der Nachbar, der von diesem Rechte Gebrauch machen will, hat den Eigentümer vorzeitig zu benachrichtigen.
+3
 Er haftet ihm für allen Schaden.
-Im Streitfall entscheidet der Amtsgerichtspräsident über den Bestand des
-Rechts.
-
+4
+…3)
 1
 
-)
+1)
+2)
+3)
 
 2
 
 BGS 738.1.
+Angepasst am 5. September 2012.
+Angepasst am 5. September 2012.
 
 711.61
 Allgemeine Hinweise
-Bauten an öffentlichen Gewässern
-Gesetz über die Rechte am Wasser vom 27. September 1959
-§ 42.
+Bauten an öffentlichen Gewässern1)
+Gesetz über Wasser, Boden und Abfall (GWBA) vom 4. März 20092)
+§ 25
+Bauverbot
 1
-Neubauten und Umbauten müssen von Flüssen und Seen mindestens 10
-m und von öffentlichen Bächen mindestens 4 m entfernt sein. Der Regierungsrat kann für bestimmte Bäche oder Bachstrecken den Bauabstand bis
-auf 8 m erhöhen.
+Sofern Baulinien oder Schutzzonen nichts anderes vorsehen, besteht für
+Bauten und Anlagen innerhalb der Bauzone in und entlang von Gewässern
+ein Bauverbot in einer Breite von
+a) 5 Metern bei Kanälen;
+b) 7 Metern bei Bächen;
+c) 12 Metern bei der Dünnern, Lüssel, Lützel, Oesch und dem Russbach;
+d) 15 Metern bei Flüssen und Seen.
 2
-Der Abstand ist bei vermessenen Gewässern von der Grenze des öffentlichen Eigentums und bei nicht vermessenen Gewässern von der Uferlinie
-des mittleren Wasserstandes aus zu messen. Bei der Emme gilt die Vorlandzone als Flussgebiet.
-3
-Erlasse über den Natur- und Heimatschutz mit weitergehenden Vorschriften bleiben vorbehalten.
-4
-In besonderen Fällen kann die zuständige Behörde unter sichernden Auflagen und Bedingungen die Unterschreitung des vorgeschriebenen Bauabstandes bewilligen.
+Ausserhalb der Bauzone beträgt der minimale Bauabstand 10 Meter bei
+Kanälen, 15 Meter bei Bächen sowie 30 Meter bei Flüssen und Seen. Wo
+landwirtschaftlich genutzte Flächen an Gewässer anstossen, dürfen unbefestigte Flurwege bis zu einem Drittel des Abstands errichtet werden.
 Tret- und Radwenderecht (§ 35 PBG)
 § 260 EG ZGB
-Wo das Tret- oder das Radwenderecht in Geltung steht, ist der Berechtigte
-befugt, auf das Grundstück seines Nachbarn so weit hinauszutreten oder
-hinauszufahren, als zur Ausübung des Rechtes erforderlich ist und dadurch
-die Kulturen des Nachbarn nicht wesentlich Schaden leiden. Für den Traktorenbetrieb beschränken sich diese Rechte auf das Pflügen der Grenzfurchen. Für Schaden, der durch übermässige oder ordnungswidrige Ausübung dieses Rechtes entsteht, hat der Berechtigte Ersatz zu leisten.
+1
+Wo das Tret- oder das Radwenderecht in Geltung steht, ist der Berechtigte befugt, auf das Grundstück seines Nachbarn so weit hinauszutreten
+oder hinauszufahren, als zur Ausübung des Rechtes erforderlich ist und
+dadurch die Kulturen des Nachbarn nicht wesentlich Schaden leiden. Für
+den Traktorenbetrieb beschränken sich diese Rechte auf das Pflügen der
+Grenzfurchen. Für Schaden, der durch übermässige oder ordnungswidrige
+Ausübung dieses Rechtes entsteht, hat der Berechtigte Ersatz zu leisten.
+2
+…
+3
 Der Kantonsrat kann das Tret- und Radwenderecht einzeln oder zusammen längs der Strassen I. und II. Klasse aufheben.
 Anpflanzungen
 § 255 EG ZGB
+1
 Für Bäume, ausgenommen Spalierbäume, muss in städtischen Verhältnissen ein Abstand von mindestens 2 m, in ländlichen Verhältnissen von mindestens 3 m von der Grundstückgrenze und von öffentlichen Strassen eingehalten werden.
+2
 Bei Zuwiderhandlung kann innert 3 Jahren die Wegschaffung der Bäume
 verlangt werden.
 § 256 EG ZGB
-Mangels abweichender Vereinbarung ist bei Neuanpflanzungen von Waldungen von dem offenen Lande des Nachbarn ein Abstand von wenigstens
-5 m und, wenn die Anpflanzungen auf der Südseite geschehen, von wenigstens 9 m zu beachten.
+Mangels abweichender Vereinbarung ist bei Neuanpflanzungen von
+Waldungen von dem offenen Lande des Nachbarn ein Abstand von we-
+
+1
+
+1
+
+)
+
+2)
+
+Angepasst am 5. September 2012.
+712.15.
 
 3
 
 711.61
+nigstens 5 m und, wenn die Anpflanzungen auf der Südseite geschehen,
+von wenigstens 9 m zu beachten.
+2
 Die nämlichen Bestimmungen gelten für Waldungen, die an öffentlichen
 Strassen angelegt werden.
-Bei der Wiederverjüngung bestehender Waldungen, die in geringeren als
+3
+Bei der Wiederverjüngung bestehender Waldungen, die in geringern als
 den in Absatz 1 angegebenen Abständen angelegt sind, muss bei Anpflanzungen der bisherige Abstand, in allen Fällen jedoch ein solcher von wenigstens 2 m und, wo Wald an Wald grenzt, von wenigstens 1 m von der
 Grenze beachtet werden.
 § 257 EG ZGB
-1
 Bei Strassen I. und II. Klasse können die Eigentümer angrenzender, bereits bestehender Waldungen durch das Bau- und Justizdepartement verpflichtet werden, im Rahmen der in § 256 genannten Abstände für eine
 angemessene Durchlichtung zu sorgen, soweit dies im Interesse der Verkehrssicherheit oder des Strassenunterhaltes notwendig ist. Zuständig zur
 Anordnung ist bei Kantonsstrassen das Bau-und Justizdepartement und
-bei Gemeindestrassen der Gemeinderat.1)
+bei Gemeindestrassen der Gemeinderat.
 2
 Der Strasseneigentümer hat für allfälligen Schaden eine Entschädigung
 zu entrichten, die mangels Einigung im Schätzungsverfahren festgelegt
-wird.2)
-
+wird.
 1
 
-)
-
-2
-
-)
-
 4
-
-§ 257 Absatz 1 Fassung vom 20. Mai 1979. Satz 1 mit den Ergänzungen des
-§ 8 DelG vom 5. April 1981; GS 88, 683.
-§ 257 Absatz 2 Fassung vom 20. Mai 1979.
