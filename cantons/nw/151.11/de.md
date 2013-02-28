@@ -3,98 +3,126 @@ jurisdiction: "NW"
 number: "151.11"
 title: "Reglement über die Geschäftsordnung des Landrates"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/68111/de"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/68118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13281"
 format: "pdf"
 ---
 
-151.11 Reglement über die Geschäftsordnung des Landrates (Landratsreglement)
-vom 16. September 1998 1
-Der Landrat von Nidwalden,
-gestützt auf Art. 60 Abs. 3 der Kantonsverfassung sowie in Ausführung von Art. 60 des Gesetzes vom 4. Februar 1998
-über die Organisation und das Verfahren des Landrates (Landratsgesetz) 2 ,
-beschliesst:
+151.11
+Reglement
+über die Geschäftsordnung des Landrates
+(Landratsreglement, LRR)11
+vom 16. September 19981
+
+De r Landrat vo n Nid wa ld en,
+gestützt auf Art. 60 Abs. 3 der Kantonsverfassung sowie in Ausführung
+von Art. 60 des Gesetzes vom 4. Februar 1998 über die Organisation
+und das Verfahren des Landrates (Landratsgesetz)2,
+b e sch li e s st:
 I.
 
 ALLGEMEINE BESTIMMUNGEN
 
-§ 1
+§1
 
 Register der Interessenbindungen
 
-1 Das Landratssekretariat erstellt aufgrund der Angaben der Ratsmitglieder ein öffentliches Register der
-Interessenbindungen.
-2 Das Landratsbüro wacht über die Einhaltung der Offenlegungspflichten.
+Das Landratssekretariat erstellt aufgrund der Angaben der Ratsmitglieder ein öffentliches Register der Interessenbindungen.
+1
+
+Das Landratsbüro wacht über die Einhaltung der Offenlegungspflichten.
+2
 
 § 1a
 
-Verzeichnis der hängigen Geschäfte 8
+Verzeichnis der hängigen Geschäfte8
 
-1 Das Landratssekretariat führt ein Verzeichnis der beim Landrat hängigen Sachgeschäfte.
-2 Dieses Verzeichnis wird den Mitgliedern des Landrates mindestens halbjährlich zugestellt.
+Das Landratssekretariat führt ein Verzeichnis der beim Landrat hängigen Sachgeschäfte.
+1
 
-§ 2
+Dieses Verzeichnis wird den Mitgliedern des Landrates mindestens
+halbjährlich zugestellt.
+2
+
+§2
 
 Inpflichtnahme
 1. zu Beginn der Amtsdauer
 
-1 Das älteste Landratsmitglied nimmt den erstmals gewählten Landratsmitgliedern den Amtseid oder das Handgelübde
+Das älteste Landratsmitglied nimmt den erstmals gewählten Landratsmitgliedern den Amtseid oder das Handgelübde ab.
+1
 
-ab.
-2 Das Verfahren richtet sich nach der Gesetzgebung über Amtseid und Handgelübde 3 .
-3 Wer den Amtseid oder das Handgelübde verweigert, darf an den Verhandlungen nicht teilnehmen.
+Das Verfahren richtet sich nach der Gesetzgebung über Amtseid und
+Handgelübde3.
+2
 
-§ 3
+Wer den Amtseid oder das Handgelübde verweigert, darf an den
+Verhandlungen nicht teilnehmen.
+3
+
+Stand: 1. März 2013
+
+1
+
+151.11
+§3
+
+Landratsreglement, LRR
 
 2. während der Amtsdauer
 
-Mitglieder, die bei der Inpflichtnahme zu Beginn der Amtsdauer abwesend sind oder während der Amtsdauer neu in den
-Landrat eintreten, werden zu Beginn der ersten Landratssitzung, an welcher sie teilnehmen, durch das
-Landratspräsidium in Pflicht genommen.
-§ 4
+Mitglieder, die bei der Inpflichtnahme zu Beginn der Amtsdauer abwesend sind oder während der Amtsdauer neu in den Landrat eintreten,
+werden zu Beginn der ersten Landratssitzung, an welcher sie teilnehmen, durch das Landratspräsidium in Pflicht genommen.
+§4
 
 Teilnahmepflicht
 
-Die Landratsmitglieder sind verpflichtet, an den Sitzungen des Landrates und der Kommissionen, denen sie angehören,
-teilzunehmen.
-§ 5
+Die Landratsmitglieder sind verpflichtet, an den Sitzungen des Landrates und der Kommissionen, denen sie angehören, teilzunehmen.
+§5
 
 Stimmfreiheit
 
-1 Die Landratsmitglieder stimmen ohne Instruktion.
-2 Sie können nicht zur Stimmabgabe verhalten werden.
+1
 
-§ 6
+Die Landratsmitglieder stimmen ohne Instruktion.
+
+2
+
+Sie können nicht zur Stimmabgabe verhalten werden.
+
+§6
 
 Ratswürde
 
-1 Das Landratspräsidium ermahnt Ratsmitglieder mündlich oder schriftlich zur Ordnung, die:
+Das Landratspräsidium ermahnt Ratsmitglieder mündlich oder schriftlich zur Ordnung, die:
+1. Vorschriften der Landratsgesetzgebung missachten;
+2. durch ihre Äusserungen oder ihr Verhalten die Würde des Rates,
+einzelner Mitglieder, anderer Behörden oder von Mitbürgerinnen
+beziehungsweise Mitbürgern verletzen;
+3. aus ihrem Amt für sich oder für andere einen privaten Vorteil zu
+erlangen suchen.
+1
 
-1.
+Das Landratspräsidium kann einem Mitglied des Landrates im Wiederholungsfall oder bei schwerem Verstoss eine Rüge erteilen.
+2
 
-Vorschriften der Landratsgesetzgebung missachten;
-
-2.
-
-durch ihre Äusserungen oder ihr Verhalten die Würde des Rates, einzelner Mitglieder, anderer Behörden oder von
-Mitbürgerinnen beziehungsweise Mitbürgern verletzen;
-
-3.
-
-aus ihrem Amt für sich oder für andere einen privaten Vorteil zu erlangen suchen.
-
-2 Das Landratspräsidium kann einem Mitglied des Landrates im Wiederholungsfall oder bei schwerem Verstoss eine
-Rüge erteilen.
-
-§ 7
+§7
 
 Unterzeichnung der Erlasse und Akten
 
-1 Die vom Landrat verabschiedeten Erlasse und Beschlüsse sowie das Protokoll sind vom Landratspräsidium und vom
-Landratssekretariat zu unterzeichnen.
+Die vom Landrat verabschiedeten Erlasse und Beschlüsse sowie das
+Protokoll sind vom Landratspräsidium und vom Landratssekretariat zu
+unterzeichnen.
+1
 
-2 Die vom Landrat ausgehenden weiteren Akten werden in der Regel nur vom Landratssekretariat unterzeichnet.
+Die vom Landrat ausgehenden weiteren Akten werden in der Regel
+nur vom Landratssekretariat unterzeichnet.
+2
+
+2
+
+Landratsreglement, LRR
 
 II.
 
@@ -104,60 +132,72 @@ A.
 
 Landratsbüro und Landratspräsidium
 
-§ 8
+§8
 
-Wahl des Landratsbüros 9
+Wahl des Landratsbüros9
 
-1 In der konstituierenden Sitzung erfolgt die Wahl des Landratsbüros im Anschluss an die Inpflichtnahme.
-2 Während der Legislaturperiode erfolgt die Wahl des Landratsbüros am Ende der letzten Sitzung vor der
-Sommerpause.
-3 Die Wahl des Präsidiums und der Vizepräsidien hat derart zu erfolgen, dass alle Fraktionen entsprechend ihrer
-Grösse innerhalb von zwei Legislaturperioden für das Präsidium berücksichtigt werden.
+151.11
 
-§ 9
+In der konstituierenden Sitzung erfolgt die Wahl des Landratsbüros
+im Anschluss an die Inpflichtnahme.
+1
+
+Während der Legislaturperiode erfolgt die Wahl des Landratsbüros
+am Ende der letzten Sitzung vor der Sommerpause.
+2
+
+Die Wahl des Präsidiums und der Vizepräsidien hat derart zu erfolgen, dass alle Fraktionen entsprechend ihrer Grösse innerhalb von zwei
+Legislaturperioden für das Präsidium berücksichtigt werden.
+3
+
+§9
 
 Landratspräsidium
 1. Aufgaben und Befugnisse
 
-Das Landratspräsidium hat neben den Hauptaufgaben gemäss Art. 17 des Landratsgesetzes 2 insbesondere die
-folgenden Aufgaben und Befugnisse:
-1.
-
-Einberufung von Medienkonferenzen;
-
-2.
-
-Überwachung der Befolgung der Vorschriften der Landratsgesetzgebung;
-
-3.
-
-Überwachung der Einhaltung der Tagesordnung;
-
-4.
-
-Überwachung der beförderlichen Behandlung der Geschäfte, insbesondere auch jener, die an den Regierungsrat
-oder an eine Kommission überwiesen worden sind.
-
+Das Landratspräsidium hat neben den Hauptaufgaben gemäss Art. 17
+des Landratsgesetzes2 insbesondere die folgenden Aufgaben und Befugnisse:
+1. Einberufung von Medienkonferenzen;
+2. Überwachung der Befolgung der Vorschriften der Landratsgesetzgebung;
+3. Überwachung der Einhaltung der Tagesordnung;
+4. Überwachung der beförderlichen Behandlung der Geschäfte, insbesondere auch jener, die an den Regierungsrat oder an eine
+Kommission überwiesen worden sind.
 § 10
 
-2. Stellvertretung 9
+2. Stellvertretung9
 
-1 Ist das Landratspräsidium verhindert, wird es durch das erste Vizepräsidium und bei dessen Verhinderung durch das
-zweite Vizepräsidium vertreten.
-2 Dasselbe gilt, wenn sich das Landratspräsidium an der Beratung beteiligen will.
+Ist das Landratspräsidium verhindert, wird es durch das erste Vizepräsidium und bei dessen Verhinderung durch das zweite Vizepräsidium
+vertreten.
+1
+
+Dasselbe gilt, wenn sich das Landratspräsidium an der Beratung
+beteiligen will.
+2
 
 § 11
 
 Stimmenzählende
 
-1 Die Stimmenzählenden ermitteln das Ergebnis der Abstimmungen und Wahlen; das Präsidium gibt das
-Gesamtergebnis bekannt.
-2 Als Stimmenzählende amtieren die Mitglieder des Landratsbüros, die diesem nicht als Präsidium oder Vizepräsidium
+Die Stimmenzählenden ermitteln das Ergebnis der Abstimmungen
+und Wahlen; das Präsidium gibt das Gesamtergebnis bekannt.
+1
 
-angehören. 9
-3 Das Landratspräsidium bezeichnet aus deren Mitte zwei Stimmenzählende für die Dauer eines Jahres sowie den
+Stand: 1. März 2013
 
-Ersatz bei Verhinderung oder Ausstand einer Stimmenzählerin oder eines Stimmenzählers. 9
+3
+
+151.11
+
+Landratsreglement, LRR
+
+Als Stimmenzählende amtieren die Mitglieder des Landratsbüros, die
+diesem nicht als Präsidium oder Vizepräsidium angehören.9
+2
+
+Das Landratspräsidium bezeichnet aus deren Mitte zwei Stimmenzählende für die Dauer eines Jahres sowie den Ersatz bei Verhinderung
+oder Ausstand einer Stimmenzählerin oder eines Stimmenzählers.9
+3
+
 B.
 § 12
 
@@ -165,68 +205,69 @@ Mitglieder des Landrates
 Informationsrechte
 1. Anspruch auf Unterlagen
 
-Die Mitglieder des Landrates haben unentgeltlich Anspruch auf die Geschäftsunterlagen sowie die kantonalen
-Veröffentlichungen, soweit sie zur Ausübung des Amtes erforderlich sind.
+Die Mitglieder des Landrates haben unentgeltlich Anspruch auf die Geschäftsunterlagen sowie die kantonalen Veröffentlichungen, soweit sie
+zur Ausübung des Amtes erforderlich sind.
 § 13
 
 2. Anspruch auf Akteneinsicht
 
-1 Jedes Ratsmitglied kann Einsicht nehmen in:
+Jedes Ratsmitglied kann Einsicht nehmen in:
+1. Akten, auf welche die Beratungsunterlagen Bezug nehmen;
+2. Akten, die bei der Vorbereitung von Rechtsetzungs- und Finanzvorlagen in der kantonalen Verwaltung erstellt worden oder bei dieser
+eingegangen sind;
+3. Gutachten, statistische Erhebungen und verwaltungsinterne Untersuchungen über generelle Fragen des Vollzugs in einem bestimmten Aufgabenbereich;
+4. generelle Weisungen über den Vollzug bestimmter Erlasse.
+1
 
-1.
+Die Mitglieder des Landrates und des Regierungsrates sind berechtigt, Protokolle und Akten der landrätlichen Kommissionen einzusehen,
+soweit diese Vorlagen des Landrates betreffen.
+2
 
-Akten, auf welche die Beratungsunterlagen Bezug nehmen;
+Vom Einsichtsrecht ausgeschlossen sind Akten, aus denen die persönliche Stellungnahme einzelner Mitglieder des Regierungsrates zu
+einem bestimmten Geschäft unmittelbar hervorgeht.
+3
 
-2.
-
-Akten, die bei der Vorbereitung von Rechtsetzungs- und Finanzvorlagen in der kantonalen Verwaltung erstellt
-worden oder bei dieser eingegangen sind;
-
-3.
-
-Gutachten, statistische Erhebungen und verwaltungsinterne Untersuchungen über generelle Fragen des Vollzugs in
-einem bestimmten Aufgabenbereich;
-
-4.
-
-generelle Weisungen über den Vollzug bestimmter Erlasse.
-
-2 Die Mitglieder des Landrates und des Regierungsrates sind berechtigt, Protokolle und Akten der landrätlichen
-Kommissionen einzusehen, soweit diese Vorlagen des Landrates betreffen.
-3 Vom Einsichtsrecht ausgeschlossen sind Akten, aus denen die persönliche Stellungnahme einzelner Mitglieder des
-Regierungsrates zu einem bestimmten Geschäft unmittelbar hervorgeht.
-4 Bestehen über den Umfang des Akteneinsichtsrechts Meinungsverschiedenheiten, entscheidet das Landratsbüro
-nach Anhörung des Regierungsrates oder der betreffenden Kommission.
+Bestehen über den Umfang des Akteneinsichtsrechts Meinungsverschiedenheiten, entscheidet das Landratsbüro nach Anhörung des Regierungsrates oder der betreffenden Kommission.
+4
 
 § 14
 
 3. Anspruch auf Auskünfte
 
-1 Jedes Ratsmitglied kann:
+Jedes Ratsmitglied kann:
+1. beim Landratssekretariat, der Staatskanzlei und den Direktionen
+Informationen und einfache Rechtsauskünfte einholen, wenn die
+1
 
-1.
+4
 
-beim Landratssekretariat, der Staatskanzlei und den Direktionen Informationen und einfache Rechtsauskünfte
-einholen, wenn die Auskünfte der Klärung im Zusammenhang mit einem Antrag oder einem parlamentarischen
-Vorstoss dienen;
+Landratsreglement, LRR
 
 2.
 
-bei den zuständigen Amtsvorsteherinnen beziehungsweise Amtsvorstehern mündliche oder schriftliche
-Sachauskünfte über die Verwaltungstätigkeit einholen.
+151.11
 
-2 Über Sachverhalte, die dem Amtsgeheimnis unterstehen, werden keine Auskünfte erteilt; bestehen
-Meinungsverschiedenheiten, entscheidet die zuständige Direktionsvorsteherin beziehungsweise der zuständige
-Direktionsvorsteher.
+Auskünfte der Klärung im Zusammenhang mit einem Antrag oder
+einem parlamentarischen Vorstoss dienen;
+bei den zuständigen Amtsvorsteherinnen beziehungsweise Amtsvorstehern mündliche oder schriftliche Sachauskünfte über die
+Verwaltungstätigkeit einholen.
+
+Über Sachverhalte, die dem Amtsgeheimnis unterstehen, werden
+keine Auskünfte erteilt; bestehen Meinungsverschiedenheiten, entscheidet die zuständige Direktionsvorsteherin beziehungsweise der
+zuständige Direktionsvorsteher.
+2
 
 § 15
 
-Kontaktnahme mit Mitarbeiterinnen und Mitarbeitern 8
+Kontaktnahme mit Mitarbeiterinnen und Mitarbeitern8
 
-1 Der Landrat und seine Kommissionen fordern Dienste und Auskünfte von Mitarbeiterinnen und Mitarbeitern durch
-Vermittlung der zuständigen Direktion an.
-2 Die ständigen Kommissionen können sich bei ihrer Kontrolltätigkeit unmittelbar an Mitarbeiterinnen und Mitarbeiter
-wenden, teilen die Kontaktnahme aber der zuständigen Direktion mit.
+Der Landrat und seine Kommissionen fordern Dienste und Auskünfte
+von Mitarbeiterinnen und Mitarbeitern durch Vermittlung der zuständigen Direktion an.
+1
+
+Die ständigen Kommissionen können sich bei ihrer Kontrolltätigkeit
+unmittelbar an Mitarbeiterinnen und Mitarbeiter wenden, teilen die Kontaktnahme aber der zuständigen Direktion mit.
+2
 
 C.
 § 16
@@ -234,66 +275,61 @@ C.
 Staatskanzlei und Landratssekretariat
 Staatskanzlei
 
-1 Die Staatskanzlei organisiert und koordiniert den Geschäftsverkehr zwischen dem Regierungsrat und dem Landrat.
-2 Die Landschreiberin beziehungsweise der Landschreiber nimmt in der Regel an den Sitzungen des Landratsbüros
-mit beratender Stimme teil.
+Die Staatskanzlei organisiert und koordiniert den Geschäftsverkehr
+zwischen dem Regierungsrat und dem Landrat.
+1
+
+Die Landschreiberin beziehungsweise der Landschreiber nimmt in der
+Regel an den Sitzungen des Landratsbüros mit beratender Stimme teil.
+2
 
 § 17
 
 Landratssekretariat
 1. Aufgaben und Befugnisse
 
-1 Das Landratssekretariat hat neben den Hauptaufgaben gemäss Art. 27 des Landratsgesetzes 2 insbesondere die
+Das Landratssekretariat hat neben den Hauptaufgaben gemäss
+Art. 27 des Landratsgesetzes2 insbesondere die folgenden Aufgaben
+und Befugnisse:
+1. Führung der Sekretariatsarbeiten und der Korrespondenz des
+Landrates;
+2. Protokollführung des Landrates;
+3. Information der Öffentlichkeit in Zusammenarbeit mit dem Landratspräsidium und den Kommissionspräsidien von vorberatenden
+landrätlichen Kommissionen;
+4. Bedienung des Landrates mit den Beratungsunterlagen;
+1
 
-folgenden Aufgaben und Befugnisse:
-1.
+Stand: 1. März 2013
 
-Führung der Sekretariatsarbeiten und der Korrespondenz des Landrates;
+5
 
-2.
+151.11
 
-Protokollführung des Landrates;
-
-3.
-
-Information der Öffentlichkeit in Zusammenarbeit mit dem Landratspräsidium und den Kommissionspräsidien von
-vorberatenden landrätlichen Kommissionen;
-
-4.
-
-Bedienung des Landrates mit den Beratungsunterlagen;
+Landratsreglement, LRR
 
 5.
-
-Erteilung von Rechtsauskünften an Kommissionen des Landrates;
-
 6.
 
-Erteilung von Sach- und einfachen Rechtsauskünften an die Landratsmitglieder oder die Weiterleitung von Anfragen
-an die zuständige Direktion;
-
-7.
-
-Vermittlung von Unterlagen, die der Dokumentation dienen;
-
-8. 8
-
-Besorgung der Sekretariatsarbeiten für das Landratsbüro sowie für die ständigen oder nichtständigen
-Kommissionen.
-
-2 Landrat und Landratspräsidium können dem Landratssekretariat weitere Aufgaben übertragen.
+Erteilung von Rechtsauskünften an Kommissionen des Landrates;
+Erteilung von Sach- und einfachen Rechtsauskünften an die Landratsmitglieder oder die Weiterleitung von Anfragen an die zuständige Direktion;
+7. Vermittlung von Unterlagen, die der Dokumentation dienen;
+8.11 Sicherstellung der Sekretariatsarbeiten für das Landratsbüro sowie
+für die ständigen und nichtständigen Kommissionen; die Landratssekretärin oder der Landratssekretär bezeichnet die zuständige
+Mitarbeiterin oder den zuständigen Mitarbeiter.
+Landrat und Landratspräsidium können dem Landratssekretariat weitere Aufgaben übertragen.
+2
 
 § 18
 
 2. Administration
 
-Für die Administration des Landratssekretariats steht der Landratssekretärin beziehungsweise dem Landratssekretär
-innerhalb der Staatskanzlei das erforderliche Personal zur Verfügung.
+Für die Administration des Landratssekretariats steht der Landratssekretärin beziehungsweise dem Landratssekretär innerhalb der Staatskanzlei das erforderliche Personal zur Verfügung.
 § 19
 
 Weibeldienst
 
 Die Staatskanzlei organisiert den Weibeldienst für den Landrat.
+
 III.
 
 VERFAHREN
@@ -311,19 +347,22 @@ Der Sitzungstag wird durch das Landratspräsidium festgesetzt.
 
 Veröffentlichung und Zustellung der Tagesordnung
 
-1 Die Tagesordnung ist mindestens zwei Wochen vor dem Sitzungstag im Amtsblatt zu veröffentlichen und zusammen
-mit den Beratungsunterlagen den Mitgliedern des Landrates und des Regierungsrates zuzustellen.
-2 In dringenden Fällen kann:
+Die Tagesordnung ist mindestens zwei Wochen vor dem Sitzungstag
+im Amtsblatt zu veröffentlichen und zusammen mit den Beratungsunterlagen den Mitgliedern des Landrates und des Regierungsrates zuzustellen.
+1
 
-1.
+In dringenden Fällen kann:
+1. auf die Veröffentlichung im Amtsblatt verzichtet werden;
+2. die Zustellung an die Mitglieder des Landrates und des Regierungsrates kurzfristig erfolgen.
+2
 
-auf die Veröffentlichung im Amtsblatt verzichtet werden;
+6
 
-2.
-
-die Zustellung an die Mitglieder des Landrates und des Regierungsrates kurzfristig erfolgen.
+Landratsreglement, LRR
 
 § 22
+
+151.11
 
 Anwesenheitskontrolle
 
@@ -333,13 +372,15 @@ Zu Beginn der Sitzung wird durch Namensaufruf die Zahl der anwesenden Mitglieder
 Öffentlichkeit
 1. Grundsatz
 
-Die Verhandlungen des Landrates sind im Rahmen von Art. 31 und 32 des Landratsgesetzes 2 öffentlich.
+Die Verhandlungen des Landrates sind im Rahmen von Art. 31 und 32
+des Landratsgesetzes2 öffentlich.
 § 24
 
 2. Ausnahmen
 
-Über den Antrag auf Aufhebung der Öffentlichkeit wird unter Ausschluss von Vertreterinnen und Vertretern der Medien
-sowie von Zuhörerinnen und Zuhörern beraten und abgestimmt.
+Über den Antrag auf Aufhebung der Öffentlichkeit wird unter Ausschluss
+von Vertreterinnen und Vertretern der Medien sowie von Zuhörerinnen
+und Zuhörern beraten und abgestimmt.
 § 25
 
 Zuhörerinnen und Zuhörer
@@ -350,29 +391,47 @@ Zuhörerinnen und Zuhörer werden zugelassen, soweit ihnen ein besonderer Platz 
 
 2. Wegweisung
 
-1 Zuhörerinnen und Zuhörer, die den Ratsbetrieb stören, sind vom Landratspräsidium zu verwarnen und im
-Wiederholungsfall aus dem Saal zu weisen.
-2 Bei beharrlicher oder organisierter Störung kann das Landratspräsidium alle Zuhörerinnen und Zuhörer wegweisen,
-nötigenfalls unter Einsatz der Kantonspolizei; die Sitzung wird unterbrochen, bis die Anordnung vollzogen ist.
+Zuhörerinnen und Zuhörer, die den Ratsbetrieb stören, sind vom
+Landratspräsidium zu verwarnen und im Wiederholungsfall aus dem
+Saal zu weisen.
+1
+
+Bei beharrlicher oder organisierter Störung kann das Landratspräsidium alle Zuhörerinnen und Zuhörer wegweisen, nötigenfalls unter Einsatz der Kantonspolizei; die Sitzung wird unterbrochen, bis die Anordnung vollzogen ist.
+2
 
 § 27
 
 3. Medienvertreterinnen und -vertreter
 
-1 Medienvertreterinnen und -vertreter erhalten nach Möglichkeit besondere Plätze angewiesen.
-2 Medienvertreterinnen und -vertreter, die regelmässig über die Landratsverhandlungen berichten, erhalten die für die
-Mitglieder des Landrates bestimmten Beratungsunterlagen mit Ausnahme der Vorlagen, die unter Ausschluss der
-Öffentlichkeit behandelt werden.
+Medienvertreterinnen und -vertreter erhalten nach Möglichkeit besondere Plätze angewiesen.
+1
 
+Medienvertreterinnen und -vertreter, die regelmässig über die Landratsverhandlungen berichten, erhalten die für die Mitglieder des Landrates bestimmten Beratungsunterlagen mit Ausnahme der Vorlagen, die
+unter Ausschluss der Öffentlichkeit behandelt werden.
+2
+
+Stand: 1. März 2013
+
+7
+
+151.11
 § 28
+
+Landratsreglement, LRR
 
 Bezug von Beratungsunterlagen durch Dritte
 
-1 Beratungsunterlagen des Landrates können mit Ausnahme der Vorlagen, die unter Ausschluss der Öffentlichkeit
-behandelt werden, bei der Staatskanzlei bezogen werden, soweit sie vorrätig sind; der Bezug ist gebührenpflichtig.
-2 Die Beratungsunterlagen können abonniert werden; Gebühren und Abonnementspreis setzt das Landratsbüro fest.
-Für besonders aufwendige Aktenstücke kann ein die Selbstkosten deckender Zuschlag erhoben werden.
-3 Verweigert das Landratssekretariat die Herausgabe von Akten, entscheidet das Landratsbüro endgültig.
+Beratungsunterlagen des Landrates können mit Ausnahme der Vorlagen, die unter Ausschluss der Öffentlichkeit behandelt werden, bei der
+Staatskanzlei bezogen werden, soweit sie vorrätig sind; der Bezug ist
+gebührenpflichtig.
+1
+
+Die Beratungsunterlagen können abonniert werden; Gebühren und
+Abonnementspreis setzt das Landratsbüro fest. Für besonders aufwendige Aktenstücke kann ein die Selbstkosten deckender Zuschlag erhoben werden.
+2
+
+Verweigert das Landratssekretariat die Herausgabe von Akten, entscheidet das Landratsbüro endgültig.
+3
 
 B.
 
@@ -383,81 +442,125 @@ Eingaben
 Begnadigungsgesuche
 1. Begutachtung
 
-1 Die Justizkommission prüft bei Begnadigungsgesuchen gemäss Art. 48 und 49 des Landratsgesetzes 2 , ob der
+Die Justizkommission prüft bei Begnadigungsgesuchen gemäss Art.
+48 und 49 des Landratsgesetzes2, ob der Landrat zu ihrer Behandlung
+zuständig ist und ob Gründe für eine Begnadigung vorhanden sind; was
+dem Gericht bei der Urteilsausfällung bekannt gewesen ist, kann nicht
+als Grund zur Begnadigung geltend gemacht werden.
+1
 
-Landrat zu ihrer Behandlung zuständig ist und ob Gründe für eine Begnadigung vorhanden sind; was dem Gericht bei
-der Urteilsausfällung bekannt gewesen ist, kann nicht als Grund zur Begnadigung geltend gemacht werden.
-2 Der Antrag der Justizkommission gilt als Hauptantrag.
-3 Die Justizkommission kann vor dem Landrat Bericht und Antrag mündlich ergänzen.
+2
+
+Der Antrag der Justizkommission gilt als Hauptantrag.
+
+Die Justizkommission kann vor dem Landrat Bericht und Antrag
+mündlich ergänzen.
+3
 
 § 30
 
 2. Behandlung, Entscheid
 
-1 Der Landrat entscheidet über einen allfälligen Nichteintretensantrag ohne Diskussion in geheimer Abstimmung durch
-absolutes Mehr.
-2 Wird auf das Begnadigungsgesuch eingetreten, können die Mitglieder des Landrates an die Justizkommission Fragen
-richten und Anträge über Art und Umfang der Begnadigung stellen. Werden mehrere sich ausschliessende Anträge
-gestellt, sind sie in offener Abstimmung einander gegenüberzustellen, wobei jeweils jener Antrag wegfällt, der am
-wenigsten Stimmen auf sich vereinigt.
-3 Der obsiegende Antrag ist dem Hauptantrag der Justizkommission in geheimer Abstimmung gegenüberzustellen; bei
-Stimmengleichheit gilt der für die Gesuchstellerin beziehungsweise den Gesuchsteller mildere Antrag als angenommen.
+Der Landrat entscheidet über einen allfälligen Nichteintretensantrag
+ohne Diskussion in geheimer Abstimmung durch absolutes Mehr.
+1
 
+Wird auf das Begnadigungsgesuch eingetreten, können die Mitglieder des Landrates an die Justizkommission Fragen richten und Anträge
+über Art und Umfang der Begnadigung stellen. Werden mehrere sich
+ausschliessende Anträge gestellt, sind sie in offener Abstimmung einander gegenüberzustellen, wobei jeweils jener Antrag wegfällt, der am
+wenigsten Stimmen auf sich vereinigt.
+2
+
+Der obsiegende Antrag ist dem Hauptantrag der Justizkommission in
+geheimer Abstimmung gegenüberzustellen; bei Stimmengleichheit gilt
+3
+
+8
+
+Landratsreglement, LRR
+
+151.11
+
+der für die Gesuchstellerin beziehungsweise den Gesuchsteller mildere
+Antrag als angenommen.
 § 31
 
 3. Mitteilung
 
-Entscheide des Landrates über Begnadigungsgesuche werden der Gesuchstellerin beziehungsweise dem Gesuchsteller
-in der Form eines Protokollauszuges mitgeteilt.
+Entscheide des Landrates über Begnadigungsgesuche werden der Gesuchstellerin beziehungsweise dem Gesuchsteller in der Form eines
+Protokollauszuges mitgeteilt.
 § 32
 
 Erläuterungsgesuche
 
-1 Erläuterungsgesuche gemäss Art. 50 des Landratsgesetzes 2 sind schriftlich und begründet beim
+Erläuterungsgesuche gemäss Art. 50 des Landratsgesetzes2 sind
+schriftlich und begründet beim Landratssekretariat einzureichen.
+1
 
-Landratssekretariat einzureichen.
-2 Die Justizkommission prüft das Gesuch; der Antrag der Justizkommission gilt als Hauptantrag.
-3 Der Landrat entscheidet nach erfolgter Diskussion; der Entscheid wird der Erstunterzeichnerin beziehungsweise dem
-Erstunterzeichner in der Form eines Protokollauszuges mitgeteilt.
-4 Auf Erläuterungsentscheide ist in der Nidwaldner Gesetzessammlung bei den entsprechenden Erlassen in einer
-Fussnote hinzuweisen.
+Die Justizkommission prüft das Gesuch; der Antrag der Justizkommission gilt als Hauptantrag.
+2
+
+Der Landrat entscheidet nach erfolgter Diskussion; der Entscheid
+wird der Erstunterzeichnerin beziehungsweise dem Erstunterzeichner in
+der Form eines Protokollauszuges mitgeteilt.
+3
+
+Auf Erläuterungsentscheide ist in der Nidwaldner Gesetzessammlung
+bei den entsprechenden Erlassen in einer Fussnote hinzuweisen.
+4
 
 § 33
 
 Petitionen
 1. Vorberatung
 
-Die Justizkommission prüft die in der Petition vorgebrachten Gründe auf ihre Stichhaltigkeit und kann:
-1.
-
-dem Landrat schriftlich Bericht erstatten und Antrag stellen;
-
-2.
-
-die Petition zur direkten Erledigung an den Regierungsrat überweisen, sofern gleichlautende Petitionen auch in
-andern Kantonen eingereicht worden sind.
-
+Die Justizkommission prüft die in der Petition vorgebrachten Gründe auf
+ihre Stichhaltigkeit und kann:
+1. dem Landrat schriftlich Bericht erstatten und Antrag stellen;
+2. die Petition zur direkten Erledigung an den Regierungsrat überweisen, sofern gleichlautende Petitionen auch in andern Kantonen
+eingereicht worden sind.
 § 34
+1
 
 2. Behandlung
 
-1 Der Landrat ist nicht verpflichtet, auf die Petition einzutreten.
-2 Tritt er auf die Petition ein, beschliesst er darüber nach durchgeführter Diskussion.
-3 Der Beschluss wird der Urheberin beziehungsweise dem Urheber der Petition mit Protokollauszug mitgeteilt.
+Der Landrat ist nicht verpflichtet, auf die Petition einzutreten.
+
+Tritt er auf die Petition ein, beschliesst er darüber nach durchgeführter Diskussion.
+2
+
+Der Beschluss wird der Urheberin beziehungsweise dem Urheber der
+Petition mit Protokollauszug mitgeteilt.
+3
+
+Stand: 1. März 2013
+
+9
+
+151.11
+
+Landratsreglement, LRR
 
 C.
-§ 35
 
 Konstituierende Sitzung
+
+§ 35
+
 Einberufung
 
-Das Landratssekretariat beruft den Landrat nach dessen Neuwahl zur konstituierenden Sitzung ein.
+Das Landratssekretariat beruft den Landrat nach dessen Neuwahl zur
+konstituierenden Sitzung ein.
 § 36
 
 Eröffnung
 
-1 Das älteste Landratsmitglied eröffnet die Sitzung und leitet sie bis nach der Wahl des Landratspräsidiums.
-2 Es bezeichnet zwei Stimmenzählende für die Dauer der konstituierenden Sitzung. 9
+Das älteste Landratsmitglied eröffnet die Sitzung und leitet sie bis
+nach der Wahl des Landratspräsidiums.
+1
+
+Es bezeichnet zwei Stimmenzählende für die Dauer der konstituierenden Sitzung.9
+2
 
 D.
 
@@ -471,73 +574,135 @@ Allgemeine Regeln
 
 Tagesordnung
 
-1 Der Landrat legt nach der Eröffnung der Sitzung die Tagesordnung fest.
-2 Er kann in bezug auf die Reihenfolge der Geschäfte Änderungen beschliessen, Geschäfte streichen oder die
-Tagesordnung ergänzen.
+Der Landrat legt nach der Eröffnung der Sitzung die Tagesordnung
+fest.
+1
+
+Er kann in Bezug auf die Reihenfolge der Geschäfte Änderungen beschliessen, Geschäfte streichen oder die Tagesordnung ergänzen.
+2
 
 § 38
 
 Bindung an die Tagesordnung
 
-1 Nach erfolgter Festlegung dürfen keine neuen Geschäfte auf die Tagesordnung gesetzt werden.
-2 Der Landrat behandelt die Geschäfte einzeln; Parlamentarische Vorstösse, die den gleichen Gegenstand betreffen,
-können miteinander beraten werden.
-3 Ausser den in der Tagesordnung aufgeführten Geschäften sind nur Mitteilungen der vorsitzenden Person, und
-ausnahmsweise, nach vorheriger Information des Landratspräsidiums, Erklärungen des Regierungsrates sowie
-persönliche Erklärungen und Richtigstellungen im Sinne von Art. 37 Ziffer 5 des Landratsgesetzes 2 zulässig.
-4 Der Landrat kann den Abbruch einer Sitzung beschliessen.
+Nach erfolgter Festlegung dürfen keine neuen Geschäfte auf die Tagesordnung gesetzt werden.
+1
+
+Der Landrat behandelt die Geschäfte einzeln; Parlamentarische Vorstösse, die den gleichen Gegenstand betreffen, können miteinander
+beraten werden.
+2
+
+Ausser den in der Tagesordnung aufgeführten Geschäften sind nur
+Mitteilungen der vorsitzenden Person, und ausnahmsweise, nach vorheriger Information des Landratspräsidiums, Erklärungen des Regierungsrates sowie persönliche Erklärungen und Richtigstellungen im Sinne von
+Art. 37 Ziffer 5 des Landratsgesetzes2 zulässig.
+3
+
+4
+
+10
+
+Der Landrat kann den Abbruch einer Sitzung beschliessen.
+
+Landratsreglement, LRR
 
 § 39
 
+151.11
+
 Beratungsunterlagen
 
-1 Die Beratungsunterlagen werden den Mitgliedern des Landrates zusammen mit der Tagesordnung zugestellt oder
-ausnahmsweise vor der Sitzung ausgeteilt.
-2 Die Beratungsunterlagen werden soweit vorgelesen, wie es das Präsidium anordnet oder der Landrat beschliesst.
+Die Beratungsunterlagen werden den Mitgliedern des Landrates zusammen mit der Tagesordnung zugestellt oder ausnahmsweise vor der
+Sitzung ausgeteilt.
+1
+
+Die Beratungsunterlagen werden soweit vorgelesen, wie es das Präsidium anordnet oder der Landrat beschliesst.
+2
 
 § 40
+1
 
 Diskussion
 1. Zulassung
 
-1 Wer sprechen will, hat sich beim Landratspräsidium zu melden.
-2 Die Vertreterin beziehungsweise der Vertreter des Antrages hat das Recht, zuerst zu sprechen.
-3 Das Wort wird aufgrund der Anmeldungen erteilt; Sprecherinnen und Sprecher der Kommission und der Fraktionen
-haben jedoch den Vorrang.
-4 Zwischenrufe sind gestattet.
+Wer sprechen will, hat sich beim Landratspräsidium zu melden.
+
+Die Vertreterin beziehungsweise der Vertreter des Antrages hat das
+Recht, zuerst zu sprechen.
+2
+
+Das Wort wird aufgrund der Anmeldungen erteilt; Sprecherinnen und
+Sprecher der Kommission und der Fraktionen haben jedoch den Vorrang.
+3
+
+4
+
+Zwischenrufe sind gestattet.
 
 § 41
 
 2. Ordnungsruf, Wortentzug
 
-1 Weicht eine Rednerin beziehungsweise ein Redner von dem in Beratung stehenden Gegenstand ab oder wird sie
-beziehungsweise er weitschweifig, ist nach erfolgter Ermahnung durch das Landratspräsidium der Wortentzug
-anzudrohen.
-2 Rednerinnen beziehungsweise Redner, die durch ihre Äusserungen oder ihr sonstiges Verhalten die Achtung vor
-dem Landrat oder einzelnen Mitgliedern verletzen, sind vom Landratspräsidium unter gleichzeitiger Androhung des
-Wortentzuges zur Ordnung zu rufen.
-3 Nach erfolgter Androhung kann das Landratspräsidium der Rednerin beziehungsweise dem Redner für das in
-Beratung stehende Geschäft das Wort entziehen.
+Weicht eine Rednerin beziehungsweise ein Redner von dem in Beratung stehenden Gegenstand ab oder wird sie beziehungsweise er weitschweifig, ist nach erfolgter Ermahnung durch das Landratspräsidium
+der Wortentzug anzudrohen.
+1
+
+Rednerinnen beziehungsweise Redner, die durch ihre Äusserungen
+oder ihr sonstiges Verhalten die Achtung vor dem Landrat oder einzelnen Mitgliedern verletzen, sind vom Landratspräsidium unter gleichzeitiger Androhung des Wortentzuges zur Ordnung zu rufen.
+2
+
+Nach erfolgter Androhung kann das Landratspräsidium der Rednerin
+beziehungsweise dem Redner für das in Beratung stehende Geschäft
+das Wort entziehen.
+3
 
 § 42
 
 3. Ordnungsanträge
 
-1 Anträge, die sich auf die Vertagung, die Rückweisung einer Einzelbestimmung oder des gesamten Geschäftes, die
-Verschiebung der Behandlung eines Geschäftes, die Form der Beratung und Beschlussfassung oder die übrige
-Handhabung der Vorschriften beziehen, sind Ordnungsanträge.
-2 Ist ein Ordnungsantrag gestellt, wird die Beratung über den Hauptgegenstand unterbrochen und erst nach Diskussion
-und Beschlussfassung über den Ordnungsantrag wieder aufgenommen.
+Anträge, die sich auf die Vertagung, die Rückweisung einer Einzelbestimmung oder des gesamten Geschäftes, die Verschiebung der Behandlung eines Geschäftes, die Form der Beratung und Beschlussfassung oder die übrige Handhabung der Vorschriften beziehen, sind Ordnungsanträge.
+1
+
+Ist ein Ordnungsantrag gestellt, wird die Beratung über den Hauptgegenstand unterbrochen. Es können weitere Ordnungsanträge gestellt
+2
+
+Stand: 1. März 2013
+
+11
+
+151.11
+
+Landratsreglement, LRR
+
+werden. Erst nach Diskussion und Beschlussfassung über die Ordnungsanträge wird die Beratung über den Hauptgegenstand wieder
+aufgenommen.11
+Das Abstimmungsverfahren bei mehreren Ordnungsanträgen erfolgt
+sinngemäss nach § 67.11
+3
 
 § 43
 
 4. Schluss der Diskussion
 
-1 Das Landratspräsidium hat in allen Fällen den Abschluss der Diskussion festzustellen; nachher darf niemand mehr
-das Wort über den in Beratung stehenden Gegenstand ergreifen.
-2 Wird Abbruch der Diskussion beantragt und beschlossen, wird die Diskussion sofort abgebrochen; nach Abbruch der
+Das Landratspräsidium hat in allen Fällen den Abschluss der Diskussion festzustellen; nachher darf niemand mehr das Wort über den in
+Beratung stehenden Gegenstand ergreifen.
+1
 
-Diskussion dürfen Anträge noch gestellt, jedoch nicht mehr begründet werden.
+Wird Abbruch der Diskussion beantragt und beschlossen, wird die
+Diskussion sofort abgebrochen; nach Abbruch der Diskussion dürfen
+Anträge noch gestellt, jedoch nicht mehr begründet werden.
+2
+
+§ 43a
+
+Ablauf11
+
+Das Landratspräsidium bestimmt im Rahmen der Gesetzgebung den
+Ablauf der Landratssitzung und der Beratung der Vorlagen.
+1
+
+Der Landrat entscheidet auf Antrag über Einwände gegen den vorgesehenen Ablauf.
+2
+
 2.
 
 Vorlagen
@@ -546,144 +711,228 @@ Vorlagen
 
 Beantragung von Geschäften
 
-1 Geschäfte werden aufgrund von Verfassungs- und Gesetzgebungsvorschriften, in Erfüllung besonderer Aufträge des
+Geschäfte werden aufgrund von Verfassungs- und Gesetzgebungsvorschriften, in Erfüllung besonderer Aufträge des Landrates oder aus
+eigenem Antrieb der Antragsberechtigten gemäss Art. 30 des Landratsgesetzes2 eingebracht.
+1
 
-Landrates oder aus eigenem Antrieb der Antragsberechtigten gemäss Art. 30 des Landratsgesetzes 2 eingebracht.
-2 Geschäfte sind beim Landratsbüro einzureichen.
+2
+
+Geschäfte sind beim Landratsbüro einzureichen.
 
 § 45
 
-Vorberatende Kommission 8
+Vorberatende Kommission8
 
-1 Berührt ein Geschäft den Zuständigkeitsbereich mehrerer ständiger Kommissionen, bestimmt das Landratsbüro,
-welche Kommission das Geschäft vorrangig zu beraten hat. Dieser Entscheid ist in der Regel im Zeitpunkt der Eröffnung
-des Vernehmlassungsverfahrens beziehungsweise im Zeitpunkt der Verabschiedung der Vorlage zuhanden des
+Berührt ein Geschäft den Zuständigkeitsbereich mehrerer ständiger
+Kommissionen, bestimmt das Landratsbüro, welche Kommission das
+Geschäft vorrangig zu beraten hat. Dieser Entscheid ist in der Regel im
+Zeitpunkt der Eröffnung des Vernehmlassungsverfahrens beziehungsweise im Zeitpunkt der Verabschiedung der Vorlage zuhanden des
 Landrates zu treffen.
-2 Soll die Vorlage einer nichtständigen Kommission überwiesen werden, unterbreitet das Landratsbüro den
-Wahlvorschlag dem Landrat. Bevor das Landratsbüro den Wahlvorschlag für eine nichtständige Kommission
-verabschiedet, gibt es den Fraktionen Gelegenheit zur Stellungnahme.
-3 Die vorberatenden Kommissionen sind berechtigt, zusammen mit der Vorlage auch Anträge zu nicht beantragten
-Bereichen einzureichen; die Zusätze sind in einem Bericht zu begründen.
+1
+
+12
+
+Landratsreglement, LRR
+
+151.11
+
+Soll die Vorlage einer nichtständigen Kommission überwiesen werden, unterbreitet das Landratsbüro den Wahlvorschlag dem Landrat.
+Bevor das Landratsbüro den Wahlvorschlag für eine nichtständige
+Kommission verabschiedet, gibt es den Fraktionen Gelegenheit zur
+Stellungnahme.
+2
+
+Die vorberatenden Kommissionen sind berechtigt, zusammen mit der
+Vorlage auch Anträge zu nicht beantragten Bereichen einzureichen; die
+Zusätze sind in einem Bericht zu begründen.
+3
 
 § 46
 
 Hauptantrag
 
-Grundlage der Ratsverhandlung und damit den Hauptantrag bildet die Fassung der Antragstellerin beziehungsweise des
-Antragstellers gemäss § 44; der Landrat kann eine andere Fassung als Grundlage der Ratsverhandlung bezeichnen.
+Grundlage der Ratsverhandlung und damit den Hauptantrag bildet die
+Fassung der Antragstellerin beziehungsweise des Antragstellers gemäss § 44; der Landrat kann eine andere Fassung als Grundlage der
+Ratsverhandlung bezeichnen.
 § 47
 
 Eintreten
 
-1 Die Beratung eines Geschäftes wird in der Regel mit der Eintretensdebatte eröffnet. Sie gibt den Ratsmitgliedern
-Gelegenheit, grundsätzlich Stellung zu beziehen sowie Änderungsanträge anzumelden.
-2 Es können nur Anträge auf Eintreten oder Nichteintreten sowie Ordnungsanträge gestellt werden; der Antrag auf
-Rückweisung des Geschäftes ist nicht zulässig.
-3 Liegt nur ein Antrag auf Eintreten vor, gilt Eintreten als beschlossen.
-4 Wird Nichteintreten beschlossen, ist das Geschäft erledigt. Alle einschlägigen parlamentarischen Initiativen oder
-Vorstösse sind damit abgeschrieben, soweit der Landrat nichts anderes beschliesst.
-5 Eintreten ist obligatorisch für Wahlen, Staatsvoranschläge, Rechnungen, Rechenschaftsberichte, Geschäftsberichte
-sowie Genehmigungen von Vorschriften, die andere Instanzen erlassen haben.
+Die Beratung eines Geschäftes wird in der Regel mit der Eintretensdebatte eröffnet. Sie gibt den Ratsmitgliedern Gelegenheit, grundsätzlich Stellung zu beziehen sowie Änderungsanträge anzumelden.
+1
+
+Es können nur Anträge auf Eintreten oder Nichteintreten sowie Ordnungsanträge gestellt werden; der Antrag auf Rückweisung des Geschäftes ist nicht zulässig.
+2
+
+3
+
+Liegt nur ein Antrag auf Eintreten vor, gilt Eintreten als beschlossen.
+
+Wird Nichteintreten beschlossen, ist das Geschäft erledigt. Alle einschlägigen parlamentarischen Initiativen oder Vorstösse sind damit abgeschrieben, soweit der Landrat nichts anderes beschliesst.
+4
+
+Eintreten ist obligatorisch für Wahlen, Staatsvoranschläge, Rechnungen, Rechenschaftsberichte, Geschäftsberichte sowie Genehmigungen
+von Vorschriften, die andere Instanzen erlassen haben.
+5
 
 § 48
 
 Einzelberatung
 
-1 Auf den Eintretensbeschluss folgt die Einzelberatung; die Vorlage wird artikel-, paragrafen-, ziffern- oder
-abschnittsweise beraten.
-2 Es können Anträge auf Änderungen und Ergänzungen, auf Genehmigung und Nichtgenehmigung sowie
-Ordnungsanträge (§ 42) gestellt werden.
+Auf den Eintretensbeschluss folgt die Einzelberatung; die Vorlage
+wird artikel-, paragrafen-, ziffern- oder abschnittsweise beraten.
+1
 
+Es können Anträge auf Änderungen und Ergänzungen, auf Genehmigung und Nichtgenehmigung sowie Ordnungsanträge (§ 42) gestellt
+werden.
+2
+
+Stand: 1. März 2013
+
+13
+
+151.11
 § 49
+
+Landratsreglement, LRR
 
 Aufträge
 
-Bei der Beratung einer Vorlage können der vorberatenden Kommission, dem Landratsbüro oder dem Regierungsrat
-Aufträge erteilt werden.
+Bei der Beratung einer Vorlage können der vorberatenden Kommission,
+dem Landratsbüro oder dem Regierungsrat Aufträge erteilt werden.
 § 50
 
 Rückkommensanträge
 
-1 Der Landrat kann bis zur Schlussabstimmung auf schon gefasste Beschlüsse zurückkommen.
-2 Die Antragstellerin beziehungsweise der Antragsteller legt kurz dar, wie die Vorlage im Falle des Rückkommens
-geändert werden soll.
-3 Rückkommen wird mit mindestens 15 Stimmen beschlossen.
+Der Landrat kann bis zur Schlussabstimmung auf schon gefasste
+Beschlüsse zurückkommen.
+1
+
+Die Antragstellerin beziehungsweise der Antragsteller legt kurz dar,
+wie die Vorlage im Falle des Rückkommens geändert werden soll.
+2
+
+3
+
+Rückkommen wird mit mindestens 15 Stimmen beschlossen.
 
 § 51
 
-Erledigung
+Erledigung11
 
-Eine Vorlage wird durch Beratung und Beschlussfassung oder durch Nichteintreten erledigt.
-
+Eine Vorlage wird durch Beratung und Beschlussfassung, durch Kenntnisnahme oder durch Nichteintreten erledigt.
 § 52
 
 Zweimalige Beratung
 1. erste Lesung
 
-1 Verfassungsvorlagen und Gesetze werden gemäss Art. 35 des Landratsgesetzes 2 in zwei Lesungen beraten,
-sofern der Landrat nichts anderes beschliesst.
-2 Bei den übrigen Geschäften kann der Landrat nach Abschluss der ersten Beratung beschliessen, eine zweite
-Beratung durchzuführen; das Präsidium stellt dem Landrat nach der Schlussabstimmung die entsprechende Frage.
-3 Zwischen der ersten und der zweiten Beratung ist eine Frist von mindestens 14 Tagen einzuhalten.
+Verfassungsvorlagen und Gesetze werden gemäss Art. 35 des Landratsgesetzes2 in zwei Lesungen beraten, sofern der Landrat nichts anderes beschliesst.
+1
+
+Bei den übrigen Geschäften kann der Landrat nach Abschluss der
+ersten Beratung beschliessen, eine zweite Beratung durchzuführen.11
+2
+
+Zwischen der ersten und der zweiten Beratung ist eine Frist von mindestens 14 Tagen einzuhalten.
+3
 
 § 53
 
 2. zweite Lesung
 
-1 In der zweiten Lesung können Anträge ausschliesslich in formulierter Form eingebracht werden; sie sind beim
-Präsidium schriftlich zu hinterlegen.
-2 Werden in der zweiten Lesung Anträge eingebracht, die nicht spruchreif erscheinen, sind sie entweder abzulehnen
-oder die zweite Lesung ist zu unterbrechen und an einer nächstfolgenden Landratssitzung weiterzuführen.
+In der zweiten Lesung können Anträge ausschliesslich in formulierter
+Form eingebracht werden; sie sind beim Präsidium schriftlich zu hinterlegen.
+1
+
+Werden in der zweiten Lesung Anträge eingebracht, die nicht spruchreif erscheinen, sind sie entweder abzulehnen oder die zweite Lesung
+ist zu unterbrechen und an einer nächstfolgenden Landratssitzung weiterzuführen.
+2
+
+14
+
+Landratsreglement, LRR
 
 § 54
+
+151.11
 
 Beratung einzelner Geschäfte
 1. Staatsvoranschlag, Staatsrechnung
 
-1 Staatsvoranschlag und Staatsrechnung werden nach der institutionellen Gliederung beraten.
-2 Über Einzelanträge wird jeweils nach dem Schluss der Diskussion sofort abgestimmt.
+Staatsvoranschlag und Staatsrechnung werden nach der institutionellen Gliederung beraten.
+1
+
+Über Einzelanträge wird jeweils nach dem Schluss der Diskussion
+sofort abgestimmt.
+2
 
 § 55
 
 2. Genehmigung von Erlassen oder Beschlüssen anderer Instanzen
 
-1 Bedarf ein von einer andern Instanz beschlossener Erlass oder ein Beschluss lediglich der Genehmigung durch den
-Landrat, ist zu Beginn der Einzelberatung der Beratungsgegenstand artikel-, paragrafen-, ziffern- oder abschnittsweise
-zu erörtern.
-2 Nach der Erörterung gemäss Abs. 1 bildet der Genehmigungsantrag Gegenstand der Einzelberatung; es können nur
-Anträge auf Genehmigung oder Nichtgenehmigung gestellt werden.
+Bedarf ein von einer andern Instanz beschlossener Erlass oder ein
+Beschluss lediglich der Genehmigung durch den Landrat, ist zu Beginn
+der Einzelberatung der Beratungsgegenstand artikel-, paragrafen-, ziffern- oder abschnittsweise zu erörtern.
+1
+
+Nach der Erörterung gemäss Abs. 1 bildet der Genehmigungsantrag
+Gegenstand der Einzelberatung; es können nur Anträge auf Genehmigung oder Nichtgenehmigung gestellt werden.
+2
 
 § 56
 
 3. Berichte
 
-1 Berichte, insbesondere die Rechenschaftsberichte des Regierungsrates und der Gerichte sowie die
-Geschäftsberichte der vom Landrat beaufsichtigten selbständigen kantonalen Anstalten, werden zu Beginn der
-Einzelberatung durch eine Vertretung der beantragenden Behörde grundsätzlich erörtert und vorgestellt.
-2 Der Landrat stimmt über die Genehmigung der Berichte sowie über Aufträge an die berichtende Behörde oder
-Kommission zu weiterer Berichterstattung ab.
+Berichte, insbesondere die Rechenschaftsberichte des Regierungsrates und der Gerichte sowie die Geschäftsberichte der vom Landrat beaufsichtigten selbständigen kantonalen Anstalten, werden zu Beginn der
+Einzelberatung durch eine Vertretung der beantragenden Behörde
+grundsätzlich erörtert und vorgestellt.
+1
+
+Der Landrat stimmt über die Genehmigung der Berichte sowie über
+Aufträge an die berichtende Behörde oder Kommission zu weiterer Berichterstattung ab.
+2
 
 § 56a
 
-4. Legislaturprogramm, Jahreszielplanung, Finanzplan, Rechenschaftsbericht; Anmerkung 8
+4. Legislaturprogramm, Jahreszielplanung, Finanzplan, Rechenschaftsbericht; Anmerkung8
 
-1 Das Legislaturprogramm, die Jahreszielplanung, der Finanzplan und die Rechenschaftsberichte werden
-abschnittsweise beraten.
-2 Die vorberatende Kommission und einzelne Ratsmitglieder können in der Form einer Anmerkung Anträge stellen. Die
-Anmerkung ist spätestens zu Beginn der Sitzung beim Präsidium schriftlich zu hinterlegen.
-3 Über Anmerkungen beschliesst der Landrat vor der Schlussabstimmung.
+Das Legislaturprogramm, die Jahreszielplanung, der Finanzplan und
+die Rechenschaftsberichte werden abschnittsweise beraten.
+1
 
+Die vorberatende Kommission und einzelne Ratsmitglieder können in
+der Form einer Anmerkung Anträge stellen. Die Anmerkung ist spätestens zu Beginn der Sitzung beim Präsidium schriftlich zu hinterlegen.
+2
+
+Über Anmerkungen beschliesst der Landrat vor der Schlussabstimmung. Wird die Vorlage zur Kenntnis genommen, beschliesst er nach
+Abschluss der Beratung der Vorlage über die Anmerkungen.11
+3
+
+Stand: 1. März 2013
+
+15
+
+151.11
 § 57
+
+Landratsreglement, LRR
 
 Schlussabstimmung
 
 Die Schlussabstimmung findet in der Regel unmittelbar nach dem Abschluss der Beratung einer Vorlage statt.
 § 58
 
-Kenntnisnahme 8
+Kenntnisnahme11
 
-Der Landrat nimmt insbesondere vom Legislaturprogramm und der Jahreszielplanung Kenntnis; das Gleiche gilt für
-Berichte des Regierungsrates, die dieser dem Landrat aufgrund eines parlamentarischen Vorstosses erstattet.
+Wird eine Vorlage durch Kenntnisnahme erledigt, findet keine
+Schlussabstimmung statt.
+1
+
+Der Landrat nimmt insbesondere Kenntnis:
+1. vom Legislaturprogramm und der Jahreszielplanung;
+2. von Berichten des Regierungsrates, die dieser dem Landrat aufgrund eines parlamentarischen Vorstosses erstattet.
+2
+
 E.
 
 Beschlussfassung
@@ -696,297 +945,314 @@ Allgemeine Bestimmungen
 
 Beschlussfähigkeit
 
-1 Das Präsidium prüft die Beschlussfähigkeit; es unterbricht die Beratungen und ordnet einen Namensaufruf an, wenn
-die Beschlussfähigkeit in Frage steht.
+Das Präsidium prüft die Beschlussfähigkeit; es unterbricht die Beratungen und ordnet einen Namensaufruf an, wenn die Beschlussfähigkeit
+in Frage steht.
+1
 
-2 Wird Beschlussunfähigkeit festgestellt, vertagt sich der Landrat.
+2
+
+Wird Beschlussunfähigkeit festgestellt, vertagt sich der Landrat.
 
 § 60
 
 Offene Beschlussfassung
 
-1 Die Beschlussfassung erfolgt in der Regel durch Handerheben; erhält ein Antrag ohne Zweifel die verlangte Mehrheit,
-kann die Zählung unterbleiben, sofern es sich nicht um eine Schlussabstimmung handelt.
-2 Die Beschlussfassung durch Namensaufruf ist bei allen Schlussabstimmungen über Vorlagen durchzuführen, die
-zuhanden einer obligatorischen Volksabstimmung verabschiedet werden. Bei weiteren Sachgeschäften erfolgt die
-Beschlussfassung durch Namensaufruf, wenn ein entsprechender Antrag von mindestens 15 Landratsmitgliedern
-unterstützt wird. Ordnet der Landrat gemäss Art. 52a der Kantonsverfassung die Volksabstimmung an, ist die
-Schlussabstimmung unter Namensaufruf zu wiederholen.
-3 Das Landratspräsidium stimmt bei der offenen Beschlussfassung nicht mit; bei Stimmengleichheit gibt es den
-Stichentscheid.
+Die Beschlussfassung erfolgt in der Regel durch Handerheben; erhält
+ein Antrag ohne Zweifel die verlangte Mehrheit, kann die Zählung unterbleiben, sofern es sich nicht um eine Schlussabstimmung handelt.
+1
+
+Die Beschlussfassung durch Namensaufruf erfolgt bei allen Schlussabstimmungen über Vorlagen, die zuhanden einer obligatorischen
+Volksabstimmung verabschiedet werden, sowie bei weiteren Sachgeschäften, wenn der Landrat dies beschliesst. Ordnet der Landrat gemäss Art. 52a der Kantonsverfassung die Volksabstimmung an, ist die
+Schlussabstimmung unter Namensaufruf zu wiederholen.11
+2
+
+Das Landratspräsidium stimmt bei der offenen Beschlussfassung
+nicht mit; bei Stimmengleichheit gibt es den Stichentscheid.
+3
+
+16
+
+Landratsreglement, LRR
 
 § 61
 
+151.11
+
 Geheime Beschlussfassung
-1. Durchführung
+1. Durchführung11
 
-1 Eine geheime Beschlussfassung ist durchzuführen:
-
-1.
-
-bei Begnadigungsgesuchen (§ 30 Abs. 1 und 3);
-
-2.
-
-bei der Schlussabstimmung über Einbürgerungsgesuche;
-
-3.
-
-wenn ein entsprechender Antrag von mindestens 15 Ratsmitgliedern unterstützt wird.
-2 Bei Abstimmungen unter Namensaufruf ist die geheime Beschlussfassung ausgeschlossen.
-
+Eine geheime Beschlussfassung ist durchzuführen:
+1. bei Begnadigungsgesuchen (§ 30 Abs. 1 und 3);
+2. bei der Schlussabstimmung über Einbürgerungsgesuche, sofern
+eine Abstimmung aufgrund eines begründeten Antrags auf Ablehnung erfolgt.
 § 62
 
 2. Verfahren
 
-1 Die Stimmenzählenden stellen die Anzahl der ausgeteilten Stimmzettel fest; übersteigt die Zahl der eingesammelten
-jene der ausgeteilten Stimmzettel, ist die Abstimmung nichtig und zu wiederholen.
-2 Als ungültig zu erklären sind Stimmzettel:
+Die Stimmenzählenden stellen die Anzahl der ausgeteilten Stimmzettel fest; übersteigt die Zahl der eingesammelten jene der ausgeteilten
+Stimmzettel, ist die Abstimmung nichtig und zu wiederholen.
+1
 
-1.
+Als ungültig zu erklären sind Stimmzettel:
+1. die unleserlich sind;
+2. die den Willen des stimmenden Landratsmitgliedes nicht klar zum
+Ausdruck bringen;
+3. die eine nicht wählbare Person nennen oder nicht auf einen in die
+Abstimmung genommenen Antrag Bezug nehmen;
+4. die mehr Namen enthalten als Mandate zu vergeben sind.
+2
 
-die unleserlich sind;
+Das absolute Mehr wird auf Grund der eingesammelten gültigen
+Stimmzettel, unter Einschluss der leeren, festgestellt.
+3
 
-2.
-
-die den Willen des stimmenden Landratsmitgliedes nicht klar zum Ausdruck bringen;
-
-3.
-
-die eine nicht wählbare Person nennen oder nicht auf einen in die Abstimmung genommenen Antrag Bezug
-nehmen;
-
-4.
-
-die mehr Namen enthalten als Mandate zu vergeben sind.
-
-3 Das absolute Mehr wird auf Grund der eingesammelten gültigen Stimmzettel, unter Einschluss der leeren,
-festgestellt.
-4 Das Landratspräsidium stimmt bei der geheimen Beschlussfassung mit; bei Stimmengleichheit entscheidet unter
-Vorbehalt von § 30 Abs. 3 das Los.
+Das Landratspräsidium stimmt bei der geheimen Beschlussfassung
+mit; bei Stimmengleichheit entscheidet unter Vorbehalt von § 30 Abs. 3
+das Los.
+4
 
 § 63
 
 Entscheid
 1. durch qualifiziertes Mehr
 
-Die Zustimmung von zwei Dritteln der anwesenden, stimmberechtigten Ratsmitglieder ist erforderlich für das
-Zustandekommen eines gültigen Beschlusses über:
-1.
+Die Zustimmung von zwei Dritteln der anwesenden, stimmberechtigten
+Ratsmitglieder ist erforderlich für das Zustandekommen eines gültigen
+Beschlusses über:
+1. Ausgaben gemäss Art. 52 Ziffer 4 der Kantonsverfassung;
+2. Ausgaben gemäss Art. 52a Abs. 1 Ziffer 2 der Kantonsverfassung;
+3. Ausgaben gemäss Art. 14 Abs. 2 Ziffer 8 des Landratsgesetzes2,
+soweit für deren Beschlussfassung dem Landrat durch die Kantonsverfassung oder durch besondere Gesetze Vollmacht erteilt ist.
 
-Ausgaben gemäss Art. 52 Ziffer 4 der Kantonsverfassung;
+Stand: 1. März 2013
 
-2.
+17
 
-Ausgaben gemäss Art. 52 a Abs. 1 Ziffer 2 der Kantonsverfassung;
-
-3.
-
-Ausgaben gemäss Art. 14 Abs. 2 Ziffer 8 des Landratsgesetzes 2 , soweit für deren Beschlussfassung dem Landrat
-durch die Kantonsverfassung oder durch besondere Gesetze Vollmacht erteilt ist.
-
+151.11
 § 64
+
+Landratsreglement, LRR
 
 2. durch absolutes Mehr
 
-1 Das absolute Mehr der anwesenden Ratsmitglieder ist für das Zustandekommen eines gültigen Beschlusses
-erforderlich:
+Das absolute Mehr der anwesenden Ratsmitglieder ist für das Zustandekommen eines gültigen Beschlusses erforderlich:
+1. bei Schlussabstimmungen;
+2. bei Wahlen;
+3. bei Abbruch der Diskussion (§ 43 Abs. 2);
+4. bei der Eintretensfrage auf Begnadigungsgesuche (§ 30 Abs. 1).
+1
 
-1.
+Wird das absolute Mehr auch nach der zweiten Abstimmung nicht erreicht, gilt in der dritten Abstimmung das einfache Mehr.
+2
 
-bei Schlussabstimmungen;
+Werden für eine Wahl drei oder mehr Wahlvorschläge gemacht, richtet sich das Verfahren nach Art. 15 Abs. 2 des Behördengesetzes4.
+3
 
-2.
-
-bei Wahlen;
-
-3.
-
-bei Abbruch der Diskussion (§ 43 Abs. 2);
-
-4.
-
-bei der Eintretensfrage auf Begnadigungsgesuche (§ 30 Abs. 1).
-
-2 Wird das absolute Mehr auch nach der zweiten Abstimmung nicht erreicht, gilt in der dritten Abstimmung das
-einfache Mehr.
-3 Werden für eine Wahl drei oder mehr Wahlvorschläge gemacht, richtet sich das Verfahren nach Art. 15 Abs. 2 des
-
-Behördengesetzes 4 .
 § 65
 
-3. durch einfaches Mehr
+3. durch einfaches Mehr11
 
-In allen übrigen Fällen ist das einfache Mehr für das Zustandekommen eines gültigen Beschlusses hinreichend;
-vorbehalten bleiben § 50 Abs. 3, § 60 Abs. 2, § 61 Abs. 1 Ziffer 3, § 101 Abs. 1 und § 110 Abs. 2.
+In allen übrigen Fällen ist das einfache Mehr für das Zustandekommen
+eines gültigen Beschlusses hinreichend; vorbehalten bleiben Art. 34 des
+Landratsgesetzes2 sowie § 50 Abs. 3 und § 101 Abs. 1.
 2.
-
-Abstimmungen
-
 § 66
 
+Abstimmungen
 Formulierung der Abstimmungsfrage
 
-1 Das Landratspräsidium nennt vor jeder Abstimmung die Reihenfolge der vorzunehmenden Abstimmungen und die
-der einzelnen Abstimmung zugrunde liegende Fragestellung.
-2 Ist eine Abstimmungsfrage teilbar, kann jedes Ratsmitglied deren Teilung verlangen.
-3 Über Einwände betreffend die Formulierung der Abstimmungsfrage hat der Landrat vor Beginn der Abstimmung zu
-entscheiden.
+Das Landratspräsidium nennt vor jeder Abstimmung die Reihenfolge
+der vorzunehmenden Abstimmungen und die der einzelnen Abstimmung zugrunde liegende Fragestellung.
+1
+
+Ist eine Abstimmungsfrage teilbar, kann jedes Ratsmitglied deren
+Teilung verlangen.
+2
+
+Über Einwände betreffend die Formulierung der Abstimmungsfrage
+hat der Landrat vor Beginn der Abstimmung zu entscheiden.
+3
 
 § 67
 
 Abstimmungsverfahren
 
-1 Über Eventualanträge ist vor den Abänderungsanträgen und über diese vor dem Hauptantrag abzustimmen; als
-Hauptantrag gilt in der Regel der Antrag jener Instanz, die das Geschäft beim Landrat eingereicht hat.
-2 Werden mehrere sich ausschliessende Gegen- oder Abänderungsanträge gestellt, sind sie einander
-gegenüberzustellen, wobei jeweils jener Antrag wegfällt, der am wenigsten Stimmen auf sich vereinigt; jedes Mitglied
-darf in diesen Fällen nur für einen dieser Anträge die Stimme abgeben.
-3 Der obsiegende Gegen- oder Abänderungsantrag ist gegen den Hauptantrag in die Abstimmung zu bringen.
-4 In allen Fällen ist über das behandelte Geschäft eine Schlussabstimmung durchzuführen.
+Über Eventualanträge ist vor den Abänderungsanträgen und über
+diese vor dem Hauptantrag abzustimmen; als Hauptantrag gilt in der
+Regel der Antrag jener Instanz, die das Geschäft beim Landrat eingereicht hat.
+1
+
+Werden mehrere sich ausschliessende Gegen- oder Abänderungsanträge gestellt, sind sie einander gegenüberzustellen, wobei jeweils jener
+Antrag wegfällt, der am wenigsten Stimmen auf sich vereinigt; jedes
+2
+
+18
+
+Landratsreglement, LRR
+
+151.11
+
+Mitglied darf in diesen Fällen nur für einen dieser Anträge die Stimme
+abgeben.
+Der obsiegende Gegen- oder Abänderungsantrag ist gegen den
+Hauptantrag in die Abstimmung zu bringen.
+3
+
+In allen Fällen ist über das behandelte Geschäft eine Schlussabstimmung durchzuführen.
+4
 
 § 68
 
 Stimmabgabe
 
-Wenn über die Genehmigung von Geschäftsberichten und Jahresrechnungen sowie die Entlastung von Organen
-selbständiger Anstalten abgestimmt wird, dürfen Ratsmitglieder, die einem Verwaltungsorgan der betreffenden
-kantonalen Anstalt angehören, sich an der Abstimmung nicht beteiligen.
+Wenn über die Genehmigung von Geschäftsberichten und Jahresrechnungen sowie die Entlastung von Organen selbständiger Anstalten abgestimmt wird, dürfen Ratsmitglieder, die einem Verwaltungsorgan der
+betreffenden kantonalen Anstalt angehören, sich an der Abstimmung
+nicht beteiligen.
 3.
-
-Wahlen
-
 § 69
 
+Wahlen
 Antragsarten
 
-1 Bei Wahlgeschäften sind folgende Anträge zulässig:
+Bei Wahlgeschäften sind folgende Anträge zulässig:
+1. auf Wahl einer bestimmten Person oder auf Wahl namentlich erwähnter Personen;
+2. auf Nichtwahl einer Person, ohne Nennung einer anderen Person.
+1
 
-1.
+Der Ordnungsantrag auf Wahl unter Namensaufruf ist ausgeschlossen.11
+2
 
-auf Wahl einer bestimmten Person oder auf Wahl namentlich erwähnter Personen;
-
-2.
-
-auf Nichtwahl einer Person, ohne Nennung einer anderen Person.
-
-2 Bei der Wahl von Mitarbeiterinnen und Mitarbeitern hat der Regierungsrat dem Landrat die Namen aller
-Kandidatinnen und Kandidaten bekannt zu geben, die nach vorgenommener Prüfung die Wahlfähigkeit besitzen; er kann
-die Wahl einer bestimmten Person beantragen oder die Auswahl unter den wahlfähigen Personen dem Landrat
-überlassen. 8
+Bei der Wahl von Mitarbeiterinnen und Mitarbeitern hat das Landratsbüro dem Landrat die Namen aller Kandidatinnen und Kandidaten
+bekannt zu geben, die nach vorgenommener Prüfung die Wahlfähigkeit
+besitzen; es kann die Wahl einer bestimmten Person beantragen oder
+die Auswahl unter den wahlfähigen Personen dem Landrat überlassen.11
+3
 
 § 70
 
 Zeitpunkt
 
-1 Die Wahlen sind mit Ausnahme der Wahlen in die nichtständigen Kommissionen und unter Vorbehalt von § 8 zu
-Beginn jeder neuen Amtsdauer vorzunehmen, sofern in der Gesetzgebung nicht ausdrücklich etwas anderes bestimmt
-ist.
-2 In der Zwischenzeit ausscheidende Personen werden für den Rest der Amtsdauer ersetzt.
+Die Wahlen sind mit Ausnahme der Wahlen in die nichtständigen
+Kommissionen und unter Vorbehalt von § 8 zu Beginn jeder neuen
+Amtsdauer vorzunehmen, sofern in der Gesetzgebung nicht ausdrücklich etwas anderes bestimmt ist.
+1
 
+In der Zwischenzeit ausscheidende Personen werden für den Rest
+der Amtsdauer ersetzt.
+2
+
+Stand: 1. März 2013
+
+19
+
+151.11
 § 71
+
+Landratsreglement, LRR
 
 Behörden und Kommissionen
 
-1 Der Landrat wählt für die durch ihn zu bestimmenden Behörden und Kommissionen die Mitglieder, das Präsidium und
-das Sekretariat; vorbehalten bleiben abweichende Bestimmungen der Gesetzgebung über die Wahl des Präsidiums oder
-des Sekretariats.
-2 Bei Erneuerungswahlen sind die Vorgeschlagenen nach ihrem Wahlalter und bei gleichem Wahlalter in
-alphabetischer Reihenfolge zur Wahl zu bringen; die Ersatzwahl für ausgeschiedene Mitglieder ist anschliessend
-vorzunehmen.
-3 Werden nicht mehr Personen vorgeschlagen als Mitglieder zu wählen sind, erfolgt die Wahl gemeinsam.
-4 An Wahlen von Kommissionen und Verwaltungsbehörden von selbständigen kantonalen Anstalten können auch
-Ratsmitglieder teilnehmen, die in Vorschlag gebracht sind.
+Der Landrat wählt für die durch ihn zu bestimmenden Behörden und
+Kommissionen die Mitglieder, das Präsidium und das Sekretariat; vorbehalten bleiben abweichende Bestimmungen der Gesetzgebung über
+die Wahl des Präsidiums oder des Sekretariats.
+1
+
+Bei Erneuerungswahlen sind die Vorgeschlagenen nach ihrem Wahlalter und bei gleichem Wahlalter in alphabetischer Reihenfolge zur Wahl
+zu bringen; die Neuwahl für den Ersatz ausgeschiedener Mitglieder ist
+anschliessend vorzunehmen.11
+2
+
+Werden nicht mehr Personen vorgeschlagen als Mitglieder zu wählen
+sind, können die Wahl oder nur die Erneuerungswahlen gemeinsam
+vorgenommen werden.11
+3
+
+An Wahlen von Kommissionen und Verwaltungsbehörden von selbständigen kantonalen Anstalten können auch Ratsmitglieder teilnehmen, die in Vorschlag gebracht sind.
+4
 
 § 72
 
 Geheime Wahlen
-1. Bestätigungswahl 8
+1. Bestätigungswahl8
 
-1 Wird bei einer Erneuerungswahl die geheime Abstimmung beschlossen, sind zunächst sämtliche zu bestätigende
-Mitglieder gemeinsam zur Wahl zu bringen.
-2 Es findet lediglich ein Wahlgang statt. Gewählt ist, wer das absolute Mehr erreicht.
+Wird bei einer Erneuerungswahl die geheime Abstimmung beschlossen, sind zunächst sämtliche zu bestätigende Mitglieder gemeinsam zur
+Wahl zu bringen.
+1
+
+Es findet lediglich ein Wahlgang statt. Gewählt ist, wer das absolute
+Mehr erreicht.
+2
 
 § 72a
 
-2. Neuwahl 8
+2. Neuwahl8
 
-1 Wird bei einer Neuwahl die geheime Abstimmung beschlossen, sind sämtliche neu zu wählenden Mitglieder
-gemeinsam zur Wahl zu bringen. Ist eine Kandidatin oder ein Kandidat in offener oder geheimer Abstimmung gemäss §
-72 nicht gewählt worden, kann diese Person zur Neuwahl vorgeschlagen werden.
-2 Es finden höchstens zwei Wahlgänge statt. Für das Zustandekommen einer Wahl ist im ersten Wahlgang das
-absolute Mehr, im zweiten Wahlgang das einfache Mehr erforderlich.
-3 Erreichen mehr Personen als zu wählen sind das absolute Mehr, scheiden jene mit den geringsten Stimmenzahlen
-aus.
-4 Erreichen mehrere Personen auch nach einem zusätzlichen Wahlgang die gleiche Stimmenzahl, entscheidet das
-Los.
+Wird bei einer Neuwahl die geheime Abstimmung beschlossen, sind
+sämtliche neu zu wählenden Mitglieder gemeinsam zur Wahl zu bringen. Ist eine Kandidatin oder ein Kandidat in offener oder geheimer
+Abstimmung gemäss § 72 nicht gewählt worden, kann diese Person zur
+Neuwahl vorgeschlagen werden.
+1
+
+Es finden höchstens zwei Wahlgänge statt. Für das Zustandekommen einer Wahl ist im ersten Wahlgang das absolute Mehr, im zweiten
+Wahlgang das einfache Mehr erforderlich.
+2
+
+Erreichen mehr Personen als zu wählen sind das absolute Mehr,
+scheiden jene mit den geringsten Stimmenzahlen aus.
+3
+
+Erreichen mehrere Personen auch nach einem zusätzlichen Wahlgang die gleiche Stimmenzahl, entscheidet das Los.
+4
+
+20
+
+Landratsreglement, LRR
 
 F.
-
-Protokoll
-
 § 73
 
+151.11
+
+Protokoll
 Inhalt
 
-1 Das Protokoll des Landrates hat zu enthalten:
+Das Protokoll des Landrates hat zu enthalten:
+1. die Namen der Verhandlungsleitung, der Protokollführung, der
+beigezogenen Personen gemäss Art. 36 Abs. 2 und 3 des Landratsgesetzes2 sowie der abwesenden Mitglieder des Landrates und
+Regierungsrates;
+2. die Angabe von Ort, Datum und Dauer der Sitzung;
+3. die Gegenstände der Verhandlungen, die Namen der Sprecherinnen und Sprecher mit dem wesentlichen Inhalt ihrer Ausführungen
+sowie den Wortlaut der gestellten Anträge;
+4. die Entscheide des Rates über die Anträge;
+5. die Ergebnisse von Wahlen und Schlussabstimmungen;
+6. die Anzahl der Stimmen, so oft bei der Beschlussfassung die Zählung vorgenommen wird; bei Abstimmungen mit Namensaufruf
+müssen die Namen jener, die für Annahme oder Verwerfung
+stimmten oder sich der Stimme enthielten, aus dem Protokoll ersichtlich sein;
+7. die Handhabung der Ausstandspflicht;
+8. die Disziplinarmassnahmen.
+2 Parlamentarische Initiativen sind im Protokoll jener Landratssitzung
+festzuhalten, in welcher das Landratspräsidium abklärt, ob sie vorläufig
+von mindestens 20 Ratsmitgliedern unterstützt werden.
+3 Motionen, Postulate, Interpellationen und Einfache Auskunftsbegehren sind mit der allfälligen schriftlichen Stellungnahme im Protokoll jener
+Landratssitzung festzuhalten, in welcher der Vorstoss behandelt wird;
+Kleine Anfragen und die Antwort des Regierungsrates sind ins Protokoll
+jener Sitzung aufzunehmen, die nach der erfolgten Zustellung der Antwort stattfindet.
+1
 
-1.
-
-die Namen der Verhandlungsleitung, der Protokollführung, der beigezogenen Personen gemäss Art. 36 Abs. 2 und
-3 des Landratsgesetzes 2 sowie der abwesenden Mitglieder des Landrates und Regierungsrates;
-
-2.
-
-die Angabe von Ort, Datum und Dauer der Sitzung;
-
-3.
-
-die Gegenstände der Verhandlungen, die Namen der Sprecherinnen und Sprecher mit dem wesentlichen Inhalt
-ihrer Ausführungen sowie den Wortlaut der gestellten Anträge;
-
-4.
-
-die Entscheide des Rates über die Anträge;
-
-5.
-
-die Ergebnisse von Wahlen und Schlussabstimmungen;
-
-6.
-
-die Anzahl der Stimmen, so oft bei der Beschlussfassung die Zählung vorgenommen wird; bei Abstimmungen mit
-Namensaufruf müssen die Namen jener, die für Annahme oder Verwerfung stimmten oder sich der Stimme
-enthielten, aus dem Protokoll ersichtlich sein;
-
-7.
-
-die Handhabung der Ausstandspflicht;
-
-8.
-
-die Disziplinarmassnahmen.
-
-2 Parlamentarische Initiativen sind im Protokoll jener Landratssitzung festzuhalten, in welcher das Landratspräsidium
-abklärt, ob sie vorläufig von mindestens 20 Ratsmitgliedern unterstützt werden.
-3 Motionen, Postulate, Interpellationen und Einfache Auskunftsbegehren sind mit der allfälligen schriftlichen
-Stellungnahme im Protokoll jener Landratssitzung festzuhalten, in welcher der Vorstoss behandelt wird; Kleine Anfragen
-und die Antwort des Regierungsrates sind ins Protokoll jener Sitzung aufzunehmen, die nach der erfolgten Zustellung
-
-der Antwort stattfindet.
 § 74
 
 Genehmigung
 
 Das Protokoll ist durch den Landrat zu genehmigen.
 § 75
-
 Tonaufnahmen
-
-1 Die Verhandlungen des Landrates können auf einen Tonträger aufgenommen werden; die Aufnahmen dienen
-ausschliesslich der Protokollführung.
+1 Die Verhandlungen des Landrates können auf einen Tonträger aufgenommen werden; die Aufnahmen dienen ausschliesslich der Protokollführung.
 2 Nach der Genehmigung des Protokolls wird die Aufnahme gelöscht.
+Stand: 1. März 2013
 
+21
+
+151.11
 G.
 
 Kommissionen
@@ -995,309 +1261,354 @@ Kommissionen
 
 Allgemeine Bestimmungen
 
+Landratsreglement, LRR
+
 § 76
-
 Geltungsbereich
-
-Die Vorschriften dieses Reglements über Kommissionen gelten sinngemäss auch für die Verwaltungsbehörden der
-selbständigen kantonalen Anstalten, soweit diese keine eigenen Geschäftsreglemente erlassen.
+Die Vorschriften dieses Reglements über Kommissionen gelten sinngemäss auch für die Verwaltungsbehörden der selbständigen kantonalen
+Anstalten, soweit diese keine eigenen Geschäftsreglemente erlassen.
 § 77
-
 Zusammensetzung
-
-1 Bei der Wahl von Kommissionen achtet der Landrat auf die Wahrung des Allgemeininteresses und vermeidet eine
-einseitige Vertretung von Sonderinteressen.
-2 Die Fraktionen haben Anspruch auf eine angemessene Vertretung in den Kommissionen. 8
-
+1 Bei der Wahl von Kommissionen achtet der Landrat auf die Wahrung
+des Allgemeininteresses und vermeidet eine einseitige Vertretung von
+Sonderinteressen.
+2 Die Fraktionen haben Anspruch auf eine angemessene Vertretung in
+den Kommissionen.8
 § 78
-
 Konstituierung
-
 1 Die Kommissionen können eine Vizepräsidentin oder einen Vizepräsidenten bezeichnen.
-2 Jede Kommission kann sich in Ausschüsse gliedern und diesen besondere Aufträge erteilen; die Beschlussfassung
-bleibt aber in allen Fällen der Gesamtkommission vorbehalten. 8
-
+2 Jede Kommission kann sich in Ausschüsse gliedern und diesen besondere Aufträge erteilen; die Beschlussfassung bleibt aber in allen
+Fällen der Gesamtkommission vorbehalten.8
 § 79
-
 Verhinderung
-
-1 Kann ein Kommissionsmitglied an einer Sitzung nicht teilnehmen, entschuldigt es sich rechtzeitig beim Präsidium
-oder beim Sekretariat; es ist nicht berechtigt, eine Stellvertretung zur Sitzung abzuordnen.
-2 Kann ein Kommissionsmitglied an den Kommissionsverhandlungen über längere Zeit nicht teilnehmen, reicht es beim
-Kommissionspräsidium zuhanden des Landratsbüros seinen Rücktritt ein.
-3 Bei ständigen Kommissionen beantragt das Landratsbüro dem Landrat die Wahl eines neuen Mitgliedes, während es
-die Ersatzwahl in nichtständige Kommissionen selber vornimmt.
-
+1 Kann ein Kommissionsmitglied an einer Sitzung nicht teilnehmen,
+entschuldigt es sich rechtzeitig beim Präsidium oder beim Sekretariat;
+es ist nicht berechtigt, eine Stellvertretung zur Sitzung abzuordnen.
+2 Kann ein Kommissionsmitglied an den Kommissionsverhandlungen
+über längere Zeit nicht teilnehmen, reicht es beim Kommissionspräsidium zuhanden des Landratsbüros seinen Rücktritt ein.
+3 Bei ständigen Kommissionen beantragt das Landratsbüro dem Landrat die Wahl eines neuen Mitgliedes, während es die Ersatzwahl in
+nichtständige Kommissionen selber vornimmt.
 § 80
-
 Weitere Teilnehmende
+1 Die Vorsteherin beziehungsweise der Vorsteher der zuständigen Direktion vertritt den Regierungsrat in den Sitzungen der vorberatenden
+Kommissionen.
+22
 
-1 Die Vorsteherin beziehungsweise der Vorsteher der zuständigen Direktion vertritt den Regierungsrat in den
-Sitzungen der vorberatenden Kommissionen.
-2 Das Kommissionspräsidium bezeichnet nach Anhören der vorgesetzten Behörde die Mitarbeiterinnen und Mitarbeiter
-der Verwaltung, die mit beratender Stimme oder als Auskunftspersonen zur Kommissionssitzung beigezogen werden.
-3 Die Kommission kann über den Beizug weiterer Personen beschliessen.
+Landratsreglement, LRR
+
+151.11
+
+Das Kommissionspräsidium bezeichnet nach Anhören der vorgesetzten Behörde die Mitarbeiterinnen und Mitarbeiter der Verwaltung, die mit
+beratender Stimme oder als Auskunftspersonen zur Kommissionssitzung beigezogen werden.
+2
+
+3
+
+Die Kommission kann über den Beizug weiterer Personen beschliessen.
 
 § 81
 
 Direktion
 
-1 Die zuständige Direktion beschafft den Kommissionen des Landrates die verlangten Unterlagen und Auskünfte.
-2 Die Kontaktnahme mit Mitarbeiterinnen und Mitarbeitern richtet sich nach § 15. 8
+Die zuständige Direktion beschafft den Kommissionen des Landrates
+die verlangten Unterlagen und Auskünfte.
+1
+
+Die Kontaktnahme mit Mitarbeiterinnen und Mitarbeitern richtet sich
+nach § 15.8
+2
 
 § 82
 
 Kommissionssekretariat
 
 Das Kommissionssekretariat hat insbesondere folgende Aufgaben:
-1.
+1. Unterstützung des Kommissionspräsidiums bei der Planung, Vorbereitung und Führung der Kommissionstätigkeit;
+2. Besorgung der organisatorischen und administrativen Mitteilungen
+an die Kommissionsmitglieder;
+3. Führung des Protokolls;
+4. Übermittlung der erforderlichen Angaben, Mitteilungen, Unterlagen
+und Anträge an das Landratssekretariat;
+5. Redaktion allfälliger Medieninformationen;
+6. Unterstützung der Kommissionsmitglieder.
+1
 
-Unterstützung des Kommissionspräsidiums bei der Planung, Vorbereitung und Führung der Kommissionstätigkeit;
-
-2.
-
-Besorgung der organisatorischen und administrativen Mitteilungen an die Kommissionsmitglieder;
-
-3.
-
-Führung des Protokolls;
-
-4.
-
-Übermittlung der erforderlichen Angaben, Mitteilungen, Unterlagen und Anträge an das Landratssekretariat;
-
-5.
-
-Redaktion allfälliger Medieninformationen;
-
-6.
-
-Unterstützung der Kommissionsmitglieder.
+Die Beratungsunterlagen müssen spätestens fünf Arbeitstage vor der
+Sitzung den Kommissionsmitgliedern zugestellt sein.11
+2
 
 § 83
+1
 
 Protokollführung
 
-1 Das Kommissionsprotokoll ist in der Regel ein Beschlussprotokoll.
-2 Beschliesst die Kommission die Führung eines Verhandlungsprotokolls, hat dieses die Namen der Antragstellenden,
-die Anträge und die wesentlichen Gründe zu enthalten, die zu deren Annahme oder Ablehnung vorgebracht wurden.
-3 Jedes Mitglied kann verlangen, dass eine Erklärung wörtlich zu Protokoll genommen wird.
+Das Kommissionsprotokoll ist in der Regel ein Beschlussprotokoll.
 
+Beschliesst die Kommission die Führung eines Verhandlungsprotokolls, hat dieses die Namen der Antragstellenden, die Anträge und die
+wesentlichen Gründe zu enthalten, die zu deren Annahme oder Ablehnung vorgebracht wurden.
+2
+
+Jedes Mitglied kann verlangen, dass eine Erklärung wörtlich zu Protokoll genommen wird.
+3
+
+Stand: 1. März 2013
+
+23
+
+151.11
 § 84
+
+Landratsreglement, LRR
 
 Protokollzustellung
 
-1 Die Kommissionsprotokolle sind den Kommissionsmitgliedern und den mit beratender Stimme beigezogenen
-Personen sowie jenen Ämtern zuzustellen, die mit dem Vollzug der Kommissionsbeschlüsse beauftragt sind.
-2 Der Finanzkontrolle sind jene Kommissionsprotokolle zuzustellen, die Finanzvorfälle auslösen.
+Die Kommissionsprotokolle sind den Kommissionsmitgliedern und
+den mit beratender Stimme beigezogenen Personen sowie jenen Ämtern zuzustellen, die mit dem Vollzug der Kommissionsbeschlüsse beauftragt sind.
+1
+
+Der Finanzkontrolle sind jene Kommissionsprotokolle zuzustellen, die
+Finanzvorfälle auslösen.
+2
 
 § 85
+1
 
 Öffentlichkeit
 
-1 Die Kommissionssitzungen sind nicht öffentlich.
-2 Die Verhandlungen der Kommissionen sind vertraulich. Die Teilnehmenden unterlassen insbesondere Aussagen
-über die Voten und Anträge einzelner; sie sind berechtigt, ihren Fraktionen beziehungsweise ihren delegierenden
-Institutionen Zwischenberichte über die Grundzüge der Diskussion und die gefassten Beschlüsse zu erstatten.
-3 Das Landratsbüro entscheidet, inwieweit Dritte im Interesse der Rechtsanwendung oder der Wissenschaft nach
-Abschluss der Beratungen des Landrates unter Wahrung der Vertraulichkeit in Kommissionsprotokolle Einsicht nehmen
-können.
+Die Kommissionssitzungen sind nicht öffentlich.
+
+Die Verhandlungen der Kommissionen sind vertraulich. Die Teilnehmenden unterlassen insbesondere Aussagen über die Voten und Anträge einzelner; sie sind berechtigt, ihren Fraktionen beziehungsweise
+ihren delegierenden Institutionen Zwischenberichte über die Grundzüge
+der Diskussion und die gefassten Beschlüsse zu erstatten.
+2
+
+Das Landratsbüro entscheidet, inwieweit Dritte im Interesse der
+Rechtsanwendung oder der Wissenschaft nach Abschluss der Beratungen des Landrates unter Wahrung der Vertraulichkeit in Kommissionsprotokolle Einsicht nehmen können.
+3
 
 § 86
+1
 
 Orientierung der Öffentlichkeit
 
-1 Die Kommissionen können über ihre Beratungen die Medien orientieren.
-2 Medienkonferenzen werden in der Regel vom Kommissionspräsidium geleitet; die Kommission bestimmt im übrigen
-ihre Vertretung an der Medienkonferenz.
+Die Kommissionen können über ihre Beratungen die Medien orientieren.
+
+Medienkonferenzen werden in der Regel vom Kommissionspräsidium
+geleitet; die Kommission bestimmt im Übrigen ihre Vertretung an der
+Medienkonferenz.
+2
 
 2.
 
 Verfahrensregeln
 
 § 87
-
 Allgemein
-
-Das Verfahren in den Kommissionen richtet sich sinngemäss nach den Bestimmungen, die für die Verhandlungen im
-Landrat gelten.
+Das Verfahren in den Kommissionen richtet sich sinngemäss nach den
+Bestimmungen, die für die Verhandlungen im Landrat gelten.
 § 88
-
 Beratung
-
-1 Bei der Beratung kann jedes Kommissionsmitglied seine Meinung bekannt geben, Anträge stellen und an der
-Abstimmung teilnehmen.
+1 Bei der Beratung kann jedes Kommissionsmitglied seine Meinung
+bekannt geben, Anträge stellen und an der Abstimmung teilnehmen.
 2 Mit beratender Stimme beigezogene Personen können Anträge stellen, stimmen aber nicht mit.
+24
+
+Landratsreglement, LRR
 
 § 89
 
+151.11
+
 Beschlussfassung
 
-1 Beschlüsse werden mit dem einfachen Mehr der Stimmenden gefasst.
-2 Die vorsitzende Person stimmt mit; bei Stimmengleichheit zählt die Stimme der vorsitzenden Person doppelt.
+Beschlüsse werden mit dem einfachen Mehr der Stimmenden gefasst.
+1
+
+Die vorsitzende Person stimmt mit; bei Stimmengleichheit zählt die
+Stimme der vorsitzenden Person doppelt.
+2
 
 § 90
 
 Zirkulationsbeschluss
 
-1 Eine Kommission kann auf Antrag des Präsidiums oder aufgrund eines Kommissionsbeschlusses einen
-Zirkulationsbeschluss fassen, wenn:
+Eine Kommission kann auf Antrag des Präsidiums oder aufgrund eines Kommissionsbeschlusses einen Zirkulationsbeschluss fassen,
+wenn:
+1. eine Sitzung nicht mehr rechtzeitig durchgeführt werden kann;
+2. ausschliesslich nebensächliche Punkte zu bereinigen oder bereinigte Fassungen gutzuheissen und zuhanden der zuständigen Behörde zu verabschieden sind.
+1
 
-1.
+Der Antrag für einen Zirkulationsbeschluss wird den Kommissionsmitgliedern zugestellt; er gilt als angenommen, wenn kein Mitglied binnen der angesetzten Frist Einsprache erhebt und die Einberufung einer
+Sitzung verlangt.
+2
 
-eine Sitzung nicht mehr rechtzeitig durchgeführt werden kann;
-
-2.
-
-ausschliesslich nebensächliche Punkte zu bereinigen oder bereinigte Fassungen gutzuheissen und zuhanden der
-zuständigen Behörde zu verabschieden sind.
-2 Der Antrag für einen Zirkulationsbeschluss wird den Kommissionsmitgliedern zugestellt; er gilt als angenommen,
-
-wenn kein Mitglied binnen der angesetzten Frist Einsprache erhebt und die Einberufung einer Sitzung verlangt.
 § 91
 
 Antrag
 
-1 Die Kommissionen stellen dem Landrat Antrag, soweit sie nicht nach der Spezialgesetzgebung zur eigenen
-Entscheidung befugt sind.
-2 Die Anträge sind spätestens binnen sechs Monaten seit der Überweisung des Geschäftes an die Kommission
-zuhanden des Landratsbüros abzugeben. Das Landratsbüro kann in begründeten Fällen diese Frist ausnahmsweise
-erstrecken. Der Landrat ist über Fristerstreckungen zu orientieren.
-3 Die Anträge können insbesondere lauten auf:
+Die Kommissionen stellen dem Landrat Antrag, soweit sie nicht nach
+der Spezialgesetzgebung zur eigenen Entscheidung befugt sind.
+1
 
-1.
+Die Anträge sind spätestens binnen sechs Monaten seit der Überweisung des Geschäftes an die Kommission zuhanden des Landratsbüros abzugeben. Das Landratsbüro kann in begründeten Fällen diese
+Frist ausnahmsweise erstrecken. Der Landrat ist über Fristerstreckungen zu orientieren.
+2
 
-Eintreten oder Nichteintreten;
+Die Anträge können insbesondere lauten auf:
+1. Eintreten oder Nichteintreten;
+2. Gutheissung, teilweise Gutheissung oder Ablehnung;
+3. Rückweisung;
+4. Verzicht auf eine weitere Bearbeitung des Auftrages, beziehungsweise Abschreibung des parlamentarischen Vorstosses.
+3
 
-2.
+Stand: 1. März 2013
 
-Gutheissung, teilweise Gutheissung oder Ablehnung;
+25
 
-3.
-
-Rückweisung;
-
-4.
-
-Verzicht auf eine weitere Bearbeitung des Auftrages, beziehungsweise Abschreibung des parlamentarischen
-Vorstosses.
-
+151.11
 § 92
+
+Landratsreglement, LRR
 
 Berichterstattung
 1. schriftliche
 
-1 Die Kommissionen begleiten ihre Anträge an den Landrat mit einem schriftlichen Bericht, soweit es sich nicht um eine
-einfach überblickbare Angelegenheit handelt.
-2 Berichte zu Gesetzgebungsvorlagen und Finanzbeschlüssen führen die wesentlichen Gründe an, welche die
-Kommission veranlassen, einen gegenüber der Antragstellerin beziehungsweise dem Antragsteller abweichenden
-Vorschlag zu unterbreiten; er listet allfällige Minderheitsanträge und deren Begründung auf.
-3 Der Bericht der infolge einer Parlamentarischen Initiative eingesetzten Kommission enthält insbesondere Aussagen:
+Die Kommissionen begleiten ihre Anträge an den Landrat mit einem
+schriftlichen Bericht, soweit es sich nicht um eine einfach überblickbare
+Angelegenheit handelt.
+1
 
-1.
+Berichte zu Gesetzgebungsvorlagen und Finanzbeschlüssen führen
+die wesentlichen Gründe an, welche die Kommission veranlassen, einen gegenüber der Antragstellerin beziehungsweise dem Antragsteller
+abweichenden Vorschlag zu unterbreiten; er listet allfällige Minderheitsanträge und deren Begründung auf.
+2
 
-über die Ausgangslage und die Zielsetzungen;
-
-2.
-
-bei Gesetzgebungsvorlagen über die Verfassungsmässigkeit und die wesentlichen Neuerungen gegenüber dem
-bisherigen Recht;
-
-3.
-
-über die personellen und finanziellen Auswirkungen;
-
-4.
-
-über die Auswirkungen auf den Vollzug und die Gemeinden.
+Der Bericht der infolge einer Parlamentarischen Initiative eingesetzten Kommission enthält insbesondere Aussagen:
+1. über die Ausgangslage und die Zielsetzungen;
+2. bei Gesetzgebungsvorlagen über die Verfassungsmässigkeit und
+die wesentlichen Neuerungen gegenüber dem bisherigen Recht;
+3. über die personellen und finanziellen Auswirkungen;
+4. über die Auswirkungen auf den Vollzug und die Gemeinden.
+3
 
 § 93
 
 2. mündliche
 
-Die Kommission kann den schriftlichen Bericht im Landrat mündlich ergänzen beziehungsweise, soweit kein schriftlicher
-Bericht vorgelegt wird, den Bericht vom Präsidium oder einem Mitglied mündlich erstatten lassen.
+Die Kommission kann den schriftlichen Bericht im Landrat mündlich
+ergänzen beziehungsweise, soweit kein schriftlicher Bericht vorgelegt
+wird, den Bericht vom Präsidium oder einem Mitglied mündlich erstatten
+lassen.
 § 93a
 
-Vorbereitung von Richterwahlen 8
+Vorbereitung von Richterwahlen8
 
-Das Landratsbüro unterbreitet nach Konsultation der Justizkommission dem Landrat einen Wahlvorschlag betreffend
-Richterwahlen.
-Parlamentarische Aufsichtskommissionen 8
+Das Landratsbüro unterbreitet nach Konsultation der Justizkommission
+dem Landrat einen Wahlvorschlag betreffend Richterwahlen.
+Parlamentarische Aufsichtskommissionen8
 
 3.
 § 94
 
-... 8
+...8
 
 § 95
 
-Kontrollen und Prüfungen 8
+Kontrollen und Prüfungen8
 
-1 Die Aufsichtskommission, die Justizkommission und die Finanzkommission nehmen die erforderlichen Kontrollen und
-Prüfungen vor; die Finanzkontrolle steht ihnen als Ausführungsorgan zur Verfügung.
-2 Diese Kommissionen können:
+Die Aufsichtskommission, die Justizkommission und die Finanzkommission nehmen die erforderlichen Kontrollen und Prüfungen vor; die
+Finanzkontrolle steht ihnen als Ausführungsorgan zur Verfügung.
+1
+
+2
+
+26
+
+Diese Kommissionen können:
+
+Landratsreglement, LRR
 
 1.
 
-im Rahmen des dafür im Voranschlag enthaltenen Kredites aussenstehende Fachleute gezielt mit einzelnen
-Kontrollaufgaben betrauen;
-
 2.
-
-für die Prüfung der Jahresrechnungen der selbstständigen kantonalen Anstalten zu deren Lasten
-Revisionsgesellschaften beiziehen.
-
-Inspektionen 8
 
 § 96
 
-1 Die Aufsichtskommission, die Justizkommission und die Finanzkommission können Inspektionen durchführen; in der
-Regel ist eine Inspektion vorgängig der zuständigen Direktion beziehungsweise dem zuständigen Gericht anzukündigen.
-2 Stellt sie Mängel in der Geschäftsführung fest oder will sie Empfehlungen abgeben, bietet sie vor Abschluss ihrer
-Beratungen der zuständigen Direktion beziehungsweise dem zuständigen Gericht Gelegenheit zur Stellungnahme.
-3 Sie prüft durch Nachkontrollen, ob die festgestellten Mängel behoben und ihre Empfehlungen verwirklicht worden
-sind.
+151.11
 
-Berichterstattung an den Landrat; direkte Erledigung 8
+im Rahmen des dafür im Voranschlag enthaltenen Kredites aussenstehende Fachleute gezielt mit einzelnen Kontrollaufgaben
+betrauen;
+für die Prüfung der Jahresrechnungen der selbstständigen kantonalen Anstalten zu deren Lasten Revisionsgesellschaften beiziehen.
+Inspektionen8
+
+Die Aufsichtskommission, die Justizkommission und die Finanzkommission können Inspektionen durchführen; in der Regel ist eine Inspektion vorgängig der zuständigen Direktion beziehungsweise dem zuständigen Gericht anzukündigen.
+1
+
+Stellt sie Mängel in der Geschäftsführung fest oder will sie Empfehlungen abgeben, bietet sie vor Abschluss ihrer Beratungen der zuständigen Direktion beziehungsweise dem zuständigen Gericht Gelegenheit
+zur Stellungnahme.
+2
+
+Sie prüft durch Nachkontrollen, ob die festgestellten Mängel behoben
+und ihre Empfehlungen verwirklicht worden sind.
+3
 
 § 97
 
-1 Die Aufsichtskommission, die Justizkommission und die Finanzkommission haben dem Landrat über die Ergebnisse
-ihrer Prüfungen Bericht zu erstatten und allenfalls Antrag zu stellen.
-2 Wo es gegeben erscheint, können sie allfällige Beanstandungen, Anregungen und Anträge der betreffenden Stelle
-direkt zur Kenntnis bringen.
+Berichterstattung an den Landrat; direkte Erledigung8
+
+Die Aufsichtskommission, die Justizkommission und die Finanzkommission haben dem Landrat über die Ergebnisse ihrer Prüfungen Bericht zu erstatten und allenfalls Antrag zu stellen.
+1
+
+Wo es gegeben erscheint, können sie allfällige Beanstandungen, Anregungen und Anträge der betreffenden Stelle direkt zur Kenntnis bringen.
+2
 
 4.
-
-Parlamentarische Untersuchungskommission
-
 § 98
 
+Parlamentarische Untersuchungskommission
 Einsetzung
 
-1 Die Einsetzung einer Parlamentarischen Untersuchungskommission richtet sich nach Art. 25 des Landratsgesetzes
+Die Einsetzung einer Parlamentarischen Untersuchungskommission
+richtet sich nach Art. 25 des Landratsgesetzes2.
+1
 
-2.
-2 Die Einsetzung einer Untersuchungskommission hindert die Durchführung von Verfahren betreffend die
-disziplinarische, vermögensrechtliche oder strafrechtliche Verantwortlichkeit oder interne Verfahren gemäss Art. 18–21
-des Personalgesetzes 5 nicht.
+Die Einsetzung einer Untersuchungskommission hindert die Durchführung von Verfahren betreffend die disziplinarische, vermögensrechtliche oder strafrechtliche Verantwortlichkeit oder interne Verfahren gemäss Art. 18-21 des Personalgesetzes5 nicht.
+2
 
+Stand: 1. März 2013
+
+27
+
+151.11
 § 99
+
+Landratsreglement, LRR
 
 Untersuchungsverfahren
 
-1 Das Untersuchungsverfahren richtet sich nach Art. 42–47 des Landratsgesetzes 2 .
-2 Für die Einvernahme von Zeuginnen und Zeugen, die Aussagepflicht, das Recht zur Zeugnisverweigerung und die
-Beweiserhebung gelten sinngemäss die einschlägigen Bestimmungen der Gesetzgebung über die
-Verwaltungsrechtspflege 6 . Geht aus dem Auftrag oder aus der Entwicklung der Ermittlung eindeutig hervor, dass sich
-eine Untersuchung ganz oder vorwiegend gegen eine bestimmte Person richtet, darf diese nur als Auskunftsperson
-befragt werden. Vor jeder Befragung ist festzustellen, ob sich die befragte Person als Auskunftsperson, als Zeugin
-beziehungsweise Zeuge oder als Sachverständige beziehungsweise Sachverständiger zu äussern hat.
-3 Nach Abschluss der Ermittlung und vor der Berichterstattung an den Landrat ist den Personen, denen gegenüber
-Vorwürfe erhoben werden, Gelegenheit zu geben, sich dazu vor der Untersuchungskommission zu äussern.
-4 Die vom Verfahren betroffene Behörde kann sich in einem Bericht zuhanden des Landrates zu den Ergebnissen der
-Untersuchung und zu den Anträgen äussern.
+Das Untersuchungsverfahren richtet sich nach Art. 42-47 des Landratsgesetzes2.
+1
+
+Für die Einvernahme von Zeuginnen und Zeugen, die Aussagepflicht,
+das Recht zur Zeugnisverweigerung und die Beweiserhebung gelten
+sinngemäss die einschlägigen Bestimmungen der Gesetzgebung über
+die Verwaltungsrechtspflege6. Geht aus dem Auftrag oder aus der Entwicklung der Ermittlung eindeutig hervor, dass sich eine Untersuchung
+ganz oder vorwiegend gegen eine bestimmte Person richtet, darf diese
+nur als Auskunftsperson befragt werden. Vor jeder Befragung ist festzustellen, ob sich die befragte Person als Auskunftsperson, als Zeugin
+beziehungsweise Zeuge oder als Sachverständige beziehungsweise
+Sachverständiger zu äussern hat.
+2
+
+Nach Abschluss der Ermittlung und vor der Berichterstattung an den
+Landrat ist den Personen, denen gegenüber Vorwürfe erhoben werden,
+Gelegenheit zu geben, sich dazu vor der Untersuchungskommission zu
+äussern.
+3
+
+Die vom Verfahren betroffene Behörde kann sich in einem Bericht
+zuhanden des Landrates zu den Ergebnissen der Untersuchung und zu
+den Anträgen äussern.
+4
 
 IV.
 
@@ -1312,31 +1623,46 @@ Formen
 Parlamentarische Initiative
 1. Gegenstand
 
-1 Mit der Parlamentarischen Initiative kann in der Form des ausgearbeiteten Entwurfes oder der allgemeinen Anregung
-der Erlass, die Änderung, die Ergänzung oder die Aufhebung von Verfassungs-, Gesetzesbestimmungen oder dieses
-Reglements beantragt werden.
-2 Das Landratsbüro verweigert die Entgegennahme einer Parlamentarischen Initiative, wenn sich diese auf
-Gegenstände bezieht, die bereits von einer nichtständigen landrätlichen Kommission beraten werden. Wird der
-Entscheid des Landratsbüros aus der Mitte des Rates angefochten, beschliesst der Landrat über die Entgegennahme
-der Initiative.
+Mit der Parlamentarischen Initiative kann in der Form des ausgearbeiteten Entwurfes oder der allgemeinen Anregung der Erlass, die Änderung, die Ergänzung oder die Aufhebung von Verfassungs-, Gesetzesbestimmungen oder dieses Reglements beantragt werden.
+1
+
+Das Landratsbüro verweigert die Entgegennahme einer Parlamentarischen Initiative, wenn sich diese auf Gegenstände bezieht, die bereits
+von einer nichtständigen landrätlichen Kommission beraten werden.
+Wird der Entscheid des Landratsbüros aus der Mitte des Rates angefochten, beschliesst der Landrat über die Entgegennahme der Initiative.
+2
+
+28
+
+Landratsreglement, LRR
 
 § 101
 
+151.11
+
 2. vorläufige Unterstützung
 
-1 Spätestens an der dritten nach der Eingabe stattfindenden Landratssitzung ist zu beschliessen, ob mindestens 20
-Ratsmitglieder die Parlamentarische Initiative vorläufig unterstützen.
-2 Bei einer vorläufigen Unterstützung ist die vorberatende Kommission sofort zu wählen.
+Spätestens an der dritten nach der Eingabe stattfindenden Landratssitzung ist zu beschliessen, ob mindestens 20 Ratsmitglieder die Parlamentarische Initiative vorläufig unterstützen.
+1
+
+Bei einer vorläufigen Unterstützung ist die vorberatende Kommission
+sofort zu wählen.
+2
 
 § 102
 
 3. Kommission
 
-1 Die Kommission zieht den Entwurf in Beratung, sofern ein ausgearbeiteter Entwurf vorliegt; sie kann Änderungen
-beantragen, einen Gegenentwurf ausarbeiten oder dem Rat die Ablehnung der Parlamentarischen Initiative beantragen.
-2 Liegt nur eine allgemeine Anregung vor, erarbeitet die Kommission einen Entwurf.
-3 Unterbreitet die Kommission ihren Bericht und Antrag nicht binnen zwei Jahren, entscheidet der Landrat, ob die Frist
-verlängert oder die Initiative abgeschrieben wird.
+Die Kommission zieht den Entwurf in Beratung, sofern ein ausgearbeiteter Entwurf vorliegt; sie kann Änderungen beantragen, einen Gegenentwurf ausarbeiten oder dem Rat die Ablehnung der Parlamentarischen Initiative beantragen.
+1
+
+Liegt nur eine allgemeine Anregung vor, erarbeitet die Kommission
+einen Entwurf.
+2
+
+Unterbreitet die Kommission ihren Bericht und Antrag nicht binnen
+zwei Jahren, entscheidet der Landrat, ob die Frist verlängert oder die
+Initiative abgeschrieben wird.
+3
 
 § 103
 
@@ -1347,176 +1673,203 @@ Der Regierungsrat kann dem Landrat binnen sechs Monaten eine Stellungnahme abgeb
 
 Motion
 
-1 Mit einer Motion wird der Regierungsrat beauftragt:
+Mit einer Motion wird der Regierungsrat beauftragt:
+1. eine Änderung der Kantonsverfassung einzuleiten;
+2. den Erlass, die Aufhebung oder die Änderung eines Gesetzes einzuleiten;
+3. eine Verfügung oder einen Beschluss vorzubereiten, soweit der
+Landrat hierfür zuständig ist.
+1
 
-1.
+Unzulässig sind Motionen über:
+1. die Zulässigkeit eines Antrages zuhanden einer Volksabstimmung;
+2. die Kürzung oder Streichung eines beschlossenen Voranschlagskredites oder den Voranschlag als Ganzes;
+3. die genehmigte Staatsrechnung;
+4. Wahlen;
+5. die Erteilung des Kantonsbürgerrechts;
+6. Begnadigungen;
+7. Beschwerden und Petitionen;
+2
 
-eine Änderung der Kantonsverfassung einzuleiten;
+Stand: 1. März 2013
 
-2.
+29
 
-den Erlass, die Aufhebung oder die Änderung eines Gesetzes einzuleiten;
+151.11
 
-3.
+Landratsreglement, LRR
 
-eine Verfügung oder einen Beschluss vorzubereiten, soweit der Landrat hierfür zuständig ist.
-2 Unzulässig sind Motionen über:
-
-1.
-
-die Zulässigkeit eines Antrages zuhanden einer Volksabstimmung;
-
-2.
-
-die Kürzung oder Streichung eines beschlossenen Voranschlagskredites oder den Voranschlag als Ganzes;
-
-3.
-
-die genehmigte Staatsrechnung;
-
-4.
-
-Wahlen;
-
-5.
-
-die Erteilung des Kantonsbürgerrechts;
-
-6.
-
-Begnadigungen;
-
-7.
-
-Beschwerden und Petitionen;
-
-8.
-
-Vernehmlassungen des Regierungsrates;
-
-9.
-
-Personalangelegenheiten, die einzelne Personen betreffen;
-
-10.
-
-Verfahrensbeschlüsse.
-
+8. Vernehmlassungen des Regierungsrates;
+9. Personalangelegenheiten, die einzelne Personen betreffen;
+10. Verfahrensbeschlüsse.
 § 105
 
 Einfaches Auskunftsbegehren
 
-Ist ein Einfaches Auskunftsbegehren spätestens zehn Tage vor einer Landratssitzung beim Landratssekretariat
-hinterlegt, muss es am Ende der nächstfolgenden Landratssitzung beantwortet werden; andernfalls wird es an der
-übernächsten Landratssitzung beantwortet.
+Ist ein Einfaches Auskunftsbegehren spätestens zehn Tage vor einer
+Landratssitzung beim Landratssekretariat hinterlegt, muss es am Ende
+der nächstfolgenden Landratssitzung beantwortet werden; andernfalls
+wird es an der übernächsten Landratssitzung beantwortet.
 B.
-
-Verfahren
-
 § 106
 
+Verfahren
 Einreichung und Rückzug
 
-1 Parlamentarische Vorstösse können jederzeit beim Landratssekretariat schriftlich eingereicht werden; sie sind zu
-begründen. Das Landratsbüro prüft sie auf ihre formale Richtigkeit. Vorstösse können von mehreren Ratsmitgliedern
-unterzeichnet sein. Die erstunterzeichnende Person gilt als Urheberin beziehungsweise Urheber. Vorstösse von
-Kommissionen sind vom Präsidium zu unterzeichnen.
-2 Vorstösse zu Angelegenheiten des Rates gehen an das Landratsbüro, die übrigen werden vom Landratsbüro dem
-Regierungsrat überwiesen. Das Landratspräsidium gibt dem Landrat zu Beginn der auf die Einreichung folgenden
-Landratssitzung von den eingegangenen parlamentarischen Vorstössen Kenntnis.
-3 Vorstösse können von der Urheberin beziehungsweise vom Urheber jederzeit ohne Zustimmung der
-Mitunterzeichnenden schriftlich ganz oder teilweise zurückgezogen werden.
+Parlamentarische Vorstösse können jederzeit beim Landratssekretariat schriftlich eingereicht werden; sie sind zu begründen. Das Landratsbüro prüft sie auf ihre formale Richtigkeit. Vorstösse können von mehreren Ratsmitgliedern unterzeichnet sein. Die erstunterzeichnende Person
+gilt als Urheberin beziehungsweise Urheber. Vorstösse von Kommissionen sind vom Präsidium zu unterzeichnen.
+1
+
+Vorstösse zu Angelegenheiten des Rates gehen an das Landratsbüro, die übrigen werden vom Landratsbüro dem Regierungsrat überwiesen. Das Landratspräsidium gibt dem Landrat zu Beginn der auf die
+Einreichung folgenden Landratssitzung von den eingegangenen parlamentarischen Vorstössen Kenntnis.
+2
+
+Vorstösse können von der Urheberin beziehungsweise vom Urheber
+jederzeit ohne Zustimmung der Mitunterzeichnenden schriftlich ganz
+oder teilweise zurückgezogen werden.
+3
 
 § 107
 
-Dringlichkeit
+Dringlichkeit11
 
-1 Der Landrat kann auf Antrag der Urheberin beziehungsweise des Urhebers, aus der Mitte des Rates oder des
-Regierungsrates die Behandlung eines Vorstosses (ohne Kleine Anfrage und Einfaches Auskunftsbegehren) dringlich
+Der Landrat kann auf Antrag die Behandlung einer Motion, eines
+Postulats oder einer Interpellation dringlich erklären.
+1
 
-erklären.
-2 In diesem Fall ist der Vorstoss binnen zweier Monate seit der Dringlicherklärung oder in der ersten auf diese Frist
+In diesem Fall hat der Regierungsrat seine Stellungnahme binnen
+zweier Monate seit der Dringlicherklärung abzugeben.
+2
 
-folgenden Landratssitzung zu behandeln. 8
+30
+
+Landratsreglement, LRR
+
 § 108
+
+151.11
 
 Behandlung
 1. Vorbereitung
 
-1 Motionen, Postulate und Interpellationen werden auf die Tagesordnung des Landrates gesetzt, wenn der
-Regierungsrat seine Stellungnahme dazu schriftlich abgegeben hat.
-2 Der Regierungsrat hat binnen sechs Monaten seit der Überweisung des Vorstosses seine Stellungnahme
-abzugeben; vorbehalten bleibt § 107. Ist die Einhaltung dieser Frist aus stichhaltigen Gründen nicht möglich, hat der
-Regierungsrat die Urheberin beziehungsweise den Urheber des Vorstosses sowie das Landratsbüro über die Gründe
-der Verzögerung schriftlich zu informieren.
+Motionen, Postulate und Interpellationen werden auf die Tagesordnung des Landrates gesetzt, wenn der Regierungsrat seine Stellungnahme dazu schriftlich abgegeben hat.
+1
+
+Der Regierungsrat hat binnen sechs Monaten seit der Überweisung
+des Vorstosses seine Stellungnahme abzugeben; vorbehalten bleibt §
+107. Ist die Einhaltung dieser Frist aus stichhaltigen Gründen nicht möglich, hat der Regierungsrat die Urheberin beziehungsweise den Urheber
+des Vorstosses sowie das Landratsbüro über die Gründe der Verzögerung schriftlich zu informieren.
+2
 
 § 109
 
 2. Eintreten
 
-1 Die Begründung des Vorstosses sowie die Stellungnahme des Regierungsrates werden als bekannt vorausgesetzt.
-2 Bei Motionen und Postulaten lässt das Landratspräsidium sofort über Eintreten diskutieren und abstimmen. Bei
-Interpellationen hat die Urheberin beziehungsweise der Urheber in allen Fällen das Recht zu erklären, ob die erhaltene
-schriftliche Auskunft befriedigt oder nicht.
+Die Begründung des Vorstosses sowie die Stellungnahme des Regierungsrates werden als bekannt vorausgesetzt.
+1
+
+Bei Motionen und Postulaten lässt das Landratspräsidium sofort über
+Eintreten diskutieren und abstimmen. Bei Interpellationen hat die Urheberin beziehungsweise der Urheber in allen Fällen das Recht zu erklären, ob die erhaltene schriftliche Auskunft befriedigt oder nicht.
+2
 
 § 110
 
 3. Beratung, Diskussion, schriftliche Erledigung
 
-1 Jedes Ratsmitglied kann sich zu Motionen und Postulaten äussern, wobei neben der unveränderten Gutheissung,
-auch die Änderung, Ergänzung, Umwandlung sowie Ablehnung beantragt werden kann. Ist eine Motion oder ein Postulat
-inhaltlich teilbar, kann der Rat über die einzelnen Punkte getrennt beraten und abstimmen.
-2 Bei Interpellationen findet eine Diskussion statt, wenn sie von einem Ratsmitglied verlangt wird.
-3 Kleine Anfragen werden im Rat nicht behandelt. Sie sind vom Regierungsrat innerhalb von zwei Monaten seit ihrer
-Überweisung schriftlich zu beantworten, wobei Anfrage und Antwort allen Mitgliedern des Landrates zugestellt werden;
-zu Beginn der nächstfolgenden Landratssitzung stellt das Landratspräsidium die erfolgte Zustellung von Anfrage und
-Antwort fest.
-4 Einfache Auskunftsbegehren werden vom Regierungsrat mündlich beantwortet; eine Diskussion und eine
-Beschlussfassung finden nicht statt.
+Jedes Ratsmitglied kann sich zu Motionen und Postulaten äussern,
+wobei neben der unveränderten Gutheissung, auch die Änderung, Ergänzung, Umwandlung sowie Ablehnung beantragt werden kann. Ist
+eine Motion oder ein Postulat inhaltlich teilbar, kann der Rat über die
+einzelnen Punkte getrennt beraten und abstimmen.
+1
 
+2
+
+Bei Interpellationen findet eine Diskussion statt.11
+
+Kleine Anfragen werden im Rat nicht behandelt. Sie sind vom Regierungsrat innerhalb von zwei Monaten seit ihrer Überweisung schriftlich
+zu beantworten, wobei Anfrage und Antwort allen Mitgliedern des Landrates zugestellt werden; zu Beginn der nächstfolgenden Landratssitzung
+stellt das Landratspräsidium die erfolgte Zustellung von Anfrage und
+Antwort fest.
+3
+
+Einfache Auskunftsbegehren werden vom Regierungsrat mündlich
+beantwortet; eine Diskussion und eine Beschlussfassung finden nicht
+statt.
+4
+
+Stand: 1. März 2013
+
+31
+
+151.11
 § 111
+
+Landratsreglement, LRR
 
 4. Beschlussfassung
 
-1 Der Landrat entscheidet mit der Schlussabstimmung aufgrund des aus der Beratung hervorgegangenen Wortlautes
-über die Gutheissung oder Ablehnung einer Motion oder eines Postulates.
-2 Über Interpellationen und Einfache Auskunftsbegehren werden keine Beschlüsse gefasst. Das Geschäft ist nach der
-Erklärung der Urheberin beziehungsweise des Urhebers oder nach Abschluss der Diskussion erledigt.
+Der Landrat entscheidet mit der Schlussabstimmung aufgrund des
+aus der Beratung hervorgegangenen Wortlautes über die Gutheissung
+oder Ablehnung einer Motion oder eines Postulates.
+1
+
+Über Interpellationen und Einfache Auskunftsbegehren werden keine
+Beschlüsse gefasst. Das Geschäft ist nach der Erklärung der Urheberin
+beziehungsweise des Urhebers oder nach Abschluss der Diskussion
+erledigt.
+2
 
 § 112
+1
 
 5. Weiterbehandlung
 
-1 Der Regierungsrat erfüllt gutgeheissene Motionen und Postulate.
-2 Er erfüllt ein Postulat, indem er in einem separaten Bericht, im Rechenschaftsbericht oder im Rahmen einer Vorlage
-Bericht erstattet. Separate Berichte kann das Landratsbüro einer Kommission zur Prüfung zuweisen oder sie selbst
-prüfen.
-3 Der Regierungsrat erstattet in einem besonderen Abschnitt des Rechenschaftsberichtes dem Landrat jährlich Bericht
-über die noch nicht abgeschriebenen Motionen und Postulate.
+Der Regierungsrat erfüllt gutgeheissene Motionen und Postulate.
+
+Er erfüllt ein Postulat, indem er in einem separaten Bericht, im Rechenschaftsbericht oder im Rahmen einer Vorlage Bericht erstattet.
+Separate Berichte kann das Landratsbüro einer Kommission zur Prüfung zuweisen oder sie selbst prüfen.
+2
+
+Der Regierungsrat erstattet in einem besonderen Abschnitt des Rechenschaftsberichtes dem Landrat jährlich Bericht über die noch nicht
+abgeschriebenen Motionen und Postulate.
+3
 
 § 113
 
 6. Abschreibung
 a) vor der Behandlung im Landrat
 
-1 Motionen, Postulate und Interpellationen werden abgeschrieben, wenn ihre Urheberin beziehungsweise ihr Urheber
-aus dem Landrat ausscheidet und sie nicht von einem Landratsmitglied bis zur nächstfolgenden Landratssitzung
-übernommen werden; die Übernahme erfolgt in der Form einer schriftlichen Erklärung zuhanden des Landratsbüros.
-2 Motionen und Postulate sind auf Antrag des Regierungsrates oder des Landratsbüros abzuschreiben, wenn sie in der
-Zwischenzeit erfüllt worden sind.
+Motionen, Postulate und Interpellationen werden abgeschrieben,
+wenn ihre Urheberin beziehungsweise ihr Urheber aus dem Landrat
+ausscheidet und sie nicht von einem Landratsmitglied bis zur nächstfolgenden Landratssitzung übernommen werden; die Übernahme erfolgt in
+der Form einer schriftlichen Erklärung zuhanden des Landratsbüros.
+1
+
+Motionen und Postulate sind auf Antrag des Regierungsrates oder
+des Landratsbüros abzuschreiben, wenn sie in der Zwischenzeit erfüllt
+worden sind.
+2
 
 § 114
 
 b) von gutgeheissenen Vorstössen
 
-1 Der Regierungsrat oder eine landrätliche Kommission können im Rahmen einer Vorlage die Abschreibung von
-erfüllten Vorstössen beantragen; der Regierungsrat kann die Abschreibung auch im Rahmen des
+Der Regierungsrat oder eine landrätliche Kommission können im
+Rahmen einer Vorlage die Abschreibung von erfüllten Vorstössen beantragen; der Regierungsrat kann die Abschreibung auch im Rahmen des
 Rechenschaftsberichtes beantragen.
-2 Für Motionen und Postulate, die vor mehr als drei Jahren gutgeheissen wurden, aber noch nicht erfüllt sind, stellt der
-Regierungsrat in einem besonderen Abschnitt des Rechenschaftsberichtes den begründeten Antrag auf Abschreibung
-oder Aufrechterhaltung.
-3 Das Landratsbüro wacht über die beförderliche Erledigung der vor mehr als drei Jahren gutgeheissenen Motionen
-und Postulate.
+1
+
+Für Motionen und Postulate, die vor mehr als drei Jahren gutgeheissen wurden, aber noch nicht erfüllt sind, stellt der Regierungsrat in ei2
+
+32
+
+Landratsreglement, LRR
+
+151.11
+
+nem besonderen Abschnitt des Rechenschaftsberichtes den begründeten Antrag auf Abschreibung oder Aufrechterhaltung.
+Das Landratsbüro wacht über die beförderliche Erledigung der vor
+mehr als drei Jahren gutgeheissenen Motionen und Postulate.
+3
 
 V.
 
@@ -1524,52 +1877,53 @@ V.
 
 § 115
 
-Umbenennungen
+…11
 
-Die Staatskanzlei wird ermächtigt, bei der Nachführung der Nidwaldner Gesetzessammlung in den jeweiligen Gesetzen,
-Verordnungen und Reglementen den Begriff «Staatswirtschaftskommission» durch «Finanz- und
-Geschäftsprüfungskommission» zu ersetzen.
 § 116
 
 Inkrafttreten
 
-1 Dieses Reglement tritt auf den 1. Oktober 1998 in Kraft.
-2 Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
-3 Alle mit ihm im Widerspruch stehenden Bestimmungen sind aufgehoben.
+1
 
-Endnoten
+Dieses Reglement tritt auf den 1. Oktober 1998 in Kraft.
+
+Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung
+aufzunehmen.
+2
+
+Alle mit ihm im Widerspruch stehenden Bestimmungen sind aufgehoben.
+____________________
+3
+
 1
 
 A 1998, 1731
-
+NG 151.1
+3
+NG 161.12
+4
+NG 161.1
+5
+NG 165.1
+6
+NG 265.1
+7
+Fassung gemäss Landratsbeschluss vom 22. Mai 2002, A 2002, 821; in Kraft seit
+1. September 2002
+8
+Fassung gemäss Landratsbeschluss vom 22. Oktober 2003, A 2003, 1475; in Kraft seit
+1. Juli 2004
+9
+Fassung gemäss Landratsbeschluss vom 28. März 2012, A 2012, 527; in Kraft seit
+1. Juli 2012
+10
+Fassung gemäss Landratsbeschluss vom 21. November 2012, A 2012, 1792; in Kraft
+seit 1. März 2013
+11
+Fassung gemäss Landratsbeschluss vom 30. Januar 2013, A 2013, 197; in Kraft seit
+1. März 2013
 2
 
-NG 151.1
+Stand: 1. März 2013
 
-3
-
-NG 161.12
-
-4
-
-NG 161.1
-
-5
-
-NG 165.1
-
-6
-
-NG 265.1
-
-7
-
-Fassung gemäss Landratsbeschluss vom 22. Mai 2002, A 2002, 821; in Kraft seit 1. September 2002
-
-8
-
-Fassung gemäss Landratsbeschluss vom 22. Oktober 2003, A 2003, 1475; in Kraft seit 1. Juli 2004
-
-9
-
-Fassung gemäss Landratsbeschluss vom 28. März 2012, A 2012, 527; in Kraft seit 1. Juli 2012
+33
