@@ -4,8 +4,8 @@ sr: "512.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/754"
 title: "Ordinanza del 5 dicembre 2003 sul tiro fuori del servizio (Ordinanza sul tiro)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20120101-it-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20130301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20130301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul tiro fuori del servizio
 512.31
 
 (Ordinanza sul tiro)
-del 5 dicembre 2003 (Stato 1° gennaio 2012)
+del 5 dicembre 2003 (Stato 1° marzo 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 63 capoversi 3 e 4, 125 capoverso 3 e 150 capoverso 1 della
@@ -138,7 +138,7 @@ armi da fuoco portatili:
 Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6795).
 
-Tiro fuori del servizio – O
+Tiro fuori del servizio. O
 
 b.
 
@@ -283,7 +283,7 @@ Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 201
 (RU 2011 6191).
 RS 514.10
 
-Tiro fuori del servizio – O
+Tiro fuori del servizio. O
 
 Art. 10
 
@@ -355,8 +355,9 @@ b.
 gli stranieri con un permesso di domicilio, sempre che la società di tiro interessata abbia ricevuto un’autorizzazione da parte dell’autorità militare cantonale per la loro partecipazione;
 
 c.12 gli stranieri senza permesso di domicilio, sempre che abbiano presentato
-all’autorità cantonale competente un’attestazione ufficiale secondo l’articolo 9a capoverso 1bis della legge del 20 giugno 199713 sulle armi e tale autorità abbia concesso alla società di tiro interessata un’autorizzazione per la
-loro partecipazione.
+all’autorità cantonale competente un’attestazione ufficiale secondo l’articolo 9a capoverso 1bis della legge del 20 giugno 199713 sulle armi e tale
+autorità abbia concesso alla società di tiro interessata un’autorizzazione per
+la loro partecipazione.
 11
 12
 13
@@ -448,7 +449,7 @@ Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 201
 (RU 2011 6191).
 RS 514.54
 
-Tiro fuori del servizio – O
+Tiro fuori del servizio. O
 
 Art. 16
 
@@ -612,7 +613,7 @@ esercizi di tiro in seno alla società.
 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6191).
 
-Tiro fuori del servizio – O
+Tiro fuori del servizio. O
 
 512.31
 
@@ -730,7 +731,7 @@ Aggruppamento Difesa
 
 10
 
-Tiro fuori del servizio – O
+Tiro fuori del servizio. O
 
 Art. 3223
 
@@ -883,7 +884,7 @@ dei corsi d’istruzione e di ripetizione destinati ai monitori di tiro e ai mon
 
 12
 
-Tiro fuori del servizio – O
+Tiro fuori del servizio. O
 
 512.31
 
@@ -929,7 +930,8 @@ sono assicurati conformemente alla legge federale del 19 giugno 199226 sull’as
 2 I partecipanti agli esercizi federali, ai relativi esercizi preliminari e ai corsi di tiro
 
 (eccettuati i corsi di tiro per ritardatari e i corsi di tiro per «rimasti») sono assicurati
-contro le conseguenze di danni materiali e le pretese in materia di responsabilità civile presso l’Assicurazione infortuni delle società svizzere di tiro. La Confederazione versa alle società di tiro corrispondenti indennità conformemente agli articoli 38 lettera c e 40 capoverso 2.
+contro le conseguenze di danni materiali e le pretese in materia di responsabilità
+civile presso l’Assicurazione infortuni delle società svizzere di tiro. La Confederazione versa alle società di tiro corrispondenti indennità conformemente agli articoli 38 lettera c e 40 capoverso 2.
 Art. 43
 
 Franchigia di tassa
@@ -1004,6 +1006,10 @@ b.
 
 la chiamata al corso di tiro per «rimasti» (art. 17);
 
+c.
+
+l’esclusione dagli esercizi federali facoltativi, per i non obbligati al tiro
+anche l’esclusione dal programma obbligatorio, fino a cinque anni;
 RS 510.301.1
 Abrogati dal n. II 37 dell’O dell’8 nov. 2006 (Revisione totale dell’organizzazione
 giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
@@ -1012,16 +1018,11 @@ modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione ma
 L sull’assicurazione per la vecchiaia e per i superstiti), in vigore dal 1° gen. 2007
 (RU 2006 4739).
 
-Tiro fuori del servizio – O
-
-512.31
-
-c.
-
-l’esclusione dagli esercizi federali facoltativi, per i non obbligati al tiro
-anche l’esclusione dal programma obbligatorio, fino a cinque anni;
+Tiro fuori del servizio. O
 
 d.
+
+512.31
 
 l’esclusione di membri del comitato della società che non adempiono i loro
 obblighi.
@@ -1084,6 +1085,8 @@ e membri di commissioni cantonali di tiro
 
 In caso di disbrigo lacunoso dei lavori amministrativi oppure di mancato rispetto dei
 termini, l’Aggruppamento Difesa può ridurre o cancellare l’indennità giornaliera per
+gli oneri amministrativi degli ufficiali federali di tiro nonché dei presidenti e dei
+membri di commissioni cantonali di tiro.
 
 30
 
@@ -1093,12 +1096,9 @@ Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 201
 15
 
 512.31
+Art. 53a31
 
 Istruzione
-
-gli oneri amministrativi degli ufficiali federali di tiro nonché dei presidenti e dei
-membri di commissioni cantonali di tiro.
-Art. 53a31
 
 Provvedimenti contro i detentori di un’arma in prestito
 
@@ -1122,11 +1122,52 @@ circondario del ritiro cautelativo dell’arma in prestito.
 4 Indicando i motivi, anche terzi che hanno accesso all’arma in prestito possono, in
 
 caso di segni o indizi giusta il capoverso 1, consegnarla a un centro logistico o a un
-punto di ristabilimento della BLEs oppure alla polizia in vista del deposito cautelativo.
+punto di ristabilimento della Base logistica dell’esercito oppure alla polizia in vista
+del deposito cautelativo.33
 5 Lo Stato maggiore di condotta dell’esercito decide se l’arma viene ritirata definiti-
 
 vamente oppure riconsegnata al detentore precedente.
+Art. 53b34
+
+Ulteriori provvedimenti
+
+1 La Base logistica dell’esercito ritira l’arma in prestito quando il suo detentore non
+
+adempie più le condizioni per conservarla.
+2 Può incaricare i comandanti di circondario di ritirare l’arma in prestito. L’incarico
+
+deve essere motivato per scritto.
+3 Il comandante di circondario ordina il ritiro dell’arma in prestito. Può incaricare
+
+del ritiro il corpo di polizia cantonale.
+Art. 53c35
+
+Restituzione e ritiro dell’arma personale in prestito
+
+Il DDPS stabilisce le condizioni per la restituzione e il ritiro dell’arma personale in
+prestito.
+
+31
+32
+33
+34
+35
+
+16
+
+Introdotto dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6497).
+Nuovo testo giusta il n. I 11 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+Nuovo testo giusta il n. I dell’O del 23 gen. 2013, in vigore dal 1° mar. 2013
+(RU 2013 555).
+Introdotto dal n. I dell’O del 23 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 555).
+Introdotto dal n. I dell’O del 23 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 555).
+
+Tiro fuori del servizio. O
+
 Art. 54
+
+512.31
 
 Sanzioni penali
 
@@ -1136,19 +1177,6 @@ si fonda sulle disposizioni applicabili del Codice penale militare o del Codice 
 2 In casi gravi, occorre proporre al DDPS l’apertura di un’inchiesta da parte di un
 
 tribunale militare.
-
-31
-32
-
-16
-
-Introdotto dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6497).
-Nuovo testo giusta il n. I 11 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5971).
-
-Tiro fuori del servizio – O
-
-512.31
 
 Sezione 12: Disposizioni finali
 Art. 55
@@ -1160,20 +1188,20 @@ Art. 56
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 27 febbraio 199133 sul tiro fuori del servizio è abrogata.
+L’ordinanza del 27 febbraio 199136 sul tiro fuori del servizio è abrogata.
 Art. 57
 
 Modifica del diritto vigente
 
-...34
+...37
 Art. 58
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-33
-34
+36
+37
 
 [RU 1991 662, 1996 759, 1997 2624]
 La mod. può essere consultata alla RU 2003 5119.
@@ -1184,15 +1212,16 @@ La mod. può essere consultata alla RU 2003 5119.
 
 Istruzione
 
-Allegato35
+Allegato38
 (art. 41 cpv. 2)
 
 Prezzo di vendita delle munizioni d’ordinanza
 Il prezzo di vendita delle munizioni d’ordinanza per armi da fuoco portatili e armi
 corte da fuoco è di 30 centesimi per cartuccia.
 
-35
+38
 
 18
 
-Introdotto dal n. II dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 6191).
+Introdotto dal n. II dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6191).
