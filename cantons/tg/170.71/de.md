@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "170.71"
 title: "Verordnung des Regierungsrates über den Datenschutz"
 lang: "de"
-version: "2008-12-05"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.71/versions/617/show_as_json"
+version: "2013-03-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.71/versions/2020/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17907"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über den Datenschutz
 
-(Datenschutzverordnung)
+(Datenschutzverordnung, TG DSV)
 
-vom 04.11.2008 (Stand 05.12.2008)
+vom 04.11.2008 (Stand 01.03.2013)
 
 # 1. Allgemeine Bestimmungen
 
@@ -44,7 +44,7 @@ vom 04.11.2008 (Stand 05.12.2008)
 
 ###### § 4 Unverhältnismässiger Verwaltungsaufwand
 
-<sup>1</sup> Ein unverhältnismässiger Verwaltungsaufwand im Sinne von § 20a Absatz 2 des Gesetzes liegt insbesondere dann vor, wenn:
+<sup>1</sup> Ein unverhältnismässiger Verwaltungsaufwand im Sinne von § 20a Abs. 2 des Gesetzes liegt insbesondere dann vor, wenn:
 
 - 1. eine Person wiederholt in derselben Angelegenheit ein Gesuch stellt;
 - 2. die gesuchstellende Person trotz Aufforderung des verantwortlichen Organs ihrer Mitwirkungspflicht nicht nachkommt;
@@ -54,9 +54,9 @@ vom 04.11.2008 (Stand 05.12.2008)
 
 ###### § 5 Datenschutzbeauftragte oder Datenschutzbeauftragter
 
-<sup>1</sup> Die oder der Beauftragte für den Datenschutz (Datenschutzbeauftragte oder Datenschutzbeauftragter) wird auf eine Amtsdauer von vier Jahren gewählt.
+<sup>1</sup> Die oder der Beauftragte für den Datenschutz (Datenschutzbeauftragte oder Datenschutzbeauftragter) wird auf eine Amtsdauer von vier Jahren gewählt. \*
 
-<sup>2</sup> Sie oder er ist administrativ der Finanzkontrolle zugeordnet.
+<sup>2</sup> Sie oder er ist administrativ der Staatskanzlei zugeordnet. \*
 
 ###### § 6 Aufsichtsstelle der Gemeinden
 
@@ -80,15 +80,15 @@ vom 04.11.2008 (Stand 05.12.2008)
 
 <sup>1</sup> Das verantwortliche Organ führt das Register der von ihm angelegten Datensammlungen in einer für die Übernahme in das zentrale Register geeigneten Form. Die Aufsichtsstelle kann dazu Weisungen erlassen.
 
-<sup>2</sup> Kurzfristig verwendete Datensammlungen im Sinne von § 14 Absatz 3 Ziffer 1 des Gesetzes sind solche, die nur vorübergehend, insbesondere während der Dauer eines Verwaltungsverfahrens, geführt werden.
+<sup>2</sup> Kurzfristig verwendete Datensammlungen im Sinne von § 14 Abs. 3 Ziff. 1 des Gesetzes sind solche, die nur vorübergehend, insbesondere während der Dauer eines Verwaltungsverfahrens, geführt werden.
 
-<sup>3</sup> Ausschliesslich persönliche Arbeitsmittel im Sinne von § 14 Absatz 3 Ziffer 4 des Gesetzes sind Datensammlungen, die der Arbeitserleichterung dienen und auf die nur die verantwortliche Person oder deren Stellvertretung Zugriff hat.
+<sup>3</sup> Ausschliesslich persönliche Arbeitsmittel im Sinne von § 14 Abs. 3 Ziff. 4 des Gesetzes sind Datensammlungen, die der Arbeitserleichterung dienen und auf die nur die verantwortliche Person oder deren Stellvertretung Zugriff hat.
 
 <sup>4</sup> Das zentrale Register enthält für jedes verantwortliche Organ innerhalb des Zuständigkeitsbereiches die Angaben über die von ihm angelegten Datensammlungen.
 
 ###### § 10 Meldepflicht
 
-<sup>1</sup> Das verantwortliche Organ meldet Errichtung und Aufgabe von registrierungspflichtigen Datensammlungen mit den Angaben gemäss § 14 Absatz 2 des Gesetzes der Aufsichtsstelle.
+<sup>1</sup> Das verantwortliche Organ meldet Errichtung und Aufgabe von registrierungspflichtigen Datensammlungen mit den Angaben gemäss § 14 Abs. 2 des Gesetzes der Aufsichtsstelle.
 
 ###### § 11 Adressbücher und Nachschlagewerke
 
@@ -141,7 +141,7 @@ vom 04.11.2008 (Stand 05.12.2008)
 
 ###### § 15 Geltendmachung weitergehender Rechte
 
-<sup>1</sup> Gesuche um Geltendmachung weitergehender Rechte im Sinne der §§ 22, 23 und 23a des Gesetzes sind schriftlich und begründet beim verantwortlichen Organ einzureichen. Die gesuchstellende Person hat sich über ihre Identität auszuweisen.
+<sup>1</sup> Gesuche um Geltendmachung weitergehender Rechte im Sinne von § 22, § 23 und § 23a des Gesetzes sind schriftlich und begründet beim verantwortlichen Organ einzureichen. Die gesuchstellende Person hat sich über ihre Identität auszuweisen.
 
 # 4. Schlussbestimmungen
 
@@ -160,3 +160,5 @@ ABl. 45/2008
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 04.11.2008 | 05.12.2008 | Erstfassung | ABl. 45/2008 |
+| § 5 Abs. 1 | 05.02.2013 | 01.03.2013 | geändert | 6/2013 |
+| § 5 Abs. 2 | 05.02.2013 | 01.03.2013 | geändert | 6/2013 |
