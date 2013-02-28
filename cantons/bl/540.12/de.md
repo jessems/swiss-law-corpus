@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "540.12"
 title: "Verordnung über den Fähigkeitsausweis und gleichwertige Nachweise zur Führung eines gastwirtschaftlichen Betriebes"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/8062/de"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/8070/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2215"
 format: "pdf"
 ---
@@ -15,146 +15,407 @@ format: "pdf"
 
 Verordnung
 über den Fähigkeitsausweis und gleichwertige Nachweise
-zur Führung eines gastwirtschaftlichen Betriebes1
-Vom 28. April 1998
+zur Führung eines gastwirtschaftlichen Betriebes *
+Vom 28. April 1998 (Stand 1. März 2013)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 19 des Gesetzes vom 26. Februar 19591) über das Gastgewerbe
+und den Klein- und Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz),
+beschliesst:
+§ 1*
+1
+Der Nachweis der fachlichen Eignung zur Führung eines gastwirtschaftlichen
+Betriebes kann erbracht werden durch:
+a.
+Ablegen der basellandschaftlichen Fachprüfung oder
+*
+b.
+Nachweis einer von der Sicherheitsdirektion (kurz Direktion) anerkannten
+auswärtigen Fachprüfung oder
+c.
+Nachweis einer anderen gleichwertigen Ausbildung oder
+d.
+Nachweis einer Berufserfahrung von mindestens 3 aufeinanderfolgenden
+Jahren in einer gleichwertigen Tätigkeit und Stellung; die Überprüfung der
+Eignung sowie Auflagen nach Absatz 2 bleiben vorbehalten.
+2
+Die Direktion entscheidet über die Anerkennung von Nachweisen nach den
+Buchstaben b, c und d. Sie kann die Anerkennung mit Auflagen verbinden, wonach in einzelnen Fächern Anpassungslehrgänge und/oder Ergänzungsprüfungen durchzuführen bzw. abzulegen sind.
+3
+Die Direktion kann die Kandidatinnen und Kandidaten bei Ablegung der
+basellandschaftlichen Fachprüfung von einzelnen Prüfungsfächern befreien,
+sofern sie bereits über einen beruflichen Fachausweis verfügen.
+4
+Die Direktion kann den Bewerberinnen und Bewerbern die nachgesuchte Bewilligung zur Führung eines gastwirtschaftlichen Betriebes in besonders dringenden Fällen ausnahmsweise schon vor der Ablegung der Fachprüfungen,
+unter dem Vorbehalt der bestandenen Prüfung, erteilen.
+§ 2*
 
-540.12
+…
+
+1) GS 21.425, SGS 540
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0121
 
 2
 
-§3
-Die Anmeldung zur Fachprüfung erfolgt schriftlich bei der Direktion unter Angabe
-der Personalien sowie der Ausbildung und der bisherigen beruflichen Tätigkeit.
-§4
-Der Regierungsrat setzt zur Durchführung der Prüfungen eine Wirteprüfungskommission ein. Diese besteht aus fünf Mitgliedern, davon je eine Vertreterin
-oder ein Vetreter der JPMD und des Kantonalen Laboratoriums. Die Kommission
-konstituiert sich selbst und zieht zu den Prüfungen erforderlichenfalls weitere
+540.12
+
+§ 3
+1
+Die Anmeldung zur Fachprüfung erfolgt schriftlich bei der Direktion unter Angabe der Personalien sowie der Ausbildung und der bisherigen beruflichen Tä tigkeit.
+§ 4
+1
+Der Regierungsrat setzt zur Durchführung der Prüfungen eine Wirteprüfungskommission ein. Diese besteht aus 5 Mitgliedern, davon je 1 Vertreterin oder
+1 Vetreter der JPMD und des Kantonalen Laboratoriums. Die Kommission konstituiert sich selbst und zieht zu den Prüfungen erforderlichenfalls weitere
 Fachleute bei.
 2
 Mitglieder der Prüfungskommission haben in Ausstand zu treten, wenn Angestellte ihrer Betriebe geprüft werden, ferner bei der Prüfung der Ehegattin oder
 des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners,
-der faktischen Lebenspartnerin oder des faktischen Lebenspartners, der oder des
-Verlobten, der Verwandten und Verschwägerten in auf- und absteigender Linie
-wie auch in der Seitenlinie bis und mit dem dritten Grad sowie bei Personen,
-deren gesetzlicher Vertreter oder Bevollmächtigter sie sind.1
+der faktischen Lebenspartnerin oder des faktischen Lebenspartners, der oder
+des Verlobten, der Verwandten und Verschwägerten in auf- und absteigender
+Linie wie auch in der Seitenlinie bis und mit dem 3. Grad sowie bei Personen,
+deren gesetzlicher Vertreter oder Bevollmächtigter sie sind. *
+§ 5
 1
-
-GS 33.0121
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 19 des Gesetzes vom 26. Februar 1959 2 über das Gastgewerbe und den Klein- und Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz), beschliesst:
-§ 13
-Der Nachweis der fachlichen Eignung zur Führung eines gastwirtschaftlichen
-Betriebes kann erbracht werden durch:
-a. Ablegen der basellandschaftlichen Fachprüfung, oder
-b. Nachweis einer von der Justiz-, Polizei- und Militärdirektion (kurz Direktion)
-anerkannten auswärtigen Fachprüfung, oder
-c. Nachweis einer anderen gleichwertigen Ausbildung, oder
-d. Nachweis einer Berufserfahrung von mindestens drei aufeinanderfolgenden
-Jahren in einer gleichwertigen Tätigkeit und Stellung; die Überprüfung der
-Eignung sowie Auflagen nach Absatz 2 bleiben vorbehalten.
-
-1
-
+Folgende Fächer werden geprüft: *
+a.
+Lebensmittelrecht, Lebensmittelhygiene und Deklaration;
+b.
+Gastgewerbegesetz und Alkoholgesetz;
+c.
+Arbeitsrecht (LGAV und Ausländerrecht);
+d.
+Steuerrecht und Buchführungsvorschriften;
+e.
+Betriebsführung (Betriebsübernahmen, Mietrecht, Haftung, Mitarbeiterführung usw.);
+f.
+Lohnwesen und Sozialversicherungsrecht.
 2
-
-Die Direktion entscheidet über die Anerkennung von Nachweisen nach den
-Buchstaben b, c und d. Sie kann die Anerkennung mit Auflagen verbinden,
-wonach in einzelnen Fächern Anpassungslehrgänge und/oder Ergänzungsprüfungen durchzuführen bzw. abzulegen sind.
-3
-Die Direktion kann die Kandidatinnen und Kandidaten bei Ablegung der basellandschaftlichen Fachprüfung von einzelnen Prüfungsfächern befreien, sofern sie
-bereits über einen beruflichen Fachausweis verfügen.
-4
-Die Direktion kann den Bewerberinnen und Bewerbern die nachgesuchte
-Bewilligung zur Führung eines gastwirtschaftlichen Betriebes in besonders
-dringenden Fällen ausnahmsweise schon vor der Ablegung der Fachprüfungen,
-unter dem Vorbehalt der bestandenen Prüfung, erteilen.
-§ 24
-1
-2
-3
-4
-
-Fassung vom 11. April 2006 (GS 35.923), in Kraft seit 1. Mai 2006.
-GS 21.425, SGS 540
-Fassung vom 11. April 2006 (GS 35.923), in Kraft seit 1. Mai 2006.
-Aufgehoben am 11. April 2006 (GS 35.923), mit Wirkung ab 1. Mai 2006.
-
-78 - 1.1.2007
-
-§5
-Folgende Fächer werden geprüft:
-a. Lebensmittelrecht, Lebensmittelhygiene und Deklaration
-b. Gastgewerbegesetz und Alkoholgesetz
-c. Arbeitsrecht (LGAV und Ausländerrecht)
-d. Steuerrecht und Buchführungsvorschriften
-e. Betriebsführung (Betriebsübernahmen, Mietrecht, Haftung, Mitarbeiterführung
-usw.)
-f. Lohnwesen und Sozialversicherungsrecht
-
-1 2
-
-2
-
 Der Prüfungsstoff bestimmt sich nach den Richtlinien der Berufsverbände
 (Gastro-Suisse).
 3
-Die Prüfung erfolgt in deutscher Sprache und in der Regel schriftlich. Die
-Direktion erlässt nach Bedarf weitere Weisungen.3
-§6
+Die Prüfung erfolgt in deutscher Sprache und in der Regel schriftlich. Die Direktion erlässt nach Bedarf weitere Weisungen. *
+§ 6
 1
-Die Leistungen in den Prüfungen werden in ganzen und halben Noten ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.4
-1
+Die Leistungen in den Prüfungen werden in ganzen und halben Noten ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen. *
 2
-3
-4
+Die Prüfung gilt als bestanden, wenn keine Note der Prüfungsfächer gemäss
+§ 5 Absatz 1 den Wert 4.0 unterschreitet. *
 
-Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
-Fassung vom 11. April 2006 (GS 35.923), in Kraft seit 1. Mai 2006.
-Fassung vom 18. Januar 2000 (GS 33.1058), in Kraft seit 1. Februar 2000.
-Fassung vom 12. März 2002 (GS 34.452), in Kraft seit 15. März 2002.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0121
+
+3
 
 540.12
 
-3
-2
-
-Die Prüfung gilt als bestanden, wenn keine Note der Prüfungsfächer gemäss
-§ 5 Absatz 1 den Wert 4.0 unterschreitet.1
-3
-Haben Kandidatinnen und Kandidaten die Prüfung nicht bestanden, können sie
-maximal zwei Mal zu einer Wiederholungsprüfung der Fächer, die sie nicht
-bestanden haben, zugelassen werden. In diesem Fall gilt die Prüfung als bestanden, wenn in jedem der zu wiederholenden Fächer mindestens die Note 4.0
-erreicht wird.2
+Haben Kandidatinnen und Kandidaten die Prüfung nicht bestanden, können
+sie maximal 2-mal zu einer Wiederholungsprüfung der Fächer, die sie nicht bestanden haben, zugelassen werden. In diesem Fall gilt die Prüfung als bestanden, wenn in jedem der zu wiederholenden Fächer mindestens die Note 4.0 erreicht wird. *
 4
-...3
-§7
+... *
+3
+
+§ 7
 1
 Die Bewerberinnen oder Bewerber haben mit der Anmeldung eine Gebühr zu
-entrichten, deren Höhe von der Direktion festgesetzt wird. Die Gebühr soll kostendeckend sein.
+entrichten, deren Höhe von der Direktion festgesetzt wird. Die Gebühr soll
+kostendeckend sein.
 2
-Die bei der Anmeldung entrichtete Prüfungsgebühr kann zurückbezahlt werden,
-wenn die Anmeldung aus stichhaltigen Gründen spätestens zwei Wochen vor der
-Prüfung zurückgezogen wird.
+Die bei der Anmeldung entrichtete Prüfungsgebühr kann zurückbezahlt werden, wenn die Anmeldung aus stichhaltigen Gründen spätestens 2 Wochen vor
+der Prüfung zurückgezogen wird.
 3
 Bei Nichtbestehen der Prüfung wird die Prüfungsgebühr nicht zurückbezahlt.
-§8
-Die Prüfungsexpertinnen und -experten erhalten für die Abnahme von Prüfungen
-eine Entschädigung, die vom Regierungsrat festgesetzt wird.
-§9
+§ 8
+1
+Die Prüfungsexpertinnen und -experten erhalten für die Abnahme von Prüfungen eine Entschädigung, die vom Regierungsrat festgesetzt wird.
+§ 9
 1
 Diese Verordnung tritt auf den 15. Mai 1998 in Kraft.
 2
-Die Verordnung vom 23. Februar 1971 4 über Kurse und Prüfungen zum Erwerb
-des Fähigkeitsausweises für die Ausübung des Wirteberufes wird aufgehoben.
+Die Verordnung vom 23. Februar 1971 1) über Kurse und Prüfungen zum Erwerb des Fähigkeitsausweises für die Ausübung des Wirteberufes wird aufgehoben.
 
-1
-2
-3
+1) GS 24.455, SGS 540.12
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0121
+
+540.12
+
 4
 
-Fassung vom 11. April 2006 (GS 35.923), in Kraft seit 1. Mai 2006.
-Fassung vom 11. April 2006 (GS 35.923), in Kraft seit 1. Mai 2006.
-Aufgehoben am 11. April 2006 (GS 35.923), mit Wirkung ab 1. Mai 2006.
-GS 24.455, SGS 540.12
+Änderungstabelle - Nach Beschluss
+Beschluss
 
-78 - 1.1.2007
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+28.04.1998
+
+15.05.1998
+
+Erlass
+
+Erstfassung
+
+GS 33.0121
+
+18.01.2000
+
+01.02.2000
+
+§ 5 Abs. 3
+
+geändert
+
+GS 33.1058
+
+12.03.2002
+
+15.03.2002
+
+§ 6 Abs. 1
+
+geändert
+
+GS 34.452
+
+11.04.2006
+
+01.05.2006
+
+Erlasstitel
+
+geändert
+
+GS 35.923
+
+11.04.2006
+
+01.05.2006
+
+§1
+
+totalrevidiert
+
+GS 35.923
+
+11.04.2006
+
+01.05.2006
+
+§2
+
+aufgehoben
+
+GS 35.923
+
+11.04.2006
+
+01.05.2006
+
+§ 5 Abs. 1
+
+geändert
+
+GS 35.923
+
+11.04.2006
+
+01.05.2006
+
+§ 6 Abs. 2
+
+geändert
+
+GS 35.923
+
+11.04.2006
+
+01.05.2006
+
+§ 6 Abs. 3
+
+geändert
+
+GS 35.923
+
+11.04.2006
+
+01.05.2006
+
+§ 6 Abs. 4
+
+aufgehoben
+
+GS 35.923
+
+19.12.2006
+
+01.01.2007
+
+§ 4 Abs. 2
+
+geändert
+
+GS 35.1105
+
+15.01.2013
+
+01.03.2013
+
+§ 1 Abs. 1, lit. b.
+
+geändert
+
+wg. GS 38.12
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0121
+
+540.12
+
+5
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+28.04.1998
+
+15.05.1998
+
+Erstfassung
+
+GS 33.0121
+
+Erlasstitel
+
+11.04.2006
+
+01.05.2006
+
+geändert
+
+GS 35.923
+
+§1
+
+11.04.2006
+
+01.05.2006
+
+totalrevidiert
+
+GS 35.923
+
+§ 1 Abs. 1, lit. b.
+
+15.01.2013
+
+01.03.2013
+
+geändert
+
+wg. GS 38.12
+
+§2
+
+11.04.2006
+
+01.05.2006
+
+aufgehoben
+
+GS 35.923
+
+§ 4 Abs. 2
+
+19.12.2006
+
+01.01.2007
+
+geändert
+
+GS 35.1105
+
+§ 5 Abs. 1
+
+11.04.2006
+
+01.05.2006
+
+geändert
+
+GS 35.923
+
+§ 5 Abs. 3
+
+18.01.2000
+
+01.02.2000
+
+geändert
+
+GS 33.1058
+
+§ 6 Abs. 1
+
+12.03.2002
+
+15.03.2002
+
+geändert
+
+GS 34.452
+
+§ 6 Abs. 2
+
+11.04.2006
+
+01.05.2006
+
+geändert
+
+GS 35.923
+
+§ 6 Abs. 3
+
+11.04.2006
+
+01.05.2006
+
+geändert
+
+GS 35.923
+
+§ 6 Abs. 4
+
+11.04.2006
+
+01.05.2006
+
+aufgehoben
+
+GS 35.923
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0121
