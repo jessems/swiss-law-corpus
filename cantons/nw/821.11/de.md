@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "821.11"
 title: "Vollzugsverordnung zum Landwirtschaftsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/180872/de"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/180874/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32106"
 format: "pdf"
 ---
@@ -158,16 +158,20 @@ Grundsatz 27
 § 9a
 
 1 Der Kanton fördert im Rahmen des jährlichen Voranschlags und des Ressourcenprojekts Uri, Schwyz, Obwalden,
-
-Nidwalden und Zug (Ressourcenprojekt) 28 bis längstens 2015 die Verminderung der Amoniakverluste mit
+Nidwalden und Zug (Ressourcenprojekt) bis längstens 2015 die Verminderung der Ammoniakverluste mit
 einzelbetrieblichen Beiträgen:
+
 1.
 
-beim Ausbringen des Hofdüngers mit Schleppschlauchverteilern; oder
+beim Ausbringen des Hofdüngers mit Schleppschlauchverteilern;
 
 2.
 
-bei zusätzlichen baulichen Massnahmen bei Ställen und deren Einrichtungen.
+bei stickstoffoptimierter Milchvieh- und Schweinefütterung;
+
+3.
+
+bei zusätzlichen baulichen Massnahmen bei Ställen und deren Einrichtungen. 32
 2 Die Förderung setzt eine finanzielle Leistung des Bundes voraus.
 
 § 9b
@@ -187,7 +191,6 @@ im Stall und Laufhof entsprechend dem Beratungskonzept zum Ressourcenprojekt zu 
 3.
 
 sich verpflichtet, die Ammoniakverluste aus der Tierhaltung mit einem dafür anerkannten Berechnungsmodell auf
-
 seinem Betrieb abzuschätzen.
 Förderung von Schleppschlauchverteilern 27
 1. Beiträge
@@ -225,33 +228,87 @@ die Bedingungen und Auflagen dieser Ausführungsbestimmungen nicht einhält.
 
 28 .
 
-§ 9e
-
 3. Nachweispflicht 27
+
+§ 9e
 
 1 Die gesuchstellende Person hat jährlich bis zum 31. Oktober unaufgefordert den Nachweis zur Erfüllung der
 Anforderungen gemäss § 9b sowie der mit Schleppschlauch begüllten Fläche zu erbringen.
 2 Die Aufzeichnungen sind mindestens 6 Jahre aufzubewahren.
 
+Stickstoffoptimierte Fütterung 32
+1. Voraussetzungen
+
 § 9f
 
-Förderung zusätzlicher Massnahmen 27
+1 Beiträge für die stickstoffoptimierte Fütterung werden ausgerichtet, wenn dadurch:
+
+1.
+
+die Ammoniakausscheidungen bei den Milchkühen verringert werden; Referenzwert ist der durchschnittliche
+Milchharnstoffwert des Jahres 2012 pro Betrieb. Für die Beitragsberechtigung muss der durchschnittliche
+Milchharnstoffwert eines Jahres gegenüber dem Referenzwert im Umfang von Abs. 2 Ziff. 1 verringert werden; oder
+
+2.
+
+die Ammoniakausscheidungen bei den Schweinen verringert werden und das Futter die festgelegten
+Rohproteingehalte nicht überschreitet.
+
+2 Das Amt für Landwirtschaft bestimmt unter Berücksichtigung der Empfehlungen der nationalen Arbeitsgruppe zum
+Ammoniak-Ressourcenprojekt:
+
+1.
+
+für die stickstoffoptimierte Milchviehfütterung die anerkannten Messmethoden für den Nachweis der
+Milchharnstoffwerte, die Anzahl Milchharnstoffmessungen je Jahr und die minimale Verminderung der
+Milchharnstoffwerte je Jahr für die Beitragsberechtigung; und
+
+2.
+
+für die stickstoffoptimierte Schweinefütterung die Schweinekategorien, die maximalen Rohproteingehalte des
+Schweinefutters und die Methodik des Nachweises der Futtergehalte.
+
+§ 9g
+
+2. Beiträge
+
+1 Der Beitrag für die stickstoffoptimierte Milchviehfütterung beträgt Fr. 75.– je Jahr, massgebende MilchkuhGrossvieheinheit und Milligramm Verminderung des Harnstoffwertes je Deziliter Milch.
+2 Der Beitrag für die stickstoffoptimierte Fütterung bei den Schweinen beträgt Fr. 35.– je Jahr und massgebende
+Grossvieheinheit.
+
+§ 9h
+
+3. Nachweispflicht, Datenerhebung
+
+1 Die gesuchstellende Person hat bis spätestens Ende Jahr unaufgefordert den Nachweis des Einsatzes des
+stickstoffoptimierten Schweinefutters zu erbringen.
+
+2 Für den Nachweis der Verminderung der Ammoniakverluste durch die stickstoffoptimierte Milchviehfütterung werden
+die notwendigen Daten zu den Milchharnstoffwerten mit Zustimmung der gesuchstellenden Person durch das Amt für
+Landwirtschaft von den Datenbanken der anerkannten Organisationen bezogen.
+3 Die gesuchstellende Person hat bis spätestens Ende Jahr unaufgefordert den Nachweis der Einhaltung der
+Anforderungen gemäss § 9b zu erbringen.
+4 Die Aufzeichnungen sind mindestens 6 Jahre aufzubewahren.
+
+Förderung zusätzlicher Massnahmen 32
 1. Voraussetzungen
+
+§ 9i
 
 1 Beiträge für zusätzliche bauliche Massnahmen im Stallbereich werden ausgerichtet, wenn diese wesentlich dazu
 beitragen, dass die Ammoniakverluste verringert werden.
 2 Die förderungswürdigen zusätzlichen Massnahmen legt das Amt für Landwirtschaft in Abstimmung mit den
 Empfehlungen der überkantonalen Begleitgruppe zum Ressourcenprojekt 28 fest.
 
-§ 9g
+§ 9j
 
 2. Beiträge
 
 1 Beiträge werden im Umfang von höchstens 60 Prozent der anrechenbaren Kosten ausgerichtet.
-1 Beiträge unter Fr. 1'000.– werden nicht ausbezahlt. Für die gleiche bauliche Massnahme wird nur einmal ein Beitrag
+1 Beiträge unter Fr. 1‘000.– werden nicht ausbezahlt. Für die gleiche bauliche Massnahme wird nur einmal ein Beitrag
 ausgerichtet.
 
-§ 9h
+§ 9k
 
 3. anrechenbare Kosten
 
@@ -260,54 +317,49 @@ Verringerung der Ammoniakverluste stehen.
 2 Das Amt für Landwirtschaft legt in Abstimmung mit den Empfehlungen der überkantonalen Begleitgruppe zum
 
 Ressourcenprojekt 28 die anrechenbaren Kosten fest.
-§ 9i
+Kontrollen 32
 
-Kontrollen
+§ 9l
 
 1 Das Einhalten dieser Ausführungsbestimmungen wird, soweit möglich, zusammen mit den öffentlich-rechtlichen
 
 Kontrollen zum Bezuge der Direktzahlungen gemäss Direktzahlungsverordnung 3 kontrolliert.
 2 Zusätzlich werden stichprobenweise weitere Betriebe überprüft.
 
-§ 9j
+§ 9m
 
-Beitragsgesuche
+Beitragsgesuche 32
 1. Fristen
 
-1 Das Gesuch für Beiträge gemäss § 9c ist bis spätestens 15. März des ersten Beitragsjahrs beim Amt für
-
+1 Die Gesuche für Beiträge gemäss § 9c und § 9g sind bis spätestens 15. März des ersten Beitragsjahres beim Amt für
 Landwirtschaft einzureichen.
-2 Das Gesuch für Beiträge gemäss § 9g kann in Abhängigkeit der baulichen Massnahmen laufend beim Amt für
+2 Das Gesuch für Beiträge gemäss § 9j kann in Abhängigkeit der baulichen Massnahmen laufend beim Amt für
 Landwirtschaft eingereicht werden.
 
-§ 9k
+§ 9n
 
 2. Unterlagen
 
 Das Amt für Landwirtschaft erlässt Weisungen über die Form und den Inhalt der Gesuche sowie über die Anforderungen
 an die Nachweispflicht und regelt Einzelheiten, insbesondere auch die Verpflichtungsdauer, in einer Vereinbarung mit
 der gesuchstellenden Person.
-§ 9l
+§ 9o
 
-Auszahlung der Beiträge
+Auszahlung der Beiträge 32
 
 Die Beiträge werden nach Erbringen des Nachweises bis spätestens 31. Dezember des Gesuchsjahres ausbezahlt.
 3.
-
-Projekte
-
 § 10
 
+Projekte
 Unterstützung von Projekten
 
 Projekte, welche die Förderung der umweltgerechten Bewirtschaftung zum Ziel haben, kann die zuständige Direktion mit
 Beiträgen unterstützen.
 4.
-
-Förderung hochwertiger ökologischer Ausgleichsflächen
-
 § 11
 
+Förderung hochwertiger ökologischer Ausgleichsflächen
 Grundsatz
 
 1 Die Gewährung der kantonalen Öko-Qualitätsbeiträge richtet sich nach den Bestimmungen der Verordnung über die
@@ -344,16 +396,17 @@ Beurteilung und die Kontrolle der biologischen Qualität und der Vernetzung zust
 Naturschutzverträge bestehen, ist die Fachstelle für Natur- und Landschaftsschutz für die Beurteilung und die Kontrolle
 zuständig.
 
-§ 15
-
 Höhe der Beiträge 26
+
+§ 15
 
 Die Höhe der Beiträge richtet sich nach den entsprechenden Höchstansätzen gemäss Art. 7 Abs. 2 ÖQV 6 .
 B.
-§ 16
 
 Steillagenbeiträge
 Beitragsberechtigung 21
+
+§ 16
 
 Beitragsberechtigt sind Flächen, welche die Bedingungen für Steillagenbeiträge des Bundes nach der
 Direktzahlungsverordnung 3 erfüllen und von einem direktzahlungsberechtigten Betrieb bewirtschaftet werden.
@@ -442,26 +495,22 @@ Sicherung der Milchqualität 20
 1 Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrolle der Tierhaltungen und der Tiere gemäss
 
 Art. 12 der Milchqualitätsverordnung (MQV) 16 und verfügt die Milchliefersperre gemäss Art. 14 MQV 16 .
-
 2 Das Landwirtschaftsamt ist zuständig für die Durchführung der Kontrollen insbesondere gemäss Art. 2–5 und Art. 11–
 
 25 der Verordnung des EVD über die Hygiene bei der Milchproduktion (VhyMP) 17 .
-Primärproduktion 23
-
 § 23b
 
-1 Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrollen in der Primärproduktion gemäss Art. 7
+Primärproduktion 23
 
+1 Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrollen in der Primärproduktion gemäss Art. 7
 und 8 der Verordnung über die Primärproduktion (VPrP) 24 .
 2 Das Landwirtschaftsamt ist zuständig für die Durchführung der Kontrollen insbesondere gemäss Art. 1, 2 und 4–6 der
 
 Verordnung des EVD über die Hygiene bei der Primärproduktion (VHyPrP) 25 .
 II.
-
-SOZIALE BEGLEITMASSNAHMEN
-
 § 24
 
+SOZIALE BEGLEITMASSNAHMEN
 Betriebshilfe
 
 Für die Beurteilung der wirtschaftlichen Tragbarkeit sowie für die Auflagen sind die Bestimmungen von § 32–34
@@ -473,18 +522,19 @@ Betriebsumstellungen, Betriebsaufgaben 21
 
 Der Kanton leistet im Rahmen von Art. 13 des kantonalen Landwirtschaftsgesetzes 2 Beiträge an die Erarbeitung von
 Entscheidungsgrundlagen für Betriebsumstellungen oder Betriebsaufgaben.
-§ 26
 
 2. Voraussetzungen 21
+
+§ 26
 
 1 Die Betriebsleitung hat im schriftlichen Gesuch insbesondere ihre Erwartungen an die Entwicklungspfade und ihre
 Bereitschaft, sich aktiv an der Erarbeitung der Entscheidungsgrundlage zu beteiligen, darzulegen.
 2 Über den Umsetzungsplan des erarbeiteten Entwicklungspfades beziehungsweise Betriebskonzeptes haben die
 Beteiligten schriftlich Rechenschaft abzulegen.
 
-§ 27
-
 3. Kosten, Beiträge 21
+
+§ 27
 
 1 Anrechenbar sind nur jene Kosten, die einen unmittelbaren Zusammenhang mit der Massnahme haben.
 2 Die Betriebsleitung hat mindestens 50 Prozent der Kosten zu tragen.
@@ -492,11 +542,13 @@ Beteiligten schriftlich Rechenschaft abzulegen.
 
 § 28 –31
 III.
-§ 32
 
 … 21
 
 STRUKTURVERBESSERUNGEN
+
+§ 32
+
 Einzelbetriebliche Massnahmen
 1. Betriebsführung
 
@@ -522,7 +574,6 @@ Tragbarkeit gegeben wäre.
 1 Bei der Gewährung von Investitionshilfen für einzelbetriebliche Massnahmen ist spätestens ab dem der Gewährung
 folgenden Kalenderjahr eine Buchhaltung nach betriebswirtschaftlichen Grundsätzen zu führen.
 2 Die Buchhaltung hat mindestens Auskunft zu geben über den Betriebserfolg (Erfolgsrechnung und Bilanz), die
-
 Resultate der Betriebszweige, die Strukturkosten, den Privatverbrauch sowie den Geldfluss.
 3 … 21
 4 Diese Auflagen gelten auch für allfällige Rechtsnachfolgerinnen oder Rechtsnachfolger und sind während maximal 20
@@ -550,6 +601,7 @@ Vertragliche Landumlegungen
 
 durch vertraglich zusammengeschlossene Grundeigentümerinnen und Grundeigentümer eines bestimmten Gebietes
 durchgeführt.
+
 2 Die beteiligten Parteien haben sich im Vertrag über folgende Punkte zu einigen:
 
 1.
@@ -620,9 +672,10 @@ Verwaltungskosten, Sitzungsgelder, Zinsen, Versicherungsprämien, Gebühren und 
 6.
 
 Kosten für Betrieb und Unterhalt.
-3 Für die Beitragsbemessung bei Umbauten und Sanierungen gemäss Art. 20b Abs. 2 des kantonalen
 
+3 Für die Beitragsbemessung bei Umbauten und Sanierungen gemäss Art. 20b Abs. 2 des kantonalen
 Landwirtschaftsgesetzes 2 werden die zu vergleichenden Kosten eines Neubaus wie folgt festgelegt:
+
 1.
 
 Fr. 200'000.– in der Hügelzone und in den Bergzonen I und II;
@@ -630,18 +683,19 @@ Fr. 200'000.– in der Hügelzone und in den Bergzonen I und II;
 2.
 
 Fr. 240'000.– in den Bergzonen III und IV.
-Beitragsbemessung 21
 
 § 38
+
+Beitragsbemessung 21
 
 1 Der Beitrag für Umbauten und Sanierungen entspricht höchstens dem pauschalen Beitrag für einen Neubau.
 2 Der Beitrag wird auf Grund eines Kostenvoranschlages zugesichert.
 3 Die endgültige Höhe des Beitrages wird nach Vorliegen der auf Grund von Belegen erstellten Schlussabrechnung
 festgelegt. Sie entspricht höchstens der Höhe des zugesicherten Beitrages.
 
-Anspruch bei Betriebsgemeinschaften 21
-
 § 39
+
+Anspruch bei Betriebsgemeinschaften 21
 
 1 Bei Betriebsgemeinschaften ist jeder beteiligte Betrieb einzeln beitragsberechtigt.
 2 Für die Beitragsberechtigung des einzelnen Betriebes ist die Anzahl Standardarbeitskräfte im Zeitpunkt der
@@ -709,8 +763,8 @@ SCHLUSSBESTIMMUNGEN
 1 Betriebe, die im Jahr 2007 auf biologischen Landbau umgestellt haben, erhalten die zugesprochenen Beiträge nach
 den bisherigen Bestimmungen bis Ende 2008.
 2 Für Betriebe, welche Beiträge an die Umstellung auf biologischen Landbau erhalten haben, gelten die Paragrafen 1–
-
 5 in der Fassung vom 19. Februar 2002 1 weiterhin.
+
 § 44
 
 Aufhebung bisherigen Rechts
@@ -860,3 +914,7 @@ Fassung gemäss Regierungsratsbeschluss vom 20. September 2011, A 2011, 1251; in
 31
 
 Fassung gemäss Regierungsratsbeschluss vom 20. November 2012, A 2012, 1806; in Kraft seit 1. Januar 2013
+
+32
+
+Fassung gemäss Regierungsratsbeschluss vom 19. Februar 2013, A 2013, 323; in Kraft seit 1. März 2013
