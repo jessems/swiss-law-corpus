@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Verordnung vom 1. Juni 2012 über die Eigenmittel und Risikoverteilung der Banken und Wertpapierhäuser (Eigenmittelverordnung, ERV)"
 short: "ERV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20130101-de-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20130301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Eigenmittel und Risikoverteilung für Banken
 und Effektenhändler
 (Eigenmittelverordnung, ERV)
-vom 1. Juni 2012 (Stand am 1. Januar 2013)
+vom 1. Juni 2012 (Stand am 1. März 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2 Buchstabe b, 3g, 4 Absätze 2 und 4, Artikel 4bis
@@ -4566,3 +4566,37 @@ Anhang 6
 62
 
 Die Änderung kann unter AS 2012 5441 konsultiert werden.
+
+952.03
+
+Eigenmittelverordnung
+
+Anhang 722
+(Art. 44 Abs. 2)
+
+Antizyklischer Puffer
+1.
+
+22
+
+Die Banken werden verpflichtet, in Form von hartem Kernkapital einen antizyklischen Puffer zu halten auf direkt und indirekt grundpfandgesicherten
+Kreditpositionen für Wohnliegenschaften im Inland nach Artikel 72.
+
+2.
+
+Der Puffer beträgt 1 Prozent der risikogewichteten Kreditpositionen.
+
+3.
+
+Der antizyklische Puffer gilt ab 30. September 2013 und dauert bis zur Aufhebung oder Änderung dieses Anhangs.
+
+Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013
+(AS 2013 693).
+
+63
+
+952.03
+
+64
+
+Banken und Sparkassen
