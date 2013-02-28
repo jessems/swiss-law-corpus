@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.215.1.1"
 title: "ARRÊTÉ sur la composition des départements et les noms des services de l'administration"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/124560/fr"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/124562/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22358"
 format: "pdf"
 ---
 
-Adopté le 02.07.2012, entrée en vigueur le 01.07.2012 - Etat au 01.01.2013 (en vigueur)
+Adopté le 02.07.2012, entrée en vigueur le 01.07.2012 - Etat au 01.03.2013 (en vigueur)
 
 ARRÊTÉ
 172.215.1.1
@@ -60,7 +60,7 @@ Service des affaires culturelles
 Service de protection de la jeunesse
 Service de l'enseignement spécialisé et de l'appui à la formation.
 
-Art. 3
+Art. 3 2
 1
 
 Le Département de l'intérieur comprend les services suivants :
@@ -69,7 +69,7 @@ Le Département de l'intérieur comprend les services suivants :
 – Service juridique et législatif
 – Service du développement territorial
 – Service pénitentiaire
-– Service des communes et des relations institutionnelles.
+– Service des communes et du logement.
 2
 Le Ministère public est administrativement rattaché à ce département.
 Art. 4
@@ -145,7 +145,7 @@ Tableau des modifications ( AdésA )
 172.215.1.1
 
 en vigueur
-Etat au 01.01.2013
+Etat au 01.03.2013
 
 Arrêté sur la composition des départements et les noms des
 services de l'administration (AdésA)
@@ -172,6 +172,31 @@ bloc le 12.12.2012
 Actes liés
 Art.
 1
+
+Alinéa(s)
+1
+
+172.215.1.1-02
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 26.03.2013)
+
+historique
+
+ev le 01.03.2013
+
+(RA/FAO 26.03.2013)
+
+bloc le 06.03.2013
+Actes liés
+Art.
+3
 
 Alinéa(s)
 1
