@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "781.200"
 title: "Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässer"
 lang: "de"
-version: "2012-10-29"
-source: "https://www.lexfind.ch/tolv/5110/de"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/5111/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1384"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Einführungsgesetz zur Bundesgesetzgebung über den
 Schutz von Umwelt und Gewässer
 (EG Umweltrecht, EG UWR)
-Vom 4. September 2007 (Stand 29. Oktober 2012)
+Vom 4. September 2007 (Stand 1. März 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 36 und 65 Abs. 1 des Bundesgesetzes über den Umweltschutz
@@ -205,13 +205,19 @@ Bohrbewilligung
 1
 Bohrungen zur Erkundung des Untergrunds sowie zur Nutzung von Grundwasser
 oder der Erdwärme bedürfen einer Bewilligung durch die kantonale Fachstelle. Ausgenommen sind Rammsondierungen und nicht ins Grundwasser reichende Baggerschlitze.
+2
+Bohrungen, die tiefer als 100 m sind, müssen zuhanden der kantonalen Fachstelle
+vermessen und dokumentiert werden. *
+3
+Bei einer seitlichen Abweichung von mehr als 10 % der Bohrtiefe entscheidet die
+kantonale Fachstelle, ob die Bohrung genutzt werden kann oder verfüllt werden
+muss. *
 § 16
 Bodenüberwachung
+1
 Der Kanton betreibt ein Messnetz zur Überwachung der Bodenbelastung und deren
 Veränderung. Er erhebt in regelmässigen Abständen physikalische, chemische und
 biologische Eigenschaften des Bodens und im Boden enthaltene Schadstoffe.
-
-1
 
 7. Siedlungsentwässerung
 § 17
@@ -235,8 +241,12 @@ Der Kanton kann sich an den Kosten für besondere Untersuchungen und Planungen, 
 wenn dies in seinem Interesse liegt.
 1
 
+5
+
+781.200
 § 19
 Öffentliche Abwasseranlagen
+1
 Die Gemeinden oder Gemeindeverbände betreiben und unterhalten die öffentlichen
 Anlagen für die Ableitung und Reinigung des Abwassers.
 2
@@ -244,14 +254,8 @@ Sie können diese Aufgabe an Dritte delegieren.
 3
 Das zuständige Departement kann im Interesse einer ökologischen und wirtschaftlichen Optimierung eine für mehrere Gemeinden gemeinsame Abwasserreinigung
 verlangen.
-1
-
-5
-
-781.200
 § 20
 Übernahme von privaten Kanalisationsleitungen
-1
 Bestehende private Kanalisationen, mit Ausnahme der Hausanschlüsse, sind in das
 Eigentum der Gemeinde überzuführen, wenn dafür ein öffentliches Interesse besteht
 und sie im GEP bezeichnet sind.
@@ -261,6 +265,8 @@ sind vor der Übernahme zu erneuern oder zu renovieren.
 3
 Die abtretungspflichtigen Leitungseigentümerinnen oder Leitungseigentümer können, unter Berücksichtigung des öffentlichen Interesses, angemessen an den Kosten
 beteiligt werden.
+1
+
 § 21
 Kantonale Genehmigung
 Erstellung, Erneuerung und umfassende Renovierung von privaten Abwasseranlagen ausserhalb der Bauzonen und von öffentlichen Abwasseranlagen bedürfen der
@@ -288,9 +294,12 @@ Massnahmenplan Luftreinhaltung
 Der Regierungsrat bezeichnet die Gebiete, bei denen feststeht oder zu erwarten ist,
 dass übermässige Immissionen auftreten, sofern diese nicht von einer einzelnen
 stationären Anlage verursacht sind.
+6
+
+781.200
 2
+
 Er erlässt einen Massnahmenplan nach der Bundesgesetzgebung.
-3
 Er kann die notwendigen Massnahmen zur Verhinderung oder Beseitigung von
 übermässigen Immissionen, wie namentlich verschärfte Emissionsbegrenzungen,
 Bau- und Ausrüstungsvorschriften oder Verkehrs- und Betriebsvorschriften, durch
@@ -298,10 +307,8 @@ Verordnung festlegen.
 4
 Das zuständige Departement setzt den Massnahmenplan um und überprüft die
 Wirksamkeit in der Regel alle 5 Jahre.
+3
 
-6
-
-781.200
 9. Lärmschutz
 § 25
 Erleichterungen nach Bundesrecht beim Lärmschutz
@@ -336,6 +343,9 @@ erzeugen, darf keine für Tiere und Pflanzen schädlichen Immissionen verursache
 Er bedarf einer Bewilligung durch die zuständige Gemeindebehörde.
 1
 
+7
+
+781.200
 11. Zuständigkeit und Verfahren
 § 28
 Grundsätzliche Zuständigkeit
@@ -343,16 +353,13 @@ Grundsätzliche Zuständigkeit
 Soweit dieses Gesetz oder Spezialgesetze keine andere Regelung vorsehen, obliegt
 die Anwendung der Vorschriften über den Umwelt- und den Gewässerschutz dem
 zuständigen Departement.
-
-7
-
-781.200
 § 29
 Kantonale Fachstelle
-1
 Der Regierungsrat bezeichnet die vom Bundesrecht vorgeschriebene Umweltschutz- und Gewässerschutzfachstelle (kantonale Fachstelle).
 2
 Die kantonale Fachstelle erlässt Richtlinien und Weisungen, die den Vollzug umschreiben und erleichtern.
+1
+
 § 30
 Aufgaben der Gemeinden
 Die Gemeinden unterstützen die kantonalen Behörden beim Vollzug, insbesondere
@@ -586,26 +593,36 @@ Beschluss
 16.03.2010
 13.02.2012
 13.02.2012
+19.06.2012
+19.06.2012
 
 Inkrafttreten
 01.01.2011
 29.10.2012
 29.10.2012
+01.03.2013
+01.03.2013
 
 Element
 § 39 Abs. 2
 § 39 Abs. 3
 § 43 Abs. 1
+§ 15 Abs. 2
+§ 15 Abs. 3
 
 Änderung
 geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 AGS 2010/5-3
 AGS 2012/6-6
 AGS 2012/6-6
+AGS 2013/1-13
+AGS 2013/1-13
 
 13
 
@@ -613,6 +630,8 @@ AGS 2012/6-6
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 15 Abs. 2
+§ 15 Abs. 3
 § 39 Abs. 2
 § 39 Abs. 3
 § 43 Abs. 1
@@ -620,21 +639,29 @@ Element
 14
 
 Beschluss
+19.06.2012
+19.06.2012
 16.03.2010
 13.02.2012
 13.02.2012
 
 Inkrafttreten
+01.03.2013
+01.03.2013
 01.01.2011
 29.10.2012
 29.10.2012
 
 Änderung
+eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
 
 AGS Fundstelle
+AGS 2013/1-13
+AGS 2013/1-13
 AGS 2010/5-3
 AGS 2012/6-6
 AGS 2012/6-6
