@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "781.200"
 title: "Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässer"
 lang: "de"
-version: "2012-10-29"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/781.200/versions/1617/show_as_json"
+version: "2013-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/781.200/versions/1773/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1384"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewäs
 
 (EG Umweltrecht, EG UWR)
 
-Vom 04.09.2007 (Stand 29.10.2012)
+Vom 04.09.2007 (Stand 01.03.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -132,6 +132,10 @@ beschliesst:
 ###### § 15 Bohrbewilligung
 
 <sup>1</sup> Bohrungen zur Erkundung des Untergrunds sowie zur Nutzung von Grundwasser oder der Erdwärme bedürfen einer Bewilligung durch die kantonale Fachstelle. Ausgenommen sind Rammsondierungen und nicht ins Grundwasser reichende Baggerschlitze.
+
+<sup>2</sup> Bohrungen, die tiefer als 100 m sind, müssen zuhanden der kantonalen Fachstelle vermessen und dokumentiert werden. \*
+
+<sup>3</sup> Bei einer seitlichen Abweichung von mehr als 10 % der Bohrtiefe entscheidet die kantonale Fachstelle, ob die Bohrung genutzt werden kann oder verfüllt werden muss. \*
 
 ###### § 16 Bodenüberwachung
 
@@ -385,12 +389,16 @@ Schmid
 | 16.03.2010 | 01.01.2011 | § 39 Abs. 2 | geändert | 2010/5-03 |
 | 13.02.2012 | 29.10.2012 | § 39 Abs. 3 | eingefügt | 2012/6-06 |
 | 13.02.2012 | 29.10.2012 | § 43 Abs. 1 | geändert | 2012/6-06 |
+| 19.06.2012 | 01.03.2013 | § 15 Abs. 2 | eingefügt | 2013/1-13 |
+| 19.06.2012 | 01.03.2013 | § 15 Abs. 3 | eingefügt | 2013/1-13 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.09.2007 | 01.09.2008 | Erstfassung | 2008 S. 187 |
+| § 15 Abs. 2 | 19.06.2012 | 01.03.2013 | eingefügt | 2013/1-13 |
+| § 15 Abs. 3 | 19.06.2012 | 01.03.2013 | eingefügt | 2013/1-13 |
 | § 39 Abs. 2 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 39 Abs. 3 | 13.02.2012 | 29.10.2012 | eingefügt | 2012/6-06 |
 | § 43 Abs. 1 | 13.02.2012 | 29.10.2012 | geändert | 2012/6-06 |
