@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.111.1"
 title: "Arrêté fixant les normes applicables en matière d'aide sociale"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/49269/fr"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/49270/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9297"
 format: "pdf"
 ---
@@ -65,36 +65,36 @@ Art. 4 1 Le forfait mensuel pour l'entretien est déterminé en fonction du
 nombre de personnes faisant ménage commun.
 2
 
-Les montants forfaitaires sont les suivants4) :
+Les montants forfaitaires4) sont les suivants :
 
 Nombre de personnes dans le ménage
 1 personne
 
-977.-
+986.-
 
 2 personnes
 
-1 495.-
+1'509.-
 
 3 personnes
 
-1 818.-
+1'834.-
 
 4 personnes
 
-2 090.-
+2'110.-
 
 5 personnes
 
-2 364.-
+2'386.-
 
 6 personnes
 
-2 638.-
+2'662.-
 
 7 personnes
 
-2 912.-
+2'938.-
 
 par personne supplémentaire
 c) Réduction et
@@ -104,7 +104,7 @@ prestations
 Forfait mensuel
 Francs
 
-274.-
+276.-
 
 Art. 5 1 Lorsque le comportement du bénéficiaire justifie une réduction des
 prestations, le forfait pour l'entretien peut être réduit de 15 % au maximum.
@@ -501,55 +501,11 @@ Art. 33 Lorsque le bénéficiaire touche des prestations de tiers à titre rétr
 l'autorité d'aide sociale fait valoir son droit au remboursement pour l'aide
 matérielle versée durant la période couverte par lesdites prestations
 (congruence temporelle).
-
-Dette
-alimentaire
-
-Art. 34 1 Le parent en ligne directe ascendante ou descendante avec le
-bénéficiaire est tenu de fournir des aliments à ce dernier s'il dispose d'un
-revenu annuel déterminant supérieur à 60 000 francs pour une personne
-seule, et à 80 000 francs pour une personne mariée.
+Art. 346)
 
 8
 
 850.111.1
-2
-
-Les montants ci-dessus sont augmentés de 10 000 francs par enfant mineur
-ou en formation à charge.
-3
-
-Le revenu déterminant se calcule en additionnant le revenu imposable et la
-part de la fortune imposable convertie en revenu.
-4
-
-Un montant de 100 000 francs pour une personne seule, de 150 000 francs
-pour un couple marié et de 20 000 francs par enfant est déduit de la fortune
-imposable du débiteur de la dette alimentaire.
-5
-
-La conversion de la part de fortune imposable en revenu s'effectue selon le
-tableau suivant :
-Age de l'assujetti
-
-Part de la fortune convertie en revenu
-
-18 à 30 ans
-31 à 40 ans
-41 à 50 ans
-51 à 60 ans
-plus de 61 ans
-
-1/60
-1/50
-1/40
-1/30
-1/20
-
-6
-
-Le montant maximum exigible au titre de la créance d'aliment ne doit pas
-excéder la moitié du revenu disponible.
 
 Communauté de
 résidence ou de
@@ -578,14 +534,11 @@ Art. 36 1 Pour un enfant ne présentant pas de difficultés particulières plac�
 dans une famille d'accueil sans formation en éducation spécialisée, le montant
 admis à la répartition des dépenses de l'action sociale s'élève à 1 000 francs
 par mois.
-
-9
-
-850.111.1
 2
 
 Un supplément éducatif de 300 francs par mois est octroyé pour chaque
 enfant.
+
 3
 
 Si des motifs particuliers dûment établis justifient une prise en charge plus
@@ -617,6 +570,11 @@ Art. 39 1 L'Autorité de protection de l'enfant et de l'adulte arrête la contri
 des parents au montant déterminé pour les placements à l'Institut St-Germain,
 selon l'arrêté annuel du Département fixant les prix de pension dans les
 institutions jurassiennes.5)
+
+9
+
+850.111.1
+
 2
 
 Lorsque les parents ne disposent pas de revenus ou ne disposent que de
@@ -639,10 +597,6 @@ Directives
 Art. 42 Le Département de la Santé et des Affaires sociales édicte les
 directives d'application nécessaires.
 
-10
-
-850.111.1
-
 Entrée en
 vigueur et
 abrogation
@@ -664,16 +618,16 @@ Le chancelier : Sigismond Jacquod
 
 5)
 
+6)
+
 RSJU 850.1
 RSJU 832.115
 RS 210
 Nouveaux montants selon le ch. I de l'arrêté du 7 décembre 2010, en vigueur depuis le 1er
-février 2011
+février 2011. Nouveaux montants selon le ch. I de l'arrêté du 18 décembre 2012, en vigueur
+depuis le 1er mars 2013.
 Nouvelle teneur selon l'article 34 de l'ordonnance du 11 décembre 2012 concernant la
 protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU 213.11)
+Abrogé par le ch. I de l'arrêté du 18 décembre 2012, en vigueur depuis le 1er mars 2013
 
-11
-
-850.111.1
-
-12
+10
