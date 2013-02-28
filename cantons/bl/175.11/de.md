@@ -3,527 +3,400 @@ jurisdiction: "BL"
 number: "175.11"
 title: "Verordnung zum Verwaltungsverfahrensgesetz Basel-Landschaft"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/11440/de"
+version: "2013-03-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/175.11/versions/2083/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2972"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 175.11
 
-Verordnung
-zum Verwaltungsverfahrensgesetz Basel-Landschaft
+Verordnung<br>zum Verwaltungsverfahrensgesetz Basel-Landschaft
+
 (Vo VwVG BL)
-Vom 30. November 2004
+
+Vom 30.11.2004 (Stand 01.03.2013)
+
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], gestützt auf § 14 Absatz 3, § 20 Absatz 4, § 29 Absatz 3, § 35 Absatz 3, § 45 Absatz 2 des Verwaltungsverfahrensgesetzes Basel-Landschaft vom 13. Juni 1988[^2] (VwVG BL) sowie gestützt auf § 24 Absatz 2 des Gesetzes vom 16. Dezember 1993[^3] über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung, VPO), \*
+
+beschliesst:
+
+# 1 Akteneinsicht und Aktenherausgabe
+
+###### § 1 Umfang der Akteneinsicht
+
+<sup>1</sup> Das Recht auf Einsicht in die Verfahrensakten von Behörden im Sinne von § 2 Absatz 3 Verwaltungsverfahrensgesetz bezieht sich auf:
+
+- a. hängige Verwaltungsverfahren,
+- b. abgeschlossene Verwaltungsverfahren, sofern die Akteneinsicht den Erlass, die Änderung oder die Aufhebung der Verfügung bezweckt.
+
+<sup>2</sup> Es wird Einsicht gewährt in alle Akten, die der Behörde als Grundlage für ihre Entscheidung dienen.
+
+###### § 2 Verweigerung der Akteneinsicht
+
+<sup>1</sup> Wo die Akteneinsicht zum Schutz einer Partei in einzelne Aktenstücke oder Aktenstellen verweigert wird, kann die Einsicht in diese Aktenstücke oder Aktenstellen der Anwältin oder dem Anwalt dieser Partei gewährt werden verbunden mit der Auflage, der Klientin oder dem Klienten die geheimzuhaltenden Tatsachen nicht bekannt zu geben (Revers).
+
+###### § 3 Modalitäten der Akteneinsicht
+
+<sup>1</sup> Die Akten sind am Sitz der Behörde einzusehen.
+
+<sup>2</sup> Über den Akteninhalt dürfen Notizen, Abschriften oder Aufnahmen auf Ton- oder Bildträger gemacht werden.
+
+<sup>3</sup> Fotokopien von Aktenstücken können gegen Gebühr verlangt werden, sofern für die Behörde dadurch kein unverhältnismässiger Aufwand entsteht.
+
+<sup>4</sup> Für aufwändige Akteneinsicht kann eine Gebühr bis CHF 300 erhoben werden.
+
+###### § 4 Aktenherausgabe
+
+<sup>1</sup> Der Einsichtnahme offenstehende Akten werden an die Amtsstellen und an die Anwältin oder den Anwalt herausgegeben.
+
+<sup>2</sup> Von wichtigen Aktenstücken sind jedoch gegen Gebühr nur Fotokopien herauszugeben.
+
+<sup>3</sup> Werden Akten nicht innert Frist zurückgegeben oder werden sie missbräuchlich verwendet, kann der Regierungsrat inskünftig diesen gegenüber die Herausgabe zeitweise oder dauernd verweigern.
+
+###### § 5 Zuständigkeit
+
+<sup>1</sup> In hängigen Verfahren vor Behörden entscheidet die verfahrensleitende Instanz über die Akteneinsicht und Aktenherausgabe.
+
+<sup>2</sup> In abgeschlossenen Verfahren entscheidet das Generalsekretariat oder die von ihm beauftragte Dienststelle über Akteneinsicht und Aktenherausgabe.
+
+# 2 Kosten der Verwaltungsverfahren
+
+###### § 6 Entscheidgebühren
+
+<sup>1</sup> Die Entscheidgebühren betragen:
+
+- a. für eine erstinstanzliche Verfügung
+- b. für einen Entscheid gemäss §§ 39-44 Verwaltungsverfahrensgesetz
+- c. für einen Beschwerdeentscheid
+
+<sup>2</sup> Bei offensichtlich unzulässigen oder offensichtlich unbegründeten Beschwerden können Entscheidgebühren bis CHF 5'000 erhoben werden.
+
+<sup>3</sup> Reduzierte Entscheidgebühren können erhoben werden, wenn:
+
+- a. eine Beschwerde abgeschrieben oder
+- b. durch Vergleich erledigt werden kann.
+
+###### § 7 Beweiskosten
+
+<sup>1</sup> Für Augenscheine kann eine Gebühr von CHF 100 bis CHF 1'000 erhoben werden.
+
+<sup>2</sup> Die Kosten für Gutachten, für aufwändige Sachverhaltsermittlungen sowie andere Barauslagen können in vollem Umfang einer Partei auferlegt werden.
+
+###### § 8 Parteientschädigung
+
+<sup>1</sup> Für die Bemessung der Parteientschädigung gelten sinngemäss die Vorschriften der basellandschaftlichen Tarifordnung für die Anwältinnen und Anwälte. Die Berechnung erfolgt nach Zeitaufwand. Zuschläge nach Interessewert werden nicht gewährt. Unnötige Kosten begründen keinen Anspruch auf Parteientschädigung.
+
+<sup>2</sup> Die Anwältin oder der Anwalt reicht eine detaillierte Kostennote zusammen mit der Beschwerdebegründung ein, andernfalls setzt die Beschwerdeinstanz die Parteientschädigung von Amtes wegen und nach Ermessen fest.
+
+<sup>3</sup> Für das Beschwerde- und Einspracheverfahren wird in der Regel ein Honorar von CHF 220 pro Stunde gewährt.
+
+###### § 9 Unentgeltliche Rechtspflege \*
+
+<sup>1</sup> Für die Entschädigung für den kostenlosen Beizug einer Anwältin oder eines Anwalts gelten die Vorschriften gemäss § 8 Absätze 1 und 2 sinngemäss.
+
+<sup>2</sup> Das Begehren um Befreiung von den Verfahrenskosten, den Kosten der Beweismassnahmen sowie der Parteientschädigung kann bei der verfahrensleitenden Instanz und bei der für den Gebührenerlass zuständigen Behörde (§ 12a) gestellt werden. \*
+
+###### § 10 Kostenentscheid
+
+<sup>1</sup> Mit dem Entscheid in der Hauptsache entscheidet die Behörde auch über die Kosten.
+
+<sup>2</sup> Bei Abschreibungsverfügungen entscheidet die instruierende Instanz über die Verfahrenskosten, die Parteientschädigung beziehungsweise die Entschädigung für den kostenlosen Beizug einer Anwältin oder eines Anwalts.
+
+###### § 11 Fälligkeit der Verfahrenskosten
+
+<sup>1</sup> Die Zahlungsfrist für rechtskräftig verfügte Verfahrenskosten beträgt 30 Tage.
+
+<sup>2</sup> Nach Ablauf der Zahlungsfrist wird ein Verzugszins von 5% berechnet.
+
+###### § 12 Inkasso der Verfahrenskosten
+
+<sup>1</sup> Die verfahrensleitende Instanz vereinnahmt die Verfahrenskosten und ist zuständig für deren Inkasso.
+
+###### § 12a \* Gebührenerlass
+
+<sup>1</sup> Für den Erlass von kantonalen Verwaltungsbehörden verfügten Gebühren bis CHF 5'000 ist die jeweilige Direktion, für den Erlass höherer Gebühren der Regierungsrat zuständig.
+
+<sup>1 <sup>bis</sup></sup> Aufwandgebühren und Auslagen können vollständig erlassen werden, wenn sowohl Vermögenslosigkeit als auch Bedürftigkeit im Sinne von § 23 Absatz 1 Verwaltungsverfahrensgesetz vorliegen. \*
+
+<sup>2</sup> Vorbehalten bleiben abweichende Vorschriften in anderen Erlassen.
+
+# 3 Delegation von Entscheidungskompetenzen im Beschwerdeverfahren
+
+###### § 13 Finanz- und Kirchendirektion
+
+<sup>1</sup> Die Finanz- und Kirchendirektion beurteilt Beschwerden gegen Sozialzulagenverfügungen:
+
+- a. des Personalamtes,
+- b. der für Personalfragen zuständigen Amtsstellen der Direktionen.
+
+###### § 14 Volkswirtschafts- und Gesundheitsdirektion \*
+
+<sup>1</sup> Die Volkswirtschafts- und Gesundheitsdirektion beurteilt Beschwerden gegen: \*
+
+- a. Verfügungen des Kantonalen Amtes für Industrie, Gewerbe und Arbeit über Wohnbaubeiträge;
+- b. Rechnungen der kantonalen Krankenhäuser.
+
+###### § 15 Sicherheitsdirektion \*
+
+<sup>1</sup> Die Sicherheitsdirektion beurteilt Beschwerden gegen: \*
+
+- a. \* Verfügungen der Bezirksschreiberei Arlesheim über Namensänderungen,
+- b. Verfügungen des Pass- und Patentbüros über Tombolas sowie Glücks- und Unterhaltungsspiele,
+- c. Verfügungen der Motorfahrzeugkontrolle über Gebühren und Bussen nach der Gesetzgebung über die Verkehrsabgaben.
+
+# 4 Verfahrensleitende Instanzen im Beschwerdeverfahren
+
+###### § 16 Finanz- und Kirchendirektion
+
+<sup>1</sup> Der Finanz- und Kirchendirektion obliegt die Verfahrensleitung bei Beschwerden gegen:
+
+- a. Verfügungen von Gemeindebehörden, soweit sie nicht den sachlichen Zuständigkeitsbereich einer anderen Direktion betreffen;
+- b. Verfügungen von kantonalen Anstalten und Betrieben sowie Privaten und privatrechtlichen Organisationen, die der Finanz- und Kirchendirektion zugeordnet sind;
+- c. Verfügungen anderer Direktionen und ihrer Dienststellen, welche Arbeitsverhältnisse von Mitarbeiterinnen und Mitarbeitern betreffen, ausgenommen Verfügungen über die fristlose Auflösung von Arbeitsverhältnissen.
+
+###### § 17 Volkswirtschafts- und Gesundheitsdirektion \*
+
+<sup>1</sup> Der Volkswirtschafts- und Gesundheitsdirektion obliegt die Verfahrensleitung bei Beschwerden gegen: \*
+
+- a. Verfügungen von Gemeindebehörden, die den sachlichen Zuständigkeitsbereich der Volkswirtschafts- und Sanitätsdirektion betreffen;
+- b. \* Verfügungen von kantonalen Anstalten und Betrieben sowie Privaten und privatrechtlichen Organisationen, die der Volkswirtschafts- und Gesundheitsdirektion zugeordnet sind;
+- c. \* Verfügungen der Sicherheitsdirektion und ihrer Dienststellen.
+
+###### § 18 Bau- und Umweltschutzdirektion
+
+<sup>1</sup> Der Bau- und Umweltschutzdirektion obliegt die Verfahrensleitung bei Beschwerden gegen:
+
+- a. Verfügungen der Gemeindebehörden, die den sachlichen Zuständigkeitsbereich der Bau- und Umweltschutzdirektion betreffen;
+- b. Verfügungen von kantonalen Anstalten und Betrieben sowie Privaten und privatrechtlichen Organisationen, die der Bau- und Umweltschutzdirektion zugeordnet sind.
+
+###### § 19 Sicherheitsdirektion \*
+
+<sup>1</sup> Der Sicherheitsdirektion obliegt die Verfahrensleitung bei Beschwerden gegen: \*
+
+- a. Verfügungen der Bezirksschreibereien;
+- b. \* Verfügungen der Gemeindebehörden, die den sachlichen Zuständigkeitsbereich der Sicherheitsdirektion betreffen;
+- c. \* Verfügungen von kantonalen Anstalten und Betrieben sowie Privaten und privatrechtlichen Organisationen, die der Sicherheitsdirektion zugeordnet sind;
+- d. Verfügungen der anderen Direktionen und ihrer Dienststellen;
+- e. Verfügungen von kantonalen Kommissionen, die anstelle einer Direktion entscheiden;
+- f. Verfügungen der Landeskanzlei.
+
+###### § 20 Bildungs-, Kultur- und Sportdirektion
+
+<sup>1</sup> Der Bildungs-, Kultur- und Sportdirektion obliegt die Verfahrensleitung bei Beschwerden gegen:
+
+- a. Verfügungen der Gemeindebehörden, die den sachlichen Zuständigkeitsbereich der Bildungs-, Kultur- und Sportdirektion betreffen;
+- b. Verfügungen der Schulräte, der Prüfungskonferenzen und der Prüfungskommissionen für die Lehrabschlussprüfungen, die gestützt auf die Berufsbildungsgesetzgebung oder die Personalgesetzgebung ergehen.
+
+###### § 21 Landeskanzlei
+
+<sup>1</sup> Der Landeskanzlei obliegt die Verfahrensleitung bei Beschwerden wegen Verletzung der politischen Rechte.
+
+###### § 22 Verfahrensleitung durch die Direktionen
+
+<sup>1</sup> Die Verfahrensleitung obliegt der Direktionsvorsteherin oder dem Direktionsvorsteher.
+
+<sup>2</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher kann die Beschwerdeinstruktion (§ 35 Absatz 1 Buchstaben a-c und e Verwaltungsverfahrensgesetz) an das Generalsekretariat oder an die Dienststellen der Direktion delegieren.
+
+<sup>3</sup> Die Vorsteherin oder der Vorsteher der Volkswirtschafts- und Gesundheitsdirektion kann die lnstruktion von Beschwerden gegen Verfügungen von Dienststellen der Sicherheitsdirektion an den Rechtsdienst des Regierungsrats delegieren. \*
+
+###### § 23 \* …
+
+###### § 24 Kommissionspräsidium
+
+<sup>1</sup> Wo Kommissionen Beschwerdeinstanzen sind (§ 29 Absätze 4 und 5 Verwaltungsverfahrensgesetz), obliegt die Verfahrensleitung dem Kommissionspräsidium.
+
+<sup>2</sup> Das Kommissionspräsidium kann die Beschwerdeinstruktion an das Aktuariat delegieren.
+
+###### § 25 Vernehmlassung
+
+<sup>1</sup> Bei Beschwerden gegen Verfügungen von Dienststellen ist deren vorgesetzte Direktion zur Vernehmlassung zuständig.
+
+<sup>2</sup> Beschwerden gegen personalrechtliche Verfügungen sind auch dem Personalamt zur Vernehmlassung zu unterbreiten, sofern diesem nicht die Beschwerdeinstruktion obliegt.
+
+###### § 26 Behandlungsfristen
+
+<sup>1</sup> Die verfahrensleitende Instanz hat für die beförderliche Behandlung der Beschwerden zu sorgen.
+
+<sup>2</sup> Die Behandlungsfristen werden in den einzelnen Leistungsaufträgen festgehalten.
+
+# 5 Vertretung in Verfahren vor oberen Beschwerdeinstanzen
+
+###### § 27 Vertretung vor oberen Beschwerdeinstanzen
+
+<sup>1</sup> Die verwaltungsinterne Beschwerdeinstanz wird vor den oberen Instanzen durch die sachlich zuständige Direktion vertreten.
+
+<sup>2</sup> Wurde die angefochtene Verfügung im verwaltungsinternen Beschwerdeverfahren ganz oder teilweise geändert, vertritt diejenige Instanz den Fall, welche die Beschwerde damals instruiert hatte.
+
+<sup>3</sup> Nach Absprache kann diejenige Instanz, welche die Beschwerde im verwaltungsinternen Verfahren instruiert hatte, die Vertretung vor oberen Instanzen von der sachlich zuständigen Direktion übernehmen.
+
+###### § 28 Verkehr mit oberen Beschwerdeinstanzen
+
+<sup>1</sup> Übernimmt die Instanz, welche die Beschwerde im Verfahren vor oberen Beschwerdeinstanzen vertritt, den Beschluss des Regierungsratsentscheides, so verkehrt sie direkt mit den oberen Beschwerdeinstanzen. Vertritt sie einen abweichenden Antrag, hat der Verkehr über den Regierungsrat zu erfolgen.
+
+<sup>2</sup> Beschwerde- und Klageanerkennung sowie Vergleiche bedürfen der Zustimmung des Regierungsrates.
+
+<sup>3</sup> Für mündliche Verhandlungen, Augenscheine usw. ist ohne besondere Vollmacht die sachbearbeitende Person der instruierenden Instanz oder der betreffenden Direktion zuständig, falls der Regierungsrat nicht einen besonderen Vertreter bezeichnet.
+
+###### § 29 Auflage der Entscheide der oberen Beschwerdeinstanzen
+
+<sup>1</sup> Die Landeskanzlei legt die Entscheide oberer Beschwerdeinstanzen an der nächsten Regierungsratssitzung auf.
+
+<sup>2</sup> Nach Kenntnisnahme durch den Regierungsrat leitet die Landeskanzlei die Akten an die zuständige Direktion weiter.
+
+# 6 Vollzug von Verfügungen
+
+###### § 30 Zuständigkeit
+
+<sup>1</sup> Die sachlich zuständige Direktion überwacht den Vollzug von Verfügungen und Urteilen. Sie stellt bei der Sicherheitsdirektion das Vollzugsbegehren. \*
+
+<sup>2</sup> Die Sicherheitsdirektion ist Vollzugsbehörde. Sie kann für das Vollzugsverfahren die fachtechnische Beratung der sachlich zuständigen Direktion beanspruchen. \*
+
+<sup>3</sup> Für das Ausstellen von Rechtskraftbescheinigungen zum Vollzug von Verfügungen der Verwaltungsbehörden und von Urteilen der verwaltungsgerichtlichen Behörden sind zuständig: \*
+
+- a. die sachlich zuständige Direktion oder in ihrem Auftrag die Dienststelle, welche die Verfügung erlassen hat, wenn die Rechtskraft zu Handen einer basellandschaftlichen Behörde zu bescheinigen ist;
+- b. die Rechtsmittelinstanz, bei der das zulässige Rechtsmittel einzulegen war, wenn die Rechtskraft zu Handen einer ausserkantonalen Behörde zu bescheinigen ist.
+
+###### § 31 Vollzugsandrohung durch die Direktion
+
+<sup>1</sup> Die sachlich zuständige Direktion stellt fest, ob die zugrundeliegende Verfügung vollziehbar im Sinne von § 45 Absatz 1 Verwaltungsverfahrensgesetz ist.
+
+<sup>2</sup> Die Direktion setzt der pflichtigen Person eine angemessene Frist zur Herstellung des rechtmässigen Zustands, sofern dies nicht bereits in der zugrundeliegenden Verfügung geschehen ist. Für den Versäumnisfall droht sie der pflichtigen Person unter Hinweis auf Art. 292 des Schweizerischen Strafgesetzbuches den zwangsweisen Vollzug an.
+
+<sup>3</sup> Nach ergebnislosem Fristablauf übermittelt die sachlich zuständige Direktion der Sicherheitsdirektion die Akten mit dem Vollzugsbegehren. \*
+
+###### § 32 \* Vorladung durch die Sicherheitsdirektion
+
+<sup>1</sup> Die Sicherheitsdirektion lädt die pflichtige Person zu einer Einvernahme vor und erläutert ihr die Modalitäten des Vollzugs. Die zugrundeliegende Verfügung, deren Vollziehbarkeit die sachlich zuständige Direktion festgestellt hat, ist für die Sicherheitsdirektion verbindlich.
+
+<sup>2</sup> Zeigt sich die pflichtige Person einsichtig, kann ihr die Sicherheitsdirektion eine letzte unerstreckbare Frist zur freiwilligen Herstellung des rechtmässigen Zustands gewähren. In diesem Fall kann von einer Verzeigung gemäss Art. 292 des Schweizerischen Strafgesetzbuchs[^4] Umgang genommen werden.
+
+###### § 33 \* Vollzugsverfügung der Sicherheitsdirektion
+
+<sup>1</sup> Weigert sich die pflichtige Person oder lässt sie die letzte Frist unbenützt verstreichen, erlässt die Sicherheitsdirektion die Vollzugsverfügung.
+
+<sup>2</sup> Der Sicherheitsdirektion stehen folgende Zwangsmittel zur Verfügung:
+
+- a. die Ersatzvornahme durch die sachlich zuständige Direktion oder durch einen beauftragten Dritten auf Kosten der pflichtigen Person;
+- b. der unmittelbare Zwang gegen die pflichtige Person oder ihre Sachen;
+- c. die Strafverfolgung, soweit ein Gesetz eine Strafe vorsieht;
+- d. die Strafverfolgung wegen Ungehorsams nach Art. 292 des Schweizerischen Strafgesetzbuchs[^5].
+
+<sup>3</sup> Die Sicherheitsdirektion verwendet das Zwangsmittel, das den Umständen angemessen ist.
+
+###### § 34 \* Vernehmlassung bei Beschwerden gegen Vollzugsverfügungen
+
+<sup>1</sup> Die Beschwerde wird der Sicherheitsdirektion und der sachlich zuständigen Direktion zur Vernehmlassung zugestellt.
+
+###### § 35 Vollzugskosten
+
+<sup>1</sup> Die sachlich zuständige Direktion setzt gegenüber der pflichtigen Person die Vollzugskosten fest und fordert sie ein.
+
+<sup>2</sup> Soweit die Vollzugskosten nicht einbringlich sind, trägt sie die sachlich zuständige Direktion.
+
+# 7 Schlussbestimmungen
+
+###### § 36 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Es werden aufgehoben:
+
+- a. die Verordnung vom 27. März 1990[^6] über die Akteneinsicht und Aktenherausgabe,
+- b. die Verordnung vom 27. März 1990[^7] über die Kosten des Verwaltungsverfahrens,
+- c. die Verordnung vom 27. März 1990[^8] über den Vollzug von Verfügungen,
+- d. die Verordnung vom 17. Januar 1989[^9] über die verfahrensleitenden Instanzen im Beschwerdeverfahren,
+- e. die Verordnung vom 17. Januar 1989[^10] über die Delegation von Entscheidungskompetenzen im Beschwerdeverfahren,
+- f. der Regierungsratsbeschluss vom 20. September 1960[^11] über die Behandlung von verwaltungsgerichtlichen Beschwerden und Klagen.
+
+###### § 37 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2005 in Kraft.
+
 GS 35.0327
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841 , gestützt auf § 14
-Absatz 3, § 20 Absatz 4, § 29 Absatz 3, § 35 Absatz 3, § 45 Absatz 2 des Verwaltungsverfahrensgesetzes Basel-Landschaft vom 13. Juni 1988 2 (VwVG BL)
-sowie gestützt auf § 24 Absatz 2 des Gesetzes vom 16. Dezember 1993 3 über
-die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung,
-VPO) beschliesst:4
-A.
-
-Akteneinsicht und Aktenherausgabe
-
-§1
-Umfang der Akteneinsicht
-1
-Das Recht auf Einsicht in die Verfahrensakten von Behörden im Sinne von § 2
-Absatz 3 Verwaltungsverfahrensgesetz bezieht sich auf:
-a. hängige Verwaltungsverfahren,
-b. abgeschlossene Verwaltungsverfahren, sofern die Akteneinsicht den Erlass,
-die Änderung oder die Aufhebung der Verfügung bezweckt.
-2
-
-Es wird Einsicht gewährt in alle Akten, die der Behörde als Grundlage für ihre
-Entscheidung dienen.
-§2
-Verweigerung der Akteneinsicht
-W o die Akteneinsicht zum Schutz einer Partei in einzelne Aktenstücke oder
-Aktenstellen verweigert wird, kann die Einsicht in diese Aktenstücke oder Aktenstellen der Anwältin oder dem Anwalt dieser Partei gewährt werden verbunden
-mit der Auflage, der Klientin oder dem Klienten die geheimzuhaltenden Tatsachen nicht bekannt zu geben (Revers).
-§3
-Modalitäten der Akteneinsicht
-Die Akten sind am Sitz der Behörde einzusehen.
-
-1
-
-1
-2
-3
-4
-
-GS 29.276, SGS 100
-GS 29.677, SGS 175
-GS 31.847, SGS 271
-Fassung vom 22. August 2006 (GS 35.957), in Kraft seit 1. Oktober 2006.
-
-90 - 1.1.2013
-
-2
-
-175.11
-
-2
-
-Über den Akteninhalt dürfen Notizen, Abschriften oder Aufnahmen auf Tonoder Bildträger gemacht werden.
-3
-Fotokopien von Aktenstücken können gegen Gebühr verlangt werden, sofern
-für die Behörde dadurch kein unverhältnismässiger Aufwand entsteht.
-4
-Für aufwändige Akteneinsicht kann eine Gebühr bis 300 Fr. erhoben werden.
-§4
-Aktenherausgabe
-1
-Der Einsichtnahme offenstehende Akten werden an die Amtsstellen und an die
-Anwältin oder den Anwalt herausgegeben.
-2
-Von wichtigen Aktenstücken sind jedoch gegen Gebühr nur Fotokopien herauszugeben.
-3
-W erden Akten nicht innert Frist zurückgegeben oder werden sie missbräuchlich
-verwendet, kann der Regierungsrat inskünftig diesen gegenüber die Herausgabe
-zeitweise oder dauernd verweigern.
-§5
-Zuständigkeit
-In hängigen Verfahren vor Behörden entscheidet die verfahrensleitende Instanz
-über die Akteneinsicht und Aktenherausgabe.
-2
-In abgeschlossenen Verfahren entscheidet das Generalsekretariat oder die von
-ihm beauftragte Dienststelle über Akteneinsicht und Aktenherausgabe.
-1
-
-B.
-
-Kosten der Verw altungsverfahren
-
-§6
-Entscheidgebühren
-1
-Die Entscheidgebühren betragen:
-a. für eine erstinstanzliche Verfügung
-100 bis 300 Fr.
-b. für einen Entscheid gemäss §§ 39-44 Verwaltungsverfah- 100 bis 500 Fr.
-rensgesetz
-c. für einen Beschwerdeentscheid
-300 bis 600 Fr.
-2
-Bei offensichtlich unzulässigen oder offensichtlich unbegründeten Beschwerden
-können Entscheidgebühren bis 5000 Fr. erhoben werden.
-3
-Reduzierte Entscheidgebühren können erhoben werden, wenn
-a. eine Beschwerde abgeschrieben oder
-b. durch Vergleich erledigt werden kann.
-
-§7
-Beweiskosten
-Für Augenscheine kann eine Gebühr von 100 bis 1000 Fr. erhoben werden.
-2
-Die Kosten für Gutachten, für aufwändige Sachverhaltsermittlungen sowie
-andere Barauslagen können in vollem Umfang einer Partei auferlegt werden.
-
-1
-
-3
-
-175.11
-
-§8
-Parteientschädigung
-1
-Für die Bemessung der Parteientschädigung gelten sinngemäss die Vorschriften der basellandschaftlichen Tarifordnung für die Anwältinnen und Anwälte. Die
-Berechnung erfolgt nach Zeitaufwand. Zuschläge nach Interessewert werden
-nicht gewährt. Unnötige Kosten begründen keinen Anspruch auf Parteientschädigung.
-2
-Die Anwältin oder der Anwalt reicht eine detaillierte Kostennote zusammen mit
-der Beschwerdebegründung ein, andernfalls setzt die Beschwerdeinstanz die
-Parteientschädigung von Amtes wegen und nach Ermessen fest.
-3
-Für das Beschwerde- und Einspracheverfahren wird in der Regel ein Honorar
-von 220 Fr. pro Stunde gewährt.
-§9
-Unentgeltliche Rechtspflege1
-Für die Entschädigung für den kostenlosen Beizug einer Anwältin oder eines
-Anwalts gelten die Vorschriften gemäss § 8 Absätze 1 und 2 sinngemäss.
-2
-Das Begehren um Befreiung von den Verfahrenskosten, den Kosten der Beweismassnahmen sowie der Parteientschädigung kann bei der verfahrensleitenden Instanz und bei der für den Gebührenerlass zuständigen Behörde
-(§ 12a) gestellt werden.2
-
-1
-
-§ 10
-Kostenentscheid
-Mit dem Entscheid in der Hauptsache entscheidet die Behörde auch über die
-Kosten.
-2
-Bei Abschreibungsverfügungen entscheidet die instruierende Instanz über die
-Verfahrenskosten, die Parteientschädigung beziehungsweise die Entschädigung
-für den kostenlosen Beizug einer Anwältin oder eines Anwalts.
-
-1
-
-§ 11
-Fälligkeit der Verfahrenskosten
-1
-Die Zahlungsfrist für rechtskräftig verfügte Verfahrenskosten beträgt 30 Tage.
-2
-Nach Ablauf der Zahlungsfrist wird ein Verzugszins von 5% berechnet.
-§ 12
-Inkasso der Verfahrenskosten
-Die verfahrensleitende Instanz vereinnahmt die Verfahrenskosten und ist zuständig für deren Inkasso.
-§ 12a 3
-Gebührenerlass
-1
-Für den Erlass von kantonalen Verwaltungsbehörden verfügten Gebühren bis
-5000 Fr. ist die jeweilige Direktion, für den Erlass höherer Gebühren der Regierungsrat zuständig.
-1 bis
-Aufwandgebühren und Auslagen können vollständig erlassen werden, wenn
-1
-2
-3
-
-Fassung vom 18. Dezember 2007 (GS 36.497), in Kraft seit 1. Januar 2008.
-Fassung vom 18. Dezember 2007 (GS 36.497), in Kraft seit 1. Januar 2008.
-Ergänzung vom 22. August 2006 (GS 35.957), in Kraft seit 1. Oktober 2006.
-
-90 - 1.1.2013
-
-4
-
-175.11
-
-sowohl Vermögenslosigkeit als auch Bedürftigkeit im Sinne von § 23 Absatz 1
-Verwaltungsverfahrensgesetz vorliegen.1
-2
-Vorbehalten bleiben abweichende Vorschriften in anderen Erlassen.
-
-C.
-
-Delegation von Entscheidungskompetenzen im
-Beschw erdeverfahren
-
-§ 13
-Finanz- und Kirchendirektion
-Die Finanz- und Kirchendirektion beurteilt Beschwerden gegen Sozialzulagenverfügungen:
-a. des Personalamtes,
-b. der für Personalfragen zuständigen Amtsstellen der Direktionen.
-§ 14
-Volkswirtschafts- und Sanitätsdirektion
-Die Volkswirtschafts- und Sanitätsdirektion beurteilt Beschwerden gegen:
-a. Verfügungen des Kantonalen Amtes für Industrie, Gewerbe und Arbeit über
-W ohnbaubeiträge;
-b. Rechnungen der kantonalen Krankenhäuser.
-§ 15
-Justiz-, Polizei- und Militärdirektion
-Die Justiz-, Polizei- und Militärdirektion beurteilt Beschwerden gegen:
-a.2 Verfügungen der Bezirksschreiberei Arlesheim über Namensänderungen,
-b. Verfügungen des Pass- und Patentbüros über Tombolas sowie Glücks- und
-Unterhaltungsspiele,
-c. Verfügungen der Motorfahrzeugkontrolle über Gebühren und Bussen nach
-der Gesetzgebung über die Verkehrsabgaben.
-
-D.
-
-Verfahrensleitende Instanzen im Beschw erdeverfahren
-
-§ 16
-Finanz- und Kirchendirektion
-Der Finanz- und Kirchendirektion obliegt die Verfahrensleitung bei Beschwerden
-gegen:
-a. Verfügungen von Gemeindebehörden, soweit sie nicht den sachlichen
-Zuständigkeitsbereich einer anderen Direktion betreffen;
-b. Verfügungen von kantonalen Anstalten und Betrieben sowie Privaten und
-privatrechtlichen Organisationen, die der Finanz- und Kirchendirektion
-zugeordnet sind;
-1
-2
-
-Ergänzung vom 18. Dezember 2007 (GS 36.497), in Kraft seit 1. Januar 2008.
-Fassung vom 18. Dezember 2007 (GS 36.497), in Kraft seit 1. Januar 2008.
-
-5
-
-175.11
-
-c.
-
-Verfügungen anderer Direktionen und ihrer Dienststellen, welche Arbeitsverhältnisse von Mitarbeiterinnen und Mitarbeitern betreffen, ausgenommen
-Verfügungen über die fristlose Auflösung von Arbeitsverhältnissen.
-
-§ 17
-Volkswirtschafts- und Sanitätsdirektion
-Der Volkswirtschafts- und Sanitätsdirektion obliegt die Verfahrensleitung bei
-Beschwerden gegen:
-a. Verfügungen von Gemeindebehörden, die den sachlichen Zuständigkeitsbereich der Volkswirtschafts- und Sanitätsdirektion betreffen;
-b. Verfügungen von kantonalen Anstalten und Betrieben sowie Privaten und
-privatrechtlichen Organisationen, die der Volkswirtschafts- und Sanitätsdirektion zugeordnet sind;
-c. Verfügungen der Justiz-, Polizei- und Militärdirektion und ihrer Dienststellen.
-§ 18
-Bau- und Umweltschutzdirektion
-Der Bau- und Umweltschutzdirektion obliegt die Verfahrensleitung bei Beschwerden gegen:
-a. Verfügungen der Gemeindebehörden, die den sachlichen Zuständigkeitsbereich der Bau- und Umweltschutzdirektion betreffen;
-b. Verfügungen von kantonalen Anstalten und Betrieben sowie Privaten und
-privatrechtlichen Organisationen, die der Bau- und Umweltschutzdirektion
-zugeordnet sind.
-§ 19
-Justiz-, Polizei- und Militärdirektion
-Der Justiz-, Polizei- und Militärdirektion obliegt die Verfahrensleitung bei Beschwerden gegen:
-a. Verfügungen der Bezirksschreibereien;
-b. Verfügungen der Gemeindebehörden, die den sachlichen Zuständigkeitsbereich der Justiz-, Polizei- und Militärdirektion betreffen;
-c. Verfügungen von kantonalen Anstalten und Betrieben sowie Privaten und
-privatrechtlichen Organisationen, die der Justiz-, Polizei- und Militärdirektion
-zugeordnet sind;
-d. Verfügungen der anderen Direktionen und ihrer Dienststellen;
-e. Verfügungen von kantonalen Kommissionen, die anstelle einer Direktion
-entscheiden;
-f. Verfügungen der Landeskanzlei.
-§ 20
-Bildungs-, Kultur- und Sportdirektion
-Der Bildungs-, Kultur- und Sportdirektion obliegt die Verfahrensleitung bei Beschwerden gegen:
-a. Verfügungen der Gemeindebehörden, die den sachlichen Zuständigkeitsbereich der Bildungs-, Kultur- und Sportdirektion betreffen;
-90 - 1.1.2013
-
-6
-
-175.11
-
-b. Verfügungen der Schulräte, der Prüfungskonferenzen und der Prüfungskommissionen für die Lehrabschlussprüfungen, die gestützt auf die Berufsbildungsgesetzgebung oder die Personalgesetzgebung ergehen.
-§ 21
-Landeskanzlei
-Der Landeskanzlei obliegt die Verfahrensleitung bei Beschwerden wegen Verletzung der politischen Rechte.
-§ 22
-Verfahrensleitung durch die Direktionen
-Die Verfahrensleitung obliegt der Direktionsvorsteherin oder dem Direktionsvorsteher.
-2
-Die Direktionsvorsteherin oder der Direktionsvorsteher kann die Beschwerdeinstruktion (§ 35 Absatz 1 Buchstaben a-c und e Verwaltungsverfahrensgesetz) an
-das Generalsekretariat oder an die Dienststellen der Direktion delegieren.
-3
-Die Vorsteherin oder der Vorsteher der Volkswirtschafts- und Sanitätsdirektion
-kann die lnstruktion von Beschwerden gegen Verfügungen von Dienststellen der
-Justiz-, Polizei- und Militärdirektion an den Rechtsdienst des Regierungsrates
-delegieren.
-
-1
-
-§ 231
-§ 24
-Kommissionspräsidium
-1
-W o Kommissionen Beschwerdeinstanzen sind (§ 29 Absätze 4 und 5 Verwaltungsverfahrensgesetz), obliegt die Verfahrensleitung dem Kommissionspräsidium.
-2
-Das Kommissionspräsidium kann die Beschwerdeinstruktion an das Aktuariat
-delegieren.
-§ 25
-Vernehmlassung
-1
-Bei Beschwerden gegen Verfügungen von Dienststellen ist deren vorgesetzte
-Direktion zur Vernehmlassung zuständig.
-2
-Beschwerden gegen personalrechtliche Verfügungen sind auch dem Personalamt zur Vernehmlassung zu unterbreiten, sofern diesem nicht die Beschwerdeinstruktion obliegt.
-§ 26
-Behandlungsfristen
-1
-Die verfahrensleitende Instanz hat für die beförderliche Behandlung der Beschwerden zu sorgen.
-2
-Die Behandlungsfristen werden in den einzelnen Leistungsaufträgen festgehalten.
-
-1
-
-Aufgehoben am 4. Dezember 2012 (wg. GS 37.1145), mit Wirkung ab 1. Januar 2013.
-
-7
-E.
-
-175.11
-Vertretung in Verfahren vor oberen Beschw erdeinstanzen
-
-§ 27
-Vertretung vor oberen Beschwerdeinstanzen
-Die verwaltungsinterne Beschwerdeinstanz wird vor den oberen Instanzen
-durch die sachlich zuständige Direktion vertreten.
-2
-W urde die angefochtene Verfügung im verwaltungsinternen Beschwerdeverfahren ganz oder teilweise geändert, vertritt diejenige Instanz den Fall, welche
-die Beschwerde damals instruiert hatte.
-3
-Nach Absprache kann diejenige Instanz, welche die Beschwerde im verwaltungsinternen Verfahren instruiert hatte, die Vertretung vor oberen Instanzen von
-der sachlich zuständigen Direktion übernehmen.
-1
-
-§ 28
-Verkehr mit oberen Beschwerdeinstanzen
-Übernimmt die Instanz, welche die Beschwerde im Verfahren vor oberen
-Beschwerdeinstanzen vertritt, den Beschluss des Regierungsratsentscheides, so
-verkehrt sie direkt mit den oberen Beschwerdeinstanzen. Vertritt sie einen
-abweichenden Antrag, hat der Verkehr über den Regierungsrat zu erfolgen.
-2
-Beschwerde- und Klageanerkennung sowie Vergleiche bedürfen der Zustimmung des Regierungsrates.
-3
-Für mündliche Verhandlungen, Augenscheine usw. ist ohne besondere Vollmacht die sachbearbeitende Person der instruierenden Instanz oder der betreffenden Direktion zuständig, falls der Regierungsrat nicht einen besonderen
-Vertreter bezeichnet.
-
-1
-
-§ 29
-Auflage der Entscheide der oberen Beschwerdeinstanzen
-Die Landeskanzlei legt die Entscheide oberer Beschwerdeinstanzen an der
-nächsten Regierungsratssitzung auf.
-2
-Nach Kenntnisnahme durch den Regierungsrat leitet die Landeskanzlei die
-Akten an die zuständige Direktion weiter.
-
-1
-
-F.
-
-Vollzug von Verfügungen
-
-§ 30
-Zuständigkeit
-1
-Die sachlich zuständige Direktion überwacht den Vollzug von Verfügungen und
-Urteilen. Sie stellt bei der Justiz-, Polizei- und Militärdirektion das Vollzugsbegehren.
-2
-Die Justiz-, Polizei- und Militärdirektion ist Vollzugsbehörde. Sie kann für das
-Vollzugsverfahren die fachtechnische Beratung der sachlich zuständigen Direktion beanspruchen.
-3 1
-Für das Ausstellen von Rechtskraftbescheinigungen zum Vollzug von Verfü1
-
-Fassung vom 22. August 2006 (GS 35.957), in Kraft seit 1. Oktober 2006.
-
-90 - 1.1.2013
-
-8
-
-175.11
-
-gungen der Verwaltungsbehörden und von Urteilen der verwaltungsgerichtlichen
-Behörden sind zuständig:
-a. die sachlich zuständige Direktion oder in ihrem Auftrag die Dienststelle,
-welche die Verfügung erlassen hat, wenn die Rechtskraft zu Handen einer
-basellandschaftlichen Behörde zu bescheinigen ist;
-b. die Rechtsmittelinstanz, bei der das zulässige Rechtsmittel einzulegen war,
-wenn die Rechtskraft zu Handen einer ausserkantonalen Behörde zu bescheinigen ist.
-§ 31
-Vollzugsandrohung durch die Direktion
-1
-Die sachlich zuständige Direktion stellt fest, ob die zugrundeliegende Verfügung
-vollziehbar im Sinne von § 45 Absatz 1 Verwaltungsverfahrensgesetz ist.
-2
-Die Direktion setzt der pflichtigen Person eine angemessene Frist zur Herstellung des rechtmässigen Zustands, sofern dies nicht bereits in der zugrundeliegenden Verfügung geschehen ist. Für den Versäumnisfall droht sie der pflichtigen Person unter Hinweis auf Artikel 292 des Schweizerischen Strafgesetzbuches den zwangsweisen Vollzug an.
-3
-Nach ergebnislosem Fristablauf übermittelt die sachlich zuständige Direktion
-der Justiz-, Polizei- und Militärdirektion die Akten mit dem Vollzugsbegehren.
-§ 32
-Vorladung durch die Justiz-, Polizei- und Militärdirektion
-Die Justiz-, Polizei- und Militärdirektion lädt die pflichtige Person zu einer
-Einvernahme vor und erläutert ihr die Modalitäten des Vollzugs. Die zugrundeliegende Verfügung, deren Vollziehbarkeit die sachlich zuständige Direktion festgestellt hat, ist für die Justiz-, Polizei- und Militärdirektion verbindlich.
-2
-Zeigt sich die pflichtige Person einsichtig, kann ihr die Justiz-, Polizei- und
-Militärdirektion eine letzte unerstreckbare Frist zur freiwilligen Herstellung des
-rechtmässigen Zustands gewähren. In diesem Fall kann von einer Verzeigung
-gemäss Artikel 292 des Schweizerischen Strafgesetzbuches Umgang genommen werden.
-1
-
-§ 33
-Vollzugsverfügung der Justiz-, Polizei- und Militärdirektion
-1
-W eigert sich die pflichtige Person oder lässt sie die letzte Frist unbenützt
-verstreichen, erlässt die Justiz-, Polizei- und Militärdirektion die Vollzugsverfügung.
-2
-Der Justiz-, Polizei- und Militärdirektion stehen folgende Zwangsmittel zur
-Verfügung:
-a. die Ersatzvornahme durch die sachlich zuständige Direktion oder durch
-einen beauftragten Dritten auf Kosten der pflichtigen Person;
-b. der unmittelbare Zwang gegen die pflichtige Person oder ihre Sachen;
-c. die Strafverfolgung, soweit ein Gesetz eine Strafe vorsieht;
-d. die Strafverfolgung wegen Ungehorsams nach Artikel 292 des Schweizerischen Strafgesetzbuches.
-
-9
-
-175.11
-
-3
-
-Die Justiz-, Polizei- und Militärdirektion verwendet das Zwangsmittel, das den
-Umständen angemessen ist.
-§ 34
-Vernehmlassung bei Beschwerden gegen Vollzugsverfügungen
-Die Beschwerde wird der Justiz-, Polizei- und Militärdirektion und der sachlich
-zuständigen Direktion zur Vernehmlassung zugestellt.
-§ 35
-Vollzugskosten
-1
-Die sachlich zuständige Direktion setzt gegenüber der pflichtigen Person die
-Vollzugskosten fest und fordert sie ein.
-2
-Soweit die Vollzugskosten nicht einbringlich sind, trägt sie die sachlich zuständige Direktion.
-
-G.
-
-Schlussbestimmungen
-
-§ 36
-Aufhebung bisherigen Rechts
-Es werden aufgehoben:
-a. die Verordnung vom 27. März 1990 1 über die Akteneinsicht und Aktenherausgabe,
-b. die Verordnung vom 27. März 1990 2 über die Kosten des Verwaltungsverfahrens,
-c. die Verordnung vom 27. März 1990 3 über den Vollzug von Verfügungen,
-d. die Verordnung vom 17. Januar 1989 4 über die verfahrensleitenden Instanzen im Beschwerdeverfahren,
-e. die Verordnung vom 17. Januar 1989 5 über die Delegation von Entscheidungskompetenzen im Beschwerdeverfahren,
-f. der Regierungsratsbeschluss vom 20. September 1960 6 über die Behandlung
-von verwaltungsgerichtlichen Beschwerden und Klagen.
-§ 37
-In-Kraft-Treten
-Diese Verordnung tritt am 1. Januar 2005 in Kraft.
-
-1
-2
-3
-4
-5
-6
-
-GS 30.266, SGS 175.11
-GS 30.272, SGS 175.12
-GS 30.269, SGS 175.13
-GS 30.6, SGS 175.15
-GS 30.9, SGS 175.16
-GS 21.655, SGS 175.51
-
-90 - 1.1.2013
-
-10
-
-175.11
-
-Erlasstitel
-
-Verordnung
-zum Verwaltungsverfahrensgesetz Basel-Landschaft
-(Vo VwVG BL)
-
-SGS-Nr.
-
-175.11
-
-GS-Nr.
-
-35.0327
-
-Erlass-Datum
-
-30. November 2004
-
-In Kraft seit
-
-1. Januar 2005
-
-Inkrafttreten der
-letzten Änderung
-
-1. Januar 2013
-
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 30.11.2004 | 01.01.2005 | Erlass | Erstfassung | GS 35.0327 |
+| 22.08.2006 | 01.10.2006 | Ingress | geändert | GS 35.957 |
+| 22.08.2006 | 01.10.2006 | § 12a | eingefügt | GS 35.957 |
+| 22.08.2006 | 01.10.2006 | § 30 Abs. 3 | geändert | GS 35.957 |
+| 18.12.2007 | 01.01.2008 | § 9 | Titel geändert | GS 36.497 |
+| 18.12.2007 | 01.01.2008 | § 9 Abs. 2 | geändert | GS 36.497 |
+| 18.12.2007 | 01.01.2008 | § 12a Abs. 1 <sup>bis</sup> | eingefügt | GS 36.497 |
+| 18.12.2007 | 01.01.2008 | § 15 Abs. 1, Bst. a. | geändert | GS 36.497 |
+| 04.12.2012 | 01.01.2013 | § 23 | aufgehoben | wg. GS 37.1145 |
+| 15.01.2013 | 01.03.2013 | § 14 | Titel geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 14 Abs. 1 | geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 14 Abs. 1 | geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 15 | Titel geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 15 Abs. 1 | geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 15 Abs. 1 | geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 17 | Titel geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 17 Abs. 1 | geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 17 Abs. 1 | geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 17 Abs. 1, Bst. b. | geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 17 Abs. 1, Bst. c. | geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 19 | Titel geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 19 Abs. 1 | geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 19 Abs. 1 | geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 19 Abs. 1, Bst. b. | geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 19 Abs. 1, Bst. c. | geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 22 Abs. 3 | geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 30 Abs. 1 | geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 30 Abs. 2 | geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 31 Abs. 3 | geändert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 32 | totalrevidiert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 33 | totalrevidiert | wg. GS 38.12 |
+| 15.01.2013 | 01.03.2013 | § 34 | totalrevidiert | wg. GS 38.12 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 30.11.2004 | 01.01.2005 | Erstfassung | GS 35.0327 |
+| Ingress | 22.08.2006 | 01.10.2006 | geändert | GS 35.957 |
+| § 9 | 18.12.2007 | 01.01.2008 | Titel geändert | GS 36.497 |
+| § 9 Abs. 2 | 18.12.2007 | 01.01.2008 | geändert | GS 36.497 |
+| § 12a | 22.08.2006 | 01.10.2006 | eingefügt | GS 35.957 |
+| § 12a Abs. 1 <sup>bis</sup> | 18.12.2007 | 01.01.2008 | eingefügt | GS 36.497 |
+| § 14 | 15.01.2013 | 01.03.2013 | Titel geändert | wg. GS 38.12 |
+| § 14 Abs. 1 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
+| § 14 Abs. 1 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
+| § 15 | 15.01.2013 | 01.03.2013 | Titel geändert | wg. GS 38.12 |
+| § 15 Abs. 1 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
+| § 15 Abs. 1 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
+| § 15 Abs. 1, Bst. a. | 18.12.2007 | 01.01.2008 | geändert | GS 36.497 |
+| § 17 | 15.01.2013 | 01.03.2013 | Titel geändert | wg. GS 38.12 |
+| § 17 Abs. 1 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
+| § 17 Abs. 1 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
+| § 17 Abs. 1, Bst. b. | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
+| § 17 Abs. 1, Bst. c. | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
+| § 19 | 15.01.2013 | 01.03.2013 | Titel geändert | wg. GS 38.12 |
+| § 19 Abs. 1 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
+| § 19 Abs. 1 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
+| § 19 Abs. 1, Bst. b. | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
+| § 19 Abs. 1, Bst. c. | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
+| § 22 Abs. 3 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
+| § 23 | 04.12.2012 | 01.01.2013 | aufgehoben | wg. GS 37.1145 |
+| § 30 Abs. 1 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
+| § 30 Abs. 2 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
+| § 30 Abs. 3 | 22.08.2006 | 01.10.2006 | geändert | GS 35.957 |
+| § 31 Abs. 3 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
+| § 32 | 15.01.2013 | 01.03.2013 | totalrevidiert | wg. GS 38.12 |
+| § 33 | 15.01.2013 | 01.03.2013 | totalrevidiert | wg. GS 38.12 |
+| § 34 | 15.01.2013 | 01.03.2013 | totalrevidiert | wg. GS 38.12 |
+
+[^1]: GS 29.276, SGS 100
+[^2]: GS 29.677, SGS 175
+[^3]: GS 31.847, SGS 271
+[^4]: SR 311.0
+[^5]: SR 311.0
+[^6]: GS 30.266, SGS 175.11
+[^7]: GS 30.272, SGS 175.12
+[^8]: GS 30.269, SGS 175.13
+[^9]: GS 30.6, SGS 175.15
+[^10]: GS 30.9, SGS 175.16
+[^11]: GS 21.655, SGS 175.51
