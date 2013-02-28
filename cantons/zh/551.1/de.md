@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.1"
 title: "Polizeiorganisationsgesetz"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/130837/de"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/130840/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23258"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ gen ihrer Polizei über eine ihren Aufgaben entsprechende Ausbildung der Polizei
 verfügen.
 2 Die Angehörigen der Polizei werden vereidigt.
 
-1. 4. 12 - 76
+1. 4. 13 - 80
 
 1
 
@@ -70,8 +70,8 @@ vorgesehen ist.
 Kriminalpolizeiliche
 Aufgaben
 
-§ 8. 1 Die kriminalpolizeilichen Aufgaben umfassen die Verhütung strafbarer Handlungen, die Feststellung von Straftaten und deren
-Aufklärung nach Massgabe der StPO7.14
+§ 8. 1 Die kriminalpolizeilichen Aufgaben umfassen die Verhinderung strafbarer Handlungen, die Feststellung von Straftaten und
+deren Aufklärung nach Massgabe der StPO7.18
 2 Diese Aufgaben werden unterteilt in Grundversorgung und Einsatz der Spezialdienste.
 
 Sicherheitspolizeiliche
@@ -133,7 +133,7 @@ Aufgaben
 derlichen Massnahmen an.
 2 Die Kantonspolizei betreibt die Polizeigefängnisse.
 
-1. 4. 12 - 76
+1. 4. 13 - 80
 
 3
 
@@ -229,7 +229,7 @@ Winterthur können der Stadtpolizei Winterthur weitere kriminalpolizeiliche Aufg
 4 Sobald die polizeilichen Erhebungen ergeben, dass ein Fall nach
 § 13 Abs. 2 vorliegt, ist das Verfahren umgehend an den zuständigen
 Spezialdienst der Kantonspolizei abzutreten.
-1. 4. 12 - 76
+1. 4. 13 - 80
 
 5
 
@@ -306,6 +306,9 @@ Einsätze
 tonspolizei und der kommunalen Polizei.
 2 Bei Einsätzen in den Städten Zürich und Winterthur wird das
 Kommando über die städtischen Kräfte in der Regel bei der Stadtpolizei belassen.
+3 Über Polizeieinsätze, an denen Kantonspolizei und kommunale
+Polizeien beteiligt sind, informiert die Kantonspolizei. Abweichende
+Absprachen bleiben vorbehalten.17
 § 28. 1 Erfordert eine Lage Schutz- oder Rettungsmassnahmen, Grossereignisse
 die mit den verfügbaren Mitteln der für den Ereignisort zuständigen
 öffentlichen Dienste voraussichtlich nicht rechtzeitig bewältigt werden
@@ -323,7 +326,7 @@ Einsätze
 Polizeikommando die unaufschiebbaren Massnahmen.
 2 Die Mitwirkung von kommunalen Polizeikräften erfolgt nach Absprache mit den betroffenen Behörden.
 
-1. 4. 12 - 76
+1. 4. 13 - 80
 
 7
 
@@ -351,59 +354,34 @@ bei ausserkantonalen
 Einsätzen
 
 § 32. Der Regierungsrat regelt die Kostentragung bei ausserkantonalen Einsätzen. Er berücksichtigt dabei namentlich Art und Ausmass des Einsatzes sowie die Aufwendungen der Beteiligten.
+§§ 33 und 34 a.19
 
-VI. Information und Datenbearbeitung
-Information
+VI. Schluss- und Übergangsbestimmungen18
+Ausführungsbestimmungen
 
-§ 33. 1 Die Polizei ist befugt, im öffentlichen Interesse und im Rahmen ihrer Zuständigkeit die Bevölkerung und Betroffene zu informieren, sofern keine überwiegenden schützenswerten Interessen Privater
-oder des Gemeinwesens entgegenstehen.
-2 Über Polizeieinsätze, an denen Kantonspolizei und kommunale
-Polizeien beteiligt sind, informiert die Kantonspolizei. Abweichende
-Absprachen bleiben vorbehalten.
+§ 35. 1 Der Regierungsrat erlässt die zur Ausführung dieses Gesetzes erforderlichen Bestimmungen. Diese regeln insbesondere:18
+a. die kriminalpolizeilichen Aufgaben der Stadtpolizei Zürich und der
+Stadtpolizei Winterthur im Rahmen der Grundversorgung sowie
+die Aufgaben der kantonalen Spezialdienste,
+b. Voraussetzungen und Höhe der von den Gemeinden an die Kantonspolizei zu leistenden Entschädigung,
+c. den Bestand der Kantonspolizei, Aufnahmebedingungen sowie
+Ausbildung und personalrechtliche Stellung ihrer Mitarbeitenden,
+d. die Leistungen an Angehörige des Polizeikorps und der FlughafenSicherheitspolizei der Kantonspolizei bei Unfällen und Berufskrankheiten mit Invaliditäts- oder Todesfolge, die auf die besondere Gefahr des Polizeidienstes und der polizeilichen Aus- und
+Weiterbildung oder auf die besondere Stellung als Polizeiangehörige zurückzuführen sind, analog zum Bundesgesetz über die
+Militärversicherung.
+2 Die Bestimmungen gemäss lit. a und b bedürfen der Genehmigung durch den Kantonsrat.
 
-Datenbearbeitung
+Aufhebung
+bisherigen
+Rechts
 
-§ 34. 1 Die Polizei ist befugt, zur Erfüllung ihrer Aufgaben und
-zur Führung ihrer Geschäftskontrolle Daten zu bearbeiten und dazu
-geeignete Datenbearbeitungssysteme zu betreiben.
-2 Die Kantonspolizei und die kommunalen Polizeien sind befugt,
-einander Zugriff auf ihre Datenbestände zu gewähren, soweit dies zur
-Erfüllung der polizeilichen Aufgaben notwendig ist.
-
-Nachführung
-von Datensystemen
-
-§ 34 a.13 1 Die Strafbehörden teilen der Polizei zur Nachführung
-der polizeilichen Datenbearbeitungssysteme Freisprüche sowie Einstellungen und Nichtanhandnahmen von Strafverfahren innert 14 Tagen
-seit Eintritt der Rechtskraft mit.
-2 Die oder der Beauftragte für den Datenschutz überwacht die Aktualität und die Nachführung der in den Datenbearbeitungssystemen
-gespeicherten Daten in der Regel alle zwei Jahre und aus besonderem
-Anlass.
-
+§ 36. Das Gesetz betreffend das Kantonspolizeikorps vom 27. Juni
+1897 wird aufgehoben.
 8
 
 Polizeiorganisationsgesetz (POG)
 
 551.1
-
-VII. Schluss- und Übergangsbestimmungen
-§ 35. 1 Der Regierungsrat erlässt die zur Ausführung dieses Geset- Ausführungsbestimmungen
-zes erforderlichen Bestimmungen. Diese regeln insbesondere:
-a. die kriminalpolizeilichen Aufgaben der Stadtpolizei Zürich und der
-Stadtpolizei Winterthur im Rahmen der Grundversorgung sowie
-die Aufgaben der kantonalen Spezialdienste,
-b. Voraussetzungen und Höhe der von den Gemeinden an die Kantonspolizei zu leistenden Entschädigung,
-c. die polizeiliche Bearbeitung von Daten, das Betreiben von entsprechenden Datensystemen und den Daten- und Informationsaustausch mit anderen Polizeistellen und Behörden,
-d. den Bestand der Kantonspolizei, Aufnahmebedingungen sowie
-Ausbildung und personalrechtliche Stellung ihrer Mitarbeitenden,
-e. die Leistungen an Angehörige des Polizeikorps und der FlughafenSicherheitspolizei der Kantonspolizei bei Unfällen und Berufskrankheiten mit Invaliditäts- oder Todesfolge, die auf die besondere Gefahr des Polizeidienstes und der polizeilichen Aus- und
-Weiterbildung oder auf die besondere Stellung als Polizeiangehörige zurückzuführen sind, analog zum Bundesgesetz über die
-Militärversicherung.
-2 Die Bestimmungen gemäss lit. a und b bedürfen der Genehmigung durch den Kantonsrat.
-§ 36. Das Gesetz betreffend das Kantonspolizeikorps vom 27. Juni Aufhebung
-bisherigen
-1897 wird aufgehoben.
-Rechts
 
 § 37. Das Gerichtsverfassungsgesetz vom 13. Juni 1976, in der Fas- Änderung
 geltenden
@@ -419,25 +397,13 @@ im Sinne einer befristeten und degressiven Übergangslösung ein jährlich abneh
 OS 60, 463. Inkrafttreten: 1. Januar 2006 (OS 60, 472).
 ABl 2003, 263.
 3 LS 211.1.
-2
-
-1. 4. 12 - 76
-
-9
-
-551.1
-
-4
-
-Polizeiorganisationsgesetz (POG)
-
-LS 551.151.
-LS 552.1.
+4 LS 551.151.
+5 LS 552.1.
 6 LS 741.2.
 7 SR 312.0.
 8 SR 514.54.
 9 SR 780.1.
-10 Text siehe OS 60, 471.
+10 Text siehe OS 60, 471 (heute aufgehoben).
 11 Fassung gemäss Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856).
 In Kraft seit 1. Juli 2009.
 12 Aufgehoben durch Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006,
@@ -452,6 +418,14 @@ In Kraft seit 1. Januar 2011.
 Kraft seit 1. Januar 2011.
 16 Eingefügt durch G vom 28. März 2011 (OS 67, 102; ABl 2010, 74). In Kraft seit
 1. April 2012.
-5
+17 Eingefügt durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012,
+655). In Kraft seit 1. März 2013.
+18 Fassung gemäss Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012,
+655). In Kraft seit 1. März 2013.
+19 Aufgehoben durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012,
+655). In Kraft seit 1. März 2013.
+2
 
-10
+1. 4. 13 - 80
+
+9
