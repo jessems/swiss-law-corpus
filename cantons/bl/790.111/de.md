@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.111"
 title: "Verordnung über die kantonalen Naturschutzgebiete"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/14906/de"
+version: "2013-03-01"
+source: "https://www.lexfind.ch/tolv/14907/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3541"
 format: "pdf"
 ---
@@ -69,17 +69,15 @@ GS 32.805 vom 15. April 1997
 Verordnung über das Naturschutzgebiet "Wildenstein", Bubendorf
 GS 32.835 vom 27. Mai 1997
 Verordnung über das Naturschutzgebiet "Dürstelberg", Langenbruck
-GS 32.919 vom 9. September 1997
-Verordnung über das Naturschutzgebiet "Dübach", Rothenfluh
 GS 32.996 vom 2. Dezember 1997
 Verordnung über das Naturschutzgebiet "Oltme“, Liesberg
+GS 33.202 vom 16. Juni 1998
+Verordnung über das Naturschutzgebiet "Eichen“, Bretzwil
 
 3
 
 790.111
 
-GS 33.202 vom 16. Juni 1998
-Verordnung über das Naturschutzgebiet "Eichen“, Bretzwil
 GS 33.246 vom 15. September 1998
 Verordnung über das Naturschutzgebiet "Tenniker Fluh-Sangeten“, Tenniken
 GS 33.450 vom 8. Dezember 1998
@@ -93,7 +91,7 @@ Verordnung über das Naturschutzgebiet "W artenberg", Muttenz
 GS 33.480 vom 15. Dezember 1998
 Verordnung über das Naturschutzgebiet "Rütihard-Rothallen", Muttenz
 GS 33.558 vom 5. Januar 1999
-Verordnung über das Naturschutzgebiet "Richtiflue", Waldenburg und Oberdorf1
+Verordnung über das Naturschutzgebiet "Richtiflue", W aldenburg und Oberdorf1
 GS 33.562 vom 5. Januar 1999
 Verordnung über das Naturschutzgebiet "Esel", W aldenburg
 GS 33.569 vom 5. Januar 1999
@@ -104,6 +102,8 @@ Verordnung über das Naturschutzgebiet "Chapfflüeli", W aldenburg
 GS 33.754 vom 17. August 1999
 Verordnung über das Naturschutzgebiet "W asserfalle - Roti Flue", Diegten und
 Eptingen
+GS 33.758 vom 17. August 1999
+Verordnung über das Naturschutzgebiet "Rutenrain", Diegten
 
 1
 2
@@ -117,8 +117,6 @@ Fassung vom 12. Juni 2012 (GS 37.962), in Kraft seit 1. Juli 2012.
 
 790.111
 
-GS 33.758 vom 17. August 1999
-Verordnung über das Naturschutzgebiet "Rutenrain", Diegten
 GS 33.761 vom 17. August 1999
 Verordnung über das Naturschutzgebiet "Ränggen", Diegten
 GS 33.768 vom 7. September 1999
@@ -144,13 +142,13 @@ GS 33.1325 vom 8. August 2000
 Verordnung über das Naturschutzgebiet "Teufleten", Häfelfingen
 GS 33.1417 vom 28. November 2000
 Verordnung über das Naturschutzgebiet "Schöntalfluh-Holznacht", Langenbruck
+GS 33.1441 vom 12. Dezember 2000
+Verordnung über das Naturschutzgebiet "Muniloch-Aletenfluh", Lauwil
 
 5
 
 790.111
 
-GS 33.1441 vom 12. Dezember 2000
-Verordnung über das Naturschutzgebiet "Muniloch-Aletenfluh", Lauwil
 GS 33.1445 vom 12. Dezember 2000
 Verordnung über das Naturschutzgebiet "Deigsberg", Lauwil
 GS 33.1449 vom 12. Dezember 2000
@@ -175,16 +173,15 @@ GS 34.593 vom 13. August 2002
 Verordnung über das Naturschutzgebiet "Grammel", Lausen
 GS 34.902 vom 9. Dezember 2002
 Verordnung über das Naturschutzgebiet "Widenhölzli", Gemeinde Reigoldswil
-
+GS 34.905 vom 9. Dezember 2002
+Verordnung über das Naturschutzgebiet "Rifenstein-Horniflue", Gemeinden
+Reigoldswil und Titterten
 90 - 1.1.2013
 
 6
 
 790.111
 
-GS 34.905 vom 9. Dezember 2002
-Verordnung über das Naturschutzgebiet "Rifenstein-Horniflue", Gemeinden
-Reigoldswil und Titterten
 GS 34.909 vom 9. Dezember 2002
 Verordnung über das Naturschutzgebiet "Gillen", Reigoldswil
 GS 34.913 vom 9. Dezember 2002
@@ -209,13 +206,13 @@ Verordnung über das Naturschutzgebiet "Chienberg", Böckten, Gelterkinden,
 Rickenbach, Sissach und Wintersingen
 GS 35.1036 vom 28. November 2006
 Verordnung über das Naturschutzgebiet "Farnsberg", Rickenbach und Ormalingen
+GS 36.52 vom 20. März 2007
+Verordnung über das Naturschutzgebiet “Rumpel-Chlapfen”, Oltingen
 
 7
 
 790.111
 
-GS 36.52 vom 20. März 2007
-Verordnung über das Naturschutzgebiet “Rumpel-Chlapfen”, Oltingen
 GS 36.436 vom 11. Dezember 2007
 Verordnung über das Naturschutzgebiet "Chrindel ", Rünenberg, Rümlingen und
 Häfelfingen
@@ -242,6 +239,7 @@ GS 36.1133 vom 16. Juni 2009
 Verordnung über das Naturschutzgebiet "Neuligen", Anwil
 GS 36.1254 vom 24. November 2009
 Verordnung über das Naturschutzgebiet "Kleinfegg", Pfeffingen
+
 90 - 1.1.2013
 
 8
@@ -273,13 +271,13 @@ GS 37.428 vom 1. März 2011
 Verordnung über das Naturschutzgebiet "Falkeflue", Duggingen
 GS 37.433 vom 1. März 2011
 Verordnung über das Naturschutzgebiet "Breiten", Läufelfingen
-GS 37.441 vom 1. März 2011
-Verordnung über das Naturschutzgebiet "W asserfallen", Reigoldswil und W aldenburg
 
 9
 
 790.111
 
+GS 37.441 vom 1. März 2011
+Verordnung über das Naturschutzgebiet "W asserfallen", Reigoldswil und W aldenburg
 GS 37.581 vom 28. Juni 2011
 Verordnung über das Naturschutzgebiet "Gebstelli", Roggenburg
 GS 37.585 vom 28. Juni 2011
@@ -304,8 +302,6 @@ GS 37.792 vom 20. Dezember 2011
 Verordnung über das Naturschutzgebiet "Brunnhollen", Röschenz
 GS 37.796 vom 20. Dezember 2011
 Verordnung über das Naturschutzgebiet "Forstweid", Röschenz
-GS 37.942 vom 12. Juni 2012
-Verordnung über das Naturschutzgebiet "Zwischenflüe", Niederdorf und Lampenberg
 
 90 - 1.1.2013
 
@@ -313,6 +309,8 @@ Verordnung über das Naturschutzgebiet "Zwischenflüe", Niederdorf und Lampenber
 
 790.111
 
+GS 37.942 vom 12. Juni 2012
+Verordnung über das Naturschutzgebiet "Zwischenflüe", Niederdorf und Lampenberg
 GS 37.946 vom 12. Juni 2012
 Verordnung über das Naturschutzgebiet "Gugger", Niederdorf
 GS 37.950 vom 12. Juni 2012
@@ -337,10 +335,19 @@ Verordnung über das Naturschutzgebiet "Bilsteinflue-Nünbrunnen", Langenbruck
 und W aldenburg
 GS 37.1232 vom 18. Dezember 2012
 Verordnung über das Naturschutzgebiet "Bärelöcher", Laufen und Röschenz
-GS 37.1236 vom 18. Dezember 2012
-Verordnung über das Naturschutzgebiet "Strickhübel", Röschenz
 
 11
+
+790.111
+
+GS 37.1236 vom 18. Dezember 2012
+Verordnung über das Naturschutzgebiet "Strickhübel", Röschenz
+GS 38.0026 vom 22. Januar 2013
+Verordnung über das Naturschutzgebiet "Roti Flue - Dübach", Rothenfluh
+
+90 - 1.1.2013
+
+12
 
 790.111
 
@@ -369,8 +376,6 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Januar 2013
+1. März 2013
 
 > Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
-
-90 - 1.1.2013
