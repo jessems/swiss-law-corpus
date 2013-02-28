@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.1"
 title: "Polizeiorganisationsgesetz"
 lang: "de"
-version: "2012-04-01"
-source: "https://zh.odat.ch/cc/551.1-076.html"
+version: "2013-03-01"
+source: "https://zh.odat.ch/cc/551.1-080.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23258"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -60,7 +60,7 @@ Die Polizei sorgt mit präventiven und repressiven Massnahmen sowie durch sichtb
 
 ###### § 8 Kriminalpolizeiliche Aufgaben
 
-<sup>1</sup> Die kriminalpolizeilichen Aufgaben umfassen die Verhütung strafbarer Handlungen, die Feststellung von Straftaten und deren Aufklärung nach Massgabe der StPO[^5].[^6]
+<sup>1</sup> Die kriminalpolizeilichen Aufgaben umfassen die Verhinderung strafbarer Handlungen, die Feststellung von Straftaten und deren Aufklärung nach Massgabe der StPO[^5].[^6]
 
 <sup>2</sup> Diese Aufgaben werden unterteilt in Grundversorgung und Einsatz der Spezialdienste.
 
@@ -154,9 +154,9 @@ Die Gemeindepolizei nimmt die sicherheitspolizeilichen Aufgaben wahr, soweit sie
 - d. Verkehrsregelung bei Veranstaltungen,
 - e. Verkehrsunterricht an der Volksschule und am Kindergarten.
 
-<sup>2</sup> Vorbehalten bleiben §§ 170 und 172 GOG[^9].[^6]
+<sup>2</sup> Vorbehalten bleiben §§ 170 und 172 GOG[^9].[^10]
 
-###### § 18a[^10] b. Verkehrsunterricht
+###### § 18a[^11] b. Verkehrsunterricht
 
 <sup>1</sup> Die gemäss § 2 zuständige Direktion legt die Grundsätze für die Aus- und Weiterbildung der Instruktorinnen und Instruktoren des Verkehrsunterrichts fest.
 
@@ -186,7 +186,7 @@ Gemeinden, die über eine eigene Gemeindepolizei verfügen, können mittels Vere
 - a. Bearbeiten von Antragsdelikten mit Ausnahme schwer wiegender Fälle,
 - b. Bearbeiten überschaubarer und untergeordneter Offizialdelikte.
 
-<sup>3</sup> Mittels Vereinbarung[^11] zwischen dem Regierungsrat und der Stadt Winterthur können der Stadtpolizei Winterthur weitere kriminalpolizeiliche Aufgaben im Rahmen der Grundversorgung übertragen werden.
+<sup>3</sup> Mittels Vereinbarung[^12] zwischen dem Regierungsrat und der Stadt Winterthur können der Stadtpolizei Winterthur weitere kriminalpolizeiliche Aufgaben im Rahmen der Grundversorgung übertragen werden.
 
 <sup>4</sup> Sobald die polizeilichen Erhebungen ergeben, dass ein Fall nach § 13 Abs. 2 vorliegt, ist das Verfahren umgehend an den zuständigen Spezialdienst der Kantonspolizei abzutreten.
 
@@ -201,7 +201,7 @@ Die Stadtpolizeien Zürich und Winterthur nehmen neben den Aufgaben nach § 17 f
 
 <sup>1</sup> Die Stadtpolizeien Zürich und Winterthur nehmen die verkehrspolizeilichen Aufgaben wahr, ausgenommen die Aufgaben gemäss § 15 Abs. 1.
 
-<sup>2</sup> Vorbehalten bleiben die kantonalen Signalisationsvorschriften[^12].
+<sup>2</sup> Vorbehalten bleiben die kantonalen Signalisationsvorschriften[^13].
 
 # IV. Zusammenarbeit
 
@@ -223,7 +223,7 @@ Die Kantonspolizei und die kommunalen Polizeien unterstützen sich gegenseitig b
 
 <sup>3</sup> Die Kantonspolizei öffnet Stellen in Aufgabenbereichen, die in die ausschliessliche Kompetenz der Kantonspolizei fallen, auch geeigneten Mitarbeiterinnen und Mitarbeitern aus kommunalen Polizeikorps.
 
-###### § 26a[^13] Zürcher Polizeischule
+###### § 26a[^14] Zürcher Polizeischule
 
 <sup>1</sup> Der Kanton betreibt in partnerschaftlicher Zusammenarbeit mit der Stadt Zürich die Zürcher Polizeischule. Die Schule vermittelt die Grundausbildung zur Erlangung des eidgenössischen Fachausweises für Polizistinnen und Polizisten.
 
@@ -242,6 +242,8 @@ Die Kantonspolizei und die kommunalen Polizeien unterstützen sich gegenseitig b
 <sup>1</sup> Die Kantonspolizei leitet gemeinsame Einsätze der Kantonspolizei und der kommunalen Polizei.
 
 <sup>2</sup> Bei Einsätzen in den Städten Zürich und Winterthur wird das Kommando über die städtischen Kräfte in der Regel bei der Stadtpolizei belassen.
+
+<sup>3</sup> Über Polizeieinsätze, an denen Kantonspolizei und kommunale Polizeien beteiligt sind, informiert die Kantonspolizei. Abweichende Absprachen bleiben vorbehalten.[^15]
 
 ###### § 28 Grossereignisse
 
@@ -275,37 +277,18 @@ Die Kantonspolizei und die kommunalen Polizeien unterstützen sich gegenseitig b
 
 Der Regierungsrat regelt die Kostentragung bei ausserkantonalen Einsätzen. Er berücksichtigt dabei namentlich Art und Ausmass des Einsatzes sowie die Aufwendungen der Beteiligten.
 
-# VI. Information und Datenbearbeitung
+§§ 33 und 34 a.[^16]
 
-###### § 33 Information
-
-<sup>1</sup> Die Polizei ist befugt, im öffentlichen Interesse und im Rahmen ihrer Zuständigkeit die Bevölkerung und Betroffene zu informieren, sofern keine überwiegenden schützenswerten Interessen Privater oder des Gemeinwesens entgegenstehen.
-
-<sup>2</sup> Über Polizeieinsätze, an denen Kantonspolizei und kommunale Polizeien beteiligt sind, informiert die Kantonspolizei. Abweichende Absprachen bleiben vorbehalten.
-
-###### § 34 Datenbearbeitung
-
-<sup>1</sup> Die Polizei ist befugt, zur Erfüllung ihrer Aufgaben und zur Führung ihrer Geschäftskontrolle Daten zu bearbeiten und dazu geeignete Datenbearbeitungssysteme zu betreiben.
-
-<sup>2</sup> Die Kantonspolizei und die kommunalen Polizeien sind befugt, einander Zugriff auf ihre Datenbestände zu gewähren, soweit dies zur Erfüllung der polizeilichen Aufgaben notwendig ist.
-
-###### § 34a[^8] Nachführung von Datensystemen
-
-<sup>1</sup> Die Strafbehörden teilen der Polizei zur Nachführung der polizeilichen Datenbearbeitungssysteme Freisprüche sowie Einstellungen und Nichtanhandnahmen von Strafverfahren innert 14 Tagen seit Eintritt der Rechtskraft mit.
-
-<sup>2</sup> Die oder der Beauftragte für den Datenschutz überwacht die Aktualität und die Nachführung der in den Datenbearbeitungssystemen gespeicherten Daten in der Regel alle zwei Jahre und aus besonderem Anlass.
-
-# VII. Schluss- und Übergangsbestimmungen
+# VI. Schluss- und Übergangsbestimmungen[^6]
 
 ###### § 35 Ausführungsbestimmungen
 
-<sup>1</sup> Der Regierungsrat erlässt die zur Ausführung dieses Gesetzes erforderlichen Bestimmungen. Diese regeln insbesondere:
+<sup>1</sup> Der Regierungsrat erlässt die zur Ausführung dieses Gesetzes erforderlichen Bestimmungen. Diese regeln insbesondere:[^6]
 
 - a. die kriminalpolizeilichen Aufgaben der Stadtpolizei Zürich und der Stadtpolizei Winterthur im Rahmen der Grundversorgung sowie die Aufgaben der kantonalen Spezialdienste,
 - b. Voraussetzungen und Höhe der von den Gemeinden an die Kantonspolizei zu leistenden Entschädigung,
-- c. die polizeiliche Bearbeitung von Daten, das Betreiben von entsprechenden Datensystemen und den Daten- und Informationsaustausch mit anderen Polizeistellen und Behörden,
-- d. den Bestand der Kantonspolizei, Aufnahmebedingungen sowie Ausbildung und personalrechtliche Stellung ihrer Mitarbeitenden,
-- e. die Leistungen an Angehörige des Polizeikorps und der Flughafen-Sicherheitspolizei der Kantonspolizei bei Unfällen und Berufskrankheiten mit Invaliditäts- oder Todesfolge, die auf die besondere Gefahr des Polizeidienstes und der polizeilichen Aus- und Weiterbildung oder auf die besondere Stellung als Polizeiangehörige zurückzuführen sind, analog zum Bundesgesetz über die Militärversicherung.
+- c. den Bestand der Kantonspolizei, Aufnahmebedingungen sowie Ausbildung und personalrechtliche Stellung ihrer Mitarbeitenden,
+- d. die Leistungen an Angehörige des Polizeikorps und der Flughafen-Sicherheitspolizei der Kantonspolizei bei Unfällen und Berufskrankheiten mit Invaliditäts- oder Todesfolge, die auf die besondere Gefahr des Polizeidienstes und der polizeilichen Aus- und Weiterbildung oder auf die besondere Stellung als Polizeiangehörige zurückzuführen sind, analog zum Bundesgesetz über die Militärversicherung.
 
 <sup>2</sup> Die Bestimmungen gemäss lit. a und b bedürfen der Genehmigung durch den Kantonsrat.
 
@@ -315,7 +298,7 @@ Das Gesetz betreffend das Kantonspolizeikorps vom 27. Juni 1897 wird aufgehoben.
 
 ###### § 37 Änderung geltenden Rechts
 
-Das Gerichtsverfassungsgesetz vom 13. Juni 1976, in der Fassung vom 27. Januar 2003, wird wie folgt geändert: . . .[^14]
+Das Gerichtsverfassungsgesetz vom 13. Juni 1976, in der Fassung vom 27. Januar 2003, wird wie folgt geändert: . . .[^17]
 
 ###### § 38 Übergangsbestimmung
 
@@ -326,14 +309,17 @@ An Stelle der Übernahme der ärztlichen Behandlungskosten durch den Staat wird 
 [^3]: ABl 2003, 263.
 [^4]: Aufgehoben durch Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856). In Kraft seit 1. Juli 2009.
 [^5]: SR 312.0.
-[^6]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 584; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^6]: Fassung gemäss Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
 [^7]: SR 780.1.
 [^8]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 584; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 [^9]: LS 211.1.
-[^10]: Eingefügt durch G vom 30. November 2010 (OS 65, 869; ABl 2008, 1408). In Kraft seit 1. Januar 2011.
-[^11]: LS 551.151.
-[^12]: LS 741.2.
-[^13]: Eingefügt durch G vom 28. März 2011 (OS 67, 102; ABl 2010, 74). In Kraft seit 1. April 2012.
-[^14]: Text siehe OS 60, 471.
-[^15]: LS 552.1.
-[^16]: SR 514.54.
+[^10]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 584; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^11]: Eingefügt durch G vom 30. November 2010 (OS 65, 869; ABl 2008, 1408). In Kraft seit 1. Januar 2011.
+[^12]: LS 551.151.
+[^13]: LS 741.2.
+[^14]: Eingefügt durch G vom 28. März 2011 (OS 67, 102; ABl 2010, 74). In Kraft seit 1. April 2012.
+[^15]: Eingefügt durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
+[^16]: Aufgehoben durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
+[^17]: Text siehe OS 60, 471 (heute aufgehoben).
+[^18]: LS 552.1.
+[^19]: SR 514.54.
