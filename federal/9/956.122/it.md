@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/749"
 title: "Ordinanza del 15 ottobre 2008 sulla riscossione di emolumenti e tasse da parte dell'Autorità federale di vigilanza sui mercati finanziari (Ordinanza sugli emolumenti e sulle tasse della FINMA, Oem-FINMA)"
 short: "Oem-FINMA"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/749/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-749-20130101-it-pdf-a.pdf"
+version: "2013-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/749/20130301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-749-20130301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sulla riscossione di emolumenti e tasse da parte
 dell’Autorità federale di vigilanza sui mercati finanziari
 (Ordinanza sugli emolumenti e sulle tasse della FINMA, Oem-FINMA)
-del 15 ottobre 2008 (Stato 1° gennaio 2013)
+del 15 ottobre 2008 (Stato 1° marzo 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 e 55 della legge del 22 giugno 20071 sulla vigilanza dei mercati
@@ -1063,8 +1063,8 @@ dell’attività dell’azienda (art. 37 LFINMA)
 50
 51
 
-Nuovo testo giusta il n. II dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6915).
+Nuovo testo giusta il n. II dell’O del 21 nov. 2012 (RU 2012 6915). Aggiornato dal n. 1
+dell’all. all’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
 RS 952.0
 RS 954.1
 RS 952.03
@@ -1093,15 +1093,10 @@ capitale, SICAF, gerente patrimoniale o banca depositaria
 
 2.2
 
-Decisione concernente il conferimento di
-un’autorizzazione in quanto rappresentante di investimenti collettivi di capitale esteri, sempreché non sia né una
-banca, né un commerciante di valori mobiliari, né
-un’impresa di assicurazione, né la direzione di un fondo,
-né un gerente patrimoniale (art. 13 LICol)
+Decisione concernente il conferimento di un’autorizzazione in quanto rappresentante di investimenti collettivi
+di capitale esteri (art. 13 LICol)
 
-2 000–20 000
-
-2.3
+2000–20 000
 
 Decisione concernente l’approvazione della modifica dei
 documenti organizzativi (statuti, regolamento di organizzazione, regolamento di investimento, contratto della
@@ -1113,8 +1108,6 @@ investimenti collettivi di capitale esteri (art. 15 cpv. 1 e
 
 500–10 000
 
-2.4
-
 Decisione concernente l’approvazione del contratto del
 fondo o degli statuti e del regolamento di investimento o
 del contratto di società di investimenti collettivi di capitale aperti o chiusi (fondi di investimento, SICAV, SICAF,
@@ -1125,16 +1118,12 @@ mono-comparto o per ciascun segmento patrimoniale
 
 2 000–20 000
 
-2.5
-
 Decisione concernente l’approvazione della modifica del
 contratto del fondo o degli statuti e del regolamento di
 investimento o del contratto di società di investimenti
 collettivi di capitale aperti o chiusi (art. 16 e 27 LICol)
 
 1 000–10 000
-
-2.6
 
 Decisione concernente l’approvazione della distribuzione
 di un investimento collettivo di capitale estero a investitori non qualificati per ciascun investimento collettivo di
@@ -1143,21 +1132,7 @@ LICol)
 
 2 000–20 000
 
-52
-
-16
-
-RS 951.31
-
-Ordinanza sugli emolumenti e sulle tasse della FINMA
-
-956.122
-
-in franchi
-
 2.7
-
-2.8
 
 Decisione concernente l’accertamento della legalità della
 modifica dei documenti di un investimento collettivo di
@@ -1165,10 +1140,32 @@ capitale estero (art. 15 cpv. 1 lett. e LICol)
 
 500–10 000
 
+2.8
+
 Decisione concernente l’autorizzazione ad avviare
 l’attività in qualità di distributore (art. 13 LICol)
 
+2.3
+
+2.4
+
+2.5
+
+2.6
+
+52
+
+16
+
+RS 951.31
+
 1 000–10 000
+
+Ordinanza sugli emolumenti e sulle tasse della FINMA
+
+956.122
+
+in franchi
 
 2.9
 
@@ -1186,12 +1183,13 @@ LFINMA)
 
 3 000–30 000
 
+2.11
+
 Procedura in relazione alla cessazione volontaria
 dell’attività dell’azienda (art. 37 LFINMA)
 
 2 000–5 000
 
-2.11
 3
 
 Ambito delle imprese di assicurazione
@@ -1210,6 +1208,8 @@ dell’autorizzazione a esercitare l’attività in un ulteriore
 ramo assicurativo (art. 3 cpv. 1 e 4 LSA)
 
 2 000–10 000
+
+3.3
 
 Decisione concernente l’approvazione di tariffe e condizioni generali d’assicurazione (art. 4 cpv. 2 lett. r LSA)
 
@@ -1239,8 +1239,6 @@ con tali transazioni (art. 3 cpv. 2, 4 cpv. 2, 21 e 62 LSA)
 
 5 000–50 000
 
-3.7
-
 Decisioni concernenti altre modifiche del piano
 d’esercizio e modifiche nell’attività e nell’organizzazione
 (art. 4 cpv. 2, 11 cpv. 2 e 27 cpv. 2 LSA; art. 11 cpv. 1,
@@ -1248,8 +1246,25 @@ d’esercizio e modifiche nell’attività e nell’organizzazione
 
 500–12 500
 
-3.3
+Decisioni in relazione al patrimonio vincolato e alle
+disposizioni sugli investimenti (art. 70–95 OS)
 
+500–12 500
+
+Controlli in loco e ispezioni su ordine delle imprese
+di assicurazione (art. 47 cpv. 1 LSA)
+
+5 000–50 000
+
+Provvedimenti conservativi (art. 51 segg. LSA)
+
+1 000–10 000
+
+3.7
+
+3.8
+3.9
+3.10
 53
 54
 55
@@ -1265,24 +1280,6 @@ RS 961.011
 Vigilanza dei mercati finanziari
 
 in franchi
-
-3.8
-
-Decisioni in relazione al patrimonio vincolato e alle
-disposizioni sugli investimenti (art. 70–95 OS)
-
-3.9
-
-Controlli in loco e ispezioni su ordine delle imprese
-di assicurazione (art. 47 cpv. 1 LSA)
-
-5 000–50 000
-
-3.10
-
-Provvedimenti conservativi (art. 51 segg. LSA)
-
-1 000–10 000
 
 3.11
 
@@ -1321,19 +1318,20 @@ per persona fisica (art. 43 cpv. 1 LSA)
 
 300–3 000
 
-4.2
-
 Iscrizione nel registro degli intermediari assicurativi,
 per persona giuridica (art. 43 cpv. 1 LSA)
 
 300–3 000
 
-4.3
-
 Intervento in caso di attività d’intermediazione proibite
 (art. 41 e 51 cpv. 2 lett. g LSA; Acc. del 19 dic. 199656
 con il Liechtenstein concernente l’assicurazione diretta e
 l’intermediazione assicurativa)
+
+500–10 000
+
+4.2
+4.3
 
 4.4
 
@@ -1348,13 +1346,9 @@ Ambito degli organismi di autodisciplina
 Procedura di riconoscimento (art. 18 cpv. 1 lett. a e
 art. 24 segg. LRD57)
 
-9 000–20 000
-
 5.2
 
 Mutazioni (art. 24 cpv. 1 lett. a e c art. 24 seg. LRD)
-
-200–10 000
 
 5.3
 
@@ -1365,15 +1359,14 @@ Revisioni (art. 18 cpv. 1 lett. b e 2 LRD)
 Procedura in relazione alla cessazione volontaria
 dell’attività dell’azienda (art. 37 LFINMA)
 
-500–12 500
+6
 
-500–10 000
 2 000–30 000
 
+9 000–20 000
+200–10 000
 3 000–30 000
 500–5 000
-
-6
 
 Ambito degli intermediari finanziari direttamente
 sottoposti
@@ -1395,6 +1388,15 @@ dell’attività dell’azienda (art. 37 LFINMA)
 
 200–2 000
 
+7
+
+Ambito delle società di audit
+
+7.1
+
+Abilitazione di una società di audit (art. 26 cpv. 1
+LFINMA)
+
 56
 57
 
@@ -1405,22 +1407,15 @@ RS 955.0
 
 2 000–20 000
 
+10 000–50 000
+
 Ordinanza sugli emolumenti e sulle tasse della FINMA
 
 956.122
 
 in franchi
 
-7
-
-Ambito delle società di audit
-
-7.1
-
-Abilitazione di una società di audit (art. 26 cpv. 1
-LFINMA)
-
-10 000–50 000
+7.2
 
 Abilitazione di una società di audit per la verifica dei
 gerenti patrimoniali di investimenti collettivi di capitale e
@@ -1429,20 +1424,20 @@ esteri (art. 26 cpv. 1 LFINMA)
 
 2 000–20 000
 
+7.3
+
 Abilitazione di una società di audit per la verifica secondo
 l’articolo 19b LRD
 
 1 000–5 000
+
+7.4
 
 Abilitazione degli auditor responsabili (art. 26 cpv. 2
 LFINMA)
 
 1 000–10 000
 
-7.2
-
-7.3
-7.4
 7.5
 
 Abilitazione degli auditor responsabili per la verifica dei
