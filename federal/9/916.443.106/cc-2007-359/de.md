@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2013-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130225/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130225-de-pdf-a.pdf"
+version: "2013-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130302/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130302-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 25. Februar 2013)
+vom 16. Mai 2007 (Stand am 2. März 2013)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -206,7 +206,8 @@ EU-Erlass
 
 1. lebende Paarhufer,
 Unpaarhufer (ohne Equiden) und Rüsseltiere;
-frisches Fleisch von Paarhufern, Unpaarhufern, Equiden und Rüsseltieren;
+frisches Fleisch von Paarhufern, Unpaarhufern,
+Equiden und Rüsseltieren;
 Bienen und Hummeln
 
 Verordnung (EU) Nr. 206/2010 der Kommission vom
@@ -239,6 +240,8 @@ für die Einfuhr bestimmter Fleischerzeugnisse und behandelter
 Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
+zuletzt geändert durch Durchführungsbeschluss 2013/104/EU,
+ABl. L 51 vom 23.2.2013, S. 16.
 
 18
 
@@ -251,8 +254,8 @@ vom 11. Juni 2012 (AS 2012 3469), vom 27. Juni 2012 (AS 2012 3795), vom 4. Okt.
 2012 (AS 2012 5429), vom 31. Okt. 2012 (AS 2012 6011), vom 19. Nov. 2012 (AS 2012
 6435), vom 16. Nov. 2012 (AS 2012 6439), vom 29. Nov. 2012 (AS 2012 6883), vom 20.
 Nov. 2012 (AS 2012 6603), vom 12. Dez. 2012 (AS 2012 7179), Ziff. I Abs. 1 der V des
-BVET vom 5. Febr. 2013 (AS 2013 681) und Ziff. I der V des BVET vom 19. Febr. 2013,
-in Kraft seit 25. Febr. 2013 (AS 2013 687).
+BVET vom 5. Febr. 2013 (AS 2013 681) und Ziff. I der V des BVET vom 19. Febr. 2013
+(AS 2013 687) und vom 28. Febr. 2013, in Kraft seit 2. März 2013 (AS 2013 801).
 
 916.443.106
 
@@ -262,8 +265,6 @@ Kategorie
 
 EU-Erlass
 
-zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 88/2013, ABl. L 32 vom 1.2.2013, S. 8.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSERisiko, ABl. L 172 vom 30.6.2007, S. 84;
 zuletzt geändert durch Durchführungsbeschluss 2012/489/EU,
@@ -323,19 +324,19 @@ Entscheidung 2006/168/EG der Kommission vom
 4. Januar 2006 zur Festlegung der Veterinärbedingungen und
 Veterinärbescheinigungen für die Einfuhr von Rinderembryonen in die Gemeinschaft und zur Aufhebung der Entscheidung
 2005/217/EG, ABl. L 57 vom 28.2.2006, S. 19;
+zuletzt geändert durch Durchführungsbeschluss 2012/414/EU,
+ABl. L 194 vom 21.7.2012, S. 12.
 
 5
 
 916.443.106
 
-Kategorie
-
 Landwirtschaft
+
+Kategorie
 
 EU-Erlass
 
-zuletzt geändert durch Durchführungsbeschluss 2012/414/EU,
-ABl. L 194 vom 21.7.2012, S. 12.
 6. Rindersperma
 
 Durchführungsbeschluss 2011/630/EU der Kommission vom
@@ -374,18 +375,18 @@ Schweinen zulassen, Fassung gemäss ABl. L 206 vom
 Geflügel
 
 Verordnung (EG) Nr. 318/2007 der Kommission vom
-23. März 2007 zur Festlegung der Veterinärbedingungen für die
-Einfuhr bestimmter Vogelarten in die Gemeinschaft sowie der
-dafür geltenden Quarantänebedingungen, ABl. L 84 vom
+23. März 2007 zur Festlegung der Veterinärbedingungen für
+die Einfuhr bestimmter Vogelarten in die Gemeinschaft sowie
+der dafür geltenden Quarantänebedingungen, ABl. L 84 vom
 24.3.2007, S. 7;
 zuletzt geändert durch Durchführungsverordnung (EU)
 Nr. 390/2012, ABl. L 121 vom 8.5.2012, S. 18.
-Entscheidung 2007/25/EG der Kommission vom
-22. Dezember 2006 hinsichtlich bestimmter Massnahmen zum
-Schutz gegen die hoch pathogene Aviäre Influenza und zur
-Regelung der Verbringung von Heimvögeln, die von ihren
-Besitzern aus Drittländern mitgeführt werden, ABl. L 8 vom
-13.1.2007, S. 29;
+Entscheidung 2007/25/EG der Kommission vom 22. Dezember
+2006 hinsichtlich bestimmter Massnahmen zum Schutz gegen
+die hoch pathogene Aviäre Influenza und zur Regelung der
+Verbringung von Heimvögeln, die von ihren Besitzern aus
+Drittländern mitgeführt werden, ABl. L 8 vom 13.1.2007,
+S. 29;
 zuletzt geändert durch Durchführungsbeschluss 2012/248/EU,
 ABl. L 123 vom 9.5.2012, S. 42.
 
@@ -399,6 +400,10 @@ Teilen von Drittländern für die Einfuhr von Fleisch von wildlebenden Hasenarti
 Durchfuhr derartigen Fleisches durch die Gemeinschaft sowie
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 Fassung gemäss ABl. L 39 vom 10.2.2009, S. 12.
+Beschluss 2011/163/EU der Kommission vom 16. März 2011
+zur Genehmigung der von Drittländern gemäss Artikel 29 der
+Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
+vom 17.3.2011, S. 40;
 
 6
 
@@ -410,10 +415,6 @@ Kategorie
 
 EU-Erlass
 
-Beschluss 2011/163/EU der Kommission vom 16. März 2011
-zur Genehmigung der von Drittländern gemäss Artikel 29 der
-Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
-vom 17.3.2011, S. 40;
 zuletzt geändert durch Durchführungsbeschluss 2012/302/EU,
 ABl. L 152 vom 13.6.2012, S. 42.
 12. Landschnecken, Froschschenkel, Gelatine, Honig
@@ -466,6 +467,8 @@ Verordnung (EU) Nr. 605/2010 der Kommission vom
 2. Juli 2010 zur Festlegung der Veterinärbedingungen und
 Veterinärbescheinigungen für das Verbringen von Milcherzeugnissen und Rohmilch zum menschlichen Verzehr in
 die Europäische Union, ABl. L 175 vom 10.7.2010, S. 1;
+zuletzt geändert durch Durchführungsverordnung (EU)
+Nr. 957/2012, ABl. L 287 vom 18.10.2012, S. 5.
 
 7
 
@@ -477,8 +480,6 @@ Landwirtschaft
 
 EU-Erlass
 
-zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 957/2012, ABl. L 287 vom 18.10.2012, S. 5.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
@@ -938,8 +939,8 @@ für die Einfuhr bestimmter Fleischerzeugnisse und behandelter
 Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
-zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 88/2013, ABl. L 32 vom 1.2.2013, S. 8.
+zuletzt geändert durch Durchführungsbeschluss 2013/104/EU,
+ABl. L 51 vom 23.2.2013, S. 16.
 
 17. Fleischzubereitungen
 
