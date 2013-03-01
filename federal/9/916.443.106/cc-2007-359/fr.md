@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130225/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130225-fr-pdf-a.pdf"
+version: "2013-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130302/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130302-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 25 février 2013)
+du 16 mai 2007 (Etat le 2 mars 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -250,8 +250,8 @@ de police sanitaire ainsi que les modèles de certificats pour
 l’importation de certains produits à base de viande et
 d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
-modifiée en dernier lieu par le règlement d’exécution
-(UE) no 88/2013, JO L 32 du 1.2.2013, p. 8.
+modifiée en dernier lieu par la décision d’exécution
+2013/104/UE, JO L 51 du 23.2.2013, p. 16.
 
 18
 
@@ -265,8 +265,8 @@ Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010
 3795), du 4 oct. 2012 (RO 2012 5429), du 31 oct. 2012 (RO 2012 6011), du 19 nov. 2012
 (RO 2012 6435), des 16 et 29 nov. 2012 (RO 2012 6439 6883), du 20 nov. 2012
 (RO 2012 6603), du 12 déc. 2012 (RO 2012 7179), le ch. I al. 1 de l’O de l’OVF du
-5 fév. 2013 (RO 2013 681) et le ch. I de l’O de l’OVF du 19 fév. 2013, en vigueur depuis
-le 25 fév. 2013 (RO 2013 687).
+5 fév. 2013 (RO 2013 681), le ch. I de l’O de l’OVF du 19 fév. 2013 (RO 2013 687) et le
+ch. I de l’O de l’OVF du 28 fév. 2013, en vigueur depuis le 2 mars 2013 (RO 2013 801).
 
 Ordonnance sur les contrôles OITE
 
@@ -284,8 +284,8 @@ modifiée en dernier lieu par la décision d’exécution
 2012/489/UE, JO L 231 du 28.8.2012, p. 13.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
-conformément à l’art. 29 de la directive 96/23/CE du Conseil,
-JO L 70 du 17.3.2011, p. 40;
+conformément à l’article 29 de la directive 96/23/CE du
+Conseil, JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
 2012/302/UE, JO L 152 du 13.6.2012, p. 42.
 3. équidés; sperme, ovules et
@@ -965,8 +965,8 @@ de police sanitaire ainsi que les modèles de certificats pour
 l’importation de certains produits à base de viande et
 d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
-modifiée en dernier lieu par le règlement d’exécution
-(UE) no 88/2013, JO L 32 du 1.2.2013, p. 8.
+modifiée en dernier lieu par la décision d’exécution
+2013/104/UE, JO L 51 du 23.2.2013, p. 16.
 
 17. préparations de viandes
 
