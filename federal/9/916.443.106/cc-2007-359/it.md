@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2013-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130225/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130225-it-pdf-a.pdf"
+version: "2013-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130302/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130302-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 25 febbraio 2013)
+del 16 maggio 2007 (Stato 2 marzo 2013)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -242,17 +242,17 @@ stomaci, vesciche e intestini
 trattati destinati al consumo
 umano
 
-Decisione 2007/777/CE della Commissione, del 29 novembre
-2007, che definisce le condizioni sanitarie e di polizia sanitaria
-nonché i modelli dei certificati per le importazioni da paesi
-terzi di prodotti a base di carne e stomaci, vesciche e intestini
-trattati destinati al consumo umano e abroga la decisione
-2005/432/CE, GU L 312 del 30.11.2007, pag. 49;
-modificata in ultimo dal regolamento di esecuzione
-(UE) n. 88/2013, GU L 32 del 1.2.2013, pag. 8.
+Decisione 2007/777/CE della Commissione, del
+29 novembre 2007, che definisce le condizioni sanitarie e di
+polizia sanitaria nonché i modelli dei certificati per le
+importazioni da paesi terzi di prodotti a base di carne e
+stomaci, vesciche e intestini trattati destinati al consumo
+umano e abroga la decisione 2005/432/CE, GU L 312 del
+30.11.2007, pag. 49;
+modificata in ultimo dalla decisione di esecuzione
+2013/104/UE, GU L 51 del 23.2.2013, pag. 16.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
-alla BSE di uno Stato membro, di un paese terzo o di una delle
 
 18
 
@@ -265,8 +265,8 @@ dell’UFV del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), del
 giu. 2012 (RU 2012 3469), del 27 giu. 2012 (RU 2012 3795), del 4 ott. 2012 (RU 2012
 5429), del 31 ott. 2012 (RU 2012 6011), del 19 nov. 2012 (RU 2012 6435), del 16 nov.
 2012 (RU 2012 6439), del 20 nov. 2012 (RU 2012 6603), del 29 nov. 2012 (RU 2012
-6883), del 12 dic. 2012 (RU 2012 7179), del 5 feb. 2013 (RU 2013 681) e del 19 feb.
-2013, in vigore dal 25 feb. 2013 (RU 2013 687).
+6883), del 12 dic. 2012 (RU 2012 7179), del 5 feb. 2013 (RU 2013 681), del 19 feb.
+2013( RU 2013 687) e del 28 feb. 2013, in vigore dal 2 mar. 2013 (RU 2013 801).
 
 916.443.106
 
@@ -276,6 +276,7 @@ Categoria
 
 Testo normativo dell’UE
 
+alla BSE di uno Stato membro, di un paese terzo o di una delle
 loro regioni sulla base del loro rischio di BSE, GU L 172 del
 30.6.2007, pag. 84;
 modificata in ultimo dalla decisione di esecuzione
@@ -487,19 +488,19 @@ Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
-modificata in ultimo dalla decisione di esecuzione
-2012/302/UE, GU L 152 del 13.6.2012, pag. 42.
 
 7
 
 916.443.106
 
-Agricoltura
-
 Categoria
+
+Agricoltura
 
 Testo normativo dell’UE
 
+modificata in ultimo dalla decisione di esecuzione
+2012/302/UE, GU L 152 del 13.6.2012, pag. 42.
 15. pesci, molluschi, crostacei d’acquacoltura, prodotti
 di questi animali e animali
 acquatici ornamentali
@@ -957,8 +958,8 @@ importazioni da Paesi terzi di prodotti a base di carne e
 stomaci, vesciche e intestini trattati destinati al consumo
 umano e abroga la decisione 2005/432/CE, GU L 312
 del 30.11.2007, pag. 49;
-modificata in ultimo dal regolamento di esecuzione
-(UE) n. 88/2013, GU L 32 del 1.2.2013, pag. 8.
+modificata in ultimo dalla decisione di esecuzione
+2013/104/UE, GU L 51 del 23.2.2013, pag. 16.
 
 17. preparazioni di carni
 
@@ -1063,9 +1064,6 @@ che stabilisce un elenco di specie vettrici, GU L 337 del
 16.12.2008, pag. 41;
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 1012/2012, GU L 306 del 6.11.2012, pag. 1.
-Decisione 2008/946/CE della Commissione, del 12 dicembre
-2008, recante modalità di applicazione della direttiva
-2006/88/CE del Consiglio per quanto riguarda le prescrizioni in
 
 15
 
@@ -1077,6 +1075,9 @@ Agricoltura
 
 Testo normativo dell’UE
 
+Decisione 2008/946/CE della Commissione, del 12 dicembre
+2008, recante modalità di applicazione della direttiva
+2006/88/CE del Consiglio per quanto riguarda le prescrizioni in
 materia di quarantena degli animali d’acquacoltura, versione
 della GU L 337 del 16.12.2008, pag. 94.
 23. prodotti della pesca e
@@ -1142,8 +1143,6 @@ deroga al regolamento (CE) n. 852/2004 del Parlamento
 europeo e del Consiglio e modifica dei regolamenti (CE)
 n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005,
 pag. 27;
-modificato in ultimo dal regolamento di esecuzione (UE)
-n. 1012/2012, GU L 306 del 6.11.2012, pag. 1.
 
 16
 
@@ -1155,6 +1154,8 @@ Categoria
 
 Testo normativo dell’UE
 
+modificato in ultimo dal regolamento di esecuzione (UE)
+n. 1012/2012, GU L 306 del 6.11.2012, pag. 1.
 27. derrate alimentari
 contenenti prodotti trasformati sia di origine
 animale sia di origine
