@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 50.02"
 title: "Règlement d'application de la loi fédérale sur la protection des animaux"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/176059/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/176060/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31474"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la protection des animaux, du 16 décembre 2005 (ci‑après : la loi fédérale);
 vu l'ordonnance fédérale sur la protection des animaux, du 23 avril 2008 (ci‑après : l'ordonnance fédérale);
 vu l'ordonnance fédérale sur la coordination des inspections dans les exploitations agricoles, du 14 novembre 2007;
-vu l'ordonnance du Département fédéral de l'économie sur les formations à la détention d'animaux et à la manière de les traiter, du 5 septembre 2008;
+vu l'ordonnance du Département fédéral de l'intérieur (2) sur les formations à la détention d'animaux et à la manière de les traiter, du 5 septembre 2008;
 vu l'ordonnance de l'Office vétérinaire fédéral sur la détention des animaux de rente et des animaux domestiques, du 27 août 2008;
 vu l'ordonnance de l'Office vétérinaire fédéral concernant la détention des animaux d'expérience, la production d'animaux génétiquement modifiés et les méthodes utilisées dans
 l'expérimentation animale, du 12 avril 2010;
@@ -36,8 +36,8 @@ arrête :
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
 Le département des affaires régionales, de l'économie et de la santé et le département de l'intérieur, de la mobilité et de l’environnement (1) sont compétents pour l'application de la loi
-fédérale, de l'ordonnance fédérale et des autres ordonnances du Département fédéral de l'économie et de l'Office vétérinaire fédéral relatives à la protection des animaux, et du présent
-règlement.
+fédérale, de l'ordonnance fédérale et des autres ordonnances du Département fédéral de l’intérieur (2) et de l'Office vétérinaire fédéral relatives à la protection des animaux, et du
+présent règlement.
 Art. 2 Autorités d'exécution
 Les autorités d'exécution compétentes au sein des autorités compétentes sont les suivantes :
 a) la direction générale de la santé;
@@ -109,7 +109,6 @@ vétérinaire fédéral. Ils doivent également suivre 4 jours de formation cont
 Compétences
 
 4 La commission cantonale pour les expériences sur les animaux est compétente pour :
-
 a) donner un préavis à la direction générale de la santé sur les demandes pour expériences sur les animaux leur causant des contraintes;
 b) effectuer des contrôles dans les établissements détenant des animaux d'expérience;
 c) effectuer des contrôles dans le cadre des expériences autorisées.
@@ -204,8 +203,11 @@ Entrée en vigueur
 23.06.2011
 
 03.09.2012
+04.03.2013
 
 03.09.2012
+04.03.2013
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
+2. n.t. : rectification selon 7C/1, B 2 05 (4°cons., 1)
