@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/176544/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/176545/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -258,7 +258,7 @@ Le Conseil d’Etat édicte, par voie réglementaire, les dispositions d’exéc
 Art. 11(8) Disposition finale
 1 La zone de développement 3 formant le « périmètre de développement de l’agglomération urbaine genevoise », créée par la loi du 29 juin 1957, demeure inchangée.
 2 Sous réserve des dispositions de la présente loi, les normes de la 3 e zone de construction, au sens de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont
-applicables aux terrains compris dans cette zone, dont les limites sont fixées par le plan ci-annexé, qui est déposé aux archives d’Etat.(11)
+applicables aux terrains compris dans cette zone, dont les limites sont fixées par le plan ci-annexé, qui est déposé aux Archives d’Etat de Genève(34).(11)
 Art. 12(20) Disposition transitoire
 1 L’article 3, alinéa 5, de la présente loi est également applicable aux plans localisés de quartier adoptés avant l’entrée en vigueur de la loi 8953. (24)
 2 L’article 3, alinéa 5, de la présente loi est applicable aux plans localisés de quartier adoptés après le 1 er janvier 1980.(24)
@@ -345,6 +345,7 @@ Entrée en vigueur
 23.06.2011
 15.05.2012
 03.09.2012
+04.03.2013
 
 30.05.2006
 31.07.2007
@@ -355,6 +356,7 @@ Entrée en vigueur
 30.08.2011
 15.05.2012
 03.09.2012
+04.03.2013
 
 Modifications :
 1. n.t. : 1, 7
@@ -395,3 +397,4 @@ n.t. : 3/3, 3/11-12
 31. n. : 2/4, 4B
 32. n.t. : rectification selon 7C/1, B 2 05 (3/6)
 33. n.t. : rectification selon 7C/1, B 2 05 (3/4, 3/7, 3/8, 3/10, 4A/5, 5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12, 7)
+34. n.t. : rectification selon 7C/1, B 2 05 (11/2)
