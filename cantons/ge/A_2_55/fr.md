@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 55"
 title: "Loi sur l’intégration des étrangers"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/173414/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/173415/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31236"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ a) l’éducation et la formation générale, professionnelle et continue;
 b) la connaissance et l’accès au tissu social genevois, notamment par l’apprentissage de la langue et la participation aux manifestations culturelles, sportives et de loisirs;
 c) l’accès aux associations et institutions compétentes en matière d’assurances, d’aides sociales, de garde d’enfants, de soins, d’emploi, de logement;
 d) l’accès aux associations d’étrangers et à celles qui ont pour but l’accueil et l’intégration des étrangers;
-e) la connaissance de leurs droits, notamment en collaboration avec le service pour la promotion de l’égalité entre homme et femme;
+e) la connaissance de leurs droits, notamment en collaboration avec le bureau de la promotion de l’égalité entre femmes et hommes (2);
 f) la connaissance et, le cas échéant, la mise en œuvre des dispositions pénales sur le racisme.
 3 Il apporte son soutien aux partenaires publics et privés concernés par l’intégration et favorise leurs contacts, leur collaboration et leur coordination.
 4 Il cherche également à sensibiliser la population résidente du canton à la diversité culturelle et informe régulièrement sur l’ensemble des activités en cours et sur les changements
@@ -94,8 +94,8 @@ susceptibles d’harmoniser et de coordonner les procédures administratives.
 Chapitre IV Commission consultative de l’intégration
 Art. 10 Commission consultative
 1 Il est constitué une commission consultative de 11 à 19 membres.
-2 Ses membres sont nommés par le Conseil d’Etat pour une législature.
 
+2 Ses membres sont nommés par le Conseil d’Etat pour une législature.
 3 Elle est présidée par le chef du département.
 Art. 11 Composition
 1 La commission est composée de représentants des communes, des partenaires sociaux, d’associations d’étrangers et d’associations ayant pour but l’intégration des étrangers.
@@ -149,8 +149,11 @@ Entrée en vigueur
 15.09.2001
 
 11.11.2008
+04.03.2013
 
 11.11.2008
+04.03.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/a, chap. II)
+2. n.t. : rectification selon 7C/1, B 2 05 (4/2e)
