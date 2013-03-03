@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.08"
 title: "Règlement concernant les ascenseurs et monte-charges"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/173651/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/173652/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31261"
 format: "pdf"
 ---
@@ -64,7 +64,7 @@ Autorisation périmée
 département peut en prolonger la validité d’une année.
 Art. 7 (2) Mise en service
 A la mise sur le marché de l'installation ou lors de la modification de son contenu, une copie de la déclaration attestant la conformité aux exigences essentielles de sécurité et de santé
-doit être fournie au service de la sécurité civile (5).
+doit être fournie à l’office cantonal de la protection de la population et des affaires militaires(8).
 
 Chapitre II Mesures de sécurité
 Art. 8 Précautions contre l'incendie
@@ -181,6 +181,7 @@ Entrée en vigueur
 31.08.2010
 29.06.2011
 03.09.2012
+04.03.2013
 
 28.02.2006
 01.01.2007
@@ -189,6 +190,7 @@ Entrée en vigueur
 31.08.2010
 07.07.2011
 03.09.2012
+04.03.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
@@ -198,3 +200,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (7)
 6. n.t. : cons., 4, 11
 7. n.t. : rectification selon 7C/1, B 2 05 (4)
+8. n.t. : rectification selon 7C/1, B 2 05 (7)
