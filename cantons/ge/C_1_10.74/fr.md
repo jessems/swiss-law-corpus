@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.74"
 title: "Règlement relatif à la maturité professionnelle"
 lang: "fr"
-version: "2010-08-30"
-source: "https://www.lexfind.ch/tolv/176902/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/176903/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31551"
 format: "pdf"
 ---
@@ -235,14 +235,14 @@ b) pour l'orientation commerciale : la gestion financière;
 c) pour l'orientation artistique : la création, l’art et la culture;
 d) pour l'orientation artisanale : la comptabilité; (7)
 e) pour l'orientation santé-social : les sciences sociales; (7)
-f) pour l’orientation sciences-naturelles : la biologie et l'écologie ou la chimie et la physique, en alternance sur deux ans. (7)
+f) pour l’orientation sciences-naturelles : la biologie et l'écologie ou la chimie et la physique, en alternance sur 2 ans. (7)
 Art. 25(6) Conditions de réussite
 1 L'examen final de maturité professionnelle est réussi lorsque :
 a) la note globale est de 4,0 au minimum;
 b) pas plus de deux notes de branches sont insuffisantes;
 c) la somme des écarts entre les notes de branches insuffisantes et la note 4,0 est inférieure ou égale à 2,0.
-2 La note globale de l’examen de maturité professionnelle inclut toutes les notes des branches du plan d'étude cadre de l’Office fédéral de la formation professionnelle et de la
-technologie; elle est égale à la moyenne arithmétique de toutes les notes des branches d’examen et des notes des branches non soumises à l’examen, établie au dixième.
+2 La note globale de l’examen de maturité professionnelle inclut toutes les notes des branches du plan d'étude cadre du Secrétariat d’Etat à la formation, à la recherche et à
+l’innovation(10); elle est égale à la moyenne arithmétique de toutes les notes des branches d’examen et des notes des branches non soumises à l’examen, établie au dixième.
 3 La note d'examen est arrondie au demi-point et correspond au résultat obtenu dans l'examen final d'une branche.
 4 Si, dans une branche, l'examen final consiste en plusieurs parties (par exemple un examen oral et un examen écrit dans les langues), la note d'examen correspond à la moyenne
 arithmétique des résultats des différentes parties, arrondie au demi-point.
@@ -296,8 +296,8 @@ Art. 34(5) Autorités d’exécution
 Sauf dispositions expresses contraires, la direction générale de l’enseignement secondaire postobligatoire est chargée de l’exécution du présent règlement en liaison avec la direction
 générale de l’office pour l’orientation, la formation professionnelle et continue. Les directions des écoles professionnelles concernées sont étroitement associées à l’autorité d’exécution.
 Art. 35(7) Commissions de formation professionnelle
-1 Par profession ou champ professionnel, il est institué une commission de formation professionnelle, conformément à l'article 78 de la loi cantonale sur la formation
-professionnelle, du 15 juin 2007.
+1 Par profession ou champ professionnel, il est institué une commission de formation professionnelle, conformément à l'article 78 de la loi cantonale sur la formation professionnelle, du
+15 juin 2007.
 2 Ces commissions de formation professionnelle ont pour tâche de veiller au bon fonctionnement de la formation professionnelle, dans l'ensemble des filières de l'enseignement
 secondaire, et de faire toutes les propositions nécessaires à son développement et à son amélioration.
 Art. 36(7) Conseil interprofessionnel pour la formation (CIF)
@@ -337,6 +337,7 @@ a. : 8A (d. : 8B >> 8A), 25A, 26A
 n.t. : 1/1, 1/2c, 1/2d, 7/1, 7/3, 8/1, 10A/c, 10A/e, 10A/f, 11, 12/3, 26, 35, 36
 8. n.t. : rectification selon 7C/1, B 2 05 (1/1, 7/1)
 9. n.t. : chap. V, 32; a. :33
+10. n.t. : rectification selon 7C/1, B 2 05 (25/2)
 
 25.10.1995 02.11.1995
 
@@ -349,3 +350,4 @@ n.t. : 1/1, 1/2c, 1/2d, 7/1, 7/3, 8/1, 10A/c, 10A/e, 10A/f, 11, 12/3, 26, 35, 36
 15.09.2008 23.09.2008
 18.05.2010 18.05.2010
 30.06.2010 30.08.2010
+04.03.2013 04.03.2013
