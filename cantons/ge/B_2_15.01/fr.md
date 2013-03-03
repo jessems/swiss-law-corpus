@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 15.01"
 title: "Règlement d’application de la loi sur les archives publiques"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/177312/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/177313/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31590"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ arrête :
 Titre I Disposition générale
 Art. 1 Autorités compétentes
 1 Le département de la sécurité (4) (ci-après : département) est chargé de l’application de la loi sur les archives publiques, du 1 er décembre 2000 (ci‑après : la loi).
-2 Les Archives d’Etat sont rattachées au département et exercent les compétences qui leur sont attribuées par la loi et le présent règlement.
+2 Les Archives d’Etat de Genève (5) (ci-après : Archives d’Etat) sont rattachées au département et exercent les compétences qui leur sont attribuées par la loi et le présent règlement.
 
 Titre II(3)
 [Art. 2, 3, 4, 5, 6] (3)
@@ -222,14 +222,17 @@ Entrée en vigueur
 18.05.2010
 21.12.2011
 03.09.2012
+04.03.2013
 
 28.02.2006
 18.05.2010
 29.12.2011
 03.09.2012
+04.03.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 3. n. : 16/3; a. : titre II, 2, 3, 4, 5, 6
 4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+5. n.t. : rectification selon 7C/1, B 2 05 (1/2)
