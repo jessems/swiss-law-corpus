@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 19"
 title: "Loi sur la protection générale et l’aménagement des rives de la Versoix"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/170738/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/170739/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30977"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ Art. 1 But
 La présente loi a pour but la protection du cours d’eau de la Versoix, de ses rives et de leurs abords, en vue notamment de favoriser sa renaturation tout en préservant l'aspect
 caractéristique du paysage et les sites évocateurs du passé.
 Art. 2 Périmètres et contenu
-1 Le périmètre du territoire à protéger, délimité par le plan N o 29206-A-514-541 dressé par le département de l'aménagement, de l'équipement et du logement le 26 janvier 2001,
+1 Le périmètre du territoire à protéger, délimité par le plan N° 29206-A-514-541 dressé par le département de l'aménagement, de l'équipement et du logement le 26 janvier 2001,
 modifié le 11 juin 2003, est régi par les dispositions de la présente loi. Il constitue une zone à protéger au sens de l’article 17 de la loi fédérale sur l’aménagement du territoire, du 22
 juin 1979, et de l’article 29 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987.
 2 Le plan visé à l'alinéa 1 contient des mesures spécifiques complémentaires ou dérogatoires aux normes générales applicables à cette zone à protéger; ce plan fixe ou indique
@@ -98,7 +98,7 @@ représentés par Me Jean-Marc Siegrist, avocat, sont rejetées, dans la mesure 
 
 commission chargée de l'étude de la présente loi.
 Art. 15 Plan
-Un exemplaire du plan N o 29206-A-514-541 visé à l'article 2, certifié conforme par la présidence du Grand Conseil est déposé en annexe, aux Archives d'Etat.
+Un exemplaire du plan N° 29206-A-514-541 visé à l'article 2, certifié conforme par la présidence du Grand Conseil est déposé en annexe, aux Archives d'Etat de Genève (7).
 
 RSG
 
@@ -122,6 +122,7 @@ Entrée en vigueur
 28.11.2010
 03.09.2012
 11.10.2012
+04.03.2013
 
 30.05.2006
 11.11.2008
@@ -129,6 +130,7 @@ Entrée en vigueur
 01.01.2011
 03.09.2012
 01.01.2013
+04.03.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (8, 9, 13/1, 13/2)
@@ -137,3 +139,4 @@ Modifications :
 4. n.t. : 11/2
 5. n.t. : rectification selon 7C/1, B 2 05 (8, 13/1, 13/2)
 6. n.t. : 11/2
+7. n.t. : rectification selon 7C/1, B 2 05 (15)
