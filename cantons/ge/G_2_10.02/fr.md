@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 2 10.02"
 title: "Règlement d’application des dispositions fédérales sur la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/176115/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/176116/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31478"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ du 27 octobre 1976
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la protection des biens culturels en cas de conflit armé, du 6 octobre 1966; (8)
-vu l'ordonnance sur la protection des biens culturels en cas de conflit armé, du 17 octobre 1984; (8)
+vu l'ordonnance fédérale sur la protection des biens culturels en cas de conflit armé, du 17 octobre 1984; (8)
 vu la loi d'application des dispositions fédérales en matière de protection civile, du 9 octobre 2008, (8)
 arrête :
 
@@ -41,14 +41,14 @@ a) le chef de l’office, qui la préside;
 b) son adjoint;
 c) le conservateur cantonal des monuments; (6)
 d) l'archiviste d'Etat; (6)
-e) un représentant de la Ville de Genève désigné par le conseil administratif; (6)
-f) un représentant des musées de la Ville de Genève désigné par le conseil administratif; (6)
-g) un représentant des bibliothèques de la Ville de Genève désigné par le conseil administratif; (6)
+e) un représentant de la Ville de Genève désigné par le Conseil administratif; (6)
+f) un représentant des musées de la Ville de Genève désigné par le Conseil administratif; (6)
+g) un représentant des bibliothèques de la Ville de Genève désigné par le Conseil administratif; (6)
 h) un représentant des communes genevoises désigné par l’Association des communes genevoises. (6)
 Art. 5 Secrétariat
 Le secrétariat de la commission est assuré par l’office.
 Art. 6 (7) Organe d’exécution
-L'office, rattaché au service de la sécurité civile (10), est l'organe d'exécution du département.
+L'office, rattaché à l’office cantonal de la protection de la population et des affaires militaires (12), est l'organe d'exécution du département.
 
 Chapitre II Tâches du canton, des communes et des particuliers
 Art. 7 Tâches du canton
@@ -138,10 +138,12 @@ Entrée en vigueur
 18.05.2010
 31.08.2010
 03.09.2012
+04.03.2013
 
 18.05.2010
 31.08.2010
 03.09.2012
+04.03.2013
 
 Modifications :
 1. n.t. : 12/1
@@ -160,3 +162,4 @@ a. : chap. III et chap. V (d. : chap. IV >> chap. III), 10 et 12 (d. : 11 >> 10)
 9. n.t. : rectification selon 7C/1, B 2 05 (1)
 10. n.t. : rectification selon 7C/1, B 2 05 (6)
 11. n.t. : rectification selon 7C/1, B 2 05 (1)
+12. n.t. : rectification selon 7C/1, B 2 05 (6)
