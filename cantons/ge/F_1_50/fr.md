@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50"
 title: "Loi sur l’organisation et le personnel de la prison"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/171071/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/171072/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31004"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ Art. 1 Champ d’application
 
 Chapitre II Organisation
 Art. 2 (11) Autorité supérieure
-La direction et le personnel de la prison sont placés sous l’autorité du directeur de l’office pénitentiaire.
+La direction et le personnel de la prison sont placés sous l’autorité du directeur général de l’office cantonal de la détention (25).
 Art. 3 Etat du personnel
 1 Le personnel comprend :
 a) les fonctionnaires de la prison, soit au maximum :
@@ -91,8 +91,8 @@ Art. 8A (11) Heures supplémentaires
 l’occasion de services exceptionnels, peuvent être rétribuées en espèces sur décision du chef du département.
 4 Les dispositions prévues aux articles 24 et 25 demeurent applicables.
 Art. 8B (11) Horaire à temps partiel
-1 Les fonctionnaires qui ont été confirmés dans leurs fonctions peuvent être autorisés à exercer une activité à temps partiel.
 
+1 Les fonctionnaires qui ont été confirmés dans leurs fonctions peuvent être autorisés à exercer une activité à temps partiel.
 2 Ils doivent accomplir 50% au moins de l’horaire de travail en vigueur dans l’administration cantonale.
 3 Ils ne peuvent exercer une autre activité professionnelle, sauf cas exceptionnel soumis à l’autorisation du Conseil d’Etat.
 Art. 9 (10) Secret de fonction
@@ -173,8 +173,8 @@ Art. 19 Suspension provisoire
 1 Dans l’attente du résultat de l’enquête préalable ou d’une information pénale, le Conseil d’Etat peut, de son propre chef ou à la demande de l’intéressé, suspendre provisoirement le
 fonctionnaire auquel est reproché un manquement incompatible avec les devoirs de sa charge ou susceptible de nuire à son autorité.
 2 Cette décision est notifiée par lettre motivée.
-3 La suspension provisoire entraîne, en règle générale, la suppression de tout ou partie des prestations à la charge de l’Etat.
 
+3 La suspension provisoire entraîne, en règle générale, la suppression de tout ou partie des prestations à la charge de l’Etat.
 4 A l’issue de l’enquête préalable, l’autorité veille à ce que l’intéressé ne subisse aucun préjudice pécuniaire réel autre que celui qui découle de la peine disciplinaire.
 5 Les statuts de la caisse de prévoyance sont réservés.
 Art. 20(15) Recours hiérarchique
@@ -294,6 +294,7 @@ Entrée en vigueur
 01.01.2011
 15.04.2011
 03.09.2012
+04.03.2013
 
 01.01.2009
 01.01.2009
@@ -305,6 +306,7 @@ Entrée en vigueur
 01.01.2011
 01.07.2011
 03.09.2012
+04.03.2013
 
 Modifications :
 1. n.t. : 1/2
@@ -333,3 +335,4 @@ a. : 30, 31
 22. n.t. : rectification selon 7C/1, B 2 05 (20A (note), 20A/1, 20A/2, 20A/3)
 23. n.t. : 16/1
 24. n.t. : rectification selon 7C/1, B 2 05 (3/3)
+25. n.t. : rectification selon 7C/1, B 2 05 (2)
