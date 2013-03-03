@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08.01"
 title: "Règlement d’application de la loi sur la formation continue des adultes"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/170040/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/170041/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30903"
 format: "pdf"
 ---
@@ -140,7 +140,7 @@ d) les institutions de formation et les centres d'enseignement professionnel con
 Chapitre V(3) Dispositif « Femme et emploi » et information
 Art. 16(3) Dispositif « Femme et emploi »
 1 En application de l’article 5, alinéa 4, de la loi, il est mis en place un dispositif « Femme et emploi » qui est placé sous la responsabilité de l’office, lequel en assume la coordination
-avec le concours des partenaires concernés (établissements et institutions, entreprises, service pour la promotion de l’égalité entre homme et femme, office cantonal de l’emploi).
+avec le concours des partenaires concernés (établissements et institutions, entreprises, bureau de la promotion de l’égalité entre femmes et hommes(13), office cantonal de l’emploi).
 2 Le dispositif « Femme et emploi » est chargé d’orienter les femmes intéressées vers les différentes structures de formation et d’insertion.
 Art. 17(3) Information et conseil (12)
 1 L’office assure une information systématique au sens de l’article 7 de la loi.
@@ -338,6 +338,10 @@ R d'application de la loi sur la formation continue des adultes
 03.09.2012
 01.01.2013
 
+04.03.2013
+
+04.03.2013
+
 Modifications :
 1. n.t. : 14/3
 2. n.t. : 5/3
@@ -357,3 +361,4 @@ Remplacement de « fonds » par « fondation » : 20/1, 20/2a, 20/3
 12. n. : 24/4, 24/5;
 n.t. : 4/1a, 4/2b, 7/2, 7/3, 8/a, chap. IV du titre II, 11/2, 11/4, 12, 13, 17 (note), 21/2 phr. 1, 21/2a, 22, 23, 24 (note), 24/3, 26/2, 31/1, 33 (note), 33/5, 34;
 a. : 4/2c
+13. n.t. : rectification selon 7C/1, B 2 05 (16/1)
