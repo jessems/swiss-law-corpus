@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 30.02"
 title: "Règlement d’application de la loi fédérale sur les substances explosibles (matières explosives et engins pyrotechniques)"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/171412/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/171413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31033"
 format: "pdf"
 ---
@@ -55,9 +55,9 @@ acquéreur, ne peut dépasser 1 000 g.(5)
 2 L’approbation de l’intendance fédérale du matériel de guerre est réservée.
 Art. 4 Permis d’emploi
 1 Les travaux à l’explosif sont exécutés par des personnes titulaires d’un permis d’emploi ou sous leur responsabilité.
-Sont réservées les prescriptions de l’ordonnance sur l’emploi de matières explosives par la police, du 27 juin 1984.
-2 L’organisation des cours et des examens incombe aux organisations économiques et aux associations professionnelles reconnues par l’office fédéral de l’industrie, des arts et métiers
-et du travail.
+Sont réservées les prescriptions de l’ordonnance fédérale sur l’emploi de matières explosives par la police, du 27 juin 1984.
+2 L’organisation des cours et des examens incombe aux organisations économiques et aux associations professionnelles reconnues par le Secrétariat d’Etat à la formation, à la
+recherche et à l’innovation(9).
 3 A défaut, cette tâche est confiée à une commission d’examen nommée par le Conseil d’Etat.
 Art. 5 Autorisations exceptionnelles pour certaines manifestations
 1 Le département (6) peut, à titre exceptionnel, autoriser l’emploi de la poudre de guerre pour la commémoration d’événements historiques ou à l’occasion de certaines manifestations
@@ -98,8 +98,8 @@ les pièces d'artifice qui présentent un risque moyen lorsqu'elles sont utilis�
 espaces ouverts, et dont le niveau sonore n'est pas dangereux pour la santé humaine,
 4° Catégorie 4 :
 les pièces d'artifice qui présentent un risque élevé même lorsqu'elles sont utilisées conformément à leur destination, qui sont destinées à être utilisées uniquement par des
-personnes ayant des connaissances particulières (normalement désignées par l'expression « pièces d'artifice à usage professionnel ») et dont le niveau sonore n'est pas
 
+personnes ayant des connaissances particulières (normalement désignées par l'expression « pièces d'artifice à usage professionnel ») et dont le niveau sonore n'est pas
 dangereux pour la santé humaine.
 Art. 8 (7) Permis d'acquisition pour engins pyrotechniques
 1 Un permis est requis pour l'acquisition d'engins pyrotechniques des catégories T2, P2 et 4.
@@ -244,8 +244,10 @@ Entrée en vigueur
 21.10.2010
 
 03.09.2012
+04.03.2013
 
 03.09.2012
+04.03.2013
 
 a. approuvé par le Conseil fédéral le 18.01.1988
 Modifications :
@@ -261,3 +263,4 @@ n.t. : intitulé du règlement, 2° cons., 3/1, 7, 8, 9 (note), 9/1, 9/3d, 9/4, 
 n.t. : 7, 8, 9/1, 9/3 phr. 1, 9/8, 10 (note), 10/1, 11, 12, 13, 14, 15;
 a. : 4°cons.
 8. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/4)
+9. n.t. : rectification selon 7C/1, B 2 05 (4/2)
