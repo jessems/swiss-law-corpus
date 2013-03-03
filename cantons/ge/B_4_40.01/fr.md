@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 40.01"
 title: "Règlement d’exécution de la loi sur la statistique publique cantonale"
 lang: "fr"
-version: "2010-06-02"
-source: "https://www.lexfind.ch/tolv/178483/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/178484/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31708"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 23 juin 1993
 (Entrée en vigueur : 1 er juillet 1993)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 19 de la loi sur la statistique publique cantonale, du 11 mars 1993 (ci-après : loi),
 arrête :
 
@@ -200,7 +200,7 @@ a) 1 représentant de l'office, en la personne de son directeur; (5)
 b) 1 représentant de la Ville de Genève;
 c) 1 représentant de l’Association des communes genevoises;
 d) 2 représentants de l’Université de Genève;
-e) 1 représentant du service pour la promotion de l’égalité entre homme et femme;
+e) 1 représentant du bureau de la promotion de l’égalité entre femmes et hommes (6);
 f) 2 représentants de l'Union des associations patronales genevoises; (5)
 g) 2 représentants de la Communauté genevoise d'action syndicale; (5)
 h) 1 représentant de la Fédération romande des consommateurs, section de Genève;
@@ -272,12 +272,14 @@ Entrée en vigueur
 11.11.2008
 10.03.2010
 26.05.2010
+04.03.2013
 
 01.03.2002
 28.02.2006
 11.11.2008
 01.06.2010
 02.06.2010
+04.03.2013
 
 Modifications :
 1. n.t. : 15/1, 17/1
@@ -285,3 +287,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (17/1f)
 4. n.t. : 15, 17/1; a. : 17/3
 5. n.t. : 17/1a, 17/1f, 17/1g, 17/1k
+6. n.t. : rectification selon 7C/1, B 2 05 (17/1e)
