@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2013-01-30"
-source: "https://www.lexfind.ch/tolv/178034/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/178035/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ arrête :
 Chapitre I Dispositions générales
 Art. 1 (10) Autorité compétente
 1 Le département chargé de l'énergie (ci-après : département) est l'autorité compétente chargée de l'application de la loi. (19)
-2 Conformément à l’article 12, alinéa 1, de la loi sur la procédure administrative, du 12 septembre 1985, le service de l’énergie (13) (ci-après : service) peut exercer les attributions du
-département pour celui-ci.
+2 Conformément à l’article 12, alinéa 1, de la loi sur la procédure administrative, du 12 septembre 1985, l’office cantonal de l’énergie (26) (ci‑après : l’office cantonal (26) peut exercer les
+attributions du département pour celui-ci.
 Art. 2 Collaboration
 1 Conformément à sa mission, la commission consultative sur les questions énergétiques (ci-après : la commission), instituée par le règlement du Conseil d’Etat, du 26 avril 1989,
 collabore avec l’autorité compétente chargée de l’application de la loi et du présent règlement.(7)
@@ -36,7 +36,7 @@ Milieux intéressés
 2 Il en va de même des milieux et autorités énoncés à l’article 3 de la loi.
 Art. 2A (19) Délégation de tâches d'exécution
 1 Le département peut déléguer des tâches d'exécution à des personnes de droit privé ou de droit public.
-2 Le service supervise régulièrement les activités de ces dernières et tient une liste desdites personnes et des tâches qui leur sont confiées, pour le compte du département.
+2 L’office cantonal(26) supervise régulièrement les activités de ces dernières et tient une liste desdites personnes et des tâches qui leur sont confiées, pour le compte du département.
 
 Chapitre II Recherche et développement
 Art. 3 Participation de l’Etat
@@ -94,8 +94,8 @@ Art. 12A(19) Concept énergétique territorial
 
 1 Peuvent faire l'objet d'un concept énergétique territorial, en application de l'article 11, alinéa 3, de la loi, les portions de territoire qui présentent d'importants enjeux énergétiques ou
 environnementaux en relation avec l'utilisation de l'énergie.
-2 Le service peut demander une mise à jour d'un concept énergétique territorial élaboré en application de l'article 11, alinéas 2 et 3, de la loi lorsque les conditions d'élaboration dudit
-concept ont sensiblement évolué.
+2 L’office cantonal(26) peut demander une mise à jour d'un concept énergétique territorial élaboré en application de l'article 11, alinéas 2 et 3, de la loi lorsque les conditions
+d'élaboration dudit concept ont sensiblement évolué.
 3 Le concept énergétique territorial identifie et caractérise notamment les éléments suivants, chacun étant traité à une échelle spatiale pertinente et décrit avec un degré de précision
 tenant compte du niveau de planification :
 a) le potentiel des ressources énergétiques renouvelables et locales ainsi que des rejets thermiques;
@@ -107,11 +107,11 @@ f) les stratégies d'approvisionnement et les infrastructures énergétiques ass
 g) les mesures à prévoir pour les niveaux de planification inférieurs (quartiers, bâtiments) permettant une valorisation future des ressources énergétiques renouvelables et locales
 ainsi que des rejets thermiques,
 et synthétise les orientations et recommandations qui en découlent pour les différents acteurs concernés.
-4 Les concepts énergétiques territoriaux sont validés par le service.
+4 Les concepts énergétiques territoriaux sont validés par l’office cantonal (26).
 5 Les fournisseurs et consommateurs publics et privés ainsi que les distributeurs d'énergie mettent à la disposition des autorités compétentes les données nécessaires à l'élaboration
 des concepts énergétiques territoriaux.
-6 Une directive du service précise la forme des données à fournir ainsi que les modalités de leur transmission. Elle définit également les modalités d'élaboration et la forme d'un concept
-énergétique territorial.
+6 Une directive de l’office cantonal (26) précise la forme des données à fournir ainsi que les modalités de leur transmission. Elle définit également les modalités d'élaboration et la forme
+d'un concept énergétique territorial.
 
 Chapitre IV Economies d’énergie
 Section 1(19) Prescriptions et standards énergétiques
@@ -161,7 +161,7 @@ isolation.
 4 La surface de référence énergétique est définie par la norme SIA 416/1.
 5 La régulation évite la fourniture de prestations non nécessaires en tenant compte des variations horaires et saisonnières ainsi que des conditions extérieures et intérieures.
 6 A la suite de travaux d'amélioration énergétique, la régulation des installations couvrant les besoins de chaleur et de froid est adaptée aux besoins thermiques.
-7 Une directive du service précise les modalités d'élaboration et la forme des justificatifs de conformité aux prescriptions du présent règlement.
+7 Une directive de l’office cantonal (26) précise les modalités d'élaboration et la forme des justificatifs de conformité aux prescriptions du présent règlement.
 8 Au moins 30 jours avant l'ouverture d'un chantier ayant pour objet une installation soumise à autorisation énergétique, un dossier énergétique complet incluant le formulaire relatif à la
 performance énergétiquede cette dernière, ainsi que ses annexes, est remis par le requérant au département pour contrôle.
 Art. 12E (19) Prescriptions en matière d'isolation thermique et de protection thermique estivale
@@ -316,8 +316,8 @@ c) pour les parois du local frigorifique contre terrain ou contre des locaux non
 2 Pour les locaux frigorifiques de moins de 30 m 3 de volume utile, les exigences sont aussi respectées si les éléments de construction présentent une valeur de transmission thermique
 moyenne inférieure ou égale à 0,15 W/m2 K.
 Art. 12M(19) Prescriptions en matière de serres, de halles gonflables chauffées et de structures amovibles chauffées
-1 Une directive du service précise les exigences applicables aux serres artisanales ou agricoles dans lesquelles la reproduction, la production ou la commercialisation de plantes
-imposent des conditions de croissance bien définies.
+1 Une directive de l’office cantonal (26) précise les exigences applicables aux serres artisanales ou agricoles dans lesquelles la reproduction, la production ou la commercialisation de
+plantes imposent des conditions de croissance bien définies.
 2 Cette directive comporte également un chapitre sur les exigences en matière de halles gonflables chauffées.
 3 Les structures amovibles chauffées, placées durant toute la saison froide sur diverses installations (tennis, piscine, etc.), sont soumises aux mêmes exigences d'isolation que les
 bâtiments.
@@ -351,7 +351,7 @@ demandé par le département.
 Conventions d'objectifs
 
 8 Lorsque les grands consommateurs optent pour l'application de l'article 14, alinéa 7, de la loi, ils présentent au département, dans un délai d'une année et sur la base d'une directive
-du service, un objectif d'évolution spécifique sous la forme d'une convention d'objectifs au sens de l'alinéa 9 du présent article.
+de l’office cantonal (26), un objectif d'évolution spécifique sous la forme d'une convention d'objectifs au sens de l'alinéa 9 du présent article.
 9 Des conventions d'objectifs cantonales ou des conventions d'objectifs établies sous l'égide de la Confédération, notamment au sens de l'article 4, alinéas 3 et 4, de la loi fédérale sur
 la réduction des émissions de CO2, du 23 décembre 2011, peuvent être conclues par les grands consommateurs :
 a) les conventions d'objectifs cantonales consistent, partant d'une efficacité de 100%, à atteindre une efficacité de 120% au bout de 10 ans pour un site ou un ensemble de sites.
@@ -396,7 +396,7 @@ leurs installations fournissent au département leurs protocoles internes de sui
 performance.
 Directive d'application
 
-17 Le service édicte une directive d'application relative au régime applicable aux grands consommateurs.
+17 L’office cantonal(26) édicte une directive d'application relative au régime applicable aux grands consommateurs.
 Définitions
 
 18 Par mesures d'optimisation, on entend des actions qui peuvent être entreprises pour réduire la consommation d'énergie (actions de performance énergétique), soit en procédant au
@@ -420,7 +420,7 @@ prises pour permettre l'intégration ultérieure de capteurs solaires thermiques
 exception à l'obligation de la pose de capteurs solaires, notamment lorsque les conditions cumulatives suivantes sont respectées :
 a) l'énergie renouvelable est tirée de la chaleur ambiante;
 b) si une pompe à chaleur est utilisée pour ce faire, ladite pompe présente un coefficient de performance, mesuré selon les normes européennes EN 14511 (pour une production
-d'eau chaude à 55°C) ou EN 255, supérieur ou égal à l'une des valeurs figurant dans une directive du service;
+d'eau chaude à 55°C) ou EN 255, supérieur ou égal à l'une des valeurs figurant dans une directive de l’office cantonal (26);
 c) dans le cas du recours à une sonde géothermique, le préavis du service de géologie, sols et déchets est favorable, le dimensionnement de la sonde ne dépasse pas 30 W/m
 et le circuit primaire ne contient pas de glycol;
 d) aucun appoint énergétique par une résistance électrique ne contribue à la préparation d'eau chaude sanitaire, excepté lorsque la température extérieure est inférieure à la
@@ -440,7 +440,7 @@ b) le préavis du service de l’air, du bruit et des rayonnements non ionisants
 exception à l'obligation de la pose de capteurs solaires, notamment lorsque les conditions cumulatives suivantes sont respectées :
 a) l'énergie renouvelable est tirée de la chaleur ambiante;
 b) si une pompe à chaleur est utilisée pour ce faire, ladite pompe présente un coefficient de performance, mesuré selon les normes européennes EN 14511 (pour une production
-d'eau chaude à 55°C) ou EN 255, supérieur ou égal à l'une des valeurs figurant dans une directive du service;
+d'eau chaude à 55°C) ou EN 255, supérieur ou égal à l'une des valeurs figurant dans une directive de l’office cantonal (26);
 c) aucun appoint énergétique par une résistance électrique ne contribue à la préparation d'eau chaude sanitaire, excepté lorsque la température extérieure est inférieure à la
 température de dimensionnement fixée par les normes en vigueur;
 d) dans le cas du recours à une sonde géothermique, le préavis du service de géologie, sols et déchets est favorable, le dimensionnement de la sonde ne dépasse pas 30 W/m
@@ -469,11 +469,11 @@ autorisation de construire.
 maximiser les performances énergétiques ponctuelles des éléments d'enveloppe rénovés et de maximiser l'efficacité et la part d'énergie renouvelable alimentant les générateurs de
 chaleur ou de froid modifiés ou remplacés, pour autant que les mesures prévues dans ces variantes ne soient pas disproportionnées au plan économique ni non faisables au plan
 technique.
-4 Le service établit des directives sur les modalités d'élaboration, la forme et le contenu du concept énergétique.
+4 L’office cantonal(26) établit des directives sur les modalités d'élaboration, la forme et le contenu du concept énergétique.
 5 Le requérant retient la variante optimale sur le plan énergétique, pour autant que son coût ne soit pas disproportionné. N'est pas disproportionné un coût d'investissement, de
 maintenance et d'achat d'énergie qui, réparti sur la durée de vie de la construction, n'est pas supérieur de plus de 10% à celui de la variante la moins coûteuse parmi celles étudiées et
-qui tient compte des subventions à disposition tant sur le plan fédéral que cantonal.
 
+qui tient compte des subventions à disposition tant sur le plan fédéral que cantonal.
 6 Le concept énergétique de bâtiment intègre les orientations et recommandations des concepts énergétiques territoriaux y afférents. En l'absence de tels concepts territoriaux, les
 variantes retenues découlent d'une analyse rigoureuse du contexte énergétique, intégrant notamment un inventaire exhaustif des énergies disponibles.
 7 Le concept énergétique inclut l'élaboration et la mise en œuvre d'un concept de mesure et de suivi mensuel des consommations d'électricité, de chaleur et de froid. Les données sont
@@ -560,8 +560,8 @@ c) leurs rejets de chaleurs sont valorisés dans le bâtiment ou mis à disposit
 d) le requérant s'engage à ce que l'installation respecte toutes les prescriptions énergétiques définies par l'article 12J du présent règlement;
 e) l'eau de refroidissement est valorisée à sa sortie si l'installation est alimentée par le réseau d'eau potable.
 3 Les installations de climatisation de confort d'une puissance frigorifique supérieure à 20 kW font l'objet d'un suivi annuel de leur consommation d'énergie. Il en va de même pour
-plusieurs installations de climatisation de confort utilisées par un même preneur de froid et situées dans un même bâtiment dont la puissance frigorifique cumulée est supérieure à
 
+plusieurs installations de climatisation de confort utilisées par un même preneur de froid et situées dans un même bâtiment dont la puissance frigorifique cumulée est supérieure à
 20 kW. Les installations de climatisation de confort d'une puissance frigorifique supérieure à 100 kW font l'objet d'un suivi journalier de la puissance énergétique maximale mise en
 œuvre.
 4 Les données découlant des suivis de consommation d'énergie sont tenues à la disposition du département.
@@ -609,8 +609,8 @@ Section 3(19) Répercussion du coût des travaux sur les loyers et bonus conjonc
 Art. 13K(19) Répercussion du coût des travaux sur les loyers
 1 Le calcul de la baisse prévisible des charges énergétiques repose sur une estimation normalisée de la baisse prévisible des consommations énergétiques, qui est convertie en francs
 sur la base du prix moyen du kilojoule par agent énergétique et qui est répartie entre logements selon la clef de répartition des charges en vigueur avant les travaux.
-2 L'estimation normalisée de la baisse prévisible des consommations énergétiques est calculée par le requérant à l'aide d'une feuille de calcul fournie par le service selon une méthode
-préavisée par la commission du standard énergétique, qui tient compte de la typologie des travaux et qui est décrite dans une directive publiée par le service.
+2 L'estimation normalisée de la baisse prévisible des consommations énergétiques est calculée par le requérant à l'aide d'une feuille de calcul fournie par l’office cantonal (26) selon une
+méthode préavisée par la commission du standard énergétique, qui tient compte de la typologie des travaux et qui est décrite dans une directive publiée par l’office cantonal(26).
 3 En présence de circonstances particulières, le requérant peut solliciter de l'autorité compétente, par une demande dûment motivée, l'application d'une autre méthode de calcul. La
 commission du standard énergétique examine si la demande est fondée et, si tel est le cas, fixe le montant de la baisse prévisible des charges énergétiques à appliquer dans le cas
 d'espèce.
@@ -658,12 +658,12 @@ ils en sont dispensés pendant 10 ans. Au terme des 10 ans, ils sont tenus de ca
 chaleur doit également être calculé pendant 3 années consécutives après des travaux d'amélioration énergétique, soit notamment d'isolation d'un élément de l'enveloppe du bâtiment,
 d'installation de panneaux solaires thermiques, de remplacement des fenêtres ou d'installation d'un générateur de chaleur.(25)
 3 Le département organise un réseau de concessionnaires tiers professionnellement qualifiés habilités à calculer et à communiquer l'indice de dépense de chaleur. (25)
-4 Le propriétaire peut mandater un de ces concessionnaires en lui communiquant toutes les données nécessaires au calcul de l'indice de dépense de chaleur. Le concessionnaire
 
+4 Le propriétaire peut mandater un de ces concessionnaires en lui communiquant toutes les données nécessaires au calcul de l'indice de dépense de chaleur. Le concessionnaire
 procède au calcul et communique le résultat au département et au propriétaire.(25)
 5 Dans le cas où le propriétaire ne mandate pas de concessionnaire, il remet au département les données nécessaires au calcul de l’indice de dépense de chaleur. Le département
 procède au calcul et communique le résultat au propriétaire.(25)
-6 Le service publie une directive relative notamment aux données nécessaires au calcul de l'indice, à la manière de le calculer et aux délais à observer.
+6 L’office cantonal(26) publie une directive relative notamment aux données nécessaires au calcul de l'indice, à la manière de le calculer et aux délais à observer.
 7 L'indice de dépense de chaleur ainsi que l'emplacement et le type de système de production de chaleur sont des données intégrées au système d'information du territoire genevois et
 sont rendues publiques par ce biais.(25)
 Art. 14A(19) Seuils
@@ -770,7 +770,6 @@ Présentation
 2 Le décompte individuel annuel envoyé au preneur doit être présenté de manière à permettre sa vérification.
 
 Section 5(19) Aide financière de l’Etat
-
 Art. 15 Principes
 1 L’Etat peut participer par une aide financière à des travaux, notamment en matière d’amélioration thermique des bâtiments ou d’utilisation d’énergies renouvelables, conformes aux
 objectifs de la loi.
@@ -1142,6 +1141,7 @@ a. : section 3 du chap. III, 13D/3, 14B/9, section 4 du chap. IV, sous-section 1
 24. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 12P/2b, 12P/5b, 13F/1, 13J/1
 25. n.t. : 14/1, 14/2, 14/3, 14/4, 14/5, 14/7;
 a. : 29B/2° (d. : 29B/3° >> 29B/2°)
+26. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2A/2, 12A/2, 12A/4, 12A/6, 12D/7, 12M/1, 12O/8, 12O/17, 12P/3b, 12P/6b, 13/4, 13K/2, 14/6)
 
 06.09.1989 16.09.1989
 09.10.1990 20.10.1990
@@ -1170,3 +1170,4 @@ a. : 29B/2° (d. : 29B/3° >> 29B/2°)
 03.09.2012 03.09.2012
 07.11.2012 14.11.2012
 23.01.2013 30.01.2013
+04.03.2013 04.03.2013
