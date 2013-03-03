@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2012-11-14"
-source: "https://www.lexfind.ch/tolv/174193/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/174194/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -111,7 +111,7 @@ a) le service spécialisé (12);
 b) l’office de l’urbanisme (11);
 c) le service du commerce; (12)
 d) le service de la consommation et des affaires vétérinaires; (12)
-e) le service de la sécurité civile (7);(12)
+e) l’office cantonal de la protection de la population et des affaires militaires (14);(12)
 f) la gendarmerie. (12)
 4 La commission est présidée par un représentant du service spécialisé. Pour le surplus, la commission s’organise librement. (12)
 Art. 8 Information au public
@@ -190,8 +190,8 @@ Art. 16 Protection contre le bruit des machines mobiles
 1 L’office de l’urbanisme(11) prend toutes les décisions nécessaires à l'exécution de l'OPB (12) lorsqu'il s'agit de nuisances sonores et de vibrations produites par des chantiers.
 2 Le service spécialisé (12) est l'autorité compétente pour l'exécution de l'OPB (12) lorsqu'il s'agit de nuisances sonores et de vibrations produites par d'autres machines mobiles. Il
 octroie notamment les dérogations exceptionnelles en matière d'utilisation des souffleuses à feuilles selon le règlement concernant la tranquillité publique(11), du 8 août 1956.
-3 L’office cantonal des automobiles et de la navigation (5) ainsi que la gendarmerie prennent les mesures découlant de la limitation du bruit excessif des véhicules à moteur qui a une
-origine technique ou qui relève du comportement inapproprié du conducteur.
+3 L’office cantonal des véhicules (14) ainsi que la gendarmerie prennent les mesures découlant de la limitation du bruit excessif des véhicules à moteur qui a une origine technique ou
+qui relève du comportement inapproprié du conducteur.
 
 Chapitre VI Nuisances sonores liées à des manifestations
 Art. 17 Protection du public contre le bruit lors de manifestations sportives ou de loisirs en plein air (12)
@@ -280,6 +280,10 @@ vigueur
 
 14.11.2012
 
+04.03.2013
+
+04.03.2013
+
 Modifications :
 1. n. : 7/3g, (d. : 9/2 >> 9/3) 9/2; n.t. : 4/1g
 2. n.t. : rectification selon 7C/1, B 2 05 (4, 5, 6, 12, 14, 17)
@@ -301,3 +305,4 @@ Remplacement de « service de protection contre le bruit et les rayonnements non
 Remplacement de « ordonnance sur la protection contre le bruit » par « OPB » : 12/1, 13, 14/1, 16/1, 16/2
 13. n.t. : Remplacement de « service de protection contre le bruit et les rayonnements non ionisants » par « service de l’air, du bruit et des rayonnements non
 ionisants » : 4 (note), 4/1
+14. n.t. : rectification selon 7C/1, B 2 05 (7/3e, 16/3)
