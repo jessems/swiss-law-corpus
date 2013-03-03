@@ -1,18 +1,19 @@
 ---
 jurisdiction: "GE"
 number: "B 1 30.12"
-title: "Règlement instituant un service et une commission consultative de l'égalité entre homme et femme"
+title: "Règlement instituant un bureau de la promotion de l’égalité entre femmes et hommes et une commission consultative de l'égalité entre homme et femme"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/174090/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/174091/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31301"
 format: "pdf"
 ---
 
-Règlement instituant un service et une
+Règlement instituant un bureau de la promotion
+de l’égalité entre femmes et hommes(5) et une
 commission consultative de l'égalité entre
 homme et femme
-(RComEg)
+(RBPEg)
 
 B 1 30.12
 
@@ -39,15 +40,15 @@ f) la sphère politique;
 g) la santé.(2)
 Art. 2 Moyens
 Pour mettre en œuvre la politique d'égalité intégrée, le Grand Conseil et le Conseil d'Etat s'appuient sur les organes suivants :
-a) le service pour la promotion de l'égalité entre homme et femme (ci‑après : service);
+a) le bureau de la promotion de l’égalité entre femmes et hommes (5) (ci‑après : bureau (5));
 b) la commission consultative de l'égalité entre homme et femme (ci‑après : la commission);
 c) les départements, offices et services chargés de la mise en œuvre pratique du principe de l'égalité entre homme et femme.
 
-Chapitre II Service pour la promotion de l'égalité entre homme et femme
+Chapitre II(5) Bureau de la promotion de l’égalité entre femmes et hommes
 Art. 3 Rattachement
-Le service est rattaché au département de la sécurité (4).
+Le bureau(5) est rattaché au département de la sécurité (4).
 Art. 4 Mission
-1 Le service collabore avec les départements concernés à l'élaboration des dispositions qui réalisent le principe de l'égalité entre homme et femme et examine le contenu de la
+1 Le bureau (5) collabore avec les départements concernés à l'élaboration des dispositions qui réalisent le principe de l'égalité entre homme et femme et examine le contenu de la
 législation genevoise sous l'angle de l'égalité.
 2 Il veille, en collaboration avec le service de la législation, à ce que les projets de lois et règlements ne contiennent pas de discriminations au sens de l'article 8, alinéa 3, de la
 constitution fédérale et de l'article 2A de la constitution de la République et canton de Genève, du 24 mai 1847.
@@ -74,7 +75,7 @@ La commission a notamment pour tâches :
 a) d'émettre des avis et conseils sur la prise en compte de l'égalité dans l'ensemble des politiques publiques;
 b) de définir les objectifs à atteindre et de proposer des priorités dans les tâches à accomplir;
 c) de s'informer de l'avancée de la mise en œuvre de l'égalité dans l'administration cantonale; (2)
-d) de soutenir le service pour la promotion de l'égalité dans ses activités;
+d) de soutenir le bureau (5) dans ses activités;
 e) d'examiner les projets de loi qui lui sont soumis sous l'angle de l'égalité entre homme et femme;
 f) de préaviser toutes les questions qui lui sont soumises.
 Art. 7 (2) Composition
@@ -91,12 +92,12 @@ Art. 8 Mandat
 Les membres de la commission sont nommés par le Conseil d'Etat, sur proposition des départements, associations féminines, partis politiques et organisations professionnelles pour
 une période de 4 ans.
 Art. 9 Présidence et secrétariat
-1 La commission est présidée par la conseillère ou le conseiller d’Etat chargé du département de la sécurité (4). La direction du service assiste aux séances avec voix consultative.
-2 Le secrétariat de la commission est assuré par le service.
+1 La commission est présidée par la conseillère ou le conseiller d’Etat chargé du département de la sécurité (4). La direction du bureau (5) assiste aux séances avec voix consultative.
+2 Le secrétariat de la commission est assuré par le bureau (5).
 Art. 10 Organisation et fonctionnement
+
 1 La commission se réunit aussi souvent que cela est nécessaire, mais au minimum 3 fois par an, sur convocation de la présidence.
 2 Elle peut, lorsqu'elle le juge nécessaire, mandater des expertes et experts externes à l'administration pour mener à bien certaines missions ou atteindre des objectifs précis et
-
 concrets. (2)
 Art. 11(2) Indemnité
 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
@@ -114,11 +115,14 @@ Intitulé
 
 B 1 30.12
 
-R instituant un service et une commission consultative de l’égalité entre homme et femme
+R instituant un bureau de la promotion de l’égalité entre femmes et hommes et une commission
+consultative de l'égalité entre homme et femme
 
-Date d'adoption
+Date
+d'adoption
 
-Entrée en vigueur
+Entrée en
+vigueur
 
 25.08.2004
 
@@ -132,9 +136,11 @@ Entrée en vigueur
 
 18.05.2010
 03.09.2012
+04.03.2013
 
 18.05.2010
 03.09.2012
+04.03.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3, 9)
@@ -143,3 +149,4 @@ n.t. : 5, 6/c, 7, 10/2, 11;
 a. : 8/2, 12
 3. n.t. : rectification selon 7C/1, B 2 05 (3, 9/1)
 4. n.t. : rectification selon 7C/1, B 2 05 (3, 9/1)
+5. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 2/a, chap. II, 3, 4/1, 6/d, 9/1, 9/2)
