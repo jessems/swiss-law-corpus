@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 40.02"
 title: "Règlement d’application de l’ordonnance fédérale sur les concessions pour le transport des voyageurs"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/171332/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/171333/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31025"
 format: "pdf"
 ---
@@ -77,14 +77,14 @@ Art. 6 Transfert, modification et renonciation
 1 Une autorisation peut être transférée ou modifiée à la demande du titulaire.
 2 Le titulaire qui entend renoncer à une autorisation doit en informer le département par écrit.
 Art. 7 Communication à l’autorité fédérale
-Le département communique à l’office fédéral des transports copie des décisions qu’il prend en application de l’article 1, alinéa 1, ainsi que des annonces de renonciation à une
+Le département communique à l’Office fédéral des transports copie des décisions qu’il prend en application de l’article 1, alinéa 1, ainsi que des annonces de renonciation à une
 autorisation au sens de l’article 6.
 Art. 8 Entretien des véhicules automobiles et des bateaux
 1 Les véhicules automobiles ou les bateaux doivent être constamment maintenus en bon état conformément aux dispositions de la législation fédérale sur la circulation routière et sur
 la navigation intérieure.
-2 Les véhicules automobiles ou les bateaux utilisés sont expertisés et contrôlés par l’office cantonal des automobiles et de la navigation (3).
-3 Lorsque la sécurité du trafic ou d’autres motifs importants le justifient, l’office cantonal des automobiles et de la navigation (3) peut ordonner que les véhicules automobiles et les
-bateaux utilisés soient transformés ou pourvus d’équipements complémentaires.
+2 Les véhicules automobiles ou les bateaux utilisés sont expertisés et contrôlés par l’office cantonal des véhicules (6).
+3 Lorsque la sécurité du trafic ou d’autres motifs importants le justifient, l’office cantonal des véhicules (6) peut ordonner que les véhicules automobiles et les bateaux utilisés soient
+transformés ou pourvus d’équipements complémentaires.
 Art. 9 (2) Emoluments
 Le département perçoit les émoluments suivants pour :
 a) l’octroi d’une autorisation
@@ -144,12 +144,14 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 03.09.2012
+04.03.2013
 
 28.02.2006
 21.12.2006
 11.11.2008
 18.05.2010
 03.09.2012
+04.03.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/1)
@@ -157,3 +159,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (8/2, 8/3)
 4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+6. n.t. : rectification selon 7C/1, B 2 05 (8/2, 8/3)
