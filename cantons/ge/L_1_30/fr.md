@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2012-11-07"
-source: "https://www.lexfind.ch/tolv/172433/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/172435/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ sur l’aménagement du territoire.
 d’autre part, des conceptions et plans de la Confédération et du canton de Vaud. Dans la mesure où les solutions adoptées par la France sont compatibles avec les conceptions
 fédérales et les besoins du canton, il en est également tenu compte.
 3 Leurs actions se fondent sur les principes énoncés à l’article 3 de la loi fédérale.
-4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département de l’urbanisme (61) (ci-après : département) est chargé de l’application de la présente loi.
+4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département de l’urbanisme (62) (ci-après : département) est chargé de l’application de la présente loi.
 
 Titre II(35) Planification directrice
 Chapitre I(35) Plan directeur cantonal
@@ -187,10 +187,10 @@ apprécier l’opportunité d’engager, en application de l’article 15A, une 
 copie du rapport est adressée à la commission d’aménagement du canton du Grand Conseil, pour information. Si le Conseil d’Etat estime inopportun l’engagement d’une telle
 procédure, le propriétaire reprend la libre disposition de son terrain, dans les limites des lois ou plans d’affectation du sol en vigueur. Le département(43) en informe le requérant et
 l’instruction est reprise sur simple demande de sa part. Dans l’hypothèse inverse, le département(43) refuse provisoirement la délivrance de l’autorisation de construire sollicitée en
-application de l’article 13B.
+application de l’article 13B(63).
 6 Le délai de la suspension visée à l’alinéa 3 est limité à 6 mois au maximum, à compter du dépôt de la demande d’autorisation de construire. Dans l’hypothèse d’une mesure
-conservatoire subséquente prise en vertu de l’article 13B, la durée effective de cette suspension vient en déduction du délai prévu pour l’approbation du projet de modification du régime
-des zones par le Grand Conseil, suite à la décision du département(43) de refuser provisoirement la délivrance de l’autorisation de construire sollicitée. Le délai prévu par cette
+conservatoire subséquente prise en vertu de l’article 13B(63), la durée effective de cette suspension vient en déduction du délai prévu pour l’approbation du projet de modification du
+régime des zones par le Grand Conseil, suite à la décision du département (43) de refuser provisoirement la délivrance de l’autorisation de construire sollicitée. Le délai prévu par cette
 disposition pour la mise à l’enquête publique du projet de plan d’affectation reste inchangé.
 7 Est réputé peu ou pas bâti au sens de l’alinéa 3 un périmètre dont l’indice d’utilisation du sol n'excède pas 0,07.
 Art. 12(1) Plans de zones
@@ -202,14 +202,13 @@ c) les zones protégées.
 Zones ordinaires
 
 3 Les zones ordinaires ont pour objet de définir l’affectation générale des terrains qu’elles englobent.
-
 Zones de développement
 
 4 En vue de favoriser l’urbanisation, la restructuration de certains territoires, l’extension des villages ou de zones existantes, la création de zones d’activités publiques ou privées, le
 Grand Conseil peut délimiter des périmètres de développement, dits zones de développement, dont il fixe le régime d’affectation. Le Grand Conseil peut créer des zones de
 développement vouées à des affectations spécifiques qui précisent celles visées aux articles 19, 30 et 30A ou au besoin s’en écartent. A l’intérieur de ces périmètres, le Conseil d’Etat
 peut, en vue de la délivrance d’une autorisation de construire, autoriser le département à faire application des normes résultant de la zone de développement, en lieu et place de celles
-de la zone à laquelle elle se substitue. (59)
+de la zone à laquelle elle se substitue. (60)
 Zones protégées
 
 5 Les zones protégées constituent des périmètres délimités à l’intérieur d’une zone à bâtir ordinaire ou de développement et qui ont pour but la protection de l’aménagement et du
@@ -218,11 +217,11 @@ Art. 13(24) Autres plans d’affectation
 1 L’affectation et le régime d’aménagement des terrains compris à l’intérieur d’une ou plusieurs zones peuvent être précisés par divers types de plans et règlements, à savoir :
 a) les plans localisés de quartier visés par la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et par la loi générale
 sur les zones de développement, du 29 juin 1957;
-b) les plans et règlements directeurs des zones de développement industriel et les plans localisés de quartier visés par la loi générale sur les zones de développement industriel,
-du 13 décembre 1984;
+b) les plans et règlements directeurs des zones de développement industriel ou d’activités mixtes et les plans localisés de quartier visés par la loi générale sur les zones de
+développement industriel ou d’activités mixtes, du 13 décembre 1984;(59)
 c) les plans de site visés par la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976;
 d) les règlements spéciaux visés par la loi sur les constructions et les installations diverses, du 14 avril 1988;
-e) les plans d’alignement visés par la loi sur les eaux, du 5 juillet 1961, la loi sur les forêts, du 20 mai 1999, et la loi sur les routes, du 28 avril 1967 ; (42)
+e) les plans d’alignement visés par la loi sur les eaux, du 5 juillet 1961, la loi sur les forêts, du 20 mai 1999, et la loi sur les routes, du 28 avril 1967; (42)
 f) les plans d’affectation spéciaux attribuant les degrés de sensibilité au bruit, visés par la loi d’application de la loi fédérale sur la protection de l’environnement, du 2 octobre
 1997;
 g) les plans d’utilisation du sol et leur règlement d’application visés par la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars
@@ -295,8 +294,8 @@ Proposition du Grand Conseil
 
 5 Lorsque le Grand Conseil le demande par voie de motion, le département met au point un avant-projet conformément à l’alinéa 2 et en liaison avec la commission d’aménagement du
 canton. Sans retard, le département s’assure de la conformité du projet, sur le plan formel, par rapport aux exigences légales, notamment au plan directeur cantonal, apporte, le cas
-échéant, les adaptations nécessaires après en avoir informé la commission d’aménagement du canton et met l’avant-projet de loi à l’enquête publique, selon la procédure prévue à
 
+échéant, les adaptations nécessaires après en avoir informé la commission d’aménagement du canton et met l’avant-projet de loi à l’enquête publique, selon la procédure prévue à
 l’article 16. (30)
 Art. 16 Préconsultation
 Avant-projet de loi
@@ -367,13 +366,16 @@ zones limitrophes au périmètre du plan localisé de quartier, ce dernier peut,
 Zone aéroportuaire
 
 6 La zone aéroportuaire est réservée aux constructions et installations aéroportuaires. Les constructions qui y sont édifiées sont soumises aux dispositions de la loi sur les
-constructions et les installations diverses relatives à la zone industrielle. Un droit de préemption est institué au profit de l’Etat sur les immeubles compris dans cette zone. Les modalités
-de son exercice sont celles fixées par les articles 10 à 12 de la loi générale sur les zones de développement industriel, du 13 décembre 1984.(17)
-7 Dans des périmètres déterminés, le Grand Conseil peut créer une zone à bâtir, répondant aux normes de l’une des quatre premières zones de construction, affectée à des besoins
+constructions et les installations diverses, du 14 avril 1988, relatives à la zone industrielle. Un droit de préemption est institué au profit de l’Etat sur les immeubles compris dans cette
+zone. Les modalités de son exercice sont celles fixées par les articles 10 à 12 de la loi générale sur les zones de développement industriel ou d’activités mixtes, du 13 décembre
+1984.(59)
+Zones d’activités mixtes
+
+7 Dans des périmètres déterminés, le Grand Conseil peut créer une zone à bâtir, répondant aux normes de l’une des 4 premières zones de construction, affectée à des besoins
 particuliers notamment dans le domaine des activités. Dans la mesure où cette zone prévoit une mixité d’activités, le plan de zone fixe la nature de celles-ci, leur implantation ou à
 défaut leur répartition par rapport aux possibilités constructives offertes par la zone. Un plan localisé de quartier, au sens de l’article 1 de la loi sur l’extension des voies de
-communication et l’aménagement des quartiers ou localités, du 9 mars 1929, ou un plan directeur, au sens de l’article 2 de la loi générale sur les zones de développement industriel, du
-13 décembre 1984, fixe les modalités d’aménagement de la zone.(17)
+communication et l’aménagement des quartiers ou localités, du 9 mars 1929, ou un plan directeur, au sens de l’article 2 de la loi générale sur les zones de développement industriel ou
+d’activités mixtes, du 13 décembre 1984, fixe les modalités d’aménagement de la zone.(59)
 
 Section 2(1) Zone agricole
 Art. 20(1) Zone agricole
@@ -394,9 +396,9 @@ portant sur des constructions et installations excédant les limites du dévelop
 par le Conseil d’Etat, d’un plan localisé agricole destiné à permettre l'édification de telles constructions et installations.(57)
 5 Saisi d'une demande d'autorisation de construire ayant pour objet la réalisation de constructions et installations excédant les limites d’un développement interne, au sens de l’article
 16a, alinéa 3, de la loi fédérale, le département(43) s’assure que cette requête répond sur le plan formel aux exigences légales et porte sur des périmètres désignés à cet effet par le
+
 plan directeur cantonal. Dans cette hypothèse et en cas de préavis favorable de la direction générale de l'agriculture (46), le département est tenu d’élaborer, dans les meilleurs délais
 suivant la réception de ce préavis, un projet de plan localisé agricole, lequel est mis à l’enquête publique sans tarder.(57)
-
 6 Lorsque la surface des constructions et installations projetées est égale ou supérieure à 5 000 m 2 , le plan visé à l’alinéa 5 règle le gabarit, la destination et l’implantation de ces
 constructions et installations, en dérogeant au besoin aux normes de la 5e zone.(57)
 7 L’adoption d’un plan localisé agricole suit la procédure prévue par les articles 1 et 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités,
@@ -481,9 +483,9 @@ b) si elle ne lèse aucun intérêt prépondérant, notamment du point de vue de
 agricole.
 Art. 27A(36) Changement d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation
 Les changements d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation sont autorisés en application de l'article 24a de la loi fédérale et aux conditions
+
 fixées par cette disposition.
 Art. 27B(36) Activités accessoires non agricoles hors de la zone à bâtir
-
 Les activités accessoires non agricoles hors de la zone à bâtir sont autorisées en application des articles 24b de la loi fédérale et 40 de l’ordonnance fédérale et aux conditions fixées
 par ces dispositions.
 Art. 27C(36) Constructions et installations existantes sises hors de la zone à bâtir et devenues non conformes à l’affectation de la zone
@@ -528,9 +530,9 @@ portant sur tout ou partie du même périmètre, en fonction notamment de l'éta
 cet objectif. L'article 5 de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, est applicable par analogie.(34)
 
 Chapitre VI(1) Zones de développement
-Art. 30(1) Zones de développement
+Art. 30(59) Zones de développement
 Les zones de développement sont régies, selon leur affectation, par la loi générale sur les zones de développement, du 29 juin 1957, et par la loi générale sur les zones de
-développement industriel, du 13 décembre 1984.
+développement industriel ou d’activités mixtes, du 13 décembre 1984.
 Art. 30A(11) Zone de développement affectée à l’équipement public
 1 Les biens-fonds compris dans les zones définies aux alinéas 1 à 4 de l’article 19 peuvent être inclus dans une zone de développement affectée à de l’équipement public, c’est-à-dire
 aux constructions, autres que du logement, nécessaires à la satisfaction des besoins d’équipement de l’Etat, des communes, d’établissements ou de fondations de droit public. Les
@@ -573,11 +575,11 @@ b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés d
 c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par elle ou, à défaut, d’acceptation de cette offre;
 d) sa décision de recourir, si les conditions légales sont réunies, à la procédure d’expropriation, conformément à la loi sur l’expropriation pour cause d’utilité publique, du 10 juin
 1933.
+
 Remboursement des frais
 
 6 Les droits d’enregistrement de l’acte, les émoluments du registre foncier, les honoraires de notaire relatifs à l’acte et les intérêts courus qui ont été payés par l’acquéreur évincé, par
 suite de l’exercice du droit de préemption, lui sont remboursés par le préempteur. A titre exceptionnel, le remboursement d’autres frais peut être pris en considération si l’équité l’exige.
-
 Intérêts courus
 
 7 Les intérêts courus sont calculés pour la période comprise entre le versement des fonds par l’acquéreur évincé et le paiement effectif du prix de vente par le préempteur, au taux
@@ -632,7 +634,7 @@ taxe.
 Art. 30M(51) Hypothèque légale
 1 Le paiement des taxes prévues au présent titre est garanti par une hypothèque légale. L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle
 garantit. Elle est en premier rang, en concours avec les autres hypothèques légales de droit public, et prime tout autre gage immobilier.
-2 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département (61), accompagnée du bordereau de taxation.
+2 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département (62), accompagnée du bordereau de taxation.
 3 L'hypothèque est radiée d'office au paiement complet de la taxe.
 Art. 30N(51) Recouvrement
 1 Les bordereaux définitifs relatifs au paiement des taxes, établis en application de l’article 30J, sont assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur
@@ -654,8 +656,8 @@ Art. 32(3) Plans de zones
 l’entrée en vigueur de la présente loi constituent les plans de zones annexés(a) à celle-ci au sens de l’article 12.
 2 A la 5 e zone résidentielle (5 e zone A) et à la 5 e zone agricole (5 e zone B) telles que définies par la loi originale sur les constructions et les installations diverses, du 25 mars 1961,
 correspondent dorénavant les périmètres désignés respectivement sous les vocables de 5e zone (art. 19, al. 3) et la zone agricole (art. 20).
-Art. 33(1) Plans communaux
 
+Art. 33(1) Plans communaux
 Le Conseil d’Etat est chargé, au fur et à mesure des besoins, d’établir et d’adopter des plans de détail montrant, à plus grand échelle, les limites exactes des zones figurant aux plans de
 zones pour l’ensemble du territoire cantonal.
 Art. 34(40) Recours contre les décisions du département
@@ -676,7 +678,7 @@ l’aménagement du territoire, à la protection de l’environnement ou à la p
 quartiers ou localités, du 9 mars 1929.
 Art. 35A(56) Demandes d'indemnité
 Les demandes d'indemnité pour expropriation matérielle au sens de l'article 30F peuvent être adressées au Tribunal administratif de première instance, siégeant dans la composition
-prévue par l’article 36 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933(60), dans un délai de 5 ans à dater de l'entrée en vigueur de la mesure d'aménagement
+prévue par l’article 36 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933(61), dans un délai de 5 ans à dater de l'entrée en vigueur de la mesure d'aménagement
 considérée. Une transaction judiciaire peut intervenir pendant la procédure à tous les stades de celle-ci.
 Art. 36(35) Dispositions transitoires
 Modification du 29 novembre 2002
@@ -878,9 +880,11 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 n.t. : 15/2;
 a. : 20/4 (d. : 20/5-8 >> 20/4-7)
 58. n.t. : 26/1
-59. n.t. : 12/4
-60. n.t. : rectification selon 7C/1, B 2 05 (35A)
-61. n.t. : rectification selon 7C/1, B 2 05 (2/4, 30M/2)
+59. n.t. : 13/1b, 19/6, 19/7, 30
+60. n.t. : 12/4
+61. n.t. : rectification selon 7C/1, B 2 05 (35A)
+62. n.t. : rectification selon 7C/1, B 2 05 (2/4, 30M/2)
+63. n.t. : rectification selon 7C/1, B 2 05 (11/5, 11/6)
 
 03.04.2009
 
@@ -907,13 +911,17 @@ a. : 20/4 (d. : 20/5-8 >> 20/4-7)
 07.11.2012
 
 16.03.2012
+22.03.2012
 11.05.2012
 15.05.2012
 03.09.2012
+04.03.2013
 
 12.05.2012
+28.08.2013
 28.07.2012
 15.05.2012
 03.09.2012
+04.03.2013
 
 Modifications et commentaire :
