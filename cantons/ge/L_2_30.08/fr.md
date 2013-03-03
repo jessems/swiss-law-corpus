@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.08"
 title: "Règlement de la commission consultative sur les questions énergétiques"
 lang: "fr"
-version: "2012-11-07"
-source: "https://www.lexfind.ch/tolv/178192/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/178193/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31680"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Art. 5 Présidence et secrétariat
 1 La commission est présidée par le conseiller d'Etat chargé du département chargé de l'énergie. (9)
 2 Elle désigne un vice-président, choisi parmi ses membres.
 3 Le délégué à l’énergie assiste aux séances avec voix consultative.
-4 Le service de l’énergie (6) assure le secrétariat de la commission. (3)
+4 L’office cantonal de l’énergie (10) assure le secrétariat de la commission. (3)
 Art. 6 Fonctionnement
 La commission se réunit aussi souvent que cela est nécessaire, mais au minimum 2 fois par an, sur convocation de son président.
 Art. 7 (7) Indemnité
@@ -76,6 +76,7 @@ Entrée en vigueur
 10.03.2010
 18.05.2010
 31.10.2012
+04.03.2013
 
 06.01.1994
 07.05.1998
@@ -86,6 +87,7 @@ Entrée en vigueur
 01.06.2010
 18.05.2010
 07.11.2012
+04.03.2013
 
 Modifications :
 1. n.t. : 1, 3, 5/1, 5/4
@@ -97,3 +99,4 @@ Modifications :
 7. n.t. : 5/1, 7; a. : 4/2, 4/3, 8
 8. n.t. : rectification selon 7C/1, B 2 05 (1, 3/a, 5/1)
 9. n.t. : 1, 3/a, 5/1
+10. n.t. : rectification selon 7C/1, B 2 05 (5/4)
