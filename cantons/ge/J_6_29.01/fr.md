@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 29.01"
 title: "Règlement sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour"
 lang: "fr"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/178569/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/178570/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31718"
 format: "pdf"
 ---
@@ -190,7 +190,7 @@ Art. 25 Composition
 1 La commission cantonale de la petite enfance est composée de 20 membres, soit : (5)
 a) de 2 représentants de l’Etat, à savoir :
 1° la directrice ou le directeur général de l’office de la jeunesse ou son représentant,
-2° la directrice ou le directeur du service pour la promotion de l’égalité entre homme et femme ou son représentant; (5)
+2° la directrice ou le directeur du bureau de la promotion de l’égalité entre femmes et hommes (8) ou son représentant; (5)
 b) de 3 représentants des communes, à savoir :
 1° 2 représentants de l’Association des communes genevoises,
 2° 1 représentant de la Ville de Genève;
@@ -263,14 +263,14 @@ ANNEXE(7)
 
 Contrat régissant le statut des personnes
 pratiquant l’accueil familial de jour
-Vu l'article 10, alinéa 9, de la loi sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour, du 14 novembre 2003 (ci-après : la loi),
+Tableau historiqueVu l'article 10, alinéa 9, de la loi sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour, du 14 novembre 2003 (ci-après : la loi),
 le Conseil d'Etat édicte le présent modèle de contrat applicable aux personnes pratiquant l'accueil familial de jour à titre dépendant.
 
 Chapitre I Champ d’application
-
 Art. 1 Accueillante familiale et employeur
-1 Est considérée comme accueillante familiale, la personne autorisée, au sens de la loi, soit celle qui, publiquement s'offre à accueillir régulièrement dans son cadre familial, à la
-journée et contre rémunération, des enfants de moins de 12 ans.
+
+1 Est considérée comme accueillante familialePour faciliter la lecture du document, le féminin est utilisé pour désigner les deux sexes. la personne autorisée, au sens de la loi, soit celle
+qui, publiquement s'offre à accueillir régulièrement dans son cadre familial, à la journée et contre rémunération, des enfants de moins de 12 ans.
 2 Pour pouvoir pratiquer l’accueil familial de jour au sens de la loi, l'accueillante familiale doit être au bénéfice d’une autorisation officielle du département de l’instruction publique, de la
 culture et du sport (ci-après : département). Cette autorisation est délivrée avec la spécification du nom de l’accueillante familiale et du nombre maximal d'enfants pouvant être accueillis
 simultanément au domicile de l'accueillante familiale.
@@ -350,8 +350,8 @@ salaire horaire. pour l’accueil d'enfants d'âge préscolaire et de …….. F
 horaire. pour l’accueil d'enfants d'âge scolaire. En sus, le montant du salaire comprend une indemnité afférente aux vacances correspondant à 10,64% de la rémunération horaire.
 2 L’employeur, sur la base de la convention de placement, définit le nombre d’heures fixes d’accueil journalier de l’enfant.
 3 Le salaire est versé mensuellement sur le compte de l’accueillante familiale, sauf pour l’indemnité afférente aux vacances qui est versée à l’issue des périodes de vacances
-
 proportionnellement à celle-ci.
+
 4 En cas de maladie ou d'absence de l'enfant, l'accueillante familiale reçoit le salaire horaire pendant les 30 premiers jours d'absence de l'enfant. Pendant l'absence de l'enfant,
 l'employeur peut proposer l'accueil d'un autre enfant durant les heures de travail correspondantes.
 5 Les heures supplémentaires effectuées en dehors de l'horaire d'accueil fixé dans l'annexe prévue par l'article 9, alinéa 4, font l'objet d'une majoration de 25%.
@@ -523,6 +523,10 @@ Entrée en vigueur
 18.05.2010
 01.09.2011
 
+04.03.2013
+
+04.03.2013
+
 Modifications :
 1. n.t.: rectification selon 7C/1, B 2 05 (25/1a 2°)
 2. n.t. : rectification selon 7C/1, B 2 05 (25/1c 1°)
@@ -534,3 +538,4 @@ a. : 24/2
 6. n.t. : rectification selon 7C/1, B 2 05 (2/1, 25/1c)
 7. n. : 13A, 30/5, annexe;
 n.t. : intitulé du règlement, cons., 1/a, chap. III, 10, 11, 12, 16, 25/1d 2°, 27/1a, 27/1b, 28/2d, 29/1
+8. n.t. : rectification selon 7C/1, B 2 05 (25/1a 2°)
