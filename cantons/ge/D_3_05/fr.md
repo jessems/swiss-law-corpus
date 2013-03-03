@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/170872/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/170876/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -1671,8 +1671,7 @@ dès sa notification et comme il est prévu aux articles 44 à 52 de la loi de p
 intéressée.
 3 Au cas où des renseignements ayant servi de base à la taxation d’autres contribuables sont fournis au Tribunal administratif de première instance (236), ils ne peuvent être
 communiqués au contribuable recourant.
-Art. 316 (226) Recours à la chambre administrative
-de la Cour de justice (236)
+Art. 316 (226) Recours à la chambre administrative de la Cour de justice (236)
 En cas de recours du contribuable ou de l’autorité de taxation à la chambre administrative de la Cour de justice (236) contre la décision du Tribunal administratif de première
 instance(236), les dispositions des articles 53 et 54 de la loi de procédure fiscale, du 4 octobre 2001, s’appliquent par analogie.
 Art. 317 (150) Remises
@@ -2011,8 +2010,8 @@ Art. 423 (209) Paiement de l’impôt
 1 L’impôt est payable en une fois par période annuelle, avant le 1 er janvier.
 2 Si les plaques de contrôle ou le permis de circulation sont délivrés en cours d’année, l’impôt est dû dès le jour de la délivrance et calculé jusqu’au 31 décembre.
 Art. 424 Dégrèvement
-Dès que les plaques de contrôle sont déposées en mains de l’office cantonal des automobiles et de la navigation (227), l’impôt cesse d’être dû et le montant correspondant à la période
-non courue est restitué au détenteur.
+Dès que les plaques de contrôle sont déposées en mains de l’office cantonal des véhicules (242), l’impôt cesse d’être dû et le montant correspondant à la période non courue est
+restitué au détenteur.
 Art. 425 Divisibilité
 1 L'impôt est divisible à raison de 1/365 par jour. (228) Toutefois, en cas de dégrèvement par suite de dépôt des plaques de contrôle, l’impôt effectivement perçu ne peut être inférieur
 au montant afférent à 30 jours. De même, il n’est pas accordé de dégrèvement d’un montant inférieur à celui de l’impôt dû pour 30 jours.
@@ -2032,8 +2031,8 @@ Pour les véhicules au bénéfice d’un permis de circulation à court terme, l
 Art. 429 (209) Non-paiement de l’impôt
 1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de
 5% est dû dès l’échéance du rappel.
-2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des automobiles et de la navigation (227) prononce le retrait des plaques et, au besoin, les fait saisir par la
-police, sans préjudice des sanctions pénales prévues par la loi.
+2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des véhicules (242) prononce le retrait des plaques et, au besoin, les fait saisir par la police, sans préjudice
+des sanctions pénales prévues par la loi.
 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du
 11 avril 1889.
 Art. 430 (209) Réclamation – Recours
@@ -2119,8 +2118,8 @@ Art. 435 (115) Exemption, réduction de l’impôt
 Art. 436 (209) Non-paiement de l’impôt
 1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de
 5% est dû dès l’échéance du rappel.
-2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des automobiles et de la navigation (227) prononce le retrait du permis de navigation et, au besoin, le fait
-saisir par la police, sans préjudice des sanctions pénales prévues par la loi.
+2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des véhicules (242) prononce le retrait du permis de navigation et, au besoin, le fait saisir par la police, sans
+préjudice des sanctions pénales prévues par la loi.
 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du
 11 avril 1889.
 Art. 437 (228)
@@ -2198,12 +2197,13 @@ L générale sur les contributions publiques
 
 09.11.1887 14.12.1887
 
-a. les modifications n° 1 à 51, qui sont antérieures à la parution de la première édition du recueil systématique, se réfèrent à une ancienne numérotation; leur énumé-ration
+a. les modifications n° 1 à 51, qui sont antérieures à la parution de la première édition du recueil systématique, se réfèrent à une ancienne numérotation; leur énumération
 n’est pas nécessairement exhaustive
 Modifications et commentaires :
 1. Collationnement et coordination de la loi générale sur les contributions publiques avec les autres lois d’impôts
 2. n.t. : titre I de la quatrième partie
-3. n.t. : titre X de la quatrième partie 455-457 (articles de l’annexe 1958 correspondant à ceux du ROLG 1922)
+3. n.t. : titre X de la quatrième partie 455-457
+(articles de l’annexe 1958 correspondant à ceux du ROLG 1922)
 4. n. : 14/2, 337bis;
 n.t. : 2, 4, 16, 21, 27-29, 31-32, 33, 37, 39, 44, 50-51, 65-66, 68, 73, 212, 256,
 331-332, 335, 344, 349-350, 351-352, 357;
@@ -2267,7 +2267,8 @@ n.t. : 11, 21/8°, 31-32, 33, 50
 chap. I du titre VI de la quatrième partie, 412, 413, chap. IV du titre VI de la quatrième partie, 430;
 a. : chap. II-III du titre VI de la quatrième partie, titre X de la quatrième partie
 (articles de l’annexe 1958 correspondant à ceux du ROLG 1954)
-37. n.t. : titre II de la quatrième partie, 379-385 (articles de l’annexe 1958 correspondant à ceux du ROLG 1954)
+37. n.t. : titre II de la quatrième partie, 379-385
+(articles de l’annexe 1958 correspondant à ceux du ROLG 1954)
 38. n. : 21/14°-15°, 21bis/5°-7°, 32ter,
 36/5°-6°;
 n.t. : 19, 21/8°, 21/11°, 21bis/2°, 31-32, 32bis, 50, 73, 74, 377/c
@@ -2285,9 +2286,6 @@ a. : 394/2
 (article de l’annexe 1958 correspondant à celui du ROLG 1958)
 47. n.t. : 386 in fine
 (article de l’annexe 1958 correspondant à celui du ROLG 1958)
-48. n. : (d. : 355/2 >> 355/3) 355/2, 372;
-n.t. : 111/1d
-Création du RSG
 
 13.05.1908 24.06.1908
 29.05.1912 01.01.1913
@@ -2344,8 +2342,11 @@ Création du RSG
 16.05.1958 23.05.1958
 28.06.1958 08.08.1958
 15.11.1958 28.12.1958
-15.11.1958 01.04.1959
 
+48. n. : (d. : 355/2 >> 355/3) 355/2, 372;
+15.11.1958 01.04.1959
+n.t. : 111/1d
+Création du RSG
 49. n. : 424; n.t. : 423/1
 23.12.1958 01.01.1959
 (articles de l’annexe 1958 correspondant à ceux du ROLG 1958)
@@ -2462,10 +2463,9 @@ d.t. : 310/1, 301/4d
 20.11.1970 —
 93. n. : 21/t; n.t. : 21/h, 21/n-p, 30, 31/1, 32/2
 18.12.1970 01.01.1971
-94. d.t. : 310/1 devenu sans objet
+94. d.t. : 310/1 devenu sans objet (cf. modification n° 90)
 —
 01.01.1972
-(cf. modification n° 90)
 95. n. : 347/3-4, 416/3;
 04.02.1972 01.01.1972
 n.t. : 10A, 21/h, 21/k, 21/n-p, 21/t, 30, 31/1, 32/2, 347/2, 415/1-2, 416/2, 417, 418/2-3, 418/5, 419, 420/2, 421-422;
@@ -2478,8 +2478,8 @@ a. : 85/2 (d. : 85/3 >> 85/2)
 04.02.1972 01.01.1973
 n.t. : 21/n-p, 21/t, 30A, 31/1, 32/2;
 a. : 426
-b. ad titre III de la première partie : les articles 92 à 265 et 285 ne s’appliquent ni aux droits de succession selon l’article 74 de la loi sur les droits de succession
-(D 3 25), ni aux droits d’enregistrement selon l’article 186 de la loi sur les droits d’enregistrement (D 3 30)
+b. ad titre III de la première partie : les articles 92 à 265 et 285 ne s’appliquent ni aux droits de succession selon l’article 74 de la loi sur les droits de succession (D 3 25), ni
+aux droits d’enregistrement selon l’article 186 de la loi sur les droits d’enregistrement (D 3 30)
 98. a. : 111/h
 01.12.1972 01.01.1973
 99. n.t. : 21A/a, 347/2
@@ -2490,18 +2490,14 @@ b. ad titre III de la première partie : les articles 92 à 265 et 285 ne s’ap
 15.02.1974 01.01.1974
 n.t. : 293/B phr.1, 295A, 296;
 d.t. : 293/B phr.1, 295/2
+
 102. n. : 10A/4, (d. : 17/3-5 >> 17/4-6) 17/3, 48A/a-b, 48A/c 2°, 48A/d;
-25.10.1974 01.01.1975
 n.t. : 17/1, 21/f, 32B/2b, 48/a-b, 48/d-e, section 1 du chap. II du titre I de la première partie, 60, 64, 66/a, 66/f, 67-68, 73, 80/2, 88/1, 415/3;
 a. : 19 (d. : 18A >> 19), 74;
 n. : 48A/c 1°;
 n.t. : 20, 48/c
 
 103. n.t. : 21/q, 21A/b; a. : 377/e
-
-01.01.1976
-21.02.1975 01.01.1975
-
 104. n. : 360/3; n.t. : 84/a, 86/1; a. : 81/3
 105. n.t. : 75/1e-f
 106. n.t. : 326/1, 331, 332
@@ -2509,17 +2505,25 @@ n.t. : 20, 48/c
 108. n. : 362/4;
 n.t. : 321 (note), 321/2-3, 331/1, 337,
 360/3, 362/1, 363/1, 366, 370/2
+
+25.10.1974 01.01.1975
+
+01.01.1976
+21.02.1975 01.01.1975
+21.02.1975 01.03.1975
+08.10.1976 20.11.1976
+29.09.1977 19.11.1977
+10.11.1978 01.07.1978
+10.11.1978 01.01.1979
+
 109. n.t. : 45; a. : 45/a-l
-110. d.t. : 301/4d devenu sans objet
-(cf. modification n° 90)
+110. d.t. : 301/4d devenu sans objet (cf. modification n° 90)
 111. d.t. : 293/B phr. 1, 295/2 devenus sans objet (cf. modification n° 101)
 112. n. : 2A; n.t. : 2/1c 2°, 11; a. : 2/2
 113. n.t. : 21/t
 114. n.t. : 21/l-m, 66A
-115. n. : titre VII de la quatrième partie,
-chap. I-II du titre VII de la quatrième partie (432-433, 433A, 434-437, 437A)
-116. d.t. : 434/b 2° devenu sans objet
-(cf. modification n° 115)
+115. n. : titre VII de la quatrième partie, chap. I-II du titre VII de la quatrième partie (432-433, 433A, 434-437, 437A)
+116. d.t. : 434/b 2° devenu sans objet (cf. modification n° 115)
 117. n. : 66/i; n.t. : 68/c; a. : 66/a 2°
 118. n.t. : 23/a
 119. n. : (d. : 89/5 >> 89/6) 89/5
@@ -2571,6 +2575,27 @@ d.t. : 21A/e
 n.t. : titre II de la première partie, 53/1, 80-86, 86A, 87
 156. n.t. : 18/b, 76/2, 399/4
 157. n.t. : 198/r, 220/1, 359/3
+
+09.03.1979 01.01.1979
+—
+01.01.1980
+—
+01.01.1980
+11.10.1979 01.01.1980
+11.10.1979 01.01.1980
+08.11.1979 01.01.1980
+06.12.1979 01.01.1980
+—
+01.01.1981
+18.09.1980 01.01.1981
+18.09.1980 01.01.1981
+18.09.1980 01.01.1981
+18.09.1980 01.01.1981
+18.09.1980 01.01.1981
+19.09.1980 01.01.1981
+13.11.1980 01.01.1981
+18.12.1980 01.01.1981
+
 158. n. : 32/2; n.t. : 31/2, 31/3a-b, 31/3d, 33A
 159. n. : 409;
 n.t. : 293C, 377/d, 401/1, 404, 405/1, 405/4, 408, 444/3, 446/4, 447-449, 450/1, 452;
@@ -2592,40 +2617,10 @@ a. : 401, 412
 167. n.t. : 455-456
 168. n. : 300A; n.t. : 14A, 65A
 169. n. : 17/7; n.t. : 17/3, 17/6, 89/5; a. : 89/3
-170. n.t. : 4, 4A
-171. n. : titre XI de la quatrième partie, 458
-172. n.t. : 347/2 phr. 3
-173. n.t. : 21/e
-174. n.t. : 16/2e, 21/f, 31A/1
-175. n.t. : 353/1
 
-21.02.1975 01.03.1975
-08.10.1976 20.11.1976
-29.09.1977 19.11.1977
-10.11.1978 01.07.1978
-10.11.1978 01.01.1979
+05.06.1987 01.01.1988
+12.11.1987 01.01.1988
 
-09.03.1979 01.01.1979
-—
-01.01.1980
-—
-01.01.1980
-11.10.1979 01.01.1980
-11.10.1979 01.01.1980
-08.11.1979 01.01.1980
-06.12.1979 01.01.1980
-—
-
-01.01.1981
-
-18.09.1980 01.01.1981
-18.09.1980 01.01.1981
-18.09.1980 01.01.1981
-18.09.1980 01.01.1981
-18.09.1980 01.01.1981
-19.09.1980 01.01.1981
-13.11.1980 01.01.1981
-18.12.1980 01.01.1981
 12.02.1981 01.04.1981
 07.05.1981 01.01.1982
 09.04.1981 01.01.1982
@@ -2664,8 +2659,6 @@ a. : 401, 412
 13.11.1986 01.01.1987
 10.04.1987 13.06.1987
 10.04.1987 01.08.1987
-05.06.1987 01.01.1988
-12.11.1987 01.01.1988
 
 17.03.1988 01.01.1989
 06.05.1988 01.01.1989
@@ -2678,13 +2671,13 @@ a. : 401, 412
 25.01.1990 01.08.1990
 13.09.1990 01.01.1991
 09.11.1990 01.01.1991
-28.11.1991 01.01.1992
-19.12.1991 01.01.1992
-18.09.1992 01.01.1993
-02.10.1992 01.01.1993
-15.10.1992 01.01.1993
-15.10.1992 01.01.1994
 
+170. n.t. : 4, 4A
+171. n. : titre XI de la quatrième partie, 458
+172. n.t. : 347/2 phr. 3
+173. n.t. : 21/e
+174. n.t. : 16/2e, 21/f, 31A/1
+175. n.t. : 353/1
 176. n. : 33A
 177. n. : 10B
 178. n.t. : 347/2 premier paragraphe, 347/2i, 347/3
@@ -2714,15 +2707,6 @@ annexe A (art. 32A), annexe B (art. 32B), annexe C (art. 33);
 n.t. : 31A, 32, 32A-32B, 33
 192. n.t. : 347/2 premier paragraphe, 347/3, 354/3;
 n. : 347/2j-k
-
-18.12.1992 01.01.1993
-14.01.1993 13.03.1993
-11.03.1993 01.07.1993
-29.04.1993 01.01.1994
-24.06.1993 01.01.1994
-24.06.1993 01.01.1994
-16.09.1993 01.01.1994
-
 193. n. : 457/d; n.t. : 87/2, 91A, 457/b-c
 194. n.t. : 50/1b
 195. n. : 347/2l;
@@ -2767,12 +2751,7 @@ a. : 134/3, 451
 222. n.t. : 416/2, 416/3
 223. n.t. : 289
 224. n.t. : 76/1
-225. n.t. :76/5, 86A/1, 86A/4, 310/3a, 317/4 318C, titre VI de la 3 e partie, 372/2, 409;
-
-16.12.1994 01.01.1995
-14.12.1995 01.01.1996
-01.03.1996 01.01.1997
-
+225. n.t. : 76/5, 86A/1, 86A/4, 310/3a, 317/4 318C, titre VI de la 3 e partie, 372/2, 409;
 a. : 86A/5, 261/4, 265/2, 350, 360, 361, 362, 363, 363A, 364, 365, 366, 367, 367A, 371, 371A, 371B
 226. n.t. : 303/2, 310C, 315, 316, 430/2, 437A/2;
 a. : 219/2
@@ -2789,10 +2768,20 @@ n.t. : 76/2, 82/5, 310C phr. 1, 374/2, 377/c
 n.t. : 312/6
 235. n.t. : 175/b, 198/r, 212/3, 220/1, 276/h;
 a. : 189
-236. n.t. : rectification selon 7C/1, B 2 05 (303/2, 315 (note), 315/1, 315/2, 315/3, 316 (note), 316, 430/2, 437A/2)
-237. n.t. : titre IV de la 4 e partie, 391, 392, 393, 394, 395, 396;
-a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e partie, 398, 399
 
+28.11.1991 01.01.1992
+19.12.1991 01.01.1992
+18.09.1992 01.01.1993
+02.10.1992 01.01.1993
+15.10.1992 01.01.1993
+15.10.1992 01.01.1994
+18.12.1992 01.01.1993
+14.01.1993 13.03.1993
+11.03.1993 01.07.1993
+29.04.1993 01.01.1994
+24.06.1993 01.01.1994
+24.06.1993 01.01.1994
+16.09.1993 01.01.1994
 17.11.1993 01.01.1994
 28.04.1994 25.06.1994
 
@@ -2807,7 +2796,9 @@ a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e p
 23.09.1994 01.01.1995
 
 18.11.1994 04.03.1995
-
+16.12.1994 01.01.1995
+14.12.1995 01.01.1996
+01.03.1996 01.01.1997
 01.03.1996 01.01.1997
 29.05.1997 01.01.1998
 18.12.1997 07.02.1998
@@ -2852,18 +2843,25 @@ a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e p
 18.05.2010 18.05.2010
 02.07.2010 31.08.2010
 28.11.2010 01.01.2011
+
+236. n.t. : rectification selon 7C/1, B 2 05 (303/2, 315 (note), 315/1, 315/2, 315/3, 316 (note), 316, 430/2, 437A/2)
+237. n.t. : titre IV de la 4 e partie, 391, 392, 393, 394, 395, 396;
+
 01.01.2011 01.01.2011
 27.11.2011 01.01.2012
 
+a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e partie, 398, 399
 238. n.t. : 304/3b;
+a. : titre IX de la 4 e partie, 443, 444, 445, 448, 450, 452
 
 27.11.2011 01.01.2013
 
-a. : titre IX de la 4 e partie, 443, 444, 445, 448, 450, 452
 239. n.t. : rectification selon 7C/1, B 2 05 (265, 377/d)
 240. n.t. : rectification selon 7C/1, B 2 05 (266, 404)
 241. n.t. : 175/b, 197/h, 198/j, 198/k, 198/r, 212/3, 221/1, 227/1
+242. n.t. : rectification selon 7C/1, B 2 05 (424, 429/2, 436/2)
 
 21.02.2012 21.02.2012
 03.09.2012 03.09.2012
 11.10.2012 01.01.2013
+04.03.2013 04.03.2013
