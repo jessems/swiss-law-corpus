@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 2 05.01"
 title: "Règlement d’exécution de la loi d’application des dispositions fédérales en matière de protection civile"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/171281/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/171282/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31021"
 format: "pdf"
 ---
@@ -27,13 +27,13 @@ arrête :
 
 Chapitre I Autorités
 Art. 1 Département compétent
-L'application de la législation sur la protection civile est du ressort du département de la sécurité (3) (ci-après : département) chargé du service de la sécurité civile (2) (ci-après : la
-sécurité civile) qui exerce les compétences en la matière.
+L'application de la législation sur la protection civile est du ressort du département de la sécurité (3) (ci-après : département) chargé de l’office cantonal de la protection de la population
+et des affaires militaires(4) (ci‑après : l’office cantonal (4)) qui exerce les compétences en la matière.
 Art. 2 Prescriptions en matière de protection civile
-La sécurité civile édicte, après approbation du chef du département, des prescriptions d’ordre technique, organisationnel et administratif en matière de protection civile et en contrôle
+L’office cantonal (4) édicte, après approbation du chef du département, des prescriptions d’ordre technique, organisationnel et administratif en matière de protection civile et en contrôle
 l’application.
-Art. 3 Tâches de la sécurité civile
-La sécurité civile est notamment responsable des tâches suivantes :
+Art. 3 Tâches de l’office cantonal (4)
+L’office cantonal (4) est notamment responsable des tâches suivantes :
 a) planification cantonale de la protection civile;
 b) constitution de l’organisation cantonale de protection civile;
 c) instruction de base, instruction complémentaire pour spécialistes, instruction des cadres, perfectionnement des cadres et des spécialistes des organisations de protection
@@ -102,21 +102,21 @@ d) secrétariat de l’organisation régionale ou communale de protection civile
 
 Chapitre III Personnel
 Art. 11 Affectation et répartition
-1 La sécurité civile est compétente pour affecter les astreints au personnel de réserve.
-2 A l’issue de la formation de base, la sécurité civile affecte les astreints dans une organisation de protection civile.
+1 L’office cantonal(4) est compétent pour affecter les astreints au personnel de réserve.
+2 A l’issue de la formation de base, l’office cantonal (4) affecte les astreints dans une organisation de protection civile.
 3 Les organisations de protection civile procèdent à la répartition de leur personnel respectif, conformément aux effectifs réglementaires.
 Art. 12 Nominations
 1 Le chef du département nomme les cadres de l’organisation cantonale de protection civile, sur proposition du chef cantonal.
 2 Les autorités communales et les directions des établissements d'importance stratégique nomment les cadres de leur organisation de protection civile, sur proposition du commandant
 de l’organisation concernée.
-3 Demeurent réservées les compétences de nomination attribuées aux commandants de la protection civile par l'article 1, alinéa 4, de l'ordonnance sur les fonctions, les grades et la
-solde dans la protection civile, du 9 décembre 2003.
+3 Demeurent réservées les compétences de nomination attribuées aux commandants de la protection civile par l'article 1, alinéa 4, de l'ordonnance fédérale sur les fonctions, les
+grades et la solde dans la protection civile, du 9 décembre 2003.
 4 Les nominations interviennent lorsque les intéressés remplissent les conditions requises, selon les prescriptions fédérales et cantonales.
 Art. 13 Libération, exclusion, réintégration
 1 Les organisations de protection civile procèdent à la libération ordinaire du service.
-2 La sécurité civile statue sur les libérations anticipées, les exclusions et les réintégrations.
+2 L’office cantonal(4) statue sur les libérations anticipées, les exclusions et les réintégrations.
 Art. 14 Volontariat
-1 La sécurité civile statue sur les demandes d’admission et de libération du service volontaire.
+1 L’office cantonal(4) statue sur les demandes d’admission et de libération du service volontaire.
 2 Le personnel volontaire est libéré au plus tard à l’âge de 65 ans.
 Art. 15 Fonctionnaires
 Les fonctionnaires cantonaux et communaux qui exercent une fonction de protection civile dans le cadre de leur profession gardent le statut de milicien.
@@ -131,52 +131,52 @@ Chapitre V Matériel
 Art. 18 Matériel cantonal standardisé
 Le matériel cantonal standardisé comporte des équipements personnels, du matériel d’intervention, des installations et des véhicules.
 Art. 19 Groupe technique
-1 Le groupe technique prévu par l’article 17 de la loi cantonale est composé de 2 représentants de la sécurité civile, 2 représentants des organisations régionales et communales de
+1 Le groupe technique prévu par l’article 17 de la loi cantonale est composé de 2 représentants de l’office cantonal (4), 2 représentants des organisations régionales et communales de
 protection civile, désignés par l'Association genevoise des organisations de protection civile, et 2 représentants des communes genevoises, désignés par l'Association des communes
 genevoises. Il peut s’adjoindre, en cas de besoin, le concours d’experts.
-2 Il est présidé par l’un des représentants de la sécurité civile.
-3 La sécurité civile assure le secrétariat.
+2 Il est présidé par l’un des représentants de l’office cantonal (4).
+3 L’office cantonal(4) assure le secrétariat.
 Art. 20 Rôle
 1 Le groupe technique formule à l’intention du département des propositions en matière de matériel cantonal standardisé.
 2 Il émet également des avis sur les propositions qui lui sont adressées.
 Art. 21 Acquisition et répartition du matériel standardisé
-La sécurité civile assure l’acquisition du matériel cantonal standardisé et de pièces détachées. Elle en assure la répartition entre les organisations de protection civile.
+L’office cantonal (4) assure l’acquisition du matériel cantonal standardisé et de pièces détachées. Il en assure la répartition entre les organisations de protection civile.
 Art. 22 Inventaire et entretien du matériel
-1 La sécurité civile et les organisations de protection civile tiennent à jour l’inventaire et assurent l'entretien de leur matériel, équipements et véhicules respectifs.
-2 La sécurité civile effectue un contrôle des inventaires et de l’entretien du matériel, des équipements et des véhicules des organisations de protection civile.
+1 L’office cantonal(4) et les organisations de protection civile tiennent à jour l’inventaire et assurent l'entretien de leur matériel, équipements et véhicules respectifs.
+2 L’office cantonal(4) effectue un contrôle des inventaires et de l’entretien du matériel, des équipements et des véhicules des organisations de protection civile.
 
 Chapitre VI Ouvrages de protection
 Art. 23 Mesures de gestion
-La sécurité civile est responsable de l'application des mesures de gestion en matière d'abris et de constructions protégées.
+L’office cantonal (4) est responsable de l'application des mesures de gestion en matière d'abris et de constructions protégées.
 Art. 24 Dossier en vue du dépôt de la requête en autorisation de construire
-1 Deux exemplaires des plans (à l’échelle 1:100 ou 1:50) de tous les projets de construction doivent être soumis à l’approbation de la sécurité civile.
-2 Un de ces plans visés par la sécurité civile doit être joint à la requête en autorisation de construire.
+1 Deux exemplaires des plans (à l’échelle 1:100 ou 1:50) de tous les projets de construction doivent être soumis à l’approbation de l’office cantonal (4).
+2 Un de ces plans visés par l’office cantonal (4) doit être joint à la requête en autorisation de construire.
 Art. 25 Décision en matière d’obligation de construire un abri
-La décision concernant la construction d’un abri ou le versement d’une contribution de remplacement est notifiée au propriétaire par la sécurité civile dès l’approbation des plans.
+La décision concernant la construction d’un abri ou le versement d’une contribution de remplacement est notifiée au propriétaire par l’office cantonal (4) dès l’approbation des plans.
 Art. 26 Contributions de remplacement
-1 Les contributions de remplacement sont versées à un fonds géré par la sécurité civile, dont l’emploi est déterminé par la législation fédérale.
+1 Les contributions de remplacement sont versées à un fonds géré par l’office cantonal (4), dont l’emploi est déterminé par la législation fédérale.
 2 La facture de la contribution de remplacement est envoyée au propriétaire dès l’ouverture du chantier.
 Art. 27 Documents utiles avant l'ouverture d'un chantier
-Avant l’ouverture d’un chantier ayant pour objet la réalisation d’un bâtiment comportant un abri, les documents requis doivent être adressés à la sécurité civile.
+Avant l’ouverture d’un chantier ayant pour objet la réalisation d’un bâtiment comportant un abri, les documents requis doivent être adressés à l’office cantonal (4).
 Art. 28 Sûreté
-1 Les propriétaires d’abris communs qui doivent verser une sûreté, conformément à l’article 19, alinéa 3, de l’ordonnance sur la protection civile, du 5 décembre 2003, peuvent le faire
-sous forme de garantie bancaire dès l’ouverture du chantier.
+1 Les propriétaires d’abris communs qui doivent verser une sûreté, conformément à l’article 19, alinéa 3, de l’ordonnance fédérale sur la protection civile, du 5 décembre 2003, peuvent
+le faire sous forme de garantie bancaire dès l’ouverture du chantier.
 2 La date de la requête en autorisation de construire détermine le montant de la sûreté.
-3 Les sûretés sont libérées dès que la sécurité civile a constaté la conformité de l’abri.
+3 Les sûretés sont libérées dès que l’office cantonal (4) a constaté la conformité de l’abri.
 4 En cas de non-conformité dans les 3 ans suivant l’ouverture du chantier, les sûretés sont acquises à la commune. Si l’abri n’est pas exécuté dans le même délai ou si la mise en
 conformité entraîne des frais disproportionnés, les sûretés sont également acquises à la commune et déduites du montant de la contribution de remplacement.
 Art. 29 Annonce de l’ouverture du chantier
-La sécurité civile est informée de l’ouverture d’un chantier par le département compétent.
+L’office cantonal (4) est informé de l’ouverture d’un chantier par le département compétent.
 Art. 30 Conformité de l’abri
-1 Le propriétaire de l’abri doit annoncer à la sécurité civile la fin des travaux. Une copie de la facture de l’équipement de l’abri doit lui être transmise.
-2 En cas de défauts, la sécurité civile procède conformément aux articles 19 et 20 de la loi cantonale.
+1 Le propriétaire de l’abri doit annoncer à l’office cantonal (4) la fin des travaux. Une copie de la facture de l’équipement de l’abri doit lui être transmise.
+2 En cas de défauts, l’office cantonal (4) procède conformément aux articles 19 et 20 de la loi cantonale.
 Art. 31 Contrôle
 1 Les personnes chargées du contrôle des mesures prescrites sont autorisées à pénétrer dans les bâtiments et locaux concernés.
-2 Tout premier contrôle est gratuit. Un émolument de 150 F à 300 F sera perçu pour tout contrôle supplémentaire effectué par la sécurité civile et rendu nécessaire par suite d’une
-carence du propriétaire.
+2 Tout premier contrôle est gratuit. Un émolument de 150 F à 300 F sera perçu pour tout contrôle supplémentaire effectué par l’office cantonal (4) et rendu nécessaire par suite d’une
 
+carence du propriétaire.
 Art. 32 Désaffectation
-La sécurité civile statue sur les demandes de désaffectation d’abris privés et publics.
+L’office cantonal (4) statue sur les demandes de désaffectation d’abris privés et publics.
 
 Chapitre VII Dispositions financières
 Art. 33 Montant des contributions de remplacement
@@ -217,9 +217,11 @@ G 2 05.01
 
 R d’exécution de la loi d’application des dispositions fédérales en matière de protection civile
 
-Date d'adoption
+Date
+d'adoption
 
-Entrée en vigueur
+Entrée en
+vigueur
 
 26.08.2009
 
@@ -228,12 +230,16 @@ Entrée en vigueur
 18.05.2010
 31.08.2010
 03.09.2012
+04.03.2013
 
 18.05.2010
 31.08.2010
 03.09.2012
+04.03.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (1)
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
+4. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 3 (note), 3 phr. 1, 11/1, 11/2, 13/2, 14/1, 19/1, 19/2, 19/3, 21, 22/1, 22/2, 23, 24/1, 24/2, 25, 26/1, 27, 28/3, 29, 30/1,
+30/2, 31/2, 32)
