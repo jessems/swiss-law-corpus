@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.01"
 title: "Règlement sur l’organisation et le personnel de la prison"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/176211/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/176212/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31492"
 format: "pdf"
 ---
@@ -67,11 +67,11 @@ Art. 5 Personnel administratif
 décembre 1997, et à son règlement d'application, du 24 février 1999.(4)
 2 Sont réservés les articles 1 à 5 de la loi et les articles 8 et 9 du présent règlement.
 Art. 6 Ordres de service
-1 Les ordres de service sont transmis au directeur de l'office cantonal de la détention. (14)
+1 Les ordres de service sont transmis au directeur général de l'office cantonal de la détention. (14)
 2 La direction l’informe régulièrement des modifications importantes apportées à la marche du service.
 Art. 7 (14) Rapport d’entrées et de sorties
-Un rapport sur les entrées, sorties et transferts des détenus est adressé chaque jour au département de la sécurité (ci-après : département), au directeur de l'office pénitentiaire, au
-chef de la police et au Ministère public.
+Un rapport sur les entrées, sorties et transferts des détenus est adressé chaque jour au département de la sécurité (ci-après : département), au directeur général de l'office cantonal de
+la détention (16), au chef de la police et au Ministère public.
 
 Chapitre II Dispositions applicables à l’ensemble du personnel
 Art. 8 Comportement à l’égard des détenus
@@ -246,6 +246,7 @@ Entrée en vigueur
 03.09.2012
 19.12.2012
 30.01.2013
+04.03.2013
 
 18.05.2010
 03.06.2010
@@ -254,6 +255,7 @@ Entrée en vigueur
 03.09.2012
 01.01.2013
 01.01.2012
+04.03.2013
 
 Modifications :
 1. n.t. : 5/1, 29/d
@@ -273,3 +275,4 @@ a. : 29/c (d. : 29/d >> 29/c)
 13. n.t. : rectification selon 7C/1, B 2 05 (7, 29A/1)
 14. n.t. : 1, 2/1c, 6/1, 7
 15. n.t. : 28B
+16. n.t. : rectification selon 7C/1, B 2 05 (7)
