@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 49.01"
 title: "Règlement d'exécution de la loi sur la prostitution"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/179708/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/179709/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31853"
 format: "pdf"
 ---
@@ -131,9 +131,9 @@ Art. 15 Autorités compétentes et associations
 1 Le département veille à ce que les différentes autorités compétentes collaborent entre elles et avec les associations dont le but est de venir en aide aux personnes qui exercent la
 prostitution.
 2 Il organise une ou deux fois par année, selon les besoins, une réunion pluridisciplinaire sur la prostitution, à laquelle il associe les représentants de ses propres services concernés
-(secrétariat général, brigade des mœurs, office cantonal de la population et office des droits humains), les représentants du département de la solidarité et de l'emploi (office cantonal
-de l'inspection et des relations du travail et direction générale de l'action sociale), les représentants du département des affaires régionales, de l'économie et de la santé (direction
-générale de la santé et médecin cantonal), ainsi que les représentants des associations visées à l'alinéa 1.
+(secrétariat général, brigade des mœurs et office cantonal de la population)(3), les représentants du département de la solidarité et de l'emploi (office cantonal de l'inspection et des
+relations du travail et direction générale de l'action sociale), les représentants du département des affaires régionales, de l'économie et de la santé (direction générale de la santé et
+médecin cantonal), ainsi que les représentants des associations visées à l'alinéa 1.
 3 Si nécessaire, il peut faire appel à d'autres services, voire à des personnes extérieures, pour l'étude de questions particulières .
 
 Chapitre VII Dispositions finales et transitoires
@@ -160,10 +160,13 @@ Entrée en vigueur
 
 29.06.2011
 03.09.2012
+04.03.2013
 
 07.07.2011
 03.09.2012
+04.03.2013
 
 Modifications :
 1. a. : 9/2e, 12/2e
 2. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
+3. n.t. : rectification selon 7C/1, B 2 05 (15/2)
