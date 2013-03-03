@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.78"
 title: "Règlement des formations professionnelles commerciales à l'école de commerce de Genève"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/173317/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/173318/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31229"
 format: "pdf"
 ---
@@ -95,8 +95,8 @@ Art. 7 Admission dans les classes du 10 e degré pour les élèves qui ne sont p
 non francophones. (1)
 Art. 8 Admission dans les classes des 11 e et 12 e degrés de l’école de commerce
 Pour être admis dans les classes des 11 e et 12e degrés d'un établissement de l’école de commerce, l’élève qui n'y a pas accompli l'année précédente doit réussir des examens
-d'admission dans les disciplines définies par le règlement interne, sauf s'il provient d'une école de même type reconnue par l’office fédéral de la formation professionnelle et de la
-technologie, et s’il est promu au degré supérieur.
+d'admission dans les disciplines définies par le règlement interne, sauf s'il provient d'une école de même type reconnue par le Secrétariat d’Etat à la formation, à la recherche et à
+l’innovation(5), et s’il est promu au degré supérieur.
 
 Art. 9 Admission d’élèves suisses de retour de l’étranger
 Les directions peuvent accorder des dispenses pour les examens d’admission aux élèves suisses rentrés de l'étranger s'ils possèdent les connaissances suffisantes pour suivre
@@ -113,7 +113,7 @@ anglais;
 gestion d’entreprise;
 bureautique;
 histoire;
-éducation civique ;
+éducation civique;
 géographie;
 droit;
 sciences naturelles;
@@ -121,7 +121,7 @@ mathématiques;
 éducation physique.
 2 Le choix de l'italien est subordonné aux contraintes d'effectifs inhérentes à l'ouverture de cours. (1)
 Art. 12 Notes
-1 Toutes les disciplines d’enseignement font l’objet d’une évaluation fondée sur l’échelle fédérale de notes définie dans le règlement de l’enseignement secondaire.
+1 Toutes les disciplines d’enseignement font l’objet d’une évaluation fondée sur l’échelle fédérale de notes définie dans le règlement de l’enseignement secondaire, du 14 octobre 1998.
 2 L’année scolaire étant divisée en périodes, la note pour une période d’enseignement est établie au dixième et représente une moyenne des travaux effectués durant cette période.
 3 Pour chaque discipline d’enseignement, la note annuelle est la moyenne arithmétique, établie au dixième, des notes des périodes d’enseignement de cette discipline.
 4 La moyenne générale est la moyenne arithmétique, établie au dixième, de l’ensemble des notes annuelles.
@@ -278,10 +278,12 @@ Entrée en vigueur
 23.03.2005
 17.03.2008
 18.05.2010
+04.03.2013
 
 02.04.2005
 01.04.2008
 18.05.2010
+04.03.2013
 
 Modifications :
 1. n. : 11/2;
@@ -290,3 +292,4 @@ a. : 4/3, titre VII, 36-41
 2. n.t. : 3/4, 30-31
 3. n.t. : 1°cons., 2°cons., 12°cons.
 4. n.t. : rectification selon 7C/1, B 2 05 (6)
+5. n.t. : rectification selon 7C/1, B 2 05 (8)
