@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05"
 title: "Loi sur le notariat"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/178109/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/178110/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31674"
 format: "pdf"
 ---
@@ -145,7 +145,8 @@ Art. 29(10) Remplacement d’un notaire
 Quand, par suite de décès, de démission ou pour tout autre motif, un notaire cesse de remplir ses fonctions, le département, après avoir pris l'avis dudit notaire ou de ses ayants droit,
 désigne un autre notaire pour la garde de ses minutes et répertoires.
 Art. 30 Dépôt aux archives
-Les gardiens des minutaires doivent les déposer aux Archives d’Etat 50 ans après la cessation des fonctions du notaire, auteur des minutes, contre décharge donnée par l’archiviste.
+Les gardiens des minutaires doivent les déposer aux Archives d’Etat de Genève (16) 50 ans après la cessation des fonctions du notaire, auteur des minutes, contre décharge donnée
+par l’archiviste.
 Art. 31 Répertoire des dispositions de dernière volonté
 Chaque notaire doit avoir un répertoire alphabétique constamment tenu à jour des testaments publics et pactes successoraux qu’il a reçus, ainsi que des testaments olographes dont le
 dépôt lui a été confié; dès que le décès d’un testateur vient à sa connaissance, il doit sans retard informer le juge de paix de l’existence du testament et, le cas échéant, du pacte
@@ -176,8 +177,8 @@ Commission en matière d’émoluments et d’honoraires
 3 Tout différend relatif aux émoluments et honoraires peut faire l’objet, sur requête de la partie la plus diligente, d’une tentative de règlement amiable et d’un préavis par une
 commission. (13)
 4 Cette commission, dont le secrétariat est assuré par le département, est composée de 3 membres de formation juridique, dont un notaire, et de 3 suppléants répondant aux qualités
-du membre qu’ils suppléent, nommés par le Conseil d’Etat pour une période de 6 ans, après consultation des organisations professionnelles de notaires.(13)
 
+du membre qu’ils suppléent, nommés par le Conseil d’Etat pour une période de 6 ans, après consultation des organisations professionnelles de notaires.(13)
 5 La commission siège à huis clos et sans frais. Ses membres sont soumis au secret de fonction. Si nécessaire, le Conseil d’Etat fixe par voie réglementaire les autres modalités de
 fonctionnement de la commission.(13)
 Art. 37 Dépôt préalable
@@ -257,8 +258,8 @@ notaires du canton. Sont désignés en même temps 7 suppléants, nommés de la 
 président.
 3 La commission siège à huis clos. (11)
 4 Lorsqu’elle formule un préavis, la commission de surveillance se prononce au sujet de l’opportunité ou non de la publication des décisions du département dans la Feuille d’avis
-officielle.
 
+officielle.
 Art. 52(3) Saisine de la commission
 1 La commission de surveillance est convoquée par le département lorsque celui-ci a des raisons de craindre qu'un notaire a manqué à ses obligations, notamment suite à une
 dénonciation émanant d'un lésé, d'une autorité judiciaire ou administrative, d'un membre de la commission de surveillance ou de la Chambre des notaires. Son instruction peut
@@ -341,12 +342,14 @@ Entrée en vigueur
 27.05.2011
 03.09.2012
 11.10.2012
+04.03.2013
 
 31.08.2010
 01.01.2011
 27.09.2011
 03.09.2012
 01.01.2013
+04.03.2013
 
 Modifications :
 1. n.t. : dénomination du département (49/1)
@@ -365,3 +368,4 @@ n.t. : 4/1 phr. 2, 29, 39, 42, 44, 47/1, 48, 49/1, 51, 52/1, 57, 58
 13. n. : 36/4, 36/5; n.t. : 36/3
 14. n.t. : rectification selon 7C/1, B 2 05 (4/1)
 15. n.t. : 40
+16. n.t. : rectification selon 7C/1, B 2 05 (30)
