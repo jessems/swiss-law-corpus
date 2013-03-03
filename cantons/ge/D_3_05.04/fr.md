@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/177271/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/177272/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -977,15 +977,14 @@ Art. 29A(228) Calcul de l’impôt et remboursement du trop perçu
 2 Le remboursement de l'impôt perçu en trop en cas de fin de détention ou de départ du détenteur hors du canton est effectué sur demande et présentation des justificatifs requis.
 
 Chapitre IIA(95) Impôt sur les cycles et véhicules assimilés
-
 Art. 29B(211)
 Les communes autorisées à délivrer les signes distinctifs avec permis pour cyclomoteurs reçoivent à titre de rétrocession une somme de 3 F prélevée sur l’impôt perçu à l’occasion de
 la délivrance du signe distinctif.
 
 Chapitre III(2) Impôt sur les véhicules à moteur et sur leurs remorques
 Art. 30(193) Délégation de compétence
-Le département de la sécurité (229), soit pour lui l’office cantonal des automobiles et de la navigation (214), est compétent pour calculer, notifier et percevoir l’impôt sur les véhicules à
-moteur et sur leurs remorques.
+Le département de la sécurité (229), soit pour lui l’office cantonal des véhicules (233), est compétent pour calculer, notifier et percevoir l’impôt sur les véhicules à moteur et sur leurs
+remorques.
 Art. 31(193) Coefficient de conversion
 1 Lorsque la puissance effective du véhicule n’est pas connue, le coefficient de conversion suivant est applicable :
 a) pour les voitures de tourisme (art. 415 de la loi) : 0,045 kW/cm 3 ;
@@ -1003,17 +1002,17 @@ sécurité(229) est chargé d’établir un récapitulatif annuel des actions en
 5 Sont réputés peu polluants les véhicules qui respectent la norme ou le label fixé par arrêté du Conseil d’Etat.
 6 Pour les modèles qui devraient être ajoutés à la liste du Conseil d’Etat, la demande d’exonération doit être formulée par l’importateur, en fournissant les données nécessaires.
 7 Sous l’égide du département de la sécurité (229), il est institué un groupe de travail chargé d’étudier la préparation de l’arrêté annuel du Conseil d’Etat. Il est composé comme suit :
-a) 1 représentant de l’office cantonal des automobiles et de la navigation (214);
-b) 1 représentant du service de l’énergie (214);
+a) 1 représentant de l’office cantonal des véhicules (233);
+b) 1 représentant de l’office cantonal de l’énergie (233);
 c) 1 représentant du service de l’air, du bruit et des rayonnements non ionisants (230).
 Art. 33(193) Frais de rappel
 Le supplément pour frais de rappel d’impôt s’élève à 10 F par bordereau.
 [Art. 34, 35] (193)
 Art. 36(2) Ambulances
 1 Les ambulances sont des voitures automobiles spécialement aménagées et utilisées exclusivement pour le transport de personnes malades ou blessées, étendues sur un lit portatif.
-2 Pour bénéficier du tarif prévu à l’article 421 de la loi, les détenteurs d’ambulances doivent fournir chaque année à l’office cantonal des automobiles et de la navigation (214) une
-attestation signée du médecin cantonal, établissant qu’après examen, le véhicule a été reconnu en bon état d’entretien intérieur et qu’il présente les qualités d’hygiène et de confort que
-l’on peut exiger d’une ambulance.
+2 Pour bénéficier du tarif prévu à l’article 421 de la loi, les détenteurs d’ambulances doivent fournir chaque année à l’office cantonal des véhicules (233) une attestation signée du
+médecin cantonal, établissant qu’après examen, le véhicule a été reconnu en bon état d’entretien intérieur et qu’il présente les qualités d’hygiène et de confort que l’on peut exiger d’une
+ambulance.
 Art. 37(193) Plaques professionnelles(218)
 1 Les détenteurs de plaques professionnelles paient un impôt annuel de :
 a) 100 F pour les motocycles, y compris les motocycles légers;
@@ -1028,7 +1027,7 @@ Lorsqu’un véhicule peut être taxé selon plusieurs barèmes différents, le 
 
 Chapitre IIIA(90) Impôt sur les bateaux
 Art. 40(218) Délégation de compétence
-Le département de la sécurité (229), soit pour lui l'office cantonal des automobiles et de la navigation, est compétent pour calculer, notifier et percevoir l’impôt sur les bateaux.
+Le département de la sécurité (229), soit pour lui l'office cantonal des véhicules (233), est compétent pour calculer, notifier et percevoir l’impôt sur les bateaux.
 Art. 41(218)
 Art. 42(90) Calcul de l’impôt
 1 La puissance déterminante du moteur est la puissance en kilowatts (kW) fixée par le constructeur ou un service de contrôle. La puissance fiscale est calculée selon la formule
@@ -1044,10 +1043,11 @@ Art. 43(193) Non-paiement de l’impôt
 2 Le signe distinctif du bateau est annulé en cas de non-paiement de l’impôt.
 Art. 44(218)
 Art. 45(218) Modification du bateau
-Tout changement apporté à un bateau de nature à entraîner une modification de l’impôt doit être signalé, sans délai, à l'office cantonal des automobiles et de la navigation.
+Tout changement apporté à un bateau de nature à entraîner une modification de l’impôt doit être signalé, sans délai, à l'office cantonal des véhicules (233).
 Art. 45A(218)
 
 Chapitre IV(125)
+
 [Art. 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57] (125)
 
 Chapitre V Taxe sur les compagnies d’assurance contre l’incendie
@@ -1637,8 +1637,10 @@ a. : 12A/1 (n° : 123, 126, 136c)
 231. n.t. : 11C, 12
 232. n.t. : 12A/1 (n° : 53, 55, 87, 89, 90, 94, 98, 102, 105, 108, 122, 136a, 136b, 138, 145, 147, 148, 162, 163, 165);
 a. : 12A/1 (n° : 119)
+233. n.t. : rectification selon 7C/1, B 2 05 (30, 32/7a, 32/7b, 36/2, 40, 45)
 
 03.09.2012 03.09.2012
 07.11.2012 14.11.2012
 28.11.2012 01.01.2013
 19.12.2012 01.01.2013
+04.03.2013 04.03.2013
