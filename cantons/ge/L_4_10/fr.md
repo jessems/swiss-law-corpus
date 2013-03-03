@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 10"
 title: "Loi sur la protection générale des rives du lac"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/178287/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/178288/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31689"
 format: "pdf"
 ---
@@ -26,10 +26,10 @@ où il n’est pas porté atteinte à des milieux naturels dignes de protection.
 2 Par rive du lac, on entend la partie terrestre riveraine et la partie aquatique délimitée par la zone littorale effective.
 Art. 2 Périmètres
 1 Le périmètre du territoire à protéger, délimité par les plans N° 28122A-600, N° 28123-600 et N° 28124-600, complétés par les plans N° 29287-516 et N° 29691-228, certifiés
-conformes par la présidence du Grand Conseil, et déposés en annexe aux Archives d'Etat, est régi par les dispositions de la présente loi. Il constitue une zone à protéger au sens de
-l'article 17 de la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, et de l'article 29 de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987. Il
-indique, notamment, les secteurs accessibles, ou destinés à être accessibles au public, les secteurs inaccessibles au public ainsi que les secteurs déclarés inconstructibles, sous
-réserve de constructions ou d'aménagements d'intérêt général dont l'emplacement est imposé par leur destination.(6)
+conformes par la présidence du Grand Conseil, et déposés en annexe aux Archives d'Etat de Genève (9), est régi par les dispositions de la présente loi. Il constitue une zone à protéger
+au sens de l'article 17 de la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, et de l'article 29 de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4
+juin 1987. Il indique, notamment, les secteurs accessibles, ou destinés à être accessibles au public, les secteurs inaccessibles au public ainsi que les secteurs déclarés
+inconstructibles, sous réserve de constructions ou d'aménagements d'intérêt général dont l'emplacement est imposé par leur destination.(6)
 2 Les secteurs inconstructibles, propriété des collectivités publiques, sont en principe accessibles au public selon les modalités fixées par elles.
 3 Le Conseil d’Etat complète les plans annexés à la présente loi lorsque des secteurs ont été déclarés inconstructibles ou sont devenus accessibles au public.
 Art. 3 Rapport de surface
@@ -109,6 +109,7 @@ Entrée en vigueur
 19.03.2010
 18.05.2010
 03.09.2012
+04.03.2013
 
 25.06.1994
 01.01.2000
@@ -118,6 +119,7 @@ Entrée en vigueur
 18.05.2010
 18.05.2010
 03.09.2012
+04.03.2013
 
 Modifications :
 1. n.t. : dénomination du département (2/1, 3/2, 6/3)
@@ -128,3 +130,4 @@ Modifications :
 6. n.t. : 2/1
 7. n.t. : rectification selon 7C/1, B 2 05 (6/3)
 8. n.t. : rectification selon 7C/1, B 2 05 (3/2, 6/3)
+9. n.t. : rectification selon 7C/1, B 2 05 (2/1)
