@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 40.01"
 title: "Règlement d’application de la loi instituant 2 fonds pour le développement des énergies renouvelables et les économies d’énergie"
 lang: "fr"
-version: "2012-11-07"
-source: "https://www.lexfind.ch/tolv/170268/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/170269/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30925"
 format: "pdf"
 ---
@@ -42,9 +42,9 @@ f) d’encourager la création et le développement d’entreprises œuvrant dan
 g) d’encourager le savoir-faire, la formation et le perfectionnement professionnel dans le domaine des énergies renouvelables et des économies d’énergie;
 h) de maintenir et de créer des emplois dans le domaine des énergies renouvelables et des économies d’énergie.
 Art. 3 Centre intercollectivités pour la maîtrise de l’énergie
-Sous le nom de centre intercollectivités pour la maîtrise de l’énergie (ci‑après : centre) il est institué un organisme technique constitué de la mise en commun de prestations du service
-de l’énergie (4) (ci-après : service), de l’office des bâtiments (4), du service de l’énergie de la Ville de Genève, des services d’autres communes genevoises ainsi que de l’Association des
-communes genevoises.
+Sous le nom de centre intercollectivités pour la maîtrise de l’énergie (ci‑après : centre) il est institué un organisme technique constitué de la mise en commun de prestations de l’office
+cantonal de l’énergie(8) (ci-après : l’office cantonal (8)), de l’office des bâtiments(4), du service de l’énergie de la Ville de Genève, des services d’autres communes genevoises ainsi que
+de l’Association des communes genevoises.
 Art. 4 Commissions d’attribution
 1 Le Conseil d’Etat nomme la commission d’attribution (ci-après : la commission) de 11 membres pour chacun des 2 fonds :
 a) 4 membres représentant l’Etat;
@@ -90,7 +90,7 @@ dans le domaine de l'énergie qui est domicilié dans le canton, à l'exclusion 
 entrée en force prononcée en application de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005.(3)
 2 En principe, l’objet de la demande doit également être situé dans le canton.
 Art. 10 Forme et contenu de la demande
-1 La demande en vue de prestations du fonds est adressée par écrit au service (1) pour la commission.
+1 La demande en vue de prestations du fonds est adressée par écrit à l’office cantonal (8) pour la commission.
 2 La demande doit contenir :
 1° l’objectif du projet montrant en particulier son adéquation aux buts énoncés à l’article 1;
 2° un descriptif du projet;
@@ -102,7 +102,7 @@ Art. 10 Forme et contenu de la demande
 7° les autres contributions, notamment fédérales ou cantonales, intervenant dans le projet;
 8° la prestation sollicitée du fonds (garantie d’emprunt, prêt avec ou sans intérêt ou subvention).
 Art. 11 Instruction
-1 Le service (1) s’assure que la requête est complète et la transmet au centre pour analyse et évaluation.
+1 L’office cantonal(8) s’assure que la requête est complète et la transmet au centre pour analyse et évaluation.
 2 La requête et le rapport du centre sont transmis à la commission pour que celle-ci se prononce.
 Art. 12 Critères d’attribution
 1 Le choix de la prestation et de son montant est effectué en fonction des critères suivants :
@@ -148,18 +148,18 @@ i) l’évaluation d’efficacité et de faisabilité d’actions et le contrôl
 Art. 18 Condition générale
 La subvention du fonds est complémentaire aux contributions fédérales susceptibles d’être sollicitées.
 Art. 19 Forme et contenu de la demande
-1 La demande en vue d’une subvention du fonds est adressée par un service de l’Etat, de la Ville de Genève ou d’une autre commune genevoise, par écrit, au service (1) pour la
+1 La demande en vue d’une subvention du fonds est adressée par un service de l’Etat, de la Ville de Genève ou d’une autre commune genevoise, par écrit, à l’office cantonal (8) pour la
 commission.
 2 La demande doit contenir :
 1° l’objectif du projet montrant en particulier son adéquation aux buts énoncés à l’article 1;
 2° un descriptif du projet;
 3° un plan financier;
 4° les bilans prévisionnels économique et énergétique d’exploitation;
-5° la durée des travaux et délais de mise en oeuvre;
+5° la durée des travaux et délais de mise en œuvre;
 6° les noms et qualités des mandataires;
 7° les autres contributions, notamment fédérales ou cantonales, intervenant dans le projet.
 Art. 20 Instruction
-1 Le service (1) s’assure que la requête est complète et la transmet au centre pour analyse et évaluation.
+1 L’office cantonal(8) s’assure que la requête est complète et la transmet au centre pour analyse et évaluation.
 2 La requête et le rapport du centre sont transmis à la commission pour que celle-ci se prononce.
 Art. 21 Critères d’attribution
 1 Le montant de la subvention est déterminé en fonction des critères suivants :
@@ -213,6 +213,7 @@ R d’application de la loi instituant 2 fonds pour le développement des énerg
 03.06.2009
 18.05.2010
 31.10.2012
+04.03.2013
 
 01.07.2001
 28.02.2006
@@ -221,6 +222,7 @@ R d’application de la loi instituant 2 fonds pour le développement des énerg
 11.06.2009
 18.05.2010
 07.11.2012
+04.03.2013
 
 Modifications :
 1. n.t. : 3, 10/1, 11/1, 19/1, 20/1
@@ -230,3 +232,4 @@ Modifications :
 5. n.t. : 13/2, 22/2
 6. n.t. : rectification selon 7C/1, B 2 05 (5/1)
 7. n.t. : 5/1
+8. n.t. : rectification selon 7C/1, B 2 05 (3, 10/1, 11/1, 19/1, 20/1)
