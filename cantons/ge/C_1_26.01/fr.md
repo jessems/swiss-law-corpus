@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 26.01"
 title: "Règlement cantonal sur les Hautes écoles spécialisées"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/177835/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/177837/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31644"
 format: "pdf"
 ---
@@ -39,7 +39,8 @@ f) design;
 g) santé;
 h) travail social;
 i) musique, arts de la scène et autres arts.
-2 Elle adapte les formations aux prescriptions fédérales élaborées par le Conseil fédéral, le Département fédéral de l'économie, ainsi que par les instances de la HES-SO et de la HESS2, compétentes en la matière.
+2 Elle adapte les formations aux prescriptions fédérales élaborées par le Conseil fédéral, le Département fédéral de l'économie, de la formation et de la recherche (4), ainsi que par les
+instances de la HES-SO et de la HES-S2, compétentes en la matière.
 Art. 3 Etudes, diplômes et titres
 1 Selon le calendrier arrêté par la HES-SO et la HES-S2, la Haute école de Genève propose une formation en deux cycles sanctionnés par le diplôme de bachelor au terme du premier
 cycle et le diplôme de master au terme du deuxième cycle.
@@ -79,10 +80,10 @@ d'évaluation des travaux et des connaissances demeurent réservées.
 Section 2 Admissions
 Art. 8 Admission
 1 Les conditions d'admission dans une filière d'études HES sont régies par l'article 5 de la loi fédérale sur les Hautes écoles spécialisées, du 6 octobre 1995, par l'ordonnance du
-Département fédéral de l'économie concernant l'admission aux études dans les Hautes écoles spécialisées, du 2 septembre 2005, et par les dispositions de la Conférence suisse des
-directrices et directeurs cantonaux de l'instruction publique (CDIP) et de la Conférence suisse des directrices et directeurs cantonaux de la santé (CDS) – Profils des domaines
-respectifs –, ainsi que par les dispositions de la HES-SO et de la HES-S2.
-2 Les cas particuliers sont soumis aux commissions d'admission de la HES-SO et de la HES-S2, conformément à leur réglementation.
+Département fédéral de l'économie, de la formation et de la recherche(4) concernant l'admission aux études dans les Hautes écoles spécialisées, du 2 septembre 2005, et par les
+dispositions de la Conférence suisse des directrices et directeurs cantonaux de l'instruction publique (CDIP) et de la Conférence suisse des directrices et directeurs cantonaux de la
+santé (CDS) – Profils des domaines respectifs –, ainsi que par les dispositions de la HES-SO et de la HES-S2.
+2 Les cas particuliers sont soumis aux commissions d'admission de la HES‑SO et de la HES-S2, conformément à leur réglementation.
 3 Dans le domaine santé, la candidate ou le candidat doit être conscient que son état de santé ne doit pas représenter un risque pour autrui, pour elle ou lui-même. Sous réserve des
 dispositions spécifiques de filières, un rapport médical peut être demandé dans la procédure d'admission, afin d'évaluer si l'état de santé de la candidate ou du candidat est compatible
 avec la formation.
@@ -219,7 +220,7 @@ maladie.
 2 L’office des assurances de l’Etat est seul habilité à dispenser l’étudiante ou l’étudiant au bénéfice d’une assurance privée, du paiement de la prime.
 3 Les prestations relatives à l’assurance-accidents sont fixées dans le règlement concernant les prestations aux élèves et étudiants victimes d’accidents, du 28 janvier 1969.
 Art. 25 Taxes et exonération
-1 Les étudianteset étudiants qui remplissent les conditions de l’article 10 de la loi sur l’encouragement aux études, du 4 octobre 1989, sont exonérés de taxes.
+1 Les étudiantes et étudiants qui remplissent les conditions de l’article 10 de la loi sur l’encouragement aux études, du 4 octobre 1989, sont exonérés de taxes.
 2 Les autres étudiantes et étudiants doivent payer la taxe annuelle à la confirmation de l’inscription au plus tard. Un dépôt peut être réclamé pour garantir le paiement ultérieur des
 taxes.
 3 L'étudiante ou l’étudiant qui ne s'est pas acquitté de sa taxe peut être exmatriculé conformément à l'article 11 du présent règlement.
@@ -254,7 +255,7 @@ Art. 30 Conseil de la Haute école de Genève
 après chaque renouvellement du Conseil d’Etat et entrent en fonction au 1er juin de l’année suivante. Les modalités en sont les suivantes. (1)
 2 Les membres désignés par les milieux professionnels employeurs, visés à l'alinéa 2, lettre c, sont proposés par l'Union des associations patronales genevoises.
 3 Les membres désignés par les syndicats d'employés, visés à l'alinéa 2, lettre d, sont proposés par la Communauté genevoise d'action syndicale.
-4 Pour les représentants élus par leurs pairs, visés à l'alinéa 2, lettres e, f, g, et h, il est constitué, pour l'ensemble des écoles genevoises HES, 4 collèges électoraux distincts (corps
+4 Pour les représentants élus par leurs pairs, visés à l'alinéa 2, lettres e, f, g et h, il est constitué, pour l'ensemble des écoles genevoises HES, 4 collèges électoraux distincts (corps
 professoral, corps intermédiaire, corps administratif et technique et corps des étudiantes et étudiants). Les représentants du corps professoral et des étudiants sont désignés à la
 majorité des suffrages par école; ceux du corps intermédiaire et du corps administratif et technique à la majorité de l'ensemble des suffrages.
 5 Des dispositions internes communes, établies par la direction générale de la Haute école de Genève, en liaison avec les organisations représentatives des corps électoraux, précisent
@@ -301,7 +302,7 @@ Art. 34 Stages de pratique professionnelle
 connaissances de l’entreprise ou de l'institution de services et de la branche d’activité.
 Art. 35 Mandats de recherche appliquée-développement et prestations à des tiers
 1 Les modalités relatives aux mandats de recherche-développement et aux prestations à des tiers figurent dans des dispositions communes aux écoles, établies par la direction
-générale en liaison avec les directions d’école et le corps enseignant et conformes aux dispositions de la HES-SO et de la HES-S2 en la matière.
+générale en liaison avec les directions d’école et le corps enseignant et conformes aux dispositions de la HES-SO et de la HES‑S2 en la matière.
 2 La Haute école de Genève informe les comités directeurs de la HES-SO et de la HES-S2, qui en assurent la coordination, des accords régionaux, locaux ou bilatéraux qu'elle a
 conclus.
 
@@ -313,7 +314,7 @@ b) le règlement de l'école supérieure d'art visuel, du 13 juin 1977.
 Art. 37(1) Entrée en vigueur
 Le présent règlement entre en vigueur le 15 octobre 2005.
 Art. 38(1) Dispositions transitoires
-Les étudiantes et étudiants de la HES-SO et de l'Ecole supérieure des beaux-arts (ESBA) ayant commencé leur formation avant octobre 2005 demeurent soumis aux dispositions
+Les étudiantes et étudiants de la HES-SO et de l'Ecole supérieure des beaux‑arts (ESBA) ayant commencé leur formation avant octobre 2005 demeurent soumis aux dispositions
 réglementaires en vigueur au début de leurs études.
 
 RSG
@@ -338,9 +339,11 @@ Entrée en vigueur
 
 18.05.2010
 01.01.2011
+04.03.2013
 
 18.05.2010
 01.01.2011
+04.03.2013
 
 Modifications :
 1 n. : 22/3, 30/8, (d. : 32/8-9 >> 32/9-10) 32/8;
@@ -348,3 +351,4 @@ n.t. : 1, 12/1, 15/3, 15/5, 22/1, 26/1, 27, 28/1, 29/1, 29/3, 30/1, 30/7, 32/7;
 a. : chap. V (d. : chap. VI >> chap. V), 36 ( d. : 37-39 >> 36-38)
 2 n.t. : rectification selon 7C/1, B 2 05 (17/1)
 3. n.t. : rectification selon 7C/1, B 2 05 (28 (note), 28/1, 30/8, 32/8)
+4. n.t. : rectification selon 7C/1, B 2 05 (2/2, 8/1)
