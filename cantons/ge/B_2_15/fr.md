@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 15"
 title: "Loi sur les archives publiques"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/177926/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/177928/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31656"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ décrète ce qui suit :
 Chapitre I Dispositions générales
 Art. 1 Champ d’application
 1 La présente loi s’applique à l’ensemble des archives publiques genevoises, qui sont formées :
-a) des fonds d’archives et collections réunis aux Archives d’Etat, de provenance publique ou privée;
+a) des fonds d’archives et collections réunis aux Archives d’Etat de Genève (5) (ci-après : Archives d’Etat), de provenance publique ou privée;
 b) des archives des institutions publiques suivantes (ci-après : institutions publiques) :
 1° des institutions dépendant de l'ancienne République de Genève ou aux droits desquelles cette dernière a succédé,
 2° des pouvoirs exécutif, législatif et judiciaire cantonaux, ainsi que de leurs administrations et des commissions qui en ont dépendu ou en dépendent,
@@ -100,6 +100,7 @@ Art. 9 Destruction des archives historiques
 3 L’autorisation de détruire un fonds d’archives historiques est publiée dans la Feuille d’avis officielle avec la mention des délais et voies de recours.
 Art. 10 Intégrité des archives historiques
 1 Les archives ne peuvent être modifiées.
+
 2 Seules des adjonctions explicitement désignées comme telles peuvent être portées à des dossiers d’archives.
 
 Chapitre III Accès aux archives
@@ -178,11 +179,11 @@ prend toute mesure utile pour éviter que le recourant ait accès à ces archive
 Chapitre VII Dispositions finales et transitoires
 Art. 21 Dispositions d’application
 1 Le Conseil d’Etat édicte les dispositions relatives à l’application de la présente loi.
-2 Il arrête le tarif de l’émolument prévu à l’article 11, alinéa 5, de la présente loi.
+2 Il arrête le tarif de l’émolument prévu à l’article 11, alinéa 2, de la présente loi.
 Art. 22 Clause abrogatoire
 La loi sur les archives publiques, du 2 décembre 1925, est abrogée.
-Art. 23 Entrée en vigueur
 
+Art. 23 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 RSG
@@ -209,9 +210,11 @@ Entrée en vigueur
 
 26.09.2010
 01.01.2011
+04.03.2013
 
 01.01.2011
 01.01.2011
+04.03.2013
 
 Modifications :
 1. n. : 12/1 phr. 3
@@ -220,3 +223,4 @@ n.t. : 1/1b, 4, 9/2, 11, 12;
 a. : 14/2, 14/3, 14/4
 3. n.t. : 12/6, 18/2
 4. n.t. : rectification selon 7C/1, B 2 05 (20)
+5. n.t. : rectification selon 7C/1, B 2 05 (1/1a)
