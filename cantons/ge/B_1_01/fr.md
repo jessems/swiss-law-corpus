@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2012-09-15"
-source: "https://www.lexfind.ch/tolv/174679/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/174681/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -319,7 +319,7 @@ Fonctions et attributions du sautier
 3 Le sautier est notamment chargé :
 a) de la garde et de l’apposition du sceau du Grand Conseil;
 b) de la tenue des registres;
-c) de la gestion active des archives du Grand Conseil et de leur bonne transmission aux Archives d’Etat;
+c) de la gestion active des archives du Grand Conseil et de leur bonne transmission aux Archives d’Etat de Genève (103);
 d) de la rédaction et de la distribution rapide du procès-verbal des séances du Grand Conseil qu’il contresigne;
 e) de l'établissement, selon les instructions du bureau, du projet de budget et de la préparation du compte rendu administratif et financier du Grand Conseil et du secrétariat
 général du Grand Conseil;(76)
@@ -719,7 +719,7 @@ correspondance est remise à chaque chef de groupe.
 4 Si cette correspondance concerne un point précis de l’ordre du jour, elle figurera à ce point du Mémorial.
 5 Un député, appuyé par 20 collègues, peut demander la lecture d’une lettre. Si celle-ci concerne un point précis de l’ordre du jour, elle sera lue à ce point. Aucun débat ne peut être
 ouvert à la suite de cette lecture.
-6 Après 10 ans, la correspondance est déposée aux Archives d’Etat.
+6 Après 10 ans, la correspondance est déposée aux Archives d’Etat de Genève (103).
 
 Chapitre V Elections
 Art. 104 Scrutin secret
@@ -1155,7 +1155,7 @@ Art. 178 Registres
 1 Les registres du Grand Conseil sont constitués :
 a) par les originaux des textes adoptés par le Grand Conseil;
 b) par toutes autres pièces dignes d’être conservées.
-2 Après 10 ans, ces registres sont déposés aux Archives d’Etat. (19)
+2 Après 10 ans, ces registres sont déposés aux Archives d’Etat de Genève (103).(19)
 
 Titre IV Commissions
 Chapitre I Règles générales
@@ -1224,7 +1224,7 @@ b) le président.
 3 Les minorités peuvent désigner des rapporteurs. Les rapports de minorité doivent être annoncés en commission à l’issue du vote final et déposés dans le délai imparti par la
 commission.
 4 La commission détermine l’ordre des rapports de minorité.
-5 Les votes d’abstention ne peuvent donner lieu à un rapport .
+5 Les votes d’abstention ne peuvent donner lieu à un rapport.
 Art. 189 (46) Procès-verbaux
 1 Les séances des commissions font l'objet de procès-verbaux tenus par des personnes mises à disposition par le secrétariat général du Grand Conseil. (76)
 2 Le procès-verbal de chaque séance est communiqué à l’état de projet présenté comme tel, pour vérification, en principe avant la séance suivante :
@@ -1240,7 +1240,7 @@ approbation.
 conseillers d'Etat et aux assistants politiques qui en font la demande.(48)
 6 Il ne peut être communiqué à d'autres personnes que sur décision prise souverainement par la commission ou, pour les commissions dissoutes, par le bureau. Cette décision peut
 être assortie de charges et conditions. Elle n'est pas sujette à recours. (48)
-7 Après 10 ans, les procès-verbaux sont déposés aux Archives d’Etat.
+7 Après 10 ans, les procès-verbaux sont déposés aux Archives d’Etat de Genève (103).
 
 Art. 189A(56) Secrétaires de commissions
 1 Chaque commission parlementaire bénéficie des services d'un secrétaire de commission ayant qualité de collaborateur scientifique, qui fait partie du secrétariat général du Grand
@@ -1628,7 +1628,7 @@ compétente.(34)
 
 Section 18(28) Commission des affaires communales, régionales et internationales
 Art. 230A(28) Composition et attributions
-1 Dès le début de la législature, le Grand Conseil nomme une commission des affaires communales, régionales et internationales , composée de 15 membres.
+1 Dès le début de la législature, le Grand Conseil nomme une commission des affaires communales, régionales et internationales, composée de 15 membres.
 2 La commission est compétente pour étudier et approfondir les objets que le Grand Conseil décide de lui envoyer touchant notamment :
 a) les objets cités à l’article 173, alinéa 2, lettre b, de la loi;
 b) les objets relatifs à la Genève internationale, à l’aide humanitaire et au développement ainsi qu’aux prises de position sur un sujet international;
@@ -1950,6 +1950,7 @@ n.t. : 107/2b, 107/3, 107A/1
 n.t. : section 2 du chap. VII du titre III, 137, 138
 102. n.t. : 163, 164, 165, 166;
 a. : 95/1a ch. 14, 95/1a ch. 15, chap. XA du titre III, 162A, 162B, 162D, 162E
+103. n.t. : rectification selon 7C/1, B 2 05 (41/3c, 103/6, 178/2, 189/7)
 
 14.06.2007 28.08.2007
 
@@ -1988,3 +1989,4 @@ a. : 95/1a ch. 14, 95/1a ch. 15, chap. XA du titre III, 162A, 162B, 162D, 162E
 21.02.2012 21.02.2012
 20.04.2012 16.06.2012
 29.06.2012 15.09.2012
+04.03.2013 04.03.2013
