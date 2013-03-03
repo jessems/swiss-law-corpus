@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10.01"
 title: "Règlement d’application de la loi sur les forêts"
 lang: "fr"
-version: "2012-11-14"
-source: "https://www.lexfind.ch/tolv/175174/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/175175/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31396"
 format: "pdf"
 ---
@@ -225,7 +225,7 @@ Art. 39 Vulgarisation
 Lors de ses contacts avec les propriétaires, la direction générale (7) assure la diffusion de toute information permettant à ces derniers de gérer au mieux leur forêt.
 Art. 40 Utilisation de bois indigène
 1 Les projets de construction émanant des pouvoirs publics, doivent, en principe, comporter une variante bois présentée dans le cadre d’une étude de faisabilité comparative.
-2 La direction générale (7) collabore avec le service de l’énergie (7) aux études de faisabilité de variantes bois pour des projets énergétiques.
+2 La direction générale (7) collabore avec l’office cantonal de l’énergie (12) aux études de faisabilité de variantes bois pour des projets énergétiques.
 3 Elle appuie toute action en faveur de l’utilisation du bois.
 
 Chapitre V Mesures d’encouragement et de financement
@@ -311,11 +311,13 @@ R d'application de la loi sur les forêts
 18.05.2010
 03.09.2012
 07.11.2012
+04.03.2013
 
 11.06.2009
 18.05.2010
 03.09.2012
 14.11.2012
+04.03.2013
 
 Modifications :
 1. n.t. : 40/2
@@ -330,3 +332,4 @@ Modifications :
 9. n.t. : rectification selon 7C/1, B 2 05 (1/1, 25/4)
 10. n.t. : rectification selon 7C/1, B 2 05 (1/1, 16, 25/4)
 11. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 25/4
+12. n.t. : rectification selon 7C/1, B 2 05 (40/2)
