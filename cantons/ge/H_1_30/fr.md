@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 30"
 title: "Loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/174633/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/174636/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31348"
 format: "pdf"
 ---
@@ -72,7 +72,7 @@ d’entreprises;
 d) le transport occasionnel de personnes lorsque l’activité du chauffeur ne consiste pas en sa profession principale ou accessoire et qu’aucune rémunération n’est perçue par le
 chauffeur ou le détenteur du véhicule.
 2 L’emploi d’un véhicule équipé pour le transport professionnel afin d’effectuer des courses privées n’est pas soumis à la loi, sous réserve des obligations découlant des articles 4,
-alinéa 3, 15, 16 et 23 de l’Ordonnance fédérale sur la durée du travail et du repos des conducteurs professionnels de véhicules légers affectés au transport de personnes et de voitures
+alinéa 3, 15, 16 et 23 de l’ordonnance fédérale sur la durée du travail et du repos des conducteurs professionnels de véhicules légers affectés au transport de personnes et de voitures
 de tourisme lourdes (OTR 2).
 
 Chapitre II Conditions d'exercice de la profession
@@ -268,8 +268,8 @@ des véhicules et aux numéros d’appel téléphonique sont applicables à l’
 expressément commandés à l’avance par ces clients et pour autant qu’ils n’exercent pas une activité régulière dans le canton. Les chauffeurs doivent pouvoir justifier en tout temps de
 la commande préalable d’un client.
 7 Sous réserve des conventions internationales, les taxis et les limousines étrangers n’ont pas le droit de prendre en charge des clients sur le territoire genevois.
-8 En l’absence de convention internationale, le Conseil d’Etat peut autoriser la prise en charge de clients à l’aéroport de Genève-Cointrin en fixant les conditions de cette autorisation et
-en aménageant un lieu spécifique, séparé des stations de taxis, pour prendre en charge et déposer les clients.
+8 En l’absence de convention internationale, le Conseil d’Etat peut autoriser la prise en charge de clients à l’Aéroport international de Genève en fixant les conditions de cette
+autorisation et en aménageant un lieu spécifique, séparé des stations de taxis, pour prendre en charge et déposer les clients.
 9 Après consultation des milieux professionnels et s’il est admis que l’offre de taxis ou de limousines autorisés à Genève s’avère insuffisante à répondre au besoin lors d’événements
 impliquant un fort accroissement de la demande, le département peut délivrer des autorisations temporaires à des exploitants de services de taxis ou de limousines d’autres cantons ou
 étrangers si les conducteurs et véhicules répondent aux exigences des lois et ordonnances fédérales et cantonales. Les autorisations peuvent être subordonnées à des exigences
@@ -558,16 +558,16 @@ sociétés et entreprises précitées lorsqu’il n’apparaît pas de prime abo
 Art. 46 Suspension et retrait de la carte professionnelle de chauffeur
 1 En cas de manquement aux devoirs imposés par la loi ou ses dispositions d’exécution par un chauffeur employé ou indépendant, le département peut, en tenant compte de la gravité
 de l’infraction ou de sa réitération, prononcer les sanctions suivantes à l’encontre du titulaire de la carte professionnelle de chauffeur de taxi ou de limousine :
-a) la suspension de la carte professionnelle pour une durée de dix jours à six mois;
+a) la suspension de la carte professionnelle pour une durée de 10 jours à 6 mois;
 b) le retrait de la carte professionnelle.
 2 La suspension ou le retrait de la carte professionnelle d’un chauffeur exploitant un taxi ou une limousine a pour effet de suspendre ou d’annuler l’autorisation d’exploiter délivrée en
 vertu des articles 10, 11 ou 14. Le retrait de l’autorisation d’exploiter délivrée en vertu de l’article 11 entraîne celle du permis de service public. (1)
-3 Lorsqu’il a prononcé le retrait d’une carte professionnelle et d’une autorisation d’exploiter, le département ne peut entrer en matière sur une nouvelle demande pendant un délai de
-deux ans à compter du jour où la décision est entrée en force.
+3 Lorsqu’il a prononcé le retrait d’une carte professionnelle et d’une autorisation d’exploiter, le département ne peut entrer en matière sur une nouvelle demande pendant un délai de 2
+ans à compter du jour où la décision est entrée en force.
 Art. 47 Suspension et retrait de la carte professionnelle de dirigeant d'une entreprise
 1 En cas d’infraction à la législation ou aux conditions particulières de l’autorisation d’exploiter un service de taxis ou de limousines sous forme d’entreprise, le département peut, en
 tenant compte de la gravité de l’infraction ou de sa réitération, prononcer les sanctions suivantes à l’encontre du titulaire de la carte professionnelle de dirigeant d’une entreprise :
-a) la suspension de la carte professionnelle pour une durée de dix jours à six mois;
+a) la suspension de la carte professionnelle pour une durée de 10 jours à 6 mois;
 b) le retrait de la carte professionnelle.
 2 La suspension ou le retrait de la carte professionnelle de dirigeant d’une entreprise a pour effet de suspendre ou d’annuler l’autorisation d’exploiter délivrée en vertu des articles 12 ou
 15.
@@ -577,11 +577,11 @@ applicable s’agissant de la détention du capital social. A défaut, l’autor
 4 En cas de retrait de la carte professionnelle d’un dirigeant d’une entreprise exploitée par une personne morale et si l’infraction est le seul fait dudit dirigeant, le département impartit un
 délai au titulaire de l’autorisation d’exploiter pour rétablir les conditions d’exploitation par le remplacement de la personne dirigeante en respect des conditions de l’article 16.
 5 Le retrait de l’autorisation d’exploiter délivrée en vertu de l’article 12 entraîne celle des permis de service public. (1)
-6 Lorsqu’il a prononcé le retrait d’une carte professionnelle et d’une autorisation d’exploiter, le département ne peut entrer en matière sur une nouvelle demande pendant un délai de
-deux ans à compter du jour où la décision est entrée en force.
+6 Lorsqu’il a prononcé le retrait d’une carte professionnelle et d’une autorisation d’exploiter, le département ne peut entrer en matière sur une nouvelle demande pendant un délai de 2
+ans à compter du jour où la décision est entrée en force.
 Art. 48 Commission de discipline
-1 Une commission de discipline, formée des représentants des milieux professionnels, des organes de police et de l’office cantonal des automobiles et de la navigation (5), est appelée
-à donner son préavis sur les mesures et sanctions administratives prononcées par le département. Ses préavis ont valeur consultative et ne lient pas le département.
+1 Une commission de discipline, formée des représentants des milieux professionnels, des organes de police et de l’office cantonal des véhicules (7), est appelée à donner son préavis
+sur les mesures et sanctions administratives prononcées par le département. Ses préavis ont valeur consultative et ne lient pas le département.
 2 Le Conseil d’Etat fixe les conditions de représentation des milieux professionnels et nomme les membres de la commission.
 
 Chapitre V Dispositions finales et transitoires
@@ -590,7 +590,7 @@ Art. 49 Dispositions d’applications
 Le Conseil d’Etat édicte les dispositions nécessaires pour l’application de la loi.
 Art. 50 Commission consultative
 1 Une commission consultative, formée des représentants des milieux professionnels, est appelée à donner son préavis sur l’application de la loi. Elle est consultée par le département
-chaque fois qu’il le juge nécessaire. Elle est réunie au moins deux fois par an.
+chaque fois qu’il le juge nécessaire. Elle est réunie au moins 2 fois par an.
 2 Le Conseil d’Etat fixe les conditions de représentation des milieux professionnels et nomme les membres de la commission.
 Art. 51 Clause abrogatoire
 La loi sur les services de taxis, du 26 mars 1999, est abrogée.
@@ -704,18 +704,21 @@ Entrée en vigueur
 24.01.2008
 11.11.2008
 18.05.2010
+04.03.2013
 
 30.05.2006
 27.01.2007
 01.07.2008
 11.11.2008
 18.05.2010
+04.03.2013
 
 Modifications :
 1. n.t. : 23/6, 46/2 phr. 2, 47/5;
-a. : 22/8 (ATF du 26.01.2006)
+a. : 22/8 (Arrêt TF 2P.83/2006)
 2. n.t. : rectification selon 7C/1, B 2 05 (2)
 3. n.t. : 61/2
 4. n.t. : 24/1
 5. n.t. : rectification selon 7C/1, B 2 05 (48/1)
 6. n.t. : rectification selon 7C/1, B 2 05 (2/2)
+7. n.t. : rectification selon 7C/1, B 2 05 (48/1)
