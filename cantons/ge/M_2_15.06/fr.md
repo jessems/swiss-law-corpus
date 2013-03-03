@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 15.06"
 title: "Règlement sur la lutte contre le feu bactérien"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/176255/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/176256/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31497"
 format: "pdf"
 ---
@@ -20,8 +20,8 @@ du 2 octobre 2002
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 148 et suivants, et 173 de loi fédérale sur l’agriculture, du 29 avril 1998 (ci-après : la loi fédérale);
-vu l’ordonnance fédérale sur la protection des végétaux, du 28 février 2001 (ci-après : l’ordonnance);
-vu l’ordonnance du Département fédéral de l’économie, du 15 avril 2002, relative aux végétaux interdits;
+vu l’ordonnance fédérale sur la protection des végétaux, du 28 février 2001 (ci-après : l’ordonnance fédérale);
+vu l’ordonnance du Département fédéral de l’économie, de la formation et de la recherche (5) sur les végétaux interdits, du 15 avril 2002;
 vu l'article 55, alinéa 2, de la loi fédérale sur la procédure administrative, du 20 décembre 1968;
 vu l'article 66, alinéa 1, de la loi sur la procédure administrative, du 12 septembre 1985,
 arrête :
@@ -37,10 +37,10 @@ pour l'application du présent règlement.
 2 Il travaille selon les directives de l’Office fédéral de l’agriculture et des stations fédérales de recherches agronomiques.
 Art. 3 Champ d'application
 1 Les dispositions du présent règlement s'appliquent aux plantes hôtes du feu bactérien.
-2 Sont réputées plantes hôtes, toutes plantes et parties vivantes de plantes des genres et espèces figurant dans l'annexe 2 de l'ordonnance, dont la partie relative au feu bactérien
-figure dans l'annexe du présent règlement.
-3 Les plantes hôtes très sensibles au feu bactérien sont énumérées dans l'ordonnance sur les végétaux interdits, du 15 avril 2002. La liste de ces plantes figure également en annexe
-au présent règlement.
+2 Sont réputées plantes hôtes, toutes plantes et parties vivantes de plantes des genres et espèces figurant dans l'annexe 2 de l'ordonnance fédérale, dont la partie relative au feu
+bactérien figure dans l'annexe du présent règlement.
+3 Les plantes hôtes très sensibles au feu bactérien sont énumérées dans l'ordonnance du Département fédéral de l’économie, de la formation et de la recherche (5) sur les végétaux
+interdits, du 15 avril 2002. La liste de ces plantes figure également en annexe au présent règlement.
 
 Chapitre II Mesures de lutte
 Art. 4 Déclaration obligatoire
@@ -110,7 +110,7 @@ Le présent règlement entre en vigueur le lendemain de sa publication dans la F
 
 Annexe
 Liste des plantes hôtes du feu bactérien, selon l’annexe 2
-de l’ordonnance sur la protection des végétaux, du 28 février 2001
+de l’ordonnance fédérale
 Français
 
 Latin
@@ -135,51 +135,35 @@ e) Cotonéaster
 
 Cotoneaster
 
-f)
+f) Néflier
 
 Mespilus
 
-Néflier
-
-g) Néflier du Japon
-
-Eriobotyra
-
+g) Néflier du Japon Eriobotyra
 h) Pommier
 
 Malus
 
-i)
-
-Pommier, poirier
-
-Pyrus
-
-j)
-
-Sorbier
+i) Pommier, poirier Pyrus
+j) Sorbier
 
 Sorbus (à l’exception de S. intermedia)
 
 k) Stranvésia
 
-Stranvaesia (Photinia davidiana et Photinia nussia)
+Stranvaesia (Photinia davidiana
+et Photinia nussia)
 
 Liste des plantes hôtes très sensibles au feu bactérien, selon
-l’ordonnance sur les végétaux interdits, du 15 avril 2002
+l’ordonnance du Département fédéral de l’économie,
+de la formation et de la recherche (5) sur les végétaux interdits,
+du 15 avril 2002
 Français
 
 Latin
 
-a)
-
-Cotonéaster
-
-Cotoneaster ssp
-
-b)
-
-Stranvésia
+a) Cotonéaster Cotoneaster ssp
+b) Stranvésia
 
 Photinia davidiana et Photinia nussia (Stranvaesia)
 
@@ -203,15 +187,18 @@ Entrée en vigueur
 2. n.t. : rectification selon 7C/1, B 2 05 (2/1, 4, 5/1, 6/1, 7/1, 7/3a, 9 (note), 9, 10/1, 12/1, 12/4)
 3. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 4. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+5. n.t. : rectification selon 7C/1, B 2 05 (3°cons., 3/3, annexe)
 
 28.02.2006
 11.11.2008
 18.05.2010
 03.09.2012
+04.03.2013
 
 28.02.2006
 11.11.2008
 18.05.2010
 03.09.2012
+04.03.2013
 
 Modifications :
