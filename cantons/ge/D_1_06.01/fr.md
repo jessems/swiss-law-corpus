@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 06.01"
 title: "Règlement d'application de la loi sur le financement de la solidarité internationale"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/169508/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/169509/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30860"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ g) coopération au développement économique et commercial (partenariat public-
 2 Elle prend en général la forme d’un soutien financier, conformément aux dispositions du chapitre II.
 Art. 4 (1) Autorité compétente
 1 Le département de la sécurité (5) (ci-après : département) est chargé de l'exécution de la loi et du présent règlement.
-2 Il peut déléguer certaines tâches au service de la solidarité internationale.
+2 Il peut déléguer certaines tâches au bureau de la solidarité internationale (6).
 3 Pour les projets visés par l'article 3, alinéa 1, lettres d et e, le département coordonne ses interventions respectivement avec celles de la chancellerie d'Etat et du département de
 l’urbanisme(5).
 
@@ -100,7 +100,7 @@ d) le descriptif du projet (nom du projet, pays d'intervention, contexte, but, m
 e) le budget détaillé en francs suisses et en devises locales;
 f) l'indication des contributions d'autres bailleurs de fonds et celles de l'organisme bénéficiaire.
 3 Toute unité administrative de l'Etat, qui souhaite solliciter l'octroi d'une subvention dans le cadre de la solidarité internationale, doit soumettre une proposition de projet à l'examen
-préalable du service de la solidarité internationale avant le dépôt formel du dossier. (1)
+préalable du bureau de la solidarité internationale(6) avant le dépôt formel du dossier. (1)
 Art. 10 Instruction et décision
 1 Le département instruit les demandes reçues. Il peut solliciter du requérant tout renseignement ou pièce complémentaires ainsi que faire examiner le projet présenté par un expert
 indépendant.
@@ -213,10 +213,12 @@ Entrée en vigueur
 18.05.2010
 29.06.2011
 03.09.2012
+04.03.2013
 
 18.05.2010
 07.07.2011
 03.09.2012
+04.03.2013
 
 Modifications :
 1. n. : 3/1f, 3/1g, 5/5, 9/3, 21/3;
@@ -226,3 +228,4 @@ n.t. : 11/3
 3. n.t. : rectification selon 7C/1, B 2 05 (4/1, 11/2b, 11/2c, 11/2d)
 4. a. : 11/2f
 5. n.t. : rectification selon 7C/1, B 2 05 (4/1, 4/3, 11/2d, 11/2e)
+6. n.t. : rectification selon 7C/1, B 2 05 (4/2, 9/3)
