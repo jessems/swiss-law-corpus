@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 15.01"
 title: "Règlement sur les caisses de secours et primes d’ancienneté des sapeurs-pompiers des trois arrondissements ruraux du canton de Genève : lac et Arve, Arve et Rhône, Rhône et lac"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170166/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/170167/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30916"
 format: "pdf"
 ---
@@ -106,7 +106,7 @@ a) les dates des décès en cours d’exercice;
 b) les dates des stages dans plusieurs compagnies.
 2 Pour les années de service, les fractions de moins de 6 mois ne comptent pas, celles de plus de 6 mois comptent pour l’année entière.
 Art. 17(10) Déclarations des inspecteurs d’arrondissements
-Le service de la sécurité civile (11) signale aux bureaux des caisses les sanctions appliquées à des contrevenants.
+L’office cantonal de la protection de la population et des affaires militaires (14) signale aux bureaux des caisses les sanctions appliquées à des contrevenants.
 Art. 18 Déclaration pour l’assurance
 Les délégués fournissent un état nominatif de leur compagnie, arrêté au 31 décembre, avec les mutations en cours d’exercice. Cet état est contresigné par le chef de compagnie et visé
 par la mairie.
@@ -156,6 +156,7 @@ vigueur
 31.08.2010
 29.06.2011
 03.09.2012
+04.03.2013
 
 30.05.2002
 02.09.2004
@@ -164,6 +165,7 @@ vigueur
 31.08.2010
 07.07.2011
 03.09.2012
+04.03.2013
 
 Modifications :
 1. n.t. : 5/2; a. : 5/3
@@ -180,3 +182,4 @@ n.t. : 3, 10/1
 11. n.t. : rectification selon 7C/1, B 2 05 (17)
 12. n.t. : 10/1
 13. n.t. : rectification selon 7C/1, B 2 05 (10/1)
+14. n.t. : rectification selon 7C/1, B 2 05 (17)
