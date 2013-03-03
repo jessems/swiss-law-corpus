@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 16"
 title: "Loi sur la protection générale et l’aménagement des rives de l’Arve"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/176127/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/176128/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31479"
 format: "pdf"
 ---
@@ -72,7 +72,8 @@ Les oppositions à la création de la zone à protéger formées par :
 – M me Laure Brolliet,
 sont rejetées, dans la mesure où elles sont recevables, pour les motifs exposés dans le rapport de la commission chargée de l’étude de la présente loi.
 Art. 12
-Un exemplaire du plan n° 28616A-610-544-511-537-541 visé à l’article 2, certifié conforme par la présidente du Grand Conseil, est déposé, en annexe, aux Archives d’Etat.
+Un exemplaire du plan n° 28616A-610-544-511-537-541 visé à l’article 2, certifié conforme par la présidente du Grand Conseil, est déposé, en annexe, aux Archives d’Etat de
+Genève(5).
 
 RSG
 
@@ -94,14 +95,17 @@ Entrée en vigueur
 30.05.2006
 11.11.2008
 03.09.2012
+04.03.2013
 
 01.01.2000
 30.05.2006
 11.11.2008
 03.09.2012
+04.03.2013
 
 Modifications :
 1. n.t. : 5, 7 phr. 2, 8
 2. n.t. : rectification selon 7C/1, B 2 05 (5, 7, 10/1)
 3. n.t. : rectification selon 7C/1, B 2 05 (5, 7)
 4. n.t. : rectification selon 7C/1, B 2 05 (10/1, 10/2)
+5. n.t. : rectification selon 7C/1, B 2 05 (12)
