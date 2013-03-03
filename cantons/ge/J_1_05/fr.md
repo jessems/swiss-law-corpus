@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2011-09-27"
-source: "https://www.lexfind.ch/tolv/175299/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/175300/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31408"
 format: "pdf"
 ---
@@ -23,7 +23,8 @@ Le GRAND CONSEIL de la République et canton de Genève,
 vu l'arrêté fédéral concernant la convention internationale sur l'inspection du travail dans l'industrie et le commerce, du 16 juin 1949;
 vu l'arrêté fédéral modifiant et complétant l'arrêté qui concerne la convention internationale sur l'inspection du travail dans l'industrie et le commerce, du 8 mars 1971;
 vu la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964 (ci-après : la loi sur le travail) et ses ordonnances d'application;
-vu l'ordonnance du département fédéral de l'économie sur les activités dangereuses ou pénibles en cas de grossesse et de maternité, du 20 mars 2001;
+vu l'ordonnance du Département fédéral de l'économie, de la formation et de la recherche (10) sur les activités dangereuses ou pénibles en cas de grossesse et de maternité, du 20
+mars 2001;
 vu le titre sixième de la loi fédérale sur l'assurance-accidents, du 20 mars 1981;
 vu l'ordonnance fédérale sur la prévention des accidents et des maladies professionnelles, du 19 décembre 1983;
 vu la loi fédérale sur le travail à domicile, du 20 mars 1981;
@@ -95,8 +96,8 @@ Art. 7 Autorisation d'exploiter
 1 L'office délivre l'autorisation d'exploiter une entreprise industrielle ou assimilée, après consultation de l'autorité fédérale compétente, conformément à l'article 7, alinéa 3, de la loi sur le
 travail.
 2 Cette exigence vaut aussi bien pour les installations nouvelles, que pour les transformations ou agrandissements.
-3 La demande d'autorisation doit être présentée avant le début de l'exploitation.
 
+3 La demande d'autorisation doit être présentée avant le début de l'exploitation.
 4 L'office peut délivrer des autorisations provisoires d'exploiter lorsque des circonstances particulières le justifient.
 5 Sont réservées les dispositions applicables en vertu d'autres lois.
 
@@ -259,8 +260,8 @@ fédérale permettant d'étendre le champ d'application de la convention collect
 Art. 31 Obligation d'informer
 1 Les associations contractantes ou les commissions paritaires sont tenues d'adresser à l'office, dans les quinze jours qui suivent leur signature, toutes les conventions collectives de
 travail applicables à Genève, sous peine des sanctions prévues à l'article 46 de la présente loi.
-2 Il en va de même des accords complémentaires ou des modifications de ces conventions collectives.
 
+2 Il en va de même des accords complémentaires ou des modifications de ces conventions collectives.
 Art. 32 Information et documentation
 L'office tient à jour un état des conventions collectives de travail en vigueur à Genève, ainsi que de la documentation relative à la situation sociale dans le canton. Il met ces informations
 à disposition du public intéressé par tout moyen approprié, notamment par le biais de l'Internet.
@@ -336,8 +337,8 @@ Art. 39E (4) Délégation
 Section 2(4) Contrôle
 Art. 39F(4) Objet
 1 Le contrôle en matière de lutte contre le travail au noir vise notamment à détecter et à sanctionner :
-a) l'occupation de travailleurs non déclarés aux assurances sociales obligatoires;
 
+a) l'occupation de travailleurs non déclarés aux assurances sociales obligatoires;
 b) l'exécution non déclarée de travaux par des travailleurs percevant des prestations de l'assurance-chômage, d'une autre assurance ou de l'aide sociale;
 c) l'exécution de travaux dans le cadre d'un contrat de travail non désigné comme tel, avec pour effet de contourner toutes les dispositions légales (indépendance fictive);
 d) l'occupation de travailleurs étrangers en infraction aux dispositions du droit des étrangers;
@@ -419,8 +420,8 @@ Art. 50 Clause abrogatoire
 Sont abrogées :
 a) la loi instituant un service des relations du travail, du 6 octobre 1943;
 b) la loi d'application de la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 24 mai 1957;
-c) la loi d'application de la loi fédérale sur le travail, du 8 janvier 1966.
 
+c) la loi d'application de la loi fédérale sur le travail, du 8 janvier 1966.
 Art. 51 Entrée en vigueur
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle, à l'exception des dispositions suivantes dont l'entrée en vigueur est fixée au 1 er juin
 2004 :
@@ -464,6 +465,7 @@ n.t. : 12°cons.
 7. a. : section 6 du chap. IV, 39
 8. n.t. : rectification selon 7C/1, B 2 05 (47/1)
 9. n. : section 6 du chap. IV, 39
+10. n.t. : rectification selon 7C/1, B 2 05 (4°cons.)
 
 30.05.2006
 17.11.2006
@@ -480,9 +482,11 @@ n.t. : 12°cons.
 28.11.2010
 01.01.2011
 27.05.2011
+04.03.2013
 
 01.01.2011
 16.12.2010
 01.01.2011
 01.01.2011
 27.09.2011
+04.03.2013
