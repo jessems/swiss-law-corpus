@@ -1,17 +1,18 @@
 ---
 jurisdiction: "GE"
 number: "F 4 05.08"
-title: "Règlement fixant le tarif des émoluments applicables aux interventions effectuées par le service de la sécurité civile et le service de la police du feu"
+title: "Règlement fixant le tarif des émoluments applicables aux interventions effectuées par l’office cantonal de la protection de la population et des affaires militaires et le service de la police du feu"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170495/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/170496/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30950"
 format: "pdf"
 ---
 
 Règlement fixant le tarif des émoluments
-applicables aux interventions effectuées par le
-service de la sécurité civile et le service de la
+applicables aux interventions effectuées par
+l’office cantonal de la protection de la population
+et des affaires militaires(8) et le service de la
 police du feu (6)
 (REmFeu)
 
@@ -27,10 +28,8 @@ vu l’article 7 du règlement d’application de la loi sur la prévention des 
 vu l’article 10 de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée, du 17 décembre 1981, (2)
 arrête :
 Art. 1 (2) Tarif applicable
-Le tarif applicable par le service de la sécurité civile (ci-après : la sécurité civile) et le service de la police du feu (ci-après : la police du feu) pour leurs interventions est le suivant :
-
-(6)
-
+Le tarif applicable par l’office cantonal de la protection de la population et des affaires militaires (8) (ci-après : l’office cantonal (8)) et le service de la police du feu (ci-après : la police du
+feu) pour leurs interventions est le suivant :(6)
 a) intervention d'un chef de service,
 par heure :
 
@@ -57,13 +56,13 @@ par heure :
 80 F
 
 Art. 2 (5) Gratuité
-Les inspections et les contrôles décidés par la sécurité civile et la police du feu ainsi que ceux demandés par des services et organismes officiels sont effectués gratuitement.
+Les inspections et les contrôles décidés par l’office cantonal (8) et la police du feu ainsi que ceux demandés par des services et organismes officiels sont effectués gratuitement.
 Art. 3 Interventions ultérieures
 1 L’émolument pour les contrôles supplémentaires, déplacements compris, ainsi que pour chaque intervention qui n’a pu être effectuée du fait de l’exploitant, est en principe calculé sur
 la base du tarif fixé à l’article 1.(3)
 2 Toutefois, un émolument minimum est fixé à 150 F.
 Art. 3A (2) Cours d’instruction des équipes d’entreprises
-1 Les émoluments des cours d'instruction donnés par la sécurité civile sont calculés en fonction du type de cours et de sa durée, mais s'élèvent au minimum à 100 F. (5)
+1 Les émoluments des cours d'instruction donnés par l’office cantonal (8) sont calculés en fonction du type de cours et de sa durée, mais s'élèvent au minimum à 100 F. (5)
 2 Un émolument supplémentaire est facturé à l’entreprise dont le personnel astreint ne s’est pas présenté au cours d’instruction; il correspond au minimum au montant du prix demandé
 pour le cours.
 Art. 4 (6) Remboursement de frais
@@ -74,12 +73,16 @@ RSG
 
 Intitulé
 
-Date d'adoption Entrée en vigueur
-
 F 4 05.08
 
-R fixant le tarif des émoluments applicables aux interventions effectuées par le service de la sécurité
-civile et le service de la police du feu
+R fixant le tarif des émoluments applicables aux interventions effectuées par l’office cantonal de la protection
+de la population et des affaires militaires et le service de la police du feu
+
+Date
+d'adoption
+
+Entrée en
+vigueur
 
 21.01.1991
 
@@ -92,6 +95,7 @@ civile et le service de la police du feu
 22.07.2009
 29.06.2011
 03.09.2012
+04.03.2013
 
 14.05.1992
 04.08.1994
@@ -100,6 +104,7 @@ civile et le service de la police du feu
 30.07.2009
 07.07.2011
 03.09.2012
+04.03.2013
 
 Modifications :
 1. n.t. : 4
@@ -109,3 +114,4 @@ Modifications :
 5. n.t. : intitulé du règlement, 1 phr.1, 1/a, 2, 3A/1
 6. n.t. : intitulé du règlement, 1 phr. 1, 4
 7. n.t. : rectification selon 7C/1, B 2 05 (4)
+8. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1 phr. 1, 2, 3A/1)
