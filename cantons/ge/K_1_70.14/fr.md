@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.14"
 title: "Règlement sur les substances dangereuses dans l'environnement bâti"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170536/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/170537/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30956"
 format: "pdf"
 ---
@@ -47,8 +47,8 @@ Art. 3 Missions du service
 1 Le service s'assure du respect de la législation en matière de substances dangereuses et autres substances dans l'environnement bâti et de l'application correcte des directives
 émises par les autorités fédérales; il élabore les éventuelles directives cantonales complémentaires.
 2 Il accomplit les tâches et prend les mesures prévues dans le présent règlement.
-3 Il collabore avec les services cantonaux concernés, en particulier l'office cantonal de l'inspection et des relations du travail, l’office de l’urbanisme (1), les services de la sécurité civile,
-du pharmacien cantonal, de géologie, sols et déchets et le secteur santé du personnel de l'Etat.
+3 Il collabore avec les services cantonaux concernés, en particulier l'office cantonal de l'inspection et des relations du travail, l’office de l’urbanisme (1), l’office cantonal de la protection
+de la population et des affaires militaires(2), le service du pharmacien cantonal, le service de géologie, sols et déchets et le secteur santé du personnel de l'Etat.
 Art. 4 Définitions
 1 Les substances dangereuses dans l'environnement bâti sont l'amiante, les biphényles polychlorés (PCB) et les substances figurant dans l'annexe 1 de l'ordonnance fédérale sur la
 réduction des risques liés aux produits chimiques, du 18 mai 2005.
@@ -153,8 +153,11 @@ Entrée en vigueur
 18.09.2008
 
 03.09.2012
+04.03.2013
 
 03.09.2012
+04.03.2013
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3)
+2. n.t. : rectification selon 7C/1, B 2 05 (3/3)
