@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 05.01"
 title: "Règlement d’application de la loi sur la promotion de l’agriculture"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/178244/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/178245/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31686"
 format: "pdf"
 ---
@@ -315,9 +315,9 @@ dossiers.
 3 La décision d'octroi peut être assortie de conditions et charges.
 4 Les modalités de traitement des dossiers et d'octroi des subventions sont réglées par voie de directive.
 Art. 36 Protection des cultures
-1 Les cultures agricoles et horticoles productrices sont protégées conformément aux prescriptions de l'ordonnance sur la protection des végétaux, du 28 février 2001 (OPV), de
-l'ordonnance du Département fédéral de l'économie sur les végétaux interdits, du 15 avril 2002, et de l'ordonnance du Département fédéral de l'économie sur les contributions fédérales
-aux indemnités versées à la suite de l'application de mesures phytosanitaires officielles à l'intérieur du pays, du 22 janvier 2001.
+1 Les cultures agricoles et horticoles productrices sont protégées conformément aux prescriptions de l'ordonnance fédérale sur la protection des végétaux, du 27 octobre 2010 (11), de
+l'ordonnance du Département fédéral de l'économie, de la formation et de la recherche (11) sur les végétaux interdits, du 15 avril 2002, et de l'ordonnance du Département fédéral de
+l'économie sur les contributions fédérales aux indemnités versées à la suite de l'application de mesures phytosanitaires officielles à l'intérieur du pays, du 22 janvier 2001.
 2 Le canton peut également prendre des mesures phytosanitaires face à des organismes nuisibles.
 3 La direction générale (3) organise et gère la station phytosanitaire cantonale (ci-après : la station).
 Art. 37 Tâches de la direction générale (3)
@@ -400,7 +400,9 @@ a) pour les subventions :
 600 F
 
 4° au-delà de 100 000 et jusqu'à 1 000 000 F 1 000 F
-5° au-delà de 1 000 000 F
+5°
+
+au-delà de 1 000 000 F
 
 10 000 F
 
@@ -478,3 +480,5 @@ n.t. : 35/1;
 a. :35/3
 10. n.t. : rectification selon 7C/1, B 2 05 (35/5)
 03.09.2012 03.09.2012
+11. n.t. : rectification selon 7C/1, B 2 05 (36/1)
+04.03.2013 04.03.2013
