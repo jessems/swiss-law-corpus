@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.01"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/173016/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/173017/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31196"
 format: "pdf"
 ---
@@ -127,8 +127,8 @@ c) une prolongation de la durée de la formation.
 
 Chapitre III Formation professionnelle initiale de 3 ou 4 ans
 Art. 15 Mesures particulières
-1 L’office s’assure régulièrement du bon déroulement de la formation de l’ensemble des personnes en formation professionnelle de trois ou quatre ans (ci-après : formation avec
-certificat) en concertation avec l’école professionnelle, les formateurs et formatrices en entreprise ainsi que les personnes chargées de l’organisation des cours interentreprises.
+1 L’office s’assure régulièrement du bon déroulement de la formation de l’ensemble des personnes en formation professionnelle de 3 ou 4 ans (ci‑après : formation avec certificat) en
+concertation avec l’école professionnelle, les formateurs et formatrices en entreprise ainsi que les personnes chargées de l’organisation des cours interentreprises.
 2 L’office peut soumettre une personne en formation avec certificat à un examen intermédiaire, soit de sa propre initiative, soit à la demande de l’école professionnelle, du prestataire de
 la formation, des représentants légaux de la personne en formation ou du commissaire ou de la commissaire de formation lorsque :
 a) il y a doute sur les aptitudes professionnelles de la personne en formation, notamment si ses résultats sont insuffisants;
@@ -141,17 +141,18 @@ Titre IV Formation professionnelle supérieure
 Art. 16(6) Procédure de reconnaissance et surveillance
 1 Conformément aux articles 16 à 18 de l'ordonnance fédérale concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles
 supérieures, du 11 mars 2005, l'office préavise les demandes de reconnaissance des filières de formation professionnelle supérieure.
-2 Les organisations du monde du travail privées et actives à l’échelle nationale soumettent directement leur demande de reconnaissance à l’Office fédéral de la formation
-professionnelle et de la technologie (ci-après : l’office fédéral).
-3 L'office exerce la surveillance des écoles supérieures lorsqu'elles offrent des filières de formation reconnues par l'office fédéral.
-4 Dès réception de la décision de reconnaissance de la filière par l'office fédéral, l'office réexamine, tous les 3 ans, si les conditions de reconnaissance sont toujours respectées.
+2 Les organisations du monde du travail privées et actives à l’échelle nationale soumettent directement leur demande de reconnaissance au Secrétariat d’Etat à la formation, à la
+recherche et à l’innovation(7) (ci-après : secrétariat d’Etat (7)).
+3 L'office exerce la surveillance des écoles supérieures lorsqu'elles offrent des filières de formation reconnues par le secrétariat d’Etat (7).
+4 Dès réception de la décision de reconnaissance de la filière par le secrétariat d’Etat (7), l'office réexamine, tous les 3 ans, si les conditions de reconnaissance sont toujours
+respectées.
 5 L'office désigne 2 personnes expertes indépendantes, afin de procéder à l'examen des conditions de reconnaissance dans un délai de 3 mois. L'école peut demander de récuser les
 personnes expertes désignées en cas de doute fondé sur leur indépendance.
 6 Les personnes expertes sont spécialisées dans le domaine d'enseignement de la filière examinée.
 7 A l'occasion d'une visite chez le prestataire de formation, les personnes expertes examinent, dans le cadre d'un entretien avec la direction de l'école supérieure, si les conditions
 formelles liées à la reconnaissance sont toujours respectées.
-8 Sur la base des résultats transmis par les personnes expertes, l'office rédige un rapport à l'intention de l'office fédéral. Le rapport doit être transmis au plus tard 6 mois après le début
-de l'examen.
+8 Sur la base des résultats transmis par les personnes expertes, l'office rédige un rapport à l'intention du secrétariat d’Etat (7). Le rapport doit être transmis au plus tard 6 mois après le
+début de l'examen.
 Art. 17 Examens professionnels cantonaux
 1 Les associations professionnelles qui organisent des filières de formation supérieure conduisant à l’obtention d’un brevet cantonal établissent un règlement d’examen qui est soumis à
 l’approbation du département après consultation du conseil interprofessionnel pour la formation.
@@ -169,8 +170,8 @@ g) la taxe d’examen, le cas échéant.
 Art. 18(6) Recours
 1 Peuvent faire l'objet d'un recours auprès de l'office dans un délai de 30 jours à compter de la notification de la décision :
 a) les décisions prises par la commission d'examen prévue à l'article 17, alinéa 2, du présent règlement;
-b) les décisions prises par un établissement privé d'enseignement supérieur (ES) reconnu par l'office fédéral et ayant un mandat du canton au sens de l'article 61, alinéa 1, lettre
-a, de la loi fédérale sur la formation professionnelle, du 13 décembre 2002.
+b) les décisions prises par un établissement privé d'enseignement supérieur (ES) reconnu par le secrétariat d’Etat (7) et ayant un mandat du canton au sens de l'article 61, alinéa
+1, lettre a, de la loi fédérale sur la formation professionnelle, du 13 décembre 2002.
 2 Les décisions relatives à une évaluation ou à une appréciation selon un système de notes ou par toute autre méthode peuvent faire l'objet d'un recours uniquement pour motif
 d'illégalité ou d'arbitraire.
 3 Les décisions de l'office peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice dans un délai de 30 jours dès leur notification.
@@ -180,7 +181,6 @@ Art. 19 Délivrance des brevets cantonaux
 2 L’office tient le rôle des brevets cantonaux délivrés.
 
 Titre V Cours interentreprises
-
 Art. 20 Organisation des cours interentreprises
 1 Avec le concours du département, l’organisation des cours interentreprises incombe aux associations professionnelles. A défaut d’association professionnelle en mesure d’assurer
 cette tâche, l’office recourt aux cours interentreprises intercantonaux.
@@ -266,8 +266,8 @@ b) attribution de la note de 1,0 à la branche dont fait partie l’épreuve con
 c) invalidation de l’ensemble des examens de la session concernée.
 Art. 30 Cours pour experts et expertes aux examens
 Les experts et les expertes participant aux procédures de qualification doivent suivre les cours pour experts et expertes spécifiques aux formations évaluées, prévus à l’article 47 de la
-loi.
 
+loi.
 Art. 31(6) Recours
 1 La décision relative au résultat de la procédure de qualification, au sens des articles 39, alinéa 1 (examens partiels), 48 ou 82, alinéa 6, de la loi, suite à une évaluation ou à une
 appréciation selon un système de notes ou par toute autre méthode, peut faire l'objet d'un recours auprès de l'office uniquement pour motif d'illégalité ou d'arbitraire.
@@ -353,8 +353,8 @@ permettre à la personne en formation de poursuivre sa formation professionnelle
 
 Titre VIII Reconnaissance de titres privés
 Chapitre I Généralités
-Art. 39(6) Autorité de reconnaissance et principes généraux
 
+Art. 39(6) Autorité de reconnaissance et principes généraux
 1 Le département peut reconnaître, dans le domaine des professions régies par la loi, un titre délivré par une association professionnelle, une institution d'utilité publique, un organisme
 de formation privé ou un centre de formation rattaché à une collectivité publique (ci-après : institution).
 2 Pour être habilitée à déposer une demande de reconnaissance, l'institution doit :
@@ -437,9 +437,9 @@ Titre IX Financement et fondation(1) en faveur de la formation professionnelle e
 Chapitre I Financement
 Art. 52 Modalités de financement
 1 Le département décide de l’octroi des indemnités et des aides financières (ci-après : contributions financières).
+
 2 Les contributions financières sont calculées sur la base soit :
 a) d’une unité de prestations;
-
 b) d’une unité horaire;
 c) d’une indemnité journalière déterminée en fonction du nombre de personnes en formation.
 3 Le département définit les critères de calcul en se fondant sur les catégorisations des bénéficiaires et sur la nature de leurs activités. Il se réfère, pour déterminer les montants
@@ -518,9 +518,9 @@ Art. 64 Séances du conseil
 Art. 65 Commission et experts
 1 Le conseil peut constituer parmi ses membres et leurs suppléants ou suppléantes autant de commissions qu’il est nécessaire.
 2 Le conseil peut faire appel à des experts.
+
 Art. 66 Indemnités
 Les personnes participant aux séances du conseil et des commissions convoquées par le secrétariat reçoivent une indemnité dont le montant est fixé par le Conseil d’Etat.
-
 Art. 67(1) Organe de contrôle de la comptabilité de la fondation
 Sous réserve de la compétence de l’inspection cantonale des finances, le contrôle de la comptabilité de la fondation est soumis à une société fiduciaire agréée par la Chambre des
 experts comptables, conformément à l’article 12 des statuts de la fondation.
@@ -601,9 +601,9 @@ Art. 80 Séances et décisions
 peuvent en demander la convocation.
 2 Les décisions sont prises à la majorité des membres présents; en cas d'égalité, la voix du président ou de la présidente est prépondérante.
 3 Les décisions ne lient pas les départements concernés.
+
 Art. 81 Bureau
 Sur convocation de son président ou de sa présidente, le bureau se réunit aussi souvent qu’il est nécessaire, mais au moins une fois par trimestre.
-
 Art. 82(2) Indemnités
 Les participants et participantes aux séances des groupes de travail convoqués par le secrétariat sont rémunérés selon les modalités prévues par le règlement sur les commissions
 officielles, du 10 mars 2010.
@@ -686,9 +686,9 @@ Art. 88 Composition de la commission
 2 Elle comprend en nombre égal des personnes représentant les associations professionnelles d’employeurs et d’employeuses, de travailleurs et de travailleuses des métiers
 regroupés au sein du pôle de formation concerné, ainsi que des personnes représentant le département et les établissements de droit public concernés.
 3 Dans la composition de la commission, il est tenu compte de la structure et de l’organisation du pôle de formation.
+
 Art. 89 Organisation de la commission
 1 Une commission se réunit aussi souvent qu'il est nécessaire mais au moins une fois par an; le tiers de ses membres peut en demander la convocation.
-
 2 Le président ou la présidente de la commission peut convoquer une séance extraordinaire.
 3 L'office établit l'ordre du jour de la première séance de la législature et convoque les membres de la commission. Jusqu'à désignation du bureau conformément à l'article 90 du
 présent règlement, la présidence de la première séance est exercée par une personne représentant l'office.
@@ -761,3 +761,5 @@ Remplacement de « fonds » par « fondation » : 21/3, 23/2, 23/3, 24/1, 24/2, 
 6. n. : 31A, section 1 du chap. II du titre X, section 2 du chap. II du titre X, 86A, 86B, 86C, 86D;
 09.05.2012 15.05.2012
 n.t. : 16, 17/2, 18, 25/3, 28/1, 31, 39, 52/3, chap. II du titre X, 93
+7. n.t. : rectification selon 7C/1, B 2 05 (16/2, 16/3, 16/4, 16/8, 18/1b)
+04.03.2013 04.03.2013
