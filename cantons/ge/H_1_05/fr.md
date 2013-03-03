@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/173909/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/173910/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -94,8 +94,8 @@ ouvrage à usage public. A titre exceptionnel, il est possible de compenser jusq
 Art. 7C (21) Taxes de parcage sur la voie publique
 1 Aux endroits où le parcage est de durée limitée, des parcomètres peuvent être installés pour contrôler la durée autorisée du stationnement des voitures automobiles.
 2 Le Conseil d’Etat fixe les modalités de perception ainsi que le tarif applicable en tenant compte du lieu, du type de parcage ou d’autres éléments. Le tarif ne peut pas excéder 2 F par
-heure. Ce montant peut être adapté à l’évolution de l’indice genevois des prix à la consommation par règlement. (2)
 
+heure. Ce montant peut être adapté à l’évolution de l’indice genevois des prix à la consommation par règlement. (2)
 Art. 7D (21) Zones de parcage
 1 La réglementation locale du trafic peut prescrire des dispositions particulières concernant le parcage de véhicules des habitants d’un secteur ou de tout autre cercle déterminé
 d’usagers, selon des modalités que le Conseil d’Etat fixe par règlement.
@@ -170,13 +170,14 @@ questions importantes intéressant le domaine de la circulation.
 
 Chapitre VI(16) Tribunal administratif de première instance(20)
 Art. 17(16) Compétence
-Le Tribunal administratif de première instance (20) est compétent pour statuer en première instance sur les recours portant sur les décisions prises par l'office cantonal des automobiles
-et de la navigation en application de la loi fédérale sur la circulation routière, du 19 décembre 1958.
+Le Tribunal administratif de première instance (20) est compétent pour statuer en première instance sur les recours portant sur les décisions prises par l'office cantonal des véhicules (23)
+en application de la loi fédérale sur la circulation routière, du 19 décembre 1958.
 [Art. 18, 19] (6)
 
 Chapitre VII Disposition pénale
 Art. 20 Disposition pénale
 1 Les contrevenants aux dispositions de la présente loi sont passibles de l'amende. (14)
+
 2 La complicité est punissable.
 
 Chapitre VIII Dispositions finales et transitoires
@@ -254,8 +255,10 @@ Entrée en vigueur
 23.05.2012
 
 03.09.2012
+04.03.2013
 
 03.09.2012
+04.03.2013
 
 Modifications et commentaire :
 a. ad 10 : (autre date d’entrée en vigueur)
@@ -282,3 +285,4 @@ a. ad 10 : (autre date d’entrée en vigueur)
 21. n. : (d. : section 3 du chap. II >> section 4 du chap. II) section 3 du chap. II,
 (d. : 7 >> 7C) 7, ( d. : 7A >> 7D) 7A, 7B
 22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 9, 12/5, 13)
+23. n.t. : rectification selon 7C/1, B 2 05 (17)
