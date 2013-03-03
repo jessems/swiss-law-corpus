@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.12"
 title: "Règlement d'application de l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/171636/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/171637/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31054"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ de la direction générale de la nature et du paysage (2) selon le domaine d'app
 2 Le pharmacien cantonal délivre les autorisations relatives à l'utilisation de fluides frigorigènes dans les installations stationnaires, ainsi que prévu au chapitre 3.3 de l'annexe 2.10 de
 l'ordonnance fédérale. Cette délivrance se déroule selon une procédure fixée avec les autres autorités concernées, soit :
 a) l’office de l’urbanisme (4), pour les installations ayant un impact constructif;
-b) le service de l'énergie(2), pour les installations de climatisation.
+b) l’office cantonal de l’énergie (5), pour les installations de climatisation.
 3 La direction générale de la nature et du paysage (2) délivre les autorisations exceptionnelles mentionnées au chapitre 1.2, alinéa 3, de l'annexe 2.5 de l'ordonnance fédérale.
 Art. 3 Prélèvements d'échantillons
 1 A titre d'expertise, les autorités visées à l'article 1 peuvent prélever des échantillons.
@@ -86,14 +86,17 @@ Entrée en vigueur
 11.11.2008
 01.01.2011
 03.09.2012
+04.03.2013
 
 01.01.2008
 11.11.2008
 01.01.2011
 03.09.2012
+04.03.2013
 
 Modifications :
 1. n.t. : 1/3
 2. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2/1, 2/2a, 2/2b, 2/3, 3/2, 5)
 3. n.t. : rectification selon 7C/1, B 2 05 (7/3)
 4. n.t. : rectification selon 7C/1, B 2 05 (2/2a)
+5. n.t. : rectification selon 7C/1, B 2 05 (2/2b)
