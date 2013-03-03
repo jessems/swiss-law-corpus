@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.06"
 title: "Règlement d’application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour l’environnement"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/175025/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/175026/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31378"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ c) d’édicter des directives relatives à l’information de la population sur
 d) de rendre régulièrement compte au Conseil d’Etat du suivi de ses activités.
 Art. 4 (3) Composition
 1 La commission est composée des représentants des services suivants, nommés par le Conseil d'Etat : (10)
-a) le service de la sécurité civile (9);
+a) l’office cantonal de la protection de la population et des affaires militaires (12);
 b) la direction générale de l'eau (7);
 c) le service de l'environnement des entreprises (ci-après : service); (10)
 d) la police;
@@ -251,8 +251,10 @@ vigueur
 16.12.2010
 
 03.09.2012
+04.03.2013
 
 03.09.2012
+04.03.2013
 
 Modifications :
 1. n.t. : 11/1a
@@ -269,3 +271,4 @@ Remplacement de « office » par « service » : 7, 8, 9, 10, 11/2, 15, 16;
 a. : 4/1g (d. : 4/1h >> 4/1g),
 13/l (d. : 13/m-n >> 13/l-m)
 11. n.t. : rectification selon 7C/1, B 2 05 (4/1f, 8/m, 12/2, 14/1)
+12. n.t. : rectification selon 7C/1, B 2 05 (4/1a)
