@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 02.02"
 title: "Règlement d'application de la loi fédérale sur l'approvisionnement économique du pays"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177815/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/177816/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31642"
 format: "pdf"
 ---
@@ -37,9 +37,9 @@ santé(4).
 département des affaires régionales, de l'économie et de la santé (4).
 3 Le délégué cantonal dirige l'organisation de l'approvisionnement économique du pays, en collaboration avec les services de l'administration cantonale ainsi que les communes qui
 sont engagés dans les processus de réglementation et de rationnement, en particulier :
-a) l’office cantonal des automobiles et de la navigation (3);
+a) l’office cantonal des véhicules (5);
 b) le service du commerce;(2)
-c) le service de l'énergie (3);
+c) l’office cantonal de l’énergie (5);
 d) les offices communaux d'approvisionnement économique du pays.
 4 En cas de besoin, le délégué cantonal requiert le concours d'autres services de l'administration cantonale.
 Art. 3 Compétences
@@ -91,14 +91,17 @@ Entrée en vigueur
 17.10.2007
 11.11.2008
 18.05.2010
+04.03.2013
 
 30.05.2006
 01.12.2007
 11.11.2008
 18.05.2010
+04.03.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
 2. n.t. : 2/3b
 3. n.t. : rectification selon 7C/1, B 2 05 (2/3a, 2/3c)
 4. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/2)
+5. n.t. : rectification selon 7C/1, B 2 05 (2/3a, 2/3c)
