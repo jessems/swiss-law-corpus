@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.06"
 title: "Règlement sur les noms géographiques et la numérotation des bâtiments"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/169975/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/169976/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30896"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ Art. 8 Composition
 a) le géomètre cantonal, directeur du service, qui la préside;
 b) 1 autre représentant du service;
 c) 1 représentant de l’office de l’urbanisme (4);
-d) 1 représentant des Archives d'Etat;
+d) 1 représentant des Archives d'Etat de Genève (5);
 e) 1 représentant de l'Association des communes genevoises;
 f) 1 représentant de la Ville de Genève;
 g) 1 historien.
@@ -211,14 +211,17 @@ Entrée en vigueur
 18.05.2010
 25.07.2012
 03.09.2012
+04.03.2013
 
 01.06.2010
 18.05.2010
 01.08.2012
 03.09.2012
+04.03.2013
 
 Modifications :
 1. n.t. : 5°cons., 8/2
 2. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5)
 3. n.t. : 13
 4. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5, 8/1c)
+5. n.t. : rectification selon 7C/1, B 2 05 (8/1d)
