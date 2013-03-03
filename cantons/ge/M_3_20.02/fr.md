@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 20.02"
 title: "Règlement d’application de la loi fédérale sur les épizooties"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170248/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/170249/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30924"
 format: "pdf"
 ---
@@ -126,7 +126,7 @@ Art. 31 Mention dans le permis de circulation
 1 L’utilisation de véhicules automobiles et de remorques pour des transports réguliers d’animaux vivants à onglons, au sens de l’article 74, alinéa 2, de l’ordonnance fédérale sur les
 règles de la circulation routière, du 13 novembre 1962, doit faire l’objet d’une mention dans le permis de circulation attestant que ces véhicules sont reconnus propres à de tels
 transports.
-2 La mention est faite par l’office cantonal des automobiles et de la navigation (24) sur préavis du service. Celui-ci examine si le véhicule présenté répond aux exigences fédérales. (23)
+2 La mention est faite par l’office cantonal des véhicules (29) sur préavis du service. Celui-ci examine si le véhicule présenté répond aux exigences fédérales. (23)
 3 Le service contrôle périodiquement l'étanchéité des véhicules destinés à transporter des animaux à onglons en cas d'épizooties. (23)
 4 La mention dans le permis de circulation n’est pas nécessaire pour le transport occasionnel, par leurs détenteurs, d’animaux élevés ou introduits dans leurs exploitations comme bétail
 de rente ou d’engraissement.
@@ -481,6 +481,7 @@ chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107
 26. n.t. : rectification selon 7C/1, B 2 05 (108)
 27. a. : 25/4, 25/5, 27, 29, 29A
 28. n.t. : rectification selon 7C/1, B 2 05 (1/3, 32)
+29. n.t. : rectification selon 7C/1, B 2 05 (31/2)
 
 16.10.1970 27.10.1970
 01.06.1971 21.06.1971
@@ -514,3 +515,4 @@ chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107
 01.01.2011 01.01.2011
 27.07.2011 30.08.2011
 03.09.2012 03.09.2012
+04.03.2013 04.03.2013
