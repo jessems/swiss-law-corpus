@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.65"
 title: "Règlement du centre de Lullier"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/176035/fr"
+version: "2013-03-04"
+source: "https://www.lexfind.ch/tolv/176036/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31472"
 format: "pdf"
 ---
@@ -146,8 +146,8 @@ de l’école.
 Titre II Ecole d’horticulture
 Chapitre I Conditions de formation
 Art. 22 Définition
-1 L’école d’horticulture est une école professionnelle pour la formation au métier d’horticulteur complet. Elle dispense en quatre ans, un enseignement professionnel technique et de
-culture générale.
+1 L’école d’horticulture est une école professionnelle pour la formation au métier d’horticulteur complet. Elle dispense en 4 ans, un enseignement professionnel technique et de culture
+générale.
 2 Cet enseignement comprend le programme de préparation au diplôme spécifique et à la maturité professionnelle technico-agricole.
 3 L’horticulteur complet est formé dans les domaines de l’arboriculture fruitière, de l’arboriculture ornementale, de la culture maraîchère, de la floriculture et des techniques de parcs et
 jardins.
@@ -159,10 +159,10 @@ cours d’une école d’horticulture.
 4 A la fin des études, ils reçoivent un certificat de spécialisation décerné par le département, sous réserve d’avoir subi avec succès les examens de la branche considérée.
 Art. 24 Programme de formation
 1 Le règlement des études précise le programme des cours; il est arrêté par le département et approuvé par l’autorité fédérale compétente.
-2 D’une manière générale, il répond aux exigences édictées par l’office fédéral de la formation professionnelle et de la technologie, dans les domaines considérés.
+2 D’une manière générale, il répond aux exigences édictées par le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (7), dans les domaines considérés.
 3 Exceptionnellement, le programme des cours peut être modifié si l’évolution de la profession l’exige, sous réserve d’une information préalable des élèves au début de l’année.
 Art. 25 Matières d’enseignement
-Les objectifs généraux et particuliers répondent aux exigences minimales édictées par l’office fédéral de la formation professionnelle et de la technologie, dans chacun des domaines
+Les objectifs généraux et particuliers répondent aux exigences minimales édictées par le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (7), dans chacun des domaines
 considérés.
 Art. 26 Stages
 1 Pendant la 3 e année, des stages professionnels d’une durée minimale de 8 semaines sont organisés par l’école dans des entreprises horticoles suisses. Ils sont sanctionnés par une
@@ -215,10 +215,10 @@ professionnel technique et de culture générale.
 2 Cet enseignement comprend le programme de préparation au diplôme spécifique et à la maturité professionnelle artisanale.
 Art. 33 Programme de formation
 1 Le règlement des études précise le programme des cours; il est arrêté par le département et approuvé par l’autorité fédérale compétente.
-2 D’une manière générale, il répond aux exigences édictées par l’office fédéral de la formation professionnelle et de la technologie, dans les domaines considérés.
+2 D’une manière générale, il répond aux exigences édictées par le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (7), dans les domaines considérés.
 3 Exceptionnellement, le programme des cours peut être modifié si l’évolution de la profession l’exige, sous réserve d’une information préalable des élèves au début de l’année.
 Art. 34 Matières d’enseignement
-Les objectifs généraux et particuliers répondent aux exigences minimales édictées par l’office fédéral de la formation professionnelle et de la technologie, dans chacun des domaines
+Les objectifs généraux et particuliers répondent aux exigences minimales édictées par le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (7), dans chacun des domaines
 considérés.
 Art. 35 Stages
 1 Pendant les 2 e , 3 e et 4 e années, des stages professionnels sont organisés par l’école dans des entreprises de fleuristes, selon le règlement de stage édicté par l’école. Ils sont
@@ -249,8 +249,8 @@ portant la mention « avec approbation » et ceux dont la moyenne n’est pas in
 Art. 39 Classement final
 Le classement des candidats au diplôme est déterminé par le total général des moyennes annuelles des 4 années et des examens, divisé par 5; il est arrondi à une décimale près.
 Art. 40 Possibilité de refaire un examen ou l’année
-1 L’élève qui obtient une note inférieure à 4 dans une des disciplines professionnelles a la possibilité de se représenter à cet examen à la session suivante, à la condition que sa
 
+1 L’élève qui obtient une note inférieure à 4 dans une des disciplines professionnelles a la possibilité de se représenter à cet examen à la session suivante, à la condition que sa
 moyenne générale des 4 années d’études (théorie et pratique combinées) ne soit pas inférieure à la note 4.
 2 L’élève qui obtient une note inférieure à 4 dans plusieurs disciplines professionnelles et à la condition que sa moyenne générale des 4 années d’études (théorie et pratique combinées)
 ne soit pas inférieure à la note 4, a la possibilité :
@@ -300,10 +300,12 @@ Entrée en vigueur
 02.11.2005
 17.03.2008
 18.05.2010
+04.03.2013
 
 15.10.2005
 01.04.2008
 18.05.2010
+04.03.2013
 
 Modifications :
 1. n. : 10°cons., 1/2, 5/2, 28A, 37A;
@@ -316,3 +318,4 @@ n.t. : 13/1
 4. a. : 8°cons., titre IV, 41-46
 5. n.t. : 5°cons.
 6. n.t. : rectification selon 7C/1, B 2 05 (1/3, 13/1)
+7. n.t. : rectification selon 7C/1, B 2 05 (24/2, 25, 33/2, 34)
