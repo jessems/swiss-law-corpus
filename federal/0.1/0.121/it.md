@@ -4,8 +4,8 @@ sr: "0.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925"
 title: "Trattato del 1<sup>o</sup> dicembre 1959 sull'Antartide"
 lang: "it"
-version: "2009-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20090309/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20090309-it-pdf-a.pdf"
+version: "2013-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20130306/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20130306-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvato dall’Assemblea federale il 22 giugno 19902
 Istrumento di adesione depositato dalla Svizzera il 15 novembre 1990
 Entrato in vigore per la Svizzera il 15 novembre 1990
 
-(Stato 9 marzo 2009)
+(Stato 6 marzo 2013)
 
 I Governi dell’Argentina, dell’Australia, dei Belgio, del Cile, della Repubblica
 Francese, del Giappone, della Nuova Zelanda, della Norvegia, dell’Unione SudAfricana, dell’Unione delle Repubbliche Socialiste Sovietiche, del Regno Unito di
@@ -317,7 +317,7 @@ Fatto a Washington il primo dicembre millenovecentocinquantanove.
 
 Cooperazione internazionale
 
-Campo d'applicazione il 9 marzo 20094
+Campo d’applicazione il 6 marzo 20134
 Stati partecipanti
 
 Ratifica
@@ -353,19 +353,18 @@ Grecia
 Guatemala
 Indiaa
 Italiaa
+Malaysia
 Monaco
 Norvegiaa
 Nuova Zelandaa
-Paesi Bassia
-Antille olandesi
+Peasi Bassia
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
+Pakistan
 Papua Nuova Guinea
-Perùa
-Poloniaa
-Regno Unitoa
-Romania
-Russiaa
-Slovacchia
 
 23 giugno
 1961
@@ -413,6 +412,8 @@ Slovacchia
 1983 A
 18 marzo
 1981 A
+31 ottobre
+2011 A
 31 maggio
 2008 A
 24 agosto
@@ -422,18 +423,8 @@ Slovacchia
 1967 A
 30 marzo
 1967
-1° gennaio 1986
-16 marzo
-1981 S
-10 aprile
-1981 A
-8 giugno
-1961 A
-31 maggio
-1960
-15 settembre 1971 A
-2 novembre 1960
-15 settembre 1993 S
+30 marzo
+1967
 
 23 giugno
 23 giugno
@@ -461,26 +452,13 @@ Slovacchia
 31 luglio
 19 agosto
 18 marzo
+31 ottobre
 31 maggio
 23 giugno
 23 giugno
 30 marzo
 30 marzo
-1° gennaio
-16 marzo
-10 aprile
-23 giugno
-23 giugno
-15 settembre
-23 giugno
-1° gennaio
-
-4
-
-8
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+30 marzo
 
 1961
 1961
@@ -508,19 +486,41 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1991
 1983
 1981
+2011
 2008
 1961
 1961
 1967
 1967
-1986
+1967
+
+30 marzo
+30 marzo
+1° marzo
+16 marzo
+
+30 marzo
+30 marzo
+1° marzo
+16 marzo
+
+1967
+1967
+2012
 1981
-1981
-1961
-1961
-1971
-1961
-1993
+
+4
+
+8
+
+1967
+1967
+2012 A
+1981 S
+
+RU 2003 2399, 2009 1295 e 2013 821.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.121
 
@@ -533,6 +533,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Perùa
+Poloniaa
+Portogallo
+Regno Unitoa
+Romania
+Russiaa
+Slovacchia
 Spagnaa
 Stati Unitia
 Sudafricaa
@@ -544,6 +551,13 @@ Ungheria
 Uruguaya
 Venezuela
 
+10 aprile
+8 giugno
+29 gennaio
+31 maggio
+15 settembre
+2 novembre
+15 settembre
 31 marzo
 18 agosto
 21 giugno
@@ -559,6 +573,13 @@ a
 
 Entrata in vigore
 
+1981 A
+1961 A
+2010 A
+1960
+1971 A
+1960
+1993 S
 1982 A
 1960
 1960
@@ -570,6 +591,13 @@ Entrata in vigore
 1980 A
 1999 A
 
+10 aprile
+23 giugno
+29 ottobre
+23 giugno
+15 settembre
+23 giugno
+1° gennaio
 31 marzo
 23 giugno
 23 giugno
@@ -581,6 +609,13 @@ Entrata in vigore
 11 gennaio
 24 marzo
 
+1981
+1961
+2010
+1961
+1971
+1961
+1993
 1982
 1961
 1961

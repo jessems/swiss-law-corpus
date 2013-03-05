@@ -4,8 +4,8 @@ sr: "0.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925"
 title: "Traité du 1<sup>er</sup> décembre 1959 sur l'Antarctique"
 lang: "fr"
-version: "2009-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20090309/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20090309-fr-pdf-a.pdf"
+version: "2013-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20130306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20130306-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,9 +19,9 @@ Approuvé par l’Assemblée fédérale le 22 juin 19901
 Instrument d’adhésion déposé par la Suisse le 15 novembre 1990
 Entré en vigueur pour la Suisse le 15 novembre 1990
 
-(Etat le 9
+(Etat le 6
 
-mars 2009)
+mars 2013)
 
 Les Gouvernements de l’Argentine, de l’Australie, de la Belgique, du Chili, de la
 République Française, du Japon, de la Nouvelle-Zélande, de la Norvège, de l’Union
@@ -283,7 +283,7 @@ Fait à Washington, le premier décembre mille neuf cent cinquante-neuf.
 
 Coopération internationale
 
-Champ d'application le 9 mars 20093
+Champ d'application le 6 mars 20133
 Etats parties
 
 Ratification
@@ -322,15 +322,15 @@ Hongrie
 Indea
 Italiea
 Japona
+Malaisie
 Monaco
 Norvègea
 Nouvelle-Zélandea
+Pakistan
 Papouasie-Nouvelle-Guinée
 Pays-Basa
-Antilles néerlandaises
 Aruba
-Péroua
-Polognea
+Curaçao
 
 21 juin
 1960
@@ -385,23 +385,23 @@ Polognea
 1981 A
 4 août
 1960
+31 octobre
+2011 A
 31 mai
 2008 A
 24 août
 1960
 1er novembre 1960
+1er mars
+2012 A
 16 mars
 1981 S
 30 mars
 1967 A
+1er janvier
+1986
 30 mars
 1967
-1986
-1er janvier
-10 avril
-1981 A
-8 juin
-1961 A
 
 23 juin
 5 février
@@ -432,15 +432,15 @@ Polognea
 19 août
 18 mars
 23 juin
+31 octobre
 31 mai
 23 juin
 23 juin
+1er mars
 16 mars
 30 mars
-30 mars
 1er janvier
-10 avril
-23 juin
+30 mars
 
 3
 
@@ -475,18 +475,18 @@ Polognea
 1983
 1981
 1961
+2011
 2008
 1961
 1961
+2012
 1981
-1967
 1967
 1986
-1981
-1961
+1967
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 2003 2399, 2009 1295, 2013 821. Une version du champ d’application mise à jour est
+publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 0.121
 
@@ -494,11 +494,12 @@ Tr. sur l’Antarctique
 
 Etats parties
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
+Péroua
+Polognea
+Portugal
 République tchèque
 Roumanie
 Royaume-Unia
@@ -510,7 +511,18 @@ Turquie
 Ukraine
 Uruguaya
 Venezuela
+a
 
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+30 mars
+30 mars
+10 avril
+8 juin
+29 janvier
 15 septembre
 15 septembre
 31 mai
@@ -523,10 +535,13 @@ Venezuela
 11 janvier
 24 mars
 
-a
-
 Entrée en vigueur
 
+1967
+1967
+1981 A
+1961 A
+2010 A
 1993 S
 1971 A
 1960
@@ -539,6 +554,11 @@ Entrée en vigueur
 1980 A
 1999 A
 
+30 mars
+30 mars
+10 avril
+23 juin
+29 octobre
 1er janvier
 15 septembre
 23 juin
@@ -551,6 +571,11 @@ Entrée en vigueur
 11 janvier
 24 mars
 
+1967
+1967
+1981
+1961
+2010
 1993
 1971
 1961
