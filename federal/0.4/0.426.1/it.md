@@ -4,24 +4,22 @@ sr: "0.426.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/186"
 title: "Convenzione dell' 8 luglio 1986 sul CAB International (con Elenco)"
 lang: "it"
-version: "2007-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/186/20070308/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-186-20070308-it-pdf-a.pdf"
+version: "2013-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/186/20130306/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-186-20130306-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.426.1
 
-Traduzione1
+Traduzione
 
-Accordo
-sul Centro internazionale per l’agricoltura e le
-scienze biologiche (CAB International)
+Accordo sul CAB International
 Concluso a Londra l’8 luglio 1986
-Approvato dall’Assemblea federale il 23 giugno 20002
+Approvato dall’Assemblea federale il 23 giugno 20001
 Strumenti di ratificazione depositati dalla Svizzera il 25 ottobre 2000
 Entrato in vigore per la Svizzera il 25 ottobre 2000
 
-(Stato 8 marzo 2007)
+(Stato 6 marzo 2013)
 
 I Governi Parti al presente Accordo,
 desiderosi di promuovere il progresso dell’agricoltura e delle scienze agronomiche
@@ -29,12 +27,13 @@ fornendo informazioni, nonché servizi scientifici e simili, a livello mondiale;
 auspicando di ricreare l’organizzazione conosciuta sotto il nome di «Uffici agricoli
 del Commonwealth», fondata nel 1928 e ricostituita nel 1981,
 convengono quanto segue:
+
 Art. I
 
 Creazione
 
 Gli Uffici agricoli del Commonwealth sono, con il presente atto, ricostituiti sotto il
-nome di CAB INTERNATIONAL (qui appresso denominato l’Organizzazione).
+nome di CAB INTERNATIONAL2 (qui appresso denominato l’Organizzazione).
 Art. II
 
 Oggetto e funzioni
@@ -62,7 +61,9 @@ intraprendere attività di formazione;
 
 e)
 
-cooperare con altre organizzazioni internazionali, nonché con altre entità nazionali e internazionali, sia pubbliche sia private, onde dispensare servizi; e
+cooperare con altre organizzazioni internazionali, nonché con altre entità
+nazionali e internazionali, sia pubbliche sia private, onde dispensare servizi;
+e
 
 f)
 
@@ -71,9 +72,9 @@ far progredire i suoi obiettivi.
 
 RU 2003 1059; FF 2000 573
 1
-Traduzione dal testo originale inglese.
-2
 RU 2003 1058
+2
+Centro internazionale per l’agricoltura e le scienze biologiche
 
 1
 
@@ -151,11 +152,12 @@ Art. VII
 
 Consiglio di Studio
 
-1. Il Consiglio di Studio è incaricato di esaminare le attività e di determinare le politiche generali dell’Organizzazione.
+1. Il Consiglio di Studio è incaricato di esaminare le attività e di determinare le
+politiche generali dell’Organizzazione.
 
 2
 
-CAB International – Conv.
+CAB International. Conv.
 
 0.426.1
 
@@ -223,7 +225,7 @@ e delle decisioni del Consiglio.
 4. Il Consiglio d’Amministrazione è composto di un rappresentante di ogni Governo
 membro. Elegge tra i suoi membri un presidente il cui mandato è fissato a un anno.
 5. Il Consiglio d’Amministrazione si riunisce almeno una volta all’anno ed eventualmente in qualsiasi altro momento, se lo ritiene opportuno. Qualsiasi membro del
-Consiglio d’Amministrazione può domandare al presidente di convocare una riunione che è allora convocata appena le condizioni lo permettono. Il direttore gene-
+Consiglio d’Amministrazione può domandare al presidente di convocare una riunione che è allora convocata appena le condizioni lo permettono. Il direttore generale
 
 3
 
@@ -231,7 +233,8 @@ Consiglio d’Amministrazione può domandare al presidente di convocare una riun
 
 Scienza e ricerca
 
-rale informa in tempo utile, i membri del Consiglio d’Amministrazione sulle riunioni del Consiglio e sui temi da trattare.
+informa in tempo utile, i membri del Consiglio d’Amministrazione sulle riunioni del
+Consiglio e sui temi da trattare.
 6. Il Consiglio d’Amministrazione fissa il suo regolamento interno.
 Art. IX
 
@@ -275,7 +278,8 @@ Decisioni
 
 1. Il Consiglio di Studio e il Consiglio d’Amministrazione si sforzano, in tutta la
 misura del possibile, di adottare decisioni consensuali.
-2. In assenza di consenso, le decisioni sono prese a maggioranza semplice dei Governi membri presenti e votanti, salvo disposizione contraria prevista dal presente
+2. In assenza di consenso, le decisioni sono prese a maggioranza semplice dei
+Governi membri presenti e votanti, salvo disposizione contraria prevista dal presente
 Accordo o dal regolamento interno. Se prevede una maggioranza qualificata per
 l’adozione di una decisione, un articolo del regolamento interno può essere modificato soltanto da un voto che rappresenti una tale maggioranza.
 3. Ogni Governo membro ha diritto a un suffragio.
@@ -289,7 +293,7 @@ quanto concerne le questioni che rientrano nel presente Accordo.
 
 4
 
-CAB International – Conv.
+CAB International. Conv.
 
 Art. XII
 
@@ -340,9 +344,8 @@ Consiglio di Studio adottata da un voto di almeno due terzi dei Governi membri c
 rappresentano almeno la metà dei contributi finanziari dei Governi membri alle
 spese dell’Organizzazione.
 2. In caso di dissoluzione, il Consiglio d’Amministrazione nomina un liquidatore.
-Gli averi dell’Organizzazione sono ripartiti e i suoi impegni, tra cui il passivo incorso a titolo del regime della cassa pensioni del personale dell’Organizzazione,
-sono onorati dai Governi membri nelle proporzioni corrispondenti al totale dei loro
-contributi finanziari alle spese e agli averi dell’Organizzazione.
+Gli averi dell’Organizzazione sono ripartiti e i suoi impegni, tra cui il passivo incorso a titolo del regime della cassa pensioni del personale dell’Organizzazione, sono
+onorati dai Governi membri nelle proporzioni corrispondenti al totale dei loro contributi finanziari alle spese e agli averi dell’Organizzazione.
 Art. XV
 
 Emendamenti
@@ -357,7 +360,8 @@ risoluzione del Consiglio di Studio approvata con un voto di almeno due terzi de
 
 Scienza e ricerca
 
-Governi membri che rappresentano almeno la metà dei contributi finanziari dei Governi membri alle spese dell’Organizzazione.
+Governi membri che rappresentano almeno la metà dei contributi finanziari dei
+Governi membri alle spese dell’Organizzazione.
 2. Il depositario invia ai Governi membri per accettazione ogni emendamento adottato dal Consiglio di Studio. Un emendamento entra in vigore, per i Governi membri
 che l’hanno accettato, quando due terzi di detti Governi hanno depositato i loro
 strumenti d’accettazione presso il depositario. Il depositario informa tutti i Governi
@@ -384,7 +388,8 @@ ammessi in qualità di membri, conformemente alle disposizioni dell’articolo I
 entra in vigore alla data alla quale ha depositato il suo strumento d’adesione presso il
 depositario.
 5. Al momento in cui deposita il suo strumento di ratifica, di accettazione o di adesione o a qualsiasi data ulteriore, un Governo può, per il tramite di una notifica al
-depositario, dichiarare che il presente Accordo si applica pure a qualsiasi Stato autonomo che gli è liberamente associato o a qualsiasi territorio di cui è responsabile
+depositario, dichiarare che il presente Accordo si applica pure a qualsiasi Stato
+autonomo che gli è liberamente associato o a qualsiasi territorio di cui è responsabile
 per quanto attiene alle relazioni internazionali e il cui Governo l’ha informato che
 auspicava partecipare a detto Accordo. I Governi di questi Stati autonomi o di questi
 territori per i quali è indirizzata una notifica, sono membri dell’Organizzazione a
@@ -398,13 +403,19 @@ adesione e notifica, nonché sull’entrata in vigore dell’Accordo.
 
 6
 
-0.426.1
+CAB International. Conv.
 
-CAB International – Conv.
+0.426.1
 
 In fede di che, i rappresentanti sottoscritti, debitamente abilitati dai loro Governi
 rispettivi, hanno firmato il presente Accordo.
 Fatto a Londra, l’otto luglio millenovecentoottantasei.
+
+7
+
+0.426.1
+
+Scienza e ricerca
 
 Elenco (secondo l’art. III)
 Governi dei Paesi seguenti:
@@ -423,6 +434,9 @@ India
 Isole Salomon
 Kenya
 Malawi
+(Seguono le firme)
+
+8
 
 Malaysia
 Mauritius
@@ -440,15 +454,11 @@ Zambia
 Zimbabwe
 Territori dipendenti dal Regno Unito
 
-(Seguono le firme)
-
-7
-
 0.426.1
 
-Scienza e ricerca
+CAB International. Conv.
 
-Campo d’applicazione l’8 marzo 20073
+Campo d’applicazione il 6 marzo 20133
 Stati partecipanti
 
 Ratifica
@@ -457,6 +467,7 @@ Adesione (A)
 Australia
 Bahamas
 Bangladesh
+Barbados
 Botswana
 Brunei
 Burundi
@@ -466,9 +477,11 @@ Cina
 Hong Kong
 Cipro
 Colombia
+Corea del Nord
 Côte d’Ivoire
 Filippine
 Giamaica
+Grenada
 Guyana
 India
 Kenya
@@ -490,12 +503,11 @@ Sant’Elena
 Salomone, Isole
 Sri Lanka
 Sudafrica
-Svizzera
-Trinidad e Tobago
 
 31 luglio
 18 maggio
 13 maggio
+28 gennaio
 28 gennaio
 17 novembre
 28 febbraio
@@ -505,9 +517,11 @@ Trinidad e Tobago
 14 maggio
 17 luglio
 9 marzo
+13 maggio
 23 febbraio
 16 novembre
 4 maggio
+9 settembre
 18 dicembre
 22 luglio
 13 novembre
@@ -529,18 +543,15 @@ Trinidad e Tobago
 10 novembre
 27 febbraio
 13 maggio
-25 ottobre
-23 giugno
 
 3
-
-8
 
 Entrata in vigore
 
 1986
 1989
 1987
+2013 A
 1987
 1993
 2001 A
@@ -550,9 +561,11 @@ Entrata in vigore
 1987
 1987
 1995 A
+2010 A
 2004 A
 1993 A
 1988
+2010 A
 1986
 1988
 1987
@@ -574,12 +587,11 @@ Entrata in vigore
 1987
 1987
 1997 A
-2000 A
-1987
 
 4 settembre
 18 maggio
 4 settembre
+28 gennaio
 4 settembre
 17 novembre
 28 febbraio
@@ -589,9 +601,11 @@ Entrata in vigore
 4 settembre
 4 settembre
 9 marzo
+13 maggio
 23 febbraio
 16 novembre
 4 maggio
+9 settembre
 4 settembre
 22 luglio
 13 novembre
@@ -613,15 +627,11 @@ Entrata in vigore
 10 novembre
 4 settembre
 13 maggio
-25 ottobre
-4 settembre
-
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 1987
 1989
 1987
+2013
 1987
 1993
 2001
@@ -631,9 +641,11 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1987
 1987
 1995
+2010
 2004
 1993
 1988
+2010
 1987
 1988
 1987
@@ -655,44 +667,52 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1987
 1987
 1997
-2000
-1987
+
+RU 2003 1059, 2007 1393 e 2013 825.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+9
 
 0.426.1
 
-CAB International – Conv.
+Scienza e ricerca
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Svizzera
+Trinidad e Tobago
 Vietnam
 Zambia
 Zimbabwe
 
+25 ottobre
+23 giugno
 26 agosto
 5 ottobre
 27 novembre
 
+10
+
 Entrata in vigore
 
+2000 A
+1987
 1992 A
 1988
 1987
 
+25 ottobre
+4 settembre
 26 agosto
 5 ottobre
 27 novembre
 
+2000
+1987
 1992
 1988
 1987
-
-9
-
-0.426.1
-
-10
-
-Scienza e ricerca
