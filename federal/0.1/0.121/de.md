@@ -4,8 +4,8 @@ sr: "0.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925"
 title: "Antarktis-Vertrag vom 1. Dezember 1959"
 lang: "de"
-version: "2009-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20090309/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20090309-de-pdf-a.pdf"
+version: "2013-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20130306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20130306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 19902
 Schweizerische Beitrittsurkunde hinterlegt am 15. November 1990
 In Kraft getreten für die Schweiz am 15. November 1990
 
-(Stand am 9. März 2009)
+(Stand am 6. März 2013)
 
 Die Regierungen
 Argentiniens, Australiens, Belgiens, Chiles, der Französischen Republik, Japans,
@@ -306,13 +306,12 @@ Geschehen zu Washington am 1. Dezember 1959.
 
 Internationale Zusammenarbeit
 
-Geltungsbereich des Vertrags am 9. März 20094
+Geltungsbereich am 6. März 20134
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -340,21 +339,19 @@ Kolumbien
 Korea (Nord-)
 Korea (Süd-)a
 Kuba
+Malaysia
 Monaco
 Neuseelanda
 Niederlandea
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Norwegena
 Österreich
+Pakistan
 Papua-Neuguinea
-Perua
-Polena
-Rumänien
-Russlanda
-Schwedena
-Schweiz
-Slowakei
 
 23. Juni
 1961
@@ -399,31 +396,17 @@ Slowakei
 28. November 1986 B
 16. August
 1984 B
+31. Oktober
+2011 B
 31. Mai
 2008 B
 1. November 1960
 30. März
 1967 B
-1. Januar
-1986
 30. März
 1967
-24. August
-1960
-25. August
-1987 B
-16. März
-1981 N
-10. April
-1981 B
-8. Juni
-1961 B
-15. September 1971 B
-2. November 1960
-24. April
-1984 B
-15. November 1990 B
-15. September 1993 N
+30. März
+1967
 
 23. Juni
 1961
@@ -469,41 +452,52 @@ Slowakei
 28. November 1986
 16. August
 1984
+31. Oktober
+2011
 31. Mai
 2008
 23. Juni
 1961
 30. März
 1967
-1. Januar
-1986
 30. März
 1967
-23. Juni
-1961
+30. März
+1967
+
+30. März
+30. März
+24. August
 25. August
-1987
+1. März
 16. März
-1981
-10. April
-1981
+
+30. März
+30. März
 23. Juni
-1961
-15. September 1971
-23. Juni
-1961
-24. April
-1984
-15. November 1990
-1. Januar
-1993
+25. August
+1. März
+16. März
 
 4
 
 8
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+1967
+1967
+1960
+1987 B
+2012 B
+1981 N
+
+AS 2003 2399, 2009 1295 und 2013 821. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+1967
+1967
+1961
+1987
+2012
+1981
 
 0.121
 
@@ -513,11 +507,18 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Perua
+Polena
+Portugal
+Rumänien
+Russlanda
+Schwedena
+Schweiz
+Slowakei
 Spaniena
 Südafrikaa
 Tschechische Republik
@@ -529,6 +530,18 @@ Venezuela
 Vereinigte Staatena
 Vereinigtes Königreicha
 
+10. April
+1981 B
+8. Juni
+1961 B
+29. Januar
+2010 B
+15. September 1971 B
+2. November 1960
+24. April
+1984 B
+15. November 1990 B
+15. September 1993 N
 31. März
 1982 B
 21. Juni
@@ -549,29 +562,42 @@ Vereinigtes Königreicha
 31. Mai
 1960
 
-31. März
+10. April
+1981
 23. Juni
+1961
+29. Oktober
+2010
+15. September 1971
+23. Juni
+1961
+24. April
+1984
+15. November 1990
 1. Januar
+1993
+31. März
+1982
+23. Juni
+1961
+1. Januar
+1993
 24. Januar
+1996
 28. Oktober
+1992
 27. Januar
+1984
 11. Januar
+1980
 24. März
+1999
 23. Juni
+1961
 23. Juni
+1961
 
 a
-
-1982
-1961
-1993
-1996
-1992
-1984
-1980
-1999
-1961
-1961
 
 Konsultativmitglied gemäss Artikel IX Absatz 2
 
