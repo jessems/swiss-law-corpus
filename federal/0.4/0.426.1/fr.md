@@ -4,22 +4,25 @@ sr: "0.426.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/186"
 title: "Convention du 8 juillet 1986 sur CAB International (avec liste)"
 lang: "fr"
-version: "2007-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/186/20070308/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-186-20070308-fr-pdf-a.pdf"
+version: "2013-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/186/20130306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-186-20130306-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.426.1
 
-Traduction1
+Traduction
 
-Convention sur CAB International
+Convention
+sur CAB International
 Conclue à Londres le 8 juillet 1986
-Approuvée par l’Assemblée fédérale le 23 juin 20002
+Approuvée par l’Assemblée fédérale le 23 juin 20001
 Instrument de ratification déposé par la Suisse le 25 octobre 2000
 Entrée en vigueur pour la Suisse le 25 octobre 2000
 
-(Etat le 8 mars 2007)
+(Etat le 6
+
+mars 2013)
 
 Les Gouvernements parties au présent Accord,
 désireux de promouvoir le progrès de l’agriculture et des sciences agronomiques en
@@ -28,6 +31,7 @@ niveau mondial, et
 souhaitant reconstituer l’organisation connue sous le nom de Bureaux agricoles du
 Commonwealth, qui avait été fondée en 1928 et reconstituée en 1981,
 conviennent ce qui suit:
+
 Art. I
 
 Création
@@ -62,8 +66,6 @@ entreprendre des activités de formation;
 
 RO 2003 1059; FF 2000 607
 1
-Traduction du texte original anglais.
-2
 RO 2003 1058
 
 1
@@ -118,7 +120,8 @@ c)
 ester en justice.
 
 2. L’Organisation jouit, sur le territoire de chaque Etat membre, des privilèges et
-immunités qui lui sont conférés pour lui permettre de remplir son mandat et de mener à bien les tâches qui lui sont confiées. Les immunités et privilèges particuliers
+immunités qui lui sont conférés pour lui permettre de remplir son mandat et de
+mener à bien les tâches qui lui sont confiées. Les immunités et privilèges particuliers
 auxquels se réfère le présent alinéa font l’objet d’accords séparés qui sont conclus
 entre l’Organisation et les gouvernements membres lorsque les perspectives d’activité de l’Organisation sur le territoire de ces Etats membres le permettent.
 Art. V
@@ -127,18 +130,14 @@ Mesures d’assouplissement
 
 Chaque gouvernement membre prend les mesures appropriées pour faciliter le mouvement des spécimens, de l’équipement, du matériel, des publications et d’autres
 articles par l’Organisation dans l’exercice de ses fonctions.
-
-2
-
-CAB International - Conv.
-
 Art. VI
-
-0.426.1
 
 Structure
 
 L’Organisation comprend:
+
+2
+
 a)
 
 le Conseil d’Etude;
@@ -147,7 +146,11 @@ b)
 
 le Conseil d’Administration, et
 
+CAB International. Conv.
+
 c)
+
+0.426.1
 
 la Direction, qui inclut les instituts et les bureaux.
 
@@ -165,7 +168,8 @@ conformément à une résolution du précédent Conseil;
 
 b)
 
-tous les cinq ans, moyennant un préavis de six mois communiqué par le Directeur général aux gouvernements membres, ou
+tous les cinq ans, moyennant un préavis de six mois communiqué par le
+Directeur général aux gouvernements membres, ou
 
 c)
 
@@ -208,15 +212,16 @@ f)
 
 autoriser la conclusion d’accords et de conventions avec d’autres organisations internationales.
 
+3. Sous réserve des dispositions de l’art. III du présent Accord, le Conseil d’Administration peut déléguer aux comités ou au Directeur général, une ou plusieurs de ses
+fonctions et de ses responsabilités. Le Conseil d’Administration agit par l’intermédiaire du Directeur général qui est responsable de la mise en œuvre des politiques
+et des décisions du Conseil.
+
 3
 
 0.426.1
 
 Science et recherche
 
-3. Sous réserve des dispositions de l’art. III du présent Accord, le Conseil d’Administration peut déléguer aux comités ou au Directeur général, une ou plusieurs de ses
-fonctions et de ses responsabilités. Le Conseil d’Administration agit par l’intermédiaire du Directeur général qui est responsable de la mise en œuvre des politiques
-et des décisions du Conseil.
 4. Le Conseil d’Administration est composé d’un représentant de chaque gouvernement membre. Il élit parmi ses membres, un Président dont le mandat est fixé à
 une année.
 5. Le Conseil d’Administration se réunit au moins une fois par année et, le cas
@@ -232,7 +237,8 @@ Direction
 1. Le Directeur général est le responsable exécutif de l’Organisation. Il est chargé
 de la conduite des affaires générales de l’Organisation, conformément aux politiques
 et aux décisions adoptées par le Conseil d’Etude et le Conseil d’Administration.
-2. Sans préjudice du caractère général de l’al. 1 du présent article, le Directeur général:
+2. Sans préjudice du caractère général de l’al. 1 du présent article, le Directeur
+général:
 a)
 
 est responsable de la gestion et de la nomination de l’ensemble du personnel
@@ -268,20 +274,22 @@ Art. X
 
 Décisions
 
-1. Le Conseil d’Etude et le Conseil d’Administration s’efforcent, dans toute la mesure du possible, d’adopter des décisions par voie de consensus.
+1. Le Conseil d’Etude et le Conseil d’Administration s’efforcent, dans toute la
+mesure du possible, d’adopter des décisions par voie de consensus.
 2. En l’absence de consensus, les décisions sont prises à la majorité simple des
 gouvernements membres présents et votant, sauf disposition contraire prévue par le
-4
-
-CAB International - Conv.
-
-0.426.1
-
 présent Accord ou le règlement intérieur. Si un article du règlement intérieur prévoit
 une majorité qualifiée pour l’adoption d’une décision, cet article ne peut être modifié
 que par un vote représentant une telle majorité.
 3. Chaque gouvernement membre a droit à un suffrage.
+
+4
+
+CAB International. Conv.
+
 Art. XI
+
+0.426.1
 
 Organismes nationaux de mise en œuvre
 
@@ -333,18 +341,17 @@ Dissolution de l’Organisation
 1. L’Organisation peut mettre fin à ses activités aux termes d’une résolution du
 Conseil d’Etude adoptée par un vote d’au moins deux tiers des gouvernements
 membres, représentant au moins la moitié des contributions financières des gouvernements membres aux dépenses de l’Organisation.
-5
-
-0.426.1
-
-Science et recherche
-
 2. En cas de dissolution, le Conseil d’Administration nomme un liquidateur. Les
 avoirs de l’Organisation sont répartis, et ses engagements, dont le passif encouru au
 titre du régime de la caisse de pension du personnel de l’Organisation, sont honorés
 par les gouvernements membres dans des proportions correspondant au total de leurs
 contributions financières aux dépenses et aux avoirs de l’Organisation.
+5
+
+0.426.1
 Art. XV
+
+Science et recherche
 
 Amendements
 
@@ -368,24 +375,19 @@ Art. XVII
 
 Dispositions finales
 
-1. L’original du présent Accord est conservé par le Dépositaire, à Londres, et demeure ouvert à la signature des gouvernements mentionnés dans la liste ci-jointe.
+1. L’original du présent Accord est conservé par le Dépositaire, à Londres, et
+demeure ouvert à la signature des gouvernements mentionnés dans la liste ci-jointe.
 2. Le présent Accord sera soumis à la ratification ou à l’acceptation des signataires.
 Les instruments de ratification et d’acceptation seront déposés auprès du Dépositaire.
 3. Le présent Accord entrera en vigueur lorsque au moins douze (12) gouvernements mentionnés dans la liste ci-jointe auront déposé leurs instruments de ratification ou d’acceptation auprès du Dépositaire. Si un gouvernement mentionné dans
-la liste ci-jointe signe et ratifie ou accepte le présent Accord après son entrée en vigueur, ledit Accord entrera en vigueur, pour ce gouvernement, à la date de dépôt de
-son instrument de ratification ou d’acceptation auprès du Dépositaire.
+la liste ci-jointe signe et ratifie ou accepte le présent Accord après son entrée en
+vigueur, ledit Accord entrera en vigueur, pour ce gouvernement, à la date de dépôt
+de son instrument de ratification ou d’acceptation auprès du Dépositaire.
 4. Le présent Accord est également ouvert à l’adhésion de tous les gouvernements
 qui ont été admis en qualité de membres, conformément aux dispositions de
 l’art. III, al. (b) dudit Accord. Pour un gouvernement entrant dans cette catégorie,
 l’Accord entrera en vigueur à la date à laquelle il aura déposé son instrument
 d’adhésion auprès du Dépositaire.
-
-6
-
-0.426.1
-
-CAB International - Conv.
-
 5. Au moment où il dépose son instrument de ratification, d’acceptation ou
 d’adhésion ou à toute autre date ultérieure, un gouvernement peut, par le biais d’une
 notification au Dépositaire, déclarer que le présent Accord s’applique également à
@@ -393,11 +395,18 @@ tout Etat autonome qui lui est librement associé ou à tout territoire dont il 
 qu’il souhaitait participer au dit Accord. Les gouvernements de ces Etats autonomes
 ou de ces territoires pour lesquels une notification est adressée, sont membres de
 l’Organisation à titre individuel ou collectif, selon la teneur de la notification. Pour
+6
+
+0.426.1
+
+CAB International. Conv.
+
 les gouvernements de ces Etats autonomes ou de ces territoires pour lesquels une
 notification est adressée après l’entrée en vigueur du présent Accord, celui-ci entrera
 en vigueur à la date de réception de la notification par le Dépositaire.
 6. Le Dépositaire informe les gouvernements mentionnés dans la liste ci-jointe ainsi
-que tout autre gouvernement qui adhère au présent Accord de chaque signature, ratification, acceptation, adhésion et notification, ainsi que de l’entrée en vigueur de
+que tout autre gouvernement qui adhère au présent Accord de chaque signature,
+ratification, acceptation, adhésion et notification, ainsi que de l’entrée en vigueur de
 l’Accord.
 En foi de quoi, les représentants soussignés, dûment habilités par leurs gouvernements respectifs, ont signé le présent Accord.
 Fait à Londres, en ce jour du huit juillet mil neuf cent quatre-vingt-six.
@@ -405,36 +414,36 @@ Fait à Londres, en ce jour du huit juillet mil neuf cent quatre-vingt-six.
 Liste (selon l’art. III)
 Gouvernements des pays suivants:
 Australie
-Bahamas
-Bangladesh
-Botswana
-Canada
-Chypre
-Iles Fidji
-Gambie
-Ghana
-Guyane
-Iles Salomon
-Inde
-Jamaïque
-Kenya
-Malawi
-
 Malaisie
+Bahamas
 Maurice
+Bangladesh
 Negara brunei darussalam
+Botswana
 Nigeria
+Canada
 Nouvelle-Zélande
+Chypre
 Ouganda
+Iles Fidji
 Papouasie-Nouvelle-Guinée
+Gambie
 Royaume-Uni
+
+Ghana
 Sierra Leone
+Guyane
 Sri Lanka
+Iles Salomon
 Tanzanie
+Inde
 Trinité-et-Tobago
+Jamaïque
 Zambie
+Kenya
 Zimbabwe
-Territoires dépendants du Royaume-Uni
+Malawi
+Territoires dépendants du RoyaumeUni
 
 (Suivent les signatures)
 
@@ -444,7 +453,7 @@ Territoires dépendants du Royaume-Uni
 
 Science et recherche
 
-Champ d’application le 8 mars 20073
+Champ d’application le 6 mars 20132
 Etats parties
 
 Ratification
@@ -454,6 +463,7 @@ Afrique du Sud
 Australie
 Bahamas
 Bangladesh
+Barbade
 Botswana
 Brunéi
 Burundi
@@ -463,7 +473,9 @@ Chine
 Hong Kong
 Chypre
 Colombie
+Corée (Nord)
 Côte d’Ivoire
+Grenade
 Guyana
 Inde
 Jamaïque
@@ -476,7 +488,7 @@ Myanmar
 Oman
 Pakistan
 Philippines
-Royaume-Uni*
+Royaume-Uni
 Anguilla
 Bermudes
 Iles Cayman
@@ -485,14 +497,12 @@ Iles Vierges britanniques
 Montserrat
 Sainte-Hélène
 Salomon, Iles
-Sri Lanka
-Suisse
-Trinité-et-Tobago
 
 13 mai
 31 juillet
 18 mai
 13 mai
+28 janvier
 28 janvier
 17 novembre
 28 février
@@ -502,7 +512,9 @@ Trinité-et-Tobago
 14 mai
 17 juillet
 9 mars
+13 mai
 23 février
+9 septembre
 18 décembre
 22 juillet
 4 mai
@@ -524,11 +536,8 @@ Trinité-et-Tobago
 14 mai
 3 août
 10 novembre
-27 février
-25 octobre
-23 juin
 
-3
+2
 
 8
 
@@ -538,6 +547,7 @@ Entrée en vigueur
 1986
 1989
 1987
+2013 A
 1987
 1993
 2001 A
@@ -547,7 +557,9 @@ Entrée en vigueur
 1987
 1987
 1995 A
+2010 A
 2004 A
+2010 A
 1986
 1988
 1988
@@ -569,14 +581,12 @@ Entrée en vigueur
 1987
 1987
 1987
-1987
-2000 A
-1987
 
 13 mai
 4 septembre
 18 mai
 4 septembre
+28 janvier
 4 septembre
 17 novembre
 28 février
@@ -586,7 +596,9 @@ Entrée en vigueur
 4 septembre
 4 septembre
 9 mars
+13 mai
 23 février
+9 septembre
 4 septembre
 22 juillet
 4 mai
@@ -608,14 +620,12 @@ Entrée en vigueur
 4 septembre
 4 septembre
 10 novembre
-4 septembre
-25 octobre
-4 septembre
 
 1997
 1987
 1989
 1987
+2013
 1987
 1993
 2001
@@ -625,7 +635,9 @@ Entrée en vigueur
 1987
 1987
 1995
+2010
 2004
+2010
 1987
 1988
 1988
@@ -647,40 +659,54 @@ Entrée en vigueur
 1987
 1987
 1987
-1987
-2000
-1987
 
+La présente publication complète celles qui figurent au RO 2003 1059, 2007 1393,
+2013 825.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/traites).
 
 0.426.1
 
-CAB International - Conv.
+CAB International. Conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Sri Lanka
+Suisse
+Trinité-et-Tobago
 Vietnam
 Zambie
 Zimbabwe
 
+27 février
+25 octobre
+23 juin
 26 août
 5 octobre
 27 novembre
 
 Entrée en vigueur
 
+1987
+2000 A
+1987
 1992 A
 1988
 1987
 
+4 septembre
+25 octobre
+4 septembre
 26 août
 5 octobre
 27 novembre
 
+1987
+2000
+1987
 1992
 1988
 1987

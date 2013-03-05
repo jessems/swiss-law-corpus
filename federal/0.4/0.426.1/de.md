@@ -4,8 +4,8 @@ sr: "0.426.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/186"
 title: "Übereinkommen vom 8. Juli 1986 zum CAB International (mit Liste)"
 lang: "de"
-version: "2007-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/186/20070308/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-186-20070308-de-pdf-a.pdf"
+version: "2013-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/186/20130306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-186-20130306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20002
 Ratifikationsurkunde von der Schweiz hinterlegt am 25. Oktober 2000
 In Kraft getreten für die Schweiz am 25. Oktober 2000
 
-(Stand am 8. März 2007)
+(Stand am 6. März 2013)
 
 Die Regierungen als Vertragsparteien haben
 im Wunsch, die Förderung der Landwirtschaft und verwandter Wissenschaften
@@ -63,11 +63,6 @@ d)
 
 Schulungen durchzuführen;
 
-e)
-
-für ihre Dienstleistungen mit anderen internationalen Organisationen sowie
-mit anderen internationalen und nationalen Einheiten, ob öffentlich oder privat, zusammenzuarbeiten, und
-
 AS 2003 1059; BBl 2000 671
 1
 Übersetzung des englischen Originaltextes.
@@ -77,9 +72,15 @@ AS 2003 1058
 1
 
 0.426.1
-f)
 
 Wissenschaft und Forschung
+
+e)
+
+für ihre Dienstleistungen mit anderen internationalen Organisationen sowie
+mit anderen internationalen und nationalen Einheiten, ob öffentlich oder privat, zusammenzuarbeiten, und
+
+f)
 
 alle anderen Aktivitäten und Dienste zu leisten, die ihrem Zweck dienlich
 sind.
@@ -91,8 +92,9 @@ Mitgliedschaft
 Zu den Mitgliedern der Organisation gehören:
 a)
 
-die in der nachfolgenden Liste aufgezählten Regierungen, welche dieses Übereinkommen unterzeichnet und ratifiziert oder ihm zugestimmt haben, oder die Regierungen, für die eine Mitteilung hinterlegt wurde, wie in Artikel
-XVII dieses Übereinkommens festgehalten ist; und
+die in der nachfolgenden Liste aufgezählten Regierungen, welche dieses
+Übereinkommen unterzeichnet und ratifiziert oder ihm zugestimmt haben,
+oder die Regierungen, für die eine Mitteilung hinterlegt wurde, wie in Artikel XVII dieses Übereinkommens festgehalten ist; und
 
 b)
 
@@ -129,18 +131,21 @@ Erleichterungsmassnahmen
 
 Jeder Mitgliedsstaat trifft angemessene Massnahmen zur Erleichterung des Transports von Proben, Ausrüstung, Material, Veröffentlichungen und anderen Dingen,
 welche die Organisation für die Erfüllung ihrer Aufgabe benötigt.
+
+2
+
+CAB International. Übereink.
+
 Art. VI
+
+0.426.1
 
 Struktur
 
 Die Organisation besteht aus:
 a)
 
-2
-
 der Review Conference;
-
-Übereinkommen zum CAB International
 
 b)
 
@@ -151,8 +156,6 @@ c)
 dem Direktorium, einschliesslich der Institute und des Büros.
 
 Art. VII
-
-0.426.1
 
 Review Conference
 
@@ -209,16 +212,15 @@ e)
 er genehmigt Kreditaufnahmen der Organisation, die durch den Besitz der
 Organisation gesichert sind, und
 
-f)
-
-er genehmigt den Abschluss von Verträgen und Vereinbarungen mit anderen
-internationalen Organisationen.
-
 3
 
 0.426.1
+f)
 
 Wissenschaft und Forschung
+
+er genehmigt den Abschluss von Verträgen und Vereinbarungen mit anderen
+internationalen Organisationen.
 
 3. Ausser den Verfügungen in Artikel III kann der Exekutivrat jede seiner Funktionen und Verantwortungen an Ausschüsse oder an den Generaldirektor/die Generaldirektorin delegieren. Der Exekutivrat handelt durch den Generaldirektor/die Generaldirektorin, welcher für die Umsetzung der Politiken und Beschlüsse des
 Exekutivrats verantwortlich ist.
@@ -238,10 +240,13 @@ Direktorium
 des Exekutivrats.
 2. Unbeschadet der Allgemeingültigkeit von Paragraph 1 dieses Artikels ist der
 Generaldirektor/die Generaldirektorin verantwortlich:
+
+4
+
 a)
 
-für die Verwaltung und für die Ernennung des gesamten Personals der
-Organisation, vorbehältlich der Verfügungen von Artikel VIII Paragraph 2 (b) dieses Übereinkommens;
+für die Verwaltung und für die Ernennung des gesamten Personals der Organisation, vorbehältlich der Verfügungen von Artikel VIII Paragraph 2 (b)
+dieses Übereinkommens;
 
 b)
 
@@ -267,19 +272,16 @@ f)
 für die Vertretung der Organisation bei ihren Geschäften mit Dritten, die
 sich mit den Übereinkommen und Vorkehrungen befassen, welche der Exekutivrat zu genehmigen hat.
 
+CAB International. Übereink.
+
 Art. X
+
+0.426.1
 
 Beschlüsse
 
 1. Die Review Conference und der Exekutivrat werden alles in ihrer Kraft Stehende
 tun, um zu Beschlüssen per Konsens zu gelangen.
-
-4
-
-Übereinkommen zum CAB International
-
-0.426.1
-
 2. Wenn kein Konsens gefunden wird, werden Beschlüsse mit einfacher Mehrheit
 der anwesenden Vertreter der Mitgliedsstaaten gefasst und durch Abstimmen, es sei
 denn, es sei in diesem Übereinkommen oder in den Verfahrensregeln etwas anderes
@@ -378,12 +380,11 @@ nachstehenden Liste aufgeführt sind.
 seinem Inkrafttreten unterzeichnen und ratifizieren oder ihm zustimmen, tritt dieses
 6
 
-Übereinkommen zum CAB International
+CAB International. Übereink.
 
 0.426.1
 
-Übereinkommen an dem Datum in Kraft, an dem sie ihre Ratifizierungs- oder
-Zustimmungsurkunde beim Depositarstaat hinterlegen.
+Übereinkommen an dem Datum in Kraft, an dem sie ihre Ratifizierungs- oder Zustimmungsurkunde beim Depositarstaat hinterlegen.
 4. Dieses Übereinkommen bleibt auch allen Regierungen für den Beitritt offen,
 welche in Übereinstimmung mit den Verfügungen von Artikel III, Paragraph (b)
 dieses Übereinkommens als Mitglieder zugelassen wurden. Für diese Regierungen
@@ -414,45 +415,46 @@ Wissenschaft und Forschung
 Liste (gemäss Artikel III)
 Regierungen von:
 Australien
+Neuseeland
 Bangladesch
+Nigeria
 Botswana
+Papua Neuguinea
 Brunei Darussalam
+Sierra Leone
 Kanada
+Salomoninseln
 Zypern
+Sri Lanka
 Fidschi
+Tansania
 Ghana
-Guyana
-Indien
-Jamaika
-Kenia
-Malawi
-Malaysia
-Mauritius
+Bahamas
 (Es folgen die Unterschriften)
 
 8
 
-Neuseeland
-Nigeria
-Papua Neuguinea
-Sierra Leone
-Salomoninseln
-Sri Lanka
-Tansania
-Bahamas
+Guyana
 Gambia
+Indien
 Trinidad und Tobago
+Jamaika
 Uganda
+Kenia
 Grossbritannien
+Malawi
 Sambia
+Malaysia
 Simbabwe
-Die von Grossbritannien abhängigen Territorien
+Mauritius
+Die von Grossbritannien abhängigen
+Territorien
 
 0.426.1
 
-Übereinkommen zum CAB International
+CAB International. Übereink.
 
-Geltungsbereich am 8. März 20073
+Geltungsbereich am 6. März 20133
 Vertragsstaaten
 
 Ratifikation
@@ -463,19 +465,22 @@ Inkrafttreten
 Australien
 Bahamas
 Bangladesch
+Barbados
 Botsuana
-Burundi
 Brunei
+Burundi
 Chile
 China
 Hongkong
 Côte d’Ivoire
+Grenada
 Guyana
 Indien
 Jamaika
 Kanada
 Kenia
 Kolumbien
+Korea (Nord-)
 Malawi
 Malaysia
 Marokko
@@ -491,6 +496,12 @@ Simbabwe
 Sri Lanka
 Südafrika
 Trinidad und Tobago
+Vereinigtes Königreich
+Anguilla
+Bermudas
+Britische Jungferninseln
+Falklandinseln
+Kaimaninseln
 
 31. Juli
 1986
@@ -499,10 +510,12 @@ Trinidad und Tobago
 13. Mai
 1987
 28. Januar
+2013 B
+28. Januar
 1987
+17. November 1993
 28. Februar
 2001 B
-17. November 1993
 5. Oktober
 1995 B
 21. August
@@ -511,6 +524,7 @@ Trinidad und Tobago
 1987
 23. Februar
 2004 B
+9. September 2010 B
 18. Dezember 1986
 22. Juli
 1988
@@ -521,6 +535,8 @@ Trinidad und Tobago
 13. November 1987
 9. März
 1995 B
+13. Mai
+2010 B
 6. März
 1987
 11. März
@@ -548,15 +564,29 @@ Trinidad und Tobago
 1997 B
 23. Juni
 1987
+14. Mai
+1987
+14. Mai
+1987
+3. August
+1987
+3. August
+1987
+3. August
+1987
+1. Juni
+1988
 
 4. September 1987
 18. Mai
 1989
 4. September 1987
+28. Januar
+2013
 4. September 1987
+17. November 1993
 28. Februar
 2001
-17. November 1993
 5. Oktober
 1995
 21. August
@@ -564,6 +594,7 @@ Trinidad und Tobago
 4. September 1987
 23. Februar
 2004
+9. September 2010
 4. September 1987
 22. Juli
 1988
@@ -574,6 +605,8 @@ Trinidad und Tobago
 13. November 1987
 9. März
 1995
+13. Mai
+2010
 4. September 1987
 4. September 1987
 10. Januar
@@ -597,11 +630,17 @@ Trinidad und Tobago
 13. Mai
 1997
 4. September 1987
+4. September 1987
+4. September 1987
+4. September 1987
+4. September 1987
+4. September 1987
+1. Juni
+1988
 
 3
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 2003 1059, 2007 1393 und 2013 825. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 9
 
@@ -614,23 +653,11 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-Vereinigtes Königreich
-Anguilla
-Bermudas
-Britische Jungferninseln
-Falklandinseln
-Kaimaninseln
 Montserrat
 St. Helena
 Vietnam
 Zypern
 
-14. Mai
-14. Mai
-3. August
-3. August
-3. August
-1. Juni
 14. Mai
 3. August
 26. August
@@ -642,22 +669,9 @@ Inkrafttreten
 
 1987
 1987
-1987
-1987
-1987
-1988
-1987
-1987
 1992 B
 1987
 
-4. September 1987
-4. September 1987
-4. September 1987
-4. September 1987
-4. September 1987
-1. Juni
-1988
 4. September 1987
 4. September 1987
 26. August
