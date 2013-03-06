@@ -1,91 +1,217 @@
 ---
 jurisdiction: "SG"
 number: "312.310"
-title: "Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK)"
+title: "Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/83484/de"
+version: "2013-03-07"
+source: "https://www.lexfind.ch/tolv/83496/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16907"
 format: "pdf"
 ---
 
+Gesetzessammlung des Kantons St.Gallen
+
 312.310
 
-Gebührenverordnung
-der Schweizerischen Konferenz der kantonalen
-Gesundheitsdirektorinnen und -direktoren (GDK)
-vom 6. Juli 2006 1
-Gestützt auf Art. 12 und 12ter der Interkantonalen Vereinbarung über die
-Anerkennung von Ausbildungsabschlüssen vom 18. Februar 19932 (IKV) und
-Art. 10 der Anerkennungsverordnung Ausland (AVO Ausland) der GDK vom
-20. November 1997
+Gebührenverordnung der Schweizerischen Konferenz der
+kantonalen Gesundheitsdirektorinnen und -direktoren
+vom 6. Juli 2006 (Stand 7. März 2013)
+Gestützt auf Art. 12 und 12ter der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 19931 (IKV) und Art. 13 der
+Verordnung der GDK über die Anerkennung und Nachprüfung von ausländischen
+Berufsqualifikationen in Osteopathie (Verordnung Ausland) vom 22. November
+2012
 beschliesst
-der Vorstand der Schweizerischen Konferenz der kantonalen
-Gesundheitsdirektorinnen und -direktoren (GDK):
+der Vorstand der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK):2*
+Art. 1*
 
 Geltungsbereich
-Art. 1.3
-1 Die vorliegende Verordnung regelt die Ge bühren für die Registrierung von
-Inhaberinnen und Inhabern in- und ausländischer Ausbildungsabschlüsse und
-für die Erteilung von Auskünften aus dem Register.
-2 Die vorliegende Verordnung regelt ausserdem die Gebühren für Tätigkeiten
-und Entscheide der interkantonalen Prüfungskommission in Osteopathie und
-der Rekurskommission4 im Zusammenhang mit dem Vollzug des
-Personenfreizügigkeitsabkommens CH-EU5, insbesondere mit der
-Anerkennung ausländischer Ausbildungsabschlüsse gemäss der
-Anerkennungsverordnung Ausland.
-3 Ferner regelt sie die Gebühren, die die Rekurskommission für Entscheide
-über Beschwerden gegen die Entscheide der interkantonalen
-Prüfungskommission erheben kann.
+
+Die vorliegende Verordnung regelt die Gebühren für die Registrierung von Inhaberinnen und Inhabern in- und ausländischer Ausbildungsabschlüsse und für die
+Erteilung von Auskünften aus dem Register.
+1
+
+Die vorliegende Verordnung regelt ausserdem die Gebühren für Tätigkeiten und
+Entscheide der interkantonalen Prüfungskommission in Osteopathie und der Rekurskommission3 im Zusammenhang mit dem Vollzug des Personenfreizügigkeitsabkommens CH–EU4, insbesondere mit der Anerkennung und Nachprüfung ausländischer Berufsqualifikationen gemäss der Verordnung Ausland.
+2
+
+Ferner regelt sie die Gebühren, die die Rekurskommission für Entscheide über
+Beschwerden gegen die Entscheide der interkantonalen Prüfungskommission erheben kann.
+3
+
+Art. 2*
+
 Gebührenansätze
-Art. 2.6
-1 Die Gebühren betragen:
-Fr.
 
-1.
+Die Gebühren betragen:
+1. Gebühr für das Erfassen der Personendaten und der Angaben zum Diplom:
+Fr. 70.– bis 130.–
+1
 
-Gebühr für das Erfassen der Personendaten und 70.- bis 130.der Angaben zum Diplom
-2. Gebühr für die Erteilung von Auskünften aus
-90.- bis 130.dem Register
-3. a) Gebühr für die Anerkennung eines
-400.ausländischen Ausbildungsabschlusses
-b) Ist die Prüfung des Anerkennungsgesuchs sehr 1000.aufwendig, kann die Gebühr angemessen erhöht
-werden, jedoch höchstens auf
-4. a) Entscheide der Rekurskommission für
-1000.ausländische Ausbildungsabschlüsse und nach
-Art. 24 des Reglementes für die interkantonale
-Prüfung in Osteopathie
-b) Ist das Beschwerdeverfahren sehr aufwendig,
-2000.kann die Spruchgebühr angemessen erhöht
-werden, jedoch höchstens auf
-5. Gebühr für das Ausstellen von Bescheinigungen 100.an Personen mit einem schweizerischen
-Ausbildungsabschluss, die ihren Beruf im
-Ausland ausüben wollen
-6. Schriftliche Auskunftserteilung mit erheblichem 100.- bis 300.Aufwand
-2 Die Gebühren gemäss Ziff. 1, 2, 3a und 5 sind im Voraus zu entrichten.
-3 Bei Beschwerdeverfahren nach Ziff. 4 kann ein Kostenvorschuss in
+1
+2
+3
+4
 
-angemessener Höhe verlangt werden.
+sGS 230.31.
+Im Amtsblatt veröffentlicht am 20. Juli 2009, ABl 2009, 2154 f.; in Vollzug ab 14. Mai 2009.
+Art. 10 Abs. 2 IKV.
+SR 0.142.112.681.
+
+nGS 44–80
+
+312.310
+2.
+3.
+
+4.
+
+5.
+6.
+2
+
+Gebühr für die Erteilung von Auskünften aus dem Register: Fr. 90.– bis 130.–
+a)
+
+Gebühr für die Anerkennung einer ausländischen Berufsqualifikation sowie für die Nachprüfung der Qualifikation von Dienstleistungserbringenden gemäss Art. 8 VO Ausland je: Fr. 400.–
+b) Ist die Prüfung des Anerkennungsgesuchs bzw. die Nachprüfung der
+Qualifikation sehr aufwendig, kann die Gebühr angemessen erhöht werden, jedoch höchstens auf je: Fr. 1000.–
+a)
+
+Entscheide der Rekurskommission betreffend ausländische Berufsqualifikationen und nach Art. 24 des Reglementes für die interkantonale Prüfung in Osteopathie: Fr. 1000.–
+b) Ist das Beschwerdeverfahren sehr aufwendig, kann die Spruchgebühr angemessen erhöht werden, jedoch höchstens auf Fr. 2000.–
+Gebühr für das Ausstellen von Bescheinigungen an Personen mit einer
+schweizerischen Berufsqualifikation, die ihren Beruf im Ausland ausüben wollen: Fr. 100.–
+Schriftliche Auskunftserteilung mit erheblichem Aufwand: Fr. 100.– bis 300.–
+
+Die Gebühren gemäss Ziff. 1, 2, 3a und 5 sind im Voraus zu entrichten.
+
+Bei Beschwerdeverfahren nach Ziff. 4 kann ein Kostenvorschuss in angemessener
+Höhe verlangt werden.
+3
+
+Art. 3*
 
 Gebührenerlass
-Art. 3.7
+
+Die entscheidende Behörde kann Gebühren ganz oder teilweise erlassen, wenn
+im Einzelfall die Auferlegung der Gebühr zu einer Härte führen würde oder
+andere besondere Gründe dies rechtfertigen.
 1
-Die entscheidende Behörde kann Gebühren ganz oder teilweise erlassen,
-wenn im Einzelfall die Auferlegung der Gebühr zu einer Härte führen würde
-oder andere besondere Gründe dies rechtfertigen.
+
+Art. 4*
+
 In-Kraft-Treten
-Art. 4.
-1 Diese Verordnung ist gleichzeitig mit der revidierten interkantonalen
 
-Vereinbarung über die Anerkennung von Ausbildungsabschlüssen in Kraft
-getreten. Die Änderung tritt mit der Annahme durch den Vorstand in Kraft.
+Diese Verordnung ist gleichzeitig mit der revidierten interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen in Kraft getreten. Die
+Änderung tritt mit der Annahme durch den Vorstand in Kraft. Die Änderung vom
+7. März 2013 tritt gleichzeitig mit dem Beschluss des Gemischten Ausschusses zur
+Übernahme der Richtlinie 2005/36/EG in Kraft.
+1
 
-1 Im Amtsblatt veröffentlicht am 20. Juli 2009, ABl 2009, 2154 f.; in
-Vollzug ab 14. Mai2009. Geändert durch Nachtrag vom 1. Juli 2010, nGS 4567.
-2 sGS 230.31.
-3 Fassung gemäss Nachtrag.
-4 Art.10 Abs.2 IKV.
-5 SR 0.142.112.681.
-6 Fassung gemäss Nachtrag.
-7 Fassung gemäss Nachtrag; französische Version an deutsche Fassung
-angepasst.
+2
+
+312.310
+
+* Änderungstabelle - Nach Bestimmung
+Bestimmung
+Erlass
+Ingress
+Art. 1
+Art. 1
+Art. 2
+Art. 2
+Art. 3
+Art. 4
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+44–80
+48–81
+45–67
+48–81
+45–67
+48–81
+45–67
+48–81
+
+Erlassdatum
+06.07.2006
+07.03.2013
+01.07.2010
+07.03.2013
+01.07.2010
+07.03.2013
+01.07.2010
+07.03.2013
+
+Vollzugsbeginn
+14.05.2009
+07.03.2013
+keine Angabe
+07.03.2013
+keine Angabe
+07.03.2013
+keine Angabe
+07.03.2013
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+44–80
+45–67
+45–67
+45–67
+48–81
+48–81
+48–81
+48–81
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum
+06.07.2006
+01.07.2010
+01.07.2010
+01.07.2010
+07.03.2013
+07.03.2013
+07.03.2013
+07.03.2013
+
+Vollzugsbeginn
+14.05.2009
+keine Angabe
+keine Angabe
+keine Angabe
+07.03.2013
+07.03.2013
+07.03.2013
+07.03.2013
+
+Bestimmung
+Erlass
+Art. 1
+Art. 2
+Art. 3
+Ingress
+Art. 1
+Art. 2
+Art. 4
+
+3
