@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.26"
 title: "Reglement über den Studiengang Sekundarstufe I der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2011-03-19"
-source: "https://www.lexfind.ch/tolv/93089/de"
+version: "2013-03-09"
+source: "https://www.lexfind.ch/tolv/184340/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18535"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Reglement über den Studiengang Sekundarstufe I der
 Pädagogischen Hochschule Thurgau
-vom 24. Februar 2011 (Stand 19. März 2011)
+vom 24. Februar 2011 (Stand 9. März 2013)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -21,11 +21,12 @@ Ausbildungsziel
 1 Der Studiengang Sekundarstufe I führt zur Lehrbefähigung für die Sekundarstufe I.
 § 2
 Generelle Zulassung
-1 Wer über eine gymnasiale Matura verfügt, wird ohne Aufnahmeverfahren zum Studium zugelassen.
+1 Wer über eine gymnasiale Maturität verfügt, wird ohne Aufnahmeverfahren zum
+Studium zugelassen. *
 2 Berufsmaturanden und Berufsmaturandinnen, welche eine Ergänzungsprüfung gemäss dem Reglement über die Anerkennung von Berufsmaturitätsausweisen für die
 Zulassung zu den universitären Hochschulen (Passerellenreglement) bestanden haben, sind wie gymnasiale Maturandinnen und Maturanden zugelassen.
-3 Bei Personen, die über eine ausländische Matura oder den Abschluss einer Fachhochschule verfügen, kann die Schulleitung zusätzliche Leistungen verlangen. Sie
-erlässt entsprechende Richtlinien.
+3 Bei Personen, die über eine ausländische Maturität oder den Abschluss einer Fachhochschule verfügen, kann die Schulleitung zusätzliche Leistungen verlangen. Sie
+erlässt entsprechende Richtlinien. *
 4 Personen, die über ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom für die Vorschul- und Primarstufe
 oder die Primarstufe verfügen, welches im Rahmen eines Bachelorstudiums an einer
 Hochschule erworben wurde, sind direkt zum Masterstudium zugelassen.
@@ -45,21 +46,20 @@ Anmeldung
 Studiengang Sekundarstufe I - Reglement PHTG
 
 Der Anmeldung sind sämtliche für die Aufnahme oder die Zulassung zum Aufnahmeverfahren erforderlichen Unterlagen beizulegen, so namentlich Nachweise über
-Ausbildungsabschlüsse, andere Qualifikationen oder die Berufserfahrung. Es können zusätzliche Unterlagen verlangt werden.
+Ausbildungsabschlüsse, andere Qualifikationen oder die Berufserfahrung. Es können
+zusätzliche Unterlagen verlangt werden.
 2
 
 § 4
 Spezielle Zulassung
 1 Nach erfolgreichem Durchlaufen eines Aufnahmeverfahrens wird zugelassen, wer
 über eine der folgenden Vorbildungen verfügt:
-1.
-Fachmatura;
+1. * Fachmaturität;
 2.
 Diplom einer dreijährigen Diplom- oder Fachmittelschule;
-3.
-Berufsmatura;
-4.
-mindestens dreijährige Berufslehre und mehrjährige Berufserfahrung.
+3. * Berufsmaturität;
+4. * Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung und
+mehrjährige Berufserfahrung.
 2 Das Aufnahmeverfahren umfasst:
 1.
 eine Standortbestimmung zur Abklärung der Voraussetzungen und
@@ -78,10 +78,13 @@ der Passerelle von der Berufsmaturität an die universitären Hochschulen.
 einmal wiederholt werden.
 3 Zwischen Beginn der Aufnahmeprüfung und Wiederholung darf nicht mehr als ein
 Jahr liegen.
-§ 6
-Aufnahmebeschränkung
-1 Die Zahl der zu Studium oder Aufnahmeverfahren zugelassenen Personen mit
-Wohnsitz im Ausland ist beschränkt. Sie wird jährlich vom Schulrat festgelegt.
+§ 5a *
+Zulassung sur dossier
+1 Nach bestandener Prüfung sur dossier wird zugelassen, wer über folgende Voraussetzungen verfügt:
+1.
+Mindestalter 30 Jahre;
+2.
+Berufsmaturität oder gleichwertige Vorbildung;
 
 2
 
@@ -89,6 +92,22 @@ Studiengang Sekundarstufe I - Reglement PHTG
 
 414.26
 
+3.
+
+nachgewiesene Berufstätigkeit im Umfang von 300 Stellenprozenten nach Abschluss der Ausbildung; dieser Umfang kann auf Berufstätigkeiten im Zeitraum von maximal 7 Jahren verteilt sein.
+2 Die Prüfung sur dossier umfasst:
+1.
+eine Standortbestimmung zur Abklärung der Voraussetzungen;
+2.
+eine Prüfung, in der die Kandidaten und Kandidatinnen den Nachweis ihrer
+Studierfähigkeit zu erbringen haben.
+3 Der Prorektor oder die Prorektorin Lehre ist zuständig für die Organisation und
+Durchführung der Prüfung sur dossier. Die Schulleitung erlässt dazu entsprechende
+Richtlinien.
+§ 6
+Aufnahmebeschränkung
+1 Die Zahl der zu Studium oder Aufnahmeverfahren zugelassenen Personen mit
+Wohnsitz im Ausland ist beschränkt. Sie wird jährlich vom Schulrat festgelegt.
 § 7
 Wartefrist
 1 Wer an einer anderen Pädagogischen Hochschule oder anerkannten Lehrerbildungsinstitution infolge Nichteignung zum Beruf, einer strafrechtlichen Verurteilung, eines disziplinarrechtlichen Vergehens oder Nichtbestehens von Prüfungen
@@ -104,24 +123,31 @@ Abweichungen
 Kandidaten oder einer Kandidatin von den Aufnahmebestimmungen abweichen.
 § 9
 Gaststudenten und Gaststudentinnen, Hörer und Hörerinnen
-1 Als Gaststudent oder Gaststudentin können an einer anderen Hochschule einge schriebene Studierende für bestimmte Veranstaltungen zugelassen werden.
+1 Als Gaststudent oder Gaststudentin können an einer anderen Hochschule eingeschriebene Studierende für bestimmte Veranstaltungen zugelassen werden.
 2 Als Hörer oder Hörerin kann für bestimmte Veranstaltungen zugelassen werden,
 wer das 17. Altersjahr vollendet hat.
 3 Es besteht kein Rechtsanspruch auf eine Zulassung und den Erwerb von Qualifikationen oder Abschlüssen.
-§ 10
-Facherweiterung
-1 Inhaber und Inhaberinnen eines schweizerisch anerkannten Lehrdiploms für die Sekundarstufe I können dieses um zusätzliche Fächer erweitern, indem sie die entsprechenden Studienleistungen gemäss Studienplan des Studiengangs Sekundarstufe I
-absolvieren.
-§ 11
-Anrechnung von Studienleistungen
-1 Bereits absolvierte, für die Erlangung des Diploms relevante Studienleistungen
-können angerechnet werden.
 
 3
 
 414.26
+§ 10
 
 Studiengang Sekundarstufe I - Reglement PHTG
+
+Facherweiterung
+
+Zur Erweiterung eines Lehrdiploms können im Rahmen des Studiengangs Sekundarstufe I zusätzliche Lehrbefähigungen erworben werden. Die Zulassung erfordert
+ein schweizerisch anerkanntes Lehrdiplom für die Sekundarstufe I. Im Weiteren gelten die gleichen Zulassungsvoraussetzungen wie für den regulären Studiengang. *
+2 Es sind die gleichen Studienziele und Studienleistungen zu erreichen wie für die
+entsprechende Qualifikation im regulären Studium. *
+3 Die Anrechnung bereits erbrachter Studienleistungen ist möglich. *
+1
+
+§ 11
+Anrechnung von Studienleistungen
+1 Bereits absolvierte, für die Erlangung des Diploms relevante Studienleistungen
+können angerechnet werden.
 
 2. Eignungsabklärung
 § 12
@@ -154,9 +180,18 @@ Beurteilung der Leistungen in den Praktika;
 Einschätzung eines Mentors oder einer Mentorin;
 5.
 Sprachkompetenzprüfung Deutsch.
+
+4
+
+Studiengang Sekundarstufe I - Reglement PHTG
+
 § 14
+
+414.26
+
 Mentor und Mentorin
-1 Der Student oder die Studentin wird während der berufspraktischen Ausbildung
+
+Der Student oder die Studentin wird während der berufspraktischen Ausbildung
 durch einen Mentor oder eine Mentorin begleitet.
 2 Der Mentor oder die Mentorin koordiniert die Standortbestimmung und wertet sie
 aus.
@@ -165,12 +200,7 @@ teilt dies der Leiter oder die Leiterin des Studiengangs dem Studenten oder der 
 4 Ergeben sich aus der Standortbestimmung Zweifel an der Berufseignung oder steht
 die Nichteignung zumindest in Teilen fest, leitet der Mentor oder die Mentorin die
 Angelegenheit an die Beurteilungskonferenz weiter. Die Weiterleitung kann mit einem Antrag verbunden werden.
-
-4
-
-Studiengang Sekundarstufe I - Reglement PHTG
-
-414.26
+1
 
 § 15
 Beurteilungskonferenz
@@ -194,6 +224,12 @@ oder die Angelegenheit der Beurteilungskonferenz unterbreiten.
 2 Die Grundsätze gemäss den Bestimmungen für die ordentliche Abklärung gelten
 sinngemäss.
 
+5
+
+414.26
+
+Studiengang Sekundarstufe I - Reglement PHTG
+
 3. Leistungsnachweis
 § 18
 Leistungsnachweise
@@ -204,17 +240,8 @@ Schulleitung regelt die Verrechnung der Qualifikationen der Leistungsnachweise z
 einer zusammenfassenden Qualifikation durch Richtlinien.
 4 Der Prorektor oder die Prorektorin Lehre kann bei nachgewiesener genügender
 Leistungsfähigkeit von Leistungsnachweisen befreien. Er oder sie setzt die Qualifikation aufgrund der nachgewiesenen Leistungsfähigkeit fest.
-
-5
-
-414.26
-
-Studiengang Sekundarstufe I - Reglement PHTG
-
-Wer unerlaubte Hilfsmittel verwendet oder sich anderweitig Vorteile verschafft,
+5 Wer unerlaubte Hilfsmittel verwendet oder sich anderweitig Vorteile verschafft,
 hat den Leistungsnachweis nicht erfüllt.
-5
-
 § 19
 Formen von Leistungsnachweisen
 1 Leistungsnachweise können insbesondere folgende Formen aufweisen:
@@ -230,8 +257,8 @@ Präsentation;
 schriftliche Arbeit;
 6.
 praktische Arbeit;
-7.
-Portfolio.
+7. * Portfolio;
+8. * Präsenzleistungen.
 2 Sie können aus mehreren Teilen mit verschiedenen Formen bestehen.
 § 20
 Leistungsbeurteilung
@@ -246,6 +273,13 @@ A: hervorragend;
 B: sehr gut;
 3.
 C: gut;
+
+6
+
+Studiengang Sekundarstufe I - Reglement PHTG
+
+414.26
+
 4.
 D: befriedigend;
 5.
@@ -262,18 +296,10 @@ Regel bis zum Ende des jeweils nächsten Semesters einmal wiederholt werden.
 2 Wird der Leistungsnachweis wieder nicht erfüllt, müssen alle betroffenen Module
 wiederholt werden.
 3 In einer Modulwiederholung ist eine erneute Wiederholung des Leistungsnachweises nicht möglich.
-
-6
-
-Studiengang Sekundarstufe I - Reglement PHTG
-
-414.26
-
-Der Prorektor oder die Prorektorin Lehre kann auf Antrag der für den Leistungsnachweis verantwortlichen Dozenten oder Dozentinnen Ausnahmen erlauben und
+3bis Bei einem nicht bestandenen Praktikum ist eine Wiederholung des Leistungsnachweises nicht möglich. Das Nichtbestehen führt zur einmaligen Modulwiederholung. *
+4 Der Prorektor oder die Prorektorin Lehre kann auf Antrag der für den Leistungsnachweis verantwortlichen Dozenten oder Dozentinnen Ausnahmen erlauben und
 gleichzeitig Auflagen oder andere Massnahmen anordnen.
 5 Die Schulleitung regelt weitere Details durch Richtlinien.
-4
-
 § 22
 Endgültiges Nichterfüllen
 1 Wird der Leistungsnachweis auch nach wiederholtem Modul nicht erfüllt oder erweisen sich die angeordneten Massnahmen als nicht wirksam, ordnet die Schulleitung den Ausschluss an.
@@ -284,7 +310,14 @@ die Diplomprüfung absolviert werden kann.
 § 24
 Anerkennung von Ausbildungsteilen
 1 Der Prorektor oder die Prorektorin Lehre entscheidet über die Anerkennung von
-Ausbildungsteilen, die an anderen Hochschulen erbracht wurden.
+bereits absolvierten formalen Bildungsleistungen sowie von nicht formal erworbenen Kompetenzen. *
+2 Die Schulleitung regelt das Anrechnungsverfahren durch Richtlinien. *
+
+7
+
+414.26
+
+Studiengang Sekundarstufe I - Reglement PHTG
 
 4. Zwischenabschluss
 § 25
@@ -303,12 +336,6 @@ die Primarstufe gilt als gleichwertiger Zwischenabschluss, wenn der Inhaber oder
 die Inhaberin über eine mindestens dreijährige Unterrichtspraxis auf der Sekundarstufe I und/oder der Primarstufe bei einem Beschäftigungsgrad von mindestens 50
 Prozent verfügt.
 
-7
-
-414.26
-
-Studiengang Sekundarstufe I - Reglement PHTG
-
 5. Masterarbeit
 § 26
 Masterarbeit
@@ -326,13 +353,23 @@ fristgerecht abgegeben wurden;
 mindestens mit der Note E beurteilt wurden.
 3 Masterarbeiten werden nicht angenommen, wenn sie ohne wichtigen Grund nach
 Ablauf der gesetzten Frist abgegeben wurden oder wenn unerlaubte Hilfsmittel verwendet wurden.
-4 Wird innert gesetzter Frist ein Gesuch gestellt, kann die Annahmefrist in begründe ten Fällen verlängert werden.
+4 Wird innert gesetzter Frist ein Gesuch gestellt, kann die Annahmefrist in begründeten Fällen verlängert werden.
+
+8
+
+Studiengang Sekundarstufe I - Reglement PHTG
+
 § 28
+
+414.26
+
 Verbesserung
-1 Ungenügende Arbeiten werden unter Ansetzung einer Nachfrist zur einmaligen
+
+Ungenügende Arbeiten werden unter Ansetzung einer Nachfrist zur einmaligen
 Verbesserung zurückgewiesen.
 2 Bleibt die verbesserte Arbeit ungenügend oder unterbleibt die Verbesserung, ordnet
 die Schulleitung den Ausschluss an.
+1
 
 6. Diplomprüfungen
 § 29
@@ -344,17 +381,7 @@ Prüfungsform
 1 Die Diplomprüfung umfasst ein Kolloquium auf der Grundlage des persönlichen
 Portfolios.
 2 Das Portfolio besteht aus einer geordneten und kommentierten Sammlung von Dokumenten individueller Lernerfahrungen. Es wird während der Ausbildung selbstverantwortlich geführt.
-
-8
-
-Studiengang Sekundarstufe I - Reglement PHTG
-
-3
-
-414.26
-
-Die Schulleitung erlässt Richtlinien zur Führung der Portfolios.
-
+3 Die Schulleitung erlässt Richtlinien zur Führung der Portfolios.
 § 31
 Zulassung
 1 Zur Diplomprüfung wird zugelassen, wer
@@ -374,30 +401,36 @@ Bewertung
 1 Kolloquium und Portfolio werden anhand der ECTS-Bewertungsskala bewertet.
 2 Die Schulleitung erlässt Richtlinien zur Verrechnung der Einzelqualifikationen zu
 einer Gesamtqualifikation.
+
+9
+
+414.26
 § 34
+
+Studiengang Sekundarstufe I - Reglement PHTG
+
 Bewertung und Verfahren bei Nichtbestehen
-1 Die Diplomprüfung ist bestanden, wenn sie mindestens mit der Note E beurteilt
+
+Die Diplomprüfung ist bestanden, wenn sie mindestens mit der Note E beurteilt
 wurde.
 2 Wer unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte Vorteile
 verschafft, hat die Prüfung nicht bestanden.
 3 Eine nicht bestandene Diplomprüfung kann einmal wiederholt werden. Die Wiederholung kann sowohl Nachbesserungen des Portfolios als auch ein erneutes Kolloquium oder beides umfassen.
 4 Bei erneutem Nichtbestehen ordnet die Schulleitung den Ausschluss an.
+1
+
 § 35
 Lehrdiplom und Diplomzeugnis
 1 Das Lehrdiplom enthält:
-1.
-das gewählte Fächerprofil,
-2.
-den Titel der Masterarbeit.
+1. * die Bezeichnung der Hochschule und des Kantons;
+2. * die Angaben zur Person des oder der Diplomierten;
+3. * den Vermerk „Lehrdiplom für die Sekundarstufe I“;
+4. * die Fachbereiche, für welche die Unterrichtsberechtigung besteht;
+5. * die Unterschrift der zuständigen Stelle;
+6. * den Ort und das Datum.
 2 Das Diplomzeugnis enthält die Abschlussnoten aller Studienfächer und der Diplomprüfung.
 3 Im Diplomzusatz („Diploma Supplement“) werden die erreichten Leistungen näher
 umschrieben.
-
-9
-
-414.26
-
-Studiengang Sekundarstufe I - Reglement PHTG
 
 7. Schlussbestimmung
 § 36
@@ -409,3 +442,125 @@ Inkrafttreten
 10
 
 Vom Regierungsrat genehmigt am 15. März 2011, in Kraft getreten am 19. März 2011.
+
+414.26
+
+Studiengang Sekundarstufe I - Reglement PHTG
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+§ 2 Abs. 1
+§ 2 Abs. 3
+§ 4 Abs. 1, 1.
+§ 4 Abs. 1, 3.
+§ 4 Abs. 1, 4.
+§ 5a
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 19 Abs. 1, 7.
+§ 19 Abs. 1, 8.
+§ 21 Abs. 3bis
+§ 24 Abs. 1
+§ 24 Abs. 2
+§ 35 Abs. 1, 1.
+§ 35 Abs. 1, 2.
+§ 35 Abs. 1, 3.
+§ 35 Abs. 1, 4.
+§ 35 Abs. 1, 5.
+§ 35 Abs. 1, 6.
+
+Beschluss
+24.02.2011
+16.11.2012
+16.11.2012
+16.11.2012
+16.11.2012
+16.11.2012
+16.11.2012
+16.11.2012
+16.11.2012
+16.11.2012
+16.11.2012
+16.11.2012
+16.11.2012
+16.11.2012
+16.11.2012
+16.11.2012
+16.11.2012
+16.11.2012
+16.11.2012
+16.11.2012
+16.11.2012
+
+Inkrafttreten
+19.03.2011
+09.03.2013
+09.03.2013
+09.03.2013
+09.03.2013
+09.03.2013
+09.03.2013
+09.03.2013
+09.03.2013
+09.03.2013
+09.03.2013
+09.03.2013
+09.03.2013
+09.03.2013
+09.03.2013
+09.03.2013
+09.03.2013
+09.03.2013
+09.03.2013
+09.03.2013
+09.03.2013
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+Amtsblatt
+ABl. 11/2011
+10/2013
+10/2013
+10/2013
+10/2013
+10/2013
+10/2013
+10/2013
+10/2013
+10/2013
+10/2013
+10/2013
+10/2013
+10/2013
+10/2013
+10/2013
+10/2013
+10/2013
+10/2013
+10/2013
+10/2013
+
+11
