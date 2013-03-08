@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.26"
 title: "Reglement über den Studiengang Sekundarstufe I der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2011-03-19"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.26/versions/628/show_as_json"
+version: "2013-03-09"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.26/versions/631/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18535"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über den Studiengang Sekundarstufe I der Pädagogischen Hochschule Thurgau
 
-vom 24.02.2011 (Stand 19.03.2011)
+vom 24.02.2011 (Stand 09.03.2013)
 
 # 1. Allgemeine Bestimmungen
 
@@ -23,11 +23,11 @@ vom 24.02.2011 (Stand 19.03.2011)
 
 ###### § 2 Generelle Zulassung
 
-<sup>1</sup> Wer über eine gymnasiale Matura verfügt, wird ohne Aufnahmeverfahren zum Studium zugelassen.
+<sup>1</sup> Wer über eine gymnasiale Maturität verfügt, wird ohne Aufnahmeverfahren zum Studium zugelassen. \*
 
 <sup>2</sup> Berufsmaturanden und Berufsmaturandinnen, welche eine Ergänzungsprüfung gemäss dem Reglement über die Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den universitären Hochschulen (Passerellenreglement) bestanden haben, sind wie gymnasiale Maturandinnen und Maturanden zugelassen.
 
-<sup>3</sup> Bei Personen, die über eine ausländische Matura oder den Abschluss einer Fachhochschule verfügen, kann die Schulleitung zusätzliche Leistungen verlangen. Sie erlässt entsprechende Richtlinien.
+<sup>3</sup> Bei Personen, die über eine ausländische Maturität oder den Abschluss einer Fachhochschule verfügen, kann die Schulleitung zusätzliche Leistungen verlangen. Sie erlässt entsprechende Richtlinien. \*
 
 <sup>4</sup> Personen, die über ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom für die Vorschul- und Primarstufe oder die Primarstufe verfügen, welches im Rahmen eines Bachelorstudiums an einer Hochschule erworben wurde, sind direkt zum Masterstudium zugelassen.
 
@@ -43,10 +43,10 @@ vom 24.02.2011 (Stand 19.03.2011)
 
 <sup>1</sup> Nach erfolgreichem Durchlaufen eines Aufnahmeverfahrens wird zugelassen, wer über eine der folgenden Vorbildungen verfügt:
 
-- 1. Fachmatura;
+- 1. \* Fachmaturität;
 - 2. Diplom einer dreijährigen Diplom- oder Fachmittelschule;
-- 3. Berufsmatura;
-- 4. mindestens dreijährige Berufslehre und mehrjährige Berufserfahrung.
+- 3. \* Berufsmaturität;
+- 4. \* Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung und mehrjährige Berufserfahrung.
 
 <sup>2</sup> Das Aufnahmeverfahren umfasst:
 
@@ -64,6 +64,21 @@ vom 24.02.2011 (Stand 19.03.2011)
 <sup>2</sup> Die Aufnahmeprüfung kann in den Fächern, in denen sie nicht bestanden wurde, einmal wiederholt werden.
 
 <sup>3</sup> Zwischen Beginn der Aufnahmeprüfung und Wiederholung darf nicht mehr als ein Jahr liegen.
+
+###### § 5a \* Zulassung sur dossier
+
+<sup>1</sup> Nach bestandener Prüfung sur dossier wird zugelassen, wer über folgende Voraussetzungen verfügt:
+
+- 1. Mindestalter 30 Jahre;
+- 2. Berufsmaturität oder gleichwertige Vorbildung;
+- 3. nachgewiesene Berufstätigkeit im Umfang von 300 Stellenprozenten nach Abschluss der Ausbildung; dieser Umfang kann auf Berufstätigkeiten im Zeitraum von maximal 7 Jahren verteilt sein.
+
+<sup>2</sup> Die Prüfung sur dossier umfasst:
+
+- 1. eine Standortbestimmung zur Abklärung der Voraussetzungen;
+- 2. eine Prüfung, in der die Kandidaten und Kandidatinnen den Nachweis ihrer Studierfähigkeit zu erbringen haben.
+
+<sup>3</sup> Der Prorektor oder die Prorektorin Lehre ist zuständig für die Organisation und Durchführung der Prüfung sur dossier. Die Schulleitung erlässt dazu entsprechende Richtlinien.
 
 ###### § 6 Aufnahmebeschränkung
 
@@ -89,7 +104,11 @@ vom 24.02.2011 (Stand 19.03.2011)
 
 ###### § 10 Facherweiterung
 
-<sup>1</sup> Inhaber und Inhaberinnen eines schweizerisch anerkannten Lehrdiploms für die Sekundarstufe I können dieses um zusätzliche Fächer erweitern, indem sie die entsprechenden Studienleistungen gemäss Studienplan des Studiengangs Sekundarstufe I absolvieren.
+<sup>1</sup> Zur Erweiterung eines Lehrdiploms können im Rahmen des Studiengangs Sekundarstufe I zusätzliche Lehrbefähigungen erworben werden. Die Zulassung erfordert ein schweizerisch anerkanntes Lehrdiplom für die Sekundarstufe I. Im Weiteren gelten die gleichen Zulassungsvoraussetzungen wie für den regulären Studiengang. \*
+
+<sup>2</sup> Es sind die gleichen Studienziele und Studienleistungen zu erreichen wie für die entsprechende Qualifikation im regulären Studium. \*
+
+<sup>3</sup> Die Anrechnung bereits erbrachter Studienleistungen ist möglich. \*
 
 ###### § 11 Anrechnung von Studienleistungen
 
@@ -174,7 +193,8 @@ vom 24.02.2011 (Stand 19.03.2011)
 - 4. Präsentation;
 - 5. schriftliche Arbeit;
 - 6. praktische Arbeit;
-- 7. Portfolio.
+- 7. \* Portfolio;
+- 8. \* Präsenzleistungen.
 
 <sup>2</sup> Sie können aus mehreren Teilen mit verschiedenen Formen bestehen.
 
@@ -204,6 +224,8 @@ vom 24.02.2011 (Stand 19.03.2011)
 
 <sup>3</sup> In einer Modulwiederholung ist eine erneute Wiederholung des Leistungsnachweises nicht möglich.
 
+<sup>3<sup>bis</sup></sup> Bei einem nicht bestandenen Praktikum ist eine Wiederholung des Leistungsnachweises nicht möglich. Das Nichtbestehen führt zur einmaligen Modulwiederholung. \*
+
 <sup>4</sup> Der Prorektor oder die Prorektorin Lehre kann auf Antrag der für den Leistungsnachweis verantwortlichen Dozenten oder Dozentinnen Ausnahmen erlauben und gleichzeitig Auflagen oder andere Massnahmen anordnen.
 
 <sup>5</sup> Die Schulleitung regelt weitere Details durch Richtlinien.
@@ -218,7 +240,9 @@ vom 24.02.2011 (Stand 19.03.2011)
 
 ###### § 24 Anerkennung von Ausbildungsteilen
 
-<sup>1</sup> Der Prorektor oder die Prorektorin Lehre entscheidet über die Anerkennung von Ausbildungsteilen, die an anderen Hochschulen erbracht wurden.
+<sup>1</sup> Der Prorektor oder die Prorektorin Lehre entscheidet über die Anerkennung von bereits absolvierten formalen Bildungsleistungen sowie von nicht formal erworbenen Kompetenzen. \*
+
+<sup>2</sup> Die Schulleitung regelt das Anrechnungsverfahren durch Richtlinien. \*
 
 # 4. Zwischenabschluss
 
@@ -309,8 +333,12 @@ vom 24.02.2011 (Stand 19.03.2011)
 
 <sup>1</sup> Das Lehrdiplom enthält:
 
-- 1. das gewählte Fächerprofil,
-- 2. den Titel der Masterarbeit.
+- 1. \* die Bezeichnung der Hochschule und des Kantons;
+- 2. \* die Angaben zur Person des oder der Diplomierten;
+- 3. \* den Vermerk „Lehrdiplom für die Sekundarstufe I“;
+- 4. \* die Fachbereiche, für welche die Unterrichtsberechtigung besteht;
+- 5. \* die Unterschrift der zuständigen Stelle;
+- 6. \* den Ort und das Datum.
 
 <sup>2</sup> Das Diplomzeugnis enthält die Abschlussnoten aller Studienfächer und der Diplomprüfung.
 
@@ -329,5 +357,25 @@ ABl. 11/2011
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 24.02.2011 | 19.03.2011 | Erstfassung | ABl. 11/2011 |
+| § 2 Abs. 1 | 16.11.2012 | 09.03.2013 | geändert | 10/2013 |
+| § 2 Abs. 3 | 16.11.2012 | 09.03.2013 | geändert | 10/2013 |
+| § 4 Abs. 1, 1. | 16.11.2012 | 09.03.2013 | geändert | 10/2013 |
+| § 4 Abs. 1, 3. | 16.11.2012 | 09.03.2013 | geändert | 10/2013 |
+| § 4 Abs. 1, 4. | 16.11.2012 | 09.03.2013 | geändert | 10/2013 |
+| § 5a | 16.11.2012 | 09.03.2013 | eingefügt | 10/2013 |
+| § 10 Abs. 1 | 16.11.2012 | 09.03.2013 | geändert | 10/2013 |
+| § 10 Abs. 2 | 16.11.2012 | 09.03.2013 | eingefügt | 10/2013 |
+| § 10 Abs. 3 | 16.11.2012 | 09.03.2013 | eingefügt | 10/2013 |
+| § 19 Abs. 1, 7. | 16.11.2012 | 09.03.2013 | geändert | 10/2013 |
+| § 19 Abs. 1, 8. | 16.11.2012 | 09.03.2013 | eingefügt | 10/2013 |
+| § 21 Abs. 3<sup>bis</sup> | 16.11.2012 | 09.03.2013 | eingefügt | 10/2013 |
+| § 24 Abs. 1 | 16.11.2012 | 09.03.2013 | geändert | 10/2013 |
+| § 24 Abs. 2 | 16.11.2012 | 09.03.2013 | eingefügt | 10/2013 |
+| § 35 Abs. 1, 1. | 16.11.2012 | 09.03.2013 | geändert | 10/2013 |
+| § 35 Abs. 1, 2. | 16.11.2012 | 09.03.2013 | geändert | 10/2013 |
+| § 35 Abs. 1, 3. | 16.11.2012 | 09.03.2013 | eingefügt | 10/2013 |
+| § 35 Abs. 1, 4. | 16.11.2012 | 09.03.2013 | eingefügt | 10/2013 |
+| § 35 Abs. 1, 5. | 16.11.2012 | 09.03.2013 | eingefügt | 10/2013 |
+| § 35 Abs. 1, 6. | 16.11.2012 | 09.03.2013 | eingefügt | 10/2013 |
 
 [^1]: Vom Regierungsrat genehmigt am 15. März 2011, in Kraft getreten am 19. März 2011.
