@@ -4,8 +4,8 @@ sr: "131.233"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/523_fga"
 title: "Verfassung von Republik und Kanton Neuenburg, vom 24. September 2000"
 lang: "de"
-version: "2011-09-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20110929/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-523_fga-20110929-de-pdf-a.pdf"
+version: "2013-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20130311/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-523_fga-20130311-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verfassung
 von Republik und Kanton Neuenburg
-vom 24. September 2000 (Stand am 29. September 2011)
+vom 24. September 2000 (Stand am 11. März 2013)2
 
 Das Volk des Kantons Neuenburg,
 im Bewusstsein seiner Verantwortung gegenüber dem Menschen, der Gemeinschaft,
@@ -53,11 +53,15 @@ Kantonshauptstadt
 Die Stadt Neuenburg ist der Hauptort des Kantons sowie Sitz des
 Grossen Rates und des Staatsrates.
 
-Angenommen in der Volksabstimmung vom 24. Sept. 2000. Gewährleistungsbeschluss vom
-20. Sept. 2001 (BBl 2001 2485 5764).
+Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 1. Jan. 2002.
+Gewährleistungsbeschluss vom 20. Sept. 2001 (BBl 2001 2485 5764).
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Der Text ind der französischen Originalsprache findet sich unter der gleichen Nummer in
+der entsprechenden Ausgabe dieser Sammlung.
+2
+Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der
+kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des
+letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
 
 1
 
@@ -540,7 +544,16 @@ und Beruf miteinander zu verbinden.
 
 Neuenburg
 
+Art. 34a3
+Mindestlohn
+
+Der Staat führt in allen Bereichen wirtschaftlichen Handelns einen
+kantonalen Mindestlohn ein. Er trägt dabei den verschiedenen Wirtschaftsbereichen sowie den in den Gesamtarbeitsverträgen festgelegten
+Löhnen Rechnung, damit jede Person, die eine entlöhnte Tätigkeit
+ausübt, über einen Lohn verfügt, der ihr eine würdige Lebensführung
+garantiert.
 Art. 35
+
 Verwirklichung
 der Gleichstellung von Frau
 und Mann
@@ -582,28 +595,11 @@ die über eine Niederlassungsbewilligung nach der Bundesgesetzgebung verfügen u
 2 Das Gesetz kann ein Verfahren vorsehen, das entmündigten Personen
 
 erlaubt, ihre Urteilsfähigkeit nachzuweisen und das Stimmrecht wiederzuerlangen.
-Art. 38
-Wahl des Grossen Rates und
-des Staatsrates
 
-Die Stimmberechtigten wählen die Mitglieder des Grossen Rates und
-die Mitglieder des Staatsrates.
+3
 
-Wahl der
-Deputation im
-Ständerat
-
-1 Die Stimmberechtigten wählen die Deputation des Kantons im Stän-
-
-Art. 39
-derat.
-2 Das Kantonsgebiet bildet einen einzigen Wahlkreis. Die Wahl wird
-
-nach dem Proporzwahlsystem durchgeführt. Wählbar sind die stimmberechtigten Schweizerinnen und Schweizer.2
-2
-
-Angenommen in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
-vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 8 4467).
+Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 1. Jan. 2012.
+Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 6, 2012 8513).
 
 9
 
@@ -611,17 +607,35 @@ vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 8 4467).
 
 Kantonsverfassungen
 
+Art. 38
+Wahl des Grossen Rates und
+des Staatsrates
+
+Die Stimmberechtigten wählen die Mitglieder des Grossen Rates und
+die Mitglieder des Staatsrates.
+Art. 39
+
+Wahl der
+Deputation im
+Ständerat
+
+1 Die Stimmberechtigten wählen die Deputation des Kantons im Stän-
+
+derat.
+2 Das Kantonsgebiet bildet einen einzigen Wahlkreis. Die Wahl wird
+
+nach dem Proporzwahlsystem durchgeführt. Wählbar sind die stimmberechtigten Schweizerinnen und Schweizer.4
 3 Die Wahl findet gleichzeitig mit derjenigen für die Deputation im
 
-Nationalrat statt.3
-4 Das Gesetz regelt das Wahlverfahren.4
+Nationalrat statt.5
+4 Das Gesetz regelt das Wahlverfahren.6
 
 Art. 40
 Volksinitiative
 
 1 4500 Stimmberechtigte können eine Volksinitiative ergreifen; ihre
 
-Unterschriften müssen innert sechs Monaten gesammelt werden.5
+Unterschriften müssen innert sechs Monaten gesammelt werden.7
 2 Die Initiative richtet sich an den Grossen Rat. Sie kann die Annahme,
 
 die Änderung oder die Aufhebung eines Grossratsbeschlusses verlangen, der nach Artikel 42 Absatz 2 Buchstaben ac dem fakultativen
@@ -634,27 +648,6 @@ allgemeinen Anregung haben. Sie muss die Einheit der Materie wahren.
 Art. 41
 Volksmotion
 
-100 Stimmberechtigte können dem Grossen Rat eine Volksmotion einreichen. Dieser behandelt solche Motionen wie Initiativen seiner Mitglieder.
-
-Fakultatives
-Referendum
-
-1 4500
-
-Art. 42
-Stimmberechtigte können eine Volksabstimmung verlangen;
-ihre Unterschriften müssen innert neunzig Tagen seit Publikation des
-bekämpften Beschlusses gesammelt werden.6
-
-2 Das Begehren einer Volksabstimmung ist innert zwanzig Tagen seit
-
-Publikation des bekämpften Beschlusses anzukündigen; das Gesetz
-regelt das Verfahren der Ankündigung.7
-3 Die Volksabstimmung kann für einen der folgenden Beschlüsse des
-
-Grossen Rates verlangt werden:
-
-3
 4
 5
 6
@@ -662,6 +655,38 @@ Grossen Rates verlangt werden:
 
 10
 
+100 Stimmberechtigte können dem Grossen Rat eine Volksmotion einreichen. Dieser behandelt solche Motionen wie Initiativen seiner Mitglieder.
+
+Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 20. April 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 8 4467).
+Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 20. April 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 8 4467).
+Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 20. April 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 8 4467).
+Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 15. Aug. 2007.
+Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417).
+
+131.233
+
+Neuenburg
+
+Art. 42
+Fakultatives
+Referendum
+
+1 4500
+
+Stimmberechtigte können eine Volksabstimmung verlangen;
+ihre Unterschriften müssen innert neunzig Tagen seit Publikation des
+bekämpften Beschlusses gesammelt werden.8
+
+2 Das Begehren einer Volksabstimmung ist innert zwanzig Tagen seit
+
+Publikation des bekämpften Beschlusses anzukündigen; das Gesetz
+regelt das Verfahren der Ankündigung.9
+3 Die Volksabstimmung kann für einen der folgenden Beschlüsse des
+
+Grossen Rates verlangt werden:
 a.
 
 Gesetze;
@@ -669,21 +694,6 @@ Gesetze;
 b.
 
 Ausgabenbeschlüsse;
-
-Angenommen in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
-vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 8 4467).
-Angenommen in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
-vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 8 4467).
-Angenommen in der Volksabstimmung vom 17. Juni 2007. Gewährleistungsbeschluss
-vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417).
-Angenommen in der Volksabstimmung vom 17. Juni 2007. Gewährleistungsbeschluss
-vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417).
-Angenommen in der Volksabstimmung vom 17. Juni 2007. Gewährleistungsbeschluss
-vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417).
-
-131.233
-
-Neuenburg
 
 c.
 
@@ -706,12 +716,12 @@ oder anderen anerkannten Religionsgemeinschaften;
 
 g.
 
-weitere Beschlüsse des Grossen Rates, wenn 35 seiner Mitglieder es verlangen.8
+weitere Beschlüsse des Grossen Rates, wenn 35 seiner Mitglieder es verlangen.10
 
 4 Nicht dem Referendum unterstehen der Voranschlag, die Staatsrech-
 
 nung, Wahlen, Amnestien, Begnadigungen, Beschlüsse richterlicher
-Natur und Verfahrensbeschlüsse.9
+Natur und Verfahrensbeschlüsse.11
 Art. 43
 Dringlichkeitsklausel
 
@@ -728,6 +738,24 @@ langt, so tritt dieses ein Jahr nach seinem Inkrafttreten ausser Kraft,
 wenn es nicht innerhalb dieser Frist vom Volk angenommen wird. Das
 hinfällig gewordene Gesetz kann nicht im Dringlichkeitsverfahren
 erneuert werden.
+8
+9
+10
+11
+
+Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 15. Aug. 2007.
+Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417).
+Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 15. Aug. 2007.
+Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417).
+Ursprünglich: Abs. 2
+Ursprünglich: Abs. 3
+
+11
+
+131.233
+
+Kantonsverfassungen
+
 Art. 44
 Obligatorisches
 Referendum
@@ -751,19 +779,6 @@ Genehmigungsbeschlüsse für internationale oder interkantonale Verträge, deren
 bleiben die Bestimmungen über die Verfassungs-
 
 revision.
-
-8
-9
-
-Ursprünglich: Abs. 2
-Ursprünglich: Abs. 3
-
-11
-
-131.233
-
-Kantonsverfassungen
-
 Art. 45
 Vorgängige
 Information
@@ -803,6 +818,12 @@ richterlichen Behörde angehören. Jedoch können nichtständige Mitglieder eine
 
 gleichzeitig dem Staatsrat oder, vorbehältlich gesetzlich festgelegter
 Ausnahmen, einer richterlichen Behörde angehören. Sie dürfen dem
+12
+
+131.233
+
+Neuenburg
+
 Grossen Rat angehören; ausgenommen sind Mitglieder des Kaders,
 das Personal mit Entscheid- oder Polizeibefugnissen, das Personal der
 richterlichen Behörden und der Dienste des Grossen Rates sowie die
@@ -813,17 +834,11 @@ Staatskanzlei; das Gesetz umschreibt diese Kategorien.
 Art. 49
 Ausstand
 
-12
-
 1 Die
 
 Mitglieder der kantonalen Behörden sowie das Personal der
 kantonalen Verwaltung müssen bei Geschäften, die sie persönlich
 betreffen, in den Ausstand treten.
-
-131.233
-
-Neuenburg
 
 2 Das
 
@@ -865,20 +880,19 @@ Art. 53
 Legislaturperiode
 
 Der Grosse Rat wird auf vier Jahre gewählt; alle vier Jahre findet eine
-Gesamterneuerung statt. Die Mitglieder des Grossen Rates sind wiederwählbar. Die Legislatur endet, sobald der neu gewählte Grosse Rat
-sich konstituiert.
-Art. 54
-
-Unabhängigkeit
-der Ratsmitglieder
-
-Die Mitglieder des Grossen Rates beraten und stimmen ohne Weisungen.
-
-13
+Gesamterneuerung statt. Die Mitglieder des Grossen Rates sind wie13
 
 131.233
 
 Kantonsverfassungen
+
+derwählbar. Die Legislatur endet, sobald der neu gewählte Grosse Rat
+sich konstituiert.
+Art. 54
+Unabhängigkeit
+der Ratsmitglieder
+
+Die Mitglieder des Grossen Rates beraten und stimmen ohne Weisungen.
 
 B. Zuständigkeiten
 Art. 55
@@ -910,40 +924,38 @@ ausschliessliche Zuständigkeit des Staatsrates fallen.
 
 oder eine bedeutende Verringerung oder Erhöhung der Steuereinnahmen nach sich ziehen, müssen mit einer Mehrheit von drei Fünfteln
 der Mitglieder des Grossen Rates beschlossen werden. Das Gesetz
-umschreibt die Begriffe «neue bedeutende Ausgabe» sowie «bedeutende Verringerung und Erhöhung der Steuereinnahmen».10
+umschreibt die Begriffe «neue bedeutende Ausgabe» sowie «bedeutende Verringerung und Erhöhung der Steuereinnahmen».12
 4 Die gleiche Mehrheit ist notwendig für die Annahme eines jährlichen
 
 Budgets, das den gesetzlichen Bestimmungen über die Begrenzung der
-Verschuldung widerspricht.11
+Verschuldung widerspricht.13
+
+12
+13
+
+14
+
+Angenommen in der Volksabstimmung vom 5. Juni 2005, in Kraft seit 1. Juli 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 6 2813).
+Angenommen in der Volksabstimmung vom 5. Juni 2005, in Kraft seit 1. Juli 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 6 2813).
+
+131.233
+
+Neuenburg
+
 Art. 58
 Planung
 
 Der Grosse Rat übt die Planungsbefugnisse aus, die das Gesetz ihm
 überträgt.
-Art. 5912
+Art. 5914
 
 Oberaufsicht
 
 1 Der Grosse Rat übt die Oberaufsicht über die Tätigkeit des Staatsra-
 
 tes und der Verwaltung aus.
-10
-11
-12
-
-14
-
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 6 2813).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 6 2813).
-Angenommen in der Volksabstimmung vom 17. Juni 2007. Gewährleistungsbeschluss
-vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417)
-
-131.233
-
-Neuenburg
-
 2 Er übt auch die Oberaufsicht über die Geschäftsführung der richterli-
 
 chen Behörden aus.
@@ -998,6 +1010,17 @@ erfüllt die übrigen Aufgaben, die ihm die Gesetze übertragen.
 nimmt ferner diejenigen staatlichen Aufgaben wahr, die nicht
 einer anderen kantonalen Behörde übertragen sind.
 
+14
+
+Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 1. Jan. 2008.
+Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417)
+
+15
+
+131.233
+
+Kantonsverfassungen
+
 C. Organisation
 Art. 62
 Sessionen
@@ -1014,13 +1037,6 @@ Organe
 1 Der Grosse Rat wählt jährlich eine Präsidentin oder einen Präsiden-
 
 ten und bildet ein Büro.
-
-15
-
-131.233
-
-Kantonsverfassungen
-
 2 Die Mitglieder des Grossen Rates können Fraktionen bilden.
 3 Der Grosse Rat kann aus seiner Mitte Kommissionen schaffen, die
 
@@ -1053,6 +1069,13 @@ bestehenden Staatsrat übertragen.
 2 Der Staatsrat wird nach dem Mehrheitswahlverfahren in zwei Wahl-
 
 gängen vom Volk gewählt. Das Panaschieren ist gestattet. Das Kantonsgebiet bildet einen einzigen Wahlkreis.
+
+16
+
+131.233
+
+Neuenburg
+
 Art. 67
 Amtsdauer
 
@@ -1063,16 +1086,10 @@ B. Zuständigkeiten
 Art. 68
 Regierung
 
-16
-
 Der Staatsrat führt die Politik des Kantons; vorbehalten bleiben die
 Zuständigkeiten des Grossen Rates und des Volkes.
-
-131.233
-
-Neuenburg
-
 Art. 69
+
 Rechtsetzung
 
 1 Der Staatsrat erarbeitet in der Regel die Entwürfe zu Gesetzen.
@@ -1106,8 +1123,14 @@ Vollzug
 
 Der Staatsrat sorgt für die korrekte Anwendung des kantonalen Rechts
 sowie für diejenige des Bundesrechts, soweit sie dem Kanton obliegt.
-Art. 73
 
+17
+
+131.233
+
+Kantonsverfassungen
+
+Art. 73
 Aufsicht über
 die Gemeinden
 
@@ -1138,11 +1161,6 @@ Konkordate mit den Kirchen und anderen anerkannten Religionsgemeinschaften ab;
 e.
 
 entscheidet über Einbürgerungsgesuche;
-17
-
-131.233
-
-Kantonsverfassungen
 
 f.
 
@@ -1184,11 +1202,16 @@ Departementseinteilung
 2 Er wählt jährlich eine Präsidentin oder einen Präsidenten.
 
 Art. 77
-2 Die
 
-kantonale Verwaltung ist in Departemente gegliedert. Jedes
-Mitglied des Staatsrates steht einem oder mehreren Departementen
-vor.
+18
+
+2 Die kantonale Verwaltung ist in Departemente gegliedert. Jedes Mit-
+
+glied des Staatsrates steht einem oder mehreren Departementen vor.
+
+131.233
+
+Neuenburg
 
 3 Der
 
@@ -1210,12 +1233,6 @@ Auskunftsrecht
 1 Der Grosse Rat und seine Kommissionen haben das Recht, beim
 
 Staatsrat und bei der Verwaltung alle Auskünfte einzuholen, die sie
-18
-
-131.233
-
-Neuenburg
-
 zur Erfüllung ihrer Aufgaben, namentlich zur Ausübung der Oberaufsicht, benötigen. Bei Streitigkeiten entscheidet der Grosse Rat nach
 Anhörung des Staatsrates.
 2 Das Gesetz regelt das Auskunftsrecht der einzelnen Mitglieder des
@@ -1255,6 +1272,12 @@ Die Mitglieder des Staatsrates können an den Sitzungen des Grossen
 Rates und an denjenigen seiner Kommissionen teilnehmen; sie haben
 das Recht, das Wort zu ergreifen und Anträge zu stellen.
 
+19
+
+131.233
+
+Kantonsverfassungen
+
 5. Kapitel: Richterliche Behörden
 Art. 83
 Gerichtsorganisation und
@@ -1266,18 +1289,7 @@ Gerichte
 straf- und verwaltungsrechtliche Streitigkeiten werden von
 Gerichten entschieden.
 
-3 Das Gesetz regelt die Aufsicht über die richterlichen Behörden.13
-
-13
-
-Angenommen in der Volksabstimmung vom 17. Juni 2007. Gewährleistungsbeschluss
-vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417).
-
-19
-
-131.233
-
-Kantonsverfassungen
+3 Das Gesetz regelt die Aufsicht über die richterlichen Behörden.15
 
 Art. 84
 Mitglieder der
@@ -1312,6 +1324,17 @@ Aufgaben
 1 Die Bezirke sind territoriale Einheiten des Kantons.
 2 Das Gesetz legt ihre Rolle fest.
 
+15
+
+20
+
+Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 1. Jan. 2008.
+Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417).
+
+131.233
+
+Neuenburg
+
 Art. 88
 Zahl und Gebiet
 
@@ -1328,13 +1351,6 @@ für das Wohlergehen ihrer Bewohnerinnen und Bewohner sorgen.
 3 Sie nehmen ferner die Aufgaben wahr, die ihnen die kantonale und
 
 die eidgenössische Gesetzgebung übertragen.
-
-20
-
-131.233
-
-Neuenburg
-
 Art. 90
 Zahl und Gebiet
 
@@ -1370,17 +1386,23 @@ interkommunaler
 Finanzausgleich 2 Das Gesetz schafft einen Finanzausgleich, der die Ungleichheiten in
 
 der Finanzkraft der Gemeinden mildert.
+21
+
+131.233
+
+Kantonsverfassungen
+
 Art. 94
 Garantie der
 Gemeindeautonomie
 
 Die Autonomie der Gemeinden ist im Rahmen der kantonalen Gesetzgebung gewährleistet.
+Art. 95
 
 Organisation
 
 1 Jede Gemeinde hat einen Generalrat als gesetzgebende Behörde und
 
-Art. 95
 einen Gemeinderat als vollziehende Behörde.
 2 Generalrat und Gemeinderat werden für vier Jahre gewählt.
 3 Der Generalrat wird vom Volk der Gemeinde gewählt; die Wahl
@@ -1390,12 +1412,6 @@ Verhältniswahlverfahren statt.
 4 Die Gemeinde entscheidet, ob der Gemeinderat vom Volk oder vom
 
 Generalrat gewählt wird, und legt das Wahlverfahren fest.
-21
-
-131.233
-
-Kantonsverfassungen
-
 5 Das
 
 Gesetz bestimmt, wer in Gemeindeangelegenheiten stimmberechtigt ist, und regelt das Wahlverfahren sowie die Volksinitiative
@@ -1438,6 +1454,12 @@ Staat ist von den Kirchen und den anderen Religionsgemeinschaften getrennt. Er k
 3 Die Unabhängigkeit der Kirchen und der anderen Religionsgemein-
 
 schaften ist gewährleistet.
+22
+
+131.233
+
+Neuenburg
+
 Art. 98
 Anerkannte
 Kirchen
@@ -1455,13 +1477,6 @@ die anerkannten Kirchen von ihren Mitgliedern verlangen.
 
 ten, werden durch finanzielle Beiträge des Staates oder der Gemeinden
 abgegolten.
-
-22
-
-131.233
-
-Neuenburg
-
 4 Die anerkannten Kirchen bezahlen keine Steuern auf den Gütern, die
 
 ihrer religiösen Tätigkeit dienen, und auf den Diensten, die sie der
@@ -1506,6 +1521,13 @@ Rat ausgearbeitet werden soll.
 3 Soll die Revision von einem Verfassungsrat ausgearbeitet werden, so
 
 gilt für dessen Zusammensetzung Artikel 52.
+
+23
+
+131.233
+
+Kantonsverfassungen
+
 Art. 102
 Teilrevision
 
@@ -1522,12 +1544,6 @@ haben.
 
 unterbreitet sie der Grosse Rat dem Volk zur Abstimmung und beschliesst, ob er sie zur Annahme oder zur Ablehnung empfiehlt. Im
 letzteren Fall kann er ihr einen Gegenentwurf gegenüberstellen.
-23
-
-131.233
-
-Kantonsverfassungen
-
 4 Hat
 
 die Volksinitiative die Form der allgemeinen Anregung, so
@@ -1556,6 +1572,8 @@ Achter Titel: Schlussbestimmungen
 Art. 105
 Aufhebung bisherigen Rechts
 
+24
+
 Es werden aufgehoben:
 a.
 
@@ -1571,12 +1589,16 @@ c.
 das Verfassungsdekret vom 29. Januar 1979 betreffend die Anwendung des Bundesgesetzes über die friedliche Verwendung
 der Atomenergie und den Strahlenschutz.
 
-Art. 106
+Neuenburg
+
+131.233
+
 Formelle
 Anpassungen
 
 1 Der Grosse Rat passt diese Verfassung formell den Änderungen der
 
+Art. 106
 Verfassung von Republik und Kanton Neuenburg vom 21. November
 1858 an, denen das Volk nach dem 25. April 2000 zugestimmt hat.
 2 Er
@@ -1585,30 +1607,24 @@ passt Verfassungsänderungen, die nach diesem Datum vorgeschlagen werden, formel
 
 3 Das entsprechende Dekret untersteht nicht dem Referendum.
 
-24
-
-131.233
-
-Neuenburg
-
 Art. 107
 Inkrafttreten
 
 1 Diese Verfassung wird dem Volk zur Abstimmung unterbreitet.
-2 Der Grosse Rat bestimmt das Inkrafttreten.14
+2 Der Grosse Rat bestimmt das Inkrafttreten.16
 
 Übergangsbestimmung zur Änderung vom
-26. September 201015
+26. September 201017
 Die Wahl der Deputation des Kantons im schweizerischen Ständerat
 gemäss dem Proporzwahlsystem findet gleichzeitig mit der nächsten
 Wahl in den Nationalrat statt.
 
-14
-15
+16
+17
 
 Sie tritt am 1. Jan. 2002 in Kraft (Dekret des Grossen Rats vom 19. Juni 2001).
-Angenommen in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
-vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 8 4467).
+Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 20. April 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 8 4467).
 
 25
 
@@ -1634,6 +1650,7 @@ Arbeit
 – freie Wahl des Berufs 262
 – Koalitionsfreiheit 27
 – Massnahmen 341
+– Mindestlohn 34a
 – Rechtsgleichheit 82
 – Schaffung von Arbeitsplätzen 51
 Atomanlage 423, 61
@@ -1663,9 +1680,9 @@ Behörden
 – Grundsätze 46–86
 Beratungen (Session)
 – des Grossen Rats 633, 74
+
 – Öffentlichkeit 65
 – Zweimalige Lesung 103
-
 Berichterstattung
 – des Staatsrates 81
 Beruf
@@ -1708,14 +1725,14 @@ Ernennungen s. Wahlen
 Familie
 – Recht auf Achtung 111
 – Massnahmen 342
-Fernmeldeverkehr
-– Kommunikations- und
-Informationsfreiheit 111
 
 26
 
 Neuenburg
 
+Fernmeldeverkehr
+– Kommunikations- und
+Informationsfreiheit 111
 Finanzen 57, 71, 80
 Folter
 – Verbot 72
@@ -1768,11 +1785,10 @@ Gewalt
 – gesetzgebende Gewalt 52, 95
 – vollziehende Gewalt 66, 95
 – Sondervollmachten 75
-– rechtsprechende Gewalt 83–86
-– Steuerhoheit 93
 
 131.233
-
+– rechtsprechende Gewalt 83–86
+– Steuerhoheit 93
 Gewaltenteilung 46
 Gleichheit
 – Rechtsgleichheit 8
@@ -1824,13 +1840,12 @@ Koalition
 Kommissionen
 – Auskunftsrecht 791
 – des Grossen Rats 633, 641
-– Konsultation des Staatsrates 703
-– Teilnahme des Staatsrates 82
 
 27
 
 131.233
-
+– Konsultation des Staatsrates 703
+– Teilnahme des Staatsrates 82
 Konflikt
 – Interessenkonflikte 52
 – Kollektive Arbeitskonflikte 272
@@ -1860,6 +1875,7 @@ Meinung
 – Meinungsfreiheit 171
 Minderheiten
 – Schutz 5
+Mindestlohn 34a
 Motion
 – Volksmotion 41
 – des Grossen Rates 811
@@ -1881,14 +1897,14 @@ Panaschieren
 Personal der kantonalen Verwaltung
 – Verantwortlichkeit 6
 – Unvereinbarkeiten 48
-– Ausstand 49
-– Oberaufsicht 59
-– Ernennung 773
 
 28
 
 Kantonsverfassungen
 
+– Ausstand 49
+– Oberaufsicht 59
+– Ernennung 773
 Petition
 – Petitionsrecht 21
 Planung 58
@@ -1942,12 +1958,12 @@ Referendum
 – fakultatives Volksreferendum 42, 43
 – abschliessende Volksabstimmung bei der
 Revision der Verfassung 104
-Religion
-– Religionsfreiheit 16
-– Grundsätze 97–99
 
 Neuenburg
 
+Religion
+– Religionsfreiheit 16
+– Grundsätze 97–99
 Revision
 – der Verfassung 100–104
 Richter
@@ -1964,6 +1980,7 @@ Schutz
 Session s. Beratungen
 Sicherheit und öffentliche Ordnung
 – Aufgabe des Staats 51, 74
+Sozialziele 34–36
 Sport
 – Aufgabe des Staats 51
 Sprache
@@ -1998,12 +2015,12 @@ Staatsrechnung
 – Vorlage durch den Staatsrat 711
 Ständerat 39, UeBest 26.9.2010
 Steuereinnahmen 573
-Steuern
-– Steuerhoheit, Finanzausgleich 51, 93
-– Kirchensteuer 98
 
 131.233
 
+Steuern
+– Steuerhoheit, Finanzausgleich 51, 93
+– Kirchensteuer 98
 Stimmberechtigte 37
 Strafrecht
 – Garantien im Strafverfahren 31
@@ -2053,14 +2070,14 @@ Verträge
 – Referendum 42, 44
 – Genehmigung 56
 – Ratifikation 70
-Vertretung, Verhältniswahl
-– Grosser Rat 52
-– Generalrat 95
 
 29
 
 131.233
 
+Vertretung, Verhältniswahl
+– Grosser Rat 52
+– Generalrat 95
 Verwaltung
 – Auskunftsrecht 79
 – Gliederung in Departemente 772
