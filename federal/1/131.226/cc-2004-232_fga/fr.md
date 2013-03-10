@@ -4,8 +4,8 @@ sr: "131.226"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/232_fga"
 title: "Constitution du Canton des Grisons, du 14 septembre 2003"
 lang: "fr"
-version: "2010-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20100608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-232_fga-20100608-fr-pdf-a.pdf"
+version: "2013-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20130311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-232_fga-20130311-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 du Canton des Grisons
-du 18 mai 2003/14 septembre 2003 (Etat le 8 juin 2010)
+du 18 mai 2003/14 septembre 2003 (Etat le 11 mars 2013)2
 
 Nous, peuple du Canton des Grisons,
 conscients de notre responsabilité devant Dieu ainsi qu’envers les personnes et la
@@ -47,26 +47,28 @@ l’étranger
 4 Il favorise l’entente et les échanges entre les régions et les commu-
 
 nautés linguistiques de la Suisse.
-Art. 3
-Langues
 
-1 L’allemand, le romanche et l’italien sont les langues officielles du
-
-canton. Elles ont la même valeur juridique.
-
-Acceptée en votation populaire du 18 mai et 14 sept. 2003. Garantie par l’Ass. féd.
-le 15 juin 2004 (FF 2004 3437 art. 1 993).
+Acceptée en votation populaire du 18 mai et 14 sept. 2003, en vigueur depuis le 1er janv. 2004.
+Garantie de l’Ass. féd. du 15 juin 2004 (FF 2004 3437 art. 1 993).
 1
-
-Les textes originaux sont publiés, sous le même chiffre, dans les éditions allemande et italienne
-du présent recueil.
+Le texte en langue originale est publié, sous le même chiffre, dans l’édition allemande du
+présent recueil.
+2
+Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce
+fait différer temporairement de la publication cantonale. La date de l’état est celle du
+dernier AF publié dans la FF.
 
 1
 
 Constitutions cantonales
 
 131.226
+Art. 3
+Langues
 
+1 L’allemand, le romanche et l’italien sont les langues officielles du
+
+canton. Elles ont la même valeur juridique.
 2 Le Canton et les communes soutiennent ou prennent les mesures
 
 nécessaires à la sauvegarde et à l’encouragement du romanche et de
@@ -107,36 +109,32 @@ Responsabilité
 individuelle et
 sociale
 
+2
+
 Chaque personne est responsable d’elle-même et a certaines responsabilités vis-à-vis de la collectivité, notamment pour ce qui est de la
 conservation des ressources vitales.
+
+131.226
+
+Grisons
 
 II. Droits fondamentaux et buts sociaux
 Art. 7
 Droits fondamentaux et buts
 sociaux
 
-2
-
-2
-
-RS 101
-
 Les droits fondamentaux et les buts sociaux sont garantis dans les
-limites de la Constitution fédérale2 et des traités internationaux
+limites de la Constitution fédérale3 et des traités internationaux
 contraignants pour la Suisse.
-
-131.226
-
-Grisons
-
 Art. 8
+
 Garanties de
 procédure et
 protection
 juridique
 
 Les garanties de procédure et la protection juridique sont garanties
-dans les limites de la Constitution fédérale3 et des traités internationaux contraignants pour la Suisse.
+dans les limites de la Constitution fédérale4 et des traités internationaux contraignants pour la Suisse.
 
 III. Droits politiques
 1. Généralités
@@ -148,9 +146,11 @@ Art. 9
 1 Ont le droit de vote et d’éligibilité tous les citoyens et toutes les
 citoyennes suisses qui ont 18 ans révolus et qui sont domiciliés dans le
 canton.
-2 N’ont pas le droit de vote et d’éligibilité les personnes interdites pour
+2 N’ont pas le droit de vote et d’éligibilité les personnes qui, en raison
 
-cause de maladie mentale ou de faiblesse d’esprit.
+d’une incapacité durable de discernement, sont protégées par une
+curatelle de portée générale ou par un mandat pour cause
+d’inaptitude.5
 3 Le droit de vote et d’éligibilité des Suisses et des Suissesses de
 
 l’étranger en matière cantonale est régi par la loi.
@@ -172,13 +172,27 @@ de cercles ou d’assemblées communales.
 2 Les objets soumis en votation doivent être présentés de manière
 
 simple et aisément compréhensible. Les autorités doivent garantir que
+
+3
+4
+5
+
+RS 101
+RS 101
+Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013.
+Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 4 193).
+
+3
+
+Constitutions cantonales
+
+131.226
+
 le processus de formation de l’opinion et que l’expression de la volonté populaire ne sont pas biaisés.
 Art. 11
 Personnes et
 autorités élues
 par le peuple
-
-3
 
 Les personnes ayant le droit de vote élisent
 1.
@@ -199,13 +213,6 @@ Etats;
 
 les membres des tribunaux de district;
 
-RS 101
-
-3
-
-Constitutions cantonales
-
-131.226
 5.
 
 les présidents ou présidentes de cercle ainsi que leurs suppléants ou suppléantes;
@@ -254,10 +261,17 @@ en termes généraux ou sous la forme d’un projet rédigé.
 2 Les initiatives ayant pour objet la révision totale de la Constitution
 
 cantonale ou l’élaboration d’un décret peuvent être déposées uniquement sous la forme d’une proposition conçue en termes généraux.
-Art. 14
-Irrecevabilité
 
+4
+
+131.226
+
+Grisons
+
+Art. 14
 1 L’initiative est irrecevable en tout ou en partie si:
+
+Irrecevabilité
 
 1.
 
@@ -281,12 +295,6 @@ de l’Etat de droit.
 
 auteurs ne s’en trouve pas faussée et si la logique et l’unité du projet
 ne sont pas compromises.
-4
-
-131.226
-
-Grisons
-
 3 C’est au Grand Conseil qu’il appartient de juger de la recevabilité
 
 des initiatives. Sa décision peut être l’objet d’un recours au Tribunal
@@ -332,7 +340,11 @@ dépenses périodiques de plus d’un million de francs par année;
 5.
 
 les décrets du Grand Conseil relatifs à des questions de principe au sens de l’art. 19, al. 1;
+5
 
+Constitutions cantonales
+
+131.226
 6.
 
 les objets que le Grand Conseil décide de soumettre au peuple
@@ -353,11 +365,6 @@ la mise en vigueur, la modification ou l’abrogation de lois;
 
 la conclusion, la modification ou la dénonciation de conventions intercantonales ou internationales dont le contenu modifie la loi;
 
-5
-
-Constitutions cantonales
-
-131.226
 3.
 
 les décrets du Grand Conseil portant sur de nouvelles dépenses
@@ -398,23 +405,23 @@ toire ou sujets au référendum facultatif.
 projet d’origine que sur la variante. Si la votation n’a pas lieu, la
 variante est caduque.
 
+6
+
+131.226
+
+Grisons
+
 4. Partis politiques
 Art. 20
-Statut
-
 1 Les partis politiques contribuent à former l’opinion et la volonté
+
+Statut
 
 populaires.
 2 Leurs activités peuvent être soutenues par le canton à condition que
 
 leur organisation et leurs objectifs soient conformes aux principes de
 la démocratie et du droit.
-
-6
-
-131.226
-
-Grisons
 
 IV. Autorités et tribunaux
 1. Généralités
@@ -425,13 +432,13 @@ Eligibilité
 
 éligibles aux autorités et tribunaux du canton ainsi qu’au
 Conseil des Etats les citoyens ayant le droit de vote dans le canton. La
-loi peut prévoir que la condition d’éligibilité doit être remplie seulement lors de l’entrée en fonction.4
+loi peut prévoir que la condition d’éligibilité doit être remplie seulement lors de l’entrée en fonction.6
 
 2 Les autres conditions d’éligibilité aux autorités et tribunaux du canton ainsi que les conditions d’engagement du personnel de l’Etat sont
 régies par la loi.
 3 La loi régit la suspension et la destitution des membres des autorités
 
-et des tribunaux.5
+et des tribunaux.7
 Art. 22
 Incompatibilités
 
@@ -451,35 +458,33 @@ Chambres fédérales ni au Tribunal fédéral.
 5 Les autres cas d’incompatibilité de fonctions et de tâches, les restric-
 
 tions liées à la parenté ainsi que les exceptions sont régies par la loi.
-Art. 23
-Durée de
-fonction
+6
+7
 
-Pour les membres du Grand Conseil, du Gouvernement, des tribunaux
-et du Conseil des Etats, la durée de fonction est de quatre ans.
-
-Immunité
-
-1 Les membres du Grand Conseil et du Gouvernement n’encourent
-
-Art. 24
-aucune responsabilité juridique pour les propos qu’ils tiennent durant
-les délibérations du Grand Conseil ou de ses commissions.
-
-4
-5
-
-Accepté en votation populaire du 26 nov. 2006. Garantie par l’Ass. féd. le 6 mars 2008
-(FF 2008 2273 art. 1, ch. 8, 2007 7197).
-Accepté en votation populaire du 26 nov. 2006. Garantie par l’Ass. féd. le 6 mars 2008
-(FF 2008 2273 art. 1, ch. 8, 2007 7197).
+Accepté en votation populaire du 26 nov. 2006, en vigueur depuis le 1er janv. 2007.
+Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1, ch. 8, 2007 7197).
+Accepté en votation populaire du 26 nov. 2006, en vigueur depuis le 1er janv. 2007.
+Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1, ch. 8, 2007 7197).
 
 7
 
 Constitutions cantonales
 
 131.226
+Art. 23
+Durée de
+fonction
 
+Pour les membres du Grand Conseil, du Gouvernement, des tribunaux
+et du Conseil des Etats, la durée de fonction est de quatre ans.
+Art. 24
+
+Immunité
+
+1 Les membres du Grand Conseil et du Gouvernement n’encourent
+
+aucune responsabilité juridique pour les propos qu’ils tiennent durant
+les délibérations du Grand Conseil ou de ses commissions.
 2 D’autres formes d’immunité peuvent être prévues par la loi, qui peut
 aussi étendre le cercle des personnes qui en bénéficient.
 
@@ -524,9 +529,16 @@ Statut des
 membres du
 conseil
 
+8
+
 1 Les membres du Grand Conseil délibèrent et votent sans instruc-
 
 tions.
+
+131.226
+
+Grisons
+
 2 Sous réserve du secret professionnel, ils rendent publics les liens
 
 qu’ils ont avec des groupes d’intérêts.
@@ -537,13 +549,7 @@ Art. 29
 Publicité des
 séances
 
-8
-
 En règle générale, les séances du Grand Conseil sont publiques.
-
-131.226
-
-Grisons
 
 B. Tâches
 Art. 30
@@ -597,13 +603,18 @@ l’administration cantonale.
 3 La validité des lois peut être limitée dans le temps. Avant d’être
 
 prorogées, les lois doivent être examinées quant à leur efficacité.
+
+9
+
+Constitutions cantonales
+
+131.226
 Art. 32
 Autres
 compétences
 législatives
 
 1 Lorsqu’il n’est pas obligé de légiférer sous la forme de lois, le Grand
-
 Conseil peut, si la loi l’y autorise expressément, édicter des décrets.
 2 Il approuve les conventions intercantonales ou internationales lors-
 
@@ -618,12 +629,6 @@ haute surveillance
 1 Le Grand Conseil exerce la surveillance sur le Gouvernement ainsi
 
 que sur le Tribunal cantonal et le Tribunal administratif.
-9
-
-Constitutions cantonales
-
-131.226
-
 2 Il exerce la haute surveillance sur l’administration, les autres sec-
 
 teurs de la justice et sur les autres organismes investis de tâches publiques.
@@ -645,7 +650,7 @@ Finances
 
 1 Compte tenu de la planification financière, le Grand Conseil arrête le
 
-budget et approuve le compte d’Etat. La loi peut prévoir des exceptions.6
+budget et approuve le compte d’Etat. La loi peut prévoir des exceptions.8
 2 Il fixe le niveau des impôts en se fondant sur la législation fiscale.
 3 Il
 
@@ -656,6 +661,10 @@ Art. 36
 
 Elections
 
+8
+
+10
+
 Le Grand Conseil élit:
 1.
 
@@ -664,6 +673,13 @@ ses organes et ses commissions;
 2.
 
 le président ou la présidente du Gouvernement;
+
+Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er janv. 2005.
+Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1, ch. 5 2715).
+
+131.226
+
+Grisons
 
 3.
 
@@ -676,19 +692,8 @@ les membres des autres autorités et organes désignés par la loi.
 Art. 37
 Grâce
 
-6
-
-10
-
 Le Grand Conseil tranche les recours en grâce. Le législateur peut
 déléguer cette compétence au Gouvernement.
-
-Accepté en votation populaire du 26 sept. 2004. Garantie par l’Ass. féd. le 6 oct. 2005
-(FF 2005 5625 art. 1, ch. 5 2715).
-
-131.226
-
-Grisons
 
 3. Le Gouvernement
 A. Organisation
@@ -736,6 +741,11 @@ Gouvernement
 Gouvernement planifie, définit et coordonne les objectifs de
 l’action de l’Etat avec les moyens qui y sont affecté, sous réserve des
 compétences du peuple et du Grand Conseil.
+11
+
+Constitutions cantonales
+
+131.226
 
 2 Il établit un programme de gouvernement à intervalles réguliers.
 3 Il exécute les lois et les ordonnances ainsi que les décrets du Grand
@@ -744,12 +754,6 @@ Conseil.
 4 Il représente le Canton à l’intérieur comme à l’extérieur des frontiè-
 
 res cantonales.
-
-11
-
-Constitutions cantonales
-
-131.226
 Art. 43
 Direction de
 l’administration
@@ -813,6 +817,10 @@ d’autres organes;
 du rapport annuel sur les activités du Gouvernement et de
 l’administration, qui doit être présenté au Grand Conseil;
 
+131.226
+
+Grisons
+
 4.
 
 du maintien de la sécurité et de l’ordre publics;
@@ -820,10 +828,6 @@ du maintien de la sécurité et de l’ordre publics;
 5.
 
 de la surveillance des collectivités publiques ainsi que des autres organismes chargés de tâches publiques cantonales.
-
-131.226
-
-Grisons
 
 Art. 48
 Situations
@@ -866,7 +870,18 @@ Grand Conseil et la protection juridique doivent être garanties.
 
 établissements autonomes de droit public cantonal peuvent
 édicter des ordonnances si la législation les y habilite expressément et
-si la matière à régler ne doit pas l’être impérativement au degré législatif.7
+si la matière à régler ne doit pas l’être impérativement au degré législatif.9
+
+9
+
+Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2007.
+Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1, ch. 8, 2007 7197).
+
+13
+
+Constitutions cantonales
+
+131.226
 
 4. Tribunaux
 Art. 51
@@ -881,18 +896,6 @@ jurisprudence des tribunaux ne doit être dictée que par le droit.
 2 Sous réserve des compétences du Grand Conseil, l’administration de
 
 la justice incombe aux tribunaux.
-
-7
-
-Accepté en votation populaire du 24 sept. 2006. Garantie par l’Ass. féd. le 6 mars 2008
-(FF 2008 2273 art. 1, ch. 8, 2007 7197).
-
-13
-
-Constitutions cantonales
-
-131.226
-
 3 Les juges ne sont pas autorisés à représenter une partie en matière
 
 contentieuse devant leur propre instance.
@@ -900,7 +903,7 @@ contentieuse devant leur propre instance.
 
 plein temps ne sont pas autorisés à avoir une occupation accessoire.
 La loi peut autoriser des exceptions.
-Art. 51a 8
+Art. 51a 10
 1 Le Tribunal cantonal et le Tribunal administratif soumettent à
 Finances, droits
 de participation
@@ -938,17 +941,23 @@ Art. 53
 Publicité
 des débats
 
-Sous réserve des exceptions prévues par la loi, les débats sont publics.
-Art. 54
+10
 
+14
+
+Sous réserve des exceptions prévues par la loi, les débats sont publics.
+
+Accepté en votation populaire du 26 nov. 2006, en vigueur depuis le 1er janv. 2007.
+Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1, ch. 8, 2007 7197).
+
+131.226
+
+Grisons
+
+Art. 54
 Juridiction civile
 et juridiction
 pénale
-
-8
-9
-
-14
 
 La juridiction civile et la juridiction pénale sont exercées par:
 1.
@@ -959,18 +968,9 @@ le Tribunal cantonal;
 
 les tribunaux de district;
 
-3.
+3.11
 
-…9
-
-Accepté en votation populaire du 26 nov. 2006. Garantie par l’Ass. féd. le 6 mars 2008
-(FF 2008 2273 art. 1, ch. 8, 2007 7197).
-Abrogé en votation populaire du 17 mai 2009. Garantie de l’Ass. féd. du 8 juin 2010
-(FF 2010 3977 art. 1 ch. 5 1955).
-
-131.226
-
-Grisons
+…
 
 Art. 55
 Juridiction
@@ -993,7 +993,7 @@ politiques ou du principe de la primauté du droit de rang supérieur;
 
 de recours pour violation de l’autonomie des communes, des
 cercles, d’autres corporations de droit public ou des Eglises
-reconnues par l’Etat. 10
+reconnues par l’Etat. 12
 
 3 Dans le cadre de la procédure devant la juridiction constitutionnelle,
 
@@ -1016,33 +1016,34 @@ national.
 
 territoire cantonal forme une seule et même circonscription
 électorale.
-Art. 58
 
-Référendum
-cantonal
+11
+12
 
-Au nom du Canton, le Grand Conseil ou le Gouvernement peut demander qu’une loi fédérale, un arrêté fédéral ou un traité international
-fasse l’objet d’une votation populaire.
-
-Initiative
-cantonale
-
-1 Au nom du Canton, le Grand Conseil ou le Gouvernement peut
-
-Art. 59
-
-10
-
-présenter une initiative cantonale à l’Assemblée.
-
-Accepté en votation populaire du 26 nov. 2006. Garantie par l’Ass. féd. le 6 mars 2008
-(FF 2008 2273 art. 1, ch. 8, 2007 7197).
+Abrogé en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011.
+Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 5 1955).
+Accepté en votation populaire du 26 nov. 2006, en vigueur depuis le 1er janv. 2007.
+Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1, ch. 8, 2007 7197).
 
 15
 
 Constitutions cantonales
 
 131.226
+Art. 58
+Référendum
+cantonal
+
+Au nom du Canton, le Grand Conseil ou le Gouvernement peut demander qu’une loi fédérale, un arrêté fédéral ou un traité international
+fasse l’objet d’une votation populaire.
+Art. 59
+
+Initiative
+cantonale
+
+1 Au nom du Canton, le Grand Conseil ou le Gouvernement peut
+
+présenter une initiative cantonale à l’Assemblée.
 2 Le
 
 dépôt d’une initiative cantonale peut aussi être demandé au
@@ -1086,6 +1087,13 @@ contraindre les communes à coopérer.
 2 La loi régit la coopération intercommunale ainsi que la délégation de
 
 tâches et garantit les droits de participation politiques.
+
+16
+
+131.226
+
+Grisons
+
 Art. 63
 Fusion
 
@@ -1098,18 +1106,13 @@ intercommunale
 et de la fusion
 des communes
 
-16
-
 Le Canton encourage la coopération intercommunale ainsi que la
 fusion des communes aux fins d’assurer qu’elles accomplissent leurs
 tâches de manière adéquate et rationnelle.
 
-131.226
-
-Grisons
-
 C. Statut et organisation
 Art. 65
+
 Autonomie
 communale
 
@@ -1155,6 +1158,12 @@ loi n’en dispose autrement.
 
 curatelle.
 
+17
+
+Constitutions cantonales
+
+131.226
+
 2. Cercles, districts et syndicats régionaux
 A. Subdivisions du territoire cantonal
 Art. 68
@@ -1178,11 +1187,6 @@ Bernina (cercles de Brusio et Poschiavo);
 Hinterrhein (cercles d’Avers, Domleschg, Rheinwald, Schams
 et Thusis);
 
-17
-
-Constitutions cantonales
-
-131.226
 4.
 
 Imboden (cercles de Rhäzüns et Trins);
@@ -1235,6 +1239,13 @@ ayant une personnalité juridique propre.
 2 Ils accomplissent les tâches qui leur sont confiées par le Canton ou
 
 les communes.
+
+18
+
+131.226
+
+Grisons
+
 3 Ils forment les circonscriptions électorales pour l’élection du Grand
 
 Conseil.
@@ -1247,12 +1258,6 @@ Districts
 
 et pénale.
 2 Leur statut juridique est régi par la loi.
-
-18
-
-131.226
-
-Grisons
 
 Art. 72
 Syndicats
@@ -1304,6 +1309,12 @@ et les syndicats régionaux dans les limites du droit cantonal. La surveillance 
 syndicats régionaux par les communes, la surveillance se limite au
 contrôle de leur légalité, à moins que la loi n’en dispose autrement.
 
+19
+
+Constitutions cantonales
+
+131.226
+
 VI. Tâches publiques
 1. Généralités
 Art. 75
@@ -1320,12 +1331,6 @@ faveur de l’égalité entre hommes et femmes.
 3 Ils encouragent l’initiative privée en créant des conditions cadres
 
 favorables.
-19
-
-Constitutions cantonales
-
-131.226
-
 4 Ils veillent à accomplir les tâches publiques en ménageant les res-
 
 sources naturelles.
@@ -1365,24 +1370,24 @@ publics
 cas de catastrophe et pour maintenir les principales fonctions de l’Etat
 en situation de crise.
 
+20
+
+131.226
+
+Grisons
+
 3. Aménagement du territoire, environnement, énergie,
 transports et communications
 Art. 80
 Aménagement
 du territoire
 
-20
-
 Le Canton et les communes s’efforcent d’assurer une utilisation et un
 développement du territoire qui soient à la fois judicieux, mesurés,
 coordonnés et durables. Ils tiennent compte des besoins de la population et de l’environnement ainsi que de l’occupation décentralisée du
 territoire.
-
-131.226
-
-Grisons
-
 Art. 81
+
 1 Le Canton règle l’exécution du droit fédéral sur la protection de
 Protection de
 l’environnement,
@@ -1427,6 +1432,12 @@ privés. Il régit l’utilisation de l’eau et de la force hydraulique.
 
 nes.
 
+21
+
+Constitutions cantonales
+
+131.226
+
 4. Economie
 Art. 84
 Politique
@@ -1439,17 +1450,14 @@ activement l’économie.
 2 Ils encouragent les efforts de l’économie visant à préserver ou à
 
 créer des emplois.
-
-21
-
-Constitutions cantonales
-
-131.226
-
 3 Ils soutiennent les mesures de reconversion, de perfectionnement et
 
 de réinsertion professionnelle et favorisent les efforts visant à concilier
 vie professionnelle et vie de famille.
+4 Ils prennent des mesures pour limiter autant que possible la densité
+
+de la réglementation et la charge administrative auxquelles sont soumises les entreprises, en particulier les petites et moyennes entreprises
+(PME).13
 Art. 85
 Régales et
 monopoles
@@ -1487,6 +1495,19 @@ Intégration
 1 Le Canton et les communes veillent à ce que les personnes tributai-
 
 res de l’aide d’autrui bénéficient de mesures d’encadrement, de soutien et d’intégration sociale suffisants.
+
+13
+
+22
+
+Accepté en votation populaire du 29 janv. 2012, en vigueur depuis le 29
+janv. 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1
+ch. 4 193).
+
+131.226
+
+Grisons
+
 2 Ils
 
 favorisent l’insertion sociale et professionnelle des personnes
@@ -1511,12 +1532,6 @@ ceux-ci soient fournis de manière économique.
 3 Ils encouragent et soutiennent les mesures de prévention des mala-
 
 dies et des dépendances.
-22
-
-131.226
-
-Grisons
-
 Art. 88
 Famille
 
@@ -1546,10 +1561,15 @@ Art. 90
 Culture et
 recherche
 
+23
+
+Constitutions cantonales
+
+131.226
+
 Le Canton et les communes encouragent les arts, la culture et la science et favorisent les échanges culturels, compte tenu de la pluralité
 linguistique et des particularismes régionaux.
 Art. 91
-
 Loisirs et sports
 
 Le Canton et les communes encouragent l’organisation judicieuse des
@@ -1563,12 +1583,6 @@ et aide humanitaire
 
 1 Le Canton soutient et encourage la coopération transfrontalière.
 2 Il soutient l’aide humanitaire aux personnes et peuples en détresse.
-
-23
-
-Constitutions cantonales
-
-131.226
 
 VII. Régime des finances
 Art. 93
@@ -1610,6 +1624,12 @@ de traitement et de la capacité économique.
 2 Les impôts doivent être conçus de sorte que les personnes économi-
 
 quement faibles soient ménagées, que les contribuables ne soient pas
+24
+
+131.226
+
+Grisons
+
 découragés dans leurs activités économiques, que la prévoyance
 personnelle soit encouragée et que la compétitivité ne soit pas remise
 en cause.
@@ -1629,13 +1649,6 @@ prestations fournies.
 aux fins de réduire les déséquilibres entre les régions, d’aider une
 commune ou une région assumant une fonction particulière ou
 d’encourager l’accomplissement de certaines tâches.
-
-24
-
-131.226
-
-Grisons
-
 Art. 97
 Surveillance
 en matière
@@ -1671,6 +1684,13 @@ condition qu’elles se conforment aux mêmes principes que les communes.
 3 Le droit de nommer et de congédier les ecclésiastiques revient aux
 
 paroisses.
+
+25
+
+Constitutions cantonales
+
+131.226
+
 4 Le Canton exerce la haute surveillance sur l’utilisation des moyens
 
 financiers, qui doit être conforme au droit, ainsi que sur le respect du
@@ -1694,13 +1714,6 @@ partielle
 1 La Constitution cantonale peut être révisée en tout temps, totalement
 
 ou partiellement.
-
-25
-
-Constitutions cantonales
-
-131.226
-
 2 La révision partielle peut porter sur une disposition isolée ou sur
 
 plusieurs dispositions ayant un rapport entre elles.
@@ -1732,6 +1745,13 @@ vigueur
 sont décidées entre la date du vote du Grand Conseil sur la Constitution cantonale et l’entrée en vigueur de cette dernière, sont introduites
 dans la nouvelle Constitution cantonale par le Grand Conseil. Cet
 arrêté n’est pas sujet au référendum.
+
+26
+
+131.226
+
+Grisons
+
 Art. 103
 Actes normatifs
 restant en
@@ -1759,13 +1779,6 @@ commission désignée par le Gouvernement.
 2 La Commission de l’éducation est composée de neuf mem-
 
 bres, la Commission de la santé de cinq. Le chef du département préside la commission d’office. Les autres membres de
-
-26
-
-131.226
-
-Grisons
-
 la commission sont nommés pour une durée de quatre ans, renouvelable.
 2.
 
@@ -1801,10 +1814,15 @@ par des ordonnances contraignantes pour tous et, pour couvrir leurs
 dépenses administratives, de percevoir des impôts de cercle selon les
 principes de l’équité et de la justice. Le droit de percevoir un impôt à
 la source est réservé au Canton. Les cercles qui prélèvent des impôts
+27
+
+Constitutions cantonales
+
+131.226
+
 progressifs ne sont pas autorisés à dépasser les taux de progression
 prévus dans les lois fiscales cantonales.
 Art. 104
-
 Adaptation de
 la législation
 
@@ -1825,11 +1843,6 @@ et judiciaires
 
 et judiciaires restent en fonction jusqu’à la fin de leur période de
 fonction:
-27
-
-Constitutions cantonales
-
-131.226
 1.
 
 la période de fonction des membres du Grand Conseil et de
@@ -1867,8 +1880,14 @@ qui exercent leurs fonctions à plein temps restent applicables.
 l’entrée en vigueur de dispositions réglant la procédure
 devant la juridiction constitutionnelle, les dispositions sur la procédure
 administrative sont applicables.
-Art. 106
 
+28
+
+131.226
+
+Grisons
+
+Art. 106
 Droits politiques
 
 1 L’aboutissement et la validité des demandes d’initiatives populaires
@@ -1889,16 +1908,10 @@ Art. 107
 Syndicats
 régionaux
 
-28
-
 1 Les organisations régionales de coopération intercommunale qui, à
 
 l’entrée en vigueur de la nouvelle Constitution cantonale, n’ont pas
 encore le statut de syndicat régional au sens de cette dernière, sont
-
-Grisons
-
-131.226
 considérées comme des syndicats régionaux jusqu’au 31 décembre
 2006.
 2 La direction de ces organisations a jusqu’au 31 décembre 2004 pour
@@ -2416,18 +2429,19 @@ l’Etat 21
 – districts. statut juridique 71
 – droit de vote et d’éligibilité des
 étrangers 9
+– droit de vote et d’éligibilité des personnes en incapacité durable de discernement 92
 – droits d’information et de consultation 28
 – droits politiques 73
 – fusion de communes 63
 – immunité 24
 – incompatibilités 22
-– juridiction administrative 55
-– monopoles et régales 85
 
 34
 
 Constitutions cantonales
 
+– juridiction administrative 55
+– monopoles et régales 85
 – occupation accessoire des juges 51,
 105
 – organes communales 66
@@ -2471,6 +2485,7 @@ Planification financière
 – compétences du Grand Conseil 34, 35
 – compétences du Gouvernement 34, 46
 Planification des objectifs politiques 34
+PME 844
 Pouvoir électoral du peuple 11
 Privés
 – agir de manière conforme aux règles
@@ -2478,11 +2493,11 @@ de la bonne foi 5
 – collaboration avec le secteur privé 76
 – cours d’eau 83
 – droit privé v. Droit privé
-– initiative 75
-Protection de l’environnement 81, 82
 
 Grisons
 
+– initiative 75
+Protection de l’environnement 81, 82
 Public / Publique
 – constructions et installations 864
 – droit public
@@ -2535,12 +2550,12 @@ Référendum financière
 Régales 85
 Religion v. Eglises
 Responsabilité de l’Etat 26
-Responsabilité individuelle et sociale 6
-Révision v. Constitution
-Routes v. Transport
 
 131.226
 
+Responsabilité individuelle et sociale 6
+Révision v. Constitution
+Routes v. Transport
 Santé publique 87
 – Commission de la santé 103
 – intégration 86
@@ -2586,14 +2601,14 @@ Tribunaux
 – éligibilité 21
 – incompatibilités 22
 – indépendance et impartialité 51
-– information 25
-– juridiction 54, 55
-– occupation accessoire des juges 51,
-105
 
 35
 
 131.226
+– information 25
+– juridiction 54, 55
+– occupation accessoire des juges 51,
+105
 – organisation des tribunaux, administration 312, 51
 – projet de budget 51a
 – publicité des débats 53
@@ -2613,13 +2628,13 @@ Conseil 51a2
 33, 52
 – Tribunal cantonal
 – élection 36
-– finances 51a1
-– juridiction civile et pénale 54
 
 36
 
 Constitutions cantonales
 
+– finances 51a1
+– juridiction civile et pénale 54
 – surveillance par le Grand Conseil
 33, 52
 – surveillance sur tous les domaines
