@@ -4,8 +4,8 @@ sr: "131.233"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/523_fga"
 title: "Costituzione della Repubblica e Cantone di Neuchâtel, del 24 settembre 2000"
 lang: "it"
-version: "2011-09-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20110929/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-523_fga-20110929-it-pdf-a.pdf"
+version: "2013-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20130311/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-523_fga-20130311-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Costituzione
 della Repubblica e Cantone di Neuchâtel
-del 24 settembre 2000 (Stato 29 settembre 2011)
+del 24 settembre 2000 (Stato 11 marzo 2013)2
 
 Il Popolo del Cantone di Neuchâtel,
 conscio delle sue responsabilità verso l’essere umano, la collettività, l’ambiente
@@ -51,29 +51,33 @@ Capitale
 del Cantone
 
 La capitale del Cantone è la città di Neuchâtel, sede del Gran Consiglio e del Consiglio di Stato.
-Art. 3
 
-Stemma
-del Cantone
-
-Lo stemma del Cantone è:
-Interzato in palo di verde, d’argento e di rosso, il rosso caricato nel
-capo da una crocetta del secondo.
-
-Accettata nella votazione popolare del 24 set. 2000. Garantita dall’AF il 20 set. 2001
-(FF 2001 2185 5190).
+Accettata nella votazione popolare del 24 set. 2000, in vigore dal 1° gen. 2002. Garanzia
+dell’AF del 20 set. 2001 (FF 2001 2185 5190).
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
+2
+La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il
+conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente
+dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi
+alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
 
 1
 
 131.233
 
-Lingua ufficiale
-
 Costituzioni cantonali
 
+Art. 3
+Stemma
+del Cantone
+
+Lingua ufficiale
+
+Lo stemma del Cantone è:
+Interzato in palo di verde, d’argento e di rosso, il rosso caricato nel
+capo da una crocetta del secondo.
 Art. 4
 La lingua ufficiale del Cantone è il francese.
 Art. 5
@@ -139,6 +143,9 @@ dell’utilizzazione delle risorse rinnovabili;
 
 m. la politica dei trasporti e delle comunicazioni, in particolare
 l’incentivazione dei trasporti pubblici;
+
+2
+
 n.
 
 la promozione della cultura e delle arti;
@@ -155,18 +162,15 @@ q.
 
 la cooperazione intercantonale e internazionale.
 
+Neuchâtel
+
+131.233
+
 2 Nell’adempimento dei loro compiti e se vi è conflitto d’interessi, lo
 
 Stato e i Comuni privilegiano gli interessi delle generazioni future.
 Prestano particolare attenzione alle esigenze dello sviluppo sostenibile
 e al mantenimento della biodiversità.
-
-2
-
-Neuchâtel
-
-131.233
-
 Art. 6
 Responsabilità
 degli enti
@@ -210,7 +214,8 @@ della buona fede,
 in modo non arbitrario dai poteri pubblici.
 divieto
 dell’arbitrarietà,
-2 Sono vietate le leggi retroattive che comportino oneri supplementari
+2
+Sono vietate le leggi retroattive che comportino oneri supplementari
 irretroattività
 delle leggi
 per i privati.
@@ -497,7 +502,7 @@ sociale, famiglia
 
 1 Nei limiti delle loro competenze e a complemento dell’iniziativa e
 
-della responsabilità delle altre collettività e dei privati, lo Stato e i Comuni prendono provvedimenti che consentano ad ognuno di:
+della responsabilità delle altre collettività e dei privati, lo Stato e i Comuni prendono provvedimenti che consentano a ognuno di:
 a.
 
 formarsi e perfezionarsi secondo le proprie capacità e inclinazioni;
@@ -520,7 +525,15 @@ fruire dell’aiuto necessario quando si trovi nel bisogno, segnatamente per rag
 
 Provvedono in particolare a creare condizioni che favoriscano la maternità e la paternità e che consentano segnatamente di conciliare vita
 familiare e vita professionale.
+Art. 34a3
+Salario minimo
+
+Lo Stato istituisce un salario minimo cantonale in tutti gli ambiti
+dell’attività economica, tenendo conto dei diversi settori economici
+nonché dei salari stabiliti nei contratti collettivi di lavoro, affinché
+chiunque eserciti un’attività lucrativa dipendente disponga di un salario che gli garantisca condizioni di vita dignitose.
 Art. 35
+
 Realizzazione
 della parità dei
 sessi
@@ -532,19 +545,29 @@ Art. 36
 Integrazione dei
 disabili
 
+3
+
+8
+
 Lo Stato e i Comuni prendono provvedimenti per compensare le disparità che colpiscono i disabili e per favorirne l’integrazione economica e
 sociale.
+
+Accettato nella votazione popolare del 27 nov. 2011, in vigore dal 1° gen. 2012. Garanzia
+dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 6, 2012 7501).
+
+Neuchâtel
+
+131.233
 
 Titolo terzo: Popolo
 Art. 37
 Corpo
 elettorale
 
-8
+1 Hanno
 
-1 Hanno diritto di voto in materia cantonale, se hanno compiuto i di-
-
-ciott’anni e non sono interdetti per infermità o debolezza mentali:
+diritto di voto in materia cantonale, se hanno compiuto i
+diciott’anni e non sono interdetti per infermità o debolezza mentali:
 a.
 
 gli Svizzeri d’ambo i sessi domiciliati nel Cantone;
@@ -558,10 +581,6 @@ c.
 gli stranieri e gli apolidi titolari di un permesso di domicilio in
 virtù della legislazione federale e domiciliati nel Cantone da
 almeno cinque anni.
-
-Neuchâtel
-
-131.233
 
 2 La legge può prevedere una procedura che consenta all’interdetto di
 
@@ -588,20 +607,41 @@ Consiglio degli Stati.
 2 Il circondario elettorale è il Cantone. L’elezione si svolge secondo il
 
 sistema proporzionale. Sono eleggibili gli aventi diritto di voto di
-cittadinanza svizzera.2
+cittadinanza svizzera.4
 3 L’elezione si svolge simultaneamente a quella della deputazione al
 
-Consiglio nazionale.3
-4 La legge disciplina la procedura elettorale.4
+Consiglio nazionale.5
+4 La legge disciplina la procedura elettorale.6
 
 Art. 40
 Iniziativa
 popolare
 
+4
+5
+6
+7
+
 1 L’iniziativa popolare può essere proposta da almeno 4500 aventi di-
 
 ritto di voto le cui firme devono essere raccolte in un termine di sei
-mesi.5
+mesi.7
+
+Accettato nella votazione popolare del 26 set. 2010, in vigore dal 20 apr. 2011. Garanzia
+dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 8 4015).
+Accettato nella votazione popolare del 26 set. 2010, in vigore dal 20 apr. 2011. Garanzia
+dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 8 4015).
+Accettato nella votazione popolare del 26 set. 2010, in vigore dal 20 apr. 2011. Garanzia
+dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 8 4015).
+Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 15 ago. 2007. Garanzia
+dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 4 1187).
+
+9
+
+131.233
+
+Costituzioni cantonali
+
 2 L’iniziativa è indirizzata al Gran Consiglio. Può chiedere l’emana-
 
 zione, la modifica o l’abrogazione di un atto del Gran Consiglio sottostante a referendum popolare facoltativo in virtù dell’articolo 42 capoverso 3 lettere a–c.
@@ -614,46 +654,33 @@ Art. 41
 Mozione
 popolare
 
-2
-3
-4
-5
-
-100 aventi diritto di voto possono indirizzare una mozione al Gran
+Cento aventi diritto di voto possono indirizzare una mozione al Gran
 Consiglio. Il Gran Consiglio tratta la mozione popolare al pari di
 un’iniziativa di uno dei suoi membri.
 
-Accettato nella votazione popolare del 26 set. 2010. Garanzia dell’AF del 29 set. 2011
-(FF 2011 6777 art. 1 n. 8 4015).
-Accettato nella votazione popolare del 26 set. 2010. Garanzia dell’AF del 29 set. 2011
-(FF 2011 6777 art. 1 n. 8 4015).
-Accettato nella votazione popolare del 26 set. 2010. Garanzia dell’AF del 29 set. 2011
-(FF 2011 6777 art. 1 n. 8 4015).
-Accettato nella votazione popolare del 17 giu. 2007. Garanzia dell’AF del 12 giu. 2008
-(FF 2008 5085 art. 1 n. 4 1187).
-
-9
-
-131.233
-
-Costituzioni cantonali
-
-Art. 42
 Referendum
 popolare
 facoltativo
 
 1 La facoltà di chiedere la votazione popolare spetta a 4500 aventi
 
+Art. 42
 diritto di voto le cui firme devono essere raccolte entro 90 giorni dalla
-pubblicazione dell’atto contestato.6
+pubblicazione dell’atto contestato.8
 2 La domanda di votazione popolare dev’essere oggetto di un annuncio
 
 preliminare entro 20 giorni dalla pubblicazione dell’atto contestato; la
-legge disciplina la procedura d’annuncio.7
+legge disciplina la procedura d’annuncio.9
 3 La domanda di votazione popolare può concernere uno dei seguenti
 
 atti del Gran Consiglio:
+
+8
+9
+10
+
+10
+
 a.
 
 leggi;
@@ -683,12 +710,22 @@ con altre comunità religiose riconosciute;
 
 g.
 
-altri atti del Gran Consiglio, se 35 dei suoi membri lo richiedono.8
+altri atti del Gran Consiglio, se 35 dei suoi membri lo richiedono.10
+
+Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 15 ago. 2007. Garanzia
+dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 4 1187).
+Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 15 ago. 2007. Garanzia
+dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 4 1187).
+Originario cpv. 2.
+
+Neuchâtel
+
+131.233
 
 4 Sono tuttavia esclusi dal referendum il bilancio di previsione, i conti,
 
 le elezioni, l’amnistia, la grazia, le decisioni di natura giurisdizionale e
-le decisioni procedurali.9
+le decisioni procedurali.11
 Art. 43
 Clausola
 d’urgenza
@@ -703,24 +740,6 @@ dev’essere limitata.
 
 essere entrata in vigore, eccetto che nel frattempo sia stata accettata dal
 Popolo. La legge decaduta non può essere rinnovata secondo la procedura d’urgenza.
-6
-7
-8
-9
-
-10
-
-Accettato nella votazione popolare del 17 giu. 2007. Garanzia dell’AF del 12 giu. 2008
-(FF 2008 5085 art. 1 n. 4 1187).
-Accettato nella votazione popolare del 17 giu. 2007. Garanzia dell’AF del 12 giu. 2008
-(FF 2008 5085 art. 1 n. 4 1187).
-Originario cpv. 2.
-Originario cpv. 3.
-
-Neuchâtel
-
-131.233
-
 Art. 44
 Referendum
 popolare
@@ -762,13 +781,25 @@ divisione dei poteri.
 2 Nell’esercizio del loro ufficio, le autorità giudiziarie sono indipen-
 
 denti dal Gran Consiglio e dal Consiglio di Stato.
-Art. 4710
+11
+
+Originario cpv. 3.
+
+11
+
+131.233
+
+Costituzioni cantonali
+
+Art. 47
 Condizioni di
 eleggibilità
 
-Tutti gli aventi diritto di voto sono eleggibili a membri delle autorità
-cantonali. La legge può estendere l’eleggibilità al Consiglio di Stato e
-alle autorità giudiziarie a persone domiciliate in un altro Cantone.
+Sono eleggibili a membri delle autorità cantonali gli aventi diritto di
+voto di cittadinanza svizzera. Per le autorità giudiziarie la legge può
+estendere l’eleggibilità a persone di cittadinanza straniera. Può anche
+dichiarare eleggibili al Consiglio di Stato e alle autorità giudiziarie
+persone domiciliate in un altro Cantone.
 Art. 48
 
 1 Nessuno può essere simultaneamente membro del Gran Consiglio,
@@ -782,18 +813,7 @@ Gran Consiglio.
 2 I membri del personale dell’amministrazione cantonale non possono
 
 essere simultaneamente membri del Consiglio di Stato né, fatte salve
-le eccezioni stabilite dalla legge, di un’autorità giudiziaria. Essi posso10
-
-Accettato nella votazione popolare del 17 giu. 2007. Garanzia dell’AF del 12 giu. 2008
-(FF 2008 5085 art. 1 n. 4 1187).
-
-11
-
-131.233
-
-Costituzioni cantonali
-
-no essere membri del Gran Consiglio, eccettuati i quadri, i membri del
+le eccezioni stabilite dalla legge, di un’autorità giudiziaria. Essi possono essere membri del Gran Consiglio, eccettuati i quadri, i membri del
 personale che dispongono di potere decisionale o di polizia, i membri
 del personale delle autorità giudiziarie e dei servizi del Gran Consiglio, nonché gli stretti collaboratori del Consiglio di Stato e della Cancelleria dello Stato; la legge definisce queste categorie.
 3 La legge può prevedere ulteriori casi d’incompatibilità.
@@ -822,7 +842,13 @@ Art. 51
 Dovere
 d’informazione
 
+12
+
 Le autorità cantonali sono tenute a dare al pubblico informazioni sufficienti sulla loro attività.
+
+Neuchâtel
+
+131.233
 
 Capitolo 2: Gran Consiglio
 A. Composizione:
@@ -837,13 +863,6 @@ rappresentanza delle diverse parti del territorio cantonale.
 3 La legge può organizzare una supplenza in vista della sostituzione
 
 dei membri impediti.
-
-12
-
-Neuchâtel
-
-131.233
-
 Art. 53
 Durata della
 legislatura
@@ -885,51 +904,52 @@ Stato.
 3 Le leggi e i decreti che comportino nuove spese importanti per il
 
 Cantone oppure una diminuzione o un aumento importanti del gettito
-fiscale cantonale richiedono l’approvazione della maggioranza dei tre
-quinti dei membri del Gran Consiglio. La legge definisce le nozioni di
-nuova spesa importante, nonché di diminuzione e di aumento importanti del gettito fiscale.11
-4 La stessa maggioranza è richiesta per la delibera di qualsiasi budget
-
-annuo che deroghi alle disposizioni previste dalla legge in materia di
-limite dell’indebitamento.12
-
-11
-12
-
-Accettato nella votazione popolare del 5 giu. 2005. Garanzia dell’AF del 12 giu. 2006
-(FF 2006 5653 art. 1 n. 6 2609).
-Accettato nella votazione popolare del 5 giu. 2005. Garanzia dell’AF del 12 giu. 2006
-(FF 2006 5653 art. 1 n. 6 2609).
-
 13
 
 131.233
 
 Costituzioni cantonali
 
+fiscale cantonale richiedono l’approvazione della maggioranza dei tre
+quinti dei membri del Gran Consiglio. La legge definisce le nozioni di
+nuova spesa importante, nonché di diminuzione e di aumento importanti del gettito fiscale.12
+4 La stessa maggioranza è richiesta per la delibera di qualsiasi budget
+
+annuo che deroghi alle disposizioni previste dalla legge in materia di
+limite dell’indebitamento.13
 Art. 58
 Pianificazione
 
 Il Gran Consiglio esercita le competenze pianificatorie attribuitegli
 dalla legge.
-Art. 5913
+Art. 5914
 
 Alta vigilanza
 
-Il Gran Consiglio esercita l’alta vigilanza sull’attività del Consiglio di
-Stato e dell’amministrazione.
-Art. 60
+1 Il Gran Consiglio esercita l’alta vigilanza sull’attività del Consiglio
 
+di Stato e dell’amministrazione.
+2 Esercita altresì l’alta vigilanza sulla gestione delle autorità giudizia-
+
+rie.
+Art. 60
 Elezioni
 
 Il Gran Consiglio elegge i magistrati dell’ordine giudiziario, salve le
 eccezioni previste dalla legge.
-Art. 61
 
 Altre
 competenze
 
 1 Il Gran Consiglio:
+
+Art. 61
+
+12
+13
+14
+
+14
 
 a.
 
@@ -957,6 +977,15 @@ f.
 
 decide l’amnistia e accorda la grazia;
 
+Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° lug. 2005. Garanzia
+dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 6 2609).
+Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° lug. 2005. Garanzia
+dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 6 2609).
+Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 1° gen. 2008. Garanzia
+dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 4 1187).
+
+Neuchâtel
+
 g.
 
 risolve i conflitti di competenza tra autorità cantonali;
@@ -964,6 +993,8 @@ risolve i conflitti di competenza tra autorità cantonali;
 h.
 
 esercita le altre competenze attribuitegli dalle leggi.
+
+131.233
 
 2 Il Gran Consiglio assume inoltre i compiti statali che non siano at-
 
@@ -976,18 +1007,6 @@ Sessioni
 1 Il Gran Consiglio si riunisce di diritto quattro volte all’anno. La legge
 
 può prevedere altre sessioni.
-
-13
-
-14
-
-Accettato nella votazione popolare del 17 giu. 2007. Garanzia dell’AF del 12 giu. 2008
-(FF 2008 5085 art. 1 n. 4 1187).
-
-Neuchâtel
-
-131.233
-
 2 Il Gran Consiglio si riunisce parimenti su richiesta di 35 dei suoi
 
 membri o su invito del Consiglio di Stato.
@@ -1022,6 +1041,12 @@ deliberazioni
 
 Le deliberazioni del Gran Consiglio sono pubbliche. La legge disciplina le eccezioni.
 
+15
+
+131.233
+
+Costituzioni cantonali
+
 Capitolo 3: Consiglio di Stato
 A. Composizione
 Art. 66
@@ -1044,12 +1069,6 @@ Il Consiglio di Stato è eletto per un quadriennio, simultaneamente al
 Gran Consiglio, ed è rinnovato integralmente. Sono salve le elezioni
 suppletive in caso di seggi divenuti vacanti durante il quadriennio. I
 membri uscenti del Consiglio di Stato sono rieleggibili.
-
-15
-
-131.233
-
-Costituzioni cantonali
 
 B. Competenze
 Art. 68
@@ -1085,9 +1104,14 @@ Finanze
 1 Il Consiglio di Stato prepara il progetto di bilancio di previsione e
 
 presenta i conti.
-2 Decide in materia di spese, nonché di acquisti e alienazioni del de-
+16
 
-manio pubblico nei limiti fissati dalla legge.
+Neuchâtel
+
+131.233
+
+2 Decide in materia di spese, nonché di acquisti e alienazioni del demanio pubblico nei limiti fissati dalla legge.
+
 Art. 72
 Esecuzione
 
@@ -1105,8 +1129,6 @@ Art. 74
 Altre
 competenze
 
-16
-
 Il Consiglio di Stato:
 a.
 
@@ -1115,10 +1137,6 @@ prepara di regola le deliberazioni del Gran Consiglio;
 b.
 
 rappresenta il Cantone nelle relazioni esterne;
-
-Neuchâtel
-
-131.233
 
 c.
 
@@ -1150,7 +1168,7 @@ straordinarie
 
 Consiglio non può esercitare le sue competenze, il Consiglio di Stato
 prende i provvedimenti necessari per proteggere la popolazione.
-2 La situazione straordinaria è costatata dal Gran Consiglio, se può
+2 La situazione straordinaria è constatata dal Gran Consiglio, se può
 
 riunirsi.
 
@@ -1162,6 +1180,12 @@ Stato
 
 1 Il Consiglio di Stato si organizza autonomamente.
 2 Esso elegge ogni anno il proprio presidente.
+
+17
+
+131.233
+
+Costituzioni cantonali
 
 Art. 77
 Amministrazione 1 Il Consiglio di Stato dirige l’amministrazione cantonale.
@@ -1182,12 +1206,6 @@ Stato
 
 La Cancelleria dello Stato assiste il Consiglio di Stato nell’esercizio
 delle sue competenze. È diretta da un cancelliere, nominato dal Consiglio di Stato.
-
-17
-
-131.233
-
-Costituzioni cantonali
 
 Capitolo 4:
 Rapporti tra il Gran Consiglio e il Consiglio di Stato
@@ -1227,6 +1245,13 @@ Stato di sottoporgli un rapporto o un progetto.
 di Stato a prendere un provvedimento che rientri nella competenza
 normativa del medesimo. La proposta di raccomandazione dev’essere
 firmata da almeno 20 membri del Gran Consiglio.
+
+18
+
+Neuchâtel
+
+131.233
+
 Art. 82
 Partecipazione
 del Consiglio di
@@ -1246,13 +1271,7 @@ tribunali
 
 1 L’organizzazione giudiziaria è disciplinata dalla legge.
 2 Le controversie civili, penali e amministrative sono giudicate da tribunali.
-3 Il Tribunale cantonale esercita la vigilanza sulle autorità giudiziarie.
-
-18
-
-Neuchâtel
-
-131.233
+3 La legge disciplina la vigilanza sulle autorità giudiziarie.15
 
 Art. 84
 Magistrati
@@ -1292,6 +1311,17 @@ Funzioni
 1 I Distretti sono suddivisioni territoriali del Cantone.
 2 La legge ne determina la funzione.
 
+15
+
+Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 1° gen. 2008. Garanzia
+dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 4 1187).
+
+19
+
+131.233
+
+Costituzioni cantonali
+
 Art. 88
 Numero e
 territorio
@@ -1310,13 +1340,6 @@ benessere dei loro abitanti.
 3 Assumono altresì i compiti affidati loro dalla legislazione cantonale e
 
 da quella federale.
-
-19
-
-131.233
-
-Costituzioni cantonali
-
 Art. 90
 Numero e
 territorio
@@ -1354,12 +1377,18 @@ e perequazione
 finanziaria
 intercomunale
 
+20
+
 1 Il potere fiscale dei Comuni è determinato dalla legge.
 2 La legge istituisce una perequazione finanziaria che attenui le di-
 
 sparità di capacità finanziaria dei Comuni.
-Art. 94
 
+Neuchâtel
+
+131.233
+
+Art. 94
 Garanzia
 dell’autonomia
 dei Comuni
@@ -1379,18 +1408,10 @@ svolge secondo il sistema proporzionale, salve le eccezioni disciplinate
 dalla legge.
 4 Per il Municipio, il Comune decide se l’elezione è fatta dal Popolo o
 dal Consiglio comunale e stabilisce il sistema elettorale.
-
-20
-
-Neuchâtel
-
-131.233
-
 5 La legge determina il corpo elettorale comunale e disciplina la pro-
 
 cedura elettorale, nonché quanto attiene all’iniziativa e al referendum
-popolari. A membri delle autorità comunali sono eleggibili tutti gli
-aventi diritto di voto.14
+popolari.
 Art. 96
 Vigilanza
 dello Stato
@@ -1419,6 +1440,13 @@ tuttavia riconoscerle come istituzioni d’interesse pubblico.
 3 L’indipendenza delle Chiese e delle altre comunità religiose è garan-
 
 tita.
+
+21
+
+131.233
+
+Costituzioni cantonali
+
 Art. 98
 Chiese
 riconosciute
@@ -1437,16 +1465,6 @@ luogo a una partecipazione finanziaria dello Stato o dei Comuni.
 
 loro attività religiose e ai servizi ch’esse rendono alla collettività.
 5 Lo Stato può concludere concordati con le Chiese riconosciute.
-14
-
-Accettato nella votazione popolare del 17 giu. 2007. Garanzia dell’AF del 12 giu. 2008
-(FF 2008 5085 art. 1 n. 4 1187).
-
-21
-
-131.233
-
-Costituzioni cantonali
 
 Art. 99
 Altre
@@ -1487,6 +1505,13 @@ dal Gran Consiglio.
 3 Se la revisione dev’essere elaborata da una Costituente, questa è
 
 composta conformemente all’articolo 52.
+
+22
+
+131.233
+
+Neuchâtel
+
 Art. 102
 Revisione
 parziale
@@ -1508,13 +1533,6 @@ controprogetto.
 
 Consiglio decide se l’approva o no. Se l’approva, elabora la revisione
 proposta. Se non l’approva, la sottopone a una votazione popolare preliminare, con o senza controprogetto. Se l’esito della votazione preliminare è positivo, il Gran Consiglio elabora la revisione proposta.
-
-22
-
-131.233
-
-Neuchâtel
-
 Art. 103
 Duplice
 lettura
@@ -1560,6 +1578,12 @@ formali
 
 modifiche della Costituzione della Repubblica e Cantone di Neuchâtel,
 del 21 novembre 1858, accettate dal Popolo dopo il 25 aprile 2000.
+23
+
+131.233
+
+Costituzioni cantonali
+
 2 Esso adatta formalmente alla presente Costituzione le modifiche co-
 
 stituzionali proposte dopo tale data.
@@ -1569,210 +1593,550 @@ Art. 107
 Entrata in vigore
 
 1 La presente Costituzione è sottoposta al voto del Popolo.
-2 Il Gran Consiglio ne determina l’entrata in vigore.15
-
-15
-
-Entrata in vigore il 1° gen. 2002 (D del Gran Consiglio del 19 giu. 2001).
-
-23
-
-131.233
-
-Costituzioni cantonali
+2 Il Gran Consiglio ne determina l’entrata in vigore.16
 
 Disposizione transitoria della modifica del 26 settembre
-2010 16
+2010 17
 L’elezione della deputazione del Cantone al Consiglio degli Stati si
 svolge secondo il sistema proporzionale simultaneamente alla prossima elezione del Consiglio nazionale.
 
 16
+17
 
 24
 
-Accettata nella votazione popolare del 26 set. 2010. Garanzia dell’AF del 29 set. 2011
-(FF 2011 6777 art. 1 n. 8 4015).
+Entrata in vigore il 1° gen. 2002 (D del Gran Consiglio del 19 giu. 2001).
+Accettata nella votazione popolare del 26 set. 2010, in vigore dal 20 apr. 2011. Garanzia
+dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 8 4015).
 
 131.233
-Costituzioni cantonali
-
-Indice
-Titolo primo: Disposizioni generali
-Repubblica e Cantone di Neuchâtel ............................................ Art. 1
-Capitale del Cantone.................................................................... Art. 2
-Stemma del Cantone .................................................................... Art. 3
-Lingua ufficiale ........................................................................... Art. 4
-Compiti dello Stato e dei Comuni ............................................... Art. 5
-Responsabilità degli enti pubblici ............................................... Art. 6
-
-Titolo secondo: Diritti fondamentali, obiettivi e
-mandati sociali
-Capitolo 1: Diritti fondamentali
-Dignità umana ............................................................................. Art. 7
-Uguaglianza e divieto delle discriminazioni ............................... Art. 8
-Protezione della buona fede, divieto dell’arbitrarietà,
-irretroattività delle leggi .............................................................. Art. 9
-Libertà personale ....................................................................... Art. 10
-Diritto al rispetto della vita privata e familiare,
-del domicilio, della corrispondenza e delle
-telecomunicazioni ...................................................................... Art. 11
-Diritto al matrimonio, altre forme di convivenza ...................... Art. 12
-Diritto a condizioni minime d’esistenza .................................... Art. 13
-Diritti del fanciullo .................................................................... Art. 14
-Libertà di domicilio ................................................................... Art. 15
-Libertà religiosa ......................................................................... Art. 16
-Libertà di comunicazione e d’informazione .............................. Art. 17
-Diritto all’informazione ............................................................. Art. 18
-Libertà di associazione .............................................................. Art. 19
-Libertà di riunione e di manifestazione ..................................... Art. 20
-Diritto di petizione ..................................................................... Art. 21
-Libertà dell’insegnamento e della ricerca scientifica ................ Art. 22
-Libertà dell’arte ......................................................................... Art. 23
-Libertà di lingua ........................................................................ Art. 24
-25
-
-131.233
-
-Costituzioni cantonali
-
-Proprietà ..................................................................................... Art. 25
-Libertà economica ..................................................................... Art. 26
-Libertà sindacale ........................................................................ Art. 27
-Garanzie procedurali generali .................................................... Art. 28
-Garanzie procedurali giudiziarie................................................ Art. 29
-Garanzie in caso di privazione della libertà............................... Art. 30
-Garanzie penali .......................................................................... Art. 31
-Campo d’applicazione dei diritti fondamentali ......................... Art. 32
-Limitazione dei diritti fondamentali .......................................... Art. 33
-
-Capitolo 2: Obiettivi e mandati sociali
-Formazione, lavoro, alloggio, protezione sociale,
-famiglia ...................................................................................... Art. 34
-Realizzazione della parità dei sessi ........................................... Art. 35
-Integrazione dei disabili ............................................................. Art. 36
-
-Titolo terzo: Popolo
-Corpo elettorale ......................................................................... Art. 37
-Elezione del Gran Consiglio e del Consiglio di Stato ............... Art. 38
-Elezione della deputazione al Consiglio degli Stati .................. Art. 39
-Iniziativa popolare ..................................................................... Art. 40
-Mozione popolare ...................................................................... Art. 41
-Referendum popolare facoltativo .............................................. Art. 42
-Clausola d’urgenza .................................................................... Art. 43
-Referendum popolare obbligatorio ............................................ Art. 44
-Informazione preliminare .......................................................... Art. 45
-
-Titolo quarto: Autorità
-Capitolo 1: In genere
-Divisione dei poteri.................................................................... Art. 46
-Condizioni di eleggibilità .......................................................... Art. 47
-Casi d’incompatibilità ................................................................ Art. 48
-Astensione obbligatoria ............................................................. Art. 49
-Immunità .................................................................................... Art. 50
-Dovere d’informazione .............................................................. Art. 51
 
 Neuchâtel
 
+Indice delle materie
+I numeri indicano gli articoli e parti d’articolo della Costituzione
+Aggregazioni intercomunali 91
+Amnistia 42, 61
+Amministrazione 77
+– astensione obbligatoria 49
+– dipartimenti 77
+– direzione 77
+– diritto alle informazioni 79
+– dovere di informare 51, 79
+– nomina 77
+– vigilanza sulla 59, 77
+Apolidi 37
+Arresto 30
+Associazioni 19
+Astensione obbligatoria 49
+Attività economica
+– salario minimo 34a
+Atto religioso 17
+Autorità 1
+– comunali 95
+– Consiglio di Stato 2, 46
+– diritto di petizione all' 21
+– divisione dei poteri 46
+– eleggibilità 47
+– giudiziaria (e) 30, 46, 83 ss
+– Gran Consiglio 2, 46
+– incompatibilità 48
+– informazione preliminare 45
+– trattamento di dati personali 11
+Base legale 33
+Bilancio
+– approvazione del 71
+– consultivo 57, 71
+– preventivo 57, 71
+– presentazione del 71
+Bisogno
+– diritti in caso di 13
+Buona fede
+– protezione della 9
+Cancelleria dello Stato 78
+– cancelliere 78
+Cantone 1
+– capitale del 2
+– circondario elettorale 39, 66
+– compiti 5
+– Comuni 1
+– diritto di voto cantonale 37
+
+– Distretti 1, 87, 88
+– lingua ufficiale 1
+– obbiettivi e mandati sociali 34 ss
+– abitazione 34
+– aiuto 34
+– disoccupazione 34
+– formazione e perfezionamento 34
+– sovvenzione ai bisogni 34
+– stemma 3
+Cariche pubbliche
+– durata 53, 67
+– eleggibilità 47
+– incompatibilità 48
+Catalogo elettorale 37
+Censura 17
+Chiesa (e)
+– indipendenza della 97
+– partecipazione finanziaria 98
+– riconoscimento delle 98
+– riscossione del tributo 98
+– Stato separato dalla 97
+Circondario elettorale 39, 66
+Cittadinanza svizzera 39
+Clausola d’urgenza 43
+Commissioni 63
+Compiti pubblici v. Cantone
+Comune (i)
+– aggregazione 90
+– autonomia, garanzia del 94
+– catalogo elettorale 37
+– collaborazione intercomunale 92
+– compiti 5, 89
+– divisione, aggregazione 91
+– elezione popolare 95
+– garanzia esistenziale 91
+– iniziativa 64
+– numero dei 90
+– obbiettivi e mandati sociali 34 ss
+– abitazione 34
+– aiuto 34
+– disoccupazione 34
+– formazione e perfezionamento 34
+– sovvenzione ai bisogni 34
+– organizzazione 95 ss
+– Consiglio comunale 95
+– Municipio 95
+– perequazione finanziaria intercomunale 93
+– potere fiscale 93
+– suddivisione del Cantone 1
+
+25
+
+131.233
+– territorio 90
+– vigilanza 73, 96
+Comunità religiose 99
+Conciliazione 27
+Conflitti collettivi 27
+Consiglieri degli Stati
+– elezione 39
+– incompatibilità 48
+Consiglieri nazionali
+– incompatibilità 47
+Consiglio comunale v. Comune
+Consiglio degli Stati 38
+Consiglio di Stato 2, 46, 66
+– competenze 68 ss
+– attività normativa 69
+– concordati 74, 98
+– conduzione politica 68
+– esecuzione 72
+– finanze 71
+– naturalizzazione 74
+– poteri eccezionali 75
+– preventivo e consuntivo 71
+– trattati nazionali 70
+– trattati internazionali 70
+– vigilanza sui Comuni 73
+– composizione 66
+– durata in carica 67
+– eleggibilità 47
+– elezione 38, 66
+– immunità 50
+– incompatibilità 48
+– organizzazione 76 ss
+– direzione dell'amministrazione 77
+– presidente 76
+– presenza in Gran Consiglio 63
+– sede 2
+– sedute 82
+– vigilanza sul 59
+Consorzio di Comuni 92
+Conti di Stato v. Bilancio
+Contratti collettivi di lavoro
+– salario minimo 34a
+Corpo elettorale 1, 37
+Costituente 101
+Costituzione cantonale
+– controprogetto 102
+– iniziativa popolare 40
+– modifica della 106
+– revisione parziale della 100, 102
+– revisione totale della 100, 101
+Costituzione federale 1
+Danni
+– causati dagli agenti pubblici 6
+
+26
+
+Constituzioni cantonali
+
+– causati illecitamente nell'esercizio delle
+funzioni 6
+Datori di lavori 27
+Dati
+– consultazione di 11
+– distruzione 11
+– protezione contro utilizzazione abusiva di
+dati 11
+– rettifica di 11
+– trattamento di dati personali 11
+Dati personali 12
+Dignità umana
+– rispetto e protezione della 7
+– preservazione della 13
+Dipendenti
+– incompatibilità 48
+– nomina 77
+Diritti (o)
+– a protezione 14
+– a assistenza 14
+– ad un Tribunale 29
+– al rispetto di
+– vita privata e familiare 11
+– domicilio 11
+– corrispondenza 11
+– telecomunicazioni 11
+– all'informazione 18, 79
+– all'integrità fisica, mentale e psichica 10
+– alla consultazione di documenti ufficiali 18
+– alla protezione contro utilizzazione abusiva
+di dati 11
+– alla vita 10
+– d’iniziativa (progetto elaborato o proposta
+generica) 40
+– del fanciullo 14
+– delle parti
+– al gratuito patrocinio 28
+– alla decisione motivata 28
+– d’essere sentito 28
+– di consultare gli atti 28
+– di petizione 21
+– di sciopero 27
+– di serrata 27
+– di voto in materia cantonale 37
+– eleggibilità 47
+– fondamentali 1, 32,
+– intangibilità dei 33
+– fondamentali limitabili 33
+– in caso di bisogno 13
+– all'alloggio 13
+– alle cure mediche necessarie 13
+– mezzi indispensabili 13
+– pari tra uomo e donna 8
+– processuali 28
+– rispetto dei 30
+– sociali
+– all’alloggio 13
+
 131.233
 
-Capitolo 2: Gran Consiglio
-A. Composizione:
-Numero di membri e modo di elezione ..................................... Art. 52
-Durata della legislatura .............................................................. Art. 53
-Indipendenza dei membri .......................................................... Art. 54
-B. Competenze
-Legislazione ............................................................................... Art. 55
-Trattati ....................................................................................... Art. 56
-Finanze....................................................................................... Art. 57
-Pianificazione ............................................................................ Art. 58
-Alta vigilanza............................................................................. Art. 59
-Elezioni ...................................................................................... Art. 60
-Altre competenze ....................................................................... Art. 61
-C. Organizzazione
-Sessioni ...................................................................................... Art. 62
-Organi ........................................................................................ Art. 63
-Iniziativa .................................................................................... Art. 64
-Pubblicità delle deliberazioni .................................................... Art. 65
+Neuchâtel
 
-Capitolo 3: Consiglio di Stato
-A. Composizione
-Numero di membri e modo di elezione ..................................... Art. 66
-Durata della carica ..................................................................... Art. 67
-B. Competenze
-Governo ..................................................................................... Art. 68
-Attività normativa ...................................................................... Art. 69
-Trattati ....................................................................................... Art. 70
-Finanze....................................................................................... Art. 71
-Esecuzione ................................................................................. Art. 72
-Vigilanza sui Comuni ................................................................ Art. 73
-Altre competenze ....................................................................... Art. 74
-Poteri eccezionali in caso di situazioni straordinarie ................ Art. 75
+– alla formazione scolastica 34
+Discriminazione
+– divieto della 8
+Disposizioni finali 105 ss
+Distretti 1, 87, 88
+Divisione dei poteri 46
+Dovere d'informazione 51
+Durata della carica 67
+Eleggibilità 47
+Elezioni
+– del Consiglio comunale 95
+– dei Consiglieri nazionali 39
+– dei Consiglieri degli Stati 39
+– del Consiglio di Stato 66
+– della Costituente 52, 101
+– del Gran Consiglio 52
+– dei magistrati 60, 84
+– del Municipio 95
+Espropriazione 25
+– indennità in caso di 25
+Fanciullo
+– diritto a protezione 14
+– diritto a assistenza 14
+– diritto a formazione gratuita 14
+Firma
+– diritto di raccolta 21
+– raccolta di 40
+Francese
+– lingua ufficiale 4
+Giudice
+– diritto al 30
+– incompatibilità 48
+v. anche Tribunale (i)
+Garanzia
+– d'autonomia dei Comuni 94
+– d'esistenza del Comune 92
+– della proprietà 25
+Garanzie procedurali giudiziarie 29
+Gran Consiglio 2, 46
+– competenze 55 ss
+– alta vigilanza 59
+– elezione 60
+– concordati 61, 98
+– consultazione 61
+– grazia 61
+– finanze 57
+– iniziative popolari 61
+– legislazione 55
+– pianificazione 58
+– trattati intercantonali 56
+– trattati internazionali 56
+– composizione 52
+– deliberazioni 63, 65
+
+– durata legislatura 53, 67
+– eleggibilità 47
+– elezione 38, 52
+– immunità 50
+– incompatibilità 48
+– indipendenza dei membri 54
+– iniziativa 64
+– iniziativa costituzionale 64
+– iniziativa legislativa 55
+– organizzazione 62 ss
+– commissioni 63
+– gruppi parlamentari 63
+– organi 63
+– presidente 63
+– sessioni 62
+– presidenza 63
+– pubblicità delle deliberazioni 64
+– sede 2
+– supplenza 52
+Grazia 61
+Gruppi parlamentari 63
+Imposte 98
+Immunità 50
+Imparzialità 84
+Indennità 25
+Incompatibilità 48
+Informazione
+– diritto alla 17, 18, 79
+– diritto del Gran Consiglio alle 79
+– dovere di 51
+– libertà di 17, 18
+– sugli oggetti in votazione 45
+– sulle attività delle autorità 51
+Iniziativa
+– controprogetto 44
+– costituzionale 101, 102
+– del Gran Consiglio 64
+– dei Comuni 64
+– forma 40
+– legislativa popolare 40
+– generica 40, 102
+– progetto elaborato 40, 102
+– per la revisione costituzionale
+– parziale 102
+– totale 101
+– trattazione 61
+– validità 61
+Insegnamento religioso 17
+Istruzione pubblica
+– compiti dello Stato 5
+– garanzia alla 34
+Interesse pubblico 18, 33
+Lavoratori 27
+Legislatura 53
 
 27
 
 131.233
 
-Costituzioni cantonali
+Libertà
+– d'esercizio dell'attività economica 26
+– d'espressione artistica 23
+– d'insegnamento e ricerca scientifica 22
+– di associazione 19
+– di comunicazione 17
+– di espressione 17
+– di formazione dell'opinione 17
+– di lingua 24
+– di scelta
+– del domicilio 1
+– del posto di lavoro 26
+– della dimora 15
+– della professione 26
+– di manifestazione 20
+– di movimento 10
+– di professione 16
+– economica 26
+– personale 10
+– di scelta della religione 16
+– di riunione 20
+– economica 26
+– sindacale 27
+Lingua ufficiale 4
+Maggioritario
+– Consiglio di Stato 66
+Magistrati
+– eleggibilità 47
+– elezione 60
+– imparzialità 84
+– incompatibilità 48
+– rieleggibilità 84
+– termine di elezione 84
+v. anche Tribunali
+Maternità 34
+Matrimonio
+– diritto al 12
+– o altra forma di convivenza riconosciuta 12
+Mediazione 27
+Mandati sociali 34 ss
+Mozione 81
+Mozione popolare al Gran Consiglio 40
+Municipio
+– elezione 95
+– durata in carica 95
+– organizzazione del 95
+Naturalizzazione 74
+Neuchâtel 1
+Nomine
+– del cancelliere 78
+– del personale dell'amministrazione 77
+– del presidente del Consiglio di Stato 76
+– del presidente del Gran Consiglio 63
 
-C. Organizzazione
-Autonomia del Consiglio di Stato ............................................. Art. 76
-Amministrazione cantonale e sistema dipartimentale ............... Art. 77
-Cancelleria dello Stato ............................................................... Art. 78
+28
 
-Capitolo 4: Rapporti tra il Gran Consiglio e il
-Consiglio di Stato
-Informazioni............................................................................... Art. 79
-Programma di legislatura e piano finanziario ............................ Art. 80
-Mozione e raccomandazione ..................................................... Art. 81
-Partecipazione del Consiglio di Stato alle sedute
-del Gran Consiglio e delle sue commissioni ............................. Art. 82
+Constituzioni cantonali
 
-Capitolo 5: Autorità giudiziarie
-Organizzazione giudiziaria e tribunali ....................................... Art. 83
-Magistrati dell’ordine giudiziario .............................................. Art. 84
-Pubblicità delle udienze, motivazione delle sentenze ............... Art. 85
-Diritto applicabile ...................................................................... Art. 86
-
-Titolo quinto: Distretti e Comuni
-Capitolo 1: Distretti
-Funzioni ..................................................................................... Art. 87
-Numero e territorio .................................................................... Art. 88
-
-Capitolo 2: Comuni
-Compiti ...................................................................................... Art. 89
-Numero e territorio .................................................................... Art. 90
-Garanzia dell’esistenza dei Comuni .......................................... Art. 91
-Collaborazione intercomunale ................................................... Art. 92
-Potere fiscale e perequazione finanziaria
-intercomunale............................................................................. Art. 93
-Garanzia dell’autonomia dei Comuni ........................................ Art. 94
-Organizzazione .......................................................................... Art. 95
-Vigilanza dello Stato.................................................................. Art. 96
+v. anche Elezioni
+Obbiettivi sociali 34 ss
+Ordine pubblico 74
+Organizzazioni
+– professionali 27
+Pace del lavoro 27
+Panachage 39, 66
+Parità dei sessi 35
+Paternità 34
+Perequazione finanziaria 93
+Permesso di domicilio 37
+Petizione
+– diritto di 21
+– esame celere 21
+Polizia 30
+Popolo
+– corpo elettorale 37
+– divisione dei poteri 46
+– potere 1
+– sovranità del 1
+v. anche Elezioni, Votazioni
+Progetto elaborato 40
+Programma di legislatura 80
+Proporzionalità 33
+Proposta generica 40
+Presunzione d'innocenza 31
+Privazione della libertà 30
+Procedimento giudiziario 30
+Proporzionale/tà
+– Municipio, Consiglio comunale 95
+– Consiglio comunale 95
+– Gran Consiglio 52
+– gruppi parlamentari 63
+– limitazione dei diritti fondamentali 33
+– principio della 33
+Proprietà
+– espropriazione 25
+– garanzia 25
+Protezione
+– dell’ambiente 5
+– della buona fede 9
+– della libertà delle persone 5
+– delle minoranze 5
+– di un diritto fondamentale 33
+– sociale 5
+Pubblicità delle deliberazioni 64
+Raccomandazione 81
+Referendum
+– popolare facoltativo 40, 42
 
 Neuchâtel
 
+– contenuto 42
+– procedura 42
+– popolare obbligatorio 44, 103
+Religione 97 ss
+– atto religioso 16
+– comunità religiosa 16
+– concordati 74
+– insegnamento religioso 16
+– libertà di 16
+Repubblica e Cantone di Neuchâtel 1
+Retroattività delle leggi
+– divieto della 9
+Ricusazione 49
+Salario
+– minimo 34a
+Sciopero 27
+Scuola pubblica
+– diritto a formazione gratuita del fanciullo
+14
+Sede 2
+Settori economici
+– salario minimo 34a
+Sindacati 27
+Situazione straordinaria 75
+Sistema maggioritario 39, 66
+Stato
+– compiti 5
+– responsabilità 30
+Stranieri 37
+Stemma del Cantone 3
+Territorio 1
+Tortura 7
+Trattamento (i)
+– degradanti 7
+– in modo arbitrario 9
+– inumani 7
+Tribunale (i)
+
 131.233
-
-Titolo sesto: Stato, Chiese riconosciute e altre comunità
-religiose
-Principi....................................................................................... Art. 97
-Chiese riconosciute .................................................................... Art. 98
-Altre comunità religiose ............................................................ Art. 99
-
-Titolo settimo: Revisione della Costituzione
-Principi..................................................................................... Art. 100
-Revisione totale ....................................................................... Art. 101
-Revisione parziale ................................................................... Art. 102
-Duplice lettura ......................................................................... Art. 103
-Referendum finale ................................................................... Art. 104
-
-Titolo ottavo: Disposizioni finali
-Abrogazioni ............................................................................. Art. 105
-Adattamenti formali................................................................. Art. 106
-Entrata in vigore ...................................................................... Art. 107
-
-Disposizione transitoria della modifica del 26 settembre
-2010
+– amministrativi 83
+– astensione 49
+– cantonale 83
+– civili 83
+– elezioni 60
+– diritto applicabile 86
+– indipendenza dei 46
+– magistrati 84
+– organizzazione giudiziaria 83
+– penali 83
+– pronuncia della sentenza 29
+– pubblicità 29, 85
+– ricusazione 49
+– sentenze 85
+– udienze 29
+v. anche Magistrati
+Uguaglianza
+– davanti alla legge 8
+– lavoro di pari valore 8
+Unità della materia 100
+Vigilanza
+– del Consiglio di Stato 73, 77
+– del Gran Consiglio 59
+– del Tribunale cantonale 83
+– dello Stato 96
+Vita
+– dignitosa, salario minimo 34a
+– familiare 34
+– professionale 34
+Votazioni
+– clausola d'urgenza 43
+– diritto alle 42
+– informazione preliminare 45
+– legislative 42
+v. anche Elezioni, Iniziativa, Referendum
+Voto
+– corpo elettorale 37
+– diritto di 47
+– informazione preliminare 45
+v. anche Elezioni, Iniziativa, Referendum
 
 29
 
@@ -1780,4 +2144,4 @@ Disposizione transitoria della modifica del 26 settembre
 
 30
 
-Costituzioni cantonali
+Constituzioni cantonali

@@ -4,18 +4,18 @@ sr: "131.233"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/523_fga"
 title: "Constitution de la République et Canton de Neuchâtel, du 24 septembre 2000"
 lang: "fr"
-version: "2011-09-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20110929/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-523_fga-20110929-fr-pdf-a.pdf"
+version: "2013-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20130311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-523_fga-20130311-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Constitution
 de la République et Canton de Neuchâtel
-du 24 septembre 2000 (Etat le 29
+du 24 septembre 2000 (Etat le 11
 
 131.233
 
-septembre 2011)
+mars 2013)1
 
 Le peuple du canton de Neuchâtel,
 conscient de ses responsabilités à l’égard de la personne humaine,
@@ -56,8 +56,12 @@ du canton
 Les armoiries du canton sont:
 Tiercé en pal de sinople, d’argent et de gueules, une croisette du second au canton senestre du chef.
 
-Acceptée en votation populaire du 24 sept. 2000. Garantie de l’Ass. féd. du 20 sept. 2001
-(FF 2001 2355 5506).
+Acceptée en votation populaire du 24 sept. 2000, en vigueur depuis le 1er janv. 2002. Garantie
+de l’Ass. féd. du 20 sept. 2001 (FF 2001 2355 5506).
+1
+Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce
+fait différer temporairement de la publication cantonale. La date de l’état est celle du
+dernier AF publié dans la FF.
 
 1
 
@@ -546,7 +550,16 @@ besoin notamment pour raison d’âge, de maladie ou de déficience physique, me
 veillent en particulier à la création de conditions qui favorisent la
 maternité et la paternité et qui permettent notamment de concilier la
 vie familiale et la vie professionnelle.
+Art. 34a2
+Salaire minimum
+
+L’Etat institue un salaire minimum cantonal dans tous les domaines
+d’activité économique, en tenant compte des secteurs économiques
+ainsi que des salaires fixés dans les conventions collectives, afin que
+toute personne exerçant une activité salariée puisse disposer d’un
+salaire lui garantissant des conditions de vie décentes.
 Art. 35
+
 Réalisation de
 l’égalité entre
 les femmes et
@@ -560,9 +573,20 @@ Intégration des
 personnes
 handicapées
 
+2
+
+8
+
 L’Etat et les communes prennent des mesures en vue de compenser les
 inégalités qui frappent les personnes handicapées et de favoriser leur
 intégration économique et sociale.
+
+Accepté en votation populaire du 27 nov. 2011, en vigueur depuis le 1er janv. 2012.
+Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 6, 2012 7877).
+
+131.233
+
+Neuchâtel
 
 Titre III
 
@@ -578,13 +602,7 @@ dix-huit ans révolus et s’ils ne sont pas interdits pour cause de maladie
 mentale ou de faiblesse d’esprit:
 a.
 
-8
-
 les Suissesses et les Suisses domiciliés dans le canton;
-
-131.233
-
-Neuchâtel
 
 b.
 
@@ -618,40 +636,32 @@ Conseil des Etats seil des Etats suisse.
 suisse
 2 La circonscription électorale est le canton. L’élection se fait selon le
 
-système de la représentation proportionnelle. Sont éligibles les électrices et les électeurs de nationalité suisse.1
+système de la représentation proportionnelle. Sont éligibles les électrices et les électeurs de nationalité suisse.3
 3 L’élection
 
 a lieu en même temps que celle de la députation au
-Conseil national suisse.2
+Conseil national suisse.4
 
-4 La loi règle la procédure électorale.3
+4 La loi règle la procédure électorale.5
 
 Art. 40
 Initiative
 populaire
 
-1 L’initiative populaire appartient à 4500 électrices ou électeurs, dont
-
-les signatures doivent être réunies dans un délai de six mois.4
-2 L’initiative s’adresse au Grand Conseil. Elle peut avoir pour objet
-
-l’adoption, la modification ou l’abrogation d’un acte du Grand Conseil
-qui est lui-même exposé à un référendum populaire facultatif en vertu
-de l’art. 42, al. 3, let. a à c.
-
-1
-2
 3
 4
+5
 
-Accepté en votation populaire du 26 sept. 2010. Garanti de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1 ch. 8, 4149).
-Accepté en votation populaire du 26 sept. 2010. Garanti de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1 ch. 8, 4149).
-Accepté en votation populaire du 26 sept. 2010. Garanti de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1 ch. 8, 4149).
-Accepté en votation populaire du 17 juin 2007. Garanti de l’Ass. féd. du 12 juin 2008
-(FF 2008 5263 art. 1 ch. 4, 1265).
+1 L’initiative populaire appartient à 4500 électrices ou électeurs, dont
+
+les signatures doivent être réunies dans un délai de six mois.6
+
+Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 20 avril 2011.
+Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 8, 4149).
+Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 20 avril 2011.
+Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 8, 4149).
+Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 20 avril 2011.
+Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 8, 4149).
 
 9
 
@@ -659,6 +669,11 @@ Accepté en votation populaire du 17 juin 2007. Garanti de l’Ass. féd. du 12 
 
 Constitutions cantonales
 
+2 L’initiative s’adresse au Grand Conseil. Elle peut avoir pour objet
+
+l’adoption, la modification ou l’abrogation d’un acte du Grand Conseil
+qui est lui-même exposé à un référendum populaire facultatif en vertu
+de l’art. 42, al. 3, let. a à c.
 3 L’initiative revêt la forme d’un projet rédigé ou celle d’une proposi-
 
 tion générale. Elle doit respecter le principe de l’unité de la matière.
@@ -678,12 +693,19 @@ facultatif
 
 Art. 42
 ou électeurs, dont les signatures doivent être réunies dans un délai de
-nonante jours à compter de la publication de l’acte attaqué.5
+nonante jours à compter de la publication de l’acte attaqué.7
 2 La demande de vote populaire doit faire l’objet d’une annonce pré-
 
-alable dans les vingt jours à compter de la publication de l’acte attaqué; la loi règle la procédure d’annonce.6
+alable dans les vingt jours à compter de la publication de l’acte attaqué; la loi règle la procédure d’annonce.8
 3 La demande de vote populaire peut avoir pour objet un acte du Grand
 Conseil parmi les suivants:
+
+6
+7
+8
+9
+
+10
 
 a.
 
@@ -713,31 +735,24 @@ les décrets d’approbation des concordats conclus avec les Eglises et les autr
 g.
 
 d’autres actes du Grand Conseil, si trente-cinq de ses membres
-en décident ainsi.7
+en décident ainsi.9
 
-4 Sont toutefois exclus du référendum le budget, les comptes, les élec-
-
-tions, l’amnistie, la grâce, les décisions de nature juridictionnelle et les
-décisions de procédure.8
-
-5
-6
-7
-8
-
-10
-
-Accepté en votation populaire du 17 juin 2007. Garanti de l’Ass. féd. du 12 juin 2008
-(FF 2008 5263 art. 1 ch. 4, 1265).
-Accepté en votation populaire du 17 juin 2007. Garanti de l’Ass. féd. du 12 juin 2008
-(FF 2008 5263 art. 1 ch. 4, 1265).
+Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 15 août 2007.
+Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4, 1265).
+Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 15 août 2007.
+Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4, 1265).
+Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 15 août 2007.
+Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4, 1265).
 Anciennement al. 2.
-Anciennement al. 3.
 
 131.233
 
 Neuchâtel
 
+4 Sont toutefois exclus du référendum le budget, les comptes, les élec-
+
+tions, l’amnistie, la grâce, les décisions de nature juridictionnelle et les
+décisions de procédure.10
 Art. 43
 Clause d’urgence 1 Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être
 
@@ -792,13 +807,9 @@ séparation des pouvoirs.
 2 Dans l’exercice de leur charge, les autorités judiciaires sont indépen-
 
 dantes du Grand Conseil et du Conseil d’Etat.
-Art. 47
-Conditions
-d’éligibilité
+10
 
-Sont éligibles comme membres des autorités cantonales les électrices
-et les électeurs de nationalité suisse. La loi peut étendre l’éligibilité
-aux étrangères et aux étrangers pour les autorités judiciaires. Elle peut
+Anciennement al. 3.
 
 11
 
@@ -806,9 +817,17 @@ aux étrangères et aux étrangers pour les autorités judiciaires. Elle peut
 
 Constitutions cantonales
 
+Art. 47
+Conditions
+d’éligibilité
+
+Sont éligibles comme membres des autorités cantonales les électrices
+et les électeurs de nationalité suisse. La loi peut étendre l’éligibilité
+aux étrangères et aux étrangers pour les autorités judiciaires. Elle peut
 aussi déclarer éligibles au Conseil d’Etat et aux autorités judiciaires
 des personnes qui sont domiciliées dans un autre canton suisse.
 Art. 48
+
 1 Nul ne peut être membre simultanément du Grand Conseil, du ConCas
 d’incompatibilité
 
@@ -923,17 +942,17 @@ Grand Conseil les lois et décrets qui entraînent de nouvelles dépenses
 importantes pour le canton, une diminution ou une augmentation
 importante de ses recettes fiscales. La loi définit les notions de dépense
 nouvelle importante, de diminution et d’augmentation importantes des
-recettes fiscales.9
+recettes fiscales.11
 4 La même majorité est requise pour l’adoption de tout budget annuel
 
 dérogeant aux dispositions prévues par la loi en matière de limite de
-l’endettement.10
+l’endettement.12
 Art. 58
 Planification
 
 Le Grand Conseil exerce les compétences de planification que la loi
 lui attribue.
-Art. 5911
+Art. 5913
 
 Haute
 surveillance
@@ -958,9 +977,9 @@ compétences
 
 Art. 61
 
-9
-10
 11
+12
+13
 
 14
 
@@ -983,12 +1002,12 @@ d.
 traite les initiatives populaires et statue, en particulier, sur leur
 validité matérielle;
 
-Accepté en votation populaire du 5 juin 2005. Garanti de l’Ass. féd. du 12 juin 2006
-(FF 2006 5853 art. 1 ch. 6, 2725).
-Accepté en votation populaire du 5 juin 2005. Garanti de l’Ass. féd. du 12 juin 2006
-(FF 2006 5853 art. 1 ch. 6, 2725).
-Accepté en votation populaire du 17 juin 2007. Garanti de l’Ass. féd. du 12 juin 2008
-(FF 2008 5263 art. 1 ch. 4, 1265).
+Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er juil. 2005. Garantie
+de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 6, 2725).
+Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er juil. 2005. Garantie
+de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 6, 2725).
+Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 1er janv. 2008.
+Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4, 1265).
 
 131.233
 
@@ -1303,7 +1322,7 @@ tribunaux
 2 Les litiges civils, pénaux et administratifs sont tranchés par des tri-
 
 bunaux.
-3 La loi règle la surveillance sur les autorités judiciaires.12
+3 La loi règle la surveillance sur les autorités judiciaires.14
 
 Art. 84
 Magistrats de
@@ -1344,10 +1363,10 @@ Fonctions
 1 Les districts sont des divisions territoriales du canton.
 2 La loi en détermine le rôle.
 
-12
+14
 
-Accepté en votation populaire du 17 juin 2007. Garanti de l’Ass. féd. du 12 juin 2008
-(FF 2008 5263 art. 1 ch. 4, 1265).
+Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 1er janv. 2008.
+Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4, 1265).
 
 19
 
@@ -1649,22 +1668,22 @@ Entrée en
 vigueur
 
 1 La présente Constitution est soumise au vote du peuple.
-2 Le Grand Conseil fixe la date de son entrée en vigueur.13
+2 Le Grand Conseil fixe la date de son entrée en vigueur.15
 
 Disposition transitoire concernant la modification du
-26 septembre 201014
+26 septembre 201016
 L’élection de la députation du canton au Conseil des Etats suisse selon
 le système de la représentation proportionnelle a lieu en même temps
 que la prochaine élection au Conseil national suisse.
 
-13
-14
+15
+16
 
 24
 
 Elle entre en vigueur le 1er janv. 2002 (Décret du Grand Conseil du 19 juin 2001).
-Acceptée en votation populaire du 26 sept. 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1 ch. 8, 4149).
+Acceptée en votation populaire du 26 sept. 2010, en vigueur depuis le 20 avril 2011.
+Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 8, 4149).
 
 131.233
 
@@ -1706,6 +1725,8 @@ Biens communaux
 Budget
 – exclusion du référendum 424
 – de l’Etat 57, 71
+Buts et mandats sociaux
+– salaire minimum 34a
 Canton
 – principe 1
 – territoire 13
@@ -1715,10 +1736,10 @@ Censure
 Chancellerie d’Etat 78
 Chef-lieu 2
 Commissions
+
 – du Grand Conseil 633, 641
 – consultation du Conseil d’Etat 703
 – droit à l’information 791
-
 – participation du Conseil d’Etat 82
 Communes
 – division du canton 14
@@ -1822,12 +1843,12 @@ télécommunications 11
 – – conditions minimales d’existence 13
 – – de l’enfant 14
 – – liberté d’établissement 15
-– – liberté religieuse 16
 
 26
 
 Constitutions cantonales
 
+– – liberté religieuse 16
 – – liberté de communication et
 d’information 17
 – – à l’information 18
@@ -2107,15 +2128,17 @@ Réunion
 – liberté 20
 Révision
 – de la constitution 100 à 104
+Salaire
+– minimum 34a
 Santé
 – tâche de l’Etat 51
 Science et recherche
 – tâche de l’Etat 51
-Sécurité et ordre publics
-– tâche de l’Etat 51, 74
 
 Neuchâtel
 
+Sécurité et ordre publics
+– tâche de l’Etat 51, 74
 Séparation des pouvoirs 46
 Signatures
 – pétition 21
