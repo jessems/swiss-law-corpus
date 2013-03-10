@@ -4,8 +4,8 @@ sr: "131.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/1136_fga"
 title: "Constitution du Canton de Vaud, du 14 avril 2003"
 lang: "fr"
-version: "2012-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20120306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20120306-fr-pdf-a.pdf"
+version: "2013-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20130311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20130311-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,9 +13,7 @@ format: "pdf"
 
 Constitution
 du canton de Vaud
-du 14 avril 2003 (Etat le 6
-
-mars 2012)
+du 14 avril 2003 (Etat le 11 mars 2013)1
 
 Pour favoriser l’épanouissement de chacun dans une société harmonieuse
 qui respecte la Création comme berceau des générations à venir,
@@ -55,8 +53,12 @@ la devise «Liberté et Patrie».
 des mots «Liberté et Patrie», rangés sur trois lignes, aux lettres d’or
 bordées de sable, au 2 de sinople.
 
-Acceptée en votation populaire du 22 sept. 2002. Garantie de l’Ass. féd. du 24 sept. 2003
-(FF 2003 6303 3167).
+Acceptée en votation populaire du 22 sept. 2002, en vigueur depuis le 14 avril 2003. Garantie
+de l’Ass. féd. du 24 sept. 2003 (FF 2003 6303 3167).
+1
+Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce
+fait différer temporairement de la publication cantonale. La date de l’état est celle du
+dernier AF publié dans la FF.
 
 1
 
@@ -620,12 +622,6 @@ prend entre autres des disciplines manuelles, corporelles et artistiques.
 4 L’école assure, en collaboration avec les parents, l’instruction des
 
 enfants. Elle seconde les parents dans leur tâche éducative.
-
-9
-
-Constitutions cantonales
-
-131.231
 Art. 47
 Enseignement
 secondaire
@@ -633,8 +629,13 @@ et formation
 professionnelle
 
 L’Etat organise un enseignement secondaire supérieur et une formation professionnelle initiale.
-Art. 48
 
+9
+
+Constitutions cantonales
+
+131.231
+Art. 48
 Enseignement
 supérieur
 et recherche
@@ -693,17 +694,18 @@ surveillent son évolution.
 3 Ils luttent contre toute forme de pollution portant atteinte à l’être
 
 humain ou à son environnement.
-10
-
-Vaud
-
-131.231
 4 Ils protègent la diversité de la faune, de la flore et des milieux natu-
 
 rels.
 5 La loi définit les zones et régions protégées.
 
-Art. 52a1
+10
+
+Vaud
+
+131.231
+Art. 52a2
+
 Protection de
 Lavaux
 
@@ -745,21 +747,9 @@ Ressources
 naturelles
 et énergie
 
-1
-
 1 L’Etat et les communes incitent la population à l’utilisation ration-
 
 nelle et économe des ressources naturelles, notamment de l’énergie.
-
-Accepté en votation populaire du 27 nov. 2005. Garantie de l’Ass. féd. du 18 juin 2007
-(FF 2007 4689 art. 1 ch. 5 581).
-
-11
-
-Constitutions cantonales
-
-131.231
-
 2 Ils veillent à ce que l’approvisionnement en eau et en énergie soit
 
 suffisant, diversifié, sûr, économiquement optimal et respectueux de
@@ -767,6 +757,18 @@ l’environnement.
 3 Ils favorisent l’utilisation et le développement des énergies renou-
 
 velables.
+
+2
+
+Accepté en votation populaire du 27 nov. 2005, en vigueur depuis le 27 nov. 2005.
+Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 5 581).
+
+11
+
+Constitutions cantonales
+
+131.231
+
 4 Ils collaborent aux efforts tendant à se passer de l’énergie nucléaire.
 
 Art. 57
@@ -821,10 +823,6 @@ sociale
 
 L’Etat et les communes assurent à chaque personne habitant le Canton
 les conditions d’une vie digne:
-
-Vaud
-
-131.231
 a.
 
 par la prévention de l’exclusion professionnelle et sociale;
@@ -837,7 +835,11 @@ c.
 
 par des mesures de réinsertion.
 
+Vaud
+
+131.231
 Art. 61
+
 Intégration des
 personnes
 handicapées
@@ -868,7 +870,7 @@ organisent un accueil préscolaire et parascolaire des enfants.
 3 L’Etat organise la protection de l’enfance, de la jeunesse et des per-
 
 sonnes dépendantes.
-Art. 63a2
+Art. 63a3
 École à journée
 continue
 
@@ -882,16 +884,6 @@ organisent un accueil parascolaire surveillé, facultatif pour les familles, sou
 nes.
 4 Les parents participent au financement de l’accueil parascolaire.
 
-2
-
-Accepté en votation populaire du 27 sept. 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 3, 2010 4463).
-
-13
-
-Constitutions cantonales
-
-131.231
 Art. 64
 Assurance
 maternité et
@@ -902,6 +894,16 @@ congé parental
 un dispositif d’assurance maternité cantonale.
 2 Il encourage le congé parental.
 
+3
+
+Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009.
+Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 3, 2010 4463).
+
+13
+
+Constitutions cantonales
+
+131.231
 Art. 65
 Santé publique
 
@@ -922,7 +924,7 @@ c.
 
 favorisent le maintien des patients à domicile;
 
-cbis.3 assurent qu’il y ait des lieux d’hébergement médico-sociaux
+cbis.4 assurent qu’il y ait des lieux d’hébergement médico-sociaux
 pour les personnes âgées ou handicapées, adéquats et adaptés
 aux attentes et besoins.
 d.
@@ -933,7 +935,7 @@ prévention et les soins.
 3 L’Etat et les communes portent une attention particulière à toute per-
 
 sonne vulnérable, dépendante, handicapée ou en fin de vie.
-Art. 65a4
+Art. 65a5
 Protection contre 1 Afin de protéger l’ensemble de la population, il est interdit de fumer
 la fumée passive
 
@@ -941,8 +943,8 @@ dans les lieux publics intérieurs ou fermés.
 
 2 Sont notamment concernés:
 
-3
 4
+5
 
 14
 
@@ -958,14 +960,6 @@ tous les bâtiments ou locaux ouverts au public, notamment
 ceux affectés à des activités médicales, hospitalières, parahospitalières, culturelles, récréatives, sportives ainsi qu’à des
 activités de formation, de loisirs, de rencontres, d’exposition;
 
-Acceptée en votation populaire du 27 sept. 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 3, 2010 4463).
-Accepté en votation populaire du 30 nov. 2008. Garantie de l’Ass. féd. du 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 3 5361
-
-Vaud
-
-131.231
 c.
 
 tous les établissements au sens de la législation sur les auberges et débits de boissons sous réserve de l’aménagement de
@@ -976,6 +970,14 @@ d.
 les transports publics et les autres transports professionnels de
 personnes;
 
+Acceptée en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009.
+Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 3, 2010 4463).
+Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 30 nov. 2008.
+Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 3 5361
+
+Vaud
+
+131.231
 e.
 
 les autres lieux ouverts au public tels que définis par la loi.
@@ -1024,12 +1026,6 @@ Naturalisation
 
 une instance de recours.
 
-15
-
-Constitutions cantonales
-
-131.231
-
 Chapitre 9
 
 Vie associative et bénévolat
@@ -1042,6 +1038,12 @@ associative et reconnaissent son importance.
 
 peuvent accorder aux associations reconnues un soutien pour
 leurs activités d’intérêt général.
+
+15
+
+Constitutions cantonales
+
+131.231
 
 3 Ils peuvent leur déléguer des tâches dans le cadre de contrats de
 
@@ -1072,12 +1074,6 @@ ou auxiliaires causent sans droit dans l’exercice de leurs fonctions.
 
 que leurs agents causent de manière licite.
 
-16
-
-Vaud
-
-131.231
-
 Titre IV
 Chapitre 1
 
@@ -1092,6 +1088,11 @@ Corps électoral
 domiciliés dans le Canton qui sont âgés de dix-huit ans révolus et ne
 sont pas interdits pour cause de maladie mentale ou de faiblesse
 d’esprit.
+16
+
+Vaud
+
+131.231
 2 La loi prévoit une procédure simple permettant à la personne inter-
 
 dite d’obtenir, en prouvant qu’elle est capable de discernement, son
@@ -1139,12 +1140,6 @@ les membres vaudois du Conseil des Etats.
 et pour la même durée que les conseillers nationaux. Le mode de
 scrutin est le même que celui de l’élection du Conseil d’Etat.
 
-17
-
-Constitutions cantonales
-
-131.231
-
 Chapitre 3 Initiative et référendum populaires
 A Initiative populaire
 Art. 78
@@ -1166,6 +1161,11 @@ révision ainsi que la dénonciation d’un traité international ou
 d’un concordat, lorsqu’il est sujet au référendum facultatif ou
 soumis au référendum obligatoire;
 
+17
+
+Constitutions cantonales
+
+131.231
 d.
 
 l’adoption, la modification ou l’abrogation d’un décret du
@@ -1214,15 +1214,9 @@ Art. 82
 Délai
 de traitement
 
-18
-
 1 L’initiative est soumise au vote populaire au plus tard dans les deux
 
 ans qui suivent son dépôt.
-
-Vaud
-
-131.231
 2 Le Grand Conseil peut prolonger ce délai d’un an lorsqu’il a ap-
 
 prouvé une initiative conçue en termes généraux ou décidé d’opposer
@@ -1232,6 +1226,8 @@ B Référendum populaire
 Art. 83
 Référendum
 obligatoire
+
+18
 
 1 Sont soumis au corps électoral:
 
@@ -1248,6 +1244,9 @@ c.
 
 les modifications du territoire cantonal;
 
+Vaud
+
+131.231
 d.
 
 tout préavis, loi ou disposition générale concernant l’utilisation, le transport et l’entreposage d’énergie ou de matière nucléaires.
@@ -1303,12 +1302,6 @@ Conseil en vertu du droit fédéral.
 
 res dans un délai de quarante jours dès la publication de l’acte.
 
-19
-
-Constitutions cantonales
-
-131.231
-
 Chapitre 4
 
 Participation à la vie publique
@@ -1335,6 +1328,12 @@ concernent.
 3 Les partis veillent à la mise en œuvre du principe de la représenta-
 
 tion équilibrée entre femmes et hommes.
+
+19
+
+Constitutions cantonales
+
+131.231
 Art. 87
 Information
 publique
@@ -1367,8 +1366,6 @@ des pouvoirs
 pouvoirs.
 2 Elles comprennent:
 
-20
-
 a.
 
 le pouvoir législatif;
@@ -1381,11 +1378,7 @@ c.
 
 le pouvoir judiciaire.
 
-Vaud
-
-131.231
 Art. 90
-
 Incompatibilités
 
 1 Les fonctions de membres du Grand Conseil, du Conseil d’Etat,
@@ -1406,6 +1399,12 @@ par la loi.
 
 être membres du Grand Conseil.
 5 La loi peut prévoir d’autres incompatibilités.
+
+20
+
+Vaud
+
+131.231
 
 Chapitre 2 Grand Conseil
 A Principe
@@ -1437,13 +1436,6 @@ le système proportionnel.
 
 ment à leur population résidente. Chaque sous-arrondissement dispose
 de deux sièges au moins.
-
-21
-
-Constitutions cantonales
-
-131.231
-
 4 Les listes qui ont recueilli moins de 5 % du total des suffrages vala-
 
 bles exprimés dans leur arrondissement ne sont pas prises en compte
@@ -1463,6 +1455,13 @@ Séances
 2 Il se réunit en séance extraordinaire à la demande d’un cinquième de
 
 ses membres ou du Conseil d’Etat.
+
+21
+
+Constitutions cantonales
+
+131.231
+
 3 Il ne peut délibérer que si la majorité absolue de ses membres sont
 
 présents.
@@ -1499,21 +1498,15 @@ Art. 99
 Art. 100
 Immunité
 
-22
-
 Les membres du Grand Conseil s’expriment librement au sein de celui-ci ou devant ses organes. Ils ne peuvent être poursuivis pour leurs
 déclarations que dans les formes prévues par la loi.
-
-Vaud
-
-131.231
-Art. 101
 
 Droit des
 députés
 
 1 Toute députée et tout député, tout groupe et toute commission dis-
 
+Art. 101
 pose des droits d’initiative, de motion, de postulat, d’interpellation, de
 question et de résolution.
 2 L’administration fournit aux députés tous les renseignements utiles à
@@ -1523,7 +1516,13 @@ Art. 102
 Rétribution
 des députés
 
+22
+
 Les députés ont droit à une rétribution.
+
+Vaud
+
+131.231
 
 D Compétences
 Art. 103
@@ -1584,11 +1583,6 @@ ne délègue pas cette compétence au Conseil d’Etat.
 
 3 Le Grand Conseil approuve, chaque année, les comptes de l’Etat.
 
-23
-
-Constitutions cantonales
-
-131.231
 Art. 106
 Elections
 
@@ -1610,7 +1604,13 @@ d.
 
 la médiatrice ou le médiateur administratif;
 
-e.5 le procureur général.
+23
+
+Constitutions cantonales
+
+131.231
+e.6 le procureur général.
+
 2 Il désigne les membres de la commission de présentation judiciaire
 
 prévue aux art. 131 et 166.
@@ -1633,7 +1633,7 @@ Participations
 1 Le Grand Conseil décide de la participation de l’Etat aux personnes
 
 morales.
-2 La loi prévoit des exceptions.6
+2 La loi prévoit des exceptions.7
 
 Art. 109
 Autres
@@ -1648,21 +1648,8 @@ accorde aux cantons.
 Art. 110
 Forme des actes
 
-5
-6
-
-24
-
 1 Le Grand Conseil exerce ses compétences sous la forme:
 
-Acceptée en votation populaire du 27 sept. 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 3, 2010 4463).
-Accepté en votation populaire du 27 nov. 2005. Garantie de l’Ass. féd. du 18 juin 2007
-(FF 2007 4689 art. 1 ch. 5 581).
-
-Vaud
-
-131.231
 a.
 
 de lois pour les règles générales et abstraites de durée indéterminée;
@@ -1673,7 +1660,21 @@ de décrets pour les autres actes; les décisions de procédure interne sont ré
 
 2 Il peut aussi exprimer son opinion par voie de résolution.
 
+6
+7
+
+24
+
+Acceptée en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009.
+Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 3, 2010 4463).
+Accepté en votation populaire du 27 nov. 2005, en vigueur depuis le 27 nov. 2005.
+Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 5 581).
+
+Vaud
+
+131.231
 Art. 111
+
 Initiative,
 proposition et
 élaboration des
@@ -1721,29 +1722,26 @@ Présidence
 Le Conseil d’Etat désigne pour la durée de la législature sa présidente
 ou son président, qui assure la cohérence de l’action gouvernementale.
 
-25
-
-Constitutions cantonales
-
-131.231
-
 C Organisation
 Art. 116
 Collégialité
 et autonomie
 
 1 Le Conseil d’Etat est une autorité collégiale.
+2 Il s’organise librement dans le cadre de la loi.
 
+25
+
+Constitutions cantonales
+
+131.231
+Art. 117
 Système
 départemental
 et direction de
 l’administration
 
 1 Chaque membre du Conseil d’Etat dirige un département.
-
-2 Il s’organise librement dans le cadre de la loi.
-
-Art. 117
 2 La présidente ou le président du Conseil d’Etat dispose de l’adminis-
 
 tration générale, coordonne l’activité des départements et veille à leur
@@ -1787,13 +1785,7 @@ des membres du Grand Conseil.
 
 loi l’y autorisent. Il édicte les dispositions nécessaires à l’application
 des lois et des décrets.
-26
-
-Vaud
-
-131.231
 Art. 121
-
 Relations
 extérieures
 
@@ -1802,6 +1794,11 @@ extérieures
 
 lorsqu’une loi, un concordat ou un traité international approuvés par le
 Grand Conseil le prévoient.
+26
+
+Vaud
+
+131.231
 3 Il peut conclure des contrats administratifs avec la Confédération ou
 
 avec les autres cantons.
@@ -1838,7 +1835,7 @@ nécessaires pour parer à de graves menaces ou à d’autres situations
 d’exception.
 2 La loi fixe la procédure de ratification par le Grand Conseil.
 
-Art. 125a7
+Art. 125a8
 Ministère public
 
 1 Le
@@ -1856,10 +1853,10 @@ légales.
 
 ces.
 
-7
+8
 
-Accepté en votation populaire du 27 sept. 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 3, 2010 4463).
+Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009.
+Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 3, 2010 4463).
 
 27
 
@@ -1931,7 +1928,7 @@ des juges
 
 le Grand Conseil pour une durée de cinq ans à compter du 1er janvier
 de l’année qui suit le renouvellement du Grand Conseil, sur préavis
-d’une commission de présentation.8
+d’une commission de présentation.9
 2 Cette commission est désignée par le Grand Conseil. Elle est compo-
 
 sée de députés et d’experts indépendants.
@@ -1941,7 +1938,7 @@ sur leur formation juridique et leur expérience. Le Grand Conseil
 veille en outre à une représentation équitable des différentes sensibilités politiques.
 4 La loi régit la désignation des juges assesseurs de la Cour de droit
 
-administratif et public et de la Cour des assurances sociales du Tribunal cantonal. 9
+administratif et public et de la Cour des assurances sociales du Tribunal cantonal.10
 Art. 132
 Organisation
 et autonomie
@@ -1971,8 +1968,8 @@ que la loi confie expressément à une autre autorité.
 
 2 En qualité d’autorité administrative, le Tribunal cantonal:
 
-8
 9
+10
 
 a.
 
@@ -1982,10 +1979,10 @@ b.
 
 désigne les autres magistrats et le personnel de l’ordre judiciaire.
 
-Accepté en votation populaire du 27 nov. 2005. Garantie de l’Ass. féd. du 18 juin 2007
-(FF 2007 4689 art. 1 ch. 5 581).
-Accepté en votation populaire du 30 nov. 2008. Garantie de l’Ass. féd. du 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 3 5361
+Accepté en votation populaire du 27 nov. 2005, en vigueur depuis le 27 nov. 2005.
+Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 5 581).
+Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 30 nov. 2008.
+Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 3 5361).
 
 29
 
@@ -2162,20 +2159,25 @@ pour une durée de cinq ans.
 2 Ils sont élus en principe selon le système proportionnel; le quorum
 
 prévu à l’art. 93 al. 4 s’applique.
-3 Le règlement communal peut prévoir le scrutin majoritaire.
+3 Dans les communes de moins de 3000 habitants, le règlement com-
 
+munal peut prévoir le scrutin majoritaire.11
 Art. 145
 Composition du
 conseil général
 
 Tous les membres du corps électoral peuvent faire partie du conseil
 général, sauf les membres de la municipalité.
+Art. 146
 
 Compétences
 
 1 Le conseil communal ou le conseil général:
 
-Art. 146
+11
+
+32
+
 a.
 
 édicte les règlements;
@@ -2195,7 +2197,13 @@ décide des projets d’acquisition et d’aliénation d’immeubles;
 e.
 
 contrôle la gestion;
+Accepté en votation populaire du 4 sept. 2011, en vigueur depuis le
+4 sept. 2011. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335
+art. 1 ch. 5, 2012 7877).
 
+Vaud
+
+131.231
 f.
 
 adopte les comptes.
@@ -2205,13 +2213,7 @@ adopte les comptes.
 
 obliger la municipalité à lui présenter une étude ou un projet. Il peut
 fixer un délai.
-32
-
-Vaud
-
-131.231
 Art. 147
-
 Référendum
 et initiative
 populaires
@@ -2256,6 +2258,12 @@ attribuées par la Constitution ou la loi à l’autorité délibérante.
 
 vité des conseillers municipaux et dispose de l’administration communale. La loi détermine ses autres fonctions.
 
+33
+
+Constitutions cantonales
+
+131.231
+
 C Fusion de communes
 Art. 151
 Principes
@@ -2267,13 +2275,6 @@ cières.
 3 L’Etat facilite le processus de fusion; il ne perçoit aucune taxe ou
 
 émolument à ce titre.
-
-33
-
-Constitutions cantonales
-
-131.231
-
 4 Aucune fusion ne peut intervenir sans le consentement du corps
 
 électoral de chacune des communes concernées. Les scrutins ont lieu
@@ -2282,7 +2283,7 @@ simultanément.
 
 mandats des membres du conseil communal et des municipalités des
 communes concernées peut être prolongée sans élection jusqu’à
-l’entrée en vigueur d’une fusion de communes lorsque celle-ci intervient dans les six mois qui suivent la fin de ces mandats.10
+l’entrée en vigueur d’une fusion de communes lorsque celle-ci intervient dans les six mois qui suivent la fin de ces mandats.12
 Art. 152
 Droit d’initiative
 et procédure
@@ -2301,10 +2302,21 @@ Art. 154
 Fusion proposée
 par l’Etat
 
+12
+
+34
+
 Si le besoin l’exige et aux conditions prévues par la loi, l’Etat peut
 soumettre le principe d’une fusion de deux ou plusieurs communes ou
 d’une modification de leur territoire au corps électoral de chacune des
 communes visées.
+
+Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 26 sept. 2010.
+Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 6, 2011 7403).
+
+Vaud
+
+131.231
 
 Chapitre 2
 Collaborations intercommunales, fédérations
@@ -2318,19 +2330,7 @@ les fédérations.
 
 2 Les communes peuvent déléguer une ou plusieurs de leurs tâches à
 
-des fédérations, à des agglomérations ou à d’autres types d’organisa-
-
-10
-
-34
-
-Accepté en votation populaire du 26 sept. 2010. Garantie de l’Ass. féd. du
-6 mars 2012 (FF 2012 3603 art. 1 ch. 6, 2011 7403).
-
-Vaud
-
-131.231
-tions intercommunales; elles veillent à choisir la forme la plus appropriée.
+des fédérations, à des agglomérations ou à d’autres types d’organisations intercommunales; elles veillent à choisir la forme la plus appropriée.
 3 La loi peut imposer une collaboration lorsqu’elle est nécessaire à
 
 l’accomplissement de certaines tâches ou à une répartition équitable
@@ -2367,6 +2367,12 @@ la personnalité juridique.
 que de l’agglomération par analogie avec les règles applicables aux
 fédérations.
 
+35
+
+Constitutions cantonales
+
+131.231
+
 Chapitre 3
 
 Districts
@@ -2383,11 +2389,6 @@ cent en principe des tâches décentralisées de l’Etat dont ils assurent les
 services de proximité.
 3 Ils constituent les arrondissements électoraux.
 
-35
-
-Constitutions cantonales
-
-131.231
 Art. 159
 Préfet
 
@@ -2435,8 +2436,14 @@ tend à atténuer les effets des cycles économiques.
 2 Avant de présenter tout projet de loi ou de décret entraînant des
 
 charges nouvelles, le Conseil d’Etat s’assure de leur financement et
+36
+
+Vaud
+
+131.231
 propose, le cas échéant, les mesures fiscales ou compensatoires nécessaires.
 Art. 164
+
 Procédure
 budgétaire
 
@@ -2449,14 +2456,7 @@ majorité absolue des membres du Grand Conseil.
 3 Dans le budget de fonctionnement, les recettes doivent dans tous les
 
 cas couvrir les charges avant amortissements.
-
-36
-
-Vaud
-
-131.231
 Art. 165
-
 Assainissement
 financier
 
@@ -2491,6 +2491,12 @@ Grand Conseil peut lui confier des mandats.
 
 rêt prépondérant, public ou privé, ne s’y oppose.
 
+37
+
+Constitutions cantonales
+
+131.231
+
 Chapitre 3
 
 Fiscalité et péréquation intercommunale
@@ -2517,13 +2523,6 @@ des taxes d’incitation dont le produit est intégralement redistribué.
 
 traitement. L’impôt respecte en outre le principe de la capacité contributive.
 3 La fraude fiscale est poursuivie.
-
-37
-
-Constitutions cantonales
-
-131.231
-
 4 La loi compense les effets de la progression à froid à chaque pé-
 
 riode fiscale.
@@ -2562,7 +2561,13 @@ qu’elles sont établies dans le Canton, sont reconnues comme institutions de d
 leur mission au service de tous dans le Canton.
 3 La loi fixe les prestations de l’Etat et des communes.
 
+38
+
+Vaud
+
+131.231
 Art. 171
+
 Communautés
 religieuses
 d’intérêt public
@@ -2572,23 +2577,18 @@ reconnue comme institution d’intérêt public. A leur demande, l’Etat
 peut reconnaître le même statut à d’autres communautés religieuses; il
 tient compte de la durée de leur établissement et de leur rôle dans le
 Canton.
+Art. 172
 
 Organisation
 et autonomie
 
 1 Chaque Eglise ou communauté reconnue fait l’objet d’une loi qui lui
 
-Art. 172
 est propre.
 2 Les Eglises et communautés reconnues jouissent de l’indépendance
 
 spirituelle et s’organisent librement dans le respect de l’ordre juridique
 et de la paix confessionnelle.
-38
-
-Vaud
-
-131.231
 3 La reconnaissance est liée notamment au respect des principes dé-
 
 mocratiques et à la transparence financière.
@@ -2631,6 +2631,12 @@ mandée par voie d’initiative populaire.
 
 de plusieurs si elles sont intrinsèquement liées.
 
+39
+
+Constitutions cantonales
+
+131.231
+
 Titre X
 
 Dispositions transitoires et finales
@@ -2652,13 +2658,6 @@ l’ancien droit
 2 De même, les dispositions de l’ancien droit qui sont contraires aux
 
 règles directement applicables de la présente Constitution sont abrogées.
-
-39
-
-Constitutions cantonales
-
-131.231
-
 3 Pour le reste, l’ancien droit demeure en vigueur tant que la législa-
 
 tion d’application requise par la présente Constitution n’aura pas été
@@ -2704,23 +2703,16 @@ l’entrée en vigueur du nouveau découpage territorial du
 Canton (art. 179 ch. 5), les arrondissements électoraux sont ceux désignés par les art. 45 et 45a de la loi du 16 mai 1989 sur l’exercice des
 droits politiques, dans sa teneur du 8 juin 1997. Chaque district dispose de deux sièges au moins.
 
-4 Le mandat des juges et des juges suppléants du Tribunal cantonal et
-
-du Tribunal administratif est prolongé jusqu’au 31 décembre 2007.11
-
-11
-
 40
-
-Accepté en votation populaire du 27 nov. 2005. Garantie de l’Ass. féd. du 18 juin 2007
-(FF 2007 4689 art. 1 ch. 5 581).
 
 Vaud
 
 131.231
+4 Le mandat des juges et des juges suppléants du Tribunal cantonal et
+
+du Tribunal administratif est prolongé jusqu’au 31 décembre 2007.13
 Art. 179
 1. ad art. 52 al. 5
-
 Dispositions
 transitoires
 particulières
@@ -2736,7 +2728,7 @@ trois ans après l’entrée en vigueur de la présente Constitution.
 La législation d’application du titre VI Communes et districts devra
 être adoptée dans les deux ans dès l’entrée en vigueur de la présente
 Constitution.
-3bis.12
+3bis.14
 La législation d’application requise par l’art. 129 Cst-VD doit être
 édictée au plus tard à l’échéance du délai prévu par l’art. 130 de la loi
 du 17 juin 2005 sur le Tribunal fédéral pour l’adaptation des dispositions cantonales en matière civile et pénale.
@@ -2748,22 +2740,25 @@ Dans les dix ans dès l’entrée en vigueur de la présente Constitution, le
 Conseil d’Etat proposera un nouveau découpage administratif du
 Canton en vue de la réduction du nombre de districts, en tenant compte des besoins de la population et des facilités de communication. Le
 nombre de districts sera de huit à douze.
-6. ad art. 165
-Aussi longtemps que la nouvelle loi sur les finances n’est pas en vigueur les al. 2 à 4 de l’art. 48 de la Constitution du 1er mars 1885
-s’appliquent.
 
-12
+13
+14
 
-Accepté en votation populaire du 21 oct. 2007. Garantie de l’Ass. féd. du 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 3 5361
+Accepté en votation populaire du 27 nov. 2005, en vigueur depuis le 27 nov. 2005.
+Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 5 581).
+Accepté en votation populaire du 21 oct. 2007, en vigueur depuis le 21 oct. 2007. Garantie
+de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 3 5361
 
 41
 
 Constitutions cantonales
 
 131.231
-7. ad art. 166
+6. ad art. 165
 
+Aussi longtemps que la nouvelle loi sur les finances n’est pas en vigueur les al. 2 à 4 de l’art. 48 de la Constitution du 1er mars 1885
+s’appliquent.
+7. ad art. 166
 Parallèlement à la création de la Cour des comptes, le mandat et les
 compétences du Contrôle cantonal des finances (CCF) doivent être
 adaptés.
