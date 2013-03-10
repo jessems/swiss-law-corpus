@@ -4,8 +4,8 @@ sr: "131.217"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga"
 title: "Verfassung des Kantons Glarus, vom 1. Mai 1988"
 lang: "de"
-version: "2011-09-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga/20110929/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-3_730_706_654_fga-20110929-de-pdf-a.pdf"
+version: "2013-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga/20130311/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-3_730_706_654_fga-20130311-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Glarus
 
 131.217
 
-vom 1. Mai 1988 (Stand am 29. September 2011)
+vom 1. Mai 1988 (Stand am 11. März 2013)1
 
 Präambel
 Das Volk des Landes Glarus,
@@ -28,7 +28,7 @@ Art. 1
 1 Der Kanton Glarus ist ein Stand der Schweizerischen Eidgenossenschaft.
 2 Die Staatsgewalt beruht im Volk. Es übt diese unmittelbar an der Landsgemeinde,
 
-an der Gemeindeversammlung und an der Urne, mittelbar durch die von ihm gewählten Behörden und Angestellten aus.1
+an der Gemeindeversammlung und an der Urne, mittelbar durch die von ihm gewählten Behörden und Angestellten aus.2
 3 Die Verfassung und die gesamte übrige Rechtsordnung des Kantons unterstehen
 
 dem Bundesrecht.
@@ -44,12 +44,12 @@ Geltung der Grundrechte
 
 zes eingeschränkt werden. Vorbehalten bleiben Fälle ernster, unmittelbarer und
 offensichtlicher Gefahr.
-
-Angenommen an der Landsgemeinde vom 1. Mai 1988. Gewährleistungsbeschluss
-vom 4. Dez. 1989 (BBl 1989 III 1723 730).
+Angenommen an der Landsgemeinde vom 1. Mai 1988, in Kraft seit 1. Mai 1988. Gewährleistungsbeschluss vom 4. Dez. 1989 (BBl 1989 III 1723 730).
 1
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten
+im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
+2
+Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
 
 1
 
@@ -198,12 +198,12 @@ Staatshaftung
 
 Schaden, den ihre Behördenmitglieder, Angestellten und Lehrpersonen oder andere
 im öffentlichen Auftrag tätige Personen durch eine Amtshandlung rechtswidrig
-verursacht haben.2
+verursacht haben.3
 2 Sie können auf die Verantwortlichen nach Gesetz Rückgriff nehmen.
 3 Die Gesetzgebung kann die Haftung des Staates auf weitere Fälle ausdehnen. Sie
 
 kann für bestimmte Tätigkeiten im öffentlichen Auftrag die persönliche Haftung
-nach Bundeszivilrecht vorsehen.3
+nach Bundeszivilrecht vorsehen.4
 Art. 19
 
 Rückwirkungsverbot
@@ -215,11 +215,11 @@ Art. 20
 1 Das Kantonsbürgerrecht begründet alle Rechte und Pflichten eines Bürgers des
 
 Bundes, des Kantons und der Gemeinde.
-2 Das Kantonsbürgerrecht ist mit dem Gemeindebürgerrecht untrennbar verbunden.4
-3 …5
+2 Das Kantonsbürgerrecht ist mit dem Gemeindebürgerrecht untrennbar verbunden.5
+3 …6
 4 Das Gesetz regelt Erwerb und Verlust des Kantons- und des Gemeindebürger-
 
-rechts.6
+rechts.7
 
 Vierter Abschnitt: Bürgerpflichten
 Art. 21
@@ -230,24 +230,24 @@ und der Gemeinden auferlegt.
 
 den geheimen Wahlen und Abstimmungen ist Bürgerpflicht.
 
-2
 3
 4
 5
 6
+7
 
 4
 
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
-12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
-Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
-18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
-Aufgehoben an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
-18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
-Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
-18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
+Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002.
+Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 1. Jan. 2008.
+Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
+Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
+Aufgehoben an der Landsgemeinde vom 7. Mai 2006, mit Wirkung seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
+Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
 
 131.217
 
@@ -310,7 +310,7 @@ Kantonsverfassungen
 
 2 Die öffentliche Sozialhilfe soll die persönliche Verantwortung und Selbsthilfe stär-
 
-ken.7
+ken.8
 3 Der Kanton übt im Rahmen des Bundesrechts die Aufsicht über das Sozialwesen
 
 aus.
@@ -333,14 +333,14 @@ und den Schutz der Arbeitnehmer erlassen.
 3 Der Kanton und die Gemeinden können Massnahmen zur Arbeitsbeschaffung tref-
 
 fen.
-Art. 298
+Art. 299
 
 Sozialhilfe und Vormundschaftswesen
 
 1 Die öffentliche Sozialhilfe und das Vormundschaftswesen sind Sache des Kantons.
 
 Die Gemeinden unterstützen den Kanton in der Wahrnehmung dieser Aufgaben,
-soweit dies für eine wirksame und kostengünstige Erfüllung dieser Aufgaben erforderlich ist.9
+soweit dies für eine wirksame und kostengünstige Erfüllung dieser Aufgaben erforderlich ist.10
 2 Das
 
 Gesetz regelt die Aufsicht des Kantons über Sozialhilfeeinrichtungen, im
@@ -357,18 +357,18 @@ Wohnbauförderung
 Der Kanton kann den Wohnungsbau fördern oder Mietzinserleichterungen gewähren, sei es selbständig, in Ergänzung des Bundesrechts oder zusammen mit den
 Gemeinden oder Dritten.
 
-7
 8
 9
+10
 
 6
 
-Angenommen an der Landsgemeinde vom 7. Mai 1995. Gewährleistungsbeschluss vom
-16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 3, I 1301).
-Angenommen an der Landsgemeinde vom 7. Mai 1995. Gewährleistungsbeschluss vom
-16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 3, I 1301).
-Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
-18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
+Angenommen an der Landsgemeinde vom 7. Mai 1995, in Kraft seit 1. Jan. 1996.
+Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 3, I 1301).
+Angenommen an der Landsgemeinde vom 7. Mai 1995, in Kraft seit 1. Jan. 1996.
+Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 3, I 1301).
+Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2008.
+Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
 
 131.217
 
@@ -393,12 +393,12 @@ Spitäler und Heime
 
 1 Der Kanton gewährleistet den Betrieb eines Spitals mit Standort im Kanton Glarus
 
-(Kantonsspital). Das Gesetz regelt die vom Kantonsspital zu erbringenden Leistungen und die Rechtsform.10
-2 Die Gemeinden sorgen für die stationäre Altersbetreuung.11
+(Kantonsspital). Das Gesetz regelt die vom Kantonsspital zu erbringenden Leistungen und die Rechtsform.11
+2 Die Gemeinden sorgen für die stationäre Altersbetreuung.12
 3 Sie können Alters- und Pflegeheime führen oder deren Führung an Dritte übertra-
 
-gen.12
-4 Das Gesetz regelt die Aufsicht.13
+gen.13
+4 Das Gesetz regelt die Aufsicht.14
 
 Fünfter Abschnitt: Schutz der Familie
 Art. 34
@@ -413,19 +413,19 @@ Schulpflicht
 2 Jedermann soll die öffentlichen Schulen ohne Beeinträchtigung seiner Glaubens-
 
 und Gewissensfreiheit besuchen können.
-10
 11
 12
 13
+14
 
-Angenommen an der Landsgemeinde vom 3. Mai 2009. Gewährleistungsbeschluss vom
-8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1 2153).
-Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
-12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
-Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
-12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
-Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
-12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
+Angenommen an der Landsgemeinde vom 3. Mai 2009, in Kraft seit 3. Mai 2009.
+Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1 2153).
+Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 1. Jan. 2008.
+Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
+Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 1. Jan. 2008.
+Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
+Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 1. Jan. 2008.
+Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
 
 7
 
@@ -466,13 +466,13 @@ b.
 
 er führt und fördert Berufsschulen und Fortbildungskurse;
 
-c.14 er fördert den ausserschulischen Musikunterricht.
+c.15 er fördert den ausserschulischen Musikunterricht.
 4 Der Kanton kann Aufgaben der Berufsbildung privaten Unternehmen, Wirtschafts-
 
 und Berufsverbänden oder andern Organisationen übertragen.
 5 Er erleichtert die Ausbildung durch Stipendien und soziale Massnahmen.
 
-Art. 3815
+Art. 3816
 Kinderhorte
 Der Kanton regelt die Führung der Kinderhorte.
 Art. 39
@@ -482,23 +482,23 @@ Sonderschulen und Erziehungsheime
 1 Geistig und körperlich behinderte Kinder erhalten unentgeltlich eine angemessene
 
 Erziehung und Ausbildung.
-2 Der Kanton unterstützt oder führt Sonderschulen und Erziehungsheime.16
+2 Der Kanton unterstützt oder führt Sonderschulen und Erziehungsheime.17
 3 Das Gesetz regelt die Aufsicht des Kantons über die Sonderschulen und Erzie-
 
 hungsheime.
 
-14
 15
 16
+17
 
 8
 
-Angenommen an der Landsgemeinde vom 3. Mai 2009. Gewährleistungsbeschluss vom
-8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1 2153).
-Angenommen an der Landsgemeinde vom 3. Mai 2009. Gewährleistungsbeschluss vom
-8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1 2153).
-Angenommen an der Landsgemeinde vom 3. Mai 2009. Gewährleistungsbeschluss vom
-8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1 2153).
+Angenommen an der Landsgemeinde vom 3. Mai 2009, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1 2153).
+Angenommen an der Landsgemeinde vom 3. Mai 2009, in Kraft seit 1. Aug. 2011.
+Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1 2153).
+Angenommen an der Landsgemeinde vom 3. Mai 2009, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1 2153).
 
 131.217
 
@@ -635,12 +635,12 @@ müssen ihren Haushalt nach den Grundsätzen der Gesetzmässigkeit, des Haushalt
 Glarus
 
 ursacherprinzips, der Vorteilsabgeltung, der Wirkungsorientierung, der Zielorientierung und des Verbots der Zweckbindung von Hauptsteuern, unter Vorbehalt der
-kantonalen Bausteuer, führen.17
+kantonalen Bausteuer, führen.18
 2 Das Gesetz bestimmt die Einzelheiten der Ausgabenbefugnisse.
 3 Es regelt Umfang und Durchführung von Finanzkontrollen durch unabhängige
 
-Organe.18
-4 Der Kanton und die Gemeinden erstellen Finanzplanungen.19
+Organe.19
+4 Der Kanton und die Gemeinden erstellen Finanzplanungen.20
 
 Art. 53
 
@@ -667,7 +667,7 @@ jedem Fall die finanziellen Auswirkungen beurteilen und, wenn erforderlich, zus�
 
 2 Sie müssen die entsprechenden Angaben und Anträge in die Vorlagen aufnehmen.
 
-Art. 5520
+Art. 5521
 
 Kantons- und Gemeindeleistungen an die Aufgabenerfüllung
 
@@ -677,7 +677,7 @@ Abgeltungen und zweckgebundene Finanzhilfen aus.
 2 Die Gemeinden können nach Gesetz zu geldwerten Leistungen an die Erfüllung
 
 gemeinsamer Aufgaben des Kantons und der Gemeinden verpflichtet werden.
-Art. 55a21
+Art. 55a22
 
 Finanzausgleich
 
@@ -685,22 +685,22 @@ Der Finanzausgleich besteht aus dem Ressourcen- und dem Lastenausgleich. Den
 Ressourcenausgleich finanzieren die Gemeinden, der Lastenausgleich wird vom
 Kanton finanziert. Das Gesetz regelt das Nähere.
 
-17
 18
 19
 20
 21
+22
 
-Angenommen an der Landsgemeinde vom 3. Mai 2009. Gewährleistungsbeschluss vom
-8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1 2153).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
-18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
-Angenommen an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
-Angenommen an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Angenommen an der Landsgemeinde vom 3. Mai 2009, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1 2153).
+Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
+Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
 
 11
 
@@ -716,7 +716,7 @@ Voraussetzungen des Stimmrechts
 
 1 Alle Schweizer sind im Kanton und in der Gemeinde stimmberechtigt, wenn sie
 
-hier wohnhaft sind und das 16. Altersjahr zurückgelegt haben.22
+hier wohnhaft sind und das 16. Altersjahr zurückgelegt haben.23
 2 Ausgeschlossen vom Stimmrecht ist, wer wegen Geisteskrankheit oder Geistes-
 
 schwäche entmündigt ist.
@@ -729,7 +729,7 @@ Inhalt des Stimmrechts
 
 1 Auf kantonaler Ebene hat jeder Stimmberechtigte das Recht:
 
-a.23 an der Landsgemeinde oder an der Urne zu wählen und, ab zurückgelegtem
+a.24 an der Landsgemeinde oder an der Urne zu wählen und, ab zurückgelegtem
 18. Altersjahr, gewählt zu werden;
 b.
 
@@ -747,7 +747,7 @@ der angrenzenden Kantone abzustimmen.
 
 2 Auf Gemeindeebene hat jeder Stimmberechtigte das Recht:
 
-a.24 an der Gemeindeversammlung oder an der Urne zu wählen und, ab zurückgelegtem 18. Altersjahr, gewählt zu werden;
+a.25 an der Gemeindeversammlung oder an der Urne zu wählen und, ab zurückgelegtem 18. Altersjahr, gewählt zu werden;
 b.
 
 Anträge zuhanden der Gemeindeversammlung zu stellen;
@@ -764,23 +764,23 @@ Memorialsanträge
 1 Die Stimmberechtigten haben das Recht, zuhanden der Landsgemeinde selbständig
 
 oder gemeinsam mit andern Stimmberechtigten Memorialsanträge zu stellen. Dieses
-Recht steht auch den Gemeinden und ihren Vorsteherschaften zu.25
+Recht steht auch den Gemeinden und ihren Vorsteherschaften zu.26
 
-22
 23
 24
 25
+26
 
 12
 
-Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
-12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
-Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
-12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
-Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
-12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
-Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
-12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
+Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 6. Mai 2007.
+Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
+Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 6. Mai 2007.
+Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
+Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 6. Mai 2007.
+Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
+Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 6. Mai 2007.
+Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
 
 131.217
 
@@ -812,7 +812,7 @@ lungnahme zu ihrer rechtlichen Zulässigkeit innert drei Monaten dem Landrat.
 
 Landrat entscheidet über die rechtliche Zulässigkeit der Anträge und beschliesst über deren Erheblichkeit; die zulässigen Anträge sind erheblich, wenn sie
 wenigstens zehn Stimmen auf sich vereinigen. Gegen die Entscheide des Landrates
-über die rechtliche Zulässigkeit besteht kein kantonales Rechtsmittel.26
+über die rechtliche Zulässigkeit besteht kein kantonales Rechtsmittel.27
 
 3 Der Landrat legt die Memorialsanträge nach dem Beschluss über die Erheblichkeit
 
@@ -838,10 +838,10 @@ Stellung der Landsgemeinde
 Die Landsgemeinde ist die Versammlung der stimmberechtigten Landeseinwohner.
 Sie ist das oberste Organ des Kantons.
 
-26
+27
 
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2009.
+Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
 
 13
 
@@ -955,30 +955,30 @@ Wahlbefugnisse
 
 Die Landsgemeinde ist zuständig für:
 
-27
 28
+29
 
 a.
 
 die Wahl des Landammanns und des Landesstatthalters;
 
-b.27
+b.28
 
 die Wahl der Gerichtspräsidenten und der weiteren Richter;
 
 c.
 
-…28.
+…29.
 
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Aufgehoben an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Aufgehoben an der Landsgemeinde vom 2. Mai 2010, mit Wirkung seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
 
 15
 
 131.217
-Art. 6929
+Art. 6930
 
 Kantonsverfassungen
 
@@ -1041,12 +1041,12 @@ Ständerat
 Die Stimmberechtigten wählen die beiden Mitglieder des Ständerates an der Urne
 nach dem Mehrheitswahlverfahren.
 
-29
+30
 
 16
 
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002.
+Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
 
 131.217
 
@@ -1059,13 +1059,13 @@ Gewaltentrennung
 
 Die gesetzgebende, die vollziehende und die richterliche Gewalt sind dem Grundsatz
 nach getrennt.
-Art. 7430
+Art. 7431
 
 Wählbarkeit
 
 1 Alle Stimmberechtigten ab zurückgelegtem 18. Altersjahr sind wählbar als Land-
 
-rat, Regierungsrat oder Richter, als Ständerat oder als Mitglied der weiteren Behörden des Kantons und der Gemeinden.31
+rat, Regierungsrat oder Richter, als Ständerat oder als Mitglied der weiteren Behörden des Kantons und der Gemeinden.32
 2 Das Gesetz kann für bestimmte Behörden zusätzliche Wählbarkeitsvoraussetzun-
 
 gen vorsehen.
@@ -1078,43 +1078,43 @@ Unvereinbarkeiten
 
 1 Die Mitglieder des Regierungsrates, der Gerichte sowie die im Gesetz bezeichne-
 
-ten kantonalen Angestellten können dem Landrat nicht angehören.32
+ten kantonalen Angestellten können dem Landrat nicht angehören.33
 2 Die Mitglieder des Regierungsrates können kein Richteramt ausüben. Sie dürfen
 
 zudem weder einer Gemeindebehörde noch den eidgenössischen Räten angehören
 und nicht Angestellte oder Lehrpersonen des Kantons oder einer Gemeinde sein.
 Das Gesetz regelt die Unvereinbarkeit des Regierungsamtes mit anderweitigen
-Nebenbeschäftigungen.33
+Nebenbeschäftigungen.34
 3 Die Mitglieder des Verwaltungsgerichtes können weder einer andern Kantonsbe-
 
-hörde angehören noch Angestellte des Kantons sein. Sie dürfen zudem keiner Gemeindebehörde angehören.34
+hörde angehören noch Angestellte des Kantons sein. Sie dürfen zudem keiner Gemeindebehörde angehören.35
 4 Die Mitglieder von Verwaltungskommissionen dürfen nicht Angestellte des Kan-
 
 tons sein. Durch Gesetz können für die einzelnen Rekurskommissionen weitere
-Unvereinbarkeiten festgelegt werden.35
+Unvereinbarkeiten festgelegt werden.36
 5 Das Gesetz bestimmt, welche Tätigkeiten mit den Aufgaben einer Gerichts- oder
 
 Strafverfolgungsbehörde unvereinbar sind.
 
-30
 31
 32
 33
 34
 35
+36
 
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
-12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 6. Mai 2007.
+Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
+Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002.
+Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
 
 17
 
@@ -1127,7 +1127,7 @@ Verwandtenausschluss
 
 1 Eltern und Kinder, Geschwister, Ehegatten, eingetragene Partnerinnen oder Part-
 
-ner, Grosseltern und Enkelkinder, Schwäger und Schwägerinnen sowie Schwiegereltern und Schwiegerkinder können nicht der gleichen Kantons- oder Gemeindebehörde angehören.36
+ner, Grosseltern und Enkelkinder, Schwäger und Schwägerinnen sowie Schwiegereltern und Schwiegerkinder können nicht der gleichen Kantons- oder Gemeindebehörde angehören.37
 2 Diese Vorschrift gilt nicht für den Landrat.
 
 Art. 77
@@ -1139,7 +1139,7 @@ Ausstand
 esse haben, müssen bei der Beschlussfassung in den Ausstand treten.
 2 Weitergehende gesetzliche Vorschriften bleiben vorbehalten.
 
-Art. 7837
+Art. 7838
 
 Amtsdauer und Wiederwahl
 
@@ -1150,7 +1150,7 @@ Angestellten des Kantons und der Gemeinden beträgt vier Jahre.
 
 Landrat beginnt sie mit der konstituierenden Sitzung und für die Mitglieder des
 Regierungsrates an der Landsgemeinde. Die Amtsdauer der Ständeräte beginnt mit
-der konstituierenden Sitzung nach der Gesamterneuerung des Nationalrates.38
+der konstituierenden Sitzung nach der Gesamterneuerung des Nationalrates.39
 3 Nach Ablauf der Amtsdauer ist die Wiederwahl zulässig.
 4 Vorbehalten bleiben die Vorschriften für den Landammann, den Landesstatthalter
 
@@ -1158,7 +1158,7 @@ sowie den Präsidenten und Vizepräsidenten des Landrates.
 5 Die Mitglieder des Regierungsrates, die beiden Ständeräte sowie die Gerichtsprä-
 
 sidenten und weiteren Richter, die das 65. Altersjahr vollendet haben, scheiden auf
-die darauffolgende Landsgemeinde bzw. auf Ende Juni aus ihrem Amte aus.39
+die darauffolgende Landsgemeinde bzw. auf Ende Juni aus ihrem Amte aus.40
 Art. 79
 
 Beschlussfähigkeit
@@ -1168,21 +1168,21 @@ Beschlussfähigkeit
 mindestens aber drei Mitglieder, anwesend sind.
 2 Strengere gesetzliche Vorschriften bleiben vorbehalten.
 
-36
 37
 38
 39
+40
 
 18
 
-Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
-18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
-Angenommen an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2007.
+Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
+Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
 
 131.217
 
@@ -1214,7 +1214,7 @@ Art. 82
 
 Stellung und Aufgabe des Landrates
 
-1 Der Landrat ist das Parlament des Kantons. Er zählt 60 Mitglieder.40
+1 Der Landrat ist das Parlament des Kantons. Er zählt 60 Mitglieder.41
 2 Er ist die oberste Aufsichtsbehörde des Kantons über Regierung, Verwaltung und
 
 Gerichte.
@@ -1224,7 +1224,7 @@ Landsgemeinde vor.
 4 Er erlässt Verordnungen, Verwaltungs- und Finanzbeschlüsse und entscheidet über
 
 grundlegende oder allgemeinverbindliche Planungen.
-Art. 8341
+Art. 8342
 
 Landratsbüro
 
@@ -1239,12 +1239,12 @@ Kommissionen und Fraktionen
 aufsicht oder für besondere Untersuchungen Kommissionen bilden.
 2 Die Mitglieder des Landrates können sich zu Fraktionen zusammenschliessen.
 
-40
 41
+42
 
-Angenommen an der Landsgemeinde vom 4. Mai 2008.
-Angenommen an der Landsgemeinde vom 1. Mai 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 1 2813).
+Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 1, 2012 8513).
+Angenommen an der Landsgemeinde vom 1. Mai 2005, in Kraft seit 1. Mai 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 1 2813).
 
 19
 
@@ -1262,12 +1262,12 @@ Sitzungen
 der anwesenden Mitglieder es in geheimer Abstimmung beschliessen.
 Art. 86
 
-Landratsverordnung42
+Landratsverordnung43
 
 1 Der Landrat regelt durch Verordnung seine Organisation, seine Sitzungen, das
 
 Verhandlungsverfahren, die Wahl und Organisation der Kommissionen sowie die
-Rechte und Pflichten der Landratsmitglieder.43
+Rechte und Pflichten der Landratsmitglieder.44
 2 Verfassungsänderungen,
 
 Gesetze und Verordnungen unterliegen einer zweiten
@@ -1275,50 +1275,50 @@ Gesetze und Verordnungen unterliegen einer zweiten
 Lesung.
 3 Die Landräte verhandeln und stimmen ohne Instruktion.
 
-Art. 86a44
+Art. 86a45
 
 Informationsrechte
 
 1 Jedes Mitglied des Landrates kann für seine parlamentarischen Aufgaben von den
 
 Departementen, der Staatskanzlei und den übrigen Trägern von Verwaltungsaufgaben sowie von den Gerichten Auskünfte über Rechts- oder Sachfragen, die nicht
-dem Amtsgeheimnis unterliegen, erhalten.45
+dem Amtsgeheimnis unterliegen, erhalten.46
 2 Die Kommissionen des Landrates erhalten Auskunft oder Akteneinsicht, soweit sie
 
 diese zur Erfüllung ihrer Aufgaben benötigen. In begründeten Fällen kann der Regierungsrat einzelne seiner Mitglieder, kantonale Angestellte oder kantonale Lehrpersonen vom Amtsgeheimnis entbinden. Ebenso kann in begründeten Fällen die
 Verwaltungskommission der Gerichte einzelne Mitglieder oder Angestellte eines
-Gerichts in Fragen der Gerichtsverwaltung vom Amtsgeheimnis entbinden.46
+Gerichts in Fragen der Gerichtsverwaltung vom Amtsgeheimnis entbinden.47
 3 Setzt der Landrat zur Klärung von Vorkommnissen von grosser Tragweite eine
 
 Untersuchungskommission ein, so kann diese vom Regierungsrat, in Fragen der
 Gerichtsverwaltung von den Gerichten oder in Fragen der Zusammenarbeit von
 Kanton und Gemeinden von den Gemeindebehörden sämtliche notwendigen Informationen einholen. Die Mitglieder von Behörden sowie die Angestellten und Lehrpersonen des Kantons und der Gemeinden müssen auch über Wahrnehmungen, die
 
-42
 43
 44
 45
 46
+47
 
 20
 
-Angenommen an der Landsgemeinde vom 1. Mai 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 1 2813).
-Angenommen an der Landsgemeinde vom 1. Mai 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 1 2813).
-Angenommen an der Landsgemeinde vom 1. Mai 1994. Gewährleistungsbeschluss vom
-12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 1 I 969).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 1. Mai 2005, in Kraft seit 1. Mai 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 1 2813).
+Angenommen an der Landsgemeinde vom 1. Mai 2005, in Kraft seit 1. Mai 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 1 2813).
+Angenommen an der Landsgemeinde vom 1. Mai 1994, in Kraft seit 1. Juli 1994.
+Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 1 I 969).
+Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002.
+Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
 
 131.217
 
 Glarus
 
 dem Amtsgeheimnis unterliegen, Auskunft erteilen. Private Personen können nach
-Massgabe des Gesetzes über die Verwaltungsrechtspflege befragt werden.47
+Massgabe des Gesetzes über die Verwaltungsrechtspflege befragt werden.48
 Art. 87
 
 Mitwirkung des Regierungsrates
@@ -1331,20 +1331,20 @@ Wahlbefugnisse
 
 1 Der Landrat wählt die Behörden- und Kommissionsmitglieder und die kantonalen
 
-Angestellten, soweit die Gesetzgebung es vorsieht; ferner ernennt er die Kommandanten der kantonalen Bataillone.48
+Angestellten, soweit die Gesetzgebung es vorsieht; ferner ernennt er die Kommandanten der kantonalen Bataillone.49
 2 Er ist im Weitern zuständig für die Wahl der Staatsanwälte und der Jugendanwälte
 
-sowie der amtlichen Verteidiger. Sodann bezeichnet er den Ersten Staatsanwalt.49
-Art. 8950
+sowie der amtlichen Verteidiger. Sodann bezeichnet er den Ersten Staatsanwalt.50
+Art. 8951
 
 Rechtsetzung
 
 Der Landrat ist zuständig für:
 
-47
 48
 49
 50
+51
 
 a.
 
@@ -1373,14 +1373,14 @@ f.
 eine Rechtsetzung in dringlichen Fällen anstelle der Landsgemeinde; solche
 Erlasse gelten bis zur nächsten ordentlichen Landsgemeinde.
 
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-Angenommen an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002.
+Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002.
+Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002.
+Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
 
 21
 
@@ -1396,7 +1396,7 @@ a.
 
 die Festsetzung des Voranschlags, die Prüfung und Abnahme der Staatsrechnung und die Genehmigung des Finanzplans;
 
-b.51 Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die 1 Million Franken und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die 200 000 Franken im Jahr
+b.52 Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die 1 Million Franken und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die 200 000 Franken im Jahr
 nicht übersteigen;
 c.
 
@@ -1434,12 +1434,12 @@ e.
 
 die Erteilung von Konzessionen, soweit das Gesetz nichts anderes vorsieht;
 
-f.52 die Festlegung der Besoldungen und Taggelder sowie der Leistungen der
+f.53 die Festlegung der Besoldungen und Taggelder sowie der Leistungen der
 Sozialversicherungen für die Behördenmitglieder und Angestellten des Kantons sowie für die Lehrpersonen des Kantons und der Gemeinden;
 
-51
 52
 53
+54
 
 22
 
@@ -1459,14 +1459,14 @@ im Kanton gestört ist oder Gefahr von aussen droht;
 
 k.
 
-…53.
+…54.
 
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-Aufgehoben an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002.
+Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002.
+Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Aufgehoben an der Landsgemeinde vom 3. Mai 2009, mit Wirkung seit 1. Jan. 2010.
+Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1 2153).
 
 131.217
 
@@ -1500,7 +1500,7 @@ näher umschrieben wird.
 
 Zweiter Abschnitt: Regierungsrat und kantonale Verwaltung
 Erster Unterabschnitt: Regierungsrat
-Art. 9454
+Art. 9455
 
 Stellung und Aufgabe des Regierungsrates
 
@@ -1516,7 +1516,7 @@ der Landsgemeinde und des Landrates.
 Rechtsetzung mit, ist beim Vollzug der Gesetze und in der Verwaltungsrechtspflege
 tätig, beaufsichtigt nach Gesetz die Gemeinden und die anderen Träger öffentlicher
 Aufgaben und sorgt für die Verbindung der Behörden mit der Öffentlichkeit.
-Art. 9555
+Art. 9556
 
 Kollegial- und Departementalsystem
 
@@ -1526,13 +1526,13 @@ Kollegial- und Departementalsystem
 zugewiesen.
 3 Das Gesetz regelt die Organisation des Regierungsrates in den Grundzügen.
 
-54
 55
+56
 
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
 
 23
 
@@ -1549,7 +1549,7 @@ Regierungsrates.
 2 Er leitet die Planung, Koordination und Information im Regierungsrat.
 3 Der Landesstatthalter ist der Stellvertreter des Landammanns.
 
-Art. 9756
+Art. 9757
 
 Wahl des Landammanns und des Landesstatthalters
 
@@ -1561,7 +1561,7 @@ beginnt mit der Landsgemeinde.
 3 Der abtretende Landammann ist für die folgenden zwei Jahre weder als Landam-
 
 mann noch als Landesstatthalter, der abtretende Landesstatthalter nur als Landammann wählbar.
-Art. 9857
+Art. 9858
 
 Wahlbefugnisse
 
@@ -1579,11 +1579,11 @@ a.
 den Entwurf von Erlassen und Beschlüssen zuhanden des Landrates und der
 Landsgemeinde und die Durchführung von Vernehmlassungen hiezu;
 
-b.58 den Erlass von Vollzugs- und Verwaltungsverordnungen sowie von Verordnungen aufgrund von Ermächtigungen der Landsgemeinde oder des Landrates;
+b.59 den Erlass von Vollzugs- und Verwaltungsverordnungen sowie von Verordnungen aufgrund von Ermächtigungen der Landsgemeinde oder des Landrates;
 
-56
 57
 58
+59
 
 24
 
@@ -1596,12 +1596,12 @@ d.
 Verordnungen und Verfügungen in Notlagen und andern fällen zeitlicher
 Dringlichkeiten, insbesondere zur raschen Einführung von Bundesrecht; diese Erlasse sind sobald als möglich dem Landrat oder der nächsten Landsgemeinde vorzulegen.
 
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002.
+Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002.
+Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
 
 131.217
 
@@ -1617,7 +1617,7 @@ a.
 der Entwurf des Voranschlags, die Führung der Staatsrechnung sowie die
 Aufstellung des Finanzplans;
 
-b.59 Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die 200 000 Franken, und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die 40 000 Franken im Jahr
+b.60 Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die 200 000 Franken, und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die 40 000 Franken im Jahr
 nicht übersteigen;
 c.
 
@@ -1637,19 +1637,19 @@ Art. 101
 Sachbefugnisse
 
 Dem Regierungsrat obliegt es:
-a.60 Verfassung, Gesetze, Verordnungen und Verträge zu vollziehen, soweit dafür nicht andere Organe zuständig sind;
-b.61 Beschlüsse, Entscheide und Urteile anderer kantonaler Behörden zu vollstrecken, soweit dafür nicht andere Organe zuständig sind;
+a.61 Verfassung, Gesetze, Verordnungen und Verträge zu vollziehen, soweit dafür nicht andere Organe zuständig sind;
+b.62 Beschlüsse, Entscheide und Urteile anderer kantonaler Behörden zu vollstrecken, soweit dafür nicht andere Organe zuständig sind;
 
-59
 60
 61
 62
+63
 
 c.
 
 die kantonalen öffentlichen Dienste zu leiten und zu beaufsichtigen;
 
-d.62
+d.63
 
 über Verwaltungsbeschwerden zu entscheiden, soweit die Gesetzgebung es
 vorsieht;
@@ -1671,14 +1671,14 @@ h.
 
 über Begnadigungsgesuche zu entscheiden, soweit nicht der Landrat zuständig ist.
 
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002.
+Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
 
 25
 
@@ -1697,7 +1697,7 @@ Beachtung der Rechtmässigkeit, Wirksamkeit und Wirtschaftlichkeit.
 2 Das Gesetz regelt die Grundzüge der Verwaltungsorganisation sowie das Verwal-
 
 tungsverfahren und das Verwaltungsbeschwerdeverfahren.
-Art. 10363
+Art. 10364
 
 Organisation
 
@@ -1714,7 +1714,7 @@ Durch Gesetz oder Verordnung können ihnen Geschäfte zur selbständigen Erledig
 4 Durch Gesetz können Verwaltungsaufgaben auf Organisationen und Personen des
 
 öffentlichen oder privaten Rechts übertragen werden. Dabei müssen der Rechtsschutz und die Aufsicht des Kantons sichergestellt sein.
-Art. 10464
+Art. 10465
 
 Kommissionen
 
@@ -1725,7 +1725,7 @@ onen eingesetzt werden, die den Regierungsrat oder die Departemente bei der Vorb
 
 oder Aufsichtsbefugnisse können einer Kommission nur durch
 Gesetz oder landrätliche Verordnung übertragen werden.
-Art. 10565
+Art. 10566
 
 Dienstrecht
 
@@ -1736,25 +1736,25 @@ stellten des Kantons sowie der Lehrpersonen des Kantons und der Gemeinden.
 
 kantonalen Angestellten sowie für die Lehrpersonen.
 
-63
 64
 65
+66
 
 26
 
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002.
+Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
 
 131.217
 
 Glarus
 
-Dritter Abschnitt: Rechtspflege66
-Erster Unterabschnitt: Gerichte67
+Dritter Abschnitt: Rechtspflege67
+Erster Unterabschnitt: Gerichte68
 Art. 106
 
 Richterliche Unabhängigkeit
@@ -1763,7 +1763,7 @@ Richterliche Unabhängigkeit
 2 Sie dürfen Erlasse nicht anwenden, die Bundesrecht oder kantonalen Verfassungs-
 
 und Gesetzesrecht widersprechen.
-Art. 10768
+Art. 10769
 Art. 108
 
 Kantonsgericht
@@ -1782,16 +1782,16 @@ die Strafkammer, bestehend aus dem Präsidenten und vier Mitgliedern;
 c.
 
 die Strafgerichtskommission, bestehend aus dem Präsidenten sowie zwei
-Mitgliedern der Strafkammer.69
+Mitgliedern der Strafkammer.70
 
 2 Das Kantonsgericht hat zwei vollamtliche Präsidenten, die als Vorsitzende der
 
 Kammern und der Strafgerichtskommission sowie als Einzelrichter amten.
 3 Die Präsidenten und die Mitglieder des Kantonsgerichts amten in den vom Gesetz
 
-vorgesehenen Fällen als Einzelrichter.70
-Art. 10971
-Art. 11072
+vorgesehenen Fällen als Einzelrichter.71
+Art. 10972
+Art. 11073
 
 Obergericht
 
@@ -1800,28 +1800,28 @@ Obergericht
 Obergericht urteilt in Zivil-, Straf- und Jugendstrafsachen als letzte oder
 einzige kantonale Instanz.
 
-66
 67
 68
 69
 70
 71
 72
+73
 
-Angenommen an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
-Angenommen an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
-Aufgehoben an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
-Angenommen an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
-Angenommen an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
-Aufgehoben an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
-Angenommen an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Aufgehoben an der Landsgemeinde vom 2. Mai 2010, mit Wirkung seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Aufgehoben an der Landsgemeinde vom 2. Mai 2010, mit Wirkung seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
 
 27
 
@@ -1835,7 +1835,7 @@ regelt die Zusammensetzung der Spruchkörper.
 3 Der Obergerichtspräsident entscheidet in den vom Gesetz vorgesehenen Fällen als
 
 Einzelrichter.
-Art. 11173
+Art. 11174
 
 Verwaltungsgericht
 
@@ -1847,7 +1847,7 @@ sowie acht Richtern und bildet aus diesen zwei Kammern.
 2 Für besondere Verwaltungsstreitigkeiten können durch Gesetz verwaltungsunab-
 
 hängige Rekurskommissionen eingesetzt werden.
-Art. 11274
+Art. 11275
 
 Organisation und Verwaltung
 
@@ -1866,7 +1866,7 @@ das Verwaltungsgericht über die der Rekurskommissionen.
 
 des Verwaltungs- und des Kantonsgerichtes. Sie wählt und beaufsichtigt nach Gesetz die Angestellten der Gerichte.
 
-Zweiter Unterabschnitt:75 Strafverfolgung
+Zweiter Unterabschnitt:76 Strafverfolgung
 Art. 113
 
 Staats- und Jugendanwaltschaft
@@ -1885,18 +1885,18 @@ gendanwaltschaft sowie die Befugnis von Verwaltungsstellen und Gemeindebehörden
 Regierungsrat hat die Aufsicht über die Strafverfolgung, wobei konkrete
 Weisungen zu einzelnen Verfahren ausgeschlossen sind.
 
-73
 74
 75
+76
 
 28
 
-Angenommen an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
-Angenommen an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
-Angenommen an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
 
 131.217
 
@@ -1929,7 +1929,7 @@ für bestimmte Aufgaben Zweckverbände bilden.
 
 dürfen der Zustimmung der beteiligten Gemeinden und der Genehmigung des Regierungsrates. Bei interkantonalen Zweckverbänden kann der Regierungsrat die
 Genehmigung auch dann erteilen, wenn Änderungen von Gründungsvertrag und
-Organisationsstatut durch Mehrheitsbeschluss vorgesehen sind.76
+Organisationsstatut durch Mehrheitsbeschluss vorgesehen sind.77
 3 Aus
 
 wichtigen Gründen kann der Regierungsrat Zweckverbände errichten und
@@ -1949,20 +1949,20 @@ Zusammenarbeit
 
 die im gemeinsamen Interesse liegen, mit andern Gemeinden oder Zweckverbänden
 zusammen.
-3 …77
+3 …78
 
-76
 77
+78
 
-Angenommen an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
-Aufgehoben an der Landsgemeinde vom 6. Mai 2007. Gewährleistungsbeschluss vom
-12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
+Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 2. Mai 2010.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Aufgehoben an der Landsgemeinde vom 6. Mai 2007, mit Wirkung seit 1. Jan. 2008.
+Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2 1417).
 
 29
 
 131.217
-Art. 11878
+Art. 11879
 
 Kantonsverfassungen
 
@@ -1983,7 +1983,7 @@ Gemeindeautonomie
 noch der Kanton zuständig sind.
 2 Sie bestimmen, soweit Verfassung und Gesetz nichts anderes vorsehen, ihre Orga-
 
-nisation durch Erlass einer Gemeindeordnung selbst, wählen ihre Behörden, Angestellten und Lehrpersonen und erfüllen ihre Aufgaben nach eigenem Ermessen.79
+nisation durch Erlass einer Gemeindeordnung selbst, wählen ihre Behörden, Angestellten und Lehrpersonen und erfüllen ihre Aufgaben nach eigenem Ermessen.80
 Art. 120
 
 Aufsicht
@@ -2008,29 +2008,29 @@ Rechtsschutz
 1 Gegen letztinstanzliche Verfügungen, Beschlüsse und Erlasse von Organen der
 
 Gemeinden und Zweckverbände kann jeder, der ein eigenes schutzwürdiges Interesse hat, innert der gesetzlichen Frist beim Regierungsrat oder bei einem Departement Beschwerde erheben. Beide Parteien können den Beschwerdeentscheid nach
-Massgabe des Gesetzes an das Verwaltungsgericht weiterziehen.80
+Massgabe des Gesetzes an das Verwaltungsgericht weiterziehen.81
 2 In Wahl- und Abstimmungssachen ist jeder Stimmberechtigte unter Vorbehalt
 gesetzlicher Ausnahmen beschwerdeberechtigt.
 
-78
 79
 80
+81
 
 30
 
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
+Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002.
+Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
 
 131.217
 
 Glarus
 
-Zweiter Abschnitt: Arten von Gemeinden81
-Art. 12282
+Zweiter Abschnitt: Arten von Gemeinden82
+Art. 12283
 
 Einheitsgemeinde
 
@@ -2041,7 +2041,9 @@ Kanton noch die Kirchgemeinden zuständig sind (Einheitsgemeinden).
 3 Die Gemeinde besorgt insbesondere auch alle Schulangelegenheiten, soweit das
 
 Gesetz nichts anderes bestimmt.
-Art. 123–126a83
+Art. 123–12584
+Art. 12685
+Art. 126a86
 Art. 127
 
 Kirchgemeinde
@@ -2065,27 +2067,26 @@ Gemeindeorgane
 
 a.
 
-die Stimmberechtigten;
-
-b.84 die Vorsteherschaft;
-c.85 die Geschäftsprüfungskommission der Gemeinde respektive ein Rechnungsprüfungsorgan einer Kirchgemeinde.
-
-81
 82
 83
 84
 85
 
-Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
+86
+
+die Stimmberechtigten;
+
+Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
+Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
+Aufgehoben an der Landsgemeinde vom 7. Mai 2006, mit Wirkung seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
+Angenommen an der Landsgemeinde vom 4. Mai 2003. Gewährleistungsbeschluss vom
+10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 2, 2003 8087). Aufgehoben an der Landsgemeinde vom 7. Mai 2006, mit Wirkung seit 1. Jan. 2008. Gewährleistungsbeschluss vom
 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
-Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
-18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
-Aufgehoben an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
-18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Aufgehoben an der Landsgemeinde vom 7. Mai 2006, mit Wirkung seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
 
 31
 
@@ -2093,14 +2094,16 @@ Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
 
 Kantonsverfassungen
 
+b.87 die Vorsteherschaft;
+c.88 die Geschäftsprüfungskommission der Gemeinde respektive ein Rechnungsprüfungsorgan einer Kirchgemeinde.
 2 In
 
-der Gemeinde bildet der Gemeinderat die Vorsteherschaft, in der Kirchgemeinde der Kirchenrat.86
+der Gemeinde bildet der Gemeinderat die Vorsteherschaft, in der Kirchgemeinde der Kirchenrat.89
 
 3 Die Gemeinden können ein Gemeindeparlament einführen. Es umfasst mindestens
 
 20 Mitglieder und konstituiert sich im Rahmen von Gesetz und Gemeindeordnung
-selbst.87
+selbst.90
 Art. 129
 
 Antragsrecht
@@ -2109,7 +2112,7 @@ Antragsrecht
 
 Stimmberechtigte hat das Recht, der Vorsteherschaft jederzeit Anträge
 zuhanden der Stimmberechtigten einzureichen über Gegenstände, die in deren
-Zuständigkeit fallen.88
+Zuständigkeit fallen.91
 
 2 Das Gesetz regelt die Zulässigkeit, die Form und das Verfahren der Behandlung
 
@@ -2120,62 +2123,62 @@ Gemeindeversammlung, Urnenwahl und Urnenabstimmung
 
 1 Die Stimmberechtigten üben das Stimmrecht grundsätzlich an der Gemeindever-
 
-sammlung aus; diese tritt nach Bedarf, jährlich aber mindestens einmal, zusammen.89
+sammlung aus; diese tritt nach Bedarf, jährlich aber mindestens einmal, zusammen.92
 2 Eine ausserordentliche Gemeindeversammlung findet statt, wenn die Vorsteher-
 
 schaft es beschliesst, wenn es von der im Gesetz bezeichneten Anzahl Stimmberechtigten, unter Angabe der zu behandelnden Geschäfte verlangt wird oder wenn
-der Regierungsrat eine solche anordnet.90
+der Regierungsrat eine solche anordnet.93
 3 für bestimmte Angelegenheiten können Gesetz oder Gemeindeordnung die Urnen-
 
 wahl oder Urnenabstimmung vorsehen. Die Gemeindeversammlung kann ausnahmsweise auch in andern fällen die Urnenwahl oder die Urnenabstimmung beschliessen.
-4 Die Mitglieder des Gemeindeparlaments werden an der Urne nach dem Verhält-
 
-niswahlverfahren gewählt; das Gesetz regelt die Wahlkreise.91
-5 Der Gemeindepräsident sowie die Mitglieder des Gemeinderates werden an der
-
-Urne nach dem Mehrheitswahlverfahren gewählt.92
-
-86
 87
 88
 89
 90
 91
 92
+93
 
 32
 
-Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
-18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 1. Jan. 2008.
+Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
+Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 4. Mai 2008.
+Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
 
 131.217
 
 Glarus
 
+4 Die Mitglieder des Gemeindeparlaments werden an der Urne nach dem Verhält-
+
+niswahlverfahren gewählt; das Gesetz regelt die Wahlkreise.94
+5 Der Gemeindepräsident sowie die Mitglieder des Gemeinderates werden an der
+
+Urne nach dem Mehrheitswahlverfahren gewählt.95
 6 Das Gesetz legt die Zuständigkeiten und die Wahlverfahren für die übrigen Wah-
 
-len fest.93
+len fest.96
 Art. 131
 
 Befugnisse der Stimmberechtigten
 
 1 Die Stimmberechtigten sind insbesondere zuständig für:
 
-a.94 die Wahl des Präsidenten sowie der Mitglieder der Vorsteherschaft;
-b.95 die Wahl des Präsidenten sowie der Mitglieder der Geschäftsprüfungskommission oder die Wahl des Rechnungsprüfungsorgans;
-c.96 die Wahl der übrigen Gemeindebehörden, Kommissionen und Angestellten,
+a.97 die Wahl des Präsidenten sowie der Mitglieder der Vorsteherschaft;
+b.98 die Wahl des Präsidenten sowie der Mitglieder der Geschäftsprüfungskommission oder die Wahl des Rechnungsprüfungsorgans;
+c.99 die Wahl der übrigen Gemeindebehörden, Kommissionen und Angestellten,
 soweit diese nicht der Vorsteherschaft übertragen ist;
 d.
 
@@ -2189,11 +2192,8 @@ f.
 
 die Festsetzung des Voranschlags;
 
-g.97
-
-die Genehmigung der Gemeinderechnungen und der zugehörigen Berichte
+g.100 die Genehmigung der Gemeinderechnungen und der zugehörigen Berichte
 der Geschäftsprüfungskommission respektive des Rechnungsprüfungsorgans;
-
 h.
 
 Ausgabenbeschlüsse und Beschlüsse über Erwerb, Veräusserung und Belastung von Grundstücken, soweit nach der Gemeindeordnung nicht die Vorsteherschaft zuständig ist;
@@ -2207,7 +2207,34 @@ k.
 Beschlüsse über die Vereinigung oder Auflösung der Gemeinde und über
 Grenzänderungen;
 
+94
+
+Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 4. Mai 2008.
+Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+96
+Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+97
+Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+98
+Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2010.
+Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+99
+Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002.
+Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+100 Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+95
+
+33
+
+131.217
 l.
+
+Kantonsverfassungen
 
 Beschlüsse über die Mitgliedschaft in Zweckverbänden, über die Genehmigung und Änderung des Gründungsvertrags und des Organisationsstatuts
 sowie über den Abschluss weiterer Verträge;
@@ -2218,30 +2245,7 @@ m. weitere ihnen von der Vorsteherschaft vorgelegte Beschlüsse.
 risch zuständig für:
 a.
 
-93
-94
-95
-96
-97
-
 die Wahl der Mitglieder des Gemeindeparlaments;
-
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-
-33
-
-131.217
-
-Kantonsverfassungen
 
 b.
 
@@ -2254,9 +2258,9 @@ den Erlass der Gemeindeordnung;
 d.
 
 Beschlüsse nach Absatz 1 Buchstabe h im Rahmen der Gemeindeordnung
-sowie die Beschlüsse nach Absatz 1 Buchstaben i, k und l.98
+sowie die Beschlüsse nach Absatz 1 Buchstaben i, k und l.101
 
-Art. 13299
+Art. 132102
 
 Dringliche Beschlussfassung
 
@@ -2267,7 +2271,7 @@ gefasste Beschluss des Gemeindeparlaments öffentlich kundgemacht wird und wenn
 danach nicht die vom Gesetz bezeichnete Anzahl Stimmberechtigte innert Frist
 verlangt, dass der Beschluss als Antrag an die nächste Gemeindeversammlung oder
 die nächste Urnenabstimmung gelangt.
-Art. 133100
+Art. 133103
 
 Fakultatives Referendum
 
@@ -2298,22 +2302,15 @@ mit Gemeindeparlament bezeichnen in der Gemeindeordnung die
 Erlasse und Beschlüsse des Gemeindeparlaments, die dem fakultativen Referendum
 unterliegen oder die vom Gemeindeparlament den Stimmberechtigten zur Abstimmung vorgelegt werden.
 
-Vierter Abschnitt: Korporationen
-Art. 134
-1 Die Errichtung neuer Korporationen und Änderungen im Bestand derselben bedür-
+101
 
-fen der Genehmigung des Regierungsrates oder eines Departementes.101
-98
-
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-100 Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-101 Angenommen an der Landsgemeinde vom 2. Mai 2004. Gewährleistungsbeschluss vom
-6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
-99
+Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 4. Mai 2008.
+Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+103 Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+102
 
 34
 
@@ -2321,6 +2318,11 @@ Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
 
 Glarus
 
+Vierter Abschnitt: Korporationen
+Art. 134
+1 Die Errichtung neuer Korporationen und Änderungen im Bestand derselben bedür-
+
+fen der Genehmigung des Regierungsrates oder eines Departementes.104
 2 Die Korporationen können ihr Vermögen selbständig verwalten und nutzen, soweit
 
 das Gesetz nichts anderes vorsieht.
@@ -2374,16 +2376,21 @@ Steuern und Beiträge
 1 Die öffentlich-rechtlich anerkannten Kirchen und ihre Kirchgemeinden sind be-
 
 rechtigt, nach Gesetz Steuern zu erheben.
-2 Der
+104
 
-Kanton und die Gemeinden können die überkonfessionellen öffentlichen
-Arbeiten der Kirchen mit Beiträgen unterstützen.
+Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1 2891).
 
 35
 
 131.217
 
 Kantonsverfassungen
+
+2 Der
+
+Kanton und die Gemeinden können die überkonfessionellen öffentlichen
+Arbeiten der Kirchen mit Beiträgen unterstützen.
 
 Achtes Kapitel: Revision der Kantonsverfassung
 Art. 138
@@ -2429,11 +2436,6 @@ Art. 141
 Inkrafttreten
 
 Diese Verfassung tritt mit der Annahme durch die Landsgemeinde in Kraft.
-Art. 142
-
-Aufhebung bisherigen Rechts
-
-1 Die Verfassung des Kantons Glarus vom 22. Mai 1887 ist aufgehoben.
 
 36
 
@@ -2441,6 +2443,11 @@ Aufhebung bisherigen Rechts
 
 Glarus
 
+Art. 142
+
+Aufhebung bisherigen Rechts
+
+1 Die Verfassung des Kantons Glarus vom 22. Mai 1887 ist aufgehoben.
 2 Bestimmungen des bisherigen Rechts, die der vorliegenden Verfassung widerspre-
 
 chen, sind aufgehoben.
@@ -2489,19 +2496,16 @@ gesetzlichen Neuordnung in Kraft.
 vier Jahren nach Inkrafttreten dieser Verfassung zu bestimmen, welche Gemeinden
 oder Zweckverbände die Aufgaben der Wahlgemeinden übernehmen und welche
 Behörden und Amtsstellen dafür vorgesehen sind.
-3 …102
-
-102
-
-Aufgehoben an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
-18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
 
 37
 
 131.217
-Art. 146
 
 Kantonsverfassungen
+
+3 …105
+
+Art. 146
 
 Erforderliche Rechtsetzung
 
@@ -2513,7 +2517,7 @@ Erforderliche Rechtsetzung
 fassung eine Übersicht über die erforderliche Rechtsetzung vor.
 
 Schluss- und Übergangsbestimmungen
-zur Änderung vom 7. Mai 2006103
+zur Änderung vom 7. Mai 2006106
 Art. 147
 
 Inkrafttreten der Änderungen vom 7. Mai 2006
@@ -2533,7 +2537,7 @@ Tagwen):
 Bilten, Mühlehorn, Obstalden, Filzbach, Niederurnen, Oberurnen, Näfels
 und Mollis;
 Netstal, Riedern, Glarus und Ennenda;
-Mitlödi, Sool, Schwändi, Schwanden, Haslen104, Luchsingen, Betschwanden, Rüti, Braunwald, Linthal, Matt, Engi und Elm.
+Mitlödi, Sool, Schwändi, Schwanden, Haslen107, Luchsingen, Betschwanden, Rüti, Braunwald, Linthal, Matt, Engi und Elm.
 2 Vorbehalten bleiben weitere freiwillige Zusammenschlüsse.
 3 Die Stimmberechtigten der zusammengeschlossenen Gemeinden bestimmen den
 
@@ -2542,27 +2546,30 @@ Namen der neuen Gemeinde.
 
 ber 2010 selber zusammenschliessen, erfolgt der Zusammenschluss ohne weitere
 Beschlussfassung auf den 1. Januar 2011.
-5 Das Gemeindegesetz kann vorsehen, dass für eine Übergangsfrist von einer Amts-
 
-dauer Gemeinden, die gemäss Absatz 1 zusammengeschlossen werden, ein Anspruch auf mindestens einen Sitz in der Gemeindeexekutive zusteht. Der Anspruch
-kann für jede Gemeinde oder aber für eine Gemeindegruppe bestehen.
+105
 
-103
-104
-
-38
-
-Angenommen an der Landsgemeinde vom 7. Mai 2006. Gewährleistungsbeschluss vom
-18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
-Der Zusammenschluss der Ortsgemeinden Nidfurn, Leuggelbach und Haslen tritt am
+Aufgehoben an der Landsgemeinde vom 7. Mai 2006, mit Wirkung seit 1. Juli 2010.
+Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
+Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2011; mit
+Ausnahme der Art. 153 und 155, in Kraft seit 7. Mai 2006. Gewährleistungsbeschluss
+vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3 629).
+107 Der Zusammenschluss der Ortsgemeinden Nidfurn, Leuggelbach und Haslen tritt am
 1. Juli 2006 in Kraft. Es rechtfertigt sich, dass der Landrat dies im Zuge der vorliegenden
 Bereinigung vorwegnimmt; «Haslen» umfasst also die Gemeinden Nidfurn, Leuggelbach
 und Haslen.
+106
+
+38
 
 131.217
 
 Glarus
 
+5 Das Gemeindegesetz kann vorsehen, dass für eine Übergangsfrist von einer Amts-
+
+dauer Gemeinden, die gemäss Absatz 1 zusammengeschlossen werden, ein Anspruch auf mindestens einen Sitz in der Gemeindeexekutive zusteht. Der Anspruch
+kann für jede Gemeinde oder aber für eine Gemeindegruppe bestehen.
 Art. 149
 
 Zusammenlegung der Schulgemeinden und der Ortsgemeinden
@@ -2609,21 +2616,20 @@ gestützt auf diese Verfassungsbestimmung alle Anordnungen treffen, welche in de
 Übergangsphase zwischen der Beschlussfassung durch die Landsgemeinde einerseits
 und der Errichtung von drei Einheitsgemeinden und der Übernahme der Aufgaben
 der bisherigen Fürsorgegemeinden und Vormundschaftsbehörden durch den Kanton
-bzw. der Auflösung der Fürsorgegemeinden andererseits erforderlich sind oder der
-reibungslosen und sparsamen Umsetzung der neuen Gemeindestruktur dienen. Er
-hat namentlich darauf zu achten, dass Aktiven möglichst erhalten, wirkungsvoll und
-
 39
 
 131.217
 
 Kantonsverfassungen
 
+bzw. der Auflösung der Fürsorgegemeinden andererseits erforderlich sind oder der
+reibungslosen und sparsamen Umsetzung der neuen Gemeindestruktur dienen. Er
+hat namentlich darauf zu achten, dass Aktiven möglichst erhalten, wirkungsvoll und
 sparsam eingesetzt, sowie bestimmungsgemäss bzw. nicht derart verwendet werden,
 dass es zum Nachteil anderer Gemeinden gereicht.
 3 Diese Bestimmung tritt mit der Annahme durch die Landsgemeinde in Kraft.
 
-Art. 154105
+Art. 154108
 
 Zuständigkeiten der neuen Vorsteherschaften
 
@@ -2648,25 +2654,24 @@ zukommen kann.
 es um die Anpassung der von ihr im Jahre 2006 festgelegten Beiträge an die Verhältnisse am 31. Dezember 2010 geht.
 3 Diese Bestimmung tritt mit der Annahme durch die Landsgemeinde in Kraft.
 
-Übergangsbestimmung zur Änderung vom 2. Mai 2010106
+Übergangsbestimmung zur Änderung vom 2. Mai 2010109
 Der bisherige Staatsanwalt und die beiden Verhörrichter sowie die Jugendanwältin
 bleiben über ihre Amtsdauer hinaus bis zum 31. Dezember 2010 im Amt.
 
-105
-106
+108
+109
 
 40
 
-Angenommen an der Landsgemeinde vom 4. Mai 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
-Angenommen an der Landsgemeinde vom 2. Mai 2010. Gewährleistungsbeschluss vom
-29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
+Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 4. Mai 2008. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1 1191).
+Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4 4467).
 
 131.217
 
 Glarus
 
-Anhang107
+Anhang110
 
 Verzeichnis der Gemeinden
 Glarus Nord
@@ -2695,7 +2700,7 @@ Niederurnen
 Oberurnen
 Näfels
 
-107
+110
 
 Netstal
 Glarus-Riedern-Ennenda
