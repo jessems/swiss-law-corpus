@@ -4,8 +4,8 @@ sr: "131.234"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga"
 title: "Constitution de la République et canton de Genève, du 24 mai 1847"
 lang: "fr"
-version: "2012-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga/20120306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1_1425_1433_453_fga-20120306-fr-pdf-a.pdf"
+version: "2013-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga/20130311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1_1425_1433_453_fga-20130311-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ de la République et Canton de Genève
 
 131.234
 
-du 24 mai 1847 (Etat le 6 mars 2012)
+du 24 mai 1847 (Etat le 11 mars 2013)1
 
 Le peuple genevois a décrété la constitution suivante:
 
@@ -47,7 +47,24 @@ la loi
 2 Le peuple genevois renonce à toute distinction de territoires et à toute
 inégalité de droits qui pourraient résulter soit de traités, soit d’une différence d’origine entre les citoyens du canton.
 
-Art. 2 A1
+Mise à jour du 7 nov. 1958, acceptée en votation populaire du 7 déc. 1958, en vigueur depuis le
+19 déc. 1958 (Recueil authentique des lois et actes du Gouvernement de la République et
+Canton de Genève, RG, 144 217 298). Garantie de l’Ass. féd. du 12 juin 1959 sous la réserve
+que les art. 10, 21, 43, 107, 127, 176 et 178 soient appliqués en conformité avec le droit fédéral,
+notamment avec les art. 12, 19, 43, 60 et 69ter cst. (FF 1959 I 1591 1433; RS 1 3). Voir
+actuellement la Cst. du 18 avril 1999 (RS 101).
+1
+Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce
+fait différer temporairement de la publication cantonale. La date de l’état est celle du
+dernier AF publié dans la FF.
+
+1
+
+131.234
+
+Constitutions cantonales
+
+Art. 2 A2
 Egalité
 entre hommes
 et femmes
@@ -56,24 +73,7 @@ et femmes
 2 Il appartient aux autorités législatives et exécutives de prendre des
 
 mesures pour assurer la réalisation de ce principe et aux autorités judiciaires de veiller à son respect.
-
-Mise à jour le 7 nov. 1958, acceptée en votation populaire du 7 déc. 1958 et entrée en vigueur
-le 19 déc. 1958 (Recueil authentique des lois et actes du Gouvernement de la République et
-Canton de Genève, RG, 144 217 298). Garantie de l’Ass. féd. du 12 juin 1959 sous la réserve
-que les art. 10, 21, 43, 107, 127, 176 et 178 soient appliqués en conformité avec le droit fédéral,
-notamment avec les art. 12, 19, 43, 60 et 69ter cst. (FF 1959 I 1591 1433; RS 1 3). Voir
-actuellement la Cst. du 18 avril 1999 (RS 101).
-1
-Accepté en votation populaire du 6 déc. 1987. Garantie de l’Ass. féd. du 21 juin 1989
-(FF 1989 II 880 art. 1 ch. 4, 1988 III 489).
-
-1
-
-131.234
-
-Constitutions cantonales
-
-Art. 2 B2
+Art. 2 B3
 Famille
 
 La famille est la cellule fondamentale de la société. Son rôle dans la
@@ -83,9 +83,9 @@ Art. 3
 Liberté individuelle
 
 1 La liberté individuelle est garantie.
-2 ...3
+2 …4
 
-Art. 44
+Art. 45
 Présomption
 d’innocence
 
@@ -106,40 +106,42 @@ Art. 6
 2 Toutefois la loi peut exiger, dans l’intérêt de l’Etat ou d’une commune,
 
 l’aliénation d’une propriété immobilière, moyennant une juste et préalable indemnité. Dans ce cas, l’utilité publique ou communale est déclarée par le pouvoir législatif et l’indemnité fixée par les tribunaux.
-Art. 75
+Art. 76
 Confiscation
-
-La confiscation générale des biens ne peut être établie.
-
-Liberté de la
-presse
-
-1 La liberté de la presse est consacrée.
-
-Art. 8
-2 La loi réprime l’abus de cette liberté.
-3 La censure préalable ne peut être établie.
-4 Aucune mesure fiscale ne peut grever les publications de la presse.
 
 2
 3
 4
 5
+6
 
 2
 
-Anciennement art. 2 A. Accepté en votation populaire du 2 déc. 1984. Garantie de l’Ass.
-féd. du 3 oct. 1985 (FF 1985 II 1381 art. 1 ch. 2 521).
-Abrogé en votation populaire du 25 sept. 1977. Garantie de l’Ass. féd. du 20 juin 1978
-(FF 1978 I 1607 art. 1 ch. 6 1281).
-Accepté en votation populaire du 25 sept. 1977. Garantie de l’Ass. féd. du 20 juin 1978
-(FF 1978 I 1607 art. 1 ch. 6 1281).
-Accepté en votation populaire du 17 mai 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
+La confiscation générale des biens ne peut être établie.
+
+Accepté en votation populaire du 6 déc. 1987, en vigueur depuis le 14 déc. 1987. Garantie
+de l’Ass. féd. du 21 juin 1989 (FF 1989 II 880 art. 1 ch. 4, 1988 III 489).
+Anciennement art. 2 A. Accepté en votation populaire du 2 déc. 1984, en vigueur depuis le
+30 déc. 1984. Garantie de l’Ass. féd. du 3 oct. 1985 (FF 1985 II 1381 art. 1 ch. 2 521).
+Abrogé en votation populaire du 25 sept. 1977, avec effet au 1er janv. 1978. Garantie de
+l’Ass. féd. du 20 juin 1978 (FF 1978 I 1607 art. 1 ch. 6 1281).
+Accepté en votation populaire du 25 sept. 1977, en vigueur depuis le 1er janv. 1978.
+Garantie de l’Ass. féd. du 20 juin 1978 (FF 1978 I 1607 art. 1 ch. 6 1281).
+Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011.
+Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 4, 2010 4463).
 
 131.234
 
 Genève
+
+Art. 8
+Liberté de la
+presse
+
+1 La liberté de la presse est consacrée.
+2 La loi réprime l’abus de cette liberté.
+3 La censure préalable ne peut être établie.
+4 Aucune mesure fiscale ne peut grever les publications de la presse.
 
 Art. 9
 Liberté
@@ -160,7 +162,7 @@ public ou des bonnes moeurs.
 2 Les étrangers ne peuvent enseigner qu’après avoir obtenu une auto-
 
 risation du Conseil d’Etat.
-Art. 10 A6
+Art. 10 A7
 Accueil à
 journée continue
 
@@ -179,7 +181,18 @@ la qualité de l’offre sur l’ensemble du territoire.
 
 4 Une participation financière est demandée aux parents.
 
-Art. 10 B7
+7
+
+Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 21 déc. 2010.
+Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 7, 2011 7403).
+
+3
+
+131.234
+
+Constitutions cantonales
+
+Art. 10 B8
 Droit au logement
 
 1 Le droit au logement est garanti.
@@ -190,10 +203,6 @@ besoins de la population.
 3 A cette fin, dans les limites du droit fédéral, ils mènent une politique
 
 sociale du logement, notamment par:
-
-6
-7
-
 a.
 
 la lutte contre la spéculation foncière;
@@ -201,17 +210,6 @@ la lutte contre la spéculation foncière;
 b.
 
 la construction et le subventionnement de logements avec priorité aux habitations à bas loyers;
-
-Accepté en votation populaire du 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012
-(FF 2012 3603 art. 1 ch. 7, 2011 7403).
-Anciennement art. 10A. Accepté en votation populaire du 16 fév. 1992. Garantie de l’Ass.
-féd. du 17 déc. 1992 (FF 1994 III 883 art. 1 ch. 4, 1992 V 1157).
-
-3
-
-131.234
-
-Constitutions cantonales
 
 c.
 
@@ -237,7 +235,7 @@ des mesures propres à éviter que des personnes soient sans logement, notamment
 
 h.
 
-une politique active de concertation en cas de conflit en matière de logement.8
+une politique active de concertation en cas de conflit en matière de logement.9
 
 Art. 11
 Droit de
@@ -248,9 +246,25 @@ pétition
 torités constituées est garanti.
 2 La loi règle l’exercice de ce droit.
 
-Titre III9
+8
+
+9
+
+4
+
+Anciennement art. 10A. Accepté en votation populaire du 16 fév. 1992, en vigueur depuis
+le 7 mars 1992. Garantie de l’Ass. féd. du 17 déc. 1992 (FF 1994 III 883 art. 1 ch. 4,
+1992 V 1157).
+Accepté en votation populaire du 28 nov. 1993, en vigueur depuis le 18 déc. 1993.
+Garantie de l’Ass. féd. du 14 déc. 1994 (FF 1995 I 10 art. 1 ch. 3, 1994 II 1373).
+
+131.234
+
+Genève
+
+Titre III10
 Liberté individuelle et inviolabilité du domicile
-Art. 1210
+Art. 1211
 Liberté
 individuelle
 
@@ -262,37 +276,22 @@ Inviolabilité
 du domicile
 
 Le domicile est inviolable.
-Art. 14 à 3711
-
-8
-9
-10
-11
-
-4
-
-Accepté en votation populaire du 28 nov. 1993. Garantie de l’Ass. féd. du 14 déc. 1994
-(FF 1995 I 10 art. 1 ch. 3, 1994 II 1373).
-Accepté en votation populaire du 25 sept. 1977. Garantie de l’Ass. féd. du 20 juin 1978
-(FF 1978 I 1607 art. 1 ch. 6 1281).
-Accepté en votation populaire du 17 mai 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
-Abrogés en votation populaire du 17 mai 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
-
-131.234
-
-Genève
-
+Art. 14 à 3712
 Art. 38
+
 Contrainte par
 corps
 
 La contrainte par corps est interdite.
-Art. 3912
+Art. 3913
 
 Domaine réglé
 par la loi
+
+10
+11
+12
+13
 
 La loi règle ce qui est relatif:
 a.
@@ -321,11 +320,26 @@ f.
 
 aux mesures d’expulsion et d’extradition.
 
+Accepté en votation populaire du 25 sept. 1977, en vigueur depuis le 1er janv. 1978.
+Garantie de l’Ass. féd. du 20 juin 1978 (FF 1978 I 1607 art. 1 ch. 6 1281).
+Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011.
+Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 4, 2010 4463).
+Abrogés en votation populaire du 17 mai 2009, avec effet au 1er janv. 2011. Garantie de
+l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 4, 2010 4463).
+Accepté en votation populaire du 26 sept. 1982, en vigueur depuis le 16 oct. 1982.
+Garantie de l’Ass. féd. du 22 juin 1983 (FF 1983 II 733 art. 1 ch. 4 473).
+
+5
+
+131.234
+
+Constitutions cantonales
+
 Titre IV
 
 Qualité de citoyen
 
-Art. 4013
+Art. 4014
 Nationalité
 
 Sont citoyens genevois et citoyennes genevoises:
@@ -338,32 +352,15 @@ b.
 ceux et celles qui acquièrent la nationalité genevoise, conformément au droit fédéral et aux dispositions cantonales en la
 matière.
 
-Art. 4114
+Art. 4115
 Droits
 politiques
-
-12
-13
-14
 
 Les citoyens, sans distinction de sexe, âgés de 18 ans révolus, ont
 l’exercice des droits politiques, à moins qu’ils ne se trouvent dans l’un
 des cas prévus par l’art. 43.
+Art. 4216
 
-Accepté en votation populaire du 26 sept. 1982. Garantie de l’Ass. féd. du 22 juin 1983
-(FF 1983 II 733 art. 1 ch. 4 473).
-Accepté en votation populaire du 27 sept. 1992. Garantie de l’Ass. féd. du 14 déc. 1993
-(FF 1993 IV 612 art. 1 ch. 10, II 181).
-Accepté en votation populaire du 15 juin 1980. Garantie de l’Ass. féd. du 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-
-5
-
-131.234
-
-Constitutions cantonales
-
-Art. 4215
 Droits de vote et
 de signer des
 initiatives et
@@ -382,11 +379,20 @@ domicile.
 
 matière s’appliquent.
 Art. 43
-Privation16
+Privation17
 
 Ne peuvent exercer de droits politiques dans le canton:
-a.17 ceux qui sont interdits pour cause de maladie mentale ou de
+a.18 ceux qui sont interdits pour cause de maladie mentale ou de
 faiblesse d’esprit;
+
+14
+15
+16
+17
+18
+
+6
+
 b.
 
 ceux qui exercent des droits politiques hors du canton;
@@ -395,7 +401,22 @@ c.
 
 ceux qui sont au service d’une puissance étrangère.
 
-Art. 4418
+Accepté en votation populaire du 27 sept. 1992, en vigueur depuis le 17 oct. 1992.
+Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 10, II 181).
+Accepté en votation populaire du 15 juin 1980, en vigueur depuis le 5 juil. 1980. Garantie
+de l’Ass. féd. du 4 mars 1981 (FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
+Accepté en votation populaire du 24 avril 2005, en vigueur depuis le 2 juin 2005. Garantie
+de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 7 2725).
+Accepté en votation populaire du 15 juin 1980, en vigueur depuis le 5 juil. 1980. Garantie
+de l’Ass. féd. du 4 mars 1981 (FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
+Acceptée en votation populaire du 15 juin 1980, en vigueur depuis le 5 juil. 1980. Garantie
+de l’Ass. féd. du 4 mars 1981 (FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
+
+131.234
+
+Genève
+
+Art. 4419
 Art. 45
 Service
 militaire
@@ -418,35 +439,10 @@ Compétences
 
 1 Le Conseil général élit directement le pouvoir législatif, le pouvoir
 
-exécutif, le pouvoir judiciaire et la Cour des comptes.19
-15
-
-16
-17
-18
-19
-
-6
-
-Abrogé en votation populaire du 15 juin 1980. Garantie de l’Ass. féd. du 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137). Accepté en votation populaire du
-24 avril 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 7 2725).
-Accepté en votation populaire du 15 juin 1980. Garantie de l’Ass. féd. du 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-Acceptée en votation populaire du 15 juin 1980. Garantie de l’Ass. féd. du 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-Abrogé en votation populaire du 15 juin 1980. Garantie de l’Ass. féd. du 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-Accepté en votation populaire du 27 nov. 2005. Garantie de l’Ass. féd. du 15 mars 2007
-(FF 2007 2407, 2006 8337).
-
-131.234
-
-Genève
-
+exécutif, le pouvoir judiciaire et la Cour des comptes.20
 2 Il vote sur tous les changements et additions à la constitution, ainsi
 
-que sur les changements à la Constitution fédérale20.
+que sur les changements à la Constitution fédérale21.
 Art. 48
 Votations et
 élections
@@ -456,20 +452,47 @@ Votations et
 vote dans la commune sur les registres électoraux de laquelle il est inscrit.
 2 L’électeur peut voter dans un local de vote, par correspondance ou,
 
-dans la mesure prévue par la loi, par la voie électronique.21
-3 Les élections cantonales ont lieu au scrutin secret et de liste.22
+dans la mesure prévue par la loi, par la voie électronique.22
+3 Les élections cantonales ont lieu au scrutin secret et de liste.23
 4 Les opérations électorales sont contrôlées par une commission élec-
 
-torale centrale nommée par le Conseil d’Etat.23
+torale centrale nommée par le Conseil d’Etat.24
 5 La Chancellerie d’Etat est chargée de consolider les résultats des
 
-votations et, en outre, pour les élections, de procéder à un dépouillement centralisé.24
+votations et, en outre, pour les élections, de procéder à un dépouillement centralisé.25
+19
+20
+21
+22
+23
+24
+25
+
+Abrogé en votation populaire du 15 juin 1980, avec effet au 5 juil. 1980. Garantie de
+l’Ass. féd. du 4 mars 1981 (FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
+Accepté en votation populaire du 27 nov. 2005, en vigueur depuis le 26 janv. 2006.
+Garantie de l’Ass. féd. du 15 mars 2007 (FF 2007 2407, 2006 8337).
+RS 101
+Accepté en votation populaire du 8 fév. 2009, avec effet au 1er janv. 2010. Garantie de
+l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 6 1955).
+Anciennement al. 2.
+Accepté en votation populaire du 8 fév. 2009, avec effet au 1er janv. 2010. Garantie de
+l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 6 1955).
+Accepté en votation populaire du 8 fév. 2009, avec effet au 1er janv. 2010. Garantie de
+l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 6 1955).
+
+7
+
+131.234
+
+Constitutions cantonales
+
 6 Le
 
 résultat des opérations électorales est constaté par le Conseil
-d’Etat qui, dans la mesure de sa compétence, en prononce la validité.25
+d’Etat qui, dans la mesure de sa compétence, en prononce la validité.26
 
-Art. 4926
+Art. 4927
 Entrée
 en fonction.
 Elections
@@ -480,7 +503,7 @@ complémentaires. Votations
 magistrats du pouvoir judiciaire, les magistrats de la Cour des comptes, les conseillers municipaux et les magistrats communaux entrent en
 fonctions après avoir prêté serment. La prestation de serment a lieu au
 plus tard dans les 30 jours qui suivent la date de leur élection, sauf en
-cas d’impossibilité justifiée.27
+cas d’impossibilité justifiée.28
 2 Les élections complémentaires doivent avoir lieu dans le plus bref
 
 délai.
@@ -489,36 +512,7 @@ délai.
 plus bref délai, mais au plus tard dans celui d’un an:
 a.
 
-20
-21
-22
-23
-24
-25
-26
-27
-
 après l’adoption d’une loi constitutionnelle par le Grand Conseil;
-
-RS 101
-Accepté en votation populaire du 8 fév. 2009. Garantie de l’Ass. féd. du 8 juin 2010
-(FF 2010 3977 art. 1 ch. 6 1955).
-Anciennement al. 2.
-Accepté en votation populaire du 8 fév. 2009. Garantie de l’Ass. féd. du 8 juin 2010
-(FF 2010 3977 art. 1 ch. 6 1955).
-Accepté en votation populaire du 8 fév. 2009. Garantie de l’Ass. féd. du 8 juin 2010
-(FF 2010 3977 art. 1 ch. 6 1955).
-Anciennement al. 4.
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
-(RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
-Accepté en votation populaire du 27 nov. 2005. Garantie de l’Ass. féd. du 15 mars 2007
-(FF 2007 2407, 2006 8337).
-
-7
-
-131.234
-
-Constitutions cantonales
 
 b.
 
@@ -533,9 +527,9 @@ traitement d’une initiative;
 d.
 
 après la constatation par le Conseil d’Etat de l’aboutissement
-d’une demande de référendum.28
+d’une demande de référendum.29
 
-Art. 5029
+Art. 5030
 Candidats élus.
 Election tacite
 
@@ -548,6 +542,29 @@ il a lieu à la majorité relative.
 3 En cas d’égalité de suffrages, le candidat le plus âgé est élu. S’il y a
 
 égalité de suffrages entre candidats du même âge, c’est le sort qui décide.
+
+26
+27
+28
+29
+30
+
+8
+
+Anciennement al. 4.
+Accepté en votation populaire du 28 mai 1961, en vigueur depuis le 1er juil. 1961
+(RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
+Accepté en votation populaire du 27 nov. 2005, en vigueur depuis le 26 janv. 2006.
+Garantie de l’Ass. féd. du 15 mars 2007 (FF 2007 2407, 2006 8337).
+Accepté en votation populaire du 7 mars 1993, en vigueur depuis le 27 mars 1993.
+Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
+Accepté en votation populaire du 28 mai 1961, en vigueur depuis le 1er juil. 1961
+(RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
+
+131.234
+
+Genève
+
 4 Si, dans une élection complémentaire, le nombre des candidats est
 
 égal à celui des sièges à pourvoir, le Conseil d’Etat proclame tous les
@@ -557,39 +574,18 @@ candidats élus sans scrutin.
 des tribunaux de prud’hommes, si le nombre de candidats inscrits pour
 une juridiction ou dans une catégorie d’un groupe ne dépasse pas celui
 des sièges à pourvoir, le Conseil d’Etat proclame tous les candidats
-élus sans scrutin.30
+élus sans scrutin.31
 6 Lors de l’élection de la Cour des comptes, si le nombre des candidats
 
 inscrits ne dépasse pas celui des magistrats à élire, l’élection est tacite.
 Le Conseil d’Etat proclame tous ces candidats élus sans scrutin. En cas
 de vacance dans l’intervalle de la prochaine élection, il est procédé
-dans les trois mois à une élection partielle.31
-
-28
-29
-30
-31
-
-8
-
-Accepté en votation populaire du 7 mars 1993. Garantie de l’Ass. féd. du 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
-(RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
-Accepté en votation populaire du 3 mai 1970 et entré en vigueur le 21 mai 1970
-(RG 156 116 128). Garantie de l’Ass. féd. du 17 déc. 1970 (FF 1970 II 1678 1369).
-Accepté en votation populaire du 27 nov. 2005. Garantie de l’Ass. féd. du 15 mars 2007
-(FF 2007 2407, 2006 8337).
-
-131.234
-
-Genève
-
+dans les trois mois à une élection partielle.32
 Art. 51
 1 Les députés de Genève au Conseil des Etats sont élus par l’ensemble
 Election des
 députés au
-Conseil des Etats des électeurs jouissant dans le canton du droit de vote en matière cantonale et suivant le mode prévu pour l’élection du Conseil d’Etat.32
+Conseil des Etats des électeurs jouissant dans le canton du droit de vote en matière cantonale et suivant le mode prévu pour l’élection du Conseil d’Etat.33
 2 Ils sont nommés pour quatre ans et sont immédiatement rééligibles.
 
 Art. 52
@@ -606,15 +602,35 @@ Chapitre I
 Référendum et initiative
 Référendum cantonal
 
-Art. 5333
+Art. 5334
 Généralités
+
+31
+32
+33
+34
 
 Les lois votées par le Grand Conseil sont soumises à la sanction du
 peuple lorsque le référendum est demandé par 7000 électeurs au moins
 dans le cours des quarante jours qui suivent celui de la publication de
 ces lois et sous les réserves ci-après.
-Art. 53 A34
 
+Accepté en votation populaire du 3 mai 1970, en vigueur depuis le 21 mai 1970
+(RG 156 116 128). Garantie de l’Ass. féd. du 17 déc. 1970 (FF 1970 II 1678 1369).
+Accepté en votation populaire du 27 nov. 2005, en vigueur depuis le 26 janv. 2006.
+Garantie de l’Ass. féd. du 15 mars 2007 (FF 2007 2407, 2006 8337).
+Accepté en votation populaire du 6 mars 1960, en vigueur depuis le 6 sept. 1960
+(RG 146 52 67). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 231 I 1611).
+Accepté en votation populaire du 7 mars 1982, en vigueur depuis le 27 mars 1982.
+Garantie de l’Ass. féd. du 16 déc. 1982 (FF 1982 III 1087 art. 1 ch. 4 725).
+
+9
+
+131.234
+
+Constitutions cantonales
+
+Art. 53 A35
 Référendum
 obligatoire en
 matière d’impôt
@@ -626,41 +642,18 @@ l’approbation du Conseil général (corps électoral).
 2 Est également soumise obligatoirement à l’approbation du Conseil
 
 général (corps électoral) toute modification à l’une des lois de protection des locataires et des habitants de quartier énumérées à l’art. 160
-F.35
-Art. 53 B36
+F.36
+Art. 53 B37
 Référendum
 obligatoire en
 matière
 d’assainissement
 financier
-32
-33
-34
-35
-36
 
 1 Les mesures d’assainissement financier qui nécessitent des modifica-
 
 tions de rang législatif sont soumises obligatoirement à l’approbation
 du Conseil général (corps électoral). Pour chacune de ces mesures
-
-Accepté en votation populaire du 6 mars 1960 et entré en vigueur le 6 sept. 1960
-(RG 146 52 67). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 231 I 1611).
-Accepté en votation populaire du 7 mars 1982. Garantie de l’Ass. féd. du 16 déc. 1982
-(FF 1982 III 1087 art. 1 ch. 4 725).
-Accepté en votation populaire du 2 déc. 2001. Garantie de l’Ass. féd. du 12 mars 2003
-(FF 2003 2572 art. 1 ch. 7, 2002 6213).
-Accepté en votation populaire du 24 sept. 2006. Garantie de l’Ass. féd. du 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 4, 5361).
-Accepté en votation populaire du 21 mai 2006. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
-
-9
-
-131.234
-
-Constitutions cantonales
-
 réduisant les charges, le vote oppose la modification législative proposée à une augmentation d’impôts d’effet équivalent.
 2 Le Conseil général doit faire un choix. Il ne peut opposer une double
 
@@ -673,8 +666,8 @@ Budget
 ses et les recettes prise dans son ensemble.
 2 Ne peuvent être soumises au référendum que les dispositions spécia-
 
-les de cette loi37 établissant:
-a.38 un nouvel impôt ou la modification du taux ou de l’assiette
+les de cette loi38 établissant:
+a.39 un nouvel impôt ou la modification du taux ou de l’assiette
 d’un impôt;
 b.
 
@@ -683,15 +676,41 @@ forme.
 
 3 Le Grand Conseil indique, dans la loi budgétaire, les articles qui doi-
 
-vent attendre le délai de quarante jours pour être promulgués.39
-Art. 5540
+vent attendre le délai de quarante jours pour être promulgués.40
+
+35
+36
+37
+38
+39
+40
+
+10
+
+Accepté en votation populaire du 2 déc. 2001, en vigueur depuis le 1er janv. 2002.
+Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 7, 2002 6213).
+Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 20 janv. 2007.
+Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 4, 5361).
+Accepté en votation populaire du 21 mai 2006, en vigueur depuis le 7 sept. 2006. Garantie
+de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 4, 2010 4463).
+A savoir la loi annuelle sur les dépenses et les recettes.
+Acceptée en votation populaire du 2 déc. 2001, en vigueur depuis le 1er janv. 2002.
+Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 7, 2002 6213).
+Accepté en votation populaire du 7 mars 1982, en vigueur depuis le 27 mars 1982.
+Garantie de l’Ass. féd. du 16 déc. 1982 (FF 1982 III 1087 art. 1 ch. 4 725).
+
+131.234
+
+Genève
+
+Art. 5541
 Clause d’urgence 1 Le référendum ne peut également pas s’exercer contre les lois ayant
 
 un caractère d’urgence exceptionnelle.
 2 La décision constatant le caractère d’urgence est de la compétence
 
 exclusive du Grand Conseil.
-Art. 5641
+Art. 5642
 Référendum
 financier
 
@@ -699,53 +718,53 @@ financier
 
 lois entraînant, pour le canton et pour un même objet, une dépense
 unique de plus de 125 000 francs ou une dépense annuelle de plus de
-60 000 francs.42
+60 000 francs.43
 2 En cas de référendum, ces lois sont soumises au vote populaire con-
 
 curremment avec leur couverture financière.
-
-37
-38
-39
-40
-41
-42
-
-10
-
-A savoir la loi annuelle sur les dépenses et les recettes.
-Acceptée en votation populaire du 2 déc. 2001. Garantie de l’Ass. féd. du 12 mars 2003
-(FF 2003 2572 art. 1 ch. 7, 2002 6213).
-Accepté en votation populaire du 7 mars 1982. Garantie de l’Ass. féd. du 16 déc. 1982
-(FF 1982 III 1087 art. 1 ch. 4 725).
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
-Accepté en votation populaire du 2 fév. 1986. Garantie de l’Ass. féd. du 7 oct. 1986
-(FF 1986 III 389 art. 1 ch. 3, II 985).
-
-131.234
-
-Genève
-
-Art. 5743
+Art. 5744
 Exclusion de
 l’urgence
 
 L’urgence ne peut être prononcée par le Grand Conseil pour les lois
 prévues à l’article précédent, à l’exception des lois relatives à un emprunt.
-Art. 5844
+Art. 5845
 
 Votation
 
 1 Dans le cas où le nombre de 7000 signatures valables exigé par la
 
-constitution est atteint, le Conseil d’Etat soumet la loi à la votation populaire.45
+constitution est atteint, le Conseil d’Etat soumet la loi à la votation populaire.46
 2 La loi est adoptée lorsqu’elle est acceptée à la majorité absolue.
 
+41
+42
+43
+44
+45
+46
+
+Accepté en votation populaire du 7 fév. 1960, en vigueur depuis le 19 fév. 1960
+(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
+Accepté en votation populaire du 7 fév. 1960, en vigueur depuis le 19 fév. 1960
+(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
+Accepté en votation populaire du 2 fév. 1986, en vigueur depuis le 8 mars 1986. Garantie
+de l’Ass. féd. du 7 oct. 1986 (FF 1986 III 389 art. 1 ch. 3, II 985).
+Accepté en votation populaire du 7 fév. 1960, en vigueur depuis le 19 fév. 1960
+(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
+Accepté en votation populaire du 7 fév. 1960, en vigueur depuis le 19 fév. 1960
+(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
+Accepté en votation populaire du 6 mars 1960, en vigueur depuis le 6 sept. 1960
+(RG 146 52 67). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 231 I 1611).
+
+11
+
+131.234
+
+Constitutions cantonales
+
 Chapitre II Référendum municipal
-Art. 5946
+Art. 5947
 Généralités
 
 1 Les délibérations des conseils municipaux sont soumises à la sanc-
@@ -778,11 +797,6 @@ e.
 
 2 Le référendum doit être demandé dans un délai de:
 
-43
-44
-45
-46
-
 a.
 
 21 jours après l’affichage de la délibération dans les communes de 1000 électeurs ou moins;
@@ -793,22 +807,7 @@ b.
 
 c.
 
-40 jours après l’affichage pour la ville de Genève.47
-
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
-Accepté en votation populaire du 6 mars 1960 et entré en vigueur le 6 sept. 1960
-(RG 146 52 67). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 231 I 1611).
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
-(RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
-
-11
-
-131.234
-
-Constitutions cantonales
+40 jours après l’affichage pour la ville de Genève.48
 
 Art. 60
 Budget
@@ -823,9 +822,23 @@ modifient le chiffre d’une recette ou d’une dépense de l’exercice précé
 Art. 61
 Clause d’urgence
 
+47
+48
+
+12
+
 Le référendum ne peut s’exercer contre les délibérations ayant un caractère d’urgence exceptionnelle. La décision constatant le caractère
 d’urgence est de la compétence du conseil municipal, sous réserve de
 l’approbation du Conseil d’Etat.
+
+Accepté en votation populaire du 28 mai 1961, en vigueur depuis le 1er juil. 1961
+(RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
+Accepté en votation populaire du 7 mars 1982, en vigueur depuis le 27 mars 1982.
+Garantie de l’Ass. féd. du 16 déc. 1982 (FF 1982 III 1087 art. 1 ch. 4 725).
+
+Genève
+
+131.234
 
 Votation
 
@@ -842,7 +855,7 @@ référendaire
 
 Le Conseil d’Etat n’approuve les délibérations des conseils municipaux qu’après les délais référendaires; toutefois, il annule immédiatement celles qui sont contraires aux lois.
 
-Chapitre III48 Initiative cantonale
+Chapitre III49 Initiative cantonale
 Art. 64
 Principe
 
@@ -854,25 +867,11 @@ Genre et forme.
 Initiative non
 formulée
 
-47
-48
-
-12
-
 L’initiative peut être présentée sous la forme d’une proposition conçue
 en termes généraux et susceptible de formulation par une révision de la
 constitution ou par une loi, ce choix appartenant au Grand Conseil.
-
-Accepté en votation populaire du 7 mars 1982. Garantie de l’Ass. féd. du 16 déc. 1982
-(FF 1982 III 1087 art. 1 ch. 4 725).
-Accepté en votation populaire du 7 mars 1993. Garantie de l’Ass. féd. du 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
-
-131.234
-
-Genève
-
 Art. 65 A
+
 Initiative constitutionnelle
 
 L’initiative peut proposer une révision totale ou partielle de la constitution rédigée de toutes pièces.
@@ -883,16 +882,27 @@ législative
 
 L’initiative peut proposer un projet de loi rédigé de toutes pièces dans
 toutes les matières de la compétence des députés.
+Art. 66
 
 Invalidation
 
 1 Le Grand Conseil déclare nulle l’initiative qui ne respecte pas l’unité
 
-Art. 66
 de la forme ou du genre.
 2 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas
 
 l’unité de la matière, selon que ses différentes parties sont en ellesmêmes valides ou non; à défaut, il déclare l’initiative nulle.
+49
+
+Accepté en votation populaire du 7 mars 1993, en vigueur depuis le 27 mars 1993.
+Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
+
+13
+
+131.234
+
+Constitutions cantonales
+
 3 Il déclare partiellement nulle l’initiative dont une partie est manifes-
 
 tement non conforme au droit si la ou les parties qui subsistent sont en
@@ -937,13 +947,6 @@ Vote des
 populaire, pour autant qu’elle ne soit pas retirée. Il en va de même de
 l’initiative non encore traitée après l’écoulement du délai prescrit à
 l’art. 67 A, let. b ou c.
-
-13
-
-131.234
-
-Constitutions cantonales
-
 2 Le contre-projet du Grand Conseil est soumis à la votation populaire,
 
 pour autant que l’initiative ne soit pas retirée. Le peuple se prononce
@@ -953,8 +956,14 @@ indépendamment sur chacune des deux questions, puis indique sa préférence en 
 Grand Conseil est tenu d’adopter un projet de loi conforme dans un
 délai de douze mois.
 
-Chapitre IV Initiative municipale49
-Art. 68 A50
+14
+
+131.234
+
+Genève
+
+Chapitre IV Initiative municipale50
+Art. 68 A51
 Principe
 
 1 Les électeurs d’une commune disposent du droit d’initiative en ma-
@@ -963,7 +972,7 @@ tière municipale sur les objets définis par la loi.
 2 L’initiative, adressée au conseil municipal, doit lui demander de dé-
 
 libérer sur un objet déterminé.
-Art. 68 B51
+Art. 68 B52
 Modalités
 
 1 L’initiative doit être demandée par:
@@ -994,33 +1003,12 @@ e.
 
 2 Elle doit être munie d’une clause de retrait total et sans réserve.
 
-Art. 68 C52
+Art. 68 C53
 Invalidation
 
 1 Le conseil municipal déclare nulle l’initiative qui ne respecte pas
 
 l’unité de la forme ou du genre.
-
-49
-50
-51
-52
-
-14
-
-Accepté en votation populaire du 10 mai 1981. Garantie de l’Ass. féd. du 15 déc. 1981
-(FF 1981 III 1097 art. 1 ch. 8 881).
-Accepté en votation populaire du 10 mai 1981. Garantie de l’Ass. féd. du 15 déc. 1981
-(FF 1981 III 1097 art. 1 ch. 8 881).
-Accepté en votation populaire du 10 mai 1981. Garantie de l’Ass. féd. du 15 déc. 1981
-(FF 1981 III 1097 art. 1 ch. 8 881).
-Accepté en votation populaire du 7 mars 1993. Garantie de l’Ass. féd. du 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
-
-131.234
-
-Genève
-
 2 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas
 
 l’unité de la matière, selon que ses différentes parties sont en ellesmêmes valides ou non; à défaut, il déclare l’initiative nulle.
@@ -1028,12 +1016,33 @@ l’unité de la matière, selon que ses différentes parties sont en ellesmême
 
 tement non conforme au droit si la ou les parties qui subsistent sont en
 elles-mêmes valides; à défaut, il déclare l’initiative nulle.
-Art. 68 D53
+
+50
+51
+52
+53
+
+Accepté en votation populaire du 10 mai 1981, en vigueur depuis le 30 mai 1981. Garantie
+de l’Ass. féd. du 15 déc. 1981 (FF 1981 III 1097 art. 1 ch. 8 881).
+Accepté en votation populaire du 10 mai 1981, en vigueur depuis le 30 mai 1981. Garantie
+de l’Ass. féd. du 15 déc. 1981 (FF 1981 III 1097 art. 1 ch. 8 881).
+Accepté en votation populaire du 10 mai 1981, en vigueur depuis le 30 mai 1981. Garantie
+de l’Ass. féd. du 15 déc. 1981 (FF 1981 III 1097 art. 1 ch. 8 881).
+Accepté en votation populaire du 7 mars 1993, en vigueur depuis le 27 mars 1993.
+Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
+
+15
+
+131.234
+
+Constitutions cantonales
+
+Art. 68 D54
 Prise en considération
 
 Le conseil municipal se prononce sur l’initiative. S’il la refuse, il peut
 lui opposer un contre-projet.
-Art. 68 E54
+Art. 68 E55
 
 Procédure et
 délais
@@ -1059,7 +1068,7 @@ d’opposer un contre-projet à une initiative.
 2 Ces délais sont impératifs, en cas de recours au Tribunal fédéral, ils
 
 sont suspendus jusqu’à droit jugé.
-Art. 68 F55
+Art. 68 F56
 Vote des
 électeurs
 
@@ -1076,29 +1085,29 @@ tation populaire, pour autant que l’initiative ne soit pas retirée. Les
 
 municipal est tenu d’adopter une délibération conforme dans un délai
 de douze mois.
-53
-54
-55
-
-Accepté en votation populaire du 7 mars 1993. Garantie de l’Ass. féd. du 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
-Accepté en votation populaire du 7 mars 1993. Garantie de l’Ass. féd. du 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
-Accepté en votation populaire du 7 mars 1993. Garantie de l’Ass. féd. du 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
-
-15
-
-131.234
-
-Constitutions cantonales
-
 Art. 69
 Dispositions
 législatives
 d’exécution
 
+54
+55
+56
+
+16
+
 La loi règle tout ce qui concerne l’exécution du présent titre.
+
+Accepté en votation populaire du 7 mars 1993, en vigueur depuis le 27 mars 1993.
+Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
+Accepté en votation populaire du 7 mars 1993, en vigueur depuis le 27 mars 1993.
+Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
+Accepté en votation populaire du 7 mars 1993, en vigueur depuis le 27 mars 1993.
+Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
+
+131.234
+
+Genève
 
 Titre VII
 Chapitre I
@@ -1113,7 +1122,7 @@ Le pouvoir législatif est exercé par un Grand Conseil de 100 membres
 élus par le Conseil général au scrutin de liste, en un seul collège,
 d’après le principe de la représentation proportionnelle tempéré par un
 quorum de 7 pour cent.
-Art. 7156
+Art. 7157
 
 Election et
 durée du mandat
@@ -1121,12 +1130,12 @@ durée du mandat
 1 Le Grand Conseil est renouvelé intégralement tous les quatre ans.
 2 Ses membres sont immédiatement rééligibles.
 
-Art. 7257
+Art. 7258
 Eligibilité
 
 Sont éligibles tous les citoyens laïques jouissant de leurs droits électoraux.
-Art. 7358
-Art. 7459
+Art. 7359
+Art. 7460
 
 Incompatibilités
 
@@ -1149,33 +1158,36 @@ d.
 
 de cadre supérieur de la fonction publique;
 
-e.60 de magistrat du pouvoir judiciaire;
-56
+e.61 de magistrat du pouvoir judiciaire;
+f.
+
 57
 58
 59
 60
+61
+62
 
-16
+de magistrat de la Cour des comptes.62
 
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
+Accepté en votation populaire du 28 mai 1961, en vigueur depuis le 1er juil. 1961
 (RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
-Accepté en votation populaire du 8 déc. 1968 et entré en vigueur le 31 déc. 1968
+Accepté en votation populaire du 8 déc. 1968, en vigueur depuis le 31 déc. 1968
 (RG 154 302 339 340). Garantie de l’Ass. féd. du 21 mars 1969 (FF 1969 I 646 306).
-Abrogé en votation populaire du 29 nov. 1998. Garantie de l’Ass. féd. du 21 déc. 1999
-(FF 2000 127 art. 1 ch. 5, 1999 4957).
-Accepté en votation populaire du 29 nov. 1998. Garantie de l’Ass. féd. du 21 déc. 1999
-(FF 2000 127 art. 1 ch. 5, 1999 4957).
-Acceptée en votation populaire du 21 mai 2006. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
+Abrogé en votation populaire du 29 nov. 1998, avec effet au 24 déc. 1998. Garantie de
+l’Ass. féd. du 21 déc. 1999 (FF 2000 127 art. 1 ch. 5, 1999 4957).
+Accepté en votation populaire du 29 nov. 1998, en vigueur depuis le 24 déc. 1998.
+Garantie de l’Ass. féd. du 21 déc. 1999 (FF 2000 127 art. 1 ch. 5, 1999 4957).
+Acceptée en votation populaire du 21 mai 2006, en vigueur depuis le 7 sept. 2006.
+Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 4, 2010 4463).
+Accepté en votation populaire du 27 nov. 2005, en vigueur depuis le 26 janv. 2006.
+Garantie de l’Ass. féd. du 15 mars 2007 (FF 2007 2407, 2006 8337).
+
+17
 
 131.234
 
-Genève
-
-f.
-
-de magistrat de la Cour des comptes.61
+Constitutions cantonales
 
 2 Les personnes concernées par l’al. 1 sont néanmoins éligibles mais
 
@@ -1221,7 +1233,7 @@ forme s’exerce le droit de grâce.
 3 Le Grand Conseil reste seul compétent pour se prononcer sur une
 
 nouvelle demande de grâce concernant la même condamnation.
-Art. 7862
+Art. 7863
 Délibérations
 
 Le Grand Conseil adopte, amende ou rejette les projets qui lui sont
@@ -1230,33 +1242,30 @@ Art. 79
 
 Amnisties
 
-61
-62
-
 Le Grand Conseil a seul le droit d’accorder des amnisties générales ou
 particulières.
-
-Accepté en votation populaire du 27 nov. 2005. Garantie de l’Ass. féd. du 15 mars 2007
-(FF 2007 2407, 2006 8337).
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
-
-17
-
-131.234
-
-Constitutions cantonales
-
 Art. 80
+
 Recettes et
 dépenses
 
+63
+
+18
+
 Le Grand Conseil vote les impôts, décrète les dépenses, les emprunts
 et les aliénations du domaine public, reçoit et arrête les comptes de
+
+Accepté en votation populaire du 7 fév. 1960, en vigueur depuis le 19 fév. 1960
+(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
+
+131.234
+
+Genève
+
 l’Etat, lesquels sont rendus publics et doivent nécessairement être
 soumis à l’examen d’une commission.
-Art. 80 A63
-
+Art. 80 A64
 Aliénation
 d’immeubles
 
@@ -1272,7 +1281,7 @@ ainsi que les échanges et les transferts effectués dans le cadre d’opératio
 projets routiers ou de projets déclarés d’utilité publique.
 3 Reste réservée à la compétence de la Banque cantonale de Genève
 
-l’aliénation des immeubles dont elle est propriétaire.64
+l’aliénation des immeubles dont elle est propriétaire.65
 Art. 81
 Vote du budget
 
@@ -1292,36 +1301,36 @@ Art. 83
 Traitements des
 fonctionnaires
 
-63
-64
-
-18
-
 Le Grand Conseil statue par la loi sur les traitements des fonctionnaires publics, lorsque ces traitements n’ont pas été fixés par la constitution.
-
-Accepté en votation populaire du 10 mars 1985. Garantie de l’Ass. féd. du 21 mars 1986
-(FF 1986 I 866 art. 1 ch. 7 113).
-Accepté en votation populaire du 6 juin 1993. Garantie de l’Ass. féd. du 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
-
-131.234
-
-Genève
-
 Art. 84
+
 Mandats
 impératifs
 
+64
+65
+
 Les députés ne peuvent être liés par des mandats impératifs.
+
+Accepté en votation populaire du 10 mars 1985, en vigueur depuis le 28 mars 1985.
+Garantie de l’Ass. féd. du 21 mars 1986 (FF 1986 I 866 art. 1 ch. 7 113).
+Accepté en votation populaire du 6 juin 1993, en vigueur depuis le 1er janv. 1994.
+Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
+
+19
+
+131.234
+
+Constitutions cantonales
 
 Chapitre III
 Sessions et mode de délibération du Grand Conseil
-Art. 8565
+Art. 8566
 Le Grand Conseil s’assemble sur le territoire de la république.
 
 Lieu
 
-Art. 85 A66
+Art. 85 A67
 Séances
 ordinaires
 
@@ -1331,7 +1340,7 @@ compter de la date de l’élection du Grand Conseil.
 2 Pour les années suivantes, le Grand Conseil se réunit au moins deux
 
 fois par année, en janvier et en septembre.
-Art. 8667
+Art. 8668
 Séances
 extraordinaires
 
@@ -1348,43 +1357,28 @@ soit sur la demande écrite de 30 députés;
 
 c.
 
-soit sur la demande du Conseil d’Etat.68
+soit sur la demande du Conseil d’Etat.69
 
 2 Dans les séances extraordinaires, le Grand Conseil ne peut s’occuper
 
 que des objets pour lesquels il a été convoqué.
-Art. 8769
+Art. 8770
 Bureau
 
-65
+Le Grand Conseil nomme parmi ses membres, pour une durée fixée
+par la loi, un président, deux vice-présidents et des secrétaires, de manière à ce que chaque groupe parlementaire soit représenté au bureau.
+Art. 88
+
+Commission
+législative
+
 66
 67
 68
 69
+70
 
-Le Grand Conseil nomme parmi ses membres, pour une durée fixée
-par la loi, un président, deux vice-présidents et des secrétaires, de manière à ce que chaque groupe parlementaire soit représenté au bureau.
-
-Accepté en votation populaire du 3 mai 1970 et entré en vigueur le 21 mai 1970
-(RG 156 116 125 126). Garantie de l’Ass. féd. du 17 déc. 1970 (FF 1970 II 1678 1369).
-Accepté en votation populaire du 2 fév. 1986. Garantie de l’Ass. féd. du 7 oct. 1986
-(FF 1986 III 389 art. 1 ch. 3, II 985).
-Accepté en votation populaire du 3 mai 1970 et entré en vigueur le 21 mai 1970
-(RG 156 116 125 126). Garantie de l’Ass. féd. du 17 déc. 1970 (FF 1970 II 1678 1369).
-Accepté en votation populaire du 2 fév. 1986. Garantie de l’Ass. féd. du 7 oct. 1986
-(FF 1986 III 389 art. 1 ch. 3, II 985).
-Accepté en votation populaire du 27 sept. 1998. Garantie de l’Ass. féd. du 21 déc. 1999
-(FF 2000 127 art. 1 ch. 5, 1999 4957).
-
-19
-
-131.234
-
-Constitutions cantonales
-
-Art. 88
-Commission
-législative
+20
 
 1 Le
 
@@ -1392,10 +1386,25 @@ Grand Conseil nomme à chacun de ses renouvellements une
 commission législative, à laquelle les projets de loi demandés ou présentés individuellement par ses membres peuvent être renvoyés par le
 Grand Conseil.
 
+Accepté en votation populaire du 3 mai 1970, en vigueur depuis le 21 mai 1970
+(RG 156 116 125 126). Garantie de l’Ass. féd. du 17 déc. 1970 (FF 1970 II 1678 1369).
+Accepté en votation populaire du 2 fév. 1986, en vigueur depuis le 8 mars 1986. Garantie
+de l’Ass. féd. du 7 oct. 1986 (FF 1986 III 389 art. 1 ch. 3, II 985).
+Accepté en votation populaire du 3 mai 1970, en vigueur depuis le 21 mai 1970
+(RG 156 116 125 126). Garantie de l’Ass. féd. du 17 déc. 1970 (FF 1970 II 1678 1369).
+Accepté en votation populaire du 2 fév. 1986, en vigueur depuis le 8 mars 1986. Garantie
+de l’Ass. féd. du 7 oct. 1986 (FF 1986 III 389 art. 1 ch. 3, II 985).
+Accepté en votation populaire du 27 sept. 1998, en vigueur depuis le 22 oct. 1998.
+Garantie de l’Ass. féd. du 21 déc. 1999 (FF 2000 127 art. 1 ch. 5, 1999 4957).
+
+131.234
+
+Genève
+
 2 L’auteur d’une proposition est toujours admis dans la commission
 
 législative pour y délibérer sur sa proposition.
-Art. 8970
+Art. 8971
 Initiative
 des membres
 du Grand Conseil
@@ -1434,38 +1443,41 @@ Retrait d’un
 projet
 
 Lorsqu’un projet a été présenté par le Conseil d’Etat de sa propre initiative, ce corps a la faculté de le retirer jusqu’au moment du vote définitif.
-Art. 9271
+Art. 9272
 
 Motion
-
-70
-71
-
-20
 
 Lorsqu’une motion a été adressée au Conseil d’Etat, ce dernier est tenu
 d’y répondre dans un délai de six mois, en motivant son refus s’il
 n’adhère pas à la proposition.
+Art. 9373
 
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
-
-131.234
-
-Genève
-
-Art. 9372
 Projet préparé
 sans l’intermédiaire du Conseil
 d’Etat
 
+71
+72
+73
+
 Lorsque le Grand Conseil fait préparer un projet de loi par une commission, sans l’intermédiaire du Conseil d’Etat, ce projet est délibéré
 suivant les formes ordinaires et, s’il est adopté par l’assemblée, il est
 transmis au Conseil d’Etat pour être promulgué comme loi.
-Art. 94
 
+Accepté en votation populaire du 7 fév. 1960, en vigueur depuis le 19 fév. 1960
+(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
+Accepté en votation populaire du 7 fév. 1960, en vigueur depuis le 19 fév. 1960
+(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
+Accepté en votation populaire du 7 fév. 1960, en vigueur depuis le 19 fév. 1960
+(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
+
+21
+
+131.234
+
+Constitutions cantonales
+
+Art. 94
 Nouvel examen
 à la demande du
 Conseil d’Etat
@@ -1478,7 +1490,7 @@ avec ses observations, dans le délai de six mois.
 
 projet élaboré dans la session précédente, le Conseil d’Etat promulgue
 la loi ainsi votée et la rend exécutoire sans nouveau délai.
-Art. 9573
+Art. 9574
 Exclusion de la
 clause d’urgence
 en matière
@@ -1486,9 +1498,9 @@ fiscale
 
 Les lois établissant un impôt nouveau ou l’augmentation d’un impôt
 déjà existant ne peuvent être munies de la clause d’urgence, c’est-àdire soustraites au référendum facultatif.
-Art. 9674
+Art. 9675
 
-Dépense nouvelle75
+Dépense nouvelle76
 
 1 Lorsqu’un député dépose un projet de loi comportant une dépense
 
@@ -1497,34 +1509,10 @@ nouvelle, ce projet doit prévoir la couverture financière de cette dépense pa
 
 dépense nouvelle doit prévoir une recette correspondante si cette dépense excède 60 000 francs. La même disposition s’applique à un
 groupe de dépenses concernant un même objet dont le total excède
-60 000 francs.76
+60 000 francs.77
 3 L’emprunt ne peut être considéré comme recette au sens du présent
 
 article.
-
-72
-73
-74
-75
-76
-
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
-Accepté en votation populaire du 2 fév. 1986. Garantie de l’Ass. féd. du 7 oct. 1986
-(FF 1986 III 389 art. 1 ch. 3, II 985)
-Accepté en votation populaire du 2 fév. 1986. Garantie de l’Ass. féd. du 7 oct. 1986
-(FF 1986 III 389 art. 1 ch. 3, II 985)
-
-21
-
-131.234
-
-Constitutions cantonales
-
 Art. 97
 Couverture
 financière
@@ -1533,11 +1521,35 @@ financière
 
 couverture financière, si cette dépense excède 60 000 francs. La même
 disposition s’applique à un groupe de dépenses nouvelles concernant
-un même objet dont le total excède 60 000 francs.77
+un même objet dont le total excède 60 000 francs.78
 2 L’emprunt ne peut en aucun cas être considéré comme une couver-
 
 ture financière.
-Art. 9878
+
+74
+75
+76
+77
+78
+
+22
+
+Accepté en votation populaire du 7 fév. 1960, en vigueur depuis le 19 fév. 1960
+(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
+Accepté en votation populaire du 7 fév. 1960, en vigueur depuis le 19 fév. 1960
+(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
+Accepté en votation populaire du 2 fév. 1986, en vigueur depuis le 8 mars 1986. Garantie
+de l’Ass. féd. du 7 oct. 1986 (FF 1986 III 389 art. 1 ch. 3, II 985)
+Accepté en votation populaire du 2 fév. 1986, en vigueur depuis le 8 mars 1986. Garantie
+de l’Ass. féd. du 7 oct. 1986 (FF 1986 III 389 art. 1 ch. 3, II 985)
+Accepté en votation populaire du 2 fév. 1986, en vigueur depuis le 8 mars 1986. Garantie
+de l’Ass. féd. du 7 oct. 1986 (FF 1986 III 389 art. 1 ch. 3, II 985)
+
+131.234
+
+Genève
+
+Art. 9879
 Publicité des
 séances
 
@@ -1549,7 +1561,7 @@ Concordats
 et traités
 
 Le Grand Conseil accepte ou rejette les concordats et les traités dans
-les limites tracées par la Constitution fédérale79.
+les limites tracées par la Constitution fédérale80.
 Art. 100
 
 Règlement
@@ -1567,7 +1579,7 @@ Généralités
 
 Le pouvoir exécutif et l’administration générale du canton sont confiés
 à un Conseil d’Etat composé de 7 membres.
-Art. 10280
+Art. 10281
 
 Mode d’élection
 et durée
@@ -1580,39 +1592,39 @@ selon le système majoritaire.
 3 Les conseillers d’Etat sortant de charge sont immédiatement rééligi-
 
 bles.
-77
-78
-79
-80
-
-22
-
-Accepté en votation populaire du 2 fév. 1986. Garantie de l’Ass. féd. du 7 oct. 1986
-(FF 1986 III 389 art. 1 ch. 3, II 985)
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
-RS 101
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
-(RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
-
-131.234
-
-Genève
-
-Art. 10381
+Art. 10382
 Art. 104
 Eligibilité
 
+79
+80
+81
+82
+
 Sont éligibles au Conseil d’Etat les électeurs laïques, âgés de 27 ans
 accomplis.
-Art. 10582
 
+Accepté en votation populaire du 7 fév. 1960, en vigueur depuis le 19 fév. 1960
+(RG 146 27 31 33). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 229 I 1233).
+RS 101
+Accepté en votation populaire du 28 mai 1961, en vigueur depuis le 1er juil. 1961
+(RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
+Abrogé en votation populaire du 28 mai 1961, avec effet au 1er juil. 1961
+(RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
+
+23
+
+131.234
+
+Constitutions cantonales
+
+Art. 10583
 Incompatibilité
 d’ordre familial
 
 Ne peuvent siéger ensemble au Conseil d’Etat des conjoints, des parents en ligne directe, des frères, des soeurs, des frères et soeurs, ainsi
 que des alliés au premier degré.
-Art. 10683
+Art. 10684
 
 Autres incompatibilités
 
@@ -1626,7 +1638,7 @@ b.
 
 avec tout emploi rémunéré ou avec l’exercice d’une activité lucrative;
 
-c.84 avec le mandat de conseiller national ou de conseiller aux
+c.85 avec le mandat de conseiller national ou de conseiller aux
 Etats.
 2 L’entreprise dont le conseiller d’Etat est propriétaire, ou dans la-
 
@@ -1636,38 +1648,12 @@ indirectes, avec l’Etat.
 
 gués des pouvoirs publics, aux conseils d’institutions de droit public,
 de sociétés ou de fondations auxquelles la Confédération, l’Etat ou les
-communes sont intéressés, au sens de l’art. 762 du code des obligations85.
-4 et 5 ...86
+communes sont intéressés, au sens de l’art. 762 du code des obligations86.
+4 et 5 …87
 6 Les conseillers d’Etat doivent, dans les six mois qui suivent la pro-
 
 clamation de leur élection, renoncer à toute activité incompatible avec
 les prescriptions du présent article.
-
-81
-82
-83
-84
-85
-86
-
-Abrogé en votation populaire du 28 mai 1961 (RG 147 471 477 478). Garantie de l’Ass.
-féd. du 29 sept. 1961 (FF 1961 II 661 333).
-Accepté en votation populaire du 6 mars 1960 et entré en vigueur le 6 sept. 1960
-(RG 146 52 67). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 231 I 1611).
-Accepté en votation populaire du 8 déc. 1974. Garantie de l’Ass. féd. du 18 juin 1975
-(FF 1975 II 211 art. 1 ch. 4, I 1645).
-Acceptée en votation populaire du 8 fév. 2009. Garantie de l’Ass. féd. du 8 juin 2010
-(FF 2010 3977 art. 1 ch. 6 1955).
-RS 220
-Abrogés en votation populaire du 8 fév. 2009. Garantie de l’Ass. féd. du 8 juin 2010
-(FF 2010 3977 art. 1 ch. 6 1955).
-
-23
-
-131.234
-
-Constitutions cantonales
-
 7 Les fonctionnaires cantonaux ou municipaux élus conseillers d’Etat
 
 doivent être mis au bénéfice d’un congé pendant la durée de leur mandat.
@@ -1676,12 +1662,34 @@ Décorations
 et pensions
 étrangères
 
+83
+84
+85
+86
+87
+
+24
+
 Aucun conseiller d’Etat ne peut porter de décoration, ni recevoir de
 pension, conférées par une puissance étrangère, lors même qu’il les
 aurait acceptées avant sa nomination.
-Art. 10887
-Art. 109
 
+Accepté en votation populaire du 6 mars 1960, en vigueur depuis le 6 sept. 1960
+(RG 146 52 67). Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 231 I 1611).
+Accepté en votation populaire du 8 déc. 1974, en vigueur depuis le 19 déc. 1977.
+Garantie de l’Ass. féd. du 18 juin 1975 (FF 1975 II 211 art. 1 ch. 4, I 1645).
+Acceptée en votation populaire du 8 fév. 2009, en vigueur depuis le 1er janv. 2010.
+Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 6 1955).
+RS 220
+Abrogés en votation populaire du 8 fév. 2009, avec effet au 1er janv. 2010. Garantie de
+l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 6 1955).
+
+131.234
+
+Genève
+
+Art. 10888
+Art. 109
 Acceptation et
 remplacement
 
@@ -1698,7 +1706,7 @@ remplace devait encore exercer ses fonctions.
 3 S’il ne survient qu’une seule vacance dans les trois mois qui précè-
 
 dent le renouvellement du Conseil d’Etat, le siège n’est pas repourvu.
-Art. 11088
+Art. 11089
 Serment
 
 1 Dans les huit jours qui suivent la date de la validation de l’élection
@@ -1707,33 +1715,36 @@ du Conseil d’Etat, ses membres prêtent serment devant le Grand Conseil réuni
 2 La formule du serment est la suivante:
 
 Je jure ou je promets solennellement:
-d’être fidèle à la République et canton de Genève, d’observer et de
-faire observer religieusement la constitution et les lois, sans jamais
-perdre de vue que mes fonctions ne sont qu’une délégation de la suprême autorité du peuple;
+d’être fidèle à la République et canton de Genève, d’observer et de faire observer religieusement la constitution et les lois, sans jamais perdre de vue que mes fonctions ne sont qu’une délégation de la suprême
+autorité du peuple;
 de maintenir l’indépendance et l’honneur de la république, de même
 que la sûreté et la liberté de tous les citoyens;
 d’être assidu aux séances du Conseil et d’y donner mon avis impartialement et sans aucune acception de personnes;
-
-87
-88
-
-24
-
-Abrogé en votation populaire du 28 mai 1961 (RG 147 471 477 478). Garantie de l’Ass.
-féd. du 29 sept. 1961 (FF 1961 II 661 333).
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
-(RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
-
-131.234
-
-Genève
-
 d’observer tous les devoirs que nous impose notre union à la Confédération suisse et d’en maintenir, de tout mon pouvoir, l’honneur, l’indépendance et la prospérité.
-Art. 11189
+
+Art. 11190
 Entrée en
 fonction
 
+88
+89
+90
+
 1 Le Conseil d’Etat entre en fonction sitôt après avoir prêté serment.
+
+Abrogé en votation populaire du 28 mai 1961, avec effet au 1er juil. 1961
+(RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
+Accepté en votation populaire du 28 mai 1961, en vigueur depuis le 1er juil. 1961
+(RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
+Accepté en votation populaire du 28 mai 1961, en vigueur depuis le 1er juil. 1961
+(RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
+
+25
+
+131.234
+
+Constitutions cantonales
+
 2 Les conseillers d’Etat élus en vertu de l’art. 109, al. 2, entrent en
 
 fonction sitôt après avoir prêté serment devant le Grand Conseil.
@@ -1771,26 +1782,15 @@ Promulgation
 et exécution
 des lois
 
-89
-
 Le Conseil d’Etat promulgue les lois; il est chargé de leur exécution et
 prend à cet effet les règlements et arrêtés nécessaires.
 
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
-(RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
-
-25
-
-131.234
-
-Constitutions cantonales
-
-Art. 117
 Budget et
 compte rendu
 
 1 Le Conseil d’Etat présente, chaque année, au Grand Conseil le bud-
 
+Art. 117
 get des recettes et des dépenses.
 2 Il lui rend compte, chaque année, de l’administration et des finances,
 
@@ -1807,6 +1807,12 @@ cun par un conseiller d’Etat responsable.
 
 Conseil d’Etat et nommé par ce corps. Il a voix consultative dans les
 séances du Conseil d’Etat.
+26
+
+131.234
+
+Genève
+
 Art. 119
 Organisation
 
@@ -1841,24 +1847,18 @@ Art. 123
 Commissions
 temporaires
 
-26
-
 Le Conseil d’Etat ne peut s’adjoindre comme comités auxiliaires que
 des commissions nommées temporairement.
 
-131.234
-
-Genève
-
-Art. 124
 Surveillance des
 tribunaux
 
 1 Sans préjudice des règles relatives à l’organisation intérieure et au
 
+Art. 124
 fonctionnement des tribunaux et sous réserve des compétences disciplinaires du Conseil supérieur de la magistrature, le Conseil d’Etat
 veille à ce que les tribunaux remplissent leurs fonctions avec exactitude.
-2 et 3 ...90
+2 et 3 …91
 
 Art. 125
 Règlements de
@@ -1869,7 +1869,18 @@ police
 fixées par la loi.
 2 Il en ordonne et en surveille l’exécution.
 
-Art. 125 A91
+91
+
+Abrogés en votation populaire du 7 juin 1998, avec effet au 27 juin 1998. Garantie de
+l’Ass. féd. du 21 déc. 1999 (FF 2000 127 art. 1 ch. 5, 1999 4957).
+
+27
+
+131.234
+
+Constitutions cantonales
+
+Art. 125 A92
 1 La police est exercée dans tout le canton par un seul corps de police
 
 placé sous la haute surveillance du Conseil d’Etat.
@@ -1892,31 +1903,18 @@ Art. 127
 Service actif
 extraordinaire
 
-90
-91
-
 Lorsque le Conseil d’Etat appelle à un service actif extraordinaire de
 plus de quatre jours un corps de troupes supérieur à 300 hommes, il est
 tenu d’en rendre compte au Grand Conseil dans le terme de huit jours,
 à dater de celui où les troupes ont été appelées.
 
-Abrogés en votation populaire du 7 juin 1998. Garantie de l’Ass. féd. du 21 déc. 1999
-(FF 2000 127 art. 1 ch. 5, 1999 4957).
-Accepté en votation populaire du 13 juin 1999. Garantie de l’Ass. féd. du 14 juin 2000
-(FF 2000 3419 art. 1 ch. 8 1048).
-
-27
-
-131.234
-
-Constitutions cantonales
-
-Art. 128
 Relations
 extérieures
 
 1 Le Conseil d’Etat est chargé des relations extérieures dans les limites
-de la Constitution fédérale92.
+
+Art. 128
+de la Constitution fédérale93.
 2 Dans tous les cas où le Grand Conseil est appelé à statuer sur les re-
 
 lations extérieures et les affaires fédérales, le préavis du Conseil d’Etat
@@ -1926,6 +1924,19 @@ Responsabilité
 
 1 Le Conseil d’Etat est responsable de ses actes.
 2 La loi règle ce qui concerne cette responsabilité.
+
+92
+93
+
+28
+
+Accepté en votation populaire du 13 juin 1999, en vigueur depuis le 3 juil. 1999. Garantie
+de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 8 1048).
+RS 101
+
+131.234
+
+Genève
 
 Titre IX
 Chapitre I
@@ -1945,37 +1956,15 @@ permanents
 
 1 La loi établit des tribunaux permanents pour juger toutes les causes
 
-civiles, pénales et administratives.93
+civiles, pénales et administratives.94
 2 Elle en régit le nombre, l’organisation et la compétence, dans la
 
-mesure où le droit fédéral n’impose pas de règles à ces égards.94
-3 ...95
+mesure où le droit fédéral n’impose pas de règles à ces égards.95
+3 …96
 4 Il ne peut être établi en aucun cas des tribunaux temporaires excep-
 
-tionnels.96
-
-92
-93
-94
-95
-96
-
-28
-
-RS 101
-Accepté en votation populaire du 17 mai 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
-Accepté en votation populaire du 17 mai 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
-Abrogé en votation populaire du 26 sept. 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1 ch. 9 4149).
-Anciennement al. 2
-
-131.234
-
-Genève
-
-Art. 13297
+tionnels.97
+Art. 13298
 Pouvoir
 judiciaire
 
@@ -1989,16 +1978,41 @@ prud’hommes, sont élus par le Conseil général, en un seul collège, selon l
 4 La loi règle tout ce qui concerne l’exécution du présent article, ainsi
 
 que, même en dérogation au principe constitutionnel, le mode de pourvoir aux fonctions qui deviennent vacantes dans l’intervalle des élections générales.
-Art. 13398
+Art. 13399
 Incompatibilités
 
 1 Les fonctions de juge, de procureur général ou d’autre magistrat du
 
 ministère public, exercées à charge pleine, sont incompatibles avec
 toute autre activité lucrative.
+94
+95
+96
+97
+98
+99
+
+Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011.
+Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 4, 2010 4463).
+Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011.
+Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 4, 2010 4463).
+Abrogé en votation populaire du 26 sept. 2010, avec effet au 1er janv. 2011. Garantie de
+l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 9 4149).
+Anciennement al. 2
+Accepté en votation populaire du 28 mai 1961, en vigueur depuis le 1er juil. 1961
+(RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
+Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011.
+Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 4, 2010 4463).
+
+29
+
+131.234
+
+Constitutions cantonales
+
 2 La loi peut prévoir des exceptions.
 
-Art. 13499
+Art. 134100
 Art. 135
 Conseil supérieur de la magistrature
 
@@ -2009,30 +2023,10 @@ pendant la durée de leur charge à la surveillance d’un Conseil supérieur de
 2 Le Conseil supérieur de la magistrature veille au bon fonctionnement
 des tribunaux, et notamment à ce que les magistrats de l’ordre judiciaire exercent leur charge avec dignité.
 
-Art. 136 et 137100
-Art. 138101
-97
+Art. 136 et 137101
+Art. 138102
 
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
-(RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
-98
-Accepté en votation populaire du 17 mai 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
-99
-Abrogé en votation populaire du 17 mai 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
-100 Abrogés en votation populaire du 17 mai 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
-101 Abrogé en votation populaire du 6 mars 1960 (RG 146 52 67). Garantie de l’Ass. féd. du
-24 juin 1960 (FF 1960 II 231 I 1611).
-
-29
-
-131.234
-
-Constitutions cantonales
-
-Chapitre II102
+Chapitre II103
 Juridiction des prud’hommes (juridiction du travail)
 Art. 139
 Compétence
@@ -2055,6 +2049,24 @@ Election
 
 juridiction des prud’hommes ainsi que le nombre de juges
 prud’hommes émanant de chaque groupe professionnel.
+
+100
+
+Abrogé en votation populaire du 17 mai 2009, avec effet au 1er janv. 2011. Garantie de
+l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 4, 2010 4463).
+101 Abrogés en votation populaire du 17 mai 2009, avec effet au 1er janv. 2011. Garantie de
+l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 4, 2010 4463).
+102 Abrogé en votation populaire du 6 mars 1960, avec effet au 6 sept. 1960 (RG 146 52 67).
+Garantie de l’Ass. féd. du 24 juin 1960 (FF 1960 II 231 I 1611).
+103 Anciennement chap. III. Accepté en votation populaire du 26 sept. 1999, en vigueur depuis
+le 16 oct. 1999. Garantie de l’Ass. féd. du 27 sept. 2000 (FF 2000 4772 art. 1 ch. 4 3310).
+
+30
+
+131.234
+
+Genève
+
 2 Les juges prud’hommes sont élus pour une durée de six ans par le
 
 Grand Conseil, en nombre égal de prud’hommes employeurs et de
@@ -2078,22 +2090,11 @@ moins dans le canton.
 pour être élu comme juge employeur ou salarié. Elle fixe également
 l’organisation de la juridiction des prud’hommes (juridiction du travail).
 
-102
-
-30
-
-Anciennement chap. III. Accepté en votation populaire du 26 sept. 1999. Garantie de
-l’Ass. féd. du 27 sept. 2000 (FF 2000 4772 art. 1 ch. 4 3310).
-
-131.234
-
-Genève
-
 Titre IX A
 
 Cour des comptes
 
-Art. 141103
+Art. 141104
 Cour des
 comptes
 
@@ -2102,13 +2103,28 @@ comptes
 des institutions cantonales de droit public, des organismes subventionnés, ainsi que du secrétariat général de l’Assemblée constituante est
 confié à une Cour des comptes. Les contrôles qu’elle opère relèvent du
 libre choix de la Cour et font l’objet de rapports rendus publics, pouvant comporter des recommandations, qui sont communiqués au
-Conseil d’Etat, au Grand Conseil ainsi qu’à l’entité contrôlée.104
+Conseil d’Etat, au Grand Conseil ainsi qu’à l’entité contrôlée.105
 2 La Cour des comptes est élue par le Conseil général en un seul collè-
 
 ge, selon le système majoritaire.
 3 Sont éligibles à la Cour des comptes les électeurs laïques, jouissant
 
 de leurs droits civiques et âgés de 27 ans accomplis. Les autres conditions d’éligibilité sont fixées dans la loi.
+
+104
+
+Accepté en votation populaire du 27 nov. 2005, en vigueur depuis le 26 janv. 2006.
+Garantie de l’Ass. féd. du 15 mars 2007, à l’exception de la clause de laïcité de l’al. 3
+(FF 2007 2407, 2006 8337).
+105 Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011.
+Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 9 4149).
+
+31
+
+131.234
+
+Constitutions cantonales
+
 4 La Cour des comptes est renouvelée intégralement tous les 6 ans. Les
 
 magistrats sortant de charge sont immédiatement rééligibles. Ils entrent en fonctions sitôt après avoir prêté serment devant le Grand
@@ -2125,22 +2141,7 @@ tes.
 
 comptes, qui est composée d’au moins trois magistrats à plein temps et
 d’au moins un suppléant. Elle règle l’exécution du présent article.
-Art. 142 et 143105
-
-103
-
-Accepté en votation populaire du 27 nov. 2005. Garantie de l’Ass. féd. du 15 mars 2007, à
-l’exception de la clause de laïcité de l’al. 3 (FF 2007 2407, 2006 8337).
-104 Accepté en votation populaire du 26 sept. 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1 ch. 9 4149).
-105 Abrogés en votation populaire du 26 sept. 1999. Garantie de l’Ass. féd. du 27 sept. 2000
-(FF 2000 4772 art. 1 ch. 4 3310).
-
-31
-
-131.234
-
-Constitutions cantonales
+Art. 142 et 143106
 
 Titre X
 Chapitre I
@@ -2148,7 +2149,7 @@ Chapitre I
 Organisation des communes
 Communes et autorités communales
 
-Art. 144106
+Art. 144107
 Limites
 territoriales
 
@@ -2173,6 +2174,19 @@ un maire et à deux adjoints.
 3 Les attributions de l’administration municipale sont déterminées par
 
 la loi.
+106
+
+Abrogés en votation populaire du 26 sept. 1999, avec effet au 16 oct. 1999. Garantie de
+l’Ass. féd. du 27 sept. 2000 (FF 2000 4772 art. 1 ch. 4 3310).
+107 Accepté en votation populaire du 26 nov. 2000, en vigueur depuis le 16 déc. 2000.
+Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 8 4659).
+
+32
+
+131.234
+
+Genève
+
 Art. 147
 Conseils
 municipaux
@@ -2185,10 +2199,6 @@ tre ans.
 Art. 148
 Election
 
-106
-
-32
-
 Les membres des conseils municipaux sont élus, dans chaque commune, au scrutin de liste par un collège composé de tous les électeurs
 communaux:
 a.
@@ -2199,13 +2209,6 @@ b.
 
 pour les communes de 800 habitants et au-dessous, suivant le
 système majoritaire.
-
-Accepté en votation populaire du 26 nov. 2000. Garantie de l’Ass. féd. du 11 déc. 2001
-(FF 2001 6190 art. 1 ch. 8 4659).
-
-131.234
-
-Genève
 
 Art. 149
 Composition
@@ -2232,17 +2235,28 @@ municipaux
 Les conseillers administratifs, les maires et les adjoints qui ne font pas
 partie du conseil municipal ont voix consultative dans ce conseil et
 possèdent le droit d’initiative, mais ne peuvent y voter.
-Art. 152107
+Art. 152108
 
 Conseillers administratifs,
 maires et
 adjoints
 
+108
+
 Les conseillers administratifs, les maires et les adjoints sont élus pour
 quatre ans, selon le système majoritaire, par l’ensemble des électeurs
 de la commune.
-Art. 153
 
+Accepté en votation populaire du 28 mai 1961, en vigueur depuis le 1er juil. 1961
+(RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
+
+33
+
+131.234
+
+Constitutions cantonales
+
+Art. 153
 Dispositions
 législatives
 d’exécution
@@ -2267,20 +2281,9 @@ Art. 154
 Conseil
 municipal
 
-107
-
 La ville de Genève a un conseil municipal de 80 membres.
+Art. 155109
 
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
-(RG 147 471 477 478). Garantie de l’Ass. féd. du 29 sept. 1961 (FF 1961 II 661 333).
-
-33
-
-131.234
-
-Constitutions cantonales
-
-Art. 155108
 Conseil administratif
 
 1 L’administration de la ville de Genève est confiée à un conseil ad-
@@ -2309,11 +2312,23 @@ avec tout emploi rémunéré ou avec l’exercice d’une activité lucrative.
 
 laquelle il exerce une influence sensible, ne peut être en relations
 d’affaires, directes ou indirectes, avec la Ville de Genève et les institutions qui en dépendent.
+
+109
+
+34
+
+Accepté en votation populaire du 8 déc. 1974, en vigueur depuis le 19 déc. 1977. Garantie
+de l’Ass. féd. du 18 juin 1975 (FF 1975 II 211 art. 1 ch. 4, I 1645).
+
+131.234
+
+Genève
+
 6 Les conseillers administratifs peuvent cependant appartenir, à titre de
 
 délégués de pouvoirs publics, aux conseils d’institutions de droit public, de sociétés ou de fondations auxquelles la Confédération, l’Etat
 ou les communes sont intéressés, au sens de l’art. 762 du code des
-obligations109.
+obligations110.
 7 Ils peuvent être également députés au Grand Conseil ou conseillers
 
 nationaux ou aux Etats. Toutefois, seuls deux d’entre eux au plus peuvent être députés au Grand Conseil et un seul conseiller national, et un
@@ -2327,26 +2342,13 @@ administratifs, et lors d’une élection au Grand Conseil ou à l’Assemblée 
 
 la proclamation de leur élection, renoncer à toute activité incompatible
 avec les prescriptions du présent article.
-
-108
-
-Accepté en votation populaire du 8 déc. 1974. Garantie de l’Ass. féd. du 18 juin 1975
-(FF 1975 II 211 art. 1 ch. 4, I 1645).
-109 RS 220
-
-34
-
-131.234
-
-Genève
-
 Art. 156
 Compétences
 
 1 Les compétences du conseil municipal et du conseil administratif de
 
 la ville sont déterminées par la loi.
-2 ...110
+2 …111
 
 Art. 157
 Dépenses
@@ -2358,8 +2360,21 @@ ville sont supportées par cette dernière.
 
 si la loi cantonale sur les routes n’en dispose autrement.
 
-Titre X A111 Services industriels de Genève
-Art. 158112
+110
+111
+
+RS 220
+Abrogé en votation populaire du 13 juin 1999, avec effet au 3 juil. 1999. Garantie de
+l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 8 1048).
+
+35
+
+131.234
+
+Constitutions cantonales
+
+Titre X A112 Services industriels de Genève
+Art. 158113
 Principes. But.
 Siège. Surveillance nouvelle
 
@@ -2384,24 +2399,7 @@ fournir des prestations et des services en matière de télécommunications.
 4 Leur siège est à Genève.
 5 Ils sont placés sous la surveillance du Conseil d’Etat.
 
-110
-
-Abrogé en votation populaire du 13 juin 1999. Garantie de l’Ass. féd. du 14 juin 2000
-(FF 2000 3419 art. 1 ch. 8 1048).
-111 Accepté en votation populaire du 23 sept. 1973. Garantie de l’Ass. féd. du 28 juin 1974
-(FF 1974 II 170 art. 1 ch. 5, I 1224).
-112 Accepté en votation populaire du 16 déc. 2007. Garantie de l’Ass. féd. du 18 déc. 2008
-(FF 2009 465 art. 1 ch. 5, 2008 5497). La garantie fédérale accordée aux modifications
-instaurant un monopole de l’électricité est limitée jusqu’au 31 déc. 2008 car ces
-modifications sont contraires au droit fédéral qui entrera en vigueur le 1er janv. 2009.
-
-35
-
-131.234
-
-Constitutions cantonales
-
-Art. 158 A113
+Art. 158 A114
 Capital de
 dotation
 
@@ -2420,12 +2418,30 @@ totale de ces communes.
 4 Les montants des participations de ces autres communes sont arrêtés
 
 par le Conseil d’Etat.
+112
+
+Accepté en votation populaire du 23 sept. 1973, en vigueur depuis le 27 sept. 1973.
+Garantie de l’Ass. féd. du 28 juin 1974 (FF 1974 II 170 art. 1 ch. 5, I 1224).
+113 Accepté en votation populaire du 16 déc. 2007, en vigueur depuis le 29 janv. 2008.
+Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 5, 2008 5497). La garantie
+fédérale accordée aux modifications instaurant un monopole de l’électricité est limitée
+jusqu’au 31 déc. 2008 car ces modifications sont contraires au droit fédéral qui entrera en
+vigueur le 1er janv. 2009.
+114 Accepté en votation populaire du 23 sept. 1973, en vigueur depuis le 27 sept. 1973.
+Garantie de l’Ass. féd. du 28 juin 1974 (FF 1974 II 170 art. 1 ch. 5, I 1224).
+
+36
+
+131.234
+
+Genève
+
 5 En cas d’augmentation du capital de dotation, il est procédé à sa
 
 nouvelle répartition selon les mêmes principes. Toutefois, en ce qui
 concerne les 15 pour-cent attribués aux communes genevoises autres
 que la Ville de Genève, les participations ne peuvent être réduites.
-Art. 158 B114
+Art. 158 B115
 Propriété.
 Responsabilité
 
@@ -2434,13 +2450,13 @@ Responsabilité
 des droits affectés à leur but, sous réserve des terrains de l’usine des
 Cheneviers, de ceux des installations du réseau primaire et de ceux de
 la station de réalimentation de la nappe du Genevois, qui restent propriété de l’Etat. Ils répondent personnellement et exclusivement de
-leurs dettes et engagements.115
+leurs dettes et engagements.116
 2 En cas de cessation de cette affectation pour cause de dissolution des
 
 Services industriels, le produit net de la liquidation revient à l’Etat, à la
 Ville de Genève et aux autres communes genevoises en proportion de
 leur participation au capital de dotation.
-Art. 158 C116
+Art. 158 C117
 Utilisation du
 domaine public
 et redevances
@@ -2451,28 +2467,11 @@ pour l’installation de leurs réseaux de transport et de distribution contre r
 2 La loi précise les conditions de cette utilisation ainsi que le mode de
 
 calcul des redevances.
-113
-
-Accepté en votation populaire du 23 sept. 1973. Garantie de l’Ass. féd. du 28 juin 1974
-(FF 1974 II 170 art. 1 ch. 5, I 1224).
-114 Accepté en votation populaire du 23 sept. 1973. Garantie de l’Ass. féd. du 28 juin 1974
-(FF 1974 II 170 art. 1 ch. 5, I 1224).
-115 Accepté en votation populaire du 17 juin 2007. Garantie de l’Ass. féd. du 18 déc. 2008
-(FF 2009 465 art. 1 ch. 5, 2008 5497).
-116 Accepté en votation populaire du 23 sept. 1973. Garantie de l’Ass. féd. du 28 juin 1974
-(FF 1974 II 170 art. 1 ch. 5, I 1224).
-
-36
-
-131.234
-
-Genève
-
-Art. 159117
+Art. 159118
 Organisation
 
 L’organisation des Services industriels est réglée dans la loi.
-Art. 160118
+Art. 160119
 
 1 Sont soumis à l’approbation du Grand Conseil:
 Pouvoirs
@@ -2483,6 +2482,30 @@ rendum ne peut s’exercer contre la loi y relative, ni prise dans
 d’Etat
 
 son ensemble, ni dans l’une ou l’autre de ses rubriques;
+
+115
+116
+117
+118
+119
+
+Accepté en votation populaire du 23 sept. 1973, en vigueur depuis le 27 sept. 1973.
+Garantie de l’Ass. féd. du 28 juin 1974 (FF 1974 II 170 art. 1 ch. 5, I 1224).
+Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 5 juil. 2007. Garantie
+de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 5, 2008 5497).
+Accepté en votation populaire du 23 sept. 1973, en vigueur depuis le 27 sept. 1973.
+Garantie de l’Ass. féd. du 28 juin 1974 (FF 1974 II 170 art. 1 ch. 5, I 1224).
+Accepté en votation populaire du 27 sept. 1998, en vigueur depuis le 22 oct. 1998.
+Garantie de l’Ass. féd. du 21 déc. 1999 (FF 2000 127 art. 1 ch. 5, 1999 4957).
+Accepté en votation populaire du 23 sept. 1973, en vigueur depuis le 27 sept. 1973.
+Garantie de l’Ass. féd. du 28 juin 1974 (FF 1974 II 170 art. 1 ch. 5, I 1224).
+
+37
+
+131.234
+
+Constitutions cantonales
+
 b.
 
 le rapport annuel de gestion comportant le compte de profits et
@@ -2531,8 +2554,8 @@ les nominations aux fonctions supérieures de l’administration
 désignées par le statut du personnel.
 
 Titre X B
-Transports119
-120
+Transports120
+121
 Chapitre I Liberté du choix du mode de transport
 Art. 160 A
 Choix du mode
@@ -2540,24 +2563,7 @@ de transport
 
 La liberté individuelle du choix du mode de transport est garantie.
 
-117
-
-Accepté en votation populaire du 27 sept. 1998. Garantie de l’Ass. féd. du 21 déc. 1999
-(FF 2000 127 art. 1 ch. 5, 1999 4957).
-118 Accepté en votation populaire du 23 sept. 1973. Garantie de l’Ass. féd. du 28 juin 1974
-(FF 1974 II 170 art. 1 ch. 5, I 1224).
-119 Accepté en votation populaire du 2 juin 2002. Garantie de l’Ass. féd. du 24 sept. 2003
-(FF 2003 6299 art. 1 ch. 5 2999).
-120 Accepté en votation populaire du 2 juin 2002. Garantie de l’Ass. féd. du 24 sept. 2003
-(FF 2003 6299 art. 1 ch. 5 2999).
-
-37
-
-131.234
-
-Constitutions cantonales
-
-Chapitre II121
+Chapitre II122
 
 Transports privés
 
@@ -2566,11 +2572,27 @@ Principes
 Objectif
 Moyens
 
+120
+
 1 Le réseau routier des communes et du canton est conçu et organisé,
 
 dans les limites du droit fédéral, de manière à assurer un équilibre entre les divers modes de transport. Il doit répondre aux besoins de mobilité de la population, des entreprises et des visiteurs par une bonne
 accessibilité de l’agglomération urbaine et de l’ensemble du territoire
 cantonal.
+
+Accepté en votation populaire du 2 juin 2002, en vigueur depuis le 29 juin 2002. Garantie
+de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 5 2999).
+121 Accepté en votation populaire du 2 juin 2002, en vigueur depuis le 29 juin 2002. Garantie
+de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 5 2999).
+122 Accepté en votation populaire du 2 juin 2002, en vigueur depuis le 29 juin 2002. Garantie
+de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 5 2999).
+
+38
+
+131.234
+
+Genève
+
 2 Le réseau routier des communes et du canton est conçu et organisé,
 
 dans les limites du droit fédéral, par les autorités cantonales de manière à assurer la meilleure fluidité possible du trafic privé, ainsi
@@ -2578,15 +2600,15 @@ qu’une accessibilité optimale au centre ville en complémentarité avec
 les transports publics.
 3 L’objectif énoncé à l’al. 2 est réalisé de la manière suivante:
 
-a. et b. ...122
+a. et b.123 …
 c.
 
 le stationnement des véhicules automobiles est organisé de
 manière à répondre aux besoins propres des divers types
 d’usagers.
 
-Chapitre III Transports publics123
-Art. 160 C124
+Chapitre III Transports publics124
+Art. 160 C125
 1 L’Etat, dans les limites du droit fédéral, prend les mesures nécessaiOrganisation et
 développement.
 Objectif. Etablis- res à l’organisation et au développement du réseau des lignes de transsement de droit
@@ -2605,23 +2627,6 @@ ment dans une perspective de complémentarité entre les différents modes de d�
 
 ports publics. Cet établissement est soumis à la surveillance du Conseil
 d’Etat.
-121
-
-Accepté en votation populaire du 2 juin 2002. Garantie de l’Ass. féd. du 24 sept. 2003
-(FF 2003 6299 art. 1 ch. 5 2999).
-122 Lettres déclarées invalides par décision du Grand Conseil du 17.03.2000, le recours
-interjeté contre cette décision a été rejeté par arrêt du Tribunal fédéral du 26.01.2001.
-123 Accepté en votation populaire du 2 juin 2002. Garantie de l’Ass. féd. du 24 sept. 2003
-(FF 2003 6299 art. 1 ch. 5 2999).
-124 Anciennement art. 160 A. Accepté en votation populaire du 10 mars 1996. Garantie de
-l’Ass. féd. du 5 juin 1997 (FF 1997 III 874 art. 1 ch. 6, I 1327).
-
-38
-
-131.234
-
-Genève
-
 4 Les rapports entre l’Etat et l’établissement font l’objet d’un contrat
 de droit public qui, dans les limites de la loi, détermine en particulier
 les prestations de l’établissement, les conditions d’exploitation du réseau et les contributions financières de l’Etat pour une période pluriannuelle.
@@ -2631,7 +2636,23 @@ seil. Le référendum ne peut s’exercer contre la loi y relative, qui comprend
 contrat.
 6 La loi règle tout ce qui concerne l’exécution du présent titre.
 
-Titre X C125 Protection de l’environnement
+123
+
+Lettres déclarées invalides par décision du Grand Conseil du 17 mars 2000, le recours
+interjeté contre cette décision a été rejeté par arrêt du TF du 26.01.2001.
+124 Accepté en votation populaire du 2 juin 2002, en vigueur depuis le 29 juin 2002. Garantie
+de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 5 2999).
+125 Anciennement art. 160 A. Accepté en votation populaire du 10 mars 1996, en vigueur
+depuis le 1er janv. 1996. Garantie de l’Ass. féd. du 5 juin 1997 (FF 1997 III 874 art. 1
+ch. 6, I 1327).
+
+39
+
+131.234
+
+Constitutions cantonales
+
+Titre X C126 Protection de l’environnement
 Art. 160 D
 Principe.
 Moyens. Participation
@@ -2649,7 +2670,7 @@ environnement, l’air, l’eau et le sol.
 certée; il contrôle en particulier l’évolution de l’état de l’environnement.
 5 Il veille notamment:
 
-a.126 à la coordination des activités des services chargés de la protection de l’eau, de l’air, du sol et du sous-sol contre les pollutions, de la gestion des déchets, de la lutte contre le bruit, le
+a.127 à la coordination des activités des services chargés de la protection de l’eau, de l’air, du sol et du sous-sol contre les pollutions, de la gestion des déchets, de la lutte contre le bruit, le
 gaspillage d’énergie et des ressources;
 b.
 
@@ -2661,37 +2682,41 @@ d’installations avec les exigences de la protection de l’environnement, de l
 peut entendre les groupements et milieux intéressés et, le cas
 échéant, les associer aux mesures décidées.
 
-125
-
-Anciennement art. 160 B. Accepté en votation populaire du 7 mars 1982. Garantie de
-l’Ass. féd. du 16 déc. 1982 (FF 1982 III 1087 art. 1 ch. 4 725).
-126 Accepté en votation populaire du 26 nov. 2000. Garantie de l’Ass. féd. du 11 déc. 2001
-(FF 2001 6190 art. 1 ch. 8 4659).
-
-39
-
-131.234
-
-Constitutions cantonales
-
-Titre X D127 Energie
+Titre X D128 Energie
 Art. 160 E
 Principes
 
 1 La politique cantonale en matière d’approvisionnement, de transfor-
 
 mation, de distribution et d’utilisation de l’énergie est fondée, dans les
-limites du droit fédéral, sur la conservation de l’énergie, le développement prioritaire des sources d’énergie renouvelables et le respect de
+limites du droit fédéral, sur la conservation de l’énergie, le dévelop-
+
+126
+
+Anciennement art. 160 B. Accepté en votation populaire du 7 mars 1982, en vigueur
+depuis le 27 mars 1982. Garantie de l’Ass. féd. du 16 déc. 1982 (FF 1982 III 1087 art. 1
+ch. 4 725).
+127 Accepté en votation populaire du 26 nov. 2000, en vigueur depuis le 16 déc. 2000.
+Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 8 4659).
+128 Anciennement art. 160 C. Accepté en votation populaire du 7 déc. 1986, en vigueur depuis
+le 25 déc. 1986. Garantie de l’Ass. féd. du 20 juin 1988 sous la réserve que l’art. 160 C al.
+5 soit appliqué en conformité avec l’art. 24quinquies cst. et la législation fédérale qui en
+résulte (FF 1988 II 1127 I 221; RS 1 3). Voir actuellement la Cst. du 18 avril 1999 (RS
+101).
+
+40
+
+131.234
+
+Genève
+
+pement prioritaire des sources d’énergie renouvelables et le respect de
 l’environnement.
 2 Cette politique est réalisée par les autorités cantonales et communa-
 
 les, l’administration et les établissements publics dans le cadre de leurs
 attributions.
 3 La conservation de l’énergie est obtenue notamment:
-
-127
-
-40
 
 a.
 
@@ -2724,27 +2749,19 @@ des investissements et des équipements;
 c.
 
 dans le secteur industriel:
+1. par la collaboration entre autorités publiques, services publics et industries en vue d’une utilisation optimale de
+l’énergie primaire, notamment par l’installation de production chaleur-force et la récupération de la chaleur,
+2. par la récupération et le recyclage des matières et des déchets lorsqu’il en résulte une économie d’énergie appréciable,
+3. par l’encouragement de l’amélioration de la durabilité des
+objets manufacturés;
 
-Anciennement art. 160 C. Accepté en votation populaire du 7 déc. 1986. Garantie de
-l’Ass. féd. du 20 juin 1988 sous la réserve que l’art. 160 C al. 5 soit appliqué en
-conformité avec l’art. 24quinquies cst. et la législation fédérale qui en résulte (FF 1988 II
-1127 I 221; RS 1 3). Voir actuellement la Cst. du 18 avril 1999 (RS 101).
+41
 
 131.234
 
-Genève
+Constitutions cantonales
 
-1.
-
-2.
-3.
 d.
-
-par la collaboration entre autorités publiques, services publics et industries en vue d’une utilisation optimale de
-l’énergie primaire, notamment par l’installation de production chaleur-force et la récupération de la chaleur,
-par la récupération et le recyclage des matières et des déchets lorsqu’il en résulte une économie d’énergie appréciable,
-par l’encouragement de l’amélioration de la durabilité des
-objets manufacturés;
 
 dans le secteur de l’approvisionnement et la transformation de
 l’énergie:
@@ -2791,13 +2808,13 @@ crivent dans les objectifs du présent article. Les établissements publics
 sont liés par ces objectifs dans l’utilisation de leurs droits sociaux.
 7 La loi règle tout ce qui concerne l’exécution du présent article.
 
-41
+42
 
 131.234
 
-Constitutions cantonales
+Genève
 
-Titre X E128
+Titre X E129
 Logement et protection des locataires et des habitants
 Art. 160 F
 Référendum
@@ -2810,17 +2827,14 @@ adoptées par le Peuple à la suite d’une initiative populaire ou qui ont
 initiative populaire, doit être soumise obligatoirement à votation
 populaire. Il s’agit des lois suivantes dans leur état exécutoire au jour
 du dépôt de l’initiative populaire à l’origine du présent article:
-a.
-
-la loi modifiant diverses lois concernant le Tribunal des baux
-et loyers, à savoir les art. 29, 30, 35 B et 56 M à 56 P de la loi
-d’organisation judiciaire et les art. 426 à 448 de la loi de procédure civile, du 4 décembre 1977;
-
-b.
-
-la loi instituant la commission de conciliation en matière de
-baux et loyers, du 4 décembre 1977;
-
+a.130 la loi sur l’organisation judiciaire, du 26 septembre 2010, dans
+la mesure où elle concerne la commission de conciliation en
+matière de baux et loyers ou les compétences et la composition
+du Tribunal et de la chambre des baux et loyers, à savoir les
+art. 1, let. b, ch. 2 et 3, 83, al. 3 et 4, 88 à 90, 117, al. 3, 121 et
+122;
+b.131 la loi organisant la commission de conciliation en matière de
+baux et loyers, du 28 novembre 2010;
 c.
 
 la loi générale sur le logement et la protection des locataires,
@@ -2837,6 +2851,27 @@ la loi sur les plans d’utilisation du sol, à savoir les art. 15 A à
 15 G de la loi sur l’extension des voies de communication et
 l’aménagement des quartiers ou localités, du 26 juin 1983.
 
+f.132 les art. 10, 17, al. 1, et 26 de la loi d’application du code civil
+suisse et autres lois fédérales en matière civile, du
+28 novembre 2010.
+
+129
+
+Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 20 janv. 2007.
+Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 4, 5361).
+130 Accepté en votation populaire le 15 mai 2011, en vigueur depuis le 30 août 2011. Garantie
+de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 7, 2012 7877).
+131 Accepté en votation populaire le 15 mai 2011, en vigueur depuis le 30 août 2011. Garantie
+de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 7, 2012 7877).
+132 Accepté en votation populaire le 15 mai 2011, en vigueur depuis le 30 août 2011. Garantie
+de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 7, 2012 7877).
+
+43
+
+131.234
+
+Constitutions cantonales
+
 Titre XI
 
 Instruction publique
@@ -2849,10 +2884,6 @@ Généralités
 qui sont en tout ou en partie à la charge de l’Etat.
 2 Ces établissements forment un ensemble qui comprend:
 
-128
-
-42
-
 a.
 
 l’enseignement primaire;
@@ -2864,13 +2895,6 @@ l’enseignement secondaire;
 c.
 
 l’enseignement supérieur et universitaire.
-
-Accepté en votation populaire du 24 sept. 2006. Garantie de l’Ass. féd. du 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 4, 5361).
-
-131.234
-
-Genève
 
 Art. 162
 Enseignement
@@ -2917,13 +2941,21 @@ conformer aux lois générales ainsi qu’aux règlements de police sur
 leur exercice extérieur.
 2 Les Eglises peuvent, en se conformant aux prescriptions du code fé-
 
-déral des obligations129, acquérir la personnalité civile avec toutes les
+déral des obligations133, acquérir la personnalité civile avec toutes les
+133
+
+44
+
+RS 220
+
+131.234
+
+Genève
+
 conséquences juridiques qui en découlent. Elles peuvent se constituer
 en fondation.
 Art. 166
 Edifices religieux
-
-129
 
 1 Les temples, églises, cures ou presbytères qui sont propriété commu-
 
@@ -2931,15 +2963,6 @@ nale conservent leur destination religieuse. Ils demeurent comme par le
 passé gratuitement affectés au culte qui s’y exerçait avant le 1er janvier
 1909. La cojouissance ne peut avoir lieu que du consentement de la
 communauté occupante.
-
-RS 220
-
-43
-
-131.234
-
-Constitutions cantonales
-
 2 Sous réserve de l’approbation du Conseil d’Etat, les communes ont la
 
 faculté de transférer la propriété de ces édifices aux représentants du
@@ -2959,7 +2982,7 @@ Titre XIII
 
 Assistance publique
 
-Art. 168130
+Art. 168134
 Principe et autorité responsable
 
 1 L’assistance publique est destinée à venir en aide aux personnes qui
@@ -2973,8 +2996,20 @@ nales ou communales et à celles des assurances sociales.
 
 veillance du Conseil d’Etat et plus spécialement sous le contrôle des
 départements qu’il en charge.
-Art. 169131
+Art. 169135
 Organismes
+134
+
+Accepté en votation populaire du 15 juin 1980, en vigueur depuis le 5 juil. 1980. Garantie
+de l’Ass. féd. du 4 mars 1981 (FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
+135 Accepté en votation populaire du 15 juin 1980, en vigueur depuis le 5 juil. 1980. Garantie
+de l’Ass. féd. du 4 mars 1981 (FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
+
+45
+
+131.234
+
+Constitutions cantonales
 
 Les organismes chargés de l’assistance publique sont:
 a.
@@ -2986,26 +3021,10 @@ b.
 les autres organismes publics ou privés auxquels la loi attribue
 de telles tâches.
 
-Art. 170132
+Art. 170136
 Hospice général
 
-130
-
 1 L’hospice général est géré par une commission administrative.
-
-Accepté en votation populaire du 15 juin 1980. Garantie de l’Ass. féd. du 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-131 Accepté en votation populaire du 15 juin 1980. Garantie de l’Ass. féd. du 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-132 Accepté en votation populaire du 15 juin 1980. Garantie de l’Ass. féd. du 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-
-44
-
-131.234
-
-Genève
-
 2 Il conserve les biens qui lui sont propres et qui composent sa fortune;
 
 ceux-ci ne peuvent être détournés de leur destination et doivent rester
@@ -3013,13 +3032,13 @@ séparés de ceux de l’Etat.
 3 Les revenus qui proviennent de ses biens propres ainsi que les autres
 
 ressources qui lui échoient sont destinés à l’assistance et à l’aide sociale.
-Art. 170 A133
+Art. 170 A137
 Couverture
 du déficit
 
 Le déficit des organismes chargés de l’assistance publique est couvert
 par un crédit porté chaque année au budget de l’Etat.
-Art. 170 B134
+Art. 170 B138
 
 Dispositions
 législatives
@@ -3028,8 +3047,8 @@ d’exécution
 La loi règle tout ce qui concerne l’application du présent titre.
 
 Titre XIII A
-Soins médicaux et établissements publics médicaux135
-Art. 171136
+Soins médicaux et établissements publics médicaux139
+Art. 171140
 Principe et
 autorité responsable
 
@@ -3040,39 +3059,40 @@ médicale et auxiliaire.
 2 L’activité de chacun de ces secteurs médicaux et les modalités de
 
 leur collaboration sont définies par la loi.
-3 Les établissements publics médicaux sont placés sous la direction
 
-générale et la surveillance du Conseil d’Etat et plus spécialement sous
-le contrôle des départements qu’il en charge.
-Art. 172137
-Institutions
-
-133
-134
-135
 136
 137
+138
+139
+140
 
-Les établissements publics médicaux sont ceux définis par la loi.
+46
 
-Accepté en votation populaire du 15 juin 1980. Garantie de l’Ass. féd. du 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-Accepté en votation populaire du 15 juin 1980. Garantie de l’Ass. féd. du 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-Accepté en votation populaire du 15 juin 1980. Garantie de l’Ass. féd. du 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-Accepté en votation populaire du 15 juin 1980. Garantie de l’Ass. féd. du 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-Accepté en votation populaire du 15 juin 1980. Garantie de l’Ass. féd. du 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-
-45
+Accepté en votation populaire du 15 juin 1980, en vigueur depuis le 5 juil. 1980. Garantie
+de l’Ass. féd. du 4 mars 1981 (FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
+Accepté en votation populaire du 15 juin 1980, en vigueur depuis le 5 juil. 1980. Garantie
+de l’Ass. féd. du 4 mars 1981 (FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
+Accepté en votation populaire du 15 juin 1980, en vigueur depuis le 5 juil. 1980. Garantie
+de l’Ass. féd. du 4 mars 1981 (FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
+Accepté en votation populaire du 15 juin 1980, en vigueur depuis le 5 juil. 1980. Garantie
+de l’Ass. féd. du 4 mars 1981 (FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
+Accepté en votation populaire du 15 juin 1980, en vigueur depuis le 5 juil. 1980. Garantie
+de l’Ass. féd. du 4 mars 1981 (FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
 
 131.234
 
-Constitutions cantonales
+Genève
 
-Art. 173138
+3 Les établissements publics médicaux sont placés sous la direction
+générale et la surveillance du Conseil d’Etat et plus spécialement sous
+le contrôle des départements qu’il en charge.
+
+Art. 172141
+Institutions
+
+Les établissements publics médicaux sont ceux définis par la loi.
+Art. 173142
+
 Administration.
 Couverture du
 déficit
@@ -3101,7 +3121,7 @@ Titre XIV
 
 Dispositions diverses
 
-Art. 174 A139
+Art. 174 A143
 Gestion de l’Etat
 
 1 La gestion de l’Etat doit être économe et efficace; elle respecte le
@@ -3117,11 +3137,24 @@ majorité absolue des membres composant le Grand Conseil.
 
 subventions qu’il octroie sont efficaces, nécessaires et supportables
 financièrement. Il renonce aux prestations et subventions qui ne répondent pas à ces conditions.
-Art. 174 B140
+141
+
+Accepté en votation populaire du 15 juin 1980, en vigueur depuis le 5 juil. 1980. Garantie
+de l’Ass. féd. du 4 mars 1981 (FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
+142 Accepté en votation populaire du 15 juin 1980, en vigueur depuis le 5 juil. 1980. Garantie
+de l’Ass. féd. du 4 mars 1981 (FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
+143 Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 13 janv. 2009.
+Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 4, 5361).
+
+47
+
+131.234
+
+Constitutions cantonales
+
+Art. 174 B144
 Organisation
 administrative
-
-138
 
 1 L’administration
 
@@ -3129,19 +3162,6 @@ de l’Etat de Genève et des communes doit être
 fonctionnelle, efficace et structurée de manière à éviter des lenteurs,
 des travaux faits à double et, d’une manière générale, des dépenses
 sans relation avec le résultat recherché.
-
-Accepté en votation populaire du 15 juin 1980. Garantie de l’Ass. féd. du 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-139 Accepté en votation populaire du 30 nov. 2008. Garantie de l’Ass. féd. du 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 4, 5361).
-140 Anciennement art. 174 A. Accepté en votation populaire du 25 juin 1995. Garantie de
-l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 7, I 1249).
-
-46
-
-131.234
-
-Genève
 
 2 A cet effet et chaque fois qu’il l’estime nécessaire, le Conseil d’Etat
 
@@ -3190,26 +3210,27 @@ Congrégations
 
 Art. 176
 ton, sans l’autorisation du Grand Conseil, qui statue après avoir entendu le préavis du Conseil d’Etat.
+
+144
+
+48
+
+Anciennement art. 174 A. Accepté en votation populaire du 25 juin 1995, en vigueur
+depuis le 25 juil. 1995. Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch.
+7, I 1249).
+
+131.234
+
+Genève
+
 2 Cette autorisation est toujours révocable.
 
-Art. 177141
+Art. 177145
 Banque cantonale de Genève
-
-141
 
 1 La Banque cantonale de Genève, créée par la fusion de la Caisse
 
 d’épargne de la République et canton de Genève, fondée en 1816, et la
-
-Accepté en votation populaire du 6 juin 1993. Garantie de l’Ass. féd. du 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
-
-47
-
-131.234
-
-Constitutions cantonales
-
 Banque hypothécaire du canton de Genève, fondée en 1847, est une
 société anonyme de droit public.
 2 La Banque cantonale de Genève a pour but principal de contribuer au
@@ -3230,7 +3251,7 @@ salarié de l’Etat ne peut accepter un titre, une décoration, des émoluments
 2 Cette autorisation est donnée par le Grand Conseil pour ses membres
 
 et par le Conseil d’Etat pour les employés et les fonctionnaires publics.
-Art. 178 A142
+Art. 178 A146
 Chasse
 
 1 La chasse aux mammifères et oiseaux est interdite sous toutes ses
@@ -3240,7 +3261,7 @@ formes sur l’ensemble du territoire du canton de Genève.
 
 représentants des associations protectrices des animaux et de la nature,
 lever l’interdiction pour assurer une sélection et un meilleur état sanitaire de la faune ou pour détruire les espèces nuisibles.
-Art. 178 B143
+Art. 178 B147
 Protection de
 l’hygiène
 publique et de la
@@ -3253,6 +3274,22 @@ la protection de la santé, le Conseil d’Etat est chargé de prendre des
 mesures contre les atteintes à l’hygiène et à la santé de la population
 résultant de l’exposition à la fumée du tabac, dont il est démontré
 scientifiquement qu’elle entraîne la maladie, l’invalidité et la mort.
+
+145
+
+Accepté en votation populaire du 6 juin 1993, en vigueur depuis le 1er janv. 1994.
+Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
+146 Accepté en votation populaire du 19 mai 1974, en vigueur depuis le 1er juin 1974.
+Garantie de l’Ass. féd. du 17 déc. 1976 (FF 1976 III 1570 art. 1 ch. 6 1042).
+147 Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er juil. 2008.
+Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 4 981).
+
+49
+
+131.234
+
+Constitutions cantonales
+
 2 Afin de protéger l’ensemble de la population, il est interdit de fumer
 
 dans les lieux publics intérieurs ou fermés, tout particulièrement dans
@@ -3261,22 +3298,9 @@ ceux qui sont soumis à une autorisation d’exploitation.
 
 a.
 
-142
-
 tous les bâtiments ou locaux publics dépendant de l’Etat et des
 communes ainsi que de toutes autres institutions de caractère
 public;
-
-Accepté en votation populaire du 19 mai 1974. Garantie de l’Ass. féd. du 17 déc. 1976
-(FF 1976 III 1570 art. 1 ch. 6 1042).
-143 Accepté en votation populaire du 24 fév. 2008. Garantie de l’Ass. féd. du 28 mai 2009
-(FF 2009 4309 art. 1 ch. 4 981).
-
-48
-
-131.234
-
-Genève
 
 b.
 
@@ -3298,7 +3322,7 @@ e.
 
 les autres lieux ouverts au public tels que définis par la loi.
 
-Art. 178 C144
+Art. 178 C148
 Chiens dangereux
 Interdictions et
 mesures de
@@ -3330,23 +3354,23 @@ dites d’attaque. Le Conseil d’Etat adopte des règles quant à l’utilisati
 d’une peine pénale de police et entraîne le séquestre ainsi que, le cas
 échéant, l’euthanasie de l’animal. L’autorité compétente peut retirer
 l’effet suspensif aux recours interjetés contre ces mesures, qui sont
+148
+
+50
+
+Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er juil. 2008.
+Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 4 981).
+
+131.234
+
+Genève
+
 également applicables aux chiens de grande taille, au sens de l’al. 3,
 n’ayant pas fait l’objet d’une autorisation de détention.
 6 L’application des dispositions du présent article est confiée à une
 
 autorité désignée par le Conseil d’Etat, laquelle doit présenter chaque
 année au Grand Conseil un rapport sur ses activités.
-
-144
-
-Accepté en votation populaire du 24 fév. 2008. Garantie de l’Ass. féd. du 28 mai 2009
-(FF 2009 4309 art. 1 ch. 4 981).
-
-49
-
-131.234
-
-Constitutions cantonales
 
 Titre XV
 
@@ -3361,7 +3385,7 @@ voté suivant les formes prescrites pour les lois ordinaires.
 2 Il est ensuite porté à la sanction du Conseil général.
 3 La majorité absolue des votants décide de l’acceptation ou du rejet.
 
-Art. 180145
+Art. 180149
 
 Titre XVI
 
@@ -3371,9 +3395,7 @@ Art. 181
 Clause
 abrogatoire
 
-145
-
-50
+149
 
 Sont abrogées les lois constitutionnelles.
 a.
@@ -3418,23 +3440,25 @@ j.
 
 décrétant l’incompatibilité des fonctions de conseiller d’Etat et
 de celles des magistrats de l’ordre judiciaire (à l’exception des
+
+Abrogé en votation populaire du 7 mars 1993, avec effet au 27 mars 1993.
+Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
+
+51
+
+131.234
+
+Constitutions cantonales
+
 juges à la Cour de cassation, des juges suppléants, des juges
 assesseurs et des juges de conseils de prud’hommes) avec le
 mandat de député au Grand Conseil et abrogeant l’art. 69 de la
 constitution du 24 mai 1847, du 13 mars 1926;
-
 k.
 
 abrogeant la loi constitutionnelle sur le référendum obligatoire
 en matière financière du 9 mars 1927 et la remplaçant par
 d’autres dispositions, du 21 février 1931;
-
-Abrogé en votation populaire du 7 mars 1993. Garantie de l’Ass. féd. du 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
-
-131.234
-
-Genève
 
 l.
 
@@ -3442,7 +3466,7 @@ abrogeant la loi constitutionnelle du 13 septembre 1919 pour
 l’élection par le peuple des députés au Conseil des Etats et la
 remplaçant par des dispositions nouvelles, du 9 mai 1931.
 
-Art. 182146
+Art. 182150
 Dispositions
 transitoires
 
@@ -3455,13 +3479,13 @@ dernière de pouvoirs de police limités.
 
 dépôt de l’initiative populaire à l’origine de l’art. 160 F et l’entrée en
 vigueur de cet article, sont soumises au référendum populaire obligatoire dans les quatre mois qui suivent l’adoption de l’initiative. A
-défaut, elles sont annulées de plein droit.147
+défaut, elles sont annulées de plein droit.151
 3 Si la votation populaire prévue à l’al. 2 aboutit à une annulation de la
 
 modification légale, cette annulation prend effet à la date de la votation
 populaire et s’applique aux procédures pendantes devant l’autorité
 administrative et aux décisions qui ne sont pas entrées en force, notamment pour cause de recours. La même règle vaut en cas
-d’annulation de plein droit d’une modification légale.148
+d’annulation de plein droit d’une modification légale.152
 4 L’interdiction des chiens dangereux, au sens de l’art. 178C, al. 1 et 2,
 
 n’est pas applicable aux animaux qui se trouvent légalement sur le
@@ -3471,43 +3495,38 @@ doivent déclarer ces chiens à l’autorité compétente et obtenir, dans le
 délai d’une année, une autorisation de détention au sens de l’al. 3. De
 plus, les chiens visés par les al. 1 et 2 doivent être tenus en laisse et
 muselés, lorsqu’ils ne sont pas enfermés, et ils doivent être castrés ou
-stérilisés pour éviter une reproduction.149
+stérilisés pour éviter une reproduction.153
+
+150
+
+Accepté en votation populaire du 13 juin 1999, en vigueur depuis le 3 juil. 1999.
+Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 8, 1048).
+151 Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 20 janv. 2007.
+Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 4, 5361).
+152 Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 20 janv. 2007.
+Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 4, 5361).
+153 Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er juil. 2008.
+Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 4 981).
+
+52
+
+131.234
+
+Genève
+
 5 L’art. 106, al. 1, let. c, déploie ses effets pour la première fois lors du
 
-premier renouvellement du Conseil d’Etat consécutif à son adoption.150
+premier renouvellement du Conseil d’Etat consécutif à son adoption.154
 6 Les dispositions transitoires relatives aux juridictions de la loi sur
 
 l’organisation judiciaire, du 9 octobre 2009, dans leur teneur à cette
 date, peuvent prévoir l’élection des magistrats du pouvoir judiciaire
-146
-147
-148
-149
-150
-
-Accepté en votation populaire du 13 juin 1999. Garantie de l’Ass. féd. du 14 juin 2000
-(FF 2000 3419 art. 1 ch. 8, 1048).
-Accepté en votation populaire du 24 sept. 2006. Garantie de l’Ass. féd. du 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 4, 5361).
-Accepté en votation populaire du 24 sept. 2006. Garantie de l’Ass. féd. du 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 4, 5361).
-Accepté en votation populaire du 24 fév. 2008. Garantie de l’Ass. féd. du 28 mai 2009
-(FF 2009 4309 art. 1 ch. 4 981).
-Accepté en votation populaire du 8 fév. 2009. Garantie de l’Ass. féd. du 8 juin 2010
-(FF 2010 3977 art. 1 ch. 6 1955).
-
-51
-
-131.234
-
-Constitutions cantonales
-
 par le Grand Conseil, respectivement leur maintien ou leur transfert de
-plein droit dans une juridiction, en dérogation au principe constitutionnel de l’élection par le Conseil général.151
+plein droit dans une juridiction, en dérogation au principe constitutionnel de l’élection par le Conseil général.155
 
-Loi constitutionnelle modifiant la constitution de la
-République et canton de Genève
-(Une nouvelle constitution pour Genève) (A 2 01)152
+Loi constitutionnelle du 4 mai 2007 modifiant la
+constitution de la République et canton de Genève
+(Une nouvelle constitution pour Genève) (A 2 01)156
 Article unique
 La constitution de la République et canton de Genève, du 24 mai 1847,
 est complétée par la loi constitutionnelle «Une nouvelle constitution
@@ -3535,10 +3554,24 @@ Art. 4
 
 Election
 
-151
-
 L’Assemblée constituante est élue comme le Grand Conseil, sous
 réserve des règles suivantes:
+
+154
+
+Accepté en votation populaire du 8 fév. 2009, avec effet au 1er janv. 2010.
+Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 6 1955).
+155 Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011.
+Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 9 4149).
+156 Acceptée en votation populaire du 24 fév. 2008, en vigueur depuis le 1er juil. 2008.
+Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 4, 2010 7239).
+
+53
+
+131.234
+
+Constitutions cantonales
+
 a.
 
 elle est composée de 80 membres;
@@ -3555,17 +3588,6 @@ d.
 
 les dispositions relatives aux incompatibilités et à la durée de
 fonction ne s’appliquent pas;
-
-Accepté en votation populaire du 26 sept. 2010. Garantie de l’Ass. féd. du 29 sept. 2011
-(FF 2011 7019 art. 1 ch. 9 4149).
-152 Acceptée en votation populaire du 24 fév. 2008. Garantie de l’Ass. féd. du 2 mars 2011
-(FF 2011 2737 art. 1 ch. 4, 2010 7239).
-
-52
-
-131.234
-
-Genève
 
 e.
 
@@ -3584,7 +3606,7 @@ ment. Elle s’organise en commissions, dont une commission de rédaction.
 Art. 6
 Fonctionnement
 
-1 L’Assemblée constituante dispose d’un secrétariat général153, qui lui
+1 L’Assemblée constituante dispose d’un secrétariat général157, qui lui
 
 fournit l’appui nécessaire à l’exécution de ses travaux. Le secrétariat
 général est composé d’un secrétaire général, d’un secrétaire-juriste et
@@ -3619,6 +3641,15 @@ Art. 8
 
 Relations avec
 les autorités
+157
+
+54
+
+Voir aussi l’art. 141 al. 1.
+
+131.234
+
+Genève
 
 1 L’Assemblée constituante a le droit de consulter tous les documents
 
@@ -3627,17 +3658,6 @@ nécessaires à ses travaux.
 
 munales, les magistrats du pouvoir judiciaire et de la Cour des comptes, ainsi que les fonctionnaires de l’Etat et des communes, et leur
 demander des rapports sur des objets précis.
-
-153
-
-Voir aussi l’art. 141 al. 1.
-
-53
-
-131.234
-
-Constitutions cantonales
-
 3 Elle informe régulièrement le Conseil d’Etat et le Grand Conseil sur
 
 l’avancement de ses travaux.
@@ -3673,11 +3693,11 @@ d’avis officielle.
 
 constitution ou en cas d’échec de la révision totale.
 
-54
+55
 
 131.234
 
-Genève
+Constitutions cantonales
 
 Index des matières
 Les chiffres renvoient aux articles et divisions d’articles de la constitution
@@ -3725,6 +3745,8 @@ Budget
 – compétences en matières des budgets et
 dépenses 160
 
+56
+
 – contributions financières de l’Etat aux
 transports publics 160 C
 – dépenses nouvelles 96, 97
@@ -3770,9 +3792,10 @@ publics médicaux 1731
 – commissions temporaires du Conseil
 d’Etat 123
 
-55
-
 131.234
+
+Genève
+
 – délégation du droit de grâce à une commission 77
 – électorale centrale 48
 – nomination de la commission législative
@@ -3824,10 +3847,6 @@ médicaux 1713, 1731
 – préavis lors d’une demande d’établissement d’une corporation religieuse 176
 – serment 110
 
-56
-
-Constitutions cantonales
-
 – surveillance des services industriels
 158, 158 A, 160
 – titres, décorations étrangers 178
@@ -3875,10 +3894,9 @@ Domicile
 Droits
 – constitutionnels
 
+57
+
 131.234
-
-Genève
-
 – accueil à journée continue 10 A
 – choix du mode de transport 160 A
 – confiscation générale des biens 7
@@ -3932,6 +3950,10 @@ Elections, nominations
 – commission électorale centrale 48
 – commissions temporaires 123
 – fonctionnaires, employés 120
+
+58
+
+Constitutions cantonales
 
 – officiers 126
 – président, vice-président du Conseil
@@ -3988,9 +4010,9 @@ Environnement
 – protection 160 D
 – transports publics 160 C
 
-57
-
 131.234
+
+Genève
 
 Etablissement
 – condition pour le droit de suffrage
@@ -4044,10 +4066,6 @@ Fonctionnaires
 – incompatibilité avec l’ordre judiciaire 133
 – nomination, révocation 120
 
-58
-
-Constitutions cantonales
-
 – organisation des départements, nombre
 d’employés 119
 – surveillance 122
@@ -4096,9 +4114,9 @@ loi d’impôt 95
 53 A
 – vote par le Grand Conseil 80
 
-131.234
+59
 
-Genève
+131.234
 
 Incompatibilités
 – abrogation de la loi constitutionnelle sur
@@ -4124,6 +4142,8 @@ Initiative
 – municipale 68 A à 68 F
 – revision de la constitution 179
 – votation populaire finale 49
+
+Constitutions cantonales
 
 – initiative municipale 68 A à 68 E
 – préparation des projets de lois 93
@@ -4190,6 +4210,8 @@ Lois
 – initiative des membres du Grand Conseil
 89
 
+60
+
 Parenté
 – au sein du Conseil d’Etat, cas d’inéligibilité 105
 Pénal
@@ -4204,9 +4226,9 @@ Peuple
 – exercice de la souveraineté 46 à 52
 – souveraineté 1
 
-59
-
 131.234
+
+Genève
 
 Police
 – exercice de la - 125 A
@@ -4255,10 +4277,6 @@ Référendum
 référendum 49
 – abrogation de la loi sur le référendum facultatif dans le domaine municipal 181e
 – abrogation de la loi sur le référendum facultatif 181c
-
-60
-
-Constitutions cantonales
 
 – abrogation de la loi sur le référendum financier 181k
 – cantonal 53 à 58
@@ -4310,9 +4328,9 @@ Surveillance
 – délibérations des conseils communaux
 63
 
-131.234
+61
 
-Genève
+131.234
 – établissements publics médicaux 1713
 – services industriels 158, 158 A, 160
 – transports publics 160 C
@@ -4333,6 +4351,10 @@ Transport
 – transports privés 160 B
 – transports publics 160 C
 
+62
+
+Constitutions cantonales
+
 Tribunaux
 – généralités 130 à 135
 – droit au juge naturel 5
@@ -4348,11 +4370,3 @@ Vote
 – privation 43
 – votations v. Référendum
 Vote électronique 48
-
-61
-
-131.234
-
-62
-
-Constitutions cantonales
