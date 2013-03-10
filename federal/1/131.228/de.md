@@ -4,8 +4,8 @@ sr: "131.228"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/3_873_833_773_fga"
 title: "Verfassung des Kantons Thurgau, vom 16. März 1987"
 lang: "de"
-version: "2012-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_873_833_773_fga/20120306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-3_873_833_773_fga-20120306-de-pdf-a.pdf"
+version: "2013-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_873_833_773_fga/20130311/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-3_873_833_773_fga-20130311-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Thurgau
 
 131.228
 
-vom 16. März 1987 (Stand am 6. März 2012)
+vom 16. März 1987 (Stand am 11. März 2013)1
 
 I. Stellung des Kantons
 §1
@@ -50,22 +50,25 @@ Rückwirkung
 
 Rückwirkende Erlasse dürfen den Einzelnen nicht zusätzlich belasten.
 
+Angenommen in der Volksabstimmung vom 4. Dez. 1988, in Kraft seit 1. Jan. 1990.
+Gewährleistungsbeschluss vom 4. Dez. 1989 (BBl 1989 III 1722 873).
+1
+Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten
+im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
+
+1
+
+131.228
+
+Kantonsverfassungen
+
 B. Grundrechte
 §5
 
 Menschenwürde
 
 Der Staat achtet und schützt Würde und Freiheit des Einzelnen.
-
-Angenommen in der Volksabstimmung vom 4. Dez. 1988. Gewährleistungsbeschluss vom
-4. Dez. 1989 (BBl 1989 III 1722 873).
-
-1
-
-131.228
 §6
-
-Kantonsverfassungen
 
 Freiheitsrechte
 
@@ -127,6 +130,12 @@ Drittwirkung
 
 Die Grundrechte gelten sinngemäss auch unter Privaten.
 
+2
+
+131.228
+
+Thurgau
+
 C. Kontrolle staatlicher Macht
 § 10
 
@@ -140,12 +149,6 @@ Grundsatz der Gewaltenteilung.
 
 1 Rechtssetzende Erlasse müssen veröffentlicht werden.
 2 Die Behörden informieren über ihre Tätigkeit.
-
-2
-
-131.228
-
-Thurgau
 
 § 12
 
@@ -186,13 +189,19 @@ III. Volk und Staatsgewalt
 Grundsatz
 
 Alle Staatsgewalt geht vom Volk aus.
+
+3
+
+131.228
 § 18
+
+Kantonsverfassungen
 
 Stimm- und Wahlrecht
 
 1 Jeder im Kanton wohnhafte Schweizer Bürger ist stimm- und wahlberechtigt, wenn
 
-er mindestens 18 Jahre alt ist und nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt ist.1 Das Gesetz regelt die Ausübung des Stimm- und Wahlrechts.
+er mindestens 18 Jahre alt ist und nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt ist.2 Das Gesetz regelt die Ausübung des Stimm- und Wahlrechts.
 2 Jeder Stimm- und Wahlberechtigte ist in die Behörden wählbar. Das Gesetz kann
 
 fachliche Voraussetzungen für die Wählbarkeit vorsehen.
@@ -201,17 +210,7 @@ fachliche Voraussetzungen für die Wählbarkeit vorsehen.
 Mitwirkung von Ausländern
 
 Ausländer können nach dem Gesetz in Gemeindeangelegenheiten beratend mitwirken.
-1
-
-Angenommen in der Volksabstimmung vom 2. Juni 1991. Gewährleistungsbeschluss vom
-9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 5, III 647).
-
-3
-
-131.228
 § 20
-
-Kantonsverfassungen
 
 Volkswahlen
 
@@ -235,11 +234,11 @@ die Präsidenten, Mitglieder und Ersatzmitglieder der Bezirksgerichte;
 
 5.
 
-…2
+…3
 
-6.
+6.4
 
-die Friedensrichter, Grundbuchverwalter und Notare.
+die Friedensrichter.
 
 2 Das Gesetz kann weitere Wahlen durch das Volk vorsehen.
 3 Wahlkreis ist:
@@ -264,6 +263,24 @@ Wahlen gilt das Mehrheitsverfahren.
 Mehrheitsprinzip
 
 Bei Volksabstimmungen entscheidet die Mehrheit der Stimmen.
+
+2
+3
+4
+
+4
+
+Angenommen in der Volksabstimmung vom 2. Juni 1991, in Kraft seit 1. Aug. 1991.
+Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 5, III 647).
+Aufgehoben in der Volksabstimmung vom 29. Nov. 2009, mit Wirkung seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
+Angenommen in der Volksabstimmung vom 23. Okt. 2011, in Kraft seit 1. Jan. 2012.
+Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 4, 2012 8513).
+
+131.228
+
+Thurgau
+
 § 22
 
 Volksabstimmung über Gesetze
@@ -289,18 +306,6 @@ Monaten seit der Veröffentlichung verlangen.
 3 Beschlüsse über Ausgaben, die durch Bundesrecht oder durch Gesetz in Zweck und
 
 Umfang notwendig vorbestimmt sind, unterliegen nicht der Volksabstimmung.
-
-2
-
-4
-
-Aufgehoben in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss vom
-8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
-
-131.228
-
-Thurgau
-
 § 24
 
 Volksabstimmung über weitere Beschlüsse
@@ -342,7 +347,13 @@ gereicht werden.
 4 Eine Volksinitiative kann bis zur Ansetzung der Volksabstimmung zurückgezogen
 
 werden. Jede Volksinitiative ist mit einer Rückzugsklausel zu versehen.
+
+5
+
+131.228
 § 27
+
+Kantonsverfassungen
 
 Verfahren bei Volksinitiativen
 
@@ -354,23 +365,10 @@ ab, ist sie der Volksabstimmung zu unterbreiten.
 4 Stellt der Grosse Rat der Volksinitiative einen Gegenvorschlag gegenüber, können
 
 die Stimmberechtigten beiden Vorlagen zustimmen. In der Stichfrage können sie
-angeben, welcher Vorlage sie den Vorzug geben, falls beide angenommen werden.3
-5 …4
+angeben, welcher Vorlage sie den Vorzug geben, falls beide angenommen werden.5
+5 …6
 
-3
-4
-
-Angenommen in der Volksabstimmung vom 13. Febr. 2011. Gewährleistungsbeschluss
-vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 5, 2011 8041).
-Aufgehoben in der Volksabstimmung vom 13. Febr. 2011. Gewährleistungsbeschluss vom
-6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 5, 2011 8041).
-
-5
-
-131.228
 § 28
-
-Kantonsverfassungen
 
 Vorschlagsrecht an den Bund
 
@@ -387,17 +385,24 @@ Unvereinbarkeit
 
 satzmitglieder des Obergerichtes, des Verwaltungsgerichtes, des Zwangsmassnahmengerichtes und der Rekurskommissionen sowie die nicht vom Volk gewählten
 Mitarbeiter der Bezirksgerichte und der Gerichte und Verwaltungen des Kantons und
-seiner öffentlichrechtlichen Anstalten dürfen nicht dem Grossen Rat angehören.5
+seiner öffentlichrechtlichen Anstalten dürfen nicht dem Grossen Rat angehören.7
 3 Mitglieder und Ersatzmitglieder eines Gerichtes oder einer Gemeindebehörde dür-
 
 fen nicht dem Regierungsrat angehören.
 4 Weitere Unvereinbarkeiten regelt das Gesetz.
 
-§ 306
+§ 308
 
 Verwandtenausschluss
 
 1 Der gleichen Behörde dürfen nicht gleichzeitig angehören:
+
+5
+6
+7
+8
+
+6
 
 1.
 
@@ -406,6 +411,19 @@ Ehegatten;
 2.
 
 Eltern und Kinder sowie ihre Ehegatten;
+
+Angenommen in der Volksabstimmung vom 13. Febr. 2011, in Kraft seit 1. März 2011.
+Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 5, 2011 8041).
+Aufgehoben in der Volksabstimmung vom 13. Febr. 2011, mit Wirkung seit 1. März 2011.
+Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 5, 2011 8041).
+Angenommen in der Volksabstimmung vom 29. Nov. 2009, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
+Angenommen in der Volksabstimmung vom 8. Febr. 2009, in Kraft seit 1. Juni 2009.
+Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 2 5961).
+
+131.228
+
+Thurgau
 
 3.
 
@@ -424,22 +442,7 @@ mente.
 Ausstand
 
 Mitglieder einer Behörde haben den Ausstand zu wahren, wenn sie in einer Angelegenheit ein unmittelbares oder ein erhebliches mittelbares Interesse haben.
-
-5
-6
-
-6
-
-Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
-Angenommen in der Volksabstimmung vom 8. Febr. 2009. Gewährleistungsbeschluss
-vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 2 5961).
-
-131.228
-
-Thurgau
-
-§ 327
+§ 329
 
 Amtsdauer
 
@@ -468,7 +471,18 @@ dessen Kommissionen nicht belangt werden.
 Öffentlichkeit
 
 Die Verhandlungen des Grossen Rates sind öffentlich.
+
+9
+
+Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. Juni 2004.
+Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
+
+7
+
+131.228
 § 36
+
+Kantonsverfassungen
 
 Rechtssetzung
 
@@ -481,17 +495,7 @@ vor den Behörden. Gesetze sind zweimal zu beraten.
 zuständig ist. Staatsverträge und Konkordate sind in ihrer Wirkung Gesetzen gleichgestellt.
 3 Er kann Verordnungen erlassen, soweit ihn die Verfassung dazu ermächtigt.
 
-7
-
-Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
-vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
-
-7
-
-131.228
 § 37
-
-Kantonsverfassungen
 
 Aufsicht
 
@@ -508,7 +512,7 @@ Wahlen
 sidenten des Regierungsrates. Der Präsident ist für das folgende Jahr nicht wiederwählbar.
 2 Er wählt den Staatsschreiber, die Präsidenten, die Mitglieder und die Ersatzmitglie-
 
-der der kantonalen Gerichte sowie den Generalstaatsanwalt.8
+der der kantonalen Gerichte sowie den Generalstaatsanwalt.10
 § 39
 
 Finanzbefugnisse
@@ -527,11 +531,24 @@ Weitere Befugnisse
 
 1 Der Grosse Rat übt unter Vorbehalt der Volksrechte die Mitwirkungsrechte aus,
 
-welche die Bundesverfassung9 den Kantonen einräumt.
+welche die Bundesverfassung11 den Kantonen einräumt.
 2 Er nimmt Stellung zu den grundlegenden Planungen des Kantons, soweit nicht das
 
 Gesetz die Genehmigung vorsieht. Er kann dem Regierungsrat Aufträge zu solchen
 Planungen erteilen.
+10
+11
+
+8
+
+Angenommen in der Volksabstimmung vom 29. Nov. 2009, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
+SR 101
+
+131.228
+
+Thurgau
+
 3 Er regelt die Besoldungen, Pensionen und Ruhegehälter.
 4 Er regelt die Gebühren des Kantons und der kantonalen Anstalten, soweit nicht das
 
@@ -539,19 +556,6 @@ Gesetz den Regierungsrat oder Anstaltsorgane als zuständig erklärt.
 5 Er verleiht das Kantonsbürgerrecht.
 6 Er übt das Begnadigungsrecht aus.
 7 Das Gesetz kann ihm weitere Befugnisse übertragen.
-
-8
-9
-
-8
-
-Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
-SR 101
-
-131.228
-
-Thurgau
 
 C. Regierungsrat
 § 41
@@ -601,7 +605,13 @@ Rat darüber unverzüglich Rechenschaft abzulegen.
 2 Stimmt der Grosse Rat den Notstandsmassnahmen zu, bleiben sie gültig. Spätestens
 
 nach einem Jahr treten sie ausser Kraft.
+
+9
+
+131.228
 § 45
+
+Kantonsverfassungen
 
 Finanzbefugnisse
 
@@ -614,12 +624,7 @@ oder Veräusserung von dinglichen Rechten an Grundstücken bis zu 500 000 Franke
 3 Er beschliesst über neue einmalige Ausgaben bis zu 100 000 Franken und über
 
 neue jährlich wiederkehrende Ausgaben bis zu 20 000 Franken.
-9
-
-131.228
 § 46
-
-Kantonsverfassungen
 
 Vertretung, Leitung, Aufsicht
 
@@ -655,11 +660,23 @@ oder untergeordneten Verwaltungsstellen zur selbständigen Erledigung übertrage
 sofern nicht das Gesetz die Zuständigkeit zum Vollzug ausdrücklich regelt.
 2 Die Weiterübertragung ist unzulässig.
 
-§ 4910
+§ 4912
 
 Personal
 
 Der Regierungsrat regelt das Dienstverhältnis des Staatspersonals und der Lehrkräfte, soweit die Verfassung nichts anderes vorsieht.
+
+12
+
+10
+
+Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. Juni 2004.
+Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
+
+131.228
+
+Thurgau
+
 § 50
 
 Kommissionen
@@ -672,21 +689,7 @@ Kommissionen eingesetzt werden, die den Regierungsrat oder einzelne Departemente
 2 Diese Kommissionen haben keine Entscheidungsbefugnisse.
 3 Kommissionsmitglieder können auf Amtsdauer, befristet oder unbefristet eingesetzt
 
-werden.11
-
-10
-11
-
-10
-
-Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
-vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
-Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
-vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
-
-131.228
-
-Thurgau
+werden.13
 
 D. Richterliche Behörden
 § 51
@@ -698,26 +701,33 @@ Unabhängigkeit
 unabhängig.
 2 Das Gesetz regelt Organisation und Verfahren. Es legt die Wahl-, Anstellungs- und
 
-Rechtsetzungsbefugnisse der Gerichte fest.12
+Rechtsetzungsbefugnisse der Gerichte fest.14
 § 52
 
 Zivilrechtspflege
 
 1 Die Zivilrechtspflege üben aus:
 
-1.13 das Obergericht;
-2.14 die Bezirksgerichte;
+1.15 das Obergericht;
+2.16 die Bezirksgerichte;
 3.
 
 die Friedensrichter.
 
-2 Das Gesetz kann besondere Gerichte vorsehen.15
+2 Das Gesetz kann besondere Gerichte vorsehen.17
 
-§ 5316
+§ 5318
 
 Strafrechtspflege
 
 1 Gerichtliche Befugnisse im Strafverfahren haben:
+
+13
+14
+15
+16
+17
+18
 
 1.
 
@@ -731,6 +741,25 @@ die Bezirksgerichte;
 
 das Zwangsmassnahmengericht;
 
+Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. Juni 2004.
+Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
+Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. Juni 2004.
+Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
+Angenommen in der Volksabstimmung vom 28. Nov. 1999, in Kraft seit 1. Nov. 2000.
+Gewährleistungsbeschluss vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 3 3529).
+Angenommen in der Volksabstimmung vom 29. Nov. 2009, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
+Angenommen in der Volksabstimmung vom 29. Nov. 2009, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
+Angenommen in der Volksabstimmung vom 29. Nov. 2009, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
+
+11
+
+131.228
+
+Kantonsverfassungen
+
 4.
 
 die Generalstaatsanwaltschaft und die Staatsanwaltschaften;
@@ -740,12 +769,6 @@ die Generalstaatsanwaltschaft und die Staatsanwaltschaften;
 die Jugendanwaltschaft.
 
 2 Die Strafverfolgung üben aus:
-
-12
-13
-14
-15
-16
 
 1.
 
@@ -759,23 +782,7 @@ die Generalstaatsanwaltschaft und die Staatsanwaltschaften;
 
 die Jugendanwaltschaft.
 
-Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
-vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
-Angenommen in der Volksabstimmung vom 28. Nov. 1999. Gewährleistungsbeschluss
-vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 3 3529).
-Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
-Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
-Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
-
-11
-
-131.228
 § 54
-
-Kantonsverfassungen
 
 Verwaltungsrechtspflege
 
@@ -790,10 +797,10 @@ Aufsicht
 
 barkeit aus, das Verwaltungsgericht diejenige über die Verwaltungsrechtspflege
 ausserhalb der Verwaltung.
-2 …17
+2 …19
 
 V. Kantonsgebiet
-A.18 Bezirke
+A.20 Bezirke
 § 56
 
 Einteilung des Kantons
@@ -810,6 +817,21 @@ Stellung, Arten, Aufgaben
 2 Die politischen Gemeinden erfüllen die örtlichen Aufgaben, soweit nicht das Ge-
 
 setz die Zuständigkeit anderen Gemeinwesen überträgt. Sie sind Träger des Bürgerrechtes.
+
+19
+20
+
+12
+
+Aufgehoben in der Volksabstimmung vom 29. Nov. 2009, mit Wirkung seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
+Angenommen in der Volksabstimmung vom 29. Nov. 2009, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
+
+131.228
+
+Thurgau
+
 3 Die Schulgemeinden erfüllen die Aufgaben des Schul- und Bildungswesens. Das
 
 Gesetz regelt Stellung, Organisation und Einzugsgebiet.
@@ -822,21 +844,6 @@ Bestand, Gebiet
 1 Der Bestand der politischen Gemeinden ist im Rahmen der Verfassung gewährleis-
 
 tet.
-
-17
-18
-
-12
-
-Aufgehoben in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss vom
-8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
-Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
-
-131.228
-
-Thurgau
-
 2 Änderungen im Bestand politischer Gemeinden bedürfen deren Zustimmung und
 
 der Genehmigung durch den Grossen Rat.
@@ -859,7 +866,7 @@ sung und Gesetz frei.
 gung durch den Regierungsrat.
 3 Die Gemeinden wählen ihre Behörden, regeln das Dienstverhältnis ihres Personals,
 
-führen ihren Finanzhaushalt und erfüllen die Aufgaben im eigenen Bereich selbständig.19
+führen ihren Finanzhaushalt und erfüllen die Aufgaben im eigenen Bereich selbständig.21
 § 60
 
 Zusammenarbeit
@@ -879,6 +886,17 @@ bände zu bilden oder solchen beizutreten.
 
 leistet den Stimmberechtigten ausreichende Mitwirkungsrechte. Die Verbandssatzungen bedürfen der Genehmigung durch den Regierungsrat.
 
+21
+
+Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. Juni 2004.
+Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
+
+13
+
+131.228
+
+Kantonsverfassungen
+
 VI. Staatsaufgaben
 A. Grundsätze
 § 62
@@ -887,18 +905,7 @@ Staatszweck
 
 Der Staat schützt die Freiheit und fördert das Wohlergehen des Volkes, der Familie
 und des Einzelnen.
-
-19
-
-Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
-vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
-
-13
-
-131.228
 § 63
-
-Kantonsverfassungen
 
 Zuständigkeit
 
@@ -941,6 +948,12 @@ Linderung ihrer Folgen.
 Weiterbildung und hilft bei der Umschulung mit.
 3 Er kann zwischen den Sozialpartnern vermitteln.
 
+14
+
+131.228
+
+Thurgau
+
 § 68
 
 Gesundheit
@@ -950,13 +963,6 @@ Gesundheit
 3 Der Kanton beaufsichtigt und koordiniert das Gesundheitswesen. Er sorgt für aus-
 
 reichende medizinische Versorgung.
-
-14
-
-131.228
-
-Thurgau
-
 § 69
 
 Spitäler, Pflegeheime, Eingliederung
@@ -1001,7 +1007,7 @@ Mittelschulen.
 3 Der Kanton kann Privatschulen oder Erziehungsheime unterstützen. Grundsatz und
 
 Bestand der öffentlichen Schule müssen gewahrt bleiben.
-§ 7220
+§ 7222
 
 Hochschulen, Fachschulen
 
@@ -1010,7 +1016,17 @@ Hochschulen, Fachschulen
 Hochschulen, höheren Fachschulen und Fachschulen.
 2 Er kann solche Schulen führen oder unterstützen.
 
+22
+
+Angenommen in der Volksabstimmung vom 13. Juni 1999, in Kraft seit 1. Okt. 2001.
+Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 6 1107).
+
+15
+
+131.228
 § 73
+
+Kantonsverfassungen
 
 Stipendien
 
@@ -1025,17 +1041,6 @@ Kanton und Gemeinden fördern die Erwachsenenbildung.
 Kulturpflege
 
 1 Kanton und Gemeinden fördern das kulturelle Schaffen.
-20
-
-Angenommen in der Volksabstimmung vom 13. Juni 1999. Gewährleistungsbeschluss
-vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 6 1107).
-
-15
-
-131.228
-
-Kantonsverfassungen
-
 2 Sie fördern die Erhaltung der Kulturgüter und können Einrichtungen der Kultur-
 
 pflege führen.
@@ -1078,6 +1083,12 @@ Verkehr
 tes.
 2 Sie fördern den öffentlichen Verkehr und können Verkehrsunternehmen führen.
 
+16
+
+131.228
+
+Thurgau
+
 5. Wirtschaft
 § 80
 
@@ -1096,21 +1107,17 @@ Land- und Forstwirtschaft
 1 Der Kanton trifft Massnahmen zur Förderung von Land- und Forstwirtschaft.
 2 Er kann eigene Betriebe führen.
 
-16
-
-131.228
-
-Thurgau
-
 § 82
 
-Wasser, Energie
+Wasser, Energie, Förderung Energieeffizienz23
 
 1 Kanton und Gemeinden sorgen für die Bereitstellung von Wasser und Energie. Sie
 
 fördern Massnahmen zur sparsamen Verwendung.
 2 Sie können Versorgungs- oder Kraftwerke führen.
+3 Sie fördern Massnahmen zur Nutzung umweltverträglicher erneuerbarer Energien
 
+und schaffen Anreize für eine sparsame und effiziente Energieverwendung im Kanton.24
 § 83
 
 Kantonalbank, Gebäudeversicherung
@@ -1123,6 +1130,9 @@ Der Kanton unterhält eine Kantonalbank und eine Anstalt zur obligatorischen Ver
 Inhalt
 
 1 Dem Kanton stehen zur ausschliesslichen wirtschaftlichen Nutzung zu:
+
+23
+24
 
 1.
 
@@ -1143,6 +1153,17 @@ Erdwärme;
 5.
 
 Salzhandel.
+
+Angenommen in der Volksabstimmung vom 15. Mai 2011, in Kraft seit 1. Jan. 2012.
+Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 4, 2012 8513).
+Angenommen in der Volksabstimmung vom 15. Mai 2011, in Kraft seit 1. Jan. 2012.
+Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 4, 2012 8513).
+
+17
+
+131.228
+
+Kantonsverfassungen
 
 2 Er kann die Nutzung übertragen.
 3 Bestehende Privatrechte bleiben vorbehalten.
@@ -1171,13 +1192,7 @@ tigen.
 Nebensteuern
 
 Das Gesetz regelt die weiteren Steuern.
-
-17
-
-131.228
 § 88
-
-Kantonsverfassungen
 
 Weitere Abgaben
 
@@ -1206,6 +1221,13 @@ Landeskirchen
 
 Die evangelisch-reformierte und die römisch-katholische Religionsgemeinschaft sind
 anerkannte Landeskirchen des öffentlichen Rechtes.
+
+18
+
+131.228
+
+Thurgau
+
 § 92
 
 Organisation
@@ -1228,12 +1250,6 @@ keit.
 2 Die Kirchgemeinden können für die Erfüllung der Kultusaufgaben innerhalb von
 
 Kirchgemeinden, Landeskirchen und Religionsgemeinschaft im Rahmen der konfessionellen Gesetzgebung Steuern in Form von Zuschlägen zu den Hauptsteuern erheben.
-
-18
-
-131.228
-
-Thurgau
 
 IX. Revision der Verfassung
 § 94
@@ -1266,7 +1282,12 @@ von dieser Verfassung vorgeschriebenen Formen.
 3 Aufgaben, die der Kanton bei Inkrafttreten dieser Verfassung aufgrund eines Ge-
 
 setzes erfüllt, bedürfen keiner Grundlage in der Verfassung, solange sie nicht erweitert werden.
+19
+
+131.228
 § 97
+
+Kantonsverfassungen
 
 Volksabstimmung über hängige Vorlagen
 
@@ -1286,14 +1307,7 @@ dieser Verfassung zu erfolgen. Danach bezeichnet das Gesetz die politischen Geme
 3 Die Neuordnungen gemäss den Absätzen 1 und 2 haben innert 15 Jahren nach
 
 Inkrafttreten dieser Verfassung zu erfolgen.
-
-19
-
-131.228
-
-Kantonsverfassungen
-
-§ 9921
+§ 9925
 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Amtsdauern der
 Friedensrichter, der Betreibungsbeamten, der Bezirksstatthalter, der Vizestatthalter,
 der Untersuchungsrichter, des Jugendanwaltes, der Staatsanwälte sowie der Mitglieder und Ersatzmitglieder der Bezirksgerichte, der Anklagekammer und des Obergerichtes enden mit dem Inkrafttreten der Schweizerischen Zivilprozessordnung, der
@@ -1310,12 +1324,12 @@ Inkrafttreten
 genössischen Räte auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in
 Kraft.
 
-21
+25
 
 20
 
-Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
+Angenommen in der Volksabstimmung vom 29. Nov. 2009, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
 
 131.228
 
@@ -1399,6 +1413,7 @@ Bürger
 Ehegatten, in gleichen Behörden 30
 Eigentum Garantie 7
 Energie 82, 84
+Energieeffizienz 823
 Finanzordnung 85–90
 – Finanzausgleich 90
 – Finanzhaushalt 89
@@ -1518,7 +1533,6 @@ Natur- und Heimatschutz 76
 Niederlassung
 – Niederlassungsfreiheit 6
 – als Voraussetzung zur Stimmberechtigung 181
-Notare 201
 Notstand 44
 Obergericht s. Gerichte
 Öffentliche Ordnung 64
@@ -1526,11 +1540,11 @@ Obergericht s. Gerichte
 Öffentlichkeit
 – Behörden und ihre Tätigkeit 11
 – der Grossratssitzungen 35
+– des Finanzhaushalts 892
+– rechtssetzender Erlasse 11
 
 Thurgau
 
-– des Finanzhaushalts 892
-– rechtssetzender Erlasse 11
 Partnerschaft, eingetragene in gleichen
 Behörden 30
 Personal
@@ -1579,12 +1593,11 @@ Referendum (Volksabstimmung)
 – fakultatives 232
 – obligatorisches 231
 Regalien 84
-
-131.228
-
 Regierungsrat
 – Abberufung durch das Volk 251
 – Aufsicht 46
+
+131.228
 – Departemente 471, 2
 – Einsetzung von Kommissionen 50
 – Finanzbefugnisse 45
@@ -1634,14 +1647,14 @@ Staat
 – Gewaltenteilung 10
 – Kontrolle der Staatsgewalt 10–17
 – Staatspersonal 49
-
-23
-
-131.228
 – Staatsrechnung s. Voranschlag (Budget)
 – Staatsschreiber 473
 – Wahl 382
 – Staatsverträge 362
+
+23
+
+131.228
 – Staatszweck und Kompetenz 62, 63
 – Staat und Kirche 91ff.
 Staatskanzlei 473
@@ -1703,8 +1716,6 @@ Wahlen
 – Bezirksgericht 201
 – Friedensrichter 201
 – Grosser Rat 201
-– Grundbuchverwalter 201
-– Notare 201
 – Regierungsrat 201
 – Ständerat 201
 Wahlkreise 203
