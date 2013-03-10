@@ -4,8 +4,8 @@ sr: "131.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/1136_fga"
 title: "Verfassung des Kantons Waadt, vom 14. April 2003"
 lang: "de"
-version: "2012-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20120306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20120306-de-pdf-a.pdf"
+version: "2013-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20130311/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20130311-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Waadt
-vom 14. April 2003 (Stand am 6. März 2012)
+vom 14. April 2003 (Stand am 11. März 2013)2
 
 Im Bestreben, die Entfaltung des Einzelnen in einer harmonischen Gesellschaft
 zu fördern,
@@ -57,11 +57,15 @@ Inschrift «Liberté et Patrie» («Freiheit und Vaterland»).
 geteilt, oben die in drei Zeilen angeordneten Worte «Liberté et Patrie»
 in goldenen schwarz umränderten Lettern.
 
-Angenommen in der Volksabstimmung vom 22. Sept. 2002. Gewährleistungsbeschluss der
-BVers. vom 24. Sept. 2003 (BBl 2003 6879 3590).
+Angenommen in der Volksabstimmung vom 22. Sept. 2002, in Kraft seit 14. April 2003.
+Gewährleistungsbeschluss der BVers. vom 24. Sept. 2003 (BBl 2003 6879 3590).
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Der Text ind der französischen Originalsprache findet sich unter der gleichen Nummer in
+der entsprechenden Ausgabe dieser Sammlung.
+2
+Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der
+kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des
+letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
 
 1
 
@@ -290,19 +294,19 @@ oder sie zu verlassen.
 
 Machtmissbrauch oder Manipulation in Glaubens- und
 Gewissensfragen sind verboten.
+Art. 17
+
+Meinungs- und
+Informationsfreiheit
 
 4
+
+1 Die Meinungs- und Informationsfreiheit ist gewährleistet.
+2 Sie umfasst:
 
 131.231
 
 Waadt
-
-Art. 17
-Meinungs- und
-Informationsfreiheit
-
-1 Die Meinungs- und Informationsfreiheit ist gewährleistet.
-2 Sie umfasst:
 
 a.
 
@@ -358,6 +362,12 @@ Art. 23
 Koalitionsfreiheit
 
 1 Die Koalitionsfreiheit ist gewährleistet.
+2 Niemand darf wegen seiner Mitgliedschaft oder Tätigkeit in einer
+
+Arbeitnehmer- oder Arbeitgeberorganisation benachteiligt werden.
+3 Niemand darf gezwungen werden, einer Arbeitnehmer- oder Arbeit-
+
+geberorganisation beizutreten.
 
 5
 
@@ -365,12 +375,6 @@ Kantonsverfassungen
 
 131.231
 
-2 Niemand darf wegen seiner Mitgliedschaft oder Tätigkeit in einer
-
-Arbeitnehmer- oder Arbeitgeberorganisation benachteiligt werden.
-3 Niemand darf gezwungen werden, einer Arbeitnehmer- oder Arbeit-
-
-geberorganisation beizutreten.
 4 Streik und Aussperrung sind zulässig, wenn sie die Arbeitsbeziehun-
 
 gen betreffen und wenn keine Verpflichtungen entgegenstehen, den
@@ -421,22 +425,24 @@ Garantien für
 gerichtliche
 Verfahren
 
-6
-
 Jede Person, deren Sache in einem gerichtlichen Verfahren beurteilt
 werden muss, hat Anspruch auf ein durch Gesetz geschaffenes, unabhängiges und unparteiisches Gericht.
 
-131.231
-
-Waadt
-
-Art. 29
 Garantien im
 Strafverfahren
 
 1 Jede Person gilt als unschuldig, solange sie nicht rechtskräftig verur-
 
+Art. 29
+
+6
+
 teilt worden ist.
+
+131.231
+
+Waadt
+
 2 Jede angeklagte Person hat Anspruch darauf, möglichst rasch und
 
 umfassend in einer ihr verständlichen Sprache über die gegen sie
@@ -491,6 +497,7 @@ Freiheit
 
 Jede Person ist frei, ihre politischen Rechte auszuüben; es dürfen ihr
 daraus keine Nachteile erwachsen.
+
 7
 
 Kantonsverfassungen
@@ -727,7 +734,7 @@ natürlichen Lebensräume.
 
 5 Das Gesetz legt die geschützten Gebiete und Regionen fest.
 
-Art. 52a2
+Art. 52a3
 Schutz des
 Lavaux
 
@@ -752,10 +759,10 @@ Leben sowie das künstlerische Schaffen.
 
 Teilnahme an der Kultur fördert.
 
-2
+3
 
-Angenommen in der Volksabstimmung vom 27. Nov. 2005. Gewährleistungsbeschluss
-der BVers vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 5 629).
+Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 27. Nov. 2005.
+Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 5 629).
 
 11
 
@@ -896,7 +903,7 @@ Schutz von abhängigen Personen.
 Kantonsverfassungen
 
 131.231
-Art. 63a3
+Art. 63a4
 Tagesschule
 
 1 Die Gemeinden organisieren in Zusammenarbeit mit dem Staat und
@@ -945,7 +952,7 @@ c.
 die Hauspflege fördern, damit Patientinnen und Patienten zu
 Hause bleiben können;
 
-cbis.4 sicherstellen, dass sozial-medizinische Pflegeeinrichtungen für
+cbis.5 sicherstellen, dass sozial-medizinische Pflegeeinrichtungen für
 Betagte und für Behinderte vorhanden sind, die den Erwartungen und Bedürfnissen dieser Menschen angemessen Rechnung
 tragen;
 d.
@@ -958,21 +965,21 @@ Pflege tätig sind, unterstützen.
 Staat und die Gemeinden schenken schwachen, abhängigen,
 behinderten und betagten Personen besondere Aufmerksamkeit.
 
-3
 4
+5
 
 14
 
-Angenommen in der Volksabstimmung vom 27. Sept. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 3, 2010 4901).
-Angenommen in der Volksabstimmung vom 27. Sept. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 3, 2010 4901).
+Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009.
+Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 3, 2010 4901).
+Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009.
+Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 3, 2010 4901).
 
 131.231
 
 Waadt
 
-Art. 65a5
+Art. 65a6
 Schutz vor
 Passivrauchen
 
@@ -1030,10 +1037,11 @@ können.
 sowie die Schaffung eines Systems der personalisierten Wohnungsbeihilfe.
 3 Sie fördern den Zugang zum Wohneigentum.
 
-5
+6
 
-Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
-der BVers vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 3 5965).
+Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 30. Nov. 2008.
+Gewährleistungsbeschluss der BVers vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 3
+5965).
 
 15
 
@@ -1639,14 +1647,14 @@ d.
 
 die Ombudsperson;
 
-e.6 den Generalstaatsanwalt.
+e.7 den Generalstaatsanwalt.
 
-6
+7
 
 24
 
-Angenommen in der Volksabstimmung vom 27. Sept. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 3, 2010 4901).
+Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009.
+Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 3, 2010 4901).
 
 131.231
 
@@ -1672,7 +1680,7 @@ Beteiligungen
 1 Der Grosse Rat entscheidet über die staatliche Beteiligung an juristi-
 
 schen Personen.
-2 Das Gesetz sieht Ausnahmen vor.7
+2 Das Gesetz sieht Ausnahmen vor.8
 
 Art. 109
 Sonstige
@@ -1707,10 +1715,10 @@ und AusarbeiGrossen Rates sowie dem Staatsrat zu. Die Bestimmungen zur Volkstung
 Erlassen
 initiative bleiben vorbehalten.
 
-7
+8
 
-Angenommen in der Volksabstimmung vom 27. Nov. 2005. Gewährleistungsbeschluss
-der BVers vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 5 629).
+Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 27. Nov. 2005.
+Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 5 629).
 
 25
 
@@ -1871,7 +1879,7 @@ oder anderen Ausnahmesituationen zu begegnen.
 2 Das Gesetz legt das Verfahren für die Bestätigung durch den Gros-
 
 sen Rat fest.
-Art. 125a8
+Art. 125a9
 Staatsanwaltschaft
 
 1 Die Staatsanwaltschaft führt die Strafuntersuchung und erhebt An-
@@ -1883,12 +1891,12 @@ klage.
 
 ständigkeiten.
 
-8
+9
 
 28
 
-Angenommen in der Volksabstimmung vom 27. Sept. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 3, 2010 4901).
+Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009.
+Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 3, 2010 4901).
 
 131.231
 
@@ -1962,7 +1970,7 @@ Kantonsverfassungen
 131.231
 
 kommission für die Dauer von fünf Jahren ab 1. Januar des Jahres, das
-auf die Gesamterneuerung des Grossen Rates folgt, gewählt.9
+auf die Gesamterneuerung des Grossen Rates folgt, gewählt.10
 2 Die Kommission wird vom Grossen Rat ernannt. Sie setzt sich aus
 
 Abgeordneten und aus unabhängigen Experten zusammen.
@@ -1974,7 +1982,7 @@ der unterschiedlichen politischen Meinungsrichtungen.
 4 Das Gesetz regelt die Wahl der beisitzenden Richter der verwal-
 
 tungsrechtlichen und öffentlich-rechtlichen Abteilung sowie der
-sozialversicherungsrechtlichen Abteilung des Kantonsgerichts.10
+sozialversicherungsrechtlichen Abteilung des Kantonsgerichts.11
 Art. 132
 Organisation und 1 Das Kantonsgericht ist organisatorisch, administrativ und finanziell
 Autonomie
@@ -2016,17 +2024,17 @@ Art. 134
 Abweichende
 Meinungen
 
-9
 10
+11
 
 30
 
 Die Richter des Kantonsgerichts können in den Urteilen und Entscheiden Minderheitsmeinungen äussern.
 
-Angenommen in der Volksabstimmung vom 27. Nov. 2005. Gewährleistungsbeschluss
-der BVers vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 5 629).
-Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
-der BVers vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 3 5965).
+Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 27. Nov. 2005.
+Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 5 629).
+Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 30. Nov. 2008.
+Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 3 5965).
 
 131.231
 
@@ -2194,8 +2202,9 @@ ten für eine Dauer von fünf Jahren gewählt.
 
 werden grundsätzlich nach dem Verhältniswahlverfahren gewählt; das in Artikel 93 Absatz 4 vorgesehene Quorum ist anwendbar.
 
-3 Das Gemeindereglement kann die Mehrheitswahl vorsehen.
+3 In Gemeinden von weniger als 3000 Einwohnerinnen und Einwoh-
 
+nern kann das Gemeindereglement die Mehrheitswahl vorsehen.12
 Art. 145
 Zusammensetzung des
 Generalrates
@@ -2207,6 +2216,9 @@ Befugnisse
 1 Der Gemeinderat oder der Generalrat:
 
 Art. 146
+
+12
+
 a.
 
 erlässt die Reglemente;
@@ -2232,15 +2244,19 @@ f.
 
 verabschiedet die Rechnung.
 
-2 Das Gesetz kann ihm weitere Befugnisse übertragen.
-3 Der Gemeinderat oder der Generalrat kann mit einer Motion die
+Angenommen in der Volksabstimmung vom 4. Sept. 2011, in Kraft seit 4. Sept. 2011.
+Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 5, 2012 8513).
 
-Gemeindeexekutive verpflichten, ihm einen Bericht oder einen Entwurf zu unterbreiten. Er kann dafür eine Frist setzen.
 33
 
 Kantonsverfassungen
 
 131.231
+
+2 Das Gesetz kann ihm weitere Befugnisse übertragen.
+3 Der Gemeinderat oder der Generalrat kann mit einer Motion die
+
+Gemeindeexekutive verpflichten, ihm einen Bericht oder einen Entwurf zu unterbreiten. Er kann dafür eine Frist setzen.
 Art. 147
 Referendum und
 Volksinitiative
@@ -2321,7 +2337,7 @@ fenen Gemeinden darf kein Zusammenschluss erfolgen. Die Abstimmungen finden glei
 Mandate der Mitglieder des Gemeinderates und der Exekutiven der
 betroffenen Gemeinden ohne Wahlgang bis zum Inkrafttreten einer
 Gemeindefusion verlängert werden, wenn diese innerhalb von sechs
-Monaten nach Beendigung dieser Gemeindemandate stattfindet.11
+Monaten nach Beendigung dieser Gemeindemandate stattfindet.13
 Art. 152
 Initiativrecht und
 Verfahren
@@ -2345,7 +2361,7 @@ Vom Staat
 beantragter
 Zusammenschluss
 
-11
+13
 
 Bei Bedarf und unter den vom Gesetz vorgesehenen Voraussetzungen
 kann der Staat den Stimmberechtigten der einzelnen betroffenen
@@ -2353,8 +2369,8 @@ Gemeinden einen Grundsatzentscheid über den Zusammenschluss
 zweier oder mehrerer Gemeinden oder über eine Änderung ihres
 Gebiets unterbreiten.
 
-Angenommen in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
-vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 6, 2011 8041).
+Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 26. Sept. 2010.
+Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 6, 2011 8041).
 
 35
 
@@ -2522,16 +2538,15 @@ Artikel 131 vorgesehenen Wahlvorbereitungskommission vom Grossen Rat gewählt.
 der Finanzführung der vom Gesetz bezeichneten öffentlichen Einrichtungen sowie der Verwendung der öffentlichen Mittel unter dem
 Gesichtspunkt der Gesetzmässigkeit, der Ordnungsmässigkeit der
 Buchführung und der Wirtschaftlichkeit zuständig.
+3 Er legt seinen Arbeitsplan selber fest. Ausnahmsweise kann ihm der
 
+Grosse Rat Aufträge erteilen.
 38
 
 131.231
 
 Waadt
 
-3 Er legt seinen Arbeitsplan selber fest. Ausnahmsweise kann ihm der
-
-Grosse Rat Aufträge erteilen.
 4 Er veröffentlicht die Ergebnisse seiner Arbeiten, sofern dem kein
 
 überwiegendes öffentliches oder privates Interesse entgegensteht.
@@ -2584,13 +2599,8 @@ Grundsätze
 2 Er
 
 berücksichtigt den Beitrag der Kirchen und Religionsgemeinschaften zum sozialen Zusammenhalt und zur Vermittlung von Grundwerten.
-
-39
-
-Kantonsverfassungen
-
-131.231
 Art. 170
+
 Öffentlichrechtliche
 Kirchen
 
@@ -2599,6 +2609,11 @@ Kirchen
 evangelisch-reformierte Kirche und die römisch-katholische
 Kirche, wie sie im Kanton bestehen, sind als öffentlich-rechtliche
 Institutionen mit Rechtspersönlichkeit anerkannt.
+39
+
+Kantonsverfassungen
+
+131.231
 
 2 Der Staat gewährt ihnen die notwendigen Mittel zur Erfüllung der
 
@@ -2652,6 +2667,11 @@ und die Amtsdauer.
 
 Schlussabstimmung findet erst statt, wenn die Stimmberechtigten die
 Wahl unter sämtlichen Varianten getroffen haben.
+5 Lehnen die Stimmberechtigten den Entwurf der neuen Verfassung
+
+ab, so erarbeitet das für die Totalrevision zuständige Organ einen
+zweiten Entwurf. Bei erneuter Ablehnung durch das Stimmvolk wird
+die Revision hinfällig.
 
 40
 
@@ -2659,11 +2679,6 @@ Wahl unter sämtlichen Varianten getroffen haben.
 
 Waadt
 
-5 Lehnen die Stimmberechtigten den Entwurf der neuen Verfassung
-
-ab, so erarbeitet das für die Totalrevision zuständige Organ einen
-zweiten Entwurf. Bei erneuter Ablehnung durch das Stimmvolk wird
-die Revision hinfällig.
 Art. 174
 Teilrevision
 
@@ -2723,11 +2738,6 @@ Verfassung:
 im Frühjahr 2006 für die Gemeindebehörden; die laufende
 Legislatur endet am 30. Juni 2006;
 
-41
-
-Kantonsverfassungen
-
-131.231
 –
 
 im Frühjahr 2007 für die Kantonsbehörden; die laufende Legislatur endet am 30. Juni 2007.
@@ -2735,6 +2745,12 @@ im Frühjahr 2007 für die Kantonsbehörden; die laufende Legislatur endet am 30
 2 Artikel 115 (Präsidium des Staatsrates) ist ab Beginn der Legislatur,
 
 die auf das Inkrafttreten dieser Verfassung folgt, anwendbar.
+
+41
+
+Kantonsverfassungen
+
+131.231
 3 Bis
 
 zum Inkrafttreten der neuen Gebietsaufteilung des Kantons
@@ -2747,7 +2763,7 @@ Sitze.
 4 Die Amtsdauer der Richter und der Ersatzrichter des Kantonsge-
 
 richts und des Verwaltungsgerichts wird bis zum 31. Dezember 2007
-verlängert.12
+verlängert.14
 Art. 179
 Einzelne
 Übergangsbestimmungen
@@ -2763,29 +2779,29 @@ nach Inkrafttreten dieser Verfassung in Kraft.
 Die Vollzugsgesetzgebung zum VI. Titel Gemeinden und Bezirke
 muss innerhalb von zwei Jahren ab Inkrafttreten dieser Verfassung
 verabschiedet werden.
-3bis.13 Zu Art. 129
+3bis.15 Zu Art. 129
 Die nach Artikel 129 der Verfassung des Kantons Waadt erforderliche
 Ausführungsgesetzgebung muss spätestens bei Ablauf der in Artikel 130 des Bundesgesetzes vom 17. Juni 2005 über das Bundesgericht vorgesehenen Frist zur Anpassung der kantonalen Bestimmungen
 in Zivil- und Strafsachen erlassen sein.
 4. Zu Art. 151 Abs. 2
 Den Gemeinden, die sich innerhalb von zehn Jahren ab Veröffentlichung des Gesetzes zusammenschliessen, wird eine Prämie gewährt.
+5. Zu Art. 158
+Innerhalb von zehn Jahren ab Inkrafttreten dieser Verfassung beantragt der Staatsrat eine neue Gebietsaufteilung des Kantons im Hinblick auf die Verringerung der Anzahl der Bezirke; dabei sind die
 
-12
-13
+14
+15
 
 42
 
-Angenommen in der Volksabstimmung vom 27. Nov. 2005. Gewährleistungsbeschluss
-der BVers vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 5 629).
-Angenommen in der Volksabstimmung vom 21. Okt. 2007. Gewährleistungsbeschluss der
-BVers vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 3 5965).
+Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 27. Nov. 2005.
+Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 5 629).
+Angenommen in der Volksabstimmung vom 21. Okt. 2007, in Kraft seit 21. Okt. 2007.
+Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 3 5965).
 
 131.231
 
 Waadt
 
-5. Zu Art. 158
-Innerhalb von zehn Jahren ab Inkrafttreten dieser Verfassung beantragt der Staatsrat eine neue Gebietsaufteilung des Kantons im Hinblick auf die Verringerung der Anzahl der Bezirke; dabei sind die
 Bedürfnisse der Bevölkerung sowie die Kommunikationsmöglichkeiten zu berücksichtigen. Die Anzahl der Bezirke wird zwischen acht
 und zwölf betragen.
 6. Zu Art. 165
