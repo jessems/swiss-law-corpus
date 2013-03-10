@@ -4,8 +4,8 @@ sr: "131.228"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/3_873_833_773_fga"
 title: "Constitution du canton de Thurgovie, du 16 mars 1987"
 lang: "fr"
-version: "2012-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_873_833_773_fga/20120306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-3_873_833_773_fga-20120306-fr-pdf-a.pdf"
+version: "2013-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_873_833_773_fga/20130311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-3_873_833_773_fga-20130311-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 du canton de Thurgovie
-du 16 mars 1987 (Etat le 6 mars 2012)
+du 16 mars 1987 (Etat le 11 mars 2013)2
 
 I. Rôle du canton
 §1
@@ -23,8 +23,9 @@ I. Rôle du canton
 Relations avec la Confédération et les cantons
 
 1 Le canton de Thurgovie est un canton souverain de la Confédération suisse.
-2 II assiste la Confédération dans l’accomplissement de ses tâches.
-3 II s’efforce d’établir une collaboration avec d’autres cantons et avec les régions
+2 Il assiste la Confédération dans l’accomplissement de ses tâches.
+3 Il s’efforce d’établir une collaboration avec d’autres cantons et avec les régions
+
 étrangères voisines.
 
 II. Principes fondamentaux de l’Etat de droit
@@ -51,11 +52,15 @@ Rétroactivité
 Les réglementations rétroactives ne doivent pas constituer une source de charges
 supplémentaires pour les particuliers.
 
-Acceptée en votation populaire du 4 déc. 1988. Garantie de l’Ass. féd. du 4 déc. 1989
-(FF 1989 III 1629 833).
+Acceptée en votation populaire du 4 déc. 1988, en vigueur depuis le 1er janv. 1990. Garantie
+de l’Ass. féd. du 4 déc. 1989 (FF 1989 III 1629 833).
 1
-Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent
-recueil.
+Le texte en langue originale est publié, sous le même chiffre, dans l’édition allemande du
+présent recueil.
+2
+Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce
+fait différer temporairement de la publication cantonale. La date de l’état est celle du
+dernier AF publié dans la FF.
 
 1
 
@@ -201,7 +206,7 @@ Citoyens actifs
 
 1 Tout citoyen suisse habitant le canton a le droit de vote s’il est âgé d’au moins 18
 
-ans et n’est pas interdit pour cause de maladie mentale ou de faiblesse d’esprit.2 La
+ans et n’est pas interdit pour cause de maladie mentale ou de faiblesse d’esprit.3 La
 loi règle l’exercice du droit de vote.
 2 Tout citoyen actif est éligible à une fonction officielle. La loi peut prévoir les
 
@@ -233,14 +238,8 @@ les conseillers aux Etats;
 
 les présidents, membres et suppléants des tribunaux de district;
 
-5.
-
-...3
-
-6.
-
-les juges de paix, conservateurs du registre foncier et notaires.
-
+5.4 …
+6.5 les juges de paix.
 2 La loi peut prévoir d’autres élections par le peuple.
 3 La circonscription électorale est:
 
@@ -266,15 +265,18 @@ Principe de la majorité
 
 Lors des votations populaires, les décisions sont prises à la majorité des voix.
 
-2
 3
+4
+5
 
 4
 
-Acceptée en votation populaire du 2 juin 1991. Garantie de l’Ass. féd. du 9 oct. 1992
-(FF 1992 VI 142 art. 1 ch. 5, III 645).
-Abrogé en votation populaire du 29 nov. 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 2, 2010 4463).
+Accepté en votation populaire du 2 juin 1991, en vigueur depuis le 1er août 1991.
+Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 5, III 645).
+Abrogé en votation populaire du 29 nov. 2009, avec effet au 1er janv. 2011.
+Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 2, 2010 4463).
+Accepté en votation populaire du 23 oct. 2011, en vigueur depuis le 1er janv. 2012.
+Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 4, 2012 7877).
 
 131.228
 
@@ -358,9 +360,9 @@ celle-ci doit être soumise au vote populaire.
 
 le Grand Conseil oppose un contre-projet à l’initiative populaire, les
 électeurs peuvent approuver les deux projets. En réponse à la question subsidiaire,
-ils peuvent indiquer à quel projet ils donnent la préférence au cas où les deux seraient acceptés.4
+ils peuvent indiquer à quel projet ils donnent la préférence au cas où les deux seraient acceptés.6
 
-5 ...5
+5 …7
 
 § 28
 
@@ -376,41 +378,41 @@ A. Principes en matière d’organisation
 Incompatibilités
 
 1 Nul ne peut appartenir à l’autorité de surveillance dont il dépend directement.
-2 Les membres du Conseil d’État, le chancelier d’État, les membres et les suppléants
+2 Les membres du Conseil d’Etat, le chancelier d’Etat, les membres et les suppléants
 
 de la Cour suprême, du Tribunal administratif, du tribunal des mesures de contrainte
 et des commissions de recours, ainsi que les collaborateurs des tribunaux de district,
 des tribunaux, de l’administration et des établissements de droit public du canton qui
-ne sont pas élus par le peuple, ne peuvent pas siéger au Grand Conseil.6
+ne sont pas élus par le peuple, ne peuvent pas siéger au Grand Conseil.8
 3 Les membres et suppléants d’un tribunal ou d’une autorité communale ne peuvent
 
 pas faire partie du Conseil d’Etat.
 4 La loi règle les autres incompatibilités de fonctions.
 
-§ 307
+§ 309
 
 Exclusion des parents et alliés
 
 1 Ne peuvent siéger en même temps dans la même autorité:
 
 1.
-4
-5
 6
 7
+8
+9
 
 6
 
 des conjoints;
 
-Accepté en votation populaire du 13 fév. 2011. Garantie de l’Ass. féd. du 6 mars 2012
-(FF 2012 3603 art. 1 ch. 5, 2011 7403).
-Abrogé en votation populaire du 13 fév. 2011. Garantie de l’Ass. féd. du 6 mars 2012
-(FF 2012 3603 art. 1 ch. 5, 2011 7403).
-Accepté en votation populaire du 29 nov. 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 2, 2010 4463).
-Accepté en votation populaire du 8 fév. 2009. Garantie de l’Ass. féd. du 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 2 5361).
+Accepté en votation populaire du 13 fév. 2011, en vigueur depuis le 1er mars 2011.
+Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 5, 2011 7403).
+Abrogé en votation populaire du 13 fév. 2011, avec effet au 1er mars 2011.
+Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 5, 2011 7403).
+Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 1er janv. 2011.
+Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 2, 2010 4463).
+Accepté en votation populaire du 8 fév. 2009, en vigueur depuis le 1er juin 2009.
+Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 2 5361).
 
 131.228
 
@@ -437,7 +439,7 @@ tifs des communes.
 Récusation
 
 Les membres d’une autorité sont tenus de respecter l’obligation de se récuser lorsqu’ils ont dans une affaire un intérêt direct ou un intérêt indirect important.
-§ 328
+§ 3210
 
 Période de fonction
 
@@ -461,7 +463,7 @@ B. Grand Conseil
 Membres, statut
 
 1 Le Grand Conseil compte 130 membres.
-2 II établit lui-même son règlement interne.
+2 Il établit lui-même son règlement interne.
 3 Les membres exercent leur mandat librement. Ils n’encourent aucune responsabili-
 
 té juridique pour les propos exprimés devant le Conseil ou dans les commissions.
@@ -471,10 +473,10 @@ Publicité
 
 Les débats du Grand Conseil sont publics.
 
-8
+10
 
-Accepté en votation populaire du 10 juin 2001. Garantie de l’Ass. féd. du 23 sept. 2002
-(FF 2002 6133 art. 1 ch. 7 3304).
+Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er juin 2004.
+Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 6133 art. 1 ch. 7 3304).
 
 7
 
@@ -490,20 +492,20 @@ Compétence en matière législative
 mentales et importantes, notamment en ce qui concerne les droits et obligations des
 particuliers, l’organisation du canton et de ses établissements et corporations, ainsi
 que la procédure devant les autorités. Les lois sont soumises à une double délibération.
-2 II décide en matière de traités internationaux et de concordats, dans la mesure où le
+2 Il décide en matière de traités internationaux et de concordats, dans la mesure où le
 
 Conseil d’Etat n’est pas compétent. Les traités internationaux et les concordats ont
 les mêmes effets que la loi.
-3 II peut édicter des ordonnances dans la mesure où la constitution l’y autorise.
+3 Il peut édicter des ordonnances dans la mesure où la constitution l’y autorise.
 
 § 37
 
 Compétence en matière de surveillance
 
 1 Le Grand Conseil exerce la haute surveillance dans le canton.
-2 II approuve annuellement les rapports de gestion du Conseil d’Etat et des tribunaux
-cantonaux, ainsi que les rapports d’activité des établissements cantonaux indépendants.
+2 Il approuve annuellement les rapports de gestion du Conseil d’Etat et des tribunaux
 
+cantonaux, ainsi que les rapports d’activité des établissements cantonaux indépendants.
 § 38
 
 Compétence en matière d’élection
@@ -511,9 +513,9 @@ Compétence en matière d’élection
 1 Le Grand Conseil élit le président et le vice-président du Conseil d’Etat pour la
 
 durée d’une année. Le président n’est pas rééligible pour l’année suivante.
-2 Il élit le chancelier d’État, les présidents, membres et suppléants des tribunaux
+2 Il élit le chancelier d’Etat, les présidents, membres et suppléants des tribunaux
 
-cantonaux et le procureur général.9
+cantonaux et le procureur général.11
 § 39
 
 Compétence en matière financière
@@ -521,42 +523,42 @@ Compétence en matière financière
 1 Le Grand Conseil approuve le budget et les comptes de l’Etat. Il fixe le taux de
 
 l’impôt.
-2 II décide le recours à de nouveaux emprunts.
-3 II décide en matière de dépenses nouvelles, sous réserve des droits populaires,
-
-ainsi qu’en matière d’acquisition ou d’aliénation de droits réels immobiliers, dans la
+2 Il décide le recours à de nouveaux emprunts.
+3 Il décide en matière de dépenses nouvelles, sous réserve des droits populaires, ainsi
+qu’en matière d’acquisition ou d’aliénation de droits réels immobiliers, dans la
 mesure où le Conseil d’Etat n’est pas compétent.
+
 § 40
 
 Autres attributions
 
 1 Le Grand Conseil exerce, sous réserve des droits populaires, les droits de participa-
 
-tion que la constitution fédérale10 confère aux cantons.
-2 II prend position sur les planifications directrices du canton, pour autant que la loi
+tion que la constitution fédérale12 confère aux cantons.
+2 Il prend position sur les planifications directrices du canton, pour autant que la loi
 
 ne prévoie pas leur approbation. Il peut donner des injonctions au Conseil d’Etat
 concernant de telles planifications.
-9
-10
+11
+12
 
 8
 
-Accepté en votation populaire du 29 nov. 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 2, 2010 4463).
+Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 1er janv. 2011.
+Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 2, 2010 4463).
 RS 101
 
 131.228
 
 Thurgovie
 
-3 II règle les traitements, pensions et retraites.
-4 II détermine les émoluments cantonaux et ceux des établissements cantonaux dans
+3 Il règle les traitements, pensions et retraites.
+4 Il détermine les émoluments cantonaux et ceux des établissements cantonaux dans
 
 la mesure où la loi ne déclare pas le Conseil d’Etat ou les organes de l’établissement
 compétents à cet égard.
-5 II accorde le droit de cité cantonal.
-6 II exerce le droit de grâce.
+5 Il accorde le droit de cité cantonal.
+6 Il exerce le droit de grâce.
 7 La loi peut lui conférer d’autres attributions.
 
 C. Conseil d’Etat
@@ -565,7 +567,7 @@ C. Conseil d’Etat
 Membres, collégialité
 
 1 Le Conseil d’Etat compte cinq membres.
-2 II agit en tant qu’autorité collégiale. Ses décisions requièrent la participation d’au
+2 Il agit en tant qu’autorité collégiale. Ses décisions requièrent la participation d’au
 
 moins trois membres.
 3 Un seul de ses membres peut être en même temps membre de l’Assemblée fédéra-
@@ -579,7 +581,7 @@ Rapports avec le Grand Conseil
 
 du Grand Conseil.
 2 Le Conseil d’Etat peut faire des propositions.
-3 II soumet au Grand Conseil, de sa propre initiative ou sur mandat de ce dernier, les
+3 Il soumet au Grand Conseil, de sa propre initiative ou sur mandat de ce dernier, les
 
 projets d’actes normatifs ou d’arrêtés.
 4 Les membres du Conseil d’Etat n’encourent aucune responsabilité juridique pour
@@ -589,10 +591,10 @@ les opinions exprimées devant le Grand Conseil ou dans ses commissions.
 
 Compétence normative
 
-1 Le Conseil d’Etat édicté les ordonnances nécessaires à l’exécution des lois de la
+1 Le Conseil d’Etat édicte les ordonnances nécessaires à l’exécution des lois de la
 
 Confédération et du canton ou que la loi lui donne compétence d’édicter.
-2 II conclut, avec la Confédération, les cantons ou les Etats étrangers, les accords
+2 Il conclut, avec la Confédération, les cantons ou les Etats étrangers, les accords
 
 nécessaires à l’exécution de la loi ou que la loi lui donne compétence de conclure.
 3 Le contenu et l’étendue de la délégation de compétence doivent être déterminés par
@@ -623,10 +625,10 @@ Compétence en matière financière
 1 Le Conseil d’Etat établit le budget et tient les comptes de l’Etat. Il gère les finances
 
 de l’Etat.
-2 II est compétent en ce qui concerne le recours à des crédits ou à l’emprunt et
+2 Il est compétent en ce qui concerne le recours à des crédits ou à l’emprunt et
 
 l’acquisition ou l’aliénation de droits réels immobiliers jusqu’à 500 000 francs.
-3 II
+3 Il
 
 est compétent en matière de dépenses uniques et non déterminées jusqu’à
 100 000 francs et de dépenses annuelles périodiques et non déterminées jusqu’à
@@ -638,7 +640,7 @@ Représentation, direction et surveillance
 1 Le Conseil d’Etat représente le canton et dirige l’administration. Il veille à assurer,
 
 dans le cadre de la loi, une organisation efficace et rationnelle ainsi qu’une procédure simple.
-2 II exerce la surveillance sur les communes et les autres titulaires de tâches étati-
+2 Il exerce la surveillance sur les communes et les autres titulaires de tâches étati-
 
 ques, dans la mesure où la loi n’institue pas une autre autorité de surveillance.
 3 Dans ses décisions sur les recours administratifs, il examine aussi la conformité des
@@ -674,7 +676,7 @@ façon indépendante.
 
 Thurgovie
 
-§ 4911
+§ 4913
 
 Personnel
 
@@ -691,7 +693,7 @@ d’ordonnance ou par décision du Conseil d’Etat.
 2 Ces commissions n’ont pas de compétence de décision.
 3 Les membres de ces commissions peuvent être engagés pour une période de fonc-
 
-tion, pour une durée limitée ou pour une durée illimitée.12
+tion, pour une durée limitée ou pour une durée illimitée.14
 
 D. Autorités judiciaires
 § 51
@@ -704,45 +706,45 @@ leur jugement.
 2 La loi règle l’organisation et la procédure judiciaires. Elle détermine les compéten-
 
 ces des tribunaux en matière de nomination et d’engagement ainsi qu’en matière
-normative.13
+normative.15
 § 52
 
 Juridiction civile
 
 1 La juridiction civile est exercée par:
 
-1.14 la Cour suprême;
-2.15 les tribunaux de district;
+1.16 la Cour suprême;
+2.17 les tribunaux de district;
 3.
 
 les juges de paix.
 
-2 La loi peut prévoir des tribunaux particuliers.16
+2 La loi peut prévoir des tribunaux particuliers.18
 
-11
-12
 13
 14
 15
 16
+17
+18
 
-Accepté en votation populaire du 10 juin 2001. Garantie de l’Ass. féd. du 23 sept. 2002
-(FF 2002 6133 art. 1 ch. 7 3304).
-Accepté en votation populaire du 10 juin 2001. Garantie de l’Ass. féd. du 23 sept. 2002
-(FF 2002 6133 art. 1 ch. 7 3304).
-Accepté en votation populaire du 10 juin 2001. Garantie de l’Ass. féd. du 23 sept. 2002
-(FF 2002 6133 art. 1 ch. 7 3304).
-Accepté en votation populaire du 28 nov. 1999. Garantie de l’Ass. féd. du 27 sept. 2000
-(FF 2000 4772 art. 1 ch. 3 3310).
-Accepté en votation populaire du 29 nov. 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 2, 2010 4463).
-Accepté en votation populaire du 29 nov. 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 2, 2010 4463).
+Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er juin 2004.
+Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 6133 art. 1 ch. 7 3304).
+Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er juin 2004.
+Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 6133 art. 1 ch. 7 3304).
+Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er juin 2004.
+Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 6133 art. 1 ch. 7 3304).
+Accepté en votation populaire du 28 nov. 1999, en vigueur depuis le 1er nov. 2000.
+Garantie de l’Ass. féd. du 27 sept. 2000 (FF 2000 4772 art. 1 ch. 3 3310).
+Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 1er janv. 2011.
+Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 2, 2010 4463).
+Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 1er janv. 2011.
+Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 2, 2010 4463).
 
 11
 
 131.228
-§ 5317
+§ 5319
 
 Constitutions cantonales
 
@@ -799,10 +801,10 @@ Surveillance
 
 pénale, le Tribunal administratif celle de la juridiction administrative en dehors de
 l’administration.
-2 ...18
+2 …20
 
 V. Territoire cantonal
-A.19 Districts
+A.21 Districts
 § 56
 
 Divisions du canton
@@ -810,18 +812,18 @@ Divisions du canton
 Le territoire du canton est divisé en cinq districts. La loi détermine leur étendue et
 les tâches des autorités.
 
-17
-18
 19
+20
+21
 
 12
 
-Accepté en votation populaire du 29 nov. 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 2, 2010 4463).
-Abrogé en votation populaire du 29 nov. 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 2, 2010 4463).
-Accepté en votation populaire du 29 nov. 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 2, 2010 4463).
+Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 1er janv. 2011.
+Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 2, 2010 4463).
+Abrogé en votation populaire du 29 nov. 2009, avec effet au 1er janv. 2011. Garantie de
+l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 2, 2010 4463).
+Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 1er janv. 2011.
+Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 2, 2010 4463).
 
 131.228
 
@@ -869,7 +871,7 @@ du Conseil d’Etat.
 3 Les communes désignent leurs autorités, règlent les rapports de service de leur
 
 personnel, tiennent leurs comptes et exercent, dans leur domaine propre, leurs tâches
-de façon indépendante.20
+de façon indépendante.22
 § 60
 
 Collaboration intercommunale
@@ -883,10 +885,10 @@ Syndicats de communes
 
 cats de communes pour l’accomplissement de certaines tâches.
 
-20
+22
 
-Accepté en votation populaire du 10 juin 2001. Garantie de l’Ass. féd. du 23 sept. 2002
-(FF 2002 6133 art. 1 ch. 7 3304).
+Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er juin 2004.
+Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 6133 art. 1 ch. 7 3304).
 
 13
 
@@ -956,10 +958,10 @@ Travail, paix sociale
 1 Le canton prend des mesures pour prévenir le chômage et veille à en atténuer les
 
 conséquences.
-2 II assure l’orientation professionnelle et le placement. Il encourage la formation
+2 Il assure l’orientation professionnelle et le placement. Il encourage la formation
 
 professionnelle permanente et accorde son soutien au recyclage.
-3 II peut faire office de médiateur entre les partenaires sociaux.
+3 Il peut faire office de médiateur entre les partenaires sociaux.
 
 § 68
 
@@ -1018,7 +1020,7 @@ principe et l’existence de l’école publique doivent être sauvegardés.
 15
 
 131.228
-§ 7221
+§ 7223
 
 Constitutions cantonales
 
@@ -1077,12 +1079,12 @@ Le canton et les communes règlent l’utilisation et l’usage du domaine publi
 l’entretien et la correction des cours d’eau, ainsi que la construction et l’entretien du
 réseau routier.
 
-21
+23
 
 16
 
-Accepté en votation populaire du 13 juin 1999. Garantie de l’Ass. féd. du 14 juin 2000
-(FF 2000 3419 art. 1 ch. 6 1048).
+Accepté en votation populaire du 13 juin 1999, en vigueur depuis le 1er oct. 2001.
+Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 6 1048).
 
 131.228
 
@@ -1117,11 +1119,11 @@ Agriculture et économie forestière
 1 Le canton prend des mesures d’encouragement de l’agriculture et de l’économie
 
 forestière.
-2 II peut entretenir ses propres exploitations.
+2 Il peut entretenir ses propres exploitations.
 
 § 82
 
-Eaux, énergie
+Eaux, énergie, promotion de l’efficacité énergétique24
 
 1 Le canton et les communes veillent à l’approvisionnement en eau et en énergie. Ils
 
@@ -1129,11 +1131,28 @@ encouragent les mesures visant à leur utilisation économe.
 2 Ils peuvent exploiter des entreprises de distribution et des centrales de production
 
 électrique.
+3 Ils soutiennent les mesures visant à l’utilisation d’énergies renouvelables respec-
+
+tueuses de l’environnement et créent des incitations à l’utilisation économe et efficace de l’énergie dans le canton.25
 § 83
 
 Banque cantonale, assurance immobilière
 
 Le canton dispose d’une banque cantonale et d’un établissement d’assurance immobilière obligatoire.
+
+24
+25
+
+Accepté en votation populaire du 15 mai 2011, en vigueur depuis le 1er janv. 2012.
+Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 4, 2012 7877).
+Accepté en votation populaire du 15 mai 2011, en vigueur depuis le 1er janv. 2012.
+Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 4, 2012 7877).
+
+17
+
+131.228
+
+Constitutions cantonales
 
 6. Régales
 § 84
@@ -1154,12 +1173,6 @@ de la pêche;
 
 des mines et du dépôt de matières dans le sous-sol;
 
-17
-
-131.228
-
-Constitutions cantonales
-
 4.
 
 de l’énergie géothermique;
@@ -1168,7 +1181,7 @@ de l’énergie géothermique;
 
 du commerce du sel.
 
-2 II peut en concéder l’exploitation.
+2 Il peut en concéder l’exploitation.
 3 Les droits privés existants demeurent réservés.
 
 VII. Régime financier
@@ -1209,17 +1222,17 @@ mique et équilibrée à moyen terme. La situation économique doit être prise 
 considération de façon appropriée.
 2 Le principe de publicité s’applique au budget et aux comptes.
 
-§ 90
-
-Péréquation financière
-
-Par la péréquation financière, le canton favorise un sain développement des communes et s’efforce de parvenir à une charge fiscale équilibrée.
-
 18
 
 131.228
 
 Thurgovie
+
+§ 90
+
+Péréquation financière
+
+Par la péréquation financière, le canton favorise un sain développement des communes et s’efforce de parvenir à une charge fiscale équilibrée.
 
 VIII. Etat et Eglise
 § 91
@@ -1311,7 +1324,7 @@ l’entrée en vigueur de la présente constitution. Par la suite, la loi désig
 3 Les nouveaux régimes prévus par les al. 1 et 2 doivent être mis sur pied dans les 15
 
 ans suivant l’entrée en vigueur de la présente constitution.
-§ 9922
+§ 9926
 
 Fin des périodes de fonction en cours
 
@@ -1322,12 +1335,12 @@ district, de la Chambre d’accusation et de la Cour suprême qui sont en foncti
 moment de l’entrée en vigueur de la présente loi verront leur mandat s’achever au
 moment de l’entrée en vigueur du code de procédure civile, suisse du code de procédure pénale suisse et de la loi fédérale sur la procédure pénale applicable aux mineurs.
 
-22
+26
 
 20
 
-Accepté en votation populaire du 29 nov. 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 2, 2010 4463).
+Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 1er janv. 2011.
+Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 2, 2010 4463).
 
 131.228
 
@@ -1453,6 +1466,8 @@ Districts
 – divisions du canton 56
 – tribunaux de district v. Tribunaux
 
+131.228
+
 Thurgovie
 
 Domaine public 78
@@ -1493,7 +1508,7 @@ de l’activité économique 6
 – propositions v. Initiative
 – révocation du Grand Conseil, du
 Conseil d’Etat 25
-Eaux 78
+Eaux 78, 82
 Ecole v. Formation
 Economie
 – assurance immobilière 83
@@ -1509,8 +1524,6 @@ Eglises
 – organisation 92
 – paroisses 93
 
-131.228
-
 Elections
 – par le Grand Conseil
 – chancelier 382
@@ -1521,18 +1534,16 @@ Elections
 – par le peuple
 – Conseil d’Etat 201
 – conseillers aux Etats 201
-– conservateurs du registre foncier 201
 – Grand Conseil 201
 – juges de paix 201
 – membres des tribunaux de district 201
-– notaires 201
 Eligibilité
 – en général 18
 – exclusion des parents et alliés 30
 Emoluments 404
 Emprunts 392
 Energie 82, 84
-Environnement 761
+Environnement 761, 823
 Etablissement
 – comme condition du droit de vote 181
 – liberté d’établissement 6
@@ -1565,11 +1576,11 @@ Finances, régime financier 85–90
 – autres contributions 88
 – gestion des finances 89
 – impôts v. Impôts
+– péréquation financière 90
 
 23
 
 131.228
-– péréquation financière 90
 – référendum en matière financière v.
 Référendum
 Fonction
@@ -1652,7 +1663,6 @@ Loi
 Majoritaire, système électoral 204
 Nature et patrimoine, protection 76
 Nécessité, état de nécessité 44
-Notaires 201
 Ordre et sécurité publics 64
 Paix sociale 67
 Parents et alliés dans la même autorité 30
@@ -1677,10 +1687,10 @@ Propriété garantie 7
 Protection v. aussi Droits
 – libertés individuelles 6
 – nature et du patrimoine 76
+– propriété 7
 
 Thurgovie
 
-– propriété 7
 – protection juridique et garanties de procédure 13, 14
 – rétroactivité 4
 – secret de fonction 15
