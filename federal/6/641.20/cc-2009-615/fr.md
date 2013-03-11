@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Loi fédérale du 12 juin 2009 régissant la taxe sur la valeur ajoutée (Loi sur la TVA, LTVA)"
 short: "LTVA"
 lang: "fr"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20130301-fr-pdf-a.pdf"
+version: "2013-03-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20130312/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20130312-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
