@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Legge federale del 12 giugno 2009 concernente l'imposta sul valore aggiunto (Legge sull'IVA, LIVA)"
 short: "LIVA"
 lang: "it"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20130301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20130301-it-pdf-a.pdf"
+version: "2013-03-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20130312/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20130312-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’imposta sul valore aggiunto
 641.20
 
 (Legge sull’IVA, LIVA)
-del 12 giugno 2009 (Stato 1° marzo 2013)
+del 12 giugno 2009 (Stato 12 marzo 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 130 della Costituzione federale1;
@@ -3647,13 +3647,15 @@ Legge sull’IVA
 
 Disposizione transitoria della modifica del 19 marzo 2010102
 Fino all’entrata in vigore della corrispondente disposizione della legge sull’IVA,
-sono esenti dall’imposta sul valore aggiunto le prestazioni reciproche degli organi di
-esecuzione dell’assicurazione contro la disoccupazione nonché le prestazioni fornite
-da tali organi in base ai compiti assegnati loro dalla legge o a favore della previdenza professionale e sociale nonché della formazione e del perfezionamento professionale.
+sono escluse dall’imposta sul valore aggiunto le prestazioni reciproche degli organi
+di esecuzione dell’assicurazione contro la disoccupazione nonché le prestazioni
+fornite da tali organi in base ai compiti assegnati loro dalla legge o a favore della
+previdenza professionale e sociale nonché della formazione e del perfezionamento
+professionali.
 
 102
 
-RU 2011 1167 II 3; FF 2008 6761
+RU 2011 1167 II 3; FF 2008 6761. Correzione del 20 feb. 2013 (RU 2013 809).
 
 55
 
