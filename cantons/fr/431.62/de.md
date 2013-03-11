@@ -1,26 +1,25 @@
 ---
 jurisdiction: "FR"
 number: "431.62"
-title: "Verordnung über die Aufnahmekapazität und den Eignungstest für die Studiengänge der Human- und Zahnmedizin an der Universität Freiburg im akademischen Jahr 2012/13"
+title: "Verordnung über die Aufnahmekapazität und den Eignungstest für die Studiengänge der Human- und Zahnmedizin an der Universität Freiburg im akademischen Jahr 2013/14"
 lang: "de"
-version: "2012-03-13"
-source: "https://www.lexfind.ch/tolv/19970/de"
+version: "2013-03-12"
+source: "https://www.lexfind.ch/tolv/19972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4606"
 format: "pdf"
 ---
 
 431.62
 Verordnung
-vom 13. März 2012
+vom 12. März 2013
 
 über die Aufnahmekapazität und den Eignungstest für die
 Studiengänge der Human- und Zahnmedizin an der
-Universität Freiburg im akademischen Jahr 2012/13
-
+Universität Freiburg im akademischen Jahr 2013/14
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 19. November 1997 über die Universität;
 in Erwägung:
-Am 8. März 2012 hat die Schweizerische Universitätskonferenz (SUK)
+Am 7. März 2013 hat die Schweizerische Universitätskonferenz (SUK)
 aufgrund der Feststellung, dass die Aufnahmekapazitäten erneut bei weitem
 überschritten wurden und Umleitungen an andere Universitäten nicht
 ausreichten, ihre Empfehlung an die Universitätskantone Zürich, Bern,
@@ -31,14 +30,16 @@ Studierenden, dass sie ihr Studium an einer anderen Universität fortsetzen
 können, weil bekannterweise ein Grossteil der Studierenden das Studium an
 einer der deutschsprachigen Universitäten fortsetzt, die den Eignungstest
 eingeführt haben.
-Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 24. Januar
-2012 zur Durchführung eines Eignungstests unter diesen Umständen positiv
+Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 22. Januar
+2013 zur Durchführung eines Eignungstests unter diesen Umständen positiv
 Stellung genommen.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
 Art. 1
+
 Geltungsbereich
+
 Diese Verordnung regelt die Zulassungsbeschränkungen zu den
 Studiengängen der Human- und Zahnmedizin mit dem Verfahren eines
 Eignungstests.
@@ -47,13 +48,11 @@ Eignungstests.
 
 Universität, Aufnahmekapazität der Human- und Zahnmedizin – V
 
-Art. 2
-
 431.62
 
+Art. 2
 Aufnahmekapazität
-
-Für das akademische Jahr 2012/13 wurde die Aufnahmekapazität für das
+Für das akademische Jahr 2013/14 wurde die Aufnahmekapazität für das
 erste Studienjahr der Humanmedizin auf 103 Plätze und für das erste
 Studienjahr der Zahnmedizin auf 17 Plätze festgesetzt.
 Art. 3
@@ -69,9 +68,7 @@ Wer sich zum Studium der Human- oder Zahnmedizin angemeldet hat,
 muss sich einem Test unterziehen, der der Abklärung der Eignung für ein
 solches Studium dient.
 Art. 5
-
 Organisation und Durchführung
-
 Die Rektorenkonferenz der Schweizer Universitäten wird mit der
 Organisation und Durchführung des Eignungstests und dem
 anschliessenden Zuteilungsverfahren beauftragt.
@@ -82,21 +79,17 @@ Kostenbeteiligung
 1 Studienanwärterinnen und -anwärter müssen sich mit 200 Franken an den
 
 Kosten der Durchführung des Eignungstests beteiligen.
-2 Wer diesen Betrag nicht bis spätestens 22. Mai 2012 bei der
+2 Wer diesen Betrag nicht bis spätestens 21. Mai 2013 bei der
 Rektorenkonferenz der Schweizer Universitäten einbezahlt, wird nicht zum
 Eignungstest zugelassen. Die Anmeldung gilt als zurückgezogen.
 Art. 7
-
 Datum des Eignungstests
-
 Gemäss Entscheid der Schweizerischen Universitätskonferenz (SUK) wird
-der Eignungstest für das akademische Jahr 2012/13 am 6. Juli 2012
+der Eignungstest für das akademische Jahr 2013/14 am 5. Juli 2013
 durchgeführt.
 Art. 8
 
 Unregelmässigkeiten während des Eignungstests
-
-1
 
 Wer den ordnungsgemässen Testverlauf stört, kann von der
 Aufsichtsperson von der weiteren Teilnahme am Test ausgeschlossen
@@ -106,13 +99,13 @@ von der Aufsichtsperson von der weiteren Teilnahme am Test
 ausgeschlossen werden. Unredlichkeiten sind insbesondere das Verwenden
 unerlaubter Hilfsmittel sowie das Bearbeiten eines Testabschnittes
 ausserhalb der dafür zugestandenen Zeit.
+1
+
 2
 
 Universität, Aufnahmekapazität der Human- und Zahnmedizin – V
 
 431.62
-
-3
 
 Wird eine Studienanwärterin oder ein Studienanwärter wegen
 Unredlichkeit von der weiteren Teilnahme am Test ausgeschlossen oder
@@ -124,11 +117,11 @@ Universität Freiburg angegeben haben. Studienanwärterinnen und
 -anwärter, die mit der getroffenen Massnahme nicht einverstanden sind,
 können vom Rektorat der Universität einen beschwerdefähigen Entscheid
 verlangen.
+3
+
 Art. 9
 
 Zuteilung der Studienplätze und -orte
-
-1
 
 Die Rektorenkonferenz der Schweizer Universitäten teilt die
 Studienplätze gestützt auf die Testergebnisse zu.
@@ -139,32 +132,31 @@ sind bei der Verteilung zu berücksichtigen.
 Möglichkeit den Wünschen der Studienanwärterinnen und -anwärter. Sie
 berücksichtigt dabei vorab das Testergebnis, ferner den Wohnsitz und in
 Ausnahmefällen die persönlichen Verhältnisse.
+1
+
 4 Die Zulassungsbedingungen der Universität Freiburg bleiben vorbehalten.
+
 Art. 10
-
 Abgewiesene Studienanwärterinnen und -anwärter
-
 1 Studienanwärterinnen und -anwärter, die aufgrund ihres Testergebnisses
-
 keinen Studienplatz erhalten haben, können sich erneut für das
 Medizinstudium anmelden und den Test wiederholen. Nur das zuletzt
 erzielte Testergebnis zählt.
 2 Wer sich innerhalb eines Jahres nach Absolvierung des Eignungstests
 erneut für das Medizinstudium anmeldet, kann auf eine Wiederholung des
-Eignungstests verzichten. Das im Vorjahr erzielte Testergebnis wird auf
-eine Skala umgerechnet, die jener des Tests des laufenden Jahres
-gleichwertig ist. Massgebend ist der auf diese Weise berechnete Wert.
+Eignungstests verzichten. Das im Vorjahr erzielte Testergebnis wird so
+umgerechnet, dass es der Skala des Tests des laufenden Jahres entspricht.
+Massgebend ist der auf diese Weise berechnete Wert.
 Art. 11
-
 Zulassungsentscheid
-
-1
-
 Die Dienststelle für Zulassung und Einschreibung eröffnet den
 Studienanwärterinnen und -anwärtern, die als Studienort erster Wahl die
 Universität Freiburg angegeben haben, den Entscheid über die Zulassung.
-2 Zudem eröffnet sie den Entscheid über die Zulassung den
+2 Zudem eröffnet sie
+den Entscheid über die Zulassung den
 Studienanwärterinnen und -anwärtern, die als Studienort erster Wahl eine
+1
+
 3
 
 Universität, Aufnahmekapazität der Human- und Zahnmedizin – V
@@ -174,11 +166,8 @@ Universität, Aufnahmekapazität der Human- und Zahnmedizin – V
 andere Universität angegeben haben und durch Umleitung einen
 Studienplatz an der Universität Freiburg zugeteilt erhalten.
 Art. 12
-
 Bestätigung des Studienplatzes
-
 1 Wer zugelassen ist und den Studienplatz beanspruchen möchte, muss dies
-
 der Dienststelle für Zulassung und Einschreibung innert 10 Tagen nach
 Erhalt des Zulassungsentscheids bestätigen.
 2 Bleibt die Bestätigung aus, so gilt der Zulassungsentscheid als
@@ -187,8 +176,11 @@ Studienplätze werden nach dem Verfahren gemäss Artikel 9
 Studienanwärterinnen und -anwärtern der gleichen Testserie zugeteilt, die
 noch keinen Studienplatz erhalten haben.
 Art. 13
+
 Universitätswechsel, Studiengangwechsel
+
 1 Studierende der Human- bzw. Zahnmedizin von anderen Universitäten,
+
 die aufgrund des Eignungstests zum Studium zugelassen wurden, können
 ab dem zweiten Studienjahr zum entsprechenden Studiengang zugelassen
 werden, sofern sie die übrigen Zulassungsbedingungen erfüllen und freie
@@ -208,15 +200,12 @@ gemäss den Artikeln 4 und 5 dieser Verordnung durchlaufen haben, die
 sind.
 Art. 14
 
-Schlussbestimmungen
+Vorbehaltene Bestimmungen
 
-1 Die allgemeinen Zulassungsbedingungen der Universität Freiburg sowie
-
+Die allgemeinen Zulassungsbedingungen der Universität Freiburg sowie
 die Bestimmungen über die Zulassung ausländischer Kandidatinnen und
 Kandidaten zum Medizinstudium an der Universität Freiburg bleiben
 vorbehalten.
-2 Gegen Entscheide der Dienststelle für Zulassung und Einschreibung kann
-beim Rektorat Beschwerde erhoben werden.
 
 4
 
@@ -224,11 +213,21 @@ Universität, Aufnahmekapazität der Human- und Zahnmedizin – V
 
 431.62
 
-3
-
-Gegen Entscheide des Rektorats kann bei der Rekurskommission der
-Universität Freiburg Beschwerde erhoben werden.
 Art. 15
+Rechtsmittel
+1 Gegen Entscheide der Dienststelle für Zulassung und Einschreibung kann
+beim Rektorat Beschwerde erhoben werden.
+2 Gegen Entscheide des Rektorats kann bei der Rekurskommission der
+Universität Freiburg Beschwerde erhoben werden.
+Art. 16
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 13. März 2012 über die Aufnahmekapazität und den
+Eignungstest für die Studiengänge der Human- und Zahnmedizin an der
+Universität Freiburg im akademischen Jahr 2012/13 (SGF 431.62) wird
+aufgehoben.
+Art. 17
 
 Inkrafttreten
 
