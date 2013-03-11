@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-03-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130302/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130302-fr-pdf-a.pdf"
+version: "2013-03-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130312/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130312-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 2 mars 2013)
+du 16 mai 2007 (Etat le 12 mars 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -266,7 +266,7 @@ Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010
 (RO 2012 6435), des 16 et 29 nov. 2012 (RO 2012 6439 6883), du 20 nov. 2012
 (RO 2012 6603), du 12 déc. 2012 (RO 2012 7179), le ch. I al. 1 de l’O de l’OVF du
 5 fév. 2013 (RO 2013 681), le ch. I de l’O de l’OVF du 19 fév. 2013 (RO 2013 687) et le
-ch. I de l’O de l’OVF du 28 fév. 2013, en vigueur depuis le 2 mars 2013 (RO 2013 801).
+ch. I de l’O de l’OVF du 28 fév. 2013, en vigueur depuis le 12 mars 2013 (RO 2013 801).
 
 Ordonnance sur les contrôles OITE
 
@@ -390,13 +390,10 @@ d’embryons de l’espèce porcine, version du JO L 206 du
 10. oiseaux, à l’exclusion
 des volailles
 
-Règlement (CE) no 318/2007 de la Commission du
-23 mars 2007 fixant les conditions de police sanitaire
-applicables aux importations de certains oiseaux dans la
-Communauté et les conditions de quarantaine qui leur sont
-applicables, JO L 84 du 24.3.2007, p. 7;
-modifié en dernier lieu par le règlement d’exécution (UE)
-no 390/2012, JO L 121 du 8.5.2012, p. 18.
+Règlement d’exécution (UE) no 139/2013 de la Commission du
+7 janvier 2013 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans l’Union et les
+conditions de quarantaine qui leur sont applicables, version du
+JO L 47 du 20.2.2013, p. 1.
 Décision 2007/25/CE de la Commission du 22 décembre 2006
 relative à certaines mesures de protection en relation avec
 l’influenza aviaire hautement pathogène et l’introduction dans
@@ -646,13 +643,10 @@ modifiée en dernier lieu par la décision d’exécution
 7. oiseaux, à l’exclusion
 des volailles
 
-Règlement (CE) no 318/2007 de la Commission du
-23 mars 2007 fixant les conditions de police sanitaire
-applicables aux importations de certains oiseaux dans la
-Communauté et les conditions de quarantaine qui leur sont
-applicables, JO L 84 du 24.3.2007, p. 7;
-modifié en dernier lieu par le règlement d’exécution (UE)
-no 390/2012, JO L 121 du 8.5.2012, p. 18.
+Règlement d’exécution (UE) no 139/2013 de la Commission du
+7 janvier 2013 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans l’Union et les
+conditions de quarantaine qui leur sont applicables, version du
+JO L 47 du 20.2.2013, p. 1.
 
 8. sous-produits animaux
 
@@ -900,10 +894,11 @@ modifiée en dernier lieu par la décision d’exécution
 13. oiseaux, à l’exclusion
 des volailles
 
-Règlement (CE) no 318/2007 de la Commission du
-23 mars 2007 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans la Communauté
+Règlement d’exécution (UE) no 139/2013 de la Commission
+du 7 janvier 2013 fixant les conditions de police sanitaire
+applicables aux importations de certains oiseaux dans l’Union
 et les conditions de quarantaine qui leur sont applicables,
-JO L 84 du 24.3.2007, p. 7;
+version du JO L 47 du 20.2.2013, p. 1.
 
 13
 
@@ -915,15 +910,13 @@ Agriculture
 
 Texte législatif de l’UE
 
-modifié en dernier lieu par le règlement d’exécution (UE)
-no 66/2012, JO L 23 du 26.1.2012, p. 1.
 Décision 2007/25/CE de la Commission du 22 décembre 2006
 relative à certaines mesures de protection en relation avec
 l’influenza aviaire hautement pathogène et l’introduction dans
 la Communauté d’oiseaux de compagnie accompagnant leur
 propriétaire, JO L 8 du 13.1.2007, p. 29;
 modifiée en dernier lieu par la décision 2010/734/UE,
-JO L 316 du 2.12.2010, p. 10.
+JO L 123 du 9.5.2012, p. 42.
 14. chiens, chats et furets
 
 Décision 2005/64/CE de la Commission du 26 janvier 2005
@@ -976,17 +969,6 @@ sanitaires et la certification vétérinaire pour les importations de
 viandes hachées et de préparations de viandes en provenance
 de pays tiers et abrogeant la décision 97/29/CE, JO L 240 du
 23.9.2000, p. 19;
-
-14
-
-Ordonnance sur les contrôles OITE
-
-Catégorie
-
-916.443.106
-
-Texte législatif de l’UE
-
 modifiée en dernier lieu par la décision 2008/592/CE de la
 Commission du 3 juillet 2008 modifiant la décision
 2000/572/CE définissant les conditions de police sanitaire, les
@@ -994,6 +976,17 @@ conditions sanitaires et la certification vétérinaire requises à
 l’importation dans la Communauté de préparations à base de
 viandes en provenance de pays tiers, JO L 190 du 18.7.2008,
 p. 27.
+
+14
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif de l’UE
+
 18. gélatine destinée à la
 consommation humaine,
 collagène et matières
@@ -1053,6 +1046,13 @@ Règlement (CE) no 1069/2009 du Parlement européen et du
 Conseil du 21 octobre 2009 établissant des règles sanitaires
 applicables aux sous-produits animaux et produits dérivés non
 destinés à la consommation humaine et abrogeant le règlement
+(CE) no 1774/2002 (règlement relatif aux sous-produits animaux), JO L 300 du 14.11.2009, p. 1;
+modifié en dernier lieu par la directive 2010/63/UE, JO L 276
+du 20.10.2010, p. 33.
+Règlement (UE) no 142/2011 de la Commission du
+25 février 2011 portant application du règlement (CE)
+no 1069/2009 du Parlement européen et du Conseil établissant
+des règles sanitaires applicables aux sous-produits animaux et
 
 15
 
@@ -1064,13 +1064,6 @@ Agriculture
 
 Texte législatif de l’UE
 
-(CE) no 1774/2002 (règlement relatif aux sous-produits animaux), JO L 300 du 14.11.2009, p. 1;
-modifié en dernier lieu par la directive 2010/63/UE, JO L 276
-du 20.10.2010, p. 33.
-Règlement (UE) no 142/2011 de la Commission du
-25 février 2011 portant application du règlement (CE)
-no 1069/2009 du Parlement européen et du Conseil établissant
-des règles sanitaires applicables aux sous-produits animaux et
 produits dérivés non destinés à la consommation humaine et
 portant application de la directive 97/78/CE du Conseil en ce
 qui concerne certains échantillons et articles exemptés des
@@ -1121,16 +1114,6 @@ fixant les conditions particulières d’importation des produits
 de la pêche originaires des États-Unis d’Amérique, version du
 JO L 71 du 10.3.2006, p. 17.
 
-16
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Catégorie
-
-Texte législatif de l’UE
-
 24. cuisses de grenouilles et
 escargots
 
@@ -1146,6 +1129,16 @@ Conseil et modifiant les règlements (CE) no 853/2004 et (CE)
 no 854/2004, JO L 338 du 22.12.2005, p. 27;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 1012/2012, JO L 306 du 6.11.2012, p. 1.
+
+16
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif de l’UE
 
 25. sperme, ovules et
 embryons d’ovins et de
@@ -1201,20 +1194,15 @@ Nouvelle-Zélande, JO L 22 du 25.1.2003, p. 38;
 modifiée en dernier lieu par la décision 2006/855/CE de la
 Commission du 24 août 2006 modifiant la décision
 2003/56/CE concernant les certificats sanitaires pour
+l’importation d’animaux vivants et de produits animaux en
+provenance de Nouvelle-Zélande, JO L 338 du 5.12.2006,
+p. 45.
 
 17
 
 916.443.106
 
-Catégorie
-
 Agriculture
-
-Texte législatif de l’UE
-
-l’importation d’animaux vivants et de produits animaux en
-provenance de Nouvelle-Zélande, JO L 338 du 5.12.2006,
-p. 45.
 
 5. Mesures de protection concernant la santé animale et
 la sécurité alimentaire
@@ -1268,19 +1256,9 @@ Décision 2008/866/CE de la Commission du
 12 novembre 2008 concernant des mesures d’urgence suspendant l’importation de certains mollusques bivalves destinés à
 la consommation humaine en provenance du Pérou, JO L 307
 du 18.11.2008, p. 9;
-
-18
-
-Ordonnance sur les contrôles OITE
-
-Catégorie
-
-916.443.106
-
-Texte législatif de l’UE
-
 modifiée en dernier lieu par la décision d’exécution
 2012/729/UE, JO L 327 du 27.11.2012, p. 56.
+
 4. produits de la pêche et
 de l’aquaculture
 
@@ -1294,6 +1272,17 @@ animaux vivants et produits animaux originaires ou en provenance d’Albanie, ve
 Décision 2007/82/CE de la Commission du 2 février 2007
 relative à des mesures d’urgence aux fins de la suspension des
 importations de produits de la pêche destinés à la consommation humaine en provenance de la République de Guinée,
+
+18
+
+Ordonnance sur les contrôles OITE
+
+Catégorie
+
+916.443.106
+
+Texte législatif de l’UE
+
 version du JO L 28 du 3.2.2007, p. 25.
 Décision 2007/642/CE de la Commission du 4 octobre 2007
 relative à des mesures d’urgence applicables aux produits de
@@ -1315,7 +1304,6 @@ Décision 2010/381/UE de la Commission du 8 juillet 2010
 relative à des mesures d’urgence applicables aux lots de produits de l’aquaculture importés d’Inde et destinés à la consommation humaine, JO L 174 du 9.7.2010, p. 51;
 modifiée en dernier lieu par la décision d’exécution
 2012/690/UE, JO L 308 du 8.11.2012, p. 21.
-
 5. poissons vivants et
 produits d’aquaculture
 
@@ -1335,26 +1323,14 @@ Règlement (CE) no 1135/2009 de la Commission du
 particulières et abrogeant la décision 2008/798/CE, version du
 JO L 311 du 26.11.2009, p. 3, rectifié au JO L 161 du
 29.6.2010, p. 12
-
-19
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif de l’UE
-
-7. produits d’origine animale
-destinés à l’alimentation
-animale
-
 Décision 2002/805/CE de la Commission du 15 octobre 2002
 relative à certaines mesures de protection à l’égard de certains
 produits d’origine animale destinés à l’alimentation animale et
 importés d’Ukraine, version du JO L 278 du 16.10.2002, p. 24.
 
+7. produits d’origine animale
+destinés à l’alimentation
+animale
 8. chiens de prairie, rongeurs
 non domestiques et écureuils
 
@@ -1372,6 +1348,16 @@ leur sperme, leurs embryons et leurs ovules, provenant
 d’Albanie, de l’ancienne République yougoslave de Macédoine
 et de la Serbie-et-Monténégro, version du JO L 321 du
 6.12.2003, p. 61.
+
+19
+
+916.443.106
+
+Agriculture
+
+Catégorie
+
+Texte législatif de l’UE
 
 10. viande et produits à base
 de viande d’équidés
