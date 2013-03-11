@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG)"
 short: "MWSTG"
 lang: "de"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20130301-de-pdf-a.pdf"
+version: "2013-03-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20130312/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20130312-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -3218,7 +3218,6 @@ Art. 97
 Strafzumessung und qualifizierte Steuerhinterziehung
 
 1 Die Busse wird in Anwendung von Artikel 106 Absatz 3 des Strafgesetzbuches55
-
 (StGB) bemessen; dabei kann Artikel 34 StGB sinngemäss herangezogen werden.
 Sofern der durch die Tat erzielte Steuervorteil höher ist als die Strafdrohung, kann
 
@@ -3235,7 +3234,6 @@ Steuern
 die Busse bei vorsätzlicher Begehung bis zum Doppelten des Steuervorteils erhöht
 werden.
 2 Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um
-
 die Hälfte erhöht. Zugleich kann auf eine Freiheitsstrafe von bis zu zwei Jahren
 erkannt werden. Als erschwerende Umstände gelten:
 a.
