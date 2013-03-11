@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/3262/de"
+version: "2013-03-12"
+source: "https://www.lexfind.ch/tolv/3263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 1
 
 411.012
@@ -46,12 +46,12 @@ Art. 26
 1
 
 In die Einführungsklasse werden normal begabte Kinder aufgenommen, die voraussichtlich später dem Primarschulunterricht folgen können, die aber momentan
-den Anforderungen der ersten Primarklasse noch nicht gewachsen sind, bspw. aus
-folgenden Gründen:
+
 1 Mit Revisionen vom 7. Dezember 2005, 30. August 2006, 27. September 2006, 27. Juni 2007,
 28. November 2007, 16. Januar 2008, 16. April 2008, 18. Juni 2008, 5. November 2008, 11. Februar
 2009, 18. März 2009, 28. Oktober 2009, 13. Januar 2010, 30. März 2010, 23. Juni 2010, 30. März
-2011, 25. Mai 2011, 22. Juni 2011, 6. Dezember 2011, 29. Februar 2012 und 20. Juni 2012.
+2011, 25. Mai 2011, 22. Juni 2011, 6. Dezember 2011, 29. Februar 2012, 20. Juni 2012 und
+12. März 2013
 2 Abschnitt eingefügt durch LdsKB vom 6. Dezember 2011.
 3 Eingefügt durch LdsKB vom 6. Dezember 2011.
 4 Nummerierung geändert durch LdsKB vom 6. Dezember 2011.
@@ -60,22 +60,18 @@ folgenden Gründen:
 
 Aufnahme
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
-a)
-b)
-c)
-d)
-
 2
 
-allgemein leicht verzögerte Entwicklung;
-Teilleistungsschwächen;
-Rückstand in der sozialen Reife und mangelnde Gruppenfähigkeit;
-Wahrnehmungsstörungen usw.
-
+den Anforderungen der ersten Primarklasse noch nicht gewachsen sind, bspw. aus
+folgenden Gründen:
+a) allgemein leicht verzögerte Entwicklung;
+b) Teilleistungsschwächen;
+c) Rückstand in der sozialen Reife und mangelnde Gruppenfähigkeit;
+d) Wahrnehmungsstörungen usw.
 2
 
 Die Aufnahme eines Kindes in die Einführungsklasse ist ausgeschlossen, wenn es
@@ -126,17 +122,15 @@ Die Einführungsklassen können nicht wiederholt werden.
 Art. 5
 
 Klassengrösse
-
-Die beiden Jahrgangsklassen zusammen sollten in der Regel nicht mehr als 14
-Schüler zählen.
-
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 3
 
 411.012
 
+Die beiden Jahrgangsklassen zusammen sollten in der Regel nicht mehr als 14
+Schüler zählen.
 Art. 6
 Die Lehrbewilligung nach Art. 32 SchG kann in der Regel nur an Lehrkräfte erteilt
 werden, die
@@ -165,9 +159,6 @@ Art. 8
 
 Im Zeugnis für die Primarschule wird neben dem Titel Unterstufe die "1. Klasse"
 durch "1. Einführungsklasse" und im zweiten Jahr durch "2. Einführungsklasse" ersetzt.
-
-Schülerbeurteilung und Zeugnisse
-
 2
 
 Für beide Einführungsklassen gilt in sinngemässer Anwendung von Art. 45 dieses
@@ -186,21 +177,23 @@ werden.
 Im Beurteilungsgespräch des zweiten Jahres sind die Inhaber der elterlichen Sorge
 auch über die vorgesehenen Anträge zur Weiterschulung im folgenden Schuljahr zu
 orientieren.
-IlI. Vorschulklasse1
-Art. 9
-In der Vorschulklasse erhalten Kinder mit mangelnder Schulreife in Teilleistungsbereichen in einer Kleingruppe differenzierte Förderung, um den Anforderungen der
-Regelschule im folgenden Jahr besser gerecht werden zu können.
-1 Nummerierung geändert durch LdsKB vom 6. Dezember 2011.
 
-Begriff
+Schülerbeurteilung und Zeugnisse
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
 4
 
-Art. 101
+IlI. Vorschulklasse1
+Art. 9
+Begriff
+
+In der Vorschulklasse erhalten Kinder mit mangelnder Schulreife in Teilleistungsbereichen in einer Kleingruppe differenzierte Förderung, um den Anforderungen der
+Regelschule im folgenden Jahr besser gerecht werden zu können.
+Art. 102
+
 Aufnahme
 
 1
@@ -232,7 +225,7 @@ schulpsychologischen Dienstes anfordern.
 4
 
 Die Aufnahme erfolgt in der Regel zu Beginn des neuen Schuljahres.
-Art. 122
+Art. 123
 
 Übertritt nach
 der Vorschulklasse
@@ -248,24 +241,25 @@ Vorbehalten bleibt der Übertritt in eine Sonderschule nach Art. 12 SchG.
 3
 
 Die Vorschulklasse kann nicht wiederholt werden.
-Art. 13
 
-Klassengrösse
+1 Nummerierung geändert durch LdsKB vom 6. Dezember 2011.
+2 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
+3 Abgeändert (Abs. 1 und 2) durch LdsKB vom 6. Dezember 2011.
 
-Die Vorschulklasse umfasst sieben bis zehn Kinder.
-Art. 14
-
-Lehrkräfte
-
-Die Lehrbewilligung richtet sich nach Art. 32 SchG.
-
-1 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
-2 Abgeändert (Abs. 1 und 2) durch LdsKB vom 6. Dezember 2011.
-
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 5
 
 411.012
+
+Art. 13
+Die Vorschulklasse umfasst sieben bis zehn Kinder.
+
+Klassengrösse
+
+Art. 14
+Die Lehrbewilligung richtet sich nach Art. 32 SchG.
+
+Lehrkräfte
 
 Art. 151
 Der Unterricht richtet sich nach dem Stoffplan zur Vorschulklasse im Kindergartenlehrplan.
@@ -291,9 +285,6 @@ Art. 17
 1
 
 Die Inhaber der elterlichen Sorge oder die Kindergärtnerin, letztere nach Orientierung der Inhaber der elterlichen Sorge, melden Kinder für den Besuch der Kleinklasse bis spätestens Ende März beim Schulrat an.
-
-Aufnahmeverfahren
-
 2
 
 Die Lehrkraft hat die Möglichkeit, nach Orientierung der Inhaber der elterlichen
@@ -311,45 +302,45 @@ schulpsychologischen Dienstes anfordern.
 5
 
 Die Aufnahme in die Kleinklasse erfolgt in der Regel zu Beginn des Schulsemesters.
-Art. 18
-Auf Empfehlung der Lehrkraft ist ein Übertritt in die Regelklasse durch Entscheid
-des Schulrates möglich.
 
-Übertritt in die
-Regelklasse
-
-Art. 19
-Die Lehrbewilligung nach Art. 32 SchG kann in der Regel nur an Lehrkräfte erteilt
-werden, die
-a) im Besitze eines anerkannten Primarlehrerpatentes sind,
 1 Abgeändert durch LdsKB vom 6. Dezember 2011.
 2 Nummerierung geändert durch LdsKB vom 6. Dezember 2011.
 
-Lehrkräfte
+Aufnahmeverfahren
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
-b)
-c)
-
 6
 
-langjährige Unterrichtserfahrung haben und
-über ein heilpädagogisches Diplom verfügen.
+Art. 18
+Übertritt in die
+Regelklasse
+
+Auf Empfehlung der Lehrkraft ist ein Übertritt in die Regelklasse durch Entscheid
+des Schulrates möglich.
+Art. 19
+
+Lehrkräfte
+
+Die Lehrbewilligung nach Art. 32 SchG kann in der Regel nur an Lehrkräfte erteilt
+werden, die
+a) im Besitze eines anerkannten Primarlehrerpatentes sind,
+b) langjährige Unterrichtserfahrung haben und
+c) über ein heilpädagogisches Diplom verfügen.
 Art. 20
 
 Lehrplan
 
 Der Unterricht richtet sich nach den Minimallernzielen und nach den Pfeilerstoffen
 des Volksschullehrplanes der entsprechenden Stufe.
-Art. 21
 
 Schülerbeurteilung und Zeugnisse
 
 1
 
+Art. 21
 Im Zeugnis der Regelklasse wird der entsprechende Titel der Stufe durch Kleinklasse ersetzt.
 2
 
@@ -372,33 +363,34 @@ Grundsätzliches
 
 Die Integrative Schulungsform von Oberegg integriert alle Schüler mit Schulleistungsproblemen in die Regelschule und hat den individuellen Fähigkeiten aller gerecht zu werden. Zur Betreuung der Schüler mit besonderen Bedürfnissen wird eine
 Schulische Heilpädagogin eingesetzt.
+
+1 Abgeändert durch LdsKB vom 6. Dezember 2011.
+2 Abschnitt eingefügt durch LdsKB vom 11. Februar 2009. Nummerierung geändert durch LdsKB vom
+6. Dezember 2011.
+
+Gesetzessammlung Appenzell I. Rh. – März 2013
+7
+
+411.012
+
 Art. 22c
-
-Zuteilung
-
 Kinder und Jugendliche mit besonderen Bedürfnissen werden den Regelklassen
 zugeteilt. Kinder und Jugendliche mit Bedarf nach Sonderschulung werden nach
 Art. 12 SchG in einer Sonderschule beschult.
+
+Zuteilung
+
 Art. 22d
+Die Schulische Heilpädagogin fördert und unterrichtet Schulkinder mit Schulschwierigkeiten und ist für eine ganzheitliche förderorientierte Erfassung und Förderung
+des Kindes besorgt. Nach der Problemerkennung und einer ersten Erfassung wird
+in Absprache mit der Lehrkraft und den Eltern der Umfang (Anzahl Lektionen und
+Dauer) und die Form der Förderung (Einzelförderung, Kleingruppe, integrativ in der
+Klasse) vereinbart. Der Schulrat ist regelmässig zu informieren.
 
 Betreuung durch
 die Schulische
 Heilpädagogin
 
-Die Schulische Heilpädagogin fördert und unterrichtet Schulkinder mit Schulschwierigkeiten und ist für eine ganzheitliche förderorientierte Erfassung und Förderung
-des Kindes besorgt. Nach der Problemerkennung und einer ersten Erfassung wird
-1 Abgeändert durch LdsKB vom 6. Dezember 2011.
-2 Abschnitt eingefügt durch LdsKB vom 11. Februar 2009. Nummerierung geändert durch LdsKB vom
-6. Dezember 2011.
-
-Gesetzessammlung Appenzell I. Rh. – August 2012
-7
-
-411.012
-
-in Absprache mit der Lehrkraft und den Eltern der Umfang (Anzahl Lektionen und
-Dauer) und die Form der Förderung (Einzelförderung, Kleingruppe, integrativ in der
-Klasse) vereinbart. Der Schulrat ist regelmässig zu informieren.
 Art. 22e
 Für Kinder und Jugendliche mit Schulleistungsproblemen können individuelle Rahmenbedingungen geschaffen werden. Kann ein Kind die Ziele des Lehrplanes seiner Stufe nicht erreichen, definiert eine Schulische Heilpädagogin, zusammen mit
 der Lehrkraft und in Absprache mit den Eltern individuelle Lernziele. Im Zeugnis
@@ -431,13 +423,24 @@ Die Bewilligung wird befristet auf ein Jahr erteilt und kann wieder erneuert wer
 Die Bewilligung zum Privatunterricht berechtigt ausschliesslich zum Unterricht von
 Kindern einer einzelnen Familie.
 
+1 Abschnitt eingefügt durch LdsKB vom 11. Februar 2009. Nummerierung geändert durch LdsKB vom
+6. Dezember 2011.
+
 Bewilligung für
 die Führung von
 Privatschulen
 und die Erteilung
 von Privatunterricht
 
+Gesetzessammlung Appenzell I. Rh. – März 2013
+
+411.012
+
+8
+
 Art. 22h
+Bewilligungsvoraussetzungen
+
 1
 
 Der Unterricht muss von Personen erteilt werden, welche eine kantonale Lehrbewilligung besitzen.
@@ -450,20 +453,7 @@ Die wöchentliche Lektionenzahl der entsprechenden Stufe ist auf 5 Tage verteilt
 innerhalb von 8 Stunden pro Tag (nicht vor 7.30 Uhr und nicht nach 17.30 Uhr) einzuhalten.
 5
 Die Anzahl der Schuljahre ist verbindlich, die Promotionsordnung gilt sinngemäss.
-
-1 Abschnitt eingefügt durch LdsKB vom 11. Februar 2009. Nummerierung geändert durch LdsKB vom
-6. Dezember 2011.
-
-Bewilligungsvoraussetzungen
-
-Gesetzessammlung Appenzell I. Rh. – August 2012
-
-411.012
-
-8
-
 6
-
 Der Erziehung zur Sozialkompetenz ist besondere Beachtung zu schenken.
 Art. 22i
 
@@ -510,27 +500,27 @@ deutschen Sprache spätestens ein Jahr vor Beginn der Schulpflicht.
 
 Sie organisieren für diese Kinder Einführungskurse in der deutschen Sprache, die
 im Rahmen des Kindergartens erteilt werden.
-Art. 241
-Schulpflichtige
-Kinder
 
+Gesetzessammlung Appenzell I. Rh. – März 2013
+9
+
+411.012
+
+Art. 241
 1
 
 Schüler ohne ausreichende Vorkenntnisse in der deutschen Sprache haben einen
 zusätzlichen Unterricht in deutscher Sprache zu besuchen.
+
+Schulpflichtige
+Kinder
+
 2
 
 Kann der Unterricht mangels genügender Schülerzahlen nicht in der eigenen
 Schulgemeinde durchgeführt werden, haben die Schüler den Unterricht in der
 nächstliegenden Schulgemeinde, in welcher der betreffende Unterricht erteilt wird,
 zu besuchen.
-1 Abgeändert (Abs. 4) durch LdsKB vom 6. Dezember 2011.
-
-Gesetzessammlung Appenzell I. Rh. – August 2012
-9
-
-411.012
-
 3
 
 Die Schulbehörden gewährleisten die Möglichkeit des Besuches dieses Unterrichtes.
@@ -573,18 +563,20 @@ Die Landesschulkommission kann auf Gesuch der Inhaber der elterlichen Sorge
 ausserordentlich begabten und charakterlich reifen Kindern die Bewilligung erteilen:
 a) auf Beginn des 2. Semesters in die nächste Primarklasse überzutreten;
 b) auf Beginn des nächsten Schuljahres in die übernächste Primarklasse überzutreten.
-2
 
-Gesuche um Bewilligung für die Verkürzung bzw. das Überspringen von Primarklassen sind rechtzeitig unter Beilage der schriftlichen Stellungnahme der Lehrkraft an die Landesschulkommission zu richten.
+1 Abgeändert (Abs. 4) durch LdsKB vom 6. Dezember 2011.
 
 Verfahren
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
 10
 
+2
+
+Gesuche um Bewilligung für die Verkürzung bzw. das Überspringen von Primarklassen sind rechtzeitig unter Beilage der schriftlichen Stellungnahme der Lehrkraft an die Landesschulkommission zu richten.
 IV. Informationen bei Klassenwechsel1
 Art. 26a2
 Schriftliche Informationen über einen Schüler, die zur Erfüllung des schulischen
@@ -621,19 +613,19 @@ a) Nachweis über die schulischen Leistungen;
 b) Nachweis der Institution über die besondere Begabung;
 c) Nachweis über regelmässige und geleitete Trainings, Proben, Lektionen und
 dergleichen während der Unterrichtszeit.
-3
-
-Ein Gesuch ist bis 30. April bzw. 30. November für das nächste Semester einzureichen.
 
 1 Abschnitt eingefügt durch LdsKB vom 23. Juni 2010 (Inkrafttreten: 1. Januar 2011).
 2 Eingefügt durch LdsKB vom 23. Juni 2010 (Inkrafttreten: 1. Januar 2011).
 3 Abschnitt eingefügt durch LdsKB vom 22. Juni 2011.
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 11
 
 411.012
 
+3
+
+Ein Gesuch ist bis 30. April bzw. 30. November für das nächste Semester einzureichen.
 Art. 26d
 1
 
@@ -684,19 +676,18 @@ und dem Schulrat zu gewährleisten.
 
 Aufgaben der Institution
 
-Art. 26i
-1
-
-Der Schulrat lädt vor der Bewilligungserteilung die Klassenlehrkraft des Kindes sowie die Institution zu einer Stellungnahme zum Gesuch ein.
-
-Bewilligung
-
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
 12
 
+Art. 26i
+Bewilligung
+
+1
+
+Der Schulrat lädt vor der Bewilligungserteilung die Klassenlehrkraft des Kindes sowie die Institution zu einer Stellungnahme zum Gesuch ein.
 2
 
 Die Erteilung der Bewilligung setzt voraus, dass die Anforderungen der Art. 26d –
@@ -744,7 +735,7 @@ Urlaubsgewährung
 Wird eine Freistellung von Unterrichtslektionen erteilt, entfällt ein weiterer Anspruch
 auf Urlaubstage nach Art. 89 Abs. 2, 4 und 5 dieses Beschlusses.
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 13
 
 411.012
@@ -802,7 +793,7 @@ von der Fortbildungspflicht befreien.
 Umfang der
 Fortbildungspflicht
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
@@ -860,7 +851,7 @@ visiert die Rechnungen und leitet sie den Schulkassieren zur Auszahlung weiter.
 1Abs. 1 geändert, Abs. 2 eingefügt, bisheriger Abs. 2 wird Abs. 3 und Abs. 4 aufgehoben durch LdsKB
 vom 22. Juni 2011.
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 15
 
 411.012
@@ -914,7 +905,7 @@ c) garantierter Platz im Intensivfortbildungskurs der Erziehungsdirektorenkonfer
 
 Voraussetzungen
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
@@ -974,7 +965,7 @@ der aufnehmenden Schulgemeinde wird mit dem ordentlichen Ansatz subventioniert.
 
 Bei Nichterfüllung des Programms müssen die Kosten anteilsmässig, gemäss Entscheid der Landesschulkommission, zurückerstattet werden.
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 17
 
 411.012
@@ -1026,7 +1017,7 @@ f) Vorlage der Abschlussarbeit.
 
 Vertrag
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
@@ -1086,7 +1077,7 @@ Leistungsnoten in der 2. bis 6. Primarklasse:
 
 1 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 19
 
 6 = ausgezeichnet
@@ -1141,7 +1132,7 @@ Angewandtes Rechnen
 Mensch und Umwelt
 Schrift
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
@@ -1202,7 +1193,7 @@ Bei wesentlichen Änderungen in der Leistung und im Verhalten orientiert die Leh
 2 Neue Fassung durch LdsKB vom 28. Oktober 2009 (Inkrafttreten: 1. Februar 2010) und 30. März
 2010
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 21
 
 411.012
@@ -1264,7 +1255,7 @@ in einem Fach dispensieren. Ein entsprechender Vermerk ist im Zeugnis einzutrage
 Individuelle
 Lernziele
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
@@ -1331,7 +1322,7 @@ In Lebenskunde, Religionslehre, Musik und in den Wahlfächern sowie in den natur
 die Notengebung verzichtet werden. In diesem Fall ist "besucht" einzutragen. Unvollständig ausgefüllte Zeugnisse können von den Inhabern der elterlichen Sorge
 zurückgewiesen werden.
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 23
 
 411.012
@@ -1390,7 +1381,7 @@ Fremdsprachen, Mathematik sowie Mensch und Umwelt die Note 3,8 nicht erreichen, 
 
 Promotionsordnung in der Sekundarschule
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
@@ -1445,7 +1436,7 @@ Eine Repetition auf freiwilliger Basis kann vom Schulrat der schulführenden Sch
 2 Abgeändert durch LdsKB vom 27. Juni 2007.
 3 Eingefügt durch LdsKB vom 30. März 2011 (Inkrafttreten: 1. August 2011).
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 25
 
 411.012
@@ -1511,7 +1502,7 @@ Prüfungselement
 1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006 und 28. November 2007. Abs. 4 angefügt
 durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010).
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
@@ -1563,7 +1554,7 @@ direkt aus der Primarklasse und 10 - 15 % über die 1. Realklasse.
 
 Werden die Grenzwerte unter- oder überschritten, schlägt das Schulamt der Aufnahme- resp. der Landesschulkommission Massnahmen vor.
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 27
 
 411.012
@@ -1608,7 +1599,7 @@ LdsKB vom 6. Dezember 2011.
 Aufgaben und
 Zuständigkeiten
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
@@ -1665,7 +1656,7 @@ Herbstferien an die Abteilungen mit leichteren Anforderungen zu versetzen.
 
 1 Abs. 2 eingefügt durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010).
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 29
 
 411.012
@@ -1687,8 +1678,7 @@ wenn sie keine gleichartige Schule besuchten. Dabei ist eine Probezeit anzusetze
 
 Von diesem Übertrittsverfahren sind in der Regel Primar- und Realschüler aus dem
 Kanton Appenzell I.Rh. ausgeschlossen.
-II. Übertrittsregelung zur Aufnahme in die integrierte Sekundarschule von
-Oberegg1
+II. Übertrittsregelung für die Schulgemeinde Oberegg zur Aufnahme in die Abteilungen der Sekundarstufe l1
 Art. 69a
 Die Bestimmungen dieses Abschnittes gelten für die Sekundarschule Oberegg, solange die Schulgemeinde Oberegg eine integrierte Sekundarschule führt.
 
@@ -1713,13 +1703,14 @@ Die Sekundarlehrkräfte erstellen zuhanden des Schulrates einen Einteilungsvorsc
 a) Belegung von Wahlfächern;
 b) Machbarkeit des Stundenplanes.
 
-1 Eingefügt (Abschnitt II.) durch LdsKB vom 28. November 2007.
+1 Eingefügt (Abschnitt II.) durch LdsKB vom 28. November 2007. Titel abgeändert durch LdsKB vom
+12. März 2013.
 2 Abgeändert (Abs. 2) durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
 
 Zuteilungen in
 die Stammklassen
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
@@ -1727,10 +1718,11 @@ Gesetzessammlung Appenzell I. Rh. – August 2012
 
 Art. 69d1
 Zuteilungen in
-die Leistungsniveaus
+die Leistungsniveaus und in das
+Gymnasium Appenzell
 
 Die Primarlehrkräfte reichen dem Schulrat nach Rücksprache mit den Inhabern der
-elterlichen Sorge und den Schülern einen Antrag über die Zuteilung in die Leistungsniveaus ein. Dabei berücksichtigen sie:
+elterlichen Sorge und den Schülern einen Antrag über die Zuteilung in die Leistungsniveaus, bzw. in das Gymnasium Appenzell ein. Dabei berücksichtigen sie:
 a) das gesamte Leistungsvermögen während der vergangenen zwei Semester im
 betreffenden Fach;
 b) das voraussichtliche Leistungsvermögen auf der Sekundarschulstufe (in Französisch auf Grund bisheriger Leistungen im Fremdsprachenerwerb);
@@ -1741,10 +1733,15 @@ Art. 69e2
 
 Entscheid
 
-Der Schulrat nimmt die Einteilung in die Stammklassen und Niveaugruppen vor und
-teilt den Entscheid den Inhabern der elterlichen Sorge schriftlich mit.
-Art. 69f
+1
 
+Der Schulrat nimmt die Einteilung in die Stammklassen und Niveaugruppen vor
+und teilt den Entscheid den Inhabern der elterlichen Sorge schriftlich mit.
+2
+
+Beim Entscheid über die Zuweisung an das Gymnasium Appenzell zieht er den
+Rektor und den Leiter des Schulamtes beratend bei.
+Art. 69f
 Umstufungen
 
 1
@@ -1765,10 +1762,12 @@ Mitte November
 Ende des ersten Schulsemesters
 Ende des Schuljahres.
 
-1 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
-2 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
+1 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008). Abgeändert (Ingress)
+durch LdsKB vom 12. März 2013.
+2 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008). Abgeändert durch
+LdsKB vom 12. März 2013.
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 31
 
 411.012
@@ -1826,7 +1825,7 @@ Der Unterricht in den Kindergärten, der Klein- und Vorschulklassen sowie der Pr
 
 Blockzeiten
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
@@ -1894,7 +1893,7 @@ verbleiben in deren Eigentum.
 Art. 78
 Bestellwesen
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 33
 
 411.012
@@ -1950,7 +1949,7 @@ zu publizieren sind.
 
 Besondere Weisungen
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
@@ -2009,7 +2008,7 @@ Das Gesuch für eine Schnupperlehre während der Schulzeit ist dem Klassenlehrer
 einzureichen. Über das Gesuch entscheidet der Schulvorsteher zusammen mit dem
 Klassenlehrer.
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 35
 
 411.012
@@ -2066,7 +2065,7 @@ Als schulfrei gelten auf jeden Fall:
 
 Urlaubstage
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
@@ -2122,7 +2121,7 @@ Für Absenzen aus andern Ursachen als den oben genannten, kann die Lehrkraft
 für je einen Tag Dispens erteilen, für einen Schüler gesamthaft höchstens drei Tage
 in einem Jahr. Dispensgesuche sind vorgängig an die Lehrkraft zu richten.
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 37
 
 411.012
@@ -2176,7 +2175,7 @@ Altersstruktur der Lehrkräfte
 
 Kriterien
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
@@ -2232,7 +2231,7 @@ Grundbeitrag von Fr. 5'000.--.
 Oberegg
 1 Aufgehoben durch LdsKB vom 25. Mai 2011.
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 39
 
 411.012
@@ -2306,7 +2305,7 @@ Durchführung von Teamentwicklungsprojekten.
 Leitungsbereiche
 und Kompetenzen für Schulleitungen
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
@@ -2353,7 +2352,7 @@ Dieser Beschluss tritt nach Annahme durch die Landesschulkommission auf den
 
 1 Abgeändert (Nummerierung) durch LdsKB vom 20. Juni 2012 (Inkrafttreten: 1. August 2012).
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 41
 
 411.012
@@ -2401,7 +2400,7 @@ Arbeit mit Lerngruppen nach Auftrag der Lehrperson, Lern- und Aufgabenhilfe, Auf
 
 Aufgabenbereich
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 411.012
 
