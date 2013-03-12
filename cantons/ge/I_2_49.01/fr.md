@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 49.01"
 title: "Règlement d'exécution de la loi sur la prostitution"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/179709/fr"
+version: "2013-03-13"
+source: "https://www.lexfind.ch/tolv/179711/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31853"
 format: "pdf"
 ---
@@ -83,7 +83,7 @@ Art. 9 Procédure d'annonce
 2 La personne qui effectue l'annonce doit joindre au formulaire les documents suivants :
 a) une copie d'une pièce d'identité;
 b) une copie de l'autorisation de séjour ou du permis d'établissement pour les ressortissants des Etats membres de l'Union européenne ou de l'Association européenne de libreéchange, et une copie du permis d'établissement pour les ressortissants d'autres Etats étrangers;
-c) une attestation du Tribunal tutélaire;
+c) un certificat de capacité civile délivré par le Tribunal de protection de l'adulte et de l'enfant; (4)
 d) un extrait du casier judiciaire central ainsi qu'une attestation de l'office des poursuites et de l'office des faillites datant de moins de 3 mois;
 e) (1)
 f) la liste des personnes qui exercent la prostitution, avec leur identité complète.
@@ -108,7 +108,7 @@ mœurs.
 2 La personne qui effectue l'annonce doit joindre au formulaire les documents suivants :
 a) une copie d’une pièce d'identité;
 b) une copie de l'autorisation de séjour ou du permis d'établissement pour les ressortissants des Etats membres de l'Union européenne ou de l'Association européenne de libreéchange, et une copie du permis d'établissement pour les ressortissants d'autres Etats étrangers;
-c) une attestation du Tribunal tutélaire;
+c) un certificat de capacité civile délivré par le Tribunal de protection de l'adulte et de l'enfant; (4)
 d) un extrait du casier judiciaire central ainsi qu'une attestation de l'office des poursuites et de l'office des faillites datant de moins de 3 mois;
 e) (1)
 f) la liste des personnes qui exercent la prostitution par son intermédiaire, avec leur identité complète.
@@ -161,12 +161,15 @@ Entrée en vigueur
 29.06.2011
 03.09.2012
 04.03.2013
+06.03.2013
 
 07.07.2011
 03.09.2012
 04.03.2013
+13.03.2013
 
 Modifications :
 1. a. : 9/2e, 12/2e
 2. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
 3. n.t. : rectification selon 7C/1, B 2 05 (15/2)
+4. n.t. : 9/2c, 12/2c
