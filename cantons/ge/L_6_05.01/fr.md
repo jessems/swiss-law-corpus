@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05.01"
 title: "Règlement sur la passation des marchés publics"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/173390/fr"
+version: "2013-03-13"
+source: "https://www.lexfind.ch/tolv/173392/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31235"
 format: "pdf"
 ---
@@ -19,6 +19,8 @@ du 17 décembre 2007
 (Entrée en vigueur : 1 er janvier 2008)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève
+vu l'accord intercantonal sur les marchés publics, du 25 novembre 1994; (7)
+vu la loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur les marchés publics, du 12 juin 1997, (7)
 arrête :
 
 Titre I Dispositions générales et champ d'application
@@ -76,6 +78,10 @@ entre la Communauté européenne et la Confédération suisse sur certains aspec
 
 Titre II Choix de la procédure
 Chapitre I Estimation de la valeur du marché
+Art. 7A (7) Délimitation du marché
+1 Chaque autorité adjudicatrice définit, de manière formelle et transparente, les limites des marchés qu'elle entend adjuger en utilisant des critères ou indices tels que le périmètre, la
+durée, la portée transversale de l'adjudication ou les motifs organisationnels qui justifient son choix.
+2 Elle ne peut diviser le marché pour contourner les valeurs-seuils.
 Art. 8 Seuils
 1 Un marché est soumis aux traités internationaux si sa valeur estimée dépasse les seuils de l'annexe 1, lettres a et b. En deçà, le marché n'est pas soumis aux traités internationaux.
 2 L'estimation de la valeur du marché sert également à déterminer quelle est la procédure d'adjudication applicable, et cela conformément à l'annexe 2.
@@ -85,21 +91,20 @@ hormis les prestations de services liées à la réalisation de l'ouvrage et les
 2 Pour déterminer si un marché de construction dépasse les seuils de l'annexe 2, on tient compte de la valeur estimée du marché à adjuger.
 3 Si plusieurs marchés de fournitures ou de services identiques sont passés ou si un marché de fournitures ou de services est subdivisé en plusieurs marchés séparés de nature
 identique, la valeur du marché est calculée :
-a) soit selon la valeur totale effective des marchés répétitifs passés au cours des douze derniers mois;
-b) soit selon la valeur estimée des marchés répétitifs au cours de l'exercice ou dans les douze mois qui suivent le premier marché.
+a) soit selon la valeur totale effective des marchés répétitifs passés au cours des 12 derniers mois;
+b) soit selon la valeur estimée des marchés répétitifs au cours de l'exercice ou dans les 12 mois qui suivent le premier marché.
 4 Si un marché de construction, de fournitures ou de services contient des options sur des marchés ultérieurs, la valeur globale est déterminante.
 5 Pour les marchés de fournitures et de services sous la forme de leasing, location ou location-vente, de même que pour tous les autres marchés ne prévoyant pas expressément un
 prix global, la valeur du marché représente :
-a) pour les contrats de durée déterminée, la valeur globale estimée pour la durée du contrat, dans la mesure où celle-ci s'élève jusqu'à douze mois, ou la valeur globale, y
-compris la valeur résiduelle estimée, lorsque la durée s'élève à plus de douze mois;
+a) pour les contrats de durée déterminée, la valeur globale estimée pour la durée du contrat, dans la mesure où celle-ci s'élève jusqu'à 12 mois, ou la valeur globale, y compris la
+
+valeur résiduelle estimée, lorsque la durée s'élève à plus de 12 mois;
 b) pour les contrats de durée indéterminée, le taux mensuel multiplié par 48.
 6 La valeur d'un concours se compose :
 a) dans le cas du concours d'idées, de la somme totale des prix;
 b) dans le cas du concours de projets ou du concours portant sur les études et la réalisation, de la somme totale des prix et de la valeur estimée du marché à adjuger.
 7 La valeur du mandat d'études parallèle se compose de la rémunération du mandat d'études lui-même et de la valeur estimée du marché à adjuger.
 8 La valeur des marchés est estimée hors taxe.
-
-9 L'autorité adjudicatrice ne peut diviser le marché pour contourner les valeurs-seuils.
 Art. 10 Clause de minimis pour les marchés de construction
 1 Pour un ouvrage soumis aux traités internationaux, les marchés qui n'atteignent pas séparément la valeur de deux millions de francs et, calculés ensemble, ne dépassent pas 20% de
 la valeur totale de l'ouvrage, peuvent être passés selon les dispositions applicables aux marchés publics non soumis aux traités internationaux.
@@ -177,12 +182,12 @@ Les soumissionnaires doivent respecter le principe de l'égalité entre femmes e
 Art. 22 Confidentialité et droits d'auteur
 1 Les informations mises à disposition par les soumissionnaires, en particulier les secrets d’affaires et de fabrication, sont traitées de façon confidentielle.
 2 L’autorité adjudicatrice ne peut faire usage ou transmettre à des tiers les offres écartées ou non retenues qu'avec l'accord des intéressés.
+
 3 Les travaux et délibérations concernant l'évaluation des offres sont confidentiels.
 4 Les soumissionnaires conservent leurs droits d’auteur sur tous les documents, pièces ou supports qu’ils transmettent à l’autorité adjudicatrice.
 5 Dès l'adjudication, les documents élaborés par l’adjudicataire deviennent propriété de l’autorité adjudicatrice, qui peut les utiliser pour le marché considéré.
 Art. 23 Conservation des documents
 Les documents concernant les procédures de passation des marchés publics sont conservés au minimum 3 ans, à partir de la date de l'adjudication.
-
 Art. 24 Choix des critères
 L'autorité adjudicatrice choisit des critères objectifs, vérifiables et pertinents par rapport au marché. Elle doit les énoncer clairement et par ordre d'importance au moment de l'appel
 d'offres.
@@ -268,13 +273,13 @@ L'autorité adjudicatrice définit des critères d'aptitude conformément à l'a
 économique, technique, organisationnel et du respect des composantes du développement durable, tels que :
 a) preuve que le candidat exerce une activité en rapport avec celle dont relève la soumission, par exemple sous forme d'un extrait du registre du commerce ou d'un registre
 professionnel;
+
 b) déclaration indiquant l'effectif de la main-d'œuvre permanente et le nombre d'apprentis;
 c) extrait du registre des poursuites et faillites;
 d) pièces comptables;
 e) certificat de qualité.
 
 Chapitre IV Offres
-
 Art. 34 Offre commune
 1 Plusieurs soumissionnaires peuvent adresser une offre commune, à moins que l'autorité adjudicatrice ne l'ait exclu dans l'avis d'appel d'offres et/ou dans les documents d'appel
 d'offres.
@@ -354,13 +359,13 @@ Art. 47 Interruption de la procédure
 1 La procédure peut être interrompue pour de justes motifs ou raisons importantes, notamment lorsque :
 a) l'autorité adjudicatrice a reçu un nombre insuffisant d'offres pour adjuger le marché dans une situation de concurrence efficace;
 b) les offres ont été concertées;
+
 c) un abandon ou une modification importante du projet est nécessaire;
 d) toutes les offres dépassent le montant du budget prévu ou octroyé pour le marché.
 2 L'autorité adjudicatrice rend une décision d'interruption sommairement motivée, notifiée soit par publication, soit par courrier aux intéressés, avec mention des voies de recours. Cette
 décision indique, le cas échéant, s'il est prévu de renouveler la procédure.
 Art. 48 Révocation de l'adjudication
 L'adjudication peut être révoquée, sans indemnisation, pour l'un des motifs énoncés à l'article 42. L'autorité adjudicatrice rend une décision de révocation motivée, notifiée par courrier à
-
 l'intéressé, avec mention des voies de recours.
 
 Titre IV Dispositions spécifiques aux marchés soumis aux traités internationaux
@@ -372,9 +377,9 @@ Art. 50 Prestataires admis à soumissionner
 Sont admis à soumissionner les prestataires qui remplissent les conditions des articles 31 à 33 et qui ont leur domicile ou leur siège :
 a) sur le territoire suisse;
 b) dans un Etat signataire d'un traité international sur les marchés publics et accordant la pleine réciprocité aux prestataires genevois exerçant la même activité.
-Art. 51 Publication de l'avis d'appel d'offres
-Pour les marchés soumis aux traités internationaux, l'avis d'appel d'offres est également publié dans la Feuille officielle suisse du commerce ou sur une plate-forme électronique
-commune à la Suisse. Cette publication contient au minimum les indications suivantes :
+Art. 51(7) Publication de l'avis d'appel d'offres
+Pour les marchés soumis aux traités internationaux, l'avis d'appel d'offres est publié sur la plate-forme électronique commune à la Suisse (simap.ch). Les données sont publiées
+simultanément dans la Feuille d'avis officielle. Cette publication contient au minimum les indications suivantes :
 a) le nom de l'autorité adjudicatrice;
 b) le type de procédure;
 c) l'objet et l'importance du marché;
@@ -382,16 +387,16 @@ d) l'adresse pour l'obtention des documents et renseignements supplémentaires;
 e) le lieu et l'échéance du délai pour la remise des offres;
 f) la date de la publication dans la Feuille d'avis officielle.
 Art. 52 Publication des décisions
-1 Si les décisions de l'autorité adjudicatrice sont notifiées par publication, la parution a lieu dans la Feuille d'avis officielle, ainsi que dans la Feuille officielle suisse du commerce ou sur
-une plate-forme électronique commune à la Suisse.
-2 Si la décision d'adjudication a été notifiée par courrier, l'autorité adjudicatrice fait paraître, dans la Feuille d'avis officielle, 72 jours au plus tard après la notification de l'adjudication, un
-avis d'adjudication indiquant :
+1 Si les décisions de l'autorité adjudicatrice sont notifiées par publication, la parution a lieu sur la plate-forme électronique commune à la Suisse (simap.ch). Les données sont publiées
+simultanément dans la Feuille d'avis officielle. (7)
+2 Si la décision d'adjudication a été notifiée par courrier, l'autorité adjudicatrice fait paraître sur la plate-forme électronique commune à la Suisse (simap.ch), 72 jours au plus tard après
+la notification de l'adjudication, un avis d'adjudication indiquant :
 a) le nom et l'adresse de l'autorité adjudicatrice;
 b) le type de procédure;
 c) l'objet et l'importance du marché;
 d) le nom et l'adresse de l'adjudicataire;
 e) le montant de l'adjudication ou le montant de l'offre la plus élevée et la plus basse dont il a été tenu compte dans la procédure d'adjudication;
-f) la date de l'adjudication.
+f) la date de l'adjudication. (7)
 3 Un tel avis est également publié pour les adjudications rendues de gré à gré sur la base de l'article 15, alinéa 3; l'autorité adjudicatrice indique alors le motif ayant justifié le choix de
 cette procédure et les voies de recours.
 Art. 53 Statistiques
@@ -441,44 +446,44 @@ lui.
 4 Les commissions fixent elles-mêmes leurs règles de fonctionnement.
 Art. 60 Clause abrogatoire
 Sont abrogés :
+
 a) le règlement sur la passation des marchés publics en matière de construction, du 19 novembre 1997;
 b) le règlement sur la passation des marchés publics en matière de fournitures et de services, du 23 août 1999.
 Art. 61 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2008.
 Art. 62 Dispositions transitoires
 Le présent règlement ne s'applique pas aux procédures en cours au moment de son entrée en vigueur. Les procédures sont en cours dès la publication de l'avis d'appel d'offres ou dès
-
 l'envoi de l'invitation à soumissionner.
 
 ANNEXE 1a(3)
 Seuils en F (DTS) selon les dispositions de l’Accord OMC sur les marchés publics (AMP)
-
-Marchés
-de construction
-
+Marchés de
 Autorités adjudicatrices
 
-Marchés
-de fournitures
+Marchés de
 
-Marchés
-de services
+Marchés de
+
+fournitures
+
+services
 
 350 000 F
 
 350 000 F
 
+construction
 (valeur totale de l'ouvrage)
 8 700 000 F
+
 Cantons
 
 (5 000 000 DTS)
-
-(200 000 DTS) (200 000 DTS)
-
 8 700 000 F
+
 Autorités et entreprises publiques dans les secteurs de l’eau, de l’énergie, des transports et des télécommunications
 
+(200 000 DTS) (200 000 DTS)
 700 000 F
 
 (5 000 000 DTS)
@@ -489,12 +494,19 @@ Autorités et entreprises publiques dans les secteurs de l’eau, de l’énergi
 
 ANNEXE 1b(3)
 Seuils en F (Euros) selon les dispositions de l'Accord bilatéral entre la Communauté européenne et la Confédération sur certains aspects relatifs aux marchés publics
+Marchés de
+Marchés
+de
 
 Marchés
-de fournitures
+de
 
-Marchés
-de services
+(valeur totale
+de l'ouvrage)
+
+fournitures
+
+services
 
 8 700 000 F
 
@@ -502,89 +514,61 @@ de services
 
 350 000 F
 
-(6 000 000 €)
-
-(240 000 €)
-
-(240 000 €)
-
-8 700 000 F
-
-700 000 F
-
-700 000 F
-
-(6 000 000 €)
-
-(480 000 €)
-
-(480 000 €)
-
-8 000 000 F
-
-640 000 F
-
-640 000 F
-
-(5 000 000 €)
-
-(400 000 €)
-
-(400 000 €)
-
-Marchés
-de construction
+construction
 
 Autorités adjudicatrices
 
-(valeur totale de l'ouvrage)
-
 Communes
 
-Entreprises privées ayant des droits spéciaux ou exclusifs dans les secteurs de l’eau, de l’énergie et du
-transport
+(6 000 000 €) (240 000 €) (240 000 €)
+8 700 000 F
 
-Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur du transport
-ferroviaire et dans le secteur énergétique (approvisionnement en gaz et en chaleur)
-Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur des
-télécommunications Ce secteur est exempté (ordonnance du DETEC sur l’exemption du droit des
-marchés publics, spécialement annexe – RS 172.056.111).
+Entreprises privées ayant des droits spéciaux ou exclusifs dans les secteurs de l’eau, de l’énergie et du transport
+
+700 000 F
+
+700 000 F
+
+(6 000 000 €) (480 000 €) (480 000 €)
+8 000 000 F
+
+640 000 F
+
+640 000 F
+
+Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur du transport ferroviaire et dans le secteur
+énergétique (approvisionnement en gaz et en chaleur)
+
+(5 000 000 €) (400 000 €) (400 000 €)
+
+Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur des télécommunications Ce secteur est exempté
+(ordonnance du DETEC sur l’exemption du droit des marchés publics, spécialement annexe – RS 172.056.111).
+
+(5 000 000 €) (600 000 €) (600 000 €)
 
 8 000 000 F
 
 960 000 F
-
-960 000 F
-
-(5 000 000 €)
-
-(600 000 €)
-
-(600 000 €)
 
 ANNEXE 2
 Seuils en F pour des procédures applicables aux marchés non soumis aux traités internationaux
 Marchés de construction
-Types
-de procédure
+Types de
 
-Procédure de gré à gré
-
-Procédure sur invitation
-
-Procédure ouverte /
-Procédure sélective
-
-Marchés
-de fournitures
-
-Marchés
-de services
+Marchés de Marchés de
 
 Second
-œuvre
 
 Gros œuvre
+
+procédure
+
+fournitures
+
+services
+
+œuvre
+
 et génie civil
 
 jusqu’à
@@ -597,12 +581,14 @@ jusqu’à
 
 100 000 F
 
-150 000 F
-
-150 000 F
+150 000 F 150 000 F
 
 300 000 F
 
+Procédure de gré à gré
+
+Procédure sur invitation
+
 jusqu’à
 
 jusqu’à
@@ -613,26 +599,23 @@ jusqu’à
 
 250 000 F
 
-250 000 F
-
-250 000 F
+250 000 F 250 000 F
 
 500 000 F
 
 dès
+Procédure ouverte /
+Procédure sélective
+
+250 000 F
 
 dès
 
 dès
 
+250 000 F 250 000 F
+
 dès
-
-250 000 F
-
-250 000 F
-
-250 000 F
-
 500 000 F
 
 ANNEXE 3
@@ -655,6 +638,8 @@ n° de référence
 
 514
 
+960 000 F
+
 5. Travaux d'entreprises de construction spécialisées
 
 515
@@ -676,20 +661,23 @@ Liste des marchés de services soumis aux traités internationaux
 Classification centrale
 des produits (CPC)
 n° de référence
-1.
-2.
-3.
-4.
-
-Entretien au sens large (entretien, inspection, réparations)
-Transports terrestres, y compris les transports d'argent et les services de courrier, à l'exclusion du trafic postal et du transport ferroviaire
-Transport aérien : transport de voyageurs et de marchandises, à l'exclusion des transports de courrier
-Transport de courrier par voie terrestre ou par avion (à l'exclusion du transport ferroviaire)
+1. Entretien au sens large (entretien, inspection, réparations)
 
 6112, 6122, 633, 886
+
+2.
+
 712 (sauf 71235), 7512,
 87304
+
+Transports terrestres, y compris les transports d'argent et les services de courrier, à l'exclusion du trafic postal et du transport ferroviaire
+
+3. Transport aérien : transport de voyageurs et de marchandises, à l'exclusion des transports de courrier
+
 73 (sauf 7321)
+
+4. Transport de courrier par voie terrestre ou par avion (à l'exclusion du transport ferroviaire)
+
 71235, 7321
 
 5. Télécommunications (à l'exclusion des services de téléphonie vocale, de télex, de radiotéléphonie, de radiomessagerie et de télécommunication par
@@ -703,52 +691,56 @@ titres ou d'autres instruments financiers, ainsi que des services fournis par de
 
 811, 812, 814
 
-7.
-8.
-9.
-10.
-11.
+7. Services informatiques et services connexes
 
-Services informatiques et services connexes
-Services comptables, d'audit et de tenue de livres
-Etudes de marché et sondages
-Conseil en gestion et services connexes
-Architecture, aménagement urbain et architecture paysagère
+84
+
+8. Services comptables, d'audit et de tenue de livres
+
+862
+
+9. Etudes de marché et sondages
+
+864
+
+10. Conseil en gestion et services connexes
+
+865, 866*
+
+11. Architecture, aménagement urbain et architecture paysagère
+
+867
 
 12. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais techniques et analyses
 concernant des projets de construction
-13.
 
-Travaux d'étude (adjudication de marchés identiques à plusieurs soumissionnaires en vue d'obtenir différentes propositions de solutions)
+867
 
-84
-862
-864
-865, 866*
-867
-867
+13. Travaux d'étude (adjudication de marchés identiques à plusieurs soumissionnaires en vue d'obtenir différentes propositions de solutions)
+
 867
 
 14. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais et analyses techniques pour
 autant qu'ils ne concernent pas des projets de construction
 867
-15.
-
-Publicité, information et relations publiques
-
-16. Nettoyage de bâtiments et gestion de propriétés
-17.
-18.
-
-Edition et impression
-Services d'enlèvement des ordures et d'élimination des eaux usées; services d'assainissement et services analogues
-*à l'exclusion des services d'arbitrage et de conciliation
+15. Publicité, information et relations publiques
 
 871
+
+16. Nettoyage de bâtiments et gestion de propriétés
+
 874, 82201
 à 82206
+
+17. Edition et impression
+
 88442
+
+18. Services d'enlèvement des ordures et d'élimination des eaux usées; services d'assainissement et services analogues
+
 94
+
+*à l'exclusion des services d'arbitrage et de conciliation
 
 RSG
 
@@ -772,6 +764,7 @@ Entrée en vigueur
 01.01.2011
 23.03.2011
 03.09.2012
+06.03.2013
 
 10.04.2008
 11.03.2010
@@ -779,6 +772,7 @@ Entrée en vigueur
 01.01.2011
 31.03.2011
 03.09.2012
+13.03.2013
 
 Modifications :
 1. n. : 42/1f
@@ -787,3 +781,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (46, 56/1, 56/2, 58/2)
 5. n.t. : 20
 6. n.t. : rectification selon 7C/1, B 2 05 (59/2)
+7. n. : cons., 7A; n.t. : 51, 52/1, 52/2; a. : 9/9
