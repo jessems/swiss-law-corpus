@@ -1,27 +1,31 @@
 ---
 jurisdiction: "OW"
 number: "410.411"
-title: "Verordnungen und Reglemente über die Anerkennung von Ausbildungsabschlüssen"
+title: "Reglement über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2012-12-05"
-source: "https://www.lexfind.ch/tolv/68479/de"
+version: "2013-03-19"
+source: "https://www.lexfind.ch/tolv/68483/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13356"
 format: "pdf"
 ---
 
 410.411
-Verordnungen und Reglemente
-über die Anerkennung von Ausbildungsabschlüssen
-vom 11. Dezember 2007 1
+Reglement
+über die Anerkennung von
+Ausbildungsabschlüssen *
+vom 11. Dezember 2007 (Stand 19. März 2013)
 Das Bildungs- und Kulturdepartement des Kantons Obwalden,
-in Ausführung von Artikel 9 Absatz 2 der Interkantonalen Vereinbarung über
-die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 2,
-gestützt auf Artikel 11 des Gesetzes über die Gesetzessammlung und das
-Amtsblatt (Publikationsgesetz) vom 26. Mai 2000 3,
+in Ausführung von Artikel 9 Absatz 2 der Interkantonalen Vereinbarung
+über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar
+19931),
+gestützt auf Artikel 11 des Gesetzes über die Gesetzessammlung und
+das Amtsblatt (Publikationsgesetz) vom 26. Mai 20002),
 beschliesst:
-Art. 1 4
+Art. 1 *
 
 Verordnungen und Reglemente EDK
+
+1
 
 Es gelten die von der Schweizerischen Konferenz der kantonalen
 Erziehungsdirektoren (EDK) erlassenen Verordnungen, Reglemente,
@@ -32,85 +36,321 @@ Ausführungserlasse
 für
 anerkannte
 Ausbildungsabschlüsse im Bereich der Sekundarstufe II, der Lehrdiplome
-und die Anerkennung ausländischer Diplome.
-Art. 2 5
+und die Anerkennung ausländischer Diplome. *
+Art. 2 *
+1
 
-Verordnungen und Reglemente der GDK
+Verordnungen und Reglemente GDK
 
 Es gelten folgende von der Schweizerischen Konferenz der kantonalen
-Gesundheitsdirektorinnen und -direktoren (Gesundheitsdirektorenkonferenz,
-GDK) erlassenen Verordnungen und Reglemente für anerkannte
-Ausbildungsabschlüsse:
-a. Profil des Fachhochschulbereichs Gesundheit (FH-Gesundheit) vom
+Gesundheitsdirektorinnen
+und
+-direktoren
+(Gesundheitsdirektorenkonferenz, GDK) erlassenen Verordnungen und
+Reglemente für anerkannte Ausbildungsabschlüsse: *
+a.
+Profil des Fachhochschulbereichs Gesundheit (FH-Gesundheit) vom
 13. Mai 2004;
-b. Bildungsverordnung Fachangestellte Gesundheit / Fachangestellter
+b.
+Bildungsverordnung Fachangestellte Gesundheit / Fachangestellter
 Gesundheit vom 6. Juni 2002;
-c. Reglement der GDK für die interkantonale Prüfung von Osteopathinnen
-und Osteopathen in der Schweiz vom 23. November 2006, mit
-Änderungen vom 25. Oktober 2007 (Art. 24), 6. November 2008
-(Aufhebung Art. 25 Abs. 4) und 22. November 2012 (Ingress, Art. 2
-Abs. 2);
-d. Verordnung der GDK über die Anerkennung und Nachprüfung von
-ausländischen Berufsqualifikationen in Osteopathie vom 22. November
-2012.
+
+1
+2
+
+GDB 410.4
+GDB 131.1
+
+OGS 2007, 92
+
+410.411
+c. * Reglement der GDK für die interkantonale Prüfung von
+Osteopathinnen und Osteopathen in der Schweiz vom 23.
+November 2006, mit Änderungen vom 25. Oktober 2007, 6.
+November 2008 und 22. November 2012;
+d. * Verordnung der GDK über die Anerkennung und Nachprüfung von
+ausländischen Berufsqualifikationen in Osteopathie vom 22.
+November 2012;
+e. * Gebührenverordnung der GDK vom 6. Juli 2006, mit Änderung vom
+7. März 2013.
 Art. 3
 
 Verordnungen und Reglemente SRK
 
-Es gelten folgende vom Schweizerischen Roten Kreuz (SRK) erlassenen
-Verordnungen und Reglemente für anerkannte Ausbildungsabschlüsse:
-a. Reglement über die Anerkennung kantonaler Ausbildungsabschlüsse
-vom 9. Dezember 1998 (RAKA),
 1
 
-2
-3
-4
-5
-
-ABl 2007, 2112; geändert durch Nachtrag vom 16. Juli 2008, in Kraft seit 1. August
-2008 (ABl 2008, 1208), Nachtrag vom 13. Oktober 2008, in Kraft rückwirkend seit
-11. September 2008 (ABl 2008, 1645), Nachtrag vom 11. Dezember 2008, in Kraft seit
-6. bzw. 27. November 2008 (ABl 2008, 2152), Nachtrag vom 1. September 2010, in
-Kraft rückwirkend seit 29. Oktober 2009 (ABl 2010, 1654), Nachtrag vom 1. Dezember
-2010, in Kraft rückwirkend seit 28. Oktober 2010 (ABl 2010, 2323), Nachtrag vom 13.
-Dezember 2010, in Kraft seit 16. Dezember 2010 (ABl 2010, 2416), Nachtrag vom
-30. März 2012, in Kraft seit 1. April 2012 (ABl 2012, 627), Nachtrag vom 27. Juni 2012,
-in Kraft seit 15. Juli 2012 (ABl 2012, 1260), und Nachtrag vom 5. Dezember 2012, in
-Kraft seit 5. Dezember 2012 (ABl 2012, 2083)
-GDB 410.4
-GDB 131.1
-Geändert durch Nachtrag vom 27. Juni 2012
-Fassung gemäss Nachtrag vom 5. Dezember 2012
-
-Verordnungen und Reglemente über die Anerkennung von
-Ausbildungsabschlüssen
-
-410.411
-
-b. Reglement über die Anerkennung von ausländischen Ausbildungsabschlüssen vom 12. November 1997,
-c. Bildungsverordnung Fachangestellte Gesundheit / Fachangestellter
+Es gelten folgende vom Schweizerischen Roten Kreuz (SRK)
+erlassenen
+Verordnungen
+und
+Reglemente
+für
+anerkannte
+Ausbildungsabschlüsse:
+a.
+Reglement
+über
+die
+Anerkennung
+kantonaler
+Ausbildungsabschlüsse vom 9. Dezember 1998 (RAKA);
+b.
+Reglement
+über
+die
+Anerkennung
+von
+ausländischen
+Ausbildungsabschlüssen vom 12. November 1997;
+c.
+Bildungsverordnung Fachangestellte Gesundheit / Fachangestellter
 Gesundheit vom 6. Juni 2002.
 Art. 4
 
 Einsichtnahme und Bezug
 
-Die Verordnungen und Reglemente können beim Bildungs- und Kulturdepartement oder bei der Schweizerischen Konferenz der kantonalen
-Erziehungsdirektoren (EDK) 6 bzw. bei der Schweizerischen Konferenz der
-kantonalen Gesundheitsdirektorinnen und -direktoren (Gesundheitsdirektorenkonferenz, GDK) 7 eingesehen und bezogen werden.
+1
+
+Die Verordnungen und Reglemente können beim Bildungs- und
+Kulturdepartement oder bei der Schweizerischen Konferenz der
+kantonalen Erziehungsdirektoren (EDK) 3) bzw. bei der Schweizerischen
+Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren
+(Gesundheits-direktorenkonferenz, GDK)4) eingesehen und bezogen
+werden.
 Art. 5
 
 Inkrafttreten
 
-Dieser Beschluss tritt sofort in Kraft und ersetzt den Beschluss vom
-26. August 2003 8. Das Inkrafttreten der einzelnen Verordnungen und
+1
+
+Dieser Beschluss tritt sofort in Kraft und ersetzt den Beschluss vom 26.
+August 20035). Das Inkrafttreten der einzelnen Verordnungen und
 Reglemente richtet sich nach den in den Erlassen angegebenen
 Zeitpunkten.
 
-6
-7
-8
+3
+4
+5
+
+2
 
 www.edk.ch > Dokumentation > Rechtssammlung, Ziff. 4 Diplomanerkennungen
 www.gdk-cds.ch
-ABl 2003, 1023
+OGS 2003, 29
+
+410.411
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2007, 92
+geändert durch
+- Nachtrag vom 16. Juli 2008, in Kraft seit 1. August 2008 (OGS 2008,
+57),
+- Nachtrag vom 13. Oktober 2008, in Kraft rückwirkend seit 11.
+September 2008 (OGS 2008, 76),
+- Nachtrag vom 11. Dezember 2008, in Kraft seit 6. bzw. 27. November
+2008 (OGS 2008, 115),
+- Nachtrag vom 1. September 2010, in Kraft rückwirkend seit 29. Oktober
+2009 (OGS 2010, 52),
+- Nachtrag vom 1. Dezember 2010, in Kraft rückwirkend seit 28. Oktober
+2010 (OGS 2010, 77),
+- Nachtrag vom 13. Dezember 2010, in Kraft seit 16. Dezember 2010
+(OGS 2010, 91),
+- Nachtrag vom 30. März 2012, in Kraft seit 1. April 2012 (OGS 2012, 26),
+- Nachtrag vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (OGS 2012, 52),
+- Nachtrag vom 5. Dezember 2012, in Kraft seit 5. Dezember 2012 (OGS
+2012, 68),
+- Nachtrag vom 31. Januar 2013, in Kraft rückwirkend seit 24. Januar
+2013 (OGS 2013, 5),
+- Nachtrag vom 19. März 2013, in Kraft seit 19. März 2013 (OGS 2013,
+10)
+
+3
+
+410.411
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+11.12.2007
+16.07.2008
+13.10.2008
+11.12.2008
+01.09.2010
+01.12.2010
+13.12.2010
+30.03.2012
+27.06.2012
+05.12.2012
+31.01.2013
+19.03.2013
+19.03.2013
+19.03.2013
+19.03.2013
+
+11.12.2007
+01.08.2008
+11.09.2008
+06.11.2008
+29.10.2009
+28.10.2010
+16.12.2010
+01.04.2012
+15.07.2012
+05.12.2012
+24.01.2013
+19.03.2013
+19.03.2013
+19.03.2013
+19.03.2013
+
+Erlass
+Art. 1 Abs. 1
+Art. 1 Abs. 1
+Art. 2 Abs. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 1
+Art. 2 Abs. 1
+Art. 1 Abs. 1
+Art. 1
+Art. 2
+Art. 2 Abs. 1, c.
+Erlasstitel
+Art. 2 Abs. 1, c.
+Art. 2 Abs. 1, d.
+Art. 2 Abs. 1, e.
+
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+OGS 2007, 92
+OGS 2008, 57
+OGS 2008, 76
+OGS 2008, 115
+OGS 2010, 52
+OGS 2010, 77
+OGS 2010, 91
+OGS 2012, 26
+OGS 2012, 52
+OGS 2012, 68
+OGS 2013, 5
+OGS 2013, 10
+OGS 2013, 10
+OGS 2013, 10
+OGS 2013, 10
+
+4
+
+410.411
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+Erlasstitel
+Art. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 1
+Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 1, c.
+Art. 2 Abs. 1, c.
+Art. 2 Abs. 1, d.
+Art. 2 Abs. 1, e.
+
+11.12.2007
+19.03.2013
+27.06.2012
+16.07.2008
+13.10.2008
+01.09.2010
+01.12.2010
+30.03.2012
+05.12.2012
+11.12.2008
+13.12.2010
+31.01.2013
+19.03.2013
+19.03.2013
+19.03.2013
+
+11.12.2007
+19.03.2013
+15.07.2012
+01.08.2008
+11.09.2008
+29.10.2009
+28.10.2010
+01.04.2012
+05.12.2012
+06.11.2008
+16.12.2010
+24.01.2013
+19.03.2013
+19.03.2013
+19.03.2013
+
+Erstfassung
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+OGS 2007, 92
+OGS 2013, 10
+OGS 2012, 52
+OGS 2008, 57
+OGS 2008, 76
+OGS 2010, 52
+OGS 2010, 77
+OGS 2012, 26
+OGS 2012, 68
+OGS 2008, 115
+OGS 2010, 91
+OGS 2013, 5
+OGS 2013, 10
+OGS 2013, 10
+OGS 2013, 10
+
+5
