@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20130101-it-pdf-a.pdf"
+version: "2013-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20130319/it/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20130319-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Codice penale svizzero
 
 311.0
 
-del 21 dicembre 1937 (Stato 1° gennaio 2013)
+del 21 dicembre 1937 (Stato 19 marzo 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 123 capoversi 1 e 3 della Costituzione federale1,2
@@ -5504,13 +5504,14 @@ edilizia
 1 Chiunque, dirigendo od eseguendo una costruzione o una demoli-
 
 zione, trascura intenzionalmente le regole riconosciute dell’arte e
+mette con ciò in pericolo la vita o l’integrità delle persone, è punito
 
 311.0
 
 Codice penale svizzero
 
-mette con ciò in pericolo la vita o l’integrità delle persone, è punito
-con una pena detentiva sino a tre anni o con una pena pecuniaria.
+con una pena detentiva sino a tre anni o con una pena pecuniaria. Con
+la pena detentiva è cumulata una pena pecuniaria.
 2 Se il colpevole ha trascurato per negligenza le regole riconosciute
 
 dell’arte, la pena è una pena detentiva sino a tre anni o una pena
@@ -9179,14 +9180,7 @@ l’ufficio centrale federale istituito per la repressione della pornografia.
 Titolo quinto:
 Dell’avviso concernente i reati commessi contro minorenni
 Art. 363364
-Obbligo d’avviso
-
-Se nell’ambito di un procedimento inerente a un reato commesso
-contro un minorenne l’autorità competente accerta che sono necessari
-ulteriori provvedimenti, essa ne informa immediatamente l’autorità di
-protezione dei minori.
 Art. 364365
-
 Diritto d’avviso
 
 Se è stato commesso un reato contro un minorenne, le persone tenute
@@ -9198,8 +9192,6 @@ Titolo sesto: Del casellario giudiziale
 Art. 365
 Scopo
 
-362
-
 1 L’Ufficio
 
 federale di giustizia gestisce, insieme ad altre autorità
@@ -9207,15 +9199,20 @@ federali e ai Cantoni (art. 367 cpv. 1), un casellario giudiziale informatizzato
 casellario giudiziale in relazione con procedimenti penali pendenti,
 contenente dati personali e profili della personalità degni di particolare
 protezione. Nel casellario giudiziale informatizzato, i dati relativi alle
-condanne e quelli relativi alle richieste di estratti del casellario giudi-
+condanne e quelli relativi alle richieste di estratti del casellario giudiziale in relazione con procedimenti penali pendenti sono trattati separatamente.
+
+2 Il casellario ha lo scopo di assistere le autorità federali e cantonali
+
+nell’adempimento dei compiti seguenti:
+362
 
 Abrogati dal n. II 8 dell’all. 1 al Codice di procedura penale del 5 ott. 2007, con effetto
 dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 363 Nuovo testo giusta il n. II 8 dell’all. 1 al Codice di procedura penale del 5 ott. 2007, in
 vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-364 Nuovo testo giusta il n. 14 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti,
-diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
-FF 2006 6391).
+364 Abrogato dal n. II 8 dell’all. 1 al Codice di procedura penale del 5 ott. 2007, con effetto
+dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). Rettificato dalla Commissione di
+redazione dell’AF il 20 feb. 2013 (RU 2013 845).
 365 Nuovo testo giusta il n. 14 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti,
 diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
 FF 2006 6391).
@@ -9226,10 +9223,6 @@ FF 2006 6391).
 
 Codice penale svizzero
 
-ziale in relazione con procedimenti penali pendenti sono trattati separatamente.
-2 Il casellario ha lo scopo di assistere le autorità federali e cantonali
-
-nell’adempimento dei compiti seguenti:
 a.
 
 attuazione di procedimenti penali;
@@ -9280,6 +9273,8 @@ k.370 pronuncia o revoca di misure di protezione dei minori o degli
 adulti;
 l.371 esclusione dal servizio civile ai sensi della legge del 6 ottobre
 1995372 sul servizio civile;
+m.373 valutazione dell’idoneità a determinati impieghi ai sensi della
+legge del 6 ottobre 1995 sul servizio civile;
 
 366
 
@@ -9290,6 +9285,7 @@ l.371 esclusione dal servizio civile ai sensi della legge del 6 ottobre
 
 371
 372
+373
 
 [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
@@ -9306,6 +9302,8 @@ FF 2006 6391).
 Introdotta dal n. II 1 della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
 FF 2008 2255).
 RS 824.0
+Introdotta dal n. II 1 della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
+FF 2008 2255).
 
 141
 
@@ -9313,8 +9311,6 @@ RS 824.0
 
 Codice penale svizzero
 
-m.373 valutazione dell’idoneità a determinati impieghi ai sensi della
-legge del 6 ottobre 1995 sul servizio civile;
 n.374 esame di una decisione di non reclutamento o di
 un’ammissione al reclutamento, di un’esclusione dall’esercito
 o di una riammissione nell’esercito oppure di una degradazione ai sensi della legge militare del 3 febbraio 1995375 (LM);
@@ -9352,8 +9348,7 @@ i fatti che rendono necessaria la modifica di iscrizioni esistenti.
 3 Le sentenze contro minori sono iscritte soltanto se la sanzione inflitta
 
 per il crimine o il delitto commesso è:
-a.
-373
+
 374
 375
 376
@@ -9364,10 +9359,14 @@ a.
 
 142
 
+a.
+
 una privazione della libertà (art. 25 DPMin380);
 
-Introdotta dal n. II 1 della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
-FF 2008 2255).
+b.
+
+un collocamento (art. 15 DPMin); o
+
 Introdotta dal n. 1 dell’all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in
 vigore dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685).
 RS 510.10
@@ -9383,10 +9382,6 @@ RS 311.1
 311.0
 
 Codice penale svizzero
-
-b.
-
-un collocamento (art. 15 DPMin); o
 
 c.
 
@@ -9444,6 +9439,7 @@ d.
 Gruppo del personale dell’esercito;
 
 e.385 Ufficio federale della migrazione;
+f.
 
 381
 
@@ -9454,8 +9450,6 @@ e.385 Ufficio federale della migrazione;
 
 386
 
-f.
-
 …386
 
 g.
@@ -9465,6 +9459,11 @@ autorità cantonali di polizia degli stranieri;
 h.
 
 autorità cantonali competenti in materia di circolazione stradale;
+
+i.
+
+autorità federali competenti per l’esecuzione dei controlli di
+sicurezza relativi alle persone ai sensi dell’articolo 2 capover-
 
 Introdotto dall’art. 44 n. 1 del diritto penale minorile del 20 giu. 2003 (RU 2006 3545;
 FF 1999 1669). Nuovo testo giusta il n. II 2 della LF del 19 mar. 2010, in vigore dal
@@ -9487,12 +9486,8 @@ legali in seguito alla fusione degli uffici federali IMES e UFR, con effetto dal
 
 Codice penale svizzero
 
-i.
-
-autorità federali competenti per l’esecuzione dei controlli di
-sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997387 sulle
+so 4 lettera c della legge federale del 21 marzo 1997387 sulle
 misure per la salvaguardia della sicurezza interna;
-
 j.388 organo d’esecuzione del servizio civile;
 k.389 organi cantonali competenti per le decisioni concernenti
 l’esclusione dal servizio di protezione civile;
@@ -11623,7 +11618,7 @@ Art. 362
 
 Titolo quinto: Dell’avviso concernente i reati commessi
 contro minorenni
-Obbligo d’avviso
+Abrogato
 Diritto d’avviso
 
 Art. 363
