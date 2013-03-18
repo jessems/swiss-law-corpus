@@ -5,15 +5,15 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20130101-fr-pdf-a.pdf"
+version: "2013-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20130319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20130319-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 311.0
 
 Code pénal suisse
-du 21 décembre 1937 (Etat le 1er janvier 2013)
+du 21 décembre 1937 (Etat le 19 mars 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 123, al. 1 et 3, de la Constitution1,2
@@ -9657,14 +9657,7 @@ Titre 5
 Avis concernant des infractions commises contre
 des mineurs
 Art. 363363
-Obligation
-d’aviser
-
-Lorsque, au cours d’une poursuite pour infraction commise à
-l’encontre de mineurs, l’autorité compétente constate que d’autres
-mesures s’imposent, elle en avise immédiatement l’autorité de protection de l’enfant.
 Art. 364364
-
 Droit d’aviser
 
 Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au
@@ -9678,9 +9671,9 @@ Abrogés par le ch. II 8 de l’annexe 1 au CPC du 5 oct. 2007, avec effet au 1e
 (RO 2010 1881; FF 2006 1057).
 362 Nouvelle teneur selon le ch. II 8 de l’annexe 1 au CPC du 5 oct. 2007, en vigueur depuis
 le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-363 Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 19 déc. 2008 (Protection de
-l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
-(RO 2011 725; FF 2006 6635).
+363 Abrogé par le ch. II 8 de l’annexe 1 CPC du 5 oct. 2007, avec effet au 1er janv. 2011
+(RO 2010 1881; BBl 2006 1057). Rectifié par la Commission de rédaction de l’Ass. féd.
+le 20 fév. 2013 (RO 2013 845).
 364 Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 19 déc. 2008 (Protection de
 l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
 (RO 2011 725; FF 2006 6635).
@@ -12154,7 +12147,7 @@ Art. 362
 
 Titre 5 Avis concernant des infractions commises
 contre des mineurs
-Obligation d’aviser
+Abrogé
 Droit d’aviser
 
 Art. 363
