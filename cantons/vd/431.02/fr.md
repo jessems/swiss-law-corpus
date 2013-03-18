@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "431.02"
 title: "LOI d'application de la loi fédérale du 23 juin 2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes"
 lang: "fr"
-version: "2010-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cfb512d7-03e1-4e95-b665-b69c8c36ebd0/html"
+version: "2013-03-19"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cf153741-89ad-4a09-8084-348173f285c5/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24237"
 format: "portal-html"
 ---
@@ -71,7 +71,7 @@ décrète
 
 <sup>1</sup> Sous réserve de dispositions contraires de la présente loi, tous les services de l'Etat ont, dans l'exercice de leurs tâches légales, accès aux données du registre cantonal des personnes, sous réserve :
 
-- des données mentionnées aux articles 4, alinéa 1, lettres e), h) et m) et 9, alinéa 1, lettres c) à e) de la loi sur le contrôle des habitants ;
+- des données mentionnées aux articles 4, alinéa 1 lettres e) et h) et 9, alinéa 1, lettres c) à e) de la loi sur le contrôle des habitants ;
 - des données relatives à la détention dans un établissement pénitentiaire.
 
 <sup>2</sup> Le service en charge de l'information sur le territoire a accès aux données mentionnées à l'article 9, alinéa 1 lettres c) et d) de la loi sur le contrôle des habitants.
@@ -100,11 +100,13 @@ décrète
 
 # Chapitre V Numéro d'assuré AVS
 
-###### Art. 9 Communication au sein du canton[^10]
+###### Art. 9 Utilisation et communication au sein du canton[^10]
 
-<sup>1</sup> Les services qui tiennent les registres peuvent communiquer le numéro d'assuré aux services et institutions qui sont autorisés en vertu de lois fédérales ou cantonales à utiliser systématiquement le numéro d'assuré pour accomplir leurs tâches légales.
+<sup>1</sup> Les services de l'administration cantonale et des administrations communales qui tiennent des registres peuvent utiliser le numéro d'assuré, dans l'accomplissement de leurs tâches légales, pour identifier de manière univoque les personnes physiques qu'ils contiennent.
 
-<sup>2</sup> Ces communications peuvent donner lieu à la perception d'un émolument.
+<sup>2</sup> La demande, motivée, est adressée au Service, qui transmet les données nécessaires à la Caisse centrale de compensation AVS pour l'enregistrement sur la liste des entités utilisant le numéro d'assuré.
+
+<sup>3</sup> Les communications du numéro d'assuré peuvent donner lieu à un émolument d'un montant de 30 francs au maximum.
 
 # Chapitre VI Numéro de logement
 
@@ -146,7 +148,7 @@ décrète
 [^4]: Loi du 09.05.1983 sur le contrôle des habitants (BLV 142.01)
 [^5]: Règlement du 28.12.1983 d'application de la loi du 09.05.1983 sur le contrôle des habitants (BLV 142.01.1)
 [^6]: Historique: Modif. 2 du 09.12.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015)
-[^7]: Historique: Modif. 1 du 19.03.2013 (Modification Al. 1; entrée en vigueur au 19.03.2013; Introduction Art. 9, Al. 3; entrée en vigueur au 19.03.2013) / Modif. 2 du 09.12.2014 (Modification Al. 1,7; entrée en vigueur au 01.01.2015) / Modif. 3 du 20.06.2023 (Modification Al. 2; entrée en vigueur au 01.10.2023; Introduction Al. 6bis; entrée en vigueur au 01.10.2023)
+[^7]: Historique: Modif. 1 du 19.03.2013 (Modification Al. 1; entrée en vigueur au 19.03.2013) / Modif. 2 du 09.12.2014 (Modification Al. 1,7; entrée en vigueur au 01.01.2015) / Modif. 3 du 20.06.2023 (Modification Al. 2; entrée en vigueur au 01.10.2023; Introduction Al. 6bis; entrée en vigueur au 01.10.2023)
 [^8]: Service des communes et du logement
 [^9]: Direction des systèmes d'information
 [^10]: Historique: Modif. 1 du 19.03.2013 (Modification Al. t,1-2; entrée en vigueur au 19.03.2013; Introduction Al. 3; entrée en vigueur au 19.03.2013)
