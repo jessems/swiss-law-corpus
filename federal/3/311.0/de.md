@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20130101-de-pdf-a.pdf"
+version: "2013-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20130319/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20130319-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Schweizerisches Strafgesetzbuch
 
 311.0
 
-vom 21. Dezember 1937 (Stand am 1. Januar 2013)
+vom 21. Dezember 1937 (Stand am 19. März 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 123 Absätze 1 und 3 der Bundesverfassung1,2
@@ -9036,12 +9036,7 @@ dort aus eingeführt worden sind, so informiert sie sofort die zur Bekämpfung d
 Fünfter Titel:
 Mitteilung bei strafbaren Handlungen gegen Minderjährige
 Art. 363362
-Mitteilungspflicht
-
-Stellt die zuständige Behörde bei der Verfolgung von strafbaren Handlungen gegenüber Minderjährigen fest, dass weitere Massnahmen
-erforderlich sind, so informiert sie sofort die Kindesschutzbehörde.
 Art. 364363
-
 Mitteilungsrecht
 
 Ist an einem Minderjährigen eine strafbare Handlung begangen worden, so sind die an das Amts- oder das Berufsgeheimnis (Art. 320 und
@@ -9059,6 +9054,9 @@ Rahmen von hängigen Strafverfahren, welches besonders schützenswerte Personend
 über Verurteilungen und jene über Gesuche um Strafregisterauszug im
 Rahmen von hängigen Strafverfahren werden im automatisierten
 Register getrennt bearbeitet.
+2 Das Register dient der Unterstützung von Behörden des Bundes und
+
+der Kantone bei der Erfüllung folgender Aufgaben:
 
 360
 
@@ -9066,8 +9064,9 @@ Aufgehoben durch Anhang 1 Ziff. II 8 der Strafprozessordnung vom 5. Okt. 2007, m
 Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 361 Fassung gemäss Anhang 1 Ziff. II 8 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
 seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-362 Fassung gemäss Anhang Ziff. 14 des BG vom 19. Dez. 2008 (Erwachsenenschutz,
-Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+362 Aufgehoben durch Anhang 1 Ziff. II 8 der Strafprozessordnung vom 5. Okt. 2007, mit
+Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085). Berichtigt durch die
+Redaktionskommission der BVers am 20. Febr. 2013 (AS 2013 845).
 363 Fassung gemäss Anhang Ziff. 14 des BG vom 19. Dez. 2008 (Erwachsenenschutz,
 Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
@@ -9077,9 +9076,6 @@ Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 200
 
 Schweizerisches Strafgesetzbuch
 
-2 Das Register dient der Unterstützung von Behörden des Bundes und
-
-der Kantone bei der Erfüllung folgender Aufgaben:
 a.
 
 Durchführung von Strafverfahren;
@@ -11457,7 +11453,7 @@ Art. 362
 Fünfter Titel:
 Mitteilung bei strafbaren Handlungen gegen
 Minderjährige
-Mitteilungspflicht
+Aufgehoben
 Mitteilungsrecht
 
 Art. 363
