@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "II C/1/2"
 title: "Verordnung über den Vollzug der Lohnverordnung"
 lang: "de"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/35976/de"
+version: "2013-03-19"
+source: "https://www.lexfind.ch/tolv/35979/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7203"
 format: "pdf"
 ---
 
 II C/1/2
 Vollzugsverordnung zur Lohnverordnung
-Vom 2. Juli 2009 (Stand 1. Juni 2011)
+Vom 2. Juli 2009 (Stand 19. März 2013)
 
 Der Regierungsrat,
 gestützt auf die Verordnung über die Entlöhnung der Behördenmitglieder
@@ -48,16 +48,17 @@ Funktionsrasters.
 Die Lohnbandzuordnungen aller Funktionen ergeben den Einreihungsplan.
 3
 Verändert sich das Anforderungsprofil einer Funktion in beachtenswertem
-Masse, wird die Lohnbandzuordnung dieser Funktion auf Antrag der Leitung
-der zuständigen Hauptabteilung (Verwaltung), des zuständigen Gerichtspräsidiums (Gerichte) überprüft. *
+Masse, wird deren Lohnbandzuordnung von der Hauptabteilung Personal
+und Organisation zuhanden der Anstellungsinstanz überprüft. *
 4
-Ändert sich für eine Funktion der erforderliche Bildungsabschluss, so können allfällige Anpassungen der Lohnbandzuordnung frühestens auf den
-Zeitpunkt erfolgen, in dem mehr als zwei Drittel der Personen mit der betref fenden Funktion über die neue Ausbildung verfügt. Ändern sich mit den erforderlichen Bildungsvoraussetzungen gleichzeitig und beachtenswert auch
-die beruflichen Anforderungen, gilt das ordentliche Verfahren.
+In der ersten Jahreshälfte beschlossene Anpassungen der Lohnbandzuordnung werden ab 1. Juli dieses Jahres wirksam, später beschlossene Anpassungen ab Beginn des folgenden Kalenderjahres. In besonderen Fällen
+können Ausnahmen beschlossen werden. *
 5
-Anpassungen der Lohnbandzuordnung erfolgen in der Regel auf Beginn
-des nächsten Kalenderjahres.
-
+Ändert sich für eine Funktion nur der verlangte Ausbildungsabschluss, erfolgt eine allfällige Anpassung der Lohnbandzuordnung frühestens auf den
+Zeitpunkt, ab dem mehr als zwei Drittel der die Funktion ausübenden Personen über die neue Ausbildung verfügen. *
+6
+Bei der Neubesetzung von Funktionen, welche langjährig durch eine Einzelperson ausgeübt worden sind, wird die Lohnbandzuordnung auf jeden
+Fall überprüft. Das Ergebnis ist Grundlage des neuen Anstellungsvertrages. *
 1)
 
 GS II C/1/1
@@ -67,6 +68,9 @@ SBE XI/4 259
 1
 
 II C/1/2
+7
+
+Der Regierungsrat bzw. die Verwaltungskommission der Gerichte genehmigt die Anpassung der Lohnbandzuordnungen. *
 Art. 4
 
 Funktionsbewertungen
@@ -119,13 +123,15 @@ nicht übersteigen - in der Regel erfolgt keine Barauszahlung.
 Prämien dürfen den Betrag von 3000 Franken pro Person und Jahr nicht
 übersteigen.
 Art. 7
+1
 
 Übergangsbestimmung
 
-1
-
 Auf den 1. Januar 2010 werden die Funktionen auf der Basis der geltenden
 Funktionsbewertungen (Grundlohnklassen) in die Lohnbänder überführt.
+2
+
+II C/1/2
 Art. 8
 1
 
@@ -133,7 +139,7 @@ Inkrafttreten
 
 Diese Vollzugsverordnung tritt am 1. Januar 2010 in Kraft.
 
-2
+3
 
 II C/1/2
 
@@ -198,7 +204,57 @@ geändert
 
 SBE XII/2 122
 
-3
+19.03.2013
+
+19.03.2013
+
+Art. 3 Abs. 3
+
+geändert
+
+SBE 2013 11
+
+19.03.2013
+
+19.03.2013
+
+Art. 3 Abs. 4
+
+geändert
+
+SBE 2013 11
+
+19.03.2013
+
+19.03.2013
+
+Art. 3 Abs. 5
+
+geändert
+
+SBE 2013 11
+
+19.03.2013
+
+19.03.2013
+
+Art. 3 Abs. 6
+
+eingefügt
+
+SBE 2013 11
+
+19.03.2013
+
+19.03.2013
+
+Art. 3 Abs. 7
+
+eingefügt
+
+SBE 2013 11
+
+4
 
 II C/1/2
 
@@ -233,6 +289,56 @@ geändert
 
 SBE XII/2 122
 
+Art. 3 Abs. 3
+
+19.03.2013
+
+19.03.2013
+
+geändert
+
+SBE 2013 11
+
+Art. 3 Abs. 4
+
+19.03.2013
+
+19.03.2013
+
+geändert
+
+SBE 2013 11
+
+Art. 3 Abs. 5
+
+19.03.2013
+
+19.03.2013
+
+geändert
+
+SBE 2013 11
+
+Art. 3 Abs. 6
+
+19.03.2013
+
+19.03.2013
+
+eingefügt
+
+SBE 2013 11
+
+Art. 3 Abs. 7
+
+19.03.2013
+
+19.03.2013
+
+eingefügt
+
+SBE 2013 11
+
 Art. 4 Abs. 3
 
 10.05.2011
@@ -263,4 +369,4 @@ geändert
 
 SBE XII/2 122
 
-4
+5
