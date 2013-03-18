@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "142.01"
 title: "LOI sur le contrôle des habitants"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cf183659-b02c-4d0f-9a16-2d5a53806045/html"
+version: "2013-03-19"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/14a3463f-7e45-4d22-9c77-69811f70d203/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21348"
 format: "portal-html"
 ---
@@ -27,7 +27,9 @@ décrète
 
 ###### Art. 1 But et dénominations[^1]
 
-<sup>1</sup> Le contrôle des habitants des communes est destiné à fournir aux administrations publiques les renseignements dont elles ont besoin sur l'identité, l'état civil et le lieu d'établissement ou de séjour des personnes résidant plus de trois mois sur le territoire communal.
+<sup>1</sup> Le contrôle des habitants des communes fournit aux administrations publiques qui en ont le besoin dans l'accomplissement de leurs tâches les renseignements gérés dans son registre en vertu de la présente loi.
+
+<sup>1bis</sup> Le numéro d'assuré au sens de la loi fédérale sur l'assurance-vieillesse et survivants (LAVS)[^2] est communiqué conformément à l'article 9 de la loi d'application de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes (LVLHR)[^3] .
 
 <sup>2</sup> Les règlements communaux peuvent instituer un contrôle plus étendu.
 
@@ -39,7 +41,7 @@ décrète
 
 <sup>2</sup> Elle complète pour ces derniers la législation spéciale qui les concerne .
 
-###### Art. 2a Droit applicable[^2]
+###### Art. 2a Droit applicable[^4]
 
 <sup>1</sup> Le registre communal des habitants contient l'ensemble des caractères prévus par la législation fédérale relative à l'harmonisation des registres ainsi que par la présente loi.
 
@@ -53,11 +55,11 @@ décrète
 
 <sup>3</sup> Lorsqu'un séjour de plus de trois mois est d'emblée prévisible, l'annonce aura lieu dans les huit jours qui suivent l'arrivée.
 
-###### Art. 4 Contenu[^3]
+###### Art. 4 Contenu[^5]
 
 <sup>1</sup> La déclaration renseigne sur :
 
-- a. le numéro d'assuré au sens de l'article 50c de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)[^4] ;
+- a. le numéro d'assuré au sens de l'article 50c de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)[^2] ;
 - b. l'identité (nom officiel de la personne et autres noms enregistrés à l'état civil, totalité des prénoms dans l'ordre exact, date et lieu de naissance, filiation, lieu(x) d'origine, sexe) de l'intéressé ;
 - c. l'adresse et adresse postale, y compris le numéro postal d'acheminement et le lieu, l'identificateur de logement EWID, ainsi que le numéro de logement (art. 10 LVLHR) s'il existe ;
 - d. l'état civil ;
@@ -72,35 +74,37 @@ décrète
 
 <sup>2</sup> Les renseignements doivent obligatoirement être fournis, à l'exception des indications relatives à l'appartenance religieuse, qui sont facultatives. Elles peuvent être corrigées gratuitement et en tout temps sur demande de l'intéressé.
 
-###### Art. 4a[^5]
+###### Art. 4a[^6]
 
 <sup>1</sup> Les fonctionnaires internationaux qui s'annoncent au contrôle des habitants doivent être enregistrés.
 
-###### Art. 5 Changement de situation[^6]
+###### Art. 5 Changement de situation[^7]
 
 <sup>1</sup> Tout déménagement, y compris au sein d'un même bâtiment, tout changement d'état civil, d'adresse ou d'adresse postale y compris le numéro d'acheminement doit être signalé dans les huit jours.
 
-###### Art. 6 Déclaration de départ[^7]
+###### Art. 6 Déclaration de départ[^8]
 
 <sup>1</sup> Celui qui cesse de résider dans la commune ou dont la durée du séjour n'atteint plus trois mois par an, est tenu d'annoncer sans délai son départ, la date et sa destination.
 
-###### Art. 7 Déclaration familiale[^8]
+###### Art. 7 Déclaration familiale[^9]
 
 <sup>1</sup> La déclaration du conjoint ou du partenaire enregistré et du titulaire de l'autorité parentale vaut pour l'autre conjoint ou partenaire et pour les enfants mineurs, aussi longtemps que ces personnes font ménage commun.
 
 <sup>2</sup> Les personnes qui atteignent l'âge de la majorité sont astreintes aux mêmes formalités qu'un nouvel arrivant, même si elles demeurent dans le ménage de leurs parents.
 
-###### Art. 8 Moyens de légitimation[^9]
+###### Art. 8 Moyens de légitimation[^10]
 
-<sup>1</sup> En déclarant son arrivée dans une commune, le citoyen suisse est tenu de présenter soit un acte d'origine, un certificat individuel d'état civil ou un certificat de famille. La personne en séjour doit fournir une attestation d'établissement.
+<sup>1</sup> En déclarant son arrivée dans une commune, le citoyen suisse est, en principe, tenu de présenter soit un acte d'origine, un certificat individuel d'état civil ou un certificat de famille établi il y a moins de 6 mois.
 
-<sup>2</sup> L'étranger doit produire une pièce de légitimation reconnue selon le droit fédéral. S'il est déjà titulaire d'une autorisation de courte durée, de séjour ou d'établissement, il la présentera.
+<sup>2</sup> L'étranger doit, en principe, produire une pièce de légitimation reconnue selon le droit fédéral. S'il est déjà titulaire d'une autorisation de courte durée, de séjour ou d'établissement, il la présentera.
 
-<sup>3</sup> La production du certificat de famille ou d'un certificat de partenariat est toujours requise lorsque le conjoint, le partenaire enregistré ou les enfants mineurs sont inclus dans la déclaration d'arrivée.
+<sup>3</sup> La production du certificat de famille ou d'un certificat de partenariat est, en principe, requise lorsque le conjoint, le partenaire enregistré ou les enfants mineurs sont inclus dans la déclaration d'arrivée.
 
-###### Art. 9 Enregistrement[^10]
+<sup>4</sup> La personne (suisse ou étrangère) dont les données ont déjà été enregistrées dans le registre cantonal des personnes (RCPers) est dispensée de produire les pièces de légitimations mentionnées aux alinéas 1 à 3. Seule la présentation d'une pièce d'identité valable pourra être exigée. Demeure toutefois réservé le cas où la personne ou le préposé constate qu'une erreur a été commise lors de l'enregistrement des données dans le RCPers et que celles-ci doivent être rectifiées.
 
-<sup>1</sup> Le bureau compétent enregistre les données suivantes dans le registre des habitants au sens de la LHR[^11] :
+###### Art. 9 Enregistrement[^11]
+
+<sup>1</sup> Le bureau compétent enregistre les données suivantes dans le registre des habitants au sens de la LHR[^3] :
 
 - a. les données fournies au sens de la présente loi ;
 - b. le numéro attribué par l'Office fédéral de la statistique (ci-après : OFS) à la commune et le nom officiel de la commune ;
@@ -171,6 +175,8 @@ décrète
 
 <sup>4</sup> Il procède ou fait procéder périodiquement par le préfet à l'inspection des bureaux communaux.
 
+<sup>5</sup> Il assume le transfert des mutations émanant des registres fédéraux (état civil, police des étrangers) à l'intention des bureaux communaux.
+
 ###### Art. 19 Directives[^18]
 
 <sup>1</sup> Le service établit notamment des directives sur les tâches des bureaux communaux, la délivrance des attestations, la communication de renseignements et la tenue des registres.
@@ -193,7 +199,9 @@ décrète
 
 <sup>1</sup> Le bureau de contrôle des habitants communique d'office à la commune annoncée comme lieu de provenance ou comme lieu de destination les données mentionnées à l'article 4.
 
-<sup>2</sup> L'échange de données entre bureaux de contrôle des habitants ainsi qu'avec d'autres autorités se fait selon les règles prescrites par la loi vaudoise d'application de la LHR.
+<sup>2</sup> Le registre cantonal des personnes est mis à jour sur la base des données fournies par la commune d'arrivée.
+
+<sup>3</sup> L'échange de données entre bureaux de contrôle des habitants ainsi qu'avec d'autres autorités se fait selon les règles prescrites par la LVLHR[^3] .
 
 ###### Art. 22 Communications aux particuliers[^21]
 
@@ -254,26 +262,26 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-[^1]: Historique: Modif. 3 du 27.03.2007 (Modification Al. 1; entrée en vigueur au 01.07.2007; Introduction Al. 3; entrée en vigueur au 01.07.2007) / Modif. 7 du 19.03.2013 (Modification Al. 1; entrée en vigueur au 19.03.2013; Introduction Al. 1bis; entrée en vigueur au 19.03.2013; Introduction Art. 8, Al. 4; entrée en vigueur au 19.03.2013; Introduction Art. 18, Al. 5; entrée en vigueur au 19.03.2013; Introduction Art. 21, Al. 3; entrée en vigueur au 19.03.2013)
-[^2]: Historique: Modif. 6 du 02.02.2010 (Introduction Art. 2a; entrée en vigueur au 01.05.2010)
-[^3]: Historique: Modif. 2 du 19.12.2006 (Modification Al. 1 Tiret 6; entrée en vigueur au 01.01.2007) / Modif. 3 du 27.03.2007 (Modification Al. 1; entrée en vigueur au 01.07.2007; Introduction Al. 2; entrée en vigueur au 01.07.2007) / Modif. 6 du 02.02.2010 (Modification Art. 4; entrée en vigueur au 01.05.2010) / Modif. 8 du 21.04.2015 (Introduction Al. 1 m; entrée en vigueur au 01.01.2015; Modification Al. 2; entrée en vigueur au 01.01.2015)
-[^4]: Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
-[^5]: Historique: Modif. 6 du 02.02.2010 (Introduction Art. 4a; entrée en vigueur au 01.05.2010)
-[^6]: Historique: Modif. 6 du 02.02.2010 (Modification Art. 5; entrée en vigueur au 01.05.2010)
-[^7]: Historique: Modif. 6 du 02.02.2010 (Modification Art. 6; entrée en vigueur au 01.05.2010)
-[^8]: Historique: Modif. 2 du 19.12.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
-[^9]: Historique: Modif. 2 du 19.12.2006 (Modification Al. 3; entrée en vigueur au 01.01.2007) / Modif. 3 du 27.03.2007 (Modification Al. 1-3; entrée en vigueur au 01.07.2007) / Modif. 7 du 19.03.2013 (Introduction Art. 1, Al. 1bis; entrée en vigueur au 19.03.2013; Modification Al. 1-3; entrée en vigueur au 19.03.2013; Introduction Al. 4; entrée en vigueur au 19.03.2013; Introduction Art. 18, Al. 5; entrée en vigueur au 19.03.2013; Introduction Art. 21, Al. 3; entrée en vigueur au 19.03.2013)
-[^10]: Historique: Modif. 3 du 27.03.2007 (Modification Al. 1-2; entrée en vigueur au 01.07.2007) / Modif. 6 du 02.02.2010 (Modification Al. 1,2; entrée en vigueur au 01.05.2010; Introduction Al. 3-5; entrée en vigueur au 01.05.2010)
-[^11]: Loi fédérale du 23.06.2006 sur l'harmonisation des registres des habitants et d'autre registres officiels de personnes (RS 431.02)
+[^1]: Historique: Modif. 3 du 27.03.2007 (Modification Al. 1; entrée en vigueur au 01.07.2007; Introduction Al. 3; entrée en vigueur au 01.07.2007) / Modif. 7 du 19.03.2013 (Modification Al. 1; entrée en vigueur au 19.03.2013; Introduction Al. 1bis; entrée en vigueur au 19.03.2013)
+[^2]: Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+[^3]: Loi fédérale du 23.06.2006 sur l'harmonisation des registres des habitants et d'autre registres officiels de personnes (RS 431.02)
+[^4]: Historique: Modif. 6 du 02.02.2010 (Introduction Art. 2a; entrée en vigueur au 01.05.2010)
+[^5]: Historique: Modif. 2 du 19.12.2006 (Modification Al. 1 Tiret 6; entrée en vigueur au 01.01.2007) / Modif. 3 du 27.03.2007 (Modification Al. 1; entrée en vigueur au 01.07.2007; Introduction Al. 2; entrée en vigueur au 01.07.2007) / Modif. 6 du 02.02.2010 (Modification Art. 4; entrée en vigueur au 01.05.2010) / Modif. 8 du 21.04.2015 (Introduction Al. 1 m; entrée en vigueur au 01.01.2015; Modification Al. 2; entrée en vigueur au 01.01.2015)
+[^6]: Historique: Modif. 6 du 02.02.2010 (Introduction Art. 4a; entrée en vigueur au 01.05.2010)
+[^7]: Historique: Modif. 6 du 02.02.2010 (Modification Art. 5; entrée en vigueur au 01.05.2010)
+[^8]: Historique: Modif. 6 du 02.02.2010 (Modification Art. 6; entrée en vigueur au 01.05.2010)
+[^9]: Historique: Modif. 2 du 19.12.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
+[^10]: Historique: Modif. 2 du 19.12.2006 (Modification Al. 3; entrée en vigueur au 01.01.2007) / Modif. 3 du 27.03.2007 (Modification Al. 1-3; entrée en vigueur au 01.07.2007) / Modif. 7 du 19.03.2013 (Modification Al. 1-3; entrée en vigueur au 19.03.2013; Introduction Al. 4; entrée en vigueur au 19.03.2013)
+[^11]: Historique: Modif. 3 du 27.03.2007 (Modification Al. 1-2; entrée en vigueur au 01.07.2007) / Modif. 6 du 02.02.2010 (Modification Al. 1,2; entrée en vigueur au 01.05.2010; Introduction Al. 3-5; entrée en vigueur au 01.05.2010)
 [^12]: Historique: Modif. 3 du 27.03.2007 (Modification Al. 1-2; entrée en vigueur au 01.07.2007)
 [^13]: Historique: Modif. 3 du 27.03.2007 (Abrogation Art. 11; entrée en vigueur au 01.07.2007)
 [^14]: Historique: Modif. 6 du 02.02.2010 (Modification Al. 2-3; entrée en vigueur au 01.05.2010)
 [^15]: Historique: Modif. 3 du 27.03.2007 (Abrogation Art. 16; entrée en vigueur au 01.07.2007)
 [^16]: Historique: Modif. 3 du 27.03.2007 (Modification Al. 1 ch.1,ch.4; entrée en vigueur au 01.07.2007; Abrogation Al. 1 ch.2; entrée en vigueur au 01.07.2007)
-[^17]: Historique: Modif. 3 du 27.03.2007 (Modification Al. t,1; entrée en vigueur au 01.07.2007) / Modif. 7 du 19.03.2013 (Introduction Art. 1, Al. 1bis; entrée en vigueur au 19.03.2013; Introduction Art. 8, Al. 4; entrée en vigueur au 19.03.2013; Introduction Al. 5; entrée en vigueur au 19.03.2013; Introduction Art. 21, Al. 3; entrée en vigueur au 19.03.2013)
+[^17]: Historique: Modif. 3 du 27.03.2007 (Modification Al. t,1; entrée en vigueur au 01.07.2007) / Modif. 7 du 19.03.2013 (Introduction Al. 5; entrée en vigueur au 19.03.2013)
 [^18]: Historique: Modif. 3 du 27.03.2007 (Modification Al. 1; entrée en vigueur au 01.07.2007)
 [^19]: Historique: Modif. 3 du 27.03.2007 (Modification Art. 20; entrée en vigueur au 01.07.2007) / Modif. 6 du 02.02.2010 (Introduction Al. 3; entrée en vigueur au 01.05.2010)
-[^20]: Historique: Modif. 3 du 27.03.2007 (Modification Al. 1 ch. 1-3; entrée en vigueur au 01.07.2007; Abrogation Al. 1 ch.4; entrée en vigueur au 01.07.2007; Introduction Al. 1 ch. 5-6; entrée en vigueur au 01.07.2007) / Modif. 6 du 02.02.2010 (Modification Art. 21; entrée en vigueur au 01.05.2010) / Modif. 7 du 19.03.2013 (Introduction Art. 1, Al. 1bis; entrée en vigueur au 19.03.2013; Introduction Art. 8, Al. 4; entrée en vigueur au 19.03.2013; Introduction Art. 18, Al. 5; entrée en vigueur au 19.03.2013; Modification Al. 2; entrée en vigueur au 19.03.2013; Introduction Al. 3; entrée en vigueur au 19.03.2013)
+[^20]: Historique: Modif. 3 du 27.03.2007 (Modification Al. 1 ch. 1-3; entrée en vigueur au 01.07.2007; Abrogation Al. 1 ch.4; entrée en vigueur au 01.07.2007; Introduction Al. 1 ch. 5-6; entrée en vigueur au 01.07.2007) / Modif. 6 du 02.02.2010 (Modification Art. 21; entrée en vigueur au 01.05.2010) / Modif. 7 du 19.03.2013 (Modification Al. 2; entrée en vigueur au 19.03.2013; Introduction Al. 3; entrée en vigueur au 19.03.2013)
 [^21]: Historique: Modif. 3 du 27.03.2007 (Modification Al. 1,3; entrée en vigueur au 01.07.2007) / Modif. 4 du 06.05.2008 (Modification Al. 3; entrée en vigueur au 01.01.2009) / Modif. 6 du 02.02.2010 (Modification Al. 1; entrée en vigueur au 01.05.2010)
 [^22]: Historique: Modif. 6 du 02.02.2010 (Introduction Art. 22a; entrée en vigueur au 01.05.2010)
 [^23]: Historique: Modif. 1 du 03.05.2005 (Introduction Al. 4; entrée en vigueur au 01.07.2005) / Modif. 3 du 27.03.2007 (Abrogation Al. 2; entrée en vigueur au 01.07.2007; Modification Al. 4; entrée en vigueur au 01.07.2007)
