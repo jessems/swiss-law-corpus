@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "431.02"
 title: "LOI d'application de la loi fédérale du 23 juin 2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes"
 lang: "fr"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/135669/fr"
+version: "2013-03-19"
+source: "https://www.lexfind.ch/tolv/135673/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24237"
 format: "pdf"
 ---
 
-Adopté le 02.02.2010, entrée en vigueur le 01.05.2010 - Etat au 01.05.2010 (en vigueur)
+Adopté le 02.02.2010, entrée en vigueur le 01.05.2010 - Etat au 19.03.2013 (en vigueur)
 
 LOI
 431.02
@@ -86,6 +86,11 @@ Livraison des données
 1
 Le Service livre les données du registre cantonal des personnes à l'Office fédéral de la statistique (ci-après : OFS) dans les
 délais et selon les modalités prévus par le droit fédéral.
+
+431.02
+
+L. d'applic harmonisation des registres
+
 2
 
 Il les livre au service cantonal en charge de la statistique Aà l'exception des noms et prénoms des personnes figurant dans
@@ -94,30 +99,29 @@ le registre.
 
 Le service cantonal en charge de la statistique peut utiliser les données reçues à des fins statistiques.
 
-431.02
-
-L. d'applic harmonisation des registres
-
 Art. 6
-Accès aux données
+Accès aux données1
 1
 Sous réserve de dispositions contraires de la présente loi, tous les services de l'Etat ont, dans l'exercice de leurs tâches
 légales, accès aux données du registre cantonal des personnes, sous réserve :
 –
+–
 
-des données mentionnées aux articles 4, alinéa 1, lettres e), h) et m) et 9, alinéa 1, lettres c) à e) de la loi sur le
-contrôle des habitants A ;
-– des données relatives à la détention dans un établissement pénitentiaire.
+des données mentionnées aux articles 4, alinéa 1 lettres e) et h) et 9, alinéa 1, lettres c) à e) de la loi sur le
+contrôle des habitantsA ;
+des données relatives à la détention dans un établissement pénitentiaire.
+
 2
-Le service en charge de l'information sur le territoire B a accès aux données mentionnées à l'article 9, alinéa 1 lettres c) et
+
+Le service en charge de l'information sur le territoire Ba accès aux données mentionnées à l'article 9, alinéa 1 lettres c) et
 d) de la loi sur le contrôle des habitants.
 3
 
-Le service en charge des droits politiques C a accès aux données mentionnées à l'article 9, alinéa 1 lettre e) de la loi sur le
+Le service en charge des droits politiques Ca accès aux données mentionnées à l'article 9, alinéa 1 lettre e) de la loi sur le
 contrôle des habitants.
 4
 
-Le service en charge du recouvrement des sanctions judiciaires et des frais pénaux D a accès aux données relatives à la
+Le service en charge du recouvrement des sanctions judiciaires et des frais pénaux Da accès aux données relatives à la
 détention dans un établissement pénitentiaire.
 5
 
@@ -125,7 +129,7 @@ Les administrations communales ont les accès prévus à l'alinéa 1er. Elles on
 concernant leurs communes.
 6
 
-L'Administration cantonale des impôts et le service en charge de la population E ont accès à toutes les données.
+L'Administration cantonale des impôts et le service en charge de la population Eont accès à toutes les données.
 
 7
 
@@ -147,21 +151,25 @@ Certification
 L'application informatique cantonale est certifiée par l'OFS.
 2
 
-Les communes utilisent un logiciel certifié par le service en charge de l'informatique cantonale A et le tiennent à jour.
+Les communes utilisent un logiciel certifié par le service en charge de l'informatique cantonale Aet le tiennent à jour.
 
 Chapitre V
 
 Numéro d'assuré AVS
 
 Art. 9
-Communication au sein du canton
+Utilisation et communication au sein du canton
 1
-Les services qui tiennent les registres peuvent communiquer le numéro d'assuré aux services et institutions qui sont
-autorisés en vertu de lois fédérales ou cantonales à utiliser systématiquement le numéro d'assuré pour accomplir leurs
-tâches légales.
+Les services de l'administration cantonale et des administrations communales qui tiennent des registres peuvent utiliser le
+numéro d'assuré, dans l'accomplissement de leurs tâches légales, pour identifier de manière univoque les personnes
+physiques qu'ils contiennent.
 2
 
-Ces communications peuvent donner lieu à la perception d'un émolument.
+La demande, motivée, est adressée au Service, qui transmet les données nécessaires à la Caisse centrale de compensation
+AVS pour l'enregistrement sur la liste des entités utilisant le numéro d'assuré.
+3
+
+Les communications du numéro d'assuré peuvent donner lieu à un émolument d'un montant de 30 francs au maximum.
 
 Chapitre VI
 
@@ -176,6 +184,10 @@ des bâtiments (art. 8, al. 3 LHR A- art. 12f LRF B).
 2
 
 Dans ce cas, les propriétaires ou leurs mandataires indiquent ce numéro sur le contrat de bail.
+
+431.02
+
+Statistiques
 
 Chapitre VII
 
@@ -200,11 +212,6 @@ Apurement du registre cantonal des bâtiments
 Jusqu'au 31 décembre 2012, les services industriels, les régies immobilières ou tout autre prestataire de services tenant des
 registres sont tenus de mettre gratuitement à la disposition des communes les données dont elles ont besoin pour procéder à
 l'apurement du registre cantonal des bâtiments selon les directives de l'OFS.
-
-Statistiques
-
-431.02
-
 Art. 13
 Numéro de logement
 1
@@ -221,16 +228,19 @@ Art. 15
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1,
 lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-431.02
+en vigueur
+Etat au 19.03.2013
 
 Tableau des modifications ( LVLHR )
 
-en vigueur
-Etat au 01.05.2010
+431.02
 
 Loi d'application de la loi fédérale du 23 juin 2006 sur
 l'harmonisation des registres des habitants et d'autres registres
 officiels de personnes (LVLHR)
+
+431.02-01
+
 du 02.02.2010
 
 (RA/FAO 19.02.2010)
@@ -238,6 +248,44 @@ du 02.02.2010
 ev le 01.05.2010
 
 (RA/FAO 16.04.2010)
+
+modif. en
+
+(RA/FAO 05.04.2013)
+
+ev le 19.03.2013
+
+(RA/FAO 04.06.2013)
+
+bloc le 19.03.2013
+Actes liés
+Art.
+6
+
+Alinéa(s)
+1
+
+9
+9
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+t,1-2
+
+Modification
+
+historique
+
+3
+
+Introduction
+
+historique
 
 Tableau des commentaires (LVLHR)
 
@@ -250,6 +298,7 @@ lien vers acte en vigueur
 Loi d'application de la loi fédérale du 23 juin 2006 sur l'harmonisation des
 registres des habitants et d'autres registres officiels de personnes (LVLHR)
 du 02.02.2010
+
 Préambule
 Comm. A : Loi fédérale du 23.06.2006 sur l'harmonisation des registres des habitants et d'autre registres
 officiels de personnes (RS 431.02)
@@ -289,10 +338,11 @@ Art. 6
 lien vers article
 
 Comm. A : Loi du 09.05.1983 sur le contrôle des habitants (RSV 142.01)
-Comm. B : Actuellement Département des infrastructures, Service de l’information sur le territoire
+Comm. B : Actuellement Département des infrastructures et des ressources humaines, Service de
+l’information sur le territoire
 Comm. C : Service des communes et des relations institutionnelles
 Comm. D : Actuellement Service juridique et législatif
-Comm. E : Actuellement Service de la population
+Comm. E :
 
 Art. 8
 
