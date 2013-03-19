@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/179971/fr"
+version: "2013-03-20"
+source: "https://www.lexfind.ch/tolv/179972/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
@@ -251,8 +251,9 @@ système de vidéosurveillance.
 4 La police cantonale peut être autorisée à accéder à tous les systèmes de vidéosurveillance des institutions publiques, que ceux-ci filment ou non le domaine public.
 Inventaire
 
-5 La police cantonale tient et met à jour un inventaire et une cartographie des systèmes de vidéosurveillance installés par les institutions de droit public dont le champ de surveillance
-porte sur le domaine public.
+5 La police cantonale tient et met à jour un inventaire et une cartographie des systèmes de vidéosurveillance installés par les institutions publiques dont le champ de surveillance porte
+sur le domaine public. Les institutions publiques sont tenues d'annoncer à la police cantonale tout système de vidéosurveillance dont le champ de surveillance porte sur le domaine
+public.(2)
 6 Outre les zones placées sous vidéosurveillance , l'inventaire mentionne pour chaque dispositif répertorié :
 a) la finalité de la vidéosurveillance;
 b) l'enregistrement ou non des images et sa durée de conservation;
@@ -260,8 +261,8 @@ c) le type de visionnement qu'implique le dispositif (en direct ou en différé)
 d) le cercle et le statut des personnes autorisées à visionner les images.
 Etablissements scolaires
 
-7 Une institution publique exploitant une installation de vidéosurveillance destinée à la protection du patrimoine administratif ne peut filmer un établissement scolaire ou ses abords
-immédiats durant les heures des activités scolaires et parascolaires, sauf autorisation expresse contraire du département de l’instruction publique, de la culture et du sport.
+7 Une institution publique exploitant un système de vidéosurveillance ne peut filmer un établissement scolaire ou ses abords immédiats durant les heures des activités scolaires et
+parascolaires, sauf autorisation expresse contraire du département de l'instruction publique, de la culture et du sport.(2)
 Surveillance du trafic routier
 
 8 Les caméras affectées à la vidéosurveillance du trafic routier n’enregistrent pas les images en continu mais peuvent procéder à des enregistrements ponctuels, aux fins d’analyses et
@@ -280,8 +281,8 @@ Statistiques
 
 10 Toute institution publique exploitant un système de vidéosurveillance est tenue de tenir des statistiques, mises à jour semestriellement, sur le nombre d’atteintes aux personnes, y
 compris à son personnel propre, ou aux biens dont elle est la victime.
-11 La République et canton de Genève est considérée comme une seule et unique institution publique aux fins de l’application de l’alinéa 1; la police cantonale tient les statistiques
-visées par cette disposition, qui portent également sur les atteintes à des tiers.
+11 La République et canton de Genève est considérée comme une seule et unique institution publique aux fins de l’application de l’alinéa 10; la police cantonale tient les statistiques
+visées par cette disposition, qui portent également sur les atteintes à des tiers.(2)
 12 En ce qui concerne les caméras affectées à la vidéosurveillance du trafic routier, le département chargé de la surveillance du trafic tient une statistique séparée de ce mode
 d’utilisation.
 Art. 17 Fichiers
@@ -311,9 +312,9 @@ d’actualiser la liste de ceux-ci; une déclaration subséquente ou parallèle 
 5 La compétence de mettre à jour et de dresser le catalogue des fichiers incombant au préposé cantonal en vertu de l’article 43, alinéa 1, de la loi doit être exercée au moyen des
 ressources budgétaires propres allouées en vertu de la loi.
 6 Cette compétence n’implique pas le pouvoir de donner des instructions ou d’impartir des délais aux membres des institutions, y compris les responsables LIPAD chargés de
+
 l’annonce des fichiers, ou de réquisitionner tout ou partie des moyens de celles-ci.
 7 Le catalogue des fichiers ne constitue qu’une source d’information générique pour le public; aucune requête individuelle d’accès à un document ou requête de communication de
-
 données personnelles ne peut survenir au travers de celui-ci. Le catalogue doit indiquer les coordonnées d’une personne de contact désignée par l’institution pour répondre à des
 requêtes individuelles au regard de chaque fichier dont la déclaration s’impose en vertu de la loi.
 Art. 19 Annonces liées à des fichiers (art. 51 de la loi)
@@ -413,8 +414,8 @@ b) le règlement relatif aux taxes perçues par l'office cantonal de la populati
 Art. 26 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 Art. 27 Dispositions transitoires
-1 Les départements disposent d’un délai de 6 mois pour la mise en œuvre des articles 3, alinéas 3 à 5, 4, alinéas 1 et 2, 5, 12, 13, alinéa 3, 14, alinéa 3, du présent règlement.
 
+1 Les départements disposent d’un délai de 6 mois pour la mise en œuvre des articles 3, alinéas 3 à 5, 4, alinéas 1 et 2, 5, 12, 13, alinéa 3, 14, alinéa 3, du présent règlement.
 2 Les statistiques qui doivent être tenues en vertu de l’article 16, alinéas 10 à 12, ne portent que sur la période postérieure à l’entrée en vigueur du présent règlement.
 
 RSG
@@ -435,8 +436,11 @@ données personnelles
 29.12.2011
 
 03.09.2012
+13.03.2013
 
 03.09.2012
+20.03.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 16/1, 16/2)
+2. n.t. : 16/5, 16/7, 16/11
