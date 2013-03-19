@@ -4,8 +4,8 @@ sr: "0.822.725.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/327_327_327"
 title: "Übereinkommen Nr. 150 vom 26. Juni 1978 über die Arbeitsverwaltung: Rolle, Aufgaben, Aufbau"
 lang: "de"
-version: "2007-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20070905/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20070905-de-pdf-a.pdf"
+version: "2013-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20130320/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20130320-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 16. Dezember 19802
 Schweizerische Ratifikationsurkunde hinterlegt am 3. März 1981
 In Kraft getreten für die Schweiz am 3. März 1982
 
-(Stand am 17. August 2008)
+(Stand am 20. März 2013)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -126,7 +126,8 @@ Gesetzgebung.
 Arbeitsnormen insbesondere
 a)
 
-an der Vorbereitung, Durchführung, Koordinierung, Überwachung und Überprüfung der innerstaatlichen Beschäftigungspolitik gemäss der innerstaatlichen Gesetzgebung und Praxis mitzuwirken;
+an der Vorbereitung, Durchführung, Koordinierung, Überwachung und
+Überprüfung der innerstaatlichen Beschäftigungspolitik gemäss der innerstaatlichen Gesetzgebung und Praxis mitzuwirken;
 
 b)
 
@@ -138,9 +139,9 @@ c)
 
 den Arbeitgebern und Arbeitnehmern sowie deren Verbänden, soweit es mit
 der innerstaatlichen Gesetzgebung oder Praxis vereinbar ist, ihre Dienste zur
-Verfügung zu stellen, um eine wirksame Beratung und Zusammenarbeit zwischen den öffentlichen Stellen und den Verbänden der Arbeitgeber und der
-Arbeitnehmer sowie zwischen diesen Verbänden auf nationaler, regionaler
-und lokaler Ebene sowie in den verschiedenen Sektoren der Wirtschaft zu
+Verfügung zu stellen, um eine wirksame Beratung und Zusammenarbeit
+zwischen den öffentlichen Stellen und den Verbänden der Arbeitgeber und
+der Arbeitnehmer sowie zwischen diesen Verbänden auf nationaler, regionaler und lokaler Ebene sowie in den verschiedenen Sektoren der Wirtschaft zu
 fördern;
 
 d)
@@ -189,10 +190,6 @@ andere vergleichbare Stelle über die Mittel verfügen, um feststellen zu könne
 halbstaatliche Stellen, die für bestimmte Tätigkeiten der Arbeitsverwaltung zuständig sind, und regionale oder lokale Stellen, denen solche Tätigkeiten übertragen
 worden sind, im Einklang mit der innerstaatlichen Gesetzgebung handeln und die
 ihnen gesetzten Ziele beachten.
-Art. 10
-1. Das Personal des Systems der Arbeitsverwaltung muss sich aus Personen zusammensetzen, die für die ihnen übertragenen Tätigkeiten ausreichend qualifiziert
-sind, Zugang zu der dafür erforderlichen Ausbildung haben und von unzulässigen
-äusseren Einflüssen unabhängig sind.
 
 4
 
@@ -200,6 +197,10 @@ Arbeitsverwaltung: Rolle, Aufgaben, Aufbau
 
 0.822.725.0
 
+Art. 10
+1. Das Personal des Systems der Arbeitsverwaltung muss sich aus Personen zusammensetzen, die für die ihnen übertragenen Tätigkeiten ausreichend qualifiziert
+sind, Zugang zu der dafür erforderlichen Ausbildung haben und von unzulässigen
+äusseren Einflüssen unabhängig sind.
 2. Dieses Personal hat über den Status, die materiellen Mittel und die Finanzmittel
 zu verfügen, die für die wirksame Erfüllung seiner Aufgaben erforderlich sind.
 Art. 11
@@ -277,12 +278,11 @@ SR 0.120
 
 Arbeitsverwaltung: Rolle, Aufgaben, Aufbau
 
-Geltungsbereich am 17. August 20088
+Geltungsbereich am 20. März 20138
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -294,6 +294,7 @@ Argentinien
 Armenien
 Australiena
 Belarus
+Belgien
 Belize
 Benin
 Burkina Faso
@@ -323,8 +324,6 @@ Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
 Kuba
-Lesotho
-Lettland
 
 5. Dezember 1991
 24. Juli
@@ -338,6 +337,8 @@ Lettland
 2005
 10. September 1985
 15. September 1993
+21. Oktober
+2011
 6. März
 2000
 11. Juni
@@ -391,10 +392,6 @@ Lettland
 1987
 8. Dezember 1997
 29. Dezember 1980
-14. Juni
-2001
-8. März
-1993
 
 5. Dezember 1992
 24. Juli
@@ -408,6 +405,8 @@ Lettland
 2006
 10. September 1986
 15. September 1994
+21. Oktober
+2012
 6. März
 2001
 11. Juni
@@ -461,15 +460,12 @@ Lettland
 1988
 8. Dezember 1998
 29. Dezember 1981
-14. Juni
-2002
-8. März
-1994
 
 8
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 1982 327, 1983 619, 1985 824, 1986 1193, 1987 1458, 1991 625, 2005 1773,
+2008 35 und 2013 971. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 7
 
@@ -480,15 +476,18 @@ Arbeitnehmerschutz
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Lesotho
+Lettland
 Libanon
 Liberia
 Luxemburg
 Malawi
+Mali
+Marokko
 Mauritius
 Mexiko
 Moldau
@@ -496,6 +495,7 @@ Namibia
 Niederlande
 Norwegen
 Portugal*
+Rumänien
 Russland
 Sambia
 San Marino
@@ -505,6 +505,7 @@ Seychellen
 Simbabwe
 Spanien
 Suriname
+Togo
 Trinidad und Tobago
 Tschechische Republik
 Tunesien
@@ -519,6 +520,10 @@ Insel Man
 St. Helena
 Zentralafrikanische Republik
 
+14. Juni
+2001
+8. März
+1993
 4. April
 2005
 2. Juni
@@ -526,6 +531,10 @@ Zentralafrikanische Republik
 21. März
 2001
 19. November 1999
+23. Januar
+2008
+3. April
+2009
 5. April
 2004
 10. Februar
@@ -539,6 +548,7 @@ Zentralafrikanische Republik
 1980
 9. Januar
 1981
+4. November 2008
 2. Juli
 1998
 19. August
@@ -555,6 +565,8 @@ Zentralafrikanische Republik
 3. März
 1982
 29. September 1981
+30. März
+2012
 17. August
 2007
 9. Oktober
@@ -581,6 +593,10 @@ Zentralafrikanische Republik
 5. Juni
 2006
 
+14. Juni
+2002
+8. März
+1994
 4. April
 2006
 2. Juni
@@ -588,6 +604,10 @@ Zentralafrikanische Republik
 21. März
 2002
 19. November 2000
+23. Januar
+2009
+3. April
+2010
 5. April
 2005
 10. Februar
@@ -601,6 +621,7 @@ Zentralafrikanische Republik
 1981
 9. Januar
 1982
+4. November 2009
 2. Juli
 1999
 19. August
@@ -617,6 +638,8 @@ Zentralafrikanische Republik
 3. März
 1983
 29. September 1982
+30. März
+2013
 17. August
 2008
 9. Oktober
@@ -652,8 +675,7 @@ Arbeitsverwaltung: Rolle, Aufgaben, Aufbau
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Zypern
 
