@@ -4,8 +4,8 @@ sr: "0.822.725.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/327_327_327"
 title: "Convenzione n. 150 del 26 giugno 1978 concernente l'amministrazione del lavoro: ruolo, funzioni e organizzazione"
 lang: "it"
-version: "2007-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20070905/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20070905-it-pdf-a.pdf"
+version: "2013-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20130320/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20130320-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 16 dicembre 19802
 Ratificata con strumenti depositati dalla Svizzera il 3 marzo 1981
 Entrata in vigore per la Svizzera il 3 marzo 1982
 
-(Stato 17 agosto 2007)
+(Stato 20 marzo 2013)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 Convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale
@@ -42,9 +42,7 @@ e raccomandazioni internazionali del lavoro esistenti che garantiscono la libert
 diritti sindacali e d’associazione nonché di contrattazione collettiva – particolarmente la convenzione sulla libertà sindacale e la protezione del diritto sindacale, 19485, e
 la convenzione sul diritto d’organizzazione e di negoziato collettivo, 19496 – e che
 vietano qualsiasi ingerenza da parte delle autorità pubbliche, volte a limitare questi
-diritti o a impedirne l’esercizio legale; considerando segnatamente che le organizzazioni dei datori di lavoro e dei lavoratori svolgono un ruolo essenziale nel perseguimento degli obiettivi del progresso economico, sociale e culturale;
-
-RU 1982 327; FF 1980 II 433
+diritti o a impedirne l’esercizio legale; considerando segnatamente che le organizzaRU 1982 327; FF 1980 II 433
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
@@ -65,6 +63,7 @@ RS 0.822.719.9
 
 Tutela dei lavoratori
 
+zioni dei datori di lavoro e dei lavoratori svolgono un ruolo essenziale nel perseguimento degli obiettivi del progresso economico, sociale e culturale;
 Avendo deciso d’adottare talune proposte relative all’amministrazione del lavoro:
 ruolo, funzioni e organizzazione, tema che si configura come quarto punto
 dell’ordine del giorno della sessione;
@@ -102,15 +101,16 @@ Ciascun Membro ratificante la presente convenzione dovrà, conformemente alle
 condizioni nazionali, fare in modo che un sistema d’amministrazione del lavoro
 venga organizzato e funzioni efficacemente sul suo territorio, e che i compiti e le
 responsabilità assegnatigli risultino opportunamente coordinati.
-Art. 5
-1. Ciascun Membro ratificante la presente convenzione dovrà adottare disposizioni
-adeguate alle condizioni nazionali onde assicurare, Del quadro del sistema d’amministrazione del lavoro, la consultazione, la cooperazione e la negoziazione tra le
+
 2
 
 Amministrazione del lavoro: ruolo, funzione e organizzazione
 
 0.822.725.0
 
+Art. 5
+1. Ciascun Membro ratificante la presente convenzione dovrà adottare disposizioni
+adeguate alle condizioni nazionali onde assicurare, Del quadro del sistema d’amministrazione del lavoro, la consultazione, la cooperazione e la negoziazione tra le
 autorità pubbliche e le organizzazioni dei datori di lavoro e dei lavoratori più rappresentative, o – occorrendo – i rappresentanti dei datori di lavoro e dei lavoratori.
 2. Nella misura compatibile con la legislazione e la prassi nazionali, dette disposizioni dovranno essere prese a livello nazionale, regionale e locale nonché nei diversi
 settori economici.
@@ -155,17 +155,19 @@ ciascun Membro ratificante la presente convenzione dovrà incoraggiare l’esten
 occorrendo progressiva, delle funzioni del sistema d’amministrazione del lavoro in
 modo da includervi le attività da esercitarsi in collaborazione con gli altri enti
 competenti e che concerneranno le condizioni di lavoro e di vita professionale delle
+3
+
+0.822.725.0
+
+Tutela dei lavoratori
+
 categorie di lavoratori i quali, secondo la legge, non risultano salariati, segnatamente:
 a)
 
 i fittavoli che non impiegano manodopera esterna, i mezzadri e le categorie
 analoghe di lavoratori agricoli;
-3
 
-0.822.725.0
 b)
-
-Tutela dei lavoratori
 
 i lavoratori indipendenti che non impiegano manodopera esterna, occupati
 nel settore non strutturato come inteso nella prassi nazionale;
@@ -200,9 +202,6 @@ generale dell’Ufficio internazionale del Lavoro e registrate dal medesimo.
 Art. 12
 1. La presente convenzione vincolerà solamente i Membri dell’Organizzazione
 internazionale del Lavoro la cui ratificazione sarà stata registrata dal Direttore generale.
-2. Essa entrerà in vigore dodici mesi dopo che le ratificazioni di due Membri saranno state registrate dal Direttore generale.
-3. Successivamente, la convenzione entrerà in vigore per ogni Membro dodici mesi
-dopo la data di registrazione della sua ratificazione.
 
 4
 
@@ -210,6 +209,9 @@ Amministrazione del lavoro: ruolo, funzione e organizzazione
 
 0.822.725.0
 
+2. Essa entrerà in vigore dodici mesi dopo che le ratificazioni di due Membri saranno state registrate dal Direttore generale.
+3. Successivamente, la convenzione entrerà in vigore per ogni Membro dodici mesi
+dopo la data di registrazione della sua ratificazione.
 Art. 13
 1. Ciascun Membro ratificante la presente convenzione può disdirla allo scadere di
 un periodo di dieci anni, dopo la sua iniziale messa in vigore, mediante un atto
@@ -237,24 +239,26 @@ internazionale del Lavoro sottoporrà alla Conferenza generale un rapporto
 sull’applicazione della presente convenzione ed esaminerà l’opportunità d’iscrivere,
 nell’ordine del giorno della Conferenza, la questione della sua revisione totale o
 parziale.
-Art. 17
-l. Ove la Conferenza adottasse una nuova convenzione con revisione totale o parziale della presente, e a meno che la nuova convenzione non disponga altrimenti:
-a)
 
 7
-
-la ratificazione, da parte di un Membro, della nuova convenzione sulla revisione comporterà, di pieno diritto, nonostante l’articolo 13 qui innanzi, la
-disdetta immediata della presente convenzione, purché la nuova convenzione
-già sia entrata in vigore;
 
 RS 0.120
 
 5
 
 0.822.725.0
-b)
 
 Tutela dei lavoratori
+
+Art. 17
+l. Ove la Conferenza adottasse una nuova convenzione con revisione totale o parziale della presente, e a meno che la nuova convenzione non disponga altrimenti:
+a)
+
+la ratificazione, da parte di un Membro, della nuova convenzione sulla revisione comporterà, di pieno diritto, nonostante l’articolo 13 qui innanzi, la
+disdetta immediata della presente convenzione, purché la nuova convenzione
+già sia entrata in vigore;
+
+b)
 
 a decorrere dalla data dell’entrata in vigore della nuova convenzione, la presente cesserebbe d’essere aperta alla ratificazione dei Membri.
 
@@ -268,7 +272,7 @@ Amministrazione del lavoro: ruolo, funzione e organizzazione
 
 0.822.725.0
 
-Campo d'applicazione il 17 agosto 20088
+Campo d’applicazione il 20 marzo 20138
 Stati partecipanti
 
 Ratifica
@@ -282,6 +286,7 @@ Argentina
 Armenia
 Australiaa
 Belarus
+Belgio
 Belize
 Benin
 Burkina Faso
@@ -316,6 +321,7 @@ Grecia
 18 maggio
 10 settembre
 15 settembre
+21 ottobre
 6 marzo
 11 giugno
 3 aprile
@@ -354,6 +360,7 @@ Entrata in vigore
 2005
 1985
 1993
+2011
 2000
 2001
 1980
@@ -388,6 +395,7 @@ Entrata in vigore
 18 maggio
 10 settembre
 15 settembre
+21 ottobre
 6 marzo
 11 giugno
 3 aprile
@@ -422,6 +430,7 @@ Entrata in vigore
 2006
 1986
 1994
+2012
 2001
 2002
 1981
@@ -449,8 +458,10 @@ Entrata in vigore
 2004
 1986
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+RU 1982 327, 1983 619, 1985 824, 1986 1193, 1987 1458, 1991 625, 2005 1773, 2008 35
+e 2013 971.
+Una versione aggiornata del campo d'applicazione è pubblicata sul sito Internet del DFAE
+(www.dfae.admin.ch/trattati).
 
 7
 
@@ -476,19 +487,22 @@ Libano
 Liberia
 Lussemburgo
 Malawi
+Mali
+Marocco
 Maurizio
 Messico
 Moldova
 Namibia
 Norvegia
 Paesi Bassi
-Portogallo
-Regno Unito
+Portogallo*
+Regno Unito*
 Gibilterra
 Guernesey
 Isola di Man
 Sant'Elena
 Rep. Centrafricana
+Romania
 Russia
 San Marino
 Seicelle
@@ -497,6 +511,7 @@ Stati Uniti
 Suriname
 Svezia
 Svizzera
+Togo
 Trinidad e Tobago
 Tunisia
 Ucraina
@@ -515,6 +530,8 @@ Venezuela
 2 giugno
 21 marzo
 19 novembre
+23 gennaio
+3 aprile
 5 aprile
 10 febbraio
 10 novembre
@@ -528,6 +545,7 @@ Venezuela
 12 maggio
 11 agosto
 5 giugno
+4 novembre
 2 luglio
 19 aprile
 23 novembre
@@ -536,6 +554,7 @@ Venezuela
 29 settembre
 11 giugno
 3 marzo
+30 marzo
 17 agosto
 23 maggio
 10 novembre
@@ -558,6 +577,8 @@ Entrata in vigore
 2003
 2001
 1999
+2008
+2009
 2004
 1982
 2006
@@ -571,6 +592,7 @@ Entrata in vigore
 1981
 1980
 2006
+2008
 1998
 1988
 1999
@@ -579,6 +601,7 @@ Entrata in vigore
 1981
 1979
 1981
+2012
 2007
 1988
 2004
@@ -597,6 +620,8 @@ Entrata in vigore
 2 giugno
 21 marzo
 19 novembre
+23 gennaio
+3 aprile
 5 aprile
 10 febbraio
 10 novembre
@@ -610,6 +635,7 @@ Entrata in vigore
 12 maggio
 11 agosto
 5 giugno
+4 novembre
 2 luglio
 19 aprile
 23 novembre
@@ -618,6 +644,7 @@ Entrata in vigore
 29 settembre
 11 ottobre
 3 marzo
+30 marzo
 17 agosto
 23 maggio
 10 novembre
@@ -636,6 +663,8 @@ Entrata in vigore
 2004
 2002
 2000
+2009
+2010
 2005
 1983
 2007
@@ -649,6 +678,7 @@ Entrata in vigore
 1981
 1980
 2007
+2009
 1999
 1989
 2000
@@ -657,6 +687,7 @@ Entrata in vigore
 1982
 1980
 1982
+2013
 2008
 1989
 2005
@@ -677,6 +708,8 @@ Zimbabwe
 19 agosto
 27 agosto
 
+*
+
 a
 b
 c
@@ -696,6 +729,11 @@ Entrata in vigore
 1981
 1999
 
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
+consultare sul sito Internet dell’Organizzazione internazionale del lavoro:
+www.ilo.org/ilolex/french/convdisp1.htm od ottenere presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 La Conv. non vale per l'Isola Norfolk.
 Applicable con modifica.
 Dal 30 mar. 1981 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una

@@ -4,8 +4,8 @@ sr: "0.822.725.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/327_327_327"
 title: "Convention n<sup>o</sup> 150 du 26 juin 1978 concernant l'administration du travail: rôle, fonctions et organisation"
 lang: "fr"
-version: "2007-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20070905/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20070905-fr-pdf-a.pdf"
+version: "2013-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20130320/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20130320-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,24 +21,24 @@ Approuvée par l’Assemblée fédérale le 16 décembre 19801
 Instrument de ratification déposé par la Suisse le 3 mars 1981
 Entrée en vigueur pour la Suisse le 3 mars 1982
 
-(Etat le 17 août 2008)
+(Etat le 20 mars 2013)
 
 La Conférence générale de l’Organisation internationale du Travail,
-Convoquée à Genève par le Conseil d’administration du Bureau international du
+convoquée à Genève par le Conseil d’administration du Bureau international du
 Travail, et s’y étant réunie le 7 juin 1978, en sa soixante-quatrième session;
-Rappelant les termes des conventions et recommandations internationales du travail
+rappelant les termes des conventions et recommandations internationales du travail
 existantes – notamment de la convention sur l’inspection du travail, 19472, de la
 convention sur l’inspection du travail (agriculture), 1969, et de la convention sur le
 service de l’emploi, 19483 – qui demandent la mise en œuvre de certaines activités
 particulières relevant de l’administration du travail;
-Considérant qu’il est souhaitable d’adopter des instruments formulant des directives
+considérant qu’il est souhaitable d’adopter des instruments formulant des directives
 relatives au système d’administration du travail dans son ensemble;
-Rappelant les termes de la convention sur la politique de l’emploi, 1964, et de la
+rappelant les termes de la convention sur la politique de l’emploi, 1964, et de la
 convention sur la mise en valeur des ressources humaines, 1975; rappelant aussi
 l’objectif du plein emploi convenablement rémunéré, et convaincue de la nécessité
 d’adopter une politique d’administration du travail qui soit de nature à permettre la
 poursuite de cet objectif et à donner effet aux buts desdites conventions;
-Reconnaissant la nécessité de respecter pleinement l’autonomie des organisations
+reconnaissant la nécessité de respecter pleinement l’autonomie des organisations
 d’employeurs et de travailleurs; rappelant à cet égard les termes des conventions et
 recommandations internationales du travail existantes qui garantissent la liberté et
 les droits syndicaux et d’organisation et de négociation collective – particulièrement
@@ -65,10 +65,10 @@ RS 0.822.719.9
 
 Protection des travailleurs
 
-Après avoir décidé d’adopter certaines propositions relatives à l’administration du
+après avoir décidé d’adopter certaines propositions relatives à l’administration du
 travail: rôle, fonctions et organisation, question qui constitue le quatrième point à
 l’ordre du jour de la session;
-Après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
+après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
 adopte, ce vingt-sixième jour de juin mil neuf cent soixante-dix-huit, la convention
 ci-après, qui sera dénommée Convention sur l’administration du travail, 1978:
 Art. 1
@@ -285,7 +285,7 @@ foi.
 
 Administration du travail: rôle, fonctions et organisation
 
-Champ d’application le 17 août 20087
+Champ d’application le 20 mars 20137
 Etats parties
 
 Ratification
@@ -300,6 +300,7 @@ Argentine
 Arménie
 Australie a
 Bélarus
+Belgique
 Belize
 Bénin
 Burkina Faso
@@ -325,12 +326,6 @@ Ghana
 Grèce
 Guinée
 Guyana
-Iraq
-Israël
-Italie
-Jamaïque
-Jordanie
-Kirghizistan
 
 24 juillet
 26 janvier
@@ -340,6 +335,7 @@ Kirghizistan
 18 mai
 10 septembre
 15 septembre
+21 octobre
 6 mars
 11 juin
 3 avril
@@ -365,12 +361,6 @@ Kirghizistan
 31 juillet
 8 juin
 10 janvier
-10 juillet
-7 décembre
-28 février
-4 juin
-10 juillet
-22 décembre
 
 7
 
@@ -384,6 +374,7 @@ Entrée en vigueur
 2005
 1985
 1993
+2011
 2000
 2001
 1980
@@ -409,12 +400,6 @@ Entrée en vigueur
 1985
 1982
 1983 S
-1980
-1979
-1985
-1984
-2003
-2003
 
 24 juillet
 26 janvier
@@ -424,6 +409,7 @@ Entrée en vigueur
 18 mai
 10 septembre
 15 septembre
+21 octobre
 6 mars
 11 juin
 3 avril
@@ -449,12 +435,6 @@ Entrée en vigueur
 31 juillet
 8 juin
 10 janvier
-10 juillet
-7 décembre
-28 février
-4 juin
-10 juillet
-22 décembre
 
 2003
 1985
@@ -464,6 +444,7 @@ Entrée en vigueur
 2006
 1986
 1994
+2012
 2001
 2002
 1981
@@ -489,15 +470,11 @@ Entrée en vigueur
 1986
 1983
 1983
-1981
-1980
-1986
-1985
-2004
-2004
 
+RO 1982 327, 1983 619, 1985 824, 1986 1193, 1987 1458, 1991 625, 2005 1773,
+2008 35, 2013 971.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/traites).
 
 7
 
@@ -511,12 +488,20 @@ Ratification
 Déclaration de
 succession (S)
 
+Iraq
+Israël
+Italie
+Jamaïque
+Jordanie
+Kirghizistan
 Lesotho
 Lettonie
 Liban
 Libéria
 Luxembourg
 Malawi
+Mali
+Maroc
 Maurice
 Mexique
 Moldova
@@ -527,6 +512,7 @@ Portugal*
 République centrafricaine
 République dominicaine
 République tchèque
+Roumanie
 Royaume-Uni*
 Gibraltar
 Guernesey
@@ -538,20 +524,27 @@ Seychelles
 Suède
 Suisse
 Suriname
+Togo
 Trinité-et-Tobago
 Tunisie
 Ukraine
 Uruguay
 Venezuela
-Zambie
-Zimbabwe
 
+10 juillet
+7 décembre
+28 février
+4 juin
+10 juillet
+22 décembre
 14 juin
 8 mars
 4 avril
 2 juin
 21 mars
 19 novembre
+23 janvier
+3 avril
 5 avril
 10 février
 10 novembre
@@ -562,6 +555,7 @@ Zimbabwe
 5 juin
 15 juin
 9 octobre
+4 novembre
 19 mars
 11 août
 12 mai
@@ -573,30 +567,31 @@ Zimbabwe
 11 juin
 3 mars
 29 septembre
+30 mars
 17 août
 23 mai
 10 novembre
 19 juin
 17 août
-19 août
-27 août
-
-*
-
-a
-b
-c
 
 8
 
 Entrée en vigueur
 
+1980
+1979
+1985
+1984
+2003
+2003
 2001
 1993
 2005
 2003
 2001
 1999
+2008
+2009
 2004
 1982
 2006
@@ -607,6 +602,7 @@ Entrée en vigueur
 2006
 1999
 2000
+2008
 1980
 1980
 1981
@@ -618,20 +614,27 @@ Entrée en vigueur
 1979
 1981
 1981
+2012
 2007
 1988
 2004
 1989
 1983
-1980
-1998
 
+10 juillet
+7 décembre
+28 février
+4 juin
+10 juillet
+22 décembre
 14 juin
 8 mars
 4 avril
 2 juin
 21 mars
 19 novembre
+23 janvier
+3 avril
 5 avril
 10 février
 10 novembre
@@ -642,6 +645,7 @@ Entrée en vigueur
 5 juin
 15 juin
 9 octobre
+4 novembre
 19 mars
 11 août
 12 mai
@@ -653,20 +657,27 @@ Entrée en vigueur
 11 octobre
 3 mars
 29 septembre
+30 mars
 17 août
 23 mai
 10 novembre
 19 juin
 17 août
-19 août
-27 août
 
+1981
+1980
+1986
+1985
+2004
+2004
 2002
 1994
 2006
 2004
 2002
 2000
+2009
+2010
 2005
 1983
 2007
@@ -677,6 +688,7 @@ Entrée en vigueur
 2007
 2000
 2001
+2009
 1981
 1980
 1981
@@ -688,11 +700,45 @@ Entrée en vigueur
 1980
 1982
 1982
+2013
 2008
 1989
 2005
 1990
 1984
+
+0.822.725.0
+
+Administration du travail: rôle, fonctions et organisation
+
+Etats parties
+
+Ratification
+Déclaration de
+succession (S)
+
+Zambie
+Zimbabwe
+
+19 août
+27 août
+
+*
+
+a
+b
+c
+
+d
+
+Entrée en vigueur
+
+1980
+1998
+
+19 août
+27 août
+
 1981
 1999
 
@@ -706,23 +752,7 @@ Applicable avec modification.
 Du 30 mars 1981 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
 déclaration d’extension territoriale du Royaume-Uni. Le 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est
-également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-
-Administration du travail: rôle, fonctions et organisation
-
-Etats parties
-
-d
-
-Ratification
-Déclaration de
-succession (S)
-
-0.822.725.0
-
-Entrée en vigueur
-
+populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
 Du 13 sept. 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une
 déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
 devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
