@@ -4,8 +4,8 @@ sr: "0.822.725.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279"
 title: "Convention n<sup>o</sup> 154 du 19 juin 1981 concernant la promotion de la négociation collective"
 lang: "fr"
-version: "2008-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20080708/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20080708-fr-pdf-a.pdf"
+version: "2013-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20130320/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20130320-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,27 +20,27 @@ Approuvée par l’Assemblée fédérale le 19 septembre 19831
 Instrument de ratification déposé par la Suisse le 16 novembre 1983
 Entrée en vigueur pour la Suisse le 16 novembre 1984
 
-(Etat le 8 juillet 2008)
+(Etat le 22 mars 2013)
 
 La Conférence générale de l’Organisation internationale du Travail,
-Convoquée à Genève par le Conseil d’administration du Bureau international du
+convoquée à Genève par le Conseil d’administration du Bureau international du
 Travail, et s’y étant réunie le 3 juin 1981, en sa soixante-septième session;
-Réaffirmant le passage de la Déclaration de Philadelphie, qui reconnaît «l’obligation
+réaffirmant le passage de la Déclaration de Philadelphie, qui reconnaît «l’obligation
 solennelle pour l’Organisation internationale du Travail de seconder la mise en
 œuvre, parmi les différentes nations du monde, de programmes propres à réaliser ...
 la reconnaissance effective du droit de négociation collective», et notant que ce
 principe est «pleinement applicable à tous les peuples du monde»;
-Tenant compte de l’importance capitale des normes internationales contenues dans
-la convention sur la liberté syndicale et la protection du droit syndical, 19482; la
+tenant compte de l’importance capitale des normes internationales contenues dans la
+convention sur la liberté syndicale et la protection du droit syndical, 19482; la
 convention sur le droit d’organisation et de négociation collective, 19493; la recommandation sur les conventions collectives, 1951; la recommandation sur la conciliation et l’arbitrage volontaires, 1951; la convention et la recommandation sur les
 relations de travail dans la fonction publique, 19784; ainsi que la convention et la
 recommandation sur l’administration du travail, 19785;
-Considérant qu’il est souhaitable de faire de plus grands efforts pour réaliser les buts
+considérant qu’il est souhaitable de faire de plus grands efforts pour réaliser les buts
 de ces normes et particulièrement les principes généraux contenus dans l’article 4 de
 la convention sur le droit d’organisation et de négociation collective, 1949, et le paragraphe 1 de la recommandation sur les conventions collectives, 1951;
-Considérant par conséquent que ces normes devraient être complétées par des mesures appropriées fondées sur lesdites normes et destinées à promouvoir la négociation
+considérant par conséquent que ces normes devraient être complétées par des mesures appropriées fondées sur lesdites normes et destinées à promouvoir la négociation
 collective libre et volontaire;
-Après avoir décidé d’adopter diverses propositions relatives à la promotion de la
+après avoir décidé d’adopter diverses propositions relatives à la promotion de la
 négociation collective, question qui constitue le quatrième point à l’ordre du jour de
 la session;
 
@@ -62,7 +62,7 @@ RS 0.822.725.0
 
 Protection des travailleurs
 
-Après avoir décidé que ces propositions prendraient la forme d’une convention
+après avoir décidé que ces propositions prendraient la forme d’une convention
 internationale,
 adopte, ce dix-neuvième jour de juin mil neuf cent quatre-vingt-un, la convention ciaprès, qui sera dénommée Convention sur la négociation collective, 1981:
 
@@ -135,7 +135,8 @@ que le développement de règles de procédure convenues entre les organisations
 d)
 
 que la négociation collective ne soit pas entravée par suite de l’inexistence
-de règles régissant son déroulement ou de l’insuffisance ou du caractère inapproprié de ces règles;
+de règles régissant son déroulement ou de l’insuffisance ou du caractère
+inapproprié de ces règles;
 
 e)
 
@@ -238,7 +239,13 @@ Art. 17
 Les versions française et anglaise du texte de la présente convention font également
 foi.
 
-Champ d'application le 8 juillet 20087
+6
+
+0.822.725.4
+
+Promotion de la négociation collective
+
+Champ d’application le 22 mars 20137
 Etats parties
 
 Ratification
@@ -251,6 +258,7 @@ Azerbaïdjan
 Bélarus
 Belgique
 Belize
+Bénin
 Brésil
 Chypre
 Colombie
@@ -263,6 +271,8 @@ Hongrie
 Kirghizistan
 Lettonie
 Lituanie
+Maroc
+Maurice
 Moldova
 Niger
 Norvège
@@ -270,13 +280,16 @@ Ouganda
 Ouzbékistan
 Pays-Bas
 Roumanie
+Russie
 Sainte-Lucie
 Saint-Marin
 Sao Tomé-et-Principe
+Slovaquie
 Slovénie
 Suède
 Suisse
 Suriname
+Tanzanie
 
 24 juillet
 16 septembre
@@ -286,6 +299,7 @@ Suriname
 8 septembre
 29 mars
 22 juin
+10 janvier
 10 juillet
 16 janvier
 8 décembre
@@ -298,6 +312,8 @@ Suriname
 22 décembre
 25 juillet
 26 septembre
+3 avril
+23 novembre
 14 février
 5 juin
 22 juin
@@ -305,17 +321,18 @@ Suriname
 15 décembre
 22 décembre
 15 décembre
+6 septembre
 6 décembre
 1er février
 4 mai
+17 septembre
 2 février
 11 août
 16 novembre
 5 juin
+14 août
 
 7
-
-6
 
 Entrée en vigueur
 
@@ -327,6 +344,7 @@ Entrée en vigueur
 1997
 1988
 1999
+2012
 1992
 1989
 2000
@@ -339,6 +357,8 @@ Entrée en vigueur
 2003
 1994
 1994
+2009
+2011
 1997
 1985
 1982
@@ -346,13 +366,16 @@ Entrée en vigueur
 1997
 1993
 1992
+2010
 2000
 1995
 2005
+2009
 2006
 1982
 1983
 1996
+1998
 
 24 juillet
 16 septembre
@@ -362,6 +385,7 @@ Entrée en vigueur
 8 septembre
 29 mars
 22 juin
+10 janvier
 10 juillet
 16 janvier
 8 décembre
@@ -374,6 +398,8 @@ Entrée en vigueur
 22 décembre
 25 juillet
 26 septembre
+3 avril
+23 décembre
 14 février
 5 juin
 11 août
@@ -381,13 +407,16 @@ Entrée en vigueur
 15 décembre
 22 décembre
 15 décembre
+6 septembre
 6 décembre
 1er février
 4 mai
+17 septembre
 2 février
 11 août
 16 novembre
 5 juin
+14 août
 
 2003
 2003
@@ -397,6 +426,7 @@ Entrée en vigueur
 1998
 1989
 2000
+2013
 1993
 1990
 2001
@@ -409,6 +439,8 @@ Entrée en vigueur
 2004
 1995
 1995
+2010
+2011
 1998
 1986
 1983
@@ -416,56 +448,51 @@ Entrée en vigueur
 1998
 1994
 1993
+2011
 2001
 1996
 2006
+2010
 2007
 1983
 1984
 1997
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-0.822.725.4
-
-Promotion de la négociation collective
-
-Etats parties
-
-Ratification
-
-Tanzanie
-Ukraine
-Uruguay
-Zambie
-
-14 août
-16 mai
-19 juin
-4 février
-
-Entrée en vigueur
-
-1998
-1994
-1989
-1986
-
-14 août
-16 mai
-19 juin
-4 février
-
 1999
-1995
-1990
-1987
+
+RO 1984 1279, 1987 1459, 1991 626, 2005 1777, 2008 4213, 2013 1089.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 7
 
 0.822.725.4
 
+Protection des travailleurs
+
+Etats parties
+
+Ratification
+
+Ukraine
+Uruguay
+Zambie
+
+16 mai
+19 juin
+4 février
+
 8
 
-Protection des travailleurs
+Entrée en vigueur
+
+1994
+1989
+1986
+
+16 mai
+19 juin
+4 février
+
+1995
+1990
+1987

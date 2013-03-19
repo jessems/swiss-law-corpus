@@ -4,8 +4,8 @@ sr: "0.822.725.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279"
 title: "Übereinkommen Nr. 154 vom 19. Juni 1981 über die Förderung der Kollektivverhandlungen"
 lang: "de"
-version: "2008-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20080708/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20080708-de-pdf-a.pdf"
+version: "2013-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20130320/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20130320-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 19. September 19832
 Schweizerische Ratifikationsurkunde hinterlegt am 16. November 1983
 In Kraft getreten für die Schweiz am 16. November 1984
 
-(Stand am 8. Juli 2008)
+(Stand am 20. März 2013)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -246,7 +246,6 @@ kann das vorliegende Übereinkommen von den Mitgliedern nicht mehr ratifiziert w
 2. Indessen bleibt das vorliegende Übereinkommen nach Form und Inhalt jedenfalls
 in Kraft für die Mitglieder, die dieses, aber nicht das neugefasste Übereinkommen
 ratifiziert haben.
-
 Art. 17
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 
@@ -256,7 +255,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Förderung von Kollektivverhandlungen
 
-Geltungsbereich am 8. Juli 20088
+Geltungsbereich am 20. März 20138
 Vertragsstaaten
 
 Ratifikation
@@ -271,6 +270,7 @@ Aserbaidschan
 Belarus
 Belgien
 Belize
+Benin
 Brasilien
 Finnland
 Gabun
@@ -280,16 +280,20 @@ Kirgisistan
 Kolumbien
 Lettland
 Litauen
+Marokko
+Mauritius
 Moldau
 Niederlande
 Niger
 Norwegen
 Rumänien
+Russland
 Sambia
 San Marino
 São Tomé und Príncipe
 Schweden
 Schweiz
+Slowakei
 Slowenien
 Spanien
 St. Lucia
@@ -298,9 +302,6 @@ Tansania
 Uganda
 Ukraine
 Ungarn
-Uruguay
-Usbekistan
-Zypern
 
 24. Juli
 2002
@@ -316,6 +317,8 @@ Zypern
 1988
 22. Juni
 1999
+10. Januar
+2012
 10. Juli
 1992
 9. Februar
@@ -329,6 +332,9 @@ Zypern
 25. Juli
 1994
 26. September 1994
+3. April
+2009
+23. November 2011
 14. Februar
 1997
 22. Dezember 1993
@@ -337,6 +343,7 @@ Zypern
 22. Juni
 1982
 15. Dezember 1992
+6. September 2010
 4. Februar
 1986
 1. Februar
@@ -346,6 +353,7 @@ Zypern
 11. August
 1982
 16. November 1983
+17. September 2009
 2. Februar
 2006
 11. September 1985
@@ -360,11 +368,6 @@ Zypern
 1994
 4. Januar
 1994
-19. Juni
-1989
-15. Dezember 1997
-16. Januar
-1989
 
 24. Juli
 2003
@@ -380,6 +383,8 @@ Zypern
 1989
 22. Juni
 2000
+10. Januar
+2013
 10. Juli
 1993
 9. Februar
@@ -393,6 +398,9 @@ Zypern
 25. Juli
 1995
 26. September 1995
+3. April
+2010
+23. Dezember 2011
 14. Februar
 1998
 22. Dezember 1994
@@ -401,6 +409,7 @@ Zypern
 11. August
 1983
 15. Dezember 1993
+6. September 2011
 4. Februar
 1987
 1. Februar
@@ -410,6 +419,7 @@ Zypern
 11. August
 1983
 16. November 1984
+17. September 2010
 2. Februar
 2007
 11. September 1986
@@ -424,6 +434,35 @@ Zypern
 1995
 4. Januar
 1995
+
+8
+
+AS 1984 1279, 1987 1459, 1991 626, 2005 1777, 2008 4213 und 2013 1089.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
+
+7
+
+0.822.725.4
+
+Arbeitnehmerschutz
+
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Uruguay
+Usbekistan
+Zypern
+
+19. Juni
+1989
+15. Dezember 1997
+16. Januar
+1989
+
 19. Juni
 1990
 15. Dezember 1998
@@ -431,14 +470,3 @@ Zypern
 1990
 
 8
-
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
-
-7
-
-0.822.725.4
-
-8
-
-Arbeitnehmerschutz
