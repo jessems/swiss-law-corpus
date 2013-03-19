@@ -4,8 +4,8 @@ sr: "0.822.725.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279"
 title: "Convenzione n. 154 del 19 giugno 1981 concernente la promozione della negoziazione collettiva"
 lang: "it"
-version: "2008-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20080708/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20080708-it-pdf-a.pdf"
+version: "2013-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20130320/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20130320-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 19 settembre 19832
 Ratificata con strumento depositato dalla Svizzera il 16 novembre 1983
 Entrata in vigore per la Svizzera il 16 novembre 1984
 
-(Stato 8 luglio 2008)
+(Stato 20 marzo 2013)
 
 La Conferenza generale dell’Organizzazione Internazionale del Lavoro,
 Convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio Internazionale
@@ -261,7 +261,7 @@ Le versioni francese e inglese della presente Convenzione fanno egualmente fede.
 
 Promozione della negoziazione collettiva
 
-Campo d’applicazione l’8 luglio 20088
+Campo d’applicazione il 20 marzo 20138
 Stati partecipanti
 
 Ratifica
@@ -274,6 +274,7 @@ Azerbaigian
 Belarus
 Belgio
 Belize
+Benin
 Brasile
 Cipro
 Colombia
@@ -284,14 +285,18 @@ Guatemala
 Kirghizistan
 Lettonia
 Lituania
+Marocco
+Maurizio
 Moldova
 Niger
 Norvegia
 Paesi Bassi
 Romania
+Russia
 Saint Lucia
 San Marino
 São Tomé e Príncipe
+Slovacchia
 Slovenia
 Spagna
 Suriname
@@ -300,10 +305,6 @@ Svizzera
 Tanzania
 Ucraina
 Uganda
-Ungheria
-Uruguay
-Uzbekistan
-Zambia
 
 24 luglio
 16 settembre
@@ -313,6 +314,7 @@ Zambia
 8 settembre
 29 marzo
 22 giugno
+10 gennaio
 10 luglio
 16 gennaio
 8 dicembre
@@ -323,14 +325,18 @@ Zambia
 22 dicembre
 25 luglio
 26 settembre
+3 aprile
+23 novembre
 14 febbraio
 5 giugno
 22 giugno
 22 dicembre
 15 dicembre
+6 settembre
 6 dicembre
 1° febbraio
 4 maggio
+17 settembre
 2 febbraio
 11 settembre
 5 giugno
@@ -339,10 +345,6 @@ Zambia
 14 agosto
 16 maggio
 27 marzo
-4 gennaio
-19 giugno
-15 dicembre
-4 febbraio
 
 8
 
@@ -356,6 +358,7 @@ Entrata in vigore
 1997
 1988
 1999
+2012
 1992
 1989
 2000
@@ -366,14 +369,18 @@ Entrata in vigore
 2003
 1994
 1994
+2009
+2011
 1997
 1985
 1982
 1993
 1992
+2010
 2000
 1995
 2005
+2009
 2006
 1985
 1996
@@ -382,10 +389,6 @@ Entrata in vigore
 1998
 1994
 1990
-1994
-1989
-1997
-1986
 
 24 luglio
 16 settembre
@@ -395,6 +398,7 @@ Entrata in vigore
 8 settembre
 29 marzo
 22 giugno
+10 gennaio
 10 luglio
 16 gennaio
 8 dicembre
@@ -405,14 +409,18 @@ Entrata in vigore
 22 dicembre
 25 luglio
 26 settembre
+3 aprile
+23 dicembre
 14 febbraio
 5 giugno
 11 agosto
 22 dicembre
 15 dicembre
+6 settembre
 6 dicembre
 1° febbraio
 4 maggio
+17 settembre
 2 febbraio
 11 settembre
 5 giugno
@@ -421,10 +429,6 @@ Entrata in vigore
 14 agosto
 16 maggio
 27 marzo
-4 gennaio
-19 giugno
-15 dicembre
-4 febbraio
 
 2003
 2003
@@ -434,6 +438,7 @@ Entrata in vigore
 1998
 1989
 2000
+2013
 1993
 1990
 2001
@@ -444,14 +449,18 @@ Entrata in vigore
 2004
 1995
 1995
+2010
+2011
 1998
 1986
 1983
 1994
 1993
+2011
 2001
 1996
 2006
+2010
 2007
 1986
 1997
@@ -460,18 +469,47 @@ Entrata in vigore
 1999
 1995
 1991
-1995
-1990
-1998
-1987
 
+Completa quelli in RU 1984 1279, 1987 1459, 1991 626, 2005 1777, 2008 4213 e
+2013 1089.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 7
 
 0.822.725.4
 
+Tutela dei lavoratori
+
+Stati partecipanti
+
+Ratifica
+
+Ungheria
+Uruguay
+Uzbekistan
+Zambia
+
+4 gennaio
+19 giugno
+15 dicembre
+4 febbraio
+
 8
 
-Tutela dei lavoratori
+Entrata in vigore
+
+1994
+1989
+1997
+1986
+
+4 gennaio
+19 giugno
+15 dicembre
+4 febbraio
+
+1995
+1990
+1998
+1987
