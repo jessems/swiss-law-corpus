@@ -4,8 +4,8 @@ sr: "0.822.721.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1961/810_824_840"
 title: "Convenzione n. 111 del 25 giugno 1958 concernente la discriminazione nell'impiego e nella professione (con raccomandazione)"
 lang: "it"
-version: "2009-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/810_824_840/20090109/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-810_824_840-20090109-it-pdf-a.pdf"
+version: "2013-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/810_824_840/20130321/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-810_824_840-20130321-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 15 giugno 19612
 Strumento di ratifica depositato dalla Svizzera il 13 luglio 1961
 Entrata in vigore per la Svizzera il 13 luglio 1962
 
-(Stato 9 gennaio 2009)
+(Stato 21 marzo 2013)
 
 La Conferenza generale dell’organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -239,7 +239,8 @@ gli organi rappresentativi dei padroni e dei lavoratori o altri organi idonei.
 
 (2) Non sono discriminazioni le distinzioni, esclusioni o preferenze fondate sulle
 qualifiche richieste per un determinato impiego.
-(3) Per la presente raccomandazione, i termini «impiego» e «professione» comprendono l’accesso alla formazione professionale, all’impiego e alle differenti professioni, come anche le condizioni d’impiego.
+(3) Per la presente raccomandazione, i termini «impiego» e «professione» comprendono l’accesso alla formazione professionale, all’impiego e alle differenti
+professioni, come anche le condizioni d’impiego.
 
 5
 
@@ -286,16 +287,17 @@ d.
 i padroni non dovrebbero applicare né tollerare discriminazione alcuna nei
 confronti di chicchessia per quanto concerne l’assunzione, la formazione, la
 promozione o il mantenimento nell’impiego e le condizioni del medesimo;
-nell’applicazione di questo principio, essi non dovrebbero subire ostruzioni o
-interventi, diretti o indiretti, da parte di individui o organizzazioni;
+nell’applicazione di questo principio, essi non dovrebbero subire ostruzioni
+o interventi, diretti o indiretti, da parte di individui o organizzazioni;
 
 e.
 
 nei negoziati collettivi e nelle relazioni professionali, de parti dovrebbero
 rispettare il principio dell’uguaglianza delle possibilità e del trattamento
-nell’impiego e nella professione e vigilare a che i contratti collettivi non contengano disposizioni di natura discriminatoria per quanto concerne l’accesso
-all’impiego, la formazione, la promozione, il mantenimento nell’impiego o
-le condizioni del medesimo;
+nell’impiego e nella professione e vigilare a che i contratti collettivi non
+contengano disposizioni di natura discriminatoria per quanto concerne
+l’accesso all’impiego, la formazione, la promozione, il mantenimento
+nell’impiego o le condizioni del medesimo;
 
 f.
 
@@ -387,7 +389,7 @@ incaricate della lotta contro la discriminazione in altri settori, nell’intent
 
 Discriminazione nell’impiego e nella professione. Conv.
 
-Campo d’applicazione il 9 gennaio 20095
+Campo d’applicazione il 21 marzo 20135
 Stati partecipanti
 
 Ratifica
@@ -432,7 +434,6 @@ Macaoa b
 Cipro
 Colombia
 Comore
-Congo (Brazzaville)
 
 1° ottobre
 27 febbraio
@@ -472,7 +473,6 @@ Congo (Brazzaville)
 2 febbraio
 4 marzo
 17 marzo
-26 novembre
 
 5
 
@@ -516,7 +516,6 @@ Entrata in vigore
 1968
 1969
 2004
-1999
 
 1° ottobre
 27 febbraio
@@ -556,7 +555,6 @@ Entrata in vigore
 2 febbraio
 4 marzo
 17 marzo
-26 novembre
 
 1970
 1998
@@ -596,10 +594,11 @@ Entrata in vigore
 1969
 1970
 2005
-2000
 
+RU 1973 1681, 1975 2503, 1982 842, 1984 578, 1985 606, 1987 1419, 1991 623, 2005
+1855, 2009 721 e 2013 969.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 9
 
@@ -613,6 +612,7 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
@@ -656,8 +656,8 @@ Guatemala
 Guinea
 Guinea equatoriale
 Guinea-Bissau
-Guyana
 
+26 novembre
 20 giugno
 4 dicembre
 1° marzo
@@ -686,6 +686,7 @@ Guyana
 9 maggio
 9 maggio
 
+1999
 2001
 1998
 1962
@@ -714,6 +715,7 @@ Guyana
 1986
 1986
 
+26 novembre
 20 giugno
 4 dicembre
 1° marzo
@@ -742,6 +744,7 @@ Guyana
 9 maggio
 9 maggio
 
+2000
 2002
 1999
 1963
@@ -785,7 +788,6 @@ Guyana
 1° settembre
 13 agosto
 21 febbraio
-13 giugno
 
 1990
 1961
@@ -802,7 +804,6 @@ Guyana
 1960
 2001
 1977 S
-1975
 
 13 marzo
 29 maggio
@@ -819,7 +820,6 @@ Guyana
 1° settembre
 13 agosto
 21 febbraio
-13 giugno
 
 1990
 1962
@@ -836,7 +836,6 @@ Guyana
 1961
 2002
 1977
-1976
 
 10
 
@@ -852,6 +851,7 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Guyana
 Haiti
 Honduras
 India
@@ -865,6 +865,7 @@ Italia
 Kazakstan
 Kenya
 Kirghizistan
+Kiribati
 Kuwait
 Laos
 Lesotho
@@ -877,6 +878,7 @@ Lussemburgo
 Macedonia
 Madagascar
 Malawi
+Maldive
 Mali
 Malta
 Marocco
@@ -893,10 +895,8 @@ Nicaragua
 Niger
 Nigeria
 Norvegia
-Nuova Zelanda
-Tokelau
-Paesi Bassi
 
+13 giugno
 9 novembre
 20 giugno
 3 giugno
@@ -910,6 +910,7 @@ Paesi Bassi
 6 dicembre
 7 maggio
 31 marzo
+17 giugno
 1° dicembre
 13 giugno
 27 gennaio
@@ -922,6 +923,7 @@ Paesi Bassi
 17 novembre
 11 agosto
 22 marzo
+4 gennaio
 2 marzo
 1° luglio
 27 marzo
@@ -938,12 +940,10 @@ Paesi Bassi
 23 marzo
 2 ottobre
 24 settembre
-3 giugno
-3 giugno
-15 marzo
 
 Entrata in vigore
 
+1975
 1976
 1960
 1960
@@ -957,6 +957,7 @@ Entrata in vigore
 1999
 2001
 1992 S
+2009
 1966
 2008
 1998
@@ -969,6 +970,7 @@ Entrata in vigore
 1991 S
 1961
 1965
+2013
 1964
 1968
 1963
@@ -985,10 +987,8 @@ Entrata in vigore
 1962
 2002
 1959
-1983
-1983
-1973
 
+13 giugno
 9 novembre
 20 giugno
 3 giugno
@@ -1002,6 +1002,7 @@ Entrata in vigore
 6 dicembre
 7 maggio
 31 marzo
+17 giugno
 1° dicembre
 13 giugno
 27 gennaio
@@ -1014,6 +1015,7 @@ Entrata in vigore
 17 novembre
 11 agosto
 22 marzo
+4 gennaio
 2 marzo
 1° luglio
 27 marzo
@@ -1030,10 +1032,8 @@ Entrata in vigore
 23 marzo
 2 ottobre
 24 settembre
-3 giugno
-3 giugno
-15 marzo
 
+1976
 1977
 1961
 1961
@@ -1047,6 +1047,7 @@ Entrata in vigore
 2000
 2002
 1992
+2010
 1967
 2009
 1999
@@ -1059,6 +1060,7 @@ Entrata in vigore
 1991
 1962
 1966
+2014
 1965
 1969
 1964
@@ -1075,9 +1077,6 @@ Entrata in vigore
 1963
 2003
 1960
-1984
-1984
-1974
 11
 
 0.822.721.1
@@ -1090,6 +1089,9 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Nuova Zelanda
+Tokelau
+Paesi Bassi
 Pakistan
 Panama
 Papua Nuova Guinea
@@ -1106,6 +1108,7 @@ Russia
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
+Salomone, Isole
 Samoa
 San Marino
 São Tomé e Príncipe
@@ -1121,6 +1124,7 @@ Spagna
 Sri Lanka
 Sudafrica
 Sudan
+Sudan del Sud
 Svezia
 Svizzera
 Swaziland
@@ -1129,12 +1133,10 @@ Tanzania
 Togo
 Trinidad e Tobago
 Tunisia
-Turchia
-Turkmenistan
-Ucraina
-Uganda
-Ungheria
 
+3 giugno
+3 giugno
+15 marzo
 24 gennaio
 16 maggio
 2 giugno
@@ -1151,6 +1153,7 @@ Ungheria
 25 agosto
 18 agosto
 9 novembre
+13 aprile
 30 giugno
 19 dicembre
 1° giugno
@@ -1166,6 +1169,7 @@ Ungheria
 27 novembre
 5 marzo
 22 ottobre
+29 aprile
 20 giugno
 13 luglio
 5 giugno
@@ -1174,16 +1178,14 @@ Ungheria
 8 novembre
 26 novembre
 14 settembre
-19 luglio
-15 maggio
-4 agosto
-2 giugno
-20 giugno
 
 12
 
 Entrata in vigore
 
+1983
+1983
+1973
 1961
 1966
 2000
@@ -1200,6 +1202,7 @@ Entrata in vigore
 2000
 1983
 2001
+2012
 2008
 1986
 1982 S
@@ -1215,6 +1218,7 @@ Entrata in vigore
 1998
 1997
 1970
+2012
 1962
 1961
 1981
@@ -1223,12 +1227,10 @@ Entrata in vigore
 1983
 1970
 1959
-1967
-1997
-1961
-2005
-1961
 
+3 giugno
+3 giugno
+15 marzo
 24 gennaio
 16 maggio
 2 giugno
@@ -1245,6 +1247,7 @@ Entrata in vigore
 25 agosto
 18 agosto
 9 novembre
+13 aprile
 30 giugno
 19 dicembre
 1° giugno
@@ -1260,6 +1263,7 @@ Entrata in vigore
 27 novembre
 5 marzo
 22 ottobre
+29 aprile
 20 giugno
 13 luglio
 5 giugno
@@ -1268,12 +1272,10 @@ Entrata in vigore
 8 novembre
 26 novembre
 14 settembre
-19 luglio
-15 maggio
-4 agosto
-2 giugno
-20 giugno
 
+1984
+1984
+1974
 1962
 1966
 2001
@@ -1290,6 +1292,7 @@ Entrata in vigore
 2001
 1984
 2002
+2013
 2009
 1987
 1982
@@ -1305,6 +1308,7 @@ Entrata in vigore
 1999
 1998
 1971
+2013
 1963
 1962
 1982
@@ -1313,11 +1317,6 @@ Entrata in vigore
 1984
 1971
 1960
-1968
-1998
-1962
-2006
-1962
 
 0.822.721.1
 
@@ -1329,15 +1328,25 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Turchia
+Turkmenistan
+Ucraina
+Uganda
+Ungheria
 Uruguay
 Uzbekistan
 Vanuatu
 Venezuela
 Vietnam
-Yemen (Sana’a)
+Yemen
 Zambia
 Zimbabwe
 
+19 luglio
+15 maggio
+4 agosto
+2 giugno
+20 giugno
 16 novembre
 13 luglio
 28 luglio
@@ -1352,6 +1361,11 @@ b
 
 Entrata in vigore
 
+1967
+1997
+1961
+2005
+1961
 1989
 1992 S
 2006
@@ -1361,6 +1375,11 @@ Entrata in vigore
 1979
 1999
 
+19 luglio
+15 maggio
+4 agosto
+2 giugno
+20 giugno
 16 novembre
 13 luglio
 28 luglio
@@ -1370,6 +1389,11 @@ Entrata in vigore
 23 ottobre
 23 giugno
 
+1968
+1998
+1962
+2006
+1962
 1990
 1992
 2007
