@@ -1,10 +1,10 @@
 ---
 jurisdiction: "OW"
 number: "510.512"
-title: "Ausführungsbestimmungen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
+title: "Ausführungsbestimmungen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen --> 510.511"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/69955/de"
+version: "2013-03-21"
+source: "https://www.lexfind.ch/tolv/69956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13790"
 format: "pdf"
 ---
@@ -13,34 +13,39 @@ format: "pdf"
 Ausführungsbestimmungen
 zum Konkordat über Massnahmen gegen Gewalt
 anlässlich von Sportveranstaltungen
-vom 9. Dezember 20091
-
+vom 22. Januar 2013 1
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 13 Absatz 1 des Konkordats gegen Gewalt
-anlässlich von Sportveranstaltungen vom 15. November 20072,
-gestützt auf Artikel 75 Ziffer 1 der Kantonsverfassung vom 19. Mai 19683,
+in Ausführung von Artikel 13 Absatz 1 des Konkordats über Massnahmen
+gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November
+2007 2,
+gestützt auf Artikel 75 Ziffer 1 der Kantonsverfassung vom 19. Mai 1968 3,
 beschliesst:
 Art. 1
 
-Zuständige Behörde
+Sicherheits- und Justizdepartement
 
-Die gemäss dem Konkordat über Massnahmen gegen Gewalt anlässlich von
-Sportveranstaltungen zuständige Behörde ist die Kantonspolizei. Sie ist
-insbesondere zuständig für:
-a. die Anordnung des Rayonverbots nach Art. 4 des Konkordats,
-b. die Anordnung von Meldeauflagen nach Art. 6 des Konkordats,
-c. die Anordnung des Polizeigewahrsams nach Art. 8 des Konkordats.
+Das Sicherheits- und Justizdepartement ist zuständig für die Bewilligung
+nach Art. 3a des Konkordats.
 Art. 2
+
+Kantonspolizei
+
+Die Kantonspolizei ist zuständig für:
+a. die Ermächtigung privater Sicherheitsunternehmen zur Abtastung von
+Personen nach Art. 3b Abs. 2 des Konkordats;
+b. die Anordnung des Rayonverbots nach Art. 4 des Konkordats;
+c. die Anordnung von Meldeauflagen nach Art. 6 des Konkordats;
+d. die Anordnung des Polizeigewahrsams nach Art. 8 des Konkordats.
+Art. 3
 
 Rechtsschutz
 
+Gegen Verfügungen betreffend das Rayonverbot, die Meldeauflagen sowie
+die Ermächtigung privater Sicherheitsunternehmen zur Abtastung von
+Personen kann innert 20 Tagen beim Sicherheits- und Justizdepartement
+schriftlich und begründet Beschwerde erhoben werden.
+
 1
-
-Gegen Verfügungen betreffend das Rayonverbot und die Meldeauflagen
-kann innert 20 Tagen beim Sicherheits- und Justizdepartement schriftlich
-und begründet Beschwerde erhoben werden.
-
-2
 
 Gegen Verfügungen betreffend Polizeigewahrsam kann innert 20 Tagen
 beim Kantonsgerichtspräsidium Beschwerde geführt werden. Der
@@ -52,30 +57,56 @@ Wirkung
 entzogen.
 Das
 Kantonsgerichtspräsidium fällt innert nützlicher Frist einen Entscheid. Im
-Übrigen richtet sich das Verfahren nach der Strafprozessordnung.4
-Art. 3
+Übrigen richtet sich das Verfahren nach der Strafprozessordnung 4.
+
+2
+
+3
+Gegen Entscheide des Sicherheits- und Justizdepartements kann innert
+20 Tagen beim Regierungsrat schriftlich und begründet Beschwerde
+erhoben werden. Der Beschwerde gegen eine Bewilligung gemäss Art. 1
+dieser Ausführungsbestimmungen ist die aufschiebende Wirkung entzogen
+(Art. 12 Abs. 1 des Konkordats).
+
+Art. 4
 
 Aufhebung bisherigen Rechts
 
-Die Ausführungsbestimmungen zum Bundesgesetz über Massnahmen zur
-Wahrung der inneren Sicherheit vom 4. Juni 20075 werden aufgehoben.
-Art. 4
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten am 1. Januar 2010 in Kraft.
+Die Ausführungsbestimmungen zum Konkordat über Massnahmen gegen
+Gewalt anlässlich von Sportveranstaltungen vom 9. Dezember 2009 5
+werden aufgehoben.
 
 1
-
 2
 3
 4
 5
 
-ABl 2009, 2165, geändert durch die Ausführungsbestimmungen über die Anpassung
-des Verordnungsrechts des Regierungsrats an die Justizreform im Bereich der Zivilund Strafrechtspflege (Ausführungsbestimmungen zur Justizreform) vom 6. Dezember
-2010, in Kraft seit 1. Januar 2011 (ABl 2010, 2394 Ziff. 9)
+ABl 2013, 505
 GDB 510.51
 GDB 101
-Geändert durch AB zur Justizreform vom 6. Dezember 2010
-ABl 2007, 1000
+SR 312.0
+ABl 2009, 2165, sowie ABl 2010, 2394 Ziff. 9
+
+AB zum Konkordat über Massnahmen gegen
+Gewalt anlässlich von Sportveranstaltungen
+Art. 5
+
+510.512
+
+Inkrafttreten
+
+Diese Ausführungsbestimmungen treten gleichzeitig mit dem Nachtrag zum
+Konkordat
+über
+Massnahmen
+gegen
+Gewalt
+anlässlich
+von
+Sportveranstaltungen vom 2. Februar 2012 in Kraft. 6
+
+6
+
+Der Nachtrag zum Konkordat ist am 21. März 2013 in Kraft getreten (ABl 2013, 499
+und 505)
