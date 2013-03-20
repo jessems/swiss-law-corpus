@@ -4,8 +4,8 @@ sr: "0.822.719.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/689_689_689"
 title: "Convention n<sup>o</sup> 87 du 9 juillet 1948 concernant la liberté syndicale et la protection du droit syndical"
 lang: "fr"
-version: "2010-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20100812/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20100812-fr-pdf-a.pdf"
+version: "2013-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20130321/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20130321-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvée par l’Assemblée fédérale le 26 novembre 19741
 Instrument de ratification déposé par la Suisse le 25 mars 1975
 Entrée en vigueur pour la Suisse le 25 mars 1976
 
-(Etat le 12
+(Etat le 21
 
-août 2010)
+mars 2013)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à San Francisco par le Conseil d’administration du Bureau international
@@ -282,7 +282,7 @@ foi.
 
 Protection des travailleurs
 
-Champ d’application le 12 août 20106
+Champ d’application le 21 mars 20136
 Etats parties
 
 Ratification
@@ -490,9 +490,9 @@ Costa Rica
 
 Entrée en vigueur
 
-RO 1976 695, 1982 836, 1985 289, 1992 672, 2005 1747, 2008 29 et 2010 3811.
+RO 1976 695, 1982 836, 1985 289, 1992 672, 2005 1747, 2008 29, 2010 3811, 2013 965.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.822.719.7
 
@@ -528,7 +528,8 @@ Guadeloupe
 Martinique
 Polynésie française
 Saint-Pierre-et-Miquelon
-Terres australes et antarctiques françaises
+Terres australes et
+antarctiques françaises
 Gabon
 Gambie
 Géorgie
@@ -754,6 +755,7 @@ Luxembourg
 Macédoine
 Madagascar
 Malawi
+Maldives
 Mali
 Malte
 Maurice
@@ -775,16 +777,15 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Antilles néerlandaises
-Aruba b
+Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines
 Pologne
 Portugal
-République centrafricaine
-République dominicaine
-République tchèque
-Roumanie
 
 13 décembre
 31 mars
@@ -799,6 +800,7 @@ Roumanie
 17 novembre
 1er novembre
 19 novembre
+4 janvier
 22 septembre
 4 janvier
 1er avril
@@ -820,20 +822,8 @@ Roumanie
 2 juin
 28 juin
 7 mars
+1er janvier
 25 juin
-1er janvier
-2 mars
-29 décembre
-25 février
-14 octobre
-27 octobre
-5 décembre
-1er janvier
-28 mai
-
-10
-
-Entrée en vigueur
 
 2000
 1992 S
@@ -848,6 +838,7 @@ Entrée en vigueur
 1991 S
 1960 S
 1999
+2013
 1960 S
 1965
 2005
@@ -869,16 +860,8 @@ Entrée en vigueur
 2000
 1962
 1950
-1951
 1986
-1960
-1953
-1957
-1977
-1960 S
-1956
-1993 S
-1957
+1951
 
 13 décembre
 31 mars
@@ -893,6 +876,7 @@ Entrée en vigueur
 17 novembre
 1er novembre
 19 novembre
+4 janvier
 22 septembre
 4 janvier
 1er avril
@@ -914,16 +898,8 @@ Entrée en vigueur
 2 juin
 28 juin
 7 mars
+1er janvier
 25 juin
-1er janvier
-2 mars
-29 décembre
-25 février
-14 octobre
-27 octobre
-5 décembre
-1er janvier
-28 mai
 
 2001
 1992
@@ -938,6 +914,7 @@ Entrée en vigueur
 1991
 1960
 2000
+2014
 1960
 1966
 2006
@@ -959,16 +936,40 @@ Entrée en vigueur
 2001
 1963
 1951
-1951
 1986
+1951
+
+25 juin
+25 juin
+2 mars
+29 décembre
+25 février
+14 octobre
+
+1951
+1951
+1960
+1953
+1957
+1977
+
+25 juin
+25 juin
+2 mars
+29 décembre
+25 février
+14 octobre
+
+1951
+1951
 1961
 1954
 1958
 1978
-1960
-1957
-1993
-1958
+
+10
+
+Entrée en vigueur
 
 0.822.719.7
 
@@ -982,7 +983,15 @@ Ratification
 Déclaration de
 succession (S)
 
-Royaume-Unic
+République centrafricaine
+27 octobre
+République dominicaine
+5 décembre
+République tchèque
+1er janvier
+Roumanie
+28 mai
+Royaume-Uni b
 27 juin
 Bermudes
 10 janvier
@@ -1061,15 +1070,11 @@ Turquie
 12 juillet
 Ukraine
 14 septembre
-Uruguay
-18 mars
-Vanuatu
-28 août
-Venezuela
-20 septembre
-Yémen
-29 juillet
 
+1960 S
+1956
+1993 S
+1957
 1949
 1962
 1958
@@ -1110,11 +1115,11 @@ Yémen
 1997
 1993
 1956
-1954
-2006
-1982
-1976
 
+27 octobre
+5 décembre
+1er janvier
+28 mai
 4 juillet
 10 janvier
 19 juin
@@ -1155,11 +1160,11 @@ Yémen
 15 mai
 12 juillet
 14 septembre
-18 mars
-28 août
-20 septembre
-29 juillet
 
+1960
+1957
+1993
+1958
 1950
 1962
 1958
@@ -1200,10 +1205,6 @@ Yémen
 1998
 1994
 1957
-1955
-2007
-1983
-1977
 11
 
 0.822.719.7
@@ -1216,50 +1217,59 @@ Ratification
 Déclaration de
 succession (S)
 
+Uruguay
+Vanuatu
+Venezuela
+Yémen
 Zambie
 Zimbabwe
 
+18 mars
+28 août
+20 septembre
+29 juillet
 2 septembre
 9 avril
 
 *
+
 a
 
 b
 
-c
+12
 
 Entrée en vigueur
 
+1954
+2006
+1982
+1976
 1996
 2003
 
+18 mars
+28 août
+20 septembre
+29 juillet
 2 septembre
 9 avril
 
+1955
+2007
+1983
+1977
 1997
 2004
 
 Réserves et déclarations, voir ci-après.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale
+du travail: www.ilo.org/ilolex/french/convdisp1.htm ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 Du 15 oct. 1963 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
 déclaration d’extension territoriale du Royaume-Uni.
 Le 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de
 la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la
 conv. est également applicable à la RAS Hong Kong à partir dudit 1er juillet 1997.
-Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
-autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
-fonctionnement des relations constitutionnelles internes au sein du Royaume.
-La ratification n'est pas applicable à l'Irlande du Nord.
-
-Réserves et déclarations
-Gibraltar
-Art. 2 et 3: La loi apporte certaines restrictions aux fonctions que peuvent exercer les
-étrangers en tant que membres d’un syndicat.
-Lesotho
-Art. 2: Les fonctionnaires de l’administration pénitentiaire sont soumis aux mêmes
-lois et règlements que les fonctionnaires de la police.
-Ste-Hélène
-Art. 3: Les fonds d’un syndicat ne peuvent être dépensés qu’à des fins prévues par
-les lois nationales.
-
-12
+La ratification n'est pas applicable à l’Irlande du Nord.
