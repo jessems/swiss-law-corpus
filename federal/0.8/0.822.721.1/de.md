@@ -4,8 +4,8 @@ sr: "0.822.721.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1961/810_824_840"
 title: "Übereinkommen Nr. 111 vom 25. Juni 1958 über die Diskriminierung in Beschäftigung und Beruf (mit Empfehlung)"
 lang: "de"
-version: "2009-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/810_824_840/20090109/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-810_824_840-20090109-de-pdf-a.pdf"
+version: "2013-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/810_824_840/20130321/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-810_824_840-20130321-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 15. Juni 19612
 Schweizerische Ratifikationsurkunde hinterlegt am 13. Juli 1961
 In Kraft getreten für die Schweiz am 13. Juli 1962
 
-(Stand am 9. Januar 2009)
+(Stand am 21. März 2013)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -100,8 +100,7 @@ alle gesetzlichen Bestimmungen aufzuheben und alle Verwaltungsvorschriften oder 
 
 d.
 
-diese Politik in bezug auf die Beschäftigungen zu befolgen, die der
-unmittelbaren Aufsicht einer staatlichen Behörde unterstehen;
+diese Politik in bezug auf die Beschäftigungen zu befolgen, die der unmittelbaren Aufsicht einer staatlichen Behörde unterstehen;
 
 e.
 
@@ -234,12 +233,9 @@ I. Begriffsbestimmungen
 a. jede Unterscheidung, Ausschliessung oder Bevorzugung, die auf Grund
 der Rasse, der Hautfarbe, des Geschlechts, des Glaubensbekenntnisses,
 der politischen Meinung, der nationalen Abstammung oder der sozialen
-Herkunft vorgenommen wird und die dazu führt, die Gleichheit der
-Gelegenheiten oder der Behandlung in Beschäftigung oder Beruf aufzuheben oder zu beeinträchtigen;
-b. jede andere Unterscheidung, Ausschliessung oder Bevorzugung, die
-dazuführt, die Gleichheit der Gelegenheiten öder der Behandlung in
-Beschäftigung oder Beruf aufzuheben oder zu beeinträchtigen und die
-von dem betreffenden Mitglied nach Anhörung der massgebenden Arbeitgeber- und Arbeitnehmerverbände, soweit solche bestehen, und anderer geeigneter Stellen bestimmt wird.
+Herkunft vorgenommen wird und die dazu führt, die Gleichheit der Gelegenheiten oder der Behandlung in Beschäftigung oder Beruf aufzuheben oder zu beeinträchtigen;
+b. jede andere Unterscheidung, Ausschliessung oder Bevorzugung, die dazuführt, die Gleichheit der Gelegenheiten öder der Behandlung in Beschäftigung oder Beruf aufzuheben oder zu beeinträchtigen und die von
+dem betreffenden Mitglied nach Anhörung der massgebenden Arbeitgeber- und Arbeitnehmerverbände, soweit solche bestehen, und anderer geeigneter Stellen bestimmt wird.
 
 5
 
@@ -278,8 +274,7 @@ iii) das berufliche Fortkommen, entsprechend dem Charakter, der Erfahrung, den F
 iv) die Sicherheit des Arbeitsplatzes;
 v) das Entgelt für gleichwertige Arbeit;
 vi) die Arbeitsbedingungen unter Einschluss von Arbeitszeit, Ruhezeiten,
-bezahltem Jahresurlaub, Massnahmen auf dem Gebiet der Unfallverhütung, der Arbeitshygiene und der Sozialen Sicherheit sowie von Sozialeinrichtungen und -leistungen im Zusammenhang mit der
-Beschäftigung;
+bezahltem Jahresurlaub, Massnahmen auf dem Gebiet der Unfallverhütung, der Arbeitshygiene und der Sozialen Sicherheit sowie von Sozialeinrichtungen und -leistungen im Zusammenhang mit der Beschäftigung;
 
 c.
 
@@ -395,7 +390,7 @@ zu diesem Zwecke getroffenen Massnahmen zu koordinieren.
 
 Diskriminierung in Beschäftigung und Beruf
 
-Geltungsbereich am 9. Januar 20095
+Geltungsbereich am 21. März 20135
 Vertragsstaaten
 
 Ratifikation
@@ -441,7 +436,6 @@ Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
-El Salvador
 
 1. Oktober
 1969
@@ -515,8 +509,6 @@ El Salvador
 2005
 10. Juli
 1962
-15. Juni
-1995
 
 1. Oktober
 1970
@@ -590,13 +582,13 @@ El Salvador
 2006
 10. Juli
 1963
-15. Juni
-1996
 
 5
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1973 1681, 1975 2503, 1982 842, 1984 578, 1985 606, 1987 1419, 1991 623, 2005
+1855, 2009 721 und 2013 969.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 9
 
@@ -609,6 +601,7 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerkl. (N)
 
+El Salvador
 Eritrea
 Estland
 Fidschi
@@ -652,8 +645,8 @@ Kanada
 Kap Verde
 Kasachstan
 Katar
-Kenia
 
+15. Juni
 22. Februar
 17. August
 17. April
@@ -666,6 +659,7 @@ Kenia
 
 Inkrafttreten
 
+1995
 2000
 2005
 2002
@@ -739,9 +733,8 @@ Inkrafttreten
 6. Dezember 1999
 18. August
 1976
-7. Mai
-2001
 
+15. Juni
 22. Februar
 17. August
 17. April
@@ -750,6 +743,7 @@ Inkrafttreten
 9. Mai
 9. Mai
 
+1996
 2001
 2006
 2003
@@ -823,8 +817,6 @@ Inkrafttreten
 6. Dezember 2000
 18. August
 1977
-7. Mai
-2002
 
 0.822.721.1
 
@@ -837,7 +829,9 @@ Nachfolgeerkl. (N)
 
 Inkrafttreten
 
+Kenia
 Kirgisistan
+Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
@@ -856,6 +850,7 @@ Litauen
 Luxemburg
 Madagaskar
 Malawi
+Malediven
 Mali
 Malta
 Marokko
@@ -878,12 +873,13 @@ Nigeria
 Norwegen
 Österreich
 Pakistan
-Panama
-Papua-Neuguinea
-Paraguay
 
+7. Mai
+2001
 31. März
 1992 N
+17. Juni
+2009
 4. März
 1969
 17. März
@@ -916,6 +912,8 @@ Paraguay
 1961
 22. März
 1965
+4. Januar
+2013
 2. März
 1964
 1. Juli
@@ -953,15 +951,13 @@ Paraguay
 1973
 24. Januar
 1961
-16. Mai
-1966
-2. Juni
-2000
-10. Juli
-1967
 
+7. Mai
+2002
 31. März
 1992
+17. Juni
+2010
 4. März
 1970
 17. März
@@ -994,6 +990,8 @@ Paraguay
 1962
 22. März
 1966
+4. Januar
+2014
 2. März
 1965
 1. Juli
@@ -1031,12 +1029,6 @@ Paraguay
 1974
 24. Januar
 1962
-16. Mai
-1967
-2. Juni
-2001
-10. Juli
-1968
 11
 
 0.822.721.1
@@ -1050,6 +1042,9 @@ Nachfolgeerkl. (N)
 
 Inkrafttreten
 
+Panama
+Papua-Neuguinea
+Paraguay
 Peru
 Philippinen
 Polen
@@ -1057,6 +1052,7 @@ Portugal
 Rumänien
 Russland
 Ruanda
+Salomoninseln
 Sambia
 Samoa
 San Marino
@@ -1079,6 +1075,7 @@ St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
+Südsudan
 Swasiland
 Syrien
 Tadschikistan
@@ -1089,12 +1086,13 @@ Tschad
 Tschechische Republik
 Tunesien
 Türkei
-Turkmenistan
-Uganda
-Ukraine
-Ungarn
-Uruguay
 
+16. Mai
+1966
+2. Juni
+2000
+10. Juli
+1967
 10. August
 1970
 17. November 1960
@@ -1107,6 +1105,8 @@ Uruguay
 1961
 2. Februar
 1981
+13. April
+2012
 23. Oktober
 1979
 30. Juni
@@ -1143,6 +1143,8 @@ Uruguay
 1997
 22. Oktober
 1970
+29. April
+2012
 5. Juni
 1981
 10. Mai
@@ -1159,16 +1161,13 @@ Uruguay
 14. September 1959
 19. Juli
 1967
-15. Mai
-1997
-2. Juni
-2005
-4. August
-1961
-20. Juni
-1961
-16. November 1989
 
+16. Mai
+1967
+2. Juni
+2001
+10. Juli
+1968
 10. August
 1971
 17. November 1961
@@ -1181,6 +1180,8 @@ Uruguay
 1962
 2. Februar
 1982
+13. April
+2013
 23. Oktober
 1980
 30. Juni
@@ -1218,6 +1219,8 @@ Uruguay
 1998
 22. Oktober
 1971
+29. April
+2013
 5. Juni
 1982
 10. Mai
@@ -1234,15 +1237,6 @@ Uruguay
 14. September 1960
 19. Juli
 1968
-15. Mai
-1998
-2. Juni
-2006
-4. August
-1962
-20. Juni
-1962
-16. November 1990
 
 12
 
@@ -1255,6 +1249,13 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerkl. (N)
 
+Inkrafttreten
+
+Turkmenistan
+Uganda
+Ukraine
+Ungarn
+Uruguay
 Usbekistan
 Vanuatu
 Venezuela
@@ -1264,46 +1265,60 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+15. Mai
+1997
+2. Juni
+2005
+4. August
+1961
+20. Juni
+1961
+16. November 1989
 13. Juli
+1992 N
 28. Juli
+2006
 3. Juni
+1971
 28. Juni
+2001
 8. Juni
+1999
 7. Oktober
+1997
 9. Juni
+1964
 2. Februar
+1968
+
+15. Mai
+1998
+2. Juni
+2006
+4. August
+1962
+20. Juni
+1962
+16. November 1990
+13. Juli
+1992
+28. Juli
+2007
+3. Juni
+1972
+28. Juni
+2002
+8. Juni
+2000
+7. Oktober
+1998
+9. Juni
+1965
+2. Februar
+1969
 
 a
 b
-
-Inkrafttreten
-
-1992 N
-2006
-1971
-2001
-1999
-1997
-1964
-1968
-
-13. Juli
-28. Juli
-3. Juni
-28. Juni
-8. Juni
-7. Oktober
-9. Juni
-2. Februar
-
-1992
-2007
-1972
-2002
-2000
-1998
-1965
-1969
 
 Ohne Änderung anwendbar.
 Vom 4. Okt. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
