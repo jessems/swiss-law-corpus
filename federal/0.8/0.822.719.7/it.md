@@ -4,8 +4,8 @@ sr: "0.822.719.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/689_689_689"
 title: "Convenzione n. 87 del 9 luglio 1948 concernente la libertà sindacale e la protezione del diritto sindacale"
 lang: "it"
-version: "2010-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20100812/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20100812-it-pdf-a.pdf"
+version: "2013-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20130321/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20130321-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 26 novembre 19742
 Ratificata dalla Svizzera con strumento depositato il 25 marzo 1975
 Entrata in vigore per la Svizzera il 25 marzo 1976
 
-(Stato 12 agosto 2010)
+(Stato 21 marzo 2013)
 
 La Conferenza internazionale dell’Organizzazione internazionale del Lavoro,
 convocata a San Francisco dal Consiglio d’amministrazione dell’Ufficio internazionale del lavoro, e riunitasi il 17 giugno 1948 nella sua trentunesima sessione;
@@ -285,7 +285,7 @@ fede.
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 12 agosto 20106
+Campo d’applicazione il 21 marzo 20136
 Stati partecipanti
 
 Ratifica
@@ -493,9 +493,10 @@ Costa Rica
 
 Entrata in vigore
 
-RU 1976 695, 1982 836, 1985 289, 1992 672, 2005 1747, 2008 29 e 2010 3811.
+RU 1976 689, 1982 836, 1985 289, 1992 672, 2005 1747, 2008 29, 2010 3811 e
+2013 965.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 0.822.719.7
 
@@ -764,6 +765,7 @@ Lussemburgo
 Macedonia
 Madagascar
 Malawi
+Maldive
 Mali
 Malta
 Mauritania
@@ -780,17 +782,16 @@ Niger
 Nigeria
 Norvegia
 Paesi Bassi
-Antille olandesi
-Arubab
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
 Panama
 Papua Nuova Guinea
 Paraguay
 Perù
-Polonia
-Portogallo
-Regno Unito c
-Bermuda
 
 4 giugno
 1955
@@ -820,6 +821,8 @@ Bermuda
 17 novembre 1991 S
 1° novembre 1960 S
 19 novembre 1999
+4 gennaio
+2013
 22 settembre 1960 S
 4 gennaio
 1965
@@ -850,27 +853,9 @@ Bermuda
 1949
 7 marzo
 1950
+1° gennaio 1986
 25 giugno
 1951
-1° gennaio 1986
-14 febbraio
-1951
-3 giugno
-1958
-2 giugno
-2000
-28 giugno
-1962
-2 marzo
-1960
-25 febbraio
-1957
-14 ottobre
-1977
-27 giugno
-1949
-10 gennaio
-1962
 
 4 giugno
 1956
@@ -900,6 +885,8 @@ Bermuda
 17 novembre 1991
 1° novembre 1960
 19 novembre 2000
+4 gennaio
+2014
 22 settembre 1960
 4 gennaio
 1966
@@ -930,29 +917,43 @@ Bermuda
 1950
 7 marzo
 1951
+1° gennaio 1986
 25 giugno
 1951
-1° gennaio 1986
+
+25 giugno
+25 giugno
 14 febbraio
-1952
 3 giugno
-1959
 2 giugno
-2001
 28 giugno
-1963
 2 marzo
-1961
-25 febbraio
-1958
-14 ottobre
-1978
-4 luglio
-1950
-10 gennaio
-1962
+
+25 giugno
+25 giugno
+14 febbraio
+3 giugno
+2 giugno
+28 giugno
+2 marzo
 
 10
+
+1951
+1951
+1951
+1958
+2000
+1962
+1960
+
+1951
+1951
+1952
+1959
+2001
+1963
+1961
 
 0.822.719.7
 
@@ -964,6 +965,10 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Polonia
+Portogallo
+Regno Unitob
+Bermuda
 Gibilterra*
 Guernesey
 Isola di Man
@@ -1004,11 +1009,11 @@ Trinidad e Tobago
 Tunisia
 Turchia
 Turkmenistan
-Ucraina
-Uganda
-Ungheria
-Uruguay
 
+25 febbraio
+14 ottobre
+27 giugno
+10 gennaio
 19 giugno
 27 giugno
 27 giugno
@@ -1049,13 +1054,13 @@ Uruguay
 18 giugno
 12 luglio
 15 maggio
-14 settembre
-2 giugno
-6 giugno
-18 marzo
 
 Entrata in vigore
 
+1957
+1977
+1949
+1962
 1958
 1949
 1949
@@ -1096,11 +1101,11 @@ Entrata in vigore
 1957
 1993
 1997
-1956
-2006
-1957
-1954
 
+25 febbraio
+14 ottobre
+4 luglio
+10 gennaio
 19 giugno
 4 luglio
 4 luglio
@@ -1141,11 +1146,11 @@ Entrata in vigore
 18 giugno
 12 luglio
 15 maggio
-14 settembre
-2 giugno
-6 giugno
-18 marzo
 
+1958
+1978
+1950
+1962
 1958
 1950
 1950
@@ -1186,10 +1191,6 @@ Entrata in vigore
 1958
 1994
 1998
-1957
-2007
-1958
-1955
 11
 
 0.822.719.7
@@ -1202,12 +1203,20 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Ucraina
+Uganda
+Ungheria
+Uruguay
 Vanuatu
 Venezuela
-Yemen (Sana'a)
+Yemen
 Zambia
 Zimbabwe
 
+14 settembre
+2 giugno
+6 giugno
+18 marzo
 28 agosto
 20 settembre
 29 luglio
@@ -1216,44 +1225,46 @@ Zimbabwe
 
 Entrata in vigore
 
+1956
+2006
+1957
+1954
 2006
 1982
 1976
 1996
 2003
 
+14 settembre
+2 giugno
+6 giugno
+18 marzo
 28 agosto
 20 settembre
 29 luglio
 2 settembre
 9 aprile
 
+1957
+2007
+1958
+1955
 2007
 1983
 1977
 1997
 2004
 
-Riserve e dichiarazioni, vedi qui appresso.
-Dal 15 ott. 1963 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
+essere consultati sul sito internet dell’Organizzazione internazionale del lavoro:
+www.ilo.org/ilolex/french/convdisp1.htm oppure ottenuti presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Dal 15 ott. 1963 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata
 una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
 dichiarazione cinese del 6 giu. 1997, la Convenzione è applicabile anche alla RAS Hong
 Kong dal 1° lug. 1997.
-b Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
-l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente sulle relazioni di diritto costituzionale interne al Regno.
-c La ratificazione non si applica nell’Irlanda del nord.
+b La ratificazione non si applica nell’Irlanda del nord.
 *
-a
-
-Riserve e dichiarazioni
-Gibilterra
-Articoli 2 e 3: La legge sancirà talune restrizioni per le funzioni esercitabili da parte
-degli stranieri in quanto membri di un sindacato.
-Lesotho
-Articolo 2: I funzionari dell’amministrazione penitenziaria sono sottoposti alle stesse
-leggi e regolamenti dei funzionari di polizia.
-Sant’Elena
-Articolo 3: I fondi di un sindacato possono essere spesi solo per scopi previsti dalle
-leggi nazionali.
 
 12

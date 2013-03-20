@@ -4,8 +4,8 @@ sr: "0.822.719.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/689_689_689"
 title: "Übereinkommen Nr. 87 vom 9. Juli 1948 über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechtes"
 lang: "de"
-version: "2010-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20100812/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20100812-de-pdf-a.pdf"
+version: "2013-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20130321/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20130321-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 26. November 19742
 Schweizerische Ratifikationsurkunde hinterlegt am 25. März 1975
 In Kraft getreten für die Schweiz am 25. März 1976
 
-(Stand am 12. August 2010)
+(Stand am 21. März 2013)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrate des Internationalen Arbeitsamtes nach San Francisco einberufen wurde und am 17. Juni 1948 zu ihrer einunddreissigsten Tagung zusammengetreten ist,
@@ -275,7 +275,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 12. August 20107
+Geltungsbereich am 21. März 20137
 Vertragsstaaten
 
 Ratifikation
@@ -319,6 +319,8 @@ Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
+El Salvador
+Eritrea
 
 6. November
 3. Juni
@@ -439,6 +441,8 @@ Ecuador
 5. Dezember
 3. August
 29. Mai
+6. September
+22. Februar
 
 1997
 1960
@@ -451,6 +455,8 @@ Ecuador
 1956
 1978 N
 1967
+2006
+2000
 
 1. Juli
 2. Juni
@@ -463,6 +469,8 @@ Ecuador
 5. Dezember
 3. August
 29. Mai
+6. September
+22. Februar
 
 1997
 1961
@@ -475,16 +483,8 @@ Ecuador
 1957
 1978
 1968
-
-El Salvador
-
-6. September
-
-2006
-
-6. September
-
 2007
+2001
 
 7
 
@@ -492,9 +492,8 @@ El Salvador
 
 Inkrafttreten
 
-AS 1976 695, 1982 836, 1985 289, 1992 672, 2005 1747, 2008 29 und 2010 3811.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1976 695, 1982 836, 1985 289, 1992 672, 2005 1747, 2008 29, 2010 3811 und
+2013 965. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.822.719.7
 
@@ -507,7 +506,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Eritrea
 Estland
 Fidschi
 Finnland
@@ -550,8 +548,10 @@ Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
+Kongo (Kinshasa)
+Kroatien
+Kuba
 
-22. Februar
 22. März
 17. April
 20. Januar
@@ -559,7 +559,6 @@ Kongo (Brazzaville)
 27. April
 19. März
 
-2000
 1994
 2002
 1950
@@ -567,7 +566,6 @@ Kongo (Brazzaville)
 1955
 1954
 
-22. Februar
 22. März
 17. April
 20. Januar
@@ -575,7 +573,6 @@ Kongo (Brazzaville)
 27. April
 19. März
 
-2001
 1995
 2003
 1951
@@ -618,6 +615,9 @@ Kongo (Brazzaville)
 16. November
 23. Oktober
 10. November
+20. Juni
+8. Oktober
+25. Juni
 
 1990
 1955
@@ -654,6 +654,9 @@ Kongo (Brazzaville)
 1976
 1978 N
 1960 N
+2001
+1991 N
+1952
 
 13. März
 27. April
@@ -690,6 +693,9 @@ Kongo (Brazzaville)
 16. November
 23. Oktober
 10. November
+20. Juni
+8. Oktober
+25. Juni
 
 1990
 1955
@@ -726,115 +732,113 @@ Kongo (Brazzaville)
 1977
 1978
 1960
-
+2002
+1991
+1953
 9
 
 0.822.719.7
 
-Arbeitnehmerschutz
-
 Vertragsstaaten
+
+Arbeitnehmerschutz
 
 Ratifikation
 Nachfolgeerklärung (N)
 
-Kongo (Kinshasa)
-Kroatien
-Kuba
 Kuwait
-Lesotho*
-Lettland
-Liberia
-Libyen
-Litauen
-Luxemburg
-Madagaskar
-Malawi
-Mali
-Malta
-Mauretanien
-Mauritius
-Mazedonien
-Mexiko
-Moldau
-Mongolei
-Montenegro
-Mosambik
-Myanmar
-Namibia
-Nicaragua
-Niederlande
-Arubab
-Niederländische Antillen
-Niger
-Nigeria
-Norwegen
-Österreich
-Pakistan
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
-Philippinen
-Polen
-Portugal
-Ruanda
-Rumänien
-Russland
-Sambia
-
-20. Juni
-8. Oktober
-25. Juni
 21. September
+Lesotho*
 31. Oktober
+Lettland
 27. Januar
+Liberia
 25. Mai
+Libyen
 4. Oktober
+Litauen
 26. September
+Luxemburg
 3. März
+Madagaskar
 1. November
+Malawi
 19. November
-22. September
+Malediven
 4. Januar
+Mali
+22. September
+Malta
+4. Januar
+Mauretanien
 20. Juni
+Mauritius
 1. April
+Mazedonien
 17. November
+Mexiko
 1. April
+Moldau
 12. August
+Mongolei
 3. Juni
+Montenegro
 3. Juni
+Mosambik
 23. Dezember
+Myanmar
 4. März
+Namibia
 3. Januar
+Nicaragua
 31. Oktober
+Niederlande
 7. März
+Aruba
 1. Januar
+Curaçao
 25. Juni
+Niederländische Antillen
+25. Juni
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+25. Juni
+Sint Maarten
+25. Juni
+Niger
 27. Februar
+Nigeria
 17. Oktober
+Norwegen
 4. Juli
+Österreich
 18. Oktober
+Pakistan
 14. Februar
+Panama
 3. Juni
+Papua-Neuguinea
 2. Juni
+Paraguay
 28. Juni
+Peru
 2. März
+Philippinen
 29. Dezember
+Polen
 25. Februar
+Portugal
 14. Oktober
+Ruanda
 8. November
+Rumänien
 28. Mai
+Russland
 10. August
-2. September
-
 10
 
 Inkrafttreten
 
-2001
-1991 N
-1952
 1961
 1966 N
 1992
@@ -844,6 +848,7 @@ Inkrafttreten
 1958
 1960 N
 1999
+2013
 1960 N
 1965
 1961 N
@@ -860,26 +865,8 @@ Inkrafttreten
 1950
 1986
 1951
-1961 N
-1960 N
-1949
-1950
 1951
-1958
-2000
-1962
-1960
-1953
-1957
-1977
-1988
-1957
-1956
-1996
 
-20. Juni
-8. Oktober
-25. Juni
 21. September
 31. Oktober
 27. Januar
@@ -889,6 +876,7 @@ Inkrafttreten
 3. März
 1. November
 19. November
+4. Januar
 22. September
 4. Januar
 20. Juni
@@ -905,26 +893,8 @@ Inkrafttreten
 7. März
 1. Januar
 25. Juni
-27. Februar
-17. Oktober
-4. Juli
-18. Oktober
-14. Februar
-3. Juni
-2. Juni
-28. Juni
-2. März
-29. Dezember
-25. Februar
-14. Oktober
-8. November
-28. Mai
-10. August
-2. September
+25. Juni
 
-2002
-1991
-1953
 1962
 1966
 1993
@@ -934,6 +904,7 @@ Inkrafttreten
 1959
 1960
 2000
+2014
 1960
 1966
 1961
@@ -950,6 +921,46 @@ Inkrafttreten
 1951
 1986
 1951
+1951
+
+1951
+1951
+1961 N
+1960 N
+1949
+1950
+1951
+1958
+2000
+1962
+1960
+1953
+1957
+1977
+1988
+1957
+1956
+
+25. Juni
+25. Juni
+27. Februar
+17. Oktober
+4. Juli
+18. Oktober
+14. Februar
+3. Juni
+2. Juni
+28. Juni
+2. März
+29. Dezember
+25. Februar
+14. Oktober
+8. November
+28. Mai
+10. August
+
+1951
+1951
 1961
 1960
 1950
@@ -965,7 +976,6 @@ Inkrafttreten
 1989
 1958
 1957
-1997
 
 0.822.719.7
 
@@ -976,6 +986,8 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
+Sambia
+2. September
 Samoa
 30. Juni
 San Marino
@@ -1049,7 +1061,7 @@ Vanuatu
 28. August
 Venezuela
 20. September
-Vereinigtes Königreichc
+Vereinigtes Königreichb
 27. Juni
 Bermudas
 10. Januar
@@ -1063,11 +1075,10 @@ Guernsey
 27. Juni
 Insel Man
 27. Juni
-Jersey
-27. Juni
 
 Inkrafttreten
 
+1996
 2008
 1986
 1992
@@ -1112,8 +1123,8 @@ Inkrafttreten
 1958
 1949
 1949
-1949
 
+2. September
 30. Juni
 19. Dezember
 17. Juni
@@ -1158,8 +1169,8 @@ Inkrafttreten
 19. Juni
 4. Juli
 4. Juli
-4. Juli
 
+1997
 2009
 1987
 1993
@@ -1204,7 +1215,6 @@ Inkrafttreten
 1958
 1950
 1950
-1950
 11
 
 0.822.719.7
@@ -1216,58 +1226,51 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
+Jersey
 Montserrat
 St. Helena*
 Zentralafrikanische Republik
 Zypern
 
+27. Juni
 26. November
 26. Mai
 27. Oktober
 24. Mai
 
 *
+
 a
 
 b
 
-c
+12
 
 Inkrafttreten
 
+1949
 1962
 1966
 1960 N
 1966
 
+4. Juli
 26. November
 26. Mai
 27. Oktober
 24. Mai
 
+1950
 1962
 1966
 1960
 1967
 
-Vorbehalte und Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlich. Die französischen
+und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Vom 15. Oktober 1963 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen
-war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung
-betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs
-der Niederlande.
 Die Ratifikation gilt nicht für Nordirland.
-
-Vorbehalte und Erklärungen
-Gibraltar
-Artikel 2 und 3: Es bestehen bestimmte gesetzliche Beschränkungen bezüglich der
-Funktionen, die Ausländer als Gewerkschaftsmitglieder ausüben können.
-Lesotho
-Artikel 2: Gefängnisbeamte unterliegen denselben Rechtsvorschriften wie die Polizei.
-St. Helena
-Artikel 3: Die Mittel einer Gewerkschaft dürfen nur für im innerstaatlichen Recht
-bestimmte Zwecke verausgabt werden.
-
-12
