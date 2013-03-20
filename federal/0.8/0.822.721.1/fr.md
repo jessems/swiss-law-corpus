@@ -4,8 +4,8 @@ sr: "0.822.721.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1961/810_824_840"
 title: "Convention n<sup>o</sup> 111 du 25 juin 1958 concernant la discrimination en matière d'emploi et de profession (avec recommandation)"
 lang: "fr"
-version: "2009-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/810_824_840/20090109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-810_824_840-20090109-fr-pdf-a.pdf"
+version: "2013-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/810_824_840/20130321/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-810_824_840-20130321-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 15 juin 19611
 Instrument de ratification déposé par la Suisse le 13 juillet 1961
 Entrée en vigueur pour la Suisse le 13 juillet 1962
 
-(Etat le 9 janvier 2009)
+(Etat le 21
+
+mars 2013)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -388,7 +390,7 @@ d’assurer la coordination de toutes les mesures prises à cet effet.
 
 Discrimination en matière d’emploi et de profession
 
-Champ d’application le 9 janvier 20094
+Champ d’application le 21 mars 20134
 Etats parties
 
 Ratification
@@ -432,8 +434,6 @@ Chine
 Macaoa b
 Chypre
 Colombie
-Comores
-Congo (Brazzaville)
 
 1er octobre
 5 mars
@@ -472,8 +472,6 @@ Congo (Brazzaville)
 20 décembre
 2 février
 4 mars
-17 mars
-26 novembre
 
 4
 
@@ -516,8 +514,6 @@ Entrée en vigueur
 1999
 1968
 1969
-2004
-1999
 
 1er octobre
 5 mars
@@ -556,8 +552,6 @@ Entrée en vigueur
 20 décembre
 2 février
 4 mars
-17 mars
-26 novembre
 
 1970
 1998
@@ -596,11 +590,11 @@ Entrée en vigueur
 1999
 1969
 1970
-2005
-2000
 
+RO 1973 1681, 1975 2503, 1982 842, 1984 578, 1985 606, 1987 1419, 1991 623,
+2005 1855, 2009 721, 2013 969.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 9
 
@@ -614,6 +608,8 @@ Ratification
 Déclaration de
 succession (S)
 
+Comores
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
@@ -656,9 +652,9 @@ Guinée-Bissau
 Guyana
 Haïti
 Honduras
-Hongrie
-Inde
 
+17 mars
+26 novembre
 20 juin
 4 décembre
 1er mars
@@ -691,6 +687,8 @@ Inde
 
 Entrée en vigueur
 
+2004
+1999
 2001
 1998
 1962
@@ -744,11 +742,9 @@ Entrée en vigueur
 9 novembre 1976
 20 juin
 1960
-20 juin
-1961
-3 juin
-1960
 
+17 mars
+26 novembre
 20 juin
 4 décembre
 1er mars
@@ -777,6 +773,8 @@ Entrée en vigueur
 9 mai
 9 mai
 
+2005
+2000
 2002
 1999
 1963
@@ -830,10 +828,6 @@ Entrée en vigueur
 9 novembre 1977
 20 juin
 1961
-20 juin
-1962
-3 juin
-1961
 
 Discrimination en matière d’emploi et de profession
 
@@ -847,6 +841,8 @@ succession (S)
 
 Entrée en vigueur
 
+Hongrie
+Inde
 Indonésie
 Iran
 Iraq
@@ -859,6 +855,7 @@ Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
+Kiribati
 Koweït
 Laos
 Lesotho
@@ -871,6 +868,7 @@ Luxembourg
 Macédoine
 Madagascar
 Malawi
+Maldives
 Mali
 Malte
 Maroc
@@ -887,11 +885,11 @@ Nicaragua
 Niger
 Nigéria
 Norvège
-Nouvelle-Zélande*
-Tokelau
-Ouganda
-Ouzbékistan
 
+20 juin
+1961
+3 juin
+1960
 7 juin
 1999
 30 juin
@@ -915,6 +913,8 @@ Ouzbékistan
 2001
 31 mars
 1992 S
+17 juin
+2009
 1er décembre 1966
 13 juin
 2008
@@ -936,6 +936,8 @@ Ouzbékistan
 1961
 22 mars
 1965
+4 janvier
+2013
 2 mars
 1964
 1er juillet
@@ -962,15 +964,11 @@ Ouzbékistan
 2 octobre
 2002
 24 septembre 1959
-3 juin
-1983
-3 juin
-1983
-2 juin
-2005
-13 juillet
-1992 S
 
+20 juin
+1962
+3 juin
+1961
 7 juin
 2000
 30 juin
@@ -994,6 +992,8 @@ Ouzbékistan
 2002
 31 mars
 1992
+17 juin
+2010
 1er décembre 1967
 13 juin
 2009
@@ -1015,6 +1015,8 @@ Ouzbékistan
 1962
 22 mars
 1966
+4 janvier
+2014
 2 mars
 1965
 1er juillet
@@ -1041,14 +1043,6 @@ Ouzbékistan
 2 octobre
 2003
 24 septembre 1960
-3 juin
-1984
-3 juin
-1984
-2 juin
-2006
-13 juillet
-1992
 11
 
 0.822.721.1
@@ -1061,6 +1055,10 @@ Ratification
 Déclaration de
 succession (S)
 
+Nouvelle-Zélande*
+Tokelau
+Ouganda
+Ouzbékistan
 Pakistan
 Panama
 Papouasie-Nouvelle-Guinée
@@ -1082,6 +1080,7 @@ Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines
+Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
 Sénégal
@@ -1092,6 +1091,7 @@ Slovaquie
 Slovénie
 Somalie
 Soudan
+Soudan du Sud
 Sri Lanka
 Suède
 Suisse
@@ -1099,13 +1099,11 @@ Swaziland
 Syrie
 Tadjikistan
 Tanzanie
-Tchad
-Togo
-Trinité-et-Tobago
-Tunisie
-Turkménistan
-Turquie
 
+3 juin
+3 juin
+2 juin
+13 juillet
 24 janvier
 16 mai
 2 juin
@@ -1127,6 +1125,7 @@ Turquie
 25 août
 19 décembre
 9 novembre
+13 avril
 30 juin
 1er juin
 13 novembre
@@ -1137,6 +1136,7 @@ Turquie
 29 mai
 8 décembre
 22 octobre
+29 avril
 27 novembre
 20 juin
 13 juillet
@@ -1144,17 +1144,15 @@ Turquie
 10 mai
 26 novembre
 26 février
-29 mars
-8 novembre
-26 novembre
-14 septembre
-15 mai
-19 juillet
 
 12
 
 Entrée en vigueur
 
+1983
+1983
+2005
+1992 S
 1961
 1966
 2000
@@ -1176,6 +1174,7 @@ Entrée en vigueur
 2000
 1986
 2001
+2012
 2008
 1982 S
 1967
@@ -1186,6 +1185,7 @@ Entrée en vigueur
 1992 S
 1961
 1970
+2012
 1998
 1962
 1961
@@ -1193,13 +1193,11 @@ Entrée en vigueur
 1960
 1993 S
 2002
-1966
-1983
-1970
-1959
-1997
-1967
 
+3 juin
+3 juin
+2 juin
+13 juillet
 24 janvier
 16 mai
 2 juin
@@ -1221,6 +1219,7 @@ Entrée en vigueur
 25 août
 19 décembre
 9 novembre
+13 avril
 30 juin
 1er juin
 13 novembre
@@ -1231,6 +1230,7 @@ Entrée en vigueur
 29 mai
 8 décembre
 22 octobre
+29 avril
 27 novembre
 20 juin
 13 juillet
@@ -1238,13 +1238,11 @@ Entrée en vigueur
 10 mai
 26 novembre
 26 février
-29 mars
-8 novembre
-26 novembre
-14 septembre
-15 mai
-19 juillet
 
+1984
+1984
+2006
+1992
 1962
 1966
 2001
@@ -1266,6 +1264,7 @@ Entrée en vigueur
 2001
 1987
 2002
+2013
 2009
 1982
 1968
@@ -1276,6 +1275,7 @@ Entrée en vigueur
 1992
 1962
 1971
+2013
 1999
 1963
 1962
@@ -1283,12 +1283,6 @@ Entrée en vigueur
 1961
 1993
 2003
-1967
-1984
-1971
-1960
-1998
-1968
 
 0.822.721.1
 
@@ -1300,6 +1294,12 @@ Ratification
 Déclaration de
 succession (S)
 
+Tchad
+Togo
+Trinité-et-Tobago
+Tunisie
+Turkménistan
+Turquie
 Ukraine
 Uruguay
 Vanuatu
@@ -1309,6 +1309,12 @@ Yémen
 Zambie
 Zimbabwe
 
+29 mars
+8 novembre
+26 novembre
+14 septembre
+15 mai
+19 juillet
 4 août
 16 novembre
 28 juillet
@@ -1323,6 +1329,12 @@ b
 
 Entrée en vigueur
 
+1966
+1983
+1970
+1959
+1997
+1967
 1961
 1989
 2006
@@ -1332,6 +1344,12 @@ Entrée en vigueur
 1979
 1999
 
+29 mars
+8 novembre
+26 novembre
+14 septembre
+15 mai
+19 juillet
 4 août
 16 novembre
 28 juillet
@@ -1341,6 +1359,12 @@ Entrée en vigueur
 23 octobre
 23 juin
 
+1967
+1984
+1971
+1960
+1998
+1968
 1962
 1990
 2007
