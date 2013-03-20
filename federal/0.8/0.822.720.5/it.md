@@ -4,8 +4,8 @@ sr: "0.822.720.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/485_507_507"
 title: "Convenzione n. 105 del 25 giugno 1957 concernente la soppressione del lavoro forzato"
 lang: "it"
-version: "2010-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20100817/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20100817-it-pdf-a.pdf"
+version: "2013-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20130321/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20130321-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 18 giugno 19582
 Ratificata dalla Svizzera con strumento depositato il 18 luglio 1958
 Entrata in vigore per la Svizzera il 18 luglio 1959
 
-(Stato 17 agosto 2010)
+(Stato 21 marzo 2013)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -164,7 +164,7 @@ I testi francese e inglese della presente convenzione fanno ugualmente fede.
 
 Tutela dei lavoratori
 
-Campo d’applicazione il 17 agosto 20107
+Campo d’applicazione il 21 marzo 20137
 Stati partecipanti
 
 Ratifica
@@ -198,16 +198,13 @@ Brasile
 Bulgaria
 Burkina Faso
 Burundi
+Cambogia
 Camerun
 Canada
 Capo Verde
 Ceca, Repubblica
 Ciad
 Cile
-Cina
-Hong Konga
-Macaob c
-Cipro
 
 16 maggio
 27 febbraio
@@ -236,12 +233,19 @@ Cipro
 23 marzo
 25 agosto
 11 marzo
+23 agosto
 3 settembre
 14 luglio
 3 aprile
 6 agosto
 8 giugno
 1° febbraio
+
+7
+
+4
+
+Entrata in vigore
 
 1963
 1997
@@ -270,6 +274,7 @@ Cipro
 1999
 1997
 1963 S
+1999
 1962 S
 1959
 1979 S
@@ -304,6 +309,7 @@ Cipro
 23 marzo
 25 agosto
 11 marzo
+23 agosto
 3 settembre
 14 luglio
 3 aprile
@@ -338,6 +344,7 @@ Cipro
 2000
 1998
 1963
+2000
 1962
 1960
 1979
@@ -345,32 +352,10 @@ Cipro
 1962
 2000
 
-6 giugno
-20 dicembre
-23 settembre
-
-1997
-1999
-1960 S
-
-1° luglio
-20 dicembre
-23 settembre
-
-1997
-1999
-1960
-
-7
-
-4
-
-Entrata in vigore
-
-RU 1973 1684, 1975 2502, 1982 840, 1985 290, 1992 673, 2005 1853, 2008 31 e
-2010 3991.
+RU 1973 1684, 1975 2502, 1982 840, 1985 290, 1992 673, 2005 1853, 2008 31, 2010
+3991 e 2013 967.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 0.822.720.5
 
@@ -378,10 +363,10 @@ La soppressione del lavoro forzato. Conv.
 
 Stati partecipanti
 
-Ratifica
-Dichiarazione di
-successione (S)
-
+Cina
+Hong Konga
+Macaob c
+Cipro
 Colombia
 Comore
 Congo (Brazzaville)
@@ -419,14 +404,14 @@ Georgia
 Germania
 Ghana
 Giamaica
-Gibuti
-Giordania
-Grecia
-Grenada
-Guatemala
-Guinea
-Guinea Equatoriale
 
+Ratifica
+Dichiarazione di
+successione (S)
+
+6 giugno
+20 dicembre
+23 settembre
 7 giugno
 23 ottobre
 26 novembre
@@ -464,16 +449,12 @@ Guinea Equatoriale
 22 giugno
 15 dicembre
 26 dicembre
-3 agosto
-31 marzo
-30 marzo
-9 luglio
-9 dicembre
-11 luglio
-13 agosto
 
 Entrata in vigore
 
+1997
+1999
+1960 S
 1963
 1978 S
 1999
@@ -511,14 +492,10 @@ Entrata in vigore
 1959
 1958
 1962 S
-1978 S
-1958
-1962
-1979 S
-1959
-1961
-2001
 
+1° luglio
+20 dicembre
+23 settembre
 7 giugno
 23 ottobre
 26 novembre
@@ -556,14 +533,10 @@ Entrata in vigore
 22 giugno
 15 dicembre
 26 dicembre
-3 agosto
-31 marzo
-30 marzo
-9 luglio
-9 dicembre
-11 luglio
-13 agosto
 
+1997
+1999
+1960
 1964
 1978
 2000
@@ -601,13 +574,7 @@ Entrata in vigore
 1960
 1959
 1962
-1978
-1959
-1963
-1979
-1960
-1962
-2002
+
 5
 
 0.822.720.5
@@ -620,6 +587,13 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Gibuti
+Giordania
+Grecia
+Grenada
+Guatemala
+Guinea
+Guinea Equatoriale
 Guinea-Bissau
 Guyana
 Haiti
@@ -645,26 +619,23 @@ Libia
 Lituania
 Lussemburgo
 Macedonia
+Madagascar
 Malawi
+Maldive
 Mali
 Malta
 Marocco
 Mauritania
 Maurizio
 Messico
-Moldova
-Madagascar
-Mongolia
-Montenegro
-Mozambico
-Namibia
-Nauru
-Nepal
-Nicaragua
-Niger
-Nigeria
-Norvegia
 
+3 agosto
+31 marzo
+30 marzo
+9 luglio
+9 dicembre
+11 luglio
+13 agosto
 21 febbraio
 8 giugno
 4 marzo
@@ -690,30 +661,27 @@ Norvegia
 26 settembre
 24 luglio
 15 luglio
+6 giugno
 19 novembre
+4 gennaio
 28 maggio
 4 gennaio
 1° dicembre
 3 aprile
 2 dicembre
 1° giugno
-10 marzo
-6 giugno
-15 marzo
-3 giugno
-6 giugno
-15 novembre
-5 settembre
-30 agosto
-31 ottobre
-23 marzo
-17 ottobre
-14 aprile
 
 6
 
 Entrata in vigore
 
+1978 S
+1958
+1962
+1979 S
+1959
+1961
+2001
 1977 S
 1966 S
 1958
@@ -739,26 +707,23 @@ Entrata in vigore
 1994
 1964
 2003
+2007
 1999
+2013
 1962
 1965 S
 1966
 1997
 1969 S
 1959
-1993
-2007
-2005
-2006 S
-1977
-2000
-1968 S
-2007
-1967
-1962
-1960 S
-1958
 
+3 agosto
+31 marzo
+30 marzo
+9 luglio
+9 dicembre
+11 luglio
+13 agosto
 21 febbraio
 8 giugno
 4 marzo
@@ -784,26 +749,23 @@ Entrata in vigore
 26 settembre
 24 luglio
 15 luglio
+6 giugno
 19 novembre
+4 gennaio
 28 maggio
 4 gennaio
 1° dicembre
 3 aprile
 2 dicembre
 1° giugno
-10 marzo
-6 giugno
-15 marzo
-3 giugno
-6 giugno
-15 novembre
-5 settembre
-30 agosto
-31 ottobre
-23 marzo
-17 ottobre
-14 aprile
 
+1978
+1959
+1963
+1979
+1960
+1962
+2002
 1977
 1966
 1959
@@ -829,25 +791,15 @@ Entrata in vigore
 1995
 1965
 2004
+2008
 2000
+2014
 1963
 1965
 1967
 1998
 1969
 1960
-1994
-2008
-2006
-2006
-1978
-2001
-1968
-2008
-1968
-1963
-1960
-1959
 
 0.822.720.5
 
@@ -859,14 +811,29 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Moldova
+Mongolia
+Montenegro
+Mozambico
+Namibia
+Nauru
+Nepal
+Nicaragua
+Niger
+Nigeria
+Norvegia
 Nuova Zelanda
 Isole Cook
 Niue
 Tokelau
 Oman
 Paesi Bassi
-Antille olandesi
-Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
 Panama
 Papua Nuova Guinea
@@ -874,6 +841,7 @@ Paraguay
 Perù
 Polonia
 Portogallo
+Qatar
 Regno Unito
 Anguilla
 Bermuda
@@ -885,33 +853,86 @@ Isole Vergini britanniche
 Jersey
 Montserrat
 Sant’Elena
-Qatar
 Rep. Centrafricana
-Romania
-Ruanda
-Russia
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Samoa
-San Marino
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
-Sierra Leone
-Siria
-Slovacchia
-Slovenia
 
+10 marzo
+15 marzo
+3 giugno
+6 giugno
+15 novembre
+5 settembre
+30 agosto
+31 ottobre
+23 marzo
+17 ottobre
+14 aprile
 14 giugno
 28 settembre
 14 giugno
 14 giugno
 21 luglio
+
+1993
+2005
+2006 S
+1977
+2000
+1968 S
+2007
+1967
+1962
+1960 S
+1958
+1968
+1973
+1968
+1968
+2005
+
+10 marzo
+15 marzo
+3 giugno
+6 giugno
+15 novembre
+5 settembre
+30 agosto
+31 ottobre
+23 marzo
+17 ottobre
+14 aprile
+14 giugno
+28 settembre
+14 giugno
+14 giugno
+21 luglio
+
+1994
+2006
+2006
+1978
+2001
+1968
+2008
+1968
+1963
+1960
+1959
+1969
+1973
+1969
+1969
+2006
+
+18 febbraio
+
+1959
+
+18 febbraio
+
+1960
+
 18 febbraio
 18 febbraio
-1° gennaio
 15 febbraio
 16 maggio
 1° maggio
@@ -919,6 +940,7 @@ Slovenia
 6 dicembre
 30 luglio
 23 novembre
+2 febbraio
 30 dicembre
 20 agosto
 10 giugno
@@ -930,35 +952,10 @@ Slovenia
 17 marzo
 10 giugno
 10 giugno
-2 febbraio
 9 giugno
-3 agosto
-18 settembre
-2 luglio
-12 ottobre
-14 maggio
-21 ottobre
-30 giugno
-1° febbraio
-4 maggio
-6 febbraio
-28 luglio
-10 luglio
-13 giugno
-23 ottobre
-29 settembre
-24 giugno
 
-Entrata in vigore
-
-1968
-1973
-1968
-1968
-2005
 1959
 1959
-1986
 1960
 1966
 1976 S
@@ -966,6 +963,7 @@ Entrata in vigore
 1960
 1958
 1959
+2007
 1957
 1958
 1958
@@ -977,31 +975,8 @@ Entrata in vigore
 1959
 1958
 1958
-2007
 1964
-1998
-1962 S
-1998
-2000
-1980 S
-1998 S
-2008
-1995
-2005
-1978 S
-1961
-2003
-1961 S
-1958
-1997
-1997
 
-14 giugno
-28 settembre
-14 giugno
-14 giugno
-21 luglio
-18 febbraio
 18 febbraio
 18 febbraio
 15 febbraio
@@ -1011,42 +986,20 @@ Entrata in vigore
 6 dicembre
 30 luglio
 23 novembre
-17 gennaio
-17 gennaio
-17 gennaio
-17 gennaio
-17 marzo
-17 marzo
-17 gennaio
-17 gennaio
-17 marzo
-17 gennaio
-17 gennaio
 2 febbraio
+17 gennaio
+17 gennaio
+17 gennaio
+17 gennaio
+17 marzo
+17 marzo
+17 gennaio
+17 gennaio
+17 marzo
+17 gennaio
+17 gennaio
 9 giugno
-3 agosto
-18 settembre
-2 luglio
-12 ottobre
-14 maggio
-31 maggio
-30 giugno
-1° febbraio
-4 maggio
-6 febbraio
-28 luglio
-10 luglio
-13 giugno
-23 ottobre
-29 settembre
-24 giugno
 
-1969
-1973
-1969
-1969
-2006
-1960
 1960
 1960
 1961
@@ -1056,35 +1009,20 @@ Entrata in vigore
 1961
 1959
 1960
-1959
-1959
-1959
-1959
-1959
-1959
-1959
-1959
-1959
-1959
-1959
 2008
-1965
-1999
-1962
-1999
-2001
-1980
-1995
-2009
-1996
-2006
-1978
-1962
-2004
-1961
 1959
-1998
-1998
+1959
+1959
+1959
+1959
+1959
+1959
+1959
+1959
+1959
+1959
+1965
+
 7
 
 0.822.720.5
@@ -1097,12 +1035,30 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Romania
+Ruanda
+Russia
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
+Samoa
+San Marino
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Siria
+Slovacchia
+Slovenia
 Somalia
 Spagna
 Sri Lanka
 Stati Uniti*
 Sudafrica
 Sudan
+Sudan del Sud
 Suriname
 Svezia
 Svizzera
@@ -1120,18 +1076,31 @@ Uganda
 Ungheria
 Uruguay
 Uzbekistan
-Vanuatu
-Venezuela
-Yemend
-Zambia
-Zimbabwe
 
+3 agosto
+18 settembre
+2 luglio
+12 ottobre
+14 maggio
+21 ottobre
+13 aprile
+30 giugno
+1° febbraio
+4 maggio
+6 febbraio
+28 luglio
+10 luglio
+13 giugno
+23 ottobre
+29 settembre
+24 giugno
 18 novembre
 6 novembre
 7 gennaio
 25 settembre
 5 marzo
 22 ottobre
+29 aprile
 15 giugno
 2 giugno
 18 luglio
@@ -1149,31 +1118,35 @@ Zimbabwe
 4 gennaio
 22 novembre
 15 dicembre
-28 agosto
-16 novembre
-14 aprile
-22 febbraio
-27 agosto
-
-*
-
-a
-
-b
-c
-
-d
 
 8
 
 Entrata in vigore
 
+1998
+1962 S
+1998
+2000
+1980 S
+1998 S
+2012
+2008
+1995
+2005
+1978 S
+1961
+2003
+1961 S
+1958
+1997
+1997
 1960 S
 1967
 2003
 1991
 1997
 1970
+2012
 1976 S
 1958
 1958
@@ -1191,18 +1164,31 @@ Entrata in vigore
 1994
 1968
 1997
-2006
-1964
-1969 S
-1965
-1998
 
+3 agosto
+18 settembre
+2 luglio
+12 ottobre
+14 maggio
+31 maggio
+13 aprile
+30 giugno
+1° febbraio
+4 maggio
+6 febbraio
+28 luglio
+10 luglio
+13 giugno
+23 ottobre
+29 settembre
+24 giugno
 18 novembre
 6 novembre
 7 gennaio
 25 settembre
 5 marzo
 22 ottobre
+29 aprile
 15 giugno
 2 giugno
 18 luglio
@@ -1220,18 +1206,31 @@ Entrata in vigore
 4 gennaio
 22 novembre
 15 dicembre
-28 agosto
-16 novembre
-14 aprile
-22 febbraio
-27 agosto
 
+1999
+1962
+1999
+2001
+1980
+1995
+2013
+2009
+1996
+2006
+1978
+1962
+2004
+1961
+1959
+1998
+1998
 1960
 1968
 2004
 1992
 1998
 1971
+2013
 1976
 1959
 1959
@@ -1249,6 +1248,52 @@ Entrata in vigore
 1995
 1969
 1998
+
+0.822.720.5
+
+La soppressione del lavoro forzato. Conv.
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Vanuatu
+Venezuela
+Yemend
+Zambia
+Zimbabwe
+
+28 agosto
+16 novembre
+14 aprile
+22 febbraio
+27 agosto
+
+*
+
+a
+
+b
+c
+
+d
+
+Entrata in vigore
+
+2006
+1964
+1969 S
+1965
+1998
+
+28 agosto
+16 novembre
+14 aprile
+22 febbraio
+27 agosto
+
 2007
 1965
 1969
@@ -1258,8 +1303,8 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
 essere consultati sul sito internet dell’Organizzazione internazionale del lavoro:
-http://www.ilo.org/ilolex/french/convdisp1.htm oppure ottenuti presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+www.ilo.org/ilolex/french/convdisp1.htm oppure ottenuti presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dal 25 nov. 1959 al 30 giu. no 1997 la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
@@ -1271,3 +1316,11 @@ amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della 
 Macao.
 22 mag. 1990: Unificazione della Repubblica Araba dello Yemen e della Repubblica
 Democratica Popolare dello Yemen che diventano Repubblica dello Yemen.
+
+9
+
+0.822.720.5
+
+10
+
+Tutela dei lavoratori
