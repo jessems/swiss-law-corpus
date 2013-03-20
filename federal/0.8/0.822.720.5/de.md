@@ -4,8 +4,8 @@ sr: "0.822.720.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/485_507_507"
 title: "Übereinkommen Nr. 105 vom 25. Juni 1957 über die Abschaffung der Zwangsarbeit"
 lang: "de"
-version: "2010-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20100817/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20100817-de-pdf-a.pdf"
+version: "2013-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20130321/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20130321-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. Juni 19582
 Schweizerische Ratifikationsurkunde hinterlegt am 18. Juli 1958
 In Kraft getreten für die Schweiz am 18. Juli 1959
 
-(Stand am 17. August 2010)
+(Stand am 21. März 2013)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -173,7 +173,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Abschaffung der Zwangsarbeit
 
-Geltungsbereich am 17. August 20107
+Geltungsbereich am 21. März 20137
 Vertragsstaaten
 
 Ratifikation
@@ -223,8 +223,8 @@ Deutschland
 
 16. Mai
 1963
-1958
 23. Oktober
+1958
 27. Februar
 1997
 12. Juni
@@ -365,9 +365,9 @@ Deutschland
 
 7
 
-AS 1973 1684, 1975 2502, 1982 840, 1985 290, 1992 673, 2005 1853, 2008 31 und 2010
-3991. Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1973 1684, 1975 2502, 1982 840, 1985 290, 1992 673, 2005 1853, 2008 31,
+2010 3991 und 2013 967. Eine aktualisierte Fassung des Geltungsbereichs findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 5
 
@@ -423,10 +423,10 @@ Italien
 Jamaika
 Jemend
 Jordanien
+Kambodscha
 Kamerun
 Kanada
 Kap Verde
-Kasachstan
 
 28. Februar
 1983 N
@@ -493,13 +493,13 @@ Kasachstan
 1969 N
 31. März
 1958
+23. August
+1999
 3. September 1962 N
 14. Juli
 1959
 3. April
 1979 N
-18. Mai
-2001
 
 28. Februar
 1983
@@ -566,13 +566,13 @@ Kasachstan
 1969
 31. März
 1959
+23. August
+2000
 3. September 1962
 14. Juli
 1960
 3. April
 1979
-18. Mai
-2002
 
 6
 
@@ -588,6 +588,7 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Kasachstan
 Katar
 Kenia
 Kirgisistan
@@ -608,6 +609,7 @@ Litauen
 Luxemburg
 Madagaskar
 Malawi
+Malediven
 Mali
 Malta
 Marokko
@@ -624,23 +626,22 @@ Nauru
 Nepal
 Neuseeland
 Cook-Inseln
-Niue
 Tokelau
 Nicaragua
 Niederlande
 Aruba
-Niederländische Antillen
-Niger
-Nigeria
+Curaçao
 
+18. Mai
+2001
 2. Februar
 2007
 13. Januar
 1964 N
 18. Februar
 1999
-2000 N
 3. Februar
+2000 N
 7. Juni
 1963
 23. Oktober
@@ -669,6 +670,8 @@ Nigeria
 6. Juni
 2007
 19. November 1999
+4. Januar
+2013
 28. Mai
 1962
 4. Januar
@@ -698,8 +701,6 @@ Nigeria
 28. September 1973
 14. Juni
 1968
-14. Juni
-1968
 31. Oktober
 1967
 18. Februar
@@ -708,11 +709,9 @@ Nigeria
 1986
 18. Februar
 1959
-23. März
-1962
-17. Oktober
-1960 N
 
+18. Mai
+2002
 2. Februar
 2008
 13. Januar
@@ -749,6 +748,8 @@ Nigeria
 6. Juni
 2008
 19. November 2000
+4. Januar
+2014
 28. Mai
 1963
 4. Januar
@@ -778,8 +779,6 @@ Nigeria
 28. September 1973
 14. Juni
 1969
-14. Juni
-1969
 31. Oktober
 1968
 18. Februar
@@ -788,24 +787,18 @@ Nigeria
 1960
 18. Februar
 1960
-23. März
-1963
-17. Oktober
-1960
+
 7
 
 0.822.720.5
 
-Arbeitnehmerschutz
-
 Vertragsstaaten
 
-Ratifikation
-Nachfolgeerklärung
-(N)
-
-Inkrafttreten
-
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Niue
+Sint Maarten
+Nigeria
 Norwegen
 Oman
 Österreich
@@ -823,6 +816,7 @@ Russland
 St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
+Salomoninseln
 Sambia
 Samoa
 San Marino
@@ -842,15 +836,26 @@ Spanien
 Sri Lanka
 Südafrika
 Sudan
+Südsudan
 Suriname
-Swasiland
-Syrien
-Tadschikistan
-Tansania
-Thailand
-Togo
-Trinidad und Tobago
+8
 
+Arbeitnehmerschutz
+
+Ratifikation
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+18. Februar
+1959
+14. Juni
+1968
+18. Februar
+1959
+17. Oktober
+1960 N
 14. April
 1958
 21. Juli
@@ -879,14 +884,16 @@ Trinidad und Tobago
 2000
 14. Mai
 1980 N
-1998 N
 21. Oktober
+1998 N
+13. April
+2012
 22. Februar
 1965
 30. Juni
 2008
-1995
 1. Februar
+1995
 4. Mai
 2005
 15. Juni
@@ -910,27 +917,25 @@ Trinidad und Tobago
 1997
 18. November 1960 N
 6. November 1967
-2003
 7. Januar
+2003
 5. März
 1997
 22. Oktober
 1970
+29. April
+2012
 15. Juni
 1976 N
-28. Februar
-1979
-23. Oktober
-1958
-23. September 1999
-22. Juni
-1964 N
-2. Dezember 1969
-10. Juli
-1999
-24. Mai
-1963 N
 
+18. Februar
+1960
+14. Juni
+1969
+18. Februar
+1960
+17. Oktober
+1960
 14. April
 1959
 21. Juli
@@ -961,6 +966,8 @@ Trinidad und Tobago
 1980
 31. Mai
 1995
+13. April
+2013
 22. Februar
 1966
 30. Juni
@@ -996,22 +1003,10 @@ Trinidad und Tobago
 1998
 22. Oktober
 1971
+29. April
+2013
 15. Juni
 1976
-28. Februar
-1980
-23. Oktober
-1959
-23. September 2000
-22. Juni
-1964
-2. Dezember 1970
-10. Juli
-2000
-24. Mai
-1963
-
-8
 
 0.822.720.5
 
@@ -1025,6 +1020,13 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Swasiland
+Syrien
+Tadschikistan
+Tansania
+Thailand
+Togo
+Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
@@ -1050,9 +1052,19 @@ Jersey
 Montserrat
 St. Helena
 Vereinigte Staaten*
-Zentralafrikanische Republik
-Zypern
 
+28. Februar
+1979
+23. Oktober
+1958
+23. September 1999
+22. Juni
+1964 N
+2. Dezember 1969
+10. Juli
+1999
+24. Mai
+1963 N
 8. Juni
 1961
 6. August
@@ -1073,8 +1085,8 @@ Zypern
 28. August
 2006
 16. November 1964
-1997
 24. Februar
+1997
 30. Dezember 1957
 20. August
 1958
@@ -1097,10 +1109,19 @@ Zypern
 10. Juni
 1958
 25. September 1991
-9. Juni
-1964
-23. September 1960 N
 
+28. Februar
+1980
+23. Oktober
+1959
+23. September 2000
+22. Juni
+1964
+2. Dezember 1970
+10. Juli
+2000
+24. Mai
+1963
 8. Juni
 1962
 6. August
@@ -1127,8 +1148,8 @@ Zypern
 1959
 17. Januar
 1959
-1959
 17. Januar
+1959
 17. Januar
 1959
 17. Januar
@@ -1146,6 +1167,28 @@ Zypern
 17. Januar
 1959
 25. September 1992
+
+9
+
+0.822.720.5
+
+Arbeitnehmerschutz
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Zentralafrikanische Republik
+Zypern
+
+9. Juni
+1964
+23. September 1960 N
+
 9. Juni
 1965
 23. September 1960
@@ -1159,9 +1202,11 @@ c
 
 d
 
+10
+
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: http://www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der Direktion für
+und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Vom 25. Nov. 1959 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
@@ -1176,11 +1221,3 @@ der chinesischen Erklärung vom 13. Dez. 1999 ist das Übereink. seit dem 20. De
 auch in der SAR Macau anwendbar.
 22. Mai 1990: Vereinigung der Jemenitischen Arabischen Republik und der
 Demokratischen Volksrepublik Jemen zur Republik Jemen.
-
-9
-
-0.822.720.5
-
-10
-
-Arbeitnehmerschutz

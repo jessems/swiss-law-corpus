@@ -4,8 +4,8 @@ sr: "0.822.720.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/485_507_507"
 title: "Convention n<sup>o</sup> 105 du 25 juin 1957 concernant l'abolition du travail forcé"
 lang: "fr"
-version: "2010-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20100817/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20100817-fr-pdf-a.pdf"
+version: "2013-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20130321/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20130321-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,29 +20,29 @@ Approuvée par l’Assemblée fédérale le 18 juin 19581
 Instrument de ratification déposé par la Suisse le 18 juillet 1958
 Entrée en vigueur pour la Suisse le 18 juillet 1959
 
-(Etat le 17
+(Etat le 21
 
-août 2010)
+mars 2013)
 
 La Conférence générale de l’Organisation internationale du Travail,
-Convoquée à Genève par le Conseil d’administration du Bureau international du
+convoquée à Genève par le Conseil d’administration du Bureau international du
 Travail, et s’y étant réunie le 5 juin 1957, en sa quarantième session;
-Après avoir examiné la question du travail forcé, qui constitue le quatrième point à
+après avoir examiné la question du travail forcé, qui constitue le quatrième point à
 l’ordre du jour de la session;
-Après avoir pris note des dispositions de la convention sur le travail forcé, 19302;
-Après avoir noté que la convention de 19263 relative à l’esclavage prévoit que des
+après avoir pris note des dispositions de la convention sur le travail forcé, 19302;
+après avoir noté que la convention de 19263 relative à l’esclavage prévoit que des
 mesures utiles doivent être prises pour éviter que le travail forcé ou obligatoire
 n’amène des conditions analogues à l’esclavage et que la convention supplémentaire
 de 19564 relative à l’abolition de l’esclavage, de la traite des esclaves et des institutions et pratiques analogues à l’esclavage vise à obtenir l’abolition complète de la
 servitude pour dettes et du servage;
-Après avoir noté que la convention sur la protection du salaire, 1949, énonce que le
+après avoir noté que la convention sur la protection du salaire, 1949, énonce que le
 salaire sera payé à intervalles réguliers et interdit les modes de paiement qui privent
 le travailleur de toute possibilité réelle de quitter son emploi;
-Après avoir décidé d’adopter d’autres propositions relatives à l’abolition de certaines
+après avoir décidé d’adopter d’autres propositions relatives à l’abolition de certaines
 formes de travail forcé ou obligatoire constituant une violation des droits de
 l’homme tels qu’ils sont visés par la Charte des Nations Unies5 et énoncés dans la
 Déclaration universelle des droits de l’homme;
-Après avoir décidé que ces propositions prendraient la forme d’une convention
+après avoir décidé que ces propositions prendraient la forme d’une convention
 internationale,
 adopte, ce vingt-cinquième jour de juin mil neuf cent cinquante-sept, la convention
 ci-après, qui sera dénommée Convention sur l’abolition du travail forcé, 1957.
@@ -173,7 +173,7 @@ foi.
 
 Abolition du travail forcé
 
-Champ d’application le 17 août 20106
+Champ d’application le 21 mars 20136
 Etats parties
 
 Ratification
@@ -209,6 +209,7 @@ Brésil
 Bulgarie
 Burkina Faso
 Burundi
+Cambodge
 Cameroun
 Canada
 Cap-Vert
@@ -216,7 +217,6 @@ Chili
 Chine
 Hong Konga
 Macaob c
-Chypre
 
 16 mai
 5 mars
@@ -247,14 +247,11 @@ Chypre
 23 mars
 25 août
 11 mars
+23 août
 3 septembre
 14 juillet
 3 avril
 1er février
-
-6
-
-Entrée en vigueur
 
 1963
 1997
@@ -285,15 +282,11 @@ Entrée en vigueur
 1999
 1997
 1963 S
+1999
 1962 S
 1959
 1979 S
 1999
-
-6 juin
-1997
-20 décembre 1999
-23 septembre 1960 S
 
 16 mai
 5 mars
@@ -324,6 +317,7 @@ Entrée en vigueur
 23 mars
 25 août
 11 mars
+23 août
 3 septembre
 14 juillet
 3 avril
@@ -358,20 +352,32 @@ Entrée en vigueur
 2000
 1998
 1963
+2000
 1962
 1960
 1979
 2000
 
-1er juillet
-1997
-20 décembre 1999
-23 septembre 1960
+6 juin
+20 décembre
 
-RO 1973 1684, 1975 2502, 1982 840, 1985 290, 1992 673, 2005 1853, 2008 31
-et 2010 3991.
+1997
+1999
+
+1er juillet
+20 décembre
+
+1997
+1999
+
+6
+
+Entrée en vigueur
+
+RO 1973 1684, 1975 2502, 1982 840, 1985 290, 1992 673, 2005 1853, 2008 31,
+2010 3991, 2013 967.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 5
 
@@ -385,6 +391,7 @@ Ratification
 Déclaration de
 succession (S)
 
+Chypre
 Colombie
 Comores
 Congo (Brazzaville)
@@ -428,8 +435,8 @@ Guinée
 Guinée équatoriale
 Guinée-Bissau
 Guyana
-Haïti
 
+23 septembre
 7 juin
 23 octobre
 26 novembre
@@ -473,12 +480,12 @@ Haïti
 13 août
 21 février
 8 juin
-4 mars
 
 6
 
 Entrée en vigueur
 
+1960 S
 1963
 1978 S
 1999
@@ -522,8 +529,8 @@ Entrée en vigueur
 2001
 1977 S
 1966 S
-1958
 
+23 septembre
 7 juin
 23 octobre
 26 novembre
@@ -567,8 +574,8 @@ Entrée en vigueur
 13 août
 21 février
 8 juin
-4 mars
 
+1960
 1964
 1978
 2000
@@ -612,7 +619,6 @@ Entrée en vigueur
 2002
 1977
 1966
-1959
 
 0.822.720.5
 
@@ -626,6 +632,7 @@ succession (S)
 
 Entrée en vigueur
 
+Haïti
 Honduras
 Hongrie
 Inde
@@ -653,6 +660,7 @@ Luxembourg
 Macédoine
 Madagascar
 Malawi
+Maldives
 Mali
 Malte
 Maroc
@@ -668,9 +676,9 @@ Nauru
 Népal
 Nicaragua
 Niger
-Nigéria
-Norvège
 
+4 mars
+1958
 4 août
 1958
 4 janvier
@@ -699,8 +707,8 @@ Norvège
 1964 S
 18 février
 1999
-2000 S
 3 février
+2000 S
 21 septembre 1961
 14 juin
 2001
@@ -720,6 +728,8 @@ Norvège
 6 juin
 2007
 19 novembre 1999
+4 janvier
+2013
 28 mai
 1962
 4 janvier
@@ -746,11 +756,9 @@ Norvège
 1967
 23 mars
 1962
-17 octobre
-1960 S
-14 avril
-1958
 
+4 mars
+1959
 4 août
 1959
 4 janvier
@@ -800,6 +808,8 @@ Norvège
 6 juin
 2008
 19 novembre 2000
+4 janvier
+2014
 28 mai
 1963
 4 janvier
@@ -826,10 +836,6 @@ Norvège
 1968
 23 mars
 1963
-17 octobre
-1960
-14 avril
-1959
 7
 
 0.822.720.5
@@ -842,6 +848,8 @@ Ratification
 Déclaration de
 succession (S)
 
+Nigéria
+Norvège
 Nouvelle-Zélande
 Iles Cook
 Nioué
@@ -854,8 +862,11 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines
 Pologne
@@ -881,12 +892,43 @@ Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Marin
-Saint-Vincent-et-les Grenadines
-Samoa
-Sao Tomé-et-Principe
-Sénégal
-Serbie
 
+17 octobre
+14 avril
+14 juin
+28 septembre
+14 juin
+14 juin
+21 juillet
+4 juin
+15 décembre
+15 février
+16 mai
+1er mai
+16 mai
+18 février
+1er janvier
+18 février
+
+1960 S
+1958
+1968
+1973
+1968
+1968
+2005
+1963 S
+1997
+1960
+1966
+1976 S
+1968
+1959
+1986
+1959
+
+17 octobre
+14 avril
 14 juin
 28 septembre
 14 juin
@@ -900,7 +942,27 @@ Serbie
 16 mai
 18 février
 18 février
-1er janvier
+18 février
+
+1960
+1959
+1969
+1973
+1969
+1969
+2006
+1963
+1998
+1961
+1967
+1976
+1969
+1960
+1960
+1960
+
+18 février
+18 février
 6 décembre
 17 novembre
 30 juillet
@@ -926,30 +988,9 @@ Serbie
 14 mai
 12 octobre
 1er février
-21 octobre
-30 juin
-4 mai
-28 juillet
-10 juillet
 
-8
-
-Entrée en vigueur
-
-1968
-1973
-1968
-1968
-2005
-1963 S
-1997
-1960
-1966
-1976 S
-1968
 1959
 1959
-1986
 1960
 1960
 1958
@@ -975,24 +1016,7 @@ Entrée en vigueur
 1980 S
 2000
 1995
-1998 S
-2008
-2005
-1961
-2003
 
-14 juin
-28 septembre
-14 juin
-14 juin
-21 juillet
-4 juin
-15 décembre
-15 février
-16 mai
-1er mai
-16 mai
-18 février
 18 février
 18 février
 6 décembre
@@ -1020,24 +1044,7 @@ Entrée en vigueur
 14 mai
 12 octobre
 1er février
-31 mai
-30 juin
-4 mai
-28 juillet
-10 juillet
 
-1969
-1973
-1969
-1969
-2006
-1963
-1998
-1961
-1967
-1976
-1969
-1960
 1960
 1960
 1961
@@ -1065,11 +1072,10 @@ Entrée en vigueur
 1980
 2001
 1996
-1995
-2009
-2006
-1962
-2004
+
+8
+
+Entrée en vigueur
 
 0.822.720.5
 
@@ -1081,12 +1087,19 @@ Ratification
 Déclaration de
 succession (S)
 
+Saint-Vincent-et-les Grenadines
+Salomon, Iles
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie
 Seychelles
 Sierra Leone
 Slovaquie
 Slovénie
 Somalie
 Soudan
+Soudan du Sud
 Sri Lanka
 Suède
 Suisse
@@ -1110,12 +1123,19 @@ Yémend
 Zambie
 Zimbabwe
 
+21 octobre
+13 avril
+30 juin
+4 mai
+28 juillet
+10 juillet
 6 février
 13 juin
 29 septembre
 24 juin
 18 novembre
 22 octobre
+29 avril
 7 janvier
 2 juin
 18 juillet
@@ -1143,19 +1163,21 @@ Zimbabwe
 
 a
 
-b
-c
-
-d
-
 Entrée en vigueur
 
+1998 S
+2012
+2008
+2005
+1961
+2003
 1978 S
 1961 S
 1997
 1997
 1960 S
 1970
+2012
 2003
 1958
 1958
@@ -1179,12 +1201,19 @@ Entrée en vigueur
 1965
 1998
 
+31 mai
+13 avril
+30 juin
+4 mai
+28 juillet
+10 juillet
 6 février
 13 juin
 29 septembre
 24 juin
 18 novembre
 22 octobre
+29 avril
 7 janvier
 2 juin
 18 juillet
@@ -1208,12 +1237,19 @@ Entrée en vigueur
 22 février
 27 août
 
+1995
+2013
+2009
+2006
+1962
+2004
 1978
 1961
 1998
 1998
 1960
 1971
+2013
 2004
 1959
 1959
@@ -1239,14 +1275,36 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de l’Organisation internationale
-du travail: http://www.ilo.org/ilolex/french/convdisp1.htm ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale
+du travail: www.ilo.org/ilolex/french/convdisp1.htm ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 Du 25 nov. 1959 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. Le 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est
 également applicable à la RAS Hong Kong à partir dudit 1er juillet 1997.
+
+9
+
+0.822.720.5
+
+Etats parties
+
+b
+c
+
+d
+
+10
+
+Protection des travailleurs
+
+Ratification
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
 Applicable sans modification.
 Du 4 oct. 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base
 d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
@@ -1255,11 +1313,3 @@ En vertu de la déclaration chinoise du 13 déc. 1999, la Convention est égalem
 applicable à la RAS Macao à partir du 20 déc. 1999.
 22.05.1990: Unification de la République Arabe du Yémen et la République
 démocratique populaire du Yémen en la République du Yémen.
-
-9
-
-0.822.720.5
-
-10
-
-Protection des travailleurs
