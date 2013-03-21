@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protokoll Nr. 2 vom 22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (mit Tabellen)"
 lang: "de"
-version: "2012-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20120324/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20120324-de-pdf-a.pdf"
+version: "2013-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20130322/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20130322-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 3. Oktober 19722
 Schweizerische. Ratifikation mitgeteilt am 21. Dezember 1972
 In Kraft getreten am 1. Januar 1973
 
-(Stand am 24. März 2012)
+(Stand am 22. März 2013)
 
 Art. 1
 
@@ -718,7 +718,6 @@ Speiseessig
 
 Tabelle III8
 Referenzpreise der EU und der Schweiz auf dem Inlandsmarkt
-
 Landwirtschaftlicher
 Rohstoff
 
@@ -774,46 +773,46 @@ Eigengewicht
 € per 100 kg
 Eigengewicht
 
-49.25
+52.60
 –
-40.25
-–
-–
-98.30
-616.00
-430.40
-1090.10
+44.50
 –
 –
-41.75
-–
-
-25.50
-–
-28.95
+95.50
+603.80
+419.50
+1037.65
 –
 –
-48.75
-366.75
-285.75
-485.55
-–
-–
-17.00
+42.10
 –
 
-23.75
+32.55
+–
+27.65
+–
+–
+57.15
+348.65
+316.45
+383.65
+–
+–
+31.35
+–
+
+20.05
 1.20
-11.30
+16.85
 –
 –
-49.55
-249.25
-144.65
-604.55
+38.35
+255.15
+103.05
+654.00
 –
 38.00
-24.75
+10.75
 170.00
 
 0.00
@@ -830,8 +829,8 @@ Eigengewicht
 0.00
 0.00
 
-Fassung gemäss Art. 1 Bst. a des Beschlusses Nr. 1/2012 des Gemischten Ausschusses
-vom 15. März 2012, in Kraft seit 24. März 2012 (AS 2012 2561).
+Fassung gemäss Art. 1 Bst. a des Beschlusses Nr. 1/2013 des Gemischten Ausschusses
+vom 18. März 2013, in Kraft seit 22. März 2013 (AS 2013 1137).
 
 Prot. Nr. 2
 
@@ -862,18 +861,18 @@ Fr. je 100 kg Eigengewicht
 
 € per 100 kg Eigengewicht
 
-20.00
+17.00
 1.00
-10.00
+14.00
 –
 –
-42.00
-212.00
-123.00
+33.00
+217.00
+88.00
 514.00
 –
 32.00
-21.00
+9.00
 145.00
 
 0.00
@@ -921,6 +920,9 @@ ex 2103.9000
 2106.9030
 2106.9040
 2106.9099
+ex 2202.9090
+2208.9010
+2208.9099
 
 9
 
@@ -930,29 +932,17 @@ Anmerkungen
 
 ausgenommen Mango-Chutney, flüssig
 
-Bereinigt durch Art. 1 der Beschlüsse Nr. 2/2006 des Gemischten Ausschusses vom
-31. Jan. 2006 (AS 2006 1163), Art. 1 Bst. b des Beschlusses Nr. 1/2011 des Gemischten
-Ausschusses vom 14. Jan. 2011 (AS 2011 1217) und des Beschlusses Nr. 1/2012 des Gemischten Ausschusses vom 15. März 2012, in Kraft seit 24. März 2012 (AS 2012 2561).
+Milcherzeugnisse der Positionen 0401 und 0402
+enthaltend
+
+Bereinigt durch Art. 1 des Beschlusses Nr. 2/2006 des Gemischten Ausschusses vom
+31. Jan. 2006 (AS 2006 1163), Art. 1 Bst. b der Beschlüsse Nr. 1/2011 des Gemischten
+Ausschusses vom 14. Jan. 2011 (AS 2011 1217) und Nr. 1/2013 des Gemischten Ausschusses vom 18. März 2013, in Kraft seit 22. März 2013 (AS 2013 1137).
 SR 632.10 Anhang
 
 11
 
 0.632.401.2
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
-Schweizerische Zollposition10
-
-Anmerkungen
-
-ex 2202.9090
-
-Milcherzeugnisse der Positionen 0401 und 0402
-enthaltend
-
-2208.9010
-2208.9099
-
 d)
 
 Mit der Anwendung dieses Protokolls werden die Zölle für die in der folgenden Tabelle aufgeführten Waren in drei einheitlichen jährlichen Schritten auf
@@ -966,6 +956,8 @@ Zollposition
 e)
 
 12
+
+Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 Zoll ab Inkrafttreten
 

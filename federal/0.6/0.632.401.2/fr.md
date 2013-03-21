@@ -4,12 +4,13 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocole n<sup>o</sup> 2 du 22 juillet 1972 concernant certains produits agricoles transformés (avec tableaux)"
 lang: "fr"
-version: "2012-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20120324/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20120324-fr-pdf-a.pdf"
+version: "2013-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20130322/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20130322-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.632.401.2
+
 Texte original
 
 Protocole no 2
@@ -20,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 3 octobre 19722
 Ratification suisse communiquée le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 24 mars 2012)
+(Etat le 22 mars 2013)
 
 Art. 1
 
@@ -732,7 +733,6 @@ Protocole n° 2
 
 Tableau III8
 Prix de référence intérieurs UE et suisses
-
 Matière première agricole
 
 Blé tendre
@@ -783,46 +783,46 @@ fr. par 100 kg net
 
 € par 100 kg net
 
-49.25
+52.60
 –
-40.25
-–
-–
-98.30
-616.00
-430.40
-1090.10
+44.50
 –
 –
-41.75
-–
-
-25.50
-–
-28.95
+95.50
+603.80
+419.50
+1037.65
 –
 –
-48.75
-366.75
-285.75
-485.55
-–
-–
-17.00
+42.10
 –
 
-23.75
+32.55
+–
+27.65
+–
+–
+57.15
+348.65
+316.45
+383.65
+–
+–
+31.35
+–
+
+20.05
 1.20
-11.30
+16.85
 –
 –
-49.55
-249.25
-144.65
-604.55
+38.35
+255.15
+103.05
+654.00
 –
 38.00
-24.75
+10.75
 170.00
 
 0.00
@@ -839,8 +839,8 @@ fr. par 100 kg net
 0.00
 0.00
 
-Nouvelle teneur selon l’art. 1 let. a de la D no 1/2012 du Comité mixte du 15 mars 2012,
-en vigueur depuis le 24 mars 2012 (RO 2012 2561).
+Nouvelle teneur selon l’art. 1 let. a de la D no 1/2013 du Comité mixte Suisse-UE du
+18 mars 2013, en vigueur depuis le 22 mars 2013 (RO 2013 1137).
 
 11
 
@@ -905,18 +905,18 @@ fr. par 100 kg net
 
 € par 100 kg net
 
-20.00
+17.00
 1.00
-10.00
+14.00
 –
 –
-42.00
-212.00
-123.00
+33.00
+217.00
+88.00
 514.00
 –
 32.00
-21.00
+9.00
 145.00
 
 0.00
@@ -950,8 +950,8 @@ Autres que chutney de mangue liquide
 Contenant des composants laitiers des no 0401 et 0402
 
 Mis à jour selon l’art. 1 de la D n° 2/2006 du 31 janv. 2006 (RO 2006 1163), les art. 1
-let. b des D du Comité mixte no 1/2011 et 1/2012 du 14 janv. 2011 (RO 2011 1217) et du
-15 mars 2012, en vigueur depuis le 24 mars 2012 (RO 2012 2561).
+let. b des D du Comité mixte Suisse-UE no 1/2011 du 14 janv. 2011 (RO 2011 1217) et no
+1/2013 du 18 mars 2013, en vigueur depuis le 22 mars 2013 (RO 2013 1137).
 RS 632.10 annexe
 
 0.632.401.2
