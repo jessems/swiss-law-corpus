@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli trasformati"
 lang: "it"
-version: "2012-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20120324/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20120324-it-pdf-a.pdf"
+version: "2013-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20130322/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20130322-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,14 +13,14 @@ format: "pdf"
 
 Testo originale
 
-Protocollo N. 2
+Protocollo n. 2
 riguardante taluni prodotti agricoli trasformati1
 Conchiuso il 22 luglio 1972
 Approvato dall’Assemblea federale il 3 ottobre 19722
 Ratificazione svizzera comunicata il 21 dicembre 1972
 Entrato in vigore per la Svizzera il 1° gennaio 1973
 
-(Stato 24 marzo 2012)
+(Stato 22 marzo 2013)
 
 Art. 1
 
@@ -52,8 +52,8 @@ RU 1972 2997; FF 1972 II 437
 Nuovo testo giusta l’art. 1 n. 2 dell’Acc. del 26 ott. 2004 tra la Confederazione Svizzera e la
 Comunità europea che modifica l’accordo del 22 lug. 1972 tra la Confederazione Svizzera e
 la Comunità economica europea per quanto concerne le disposizioni che si applicano ai
-prodotti agricoli trasformati, approvato dall’Ass. fed. l’8 dic. 2004, in vigore dal 30 mar.
-2005 (RU 2005 1533; FF 2004 5273).
+prodotti agricoli trasformati, approvato dall’AF l’8 dic. 2004, in vigore dal 30 mar. 2005
+(RU 2005 1533; FF 2004 5273).
 2
 Art. 1 n. 1 del 1317 del 3 ott. 1972 (RU 1972 2945).
 3
@@ -229,8 +229,8 @@ ex .10
 
 4
 
-Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE
-del 31 gen. 2006 (RU 2006 1163).
+Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE del 31 gen.
+2006 (RU 2006 1163).
 
 0.632.401.2
 
@@ -417,8 +417,8 @@ ex .90
 
 6
 
-Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE
-del 31 gen. 2006 (RU 2006 1163).
+Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE del 31 gen.
+2006 (RU 2006 1163).
 
 0.632.401.2
 
@@ -747,46 +747,46 @@ netti
 € per 100 kg
 netti
 
-49.25
+52.60
 –
-40.25
-–
-–
-98.30
-616.00
-430.40
-1090.10
+44.50
 –
 –
-41.75
-–
-
-25.50
-–
-28.95
+95.50
+603.80
+419.50
+1037.65
 –
 –
-48.75
-366.75
-285.75
-485.55
-–
-–
-17.00
+42.10
 –
 
-23.75
+32.55
+–
+27.65
+–
+–
+57.15
+348.65
+316.45
+383.65
+–
+–
+31.35
+–
+
+20.05
 1.20
-11.30
+16.85
 –
 –
-49.55
-249.25
-144.65
-604.55
+38.35
+255.15
+103.05
+654.00
 –
 38.00
-24.75
+10.75
 170.00
 
 0.00
@@ -803,8 +803,8 @@ netti
 0.00
 0.00
 
-Nuovo testo giusta l’art. 1 lett. a della Dec. n. 1/2012 del Comitato misto Svizzera–UE
-del 15 mar. 2012, in vigore dal 24 mar. 2012 (RU 2012 2561).
+Nuovo testo giusta l’art. 1 lett. a della Dec. n. 1/2013 del Comitato misto Svizzera–UE
+del 18 mar. 2013, in vigore dal 22 mar. 2013 (RU 2013 1137).
 
 0.632.401.2
 
@@ -826,42 +826,7 @@ Materia prima agricola
 
 Importo di base applicato in
 Svizzera
-Art. 3 par. 2
-
-Importo di base applicato in
-Svizzera Art. 4 par. 2
-
-fr. per 100 kg netti
-
-€ per 100 kg netti
-
-20.00
-1.00
-10.00
-–
-–
-42.00
-212.00
-123.00
-514.00
-–
-32.00
-21.00
-145.00
-
-0.00
-0.00
-0.00
-–
-–
-0.00
-0.00
-0.00
-0.00
-–
-0.00
-0.00
-0.00
+(art. 3 par. 2)
 
 Frumento tenero
 Frumento duro
@@ -879,9 +844,6 @@ Grasso vegetale
 
 c)
 
-Il dazio doganale per i prodotti elencati nella tabella che segue è pari a zero.
-Voce tariffaria svizzera10
-
 1901.9099
 1904.9020
 1905.9040
@@ -895,18 +857,57 @@ ex 2103.9000
 2106.9040
 2106.9099
 
+10
+
+fr. per 100 kg netti
+
+€ per 100 kg netti
+
+17.00
+1.00
+14.00
+–
+–
+33.00
+217.00
+88.00
+514.00
+–
+32.00
+9.00
+145.00
+
+0.00
+0.00
+0.00
+–
+–
+0.00
+0.00
+0.00
+0.00
+–
+0.00
+0.00
+0.00
+
+Il dazio doganale per i prodotti elencati nella tabella che segue è pari a zero.
+Voce tariffaria svizzera10
+
 9
 
-10
+Importo di base applicato
+nell’UE
+(art. 4 par. 2)
 
 Osservazioni
 
 Diverse dal «chutney» di mango liquido
 
-Aggiornata dall’art. 1 della Dec. n. 2/2006 del 31 gen. 2006 (RU 2006 1163),
-dagli art. 1 lett. b delle Dec. n. 1/2011 del Comitato misto Svizzera–UE del
-14 gen. 2011 (RU 2011 1217) e n. 1/2012 del Comitato misto Svizzera–UE
-del 15 mar. 2012, in vigore dal 24 mar. 2012 (RU 2012 2561).
+Aggiornata dall’art. 1 della Dec. n. 2/2006 del 31 gen. 2006 (RU 2006 1163), dagli
+art. 1 lett. b delle Dec. n. 1/2011 del Comitato misto Svizzera–UE del 14 gen. 2011
+(RU 2011 1217) e n. 1/2013 del Comitato misto Svizzera–UE del 18 mar. 2013,
+in vigore dal 22 mar. 2013 (RU 2013 1137).
 RS 632.10, All.
 
 11
