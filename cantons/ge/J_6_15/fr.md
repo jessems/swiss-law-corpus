@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 15"
 title: "Loi sur la fondation officielle de la jeunesse"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/174770/fr"
+version: "2013-03-23"
+source: "https://www.lexfind.ch/tolv/174771/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31357"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ d’Etat.
 3 Elle fixe les prix de pension dans ses établissements et accorde, s’il y a lieu, des prix spéciaux.
 Art. 9 Personnel
 1 La commission nomme, rétribue et révoque le personnel administratif et domestique qui lui est nécessaire.
-2 Ce personnel fait partie de la caisse de prévoyance du personnel enseignant de l’instruction publique et des fonctionnaires de l’administration (CIA).
+2 Ce personnel est affilié à la Caisse de prévoyance de l'Etat de Genève. (5)
 Art. 10 Représentation
 La fondation est valablement représentée et engagée vis-à-vis des tiers par la signature collective de son président et d’un membre de la commission et, en cas d’absence du
 président, par la signature collective de deux membres spécialement désignés.
@@ -106,14 +106,17 @@ Entrée en vigueur
 21.09.1973
 15.10.1992
 26.09.2010
+14.09.2012
 
 24.01.1964
 01.01.1974
 01.01.1994
 01.01.2011
+23.03.2013
 
 Modifications :
 1. n.t. : 4
 2. n.t. : 5/1
 3. n.t. : 5
 4. n.t. : 5/2
+5. n.t. : 9/2
