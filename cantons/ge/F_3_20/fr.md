@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 20"
 title: "Loi sur les procédés de réclame"
 lang: "fr"
-version: "2012-09-15"
-source: "https://www.lexfind.ch/tolv/173337/fr"
+version: "2013-03-23"
+source: "https://www.lexfind.ch/tolv/173339/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31230"
 format: "pdf"
 ---
@@ -36,7 +36,8 @@ b) les procédés de réclame dans les vitrines d’exposition des commerces, in
 c) les procédés de réclame dans les galeries marchandes situées à l’intérieur d’un bâtiment;
 d) les plaques professionnelles de petites dimensions;
 e) les procédés de réclame utilisés durant et sur les lieux des manifestations temporaires de nature culturelle ou sportive;
-f) les procédés de réclame sur les véhicules, remorques et autres moyens de transports, à moins que ceux-ci ne soient utilisés dans un but exclusivement publicitaire.
+f) les procédés de réclame sur les véhicules, remorques et autres moyens de transports, à moins que ceux-ci ne soient utilisés dans un but exclusivement publicitaire;
+g) l’affichage politique gratuit soumis à la législation sur l’exercice des droits politiques. (11)
 3 La signalisation touristique, agri-touristique et la signalisation directionnelle en faveur des hôtels, accueils et vente à la ferme, restaurants et autres établissements publics, ainsi que
 des entreprises, sont régies par l’ordonnance fédérale du 5 septembre 1979 sur la signalisation routière.
 Art. 4 Autorisation
@@ -65,7 +66,7 @@ application de l’article 10 de la loi sur les constructions et les installatio
 Art. 8 Procédés interdits du fait de l’emplacement ou du support utilisé
 1 Sont interdits tous les procédés de réclame qui, par leur emplacement, leur dimension, leur forme, leur couleur, leur éclairage, leur luminosité ou leur diffusion, nuisent à l’esthétique ou
 à la tranquillité d’un site, d’un point de vue, d’un bâtiment, d’un quartier, d’une voie publique, d’une localité, d’un lac, d’un élément de végétation ou d’un cours d’eau, ou qui peuvent
-porter atteinte à la sécurité routière ou àl’ordre public.
+porter atteinte à la sécurité routière ou à l’ordre public.
 2 Les procédés de réclame sur les façades borgnes des bâtiments sont en principe interdits.
 3 L’autorité compétente tient compte dans sa décision des différents intérêts en présence; elle peut accorder des dérogations à l’occasion de manifestations temporaires d’intérêt
 général.
@@ -92,8 +93,8 @@ Art. 15 Taxes et redevances
 1 Les autorisations concernant les procédés de réclame situés, diffusés ou faisant saillie sur le domaine public, ne sont délivrées que contre paiement d’une taxe fixe ou d’une
 redevance annuelle.
 2 Les saillies sur le domaine public sont comptées à partir de la limite de propriété. Le mur de l’immeuble, sis à front de la voie publique, est présumé limite de propriété.
-3 Les taxes fixes sont perçues pour les procédés de réclame provisoires ou temporaires. Elles ne sont perçues qu’une fois lors de la délivrance de l’autorisation.
 
+3 Les taxes fixes sont perçues pour les procédés de réclame provisoires ou temporaires. Elles ne sont perçues qu’une fois lors de la délivrance de l’autorisation.
 4 Les redevances annuelles sont dues chaque année pendant toute la durée du procédé de réclame. Elles se fractionnent par trimestre de l’année civile pour la première année. Pour
 les années suivantes, elles restent dues pour l’année entière, même si le procédé de réclame n’a existé qu’une partie de l’année.
 5 Le montant des taxes fixes et des redevances annuelles varie entre 10 F et 500 F le m 2 . Les procédés de réclame sonores, olfactifs ou autres, font l’objet de taxes fixes ou de
@@ -177,8 +178,8 @@ c) la suppression du procédé de réclame.
 2 Le Conseil d’Etat peut ordonner aux communes qu’elles prennent ces mesures administratives.
 Art. 29 Procédure
 1 La commune notifie aux intéressés, par lettre recommandée, les mesures qu’elle ordonne. Elle fixe un délai pour leur exécution, à moins qu’il n’y ait urgence.
-2 Elle peut procéder elle-même à la suppression immédiate des procédés de réclame installés sans autorisation sur le domaine public communal et cantonal qui relève de sa
 
+2 Elle peut procéder elle-même à la suppression immédiate des procédés de réclame installés sans autorisation sur le domaine public communal et cantonal qui relève de sa
 compétence au sens de la présente loi, sur son domaine privé et sur les parcelles privées propriétés des fondations communales sises sur son territoire.(2)
 Art. 30 Travaux d’office
 1 Si le délai d’exécution est expiré sans résultat, il n’est procédé d’office aux mesures ordonnées qu’à l’échéance d’un nouveau délai de 5 jours au moins, imparti par lettre
@@ -283,6 +284,7 @@ Entrée en vigueur
 01.01.2011
 03.09.2012
 29.06.2012
+25.01.2013
 
 12.10.2007
 01.01.2009
@@ -292,6 +294,7 @@ Entrée en vigueur
 01.01.2011
 03.09.2012
 15.09.2012
+23.03.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4, 7/2)
@@ -305,3 +308,4 @@ n.t. : 23/2, 32, 34/1, 35, 36
 8. n.t. : rectification selon 7C/1, B 2 05 (38)
 9. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4, 7/2)
 10. n. : 32A
+11. n. : 3/2g
