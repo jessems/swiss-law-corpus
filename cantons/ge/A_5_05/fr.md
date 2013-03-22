@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2013-02-09"
-source: "https://www.lexfind.ch/tolv/169869/fr"
+version: "2013-03-23"
+source: "https://www.lexfind.ch/tolv/169870/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -200,27 +200,36 @@ L’organe de contrôle au sens de la présente loi peut également fonctionner 
 10 Au terme de ses vérifications, l’organe de contrôle délivre une attestation de conformité à l’attention de l’autorité compétente.
 
 Chapitre VI Affichage et propagande
-Art. 30 Emplacements d’affichage en votation
-1 Les pouvoirs publics mettent gratuitement à la disposition des partis politiques, autres associations ou groupements ayant déposé une prise de position, au moins 3 000
-emplacements d’affichage de mêmes formes et surfaces, à partir du 28e jour précédant le dernier jour du scrutin. (26)
-2 Les emplacements d’affichage gratuit sont répartis en deux catégories, les emplacements regroupés sur panneaux temporaires comportant 21 affiches et les emplacements modulés
-sur panneaux fixes. (26)
-3 Les emplacements d’affichage regroupés sur panneaux temporaires sont attribués dans l’ordre suivant :
+Art. 30(52) Emplacements d’affichage en votation
+1 Les communes mettent gratuitement à la disposition des partis politiques, autres associations ou groupements ayant déposé une prise de position des emplacements d’affichage de
+mêmes formes et surfaces, à partir du 28e jour précédant le dernier jour du scrutin.
+2 Le territoire cantonal comprend au moins 3 000 emplacements d’affichage. Le Conseil d’Etat fixe, par voie réglementaire, le format et le nombre minimal d’emplacements pour chaque
+commune.
+3 L’autorité compétente en matière de droits politiques (ci-après : l’autorité compétente) peut fixer les emplacements d’affichage, après consultation de la commune.
+4 Les emplacements d’affichage sont attribués dans l’ordre suivant :
 a) les affiches des partis politiques siégeant au Grand Conseil (pour les votations fédérales et cantonales) et au Conseil municipal pour les votations communales, dans l’ordre du
 nombre de leurs sièges respectifs dans chacun de ces conseils. Lorsque 2 partis ont le même nombre de sièges, l’ordre alphabétique s’applique;
 b) les affiches des comités d’initiative et référendaire;
-c) le solde de ces emplacements disponibles est réparti entre les autres associations ou groupements, chacun ne pouvant disposer que d’une seule affiche par emplacement. (26)
-4 Les emplacements d’affichage modulé sur panneaux fixes sont attribués comme suit :
-a) ⅔ pour les affiches des partis politiques siégeant au Grand Conseil (pour les votations fédérales et cantonales) ou au Conseil municipal pour les votations communales et des
-comités d’initiative et référendaire;
-b) ⅓ pour les affiches des autres associations ou groupements. (26)
-Emplacements d’affichage en élection
-
-5 Les pouvoirs publics mettent gratuitement à la disposition de chaque parti politique, autre association ou groupement ayant déposé une liste de candidats, un nombre égal
+c) le solde de ces emplacements disponibles est réparti entre les autres partis politiques, associations ou groupements, chacun ne pouvant disposer que d’une seule affiche par
+emplacement.
+5 La demande de pouvoir disposer de panneaux officiels doit être faite par écrit simultanément avec le dépôt de prises de position. Il n’y a pas de droit à l’affichage à un emplacement
+déterminé.
+6 L’autorité compétente fixe les modalités de dépôt des affiches.
+7 L’autorité compétente peut mandater un tiers pour procéder à la répartition, au collage et à l’entretien de l’affichage. Elle prend en charge les frais y relatifs.
+Art. 30A(52) Emplacements d’affichage en élection
+1 Les communes mettent gratuitement à la disposition de chaque parti politique, autre association ou groupement ayant déposé une liste de candidats, un nombre égal
 d’emplacements d’affichage de mêmes formes et surfaces, à partir du :
 a) 28e jour précédant le dernier jour du scrutin pour les élections des Chambres fédérales, du Grand Conseil et des Conseils municipaux;
-b) 14e jour précédant le dernier jour du scrutin pour les autres élections cantonales et communales. (26)
-6 La demande de pouvoir disposer de panneaux officiels doit être faite par écrit simultanément avec le dépôt de listes de candidats ou de prises de position. (26)
+b) 14e jour précédant le dernier jour du scrutin pour les autres élections cantonales et communales.
+2 Le Conseil d’Etat fixe, par voie réglementaire, le format et le nombre minimal d’emplacements pour chaque commune.
+3 L’autorité compétente peut fixer les emplacements d’affichage, après consultation de la commune.
+4 La demande de pouvoir disposer de panneaux officiels doit être faite par écrit simultanément avec le dépôt de listes de candidats. Il n’y a pas de droit à l’affichage à un emplacement
+déterminé.
+5 L’autorité compétente fixe les modalités de dépôt des affiches.
+6 L’autorité compétente peut mandater un tiers pour procéder à la répartition, au collage et à l’entretien de l’affichage. Elle prend en charge les frais y relatifs.
+Art. 30B(52) Affichage en cas de proximité entre votation et élection
+Lorsque les périodes d’affichage pour une votation et une élection sont, au moins partiellement, simultanées, l’autorité compétente peut déroger aux règles fixées aux articles 30 et 30A
+en matière de nombres, d’emplacements et de durée d’affichage.
 Art. 31 Imprimé
 1 Tout imprimé, illustré ou non, relatif à une opération électorale et destiné à être diffusé ou exposé à la vue du public doit indiquer :
 a) les nom, prénom et adresse d’une personne majeure, de nationalité suisse, domiciliée dans le canton et jouissant de ses droits politiques, qui en assume la responsabilité;
@@ -246,6 +255,7 @@ Art. 34(9) Décision du service des votations et élections(34)
 1 Le service des votations et élections (34) nomme, selon les propositions des autorités communales pour chaque scrutin et par arrondissement électoral un président et un viceprésident chargés de la direction et de la surveillance des opérations électorales.
 2 Le règlement d’application fixe le montant des indemnités pour les présidents, vice-présidents et secrétaires de locaux de vote.
 Art. 35(9)
+
 Art. 36(46)
 Art. 37 Jurés électoraux
 1 Les jurés électoraux sont désignés par les présidents et vice-présidents parmi les électeurs inscrits sur les listes des rôles électoraux de l’arrondissement électoral. Le service des
@@ -255,7 +265,6 @@ votations et élections(34) fixe le nombre des jurés pour chaque scrutin. Chaqu
 Art. 38(46) Inscription volontaire
 Tout électeur de l’arrondissement électoral, sous réserve de l’article 39, peut demander à la présidence son inscription comme juré avant l’ouverture du scrutin. Les inscriptions sont
 toutefois limitées à la moitié du nombre des jurés convoqués régulièrement.
-
 Art. 39(46) Incompatibilité
 Les citoyens candidats à une élection et les membres de la commission électorale centrale ne peuvent exercer la fonction de président, vice-président ou juré électoral.
 Art. 40(9) Présidence
@@ -324,6 +333,7 @@ jours avant cette date :
 – les recommandations du Grand Conseil ou du Conseil municipal. (35)
 2 En matière cantonale, le commentaire des autorités est rédigé par le Conseil d'Etat. Il comprend une synthèse brève et neutre de chaque objet soumis à votation, défend de façon
 objective le point de vue du Grand Conseil et indique le résultat du vote en mentionnant, le cas échéant, l’avis du Conseil d’Etat et d’importantes minorités.(48) Le Conseil d'Etat soumet
+
 son projet de commentaire au bureau du Grand Conseil, dont il recueille les observations.(35)
 3 En matière communale, le commentaire des autorités est rédigé par l'exécutif. Il comprend une synthèse brève et neutre de chaque objet soumis à votation, défend de façon objective
 le point de vue du Conseil municipal et indique le résultat du vote en mentionnant, le cas échéant, l’avis de l’exécutif et d’importantes minorités. (48) L'exécutif soumet son projet de
@@ -335,7 +345,6 @@ vote, les textes soumis à la votation et les explications y relatives. (35)
 Art. 54(20) Elections
 1 Les électeurs reçoivent de l’Etat, au plus tôt 15 jours avant le jour des élections fédérales et cantonales (Conseil national, Conseil des Etats, Grand Conseil, Conseil d’Etat, élections
 judiciaires) mais au plus tard 10 jours avant cette date, les bulletins électoraux et une notice explicative.
-
 2 Les électeurs inscrits sur le rôle électoral des Suisses de l’étranger reçoivent de l’Etat, au plus tôt 4 semaines avant les élections fédérales et cantonales, les bulletins électoraux et
 une notice explicative.
 3 Les électeurs reçoivent de leur commune, au plus tôt 15 jours avant le jour des élections communales (Conseil municipal, Conseil administratif, maires et adjoints) mais au plus tard 10
@@ -407,6 +416,7 @@ carte de vote dûment remplie et signée, d'autre part.(46)
 Art. 63 Vote par procuration
 Le vote par procuration est interdit.
 Art. 64(38) Nullité des bulletins
+
 1 Les bulletins sont nuls :
 a) s'ils ne sont pas conformes à ceux visés aux articles 50 et 51;
 b) s'ils sont remplis ou modifiés autrement qu'à la main;
@@ -484,6 +494,7 @@ par le Conseil d'Etat, pour une période correspondant à une législature du Gr
 5 La qualité de membre de la commission électorale centrale est incompatible avec tout mandat électif au sein d'une collectivité publique.
 Art. 75B(38) Pouvoirs de contrôle
 1 La commission électorale centrale a accès à toutes les opérations du processus électoral. Elle reçoit sans délai tous les procès-verbaux et les documents établis durant les opérations
+
 électorales.
 2 La commission électorale centrale contrôle également la régularité du vote électronique, ainsi que le fonctionnement des moyens techniques utilisés lors de l'ensemble des opérations
 électorales.
@@ -496,7 +507,6 @@ Le règlement d'application de la présente loi fixe pour le surplus l'organisat
 
 Chapitre XII Publication des résultats
 Art. 76 Publication et affichage
-
 1 Le Conseil d’Etat, au vu du procès-verbal de la récapitulation générale, constate les résultats de l’opération électorale et en ordonne, dans le plus bref délai, la publication dans la
 Feuille d’avis officielle. Cette publication comporte également les résultats des listes qui n’ont pas obtenu le quorum.
 2 Lors d’opérations électorales communales, il est en outre procédé à l’affichage des résultats au pilier public par les soins de la commune.
@@ -563,6 +573,7 @@ La procédure relative au référendum obligatoire ou facultatif, ainsi qu’à 
 Art. 84A(46) Autorité compétente pour le contrôle des signatures
 1 L’autorité compétente au sens de l’article 62, alinéa 1, et de l’article 70, de la loi fédérale sur les droits politiques, du 17 décembre 1976, est la commune.
 2 La commune peut déléguer le contrôle des signatures au service des votations et élections. Cette prestation est facturée.
+
 3 Le Conseil d’Etat fixe par voie réglementaire le tarif des prestations fournies par le service des votations et élections.
 
 Section 2 Référendum et initiative en matière cantonale et municipale
@@ -578,7 +589,6 @@ Art. 86 Procédure
 a) informer par écrit le Conseil d’Etat de leur décision ou, en matière communale, le maire de leur commune;
 b) désigner un mandataire chargé d’agir en leur nom et auquel les communications officielles sont adressées valablement;
 c) soumettre à l’approbation préalable du service des votations et élections un spécimen des listes destinées à recevoir les signatures; (16)
-
 d) pour une initiative, mentionner sur chaque liste de signatures les noms et adresses d’au moins :
 1° 9 électeurs autorisés à la retirer lors d’une initiative cantonale,
 2° 5 électeurs autorisés à la retirer lors d’une initiative municipale. (7)
@@ -653,6 +663,7 @@ que la majorité requise à l’alinéa 2 ait été obtenue. En cas d’égalit�
 
 Chapitre II Elections majoritaires
 Section 1 Système majoritaire
+
 Art. 95 Majorité relative
 La majorité relative est le nombre de voix supérieur à celui des suffrages obtenus par chacun des autres candidats à la même élection.
 Art. 96 Majorité qualifiée
@@ -732,6 +743,7 @@ plus de 2 frères et soeurs.
 Art. 113 Détermination du candidat élu en cas d’incompatibilité
 1 Si des candidats se trouvent dans un cas d’incompatibilité prévu à l’article 112, est élu celui qui obtient le plus grand nombre de suffrages.
 2 En cas d’égalité de suffrages, le candidat le plus âgé est élu.
+
 3 En cas d’égalité de suffrages entre candidats du même âge, il est procédé à un tirage au sort par les soins de la chancellerie d’Etat.
 Art. 114 Démission en cas d’inéligibilité et d’incompatibilité
 Le Conseil d’Etat déclare d’office démissionnaire le conseiller municipal qui se trouve dans un cas d’inéligibilité ou d’incompatibilité et qui n’a pas de lui-même démissionné.
@@ -744,7 +756,6 @@ Art. 116 (23) Conditions
 1 Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils remplissent les conditions prévues par la loi sur l’organisation judiciaire, du
 26 septembre 2010(44). L’article 24, alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la
 première fois à une fonction de magistrat au pouvoir judiciaire, à l’exception des candidats à un poste de juge suppléant ou de juge assesseur ainsi qu’à l’élection de la juridiction des
-
 prud’hommes.
 2 Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d’Etat prononce la nullité de son élection et il est procédé à une élection complémentaire pour pourvoir le
 siège vacant.
@@ -812,6 +823,7 @@ Art. 126 (17) Impression
 1 Les bulletins officiels sont imprimés par le service des votations et élections (34).
 2 Les bulletins imprimés par les organisations professionnelles doivent être du même format que les bulletins officiels.
 3 Ils peuvent porter un signe distinctif.
+
 4 L’utilisation des armoiries publiques est interdite sauf pour le bulletin officiel.
 Art. 127 (17) Exercice du droit de vote
 1 Le vote ne peut s’exercer que par l’utilisation d’un bulletin officiel rempli à la main ou d’un bulletin d’une organisation professionnelle, éventuellement modifié par des inscriptions
@@ -888,6 +900,7 @@ Art. 141 (47) Mode et date
 L'élection des membres de la Cour des comptes a lieu, conformément à l'article 141 de la constitution de la République et canton de Genève, du 24 mai 1847, au cours de la période
 allant du 1er septembre au 15 novembre.
 Art. 142 (31) Conditions
+
 1 Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils remplissent les conditions prévues par la loi sur la Cour des comptes.
 L’article 24, alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la première fois à une fonction
 de magistrat à la Cour des comptes.
@@ -899,7 +912,6 @@ Les magistrats élus doivent faire connaître au Conseil d’Etat, dans les 8 jo
 
 Chapitre III Elections proportionnelles
 Section 1 Système proportionnel applicable aux élections cantonales et municipales
-
 Art. 149 Listes
 1 Les listes doivent porter les noms de :
 a) 15 candidats au moins pour l’élection du Grand Conseil;
@@ -967,6 +979,7 @@ Section 2 Types d’élections proportionnelles
 § 1 Conseil national
 Art. 167 Mode
 1 L’élection du Conseil national a lieu conformément aux dispositions de la loi fédérale sur les droits politiques, du 17 décembre 1976.
+
 2 Le canton forme un seul collège électoral.
 
 § 2 Grand Conseil
@@ -978,7 +991,6 @@ Le Grand Conseil prononce d’office la démission d’un député qui se trouve
 
 § 3 Conseillers municipaux dans les communes
 de plus de 800 habitants
-
 Art. 171 (9) Mode et date
 L’élection des membres des Conseils municipaux a lieu, conformément aux articles 147, 148, 149, 153 et 154 de la constitution genevoise et à la loi sur l’administration des communes,
 au cours de la période allant du 1 er mars au 30 avril.
@@ -1044,6 +1056,7 @@ d) concernant diverses opérations :
 4° participe à une manifestation de caractère politique à l’intérieur du local de vote ainsi qu’à ses abords,
 5° falsifie, altère, contrefait ou reproduit la signature ou une autre mention appuyant le dépôt d’une prise de position, d’une liste de candidats, d’un référendum ou d’une
 initiative.(9)
+
 Art. 184 Jurés électoraux
 1 Les jurés qui, sans justification, ne se présentent pas ou arrivent en retard et ceux qui, pendant le cours des opérations, s’éloignent sans autorisation de la présidence sont passibles
 d’une amende de 100 à 1 000 F.(33)
@@ -1056,7 +1069,6 @@ Art. 186 Complicité
 La complicité est punissable.(33)
 
 Section 2(46) Sanctions administratives
-
 Art. 187 (46) Utilisation illicite des armoiries publiques – amende administrative
 1 Tout contrevenant aux dispositions de l’article 31, alinéa 3, est passible d’une amende administrative d’au maximum 60 000 F.
 2 En cas de récidive, l’amende est au minimum de 5 000 F.
@@ -1183,6 +1195,7 @@ a. : 11, 12/2, 13/1c, 14, 25/4 (sous-note), 31/2b, 36, titre V
 49. n.t. : rectification selon 7C/1, B 2 05 (45/3, 140/2, 140/3)
 50. n.t. : 9
 51. n. : 57/3, 65A/3d
+52. n. : 30A, 30B; n.t. : 30
 
 17.11.2006 27.01.2007
 
@@ -1238,3 +1251,4 @@ a. : 11, 12/2, 13/1c, 14, 25/4 (sous-note), 31/2b, 36, titre V
 03.09.2012 03.09.2012
 11.10.2012 01.01.2013
 13.12.2012 09.02.2013
+25.01.2013 23.03.2013
