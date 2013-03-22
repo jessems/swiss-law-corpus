@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2013-01-26"
-source: "https://www.lexfind.ch/tolv/171252/fr"
+version: "2013-03-23"
+source: "https://www.lexfind.ch/tolv/171255/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -997,9 +997,10 @@ murs séparatifs qui ne sont pas intégrés à un bâtiment.
 Chapitre VII(13) Zones industrielles, artisanales ou ferroviaires
 Art. 80(13) Dispositions applicables
 1 Les constructions édifiées dans la zone industrielle, artisanale ou ferroviaire au sens de l’article 19, alinéas 4 et 5, de la loi
-
 d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, sont soumises aux dispositions applicables à
-la 3e zone, sous réserve, en zone ferroviaire, des exceptions prévues par l’article 19, alinéa 5, dernière phrase, de ladite loi.
+la 2e zone, sous réserve, en zone ferroviaire, des exceptions prévues par l’article 19, alinéa 5, dernière phrase, de ladite
+
+loi.(55)
 2 Des logements ne peuvent être établis dans les zones industrielles ou artisanales que lorsqu’ils sont nécessaires pour
 assurer la garde ou la surveillance des installations.
 
@@ -1034,8 +1035,8 @@ Dérogations
 2 A cet effet, les bâtiments existants sont maintenus. Le département peut toutefois autoriser exceptionnellement leur
 
 reconstruction lorsqu’il s’agit de constructions qui ne méritent pas d’être protégées en raison de leur caractère ou d’un motif
-prépondérant d’intérêt général.
 
+prépondérant d’intérêt général.
 3 Dans les quartiers de la Vieille-Ville, en cas de rénovation ou de transformation, les structures intérieures de même que les
 autres éléments dignes de protection doivent, en règle générale, être sauvegardés.
 4 Dans le secteur sud des anciennes fortifications, en cas de rénovation ou de transformation, les structures porteuses de
@@ -1941,7 +1942,7 @@ n.t. : 7, 137/1, 137/5
 
 01.09.2010
 
-44. n. :114A; n.t. : 59/1, 59/4
+44. n. : 114A; n.t. : 59/1, 59/4
 
 07.03.2010
 
@@ -2012,3 +2013,9 @@ n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2
 30.11.2012
 
 26.01.2013
+
+55. n.t. : 80/1
+
+25.01.2013
+
+23.03.2013
