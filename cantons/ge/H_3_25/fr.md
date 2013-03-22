@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "H 3 25"
-title: "Loi sur l’aéroport international de Genève"
+title: "Loi sur l’Aéroport international de Genève"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/174785/fr"
+version: "2013-03-23"
+source: "https://www.lexfind.ch/tolv/174787/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31358"
 format: "pdf"
 ---
 
-Loi sur l’aéroport international de Genève
+Loi sur l’Aéroport international de Genève
 (LAIG)
 
 H 3 25
@@ -191,7 +191,7 @@ L’établissement est exempt des impôts cantonaux et communaux.
 
 Chapitre IV Commission consultative pour la lutte contre les nuisances dues au trafic aérien
 Art. 22 Principe
-Il est institué une commission consultative pour la lutte contre les nuisances dues au trafic aérien (ci-après : commission consultative).
+Il est institué une commission consultative pour la lutte contre les nuisances dues au trafic aérien (ci-après : la commission consultative).
 Art. 23 Buts en général
 1 La commission consultative a pour but de permettre les échanges d’informations et la concertation nécessaires entre l’établissement, les communes riveraines, les associations de
 
@@ -200,19 +200,19 @@ protection de l’environnement et les utilisateurs, soit en particulier les com
 3 Elle donne son avis sur le bilan écologique de l’aéroport.
 4 Elle présente chaque année au conseil d’administration un rapport sur ses activités.
 Art. 24 Lutte contre le bruit
-La commission consultative doit en particulier donner des avis sur toutes questions concernant le bruit provoqué par les aéronefs utilisant l’aéroport international de Genève ou
+La commission consultative doit en particulier donner des avis sur toutes questions concernant le bruit provoqué par les aéronefs utilisant l’Aéroport international de Genève ou
 survolant le canton, conformément à l’article 93 de l’ordonnance fédérale sur la navigation aérienne, du 14 novembre 1973 (ONA).
 Art. 25 Composition
-1 La commission se compose :
+1 La commission consultative se compose :
 a) du directeur général de l’aéroport et du chef de service chargé des questions d’environnement;
 b) d’un représentant du département de la solidarité et de l’emploi (5);
 c) d’un représentant du département de l’urbanisme (10);
 d) d’un représentant du département chargé de l’environnement (9);
-e) de 5 représentants des communes genevoises sur le territoire desquelles s’étendent les zones de bruit de l’aéroport international de Genève, proposés par l’Association des
+e) de 5 représentants des communes genevoises sur le territoire desquelles s’étendent les zones de bruit de l’Aéroport international de Genève, proposés par l’Association des
 communes genevoises;
 f) d’un représentant des communes françaises concernées, proposé par la sous-préfecture de Gex;
 g) de 2 représentants des associations de protection de l’environnement;
-h) d’un représentant des riverains de l’aéroport international de Genève;
+h) d’un représentant des riverains de l’Aéroport international de Genève;
 i) du représentant des services de la navigation aérienne (5);
 j) d’un représentant des compagnies aériennes utilisant l'aéroport (5);
 k) d’un professionnel de la navigation aérienne (pilote de ligne);
@@ -222,17 +222,17 @@ m) d’un architecte ou ingénieur acousticien.
 Art. 26 Nomination et durée du mandat
 Les membres sont nommés par le Conseil d’Etat pour une période de 4 ans; leur mandat est renouvelable.
 Art. 27 Présidence
-1 La commission est présidée par le directeur général de l’aéroport ou, en son absence, par le chef de service chargé de l’environnement.
+1 La commission consultative est présidée par le directeur général de l’aéroport ou, en son absence, par le chef de service chargé de l’environnement.
 Secrétariat
 
-2 Le secrétariat de la commission est assuré par la direction de l’aéroport.
+2 Le secrétariat de la commission consultative est assuré par la direction de l’aéroport.
 Art. 28 Sous-commissions
-1 La commission peut se subdiviser en sous-commissions pour l’étude de certaines questions spécifiques.
+1 La commission consultative peut se subdiviser en sous-commissions pour l’étude de certaines questions spécifiques.
 2 Les sous-commissions font rapport à la commission plénière qui est seule habilitée à exprimer les avis prévus aux articles 23 et 24.
 Art. 29 Experts
-1 La commission peut s’adjoindre le concours d’experts permanents ou pour l’étude des questions spécifiques.
+1 La commission consultative peut s’adjoindre le concours d’experts permanents ou pour l’étude des questions spécifiques.
 2 Le conseil de direction détermine les conditions de leur collaboration.
-3 La commission peut également entendre des représentants des groupements intéressés.
+3 La commission consultative peut également entendre des représentants des groupements intéressés.
 
 Chapitre V Exploitation
 Art. 30 En général
@@ -284,10 +284,6 @@ Opposition au transfert
 
 2 Si un membre du personnel s’oppose expressément à son transfert, pour un motif reconnu valable, l’office du personnel de l’Etat s’efforce de le replacer aux meilleures conditions
 possibles, notamment au sein de l’administration cantonale ou d’autres établissements publics du canton.
-Caisse de pension
-
-3 Le personnel transféré à l’établissement peut rester affilié à la Caisse de prévoyance du personnel enseignant de l’instruction publique et des fonctionnaires de l’administration du
-canton de Genève (CIA). Le personnel engagé ultérieurement par l’établissement peut également y être affilié.
 Art. 42 Clause abrogatoire
 La loi du 10 mars 1956, instituant une commission consultative de l’aéroport de Genève-Cointrin, est abrogée.
 
@@ -297,7 +293,7 @@ Intitulé
 
 H 3 25
 
-L sur l’aéroport international de Genève
+L sur l’Aéroport international de Genève
 
 Date d'adoption
 
@@ -317,6 +313,7 @@ Entrée en vigueur
 18.05.2010
 06.09.2011
 03.09.2012
+14.09.2012
 
 25.06.1994
 07.02.1997
@@ -328,6 +325,7 @@ Entrée en vigueur
 18.05.2010
 06.09.2011
 03.09.2012
+23.03.2013
 
 Modifications :
 1. n.t. : dénomination du département (25/1c)
@@ -340,3 +338,4 @@ Modifications :
 8. n.t. : rectification selon 7C/1, B 2 05 (25/1c, 25/1d)
 9. n.t. : rectification selon 7C/1, B 2 05 (25/1d)
 10. n.t. : rectification selon 7C/1, B 2 05 (25/1c)
+11. a. : 41/3
