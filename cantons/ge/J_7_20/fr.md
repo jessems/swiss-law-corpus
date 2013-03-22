@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/170787/fr"
+version: "2013-03-23"
+source: "https://www.lexfind.ch/tolv/170789/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30983"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Chapitre II Etablissements médico-sociaux
 Section 1 Définitions et compétences cantonales
 Art. 4 Définition
 1 Les établissements médico-sociaux (ci-après : établissements) sont des institutions qui accueillent, conformément à la planification cantonale, des personnes qui sont, en principe, en
-âge de bénéficier des prestations selon la loi fédérale sur l'assurance vieillesse et survivants, du 20 décembre 1946, et dont l'état de santé, physique ou mentale, exige des aides et
+âge de bénéficier des prestations selon la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, et dont l'état de santé, physique ou mentale, exige des aides et
 des soins sans justifier un traitement hospitalier.
 2 Les établissements peuvent, moyennant une dérogation du département de la solidarité et de l'emploi (ci-après : département), accueillir des personnes plus jeunes, dont l'état de
 santé physique et psychique nécessite un encadrement médico-social.
@@ -122,7 +122,10 @@ médicaments. Les médicaments ainsi commandés sont destinés exclusivement aux
 Art. 17 Rapports de travail et rémunération du personnel
 1 Les rapports de travail entre les établissements et leur personnel sont régis par le droit privé.
 2 L'échelle des traitements de l'ensemble du personnel suit les mêmes principes que ceux appliqués aux membres du personnel de l'Etat et des établissements hospitaliers.
-3 Une convention collective de travail règle les autres questions relatives aux rapports de travail.
+3 Le personnel des établissements est affilié à la Caisse de prévoyance de l'Etat de Genève. Sont réservés les droits du personnel, ou, si elle existe, de la représentation des
+travailleurs au choix de leur institution de prévoyance conformément à l’article 11 de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité, du 25 juin
+1982.(2)
+4 Une convention collective de travail règle les autres questions relatives aux rapports de travail. (2)
 Art. 18 Formation du personnel
 Afin de maintenir et développer des prestations de qualité adaptées à l'évolution des besoins des résidants, chaque établissement veille à assurer une formation professionnelle et
 continue adéquate de son personnel. Le département veille à son financement.
@@ -174,9 +177,9 @@ Art. 29 Entités propriétaires et exploitantes
 1 Le propriétaire de l'infrastructure mobilière et immobilière ainsi que l'exploitant peuvent former une entité juridique unique ou des entités distinctes.
 2 Toutefois, si le choix d'une entité juridique distincte n'obéit à aucun intérêt sérieusement fondé, le département peut ordonner la constitution d'une entité juridique unique ou exiger la
 présentation d'informations comptables consolidées.
+
 3 Le contrat de bail ainsi que la description des charges immobilières imputables et conformes aux directives du département doivent être tenus à disposition.
 Art. 30 Loyers et charges immobilières
-
 1 Les loyers et charges immobilières admis se basent sur :
 a) les dispositions prévues par la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, appliquées par analogie, notamment en ce qui concerne le
 rendement des fonds propres;
@@ -282,8 +285,11 @@ Entrée en vigueur
 01.04.2010
 
 01.01.2011
+14.09.2012
 
 01.01.2011
+23.03.2013
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (38/2)
+2. n. : (d. : 17/3 >> 17/4) 17/3
