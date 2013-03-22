@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/171185/fr"
+version: "2013-03-23"
+source: "https://www.lexfind.ch/tolv/171187/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -113,15 +113,14 @@ empêchent.
 Art. 17(28) Contrôle d’identité
 1 Les fonctionnaires de police ont le droit d'exiger de toute personne qu'ils interpellent dans l'exercice de leurs fonctions au sens de l'article 3, alinéa 1, lettres b à e, et alinéas 2 et 3,
 qu'elle justifie de son identité.(54)
+2 Si la personne n'est pas en mesure de justifier de son identité et qu'un contrôle supplémentaire se révèle nécessaire, elle peut être conduite dans un poste ou un bureau de police
+pour y être identifiée.
+3 Cette identification doit être menée sans délai; une fois cette formalité accomplie, la personne quitte immédiatement les locaux de police. (30)
+Art. 18(54) Mesures sur la personne
+1 Les fonctionnaires de police peuvent soumettre à des mesures d’identification telles que la prise de photographie ou le relevé d’empreintes les personnes retenues dans le cadre de
+l’article 17, si leur identité est douteuse et ne peut être établie par aucun autre moyen, en particulier lorsqu’elles sont soupçonnées de donner des indications inexactes.
 2 A moins que la loi n’en autorise la conservation pour les besoins d’une autre procédure, le matériel photographique, dactyloscopique ou autre recueilli est détruit aussitôt que l’identité
 de la personne concernée est établie.
-Art. 18(54) Mesures sur la personne
-1 Les personnes prévenues ou suspectes d’avoir commis un crime ou un délit peuvent être soumises à des mesures d’identification telles que prise de photographie ou d’empreintes,
-propres à établir leur identité ou leur culpabilité.
-2 Il en est de même en cas de besoin et sur décision d’un officier de police pour les personnes dont l’identité est douteuse et ne peut être établie par aucun autre moyen, en particulier
-lorsque ces personnes sont soupçonnées de donner des indications inexactes.
-3 Sur demande d’une personne mise hors de cause et lorsque l’enquête est terminée, le chef du département ordonne la destruction du matériel photographique, dactyloscopique ou
-autre recueilli. Elle est informée de son droit lors de la prise de l’une de ces mesures.
 Art. 19(54) Contrôle des véhicules et des contenants
 Dans l'exercice de leurs fonctions au sens de l'article 3, alinéa 1, lettres b à e, et alinéas 2 et 3, les fonctionnaires de police peuvent fouiller les véhicules et les contenants :
 a) aux fins d’identification de personnes retenues dans le cadre de l’article 17;
@@ -248,8 +247,8 @@ Art. 30(28) Horaire de service
 Activité hors service
 
 2 Ils ne peuvent, sans l’autorisation du Conseil d’Etat, exercer une activité étrangère à leur service.
-
 Mutations
+
 3 Le commandant de la gendarmerie, le chef de la police judiciaire et le chef de la police de la sécurité internationale décident de l'affectation de leurs collaborateurs selon leurs
 aptitudes et les besoins. La durée de l'affectation à un poste de travail dépend des exigences du service.(39)
 Art. 30A(36) Heures supplémentaires
@@ -299,9 +298,8 @@ e) la révocation.(44)
 2 Le chef de la police est compétent pour prononcer le blâme et les services hors tour. (44)
 3 Le chef du département est compétent pour prononcer la réduction de traitement pour une durée déterminée; la dégradation et la révocation sont prononcées par le Conseil
 d'Etat.(44)
-4 La dégradation entraîne une diminution de traitement, la révocation entraîne la suppression de ce dernier et de toute prestation à la charge de l'Etat. Les dispositions des statuts de la
-Caisse de prévoyance des fonctionnaires de police et de la prison (CP) et de la Caisse de prévoyance du personnel enseignant de l'instruction publique et des fonctionnaires de
-l'administration du canton de Genève (CIA) demeurent réservées.
+4 La dégradation entraîne une diminution de traitement, la révocation entraîne la suppression de ce dernier et de toute prestation à la charge de l’Etat. Les dispositions des statuts de la
+Caisse de prévoyance des fonctionnaires de police et de la prison (CP) et de la Caisse de prévoyance de l'Etat de Genève demeurent réservées.(63)
 Art. 37(28) Procédure
 1 Avant le prononcé par écrit du blâme et des services hors tour, l'intéressé doit être entendu par le chef de la police et invité à se déterminer sur les faits qui lui sont reprochés. Il peut
 se faire assister d'un représentant de son association professionnelle.(44)
@@ -328,13 +326,12 @@ juge utile, son avis au chef du département. Il en va de même en cas d'alléga
 5 Le rapport de gestion du Conseil d'Etat comprend un compte rendu du commissariat à la déontologie portant sur son activité et les recommandations qu'il a pu formuler.
 Art. 39(28) Suspension provisoire
 1 Dans l’attente du résultat de l’enquête administrative ou d’une information pénale, le Conseil d’Etat peut, de son propre chef ou à la demande de l’intéressé, suspendre provisoirement
-
 le fonctionnaire de police auquel il est reproché un manquement incompatible avec les devoirs d’un agent assermenté, ou susceptible de nuire à son autorité.
 2 Cette décision est notifiée par lettre motivée.
+
 3 La suspension provisoire entraîne, en règle générale, la suppression de tout ou partie des prestations à la charge de l’Etat.
 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice pécuniaire réel autre que celui qui découle de la peine.
-5 Les statuts de la Caisse de prévoyance des fonctionnaires de police et de la prison (CP) et de la Caisse de prévoyance du personnel enseignant de l'instruction publique et des
-fonctionnaires de l'administration du canton de Genève (CIA) sont réservés. (39)
+5 Les statuts de la Caisse de prévoyance des fonctionnaires de police et de la prison (CP) et de la Caisse de prévoyance de l'Etat de Genève sont réservés. (63)
 Art. 40(48) Recours
 Le Conseil d'Etat peut prévoir des recours préalables hiérarchiques pour les décisions concernant les fonctionnaires soumis à la présente loi.
 Art. 40A(48) Proposition de réintégration par la chambre administrative
@@ -379,8 +376,7 @@ Art. 43C(57) Traitements et autres prestations
 personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973.
 2 Les articles 47 à 53 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale.
 Art. 43D(39) Affiliation à la Caisse de pension
-1 Les agents de la police de la sécurité internationale sont affiliés à la Caisse de prévoyance du personnel enseignant de l'instruction publique et des fonctionnaires de l'administration
-du canton de Genève (CIA).
+1 Les agents de la police de la sécurité internationale sont affiliés à la Caisse de prévoyance de l'Etat de Genève. (63)
 2 En cas de sanctions disciplinaires, les dispositions du statut de cette Caisse sont applicables.
 
 Chapitre VII(28) Traitements et autres prestations
@@ -406,12 +402,12 @@ Art. 51(28) Visite médicale
 2 Les règles à suivre pour la visite médicale sont fixées par un règlement du Conseil d’Etat.
 Art. 52(28) Assurance-maladie
 1 Les fonctionnaires de police sont obligatoirement assurés pour les soins médicaux et pharmaceutiques auprès d’une caisse-maladie agréée.
-
 2 L’Etat paie les cotisations des fonctionnaires visés à l’alinéa 1 proportionnellement à leur taux d’activité. Il peut conclure à cet effet un contrat auprès d’une caisse-maladie agréée
 dans les limites prévues à l’article 62 de la loi sur l’assurance-maladie obligatoire, le subventionnement des caisses-maladie et l’octroi de subsides en faveur de certains assurés des
 caisses-maladie, du 18 septembre 1992, et prend dans ce cadre à sa charge la franchise ainsi que la participation de 10% sur les frais ambulatoires et pharmaceutiques. Pour les
 fonctionnaires de police exerçant une activité à temps partiel, seules les cotisations sont payées par l’Etat proportionnellement au taux d’activité de ces derniers.
 3 Les personnes mentionnées à l’alinéa 1 qui cessent leur activité pour des raisons d’âge, de maladie et d’invalidité ou qui sont transférées dans une autre administration en application
+
 de l’article 42, alinéa 2, de la présente loi peuvent demeurer assurées dans le contrat mentionné à l’alinéa 2. Elles sont alors personnellement redevables des cotisations, la prise en
 charge de l’Etat se limitant au remboursement de la franchise et de la participation de 10% sur les frais ambulatoires et pharmaceutiques pour les cas de maladie et d’accident
 survenus dans l’accomplissement de leur activité professionnelle.
@@ -699,12 +695,14 @@ n.t. : 28
 60. n.t. : rectification selon 7C/1, B 2 05 (22B/3e, 27/4, 40A (note), 40A/1, 40A/2, 40A/3)
 61. n.t. : 28/1
 62. n.t. : rectification selon 7C/1, B 2 05 (1, 22D/3)
+63. n.t. : 36/4, 39/5, 43D/1
 
 18.05.2010
 31.08.2010
 01.01.2011
 15.04.2011
 03.09.2012
+14.09.2012
 
 01.01.2011
 18.05.2010
@@ -712,3 +710,4 @@ n.t. : 28
 01.01.2011
 01.07.2011
 03.09.2012
+23.03.2013
