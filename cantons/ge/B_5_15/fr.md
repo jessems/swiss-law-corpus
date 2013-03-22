@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/175945/fr"
+version: "2013-03-23"
+source: "https://www.lexfind.ch/tolv/175946/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
@@ -39,6 +39,12 @@ Chapitre I Détermination
 Art. 2 (29) Echelle des traitements
 1 Les traitements annuels, 13 e salaire inclus, sont déterminés selon l'échelle suivante, état au 31 décembre 2007 :
 Classe
+Pos.
+1 à 3 et
+Augmentations 12 à 22
+annuelles
+Pos.
+4 à 11
 
 4
 
@@ -47,10 +53,6 @@ Classe
 6
 
 7
-
-Pos.
-1 à 3 et
-12 à 22
 
 564
 
@@ -60,253 +62,108 @@ Pos.
 
 591
 
-Pos.
-4 à 11
+1'493 1'490 1'498 1'565
 
-1'493
-
-1'490
-
-1'498
-
-1'565
-
+Position
 0
 
-50'734
-
-53'016
-
-55'402
-
-57'896
+50'734 53'016 55'402 57'896
 
 1
 
-51'298
-
-53'578
-
-55'968
-
-58'487
+51'298 53'578 55'968 58'487
 
 2
 
-51'862
-
-54'140
-
-56'534
-
-59'078
+51'862 54'140 56'534 59'078
 
 3
 
-52'426
-
-54'702
-
-57'100
-
-59'669
+52'426 54'702 57'100 59'669
 
 4
 
-53'919
-
-56'192
-
-58'598
-
-61'234
+53'919 56'192 58'598 61'234
 
 5
 
-55'412
-
-57'682
-
-60'096
-
-62'799
+55'412 57'682 60'096 62'799
 
 6
 
-56'905
-
-59'172
-
-61'594
-
-64'364
+56'905 59'172 61'594 64'364
 
 7
 
-58'398
-
-60'662
-
-63'092
-
-65'929
+58'398 60'662 63'092 65'929
 
 8
 
-59'891
-
-62'152
-
-64'590
-
-67'494
+59'891 62'152 64'590 67'494
 
 9
 
-61'384
-
-63'642
-
-66'088
-
-69'059
+61'384 63'642 66'088 69'059
 
 10
 
-62'877
-
-65'132
-
-67'586
-
-70'624
+62'877 65'132 67'586 70'624
 
 11
 
-64'370
-
-66'622
-
-69'084
-
-72'189
+64'370 66'622 69'084 72'189
 
 12
 
-64'934
-
-67'184
-
-69'650
-
-72'780
+64'934 67'184 69'650 72'780
 
 13
 
-65'498
-
-67'746
-
-70'216
-
-73'371
+65'498 67'746 70'216 73'371
 
 14
 
-66'062
-
-68'308
-
-70'782
-
-73'962
+66'062 68'308 70'782 73'962
 
 15
 
-66'626
-
-68'870
-
-71'348
-
-74'553
+66'626 68'870 71'348 74'553
 
 16
 
-67'190
-
-69'432
-
-71'914
-
-75'144
+67'190 69'432 71'914 75'144
 
 17
 
-67'754
-
-69'994
-
-72'480
-
-75'735
+67'754 69'994 72'480 75'735
 
 18
 
-68'318
-
-70'556
-
-73'046
-
-76'326
+68'318 70'556 73'046 76'326
 
 19
 
-68'882
-
-71'118
-
-73'612
-
-76'917
+68'882 71'118 73'612 76'917
 
 20
 
-69'446
-
-71'680
-
-74'178
-
-77'508
+69'446 71'680 74'178 77'508
 
 21
 
-70'010
-
-72'242
-
-74'744
-
-78'099
+70'010 72'242 74'744 78'099
 
 22
 
-70'574
-
-72'804
-
-75'310
-
-78'690
-
-Augmentations
-annuelles
-
-Position
+70'574 72'804 75'310 78'690
 
 Classe
+Pos.
+1 à 3 et
+Augmentations 12 à 22
+annuelles
+Pos.
+4 à 11
 
 8
 
@@ -321,12 +178,6 @@ Classe
 13
 
 14
-
-Pos.
-Augmentations
-1 à 3 et
-annuelles
-12 à 22
 
 618
 
@@ -348,8 +199,6 @@ annuelles
 
 2'088
 
-Pos.
-4 à 11
 Position
 0
 
@@ -444,6 +293,12 @@ Position
 82'241 85'494 89'330 93'354 97'552 101'934 106'523
 
 Classe
+Pos.
+1 à 3 et
+Augmentations 12 à 22
+annuelles
+Pos.
+4 à 11
 
 15
 
@@ -459,12 +314,6 @@ Classe
 
 21
 
-Pos.
-Augmentations
-1 à 3 et
-annuelles
-12 à 22
-
 824
 
 861
@@ -478,9 +327,6 @@ annuelles
 1'027
 
 1'073
-
-Pos.
-4 à 11
 
 2'182
 
@@ -590,6 +436,12 @@ Position
 111'325 116'331 121'573 127'035 132'746 138'731 144'976
 
 Classe
+Pos.
+1 à 3 et
+Augmentations 12 à 22
+annuelles
+Pos.
+4 à 11
 
 22
 
@@ -603,12 +455,6 @@ Classe
 
 27
 
-Pos.
-Augmentations
-1 à 3 et
-annuelles
-12 à 22
-
 1'121
 
 1'171
@@ -620,9 +466,6 @@ annuelles
 1'337
 
 1'397
-
-Pos.
-4 à 11
 
 2'970
 
@@ -731,6 +574,12 @@ Position
 
 Classe
 
+Augmentations
+
+Pos.
+1 à 3 et
+12 à 22
+
 28
 
 29
@@ -743,12 +592,6 @@ Classe
 
 33
 
-Pos.
-Augmentations
-1 à 3 et
-annuelles
-12 à 22
-
 1'460
 
 1'525
@@ -760,6 +603,8 @@ annuelles
 1'740
 
 1'819
+
+annuelles
 
 Pos.
 4 à 11
@@ -931,8 +776,8 @@ ou d’indemnités quelconques, sans que ceux-ci soient fixés par l’autorité
 Art. 10(2) Droit au traitement
 1 Le droit au traitement prend naissance le jour de l’entrée en fonctions et s’éteint le jour de la cessation des rapports de service.
 2 Le traitement est payé en 13 mensualités égales. (29)
-Art. 11(7) Traitement initial
 
+Art. 11(7) Traitement initial
 1 Durant une période probatoire, le traitement initial peut se situer au-dessous de celui fixé pour la fonction.
 2 L’autorité ou l’organe d’engagement ou de nomination fixe la durée de la période probatoire. Il détermine également le traitement initial en tenant compte, notamment, de l’âge de la
 personne candidate, des années consacrées à l’éducation des enfants, de l’absence de qualifications professionnelles requises ou, à l’inverse, de l’expérience professionnelle
@@ -995,10 +840,7 @@ de l’année suivante, sans intérêts.(15)
 d’année après avoir été en fonction pendant au moins 1 an.(15)
 8 Si, en raison de la situation économique générale ou pour des raisons budgétaires impérieuses, le Conseil d’Etat ne peut pas assurer la compensation du renchérissement
 conformément aux alinéas 1 à 7, il doit, au préalable, consulter les organisations du personnel ainsi que les autres administrations publiques genevoises. (15)
-Art. 14A(15) Pensionnés
-1 Les pensions des membres du personnel ou leurs ayants droit sont indexées selon les mêmes règles que pour les membres du personnel en activité.
-2 L’allocation unique de vie chère n’est cependant pas soumise aux limites fixées à l’article 14, alinéa 4, mais versée intégralement à tous les pensionnés. La pension différée est
-indexée à partir du moment où elle est exigible.
+Art. 14A(39)
 
 Titre III(2) Diverses prestations
 Chapitre I Définition
@@ -1022,8 +864,8 @@ temporis.
 Art. 19(29)
 
 Chapitre III Autres prestations
-
 Art. 20(2) Gratification pour années de service
+
 1 Les membres du personnel reçoivent, après 25 ans de service, une gratification de 2 000 F. Une nouvelle gratification de 2 000 F leur est versée après 30 ans de service. (13)
 2 Les années de service sont comptées conformément aux dispositions de l’article 17.
 3 Au 1 er janvier 1990, tous les membres du personnel qui ont plus de 25 ans de service reçoivent une gratification de 2 000 F. (13)
@@ -1096,8 +938,8 @@ ou de conserver la collaboration d’une professeure éminente ou d’un profess
 Titre VI(2) Dispositions finales et transitoires
 Art. 42(18)
 Art. 43(2) Règlements d’application
-
 Le Conseil d’Etat prend, par voie de règlements, les dispositions d’exécution de la présente loi.
+
 Art. 44(2) Clause abrogatoire
 1 La loi accordant diverses prestations aux magistrats, au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 7 juin 1968, est abrogée.
 2 La loi accordant des allocations provisionnelles aux magistrats, au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 26 mai 1973, est abrogée.
@@ -1111,8 +953,7 @@ Art. 46(29) Dispositions transitoires
 2 Toutefois, dans l'hypothèse où le montant du traitement mensuel ainsi déterminé, part du 13 e salaire incluse, serait moins élevé que le montant du traitement calculé sur la base de
 l'échelle 2008 indexée, part de la prime fidélité incluse, la différence ainsi calculée et indexée sera versée en sus du traitement mensuel.
 3 Les modalités de calcul de la différence de traitement sont définies par voie réglementaire.
-4 Lorsqu'une institution de prévoyance de droit public cantonale fixe le traitement déterminant de ses assurés en référence à l'échelle des traitements des membres du personnel de
-l'Etat, celui-ci s'élève à 12,26/13 du traitement défini à l'article 2 de la présente loi.
+4 (39)
 5 L'année de l'entrée en vigueur de la modification du 28 mai 2010, l'indexation annuelle est calculée sur la base de la différence entre l'indice du mois de novembre de l'année
 précédente et celui du mois d’octobre de l'année en cours.(36)
 
@@ -1217,6 +1058,7 @@ vigueur
 28.05.2010
 18.03.2011
 23.06.2011
+14.09.2012
 
 25.08.2009
 01.06.2010
@@ -1227,6 +1069,7 @@ vigueur
 21.09.2010
 17.05.2011
 01.07.2011
+23.03.2013
 
 Modifications :
 1. n. : (d. : chap. IV (15-18) >> chap. V (28-31) ) chap. IV (15-27), 32;
@@ -1279,3 +1122,4 @@ a. : 17/4, 19
 36. n. : 46/5; n.t. : 14/2
 37. n.t. : 16/1
 38. n.t. : 24/1
+39. a. : 14A, 46/4
