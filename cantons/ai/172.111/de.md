@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/4424/de"
+version: "2013-03-25"
+source: "https://www.lexfind.ch/tolv/4427/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 1
 
 172.111
@@ -46,23 +46,20 @@ ihnen unterstellten Amtsstellen zuständig ist.
 Legt die Standeskommission für eine von ihr gewählte Kommission oder ein Kommissionsmitglied nichts anderes fest, beginnt die Amtstätigkeit für neu gewählte
 Kommissionsmitglieder am 1. Juni, und es besteht keine Amtsperiode. Rücktritte
 sind spätestens 40 Tage im Voraus auf Ende Mai einzureichen.
-Art. 24
-Bau- und Umweltdepartement
 
-1 Mit Revisionen vom 9. Oktober 2001, 24. Juni, 1. Juli 2003, 13. August 2007, 3. Mai 2011 und
-15. Mai 2012
+1 Mit Revisionen vom 9. Oktober 2001, 24. Juni, 1. Juli 2003, 13. August 2007, 3. Mai 2011, 15. Mai
+2012 und 29. Januar 2013.
 2 Titel und Ingress abgeändert durch StKB vom 1. Juli 2003.
 3 Eingefügt (Abs. 5) durch StKB vom 15. Mai 2012 (Inkrafttreten: 1. Juni 2012).
-4 Abgeändert (Abs. 1) durch StKB vom 24. Juni 2003. Abgeändert (Abs. 1 und 2) durch StKB vom
-3. Mai 2011
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 172.111
 
 2
 
+Art. 21
+Bau- und Umweltdepartement
 1
 
 Amtsstellen:
@@ -82,13 +79,12 @@ Kommissionen:
 – Jagdprüfungskommission
 – Wildschadenkommission
 – Hegekommission
-– Feuerwehrkommission
 – Fischereiprüfungskommission
 3
 
 Weitere Aufgaben:
 – Kontrolle der nicht eidgenössisch konzessionierten Seilbahnen und Skilifte
-Art. 31
+Art. 32
 Erziehungsdepartement
 1
 
@@ -106,22 +102,31 @@ Amtsstellen:
 2
 
 Kommissionen:
-– Landesschulkommission
-– Herausgabekommission "Innerrhoder Schriften"
-– Kommission für Erwachsenenbildung
-– Sportkommission
-– Maturitätskommission
-1 Ergänzt (Abs. 1) durch StKB vom 9. Oktober 2001 und 13. August 2007. Abgeändert durch StKB
+
+1 Abgeändert (Abs. 1) durch StKB vom 24. Juni 2003. Abgeändert (Abs. 1 und 2) durch StKB vom
+3. Mai 2011. Abgeändert (Abs. 2) durch StKB vom 29. Januar 2013 (Inkrafttreten: 25. März 2013).
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+2 Ergänzt (Abs. 1) durch StKB vom 9. Oktober 2001 und 13. August 2007. Abgeändert durch StKB
 vom 3. Mai 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 3
 
 –
 –
 –
 –
+–
+–
+–
+–
+–
 
+Landesschulkommission
+Herausgabekommission "Innerrhoder Schriften"
+Kommission für Erwachsenenbildung
+Sportkommission
+Maturitätskommission
 Stiftungsrat "Pro Innerrhoden"
 Stiftungsrat "Innerrhoder Kunststiftung"
 Kinder- und Jugendkommission
@@ -164,21 +169,28 @@ Gesundheits- und Sozialdepartement
 
 Amtsstellen:
 – Departementssekretariat
-– Gesundheitsamt
-– Interkantonales Labor (extern)
-– Kantonsarzt
-– Sozialamt
-– Vormundschaftsamt
 1 Abgeändert durch StKB vom 3. Mai 2011.
 2 Abgeändert durch StKB vom 3. Mai 2011.
 
 172.111
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 172.111
 
+–
+–
+–
+–
+–
+
 4
+
+Gesundheitsamt
+Interkantonales Labor (extern)
+Kantonsarzt
+Sozialamt
+Vormundschaftsamt
 
 2
 
@@ -221,7 +233,16 @@ Amtsstellen:
 – Eichamt (extern)
 – Gerichtskanzlei
 – Jugendanwaltschaft
-– Staatsanwaltschaft
+1 Aufgehoben (Abs. 2) durch StKB vom 1. Juli 2003. Abgeändert durch StKB vom 3. Mai 2011. Abgeändert (Abs. 2) und eingefügt (Abs. 4) durch StKB vom 29. Januar 2013 (Inkrafttreten: 25. März
+2013).
+
+Gesetzessammlung Appenzell I. Rh. – März 2013
+5
+
+–
+
+Staatsanwaltschaft
+
 2
 
 Kommissionen:
@@ -229,22 +250,17 @@ Kommissionen:
 – Kantonale Schiesskommission
 – Verkehrserziehungskommission
 – Beratungskommission Strafanzeigen
-1 Aufgehoben (Abs. 2) durch StKB vom 1. Juli 2003. Abgeändert durch StKB vom 3. Mai 2011.
-
-Gesetzessammlung Appenzell I. Rh. – Mai 2012
-5
-
-–
-
-172.111
-
-Kantonaler Führungsstab
-
+– Kantonaler Führungsstab
+– Feuerwehrkommission
 3
 
 Verbindungsdepartement für
 – Datenschutzbeauftragten
 – Gerichte
+4
+
+Weitere Aufgaben:
+– Feuerschutzwesen
 Art. 71
 Land- und Forstwirtschaftsdepartement
 1
@@ -273,7 +289,18 @@ Weitere Aufgaben:
 – Naturschutz
 – Bieneninspektorat
 – Sanierung der Wohnverhältnisse im Berggebiet
-Art. 82
+
+1 Abgeändert (Abs. 1) durch StKB vom 3. Mai 2011.
+
+172.111
+
+Gesetzessammlung Appenzell I. Rh. – März 2013
+
+172.111
+
+6
+
+Art. 81
 Volkswirtschaftsdepartement
 1
 
@@ -284,23 +311,9 @@ Das Volkswirtschaftsdepartement wird in folgende Amtsstellen gegliedert:
 – Stiftungsaufsicht
 – Amt für öffentlichen Verkehr
 – Arbeitsamt
-1 Abgeändert (Abs. 1) durch StKB vom 3. Mai 2011.
-2 Abgeändert (Abs. 1) durch StKB vom 3. Mai 2011.
-
-Gesetzessammlung Appenzell I. Rh. – Mai 2012
-
-172.111
-
-–
-–
-–
-
-6
-
-Betreibungs- und Konkursamt
-Erbschaftsamt
-Grundbuchamt
-
+– Betreibungs- und Konkursamt
+– Erbschaftsamt
+– Grundbuchamt
 2
 
 Kommissionen:
@@ -310,7 +323,7 @@ Kommissionen:
 – Schlichtungsstelle Gleichstellung von Frau und Mann
 – Tripartite Kommission
 – Erbschaftsbehörden
-Art. 91
+Art. 92
 Ratskanzlei
 1
 
@@ -325,8 +338,9 @@ Amtsstellen:
 Kommissionen:
 – Schlichtungsstelle für Mietverhältnisse
 – Stiftungsrat "Landammann Dr. Albert Broger"
-Art. 102
+Art. 103
 Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
 1 Abgeändert (Abs. 1) durch StKB vom 3. Mai 2011.
-2 Abgeändert durch StKB vom 1. Juli 2003.
+2 Abgeändert (Abs. 1) durch StKB vom 3. Mai 2011.
+3 Abgeändert durch StKB vom 1. Juli 2003.
