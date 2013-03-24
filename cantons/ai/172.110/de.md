@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "172.110"
 title: "Verordnung über die Departemente"
 lang: "de"
-version: "2012-12-03"
-source: "https://www.lexfind.ch/tolv/3871/de"
+version: "2013-03-25"
+source: "https://www.lexfind.ch/tolv/3873/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1131"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 1
 
 172.110
@@ -47,22 +47,26 @@ Bau
 – Fuss- und Wanderwege
 – Wasserbau und Naturgefahren
 – Energiewesen
-– Seilbahnen und Skilifte
 1 Mit Revisionen vom 24. Februar 2003, 23. Juni 2003, 26. Februar 2007, 26. November 2007,
-19. Oktober 2009 und 3. Dezember 2012.
+19. Oktober 2009, 3. Dezember 2012 und 25. März 2013.
 2 Titel abgeändert durch GrRB vom 23. Juni 2003.
-3 Abgeändert (Abschnitt Bau) durch GrRB vom 3. Dezember 2012.
+3 Abgeändert (Abschnitt Bau) durch GrRB vom 3. Dezember 2012. Abgeändert (Abschnitt Umwelt)
+durch GrRB vom 25. März 2013.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 172.110
 
+–
+
 2
+
+Seilbahnen und Skilifte
 
 Umwelt
 – Gewässerschutz (inkl. Bau, Betrieb und Unterhalt)
 – Umweltschutz (inkl. Bau, Betrieb und Unterhalt)
-– Schadendienste und Feuerwehr
+– Schadendienst
 – Jagd und Fischerei
 Art. 31
 Erziehung
@@ -115,7 +119,7 @@ Personal- und Lohnwesen
 1 Ergänzt durch GrRB vom 3. Dezember 2012.
 2 Abgeändert durch GrRB vom 3. Dezember 2012.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 3
 
 172.110
@@ -157,11 +161,11 @@ Polizei
 
 1 Abgeändert (Abschnitt Soziales) durch GrRB vom 26. November 2007 (Inkrafttreten: 1. Januar
 2008). Abgeändert durch GrRB vom 3. Dezember 2012.
-2 Abgeändert durch GrRB vom 24. Februar 2003. Abgeändert (Abschnitt Justiz) durch GrRB vom 26.
-November 2007 (Inkrafttreten: 1. Januar 2008). Abgeändert (Abschnitt Polizei) durch GrRB vom 19.
-Oktober 2009. Ergänzt (Abschnitt Justiz) durch GrRB vom 3. Dezember 2012.
+2 Abgeändert durch GrRB vom 24. Februar 2003. Abgeändert (Abschnitt Justiz) durch GrRB vom
+26. November 2007 (Inkrafttreten: 1. Januar 2008). Abgeändert (Abschnitt Polizei) durch GrRB vom
+19. Oktober 2009. Ergänzt (Abschnitt Justiz) durch GrRB vom 3. Dezember 2012.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 
 172.110
 
@@ -220,7 +224,7 @@ Konkursamt
 2 Abgeändert durch GrRB vom 24. Februar 2003 und 26. Februar 2007 (vierte Lemma). Abgeändert
 durch GrRB vom 3. Dezember 2012.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2012
+Gesetzessammlung Appenzell I. Rh. – März 2013
 5
 
 –
