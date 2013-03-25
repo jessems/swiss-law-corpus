@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "222.153.21"
 title: "Contrat-type de travail pour le personnel d'exploitation et de maison dans l'agriculture"
 lang: "fr"
-version: "2011-01-18"
-source: "https://www.lexfind.ch/tolv/49405/fr"
+version: "2013-03-26"
+source: "https://www.lexfind.ch/tolv/49406/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9319"
 format: "pdf"
 ---
@@ -265,7 +265,7 @@ D'un commun accord, l'indemnité de pension peut aussi consister en
 prestations en nature.
 Salaire
 
-Art. 139) 1 Le salaire brut contractuel minimum de référence est fixé à 3 140
+Art. 139) 1 Le salaire brut contractuel minimum de référence est fixé à 3 170
 francs par mois, 13ème salaire inclus.12)13)
 2
 
@@ -652,9 +652,10 @@ a) logement et nourriture :
 b) entretien du linge :
 Salaire brut de référence en espèces :
 
-3 140.--
+3 170.-–
+–
 
-990.-60.-2 090.--
+990.-60.-2 120.--
 
 a) le salaire brut de référence en espèces est modulé à la baisse
 lorsque l'employé n'a pas encore atteint l'âge de 25 ans et à la
@@ -663,27 +664,31 @@ moins de 19 ans :
 de 19 à 24 ans :
 dès 50 ans :
 
+–
+–
 +
 
-418.-209.-209.--
+424.-212.-212.--
 
 b) le salaire brut de référence en espèces est modulé à la baisse
 lorsque la durée de l'engagement est inférieure à 10 mois :
 moins de 6 mois :
 de 6 à 9 mois :
 
--
+–
+–
 
-418.-209.--
+424.-212.--
+
+–
+–
++
+
+212.-106.-212.--
 
 +
 
-209.-104.50
-209.--
-
-+
-
-627.--
+636.--
 
 Modulation du salaire brut de référence en espèces (art. 13, al. 3)
 
@@ -699,6 +704,9 @@ brevet fédéral d'agriculteur ou d'agricultrice, brevet fédéral de
 paysanne :
 maîtrise fédérale d'agriculteur ou d'agricultrice, diplôme
 supérieur de paysanne :
+
++ 1 060.--
+
 d) le salaire brut de référence en espèces est modulé à la hausse
 lorsque l'employé peut se prévaloir d'une expérience
 professionnelle d'une année au moins :
@@ -706,14 +714,11 @@ professionnelle d'une année au moins :
 3 ans d'expérience au moins :
 5 ans d'expérience au moins :
 
-+ 1 045.--
-
 +
 +
 +
 
-104.50
-209.-313.50
+106.-212.-318.--
 
 12
 
@@ -750,12 +755,14 @@ Nouvelle teneur selon le ch. l du contrat-type de travail du 5 décembre 2006, e
 depuis le 1er janvier 2007
 13)
 Nouvelle teneur selon le ch. l du contrat-type de travail du 21 avril 2009. Nouvelle teneur
-selon le ch. l du contrat-type de travail du 18 janvier 2011
+selon le ch. l du contrat-type de travail du 18 janvier 2011. Nouvelle teneur selon le ch. l du
+contrat-type de travail du 26 mars 2013
 14)
 Introduit par le ch. l du contrat-type de travail du 21 avril 2009
 15)
 Nouvelle teneur de l'annexe selon le ch. l du contrat-type de travail du 21 avril 2009.
-Nouvelle teneur de l'annexe selon le ch. l du contrat-type de travail du 18 janvier 2011
+Nouvelle teneur de l'annexe selon le ch. l du contrat-type de travail du 18 janvier 2011.
+Nouvelle teneur de l'annexe selon le ch. l du contrat-type de travail du 26 mars 2013
 2)
 
 13
