@@ -4,8 +4,8 @@ sr: "0.515.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888"
 title: "Convention du 10 décembre 1976 sur l'interdiction d'utiliser des techniques de modification de l'environnement à des fins militaires ou toutes autres fins hostiles (avec annexe et ac. interprétatifs)"
 lang: "fr"
-version: "2010-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20100428/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20100428-fr-pdf-a.pdf"
+version: "2013-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20130326/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20130326-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,9 +22,9 @@ Approuvée par l’Assemblée fédérale le 18 mars 19881
 Instrument d’adhésion déposé par la Suisse le 5 août 1988
 Entrée en vigueur pour la Suisse le 5 août 1988
 
-(Etat le 28
+(Etat le 26
 
-avril 2010)
+mars 2013)
 
 Les Etats parties à la présente Convention,
 Guidés par les intérêts du renforcement de la paix et désireux de contribuer à arrêter
@@ -287,7 +287,7 @@ Interdiction des techniques de modification de l’environnement
 
 0.515.06
 
-Champ d’application le 28 avril 20103
+Champ d’application le 26 mars 20133
 Etats parties
 
 Ratification
@@ -316,6 +316,7 @@ Chine
 Hong Kong
 Macao
 Chypre
+Cameroun
 Corée (Nord)
 Corée (Sud) *
 Costa Rica
@@ -324,14 +325,13 @@ Danemark
 Dominique
 Egypte
 Espagne
+Estonie
 Etats-Unis
 Finlande
 Ghana
 Grèce
 Guatemala*
-Hongrie
-Inde
-Irlande
+Honduras
 
 22 octobre
 19 décembre
@@ -354,6 +354,7 @@ Irlande
 8 juin
 8 juin
 12 avril
+18 avril
 8 novembre
 2 décembre
 7 février
@@ -362,14 +363,13 @@ Irlande
 9 novembre
 1er avril
 19 juillet
+14 avril
 17 janvier
 12 mai
 22 juin
 23 août
 21 mars
-19 avril
-15 décembre
-16 décembre
+16 août
 
 3
 
@@ -396,6 +396,7 @@ Entrée en vigueur
 2005 A
 2005 A
 1978
+2011 A
 1984 A
 1986 A
 1996 A
@@ -404,14 +405,13 @@ Entrée en vigueur
 1992 S
 1982 A
 1978
+2011 A
 1980
 1978
 1978
 1983 A
 1988 A
-1978
-1978
-1982
+2010 A
 
 22 octobre
 19 décembre
@@ -434,6 +434,7 @@ Entrée en vigueur
 8 juin
 8 juin
 5 octobre
+18 avril
 8 novembre
 2 décembre
 7 février
@@ -442,14 +443,13 @@ Entrée en vigueur
 3 novembre
 1er avril
 5 octobre
+14 avril
 17 janvier
 5 octobre
 5 octobre
 23 août
 21 mars
-5 octobre
-15 décembre
-16 décembre
+16 août
 
 1985
 1991
@@ -472,6 +472,7 @@ Entrée en vigueur
 2005
 2005
 1978
+2011
 1984
 1986
 1996
@@ -480,106 +481,121 @@ Entrée en vigueur
 1978
 1982
 1978
+2011
 1980
 1978
 1978
 1983
 1988
-1978
-1978
-1982
+2010
 
-RO 1988 1896, 1990 1304, 2004 2989, 2005 4995 et 2010 2263.
+RO 1988 1896, 1990 1304, 2004 2989, 2005 4995, 2010 2263, 2013 1077.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 9
 
 0.515.06
 
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
-
 Etats parties
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Hongrie
+19 avril
+Inde
+15 décembre
+Irlande
+16 décembre
 Italie
-Japon
-Kazakhstan
-Koweït*
-Laos
-Lituanie
-Malawi
-Maurice
-Mongolie
-Nicaragua
-Niger
-Norvège
-Nouvelle-Zélande*
-Iles Cook
-Nioué
-Ouzbékistan
-Pakistan
-Panama
-Papouasie-Nouvelle-Guinée
-Pays-Bas* a
-Antilles néerlandaises
-Aruba
-Pologne
-République tchèque
-Roumanie
-Royaume-Uni
-Akrotiri et Dhekelia
-Anguilla
-Saint-Christophe-et-Nevis
-(Saint-Kitts et Nevis)
-Territoires sous la souveraineté
-territoriale du Royaume-Uni
-Russie
-Sainte-Lucie
-Saint-Vincent-et-les Grenadines
-Salomon, Iles
-Sao Tomé-et-Principe
-Slovaquie
-Slovénie
-Sri Lanka
-Suède
-Suisse*
-Tadjikistan
-Tunisie
-
 27 novembre
+Japon
 9 juin
+Kazakhstan
 25 avril
+Koweït*
 2 janvier
+Laos
 5 octobre
+Lituanie
 16 avril
+Malawi
 5 octobre
+Maurice
 9 décembre
+Mongolie
 19 mai
+Nicaragua
 6 septembre
+Niger
 17 février
+Norvège
 15 février
+Nouvelle-Zélande*
 7 septembre
+Iles Cook
 7 septembre
+Nioué
 7 septembre
+Ouzbékistan
 26 mai
+Pakistan
 27 février
+Panama
 13 mai
+Papouasie-Nouvelle-Guinée
 28 octobre
+Pays-Bas* a
 15 avril
+Aruba
 15 avril
-1er janvier
+Curaçao
+15 avril
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+15 avril
+Sint Maarten
+15 avril
+Pologne
 8 juin
+République tchèque
 22 février
+Roumanie
 6 mai
+Royaume-Uni
 16 mai
+Akrotiri et Dhekelia
 16 mai
+Anguilla
 16 mai
+Saint-Christophe-et-Nevis (SaintKitts et Nevis)
+16 mai
+Territoires sous la souveraineté
+territoriale du Royaume-Uni 16 mai
+Russie
+30 mai
+Sainte-Lucie
+27 mai
+Saint-Vincent-et-les Grenadines
+27 avril
+Salomon, Iles
+19 juin
+Sao Tomé-et-Principe
+5 octobre
+Slovaquie
+28 mai
+10
 
+Entrée en vigueur
+
+1978
+1978
+1982
 1981
 1982 A
 2005 A
@@ -601,14 +617,11 @@ Tunisie
 1980 A
 1983
 1983
-1986
-1978
-1993 S
 1983
-1978
-1978 A
-1978 A
 
+5 octobre
+15 décembre
+16 décembre
 27 novembre
 9 juin
 25 avril
@@ -630,14 +643,11 @@ Tunisie
 28 octobre
 15 avril
 15 avril
-1er janvier
-5 octobre
-1er janvier
-6 mai
-5 octobre
-5 octobre
-5 octobre
+15 avril
 
+1978
+1978
+1982
 1981
 1982
 2005
@@ -659,7 +669,28 @@ Tunisie
 1980
 1983
 1983
-1986
+1983
+
+1983
+1983
+1978
+1993 S
+1983
+1978
+1978 A
+1978 A
+
+15 avril
+15 avril
+5 octobre
+1er janvier
+6 mai
+5 octobre
+5 octobre
+5 octobre
+
+1983
+1983
 1978
 1993
 1983
@@ -667,27 +698,11 @@ Tunisie
 1978
 1978
 
-16 mai
-
 1978 A
 
 5 octobre
 
 1978
-
-16 mai
-30 mai
-27 mai
-27 avril
-19 juin
-5 octobre
-28 mai
-20 avril
-25 avril
-27 avril
-5 août
-12 octobre
-11 mai
 
 1978 A
 1978
@@ -696,12 +711,6 @@ Tunisie
 1981 S
 1979 A
 1993 S
-2005 A
-1978
-1984 A
-1988 A
-1999 A
-1978
 
 5 octobre
 5 octobre
@@ -710,12 +719,6 @@ Tunisie
 7 juillet
 5 octobre
 1er janvier
-20 avril
-5 octobre
-27 avril
-5 août
-12 octobre
-5 octobre
 
 1978
 1978
@@ -724,16 +727,6 @@ Tunisie
 1978
 1979
 1993
-2005
-1978
-1984
-1988
-1999
-1978
-
-10
-
-Entrée en vigueur
 
 Interdiction des techniques de modification de l’environnement
 à des fins militaires
@@ -745,11 +738,23 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Slovénie
+Sri Lanka
+Suède
+Suisse*
+Tadjikistan
+Tunisie
 Ukraine
 Uruguay
 Vietnam
 Yémen
 
+20 avril
+25 avril
+27 avril
+5 août
+12 octobre
+11 mai
 13 juin
 16 septembre
 26 août
@@ -762,16 +767,34 @@ a
 
 Entrée en vigueur
 
+2005 A
+1978
+1984 A
+1988 A
+1999 A
+1978
 1978
 1993 A
 1980 A
 1979 A
 
+20 avril
+5 octobre
+27 avril
+5 août
+12 octobre
+5 octobre
 5 octobre
 16 septembre
 26 août
 12 juin
 
+2005
+1978
+1984
+1988
+1999
+1978
 1978
 1993
 1980
@@ -802,15 +825,14 @@ modifier délibérément l’état naturel des voies d’eau est comprise dans l
 de la convention.
 Il comprend en outre que l’utilisation de ces techniques à des fins militaires ou à
 d’autres fins hostiles, pouvant entraîner des inondations, un abaissement du niveau
-d’eau, l’assèchement du cours, la destruction des installations hydrauliques ou causer d’autres dommages, entre dans le champ d’application de la convention, si ladite
-utilisation répond aux critères énoncés à l’art. 1 de cette dernière.
-
 11
 
 0.515.06
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
+d’eau, l’assèchement du cours, la destruction des installations hydrauliques ou causer d’autres dommages, entre dans le champ d’application de la convention, si ladite
+utilisation répond aux critères énoncés à l’art. 1 de cette dernière.
 Guatemala
 Le Guatemala accepte le texte de l’art. III sous réserve que l’utilisation des techniques de modification de l’environnement à des fins pacifiques n’ait pas pour effet
 de porter préjudice à son territoire ou à l’utilisation de ses ressources naturelles.

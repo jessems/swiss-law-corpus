@@ -4,8 +4,8 @@ sr: "0.515.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888"
 title: "Übereinkommen vom 10. Dezember 1976 über das Verbot der militärischen oder einer sonstigen feindseligen Nutzung umweltverändernder Techniken (mit Anhang und Absprachen)"
 lang: "de"
-version: "2010-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20100428/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20100428-de-pdf-a.pdf"
+version: "2013-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20130326/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20130326-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. März 19882
 Schweizerische Beitrittsurkunde hinterlegt am 5. August 1988
 In Kraft getreten für die Schweiz am 5. August 1988
 
-(Stand am 28. April 2010)
+(Stand am 26. März 2013)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Bestreben, den Frieden zu festigen, und vom Wunsch geleitet, einen Beitrag zur
@@ -256,7 +256,7 @@ geprüft werden kann. Es wird ferner davon ausgegangen, dass jeder für eine der
 
 Kriegsverhütung
 
-Geltungsbereich am 28. April 20104
+Geltungsbereich am 26. März 20134
 Vertragsstaaten
 
 Ratifikation
@@ -286,15 +286,18 @@ Costa Rica
 Dänemark
 Deutschland
 Dominica
+Estland
 Finnland
 Ghana
 Griechenland
 Guatemala*
+Honduras
 Indien
 Irland
 Italien
 Japan
 Jemen
+Kamerun
 Kanada
 Kap Verde
 Kasachstan
@@ -340,6 +343,8 @@ Korea (Süd-)*
 24. Mai
 1983
 9. November 1992 N
+14. April
+2011 B
 12. Mai
 1978
 22. Juni
@@ -348,6 +353,8 @@ Korea (Süd-)*
 1983 B
 21. März
 1988 B
+16. August
+2010 B
 15. Dezember 1978
 16. Dezember 1982
 27. November 1981
@@ -355,6 +362,8 @@ Korea (Süd-)*
 1982 B
 12. Juni
 1979 B
+18. April
+2011 B
 11. Juni
 1981
 3. Oktober
@@ -402,6 +411,8 @@ Korea (Süd-)*
 24. Mai
 1983
 3. November 1978
+14. April
+2011
 5. Oktober
 1978
 5. Oktober
@@ -410,6 +421,8 @@ Korea (Süd-)*
 1983
 21. März
 1988
+16. August
+2010
 15. Dezember 1978
 16. Dezember 1982
 27. November 1981
@@ -417,6 +430,8 @@ Korea (Süd-)*
 1982
 12. Juni
 1979
+18. April
+2011
 11. Juni
 1981
 3. Oktober
@@ -430,9 +445,9 @@ Korea (Süd-)*
 
 8
 
-AS 1988 1896, 1990 1304, 2004 2989, 2005 4995 und 2010 2263. Eine aktualisierte
-Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1988 1888, 1990 1304, 2004 2989, 2005 4995, 2010 2263 und 2013 1077.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.515.06
 
@@ -460,7 +475,10 @@ Niue
 Nicaragua
 Niederlande* a
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Norwegen
 Österreich*
@@ -487,7 +505,6 @@ Ukraine
 Ungarn
 Uruguay
 Usbekistan
-Vereinigte Staaten
 
 10. April
 1978
@@ -508,8 +525,37 @@ Vereinigte Staaten
 6. September 2007
 15. April
 1983
-1. Januar
-1986
+15. April
+1983
+15. April
+1983
+
+5. Oktober
+1978
+2. Januar
+1980
+5. Oktober
+1978
+16. April
+2002
+5. Oktober
+1978
+9. Dezember 1992
+5. Oktober
+1978
+7. September 1984
+7. September 1984
+7. September 1984
+6. September 2007
+15. April
+1983
+15. April
+1983
+15. April
+1983
+
+15. April
+1983
 15. April
 1983
 17. Februar
@@ -563,30 +609,9 @@ Vereinigte Staaten
 16. September 1993 B
 26. Mai
 1993 B
-17. Januar
-1980
 
-5. Oktober
-1978
-2. Januar
-1980
-5. Oktober
-1978
-16. April
-2002
-5. Oktober
-1978
-9. Dezember 1992
-5. Oktober
-1978
-7. September 1984
-7. September 1984
-7. September 1984
-6. September 2007
 15. April
 1983
-1. Januar
-1986
 15. April
 1983
 17. Februar
@@ -640,60 +665,61 @@ Vereinigte Staaten
 16. September 1993
 26. Mai
 1993
-17. Januar
-1980
-
 9
 
 0.515.06
 
-Vertragsstaaten
-
 Kriegsverhütung
+
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Vereinigte Staaten
 Vereinigtes Königreich
-16. Mai
 Akrotiri und Dhekelia
-16. Mai
 Anguilla
-16. Mai
 Gebiete unter territorialer
 Souveränität des Vereinigten
 Königreichs
-16. Mai
-St. Christoph und Nevis (St. Kitts
-und Nevis)
-16. Mai
+St. Christoph und Nevis
+(St. Kitts und Nevis)
 Vietnam
-26. August
 Zypern
+
+17. Januar
+16. Mai
+16. Mai
+16. Mai
+
+1980
+1978
+1978 B
+1978 B
+
+17. Januar
+5. Oktober
+5. Oktober
+5. Oktober
+
+1980
+1978
+1978
+1978
+
+16. Mai
+
+1978 B
+
+5. Oktober
+
+1978
+
+16. Mai
+26. August
 12. April
-*
-a
-
-Inkrafttreten
-
-1978
-1978 B
-1978 B
-
-5. Oktober
-5. Oktober
-5. Oktober
-
-1978
-1978
-1978
-
-1978 B
-
-5. Oktober
-
-1978
 
 1978 B
 1980 B
@@ -706,6 +732,11 @@ Inkrafttreten
 1978
 1980
 1978
+
+*
+a
+
+Inkrafttreten
 
 Vorbehalte und Erklärungen siehe hiernach.
 Für das Königreich in Europa.
@@ -726,8 +757,7 @@ auf sein Hoheitsgebiet noch bei der Nutzung seiner natürlichen Ressourcen beein
 Korea (Süd-)
 Die Regierung der Republik Korea geht davon aus, dass jede Technik zur bewussten
 Änderung des natürlichen Zustands von Flüssen unter den Begriff «umweltverändernde Techniken» im Sinne des Artikels II des Übereinkommens fällt.
-Ferner wird davon ausgegangen, dass die militärische oder eine sonstige feindselige
-Nutzung derartiger Techniken, die eine Überflutung, Überschwemmung, Senkung
+
 10
 
 Verbot der militärischen oder einer sonstigen
@@ -735,6 +765,8 @@ feindseligen Nutzung umweltverändernder Techniken
 
 0.515.06
 
+Ferner wird davon ausgegangen, dass die militärische oder eine sonstige feindselige
+Nutzung derartiger Techniken, die eine Überflutung, Überschwemmung, Senkung
 des Wasserstands, Austrocknung, Zerstörung hydrotechnischer Anlagen oder andere
 schädliche Auswirkungen verursachen könnte, in den Geltungsbereich des Übereinkommens fällt, sofern sie die in Artikel I genannten Kriterien erfüllt.
 Kuwait
