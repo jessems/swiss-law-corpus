@@ -4,13 +4,14 @@ sr: "0.515.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888"
 title: "Convenzione del 10 dicembre 1976 sul divieto dell'uso di tecnica di modifica dell'ambiente a fini militari e ad ogni altro scopo ostile (con All. e Acc. interpretativi)"
 lang: "it"
-version: "2010-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20100428/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20100428-it-pdf-a.pdf"
+version: "2013-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20130326/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20130326-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.515.06
 Traduzione1
+
+0.515.06
 
 Convenzione
 sul divieto dell’uso di tecniche di modifica
@@ -21,7 +22,7 @@ Approvata dall’Assemblea federale il 18 marzo 19882
 Istrumento d’adesione depositato dalla Svizzera il 5 agosto 1988
 Entrata in vigore per la Svizzera il 5 agosto 1988
 
-(Stato 28 aprile 2010)
+(Stato 26 marzo 2013)
 
 Gli Stati parti della presente Convenzione,
 guidati dall’interesse del rafforzamento della pace e desiderosi di contribuire ad
@@ -46,6 +47,7 @@ desiderosi inoltre di contribuire al rafforzamento della fiducia tra le nazioni 
 nuovo miglioramento della situazione internazionale, conformemente agli scopi ed
 ai principi della Carta delle Nazioni Unite3,
 hanno convenuto quanto segue:
+
 RU 1988 1888; FF 1987 III 685
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
@@ -265,7 +267,7 @@ dell’inizio della conferenza.
 
 Prevenzione della guerra
 
-Campo di applicazione il 28 aprile 20104
+Campo d’applicazione il 26 marzo 20134
 Stati partecipanti
 
 Ratifica
@@ -286,6 +288,7 @@ Belgio
 Benin
 Brasile
 Bulgaria
+Camerun
 Canada
 Capo Verde
 Ceca, Repubblica
@@ -301,16 +304,15 @@ Cuba
 Danimarca
 Dominica
 Egitto
+Estonia
 Finlandia
 Germania
 Ghana
 Giappone
 Grecia
 Guatemala*
+Honduras
 India
-Irlanda
-Italia
-Kazakstan
 
 22 ottobre
 19 dicembre
@@ -325,6 +327,7 @@ Kazakstan
 30 giugno
 12 ottobre
 31 maggio
+18 aprile
 11 giugno
 3 ottobre
 22 febbraio
@@ -340,16 +343,15 @@ Kazakstan
 19 aprile
 9 novembre
 1° aprile
+14 aprile
 12 maggio
 24 maggio
 22 giugno
 9 giugno
 23 agosto
 21 marzo
+16 agosto
 15 dicembre
-16 dicembre
-27 novembre
-25 aprile
 
 4
 
@@ -370,6 +372,7 @@ Entrata in vigore
 1986
 1984
 1978
+2011 A
 1981
 1979 A
 1993 S
@@ -385,16 +388,15 @@ Entrata in vigore
 1978
 1992 S
 1982 A
+2011 A
 1978
 1983
 1978
 1982 A
 1983 A
 1988 A
+2010 A
 1978
-1982
-1981
-2005 A
 
 22 ottobre
 1985
@@ -419,6 +421,8 @@ Entrata in vigore
 1984
 5 ottobre
 1978
+18 aprile
+2011
 11 giugno
 1981
 3 ottobre
@@ -445,6 +449,8 @@ Entrata in vigore
 3 novembre 1978
 1° aprile
 1982
+14 aprile
+2011
 5 ottobre
 1978
 24 maggio
@@ -457,15 +463,13 @@ Entrata in vigore
 1983
 21 marzo
 1988
+16 agosto
+2010
 15 dicembre 1978
-16 dicembre 1982
-27 novembre 1981
-25 aprile
-2005
 
-Completa quelli in RU 1988 1896, 1990 1304, 2004 2989, 2005 4995 e 2010 2263.
+RU 1988 1888, 1990 1304, 2004 2989, 2005 4995, 2010 2263 e 2013 1077.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 0.515.06
 
@@ -479,91 +483,70 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Kuwait*
-2 gennaio
-Laos
-5 ottobre
-Lituania
-16 aprile
-Malawi
-5 ottobre
-Maurizio
-9 dicembre
-Mongolia
-19 maggio
-Nicaragua
-6 settembre
-Niger
-17 febbraio
-Norvegia
-15 febbraio
-Nuova Zelanda*
-7 settembre
-Isole Cook
-7 settembre
-Niue
-7 settembre
-Paesi Bassi* a
-15 aprile
-Antille olandesi
-15 aprile
-Aruba
-1° gennaio
-Pakistan
-27 febbraio
-Panama
-13 maggio
-Papua Nuova Guinea
-28 ottobre
-Polonia
-8 giugno
-Regno Unito
-16 maggio
-Akrotiri e Dhekelia
-16 maggio
-Anguilla
-16 maggio
-San Cristoforo e Nevis (SaintKitts e Nevis)
-16 maggio
-Territori sotto la sovranità territoriale del Regno Unito
-16 maggio
-Romania
-6 maggio
-Russia
-30 maggio
-Saint Vincent e Grenadine
-27 aprile
-Salomone, Isole
-19 giugno
-Santa Lucia
-27 maggio
-São Tomé e Príncipe
-5 ottobre
-Slovacchia
-28 maggio
-Slovenia
-20 aprile
-Spagna
-19 luglio
-Sri Lanka
-25 aprile
-Stati Uniti
-17 gennaio
-Svezia
-27 aprile
-Svizzera*
-5 agosto
-Tagikistan
-12 ottobre
-Tunisia
-11 maggio
-Ucraina
-13 giugno
-Ungheria
-19 aprile
-
 Entrata in vigore
 
+Irlanda
+Italia
+Kazakstan
+Kuwait*
+Laos
+Lituania
+Malawi
+Maurizio
+Mongolia
+Nicaragua
+Niger
+Norvegia
+Nuova Zelanda*
+Isole Cook
+Niue
+Paesi Bassi* a
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
+Pakistan
+Panama
+Papua Nuova Guinea
+Polonia
+Regno Unito
+Akrotiri e Dhekelia
+Anguilla
+San Cristoforo e Nevis (SaintKitts e Nevis)
+Territori sotto la sovranità
+territoriale del Regno Unito
+Romania
+Russia
+Saint Vincent e Grenadine
+Salomone, Isole
+Santa Lucia
+São Tomé e Príncipe
+Slovacchia
+Slovenia
+Spagna
+Sri Lanka
+Stati Uniti
+
+16 dicembre
+27 novembre
+25 aprile
+2 gennaio
+5 ottobre
+16 aprile
+5 ottobre
+9 dicembre
+19 maggio
+6 settembre
+17 febbraio
+15 febbraio
+7 settembre
+7 settembre
+7 settembre
+
+1982
+1981
+2005 A
 1980 A
 1978
 2002 A
@@ -576,17 +559,10 @@ Entrata in vigore
 1984 A
 1984 A
 1984 A
-1983
-1983
-1986
-1986 A
-2003 A
-1980 A
-1978
-1978
-1978 A
-1978 A
 
+16 dicembre
+27 novembre
+25 aprile
 2 gennaio
 5 ottobre
 16 aprile
@@ -599,17 +575,10 @@ Entrata in vigore
 7 settembre
 7 settembre
 7 settembre
-15 aprile
-15 aprile
-1° gennaio
-27 febbraio
-13 maggio
-28 ottobre
-5 ottobre
-5 ottobre
-5 ottobre
-5 ottobre
 
+1982
+1981
+2005
 1980
 1978
 2002
@@ -622,9 +591,51 @@ Entrata in vigore
 1984
 1984
 1984
+
+15 aprile
+15 aprile
+
 1983
 1983
-1986
+
+15 aprile
+15 aprile
+
+1983
+1983
+
+15 aprile
+15 aprile
+27 febbraio
+13 maggio
+28 ottobre
+8 giugno
+16 maggio
+16 maggio
+16 maggio
+
+1983
+1983
+1986 A
+2003 A
+1980 A
+1978
+1978
+1978 A
+1978 A
+
+15 aprile
+15 aprile
+27 febbraio
+13 maggio
+28 ottobre
+5 ottobre
+5 ottobre
+5 ottobre
+5 ottobre
+
+1983
+1983
 1986
 2003
 1980
@@ -633,11 +644,26 @@ Entrata in vigore
 1978
 1978
 
+16 maggio
+
 1978 A
 
 5 ottobre
 
 1978
+
+16 maggio
+6 maggio
+30 maggio
+27 aprile
+19 giugno
+27 maggio
+5 ottobre
+28 maggio
+20 aprile
+19 luglio
+25 aprile
+17 gennaio
 
 1978 A
 1983
@@ -651,12 +677,6 @@ Entrata in vigore
 1978
 1978
 1980
-1984 A
-1988 A
-1999 A
-1978
-1978
-1978
 
 5 ottobre
 6 maggio
@@ -670,12 +690,6 @@ Entrata in vigore
 5 ottobre
 5 ottobre
 17 gennaio
-27 aprile
-5 agosto
-12 ottobre
-5 ottobre
-5 ottobre
-5 ottobre
 
 1978
 1983
@@ -689,12 +703,6 @@ Entrata in vigore
 1978
 1978
 1980
-1984
-1988
-1999
-1978
-1978
-1978
 9
 
 0.515.06
@@ -708,11 +716,23 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Svezia
+Svizzera*
+Tagikistan
+Tunisia
+Ucraina
+Ungheria
 Uruguay
 Uzbekistan
 Vietnam
 Yemen
 
+27 aprile
+5 agosto
+12 ottobre
+11 maggio
+13 giugno
+19 aprile
 16 settembre
 26 maggio
 26 agosto
@@ -720,16 +740,34 @@ Yemen
 
 Entrata in vigore
 
+1984 A
+1988 A
+1999 A
+1978
+1978
+1978
 1993 A
 1993 A
 1980 A
 1979 A
 
+27 aprile
+5 agosto
+12 ottobre
+5 ottobre
+5 ottobre
+5 ottobre
 16 settembre
 26 maggio
 26 agosto
 12 giugno
 
+1984
+1988
+1999
+1978
+1978
+1978
 1993
 1993
 1980
@@ -758,8 +796,7 @@ Il Governo della Repubblica di Corea ritiene che qualsiasi tecnica intesa a modi
 «tecniche di modifica dell’ambiente» di cui all’articolo Il della Convenzione.
 Detto Governo ritiene inoltre che l’utilizzazione di queste tecniche a fini militari o
 ad ogni altro scopo ostile in grado di provocare inondazioni, abbassamento del
-livello d’acqua, prosciugamento dei corsi d’acqua, distruzione degli impianti idraulici o causare altri danni, rientra nel campo d’applicazione della Convenzione, se
-detta utilizzazione risponde ai criteri enunciati nell’articolo I di quest’ultima.
+livello d’acqua, prosciugamento dei corsi d’acqua, distruzione degli impianti idrau-
 
 10
 
@@ -768,12 +805,14 @@ a fini militari e ad ogni altro scopo ostile
 
 0.515.06
 
+lici o causare altri danni, rientra nel campo d’applicazione della Convenzione, se
+detta utilizzazione risponde ai criteri enunciati nell’articolo I di quest’ultima.
 Guatemala
 Il Guatemala accetta il testo dell’articolo III con la riserva che l’utilizzazione delle
 tecniche di modifica dell’ambiente a fini pacifici non rechi pregiudizio al proprio
 territorio o all’utilizzazione delle proprie risorse naturali.
-Kuweit
-La Convenzione vincola lo Stato del Kuweit solamente nei confronti degli Stati che
+Kuwait
+La Convenzione vincola lo Stato del Kuwait solamente nei confronti degli Stati che
 ne sono partecipi. Il suo carattere vincolante decadrà ipso facto nei confronti di
 qualsiasi Stato ostile che non rispetti l’interdizione di cui è menzione.
 Nuova Zelanda
