@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Ordonnance du 19 janvier 2011 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20130201-fr-pdf-a.pdf"
+version: "2013-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20130327/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20130327-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de la République islamique d’Iran
 
 946.231.143.6
 
-du 19 janvier 2011 (Etat le 1er février 2013)
+du 19 janvier 2011 (Etat le 27 mars 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -3637,8 +3637,8 @@ utilisés principalement pour la récupération des métaux précieux
 
 57
 
-Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012 (RO
-2012 3869).
+Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
 
 59
 
@@ -3657,7 +3657,7 @@ par les sanctions financières
 
 60
 
-Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
+Non publiée au RO (voir RO 2013 255 955). Le texte de l’annexe peut être commandé au
 SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
@@ -3674,7 +3674,7 @@ par les sanctions financières
 
 59
 
-Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
+Non publiée au RO (voir RO 2013 255 955). Le texte de l’annexe peut être commandé au
 SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
