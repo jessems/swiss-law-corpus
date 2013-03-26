@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/179754/fr"
+version: "2013-03-27"
+source: "https://www.lexfind.ch/tolv/179755/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -64,7 +64,9 @@ v) la commission cantonale de la petite enfance;
 w) la commission de l'éducation spécialisée;
 x) la commission consultative du Fonds cantonal d'art contemporain;
 y) la commission consultative de soutien scolaire aux élèves en difficultés; (4)
-z) le groupe pour l'encouragement à la qualification et à l'insertion professionnelle (EQIP). (10)
+z) le groupe pour l'encouragement à la qualification et à l'insertion professionnelle (EQIP); (10)
+aa) le conseil de la politique de cohésion sociale en milieu urbain; (17)
+bb) le comité de coordination de la politique de cohésion sociale en milieu urbain. (17)
 Art. 4 Département de la sécurité(11)
 Dépendent du département de la sécurité : (11)
 a) la commission consultative de l'intégration;
@@ -103,8 +105,8 @@ gg) la commission consultative sur la prévention des sinistres, l'organisation 
 hh) la commission de l'équipement et du matériel des sapeurs-pompiers; (12)
 ii) la commission pour la protection des biens culturels en cas de conflit armé; (12)
 jj) la commission consultative sur le ramonage et les contrôles spécifiques. (12)
-Art. 5 Département de l’urbanisme (11)
 
+Art. 5 Département de l’urbanisme (11)
 Dépendent du département de l’urbanisme : (11)
 a) la commission consultative cantonale pour l'aménagement du territoire;
 b) la commission d'urbanisme;
@@ -194,8 +196,8 @@ d’apprécier les compétences du candidat. Un extrait de casier judiciaire est
 propose son ou ses représentants au sein de la commission.
 5 Lorsque le poste de membre de la commission à pourvoir peut être assuré par plusieurs personnes, l’expérience et les compétences déterminent le choix de l’autorité compétente.
 Art. 10 Procédure lors du choix de membres par le Grand Conseil
-1 Le secrétariat général du Grand Conseil veille au respect des articles 5 à 8 de la loi lors du choix des personnes par le Grand Conseil.
 
+1 Le secrétariat général du Grand Conseil veille au respect des articles 5 à 8 de la loi lors du choix des personnes par le Grand Conseil.
 2 Il communique le nom des personnes choisies à la chancellerie d’Etat, en vue de leur nomination par le Conseil d’Etat.
 Art. 11 Compétences du Conseil d’Etat
 1 Les membres des commissions officielles sont nommés, par voie d’arrêté, par le Conseil d’Etat.
@@ -275,8 +277,8 @@ ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dos
 établi et signé par l’intéressé.
 2 L’indemnité est calculée au tarif fixé à l’article 24.
 3 L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect du cadre budgétaire.
-4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 6.
 
+4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 6.
 Art. 26 Correction d’examens écrits; examens oraux
 La correction d’examens écrits respectivement la participation comme juré à des examens oraux sont rémunérées au tarif fixé à l’article 24.
 Art. 27 Calcul de la durée
@@ -372,11 +374,13 @@ Entrée en vigueur
 14.11.2012
 12.12.2012
 12.12.2012
+20.03.2013
 
 29.08.2012
 01.01.2013
 19.12.2012
 01.01.2013
+27.03.2013
 
 Modifications :
 1. n. : 7/k
@@ -399,3 +403,4 @@ a. : 6/a, 6/b, 6/c, 6/d, 6/j
 14. a. : 3/h
 15. n. : 8/u; a. : 7/j
 16. n. : 8/v, 24/3d, ( d. : 24/5-7 >> 24/6-8) 24/5
+17. n. : 3/aa, 3/bb
