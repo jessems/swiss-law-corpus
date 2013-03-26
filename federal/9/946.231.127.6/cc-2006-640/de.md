@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Verordnung vom 25. Oktober 2006 über Massnahmen gegenüber der Demokratischen Volksrepublik Korea"
 lang: "de"
-version: "2013-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20130205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20130205-de-pdf-a.pdf"
+version: "2013-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20130327/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20130327-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Demokratischen Volksrepublik Korea
 
 946.231.127.6
 
-vom 25. Oktober 2006 (Stand am 5. Februar 2013)
+vom 25. Oktober 2006 (Stand am 27. März 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -55,7 +55,7 @@ AS 2006 4237
 1
 SR 946.231
 2
-S/RES/1718 (2006) und S/RES/1874 (2009); abrufbar unter folgender Internet-Adresse der
+S/RES/1718 (2006) und S/RES/1874 (2009); abrufbar unter folgender Internetadresse der
 UNO: www.un.org/documents/scres.htm
 3
 Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 2. Juli 2009 (AS 2009 3179).
@@ -367,7 +367,7 @@ Finanzsanktionen richten
 
 18
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 469). Der Inhalt des Anhangs kann
+In der AS nicht veröffentlicht (siehe AS 2013 255 469 953). Der Inhalt des Anhangs kann
 beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
 www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
 werden.
