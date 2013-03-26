@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Ordinanza del 25 ottobre 2006 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea"
 lang: "it"
-version: "2013-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20130205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20130205-it-pdf-a.pdf"
+version: "2013-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20130327/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20130327-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica popolare democratica di Corea
-del 25 ottobre 2006 (Stato 5 febbraio 2013)
+del 25 ottobre 2006 (Stato 27 marzo 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -374,8 +374,8 @@ organizzazioni interessate dal le sanzioni finanziarie
 
 18
 
-Non pubblicato nella RU (vedi RU 2013 255 e 469). È possibile ordinare l’all. presso il
-settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al
+Non pubblicato nella RU (vedi RU 2013 255 469 e 953). È possibile ordinare l’all. presso
+il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al
 seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
 Sanzioni / Embarghi.
 
