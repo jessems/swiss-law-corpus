@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-03-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130312/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130312-fr-pdf-a.pdf"
+version: "2013-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130328/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130328-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 12 mars 2013)
+du 16 mai 2007 (Etat le 28 mars 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -225,7 +225,7 @@ viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73
 du 20.3.2010, p. 1;
 modifié en dernier lieu par le règlement d’exécution
-(UE) no 102/2013, JO L 34 du 5.2.2013, p. 4.
+(UE) no 196/2013, JO L 65 du 8.3.2013, p. 13.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -261,12 +261,12 @@ Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010
 à jour selon le ch. I des O de l’OVF du 3 août 2011 (RO 2011 3729), du 29 déc. 2011
 (RO 2012 375), du 16 janv. 2012 (RO 2012 461), le ch. II de l’O du DFI du 13 fév. 2012
 (RO 2012 807), le ch. I des O de l’OVF du 29 mars 2012 (RO 2012 1607), du 16 mai
-2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469), du 27 juin 2012 (RO 2012
-3795), du 4 oct. 2012 (RO 2012 5429), du 31 oct. 2012 (RO 2012 6011), du 19 nov. 2012
-(RO 2012 6435), des 16 et 29 nov. 2012 (RO 2012 6439 6883), du 20 nov. 2012
-(RO 2012 6603), du 12 déc. 2012 (RO 2012 7179), le ch. I al. 1 de l’O de l’OVF du
-5 fév. 2013 (RO 2013 681), le ch. I de l’O de l’OVF du 19 fév. 2013 (RO 2013 687) et le
-ch. I de l’O de l’OVF du 28 fév. 2013, en vigueur depuis le 12 mars 2013 (RO 2013 801).
+2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469), du 4 oct. 2012 (RO 2012 5429),
+du 31 oct. 2012 (RO 2012 6011), du 19 nov. 2012 (RO 2012 6435), des 16 et 29 nov.
+2012 (RO 2012 6439 6883), du 20 nov. 2012 (RO 2012 6603), du 12 déc. 2012
+(RO 2012 7179), le ch. I al. 1 de l’O de l’OVF du 5 fév. 2013 (RO 2013 681), le ch. I des
+O de l’OVF du 28 fév. 2013 (RO 2013 801) et du 26 mars 2013, en vigueur depuis le
+28 mars 2013 (RO 2013 1061).
 
 Ordonnance sur les contrôles OITE
 
@@ -315,7 +315,7 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
 modifié en dernier lieu par le règlement d’exécution
-(UE) no 88/2013, JO L 32 du 1.2.2013, p. 8.
+(UE) no 191/2013, JO L 62 du 6.3.2013, p. 22.
 Décision 2009/494/CE de la Commission du 25 juin 2009
 concernant certaines mesures de protection contre l’influenza
 aviaire hautement pathogène du sous-type H5N1 en Croatie et
@@ -413,7 +413,9 @@ Règlement (CE) no 119/2009 de la Commission du
 de pays tiers, pour l’importation dans la Communauté ou le
 transit par celle-ci de viandes de léporidés sauvages, de certains mammifères terrestres sauvages et de lapins d’élevage,
 ainsi que les exigences applicables à la certification vétérinaire,
-version du JO L 39 du 10.2.2009, p. 12.
+JO L 39 du 10.2.2009, p. 12;
+modifié en dernier lieu par le règlement d’exécution
+(UE) no 191/2013, JO L 62 du 6.3.2013, p. 22.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
@@ -705,7 +707,7 @@ viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73
 du 20.3.2010, p. 1;
 modifié en dernier lieu par le règlement d’exécution
-(UE) no 102/2013, JO L 34 du 5.2.2013, p. 4.
+(UE) no 196/2013, JO L 65 du 8.3.2013, p. 13.
 Décision 2005/290/CE de la Commission du 4 avril 2005
 établissant des certificats simplifiés pour l’importation de
 sperme de l’espèce bovine et de viandes fraîches de l’espèce
@@ -815,7 +817,7 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
 modifié en dernier lieu par le règlement d’exécution
-(UE) no 88/2013, JO L 32 du 1.2.2013, p. 8.
+(UE) no 191/2013, JO L 62 du 6.3.2013, p. 22.
 Décision 2009/494/CE de la Commission du 25 juin 2009
 concernant certaines mesures de protection contre l’influenza
 aviaire hautement pathogène du sous-type H5N1 en Croatie et
@@ -942,10 +944,11 @@ terrestres sauvages
 Règlement (CE) no 119/2009 de la Commission du
 9 février 2009 établissant une liste de pays tiers, ou de parties
 de pays tiers, pour l’importation dans la Communauté ou le
-transit par celle-ci de viandes de léporidés sauvages, de
-certains mammifères terrestres sauvages et de lapins d’élevage,
+transit par celle-ci de viandes de léporidés sauvages, de certains mammifères terrestres sauvages et de lapins d’élevage,
 ainsi que les exigences applicables à la certification vétérinaire,
-JO L 39 du 10.2.2009, p. 12.
+JO L 39 du 10.2.2009, p. 12;
+modifié en dernier lieu par le règlement d’exécution
+(UE) no 191/2013, JO L 62 du 6.3.2013, p. 22.
 
 16. produits à base de
 viande; estomacs, vessies et
@@ -969,13 +972,8 @@ sanitaires et la certification vétérinaire pour les importations de
 viandes hachées et de préparations de viandes en provenance
 de pays tiers et abrogeant la décision 97/29/CE, JO L 240 du
 23.9.2000, p. 19;
-modifiée en dernier lieu par la décision 2008/592/CE de la
-Commission du 3 juillet 2008 modifiant la décision
-2000/572/CE définissant les conditions de police sanitaire, les
-conditions sanitaires et la certification vétérinaire requises à
-l’importation dans la Communauté de préparations à base de
-viandes en provenance de pays tiers, JO L 190 du 18.7.2008,
-p. 27.
+modifiée en dernier lieu par le règlement d’exécution
+(UE) no 191/2013, JO L 62 du 6.3.2013, p. 22.
 
 14
 
