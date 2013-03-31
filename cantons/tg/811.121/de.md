@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "811.121"
 title: "Verordnung des Regierungsrates über Berufe des Gesundheitswesens"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/90135/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/90136/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18164"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über Berufe des
 Gesundheitswesens
-vom 17. August 2004 (Stand 1. Januar 2013)
+vom 17. August 2004 (Stand 1. April 2013)
 
 1. Gemeinsame Bestimmungen
 § 1
@@ -604,18 +604,20 @@ Tätigkeitsbereich
 nach anerkannter wissenschaftlicher Lehre mit psychologischen Methoden behandeln lassen.
 § 58
 Fachkenntnisse
-1 Der Psychotherapeut oder die Psychotherapeutin hat sich auszuweisen über:
-1.
-einen Studienabschluss in Psychologie als Hauptfach oder in einer entsprechenden Fächerverbindung;
-2.
-ausreichende theoretische Kenntnisse auf wissenschaftlich anerkannter Grundlage über seelische Störungen von Kindern, Jugendlichen und Erwachsenen;
-3.
-eine in der Regel wenigstens zweijährige, praxisorientierte, die psychopathologischen Zustände erfassende Weiterbildung in direktem, fachlich kontrolliertem Kontakt mit seelisch gestörten Kindern, Jugendlichen und Erwachsenen;
-4.
-eine Ausbildung zum Psychotherapeuten oder zur Psychotherapeutin, die auf
-einer wissenschaftlich anerkannten Psychotherapiemethode beruht, deren
-Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt. Die Ausbildung hat die vertiefte Anwendung der gewählten Methoden auf die eigene
-Person sowie auf andere Personen unter fachlicher Kontrolle zu umfassen.
+1 Eine Bewilligung als Psychotherapeut oder Psychotherapeutin erhält, wer die in
+den Bestimmungen des Bundesgesetzes über die Psychologieberufe 1) genannten
+Voraussetzungen erfüllt. *
+1. * …
+2. * …
+3. * …
+4. * …
+§ 59
+Besondere Berufsausübungsbestimmungen
+1 Der Psychotherapeut oder die Psychotherapeutin hat sich an die anerkannten Regeln der wissenschaftlichen Lehre zu halten.
+
+1)
+
+SR 935.81
 
 15
 
@@ -623,20 +625,15 @@ Person sowie auf andere Personen unter fachlicher Kontrolle zu umfassen.
 
 RRV Berufe des Gesundheitswesens
 
-§ 59
-Besondere Berufsausübungsbestimmungen
-1 Der Psychotherapeut oder die Psychotherapeutin hat sich an die anerkannten Regeln der wissenschaftlichen Lehre zu halten.
-2 Sie sind verpflichtet, einen Arzt oder eine Ärztin beizuziehen, wenn der Zustand
+Sie sind verpflichtet, einen Arzt oder eine Ärztin beizuziehen, wenn der Zustand
 des Patienten oder der Patientin ärztliche Abklärung und Behandlung erfordert.
 3 Der Psychotherapeut oder die Psychotherapeutin ist nicht berechtigt, Heilmittel zu
 verordnen oder abzugeben.
-§ 60
-Fachkommission
-1 Gesuche um Erteilung einer Berufsausübungsbewilligung werden einer Fachkommission zur Begutachtung unterbreitet.
-2 Die Fachkommission besteht aus mindestens drei Mitgliedern und wird vom Departement ernannt. Es gehören ihr mindestens ein Vertreter oder eine Vertreterin des
-Departements und je ein Spezialarzt oder eine Spezialärztin für Psychiatrie und Psychotherapie sowie ein Psychotherapeut oder eine Psychotherapeutin an.
-3 Die Fachkommission nimmt zu Fragen der Berufsausübung der Psychotherapeuten
-und Psychotherapeutinnen Stellung.
+2
+
+§ 60 *
+
+…
 
 2.16. Rettungssanitäter, Rettungssanitäterin
 § 61
@@ -653,18 +650,17 @@ tätig ist.
 Besondere Berufsausübungsbestimmungen
 1 Rettungssanitäter und Rettungssanitäterinnen dürfen nur unter Aufsicht und Verantwortung eines Arztes oder einer Ärztin Notfallpatienten und Notfallpatientinnen
 beurteilen und die präklinischen nichtärztlichen und ärztlich delegierten Rettungs massnahmen durchführen.
+§ 64 *
+Rettungsdienste
+1 Rettungsdienste benötigen eine Betriebsbewilligung. Sie wird erteilt, wenn der Gesuchsteller über die Anerkennung des Interverbandes für Rettungswesen (IVR) verfügt und der Versorgungsbedarf für den Kanton ausgewiesen ist. *
+2 Das Departement erlässt Bestimmungen über die Höchstzahl der für die Versorgung des Kantons notwendigen Rettungsdienste und Stützpunkte. Es richtet sich dabei nach den Anerkennungsrichtlinien für Rettungsdienste des IVR. *
+3 Ausserkantonale Rettungsdienste haben geplante Einsätze vorgängig dem kantonsärztlichen Dienst zu melden. *
 
 16
 
 RRV Berufe des Gesundheitswesens
 
 811.121
-
-§ 64 *
-Rettungsdienste
-1 Rettungsdienste benötigen eine Betriebsbewilligung. Sie wird erteilt, wenn der Gesuchsteller über die Anerkennung des Interverbandes für Rettungswesen (IVR) verfügt und der Versorgungsbedarf für den Kanton ausgewiesen ist. *
-2 Das Departement erlässt Bestimmungen über die Höchstzahl der für die Versorgung des Kantons notwendigen Rettungsdienste und Stützpunkte. Es richtet sich dabei nach den Anerkennungsrichtlinien für Rettungsdienste des IVR. *
-3 Ausserkantonale Rettungsdienste haben geplante Einsätze vorgängig dem kantonsärztlichen Dienst zu melden. *
 
 2.17. Zahntechniker, Zahntechnikerin
 § 65
@@ -689,13 +685,6 @@ zahnärztlichen Ordination am Modell ausgeführt werden.
 1 Der Osteopath oder die Osteopathin behandelt Einschränkungen der Beweglichkeit
 und funktionelle Störungen des Organismus mit Hilfe osteopathischer Techniken
 und Manipulationen.
-
-17
-
-811.121
-
-RRV Berufe des Gesundheitswesens
-
 § 67b * Fachkenntnisse
 1 Eine Bewilligung als Osteopath oder Osteopathin erhält, wer die Prüfung gemäss
 Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) für die interkantonale Prüfung von Osteopathen und Osteopathinnen in der Schweiz erfolgreich absolviert hat.
@@ -703,9 +692,17 @@ Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen 
 Besondere Berufsausübungsbestimmungen
 1 Der Osteopath oder die Osteopathin darf auf dem Fachgebiet der Osteopathie Pati entinnen und Patienten selbständig oder auf ärztliche Überweisung hin behandeln.
 Er oder sie ist befugt, osteopathische Diagnosen zu stellen.
-2 Wenn der Zustand des Patienten oder der Patientin eine ärztliche Abklärung erfor dert, ist ein Arzt oder eine Ärztin beizuziehen.
+
+17
+
+811.121
+
+RRV Berufe des Gesundheitswesens
+
+Wenn der Zustand des Patienten oder der Patientin eine ärztliche Abklärung erfor dert, ist ein Arzt oder eine Ärztin beizuziehen.
 3 In allen Fällen, in denen Anzeichen einer anzeigepflichtigen übertragbaren Krankheit bestehen, ist unverzüglich der Kantonsarzt zu benachrichtigen.
 4 Verboten sind chirurgische, radiologische oder geburtshilfliche Verrichtungen, Injektionen, Blutentnahmen, Manipulationen an der Wirbelsäule, Elektrotherapien sowie die Behandlung von Geschlechtskrankheiten und anderer übertragbarer Krankheiten.
+2
 
 3. Übergangs- und Schlussbestimmungen
 § 68
@@ -721,13 +718,6 @@ des Departements, die innert sechs Monaten nach Inkrafttreten dieser Verordnung
 anzubegehren ist.
 2 Bestehende Organisationen, für die bisher keine Bewilligungspflicht bestand, können weiterhin tätig sein, wenn sie die Voraussetzung dieser Verordnung erfüllen. Sie
 haben innert sechs Monaten nach Inkrafttreten dieser Verordnung um eine Bewilli gung nachzusuchen.
-
-18
-
-RRV Berufe des Gesundheitswesens
-
-811.121
-
 § 69a * Übergangsbestimmung
 1 Bestehende Rettungsdienste ohne Anerkennung des Interverbandes für Rettungswesen haben dem Departement die nachträglich eingeholte Anerkennung innert
 zwölf Monaten nach Inkrafttreten dieser Verordnung einzureichen.
@@ -738,12 +728,11 @@ zwölf Monaten nach Inkrafttreten dieser Verordnung einzureichen.
 § 71
 Inkrafttreten
 1 Diese Verordnung tritt am 1. September 2004 in Kraft.
-
 1)
 
-Aufhebung bisherigen Rechtes, ABl. 2004, Seite 1972 und ABl. 2007, Seite 2395.
+18
 
-19
+Aufhebung bisherigen Rechtes, ABl. 2004, Seite 1972 und ABl. 2007, Seite 2395.
 
 811.121
 
@@ -786,16 +775,14 @@ Element
 § 49 Abs. 1, 1.
 § 49 Abs. 1, 2.
 § 51
+§ 58 Abs. 1
+§ 58 Abs. 1, 1.
+§ 58 Abs. 1, 2.
+§ 58 Abs. 1, 3.
+§ 58 Abs. 1, 4.
+§ 60
 § 64
 § 64 Abs. 1
-§ 64 Abs. 2
-§ 64 Abs. 3
-Titel 2.18.
-§ 67a
-§ 67b
-§ 67c
-
-20
 
 Beschluss
 11.12.2012
@@ -833,14 +820,14 @@ Beschluss
 11.12.2012
 11.12.2012
 11.12.2007
+23.04.2013
+23.04.2013
+23.04.2013
+23.04.2013
+23.04.2013
+23.04.2013
 15.09.2009
 11.12.2012
-11.12.2012
-11.12.2012
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
 
 Inkrafttreten
 01.01.2013
@@ -878,14 +865,14 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2008
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
 01.10.2009
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
 
 Änderung
 geändert
@@ -924,13 +911,13 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 Amtsblatt
 50/2012
@@ -968,32 +955,63 @@ Amtsblatt
 50/2012
 50/2012
 50/2007
+17/2013
+17/2013
+17/2013
+17/2013
+17/2013
+17/2013
 38/2009
 50/2012
-50/2012
-50/2012
-44/2007
-44/2007
-44/2007
-44/2007
+
+19
 
 811.121
+Element
+§ 64 Abs. 2
+§ 64 Abs. 3
+Titel 2.18.
+§ 67a
+§ 67b
+§ 67c
+§ 69a
+
+20
 
 RRV Berufe des Gesundheitswesens
 
-Element
-§ 69a
-
 Beschluss
+11.12.2012
+11.12.2012
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
 15.09.2009
 
 Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
 01.10.2009
 
 Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 Amtsblatt
+50/2012
+50/2012
+44/2007
+44/2007
+44/2007
+44/2007
 38/2009
-
-21
