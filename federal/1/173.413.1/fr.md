@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/892"
 title: "Règlement du 28 septembre 2011 du Tribunal fédéral des brevets (RTFB)"
 short: "RTFB"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/892/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-892-20120101-fr-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/892/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-892-20130401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ du Tribunal fédéral des brevets
 173.413.1
 
 (RTFB)
-du 28 septembre 2011 (Etat le 1er janvier 2012)
+du 28 septembre 2011 (Etat le 1er avril 2013)
 
 Le Tribunal fédéral des brevets,
 vu l’art. 20, al. 3, let. a, de la loi du 20 mars 2009 sur le Tribunal fédéral des brevets
@@ -48,41 +48,43 @@ Art. 3
 
 Présidence
 
-1 Le président du tribunal est notamment chargé:
+1 Le président du tribunal est chargé des tâches suivantes notamment:
 
 a.
 
-de représenter le tribunal à l’extérieur;
+représenter le tribunal à l’extérieur;
 
 b.
 
-de présider la Cour plénière et la direction du tribunal;
+présider la Cour plénière et la direction du tribunal;
 
 c.
 
-de convoquer la Cour plénière et la direction du tribunal;
+convoquer la Cour plénière et la direction du tribunal;
 
 d.
 
-de désigner un remplaçant pour la direction du tribunal parmi les juges ayant
+désigner un remplaçant pour la direction du tribunal parmi les juges ayant
 une formation juridique, conformément à l’art. 20, al. 2, LTFB;
 
 e.
 
-d’arrêter la composition de la cour appelée à statuer;
+arrêter la composition de la cour appelée à statuer;
 
 f.
 
-de définir la langue de la procédure et d’autoriser l’usage de la langue
-anglaise;
+définir la langue de la procédure et autoriser l’usage de la langue anglaise;
 
 g.
 
-de déterminer les lieux d’audience spéciaux.
+déterminer les lieux d’audience spéciaux.2
 
 RO 2011 6411
 1
 RS 173.41
+2
+Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le
+1er avril 2013 (RO 2013 673).
 
 1
 
@@ -249,20 +251,23 @@ Section 3
 
 Procédure de récusation
 
-Art. 10
+Art. 103
 
 Obligation de déclarer
 
-1 Les magistrats signalent, immédiatement et indépendamment du stade de la procédure, à la direction du tribunal l’existence d’un motif de récusation possible au sens
-de l’art. 47, al. 1, du code de procédure civile2.
-2 Le magistrat concerné se récuse s’il considère que le motif est réalisé.
+1 Les magistrats et les fonctionnaires judiciaires signalent immédiatement à la direc-
 
-Art. 11
+tion du tribunal l’existence d’un motif de récusation possible au sens de l’art. 47,
+al. 1, du code de procédure civile4, indépendamment du stade de la procédure.
+2 Le magistrat ou le fonctionnaire judiciaire concerné se récuse s’il considère que le
+motif est réalisé.
+
+Art. 115
 
 Décision sur la récusation
 
 Si la demande de récusation est contestée, la direction du tribunal statue en l’absence
-du magistrat concerné.
+du magistrat ou du fonctionnaire judiciaire concerné.
 
 Section 4
 
@@ -281,7 +286,7 @@ non publique.
 de la cour appelée à statuer. Dans les autres cas, cette tâche incombe au juge instructeur.
 Art. 13
 
-Approbation de la motivation du jugement
+Approbation de la motivation du jugement et opinion divergente6
 
 1 Lorsqu’une décision est rendue par voie de circulation, la motivation du jugement
 
@@ -291,7 +296,33 @@ concernés, sauf s’il s’agit de corrections de nature rédactionnelle.
 
 jugement est soumise par voie de circulation aux juges concernés pour approbation;
 l’al. 1 s’applique par analogie.
+3 Lorsqu’une décision est prise à la majorité, un magistrat ou un fonctionnaire judi-
+
+ciaire peut exprimer son opinion divergente en annexe à la décision. L’annexe est
+publiée avec la décision.7
+3
+4
+5
+6
+7
+
+4
+
+Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le
+1er avril 2013 (RO 2013 673).
+RS 272
+Nouvelle teneur selon le ch. I du TFB du R du 12 déc. 2012, en vigueur depuis le
+1er avril 2013 (RO 2013 673).
+Nouvelle teneur selon le ch. I du TFB du R du 12 déc. 2012, en vigueur depuis le
+1er avril 2013 (RO 2013 673).
+Introduit par le ch. I du TFB du R du 12 déc. 2012, en vigueur depuis le 1er avril 2013
+(RO 2013 673).
+
+Tribunal fédéral des brevets. R
+
 Art. 14
+
+173.413.1
 
 Signature des décisions
 
@@ -303,17 +334,7 @@ d’empêchement, un autre membre de la cour signe.
 qui a statué et par le greffier. En cas d’empêchement, la décision est signée par un
 membre du tribunal désigné par le juge qui a statué.
 
-2
-
-4
-
-RS 272
-
-Tribunal fédéral des brevets. R
-
 Section 5
-
-173.413.1
 
 Enregistrements audio et vidéo
 
