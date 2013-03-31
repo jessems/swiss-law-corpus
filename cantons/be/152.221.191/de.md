@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/126653/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/126659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -135,7 +135,7 @@ Energiefachkommission,
 
 e
 
-Kommission zur Wahrung der Interessen der Behinderten im Bauwesen (BBK),
+... [Aufgehoben am 23. 1. 2013]
 
 f
 
@@ -539,3 +539,6 @@ Strassenverordnung, BAG 08–124 (Art. 62), in Kraft am 1. 1. 2009
 BAG 08–125, in Kraft am 1. 1. 2009
 15.9.2010 V
 über die Nomenklaturkommission, BAG 10–70 (Art. 8), in Kraft am 1. 1. 2011
+
+23.1.2013 V
+BAG 13–10, in Kraft am 1. 4. 2013

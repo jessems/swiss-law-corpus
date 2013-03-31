@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/126653/fr"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/126659/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -137,7 +137,7 @@ Commission technique de l'énergie,
 
 e
 
-Commission pour la sauvegarde des intérêts des handicapés dans le domaine de la construction (CHC),
+... [Abrogée le 23. 1. 2013]
 
 f
 
@@ -549,3 +549,5 @@ ROB 08–124 (art. 62); O sur les routes (OR); en vigueur dès le 1. 1. 2009
 ROB 08–125; en vigueur dès le 1. 1. 2009
 15.9.2010 O
 ROB 10–70 (art. 8); O sur la commission de nomenclature (OCN); en vigueur dès le 1. 1. 2011
+23.1.2013 O
+ROB 13–10; en vigueur dès le 1. 4. 2013
