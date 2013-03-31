@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/892"
 title: "Regolamento del 28 settembre 2011 del Tribunale federale dei brevetti (RTFB)"
 short: "RTFB"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/892/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-892-20120101-it-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/892/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-892-20130401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del Tribunale federale dei brevetti
 173.413.1
 
 (RTFB)
-del 28 settembre 2011 (Stato 1° gennaio 2012)
+del 28 settembre 2011 (Stato 1° aprile 2013)
 
 Il Tribunale federale dei brevetti,
 visto l’articolo 20 capoverso 3 lettera a della legge del 20 marzo 20091
@@ -242,15 +242,16 @@ decisione incidentale.
 Autorità giudiziarie federali
 
 Sezione 3: Procedura di ricusazione
-Art. 10
+Art. 102
 
-Obbligo di comunicazione
+Obbligo di comunicare
 
-1 I giudici o i cancellieri comunicano alla direzione del Tribunale, senza indugio e
+1 Ogni membro del Tribunale comunica alla direzione del Tribunale, senza indugio e
 
 indipendentemente dalla fase della procedura, i possibili motivi di ricusazione
-secondo l’articolo 47 capoverso 1 del Codice di procedura civile2.
-2 Il giudice o il cancelliere in questione si ricusa spontaneamente se ritiene dato il
+secondo l’articolo 47 capoverso 1 del Codice di procedura civile del 19 dicembre
+20083.
+2 Il membro del Tribunale in questione si astiene spontaneamente se ritiene dato il
 
 motivo.
 Art. 11
@@ -273,7 +274,8 @@ pubblica.
 
 Art. 13
 
-Approvazione della motivazione della sentenza
+Approvazione della motivazione della sentenza e opinione
+divergente4
 
 1 Se una sentenza è resa in procedura per circolazione degli atti, è possibile modifi-
 
@@ -283,7 +285,32 @@ salve le modifiche di carattere meramente redazionale.
 
 scritta è messa in circolazione per approvazione tra i membri del collegio giudicante;
 il capoverso 1 si applica per analogia.
+3 Quando
+
+il Tribunale statuisce a maggioranza, il membro del Tribunale può
+esprimere la sua opinione divergente in appendice alla decisione. Tale appendice è
+pubblicata con la decisione. 5
+
+2
+3
+4
+5
+
+4
+
+Nuovo testo giusta il n. I dell’O del TFB del 12 dic. 2012, in vigore dal 1° apr. 2013
+(RU 2013 673).
+RS 272
+Nuovo testo giusta il n. I dell’O del TFB del 12 dic. 2012, in vigore dal 1° apr. 2013
+(RU 2013 673).
+Introdotto dal n. I dell’O del TFB del 12 dic. 2012, in vigore dal 1° apr. 2013
+(RU 2013 673).
+
+Tribunale federale dei brevetti. Regolamento
+
 Art. 14
+
+173.413.1
 
 Firma delle sentenze e delle decisioni
 
@@ -293,16 +320,6 @@ caso d’impedimento, firma un altro membro del collegio giudicante.
 2 Le decisioni del giudice unico secondo l’articolo 23 LTFB sono firmate dal giudice
 
 che ha statuito e dal cancelliere. In caso d’impedimento, firma un membro del Tribunale designato come sostituto dal giudice che ha statuito.
-
-2
-
-4
-
-RS 272
-
-Tribunale federale dei brevetti. Regolamento
-
-173.413.1
 
 Sezione 5: Riprese e registrazioni
 Art. 15

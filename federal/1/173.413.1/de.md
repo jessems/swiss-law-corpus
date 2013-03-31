@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/892"
 title: "Geschäftsreglement vom 28. September 2011 für das Bundespatentgericht (GR-PatGer)"
 short: "GR-PatGer"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/892/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-892-20120101-de-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/892/20130401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-892-20130401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ für das Bundespatentgericht
 173.413.1
 
 (GR-PatGer)
-vom 28. September 2011 (Stand am 1. Januar 2012)
+vom 28. September 2011 (Stand am 1. April 2013)
 
-Das Bundespatentgericht,
+Das Bundespatentgericht (BPatGer),
 gestützt auf Artikel 20 Absatz 3 Buchstabe a des Patentgerichtsgesetzes
 vom 20. März 20091 (PatGG),
 erlässt folgendes Reglement:
@@ -297,7 +297,7 @@ Art. 13
 
 173.413.1
 
-Genehmigung der Urteilsbegründung
+Genehmigung der Urteilsbegründung und abweichende Meinung3
 
 1 Wird ein Entscheid im Zirkulationsverfahren gefällt, so kann die Urteilsbegrün-
 
@@ -308,6 +308,10 @@ Richterinnen und Richter einverstanden sind; vorbehalten bleiben redaktionelle
 
 begründung bei den beteiligten Richterinnen und Richtern zur Genehmigung in
 Zirkulation gesetzt; Absatz 1 gilt sinngemäss.
+3 Eine Gerichtsperson kann bei einem Mehrheitsentscheid ihre abweichende Mei-
+
+nung im Anhang zum Entscheid zum Ausdruck bringen. Dieser Anhang wird mit
+dem Entscheid veröffentlicht.4
 Art. 14
 
 Unterzeichnung der Entscheide
@@ -331,6 +335,14 @@ untersagt.
 6. Abschnitt: Schlussbestimmung
 Art. 16
 Dieses Reglement tritt am 1. Januar 2012 in Kraft.
+
+3
+4
+
+Fassung gemäss Ziff. I der V des BPatGer vom 12. Dez. 2012, in Kraft seit 1. April 2013
+(AS 2013 673).
+Eingefügt durch Ziff. I der V des BPatGer vom 12. Dez. 2012, in Kraft seit 1. April 2013
+(AS 2013 673).
 
 5
 
