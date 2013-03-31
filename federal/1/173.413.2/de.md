@@ -5,289 +5,155 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/893"
 title: "Reglement vom 28. September 2011 über die Prozesskosten beim Bundespatentgericht (KR-PatGer)"
 short: "KR-PatGer"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/893/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-893-20120101-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/893/20130401/de/xml/fedlex-data-admin-ch-eli-cc-2011-893-20130401-de-xml-5.xml"
+format: "akn"
 ---
 
-Reglement
-über die Prozesskosten beim Bundespatentgericht
-
 173.413.2
+
+Reglement<br>über die Prozesskosten beim Bundespatentgericht
 
 (KR-PatGer)
-vom 28. September 2011 (Stand am 1. Januar 2012)
 
-Das Bundespatentgericht,
-gestützt auf die Artikel 20 Absatz 3 Buchstabe a und 33 des Patentgerichtsgesetzes
-vom 20. März 20091 (PatGG),
+vom 28. September 2011 (Stand am 1. April 2013) (Stand am 1. April 2013)
+
+Das Bundespatentgericht (BPatGer),
+
+gestützt auf die Artikel 20 Absatz 3 Buchstabe a und 33 des Patentgerichtsgesetzes vom 20. März 2009[^1] (PatGG),
+
 erlässt folgendes Reglement:
 
-1. Abschnitt: Gerichtsgebühren
-Art. 1
+# 1. Abschnitt: Gerichtsgebühren
 
-Gerichtsgebühr nach Streitwert
+###### Art. 1 Gerichtsgebühr nach Streitwert
 
-1 Für die Bemessung der Gerichtsgebühr dienen folgende Beträge als Richtlinie:
-Streitwert in Franken
+<sup>1</sup> Für die Bemessung der Gerichtsgebühr dienen folgende Beträge als Richtlinie:
 
-Gerichtsgebühr in Franken
+| Streitwert in Franken | Gerichtsgebühr in Franken |
+|---|---|
+| bis 50 000 | 1000–12 000 |
+| 50 000–100 000 | 8000–16 000 |
+| 100 000–200 000 | 12 000–24 000 |
+| 200 000–1 000 000 | 20 000–66 000 |
+| 1 000 000–3 000 000 | 60 000–120 000 |
+| 3 000 000–5 000 000 | 80 000–150 000 |
+| über 5 000 000 | 100 000–150 000 |
 
-bis 50 000
+<sup>2</sup> Innerhalb der Beträge nach Absatz 1 richtet sich die Gerichtsgebühr nach dem Umfang und der Schwierigkeit der Streitsache, der Art der Prozessführung und der finanziellen Lage der Parteien. In der Gerichtsgebühr sind die pauschalisierten Auslagen enthalten, ausgenommen die Kosten für Übersetzungen und die Entschädigungen für Sachverständige und Zeuginnen und Zeugen.[^2]
 
-1000–12 000
+<sup>3</sup> Abweichungen von den Beträgen nach Absatz 1 bleiben vorbehalten, wenn besondere Gründe es rechtfertigen.
 
-50 000–100 000
+###### Art. 2 Summarisches Verfahren
 
-8000–16 000
+<sup>1</sup> Im summarischen Verfahren kann die Gebühr bis auf die Hälfte reduziert werden.
 
-100 000–200 000
+<sup>2</sup> Für die Entgegennahme einer Schutzschrift beträgt die Gebühr 1000–2000 Franken.
 
-12 000–24 000
+# 2. Abschnitt: Parteientschädigung
 
-200 000–1 000 000
+###### Art. 3 Parteientschädigung
 
-20 000–66 000
+Die nach Artikel 32 PatGG der obsiegenden Partei zustehende Parteientschädigung umfasst:
 
-1 000 000–3 000 000
+- a. den Ersatz notwendiger Auslagen;
+- b. die Entschädigung für die berufsmässige rechtsanwaltliche Vertretung;
+- c. in begründeten Fällen: eine angemessene Umtriebsentschädigung, wenn eine Partei nicht berufsmässig vertreten ist.
 
-60 000–120 000
+###### Art. 4 Entschädigung für die berufsmässige rechtsanwaltliche Vertretung
 
-3 000 000–5 000 000
+Die Entschädigung für die berufsmässige rechtsanwaltliche Vertretung richtet sich in der Regel nach dem Streitwert. Sie wird innerhalb der Beträge nach Artikel 5 nach der Wichtigkeit, der Schwierigkeit und dem Umfang der Streitsache sowie nach dem Zeitaufwand der Anwältin oder des Anwalts bemessen.
 
-80 000–150 000
+###### Art. 5 Tarif
 
-über 5 000 000
+| Streitwert in Franken | Entschädigung für die berufsmässige <br>rechtsanwaltliche Vertretung in Franken |
+|---|---|
+| bis 50 000 | 2000–16 000 |
+| 50 000–100 000 | 10 000–24 000 |
+| 100 000–200 000 | 16 000–32 000 |
+| 200 000–1 000 000 | 24 000–70 000 |
+| 1 000 000–3 000 000 | 40 000–110 000 |
+| 3 000 000–5 000 000 | 70 000–150 000 |
+| über 5 000 000 | 100 000–300 000 |
 
-100 000–150 000
-
-2 Innerhalb der Beträge nach Absatz 1 richtet sich die Gerichtsgebühr nach dem
-
-Umfang und der Schwierigkeit der Streitsache, der Art der Prozessführung und der
-finanziellen Lage der Parteien.
-3 Abweichungen von den Beträgen nach Absatz 1 bleiben vorbehalten, wenn beson-
-
-dere Gründe es rechtfertigen.
-Art. 2
-
-Summarisches Verfahren
-
-1 Im summarischen Verfahren kann die Gebühr bis auf die Hälfte reduziert werden.
-2 Für die Entgegennahme einer Schutzschrift beträgt die Gebühr 1000–2000 Fran-
-
-ken.
-AS 2011 6417
-1
-SR 173.41
-
-1
-
-173.413.2
-
-Eidgenössische richterliche Behörden
-
-2. Abschnitt: Parteientschädigung
-Art. 3
-
-Parteientschädigung
-
-Die nach Artikel 32 PatGG der obsiegenden Partei zustehende Parteientschädigung
-umfasst:
-a.
-
-den Ersatz notwendiger Auslagen;
-
-b.
-
-die Entschädigung für die berufsmässige rechtsanwaltliche Vertretung;
-
-c.
-
-in begründeten Fällen: eine angemessene Umtriebsentschädigung, wenn eine
-Partei nicht berufsmässig vertreten ist.
-
-Art. 4
-
-Entschädigung für die berufsmässige rechtsanwaltliche Vertretung
-
-Die Entschädigung für die berufsmässige rechtsanwaltliche Vertretung richtet sich in
-der Regel nach dem Streitwert. Sie wird innerhalb der Beträge nach Artikel 5 nach
-der Wichtigkeit, der Schwierigkeit und dem Umfang der Streitsache sowie nach dem
-Zeitaufwand der Anwältin oder des Anwalts bemessen.
-Art. 5
-
-Tarif
-
-Streitwert in Franken
-
-Entschädigung für die berufsmässige
-rechtsanwaltliche Vertretung in Franken
-
-bis 50 000
-
-2000–16 000
-
-50 000–100 000
-
-10 000–24 000
-
-100 000–200 000
-
-16 000–32 000
-
-200 000–1 000 000
-
-24 000–70 000
-
-1 000 000–3 000 000
-
-40 000–110 000
-
-3 000 000–5 000 000
-
-70 000–150 000
-
-über 5 000 000
-
-100 000–300 000
-
-Art. 6
-
-Summarisches Verfahren
+###### Art. 6 Summarisches Verfahren
 
 Im summarischen Verfahren wird die Entschädigung für die berufsmässige rechtsanwaltliche Vertretung in der Regel auf 30–50 Prozent reduziert.
-Art. 7
 
-Revision und Erläuterung
+###### Art. 7 Revision und Erläuterung
 
 Für Revisions- oder Erläuterungsverfahren beträgt die Entschädigung für die berufsmässige rechtsanwaltliche Vertretung in der Regel 2000–20 000 Franken.
 
-2
+###### Art. 8 Besondere Fälle
 
-Reglement über die Prozesskosten beim Bundespatentgericht
+Besteht zwischen dem Streitwert und dem Zeitaufwand der berufsmässigen rechtsanwaltlichen Vertretung ein offenbares Missverhältnis, so kann die Entschädigung nach Artikel 5 überschritten beziehungsweise unterschritten werden.
 
-Art. 8
+###### Art. 9 Rechtsvertretung durch Patentanwältinnen oder Patentanwälte
 
-173.413.2
+<sup>1</sup> Treten Patentanwältinnen oder Patentanwälte nach Artikel 29 Absatz 1 PatGG als Parteivertreterinnen beziehungsweise Parteivertreter auf, so wird ihre Entschädigung sinngemäss nach Artikel 3 Buchstabe b bemessen.
 
-Besondere Fälle
+<sup>2</sup> Sind Patentanwältinnen oder Patentanwälte lediglich beratend tätig, so sind deren Aufwendungen als notwendige Auslagen im Sinne von Artikel 3 Buchstabe a geltend zu machen.
 
-Besteht zwischen dem Streitwert und dem Zeitaufwand der berufsmässigen rechtsanwaltlichen Vertretung ein offenbares Missverhältnis, so kann die Entschädigung
-nach Artikel 5 überschritten beziehungsweise unterschritten werden.
-Art. 9
+###### Art. 10 Amtlich bestellte Anwältinnen und Anwälte
 
-Rechtsvertretung durch Patentanwältinnen oder Patentanwälte
+Die Entschädigung amtlich bestellter Anwältinnen und Anwälte richtet sich nach Artikel 5.
 
-1 Treten Patentanwältinnen oder Patentanwälte nach Artikel 29 Absatz 1 PatGG als
+###### Art. 11 Festsetzung der Entschädigung
 
-Parteivertreterinnen beziehungsweise Parteivertreter auf, so wird ihre Entschädigung
-sinngemäss nach Artikel 3 Buchstabe b bemessen.
-2 Sind Patentanwältinnen oder Patentanwälte lediglich beratend tätig, so sind deren
+<sup>1</sup> Das Gericht legt die Entschädigung aufgrund der Akten als Gesamtbetrag fest. Im Gesamtbetrag ist die Mehrwertsteuer enthalten.
 
-Aufwendungen als notwendige Auslagen im Sinne von Artikel 3 Buchstabe a geltend zu machen.
-Art. 10
+<sup>2</sup> Die Parteien und die amtlich bestellten Anwältinnen und Anwälte können eine Kostennote einreichen.
 
-Amtlich bestellte Anwältinnen und Anwälte
+# 3. Abschnitt: Entschädigung an Zeuginnen und Zeugen
 
-Die Entschädigung amtlich bestellter Anwältinnen und Anwälte richtet sich nach
-Artikel 5.
-Art. 11
+###### Art. 12 Grundsatz
 
-Festsetzung der Entschädigung
+Zeuginnen und Zeugen haben Anspruch auf ein Zeugengeld und auf Ersatz der belegten notwendigen Auslagen.
 
-1 Das Gericht legt die Entschädigung aufgrund der Akten als Gesamtbetrag fest. Im
+###### Art. 13 Zeugengeld
 
-Gesamtbetrag ist die Mehrwertsteuer enthalten.
-2 Die Parteien und die amtlich bestellten Anwältinnen und Anwälte können eine
+<sup>1</sup>
 
-Kostennote einreichen.
+Zeuginnen und Zeugen erhalten ein Zeugengeld von:
 
-3. Abschnitt: Entschädigung an Zeuginnen und Zeugen
-Art. 12
+- a. 50–150 Franken, wenn die Inanspruchnahme einschliesslich der notwendigen Reisezeit nicht länger als einen halben Tag dauert;
+- b. 100–200 Franken pro Tag, wenn die Inanspruchnahme länger dauert.
 
-Grundsatz
+<sup>2</sup> Für Erwerbsausfall beträgt die Entschädigung in der Regel 25–150 Franken pro Stunde. Wenn besondere Verhältnisse es rechtfertigen, kann der tatsächliche Erwerbsausfall entschädigt werden. Ausserordentlich hoher Erwerbsausfall wird nicht berücksichtigt.
 
-Zeuginnen und Zeugen haben Anspruch auf ein Zeugengeld und auf Ersatz der
-belegten notwendigen Auslagen.
-Art. 13
+###### Art. 14 Entschädigung an Auskunftspersonen
 
-Zeugengeld
+Auskunftspersonen oder andere Dritte, die von Beweismassnahmen betroffen sind, werden wie Zeuginnen und Zeugen entschädigt.
 
-1 Zeuginnen und Zeugen erhalten ein Zeugengeld von:
+# 4. Abschnitt: Entschädigung an Sachverständige, Dolmetscherinnen und Dolmetscher sowie Übersetzerinnen und Übersetzer
 
-a.
+###### Art. 15 Entschädigung an Sachverständige
 
-50–150 Franken, wenn die Inanspruchnahme einschliesslich der notwendigen Reisezeit nicht länger als einen halben Tag dauert;
+<sup>1</sup> Vom Gericht beauftragte Sachverständige werden nach Zeitaufwand entschädigt. Notwendige Auslagen werden zusätzlich erstattet.
 
-b.
+<sup>2</sup> Der Ansatz richtet sich nach den erforderlichen Fachkenntnissen und der Schwierigkeit der Leistung, bei freiberuflich tätigen Sachverständigen nach den branchenüblichen Ansätzen oder nach Vereinbarung.
 
-100–200 Franken pro Tag, wenn die Inanspruchnahme länger dauert.
+<sup>3</sup> Die Entschädigung wird aufgrund der von der sachverständigen Person eingereichten Kostennote festgesetzt.
 
-2 Für
+<sup>4</sup> Besteht eine Steuerpflicht, so wird die Mehrwertsteuer zusätzlich zu den Entschädigungen vergütet.
 
-Erwerbsausfall beträgt die Entschädigung in der Regel 25–150 Franken
-pro Stunde. Wenn besondere Verhältnisse es rechtfertigen, kann der tatsächliche
-Erwerbsausfall entschädigt werden. Ausserordentlich hoher Erwerbsausfall wird
-nicht berücksichtigt.
+<sup>5</sup> Das Gericht kann vor Erteilung des Gutachterauftrags einen Kostenvoranschlag verlangen.
 
-3
+###### Art. 16 Entschädigung an Dolmetscherinnen und Dolmetscher sowie <br>Übersetzerinnen und Übersetzer
 
-173.413.2
-Art. 14
+<sup>1</sup> Dolmetscherinnen und Dolmetscher werden in der Regel mit 60–120 Franken pro Stunde entschädigt. Der Ansatz richtet sich nach der Ausbildung und der beruflichen Erfahrung. Notwendige Auslagen werden zusätzlich erstattet.
 
-Eidgenössische richterliche Behörden
+<sup>2</sup> Den Parteien steht es frei, zu Verhandlungen auf eigene Kosten eine Dolmetscherin oder einen Dolmetscher beizuziehen. Der Gang der Verhandlungen darf dadurch nicht beeinträchtigt werden.
 
-Entschädigung an Auskunftspersonen
+<sup>3</sup> Übersetzerinnen und Übersetzer werden nach den branchenüblichen Ansätzen entschädigt.
 
-Auskunftspersonen oder andere Dritte, die von Beweismassnahmen betroffen sind,
-werden wie Zeuginnen und Zeugen entschädigt.
+<sup>4</sup> Besteht eine Steuerpflicht, so wird die Mehrwertsteuer zusätzlich zu den Entschädigungen vergütet.
 
-4. Abschnitt:
-Entschädigung an Sachverständige, Dolmetscherinnen und
-Dolmetscher sowie Übersetzerinnen und Übersetzer
-Art. 15
+# 5. Abschnitt: Schlussbestimmung
 
-Entschädigung an Sachverständige
+###### Art. 17
 
-1 Vom Gericht beauftragte Sachverständige werden nach Zeitaufwand entschädigt.
-
-Notwendige Auslagen werden zusätzlich erstattet.
-2 Der Ansatz richtet sich nach den erforderlichen Fachkenntnissen und der Schwie-
-
-rigkeit der Leistung, bei freiberuflich tätigen Sachverständigen nach den branchenüblichen Ansätzen oder nach Vereinbarung.
-3 Die Entschädigung wird aufgrund der von der sachverständigen Person eingereich-
-
-ten Kostennote festgesetzt.
-4 Besteht eine Steuerpflicht, so wird die Mehrwertsteuer zusätzlich zu den Entschä-
-
-digungen vergütet.
-5 Das Gericht kann vor Erteilung des Gutachterauftrags einen Kostenvoranschlag
-
-verlangen.
-Art. 16
-
-Entschädigung an Dolmetscherinnen und Dolmetscher sowie
-Übersetzerinnen und Übersetzer
-
-1 Dolmetscherinnen und Dolmetscher werden in der Regel mit 60–120 Franken pro
-
-Stunde entschädigt. Der Ansatz richtet sich nach der Ausbildung und der beruflichen
-Erfahrung. Notwendige Auslagen werden zusätzlich erstattet.
-2 Den Parteien steht es frei, zu Verhandlungen auf eigene Kosten eine Dolmetsche-
-
-rin oder einen Dolmetscher beizuziehen. Der Gang der Verhandlungen darf dadurch
-nicht beeinträchtigt werden.
-3 Übersetzerinnen
-
-und Übersetzer werden nach den branchenüblichen Ansätzen
-
-entschädigt.
-4 Besteht eine Steuerpflicht, so wird die Mehrwertsteuer zusätzlich zu den Entschä-
-
-digungen vergütet.
-
-5. Abschnitt: Schlussbestimmung
-Art. 17
 Dieses Reglement tritt am 1. Januar 2012 in Kraft.
 
-4
+[^1]: SR 173.41
+[^2]: Fassung gemäss Ziff. I der V des BPatGer vom 12. Dez. 2012, in Kraft seit 1. April 2013 (AS 2013 675).

@@ -5,312 +5,161 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/893"
 title: "Règlement du 28 septembre 2011 concernant les frais de procès fixés par le Tribunal fédéral des brevets (FP-TFB)"
 short: "FP-TFB"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/893/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-893-20120101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/893/20130401/fr/xml/fedlex-data-admin-ch-eli-cc-2011-893-20130401-fr-xml-5.xml"
+format: "akn"
 ---
 
-Règlement
-concernant les frais de procès fixés
-par le Tribunal fédéral des brevets
-
 173.413.2
+
+Règlement<br>concernant les frais de procès fixés<br>par le Tribunal fédéral des brevets
 
 (FP-TFB)
-du 28 septembre 2011 (Etat le 1er janvier 2012)
+
+du 28 septembre 2011 (État le 1<sup>er</sup> avril 2013)
 
 Le Tribunal fédéral des brevets,
-vu les art. 20, al. 3, let. a, et 33 de la loi du 20 mars 2009 sur le Tribunal fédéral
-des brevets (LTFB)1,
+
+vu les art. 20, al. 3, let. a, et 33 de la loi du 20 mars 2009 sur le Tribunal fédéral <br>des brevets (LTFB)[^1],
+
 arrête le règlement suivant:
 
-Section 1
+# Section 1 Emolument judiciaire
 
-Emolument judiciaire
+###### Art. 1 Emolument judiciaire selon la valeur litigieuse
 
-Art. 1
+<sup>1</sup> L’émolument judicaire s’aligne sur les montants indicatifs suivants:
 
-Emolument judiciaire selon la valeur litigieuse
+| Valeur litigieuse en francs | Emolument judiciaire en francs |
+|---|---|
+| Jusqu’à 50 000 | 1000–12 000 |
+| 50 000–100 000 | 8000–16 000 |
+| 100 000–200 000 | 12 000–24 000 |
+| 200 000–1 000 000 | 20 000–66 000 |
+| 1 000 000–3 000 000 | 60 000–120 000 |
+| 3 000 000–5 000 000 | 80 000–150 000 |
+| plus de 5 000 000 | 100 000–150 000 |
 
-1 L’émolument judicaire s’aligne sur les montants indicatifs suivants:
-Valeur litigieuse en francs
+<sup>2</sup> A l’intérieur des marges indiquées à l’al. 1, l’émolument est fixé en fonction de l’ampleur et de la difficulté de la cause, de la façon de procéder des parties et de leur situation financière. Il comprend les débours forfaitaires, à l’exception des frais de traduction et des indemnités allouées aux experts et aux témoins.[^2]
 
-Emolument judiciaire en francs
+<sup>3</sup> Il est possible de s’écarter des montants indiqués à l’al. 1 lorsque des motifs particuliers le justifient.
 
-Jusqu’à 50 000
+###### Art. 2 Procédure sommaire
 
-1000–12 000
+<sup>1</sup> En cas de procédure sommaire, l’émolument peut être réduit de moitié au maximum.
 
-50 000–100 000
+<sup>2</sup> La consignation d’un mémoire préventif donne lieu à un émolument de 1000 à 2000 francs.
 
-8000–16 000
+# Section 2 Dépens alloués aux parties
 
-100 000–200 000
+###### Art. 3 Dépens
 
-12 000–24 000
+Les dépens alloués à la partie qui a gain de cause en vertu de l’art. 32 LTFB comprennent:
 
-200 000–1 000 000
+- a. le remboursement des frais nécessaires;
+- b. l’indemnité du représentant avocat;
+- c. dans des cas justifiés, une indemnité de dédommagement lorsque la partie n’est pas représentée par un mandataire professionnel.
 
-20 000–66 000
+###### Art. 4 Indemnité du représentant avocat
 
-1 000 000–3 000 000
+L’indemnité du représentant avocat est généralement fixée en fonction de la valeur litigieuse. Le montant s’inscrit dans les marges indiquées à l’art. 5 et dépend de l’importance, de la difficulté et de l’ampleur de la cause ainsi que du temps nécessaire à la défense.
 
-60 000–120 000
+###### Art. 5 Tarif
 
-3 000 000–5 000 000
+| Valeur litigieuse en francs | Indemnité du représentant avocat, <br>en francs |
+|---|---|
+| Jusqu’à 50 000 | 2000–16 000 |
+| 50 000–100 000 | 10 000–24 000 |
+| 100 000–200 000 | 16 000–32 000 |
+| 200 000–1 000 000 | 24 000–70 000 |
+| 1 000 000–3 000 000 | 40 000–110 000 |
+| 3 000 000–5 000 000 | 70 000–150 000 |
+| plus de 5 000 000 | 100 000–300 000 |
 
-80 000–150 000
+###### Art. 6[^3] Procédure sommaire
 
-plus de 5 000 000
+En cas de procédure sommaire, l’indemnité du représentant avocat est généralement réduite de 50 à 70 %.
 
-100 000–150 000
+###### Art. 7 Révision et interprétation
 
-2 A l’intérieur des marges indiquées à l’al. 1, l’émolument est fixé en fonction de
+Les procédures de révision et d’interprétation donnent lieu à une indemnité du représentant avocat comprise généralement entre 2000 et 20 000 francs.
 
-l’ampleur et de la difficulté de la cause, de la façon de procéder des parties et de leur
-situation financière.
-3 Il est possible de s’écarter des montants indiqués à l’al. 1 lorsque des motifs parti-
+###### Art. 8[^4] Cas particuliers
 
-culiers le justifient.
-Art. 2
+Si le temps nécessaire à la défense assurée par un représentant avocat est manifestement disproportionné par rapport à la valeur litigieuse, il est possible d’augmenter ou de réduire les montants indiqués à l’art. 5.
 
-Procédure sommaire
+###### Art. 9 Représentation par un conseil en brevets
 
-1 En cas de procédure sommaire, l’émolument peut être réduit de moitié au maxi-
+<sup>1</sup> Si la partie est représentée par un conseil en brevets au sens de l’art. 29, al. 1, LTFB, l’indemnité est calculée par analogie à l’art. 3, let. b.
 
-mum.
+<sup>2</sup> Si le conseil en brevets intervient à titre de consultant uniquement, son indemnité doit être requise au titre de remboursement des frais nécessaires au sens de l’art. 3 let. a.[^5]
 
-RO 2011 6417
-1
-RS 173.41
-
-1
-
-173.413.2
-
-Autorités judiciaires fédérales
-
-2 La consignation d’un mémoire préventif donne lieu à un émolument de 1000
-
-à 2000 francs.
-
-Section 2
-
-Dépens alloués aux parties
-
-Art. 3
-
-Dépens
-
-Les dépens alloués à la partie qui a gain de cause en vertu de l’art. 32 LTFB
-comprennent:
-a.
-
-le remboursement des frais nécessaires;
-
-b.
-
-l’indemnité du représentant avocat;
-
-c.
-
-dans des cas justifiés, une indemnité de dédommagement lorsque la partie
-n’est pas représentée par un mandataire professionnel.
-
-Art. 4
-
-Indemnité du représentant avocat
-
-L’indemnité du représentant avocat est généralement fixée en fonction de la valeur
-litigieuse. Le montant s’inscrit dans les marges indiquées à l’art. 5 et dépend de
-l’importance, de la difficulté et de l’ampleur de la cause ainsi que du temps nécessaire à la défense.
-Art. 5
-
-Tarif
-
-Valeur litigieuse en francs
-
-Indemnité du représentant avocat,
-en francs
-
-Jusqu’à 50 000
-
-2000–16 000
-
-50 000–100 000
-
-10 000–24 000
-
-100 000–200 000
-
-16 000–32 000
-
-200 000–1 000 000
-
-24 000–70 000
-
-1 000 000–3 000 000
-
-40 000–110 000
-
-3 000 000–5 000 000
-
-70 000–150 000
-
-plus de 5 000 000
-
-100 000–300 000
-
-Art. 6
-
-Procédure sommaire
-
-En cas de procédure sommaire, l’indemnité du représentant avocat est généralement
-réduite à 30 à 50 %.
-Art. 7
-
-Révision et interprétation
-
-Les procédures de révision et d’interprétation donnent lieu à une indemnité du
-représentant avocat comprise généralement entre 2000 et 20 000 francs.
-2
-
-Frais de procès fixés par le Tribunal fédéral des brevets. R
-
-Art. 8
-
-173.413.2
-
-Cas particuliers
-
-Si le temps nécessaire à la représentation assurée par un représentant avocat est
-disproportionné par rapport à la valeur litigieuse, il est possible d’excéder ou de
-réduire les montants indiqués à l’art. 5.
-Art. 9
-
-Représentation par un conseil en brevets
-
-1 Si la partie est représentée par un conseil en brevets au sens de l’art. 29, al. 1,
-
-LTFB, l’indemnité est calculée par analogie à l’art. 3, let. b.
-2 Si le conseil en brevets intervient à titre de consultant uniquement, ses honoraires
-
-sont réputés frais nécessaires au sens de l’art. 3, let. a.
-Art. 10
-
-Avocats commis d’office
+###### Art. 10 Avocats commis d’office
 
 L’art. 5 est applicable à l’indemnité des avocats commis d’office.
-Art. 11
 
-Calcul des dépens
+###### Art. 11 Calcul des dépens
 
-1 Le tribunal fixe, sur la base du dossier, un montant global pour les dépens. Le
+<sup>1</sup> Le tribunal fixe, sur la base du dossier, un montant global pour les dépens. Le montant comprend la taxe sur la valeur ajoutée.
 
-montant comprend la taxe sur la valeur ajoutée.
-2 Les parties et les avocats commis d’office peuvent déposer un décompte des frais
+<sup>2</sup> Les parties et les avocats commis d’office peuvent déposer un décompte des honoraires et frais.[^6]
 
-et prestations.
+# Section 3 Indemnité allouée aux témoins
 
-Section 3
+###### Art. 12 Principe
 
-Indemnité allouée aux témoins
+Les témoins ont droit à une indemnité et au remboursement des frais nécessaires et attestés par des justificatifs.
 
-Art. 12
+###### Art. 13 Indemnité allouée aux témoins
 
-Principe
+<sup>1</sup>
 
-Les témoins ont droit à une indemnité et au remboursement des frais nécessaires et
-attestés par des justificatifs.
-Art. 13
+Les témoins reçoivent une indemnité:
 
-Indemnité allouée aux témoins
+- a. de 50 à 150 francs lorsque le temps consacré au procès, y compris la durée nécessaire des déplacements, ne dépasse pas une demi-journée;
+- b. de 100 à 200 francs par jour lorsque le temps consacré au procès dépasse une demi-journée.
 
-1 Les témoins reçoivent une indemnité:
+<sup>2</sup> En cas de perte de gain, les témoins reçoivent une indemnité qui se situe, en règle générale, entre 25 et 150 francs par heure. Si des circonstances particulières le justifient, le tribunal peut décider d’octroyer au témoin une indemnité couvrant son manque à gagner effectif. Celui-ci n’est pas pris en considération s’il est extraordinairement élevé.
 
-a.
+###### Art. 14 Indemnité allouée aux personnes appelées à donner<br>des renseignements
 
-de 50 à 150 francs lorsque le temps consacré au procès, y compris la durée
-nécessaire des déplacements, ne dépasse pas une demi-journée;
+Les personnes appelées à donner des renseignements ou d’autres tiers concernés par des mesures d’administration des preuves ont droit à la même indemnisation que les témoins.
 
-b.
+# Section 4 Indemnité alloués aux experts, aux interprètes et aux traducteurs
 
-de 100 à 200 francs par jour lorsque le temps consacré au procès dépasse
-une demi-journée.
+###### Art. 15 Indemnité allouée aux experts
 
-2 En cas de perte de gain, les témoins reçoivent une indemnité qui se situe, en règle
+<sup>1</sup> Le tribunal indemnise les experts en fonction du temps consacré à leur mandat. Les frais nécessaires sont remboursés en sus.
 
-générale, entre 25 et 150 francs par heure. Si des circonstances particulières le
-justifient, le tribunal peut décider d’octroyer au témoin une indemnité couvrant son
-manque à gagner effectif. Celui-ci n’est pas pris en considération s’il est extraordinairement élevé.
+<sup>2</sup> Le tarif appliqué est fonction des connaissances requises et de la difficulté du mandat; les experts qui exercent leur activité à titre indépendant sont généralement indemnisés selon les tarifs usuels de la branche ou selon convention.
 
-3
+<sup>3</sup> Le montant de l’indemnité est fixé sur la base du décompte des honoraires et frais adressé par l’expert.[^7]
 
-173.413.2
-Art. 14
+<sup>4</sup> Les indemnités sont augmentées de la TVA, pour autant qu’elles y soient soumises.
 
-Autorités judiciaires fédérales
+<sup>5</sup> Avant de confier un mandat d’expertise, le tribunal peut demander un devis.
 
-Indemnité allouée aux personnes appelées à donner
-des renseignements
+###### Art. 16 Indemnité allouée aux interprètes et aux traducteurs
 
-Les personnes appelées à donner des renseignements ou d’autres tiers concernés par
-des mesures d’administration des preuves ont droit à la même indemnisation que les
-témoins.
+<sup>1</sup> En règle générale, les interprètes sont indemnisés à raison de 60 à 120 francs l’heure. Le tarif appliqué est fonction de leur formation et de leur expérience professionnelle. Les frais nécessaires sont remboursés en sus.
 
-Section 4
-Indemnité alloués aux experts, aux interprètes et aux traducteurs
-Art. 15
+<sup>2</sup> Les parties sont libres de recourir à leurs frais à un interprète pour les débats, pour autant que la procédure ne s’en trouve pas entravée.[^8]
 
-Indemnité allouée aux experts
+<sup>3</sup> Les traducteurs sont indemnisés selon les tarifs usuels de la branche.
 
-1 Le tribunal indemnise les experts en fonction du temps consacré à leur mandat. Les
+<sup>4</sup> Les indemnités sont augmentées de la TVA, pour autant qu’elles y soient soumises.
 
-frais nécessaires sont remboursés en sus.
-2 Le tarif appliqué est fonction des connaissances requises et de la difficulté du
+# Section 5 Disposition finale
 
-mandat; les experts qui exercent leur activité à titre indépendant sont généralement
-indemnisés selon les tarifs usuels de la branche ou selon convention.
-3 Le montant de l’indemnité est fixé sur la base de la note d’honoraires adressée par
+###### Art. 17
 
-l’expert.
-4 Les indemnités sont augmentées de la TVA, pour autant qu’elles y soient soumi-
+Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2012.
 
-ses.
-5 Avant de confier un mandat d’expertise, le tribunal peut demander un devis.
-
-Art. 16
-
-Indemnité allouée aux interprètes et aux traducteurs
-
-1 En règle générale, les interprètes sont indemnisés à raison de 60 à 120 francs
-
-l’heure. Le tarif appliqué est fonction de leur formation et de leur expérience professionnelle. Les frais nécessaires sont remboursés en sus.
-2 Les parties sont libres de recourir à un interprète pour les débats, à leurs dépens et
-
-pour autant que la procédure ne s’en trouve pas entravée.
-3 Les traducteurs sont indemnisés selon les tarifs usuels de la branche.
-4 Les indemnités sont augmentées de la TVA, pour autant qu’elles y soient soumi-
-
-ses.
-
-4
-
-Frais de procès fixés par le Tribunal fédéral des brevets. R
-
-Section 5
-
-173.413.2
-
-Disposition finale
-
-Art. 17
-Le présent règlement entre en vigueur le 1er janvier 2012.
-
-5
-
-173.413.2
-
-6
-
-Autorités judiciaires fédérales
+[^1]: RS 173.41
+[^2]: Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le 1er avril 2013 (RO 2013 675).
+[^3]: Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le 1er avril 2013 (RO 2013 675).
+[^4]: Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le 1er avril 2013 (RO 2013 675).
+[^5]: Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le 1er avril 2013 (RO 2013 675).
+[^6]: Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le 1er avril 2013 (RO 2013 675).
+[^7]: Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le 1er avril 2013 (RO 2013 675).
+[^8]: Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le 1er avril 2013 (RO 2013 675).
